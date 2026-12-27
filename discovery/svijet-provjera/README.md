@@ -108,6 +108,10 @@ NODE_USE_ENV_PROXY=1 node discovery/svijet-provjera/dohvat.mjs <url>   # pristoj
 npx vitest run discovery/svijet-provjera
 ```
 
+U oba načina usporedbe vrijede presude `upute` i `mozda`. Vanjska poveznica nije pogodak.
+Sken se računa samo ako ga potvrdi OCR istog sadržaja. Za jedan krug bez `ocr.jsonl`
+skenovi se ne računaju. Usporedba dvaju krugova traži tu datoteku u oba kruga.
+
 ## Ograničenja
 
 - Uzorak je malen (15 ustanova ili sastavnica po zemlji), pa postoci po zemlji imaju veliku nesigurnost.

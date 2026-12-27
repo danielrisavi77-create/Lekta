@@ -1,0 +1,49 @@
+{
+  "napomena": "Dokumenti nađeni neovisno, običnom web tražilicom 2026-12-27. Mjere što pretraživač propušta; ne služe mu kao polazište.",
+  "dokumenti": [
+    {
+      "id": "at-universitat-innsbruck-sve",
+      "url": "https://www.uibk.ac.at/media/filer_public/2b/d0/2bd0179d-afa2-47dd-86ae-ce3a3ce048a8/leitfaden_bwgst-ablauf_bachelorarbeit_stand_07-2026_15072026.pdf"
+    },
+    {
+      "id": "at-karl-franzens-universitat-graz-sve",
+      "url": "https://static.uni-graz.at/fileadmin/sowi-institute/Controlling/Unterlagen/Infoblatt_wissenschaftliche_Arb.pdf"
+    },
+    {
+      "id": "at-paris-lodron-universitat-salzburg-sve",
+      "url": "https://www.plus.ac.at/wp-content/uploads/2025/09/2025-09-30-Rahmenvorgabe-zur-Anfertigung-wissenschaftlicher-Arbeiten.pdf"
+    },
+    {
+      "id": "at-johannes-kepler-universitat-linz-sve",
+      "url": "https://www.jku.at/fileadmin/gruppen/103/Richtlinien_wissenschaftliches_Arbeiten.pdf"
+    },
+    {
+      "id": "at-wirtschaftsuniversitat-wien-sve",
+      "url": "https://www.wu.ac.at/fileadmin/wu/d/i/uco/Infoblatt_Abschlussarbeiten_102025_final.pdf"
+    },
+    {
+      "id": "at-veterinarmedizinische-universitat-wien-sve",
+      "url": "https://www.vetmeduni.ac.at/fileadmin/v/bibliothek/PDF/Richtlinie_Erstellung_Diplomarbeit_final_2022.06.pdf"
+    },
+    {
+      "id": "at-medizinische-universitat-wien-sve",
+      "url": "https://ub.meduniwien.ac.at/fileadmin/content/OE/ub/dokumente/MedUni_LF_HS_Stud_DE_2024_V18.pdf"
+    },
+    {
+      "id": "at-universitat-mozarteum-salzburg-sve",
+      "url": "https://www.moz.ac.at/Downloads-Studierende/general/Abschlussarbeiten/Leitfaden%20und%20Tipps%20zum%20Erstellen%20von%20wissenschaftlichen%20Arbeiten.pdf"
+    },
+    {
+      "id": "at-anton-bruckner-privatuniversitat-sve",
+      "url": "https://www.bruckneruni.ac.at/fileadmin/user_upload/02_Studienservices/Dokumente_Studienservice/Studienabschluss/Abschlussarbeit/Leitfaden_Deutsch_MA.pdf"
+    },
+    {
+      "id": "at-katholische-privat-universitat-linz-sve",
+      "url": "https://ku-linz.at/fileadmin/user_upload/Studium/Richtlinien_und_Rahmenordnungen/Vorlage_fuer_die_aeussere_Form_schriftlicher_Arbeiten__FPhK__-_ab_2019-20.pdf"
+    },
+    {
+      "id": "at-padagogische-hochschule-steiermark-sve",
+      "url": "https://www.phst.at/fileadmin/Redakteure/Dokumente/ZIDAs/Studienabteilung/leitlinie-bachelorarbeit-primar_v2_2026-02-26.pdf"
+    }
+  ]
+}

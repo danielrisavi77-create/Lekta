@@ -16,7 +16,7 @@ svoju, pecenu vrijednost iz ovog istog recepta (`data/generated/repair-params-by
 vidi `src/repair/param-authority.ts`) i klijentovu ignorira. Klijentov `params` vrijedi jos
 samo tamo gdje fakultetskog pravila nema (univerzalna higijena), i to se biljezi u odgovoru
 (`paramSources`). Zato je recept po fakultetu izrazen kao PODACI, ne kao tekst:
-jedna masina, `2191` skupova vrijednosti.
+jedna masina, `2194` skupova vrijednosti.
 
 Vrijednosti dolaze iz onoga sto zivi engine stvarno cita (`rules` profila; ciljane
 vrijednosti racuna `paramsForCheck` u `src/ui/repair-items.ts`), a provenijencija
@@ -25,10 +25,10 @@ pravilo nije vezano uz potvrdjen izvor - ne nagadja se.
 
 ## Opseg
 
-- profila: **2191**
+- profila: **2194**
 - s popravkom po UPUTI FAKULTETA: **464**
-- samo univerzalna higijena (prazni odlomci), bez potvrdjenih tehnickih pravila: **1727**
-- ukupno stavki recepta: **6800**
+- samo univerzalna higijena (prazni odlomci), bez potvrdjenih tehnickih pravila: **1730**
+- ukupno stavki recepta: **6806**
 
 Sto se NE popravlja automatski: sadrzaj, argument, citati i literatura (osim provjere
 postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
@@ -7252,6 +7252,7 @@ nametali vrijednost koju fakultet nije propisao.
 - `de-rheinisch-westfalische-technische-hochschule-aac-28190a-diplomski` (Faculty of Civil Engineering, Rheinisch-Westfälische Technische Hochschule Aachen · magistarski rad)
 - `de-rheinisch-westfalische-technische-hochschule-aac-28190a-seminarski` (Faculty of Civil Engineering, Rheinisch-Westfälische Technische Hochschule Aachen · seminarski rad)
 - `de-rheinisch-westfalische-technische-hochschule-aac-28190a-zavrsni` (Faculty of Civil Engineering, Rheinisch-Westfälische Technische Hochschule Aachen · završni rad)
+- `de-ruprecht-karls-universitat-heidelberg-theologie-seminarski` (Liberal Arts Faculty of Theology (DE), Ruprecht-Karls-Universität Heidelberg · seminarski rad)
 - `de-technische-hochschule-brandenburg-informatik-diplomski` (Fachbereich Informatik und Medien, Technische Hochschule Brandenburg · magistarski rad)
 - `de-technische-hochschule-brandenburg-informatik-zavrsni` (Fachbereich Informatik und Medien, Technische Hochschule Brandenburg · završni rad)
 - `de-technische-hochschule-brandenburg-wirtschaft-diplomski` (Fachbereich Wirtschaft, Technische Hochschule Brandenburg · magistarski rad)
@@ -7734,6 +7735,8 @@ nametali vrijednost koju fakultet nije propisao.
 - `it-conservatorio-di-musica-lucio-campiani-sve-zavrsni` (Conservatorio di Musica "Lucio Campiani" · završni rad)
 - `it-conservatorio-di-musica-nino-rota-sve-diplomski` (Conservatorio di Musica Nino Rota · magistarski rad)
 - `it-conservatorio-di-musica-nino-rota-sve-zavrsni` (Conservatorio di Musica Nino Rota · završni rad)
+- `it-conservatorio-di-musica-umberto-giordano-sve-diplomski` (Conservatorio di Musica Umberto Giordano · magistarski rad)
+- `it-conservatorio-di-musica-umberto-giordano-sve-zavrsni` (Conservatorio di Musica Umberto Giordano · završni rad)
 - `it-conservatorio-di-musica-vecchi-tonelli-sve-diplomski` (Conservatorio di musica "Vecchi Tonelli" · magistarski rad)
 - `it-conservatorio-di-musica-vecchi-tonelli-sve-zavrsni` (Conservatorio di musica "Vecchi Tonelli" · završni rad)
 - `it-libera-universita-carlo-cattaneo-sve-diplomski` (Libera Università Carlo Cattaneo · magistarski rad)

@@ -267,6 +267,12 @@
     "toc",
     "page-numbers"
   ],
+  "at-karl-franzens-universitat-graz-sve-institut-fur-bildungsforschung-und-padagoginnenbildung-master-inclusive-education": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
   "at-karl-franzens-universitat-graz-sve-institut-fur-erziehungs-und-bildungswissenschaft-masterstudien": [
     "font",
     "font-size",
@@ -821,6 +827,39 @@
     "page-numbers"
   ],
   "at-universitat-innsbruck-fakultat-fur-lehrerinnenbildung-institut-fur-fachdidaktik-bereich-didaktik-der-sprachen-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "at-universitat-innsbruck-sve-institut-fur-amerikastudien-master-anglistik-und-amerikanistik": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "at-universitat-innsbruck-sve-institut-fur-sprachwissenschaft": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "at-universitat-innsbruck-sve-institut-fur-sprachwissenschaft-master-sprachwissenschaft": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "at-universitat-innsbruck-sve-rechtswissenschaftliche-fakultat-institut-fur-theorie-und-zukunft-des-rechts": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
     "justify",
     "paper-size",
     "toc",
@@ -3078,6 +3117,16 @@
     "toc",
     "page-numbers"
   ],
+  "de-fachhochschule-potsdam-sve-fachbereich-sozial-und-bildungswissenschaften-b-a-bildung-und-erziehung-in-der-kindheit": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
   "de-fachhochschule-potsdam-sve-studiengang-bildung-und-erziehung-in-der-kindheit": [
     "font",
     "font-size",
@@ -4053,6 +4102,39 @@
     "toc",
     "page-numbers"
   ],
+  "de-julius-maximilians-universitat-wurzburg-sve-institut-fur-deutsche-philologie-lehrstuhl-fur-deutsche-sprachwissenschaft": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-julius-maximilians-universitat-wurzburg-sve-institut-fur-geographie-und-geologie-b-sc-geographie": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-julius-maximilians-universitat-wurzburg-sve-institut-fur-padagogik-lehrstuhl-fur-empirische-bildungsforschung": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-julius-maximilians-universitat-wurzburg-sve-medizinische-fakultat": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
   "de-julius-maximilians-universitat-wurzburg-theologie-diplomski": [
     "justify",
     "paper-size",
@@ -4580,6 +4662,12 @@
     "toc",
     "page-numbers"
   ],
+  "de-ruprecht-karls-universitat-heidelberg-ibw-institut-fur-bildungswissenschaft-abteilung-personale-kompetenzen-im-schulischen-kontext": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
   "de-ruprecht-karls-universitat-heidelberg-ingwiss-studiengang-molekulare-biotechnologie": [
     "justify",
     "paper-size",
@@ -4590,6 +4678,73 @@
     "font",
     "font-size",
     "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-ruprecht-karls-universitat-heidelberg-sve-agyptologisches-institut": [
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-ruprecht-karls-universitat-heidelberg-sve-alfred-weber-institut-fur-wirtschaftswissenschaften-chair-of-international-and-development-politics": [
+    "font",
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-ruprecht-karls-universitat-heidelberg-sve-ba-classical-archaeology-and-byzantine-archaeology-and-art-history": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-ruprecht-karls-universitat-heidelberg-sve-institut-fur-geowissenschaften": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-ruprecht-karls-universitat-heidelberg-sve-institut-fur-geowissenschaften-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-ruprecht-karls-universitat-heidelberg-sve-institut-fur-pharmazie-und-molekulare-biotechnologie-ipmb": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-ruprecht-karls-universitat-heidelberg-theologie-seminarski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-ruprecht-karls-universitat-heidelberg-theologie-systematische-theologie": [
+    "font",
     "margins",
     "justify",
     "paper-size",
@@ -5033,6 +5188,16 @@
     "toc",
     "page-numbers"
   ],
+  "de-universitat-greifswald-sve-historisches-institut-seminarski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
   "de-universitat-greifswald-sve-institut-fur-anglistik-und-amerikanistik-english-linguistics": [
     "font",
     "margins",
@@ -5261,6 +5426,12 @@
     "toc",
     "page-numbers"
   ],
+  "de-universitat-koblenz-sve-institut-fur-musikwissenschaft-und-musikpadagogik-musikwissenschaft": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
   "de-universitat-leipzig-fakultat-fur-lebenswissenschaften-studiengang-b-sc-psychologie": [
     "font",
     "font-size",
@@ -5405,6 +5576,16 @@
     "page-numbers"
   ],
   "de-universitat-mannheim-sowi-studiengang-m-a-sociology": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-universitat-mannheim-sve-mannheim-institute-for-sustainable-energy-studies-mises": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
     "justify",
     "paper-size",
     "toc",
@@ -5708,6 +5889,13 @@
     "toc",
     "page-numbers"
   ],
+  "de-universitat-zu-koln-phil-fak-musikwissenschaftliches-institut": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
   "de-universitat-zu-koln-phil-fak-portugiesisch-brasilianisches-institut": [
     "font",
     "margins",
@@ -5723,6 +5911,14 @@
     "page-numbers"
   ],
   "de-universitat-zu-koln-sve-institut-fur-wirtschaftspolitik": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-universitat-zu-koln-sve-mathematisch-naturwissenschaftliche-fakultat-m-sc-biochemistry-and-molecular-medicine": [
+    "font",
+    "margins",
     "justify",
     "paper-size",
     "toc",
@@ -7041,6 +7237,24 @@
     "page-numbers"
   ],
   "es-universidad-de-vigo-mar-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-vigo-teleco-escola-de-enxenaria-de-telecomunicacion-grao-en-enxenaria-de-tecnoloxias-de-telecomunicacion": [
+    "font",
+    "font-size",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-vigo-teleco-escola-de-enxenaria-de-telecomunicacion-mestrado-en-enxenaria-de-telecomunicacion": [
+    "font",
+    "font-size",
+    "margins",
     "justify",
     "paper-size",
     "toc",
@@ -8734,6 +8948,13 @@
     "page-numbers"
   ],
   "fr-universite-de-strasbourg-faculte-des-sciences-sociales-institut-de-sociologie-master-inedite": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-de-strasbourg-sve-faculte-des-langues-master-llcer-parcours-etudes-moyen-orientales-et-mediterraneennes": [
+    "margins",
     "justify",
     "paper-size",
     "toc",
@@ -11769,6 +11990,24 @@
   ],
   "it-conservatorio-di-musica-nino-rota-sve-zavrsni": [
     "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-conservatorio-di-musica-umberto-giordano-sve-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-conservatorio-di-musica-umberto-giordano-sve-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
     "justify",
     "paper-size",
     "toc",

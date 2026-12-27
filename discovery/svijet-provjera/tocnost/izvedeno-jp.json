@@ -1,0 +1,314 @@
+{
+ "izvor": "discovery/svijet/nalazi/jp.json",
+ "commit": "46c5da8f87b1b65bb382d3876ddc77e77cb2651b",
+ "sjeme": "svijet-provjera-1",
+ "provjereno": "2026-12-27",
+ "nacin": "Izvedeni nalazi iz repozitorija, bez izvornih presuda crawlera. Iz svakog nalazi[].dokumenti uzeta je adresa uz oznaku ustanove, zatim uzorak(..., x => x.url, 40). SHA-256 je otisak izvornih bajtova. Model je pregledao sadržaj i odabrane ulomke nakon podudaranja cijelog otiska, za skenove i OCR ili prikaz stranice. Točno znači upute za izradu završnog, diplomskog ili doktorskog rada s barem dvije stavke oblikovanja. Nepotvrđeni sadržaj ostaje bez ocjene. Zbroj se odnosi samo na ocijenjene nalaze.",
+ "zbroj": {
+  "uzorak": 40,
+  "tocno": 32,
+  "netocno": 6,
+  "nijeProvjereno": 2,
+  "sve": "32/38"
+ },
+ "nalazi": [
+  {
+   "n": 1,
+   "ustanova": "jp-health-sciences-university-of-hokkaido-sve",
+   "sha256": "0350083c7755d73bd100fca97cfbd6aca1709201844142846e67fc3a73bed5f3",
+   "url": "https://www.hoku-iryo-u.ac.jp/assets/pdf/for/student/syllabus/fy2024/in_rehabili/in_rehabili09.pdf",
+   "tocno": true
+  },
+  {
+   "n": 2,
+   "ustanova": "jp-mukogawa-women-s-university-sve",
+   "sha256": "f68fd07cb069d8468edeaa5e7b758fecf4cc24ce91e38dfe91f910ae618cd094",
+   "url": "https://rinkyoh.mukogawa-u.ac.jp/wp-content/uploads/2022/03/2022%E5%B9%B4%E5%BA%A6-%E5%8D%9A%E5%A3%AB%E5%AD%A6%E4%BD%8D%E8%AB%8B%E6%B1%82%E8%AB%96%E6%96%87%E4%BD%9C%E6%88%90%E3%81%AE%E6%89%8B%E5%BC%95%E3%81%8D.pdf",
+   "tocno": true
+  },
+  {
+   "n": 3,
+   "ustanova": "jp-nagoya-university-med",
+   "sha256": "41ccf36c325d497a324452d9a8d4adf3aac16468ae777ae7584365ca9c150c88",
+   "url": "https://www.med.nagoya-u.ac.jp/medical_J/graduate/pdf/a54034890b71b75b01f2e0a2ae0beb1fcb01de48.pdf",
+   "tocno": true,
+   "razlog": "Upute za sažetak disertacije, A4 te vrsta i veličina pisma."
+  },
+  {
+   "n": 4,
+   "ustanova": "jp-nagoya-university-www4",
+   "sha256": "f32a8f3d383fcd2e8936d1598efb3e03380ccc5bf80a4d7cf799be45abb43f31",
+   "url": "https://www4.gsid.nagoya-u.ac.jp/_wp/wp-content/uploads/2026/06/cdc76326a4ca8e1ab219318444ed357d.pdf",
+   "tocno": true
+  },
+  {
+   "n": 5,
+   "ustanova": "jp-iwate-university-ugas",
+   "sha256": "3498f3d8dd4fd3a9799033d10f6a6a31434b9383a6623ab1a2a0c06d10f11bf0",
+   "url": "https://ugas.agr.iwate-u.ac.jp/wp-content/uploads/2022/01/R3%E5%AD%A6%E4%BD%8D%E8%AB%96%E6%96%87%E6%8F%90%E5%87%BA%E3%81%AE%E6%89%8B%E5%BC%95%E3%81%8D%EF%BC%88%E8%AB%96%E6%96%87%E5%8D%9A%E5%A3%AB%EF%BC%89.doc",
+   "tocno": true,
+   "razlog": "Opseg i margine sažetka disertacije."
+  },
+  {
+   "n": 6,
+   "ustanova": "jp-okinawa-institute-of-science-and-technology-graduate-univers-sve",
+   "sha256": "d96c81d988d03f72bbaebc88dcd6b7be6736a887842190ea2fdcd31a45220b8f",
+   "url": "https://www.oist.jp/ja/education/policies-regulations/gs-policies",
+   "tocno": null,
+   "razlog": "Ponovni dohvat daje drugi otisak sadržaja."
+  },
+  {
+   "n": 7,
+   "ustanova": "jp-health-sciences-university-of-hokkaido-sve",
+   "sha256": "8842c5bd53213985ae2b7ba9eb1f6f4001a4153293413dfd87ef9cde47507d76",
+   "url": "https://www.hoku-iryo-u.ac.jp/assets/pdf/for/student/syllabus/fy2024/in_rehabili/in_rehabili07.pdf",
+   "tocno": true
+  },
+  {
+   "n": 8,
+   "ustanova": "jp-mukogawa-women-s-university-sve",
+   "sha256": "5bd5cbf75e7a7ba125fa8c0ee722d834cd789f5d5c035ca0bfec98001f9a71dc",
+   "url": "https://rinkyoh.mukogawa-u.ac.jp/wp-content/uploads/2023/07/2023_%E5%8D%9A%E5%A3%AB%E5%AD%A6%E4%BD%8D%E8%AB%8B%E6%B1%82%E8%AB%96%E6%96%87%E4%BD%9C%E6%88%90%E3%81%AE%E6%89%8B%E5%BC%95%E3%81%8D.pdf",
+   "tocno": true
+  },
+  {
+   "n": 9,
+   "ustanova": "jp-doshisha-university-sve",
+   "sha256": "4c90f87451591a0859d827e19f2c078f1e882bcb978d7706b1157f5b15edb807",
+   "url": "https://psych.doshisha.ac.jp/admin/wp-content/uploads/2019/06/4f41f9ec84a561625af541f590decc2d.pdf",
+   "tocno": true
+  },
+  {
+   "n": 10,
+   "ustanova": "jp-hiroshima-bunkyo-university-sve",
+   "sha256": "e31c245cdfa5fdf62aeed1bfd71d12a2ac7bc644404be11ff027f306189d0134",
+   "url": "https://www.h-bunkyo.ac.jp/university/wp-content/themes/bunkyo/assets/img/about/airing/%E4%BF%AE%E5%A3%AB%E8%AB%96%E6%96%87%E5%9F%B7%E7%AD%86%E3%82%AC%E3%82%A4%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3.pdf?v=202601030",
+   "tocno": true
+  },
+  {
+   "n": 11,
+   "ustanova": "jp-health-sciences-university-of-hokkaido-sve",
+   "sha256": "792717bf44281fbb0667c4e360c8d90d83c5a1834a0c905400a7be2eb9b5e149",
+   "url": "https://www.hoku-iryo-u.ac.jp/assets/pdf/for/student/syllabus/fy2025/in_rehabili/in_rehabili07.pdf",
+   "tocno": true
+  },
+  {
+   "n": 12,
+   "ustanova": "jp-yamaguchi-prefectural-university-sve",
+   "sha256": "d2086250ced36adc24a1d4550c277f52b84028987dfaa1e4420a997e93ae0db0",
+   "url": "https://www.yamaguchi-pu.ac.jp/st/contents/20190513/f0cfed79dcb87597f6893a1e69cfe6f2b9ff97d6.pdf",
+   "tocno": true,
+   "razlog": "Predložak disertacije, korice, naslovna stranica i sažeci."
+  },
+  {
+   "n": 13,
+   "ustanova": "jp-okayama-university-e",
+   "sha256": "41c8c16b679ec3c322da1951e36e650c97439901dec6681842caaa7690ed8710",
+   "url": "https://www.e.okayama-u.ac.jp/staff-research/oea/treatise/",
+   "tocno": false,
+   "razlog": "Natječaj za studentsku nagradu. Oblikovanje se odnosi na prijavu za nagradu."
+  },
+  {
+   "n": 14,
+   "ustanova": "jp-the-polytechnic-university-of-japan-sve",
+   "sha256": "0e47a3f770dbd70839e4c043a5fa95b75b5652d3a97247870e1045066707d0ff",
+   "url": "https://www.uitec.jeed.go.jp/kenkyu/paper/ka7cok0000002zg5-att/a1559713671211.docx",
+   "tocno": false,
+   "razlog": "Predložak za slanje rukopisa uredništvu časopisa."
+  },
+  {
+   "n": 15,
+   "ustanova": "jp-kagoshima-university-sve",
+   "sha256": "063f985157d99ed4ffbf102f733cada8c8f34236e7c268ebcc668d223bb577f8",
+   "url": "https://www2.kufm.kagoshima-u.ac.jp/wpo/wp-content/uploads/2026/06/%E2%98%85%E5%AD%A6%E4%BD%8D%E8%AB%96%E6%96%87%E9%96%A2%E4%BF%82%E8%AB%B8%E6%89%8B%E7%B6%9A%E3%80%90%E4%BF%AE%E5%A3%AB%E8%AB%96%E6%96%87%E3%80%91R8.6%E6%9C%88%E7%89%88.pdf",
+   "tocno": true
+  },
+  {
+   "n": 16,
+   "ustanova": "jp-doshisha-university-sve",
+   "sha256": "cdb0236c026aff0af6515079792d8ece9f0f87a5d9d31b25808dc78122e20d14",
+   "url": "https://psych.doshisha.ac.jp/admin/wp-content/uploads/2019/06/f295f9884531a57ef7d5d275a7bba726-1.pdf",
+   "tocno": true
+  },
+  {
+   "n": 17,
+   "ustanova": "jp-kanagawa-university-of-human-services-sve",
+   "sha256": "2f1903319788e0058104fad3b995f14b0a8630b63879799dd1dd1b92fd76a91b",
+   "url": "https://www.kuhs.ac.jp/att/00239_03885_010.pdf",
+   "tocno": true
+  },
+  {
+   "n": 18,
+   "ustanova": "jp-mukogawa-women-s-university-sve",
+   "sha256": "9cdc1015699fea57cc5ec2d7ba281bbcb9e15bb1fb122ecefc65df8388a5b549",
+   "url": "https://rinkyoh.mukogawa-u.ac.jp/wp-content/uploads/2021/03/2021_%E4%BF%AE%E5%A3%AB%E5%AD%A6%E4%BD%8D%E8%AB%8B%E6%B1%82%E8%AB%96%E6%96%87%E4%BD%9C%E6%88%90%E3%81%AE%E6%89%8B%E5%BC%95%E3%81%8D.pdf",
+   "tocno": true
+  },
+  {
+   "n": 19,
+   "ustanova": "jp-international-university-of-japan-sve",
+   "sha256": "891c51685c523060b21182f9f8a51936809ea2000f52bb8eb73f71c596842a36",
+   "url": "https://www.iuj.ac.jp/assets/img/Thesis%20Research%20Report%20Guidelines.pdf",
+   "tocno": true
+  },
+  {
+   "n": 20,
+   "ustanova": "jp-osaka-university-of-economics-sve",
+   "sha256": "954a8b362f38b151c3fd328716ff5ec9d7d5724667501aa99d65639be4cccbad",
+   "url": "https://www.osaka-ue.ac.jp/file/general/5711",
+   "tocno": true,
+   "razlog": "Usporedna tablica propisuje opseg završnog rada i navođenje izvora.",
+   "sken": true
+  },
+  {
+   "n": 21,
+   "ustanova": "jp-international-university-of-japan-sve",
+   "sha256": "495d85bccaaf0b58d5b130cae1333f0f251e6771235f515fd4b30549103a43ab",
+   "url": "https://www.iuj.ac.jp/assets/img/ResearchReport-Thesis_Research_Seminar_Guidelines_for_2526enrollees.pdf",
+   "tocno": true
+  },
+  {
+   "n": 22,
+   "ustanova": "jp-kyoto-university-educ",
+   "sha256": "45e90bf10b2e2d9ec759d83a4b8ade660e422f9574a9aac783209f7558549975",
+   "url": "https://adm.educ.kyoto-u.ac.jp/cms/uploads/2026/03/guidelines-for-preparing-a-doctoral-dissertation-2026.pdf",
+   "tocno": true
+  },
+  {
+   "n": 23,
+   "ustanova": "jp-aoyama-gakuin-university-sve",
+   "sha256": "51082501b58f82832111a0b69c35b57a0e94ba281c7a9b340f0d9743df62c222",
+   "url": "https://www.agulin.aoyama.ac.jp/wysiwyg/file/download/9/889",
+   "tocno": false,
+   "razlog": "Predložak za slanje članka u časopis o pisanju."
+  },
+  {
+   "n": 24,
+   "ustanova": "jp-the-university-of-tokyo-t",
+   "sha256": "27576df4e2c040211b1f9f5a8534111dd2af308371f7cbea3bcbbaee2fa4b586",
+   "url": "https://www.si.t.u-tokyo.ac.jp/wp/wp-content/uploads/2024/11/2024%E5%B9%B4%E5%BA%A6%E5%8D%92%E6%A5%AD%E8%AB%96%E6%96%87%E5%9F%B7%E7%AD%86%E3%81%AE%E3%82%AC%E3%82%A4%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3.pdf",
+   "tocno": true
+  },
+  {
+   "n": 25,
+   "ustanova": "jp-yokohama-national-university-sve",
+   "sha256": "8b7639642b199a97307c9fd30e26ca8621514bb4b9ecaf721f18df28e855d827",
+   "url": "https://www.ynu.ac.jp/gsiss/english/project/pdf/guideline_dissertation_leaver_202512_en.pdf",
+   "tocno": true,
+   "razlog": "Odjeljak o disertaciji propisuje A4, uspravni format i lijevi uvez."
+  },
+  {
+   "n": 26,
+   "ustanova": "jp-hannan-university-sve",
+   "sha256": "a82906c05fb25f30fd666372e700632b1045f95929e554d5276d368f682b935e",
+   "url": "https://lib.hannan-u.ac.jp/lib/information/portal/pdf/8.pdf",
+   "tocno": false,
+   "razlog": "Općeniti postupak pisanja izvještaja i rada bez dviju potvrđenih stavki oblikovanja.",
+   "sken": true
+  },
+  {
+   "n": 27,
+   "ustanova": "jp-nagoya-university-www4",
+   "sha256": "0d431449c978dc71032a5deaae00529a5b97d910b3f2c13f49209dd7e6e8eb1b",
+   "url": "https://www4.gsid.nagoya-u.ac.jp/_wp/wp-content/uploads/2021/09/0ffdffe17d25a3cb3c7bbd6286682cce.pdf",
+   "tocno": true
+  },
+  {
+   "n": 28,
+   "ustanova": "jp-niigata-university-gens",
+   "sha256": "8fe4c6cb22046409035907270e2ce8c16e6dbcf62c3633f0428cf7070c8e4c52",
+   "url": "https://www.gens.niigata-u.ac.jp/site/wp-content/uploads/2015/03/76_File.pdf",
+   "tocno": false,
+   "razlog": "Prijava za provjeru ispunjavanja uvjeta za izradu rada.",
+   "sken": true
+  },
+  {
+   "n": 29,
+   "ustanova": "jp-the-university-of-tokyo-sve",
+   "sha256": "dcb4265d6b3423a4ed9e5057b4f4c36b910a640fdc3788e29dd15b6426ecb65b",
+   "url": "https://www.pp.u-tokyo.ac.jp/wp-content/uploads/2026/05/JP_AY2026_GraSPP_Guidelines-for-Thesis-Submission.pdf",
+   "tocno": true
+  },
+  {
+   "n": 30,
+   "ustanova": "jp-health-sciences-university-of-hokkaido-sve",
+   "sha256": "dbdbe47b9881fecc24ddfb8ee07078f6fb5665fb8aa5421478ce49b4f384d419",
+   "url": "https://www.hoku-iryo-u.ac.jp/assets/pdf/for/student/syllabus/fy2025/in_rehabili/in_rehabili09.pdf",
+   "tocno": true
+  },
+  {
+   "n": 31,
+   "ustanova": "jp-university-of-occupational-and-environmental-health-japan-sve",
+   "sha256": "b04297e2728a42370296304ea297a77a345c038871208c449c4fd838cfb482cd",
+   "url": "https://www.uoeh-u.ac.jp/var/rev0/0090/4656/12641143458.pdf",
+   "tocno": true
+  },
+  {
+   "n": 32,
+   "ustanova": "jp-international-university-of-japan-sve",
+   "sha256": "b9d0732c42ec8cc53d97ec8836eadb2906569a2491148d9ade9584073e2811de",
+   "url": "https://www.iuj.ac.jp/assets/img/Guideline%20for%20Front%20Pages%20of%20Thesis.pdf",
+   "tocno": true
+  },
+  {
+   "n": 33,
+   "ustanova": "jp-osaka-university-of-economics-sve",
+   "sha256": "f352a309dc75af1d4cca6a8d55aa48f12e0d82e3afad9df6dd6968a55d482004",
+   "url": "https://www.osaka-ue.ac.jp/file/general/5710",
+   "tocno": false,
+   "razlog": "Priručnik za pisanje izvještaja. Upute za završni rad su zaseban dokument.",
+   "sken": true
+  },
+  {
+   "n": 34,
+   "ustanova": "jp-ryukoku-university-sve",
+   "sha256": "76f1f7615d7497eac38059d0f815e9d0413f4fe4204f0baa7d99aa862fafa1da",
+   "url": "https://rishu.ryukoku.ac.jp/curriculum/graduate-world/s04/",
+   "tocno": true
+  },
+  {
+   "n": 35,
+   "ustanova": "jp-mukogawa-women-s-university-sve",
+   "sha256": "4e5dbde7dffb8d9af68bee9b57115d85963dcb17c4b292872d6742a0dea814ba",
+   "url": "https://rinkyoh.mukogawa-u.ac.jp/wp-content/uploads/2021/03/2021%E5%B9%B4%E5%BA%A6_%E5%8D%9A%E5%A3%AB%E5%AD%A6%E4%BD%8D%E8%AB%8B%E6%B1%82%E8%AB%96%E6%96%87%E4%BD%9C%E6%88%90%E3%81%AE%E6%89%8B%E5%BC%95%E3%81%8D.pdf",
+   "tocno": true
+  },
+  {
+   "n": 36,
+   "ustanova": "jp-yokohama-national-university-sve",
+   "sha256": "85d3a839796ab6c9fe372b05fde958a20053a23ec6f2ea1ad67e5b813518be55",
+   "url": "https://www.ynu.ac.jp/gsiss/english/project/pdf/guideline_dissertation_leaver_202603_en.pdf",
+   "tocno": true,
+   "razlog": "Odjeljak o disertaciji propisuje A4, uspravni format i lijevi uvez."
+  },
+  {
+   "n": 37,
+   "ustanova": "jp-japan-healthcare-university-sve",
+   "sha256": "fa193a6b10b77e8b28c733a03e845929129d1b9a20a7db671ca87228b9cb1841",
+   "url": "https://www.jhu.ac.jp/common/img/content/content_20260603_094149.pdf",
+   "tocno": true
+  },
+  {
+   "n": 38,
+   "ustanova": "jp-health-sciences-university-of-hokkaido-sve",
+   "sha256": "b7e4c41d94136021fe203413d5dd77d738d640154279566aa174765aea9b17cf",
+   "url": "https://www.hoku-iryo-u.ac.jp/assets/pdf/for/student/syllabus/fy2026/in_rehabili/in_rehabili07.pdf",
+   "tocno": true
+  },
+  {
+   "n": 39,
+   "ustanova": "jp-kyoto-university-educ",
+   "sha256": "5c9b03477081beb9445d679e62aba927264936db659b6621facad4dd067f3fff",
+   "url": "https://adm.educ.kyoto-u.ac.jp/cms/uploads/2025/09/%E5%8D%9A%E5%A3%AB%E5%AD%A6%E4%BD%8D%E8%AB%96%E6%96%87%E4%BD%9C%E6%88%90%E8%A6%81%E9%A0%982025.pdf",
+   "tocno": true
+  },
+  {
+   "n": 40,
+   "ustanova": "jp-meisei-university-sve",
+   "sha256": "26fb66d32a15aa120a757db2f61541b02207dc67ccf08579386205313b706831",
+   "url": "https://library.meisei-u.ac.jp/category/staff/recommend/star-books/",
+   "tocno": null,
+   "razlog": "Ponovni dohvat daje drugi otisak sadržaja."
+  }
+ ]
+}

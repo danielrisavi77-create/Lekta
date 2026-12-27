@@ -7,6 +7,7 @@
  * dokumente koji neki citat doista nose. Vec registriran URL se ne preuzima ponovno, pa je drugi
  * prolaz bez izmjene. Mreza se koristi SAMO ovdje; `profili.mts` radi iz registriranih snimki.
  */
+import { jezikZemlje } from '../../discovery/svijet/jezik.mjs';
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { tmpdir } from 'node:os';
@@ -70,9 +71,9 @@ const LANAC = join(mkdtempSync(join(tmpdir(), 'lanac-')), 'ca.pem');
 if (SUSTAV) writeFileSync(LANAC, `${readFileSync(SUSTAV, 'utf8')}\n${existsSync(KARIKE) ? readFileSync(KARIKE, 'utf8') : ''}`);
 
 /** curl jer postuje proxy i sustavne certifikate okoline; Nodeov fetch ne. */
-function preuzmi(url: string): Uint8Array | null {
+function preuzmi(url: string, jezik: string): Uint8Array | null {
   try {
-    return new Uint8Array(execFileSync('curl', ['-sSfL', '--compressed', '-A', USER_AGENT, ...(SUSTAV ? ['--cacert', LANAC] : []), '--max-time', '90', '--retry', '4', '--retry-all-errors', '--retry-delay', '5', url], { maxBuffer: 64 * 1024 * 1024, stdio: ['ignore', 'pipe', 'ignore'] }));
+    return new Uint8Array(execFileSync('curl', ['-sSfL', '--compressed', '-A', USER_AGENT, '-H', `Accept-Language: ${jezik}`, ...(SUSTAV ? ['--cacert', LANAC] : []), '--max-time', '90', '--retry', '4', '--retry-all-errors', '--retry-delay', '5', url], { maxBuffer: 64 * 1024 * 1024, stdio: ['ignore', 'pipe', 'ignore'] }));
   } catch {
     return null;
   }
@@ -126,12 +127,20 @@ for (const z of potvrda.zapisi) {
   for (const url of z.dokumenti) {
     if (!trazi.size) break;
     if (registar.some((s) => s.url === url)) continue;
-    const bytes = preuzmi(url);
+    let bytes = preuzmi(url, jezikZemlje(zemlja));
     const vrsta = bytes && vrstaDokumenta(bytes);
     if (!bytes || !vrsta) { bezDokaza.push(`${z.unos ?? z.id}: nije preuzeto ${url}`); continue; }
     let dijelovi: string[] = [];
     try { dijelovi = await cjeline(bytes, vrsta); } catch (e) { bezDokaza.push(`${z.unos ?? z.id}: ne moze se procitati ${url} (${(e as Error).message.slice(0, 80)})`); continue; }
-    if (nadi(url, dijelovi)) registriraj(noviIzvor(z, url, bytes, vrsta), bytes);
+    let ima = nadi(url, dijelovi);
+    // Dvojezicna stranica: pravilo procitano s engleske inacice nema svoj citat na jeziku zemlje.
+    if (!ima && /^html?$/.test(vrsta)) {
+      const engleska = preuzmi(url, 'en');
+      const vrstaEngleske = engleska && vrstaDokumenta(engleska);
+      const dijeloviEngleske = engleska && vrstaEngleske === vrsta ? await cjeline(engleska, vrsta).catch(() => []) : [];
+      if (engleska && nadi(url, dijeloviEngleske)) { bytes = engleska; ima = true; }
+    }
+    if (ima) registriraj(noviIzvor(z, url, bytes, vrsta), bytes);
     else if (z.sken || !dijelovi.join('').trim()) registriraj(noviIzvor(z, url, bytes, vrsta, SKEN), bytes);
   }
   for (const k of trazi.keys()) bezDokaza.push(`${z.unos ?? z.id}: citat za ${k} nije nadjen ni u jednom dokumentu`);

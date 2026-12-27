@@ -153,7 +153,7 @@ export function createFetcher(options = {}) {
   async function once(url, headers) {
     requests += 1;
     const response = await fetchImpl(url, {
-      headers: { 'user-agent': USER_AGENT, 'accept-language': 'hr,en;q=0.5', ...headers },
+      headers: { 'user-agent': USER_AGENT, 'accept-language': cfg.jezik ?? 'hr,en;q=0.5', ...headers },
       redirect: 'manual', credentials: 'omit', signal: AbortSignal.timeout(cfg.timeoutMs),
     });
     const redirect = [301, 302, 303, 307, 308].includes(response.status);

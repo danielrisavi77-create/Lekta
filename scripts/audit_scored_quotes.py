@@ -986,13 +986,22 @@ NAME_SIMILARITY = 0.85
 # Times New Roman. To je zapis iste vrijednosti u citatu, ne izostala vrijednost.
 SPACING_WORDS = {
     "1.5": r"masfel|anderthalb|eineinhalb|one[- ]and[- ](?:a[- ])?half|1 and 1[⁄/]2|jedan i pol|vrstico in pol|espaco e meio|poldrug|jedenapol"
-    r"|једне? и по\b|1\s?(?:½|1\s?[⁄/]\s?2)",
-    "2": r"\bdupla|\bdoppel|zweizeilig|double|dvostruk|dvojn|двострук|дупл|двојн"
+    r"|једне? и по\b|1\s?(?:½|1\s?[⁄/]\s?2)"
+    r"|espacio y medio|espazo e medio|espacio e medio|espai i mig|un et demi|uno e mezzo",
+    "2": r"\bdupla|\bdoppel|zweizeilig|double|\bdoppi[ao]\b|\bdoble\b|dvostruk|dvojn|двострук|дупл|двојн"
     # Fold skida i japanske znakove zvucnosti: ダブルスペース postaje タフルスヘース.
     r"|タフルスヘース",
-    "1": r"szimpla|\begyes|\begyszeres|einzeilig|\beinfach|single|jednostruk|enojen|enojn|obi ?cnim? prored"
+    "1": r"szimpla|\begyes|\begyszeres|einzeilig|\beinfach|single|\bsencill[oa]\b|\bsenzill\b|\bsinxel[oa]\b|\bsingol[ao]\b|\bsimple\b|jednostruk|enojen|enojn|obi ?cnim? prored"
     r"|једностру|проред један\b|обичним? проред|единечен",
 }
+# Brojevi ispisani rijecima i apostrof kao decimalni znak: "drei cm", "doce puntos", "2’5 cm", "1 ́5".
+NUMBER_WORDS = {
+    "2": r"zwei|\bdos\b|\bdue\b|\bdeux\b", "3": r"\bdrei\b|\btres?\b|\btrois\b", "4": r"\bvier\b|\bcuatro\b|\bquattro\b|\bquatre\b",
+    "11": r"\bonce\b|\bundici\b|\bonze\b|\belf\b", "12": r"\bdoce\b|\bdodici\b|\bdouze\b|\bzwolf\b",
+}
+APOSTROPHE_DECIMAL = re.compile(r"(?<!\d)(\d)(?:['’′]| ?\u0301| ?´)(\d{1,2})(?!\d)")
+SIZE_RANGE = re.compile(r"\b(\d{1,2})\s*(?:-|–|\ba\b|\bbis\b|\bto\b)\s*(\d{1,2})\b")
+MIXED_INCH = re.compile(r"(?<!\d)1\s?1\s?[⁄/]\s?2(?=\s*-?\s*inch)")
 NAME_SHORT = {"times new roman": r"\btnr\b|tajms nju roman|тимес неw роман|[тt]imes n[еe]w roman"}
 # Rub u incima: "Left 1.5 inch" je 3,81 cm. Pretvara se samo broj koji uz sebe ima oznaku inca.
 INCH = re.compile(r"(\d+(?:[.,]\d+)?)\s*(?:-\s*)?(?:inch|[\"″”“]|['’′]{1,2})")
@@ -1031,7 +1040,7 @@ def value_missing_from_quote(check_id: str, value, quote: str) -> list[str]:
     """Dijelovi vrijednosti kojih u vlastitom citatu NEMA. Prazna lista znaci uredan citat."""
     if not quote or value is None:
         return []
-    folded_quote = fold(quote)
+    folded_quote = MIXED_INCH.sub("1.5", fold(APOSTROPHE_DECIMAL.sub(r"\1.\2", quote)))
     if check_id in VALUE_IN_QUOTE_NAMES:
         names = [v for v in (value if isinstance(value, list) else [value]) if v]
         if not names:
@@ -1057,6 +1066,11 @@ def value_missing_from_quote(check_id: str, value, quote: str) -> list[str]:
         if check_id in LENGTH_AXES and any(
             abs(cm - float(atom.replace(",", "."))) < 0.01 for cm in _inches_as_cm(folded_quote)
         ):
+            continue
+        if not check_id.endswith("spacing") and re.search(NUMBER_WORDS.get(atom, r"(?!)"), folded_quote):
+            continue
+        # "12-14 Punkte": velicina unutar izricito navedenog raspona.
+        if check_id == "font-size" and any(int(a) < float(atom.replace(",", ".")) < int(b) for a, b in SIZE_RANGE.findall(folded_quote)):
             continue
         # "3, 5 cm": razmak iza decimalnog zareza je pogreska prijepisa, ne druga vrijednost.
         if not any(form in folded_quote for form in forms) and not any(
@@ -1302,6 +1316,15 @@ TAIL_SELFTEST: list[tuple[str, str, object, str, bool]] = [
 
 # (os, vrijednost, citat, stoji li vrijednost u citatu)
 WORDS_SELFTEST: list[tuple[str, object, str, bool]] = [
+    ("line-spacing", 1.5, "Interlineado: espacio y medio", True),
+    ("line-spacing", 1.5, "Interlineado: espacio sencillo", False),
+    ("margins", {"topCm": 2.5}, "Márgenes: 2’5 cm", True),
+    ("line-spacing", 1.5, "interlineado de 1 ́5", True),
+    ("margins", {"leftCm": 3, "rightCm": 2}, "drei cm auf der linken, zwei cm an der rechten Seite", True),
+    ("margins", {"leftCm": 4}, "drei cm auf der linken Seite", False),
+    ("font-size", [12, 13, 14], "soll 12-14 Punkte betragen", True),
+    ("font-size", 15, "soll 12-14 Punkte betragen", False),
+    ("margins", {"leftCm": 3.81}, "Left Side: 1 1⁄2 inch", True),
     ("line-spacing", 1.5, "másfeles sorközzel", True),
     ("line-spacing", 2, "Double-spacing should be used in the text", True),
     ("line-spacing", 2, "másfeles sorközzel", False),

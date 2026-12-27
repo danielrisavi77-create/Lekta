@@ -1,0 +1,69 @@
+{
+  "napomena": "Dokumenti nađeni neovisno, običnom web tražilicom 2026-12-27. Mjere što pretraživač propušta; ne služe mu kao polazište.",
+  "dokumenti": [
+    {
+      "id": "pt-universidade-aberta-sve",
+      "url": "https://portal.uab.pt/dsd/wp-content/uploads/sites/19/2022/02/Normas-Teses-Dissertacoes_2022.pdf"
+    },
+    {
+      "id": "pt-universidade-de-aveiro-sve",
+      "url": "https://api-portal.ua.pt/api/v1/file/81150"
+    },
+    {
+      "id": "pt-universidade-nova-de-lisboa-sve",
+      "url": "https://www.ihmt.unl.pt/wp-content/uploads/2025/05/Regulamento-Apresentacao-Dissertacao-Tese-IHMT-NOVA-Abril2025-CC.pdf"
+    },
+    {
+      "id": "pt-universidade-portucalense-sve",
+      "url": "https://www.upt.pt/wp-content/uploads/2026/01/RE.GE_.011.4-Normas-para-a-Formatacao-de-Trabalhos-de-Projeto-Relatorios-e-Dissertacoes-de-Mestrado-e-de-Teses-de-Doutoramento-en.pdf"
+    },
+    {
+      "id": "pt-universidade-do-minho-ics",
+      "url": "https://www.ics.uminho.pt/pt/Ensino/Mestrados/Documents/Despacho_RT-31_2019.pdf"
+    },
+    {
+      "id": "pt-universidade-de-evora-sve",
+      "url": "https://dspace.uevora.pt/rdpc/bitstream/10174/31803/1/Manual_Dissertacao_CV_18032022.pdf"
+    },
+    {
+      "id": "pt-instituto-superior-de-ciencias-do-trabalho-e-da-empresa-sve",
+      "url": "https://area-estudante.iscte-iul.pt/assets/files/2020/07/14/1594736316665_Iscte_Normas_Graficas_2020.pdf"
+    },
+    {
+      "id": "pt-instituto-politecnico-de-lisboa-essl",
+      "url": "https://www.essl.ipl.pt/sites/default/files/Aca_NORMAS%20DE%20ORIENTA%C3%87%C3%83O%20E%20APRESENTA%C3%87%C3%83O%20DE%20TRABALHOS%20FINAIS%20DE%20MESTRADO%20-%202.%C2%BA%20Ciclo_2026.pdf"
+    },
+    {
+      "id": "pt-universidade-de-leiria-e-oeste-sve",
+      "url": "https://www.ipleiria.pt/estg/wp-content/uploads/sites/19/2019/02/Regras-de-apresentação-gráfica-da-dissertação_trabalho-de-projeto_relatório-de-estágio.pdf"
+    },
+    {
+      "id": "pt-universidade-tecnica-do-porto-sve",
+      "url": "https://www.ese.ipp.pt/vida-academica/informacoes-academicas/orientacoes-tese/OrientacoesparaaElaboracaoEntregaeDefesadeTrabalhoFinaldeMestrado.pdf"
+    },
+    {
+      "id": "pt-instituto-politecnico-de-viana-do-castelo-sve",
+      "url": "https://www.ipvc.pt/ess/wp-content/uploads/sites/6/2021/01/orient_trabalhos_cientificos_2.pdf"
+    },
+    {
+      "id": "pt-instituto-politecnico-de-santarem-sve",
+      "url": "https://www.ipsantarem.pt/wp-content/uploads/2025/03/AnexoVII_NormasTFC.pdf"
+    },
+    {
+      "id": "pt-universidade-politecnica-de-viseu-sve",
+      "url": "https://estgv.ipv.pt/wp-content/uploads/sites/11/SAESTGV/REG_Mestrados/GUIA%20ORIENTADOR%20Dissertacao_Relatorio_Projeto%20ESTGV.pdf"
+    },
+    {
+      "id": "pt-escola-superior-de-enfermagem-de-santa-maria-sve",
+      "url": "https://www.santamariasaude.pt/wp-content/uploads/2024/03/20240326-Normas-Mestrado-Assinadas.pdf"
+    },
+    {
+      "id": "pt-esel-sve",
+      "url": "https://www.esel.pt/sites/default/files/Trabalhos_escritos_Publicar_28deze2022.pdf"
+    },
+    {
+      "id": "pt-universidade-de-lisboa-sve",
+      "url": "https://ciencias.ulisboa.pt/sites/default/files/fcul/unidservico/ua/documentacao/2ciclo/normas_escrita_trabalho_final.pdf"
+    }
+  ]
+}

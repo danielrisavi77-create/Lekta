@@ -1,0 +1,57 @@
+{
+  "napomena": "Dokumenti nađeni neovisno, običnom web tražilicom 2026-12-27. Mjere što pretraživač propušta; ne služe mu kao polazište.",
+  "dokumenti": [
+    {
+      "id": "ch-universitat-bern-sve",
+      "url": "https://www.theol.unibe.ch/unibe/portal/fak_theologie/content/e17260/e17261/e687613/e1725047/LeitfadenschriftlicheArbeitenVERSION72024-09-23_ger.pdf"
+    },
+    {
+      "id": "ch-universitat-luzern-sve",
+      "url": "https://www.unilu.ch/fileadmin/fakultaeten/rf/0_Dekanat_RF/Dok/reglemente/Richtlinie_Seminar.pdf"
+    },
+    {
+      "id": "ch-fachhochschule-nordwestschweiz-fhnw-sve",
+      "url": "https://www.fhnw.ch/++api++/de/die-fhnw/bibliothek-fhnw/lernen-und-arbeiten/wissenschaftliches-arbeiten/media/leitfaden-wiss-arbeiten_hsa_fhnw.pdf/@@inline-file/file"
+    },
+    {
+      "id": "ch-berner-fachhochschule-sve",
+      "url": "https://www.bfh.ch/dam/jcr:10cd10ad-caf5-468c-ad1f-40d6da63d310/Empfehlungen%20zum%20Verfassen%20von%20schriftlichen%20Arbeiten_V3.pdf"
+    },
+    {
+      "id": "ch-universitat-freiburg-sve",
+      "url": "https://unifr.ch/travsoc/fr/assets/public/Documents/Consignes_pour_la_redaction_de_travaux_academiques_02.04.2025.pdf"
+    },
+    {
+      "id": "ch-universitat-neuenburg-sve",
+      "url": "https://unine.ch/ilf/wp-content/uploads/sites/91/Consignes_typographiques.pdf"
+    },
+    {
+      "id": "ch-eth-lausanne-sve",
+      "url": "https://www.epfl.ch/schools/cdm/wp-content/uploads/2020/05/How-to-write-a-master-thesis.pdf"
+    },
+    {
+      "id": "ch-fachhochschule-westschweiz-genf-hets",
+      "url": "https://hets.hesge.ch/sites/hets/files/2025-01/Guide_pratique%20TB_FEE_PEC_20_version%20d%C3%A9cembre%202024.pdf"
+    },
+    {
+      "id": "ch-fachhochschule-westschweiz-wallis-sve",
+      "url": "https://www.hevs.ch/media/document/0/indications-de-realisation-de-travaux-ecrits_v61-hets-sierre.pdf"
+    },
+    {
+      "id": "ch-haute-ecole-pedagogique-du-canton-de-vaud-sve",
+      "url": "https://www.hepl.ch/files/live/sites/files-site/files/comite-direction/directives/directive-05-08-realisation-valorisation-memoires-2018-cd-hep-vaud.pdf"
+    },
+    {
+      "id": "ch-padagogische-hochschule-thurgau-sve",
+      "url": "https://phtg.ch/storage/weiterbildung/dokumente/cas/wegleitung-zum-verfassen-von-schriftlichen-arbeiten-in-der-weiterbildung-ab-1.12.2025.pdf"
+    },
+    {
+      "id": "ch-padagogische-hochschule-zurich-sve",
+      "url": "https://phzh.ch/contentassets/486b4b246aae4002b2212de565ab1cb0/leitfaden-zum-verfassen-von-wissenschaftlichen-schriftlichen-arbeiten-phzh.pdf"
+    },
+    {
+      "id": "ch-theologische-hochschule-chur-sve",
+      "url": "https://thchur.ch/app/uploads/2025-broschure-wissenschaftliches-arbeiten.pdf"
+    }
+  ]
+}
