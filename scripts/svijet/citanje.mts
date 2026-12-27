@@ -114,14 +114,27 @@ export function dodaj(postojeci: readonly Zapis[], novi: readonly Procitano[], p
   return { zapisi, odbijeno };
 }
 
-/** Udio poznatih dokumenata koje je pretrazivac nasao; usporeduje se ime datoteke jer se domene i mape sele. */
-export function odziv(ogledni: readonly { url: string }[], nadeno: readonly string[]): { nadeno: number; propusteno: string[] } {
-  const ime = (url: string): string => {
-    const u = new URL(url);
-    const zadnji = u.pathname.split('/').filter(Boolean).at(-1) ?? u.hostname;
-    try { return decodeURIComponent(zadnji).normalize('NFC').toLowerCase(); } catch { return zadnji.toLowerCase(); }
-  };
-  const imena = new Set(nadeno.map(ime));
-  const propusteno = ogledni.map((d) => d.url).filter((u) => !imena.has(ime(u)));
+export interface UzorakDokumenta { url: string; sha?: string | null }
+
+/** Upit moze birati dokument. Samo dug naziv stvarne datoteke bez upita smije promijeniti mapu na istom webu. */
+function kljucevi({ url, sha }: UzorakDokumenta): string[] {
+  const u = new URL(url);
+  const host = u.host.replace(/^www\./, '');
+  const put = u.pathname.replace(/\/+$/, '').split('/').map((dio) => {
+    try { return decodeURIComponent(dio).normalize('NFC'); } catch { return dio; }
+  });
+  const izlaz = [JSON.stringify([host, put, u.search])];
+  const ime = put.at(-1) ?? '';
+  if (!u.search && ime.length >= 20 && /\.(pdf|docx?|odt|zip)$/i.test(ime)) {
+    izlaz.push(`ime:${host}/${ime.toLowerCase()}`);
+  }
+  // Crawler sprema prvih 12 bajtova SHA-256. Isti otisak vrijedi i nakon selidbe domene.
+  if (sha && /^[a-f0-9]{24}$/i.test(sha)) izlaz.push(`sha:${sha.toLowerCase()}`);
+  return izlaz;
+}
+
+export function odziv(ogledni: readonly UzorakDokumenta[], nadeno: readonly (string | UzorakDokumenta)[]): { nadeno: number; propusteno: string[] } {
+  const poznati = new Set(nadeno.flatMap((d) => kljucevi(typeof d === 'string' ? { url: d } : d)));
+  const propusteno = ogledni.filter((d) => !kljucevi(d).some((k) => poznati.has(k))).map((d) => d.url);
   return { nadeno: ogledni.length - propusteno.length, propusteno };
 }
