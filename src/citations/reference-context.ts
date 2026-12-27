@@ -6,7 +6,15 @@ type Citation = {author:string;year:string;raw:string;p:number;kind:string};
 // A statute has an identifying title and gazette issue(s), not a personal author.
 // Do not infer publication dates from the last two digits of an issue.
 export function isGazetteStatute(text:string) {
-  return /^(?:\d+[.)]\s+)?Zakon o [\p{L}][\p{L}\s-]{2,150}[.,]\s*(?:Narodne novine|NN),?\s+(?:br\.\s*)?[1-9]\d{0,2}\/(?:\d{2}|(?:19|20)\d{2})(?:,\s*[1-9]\d{0,2}\/(?:\d{2}|(?:19|20)\d{2}))*(?:\s+i\s+[1-9]\d{0,2}\/(?:\d{2}|(?:19|20)\d{2}))?\.?$/iu.test(text.trim());
+  const entry=text.trim().replace(/^(?:\[\d+\]|\d+[.)])\s+/u,'');
+  const gazette=/[.,]\s*(?:Narodne novine|NN)(?:\s+[–-]\s+Međunarodni ugovori)?,?\s+(?:br\.\s*)?/iu.exec(entry);
+  if(!gazette) return false;
+  const title=entry.slice(0,gazette.index);
+  const issues=entry.slice(gazette.index+gazette[0].length);
+  const validTitle=/^(?:Zakon o |Uredba o |Odluka o |Pravilnik o |Konvencija o |Europska konvencija za |Strategija |Hrvatski standardi |Ustav )\p{L}[\p{L}\s-]{2,150}$/iu.test(title)
+    || /^\p{L}{3,30} zakon$/iu.test(title)
+    || /^(?:Ministarstvo [\p{L} -]{3,110}\. )?Tehnički propis za \p{L}[\p{L} -]{2,100}$/iu.test(title);
+  return validTitle && /^[1-9]\d{0,2}\/(?:\d{2}|(?:19|20)\d{2})(?:,\s*[1-9]\d{0,2}\/(?:\d{2}|(?:19|20)\d{2}))*(?:\s+i\s+[1-9]\d{0,2}\/(?:\d{2}|(?:19|20)\d{2}))?\.?$/u.test(issues);
 }
 
 // Confirm ambiguous narrative forms against the document's own bibliography.
@@ -113,6 +121,13 @@ export function contextualCitations(paragraphs:{text:string}[], refs:Entry[], or
       if(seen.has(key))return;
       seen.add(key);
       result.push({author:r.author,year:r.year,p:i+1,kind:'narrative',raw});
+    }
+    // Prihvati točnu oznaku u jednom od dvaju oblika samo uz jedinstveni zapis.
+    for(const m of text.matchAll(/(?<![\p{L}\d])Direktiv(?:a|u|i|e|om)\s+(\(EU\)\s+)?((?:19|20)\d\d)\/([1-9]\d{0,5})(\/EU)?(?![\p{L}\d/])/gu)){
+      if(Boolean(m[1])===Boolean(m[4])) continue;
+      const directive='Direktiva '+(m[1]?'(EU) ':'')+m[2]+'/'+m[3]+(m[4]??'');
+      const matches=(years.get(m[2])??[]).filter(r=>r.text.startsWith(directive+' '));
+      if(matches.length===1) add(matches[0],m[0]);
     }
     for(const m of text.matchAll(/\bUredb(?:a|u|i|e|om)\s+\(EU\)\s+((?:19|20)\d\d)\/(\d{1,6})\b/gu)){
       const id='Regulation (EU) '+m[1]+'/'+m[2];
