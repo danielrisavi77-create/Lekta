@@ -4,7 +4,10 @@
  */
 import { detectTitleWorkTypeMarker } from '../report/work-title';
 import { els, first, textOf } from '../utils/helpers';
+import { WORLD_CATALOG } from '../catalog/svijet-catalog';
+import { WORLD_DEPARTMENT_REGISTRY } from '../profiles/department-registry';
 import { detectContextFromText, type DetectedContext, type DetectUnit } from './profile-detect';
+import { detectDepartment, detectWorldCover } from './world-cover';
 
 export interface CoverReading {
   readonly ctx: DetectedContext | null;
@@ -16,8 +19,16 @@ export interface CoverReading {
 /** Odlomci ostaju u zasebnim redcima, a naslov iz svojstava datoteke je zaseban redak. */
 export function readCover(units: DetectUnit[], paragraphs: readonly string[], coreTitle: string): CoverReading {
   const text = [...paragraphs, coreTitle.trim()].filter(Boolean).join('\n');
+  const ctx = detectContextFromText(units, text);
+  // Hrvatsko prepoznavanje ide prvo i ostaje jace; druga zemlja se pita kad ono nema siguran nalaz.
+  const world = !ctx || ctx.unitAssumed ? detectWorldCover(WORLD_CATALOG, text, detectTitleWorkTypeMarker) : null;
+  if (world) {
+    const own = WORLD_DEPARTMENT_REGISTRY.filter((d) => d.unitId === world.unitId);
+    const departmentId = detectDepartment(own, text);
+    return { ctx: departmentId ? { ...world, departmentId } : world, work: world.workType ?? '', university: true };
+  }
   return {
-    ctx: detectContextFromText(units, text),
+    ctx,
     work: detectTitleWorkTypeMarker(text) ?? '',
     university: /u[cč]ili[sš]t|univer[sz]it/i.test(text.normalize('NFC')),
   };
