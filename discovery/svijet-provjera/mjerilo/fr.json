@@ -1,0 +1,322 @@
+{
+ "zemlja": "FR",
+ "fakulteti": [
+  {
+   "id": "fr-lille-psysef",
+   "naziv": "Faculté de psychologie, des sciences de l’éducation et de la formation PSYSEF",
+   "sveuciliste": "Université de Lille",
+   "web": "https://psysef.univ-lille.fr/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Zajednički postupak pripreme obrane i tiska disertacije u Lilleu ne potvrđuje dvije stavke oblikovanja.",
+   "upute": [
+    {
+     "url": "https://doctorat.univ-lille.fr/preparation-de-la-soutenance/",
+     "sha": "8e1d8b0488b0ea66cbd98660",
+     "vrsta": "doktorski",
+     "oblikovanje": false,
+     "nacin": "web",
+     "nadjenoNa": "https://doctorat.univ-lille.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-nantes-lettres",
+   "naziv": "Lettres et langages",
+   "sveuciliste": "Nantes Université",
+   "web": "https://lettreslangages.univ-nantes.fr/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Zajedničke upute za doktorat Sveučilišta u Nantesu. Izgled omota je zadan, a engleski sažetak ograničen na 1700 znakova s razmacima.",
+   "upute": [
+    {
+     "url": "https://www.univ-nantes.fr/medias/fichier/2023-couverture-infos-obligatoires_1673947965691-pdf?ID_FICHE=1488804&INLINE=FALSE",
+     "sha": "d65d3d76f5c3f8c9239c9845",
+     "vrsta": "doktorski",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.univ-nantes.fr/recherche-et-innovation/doctorat/formulaires-lies-a-la-these-de-doctorat"
+    }
+   ]
+  },
+  {
+   "id": "fr-lille-ufr3s",
+   "naziv": "UFR des sciences de santé et du sport UFR3S",
+   "sveuciliste": "Université de Lille",
+   "web": "https://ufr3s.univ-lille.fr/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Zajednički postupak pripreme obrane i tiska disertacije u Lilleu ne potvrđuje dvije stavke oblikovanja. Posebne upute za stručni doktorat iz farmacije određuju bočne margine od 2,5 cm i prored do 1,5.",
+   "upute": [
+    {
+     "url": "https://doctorat.univ-lille.fr/preparation-de-la-soutenance/",
+     "sha": "8e1d8b0488b0ea66cbd98660",
+     "vrsta": "doktorski",
+     "oblikovanje": false,
+     "nacin": "web",
+     "nadjenoNa": "https://doctorat.univ-lille.fr/"
+    },
+    {
+     "url": "https://ufr3s.univ-lille.fr/pharmacie/formation-initiale/etudes-pharmaceutiques/theses-et-memoires-dinternat/presentation-de-la-these",
+     "sha": "cd1e9e4757639e834b1a100e",
+     "vrsta": "doktorski",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://ufr3s.univ-lille.fr/pharmacie/formation-initiale/etudes-pharmaceutiques/theses-et-memoires-dinternat"
+    }
+   ]
+  },
+  {
+   "id": "fr-lille-fst",
+   "naziv": "Faculté des sciences et technologies FST",
+   "sveuciliste": "Université de Lille",
+   "web": "https://sciences-technologies.univ-lille.fr/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Zajednički postupak pripreme obrane i tiska disertacije u Lilleu ne potvrđuje dvije stavke oblikovanja.",
+   "upute": [
+    {
+     "url": "https://doctorat.univ-lille.fr/preparation-de-la-soutenance/",
+     "sha": "8e1d8b0488b0ea66cbd98660",
+     "vrsta": "doktorski",
+     "oblikovanje": false,
+     "nacin": "web",
+     "nadjenoNa": "https://doctorat.univ-lille.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-lyon2-tt",
+   "naziv": "UFR Temps et Territoires",
+   "sveuciliste": "Université Lumière Lyon 2",
+   "web": "https://tt.univ-lyon2.fr/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Doktorski postupak Lyon 2 traži francuski i engleski sažetak do tri četvrtine stranice s 5 do 10 ključnih riječi. Zasebne upute za neobvezni predložak uređuju naslovnicu te položaj opisa slike i izvora.",
+   "upute": [
+    {
+     "url": "https://www.univ-lyon2.fr/medias/fichier/procedure-doctorat-3-soutenir-sa-these-v9_1794842658632-pdf?ID_FICHE=10655&INLINE=FALSE",
+     "sha": "35c2741264164c6d03384199",
+     "vrsta": "doktorski",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.univ-lyon2.fr/recherche/doctorat/la-soutenance-1"
+    },
+    {
+     "url": "https://bu.univ-lyon2.fr/medias/fichier/modelelyon2-word2010_1576771111425-pdf?INLINE=FALSE",
+     "sha": "33ac787ea7612c7c14e92c2e",
+     "vrsta": "doktorski",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://bu.univ-lyon2.fr/publications"
+    }
+   ]
+  },
+  {
+   "id": "fr-lille-fsjps",
+   "naziv": "Faculté des sciences juridiques, politiques et sociales FSJPS",
+   "sveuciliste": "Université de Lille",
+   "web": "https://droit.univ-lille.fr/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Zajednički postupak pripreme obrane i tiska disertacije u Lilleu ne potvrđuje dvije stavke oblikovanja.",
+   "upute": [
+    {
+     "url": "https://doctorat.univ-lille.fr/preparation-de-la-soutenance/",
+     "sha": "8e1d8b0488b0ea66cbd98660",
+     "vrsta": "doktorski",
+     "oblikovanje": false,
+     "nacin": "web",
+     "nadjenoNa": "https://doctorat.univ-lille.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-nantes-pharma",
+   "naziv": "Sciences pharmaceutiques et biologiques",
+   "sveuciliste": "Nantes Université",
+   "web": "https://pharmacie.univ-nantes.fr/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Zajedničke upute za doktorat Sveučilišta u Nantesu. Izgled omota je zadan, a engleski sažetak ograničen na 1700 znakova s razmacima. Upute za stručni rad iz farmacije vode na MADOC i nisu ocijenjene.",
+   "upute": [
+    {
+     "url": "https://www.univ-nantes.fr/medias/fichier/2023-couverture-infos-obligatoires_1673947965691-pdf?ID_FICHE=1488804&INLINE=FALSE",
+     "sha": "d65d3d76f5c3f8c9239c9845",
+     "vrsta": "doktorski",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.univ-nantes.fr/recherche-et-innovation/doctorat/formulaires-lies-a-la-these-de-doctorat"
+    }
+   ]
+  },
+  {
+   "id": "fr-nantes-psycho",
+   "naziv": "Psychologie",
+   "sveuciliste": "Nantes Université",
+   "web": "https://psychologie.univ-nantes.fr/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Zajedničke upute za doktorat Sveučilišta u Nantesu. Izgled omota je zadan, a engleski sažetak ograničen na 1700 znakova s razmacima.",
+   "upute": [
+    {
+     "url": "https://www.univ-nantes.fr/medias/fichier/2023-couverture-infos-obligatoires_1673947965691-pdf?ID_FICHE=1488804&INLINE=FALSE",
+     "sha": "d65d3d76f5c3f8c9239c9845",
+     "vrsta": "doktorski",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.univ-nantes.fr/recherche-et-innovation/doctorat/formulaires-lies-a-la-these-de-doctorat"
+    }
+   ]
+  },
+  {
+   "id": "fr-nantes-sciences",
+   "naziv": "Sciences et techniques",
+   "sveuciliste": "Nantes Université",
+   "web": "https://sciences-techniques.univ-nantes.fr/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Zajedničke upute za doktorat Sveučilišta u Nantesu. Izgled omota je zadan, a engleski sažetak ograničen na 1700 znakova s razmacima.",
+   "upute": [
+    {
+     "url": "https://www.univ-nantes.fr/medias/fichier/2023-couverture-infos-obligatoires_1673947965691-pdf?ID_FICHE=1488804&INLINE=FALSE",
+     "sha": "d65d3d76f5c3f8c9239c9845",
+     "vrsta": "doktorski",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.univ-nantes.fr/recherche-et-innovation/doctorat/formulaires-lies-a-la-these-de-doctorat"
+    }
+   ]
+  },
+  {
+   "id": "fr-lyon2-assp",
+   "naziv": "UFR Anthropologie, Sociologie et Science Politique",
+   "sveuciliste": "Université Lumière Lyon 2",
+   "web": "https://assp.univ-lyon2.fr/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Doktorski postupak Lyon 2 traži francuski i engleski sažetak do tri četvrtine stranice s 5 do 10 ključnih riječi. Zasebne upute za neobvezni predložak uređuju naslovnicu te položaj opisa slike i izvora.",
+   "upute": [
+    {
+     "url": "https://www.univ-lyon2.fr/medias/fichier/procedure-doctorat-3-soutenir-sa-these-v9_1794842658632-pdf?ID_FICHE=10655&INLINE=FALSE",
+     "sha": "35c2741264164c6d03384199",
+     "vrsta": "doktorski",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.univ-lyon2.fr/recherche/doctorat/la-soutenance-1"
+    },
+    {
+     "url": "https://bu.univ-lyon2.fr/medias/fichier/modelelyon2-word2010_1576771111425-pdf?INLINE=FALSE",
+     "sha": "33ac787ea7612c7c14e92c2e",
+     "vrsta": "doktorski",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://bu.univ-lyon2.fr/publications"
+    }
+   ]
+  },
+  {
+   "id": "fr-lyon2-lesla",
+   "naziv": "UFR Lettres, Sciences du Langage et Arts",
+   "sveuciliste": "Université Lumière Lyon 2",
+   "web": "https://lesla.univ-lyon2.fr/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Doktorski postupak Lyon 2 traži francuski i engleski sažetak do tri četvrtine stranice s 5 do 10 ključnih riječi. Zasebne upute za neobvezni predložak uređuju naslovnicu te položaj opisa slike i izvora.",
+   "upute": [
+    {
+     "url": "https://www.univ-lyon2.fr/medias/fichier/procedure-doctorat-3-soutenir-sa-these-v9_1794842658632-pdf?ID_FICHE=10655&INLINE=FALSE",
+     "sha": "35c2741264164c6d03384199",
+     "vrsta": "doktorski",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.univ-lyon2.fr/recherche/doctorat/la-soutenance-1"
+    },
+    {
+     "url": "https://bu.univ-lyon2.fr/medias/fichier/modelelyon2-word2010_1576771111425-pdf?INLINE=FALSE",
+     "sha": "33ac787ea7612c7c14e92c2e",
+     "vrsta": "doktorski",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://bu.univ-lyon2.fr/publications"
+    }
+   ]
+  },
+  {
+   "id": "fr-nantes-flce",
+   "naziv": "Langues et Cultures Étrangères (FLCE)",
+   "sveuciliste": "Nantes Université",
+   "web": "https://flce.univ-nantes.fr/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Zajedničke upute za doktorat Sveučilišta u Nantesu. Izgled omota je zadan, a engleski sažetak ograničen na 1700 znakova s razmacima.",
+   "upute": [
+    {
+     "url": "https://www.univ-nantes.fr/medias/fichier/2023-couverture-infos-obligatoires_1673947965691-pdf?ID_FICHE=1488804&INLINE=FALSE",
+     "sha": "d65d3d76f5c3f8c9239c9845",
+     "vrsta": "doktorski",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.univ-nantes.fr/recherche-et-innovation/doctorat/formulaires-lies-a-la-these-de-doctorat"
+    }
+   ]
+  },
+  {
+   "id": "fr-nantes-histoire",
+   "naziv": "Histoire, Histoire de l'art et Archéologie",
+   "sveuciliste": "Nantes Université",
+   "web": "https://histoire.univ-nantes.fr/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Zajedničke upute za doktorat Sveučilišta u Nantesu. Izgled omota je zadan, a engleski sažetak ograničen na 1700 znakova s razmacima.",
+   "upute": [
+    {
+     "url": "https://www.univ-nantes.fr/medias/fichier/2023-couverture-infos-obligatoires_1673947965691-pdf?ID_FICHE=1488804&INLINE=FALSE",
+     "sha": "d65d3d76f5c3f8c9239c9845",
+     "vrsta": "doktorski",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.univ-nantes.fr/recherche-et-innovation/doctorat/formulaires-lies-a-la-these-de-doctorat"
+    }
+   ]
+  },
+  {
+   "id": "fr-lille-fasest",
+   "naziv": "Faculté des sciences économiques, sociales et des territoires FASEST",
+   "sveuciliste": "Université de Lille",
+   "web": "https://fasest.univ-lille.fr/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Zajednički postupak pripreme obrane i tiska disertacije u Lilleu ne potvrđuje dvije stavke oblikovanja.",
+   "upute": [
+    {
+     "url": "https://doctorat.univ-lille.fr/preparation-de-la-soutenance/",
+     "sha": "8e1d8b0488b0ea66cbd98660",
+     "vrsta": "doktorski",
+     "oblikovanje": false,
+     "nacin": "web",
+     "nadjenoNa": "https://doctorat.univ-lille.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-nantes-med",
+   "naziv": "Médecine et techniques médicales",
+   "sveuciliste": "Nantes Université",
+   "web": "https://medecine.univ-nantes.fr/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Zajedničke upute za doktorat Sveučilišta u Nantesu. Izgled omota je zadan, a engleski sažetak ograničen na 1700 znakova s razmacima.",
+   "upute": [
+    {
+     "url": "https://www.univ-nantes.fr/medias/fichier/2023-couverture-infos-obligatoires_1673947965691-pdf?ID_FICHE=1488804&INLINE=FALSE",
+     "sha": "d65d3d76f5c3f8c9239c9845",
+     "vrsta": "doktorski",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.univ-nantes.fr/recherche-et-innovation/doctorat/formulaires-lies-a-la-these-de-doctorat"
+    }
+   ]
+  }
+ ]
+}
