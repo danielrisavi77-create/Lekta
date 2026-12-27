@@ -95,6 +95,17 @@ pub fn docx(b: &[u8]) -> Option<String> {
     Some(out)
 }
 
+/// Sto predlozak rada u Wordu propisuje postavkama umjesto recenicom, rijecima iz `oblik.json`. Vrijedi samo za dokument
+/// sa sadrzajem (`TOC`): obrazac i naslovnica takodjer imaju font i margine, ali nisu predlozak cijelog rada.
+pub fn oblik_predloska(b: &[u8]) -> String {
+    let Ok(mut a) = zip::ZipArchive::new(std::io::Cursor::new(b)) else { return String::new() };
+    let mut dio = |ime: &str| { let mut x = String::new(); if let Ok(f) = a.by_name(ime) { let _ = f.take(30_000_000).read_to_string(&mut x); } x };
+    let (rad, stilovi) = (dio("word/document.xml"), dio("word/styles.xml"));
+    if !rad.contains("TOC \\") && !rad.contains("\"Table of Contents\"") { return String::new() }
+    let ima = |x: &str| rad.contains(x) || stilovi.contains(x);
+    [("<w:rFonts", " font "), ("w:line=\"", " prored "), ("<w:pgMar", " margin ")].iter().filter(|(x, _)| ima(x)).map(|(_, r)| *r).collect()
+}
+
 /// Stari `.doc`: citljivi nizovi, jednobajtni ili UTF-16. Dovoljno za presudu, nije vjeran prijepis.
 pub fn doc(b: &[u8]) -> String {
     let slovo = |c: char| c.is_alphanumeric() && matches!(c as u32, 0..0x530 | 0x3040..0xA000 | 0xAC00..0xD7A4) || matches!(c, '\u{3000}'..='\u{3002}' | '\u{FF00}'..='\u{FF5E}') || c.is_ascii_punctuation() || c == ' ';
@@ -158,6 +169,18 @@ mod tests {
         for (ime, sadrzaj) in [("Upute/upute.pdf", "%PDF-1"), ("slika.png", "x"), ("__MACOSX/upute.pdf", "y")] { z.start_file(ime, zip::write::SimpleFileOptions::default()).unwrap(); z.write_all(sadrzaj.as_bytes()).unwrap(); }
         assert_eq!(paket(&z.finish().unwrap().into_inner()), [b"%PDF-1".to_vec()]);
         assert!(paket(b"PK\x03\x04 pokvareno").is_empty());
+    }
+    #[test]
+    fn predlozak_propisuje_postavkama() {
+        use std::io::Write;
+        let word = |rad: &str| {
+            let mut z = zip::ZipWriter::new(std::io::Cursor::new(vec![]));
+            for (ime, x) in [("word/document.xml", rad), ("word/styles.xml", r#"<w:rFonts w:ascii="Arial"/><w:spacing w:line="360"/>"#)] { z.start_file(ime, zip::write::SimpleFileOptions::default()).unwrap(); z.write_all(x.as_bytes()).unwrap(); }
+            z.finish().unwrap().into_inner()
+        };
+        assert_eq!(oblik_predloska(&word(r#"<w:instrText> TOC \o "1-3" </w:instrText><w:pgMar w:top="1418"/>"#)), " font  prored  margin ");
+        assert_eq!(oblik_predloska(&word(r#"<w:pgMar w:top="1418"/>"#)), "", "naslovnica i obrazac nemaju sadrzaj");
+        assert_eq!(oblik_predloska(b"%PDF"), "");
     }
     #[test]
     fn html_mapa_i_kodna_stranica() {

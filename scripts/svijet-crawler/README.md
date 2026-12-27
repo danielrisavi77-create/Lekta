@@ -68,6 +68,11 @@ Web slozen u pregledniku (Vue i slicno) nema sve poveznice u HTML-u: izbornik se
 `slug`), ali samo u obliku adrese koji ista stranica vec koristi. ZIP se otvara samo kad mu naziv jasno kaze da je
 uputa za rad, i cita se najvise 12 dokumenata iz njega.
 
+Predlozak rada u Wordu oblik propisuje postavkama, a ne recenicama. Kad naziv kaze da je predlozak (`predlozak` u
+`rjecnik.json`, svih 18 jezika) i dokument ima sadrzaj (`TOC`), font, prored i margine citaju se iz njegovih stilova.
+Prazan odgovor s kodom 200 biljezi se kao `prazan odgovor`: ustanova je vjerojatno na novoj adresi. Stranice koje se
+ponavljaju za svaku godinu (`?ak=2023`) citaju se zadnje.
+
 Kad poveznica na uputu vodi na stranicu, cita se i dokument umetnut u nju te gumb za preuzimanje bez nastavka datoteke.
 
 ## Proba 26. 12. 2026.

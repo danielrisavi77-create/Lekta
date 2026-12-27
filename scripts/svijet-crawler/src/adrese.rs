@@ -46,6 +46,9 @@ pub fn preskoci_host(host: &str) -> bool {
 
 const PRESKOCI: [&str; 25] = ["jpg", "jpeg", "png", "gif", "svg", "webp", "ico", "css", "js", "mp3", "mp4", "avi", "mov", "rar", "7z", "exe", "xls", "xlsx", "ppt", "pptx", "csv", "ics", "rss", "xml", "json"];
 
+/// Ista stranica za svaku godinu (`nastavni_plan?ak=2023`) trosi zahtjeve koje trebaju stranice s uputama.
+fn godina(v: &str) -> bool { v.len() >= 4 && v.split(['-', '/', '_']).all(|x| matches!(x.len(), 2 | 4) && x.bytes().all(|c| c.is_ascii_digit())) && v.get(..4).and_then(|x| x.parse::<u32>().ok()).is_some_and(|x| (1990..2100).contains(&x)) }
+
 pub fn nastavak(url: &Url) -> String {
     let ime = url.path().rsplit('/').next().unwrap_or("");
     ime.rsplit_once('.').map(|(_, n)| n.to_ascii_lowercase()).filter(|n| n.len() <= 5).unwrap_or_default()
@@ -69,7 +72,7 @@ pub fn sporedna(url: &Url, jezik: &str) -> bool {
     // Srodni jezici u BiH, Srbiji i Crnoj Gori cesto su ravnopravne inacice, a ne prijevod.
     let nas = |x: &str| x.get(..2) == glavni.get(..2) || jezik.split(',').any(|j| j == x) || matches!(glavni, "bs" | "sr" | "cnr") && matches!(x, "bs" | "sr" | "hr" | "cnr" | "me");
     !glavni.is_empty() && url.path_segments().and_then(|mut p| p.next()).is_some_and(|x| PRIJEVODI.contains(&x) && !nas(x))
-        || url.query_pairs().any(|(k, v)| matches!(&*k, "page" | "paged" | "stranica") && v.parse::<u32>().is_ok() || k.contains('['))
+        || url.query_pairs().any(|(k, v)| matches!(&*k, "page" | "paged" | "stranica") && v.parse::<u32>().is_ok() || k.contains('[') || godina(&v))
 }
 
 /// Zbirka dokumenata iste ustanove na drugoj domeni (`foi.unizg.hr/hr/dokumenti` vodi na `dokumenti.foi.hr`): isto
@@ -135,6 +138,7 @@ mod tests {
         assert_eq!(domena("law.ox.ac.uk"), Some("ox.ac.uk"));
         for (u, da) in [("https://d.hr/document/download/226", true), ("https://d.hr/downloads", false)] { assert_eq!(preuzimanje(&Url::parse(u).unwrap()), da, "{u}") }
         assert!(sporedna(&Url::parse("https://d.hr/document/?c%5B0%5D=21&f=").unwrap(), "hr") && !sporedna(&Url::parse("https://d.hr/document/?f=").unwrap(), "hr"));
+        for (u, x) in [("?ak=2023", true), ("?year=2025-2026", true), ("?god=2025/26", true), ("?id=20231", false), ("?id=1204", false), ("?alias=diplomski_ispiti", false)] { assert_eq!(sporedna(&Url::parse(&format!("https://f.hr/plan{u}")).unwrap(), "hr"), x, "{u}") }
         for (u, da) in [("https://gf.unsa.ba/", true), ("https://gf.unsa.ba", true), ("https://gf.unsa.ba/studij", false), ("https://gf.unsa.ba/?p=1", false)] { assert_eq!(naslovnica(&Url::parse(u).unwrap()), da, "{u}") }
         for (h, w) in [("www.grf.unizg.hr", "grf.unizg.hr"), ("www.unizg.hr", "unizg.hr"), ("web.kifst.unist.hr", "kifst.unist.hr"), ("www2.scpo.si", "scpo.si"), ("en.kg.ac.rs", "kg.ac.rs"), ("www.hr", "www.hr"), ("127.0.0.1", "127.0.0.1")] { assert_eq!(svoj(h), w) }
         assert!(na_webu("mapmf.pmf.unizg.hr", "pmf.unizg.hr") && !na_webu("kbf.unizg.hr", "grf.unizg.hr") && !na_webu("xgrf.unizg.hr", "grf.unizg.hr") && na_webu("kbf.unizg.hr", "unizg.hr"));
