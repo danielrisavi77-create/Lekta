@@ -225,6 +225,7 @@ import * as bibliographyStructureModul from '../src/analysis/bibliography-struct
 import * as brojModul from '../src/scoring/broj';
 import * as authorYearModul from '../src/citations/author-year';
 import * as parseReferenceModul from '../src/citations/parse-reference';
+import * as zapisDatumiModul from '../src/citations/zapis-datumi';
 import * as helpersModul from '../src/utils/helpers';
 import * as repairOutcomeModul from '../src/repair/repair-outcome';
 import * as checkIdRegistryModul from '../src/scoring/check-id-registry';
@@ -1283,6 +1284,7 @@ const z36Autoritet = (od?: string, u?: string) => z36Izvrsi('src/repair/param-au
 const z36Literatura = (od?: string, u?: string) => z36Izvrsi('src/analysis/bibliography-structure.ts', {
   '../citations/author-year.ts': authorYearModul,
   '../citations/parse-reference.ts': parseReferenceModul,
+  '../citations/zapis-datumi.ts': zapisDatumiModul,
   '../utils/helpers.ts': helpersModul,
   '../scoring/broj.ts': brojModul,
 }, od, u).analyzeBibliographyStructure as typeof bibliographyStructureModul.analyzeBibliographyStructure;
@@ -1291,6 +1293,7 @@ const z36Literatura = (od?: string, u?: string) => z36Izvrsi('src/analysis/bibli
 const z36Oznake = (od?: string, u?: string) => z36Izvrsi('src/analysis/bibliography-structure.ts', {
   '../citations/author-year.ts': authorYearModul,
   '../citations/parse-reference.ts': parseReferenceModul,
+  '../citations/zapis-datumi.ts': zapisDatumiModul,
   '../utils/helpers.ts': helpersModul,
   '../scoring/broj.ts': brojModul,
 }, od, u).unfilledTemplateLabels as typeof bibliographyStructureModul.unfilledTemplateLabels;

@@ -29,13 +29,13 @@ export function serverRepairRequest(
 interface RepairReference { title: string; year: number | null; raw: string }
 
 export async function repairReferencesFrom(r: { details?: { references?: Array<{ raw?: unknown; year?: unknown } | null> } }): Promise<RepairReference[]> {
-  const { parseReference } = await import('../citations/parse-reference');
+  const [{ parseReference }, { godinaIzvanPristupa }] = await Promise.all([import('../citations/parse-reference'), import('../citations/zapis-datumi')]);
   return (r.details?.references || [])
     .flatMap((x) => {
       const raw = x?.raw ? String(x.raw) : '';
       if (!x || !raw.trim()) return [];
       const f = parseReference(raw, 'auto').fields;
-      const year = Number(f.year ?? x.year);
+      const year = Number(f.year || godinaIzvanPristupa(raw, x.year) || NaN);
       const title = String(f.title || '').trim();
       return title ? [{ title, year: Number.isFinite(year) ? year : null, raw }] : [];
     })
