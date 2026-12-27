@@ -2,7 +2,7 @@
 
 > Profili bez ijednog stvarnog DOCX uzorka za real-corpus testiranje, rangirani silazno po broju ponudjenih repair opcija (offeredOptionCount) - gdje bi sljedeci stvarni uzorak najvise vrijedio. Izvor: docs/generated/faculty-matrix.json (`npm run repair-faculty-matrix`).
 
-Ukupno profila bez uzorka: **507/512**.
+Ukupno profila bez uzorka: **719/724**.
 
 ## Akademija dramske umjetnosti (adu)
 
@@ -884,6 +884,536 @@ Ukupno profila bez uzorka: **507/512**.
 ## Agromediteranski fakultet (agromed)
 
 - **agromed-zavrsni** — 0 ponudjenih opcija
+
+## ba-banja-luka-college-sve (ba-banja-luka-college-sve)
+
+- **ba-banja-luka-college-sve-diplomski** — 0 ponudjenih opcija
+
+## ba-evropski-univerzitet-kallos-tuzla-ef (ba-evropski-univerzitet-kallos-tuzla-ef)
+
+- **ba-evropski-univerzitet-kallos-tuzla-ef-seminarski** — 0 ponudjenih opcija
+
+## ba-evropski-univerzitet-kallos-tuzla-fpn (ba-evropski-univerzitet-kallos-tuzla-fpn)
+
+- **ba-evropski-univerzitet-kallos-tuzla-fpn-seminarski** — 0 ponudjenih opcija
+
+## ba-evropski-univerzitet-kallos-tuzla-fzn (ba-evropski-univerzitet-kallos-tuzla-fzn)
+
+- **ba-evropski-univerzitet-kallos-tuzla-fzn-seminarski** — 0 ponudjenih opcija
+
+## ba-evropski-univerzitet-kallos-tuzla-mf (ba-evropski-univerzitet-kallos-tuzla-mf)
+
+- **ba-evropski-univerzitet-kallos-tuzla-mf-seminarski** — 0 ponudjenih opcija
+
+## ba-evropski-univerzitet-kallos-tuzla-pdf (ba-evropski-univerzitet-kallos-tuzla-pdf)
+
+- **ba-evropski-univerzitet-kallos-tuzla-pdf-seminarski** — 0 ponudjenih opcija
+
+## ba-evropski-univerzitet-kallos-tuzla-pf (ba-evropski-univerzitet-kallos-tuzla-pf)
+
+- **ba-evropski-univerzitet-kallos-tuzla-pf-seminarski** — 0 ponudjenih opcija
+
+## ba-evropski-univerzitet-kallos-tuzla-sve (ba-evropski-univerzitet-kallos-tuzla-sve)
+
+- **ba-evropski-univerzitet-kallos-tuzla-sve-seminarski** — 0 ponudjenih opcija
+
+## ba-evropski-univerzitet-kallos-tuzla-tf (ba-evropski-univerzitet-kallos-tuzla-tf)
+
+- **ba-evropski-univerzitet-kallos-tuzla-tf-seminarski** — 0 ponudjenih opcija
+
+## ba-internacionalni-univerzitet-u-sarajevu-fass (ba-internacionalni-univerzitet-u-sarajevu-fass)
+
+- **ba-internacionalni-univerzitet-u-sarajevu-fass-diplomski** — 0 ponudjenih opcija
+- **ba-internacionalni-univerzitet-u-sarajevu-fass-doktorski** — 0 ponudjenih opcija
+
+## ba-internacionalni-univerzitet-u-sarajevu-fba (ba-internacionalni-univerzitet-u-sarajevu-fba)
+
+- **ba-internacionalni-univerzitet-u-sarajevu-fba-diplomski** — 0 ponudjenih opcija
+- **ba-internacionalni-univerzitet-u-sarajevu-fba-doktorski** — 0 ponudjenih opcija
+- **ba-internacionalni-univerzitet-u-sarajevu-fba-zavrsni** — 0 ponudjenih opcija
+
+## ba-internacionalni-univerzitet-u-sarajevu-fedu (ba-internacionalni-univerzitet-u-sarajevu-fedu)
+
+- **ba-internacionalni-univerzitet-u-sarajevu-fedu-diplomski** — 0 ponudjenih opcija
+- **ba-internacionalni-univerzitet-u-sarajevu-fedu-doktorski** — 0 ponudjenih opcija
+
+## ba-internacionalni-univerzitet-u-sarajevu-fens (ba-internacionalni-univerzitet-u-sarajevu-fens)
+
+- **ba-internacionalni-univerzitet-u-sarajevu-fens-diplomski** — 0 ponudjenih opcija
+- **ba-internacionalni-univerzitet-u-sarajevu-fens-doktorski** — 0 ponudjenih opcija
+- **ba-internacionalni-univerzitet-u-sarajevu-fens-zavrsni** — 0 ponudjenih opcija
+
+## ba-internacionalni-univerzitet-u-sarajevu-flw (ba-internacionalni-univerzitet-u-sarajevu-flw)
+
+- **ba-internacionalni-univerzitet-u-sarajevu-flw-diplomski** — 0 ponudjenih opcija
+- **ba-internacionalni-univerzitet-u-sarajevu-flw-doktorski** — 0 ponudjenih opcija
+
+## ba-internacionalni-univerzitet-u-sarajevu-fms (ba-internacionalni-univerzitet-u-sarajevu-fms)
+
+- **ba-internacionalni-univerzitet-u-sarajevu-fms-diplomski** — 0 ponudjenih opcija
+- **ba-internacionalni-univerzitet-u-sarajevu-fms-doktorski** — 0 ponudjenih opcija
+
+## ba-ipi-sve (ba-ipi-sve)
+
+- **ba-ipi-sve-zavrsni** — 0 ponudjenih opcija
+
+## ba-ius-sve (ba-ius-sve)
+
+- **ba-ius-sve-diplomski** — 0 ponudjenih opcija
+- **ba-ius-sve-doktorski** — 0 ponudjenih opcija
+
+## ba-slobomir-p-univerzitet-au (ba-slobomir-p-univerzitet-au)
+
+- **ba-slobomir-p-univerzitet-au-diplomski** — 0 ponudjenih opcija
+- **ba-slobomir-p-univerzitet-au-zavrsni** — 0 ponudjenih opcija
+
+## ba-slobomir-p-univerzitet-fbz (ba-slobomir-p-univerzitet-fbz)
+
+- **ba-slobomir-p-univerzitet-fbz-diplomski** — 0 ponudjenih opcija
+- **ba-slobomir-p-univerzitet-fbz-seminarski** — 0 ponudjenih opcija
+- **ba-slobomir-p-univerzitet-fbz-zavrsni** — 0 ponudjenih opcija
+
+## ba-slobomir-p-univerzitet-fem (ba-slobomir-p-univerzitet-fem)
+
+- **ba-slobomir-p-univerzitet-fem-diplomski** — 0 ponudjenih opcija
+- **ba-slobomir-p-univerzitet-fem-zavrsni** — 0 ponudjenih opcija
+
+## ba-slobomir-p-univerzitet-ff (ba-slobomir-p-univerzitet-ff)
+
+- **ba-slobomir-p-univerzitet-ff-diplomski** — 0 ponudjenih opcija
+- **ba-slobomir-p-univerzitet-ff-zavrsni** — 0 ponudjenih opcija
+
+## ba-slobomir-p-univerzitet-fit (ba-slobomir-p-univerzitet-fit)
+
+- **ba-slobomir-p-univerzitet-fit-diplomski** — 0 ponudjenih opcija
+- **ba-slobomir-p-univerzitet-fit-zavrsni** — 0 ponudjenih opcija
+
+## ba-slobomir-p-univerzitet-pa (ba-slobomir-p-univerzitet-pa)
+
+- **ba-slobomir-p-univerzitet-pa-diplomski** — 0 ponudjenih opcija
+- **ba-slobomir-p-univerzitet-pa-zavrsni** — 0 ponudjenih opcija
+
+## ba-slobomir-p-univerzitet-pf (ba-slobomir-p-univerzitet-pf)
+
+- **ba-slobomir-p-univerzitet-pf-diplomski** — 0 ponudjenih opcija
+- **ba-slobomir-p-univerzitet-pf-zavrsni** — 0 ponudjenih opcija
+
+## ba-slobomir-p-univerzitet-sve (ba-slobomir-p-univerzitet-sve)
+
+- **ba-slobomir-p-univerzitet-sve-diplomski** — 0 ponudjenih opcija
+- **ba-slobomir-p-univerzitet-sve-zavrsni** — 0 ponudjenih opcija
+
+## ba-sum-alu (ba-sum-alu)
+
+- **ba-sum-alu-diplomski** — 0 ponudjenih opcija
+- **ba-sum-alu-zavrsni** — 0 ponudjenih opcija
+
+## ba-sum-aptf (ba-sum-aptf)
+
+- **ba-sum-aptf-diplomski** — 0 ponudjenih opcija
+- **ba-sum-aptf-doktorski** — 0 ponudjenih opcija
+- **ba-sum-aptf-zavrsni** — 0 ponudjenih opcija
+
+## ba-sum-ef (ba-sum-ef)
+
+- **ba-sum-ef-doktorski** — 0 ponudjenih opcija
+
+## ba-sum-farf (ba-sum-farf)
+
+- **ba-sum-farf-diplomski** — 0 ponudjenih opcija
+- **ba-sum-farf-zavrsni** — 0 ponudjenih opcija
+
+## ba-sum-ff (ba-sum-ff)
+
+- **ba-sum-ff-diplomski** — 0 ponudjenih opcija
+- **ba-sum-ff-doktorski** — 0 ponudjenih opcija
+- **ba-sum-ff-zavrsni** — 0 ponudjenih opcija
+
+## ba-sum-fzs (ba-sum-fzs)
+
+- **ba-sum-fzs-diplomski** — 0 ponudjenih opcija
+- **ba-sum-fzs-doktorski** — 0 ponudjenih opcija
+- **ba-sum-fzs-seminarski** — 0 ponudjenih opcija
+- **ba-sum-fzs-zavrsni** — 0 ponudjenih opcija
+
+## ba-sum-mef (ba-sum-mef)
+
+- **ba-sum-mef-diplomski** — 0 ponudjenih opcija
+- **ba-sum-mef-doktorski** — 0 ponudjenih opcija
+
+## ba-ubn-sve (ba-ubn-sve)
+
+- **ba-ubn-sve-seminarski** — 0 ponudjenih opcija
+- **ba-ubn-sve-zavrsni** — 0 ponudjenih opcija
+
+## ba-ues-ekofis (ba-ues-ekofis)
+
+- **ba-ues-ekofis-diplomski** — 0 ponudjenih opcija
+- **ba-ues-ekofis-doktorski** — 0 ponudjenih opcija
+- **ba-ues-ekofis-zavrsni** — 0 ponudjenih opcija
+
+## ba-ues-ffvis (ba-ues-ffvis)
+
+- **ba-ues-ffvis-doktorski** — 0 ponudjenih opcija
+
+## ba-ues-fpm (ba-ues-fpm)
+
+- **ba-ues-fpm-zavrsni** — 0 ponudjenih opcija
+
+## ba-ues-maf (ba-ues-maf)
+
+- **ba-ues-maf-zavrsni** — 0 ponudjenih opcija
+
+## ba-ues-mef (ba-ues-mef)
+
+- **ba-ues-mef-diplomski** — 0 ponudjenih opcija
+- **ba-ues-mef-doktorski** — 0 ponudjenih opcija
+
+## ba-ues-pfb (ba-ues-pfb)
+
+- **ba-ues-pfb-diplomski** — 0 ponudjenih opcija
+
+## ba-ues-tfzv (ba-ues-tfzv)
+
+- **ba-ues-tfzv-doktorski** — 0 ponudjenih opcija
+
+## ba-unibl-aggf (ba-unibl-aggf)
+
+- **ba-unibl-aggf-diplomski** — 0 ponudjenih opcija
+- **ba-unibl-aggf-doktorski** — 0 ponudjenih opcija
+
+## ba-unibl-agro (ba-unibl-agro)
+
+- **ba-unibl-agro-diplomski** — 0 ponudjenih opcija
+- **ba-unibl-agro-doktorski** — 0 ponudjenih opcija
+
+## ba-unibl-au (ba-unibl-au)
+
+- **ba-unibl-au-diplomski** — 0 ponudjenih opcija
+- **ba-unibl-au-doktorski** — 0 ponudjenih opcija
+
+## ba-unibl-ef (ba-unibl-ef)
+
+- **ba-unibl-ef-diplomski** — 0 ponudjenih opcija
+- **ba-unibl-ef-doktorski** — 0 ponudjenih opcija
+
+## ba-unibl-etf (ba-unibl-etf)
+
+- **ba-unibl-etf-diplomski** — 0 ponudjenih opcija
+- **ba-unibl-etf-doktorski** — 0 ponudjenih opcija
+
+## ba-unibl-fbn (ba-unibl-fbn)
+
+- **ba-unibl-fbn-diplomski** — 0 ponudjenih opcija
+- **ba-unibl-fbn-doktorski** — 0 ponudjenih opcija
+- **ba-unibl-fbn-zavrsni** — 0 ponudjenih opcija
+
+## ba-unibl-ff (ba-unibl-ff)
+
+- **ba-unibl-ff-diplomski** — 0 ponudjenih opcija
+- **ba-unibl-ff-doktorski** — 0 ponudjenih opcija
+
+## ba-unibl-ffvs (ba-unibl-ffvs)
+
+- **ba-unibl-ffvs-diplomski** — 0 ponudjenih opcija
+- **ba-unibl-ffvs-doktorski** — 0 ponudjenih opcija
+
+## ba-unibl-flf (ba-unibl-flf)
+
+- **ba-unibl-flf-diplomski** — 0 ponudjenih opcija
+- **ba-unibl-flf-doktorski** — 0 ponudjenih opcija
+- **ba-unibl-flf-zavrsni** — 0 ponudjenih opcija
+
+## ba-unibl-fpn (ba-unibl-fpn)
+
+- **ba-unibl-fpn-diplomski** — 0 ponudjenih opcija
+- **ba-unibl-fpn-doktorski** — 0 ponudjenih opcija
+
+## ba-unibl-med (ba-unibl-med)
+
+- **ba-unibl-med-diplomski-diplomski** — 0 ponudjenih opcija
+- **ba-unibl-med-diplomski-magistarski** — 0 ponudjenih opcija
+- **ba-unibl-med-doktorski** — 0 ponudjenih opcija
+- **ba-unibl-med-seminarski** — 0 ponudjenih opcija
+
+## ba-unibl-mf (ba-unibl-mf)
+
+- **ba-unibl-mf-diplomski** — 0 ponudjenih opcija
+- **ba-unibl-mf-doktorski** — 0 ponudjenih opcija
+- **ba-unibl-mf-zavrsni** — 0 ponudjenih opcija
+
+## ba-unibl-pf (ba-unibl-pf)
+
+- **ba-unibl-pf-diplomski** — 0 ponudjenih opcija
+- **ba-unibl-pf-doktorski** — 0 ponudjenih opcija
+
+## ba-unibl-pmf (ba-unibl-pmf)
+
+- **ba-unibl-pmf-diplomski** — 0 ponudjenih opcija
+- **ba-unibl-pmf-doktorski** — 0 ponudjenih opcija
+
+## ba-unibl-rf (ba-unibl-rf)
+
+- **ba-unibl-rf-diplomski** — 0 ponudjenih opcija
+- **ba-unibl-rf-doktorski** — 0 ponudjenih opcija
+
+## ba-unibl-sf (ba-unibl-sf)
+
+- **ba-unibl-sf-diplomski** — 0 ponudjenih opcija
+- **ba-unibl-sf-doktorski** — 0 ponudjenih opcija
+- **ba-unibl-sf-zavrsni** — 0 ponudjenih opcija
+
+## ba-unibl-tf (ba-unibl-tf)
+
+- **ba-unibl-tf-diplomski** — 0 ponudjenih opcija
+- **ba-unibl-tf-doktorski** — 0 ponudjenih opcija
+- **ba-unibl-tf-zavrsni** — 0 ponudjenih opcija
+
+## ba-univerzitet-bijeljina-ff (ba-univerzitet-bijeljina-ff)
+
+- **ba-univerzitet-bijeljina-ff-seminarski** — 0 ponudjenih opcija
+- **ba-univerzitet-bijeljina-ff-zavrsni** — 0 ponudjenih opcija
+
+## ba-univerzitet-bijeljina-fzp (ba-univerzitet-bijeljina-fzp)
+
+- **ba-univerzitet-bijeljina-fzp-seminarski** — 0 ponudjenih opcija
+- **ba-univerzitet-bijeljina-fzp-zavrsni** — 0 ponudjenih opcija
+
+## ba-univerzitet-bijeljina-fzs (ba-univerzitet-bijeljina-fzs)
+
+- **ba-univerzitet-bijeljina-fzs-seminarski** — 0 ponudjenih opcija
+- **ba-univerzitet-bijeljina-fzs-zavrsni** — 0 ponudjenih opcija
+
+## ba-univerzitet-bijeljina-pf (ba-univerzitet-bijeljina-pf)
+
+- **ba-univerzitet-bijeljina-pf-seminarski** — 0 ponudjenih opcija
+- **ba-univerzitet-bijeljina-pf-zavrsni** — 0 ponudjenih opcija
+
+## ba-univerzitet-finra-tuzla-biotehnicki-fakultet (ba-univerzitet-finra-tuzla-biotehnicki-fakultet)
+
+- **ba-univerzitet-finra-tuzla-biotehnicki-fakultet-diplomski** — 0 ponudjenih opcija
+- **ba-univerzitet-finra-tuzla-biotehnicki-fakultet-zavrsni** — 0 ponudjenih opcija
+
+## ba-univerzitet-finra-tuzla-ekonomski-fakultet (ba-univerzitet-finra-tuzla-ekonomski-fakultet)
+
+- **ba-univerzitet-finra-tuzla-ekonomski-fakultet-diplomski** — 0 ponudjenih opcija
+- **ba-univerzitet-finra-tuzla-ekonomski-fakultet-zavrsni** — 0 ponudjenih opcija
+
+## ba-univerzitet-finra-tuzla-fakultet-tehnickih-nauka (ba-univerzitet-finra-tuzla-fakultet-tehnickih-nauka)
+
+- **ba-univerzitet-finra-tuzla-fakultet-tehnickih-nauka-diplomski** — 0 ponudjenih opcija
+- **ba-univerzitet-finra-tuzla-fakultet-tehnickih-nauka-zavrsni** — 0 ponudjenih opcija
+
+## ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i (ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i)
+
+- **ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-diplomski** — 0 ponudjenih opcija
+- **ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-zavrsni** — 0 ponudjenih opcija
+
+## ba-univerzitet-finra-tuzla-sve (ba-univerzitet-finra-tuzla-sve)
+
+- **ba-univerzitet-finra-tuzla-sve-diplomski** — 0 ponudjenih opcija
+- **ba-univerzitet-finra-tuzla-sve-zavrsni** — 0 ponudjenih opcija
+
+## ba-univerzitet-pim-fakultet-racunarskih-nauka (ba-univerzitet-pim-fakultet-racunarskih-nauka)
+
+- **ba-univerzitet-pim-fakultet-racunarskih-nauka-diplomski** — 0 ponudjenih opcija
+
+## ba-univerzitet-pim-pravnifakultet (ba-univerzitet-pim-pravnifakultet)
+
+- **ba-univerzitet-pim-pravnifakultet-diplomski** — 0 ponudjenih opcija
+
+## ba-univerzitet-pim-sve (ba-univerzitet-pim-sve)
+
+- **ba-univerzitet-pim-sve-diplomski** — 0 ponudjenih opcija
+
+## ba-univerzitet-u-banja-luci-sve (ba-univerzitet-u-banja-luci-sve)
+
+- **ba-univerzitet-u-banja-luci-sve-diplomski** — 0 ponudjenih opcija
+- **ba-univerzitet-u-banja-luci-sve-doktorski** — 0 ponudjenih opcija
+
+## ba-unmo-ef (ba-unmo-ef)
+
+- **ba-unmo-ef-doktorski** — 0 ponudjenih opcija
+
+## ba-unmo-gf (ba-unmo-gf)
+
+- **ba-unmo-gf-diplomski** — 0 ponudjenih opcija
+
+## ba-unmo-mf (ba-unmo-mf)
+
+- **ba-unmo-mf-diplomski** — 0 ponudjenih opcija
+- **ba-unmo-mf-zavrsni** — 0 ponudjenih opcija
+
+## ba-unmo-nf (ba-unmo-nf)
+
+- **ba-unmo-nf-diplomski** — 0 ponudjenih opcija
+
+## ba-unsa-alu (ba-unsa-alu)
+
+- **ba-unsa-alu-zavrsni** — 0 ponudjenih opcija
+
+## ba-unsa-fasto (ba-unsa-fasto)
+
+- **ba-unsa-fasto-diplomski** — 0 ponudjenih opcija
+
+## ba-unsa-fin (ba-unsa-fin)
+
+- **ba-unsa-fin-seminarski** — 0 ponudjenih opcija
+
+## ba-unsa-fu (ba-unsa-fu)
+
+- **ba-unsa-fu-diplomski** — 0 ponudjenih opcija
+- **ba-unsa-fu-zavrsni** — 0 ponudjenih opcija
+
+## ba-unsa-fzs (ba-unsa-fzs)
+
+- **ba-unsa-fzs-diplomski** — 0 ponudjenih opcija
+- **ba-unsa-fzs-doktorski** — 0 ponudjenih opcija
+
+## ba-unsa-gf (ba-unsa-gf)
+
+- **ba-unsa-gf-diplomski** — 0 ponudjenih opcija
+
+## ba-unsa-mf (ba-unsa-mf)
+
+- **ba-unsa-mf-zavrsni** — 0 ponudjenih opcija
+
+## ba-unsa-ppf (ba-unsa-ppf)
+
+- **ba-unsa-ppf-zavrsni** — 0 ponudjenih opcija
+
+## ba-unvi-fakultet-informacionih-tehnologija (ba-unvi-fakultet-informacionih-tehnologija)
+
+- **ba-unvi-fakultet-informacionih-tehnologija-diplomski** — 0 ponudjenih opcija
+- **ba-unvi-fakultet-informacionih-tehnologija-doktorski** — 0 ponudjenih opcija
+- **ba-unvi-fakultet-informacionih-tehnologija-seminarski** — 0 ponudjenih opcija
+- **ba-unvi-fakultet-informacionih-tehnologija-zavrsni** — 0 ponudjenih opcija
+
+## ba-unvi-fakultet-poslovne-ekonomije (ba-unvi-fakultet-poslovne-ekonomije)
+
+- **ba-unvi-fakultet-poslovne-ekonomije-diplomski** — 0 ponudjenih opcija
+- **ba-unvi-fakultet-poslovne-ekonomije-doktorski** — 0 ponudjenih opcija
+- **ba-unvi-fakultet-poslovne-ekonomije-seminarski** — 0 ponudjenih opcija
+- **ba-unvi-fakultet-poslovne-ekonomije-zavrsni** — 0 ponudjenih opcija
+
+## ba-unvi-fakultet-zdravstvenih-studija (ba-unvi-fakultet-zdravstvenih-studija)
+
+- **ba-unvi-fakultet-zdravstvenih-studija-diplomski** — 0 ponudjenih opcija
+- **ba-unvi-fakultet-zdravstvenih-studija-doktorski** — 0 ponudjenih opcija
+- **ba-unvi-fakultet-zdravstvenih-studija-seminarski** — 0 ponudjenih opcija
+- **ba-unvi-fakultet-zdravstvenih-studija-zavrsni** — 0 ponudjenih opcija
+
+## ba-unvi-pravni-fakultet (ba-unvi-pravni-fakultet)
+
+- **ba-unvi-pravni-fakultet-diplomski** — 0 ponudjenih opcija
+- **ba-unvi-pravni-fakultet-doktorski** — 0 ponudjenih opcija
+- **ba-unvi-pravni-fakultet-seminarski** — 0 ponudjenih opcija
+- **ba-unvi-pravni-fakultet-zavrsni** — 0 ponudjenih opcija
+
+## ba-unvi-sve (ba-unvi-sve)
+
+- **ba-unvi-sve-diplomski** — 0 ponudjenih opcija
+- **ba-unvi-sve-doktorski** — 0 ponudjenih opcija
+- **ba-unvi-sve-seminarski** — 0 ponudjenih opcija
+- **ba-unvi-sve-zavrsni** — 0 ponudjenih opcija
+
+## ba-unze-ipf (ba-unze-ipf)
+
+- **ba-unze-ipf-diplomski** — 0 ponudjenih opcija
+- **ba-unze-ipf-doktorski** — 0 ponudjenih opcija
+
+## ba-unze-prf (ba-unze-prf)
+
+- **ba-unze-prf-seminarski** — 0 ponudjenih opcija
+
+## ba-upa-ekf (ba-upa-ekf)
+
+- **ba-upa-ekf-diplomski-diplomski** — 0 ponudjenih opcija
+- **ba-upa-ekf-diplomski-magistarski** — 0 ponudjenih opcija
+- **ba-upa-ekf-doktorski** — 0 ponudjenih opcija
+- **ba-upa-ekf-seminarski** — 0 ponudjenih opcija
+
+## ba-upa-ftn (ba-upa-ftn)
+
+- **ba-upa-ftn-diplomski-diplomski** — 0 ponudjenih opcija
+- **ba-upa-ftn-diplomski-magistarski** — 0 ponudjenih opcija
+- **ba-upa-ftn-doktorski** — 0 ponudjenih opcija
+
+## ba-upa-fzn (ba-upa-fzn)
+
+- **ba-upa-fzn-diplomski-diplomski** — 0 ponudjenih opcija
+- **ba-upa-fzn-diplomski-magistarski** — 0 ponudjenih opcija
+- **ba-upa-fzn-doktorski** — 0 ponudjenih opcija
+
+## ba-upa-pef (ba-upa-pef)
+
+- **ba-upa-pef-diplomski-diplomski** — 0 ponudjenih opcija
+- **ba-upa-pef-diplomski-magistarski** — 0 ponudjenih opcija
+- **ba-upa-pef-doktorski** — 0 ponudjenih opcija
+
+## ba-upa-ppf (ba-upa-ppf)
+
+- **ba-upa-ppf-diplomski-diplomski** — 0 ponudjenih opcija
+- **ba-upa-ppf-diplomski-magistarski** — 0 ponudjenih opcija
+- **ba-upa-ppf-doktorski** — 0 ponudjenih opcija
+- **ba-upa-ppf-seminarski** — 0 ponudjenih opcija
+
+## ba-upa-sve (ba-upa-sve)
+
+- **ba-upa-sve-diplomski-diplomski** — 0 ponudjenih opcija
+- **ba-upa-sve-diplomski-magistarski** — 0 ponudjenih opcija
+- **ba-upa-sve-doktorski** — 0 ponudjenih opcija
+
+## ba-ups-sve (ba-ups-sve)
+
+- **ba-ups-sve-diplomski** — 0 ponudjenih opcija
+- **ba-ups-sve-doktorski** — 0 ponudjenih opcija
+- **ba-ups-sve-seminarski** — 0 ponudjenih opcija
+
+## ba-victoria-international-university-fakultet-ekonomskih (ba-victoria-international-university-fakultet-ekonomskih)
+
+- **ba-victoria-international-university-fakultet-ekonomskih-doktorski** — 0 ponudjenih opcija
+- **ba-victoria-international-university-fakultet-ekonomskih-zavrsni** — 0 ponudjenih opcija
+
+## ba-victoria-international-university-fakultet-prava-i (ba-victoria-international-university-fakultet-prava-i)
+
+- **ba-victoria-international-university-fakultet-prava-i-doktorski** — 0 ponudjenih opcija
+- **ba-victoria-international-university-fakultet-prava-i-zavrsni** — 0 ponudjenih opcija
+
+## ba-victoria-international-university-fakultet-prometnih (ba-victoria-international-university-fakultet-prometnih)
+
+- **ba-victoria-international-university-fakultet-prometnih-doktorski** — 0 ponudjenih opcija
+- **ba-victoria-international-university-fakultet-prometnih-zavrsni** — 0 ponudjenih opcija
+
+## ba-victoria-international-university-fakultet-zdravstvenih (ba-victoria-international-university-fakultet-zdravstvenih)
+
+- **ba-victoria-international-university-fakultet-zdravstvenih-doktorski** — 0 ponudjenih opcija
+- **ba-victoria-international-university-fakultet-zdravstvenih-zavrsni** — 0 ponudjenih opcija
+
+## ba-victoria-international-university-sve (ba-victoria-international-university-sve)
+
+- **ba-victoria-international-university-sve-doktorski** — 0 ponudjenih opcija
+- **ba-victoria-international-university-sve-zavrsni** — 0 ponudjenih opcija
+
+## ba-visoka-medicinska-skola-prijedor-sve (ba-visoka-medicinska-skola-prijedor-sve)
+
+- **ba-visoka-medicinska-skola-prijedor-sve-zavrsni** — 0 ponudjenih opcija
+
+## ba-visoka-poslovno-tehnicka-skola-doboj-sve (ba-visoka-poslovno-tehnicka-skola-doboj-sve)
+
+- **ba-visoka-poslovno-tehnicka-skola-doboj-sve-seminarski** — 0 ponudjenih opcija
+
+## ba-visoka-skola-logos-centar-mostaru-sve (ba-visoka-skola-logos-centar-mostaru-sve)
+
+- **ba-visoka-skola-logos-centar-mostaru-sve-zavrsni** — 0 ponudjenih opcija
+
+## ba-visoka-skola-za-turizam-i-hotelijerstvo-trebinje-sve (ba-visoka-skola-za-turizam-i-hotelijerstvo-trebinje-sve)
+
+- **ba-visoka-skola-za-turizam-i-hotelijerstvo-trebinje-sve-diplomski** — 0 ponudjenih opcija
+
+## ba-vstim-sve (ba-vstim-sve)
+
+- **ba-vstim-sve-zavrsni** — 0 ponudjenih opcija
 
 ## Europska poslovna škola Zagreb (ebus)
 

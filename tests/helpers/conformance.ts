@@ -25,6 +25,7 @@ import { normalizeCheckFlags } from '../../src/profiles/profile-baseline';
 import { citationMeta } from '../../src/citations/citation-meta';
 import { footnoteRules } from '../../src/scoring/evaluate/footnote-format';
 import catalog from '../../data/catalog/zagreb-catalog.json';
+import worldCatalog from '../../data/catalog/svijet-catalog.json';
 
 export type ConformanceDim =
   | 'font' | 'size' | 'spacing' | 'margins' | 'paper' | 'justify'
@@ -375,7 +376,7 @@ export function conformanceShardCases(shard: number, totalShards: number): Confo
  */
 export function tripwireCases(): ConformanceCase[] {
   const unitToInst = new Map<string, string>();
-  for (const inst of catalog as any[]) {
+  for (const inst of [...catalog, ...worldCatalog] as any[]) {
     for (const u of inst.units || []) unitToInst.set(u.id, inst.id);
   }
   const byInst = new Map<string, string[]>();

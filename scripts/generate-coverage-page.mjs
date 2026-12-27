@@ -19,6 +19,7 @@
 // Samo JSON ulazi (bez TS/esbuild bundlinga): nema logike vrijedne dijeljenja s klijentom, sve
 // je cisti join tri vec postojeca JSON izvora.
 
+import { homeProfiles } from './world-units.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -53,7 +54,9 @@ for (const row of ledger.rows) {
   // Profil s vise vrsta rada: pokazuje se NAJSLABIJA tvrdnja, jer jaca ne vrijedi za sve.
   if (!prev || row.claim > prev.claim) claimByProfileId.set(row.profileId, row);
 }
-const verifiedIndex = readJson('data/profiles/verified-profiles-index.json');
+// Javna stranica i njezine brojke su o hrvatskim fakultetima (isto kao `site-stats.ts`); profile drugih
+// zemalja provjerio je agent, pa ne ulaze u ovaj pregled dok se o njihovoj objavi ne odluci.
+const verifiedIndex = homeProfiles(readJson('data/profiles/verified-profiles-index.json'));
 const legalDepartments = readJson('data/profiles/legal-departments.json');
 const catalog = readJson('data/catalog/zagreb-catalog.json');
 const workTypeLabels = readJson('data/work-type-labels.json');

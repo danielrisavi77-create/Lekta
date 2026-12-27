@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "nazivnici": {
-    "registriranihProfila": 512,
-    "ledgerRedaka": 540,
-    "ledgerJedinstvenihProfila": 515,
+    "registriranihProfila": 724,
+    "ledgerRedaka": 756,
+    "ledgerJedinstvenihProfila": 731,
     "objasnjenje": "Redaka je vise od profila jer profil s vise vrsta rada nosi po redak za svaku. Jedinstvenih profila u ledgeru je vise nego u registru jer ledger biljezi i retke koji nisu registrirani profili; oni su izdvojeni u `anomalije`."
   },
   "anomalije": {
@@ -29,12 +29,16 @@
       "trgovacko-pravo"
     ],
     "uLedgeruNeURegistru": [
+      "ba-sum-ff-studij-psihologije",
+      "ba-unsa-ff-odsjek-za-komparativnu-knjizevnost-i-informacijske-nauke",
+      "ba-unsa-pfsa-hpbih-hdbih",
+      "ba-unze-ff-odsjek-za-njemacki-jezik-i-knjizevnost",
       "radno-socijalno-pravo",
       "sociologija",
       "trgovacko-pravo"
     ]
   },
-  "generatedAt": "2026-12-26T21:14:54.510Z",
-  "generatedFromCommit": "c76fb130f918e6d7a7a395e7978834a50afd7645",
+  "generatedAt": "2026-12-27T03:52:28.915Z",
+  "generatedFromCommit": "fcecab558ee5d7cad1a16d335921fa072765f3fc",
   "generator": "npm run status"
 }

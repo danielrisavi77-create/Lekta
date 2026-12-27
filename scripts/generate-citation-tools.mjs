@@ -17,6 +17,7 @@
 //   brojac-kartica.html          brojac kartica (1800 znakova)
 //   sitemap-alati.xml
 
+import { homeProfiles } from './world-units.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -672,7 +673,7 @@ function specForBucket(spec, bucketPrograms) {
 
 function buildFaculties(engine, specs) {
   const catalog = loadJson(CATALOG_PATH);
-  const profiles = loadJson(PROFILES_PATH);
+  const profiles = homeProfiles(loadJson(PROFILES_PATH));
 
   const unitMeta = {};
   for (const inst of catalog) {

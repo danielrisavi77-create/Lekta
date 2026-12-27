@@ -1,0 +1,2144 @@
+[
+  {
+    "country": "BA",
+    "countryName": "Bosna i Hercegovina",
+    "id": "ba-unsa",
+    "name": "Univerzitet u Sarajevu",
+    "units": [
+      {
+        "id": "ba-unsa-alu",
+        "name": "Akademija likovnih umjetnosti",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-unsa-asu",
+        "name": "Akademija scenskih umjetnosti",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-unsa-af",
+        "name": "Arhitektonski fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-unsa-efsa",
+        "name": "Ekonomski fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-unsa-etf",
+        "name": "Elektrotehnički fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-unsa-fin",
+        "name": "Fakultet islamskih nauka",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-unsa-fpn",
+        "name": "Fakultet političkih nauka",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-unsa-fasto",
+        "name": "Fakultet sporta i tjelesnog odgoja",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-unsa-fkn",
+        "name": "Fakultet za kriminalistiku, kriminologiju i sigurnosne studije",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-unsa-fsk",
+        "name": "Fakultet za saobraćaj i komunikacije",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-unsa-fu",
+        "name": "Fakultet za upravu",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-unsa-fzs",
+        "name": "Fakultet zdravstvenih studija",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-unsa-ffsa",
+        "name": "Farmaceutski fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-unsa-ff",
+        "name": "Filozofski fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-unsa-gf",
+        "name": "Građevinski fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-unsa-kbf",
+        "name": "Katolički bogoslovni fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-unsa-mef",
+        "name": "Mašinski fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-unsa-mf",
+        "name": "Medicinski fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-unsa-mas",
+        "name": "Muzička akademija",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-unsa-pf",
+        "name": "Pedagoški fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-unsa-ppf",
+        "name": "Poljoprivredno-prehrambeni fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-unsa-pfsa",
+        "name": "Pravni fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-unsa-pmf",
+        "name": "Prirodno-matematički fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-unsa-sf",
+        "name": "Stomatološki fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-unsa-sfsa",
+        "name": "Šumarski fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-unsa-vfs",
+        "name": "Veterinarski fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-univerzitet-u-sarajevu-sve",
+        "name": "Univerzitet u Sarajevu",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "BA",
+    "countryName": "Bosna i Hercegovina",
+    "id": "ba-sum",
+    "name": "Sveučilište u Mostaru",
+    "aliases": [
+      "Univerzitet u Mostaru"
+    ],
+    "units": [
+      {
+        "id": "ba-sum-alu",
+        "name": "Akademija likovnih umjetnosti",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-sum-aptf",
+        "name": "Agronomski i prehrambeno-tehnološki fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-sum-ef",
+        "name": "Ekonomski fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-sum-farf",
+        "name": "Farmaceutski fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-sum-ff",
+        "name": "Filozofski fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-sum-fgag",
+        "name": "Fakultet građevinarstva, arhitekture i geodezije",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-sum-fpmoz",
+        "name": "Fakultet prirodoslovno-matematičkih i odgojnih znanosti",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-sum-fsre",
+        "name": "Fakultet strojarstva, računarstva i elektrotehnike",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-sum-fzs",
+        "name": "Fakultet zdravstvenih studija",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-sum-mef",
+        "name": "Medicinski fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-sum-pf",
+        "name": "Pravni fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-univerzitet-u-mostaru-sve",
+        "name": "Sveučilište u Mostaru",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "BA",
+    "countryName": "Bosna i Hercegovina",
+    "id": "ba-unibl",
+    "name": "Univerzitet u Banjoj Luci",
+    "aliases": [
+      "Univerzitet u Banja Luci"
+    ],
+    "units": [
+      {
+        "id": "ba-unibl-aggf",
+        "name": "Arhitektonsko-građevinsko-geodetski fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-unibl-agro",
+        "name": "Poljoprivredni fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-unibl-au",
+        "name": "Akademija umjetnosti",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-unibl-ef",
+        "name": "Ekonomski fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-unibl-etf",
+        "name": "Elektrotehnički fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-unibl-fbn",
+        "name": "Fakultet bezbjednosnih nauka",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-unibl-ff",
+        "name": "Filozofski fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-unibl-ffvs",
+        "name": "Fakultet fizičkog vaspitanja i sporta",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-unibl-flf",
+        "name": "Filološki fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-unibl-fpn",
+        "name": "Fakultet političkih nauka",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-unibl-med",
+        "name": "Medicinski fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-unibl-mf",
+        "name": "Mašinski fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-unibl-pf",
+        "name": "Pravni fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-unibl-pmf",
+        "name": "Prirodno-matematički fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-unibl-rf",
+        "name": "Rudarski fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-unibl-sf",
+        "name": "Šumarski fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-unibl-tf",
+        "name": "Tehnološki fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-univerzitet-u-banja-luci-sve",
+        "name": "Univerzitet u Banjoj Luci",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      }
+    ]
+  },
+  {
+    "country": "BA",
+    "countryName": "Bosna i Hercegovina",
+    "id": "ba-ues",
+    "name": "Univerzitet u Istočnom Sarajevu",
+    "units": [
+      {
+        "id": "ba-ues-alutb",
+        "name": "Akademija likovnih umjetnosti Trebinje",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-ues-bogoslovski",
+        "name": "Pravoslavni bogoslovski fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-ues-efb",
+        "name": "Ekonomski fakultet Brčko",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-ues-ekofis",
+        "name": "Ekonomski fakultet Pale",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-ues-etf",
+        "name": "Elektrotehnički fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-ues-ff",
+        "name": "Filozofski fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-ues-ffvis",
+        "name": "Fakultet fizičkog vaspitanja i sporta",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-ues-fpe",
+        "name": "Fakultet poslovne ekonomije",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-ues-fpm",
+        "name": "Fakultet za proizvodnju i menadžment",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-ues-maf",
+        "name": "Mašinski fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-ues-mak",
+        "name": "Muzička akademija",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-ues-mef",
+        "name": "Medicinski fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-ues-pfb",
+        "name": "Pedagoški fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-ues-pof",
+        "name": "Poljoprivredni fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-ues-pravni",
+        "name": "Pravni fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-ues-sf",
+        "name": "Saobraćajni fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-ues-tfzv",
+        "name": "Tehnološki fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-univerzitet-u-istocnom-sarajevu-sve",
+        "name": "Univerzitet u Istočnom Sarajevu",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "BA",
+    "countryName": "Bosna i Hercegovina",
+    "id": "ba-untz",
+    "name": "Univerzitet u Tuzli",
+    "units": [
+      {
+        "id": "ba-untz-adu",
+        "name": "Akademija dramskih umjetnosti",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-untz-ef",
+        "name": "Ekonomski fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-untz-erf",
+        "name": "Edukacijsko-rehabilitacijski fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-untz-fe",
+        "name": "Fakultet elektrotehnike",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-untz-ff",
+        "name": "Filozofski fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-untz-frmf",
+        "name": "Farmaceutski fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-untz-ftos",
+        "name": "Fakultet za tjelesni odgoj i sport",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-untz-mf",
+        "name": "Mašinski fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-untz-med",
+        "name": "Medicinski fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-untz-pf",
+        "name": "Pravni fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-untz-pmf",
+        "name": "Prirodno-matematički fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-untz-rggf",
+        "name": "Rudarsko-geološko-građevinski fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-untz-tf",
+        "name": "Tehnološki fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-untz-rektorat",
+        "name": "Univerzitet u Tuzli",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "BA",
+    "countryName": "Bosna i Hercegovina",
+    "id": "ba-unze",
+    "name": "Univerzitet u Zenici",
+    "units": [
+      {
+        "id": "ba-unze-mtf",
+        "name": "Fakultet inženjerstva i prirodnih nauka",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-unze-mf",
+        "name": "Mašinski fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-unze-ff",
+        "name": "Filozofski fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-unze-ef",
+        "name": "Ekonomski fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-unze-prf",
+        "name": "Pravni fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-unze-medf",
+        "name": "Medicinski fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-unze-ptf",
+        "name": "Politehnički fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-unze-ipf",
+        "name": "Islamski pedagoški fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-unze-rektorat",
+        "name": "Univerzitet u Zenici",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "BA",
+    "countryName": "Bosna i Hercegovina",
+    "id": "ba-unmo",
+    "name": "Univerzitet \"Džemal Bijedić\" u Mostaru",
+    "units": [
+      {
+        "id": "ba-unmo-af",
+        "name": "Agromediteranski fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-unmo-ef",
+        "name": "Ekonomski fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-unmo-fhn",
+        "name": "Fakultet humanističkih nauka",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-unmo-gf",
+        "name": "Građevinski fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-unmo-mf",
+        "name": "Mašinski fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-unmo-nf",
+        "name": "Nastavnički fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-unmo-pf",
+        "name": "Pravni fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-unmo-fit",
+        "name": "Fakultet informacijskih tehnologija",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-univerzitet-dzemal-bijedic-u-mostaru-sve",
+        "name": "Univerzitet \"Džemal Bijedić\" u Mostaru",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "BA",
+    "countryName": "Bosna i Hercegovina",
+    "id": "ba-unbi",
+    "name": "Univerzitet u Bihaću",
+    "units": [
+      {
+        "id": "ba-unbi-btf",
+        "name": "Biotehnički fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-unbi-efbi",
+        "name": "Ekonomski fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-unbi-fzs",
+        "name": "Fakultet zdravstvenih studija",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-unbi-ipf",
+        "name": "Islamski pedagoški fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-unbi-tfb",
+        "name": "Tehnički fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-unbi-pfb",
+        "name": "Pedagoški fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-unbi-prf",
+        "name": "Pravni fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "BA",
+    "countryName": "Bosna i Hercegovina",
+    "id": "ba-unvi",
+    "name": "Sveučilište/Univerzitet \"Vitez\"",
+    "units": [
+      {
+        "id": "ba-unvi-sve",
+        "name": "Sveučilište/Univerzitet \"Vitez\"",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-unvi-fakultet-informacionih-tehnologija",
+        "name": "Fakultet informacijskih tehnologija",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-unvi-fakultet-poslovne-ekonomije",
+        "name": "Fakultet poslovne ekonomije",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-unvi-fakultet-zdravstvenih-studija",
+        "name": "Fakultet zdravstvenih studija",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-unvi-pravni-fakultet",
+        "name": "Pravni fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      }
+    ]
+  },
+  {
+    "country": "BA",
+    "countryName": "Bosna i Hercegovina",
+    "id": "ba-herc",
+    "name": "Sveučilište Hercegovina",
+    "units": [
+      {
+        "id": "ba-herc-sve",
+        "name": "Sveučilište Hercegovina",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-herc-fakultet-drustvenih-znanosti-dr-milenka-brkica",
+        "name": "Fakultet društvenih znanosti dr. Milenka Brkića",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-herc-fakultet-medunarodnih-odnosa-i-diplomacije",
+        "name": "Fakultet međunarodnih odnosa i diplomacije",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "BA",
+    "countryName": "Bosna i Hercegovina",
+    "id": "ba-sinergija",
+    "name": "Univerzitet Sinergija",
+    "units": [
+      {
+        "id": "ba-sinergija-sve",
+        "name": "Univerzitet Sinergija",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "BA",
+    "countryName": "Bosna i Hercegovina",
+    "id": "ba-ubn",
+    "name": "Univerzitet Bijeljina",
+    "units": [
+      {
+        "id": "ba-ubn-sve",
+        "name": "Univerzitet Bijeljina",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-univerzitet-bijeljina-ff",
+        "name": "Farmaceutski fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-univerzitet-bijeljina-fzp",
+        "name": "Fakultet za psihologiju",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-univerzitet-bijeljina-fzs",
+        "name": "Fakultet zdravstvenih studija",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-univerzitet-bijeljina-pf",
+        "name": "Poljoprivredni fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      }
+    ]
+  },
+  {
+    "country": "BA",
+    "countryName": "Bosna i Hercegovina",
+    "id": "ba-apeiron",
+    "name": "Panevropski univerzitet Apeiron",
+    "units": [
+      {
+        "id": "ba-apeiron-sve",
+        "name": "Panevropski univerzitet Apeiron",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "BA",
+    "countryName": "Bosna i Hercegovina",
+    "id": "ba-ups",
+    "name": "Univerzitet za poslovne studije",
+    "units": [
+      {
+        "id": "ba-ups-sve",
+        "name": "Univerzitet za poslovne studije",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      }
+    ]
+  },
+  {
+    "country": "BA",
+    "countryName": "Bosna i Hercegovina",
+    "id": "ba-ius",
+    "name": "International University of Sarajevo",
+    "units": [
+      {
+        "id": "ba-ius-sve",
+        "name": "International University of Sarajevo",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-internacionalni-univerzitet-u-sarajevu-fass",
+        "name": "Faculty of Arts and Social Sciences",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-internacionalni-univerzitet-u-sarajevu-fba",
+        "name": "Faculty of Business and Administration",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-internacionalni-univerzitet-u-sarajevu-fedu",
+        "name": "Faculty of Education",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-internacionalni-univerzitet-u-sarajevu-fens",
+        "name": "Faculty of Engineering and Natural Sciences",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-internacionalni-univerzitet-u-sarajevu-flw",
+        "name": "Faculty of Law",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-internacionalni-univerzitet-u-sarajevu-fms",
+        "name": "Faculty of Medical Sciences",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      }
+    ]
+  },
+  {
+    "country": "BA",
+    "countryName": "Bosna i Hercegovina",
+    "id": "ba-ibu",
+    "name": "International Burch University",
+    "units": [
+      {
+        "id": "ba-ibu-sve",
+        "name": "International Burch University",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "BA",
+    "countryName": "Bosna i Hercegovina",
+    "id": "ba-ssst",
+    "name": "Sarajevo School of Science and Technology",
+    "units": [
+      {
+        "id": "ba-ssst-sve",
+        "name": "Sarajevo School of Science and Technology",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "BA",
+    "countryName": "Bosna i Hercegovina",
+    "id": "ba-ipi",
+    "name": "IPI Akademija",
+    "units": [
+      {
+        "id": "ba-ipi-sve",
+        "name": "IPI Akademija",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      }
+    ]
+  },
+  {
+    "country": "BA",
+    "countryName": "Bosna i Hercegovina",
+    "id": "ba-americki-univerzitet-u-bosni-i-hercegovini",
+    "name": "Američki univerzitet u Bosni i Hercegovini",
+    "units": [
+      {
+        "id": "ba-americki-univerzitet-u-bosni-i-hercegovini-sve",
+        "name": "Američki univerzitet u Bosni i Hercegovini",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "BA",
+    "countryName": "Bosna i Hercegovina",
+    "id": "ba-slobomir-p-univerzitet",
+    "name": "Slobomir P Univerzitet",
+    "units": [
+      {
+        "id": "ba-slobomir-p-univerzitet-sve",
+        "name": "Slobomir P Univerzitet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-slobomir-p-univerzitet-au",
+        "name": "Akademija umjetnosti",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-slobomir-p-univerzitet-fbz",
+        "name": "Fakultet za bezbjednost i zaštitu",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-slobomir-p-univerzitet-fem",
+        "name": "Fakultet ekonomije i menadžmenta",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-slobomir-p-univerzitet-ff",
+        "name": "Filološki fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-slobomir-p-univerzitet-fit",
+        "name": "Fakultet za informacione tehnologije",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-slobomir-p-univerzitet-pa",
+        "name": "Poreska akademija",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-slobomir-p-univerzitet-pf",
+        "name": "Pravni fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      }
+    ]
+  },
+  {
+    "country": "BA",
+    "countryName": "Bosna i Hercegovina",
+    "id": "ba-university-of-travnik",
+    "name": "Univerzitet u Travniku",
+    "units": [
+      {
+        "id": "ba-university-of-travnik-sve",
+        "name": "Univerzitet u Travniku",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "BA",
+    "countryName": "Bosna i Hercegovina",
+    "id": "ba-internacionalni-univerzitet-travnik",
+    "name": "Internacionalni univerzitet Travnik",
+    "units": [
+      {
+        "id": "ba-internacionalni-univerzitet-travnik-sve",
+        "name": "Internacionalni univerzitet Travnik",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "BA",
+    "countryName": "Bosna i Hercegovina",
+    "id": "ba-eubd",
+    "name": "Evropski univerzitet Brčko distrikta",
+    "units": [
+      {
+        "id": "ba-eubd-sve",
+        "name": "Evropski univerzitet Brčko distrikta",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-eubd-ekonomski-fakultet",
+        "name": "Ekonomski fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-eubd-fakultet-politickih-nauka",
+        "name": "Fakultet političkih nauka",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-eubd-fakultet-zdravstvenih-nauka",
+        "name": "Fakultet za medicinu, farmaciju i zdravstvo",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-eubd-pedagoski-fakultet",
+        "name": "Pedagoški fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-eubd-pravni-fakultet",
+        "name": "Pravni fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ba-eubd-tehnicki-fakultet",
+        "name": "Tehnički fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "BA",
+    "countryName": "Bosna i Hercegovina",
+    "id": "ba-upa",
+    "name": "Univerzitet Privredna akademija",
+    "aliases": [
+      "UPA"
+    ],
+    "units": [
+      {
+        "id": "ba-upa-sve",
+        "name": "Univerzitet Privredna akademija",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-upa-ekf",
+        "name": "Fakultet za ekonomiju biznis i menadžment",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-upa-ftn",
+        "name": "Fakultet tehničkih nauka",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-upa-fzn",
+        "name": "Fakultet zdravstvenih i biomedicinskih nauka",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-upa-pef",
+        "name": "Fakultet pedagoških nauka i umjetnosti",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-upa-ppf",
+        "name": "Pravni fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      }
+    ]
+  },
+  {
+    "country": "BA",
+    "countryName": "Bosna i Hercegovina",
+    "id": "ba-independent-university-banja-luka",
+    "name": "Nezavisni univerzitet Banja Luka",
+    "units": [
+      {
+        "id": "ba-independent-university-banja-luka-sve",
+        "name": "Nezavisni univerzitet Banja Luka",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "BA",
+    "countryName": "Bosna i Hercegovina",
+    "id": "ba-univerzitet-pim",
+    "name": "Univerzitet PIM",
+    "units": [
+      {
+        "id": "ba-univerzitet-pim-sve",
+        "name": "Univerzitet PIM",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-univerzitet-pim-fakultet-racunarskih-nauka",
+        "name": "Fakultet računarskih nauka",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-univerzitet-pim-pravnifakultet",
+        "name": "Pravni fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      }
+    ]
+  },
+  {
+    "country": "BA",
+    "countryName": "Bosna i Hercegovina",
+    "id": "ba-vstim",
+    "name": "VSTIM",
+    "aliases": [
+      "Visoka škola za turizam i menadžment Konjic"
+    ],
+    "units": [
+      {
+        "id": "ba-vstim-sve",
+        "name": "VSTIM",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      }
+    ]
+  },
+  {
+    "country": "BA",
+    "countryName": "Bosna i Hercegovina",
+    "id": "ba-visoka-skola-logos-centar-mostaru",
+    "name": "Visoka škola \"Logos centar\" Mostar",
+    "aliases": [
+      "Visoka škola \"Logos centar\" Mostaru"
+    ],
+    "units": [
+      {
+        "id": "ba-visoka-skola-logos-centar-mostaru-sve",
+        "name": "Visoka škola \"Logos centar\" Mostar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      }
+    ]
+  },
+  {
+    "country": "BA",
+    "countryName": "Bosna i Hercegovina",
+    "id": "ba-banja-luka-college",
+    "name": "Banja Luka College",
+    "units": [
+      {
+        "id": "ba-banja-luka-college-sve",
+        "name": "Banja Luka College",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      }
+    ]
+  },
+  {
+    "country": "BA",
+    "countryName": "Bosna i Hercegovina",
+    "id": "ba-ceps-centar-za-poslovne-studije",
+    "name": "CEPS - Centar za poslovne studije",
+    "units": [
+      {
+        "id": "ba-ceps-centar-za-poslovne-studije-sve",
+        "name": "CEPS - Centar za poslovne studije",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "BA",
+    "countryName": "Bosna i Hercegovina",
+    "id": "ba-visoka-skola-racunarstva-i-informatike-empiricom",
+    "name": "Visoka škola računarstva i informatike eMPIRICOM",
+    "units": [
+      {
+        "id": "ba-visoka-skola-racunarstva-i-informatike-empiricom-sve",
+        "name": "Visoka škola računarstva i informatike eMPIRICOM",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "BA",
+    "countryName": "Bosna i Hercegovina",
+    "id": "ba-evropski-univerzitet-kallos-tuzla",
+    "name": "Evropski univerzitet Kallos Tuzla",
+    "units": [
+      {
+        "id": "ba-evropski-univerzitet-kallos-tuzla-sve",
+        "name": "Evropski univerzitet Kallos Tuzla",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-evropski-univerzitet-kallos-tuzla-ef",
+        "name": "Ekonomski fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-evropski-univerzitet-kallos-tuzla-fpn",
+        "name": "Fakultet političkih nauka",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-evropski-univerzitet-kallos-tuzla-fzn",
+        "name": "Fakultet zdravstvenih nauka",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-evropski-univerzitet-kallos-tuzla-mf",
+        "name": "Medicinski fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-evropski-univerzitet-kallos-tuzla-pdf",
+        "name": "Pedagoški fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-evropski-univerzitet-kallos-tuzla-pf",
+        "name": "Pravni fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-evropski-univerzitet-kallos-tuzla-tf",
+        "name": "Tehnički fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      }
+    ]
+  },
+  {
+    "country": "BA",
+    "countryName": "Bosna i Hercegovina",
+    "id": "ba-univerzitet-finra-tuzla",
+    "name": "Univerzitet FINRA Tuzla",
+    "units": [
+      {
+        "id": "ba-univerzitet-finra-tuzla-sve",
+        "name": "Univerzitet FINRA Tuzla",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-univerzitet-finra-tuzla-biotehnicki-fakultet",
+        "name": "Biotehnički fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-univerzitet-finra-tuzla-ekonomski-fakultet",
+        "name": "Ekonomski fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-univerzitet-finra-tuzla-fakultet-tehnickih-nauka",
+        "name": "Fakultet tehničkih nauka",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i",
+        "name": "Fakultet turizma, ugostiteljstva i gastronomije",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      }
+    ]
+  },
+  {
+    "country": "BA",
+    "countryName": "Bosna i Hercegovina",
+    "id": "ba-internacionalni-univerzitet-u-gorazdu",
+    "name": "Internacionalni univerzitet u Goraždu",
+    "units": [
+      {
+        "id": "ba-internacionalni-univerzitet-u-gorazdu-sve",
+        "name": "Internacionalni univerzitet u Goraždu",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "BA",
+    "countryName": "Bosna i Hercegovina",
+    "id": "ba-komunikoloski-koledz-u-banjaluci",
+    "name": "Komunikološki koledž u Banjaluci",
+    "units": [
+      {
+        "id": "ba-komunikoloski-koledz-u-banjaluci-sve",
+        "name": "Komunikološki koledž u Banjaluci",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "BA",
+    "countryName": "Bosna i Hercegovina",
+    "id": "ba-visoka-skola-za-primijenjene-i-pravne-nauke-prometej",
+    "name": "Visoka škola za primijenjene i pravne nauke Prometej",
+    "units": [
+      {
+        "id": "ba-visoka-skola-za-primijenjene-i-pravne-nauke-prometej-sve",
+        "name": "Visoka škola za primijenjene i pravne nauke Prometej",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "BA",
+    "countryName": "Bosna i Hercegovina",
+    "id": "ba-visoka-skola-za-turizam-i-hotelijerstvo-trebinje",
+    "name": "Visoka škola za turizam i hotelijerstvo Trebinje",
+    "units": [
+      {
+        "id": "ba-visoka-skola-za-turizam-i-hotelijerstvo-trebinje-sve",
+        "name": "Visoka škola za turizam i hotelijerstvo Trebinje",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      }
+    ]
+  },
+  {
+    "country": "BA",
+    "countryName": "Bosna i Hercegovina",
+    "id": "ba-victoria-international-university",
+    "name": "Victoria International University",
+    "units": [
+      {
+        "id": "ba-victoria-international-university-sve",
+        "name": "Victoria International University",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-victoria-international-university-fakultet-ekonomskih",
+        "name": "Fakultet ekonomskih studija",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-victoria-international-university-fakultet-prava-i",
+        "name": "Fakultet prava i sigurnosnih studija",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-victoria-international-university-fakultet-prometnih",
+        "name": "Fakultet prometnih studija",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-victoria-international-university-fakultet-zdravstvenih",
+        "name": "Fakultet zdravstvenih studija",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      }
+    ]
+  },
+  {
+    "country": "BA",
+    "countryName": "Bosna i Hercegovina",
+    "id": "ba-visoka-medicinska-skola-prijedor",
+    "name": "Visoka medicinska škola Prijedor",
+    "units": [
+      {
+        "id": "ba-visoka-medicinska-skola-prijedor-sve",
+        "name": "Visoka medicinska škola Prijedor",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      }
+    ]
+  },
+  {
+    "country": "BA",
+    "countryName": "Bosna i Hercegovina",
+    "id": "ba-visoka-poslovno-tehnicka-skola-doboj",
+    "name": "Visoka poslovno-tehnička škola Doboj",
+    "units": [
+      {
+        "id": "ba-visoka-poslovno-tehnicka-skola-doboj-sve",
+        "name": "Visoka poslovno-tehnička škola Doboj",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      }
+    ]
+  },
+  {
+    "country": "BA",
+    "countryName": "Bosna i Hercegovina",
+    "id": "ba-visoka-skola-za-ekonomiju-i-informatiku-prijedor",
+    "name": "Visoka škola za ekonomiju i informatiku Prijedor",
+    "units": [
+      {
+        "id": "ba-visoka-skola-za-ekonomiju-i-informatiku-prijedor-sve",
+        "name": "Visoka škola za ekonomiju i informatiku Prijedor",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "BA",
+    "countryName": "Bosna i Hercegovina",
+    "id": "ba-visoka-skola-za-usluzni-biznis",
+    "name": "Visoka škola za uslužni biznis",
+    "units": [
+      {
+        "id": "ba-visoka-skola-za-usluzni-biznis-sve",
+        "name": "Visoka škola za uslužni biznis",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  }
+]

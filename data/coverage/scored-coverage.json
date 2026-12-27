@@ -361,6 +361,2166 @@
       "lastVerified": "2026-12-20"
     },
     {
+      "profileId": "ba-banja-luka-college-sve-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 4,
+      "advisory": 1,
+      "ratio": 0.75,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-evropski-univerzitet-kallos-tuzla-ef-seminarski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 4,
+      "advisory": 2,
+      "ratio": 0.5,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-evropski-univerzitet-kallos-tuzla-fpn-seminarski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 4,
+      "advisory": 2,
+      "ratio": 0.5,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-evropski-univerzitet-kallos-tuzla-fzn-seminarski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 4,
+      "advisory": 2,
+      "ratio": 0.5,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-evropski-univerzitet-kallos-tuzla-mf-seminarski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 4,
+      "advisory": 2,
+      "ratio": 0.5,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-evropski-univerzitet-kallos-tuzla-pdf-seminarski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 4,
+      "advisory": 2,
+      "ratio": 0.5,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-evropski-univerzitet-kallos-tuzla-pf-seminarski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 4,
+      "advisory": 2,
+      "ratio": 0.5,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-evropski-univerzitet-kallos-tuzla-sve-seminarski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 4,
+      "advisory": 2,
+      "ratio": 0.5,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-evropski-univerzitet-kallos-tuzla-tf-seminarski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 4,
+      "advisory": 2,
+      "ratio": 0.5,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fass-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fass-doktorski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fba-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fba-doktorski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fba-zavrsni",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fedu-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fedu-doktorski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fens-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fens-doktorski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fens-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-flw-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-flw-doktorski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fms-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fms-doktorski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-ipi-sve-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-ius-sve-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-ius-sve-doktorski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-au-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-au-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-fbz-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-fbz-seminarski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-fbz-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-fem-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-fem-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-ff-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-ff-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-fit-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-fit-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-pa-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-pa-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-pf-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-pf-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-sve-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-sve-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-sum-alu-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 4,
+      "advisory": 1,
+      "ratio": 0.75,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-sum-alu-zavrsni",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 4,
+      "advisory": 1,
+      "ratio": 0.75,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-sum-aptf-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-sum-aptf-doktorski",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 1,
+      "advisory": 1,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "ba-sum-aptf-zavrsni",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-sum-ef-doktorski",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 2,
+      "advisory": 2,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "ba-sum-farf-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-sum-farf-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-sum-ff-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-sum-ff-doktorski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-sum-ff-studij-psihologije",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-sum-ff-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-sum-fzs-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-sum-fzs-doktorski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-sum-fzs-seminarski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-sum-fzs-zavrsni",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-sum-mef-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-sum-mef-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 4,
+      "advisory": 1,
+      "ratio": 0.75,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-ubn-sve-seminarski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-ubn-sve-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-ues-ekofis-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-ues-ekofis-doktorski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 3,
+      "advisory": 1,
+      "ratio": 0.6666666666666666,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-ues-ekofis-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-ues-ffvis-doktorski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 3,
+      "advisory": 1,
+      "ratio": 0.6666666666666666,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-ues-fpm-zavrsni",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 3,
+      "advisory": 2,
+      "ratio": 0.3333333333333333,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-ues-maf-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-ues-mef-diplomski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-ues-mef-doktorski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 3,
+      "advisory": 1,
+      "ratio": 0.6666666666666666,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-ues-pfb-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-ues-tfzv-doktorski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 3,
+      "advisory": 1,
+      "ratio": 0.6666666666666666,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unibl-aggf-diplomski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unibl-aggf-doktorski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unibl-agro-diplomski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unibl-agro-doktorski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unibl-au-diplomski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unibl-au-doktorski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unibl-ef-diplomski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unibl-ef-doktorski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unibl-etf-diplomski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unibl-etf-doktorski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 3,
+      "advisory": 2,
+      "ratio": 0.3333333333333333,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unibl-fbn-diplomski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unibl-fbn-doktorski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unibl-fbn-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unibl-ff-diplomski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unibl-ff-doktorski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unibl-ffvs-diplomski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unibl-ffvs-doktorski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unibl-flf-diplomski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unibl-flf-doktorski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unibl-flf-zavrsni",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 3,
+      "advisory": 1,
+      "ratio": 0.6666666666666666,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unibl-fpn-diplomski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unibl-fpn-doktorski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unibl-med-diplomski-diplomski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 3,
+      "advisory": 2,
+      "ratio": 0.3333333333333333,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unibl-med-diplomski-magistarski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unibl-med-doktorski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unibl-med-seminarski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 3,
+      "advisory": 2,
+      "ratio": 0.3333333333333333,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unibl-mf-diplomski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unibl-mf-doktorski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unibl-mf-zavrsni",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 3,
+      "advisory": 3,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "ba-unibl-pf-diplomski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unibl-pf-doktorski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unibl-pmf-diplomski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unibl-pmf-doktorski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unibl-rf-diplomski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unibl-rf-doktorski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unibl-sf-diplomski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unibl-sf-doktorski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unibl-sf-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unibl-tf-diplomski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unibl-tf-doktorski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unibl-tf-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-univerzitet-bijeljina-ff-seminarski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-univerzitet-bijeljina-ff-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-univerzitet-bijeljina-fzp-seminarski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-univerzitet-bijeljina-fzp-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-univerzitet-bijeljina-fzs-seminarski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-univerzitet-bijeljina-fzs-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-univerzitet-bijeljina-pf-seminarski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-univerzitet-bijeljina-pf-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-biotehnicki-fakultet-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-biotehnicki-fakultet-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-ekonomski-fakultet-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-ekonomski-fakultet-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-fakultet-tehnickih-nauka-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-fakultet-tehnickih-nauka-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-sve-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-sve-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-univerzitet-pim-fakultet-racunarskih-nauka-diplomski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-univerzitet-pim-pravnifakultet-diplomski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-univerzitet-pim-sve-diplomski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-univerzitet-u-banja-luci-sve-diplomski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-univerzitet-u-banja-luci-sve-doktorski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unmo-ef-doktorski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unmo-gf-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unmo-mf-diplomski",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 3,
+      "advisory": 3,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "ba-unmo-mf-zavrsni",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 3,
+      "advisory": 3,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "ba-unmo-nf-diplomski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unsa-alu-zavrsni",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unsa-fasto-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unsa-ff-odsjek-za-komparativnu-knjizevnost-i-informacijske-nauke",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unsa-fin-seminarski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unsa-fu-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unsa-fu-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unsa-fzs-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unsa-fzs-doktorski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unsa-gf-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unsa-mf-zavrsni",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unsa-pfsa-hpbih-hdbih",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unsa-ppf-zavrsni",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 4,
+      "advisory": 2,
+      "ratio": 0.5,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unvi-fakultet-informacionih-tehnologija-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unvi-fakultet-informacionih-tehnologija-doktorski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unvi-fakultet-informacionih-tehnologija-seminarski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unvi-fakultet-informacionih-tehnologija-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unvi-fakultet-poslovne-ekonomije-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unvi-fakultet-poslovne-ekonomije-doktorski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unvi-fakultet-poslovne-ekonomije-seminarski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unvi-fakultet-poslovne-ekonomije-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unvi-fakultet-zdravstvenih-studija-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unvi-fakultet-zdravstvenih-studija-doktorski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unvi-fakultet-zdravstvenih-studija-seminarski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unvi-fakultet-zdravstvenih-studija-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unvi-pravni-fakultet-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unvi-pravni-fakultet-doktorski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unvi-pravni-fakultet-seminarski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unvi-pravni-fakultet-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unvi-sve-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unvi-sve-doktorski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unvi-sve-seminarski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unvi-sve-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unze-ff-odsjek-za-njemacki-jezik-i-knjizevnost",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unze-ipf-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unze-ipf-doktorski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-unze-prf-seminarski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-upa-ekf-diplomski-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-upa-ekf-diplomski-magistarski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 4,
+      "advisory": 2,
+      "ratio": 0.5,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-upa-ekf-doktorski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-upa-ekf-seminarski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-upa-ftn-diplomski-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-upa-ftn-diplomski-magistarski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 4,
+      "advisory": 2,
+      "ratio": 0.5,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-upa-ftn-doktorski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-upa-fzn-diplomski-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-upa-fzn-diplomski-magistarski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 4,
+      "advisory": 2,
+      "ratio": 0.5,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-upa-fzn-doktorski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-upa-pef-diplomski-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-upa-pef-diplomski-magistarski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 4,
+      "advisory": 2,
+      "ratio": 0.5,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-upa-pef-doktorski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-upa-ppf-diplomski-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-upa-ppf-diplomski-magistarski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 4,
+      "advisory": 2,
+      "ratio": 0.5,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-upa-ppf-doktorski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-upa-ppf-seminarski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-upa-sve-diplomski-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-upa-sve-diplomski-magistarski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 4,
+      "advisory": 2,
+      "ratio": 0.5,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-upa-sve-doktorski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-ups-sve-diplomski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 3,
+      "advisory": 1,
+      "ratio": 0.6666666666666666,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-ups-sve-doktorski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 3,
+      "advisory": 1,
+      "ratio": 0.6666666666666666,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-ups-sve-seminarski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 3,
+      "advisory": 1,
+      "ratio": 0.6666666666666666,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-victoria-international-university-fakultet-ekonomskih-doktorski",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 4,
+      "advisory": 4,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "ba-victoria-international-university-fakultet-ekonomskih-zavrsni",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 4,
+      "advisory": 4,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "ba-victoria-international-university-fakultet-prava-i-doktorski",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 4,
+      "advisory": 4,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "ba-victoria-international-university-fakultet-prava-i-zavrsni",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 4,
+      "advisory": 4,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "ba-victoria-international-university-fakultet-prometnih-doktorski",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 4,
+      "advisory": 4,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "ba-victoria-international-university-fakultet-prometnih-zavrsni",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 4,
+      "advisory": 4,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "ba-victoria-international-university-fakultet-zdravstvenih-doktorski",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 4,
+      "advisory": 4,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "ba-victoria-international-university-fakultet-zdravstvenih-zavrsni",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 4,
+      "advisory": 4,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "ba-victoria-international-university-sve-doktorski",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 4,
+      "advisory": 4,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "ba-victoria-international-university-sve-zavrsni",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 4,
+      "advisory": 4,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "ba-visoka-medicinska-skola-prijedor-sve-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-visoka-poslovno-tehnicka-skola-doboj-sve-seminarski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-visoka-skola-logos-centar-mostaru-sve-zavrsni",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ba-visoka-skola-za-turizam-i-hotelijerstvo-trebinje-sve-diplomski",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 4,
+      "advisory": 4,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "ba-vstim-sve-zavrsni",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
       "profileId": "bak-diplomski",
       "scoredMachineCheckable": 13,
       "scoredTotal": 13,
@@ -5151,8 +7311,8 @@
       "lastVerified": "2026-12-24"
     }
   ],
-  "scoredMachineCheckable": 4101,
-  "scoredTotal": 4211,
+  "scoredMachineCheckable": 4687,
+  "scoredTotal": 4797,
   "scoredNonMachineCheckable": 110,
   "nonMachineCheckableByCheckId": {
     "citation-style": 71,

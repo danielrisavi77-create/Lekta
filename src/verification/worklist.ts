@@ -28,13 +28,18 @@ import { computePublishedRules } from './published-rules';
 /** Oznaka masovnog odobrenja; takvo pravilo boduje, ali ga covjek jos nije pojedinacno vidio. */
 export const BULK_APPROVAL = 'owner-bulk-approval';
 
+/** Pravilo je po izricitom nalogu vlasnika provjerio agent; nikad se ne broji kao ljudska potvrda. */
+export const AGENT_ORDER = 'agent-owner-order';
+
 export interface WorklistRow {
   profileId: string;
   /** Bodovana pravila odobrena masovno (cekaju ljudski audit). */
   bulk: number;
   /** Bodovana pravila koja je covjek pojedinacno potvrdio. */
   human: number;
-  /** Sva bodovana pravila (bulk + human + eventualno bez verifiedBy). */
+  /** Bodovana pravila koja je po nalogu vlasnika provjerio agent, a ne covjek. */
+  agent: number;
+  /** Sva bodovana pravila (bulk + human + agent + eventualno bez verifiedBy). */
   scored: number;
   /** Pravila oborena u ponovnu provjeru (ne boduju se dok se ne isprave). */
   recheck: number;
@@ -45,6 +50,7 @@ export interface WorklistTotals {
   scoredTotal: number;
   human: number;
   bulk: number;
+  agent: number;
   recheck: number;
   dossiersWritten: number;
 }
@@ -127,7 +133,7 @@ function renderIndex(rows: WorklistRow[], totals: WorklistTotals, orphans: strin
   idx.push('');
   idx.push(`Profila sa scored: ${totals.profilesWithScored}. Scored ukupno: ${totals.scoredTotal}.`);
   idx.push(
-    `Vec ljudski potvrdjeno: ${totals.human}. Za audit (bulk): ${totals.bulk}. Needs-recheck: ${totals.recheck}. Dosjea zapisano: ${totals.dossiersWritten}.`,
+    `Vec ljudski potvrdjeno: ${totals.human}. Za audit (bulk): ${totals.bulk}. Provjerio agent po nalogu vlasnika: ${totals.agent}. Needs-recheck: ${totals.recheck}. Dosjea zapisano: ${totals.dossiersWritten}.`,
   );
   idx.push('');
   if (orphans.length) {
@@ -170,12 +176,14 @@ export function computeWorklist(
   for (const profile of withEntries) {
     const { scored } = computePublishedRules(profile, sources);
     const bulk = scored.filter((e) => e.verifiedBy === BULK_APPROVAL);
-    const human = scored.filter((e) => e.verifiedBy && e.verifiedBy !== BULK_APPROVAL);
+    const human = scored.filter((e) => e.verifiedBy && e.verifiedBy !== BULK_APPROVAL && e.confirmedVia !== AGENT_ORDER);
+    const agent = scored.filter((e) => e.confirmedVia === AGENT_ORDER);
     const recheck = (profile.ruleEntries ?? []).filter((e) => e.status === 'needs-recheck');
     rows.push({
       profileId: profile.id,
       bulk: bulk.length,
       human: human.length,
+      agent: agent.length,
       scored: scored.length,
       recheck: recheck.length,
     });
@@ -196,6 +204,7 @@ export function computeWorklist(
     scoredTotal: rows.reduce((n, r) => n + r.scored, 0),
     human: rows.reduce((n, r) => n + r.human, 0),
     bulk: rows.reduce((n, r) => n + r.bulk, 0),
+    agent: rows.reduce((n, r) => n + r.agent, 0),
     recheck: rows.reduce((n, r) => n + r.recheck, 0),
     dossiersWritten: Object.keys(files).length,
   };

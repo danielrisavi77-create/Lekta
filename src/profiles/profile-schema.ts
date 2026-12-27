@@ -74,7 +74,7 @@ export interface RuleEntry {
    * 3-prolazna provjera, covjek batch odobrio). Honesty trag: nikad ne tvrdimo cisto
    * ljudsku verifikaciju ako je AI radio citanje. Ne utjece na bodovanje (boduje status verified).
    */
-  confirmedVia?: 'human' | 'human-audit' | 'ai-3pass-batch' | 'ai-1pass-batch' | null;
+  confirmedVia?: 'human' | 'human-audit' | 'ai-3pass-batch' | 'ai-1pass-batch' | 'agent-owner-order' | null;
   /**
    * MODALITET izvora: koliko jako izvor obvezuje. Sest razina, jedna vise nego sto se obicno trazi,
    * i to iz izmjerenog razloga: FER dokument ima TRI razine (`mora`/`ne smije` : `treba` :
@@ -94,7 +94,7 @@ export interface RuleEntry {
    * (`scripts/propose_claim_modality.py`), koji NIKAD ne upisuje ublazen modalitet: svaka pojava
    * ublazavanja ide covjeku, jer je pripisivanje ublazavanja pravoj osi citanje, ne uzorak.
    */
-  modalitySource?: 'mechanical' | 'human';
+  modalitySource?: 'mechanical' | 'human' | 'agent-read';
   /**
    * Slobodna biljeska uz pravilo. Koristi se kad se pravilo OZNACI za reverifikaciju: bez zapisa
    * zasto, sljedeca sesija vidi samo `needs-recheck` i mora ponoviti cijelo mjerenje.
@@ -499,7 +499,11 @@ export interface VerifiedProfile {
 /** Jedan zapis iz LEGAL_DEPARTMENT_REGISTRY (data/profiles/legal-departments.json). */
 export interface LegalDepartment {
   id: string;
+  /** Jedinica kojoj pripada; naslijedjene katedre Pravnog fakulteta u Zagrebu ga nemaju. */
+  unitId?: string;
   name: string;
+  /** Nazivi i oznake koje doslovno na naslovnici znace bas ovaj odsjek ili predmet. */
+  prepoznaj?: string[];
   status: ProfileStatusKey;
   programs: string[];
   workTypes: WorkType[];

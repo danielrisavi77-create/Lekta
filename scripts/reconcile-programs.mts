@@ -16,6 +16,7 @@ import {
   VERIFIED_PROFILES_WITH_DRAFTS,
   LEGAL_DEPARTMENTS_WITH_DRAFTS,
 } from '../src/profiles/drafts-runtime';
+import { WORLD_CATALOG, unitsOf } from '../src/catalog/svijet-catalog';
 import { allUnits } from '../src/catalog/catalog-loader';
 import { reconcilePrograms } from '../src/programs/reconcile';
 import { validateProgramRegistry, type ProgramRegistry } from '../src/programs/program-schema';
@@ -33,10 +34,12 @@ if (errors.length) {
   process.exit(1);
 }
 
+// Registar programa je hrvatski Upisnik; profili drugih zemalja u njemu ne mogu imati par.
+const svijet = new Set(unitsOf(WORLD_CATALOG).map((u) => u.id));
 const profiles = [...VERIFIED_PROFILES_WITH_DRAFTS, ...LEGAL_DEPARTMENTS_WITH_DRAFTS].map((p) => ({
   id: p.id,
   unitId: (p as unknown as { unitId?: string }).unitId ?? null,
-}));
+})).filter((p) => !svijet.has(p.unitId ?? ''));
 
 const report = reconcilePrograms(
   registry,

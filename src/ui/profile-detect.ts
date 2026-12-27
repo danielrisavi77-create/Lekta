@@ -27,6 +27,8 @@ export interface DetectedContext {
    * pitanje korisniku.
    */
   unitAssumed?: true;
+  /** Odsjek ili predmet koji naslovnica doslovno imenuje. */
+  departmentId?: string;
 }
 
 /**

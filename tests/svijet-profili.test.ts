@@ -1,0 +1,147 @@
+import { readFileSync } from 'node:fs';
+import { describe, expect, it } from 'vitest';
+import { slozi, zamijeni, dopuniDnevnik, PROVJERIO } from '../scripts/svijet/profili-core.mts';
+import { cjeline, ispravi, nadiCitat, pokrivaVrstu, ucitajPotvrdu, type Izvor, type Potvrda, type Zapis } from '../scripts/svijet/izvori.mts';
+import catalog from '../data/catalog/svijet-catalog.json';
+import departments from '../data/profiles/svijet-departments.json';
+import drafts from '../data/profiles/svijet-ba/drafts/svijet-ba.json';
+import advisoryMap from '../data/profiles/advisory-map.json';
+
+const izvor = { id: 'xx-uputa', title: 'Uputa', url: 'https://primjer.test/u.pdf', snapshotHash: 'a'.repeat(64) } as unknown as Izvor;
+const pravilo = (vrijednost: unknown, extra: object = {}) => ({ vrijednost, citat: `citat za ${JSON.stringify(vrijednost)}`, ...extra });
+const zapis = (id: string, pravila: Zapis['pravila'], extra: Partial<Zapis> = {}): Zapis =>
+  ({ id, unos: `${id}-1`, ustanova: 'Univerzitet Primjer', jedinica: id.endsWith('-sve') ? 'Cijela ustanova' : 'Pravni fakultet', vrste: ['završni'], pravila, dokumenti: [izvor.url], ...extra });
+const ustanove = [{
+  id: 'xx-uni', naziv: 'Univerzitet Primjer',
+  sastavnice: [
+    { id: 'xx-uni-sve', naziv: 'Univerzitet Primjer' },
+    { id: 'xx-uni-pf', naziv: 'Pravni fakultet' },
+    { id: 'xx-uni-ef', naziv: 'Ekonomski fakultet' },
+  ],
+}];
+type Obj = Record<string, any>;
+const pokreni = (zapisi: Zapis[], bezDokaza: string[] = []) => slozi({
+  zemlja: { kod: 'XX', naziv: 'Primjer' }, ustanove, potvrda: { zemlja: 'XX', provjereno: '2026-12-27', provjerio: 'agent', zapisi },
+  dokaz: (z: Zapis, dim: string) => (bezDokaza.includes(`${z.id}|${dim}`) ? null : { izvor, mjesto: 'str. 1' }),
+} as unknown as Parameters<typeof slozi>[0]) as unknown as { katalog: Obj[]; profili: Obj[]; odjeli: Obj[]; nacrti: Record<string, Obj[]>; napomene: string[] };
+
+describe('generator profila po zemljama', () => {
+  const opce = zapis('xx-uni-sve', { font: pravilo(['Arial']), prored: pravilo(1.5) });
+
+  it('pravilo ustanove nasljeduje fakultet, a pravilo fakulteta je jace', () => {
+    const out = pokreni([opce, zapis('xx-uni-pf', { font: pravilo(['Times New Roman', 'Calibri']) })]);
+    const rules = (id: string) => out.profili.find((p) => p.id === id)?.rules;
+    expect(rules('xx-uni-ef-zavrsni')).toMatchObject({ font: ['Arial'], spacing: 1.5 });
+    expect(rules('xx-uni-pf-zavrsni')).toMatchObject({ font: ['Times New Roman', 'Calibri'], spacing: 1.5 });
+  });
+
+  it('nepotvrdjeno pravilo fakulteta ne boduje i ne zamjenjuje ga tiho vrijednost ustanove', () => {
+    const out = pokreni([opce, zapis('xx-uni-pf', { font: pravilo(['Calibri']) })], ['xx-uni-pf|font']);
+    const p = out.profili.find((x) => x.id === 'xx-uni-pf-zavrsni')!;
+    expect(p.rules.font).toBeUndefined();
+    expect(out.nacrti[p.id].find((e) => e.checkId === 'font')).toMatchObject({ status: 'draft', scored: false });
+  });
+
+  it('preporuka je advisory i nije bodovana; obveza jest', () => {
+    const out = pokreni([zapis('xx-uni-pf', { font: pravilo(['Arial'], { preporuka: true }), prored: pravilo(1.5) })]);
+    const e = out.nacrti['xx-uni-pf-zavrsni'];
+    expect(e.find((x) => x.checkId === 'font')).toMatchObject({ status: 'advisory', scored: false, modality: 'recommendation' });
+    expect(e.find((x) => x.checkId !== 'font')).toMatchObject({ status: 'verified', scored: true });
+  });
+
+  it('pravilo predmeta ostaje uz predmet i ne ulazi u fakultet', () => {
+    const out = pokreni([zapis('xx-uni-pf', { font: pravilo(['Arial']) }, { opseg: { predmet: 'Povijest prava' } })]);
+    expect(out.profili).toEqual([]);
+    expect(out.odjeli).toHaveLength(1);
+    expect(out.odjeli[0]).toMatchObject({ unitId: 'xx-uni-pf', name: 'Povijest prava', rules: { font: ['Arial'] } });
+  });
+
+  it('dva dokumenta s razlicitom vrijednoscu ne daju pravilo', () => {
+    const out = pokreni([zapis('xx-uni-pf', { prored: pravilo(1) }), zapis('xx-uni-pf', { prored: pravilo(1.5) }, { unos: 'xx-uni-pf-2' })]);
+    expect(out.profili).toEqual([]);
+    expect(out.napomene.join()).toContain('propisuju razlicito');
+  });
+
+  it('drugi prolaz istog ulaza ne mijenja ni profile ni dnevnik', () => {
+    const jedan = pokreni([opce]);
+    expect(pokreni([opce])).toEqual(jedan);
+    const izXx = (x: Obj) => String(x.id).startsWith('xx-');
+    const tudji = { id: 'hrvatski' };
+    const prvi = zamijeni([tudji] as never, jedan.profili as never, izXx as never);
+    expect(zamijeni(prvi, jedan.profili as never, izXx as never)).toEqual(prvi);
+    expect(prvi[0]).toEqual(tudji);
+    const upis = dopuniDnevnik([], jedan.nacrti, 'xx-', '2026-12-27');
+    expect(upis.length).toBeGreaterThan(0);
+    expect(dopuniDnevnik(upis, jedan.nacrti, 'xx-', '2026-12-28')).toHaveLength(dopuniDnevnik(upis, jedan.nacrti, 'xx-', '2026-12-27').length);
+  });
+});
+
+describe('dokaz citata', () => {
+  it('citat preko granice odlomka i s drugim razmacima je isti citat; druga brojka nije', () => {
+    expect(nadiCitat(['Font: Times New', 'Roman, veličina 12'], 'Times New Roman, veličina  12')).toBe(1);
+    expect(nadiCitat(['prored 1,5 u tekstu'], 'prored 1,0 u tekstu')).toBe(0);
+  });
+
+  it('dokument dokazuje samo vrstu rada koju ureduje', () => {
+    const tekst = ['Seminarski rad se piše fontom Arial. Diplomski rad spominjemo jednom. Seminarski rad ima uvod.'];
+    expect(pokrivaVrstu('seminarski', 'https://x.test/upute.pdf', tekst)).toBe(true);
+    expect(pokrivaVrstu('diplomski', 'https://x.test/upute.pdf', tekst)).toBe(false);
+    expect(pokrivaVrstu('doktorski', 'https://x.test/uputa-doktorski-rad.pdf', ['Arial'])).toBe(true);
+    expect(pokrivaVrstu('završni', 'https://x.test/uputstvo.pdf', ['Uputstvo za pisanje rada'])).toBe(true);
+  });
+
+  it('ispravak vrijedi samo za citat za koji je napisan', () => {
+    const p = { zapisi: [zapis('xx-uni-pf', { font: pravilo(['Arial']) })] } as unknown as Potvrda;
+    const i = { id: 'xx-uni-pf', pravilo: 'font', razlog: '', preporuka: true };
+    expect(ispravi(p, [{ ...i, citat: 'drugi citat' }])).toHaveLength(1);
+    expect(p.zapisi[0].pravila.font.preporuka).toBeUndefined();
+    expect(ispravi(p, [{ ...i, citat: p.zapisi[0].pravila.font.citat }])).toEqual([]);
+    expect(p.zapisi[0].pravila.font.preporuka).toBe(true);
+  });
+});
+
+describe('zapisani podaci za Bosnu i Hercegovinu', () => {
+  const unosi = Object.entries((drafts as unknown as { profiles: Record<string, Obj[] | { ruleEntries: Obj[] }> }).profiles)
+    .flatMap(([id, v]) => (Array.isArray(v) ? v : v.ruleEntries).map((e) => ({ profil: id, ...e } as Obj)));
+
+  it('svaki zapis kaze da je provjerio agent, nikad covjek', () => {
+    const potvrdeni = unosi.filter((e) => e.status !== 'draft');
+    expect(potvrdeni.length).toBeGreaterThan(500);
+    expect(potvrdeni.filter((e) => e.verifiedBy !== PROVJERIO || e.confirmedVia !== 'agent-owner-order' || e.reviewedBy !== null)).toEqual([]);
+    expect(PROVJERIO).toMatch(/^agent /);
+  });
+
+  it('nijedna preporuka ni nacrt nisu bodovani, a stroj ih demotira u analizi', () => {
+    expect(unosi.filter((e) => e.scored && e.status !== 'verified')).toEqual([]);
+    const map = advisoryMap as Record<string, string[]>;
+    const savjeti = unosi.filter((e) => e.status === 'advisory' && !(departments as Obj[]).some((d) => d.id === e.profil));
+    expect(savjeti.length).toBeGreaterThan(0);
+    expect(savjeti.filter((e) => !map[e.profil]?.includes(e.checkId)).map((e) => `${e.profil}/${e.checkId}`)).toEqual([]);
+  });
+
+  it('id profila stane u granicu koju propusta analitika', () => {
+    expect(unosi.map((e) => e.profil).filter((id) => id.length > 80)).toEqual([]);
+  });
+
+  it('odsjek pripada stvarnoj jedinici i nosi svoj unitId', () => {
+    const ids = new Set((catalog as Obj[]).flatMap((i) => i.units.map((u: Obj) => u.id)));
+    expect((departments as Obj[]).filter((d) => !ids.has(d.unitId))).toEqual([]);
+  });
+
+  it('uzorak bodovanih citata doslovno stoji u registriranoj snimci', async () => {
+    const registar = JSON.parse(readFileSync('data/sources/source-registry.json', 'utf8')) as Izvor[];
+    const po = new Map(registar.map((s) => [s.id, s]));
+    const uzorak = [...new Map(unosi.filter((e) => e.scored).map((e) => [e.sourceId, e])).values()]
+      .filter((e) => po.get(e.sourceId)?.snapshotPath.endsWith('.docx'));
+    expect(uzorak.length).toBeGreaterThan(5);
+    for (const e of uzorak) {
+      const dijelovi = await cjeline(new Uint8Array(readFileSync(po.get(e.sourceId)!.snapshotPath)), 'docx');
+      expect(nadiCitat(dijelovi, e.quote), `${e.profil}/${e.checkId}`).toBeGreaterThan(0);
+    }
+  });
+
+  it('nijedan ispravak nije zastario', () => {
+    // Ulazna potvrda se u CI-ju nalazi u repou; bez nje se ispravci nemaju s cime usporediti.
+    expect(ucitajPotvrdu('.', 'ba').zastarjeli).toEqual([]);
+  });
+});

@@ -7,6 +7,8 @@
  * pozivatelj preda (u pregledniku DOM, u testu @xmldom/xmldom), bez globalnih ovisnosti.
  */
 
+import { toLatin } from './cyrillic.ts';
+
 const ENTITIES: Record<string, string> = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
 
 /** HTML-escape za sigurno umetanje u markup (pokriva i jednostruki navodnik radi atributa). */
@@ -63,9 +65,9 @@ export const normalize = (s: unknown): string =>
     .toLowerCase()
     .replace(/[^a-z0-9]/g, '');
 
-/** Normalizirano ime sekcije bez vodecih brojeva ("2.1. Uvod" -> "uvod"). */
+/** Normalizirano ime sekcije bez vodecih brojeva ("2.1. Uvod" -> "uvod"); cirilica se cita kao latinica. */
 export const sectionName = (s: unknown): string =>
-  normalize(String(s || '').replace(/^\s*\d+(?:\.\d+)*\.?\s*/, ''));
+  normalize(toLatin(String(s || '')).replace(/^\s*\d+(?:\.\d+)*\.?\s*/, ''));
 
 /** Atribut elementa uz fallback na lokalno ime bez namespace prefiksa. */
 export const attr = (el: Element | null | undefined, name: string): string | null =>

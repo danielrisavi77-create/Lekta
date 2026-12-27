@@ -136,7 +136,15 @@
       "ferit-doktorski",
       "fgag-doktorski",
       "foozos-doktorski",
-      "kbfst-doktorski"
+      "kbfst-doktorski",
+      "ba-unsa-alu-zavrsni",
+      "ba-unsa-fin-seminarski",
+      "ba-unsa-fzs-doktorski",
+      "ba-unsa-gf-diplomski",
+      "ba-sum-aptf-zavrsni",
+      "ba-sum-ef-doktorski",
+      "ba-sum-ff-doktorski",
+      "ba-unibl-aggf-diplomski"
     ],
     "scannedSourceFiles": [
       "src/analysis/analyze-docx.ts",
@@ -147,7 +155,7 @@
     "dynamicEmitters": [
       {
         "file": "src/analysis/analyze-docx.ts",
-        "line": 389
+        "line": 401
       },
       {
         "file": "src/audits/structure.ts",
@@ -171,7 +179,7 @@
     "uniqueIssueTitles": 77,
     "intakeRejectCodes": 6,
     "compiledCheckIds": 39,
-    "profiles": 512,
+    "profiles": 724,
     "checksWithoutSource": 25,
     "checksWithStableId": 0
   },
@@ -187,7 +195,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 418,
+          "line": 430,
           "provenance": "emitter",
           "titleLiteral": "Abecedni poredak literature"
         }
@@ -217,7 +225,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 402,
+          "line": 414,
           "provenance": "emitter",
           "titleLiteral": "Citirano → literatura"
         }
@@ -237,7 +245,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 424,
+          "line": 436,
           "provenance": "emitter",
           "titleLiteral": "Datumi pristupa mrežnim izvorima"
         }
@@ -255,7 +263,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 417,
+          "line": 429,
           "provenance": "emitter",
           "titleLiteral": "Dosljednost interpunkcije citatnica"
         }
@@ -291,7 +299,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 419,
+          "line": 431,
           "provenance": "emitter",
           "titleLiteral": "Isti autor i godina (a/b/c)"
         }
@@ -346,7 +354,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 402,
+          "line": 414,
           "provenance": "emitter",
           "titleLiteral": "Literatura → citirano"
         }
@@ -364,7 +372,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 416,
+          "line": 428,
           "provenance": "emitter",
           "titleLiteral": "Lokator uz izravne citate"
         }
@@ -382,7 +390,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 420,
+          "line": 432,
           "provenance": "emitter",
           "titleLiteral": "Minimalan broj izvora profila"
         }
@@ -419,7 +427,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 411,
+          "line": 423,
           "provenance": "emitter",
           "titleLiteral": "Potpunost bibliografskih zapisa"
         }
@@ -474,7 +482,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 402,
+          "line": 414,
           "provenance": "emitter",
           "titleLiteral": "Prepoznate citatnice"
         }
@@ -546,7 +554,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 427,
+          "line": 439,
           "provenance": "emitter",
           "titleLiteral": "Izvori ispod slika i tablica"
         }
@@ -565,7 +573,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 426,
+          "line": 438,
           "provenance": "emitter",
           "titleLiteral": "Naslovi slika i grafikona"
         }
@@ -584,7 +592,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 425,
+          "line": 437,
           "provenance": "emitter",
           "titleLiteral": "Naslovi tablica"
         }
@@ -603,7 +611,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 429,
+          "line": 441,
           "provenance": "emitter",
           "titleLiteral": "Oblik poveznica"
         }
@@ -621,7 +629,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 428,
+          "line": 440,
           "provenance": "emitter",
           "titleLiteral": "Popisi slika i tablica"
         }
@@ -807,7 +815,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 374,
+          "line": 386,
           "provenance": "emitter",
           "titleLiteral": "Broj glavnih poglavlja"
         }
@@ -836,7 +844,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 124,
+          "line": 127,
           "provenance": "emitter",
           "titleLiteral": "Brojevi stranica u sadržaju"
         }
@@ -852,7 +860,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 124,
+          "line": 127,
           "provenance": "emitter",
           "titleLiteral": "Detalji automatskog sadržaja"
         }
@@ -871,7 +879,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 369,
+          "line": 381,
           "provenance": "emitter",
           "titleLiteral": "Dijelovi verificiranog profila"
         }
@@ -914,7 +922,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 389,
+          "line": 401,
           "provenance": "emitter",
           "titleLiteral": "Elementi naslovne stranice"
         }
@@ -930,7 +938,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 370,
+          "line": 382,
           "provenance": "emitter",
           "titleLiteral": "Etički aspekti empirijskog istraživanja"
         }
@@ -946,7 +954,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 124,
+          "line": 127,
           "provenance": "emitter",
           "titleLiteral": "Font i veličina sadržaja"
         }
@@ -977,7 +985,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 376,
+          "line": 388,
           "provenance": "emitter",
           "titleLiteral": "Ključne riječi u samom radu"
         }
@@ -993,7 +1001,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 370,
+          "line": 382,
           "provenance": "emitter",
           "titleLiteral": "Metodološka varijanta rada"
         }
@@ -1025,7 +1033,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 124,
+          "line": 127,
           "provenance": "emitter",
           "titleLiteral": "Naslovi dokumenta ↔ sadržaj"
         }
@@ -1109,7 +1117,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 384,
+          "line": 396,
           "provenance": "emitter",
           "titleLiteral": "Omjer Uvoda i Zaključka"
         }
@@ -1128,7 +1136,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 373,
+          "line": 385,
           "provenance": "emitter",
           "titleLiteral": "Opseg u autorskim karticama"
         }
@@ -1159,7 +1167,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 367,
+          "line": 379,
           "provenance": "emitter",
           "titleLiteral": "Osnovni dijelovi rada"
         }
@@ -1207,7 +1215,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 383,
+          "line": 395,
           "provenance": "emitter",
           "titleLiteral": "Profilni opseg riječi"
         }
@@ -1225,7 +1233,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 126,
+          "line": 129,
           "provenance": "emitter",
           "titleLiteral": "Raspored naslovne stranice"
         }
@@ -1243,7 +1251,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 389,
+          "line": 401,
           "provenance": "emitter",
           "titleLiteral": "Redoslijed elemenata naslovnice"
         }
@@ -1274,7 +1282,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 375,
+          "line": 387,
           "provenance": "emitter",
           "titleLiteral": "Sažeci u samom radu"
         }
@@ -1292,7 +1300,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 362,
+          "line": 374,
           "provenance": "emitter",
           "titleLiteral": "Shema numeriranja stranica"
         }
@@ -1308,7 +1316,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 370,
+          "line": 382,
           "provenance": "emitter",
           "titleLiteral": "Struktura metodološkog profila"
         }
@@ -1326,7 +1334,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 126,
+          "line": 129,
           "provenance": "emitter",
           "titleLiteral": "Tipografija korica i naslovnice"
         }
@@ -1345,7 +1353,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 396,
+          "line": 408,
           "provenance": "emitter",
           "titleLiteral": "Uporaba Word stilova naslova"
         }
@@ -1374,13 +1382,13 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 456,
+          "line": 468,
           "provenance": "emitter",
           "titleLiteral": "Tehničko-tipografska dosljednost"
         },
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 458,
+          "line": 470,
           "provenance": "emitter",
           "titleLiteral": "Tehničko-tipografska dosljednost"
         }
@@ -1399,7 +1407,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 417,
+          "line": 429,
           "provenance": "emitter",
           "titleLiteral": "Citatnice koriste nedosljednu interpunkciju"
         }
@@ -1447,7 +1455,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 419,
+          "line": 431,
           "provenance": "emitter",
           "titleLiteral": "Isti autor i godina možda nisu razlučeni slovima"
         }
@@ -1495,7 +1503,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 420,
+          "line": 432,
           "provenance": "emitter",
           "titleLiteral": "Moguće premalo izvora prema verificiranom profilu"
         }
@@ -1511,7 +1519,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 416,
+          "line": 428,
           "provenance": "emitter",
           "titleLiteral": "Mogući izravni citati bez broja stranice"
         }
@@ -1527,7 +1535,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 411,
+          "line": 423,
           "provenance": "emitter",
           "titleLiteral": "Mogući nepotpuni izvori u literaturi"
         }
@@ -1575,7 +1583,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 424,
+          "line": 436,
           "provenance": "emitter",
           "titleLiteral": "Mrežni izvori bez datuma pristupa"
         }
@@ -1607,7 +1615,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 402,
+          "line": 414,
           "provenance": "emitter",
           "titleLiteral": "Neke citatnice nisu pronađene u literaturi"
         }
@@ -1623,7 +1631,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 402,
+          "line": 414,
           "provenance": "emitter",
           "titleLiteral": "Neki izvori iz literature nisu pronađeni u tekstu"
         }
@@ -1655,7 +1663,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 402,
+          "line": 414,
           "provenance": "emitter",
           "titleLiteral": "Nisu prepoznate autor-godina citatnice"
         }
@@ -1680,7 +1688,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 406,
+          "line": 418,
           "provenance": "emitter",
           "titleLiteral": "Odabrani citatni stil nije u potpunosti automatiziran"
         }
@@ -1696,7 +1704,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 418,
+          "line": 430,
           "provenance": "emitter",
           "titleLiteral": "Popis literature možda nije abecedno poredan"
         }
@@ -1726,7 +1734,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 427,
+          "line": 439,
           "provenance": "emitter",
           "titleLiteral": "Mogu nedostajati izvori uz grafičke elemente"
         }
@@ -1742,7 +1750,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 428,
+          "line": 440,
           "provenance": "emitter",
           "titleLiteral": "Mogu nedostajati popisi ilustracija"
         }
@@ -1758,7 +1766,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 429,
+          "line": 441,
           "provenance": "emitter",
           "titleLiteral": "Moguće neispravno zapisane poveznice"
         }
@@ -1774,7 +1782,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 425,
+          "line": 437,
           "provenance": "emitter",
           "titleLiteral": "Neke tablice nemaju prepoznat naslov"
         }
@@ -1790,7 +1798,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 426,
+          "line": 438,
           "provenance": "emitter",
           "titleLiteral": "Neki grafički elementi nemaju prepoznat naslov"
         }
@@ -1905,7 +1913,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 383,
+          "line": 395,
           "provenance": "emitter",
           "titleLiteral": "Broj riječi je izvan raspona odabranog profila (uz ±10% toleranciju)"
         }
@@ -1921,7 +1929,7 @@
       "sources": [
         {
           "file": "src/ui/app.ts",
-          "line": 898,
+          "line": 905,
           "provenance": "demo",
           "titleLiteral": "Dokument ne izgleda kao završni ili diplomski rad"
         }
@@ -1937,7 +1945,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 126,
+          "line": 129,
           "provenance": "emitter",
           "titleLiteral": "Elementi naslovnice nisu centrirani"
         }
@@ -2007,7 +2015,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 126,
+          "line": 129,
           "provenance": "emitter",
           "titleLiteral": "Korice ili naslovnica odstupaju od predloška"
         }
@@ -2023,7 +2031,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 370,
+          "line": 382,
           "provenance": "emitter",
           "titleLiteral": "Metodološku varijantu nije moguće pouzdano prepoznati"
         }
@@ -2087,7 +2095,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 389,
+          "line": 401,
           "provenance": "emitter",
           "titleLiteral": "Naslovna stranica možda nije potpuna"
         }
@@ -2103,7 +2111,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 370,
+          "line": 382,
           "provenance": "emitter",
           "titleLiteral": "Nedostaju dijelovi odabranog metodološkog profila"
         }
@@ -2119,7 +2127,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 369,
+          "line": 381,
           "provenance": "emitter",
           "titleLiteral": "Nedostaju mogući obvezni dijelovi verificiranog profila"
         }
@@ -2135,7 +2143,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 124,
+          "line": 127,
           "provenance": "emitter",
           "titleLiteral": "Neke stavke sadržaja nemaju broj stranice"
         }
@@ -2151,7 +2159,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 396,
+          "line": 408,
           "provenance": "emitter",
           "titleLiteral": "Neki naslovi možda nisu označeni Word stilom"
         }
@@ -2167,7 +2175,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 441,
+          "line": 453,
           "provenance": "emitter",
           "titleLiteral": "Nije moguće utvrditi: rad je učitan kao PDF"
         }
@@ -2183,7 +2191,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 370,
+          "line": 382,
           "provenance": "emitter",
           "titleLiteral": "Nije prepoznat osvrt na etičke aspekte"
         }
@@ -2208,7 +2216,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 367,
+          "line": 379,
           "provenance": "emitter",
           "titleLiteral": "Nisu prepoznati svi osnovni dijelovi rada"
         }
@@ -2249,7 +2257,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 370,
+          "line": 382,
           "provenance": "emitter",
           "titleLiteral": "Odabrana metodološka varijanta možda ne odgovara dokumentu"
         }
@@ -2265,7 +2273,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 384,
+          "line": 396,
           "provenance": "emitter",
           "titleLiteral": "Omjer Uvoda ili Zaključka odstupa od FPZG smjernice"
         }
@@ -2290,7 +2298,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 333,
+          "line": 345,
           "provenance": "emitter",
           "titleLiteral": "Profil ograničeno terenski testiran"
         }
@@ -2306,7 +2314,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 376,
+          "line": 388,
           "provenance": "emitter",
           "titleLiteral": "Provjeri ključne riječi u samom radu"
         }
@@ -2322,7 +2330,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 362,
+          "line": 374,
           "provenance": "emitter",
           "titleLiteral": "Provjeri rimsku i arapsku numeraciju"
         }
@@ -2354,7 +2362,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 375,
+          "line": 387,
           "provenance": "emitter",
           "titleLiteral": "Provjeri sažetke u samom radu"
         }
@@ -2370,7 +2378,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 374,
+          "line": 386,
           "provenance": "emitter",
           "titleLiteral": "Rad ima više glavnih poglavlja od katedarske preporuke"
         }
@@ -2386,7 +2394,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 389,
+          "line": 401,
           "provenance": "emitter",
           "titleLiteral": "Redoslijed naslovne stranice nije očekivan"
         }
@@ -2402,7 +2410,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 394,
+          "line": 406,
           "provenance": "emitter",
           "titleLiteral": "Ručna završna provjera verificiranog profila"
         }
@@ -2418,7 +2426,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 124,
+          "line": 127,
           "provenance": "emitter",
           "titleLiteral": "Sadržaj možda nije ažuriran"
         }
@@ -2434,7 +2442,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 124,
+          "line": 127,
           "provenance": "emitter",
           "titleLiteral": "Sadržaj nije oblikovan kao glavni tekst"
         }
@@ -2459,13 +2467,13 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 456,
+          "line": 468,
           "provenance": "emitter",
           "titleLiteral": "Pronađene su tehničko-tipografske nedosljednosti"
         },
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 458,
+          "line": 470,
           "provenance": "emitter",
           "titleLiteral": "Pronađene su tehničko-tipografske nedosljednosti"
         }
@@ -12802,6 +12810,4246 @@
         "sections": 0,
         "words": 0,
         "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unsa-alu-zavrsni",
+      "unitId": "ba-unsa-alu",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unsa-fin-seminarski",
+      "unitId": "ba-unsa-fin",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unsa-fasto-diplomski",
+      "unitId": "ba-unsa-fasto",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unsa-fu-zavrsni",
+      "unitId": "ba-unsa-fu",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unsa-fu-diplomski",
+      "unitId": "ba-unsa-fu",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unsa-fzs-diplomski",
+      "unitId": "ba-unsa-fzs",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unsa-fzs-doktorski",
+      "unitId": "ba-unsa-fzs",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unsa-gf-diplomski",
+      "unitId": "ba-unsa-gf",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unsa-mf-zavrsni",
+      "unitId": "ba-unsa-mf",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unsa-ppf-zavrsni",
+      "unitId": "ba-unsa-ppf",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-sum-alu-zavrsni",
+      "unitId": "ba-sum-alu",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-sum-alu-diplomski",
+      "unitId": "ba-sum-alu",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-sum-aptf-zavrsni",
+      "unitId": "ba-sum-aptf",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-sum-aptf-diplomski",
+      "unitId": "ba-sum-aptf",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-sum-aptf-doktorski",
+      "unitId": "ba-sum-aptf",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-sum-ef-doktorski",
+      "unitId": "ba-sum-ef",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-sum-farf-zavrsni",
+      "unitId": "ba-sum-farf",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-sum-farf-diplomski",
+      "unitId": "ba-sum-farf",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-sum-ff-zavrsni",
+      "unitId": "ba-sum-ff",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-sum-ff-diplomski",
+      "unitId": "ba-sum-ff",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-sum-ff-doktorski",
+      "unitId": "ba-sum-ff",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-sum-fzs-seminarski",
+      "unitId": "ba-sum-fzs",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-sum-fzs-zavrsni",
+      "unitId": "ba-sum-fzs",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-sum-fzs-diplomski",
+      "unitId": "ba-sum-fzs",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-sum-fzs-doktorski",
+      "unitId": "ba-sum-fzs",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-sum-mef-diplomski",
+      "unitId": "ba-sum-mef",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-sum-mef-doktorski",
+      "unitId": "ba-sum-mef",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unibl-aggf-diplomski",
+      "unitId": "ba-unibl-aggf",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unibl-aggf-doktorski",
+      "unitId": "ba-unibl-aggf",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unibl-agro-diplomski",
+      "unitId": "ba-unibl-agro",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unibl-agro-doktorski",
+      "unitId": "ba-unibl-agro",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unibl-au-diplomski",
+      "unitId": "ba-unibl-au",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unibl-au-doktorski",
+      "unitId": "ba-unibl-au",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unibl-ef-diplomski",
+      "unitId": "ba-unibl-ef",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unibl-ef-doktorski",
+      "unitId": "ba-unibl-ef",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unibl-etf-diplomski",
+      "unitId": "ba-unibl-etf",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unibl-etf-doktorski",
+      "unitId": "ba-unibl-etf",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unibl-fbn-zavrsni",
+      "unitId": "ba-unibl-fbn",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unibl-fbn-diplomski",
+      "unitId": "ba-unibl-fbn",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unibl-fbn-doktorski",
+      "unitId": "ba-unibl-fbn",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unibl-ff-diplomski",
+      "unitId": "ba-unibl-ff",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unibl-ff-doktorski",
+      "unitId": "ba-unibl-ff",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unibl-ffvs-diplomski",
+      "unitId": "ba-unibl-ffvs",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unibl-ffvs-doktorski",
+      "unitId": "ba-unibl-ffvs",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unibl-flf-zavrsni",
+      "unitId": "ba-unibl-flf",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unibl-flf-diplomski",
+      "unitId": "ba-unibl-flf",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unibl-flf-doktorski",
+      "unitId": "ba-unibl-flf",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unibl-fpn-diplomski",
+      "unitId": "ba-unibl-fpn",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unibl-fpn-doktorski",
+      "unitId": "ba-unibl-fpn",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unibl-med-seminarski",
+      "unitId": "ba-unibl-med",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unibl-med-diplomski-diplomski",
+      "unitId": "ba-unibl-med",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unibl-med-diplomski-magistarski",
+      "unitId": "ba-unibl-med",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unibl-med-doktorski",
+      "unitId": "ba-unibl-med",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unibl-mf-zavrsni",
+      "unitId": "ba-unibl-mf",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unibl-mf-diplomski",
+      "unitId": "ba-unibl-mf",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unibl-mf-doktorski",
+      "unitId": "ba-unibl-mf",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unibl-pf-diplomski",
+      "unitId": "ba-unibl-pf",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unibl-pf-doktorski",
+      "unitId": "ba-unibl-pf",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unibl-pmf-diplomski",
+      "unitId": "ba-unibl-pmf",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unibl-pmf-doktorski",
+      "unitId": "ba-unibl-pmf",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unibl-rf-diplomski",
+      "unitId": "ba-unibl-rf",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unibl-rf-doktorski",
+      "unitId": "ba-unibl-rf",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unibl-sf-zavrsni",
+      "unitId": "ba-unibl-sf",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unibl-sf-diplomski",
+      "unitId": "ba-unibl-sf",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unibl-sf-doktorski",
+      "unitId": "ba-unibl-sf",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unibl-tf-zavrsni",
+      "unitId": "ba-unibl-tf",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unibl-tf-diplomski",
+      "unitId": "ba-unibl-tf",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unibl-tf-doktorski",
+      "unitId": "ba-unibl-tf",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-univerzitet-u-banja-luci-sve-diplomski",
+      "unitId": "ba-univerzitet-u-banja-luci-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-univerzitet-u-banja-luci-sve-doktorski",
+      "unitId": "ba-univerzitet-u-banja-luci-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-ues-ekofis-zavrsni",
+      "unitId": "ba-ues-ekofis",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-ues-ekofis-diplomski",
+      "unitId": "ba-ues-ekofis",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-ues-ekofis-doktorski",
+      "unitId": "ba-ues-ekofis",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-ues-ffvis-doktorski",
+      "unitId": "ba-ues-ffvis",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-ues-fpm-zavrsni",
+      "unitId": "ba-ues-fpm",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-ues-maf-zavrsni",
+      "unitId": "ba-ues-maf",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-ues-mef-diplomski",
+      "unitId": "ba-ues-mef",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-ues-mef-doktorski",
+      "unitId": "ba-ues-mef",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-ues-pfb-diplomski",
+      "unitId": "ba-ues-pfb",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-ues-tfzv-doktorski",
+      "unitId": "ba-ues-tfzv",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unze-prf-seminarski",
+      "unitId": "ba-unze-prf",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unze-ipf-diplomski",
+      "unitId": "ba-unze-ipf",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unze-ipf-doktorski",
+      "unitId": "ba-unze-ipf",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unmo-ef-doktorski",
+      "unitId": "ba-unmo-ef",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unmo-gf-diplomski",
+      "unitId": "ba-unmo-gf",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unmo-mf-zavrsni",
+      "unitId": "ba-unmo-mf",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unmo-mf-diplomski",
+      "unitId": "ba-unmo-mf",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unmo-nf-diplomski",
+      "unitId": "ba-unmo-nf",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unvi-sve-seminarski",
+      "unitId": "ba-unvi-sve",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unvi-sve-zavrsni",
+      "unitId": "ba-unvi-sve",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unvi-sve-diplomski",
+      "unitId": "ba-unvi-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unvi-sve-doktorski",
+      "unitId": "ba-unvi-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unvi-fakultet-informacionih-tehnologija-seminarski",
+      "unitId": "ba-unvi-fakultet-informacionih-tehnologija",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unvi-fakultet-informacionih-tehnologija-zavrsni",
+      "unitId": "ba-unvi-fakultet-informacionih-tehnologija",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unvi-fakultet-informacionih-tehnologija-diplomski",
+      "unitId": "ba-unvi-fakultet-informacionih-tehnologija",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unvi-fakultet-informacionih-tehnologija-doktorski",
+      "unitId": "ba-unvi-fakultet-informacionih-tehnologija",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unvi-fakultet-poslovne-ekonomije-seminarski",
+      "unitId": "ba-unvi-fakultet-poslovne-ekonomije",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unvi-fakultet-poslovne-ekonomije-zavrsni",
+      "unitId": "ba-unvi-fakultet-poslovne-ekonomije",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unvi-fakultet-poslovne-ekonomije-diplomski",
+      "unitId": "ba-unvi-fakultet-poslovne-ekonomije",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unvi-fakultet-poslovne-ekonomije-doktorski",
+      "unitId": "ba-unvi-fakultet-poslovne-ekonomije",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unvi-fakultet-zdravstvenih-studija-seminarski",
+      "unitId": "ba-unvi-fakultet-zdravstvenih-studija",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unvi-fakultet-zdravstvenih-studija-zavrsni",
+      "unitId": "ba-unvi-fakultet-zdravstvenih-studija",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unvi-fakultet-zdravstvenih-studija-diplomski",
+      "unitId": "ba-unvi-fakultet-zdravstvenih-studija",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unvi-fakultet-zdravstvenih-studija-doktorski",
+      "unitId": "ba-unvi-fakultet-zdravstvenih-studija",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unvi-pravni-fakultet-seminarski",
+      "unitId": "ba-unvi-pravni-fakultet",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unvi-pravni-fakultet-zavrsni",
+      "unitId": "ba-unvi-pravni-fakultet",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unvi-pravni-fakultet-diplomski",
+      "unitId": "ba-unvi-pravni-fakultet",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-unvi-pravni-fakultet-doktorski",
+      "unitId": "ba-unvi-pravni-fakultet",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-ubn-sve-seminarski",
+      "unitId": "ba-ubn-sve",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-ubn-sve-zavrsni",
+      "unitId": "ba-ubn-sve",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-univerzitet-bijeljina-ff-seminarski",
+      "unitId": "ba-univerzitet-bijeljina-ff",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-univerzitet-bijeljina-ff-zavrsni",
+      "unitId": "ba-univerzitet-bijeljina-ff",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-univerzitet-bijeljina-fzp-seminarski",
+      "unitId": "ba-univerzitet-bijeljina-fzp",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-univerzitet-bijeljina-fzp-zavrsni",
+      "unitId": "ba-univerzitet-bijeljina-fzp",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-univerzitet-bijeljina-fzs-seminarski",
+      "unitId": "ba-univerzitet-bijeljina-fzs",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-univerzitet-bijeljina-fzs-zavrsni",
+      "unitId": "ba-univerzitet-bijeljina-fzs",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-univerzitet-bijeljina-pf-seminarski",
+      "unitId": "ba-univerzitet-bijeljina-pf",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-univerzitet-bijeljina-pf-zavrsni",
+      "unitId": "ba-univerzitet-bijeljina-pf",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-ups-sve-seminarski",
+      "unitId": "ba-ups-sve",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-ups-sve-diplomski",
+      "unitId": "ba-ups-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-ups-sve-doktorski",
+      "unitId": "ba-ups-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-ius-sve-diplomski",
+      "unitId": "ba-ius-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-ius-sve-doktorski",
+      "unitId": "ba-ius-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fass-diplomski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-fass",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fass-doktorski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-fass",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fba-zavrsni",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-fba",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fba-diplomski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-fba",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fba-doktorski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-fba",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fedu-diplomski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-fedu",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fedu-doktorski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-fedu",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fens-zavrsni",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-fens",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fens-diplomski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-fens",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fens-doktorski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-fens",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-flw-diplomski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-flw",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-flw-doktorski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-flw",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fms-diplomski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-fms",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fms-doktorski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-fms",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-ipi-sve-zavrsni",
+      "unitId": "ba-ipi-sve",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-sve-zavrsni",
+      "unitId": "ba-slobomir-p-univerzitet-sve",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-sve-diplomski",
+      "unitId": "ba-slobomir-p-univerzitet-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-au-zavrsni",
+      "unitId": "ba-slobomir-p-univerzitet-au",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-au-diplomski",
+      "unitId": "ba-slobomir-p-univerzitet-au",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-fbz-seminarski",
+      "unitId": "ba-slobomir-p-univerzitet-fbz",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-fbz-zavrsni",
+      "unitId": "ba-slobomir-p-univerzitet-fbz",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-fbz-diplomski",
+      "unitId": "ba-slobomir-p-univerzitet-fbz",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-fem-zavrsni",
+      "unitId": "ba-slobomir-p-univerzitet-fem",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-fem-diplomski",
+      "unitId": "ba-slobomir-p-univerzitet-fem",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-ff-zavrsni",
+      "unitId": "ba-slobomir-p-univerzitet-ff",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-ff-diplomski",
+      "unitId": "ba-slobomir-p-univerzitet-ff",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-fit-zavrsni",
+      "unitId": "ba-slobomir-p-univerzitet-fit",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-fit-diplomski",
+      "unitId": "ba-slobomir-p-univerzitet-fit",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-pa-zavrsni",
+      "unitId": "ba-slobomir-p-univerzitet-pa",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-pa-diplomski",
+      "unitId": "ba-slobomir-p-univerzitet-pa",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-pf-zavrsni",
+      "unitId": "ba-slobomir-p-univerzitet-pf",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-pf-diplomski",
+      "unitId": "ba-slobomir-p-univerzitet-pf",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-upa-sve-diplomski-diplomski",
+      "unitId": "ba-upa-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-upa-sve-diplomski-magistarski",
+      "unitId": "ba-upa-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-upa-sve-doktorski",
+      "unitId": "ba-upa-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-upa-ekf-seminarski",
+      "unitId": "ba-upa-ekf",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-upa-ekf-diplomski-diplomski",
+      "unitId": "ba-upa-ekf",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-upa-ekf-diplomski-magistarski",
+      "unitId": "ba-upa-ekf",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-upa-ekf-doktorski",
+      "unitId": "ba-upa-ekf",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-upa-ftn-diplomski-diplomski",
+      "unitId": "ba-upa-ftn",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-upa-ftn-diplomski-magistarski",
+      "unitId": "ba-upa-ftn",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-upa-ftn-doktorski",
+      "unitId": "ba-upa-ftn",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-upa-fzn-diplomski-diplomski",
+      "unitId": "ba-upa-fzn",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-upa-fzn-diplomski-magistarski",
+      "unitId": "ba-upa-fzn",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-upa-fzn-doktorski",
+      "unitId": "ba-upa-fzn",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-upa-pef-diplomski-diplomski",
+      "unitId": "ba-upa-pef",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-upa-pef-diplomski-magistarski",
+      "unitId": "ba-upa-pef",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-upa-pef-doktorski",
+      "unitId": "ba-upa-pef",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-upa-ppf-seminarski",
+      "unitId": "ba-upa-ppf",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-upa-ppf-diplomski-diplomski",
+      "unitId": "ba-upa-ppf",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-upa-ppf-diplomski-magistarski",
+      "unitId": "ba-upa-ppf",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-upa-ppf-doktorski",
+      "unitId": "ba-upa-ppf",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-univerzitet-pim-sve-diplomski",
+      "unitId": "ba-univerzitet-pim-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-univerzitet-pim-fakultet-racunarskih-nauka-diplomski",
+      "unitId": "ba-univerzitet-pim-fakultet-racunarskih-nauka",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-univerzitet-pim-pravnifakultet-diplomski",
+      "unitId": "ba-univerzitet-pim-pravnifakultet",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-vstim-sve-zavrsni",
+      "unitId": "ba-vstim-sve",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-visoka-skola-logos-centar-mostaru-sve-zavrsni",
+      "unitId": "ba-visoka-skola-logos-centar-mostaru-sve",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-banja-luka-college-sve-diplomski",
+      "unitId": "ba-banja-luka-college-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-evropski-univerzitet-kallos-tuzla-sve-seminarski",
+      "unitId": "ba-evropski-univerzitet-kallos-tuzla-sve",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-evropski-univerzitet-kallos-tuzla-ef-seminarski",
+      "unitId": "ba-evropski-univerzitet-kallos-tuzla-ef",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-evropski-univerzitet-kallos-tuzla-fpn-seminarski",
+      "unitId": "ba-evropski-univerzitet-kallos-tuzla-fpn",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-evropski-univerzitet-kallos-tuzla-fzn-seminarski",
+      "unitId": "ba-evropski-univerzitet-kallos-tuzla-fzn",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-evropski-univerzitet-kallos-tuzla-mf-seminarski",
+      "unitId": "ba-evropski-univerzitet-kallos-tuzla-mf",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-evropski-univerzitet-kallos-tuzla-pdf-seminarski",
+      "unitId": "ba-evropski-univerzitet-kallos-tuzla-pdf",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-evropski-univerzitet-kallos-tuzla-pf-seminarski",
+      "unitId": "ba-evropski-univerzitet-kallos-tuzla-pf",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-evropski-univerzitet-kallos-tuzla-tf-seminarski",
+      "unitId": "ba-evropski-univerzitet-kallos-tuzla-tf",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-sve-zavrsni",
+      "unitId": "ba-univerzitet-finra-tuzla-sve",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-sve-diplomski",
+      "unitId": "ba-univerzitet-finra-tuzla-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-biotehnicki-fakultet-zavrsni",
+      "unitId": "ba-univerzitet-finra-tuzla-biotehnicki-fakultet",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-biotehnicki-fakultet-diplomski",
+      "unitId": "ba-univerzitet-finra-tuzla-biotehnicki-fakultet",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-ekonomski-fakultet-zavrsni",
+      "unitId": "ba-univerzitet-finra-tuzla-ekonomski-fakultet",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-ekonomski-fakultet-diplomski",
+      "unitId": "ba-univerzitet-finra-tuzla-ekonomski-fakultet",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-fakultet-tehnickih-nauka-zavrsni",
+      "unitId": "ba-univerzitet-finra-tuzla-fakultet-tehnickih-nauka",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-fakultet-tehnickih-nauka-diplomski",
+      "unitId": "ba-univerzitet-finra-tuzla-fakultet-tehnickih-nauka",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-zavrsni",
+      "unitId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-diplomski",
+      "unitId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-visoka-skola-za-turizam-i-hotelijerstvo-trebinje-sve-diplomski",
+      "unitId": "ba-visoka-skola-za-turizam-i-hotelijerstvo-trebinje-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-victoria-international-university-sve-zavrsni",
+      "unitId": "ba-victoria-international-university-sve",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-victoria-international-university-sve-doktorski",
+      "unitId": "ba-victoria-international-university-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-victoria-international-university-fakultet-ekonomskih-zavrsni",
+      "unitId": "ba-victoria-international-university-fakultet-ekonomskih",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-victoria-international-university-fakultet-ekonomskih-doktorski",
+      "unitId": "ba-victoria-international-university-fakultet-ekonomskih",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-victoria-international-university-fakultet-prava-i-zavrsni",
+      "unitId": "ba-victoria-international-university-fakultet-prava-i",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-victoria-international-university-fakultet-prava-i-doktorski",
+      "unitId": "ba-victoria-international-university-fakultet-prava-i",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-victoria-international-university-fakultet-prometnih-zavrsni",
+      "unitId": "ba-victoria-international-university-fakultet-prometnih",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-victoria-international-university-fakultet-prometnih-doktorski",
+      "unitId": "ba-victoria-international-university-fakultet-prometnih",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-victoria-international-university-fakultet-zdravstvenih-zavrsni",
+      "unitId": "ba-victoria-international-university-fakultet-zdravstvenih",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-victoria-international-university-fakultet-zdravstvenih-doktorski",
+      "unitId": "ba-victoria-international-university-fakultet-zdravstvenih",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-visoka-medicinska-skola-prijedor-sve-zavrsni",
+      "unitId": "ba-visoka-medicinska-skola-prijedor-sve",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ba-visoka-poslovno-tehnicka-skola-doboj-sve-seminarski",
+      "unitId": "ba-visoka-poslovno-tehnicka-skola-doboj-sve",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
         "fusnote": 0
       }
     }
