@@ -12,6 +12,7 @@ import { join } from 'node:path';
 import { DOMParser } from '@xmldom/xmldom';
 import { extractText, getDocumentProxy } from 'unpdf';
 import { TABLICE_ZNAKOVA } from '../source-watch/read.mjs';
+import { readHtml } from '../source-watch/html.mjs';
 import { htmlText } from '../../src/programs/upisnik-evidence-snapshots';
 import { readZip } from '../../src/repair/zip-codec';
 
@@ -64,7 +65,12 @@ export async function cjeline(bytes: Uint8Array, vrsta: Vrsta): Promise<string[]
     const { text } = await extractText(await getDocumentProxy(new Uint8Array(bytes), { cMapUrl: TABLICE_ZNAKOVA }), { mergePages: false });
     return text;
   }
-  if (vrsta === 'html') return htmlText(otvoreno(new TextDecoder().decode(bytes))).split(/\n+/).map((r) => r.trim()).filter(Boolean);
+  if (vrsta === 'html') {
+    const html = otvoreno(new TextDecoder().decode(bytes));
+    // Lose sastavljena stranica rusi DOM parser; tada je cita citac pretrazivaca, koji ne gradi stablo.
+    try { return htmlText(html).split(/\n+/).map((r) => r.trim()).filter(Boolean);
+    } catch { return readHtml(html).blocks.map((b: { text: string }) => b.text); }
+  }
   if (vrsta === 'doc') {
     return (await new WordExtractor().extract(Buffer.from(bytes))).getBody().split(/\r?\n/).filter((r) => r.trim());
   }
@@ -242,6 +248,8 @@ const SKUPNI: [RegExp, (v: string) => boolean][] = [
 ];
 /** "Zavrsni rad na (osnovnim i) master studijama": dokument o zavrsnom radu ureduje i master. */
 const ZAVRSNI_NA_MASTERU = /(?:завршн|zavr[šs]n)\p{L}* (?:рад|rad)\p{L}* (?:на|na) (?:\p{L}+ (?:и|i) )?(?:мастер|master|магист|magist)/u;
+/** Prepoznaju li se u dokumentima zemlje vrste rada njezinim rijecima. */
+export const imaVrste = (zemlja: string): boolean => zemlja in PO_ZEMLJI || ['ba', 'rs', 'me', 'si', 'mk'].includes(zemlja);
 /** Toliko spomena u tekstu znaci da dokument vrstu rada ureduje, a ne da je samo spominje. */
 const UREDJUJE = 10;
 

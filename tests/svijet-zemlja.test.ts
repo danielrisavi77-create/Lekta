@@ -1,0 +1,83 @@
+import { readFileSync } from 'node:fs';
+import { describe, expect, it } from 'vitest';
+import { dodaj, konkretnihPodataka, neskladCitata, odlomci, odziv, zaCitanje, type Procitano } from '../scripts/svijet/citanje.mts';
+import { cjeline, imaVrste } from '../scripts/svijet/izvori.mts';
+
+const popis = { ustanove: [{ naziv: 'Sveuciliste A', sastavnice: [{ id: 'xx-a-sve', naziv: 'Sveuciliste A' }, { id: 'xx-a-pravo', naziv: 'Pravo' }] }] };
+const procitano = (x: Partial<Procitano> = {}): Procitano => ({ id: 'xx-a-pravo', url: 'https://a.example/upute.pdf', vrste: ['diplomski'], pravila: { velicina: { v: 12, c: 'Schriftgröße 12 Punkt' } }, ...x });
+
+describe('koji se dokument cita', () => {
+  it('broji konkretne podatke, a spomen bez vrijednosti nije podatak', () => {
+    expect(konkretnihPodataka(['Schriftgröße 12, Zeilenabstand 1,5, Rand links 3 cm, Times New Roman'])).toBe(4);
+    expect(konkretnihPodataka(['Bitte achten Sie auf Schriftgröße, Zeilenabstand und Ränder.'])).toBe(0);
+  });
+  it('uputi je dovoljan jedan podatak, a dokumentu pod sumnjom trebaju dva', () => {
+    expect(zaCitanje({ presuda: 'upute', odlomci: ['interligne 1,5'] })).toBe(true);
+    expect(zaCitanje({ presuda: 'mozda', odlomci: ['interligne 1,5'] })).toBe(false);
+    expect(zaCitanje({ presuda: 'mozda', odlomci: ['interligne 1,5', 'police Arial'] })).toBe(true);
+  });
+  it('citac dobiva samo okolinu podataka', () => {
+    const t = odlomci(`${'uvod '.repeat(200)}Margini 2,5 cm su sve četiri.${' kraj'.repeat(200)}`);
+    expect(t).toHaveLength(1);
+    expect(t[0]).toContain('Margini 2,5 cm');
+    expect(t[0]!.length).toBeLessThan(400);
+  });
+});
+
+describe('vrijednost mora slijediti iz citata', () => {
+  it.each([
+    ['velicina', 12, 'letra de doce puntos'], ['velicina', [11, 12], 'Schriftgröße 11 oder 12, 1,5-zeilig'],
+    ['prored', 1.5, 'Zeilenabstand 1½-zeilig'], ['prored', 1.5, 'interlineado de 1’5'], ['prored', 1.5, 'interlinea 1, 5'], ['prored', 2, 'doble espacio'],
+    ['margine', { gore: 2.5, dolje: 2.5, lijevo: 3, desno: 2.5 }, 'margine 25 mm, lijeva 30 mm'], ['margine', { gore: 2.54, dolje: 2.54, lijevo: 2.54, desno: 2.54 }, '1 inch on all sides'],
+    ['font', ['Times New Roman'], 'фонт Тimes New Roman'], ['font', ['Arial', 'Courier New'], 'Arial / Courrier'],
+  ])('%s %j slijedi iz "%s"', (polje, vrijednost, citat) => expect(neskladCitata(polje, { vrijednost, citat })).toEqual([]));
+  it.each([
+    ['velicina', 11, 'Schriftgröße 12'], ['prored', 1.5, 'interlinea 1,5 cm'], ['prored', 2, 'interligne 1,5'],
+    ['margine', { gore: 3, dolje: 3, lijevo: 3, desno: 2.5 }, 'superiore: 3 cm'], ['font', ['Arial', 'Aptos'], 'Schriftart Aptos (11 pt)'],
+  ])('%s %j ne slijedi iz "%s"', (polje, vrijednost, citat) => expect(neskladCitata(polje, { vrijednost, citat })).not.toEqual([]));
+});
+
+describe('slaganje potvrde', () => {
+  it('nova uputa dobiva iducu oznaku, preporuku prepoznaje i u samom citatu', () => {
+    const prvi = dodaj([], [procitano()], popis).zapisi;
+    const { zapisi, odbijeno } = dodaj(prvi, [procitano(), procitano({ url: 'https://a.example/b.pdf', samo: 'Katedra', sken: true, pravila: { velicina: { v: [12], c: 'empfohlen: 12 Punkt' } } })], popis);
+    expect(odbijeno).toEqual([]);
+    expect(zapisi.map((z) => z.unos)).toEqual(['xx-a-pravo-1', 'xx-a-pravo-2']);
+    expect(zapisi[0]!.vrste).toEqual(['magistarski']);
+    expect(zapisi[1]).toMatchObject({ opseg: { odsjek: 'Katedra' }, sken: true, pravila: { velicina: { vrijednost: 12, preporuka: true } } });
+  });
+  it('odbija nepoznatu ili krivu jedinicu i vrijednost koje nema u citatu', () => {
+    const { zapisi, odbijeno } = dodaj([], [
+      procitano({ id: 'xx-b' }), procitano({ url: 'https://a.example/2', napomena: 'KRIVA JEDINICA: Medicina' }),
+      procitano({ url: 'https://a.example/3', pravila: { velicina: { v: 11, c: 'Schriftgröße 12 Punkt' } } }), procitano({ url: 'https://a.example/4', pravila: {} }),
+    ], popis);
+    expect(zapisi).toEqual([]);
+    expect(odbijeno).toHaveLength(4);
+    expect(odbijeno[2]).toContain('ne slijedi iz citata: velicina 11');
+  });
+});
+
+describe('zemlja prije objave', () => {
+  it('odziv imenuje poznate dokumente koje pretrazivac nije nasao, a selidbu domene ne broji kao propust', () => {
+    expect(odziv([{ url: 'https://a.example/x/Upute%20za%20rad.pdf' }, { url: 'https://a.example/y.pdf' }], ['https://novi.example/upute za rad.pdf']))
+      .toEqual({ nadeno: 1, propusteno: ['https://a.example/y.pdf'] });
+  });
+  it('svaka zemlja u katalogu ima sve postavke na jednom mjestu', () => {
+    const zemlje = JSON.parse(readFileSync('discovery/svijet/zemlje.json', 'utf8')) as { kod: string; adresa?: string; ocr?: string[] }[];
+    const katalog = JSON.parse(readFileSync('data/catalog/svijet-catalog.json', 'utf8')) as { country: string }[];
+    for (const kod of new Set(katalog.map((u) => u.country))) {
+      const z = zemlje.find((x) => x.kod === kod);
+      expect(z?.adresa, kod).toMatch(/^[a-z-]+$/);
+      expect(z?.ocr?.length, kod).toBeGreaterThan(0);
+      expect(imaVrste(kod.toLowerCase()), kod).toBe(true);
+    }
+    expect(new Set(zemlje.flatMap((z) => z.adresa ?? [])).size).toBe(zemlje.filter((z) => z.adresa).length);
+    expect(imaVrste('xx')).toBe(false);
+  });
+  it('sadrzaj skriven iza klika ulazi u tekst', async () => {
+    const html = '<!doctype html><html><body><details><summary>Upute</summary><p>Schriftgröße 12</p></details><div style="display:none"><p>Rand 3 cm</p></div></body></html>';
+    const t = (await cjeline(new TextEncoder().encode(html), 'html')).join(' ');
+    expect(t).toContain('Schriftgröße 12');
+    expect(t).toContain('Rand 3 cm');
+  });
+});
