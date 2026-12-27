@@ -281,6 +281,8 @@ async fn obradi(o: &Arc<Okolina>, z: &Zadatak, url: &Url, host: &str, u: &Ustano
         Odgovor::Kvar(k, p, r) => return Obrada::Kvar(k, p, r),
     };
     let mut s = Zapis { ustanova: u.id.clone(), url: url.to_string(), vrsta: z.veza.vrsta, sha: citaj::sazmi(&bajtovi), etag, izmjena, krug: 0, mirno: 0, presuda: None, naziv: z.veza.naziv.clone(), veze: vec![] };
+    // Napusten posluzitelj zna na sve odgovoriti s 200 i praznim tijelom: ustanova je vjerojatno na novoj adresi.
+    if matches!(z.veza.vrsta, Vrsta::Stranica | Vrsta::Dokument | Vrsta::Pocetna) && bajtovi.trim_ascii().is_empty() { return Obrada::Kvar(204, None, "prazan odgovor".into()) }
     let _mjesto = o.citaca.acquire().await.expect("semafor");
     if matches!(z.veza.vrsta, Vrsta::Stranica | Vrsta::Dokument | Vrsta::Pocetna) && (bajtovi.starts_with(b"%PDF") || bajtovi.starts_with(b"PK\x03\x04") || bajtovi.starts_with(&[0xd0, 0xcf, 0x11, 0xe0])) {
         s.vrsta = Vrsta::Dokument;
@@ -290,8 +292,10 @@ async fn obradi(o: &Arc<Okolina>, z: &Zadatak, url: &Url, host: &str, u: &Ustano
             for d in citaj::paket(&bajtovi) { dijelovi.extend(citaj::dokument(d).await) }
             if !dijelovi.is_empty() { tekst = Some(dijelovi.join(" ")) }
         }
+        let r = o.rjecnik.za(&u.jezik);
+        if z.veza.ocjena >= 7 && bajtovi.starts_with(b"PK") && r.predlozak(&naziv_i_mjesto(&z.veza.naziv, url).0) { if let Some(t) = &mut tekst { t.push_str(&citaj::oblik_predloska(&bajtovi)) } }
         // Sken s nazivom upute je nalaz koji treba procitati covjek; ostali skenovi nisu.
-        s.presuda = Some(match tekst.map_or(Presuda::Necitljivo, |t| o.rjecnik.za(&u.jezik).presudi(&t, z.veza.ocjena)) { Presuda::Sken if z.veza.ocjena < 10 => Presuda::Necitljivo, p => p });
+        s.presuda = Some(match tekst.map_or(Presuda::Necitljivo, |t| r.presudi(&t, z.veza.ocjena)) { Presuda::Sken if z.veza.ocjena < 10 => Presuda::Necitljivo, p => p });
         return Obrada::Gotovo(Box::new(s), false);
     }
     if z.veza.vrsta == Vrsta::Dokument && !vrsta.contains("html") { s.presuda = Some(Presuda::Necitljivo); return Obrada::Gotovo(Box::new(s), false) }

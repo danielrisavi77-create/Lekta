@@ -58,6 +58,8 @@ const IZRADA: u16 = 256;
 /// Primjer ili metodologija izrade: uputa, ali prevruca rijec za trazenje.
 const UZOR: u16 = 512;
 const CASOPIS: u16 = 1024;
+/// Prazan rad s postavljenim stilovima: oblik je u datoteci, a ne u recenicama.
+const PREDLOZAK: u16 = 2048;
 
 pub struct Rjecnik { nazivi: Popis, oblik: Popis, rad: Popis, trazi: HashMap<String, String>, jezici: HashMap<String, u32> }
 
@@ -65,7 +67,7 @@ pub struct Rjecnik { nazivi: Popis, oblik: Popis, rad: Popis, trazi: HashMap<Str
 pub struct Citac<'a> { r: &'a Rjecnik, jezici: u32 }
 
 #[derive(serde::Deserialize)]
-struct Jezik { uputa: Vec<String>, rad: Vec<String>, put: Vec<String>, #[serde(default)] slabo: Vec<String>, #[serde(default)] objava: Vec<String>, #[serde(default)] akti: Vec<String>, #[serde(default)] postupak: Vec<String>, #[serde(default)] izrada: Vec<String>, #[serde(default)] uzor: Vec<String>, #[serde(default)] casopis: Vec<String>, ne: Vec<String>, trazi: String }
+struct Jezik { uputa: Vec<String>, rad: Vec<String>, put: Vec<String>, #[serde(default)] slabo: Vec<String>, #[serde(default)] objava: Vec<String>, #[serde(default)] akti: Vec<String>, #[serde(default)] postupak: Vec<String>, #[serde(default)] izrada: Vec<String>, #[serde(default)] uzor: Vec<String>, #[serde(default)] casopis: Vec<String>, #[serde(default)] predlozak: Vec<String>, ne: Vec<String>, trazi: String }
 
 #[derive(Debug, PartialEq, Clone, Copy, serde::Serialize, serde::Deserialize)]
 #[serde(rename_all = "lowercase")]
@@ -82,7 +84,7 @@ impl Rjecnik {
             let bit = 1u32 << i;
             jezici.insert(kod.clone(), bit);
             rad.extend(x.rad.iter().map(|w| (w.clone(), (RAD, bit))));
-            for (w, k) in [(x.uputa, UPUTA), (x.rad, RAD), (x.put, PUT), (x.slabo, SLABO), (x.objava, OBJAVA), (x.akti, AKTI), (x.postupak, POSTUPAK), (x.izrada, IZRADA), (x.uzor, UZOR), (x.casopis, CASOPIS), (x.ne, NE)] { n.extend(w.into_iter().map(|w| (w, (k, bit)))) }
+            for (w, k) in [(x.uputa, UPUTA), (x.rad, RAD), (x.put, PUT), (x.slabo, SLABO), (x.objava, OBJAVA), (x.akti, AKTI), (x.postupak, POSTUPAK), (x.izrada, IZRADA), (x.uzor, UZOR), (x.casopis, CASOPIS), (x.predlozak, PREDLOZAK | UPUTA), (x.ne, NE)] { n.extend(w.into_iter().map(|w| (w, (k, bit)))) }
             trazi.insert(kod, x.trazi);
         }
         // Slova A do H su vrste oblika; prve tri (font, prored, margine) nose najvise.
@@ -142,8 +144,10 @@ impl Citac<'_> {
         }
     }
 
+    pub fn predlozak(&self, naziv: &str) -> bool { self.oznake(naziv) & PREDLOZAK != 0 }
+
     /// Koliko puta tekst govori kao uputa ili pravilnik; sam studentski rad to ne cini.
-    fn pravila(&self, t: &str) -> usize { let mut n = 0; self.r.nazivi.broji(t, self.jezici, |k| n += (k == UPUTA) as usize); n }
+    fn pravila(&self, t: &str) -> usize { let mut n = 0; self.r.nazivi.broji(t, self.jezici, |k| n += (k & UPUTA != 0) as usize); n }
 
     /// Uputa mora govoriti o radu i o vise vrsta oblikovanja, od kojih barem jedna nije tek dio rada.
     /// Kad vec naziv kaze da je rijec o uputi za rad (ocjena 10), dovoljna je jedna jaka vrsta, a pravilnik o radu bez
@@ -215,6 +219,21 @@ mod tests {
         assert_eq!((n(u, false, "Upute za pisanje seminarskih radova", "/upute"), n(m, false, "Smjernice", "/diplomski-rad/smjernice")), (Some(u), Some(m)));
         assert_eq!(n(m, false, "Pravila za pisanje i izrada diplomskog rada", "/diplomandi"), Some(m));
         assert_eq!(r.za("sl").nalaz(u, true, "Skupne usmeritve za pripravo zaključnih del", &Url::parse("https://f.si/a.pdf").unwrap()), Some(u));
+    }
+    /// Sto se nauci na jednoj zemlji vrijedi za sve: predlozak u Wordu prepoznaje se na svakom jeziku.
+    #[test]
+    fn predlozak_i_zavrsetak_studija() {
+        let r = Rjecnik::novi();
+        for (j, n) in [("en", "Thesis template"), ("hr", "Predložak za Završni rad"), ("sl", "Predloga za diplomsko delo"), ("de", "Vorlage Bachelorarbeit"), ("fr", "Modèle de mémoire"), ("es", "Plantilla TFG"), ("pt", "Modelo de TCC"), ("it", "Modello tesi di laurea"), ("pl", "Szablon pracy dyplomowej"), ("cs", "Šablona diplomové práce"), ("tr", "Tez şablonu"), ("uk", "Шаблон дипломної роботи"), ("id", "Template skripsi"), ("ja", "論文テンプレート"), ("zh", "学位论文模板"), ("sr", "Шаблон за мастер рад"), ("hu", "Szakdolgozat sablon"), ("mk", "Шаблон за магистерски труд")] {
+            assert!(r.za(j).predlozak(n), "{n}");
+            assert_eq!(r.za(j).dokument(n, "", false), 10, "{n}");
+        }
+        assert!(!r.za("hr").predlozak("Upute za završni rad") && !r.za("hr").predlozak("Predstavljanje studija"));
+        for (j, n) in [("hr", "Pravilnik o postupku provedbe završetka studija za studije STRO"), ("sr", "Правилник о завршетку студија"), ("sl", "Pravilnik o zaključku študija"), ("hu", "Záróvizsga szabályzat"), ("cs", "Pravidla státních závěrečných zkoušek"), ("pl", "Regulamin egzaminu dyplomowego"), ("es", "Reglamento de trabajos de titulación"), ("mk", "Правилник за завршување на студии")] {
+            assert_eq!(r.za(j).dokument(n, "", false), 10, "{n}");
+        }
+        let predlozak = "ZAVRŠNI RAD Ime Prezime Zagreb. ZAVRŠNI RAD Mentor Student. Izjavljujem da sam ovaj rad izradio samostalno koristeći znanja stečena tijekom studija i navedenu literaturu. SADRŽAJ POPIS SLIKA POPIS TABLICA SAŽETAK SUMMARY UVOD Podnaslov uvoda NASLOV POGLAVLJA ZAKLJUČAK LITERATURA PRILOZI ";
+        assert_eq!((r.za("hr").presudi(predlozak, 10), r.za("hr").presudi(&format!("{predlozak} font  prored  margin "), 10)), (Presuda::Ne, Presuda::Upute));
     }
     #[test]
     fn srodni_jezici() {
