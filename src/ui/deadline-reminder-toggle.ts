@@ -44,12 +44,12 @@ export function renderDeadlineReminderToggleIfAvailable(ctx: DeadlineReminderCon
   span.textContent = `Podsjeti me e-mailom 7 dana i 1 dan prije roka (${formatDate(entry.deadlineDate)})`;
   wrapper.append(checkbox, span);
 
-  // Iskrena oznaka: rok koji je AI auto-provjerio, ali covjek jos nije rucno potvrdio.
+  // Iskrena oznaka: rok koji je AI auto-provjerio, ali jos nije pojedinacno potvrden.
   if (entry.confirmed !== true && entry.verification?.autoVerified === true) {
     const note = document.createElement('small');
     note.className = 'lekta-deadline-toggle__note';
     note.style.display = 'block';
-    note.textContent = 'Rok automatski provjeren iz sluzbenog izvora (ceka zavrsnu rucnu potvrdu).';
+    note.textContent = 'Rok je automatski provjeren u službenom izvoru. Prije predaje provjeri ga i na stranici fakulteta.';
     wrapper.appendChild(note);
   }
 

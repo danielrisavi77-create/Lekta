@@ -7948,7 +7948,7 @@
       "advisory": 0,
       "ratio": 1,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-27"
     },
     {
       "profileId": "effectus-seminarski",
@@ -7958,7 +7958,7 @@
       "advisory": 0,
       "ratio": 1,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-27"
     },
     {
       "profileId": "effectus-zavrsni",
@@ -7968,7 +7968,7 @@
       "advisory": 0,
       "ratio": 1,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-27"
     },
     {
       "profileId": "efos-diplomski",
@@ -7988,7 +7988,7 @@
       "advisory": 1,
       "ratio": 0.9230769230769231,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-27"
     },
     {
       "profileId": "efos-opci-akademski-rad",
@@ -8018,7 +8018,7 @@
       "advisory": 1,
       "ratio": 0.9230769230769231,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-27"
     },
     {
       "profileId": "efos-zavrsni",
@@ -8218,7 +8218,7 @@
       "advisory": 2,
       "ratio": 0.8888888888888888,
       "state": "scored",
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-27"
     },
     {
       "profileId": "erf-doktorski",
@@ -10768,7 +10768,7 @@
       "advisory": 0,
       "ratio": 1,
       "state": "scored",
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-27"
     },
     {
       "profileId": "ferit-doktorski",
@@ -10788,7 +10788,7 @@
       "advisory": 0,
       "ratio": 1,
       "state": "scored",
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-27"
     },
     {
       "profileId": "fesb-diplomski",
@@ -11068,7 +11068,7 @@
       "advisory": 5,
       "ratio": 0.6153846153846154,
       "state": "scored",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "profileId": "ffri-pedagogija-seminarski",
@@ -11418,7 +11418,7 @@
       "advisory": 9,
       "ratio": 0.5714285714285714,
       "state": "scored",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "profileId": "fizos-zavrsni",
@@ -11428,7 +11428,7 @@
       "advisory": 2,
       "ratio": 0.8571428571428571,
       "state": "scored",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "profileId": "fizri-diplomski",
@@ -11528,7 +11528,7 @@
       "advisory": 3,
       "ratio": 0.8888888888888888,
       "state": "scored",
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-27"
     },
     {
       "profileId": "foi-zavrsni",
@@ -11538,7 +11538,7 @@
       "advisory": 3,
       "ratio": 0.8888888888888888,
       "state": "scored",
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-27"
     },
     {
       "profileId": "foozos-diplomski",
@@ -11578,7 +11578,7 @@
       "advisory": 6,
       "ratio": 0.45454545454545453,
       "state": "scored",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "profileId": "foozpu-diplomski",
@@ -20908,7 +20908,7 @@
       "advisory": 0,
       "ratio": 1,
       "state": "scored",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "profileId": "kbfst-doktorski",
@@ -20928,7 +20928,7 @@
       "advisory": 3,
       "ratio": 0.8,
       "state": "scored",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "profileId": "kemos-diplomski",
@@ -20958,7 +20958,7 @@
       "advisory": 1,
       "ratio": 1,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-27"
     },
     {
       "profileId": "kif-doktorski",
@@ -20978,7 +20978,7 @@
       "advisory": 1,
       "ratio": 1,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-27"
     },
     {
       "profileId": "kifos-diplomski",
@@ -21008,7 +21008,7 @@
       "advisory": 10,
       "ratio": 0.55,
       "state": "scored",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "profileId": "kifst-doktorski",
@@ -21028,7 +21028,7 @@
       "advisory": 1,
       "ratio": 0.9166666666666666,
       "state": "scored",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "profileId": "ktfst-diplomski",
@@ -21498,7 +21498,7 @@
       "advisory": 1,
       "ratio": 0.9230769230769231,
       "state": "scored",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "profileId": "medri-promocija-zdravlja-specijalisticki",
@@ -22998,7 +22998,7 @@
       "advisory": 18,
       "ratio": 0.4642857142857143,
       "state": "scored",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "profileId": "pbf-doktorski",
@@ -23018,7 +23018,7 @@
       "advisory": 5,
       "ratio": 0.7058823529411765,
       "state": "scored",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "profileId": "pfri-diplomski",
@@ -23408,7 +23408,7 @@
       "advisory": 0,
       "ratio": 1,
       "state": "scored",
-      "lastVerified": "2026-08-01"
+      "lastVerified": "2026-12-27"
     },
     {
       "profileId": "pravri-zavrsni",
@@ -24238,7 +24238,7 @@
       "advisory": 15,
       "ratio": 0.4827586206896552,
       "state": "scored",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "profileId": "ptfos-zavrsni",
@@ -24248,7 +24248,7 @@
       "advisory": 2,
       "ratio": 0.8571428571428571,
       "state": "scored",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "profileId": "pvzg-specijalisticki",
@@ -24288,7 +24288,7 @@
       "advisory": 1,
       "ratio": 1,
       "state": "scored",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "profileId": "rgnf-doktorski",
@@ -28068,7 +28068,7 @@
       "advisory": 3,
       "ratio": 0.9333333333333333,
       "state": "scored",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "profileId": "sumfak-doktorski",
@@ -28088,7 +28088,7 @@
       "advisory": 2,
       "ratio": 1,
       "state": "scored",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "profileId": "tfpu-diplomski",

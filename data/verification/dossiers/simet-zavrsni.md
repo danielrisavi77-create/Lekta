@@ -1,8 +1,8 @@
 # Verifikacijski dosje: simet-zavrsni
 
-Covjek potvrdjuje, AI ne proglasava verified. Otvori PDF snapshot na lokatoru (sourcePage), provjeri VRIJEDNOST protiv DOSLOVNOG citata, pa postavi verifiedBy=svoje ime (i po zelji reviewedBy).
+Potvrdjuje agent (odluka vlasnika 27. 12. 2026.). Citat mora DOSLOVNO stajati u snapshotu, a VRIJEDNOST slijediti iz njega; verifiedBy istinito kaze tko je provjerio.
 
-Scored ukupno: 6. Vec ljudski potvrdjeno: 6. Za audit (bulk): 0. Needs-recheck: 2.
+Scored ukupno: 6. Potvrdio covjek: 6. Za audit (bulk): 0. Needs-recheck: 2.
 
 ## Needs-recheck (2)
 

@@ -19,13 +19,14 @@
       "quote": "Font: Times New Roman",
       "status": "verified",
       "scored": true,
-      "verifiedBy": "owner-bulk-approval",
-      "lastVerified": "2026-12-25",
-      "confirmedVia": "ai-1pass-batch",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
+      "lastVerified": "2026-12-27",
+      "confirmedVia": "agent-owner-order",
       "verifiedHash": "20ccaeab2d6a40bbca621483bad9b1947fd2cd5103ba089e86956e8b23495357",
       "autoFixable": true,
       "fixerId": "font-fixer",
-      "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Vrijednost je ista kao u Uputama iz 2021.; promijenjen je samo izvor. Razina je program-page jer je izvor dokument Odsjeka (prije binding uz pregled izdanja iz 2021.); novo izdanje nema drugi pregled."
+      "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Vrijednost je ista kao u Uputama iz 2021.; promijenjen je samo izvor. Razina je program-page jer je izvor dokument Odsjeka (prije binding uz pregled izdanja iz 2021.); novo izdanje nema drugi pregled.",
+      "reviewedBy": null
     },
     {
       "ruleId": "ffri-kulturalni-diplomski--font-size",
@@ -45,13 +46,14 @@
       "quote": "Veličina: 12pt, za fusnote 10pt",
       "status": "verified",
       "scored": true,
-      "verifiedBy": "owner-bulk-approval",
-      "lastVerified": "2026-12-25",
-      "confirmedVia": "ai-1pass-batch",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
+      "lastVerified": "2026-12-27",
+      "confirmedVia": "agent-owner-order",
       "verifiedHash": "20ccaeab2d6a40bbca621483bad9b1947fd2cd5103ba089e86956e8b23495357",
       "autoFixable": true,
       "fixerId": "font-fixer",
-      "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Vrijednost je ista kao u Uputama iz 2021.; promijenjen je samo izvor. Razina je program-page jer je izvor dokument Odsjeka (prije binding uz pregled izdanja iz 2021.); novo izdanje nema drugi pregled."
+      "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Vrijednost je ista kao u Uputama iz 2021.; promijenjen je samo izvor. Razina je program-page jer je izvor dokument Odsjeka (prije binding uz pregled izdanja iz 2021.); novo izdanje nema drugi pregled.",
+      "reviewedBy": null
     },
     {
       "ruleId": "ffri-kulturalni-diplomski--line-spacing",
@@ -69,13 +71,14 @@
       "quote": "Prored: 1,5",
       "status": "verified",
       "scored": true,
-      "verifiedBy": "owner-bulk-approval",
-      "lastVerified": "2026-12-25",
-      "confirmedVia": "ai-1pass-batch",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
+      "lastVerified": "2026-12-27",
+      "confirmedVia": "agent-owner-order",
       "verifiedHash": "20ccaeab2d6a40bbca621483bad9b1947fd2cd5103ba089e86956e8b23495357",
       "autoFixable": true,
       "fixerId": "line-spacing-fixer",
-      "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Vrijednost je ista kao u Uputama iz 2021.; promijenjen je samo izvor. Razina je program-page jer je izvor dokument Odsjeka (prije binding uz pregled izdanja iz 2021.); novo izdanje nema drugi pregled."
+      "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Vrijednost je ista kao u Uputama iz 2021.; promijenjen je samo izvor. Razina je program-page jer je izvor dokument Odsjeka (prije binding uz pregled izdanja iz 2021.); novo izdanje nema drugi pregled.",
+      "reviewedBy": null
     },
     {
       "ruleId": "ffri-kulturalni-diplomski--margins",
@@ -98,13 +101,14 @@
       "quote": "Margine: 2,5 cm",
       "status": "verified",
       "scored": true,
-      "verifiedBy": "owner-bulk-approval",
-      "lastVerified": "2026-12-25",
-      "confirmedVia": "ai-1pass-batch",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
+      "lastVerified": "2026-12-27",
+      "confirmedVia": "agent-owner-order",
       "verifiedHash": "20ccaeab2d6a40bbca621483bad9b1947fd2cd5103ba089e86956e8b23495357",
       "autoFixable": true,
       "fixerId": "margins-fixer",
-      "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Vrijednost je ista kao u Uputama iz 2021.; promijenjen je samo izvor. Razina je program-page jer je izvor dokument Odsjeka (prije binding uz pregled izdanja iz 2021.); novo izdanje nema drugi pregled."
+      "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Vrijednost je ista kao u Uputama iz 2021.; promijenjen je samo izvor. Razina je program-page jer je izvor dokument Odsjeka (prije binding uz pregled izdanja iz 2021.); novo izdanje nema drugi pregled.",
+      "reviewedBy": null
     },
     {
       "ruleId": "ffri-kulturalni-diplomski--paper-size",
@@ -122,13 +126,14 @@
       "quote": "Diplomski rad otisnut je na papiru A4 formata (210 x 297 mm)",
       "status": "verified",
       "scored": true,
-      "verifiedBy": "owner-bulk-approval",
-      "lastVerified": "2026-12-25",
-      "confirmedVia": "ai-1pass-batch",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
+      "lastVerified": "2026-12-27",
+      "confirmedVia": "agent-owner-order",
       "verifiedHash": "20ccaeab2d6a40bbca621483bad9b1947fd2cd5103ba089e86956e8b23495357",
       "autoFixable": true,
       "fixerId": "paper-size-fixer",
-      "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Vrijednost je ista kao u Uputama iz 2021.; promijenjen je samo izvor. Razina je program-page jer je izvor dokument Odsjeka (prije binding uz pregled izdanja iz 2021.); novo izdanje nema drugi pregled."
+      "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Vrijednost je ista kao u Uputama iz 2021.; promijenjen je samo izvor. Razina je program-page jer je izvor dokument Odsjeka (prije binding uz pregled izdanja iz 2021.); novo izdanje nema drugi pregled.",
+      "reviewedBy": null
     },
     {
       "ruleId": "ffri-kulturalni-diplomski--justify",
@@ -146,13 +151,14 @@
       "quote": "Poravnanje: obostrano",
       "status": "verified",
       "scored": true,
-      "verifiedBy": "owner-bulk-approval",
-      "lastVerified": "2026-12-25",
-      "confirmedVia": "ai-1pass-batch",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
+      "lastVerified": "2026-12-27",
+      "confirmedVia": "agent-owner-order",
       "verifiedHash": "20ccaeab2d6a40bbca621483bad9b1947fd2cd5103ba089e86956e8b23495357",
       "autoFixable": true,
       "fixerId": "alignment-fixer",
-      "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Vrijednost je ista kao u Uputama iz 2021.; promijenjen je samo izvor. Razina je program-page jer je izvor dokument Odsjeka (prije binding uz pregled izdanja iz 2021.); novo izdanje nema drugi pregled."
+      "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Vrijednost je ista kao u Uputama iz 2021.; promijenjen je samo izvor. Razina je program-page jer je izvor dokument Odsjeka (prije binding uz pregled izdanja iz 2021.); novo izdanje nema drugi pregled.",
+      "reviewedBy": null
     },
     {
       "ruleId": "ffri-kulturalni-diplomski--footnote-size",
@@ -172,11 +178,12 @@
       "quote": "Veličina: 12pt, za fusnote 10pt",
       "status": "verified",
       "scored": true,
-      "verifiedBy": "owner-bulk-approval",
-      "lastVerified": "2026-12-25",
-      "confirmedVia": "ai-1pass-batch",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
+      "lastVerified": "2026-12-27",
+      "confirmedVia": "agent-owner-order",
       "verifiedHash": "20ccaeab2d6a40bbca621483bad9b1947fd2cd5103ba089e86956e8b23495357",
-      "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Vrijednost je ista kao u Uputama iz 2021.; promijenjen je samo izvor. Razina je program-page jer je izvor dokument Odsjeka (prije binding uz pregled izdanja iz 2021.); novo izdanje nema drugi pregled."
+      "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Vrijednost je ista kao u Uputama iz 2021.; promijenjen je samo izvor. Razina je program-page jer je izvor dokument Odsjeka (prije binding uz pregled izdanja iz 2021.); novo izdanje nema drugi pregled.",
+      "reviewedBy": null
     },
     {
       "ruleId": "ffri-kulturalni-diplomski--required-section-rules",
@@ -325,11 +332,12 @@
       "quote": "Diplomski rad treba sadržavati sljedeće formalne elemente i sadržajne cjeline:",
       "status": "verified",
       "scored": true,
-      "lastVerified": "2026-12-25",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Vrijednost je ista kao u Uputama iz 2021.; promijenjen je samo izvor.",
       "verifiedHash": "20ccaeab2d6a40bbca621483bad9b1947fd2cd5103ba089e86956e8b23495357",
-      "confirmedVia": "ai-1pass-batch"
+      "confirmedVia": "agent-owner-order",
+      "reviewedBy": null
     }
   ]
 }

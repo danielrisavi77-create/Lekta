@@ -96,7 +96,7 @@ describe('completion ledger: drift', () => {
 });
 
 describe('completion ledger: nijedan redak ne tvrdi vise nego sto dokazuje', () => {
-  it('A i B traze ljudski potvrdjena pravila, fakultetski popravak I dokaz na dokumentu', () => {
+  it('A i B traze potvrdjena pravila, fakultetski popravak I dokaz na dokumentu', () => {
     for (const row of fresh.rows) {
       if (row.claim !== 'A' && row.claim !== 'B') continue;
       expect(row.rules, `${row.profileId}: razina ${row.claim} bez potpuno verificiranih pravila`).toBe('verified');

@@ -214,14 +214,15 @@
       "quote": "Maximum 2500 characters with spaces.",
       "status": "verified",
       "scored": true,
-      "verifiedBy": "owner-bulk-approval",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "note": "Predložak traži karticu na engleskom samo za diplomski rad (\"OVA STRANICA POTREBNA JE PRI IZRADI DIPLOMSKOG RADA\"). Bodovano po trajnom odobrenju vlasnika od 2026-12-24 da službena pravila fakulteta ulaze u bodovanje bez pitanja; izvor je pročitao agent, a vlasnik ovaj zapis nije osobno pregledao.",
       "modality": "directive",
       "modalitySource": "agent-read",
       "scope": "whole",
       "verifiedHash": "1773255a260cb9605b38b69acbc64296411f95d298b11cc1adb957b01984bd35",
-      "lastVerified": "2026-12-25",
-      "confirmedVia": "ai-1pass-batch"
+      "lastVerified": "2026-12-27",
+      "confirmedVia": "agent-owner-order",
+      "reviewedBy": null
     },
     {
       "ruleId": "rgnf-diplomski--element-caption-rules-figure",

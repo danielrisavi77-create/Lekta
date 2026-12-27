@@ -3,7 +3,7 @@
  *
  * Svaki dokument iz nalazi/<kod>.json dohvati se ponovno, sken se procita lokalnim citacem (tesseract), a
  * `izvuciPravila` izvuce vrijednosti s doslovnim citatom. Ishod je pravila/<kod>.json: prijedlozi koje potvrduje
- * covjek. Nista se ne boduje i nista ne ide u profile. Dokument s istim otiskom kao prosli put ne cita se ponovno.
+ * agent uz isti citat. Dok nisu potvrdeni, ne boduju se i ne idu u profile. Dokument s istim otiskom kao prosli put ne cita se ponovno.
  */
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';

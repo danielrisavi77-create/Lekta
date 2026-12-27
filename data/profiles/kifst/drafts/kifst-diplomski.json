@@ -241,11 +241,11 @@
       "scored": true,
       "autoFixable": true,
       "fixerId": "font-fixer",
-      "lastVerified": "2026-12-25",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
       "verifiedHash": "2f750f7792e7e01c0e9e16d0352e40848accdab69a35a4f607143c88cb20bb82",
-      "confirmedVia": "ai-1pass-batch",
+      "confirmedVia": "agent-owner-order",
       "note": "Isti tekst stoji i u Prilogu 2. Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"); vlasnik izvor nije pojedinačno čitao."
     },
     {
@@ -268,11 +268,11 @@
       "scored": true,
       "autoFixable": true,
       "fixerId": "font-fixer",
-      "lastVerified": "2026-12-25",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
       "verifiedHash": "2f750f7792e7e01c0e9e16d0352e40848accdab69a35a4f607143c88cb20bb82",
-      "confirmedVia": "ai-1pass-batch",
+      "confirmedVia": "agent-owner-order",
       "note": "Isti tekst stoji i u Prilogu 2. Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"); vlasnik izvor nije pojedinačno čitao."
     },
     {
@@ -293,11 +293,11 @@
       "scored": true,
       "autoFixable": true,
       "fixerId": "line-spacing-fixer",
-      "lastVerified": "2026-12-25",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
       "verifiedHash": "2f750f7792e7e01c0e9e16d0352e40848accdab69a35a4f607143c88cb20bb82",
-      "confirmedVia": "ai-1pass-batch",
+      "confirmedVia": "agent-owner-order",
       "note": "Isti tekst stoji i u Prilogu 2. Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"); vlasnik izvor nije pojedinačno čitao."
     },
     {
@@ -318,11 +318,11 @@
       "scored": true,
       "autoFixable": true,
       "fixerId": "alignment-fixer",
-      "lastVerified": "2026-12-25",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
       "verifiedHash": "2f750f7792e7e01c0e9e16d0352e40848accdab69a35a4f607143c88cb20bb82",
-      "confirmedVia": "ai-1pass-batch",
+      "confirmedVia": "agent-owner-order",
       "note": "Isti tekst stoji i u Prilogu 2. Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"); vlasnik izvor nije pojedinačno čitao."
     },
     {
@@ -348,11 +348,11 @@
       "scored": true,
       "autoFixable": true,
       "fixerId": "margins-fixer",
-      "lastVerified": "2026-12-25",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
       "verifiedHash": "2f750f7792e7e01c0e9e16d0352e40848accdab69a35a4f607143c88cb20bb82",
-      "confirmedVia": "ai-1pass-batch",
+      "confirmedVia": "agent-owner-order",
       "note": "Isti tekst stoji i u Prilogu 2. Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"); vlasnik izvor nije pojedinačno čitao."
     },
     {
@@ -381,11 +381,11 @@
       "quote": "Font – naslovi: Times New Roman 14pt BOLD",
       "status": "verified",
       "scored": true,
-      "lastVerified": "2026-12-25",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
       "verifiedHash": "2f750f7792e7e01c0e9e16d0352e40848accdab69a35a4f607143c88cb20bb82",
-      "confirmedVia": "ai-1pass-batch",
+      "confirmedVia": "agent-owner-order",
       "note": "Isti tekst stoji i u Prilogu 2. Podnaslovi iz iste cjeline: \"Font – podnaslovi: Times New Roman 14pt\". Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"); vlasnik izvor nije pojedinačno čitao."
     },
     {
@@ -404,11 +404,11 @@
       "quote": "Ostale su stranice označene rednim brojem koji se nalazi u sredini na dnu stranice.",
       "status": "verified",
       "scored": true,
-      "lastVerified": "2026-12-25",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
       "verifiedHash": "2f750f7792e7e01c0e9e16d0352e40848accdab69a35a4f607143c88cb20bb82",
-      "confirmedVia": "ai-1pass-batch",
+      "confirmedVia": "agent-owner-order",
       "note": "Isti tekst stoji i u Prilogu 2. Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"); vlasnik izvor nije pojedinačno čitao."
     },
     {
@@ -450,11 +450,11 @@
       "quote": "Nakon naslovne stranice navodi se sadržaj.",
       "status": "verified",
       "scored": true,
-      "lastVerified": "2026-12-25",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
       "verifiedHash": "2f750f7792e7e01c0e9e16d0352e40848accdab69a35a4f607143c88cb20bb82",
-      "confirmedVia": "ai-1pass-batch",
+      "confirmedVia": "agent-owner-order",
       "note": "Isti tekst stoji i u Prilogu 2. Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"); vlasnik izvor nije pojedinačno čitao."
     },
     {
@@ -477,11 +477,11 @@
       "quote": "Zaključak te popis literature (Literatura) i drugih izvora podataka koji su korišteni u izradi završnog/diplomskog rada i to navedenim redoslijedom",
       "status": "verified",
       "scored": true,
-      "lastVerified": "2026-12-25",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
       "verifiedHash": "2f750f7792e7e01c0e9e16d0352e40848accdab69a35a4f607143c88cb20bb82",
-      "confirmedVia": "ai-1pass-batch",
+      "confirmedVia": "agent-owner-order",
       "note": "Isti tekst stoji i u Prilogu 2. Popis u oba priloga, i za stručnu i za znanstvenu temu, počinje Uvodom. Znanstvena tema ima i Dosadašnja istraživanja, Cilj, Probleme i hipoteze, Metodologiju te Rezultate i raspravu. Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"); vlasnik izvor nije pojedinačno čitao."
     },
     {
@@ -503,11 +503,11 @@
       "quote": "Sažetak mora sadržavati do maksimalno 300 riječi.",
       "status": "verified",
       "scored": true,
-      "lastVerified": "2026-12-25",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
       "verifiedHash": "2f750f7792e7e01c0e9e16d0352e40848accdab69a35a4f607143c88cb20bb82",
-      "confirmedVia": "ai-1pass-batch",
+      "confirmedVia": "agent-owner-order",
       "note": "Isti tekst stoji i u Prilogu 2. Granica od 300 riječi vrijedi i za engleski sažetak, ali se ne boduje: između naslova ABSTRACT i teksta stoji prevedeni naslov rada, pa bi ga provjera ubrojila. Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"); vlasnik izvor nije pojedinačno čitao."
     },
     {
@@ -531,11 +531,11 @@
       "quote": "Kratak opis slike ili grafikona stavlja se ispod slike odnosno grafikona, a opis tablice stavlja se neposredno iznad tablice.",
       "status": "verified",
       "scored": true,
-      "lastVerified": "2026-12-25",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
       "verifiedHash": "2f750f7792e7e01c0e9e16d0352e40848accdab69a35a4f607143c88cb20bb82",
-      "confirmedVia": "ai-1pass-batch",
+      "confirmedVia": "agent-owner-order",
       "note": "Isti tekst stoji i u Prilogu 2. Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"); vlasnik izvor nije pojedinačno čitao."
     },
     {
@@ -554,11 +554,11 @@
       "quote": "CITIRANJE I NAVOĐENJE IZVORA PO APA STANDARDU",
       "status": "verified",
       "scored": true,
-      "lastVerified": "2026-12-25",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
       "verifiedHash": "2f750f7792e7e01c0e9e16d0352e40848accdab69a35a4f607143c88cb20bb82",
-      "confirmedVia": "ai-1pass-batch",
+      "confirmedVia": "agent-owner-order",
       "note": "Isti tekst stoji i u Prilogu 2. Upute ne navode izdanje APA stila; oznaka apa7 je najbliža koju Lekta ima. Pravilo o \"i sur.\" za 3 do 5 autora odgovara APA 6 i stoji u činjenicama. Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"); vlasnik izvor nije pojedinačno čitao."
     },
     {
@@ -577,11 +577,11 @@
       "quote": "citat treba staviti u navodnike i napisati na kojoj stranici izvornika se nalazi",
       "status": "verified",
       "scored": true,
-      "lastVerified": "2026-12-25",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
       "verifiedHash": "2f750f7792e7e01c0e9e16d0352e40848accdab69a35a4f607143c88cb20bb82",
-      "confirmedVia": "ai-1pass-batch",
+      "confirmedVia": "agent-owner-order",
       "note": "Isti tekst stoji i u Prilogu 2. Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"); vlasnik izvor nije pojedinačno čitao."
     }
   ],

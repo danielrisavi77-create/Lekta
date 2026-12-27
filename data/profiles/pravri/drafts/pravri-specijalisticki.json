@@ -20,10 +20,10 @@
       "autoFixable": true,
       "fixerId": "paper-size-fixer",
       "verifiedHash": "1943a0cbb283419c152c8d42da42080384c73297d2f69ea643ce1251d74b1e08",
-      "lastVerified": "2026-08-01",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
-      "confirmedVia": "owner-bulk-approval"
+      "confirmedVia": "agent-owner-order"
     },
     {
       "ruleId": "pravri-specijalisticki--margins",
@@ -31,7 +31,12 @@
       "scope": "whole",
       "modalitySource": "mechanical",
       "checkId": "margins",
-      "value": { "top": 2.5, "right": 2.5, "bottom": 2.5, "left": 2.5 },
+      "value": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
       "category": "format",
       "label": "Margine",
       "machineCheckable": true,
@@ -44,10 +49,10 @@
       "autoFixable": true,
       "fixerId": "margins-fixer",
       "verifiedHash": "1943a0cbb283419c152c8d42da42080384c73297d2f69ea643ce1251d74b1e08",
-      "lastVerified": "2026-08-01",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
-      "confirmedVia": "owner-bulk-approval"
+      "confirmedVia": "agent-owner-order"
     },
     {
       "ruleId": "pravri-specijalisticki--line-spacing",
@@ -68,10 +73,10 @@
       "autoFixable": true,
       "fixerId": "line-spacing-fixer",
       "verifiedHash": "1943a0cbb283419c152c8d42da42080384c73297d2f69ea643ce1251d74b1e08",
-      "lastVerified": "2026-08-01",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
-      "confirmedVia": "owner-bulk-approval"
+      "confirmedVia": "agent-owner-order"
     },
     {
       "ruleId": "pravri-specijalisticki--font",
@@ -79,7 +84,9 @@
       "scope": "body",
       "modalitySource": "mechanical",
       "checkId": "font",
-      "value": ["Times New Roman"],
+      "value": [
+        "Times New Roman"
+      ],
       "category": "format",
       "label": "Vrsta slova",
       "machineCheckable": true,
@@ -92,10 +99,10 @@
       "autoFixable": true,
       "fixerId": "font-fixer",
       "verifiedHash": "1943a0cbb283419c152c8d42da42080384c73297d2f69ea643ce1251d74b1e08",
-      "lastVerified": "2026-08-01",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
-      "confirmedVia": "owner-bulk-approval"
+      "confirmedVia": "agent-owner-order"
     },
     {
       "ruleId": "pravri-specijalisticki--font-size",
@@ -116,10 +123,10 @@
       "autoFixable": true,
       "fixerId": "font-fixer",
       "verifiedHash": "1943a0cbb283419c152c8d42da42080384c73297d2f69ea643ce1251d74b1e08",
-      "lastVerified": "2026-08-01",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
-      "confirmedVia": "owner-bulk-approval"
+      "confirmedVia": "agent-owner-order"
     }
   ],
   "generatedAt": "2026-08-01"

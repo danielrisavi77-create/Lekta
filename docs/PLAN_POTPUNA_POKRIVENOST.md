@@ -255,7 +255,7 @@ Cilj: ne moze se tvrditi pokrivenost programa koji nikad nije evidentiran. Danas
 - Izvedeno: `src/programs/unit-match.ts` + `scripts/match-upisnik-units.mts`
   (`npm run match-upisnik-units`) + `docs/generated/upisnik-unit-match.json` +
   `tests/unit-match.test.ts`. Modul NIKAD nista ne upisuje u registar: svakom izvoditelju daje
-  najbolju jedinicu, razinu pouzdanosti, RAZLOG i alternative, pa covjek potvrdjuje.
+  najbolju jedinicu, razinu pouzdanosti, RAZLOG i alternative, a par se potvrdjuje zasebno.
 - IZMJERENO: 131 pojedinacni izvoditelj naspram 134 nase jedinice.
   **exact 72, strong 1, weak 37, bez para 21.** Nasih jedinica upareno 108, bez ijednog
   izvoditelja 26. Programa cija nijedna sastavnica nije uparena: 74.
@@ -324,7 +324,7 @@ Cilj: ne moze se tvrditi pokrivenost programa koji nikad nije evidentiran. Danas
 - Profili: `effectus-seminarski` 10, `kif-specijalisticki` 9, `efos-doktorski` 5,
   `efos-specijalisticki` 5, `pravri-specijalisticki` 5, `kif-diplomski` 2,
   `effectus-diplomski` 1, `effectus-zavrsni` 1.
-- Datoteke: `data/verification/dossiers/*`, `scripts/approve-profile.mjs`.
+- Datoteke: `data/verification/dossiers/*`, `scripts/potvrdi_masovna_pravila.py`.
 - AC: `verifiedBy !== 'owner-bulk-approval'` za svih 38; INDEX.md pokazuje 0 bulk.
 - Napomena: rad je ljudski (otvaranje PDF snapshota na lokatoru), alat samo priprema dosje.
 - Velicina: M (ljudski sat, ne kod). Prioritet: P1. Bez kodne ovisnosti, moze odmah.

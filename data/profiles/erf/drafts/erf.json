@@ -197,10 +197,11 @@
           }
         ],
         "verifiedHash": "83ef61bce799cbe94074f4b5555908c28571106045a66e63b9edede1a0556290",
-        "lastVerified": "2026-12-24",
-        "verifiedBy": "owner-bulk-approval",
-        "confirmedVia": "ai-1pass-batch",
-        "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Pravilo je novo u profilu; dokument je prilog Uputa."
+        "lastVerified": "2026-12-27",
+        "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
+        "confirmedVia": "agent-owner-order",
+        "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Pravilo je novo u profilu; dokument je prilog Uputa.",
+        "reviewedBy": null
       },
       {
         "ruleId": "erf-diplomski--abstract-length",
@@ -229,10 +230,11 @@
           }
         ],
         "verifiedHash": "83ef61bce799cbe94074f4b5555908c28571106045a66e63b9edede1a0556290",
-        "lastVerified": "2026-12-24",
-        "verifiedBy": "owner-bulk-approval",
-        "confirmedVia": "ai-1pass-batch",
-        "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Pravilo je novo u profilu; dokument je prilog Uputa. Od 2026-12-25 duljinu mjeri provjera structure.abstract.length; izvor izričito broji i razmake, pa vrijednost to nosi."
+        "lastVerified": "2026-12-27",
+        "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
+        "confirmedVia": "agent-owner-order",
+        "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Pravilo je novo u profilu; dokument je prilog Uputa. Od 2026-12-25 duljinu mjeri provjera structure.abstract.length; izvor izričito broji i razmake, pa vrijednost to nosi.",
+        "reviewedBy": null
       },
       {
         "ruleId": "erf-diplomski--abstract-bilingual",
@@ -260,10 +262,11 @@
           }
         ],
         "verifiedHash": "ba5b786114e83db3df96ae9994c4a00bce4ff2197f6ac43e1a68821d64402896",
-        "lastVerified": "2026-12-24",
-        "verifiedBy": "owner-bulk-approval",
-        "confirmedVia": "ai-1pass-batch",
-        "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Izvor je isti kao i prije; pravilo dosad nije bilo upisano."
+        "lastVerified": "2026-12-27",
+        "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
+        "confirmedVia": "agent-owner-order",
+        "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Izvor je isti kao i prije; pravilo dosad nije bilo upisano.",
+        "reviewedBy": null
       },
       {
         "ruleId": "erf-diplomski--keyword-languages",
@@ -289,10 +292,11 @@
           }
         ],
         "verifiedHash": "ba5b786114e83db3df96ae9994c4a00bce4ff2197f6ac43e1a68821d64402896",
-        "lastVerified": "2026-12-24",
-        "verifiedBy": "owner-bulk-approval",
-        "confirmedVia": "ai-1pass-batch",
-        "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Izvor je isti kao i prije; pravilo dosad nije bilo upisano."
+        "lastVerified": "2026-12-27",
+        "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
+        "confirmedVia": "agent-owner-order",
+        "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Izvor je isti kao i prije; pravilo dosad nije bilo upisano.",
+        "reviewedBy": null
       }
     ]
   },

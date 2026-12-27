@@ -393,7 +393,7 @@ function deriveClaim(
     return { claim: 'D', blockedReasons: reasons };
   }
 
-  if (rules === 'bulk-pending') reasons.push('dio bodovanih pravila jos ceka pojedinacni ljudski audit');
+  if (rules === 'bulk-pending') reasons.push('dio bodovanih pravila jos ceka pojedinacnu provjeru');
 
   if (proof === 'real-docx-pass' && !reasons.length) return { claim: 'A', blockedReasons: [] };
   if (proof === 'synthetic-pass' && !reasons.length) {
@@ -403,7 +403,7 @@ function deriveClaim(
   if (proof === 'review') reasons.push('stvarni dokument je popravljen, ali ishod jos trazi rucni pregled');
   else if (proof === 'not-run') reasons.push('popravak nije izveden ni na jednom dokumentu (ni sintetickom)');
   else if (proof === 'real-docx-pass' || proof === 'synthetic-pass') {
-    reasons.push('dokaz postoji, ali pravila jos nisu potpuno ljudski potvrdjena');
+    reasons.push('dokaz postoji, ali pravila jos nisu sva pojedinacno potvrdjena');
   }
   return { claim: 'C', blockedReasons: reasons };
 }
