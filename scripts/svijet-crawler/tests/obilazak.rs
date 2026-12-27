@@ -233,3 +233,17 @@ async fn poznato_ceka_novo_a_dvije_ustanove_dijele_ritam_hosta() {
     let d = dnevnik.lock().unwrap();
     assert!(d.len() > 20 && d.windows(2).all(|w| w[1].0 - w[0].0 >= Duration::from_millis(55)), "razmak vrijedi za host, ne za ustanovu");
 }
+
+/// Obilazak sazna za `Crawl-delay` dok njegov drugi zahtjev istom hostu (`www.` i bez njega) jos traje.
+#[tokio::test]
+async fn crawl_delay_ne_ceka_zahtjev_u_tijeku() {
+    let (url, _) = posluzitelj(true).await;
+    let (m, znano) = (Mreza::nova(10, Duration::from_millis(1), Duration::from_secs(5), true), Default::default());
+    let mut u_tijeku = Box::pin(m.dohvati(&url, "127.0.0.1", "", &znano, 1 << 20));
+    assert!(futures::poll!(&mut u_tijeku).is_pending());
+    tokio::time::timeout(Duration::from_secs(1), async { m.uspori("127.0.0.1", Duration::from_millis(300)) }).await.expect("uspori ne smije cekati zahtjev u tijeku");
+    u_tijeku.await;
+    let t = Instant::now();
+    m.dohvati(&url, "127.0.0.1", "", &znano, 1 << 20).await;
+    assert!(t.elapsed() >= Duration::from_millis(290), "razmak iz robots.txt mora vrijediti vec za iduci zahtjev");
+}
