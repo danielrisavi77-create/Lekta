@@ -110,3 +110,40 @@ npx vitest run discovery/svijet-provjera
 - Mjerilo nije potpun popis uputa fakulteta (do 4 dokumenta) i nije ga pregledao čovjek.
 - Bez `stranice.jsonl` (prvi krug u CI-ju) dio razloga ostaje „nije poznato”.
 - Razlog propusta čita se iz izlaza kruga; poveznice uklonjene zbog niske ocjene ne vide se i broje se kao neviđene.
+
+## Usporedba dvaju krugova (27. 12. 2026.)
+
+Iz oba kruga preuzmi po jedan artefakt za svaku od šest zemalja. U svakoj mapi očekuje se
+`svijet-krug-HR/sjeme.jsonl`, `svijet-krug-HR/izlaz/{webovi,upute,pregledano,ocr}.jsonl` i tako za ostale zemlje.
+Nedostaje li datoteka, ishod ustanove iz sjemena ili se zemlje pomiješaju, usporedba staje prije ispisa tablice.
+
+```bash
+gh run download 52098267118 -D prije
+gh run download 52107988842 -D sad
+node discovery/svijet-provjera/krugovi.mjs prije sad --propusti
+```
+
+Usporedba krugova [52098267118](https://github.com/danielrisavi77-create/Lekta/actions/runs/52098267118)
+i [52107988842](https://github.com/danielrisavi77-create/Lekta/actions/runs/52107988842) na istom mjerilu iz
+`e8e81d73`. Hrvatsko mjerilo izmijenjeno je u `fc431da2` i sada broji 25 stavki. Prijašnji rezultat
+14/24 ne može se izravno usporediti s novim mjerenjem.
+
+| Zemlja | Upute prije → sad | Fakulteti prije → sad | Ponovljeni lažni nalazi prije → sad |
+| --- | --- | --- | --- |
+| BA | 14 → 14/18 | 10 → 10/11 | 1 → 1 |
+| HR | 22 → 23/25 | 14 → 14/15 | 2 → 2 |
+| HU | 7 → 7/18 | 5 → 5/10 | 2 → 2 |
+| ME | 1 → 7/9 | 1 → 6/7 | 0 → 0 |
+| RS | 6 → 7/9 | 5 → 5/7 | 5 → 5 |
+| SI | 7 → 7/10 | 7 → 7/9 | 6 → 7 |
+| Ukupno | 57 → 65/89 | 42 → 47/59 | 16 → 17 |
+
+- Svaka stavka u mjerilu vrijedi za jedan fakultet. Ista uputa može vrijediti za više fakulteta.
+  Osam novih pogodaka, nijedan izgubljen. Usporedba uključuje i oznaku `mozda` te skenove samo uz potvrdu OCR-om za isti sadržaj. Vanjske poveznice bez presude izostaju.
+- Preostala 24 propusta prema izlazu kruga čine 16 nepročitanih, pet nedostupnih webova,
+  dvije pogrešne presude (rs-ukg-ekf i si-ung-fps) te jedan fakultet izvan popisa (si-sam-zrc).
+  U Mađarskoj četiri nepročitane stavke vode na `uni-eszterhazy.hu/api/media/file/`.
+- Zadnji stupac broji različite otiske `sha` po zemlji koji su ranije označeni kao netočni u
+  `tocnost/*.json` i ponovo su u nalazima. Protuslovne i neprovjerene ocjene se izostavljaju.
+  To nije procjena točnosti svih novih nalaza. Stare ocjene su modelske i traže provjeru.
+- Dostupnost webova i stanje iz prethodnih krugova mogu se promijeniti. Razlika ne dokazuje učinak pojedinog popravka.
