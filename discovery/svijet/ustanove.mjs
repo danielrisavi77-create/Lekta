@@ -7,7 +7,7 @@
  * rucno provjeren; s `--usporedi` se samo ispise razlika, a `--dopuni` doda samo domene kojih na popisu
  * nema i postojece ne dira.
  */
-import { existsSync, readFileSync, writeFileSync } from 'node:fs';
+import { appendFileSync, existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { belongsTo, decoded, pageKey, siteOf } from '../../scripts/source-watch/core.mjs';
 import { createFetcher, resolveUrl } from '../../scripts/source-watch/fetcher.mjs';
 import { createReader } from '../../scripts/source-watch/reader.mjs';
@@ -119,17 +119,23 @@ const samoNedostupne = opcije.includes('--nedostupne');
 const poznate = samoNedostupne ? new Map(JSON.parse(readFileSync(izlaz, 'utf8')).ustanove.map((u) => [u.ror, u])) : new Map();
 const popis = (await izRegistra()).filter((u) => u.web);
 const domena = (u) => siteOf(new URL(u.web).hostname.replace(/^www\./, ''));
-const preglednik = createPreglednik();
+const preglednik = createPreglednik({ istodobno: Number(process.env.PREGLEDNIKA ?? 2) });
 const citaci = Array.from({ length: 6 }, () => createReader());
+// Velika zemlja traje satima: uz `TIJEK=<datoteka.jsonl>` prekinut prolaz nastavlja od zadnje gotove ustanove.
+const TIJEK = process.env.TIJEK;
+const napravljeno = new Map(TIJEK && existsSync(TIJEK)
+  ? readFileSync(TIJEK, 'utf8').split('\n').filter((l) => l.endsWith('}')).map((l) => JSON.parse(l)).map((x) => [x.ror, x]) : []);
 let i = 0; const gotovo = [];
 await Promise.all(Array.from({ length: RADNIKA }, async (_, r) => {
   while (i < popis.length) {
     const mjesto = i++; const u = { ...popis[mjesto], id: `${kod}-${oznaka(popis[mjesto].slova)}` };
     const staro = poznate.get(u.ror);
     if (samoNedostupne && staro && !staro.zapreka) { gotovo[mjesto] = staro; continue; }
+    if (napravljeno.has(u.ror)) { gotovo[mjesto] = napravljeno.get(u.ror); continue; }
     const { sastavnice: s, zapreka } = await sastavnice(u, citaci[r % 6], new Set(popis.filter((x) => x.ror !== u.ror).map(domena))).catch((e) => ({ sastavnice: [], zapreka: String(e.message).slice(0, 100) }));
     // I samo sveuciliste ima pravila (zajednicki pravilnik), pa je uvijek jedna od jedinica.
     gotovo[mjesto] = { id: u.id, naziv: u.naziv, ror: u.ror, jezici: [...new Set([...jezik.split(','), 'en'])], ...(zapreka && { zapreka }), sastavnice: [{ id: `${u.id}-sve`, naziv: u.naziv, web: u.web }, ...s] };
+    if (TIJEK) appendFileSync(TIJEK, `${JSON.stringify(gotovo[mjesto])}\n`);
   }
 }));
 citaci.forEach((c) => c.close());

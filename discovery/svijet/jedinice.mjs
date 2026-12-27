@@ -15,18 +15,23 @@ export const cistiNaziv = (t) => t.replace(/&#(x?)([0-9a-f]+);/gi, (_, h, n) => 
   .replace(/&([a-z])(acute|caron|uml|grave|circ|tilde|cedil|ring);/gi, (_, z, n) => (z + naglasci[n.toLowerCase()]).normalize('NFC'))
   .replace(/&(amp|quot|apos|nbsp);/g, (_, z) => ZNAKOVI[z]).replace(/\s+/g, ' ').trim();
 
+/** Japanska poveznica nema razmaka ni velikog slova, pa "工学部" i vijest koja ga spominje pogadjaju isti uzorak. Naziv je kratak i zavrsava vrstom sastavnice. */
+const JAPANSKI = /[\u3040-\u30ff\u4e00-\u9fff]/;
+const JAPANSKA_SASTAVNICA = /^[^\d。、「」【】]{1,24}(?:学部|研究科|研究院|学府|学群|学域|学環|大学院|学科|専攻|コース)(?:[ (（][A-Za-z .,&)）-]*)?(?: ?arrow\w*)?$/;
+const jeNaziv = (n) => !JAPANSKI.test(n) || JAPANSKA_SASTAVNICA.test(n) && !OPCENITO.test(n) && !/同窓会|附属|付属|紀要|寄附|入試|選抜/.test(n);
+
+/** "農学部オリジナルサイトへ" i "医学部医学科（詳細はこちら）" su fakultet s dodatkom poveznice, a "学部ホームページ" nije nijedan. */
+const DODATAK = /(?:\s*[（(][^（）()]*[）)]|\s*(?:の)?(?:オリジナルサイト|公式サイト|公式ホームページ|ホームページ|ウェブサイト|Webサイト|サイト|ページ|HP|トップ)(?:へ|はこちら)?)+$/i;
+const bezDodatka = (n) => (JAPANSKI.test(n) ? n.replace(DODATAK, '').trim() || n : n);
+const OPCENITO = /^(?:大学|各|全)?(?:学部|研究科|大学院|学科|専攻|コース)(?:[・･\/ ]*(?:学部|研究科|大学院|学科|専攻|コース))*$/;
+
 /**
  * Isti fakultet sveuciliste cesto poveze i s pomocnim adresama (imenik, raspored, repozitorij) pod istim nazivom.
  * Ostaje najkraca adresa: "fmk.utb.cz", a ne "diplomky.fmk.utb.cz". Samo sveuciliste (prva jedinica) ostaje uvijek.
  */
-/** Japanska poveznica nema razmaka ni velikog slova, pa "工学部" i vijest koja ga spominje pogadjaju isti uzorak. Naziv je kratak i zavrsava vrstom sastavnice. */
-const JAPANSKI = /[\u3040-\u30ff\u4e00-\u9fff]/;
-const JAPANSKA_SASTAVNICA = /^[^\d。、「」【】]{1,24}(?:学部|研究科|研究院|学府|学群|学域|学環|大学院|学科|専攻|コース)(?:[ (（][A-Za-z .,&)）-]*)?(?: ?arrow\w*)?$/;
-const jeNaziv = (n) => !JAPANSKI.test(n) || JAPANSKA_SASTAVNICA.test(n) && !/同窓会|附属|付属|紀要|寄附|入試|選抜/.test(n);
-
 export function jedanPoNazivu(ustanove) {
   return ustanove.map((u) => {
-    const [sve, ...druge] = u.sastavnice.map((s) => ({ ...s, naziv: nazivBezOsobe(cistiNaziv(s.naziv)).replace(/ ?arrow_\w+$/, '') }));
+    const [sve, ...druge] = u.sastavnice.map((s) => ({ ...s, naziv: bezDodatka(nazivBezOsobe(cistiNaziv(s.naziv)).replace(/ ?arrow_\w+$/, '')) }));
     const ostale = druge.filter((s) => jeNaziv(s.naziv));
     const najbolja = new Map();
     for (const s of ostale) {

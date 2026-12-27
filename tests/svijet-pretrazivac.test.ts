@@ -101,6 +101,10 @@ describe('popis jedinica', () => {
     const [u] = jedanPoNazivu([{ id: 'jp-a', sastavnice: ['A大学', '工学部', '経済学部・経済学研究科', '医学部 Faculty of Medicine', '工学部への寄附', '理学部紀要', '01/18 公開セミナー 理学研究科 主催', '医学部医学科同窓会【広仁会】', 'Faculty of Law'].map(s) }]) as { sastavnice: { naziv: string }[] }[];
     expect(u.sastavnice.map((x) => x.naziv)).toEqual(['A大学', '工学部', '経済学部・経済学研究科', '医学部 Faculty of Medicine', 'Faculty of Law']);
   });
+  it('japanski fakultet s dodatkom poveznice ostaje pod svojim nazivom, a opca poveznica ne', () => {
+    const [u] = jedanPoNazivu([{ id: 'jp-a', sastavnice: ['A大学', '農学部オリジナルサイトへ', '医学部医学科（詳細はこちら）', '法学部ホームページ', '学部ホームページ', '学部・大学院', '大学院'].map((naziv, i) => ({ id: `jp-a-${i}`, naziv, web: `https://x${i}.a.ac.jp/` })) }]);
+    expect(u.sastavnice.map((x) => x.naziv)).toEqual(['A大学', '農学部', '医学部医学科', '法学部']);
+  });
   it('isti fakultet na pomocnoj adresi broji se jednom, a naziv je bez HTML zapisa', () => {
     const [u] = jedanPoNazivu([{ id: 'xx-a', sastavnice: [
       { id: 'xx-a-sve', naziv: 'A', web: 'https://a.xx/' },

@@ -50,7 +50,7 @@ export function createPreglednik({ timeoutMs = 25_000, istodobno = 2 } = {}) {
   const oslobodi = () => { radi -= 1; cekaju.shift()?.(); };
   const start = async () => {
     const { chromium } = await import('@playwright/test');
-    const b = await chromium.launch({ ...(existsSync(UGRADEN) && { executablePath: UGRADEN }), ...(process.env.HTTPS_PROXY && { proxy: { server: process.env.HTTPS_PROXY } }) });
+    const b = await chromium.launch({ args: ['--disable-gpu', '--disable-software-rasterizer'], ...(existsSync(UGRADEN) && { executablePath: UGRADEN }), ...(process.env.HTTPS_PROXY && { proxy: { server: process.env.HTTPS_PROXY } }) });
     const proba = await b.newPage();
     const userAgent = `${await proba.evaluate(() => navigator.userAgent)} uputnik/0.1`;
     await proba.close();
@@ -62,11 +62,13 @@ export function createPreglednik({ timeoutMs = 25_000, istodobno = 2 } = {}) {
     /** { url, title, links, embeds, text } ili null kad se stranica ni tako ne slozi. */
     async read(url) {
       await mjesto();
-      let kontekst = null;
-      try {
+      let kontekst = null; let sat;
+      // Zauzeta skripta stranice zna zauvijek drzati evaluate i goto, pa cijelo citanje ima rok.
+      const rok = new Promise((_, odbij) => { sat = setTimeout(() => odbij(new Error('rok')), timeoutMs + 20_000); });
+      const citanje = async () => {
         pokrenut ??= start();
         const { b, userAgent, smije } = await pokrenut;
-        kontekst = await b.newContext({ serviceWorkers: 'block', userAgent });
+        kontekst = await b.newContext({ serviceWorkers: 'block', userAgent, reducedMotion: 'reduce' });
         const stranica = await kontekst.newPage();
         await stranica.route('**/*', async (r) => {
           const z = r.request();
@@ -83,7 +85,12 @@ export function createPreglednik({ timeoutMs = 25_000, istodobno = 2 } = {}) {
         const dijelovi = (await Promise.all(stranica.frames().map(citaj))).filter(Boolean);
         const links = dijelovi.flatMap((d) => d.links);
         return links.length ? { url: stranica.url(), title: dijelovi[0].title, links, embeds: dijelovi[0].embeds, text: dijelovi.map((d) => d.text).join('\n') } : null;
-      } catch { return null; } finally { await kontekst?.close().catch(() => {}); oslobodi(); }
+      };
+      try { return await Promise.race([citanje(), rok]); } catch { return null; } finally {
+        clearTimeout(sat);
+        await Promise.race([kontekst?.close().catch(() => {}), new Promise((r) => { setTimeout(r, 5000); })]);
+        oslobodi();
+      }
     },
     close: async () => { await (await pokrenut?.catch(() => null))?.b.close(); },
   };

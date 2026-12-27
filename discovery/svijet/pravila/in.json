@@ -1,0 +1,4548 @@
+{
+ "zemlja": "IN",
+ "inacica": 4,
+ "dokumenti": [
+  {
+   "id": "in-indira-gandhi-institute-of-technology-sve",
+   "naziv": "Indira Gandhi Institute of Technology",
+   "url": "https://igitsarang.ac.in/assets/documents/notice/submission_of_pre-thesis_seminar_ph_1577700226.pdf",
+   "naslov": "file_download Download",
+   "sha256": "02658958922bb065ab453ff8405c82895ed9541ab40b7d7a1f2518cf0154ea51",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-noida-international-university-sve",
+   "naziv": "Noida International University",
+   "url": "https://niu.edu.in/wp-content/uploads/2022/09/GUIDELINES-FOR-PREPARATION-AND-SUBMISSION-OF-Ph.D.-THESIS.pdf",
+   "naslov": "List of Qualified Candidates in Ph.D Entrance Examination 2022-23",
+   "sha256": "c4302c3eba12f34bfd42ae8715ad5de46e22501930a5e6d0cabe18bc18c126e6",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "must be typewritten on A4 size paper (21 cm x 29.7 cm) in a clear and legible font (e.g., Times New Roman 12",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 4,
+      "dolje": 2.5,
+      "lijevo": 4,
+      "desno": 2.5
+     },
+     "citat": "Margins A margin of at least 4.0 cm must be left at the top and left side of each page and a margin of at least 2.5 cm on the right and bottom",
+     "mjesto": "stranica 5"
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "must be typewritten on A4 size paper (21 cm x 29.7 cm) in a clear and legible font (e.g., Times New Roman",
+      "mjesto": "stranica 4",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "A4 size paper (21 cm x 29.7 cm) in a clear and legible font (e.g., Times New Roman 12 or Arial",
+      "mjesto": "stranica 4",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Georgia"
+      ],
+      "citat": "Society for Child Psychology, International Society for Child Psychology, Atlanta, Georgia",
+      "mjesto": "stranica 12",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "in-noida-international-university-sve",
+   "naziv": "Noida International University",
+   "url": "https://niu.edu.in/wp-content/uploads/2022/09/GUIDELINES-FOR-PREPARATION-AND-SUBMISSION-OF-Ph.D.-THESIS-1-5.pdf",
+   "naslov": "GUIDELINES FOR PREPARATION AND SUBMISSION OF Ph.D. THESIS",
+   "sha256": "206d06ea1cb1b1c40db1187bbd7d5dbc371c9900eaf9e4762cd8f172d9ebc055",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "must be typewritten on A4 size paper (21 cm x 29.7 cm) in a clear and legible font (e.g., Times New Roman 12",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 4,
+      "dolje": 2.5,
+      "lijevo": 4,
+      "desno": 2.5
+     },
+     "citat": "Margins A margin of at least 4.0 cm must be left at the top and left side of each page and a margin of at least 2.5 cm on the right and bottom",
+     "mjesto": "stranica 5"
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "must be typewritten on A4 size paper (21 cm x 29.7 cm) in a clear and legible font (e.g., Times New Roman",
+      "mjesto": "stranica 4",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "A4 size paper (21 cm x 29.7 cm) in a clear and legible font (e.g., Times New Roman 12 or Arial",
+      "mjesto": "stranica 4",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Georgia"
+      ],
+      "citat": "Society for Child Psychology, International Society for Child Psychology, Atlanta, Georgia",
+      "mjesto": "stranica 12",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "in-national-institute-of-technology-silchar-sve",
+   "naziv": "National Institute Of Technology Silchar",
+   "url": "https://www.nits.ac.in/acrules/Academic_Rules_&_Regulations/Thesis_Preparation_Submission_Guidelines_PhD_PG_10.pdf",
+   "naslov": "Know Details",
+   "sha256": "5bd1d1832da4708683cae8922d8114729bf3c64df375e00e1ecc963063833c22",
+   "sken": true,
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Text Font, text Size, and Line Spacing Font: Throughout the thesis, only the standard (Times New Roman",
+     "mjesto": "stranica 7"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Initial Submission: The general text of the manuscript shall be 1.5 lines spacing with a font size of 12",
+     "mjesto": "stranica 7"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-jagannath-university-jaipur-sve",
+   "naziv": "Jagannath University Jaipur",
+   "url": "https://cdn.jagannathuniversity.org/docs/forms/thesis-outlines-ugc-rules-2016.pdf",
+   "naslov": "Download",
+   "sha256": "c3bd514816ef5b12fe6b04da35ef6753957e0ae8b5525cc904be5ef02b9fca94",
+   "pravila": {
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "(Font: Times of New Roman, Size: 12) (iii) Left Margin: 2.0” (iv) Right Margin: 1.0” (v) Line spacing: 1.5",
+     "mjesto": "stranica 5",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-jagannath-university-jaipur-sve",
+   "naziv": "Jagannath University Jaipur",
+   "url": "https://cdn.jagannathuniversity.org/docs/forms/thesis-outlines-ugc-rules-2009.pdf",
+   "naslov": "Download",
+   "sha256": "b6f9ee49377d1b2830a1dcee2cd81a841cd38c11fc3ef5a3455532850b1cf8e5",
+   "pravila": {
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "(Font: Times of New Roman, Size: 12) (iii) Left Margin: 2.0” (iv) Right Margin: 1.0” (v) Line spacing: 1.5",
+     "mjesto": "stranica 5",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-itm-university-sve",
+   "naziv": "ITM University",
+   "url": "https://resources.itmuniversity.ac.in/newweb/pdf/phdformat_students/9.%20Ph.D._Guideliens_Thesis%20Submission.pdf",
+   "naslov": "9. Ph.D._Guideliens_Thesis Submission.pdf",
+   "sha256": "53a38da83ce207d405b25f04f9520392ec05f0375d849c3c01e184f7a9f15955",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "(d) Binding: Hard bound, Color Mehroon (e) Cover printing should be in Gold (f) Font: Times New Roman",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "For reference font size 12",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Text (12 with 1.5 spac",
+     "mjesto": "stranica 2"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "Layout and format The thesis must comply with following format (a) Size of Paper: A4 (b) Margin: Top,Left, Right and bottom; 3 Cm",
+     "mjesto": "stranica 1"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-malaviya-national-institute-of-technology-jaipur-sve",
+   "naziv": "Malaviya National Institute of Technology Jaipur",
+   "url": "https://www.mnit.ac.in/academics/downloads/Guidelines%20for%20constituting%20the%20thesis%20evaluationboard%20by%20PhD%20Supervisor.pdf",
+   "naslov": "Guidelines for constituting the thesis evaluationboard by PhD Supervisor.pdf",
+   "sha256": "2f51207bb38ad8c20111e63439c4ffa89d74dddf43a65d3b8f03dbd72ce9cf7b",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-tamil-nadu-teachers-education-university-sve",
+   "naziv": "Tamil Nadu Teachers Education University",
+   "url": "https://www.tnteu.ac.in/admin/file_storage/cms/M.Ed.%202nd%20Year%20Dissertation%20submission%20-%20Date%20Extension%20-%20Circular%20-%202024%20-%2028.06.2024.pdf.pdf",
+   "naslov": "Caption: \"TNTEU - Submission of M.Ed. Dissertation (2022-2024 batch) - Date Extended - Reg.\"",
+   "sha256": "f9f99fac2596d8fb20175fa5e898b49361a285c063e41a32dc55dcbba315a3fb",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-tamil-nadu-teachers-education-university-sve",
+   "naziv": "Tamil Nadu Teachers Education University",
+   "url": "https://www.tnteu.ac.in/admin/file_storage/cms/M.Ed.%202nd%20Year%20Dissertation%20submission%20-%20Date%20Extension%20-%20Circular%20-%202023.pdf.pdf",
+   "naslov": "\"TNTEU - Submission of M.Ed. Dissertation (2021-2023 batch) - Date Extended - Reg.\"",
+   "sha256": "d09ad23155cf4f35ad6014858a8247df519a1fbc1e756ff1d13919db5eb3761e",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-tamil-nadu-teachers-education-university-sve",
+   "naziv": "Tamil Nadu Teachers Education University",
+   "url": "https://www.tnteu.ac.in/admin/file_storage/cms/M.Ed.%202nd%20Year%20Dissertation%20submission%20-%20Circular%20-%202023.pdf.pdf",
+   "naslov": "\"TNTEU - Submission of M.Ed. Dissertation (2021-2023 batch) - Reg.\"",
+   "sha256": "5af9b5e32caca8ead08285020bc5009b9d368a9208a28ed9a15abf7ff4a0596a",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-tamil-nadu-teachers-education-university-sve",
+   "naziv": "Tamil Nadu Teachers Education University",
+   "url": "https://www.tnteu.ac.in/admin/file_storage/cms/M.Ed.%202nd%20Year%20Dissertation%20submission%20-%20Circular%20-%202022.pdf.pdf",
+   "naslov": "\"Submission of M.Ed. Dissertation (Semester Pattern) (2020-2022) Batch.\"",
+   "sha256": "496f3038b4d9d5535877657c2d128bfee9feed10a29d87abfc0b47dc6e3a0614",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-tamil-nadu-teachers-education-university-sve",
+   "naziv": "Tamil Nadu Teachers Education University",
+   "url": "https://www.tnteu.ac.in/admin/file_storage/cms/M.Ed.%202nd%20Year%20Dissertation%20submission%20-%20Circular%20-%2011.06.2025%20(1).pdf.pdf",
+   "naslov": "\"TNTEU - Submission of M.Ed. Dissertation (2023-2025 batch) - Reg.\"",
+   "sha256": "85bc7ad8ad468d575ec7e3a55c8906a20263dd27a11eb91d2a89d2b7126098d3",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-tamil-nadu-teachers-education-university-sve",
+   "naziv": "Tamil Nadu Teachers Education University",
+   "url": "https://www.tnteu.ac.in/admin/file_storage/cms/M.Ed.%20-%20II%20Year%20-%20Submission%20of%20Dissertation%20-%20Circular%20-%202024.pdf.pdf",
+   "naslov": "\"TNTEU - Submission of M.Ed. Dissertation (2022-2024 batch) - Reg.\"",
+   "sha256": "2cf92228619b70eeb104697e46a56364aa38e591ae5770504f799ae056eb7041",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-tamil-nadu-teachers-education-university-sve",
+   "naziv": "Tamil Nadu Teachers Education University",
+   "url": "https://www.tnteu.ac.in/admin/file_storage/cms/9195856.pdf",
+   "naslov": "\"Last date for submission of M.Ed Dissertations (II Year Students) 2017-2019 Batch\"",
+   "sha256": "7ce57ac10ca3459c0cece9c134c162855f99fab3f75c0e3fbf899bc65232c014",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-tamil-nadu-teachers-education-university-sve",
+   "naziv": "Tamil Nadu Teachers Education University",
+   "url": "https://www.tnteu.ac.in/admin/file_storage/cms/5831550.pdf",
+   "naslov": "\"TNTEU – Submission of M.Ed. Dissertations (Second Year students) – Date extended\"",
+   "sha256": "ee45a0fdca25ca105cb238aebe4cc24aa978e479403aab7dff6afbfc62a6baee",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-krishnadevaraya-college-of-dental-sciences-and-hospital-sve",
+   "naziv": "Krishnadevaraya College of Dental Sciences and Hospital",
+   "url": "https://www.kcdsh.org/wp-content/uploads/2022/07/Circular-Reg-last-date-for-submission-of-dissertation-for-PG-Students-of-Dental-Courses-during-December-2022-Examination.pdf",
+   "naslov": "Circular Reg last date for submission of dissertation for PG Students of Dental Courses during December 2022 Examination",
+   "sha256": "d5ba3f9e376d643190b48428d0af3c557973bf80f420bfbe58ff3bea1c8ce376",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-krishnadevaraya-college-of-dental-sciences-and-hospital-sve",
+   "naziv": "Krishnadevaraya College of Dental Sciences and Hospital",
+   "url": "https://www.kcdsh.org/wp-content/uploads/2021/10/Last-date-of-Submission-of-Dissertation-for-post-graduate-students-May-2022-examination.pdf",
+   "naslov": "Last date of Submission of Dissertation for post graduate students May 2022 examination",
+   "sha256": "2cc72111d07ef612db8829e4fa901db38a201c50430cc086e939f62d18ec16ae",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-krishnadevaraya-college-of-dental-sciences-and-hospital-sve",
+   "naziv": "Krishnadevaraya College of Dental Sciences and Hospital",
+   "url": "https://www.kcdsh.org/wp-content/uploads/2020/08/submission-of-dissertation-PG-Dental-for-May-2021-examination.pdf",
+   "naslov": "submission of dissertation PG Dental for May 2021 examination",
+   "sha256": "626bac401c24ee0b4823be37afd0d40caa9cb14e0a96801823a11a03402c0efd",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-uttaranchal-university-sve",
+   "naziv": "Uttaranchal University",
+   "url": "https://uudoon.in/phd-programs/includes/pdf/SOP_for_Pre-thesis_Thesis_Submission-2027.pdf",
+   "naslov": "Click Here Click Here",
+   "sha256": "2117ec43cd58b75aedb7735a7d428d9699d3fd3eeeb023af04e3712d6625a7a5",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Times New Roman"
+     ],
+     "citat": "D(v) The text should be typed in Times New Roman/ Arial",
+     "mjesto": "stranica 3"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "D(v) The text should be typed in Times New Roman/ Arial with font size 12",
+     "mjesto": "stranica 3"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 4,
+      "desno": 3
+     },
+     "citat": "Copyright should be single side only.) D(iv) The text to be typed on both sides leaving a margin of 4 cm on left hand side and 3 cm on right hand side as well as 3 cm at the top and 3 cm at the bottom",
+     "mjesto": "stranica 3"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-amity-university-chhattisgarh-sve",
+   "naziv": "AUC",
+   "url": "https://noida.amity.edu/schools/abs/abr/author-guidelines",
+   "naslov": "ABR Author Guidelines: Manuscript & Submission Rules",
+   "sha256": "43d7bfb21d964a63d17c70171b48b49379b894a023d44b7cdfd02b569b303ce6",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "should be submitted in Word format, with 1.5 line spacing, 12- point font, font type Times New Roman",
+     "mjesto": "odlomak 45",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "All manuscripts should be submitted in Word format, with 1.5 line spac",
+     "mjesto": "odlomak 45",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-amity-university-chhattisgarh-sve",
+   "naziv": "AUC",
+   "url": "https://noida.amity.edu/schools/abs/abr/author-guidelines?id=3",
+   "naslov": "ABR Author Guidelines: Manuscript & Submission Rules",
+   "sha256": "b842db431911ff5e73cb33fc5fecfc4dfc4b52bbf240dece91e97c587154d750",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "should be submitted in Word format, with 1.5 line spacing, 12- point font, font type Times New Roman",
+     "mjesto": "odlomak 45",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "All manuscripts should be submitted in Word format, with 1.5 line spac",
+     "mjesto": "odlomak 45",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-amity-university-chhattisgarh-sve",
+   "naziv": "AUC",
+   "url": "https://noida.amity.edu/schools/abs/abr/author-guidelines?id=2",
+   "naslov": "ABR Author Guidelines: Manuscript & Submission Rules",
+   "sha256": "e3da80cfba302a3b9e9b98301190e513620829402774d98b2ed3fe1e3a080634",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "should be submitted in Word format, with 1.5 line spacing, 12- point font, font type Times New Roman",
+     "mjesto": "odlomak 45",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "All manuscripts should be submitted in Word format, with 1.5 line spac",
+     "mjesto": "odlomak 45",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-gcoen-sve",
+   "naziv": "GCOEN",
+   "url": "https://gcoen.ac.in/downloads/Guidelines_for-B_Tech_Project_Report_Writing_2021-22.DOCX",
+   "naslov": "Download File that opens in new window..",
+   "sha256": "163820a13ac2cbd24d63a0cc9356eb517ad44815db4c5f99dab6b200745176b4",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "All material should be typed in double spacing using times new roman",
+     "mjesto": "odlomak 145",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "The recommended margins are 25 mm (1 inch) for top, bottom, right and left",
+     "mjesto": "odlomak 145"
+    }
+   },
+   "sporno": {},
+   "izPredloska": null
+  },
+  {
+   "id": "in-visvesvaraya-technological-university-sve",
+   "naziv": "Visvesvaraya Technological University",
+   "url": "https://vtu.ac.in/examination-guidelines/",
+   "naslov": "Examination Guidelines – Visvesvaraya Technological University",
+   "sha256": "25b0d1a23ffa7da7c8ea3608e7e9ffd689e17f1e0a360babca93d9b26d2e1f25",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The body or the text of the report should have font size 12",
+     "mjesto": "odlomak 506"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 1.91,
+      "dolje": 1.91,
+      "lijevo": 3.18,
+      "desno": 2.54
+     },
+     "citat": "The margins should be: Left – 1.25″, Right – 1″, Top and Bottom – 0.75″",
+     "mjesto": "odlomak 484"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-visvesvaraya-technological-university-sve",
+   "naziv": "Visvesvaraya Technological University",
+   "url": "https://vtu.ac.in/en/examination-guidelines/",
+   "naslov": "Examination Guidelines – Visvesvaraya Technological University",
+   "sha256": "3e86767698063b03f99c03cfa7ab292a62996928e68ed1f450871252d8546749",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The body or the text of the report should have font size 12",
+     "mjesto": "odlomak 588"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 1.91,
+      "dolje": 1.91,
+      "lijevo": 3.18,
+      "desno": 2.54
+     },
+     "citat": "The margins should be: Left – 1.25″, Right – 1″, Top and Bottom – 0.75″",
+     "mjesto": "odlomak 566"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-sher-e-kashmir-university-of-agricultural-sciences-and-techn-sve",
+   "naziv": "Sher-e-Kashmir University of Agricultural Sciences and Technology of Kashmir",
+   "url": "https://www.skuastkashmir.ac.in/frmPDF.aspx?FN=SKUASTK%20Thesis%20Format%202026.pdf",
+   "naslov": "Explore",
+   "sha256": "4fd30974a80c4b4b3c395da223fcc6b4e503aacfa1af7ebc2a21fad86928ed65",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Hanging Drop Layout for References (Font Size –12) Times New Roman",
+     "mjesto": "stranica 80",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Hanging Drop Layout for References (Font Size –12",
+     "mjesto": "stranica 80",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "Times New Roman Text should be written in ‘Times New Roman’ font with font size ‘12’ and line space ‘single",
+     "mjesto": "stranica 62"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 4,
+      "dolje": 4,
+      "lijevo": 3.5,
+      "desno": 3.5
+     },
+     "citat": "Hanging Drop Layout for References (Font Size –12) Times New Roman Line space 1.5 Margin Top – 4 cm Right – 3.5 cm Left – 3.5 cm Bottom – 4 cm",
+     "mjesto": "stranica 80"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-iihmr-sve",
+   "naziv": "IIHMR",
+   "url": "https://www.iihmrdelhi.edu.in/uploads/documents/about/IIHMR%20Delhi_Dissertation%20Guidelines.pdf",
+   "naslov": "IIHMR Delhi_Dissertation Guidelines.pdf",
+   "sha256": "465e49eb0911fbc1efb07c35467a87090eb9cd66c1b5a036406724e896bd8754",
+   "pravila": {
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 4,
+      "desno": 2
+     },
+     "citat": "3.4 Margins The text should have the following margins: Top : 2.0 cm Right : 2.0 cm Left : 4.0 cm Bottom : 2.0 cm",
+     "mjesto": "stranica 16"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-rajiv-gandhi-institute-of-petroleum-technology-sve",
+   "naziv": "Rajiv Gandhi Institute of Petroleum Technology",
+   "url": "https://www.rgipt.ac.in/pdf/academic-notice/Notification/Thesis%20Submission%20of%20MTech%20Students,%202020-21,%20AY.pdf",
+   "naslov": "View",
+   "sha256": "dca7aa01d3442b03a6e9a6657e75de324b095c3ddf03270756e369da80af9fc7",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-rajiv-gandhi-institute-of-petroleum-technology-sve",
+   "naziv": "Rajiv Gandhi Institute of Petroleum Technology",
+   "url": "https://www.rgipt.ac.in/pdf/academic-notice/Notification/Notification-Requirement_submission-PhD-Thesis-PhD-Students_15-06-2020.pdf",
+   "naslov": "View",
+   "sha256": "b188800574620f2fd3d4ff07c9c1eaf6cee06ce3e89c5d853d8eec2440ba8bc2",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-rajiv-gandhi-institute-of-petroleum-technology-sve",
+   "naziv": "Rajiv Gandhi Institute of Petroleum Technology",
+   "url": "https://www.rgipt.ac.in/pdf/academic-notice/Notification/Notification-Final%20Year%20M%20Tech%20students%20of%20EIB%20Thesis%20Submission%20and%20Evaluation.pdf",
+   "naslov": "View",
+   "sha256": "4a8b6d0c5de4ece0b3f95bf5f94ad1f8d92b73b09f5c9d1190d390fdbbef5bf1",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-kerala-veterinary-and-animal-sciences-university-sve",
+   "naziv": "Kerala Veterinary and Animal Sciences University",
+   "url": "https://www.kvasu.ac.in/files/1796898536_Guidelines+for+thesis+preparation+2nd+edition+Printed+file.pdf",
+   "naslov": "Guidelines for thesis preparation 2nd edition",
+   "sha256": "5f61b58bc5ed1b75018f9d93033265a19b8ec871d0e267e21c6a6740d6ad2af6",
+   "pravila": {
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Use a hanging indent (0.5 inch), use 1.5 spac",
+     "mjesto": "stranica 24",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3.5,
+      "dolje": 3.5,
+      "lijevo": 3.5,
+      "desno": 3.5
+     },
+     "citat": "x 297 mm) Paper Good quality, white, xeroxing paper Print mode Word processing software Margins 3.5 cm at all",
+     "mjesto": "stranica 6"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-national-institute-of-technical-teachers-training-and-resear-sve-2",
+   "naziv": "National Institute of Technical Teachers Training and Research",
+   "url": "http://www.nitttrchd.ac.in/ece/pdf/student/Template_Certificate_for_Thesis_EcE.pdf",
+   "naslov": "Template Certificate for Thesis",
+   "sha256": "48b6d7fd692dda7e298e60c2ba14bed5ed450b7df55b2a932a63a1491effe89b",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-rajagiri-college-of-social-sciences-sve",
+   "naziv": "Rajagiri College of Social Sciences",
+   "url": "https://rajagiri.edu/research-workshops-and-conferences",
+   "naslov": "Research",
+   "sha256": "a7a12409120a3aa0b2a8f2647ad702f0b74ab495bc9e3784e4319169f701f82f",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-techno-india-university-sve",
+   "naziv": "Techno India University",
+   "url": "https://www.technoindiauniversity.ac.in/doc/PhD%20Regulation/Guidelines%20for%20Thesis%20Preparation.pdf",
+   "naslov": "Guidelines for Thesis Preparation",
+   "sha256": "65a99d6f09bb4eb5c9d026f0d57b9aa4f903d9e6188bd0c33f7eba84da992cb9",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "be in 11 points for Latex (default font setting may be used) and 12 points for MS Word in Times New Roman",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Text size for the main body of the thesis should be in 11 points for Latex (default font setting may be used) and 12",
+     "mjesto": "stranica 2"
+    }
+   },
+   "sporno": {
+    "margine": [
+     {
+      "vrijednost": {
+       "gore": 2.5,
+       "dolje": 2.5,
+       "lijevo": 3.5,
+       "desno": 2.5
+      },
+      "citat": "2.2 Size and Margins 2.2.1 A4 is the recommended page size of the thesis. 2.2.2 The top, bottom and right side margins should be 25 mm, whereas the left side margin should be 35 mm",
+      "mjesto": "stranica 1"
+     },
+     {
+      "vrijednost": {
+       "gore": 3.5,
+       "dolje": 3.5,
+       "lijevo": 2.5,
+       "desno": 3.5
+      },
+      "citat": "2.2.2 The top, bottom and right side margins should be 25 mm, whereas the left side margin should be 35 mm for pages where the left hand side is blank (all",
+      "mjesto": "stranica 1"
+     },
+     {
+      "vrijednost": {
+       "gore": 3.5,
+       "dolje": 3.5,
+       "lijevo": 3.5,
+       "desno": 3.5
+      },
+      "citat": "2.2.2 The top, bottom and right side margins should be 25 mm, whereas the left side margin should be 35 mm for pages where the left hand side is blank (all",
+      "mjesto": "stranica 1"
+     }
+    ]
+   }
+  },
+  {
+   "id": "in-punjabi-university-sve",
+   "naziv": "Punjabi University",
+   "url": "https://punjabiuniversity.ac.in/Pages/Images/No.%201197-%20Thesis%20Cell-%2024-12-2025%20(Regarding%20thesis%20submission).pdf",
+   "naslov": "No. 1197/Thesis Cell/24-12-2025 (Regarding Thesis Submission)",
+   "sha256": "618e0b67aa7be13758e75a8fbdc995708f10574e726415fde26fa77de6a87647",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-punjabi-university-sve",
+   "naziv": "Punjabi University",
+   "url": "https://punjabiuniversity.ac.in/Download/Check%20list%20for%20submission%20of%20PhD%20summary%20and%20Thesis%20wef%2001-01-2026.pdf",
+   "naslov": "Check list for submission of PhD summary and Thesis wef 01-01-2026",
+   "sha256": "a22d43647aa497b5b2e7064fd22df1ab554a0c027951b272f8fd1c1e83474a71",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-anduat-sve",
+   "naziv": "ANDUAT",
+   "url": "https://www.nduat.org/pdf/Notice%20regarding%20Thesis%20Submission%202025-26.pdf",
+   "naslov": "Notice regarding Thesis Submission 2025-26 [74 KB] Language: English",
+   "sha256": "c804f4fa48feb6dcd1d33f521efe02c4fb425de7be1df975e4e6b8f849ecc6ad",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-anduat-sve",
+   "naziv": "ANDUAT",
+   "url": "https://nduat.org/pdf/Notification%20MVSc%20Thesis%20submission.pdf",
+   "naslov": "Notification MVSc Thesis submission",
+   "sha256": "8b02e1e737fcdb7a226fa72c81d9ec97a8e532525770b91464d3c6ded88c6cca",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-kannur-university-sve",
+   "naziv": "Kannur University",
+   "url": "https://research.kannuruniversity.ac.in/upload3/Guidelines_for_Submission_of_PhD_Final_Thesis_compressed.pdf",
+   "naslov": "Guidelines for Submission of Ph D Final Thesis",
+   "sha256": "e6768a84f9ad32f54c986064e6b064151558585daff9b44659149d67ed224fed",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Running matter shall be inTimes New Roman font with 12",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Running matter shall be inTimes New Roman font with 12 point and 1.5 line spac",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-manav-rachna-university-sve",
+   "naziv": "MRU",
+   "url": "https://mru.edu.in/wp-content/uploads/2024/02/A-17-Thesis-Format-Guidelines.docx",
+   "naslov": "A-17 Thesis-Format-Guidelines",
+   "sha256": "21fd64e6fed1daad34dd206f13380a0d870aefdbc9925a699a3a92d35e6f2405",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The preferred font type is Times New Roman",
+     "mjesto": "odlomak 65",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The preferred font type is Times New Roman and font size of the text in the report is 12",
+     "mjesto": "odlomak 65"
+    }
+   },
+   "sporno": {},
+   "izPredloska": null
+  },
+  {
+   "id": "in-manav-rachna-university-sve",
+   "naziv": "MRU",
+   "url": "https://mru.edu.in/wp-content/uploads/2022/05/A-17-Thesis-Format-Guidelines.docx",
+   "naslov": "A-17 Thesis-Format-Guidelines",
+   "sha256": "ffc7ab626d4a037a0c72c8d403b8a52fc4cdc9efd0ec77468355408b9a71916e",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The preferred font type is Times New Roman",
+     "mjesto": "odlomak 59",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The preferred font type is Times New Roman and font size of the text in the report is 12",
+     "mjesto": "odlomak 59"
+    }
+   },
+   "sporno": {},
+   "izPredloska": null
+  },
+  {
+   "id": "in-manav-rachna-university-sve",
+   "naziv": "MRU",
+   "url": "https://mru.edu.in/wp-content/uploads/2020/12/A-15-Thesis-Format-Guidelines.pdf",
+   "naslov": "A-15-Thesis Format & Guidelines",
+   "sha256": "e313c528e22821db0d3a50d08b276c943f73f5b168ede64e3313b36771b6be7a",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The preferred font type is Times New Roman",
+     "mjesto": "stranica 6",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The preferred font type is Times New Roman and font size of the text in the report is 12",
+     "mjesto": "stranica 6"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-mahatma-gandhi-central-university-sve",
+   "naziv": "Mahatma Gandhi Central University",
+   "url": "https://mgcub.ac.in/storage/syllabus_attendance/attachments/202107110720400ddd1da72a.pdf",
+   "naslov": "M.Tech. (CSE) Dissertation Guidelines",
+   "sha256": "d0a38063a7eb650472b30ea2313f660287dc841d6ef7cf6699a7c61e9ff2e962",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "if required) using a laser printer or letter- quality printer in standard typeface (Times New Roman",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Typesetting: The standard font shall be Times New Roman of 12",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Typesetting: The standard font shall be Times New Roman of 12 pts with 1.5 line spac",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "1.2 Size and Margins 1.2.1 A4 is the recommended thesis size. 1.2.2 The top, bottom, and right-side margins should be 25 mm, whereas the left side margin should be 35 mm",
+     "mjesto": "stranica 8"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-mahatma-gandhi-central-university-sve",
+   "naziv": "Mahatma Gandhi Central University",
+   "url": "https://mgcub.ac.in/storage/content_files/1785325294_MGCU%20Office%20Order%20dated%2028.07.2026%20reg.%20Contitution%20of%20a%20committee%20to%20frame%20comprehensive%20Guidelines%20for%20financial%20support%20for%20Dissertation.%20(1).pdf",
+   "naslov": "Office Order: PG Research Financial Support Committee (Life & Physical Sciences), Dated 28 July 2026",
+   "sha256": "4964a665c60baae319003c48d2b1a1628472b04a0661a9bb2046544748c2bda2",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-j-c-bose-university-of-science-technology-ymca-sve",
+   "naziv": "J.C. Bose University of Science & Technology, YMCA",
+   "url": "https://jcboseust.ac.in/assets/mechanical/uploads/media/M_Tech_Dissertation_Guidelines.pdf",
+   "naslov": "M.Tech Project/Dissertation",
+   "sha256": "9801f6abf4ff17b57eebc53f9c7deb3a3da29c2dfb7f6fa4e59ad8b682520892",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "OUT OF DISSERTATION <Font Style Times New Roman, size-16> Body Text <Font Style Times New Roman",
+     "mjesto": "stranica 17"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "LIST OF PUBLICATIONS OUT OF DISSERTATION <Font Style Times New Roman, size-16> Body Text <Font Style Times New Roman, font size 12",
+     "mjesto": "stranica 17"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "& Technology, YMCA Sector-6, Mathura Road, Faridabad, Haryana, India <Font Size 12><1.5 line spac",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 3.81,
+      "desno": 2.54
+     },
+     "citat": "The margins for the regular text should as follows: Front Side - LEFT = 1.50”, RIGHT = 1.00”, TOP = 1.00”, BOTTOM = 1.00”",
+     "mjesto": "stranica 2"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-rajiv-gandhi-university-of-health-sciences-sve",
+   "naziv": "Rajiv Gandhi University of Health Sciences",
+   "url": "https://www.rguhs.ac.in/PreviousWebsite/Exam/2026/Circular-Submission%20of%20dissertation%20for%20post%20Graduate%20Degree%20students%20of%20AHS%20PhysiotherapyMPT%20courses%20for%20academic%20year%202024-25.pdf",
+   "naslov": "Circular-Submission of Dissertation for PG Degree students of AHS, MPT Courses for Aca.year 2024-25",
+   "sha256": "01840ffe08befd587eaa385722ec1923a8c0516480140c9e3667f6dd798b01d3",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-rajiv-gandhi-university-of-health-sciences-sve",
+   "naziv": "Rajiv Gandhi University of Health Sciences",
+   "url": "https://www.rguhs.ac.in/PreviousWebsite/Exam/2025/Regarding%20the%20Last%20Date%20for%20Submission%20of%20Dissertation%20for%20PG%20Degree%20Students%20of%20AHSMPT%20Courses%20for%20the%20April%202026%20Examination%20AcaYear%20202324.pdf",
+   "naslov": "Regarding the Last Date for Submission of Dissertation for PG Degree Students of AHS & MPT Courses for the April 2026 Examinations (Academic Year 2023-24)",
+   "sha256": "712a45486fc9d631b1273bc9d3d25d40119c749ab69376e36452cd91f7dea5ca",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-rajiv-gandhi-university-of-health-sciences-sve",
+   "naziv": "Rajiv Gandhi University of Health Sciences",
+   "url": "https://www.rguhs.ac.in/PreviousWebsite/Exam/2025/Dates%20for%20submission%20of%20dissertation%20to%20the%20University%20for%20post%20Graduates%20of%20AHS%20Physiotherapy%20for%20November2025%20examinations.PDF",
+   "naslov": "Dates for Submission of Dissertation to the University for PG AHS & Physiotherapy for November-2025 examinations",
+   "sha256": "cc70c9d714c8b2aadfa26e0becc39702f80678ecd608c64e7a305bae3eeb6015",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-rajiv-gandhi-university-of-health-sciences-sve",
+   "naziv": "Rajiv Gandhi University of Health Sciences",
+   "url": "https://www.rguhs.ac.in/PreviousWebsite/Exam/2025/AYUSH%20CIRCULAR%20-SUBMISSIONS%20OF%20DISSERTATIONS%20FOR%20%202022-23%20BATCH.pdf",
+   "naslov": "AYUSH Circular - Submission of Dissertations for 2022-23 Batch",
+   "sha256": "9123011b74a9969e76074af612cf713567fc6dad0bc813108ad9e18e918ac8e3",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-rajiv-gandhi-university-of-health-sciences-sve",
+   "naziv": "Rajiv Gandhi University of Health Sciences",
+   "url": "https://www.rguhs.ac.in/PreviousWebsite/Exam/2024/AYUSH%20Dissertation%20Submission%20for%20the%20year%202021-22.PDF",
+   "naslov": "AYUSH Dissertation Submission for the year 2021-22",
+   "sha256": "25d3b513c8d5c8949205cabd626b40443cbaeb12b0a29ce112863433e1aababa",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-rajiv-gandhi-university-of-health-sciences-sve",
+   "naziv": "Rajiv Gandhi University of Health Sciences",
+   "url": "https://www.rguhs.ac.in/PreviousWebsite/Exam/2023/Submission%20of%20Dissertation-%20Project%20Work%20PG%20Allied%20Health%20Sciences%20Courses%20examination%20During%20November-December-2023.PDF",
+   "naslov": "Submission of Dissertation - Project Work PG Allied Health Sciences Courses Examinations During November / December-2023",
+   "sha256": "b707547653c7430a2e1c5befc233ad284444231657247f84a9347f74b495c302",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-rajiv-gandhi-university-of-health-sciences-sve",
+   "naziv": "Rajiv Gandhi University of Health Sciences",
+   "url": "https://www.rguhs.ac.in/PreviousWebsite/Exam/2023/Revised%20Notification%20for%20Online%20Submission%20of%20Dissertation%20of%20MPT%20October-November%202023%20Examination%2005082023.PDF",
+   "naslov": "Revised Notification for Online Submission of Dissertation of MPT October / November-2023 Examinations",
+   "sha256": "770695097930b6cac429a97d1ad8cccce951e3e27b0c4fc40dfbb9cec1cd38ff",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-rajiv-gandhi-university-of-health-sciences-sve",
+   "naziv": "Rajiv Gandhi University of Health Sciences",
+   "url": "https://www.rguhs.ac.in/PreviousWebsite/Exam/2023/Revised%20Circular-Revised%20dates%20for%20submission%20dissertation%20for%20PG%20Dental%20Courses%20July%202023%20Examination.pdf",
+   "naslov": "Revised Dates for Submission of Dissertation for PG Dental Courses for July-2023 Examinations",
+   "sha256": "9ce84042c9e69726acefd4a6fcdf69cda33d681a3a9624516838a317ec4c3277",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-u-p-rural-institute-of-medical-sciences-and-research-sve",
+   "naziv": "U.P. Rural Institute of Medical Sciences and Research",
+   "url": "https://www.upums.ac.in/assets/pdf/Examination/5238%20dt%2029.03.25%20reg%20Thesis%20submission%20for%20PG%202022%20dt%20extension.pdf",
+   "naslov": "Click Here",
+   "sha256": "b42b10dbc351433bc03b160c982653ac6cb5dd921c1bc85c6307e43d52624588",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-u-p-rural-institute-of-medical-sciences-and-research-sve",
+   "naziv": "U.P. Rural Institute of Medical Sciences and Research",
+   "url": "https://www.upums.ac.in/assets/pdf/Examination/4766%20dt%2025.01.25%20reg%20Thesis%20submission%20for%20PG%202020.pdf",
+   "naslov": "Click Here",
+   "sha256": "d0002de7b644424aaa56cb995fb959302e16ceb35c834baa596b7761bcf05bfa",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-cmr-university-sve",
+   "naziv": "CMR University",
+   "url": "https://cmr.edu.in/wp-content/uploads/2025/03/Thesis-Submission-guide-lines.pdf",
+   "naslov": "Thesis-Submission-guide-lines",
+   "sha256": "a65fcf7f609e0b8c6f29ba7a9cd11291bf982b8c99f569c227d5ad09e0ac9eb4",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "<Font Style: Times New Roman",
+     "mjesto": "stranica 14",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "<Font Size 14><1.5 line spac",
+     "mjesto": "stranica 15",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-doon-university-sve",
+   "naziv": "Doon University",
+   "url": "https://www.doonuniversity.ac.in/library/wp-content/uploads/2021/03/Guidelines_for_writing_master_degree_dissertation.pdf",
+   "naslov": "click here",
+   "sha256": "5cf35e04093ccfac5e9872877434c218e69f4d0fffac41349616b4b3660e5e5d",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "black text (colour for images, if necessary) using a laser printer in standard typeface (Times New Roman",
+     "mjesto": "stranica 1"
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "entries (references) should be in single spacing (6 lines per inch), with text size in 11",
+     "mjesto": "stranica 2"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 1.25,
+      "lijevo": 1,
+      "desno": 3
+     },
+     "citat": "Landscape): The Printed Sheets shall have the following written area and margins:  Top Margin: 2.5 cm  Header: 1.25 cm  Bottom Margin: 2.5 cm  Footer: 1 cm  Left Margin: 3 cm  Right Margin: 2 cm When a header is not used the top",
+     "mjesto": "stranica 1"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-rajiv-gandhi-national-university-of-law-sve",
+   "naziv": "Rajiv Gandhi National University of Law",
+   "url": "https://www.rgnul.ac.in/PDF/94126f3f-6445-4656-927d-c57aefa601bc.pdf",
+   "naslov": "PART-IV Section-E RGNUL Ph.D. Regulations, 2017 (Amendment approved by the Executive Council / Academic Council at their respective meetings held on 20.09.2021/",
+   "sha256": "b8d73820f1566005ceb15f5d19962a9679ad55c090b3040c25f52898540abfb6",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "for English: Times New Roman",
+     "mjesto": "stranica 16",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "thesis: Paper: A4-size paper Thesis text: 12",
+     "mjesto": "stranica 16"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Line 1.5 spac",
+     "mjesto": "stranica 16",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-shivaji-university-sve",
+   "naziv": "Shivaji University",
+   "url": "https://www.unishivaji.ac.in/hssjournals/Author-Guidelines-and-Obligations",
+   "naslov": "Author Guidelines and Obligations, Humanities and Social Science journals, Shivaji University, Kolhapur",
+   "sha256": "6f8efef5d78930d5c236b2beb53d3985e4157025242f7f19691377805ef31cb9",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-sathyabama-engineering-college-sve",
+   "naziv": "Sathyabama Engineering College",
+   "url": "https://sist.sathyabama.ac.in/download/phd_forms/new/21.%20Manual%20for%20Preparation%20of%20Thesis.pdf",
+   "naslov": "Manual for Preparation of Synopsis",
+   "sha256": "b03a6d7df43eaf69911b34692313145d70163eb2a26607dfeb10d18ee1179835",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The general text shall be typed in Font-Style Times New Roman",
+     "mjesto": "stranica 5"
+    },
+    "velicina": {
+     "vrijednost": 14,
+     "citat": "The general text shall be typed in Font-Style Times New Roman and Font Size 14",
+     "mjesto": "stranica 5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "<Font Size 16> in partial fulfillment for the award of the degree of <Font size 14> <1.5 line spac",
+     "mjesto": "stranica 7",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3.5,
+      "dolje": 3,
+      "lijevo": 4.5,
+      "desno": 2.5
+     },
+     "citat": "2 The thesis (at the time of submission) should have the following page margins: Top edge : 30 to 35 mm Bottom edge : 25 to 30 mm Left side : 40 to 45 mm Right side : 20 to 25 mm",
+     "mjesto": "stranica 2"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-sathyabama-engineering-college-sve",
+   "naziv": "Sathyabama Engineering College",
+   "url": "https://sist.sathyabama.ac.in/download/phd_forms/new/21.%20Manual%20for%20Preparation%20of%20Thesis.doc",
+   "naslov": "Manual for Preparation of Synopsis",
+   "sha256": "4583d2a2a2e4025f2e9228e26813b7b7de78baf1fd0228d2b321c1ab763e67b6",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The general text shall be typed in Font-Style Times New Roman",
+     "mjesto": "odlomak 95"
+    },
+    "velicina": {
+     "vrijednost": 14,
+     "citat": "The general text shall be typed in Font-Style Times New Roman and Font Size 14",
+     "mjesto": "odlomak 95"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "<Font size 14> <1.5 line spac",
+     "mjesto": "odlomak 143",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-sage-sve",
+   "naziv": "SAGE",
+   "url": "https://sageuniversity.edu.in/assets/pdf/PhD/PhD-Thesis-Manual.pdf",
+   "naslov": "PhD Thesis Preparation Manual",
+   "sha256": "ce6a1d81ec7bee80e0a4ff312d55f7b7653caa1884d7f013e7ec9c0fc90cffa4",
+   "sken": true,
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "and Implications of study with the narration (up to 2000 words only) with single spacing Times New Roman with font size 12",
+     "mjesto": "stranica 5",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "<Font Size 14><1.0 line spac",
+     "mjesto": "stranica 10",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 4,
+      "desno": 2.5
+     },
+     "citat": "Margins: Left, 4 cm; top, bottom, and right, 2.5 cm",
+     "mjesto": "stranica 6"
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "Annexure-4 CONTENTS < Font Style Times New Roman",
+      "mjesto": "stranica 19",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Helvetica"
+      ],
+      "citat": "generated by word processing programs include, but are not restricted to: Times Roman 12, Helvetica",
+      "mjesto": "stranica 6",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "B) are es] By Name of Candidate Enrollment Number Under the Guidance of <Arial",
+      "mjesto": "stranica 10",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "in-indian-institute-of-technology-patna-sve",
+   "naziv": "Indian Institute of Technology Patna",
+   "url": "https://academics.iitp.ac.in/files/phd_forms/PHD_thesis_manual.docx",
+   "naslov": "IIT Patna Synopsis Thesis Manual",
+   "sha256": "4c4f8c8d117d320bfe882940d43bf383b1861a9de80cb295e30ae12b0df38243",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Times New Roman"
+     ],
+     "citat": "The font type should be Times New Roman or Arial",
+     "mjesto": "odlomak 277",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Use MS Word Times New Roman/Arial (or LaTeX) with font size 12",
+     "mjesto": "odlomak 121",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Use MS Word Times New Roman/Arial (or LaTeX) with font size 12 and 1.5 line spac",
+     "mjesto": "odlomak 121",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3.81,
+      "dolje": 3.81,
+      "lijevo": 3.81,
+      "desno": 3.81
+     },
+     "citat": "Margin :1.5 inches (from top, bottom, left and right",
+     "mjesto": "odlomak 82"
+    }
+   },
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5
+   }
+  },
+  {
+   "id": "in-jorhat-engineering-college-sve",
+   "naziv": "JEC",
+   "url": "https://jecassam.ac.in/wp-content/uploads/2023/11/FORMAT-FOR-PREPARATION-OF-PROJECT-REPORT.pdf",
+   "naslov": "Format for Preparation of project report",
+   "sha256": "e9daed515df2857eb1d17fb6e2a355de2e333b7ec9c0934f4da551f4db18ebc8",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "TYPING INSTRUCTION: Text colour : Black Font Style : Times New Roman",
+     "mjesto": "stranica 1"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "TYPING INSTRUCTION: Text colour : Black Font Style : Times New Roman Font Size : 12",
+     "mjesto": "stranica 1"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-iim-bg-sve",
+   "naziv": "IIM BG",
+   "url": "https://iimbg.ac.in/conferences/pratibodh-2027/",
+   "naslov": "Pratibodh 2027 | Indian Institute of Management Bodh Gaya",
+   "sha256": "fff138ac5b6528ff04a89aeee87dc7101041b5f01bbe611a25828dcd3b7d9f5b",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-sant-longowal-institute-of-engineering-and-technology-sve",
+   "naziv": "Sant Longowal Institute of Engineering and Technology",
+   "url": "https://academic.sliet.ac.in/files/2012/12/Extension-for-submission-of-thesis-PG0001.pdf",
+   "naslov": "Extension form for submission of PG thesis",
+   "sha256": "861e069587b43cc1ef246889d59d19bc8224246c58ec8df2ade7f778beb1c37e",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-sant-longowal-institute-of-engineering-and-technology-sve",
+   "naziv": "Sant Longowal Institute of Engineering and Technology",
+   "url": "https://academic.sliet.ac.in/files/2022/07/NOTICE-REGARDING-EXTENSION-OF-LAST-DATE-PRE-SUBMISSION-OF-THESIS-FOR-M.-TECH-2020-BATCH.pdf",
+   "naslov": "NOTICE REGARDING EXTENSION OF LAST DATE PRE SUBMISSION OF THESIS FOR M. TECH 2020 BATCH",
+   "sha256": "cf0c0927e6a86d869b0c00126d19ae5b5a162b018c4665561b2e251066efe74e",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-sant-longowal-institute-of-engineering-and-technology-sve",
+   "naziv": "Sant Longowal Institute of Engineering and Technology",
+   "url": "https://academic.sliet.ac.in/files/2021/12/Notification-regarding-Number-of-copies-to-be-submitted-for-PG-Dissertation-Thesis-evaluation-and-final-submission.pdf",
+   "naslov": "Notification regarding Number of copies to be submitted for PG Dissertation Thesis evaluation and final submission",
+   "sha256": "4ec9cc76b09761acaf19237c1b9e46b1c97bc51c487cb94ad1a1402cfb460512",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-sant-longowal-institute-of-engineering-and-technology-sve",
+   "naziv": "Sant Longowal Institute of Engineering and Technology",
+   "url": "https://academic.sliet.ac.in/files/2021/09/Thesis-submission-extension-notice-1.pdf",
+   "naslov": "Thesis submission extension notice",
+   "sha256": "11546bc015594c335168756987bd4e12b58c38c80dc445ae72b8d540af6d6aed",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-sant-longowal-institute-of-engineering-and-technology-sve",
+   "naziv": "Sant Longowal Institute of Engineering and Technology",
+   "url": "https://academic.sliet.ac.in/files/2021/06/notice-thesis-submission_01-1.pdf",
+   "naslov": "notice thesis submission_01 (1)",
+   "sha256": "fc21211fadd9736b5d9c66fedd04ef211481d5179d7fd05a1039423396cc8f01",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-nit-hamirpur-sve",
+   "naziv": "NIT Hamirpur",
+   "url": "https://nith.ac.in/uploads/topics/15826279581924.pdf",
+   "naslov": "Old UG Manual",
+   "sha256": "2d2cf28d0a90d0404cbb245a5b9238ea368807b744de7d4ef58579f624c74a63",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "of UG Programmes 2 Description of Different Sections of a project General guidelines  Times New Roman",
+     "mjesto": "stranica 31",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "of UG Programmes 2 Description of Different Sections of a project General guidelines  Times New Roman font of size 12",
+     "mjesto": "stranica 31",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "New Roman font of size 12 must be followed consistently throughout the project report  1½ spac",
+     "mjesto": "stranica 31",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.8,
+      "desno": 2.5
+     },
+     "citat": "throughout the project report  1½ space throughout the text on both side of the paper  Margins: Left - 38 mm, Right – 25 mm, Top – 25mm, Bottom – 25mm",
+     "mjesto": "stranica 31"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-madhav-institute-of-technology-science-sve",
+   "naziv": "Madhav Institute of Technology & Science",
+   "url": "https://mitsgwalior.in/login/upload/Guidelines%20dissertation2019.pdf",
+   "naslov": "Guidelines dissertation2019.pdf",
+   "sha256": "8fb0a9ad5d85f1639c5231f0cea773df69fb5f12b820351badf702127ebca335",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-jims-vk-sve",
+   "naziv": "JIMS VK",
+   "url": "https://www.jimsd.org/lib/bca/Summer%20Internship%20Project%20Report%20Guidelines.pdf",
+   "naslov": "Summer Internship Project Report Guidelines.pdf",
+   "sha256": "2990ea488103b5f6cceff47e97be84ed7937093cf91ca699d554b61f07276f05",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-dit-university-sve",
+   "naziv": "DIT University",
+   "url": "https://www.dituniversity.edu.in/blog/appendix-guidelines-for-writing-project-report-thesis-dissertation",
+   "naslov": "Appendix Guidelines for Writing Project Report /Thesis/dissertation",
+   "sha256": "c237c79a1633e0b64106f6be3f941a124a8a96a897bd6f95b87e5f5b86914b8d",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Normal Text Size : Times New Roman",
+     "mjesto": "odlomak 545"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Normal Text Size : Times New Roman, font size 12",
+     "mjesto": "odlomak 545"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Line Spacing : 1.5",
+     "mjesto": "odlomak 551",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-christ-deemed-to-be-university-sve",
+   "naziv": "Christ (Deemed to Be University)",
+   "url": "https://christuniversity.in/uploads/userfiles/file/PhD%20Thesis%20printing%20Guidelines%20-%20APA%20-%20Updated%2022%20July%202025.pdf",
+   "naslov": "PhD Thesis printing Guidelines - APA - Updated 22 July 2025.pdf",
+   "sha256": "46b9a9dd023a70657342b1425ebf69950c2036888f5dbfd05d740eab6a5745d1",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "spacing The font used in the main text and references as well as typed appendices will be Times New Roman",
+     "mjesto": "stranica 5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "The default paragraph setting for main text is 1.5 spac",
+     "mjesto": "stranica 6"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-christ-deemed-to-be-university-sve",
+   "naziv": "Christ (Deemed to Be University)",
+   "url": "https://christuniversity.in/uploads/userfiles/file/ADMISSIONS/2027/BCC/PhD_Thesis_Printing_Guidelines_Revised.pdf",
+   "naslov": "PhD_Thesis_Printing_Guidelines_Revised.pdf",
+   "sha256": "5966f0a16d57d8346b082574135c837b84c1714de0ac05f5181ca8455bca1cd0",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Font for preliminary pages The font used for the thesis shall be Times New Roman",
+     "mjesto": "stranica 12",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "followed by <Academic designation of supervisor> All centred one below the other with 1.0 line spac",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 3.81,
+      "desno": 2.54
+     },
+     "citat": "Page Size and Margin Paper size – Standard A4 Size, 85GSM, Executive bond Margins: Top Edge: 1 inch (25 mm) Left Side: 1.5 inch (38 mm) Bottom edge: 1 inch (25 mm) Right side: 1 inch",
+     "mjesto": "stranica 12"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-maims-sve",
+   "naziv": "MAIMS",
+   "url": "https://maims.ac.in/wp-content/uploads/2022/02/Guidelines-for-Submission-of-Dissertation-for-BALLB-Xth-Semester-Students.pdf",
+   "naslov": "Guidelines for Submission of Dissertation for BALLB Xth Semester Students",
+   "sha256": "d8f9cc387a5e56642cf22c12e4546adae8313c7457d3352db142823cccb86ad0",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Font Size 12, Left aligned & Italicized- Font size to be used for the text shall be in Times New Roman",
+     "mjesto": "stranica 2"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Font Size 12, Left aligned & Italicized- Font size to be used for the text shall be in Times New Roman, Font Size 12",
+     "mjesto": "stranica 2"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Font size to be used for the text shall be in Times New Roman, Font Size 12 withthe line spacing of 1.5",
+     "mjesto": "stranica 2"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-parul-university-sve",
+   "naziv": "Parul University",
+   "url": "https://www.paruluniversity.ac.in/wp-content/uploads/2025/12/Format_for_thesis_submission_along_with_certificates_by_the_PhD_scholars.pdf",
+   "naslov": "Format_for_thesis_submission_along_with_certificates_by_the_PhD_scholars",
+   "sha256": "94f7a8c80f1398563c0bb2685b8b42e940d8a38b41344035b023f81e7c72b00a",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-alphonsa-college-sve",
+   "naziv": "Alphonsa College",
+   "url": "https://alphonsacollege.in/alfomine/",
+   "naslov": "Alphonsa College, Pala",
+   "sha256": "56f12eb5a6a94f2532b9759fbd6f719fced8aeb22931411cf56c61b446481419",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The font used for the main body must be Times New Roman",
+     "mjesto": "odlomak 153"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The font used for the main body must be Times New Roman or LaTeX, size 12",
+     "mjesto": "odlomak 153"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-vidyasagar-university-sve",
+   "naziv": "Vidyasagar University",
+   "url": "http://old.vidyasagar.ac.in/Downloads/ShowPdf.aspx?file=/policies_regulations/phd_regulation_2022.pdf",
+   "naslov": "Ph.D Regulations, 2022",
+   "sha256": "eac35c5b60951f3107799afb3ceaed7d1bbd9be1eda2a258d0a121561e281cdb",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "be printed in the prescribed format given below: Page Size - A4, Font size - 12, Font - Times New Roman",
+     "mjesto": "stranica 19",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "thesis should be printed in the prescribed format given below: Page Size - A4, Font size - 12",
+     "mjesto": "stranica 19",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "prescribed format given below: Page Size - A4, Font size - 12, Font - Times New Roman, Line spacing - 1.5",
+     "mjesto": "stranica 19",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-vidyasagar-university-sve",
+   "naziv": "Vidyasagar University",
+   "url": "http://old.vidyasagar.ac.in/Downloads/ShowPdf.aspx?file=/policies_regulations/phd_regulation_2016.pdf",
+   "naslov": "Ph.D Regulations, 2016",
+   "sha256": "1d541b648d22bc4a2fd6a4613de379d40b9ad8b5ff8e2425d881e107959728ac",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "thesis and Font size will be as follows : Size – A4, Font size – 12, Font – Times New Roman",
+     "mjesto": "stranica 12",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "thesis and Font size will be as follows : Size – A4, Font size – 12",
+     "mjesto": "stranica 12",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-sri-balaji-vidyapeeth-university-sve",
+   "naziv": "Sri Balaji Vidyapeeth University",
+   "url": "https://sbvu.ac.in/wp-content/uploads/2019/06/PhD-MPhil-guidelines-for-submission-of-M.Phil-and-PhD-Synopsis-and-Thesis.pdf",
+   "naslov": "PhD MPhil guidelines for submission of M.Phil and PhD Synopsis and Thesis",
+   "sha256": "50891923e37a324b6aa7eaa28603ac290bddca2cab0515e514acd9a395b8a39f",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Footnotes should have a smaller font size than the text (Times New Roman",
+     "mjesto": "stranica 9"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 5,
+      "desno": 2.5
+     },
+     "citat": "(x) Margins: Left: 5 cm; top, bottom, and right: 2.5 cm",
+     "mjesto": "stranica 8"
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": "subsection 4, and sub-subsection 1) in Times New Roman font size 12, regular (viii) Text Font: Times New Roman font size 12",
+      "mjesto": "stranica 8"
+     },
+     {
+      "vrijednost": 10,
+      "citat": "Footnotes should have a smaller font size than the text (Times New Roman font size 10",
+      "mjesto": "stranica 9"
+     }
+    ]
+   }
+  },
+  {
+   "id": "in-sri-balaji-vidyapeeth-university-sve",
+   "naziv": "Sri Balaji Vidyapeeth University",
+   "url": "https://sbvu.ac.in/wp-content/uploads/2021/07/SBV-Dissertation-Template.pdf",
+   "naslov": "SBV Dissertation Template",
+   "sha256": "473238c718530ac43e29ad643271fc50b504b5a46fb99c03121ca424a7f9dc69",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-blde-deemed-to-be-university-sve",
+   "naziv": "BLDE (Deemed to be University)",
+   "url": "https://bldedu.ac.in/wp-content/uploads/2021/12/Dissertation-Hard-Copy-Submission.pdf",
+   "naslov": "Dissertation Hard Copy Submission",
+   "sha256": "122b98c5548baff225033c11a977ef1e34c3e3d82c87ec105645cdabbf637e53",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-sxcmt-sve",
+   "naziv": "SXCMT",
+   "url": "https://xup.ac.in/examination-policy/",
+   "naslov": "Examination Policy - Xavier University",
+   "sha256": "a23c709896164dc905d089edbd7532842430bccfe1b9e7d8dc3269b4188d21e9",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Font: Times New Roman",
+     "mjesto": "odlomak 471",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Font: Times New Roman, size 12",
+     "mjesto": "odlomak 471",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "Line spacing: 1",
+     "mjesto": "odlomak 471",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 2.54,
+      "desno": 2.54
+     },
+     "citat": "Margins: 1 inch; Header: size 14, bold, all",
+     "mjesto": "odlomak 472"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-career-institute-of-technology-and-management-sve",
+   "naziv": "Career institute of Technology and Management",
+   "url": "https://manavrachna.edu.in/assets/docx/A-17%20Thesis-Format-Guidelines.docx",
+   "naslov": "Annexure-17",
+   "sha256": "d59181d5bc802bcf2bddf1f1a0776fcd538dd2827ccca3ac43854a651d77bfea",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The preferred font type is Times New Roman",
+     "mjesto": "odlomak 66",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The preferred font type is Times New Roman and font size of the text in the report is 12",
+     "mjesto": "odlomak 66"
+    }
+   },
+   "sporno": {},
+   "izPredloska": null
+  },
+  {
+   "id": "in-national-law-institute-university-sve",
+   "naziv": "National Law Institute University",
+   "url": "https://nliu.ac.in/wp-content/uploads/2023/05/LLM-MCLIS-Dissertation-Submission-Notice.pdf",
+   "naslov": "LLM-MCLIS – Dissertation Submission – Notice",
+   "sha256": "a78f5983d0b55095e0504292ed44f2266632f782075df041179ddcfcbe55afa0",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-university-of-agricultural-sciences-dharwad-sve",
+   "naziv": "University of Agricultural Sciences, Dharwad",
+   "url": "https://uasd.edu/en/guidelines-for-theses-submission/",
+   "naslov": "Guidelines for Theses Submission – University of Agricultural Sciences, Dharwad",
+   "sha256": "eee4ce7c065c7dc0e3ad2d0fcfd20b1290b18156642e2220127cb475ee3fbf13",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-iit-bombay-sve",
+   "naziv": "IIT Bombay",
+   "url": "https://acad.iitb.ac.in/sites/default/files/Guidelines%20for%20preparation%20for%20synopsis-thesis-dissertations-reports.pdf",
+   "naslov": "Preparation of Thesis/Dissertations/Reports for Ph.D./M.Tech./M.Phil./M.Des./M.S./DIIT./B.Tech./Dual Degree (B.Tech+M.Tech.)/M.Sc. Students",
+   "sha256": "0ce9b263a9152f4e95b0f5a6a3ca86d33370d8cf6e3a5e916e4173edb01177ee",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The standard font shall be Times New Roman",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The standard font shall be Times New Roman of 12",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "The standard font shall be Times New Roman of 12 pts with 1.5 line spac",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-chandigarh-university-unnao-sve",
+   "naziv": "Chandigarh University Unnao",
+   "url": "https://www.culko.in/docs/phd/guidelines-thesis.pdf",
+   "naslov": "Guidelines for Ph.D. thesis submission ↗",
+   "sha256": "1728ec649361b0fc6f21caf37e61969f79fdd5ccbcdbb1acc659dab65b5c74fa",
+   "sken": true,
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "eee cceceeeeeesesssssessetseeeseees Of this University has fulfilled the Font 12",
+     "mjesto": "stranica 12",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Line Spacing :1.5",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "Font : Times New Roman",
+      "mjesto": "stranica 2",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Georgia"
+      ],
+      "citat": "Society for Child Psychology, International Society for Child Psychology, Atlanta, Georgia",
+      "mjesto": "stranica 9",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "in-shri-shankaracharya-professional-university-sve",
+   "naziv": "Shri Shankaracharya Professional University",
+   "url": "https://sspubhilai.ac.in/journal_overview",
+   "naslov": "Shri Shankaracharya Professional University-SSPU",
+   "sha256": "85cd7079fe2773796f095232e79ea4b59e7a01d42c6384e1e7b26ebb4c6a96ae",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Article should be typed in 12 point - Times New Roman",
+     "mjesto": "odlomak 322",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-garden-city-university-sve",
+   "naziv": "GCU",
+   "url": "https://www.gardencity.university/pdfs/Thesis%20Preparation%20Manual%20&%20Format-2021.docx",
+   "naslov": "Thesis Preparation Manual & Format- 2021",
+   "sha256": "513d94c05a3dc7733233f99d431f0d73121b6fe555c15cc86bfd353e0e788695",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Font Style- Times New Roman",
+     "mjesto": "odlomak 107",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Text Font Size 12",
+     "mjesto": "odlomak 51"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Font Style- Times New Roman, Font Size-14, 1.5 spac",
+     "mjesto": "odlomak 107",
+     "nejasno": true
+    }
+   },
+   "sporno": {},
+   "izPredloska": null
+  },
+  {
+   "id": "in-garden-city-university-sve",
+   "naziv": "GCU",
+   "url": "https://www.gardencity.university/pdfs/Thesis%20Submission%20Checklist.docx",
+   "naslov": "Thesis Submission Checklist",
+   "sha256": "1c46f5301752c26433dab6489e4fb798257f1cf27b5e101d0da03d36a68c5985",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Times New Roman",
+     "mjesto": "odlomak 32",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Times New Roman font, size 11",
+     "mjesto": "odlomak 32",
+     "nejasno": true
+    }
+   },
+   "sporno": {},
+   "izPredloska": null
+  },
+  {
+   "id": "in-visva-bharati-university-sve",
+   "naziv": "Visva-Bharati University",
+   "url": "https://www.visvabharati.ac.in/files/714030820_Time_extension_for_submission_of_M.Phil._-_Ph.D._Thesis_and_conduct_of_seminar_and_final_Viva-Voce_in_view_of_Covid-19_Pandemic.pdf",
+   "naslov": "Aug 03 2020 Notification - Time extension for submission of M.Phil. / Ph.D. Thesis and conduct of seminar and final Viva-Voce (No. Aca/R-6.7/133/2020-21 dt 03.0",
+   "sha256": "ecd656214497c8a33b8682e1993a152802812499486de9ec4ac132727c7b1826",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-visva-bharati-university-sve",
+   "naziv": "Visva-Bharati University",
+   "url": "https://www.visvabharati.ac.in/files/332240321_Extension_of_thesis_submission.pdf",
+   "naslov": "Mar 24 2021 Notification- Extension of date for submission of thesis for M.Phil/Ph.D. students( No.Aca/Phd/913/2020-21,Dt. 24/03/2021)",
+   "sha256": "c8bb2c1603c0084fa4e39bce615b821e3c93d759898a946c0c2aad1db3913f21",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-national-institute-of-technology-surat-sve",
+   "naziv": "National Institute of Technology, Surat",
+   "url": "https://www.svnit.ac.in/Data/Notice/2026/October/BTech%20Project%20Report%20GuideLine%20%20(2).pdf",
+   "naslov": "Guideline",
+   "sha256": "3f7e016f3b88618da19a05bd623386b40dc2cb811d595a54f2d8e6ff2d0aab67",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The standard font shall be Times New Roman",
+     "mjesto": "stranica 19",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "(vii) Paragraph Vertical space between paragraphs shall be about 12pt",
+     "mjesto": "stranica 20",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "The standard font shall be Times New Roman of 12 pts with 1.5-line spac",
+     "mjesto": "stranica 19",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-national-institute-of-technology-surat-sve",
+   "naziv": "National Institute of Technology, Surat",
+   "url": "https://www.svnit.ac.in/web/department/management/pdf/Capstone%20Project%20Guidelines.pdf",
+   "naslov": "Capstone Project & guidelines for report writing",
+   "sha256": "bc6d395c101cecb310897c76306014b07ed99051d60ecb676e1bef8d1dfd6460",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Project Report Formatting Specification: ● Word Format ● Font Size: 12",
+     "mjesto": "stranica 5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 3.81,
+      "desno": 2.54
+     },
+     "citat": "14 for subtitles, and 16 for titles ● Font Type: Times New Roman ● Line Spacing: 1.5 ● Margin: 1.5 inch to Left and 1 inch to all",
+     "mjesto": "stranica 5"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-national-institute-of-technology-surat-sve",
+   "naziv": "National Institute of Technology, Surat",
+   "url": "https://www.svnit.ac.in/Data/Notice/2026/October/B.Tech-IVth%20Year-7th%20Sem%20Project%20report%20submission.pdf",
+   "naslov": "Circular",
+   "sha256": "451459be46f4440f320620b6dbdd11e7f693e41b2d438abe71b0b594bd65e7db",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-shobhit-university-sve",
+   "naziv": "Shobhit University",
+   "url": "https://njb.shobhituniversity.ac.in/guidelines.php",
+   "naslov": "Guidelines | NICE Journal of Business",
+   "sha256": "a1aa7696450bfeac21c458837d5e43242352658a9def515aa644ebcddcb08f9b",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Double-spaced, 12pt",
+     "mjesto": "odlomak 76",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-shobhit-university-sve",
+   "naziv": "Shobhit University",
+   "url": "https://www.shobhituniversity.ac.in/njb.shobhituniversity.ac.in/guidelines.php",
+   "naslov": "Guidelines | NICE Journal of Business",
+   "sha256": "d5faf8e9e5f9a19f7dc8bc452f73128ec82baec9ede0c1b24af37a8dd5ece2a4",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Double-spaced, 12pt",
+     "mjesto": "odlomak 76",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-shobhit-university-sve",
+   "naziv": "Shobhit University",
+   "url": "https://www.shobhituniversity.ac.in/international-journal-of-contemporary.php",
+   "naslov": "International Journal of Contemporary | Shobhit University",
+   "sha256": "fd4af474375fa25d70881a38c03465d982b80f0e55ccb4bc522061cd3119db41",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-itm-university-gurgaon-sve",
+   "naziv": "ITM University, Gurgaon",
+   "url": "https://www.ncuindia.edu/wp-content/uploads/2026/11/1.Guidelines-for-Preparation-of-PhD-Thesis-Nov-2026.pdf",
+   "naslov": "1.Guidelines for Preparation of PhD Thesis Nov 2026",
+   "sha256": "e6ab7f44643c411d06b06b50d50dbe16416eeff63346afb637a1e7394ae5bafe",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The text shall be typed in the Font Style “Times New Roman",
+     "mjesto": "stranica 4"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The text shall be typed in the Font Style “Times New Roman” with Font Size of 12",
+     "mjesto": "stranica 4"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "7.2 Line Spacing The line spacing of the text should be 1.5",
+     "mjesto": "stranica 4"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 4,
+      "desno": 3
+     },
+     "citat": "The thesis should have the following page margins Top edge: 25 to 30 mm Bottom edge: 25 to 30 mm Left side: 35 to 40 mm Right side: 25 to 30 mm",
+     "mjesto": "stranica 4"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-itm-university-gurgaon-sve",
+   "naziv": "ITM University, Gurgaon",
+   "url": "https://www.ncuindia.edu/wp-content/uploads/2023/02/44.-Ph.D.-Guidelines-for-Preparation-of-PhD-Thesis.pdf",
+   "naslov": "44. Ph.D. Guidelines-for-Preparation-of-PhD-Thesis",
+   "sha256": "589f98e6c8ec2ea426a0c1fff9f3e76afe7a3a38adc11779e01dfcefb511888d",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The text shall be typed in the Font Style “Times New Roman",
+     "mjesto": "stranica 4"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The text shall be typed in the Font Style “Times New Roman” with Font Size of 12",
+     "mjesto": "stranica 4"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "7.2 Line Spacing The line spacing of the text should be 1.5",
+     "mjesto": "stranica 4"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 4,
+      "desno": 3
+     },
+     "citat": "The thesis should have the following page margins Top edge: 25 to 30 mm Bottom edge: 25 to 30 mm Left side: 35 to 40 mm Right side: 25 to 30 mm",
+     "mjesto": "stranica 4"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-maharashtra-animal-and-fishery-sciences-university-covaspbnmafsu",
+   "naziv": "College of Veterinary and Animal Sciences, Parbhani",
+   "url": "https://covaspbnmafsu.ac.in/pdf/M.V.Sc.%20Ad.%20Yr.%202022-23%20Extension%20of%20thesis%20submission%20date.PDF",
+   "naslov": "PG",
+   "sha256": "bb61d6da5f4f33b11b9c7e83baf4dfaaeea889350512b8065fdfe26ad70bab37",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-ndim-sve",
+   "naziv": "NDIM",
+   "url": "https://rpm.ndimdelhi.org/pages/submission-guidelines",
+   "naslov": "Submit Paper",
+   "sha256": "1b79cedf8071b39fb1d8c75515baab6d4a5293396c10cf3ff1dbbf4c47aedab2",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "All articles should be typed using the font Times New Roman",
+     "mjesto": "odlomak 127",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "All articles should be typed using the font Times New Roman point 12",
+     "mjesto": "odlomak 127",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-guru-gobind-singh-indraprastha-university-sve",
+   "naziv": "Guru Gobind Singh Indraprastha University",
+   "url": "https://www.ipu.ac.in/Pubinfo2024/nt231123500%20(9).pdf",
+   "naslov": "Proforma - Submission of Final Ph.D. thesis after Oral Defence",
+   "sha256": "bddd0045c734ab43bf9ebdb7fa0f672d85d6a0b62dd56e75efb736773524f2f4",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-shri-mata-vaishno-devi-university-sve",
+   "naziv": "Shri Mata Vaishno Devi University",
+   "url": "https://smvdu.ac.in/wp-content/uploads/2025/06/Notification-List-of-documents-required-for-submission-of-Ph.-D.-thesis-dated-06.06.2025.pdf",
+   "naslov": "Notification List of documents required for submission of Ph. D. thesis dated 06.06.2025",
+   "sha256": "21dfcbdaeb00075044a07f9626e1f23a384866945caeaa0bcc4440ecef9b1a9f",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-chettinad-academy-of-research-and-education-sve",
+   "naziv": "Chettinad Academy of Research and Education",
+   "url": "https://care.edu.in/wp-content/uploads/2022/09/MD_MS_Dissertation_website_rules.docx",
+   "naslov": "General Rules",
+   "sha256": "b94935ebd01344a58d9d84baafa261355872c98eeaf5b24d022fb5607740e244",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Running Text: Times New Roman",
+     "mjesto": "odlomak 4"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Running Text: Times New Roman 12",
+     "mjesto": "odlomak 4"
+    }
+   },
+   "sporno": {
+    "prored": [
+     {
+      "vrijednost": 1.5,
+      "citat": " Line Spacing & Paragraph: 1.5",
+      "mjesto": "odlomak 8",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 1,
+      "citat": " Line Spacing & Paragraph: 1.5 line spacing and 1",
+      "mjesto": "odlomak 8",
+      "nejasno": true
+     }
+    ]
+   },
+   "izPredloska": null
+  },
+  {
+   "id": "in-chettinad-academy-of-research-and-education-sve",
+   "naziv": "Chettinad Academy of Research and Education",
+   "url": "https://care.edu.in/wp-content/uploads/2021/10/MD_MS_Dissertation_Rules.docx",
+   "naslov": "MD_MS_Dissertation_Rules",
+   "sha256": "bbe4b27594ea86b294547fc0fdc177925fa982a9f7165ac04f164f4fa7287fde",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Running Text: Times New Roman",
+     "mjesto": "odlomak 4"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Running Text: Times New Roman 12",
+     "mjesto": "odlomak 4"
+    }
+   },
+   "sporno": {
+    "prored": [
+     {
+      "vrijednost": 1.5,
+      "citat": " Line Spacing & Paragraph: 1.5",
+      "mjesto": "odlomak 7",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 1,
+      "citat": " Line Spacing & Paragraph: 1.5 line spacing and 1",
+      "mjesto": "odlomak 7",
+      "nejasno": true
+     }
+    ]
+   },
+   "izPredloska": null
+  },
+  {
+   "id": "in-north-bengal-university-sve",
+   "naziv": "North Bengal University",
+   "url": "http://local.nbu.ac.in/doc/notifications_files/GD/DC/202206080001.pdf",
+   "naslov": "Notification regarding extension of date for submission of thesis by M.Phil/Ph.D students Last Date : 31/12/2022",
+   "sha256": "ecd1fa538f2dd2d247e296e50d33b604f96169dacc54beacbf99e83ef9091fdf",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-north-bengal-university-sve",
+   "naziv": "North Bengal University",
+   "url": "http://local.nbu.ac.in/doc/notifications_files/GD/DC/202106300001.pdf",
+   "naslov": "Notice regarding submission of the thesis by M.Phil/Ph.D students Last Date : 30/12/2021",
+   "sha256": "fd7c17283a228ca759f900de1580bcb451233b5b16d40a10465897dd45753648",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-north-bengal-university-sve",
+   "naziv": "North Bengal University",
+   "url": "http://local.nbu.ac.in/doc/notifications_files/GD/DC/202102150002.pdf",
+   "naslov": "Submission of M.Phil (under Faculty Council for post-graduate studies in Arts, Commerce and Law) 4th Semester [2018-2020] Dissertation has been extended till 30",
+   "sha256": "5436a5b6a0fb61c899b20a96be62fd5977db8f5576c222db07a1d6164bb26d55",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-north-bengal-university-sve",
+   "naziv": "North Bengal University",
+   "url": "http://local.nbu.ac.in/doc/notifications_files/GD/DB/202107190001.pdf",
+   "naslov": "Notification regarding submission of Dissertation paper of Department of Law Last Date : 08/08/2021",
+   "sha256": "439fa44d51c1d8789673e3a3eceb4cbf5c9d6ac6b0602dab4f63d230a491bdf3",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-sunrise-university-sve",
+   "naziv": "Sunrise University",
+   "url": "https://www.sunriseuniversity.in/assets/images/Guideline-for-Thesis.pdf",
+   "naslov": "Guideline for Thesis",
+   "sha256": "83da4387a72513c66c454c906588e1c7ff7c4ba530da8b9faf5f01dba5c064ab",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "English – Times New Roman",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-lucknow-university-sve",
+   "naziv": "Lucknow University",
+   "url": "https://www.lkouniv.ac.in/site/writereaddata/UploadNews/pdf/C_202611121840310464.pdf",
+   "naslov": "Notice Regarding Submission of B.Sc. Semester V Term Papers by 18 November 2026 [ Notice ]",
+   "sha256": "bb7a721942fc08046b131e9398d71a4f436e0c6b202787e297c2c1dfb161a682",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-vignan-s-engineering-college-sve",
+   "naziv": "Vignan's Engineering College",
+   "url": "https://vignan.ac.in/pdf/THESIS_SUBMISSION_FORMAT_Formatted.docx",
+   "naslov": "Download",
+   "sha256": "ff82ad972a7e57e224fd7ca0e599b2bfd73436130cee0318f3d3d56146621ebf",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "<text matter in times new roman",
+     "mjesto": "odlomak 157"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "<text matter in times new roman font - 12",
+     "mjesto": "odlomak 157"
+    }
+   },
+   "sporno": {},
+   "izPredloska": null
+  },
+  {
+   "id": "in-sri-aurobindo-institute-of-medical-sciences-sve",
+   "naziv": "Sri Aurobindo Institute of Medical Sciences",
+   "url": "https://sriaurobindouniversity.edu.in/assets/notice/march-26/Notification-MD-MS-Thesis-Submission-2023-24-Batch.pdf",
+   "naslov": "Notification for Thesis Submission for M.D./M.S. Batch 2023-24",
+   "sha256": "752e2fab82c334ce09acea8718b5612d2f1abdb0f6af749d1cd8b1e4df18d140",
+   "sken": true,
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "WAR Saas HH effets at soft Copy wd Weal Times New Roman",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-sri-aurobindo-institute-of-medical-sciences-sve",
+   "naziv": "Sri Aurobindo Institute of Medical Sciences",
+   "url": "https://sriaurobindouniversity.edu.in/assets/notice/july-26/Notification-Superspeciality-DM-MCh-Thesis-Submission.pdf",
+   "naslov": "Notification for Superspeciality DM/M.Ch. Thesis Submission - 2026",
+   "sha256": "10dd383ab2001d6588c9f40b0bd9eb1a8ac2efa4486b7e40e1bd4ad18db15a84",
+   "sken": true,
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "WAR BIa-oraTa BT eft a Soft Copy vd EE Times New Roman",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-sri-aurobindo-institute-of-medical-sciences-sve",
+   "naziv": "Sri Aurobindo Institute of Medical Sciences",
+   "url": "https://sriaurobindouniversity.edu.in/assets/notice/january-26/Notification-Thesis-Submission-MPT-PG-Degree.pdf",
+   "naslov": "Notification Thesis Submission - MPT PG Degree",
+   "sha256": "9b10a9828b6a1e46e6676495bf721352ce17d2d0d09a2d7b716ee57b4713ae99",
+   "sken": true,
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "TAR SA-SeTat at aia a soft Copy Wd wet Times New Roman",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-sri-aurobindo-institute-of-medical-sciences-sve",
+   "naziv": "Sri Aurobindo Institute of Medical Sciences",
+   "url": "https://sriaurobindouniversity.edu.in/assets/notice/january-26/Notification-Thesis-Submission-MDS-PG-Degree.pdf",
+   "naslov": "Notification Thesis Submission - MDS PG Degree",
+   "sha256": "caa9b108b36590c097018bb0bddb48fbe1ebbc03dafa2da7c35248ed527bb58d",
+   "sken": true,
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "PART S-STs at efifta Ft Soft Copy ws Tal Times New Roman",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-institute-of-rural-management-anand-sve",
+   "naziv": "Institute of Rural Management Anand",
+   "url": "https://www.irma.ac.in/programmes/fprm-fellow-programme-in-rural-management/docmad/submission-guidelines",
+   "naslov": "IRMA | Submission Guidelines",
+   "sha256": "63fe3576be4f9f981221b471a3a254cc119144a070af219511542e59a8275ed5",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-institute-of-rural-management-anand-sve",
+   "naziv": "Institute of Rural Management Anand",
+   "url": "https://www.irma.ac.in/programmes/fprm-fellow-programme-in-rural-management/docmad/docmad-2025/submission-guidelines",
+   "naslov": "IRMA | Submission Guidelines",
+   "sha256": "577010795ceb77719e780be9c8ce04b951bba00f9bb26052a8d8965496b51e58",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Font: Times New roman",
+     "mjesto": "odlomak 97",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Font: Times New roman, size 12",
+     "mjesto": "odlomak 97",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-alliance-university-sve",
+   "naziv": "Alliance University",
+   "url": "https://www.alliance.edu.in/wp-content/uploads/2026/04/Annexure-19-Guidelines-for-Thesis-Preparation.docx",
+   "naslov": "Annexure 19 Guidelines for Thesis Preparation",
+   "sha256": "42ee41b84afd7922127ab09472c4601289d5da2a08f2a487f397254c6147f399",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Body Text Chapter: Times New Roman",
+     "mjesto": "odlomak 74"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Body Text Chapter: Times New Roman 12",
+     "mjesto": "odlomak 74"
+    },
+    "prored": {
+     "vrijednost": 2,
+     "citat": "Body Text Chapter: Times New Roman 12, Regular, Line Spacing: Double",
+     "mjesto": "odlomak 74"
+    }
+   },
+   "sporno": {},
+   "izPredloska": null
+  },
+  {
+   "id": "in-alliance-university-sve",
+   "naziv": "Alliance University",
+   "url": "https://www.alliance.edu.in/wp-content/uploads/2026/04/Annexure-18-Ph.D.-Thesis-Template.docx",
+   "naslov": "Annexure 18 Ph.D. Thesis Template",
+   "sha256": "13959b21a42ace27022bd71a61b44f84f3dbac75f8f8f989279157bfb584c258",
+   "pravila": {},
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 2,
+    "margine": {
+     "gore": 2.54,
+     "dolje": 2.54,
+     "lijevo": 3.81,
+     "desno": 2.54
+    }
+   }
+  },
+  {
+   "id": "in-west-bengal-university-of-health-sciences-sve",
+   "naziv": "West Bengal University of Health Sciences",
+   "url": "https://wbuhs.ac.in/wp-content/uploads/2026/12/Submission-of-Dissertation-of-Master-of-Public-Health-for-academic-year-2023-2026.pdf",
+   "naslov": "Submission of Dissertation of Master of Public Health for academic year 2023-2026 new",
+   "sha256": "e5bbae051cfc256be9a7604d5c2e73595f7b528611ff58e3aa58ecd9063137ac",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-sxcran-sve",
+   "naziv": "SXCRAN",
+   "url": "https://sxcran.ac.in/doc/eBooks/Guideelines_Research_Dissertation_revised.pdf",
+   "naslov": "FYUGP Research Dissertation Guideline",
+   "sha256": "78d3553c67a6df916a58f15a600899a206fd908c60b27480cc31d8830ea2cfe6",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Inside of thesis Printing: Font 12 Times New Roman",
+     "mjesto": "stranica 20",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Inside of thesis Printing: Font 12",
+     "mjesto": "stranica 20",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "margine": [
+     {
+      "vrijednost": {
+       "gore": 4,
+       "dolje": 4,
+       "lijevo": 4,
+       "desno": 2
+      },
+      "citat": "Standard Format of dissertation Binding of thesis Cover: Soft Binding Colour: Light Blue Margin Top: 4 cm Margin Bottom: 4 cm Margin Left: 4 cm Margin Right: 2 cm",
+      "mjesto": "stranica 20"
+     },
+     {
+      "vrijednost": {
+       "gore": 3,
+       "dolje": 3,
+       "lijevo": 4,
+       "desno": 2
+      },
+      "citat": "Inside of thesis Printing: Font 12 Times New Roman, Both Side Printing, Margin- Top 3 cm, Bottom 3cm, Left 4cm, Right 2cm",
+      "mjesto": "stranica 20"
+     }
+    ]
+   }
+  },
+  {
+   "id": "in-rajasthan-university-of-veterinary-and-animal-sciences-sve",
+   "naziv": "Rajasthan University of Veterinary and Animal Sciences",
+   "url": "https://rajuvas.ac.in/wp-content/uploads/2023/06/submission-of-Thesis.pdf",
+   "naslov": "submission-of-Thesis",
+   "sha256": "10349b604ee2ef3988635ed839254a28cacb242cad3d6fa45ba23992ffdddcba",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial Narrow",
+      "Times New Roman"
+     ],
+     "citat": "(5) Fonts can be of 10 points also, preferably Arial Narrow or Times New Roman",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-centurion-university-of-technology-and-management-sve",
+   "naziv": "Centurion University of Technology and Management",
+   "url": "https://cutm.ac.in/wp-content/uploads/PhD/2024/17.%20Manual%20for%20preparation%20of%20PhD%20thesis.pdf",
+   "naslov": "17. Manual for preparation of PhD thesis",
+   "sha256": "2642356433612ceae0f5742dde28b282bd0c2b17aeb5a2dcc2b95592a5467e0a",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": " The general text shall be typed in Font Style “Times New Roman",
+     "mjesto": "stranica 3"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": " The general text shall be typed in Font Style “Times New Roman” and Font Size 12",
+     "mjesto": "stranica 3"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "in partial fulfillment of the requirements for the award of the degree of <Font Size 14> <1.5 line spac",
+     "mjesto": "stranica 12",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "margine": [
+     {
+      "vrijednost": {
+       "gore": 3,
+       "dolje": 3,
+       "lijevo": 4,
+       "desno": 2.5
+      },
+      "citat": "should be 297 mm × 210 mm (Standard A4 size) The Thesis should have the following page margins Top edge : 25 to 30 mm Bottom edge : 25 to 30 mm Left side : 35 to 40 mm Right side : 20 to 25 mm",
+      "mjesto": "stranica 3"
+     },
+     {
+      "vrijednost": {
+       "gore": 5,
+       "dolje": 5,
+       "lijevo": 5,
+       "desno": 5
+      },
+      "citat": "one line should be typed in an indented space - the indentation being 15 mm from either margin.  The headings of all items 4(i) to 4(xv) listed in section 4 should be typed in capital letters without punctuation and centered 50 mm",
+      "mjesto": "stranica 3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "in-university-of-agricultural-sciences-bangalore-sve",
+   "naziv": "University of Agricultural Sciences, Bangalore",
+   "url": "https://www.uasbangalore.edu.in/wp-content/uploads/2025/09/Notification-Thesis-submission-guidelines.pdf",
+   "naslov": "Notification Thesis submission guidelines",
+   "sha256": "7bb853628e7aa154feaec9ede0fcc51b9ec5ebfb4cab8e809564547564dfefc5",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-university-of-agricultural-sciences-bangalore-sve",
+   "naziv": "University of Agricultural Sciences, Bangalore",
+   "url": "https://www.uasbangalore.edu.in/wp-content/uploads/2025/06/Notification-Thesis-submission-guidelines.pdf",
+   "naslov": "Notification -Thesis submission guidelines",
+   "sha256": "cab6cd8f24e8ae6c1ac04ada3dcc10b1b00f2316d7f13c2f423b1317366fc7b9",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-university-of-agricultural-sciences-bangalore-sve",
+   "naziv": "University of Agricultural Sciences, Bangalore",
+   "url": "https://www.uasbangalore.edu.in/images/academics/Thesis-writing-Guidelines.pdf",
+   "naslov": "Thesis write-up notification",
+   "sha256": "2046a7d8a29474ce35fe93a52b9e018177533179336431be6c27d6d4df1af5b9",
+   "sken": true,
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Spacing The general text and references in the Thesis will have 12 font sizes with New Times New Roman",
+     "mjesto": "stranica 3"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "in the Thesis will have 12 font sizes with New Times New Roman type letters and 1.5 spac",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2,
+      "lijevo": 3,
+      "desno": 2
+     },
+     "citat": "A uniform margin of 2.5 cm at top, 2 cm at bottom, 3 cm at left side and 2 cm on right",
+     "mjesto": "stranica 3"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-giani-zail-singh-campus-college-of-engineering-technology-sve",
+   "naziv": "Giani Zail Singh Campus College of Engineering & Technology",
+   "url": "https://www.mrsptu.ac.in/uploads2023/daa_notifications/175_Notification_Corrigendum-Guidelines_regarding_Conduct_Progress_and_Evaluation_of_MTech_Dissertation.pdf",
+   "naslov": "175 Notification - Corrigendum-Guidelines regarding Conduct, Progress and Evaluation of MTech Dissertation",
+   "sha256": "8b40e5b83ccd0c759c5e99c9670ce19ee9532865e00d518929a042b7510fa470",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-giani-zail-singh-campus-college-of-engineering-technology-sve",
+   "naziv": "Giani Zail Singh Campus College of Engineering & Technology",
+   "url": "https://www.mrsptu.ac.in/uploads2021/daa_notifications/Notification-120%20Extension%20fo%20date%20for%20submission%20of%20PG%20Thesis%20of%20various%20programs15-12-2021.pdf",
+   "naslov": "Notification-120 Extension of date for submission of PG Thesis of various programs (MTech/MPharm/MSc etc).",
+   "sha256": "ab3986ceb4c7eb5cca17fb70bcc57de4adcd264fefdcd522a6b722e670864c51",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-maharshi-dayanand-university-sve",
+   "naziv": "Maharshi Dayanand University",
+   "url": "http://dms.mdu.ac.in/StuDefault.aspx",
+   "naslov": "Home Home Page",
+   "sha256": "f85b0d090312c8fc03b26ecf6fb95f9e8768216922ef9165b082ce927691beaf",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-central-university-of-odisha-sve",
+   "naziv": "Central University of Odisha",
+   "url": "https://cuo.ac.in/doc/Phd-Thesis-submission.pdf",
+   "naslov": "Circular for Guidelines of PhD Thesis Submission",
+   "sha256": "b9f396d2fc2be511462144005a8fd35686a34e7df1b67e104b79c64dfc9d1e57",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-uttarakhand-technical-university-sve",
+   "naziv": "Uttarakhand Technical University",
+   "url": "https://uktech.ac.in/newsletter/GUIDELINES-FOR-PREPARING-THE-Ph.D_Thesis-1.pdf",
+   "naslov": "M.Tech/M.Pharm. Thesis Preparation and Guidelines",
+   "sha256": "85bdf1875ab1564002ca9761af272f4384b19317d35d7b19573c6a0b71a2d2bf",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The general text shall be typed in Times New Roman",
+     "mjesto": "stranica 13"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The general text shall be typed in Times New Roman and Font Size 12",
+     "mjesto": "stranica 13"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3.5,
+      "dolje": 3,
+      "lijevo": 4,
+      "desno": 2.5
+     },
+     "citat": "It should have the following page margins: Top edge : 30 to 35 mm Bottom edge : 25 to 30mm Left side : 35 to 40mm Right side : 20 to 25 mm",
+     "mjesto": "stranica 12"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-swami-ramanand-teerth-marathwada-university-sve",
+   "naziv": "Swami Ramanand Teerth Marathwada University",
+   "url": "https://srtmun.ac.in/wp-content/uploads/2026/08/Thesis-Final-Synopsis-submission-format.pdf",
+   "naslov": "Thesis & Final Synopsis submission format",
+   "sha256": "1bc678b0af22f22e620262e6f6d153adfe76b0f3d51019dcf772ce6ba0a96cf1",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-sids-sve",
+   "naziv": "SIDS",
+   "url": "https://sids.ac.in/wp-content/uploads/2022/07/1.-Dissertation-Guidelines-Dr.-NTRUHS.doc",
+   "naslov": "1. Dissertation-Guidelines-Dr.-NTRUHS",
+   "sha256": "b16b9cc19d6d4ca79890cb4cea868fea56be135835dbc361f7bd40d0d94a2682",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "Font: Arial",
+     "mjesto": "odlomak 19",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 2,
+     "citat": "Line spacing: double",
+     "mjesto": "odlomak 18",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 2.54,
+      "desno": 2.54
+     },
+     "citat": "Page margins: 1\" on all",
+     "mjesto": "odlomak 17"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-sids-sve",
+   "naziv": "SIDS",
+   "url": "https://sids.ac.in/wp-content/uploads/2023/01/PG-Dissertation-Guidelines-Dr.-YSRUHS.pdf",
+   "naslov": "PG Dissertation Guidelines – Dr. YSRUHS",
+   "sha256": "cd24665fcabb82881c2bd29d88376a8185e8f24835c6fb54a59303eff0ef108c",
+   "sken": true,
+   "pravila": {
+    "prored": {
+     "vrijednost": 2,
+     "citat": "Line spacing: double",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 2.54,
+      "desno": 2.54
+     },
+     "citat": "100 (including references, questionnaires and other annexures) Page margins: 1” on all",
+     "mjesto": "stranica 3"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-king-edward-memorial-hospital-and-seth-g-s-medical-college-sve",
+   "naziv": "King Edward Memorial Hospital and Seth G.S. Medical College",
+   "url": "https://www.kem.edu/wp-content/uploads/2024/08/Notices-Circulars-Guidance/Guidence-doc-for-Thesis-OA-project-submission.pdf",
+   "naslov": "Guidence doc for Thesis OA project submission",
+   "sha256": "b6cde50ef7e622c7d16afd864fc46120d10afa604c7409251ad91f824a9c4c52",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-allahabad-university-sve",
+   "naziv": "Allahabad University",
+   "url": "https://www.allduniv.ac.in/backend/uploads/19/October/2026/pre-presentation_for_ph_d_thesis_submission_of_mr_satyam_tripathi.pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH",
+   "naslov": "pre-presentation_for_ph_d_thesis_submission_of_mr_satyam_tripathi.pdf",
+   "sha256": "b00ccdc1c0842c986918094a115130f1c6a9b6749fb4744ca73a56464d362373",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-allahabad-university-sve",
+   "naziv": "Allahabad University",
+   "url": "https://www.allduniv.ac.in/backend/uploads/19/October/2026/pre-ph_d_presentation_for_thesis_submission_of_ms_saiqua_siddiqui_will_be_on_june_20_2024.pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH",
+   "naslov": "pre-ph_d_presentation_for_thesis_submission_of_ms_saiqua_siddiqui_will_be_on_june_20_2024.pdf",
+   "sha256": "37c800d5ab12acd6d07c76318b14bbdc19b3d38a9f5f742002edabb5d7c70df6",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-allahabad-university-sve",
+   "naziv": "Allahabad University",
+   "url": "https://www.allduniv.ac.in/backend/uploads/19/October/2026/notice_regarding_pre_presentation_for_ph_d_thesis_submission_of_mr_pramod_kumar_vishwakarm.pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH",
+   "naslov": "notice_regarding_pre_presentation_for_ph_d_thesis_submission_of_mr_pramod_kumar_vishwakarm.pdf",
+   "sha256": "e194a74c439a159d8e7847e6f1a54c98c2dad823ab976b5d4db34da0453b36fe",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-allahabad-university-sve",
+   "naziv": "Allahabad University",
+   "url": "https://www.allduniv.ac.in/backend/uploads/19/October/2026/notice_regarding_pre_ph_d_thesis_submission_presentation_of_ms_bushra_khan.pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH",
+   "naslov": "notice_regarding_pre_ph_d_thesis_submission_presentation_of_ms_bushra_khan.pdf",
+   "sha256": "375baa5342851e61b033d3e373881f6935160a021ea25d4b69b39e391f534576",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-allahabad-university-sve",
+   "naziv": "Allahabad University",
+   "url": "https://www.allduniv.ac.in/backend/uploads/19/October/2026/notice_regarding_pre_ph_d_thesis_submission_presentation_of_mrs_priyanka_singh.pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH",
+   "naslov": "notice_regarding_pre_ph_d_thesis_submission_presentation_of_mrs_priyanka_singh.pdf",
+   "sha256": "afc243b388475bf1620e1b34d788be3139970f755af4bc9c58cbe0e409cacf72",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-allahabad-university-sve",
+   "naziv": "Allahabad University",
+   "url": "https://www.allduniv.ac.in/backend/uploads/19/October/2026/notice_regarding_pre_ph_d_thesis_submission_presentation_of_mrs_deepa_singh.pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH",
+   "naslov": "notice_regarding_pre_ph_d_thesis_submission_presentation_of_mrs_deepa_singh.pdf",
+   "sha256": "b0f2aab46c95aed5cd560846d00e2e5f24800cf7681ce93eafb25fd67ac58ef3",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-allahabad-university-sve",
+   "naziv": "Allahabad University",
+   "url": "https://www.allduniv.ac.in/backend/uploads/19/October/2026/notice_regarding_pre_ph_d_thesis_submission_presentation_of_mrs_aarti_jaiswal.pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH",
+   "naslov": "notice_regarding_pre_ph_d_thesis_submission_presentation_of_mrs_aarti_jaiswal.pdf",
+   "sha256": "9168a2fd38efb4b27199c0ab8919998e0496c288941b5fbe590f641ba0043425",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-allahabad-university-sve",
+   "naziv": "Allahabad University",
+   "url": "https://www.allduniv.ac.in/backend/uploads/19/October/2026/notice_regarding_pre_ph_d_thesis_submission_presentation_of_mr_praveen_kumar_singh.pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH",
+   "naslov": "notice_regarding_pre_ph_d_thesis_submission_presentation_of_mr_praveen_kumar_singh.pdf",
+   "sha256": "8ed4f9b52032f40ddc1abd9b8847f0d6db89efafa2cf007084fad16eb7d4dbf0",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-allahabad-university-sve",
+   "naziv": "Allahabad University",
+   "url": "https://www.allduniv.ac.in/backend/uploads/19/October/2026/notice_regarding_pre_ph_d_thesis_submission_presentation_of_mr_anshu_kumar_singh.pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH",
+   "naslov": "notice_regarding_pre_ph_d_thesis_submission_presentation_of_mr_anshu_kumar_singh.pdf",
+   "sha256": "ba9b4b418fbbef5b63022eca0a4c138e789232540c2d018eee07504a5275529b",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-allahabad-university-sve",
+   "naziv": "Allahabad University",
+   "url": "https://www.allduniv.ac.in/backend/uploads/19/October/2026/notice_regarding_pre_-ph_d_presentation_for_thesis_submission_of_ms_rutam_biswal_on_may_9.pdf",
+   "naslov": "Open in new tab",
+   "sha256": "6973a68315833ed66c458bb5188b73f3e24c7aeb76fbffe7a01f3e5422e16aa4",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-allahabad-university-sve",
+   "naziv": "Allahabad University",
+   "url": "https://www.allduniv.ac.in/backend/uploads/19/October/2026/notice_regarding_pre_-ph_d_presentation_for_thesis_submission_of_ms_rutam_biswal_on_may_9-1.pdf",
+   "naslov": "Open in new tab",
+   "sha256": "898af08eb51b3ffaaefdcd614bff36bcf082d97b654b844d04999bf75d4b8350",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-allahabad-university-sve",
+   "naziv": "Allahabad University",
+   "url": "https://www.allduniv.ac.in/backend/uploads/19/October/2026/notice_regarding_pre_-ph_d_presentation_for_thesis_submission_of_mrs_arushi_pandey.pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH",
+   "naslov": "notice_regarding_pre_-ph_d_presentation_for_thesis_submission_of_mrs_arushi_pandey.pdf",
+   "sha256": "e665f0c3e6c45b5a5e5ef23dd1a7527f1315387dcff8a26f11bc303158e73d7d",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-central-university-of-tamil-nadu-sve",
+   "naziv": "Central University of Tamil Nadu",
+   "url": "https://cutn.ac.in/wp-content/uploads/2024/02/KALIVARA-PRASANNA-BABU-PhD-Thesis-Pre-submission-seminar-Notification-14022024.pdf",
+   "naslov": "KALIVARA-PRASANNA-BABU-PhD-Thesis-Pre-submission-seminar-Notification-14022024",
+   "sha256": "69a16b6a3dfb2c168e069a9a803b061299488198dfc4190e113ff74e1ab00156",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-calicut-regional-engineering-college-sve",
+   "naziv": "Calicut Regional Engineering College",
+   "url": "https://nitc.ac.in/imgserver/uploads/attachments/phd-thesis-format-guidelines_318_0.docx",
+   "naslov": "Print",
+   "sha256": "d9058b86f8d5afd87754730607312adf770efd6ccdb27b37926adc942de51111",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "of words may be limited to 1000 not exceeding two pages of spacing 1.5 and font type Times New Roman",
+     "mjesto": "odlomak 46",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "The number of words may be limited to 1000 not exceeding two pages of spacing 1.5 and font type Times New Roman with size 11",
+     "mjesto": "odlomak 46",
+     "nejasno": true
+    }
+   },
+   "sporno": {},
+   "izPredloska": null
+  },
+  {
+   "id": "in-nalanda-international-university-sve",
+   "naziv": "Nalanda International University",
+   "url": "https://nalandauniv.edu.in/programmes/shs-ma-programme/",
+   "naslov": "Nalanda University | SHS MA Programme - Nalanda University",
+   "sha256": "78c869ddb925dbfccc842036bfc2c2322a7147bc5bc1f7723e64567a5f5e7854",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Any font, preferably Times New Roman",
+     "mjesto": "odlomak 260",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Any font, preferably Times New Roman, equivalent in scale to 12",
+     "mjesto": "odlomak 260",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-nsktu-sve",
+   "naziv": "NSKTU",
+   "url": "https://nsktu.ac.in/wp-content/uploads/2026/07/Check-List-for-Submission-of-Thesis.pdf",
+   "naslov": "Check List for Submission of Thesis",
+   "sha256": "21d9f4fd9ecf9736e5027beddc14bfca8c426a0f723b57be0e2da7a353545336",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-charotar-university-of-science-and-technology-sve",
+   "naziv": "Charotar University of Science and Technology",
+   "url": "https://www.charusat.ac.in/assets/files/PHD/Guidelines%20for%20writing%20PhD%20Thesis%202024.pdf",
+   "naslov": "PhD Thesis Writing Guidelines",
+   "sha256": "2fd49205878a33f7dca8fb6a9b72a08d717ff59e08ba1243ce52c807b105f381",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "Print General Text: Arial 12 Normal, Fully Justified, suitably paragraphed Special Text: Arial",
+     "mjesto": "stranica 5"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Print General Text: Arial 12 Normal, Fully Justified, suitably paragraphed Special Text: Arial Italic 12",
+     "mjesto": "stranica 5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Space, Arial 12 Italic, NORMAL) Text: Paragraphed and fully justified on left and right (1.5 Spac",
+     "mjesto": "stranica 4"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-dibrugarh-university-sve",
+   "naziv": "Dibrugarh University",
+   "url": "https://oldweb.dibru.ac.in/wp-content/uploads/2022/05/Notification-Guidelines-for-Preparation-Submission-and-Evaluation-of-Dissertations.pdf",
+   "naslov": "Notification-Guidelines-for-Preparation-Submission-and-Evaluation-of-Dissertations",
+   "sha256": "c5fc31b00a304c2a572f423b951e9b292bc5bd75fd2a2a3bf39f586ecc92049a",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Project works shall have to be printed on standard A4 size paper in 12 Point Times New Roman",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "c) The Dissertations/ Project works shall have to be printed on standard A4 size paper in 12",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-bir-tikendrajit-university-sve",
+   "naziv": "BTU",
+   "url": "https://www.birtikendrajituniversity.ac.in/documents/Guidelines_for_thesis.pdf",
+   "naslov": "Guidelines for Thesis",
+   "sha256": "ab961f3b49582136ae56866eacf5be34062e00a77be932b0a33d0bbc9b91e205",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Times New Roman"
+     ],
+     "citat": " Preferred 12 font sized typing  Preferred Printing either in Times New Roman or Arial",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "sized typing  Preferred Printing either in Times New Roman or Arial font  Preferred 1.5 spac",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3.18,
+      "dolje": 3.18,
+      "lijevo": 3.81,
+      "desno": 2.54
+     },
+     "citat": " Preferred Printing either in Times New Roman or Arial font  Preferred 1.5 spacing  Margins Left: 1.5 inches Right : 1.0 inches Top: 1.25 inches Bottom: 1.25 inches",
+     "mjesto": "stranica 1"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-national-institute-of-technology-tiruchirappalli-sve",
+   "naziv": "National Institute of Technology Tiruchirappalli",
+   "url": "https://www.nitt.edu/home/academics/pg_section/Thesis_Guidelines%20.pdf",
+   "naslov": "Thesis Guidelines PDF",
+   "sha256": "092c2a80f15efc953e02ec265d698fde8600a9bc31b35e1bb4305c3d2b6921ae",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "out : Laserjet or Inkjet printer, printed on only one side Font size (regular Text) : Times New Roman",
+     "mjesto": "stranica 26"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "printed on only one side Font size (regular Text) : Times New Roman of 12 pts Spacing : 1.5 line spac",
+     "mjesto": "stranica 26"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 3.81,
+      "desno": 2.54
+     },
+     "citat": "Standard A4 size (210 mm X 297 mm) Margins Top edge : 1 inch (25 mm) Left side : 1 ½ inch (38 mm) Bottom edge : 1 inch (25 mm) Right side : 1 inch",
+     "mjesto": "stranica 26"
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": "side : 1 inch (25 mm) Print out : Laserjet or Inkjet printer, printed on only one side Font size (regular Text) : Times New Roman of 12",
+      "mjesto": "stranica 26"
+     },
+     {
+      "vrijednost": 14,
+      "citat": "size (regular Text) : Times New Roman of 12 pts Spacing : 1.5 line spacing Chapters : 14 pts",
+      "mjesto": "stranica 26"
+     }
+    ]
+   }
+  },
+  {
+   "id": "in-niet-sve-2",
+   "naziv": "NIET",
+   "url": "https://www.niet.co.in/assets/frontend/pdf/GUIDELINES-FOR-PREPARING-THE%20M.TECH-THESIS.pdf",
+   "naslov": "Guidelines For Preparing the M.Tech Thesis",
+   "sha256": "148fe8e0376ce8ee3ca42fa9e62aa1ed72096fb63d8467d4049bd8510a4a97b1",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The general text shall be typed in font Style Times New Roman",
+     "mjesto": "stranica 10"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The general text shall be typed in font Style Times New Roman and Font Size 12",
+     "mjesto": "stranica 10"
+    },
+    "prored": {
+     "vrijednost": 1.15,
+     "citat": "or a sub-section should immediately follow in the same line after the number with a line spacing of 1.15",
+     "mjesto": "stranica 11",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "It should have the following page margins: Top edge : 25 mm, Bottom edge : 25 mm Left side : 35 mm, Right side : 25 mm",
+     "mjesto": "stranica 4"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-deccan-college-sve",
+   "naziv": "Deccan College",
+   "url": "https://www.dcpune.ac.in/pdf/MA%20Dissertation%20rules.pdf",
+   "naslov": "open in pdf",
+   "sha256": "a886931c8f20f187a412f9489bd48ea2daa88b80c49810683e3d5d3a0d0e77bd",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The running text should be in Times New Roman",
+     "mjesto": "stranica 1"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The running text should be in Times New Roman with font size of 12",
+     "mjesto": "stranica 1"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "The running text should be in Times New Roman with font size of 12 with line spacing option of 1.5",
+     "mjesto": "stranica 1"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-iilm-institute-for-higher-education-sve",
+   "naziv": "IILM Institute for Higher Education",
+   "url": "https://iilm.edu/lodhi-road/transformational-management-review/",
+   "naslov": "Transformational Management Review | IILM Lodhi Road",
+   "sha256": "1aacba0880bf5d78c6b944d1c6b099e49a8f8e63dd66287f0e509ff9d1fab29e",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "are invited to submit original manuscripts written in English, formatted in MS Word using Times New Roman",
+     "mjesto": "odlomak 174",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "are invited to submit original manuscripts written in English, formatted in MS Word using Times New Roman, font size 12",
+     "mjesto": "odlomak 174",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-alagappa-university-sve",
+   "naziv": "Alagappa University",
+   "url": "https://da.alagappauniversity.ac.in/Media/Circular/Thesis%20Submission;Constitution%20of%20Doctoral%20Committee.pdf",
+   "naslov": "Thesis Submission;Constitution of Doctoral Committee.pdf",
+   "sha256": "62fa1c2a4309d05698422f249f44e98dbcaa8bd93f4e98601cd2e74ea710e448",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-alagappa-university-sve",
+   "naziv": "Alagappa University",
+   "url": "https://da.alagappauniversity.ac.in/Media/Circular/New%20Amendments%20to%20Ph.D.%20Regulations%20%E2%80%93%20Publications,%20Thesis,%20Fees,%20Attendance%20&%20Similarity%20Check%20Form.pdf",
+   "naslov": "New Amendments to Ph.D. Regulations – Publications, Thesis, Fees, Attendance & Similarity Check Form.pdf",
+   "sha256": "c413ba6bd90fcc1105ddf95b11098b3e904e9fadc968c227604d90cddb9714c8",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-alagappa-university-sve",
+   "naziv": "Alagappa University",
+   "url": "https://da.alagappauniversity.ac.in/Media/Circular/Conversion-Minimum_duration_for_Pre_thesis_submission_presentation.pdf",
+   "naslov": "Conversion-Minimum_duration_for_Pre_thesis_submission_presentation.pdf",
+   "sha256": "e102808073f8c4e7163cae5629d73ad4761ac4f8600d939eb15c5fa9d4013d06",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-south-gujarat-university-sve",
+   "naziv": "South Gujarat University",
+   "url": "https://vnsgu.ac.in/uploads/assetlinks/f9e4d45f-e893-48e9-b344-d754687c2dac.pdf",
+   "naslov": "• Circular for M.Phil/Ph.D. Desertion / Thesis Submission",
+   "sha256": "f15d4b0156ee2cd5abfb2f739745badae38ff0492f97e3717ce68bc45e250a53",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-south-gujarat-university-sve",
+   "naziv": "South Gujarat University",
+   "url": "https://vnsgu.ac.in/uploads/assetlinks/e697ad28-517c-42e4-8158-6ab4ed90331b.pdf",
+   "naslov": "Submission of Soft Copy of PhD Thesis and MPhil Dissertation",
+   "sha256": "b5fa60b1abfa5fb09c9e4f49c4b6d509f14457bececd333dffa0a7a8628f4f9e",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-south-gujarat-university-sve",
+   "naziv": "South Gujarat University",
+   "url": "https://vnsgu.ac.in/uploads/assetlinks/56b74d26-d468-48dc-b184-9fdbbcd84d99.pdf",
+   "naslov": "• Master of Philosophy Thesis Submission Form",
+   "sha256": "283b744b200ba0f8499797e1ff0d231c064e53e3be0653c771c211eab0d71041",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-south-gujarat-university-sve",
+   "naziv": "South Gujarat University",
+   "url": "https://vnsgu.ac.in/uploads/assetlinks/305fbd3a-083b-49c0-8b3a-01727d9c2053.pdf",
+   "naslov": "• Doctor of Philosophy Thesis Submission Form",
+   "sha256": "2e3ba5ba0e50c4542a9852f2887d12b01863df686dd1695da6f4b20090205076",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-south-gujarat-university-sve",
+   "naziv": "South Gujarat University",
+   "url": "https://vnsgu.ac.in/uploads/assetlinks/1d9caf19-2ce8-43b0-8973-d2229f673b72.pdf",
+   "naslov": "Term Paper Submission Date & Topics & Guide List Sem 3 (2025-26)",
+   "sha256": "4275b931366f0bbb57d0ae07fd16c1b83e8102c91a88abd1d4fc29f1fdad1367",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-sage-sve-2",
+   "naziv": "SAGE",
+   "url": "https://sageuniversity.in/assets/phdcircular/2025/December/Ph.D.%20Thesis_Summary_Submission_Letter_17th_December_2025_1012.pdf",
+   "naslov": "• Ph.D. Thesis Summary Submission Letter 17th December 2025 1012",
+   "sha256": "6557415dd619ce7e7cb78f3d2e6f682b9e895c4a0d14e4202770272807025c4b",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-university-of-kota-sve",
+   "naziv": "University of Kota",
+   "url": "https://uok.ac.in/Ordinance-Related-to-Research",
+   "naslov": "Ordinance Related to Research",
+   "sha256": "6328d6a20a115839f6e0125db33bc959fe462c0016a40aaa2fd6828495179eea",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Running Part: (i) For English: - Font Type: Times New Roman",
+     "mjesto": "stranica 22",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "(ii) For Hindi: - Font Type: Mangal Unicode, Font Size: 12",
+     "mjesto": "stranica 22",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "prored": [
+     {
+      "vrijednost": 1.5,
+      "citat": "Running Part: (i) For English: - Font Type: Times New Roman, Font Size: 12, unbold, Line Spacing: 1.5",
+      "mjesto": "stranica 22",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 1.15,
+      "citat": "(iii)For Urdu: - Font Type: Noori Nastaʿlīq, Font Size: 15, Line Spacing: 1.15",
+      "mjesto": "stranica 22",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "in-dr-subhash-university-sve",
+   "naziv": "DSU",
+   "url": "https://dsuni.ac.in/wp-content/uploads/2026/12/DSU-Thesis-Guidelines.pdf",
+   "naslov": "DSU Thesis Guidelines",
+   "sha256": "3960863bc664124f88867909d609e6c2aef2c3c4e79de1bebc8f6a7061a2fd73",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Font type: Times New Roman",
+     "mjesto": "stranica 18",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Font size & type: Normal text: 12",
+     "mjesto": "stranica 18"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Line spacing: 12 characters per inch must be used with 1.5 line spac",
+     "mjesto": "stranica 17",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 3.18,
+      "desno": 1.27
+     },
+     "citat": "Margins: Left – 1.25” | Right – 0.50” | Top and Bottom – 1”",
+     "mjesto": "stranica 17"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-dr-subhash-university-sve",
+   "naziv": "DSU",
+   "url": "https://dsuni.ac.in/wp-content/uploads/2026/09/DSU-Thesis-Guidelines.pdf",
+   "naslov": "DSU Thesis Guidelines",
+   "sha256": "33ae8e7e13186532af4fdfd732442b7081b5b106e7a34d6f16c9c71757023280",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Font type: Times New Roman",
+     "mjesto": "stranica 18",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Font size & type: Normal text: 12",
+     "mjesto": "stranica 18"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Line spacing: 12 characters per inch must be used with 1.5 line spac",
+     "mjesto": "stranica 17",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 3.18,
+      "desno": 1.27
+     },
+     "citat": "Margins: Left – 1.25” | Right – 0.50” | Top and Bottom – 1”",
+     "mjesto": "stranica 17"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-glocal-university-sve",
+   "naziv": "Glocal University",
+   "url": "https://www.glocaluniversity.edu.in/assets/pdf/Guidelines_of_PhD_Thesis_Preparation.pdf",
+   "naslov": "Guidelines of PhD Thesis Preparation",
+   "sha256": "56b992a3199f9b26be16c2a47e16a48777518ce91a61eb47f6237ec141a9d97a",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "11.3 Page Setup: Paper –A4, Margin: 1.5 inch in left side and 1 inch in rest side, Font-Times New Roman",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "11.3 Page Setup: Paper –A4, Margin: 1.5 inch in left side and 1 inch in rest side, Font-Times New Roman-12",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "–A4, Margin: 1.5 inch in left side and 1 inch in rest side, Font-Times New Roman-12, Line Spacing-1.5",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-university-of-bikaner-sve",
+   "naziv": "University of Bikaner",
+   "url": "https://www.mgsubikaner.ac.in/PDF/63e0ed5e1d633.pdf",
+   "naslov": "Extension of date for PhD D Thesis Submission -",
+   "sha256": "c53d8cc3d1c2c0042797e0672ec2f89c3c4d82c90d9afe7bbc3dc3374c646516",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-sri-chandrasekharendra-saraswathi-viswa-mahavidyalaya-sve",
+   "naziv": "Sri Chandrasekharendra Saraswathi Viswa Mahavidyalaya",
+   "url": "https://kanchiuniv.ac.in/wp-content/uploads/2022/07/Guidelines-for-Preparation-of-Ph.D.-Synopsis-Thesis.pdf",
+   "naslov": "Guidelines for Preparation of Ph.D. Synopsis & Thesis",
+   "sha256": "154cefabc037d8aad0892c83333ef6ab9779417b4f9ee55898ff7f810e707023",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "size and quality: A4 size white executive bond paper of minimum 80 gsm thickness \u0001 Font: Times New Roman",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Paper size and quality: A4 size white executive bond paper of minimum 80 gsm thickness \u0001 Font: Times New Roman 12",
+     "mjesto": "stranica 4"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "line spacing> SRI CHANDRASEKHARENDRA SARASWATHI VISWA MAHAVIDYALAYA <Font Size 16><1.5 line spac",
+     "mjesto": "stranica 6",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-sri-chandrasekharendra-saraswathi-viswa-mahavidyalaya-sve",
+   "naziv": "Sri Chandrasekharendra Saraswathi Viswa Mahavidyalaya",
+   "url": "https://kanchiuniv.ac.in/wp-content/uploads/2022/07/Guidelines-for-Preparation-of-Ph.D.-Synopsis-Thesis-1.pdf",
+   "naslov": "Guidelines for Preparation of Ph.D. Synopsis & Thesis (1)",
+   "sha256": "04c024ffa3d91056891009e84902d78499d38fa71fcd835251bce8067e43759d",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "size and quality: A4 size white executive bond paper of minimum 80 gsm thickness \u0001 Font: Times New Roman",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Paper size and quality: A4 size white executive bond paper of minimum 80 gsm thickness \u0001 Font: Times New Roman 12",
+     "mjesto": "stranica 4"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "line spacing> SRI CHANDRASEKHARENDRA SARASWATHI VISWA MAHAVIDYALAYA <Font Size 16><1.5 line spac",
+     "mjesto": "stranica 6",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-sri-chandrasekharendra-saraswathi-viswa-mahavidyalaya-sve",
+   "naziv": "Sri Chandrasekharendra Saraswathi Viswa Mahavidyalaya",
+   "url": "https://kanchiuniv.ac.in/wp-content/uploads/2022/05/Guidelines-for-preparation-Synopsis-and-Thesis-2017.pdf",
+   "naslov": "Guidelines for preparation Synopsis and Thesis – 2017",
+   "sha256": "f96014dd0402b12fc3934e92567503ad842e8249e5134489deff2f149de84847",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "size and quality: A4 size white executive bond paper of minimum 80 gsm thickness Font: Times New Roman",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Paper size and quality: A4 size white executive bond paper of minimum 80 gsm thickness Font: Times New Roman 12",
+     "mjesto": "stranica 1"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "// <Font Size 14> SRI CHANDRASEKHARENDRA SARASWATHI VISWA MAHAVIDYALAYA <Font Size 16><1.5 line spac",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-uttarakhand-open-university-sve",
+   "naziv": "Uttarakhand Open University",
+   "url": "https://www.uou.ac.in/sites/default/files/announcement-2026-12/dg8923.pdf",
+   "naslov": "Dissertation Guidelines M.A. IV Semester dg8923.pdf",
+   "sha256": "6f71ba7571f17fe97a7ce59fb3e2c5061e68891dc998f1fbec32308a061f24ed",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The standard font shall be Times New Roman",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The standard font shall be Times New Roman of 12",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "The standard font shall be Times New Roman of 12 pts with 1.5 line spac",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-babasaheb-bhimrao-ambedkar-university-sve",
+   "naziv": "Babasaheb Bhimrao Ambedkar University",
+   "url": "https://bbau.ac.in/media/coe/phd_pre_submission_seminars/2026/12/Letter-Pre-Submission_of_Ph_D_Thesis_of_Mr_Aman__Zmc4VJW.pdf",
+   "naslov": "Pre Ph.D. Seminar of Mr. Aman Kumar Kushwaha, Department of Library & Information Science notice • 04 December 2026",
+   "sha256": "7410be731a5f2347cfe70df3f6f9e7cace642f73ca3fa83630db17b93c7d70d8",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-babasaheb-bhimrao-ambedkar-university-sve",
+   "naziv": "Babasaheb Bhimrao Ambedkar University",
+   "url": "https://bbau.ac.in/media/coe/phd_pre_submission_seminars/2026/12/Letter-Pre-Submission_of_Ph_D_Thesis_Mr_Vikrant_Dubey.pdf",
+   "naslov": "Pre Ph.D. Seminar of Mr. Vikrant Dubey, Department of Library & Information Science notice • 10 December 2026",
+   "sha256": "827283c463588b8d8065f2f49797e8839e3e02706aad5339b6b0d69e3ab062ab",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-babasaheb-bhimrao-ambedkar-university-sve",
+   "naziv": "Babasaheb Bhimrao Ambedkar University",
+   "url": "https://bbau.ac.in/media/coe/phd_pre_submission_seminars/2026/11/Notice-Pre-submission_of_Ph_D_Thesis_of_Ms_Sakshi_Tiwari.pdf",
+   "naslov": "Pre Ph.D. Seminar of Ms. Sakshi Tiwari, Department of Library & Information Science notice • 30 November 2026",
+   "sha256": "f3f5a1e268c0caf160765dcd26e934736dfe12929af45edd49795b71e563164c",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-babasaheb-bhimrao-ambedkar-university-sve",
+   "naziv": "Babasaheb Bhimrao Ambedkar University",
+   "url": "https://bbau.ac.in/wp-content/uploads/2026/04/Ph.D.pdf",
+   "naslov": "Ph.D. Thesis Submission Format",
+   "sha256": "76988ccf28e3f2362471539698dccc925db3882ab77e269913b722448be36f87",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-diamond-harbour-women-s-university-sve",
+   "naziv": "Diamond Harbour Women's University",
+   "url": "https://dhwu.ac.in/pdf/gen/1669295272_Doc.pdf",
+   "naslov": "Fees for Submission of Ph.D Thesis",
+   "sha256": "c7b1ed3adcbb5f56825eae97be959107fd659c48611377166113a6b1f293bad6",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-central-university-of-jharkhand-sve",
+   "naziv": "Central University of Jharkhand",
+   "url": "https://www.cuj.ac.in/file/Pre-Thesis%20Submission%20Seminar%20of%20Ms%20Shalini%20Pallavi.pdf",
+   "naslov": "Ref. No. CUJ/DATS/Pre-Ph.D. Pres.Sem/SaliniPallavi/2024/03 Dated 27th May, 2024 Pre-Ph.D. submission seminar of Ms. Shalini Pallavi will be held in Blended mode",
+   "sha256": "242278d9f0a0d497518b0b1c21b380baa3956195639a6c7442aabd046ab2b168",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-central-university-of-jharkhand-cuj",
+   "naziv": "School of Management Sciences",
+   "url": "http://cuj.cuj.ac.in/downloads/50-170121.pdf",
+   "naslov": "Ref. No. CUJ/R & A/N.C.O.N./2019/77/50 Dated 7th May, 2021 Regarding extension of date for submission of thesis for terminal M.Phil./Ph.D. students",
+   "sha256": "bc8f42aa403ac4a8fdebd0beba0bc7c4b26d020608b891877c01ed849e587354",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-bharatiya-vidya-bhavan-s-sardar-patel-college-of-engineering-sve",
+   "naziv": "Bharatiya Vidya Bhavan's Sardar Patel College of Engineering",
+   "url": "https://www.spce.ac.in/Documents/Scheme&Syllabus/Guidelines%20thesis%20dissertaion%20report-%20Ph.D,%20B.%20Tech.%20,%20M.%20Tech.pdf",
+   "naslov": "Guidelines for writingThesis / Dissertations / Project Reports",
+   "sha256": "f0576bcd6c9b00ec3e09533e770ee68fa623c269dd11075670f4d6648e12b3ec",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The standard font shall be Times New Roman",
+     "mjesto": "stranica 5",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The standard font shall be Times New Roman of 12",
+     "mjesto": "stranica 5",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "The standard font shall be Times New Roman of 12 pts with 1.5 line spac",
+     "mjesto": "stranica 5",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-bharatiya-vidya-bhavan-s-sardar-patel-college-of-engineering-sve",
+   "naziv": "Bharatiya Vidya Bhavan's Sardar Patel College of Engineering",
+   "url": "https://www.spce.ac.in/Documents/PG%20Office/Downloads/Guidelines%20thesis%20dissertaion%20report-%20Ph.D,%20B.%20Tech.%20,%20M.%20Tech..pdf",
+   "naslov": "Format for Thesis Writing",
+   "sha256": "6cf548f0edb21dc4b63f9e848d124adcf8b38c58261388e78b4665072a212af1",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The standard font shall be Times New Roman",
+     "mjesto": "stranica 5",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The standard font shall be Times New Roman of 12",
+     "mjesto": "stranica 5",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "The standard font shall be Times New Roman of 12 pts with 1.5 line spac",
+     "mjesto": "stranica 5",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-dmvrif-sve",
+   "naziv": "DMVRIF",
+   "url": "https://www.dmvri.in/library/dmvrif-insights-publications/the-explorers/content-guidelines",
+   "naslov": "DMVRIF - Content Guidelines",
+   "sha256": "a51262703b454f1baa6fc002ef41578cce060f69166f4e2375c839fb44f48a4a",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Use a standard font (e.g., Times New Roman",
+     "mjesto": "odlomak 274",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Use a standard font (e.g., Times New Roman, 12",
+     "mjesto": "odlomak 274",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-krishna-university-sve",
+   "naziv": "KRU",
+   "url": "https://kru.ac.in/wp-content/uploads/2021/03/RDCircular-for-thesis-template.pdf",
+   "naslov": "RDCircular for thesis template",
+   "sha256": "dc4142bc123a831c3d3399fb89b81c545ebbb065f65608d6fbbca55e6d5bc1aa",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-sms-varanasi-sve",
+   "naziv": "SMS Varanasi",
+   "url": "https://smsvaranasi.ac.in/media/notices/NOTICE---BBA-VI---Faculty---Dissertation-Report-Submission.pdf",
+   "naslov": "NOTICE---BBA-VI---Faculty---Dissertation-Report-Submission.pdf",
+   "sha256": "48e9140462fe5bdb504aedbe881841b314389b203db9f3dbd8057746f81794e2",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-malla-reddy-vishwavidyapeeth-sve",
+   "naziv": "MRV",
+   "url": "https://mrvv.edu.in/wp-content/uploads/2026/07/MRV-Thesis-Ph.D.-2026-January-Batch-Submission-of-Preliminary-Synopsis-of-Admitted-Students-for-approval-and-allocation-of-Registration-Numbers.pdf",
+   "naslov": "MRV- Thesis-Ph.D. 2026 January Batch- Submission of Preliminary Synopsis of Admitted Students for approval and allocation of Registration Numbers",
+   "sha256": "9d2d88afdd941aa9cea1e511b7d68971a0254db0d3a7723c60c3aa67a92f8f24",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-malla-reddy-vishwavidyapeeth-sve",
+   "naziv": "MRV",
+   "url": "https://mrvv.edu.in/wp-content/uploads/2026/07/MRV-Thesis-Ph.D.-2025-July-Batch-Submission-of-Preliminary-Synopsis-of-Admitted-Students-for-approval-and-allocation-of-Registration-Numbers.pdf",
+   "naslov": "MRV- Thesis-Ph.D. 2025 July Batch- Submission of Preliminary Synopsis of Admitted Students for approval and allocation of Registration Numbers",
+   "sha256": "cd0352f76d37bf779f69115883e56cc864e08dcfc6e971fef68b5cad3b0fd35f",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-birla-global-university-sve",
+   "naziv": "BGU",
+   "url": "https://bgu.ac.in/wp-content/uploads/2023/05/Circular-for-an-Open-Seminar-for-Pre-submission-presentation-of-the-Ph.D.-Thesis-by-by-our-scholar-Ms.-Priyadarsini-Pattnaik-27-May-2023.pdf",
+   "naslov": "Circular for an Open Seminar for Pre-submission presentation of the Ph.D. Thesis by by our scholar Ms. Priyadarsini Pattnaik-27 May 2023",
+   "sha256": "e3178ae7b12498d40771f6b9eb70c141d3861988689f8638e3374f6e5c1400f3",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-rimt-sve",
+   "naziv": "RIMT",
+   "url": "https://rimt.ac.in/wp-content/uploads/2024/01/Research-Thesis-Guidelines.pdf",
+   "naslov": "Research-Thesis-Guidelines",
+   "sha256": "577afd1af49ef9c613b36fd47cd836d891f491f335a4b49e52c59c63ca090975",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "if necessary) using a laser printer or letter quality printer in standard typeface (Times New Roman",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "entries and references should be in single spacing (6 lines per inch ), with text size in 11",
+     "mjesto": "stranica 7"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "3.7 Spacing The general text of the manuscript should be in 1.5 spac",
+     "mjesto": "stranica 7"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-mangalayatan-university-sve",
+   "naziv": "Mangalayatan University",
+   "url": "https://www.mangalayatan.in/Uploaded/PHD-2025/GUIDELINES-FOR-PREPARING-THE-PH.D-THESIS.pdf",
+   "naslov": "Guidelines for Ph.D. Thesis & Research Protocol",
+   "sha256": "5183800f7ac4a5d8db0afe4250c1781220f8bc06c3862209b7198bebd1707199",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "OF PUBLICATIONS OUT OF THESIS <Font Style Times New Roman, size-16> Body Text <Font Style Times New Roman",
+     "mjesto": "stranica 13"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "LIST OF PUBLICATIONS OUT OF THESIS <Font Style Times New Roman, size-16> Body Text <Font Style Times New Roman, font size 12",
+     "mjesto": "stranica 13"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "CO- SUPERVISOR DESIGNATION OF SUPERVISOR/ CO- SUPERVISOR < Times New Roman, Font Size 14<>1.5 line spac",
+     "mjesto": "stranica 6",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 3.81,
+      "desno": 2.54
+     },
+     "citat": "The margin for the regular text should as follows: Front Side - LEFT = 1.50”, RIGHT = 1.00”, TOP = 1.00”, BOTTOM = 1.00”",
+     "mjesto": "stranica 2"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-rk-university-sve",
+   "naziv": "RK University",
+   "url": "https://rku.ac.in/rkunotification/notification/synopsis-and-thesis-guidelines.pdf",
+   "naslov": "Synopsis and Thesis Guidelines",
+   "sha256": "e4ec5cc2d8a329ed573d1b1390221405d513416d27d95232ec4263d38529230e",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "The rest of the text should be in the Arial",
+     "mjesto": "stranica 4"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The rest of the text should be in the Arial font, size 12",
+     "mjesto": "stranica 4"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "The required line spacing would be 1.5",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 3.81,
+      "desno": 2.54
+     },
+     "citat": "The margin should be 1.5” away from the left (to leave some space for binding) and 1” away from the right, top, and bottom",
+     "mjesto": "stranica 3"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-chitkara-university-sve",
+   "naziv": "Chitkara University",
+   "url": "https://www.chitkara.edu.in/wp-content/uploads/2014/02/Guidelines-conduct-of-M.E.-Thesis-final.doc",
+   "naslov": "Guidelines conduct of M.E. Thesis (final)",
+   "sha256": "d52fdb5997540eda84ac107bf5b1b5689334adb1ce5409bbff533685b160f11f",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "DESIGNATION (12 pt",
+     "mjesto": "odlomak 189",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "The thesis shall be typed on one side only with 1.5 line spac",
+     "mjesto": "odlomak 126",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 3.81,
+      "desno": 2.54
+     },
+     "citat": "The thesis shall be typed on one side only with 1.5 line spacing with a margin 1.5\" cm on the left, 1\" on the top, on the right and at bottom",
+     "mjesto": "odlomak 126"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-indian-institute-of-public-health-gandhinagar-sve",
+   "naziv": "Indian Institute of Public Health Gandhinagar",
+   "url": "https://iiphg.edu.in/images/pdfs/PHD/PhD_Annexure_10_Form_PhD_Thesis_Submission.pdf",
+   "naslov": "Annexure 10_Format for PhD Thesis Submission",
+   "sha256": "572bf602c2a5d1fc0fe6f16a3501a1dceba72a15ab4e320c5df44a93ada6e174",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Font: TIMES NEW ROMAN",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Font: TIMES NEW ROMAN • Font size-12",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-rabindra-bharati-university-sve",
+   "naziv": "Rabindra Bharati University",
+   "url": "https://rbu.ac.in/upload/d18d7d35e06b9ce5977ecb1089c48aff.pdf",
+   "naslov": "Notice for submission of M. Phil. Dissertation November 12 2018",
+   "sha256": "76d275201e8fbd0e3b6355ff4a88eba6c891fc518a6245ff9bd56c6bbe897be6",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-uka-tarsadia-university-sve",
+   "naziv": "Uka Tarsadia University",
+   "url": "https://www.utu.ac.in/srcp/download/Guidelines%20for%20MPT%20Dissertation%20Submission.pdf",
+   "naslov": "Reading Corner",
+   "sha256": "5e7c4a6a7163fe19db722bf8b4600b5661a1c51d0403fd5857ab2f4e5e5c209b",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Special Text: Times New Roman",
+     "mjesto": "stranica 4"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Special Text: Times New Roman, Italic 12",
+     "mjesto": "stranica 4"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Leave 1.5spac",
+     "mjesto": "stranica 5",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-periyar-university-sve",
+   "naziv": "Periyar University",
+   "url": "https://www.periyaruniversity.ac.in/Research/files/regulation/Ph.D.-r-2022.pdf",
+   "naslov": "2022 Regulations",
+   "sha256": "06b59b14daf9d0fcbb99c44ed5acb20c0fc7a92a0c76f377ea5bdae5c1cdafaa",
+   "pravila": {
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "name] (Affiliated to Periyar University, Salem) [Place name and pincode] <Font Size 16> <1.5 line spac",
+     "mjesto": "stranica 35",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-sndt-women-s-university-sve",
+   "naziv": "SNDT Women's University",
+   "url": "https://sndt.ac.in/pdf/courses/phd/2024/guidelines-for-preparation-and-submission-of-phd-thesis.pdf",
+   "naslov": "guidelines-for-preparation-and-submission-of-phd-thesis.pdf",
+   "sha256": "dc3fb96b8ffea1f641123bf316fff39b350f84095ffd5d79328f0afeb8565f03",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "be typewritten on A4 size paper (21 cm x 29.7 cm) in a clear and legible font (e.g., Times New Roman 12",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 4,
+      "dolje": 2.5,
+      "lijevo": 4,
+      "desno": 2.5
+     },
+     "citat": "Margins A margin of at least 4.0 cm must be left at the top and left side of each page and a margin of at least 2.5 cm on the right and bottom",
+     "mjesto": "stranica 3"
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "be typewritten on A4 size paper (21 cm x 29.7 cm) in a clear and legible font (e.g., Times New Roman",
+      "mjesto": "stranica 2",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "A4 size paper (21 cm x 29.7 cm) in a clear and legible font (e.g., Times New Roman 12 or Arial",
+      "mjesto": "stranica 2",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Georgia"
+      ],
+      "citat": "Society for Child Psychology, International Society for Child Psychology, Atlanta, Georgia",
+      "mjesto": "stranica 11",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "in-aiims-mg-sve",
+   "naziv": "AIIMS MG",
+   "url": "https://www.aiimsmangalagiri.edu.in/wp-content/uploads/2026/09/Circular-Thesis-Submission-for-July-2026.pdf",
+   "naslov": "Circular",
+   "sha256": "e7a9ffcec5b9bd2d37cb289b181d1cfd104533afeeb1bed742e190c37808ecaa",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-aiims-mg-sve",
+   "naziv": "AIIMS MG",
+   "url": "https://www.aiimsmangalagiri.edu.in/wp-content/uploads/2024/06/Circular-for-Submission-of-Thesis-Protocol-by-P.G.-Medical-students-JR-Academics-enrolled-in-July-2022-session-at-AIIMS-Mangalagiri.pdf",
+   "naslov": "Notice",
+   "sha256": "51a0488e27e92cd6e09824ed44da59b3f3cb5e7b00c3b6acab3fc53c16335671",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-aiims-mg-sve",
+   "naziv": "AIIMS MG",
+   "url": "https://www.aiimsmangalagiri.edu.in/wp-content/uploads/2024/06/Circular-for-Submission-of-Thesis-Protocol-by-P.G.-Medical-students-JR-Academics-enrolled-in-January-2023-session-at-AIIMS-Mangalagiri.pdf",
+   "naslov": "Notice",
+   "sha256": "86e13fda930c87f5a014c43d0681ddbe7b61f18d7d55ad7a7bf6f615a84dafe4",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-aiims-mg-sve",
+   "naziv": "AIIMS MG",
+   "url": "https://www.aiimsmangalagiri.edu.in/wp-content/uploads/2024/06/Circular-for-Submission-of-Thesis-Protocol-by-P.G.-Medical-Students-JR-Academic-enrolled-in-July-2023-session-at-AIIMS-Mangalagiri.pdf",
+   "naslov": "Notice",
+   "sha256": "7a6925a3b8ac1ac97560f535bff8ecbd368103f0b9a04c921349aa89ac33bb58",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-aiims-mg-sve",
+   "naziv": "AIIMS MG",
+   "url": "https://www.aiimsmangalagiri.edu.in/wp-content/uploads/2024/06/Circular-for-Revised-timeline-for-Submission-of-Thesis-Protocol-by-P.G.-Medical-students-JR-Academics-enrolled-in-the-July-2023-session-at-AIIMS-Mangalagiri.pdf",
+   "naslov": "Notice",
+   "sha256": "bf94409f372f30e6d2858b6814cdc2042311493aa67363e9db4dfd394b7b4ead",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-indian-institute-of-management-lucknow-sve",
+   "naziv": "Indian Institute of Management Lucknow",
+   "url": "https://www.iiml.ac.in/doctoral-workshop",
+   "naslov": "Doctoral Workshop | Official Website of Indian Institute of Management,Lucknow",
+   "sha256": "fa8759a76707af975a1a98c01ab1343f0d95423dd6d630a4f1044746d5c71f14",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The font type should be Times New Roman",
+     "mjesto": "odlomak 143",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The font type should be Times New Roman 12",
+     "mjesto": "odlomak 143",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "The font type should be Times New Roman 12- font size, 1.5-line spac",
+     "mjesto": "odlomak 143",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-indian-institute-of-management-lucknow-sve",
+   "naziv": "Indian Institute of Management Lucknow",
+   "url": "https://www.iiml.ac.in/index.php/doctoral-workshop",
+   "naslov": "Doctoral Workshop | Official Website of Indian Institute of Management,Lucknow",
+   "sha256": "03a3b2518e0b1283fa0e5d3fceddc3c69bb843c7db616ceb3aa22d1edf482712",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The font type should be Times New Roman",
+     "mjesto": "odlomak 143",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The font type should be Times New Roman 12",
+     "mjesto": "odlomak 143",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "The font type should be Times New Roman 12- font size, 1.5-line spac",
+     "mjesto": "odlomak 143",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-sardar-patel-university-sve",
+   "naziv": "Sardar Patel University",
+   "url": "http://spuvvn.edu/academic_programs/phd/Extension%20of%20Date%20for%20submission%20of%20Dissertation%20Thesis%20for%20MPHIL_PHD.pdf",
+   "naslov": "Notification for Extension of Date for submission of Dissertation/Thesis for M.Phil./Ph.D. Students",
+   "sha256": "8f9759385ccbacb213260edd68465f8902d87bd3c9787c642d0087d04f593bd0",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-sardar-patel-university-sve",
+   "naziv": "Sardar Patel University",
+   "url": "https://www.spuvvn.edu/orbit-cdn/uploads/exam_schedule/April-MAY-2026/Circular_LL_M_Dissertation_Hard_Copy_&_Soft_Copy_Submission.pdf",
+   "naslov": "Circular – LL.M Dissertation Hard Copy & Soft Copy Submission",
+   "sha256": "e1899b72407f55bea7eab07f28dcd06d60b5d49be569949c80b7df6c0f697b08",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-mahatma-gandhi-university-sve-2",
+   "naziv": "Mahatma Gandhi University",
+   "url": "https://mguniversity.ac.in/uploads/syllabus/Rules_and_Regulations/UG%20VI%20Sem%20Optional%20Papers%20and%20Guidelines%20for%20Project%20report.pdf",
+   "naslov": "UG VI Sem",
+   "sha256": "336da3ebaa6976fe414f7121fea73f3d7724d945eb47bc64847b4bd0232c229e",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-uem-jaipur-sve",
+   "naziv": "UEM Jaipur",
+   "url": "https://jaipur.uem.edu.in/department-phd/submission-of-thesis/",
+   "naslov": "Guidelines for the Submission of Thesis - UEM Jaipur",
+   "sha256": "972f92e8d0088bd81621cf0919051dd6ffc6acd5ae67d427f42be35e04772797",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "the paper (instead of the single-side printing), on A-4 size paper, in font size 12” in Times New Roman",
+     "mjesto": "odlomak 144",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "should be done on both sides of the paper (instead of the single-side printing), on A-4 size paper, in font size 12",
+     "mjesto": "odlomak 144",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-indian-institute-of-technology-kanpur-sve",
+   "naziv": "Indian Institute of Technology Kanpur",
+   "url": "https://www.iitk.ac.in/doaa/data/GUIDELINE_THESIS.pdf",
+   "naslov": "Guidelines for Thesis Preparation",
+   "sha256": "1c576e006deef1b57868a6cda525f197f0bd2d235141495fb1ac892c6e82fca2",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "entries (references) should be in single spacing (6 lines per inch), with text size in 11",
+     "mjesto": "stranica 4"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "2.2 Size and Margins 2.2.1 A4 is the recommended thesis page size. 2.2.2 The top, bottom and right side margins should be 25 mm, whereas the left side margin should be 35 mm",
+     "mjesto": "stranica 3"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-st-peter-s-institute-of-higher-education-and-research-sve",
+   "naziv": "St. Peter's Institute of Higher Education and Research",
+   "url": "https://spiher.ac.in/wp-content/uploads/2026/05/Guidelines-for-Preparation-of-Synopsis-and-Thesis.pdf",
+   "naslov": "Guidelines for Preparation of Synopsis and Thesis",
+   "sha256": "a2bf53a610f57591f39933137faf20dd3e0a032a084da47484d8e66c2b66bd46",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The general text shall be typed in Font Style Times New Roman",
+     "mjesto": "stranica 7"
+    },
+    "velicina": {
+     "vrijednost": 13,
+     "citat": "The general text shall be typed in Font Style Times New Roman and Font Size 13",
+     "mjesto": "stranica 7"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "to be University U/S 3 of the UGC Act, 1956) AVADI, CHENNAI - 600 054 <Font Size 15><1.5 line spac",
+     "mjesto": "stranica 9",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3.5,
+      "dolje": 3,
+      "lijevo": 4,
+      "desno": 2.5
+     },
+     "citat": "Page 2 of 19 The final thesis (at the time of submission) should have the following page margins: Top edge : 30 to 35 mm or 1.38 inches Bottom edge : 25 to 30 mm or 1.18 inches Left side : 35 to 40 mm or 1.57 inches Right side : 20 to 25 mm",
+     "mjesto": "stranica 4"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-st-peter-s-institute-of-higher-education-and-research-sve",
+   "naziv": "St. Peter's Institute of Higher Education and Research",
+   "url": "https://spiher.ac.in/wp-content/uploads/2025/12/8.-Guidelines-for-Preparation-of-Synopsis-and-Thesis-Final-1.pdf",
+   "naslov": "8. Guidelines for Preparation of Synopsis and Thesis – Final (1)",
+   "sha256": "73e67613d8f359e4e99c6bb66a70070e8e03e15f323f1c33e033794b759604e5",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The general text shall be typed in Font Style Times New Roman",
+     "mjesto": "stranica 7"
+    },
+    "velicina": {
+     "vrijednost": 13,
+     "citat": "The general text shall be typed in Font Style Times New Roman and Font Size 13",
+     "mjesto": "stranica 7"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "to be University U/S 3 of the UGC Act, 1956) AVADI, CHENNAI - 600 054 <Font Size 15><1.5 line spac",
+     "mjesto": "stranica 9",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3.5,
+      "dolje": 3,
+      "lijevo": 4,
+      "desno": 2.5
+     },
+     "citat": "Page 2 of 19 The final thesis (at the time of submission) should have the following page margins: Top edge : 30 to 35 mm or 1.38 inches Bottom edge : 25 to 30 mm or 1.18 inches Left side : 35 to 40 mm or 1.57 inches Right side : 20 to 25 mm",
+     "mjesto": "stranica 4"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-st-peter-s-institute-of-higher-education-and-research-sve",
+   "naziv": "St. Peter's Institute of Higher Education and Research",
+   "url": "https://spiher.ac.in/wp-content/uploads/2025/11/Guidelines-for-Preparation-of-Synopsis-and-Thesis.pdf",
+   "naslov": "Guidelines for Preparation of Synopsis and Thesis",
+   "sha256": "4e9f4c5501927650957451f391cf0ad606df1fe0437cefb7682b400d5229c845",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The general text shall be typed in Font Style Times New Roman",
+     "mjesto": "stranica 7"
+    },
+    "velicina": {
+     "vrijednost": 13,
+     "citat": "The general text shall be typed in Font Style Times New Roman and Font Size 13",
+     "mjesto": "stranica 7"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "to be University U/S 3 of the UGC Act, 1956) AVADI, CHENNAI - 600 054 <Font Size 15><1.5 line spac",
+     "mjesto": "stranica 9",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3.5,
+      "dolje": 3,
+      "lijevo": 4,
+      "desno": 2.5
+     },
+     "citat": "Page 2 of 19 The final thesis (at the time of submission) should have the following page margins: Top edge : 30 to 35 mm or 1.38 inches Bottom edge : 25 to 30 mm or 1.18 inches Left side : 35 to 40 mm or 1.57 inches Right side : 20 to 25 mm",
+     "mjesto": "stranica 4"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-sigma-sve",
+   "naziv": "Sigma",
+   "url": "https://sigmauniversity.ac.in/wp-content/uploads/2025/06/1.-Research-Policy-Thesis-format-guidelines.pdf",
+   "naslov": "Research Policy & Thesis format guidelines",
+   "sha256": "67c3a2b3d9d78700515e7c9737a575e87babbe48600e46d76c8c1b2b4792a4b6",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "4.4 Font & Character Size Times New Roman",
+     "mjesto": "stranica 21",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "4.4 Font & Character Size Times New Roman font, size 12",
+     "mjesto": "stranica 21",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "with 10 to 12 characters per inch must be used, and the text should be formatted with 1.5 line spac",
+     "mjesto": "stranica 21"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2
+     },
+     "citat": "4.5 Top and Bottom Margins: The top and bottom margins should be set to 25 mm, the right margin to 20 mm, and the left margin to 35 mm",
+     "mjesto": "stranica 21"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-amravati-university-sve",
+   "naziv": "Amravati University",
+   "url": "https://sgbau.ac.in/PhDCell/pdf/Extension-submission-thesis-2022.pdf",
+   "naslov": "Extra-Ordinary Notification No. 315/2022(Extension of Date for submission of thesis for Ph.D. Students",
+   "sha256": "d0ac87759fd753f085e1dc9ca5637c6dc567d4a620768368417e61afcd4906d6",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "in-chandigarh-university-sve",
+   "naziv": "Chandigarh University",
+   "url": "https://www.cuchd.in/phd-me-admissions/brochure/guidelines-for-thesis-proposal-seminar-writing.pdf",
+   "naslov": "guidelines-for-thesis-proposal-seminar-writing.pdf",
+   "sha256": "a0551e78e20cb8cdec76168ed8a245ea683ac0fae5476ffd31db67d654015593",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "All content should be typed only in Times New Roman",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "The general text of the manuscript should be in 1.5 line spac",
+     "mjesto": "stranica 5"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-chandigarh-university-sve",
+   "naziv": "Chandigarh University",
+   "url": "https://www.cuchd.in/phd-me-admissions/brochure/guidelines-for-preparation-of-phd-thesis.pdf",
+   "naslov": "guidelines-for-preparation-of-phd-thesis.pdf",
+   "sha256": "6b4d28dc87779915783890130a365335a4569654a864104c16795e3b523316e7",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "All content should be typed only in Times New Roman",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "The general text of the manuscript should be in 1.5-line spac",
+     "mjesto": "stranica 5"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "in-davangere-university-sve",
+   "naziv": "Davangere University",
+   "url": "https://davangereuniversity.ac.in/wp-content/uploads/2026/06/Guidelines-for-Project-Report-Viva-Voce-BA-BSWBVA.pdf",
+   "naslov": "Download",
+   "sha256": "8f8d77ae29c29c7b13ce957531968ae9430677f63240f56928692f5dd32599ef",
+   "sken": true,
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial Narrow"
+     ],
+     "citat": "in partial fulfillment of the requirements for the award of the Degree of<Font Size Arial Narrow",
+     "mjesto": "stranica 10",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "e Body Text: 12 pt",
+     "mjesto": "stranica 6"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 4.45,
+      "desno": 2.54
+     },
+     "citat": "| b) Margins: e Left margin: 1.75 inches ¢ Right, top, and bottom margins: 1 inch",
+     "mjesto": "stranica 5"
+    }
+   },
+   "sporno": {
+    "prored": [
+     {
+      "vrijednost": 1.5,
+      "citat": "e Body Text: 12 pt d) Line Spacing: e Main text: 1.5",
+      "mjesto": "stranica 6"
+     },
+     {
+      "vrijednost": 1,
+      "citat": "e Body Text: 12 pt d) Line Spacing: e Main text: 1.5 line spacing ¢ Quotations and footnotes: Single",
+      "mjesto": "stranica 6"
+     }
+    ]
+   }
+  },
+  {
+   "id": "in-s-v-university-sve",
+   "naziv": "S. V. University",
+   "url": "https://svuniversity.edu.in/ph-d-regulations/",
+   "naslov": "Ph.D. Regulations – Sri Venkateswara University, Tirupati",
+   "sha256": "d0f0f9f05198d692e25afd7850ee0e6a3a6e1411fe08c6dd79f267eb37e97508",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Typing should be done on the 12 font size letter, Times New Roman",
+     "mjesto": "odlomak 584",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "<1.5line spac",
+     "mjesto": "odlomak 659",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  }
+ ]
+}
