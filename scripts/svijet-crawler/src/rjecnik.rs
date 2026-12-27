@@ -49,6 +49,7 @@ const PUT: u8 = 4;
 const NE: u8 = 8;
 const SLABO: u8 = 16;
 const OBJAVA: u8 = 32;
+const AKTI: u8 = 64;
 
 pub struct Rjecnik { nazivi: Popis, oblik: Popis, rad: Popis, trazi: HashMap<String, String>, jezici: HashMap<String, u32> }
 
@@ -56,11 +57,11 @@ pub struct Rjecnik { nazivi: Popis, oblik: Popis, rad: Popis, trazi: HashMap<Str
 pub struct Citac<'a> { r: &'a Rjecnik, jezici: u32 }
 
 #[derive(serde::Deserialize)]
-struct Jezik { uputa: Vec<String>, rad: Vec<String>, put: Vec<String>, #[serde(default)] slabo: Vec<String>, #[serde(default)] objava: Vec<String>, ne: Vec<String>, trazi: String }
+struct Jezik { uputa: Vec<String>, rad: Vec<String>, put: Vec<String>, #[serde(default)] slabo: Vec<String>, #[serde(default)] objava: Vec<String>, #[serde(default)] akti: Vec<String>, ne: Vec<String>, trazi: String }
 
 #[derive(Debug, PartialEq, Clone, Copy, serde::Serialize, serde::Deserialize)]
 #[serde(rename_all = "lowercase")]
-pub enum Presuda { Upute, Mozda, Ne, Sken, Necitljivo }
+pub enum Presuda { Upute, Mozda, Ne, Sken, Necitljivo, Vanjsko }
 
 impl Default for Rjecnik { fn default() -> Self { Self::novi() } }
 
@@ -73,7 +74,7 @@ impl Rjecnik {
             let bit = 1u32 << i;
             jezici.insert(kod.clone(), bit);
             rad.extend(x.rad.iter().map(|w| (w.clone(), (RAD, bit))));
-            for (w, k) in [(x.uputa, UPUTA), (x.rad, RAD), (x.put, PUT), (x.slabo, SLABO), (x.objava, OBJAVA), (x.ne, NE)] { n.extend(w.into_iter().map(|w| (w, (k, bit)))) }
+            for (w, k) in [(x.uputa, UPUTA), (x.rad, RAD), (x.put, PUT), (x.slabo, SLABO), (x.objava, OBJAVA), (x.akti, AKTI), (x.ne, NE)] { n.extend(w.into_iter().map(|w| (w, (k, bit)))) }
             trazi.insert(kod, x.trazi);
         }
         // Slova A do H su vrste oblika; prve tri (font, prored, margine) nose najvise.
@@ -112,7 +113,7 @@ impl Citac<'_> {
         let z = self.oznake(naziv);
         if Self::odbij(z) { return 0 }
         let blizu = self.o_radu(mjesto);
-        match (z & UPUTA != 0, z & RAD != 0, z & PUT != 0) { (true, true, _) => 10, (true, ..) if blizu => 9, (_, true, true) => 7, (_, true, _) => 6, (_, _, true) => 5, (true, ..) => 4, _ if blizu || z & SLABO != 0 => 3, _ => 0 }
+        match (z & UPUTA != 0, z & RAD != 0, z & PUT != 0) { (true, true, _) => 10, (true, ..) if blizu => 9, (_, true, true) => 7, (_, true, _) => 6, _ if z & AKTI != 0 => 6, (_, _, true) => 5, (true, ..) => 4, _ if blizu || z & SLABO != 0 => 3, _ => 0 }
     }
 
     /// Koliko puta tekst govori kao uputa ili pravilnik; sam studentski rad to ne cini.
@@ -156,8 +157,13 @@ mod tests {
         assert_eq!(h.dokument("Pravilnik o završnom radu", "", false), 10);
         assert_eq!(h.dokument("Upute za izradu i obranu diplomskog rada", "", false), 10);
         assert_eq!((h.dokument("Upute autorima", "/diplomski-rad", true), h.stranica("Obrana diplomskog rada", "")), (0, 0));
+        assert_eq!((h.dokument("Obavijest o javnoj obrani teme doktorskog rada", "", true), h.stranica("Obavijest o javnoj obrani doktorske disertacije", "")), (0, 0));
+        assert_eq!(h.dokument("Priručnik za izradu i obranu završnih radova", "", false), 10);
+        let s = svi.za("sr");
+        assert_eq!((s.dokument("Обавештење о одбрани мастер рада", "", true), s.dokument("Izveštaj Komisije za ocenu master rada", "", true), s.dokument("Правилник о изради и одбрани завршног рада", "", false)), (0, 0, 10));
         assert_eq!((h.dokument("Obrazac za prijavu završnog rada", "", true), h.dokument("Upute za prijavu i izradu završnog rada", "", true)), (0, 10));
         assert!(h.stranica("Studenti", "") > h.stranica("Studiji", "") && h.stranica("Studiji", "") > 0);
+        assert!(h.stranica("Dokumenti", "") > h.stranica("Studenti", ""), "na sporom webu popis akata ide prije opcih stranica");
         // Pocetak rijeci: "hypothesis" nije "thesis".
         assert!(!r.o_radu("hypothesis") && r.o_radu("bachelor-thesis"));
     }

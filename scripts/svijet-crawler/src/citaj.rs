@@ -7,7 +7,7 @@ use std::process::Stdio;
 use std::time::Duration;
 use tokio::io::AsyncWriteExt;
 
-pub struct Stranica { pub naslov: String, pub tekst: String, pub veze: Vec<(Url, String)>, pub wordpress: bool }
+pub struct Stranica { pub naslov: String, pub tekst: String, pub veze: Vec<(Url, String)>, pub umetnuto: Vec<Url>, pub wordpress: bool }
 
 pub fn sazmi(b: &[u8]) -> String { Sha256::digest(b).iter().take(12).map(|x| format!("{x:02x}")).collect() }
 
@@ -32,6 +32,8 @@ pub fn stranica(html: &str, osnova: &Url) -> Stranica {
         for k in ["title", "aria-label"] { if let Some(v) = a.value().attr(k) { t.push(' '); t.push_str(v) } }
         Some((u, t.split_whitespace().collect::<Vec<_>>().join(" ").chars().take(200).collect()))
     }).collect();
+    // Dokument prikazan u samoj stranici nema poveznicu ni naziv.
+    let umetnuto = d.select(&s("embed[src], iframe[src], object[data]")).filter_map(|e| osnova.join(e.value().attr("src").or(e.value().attr("data"))?.trim()).ok()).filter(|u| matches!(u.scheme(), "http" | "https")).take(3).collect();
     let mut tekst = String::new();
     for n in d.tree.nodes() {
         if let Node::Text(t) = n.value() {
@@ -40,7 +42,7 @@ pub fn stranica(html: &str, osnova: &Url) -> Stranica {
             if tekst.len() > 400_000 { break }
         }
     }
-    Stranica { naslov: naslov.trim().chars().take(200).collect(), tekst, veze, wordpress: html.contains("wp-content/") }
+    Stranica { naslov: naslov.trim().chars().take(200).collect(), tekst, veze, umetnuto, wordpress: html.contains("wp-content/") }
 }
 
 /// Adrese iz mape stranica i je li to popis drugih mapa.
@@ -111,7 +113,8 @@ mod tests {
     #[test]
     fn html_mapa_i_kodna_stranica() {
         let u = Url::parse("https://a.hr/x/").unwrap();
-        let s = stranica("<title> Upute </title><nav>izbornik</nav><p>tijelo</p><script>kod</script><a href='u.pdf#a' title='Upute'>PDF</a><a href='mailto:x'>m</a>", &u);
+        let s = stranica("<title> Upute </title><nav>izbornik</nav><p>tijelo</p><script>kod</script><a href='u.pdf#a' title='Upute'>PDF</a><a href='mailto:x'>m</a><embed src='/d/v.pdf'><object data='w.pdf'></object><iframe src='about:blank'></iframe>", &u);
+        assert_eq!(s.umetnuto.iter().map(Url::as_str).collect::<Vec<_>>(), ["https://a.hr/d/v.pdf", "https://a.hr/x/w.pdf"]);
         assert_eq!((s.naslov.as_str(), s.veze.len(), s.veze[0].0.as_str(), s.veze[0].1.as_str()), ("Upute", 1, "https://a.hr/x/u.pdf", "PDF Upute"));
         assert!(s.tekst.contains("tijelo") && !s.tekst.contains("izbornik") && !s.tekst.contains("kod"));
         assert_eq!(mapa(b"<urlset><url><loc> https://a.hr/?a=1&amp;b=2 </loc></url></urlset>"), (false, vec!["https://a.hr/?a=1&b=2".into()]));

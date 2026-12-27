@@ -7,7 +7,7 @@ use tokio::io::{AsyncReadExt, AsyncWriteExt};
 const UPUTA: &str = "The thesis must use Times New Roman 12, double spacing and margins of 2.5 cm. Every thesis has a title page, an abstract and a list of references. This applies to each thesis submitted to the faculty.";
 type Dnevnik = Arc<Mutex<Vec<(Instant, String, bool)>>>;
 
-async fn posluzitelj() -> (String, Dnevnik) {
+async fn posluzitelj(pretraga_radi: bool) -> (String, Dnevnik) {
     let l = tokio::net::TcpListener::bind("127.0.0.1:0").await.unwrap();
     let (adresa, dnevnik) = (format!("http://{}/", l.local_addr().unwrap()), Dnevnik::default());
     let d = dnevnik.clone();
@@ -24,15 +24,21 @@ async fn posluzitelj() -> (String, Dnevnik) {
                     if !b[..n].ends_with(b"\r\n\r\n") { continue }
                     let z = String::from_utf8_lossy(&b[..n]).to_lowercase();
                     n = 0;
+                    let adresa = z.split("host: ").nth(1).and_then(|x| x.split("\r\n").next()).unwrap_or("").to_string();
                     let put = z.split(' ').nth(1).unwrap_or("").to_string();
                     let uvjetno = z.contains("if-none-match: \"a\"");
                     let prvi_put = { let mut d = d.lock().unwrap(); d.push((Instant::now(), put.clone(), uvjetno)); d.iter().filter(|x| x.1 == put).count() == 1 };
+                    if put.starts_with("/wp-json") && !pretraga_radi { return }
                     let (kod, t) = match put.as_str() {
-                        "/robots.txt" => ("200 OK", "User-agent: *\nDisallow: /tajno".to_string()),
-                        "/" => ("200 OK", "<a href='/thesis'>Thesis guidelines</a><a href='/tajno/thesis-guidelines'>Thesis guidelines</a><a href='http://tudje.example/thesis-guidelines'>Thesis guidelines</a><a href='/news'>News</a><img src='/wp-content/x.png'>".to_string()),
+                        "/robots.txt" => ("200 OK", format!("User-agent: *\nDisallow: /tajno\nSitemap: http://{adresa}/mapa.xml")),
+                        "/" => ("200 OK", "<a href='/thesis'>Thesis guidelines</a><a href='/tajno/thesis-guidelines'>Thesis guidelines</a><a href='http://tudje.example/thesis-guidelines'>Thesis guidelines</a><a href='/document'>Thesis guidelines template</a><a href='https://x.sharepoint.com/:b:/s/w/E1?e=a'>Thesis guidelines</a><a href='/info'>Thesis</a><a href='/news'>News</a><img src='/wp-content/x.png'>".to_string()),
+                        "/mapa.xml" => ("200 OK", format!("<sitemapindex><sitemap><loc>http://{adresa}/mapa-pages.xml</loc></sitemap></sitemapindex>")),
+                        "/mapa-pages.xml" => ("200 OK", format!("<urlset><url><loc>http://{adresa}/guidelines-for-thesis</loc></url></urlset>")),
+                        "/guidelines-for-thesis" => ("200 OK", "<title>Thesis</title><embed src='/mapped.pdf'>".to_string()),
                         // Prvi dohvat upute pada: crawler je mora pokusati jos jednom.
                         "/thesis" if prvi_put => ("500 Internal Server Error", String::new()),
                         "/thesis" => ("200 OK", format!("<title>Thesis guidelines</title><p>{UPUTA}</p>")),
+                        "/document" => ("200 OK", "<title>Documents</title><embed src='/shown.pdf'><a href='/document/download/7'>Download</a>".to_string()),
                         _ => ("404 Not Found", String::new()),
                     };
                     let o = if uvjetno { "HTTP/1.1 304 Not Modified\r\n\r\n".to_string() } else { format!("HTTP/1.1 {kod}\r\ncontent-type: {}\r\netag: \"a\"\r\ncontent-length: {}\r\n\r\n{t}", if put == "/robots.txt" { "text/plain" } else { "text/html" }, t.len()) };
@@ -44,14 +50,16 @@ async fn posluzitelj() -> (String, Dnevnik) {
     (adresa, dnevnik)
 }
 
-fn okolina(krug: u32) -> Arc<Okolina> {
+fn okolina(krug: u32) -> Arc<Okolina> { s_granicama(krug, 20, 20) }
+
+fn s_granicama(krug: u32, ukupno: usize, zahtjeva: usize) -> Arc<Okolina> {
     let razmak = Duration::from_millis(60);
-    Arc::new(Okolina { mreza: Mreza::nova(10, razmak, Duration::from_secs(5), true), rjecnik: Rjecnik::novi(), citaca: tokio::sync::Semaphore::new(2), postavke: Postavke { zahtjeva: 20, po_hostu: 20, hostova: 4, rok: Duration::from_secs(10), razmak, proba: true, krug } })
+    Arc::new(Okolina { mreza: Mreza::nova(10, razmak, Duration::from_secs(5), true), rjecnik: Rjecnik::novi(), citaca: tokio::sync::Semaphore::new(2), postavke: Postavke { ukupno, zahtjeva, po_hostu: 20, hostova: 4, rok: Duration::from_secs(10), razmak, proba: true, krug } })
 }
 
 #[tokio::test]
 async fn pristojan_obilazak_i_drugi_krug() {
-    let (url, dnevnik) = posluzitelj().await;
+    let (url, dnevnik) = posluzitelj(true).await;
     let u = Ustanova { id: "u".into(), drzava: "HR".into(), jezik: "en".into(), url };
     let prvi = obidi(u.clone(), vec![], okolina(1)).await;
     assert_eq!((prvi.stanje.as_str(), prvi.upute), ("u redu", 1), "{prvi:?}");
@@ -59,7 +67,10 @@ async fn pristojan_obilazak_i_drugi_krug() {
     let d = dnevnik.lock().unwrap().clone();
     let putovi: Vec<&str> = d.iter().map(|x| x.1.as_str()).collect();
     assert_eq!(putovi[0], "/robots.txt");
+    assert_eq!((prvi.vanjskih, prvi.zapisi.iter().filter(|z| z.presuda == Some(Presuda::Vanjsko)).count()), (1, 1), "uputa u oblaku samo se zapisuje");
     assert!(putovi.contains(&"/thesis") && !putovi.iter().any(|p| p.contains("tajno") || p.contains("news")), "{putovi:?}");
+    assert!(["/shown.pdf", "/document/download/7"].iter().all(|p| putovi.contains(p)), "umetnuti dokument i gumb za preuzimanje: {putovi:?}");
+    assert!(putovi.contains(&"/mapped.pdf"), "stranica iz karte unutar karte i dokument na njoj: {putovi:?}");
     assert_eq!(putovi.iter().filter(|p| p.starts_with("/wp-json")).count(), 1, "nakon prvog 404 pretraga staje: {putovi:?}");
     assert!(d.windows(2).all(|w| w[1].0 - w[0].0 >= Duration::from_millis(55)), "razmak");
 
@@ -73,4 +84,24 @@ async fn pristojan_obilazak_i_drugi_krug() {
     assert_eq!(drugi.zapisi.len(), prvi.zapisi.len() + 1, "nijedan zapis dvaput");
     assert_eq!(obidi(u, vec![nedostupna], okolina(20)).await.upute, 1, "nakon trinaest krugova zastarjela uputa otpada");
     assert!(dnevnik.lock().unwrap().iter().any(|x| x.1 == "/" && x.2), "drugi krug mora pitati uvjetno");
+}
+
+#[tokio::test]
+async fn granica_po_hostu_i_za_ustanovu() {
+    for (ukupno, po_hostu, najvise) in [(20, 2, 3), (2, 20, 2)] {
+        let (url, dnevnik) = posluzitelj(true).await;
+        let u = Ustanova { id: "u".into(), drzava: "HR".into(), jezik: "en".into(), url };
+        obidi(u, vec![], s_granicama(1, ukupno, po_hostu)).await;
+        // `robots.txt` se broji ustanovi, ali ne hostu.
+        assert_eq!(dnevnik.lock().unwrap().len(), najvise, "ukupno {ukupno}, po hostu {po_hostu}");
+    }
+}
+
+#[tokio::test]
+async fn spora_pretraga_ne_odbacuje_web() {
+    let (url, dnevnik) = posluzitelj(false).await;
+    let u = Ustanova { id: "u".into(), drzava: "HR".into(), jezik: "en".into(), url };
+    obidi(u, vec![], okolina(1)).await;
+    let d = dnevnik.lock().unwrap();
+    assert!(d.iter().any(|x| x.1 == "/info"), "obicne stranice citaju se i kad pretraga ne odgovara: {d:?}");
 }
