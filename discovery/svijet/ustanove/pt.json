@@ -3,22 +3,6 @@
  "izvor": "ROR (CC0) i stranice ustanova",
  "ustanove": [
   {
-   "id": "pt-cdrsp",
-   "naziv": "CDRsp",
-   "ror": "https://ror.org/0001ws297",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-cdrsp-sve",
-     "naziv": "CDRsp",
-     "web": "https://cdrsp.ipleiria.pt/"
-    }
-   ]
-  },
-  {
    "id": "pt-instituto-superior-de-educacao-e-trabalho",
    "naziv": "Instituto Superior de Educação e Trabalho",
    "ror": "https://ror.org/002gmks55",
@@ -53,7 +37,7 @@
   },
   {
    "id": "pt-ipcb",
-   "naziv": "IPCB",
+   "naziv": "Universidade Politécnica de Castelo Branco",
    "ror": "https://ror.org/004s18446",
    "jezici": [
     "pt",
@@ -62,24 +46,8 @@
    "sastavnice": [
     {
      "id": "pt-ipcb-sve",
-     "naziv": "IPCB",
+     "naziv": "Universidade Politécnica de Castelo Branco",
      "web": "https://ipcb.pt/"
-    }
-   ]
-  },
-  {
-   "id": "pt-clepul",
-   "naziv": "CLEPUL",
-   "ror": "https://ror.org/004yecm09",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-clepul-sve",
-     "naziv": "CLEPUL",
-     "web": "https://clepul.letras.ulisboa.pt/"
     }
    ]
   },
@@ -100,24 +68,8 @@
    ]
   },
   {
-   "id": "pt-laboratorio-de-medidas-electricas",
-   "naziv": "Laboratório de Medidas Eléctricas",
-   "ror": "https://ror.org/006p6tf90",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-laboratorio-de-medidas-electricas-sve",
-     "naziv": "Laboratório de Medidas Eléctricas",
-     "web": "https://www.dee.isep.ipp.pt/"
-    }
-   ]
-  },
-  {
    "id": "pt-ipluso",
-   "naziv": "IPLUSO",
+   "naziv": "Instituto Politécnico da Lusofonia",
    "ror": "https://ror.org/0077saz97",
    "jezici": [
     "pt",
@@ -126,7 +78,7 @@
    "sastavnice": [
     {
      "id": "pt-ipluso-sve",
-     "naziv": "IPLUSO",
+     "naziv": "Instituto Politécnico da Lusofonia",
      "web": "https://www.ipluso.pt/"
     }
    ]
@@ -166,7 +118,7 @@
   },
   {
    "id": "pt-instituto-superior-de-ciencias-educativas",
-   "naziv": "Instituto Superior de Ciências Educativas",
+   "naziv": "Instituto Superior de Lisboa e Vale do Tejo",
    "ror": "https://ror.org/008wtrs16",
    "jezici": [
     "pt",
@@ -175,14 +127,14 @@
    "sastavnice": [
     {
      "id": "pt-instituto-superior-de-ciencias-educativas-sve",
-     "naziv": "Instituto Superior de Ciências Educativas",
+     "naziv": "Instituto Superior de Lisboa e Vale do Tejo",
      "web": "https://www.isce.pt/"
     }
    ]
   },
   {
    "id": "pt-unidade-tecnologica-de-radioesterilizacao",
-   "naziv": "UTR",
+   "naziv": "Unidade Tecnológica de Radioesterilização",
    "ror": "https://ror.org/00ap6k638",
    "jezici": [
     "pt",
@@ -192,46 +144,14 @@
    "sastavnice": [
     {
      "id": "pt-unidade-tecnologica-de-radioesterilizacao-sve",
-     "naziv": "UTR",
+     "naziv": "Unidade Tecnológica de Radioesterilização",
      "web": "https://utr.ctn.tecnico.ulisboa.pt/"
     }
    ]
   },
   {
-   "id": "pt-centro-de-territorio-ambiente-e-construcao",
-   "naziv": "Centro de Território Ambiente e Construção",
-   "ror": "https://ror.org/00brrya24",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-centro-de-territorio-ambiente-e-construcao-sve",
-     "naziv": "Centro de Território Ambiente e Construção",
-     "web": "https://ctac.uminho.pt/"
-    }
-   ]
-  },
-  {
-   "id": "pt-fundacao-conservatorio-regional-de-gaia",
-   "naziv": "Fundação Conservatório Regional de Gaia",
-   "ror": "https://ror.org/00chxjy07",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-fundacao-conservatorio-regional-de-gaia-sve",
-     "naziv": "Fundação Conservatório Regional de Gaia",
-     "web": "http://www.conservatoriodegaia.org/"
-    }
-   ]
-  },
-  {
    "id": "pt-universidade-de-coimbra-unidade-de-investigacao-e-desenvolvi",
-   "naziv": "QFM",
+   "naziv": "Universidade de Coimbra Unidade de Investigação e Desenvolvimento Química-Física Molecular",
    "ror": "https://ror.org/00cs0m088",
    "jezici": [
     "pt",
@@ -240,7 +160,7 @@
    "sastavnice": [
     {
      "id": "pt-universidade-de-coimbra-unidade-de-investigacao-e-desenvolvi-sve",
-     "naziv": "QFM",
+     "naziv": "Universidade de Coimbra Unidade de Investigação e Desenvolvimento Química-Física Molecular",
      "web": "https://qfm.uc.pt/"
     }
    ]
@@ -262,22 +182,6 @@
    ]
   },
   {
-   "id": "pt-externato-da-luz",
-   "naziv": "Externato da Luz",
-   "ror": "https://ror.org/00endrs84",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-externato-da-luz-sve",
-     "naziv": "Externato da Luz",
-     "web": "http://externatodaluz.com/"
-    }
-   ]
-  },
-  {
    "id": "pt-instituto-de-etnomusicologia-centro-de-estudos-em-musica-e-d",
    "naziv": "Instituto de Etnomusicologia - Centro de Estudos em Música e Dança",
    "ror": "https://ror.org/00fe63682",
@@ -295,7 +199,7 @@
   },
   {
    "id": "pt-cesap",
-   "naziv": "CESAP",
+   "naziv": "Cooperativa de Ensino Superior Artístico do Porto",
    "ror": "https://ror.org/00ftahb81",
    "jezici": [
     "pt",
@@ -304,14 +208,14 @@
    "sastavnice": [
     {
      "id": "pt-cesap-sve",
-     "naziv": "CESAP",
+     "naziv": "Cooperativa de Ensino Superior Artístico do Porto",
      "web": "https://cesap.pt/"
     }
    ]
   },
   {
    "id": "pt-teoria-e-historia-do-direito",
-   "naziv": "THD",
+   "naziv": "Teoria e História do Direito",
    "ror": "https://ror.org/00h4pdn80",
    "jezici": [
     "pt",
@@ -320,14 +224,14 @@
    "sastavnice": [
     {
      "id": "pt-teoria-e-historia-do-direito-sve",
-     "naziv": "THD",
+     "naziv": "Teoria e História do Direito",
      "web": "https://www.iuris.edu.pt/"
     }
    ]
   },
   {
    "id": "pt-atlantico-business-school",
-   "naziv": "ABS",
+   "naziv": "Atlântico Business School",
    "ror": "https://ror.org/00h974d79",
    "jezici": [
     "pt",
@@ -336,7 +240,7 @@
    "sastavnice": [
     {
      "id": "pt-atlantico-business-school-sve",
-     "naziv": "ABS",
+     "naziv": "Atlântico Business School",
      "web": "https://www.abs.pt/"
     }
    ]
@@ -359,11 +263,6 @@
      "id": "pt-universidade-catolica-portuguesa-braga-ffcs",
      "naziv": "Instituto de Computação e Ciência de Dados",
      "web": "https://ffcs.braga.ucp.pt/"
-    },
-    {
-     "id": "pt-universidade-catolica-portuguesa-braga-cefh",
-     "naziv": "Centro de Estudos Filosóficos e Humanísticos",
-     "web": "https://cefh.braga.ucp.pt/"
     }
    ]
   },
@@ -400,9 +299,9 @@
    ]
   },
   {
-   "id": "pt-centro-de-imagem-biomedica-e-investigacao-translacional",
-   "naziv": "Centro de Imagem Biomédica e Investigação Translacional",
-   "ror": "https://ror.org/00jn5bv28",
+   "id": "pt-universidade-de-coimbra",
+   "naziv": "Universidade de Coimbra",
+   "ror": "https://ror.org/04z8k9a98",
    "jezici": [
     "pt",
     "en"
@@ -410,8 +309,8 @@
    "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
-     "id": "pt-centro-de-imagem-biomedica-e-investigacao-translacional-sve",
-     "naziv": "Centro de Imagem Biomédica e Investigação Translacional",
+     "id": "pt-universidade-de-coimbra-sve",
+     "naziv": "Universidade de Coimbra",
      "web": "https://www.uc.pt/"
     }
    ]
@@ -445,11 +344,6 @@
      "id": "pt-universidade-nova-de-lisboa-associacao-para-a-inovacao-e-des-sve",
      "naziv": "Universidade Nova de Lisboa Associação para a Inovação e Desenvolvimento da FCT",
      "web": "https://www.fct.unl.pt/"
-    },
-    {
-     "id": "pt-universidade-nova-de-lisboa-associacao-para-a-inovacao-e-des-ae",
-     "naziv": "AEFCT | Associação dos Estudantes da Faculdade de Ciências e Tecnologia da Universidade NOVA de Lisboa",
-     "web": "https://ae.fct.unl.pt/"
     },
     {
      "id": "pt-universidade-nova-de-lisboa-associacao-para-a-inovacao-e-des-cf",
@@ -488,39 +382,6 @@
      "id": "pt-escola-de-hotelaria-e-turismo-do-porto-sve",
      "naziv": "Escola de Hotelaria e Turismo do Porto",
      "web": "https://escolas.turismodeportugal.pt/"
-    }
-   ]
-  },
-  {
-   "id": "pt-ipl-nide",
-   "naziv": "IPL NIDE",
-   "ror": "https://ror.org/00m5mvp27",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-ipl-nide-sve",
-     "naziv": "IPL NIDE",
-     "web": "https://sites.ipleiria.pt/"
-    }
-   ]
-  },
-  {
-   "id": "pt-cfcul",
-   "naziv": "CFCUL",
-   "ror": "https://ror.org/00n1yyc49",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "zapreka": "mreža: ENOTFOUND",
-   "sastavnice": [
-    {
-     "id": "pt-cfcul-sve",
-     "naziv": "CFCUL",
-     "web": "https://cfcul.ciencias.ulisboa.pt/"
     }
    ]
   },
@@ -575,7 +436,7 @@
   },
   {
    "id": "pt-universidade-politecnica-de-braganca",
-   "naziv": "IPB",
+   "naziv": "Universidade Politécnica de Bragança",
    "ror": "https://ror.org/00prsav78",
    "jezici": [
     "pt",
@@ -584,7 +445,7 @@
    "sastavnice": [
     {
      "id": "pt-universidade-politecnica-de-braganca-sve",
-     "naziv": "IPB",
+     "naziv": "Universidade Politécnica de Bragança",
      "web": "https://unipb.pt/"
     },
     {
@@ -596,7 +457,7 @@
   },
   {
    "id": "pt-edcn",
-   "naziv": "EDCN",
+   "naziv": "Escola Artística de Dança do Conservatório Nacional",
    "ror": "https://ror.org/00q4rrr38",
    "jezici": [
     "pt",
@@ -605,40 +466,8 @@
    "sastavnice": [
     {
      "id": "pt-edcn-sve",
-     "naziv": "EDCN",
+     "naziv": "Escola Artística de Dança do Conservatório Nacional",
      "web": "https://edcn.pt/"
-    }
-   ]
-  },
-  {
-   "id": "pt-cfisuc",
-   "naziv": "CFisUC",
-   "ror": "https://ror.org/00qsh5z35",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-cfisuc-sve",
-     "naziv": "CFisUC",
-     "web": "https://cfisuc.fis.uc.pt/"
-    }
-   ]
-  },
-  {
-   "id": "pt-academia-de-musica-de-lisboa",
-   "naziv": "Academia de Música de Lisboa",
-   "ror": "https://ror.org/00rehag55",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-academia-de-musica-de-lisboa-sve",
-     "naziv": "Academia de Música de Lisboa",
-     "web": "https://academiamusicalisboa.com/"
     }
    ]
   },
@@ -678,7 +507,7 @@
   },
   {
    "id": "pt-ipbeja",
-   "naziv": "IPBeja",
+   "naziv": "Universidade Politécnica de Beja",
    "ror": "https://ror.org/00t9n0h58",
    "jezici": [
     "pt",
@@ -687,7 +516,7 @@
    "sastavnice": [
     {
      "id": "pt-ipbeja-sve",
-     "naziv": "IPBeja",
+     "naziv": "Universidade Politécnica de Beja",
      "web": "https://www.ipbeja.pt/"
     }
    ]
@@ -721,16 +550,6 @@
      "id": "pt-instituto-superior-de-entre-douro-e-vouga-sve",
      "naziv": "Instituto Superior de Entre Douro e Vouga",
      "web": "http://www.isvouga.pt/"
-    },
-    {
-     "id": "pt-instituto-superior-de-entre-douro-e-vouga-inforestudante",
-     "naziv": "InforEstudante - Instituto Superior de Entre Douro e Vouga",
-     "web": "https://inforestudante.isvouga.pt/"
-    },
-    {
-     "id": "pt-instituto-superior-de-entre-douro-e-vouga-verificacaodocumentos",
-     "naziv": "Serviço de Verificação de Autenticidade de Documentos - Instituto Superior de Entre Douro e Vouga",
-     "web": "https://verificacaodocumentos.isvouga.pt/"
     }
    ]
   },
@@ -747,71 +566,6 @@
      "id": "pt-cooperativa-de-ensino-superior-politecnico-e-universitario-sve",
      "naziv": "Cooperativa de Ensino Superior Politécnico e Universitário",
      "web": "https://www.cespu.pt/"
-    }
-   ]
-  },
-  {
-   "id": "pt-laboratorio-associado-ciceco-instituto-de-materiais-de-aveir",
-   "naziv": "Laboratório Associado CICECO – Instituto de Materiais de Aveiro",
-   "ror": "https://ror.org/00wffwv55",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-laboratorio-associado-ciceco-instituto-de-materiais-de-aveir-sve",
-     "naziv": "Laboratório Associado CICECO – Instituto de Materiais de Aveiro",
-     "web": "https://www.ciceco.ua.pt/"
-    }
-   ]
-  },
-  {
-   "id": "pt-associacao-para-a-formacao-profissional-e-investigacao",
-   "naziv": "Associação para a Formação Profissional e Investigação",
-   "ror": "https://ror.org/00wx08c65",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-associacao-para-a-formacao-profissional-e-investigacao-sve",
-     "naziv": "Associação para a Formação Profissional e Investigação",
-     "web": "https://www.unave.pt/"
-    }
-   ]
-  },
-  {
-   "id": "pt-cftp",
-   "naziv": "CFTP",
-   "ror": "https://ror.org/00x3jrk87",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "zapreka": "mreža: ENOTFOUND",
-   "sastavnice": [
-    {
-     "id": "pt-cftp-sve",
-     "naziv": "CFTP",
-     "web": "https://cftp.ist.utl.pt/"
-    }
-   ]
-  },
-  {
-   "id": "pt-cmad",
-   "naziv": "CMAD",
-   "ror": "https://ror.org/00y7acy81",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-cmad-sve",
-     "naziv": "CMAD",
-     "web": "https://www.cmadd.com/"
     }
    ]
   },
@@ -865,7 +619,7 @@
   },
   {
    "id": "pt-libphys",
-   "naziv": "LIBPHYS",
+   "naziv": "LIBPhys-UL",
    "ror": "https://ror.org/00zxx1774",
    "jezici": [
     "pt",
@@ -874,14 +628,14 @@
    "sastavnice": [
     {
      "id": "pt-libphys-sve",
-     "naziv": "LIBPHYS",
+     "naziv": "LIBPhys-UL",
      "web": "https://libphys.pt/"
     }
    ]
   },
   {
    "id": "pt-universidade-de-leiria-e-oeste",
-   "naziv": "IPL",
+   "naziv": "Universidade de Leiria e Oeste",
    "ror": "https://ror.org/010dvvh94",
    "jezici": [
     "pt",
@@ -890,7 +644,7 @@
    "sastavnice": [
     {
      "id": "pt-universidade-de-leiria-e-oeste-sve",
-     "naziv": "IPL",
+     "naziv": "Universidade de Leiria e Oeste",
      "web": "https://www.ulo.pt/"
     }
    ]
@@ -928,22 +682,6 @@
    ]
   },
   {
-   "id": "pt-editora-mundos-sociais",
-   "naziv": "Editora Mundos Sociais",
-   "ror": "https://ror.org/012bmcn87",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-editora-mundos-sociais-sve",
-     "naziv": "Editora Mundos Sociais",
-     "web": "https://www.mundossociais.com/"
-    }
-   ]
-  },
-  {
    "id": "pt-comprehensive-health-research-centre",
    "naziv": "Comprehensive Health Research Centre",
    "ror": "https://ror.org/012bp0978",
@@ -960,24 +698,8 @@
    ]
   },
   {
-   "id": "pt-laboratorio-de-inteligencia-artificial-aplicada",
-   "naziv": "2AI",
-   "ror": "https://ror.org/013x8r926",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-laboratorio-de-inteligencia-artificial-aplicada-sve",
-     "naziv": "2AI",
-     "web": "https://2ai.ipca.pt/"
-    }
-   ]
-  },
-  {
    "id": "pt-instituto-superior-de-ciencias-do-trabalho-e-da-empresa",
-   "naziv": "Instituto Superior de Ciências do Trabalho e da Empresa",
+   "naziv": "Iscte – Instituto Universitário de Lisboa",
    "ror": "https://ror.org/014837179",
    "jezici": [
     "pt",
@@ -986,18 +708,13 @@
    "sastavnice": [
     {
      "id": "pt-instituto-superior-de-ciencias-do-trabalho-e-da-empresa-sve",
-     "naziv": "Instituto Superior de Ciências do Trabalho e da Empresa",
+     "naziv": "Iscte – Instituto Universitário de Lisboa",
      "web": "https://www.iscte-iul.pt/"
     },
     {
      "id": "pt-instituto-superior-de-ciencias-do-trabalho-e-da-empresa-ciencia",
      "naziv": "Diniz Lopes Diretor da Escola de Ciências Sociais e Humanas",
      "web": "https://ciencia.iscte-iul.pt/"
-    },
-    {
-     "id": "pt-instituto-superior-de-ciencias-do-trabalho-e-da-empresa-dre",
-     "naziv": "Regulations of the School of Social and Human Sciences (DR nº 127 - 2nd series)",
-     "web": "http://dre.pt/"
     }
    ]
   },
@@ -1014,11 +731,6 @@
      "id": "pt-universidade-do-algarve-sve",
      "naziv": "Universidade do Algarve",
      "web": "https://www.ualg.pt/"
-    },
-    {
-     "id": "pt-universidade-do-algarve-ccmar",
-     "naziv": "Centro de Ciências do Mar",
-     "web": "https://ccmar.ualg.pt/"
     },
     {
      "id": "pt-universidade-do-algarve-esec",
@@ -1080,41 +792,8 @@
    ]
   },
   {
-   "id": "pt-instituto-politecnico-do-porto-laboratorio-de-sistemas-auton",
-   "naziv": "Instituto Politécnico do Porto Laboratório de Sistemas Autónomos",
-   "ror": "https://ror.org/014s45j06",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "zapreka": "mreža: ENOTFOUND",
-   "sastavnice": [
-    {
-     "id": "pt-instituto-politecnico-do-porto-laboratorio-de-sistemas-auton-sve",
-     "naziv": "Instituto Politécnico do Porto Laboratório de Sistemas Autónomos",
-     "web": "https://www.lsa.isep.ipp.pt/"
-    }
-   ]
-  },
-  {
-   "id": "pt-centro-cardiovascular-da-universidade-de-lisboa",
-   "naziv": "Centro Cardiovascular da Universidade de Lisboa",
-   "ror": "https://ror.org/015dy5p63",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-centro-cardiovascular-da-universidade-de-lisboa-sve",
-     "naziv": "Centro Cardiovascular da Universidade de Lisboa",
-     "web": "https://ccul.pt/"
-    }
-   ]
-  },
-  {
    "id": "pt-ess-norte-cvp",
-   "naziv": "ESS Norte CVP",
+   "naziv": "Escola Superior de Saúde Norte da Cruz Vermelha Portuguesa",
    "ror": "https://ror.org/015nkmw43",
    "jezici": [
     "pt",
@@ -1123,24 +802,8 @@
    "sastavnice": [
     {
      "id": "pt-ess-norte-cvp-sve",
-     "naziv": "ESS Norte CVP",
+     "naziv": "Escola Superior de Saúde Norte da Cruz Vermelha Portuguesa",
      "web": "https://essnortecvp.pt/"
-    }
-   ]
-  },
-  {
-   "id": "pt-emst",
-   "naziv": "EMST",
-   "ror": "https://ror.org/015x0as60",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-emst-sve",
-     "naziv": "EMST",
-     "web": "https://steotonio.pt/"
     }
    ]
   },
@@ -1161,22 +824,6 @@
    ]
   },
   {
-   "id": "pt-tagv",
-   "naziv": "TAGV",
-   "ror": "https://ror.org/0170cre53",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-tagv-sve",
-     "naziv": "TAGV",
-     "web": "https://tagv.pt/"
-    }
-   ]
-  },
-  {
    "id": "pt-escola-superior-de-tecnologia-da-saude-de-coimbra",
    "naziv": "Escola Superior de Tecnologia da Saúde de Coimbra",
    "ror": "https://ror.org/018j3hx85",
@@ -1189,38 +836,6 @@
      "id": "pt-escola-superior-de-tecnologia-da-saude-de-coimbra-sve",
      "naziv": "Escola Superior de Tecnologia da Saúde de Coimbra",
      "web": "https://www.estescoimbra.pt/"
-    }
-   ]
-  },
-  {
-   "id": "pt-centro-de-quimica",
-   "naziv": "Centro de Química",
-   "ror": "https://ror.org/018ptcp83",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-centro-de-quimica-sve",
-     "naziv": "Centro de Química",
-     "web": "https://www.cq.uminho.pt/"
-    }
-   ]
-  },
-  {
-   "id": "pt-laboratorio-de-metodos-matematicos",
-   "naziv": "Laboratório de Métodos Matemáticos",
-   "ror": "https://ror.org/0198g6d77",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-laboratorio-de-metodos-matematicos-sve",
-     "naziv": "Laboratório de Métodos Matemáticos",
-     "web": "https://labmm.fmh.ulisboa.pt/"
     }
    ]
   },
@@ -1243,7 +858,7 @@
   },
   {
    "id": "pt-universidade-politecnica-de-setubal",
-   "naziv": "IPS",
+   "naziv": "Universidade Politécnica de Setúbal",
    "ror": "https://ror.org/01bvjz807",
    "jezici": [
     "pt",
@@ -1253,7 +868,7 @@
    "sastavnice": [
     {
      "id": "pt-universidade-politecnica-de-setubal-sve",
-     "naziv": "IPS",
+     "naziv": "Universidade Politécnica de Setúbal",
      "web": "https://www.ips.pt/"
     }
    ]
@@ -1278,16 +893,6 @@
      "web": "https://www.artis.letras.ulisboa.pt/"
     },
     {
-     "id": "pt-universidade-de-lisboa-ceg",
-     "naziv": "Centro de Estudos Geográficos | CEG",
-     "web": "https://ceg.igot.ulisboa.pt/"
-    },
-    {
-     "id": "pt-universidade-de-lisboa-centroclassicos",
-     "naziv": "Centro de Estudos Clássicos – Bridging Past and Future",
-     "web": "https://centroclassicos.letras.ulisboa.pt/"
-    },
-    {
      "id": "pt-universidade-de-lisboa-contactos",
      "naziv": "Museus e Instituto de Investigação Científica Tropical",
      "web": "https://contactos.ulisboa.pt/"
@@ -1298,19 +903,9 @@
      "web": "https://epg.ulisboa.pt/"
     },
     {
-     "id": "pt-universidade-de-lisboa-inesc-id",
-     "naziv": "Instituto de Engenharia de Sistemas e Computadores, Investigação e Desenvolvimento em Lisboa",
-     "web": "https://www.inesc-id.pt/"
-    },
-    {
      "id": "pt-universidade-de-lisboa-isa",
      "naziv": "Instituto Superior de Agronomia",
      "web": "https://www.isa.ulisboa.pt/"
-    },
-    {
-     "id": "pt-universidade-de-lisboa-it",
-     "naziv": "Instituto de Telecomunicações",
-     "web": "https://www.it.pt/"
     },
     {
      "id": "pt-universidade-de-lisboa-letras",
@@ -1324,8 +919,20 @@
     },
     {
      "id": "pt-universidade-de-lisboa-enfermagem",
-     "naziv": "Homepage | ESEUL – Escola Superior de Enfermagem da Universidade de Lisboa",
+     "naziv": "ESEUL – Escola Superior de Enfermagem da Universidade de Lisboa",
      "web": "https://enfermagem.ulisboa.pt/"
+    },
+    {
+     "id": "pt-universidade-de-lisboa-faculdade-de-medicina-veterinaria",
+     "naziv": "Faculdade de Medicina Veterinária",
+     "web": "https://www.ulisboa.pt/",
+     "izDokumenta": true
+    },
+    {
+     "id": "pt-universidade-de-lisboa-faculdade-de-medicina",
+     "naziv": "Faculdade de Medicina",
+     "web": "https://www.ulisboa.pt/",
+     "izDokumenta": true
     }
    ]
   },
@@ -1347,7 +954,7 @@
   },
   {
    "id": "pt-isla",
-   "naziv": "ISLA",
+   "naziv": "ISLA Santarém - Instituto Politécnico",
    "ror": "https://ror.org/01g2xkw11",
    "jezici": [
     "pt",
@@ -1356,14 +963,14 @@
    "sastavnice": [
     {
      "id": "pt-isla-sve",
-     "naziv": "ISLA",
+     "naziv": "ISLA Santarém - Instituto Politécnico",
      "web": "https://www.islasantarem.pt/"
     }
    ]
   },
   {
    "id": "pt-instituto-nacional-de-administracao",
-   "naziv": "Instituto Nacional de Administração",
+   "naziv": "Instituto Nacional de Administração, I. P.",
    "ror": "https://ror.org/01h394058",
    "jezici": [
     "pt",
@@ -1372,24 +979,8 @@
    "sastavnice": [
     {
      "id": "pt-instituto-nacional-de-administracao-sve",
-     "naziv": "Instituto Nacional de Administração",
+     "naziv": "Instituto Nacional de Administração, I. P.",
      "web": "https://www.ina.pt/"
-    }
-   ]
-  },
-  {
-   "id": "pt-gauma",
-   "naziv": "GAUMa",
-   "ror": "https://ror.org/01hbpef95",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-gauma-sve",
-     "naziv": "GAUMa",
-     "web": "https://astro.web.uma.pt/"
     }
    ]
   },
@@ -1428,7 +1019,7 @@
   },
   {
    "id": "pt-instituto-politecnico-de-coimbra",
-   "naziv": "Instituto Politécnico de Coimbra",
+   "naziv": "Universidade Politécnica de Coimbra",
    "ror": "https://ror.org/01n8x4993",
    "jezici": [
     "pt",
@@ -1437,7 +1028,7 @@
    "sastavnice": [
     {
      "id": "pt-instituto-politecnico-de-coimbra-sve",
-     "naziv": "Instituto Politécnico de Coimbra",
+     "naziv": "Universidade Politécnica de Coimbra",
      "web": "https://www.ipc.pt/"
     },
     {
@@ -1449,7 +1040,7 @@
   },
   {
    "id": "pt-ivar",
-   "naziv": "IVAR",
+   "naziv": "Instituto de Investigação em Vulcanologia e Avaliação de Riscos",
    "ror": "https://ror.org/01ncf8q17",
    "jezici": [
     "pt",
@@ -1459,7 +1050,7 @@
    "sastavnice": [
     {
      "id": "pt-ivar-sve",
-     "naziv": "IVAR",
+     "naziv": "Instituto de Investigação em Vulcanologia e Avaliação de Riscos",
      "web": "https://www.cvarg.azores.gov.pt/"
     }
    ]
@@ -1481,24 +1072,8 @@
    ]
   },
   {
-   "id": "pt-centro-de-ecologia-evolucao-e-alteracoes-ambientais",
-   "naziv": "Centro de Ecologia Evolução e Alterações Ambientais",
-   "ror": "https://ror.org/01q4hzt15",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-centro-de-ecologia-evolucao-e-alteracoes-ambientais-sve",
-     "naziv": "Centro de Ecologia Evolução e Alterações Ambientais",
-     "web": "https://www.ce3c.pt/"
-    }
-   ]
-  },
-  {
    "id": "pt-isel",
-   "naziv": "ISEL",
+   "naziv": "Instituto Superior de Engenharia de Lisboa",
    "ror": "https://ror.org/01r19ms56",
    "jezici": [
     "pt",
@@ -1507,35 +1082,13 @@
    "sastavnice": [
     {
      "id": "pt-isel-sve",
-     "naziv": "ISEL",
+     "naziv": "Instituto Superior de Engenharia de Lisboa",
      "web": "https://www.isel.pt/"
-    },
-    {
-     "id": "pt-isel-ceeq",
-     "naziv": "CEEQ - Centro de Estudos de Engenharia Química",
-     "web": "https://ceeq.isel.pt/"
     },
     {
      "id": "pt-isel-fit",
      "naziv": "Instituto Superior de Engenharia de Lisboa",
      "web": "https://fit.isel.pt/"
-    }
-   ]
-  },
-  {
-   "id": "pt-instituto-universitario-egas-moniz-laboratorio-de-ciencias-f",
-   "naziv": "Instituto Universitário Egas Moniz Laboratório de Ciências Forenses e Psicológicas Egas Moniz",
-   "ror": "https://ror.org/01ryg1n93",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "zapreka": "mreža: ENOTFOUND",
-   "sastavnice": [
-    {
-     "id": "pt-instituto-universitario-egas-moniz-laboratorio-de-ciencias-f-sve",
-     "naziv": "Instituto Universitário Egas Moniz Laboratório de Ciências Forenses e Psicológicas Egas Moniz",
-     "web": "https://www.lcfpem.com/"
     }
    ]
   },
@@ -1552,55 +1105,6 @@
      "id": "pt-universidade-autonoma-de-lisboa-sve",
      "naziv": "Universidade Autónoma de Lisboa",
      "web": "https://autonoma.pt/"
-    }
-   ]
-  },
-  {
-   "id": "pt-cibb",
-   "naziv": "CIBB",
-   "ror": "https://ror.org/01t5ta457",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-cibb-sve",
-     "naziv": "CIBB",
-     "web": "https://cibb.uc.pt/"
-    }
-   ]
-  },
-  {
-   "id": "pt-centro-de-quimica-da-madeira",
-   "naziv": "CQM",
-   "ror": "https://ror.org/01tgdcv71",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "zapreka": "mreža: ENOTFOUND",
-   "sastavnice": [
-    {
-     "id": "pt-centro-de-quimica-da-madeira-sve",
-     "naziv": "CQM",
-     "web": "https://cqm.uma.pt/"
-    }
-   ]
-  },
-  {
-   "id": "pt-agrupamento-de-escolas-nuno-alvares",
-   "naziv": "Agrupamento de Escolas Nuno Álvares",
-   "ror": "https://ror.org/01v58ha34",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-agrupamento-de-escolas-nuno-alvares-sve",
-     "naziv": "Agrupamento de Escolas Nuno Álvares",
-     "web": "http://www.aenacb.pt/"
     }
    ]
   },
@@ -1637,22 +1141,6 @@
    ]
   },
   {
-   "id": "pt-centro-de-astrofisica-da-universidade-do-porto",
-   "naziv": "Centro de Astrofísica da Universidade do Porto",
-   "ror": "https://ror.org/01vyjqw07",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-centro-de-astrofisica-da-universidade-do-porto-sve",
-     "naziv": "Centro de Astrofísica da Universidade do Porto",
-     "web": "http://www.astro.up.pt/"
-    }
-   ]
-  },
-  {
    "id": "pt-eurolinguas",
    "naziv": "Eurolínguas",
    "ror": "https://ror.org/01x19ms63",
@@ -1669,29 +1157,8 @@
    ]
   },
   {
-   "id": "pt-fundacao-raquel-e-martin-sain",
-   "naziv": "Fundação Raquel e Martin Sain",
-   "ror": "https://ror.org/01x4yvt28",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-fundacao-raquel-e-martin-sain-sve",
-     "naziv": "Fundação Raquel e Martin Sain",
-     "web": "https://www.fundacao-sain.pt/"
-    },
-    {
-     "id": "pt-fundacao-raquel-e-martin-sain-iefp",
-     "naziv": "Instituto de Emprego e Formação Profissional, IP",
-     "web": "https://www.iefp.pt/"
-    }
-   ]
-  },
-  {
    "id": "pt-escola-superior-nautica-infante-d-henrique",
-   "naziv": "Escola Superior Náutica Infante D. Henrique",
+   "naziv": "Escola Superior Náutica Infante Dom Henrique",
    "ror": "https://ror.org/01xdt7541",
    "jezici": [
     "pt",
@@ -1700,7 +1167,7 @@
    "sastavnice": [
     {
      "id": "pt-escola-superior-nautica-infante-d-henrique-sve",
-     "naziv": "Escola Superior Náutica Infante D. Henrique",
+     "naziv": "Escola Superior Náutica Infante Dom Henrique",
      "web": "https://www.enautica.pt/"
     }
    ]
@@ -1718,22 +1185,6 @@
      "id": "pt-escola-superior-de-saude-atlantica-sve",
      "naziv": "Escola Superior de Saúde Atlântica",
      "web": "https://essatla.pt/"
-    }
-   ]
-  },
-  {
-   "id": "pt-catedra-educacao-cidadania-e-diversidade-cultural",
-   "naziv": "Cátedra Educação Cidadania e Diversidade Cultural",
-   "ror": "https://ror.org/01zk8e745",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-catedra-educacao-cidadania-e-diversidade-cultural-sve",
-     "naziv": "Cátedra Educação Cidadania e Diversidade Cultural",
-     "web": "https://catedraunesco.ulusofona.pt/"
     }
    ]
   },
@@ -1756,7 +1207,7 @@
   },
   {
    "id": "pt-instituto-de-ciencias-sociais",
-   "naziv": "Instituto de Ciências Sociais",
+   "naziv": "Instituto de Ciências Sociais da Universidade de Lisboa",
    "ror": "https://ror.org/020rfvw83",
    "jezici": [
     "pt",
@@ -1765,14 +1216,14 @@
    "sastavnice": [
     {
      "id": "pt-instituto-de-ciencias-sociais-sve",
-     "naziv": "Instituto de Ciências Sociais",
+     "naziv": "Instituto de Ciências Sociais da Universidade de Lisboa",
      "web": "https://www.ics.ulisboa.pt/"
     }
    ]
   },
   {
    "id": "pt-isce-douro",
-   "naziv": "ISCE DOURO",
+   "naziv": "Instituto Superior de Ciências Educativas do Douro",
    "ror": "https://ror.org/0222yqz05",
    "jezici": [
     "pt",
@@ -1781,30 +1232,14 @@
    "sastavnice": [
     {
      "id": "pt-isce-douro-sve",
-     "naziv": "ISCE DOURO",
+     "naziv": "Instituto Superior de Ciências Educativas do Douro",
      "web": "https://www.iscedouro.pt/"
     }
    ]
   },
   {
-   "id": "pt-cmac",
-   "naziv": "CMAC",
-   "ror": "https://ror.org/022w6b140",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-cmac-sve",
-     "naziv": "CMAC",
-     "web": "https://www.cmac.pt/"
-    }
-   ]
-  },
-  {
    "id": "pt-universidade-politecnica-de-viseu",
-   "naziv": "IPV",
+   "naziv": "Universidade Politécnica de Viseu",
    "ror": "https://ror.org/0235kxk33",
    "jezici": [
     "pt",
@@ -1813,7 +1248,7 @@
    "sastavnice": [
     {
      "id": "pt-universidade-politecnica-de-viseu-sve",
-     "naziv": "IPV",
+     "naziv": "Universidade Politécnica de Viseu",
      "web": "https://ipv.pt/"
     }
    ]
@@ -1836,7 +1271,7 @@
   },
   {
    "id": "pt-universidade-politecnica-da-guarda",
-   "naziv": "IPG",
+   "naziv": "Universidade Politécnica da Guarda",
    "ror": "https://ror.org/02463v873",
    "jezici": [
     "pt",
@@ -1845,30 +1280,14 @@
    "sastavnice": [
     {
      "id": "pt-universidade-politecnica-da-guarda-sve",
-     "naziv": "IPG",
+     "naziv": "Universidade Politécnica da Guarda",
      "web": "https://politecnicoguarda.pt/"
     }
    ]
   },
   {
-   "id": "pt-cmuc",
-   "naziv": "CMUC",
-   "ror": "https://ror.org/0267j0k26",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-cmuc-sve",
-     "naziv": "CMUC",
-     "web": "https://cmuc.mat.uc.pt/"
-    }
-   ]
-  },
-  {
    "id": "pt-esel",
-   "naziv": "ESEL",
+   "naziv": "Escola Superior de Enfermagem da Universidade de Lisboa",
    "ror": "https://ror.org/027065c48",
    "jezici": [
     "pt",
@@ -1877,14 +1296,14 @@
    "sastavnice": [
     {
      "id": "pt-esel-sve",
-     "naziv": "ESEL",
+     "naziv": "Escola Superior de Enfermagem da Universidade de Lisboa",
      "web": "https://esel.pt/"
     }
    ]
   },
   {
    "id": "pt-iscsp",
-   "naziv": "ISCSP",
+   "naziv": "Universidade de Lisboa Instituto do Oriente",
    "ror": "https://ror.org/028mw1j46",
    "jezici": [
     "pt",
@@ -1893,7 +1312,7 @@
    "sastavnice": [
     {
      "id": "pt-iscsp-sve",
-     "naziv": "ISCSP",
+     "naziv": "Universidade de Lisboa Instituto do Oriente",
      "web": "https://ioriente.iscsp.ulisboa.pt/"
     }
    ]
@@ -1916,24 +1335,8 @@
    ]
   },
   {
-   "id": "pt-cesab",
-   "naziv": "CESAB",
-   "ror": "https://ror.org/029jcsg20",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-cesab-sve",
-     "naziv": "CESAB",
-     "web": "https://catedra-alberto-benveniste.org/"
-    }
-   ]
-  },
-  {
    "id": "pt-instituto-universitario-militar",
-   "naziv": "IUM",
+   "naziv": "Instituto Universitário Militar",
    "ror": "https://ror.org/029me2p54",
    "jezici": [
     "pt",
@@ -1942,24 +1345,8 @@
    "sastavnice": [
     {
      "id": "pt-instituto-universitario-militar-sve",
-     "naziv": "IUM",
+     "naziv": "Instituto Universitário Militar",
      "web": "https://www.ium.pt/"
-    }
-   ]
-  },
-  {
-   "id": "pt-lacm",
-   "naziv": "LACM",
-   "ror": "https://ror.org/02a26ft70",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-lacm-sve",
-     "naziv": "LACM",
-     "web": "https://lacm.fade.up.pt/"
     }
    ]
   },
@@ -2013,7 +1400,7 @@
   },
   {
    "id": "pt-instituto-politecnico-de-santarem",
-   "naziv": "Instituto Politécnico de Santarém",
+   "naziv": "Universidade Politécnica de Santarém",
    "ror": "https://ror.org/02bbx2g30",
    "jezici": [
     "pt",
@@ -2022,13 +1409,8 @@
    "sastavnice": [
     {
      "id": "pt-instituto-politecnico-de-santarem-sve",
-     "naziv": "Instituto Politécnico de Santarém",
+     "naziv": "Universidade Politécnica de Santarém",
      "web": "https://www.ipsantarem.pt/"
-    },
-    {
-     "id": "pt-instituto-politecnico-de-santarem-cernas",
-     "naziv": "CERNAS – Centro de Estudos de Recursos Naturais, Ambiente e Sociedade",
-     "web": "https://cernas.org/"
     },
     {
      "id": "pt-instituto-politecnico-de-santarem-w3",
@@ -2054,17 +1436,17 @@
    ]
   },
   {
-   "id": "pt-gp-i",
-   "naziv": "GP&I",
-   "ror": "https://ror.org/02d21x239",
+   "id": "pt-instituto-superior-miguel-torga",
+   "naziv": "Instituto Superior Miguel Torga",
+   "ror": "https://ror.org/04xkdwy10",
    "jezici": [
     "pt",
     "en"
    ],
    "sastavnice": [
     {
-     "id": "pt-gp-i-sve",
-     "naziv": "GP&I",
+     "id": "pt-instituto-superior-miguel-torga-sve",
+     "naziv": "Instituto Superior Miguel Torga",
      "web": "https://ismt.pt/"
     }
    ]
@@ -2103,7 +1485,7 @@
   },
   {
    "id": "pt-universidade-lusiada-centro-universitario-lusiada-norte-camp",
-   "naziv": "ULP",
+   "naziv": "Universidade Lusíada - Centro Universitário Lusíada - Norte (campus do Porto)",
    "ror": "https://ror.org/02e9q2112",
    "jezici": [
     "pt",
@@ -2112,13 +1494,8 @@
    "sastavnice": [
     {
      "id": "pt-universidade-lusiada-centro-universitario-lusiada-norte-camp-sve",
-     "naziv": "ULP",
+     "naziv": "Universidade Lusíada - Centro Universitário Lusíada - Norte (campus do Porto)",
      "web": "https://www.por.ulusiada.pt/"
-    },
-    {
-     "id": "pt-universidade-lusiada-centro-universitario-lusiada-norte-camp-cejeia",
-     "naziv": "CEJEIA - Centro de Estudos Jurídicos, Económicos, Internacionais e Ambientais",
-     "web": "https://cejeia.ulusiada.pt/"
     }
    ]
   },
@@ -2135,11 +1512,6 @@
      "id": "pt-escola-superior-de-enfermagem-de-santa-maria-sve",
      "naziv": "Escola Superior de Enfermagem de Santa Maria",
      "web": "https://www.santamariasaude.pt/"
-    },
-    {
-     "id": "pt-escola-superior-de-enfermagem-de-santa-maria-inforestudante",
-     "naziv": "InforEstudante - Escola Superior de Saúde Santa Maria",
-     "web": "https://inforestudante.santamariasaude.pt/"
     },
     {
      "id": "pt-escola-superior-de-enfermagem-de-santa-maria-moodle",
@@ -2161,16 +1533,6 @@
      "id": "pt-universidade-de-evora-sve",
      "naziv": "Universidade de Évora",
      "web": "https://www.uevora.pt/"
-    },
-    {
-     "id": "pt-universidade-de-evora-cefage",
-     "naziv": "CEFAGE Centro de Estudos e Formação Avançada em Gestão e Economia",
-     "web": "https://www.cefage.uevora.pt/"
-    },
-    {
-     "id": "pt-universidade-de-evora-ecs",
-     "naziv": "Centro de Línguas da Escola de Ciências Sociais (CLECS)",
-     "web": "https://www.ecs.uevora.pt/"
     },
     {
      "id": "pt-universidade-de-evora-gdoc",
@@ -2213,7 +1575,7 @@
   },
   {
    "id": "pt-ess-fp",
-   "naziv": "ESS-FP",
+   "naziv": "Escola Superior de Saúde da Fundação 'Fernando Pessoa'",
    "ror": "https://ror.org/02jfe2t95",
    "jezici": [
     "pt",
@@ -2222,7 +1584,7 @@
    "sastavnice": [
     {
      "id": "pt-ess-fp-sve",
-     "naziv": "ESS-FP",
+     "naziv": "Escola Superior de Saúde da Fundação 'Fernando Pessoa'",
      "web": "https://ess.fernandopessoa.pt/"
     }
    ]
@@ -2245,22 +1607,6 @@
    ]
   },
   {
-   "id": "pt-conservatorio-de-musica-de-barcelos",
-   "naziv": "CMB",
-   "ror": "https://ror.org/02mahbh18",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-conservatorio-de-musica-de-barcelos-sve",
-     "naziv": "CMB",
-     "web": "https://cmb.edu.pt/"
-    }
-   ]
-  },
-  {
    "id": "pt-instituto-politecnico-de-portalegre-bioenergy-and-business-i",
    "naziv": "Instituto Politécnico de Portalegre Bioenergy and Business Incubator of Portalegre",
    "ror": "https://ror.org/02n3mew76",
@@ -2273,22 +1619,6 @@
      "id": "pt-instituto-politecnico-de-portalegre-bioenergy-and-business-i-sve",
      "naziv": "Instituto Politécnico de Portalegre Bioenergy and Business Incubator of Portalegre",
      "web": "https://www.biobip.pt/"
-    }
-   ]
-  },
-  {
-   "id": "pt-edicoes-universitarias-lusofonas",
-   "naziv": "Edições Universitárias Lusófonas",
-   "ror": "https://ror.org/02nmqyx36",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-edicoes-universitarias-lusofonas-sve",
-     "naziv": "Edições Universitárias Lusófonas",
-     "web": "https://edicoes.ulusofona.pt/"
     }
    ]
   },
@@ -2309,38 +1639,6 @@
    ]
   },
   {
-   "id": "pt-ae-briteiros",
-   "naziv": "AE Briteiros",
-   "ror": "https://ror.org/02q6edw09",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-ae-briteiros-sve",
-     "naziv": "AE Briteiros",
-     "web": "https://www.aebriteiros.pt/"
-    }
-   ]
-  },
-  {
-   "id": "pt-conservatorio-de-musica-de-coimbra",
-   "naziv": "Conservatório de Música de Coimbra",
-   "ror": "https://ror.org/02rejsj11",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-conservatorio-de-musica-de-coimbra-sve",
-     "naziv": "Conservatório de Música de Coimbra",
-     "web": "http://www.conservatoriomcoimbra.pt/"
-    }
-   ]
-  },
-  {
    "id": "pt-universidade-aberta",
    "naziv": "Universidade Aberta",
    "ror": "https://ror.org/02rv3w387",
@@ -2353,159 +1651,6 @@
      "id": "pt-universidade-aberta-sve",
      "naziv": "Universidade Aberta",
      "web": "https://portal.uab.pt/"
-    }
-   ]
-  },
-  {
-   "id": "pt-catedra-poesia-e-transcendencia-sophia-de-mello-breyner-andr",
-   "naziv": "CPT",
-   "ror": "https://ror.org/02sxhjt61",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-catedra-poesia-e-transcendencia-sophia-de-mello-breyner-andr-sve",
-     "naziv": "CPT",
-     "web": "https://www.porto.ucp.pt/"
-    },
-    {
-     "id": "pt-catedra-poesia-e-transcendencia-sophia-de-mello-breyner-andr-artes",
-     "naziv": "School of Arts",
-     "web": "https://artes.porto.ucp.pt/"
-    },
-    {
-     "id": "pt-catedra-poesia-e-transcendencia-sophia-de-mello-breyner-andr-catolicabs",
-     "naziv": "Centro de Estudos de Gestão e Economia Aplicada",
-     "web": "https://catolicabs.porto.ucp.pt/"
-    },
-    {
-     "id": "pt-catedra-poesia-e-transcendencia-sophia-de-mello-breyner-andr-cpsbe",
-     "naziv": "Católica Porto School of Business and Economics",
-     "web": "https://cpsbe.porto.ucp.pt/"
-    },
-    {
-     "id": "pt-catedra-poesia-e-transcendencia-sophia-de-mello-breyner-andr-enfermagem",
-     "naziv": "Escola de Enfermagem",
-     "web": "https://enfermagem.porto.ucp.pt/"
-    },
-    {
-     "id": "pt-catedra-poesia-e-transcendencia-sophia-de-mello-breyner-andr-fcse",
-     "naziv": "Faculdade de Ciências da Saúde e Enfermagem",
-     "web": "https://fcse.porto.ucp.pt/"
-    },
-    {
-     "id": "pt-catedra-poesia-e-transcendencia-sophia-de-mello-breyner-andr-fd",
-     "naziv": "Escola de Direito",
-     "web": "https://fd.porto.ucp.pt/"
-    },
-    {
-     "id": "pt-catedra-poesia-e-transcendencia-sophia-de-mello-breyner-andr-fep",
-     "naziv": "Faculdade de Educação e Psicologia",
-     "web": "https://fep.porto.ucp.pt/"
-    }
-   ]
-  },
-  {
-   "id": "pt-icbas-instituto-de-ciencias-biomedicas-albel-salazar",
-   "naziv": "ICBAS - Instituto de Ciências Biomédicas Albel Salazar",
-   "ror": "https://ror.org/02trb6b02",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-icbas-instituto-de-ciencias-biomedicas-albel-salazar-sve",
-     "naziv": "ICBAS - Instituto de Ciências Biomédicas Albel Salazar",
-     "web": "https://www.up.pt/"
-    },
-    {
-     "id": "pt-icbas-instituto-de-ciencias-biomedicas-albel-salazar-arq",
-     "naziv": "Faculty of Architecture",
-     "web": "https://www.arq.up.pt/"
-    },
-    {
-     "id": "pt-icbas-instituto-de-ciencias-biomedicas-albel-salazar-escoladestartups",
-     "naziv": "School of Startups",
-     "web": "https://www.schoolofstartups.org/"
-    },
-    {
-     "id": "pt-icbas-instituto-de-ciencias-biomedicas-albel-salazar-fade",
-     "naziv": "Faculty of Sport",
-     "web": "https://www.fade.up.pt/"
-    },
-    {
-     "id": "pt-icbas-instituto-de-ciencias-biomedicas-albel-salazar-fba",
-     "naziv": "Faculty of Fine Arts",
-     "web": "https://www.fba.up.pt/"
-    },
-    {
-     "id": "pt-icbas-instituto-de-ciencias-biomedicas-albel-salazar-fc",
-     "naziv": "Faculdade de Ciências",
-     "web": "https://www.fc.up.pt/"
-    },
-    {
-     "id": "pt-icbas-instituto-de-ciencias-biomedicas-albel-salazar-fcna",
-     "naziv": "Faculty of Nutrition and Food Sciences",
-     "web": "https://www.fcna.up.pt/"
-    },
-    {
-     "id": "pt-icbas-instituto-de-ciencias-biomedicas-albel-salazar-fe",
-     "naziv": "Faculty of Engineering",
-     "web": "https://www.fe.up.pt/"
-    },
-    {
-     "id": "pt-icbas-instituto-de-ciencias-biomedicas-albel-salazar-ff",
-     "naziv": "Faculty of Pharmacy",
-     "web": "https://www.ff.up.pt/"
-    },
-    {
-     "id": "pt-icbas-instituto-de-ciencias-biomedicas-albel-salazar-fmd",
-     "naziv": "Faculty of Dental Medicine",
-     "web": "https://www.fmd.up.pt/"
-    },
-    {
-     "id": "pt-icbas-instituto-de-ciencias-biomedicas-albel-salazar-fpce",
-     "naziv": "Faculty of Psychology and Education Science",
-     "web": "https://www.fpce.up.pt/"
-    },
-    {
-     "id": "pt-icbas-instituto-de-ciencias-biomedicas-albel-salazar-icbas",
-     "naziv": "School of Medicine and Biomedical Sciences",
-     "web": "https://www.icbas.up.pt/"
-    },
-    {
-     "id": "pt-icbas-instituto-de-ciencias-biomedicas-albel-salazar-letras",
-     "naziv": "Faculty of Arts and Humanities",
-     "web": "https://www.letras.up.pt/"
-    },
-    {
-     "id": "pt-icbas-instituto-de-ciencias-biomedicas-albel-salazar-med",
-     "naziv": "Faculty of Medicine",
-     "web": "https://www.med.up.pt/"
-    },
-    {
-     "id": "pt-icbas-instituto-de-ciencias-biomedicas-albel-salazar-sigarra",
-     "naziv": "visitas guiadas organizadas regularmente pela faculdade",
-     "web": "https://sigarra.up.pt/"
-    }
-   ]
-  },
-  {
-   "id": "pt-emnsc",
-   "naziv": "EMNSC",
-   "ror": "https://ror.org/02vrzme47",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-emnsc-sve",
-     "naziv": "EMNSC",
-     "web": "https://www.emnsc.pt/"
     }
    ]
   },
@@ -2559,22 +1704,6 @@
    ]
   },
   {
-   "id": "pt-laboratorio-de-genetica",
-   "naziv": "Laboratório de Genética",
-   "ror": "https://ror.org/02y82bt96",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-laboratorio-de-genetica-sve",
-     "naziv": "Laboratório de Genética",
-     "web": "https://www.medicina.ulisboa.pt/"
-    }
-   ]
-  },
-  {
    "id": "pt-labbels",
    "naziv": "Labbels",
    "ror": "https://ror.org/02ygkva69",
@@ -2605,23 +1734,6 @@
      "id": "pt-consultores-de-linguas-sve",
      "naziv": "Consultores de Línguas",
      "web": "https://speakwell.pt/"
-    }
-   ]
-  },
-  {
-   "id": "pt-grupo-de-fisica-matematica",
-   "naziv": "GFM",
-   "ror": "https://ror.org/02zbqp516",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "zapreka": "mreža: ENOTFOUND",
-   "sastavnice": [
-    {
-     "id": "pt-grupo-de-fisica-matematica-sve",
-     "naziv": "GFM",
-     "web": "https://gfm.cii.fc.ul.pt/"
     }
    ]
   },
@@ -2659,39 +1771,6 @@
    ]
   },
   {
-   "id": "pt-escola-basica-2-3-da-horta",
-   "naziv": "Escola Básica 2, 3 da Horta",
-   "ror": "https://ror.org/030n1xr75",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "zapreka": "mreža: ENOTFOUND",
-   "sastavnice": [
-    {
-     "id": "pt-escola-basica-2-3-da-horta-sve",
-     "naziv": "Escola Básica 2, 3 da Horta",
-     "web": "https://srec.azores.gov.pt/"
-    }
-   ]
-  },
-  {
-   "id": "pt-centro-idea",
-   "naziv": "Centro IDEA",
-   "ror": "https://ror.org/03116sx88",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-centro-idea-sve",
-     "naziv": "Centro IDEA",
-     "web": "https://idea.uminho.pt/"
-    }
-   ]
-  },
-  {
    "id": "pt-instituto-superior-de-ciencias-empresariais-e-do-turismo",
    "naziv": "Instituto Superior de Ciências Empresariais e do Turismo",
    "ror": "https://ror.org/031vecd37",
@@ -2704,54 +1783,6 @@
      "id": "pt-instituto-superior-de-ciencias-empresariais-e-do-turismo-sve",
      "naziv": "Instituto Superior de Ciências Empresariais e do Turismo",
      "web": "https://iscet.pt/"
-    }
-   ]
-  },
-  {
-   "id": "pt-cer-ue",
-   "naziv": "CER-UÉ",
-   "ror": "https://ror.org/032qwy987",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-cer-ue-sve",
-     "naziv": "CER-UÉ",
-     "web": "https://www.catedraer.uevora.pt/"
-    }
-   ]
-  },
-  {
-   "id": "pt-laboratorio-de-microbiologia",
-   "naziv": "Laboratório de Microbiologia",
-   "ror": "https://ror.org/032v56e13",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-laboratorio-de-microbiologia-sve",
-     "naziv": "Laboratório de Microbiologia",
-     "web": "https://fenix.ciencias.ulisboa.pt/"
-    }
-   ]
-  },
-  {
-   "id": "pt-instituto-politecnico-do-porto-laboratorio-de-reabilitacao-p",
-   "naziv": "Instituto Politécnico do Porto Laboratório de Reabilitação Psicossocial",
-   "ror": "https://ror.org/033yvsr74",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-instituto-politecnico-do-porto-laboratorio-de-reabilitacao-p-sve",
-     "naziv": "Instituto Politécnico do Porto Laboratório de Reabilitação Psicossocial",
-     "web": "https://www.labrp.pt/"
     }
    ]
   },
@@ -2790,7 +1821,7 @@
   },
   {
    "id": "pt-iscte-business-school",
-   "naziv": "IBS",
+   "naziv": "ISCTE Business School",
    "ror": "https://ror.org/035zg3a51",
    "jezici": [
     "pt",
@@ -2799,7 +1830,7 @@
    "sastavnice": [
     {
      "id": "pt-iscte-business-school-sve",
-     "naziv": "IBS",
+     "naziv": "ISCTE Business School",
      "web": "https://ibs.iscte-iul.pt/"
     }
    ]
@@ -2833,21 +1864,6 @@
      "id": "pt-universidade-do-minho-sve",
      "naziv": "Universidade do Minho",
      "web": "https://www.uminho.pt/"
-    },
-    {
-     "id": "pt-universidade-do-minho-ceh",
-     "naziv": "Centro de Estudos Humanísticos (CEHUM)",
-     "web": "https://ceh.ilch.uminho.pt/"
-    },
-    {
-     "id": "pt-universidade-do-minho-comunicacao",
-     "naziv": "Centro de Estudos de Comunicação e Sociedade (CECS)",
-     "web": "https://www.comunicacao.uminho.pt/"
-    },
-    {
-     "id": "pt-universidade-do-minho-dct",
-     "naziv": "Centro de Ciências da Terra (CCT)",
-     "web": "https://www.dct.uminho.pt/"
     },
     {
      "id": "pt-universidade-do-minho-direito",
@@ -2885,34 +1901,14 @@
      "web": "https://www.ese.uminho.pt/"
     },
     {
-     "id": "pt-universidade-do-minho-i3bs",
-     "naziv": "Instituto de Investigação I3Bs",
-     "web": "https://i3bs.uminho.pt/"
-    },
-    {
      "id": "pt-universidade-do-minho-ics",
      "naziv": "Instituto de Ciências Sociais",
      "web": "https://www.ics.uminho.pt/"
     },
     {
-     "id": "pt-universidade-do-minho-icterra",
-     "naziv": "Membro do Instituto de Ciências da Terra - ICT",
-     "web": "https://www.icterra.pt/"
-    },
-    {
-     "id": "pt-universidade-do-minho-icvs",
-     "naziv": "Instituto de investigação da Vida e da Saúde (ICVS)",
-     "web": "https://www.icvs.uminho.pt/"
-    },
-    {
      "id": "pt-universidade-do-minho-ie",
      "naziv": "Instituto de Educação",
      "web": "https://www.ie.uminho.pt/"
-    },
-    {
-     "id": "pt-universidade-do-minho-inesctec",
-     "naziv": "Membro do Laboratório Associado Instituto de Engenharia de Sistemas e Computadores, Tecnologia e Ciência (INESC TEC)​",
-     "web": "http://www.inesctec.pt/"
     },
     {
      "id": "pt-universidade-do-minho-ipc",
@@ -2965,7 +1961,7 @@
   },
   {
    "id": "pt-uminho-ceb",
-   "naziv": "UMinho CEB",
+   "naziv": "Universidade do Minho Centro de Engenharia Biológica",
    "ror": "https://ror.org/039hb9t88",
    "jezici": [
     "pt",
@@ -2974,7 +1970,7 @@
    "sastavnice": [
     {
      "id": "pt-uminho-ceb-sve",
-     "naziv": "UMinho CEB",
+     "naziv": "Universidade do Minho Centro de Engenharia Biológica",
      "web": "https://www.ceb.uminho.pt/"
     }
    ]
@@ -2992,27 +1988,6 @@
      "id": "pt-escola-superior-de-educacao-de-paula-frassinetti-sve",
      "naziv": "Escola Superior de Educação de Paula Frassinetti",
      "web": "http://www.esepf.pt/"
-    },
-    {
-     "id": "pt-escola-superior-de-educacao-de-paula-frassinetti-elearning",
-     "naziv": "Centro de Educação à Distância – CEAD",
-     "web": "https://elearning.esepf.pt/"
-    }
-   ]
-  },
-  {
-   "id": "pt-conservatorio-bomfim",
-   "naziv": "Conservatório Bomfim",
-   "ror": "https://ror.org/03b1m6c97",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-conservatorio-bomfim-sve",
-     "naziv": "Conservatório Bomfim",
-     "web": "https://conservatorio.bomfim.org/"
     }
    ]
   },
@@ -3031,28 +2006,18 @@
      "web": "https://www.ucp.pt/"
     },
     {
-     "id": "pt-universidade-catolica-portuguesa-cesop-local",
-     "naziv": "Centro de Estudos e Sondagens de Opinião",
-     "web": "https://cesop-local.ucp.pt/"
-    },
-    {
-     "id": "pt-universidade-catolica-portuguesa-fch",
-     "naziv": "Centro de Estudos de Comunicação e Cultura",
-     "web": "https://fch.lisboa.ucp.pt/"
-    },
-    {
      "id": "pt-universidade-catolica-portuguesa-fd",
      "naziv": "Católica | Lisbon School of Law",
      "web": "https://fd.lisboa.ucp.pt/"
     },
     {
      "id": "pt-universidade-catolica-portuguesa-fmd",
-     "naziv": "Faculdade de Medicina Dentária | FMD_VISEU-WEBSITE",
+     "naziv": "Faculdade de Medicina Dentária",
      "web": "https://fmd.viseu.ucp.pt/"
     },
     {
      "id": "pt-universidade-catolica-portuguesa-ics",
-     "naziv": "Faculdade de Ciências da Saúde e Enfermagem | UCP",
+     "naziv": "Faculdade de Ciências da Saúde e Enfermagem",
      "web": "https://fcse.lisboa.ucp.pt/"
     },
     {
@@ -3064,7 +2029,7 @@
   },
   {
    "id": "pt-historia-territorios-e-comunidades",
-   "naziv": "HTC",
+   "naziv": "História Territórios e Comunidades",
    "ror": "https://ror.org/03bajzn32",
    "jezici": [
     "pt",
@@ -3073,14 +2038,14 @@
    "sastavnice": [
     {
      "id": "pt-historia-territorios-e-comunidades-sve",
-     "naziv": "HTC",
+     "naziv": "História Territórios e Comunidades",
      "web": "https://htc.fcsh.unl.pt/"
     }
    ]
   },
   {
    "id": "pt-igc-cdh",
-   "naziv": "IGC CDH",
+   "naziv": "Universidade de Coimbra Ius Gentium Conimbrigae Centro de Direitos Humanos",
    "ror": "https://ror.org/03bm2y510",
    "jezici": [
     "pt",
@@ -3089,14 +2054,14 @@
    "sastavnice": [
     {
      "id": "pt-igc-cdh-sve",
-     "naziv": "IGC CDH",
+     "naziv": "Universidade de Coimbra Ius Gentium Conimbrigae Centro de Direitos Humanos",
      "web": "https://igc.fd.uc.pt/"
     }
    ]
   },
   {
    "id": "pt-iitaa",
-   "naziv": "IITAA",
+   "naziv": "Instituto de Investigação e Tecnologia da Agronomia e Meio Ambiente",
    "ror": "https://ror.org/03cet5v54",
    "jezici": [
     "pt",
@@ -3105,7 +2070,7 @@
    "sastavnice": [
     {
      "id": "pt-iitaa-sve",
-     "naziv": "IITAA",
+     "naziv": "Instituto de Investigação e Tecnologia da Agronomia e Meio Ambiente",
      "web": "https://iitaa.uac.pt/"
     }
    ]
@@ -3141,26 +2106,6 @@
      "web": "https://tecnico.ulisboa.pt/"
     },
     {
-     "id": "pt-instituto-superior-tecnico-aes",
-     "naziv": "Núcleo de Apoio ao Centro de Tecnologias e Inovação",
-     "web": "https://aes.tecnico.ulisboa.pt/"
-    },
-    {
-     "id": "pt-instituto-superior-tecnico-c2tn",
-     "naziv": "Centro de Ciências e Tecnologias Nucleares (C2TN)",
-     "web": "https://c2tn.tecnico.ulisboa.pt/"
-    },
-    {
-     "id": "pt-instituto-superior-tecnico-cegist",
-     "naziv": "Centro de Estudos de Gestão do IST (CEGIST)",
-     "web": "https://cegist.tecnico.ulisboa.pt/"
-    },
-    {
-     "id": "pt-instituto-superior-tecnico-ceris",
-     "naziv": "Instituto de Investigação e Inovação em Engenharia Civil para a Sustentabilidade (CEris)",
-     "web": "http://ceris.pt/"
-    },
-    {
      "id": "pt-instituto-superior-tecnico-cqe",
      "naziv": "Instituto de Ciências Moleculares (IMS)",
      "web": "http://cqe.ist.utl.pt/"
@@ -3171,11 +2116,6 @@
      "web": "https://fisica.tecnico.ulisboa.pt/"
     },
     {
-     "id": "pt-instituto-superior-tecnico-fenix",
-     "naziv": "Plataforma de Ciências e Engenharia do Ambiente do Instituto Superior Técnico (IST-Ambiente)",
-     "web": "https://fenix.tecnico.ulisboa.pt/"
-    },
-    {
      "id": "pt-instituto-superior-tecnico-ibb",
      "naziv": "Instituto de Bioengenharia e Biociências (iBB)",
      "web": "https://ibb.tecnico.ulisboa.pt/"
@@ -3184,21 +2124,6 @@
      "id": "pt-instituto-superior-tecnico-idmec",
      "naziv": "Instituto de Engenharia Mecânica (idMEC)",
      "web": "https://www.idmec.tecnico.ulisboa.pt/"
-    },
-    {
-     "id": "pt-instituto-superior-tecnico-in3",
-     "naziv": "Centro de Estudos em Inovação, Tecnologia e Políticas de Desenvolvimento (IN+)",
-     "web": "http://in3.dem.ist.utl.pt/"
-    },
-    {
-     "id": "pt-instituto-superior-tecnico-inesc-mn",
-     "naziv": "Instituto de Engenharia de Sistemas e Computadores – Microsistemas e Nanotecnologias (INESC-MN)",
-     "web": "https://inesc-mn.pt/"
-    },
-    {
-     "id": "pt-instituto-superior-tecnico-inov",
-     "naziv": "Instituto de Engenharia de Sistemas e Computadores Inovação (INOV)",
-     "web": "https://inov.pt/"
     },
     {
      "id": "pt-instituto-superior-tecnico-ipfn",
@@ -3212,7 +2137,7 @@
     },
     {
      "id": "pt-instituto-superior-tecnico-maretec",
-     "naziv": "maretec website | Instituto Superior Técnico",
+     "naziv": "Instituto Superior Técnico",
      "web": "https://maretec.tecnico.ulisboa.pt/"
     },
     {
@@ -3255,56 +2180,8 @@
    ]
   },
   {
-   "id": "pt-centro-de-economia-e-financas",
-   "naziv": "Centro de Economia e Finanças",
-   "ror": "https://ror.org/03f5sek97",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-centro-de-economia-e-financas-sve",
-     "naziv": "Centro de Economia e Finanças",
-     "web": "https://cefup.fep.up.pt/"
-    }
-   ]
-  },
-  {
-   "id": "pt-conservatorio-de-musica-do-porto",
-   "naziv": "Conservatório de Música do Porto",
-   "ror": "https://ror.org/03fbewc07",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-conservatorio-de-musica-do-porto-sve",
-     "naziv": "Conservatório de Música do Porto",
-     "web": "http://www.conservatoriodemusicadoporto.pt/"
-    }
-   ]
-  },
-  {
-   "id": "pt-grupo-de-lasers-e-plasmas",
-   "naziv": "Grupo de Lasers e Plasmas",
-   "ror": "https://ror.org/03fjwmt07",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-grupo-de-lasers-e-plasmas-sve",
-     "naziv": "Grupo de Lasers e Plasmas",
-     "web": "https://golp.ist.utl.pt/"
-    }
-   ]
-  },
-  {
    "id": "pt-universidade-politecnica-de-tomar",
-   "naziv": "IPT",
+   "naziv": "Universidade Politécnica de Tomar",
    "ror": "https://ror.org/03gsfpp62",
    "jezici": [
     "pt",
@@ -3313,7 +2190,7 @@
    "sastavnice": [
     {
      "id": "pt-universidade-politecnica-de-tomar-sve",
-     "naziv": "IPT",
+     "naziv": "Universidade Politécnica de Tomar",
      "web": "https://www.ipt.pt/"
     }
    ]
@@ -3336,7 +2213,7 @@
   },
   {
    "id": "pt-uedp",
-   "naziv": "UEDP",
+   "naziv": "Universidade EDP",
    "ror": "https://ror.org/03hq50145",
    "jezici": [
     "pt",
@@ -3345,14 +2222,14 @@
    "sastavnice": [
     {
      "id": "pt-uedp-sve",
-     "naziv": "UEDP",
+     "naziv": "Universidade EDP",
      "web": "https://www.edp.com/"
     }
    ]
   },
   {
    "id": "pt-iseg",
-   "naziv": "ISEG",
+   "naziv": "ISEG - Instituto Superior de Economia e Gestão",
    "ror": "https://ror.org/03k2k6011",
    "jezici": [
     "pt",
@@ -3361,30 +2238,14 @@
    "sastavnice": [
     {
      "id": "pt-iseg-sve",
-     "naziv": "ISEG",
+     "naziv": "ISEG - Instituto Superior de Economia e Gestão",
      "web": "https://www.iseg.ulisboa.pt/"
     }
    ]
   },
   {
-   "id": "pt-centro-de-biologia-molecular-e-ambiental",
-   "naziv": "Centro de Biologia Molecular e Ambiental",
-   "ror": "https://ror.org/03m3btt24",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-centro-de-biologia-molecular-e-ambiental-sve",
-     "naziv": "Centro de Biologia Molecular e Ambiental",
-     "web": "https://cbma.uminho.pt/"
-    }
-   ]
-  },
-  {
    "id": "pt-iogp",
-   "naziv": "IOGP",
+   "naziv": "Instituto de Oftalmologia Dr Gama Pinto",
    "ror": "https://ror.org/03m8mwm20",
    "jezici": [
     "pt",
@@ -3393,29 +2254,8 @@
    "sastavnice": [
     {
      "id": "pt-iogp-sve",
-     "naziv": "IOGP",
+     "naziv": "Instituto de Oftalmologia Dr Gama Pinto",
      "web": "https://www.exercito.pt/"
-    }
-   ]
-  },
-  {
-   "id": "pt-cftc",
-   "naziv": "CFTC",
-   "ror": "https://ror.org/03nb7yk44",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-cftc-sve",
-     "naziv": "CFTC",
-     "web": "https://cftc.ciencias.ulisboa.pt/"
-    },
-    {
-     "id": "pt-cftc-fc",
-     "naziv": "Faculdade de Ciências",
-     "web": "http://www.fc.ul.pt/"
     }
    ]
   },
@@ -3437,21 +2277,6 @@
      "id": "pt-universidade-da-beira-interior-fcsaude",
      "naziv": "Faculdade de Ciências da Saúde",
      "web": "https://www.fcsaude.ubi.pt/"
-    },
-    {
-     "id": "pt-universidade-da-beira-interior-it",
-     "naziv": "IT-CV | Instituto de Telecomunicações Aceder",
-     "web": "https://www.it.ubi.pt/"
-    },
-    {
-     "id": "pt-universidade-da-beira-interior-praxis",
-     "naziv": "PRAXIS | Centro de Filosofia, Política e Cultura",
-     "web": "https://www.praxis.ubi.pt/"
-    },
-    {
-     "id": "pt-universidade-da-beira-interior-ubibliorum",
-     "naziv": "uBibliorum | Coleção do IT-UBI | Instituto de Telecomunicações",
-     "web": "https://ubibliorum.ubi.pt/"
     }
    ]
   },
@@ -3468,38 +2293,6 @@
      "id": "pt-nova-school-of-business-and-economics-sve",
      "naziv": "NOVA School of Business and Economics",
      "web": "https://www.novasbe.unl.pt/"
-    }
-   ]
-  },
-  {
-   "id": "pt-centro-de-engenharia-mecanica-e-sustentabilidade-de-recursos",
-   "naziv": "Centro de Engenharia Mecânica e Sustentabilidade de Recursos",
-   "ror": "https://ror.org/03pecxr41",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-centro-de-engenharia-mecanica-e-sustentabilidade-de-recursos-sve",
-     "naziv": "Centro de Engenharia Mecânica e Sustentabilidade de Recursos",
-     "web": "https://www.metrics.com.pt/"
-    }
-   ]
-  },
-  {
-   "id": "pt-gecad",
-   "naziv": "GECAD",
-   "ror": "https://ror.org/03pkh6520",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-gecad-sve",
-     "naziv": "GECAD",
-     "web": "https://www.gecad.isep.ipp.pt/"
     }
    ]
   },
@@ -3521,22 +2314,12 @@
      "id": "pt-universidade-de-tras-os-montes-e-alto-douro-bioisi",
      "naziv": "Instituto de Biossistemas e Ciências Integrativas (BioISI)",
      "web": "http://bioisi.pt/"
-    },
-    {
-     "id": "pt-universidade-de-tras-os-montes-e-alto-douro-cetrad",
-     "naziv": "Centro de Estudos Transdisciplinares para o Desenvolvimento",
-     "web": "https://cetrad.utad.pt/"
-    },
-    {
-     "id": "pt-universidade-de-tras-os-montes-e-alto-douro-pml",
-     "naziv": "Centro de Estudos em Letras",
-     "web": "https://pml.cel.utad.pt/"
     }
    ]
   },
   {
    "id": "pt-esmae",
-   "naziv": "ESMAE",
+   "naziv": "Escola Superior de Música e das Artes do Espectáculo",
    "ror": "https://ror.org/03rvzaf62",
    "jezici": [
     "pt",
@@ -3545,14 +2328,14 @@
    "sastavnice": [
     {
      "id": "pt-esmae-sve",
-     "naziv": "ESMAE",
+     "naziv": "Escola Superior de Música e das Artes do Espectáculo",
      "web": "https://www.esmae.ipp.pt/"
     }
    ]
   },
   {
    "id": "pt-eana",
-   "naziv": "EANA",
+   "naziv": "Escola de Artes do Norte Alentejano",
    "ror": "https://ror.org/03tsa2x69",
    "jezici": [
     "pt",
@@ -3561,7 +2344,7 @@
    "sastavnice": [
     {
      "id": "pt-eana-sve",
-     "naziv": "EANA",
+     "naziv": "Escola de Artes do Norte Alentejano",
      "web": "https://www.eanap.com.pt/"
     }
    ]
@@ -3583,34 +2366,8 @@
    ]
   },
   {
-   "id": "pt-centro-de-inovacao-em-tecnologias-e-cuidados-de-saude",
-   "naziv": "Centro de Inovação em Tecnologias e Cuidados de Saúde",
-   "ror": "https://ror.org/03vsh1a40",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-centro-de-inovacao-em-tecnologias-e-cuidados-de-saude-sve",
-     "naziv": "Centro de Inovação em Tecnologias e Cuidados de Saúde",
-     "web": "https://www.ipleiria.pt/"
-    },
-    {
-     "id": "pt-centro-de-inovacao-em-tecnologias-e-cuidados-de-saude-diaaberto",
-     "naziv": "ESTG Escola de Tecnologia e Gestão Campus 2 . Leiria",
-     "web": "https://diaaberto.ipleiria.pt/"
-    },
-    {
-     "id": "pt-centro-de-inovacao-em-tecnologias-e-cuidados-de-saude-intranet",
-     "naziv": "ESAD.CR Escola de Artes e Design Campus 3 . Caldas da Rainha",
-     "web": "https://intranet.ipleiria.pt/"
-    }
-   ]
-  },
-  {
    "id": "pt-instituto-politecnico-de-viana-do-castelo",
-   "naziv": "Instituto Politécnico de Viana do Castelo",
+   "naziv": "Universidade Politécnica de Viana do Castelo",
    "ror": "https://ror.org/03w6kry90",
    "jezici": [
     "pt",
@@ -3620,14 +2377,14 @@
    "sastavnice": [
     {
      "id": "pt-instituto-politecnico-de-viana-do-castelo-sve",
-     "naziv": "Instituto Politécnico de Viana do Castelo",
+     "naziv": "Universidade Politécnica de Viana do Castelo",
      "web": "https://www.ipvc.pt/"
     }
    ]
   },
   {
    "id": "pt-etic",
-   "naziv": "ETIC",
+   "naziv": "Escola de Tecnologias Inovação e Criação",
    "ror": "https://ror.org/040gmwg54",
    "jezici": [
     "pt",
@@ -3636,7 +2393,7 @@
    "sastavnice": [
     {
      "id": "pt-etic-sve",
-     "naziv": "ETIC",
+     "naziv": "Escola de Tecnologias Inovação e Criação",
      "web": "https://www.etic.pt/"
     }
    ]
@@ -3654,38 +2411,6 @@
      "id": "pt-games-interaction-and-learning-technologies-sve",
      "naziv": "Games Interaction and Learning Technologies",
      "web": "https://gilt.isep.ipp.pt/"
-    }
-   ]
-  },
-  {
-   "id": "pt-centro-de-formacao-crista",
-   "naziv": "CFC",
-   "ror": "https://ror.org/040zdp973",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-centro-de-formacao-crista-sve",
-     "naziv": "CFC",
-     "web": "https://sites.google.com/"
-    }
-   ]
-  },
-  {
-   "id": "pt-centro-de-ciencia-e-tecnologia-textil",
-   "naziv": "Centro de Ciência e Tecnologia Têxtil",
-   "ror": "https://ror.org/0423jr945",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-centro-de-ciencia-e-tecnologia-textil-sve",
-     "naziv": "Centro de Ciência e Tecnologia Têxtil",
-     "web": "https://2c2t.uminho.pt/"
     }
    ]
   },
@@ -3753,7 +2478,7 @@
   },
   {
    "id": "pt-esscvp-alto-tamega",
-   "naziv": "ESSCVP-Alto Tâmega",
+   "naziv": "Escola Superior de Saúde Cruz Vermelha Portuguesa - Alto Tâmega",
    "ror": "https://ror.org/042x68w22",
    "jezici": [
     "pt",
@@ -3762,14 +2487,14 @@
    "sastavnice": [
     {
      "id": "pt-esscvp-alto-tamega-sve",
-     "naziv": "ESSCVP-Alto Tâmega",
+     "naziv": "Escola Superior de Saúde Cruz Vermelha Portuguesa - Alto Tâmega",
      "web": "https://www.esscvpaltotamega.pt/"
     }
    ]
   },
   {
    "id": "pt-esad-idea",
-   "naziv": "ESAD IDEA",
+   "naziv": "Escola Superior de Artes e Design Associação para a Promoção da Investigação em Design e Arte",
    "ror": "https://ror.org/0435w9661",
    "jezici": [
     "pt",
@@ -3778,14 +2503,14 @@
    "sastavnice": [
     {
      "id": "pt-esad-idea-sve",
-     "naziv": "ESAD IDEA",
+     "naziv": "Escola Superior de Artes e Design Associação para a Promoção da Investigação em Design e Arte",
      "web": "https://www.esadidea.pt/"
     }
    ]
   },
   {
    "id": "pt-u-porto",
-   "naziv": "U.Porto",
+   "naziv": "Universidade do Porto",
    "ror": "https://ror.org/043pwc612",
    "jezici": [
     "pt",
@@ -3793,14 +2518,69 @@
    ],
    "sastavnice": [
     {
-     "id": "pt-u-porto-cij",
-     "naziv": "Faculdade de Direito da U.Porto",
-     "web": "https://cij.up.pt/"
+     "id": "pt-u-porto-sve",
+     "naziv": "Universidade do Porto",
+     "web": "https://www.up.pt/"
     },
     {
-     "id": "pt-u-porto-noticias",
-     "naziv": "Faculdades de Direito e Medicina da U.Porto organizam Conferência Luso-Brasileira sobre Bioética e Direitos Humanos",
-     "web": "https://noticias.up.pt/"
+     "id": "pt-u-porto-arq",
+     "naziv": "Faculty of Architecture",
+     "web": "https://www.arq.up.pt/"
+    },
+    {
+     "id": "pt-u-porto-fade",
+     "naziv": "Faculty of Sport",
+     "web": "https://www.fade.up.pt/"
+    },
+    {
+     "id": "pt-u-porto-fba",
+     "naziv": "Faculty of Fine Arts",
+     "web": "https://www.fba.up.pt/"
+    },
+    {
+     "id": "pt-u-porto-fc",
+     "naziv": "Faculdade de Ciências",
+     "web": "https://www.fc.up.pt/"
+    },
+    {
+     "id": "pt-u-porto-fcna",
+     "naziv": "Faculty of Nutrition and Food Sciences",
+     "web": "https://www.fcna.up.pt/"
+    },
+    {
+     "id": "pt-u-porto-fe",
+     "naziv": "Faculty of Engineering",
+     "web": "https://www.fe.up.pt/"
+    },
+    {
+     "id": "pt-u-porto-ff",
+     "naziv": "Faculty of Pharmacy",
+     "web": "https://www.ff.up.pt/"
+    },
+    {
+     "id": "pt-u-porto-fmd",
+     "naziv": "Faculty of Dental Medicine",
+     "web": "https://www.fmd.up.pt/"
+    },
+    {
+     "id": "pt-u-porto-fpce",
+     "naziv": "Faculty of Psychology and Education Science",
+     "web": "https://www.fpce.up.pt/"
+    },
+    {
+     "id": "pt-u-porto-icbas",
+     "naziv": "School of Medicine and Biomedical Sciences",
+     "web": "https://www.icbas.up.pt/"
+    },
+    {
+     "id": "pt-u-porto-letras",
+     "naziv": "Faculty of Arts and Humanities",
+     "web": "https://www.letras.up.pt/"
+    },
+    {
+     "id": "pt-u-porto-med",
+     "naziv": "Faculty of Medicine",
+     "web": "https://www.med.up.pt/"
     }
    ]
   },
@@ -3822,7 +2602,7 @@
   },
   {
    "id": "pt-ipca",
-   "naziv": "IPCA",
+   "naziv": "Universidade Politécnica do Cávado e do Ave",
    "ror": "https://ror.org/0448qsq10",
    "jezici": [
     "pt",
@@ -3832,25 +2612,8 @@
    "sastavnice": [
     {
      "id": "pt-ipca-sve",
-     "naziv": "IPCA",
+     "naziv": "Universidade Politécnica do Cávado e do Ave",
      "web": "https://ipca.pt/"
-    }
-   ]
-  },
-  {
-   "id": "pt-centro-de-quimica-de-evora",
-   "naziv": "CQE",
-   "ror": "https://ror.org/044zx7719",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "zapreka": "mreža: ENOTFOUND",
-   "sastavnice": [
-    {
-     "id": "pt-centro-de-quimica-de-evora-sve",
-     "naziv": "CQE",
-     "web": "https://www.cqe.uevora.pt/"
     }
    ]
   },
@@ -3906,7 +2669,7 @@
   },
   {
    "id": "pt-academia-de-linguas-da-madeira",
-   "naziv": "ALM",
+   "naziv": "Academia de Línguas da Madeira",
    "ror": "https://ror.org/048xj2376",
    "jezici": [
     "pt",
@@ -3915,14 +2678,14 @@
    "sastavnice": [
     {
      "id": "pt-academia-de-linguas-da-madeira-sve",
-     "naziv": "ALM",
+     "naziv": "Academia de Línguas da Madeira",
      "web": "https://alm-madeira.com/"
     }
    ]
   },
   {
    "id": "pt-universidade-tecnica-do-porto",
-   "naziv": "IPP",
+   "naziv": "Universidade Técnica do Porto",
    "ror": "https://ror.org/04988re48",
    "jezici": [
     "pt",
@@ -3932,14 +2695,14 @@
    "sastavnice": [
     {
      "id": "pt-universidade-tecnica-do-porto-sve",
-     "naziv": "IPP",
+     "naziv": "Universidade Técnica do Porto",
      "web": "https://www.utporto.pt/"
     }
    ]
   },
   {
    "id": "pt-academia-das-ciencias-de-lisboa",
-   "naziv": "ACL",
+   "naziv": "Academia das Ciências de Lisboa",
    "ror": "https://ror.org/04a7p1d16",
    "jezici": [
     "pt",
@@ -3948,7 +2711,7 @@
    "sastavnice": [
     {
      "id": "pt-academia-das-ciencias-de-lisboa-sve",
-     "naziv": "ACL",
+     "naziv": "Academia das Ciências de Lisboa",
      "web": "https://www.acad-ciencias.pt/"
     }
    ]
@@ -4035,7 +2798,7 @@
   },
   {
    "id": "pt-instituto-politecnico-de-lisboa",
-   "naziv": "Instituto Politécnico de Lisboa",
+   "naziv": "Universidade Politécnica de Lisboa",
    "ror": "https://ror.org/04ea70f07",
    "jezici": [
     "pt",
@@ -4044,13 +2807,8 @@
    "sastavnice": [
     {
      "id": "pt-instituto-politecnico-de-lisboa-sve",
-     "naziv": "Instituto Politécnico de Lisboa",
+     "naziv": "Universidade Politécnica de Lisboa",
      "web": "https://www.ipl.pt/"
-    },
-    {
-     "id": "pt-instituto-politecnico-de-lisboa-ceec",
-     "naziv": "CEEC - Centro de Estudos de Engenharia Civil",
-     "web": "https://ceec.isel.ipl.pt/"
     },
     {
      "id": "pt-instituto-politecnico-de-lisboa-escs",
@@ -4081,11 +2839,6 @@
      "id": "pt-instituto-politecnico-de-lisboa-estc",
      "naziv": "Escola Superior de Teatro e Cinema",
      "web": "https://www.estc.ipl.pt/"
-    },
-    {
-     "id": "pt-instituto-politecnico-de-lisboa-estesl",
-     "naziv": "Homepage | Escola Superior de Saúde de Lisboa",
-     "web": "https://www.essl.upl.pt/"
     },
     {
      "id": "pt-instituto-politecnico-de-lisboa-iscal",
@@ -4129,7 +2882,7 @@
   },
   {
    "id": "pt-labcomifp",
-   "naziv": "LabComIFP",
+   "naziv": "LabComIFP - Comunicação Filosofia e Humanidades",
    "ror": "https://ror.org/04ggnw234",
    "jezici": [
     "pt",
@@ -4138,14 +2891,14 @@
    "sastavnice": [
     {
      "id": "pt-labcomifp-sve",
-     "naziv": "LabComIFP",
+     "naziv": "LabComIFP - Comunicação Filosofia e Humanidades",
      "web": "https://labcom.ubi.pt/"
     }
    ]
   },
   {
    "id": "pt-uc-cineicc",
-   "naziv": "UC CINEICC",
+   "naziv": "Universidade de Coimbra Centro de Investigação em Neuropsicologia e Intervenção Cognitivo-Comportamental",
    "ror": "https://ror.org/04gq7sp95",
    "jezici": [
     "pt",
@@ -4155,7 +2908,7 @@
    "sastavnice": [
     {
      "id": "pt-uc-cineicc-sve",
-     "naziv": "UC CINEICC",
+     "naziv": "Universidade de Coimbra Centro de Investigação em Neuropsicologia e Intervenção Cognitivo-Comportamental",
      "web": "https://cineicc.uc.pt/"
     }
    ]
@@ -4227,22 +2980,6 @@
    ]
   },
   {
-   "id": "pt-centro-de-psicologia",
-   "naziv": "Centro de Psicologia",
-   "ror": "https://ror.org/04jp0me91",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-centro-de-psicologia-sve",
-     "naziv": "Centro de Psicologia",
-     "web": "https://cpup.fpce.up.pt/"
-    }
-   ]
-  },
-  {
    "id": "pt-instituto-superior-politecnico-gaya",
    "naziv": "Instituto Superior Politécnico Gaya",
    "ror": "https://ror.org/04k26n974",
@@ -4255,11 +2992,6 @@
      "id": "pt-instituto-superior-politecnico-gaya-sve",
      "naziv": "Instituto Superior Politécnico Gaya",
      "web": "https://ispgaya.pt/"
-    },
-    {
-     "id": "pt-instituto-superior-politecnico-gaya-inforestudante",
-     "naziv": "InforEstudante - Instituto Superior Politécnico Gaya (ISPGAYA)",
-     "web": "https://inforestudante.ispgaya.pt/"
     }
    ]
   },
@@ -4281,7 +3013,7 @@
   },
   {
    "id": "pt-cooperativa-de-ensino-universitario-crl",
-   "naziv": "CEU",
+   "naziv": "Cooperativa de Ensino Universitário CRL",
    "ror": "https://ror.org/04m9s0y85",
    "jezici": [
     "pt",
@@ -4291,14 +3023,14 @@
    "sastavnice": [
     {
      "id": "pt-cooperativa-de-ensino-universitario-crl-sve",
-     "naziv": "CEU",
+     "naziv": "Cooperativa de Ensino Universitário CRL",
      "web": "https://grupoceu.pt/"
     }
    ]
   },
   {
    "id": "pt-escola-de-moda-do-porto",
-   "naziv": "EMP",
+   "naziv": "Escola de Moda do Porto",
    "ror": "https://ror.org/04mnzd349",
    "jezici": [
     "pt",
@@ -4307,7 +3039,7 @@
    "sastavnice": [
     {
      "id": "pt-escola-de-moda-do-porto-sve",
-     "naziv": "EMP",
+     "naziv": "Escola de Moda do Porto",
      "web": "https://emp.pt/"
     }
    ]
@@ -4325,11 +3057,6 @@
      "id": "pt-escola-superior-de-artes-e-design-sve",
      "naziv": "Escola Superior de Artes e Design",
      "web": "https://www.esad.pt/"
-    },
-    {
-     "id": "pt-escola-superior-de-artes-e-design-inforestudante",
-     "naziv": "InforEstudante - Escola Superior de Artes e Design",
-     "web": "https://inforestudante.esad.pt/"
     }
    ]
   },
@@ -4382,24 +3109,8 @@
    ]
   },
   {
-   "id": "pt-cebe",
-   "naziv": "CEBE",
-   "ror": "https://ror.org/04rnk9665",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-cebe-sve",
-     "naziv": "CEBE",
-     "web": "https://www.clsbe.lisboa.ucp.pt/"
-    }
-   ]
-  },
-  {
    "id": "pt-ie-ulisboa",
-   "naziv": "IE-ULisboa",
+   "naziv": "Instituto de Educação da Universidade de Lisboa",
    "ror": "https://ror.org/04rs3t968",
    "jezici": [
     "pt",
@@ -4408,77 +3119,8 @@
    "sastavnice": [
     {
      "id": "pt-ie-ulisboa-sve",
-     "naziv": "IE-ULisboa",
+     "naziv": "Instituto de Educação da Universidade de Lisboa",
      "web": "https://www.ie.ulisboa.pt/"
-    }
-   ]
-  },
-  {
-   "id": "pt-centro-interdisciplinar-de-desenvolvimento-e-investigacao-em",
-   "naziv": "Centro Interdisciplinar de Desenvolvimento e Investigação em Ambiente Gestão Aplicada e Espaço",
-   "ror": "https://ror.org/04shvqs44",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-centro-interdisciplinar-de-desenvolvimento-e-investigacao-em-sve",
-     "naziv": "Centro Interdisciplinar de Desenvolvimento e Investigação em Ambiente Gestão Aplicada e Espaço",
-     "web": "https://aero.ulusofona.pt/"
-    }
-   ]
-  },
-  {
-   "id": "pt-oaup",
-   "naziv": "OAUP",
-   "ror": "https://ror.org/04v812296",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-oaup-sve",
-     "naziv": "OAUP",
-     "web": "https://oa.fc.up.pt/"
-    }
-   ]
-  },
-  {
-   "id": "pt-lab2pt",
-   "naziv": "LAB2PT",
-   "ror": "https://ror.org/04w01dm88",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-lab2pt-sve",
-     "naziv": "LAB2PT",
-     "web": "https://lab2pt.net/"
-    },
-    {
-     "id": "pt-lab2pt-wp",
-     "naziv": "Escola de Verão Luso-Brasileira sobre Cultura Material e Educação Patrimonial",
-     "web": "https://wp.lab2pt.net/"
-    }
-   ]
-  },
-  {
-   "id": "pt-escola-secundaria-quinta-do-marques",
-   "naziv": "Escola Secundária Quinta do Marquês",
-   "ror": "https://ror.org/04wfc2h84",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-escola-secundaria-quinta-do-marques-sve",
-     "naziv": "Escola Secundária Quinta do Marquês",
-     "web": "http://www.esqm.pt/"
     }
    ]
   },
@@ -4500,7 +3142,7 @@
   },
   {
    "id": "pt-ib-s",
-   "naziv": "IB-S",
+   "naziv": "Instituto de Ciência e Inovação para a Bio-Sustentabilidade",
    "ror": "https://ror.org/04xhqj302",
    "jezici": [
     "pt",
@@ -4510,63 +3152,14 @@
    "sastavnice": [
     {
      "id": "pt-ib-s-sve",
-     "naziv": "IB-S",
+     "naziv": "Instituto de Ciência e Inovação para a Bio-Sustentabilidade",
      "web": "https://ib-s.uminho.pt/"
     }
    ]
   },
   {
-   "id": "pt-centro-de-quimica-de-coimbra",
-   "naziv": "CCC",
-   "ror": "https://ror.org/04xpv6e64",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-centro-de-quimica-de-coimbra-sve",
-     "naziv": "CCC",
-     "web": "https://cqc.uc.pt/"
-    }
-   ]
-  },
-  {
-   "id": "pt-centro-de-ciencias-matematicas",
-   "naziv": "CCM",
-   "ror": "https://ror.org/04ycf0k71",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "zapreka": "mreža: ENOTFOUND",
-   "sastavnice": [
-    {
-     "id": "pt-centro-de-ciencias-matematicas-sve",
-     "naziv": "CCM",
-     "web": "https://ccm.uma.pt/"
-    }
-   ]
-  },
-  {
-   "id": "pt-centro-de-tecnologia-da-linguagem-humana-e-bioinformatica",
-   "naziv": "Centro de Tecnologia da Linguagem Humana e Bioinformática",
-   "ror": "https://ror.org/0525jbb43",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-centro-de-tecnologia-da-linguagem-humana-e-bioinformatica-sve",
-     "naziv": "Centro de Tecnologia da Linguagem Humana e Bioinformática",
-     "web": "https://hultig.ubi.pt/"
-    }
-   ]
-  },
-  {
    "id": "pt-instituto-militar-dos-pupilos-do-exercito",
-   "naziv": "Instituto Militar dos Pupilos do Exército",
+   "naziv": "Instituto dos Pupilos do Exército",
    "ror": "https://ror.org/05368pf49",
    "jezici": [
     "pt",
@@ -4576,41 +3169,8 @@
    "sastavnice": [
     {
      "id": "pt-instituto-militar-dos-pupilos-do-exercito-sve",
-     "naziv": "Instituto Militar dos Pupilos do Exército",
+     "naziv": "Instituto dos Pupilos do Exército",
      "web": "https://pupilos.eu/"
-    }
-   ]
-  },
-  {
-   "id": "pt-instituto-politecnico-de-braganca-laboratorio-associado-para",
-   "naziv": "Instituto Politécnico de Bragança Laboratório Associado para a Sustentabilidade e Tecnologia em Regiões do Interior",
-   "ror": "https://ror.org/0553mez82",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-instituto-politecnico-de-braganca-laboratorio-associado-para-sve",
-     "naziv": "Instituto Politécnico de Bragança Laboratório Associado para a Sustentabilidade e Tecnologia em Regiões do Interior",
-     "web": "https://sustec.ipb.pt/"
-    }
-   ]
-  },
-  {
-   "id": "pt-escola-secundaria-de-loule",
-   "naziv": "Escola Secundária de Loulé",
-   "ror": "https://ror.org/058wdq771",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "zapreka": "mreža: ENOTFOUND",
-   "sastavnice": [
-    {
-     "id": "pt-escola-secundaria-de-loule-sve",
-     "naziv": "Escola Secundária de Loulé",
-     "web": "https://escolasecundarialoule.pt/"
     }
    ]
   },
@@ -4631,24 +3191,8 @@
    ]
   },
   {
-   "id": "pt-clul",
-   "naziv": "CLUL",
-   "ror": "https://ror.org/05afnvy09",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-clul-sve",
-     "naziv": "CLUL",
-     "web": "https://www.clul.ulisboa.pt/"
-    }
-   ]
-  },
-  {
    "id": "pt-eacmcgb",
-   "naziv": "EACMCGB",
+   "naziv": "Escola Artística do Conservatório de Música Calouste Gulbenkian de Braga",
    "ror": "https://ror.org/05bd5qd97",
    "jezici": [
     "pt",
@@ -4657,24 +3201,8 @@
    "sastavnice": [
     {
      "id": "pt-eacmcgb-sve",
-     "naziv": "EACMCGB",
+     "naziv": "Escola Artística do Conservatório de Música Calouste Gulbenkian de Braga",
      "web": "https://conservatoriodebraga.pt/"
-    }
-   ]
-  },
-  {
-   "id": "pt-cful",
-   "naziv": "CFUL",
-   "ror": "https://ror.org/05dx9nr48",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-cful-sve",
-     "naziv": "CFUL",
-     "web": "https://cful.letras.ulisboa.pt/"
     }
    ]
   },
@@ -4708,17 +3236,12 @@
      "id": "pt-instituto-superior-de-administracao-e-gestao-sve",
      "naziv": "Instituto Superior de Administração e Gestão",
      "web": "https://www.isag.pt/"
-    },
-    {
-     "id": "pt-instituto-superior-de-administracao-e-gestao-inforestudante",
-     "naziv": "InforEstudante - Instituto Superior de Administração e Gestão",
-     "web": "https://inforestudante.isag.pt/"
     }
    ]
   },
   {
    "id": "pt-colaboratorio-para-as-geociencias",
-   "naziv": "C4G",
+   "naziv": "Colaboratório para as Geociências",
    "ror": "https://ror.org/05ft4db12",
    "jezici": [
     "pt",
@@ -4727,14 +3250,14 @@
    "sastavnice": [
     {
      "id": "pt-colaboratorio-para-as-geociencias-sve",
-     "naziv": "C4G",
+     "naziv": "Colaboratório para as Geociências",
      "web": "https://www.c4g-pt.eu/"
     }
    ]
   },
   {
    "id": "pt-universidade-fernando-pessoa-universidade-virtual",
-   "naziv": "UV",
+   "naziv": "Universidade Fernando Pessoa Universidade Virtual",
    "ror": "https://ror.org/05gcc7w19",
    "jezici": [
     "pt",
@@ -4744,7 +3267,7 @@
    "sastavnice": [
     {
      "id": "pt-universidade-fernando-pessoa-universidade-virtual-sve",
-     "naziv": "UV",
+     "naziv": "Universidade Fernando Pessoa Universidade Virtual",
      "web": "https://www.ufpuv.com/"
     }
    ]
@@ -4778,22 +3301,6 @@
      "id": "pt-international-house-torres-vedras-lisbon-sve",
      "naziv": "International House Torres Vedras | Lisbon",
      "web": "https://ihtorresvedras.com/"
-    }
-   ]
-  },
-  {
-   "id": "pt-centro-de-quimica-estrutural",
-   "naziv": "CQE",
-   "ror": "https://ror.org/05hqp1023",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-centro-de-quimica-estrutural-sve",
-     "naziv": "CQE",
-     "web": "https://cqe.tecnico.ulisboa.pt/"
     }
    ]
   },
@@ -4847,24 +3354,8 @@
    ]
   },
   {
-   "id": "pt-graq",
-   "naziv": "GRAQ",
-   "ror": "https://ror.org/05nn56080",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-graq-sve",
-     "naziv": "GRAQ",
-     "web": "https://www.graq.isep.ipp.pt/"
-    }
-   ]
-  },
-  {
    "id": "pt-estg-p-porto",
-   "naziv": "ESTG-P.PORTO",
+   "naziv": "Escola Superior de Tecnologia e Gestão - Universidade Técnica do Porto",
    "ror": "https://ror.org/05nx14188",
    "jezici": [
     "pt",
@@ -4873,7 +3364,7 @@
    "sastavnice": [
     {
      "id": "pt-estg-p-porto-sve",
-     "naziv": "ESTG-P.PORTO",
+     "naziv": "Escola Superior de Tecnologia e Gestão - Universidade Técnica do Porto",
      "web": "https://www.estg.ipp.pt/"
     }
    ]
@@ -4912,7 +3403,7 @@
   },
   {
    "id": "pt-academia-clinica-espregueira",
-   "naziv": "ACE",
+   "naziv": "Academia Clínica Espregueira",
    "ror": "https://ror.org/05qhz9f36",
    "jezici": [
     "pt",
@@ -4922,7 +3413,7 @@
    "sastavnice": [
     {
      "id": "pt-academia-clinica-espregueira-sve",
-     "naziv": "ACE",
+     "naziv": "Academia Clínica Espregueira",
      "web": "https://www.academiaclinicadragao.com/"
     }
    ]
@@ -4944,25 +3435,8 @@
    ]
   },
   {
-   "id": "pt-agrupamento-de-escolas-de-caldas-de-vizela",
-   "naziv": "Agrupamento de Escolas de Caldas de Vizela",
-   "ror": "https://ror.org/05tmezz59",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "zapreka": "mreža: ENOTFOUND",
-   "sastavnice": [
-    {
-     "id": "pt-agrupamento-de-escolas-de-caldas-de-vizela-sve",
-     "naziv": "Agrupamento de Escolas de Caldas de Vizela",
-     "web": "https://www.aevizela.edu.pt/"
-    }
-   ]
-  },
-  {
    "id": "pt-instituto-do-vinho-do-porto",
-   "naziv": "Instituto do Vinho do Porto",
+   "naziv": "Instituto dos Vinhos do Douro e Porto",
    "ror": "https://ror.org/05v384f19",
    "jezici": [
     "pt",
@@ -4971,7 +3445,7 @@
    "sastavnice": [
     {
      "id": "pt-instituto-do-vinho-do-porto-sve",
-     "naziv": "Instituto do Vinho do Porto",
+     "naziv": "Instituto dos Vinhos do Douro e Porto",
      "web": "https://www.ivdp.pt/"
     }
    ]
@@ -4994,7 +3468,7 @@
   },
   {
    "id": "pt-universidade-politecnica-de-portalegre",
-   "naziv": "IPP",
+   "naziv": "Universidade Politécnica de Portalegre",
    "ror": "https://ror.org/05vnksv67",
    "jezici": [
     "pt",
@@ -5003,7 +3477,7 @@
    "sastavnice": [
     {
      "id": "pt-universidade-politecnica-de-portalegre-sve",
-     "naziv": "IPP",
+     "naziv": "Universidade Politécnica de Portalegre",
      "web": "https://ipportalegre.pt/"
     },
     {
@@ -5025,38 +3499,6 @@
      "id": "pt-universidade-politecnica-de-portalegre-estgd",
      "naziv": "Escola Superior de Tecnologia, Gestão e Design",
      "web": "https://estgd.ipportalegre.pt/"
-    }
-   ]
-  },
-  {
-   "id": "pt-observare",
-   "naziv": "OBSERVARE",
-   "ror": "https://ror.org/05w0yf696",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-observare-sve",
-     "naziv": "OBSERVARE",
-     "web": "https://observare.autonoma.pt/"
-    }
-   ]
-  },
-  {
-   "id": "pt-centro-algoritmi",
-   "naziv": "Centro ALGORITMI",
-   "ror": "https://ror.org/05w8p0566",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-centro-algoritmi-sve",
-     "naziv": "Centro ALGORITMI",
-     "web": "https://algoritmi.uminho.pt/"
     }
    ]
   },
@@ -5110,11 +3552,6 @@
      "id": "pt-universidade-lusofona-cead",
      "naziv": "Faculdade de Direito e Ciência Política",
      "web": "https://cead.ulusofona.pt/"
-    },
-    {
-     "id": "pt-universidade-lusofona-ceied",
-     "naziv": "CEIED - Centro de Estudos Interdisciplinares em Educação e Desenvolvimento",
-     "web": "https://www.ceied.ulusofona.pt/"
     },
     {
      "id": "pt-universidade-lusofona-dcc",
@@ -5181,22 +3618,6 @@
      "id": "pt-fun-languages-sve",
      "naziv": "Fun Languages",
      "web": "https://funlanguagesviseu.pt/"
-    }
-   ]
-  },
-  {
-   "id": "pt-ergolab",
-   "naziv": "ERGOLAB",
-   "ror": "https://ror.org/05y50ps96",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "pt-ergolab-sve",
-     "naziv": "ERGOLAB",
-     "web": "https://ergolab.fmh.ulisboa.pt/"
     }
    ]
   }

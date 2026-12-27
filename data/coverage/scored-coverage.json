@@ -4601,6 +4601,2376 @@
       "lastVerified": "2026-12-20"
     },
     {
+      "profileId": "in-alliance-university-sve-doktorski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-annamalai-university-faculty-of-agriculture-department-of-entomology",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-bharatiya-vidya-bhavan-s-sardar-patel-college-of-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-bharatiya-vidya-bhavan-s-sardar-patel-college-of-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-bharatiya-vidya-bhavan-s-sardar-patel-college-of-zavrsni",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-bir-tikendrajit-university-sve-doktorski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-blde-deemed-to-be-university-sve-doktorski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-centurion-university-of-technology-and-management-sve-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-chandigarh-university-sve-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-chandigarh-university-unnao-sve-doktorski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-charotar-university-of-science-and-technology-sve-doktorski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-chettinad-academy-of-research-and-education-admission-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-chettinad-academy-of-research-and-education-sve-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-chettinad-academy-of-research-and-education-sve-md-ms",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-chitkara-university-sve-m-e-fellowship-program",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-christ-deemed-to-be-university-saints-doktorski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-christ-deemed-to-be-university-sve-disertacije-po-stilu-apa",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-christ-deemed-to-be-university-sve-doktorski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-cmr-university-sve-doktorski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-coep-sve-doktorski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-davangere-university-sve-b-a-bsw-bva",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-deccan-college-sve-m-a-in-a-i-h-c-archaeology-linguistics-and-sanskrit-lexicography",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-dibrugarh-university-sve-b-a-i-b-sc-honours-dissertation-project-work-dse",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-dit-university-erp-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-dit-university-erp-doktorski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-dit-university-erp-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-dit-university-sve-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-dit-university-sve-doktorski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-dit-university-sve-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-doon-university-sve-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-dr-m-g-r-educational-and-research-institute-law-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-dr-m-g-r-educational-and-research-institute-law-doktorski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-dr-m-g-r-educational-and-research-institute-sve-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-dr-m-g-r-educational-and-research-institute-sve-doktorski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-dr-subhash-university-sve-doktorski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-garden-city-university-sve-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-gcoen-sve-b-tech",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 3,
+      "advisory": 1,
+      "ratio": 0.6666666666666666,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-glocal-university-glocalayurvedacollege-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 4,
+      "advisory": 1,
+      "ratio": 0.75,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-glocal-university-sve-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 4,
+      "advisory": 1,
+      "ratio": 0.75,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-i-k-gujral-punjab-technical-university-sve-m-tech-m-pharmacy-m-sc",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-iihmr-sve-pgdm-hospital-health-management",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-iit-bombay-sve-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-iit-bombay-sve-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-iit-bombay-sve-zavrsni",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-indian-institute-of-public-health-gandhinagar-sve-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 4,
+      "advisory": 1,
+      "ratio": 0.75,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-indian-institute-of-science-education-and-research-doktorski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-indian-institute-of-technology-kanpur-sve-diplomski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-indian-institute-of-technology-kanpur-sve-doktorski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-indian-institute-of-technology-patna-sve-doktorski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-itm-university-gurgaon-schoolofbusiness-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-itm-university-gurgaon-sve-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-itm-university-sve-doktorski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-j-c-bose-university-of-science-technology-ymca-sve-m-tech-department-of-mechanical-engineering",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-jagannath-university-jaipur-sve-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-jorhat-engineering-college-sve-b-e-mechanical-engineering",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-kannur-university-journal-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-kannur-university-sve-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-kerala-veterinary-and-animal-sciences-university-sve-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-kerala-veterinary-and-animal-sciences-university-sve-doktorski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-madras-university-sve-doktorski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-mahatma-gandhi-central-university-sve-m-tech-cse",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-maims-sve-ballb",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-manav-rachna-university-sve-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-mangalayatan-university-sve-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-manipal-university-jaipur-sve-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-nalanda-international-university-sve-shs-ma-programme",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-national-institute-of-technical-teachers-training-and-me-electronics-and-communication-engineering",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-national-institute-of-technology-silchar-sve-diplomski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-national-institute-of-technology-silchar-sve-doktorski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-national-institute-of-technology-surat-sve-b-tech-mechanical-engineering",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-national-institute-of-technology-tiruchirappalli-sve-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-national-institute-of-technology-tiruchirappalli-sve-doktorski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-national-institute-of-technology-tiruchirappalli-sve-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-neotia-university-sve-doktorski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-niet-2-sve-m-tech",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-nit-hamirpur-sve-b-tech-b-arch",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-noida-international-university-sve-doktorski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 2,
+      "advisory": 1,
+      "ratio": 0.5,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-parul-university-sve-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 4,
+      "advisory": 1,
+      "ratio": 0.75,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-poornaprajna-institute-of-management-sve-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-rajasthan-university-of-veterinary-and-animal-sciences-diplomski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-rajasthan-university-of-veterinary-and-animal-sciences-doktorski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-rajiv-gandhi-national-university-of-law-sve-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-rimt-sve-diplomski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-rimt-sve-doktorski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-rk-university-fdsr-doktorski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-rk-university-sas-doktorski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-rk-university-sds-doktorski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-rk-university-soe-doktorski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-rk-university-som-doktorski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-rk-university-sop-doktorski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-rk-university-sos-doktorski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-rk-university-spt-doktorski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-rk-university-sve-doktorski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-s-v-university-sve-doktorski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-sacred-heart-college-shsc-diplomski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 2,
+      "advisory": 1,
+      "ratio": 0.5,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-sacred-heart-college-sve-diplomski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 2,
+      "advisory": 1,
+      "ratio": 0.5,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-sage-sve-doktorski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-sankalchand-patel-university-faculty-of-commerce-master-of-commerce",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 4,
+      "advisory": 1,
+      "ratio": 0.75,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-sathyabama-engineering-college-grievance-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-sathyabama-engineering-college-sve-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-sher-e-kashmir-university-of-agricultural-sciences-and-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-sher-e-kashmir-university-of-agricultural-sciences-and-doktorski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-sids-sve-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-sigma-sve-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-sigma-sve-doktorski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-sigma-sve-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-sndt-women-s-university-mdshahmahilacollege-doktorski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 2,
+      "advisory": 1,
+      "ratio": 0.5,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-sndt-women-s-university-mmpshahcollege-doktorski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 2,
+      "advisory": 1,
+      "ratio": 0.5,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-sndt-women-s-university-sve-doktorski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 2,
+      "advisory": 1,
+      "ratio": 0.5,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-sndt-women-s-university-svt-doktorski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 2,
+      "advisory": 1,
+      "ratio": 0.5,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-sri-balaji-vidyapeeth-university-application-diplomski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-sri-balaji-vidyapeeth-university-application-doktorski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-sri-balaji-vidyapeeth-university-ssscon-diplomski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-sri-balaji-vidyapeeth-university-ssscon-doktorski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-sri-balaji-vidyapeeth-university-sve-diplomski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-sri-balaji-vidyapeeth-university-sve-doktorski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-sri-chandrasekharendra-saraswathi-viswa-mahavidy-340887-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-sri-chandrasekharendra-saraswathi-viswa-mahavidy-b08f16-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-st-peter-s-institute-of-higher-education-and-research-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-sunrise-university-sve-doktorski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-sxcran-sve-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-tamil-nadu-dr-m-g-r-medical-university-sve-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-tamil-nadu-dr-m-g-r-medical-university-sve-m-sc-nursing",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-tamil-nadu-open-university-sve-doktorski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 3,
+      "advisory": 1,
+      "ratio": 0.6666666666666666,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-tamil-university-sve-doktorski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-techno-india-university-sve-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-uem-jaipur-sve-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-uka-tarsadia-university-shrimad-rajchandra-college-of-mpt",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-university-of-agricultural-sciences-bangalore-sve-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-university-of-agricultural-sciences-bangalore-sve-doktorski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-university-of-kota-sve-doktorski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-uttarakhand-open-university-sve-m-a-geography",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-uttarakhand-technical-university-sve-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-uttarakhand-technical-university-sve-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-uttaranchal-university-sve-doktorski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-uttaranchal-university-uhdc-doktorski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-vidyasagar-university-sve-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-vignan-s-engineering-college-sve-doktorski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-acetedu-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-acetedu-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-acetedu-zavrsni",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-acsce-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-acsce-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-acsce-zavrsni",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-agmrcet-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-agmrcet-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-agmrcet-zavrsni",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-apsce-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-apsce-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-apsce-zavrsni",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-bce-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-bce-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-bce-zavrsni",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-bestedu-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-bestedu-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-bestedu-zavrsni",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-bgssap-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-bgssap-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-bgssap-zavrsni",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-bmsca-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-bmsca-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-bmsca-zavrsni",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-bmssa-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-bmssa-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-bmssa-zavrsni",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-drsmce-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-drsmce-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-drsmce-zavrsni",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-dsca-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-dsca-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-dsca-zavrsni",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-eastpoint-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-eastpoint-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-eastpoint-zavrsni",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-hmsit-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-hmsit-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-hmsit-zavrsni",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-isab-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-isab-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-isab-zavrsni",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-jce-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-jce-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-jce-zavrsni",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-jcethbl-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-jcethbl-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-jcethbl-zavrsni",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-klecet-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-klecet-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-klecet-zavrsni",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-klescet-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-klescet-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-klescet-zavrsni",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-kssem-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-kssem-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-kssem-zavrsni",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-msa-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-msa-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-msa-zavrsni",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-mycem-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-mycem-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-mycem-zavrsni",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-navkisce-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-navkisce-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-navkisce-zavrsni",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-nittesoa-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-nittesoa-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-nittesoa-zavrsni",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-pace-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-pace-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-pace-zavrsni",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-rrsa-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-rrsa-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-rrsa-zavrsni",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-rvca-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-rvca-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-rvca-zavrsni",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-sapthagiri-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-sapthagiri-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-sapthagiri-zavrsni",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-seaedu-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-seaedu-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-seaedu-zavrsni",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-sjbsap-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-sjbsap-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-sjbsap-zavrsni",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-sjce-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-sjce-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-sjce-zavrsni",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-sve-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-sve-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-sve-zavrsni",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-tce-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-tce-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-tce-zavrsni",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-vcetputtur-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-vcetputtur-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-vcetputtur-zavrsni",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
       "profileId": "inf-diplomski",
       "scoredMachineCheckable": 3,
       "scoredTotal": 3,
@@ -4649,6 +7019,636 @@
       "ratio": 0.7692307692307693,
       "state": "scored",
       "lastVerified": "2026-12-20"
+    },
+    {
+      "profileId": "jp-aichi-gakuin-university-phar-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 4,
+      "advisory": 1,
+      "ratio": 0.75,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "jp-biwako-seikei-sport-college-sve-diplomski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 3,
+      "advisory": 2,
+      "ratio": 0.3333333333333333,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "jp-chubu-university-www3-zavrsni",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "jp-doshisha-university-f1144f3-zavrsni",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 2,
+      "advisory": 1,
+      "ratio": 0.5,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "jp-doshisha-university-fce98ee-diplomski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "jp-doshisha-university-fd5da1e-zavrsni",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 1,
+      "advisory": 1,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "jp-fukuoka-institute-of-technology-ee-diplomski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "jp-fukuoka-institute-of-technology-ee-doktorski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "jp-fukuoka-institute-of-technology-sve-diplomski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "jp-fukuoka-institute-of-technology-sve-doktorski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "jp-graduate-school-of-health-care-sciences-jikei-institute-diplomski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 3,
+      "advisory": 1,
+      "ratio": 0.6666666666666666,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "jp-health-sciences-university-of-hokkaido-f3ae2a2-diplomski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 3,
+      "advisory": 1,
+      "ratio": 0.6666666666666666,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "jp-health-sciences-university-of-hokkaido-f3ae2a2-doktorski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 3,
+      "advisory": 1,
+      "ratio": 0.6666666666666666,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "jp-hiroshima-bunkyo-university-sve-diplomski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 2,
+      "advisory": 1,
+      "ratio": 0.5,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "jp-ibaraki-university-gse-94bb9577",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "jp-international-university-of-japan-graduate-schoo-652fe4-diplomski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "jp-international-university-of-japan-graduate-schoo-aa22d5-diplomski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 2,
+      "advisory": 1,
+      "ratio": 0.5,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "jp-iwate-medical-university-fbe3b88-doktorski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 3,
+      "advisory": 1,
+      "ratio": 0.6666666666666666,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "jp-j-f-oberlin-university-sve-diplomski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "jp-japan-healthcare-university-f910cf0-diplomski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 3,
+      "advisory": 1,
+      "ratio": 0.6666666666666666,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "jp-kagoshima-university-f95f297-diplomski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 2,
+      "advisory": 1,
+      "ratio": 0.5,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "jp-kagoshima-university-jgsvm-7-bbf326fb",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "jp-kagoshima-university-www3-d6805f39",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 2,
+      "advisory": 1,
+      "ratio": 0.5,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "jp-kanagawa-university-of-human-services-f15889b-diplomski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 3,
+      "advisory": 1,
+      "ratio": 0.6666666666666666,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "jp-kanagawa-university-of-human-services-f15889b-doktorski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 3,
+      "advisory": 1,
+      "ratio": 0.6666666666666666,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "jp-kanagawa-university-of-human-services-fac2b4d-diplomski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 3,
+      "advisory": 1,
+      "ratio": 0.6666666666666666,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "jp-kanagawa-university-of-human-services-fac2b4d-doktorski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 3,
+      "advisory": 1,
+      "ratio": 0.6666666666666666,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "jp-kanazawa-seiryo-university-ff49f7f-zavrsni",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 3,
+      "advisory": 1,
+      "ratio": 0.6666666666666666,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "jp-kobe-gakuin-university-kobegakuin-economics-zavrsni",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 3,
+      "advisory": 3,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "jp-kobe-university-web-doktorski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "jp-kumamoto-university-f5ef720-diplomski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 2,
+      "advisory": 1,
+      "ratio": 0.5,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "jp-kyoto-university-asafas-doktorski",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 1,
+      "advisory": 1,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "jp-kyoto-university-kais-diplomski",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 1,
+      "advisory": 1,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "jp-mie-university-f67a86e-doktorski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 3,
+      "advisory": 1,
+      "ratio": 0.6666666666666666,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "jp-miyazaki-prefectural-nursing-university-sve-diplomski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "jp-miyazaki-prefectural-nursing-university-sve-doktorski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "jp-mukogawa-women-s-university-fe05e69-diplomski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "jp-mukogawa-women-s-university-fe05e69-doktorski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "jp-nagoya-university-www4-diplomski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 2,
+      "advisory": 1,
+      "ratio": 0.5,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "jp-national-institute-of-fitness-and-sports-in-kanoya-sve-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 4,
+      "advisory": 1,
+      "ratio": 0.75,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "jp-national-institute-of-fitness-and-sports-in-kanoya-sve-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 4,
+      "advisory": 1,
+      "ratio": 0.75,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "jp-niigata-university-gens-diplomski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "jp-niigata-university-gens-doktorski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "jp-niigata-university-of-rehabilitation-sve-diplomski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 3,
+      "advisory": 1,
+      "ratio": 0.6666666666666666,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "jp-okayama-university-pharm-diplomski",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 1,
+      "advisory": 1,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "jp-okinawa-institute-of-science-and-technology-graduate-doktorski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 3,
+      "advisory": 1,
+      "ratio": 0.6666666666666666,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "jp-osaka-metropolitan-university-f33ff25-doktorski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 3,
+      "advisory": 1,
+      "ratio": 0.6666666666666666,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "jp-ryukoku-university-ff1e9e3-diplomski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "jp-ryukoku-university-ff1e9e3-doktorski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "jp-sapporo-city-university-fc9a49d-doktorski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 3,
+      "advisory": 1,
+      "ratio": 0.6666666666666666,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "jp-seisa-university-sve-zavrsni",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 3,
+      "advisory": 2,
+      "ratio": 0.3333333333333333,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "jp-shizuoka-graduate-university-of-public-health-sve-b997bf22",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 3,
+      "advisory": 1,
+      "ratio": 0.6666666666666666,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "jp-sophia-university-fh-0b41a79e",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 1,
+      "advisory": 1,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "jp-the-university-of-tokyo-f133cd0-doktorski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 3,
+      "advisory": 1,
+      "ratio": 0.6666666666666666,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "jp-the-university-of-tokyo-s-8eb4168a",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 4,
+      "advisory": 2,
+      "ratio": 0.5,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "jp-tokyo-university-of-the-arts-ff38a9d-a6fff5a5",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 1,
+      "advisory": 1,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "jp-tsuruga-nursing-university-fc9a49d-diplomski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 3,
+      "advisory": 1,
+      "ratio": 0.6666666666666666,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "jp-university-of-occupational-and-environmental-hea-4387ff-24351a37",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 3,
+      "advisory": 1,
+      "ratio": 0.6666666666666666,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "jp-university-of-occupational-and-environmental-hea-4387ff-abdf13a0",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 4,
+      "advisory": 1,
+      "ratio": 0.75,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "jp-university-of-occupational-and-environmental-hea-4387ff-abdf13a0-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 4,
+      "advisory": 1,
+      "ratio": 0.75,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "jp-university-of-the-ryukyus-fcfc7dd-diplomski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "jp-university-of-the-ryukyus-fcfc7dd-doktorski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "jp-yamaguchi-university-f1741d4-diplomski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 3,
+      "advisory": 1,
+      "ratio": 0.6666666666666666,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
     },
     {
       "profileId": "kbf-diplomski",
@@ -7229,6 +10229,796 @@
       "ratio": null,
       "state": "source-not-found",
       "lastVerified": null
+    },
+    {
+      "profileId": "pt-atlantico-business-school-sve-seminarski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-atlantico-business-school-sve-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-escola-superior-de-enfermagem-de-sao-jose-de-cluny-sve-seminarski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-escola-superior-de-enfermagem-de-sao-jose-de-cluny-sve-zavrsni",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-escola-superior-de-enfermagem-s-francisco-das-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-escola-superior-de-enfermagem-s-francisco-das-seminarski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-escola-superior-de-enfermagem-s-francisco-das-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-instituto-politecnico-da-maia-sve-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-instituto-politecnico-da-maia-sve-mestrado-em-condicao-fisica-no-desporto-e-exercicio",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-instituto-politecnico-de-coimbra-estesc-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-instituto-politecnico-de-lisboa-estc-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-instituto-politecnico-de-lisboa-iscal-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-instituto-superior-de-administracao-e-gestao-sve-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-instituto-superior-de-administracao-e-gestao-sve-seminarski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-instituto-superior-de-administracao-e-gestao-sve-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-instituto-superior-tecnico-cqe-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-instituto-superior-tecnico-df-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-instituto-superior-tecnico-ibb-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-instituto-superior-tecnico-idmec-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-instituto-superior-tecnico-ipfn-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-instituto-superior-tecnico-iti-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-instituto-superior-tecnico-sve-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-instituto-superior-tecnico-welcome-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-isla-instituto-politecnico-de-gestao-e-tecnologia-sve-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-isla-sve-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-u-porto-fba-diplomski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-u-porto-fpce-mestrado-em-ciencias-da-educacao",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-u-porto-fpce-mestrado-em-psicologia",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-u-porto-fpce-mestrado-em-temas-de-psicologia",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-u-porto-fpce-programa-doutoral-em-ciencias-da-educacao",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-u-porto-fpce-programa-doutoral-em-psicologia",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-universidade-aberta-sve-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-universidade-aberta-sve-doktorski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-universidade-catolica-portuguesa-fd-master-of-transnational-law",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-universidade-de-lisboa-faculdade-de-medicina-715acd-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-universidade-de-lisboa-faculdade-de-medicina-715acd-doktorski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-universidade-de-lisboa-faculdade-de-medicina-programa-doutoral-phd-caml",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-universidade-do-algarve-fmcb-programa-de-doutoramento-em-cancro-programa-internacional",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 3,
+      "advisory": 1,
+      "ratio": 0.6666666666666666,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-universidade-do-minho-eng-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-universidade-do-minho-psi-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-universidade-lusofona-cead-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-universidade-lusofona-cead-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-universidade-lusofona-cead-zavrsni",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-universidade-lusofona-dcc-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-universidade-lusofona-dcc-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-universidade-lusofona-dcc-zavrsni",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-universidade-lusofona-direito-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-universidade-lusofona-direito-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-universidade-lusofona-direito-zavrsni",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-universidade-lusofona-eceo-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-universidade-lusofona-eceo-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-universidade-lusofona-eceo-zavrsni",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-universidade-lusofona-ects-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-universidade-lusofona-ects-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-universidade-lusofona-ects-zavrsni",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-universidade-lusofona-epcv-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-universidade-lusofona-epcv-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-universidade-lusofona-epcv-zavrsni",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-universidade-lusofona-escolaverao-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-universidade-lusofona-escolaverao-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-universidade-lusofona-escolaverao-zavrsni",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-universidade-lusofona-fe-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-universidade-lusofona-fe-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-universidade-lusofona-fe-zavrsni",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-universidade-lusofona-fefd-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-universidade-lusofona-fefd-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-universidade-lusofona-fefd-zavrsni",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-universidade-lusofona-fmv-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-universidade-lusofona-fmv-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-universidade-lusofona-fmv-zavrsni",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-universidade-lusofona-lusoglobe-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-universidade-lusofona-lusoglobe-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-universidade-lusofona-lusoglobe-zavrsni",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-universidade-lusofona-sve-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-universidade-lusofona-sve-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-universidade-lusofona-sve-zavrsni",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-universidade-portucalense-sve-diplomski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-universidade-portucalense-sve-doktorski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "pt-universidade-portucalense-sve-zavrsni",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
     },
     {
       "profileId": "ptfos-diplomski",
@@ -12541,8 +16331,8 @@
       "lastVerified": "2026-12-24"
     }
   ],
-  "scoredMachineCheckable": 6498,
-  "scoredTotal": 6608,
+  "scoredMachineCheckable": 7519,
+  "scoredTotal": 7629,
   "scoredNonMachineCheckable": 110,
   "nonMachineCheckableByCheckId": {
     "citation-style": 71,

@@ -12,7 +12,7 @@ import { belongsTo, decoded, pageKey, siteOf } from '../../scripts/source-watch/
 import { createFetcher, resolveUrl } from '../../scripts/source-watch/fetcher.mjs';
 import { createReader } from '../../scripts/source-watch/reader.mjs';
 import { createPreglednik } from './preglednik.mjs';
-import { ustanove as ustanoveIzRegistra, mozeBitiVisoko } from '../../scripts/svijet-crawler/registar.mjs';
+import { ustanove as ustanoveIzRegistra, mozeBitiVisoko, nadredenaNaIstomWebu, nazivUstanove } from '../../scripts/svijet-crawler/registar.mjs';
 import { jedanPoNazivu, oznaka, urediJedinice } from './jedinice.mjs';
 import { POPIS, SASTAVNICA, svedi } from './pojmovi.mjs';
 
@@ -31,10 +31,11 @@ const fetcher = createFetcher({ delayMs: 600, timeoutMs: 15_000, globalLimit: RA
 const naslovnicaUstanove = (web) => { if (!web) return null; const u = new URL(web); return `https://${u.host.replace(/^(?:en|eng|english)\./, 'www.')}/`; };
 async function izRegistra() {
   const prikaz = (o) => o.names.find((n) => n.types.includes('ror_display')).value;
-  return (await ustanoveIzRegistra(kod.toUpperCase())).filter(mozeBitiVisoko).map((o) => ({
+  const sve = await ustanoveIzRegistra(kod.toUpperCase()); const poId = new Map(sve.map((o) => [o.id, o]));
+  return sve.filter((o) => mozeBitiVisoko(o) && !nadredenaNaIstomWebu(o, poId)).map((o) => ({
     // Naziv na japanskom ne daje oznaku od slova a-z, pa se ona ondje slaze iz engleskog naziva u registru.
-    slova: [(o.names.find((n) => jezik.split(',').includes(n.lang))?.value), prikaz(o)].find((n) => n && oznaka(n).length > 3) ?? new URL(o.links[0]?.value ?? 'https://x/').hostname,
-    ror: o.id, naziv: (o.names.find((n) => jezik.split(',').includes(n.lang)) ?? o.names.find((n) => n.types.includes('ror_display'))).value,
+    slova: [nazivUstanove(o, jezik.split(',')), prikaz(o)].find((n) => n && oznaka(n).length > 3) ?? new URL(o.links[0]?.value ?? 'https://x/').hostname,
+    ror: o.id, naziv: nazivUstanove(o, jezik.split(',')),
     web: naslovnicaUstanove(o.links.find((l) => l.type === 'website')?.value),
   })).sort((a, b) => a.ror.localeCompare(b.ror));
 }

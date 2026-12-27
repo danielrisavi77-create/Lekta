@@ -1,12 +1,12 @@
 import { describe, expect, it } from 'vitest';
 // @ts-expect-error alat je obican .mjs bez tipova
-import { dopuni, mozeBitiVisoko } from '../scripts/svijet-crawler/registar.mjs';
+import { dopuni, mozeBitiVisoko, nadredenaNaIstomWebu, nazivUstanove } from '../scripts/svijet-crawler/registar.mjs';
 // @ts-expect-error alat je obican .mjs bez tipova
 import { bezPonavljanja, imaPravila, oblikovanje, pretraziSastavnicu } from '../discovery/svijet/pretrazi.mjs';
 // @ts-expect-error alat je obican .mjs bez tipova
 import { jePravilo, sastaviPojmove, svedi, vrijednost } from '../discovery/svijet/pojmovi.mjs';
 // @ts-expect-error alat je obican .mjs bez tipova
-import { jedanPoNazivu, urediJedinice } from '../discovery/svijet/jedinice.mjs';
+import { jedanPoNazivu, nazivIzNaslova, urediJedinice } from '../discovery/svijet/jedinice.mjs';
 
 const pojmovi = sastaviPojmove(['bs', 'sr', 'sl', 'en']);
 const html = (naslov: string, tijelo: string) => ({ contentType: 'text/html', bytes: new TextEncoder().encode(`<title>${naslov}</title>${tijelo}`) });
@@ -126,4 +126,40 @@ describe('popis jedinica', () => {
     ]) as { id: string; sastavnice: { id: string; web: string }[] }[];
     expect(uredeno.map((u) => u.sastavnice.map((x) => x.id))).toEqual([['xx-a-sve', 'xx-a-fk', 'xx-a-fk-2'], ['xx-b-sve', 'xx-b-fk', 'xx-b-pravo', 'xx-b-fs']]);
   });
+});
+
+describe('nazivi i vlasnici iz svjetskog registra', () => {
+  const n = (value: string, lang: string | null, ...types: string[]) => ({ value, lang, types });
+  const org = (id: string, web: string, names: unknown[], relationships: unknown[] = []) => ({ id, names, relationships, links: [{ type: 'website', value: web }] });
+  it('ustanova se zove punim imenom na svojem jeziku, a ne kraticom', () => {
+    expect(nazivUstanove(org('a', 'https://iitb.ac.in', [n('IITB', 'en', 'acronym', 'label'), n('Indian Institute of Technology Bombay', 'en', 'ror_display', 'label')]), ['en', 'hi'])).toBe('Indian Institute of Technology Bombay');
+    expect(nazivUstanove(org('b', 'https://kyoto-u.ac.jp', [n('Kyoto University', 'en', 'ror_display', 'label'), n('京都大学', 'ja', 'label')]), ['ja', 'en'])).toBe('京都大学');
+  });
+  it('web sveucilista ne preuzima njegov institut, ali ustanova bez nadredene ostaje', () => {
+    const up = org('up', 'https://www.up.pt/', [n('Universidade do Porto', 'pt', 'ror_display', 'label')]);
+    const icbas = org('icbas', 'https://up.pt/icbas', [n('Instituto de Ciências Biomédicas', 'pt', 'ror_display', 'label')], [{ type: 'parent', id: 'up' }]);
+    const susjed = org('susjed', 'https://up.pt/', [n('Instituto Superior', 'pt', 'ror_display', 'label')]);
+    const poId = new Map([up, icbas, susjed].map((o) => [o.id, o]));
+    expect([up, icbas, susjed].map((o) => nadredenaNaIstomWebu(o, poId)?.id ?? null)).toEqual([null, 'up', null]);
+  });
+  it('laboratorij, skola glazbe i centar za skolstvo nisu ustanove na kojima se predaje rad', () => {
+    const smije = (value: string) => mozeBitiVisoko({ names: [n(value, null, 'ror_display', 'label')] });
+    expect(['Laboratório de Genética', 'Conservatório de Música do Porto', '三重県総合教育センター'].map(smije)).toEqual([false, false, false]);
+    expect(['Universidade de Lisboa', 'Centro Universitário Lusíada', '静岡社会健康医学大学院大学'].map(smije)).toEqual([true, true, true]);
+  });
+  it('dvanaest istoimenih koledza dobiva razlicite oznake', () => {
+    const u = (web: string) => ({ id: 'in-gmc', naziv: 'Government Medical College', sastavnice: [{ id: 'in-gmc-sve', naziv: 'Government Medical College', web }] });
+    expect((urediJedinice([u('https://a.in/'), u('https://b.in/')]) as { id: string; sastavnice: { id: string }[] }[]).map((x) => [x.id, x.sastavnice[0].id]))
+      .toEqual([['in-gmc', 'in-gmc-sve'], ['in-gmc-2', 'in-gmc-2-sve']]);
+  });
+  it.each([
+    ['Home | School of Law | RK University, Best University', 'School of Law'],
+    ['Best Engineering College in Bangalore I Aditya College of Engineering', 'Aditya College of Engineering'],
+    ['Visit Website – Sengunthar College of Nursing', 'Sengunthar College of Nursing'],
+    ['Website 医学群', '医学群'],
+    ['School of Journalism and Mass Communication', 'School of Journalism and Mass Communication'],
+    ['Faculty of Computer Science', 'Faculty of Computer Science'],
+    ['Online Payment | Sri Sairam College of Engineering', ''],
+    ['Centro de Estudos Geográficos | CEG', ''],
+  ])('naslov stranice "%s" daje naziv "%s"', (naslov, naziv) => expect(nazivIzNaslova(naslov)).toBe(naziv));
 });

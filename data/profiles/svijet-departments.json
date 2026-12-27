@@ -884,5 +884,1781 @@
         "url": "https://www.vps.ns.ac.rs/wp-content/uploads/2022/03/OE-uputstvo-za-izradu-seminarskog-rada.doc"
       }
     ]
+  },
+  {
+    "id": "in-tamil-nadu-dr-m-g-r-medical-university-sve-m-sc-nursing",
+    "unitId": "in-tamil-nadu-dr-m-g-r-medical-university-sve",
+    "name": "M.Sc. Nursing",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "M.Sc. Nursing"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 2,
+      "checkSpacing": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 2"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Tamil Nadu Dr. M.G.R. Medical University: MSc N Dissertation Oct2025",
+        "url": "https://www.tnmgrmu.ac.in/wp-content/uploads/2026/01/MScN-Dissertation-Oct2025.pdf"
+      }
+    ]
+  },
+  {
+    "id": "in-gcoen-sve-b-tech",
+    "unitId": "in-gcoen-sve",
+    "name": "B.Tech.",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "B.Tech."
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "spacing": 2,
+      "checkSpacing": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Prored: 2",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3,8, desno 2,5 cm (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [
+      "Preporuka izvora, margine: gore 2,5, dolje 2,5, lijevo 3,8, desno 2,5 cm."
+    ],
+    "sources": [
+      {
+        "title": "Government College of Engineering, Nagpur: Guidelines for B Tech Project Report Writing 2021 22",
+        "url": "https://gcoen.ac.in/downloads/Guidelines_for-B_Tech_Project_Report_Writing_2021-22.DOCX"
+      }
+    ]
+  },
+  {
+    "id": "in-iihmr-sve-pgdm-hospital-health-management",
+    "unitId": "in-iihmr-sve",
+    "name": "PGDM (Hospital & Health Management)",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "PGDM (Hospital & Health Management)"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 2,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2,
+        "right": 2,
+        "bottom": 2,
+        "left": 4
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 2",
+      "Margine: gore 2, dolje 2, lijevo 4, desno 2 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "International Institute of Health Management Research, Delhi: IIHMR Delhi Dissertation Guidelines",
+        "url": "https://www.iihmrdelhi.edu.in/uploads/documents/about/IIHMR%20Delhi_Dissertation%20Guidelines.pdf"
+      }
+    ]
+  },
+  {
+    "id": "in-national-institute-of-technical-teachers-training-and-me-electronics-and-communication-engineering",
+    "unitId": "in-national-institute-of-technical-teachers-training-and",
+    "name": "ME, Electronics and Communication Engineering",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "ME, Electronics and Communication Engineering"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "National Institute of Technical Teachers Training and Research, Chandigarh: METhesis Guidelines with ppt and report format for ECE 13 4 2026",
+        "url": "http://www.nitttrchd.ac.in/ece/pdf/student/METhesis%20Guidelines%20with%20ppt%20and%20report%20format%20for%20ECE%20-%2013_4_2026.pdf"
+      }
+    ]
+  },
+  {
+    "id": "in-mahatma-gandhi-central-university-sve-m-tech-cse",
+    "unitId": "in-mahatma-gandhi-central-university-sve",
+    "name": "M.Tech. (CSE)",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "M.Tech. (CSE)"
+    ],
+    "rules": {
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true
+    },
+    "facts": [
+      "Veličina slova: 12 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Mahatma Gandhi Central University: Attachments",
+        "url": "https://mgcub.ac.in/storage/syllabus_attendance/attachments/202107110720400ddd1da72a.pdf"
+      }
+    ]
+  },
+  {
+    "id": "in-j-c-bose-university-of-science-technology-ymca-sve-m-tech-department-of-mechanical-engineering",
+    "unitId": "in-j-c-bose-university-of-science-technology-ymca-sve",
+    "name": "M.Tech., Department of Mechanical Engineering",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "M.Tech., Department of Mechanical Engineering"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "margins": {
+        "top": 2.54,
+        "right": 2.54,
+        "bottom": 2.54,
+        "left": 3.81
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Margine: gore 2,54, dolje 2,54, lijevo 3,81, desno 2,54 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "J.C. Bose University of Science & Technology, YMCA: M Tech Dissertation Guidelines",
+        "url": "https://jcboseust.ac.in/assets/mechanical/uploads/media/M_Tech_Dissertation_Guidelines.pdf"
+      }
+    ]
+  },
+  {
+    "id": "in-jorhat-engineering-college-sve-b-e-mechanical-engineering",
+    "unitId": "in-jorhat-engineering-college-sve",
+    "name": "B.E. Mechanical Engineering",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "B.E. Mechanical Engineering"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Jorhat Engineering College: Format for preparation of project report",
+        "url": "https://jecassam.ac.in/wp-content/uploads/2023/11/FORMAT-FOR-PREPARATION-OF-PROJECT-REPORT.pdf"
+      }
+    ]
+  },
+  {
+    "id": "in-nit-hamirpur-sve-b-tech-b-arch",
+    "unitId": "in-nit-hamirpur-sve",
+    "name": "B.Tech./B.Arch.",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "B.Tech./B.Arch."
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3.8
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3,8, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "National Institute of Technology Hamirpur: Topics",
+        "url": "https://nith.ac.in/uploads/topics/15826279581924.pdf"
+      }
+    ]
+  },
+  {
+    "id": "in-annamalai-university-faculty-of-agriculture-department-of-entomology",
+    "unitId": "in-annamalai-university-faculty-of-agriculture",
+    "name": "Department of Entomology",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Department of Entomology"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        13
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 13 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Faculty of Agriculture, Annamalai University: Ph D Entomology Ph D 2022 23",
+        "url": "https://www.annamalaiuniversity.ac.in/studport/download/Handbook/2022-23/Agri/Ph.D.Entomology%20Ph.D.%202022-23.pdf"
+      }
+    ]
+  },
+  {
+    "id": "in-christ-deemed-to-be-university-sve-disertacije-po-stilu-apa",
+    "unitId": "in-christ-deemed-to-be-university-sve",
+    "name": "disertacije po stilu APA",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "disertacije po stilu APA"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Christ University: Ph D Thesis printing Guidelines APA Updated 22 July 2025",
+        "url": "https://christuniversity.in/uploads/userfiles/file/PhD%20Thesis%20printing%20Guidelines%20-%20APA%20-%20Updated%2022%20July%202025.pdf"
+      }
+    ]
+  },
+  {
+    "id": "in-maims-sve-ballb",
+    "unitId": "in-maims-sve",
+    "name": "BALLB",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "BALLB"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.54,
+        "right": 2.54,
+        "bottom": 2.54,
+        "left": 3.81
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,54, dolje 2,54, lijevo 3,81, desno 2,54 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Maharaja Agrasen Institute of Management Studies: Guidelines for Submission of Dissertation for BALLB Xth Semester Students",
+        "url": "https://maims.ac.in/wp-content/uploads/2022/02/Guidelines-for-Submission-of-Dissertation-for-BALLB-Xth-Semester-Students.pdf"
+      }
+    ]
+  },
+  {
+    "id": "in-i-k-gujral-punjab-technical-university-sve-m-tech-m-pharmacy-m-sc",
+    "unitId": "in-i-k-gujral-punjab-technical-university-sve",
+    "name": "M.Tech/M.Pharmacy/M.Sc.",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "M.Tech/M.Pharmacy/M.Sc."
+    ],
+    "rules": {
+      "font": [
+        "Calibri"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true
+    },
+    "facts": [
+      "Font: Calibri",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Punjab Technical University: Thesis File Format",
+        "url": "https://ptu.ac.in/wp-content/uploads/2026/08/Thesis-File-Format.pdf"
+      }
+    ]
+  },
+  {
+    "id": "in-national-institute-of-technology-surat-sve-b-tech-mechanical-engineering",
+    "unitId": "in-national-institute-of-technology-surat-sve",
+    "name": "B.Tech. Mechanical Engineering",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "B.Tech. Mechanical Engineering"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 1.5,
+        "right": 2,
+        "bottom": 2.21,
+        "left": 3
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 1,5, dolje 2,21, lijevo 3, desno 2 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Sardar Vallabhbhai National Institute of Technology Surat: BTech Project Report Guide Line (2)",
+        "url": "https://www.svnit.ac.in/Data/Notice/2026/October/BTech%20Project%20Report%20GuideLine%20%20(2).pdf"
+      }
+    ]
+  },
+  {
+    "id": "in-sankalchand-patel-university-faculty-of-commerce-master-of-commerce",
+    "unitId": "in-sankalchand-patel-university-faculty-of-commerce",
+    "name": "Master of Commerce",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Master of Commerce"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 1, dolje 1, lijevo 1,5, desno 1 cm (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [
+      "Preporuka izvora, margine: gore 1, dolje 1, lijevo 1,5, desno 1 cm."
+    ],
+    "sources": [
+      {
+        "title": "Faculty of Commerce, Sankalchand Patel University: 1cm2010421 research report dissertation",
+        "url": "https://spu.ac.in/wp-content/uploads/2021/04/1CM2010421_RESEARCH-REPORT-DISSERTATION.pdf"
+      }
+    ]
+  },
+  {
+    "id": "in-chettinad-academy-of-research-and-education-sve-md-ms",
+    "unitId": "in-chettinad-academy-of-research-and-education-sve",
+    "name": "MD/MS",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "MD/MS"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.54,
+        "right": 2.54,
+        "bottom": 2.54,
+        "left": 3.81
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,54, dolje 2,54, lijevo 3,81, desno 2,54 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Chettinad Academy of Research and Education: MD MS Dissertation website rules",
+        "url": "https://care.edu.in/wp-content/uploads/2022/09/MD_MS_Dissertation_website_rules.docx"
+      }
+    ]
+  },
+  {
+    "id": "in-nalanda-international-university-sve-shs-ma-programme",
+    "unitId": "in-nalanda-international-university-sve",
+    "name": "SHS MA Programme",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "SHS MA Programme"
+    ],
+    "rules": {
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 2,
+      "checkSpacing": true
+    },
+    "facts": [
+      "Veličina slova: 12 pt",
+      "Prored: 2"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Nalanda University: Shs ma programme",
+        "url": "https://nalandauniv.edu.in/programmes/shs-ma-programme/"
+      }
+    ]
+  },
+  {
+    "id": "in-dibrugarh-university-sve-b-a-i-b-sc-honours-dissertation-project-work-dse",
+    "unitId": "in-dibrugarh-university-sve",
+    "name": "B.A. i B.Sc. (Honours), Dissertation/Project Work (DSE)",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "B.A. i B.Sc. (Honours), Dissertation/Project Work (DSE)"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 2,
+      "checkSpacing": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 2"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Dibrugarh University: Notification Guidelines for Preparation Submission and Evaluation of Dissertations",
+        "url": "https://oldweb.dibru.ac.in/wp-content/uploads/2022/05/Notification-Guidelines-for-Preparation-Submission-and-Evaluation-of-Dissertations.pdf"
+      }
+    ]
+  },
+  {
+    "id": "in-niet-2-sve-m-tech",
+    "unitId": "in-niet-2-sve",
+    "name": "M.Tech.",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "M.Tech."
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.15,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3.5
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,15",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Noida Institute of Engineering and Technology: Guidelines for preparing the m tech thesis",
+        "url": "https://www.niet.co.in/assets/frontend/pdf/GUIDELINES-FOR-PREPARING-THE%20M.TECH-THESIS.pdf"
+      }
+    ]
+  },
+  {
+    "id": "in-deccan-college-sve-m-a-in-a-i-h-c-archaeology-linguistics-and-sanskrit-lexicography",
+    "unitId": "in-deccan-college-sve",
+    "name": "M.A. in A.I.H.C. & Archaeology, Linguistics and Sanskrit & Lexicography",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "M.A. in A.I.H.C. & Archaeology, Linguistics and Sanskrit & Lexicography"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Deccan College Post Graduate and Research Institute: MA Dissertation rules",
+        "url": "https://www.dcpune.ac.in/pdf/MA%20Dissertation%20rules.pdf"
+      }
+    ]
+  },
+  {
+    "id": "in-uttarakhand-open-university-sve-m-a-geography",
+    "unitId": "in-uttarakhand-open-university-sve",
+    "name": "M.A. Geography",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "M.A. Geography"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Uttarakhand Open University: Announcement 2026 12",
+        "url": "https://www.uou.ac.in/sites/default/files/announcement-2026-12/dg8923.pdf"
+      }
+    ]
+  },
+  {
+    "id": "in-chitkara-university-sve-m-e-fellowship-program",
+    "unitId": "in-chitkara-university-sve",
+    "name": "M.E. (Fellowship Program)",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "M.E. (Fellowship Program)"
+    ],
+    "rules": {
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.54,
+        "right": 2.54,
+        "bottom": 2.54,
+        "left": 3.81
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,54, dolje 2,54, lijevo 3,81, desno 2,54 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Chitkara University: Guidelines conduct of M E Thesis final",
+        "url": "https://www.chitkara.edu.in/wp-content/uploads/2014/02/Guidelines-conduct-of-M.E.-Thesis-final.doc"
+      }
+    ]
+  },
+  {
+    "id": "in-uka-tarsadia-university-shrimad-rajchandra-college-of-mpt",
+    "unitId": "in-uka-tarsadia-university-shrimad-rajchandra-college-of",
+    "name": "MPT",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "MPT"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 2,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.54,
+        "right": 2.54,
+        "bottom": 2.54,
+        "left": 3.81
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 2",
+      "Margine: gore 2,54, dolje 2,54, lijevo 3,81, desno 2,54 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Shrimad Rajchandra College of Physiotherapy, Uka Tarsadia University: Guidelines for MPT Dissertation Submission",
+        "url": "https://www.utu.ac.in/srcp/download/Guidelines%20for%20MPT%20Dissertation%20Submission.pdf"
+      }
+    ]
+  },
+  {
+    "id": "in-davangere-university-sve-b-a-bsw-bva",
+    "unitId": "in-davangere-university-sve",
+    "name": "B.A., BSW, BVA",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "B.A., BSW, BVA"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.54,
+        "right": 2.54,
+        "bottom": 2.54,
+        "left": 4.445
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,54, dolje 2,54, lijevo 4,445, desno 2,54 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Davangere University: Guidelines for Project Report Viva Voce BA BSWBVA",
+        "url": "https://davangereuniversity.ac.in/wp-content/uploads/2026/06/Guidelines-for-Project-Report-Viva-Voce-BA-BSWBVA.pdf"
+      }
+    ]
+  },
+  {
+    "id": "jp-ibaraki-university-gse-94bb9577",
+    "unitId": "jp-ibaraki-university-gse",
+    "name": "博士前期課程（量子線科学専攻・機械システム工学専攻・電気電子システム工学専攻・情報工学専攻・都市システム工学専攻）",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "博士前期課程（量子線科学専攻・機械システム工学専攻・電気電子システム工学専攻・情報工学専攻・都市システム工学専攻）"
+    ],
+    "rules": {
+      "margins": {
+        "top": 2,
+        "right": 2,
+        "bottom": 2,
+        "left": 2
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Margine: gore 2, dolje 2, lijevo 2, desno 2 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "理工学研究科, 茨城大学: 2021 guidance04",
+        "url": "https://www.gse.ibaraki.ac.jp/common/2021/03/2021_guidance04.pdf"
+      }
+    ]
+  },
+  {
+    "id": "jp-tokyo-university-of-the-arts-ff38a9d-a6fff5a5",
+    "unitId": "jp-tokyo-university-of-the-arts-ff38a9d",
+    "name": "楽理科、修士課程音楽文化学(音楽学)",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "楽理科、修士課程音楽文化学(音楽学)"
+    ],
+    "rules": {},
+    "facts": [
+      "Margine: gore 3,5, dolje 2, lijevo 2,5, desno 2,5 cm (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [
+      "Preporuka izvora, margine: gore 3,5, dolje 2, lijevo 2,5, desno 2,5 cm."
+    ],
+    "sources": [
+      {
+        "title": "音楽学部, 東京芸術大学: Službene upute",
+        "url": "http://musicology.geidai.ac.jp/wp/wp-content/uploads/2020/06/07df0adf1dcb06ee37412a98f4237ea7-1.pdf"
+      }
+    ]
+  },
+  {
+    "id": "jp-shizuoka-graduate-university-of-public-health-sve-b997bf22",
+    "unitId": "jp-shizuoka-graduate-university-of-public-health-sve",
+    "name": "博士前期課程、課題研究報告書",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "博士前期課程、課題研究報告書"
+    ],
+    "rules": {
+      "size": [
+        10.5
+      ],
+      "checkSize": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: MS Mincho (preporuka)",
+      "Veličina slova: 10,5 pt",
+      "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [
+      "Preporuka izvora, font: MS Mincho."
+    ],
+    "sources": [
+      {
+        "title": "静岡社会健康医学大学院大学: Archives",
+        "url": "https://s-sph.ac.jp/archives/001/202609/%E5%8D%9A%E5%A3%AB%E5%89%8D%E6%9C%9F%E8%AA%B2%E7%A8%8B_%E4%BF%AE%E5%A3%AB%E8%AB%96%E6%96%87%E3%83%BB%E8%AA%B2%E9%A1%8C%E7%A0%94%E7%A9%B6%E5%A0%B1%E5%91%8A%E6%9B%B8%E5%AF%A9%E6%9F%BB%E8%A6%81%E9%A0%98.pdf"
+      }
+    ]
+  },
+  {
+    "id": "jp-sophia-university-fh-0b41a79e",
+    "unitId": "jp-sophia-university-fh",
+    "name": "新聞学科",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "新聞学科"
+    ],
+    "rules": {},
+    "facts": [
+      "Font: 明朝 (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [
+      "Preporuka izvora, font: 明朝."
+    ],
+    "sources": [
+      {
+        "title": "Faculty of Humanities, 上智大学: Službene upute",
+        "url": "https://fh.sophia.ac.jp/wp/wp-content/uploads/2026/10/2026%E5%B9%B4%E5%BA%A6%E6%96%B0%E8%81%9E%E5%AD%A6%E7%A7%91%E5%8D%92%E8%AB%96%E5%9F%B7%E7%AD%86%E8%A6%81%E9%A0%98.pdf"
+      }
+    ]
+  },
+  {
+    "id": "jp-university-of-occupational-and-environmental-hea-4387ff-24351a37",
+    "unitId": "jp-university-of-occupational-and-environmental-hea-4387ff",
+    "name": "看護学専攻",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "看護学専攻"
+    ],
+    "rules": {
+      "size": [
+        10.5
+      ],
+      "checkSize": true,
+      "margins": {
+        "top": 3,
+        "right": 3,
+        "bottom": 3,
+        "left": 3
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: MS Mincho (preporuka)",
+      "Veličina slova: 10,5 pt",
+      "Margine: gore 3, dolje 3, lijevo 3, desno 3 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [
+      "Preporuka izvora, font: MS Mincho."
+    ],
+    "sources": [
+      {
+        "title": "医学研究科, 産業医科大学: Službene upute",
+        "url": "https://www.uoeh-u.ac.jp/var/rev0/0090/4725/12641183618.pdf"
+      }
+    ]
+  },
+  {
+    "id": "jp-university-of-occupational-and-environmental-hea-4387ff-abdf13a0",
+    "unitId": "jp-university-of-occupational-and-environmental-hea-4387ff",
+    "name": "産業衛生学専攻",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "産業衛生学専攻"
+    ],
+    "rules": {
+      "size": [
+        10.5
+      ],
+      "checkSize": true,
+      "spacing": 1,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: MS Mincho (preporuka)",
+      "Veličina slova: 10,5 pt",
+      "Prored: 1",
+      "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [
+      "Preporuka izvora, font: MS Mincho."
+    ],
+    "sources": [
+      {
+        "title": "医学研究科, 産業医科大学: Službene upute",
+        "url": "https://www.uoeh-u.ac.jp/var/rev0/0090/4656/12641143458.pdf"
+      }
+    ]
+  },
+  {
+    "id": "jp-university-of-occupational-and-environmental-hea-4387ff-abdf13a0-diplomski",
+    "unitId": "jp-university-of-occupational-and-environmental-hea-4387ff",
+    "name": "産業衛生学専攻",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "産業衛生学専攻"
+    ],
+    "rules": {
+      "size": [
+        10.5
+      ],
+      "checkSize": true,
+      "spacing": 1,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: MS Mincho (preporuka)",
+      "Veličina slova: 10,5 pt",
+      "Prored: 1",
+      "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [
+      "Preporuka izvora, font: MS Mincho."
+    ],
+    "sources": [
+      {
+        "title": "医学研究科, 産業医科大学: Službene upute",
+        "url": "https://www.uoeh-u.ac.jp/var/rev0/0090/4655/12641143438.pdf"
+      }
+    ]
+  },
+  {
+    "id": "jp-kagoshima-university-jgsvm-7-bbf326fb",
+    "unitId": "jp-kagoshima-university-jgsvm",
+    "name": "論文博士（令和7年度以降入学生および資格審査申請者）",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "論文博士（令和7年度以降入学生および資格審査申請者）"
+    ],
+    "rules": {
+      "spacing": 2,
+      "checkSpacing": true
+    },
+    "facts": [
+      "Prored: 2"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "共同獣医学研究科, 鹿児島大学: Fn401 ronbun tebiki R7",
+        "url": "http://jgsvm.vet.kagoshima-u.ac.jp/wpo/wp-content/uploads/2025/08/fn401-ronbun-tebiki-R7.pdf"
+      }
+    ]
+  },
+  {
+    "id": "jp-kagoshima-university-www3-d6805f39",
+    "unitId": "jp-kagoshima-university-www3",
+    "name": "医科学専攻（修士課程）",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "医科学専攻（修士課程）"
+    ],
+    "rules": {
+      "margins": {
+        "top": 3.5,
+        "right": 3,
+        "bottom": 3.5,
+        "left": 3
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: 明朝 (preporuka)",
+      "Margine: gore 3,5, dolje 3,5, lijevo 3, desno 3 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [
+      "Preporuka izvora, font: 明朝."
+    ],
+    "sources": [
+      {
+        "title": "医歯学総合研究科, 鹿児島大学: Službene upute",
+        "url": "https://www2.kufm.kagoshima-u.ac.jp/wpo/wp-content/uploads/2026/11/%E2%98%85%E5%AD%A6%E4%BD%8D%E8%AB%96%E6%96%87%E9%96%A2%E4%BF%82%E8%AB%B8%E6%89%8B%E7%B6%9A%E3%80%90%E4%BF%AE%E5%A3%AB%E8%AB%96%E6%96%87%E3%80%91R8.11%E6%9C%88%E7%89%88.pdf"
+      }
+    ]
+  },
+  {
+    "id": "jp-the-university-of-tokyo-s-8eb4168a",
+    "unitId": "jp-the-university-of-tokyo-s",
+    "name": "地球惑星科学専攻",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "地球惑星科学専攻"
+    ],
+    "rules": {
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1,
+      "checkSpacing": true
+    },
+    "facts": [
+      "Font: MS Mincho (preporuka)",
+      "Veličina slova: 12 pt",
+      "Prored: 1",
+      "Margine: gore 3, dolje 3, lijevo 3, desno 3 cm (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [
+      "Preporuka izvora, font: MS Mincho.",
+      "Preporuka izvora, margine: gore 3, dolje 3, lijevo 3, desno 3 cm."
+    ],
+    "sources": [
+      {
+        "title": "理学部, 東京大学: Template2026 3",
+        "url": "https://www.eps.s.u-tokyo.ac.jp/wp-content/uploads/template2026.3.pdf"
+      },
+      {
+        "title": "理学部, 東京大学: Teisai202009",
+        "url": "https://www.eps.s.u-tokyo.ac.jp/wp-content/uploads/2021/05/teisai202009-.pdf"
+      }
+    ]
+  },
+  {
+    "id": "pt-instituto-politecnico-da-maia-sve-mestrado-em-condicao-fisica-no-desporto-e-exercicio",
+    "unitId": "pt-instituto-politecnico-da-maia-sve",
+    "name": "Mestrado em Condição Física no Desporto e Exercício",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Mestrado em Condição Física no Desporto e Exercício"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Instituto Politécnico da Maia: Regulamento da Dissertação do Curso 2º ciclo Condição Fíica no Desporto e Exercicio",
+        "url": "https://www.ipmaia.pt/pt/sobreoipmaia_/Documents/Regulamentos/Curso-Mestrado/CFDE/Regulamento%20da%20Disserta%C3%A7%C3%A3o%20do%20Curso%202%C2%BA%20ciclo%20Condi%C3%A7%C3%A3o%20F%C3%ADica%20no%20Desporto%20e%20Exercicio.pdf"
+      }
+    ]
+  },
+  {
+    "id": "pt-universidade-do-algarve-fmcb-programa-de-doutoramento-em-cancro-programa-internacional",
+    "unitId": "pt-universidade-do-algarve-fmcb",
+    "name": "Programa de Doutoramento em Cancro (Programa Internacional)",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Programa de Doutoramento em Cancro (Programa Internacional)"
+    ],
+    "rules": {
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true
+    },
+    "facts": [
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [
+      "Preporuka izvora, margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm."
+    ],
+    "sources": [
+      {
+        "title": "Faculdade de Medicina e Ciências Biomédicas, Universidade do Algarve: Inline files",
+        "url": "https://fmcb.ualg.pt/sites/default/files/inline-files/0010600114.pdf"
+      }
+    ]
+  },
+  {
+    "id": "pt-universidade-de-lisboa-faculdade-de-medicina-programa-doutoral-phd-caml",
+    "unitId": "pt-universidade-de-lisboa-faculdade-de-medicina",
+    "name": "Programa Doutoral (PhD CAML)",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Programa Doutoral (PhD CAML)"
+    ],
+    "rules": {
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Veličina slova: 12 pt",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Faculdade de Medicina, Universidade de Lisboa: Guia Doutorando Ph D CAML",
+        "url": "https://www.medicina.ulisboa.pt/wp-content/uploads/2026/11/GuiaDoutorando_PhD-CAML.pdf"
+      }
+    ]
+  },
+  {
+    "id": "pt-universidade-catolica-portuguesa-fd-master-of-transnational-law",
+    "unitId": "pt-universidade-catolica-portuguesa-fd",
+    "name": "Master of Transnational Law",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Master of Transnational Law"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Católica | Lisbon School of Law, Universidade Católica Portuguesa: Službene upute",
+        "url": "https://fd.lisboa.ucp.pt/pt-pt/asset/10656/file"
+      }
+    ]
+  },
+  {
+    "id": "pt-u-porto-fpce-mestrado-em-psicologia",
+    "unitId": "pt-u-porto-fpce",
+    "name": "Mestrado em Psicologia",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Mestrado em Psicologia"
+    ],
+    "rules": {
+      "font": [
+        "Arial",
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Arial ili Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Faculty of Psychology and Education Science, Universidade do Porto: Regulamento MPSIC",
+        "url": "https://www.up.pt/fpceup/documents/316/Regulamento-MPSIC.pdf"
+      },
+      {
+        "title": "Faculty of Psychology and Education Science, Universidade do Porto: Normas de funcionamento da Dissertacao do MPSIC v2026 04 08",
+        "url": "https://www.up.pt/fpceup/documents/472/Normas_de_funcionamento_da_Dissertacao_do_MPSIC_v2026-04-08.pdf"
+      }
+    ]
+  },
+  {
+    "id": "pt-u-porto-fpce-programa-doutoral-em-psicologia",
+    "unitId": "pt-u-porto-fpce",
+    "name": "Programa Doutoral em Psicologia",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Programa Doutoral em Psicologia"
+    ],
+    "rules": {
+      "spacing": 1.5,
+      "checkSpacing": true
+    },
+    "facts": [
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Faculty of Psychology and Education Science, Universidade do Porto: Orientacoes Tese PDPSI",
+        "url": "https://www.up.pt/fpceup/documents/325/Orientacoes-Tese-PDPSI.pdf"
+      }
+    ]
+  },
+  {
+    "id": "pt-u-porto-fpce-programa-doutoral-em-ciencias-da-educacao",
+    "unitId": "pt-u-porto-fpce",
+    "name": "Programa Doutoral em Ciências da Educação",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Programa Doutoral em Ciências da Educação"
+    ],
+    "rules": {
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true
+    },
+    "facts": [
+      "Veličina slova: 12 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Faculty of Psychology and Education Science, Universidade do Porto: Orientacoes Tese PDCE",
+        "url": "https://www.up.pt/fpceup/documents/323/Orientacoes-Tese-PDCE.pdf"
+      }
+    ]
+  },
+  {
+    "id": "pt-u-porto-fpce-mestrado-em-temas-de-psicologia",
+    "unitId": "pt-u-porto-fpce",
+    "name": "Mestrado em Temas de Psicologia",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Mestrado em Temas de Psicologia"
+    ],
+    "rules": {
+      "font": [
+        "Arial",
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Arial ili Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Faculty of Psychology and Education Science, Universidade do Porto: Orientacoes Dissertacao MTP",
+        "url": "https://www.up.pt/fpceup/documents/321/Orientacoes-Dissertacao-MTP.pdf"
+      }
+    ]
+  },
+  {
+    "id": "pt-u-porto-fpce-mestrado-em-ciencias-da-educacao",
+    "unitId": "pt-u-porto-fpce",
+    "name": "Mestrado em Ciências da Educação",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Mestrado em Ciências da Educação"
+    ],
+    "rules": {
+      "spacing": 1.5,
+      "checkSpacing": true
+    },
+    "facts": [
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Faculty of Psychology and Education Science, Universidade do Porto: Orientacoes para a elaboracao da Dissertacao 16abril2021",
+        "url": "https://www.up.pt/fpceup/documents/302/Orientacoes_para_a_elaboracao_da_Dissertacao_16abril2021.pdf"
+      }
+    ]
   }
 ]

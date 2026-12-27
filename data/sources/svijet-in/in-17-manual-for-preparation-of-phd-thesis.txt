@@ -1,0 +1,491 @@
+1
+CENTURION UNIVERSITY OF TECHNOLOGY AND MANAGEMENT,
+ODISHA
+MANUAL FOR PREPARATION OF Ph.D. THESIS
+(Prescribed Format and Specification)
+1. GENERAL:
+The manual is intended to provide broad guidelines to the PhD scholars in the preparation of the
+thesis. In general, the thesis shall report, in an organized and scholarly fashion, an account of
+original research work of the research scholar leading to the discovery of new facts or techniques
+or correlation of facts already known (analytical, experimental, hardware oriented etc.,) and
+demonstrating a quality as to make a definite contribution to the advancement of knowledge and
+the research scholar’s ability to undertake sustained research and present the findings in an
+appropriate manner with actual accomplishments of the work plainly stated and honestly
+appraised.
+2. NUMBER OF COPIES TO BE SUBMITTED:
+Four hard copies (in case the scholar have co-supervisor) or three hard copies (in case the scholar has
+only supervisor and no co-supervisor) and one soft copy [in Pen drive (PDF format)] of the thesis
+prepared as per the guidelines of CUTM. One hard bound copy of the thesis and a soft copy in PDF
+format on CD should be submitted to the Controller of Examinations after the viva –voce examination.
+3. SIZE OF THESIS:
+The size of thesis should not exceed 350 pages of typed matter reckoned from the first page of
+Chapter 1 to the last page of the Appendix.
+4. ARRANGEMENT OF CONTENTS OF THESIS:
+The sequence in which the thesis material should be arranged and bound as follows:
+(i) Cover Page & Title page
+(ii) Declaration
+(iii) Certificate for completion of minimum requirements
+(iv) Copy right transfer certificate
+(v) Acknowledgement
+(vi) Abstract
+(vii) Table of Contents
+(viii) List of Tables
+(ix) List of Figures
+(x) List of Symbols and Abbreviations
+(xi) Chapters
+(xii) References
+(xiii) Appendices
+(xiv) List of Publications
+
+2
+(xv) Vitae
+The Tables and Figures shall be introduced in the appropriate places.
+
+3
+5. PAGE DIMENSIONS AND MARGIN:
+The dimensions of the final bound copies of the thesis report should be 297 mm × 210 mm
+(Standard A4 size)
+The Thesis should have the following page margins
+Top edge : 25 to 30 mm
+Bottom edge : 25 to 30 mm
+Left side : 35 to 40 mm
+Right side : 20 to 25 mm
+The thesis should be prepared on good quality white paper preferably not lower than 80 gsm.
+Tables and figures should conform to the margin specifications. Large size figures should be
+photographically or otherwise reduced to the appropriate size before insertion.
+6. THESIS PREPARATION:
+The Scholar shall submit a typed copy of the manuscript to the supervisor for the purpose of
+approval. In the preparation of the manuscript, care should be taken to ensure that all textual
+matter is typewritten to the extent possible in the same format as may be required for the final
+thesis. Upon approval of the manuscript by the supervisor, the final thesis should be prepared
+according to the specification outlined in this section as well as in the following sections
+6.1 GENERAL TYPING INSTRUCTIONS:
+ Corrections, interlineations and crossing out of letters or words will not be permitted in any of
+the copies of the thesis intended for submission. Erasures, if made, should be neatly carried
+out in all copies.
+ A sub-heading at the bottom of a page must have at least two full lines below it or else it
+should be carried over to the next page.
+ The last word of any page should not be split using a hyphen.
+ One and a half spacing should be used for typing the general text.
+ The general text shall be typed in Font Style “Times New Roman” and Font Size 12.
+ Single spacing should be used for typing:
+Long Tables
+Long Quotations
+Foot Notes
+Multiline captions
+References
+ All quotations exceeding one line should be typed in an indented space - the indentation
+being 15 mm from either margin.
+ The headings of all items 4(i) to 4(xv) listed in section 4 should be typed in capital letters
+without punctuation and centered 50 mm below the top of the page.
+ The text should commence 4 spaces below this heading.
+ The page numbering for all items 4(i) to 4(x) should be done using lower case Roman
+numerals and the pages thereafter from Chapter – 1 onwards should be numbered using
+
+4
+Arabic numerals.
+
+5
+ All page numbers (whether it is in Roman or Arabic numbers) should be typed without
+punctuation on the upper right hand corner 15 mm from top with the last digit in line with
+the right hand margin.
+ The title page will be numbered as (i) but this should not be typed. The page immediately
+following the title page shall be numbered (ii) of consecutively thereon for the remaining
+pages till the main text of chapter 1. Pages of main text, starting with Chapter 1 should be
+consecutively numbered using Arabic numerals.
+ Any statement to be highlighted or emphasized must be done using regular bold letters.
+Italics or underlining is not permitted for this purpose.
+6.2 COVER PAGE & TITLE PAGE:
+A specimen copy of the Cover page & Title page for thesis is given in Annexure I.
+6.3 DECLARATION:
+The declaration shall be in double line spacing using Font Style Times New Roman, Font Size
+12, as per the format shown in Annexure II.
+6.4 BONAFIDE CERTIFICATE AND OTHER CERTIFICATES:
+The Bonafide Certificate and other certificates shall be in double line spacing using Font Style
+Times New Roman, Font Size 12, as per the format shown in Annexure III.
+The certificate shall carry the supervisor’s and Co-Supervisor’s signature and shall be followed
+by the supervisor’s name, academic designation (not any other responsibilities of administrative
+nature), Department and full address of the institution where the supervisor has guided the
+research scholar. The term ‘SUPERVISOR’ must be typed in capital letters between the
+supervisor’s name and academic designation. The other certificates such as “Certificate for
+completion of minimum requirements” and “Copy right transfer certificate” shall be duly
+signed by the concerned authorities.
+6.5 ACKNOWLEDGEMENT:
+The acknowledgement shall be brief and should not exceed two pages when typed in double
+spacing. The scholar’s signature shall be made at the bottom end above his / her name typed in
+capitals.
+6.6 ABSTRACT:
+An abstract is not an introduction. It summarizes the main highlights of your thesis, including the
+results. The abstract should not exceed 4 pages typed with double line spacing, Font Style Times
+New Roman and Font Size 12 and not include any citations or figures. The abstract should briefly
+ Describe the problem and why it is being investigated.
+ Summarize the primary methods used in your thesis.
+ Describe the major results of the thesis.
+ Summarize the conclusion of the results and the implications of your thesis.
+
+6
+6.7 TABLE OF CONTENTS:
+The table of contents should list all material following it as well as any material which precedes it.
+The title page, Declaration, Bonafide Certificate, Certificate for completion of minimum
+requirements, copy right transfer certificate and Acknowledgment will not find a place among the
+items listed in the Table of contents but the page numbers in lower case Roman letters are to be
+accounted for them. One and a half spacing should be adopted for typing the matter under this
+head. A specimen copy of the Table of contents for thesis is given in Annexure IV.
+6.8 LIST OF TABLES:
+The list of tables should have the same captions as they appear above the tables in the text. One and
+a half spacing should be adopted for typing the matter under this head.
+6.9 LIST OF FIGURES:
+The list of figures should have the same captions as they appear below the figures in the text. One
+and a half spacing should be adopted for typing the matter under this head.
+6.10 LIST OF SYMBOLS AND ABBREVIATIONS:
+One and a half spacing should be used for typing the matter under this head. Standard symbols,
+abbreviations etc. should be used.
+6.11 CHAPTERS:
+Divide your overall work into logical portions, and then develop each portion as a chapter. The
+logical order is likely to be different from the chronological order you completed the work. Each
+chapter may be further divided into several divisions and sub-divisions.
+ Each chapter should be given an appropriate title.
+ Tables and figures in a chapter should be placed in the immediate vicinity of the reference
+where they are cited
+ Footnotes should be used sparingly. They should be typed in single space and place directly
+underneath in the very same page, which refers to the material they annotate.
+The format for typing Chapter headings, Divisions headings and Sub-division headings are
+explained through the following illustrative examples.
+Chapter heading : CHAPTER INTRODUCTION
+Division heading : 1.1 OUTLINE OF THESIS
+Sub-division heading : 1.1.2 Literature review
+The word CHAPTER without punctuation should be centered 45 mm down from the top of the
+page. Two spaces below, the title of the chapter should be typed centrally in capital letters. The
+text should commence 4 spaces below this title, the first letter of’ the text starting 20 mm, inside
+from the left hand margin.
+The division and sub-division captions along with their numberings should be left justified. The
+typed material directly below division or sub-division heading should commence 2 spaces below it
+and should be offset 20 mm from the left hand margin. Within a division or sub-division,
+
+7
+paragraphs are permitted. Even paragraph should commence 3 spaces below the last line of the
+preceding paragraph, the first letter in the paragraph being offset from the left hand margin by
+20 mm.
+6.11.1 NUMBERING OF CHAPTERS, DIVISIONS AND SUB-DIVISIONS:
+The numbering of chapters, divisions and sub-divisions should be done using Arabic numerals only
+and further decimal notation should be used for numbering the divisions and sub-divisions within a
+chapter. For example, sub-division 4, under division 3, belonging to chapter 2, should be
+numbered as 2.3.4. The caption for the sub-division should immediately follow the number
+assigned to it.
+Every chapter, beginning with the first chapter, should be serially numbered using Arabic
+numerals. Appendices included should also be numbered in an identical manner starting with
+Appendix 1.
+6.11.2 NUMBERING OF EQUATIONS:
+Equations appearing in each Chapter or Appendix should be numbered serially, the numbering
+commencing afresh for each Chapter or Appendix. Thus for example, an equation appearing in
+Chapter 2, if it happens to be the eighth equation in that Chapter should be numbered (2.8) thus:
+(2.8)
+While referring to this equation in the body of the thesis it should be referred to as Equation
+(2.8)”. (Without quotes).
+6.11.3 TABLES AND FIGURES:
+A Table is meant to tabulate numerical data in the body of the thesis as well as in the
+appendices. All other non-verbal material used in the body of the thesis and appendices such as
+charts, graphs, maps, photographs and diagrams may be designated as figures.
+ A table or figure including caption should be accommodated within the prescribed margin
+limits and appear on the page following the page where their first reference is made.
+ Tables and figures on half page or less in length may appear on the same page along with
+the text, However, they should be separated from the text both above and below by triple
+spacing.
+ All tables and figures should be prepared on the same paper or material used for the
+preparation of the rest of the thesis.
+ Two or more small tables or figures may be grouped if necessary in a single page.
+ Wherever possible, the entire photograph(s) may be reproduced on a full sheet of
+photographic paper.
+ Photographs if any, should be included in color photocopy form only. More than one
+photograph can be included in a page.
+
+8
+ Samples of Fabric, Leather etc., if absolutely necessary may be attached evenly in a page
+and fixed/pasted suitably and should be treated as figures
+6.11.4 NUMBERING OF TABLES AND FIGURES:
+Tables and Figures appearing anywhere in the thesis should bear appropriate numbers. The number
+of the Table should be given at the top of the table with a caption. The number of the figures should
+be given at the bottom of the figure with caption. The rule for assigning such numbers is illustrated
+through an example. The fourth figure in chapter 3 will be designated as Figure 3.4. Similar rules
+apply for tables except that the word Figure is replaced by the word Table. If figures (or tables)
+appear in appendices, then Figure 3 in Appendix 2 will be designated as Figure A 2.3. If a table to be
+continued into the next page this may be done, but no line should be drawn underneath an
+unfinished table. The top line of the table continued into the next page should, for example read Table
+2.1 (continued) placed centrally and underlined.
+6.11.5 REFERENCES:
+The references should be cited in APA 6th edition.
+6.11.6 CONCLUSION CHAPTER:
+The conclusion chapter in some sense comprises the “introduction written backwards.” The
+conclusion should include the following:
+ Review: “Tell the reader what you just told them.” Refresh the reader’s memory about the
+contents of each preceding chapter at a level of approximately one to two sentences per
+chapter. The review can be very effective at enabling the reader to understand the overall
+scope of your work.
+ Conclusions: Summarize the salient contributions of your work. Justify that your
+work constitutes a contribution to the literature worthy of awarding a degree.
+ Recommendations for Future Work: Suggest how it would make sense to extend your work
+in the future. This may include opportunities for confirming or relaxing assumptions
+required within the scope of your work or applying your work to related research.
+6.12 LIST OF REFERENCES:
+The listing should be typed 4 spaces below the heading “REFERENCES” in single spacing left-
+justified. The references should be arranged in alphabetical order.
+(1) Reference to journal articles and papers in serial publications should include:
+ last name of each author followed by their initials
+ year of publication
+ full title of the cited article in quotes, title capitalization
+ full name of the publication in which it appears
+
+9
+ volume number (if any) in boldface (Do not include the abbreviation, "Vol.")
+ issue number (if any) in parentheses (Do not include the abbreviation, “No.”)
+ inclusive page numbers of the cited article (include “pp.”)
+(2) Reference to textbooks and monographs should include:
+ last name of each author followed by their initials
+ year of publication
+ full title of the publication in italics, title capitalization
+ publisher
+ city of publication
+ inclusive page numbers of the work being cited (include “pp.”)
+ chapter number (if any) at the end of the citation following the abbreviation, “Chap.”
+(3) Reference to individual conference papers, papers in compiled conference
+proceedings, or any other collection of works by numerous authors should include:
+ last name of each author followed by their initials
+ full title of the cited paper in quotes, title capitalization
+ individual paper number (if any)
+ full title of the publication in italics, title capitalization
+ initials followed by last name of editors (if any), followed by the abbreviation (in the case
+ofbooks /reports),
+ “eds.” (in the case of books),
+ Publisher (in the case of books),
+ city of publication (in the case of books),
+ volume number (if any) in boldface if a single number, include, “Vol.” if part of larger
+identifier (e.g., “PVP-Vol. 254”)
+ inclusive page numbers of the work being cited (include “pp.”)
+ month and / or year of publication
+(4) Reference to theses and technical reports or books should include:
+ last name of each author followed by their initials
+ year of publication (in bracket)
+ full title in quotes, title capitalization
+ report number (if any)
+ publisher or institution name, city
+A typical illustrative list is given below.
+[1] Ning, X., and Lovell, M. R., “On the Sliding Friction Characteristics of Unidirectional
+Continuous FRP Composites,” ASME J. Tribol., 124(1), pp. 5-13, 2002.
+[2] Barnes, M., “Stresses in Solenoids,” J. Appl. Phys., 48(5), pp. 2000–2008, 2001.
+[3] Jones, J., (2000), Contact Mechanics, Cambridge University Press, Cambridge, UK,
+Chap. 6.
+[4] Lee, Y., Korpela, S. A., and Horne, R. N., “Structure of Multi-Cellular Natural
+Convection in a Tall Vertical Annulus,” Proc. 7th International Heat Transfer
+Conference, U. Grigul et al., eds., Hemisphere, Washington, DC, 2, pp. 221–226,
+1982.
+[5] Hashish, M., “600 MPa Waterjet Technology Development,” High Pressure
+Technology, PVP-Vol. 406, pp. 135-140, 2000.
+[6] Watson, D. W., “Thermodynamic Analysis,” ASME Paper No. 97-GT-288, 1997.
+[7] Tung, C. Y., (1982), “Evaporative Heat Transfer in the Contact Line of a Mixture,”
+Ph.D. thesis, Rensselaer Polytechnic Institute, Troy, NY.
+
+10
+[8] Kwon, O. K., and Pletcher, R. H., (1981), “Prediction of the Incompressible Flow
+Over A Rearward-Facing Step,” Technical Report No. HTL-26, CFD-4, Iowa State
+Univ., Ames, IA.
+[9] Smith, R., (2002), “Conformal Lubricated Contact of Cylindrical Surfaces involved a
+Non-Steady Motion,” Ph.D. thesis http://www.cas.phys.unm.edu/rsmith/homepage.html.
+6.13 APPENDICES:
+Appendices are provided to give supplementary information, which if included in the main text
+may serve as a distraction and cloud the central theme under discussion. Common examples of
+information included in appendices are listing of computer programs used to obtain your results,
+documentation of experimental setups, standards required for your work, tables of raw data, and
+part drawings.
+ Appendices should be numbered using Arabic numerals, e.g. Appendix 1, Appendix
+2, etc.,
+ Each appendix must be given a descriptive title. Most appendices require at least an
+introductory paragraph explaining what the appendix contains and why.
+6.14 LIST OF PUBLICATIONS:
+The list of papers published by research scholar during the period of research shall be given
+under the heading “List of Publications”. The listing as per the format specified in section
+6.12 should be typed 4 spaces below the heading “LIST OF PUBLICATIONS” in single
+spacing left-justified.
+6.15 VITAE:
+A short biography of the author shall be made at the end of the Thesis and shall be
+prepared in double spacing and shall be restricted to a single page.
+7. AFTER THE VIVA-VOCE EXAMINATION:
+One copy with hard bound binding and one soft copy (pdf file) are to be submitted after the viva-
+voce examination with all the corrections suggested by the examiners has been carried out.
+8. BINDING SPECIFICATIONS
+ The thesis submitted for evaluation should be spiral binding, preferably. The cover should
+be printed in black letters and the text for printing should be identical to what has been
+prescribed for the title page.
+One hard copy submitted after the viva voce examination should be sewn and hard bound.
+Boards used should be of quality strong enough to support the thesis when standing on the
+shelf. The cover should be printed in golden letters and the text for printing should be
+identical to what has been prescribed for the title page. On the spine of the thesis should be
+printed in golden lettering of suitable size, from left to right, the title of the degree (i.e.,
+Ph.D), name of the candidate (title capitalization) and the year of submission.
+
+11
+8. PLAGIARISM:
+Plagiarism is the representation of any work or idea of another author as one's own. Remember
+at all times that plagiarism is a serious offence that could jeopardize an academic career. Scholars
+are reminded that they are required to respect standards of academic honesty and intellectual
+property in the case of all material used in the thesis.
+9. CONCLUDING REMARKS:
+ Your thesis must meet all formatting guidelines
+ Define unfamiliar terms before using them.
+ Every chapter must begin with an overview of the contents of that chapter.
+Similarly, every section and sub-section must begin with a brief overview of that
+section.
+ One paragraph is usually appropriate for each chapter or major section. One
+sentence may suffice for a short section.
+ Use short, simple sentences. Each sentence should express a single idea.
+ Use short, simple paragraphs. Each paragraph should express a single thought. Most
+paragraphs will be three to six sentences in length.
+ All units of measure should be in the SI system
+ If your research involves some form of modeling or analysis, develop the equations
+in the body of your text. Use “Microsoft Equation” or something similar to typeset
+your equations.
+ Place each equation on a separate line and number your equations sequentially.
+ Use tables when absolute numbers are important and graphs when trends are
+important. Always discuss a table or figure before presenting it.
+
+12
+ANNEXURE I
+(A typical Specimen of Cover Page & Title Page)
+<Font Style Times New Roman - Bold>
+STUDIES ON THE PROPERTIES OF SOME
+BIO-WASTAGES
+<Font Size 18> <1.5 line spacing>
+Thesis submitted in partial fulfillment of
+the requirements for the award of the
+degree of
+<Font Size 14> <1.5 line spacing>
+DOCTOR OF PHILOSOPHY
+IN
+MANAGEMENT
+<Font Size 16>
+By
+<Font Size 14>
+<CANDIDATE NAME>
+Regd. No.
+<Font Size 16>
+Under the supervision of
+<SUPERVISOR NAME>
+<CO-SUPERVISOR NAME>
+DEPARTMENT OF CIVIL ENGINEERING
+SCHOOL OF ENGINEERING AND
+TECHNOLOGYCENTURION UNIVERSITY OF
+TECHNOLOGYAND MANAGEMENT,
+
+13
+ODISHA
+<Font Size 16> <l.5 line spacing>
+NOVEMBER 2020
+<Font Size 14>
+
+14
+ANNEXURE II
+(A typical Specimen of Declaration)
+<Font Style Times New Roman, Font Size 12>
+DECLARATION BY THE RESEARCH SCHOLAR
+I, _ , hereby declare that the
+work, which is being presented in the thesis entitled, “
+”,
+in partial fulfilment of the requirements for the award of the degree of Doctor of Philosophy is my
+own work carried out by me under the supervision of Dr. (Supervisor)
+and Dr. (Co-Supervisor)
+during the period to in the
+Department of ,
+Faculty of
+CUTM, Odisha
+The matter presented in this Ph.D. Thesis has not been submitted elsewhere for the award of
+any other degree/diploma. I declare that I have faithfully acknowledged, given credit to and referred
+to the research workers wherever their works have been cited in the text and the body of the
+thesis. I further certify that I have not willfully lifted up some other’s work, para, text, data, results,
+etc., reported in the journals, books, magazines, reports, dissertations, theses, etc., or available at
+web-sites and have not included them in this Ph.D. thesis and cited as my own work.
+Place:
+Date:
+<<Name and Signature of the Scholar>>
+Certificate from the Supervisor(s)
+This is to certify that the above statement made by the candidate is correct to the best of
+my/our knowledge. Certified that a check for plagiarism has been made on the software available
+in the University and the contents of thesis have been found free from plagiarism within
+permissible limits.
+Name and Signature of the Supervisor Name and Signature of the
+(with seal) Co- Supervisor (with seal)
+(if applicable)
+
+15
+ANNEXURE II
+(A typical Specimen of Bonafide Certificate)
+<Font Style Times New Roman, Font Size 12>
+CERTIFICATE FOR COMPLETION OF MINIMUM REQUIREMENTS
+AS PER Ph.D. REGULATIONS
+This is to certify that Mr. /Ms. _ ,(Registration Number)
+Department of ,Faculty of ,
+of CUTM, ODISHA, a bonafide research scholar registered for the Ph.D. Degree under the
+supervision of Dr. ,
+has satisfactorily completed all the requirements for the submission of thesis for the award of
+Ph.D. degree as per provisions of the respective Ph.D. Regulations (Ph.D Regulations: 2006, 2014
+& 2017). He / She has successfully completed the course work and well defended the Research
+Plan Proposal Seminar and the Pre-Submission Seminar presented before the SRC. He / She also
+published research paper(s) in refereed journals of repute, approved by the University and
+presented _ _ research paper(s) in conference / seminars.
+Place:
+Date:
+Name and Signature of the Supervisor
+(with seal)
+Name and Signature of the Head of
+the Research Centre (with seal)
+
+16
+ANNEXURE IV
+<Font Style Times New Roman, Font Size 12>
+COPYRIGHT TRANSFER CERTIFICATE
+Title of the Thesis :
+Name of the Research Scholar :
+Register Number :
+Department :
+Copyright Transfer
+The undersigned hereby assigns to the CUTM, all rights under copyright that may exist in
+and for the above thesis submitted for the award of the Ph.D. degree.
+Place:
+Name and Signature of the Research Scholar
+Date:
+[Note:
+However, the author may reproduce or authorize others to reproduce material extracted
+verbatim from the thesis or derivative of the thesis for author’s personal use, provided that the
+source and the University’s copyright notice are adequately acknowledged. Also, refer Clause No.:
+16 (2006 Regulations), Clause No.: 22 (2014 Regulations) and Clause No. 20 (2017 Regulations)]
+
+17
+CHAPTER
+NO.
+ANNEXURE V
+(A typical Specimen of Table of Contents)
+<Font Style Times New Roman, Font Size 14>
+TABLE OF CONTENTS
+TITLE PAGE
+NO.
+ABSTRACT iii
+LIST OF TABLES xvi
+LIST OF FIGURES xviii
+LIST OF SYMBOLS, ABBREVIATIONS xxvii
+1. INTRODUCTION 1
+1.1.1 GENERAL 1
+1.2 USE OF INDUSTRIAL WASTE IN CONCRETE- MAKING
+2
+1.2.1 General 5
+1.2.2 Beneficiation Ceramic Waste 12
+1.2.3 Test on Ceramic Waste Coarse Aggregate 19
+1.2.3.1 General
+1.2.3.2 Beneficiation Ceramic Waste 25
+1.2.3.3 Test on Ceramic Waste Coarse Aggregate
+29
+1.3 SUSTAINABLE CONCRETE TECHNOLOGY
+33
+1.4 CERAMIC INDUSTRIAL WASTE AS COARSE
+AGGREGATE 45
+2. LITERATURE REVIEW 58
+2.1 GENERAL
+2.2 ALTERNATE AGGREGATES 75
+2.3 RECYCLING 99

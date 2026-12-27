@@ -25,20 +25,45 @@ const DODATAK = /(?:\s*[（(][^（）()]*[）)]|\s*(?:の)?(?:オリジナルサ
 const bezDodatka = (n) => (JAPANSKI.test(n) ? n.replace(DODATAK, '').trim() || n : n);
 const OPCENITO = /^(?:大学|各|全)?(?:学部|研究科|大学院|学科|専攻|コース)(?:[・･\/ ]*(?:学部|研究科|大学院|学科|専攻|コース))*$/;
 
+/** Rijec koja imenuje sastavnicu na jezicima izvan hrvatskog kruga; u naslovu weba razdvaja naziv od slogana i izbornika. */
+const SASTAVNICA = /college|school|facult|institut|academy|department|universit|faculdade|escola|departamento|学部|研究科|研究院|学府|学群|学環|学院/i;
+const UVOD = /^(?:[├└|:\s]+|(?:visit |official )?web ?(?:site|サイト)(?: [–-])? |(?:home(?:page)?|welcome to) *[-–:]? *(?=\p{Lu}))+/iu;
+/** Naslov stranice koja pripada fakultetu, ali ga ne predstavlja: upisi, natjecaji, prijava, laboratorij, centar. */
+const NIJE_SASTAVNICA = /https?:|\b(?:admissions? (?:open|announce|brochure)|online admission|apply |applications? invited|e-tender|login|paym?ent|blog|repository|recruit|positions at|catalogue|examinations?\b|nodal officer|placement|scholarship|iqac|activity report|journal\b|robotics club|registration for|entrance exam|executive education|idea lab|office|regulations|educational experiences|master's (?:course|program)|graduating cohort)|\((?:master|doctorate)[,)]|^(?:centro|n[uú]cleo|membro|plataforma|servi[cç]o|associa[cç]|[A-Z+]{3,}(?: [-–] | )?centro|inforestudante|instituto de (?:investiga|engenharia de sistemas|telecom))|école professionnelle|escuela profesional|^école$/i;
+/** "Home | School of Law | RK University, Best University" je "School of Law"; naslov bez sastavnice daje prazan naziv. */
+export function nazivIzNaslova(n) {
+  if (NIJE_SASTAVNICA.test(n)) return '';
+  const dijelovi = n.split(/\s*[|｜]\s*|\s+I\s+(?=\p{Lu}\p{Ll})|\s*::\S*/u).map((d) => d.replace(UVOD, '').trim()).filter((d) => d && !/^(?:home(?:page)?|website|campus)$/i.test(d));
+  if (dijelovi.length < 2) return dijelovi[0] ?? '';
+  if (dijelovi.some((d) => NIJE_SASTAVNICA.test(d))) return '';
+  const prvi = dijelovi.find((d) => SASTAVNICA.test(d) && !/^(?:best|top|leading)\b/i.test(d));
+  return prvi ?? '';
+}
+
 /**
  * Isti fakultet sveuciliste cesto poveze i s pomocnim adresama (imenik, raspored, repozitorij) pod istim nazivom.
  * Ostaje najkraca adresa: "fmk.utb.cz", a ne "diplomky.fmk.utb.cz". Samo sveuciliste (prva jedinica) ostaje uvijek.
  */
 export function jedanPoNazivu(ustanove) {
   return ustanove.map((u) => {
-    const [sve, ...druge] = u.sastavnice.map((s) => ({ ...s, naziv: bezDodatka(nazivBezOsobe(cistiNaziv(s.naziv)).replace(/ ?arrow_\w+$/, '')) }));
-    const ostale = druge.filter((s) => jeNaziv(s.naziv));
+    const druge = u.sastavnice.slice(1).map((s) => ({ ...s, naziv: bezDodatka(nazivIzNaslova(nazivBezOsobe(cistiNaziv(s.naziv)).replace(/ ?arrow_\w+$/, ''))) }));
+    const ostale = druge.filter((s) => s.naziv && jeNaziv(s.naziv));
     const najbolja = new Map();
     for (const s of ostale) {
       const k = svedi(s.naziv); const dosad = najbolja.get(k);
       if (!dosad || adresa(s).length < adresa(dosad).length) najbolja.set(k, s);
     }
-    return { ...u, sastavnice: [sve, ...ostale.filter((s) => najbolja.get(svedi(s.naziv)) === s)] };
+    return { ...u, sastavnice: [...u.sastavnice.slice(0, 1).map((s) => ({ ...s, naziv: cistiNaziv(s.naziv) })), ...ostale.filter((s) => najbolja.get(svedi(s.naziv)) === s)] };
+  });
+}
+
+/** Indija ima dvanaest ustanova "Government Medical College". Druga i svaka sljedeca dobiva broj, a njezine jedinice isti pocetak oznake. */
+function razlikujUstanove(ustanove) {
+  const vid = new Set();
+  return ustanove.map((u) => {
+    let id = u.id; for (let n = 2; vid.has(id); n += 1) id = `${u.id}-${n}`;
+    vid.add(id);
+    return id === u.id ? u : { ...u, id, sastavnice: u.sastavnice.map((s) => ({ ...s, id: s.id.startsWith(`${u.id}-`) ? id + s.id.slice(u.id.length).replace(/^-sve-\d+$/, '-sve') : s.id })) };
   });
 }
 
@@ -46,7 +71,8 @@ export function jedanPoNazivu(ustanove) {
  * Sveuciliste na svojim stranicama navodi i fakultete drugih sveucilista. Takav fakultet ide ustanovi cija je to
  * domena. Oznaka je kljuc pod kojim se cuvaju nalazi, pa bi dvije iste oznake pregazile jedna drugu.
  */
-export function urediJedinice(ustanove) {
+export function urediJedinice(popis) {
+  const ustanove = razlikujUstanove(popis);
   const domene = ustanove.map((u) => domacin(u.sastavnice[0].web));
   const vlasnik = (web) => {
     const moguce = domene.map((d, i) => ({ d, i })).filter(({ d }) => belongsTo(domacin(web), [d])).sort((a, b) => b.d.length - a.d.length);

@@ -3,15 +3,6 @@
  "pregledano": "2026-12-27",
  "nalazi": [
   {
-   "id": "pt-cdrsp-sve",
-   "naziv": "CDRsp",
-   "web": "https://cdrsp.ipleiria.pt/",
-   "stranica": 15,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
    "id": "pt-instituto-superior-de-educacao-e-trabalho-sve",
    "naziv": "Instituto Superior de Educação e Trabalho",
    "web": "https://www.iset.pt/",
@@ -31,21 +22,12 @@
   },
   {
    "id": "pt-ipcb-sve",
-   "naziv": "IPCB",
+   "naziv": "Universidade Politécnica de Castelo Branco",
    "web": "https://ipcb.pt/",
    "stranica": 213,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
-  },
-  {
-   "id": "pt-clepul-sve",
-   "naziv": "CLEPUL",
-   "web": "https://clepul.letras.ulisboa.pt/",
-   "stranica": 2,
-   "zapreka": "Connection reset by peer (os error 104)",
-   "dokumenti": [],
-   "stanje": "nedostupno"
   },
   {
    "id": "pt-cambridge-school-sve",
@@ -57,17 +39,8 @@
    "stanje": "ništa"
   },
   {
-   "id": "pt-laboratorio-de-medidas-electricas-sve",
-   "naziv": "Laboratório de Medidas Eléctricas",
-   "web": "https://www.dee.isep.ipp.pt/",
-   "stranica": 52,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
    "id": "pt-ipluso-sve",
-   "naziv": "IPLUSO",
+   "naziv": "Instituto Politécnico da Lusofonia",
    "web": "https://www.ipluso.pt/",
    "stranica": 202,
    "zapreka": null,
@@ -94,7 +67,7 @@
   },
   {
    "id": "pt-instituto-superior-de-ciencias-educativas-sve",
-   "naziv": "Instituto Superior de Ciências Educativas",
+   "naziv": "Instituto Superior de Lisboa e Vale do Tejo",
    "web": "https://www.isce.pt/",
    "stranica": 153,
    "zapreka": null,
@@ -103,7 +76,7 @@
   },
   {
    "id": "pt-unidade-tecnologica-de-radioesterilizacao-sve",
-   "naziv": "UTR",
+   "naziv": "Unidade Tecnológica de Radioesterilização",
    "web": "https://utr.ctn.tecnico.ulisboa.pt/",
    "stranica": 50,
    "zapreka": null,
@@ -111,26 +84,8 @@
    "stanje": "ništa"
   },
   {
-   "id": "pt-centro-de-territorio-ambiente-e-construcao-sve",
-   "naziv": "Centro de Território Ambiente e Construção",
-   "web": "https://ctac.uminho.pt/",
-   "stranica": 137,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-fundacao-conservatorio-regional-de-gaia-sve",
-   "naziv": "Fundação Conservatório Regional de Gaia",
-   "web": "http://www.conservatoriodegaia.org/",
-   "stranica": 5,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
    "id": "pt-universidade-de-coimbra-unidade-de-investigacao-e-desenvolvi-sve",
-   "naziv": "QFM",
+   "naziv": "Universidade de Coimbra Unidade de Investigação e Desenvolvimento Química-Física Molecular",
    "web": "https://qfm.uc.pt/",
    "stranica": 201,
    "zapreka": null,
@@ -147,15 +102,6 @@
    "stanje": "ništa"
   },
   {
-   "id": "pt-externato-da-luz-sve",
-   "naziv": "Externato da Luz",
-   "web": "http://externatodaluz.com/",
-   "stranica": 21,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
    "id": "pt-instituto-de-etnomusicologia-centro-de-estudos-em-musica-e-d-sve",
    "naziv": "Instituto de Etnomusicologia - Centro de Estudos em Música e Dança",
    "web": "https://www.inetmd.pt/",
@@ -166,7 +112,7 @@
   },
   {
    "id": "pt-cesap-sve",
-   "naziv": "CESAP",
+   "naziv": "Cooperativa de Ensino Superior Artístico do Porto",
    "web": "https://cesap.pt/",
    "stranica": 16,
    "zapreka": null,
@@ -175,7 +121,7 @@
   },
   {
    "id": "pt-teoria-e-historia-do-direito-sve",
-   "naziv": "THD",
+   "naziv": "Teoria e História do Direito",
    "web": "https://www.iuris.edu.pt/",
    "stranica": 74,
    "zapreka": null,
@@ -184,7 +130,7 @@
   },
   {
    "id": "pt-atlantico-business-school-sve",
-   "naziv": "ABS",
+   "naziv": "Atlântico Business School",
    "web": "https://www.abs.pt/",
    "stranica": 112,
    "zapreka": null,
@@ -222,15 +168,6 @@
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
-  },
-  {
-   "id": "pt-universidade-catolica-portuguesa-braga-cefh",
-   "naziv": "Centro de Estudos Filosóficos e Humanísticos",
-   "web": "https://cefh.braga.ucp.pt/",
-   "stranica": 2,
-   "zapreka": "Connection reset by peer (os error 104)",
-   "dokumenti": [],
-   "stanje": "nedostupno"
   },
   {
    "id": "pt-instituto-politecnico-da-maia-sve",
@@ -275,8 +212,8 @@
    "stanje": "ništa"
   },
   {
-   "id": "pt-centro-de-imagem-biomedica-e-investigacao-translacional-sve",
-   "naziv": "Centro de Imagem Biomédica e Investigação Translacional",
+   "id": "pt-universidade-de-coimbra-sve",
+   "naziv": "Universidade de Coimbra",
    "web": "https://www.uc.pt/",
    "stranica": 3,
    "zapreka": "HTTP 403",
@@ -297,15 +234,6 @@
    "naziv": "Universidade Nova de Lisboa Associação para a Inovação e Desenvolvimento da FCT",
    "web": "https://www.fct.unl.pt/",
    "stranica": 331,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-universidade-nova-de-lisboa-associacao-para-a-inovacao-e-des-ae",
-   "naziv": "AEFCT | Associação dos Estudantes da Faculdade de Ciências e Tecnologia da Universidade NOVA de Lisboa",
-   "web": "https://ae.fct.unl.pt/",
-   "stranica": 136,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
@@ -338,24 +266,6 @@
    "stanje": "ništa"
   },
   {
-   "id": "pt-ipl-nide-sve",
-   "naziv": "IPL NIDE",
-   "web": "https://sites.ipleiria.pt/",
-   "stranica": 202,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-cfcul-sve",
-   "naziv": "CFCUL",
-   "web": "https://cfcul.ciencias.ulisboa.pt/",
-   "stranica": 2,
-   "zapreka": "certifikat",
-   "dokumenti": [],
-   "stanje": "nedostupno"
-  },
-  {
    "id": "pt-lisbon-school-of-design-sve",
    "naziv": "Lisbon School of Design",
    "web": "https://lsd.pt/",
@@ -384,7 +294,7 @@
   },
   {
    "id": "pt-universidade-politecnica-de-braganca-sve",
-   "naziv": "IPB",
+   "naziv": "Universidade Politécnica de Bragança",
    "web": "https://unipb.pt/",
    "stranica": 2,
    "zapreka": null,
@@ -402,27 +312,9 @@
   },
   {
    "id": "pt-edcn-sve",
-   "naziv": "EDCN",
+   "naziv": "Escola Artística de Dança do Conservatório Nacional",
    "web": "https://edcn.pt/",
    "stranica": 104,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-cfisuc-sve",
-   "naziv": "CFisUC",
-   "web": "https://cfisuc.fis.uc.pt/",
-   "stranica": 201,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-academia-de-musica-de-lisboa-sve",
-   "naziv": "Academia de Música de Lisboa",
-   "web": "https://academiamusicalisboa.com/",
-   "stranica": 2,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
@@ -447,7 +339,7 @@
   },
   {
    "id": "pt-ipbeja-sve",
-   "naziv": "IPBeja",
+   "naziv": "Universidade Politécnica de Beja",
    "web": "https://www.ipbeja.pt/",
    "stranica": 5,
    "zapreka": "Connection reset by peer (os error 104)",
@@ -473,24 +365,6 @@
    "stanje": "nedostupno"
   },
   {
-   "id": "pt-instituto-superior-de-entre-douro-e-vouga-inforestudante",
-   "naziv": "InforEstudante - Instituto Superior de Entre Douro e Vouga",
-   "web": "https://inforestudante.isvouga.pt/",
-   "stranica": 10,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-instituto-superior-de-entre-douro-e-vouga-verificacaodocumentos",
-   "naziv": "Serviço de Verificação de Autenticidade de Documentos - Instituto Superior de Entre Douro e Vouga",
-   "web": "https://verificacaodocumentos.isvouga.pt/",
-   "stranica": 7,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
    "id": "pt-cooperativa-de-ensino-superior-politecnico-e-universitario-sve",
    "naziv": "Cooperativa de Ensino Superior Politécnico e Universitário",
    "web": "https://www.cespu.pt/",
@@ -498,42 +372,6 @@
    "zapreka": "Connection reset by peer (os error 104)",
    "dokumenti": [],
    "stanje": "nedostupno"
-  },
-  {
-   "id": "pt-laboratorio-associado-ciceco-instituto-de-materiais-de-aveir-sve",
-   "naziv": "Laboratório Associado CICECO – Instituto de Materiais de Aveiro",
-   "web": "https://www.ciceco.ua.pt/",
-   "stranica": 201,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-associacao-para-a-formacao-profissional-e-investigacao-sve",
-   "naziv": "Associação para a Formação Profissional e Investigação",
-   "web": "https://www.unave.pt/",
-   "stranica": 9,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-cftp-sve",
-   "naziv": "CFTP",
-   "web": "https://cftp.ist.utl.pt/",
-   "stranica": 202,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-cmad-sve",
-   "naziv": "CMAD",
-   "web": "https://www.cmadd.com/",
-   "stranica": 39,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
   },
   {
    "id": "pt-instituto-superior-de-linguas-e-administracao-sve",
@@ -564,7 +402,7 @@
   },
   {
    "id": "pt-libphys-sve",
-   "naziv": "LIBPHYS",
+   "naziv": "LIBPhys-UL",
    "web": "https://libphys.pt/",
    "stranica": 201,
    "zapreka": null,
@@ -573,7 +411,7 @@
   },
   {
    "id": "pt-universidade-de-leiria-e-oeste-sve",
-   "naziv": "IPL",
+   "naziv": "Universidade de Leiria e Oeste",
    "web": "https://www.ulo.pt/",
    "stranica": 201,
    "zapreka": null,
@@ -611,15 +449,6 @@
    "stanje": "ništa"
   },
   {
-   "id": "pt-editora-mundos-sociais-sve",
-   "naziv": "Editora Mundos Sociais",
-   "web": "https://www.mundossociais.com/",
-   "stranica": 2,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
    "id": "pt-comprehensive-health-research-centre-sve",
    "naziv": "Comprehensive Health Research Centre",
    "web": "https://www.chrc.pt/",
@@ -629,17 +458,8 @@
    "stanje": "ništa"
   },
   {
-   "id": "pt-laboratorio-de-inteligencia-artificial-aplicada-sve",
-   "naziv": "2AI",
-   "web": "https://2ai.ipca.pt/",
-   "stranica": 2,
-   "zapreka": "Connection reset by peer (os error 104)",
-   "dokumenti": [],
-   "stanje": "nedostupno"
-  },
-  {
    "id": "pt-instituto-superior-de-ciencias-do-trabalho-e-da-empresa-sve",
-   "naziv": "Instituto Superior de Ciências do Trabalho e da Empresa",
+   "naziv": "Iscte – Instituto Universitário de Lisboa",
    "web": "https://www.iscte-iul.pt/",
    "stranica": 795,
    "zapreka": null,
@@ -656,28 +476,10 @@
    "stanje": "ništa"
   },
   {
-   "id": "pt-instituto-superior-de-ciencias-do-trabalho-e-da-empresa-dre",
-   "naziv": "Regulations of the School of Social and Human Sciences (DR nº 127 - 2nd series)",
-   "web": "http://dre.pt/",
-   "stranica": 5,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
    "id": "pt-universidade-do-algarve-sve",
    "naziv": "Universidade do Algarve",
    "web": "https://www.ualg.pt/",
    "stranica": 102,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-universidade-do-algarve-ccmar",
-   "naziv": "Centro de Ciências do Mar",
-   "web": "https://ccmar.ualg.pt/",
-   "stranica": 203,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
@@ -778,37 +580,10 @@
    "stanje": "nedostupno"
   },
   {
-   "id": "pt-instituto-politecnico-do-porto-laboratorio-de-sistemas-auton-sve",
-   "naziv": "Instituto Politécnico do Porto Laboratório de Sistemas Autónomos",
-   "web": "https://www.lsa.isep.ipp.pt/",
-   "stranica": 57,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-centro-cardiovascular-da-universidade-de-lisboa-sve",
-   "naziv": "Centro Cardiovascular da Universidade de Lisboa",
-   "web": "https://ccul.pt/",
-   "stranica": 86,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
    "id": "pt-ess-norte-cvp-sve",
-   "naziv": "ESS Norte CVP",
+   "naziv": "Escola Superior de Saúde Norte da Cruz Vermelha Portuguesa",
    "web": "https://essnortecvp.pt/",
    "stranica": 213,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-emst-sve",
-   "naziv": "EMST",
-   "web": "https://steotonio.pt/",
-   "stranica": 121,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
@@ -823,37 +598,10 @@
    "stanje": "ništa"
   },
   {
-   "id": "pt-tagv-sve",
-   "naziv": "TAGV",
-   "web": "https://tagv.pt/",
-   "stranica": 201,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
    "id": "pt-escola-superior-de-tecnologia-da-saude-de-coimbra-sve",
    "naziv": "Escola Superior de Tecnologia da Saúde de Coimbra",
    "web": "https://www.estescoimbra.pt/",
    "stranica": 205,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-centro-de-quimica-sve",
-   "naziv": "Centro de Química",
-   "web": "https://www.cq.uminho.pt/",
-   "stranica": 201,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-laboratorio-de-metodos-matematicos-sve",
-   "naziv": "Laboratório de Métodos Matemáticos",
-   "web": "https://labmm.fmh.ulisboa.pt/",
-   "stranica": 43,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
@@ -869,7 +617,7 @@
   },
   {
    "id": "pt-universidade-politecnica-de-setubal-sve",
-   "naziv": "IPS",
+   "naziv": "Universidade Politécnica de Setúbal",
    "web": "https://www.ips.pt/",
    "stranica": 2,
    "zapreka": "certifikat",
@@ -911,24 +659,6 @@
    "stanje": "nedostupno"
   },
   {
-   "id": "pt-universidade-de-lisboa-ceg",
-   "naziv": "Centro de Estudos Geográficos | CEG",
-   "web": "https://ceg.igot.ulisboa.pt/",
-   "stranica": 201,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-universidade-de-lisboa-centroclassicos",
-   "naziv": "Centro de Estudos Clássicos – Bridging Past and Future",
-   "web": "https://centroclassicos.letras.ulisboa.pt/",
-   "stranica": 113,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
    "id": "pt-universidade-de-lisboa-contactos",
    "naziv": "Museus e Instituto de Investigação Científica Tropical",
    "web": "https://contactos.ulisboa.pt/",
@@ -947,29 +677,11 @@
    "stanje": "ništa"
   },
   {
-   "id": "pt-universidade-de-lisboa-inesc-id",
-   "naziv": "Instituto de Engenharia de Sistemas e Computadores, Investigação e Desenvolvimento em Lisboa",
-   "web": "https://www.inesc-id.pt/",
-   "stranica": 207,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
    "id": "pt-universidade-de-lisboa-isa",
    "naziv": "Instituto Superior de Agronomia",
    "web": "https://www.isa.ulisboa.pt/",
    "stranica": 2,
    "zapreka": "received fatal alert: HandshakeFailure",
-   "dokumenti": [],
-   "stanje": "nedostupno"
-  },
-  {
-   "id": "pt-universidade-de-lisboa-it",
-   "naziv": "Instituto de Telecomunicações",
-   "web": "https://www.it.pt/",
-   "stranica": 2,
-   "zapreka": "Connection reset by peer (os error 104)",
    "dokumenti": [],
    "stanje": "nedostupno"
   },
@@ -993,7 +705,7 @@
   },
   {
    "id": "pt-universidade-de-lisboa-enfermagem",
-   "naziv": "Homepage | ESEUL – Escola Superior de Enfermagem da Universidade de Lisboa",
+   "naziv": "ESEUL – Escola Superior de Enfermagem da Universidade de Lisboa",
    "web": "https://enfermagem.ulisboa.pt/",
    "stranica": 120,
    "zapreka": null,
@@ -1011,7 +723,7 @@
   },
   {
    "id": "pt-isla-sve",
-   "naziv": "ISLA",
+   "naziv": "ISLA Santarém - Instituto Politécnico",
    "web": "https://www.islasantarem.pt/",
    "stranica": 101,
    "zapreka": null,
@@ -1036,18 +748,9 @@
   },
   {
    "id": "pt-instituto-nacional-de-administracao-sve",
-   "naziv": "Instituto Nacional de Administração",
+   "naziv": "Instituto Nacional de Administração, I. P.",
    "web": "https://www.ina.pt/",
    "stranica": 615,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-gauma-sve",
-   "naziv": "GAUMa",
-   "web": "https://astro.web.uma.pt/",
-   "stranica": 18,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
@@ -1088,7 +791,7 @@
   },
   {
    "id": "pt-instituto-politecnico-de-coimbra-sve",
-   "naziv": "Instituto Politécnico de Coimbra",
+   "naziv": "Universidade Politécnica de Coimbra",
    "web": "https://www.ipc.pt/",
    "stranica": 205,
    "zapreka": null,
@@ -1120,7 +823,7 @@
   },
   {
    "id": "pt-ivar-sve",
-   "naziv": "IVAR",
+   "naziv": "Instituto de Investigação em Vulcanologia e Avaliação de Riscos",
    "web": "https://www.cvarg.azores.gov.pt/",
    "stranica": 2,
    "zapreka": "tunnel error: unsuccessful",
@@ -1137,28 +840,10 @@
    "stanje": "ništa"
   },
   {
-   "id": "pt-centro-de-ecologia-evolucao-e-alteracoes-ambientais-sve",
-   "naziv": "Centro de Ecologia Evolução e Alterações Ambientais",
-   "web": "https://www.ce3c.pt/",
-   "stranica": 7,
-   "zapreka": "peer closed connection without sending TLS close_notify: https://docs.rs/rustls/",
-   "dokumenti": [],
-   "stanje": "nedostupno"
-  },
-  {
    "id": "pt-isel-sve",
-   "naziv": "ISEL",
+   "naziv": "Instituto Superior de Engenharia de Lisboa",
    "web": "https://www.isel.pt/",
    "stranica": 112,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-isel-ceeq",
-   "naziv": "CEEQ - Centro de Estudos de Engenharia Química",
-   "web": "https://ceeq.isel.pt/",
-   "stranica": 18,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
@@ -1173,15 +858,6 @@
    "stanje": "ništa"
   },
   {
-   "id": "pt-instituto-universitario-egas-moniz-laboratorio-de-ciencias-f-sve",
-   "naziv": "Instituto Universitário Egas Moniz Laboratório de Ciências Forenses e Psicológicas Egas Moniz",
-   "web": "https://www.lcfpem.com/",
-   "stranica": 2,
-   "zapreka": "tunnel error: unsuccessful",
-   "dokumenti": [],
-   "stanje": "nedostupno"
-  },
-  {
    "id": "pt-universidade-autonoma-de-lisboa-sve",
    "naziv": "Universidade Autónoma de Lisboa",
    "web": "https://autonoma.pt/",
@@ -1189,33 +865,6 @@
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
-  },
-  {
-   "id": "pt-cibb-sve",
-   "naziv": "CIBB",
-   "web": "https://cibb.uc.pt/",
-   "stranica": 201,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-centro-de-quimica-da-madeira-sve",
-   "naziv": "CQM",
-   "web": "https://cqm.uma.pt/",
-   "stranica": 222,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-agrupamento-de-escolas-nuno-alvares-sve",
-   "naziv": "Agrupamento de Escolas Nuno Álvares",
-   "web": "http://www.aenacb.pt/",
-   "stranica": 2,
-   "zapreka": "trazi preglednik",
-   "dokumenti": [],
-   "stanje": "nedostupno"
   },
   {
    "id": "pt-escola-superior-artistica-do-porto-sve",
@@ -1236,15 +885,6 @@
    "stanje": "ništa"
   },
   {
-   "id": "pt-centro-de-astrofisica-da-universidade-do-porto-sve",
-   "naziv": "Centro de Astrofísica da Universidade do Porto",
-   "web": "http://www.astro.up.pt/",
-   "stranica": 201,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
    "id": "pt-eurolinguas-sve",
    "naziv": "Eurolínguas",
    "web": "https://eurolinguas.pt/",
@@ -1254,26 +894,8 @@
    "stanje": "ništa"
   },
   {
-   "id": "pt-fundacao-raquel-e-martin-sain-sve",
-   "naziv": "Fundação Raquel e Martin Sain",
-   "web": "https://www.fundacao-sain.pt/",
-   "stranica": 2,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-fundacao-raquel-e-martin-sain-iefp",
-   "naziv": "Instituto de Emprego e Formação Profissional, IP",
-   "web": "https://www.iefp.pt/",
-   "stranica": 640,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
    "id": "pt-escola-superior-nautica-infante-d-henrique-sve",
-   "naziv": "Escola Superior Náutica Infante D. Henrique",
+   "naziv": "Escola Superior Náutica Infante Dom Henrique",
    "web": "https://www.enautica.pt/",
    "stranica": 201,
    "zapreka": null,
@@ -1290,15 +912,6 @@
    "stanje": "ništa"
   },
   {
-   "id": "pt-catedra-educacao-cidadania-e-diversidade-cultural-sve",
-   "naziv": "Cátedra Educação Cidadania e Diversidade Cultural",
-   "web": "https://catedraunesco.ulusofona.pt/",
-   "stranica": 67,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
    "id": "pt-instituto-superior-de-ciencias-da-administracao-sve",
    "naziv": "Instituto Superior de Ciências da Administração",
    "web": "https://www.iscad.pt/",
@@ -1309,7 +922,7 @@
   },
   {
    "id": "pt-instituto-de-ciencias-sociais-sve",
-   "naziv": "Instituto de Ciências Sociais",
+   "naziv": "Instituto de Ciências Sociais da Universidade de Lisboa",
    "web": "https://www.ics.ulisboa.pt/",
    "stranica": 53,
    "zapreka": null,
@@ -1318,7 +931,7 @@
   },
   {
    "id": "pt-isce-douro-sve",
-   "naziv": "ISCE DOURO",
+   "naziv": "Instituto Superior de Ciências Educativas do Douro",
    "web": "https://www.iscedouro.pt/",
    "stranica": 188,
    "zapreka": null,
@@ -1326,17 +939,8 @@
    "stanje": "ništa"
   },
   {
-   "id": "pt-cmac-sve",
-   "naziv": "CMAC",
-   "web": "https://www.cmac.pt/",
-   "stranica": 92,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
    "id": "pt-universidade-politecnica-de-viseu-sve",
-   "naziv": "IPV",
+   "naziv": "Universidade Politécnica de Viseu",
    "web": "https://ipv.pt/",
    "stranica": 289,
    "zapreka": null,
@@ -1354,7 +958,7 @@
   },
   {
    "id": "pt-universidade-politecnica-da-guarda-sve",
-   "naziv": "IPG",
+   "naziv": "Universidade Politécnica da Guarda",
    "web": "https://politecnicoguarda.pt/",
    "stranica": 229,
    "zapreka": null,
@@ -1362,17 +966,8 @@
    "stanje": "ništa"
   },
   {
-   "id": "pt-cmuc-sve",
-   "naziv": "CMUC",
-   "web": "https://cmuc.mat.uc.pt/",
-   "stranica": 201,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
    "id": "pt-esel-sve",
-   "naziv": "ESEL",
+   "naziv": "Escola Superior de Enfermagem da Universidade de Lisboa",
    "web": "https://esel.pt/",
    "stranica": 155,
    "zapreka": null,
@@ -1381,7 +976,7 @@
   },
   {
    "id": "pt-iscsp-sve",
-   "naziv": "ISCSP",
+   "naziv": "Universidade de Lisboa Instituto do Oriente",
    "web": "https://ioriente.iscsp.ulisboa.pt/",
    "stranica": 3,
    "zapreka": "trazi preglednik",
@@ -1398,28 +993,10 @@
    "stanje": "nedostupno"
   },
   {
-   "id": "pt-cesab-sve",
-   "naziv": "CESAB",
-   "web": "https://catedra-alberto-benveniste.org/",
-   "stranica": 2,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
    "id": "pt-instituto-universitario-militar-sve",
-   "naziv": "IUM",
+   "naziv": "Instituto Universitário Militar",
    "web": "https://www.ium.pt/",
    "stranica": 201,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-lacm-sve",
-   "naziv": "LACM",
-   "web": "https://lacm.fade.up.pt/",
-   "stranica": 54,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
@@ -1468,18 +1045,9 @@
   },
   {
    "id": "pt-instituto-politecnico-de-santarem-sve",
-   "naziv": "Instituto Politécnico de Santarém",
+   "naziv": "Universidade Politécnica de Santarém",
    "web": "https://www.ipsantarem.pt/",
    "stranica": 407,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-instituto-politecnico-de-santarem-cernas",
-   "naziv": "CERNAS – Centro de Estudos de Recursos Naturais, Ambiente e Sociedade",
-   "web": "https://cernas.org/",
-   "stranica": 201,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
@@ -1503,8 +1071,8 @@
    "stanje": "ništa"
   },
   {
-   "id": "pt-gp-i-sve",
-   "naziv": "GP&I",
+   "id": "pt-instituto-superior-miguel-torga-sve",
+   "naziv": "Instituto Superior Miguel Torga",
    "web": "https://ismt.pt/",
    "stranica": 202,
    "zapreka": null,
@@ -1531,7 +1099,7 @@
   },
   {
    "id": "pt-universidade-lusiada-centro-universitario-lusiada-norte-camp-sve",
-   "naziv": "ULP",
+   "naziv": "Universidade Lusíada - Centro Universitário Lusíada - Norte (campus do Porto)",
    "web": "https://www.por.ulusiada.pt/",
    "stranica": 30,
    "zapreka": null,
@@ -1539,28 +1107,10 @@
    "stanje": "ništa"
   },
   {
-   "id": "pt-universidade-lusiada-centro-universitario-lusiada-norte-camp-cejeia",
-   "naziv": "CEJEIA - Centro de Estudos Jurídicos, Económicos, Internacionais e Ambientais",
-   "web": "https://cejeia.ulusiada.pt/",
-   "stranica": 2,
-   "zapreka": "Connection reset by peer (os error 104)",
-   "dokumenti": [],
-   "stanje": "nedostupno"
-  },
-  {
    "id": "pt-escola-superior-de-enfermagem-de-santa-maria-sve",
    "naziv": "Escola Superior de Enfermagem de Santa Maria",
    "web": "https://www.santamariasaude.pt/",
    "stranica": 115,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-escola-superior-de-enfermagem-de-santa-maria-inforestudante",
-   "naziv": "InforEstudante - Escola Superior de Saúde Santa Maria",
-   "web": "https://inforestudante.santamariasaude.pt/",
-   "stranica": 10,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
@@ -1579,24 +1129,6 @@
    "naziv": "Universidade de Évora",
    "web": "https://www.uevora.pt/",
    "stranica": 201,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-universidade-de-evora-cefage",
-   "naziv": "CEFAGE Centro de Estudos e Formação Avançada em Gestão e Economia",
-   "web": "https://www.cefage.uevora.pt/",
-   "stranica": 202,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-universidade-de-evora-ecs",
-   "naziv": "Centro de Línguas da Escola de Ciências Sociais (CLECS)",
-   "web": "https://www.ecs.uevora.pt/",
-   "stranica": 422,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
@@ -1630,7 +1162,7 @@
   },
   {
    "id": "pt-ess-fp-sve",
-   "naziv": "ESS-FP",
+   "naziv": "Escola Superior de Saúde da Fundação 'Fernando Pessoa'",
    "web": "https://ess.fernandopessoa.pt/",
    "stranica": 156,
    "zapreka": null,
@@ -1647,15 +1179,6 @@
    "stanje": "nedostupno"
   },
   {
-   "id": "pt-conservatorio-de-musica-de-barcelos-sve",
-   "naziv": "CMB",
-   "web": "https://cmb.edu.pt/",
-   "stranica": 29,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
    "id": "pt-instituto-politecnico-de-portalegre-bioenergy-and-business-i-sve",
    "naziv": "Instituto Politécnico de Portalegre Bioenergy and Business Incubator of Portalegre",
    "web": "https://www.biobip.pt/",
@@ -1665,37 +1188,10 @@
    "stanje": "ništa"
   },
   {
-   "id": "pt-edicoes-universitarias-lusofonas-sve",
-   "naziv": "Edições Universitárias Lusófonas",
-   "web": "https://edicoes.ulusofona.pt/",
-   "stranica": 201,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
    "id": "pt-escola-superior-de-hotelaria-e-turismo-do-estoril-sve",
    "naziv": "Escola Superior de Hotelaria e Turismo do Estoril",
    "web": "https://www.eshte.pt/",
    "stranica": 155,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-ae-briteiros-sve",
-   "naziv": "AE Briteiros",
-   "web": "https://www.aebriteiros.pt/",
-   "stranica": 2,
-   "zapreka": "nedostupno",
-   "dokumenti": [],
-   "stanje": "nedostupno"
-  },
-  {
-   "id": "pt-conservatorio-de-musica-de-coimbra-sve",
-   "naziv": "Conservatório de Música de Coimbra",
-   "web": "http://www.conservatoriomcoimbra.pt/",
-   "stranica": 162,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
@@ -1739,80 +1235,8 @@
    "stanje": "pravila"
   },
   {
-   "id": "pt-catedra-poesia-e-transcendencia-sophia-de-mello-breyner-andr-sve",
-   "naziv": "CPT",
-   "web": "https://www.porto.ucp.pt/",
-   "stranica": 206,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-catedra-poesia-e-transcendencia-sophia-de-mello-breyner-andr-artes",
-   "naziv": "School of Arts",
-   "web": "https://artes.porto.ucp.pt/",
-   "stranica": 48,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-catedra-poesia-e-transcendencia-sophia-de-mello-breyner-andr-catolicabs",
-   "naziv": "Centro de Estudos de Gestão e Economia Aplicada",
-   "web": "https://catolicabs.porto.ucp.pt/",
-   "stranica": 29,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-catedra-poesia-e-transcendencia-sophia-de-mello-breyner-andr-cpsbe",
-   "naziv": "Católica Porto School of Business and Economics",
-   "web": "https://cpsbe.porto.ucp.pt/",
-   "stranica": 27,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-catedra-poesia-e-transcendencia-sophia-de-mello-breyner-andr-enfermagem",
-   "naziv": "Escola de Enfermagem",
-   "web": "https://enfermagem.porto.ucp.pt/",
-   "stranica": 47,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-catedra-poesia-e-transcendencia-sophia-de-mello-breyner-andr-fcse",
-   "naziv": "Faculdade de Ciências da Saúde e Enfermagem",
-   "web": "https://fcse.porto.ucp.pt/",
-   "stranica": 48,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-catedra-poesia-e-transcendencia-sophia-de-mello-breyner-andr-fd",
-   "naziv": "Escola de Direito",
-   "web": "https://fd.porto.ucp.pt/",
-   "stranica": 47,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-catedra-poesia-e-transcendencia-sophia-de-mello-breyner-andr-fep",
-   "naziv": "Faculdade de Educação e Psicologia",
-   "web": "https://fep.porto.ucp.pt/",
-   "stranica": 48,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-icbas-instituto-de-ciencias-biomedicas-albel-salazar-sve",
-   "naziv": "ICBAS - Instituto de Ciências Biomédicas Albel Salazar",
+   "id": "pt-u-porto-sve",
+   "naziv": "Universidade do Porto",
    "web": "https://www.up.pt/",
    "stranica": 146,
    "zapreka": null,
@@ -1892,7 +1316,7 @@
    "stanje": "pravila"
   },
   {
-   "id": "pt-icbas-instituto-de-ciencias-biomedicas-albel-salazar-arq",
+   "id": "pt-u-porto-arq",
    "naziv": "Faculty of Architecture",
    "web": "https://www.arq.up.pt/",
    "stranica": 5,
@@ -1901,16 +1325,7 @@
    "stanje": "nedostupno"
   },
   {
-   "id": "pt-icbas-instituto-de-ciencias-biomedicas-albel-salazar-escoladestartups",
-   "naziv": "School of Startups",
-   "web": "https://www.schoolofstartups.org/",
-   "stranica": 33,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-icbas-instituto-de-ciencias-biomedicas-albel-salazar-fade",
+   "id": "pt-u-porto-fade",
    "naziv": "Faculty of Sport",
    "web": "https://www.fade.up.pt/",
    "stranica": 192,
@@ -1919,7 +1334,7 @@
    "stanje": "ništa"
   },
   {
-   "id": "pt-icbas-instituto-de-ciencias-biomedicas-albel-salazar-fba",
+   "id": "pt-u-porto-fba",
    "naziv": "Faculty of Fine Arts",
    "web": "https://www.fba.up.pt/",
    "stranica": 240,
@@ -1941,7 +1356,7 @@
    "stanje": "pravila"
   },
   {
-   "id": "pt-icbas-instituto-de-ciencias-biomedicas-albel-salazar-fc",
+   "id": "pt-u-porto-fc",
    "naziv": "Faculdade de Ciências",
    "web": "https://www.fc.up.pt/",
    "stranica": 233,
@@ -1950,7 +1365,7 @@
    "stanje": "ništa"
   },
   {
-   "id": "pt-icbas-instituto-de-ciencias-biomedicas-albel-salazar-fcna",
+   "id": "pt-u-porto-fcna",
    "naziv": "Faculty of Nutrition and Food Sciences",
    "web": "https://www.fcna.up.pt/",
    "stranica": 116,
@@ -1959,7 +1374,7 @@
    "stanje": "ništa"
   },
   {
-   "id": "pt-icbas-instituto-de-ciencias-biomedicas-albel-salazar-fe",
+   "id": "pt-u-porto-fe",
    "naziv": "Faculty of Engineering",
    "web": "https://www.fe.up.pt/",
    "stranica": 82,
@@ -1968,7 +1383,7 @@
    "stanje": "ništa"
   },
   {
-   "id": "pt-icbas-instituto-de-ciencias-biomedicas-albel-salazar-ff",
+   "id": "pt-u-porto-ff",
    "naziv": "Faculty of Pharmacy",
    "web": "https://www.ff.up.pt/",
    "stranica": 170,
@@ -1977,7 +1392,7 @@
    "stanje": "ništa"
   },
   {
-   "id": "pt-icbas-instituto-de-ciencias-biomedicas-albel-salazar-fmd",
+   "id": "pt-u-porto-fmd",
    "naziv": "Faculty of Dental Medicine",
    "web": "https://www.fmd.up.pt/",
    "stranica": 101,
@@ -1986,7 +1401,7 @@
    "stanje": "ništa"
   },
   {
-   "id": "pt-icbas-instituto-de-ciencias-biomedicas-albel-salazar-fpce",
+   "id": "pt-u-porto-fpce",
    "naziv": "Faculty of Psychology and Education Science",
    "web": "https://www.fpce.up.pt/",
    "stranica": 102,
@@ -1995,7 +1410,7 @@
    "stanje": "ništa"
   },
   {
-   "id": "pt-icbas-instituto-de-ciencias-biomedicas-albel-salazar-icbas",
+   "id": "pt-u-porto-icbas",
    "naziv": "School of Medicine and Biomedical Sciences",
    "web": "https://www.icbas.up.pt/",
    "stranica": 277,
@@ -2004,7 +1419,7 @@
    "stanje": "ništa"
   },
   {
-   "id": "pt-icbas-instituto-de-ciencias-biomedicas-albel-salazar-letras",
+   "id": "pt-u-porto-letras",
    "naziv": "Faculty of Arts and Humanities",
    "web": "https://www.letras.up.pt/",
    "stranica": 2,
@@ -2013,28 +1428,10 @@
    "stanje": "nedostupno"
   },
   {
-   "id": "pt-icbas-instituto-de-ciencias-biomedicas-albel-salazar-med",
+   "id": "pt-u-porto-med",
    "naziv": "Faculty of Medicine",
    "web": "https://www.med.up.pt/",
    "stranica": 73,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-icbas-instituto-de-ciencias-biomedicas-albel-salazar-sigarra",
-   "naziv": "visitas guiadas organizadas regularmente pela faculdade",
-   "web": "https://sigarra.up.pt/",
-   "stranica": 2,
-   "zapreka": "zastita od robota",
-   "dokumenti": [],
-   "stanje": "nedostupno"
-  },
-  {
-   "id": "pt-emnsc-sve",
-   "naziv": "EMNSC",
-   "web": "https://www.emnsc.pt/",
-   "stranica": 40,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
@@ -2067,15 +1464,6 @@
    "stanje": "nedostupno"
   },
   {
-   "id": "pt-laboratorio-de-genetica-sve",
-   "naziv": "Laboratório de Genética",
-   "web": "https://www.medicina.ulisboa.pt/",
-   "stranica": 202,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
    "id": "pt-labbels-sve",
    "naziv": "Labbels",
    "web": "https://www.labbels.uminho.pt/",
@@ -2092,15 +1480,6 @@
    "zapreka": "Connection reset by peer (os error 104)",
    "dokumenti": [],
    "stanje": "nedostupno"
-  },
-  {
-   "id": "pt-grupo-de-fisica-matematica-sve",
-   "naziv": "GFM",
-   "web": "https://gfm.cii.fc.ul.pt/",
-   "stranica": 45,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
   },
   {
    "id": "pt-instituto-superior-de-servico-social-do-porto-sve",
@@ -2121,24 +1500,6 @@
    "stanje": "nedostupno"
   },
   {
-   "id": "pt-escola-basica-2-3-da-horta-sve",
-   "naziv": "Escola Básica 2, 3 da Horta",
-   "web": "https://srec.azores.gov.pt/",
-   "stranica": 2,
-   "zapreka": "tunnel error: unsuccessful",
-   "dokumenti": [],
-   "stanje": "nedostupno"
-  },
-  {
-   "id": "pt-centro-idea-sve",
-   "naziv": "Centro IDEA",
-   "web": "https://idea.uminho.pt/",
-   "stranica": 62,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
    "id": "pt-instituto-superior-de-ciencias-empresariais-e-do-turismo-sve",
    "naziv": "Instituto Superior de Ciências Empresariais e do Turismo",
    "web": "https://iscet.pt/",
@@ -2146,33 +1507,6 @@
    "zapreka": "Connection reset by peer (os error 104)",
    "dokumenti": [],
    "stanje": "nedostupno"
-  },
-  {
-   "id": "pt-cer-ue-sve",
-   "naziv": "CER-UÉ",
-   "web": "https://www.catedraer.uevora.pt/",
-   "stranica": 342,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-laboratorio-de-microbiologia-sve",
-   "naziv": "Laboratório de Microbiologia",
-   "web": "https://fenix.ciencias.ulisboa.pt/",
-   "stranica": 4,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-instituto-politecnico-do-porto-laboratorio-de-reabilitacao-p-sve",
-   "naziv": "Instituto Politécnico do Porto Laboratório de Reabilitação Psicossocial",
-   "web": "https://www.labrp.pt/",
-   "stranica": 44,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
   },
   {
    "id": "pt-gulbenkian-institute-for-molecular-medicine-sve",
@@ -2194,7 +1528,7 @@
   },
   {
    "id": "pt-iscte-business-school-sve",
-   "naziv": "IBS",
+   "naziv": "ISCTE Business School",
    "web": "https://ibs.iscte-iul.pt/",
    "stranica": 203,
    "zapreka": null,
@@ -2261,33 +1595,6 @@
    "stanje": "pravila"
   },
   {
-   "id": "pt-universidade-do-minho-ceh",
-   "naziv": "Centro de Estudos Humanísticos (CEHUM)",
-   "web": "https://ceh.ilch.uminho.pt/",
-   "stranica": 2,
-   "zapreka": "received fatal alert: HandshakeFailure",
-   "dokumenti": [],
-   "stanje": "nedostupno"
-  },
-  {
-   "id": "pt-universidade-do-minho-comunicacao",
-   "naziv": "Centro de Estudos de Comunicação e Sociedade (CECS)",
-   "web": "https://www.comunicacao.uminho.pt/",
-   "stranica": 2,
-   "zapreka": "certifikat",
-   "dokumenti": [],
-   "stanje": "nedostupno"
-  },
-  {
-   "id": "pt-universidade-do-minho-dct",
-   "naziv": "Centro de Ciências da Terra (CCT)",
-   "web": "https://www.dct.uminho.pt/",
-   "stranica": 178,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
    "id": "pt-universidade-do-minho-direito",
    "naziv": "Escola de Direito",
    "web": "https://www.direito.uminho.pt/",
@@ -2351,15 +1658,6 @@
    "stanje": "nedostupno"
   },
   {
-   "id": "pt-universidade-do-minho-i3bs",
-   "naziv": "Instituto de Investigação I3Bs",
-   "web": "https://i3bs.uminho.pt/",
-   "stranica": 6,
-   "zapreka": "Connection reset by peer (os error 104)",
-   "dokumenti": [],
-   "stanje": "nedostupno"
-  },
-  {
    "id": "pt-universidade-do-minho-ics",
    "naziv": "Instituto de Ciências Sociais",
    "web": "https://www.ics.uminho.pt/",
@@ -2369,37 +1667,10 @@
    "stanje": "nedostupno"
   },
   {
-   "id": "pt-universidade-do-minho-icterra",
-   "naziv": "Membro do Instituto de Ciências da Terra - ICT",
-   "web": "https://www.icterra.pt/",
-   "stranica": 21,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-universidade-do-minho-icvs",
-   "naziv": "Instituto de investigação da Vida e da Saúde (ICVS)",
-   "web": "https://www.icvs.uminho.pt/",
-   "stranica": 2,
-   "zapreka": "received fatal alert: UnrecognisedName",
-   "dokumenti": [],
-   "stanje": "nedostupno"
-  },
-  {
    "id": "pt-universidade-do-minho-ie",
    "naziv": "Instituto de Educação",
    "web": "https://www.ie.uminho.pt/",
    "stranica": 202,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-universidade-do-minho-inesctec",
-   "naziv": "Membro do Laboratório Associado Instituto de Engenharia de Sistemas e Computadores, Tecnologia e Ciência (INESC TEC)​",
-   "web": "http://www.inesctec.pt/",
-   "stranica": 206,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
@@ -2451,7 +1722,7 @@
   },
   {
    "id": "pt-uminho-ceb-sve",
-   "naziv": "UMinho CEB",
+   "naziv": "Universidade do Minho Centro de Engenharia Biológica",
    "web": "https://www.ceb.uminho.pt/",
    "stranica": 2,
    "zapreka": "Connection reset by peer (os error 104)",
@@ -2468,24 +1739,6 @@
    "stanje": "ništa"
   },
   {
-   "id": "pt-escola-superior-de-educacao-de-paula-frassinetti-elearning",
-   "naziv": "Centro de Educação à Distância – CEAD",
-   "web": "https://elearning.esepf.pt/",
-   "stranica": 23,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-conservatorio-bomfim-sve",
-   "naziv": "Conservatório Bomfim",
-   "web": "https://conservatorio.bomfim.org/",
-   "stranica": 51,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
    "id": "pt-universidade-catolica-portuguesa-sve",
    "naziv": "Universidade Católica Portuguesa",
    "web": "https://www.ucp.pt/",
@@ -2495,26 +1748,8 @@
    "stanje": "ništa"
   },
   {
-   "id": "pt-universidade-catolica-portuguesa-cesop-local",
-   "naziv": "Centro de Estudos e Sondagens de Opinião",
-   "web": "https://cesop-local.ucp.pt/",
-   "stranica": 201,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-universidade-catolica-portuguesa-fch",
-   "naziv": "Centro de Estudos de Comunicação e Cultura",
-   "web": "https://fch.lisboa.ucp.pt/",
-   "stranica": 44,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
    "id": "pt-universidade-catolica-portuguesa-fd",
-   "naziv": "Católica | Lisbon School of Law",
+   "naziv": "Lisbon School of Law",
    "web": "https://fd.lisboa.ucp.pt/",
    "stranica": 49,
    "zapreka": null,
@@ -2538,7 +1773,7 @@
   },
   {
    "id": "pt-universidade-catolica-portuguesa-fmd",
-   "naziv": "Faculdade de Medicina Dentária | FMD_VISEU-WEBSITE",
+   "naziv": "Faculdade de Medicina Dentária",
    "web": "https://fmd.viseu.ucp.pt/",
    "stranica": 48,
    "zapreka": null,
@@ -2547,7 +1782,7 @@
   },
   {
    "id": "pt-universidade-catolica-portuguesa-ics",
-   "naziv": "Faculdade de Ciências da Saúde e Enfermagem | UCP",
+   "naziv": "Faculdade de Ciências da Saúde e Enfermagem",
    "web": "https://fcse.lisboa.ucp.pt/",
    "stranica": 45,
    "zapreka": null,
@@ -2565,7 +1800,7 @@
   },
   {
    "id": "pt-historia-territorios-e-comunidades-sve",
-   "naziv": "HTC",
+   "naziv": "História Territórios e Comunidades",
    "web": "https://htc.fcsh.unl.pt/",
    "stranica": 6,
    "zapreka": "HTTP 403",
@@ -2574,7 +1809,7 @@
   },
   {
    "id": "pt-igc-cdh-sve",
-   "naziv": "IGC CDH",
+   "naziv": "Universidade de Coimbra Ius Gentium Conimbrigae Centro de Direitos Humanos",
    "web": "https://igc.fd.uc.pt/",
    "stranica": 201,
    "zapreka": null,
@@ -2583,7 +1818,7 @@
   },
   {
    "id": "pt-iitaa-sve",
-   "naziv": "IITAA",
+   "naziv": "Instituto de Investigação e Tecnologia da Agronomia e Meio Ambiente",
    "web": "https://iitaa.uac.pt/",
    "stranica": 93,
    "zapreka": null,
@@ -2652,42 +1887,6 @@
    "stanje": "pravila"
   },
   {
-   "id": "pt-instituto-superior-tecnico-aes",
-   "naziv": "Núcleo de Apoio ao Centro de Tecnologias e Inovação",
-   "web": "https://aes.tecnico.ulisboa.pt/",
-   "stranica": 159,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-instituto-superior-tecnico-c2tn",
-   "naziv": "Centro de Ciências e Tecnologias Nucleares (C2TN)",
-   "web": "https://c2tn.tecnico.ulisboa.pt/",
-   "stranica": 151,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-instituto-superior-tecnico-cegist",
-   "naziv": "Centro de Estudos de Gestão do IST (CEGIST)",
-   "web": "https://cegist.tecnico.ulisboa.pt/",
-   "stranica": 201,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-instituto-superior-tecnico-ceris",
-   "naziv": "Instituto de Investigação e Inovação em Engenharia Civil para a Sustentabilidade (CEris)",
-   "web": "http://ceris.pt/",
-   "stranica": 69,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
    "id": "pt-instituto-superior-tecnico-cqe",
    "naziv": "Instituto de Ciências Moleculares (IMS)",
    "web": "http://cqe.ist.utl.pt/",
@@ -2706,15 +1905,6 @@
    "stanje": "ništa"
   },
   {
-   "id": "pt-instituto-superior-tecnico-fenix",
-   "naziv": "Plataforma de Ciências e Engenharia do Ambiente do Instituto Superior Técnico (IST-Ambiente)",
-   "web": "https://fenix.tecnico.ulisboa.pt/",
-   "stranica": 5,
-   "zapreka": "robots.txt ne dopusta",
-   "dokumenti": [],
-   "stanje": "nedostupno"
-  },
-  {
    "id": "pt-instituto-superior-tecnico-ibb",
    "naziv": "Instituto de Bioengenharia e Biociências (iBB)",
    "web": "https://ibb.tecnico.ulisboa.pt/",
@@ -2728,33 +1918,6 @@
    "naziv": "Instituto de Engenharia Mecânica (idMEC)",
    "web": "https://www.idmec.tecnico.ulisboa.pt/",
    "stranica": 253,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-instituto-superior-tecnico-in3",
-   "naziv": "Centro de Estudos em Inovação, Tecnologia e Políticas de Desenvolvimento (IN+)",
-   "web": "http://in3.dem.ist.utl.pt/",
-   "stranica": 2,
-   "zapreka": "certifikat",
-   "dokumenti": [],
-   "stanje": "nedostupno"
-  },
-  {
-   "id": "pt-instituto-superior-tecnico-inesc-mn",
-   "naziv": "Instituto de Engenharia de Sistemas e Computadores – Microsistemas e Nanotecnologias (INESC-MN)",
-   "web": "https://inesc-mn.pt/",
-   "stranica": 2,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-instituto-superior-tecnico-inov",
-   "naziv": "Instituto de Engenharia de Sistemas e Computadores Inovação (INOV)",
-   "web": "https://inov.pt/",
-   "stranica": 203,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
@@ -2779,7 +1942,7 @@
   },
   {
    "id": "pt-instituto-superior-tecnico-maretec",
-   "naziv": "maretec website | Instituto Superior Técnico",
+   "naziv": "Instituto Superior Técnico",
    "web": "https://maretec.tecnico.ulisboa.pt/",
    "stranica": 4,
    "zapreka": null,
@@ -2814,35 +1977,8 @@
    "stanje": "ništa"
   },
   {
-   "id": "pt-centro-de-economia-e-financas-sve",
-   "naziv": "Centro de Economia e Finanças",
-   "web": "https://cefup.fep.up.pt/",
-   "stranica": 201,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-conservatorio-de-musica-do-porto-sve",
-   "naziv": "Conservatório de Música do Porto",
-   "web": "http://www.conservatoriodemusicadoporto.pt/",
-   "stranica": 64,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-grupo-de-lasers-e-plasmas-sve",
-   "naziv": "Grupo de Lasers e Plasmas",
-   "web": "https://golp.ist.utl.pt/",
-   "stranica": 18,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
    "id": "pt-universidade-politecnica-de-tomar-sve",
-   "naziv": "IPT",
+   "naziv": "Universidade Politécnica de Tomar",
    "web": "https://www.ipt.pt/",
    "stranica": 564,
    "zapreka": null,
@@ -2860,7 +1996,7 @@
   },
   {
    "id": "pt-uedp-sve",
-   "naziv": "UEDP",
+   "naziv": "Universidade EDP",
    "web": "https://www.edp.com/",
    "stranica": 206,
    "zapreka": null,
@@ -2869,7 +2005,7 @@
   },
   {
    "id": "pt-iseg-sve",
-   "naziv": "ISEG",
+   "naziv": "ISEG - Instituto Superior de Economia e Gestão",
    "web": "https://www.iseg.ulisboa.pt/",
    "stranica": 268,
    "zapreka": null,
@@ -2877,37 +2013,10 @@
    "stanje": "ništa"
   },
   {
-   "id": "pt-centro-de-biologia-molecular-e-ambiental-sve",
-   "naziv": "Centro de Biologia Molecular e Ambiental",
-   "web": "https://cbma.uminho.pt/",
-   "stranica": 3,
-   "zapreka": "HTTP 403",
-   "dokumenti": [],
-   "stanje": "nedostupno"
-  },
-  {
    "id": "pt-iogp-sve",
-   "naziv": "IOGP",
+   "naziv": "Instituto de Oftalmologia Dr Gama Pinto",
    "web": "https://www.exercito.pt/",
    "stranica": 126,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-cftc-sve",
-   "naziv": "CFTC",
-   "web": "https://cftc.ciencias.ulisboa.pt/",
-   "stranica": 22,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-cftc-fc",
-   "naziv": "Faculdade de Ciências",
-   "web": "http://www.fc.ul.pt/",
-   "stranica": 5,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
@@ -2931,33 +2040,6 @@
    "stanje": "ništa"
   },
   {
-   "id": "pt-universidade-da-beira-interior-it",
-   "naziv": "IT-CV | Instituto de Telecomunicações Aceder",
-   "web": "https://www.it.ubi.pt/",
-   "stranica": 5,
-   "zapreka": "Connection reset by peer (os error 104)",
-   "dokumenti": [],
-   "stanje": "nedostupno"
-  },
-  {
-   "id": "pt-universidade-da-beira-interior-praxis",
-   "naziv": "PRAXIS | Centro de Filosofia, Política e Cultura",
-   "web": "https://www.praxis.ubi.pt/",
-   "stranica": 209,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-universidade-da-beira-interior-ubibliorum",
-   "naziv": "uBibliorum | Coleção do IT-UBI | Instituto de Telecomunicações",
-   "web": "https://ubibliorum.ubi.pt/",
-   "stranica": 2,
-   "zapreka": "Connection reset by peer (os error 104)",
-   "dokumenti": [],
-   "stanje": "nedostupno"
-  },
-  {
    "id": "pt-nova-school-of-business-and-economics-sve",
    "naziv": "NOVA School of Business and Economics",
    "web": "https://www.novasbe.unl.pt/",
@@ -2965,24 +2047,6 @@
    "zapreka": "zastita od robota",
    "dokumenti": [],
    "stanje": "nedostupno"
-  },
-  {
-   "id": "pt-centro-de-engenharia-mecanica-e-sustentabilidade-de-recursos-sve",
-   "naziv": "Centro de Engenharia Mecânica e Sustentabilidade de Recursos",
-   "web": "https://www.metrics.com.pt/",
-   "stranica": 34,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-gecad-sve",
-   "naziv": "GECAD",
-   "web": "https://www.gecad.isep.ipp.pt/",
-   "stranica": 201,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
   },
   {
    "id": "pt-universidade-de-tras-os-montes-e-alto-douro-sve",
@@ -3003,26 +2067,8 @@
    "stanje": "ništa"
   },
   {
-   "id": "pt-universidade-de-tras-os-montes-e-alto-douro-cetrad",
-   "naziv": "Centro de Estudos Transdisciplinares para o Desenvolvimento",
-   "web": "https://cetrad.utad.pt/",
-   "stranica": 204,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-universidade-de-tras-os-montes-e-alto-douro-pml",
-   "naziv": "Centro de Estudos em Letras",
-   "web": "https://pml.cel.utad.pt/",
-   "stranica": 2,
-   "zapreka": "Connection reset by peer (os error 104)",
-   "dokumenti": [],
-   "stanje": "nedostupno"
-  },
-  {
    "id": "pt-esmae-sve",
-   "naziv": "ESMAE",
+   "naziv": "Escola Superior de Música e das Artes do Espectáculo",
    "web": "https://www.esmae.ipp.pt/",
    "stranica": 204,
    "zapreka": null,
@@ -3031,7 +2077,7 @@
   },
   {
    "id": "pt-eana-sve",
-   "naziv": "EANA",
+   "naziv": "Escola de Artes do Norte Alentejano",
    "web": "https://www.eanap.com.pt/",
    "stranica": 6,
    "zapreka": null,
@@ -3048,35 +2094,8 @@
    "stanje": "ništa"
   },
   {
-   "id": "pt-centro-de-inovacao-em-tecnologias-e-cuidados-de-saude-sve",
-   "naziv": "Centro de Inovação em Tecnologias e Cuidados de Saúde",
-   "web": "https://www.ipleiria.pt/",
-   "stranica": 412,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-centro-de-inovacao-em-tecnologias-e-cuidados-de-saude-diaaberto",
-   "naziv": "ESTG Escola de Tecnologia e Gestão Campus 2 . Leiria",
-   "web": "https://diaaberto.ipleiria.pt/",
-   "stranica": 9,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-centro-de-inovacao-em-tecnologias-e-cuidados-de-saude-intranet",
-   "naziv": "ESAD.CR Escola de Artes e Design Campus 3 . Caldas da Rainha",
-   "web": "https://intranet.ipleiria.pt/",
-   "stranica": 4,
-   "zapreka": "Connection reset by peer (os error 104)",
-   "dokumenti": [],
-   "stanje": "nedostupno"
-  },
-  {
    "id": "pt-instituto-politecnico-de-viana-do-castelo-sve",
-   "naziv": "Instituto Politécnico de Viana do Castelo",
+   "naziv": "Universidade Politécnica de Viana do Castelo",
    "web": "https://www.ipvc.pt/",
    "stranica": 2,
    "zapreka": "certifikat",
@@ -3085,7 +2104,7 @@
   },
   {
    "id": "pt-etic-sve",
-   "naziv": "ETIC",
+   "naziv": "Escola de Tecnologias Inovação e Criação",
    "web": "https://www.etic.pt/",
    "stranica": 209,
    "zapreka": null,
@@ -3100,24 +2119,6 @@
    "zapreka": "HTTP 403",
    "dokumenti": [],
    "stanje": "nedostupno"
-  },
-  {
-   "id": "pt-centro-de-formacao-crista-sve",
-   "naziv": "CFC",
-   "web": "https://sites.google.com/",
-   "stranica": 13,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-centro-de-ciencia-e-tecnologia-textil-sve",
-   "naziv": "Centro de Ciência e Tecnologia Têxtil",
-   "web": "https://2c2t.uminho.pt/",
-   "stranica": 27,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
   },
   {
    "id": "pt-universidade-dos-acores-sve",
@@ -3203,7 +2204,7 @@
   },
   {
    "id": "pt-esscvp-alto-tamega-sve",
-   "naziv": "ESSCVP-Alto Tâmega",
+   "naziv": "Escola Superior de Saúde Cruz Vermelha Portuguesa - Alto Tâmega",
    "web": "https://www.esscvpaltotamega.pt/",
    "stranica": 83,
    "zapreka": null,
@@ -3212,40 +2213,9 @@
   },
   {
    "id": "pt-esad-idea-sve",
-   "naziv": "ESAD IDEA",
+   "naziv": "Escola Superior de Artes e Design Associação para a Promoção da Investigação em Design e Arte",
    "web": "https://www.esadidea.pt/",
    "stranica": 203,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-u-porto-cij",
-   "naziv": "Faculdade de Direito da U.Porto",
-   "web": "https://cij.up.pt/",
-   "stranica": 201,
-   "zapreka": null,
-   "dokumenti": [
-    {
-     "url": "https://cij.up.pt/pt/red/ultima-edicao/cuando-el-algoritmo-aprende-a-coludir-del-art-101-tfue-al-compliance-by-design/",
-     "naslov": "Cuando el algoritmo aprende a coludir: del art. 101 TFUE al compliance by design | CIJ",
-     "format": "html",
-     "oblik": [
-      "font",
-      "margine",
-      "opseg"
-     ],
-     "godine": [],
-     "sha256": "8ae24a4a36a45201275dbf357af836f77bda1bdd98bc12ae1c05ca465daa243d"
-    }
-   ],
-   "stanje": "pravila"
-  },
-  {
-   "id": "pt-u-porto-noticias",
-   "naziv": "Faculdades de Direito e Medicina da U.Porto organizam Conferência Luso-Brasileira sobre Bioética e Direitos Humanos",
-   "web": "https://noticias.up.pt/",
-   "stranica": 43,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
@@ -3261,21 +2231,12 @@
   },
   {
    "id": "pt-ipca-sve",
-   "naziv": "IPCA",
+   "naziv": "Universidade Politécnica do Cávado e do Ave",
    "web": "https://ipca.pt/",
    "stranica": 2,
    "zapreka": "certifikat",
    "dokumenti": [],
    "stanje": "nedostupno"
-  },
-  {
-   "id": "pt-centro-de-quimica-de-evora-sve",
-   "naziv": "CQE",
-   "web": "https://www.cqe.uevora.pt/",
-   "stranica": 75,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
   },
   {
    "id": "pt-comprehensive-health-research-centre-escola-nacional-saude-p-sve",
@@ -3306,7 +2267,7 @@
   },
   {
    "id": "pt-academia-de-linguas-da-madeira-sve",
-   "naziv": "ALM",
+   "naziv": "Academia de Línguas da Madeira",
    "web": "https://alm-madeira.com/",
    "stranica": 17,
    "zapreka": null,
@@ -3315,7 +2276,7 @@
   },
   {
    "id": "pt-universidade-tecnica-do-porto-sve",
-   "naziv": "IPP",
+   "naziv": "Universidade Técnica do Porto",
    "web": "https://www.utporto.pt/",
    "stranica": 2,
    "zapreka": "certifikat",
@@ -3324,7 +2285,7 @@
   },
   {
    "id": "pt-academia-das-ciencias-de-lisboa-sve",
-   "naziv": "ACL",
+   "naziv": "Academia das Ciências de Lisboa",
    "web": "https://www.acad-ciencias.pt/",
    "stranica": 115,
    "zapreka": null,
@@ -3378,21 +2339,12 @@
   },
   {
    "id": "pt-instituto-politecnico-de-lisboa-sve",
-   "naziv": "Instituto Politécnico de Lisboa",
+   "naziv": "Universidade Politécnica de Lisboa",
    "web": "https://www.ipl.pt/",
    "stranica": 464,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
-  },
-  {
-   "id": "pt-instituto-politecnico-de-lisboa-ceec",
-   "naziv": "CEEC - Centro de Estudos de Engenharia Civil",
-   "web": "https://ceec.isel.ipl.pt/",
-   "stranica": 2,
-   "zapreka": "tunnel error: unsuccessful",
-   "dokumenti": [],
-   "stanje": "nedostupno"
   },
   {
    "id": "pt-instituto-politecnico-de-lisboa-escs",
@@ -3478,15 +2430,6 @@
    "stanje": "pravila"
   },
   {
-   "id": "pt-instituto-politecnico-de-lisboa-estesl",
-   "naziv": "Homepage | Escola Superior de Saúde de Lisboa",
-   "web": "https://www.essl.upl.pt/",
-   "stranica": 101,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
    "id": "pt-instituto-politecnico-de-lisboa-iscal",
    "naziv": "Instituto Superior de Contabilidade e Administração de Lisboa",
    "web": "https://www.iscal.ipl.pt/",
@@ -3530,7 +2473,7 @@
   },
   {
    "id": "pt-labcomifp-sve",
-   "naziv": "LabComIFP",
+   "naziv": "LabComIFP - Comunicação Filosofia e Humanidades",
    "web": "https://labcom.ubi.pt/",
    "stranica": 201,
    "zapreka": null,
@@ -3539,7 +2482,7 @@
   },
   {
    "id": "pt-uc-cineicc-sve",
-   "naziv": "UC CINEICC",
+   "naziv": "Universidade de Coimbra Centro de Investigação em Neuropsicologia e Intervenção Cognitivo-Comportamental",
    "web": "https://cineicc.uc.pt/",
    "stranica": 5,
    "zapreka": "HTTP 403",
@@ -3601,28 +2544,10 @@
    "stanje": "ništa"
   },
   {
-   "id": "pt-centro-de-psicologia-sve",
-   "naziv": "Centro de Psicologia",
-   "web": "https://cpup.fpce.up.pt/",
-   "stranica": 65,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
    "id": "pt-instituto-superior-politecnico-gaya-sve",
    "naziv": "Instituto Superior Politécnico Gaya",
    "web": "https://ispgaya.pt/",
    "stranica": 246,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-instituto-superior-politecnico-gaya-inforestudante",
-   "naziv": "InforEstudante - Instituto Superior Politécnico Gaya (ISPGAYA)",
-   "web": "https://inforestudante.ispgaya.pt/",
-   "stranica": 10,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
@@ -3638,7 +2563,7 @@
   },
   {
    "id": "pt-cooperativa-de-ensino-universitario-crl-sve",
-   "naziv": "CEU",
+   "naziv": "Cooperativa de Ensino Universitário CRL",
    "web": "https://grupoceu.pt/",
    "stranica": 2,
    "zapreka": "tunnel error: unsuccessful",
@@ -3647,7 +2572,7 @@
   },
   {
    "id": "pt-escola-de-moda-do-porto-sve",
-   "naziv": "EMP",
+   "naziv": "Escola de Moda do Porto",
    "web": "https://emp.pt/",
    "stranica": 43,
    "zapreka": null,
@@ -3659,15 +2584,6 @@
    "naziv": "Escola Superior de Artes e Design",
    "web": "https://www.esad.pt/",
    "stranica": 205,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-escola-superior-de-artes-e-design-inforestudante",
-   "naziv": "InforEstudante - Escola Superior de Artes e Design",
-   "web": "https://inforestudante.esad.pt/",
-   "stranica": 10,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
@@ -3700,67 +2616,13 @@
    "stanje": "ništa"
   },
   {
-   "id": "pt-cebe-sve",
-   "naziv": "CEBE",
-   "web": "https://www.clsbe.lisboa.ucp.pt/",
-   "stranica": 49,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
    "id": "pt-ie-ulisboa-sve",
-   "naziv": "IE-ULisboa",
+   "naziv": "Instituto de Educação da Universidade de Lisboa",
    "web": "https://www.ie.ulisboa.pt/",
    "stranica": 246,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
-  },
-  {
-   "id": "pt-centro-interdisciplinar-de-desenvolvimento-e-investigacao-em-sve",
-   "naziv": "Centro Interdisciplinar de Desenvolvimento e Investigação em Ambiente Gestão Aplicada e Espaço",
-   "web": "https://aero.ulusofona.pt/",
-   "stranica": 27,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-oaup-sve",
-   "naziv": "OAUP",
-   "web": "https://oa.fc.up.pt/",
-   "stranica": 2,
-   "zapreka": "Connection reset by peer (os error 104)",
-   "dokumenti": [],
-   "stanje": "nedostupno"
-  },
-  {
-   "id": "pt-lab2pt-sve",
-   "naziv": "LAB2PT",
-   "web": "https://lab2pt.net/",
-   "stranica": 208,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-lab2pt-wp",
-   "naziv": "Escola de Verão Luso-Brasileira sobre Cultura Material e Educação Patrimonial",
-   "web": "https://wp.lab2pt.net/",
-   "stranica": 2,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-escola-secundaria-quinta-do-marques-sve",
-   "naziv": "Escola Secundária Quinta do Marquês",
-   "web": "http://www.esqm.pt/",
-   "stranica": 2,
-   "zapreka": "nedostupno",
-   "dokumenti": [],
-   "stanje": "nedostupno"
   },
   {
    "id": "pt-escola-de-pos-graduacao-em-saude-e-gestao-sve",
@@ -3773,7 +2635,7 @@
   },
   {
    "id": "pt-ib-s-sve",
-   "naziv": "IB-S",
+   "naziv": "Instituto de Ciência e Inovação para a Bio-Sustentabilidade",
    "web": "https://ib-s.uminho.pt/",
    "stranica": 5,
    "zapreka": "Connection reset by peer (os error 104)",
@@ -3781,56 +2643,11 @@
    "stanje": "nedostupno"
   },
   {
-   "id": "pt-centro-de-quimica-de-coimbra-sve",
-   "naziv": "CCC",
-   "web": "https://cqc.uc.pt/",
-   "stranica": 201,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-centro-de-ciencias-matematicas-sve",
-   "naziv": "CCM",
-   "web": "https://ccm.uma.pt/",
-   "stranica": 2,
-   "zapreka": "Connection reset by peer (os error 104)",
-   "dokumenti": [],
-   "stanje": "nedostupno"
-  },
-  {
-   "id": "pt-centro-de-tecnologia-da-linguagem-humana-e-bioinformatica-sve",
-   "naziv": "Centro de Tecnologia da Linguagem Humana e Bioinformática",
-   "web": "https://hultig.ubi.pt/",
-   "stranica": 3,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
    "id": "pt-instituto-militar-dos-pupilos-do-exercito-sve",
-   "naziv": "Instituto Militar dos Pupilos do Exército",
+   "naziv": "Instituto dos Pupilos do Exército",
    "web": "https://pupilos.eu/",
    "stranica": 2,
    "zapreka": "Connection reset by peer (os error 104)",
-   "dokumenti": [],
-   "stanje": "nedostupno"
-  },
-  {
-   "id": "pt-instituto-politecnico-de-braganca-laboratorio-associado-para-sve",
-   "naziv": "Instituto Politécnico de Bragança Laboratório Associado para a Sustentabilidade e Tecnologia em Regiões do Interior",
-   "web": "https://sustec.ipb.pt/",
-   "stranica": 26,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-escola-secundaria-de-loule-sve",
-   "naziv": "Escola Secundária de Loulé",
-   "web": "https://escolasecundarialoule.pt/",
-   "stranica": 2,
-   "zapreka": "tunnel error: unsuccessful",
    "dokumenti": [],
    "stanje": "nedostupno"
   },
@@ -3844,31 +2661,13 @@
    "stanje": "ništa"
   },
   {
-   "id": "pt-clul-sve",
-   "naziv": "CLUL",
-   "web": "https://www.clul.ulisboa.pt/",
-   "stranica": 2,
-   "zapreka": "Connection reset by peer (os error 104)",
-   "dokumenti": [],
-   "stanje": "nedostupno"
-  },
-  {
    "id": "pt-eacmcgb-sve",
-   "naziv": "EACMCGB",
+   "naziv": "Escola Artística do Conservatório de Música Calouste Gulbenkian de Braga",
    "web": "https://conservatoriodebraga.pt/",
    "stranica": 3,
    "zapreka": "HTTP 403",
    "dokumenti": [],
    "stanje": "nedostupno"
-  },
-  {
-   "id": "pt-cful-sve",
-   "naziv": "CFUL",
-   "web": "https://cful.letras.ulisboa.pt/",
-   "stranica": 201,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
   },
   {
    "id": "pt-instituto-politecnico-do-porto-biomark-sensor-research-sve",
@@ -3905,17 +2704,8 @@
    "stanje": "pravila"
   },
   {
-   "id": "pt-instituto-superior-de-administracao-e-gestao-inforestudante",
-   "naziv": "InforEstudante - Instituto Superior de Administração e Gestão",
-   "web": "https://inforestudante.isag.pt/",
-   "stranica": 10,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
    "id": "pt-colaboratorio-para-as-geociencias-sve",
-   "naziv": "C4G",
+   "naziv": "Colaboratório para as Geociências",
    "web": "https://www.c4g-pt.eu/",
    "stranica": 98,
    "zapreka": null,
@@ -3924,7 +2714,7 @@
   },
   {
    "id": "pt-universidade-fernando-pessoa-universidade-virtual-sve",
-   "naziv": "UV",
+   "naziv": "Universidade Fernando Pessoa Universidade Virtual",
    "web": "https://www.ufpuv.com/",
    "stranica": 7,
    "zapreka": "certifikat",
@@ -3945,15 +2735,6 @@
    "naziv": "International House Torres Vedras | Lisbon",
    "web": "https://ihtorresvedras.com/",
    "stranica": 41,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-centro-de-quimica-estrutural-sve",
-   "naziv": "CQE",
-   "web": "https://cqe.tecnico.ulisboa.pt/",
-   "stranica": 128,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
@@ -3986,17 +2767,8 @@
    "stanje": "ništa"
   },
   {
-   "id": "pt-graq-sve",
-   "naziv": "GRAQ",
-   "web": "https://www.graq.isep.ipp.pt/",
-   "stranica": 195,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
    "id": "pt-estg-p-porto-sve",
-   "naziv": "ESTG-P.PORTO",
+   "naziv": "Escola Superior de Tecnologia e Gestão - Universidade Técnica do Porto",
    "web": "https://www.estg.ipp.pt/",
    "stranica": 205,
    "zapreka": null,
@@ -4023,7 +2795,7 @@
   },
   {
    "id": "pt-academia-clinica-espregueira-sve",
-   "naziv": "ACE",
+   "naziv": "Academia Clínica Espregueira",
    "web": "https://www.academiaclinicadragao.com/",
    "stranica": 2,
    "zapreka": "zastita od robota",
@@ -4040,17 +2812,8 @@
    "stanje": "ništa"
   },
   {
-   "id": "pt-agrupamento-de-escolas-de-caldas-de-vizela-sve",
-   "naziv": "Agrupamento de Escolas de Caldas de Vizela",
-   "web": "https://www.aevizela.edu.pt/",
-   "stranica": 2,
-   "zapreka": "Connection reset by peer (os error 104)",
-   "dokumenti": [],
-   "stanje": "nedostupno"
-  },
-  {
    "id": "pt-instituto-do-vinho-do-porto-sve",
-   "naziv": "Instituto do Vinho do Porto",
+   "naziv": "Instituto dos Vinhos do Douro e Porto",
    "web": "https://www.ivdp.pt/",
    "stranica": 264,
    "zapreka": null,
@@ -4068,7 +2831,7 @@
   },
   {
    "id": "pt-universidade-politecnica-de-portalegre-sve",
-   "naziv": "IPP",
+   "naziv": "Universidade Politécnica de Portalegre",
    "web": "https://ipportalegre.pt/",
    "stranica": 881,
    "zapreka": null,
@@ -4107,24 +2870,6 @@
    "naziv": "Escola Superior de Tecnologia, Gestão e Design",
    "web": "https://estgd.ipportalegre.pt/",
    "stranica": 130,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-observare-sve",
-   "naziv": "OBSERVARE",
-   "web": "https://observare.autonoma.pt/",
-   "stranica": 185,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-centro-algoritmi-sve",
-   "naziv": "Centro ALGORITMI",
-   "web": "https://algoritmi.uminho.pt/",
-   "stranica": 179,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
@@ -4241,15 +2986,6 @@
    "stanje": "ništa"
   },
   {
-   "id": "pt-universidade-lusofona-ceied",
-   "naziv": "CEIED - Centro de Estudos Interdisciplinares em Educação e Desenvolvimento",
-   "web": "https://www.ceied.ulusofona.pt/",
-   "stranica": 201,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
    "id": "pt-universidade-lusofona-dcc",
    "naziv": "Escola de Comunicação, Arquitetura, Artes e Tecnologias da Informação",
    "web": "https://dcc.ulusofona.pt/",
@@ -4344,15 +3080,6 @@
    "naziv": "Fun Languages",
    "web": "https://funlanguagesviseu.pt/",
    "stranica": 29,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "pt-ergolab-sve",
-   "naziv": "ERGOLAB",
-   "web": "https://ergolab.fmh.ulisboa.pt/",
-   "stranica": 55,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"

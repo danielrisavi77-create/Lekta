@@ -1,0 +1,585 @@
+NORMAS PARA A ELABORAÇÃO DE TRABALHOS
+ACADÉMICOS
+Conselho Pedagógico
+Lisboa
+julho de 2026
+
+
+
+NORMAS PARA A ELABORAÇÃO DE TRABALHOS
+ACADÉMICOS
+Conselho Pedagógico
+Lisboa
+julho de 2026
+
+
+
+FICHA TÉCNICA
+TÍTULO
+Normas para a elaboração de trabalhos académicos
+COORDENAÇÃO EDITORIAL
+CONSELHO PEDAGÓGICO
+Membros docentes
+Helena Júdice
+Ana Rita Pereira
+Teresa Portas
+Sílvia Ramos
+Tiago Casaleiro
+Membros discentes
+Ana Isabel Silva
+Beatriz Campos
+Henrique Rocha
+Vasco dos Santos
+Yoleni Pereira
+GRUPO DE TRABALHO
+Sílvia Ramos
+Tiago Casaleiro
+Henrique Rocha
+VERSÕES ANTERIORES Versão 2025 — Coordenação: Prof. Doutora Sandra Queiroz,
+Presidente do Conselho Pedagógico; Versão 2012 – Conselho Pedagógico
+EDIÇÃO - Escola Superior de Enfermagem São Francisco das Misericórdias
+Como citar segundo a norma APA 7ª Edição:
+Conselho Pedagógico (2026). Normas para a Elaboração de Trabalhos Académicos. Escola
+Superior de Enfermagem São Francisco das Misericórdias.
+
+
+
+LISTA DE ACRÓNIMOS, SIGLAS E ABREVIATURAS
+APA – American Psychological Association
+CLE – Curso de Licenciatura em Enfermagem
+DeCS — Descritores em Ciências da Saúde
+ESESFM – Escola Superior de Enfermagem São Francisco das Misericórdias
+IA - Inteligência artificial generativa
+MeSH — Medical Subject Headings
+
+
+
+ÍNDICE
+INTRODUÇÃO 11
+1. ÂMBITO E APLICAÇÃO 13
+2. FORMATAÇÃO DO DOCUMENTO 15
+2.1. Configuração de página 15
+2.2. Tipografia e estilos institucionais 16
+2.3. Paginação 17
+2.4. Quadros, tabelas e figuras 17
+3. ESTRUTURA DOS TRABALHOS ACADÉMICOS 19
+3.1. Parte preliminar 19
+3.2. Desenvolvimento 20
+3.3. Conclusão 21
+3.4. Parte final 21
+4. CITAÇÕES E REFERENCIAÇÃO 23
+4.1. Citações no texto 23
+4.2. Referências 24
+4.3. Documentos legislativos 25
+4.4. Documentos institucionais e normativos 25
+5. INTEGRIDADE ACADÉMICA 27
+5.1. Plágio 27
+5.2. Utilização de inteligência artificial generativa 27
+6. BOAS PRÁTICAS NA SUBMISSÃO 29
+7. GLOSSÁRIO 31
+
+
+
+ÍNDICE DE QUADROS
+Quadro 1 - Configuração de página ..........................................................................................15
+Quadro 2 - Resumo dos Estilos de Formatação ESESFM .............................................................16
+Quadro 3 - Elementos da parte preliminar ................................................................................19
+
+
+
+11
+INTRODUÇÃO
+A Escola Superior de Enfermagem S. Francisco das Misericórdias (ESESFM) assume
+a qualidade da produção académica escrita como parte integrante da formação dos seus
+estudantes. Escrever com rigor, honestidade intelectual e respeito pelas convenções
+científicas não é apenas uma exigência formal — é uma competência profissional que se
+desenvolve ao longo do percurso académico e que acompanha o estudante na sua prática
+futura.
+O presente documento estabelece as normas institucionais para a elaboração e
+apresentação de trabalhos académicos escritos, sendo da responsabilidade do Conselho
+Pedagógico a sua elaboração, atualização e revisão. Organiza-se em seis capítulos, que
+cobrem progressivamente o âmbito de aplicação, a formatação, a estrutura dos trabalhos,
+a referenciação, a integridade académica e as boas práticas de submissão. Esta versão
+baseia-se no trabalho desenvolvido em edições anteriores, sob a coordenação da Prof.
+Doutora Sandra Queiroz, à qual o Conselho Pedagógico reconhece o contributo.
+Este é um documento vivo, sujeito a revisão periódica em função das necessidades
+da comunidade escolar e da evolução dos contextos académico e científico.
+
+12
+
+13
+1. ÂMBITO E APLICAÇÃO
+O presente documento aplica-se a todos os estudantes inscritos na ESESFM,
+independentemente do ciclo de estudos frequentado, e estabelece as normas
+institucionais para a elaboração e apresentação de trabalhos académicos escritos.
+Sempre que os docentes de uma unidade curricular estabeleçam orientações
+complementares — nomeadamente quanto ao género textual, à extensão do trabalho ou
+a critérios de avaliação específicos — essas orientações prevalecem sobre o disposto nestas
+normas, desde que sejam comunicadas por escrito aos estudantes
+Para efeitos deste documento, entende-se por trabalho académico escrito qualquer
+produção textual solicitada no âmbito de uma unidade curricular ou de um ciclo de estudos,
+incluindo, entre outros, trabalhos curriculares, relatórios, estudos de caso, revisõ es de
+literatura, relatórios de estágio, relatórios de projeto e dissertações de mestrado. As
+especificidades estruturais de cada um destes géneros são detalhadas no Capítulo 3.
+Este documento é da responsabilidade do Conselho Pedagógico da ESESFM, que
+assegura a sua revisão periódica. A versão em vigor é a que se encontra disponível nos
+canais institucionais da Escola.
+
+14
+
+15
+2. FORMATAÇÃO DO DOCUMENTO
+Para garantir a coerência, a legibilidade e a apresentação profissional dos trabalhos
+académicos, todos os documentos devem respeitar as normas de formatação estabelecidas
+neste capítulo. Os estudantes devem utilizar o template institucional disponibilizado pela
+ESESFM, que já incorpora os estilos e as configurações aqui descritos.
+2.1. Configuração de página
+Os trabalhos académicos devem ser apresentados em formato A4, com as
+definições indicadas no Quadro 1.
+Quadro 1 - Configuração de página
+Elemento Definição
+Margem superior 2,5 cm
+Margem inferior 2,5 cm
+Margem esquerda 3 cm
+Margem direita 2,5 cm
+Alinhamento do texto Justificado
+Espaçamento entre linhas 1,5
+Avanço da primeira linha 1,25 cm
+A margem esquerda de 3 cm destina-se a garantir espaço adequado para
+encadernação. O avanço da primeira linha aplica-se a todos os parágrafos do corpo do
+texto, à exceção do primeiro parágrafo após um título ou subtítulo.
+
+16
+2.2. Tipografia e estilos institucionais
+A fonte institucional da ESESFM é a Calibri. Não é permitida a utilização de outras
+fontes tipográficas, à exceção de contextos específicos como transcrições de código ou
+instrumentos reproduzidos em anexo.
+Para garantir uniformidade e facilitar a formatação, foram definidos estilos
+institucionais no template disponibilizado pela ESESFM. Os estudantes devem utilizar esse
+template como ponto de partida para a elaboração dos seus trabalhos. O quadro seguinte
+apresenta os estilos disponíveis e as suas características.
+Quadro 2 - Resumo dos Estilos de Formatação ESESFM
+Nome do Estilo Finalidade Características
+ESESFM Capítulo
+sem numeração
+Títulos principais não
+numerados (Introdução,
+Conclusão, Referências)
+Calibri 14 pt, maiúsculas, negrito,
+alinhado à esquerda, espaço antes: 142
+pt, depois: 18 pt
+ESESFM Capítulos
+(Título 1)
+Títulos de capítulos
+numerados
+Calibri 14 pt, maiúsculas, negrito,
+alinhado à esquerda, numeração nível 1,
+espaço antes: 142 pt, depois: 18 pt
+ESESFM
+Subcapítulos
+(Título 2)
+Subdivisões internas dos
+capítulos
+Calibri 12 pt, negrito, alinhado à
+esquerda, numeração tipo 1.1, avanço
+0,75 cm, espaço antes/depois: 12 pt
+ESESFM Título 3 Sub-subcapítulos Calibri 12 pt, sublinhado, sem negrito,
+numeração tipo 1.1.1, avanço 1,25 cm,
+espaço antes/depois: 6 pt
+ESESFM Corpo
+Texto
+Texto corrido Calibri 12 pt, justificado, avanço 1ª linha,
+espaçamento 1,5
+ESESFM Citação
+Longa
+Citações diretas com
+mais de 40 palavras
+Calibri 11 pt, justificado, sem aspas,
+recuo esquerdo 1,25 cm, espaçamento
+simples
+ESESFM Legenda Legendas de figuras,
+quadros e tabelas
+Calibri 11 pt, itálico, alinhado à
+esquerda, espaço antes/depois: 0 pt
+ESESFM
+Lista/Quadro
+Listas e quadros de
+tópicos
+Calibri 12 pt, justificado, recuo 0,75 cm,
+espaçamento 1,15
+
+17
+ESESFM Nota
+Rodapé
+Notas de rodapé Calibri 10 pt, justificado, espaçamento
+simples
+ESESFM
+Referências
+Referências Calibri 12 pt, justificado, espaçamento
+1,5, avanço pendente 1,25cm
+O espaço de 142 pt antes dos títulos de capítulo, definido nos estilos ESESFM
+Capítulos e ESESFM Capítulo sem numeração, corresponde à margem visual de 5 cm que
+posiciona o título na parte superior da página. Este espaçamento é automático , não sendo
+necessário configurar margens adicionais.
+As notas de rodapé são de utilização opcional e destinam-se exclusivamente a
+informação complementar que não deva interromper o fluxo do texto. Não devem ser
+utilizadas para referenciação.
+2.3. Paginação
+A paginação obedece às seguintes regras:
+• O número de página é colocado no canto inferior direito;
+• A contagem inicia-se na Folha de Rosto, que corresponde à página 1, mas que
+não é numerada;
+• Os elementos da parte preliminar (pensamento/dedicatória, agradecimentos,
+resumo, índices) contam para a paginação, mas não apresentam número
+visível;
+• O primeiro número de página visível surge na Introdução;
+• Cada capítulo começa sempre numa página ímpar. Se o capítulo anterior
+terminar numa página ímpar, a página par subsequente é deixada em branco e
+o novo capítulo inicia-se na página ímpar seguinte.
+2.4. Quadros, tabelas e figuras
+Os quadros, tabelas e figuras são elementos de apoio ao texto e devem ser referidos
+explicitamente no corpo do trabalho antes de serem apresentados.
+As tabelas destinam-se à apresentação de dados numéricos, estatísticos ou
+quantitativos e apresentam apenas linhas horizontais, sem bordas laterais. Os quadros
+destinam-se à sistematização de informação descritiva ou qualitativa apresentam todas as
+bordas delimitadas. As figuras englobam gráficos, fotografias, esquemas, mapas,
+fluxogramas e outras ilustrações.
+
+18
+Cada elemento deve respeitar as seguintes regras de identificação:
+• O título é colocado acima do elemento, precedido da designação e número
+sequencial (ex: Quadro 1 —, Tabela 1 —, Figura 1 —);
+• A fonte é colocada abaixo do elemento, em estilo ESESFM Legenda;
+• A numeração é independente para cada tipo de elemento e sequencial ao longo
+de todo o documento;
+• Quando os elementos foram produzidos pelo próprio autor, indica-se: Fonte:
+Elaboração própria.
+• Os índices de quadros, tabelas e figuras são incluídos na parte preliminar do
+trabalho sempre que a sua quantidade o justifique, sendo recomendada a sua
+inclusão a partir de três elementos de cada tipo.
+
+19
+3. ESTRUTURA DOS TRABALHOS ACADÉMICOS
+A estrutura definida nestas normas aplica-se, de forma genérica, a todos os
+trabalhos académicos escritos realizados na ESESFM, independentemente do género
+textual — trabalho curricular, relatório de estágio, relatório de projeto ou dissertação de
+mestrado. As especificidades de cada tipo de trabalho, nomeadamente no que respeita à
+organização interna do desenvolvimento, são definidas pelo docente responsável da
+unidade curricular.
+A estrutura dos trabalhos académicos escritos compreende três partes sequenciais:
+parte preliminar, desenvolvimento e parte final.
+3.1. Parte preliminar
+A parte preliminar precede o texto do trabalho e é constituída pelos elementos
+apresentados no Quadro 3.
+Quadro 3 - Elementos da parte preliminar
+Elemento Obrigatoriedade
+Capa Obrigatório
+Folha de rosto Obrigatório
+Errata Opcional
+Dedicatória Opcional
+Agradecimentos Opcional
+Resumo e palavras-chave Obrigatório
+
+20
+Abstract e keywords
+Obrigatório em relatórios de estágio, relatórios de projeto
+e dissertações de mestrado; opcional nos restantes
+trabalhos
+Lista de abreviaturas e
+siglas Opcional
+Índice geral Obrigatório
+Índice de quadros,
+tabelas e figuras
+Obrigatório quando existam três ou mais elementos de
+cada tipo
+Os elementos opcionais, quando incluídos, são contabilizados na paginação, mas
+não exibem a numeração. O índice geral inclui os índices de quadros, tabelas e figuras, a
+introdução, os capítulos do desenvolvimento, a conclusão, as referências, os apêndices e
+os anexos. Não inclui a capa, a folha de rosto, a errata, a dedicatória, os agradecimentos, o
+resumo e as palavras-chave, o abstract e keywords, nem a lista de abreviaturas e siglas.
+A capa é de conceção livre e deve incluir o símbolo da instituição, o título do
+trabalho, o nome do autor e o ano.
+A folha de rosto é obrigatória e corresponde à página 1 do trabalho. Deve incluir os
+seguintes elementos: símbolo da instituição, nome da unidade curricular; nome do
+estudante; natureza do trabalho; título e subtítulo, se aplicável; nome do orientador;
+cidade e ano.
+O resumo deve ser redigido no idioma do trabalho, com uma extensão máxima de
+200 palavras, e apresentar de forma concisa o enquadramento, os objetivos, a metodologia
+e as principais conclusões. Não deve conter citações. Deve ser seguido de três a cinco
+palavras-chave, preferencialmente selecionadas a partir dos Descritores em Ciências da
+Saúde (DeCS) ou do Medical Subject Headings (MeSH).
+3.2. Desenvolvimento
+O desenvolvimento inicia-se com a Introdução, que corresponde à primeira página
+em que a numeração é visível. Deve apresentar o enquadramento do tema, os objetivos do
+trabalho, a metodologia adotada e a descrição da estrutura do documento.
+Segue-se o corpo do trabalho, organizado em capítulos e subcapítulos de acordo
+com a lógica do género textual adotado. Cada capítulo inicia-se sempre numa página ímpar.
+
+21
+Os títulos de capítulos, subcapítulos e subsubcapítulos devem estar sempre associados a
+conteúdo textual. Não são permitidos títulos isolados sem desenvolvimento de texto
+associado ao respetivo nível.
+3.3. Conclusão
+A conclusão constitui um capítulo autónomo, sem numeração. Deve retomar os
+objetivos enunciados na introdução e apresentar uma síntese crítica do trabalho
+desenvolvido, evidenciando os principais resultados ou aprendizagens. Não deve introduzir
+novas informações nem repetir extensamente o que foi desenvolvido nos capítulos
+anteriores.
+3.4. Parte final
+A parte final compreende as referências, os apêndices e os anexos, apresentados
+sempre por esta ordem.
+As referências listam, em ordem alfabética, todos os documentos citados no corpo
+do trabalho, de acordo com as normas da APA (7.ª edição), apresentadas no Capítulo 4.
+Os apêndices incluem materiais produzidos pelo próprio estudante no âmbito do
+trabalho ou do estágio — como instrumentos construídos, planos de cuidados ou guiões
+de intervenção — que complementam a análise desenvolvida no texto principal sem nele
+poderem ser integrados. São identificados por numeração árabe ou romana sequencial
+(Apêndice 1 ou Apêndice I, …), adotando-se o mesmo sistema de numeração em todos os
+apêndices e anexos. Cada apêndice inicia-se numa nova página e apresenta título próprio.
+Os anexos correspondem a documentos de origem externa, não produzidos pelo
+estudante, que sustentam ou complementam o trabalho — como protocolos institucionais,
+instrumentos validados ou legislação. São identificados por numeração árabe ou romana
+sequencial (Anexo 1 ou Anexo I, …). Cada anexo inicia-se numa nova página e apresenta
+título próprio.
+Os apêndices e os anexos devem ser explicitamente referidos no corpo do texto,
+pela ordem em que são apresentados. A sua seleção deve ser criteriosa, incluindo-se
+apenas os elementos que contribuam diretamente para a compreensão do trabalho.
+Constam do índice geral e são paginados em continuidade com o restante trabalho.
+Quando for estabelecido um limite de extensão, este aplica-se exclusivamente ao texto
+compreendido entre a introdução e a conclusão.
+
+22
+
+23
+4. CITAÇÕES E REFERENCIAÇÃO
+A ESESFM adota o estilo da American Psychological Association (APA), na sua 7.ª
+edição, para citações no texto e referências. Este estilo é amplamente utilizado nas ciências
+da saúde e nas ciências sociais e baseia-se no sistema autor-data.
+Para a elaboração das referências, os estudantes devem consultar o Guia de
+Referenciação Bibliográfica disponibilizado pelas Bibliotecas do Grupo Autónoma,
+disponível em https://biblio.grupoautonoma.pt/wp-
+content/pages/Referencias/guia_de_referenciacao_bibliografica.html, que apresenta
+modelos detalhados para os diferentes tipos de documentos. Em caso de dúvida, os
+estudantes devem contactar os serviços de biblioteca ou o docente responsável pela
+unidade curricular.
+4.1. Citações no texto
+As citações no texto seguem sempre o formato (Apelido, Ano) para citações
+indiretas e (Apelido, Ano, p. X) para citações diretas. Apresentam-se, de seguida, as regras
+essenciais.
+4.1.1. Citação indireta
+Quando se parafraseia ou resume uma ideia de outro autor, sem reproduzir as suas
+palavras exatas. Indica-se o apelido do autor e o ano de publicação. Exemplo: «A vinculação
+afetiva precoce tem implicações duradouras no desenvolvimento emocional do indivíduo
+(Bowlby, 1969).»
+4.1.2. Citação direta curta
+Quando se reproduzem as palavras exatas do autor, com menos de 40 palavras. O
+texto é integrado no parágrafo entre aspas, seguido da indicação de autor, ano e página.
+
+24
+Exemplo: «A vinculação é descrita como "um laço afetivo duradouro que une o indivíduo a
+uma figura de referência" (Bowlby, 1969, p. 194).»
+4.1.3. Citação direta longa
+Quando a citação tem 40 ou mais palavras. O texto é apresentado em parágrafo
+separado, sem aspas, com recuo esquerdo de 1,25 cm, utilizando o estilo ESESFM Citação
+Longa. A referência ao autor, ano e página surge no início ou no fim, fora do recuo.
+Exemplo:
+«A relação terapêutica constitui o alicerce da prática de enfermagem de saúde
+mental. Neste sentido, Peplau (1952) sublinhou que:
+A enfermagem é um processo interpessoal significativo e terapêutico. Funciona em
+cooperação com outros processos humanos que tornam possível a saúde dos indivíduos
+nas comunidades. A enfermagem é uma força educativa madura, uma força que visa a
+promoção do desenvolvimento da personalidade em direção à vida criativa, construtiva,
+produtiva, pessoal e comunitária. (p. 16)
+Este entendimento permanece central na conceptualização contemporânea da
+relação enfermeiro-pessoa...»
+4.1.4. Citação de citação
+Quando não é possível aceder ao documento original e se cita através de outro
+autor. O seu uso deve ser evitado, recorrendo-se a este tipo de citação apenas quando o
+documento original é genuinamente inacessível. Exemplo: «Bowlby (1944, citado por
+Ainsworth, 1978, p. 23) defende que...». Neste caso, apenas a obra efetivamente
+consultada — Ainsworth (1978) — consta da lista de referências.
+4.2. Referências
+As referências listam, em ordem alfabética pelo apelido do primeiro autor, todos os
+documentos citados no corpo do trabalho. Não devem constar da lista referências que não
+sejam citadas no texto.
+A lista de referências não constitui um capítulo numerado e inicia sempre numa
+página nova, ímpar.
+No que respeita a hiperligações, seguem-se as seguintes regras: o DOI é incluído
+sempre que disponível, em formato de hiperligação funcional iniciada por https://doi.org/;
+o URL é incluído apenas quando não existe DOI; em nenhum caso se escreve "DOI:" ou
+
+25
+"Retirado de" antes da hiperligação; as hiperligações devem estar ativas e não são seguidas
+de ponto final.
+4.3. Documentos legislativos
+A referenciação de documentos legislativos segue as normas da APA (7ª edição),
+com adaptações para a legislação nacional publicada em Diário da República. O formato é
+o seguinte: Título do diploma. (Ano, dia de mês). Diário da República, n.º X, Série X, páginas.
+https://... . Exemplo: Decreto-Lei n.º 74/2006, de 24 de março. (2006, 24 de março). Diário
+da República, n.º 60, 1.ª Série-A, 2242-2257.
+https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387
+No texto, a citação faz-se pelo título do diploma, sem indicação de página. Por
+exemplo: (Decreto-Lei n.º 74/2006).
+Para a legislação europeia publicada no Jornal Oficial da União Europeia, segue-se
+uma estrutura análoga, adaptando-se os elementos de identificação à respetiva publicação.
+4.4. Documentos institucionais e normativos
+Documentos produzidos por organismos institucionais — como pareceres, tomadas
+de posição, orientações ou outros documentos emitidos pela Ordem dos Enfermeiros ou
+por entidades reguladoras — que não sejam publicados em Diário da República seguem o
+formato de relatório ou documento institucional em APA (7ª edição): Organização. (Ano,
+dia de mês). Título do documento [tipo / número]. Organismo emissor. URL Exemplo:
+Ordem dos Enfermeiros, Mesa do Colégio da Especialidade de Enfermagem de Saúde
+Mental e Psiquiátrica. (2025, 27 de outubro). Neuromodulação – Estimulação Magnética
+Transcraniana [Parecer n.º 03/2025]. Ordem dos Enfermeiros.
+https://www.ordemenfermeiros.pt/media/41294/parecer-mceesmp-03-
+2025_neuromodula%C3%A7%C3%A3o_estimula%C3%A7%C3%A3o-magn%C3%A9tica-
+transcraniana_anonimizado.pdf
+No texto, a citação é efetuada pela organização e ano — por exemplo: (Ordem dos
+Enfermeiros, 2021).
+Quando o documento não apresentar data, indica-se (s.d.) tanto na referência
+como na citação no texto — por exemplo: (Ordem dos Enfermeiros, s.d.).
+
+26
+
+27
+5. INTEGRIDADE ACADÉMICA
+A integridade académica constitui um valor central da formação na ESESFM e um
+princípio orientador de toda a produção escrita dos estudantes. Pressupõe veracidade,
+honestidade intelectual e responsabilidade na utilização e citação das fontes consultadas.
+O seu incumprimento constitui infração disciplinar nos termos do Regulamento do
+Procedimento Disciplinar do Estudante da ESESFM.
+5.1. Plágio
+O plágio consiste na apresentação de ideias, argumentos, dados ou formulações de
+outros autores como sendo próprios, independentemente de a reprodução ser integral ou
+parcial, direta ou indireta. Inclui, entre outras situações, a transcrição de texto sem citação,
+a paráfrase sem referência ao autor original e a utilização de trabalhos de terceiros sem a
+devida identificação.
+A forma mais eficaz de prevenir o plágio consiste em citar corretamente todas as
+fontes consultadas, de acordo com as normas definidas no Capítulo 4. Em caso de dúvida
+sobre a necessidade de citar uma ideia, deve optar-se sempre pela citação.
+Todos os trabalhos académicos podem ser submetidos a verificação de
+originalidade através da plataforma Turnitin. Os resultados desta verificação podem ser
+considerados no âmbito da avaliação e, quando aplicável, de eventual procedimento
+disciplinar.
+5.2. Utilização de inteligência artificial generativa
+As ferramentas de inteligência artificial generativa (IA), tais como assistentes de
+escrita, geradores de texto ou ferramentas de síntese de informação, podem ser utilizadas
+
+28
+como apoio à elaboração dos trabalhos académicos, desde que a sua utilização seja
+declarada de forma transparente.
+O estudante é sempre responsável pelo conteúdo do trabalho que apresenta,
+incluindo a verificação da exatidão, pertinência e fundamentação científica de qualquer
+conteúdo produzido ou assistido por ferramentas de IA. A utilização de IA não dispensa a
+mobilização de pensamento crítico, a construção de argumentação própria nem o respeito
+pelas normas de citação e referenciação.
+Sempre que sejam utilizadas ferramentas de IA na elaboração do trabalho, o
+estudante deve incluir, na parte preliminar do trabalho, uma declaração de utilização que
+identifique a ferramenta utilizada, a finalidade e o modo como foi empregue. O docente da
+unidade curricular pode estabelecer condições específicas quanto à utilização de IA, as
+quais prevalecem sobre o disposto nestas normas.
+A utilização de IA com o objetivo de substituir o trabalho intelectual do estudante,
+nomeadamente através da geração automática de texto apresentado como produção
+própria sem declaração, é equiparada a fraude académica, nos termos do Regulamento do
+Procedimento Disciplinar do Estudante da ESESFM.
+
+29
+6. BOAS PRÁTICAS NA SUBMISSÃO
+A entrega dos trabalhos académicos é efetuada em formato digital, através da
+plataforma ou do meio indicado pelo docente de cada unidade curricular. As instruções
+específicas relativas ao modo, ao prazo e ao formato de entrega são definidas no âmbito
+de cada unidade curricular e prevalecem sobre o disposto nestas normas.
+Antes de submeter o trabalho, recomenda-se que o estudante verifique os
+seguintes aspetos:
+• A formatação está conforme as normas definidas no Capítulo 2, com recurso
+ao template institucional;
+• A estrutura do trabalho respeita o definido no Capítulo 3;
+• Todas as fontes citadas no texto constam da lista de referências e não existem
+referências não citadas no texto;
+• As citações diretas incluem a indicação da página ou páginas correspondentes;
+• A declaração de utilização de IA foi incluída, quando aplicável;
+• O documento foi revisto quanto a erros ortográficos, gramaticais e de
+formatação;
+• Quando o trabalho for entregue em formato impresso, o tipo de encadernação
+é de livre escolha;
+• Quando o trabalho for submetido em formato digital, deve seguir a seguinte
+estrutura para o nome do ficheiro:
+Turma_UnidadeCurricular_Autor_TituloAbreviado . Exemplo:
+30CLE_PCPediatria_ASilva_TIndividual .
+
+30
+
+31
+7. GLOSSÁRIO
+Abstract — Versão em língua inglesa do resumo do trabalho. Obrigatório em
+dissertações de mestrado; opcional nos restantes trabalhos. Deve ser idêntico ao resumo
+em português na estrutura e no conteúdo.
+Anexo — Documento de origem externa, não produzido pelo estudante, que
+sustenta ou complementa o trabalho. Identificado por numeração árabe ou romana
+sequencial (Anexo 1 ou Anexo I, …).
+APA — American Psychological Association. Organização científica responsável pelo
+estilo de citação e referenciação adotado pela ESESFM, atualmente na 7.ª edição.
+Apêndice — Material produzido pelo próprio estudante no âmbito do trabalho ou
+do estágio, que complementa a análise desenvolvida no texto principal. Identificado por
+numeração árabe ou romana sequencial (Apêndice 1 ou Apêndice I, …).
+Citação de citação — Citação de um autor através de outro, quando o documento
+original não é genuinamente acessível. Apenas a obra efetivamente consultada consta das
+referências.
+Citação direta — Reprodução das palavras exatas de outro autor. Citações com
+menos de 40 palavras são integradas no texto entre aspas; citações com 40 ou mais
+palavras são apresentadas em parágrafo separado com recuo, sem aspas, em estilo ESESFM
+Citação Longa.
+Citação indireta — Paráfrase ou resumo de uma ideia de outro autor, sem
+reprodução das suas palavras exatas. Requer sempre identificação do autor e ano.
+DeCS — Descritores em Ciências da Saúde. Vocabulário controlado desenvolvido
+pela BIREME para indexação de documentos na área da saúde. Fonte preferencial para a
+seleção de palavras-chave em trabalhos académicos na área de enfermagem.
+
+32
+Dissertação de mestrado — Trabalho académico original que constitui requisito
+para a obtenção do grau de mestre. Implica o desenvolvimento de um problema de
+investigação com recurso a metodologia científica rigorosa.
+DOI — Digital Object Identifier. Identificador permanente e único atribuído a
+documentos digitais, nomeadamente artigos científicos. Deve ser incluído na referência
+sempre que disponível, em formato de hiperligação: https://doi.org/...
+Errata — Lista de correções a erros ou gralhas detetados após a versão final do
+trabalho estar concluída. Indica a localização do erro e a correção correspondente.
+Figura — Designação genérica para gráficos, fotografias, esquemas, mapas,
+fluxogramas e outras ilustrações. Identificada por título acima e fonte abaixo, com
+numeração sequencial independente.
+Folha de rosto — Primeira página oficial do trabalho, com numeração contada mas
+não impressa. Contém os elementos obrigatórios de identificação do trabalho, do autor, da
+instituição e do orientador.
+Integridade académica — Conjunto de princípios éticos que orientam a produção e
+apresentação de trabalhos académicos, incluindo veracidade, honestidade intelectual e
+responsabilidade na utilização e citação das fontes.
+MeSH — Medical Subject Headings. Vocabulário controlado da National Library of
+Medicine utilizado para indexação de documentos biomédicos. Fonte preferencial,
+conjuntamente com o DeCS, para a seleção de palavras-chave.
+Plágio — Apresentação de ideias, argumentos, dados ou formulações de outros
+autores como sendo próprios, independentemente de a reprodução ser integral ou parcial,
+direta ou indireta. Constitui infração disciplinar nos termos do Regulamento do
+Procedimento Disciplinar do Estudante da ESESFM.
+Quadro — Elemento de sistematização de informação descritiva ou qualitativa, com
+todas as bordas fechadas. Identificado por título acima e fonte abaixo, com numeração
+sequencial independente.
+Referência — Conjunto de elementos que identificam um documento citado no
+trabalho, apresentados de acordo com as normas APA 7.ª edição. Todas as fontes citadas
+no texto devem constar das referências e vice-versa.
+
+33
+Relatório de estágio — Trabalho académico que documenta e analisa criticamente
+o percurso de aprendizagem e o desenvolvimento de competências ao longo de um
+estágio.
+Relatório de projeto — Trabalho académico que documenta e analisa criticamente
+o desenvolvimento de um projeto de intervenção, evidenciando a conceção,
+implementação e avaliação de intervenções.
+Tabela — Elemento de apresentação de dados numéricos, estatísticos ou
+quantitativos, com bordas laterais abertas. Identificada por título acima e fonte abaixo,
+com numeração sequencial independente.
+Trabalho curricular — Produção escrita realizada no âmbito de uma unidade
+curricular, com o objetivo de demonstrar conhecimento, capacidade de análise e domínio
+da metodologia científica.
+URL — Uniform Resource Locator. Endereço que identifica um recurso disponível na
+internet. Deve ser incluído nas referências de documentos eletrónicos quando não exista
+DOI disponível.

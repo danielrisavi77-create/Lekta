@@ -1,0 +1,374 @@
+CENTRE FOR RESEARCH
+Common Guidelines
+For
+Format of PhD Thesis
+Version 1.3 2025
+
+COMMON GUIDELINES FOR ALL DEANERIES/ DISCIPLINES
+The guidelines in this handbook are applicable to all deaneries and disciplines. Specific
+guidelines for the content of the main body of the thesis, referencing style, table and figure
+style and so on will be made available in separate handbooks deanery / discipline wise.
+PhD Scholars of all disciplines are expected to ensure that the thesis submitted to the center
+for research complies with the guidelines in this handbook.
+1. Parts of the thesis
+Every thesis will have three parts. The first part is the title page. The second part is the
+preliminary pages and the third is the main body. The University guidelines for the title page
+and the preliminary pages is the same irrespective of discipline. The format and style guide
+for the main body may differ between disciplines.
+2. Title page
+The font used on the title page shall be Times New Roman and the font size is 14
+throughout.
+The tile of the thesis will be in UPPERCASE, Bold and Centred.
+The next sentence <Thesis submitted to CHRIST (Deemed to be University) for the award of
+Degree of is printed in lowercase and centred.
+The next sentence is < DOCTOR OF PHILOSOPHY IN DISCIPLINE> and is typed in Bold,
+UPPERCASE and split into three lines as shown in the figure. In the place discipline, add your
+particular discipline. Example: Physics or Psychology or Law and so on.
+<by> will hang loose in the centre of the page in lower case
+<NAME OF CANDIDATE> WILL BE CENTERED, UPPERCASE and non- bold. Enter the name of
+the candidate without any prefixes as in the University Register.
+<Under the supervision of> followed by < Name of Supervisor> followed by <Academic
+designation of supervisor> All centred one below the other with 1.0 line spacing in-between
+Academic designation means either Assistant Professor, Associate Professor or Professor.
+Do not place administrative designations such as director, HOD on the cover page or title
+page. Also do not Prefix the name with Mr., Dr., Prof., and so on.
+The month and year to be mentioned on the title page must correspond to the month
+and year in which the scholar defended the thesis.
+
+TITLE OF THESIS
+Thesis submitted to CHRIST (Deemed to be University)
+for the award of the Degree of
+DOCTOR OF PHILOSOPHY
+IN
+DISCIPLINE
+by
+NAME OF THE SCHOLAR
+Under the Supervision of
+Name of the Supervisor
+Academic Designation
+CENTRE FOR RESEARCH
+CHRIST (Deemed to be University)
+BENGALURU
+MONTH YEAR
+(Month and year of Thesis Defence)
+
+
+
+Declaration page:
+This is a declaration by the scholar. The declaration page (Appendix) has to be signed by the
+candidate.
+The title of the page <DECLARATION> should be centered in Bold UPPERCASE
+The content of the page will be typed in 14 point font size and the front type will be Times
+New Roman.
+Additional instructions for the Declaration page:
+Department: Mention the name of the Department only if the scholar’s discipline has a Department. If
+not, omit the Department and mention only the name of the School. If in doubt, consult the Department
+Coordinator or Supervisor.
+Date: The date entered in the Declaration must be the date immediately following the day of the thesis
+defence.
+Place: Scholars from Bangalore must mention “Bengaluru”; scholars from Pune must mention “Pune”;
+and scholars from Delhi NCR must mention “Delhi NCR”.
+Address/Campus: In the signature section under full campus name mention the campus name you
+belong: “Bangalore Central Campus”, “Bangalore Kengeri Campus”, “Bangalore Yeshwantpur Campus”, or
+“Bangalore Bannerghatta Campus”; “Pune Lavasa Campus” for Pune; and “Delhi NCR-Off Campus” for
+Delhi NCR.
+Supervisor/Co-supervisor: If the Supervisor has resigned, add “(Former)” immediately after the
+Supervisor’s academic designation wherever the Supervisor’s name appears in the Declaration and
+Certificate pages.
+If you have a Co-Supervisor, add your Co-supervisors name followed by your Supervisor Name and
+Designation. Eg: under the supervision of Name and Academic Designation of Supervisor, Department of
+________, School of_______and under the Co-Supervision of Name and Academic Designation of Co-
+Supervisor, Department of______, School of _______
+Figure 3
+Screenshot indicating layout of declaration page
+
+DECLARATION
+I declare that the thesis entitled “TITLE OF THESIS IN UPPERCASE” is a
+record of original research work undertaken by me for the award of the
+degree of Doctor of Philosophy in Discipline under the supervision of
+Name and Academic Designation of Supervisor(s), Department of ,
+School of , CHRIST (Deemed to be University), Bangalore,
+and has not formed the basis for the award of any degree, diploma,
+associateship, fellowship, or titles.
+I hereby confirm the originality of the work and that there is no plagiarism
+in any part of the dissertation.
+Place:
+Date: (Digital signature of the Scholar)
+Name of the Scholar
+Registration Number: 12345678
+Department of (if applicable)
+School of
+CHRIST (Deemed to be University)
+[Full Campus Name]
+Bengaluru – 560029
+Karnataka, India
+
+3. Certificate page
+This is the certificate by the supervisor. The certificate page has to be signed by the
+supervisor and dated. The Title of the page <CERTIFICATE> Should be centered in Bold
+UPPERCASE
+The content of the page will be typed in 14-point font size and the front type will be Times
+New Roman.
+Additional instructions for the Certificate page:
+The Supervisor’s signature block must include the applicable campus name, following the same campus
+naming conventions specified for the Declaration page.
+If the Supervisor has moved to a different campus of CHRIST, mention the campus at which the
+Supervisor is currently working.
+If the Supervisor has resigned, add “(Former)” immediately after the Supervisor’s academic designation.
+Figure 4
+Screenshot indicating layout of certificate page
+
+CERTIFICATE
+This is to certify that the thesis submitted by Name of Scholar, Registration Number:
+12345678, entitled “TITLE OF THESIS IN UPPERCASE” in fulfillment for the
+award of Doctor of Philosophy in Discipline is a record of original research work
+carried out by the scholar during the academic year 20 to 20 under my
+supervision.
+This thesis has not formed the basis for the award of any degree, diploma,
+associateship, fellowship or other titles. I hereby confirm the originality of the work
+and that there is no plagiarism in any part of the dissertation.
+Place:
+Date: (Digital Signature of the Supervisor)
+Name of Supervisor
+Academic Designation
+Department of (if applicable)
+School of
+CHRIST (Deemed to be University)
+[Full Campus Name]
+Bengaluru – 560029
+Karnataka, India
+
+4. Acknowledgement
+The acknowledgment page will be titled <ACKNOWLEDGEMENT> in Bold UPPERCASE and
+centered. This page is optional. An optional dedication page may also be placed immediately
+after this page.
+5. Abstract
+The abstract page will be titled <ABSTRACT> in Bold UPPERCASE and centered. The abstract
+of the thesis must be limited to 350 - 500 words and presented either in latest APA style for
+Humanities, Social Sciences, Commerce, Management and Law or IEEE for Science and
+Engineering with a minimum of three key words at the end of the abstract.
+6. Submission of thesis
+The draft thesis approved by the Supervisor, RAC and Coordinator shall be submitted to the
+Centre for Research, provided the candidate has completed all the requirements. A PDF and
+MS Word copy of the thesis should be submitted to the Centre for Research, along with the
+supporting documents (Filled in PhD thesis submission proforma, RAC approval form,
+plagiarism report, and adjudication fee paid receipt).
+7. Binding of final thesis (post Defense)
+Four hard bound copies of the final thesis incorporating the suggestions given by the
+examiners during the thesis evaluation & public viva-voce examination have to be submitted
+to the Centre for Research, within a week’s time of the viva-voce. The binding must pertain
+to the stipulations given by the Centre for Research and the address of the binder must be
+obtained from the Centre for Research. The printing of the cover page is in digital format.
+Rexene or leather based binding is no longer permitted.
+8. Use of University Logo
+Only approved University logo is permitted on the cover page and title page of the thesis. For
+the latest logo, candidates may contact the Centre for Research or download the University
+logo from the LMS page. The size of the logo must comply with University guidelines on use
+of logo.
+9. Address of University approved binder for final thesis
+Scholars are expected to use the University approved binder for the final thesis. The address
+can be obtained from the Office of Centre for Research.
+10. Appendices
+Appendices are placed at the end of the thesis after References / Bibliography and may
+include any supplemental materials that the scholar wants to place. Appendices are
+numbered in UPPERCASE Alphabets (Example: APPENDIX A, APPENDIX B).
+The title APPENDIX appears only on the first page of the section, in capital letters, centered
+two inches from the top. Examples of such material include, Research tools, Questionnaires,
+letters etc. Each appendix is a separate subdivision of the text and must begin on a separate
+
+page. Each appendix must be listed in the table of contents. Students must certify that any
+copyrighted material used in their thesis, beyond brief excerpts, is being used with the written
+permission of the copyright owner also can be included in appendix. The following materials
+are mandatory appendices for all scholars:
+a. Details of Publications and Conference Presentations carried out by the scholar
+during the period of the PhD programme.
+b. Copy of Research Conduct and Ethics Committee (RCEC) approval form for all
+theses involving human subjects, animals, animal tissues or any others stipulated
+in Regulation for code of research conduct and research ethics of the University.
+c. Informed Consent Forms (For applicable disciplines) after removal of personal
+information such as phone number and e mail of the candidate.
+11. Page Numbering
+All pages must be numbered, with the exception of the title page. Page numbers should
+appear at the bottom center of each page, at a minimum of 0.5” from the edge of the page.
+Preliminary pages of the thesis must be numbered with lower case roman numerals. On the
+first page of the main body, page numbers must restart with 1.
+The first page is the title sheet whose number is not printed. The second page is the approval
+of the thesis and this page and shall bear the page number two in lower case roman numeral
+<ii> The order of preliminary pages is given in the table below with required and optional
+pages. Scholars are not permitted to change the order of the pages. The number of pages may
+vary from thesis to thesis from acknowledgement onward depending on the content placed
+by the scholar.
+Chapters in the main body are numbered in Arabic numerals and the first chapter is always
+the first page.
+Chapter separation pages are optional and generally not recommended.
+
+Table 1
+Page number requirements for thesis
+Section Page Page Number Printed
+format
+Required / Optional
+1: Title page Title page Page number
+one
+Not printed Required
+2: Preliminary
+pages (Roman
+page
+numbers)
+Declaration Always Page
+number two
+ii Required
+Certificate Always Page
+number three
+iii Required
+Acknowledgement
+*
+Page number
+four
+iv Optional
+Dedication Continues from
+previous page
+Optional
+Abstract Continues from
+previous
+Required
+Table of contents Continues from
+previous
+Required
+List of Tables Continues from
+previous
+Required if thesis contains
+tables
+List of Figures Continues from
+previous
+Required if table contains
+figures
+Other lists Optional
+List of Acronyms Optional
+Glossary Optional
+3: Main Body
+(Arabic page
+numbers)
+Chapters The first chapter
+will always
+begin with page
+number one
+1 Chapters and sub sections
+may be numbered or
+unnumbered based on the
+disciplinary guidelines
+References Continues from
+chapters. Do not
+leave the
+references
+unnumbered.
+You may use single
+reference section at the end
+of the document or include
+references at the end of
+each chapter based on the
+nature of the thesis and the
+disciplinary requirements
+Appendix (es) Continues from
+References. Do
+not leave
+appendices
+unnumbered.
+Appendices are numbered
+continuously following
+references.
+
+12. Page Size and Margin
+Paper size – Standard A4 Size, 85GSM, Executive bond
+Margins:
+Top Edge: 1 inch (25 mm)
+Left Side: 1.5 inch (38 mm)
+Bottom edge: 1 inch (25 mm)
+Right side: 1 inch
+Binding of the final thesis is single sided
+13. Font for preliminary pages
+The font used for the thesis shall be Times New Roman for preliminary pages and the
+default font size for the preliminary pages is 14.
+If you have any questions regarding the format of the thesis, contact the office of the
+centre for research.
+For assistance with Grammar, style guide, or academic support in formatting the thesis,
+contact CAPS English and Writing Centre, 10th floor, Central Block.
+University-approved style guides for the main body of the thesis are:
+• American Psychological Society (APA) 7th Edition (Suitable for Social Sciences,
+Psychological Sciences, Education, and Social Work)
+• American Psychological Society (APA) 6th Edition (Suitable for Commerce and
+Management)
+• Modern Language Association, 8th Edition (Suitable for Humanities and Liberal Arts)
+• Institute of Electrical and Electronics Engineers (IEEE) style (Suitable for Science and
+Engineering)
+• Chicago Manual of Style, 17th Edition (Suitable for International Studies)
+• The Bluebook, 20th Edition (Suitable for Legal studies)
+The choice of style guide depends on your discipline and nature of your thesis.
+
+APPENDICES
+
+TITLE OF THESIS
+Thesis submitted to CHRIST (Deemed to be University)
+for the award of the Degree of
+DOCTOR OF PHILOSOPHY
+IN
+DISCIPLINE
+by
+NAME OF THE SCHOLAR
+Under the Supervision of
+Name of the Supervisor
+Academic Designation
+CENTRE FOR RESEARCH
+CHRIST (Deemed to be University)
+BENGALURU
+MONTH YEAR
+
+DECLARATION
+I declare that the thesis entitled “TITLE OF THESIS IN UPPERCASE” is a
+record of original research work undertaken by me for the award of the
+degree of Doctor of Philosophy in Discipline under the supervision of
+Name and Academic Designation of Supervisor(s), Department of ,
+School of , CHRIST (Deemed to be University), Bangalore,
+and has not formed the basis for the award of any degree, diploma,
+associateship, fellowship, or titles.
+I hereby confirm the originality of the work and that there is no plagiarism
+in any part of the dissertation.
+Place:
+Date: (Digital signature of the Scholar)
+Name of the Scholar
+Registration Number: 12345678
+Department of (if applicable)
+School of
+CHRIST (Deemed to be University)
+[Full Campus Name]
+Bengaluru – 560029
+Karnataka, India
+
+CERTIFICATE
+This is to certify that the thesis submitted by Name of Scholar, Registration Number:
+12345678, entitled “TITLE OF THESIS IN UPPERCASE” in fulfillment for the
+award of Doctor of Philosophy in Discipline is a record of original research work
+carried out by the scholar during the academic year 20 to 20 under my
+supervision.
+This thesis has not formed the basis for the award of any degree, diploma,
+associateship, fellowship or other titles. I hereby confirm the originality of the work
+and that there is no plagiarism in any part of the dissertation.
+Place:
+Date: (Digital Signature of the Supervisor)
+Name of Supervisor
+Academic Designation
+Department of (if applicable)
+School of
+CHRIST (Deemed to be University)
+[Full Campus Name]
+Bengaluru – 560029
+Karnataka, India
+
+ACKNOWLEDGEMENT
+Name of Scholar
+
+ABSTRACT
+Keywords: (In Italics)
+
+TABLE OF CONTENTS
+(Format for Table of contents will vary between APA, MLA, IEEE and so on. Scholars are requested to
+check with their discipline handbook or coordinators)

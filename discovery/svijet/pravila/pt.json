@@ -4,7 +4,7 @@
  "dokumenti": [
   {
    "id": "pt-atlantico-business-school-sve",
-   "naziv": "ABS",
+   "naziv": "Atlântico Business School",
    "url": "https://www.abs.pt/normas-e-formatacao-trabalhos-academicos/",
    "naslov": "Atlântico Business School - Campus",
    "sha256": "7e6d742e2593fe8c16fbb73986024c02e71f884e9ff906f3cb954408fe5544ea",
@@ -180,7 +180,7 @@
   },
   {
    "id": "pt-isla-sve",
-   "naziv": "ISLA",
+   "naziv": "ISLA Santarém - Instituto Politécnico",
    "url": "https://www.islasantarem.pt/ficheiros/desp20_2026_REGULAMENTO%20DE%20RELATORIOS%20DISSERTACAO%20PROJETO%20E%20ESTAGIO_atualizado1_signed.pdf",
    "naslov": "Regulamento de Relatórios de Estágio, Dissertação e Projeto de 2.º ciclo",
    "sha256": "5b891d881f7391e25f159f58000c8c6d641ed271a07fbc95efba6d89f9ee0541",
@@ -448,8 +448,8 @@
    }
   },
   {
-   "id": "pt-icbas-instituto-de-ciencias-biomedicas-albel-salazar-sve",
-   "naziv": "ICBAS - Instituto de Ciências Biomédicas Albel Salazar",
+   "id": "pt-u-porto-sve",
+   "naziv": "Universidade do Porto",
    "url": "https://www.up.pt/fpceup/documents/472/Normas_de_funcionamento_da_Dissertacao_do_MPSIC_v2026-04-08.pdf",
    "naslov": "Normas da dissertação",
    "sha256": "dcc708ccbbd0d35dccbbf62100c48a66047165ec665fde9c549faf363c33883f",
@@ -467,8 +467,8 @@
    "sporno": {}
   },
   {
-   "id": "pt-icbas-instituto-de-ciencias-biomedicas-albel-salazar-sve",
-   "naziv": "ICBAS - Instituto de Ciências Biomédicas Albel Salazar",
+   "id": "pt-u-porto-sve",
+   "naziv": "Universidade do Porto",
    "url": "https://www.up.pt/fpceup/documents/325/Orientacoes-Tese-PDPSI.pdf",
    "naslov": "Orientações Tese",
    "sha256": "d26f9b6dd183b24b0b85aae3f7b1026dc98f543641526191e6e91b5aeaad1f59",
@@ -501,8 +501,8 @@
    }
   },
   {
-   "id": "pt-icbas-instituto-de-ciencias-biomedicas-albel-salazar-sve",
-   "naziv": "ICBAS - Instituto de Ciências Biomédicas Albel Salazar",
+   "id": "pt-u-porto-sve",
+   "naziv": "Universidade do Porto",
    "url": "https://www.up.pt/fpceup/documents/323/Orientacoes-Tese-PDCE.pdf",
    "naslov": "Orientações Tese",
    "sha256": "5c06607ca8fc76ebf056f65c69de0afb8e5ef76afb499f3552efcc59858e7db3",
@@ -523,8 +523,8 @@
    "sporno": {}
   },
   {
-   "id": "pt-icbas-instituto-de-ciencias-biomedicas-albel-salazar-sve",
-   "naziv": "ICBAS - Instituto de Ciências Biomédicas Albel Salazar",
+   "id": "pt-u-porto-sve",
+   "naziv": "Universidade do Porto",
    "url": "https://www.up.pt/fpceup/documents/321/Orientacoes-Dissertacao-MTP.pdf",
    "naslov": "Orientações Dissertação",
    "sha256": "5fa11851228cc4accf07d032679f321955f688b3d1e218956d9a61cdff26dba5",
@@ -554,8 +554,8 @@
    "sporno": {}
   },
   {
-   "id": "pt-icbas-instituto-de-ciencias-biomedicas-albel-salazar-sve",
-   "naziv": "ICBAS - Instituto de Ciências Biomédicas Albel Salazar",
+   "id": "pt-u-porto-sve",
+   "naziv": "Universidade do Porto",
    "url": "https://www.up.pt/fpceup/documents/302/Orientacoes_para_a_elaboracao_da_Dissertacao_16abril2021.pdf",
    "naslov": "Orientações Dissertação",
    "sha256": "f14b1eeb6828e42790c3c0d88bca7a0e859aba5aba49c86b813ff84f4b0ee64d",
@@ -588,7 +588,7 @@
    }
   },
   {
-   "id": "pt-icbas-instituto-de-ciencias-biomedicas-albel-salazar-fba",
+   "id": "pt-u-porto-fba",
    "naziv": "Faculty of Fine Arts",
    "url": "https://sdi.fba.up.pt/biblioteca/investigacao-apoio/estrutura/formatacao-do-trabalho-academico/",
    "naslov": "formatação do trabalho académico – Serviço de Documentação e Informação",
@@ -779,15 +779,6 @@
    "naslov": "3 MINUTOS DE TESE",
    "sha256": "15c61fd9141a8adaa959b9ada82c6b1d82fefdee71d86aace8d37b1f2e315890",
    "sken": true,
-   "pravila": {},
-   "sporno": {}
-  },
-  {
-   "id": "pt-u-porto-cij",
-   "naziv": "Faculdade de Direito da U.Porto",
-   "url": "https://cij.up.pt/pt/red/ultima-edicao/cuando-el-algoritmo-aprende-a-coludir-del-art-101-tfue-al-compliance-by-design/",
-   "naslov": "Cuando el algoritmo aprende a coludir: del art. 101 TFUE al compliance by design | CIJ",
-   "sha256": "8ae24a4a36a45201275dbf357af836f77bda1bdd98bc12ae1c05ca465daa243d",
    "pravila": {},
    "sporno": {}
   },

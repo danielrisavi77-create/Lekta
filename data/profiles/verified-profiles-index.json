@@ -17989,5 +17989,3712 @@
       "graduate"
     ],
     "status": "partial"
+  },
+  {
+    "id": "in-noida-international-university-sve-doktorski",
+    "unitId": "in-noida-international-university-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-national-institute-of-technology-silchar-sve-diplomski",
+    "unitId": "in-national-institute-of-technology-silchar-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-national-institute-of-technology-silchar-sve-doktorski",
+    "unitId": "in-national-institute-of-technology-silchar-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-jagannath-university-jaipur-sve-doktorski",
+    "unitId": "in-jagannath-university-jaipur-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-itm-university-sve-doktorski",
+    "unitId": "in-itm-university-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-coep-sve-doktorski",
+    "unitId": "in-coep-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-tamil-nadu-dr-m-g-r-medical-university-sve-doktorski",
+    "unitId": "in-tamil-nadu-dr-m-g-r-medical-university-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-uttaranchal-university-sve-doktorski",
+    "unitId": "in-uttaranchal-university-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-uttaranchal-university-uhdc-doktorski",
+    "unitId": "in-uttaranchal-university-uhdc",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-indian-institute-of-science-education-and-research-doktorski",
+    "unitId": "in-indian-institute-of-science-education-and-research",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-sve-zavrsni",
+    "unitId": "in-visvesvaraya-technological-university-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-sve-diplomski",
+    "unitId": "in-visvesvaraya-technological-university-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-sve-doktorski",
+    "unitId": "in-visvesvaraya-technological-university-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-acetedu-zavrsni",
+    "unitId": "in-visvesvaraya-technological-university-acetedu",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-acetedu-diplomski",
+    "unitId": "in-visvesvaraya-technological-university-acetedu",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-acetedu-doktorski",
+    "unitId": "in-visvesvaraya-technological-university-acetedu",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-acsce-zavrsni",
+    "unitId": "in-visvesvaraya-technological-university-acsce",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-acsce-diplomski",
+    "unitId": "in-visvesvaraya-technological-university-acsce",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-acsce-doktorski",
+    "unitId": "in-visvesvaraya-technological-university-acsce",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-agmrcet-zavrsni",
+    "unitId": "in-visvesvaraya-technological-university-agmrcet",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-agmrcet-diplomski",
+    "unitId": "in-visvesvaraya-technological-university-agmrcet",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-agmrcet-doktorski",
+    "unitId": "in-visvesvaraya-technological-university-agmrcet",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-apsce-zavrsni",
+    "unitId": "in-visvesvaraya-technological-university-apsce",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-apsce-diplomski",
+    "unitId": "in-visvesvaraya-technological-university-apsce",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-apsce-doktorski",
+    "unitId": "in-visvesvaraya-technological-university-apsce",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-bce-zavrsni",
+    "unitId": "in-visvesvaraya-technological-university-bce",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-bce-diplomski",
+    "unitId": "in-visvesvaraya-technological-university-bce",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-bce-doktorski",
+    "unitId": "in-visvesvaraya-technological-university-bce",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-bestedu-zavrsni",
+    "unitId": "in-visvesvaraya-technological-university-bestedu",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-bestedu-diplomski",
+    "unitId": "in-visvesvaraya-technological-university-bestedu",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-bestedu-doktorski",
+    "unitId": "in-visvesvaraya-technological-university-bestedu",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-bgssap-zavrsni",
+    "unitId": "in-visvesvaraya-technological-university-bgssap",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-bgssap-diplomski",
+    "unitId": "in-visvesvaraya-technological-university-bgssap",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-bgssap-doktorski",
+    "unitId": "in-visvesvaraya-technological-university-bgssap",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-bmsca-zavrsni",
+    "unitId": "in-visvesvaraya-technological-university-bmsca",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-bmsca-diplomski",
+    "unitId": "in-visvesvaraya-technological-university-bmsca",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-bmsca-doktorski",
+    "unitId": "in-visvesvaraya-technological-university-bmsca",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-bmssa-zavrsni",
+    "unitId": "in-visvesvaraya-technological-university-bmssa",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-bmssa-diplomski",
+    "unitId": "in-visvesvaraya-technological-university-bmssa",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-bmssa-doktorski",
+    "unitId": "in-visvesvaraya-technological-university-bmssa",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-drsmce-zavrsni",
+    "unitId": "in-visvesvaraya-technological-university-drsmce",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-drsmce-diplomski",
+    "unitId": "in-visvesvaraya-technological-university-drsmce",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-drsmce-doktorski",
+    "unitId": "in-visvesvaraya-technological-university-drsmce",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-dsca-zavrsni",
+    "unitId": "in-visvesvaraya-technological-university-dsca",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-dsca-diplomski",
+    "unitId": "in-visvesvaraya-technological-university-dsca",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-dsca-doktorski",
+    "unitId": "in-visvesvaraya-technological-university-dsca",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-eastpoint-zavrsni",
+    "unitId": "in-visvesvaraya-technological-university-eastpoint",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-eastpoint-diplomski",
+    "unitId": "in-visvesvaraya-technological-university-eastpoint",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-eastpoint-doktorski",
+    "unitId": "in-visvesvaraya-technological-university-eastpoint",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-hmsit-zavrsni",
+    "unitId": "in-visvesvaraya-technological-university-hmsit",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-hmsit-diplomski",
+    "unitId": "in-visvesvaraya-technological-university-hmsit",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-hmsit-doktorski",
+    "unitId": "in-visvesvaraya-technological-university-hmsit",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-isab-zavrsni",
+    "unitId": "in-visvesvaraya-technological-university-isab",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-isab-diplomski",
+    "unitId": "in-visvesvaraya-technological-university-isab",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-isab-doktorski",
+    "unitId": "in-visvesvaraya-technological-university-isab",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-jce-zavrsni",
+    "unitId": "in-visvesvaraya-technological-university-jce",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-jce-diplomski",
+    "unitId": "in-visvesvaraya-technological-university-jce",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-jce-doktorski",
+    "unitId": "in-visvesvaraya-technological-university-jce",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-jcethbl-zavrsni",
+    "unitId": "in-visvesvaraya-technological-university-jcethbl",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-jcethbl-diplomski",
+    "unitId": "in-visvesvaraya-technological-university-jcethbl",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-jcethbl-doktorski",
+    "unitId": "in-visvesvaraya-technological-university-jcethbl",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-klecet-zavrsni",
+    "unitId": "in-visvesvaraya-technological-university-klecet",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-klecet-diplomski",
+    "unitId": "in-visvesvaraya-technological-university-klecet",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-klecet-doktorski",
+    "unitId": "in-visvesvaraya-technological-university-klecet",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-klescet-zavrsni",
+    "unitId": "in-visvesvaraya-technological-university-klescet",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-klescet-diplomski",
+    "unitId": "in-visvesvaraya-technological-university-klescet",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-klescet-doktorski",
+    "unitId": "in-visvesvaraya-technological-university-klescet",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-kssem-zavrsni",
+    "unitId": "in-visvesvaraya-technological-university-kssem",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-kssem-diplomski",
+    "unitId": "in-visvesvaraya-technological-university-kssem",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-kssem-doktorski",
+    "unitId": "in-visvesvaraya-technological-university-kssem",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-msa-zavrsni",
+    "unitId": "in-visvesvaraya-technological-university-msa",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-msa-diplomski",
+    "unitId": "in-visvesvaraya-technological-university-msa",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-msa-doktorski",
+    "unitId": "in-visvesvaraya-technological-university-msa",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-mycem-zavrsni",
+    "unitId": "in-visvesvaraya-technological-university-mycem",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-mycem-diplomski",
+    "unitId": "in-visvesvaraya-technological-university-mycem",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-mycem-doktorski",
+    "unitId": "in-visvesvaraya-technological-university-mycem",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-navkisce-zavrsni",
+    "unitId": "in-visvesvaraya-technological-university-navkisce",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-navkisce-diplomski",
+    "unitId": "in-visvesvaraya-technological-university-navkisce",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-navkisce-doktorski",
+    "unitId": "in-visvesvaraya-technological-university-navkisce",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-nittesoa-zavrsni",
+    "unitId": "in-visvesvaraya-technological-university-nittesoa",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-nittesoa-diplomski",
+    "unitId": "in-visvesvaraya-technological-university-nittesoa",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-nittesoa-doktorski",
+    "unitId": "in-visvesvaraya-technological-university-nittesoa",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-pace-zavrsni",
+    "unitId": "in-visvesvaraya-technological-university-pace",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-pace-diplomski",
+    "unitId": "in-visvesvaraya-technological-university-pace",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-pace-doktorski",
+    "unitId": "in-visvesvaraya-technological-university-pace",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-rrsa-zavrsni",
+    "unitId": "in-visvesvaraya-technological-university-rrsa",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-rrsa-diplomski",
+    "unitId": "in-visvesvaraya-technological-university-rrsa",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-rrsa-doktorski",
+    "unitId": "in-visvesvaraya-technological-university-rrsa",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-rvca-zavrsni",
+    "unitId": "in-visvesvaraya-technological-university-rvca",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-rvca-diplomski",
+    "unitId": "in-visvesvaraya-technological-university-rvca",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-rvca-doktorski",
+    "unitId": "in-visvesvaraya-technological-university-rvca",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-sapthagiri-zavrsni",
+    "unitId": "in-visvesvaraya-technological-university-sapthagiri",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-sapthagiri-diplomski",
+    "unitId": "in-visvesvaraya-technological-university-sapthagiri",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-sapthagiri-doktorski",
+    "unitId": "in-visvesvaraya-technological-university-sapthagiri",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-seaedu-zavrsni",
+    "unitId": "in-visvesvaraya-technological-university-seaedu",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-seaedu-diplomski",
+    "unitId": "in-visvesvaraya-technological-university-seaedu",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-seaedu-doktorski",
+    "unitId": "in-visvesvaraya-technological-university-seaedu",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-sjbsap-zavrsni",
+    "unitId": "in-visvesvaraya-technological-university-sjbsap",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-sjbsap-diplomski",
+    "unitId": "in-visvesvaraya-technological-university-sjbsap",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-sjbsap-doktorski",
+    "unitId": "in-visvesvaraya-technological-university-sjbsap",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-sjce-zavrsni",
+    "unitId": "in-visvesvaraya-technological-university-sjce",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-sjce-diplomski",
+    "unitId": "in-visvesvaraya-technological-university-sjce",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-sjce-doktorski",
+    "unitId": "in-visvesvaraya-technological-university-sjce",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-tce-zavrsni",
+    "unitId": "in-visvesvaraya-technological-university-tce",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-tce-diplomski",
+    "unitId": "in-visvesvaraya-technological-university-tce",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-tce-doktorski",
+    "unitId": "in-visvesvaraya-technological-university-tce",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-vcetputtur-zavrsni",
+    "unitId": "in-visvesvaraya-technological-university-vcetputtur",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-vcetputtur-diplomski",
+    "unitId": "in-visvesvaraya-technological-university-vcetputtur",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-visvesvaraya-technological-university-vcetputtur-doktorski",
+    "unitId": "in-visvesvaraya-technological-university-vcetputtur",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-sher-e-kashmir-university-of-agricultural-sciences-and-diplomski",
+    "unitId": "in-sher-e-kashmir-university-of-agricultural-sciences-and",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-sher-e-kashmir-university-of-agricultural-sciences-and-doktorski",
+    "unitId": "in-sher-e-kashmir-university-of-agricultural-sciences-and",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-kerala-veterinary-and-animal-sciences-university-sve-diplomski",
+    "unitId": "in-kerala-veterinary-and-animal-sciences-university-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-kerala-veterinary-and-animal-sciences-university-sve-doktorski",
+    "unitId": "in-kerala-veterinary-and-animal-sciences-university-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-techno-india-university-sve-doktorski",
+    "unitId": "in-techno-india-university-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-kannur-university-sve-doktorski",
+    "unitId": "in-kannur-university-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-kannur-university-journal-doktorski",
+    "unitId": "in-kannur-university-journal",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-manav-rachna-university-sve-doktorski",
+    "unitId": "in-manav-rachna-university-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-tamil-nadu-open-university-sve-doktorski",
+    "unitId": "in-tamil-nadu-open-university-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-cmr-university-sve-doktorski",
+    "unitId": "in-cmr-university-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-doon-university-sve-diplomski",
+    "unitId": "in-doon-university-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-rajiv-gandhi-national-university-of-law-sve-doktorski",
+    "unitId": "in-rajiv-gandhi-national-university-of-law-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-sathyabama-engineering-college-sve-doktorski",
+    "unitId": "in-sathyabama-engineering-college-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-sathyabama-engineering-college-grievance-doktorski",
+    "unitId": "in-sathyabama-engineering-college-grievance",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-sage-sve-doktorski",
+    "unitId": "in-sage-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-indian-institute-of-technology-patna-sve-doktorski",
+    "unitId": "in-indian-institute-of-technology-patna-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-dit-university-sve-zavrsni",
+    "unitId": "in-dit-university-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-dit-university-sve-diplomski",
+    "unitId": "in-dit-university-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-dit-university-sve-doktorski",
+    "unitId": "in-dit-university-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-dit-university-erp-zavrsni",
+    "unitId": "in-dit-university-erp",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-dit-university-erp-diplomski",
+    "unitId": "in-dit-university-erp",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-dit-university-erp-doktorski",
+    "unitId": "in-dit-university-erp",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-poornaprajna-institute-of-management-sve-diplomski",
+    "unitId": "in-poornaprajna-institute-of-management-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-christ-deemed-to-be-university-sve-doktorski",
+    "unitId": "in-christ-deemed-to-be-university-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-christ-deemed-to-be-university-saints-doktorski",
+    "unitId": "in-christ-deemed-to-be-university-saints",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-parul-university-sve-doktorski",
+    "unitId": "in-parul-university-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-vidyasagar-university-sve-doktorski",
+    "unitId": "in-vidyasagar-university-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-sri-balaji-vidyapeeth-university-sve-diplomski",
+    "unitId": "in-sri-balaji-vidyapeeth-university-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-sri-balaji-vidyapeeth-university-sve-doktorski",
+    "unitId": "in-sri-balaji-vidyapeeth-university-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-sri-balaji-vidyapeeth-university-application-diplomski",
+    "unitId": "in-sri-balaji-vidyapeeth-university-application",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-sri-balaji-vidyapeeth-university-application-doktorski",
+    "unitId": "in-sri-balaji-vidyapeeth-university-application",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-sri-balaji-vidyapeeth-university-ssscon-diplomski",
+    "unitId": "in-sri-balaji-vidyapeeth-university-ssscon",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-sri-balaji-vidyapeeth-university-ssscon-doktorski",
+    "unitId": "in-sri-balaji-vidyapeeth-university-ssscon",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-blde-deemed-to-be-university-sve-doktorski",
+    "unitId": "in-blde-deemed-to-be-university-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-sacred-heart-college-sve-diplomski",
+    "unitId": "in-sacred-heart-college-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-sacred-heart-college-shsc-diplomski",
+    "unitId": "in-sacred-heart-college-shsc",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-iit-bombay-sve-zavrsni",
+    "unitId": "in-iit-bombay-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-iit-bombay-sve-diplomski",
+    "unitId": "in-iit-bombay-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-iit-bombay-sve-doktorski",
+    "unitId": "in-iit-bombay-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-chandigarh-university-unnao-sve-doktorski",
+    "unitId": "in-chandigarh-university-unnao-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-garden-city-university-sve-doktorski",
+    "unitId": "in-garden-city-university-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-itm-university-gurgaon-sve-doktorski",
+    "unitId": "in-itm-university-gurgaon-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-itm-university-gurgaon-schoolofbusiness-doktorski",
+    "unitId": "in-itm-university-gurgaon-schoolofbusiness",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-chettinad-academy-of-research-and-education-sve-doktorski",
+    "unitId": "in-chettinad-academy-of-research-and-education-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-chettinad-academy-of-research-and-education-admission-doktorski",
+    "unitId": "in-chettinad-academy-of-research-and-education-admission",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-sunrise-university-sve-doktorski",
+    "unitId": "in-sunrise-university-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-vignan-s-engineering-college-sve-doktorski",
+    "unitId": "in-vignan-s-engineering-college-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-alliance-university-sve-doktorski",
+    "unitId": "in-alliance-university-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-sxcran-sve-zavrsni",
+    "unitId": "in-sxcran-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-rajasthan-university-of-veterinary-and-animal-sciences-diplomski",
+    "unitId": "in-rajasthan-university-of-veterinary-and-animal-sciences",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-rajasthan-university-of-veterinary-and-animal-sciences-doktorski",
+    "unitId": "in-rajasthan-university-of-veterinary-and-animal-sciences",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-centurion-university-of-technology-and-management-sve-doktorski",
+    "unitId": "in-centurion-university-of-technology-and-management-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-university-of-agricultural-sciences-bangalore-sve-diplomski",
+    "unitId": "in-university-of-agricultural-sciences-bangalore-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-university-of-agricultural-sciences-bangalore-sve-doktorski",
+    "unitId": "in-university-of-agricultural-sciences-bangalore-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-uttarakhand-technical-university-sve-diplomski",
+    "unitId": "in-uttarakhand-technical-university-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-uttarakhand-technical-university-sve-doktorski",
+    "unitId": "in-uttarakhand-technical-university-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-sids-sve-diplomski",
+    "unitId": "in-sids-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-neotia-university-sve-doktorski",
+    "unitId": "in-neotia-university-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-manipal-university-jaipur-sve-doktorski",
+    "unitId": "in-manipal-university-jaipur-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-charotar-university-of-science-and-technology-sve-doktorski",
+    "unitId": "in-charotar-university-of-science-and-technology-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-bir-tikendrajit-university-sve-doktorski",
+    "unitId": "in-bir-tikendrajit-university-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-national-institute-of-technology-tiruchirappalli-sve-zavrsni",
+    "unitId": "in-national-institute-of-technology-tiruchirappalli-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-national-institute-of-technology-tiruchirappalli-sve-diplomski",
+    "unitId": "in-national-institute-of-technology-tiruchirappalli-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-national-institute-of-technology-tiruchirappalli-sve-doktorski",
+    "unitId": "in-national-institute-of-technology-tiruchirappalli-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-madras-university-sve-doktorski",
+    "unitId": "in-madras-university-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-university-of-kota-sve-doktorski",
+    "unitId": "in-university-of-kota-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-dr-subhash-university-sve-doktorski",
+    "unitId": "in-dr-subhash-university-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-glocal-university-sve-doktorski",
+    "unitId": "in-glocal-university-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-glocal-university-glocalayurvedacollege-doktorski",
+    "unitId": "in-glocal-university-glocalayurvedacollege",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-sri-chandrasekharendra-saraswathi-viswa-mahavidy-340887-doktorski",
+    "unitId": "in-sri-chandrasekharendra-saraswathi-viswa-mahavidy-340887",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-sri-chandrasekharendra-saraswathi-viswa-mahavidy-b08f16-doktorski",
+    "unitId": "in-sri-chandrasekharendra-saraswathi-viswa-mahavidy-b08f16",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-bharatiya-vidya-bhavan-s-sardar-patel-college-of-zavrsni",
+    "unitId": "in-bharatiya-vidya-bhavan-s-sardar-patel-college-of",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-bharatiya-vidya-bhavan-s-sardar-patel-college-of-diplomski",
+    "unitId": "in-bharatiya-vidya-bhavan-s-sardar-patel-college-of",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-bharatiya-vidya-bhavan-s-sardar-patel-college-of-doktorski",
+    "unitId": "in-bharatiya-vidya-bhavan-s-sardar-patel-college-of",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-tamil-university-sve-doktorski",
+    "unitId": "in-tamil-university-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-dr-m-g-r-educational-and-research-institute-sve-diplomski",
+    "unitId": "in-dr-m-g-r-educational-and-research-institute-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-dr-m-g-r-educational-and-research-institute-sve-doktorski",
+    "unitId": "in-dr-m-g-r-educational-and-research-institute-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-dr-m-g-r-educational-and-research-institute-law-diplomski",
+    "unitId": "in-dr-m-g-r-educational-and-research-institute-law",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-dr-m-g-r-educational-and-research-institute-law-doktorski",
+    "unitId": "in-dr-m-g-r-educational-and-research-institute-law",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-rimt-sve-diplomski",
+    "unitId": "in-rimt-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-rimt-sve-doktorski",
+    "unitId": "in-rimt-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-mangalayatan-university-sve-doktorski",
+    "unitId": "in-mangalayatan-university-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-rk-university-sve-doktorski",
+    "unitId": "in-rk-university-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-rk-university-fdsr-doktorski",
+    "unitId": "in-rk-university-fdsr",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-rk-university-sas-doktorski",
+    "unitId": "in-rk-university-sas",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-rk-university-sds-doktorski",
+    "unitId": "in-rk-university-sds",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-rk-university-soe-doktorski",
+    "unitId": "in-rk-university-soe",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-rk-university-som-doktorski",
+    "unitId": "in-rk-university-som",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-rk-university-sop-doktorski",
+    "unitId": "in-rk-university-sop",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-rk-university-sos-doktorski",
+    "unitId": "in-rk-university-sos",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-rk-university-spt-doktorski",
+    "unitId": "in-rk-university-spt",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-indian-institute-of-public-health-gandhinagar-sve-doktorski",
+    "unitId": "in-indian-institute-of-public-health-gandhinagar-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-sndt-women-s-university-sve-doktorski",
+    "unitId": "in-sndt-women-s-university-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-sndt-women-s-university-mdshahmahilacollege-doktorski",
+    "unitId": "in-sndt-women-s-university-mdshahmahilacollege",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-sndt-women-s-university-mmpshahcollege-doktorski",
+    "unitId": "in-sndt-women-s-university-mmpshahcollege",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-sndt-women-s-university-svt-doktorski",
+    "unitId": "in-sndt-women-s-university-svt",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-uem-jaipur-sve-doktorski",
+    "unitId": "in-uem-jaipur-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-indian-institute-of-technology-kanpur-sve-diplomski",
+    "unitId": "in-indian-institute-of-technology-kanpur-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-indian-institute-of-technology-kanpur-sve-doktorski",
+    "unitId": "in-indian-institute-of-technology-kanpur-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-st-peter-s-institute-of-higher-education-and-research-doktorski",
+    "unitId": "in-st-peter-s-institute-of-higher-education-and-research",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-sigma-sve-zavrsni",
+    "unitId": "in-sigma-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-sigma-sve-diplomski",
+    "unitId": "in-sigma-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-sigma-sve-doktorski",
+    "unitId": "in-sigma-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-chandigarh-university-sve-doktorski",
+    "unitId": "in-chandigarh-university-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "in-s-v-university-sve-doktorski",
+    "unitId": "in-s-v-university-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "jp-sapporo-city-university-fc9a49d-doktorski",
+    "unitId": "jp-sapporo-city-university-fc9a49d",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "jp-mukogawa-women-s-university-fe05e69-diplomski",
+    "unitId": "jp-mukogawa-women-s-university-fe05e69",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "jp-mukogawa-women-s-university-fe05e69-doktorski",
+    "unitId": "jp-mukogawa-women-s-university-fe05e69",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "jp-niigata-university-of-rehabilitation-sve-diplomski",
+    "unitId": "jp-niigata-university-of-rehabilitation-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "jp-fukuoka-institute-of-technology-sve-diplomski",
+    "unitId": "jp-fukuoka-institute-of-technology-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "jp-fukuoka-institute-of-technology-sve-doktorski",
+    "unitId": "jp-fukuoka-institute-of-technology-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "jp-fukuoka-institute-of-technology-ee-diplomski",
+    "unitId": "jp-fukuoka-institute-of-technology-ee",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "jp-fukuoka-institute-of-technology-ee-doktorski",
+    "unitId": "jp-fukuoka-institute-of-technology-ee",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "jp-osaka-metropolitan-university-f33ff25-doktorski",
+    "unitId": "jp-osaka-metropolitan-university-f33ff25",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "jp-international-university-of-japan-graduate-schoo-aa22d5-diplomski",
+    "unitId": "jp-international-university-of-japan-graduate-schoo-aa22d5",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "jp-international-university-of-japan-graduate-schoo-652fe4-diplomski",
+    "unitId": "jp-international-university-of-japan-graduate-schoo-652fe4",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "jp-ryukoku-university-ff1e9e3-diplomski",
+    "unitId": "jp-ryukoku-university-ff1e9e3",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "jp-ryukoku-university-ff1e9e3-doktorski",
+    "unitId": "jp-ryukoku-university-ff1e9e3",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "jp-mie-university-f67a86e-doktorski",
+    "unitId": "jp-mie-university-f67a86e",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "jp-kobe-gakuin-university-kobegakuin-economics-zavrsni",
+    "unitId": "jp-kobe-gakuin-university-kobegakuin-economics",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "jp-doshisha-university-fd5da1e-zavrsni",
+    "unitId": "jp-doshisha-university-fd5da1e",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "jp-doshisha-university-fce98ee-diplomski",
+    "unitId": "jp-doshisha-university-fce98ee",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "jp-doshisha-university-f1144f3-zavrsni",
+    "unitId": "jp-doshisha-university-f1144f3",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "jp-aichi-gakuin-university-phar-doktorski",
+    "unitId": "jp-aichi-gakuin-university-phar",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "jp-kumamoto-university-f5ef720-diplomski",
+    "unitId": "jp-kumamoto-university-f5ef720",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "jp-kyoto-university-asafas-doktorski",
+    "unitId": "jp-kyoto-university-asafas",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "jp-kyoto-university-kais-diplomski",
+    "unitId": "jp-kyoto-university-kais",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "jp-okayama-university-pharm-diplomski",
+    "unitId": "jp-okayama-university-pharm",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "jp-okinawa-institute-of-science-and-technology-graduate-doktorski",
+    "unitId": "jp-okinawa-institute-of-science-and-technology-graduate",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "jp-j-f-oberlin-university-sve-diplomski",
+    "unitId": "jp-j-f-oberlin-university-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "jp-chubu-university-www3-zavrsni",
+    "unitId": "jp-chubu-university-www3",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "jp-university-of-the-ryukyus-fcfc7dd-diplomski",
+    "unitId": "jp-university-of-the-ryukyus-fcfc7dd",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "jp-university-of-the-ryukyus-fcfc7dd-doktorski",
+    "unitId": "jp-university-of-the-ryukyus-fcfc7dd",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "jp-kanazawa-seiryo-university-ff49f7f-zavrsni",
+    "unitId": "jp-kanazawa-seiryo-university-ff49f7f",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "jp-yamaguchi-university-f1741d4-diplomski",
+    "unitId": "jp-yamaguchi-university-f1741d4",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "jp-kanagawa-university-of-human-services-f15889b-diplomski",
+    "unitId": "jp-kanagawa-university-of-human-services-f15889b",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "jp-kanagawa-university-of-human-services-f15889b-doktorski",
+    "unitId": "jp-kanagawa-university-of-human-services-f15889b",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "jp-kanagawa-university-of-human-services-fac2b4d-diplomski",
+    "unitId": "jp-kanagawa-university-of-human-services-fac2b4d",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "jp-kanagawa-university-of-human-services-fac2b4d-doktorski",
+    "unitId": "jp-kanagawa-university-of-human-services-fac2b4d",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "jp-tsuruga-nursing-university-fc9a49d-diplomski",
+    "unitId": "jp-tsuruga-nursing-university-fc9a49d",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "jp-japan-healthcare-university-f910cf0-diplomski",
+    "unitId": "jp-japan-healthcare-university-f910cf0",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "jp-kagoshima-university-f95f297-diplomski",
+    "unitId": "jp-kagoshima-university-f95f297",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "jp-kobe-university-web-doktorski",
+    "unitId": "jp-kobe-university-web",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "jp-nagoya-university-www4-diplomski",
+    "unitId": "jp-nagoya-university-www4",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "jp-iwate-medical-university-fbe3b88-doktorski",
+    "unitId": "jp-iwate-medical-university-fbe3b88",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "jp-biwako-seikei-sport-college-sve-diplomski",
+    "unitId": "jp-biwako-seikei-sport-college-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "jp-graduate-school-of-health-care-sciences-jikei-institute-diplomski",
+    "unitId": "jp-graduate-school-of-health-care-sciences-jikei-institute",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "jp-seisa-university-sve-zavrsni",
+    "unitId": "jp-seisa-university-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "jp-national-institute-of-fitness-and-sports-in-kanoya-sve-diplomski",
+    "unitId": "jp-national-institute-of-fitness-and-sports-in-kanoya-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "jp-national-institute-of-fitness-and-sports-in-kanoya-sve-doktorski",
+    "unitId": "jp-national-institute-of-fitness-and-sports-in-kanoya-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "jp-health-sciences-university-of-hokkaido-f3ae2a2-diplomski",
+    "unitId": "jp-health-sciences-university-of-hokkaido-f3ae2a2",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "jp-health-sciences-university-of-hokkaido-f3ae2a2-doktorski",
+    "unitId": "jp-health-sciences-university-of-hokkaido-f3ae2a2",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "jp-miyazaki-prefectural-nursing-university-sve-diplomski",
+    "unitId": "jp-miyazaki-prefectural-nursing-university-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "jp-miyazaki-prefectural-nursing-university-sve-doktorski",
+    "unitId": "jp-miyazaki-prefectural-nursing-university-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "jp-niigata-university-gens-diplomski",
+    "unitId": "jp-niigata-university-gens",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "jp-niigata-university-gens-doktorski",
+    "unitId": "jp-niigata-university-gens",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "jp-hiroshima-bunkyo-university-sve-diplomski",
+    "unitId": "jp-hiroshima-bunkyo-university-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "jp-the-university-of-tokyo-f133cd0-doktorski",
+    "unitId": "jp-the-university-of-tokyo-f133cd0",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-atlantico-business-school-sve-seminarski",
+    "unitId": "pt-atlantico-business-school-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-atlantico-business-school-sve-zavrsni",
+    "unitId": "pt-atlantico-business-school-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-instituto-politecnico-da-maia-sve-diplomski",
+    "unitId": "pt-instituto-politecnico-da-maia-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-universidade-de-lisboa-faculdade-de-medicina-715acd-diplomski",
+    "unitId": "pt-universidade-de-lisboa-faculdade-de-medicina-715acd",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-universidade-de-lisboa-faculdade-de-medicina-715acd-doktorski",
+    "unitId": "pt-universidade-de-lisboa-faculdade-de-medicina-715acd",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-isla-sve-diplomski",
+    "unitId": "pt-isla-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-escola-superior-de-enfermagem-s-francisco-das-seminarski",
+    "unitId": "pt-escola-superior-de-enfermagem-s-francisco-das",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-escola-superior-de-enfermagem-s-francisco-das-zavrsni",
+    "unitId": "pt-escola-superior-de-enfermagem-s-francisco-das",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-escola-superior-de-enfermagem-s-francisco-das-diplomski",
+    "unitId": "pt-escola-superior-de-enfermagem-s-francisco-das",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-instituto-politecnico-de-coimbra-estesc-diplomski",
+    "unitId": "pt-instituto-politecnico-de-coimbra-estesc",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-isla-instituto-politecnico-de-gestao-e-tecnologia-sve-diplomski",
+    "unitId": "pt-isla-instituto-politecnico-de-gestao-e-tecnologia-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-universidade-aberta-sve-diplomski",
+    "unitId": "pt-universidade-aberta-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-universidade-aberta-sve-doktorski",
+    "unitId": "pt-universidade-aberta-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-universidade-do-minho-eng-diplomski",
+    "unitId": "pt-universidade-do-minho-eng",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-universidade-do-minho-psi-diplomski",
+    "unitId": "pt-universidade-do-minho-psi",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-escola-superior-de-enfermagem-de-sao-jose-de-cluny-sve-seminarski",
+    "unitId": "pt-escola-superior-de-enfermagem-de-sao-jose-de-cluny-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-escola-superior-de-enfermagem-de-sao-jose-de-cluny-sve-zavrsni",
+    "unitId": "pt-escola-superior-de-enfermagem-de-sao-jose-de-cluny-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-instituto-superior-tecnico-sve-diplomski",
+    "unitId": "pt-instituto-superior-tecnico-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-instituto-superior-tecnico-cqe-diplomski",
+    "unitId": "pt-instituto-superior-tecnico-cqe",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-instituto-superior-tecnico-df-diplomski",
+    "unitId": "pt-instituto-superior-tecnico-df",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-instituto-superior-tecnico-ibb-diplomski",
+    "unitId": "pt-instituto-superior-tecnico-ibb",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-instituto-superior-tecnico-idmec-diplomski",
+    "unitId": "pt-instituto-superior-tecnico-idmec",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-instituto-superior-tecnico-ipfn-diplomski",
+    "unitId": "pt-instituto-superior-tecnico-ipfn",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-instituto-superior-tecnico-iti-diplomski",
+    "unitId": "pt-instituto-superior-tecnico-iti",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-instituto-superior-tecnico-welcome-diplomski",
+    "unitId": "pt-instituto-superior-tecnico-welcome",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-u-porto-fba-diplomski",
+    "unitId": "pt-u-porto-fba",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-instituto-politecnico-de-lisboa-estc-diplomski",
+    "unitId": "pt-instituto-politecnico-de-lisboa-estc",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-instituto-politecnico-de-lisboa-iscal-diplomski",
+    "unitId": "pt-instituto-politecnico-de-lisboa-iscal",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-instituto-superior-de-administracao-e-gestao-sve-seminarski",
+    "unitId": "pt-instituto-superior-de-administracao-e-gestao-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-instituto-superior-de-administracao-e-gestao-sve-zavrsni",
+    "unitId": "pt-instituto-superior-de-administracao-e-gestao-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-instituto-superior-de-administracao-e-gestao-sve-diplomski",
+    "unitId": "pt-instituto-superior-de-administracao-e-gestao-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-universidade-portucalense-sve-zavrsni",
+    "unitId": "pt-universidade-portucalense-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-universidade-portucalense-sve-diplomski",
+    "unitId": "pt-universidade-portucalense-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-universidade-portucalense-sve-doktorski",
+    "unitId": "pt-universidade-portucalense-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-universidade-lusofona-sve-zavrsni",
+    "unitId": "pt-universidade-lusofona-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-universidade-lusofona-sve-diplomski",
+    "unitId": "pt-universidade-lusofona-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-universidade-lusofona-sve-doktorski",
+    "unitId": "pt-universidade-lusofona-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-universidade-lusofona-cead-zavrsni",
+    "unitId": "pt-universidade-lusofona-cead",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-universidade-lusofona-cead-diplomski",
+    "unitId": "pt-universidade-lusofona-cead",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-universidade-lusofona-cead-doktorski",
+    "unitId": "pt-universidade-lusofona-cead",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-universidade-lusofona-dcc-zavrsni",
+    "unitId": "pt-universidade-lusofona-dcc",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-universidade-lusofona-dcc-diplomski",
+    "unitId": "pt-universidade-lusofona-dcc",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-universidade-lusofona-dcc-doktorski",
+    "unitId": "pt-universidade-lusofona-dcc",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-universidade-lusofona-direito-zavrsni",
+    "unitId": "pt-universidade-lusofona-direito",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-universidade-lusofona-direito-diplomski",
+    "unitId": "pt-universidade-lusofona-direito",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-universidade-lusofona-direito-doktorski",
+    "unitId": "pt-universidade-lusofona-direito",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-universidade-lusofona-eceo-zavrsni",
+    "unitId": "pt-universidade-lusofona-eceo",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-universidade-lusofona-eceo-diplomski",
+    "unitId": "pt-universidade-lusofona-eceo",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-universidade-lusofona-eceo-doktorski",
+    "unitId": "pt-universidade-lusofona-eceo",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-universidade-lusofona-ects-zavrsni",
+    "unitId": "pt-universidade-lusofona-ects",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-universidade-lusofona-ects-diplomski",
+    "unitId": "pt-universidade-lusofona-ects",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-universidade-lusofona-ects-doktorski",
+    "unitId": "pt-universidade-lusofona-ects",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-universidade-lusofona-epcv-zavrsni",
+    "unitId": "pt-universidade-lusofona-epcv",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-universidade-lusofona-epcv-diplomski",
+    "unitId": "pt-universidade-lusofona-epcv",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-universidade-lusofona-epcv-doktorski",
+    "unitId": "pt-universidade-lusofona-epcv",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-universidade-lusofona-escolaverao-zavrsni",
+    "unitId": "pt-universidade-lusofona-escolaverao",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-universidade-lusofona-escolaverao-diplomski",
+    "unitId": "pt-universidade-lusofona-escolaverao",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-universidade-lusofona-escolaverao-doktorski",
+    "unitId": "pt-universidade-lusofona-escolaverao",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-universidade-lusofona-fe-zavrsni",
+    "unitId": "pt-universidade-lusofona-fe",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-universidade-lusofona-fe-diplomski",
+    "unitId": "pt-universidade-lusofona-fe",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-universidade-lusofona-fe-doktorski",
+    "unitId": "pt-universidade-lusofona-fe",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-universidade-lusofona-fefd-zavrsni",
+    "unitId": "pt-universidade-lusofona-fefd",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-universidade-lusofona-fefd-diplomski",
+    "unitId": "pt-universidade-lusofona-fefd",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-universidade-lusofona-fefd-doktorski",
+    "unitId": "pt-universidade-lusofona-fefd",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-universidade-lusofona-fmv-zavrsni",
+    "unitId": "pt-universidade-lusofona-fmv",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-universidade-lusofona-fmv-diplomski",
+    "unitId": "pt-universidade-lusofona-fmv",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-universidade-lusofona-fmv-doktorski",
+    "unitId": "pt-universidade-lusofona-fmv",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-universidade-lusofona-lusoglobe-zavrsni",
+    "unitId": "pt-universidade-lusofona-lusoglobe",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-universidade-lusofona-lusoglobe-diplomski",
+    "unitId": "pt-universidade-lusofona-lusoglobe",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pt-universidade-lusofona-lusoglobe-doktorski",
+    "unitId": "pt-universidade-lusofona-lusoglobe",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
   }
 ]

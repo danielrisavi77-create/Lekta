@@ -12,8 +12,8 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-sakushin-gakuin-university-women-s-college-sve",
-   "naziv": "作新学院大学女子短期大学部",
+   "id": "jp-sakushin-gakuin-university-sve",
+   "naziv": "作新学院大学",
    "web": "https://www.sakushin-u.ac.jp/",
    "stranica": 2,
    "zapreka": "Connection reset by peer (os error 104)",
@@ -39,8 +39,8 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-osaka-jogakuin-college-sve",
-   "naziv": "大阪女学院短期大学",
+   "id": "jp-osaka-jogakuin-university-sve",
+   "naziv": "大阪女学院大学",
    "web": "https://www.wilmina.ac.jp/",
    "stranica": 150,
    "zapreka": null,
@@ -157,7 +157,7 @@
   },
   {
    "id": "jp-kansai-medical-university-sve",
-   "naziv": "かんさいいかだいがく",
+   "naziv": "関西医科大学",
    "web": "https://www.kmu.ac.jp/",
    "stranica": 436,
    "zapreka": null,
@@ -175,7 +175,7 @@
   },
   {
    "id": "jp-hyogo-medical-university-sve",
-   "naziv": "ひょうごいかだいかく",
+   "naziv": "兵庫医科大学",
    "web": "https://www.hyo-med.ac.jp/",
    "stranica": 404,
    "zapreka": null,
@@ -192,17 +192,8 @@
    "stanje": "nedostupno"
   },
   {
-   "id": "jp-e-just-sve",
-   "naziv": "E-JUST連携センター",
-   "web": "https://www.ejust.kyushu-u.ac.jp/",
-   "stranica": 67,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
    "id": "jp-kyoto-koka-joshi-daigaku-tanki-daigakubu-sve",
-   "naziv": "Kyoto Koka Joshi Daigaku Tanki Daigakubu",
+   "naziv": "京都光華女子大学短期大学部",
    "web": "https://www.koka.ac.jp/",
    "stranica": 707,
    "zapreka": null,
@@ -255,8 +246,8 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-kindai-university-junior-college-division-sve",
-   "naziv": "近畿大学短期大学部",
+   "id": "jp-kindai-university-sve",
+   "naziv": "近畿大学",
    "web": "https://www.kindai.ac.jp/",
    "stranica": 604,
    "zapreka": null,
@@ -395,7 +386,7 @@
   },
   {
    "id": "jp-san-yo-gakuen-tanki-daigaku-sve",
-   "naziv": "San'Yo Gakuen Tanki Daigaku",
+   "naziv": "山陽学園短期大学",
    "web": "https://www.sguc.ac.jp/",
    "stranica": 6,
    "zapreka": "Connection reset by peer (os error 104)",
@@ -410,15 +401,6 @@
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
-  },
-  {
-   "id": "jp-yamagata-prefectural-education-institute-sve",
-   "naziv": "山形県教育センター",
-   "web": "https://www.yamagata-c.ed.jp/",
-   "stranica": 2,
-   "zapreka": "Connection reset by peer (os error 104)",
-   "dokumenti": [],
-   "stanje": "nedostupno"
   },
   {
    "id": "jp-osaka-butsuryo-university-sve",
@@ -476,7 +458,7 @@
   },
   {
    "id": "jp-mimasaka-daigaku-tanki-daigakubu-sve",
-   "naziv": "Mimasaka Daigaku Tanki Daigakubu",
+   "naziv": "美作大学短期大学部",
    "web": "https://mimasaka.jp/",
    "stranica": 235,
    "zapreka": null,
@@ -529,8 +511,8 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-morioka-junior-college-iwate-prefectural-university-sve",
-   "naziv": "岩手県立大学盛岡短期大学部",
+   "id": "jp-iwate-prefectural-university-sve",
+   "naziv": "岩手県立大学",
    "web": "https://www.iwate-pu.ac.jp/",
    "stranica": 371,
    "zapreka": null,
@@ -592,15 +574,6 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-center-for-genomic-medicine-graduate-school-of-medicine-kyot-sve",
-   "naziv": "京都大学大学院医学研究科附属ゲノム医学センター",
-   "web": "https://www.genome.med.kyoto-u.ac.jp/",
-   "stranica": 184,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
    "id": "jp-shogen-junior-college-sve",
    "naziv": "正眼短期大学",
    "web": "http://www.shogen.ac.jp/",
@@ -619,8 +592,8 @@
    "stanje": "nedostupno"
   },
   {
-   "id": "jp-hirosaki-iryo-fukushi-daigaku-tanki-daigakubu-sve",
-   "naziv": "Hirosaki Iryo Fukushi Daigaku Tanki Daigakubu",
+   "id": "jp-hirosaki-university-of-health-and-welfare-sve",
+   "naziv": "弘前医療福祉大学",
    "web": "https://www.hirosakiuhw.jp/",
    "stranica": 170,
    "zapreka": null,
@@ -628,8 +601,8 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-hirosaki-iryo-fukushi-daigaku-tanki-daigakubu-college",
-   "naziv": "弘前医療福祉府大学｜短期大学部",
+   "id": "jp-hirosaki-university-of-health-and-welfare-college",
+   "naziv": "短期大学部",
    "web": "https://college.hirosakiuhw.jp/",
    "stranica": 186,
    "zapreka": null,
@@ -637,8 +610,8 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-hirosaki-iryo-fukushi-daigaku-tanki-daigakubu-kaigojitsumusha",
-   "naziv": "介護福祉士実務者研修｜弘前医療福祉大学短期大学部",
+   "id": "jp-hirosaki-university-of-health-and-welfare-kaigojitsumusha",
+   "naziv": "弘前医療福祉大学短期大学部",
    "web": "https://kaigojitsumusha.hirosakiuhw.jp/",
    "stranica": 15,
    "zapreka": null,
@@ -673,15 +646,6 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-japan-center-for-michigan-universities-sve",
-   "naziv": "ミシガン州立大学連合日本センター",
-   "web": "https://jcmu.isp.msu.edu/",
-   "stranica": 38,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
    "id": "jp-fukuoka-women-s-junior-college-sve",
    "naziv": "福岡女子短期大学",
    "web": "https://www.fukuoka-wjc.ac.jp/",
@@ -701,7 +665,7 @@
   },
   {
    "id": "jp-yumaniteku-tanki-daigaku-sve",
-   "naziv": "Yumaniteku Tanki Daigaku",
+   "naziv": "ユマニテク短期大学",
    "web": "https://www.jc-humanitec.ac.jp/",
    "stranica": 204,
    "zapreka": null,
@@ -955,8 +919,8 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-shubun-university-junior-college-sve",
-   "naziv": "修文大学短期大学部",
+   "id": "jp-shubun-university-sve",
+   "naziv": "修文大学",
    "web": "https://www.shubun.ac.jp/",
    "stranica": 210,
    "zapreka": null,
@@ -1203,8 +1167,8 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-hamamatsu-gakuin-university-junior-college-sve",
-   "naziv": "浜松学院大学短期大学部",
+   "id": "jp-hamamatsu-gakuin-university-sve",
+   "naziv": "浜松学院大学",
    "web": "https://www.hamagaku.ac.jp/",
    "stranica": 237,
    "zapreka": null,
@@ -1213,7 +1177,7 @@
   },
   {
    "id": "jp-tohoku-bunkyo-daigaku-tanki-daigakubu-sve",
-   "naziv": "Tohoku Bunkyo Daigaku Tanki Daigakubu",
+   "naziv": "東北文教大学短期大学部",
    "web": "https://www.t-bunkyo.ac.jp/",
    "stranica": 159,
    "zapreka": null,
@@ -1240,7 +1204,7 @@
   },
   {
    "id": "jp-tokyo-seitoku-tanki-daigaku-sve",
-   "naziv": "Tokyo Seitoku Tanki Daigaku",
+   "naziv": "東京成徳短期大学",
    "web": "https://www.tsu.ac.jp/",
    "stranica": 201,
    "zapreka": null,
@@ -1248,8 +1212,8 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-gifu-shotoku-gakuen-university-junior-college-sve",
-   "naziv": "岐阜聖徳学園大学短期大学部",
+   "id": "jp-gifu-shotoku-gakuen-university-sve",
+   "naziv": "岐阜聖徳学園大学",
    "web": "https://www.shotoku.ac.jp/",
    "stranica": 56,
    "zapreka": null,
@@ -1312,18 +1276,9 @@
   },
   {
    "id": "jp-niigata-university-of-pharmacy-and-medical-and-life-sciences-sve",
-   "naziv": "にいがたやっかだいがく",
+   "naziv": "新潟薬科大学",
    "web": "https://www.nupals.ac.jp/",
    "stranica": 541,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "jp-institute-of-advanced-energy-kyoto-university-sve",
-   "naziv": "京都大学エネルギー理工学研究所",
-   "web": "https://www.iae.kyoto-u.ac.jp/",
-   "stranica": 513,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
@@ -1384,7 +1339,7 @@
   },
   {
    "id": "jp-ueno-gakuen-junior-college-sve",
-   "naziv": "上野学園大学短期大学部",
+   "naziv": "上野学園短期大学",
    "web": "https://www.uenogakuen.ac.jp/",
    "stranica": 201,
    "zapreka": null,
@@ -1446,24 +1401,6 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-institute-for-the-evolutionary-origins-of-human-behavior-kyo-sve",
-   "naziv": "京都大学ヒト行動進化研究センター",
-   "web": "https://www.ehub-kyoto-u.com/",
-   "stranica": 52,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "jp-niigata-prefectural-education-center-sve",
-   "naziv": "新潟県立教育センター",
-   "web": "https://www.nipec.nein.ed.jp/",
-   "stranica": 2,
-   "zapreka": "tunnel error: unsuccessful",
-   "dokumenti": [],
-   "stanje": "nedostupno"
-  },
-  {
    "id": "jp-onomichi-city-university-sve",
    "naziv": "尾道市立大学",
    "web": "https://www.onomichi-u.ac.jp/",
@@ -1519,8 +1456,8 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-showa-ongaku-daigaku-tanki-daigakubu-sve",
-   "naziv": "Showa Ongaku Daigaku Tanki Daigakubu",
+   "id": "jp-showa-university-of-music-sve",
+   "naziv": "昭和音楽大学",
    "web": "https://www.tosei-showa-music.ac.jp/",
    "stranica": 364,
    "zapreka": null,
@@ -1600,15 +1537,6 @@
    "stanje": "nedostupno"
   },
   {
-   "id": "jp-osaka-municipal-college-of-design-sve",
-   "naziv": "大阪市立デザイン教育研究所",
-   "web": "https://www.omcd.ac.jp/",
-   "stranica": 6,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
    "id": "jp-tokyo-medical-university-sve",
    "naziv": "東京医科大学",
    "web": "https://www.tokyo-med.ac.jp/",
@@ -1628,7 +1556,7 @@
   },
   {
    "id": "jp-iwaki-tanki-daigaku-sve",
-   "naziv": "Iwaki Tanki Daigaku",
+   "naziv": "いわき短期大学",
    "web": "https://www.iwaki-jc.ac.jp/",
    "stranica": 62,
    "zapreka": null,
@@ -1636,8 +1564,8 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-shitennoji-university-junior-college-sve",
-   "naziv": "四天王寺大学短期大学部",
+   "id": "jp-shitennoji-university-sve",
+   "naziv": "四天王寺大学",
    "web": "https://www.shitennoji.ac.jp/",
    "stranica": 141,
    "zapreka": null,
@@ -1844,7 +1772,7 @@
   },
   {
    "id": "jp-kyoai-gakuen-maebashi-kokusai-daigaku-tanki-daigakubu-sve",
-   "naziv": "Kyoai Gakuen Maebashi Kokusai Daigaku Tanki Daigakubu",
+   "naziv": "共愛学園前橋国際大学短期大学部",
    "web": "https://www.jc.kyoai.ac.jp/",
    "stranica": 135,
    "zapreka": null,
@@ -1853,7 +1781,7 @@
   },
   {
    "id": "jp-tokyo-kasei-daigaku-tanki-daigakubu-sve",
-   "naziv": "Tokyo Kasei Daigaku Tanki Daigakubu",
+   "naziv": "東京家政大学短期大学部",
    "web": "https://www.tokyo-kasei.ac.jp/",
    "stranica": 3,
    "zapreka": "HTTP 403",
@@ -1898,7 +1826,7 @@
   },
   {
    "id": "jp-kobe-kyoiku-tanki-daigaku-sve",
-   "naziv": "Kobe Kyoiku Tanki Daigaku",
+   "naziv": "神戸教育短期大学",
    "web": "https://www.shukugawa-c.ac.jp/",
    "stranica": 2,
    "zapreka": "Connection reset by peer (os error 104)",
@@ -1916,7 +1844,7 @@
   },
   {
    "id": "jp-kobe-tokiwa-daigaku-tanki-daigakubu-sve",
-   "naziv": "Kobe Tokiwa Daigaku Tanki Daigakubu",
+   "naziv": "神戸常盤大学短期大学部",
    "web": "https://www.kobe-tokiwa.ac.jp/",
    "stranica": 230,
    "zapreka": null,
@@ -2266,19 +2194,10 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-seinan-jo-gakuin-university-junior-college-sve",
-   "naziv": "西南女学院大学短期大学部",
+   "id": "jp-seinan-jo-gakuin-university-sve",
+   "naziv": "西南女学院大学",
    "web": "https://www.seinan-jo.ac.jp/",
    "stranica": 111,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "jp-institute-for-life-and-medical-sciences-kyoto-university-sve",
-   "naziv": "京都大学医生物学研究所",
-   "web": "https://www.infront.kyoto-u.ac.jp/",
-   "stranica": 234,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
@@ -2321,7 +2240,7 @@
   },
   {
    "id": "jp-meteorological-college-sve",
-   "naziv": "気象大学校",
+   "naziv": "気象庁気象大学校",
    "web": "https://www.mc-jma.go.jp/",
    "stranica": 60,
    "zapreka": null,
@@ -2366,7 +2285,7 @@
   },
   {
    "id": "jp-momoyama-gakuin-kyoiku-daigaku-sve",
-   "naziv": "Momoyama Gakuin Kyoiku Daigaku",
+   "naziv": "桃山学院教育大学",
    "web": "https://www.andrew-edu.ac.jp/",
    "stranica": 3,
    "zapreka": "HTTP 404",
@@ -2428,8 +2347,8 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-morioka-daigaku-junior-college-sve",
-   "naziv": "盛岡大学短期大学部",
+   "id": "jp-morioka-university-sve",
+   "naziv": "盛岡大学",
    "web": "https://morioka-u.ac.jp/",
    "stranica": 478,
    "zapreka": null,
@@ -2491,15 +2410,6 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-mie-prefectural-education-center-sve",
-   "naziv": "三重県総合教育センター",
-   "web": "https://www.mpec.jp/",
-   "stranica": 7,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
    "id": "jp-college-of-land-infrastructure-transport-and-tourism-sve",
    "naziv": "国土交通大学校",
    "web": "https://www.col.mlit.go.jp/",
@@ -2540,15 +2450,6 @@
    "naziv": "Yamada Gakuen",
    "web": "http://www.yamadagakuen.ac.jp/",
    "stranica": 30,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "jp-tokushima-prefectural-general-education-center-sve",
-   "naziv": "徳島県立総合教育センター",
-   "web": "https://www.tokushima-ec.ed.jp/",
-   "stranica": 272,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
@@ -2618,7 +2519,7 @@
   },
   {
    "id": "jp-shibata-gakuen-university-sve",
-   "naziv": "東北女子大学",
+   "naziv": "柴田学園大学",
    "web": "https://univ.shibata.ac.jp/",
    "stranica": 141,
    "zapreka": null,
@@ -2690,7 +2591,7 @@
   },
   {
    "id": "jp-kinjo-daigaku-tanki-daigakubu-sve",
-   "naziv": "Kinjo Daigaku Tanki Daigakubu",
+   "naziv": "金城大学短期大学部",
    "web": "https://www.kinjo.ac.jp/",
    "stranica": 15,
    "zapreka": null,
@@ -2735,7 +2636,7 @@
   },
   {
    "id": "jp-aichi-koka-daigaku-jidosha-tanki-daigaku-sve",
-   "naziv": "Aichi Koka Daigaku Jidosha Tanki Daigaku",
+   "naziv": "愛知工科大学自動車短期大学",
    "web": "https://www.autjc.ac.jp/",
    "stranica": 47,
    "zapreka": null,
@@ -2939,7 +2840,7 @@
   },
   {
    "id": "jp-local-autonomy-college-sve",
-   "naziv": "総務省自治大学校",
+   "naziv": "自治大学校",
    "web": "https://www.soumu.go.jp/",
    "stranica": 204,
    "zapreka": null,
@@ -3119,8 +3020,8 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-osaka-central-advanced-mathematical-institute-sve",
-   "naziv": "大阪公立大学数学研究所",
+   "id": "jp-osaka-metropolitan-university-sve",
+   "naziv": "大阪公立大学",
    "web": "https://www.omu.ac.jp/",
    "stranica": 211,
    "zapreka": null,
@@ -3128,7 +3029,7 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-osaka-central-advanced-mathematical-institute-lib",
+   "id": "jp-osaka-metropolitan-university-lib",
    "naziv": "医学部 医学科",
    "web": "https://lib.omu.ac.jp/",
    "stranica": 206,
@@ -3156,7 +3057,7 @@
    "stanje": "sken"
   },
   {
-   "id": "jp-osaka-central-advanced-mathematical-institute-lit-2",
+   "id": "jp-osaka-metropolitan-university-lit-2",
    "naziv": "文学部",
    "web": "https://www.lit.omu.ac.jp/",
    "stranica": 451,
@@ -3165,7 +3066,7 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-osaka-central-advanced-mathematical-institute-portal",
+   "id": "jp-osaka-metropolitan-university-portal",
    "naziv": "工学部",
    "web": "https://portal.omu.ac.jp/",
    "stranica": 0,
@@ -3282,8 +3183,8 @@
    "stanje": "nedostupno"
   },
   {
-   "id": "jp-aichi-medical-university-hospital-sve",
-   "naziv": "愛知医科大学病院",
+   "id": "jp-aichi-medical-university-sve",
+   "naziv": "愛知医科大学",
    "web": "https://www.aichi-med-u.ac.jp/",
    "stranica": 204,
    "zapreka": null,
@@ -3695,8 +3596,8 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-tokai-gakuin-university-school-of-junior-college-division-sve",
-   "naziv": "東海女子短期大学",
+   "id": "jp-tokai-gakuin-university-sve",
+   "naziv": "東海学院大学",
    "web": "https://www.tokaigakuin-u.ac.jp/",
    "stranica": 184,
    "zapreka": null,
@@ -3749,15 +3650,6 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-center-for-national-university-finance-and-management-sve",
-   "naziv": "国立大学財務・経営センター",
-   "web": "https://www.zam.go.jp/",
-   "stranica": 2,
-   "zapreka": "tunnel error: unsuccessful",
-   "dokumenti": [],
-   "stanje": "nedostupno"
-  },
-  {
    "id": "jp-shohoku-college-sve",
    "naziv": "湘北短期大学",
    "web": "https://www.shohoku.ac.jp/",
@@ -3804,7 +3696,7 @@
   },
   {
    "id": "jp-sojo-university-art",
-   "naziv": "SoDA|崇城大学芸術学部",
+   "naziv": "崇城大学芸術学部",
    "web": "https://soda.art.sojo-u.ac.jp/",
    "stranica": 2,
    "zapreka": null,
@@ -4109,15 +4001,6 @@
    "stanje": "nedostupno"
   },
   {
-   "id": "jp-center-for-the-study-of-co-design-the-university-of-osaka-sve",
-   "naziv": "大阪大学COデザインセンター",
-   "web": "https://cscd.osaka-u.ac.jp/",
-   "stranica": 204,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
    "id": "jp-juntendo-university-sve",
    "naziv": "順天堂大学",
    "web": "https://www.juntendo.ac.jp/",
@@ -4164,7 +4047,7 @@
   },
   {
    "id": "jp-sei-katarina-daigaku-tanki-daigakubu-sve",
-   "naziv": "Sei Katarina Daigaku Tanki Daigakubu",
+   "naziv": "聖カタリナ大学短期大学部",
    "web": "https://www.catherine.ac.jp/",
    "stranica": 402,
    "zapreka": null,
@@ -4429,15 +4312,6 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-national-center-for-university-entrance-examinations-sve",
-   "naziv": "独立行政法人大学入試センター",
-   "web": "https://www.dnc.ac.jp/",
-   "stranica": 201,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
    "id": "jp-yamano-college-of-aesthetics-sve",
    "naziv": "山野美容芸術短期大学",
    "web": "https://www.yamano.ac.jp/",
@@ -4646,7 +4520,7 @@
   },
   {
    "id": "jp-kyushu-university-of-medical-science-sve",
-   "naziv": "九州保健福祉大学",
+   "naziv": "九州医療科学大学",
    "web": "https://www.phoenix.ac.jp/",
    "stranica": 204,
    "zapreka": null,
@@ -4699,17 +4573,8 @@
    "stanje": "nedostupno"
   },
   {
-   "id": "jp-kyoto-institute-of-economic-research-kyoto-university-sve",
-   "naziv": "京都大学経済研究所",
-   "web": "https://www.kier.kyoto-u.ac.jp/",
-   "stranica": 254,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
    "id": "jp-oosaka-seikei-tanki-daigaku-sve",
-   "naziv": "Oosaka Seikei Tanki Daigaku",
+   "naziv": "大阪成蹊短期大学",
    "web": "https://tandai.osaka-seikei.jp/",
    "stranica": 23,
    "zapreka": null,
@@ -4754,7 +4619,7 @@
   },
   {
    "id": "jp-kokusai-koto-senmon-gakko-sve",
-   "naziv": "Kokusai Koto Senmon Gakko",
+   "naziv": "国際高等専門学校",
    "web": "https://www.ict-kanazawa.ac.jp/",
    "stranica": 201,
    "zapreka": null,
@@ -4817,7 +4682,7 @@
   },
   {
    "id": "jp-saitama-toho-tanki-daigaku-sve",
-   "naziv": "Saitama Toho Tanki Daigaku",
+   "naziv": "埼玉東萌短期大学",
    "web": "https://www.saitamatoho.ac.jp/",
    "stranica": 102,
    "zapreka": null,
@@ -4855,15 +4720,6 @@
     }
    ],
    "stanje": "pravila"
-  },
-  {
-   "id": "jp-tohoku-university-dei",
-   "naziv": "Tenure-Track Faculty Positions at the Graduate School of Medicine",
-   "web": "https://dei.tohoku.ac.jp/",
-   "stranica": 133,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
   },
   {
    "id": "jp-tohoku-university-econ",
@@ -4912,18 +4768,9 @@
   },
   {
    "id": "jp-senzoku-kodomo-tanki-daigaku-sve",
-   "naziv": "Senzoku Kodomo Tanki Daigaku",
+   "naziv": "洗足こども短期大学",
    "web": "https://kodomo.senzoku.ac.jp/",
    "stranica": 154,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "jp-institute-of-plant-science-and-resources-okayama-university-sve",
-   "naziv": "岡山大学資源植物科学研究所",
-   "web": "https://www.rib.okayama-u.ac.jp/",
-   "stranica": 66,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
@@ -4993,7 +4840,7 @@
   },
   {
    "id": "jp-toyooka-tanki-daigaku-sve",
-   "naziv": "Toyooka Tanki Daigaku",
+   "naziv": "豊岡短期大学",
    "web": "https://koutoku.ac.jp/",
    "stranica": 201,
    "zapreka": null,
@@ -5223,7 +5070,7 @@
   },
   {
    "id": "jp-kaishi-professional-university-sve",
-   "naziv": "かいしせんもんしょくだいがく",
+   "naziv": "開志専門職大学",
    "web": "https://kaishi-pu.ac.jp/",
    "stranica": 214,
    "zapreka": null,
@@ -5231,17 +5078,8 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-fukui-prefecture-special-education-center-sve",
-   "naziv": "福井県特別支援教育センター",
-   "web": "https://www.fukuisec.jp/",
-   "stranica": 2,
-   "zapreka": "tunnel error: unsuccessful",
-   "dokumenti": [],
-   "stanje": "nedostupno"
-  },
-  {
    "id": "jp-higashikyushu-tanki-daigaku-sve",
-   "naziv": "Higashikyushu Tanki Daigaku",
+   "naziv": "東九州短期大学",
    "web": "https://www.higashikyusyu.ac.jp/",
    "stranica": 104,
    "zapreka": null,
@@ -5268,7 +5106,7 @@
   },
   {
    "id": "jp-shikoku-daigaku-tanki-daigakubu-sve",
-   "naziv": "Shikoku Daigaku Tanki Daigakubu",
+   "naziv": "四国大学短期大学部",
    "web": "https://www.shikoku-u.ac.jp/",
    "stranica": 204,
    "zapreka": null,
@@ -5447,15 +5285,6 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-fukushima-prefectural-education-center-sve",
-   "naziv": "福島県教育センター",
-   "web": "https://www.center.fks.ed.jp/",
-   "stranica": 5,
-   "zapreka": "certifikat",
-   "dokumenti": [],
-   "stanje": "nedostupno"
-  },
-  {
    "id": "jp-osaka-ohtani-university-sve",
    "naziv": "大阪大谷大学",
    "web": "http://www.osaka-ohtani.ac.jp/",
@@ -5511,7 +5340,7 @@
   },
   {
    "id": "jp-tokoha-daigaku-tanki-daigakubu-sve",
-   "naziv": "Tokoha Daigaku Tanki Daigakubu",
+   "naziv": "常葉大学短期大学部",
    "web": "https://www.tokoha-u.ac.jp/",
    "stranica": 2,
    "zapreka": "Connection reset by peer (os error 104)",
@@ -5574,7 +5403,7 @@
   },
   {
    "id": "jp-biwako-gakuin-daigaku-tanki-daigakubu-sve",
-   "naziv": "Biwako Gakuin Daigaku Tanki Daigakubu",
+   "naziv": "びわこ学院大学短期大学部",
    "web": "https://www.biwakogakuin.ac.jp/",
    "stranica": 201,
    "zapreka": null,
@@ -5766,7 +5595,7 @@
   },
   {
    "id": "jp-tokyo-hoken-iryo-senmonshoku-daigaku-sve",
-   "naziv": "Tokyo Hoken Iryo Senmonshoku Daigaku",
+   "naziv": "東京保健医療専門職大学",
    "web": "https://www.tpu.ac.jp/",
    "stranica": 201,
    "zapreka": null,
@@ -5775,7 +5604,7 @@
   },
   {
    "id": "jp-nara-university-of-education-sve",
-   "naziv": "ならきょういくだいがく",
+   "naziv": "奈良教育大学",
    "web": "https://www.nara-edu.ac.jp/",
    "stranica": 2,
    "zapreka": "Connection reset by peer (os error 104)",
@@ -5884,7 +5713,7 @@
   },
   {
    "id": "jp-toyohashi-sozo-daigaku-tanki-daigakubu-sve",
-   "naziv": "Toyohashi SOZO Daigaku Tanki Daigakubu",
+   "naziv": "豊橋創造大学短期大学部",
    "web": "https://www.sozo.ac.jp/",
    "stranica": 206,
    "zapreka": null,
@@ -5902,7 +5731,7 @@
   },
   {
    "id": "jp-yokohama-joshi-tanki-daigaku-sve",
-   "naziv": "Yokohama Joshi Tanki Daigaku",
+   "naziv": "横浜女子短期大学",
    "web": "https://www.yokotan.ac.jp/",
    "stranica": 35,
    "zapreka": null,
@@ -6045,15 +5874,6 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-kochi-prefectural-education-center-sve",
-   "naziv": "高知県教育センター",
-   "web": "https://www.pref.kochi.lg.jp/",
-   "stranica": 1005,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
    "id": "jp-nagoya-university-of-arts-sve",
    "naziv": "名古屋芸術大学",
    "web": "https://www.nua.ac.jp/",
@@ -6081,8 +5901,8 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-gunma-university-of-health-and-welfare-two-year-college-cour-sve",
-   "naziv": "群馬医療福祉大学短期大学部",
+   "id": "jp-gunma-university-of-health-and-welfare-sve",
+   "naziv": "群馬医療福祉大学",
    "web": "https://www.shoken-gakuen.jp/",
    "stranica": 2,
    "zapreka": "trazi preglednik",
@@ -6346,18 +6166,9 @@
   },
   {
    "id": "jp-the-ritsumeikan-trust-sve",
-   "naziv": "がっこうほうじんりつめいかん",
+   "naziv": "学校法人立命館",
    "web": "https://www.ritsumeikan-trust.jp/",
    "stranica": 237,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "jp-center-for-mathematical-and-data-sciences-kobe-university-sve",
-   "naziv": "神戸大学数理・データサイエンスセンター",
-   "web": "https://www.cmds.kobe-u.ac.jp/",
-   "stranica": 89,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
@@ -6394,15 +6205,6 @@
    "naziv": "武蔵大学大学院人文科学研究科欧米文化専攻",
    "web": "https://www.musashi.ac.jp/",
    "stranica": 443,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "jp-national-institute-of-special-education-sve",
-   "naziv": "独立行政法人 国立特別支援教育総合研究所",
-   "web": "https://www.nise.go.jp/",
-   "stranica": 804,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
@@ -6544,7 +6346,7 @@
   },
   {
    "id": "jp-chubu-gakuin-daigaku-tanki-daigakubu-sve",
-   "naziv": "Chubu Gakuin Daigaku Tanki Daigakubu",
+   "naziv": "中部学院大学短期大学部",
    "web": "https://www.chubu-gu.ac.jp/",
    "stranica": 203,
    "zapreka": null,
@@ -6635,7 +6437,7 @@
   },
   {
    "id": "jp-osaka-medical-and-pharmaceutical-university-sve",
-   "naziv": "おおさかいかやっかだいがく",
+   "naziv": "大阪医科薬科大学",
    "web": "https://www.ompu.ac.jp/",
    "stranica": 202,
    "zapreka": null,
@@ -6751,8 +6553,8 @@
    "stanje": "nedostupno"
   },
   {
-   "id": "jp-matsumoto-university-matsusho-junior-college-sve",
-   "naziv": "松本大学松商短期大学部",
+   "id": "jp-matsumoto-university-sve",
+   "naziv": "松本大学",
    "web": "https://www.matsumoto-u.ac.jp/",
    "stranica": 486,
    "zapreka": null,
@@ -7009,8 +6811,8 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-shizuoka-eiwa-gakuin-university-junior-college-sve",
-   "naziv": "静岡英和学院大学短期大学部",
+   "id": "jp-shizuoka-eiwa-gakuin-university-sve",
+   "naziv": "静岡英和学院大学",
    "web": "https://www.shizuoka-eiwa.ac.jp/",
    "stranica": 201,
    "zapreka": null,
@@ -7040,15 +6842,6 @@
    "naziv": "東京歯科大学",
    "web": "https://www.tdc.ac.jp/",
    "stranica": 249,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "jp-center-for-cancer-immunotherapy-and-immunobiology-kyoto-univ-sve",
-   "naziv": "京都大学大学院医学研究科附属がん免疫総合研究センター",
-   "web": "https://www.ccii.med.kyoto-u.ac.jp/",
-   "stranica": 201,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
@@ -7117,8 +6910,8 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-okayama-tanki-daigaku-sve",
-   "naziv": "Okayama Tanki Daigaku",
+   "id": "jp-okayama-gakuin-university-sve",
+   "naziv": "岡山学院大学",
    "web": "https://owc.ac.jp/",
    "stranica": 53,
    "zapreka": null,
@@ -7282,8 +7075,8 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-kyushu-women-s-junior-college-sve",
-   "naziv": "九州女子短期大学",
+   "id": "jp-kyushu-women-s-university-sve",
+   "naziv": "九州女子大学",
    "web": "http://www.kwuc.ac.jp/",
    "stranica": 410,
    "zapreka": null,
@@ -7310,7 +7103,7 @@
   },
   {
    "id": "jp-nihon-sekijuji-akita-tanki-daigaku-sve",
-   "naziv": "Nihon Sekijuji Akita Tanki Daigaku",
+   "naziv": "日本赤十字秋田短期大学",
    "web": "https://www.rcakita.ac.jp/",
    "stranica": 2,
    "zapreka": "tunnel error: unsuccessful",
@@ -7376,7 +7169,7 @@
   },
   {
    "id": "jp-shizuoka-kenritsu-norin-kankyo-senmonshoku-daigaku-tanki-dai-sve",
-   "naziv": "Shizuoka Kenritsu Norin Kankyo Senmonshoku Daigaku Tanki Daigakubu",
+   "naziv": "静岡県立農林環境専門職大学短期大学部",
    "web": "https://shizuoka-norin-u.ac.jp/",
    "stranica": 1,
    "zapreka": "HTTP 503",
@@ -7582,15 +7375,6 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-hokkaido-science-education-center-sve",
-   "naziv": "北海道立理科教育センター",
-   "web": "https://www.ricen.hokkaido-c.ed.jp/",
-   "stranica": 2,
-   "zapreka": "tunnel error: unsuccessful",
-   "dokumenti": [],
-   "stanje": "nedostupno"
-  },
-  {
    "id": "jp-asahikawa-medical-university-sve",
    "naziv": "旭川医科大学",
    "web": "https://www.asahikawa-med.ac.jp/",
@@ -7603,15 +7387,6 @@
    "id": "jp-asahikawa-medical-university-amcor",
    "naziv": "大学院医学系研究科博士課程医学専攻",
    "web": "https://amcor.asahikawa-med.ac.jp/",
-   "stranica": 2,
-   "zapreka": "Connection reset by peer (os error 104)",
-   "dokumenti": [],
-   "stanje": "nedostupno"
-  },
-  {
-   "id": "jp-kumamoto-educational-center-sve",
-   "naziv": "熊本市教育センター",
-   "web": "https://www.kumamoto-kmm.ed.jp/",
    "stranica": 2,
    "zapreka": "Connection reset by peer (os error 104)",
    "dokumenti": [],
@@ -7709,7 +7484,7 @@
   },
   {
    "id": "jp-toho-gakuen-geijutsu-tanki-daigaku-sve",
-   "naziv": "Toho Gakuen Geijutsu Tanki Daigaku",
+   "naziv": "桐朋学園芸術短期大学",
    "web": "https://college.toho.ac.jp/",
    "stranica": 2,
    "zapreka": "Connection reset by peer (os error 104)",
@@ -7754,7 +7529,7 @@
   },
   {
    "id": "jp-yasuda-joshi-tanki-daigaku-sve",
-   "naziv": "Yasuda Joshi Tanki Daigaku",
+   "naziv": "安田女子短期大学",
    "web": "https://www.yasuda-u.ac.jp/",
    "stranica": 202,
    "zapreka": null,
@@ -7784,15 +7559,6 @@
    "naziv": "明和学園短期大学",
    "web": "https://www.hirakatagakuen.ac.jp/",
    "stranica": 127,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "jp-osaka-prefectural-education-center-sve",
-   "naziv": "大阪府教育センター",
-   "web": "https://www.osaka-c.ed.jp/",
-   "stranica": 6,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
@@ -7871,7 +7637,7 @@
   },
   {
    "id": "jp-university-of-tsukuba-d-pehss",
-   "naziv": "Graduate School of Comprehensive Human Sciences, Doctoral Program in Physical Education, Health and Sport Sciences | The",
+   "naziv": "Graduate School of Comprehensive Human Sciences, Doctoral Program in Physical Education, Health and Sport Sciences",
    "web": "https://d-pehss.taiiku.tsukuba.ac.jp/",
    "stranica": 198,
    "zapreka": null,
@@ -7880,7 +7646,7 @@
   },
   {
    "id": "jp-university-of-tsukuba-geijutsu",
-   "naziv": "Website 芸術専門学群",
+   "naziv": "芸術専門学群",
    "web": "https://www.geijutsu.tsukuba.ac.jp/",
    "stranica": 145,
    "zapreka": null,
@@ -7907,7 +7673,7 @@
   },
   {
    "id": "jp-university-of-tsukuba-humcul",
-   "naziv": "WEBサイト 人文・文化学群",
+   "naziv": "人文・文化学群",
    "web": "https://www.humcul.tsukuba.ac.jp/",
    "stranica": 20,
    "zapreka": null,
@@ -7916,7 +7682,7 @@
   },
   {
    "id": "jp-university-of-tsukuba-inf",
-   "naziv": "Website 情報学群",
+   "naziv": "情報学群",
    "web": "https://inf.tsukuba.ac.jp/",
    "stranica": 31,
    "zapreka": null,
@@ -7934,7 +7700,7 @@
   },
   {
    "id": "jp-university-of-tsukuba-md",
-   "naziv": "Website 医学群",
+   "naziv": "医学群",
    "web": "https://www.md.tsukuba.ac.jp/",
    "stranica": 269,
    "zapreka": null,
@@ -7970,7 +7736,7 @@
   },
   {
    "id": "jp-university-of-tsukuba-soc-int",
-   "naziv": "WEBサイト 社会・国際学群",
+   "naziv": "社会・国際学群",
    "web": "https://www.soc-int.tsukuba.ac.jp/",
    "stranica": 34,
    "zapreka": null,
@@ -7979,7 +7745,7 @@
   },
   {
    "id": "jp-university-of-tsukuba-spehss",
-   "naziv": "Website 体育専門学群",
+   "naziv": "体育専門学群",
    "web": "https://spehss.taiiku.tsukuba.ac.jp/",
    "stranica": 103,
    "zapreka": null,
@@ -7988,7 +7754,7 @@
   },
   {
    "id": "jp-university-of-tsukuba-sse",
-   "naziv": "Website 理工学群",
+   "naziv": "理工学群",
    "web": "https://sse.tsukuba.ac.jp/",
    "stranica": 92,
    "zapreka": null,
@@ -8006,7 +7772,7 @@
   },
   {
    "id": "jp-university-of-tsukuba-www2",
-   "naziv": "Website 人間学群",
+   "naziv": "人間学群",
    "web": "https://www2.human.tsukuba.ac.jp/",
    "stranica": 15,
    "zapreka": null,
@@ -8018,15 +7784,6 @@
    "naziv": "明石工業高等専門学校",
    "web": "https://www.akashi.ac.jp/",
    "stranica": 39,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "jp-inter-university-center-for-japanese-language-studies-sve",
-   "naziv": "アメリカ・カナダ大学連合日本研究センター",
-   "web": "http://www.iucjapan.org/",
-   "stranica": 27,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
@@ -8051,7 +7808,7 @@
   },
   {
    "id": "jp-jiyugaoka-sanno-tanki-daigaku-sve",
-   "naziv": "Jiyugaoka Sanno Tanki Daigaku",
+   "naziv": "自由が丘産能短期大学",
    "web": "https://www.sanno.ac.jp/",
    "stranica": 205,
    "zapreka": null,
@@ -8086,8 +7843,8 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-nishikyushu-university-junior-college-sve",
-   "naziv": "西九州大学短期大学部",
+   "id": "jp-nishikyushu-university-sve",
+   "naziv": "西九州大学",
    "web": "https://www.nisikyu-u.ac.jp/",
    "stranica": 352,
    "zapreka": null,
@@ -8095,7 +7852,7 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-nishikyushu-university-junior-college-kjcip",
+   "id": "jp-nishikyushu-university-kjcip",
    "naziv": "短期大学部",
    "web": "https://kjcip.nisikyu-u.ac.jp/",
    "stranica": 6,
@@ -8285,7 +8042,7 @@
   },
   {
    "id": "jp-teikyo-tanki-daigaku-sve",
-   "naziv": "Teikyo Tanki Daigaku",
+   "naziv": "帝京短期大学",
    "web": "https://www.teikyo-jc.ac.jp/",
    "stranica": 136,
    "zapreka": null,
@@ -8692,8 +8449,8 @@
    "stanje": "nedostupno"
   },
   {
-   "id": "jp-education-and-research-center-for-artificial-intelligence-an-sve",
-   "naziv": "AI・データイノベーション教育研究センター",
+   "id": "jp-hiroshima-university-sve",
+   "naziv": "広島大学",
    "web": "https://www.hiroshima-u.ac.jp/",
    "stranica": 556,
    "zapreka": null,
@@ -8701,7 +8458,7 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-education-and-research-center-for-artificial-intelligence-an-akatsuki",
+   "id": "jp-hiroshima-university-akatsuki",
    "naziv": "医学部",
    "web": "https://akatsuki.hiroshima-u.ac.jp/",
    "stranica": 91,
@@ -8710,7 +8467,7 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-education-and-research-center-for-artificial-intelligence-an-coop",
+   "id": "jp-hiroshima-university-coop",
    "naziv": "情報科学部",
    "web": "https://www.coop.hiroshima-u.ac.jp/",
    "stranica": 2,
@@ -8719,7 +8476,7 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-education-and-research-center-for-artificial-intelligence-an-cres",
+   "id": "jp-hiroshima-university-cres",
    "naziv": "経済学部",
    "web": "https://cres.hiroshima-u.ac.jp/",
    "stranica": 2,
@@ -8728,7 +8485,7 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-education-and-research-center-for-artificial-intelligence-an-digital-museum",
+   "id": "jp-hiroshima-university-digital-museum",
    "naziv": "理学部",
    "web": "https://www.digital-museum.hiroshima-u.ac.jp/",
    "stranica": 1,
@@ -8737,7 +8494,7 @@
    "stanje": "nedostupno"
   },
   {
-   "id": "jp-education-and-research-center-for-artificial-intelligence-an-dms",
+   "id": "jp-hiroshima-university-dms",
    "naziv": "総合科学部",
    "web": "https://dms.hiroshima-u.ac.jp/",
    "stranica": 201,
@@ -8746,7 +8503,7 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-education-and-research-center-for-artificial-intelligence-an-drdc",
+   "id": "jp-hiroshima-university-drdc",
    "naziv": "生物生産学部",
    "web": "https://drdc.hiroshima-u.ac.jp/",
    "stranica": 62,
@@ -8755,7 +8512,7 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-education-and-research-center-for-artificial-intelligence-an-hls",
+   "id": "jp-hiroshima-university-hls",
    "naziv": "教育学部",
    "web": "https://hls.hiroshima-u.ac.jp/",
    "stranica": 2,
@@ -8764,7 +8521,7 @@
    "stanje": "nedostupno"
   },
   {
-   "id": "jp-education-and-research-center-for-artificial-intelligence-an-omolab-en",
+   "id": "jp-hiroshima-university-omolab-en",
    "naziv": "工学部",
    "web": "https://omolab-en.hiroshima-u.ac.jp/",
    "stranica": 41,
@@ -8773,7 +8530,7 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-education-and-research-center-for-artificial-intelligence-an-vista",
+   "id": "jp-hiroshima-university-vista",
    "naziv": "先進理工系科学研究科",
    "web": "https://vista.hiroshima-u.ac.jp/",
    "stranica": 16,
@@ -8782,7 +8539,7 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-education-and-research-center-for-artificial-intelligence-an-yakugaku",
+   "id": "jp-hiroshima-university-yakugaku",
    "naziv": "薬学部",
    "web": "https://yakugaku.hiroshima-u.ac.jp/",
    "stranica": 2,
@@ -8792,7 +8549,7 @@
   },
   {
    "id": "jp-toho-university-sve",
-   "naziv": "とうほうだいがく",
+   "naziv": "東邦大学",
    "web": "https://global.toho-u.ac.jp/",
    "stranica": 41,
    "zapreka": null,
@@ -8807,27 +8564,6 @@
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
-  },
-  {
-   "id": "jp-national-institute-for-environmental-studies-sve",
-   "naziv": "国立環境研究所",
-   "web": "https://www.nies.go.jp/",
-   "stranica": 111,
-   "zapreka": null,
-   "dokumenti": [
-    {
-     "url": "https://www.nies.go.jp/social/publications/dp/toukoukitei.html",
-     "naslov": "投稿規定｜ディスカッションペーパー｜国立環境研究所 社会システム領域",
-     "format": "html",
-     "oblik": [
-      "font",
-      "margine"
-     ],
-     "godine": [],
-     "sha256": "539ddd933e0f1924900491f7a9dc2be71dcc25c673c6e4934c0d22726fe7c8ce"
-    }
-   ],
-   "stanje": "pravila"
   },
   {
    "id": "jp-kanazawa-university-sve",
@@ -8848,8 +8584,8 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-takasaki-university-of-commerce-junior-college-sve",
-   "naziv": "高崎商科大学短期大学部",
+   "id": "jp-takasaki-university-of-commerce-sve",
+   "naziv": "高崎商科大学",
    "web": "https://www.tuc.ac.jp/",
    "stranica": 2,
    "zapreka": "Connection reset by peer (os error 104)",
@@ -8867,7 +8603,7 @@
   },
   {
    "id": "jp-hiroshima-bunka-gakuen-tanki-daigaku-sve",
-   "naziv": "Hiroshima Bunka Gakuen Tanki Daigaku",
+   "naziv": "広島文化学園短期大学",
    "web": "https://www.hbg.ac.jp/",
    "stranica": 70,
    "zapreka": null,
@@ -9345,26 +9081,8 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-kyoto-prefectural-education-center-sve",
-   "naziv": "京都府総合教育センター",
-   "web": "https://www.kyoto-be.ne.jp/",
-   "stranica": 3,
-   "zapreka": "HTTP 403",
-   "dokumenti": [],
-   "stanje": "nedostupno"
-  },
-  {
-   "id": "jp-shiga-prefectural-education-center-sve",
-   "naziv": "滋賀県総合教育センター",
-   "web": "https://www.shiga-ec.ed.jp/",
-   "stranica": 2,
-   "zapreka": "tunnel error: unsuccessful",
-   "dokumenti": [],
-   "stanje": "nedostupno"
-  },
-  {
    "id": "jp-shimonoseki-tanki-daigaku-sve",
-   "naziv": "Shimonoseki Tanki Daigaku",
+   "naziv": "下関短期大学",
    "web": "https://www.shimotan.jp/",
    "stranica": 201,
    "zapreka": null,
@@ -9373,7 +9091,7 @@
   },
   {
    "id": "jp-yamanashi-gakuin-tanki-daigaku-sve",
-   "naziv": "Yamanashi Gakuin Tanki Daigaku",
+   "naziv": "山梨学院短期大学",
    "web": "https://www.ygjc.ac.jp/",
    "stranica": 201,
    "zapreka": null,
@@ -9406,15 +9124,6 @@
    "zapreka": "trazi preglednik",
    "dokumenti": [],
    "stanje": "nedostupno"
-  },
-  {
-   "id": "jp-hokkaido-education-research-institute-sve",
-   "naziv": "北海道立教育研究所",
-   "web": "https://www.doken.hokkaido-c.ed.jp/",
-   "stranica": 28,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
   },
   {
    "id": "jp-fukuyama-city-university-sve",
@@ -9463,7 +9172,7 @@
   },
   {
    "id": "jp-tokyo-tsushin-daigaku-sve",
-   "naziv": "Tokyo Tsushin Daigaku",
+   "naziv": "東京通信大学",
    "web": "https://www.internet.ac.jp/",
    "stranica": 69,
    "zapreka": null,
@@ -9474,15 +9183,6 @@
    "id": "jp-doshisha-women-s-college-of-liberal-arts-sve",
    "naziv": "同志社女子大学",
    "web": "https://www.dwc.doshisha.ac.jp/",
-   "stranica": 204,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "jp-teikyo-daigaku-igakubu-fuzoku-mizonokuchi-byoin-sve",
-   "naziv": "Teikyo Daigaku Igakubu Fuzoku Mizonokuchi Byoin",
-   "web": "http://teikyo-mizonokuchi.jp/",
    "stranica": 204,
    "zapreka": null,
    "dokumenti": [],
@@ -9683,7 +9383,7 @@
   },
   {
    "id": "jp-kansai-gaikokugo-daigaku-tanki-daigakubu-sve",
-   "naziv": "Kansai Gaikokugo Daigaku Tanki Daigakubu",
+   "naziv": "関西外国語大学短期大学部",
    "web": "https://www.kansaigaidai.ac.jp/",
    "stranica": 3,
    "zapreka": "HTTP 403",
@@ -9821,15 +9521,6 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-okinawa-prefectural-education-center-sve",
-   "naziv": "沖縄県立総合教育センター",
-   "web": "https://www.edu-c.open.ed.jp/",
-   "stranica": 59,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
    "id": "jp-nagaoka-university-sve",
    "naziv": "長岡大学",
    "web": "https://www.nagaokauniv.ac.jp/",
@@ -9867,7 +9558,7 @@
   },
   {
    "id": "jp-iida-tanki-daigaku-sve",
-   "naziv": "Iida Tanki Daigaku",
+   "naziv": "飯田短期大学",
    "web": "https://www.iida.ac.jp/",
    "stranica": 183,
    "zapreka": null,
@@ -9957,7 +9648,7 @@
   },
   {
    "id": "jp-shijonawate-gakuen-daigaku-sve",
-   "naziv": "Shijōnawate Gakuen Daigaku",
+   "naziv": "四條畷学園大学",
    "web": "https://un.shijonawate-gakuen.ac.jp/",
    "stranica": 6,
    "zapreka": null,
@@ -10002,7 +9693,7 @@
   },
   {
    "id": "jp-uyo-gakuen-tanki-daigaku-sve",
-   "naziv": "Uyo Gakuen Tanki Daigaku",
+   "naziv": "羽陽学園短期大学",
    "web": "https://www.uyo.ac.jp/",
    "stranica": 182,
    "zapreka": null,
@@ -10304,7 +9995,7 @@
   },
   {
    "id": "jp-national-institute-of-technology-sasebo-college-sve",
-   "naziv": "させぼこうぎょうこうとうせんもんがっこう",
+   "naziv": "佐世保工業高等専門学校",
    "web": "https://www.sasebo.ac.jp/",
    "stranica": 201,
    "zapreka": null,
@@ -10313,18 +10004,9 @@
   },
   {
    "id": "jp-nagoya-ryujo-joshi-daigaku-sve",
-   "naziv": "Nagoya Ryujo Joshi Daigaku",
+   "naziv": "名古屋柳城女子大学",
    "web": "https://www.ryujo-u.ac.jp/",
    "stranica": 382,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "jp-center-for-ips-cell-research-and-application-kyoto-universit-sve",
-   "naziv": "京都大学iPS細胞研究所",
-   "web": "https://www.cira.kyoto-u.ac.jp/",
-   "stranica": 211,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
@@ -10394,7 +10076,7 @@
   },
   {
    "id": "jp-kochi-rihabiriteshon-senmonshoku-daigaku-sve",
-   "naziv": "Kochi Rihabiriteshon Senmonshoku Daigaku",
+   "naziv": "高知リハビリテーション専門職大学",
    "web": "https://kpur.ac.jp/",
    "stranica": 201,
    "zapreka": null,
@@ -10411,28 +10093,10 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-kumamoto-prefectural-educaiton-center-sve",
-   "naziv": "熊本県立教育センター",
-   "web": "https://www.higo.ed.jp/",
-   "stranica": 1,
-   "zapreka": "robots.txt ne dopusta",
-   "dokumenti": [],
-   "stanje": "nedostupno"
-  },
-  {
    "id": "jp-musashigaoka-college-sve",
    "naziv": "武蔵丘短期大学",
    "web": "https://www.musashigaoka.ac.jp/",
    "stranica": 201,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "jp-disaster-prevention-research-institute-kyoto-university-sve",
-   "naziv": "京都大学防災研究所",
-   "web": "https://www.dpri.kyoto-u.ac.jp/",
-   "stranica": 17,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
@@ -10520,7 +10184,7 @@
   },
   {
    "id": "jp-matsuyama-tanki-daigaku-sve",
-   "naziv": "Matsuyama Tanki Daigaku",
+   "naziv": "松山短期大学",
    "web": "https://www.matsuyama-u.ac.jp/",
    "stranica": 34,
    "zapreka": null,
@@ -10556,7 +10220,7 @@
   },
   {
    "id": "jp-shiraume-gakuen-tanki-daigaku-sve",
-   "naziv": "Shiraume Gakuen Tanki Daigaku",
+   "naziv": "白梅学園短期大学",
    "web": "https://daigaku.shiraume.ac.jp/",
    "stranica": 201,
    "zapreka": null,
@@ -10740,8 +10404,8 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-junior-college-of-japan-nutrition-university-sve",
-   "naziv": "女子栄養大学短期大学部",
+   "id": "jp-japan-nutrition-university-sve",
+   "naziv": "日本栄養大学",
    "web": "https://www.eiyo.ac.jp/",
    "stranica": 290,
    "zapreka": null,
@@ -10749,22 +10413,13 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-junior-college-of-japan-nutrition-university-gyoseki",
+   "id": "jp-japan-nutrition-university-gyoseki",
    "naziv": "栄養学部 実践栄養学科",
    "web": "https://gyoseki.eiyo.ac.jp/",
    "stranica": 2,
    "zapreka": "Connection reset by peer (os error 104)",
    "dokumenti": [],
    "stanje": "nedostupno"
-  },
-  {
-   "id": "jp-medical-institute-of-bioregulation-kyushu-university-sve",
-   "naziv": "九州大学 生体防御医学研究所",
-   "web": "https://www.bioreg.kyushu-u.ac.jp/",
-   "stranica": 207,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
   },
   {
    "id": "jp-osaka-institute-of-technology-sve",
@@ -10831,7 +10486,7 @@
   },
   {
    "id": "jp-yamaguchi-geijutsu-tanki-daigaku-sve",
-   "naziv": "Yamaguchi Geijutsu Tanki Daigaku",
+   "naziv": "山口芸術短期大学",
    "web": "https://www.yamaguchi-jca.ac.jp/",
    "stranica": 201,
    "zapreka": null,
@@ -10929,8 +10584,8 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-kanazawa-seiryo-daigaku-joshi-tanki-daigakubu-sve",
-   "naziv": "Kanazawa Seiryo Daigaku Joshi Tanki Daigakubu",
+   "id": "jp-kanazawa-seiryo-university-sve",
+   "naziv": "金沢星稜大学",
    "web": "https://www.seiryo-u.ac.jp/",
    "stranica": 276,
    "zapreka": null,
@@ -11023,7 +10678,7 @@
   },
   {
    "id": "jp-nagano-junior-college-sve",
-   "naziv": "長野女子短期大学",
+   "naziv": "長野短期大学",
    "web": "https://www.naganojc.ac.jp/",
    "stranica": 179,
    "zapreka": null,
@@ -11047,15 +10702,6 @@
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
-  },
-  {
-   "id": "jp-tokyo-metropolitan-school-personnel-in-service-training-cent-sve",
-   "naziv": "東京都教職員研修センター",
-   "web": "https://www.kyoiku-kensyu.metro.tokyo.jp/",
-   "stranica": 2,
-   "zapreka": "tunnel error: unsuccessful",
-   "dokumenti": [],
-   "stanje": "nedostupno"
   },
   {
    "id": "jp-sophia-university-junior-college-division-sve",
@@ -11149,7 +10795,7 @@
   },
   {
    "id": "jp-teikyo-gakuen-tanki-daigaku-sve",
-   "naziv": "Teikyo Gakuen Tanki Daigaku",
+   "naziv": "帝京学園短期大学",
    "web": "https://teikyo-gjc.ac.jp/",
    "stranica": 203,
    "zapreka": null,
@@ -11175,8 +10821,8 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-fukuoka-jo-gakuin-university-junior-college-sve",
-   "naziv": "福岡女学院大学短期大学部",
+   "id": "jp-fukuoka-jo-gakuin-university-sve",
+   "naziv": "福岡女学院大学",
    "web": "https://www.fukujo.ac.jp/",
    "stranica": 203,
    "zapreka": null,
@@ -11184,7 +10830,7 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-fukuoka-jo-gakuin-university-junior-college-up",
+   "id": "jp-fukuoka-jo-gakuin-university-up",
    "naziv": "人文学部",
    "web": "https://up.fukujo.ac.jp/",
    "stranica": 3,
@@ -11193,8 +10839,8 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-joshi-bijutsu-daigaku-tanki-daigakubu-sve",
-   "naziv": "Joshi Bijutsu Daigaku Tanki Daigakubu",
+   "id": "jp-joshibi-university-of-art-and-design-sve",
+   "naziv": "女子美術大学",
    "web": "https://www.joshibi.ac.jp/",
    "stranica": 450,
    "zapreka": null,
@@ -11239,7 +10885,7 @@
   },
   {
    "id": "jp-shijonawate-gakuen-tanki-daigaku-sve",
-   "naziv": "Shijōnawate gakuen tanki daigaku",
+   "naziv": "四條畷学園短期大学",
    "web": "https://jc.shijonawate-gakuen.ac.jp/",
    "stranica": 37,
    "zapreka": null,
@@ -11320,7 +10966,7 @@
   },
   {
    "id": "jp-chugoku-tanki-daigaku-sve",
-   "naziv": "Chugoku Tanki Daigaku",
+   "naziv": "中国短期大学",
    "web": "https://www.cjc.ac.jp/",
    "stranica": 2,
    "zapreka": "Connection reset by peer (os error 104)",
@@ -11404,15 +11050,6 @@
    "naziv": "日本薬科大学",
    "web": "https://www.nichiyaku.ac.jp/",
    "stranica": 32,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "jp-ibaraki-prefecture-education-training-center-sve",
-   "naziv": "茨城県教育研修センター",
-   "web": "https://www.center.ibk.ed.jp/",
-   "stranica": 201,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
@@ -11537,7 +11174,7 @@
   },
   {
    "id": "jp-shonan-kamakura-iryo-daigaku-sve",
-   "naziv": "Shonan Kamakura Iryo Daigaku",
+   "naziv": "湘南鎌倉医療大学",
    "web": "https://www.sku.ac.jp/",
    "stranica": 203,
    "zapreka": null,
@@ -11573,7 +11210,7 @@
   },
   {
    "id": "jp-national-institute-of-technology-kochi-college-sve",
-   "naziv": "こうちこうぎょうこうとうせんもんがっこう",
+   "naziv": "高知工業高等専門学校",
    "web": "https://www.kochi-ct.ac.jp/",
    "stranica": 224,
    "zapreka": null,
@@ -11600,7 +11237,7 @@
   },
   {
    "id": "jp-yasuda-gakuen-sve",
-   "naziv": "Yasuda Gakuen",
+   "naziv": "安田学園教育会",
    "web": "https://www.yasuda.ed.jp/",
    "stranica": 42,
    "zapreka": null,
@@ -11992,15 +11629,6 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-institute-of-economic-research-hitotsubashi-university-sve",
-   "naziv": "一橋大学経済研究所",
-   "web": "https://www.ier.hit-u.ac.jp/",
-   "stranica": 817,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
    "id": "jp-tsuruga-nursing-university-sve",
    "naziv": "敦賀市立看護大学",
    "web": "http://www.tsuruga-nu.ac.jp/",
@@ -12046,15 +11674,6 @@
    "naziv": "秋田大学",
    "web": "https://www.akita-u.ac.jp/",
    "stranica": 256,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "jp-research-institute-for-mathematical-sciences-kyoto-universit-sve",
-   "naziv": "京都大学数理解析研究所",
-   "web": "https://www.kurims.kyoto-u.ac.jp/",
-   "stranica": 8,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
@@ -12358,7 +11977,7 @@
   },
   {
    "id": "jp-biwako-rihabiriteshon-senmonshoku-daigaku-sve",
-   "naziv": "Biwako Rihabiriteshon Senmonshoku Daigaku",
+   "naziv": "びわこリハビリテーション専門職大学",
    "web": "https://bpur.aino.ac.jp/",
    "stranica": 108,
    "zapreka": null,
@@ -12376,7 +11995,7 @@
   },
   {
    "id": "jp-kwansei-gakuin-junior-college-sve",
-   "naziv": "聖和短期大学",
+   "naziv": "関西学院短期大学",
    "web": "https://jc.kwansei.ac.jp/",
    "stranica": 61,
    "zapreka": null,
@@ -12394,7 +12013,7 @@
   },
   {
    "id": "jp-chiba-keizai-daigaku-tanki-daigakubu-sve",
-   "naziv": "Chiba Keizai Daigaku Tanki Daigakubu",
+   "naziv": "千葉経済大学短期大学部",
    "web": "https://www.chiba-kc.ac.jp/",
    "stranica": 201,
    "zapreka": null,
@@ -12520,7 +12139,7 @@
   },
   {
    "id": "jp-chuo-daigaku-sve",
-   "naziv": "Chuo Daigaku",
+   "naziv": "中央大学",
    "web": "https://www.chuo-u.ac.jp/",
    "stranica": 186,
    "zapreka": null,
@@ -12583,7 +12202,7 @@
   },
   {
    "id": "jp-japan-healthcare-university-sve",
-   "naziv": "にほんいりょうだいがく",
+   "naziv": "日本医療大学",
    "web": "https://www.jhu.ac.jp/",
    "stranica": 161,
    "zapreka": null,
@@ -12678,7 +12297,7 @@
   },
   {
    "id": "jp-kagoshima-university-sve",
-   "naziv": "かごしまだいがく",
+   "naziv": "鹿児島大学",
    "web": "https://www.kagoshima-u.ac.jp/",
    "stranica": 1500,
    "zapreka": null,
@@ -12905,15 +12524,6 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-nara-prefectural-institute-for-educational-research-sve",
-   "naziv": "奈良県立教育研究所",
-   "web": "https://www.nps.ed.jp/",
-   "stranica": 2,
-   "zapreka": "tunnel error: unsuccessful",
-   "dokumenti": [],
-   "stanje": "nedostupno"
-  },
-  {
    "id": "jp-kobe-university-sve",
    "naziv": "神戸大学",
    "web": "https://www.kobe-u.ac.jp/",
@@ -12962,24 +12572,6 @@
    "stanje": "pravila"
   },
   {
-   "id": "jp-kobe-university-ams",
-   "naziv": "ICHS Course (master, doctorate, Graduate School of Health Sciences)",
-   "web": "https://www.ams.kobe-u.ac.jp/",
-   "stranica": 89,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "jp-kobe-university-ans",
-   "naziv": "Kobe Global Graduate Program for Agricultural Science (master, doctorate, Graduate School of Agricultural Science)",
-   "web": "https://www.ans.kobe-u.ac.jp/",
-   "stranica": 201,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
    "id": "jp-kobe-university-b",
    "naziv": "School of Business Administration",
    "web": "https://www.b.kobe-u.ac.jp/",
@@ -12993,15 +12585,6 @@
    "naziv": "Faculty of System Informatics",
    "web": "https://www.csi.kobe-u.ac.jp/",
    "stranica": 16,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "jp-kobe-university-econ",
-   "naziv": "KIMAP in Economics (master, Graduate School of Economics)",
-   "web": "https://www.econ.kobe-u.ac.jp/",
-   "stranica": 101,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
@@ -13025,37 +12608,6 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-kobe-university-gsics",
-   "naziv": "English-taught Master's Course (master, Graduate School of International Cooperation Studies)",
-   "web": "https://www.gsics.kobe-u.ac.jp/",
-   "stranica": 101,
-   "zapreka": null,
-   "dokumenti": [
-    {
-     "url": "https://www.gsics.kobe-u.ac.jp/storage/001/202605/en_Guidelines%20for%20Submission%20of%20Master%27s%20Thesis20260521.pdf",
-     "naslov": "Guidelines for Submission of Master's Thesis",
-     "format": "pdf",
-     "oblik": [
-      "font",
-      "velicina",
-      "opseg"
-     ],
-     "godine": [],
-     "sha256": "bffac0b69976c2ae9073bb92b5346c4f13ce607aa7bd7452a9ea55f301aff4a5"
-    },
-    {
-     "url": "https://www.gsics.kobe-u.ac.jp/storage/001/202604/0-2.Doctoral%20Dissertation%20Cover%20Page%20Template%28Sample%29_JP.pdf",
-     "naslov": "PDF",
-     "format": "pdf",
-     "oblik": [],
-     "godine": [],
-     "sha256": "2e45f46afc79384150b31849e5e7d0f546a02996d94113eb27da212dac516fae",
-     "sken": true
-    }
-   ],
-   "stanje": "pravila"
-  },
-  {
    "id": "jp-kobe-university-h",
    "naziv": "Graduate School of Human Development and Environment",
    "web": "https://www.h.kobe-u.ac.jp/",
@@ -13069,24 +12621,6 @@
    "naziv": "College of Liberal Arts (Japanese only)",
    "web": "https://www.iphe.kobe-u.ac.jp/",
    "stranica": 30,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "jp-kobe-university-kimap",
-   "naziv": "KIMAP in Management (master, Graduate School of Business Administration)",
-   "web": "https://kimap.b.kobe-u.ac.jp/",
-   "stranica": 66,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "jp-kobe-university-law",
-   "naziv": "Kobe LL.M. KIMAP in Global Business Law (master, Graduate School of Law)",
-   "web": "https://www.law.kobe-u.ac.jp/",
-   "stranica": 101,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
@@ -13110,28 +12644,10 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-kobe-university-med",
-   "naziv": "International Program for Medical Research (doctorate, Graduate School of Medicine)",
-   "web": "https://www.med.kobe-u.ac.jp/",
-   "stranica": 83,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
    "id": "jp-kobe-university-ocean",
    "naziv": "Faculty of Ocean Science and Technology",
    "web": "https://www.ocean.kobe-u.ac.jp/",
    "stranica": 142,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "jp-kobe-university-sci",
-   "naziv": "English-Based Master's Program (master, Graduate School of Science)",
-   "web": "https://www.sci.kobe-u.ac.jp/",
-   "stranica": 15,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
@@ -13191,15 +12707,6 @@
    "stanje": "nedostupno"
   },
   {
-   "id": "jp-kindai-university-nara-hospital-sve",
-   "naziv": "近大奈良病院",
-   "web": "https://www.med.kindai.ac.jp/",
-   "stranica": 201,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
    "id": "jp-uekusa-gakuen-university-sve",
    "naziv": "植草学園大学",
    "web": "https://www.uekusa.ac.jp/",
@@ -13232,15 +12739,6 @@
    "web": "https://www.tumh.ac.jp/",
    "stranica": 2,
    "zapreka": "Connection reset by peer (os error 104)",
-   "dokumenti": [],
-   "stanje": "nedostupno"
-  },
-  {
-   "id": "jp-kanagawa-prefecture-education-center-sve",
-   "naziv": "神奈川県立総合教育センター",
-   "web": "https://www.edu-ctr.pref.kanagawa.jp/",
-   "stranica": 2,
-   "zapreka": "tunnel error: unsuccessful",
    "dokumenti": [],
    "stanje": "nedostupno"
   },
@@ -13291,7 +12789,7 @@
   },
   {
    "id": "jp-jigyo-koso-daigakuin-daigaku-sve",
-   "naziv": "Jigyo Koso Daigakuin Daigaku",
+   "naziv": "事業構想大学院大学",
    "web": "https://www.mpd.ac.jp/",
    "stranica": 185,
    "zapreka": null,
@@ -13306,15 +12804,6 @@
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
-  },
-  {
-   "id": "jp-ehime-prefectural-education-center-sve",
-   "naziv": "愛媛県総合教育センター",
-   "web": "https://www.esnet.ed.jp/",
-   "stranica": 5,
-   "zapreka": "certifikat",
-   "dokumenti": [],
-   "stanje": "nedostupno"
   },
   {
    "id": "jp-kaetsu-university-sve",
@@ -13354,7 +12843,7 @@
   },
   {
    "id": "jp-utsunomiya-tanki-daigaku-sve",
-   "naziv": "Utsunomiya Tanki Daigaku",
+   "naziv": "宇都宮短期大学",
    "web": "https://www.ujc.ac.jp/",
    "stranica": 69,
    "zapreka": null,
@@ -13443,15 +12932,6 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-national-institute-on-consumer-education-sve",
-   "naziv": "消費者教育支援センター",
-   "web": "https://www.consumer-education.jp/",
-   "stranica": 5,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
    "id": "jp-edogawa-university-sve",
    "naziv": "江戸川大学",
    "web": "https://www.edogawa-u.ac.jp/",
@@ -13495,15 +12975,6 @@
    "zapreka": "robots.txt ne dopusta",
    "dokumenti": [],
    "stanje": "nedostupno"
-  },
-  {
-   "id": "jp-aichi-prefectural-education-center-sve",
-   "naziv": "愛知県総合教育センター",
-   "web": "http://www.apec.aichi-c.ed.jp/",
-   "stranica": 127,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
   },
   {
    "id": "jp-niigata-college-of-nursing-sve",
@@ -13765,15 +13236,6 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-saga-prefectural-education-center-sve",
-   "naziv": "佐賀県教育センター",
-   "web": "https://www.saga-ed.jp/",
-   "stranica": 101,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
    "id": "jp-osaka-shin-ai-college-sve",
    "naziv": "大阪信愛女学院短期大学",
    "web": "https://www.osaka-shinai.ac.jp/",
@@ -13856,7 +13318,7 @@
   },
   {
    "id": "jp-shizuoka-kenritsu-daigaku-tanki-daigakubu-sve",
-   "naziv": "Shizuoka Kenritsu Daigaku Tanki Daigakubu",
+   "naziv": "静岡県立大学短期大学部",
    "web": "https://oshika.u-shizuoka-ken.ac.jp/",
    "stranica": 6,
    "zapreka": "Connection reset by peer (os error 104)",
@@ -13985,15 +13447,6 @@
    "naziv": "聖徳大学",
    "web": "https://www.seitoku.jp/",
    "stranica": 375,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "jp-fukuoka-prefecture-education-center-sve",
-   "naziv": "福岡県教育センター",
-   "web": "https://www.educ.pref.fukuoka.jp/",
-   "stranica": 53,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
@@ -14135,7 +13588,7 @@
   },
   {
    "id": "jp-okayama-iryo-senmonshoku-daigaku-sve",
-   "naziv": "Okayama Iryo Senmonshoku Daigaku",
+   "naziv": "岡山医療専門職大学",
    "web": "https://opu.ac.jp/",
    "stranica": 20,
    "zapreka": "Connection reset by peer (os error 104)",
@@ -14282,7 +13735,7 @@
   },
   {
    "id": "jp-fujita-hoken-eisei-daigaku-sve",
-   "naziv": "Fujita Hoken Eisei Daigaku",
+   "naziv": "藤田医科大学",
    "web": "https://www.fujita-hu.ac.jp/",
    "stranica": 1183,
    "zapreka": null,
@@ -14523,15 +13976,6 @@
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
-  },
-  {
-   "id": "jp-international-research-center-for-japanese-studies-sve",
-   "naziv": "こくさいにほんぶんかけんきゅうセンター",
-   "web": "https://www.nichibun.ac.jp/",
-   "stranica": 3,
-   "zapreka": "HTTP 403",
-   "dokumenti": [],
-   "stanje": "nedostupno"
   },
   {
    "id": "jp-higashi-nippon-international-university-sve",
@@ -15237,7 +14681,7 @@
   },
   {
    "id": "jp-tokai-national-higher-education-and-research-system-sve",
-   "naziv": "とうかいこくりつだいがくきこう",
+   "naziv": "東海国立大学機構",
    "web": "https://www.thers.ac.jp/",
    "stranica": 186,
    "zapreka": null,
@@ -15261,15 +14705,6 @@
    "zapreka": "tunnel error: unsuccessful",
    "dokumenti": [],
    "stanje": "nedostupno"
-  },
-  {
-   "id": "jp-noside-sve",
-   "naziv": "田中美郷教育研究所",
-   "web": "http://noside.org/",
-   "stranica": 26,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
   },
   {
    "id": "jp-national-institute-of-technology-miyakonojo-college-sve",
@@ -15303,15 +14738,6 @@
    "naziv": "びわこ成蹊スポーツ大学",
    "web": "https://biwako-seikei.jp/",
    "stranica": 195,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "jp-yamagata-prefectural-institute-of-public-health-sve",
-   "naziv": "山形県衛生研究所",
-   "web": "http://www.eiken.yamagata.yamagata.jp/",
-   "stranica": 22,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
@@ -15548,15 +14974,6 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-international-university-of-health-and-welfare-atami-hospita-sve",
-   "naziv": "国際医療福祉大学熱海病院",
-   "web": "https://atami.iuhw.ac.jp/",
-   "stranica": 199,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
    "id": "jp-okinawa-prefectural-college-of-nursing-sve",
    "naziv": "沖縄県立看護大学",
    "web": "https://www.okinawa-nurs.ac.jp/",
@@ -15567,7 +14984,7 @@
   },
   {
    "id": "jp-yamazaki-university-of-animal-health-technology-sve",
-   "naziv": "ヤマザキどうぶつかんごだいがく",
+   "naziv": "ヤマザキ動物看護大学",
    "web": "https://univ.yamazaki.ac.jp/",
    "stranica": 48,
    "zapreka": null,
@@ -15711,7 +15128,7 @@
   },
   {
    "id": "jp-tsurumi-daigaku-tanki-daigakubu-sve",
-   "naziv": "Tsurumi Daigaku Tanki Daigakubu",
+   "naziv": "鶴見大学短期大学部",
    "web": "https://www.tsurumi-u.ac.jp/",
    "stranica": 216,
    "zapreka": null,
@@ -15724,15 +15141,6 @@
    "web": "https://csq.tsurumi-u.ac.jp/",
    "stranica": 1,
    "zapreka": "robots.txt ne dopusta",
-   "dokumenti": [],
-   "stanje": "nedostupno"
-  },
-  {
-   "id": "jp-chiba-prefectural-education-center-sve",
-   "naziv": "千葉県総合教育センター",
-   "web": "https://db.ice.or.jp/",
-   "stranica": 2,
-   "zapreka": "tunnel error: unsuccessful",
    "dokumenti": [],
    "stanje": "nedostupno"
   },
@@ -15856,7 +15264,7 @@
   },
   {
    "id": "jp-kokusai-fasshon-senmonshoku-daigaku-sve",
-   "naziv": "Kokusai Fasshon Senmonshoku Daigaku",
+   "naziv": "国際ファッション専門職大学",
    "web": "https://www.piif.ac.jp/",
    "stranica": 34,
    "zapreka": null,
@@ -16038,8 +15446,8 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-shokei-university-junior-college-sve",
-   "naziv": "尚絅大学短期大学部",
+   "id": "jp-shokei-college-sve",
+   "naziv": "尚絅大学",
    "web": "https://www.shokei-gakuen.ac.jp/",
    "stranica": 102,
    "zapreka": null,
@@ -16083,8 +15491,8 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-kyoto-gaikokugo-tanki-daigaku-sve",
-   "naziv": "Kyoto Gaikokugo Tanki Daigaku",
+   "id": "jp-kyoto-university-of-foreign-studies-sve",
+   "naziv": "京都外国語大学",
    "web": "https://www.kufs.ac.jp/",
    "stranica": 21,
    "zapreka": null,
@@ -16104,7 +15512,7 @@
    "stanje": "pravila"
   },
   {
-   "id": "jp-kyoto-gaikokugo-tanki-daigaku-people",
+   "id": "jp-kyoto-university-of-foreign-studies-people",
    "naziv": "#外国語学部",
    "web": "https://people.kufs.ac.jp/",
    "stranica": 201,
@@ -16123,7 +15531,7 @@
   },
   {
    "id": "jp-sonoda-gakuen-joshi-daigaku-tanki-daigakubu-sve",
-   "naziv": "Sonoda Gakuen Joshi Daigaku Tanki Daigakubu",
+   "naziv": "園田学園女子大学短期大学部",
    "web": "https://www.sonoda-u.ac.jp/",
    "stranica": 107,
    "zapreka": null,
@@ -16132,7 +15540,7 @@
   },
   {
    "id": "jp-showa-medical-university-sve",
-   "naziv": "しょうわいかだいがく",
+   "naziv": "昭和医科大学",
    "web": "https://www.showa-u.ac.jp/",
    "stranica": 40,
    "zapreka": null,
@@ -16293,7 +15701,7 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-seisen-university-sve-2",
+   "id": "jp-seisen-university-2-sve",
    "naziv": "清泉女子大学",
    "web": "https://www.seisen-u.ac.jp/",
    "stranica": 48,
@@ -16419,8 +15827,8 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-beppu-university-junior-college-sve",
-   "naziv": "別府大学短期大学部",
+   "id": "jp-beppu-university-sve",
+   "naziv": "別府大学",
    "web": "https://www.beppu-u.ac.jp/",
    "stranica": 404,
    "zapreka": null,
@@ -16622,7 +16030,7 @@
   },
   {
    "id": "jp-iryo-sosei-university-sve",
-   "naziv": "いわき明星大学",
+   "naziv": "医療創生大学",
    "web": "https://www.isu.ac.jp/",
    "stranica": 226,
    "zapreka": null,
@@ -16724,15 +16132,6 @@
    "naziv": "名古屋市立大学",
    "web": "https://www.nagoya-cu.ac.jp/",
    "stranica": 382,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "jp-center-for-southeast-asian-studies-kyoto-university-sve",
-   "naziv": "京都大学東南アジア地域研究研究所",
-   "web": "https://kyoto.cseas.kyoto-u.ac.jp/",
-   "stranica": 201,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
@@ -16929,7 +16328,7 @@
   },
   {
    "id": "jp-osaka-geijutsu-daigaku-tanki-daigakubu-sve",
-   "naziv": "Osaka Geijutsu Daigaku Tanki Daigakubu",
+   "naziv": "大阪芸術大学短期大学部",
    "web": "https://osaka-geitan.jp/",
    "stranica": 2,
    "zapreka": "Connection reset by peer (os error 104)",
@@ -16947,7 +16346,7 @@
   },
   {
    "id": "jp-geijutsu-bunka-kanko-senmonshoku-daigaku-sve",
-   "naziv": "Geijutsu Bunka Kanko Senmonshoku Daigaku",
+   "naziv": "芸術文化観光専門職大学",
    "web": "https://www.at-hyogo.jp/",
    "stranica": 173,
    "zapreka": null,
@@ -17027,15 +16426,6 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-tanaka-institute-of-education-sve",
-   "naziv": "田中教育研究所",
-   "web": "https://www.maroon.dti.ne.jp/",
-   "stranica": 126,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
    "id": "jp-sendai-vocational-college-of-health-and-welfare-sve",
    "naziv": "仙台医療福祉専門学校",
    "web": "https://sif.ac.jp/",
@@ -17072,17 +16462,8 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-institute-of-psychomedical-education-for-children-and-adults-sve",
-   "naziv": "ペック研究所",
-   "web": "https://www.ipec2005.com/",
-   "stranica": 22,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
    "id": "jp-shibata-gakuen-university-junior-college-sve",
-   "naziv": "東北女子短期大学",
+   "naziv": "柴田学園大学短期大学部",
    "web": "https://jc.shibata.ac.jp/",
    "stranica": 138,
    "zapreka": null,
@@ -17172,7 +16553,7 @@
   },
   {
    "id": "jp-sokendai-sve",
-   "naziv": "SOKENDAI",
+   "naziv": "総合研究大学院大学",
    "web": "https://www.soken.ac.jp/",
    "stranica": 533,
    "zapreka": null,
@@ -17364,7 +16745,7 @@
   },
   {
    "id": "jp-nagano-kenritsu-daigaku-sve",
-   "naziv": "Nagano Kenritsu Daigaku",
+   "naziv": "長野県立大学",
    "web": "https://www.u-nagano.ac.jp/",
    "stranica": 2,
    "zapreka": "Connection reset by peer (os error 104)",
@@ -17382,18 +16763,9 @@
   },
   {
    "id": "jp-shuunan-kouritsu-daigaku-sve",
-   "naziv": "Shuunan Kouritsu Daigaku",
+   "naziv": "周南公立大学",
    "web": "https://www.shunan-u.ac.jp/",
    "stranica": 201,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "jp-nagasaki-university-center-for-medical-innovation-sve",
-   "naziv": "長崎大学先端創薬イノベーションセンター",
-   "web": "https://www.numic.nagasaki-u.ac.jp/",
-   "stranica": 24,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
@@ -17421,7 +16793,7 @@
   },
   {
    "id": "jp-ube-furontia-daigaku-tanki-daigakubu-sve",
-   "naziv": "Ube Furontia Daigaku Tanki Daigakubu",
+   "naziv": "宇部フロンティア大学短期大学部",
    "web": "https://www.ube-c.ac.jp/",
    "stranica": 3,
    "zapreka": "HTTP 403",
@@ -17618,15 +16990,6 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-institute-for-research-in-language-teaching-sve",
-   "naziv": "語学教育研究所",
-   "web": "https://www.irlt.or.jp/",
-   "stranica": 125,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
    "id": "jp-kurume-university-sve",
    "naziv": "久留米大学",
    "web": "https://www.kurume-u.ac.jp/",
@@ -17682,7 +17045,7 @@
   },
   {
    "id": "jp-the-university-of-tokyo-sve",
-   "naziv": "とうきょうだいがく",
+   "naziv": "東京大学",
    "web": "https://www.u-tokyo.ac.jp/",
    "stranica": 1500,
    "zapreka": null,
@@ -17771,15 +17134,6 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-the-university-of-tokyo-dss",
-   "naziv": "Unique Educational Experiences at the School of Information Science and Technology",
-   "web": "https://dss.i.u-tokyo.ac.jp/",
-   "stranica": 26,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
    "id": "jp-the-university-of-tokyo-e",
    "naziv": "経済学部",
    "web": "https://www.e.u-tokyo.ac.jp/",
@@ -17829,15 +17183,6 @@
    "naziv": "情報学環・学際情報学府",
    "web": "https://www.iii.u-tokyo.ac.jp/",
    "stranica": 204,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "jp-the-university-of-tokyo-iu",
-   "naziv": "Unique Educational Experiences at the Graduate School of Agricultural and Life Sciences",
-   "web": "https://www.iu.a.u-tokyo.ac.jp/",
-   "stranica": 65,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
@@ -18181,7 +17526,7 @@
   },
   {
    "id": "jp-national-institute-of-technology-oita-college-sve",
-   "naziv": "おおいたこうぎょうこうとうせんもんがっこう",
+   "naziv": "大分工業高等専門学校",
    "web": "https://www.oita-ct.ac.jp/",
    "stranica": 214,
    "zapreka": null,
@@ -18423,15 +17768,6 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-okayama-prefecture-education-center-sve",
-   "naziv": "岡山県総合教育センター",
-   "web": "https://www.edu-ctr.pref.okayama.jp/",
-   "stranica": 2,
-   "zapreka": "tunnel error: unsuccessful",
-   "dokumenti": [],
-   "stanje": "nedostupno"
-  },
-  {
    "id": "jp-minami-kyushu-university-sve",
    "naziv": "南九州大学",
    "web": "https://www.nankyudai.ac.jp/",
@@ -18460,7 +17796,7 @@
   },
   {
    "id": "jp-ohtani-daigaku-sve",
-   "naziv": "Ohtani Daigaku",
+   "naziv": "大谷大学",
    "web": "https://www.otani.ac.jp/",
    "stranica": 203,
    "zapreka": null,
@@ -18567,15 +17903,6 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-institute-of-applied-biochemistry-sve",
-   "naziv": "公益財団法人応用生化学研究所",
-   "web": "https://www.applbio.or.jp/",
-   "stranica": 2,
-   "zapreka": "certifikat",
-   "dokumenti": [],
-   "stanje": "nedostupno"
-  },
-  {
    "id": "jp-niigata-college-of-technology-sve",
    "naziv": "新潟工業短期大学",
    "web": "http://www.niigata-ct.ac.jp/",
@@ -18595,7 +17922,7 @@
   },
   {
    "id": "jp-tokyo-kagaku-daigaku-sve",
-   "naziv": "Tokyo Kagaku Daigaku",
+   "naziv": "東京科学大学",
    "web": "https://www.isct.ac.jp/",
    "stranica": 533,
    "zapreka": null,
@@ -18643,24 +17970,6 @@
    "naziv": "Toho Gakuen",
    "web": "https://www.tohogakuen.ac.jp/",
    "stranica": 1500,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "jp-toho-gakuen-es",
-   "naziv": "TOHO GAKUEN｜Escuela profesional para aspirantes a la industria del entretenimiento en Tokio",
-   "web": "https://es.tohogakuen.ac.jp/",
-   "stranica": 201,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "jp-toho-gakuen-fr",
-   "naziv": "TOHO GAKUEN｜École professionnelle visant l'industrie du divertissement à Tokyo",
-   "web": "https://fr.tohogakuen.ac.jp/",
-   "stranica": 201,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
@@ -19143,15 +18452,6 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-institute-for-international-studies-and-training-sve",
-   "naziv": "一般財団法人貿易研修センター",
-   "web": "https://www.iist.or.jp/",
-   "stranica": 5,
-   "zapreka": "certifikat",
-   "dokumenti": [],
-   "stanje": "nedostupno"
-  },
-  {
    "id": "jp-college-of-nagoya-women-s-university-sve",
    "naziv": "名古屋女子大学短期大学部",
    "web": "https://www.nagoya-aoi.ac.jp/",
@@ -19207,7 +18507,7 @@
   },
   {
    "id": "jp-nagoya-ongaku-daigaku-sve",
-   "naziv": "Nagoya Ongaku Daigaku",
+   "naziv": "名古屋音楽大学",
    "web": "https://www.meion.ac.jp/",
    "stranica": 203,
    "zapreka": null,
@@ -19231,15 +18531,6 @@
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
-  },
-  {
-   "id": "jp-gifu-prefecture-general-education-center-sve",
-   "naziv": "岐阜県総合教育センター",
-   "web": "https://www.gifu-net.ed.jp/",
-   "stranica": 3,
-   "zapreka": "trazi preglednik",
-   "dokumenti": [],
-   "stanje": "nedostupno"
   },
   {
    "id": "jp-shizenkan-university-sve",
@@ -19368,15 +18659,6 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-nagano-prefectural-comprehensive-education-center-sve",
-   "naziv": "長野県総合教育センター",
-   "web": "https://www.edu-ctr.pref.nagano.jp/",
-   "stranica": 2,
-   "zapreka": "tunnel error: unsuccessful",
-   "dokumenti": [],
-   "stanje": "nedostupno"
-  },
-  {
    "id": "jp-aomori-akenohoshi-junior-college-sve",
    "naziv": "青森明の星短期大学",
    "web": "https://www.aomori-akenohoshi.ac.jp/",
@@ -19393,15 +18675,6 @@
    "zapreka": "certifikat",
    "dokumenti": [],
    "stanje": "nedostupno"
-  },
-  {
-   "id": "jp-kobe-ocean-bottom-exploration-center-kobe-university-sve",
-   "naziv": "神戸大学海洋底探査センター",
-   "web": "https://www.k-obec.kobe-u.ac.jp/",
-   "stranica": 14,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
   },
   {
    "id": "jp-university-of-east-asia-sve",
@@ -19422,33 +18695,6 @@
    "stanje": "ništa"
   },
   {
-   "id": "jp-general-education-center-of-iwate-sve",
-   "naziv": "岩手県立総合教育センター",
-   "web": "https://www1.iwate-ed.jp/",
-   "stranica": 4,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "jp-national-institute-for-basic-biology-sve",
-   "naziv": "きそせいぶつがくけんきゅうじょ",
-   "web": "https://www.nibb.ac.jp/",
-   "stranica": 259,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "jp-ishikawa-prefectural-institute-for-educational-research-and-sve",
-   "naziv": "石川県教育センター",
-   "web": "https://www.ishikawa-c.ed.jp/",
-   "stranica": 3,
-   "zapreka": "HTTP 403",
-   "dokumenti": [],
-   "stanje": "nedostupno"
-  },
-  {
    "id": "jp-osaka-university-of-arts-sve",
    "naziv": "大阪芸術大学",
    "web": "https://www.osaka-geidai.ac.jp/",
@@ -19459,7 +18705,7 @@
   },
   {
    "id": "jp-tokyo-toritsu-sangyo-gijutsu-koto-senmon-gakko-sve",
-   "naziv": "Tokyo Toritsu Sangyo Gijutsu Koto Senmon Gakko",
+   "naziv": "東京都立産業技術高等専門学校",
    "web": "https://www.metro-cit.ac.jp/",
    "stranica": 201,
    "zapreka": null,
@@ -19603,7 +18849,7 @@
   },
   {
    "id": "jp-tottori-kango-daigaku-sve",
-   "naziv": "Tottori Kango Daigaku",
+   "naziv": "鳥取看護大学",
    "web": "https://www.tcn.ac.jp/",
    "stranica": 1,
    "zapreka": "HTTP 503",
@@ -19612,7 +18858,7 @@
   },
   {
    "id": "jp-sbi-graduate-school-sve",
-   "naziv": "SBI ダイガクイン ダイガク",
+   "naziv": "SBI大学院大学",
    "web": "https://www.sbi-u.ac.jp/",
    "stranica": 63,
    "zapreka": null,
@@ -19639,7 +18885,7 @@
   },
   {
    "id": "jp-tokyo-rika-daigaku-sve",
-   "naziv": "Tōkyō Rika Daigaku",
+   "naziv": "東京理科大学",
    "web": "https://www.tus.ac.jp/",
    "stranica": 505,
    "zapreka": null,
@@ -19654,15 +18900,6 @@
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
-  },
-  {
-   "id": "jp-tokyo-rika-daigaku-rs-3",
-   "naziv": "├ 総合研究院",
-   "web": "https://www.rs.noda.tus.ac.jp/",
-   "stranica": 2,
-   "zapreka": "Connection reset by peer (os error 104)",
-   "dokumenti": [],
-   "stanje": "nedostupno"
   },
   {
    "id": "jp-morinomiya-university-of-medical-sciences-sve",
@@ -19729,7 +18966,7 @@
   },
   {
    "id": "jp-chiba-meitoku-tanki-daigaku-sve",
-   "naziv": "Chiba Meitoku Tanki Daigaku",
+   "naziv": "千葉明徳短期大学",
    "web": "https://www.chibameitoku.ac.jp/",
    "stranica": 334,
    "zapreka": null,
@@ -19846,7 +19083,7 @@
   },
   {
    "id": "jp-shakai-koso-daigakuin-daigaku-sve",
-   "naziv": "Shakai Koso Daigakuin Daigaku",
+   "naziv": "社会構想大学院大学",
    "web": "https://www.socialdesign.ac.jp/",
    "stranica": 2,
    "zapreka": null,

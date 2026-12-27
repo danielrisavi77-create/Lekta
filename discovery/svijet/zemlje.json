@@ -70,5 +70,41 @@
    "ćirilica"
   ],
   "ustanove": null
+ },
+ {
+  "kod": "IN",
+  "naziv": "Indija",
+  "jezici": [
+   "en",
+   "hi"
+  ],
+  "pisma": [
+   "latinica"
+  ],
+  "ustanove": null
+ },
+ {
+  "kod": "JP",
+  "naziv": "Japan",
+  "jezici": [
+   "ja",
+   "en"
+  ],
+  "pisma": [
+   "japansko"
+  ],
+  "ustanove": null
+ },
+ {
+  "kod": "PT",
+  "naziv": "Portugal",
+  "jezici": [
+   "pt",
+   "en"
+  ],
+  "pisma": [
+   "latinica"
+  ],
+  "ustanove": null
  }
 ]

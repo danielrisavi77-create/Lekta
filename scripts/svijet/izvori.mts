@@ -11,6 +11,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { DOMParser } from '@xmldom/xmldom';
 import { extractText, getDocumentProxy } from 'unpdf';
+import { TABLICE_ZNAKOVA } from '../source-watch/read.mjs';
 import { htmlText } from '../../src/programs/upisnik-evidence-snapshots';
 import { readZip } from '../../src/repair/zip-codec';
 
@@ -54,7 +55,7 @@ const WordExtractor = createRequire(import.meta.url)('word-extractor') as new ()
 /** Tekst po cjelinama: stranice PDF-a, odnosno neprazni odlomci Worda (brojeni od 1). */
 export async function cjeline(bytes: Uint8Array, vrsta: Vrsta): Promise<string[]> {
   if (vrsta === 'pdf') {
-    const { text } = await extractText(await getDocumentProxy(new Uint8Array(bytes)), { mergePages: false });
+    const { text } = await extractText(await getDocumentProxy(new Uint8Array(bytes), { cMapUrl: TABLICE_ZNAKOVA }), { mergePages: false });
     return text;
   }
   if (vrsta === 'html') return htmlText(new TextDecoder().decode(bytes)).split(/\n+/).map((r) => r.trim()).filter(Boolean);
@@ -169,6 +170,30 @@ const KORIJENI: Record<string, RegExp> = {
   'specijalistički': /speci?j?alisti[čc]k|strokovn\p{L}* izpopolnjevanj|специјалистичк/gu,
   'doktorski': /doktor|disert|доктор|дисерт|\bphd\b|dissert/g,
 };
+/**
+ * Rijeci koje u jednoj zemlji znace drugo: "dissertation" je u Indiji i Portugalu rad na magisteriju, a drugdje doktorat.
+ * Zemlja koje ovdje nema cita se po zajednickim korijenima.
+ */
+const PO_ZEMLJI: Record<string, Record<string, RegExp>> = {
+  in: {
+    'seminarski': /seminar|term paper/g,
+    'završni': /bachelor|undergraduate|\bug\b|\bb\.? ?(?:tech|sc|a|com|e|arch|b\.?a)\b|\bballb\b|\bbsw|dissert|project (?:report|work)/g,
+    'magistarski': /master|post ?-?graduate|\bpg\b|\bm\.? ?(?:tech|phil|sc|scn|a|com|e|pharm(?:acy)?|b\.?a|d|s|pt)\b|\bpgdm\b|dissert|thesis/g,
+    'doktorski': /\bph\.? ?d\b|doctor|thesis/g,
+  },
+  jp: {
+    'seminarski': /期末レポート|term paper|seminar paper/g,
+    'završni': /卒業(?:論文|研究|制作)|卒論|学士|bachelor|undergraduate/g,
+    'magistarski': /修士|学位論文|博士前期|課題研究|master/g,
+    'doktorski': /博士(?!前期)|学位論文|doctor(?!s )/g,
+  },
+  pt: {
+    'seminarski': /trabalhos? (?:acad[eé]mic|escrit|curricular)|semin[aá]ri/g,
+    'završni': /licenciatura|monografia|trabalhos? (?:acad[eé]mic|de fim|final)/g,
+    'magistarski': /mestrado|mestre|disserta|master|trabalhos? acad[eé]mic/g,
+    'doktorski': /doutor|\bph\.? ?d\b|\bteses?\b/g,
+  },
+};
 /** Kratice studija u imenu srpskih dokumenata: osnovne, master i specijalisticke studije. */
 const KRATICE: Record<string, RegExp> = { 'završni': /\boas\b/, 'magistarski': /\bmas\b/, 'specijalistički': /\bsas\b/ };
 /** Skupni slovenski nazivi u imenu dokumenta: vrijedi za svaku od tih vrsta koju tekst i spominje. */
@@ -185,10 +210,10 @@ const UREDJUJE = 10;
  * Odnosi li se dokument na tu vrstu rada: vrsta stoji u imenu datoteke ili je tekst sustavno spominje.
  * Citat iz upute za seminar ne dokazuje pravilo za doktorat, ni kad je ista vrijednost popisana za oba.
  */
-export function pokrivaVrstu(vrsta: string, url: string, dijelovi: readonly string[]): boolean {
+export function pokrivaVrstu(vrsta: string, url: string, dijelovi: readonly string[], zemlja = ''): boolean {
   const ime = decodeURIComponent(url).split('/').slice(-2).join(' ').toLowerCase().replace(/[^\p{L}\d]+/gu, ' ');
   const tekst = dijelovi.join(' ').toLowerCase();
-  const spomeni = Object.entries(KORIJENI).map(([v, re]) => ({ v, uImenu: (ime.match(re) ?? []).length > 0 || Boolean(KRATICE[v]?.test(ime)), n: (tekst.match(re) ?? []).length }));
+  const spomeni = Object.entries(PO_ZEMLJI[zemlja] ?? KORIJENI).map(([v, re]) => ({ v, uImenu: (ime.match(re) ?? []).length > 0 || Boolean(KRATICE[v]?.test(ime)), n: (tekst.match(re) ?? []).length }));
   const skupno = (v: string): boolean => SKUPNI.some(([re, vrijedi]) => re.test(ime) && vrijedi(v));
   const uredjuje = spomeni.filter((s) => s.uImenu || s.n >= UREDJUJE || (s.n > 0 && skupno(s.v))
     || (s.v === 'magistarski' && ZAVRSNI_NA_MASTERU.test(tekst)));

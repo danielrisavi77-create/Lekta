@@ -1,0 +1,117 @@
+FORMAT FOR PREPARATION OF PROJECT REPORT
+1. ARRANGEMENT OF CONTENTS:
+The sequence in which the report material should be arranged and bound should be as follows:
+1. Cover Page & Title Page 2. Certificate 3. Abstract
+4. Table of contents 5. List of Tables 6. List of Figures
+7. List of Symbols, Abbreviations and Nomenclature 8. Chapters
+9. Appendices 10. References
+2. PAGE DIMENSION AND BINDING SPECIFICATIONS:
+The dimension of the report should be in A4 size and spiral binding
+3. TYPING INSTRUCTION:
+Text colour : Black Font Style : Times New Roman
+Font Size : 12 Spacing between rows: 1.5
+The font size for main heading should be 14 (bold) and then sub-heads 12 (bold)
+4. TABLE, FIGURE AND FOOTNOTE:
+By the word Table, is meant tabulated numerical data in the body of the report as well as in the
+appendices. Tables should be self-contained and complement, not duplicate, information
+contained in the text. All other non-verbal materials used in the body of the report such as
+charts, graphs, maps, photograph and diagrams may be designated as Figures. The preferred
+resolution of the image is minimum 300 dpi.
+Footnotes: Footnotes should be brief, numbered and referred to in the text with consecutive,
+superscript Arabic numerals. Use footnotes only if absolutely necessary.
+5. PREPARATION FORMAT
+5.1 Cover Page & Title Page: See Appendix 1
+5.2 Certificate: Candidate’s declaration, Supervisor certificate and certificate of Examination
+shall be on same page as shown in Appendix 2
+5.3 Abstract: Abstract should be one-page synopsis of the Project report.
+5.4 Table of content: Table of content should be list of all material following it as well as any
+material which proceeds it.
+5.5 List of Tables: The list should use exactly the same captions as they appear above the
+tables in the text
+5.6 List of Figures: The list should use exactly the same captions as they appear below the
+figures in the text
+
+5.7 List of Symbols, Abbreviations and Nomenclature: Standard Symbols, Abbreviations and
+Nomenclature should be used.
+5.8 Chapters: The Chapter may be broadly divided into 3 parts (i) Introductory Chapter (ii)
+Chapters developing the main theme of the project work (iii) and Conclusion
+The main text will be divided into several chapters and each chapter may be further divided into
+several divisions and sub divisions.
+5.9 Appendices: Appendices are provided to give supplementary information, which is included
+in the main text may serve as distraction and cloud the central theme.
+Appendices should be numbered using Arabic numerals, e.g. Appendix 1, Appendix 2 etc.
+5.10. List of references: The listing of references should be typed 4 spacing below the heading
+“REFERENCES” in alphabetical order in single spacing left justified. The reference material
+should be listed in the alphabetical order of the first author. The name of the author/authors
+should be immediately followed by the year and other details. Book reference should be in italics
+(not within inverted commas). Reference from internet should show full address of the website
+link.
+Example :
+Prasad. V., Swami. M., Tambe. V., Kamate. F. & Bagade. S. (2016, May). Wind Op-erated Hand
+Pump. International Research Journal of Engineering and Technology, 3(5), 1433-1437. ISSN:
+2395-0072.
+Book:
+Mahadevan, K. & Reddy, K. B. (2013), Design Data Handbook for Mechanical Engineers (4th
+ed.), CBS Publishers and Distributors Pvt Ltd, ISBN: 978-81-239-2315-4.
+Internet Source:
+Energy use calculator, https://energyusecalculator.com/electricity_clotheswasher.htm
+
+Appendix 1
+A PROJECT REPORT ON
+(TOPIC)
+in partial fulfillment for the award of the degree
+of
+BACHELOR OF ENGINEERING
+in
+MECHANICAL ENGINEERING
+Submitted by
+(Name)
+JORHAT ENGINEERING COLLEGE
+JORHAT
+ASSAM SCIENCE AND TECHNOLOGY UNIVERSITY: GUWAHATI
+(YEAR OF SUBMISSION)
+
+Appendix 2
+CANDIDATES’ DECLARATION
+We hereby declare that the work which is being presented in this report entitled “TYPE THE
+TITLE OF YOUR PROJECT WORK” is an authentic record of our own work carried out during the
+period from ……….. to …………. under the supervision of ……………………………(Name of
+Supervisor) of Mechanical Engineering Department, Jorhat Engineering College, Jorhat -
+785007(Assam).
+The matter presented in this report has not been submitted for the award of any other degree of
+this or any other university.
+Name of Candidate 1 (Univ. Roll No.) Name of Candidate 2 (Univ. Roll No.)
+Name of Candidate 3 (Univ. Roll No.) Name of Candidate 4 (Univ. Roll No.)
+___________________________________________________________________________
+SUPERVISOR’S CERTIFICATE
+This is certified that the above statement made by the candidates is true to the best of my knowledge.
+Date:
+Place: Jorhat, Assam (Name of Supervisor)
+___________________________________________________________________________
+CERTIFICATE OF EXAMINATION
+The viva-voce examination of the above candidates of 7th / 8th semester B.E. Mechanical Engineering
+on their project has been held on ………………………… and found satisfactory.
+--------------------- ---------------------------- ----------------------
+Supervisor H.O.D. External Examiner
+
+Appendix 3
+CANDIDATES’ DECLARATION ON PLAGIARISM
+We hereby declare that the content of the work which is being presented in this report entitled “TYPE
+THE TITLE OF YOUR PROJECT WORK” has been checked by plagiarism software / website
+<type the name of the software / the full URL of the website here> , and the plagiarism index is found
+to be ....... % .”
+Date:
+Place:
+Signature of the Candidates
+<in increasing order of roll number>
+<full signature above your names>
+Name of Candidate 1
+(University Roll Number)
+Name of Candidate 2
+(University Roll Number)
+Name of candidate 3
+(University Roll Number)
+Name of candidate 4
+(University Roll Number)
+Signature of the Supervisor(s)
+Name of Supervisor

@@ -1,0 +1,1003 @@
+{
+ "zemlja": "pt",
+ "provjereno": "2026-12-27",
+ "provjerio": "agent, po izricitom nalogu vlasnika",
+ "nacin": "svaki citat usporeden sa svjeze preuzetim dokumentom, skenovi procitani lokalnim OCR-om",
+ "zapisi": [
+  {
+   "id": "pt-atlantico-business-school-sve",
+   "unos": "pt-atlantico-business-school-sve-1",
+   "ustanova": "Atlântico Business School",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "seminarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "Fonte: Arial, tamanho 12, espaçamento entre linhas 1,5"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Fonte: Arial, tamanho 12, espaçamento entre linhas 1,5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Fonte: Arial, tamanho 12, espaçamento entre linhas 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Margens: 2,5 cm em todos os lados"
+    }
+   },
+   "napomena": "Opća pravila za trabalhos académicos; dokument ne nabraja vrste.",
+   "dokumenti": [
+    "https://www.abs.pt/normas-e-formatacao-trabalhos-academicos/"
+   ]
+  },
+  {
+   "id": "pt-escola-superior-de-enfermagem-de-sao-jose-de-cluny-sve",
+   "unos": "pt-escola-superior-de-enfermagem-de-sao-jose-de-cluny-sve-1",
+   "ustanova": "Escola Superior de Enfermagem de São José de Cluny",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "seminarski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "O corpo do texto deverá ser redigido a tamanho 12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "O corpo do texto deverá ser redigido a tamanho 12, justificado, com espaçamento de 1,5 entre linhas"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2
+     },
+     "citat": "Esquerda 3,5 cm Direita 2 cm Superior e Inferior 2,5 cm"
+    }
+   },
+   "napomena": "Opća pravila za trabalhos académicos; dokument ne nabraja vrste. Times New Roman samo preporučen; margine zrcalne.",
+   "dokumenti": [
+    "http://qualidade.esesjcluny.pt/alfresco/d/d/workspace/SpacesStore/745ea6db-5851-4cfd-b881-a979509a4c6c/Elabora%c3%a7%c3%a3o%20de%20Trabalhos%20Acad%c3%a9micos%20-%20s%c3%adntese%20de%20orienta%c3%a7%c3%b5es.pdf%20Vers%c3%a3o%201.2"
+   ]
+  },
+  {
+   "id": "pt-escola-superior-de-enfermagem-s-francisco-das-misericordias-sve",
+   "unos": "pt-escola-superior-de-enfermagem-s-francisco-das-misericordias-sve-1",
+   "ustanova": "Escola Superior de Enfermagem S. Francisco das Misericórdias",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski",
+    "seminarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Calibri"
+     ],
+     "citat": "A fonte institucional da ESESFM é a Calibri. Não é permitida a utilização de outras fontes tipográficas"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Texto corrido Calibri 12 pt, justificado, avanço"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Espaçamento entre linhas 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "Margem superior 2,5 cm Margem inferior 2,5 cm Margem esquerda 3 cm Margem direita 2,5 cm"
+    }
+   },
+   "napomena": "Vrijedi za sve studente bez obzira na ciklus studija.",
+   "dokumenti": [
+    "https://esesfm.pt/wp-content/uploads/2026/10/normas_elaboracao_trabalhos_academicos_ESESFM.pdf"
+   ]
+  },
+  {
+   "id": "pt-u-porto-fba",
+   "unos": "pt-u-porto-fba-1",
+   "ustanova": "Universidade do Porto",
+   "jedinica": "Faculty of Fine Arts",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Tamanho da Letra 12 pt"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 4,
+      "dolje": 3.5,
+      "lijevo": 3.5,
+      "desno": 2
+     },
+     "citat": "4 cm Margem superior 3,5 cm Margem inferior 3,5 cm Margem esquerda 2 cm Margem direita"
+    }
+   },
+   "napomena": "Prored izostavljen: piše \"Entrelinha 1,5 cm\".",
+   "dokumenti": [
+    "https://sdi.fba.up.pt/biblioteca/investigacao-apoio/estrutura/formatacao-do-trabalho-academico/"
+   ]
+  },
+  {
+   "id": "pt-u-porto-fpce",
+   "unos": "pt-u-porto-fpce-1",
+   "ustanova": "Universidade do Porto",
+   "jedinica": "Faculty of Psychology and Education Science",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Mestrado em Psicologia"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Times New Roman"
+     ],
+     "citat": "1.5 espaços de entrelinhamento e letra Arial ou Times New Roman de tamanho 12"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "1.5 espaços de entrelinhamento e letra Arial ou Times New Roman de tamanho 12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "1.5 espaços de entrelinhamento e letra Arial ou Times New Roman de tamanho 12"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "uma margem de 2.5 cm em todos os lados"
+    }
+   },
+   "dokumenti": [
+    "https://www.up.pt/fpceup/documents/316/Regulamento-MPSIC.pdf",
+    "https://www.up.pt/fpceup/documents/472/Normas_de_funcionamento_da_Dissertacao_do_MPSIC_v2026-04-08.pdf"
+   ]
+  },
+  {
+   "id": "pt-u-porto-fpce",
+   "unos": "pt-u-porto-fpce-3",
+   "ustanova": "Universidade do Porto",
+   "jedinica": "Faculty of Psychology and Education Science",
+   "vrste": [
+    "doktorski"
+   ],
+   "opseg": {
+    "odsjek": "Programa Doutoral em Psicologia"
+   },
+   "pravila": {
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "utilizando um entrelinhamento de espaço e meio"
+    }
+   },
+   "napomena": "Veličina 12 ili 13 i margine u rasponu izostavljene.",
+   "dokumenti": [
+    "https://www.up.pt/fpceup/documents/325/Orientacoes-Tese-PDPSI.pdf"
+   ]
+  },
+  {
+   "id": "pt-u-porto-fpce",
+   "unos": "pt-u-porto-fpce-4",
+   "ustanova": "Universidade do Porto",
+   "jedinica": "Faculty of Psychology and Education Science",
+   "vrste": [
+    "doktorski"
+   ],
+   "opseg": {
+    "odsjek": "Programa Doutoral em Ciências da Educação"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "tamanho 12 (p. ex. Times New Roman), com um espaçamento entre linhas de espaço e meio"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "tamanho 12 (p. ex. Times New Roman), com um espaçamento entre linhas de espaço e meio"
+    }
+   },
+   "napomena": "Font samo kao primjer; margine u rasponu.",
+   "dokumenti": [
+    "https://www.up.pt/fpceup/documents/323/Orientacoes-Tese-PDCE.pdf"
+   ]
+  },
+  {
+   "id": "pt-u-porto-fpce",
+   "unos": "pt-u-porto-fpce-5",
+   "ustanova": "Universidade do Porto",
+   "jedinica": "Faculty of Psychology and Education Science",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Mestrado em Temas de Psicologia"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Times New Roman"
+     ],
+     "citat": "espaçamento de 1.5 entrelinhamento e letra Arial ou Times New Roman de tamanho 12"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "espaçamento de 1.5 entrelinhamento e letra Arial ou Times New Roman de tamanho 12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "espaçamento de 1.5 entrelinhamento e letra Arial ou Times New Roman de tamanho 12"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "uma margem de 2.5 cm em todos os lados"
+    }
+   },
+   "dokumenti": [
+    "https://www.up.pt/fpceup/documents/321/Orientacoes-Dissertacao-MTP.pdf"
+   ]
+  },
+  {
+   "id": "pt-u-porto-fpce",
+   "unos": "pt-u-porto-fpce-6",
+   "ustanova": "Universidade do Porto",
+   "jedinica": "Faculty of Psychology and Education Science",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Mestrado em Ciências da Educação"
+   },
+   "pravila": {
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "utilizando um entrelinhamento de espaço e meio"
+    }
+   },
+   "napomena": "Veličina 11 ili 12 i font kao primjer izostavljeni.",
+   "dokumenti": [
+    "https://www.up.pt/fpceup/documents/302/Orientacoes_para_a_elaboracao_da_Dissertacao_16abril2021.pdf"
+   ]
+  },
+  {
+   "id": "pt-instituto-politecnico-da-maia-sve",
+   "unos": "pt-instituto-politecnico-da-maia-sve-1",
+   "ustanova": "Instituto Politécnico da Maia",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "espaçamento 1,5 e com um tamanho de letra 12 pontos Times New Roman"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "espaçamento 1,5 e com um tamanho de letra 12 pontos Times New Roman"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "espaçamento 1,5 e com um tamanho de letra 12 pontos Times New Roman"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "tamanho das margens 2,5 cm em todos os lados"
+    }
+   },
+   "dokumenti": [
+    "https://www.ipmaia.pt/pt/viver/estudante-instituicao/normas-teses"
+   ]
+  },
+  {
+   "id": "pt-instituto-politecnico-da-maia-sve",
+   "unos": "pt-instituto-politecnico-da-maia-sve-2",
+   "ustanova": "Instituto Politécnico da Maia",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Mestrado em Condição Física no Desporto e Exercício"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Fonte: Times New Roman, tamanho 12pt, espaçamento entre linhas 1,5"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Fonte: Times New Roman, tamanho 12pt, espaçamento entre linhas 1,5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Fonte: Times New Roman, tamanho 12pt, espaçamento entre linhas 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "com margens de 2,5cm em todos os lados"
+    }
+   },
+   "dokumenti": [
+    "https://www.ipmaia.pt/pt/sobreoipmaia_/Documents/Regulamentos/Curso-Mestrado/CFDE/Regulamento%20da%20Disserta%C3%A7%C3%A3o%20do%20Curso%202%C2%BA%20ciclo%20Condi%C3%A7%C3%A3o%20F%C3%ADica%20no%20Desporto%20e%20Exercicio.pdf"
+   ],
+   "sken": true
+  },
+  {
+   "id": "pt-instituto-politecnico-de-coimbra-estesc",
+   "unos": "pt-instituto-politecnico-de-coimbra-estesc-1",
+   "ustanova": "Universidade Politécnica de Coimbra",
+   "jedinica": "ESTESC – Escola Superior de Tecnologia da Saúde de Coimbra",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Calibri",
+      "Arial"
+     ],
+     "citat": "Tipo de letra (fonte): Times New Roman, Calibri ou Arial"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "12 para o texto (introdução; corpo do trabalho; conclusões)"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Espaço entre linhas: 1,5 para o texto"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "3 cm para a margem interna (lado da lombada) e 2,5 cm para as restantes margens (superior, inferior e externa)"
+    }
+   },
+   "napomena": "Lijeva margina je unutarnja (uz hrbat), ispis obostran.",
+   "dokumenti": [
+    "https://www.estesc.ipc.pt/wp-content/uploads/2026/08/dissertacoes_relatorios_estagio_orientacoes.pdf"
+   ]
+  },
+  {
+   "id": "pt-instituto-politecnico-de-lisboa-estc",
+   "unos": "pt-instituto-politecnico-de-lisboa-estc-1",
+   "ustanova": "Universidade Politécnica de Lisboa",
+   "jedinica": "Escola Superior de Teatro e Cinema",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Tipo de letra/fonte - Times New Roman; b) Tamanho 12; c) Espaçamento entre linhas - 1,5 linhas"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Tipo de letra/fonte - Times New Roman; b) Tamanho 12; c) Espaçamento entre linhas - 1,5 linhas"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Tipo de letra/fonte - Times New Roman; b) Tamanho 12; c) Espaçamento entre linhas - 1,5 linhas"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Topo - 2,5 cm. Base - 2,5 cm. Esquerda - 2,5 cm. Direita - 2,5 cm."
+    }
+   },
+   "dokumenti": [
+    "https://www.estc.upl.pt/sites/default/files/2021-05/guia_trabalho_academico_ESTC_2021.pdf"
+   ]
+  },
+  {
+   "id": "pt-instituto-politecnico-de-lisboa-iscal",
+   "unos": "pt-instituto-politecnico-de-lisboa-iscal-1",
+   "ustanova": "Universidade Politécnica de Lisboa",
+   "jedinica": "Instituto Superior de Contabilidade e Administração de Lisboa",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Garamond",
+      "Arial"
+     ],
+     "citat": "Times New Roman, tamanho 12 • Garamond, tamanho 12 • Arial, tamanho 11"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "O espaçamento entre linhas deverá ser de 1,5 linha no corpo da dissertação"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "As margens deverão ser de 2,5 cm em cima, em baixo e à direita; e de 3 cm à esquerda"
+    }
+   },
+   "napomena": "Veličina ovisi o fontu (Times New Roman i Garamond 12, Arial 11), izostavljena.",
+   "dokumenti": [
+    "https://www.iscal.upl.pt/images/documentos/manual_dissertacoes_trabalhos_academicos.pdf"
+   ]
+  },
+  {
+   "id": "pt-instituto-superior-de-administracao-e-gestao-sve",
+   "unos": "pt-instituto-superior-de-administracao-e-gestao-sve-1",
+   "ustanova": "Instituto Superior de Administração e Gestão",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski",
+    "seminarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "TEXTO GERAL DO DOCUMENTO Caixa baixa (minúsculas) Arial 11 pt 1,5 linhas"
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "TEXTO GERAL DO DOCUMENTO Caixa baixa (minúsculas) Arial 11 pt 1,5 linhas"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "TEXTO GERAL DO DOCUMENTO Caixa baixa (minúsculas) Arial 11 pt 1,5 linhas"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "MARGENS Superior e Inferior 2,5cm, e Direita e Esquerda: 3cm."
+    }
+   },
+   "dokumenti": [
+    "https://www.isag.pt/storage/files/normas-para-a-elaboracao-de-trabalhos-academicos-e-cientificos.pdf"
+   ]
+  },
+  {
+   "id": "pt-instituto-superior-tecnico-sve",
+   "unos": "pt-instituto-superior-tecnico-sve-1",
+   "ustanova": "Instituto Superior Técnico",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 10,
+     "citat": "tamanho de letra: 10 pontos"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "espaçamento a 1,5 linhas"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "margens: 2,5 centímetros nos quatro lados"
+    }
+   },
+   "napomena": "Vodič za 2013/2014. Font izostavljen: \"Arial (ou semelhante)\".",
+   "dokumenti": [
+    "http://graduacao.tecnico.ulisboa.pt/files/sites/54/guia-preparacao-dissertacao-13_14_2.pdf"
+   ]
+  },
+  {
+   "id": "pt-isla-instituto-politecnico-de-gestao-e-tecnologia-sve",
+   "unos": "pt-isla-instituto-politecnico-de-gestao-e-tecnologia-sve-1",
+   "ustanova": "ISLA - Instituto Politécnico de Gestão e Tecnologia",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Tipo de Letra: \"Times New Roman\", 12 pontos."
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Tipo de Letra: \"Times New Roman\", 12 pontos."
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "espaçamento entre linhas: 1,5 linhas"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "superior: 2,5 cm; inferior: 2,5 cm; esquerda: 3,0 cm; direita: 3,0 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.islagaia.pt/ficheiros/documentacao-institucional/Diversos/Template%20para%20os%20trabalhos%20finais%20dos%20Mestrados%20Dissertacoes%20ou%20Projetos%20Aplicados%20ou%20Relatorios%20de%20Estagio.docx"
+   ]
+  },
+  {
+   "id": "pt-isla-sve",
+   "unos": "pt-isla-sve-1",
+   "ustanova": "ISLA Santarém - Instituto Politécnico",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "O tipo de letra deve ser Times New Roman e com 12 pontos de tamanho"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "O tipo de letra deve ser Times New Roman e com 12 pontos de tamanho"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "O espaço entre linhas deve ser de 1,5 linhas"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 2,
+      "lijevo": 3,
+      "desno": 2
+     },
+     "citat": "Superior 3 cm; Inferior 2 cm; Direita 2 cm; e Esquerda 3 cm"
+    }
+   },
+   "napomena": "ISLA Santarém.",
+   "dokumenti": [
+    "https://www.islasantarem.pt/ficheiros/desp20_2026_REGULAMENTO%20DE%20RELATORIOS%20DISSERTACAO%20PROJETO%20E%20ESTAGIO_atualizado1_signed.pdf"
+   ]
+  },
+  {
+   "id": "pt-universidade-de-lisboa-faculdade-de-medicina",
+   "unos": "pt-universidade-de-lisboa-faculdade-de-medicina-1",
+   "ustanova": "Universidade de Lisboa",
+   "jedinica": "Faculdade de Medicina",
+   "vrste": [
+    "doktorski"
+   ],
+   "opseg": {
+    "odsjek": "Programa Doutoral (PhD CAML)"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "O texto deverá ser escrito com letra de fonte igual, tamanho 12"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "As margens superior e inferior terão 2,5 cm. A margem esquerda terá 3 cm e a direita 2,5 cm."
+    }
+   },
+   "dokumenti": [
+    "https://www.medicina.ulisboa.pt/wp-content/uploads/2026/11/GuiaDoutorando_PhD-CAML.pdf"
+   ]
+  },
+  {
+   "id": "pt-universidade-aberta-sve",
+   "unos": "pt-universidade-aberta-sve-1",
+   "ustanova": "Universidade Aberta",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski",
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Calibri",
+      "Times New Roman"
+     ],
+     "citat": "no corpo do texto: Arial 12, Calibri 12, Times New Roman 12"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "no corpo do texto: Arial 12, Calibri 12, Times New Roman 12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "No corpo do texto deve utilizar-se um espaçamento entre linhas de 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3.5,
+      "desno": 2
+     },
+     "citat": "Margem superior e margem inferior: 3 cm Margem direita: 2 cm Margem esquerda (lado da encadernação): 3, 5 cm"
+    }
+   },
+   "napomena": "Starija inačica; iste vrijednosti kao dokument iz 2022.",
+   "dokumenti": [
+    "https://portal.uab.pt/wp-content/uploads/2018/02/Normas_TesesDissertacoes.pdf",
+    "https://portal.uab.pt/dsd/wp-content/uploads/sites/19/2022/02/Normas-Teses-Dissertacoes_2022.pdf"
+   ]
+  },
+  {
+   "id": "pt-universidade-catolica-portuguesa-fd",
+   "unos": "pt-universidade-catolica-portuguesa-fd-1",
+   "ustanova": "Universidade Católica Portuguesa",
+   "jedinica": "Católica | Lisbon School of Law",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Master of Transnational Law"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "escrita em Times New Roman, tamanho 12, com espaçamento de 1,5 e margens de 2,5 cm"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "escrita em Times New Roman, tamanho 12, com espaçamento de 1,5 e margens de 2,5 cm"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "escrita em Times New Roman, tamanho 12, com espaçamento de 1,5 e margens de 2,5 cm"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "escrita em Times New Roman, tamanho 12, com espaçamento de 1,5 e margens de 2,5 cm"
+    }
+   },
+   "dokumenti": [
+    "https://fd.lisboa.ucp.pt/pt-pt/asset/10656/file"
+   ]
+  },
+  {
+   "id": "pt-universidade-de-lisboa-faculdade-de-medicina-veterinaria",
+   "unos": "pt-universidade-de-lisboa-faculdade-de-medicina-veterinaria-1",
+   "ustanova": "Universidade de Lisboa",
+   "jedinica": "Faculdade de Medicina Veterinária",
+   "vrste": [
+    "magistarski",
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "O texto deve utilizar a fonte ARIAL 11 e o espaçamento entre linhas deverá ser de 1,5 linhas"
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "O texto deve utilizar a fonte ARIAL 11 e o espaçamento entre linhas deverá ser de 1,5 linhas"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "O texto deve utilizar a fonte ARIAL 11 e o espaçamento entre linhas deverá ser de 1,5 linhas"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "com margens de 2,5 cm"
+    }
+   },
+   "dokumenti": [
+    "https://biblioteca.fmv.ulisboa.pt/documentos/outros-documentos/4-normas-de-formata%C3%A7%C3%A3o-e-de-reda%C3%A7%C3%A3o-de-teses-de-doutoramento-e-de-disserta%C3%A7%C3%B5es-de-mestrado-da-fmv-ulisboa/file"
+   ]
+  },
+  {
+   "id": "pt-universidade-do-algarve-fmcb",
+   "unos": "pt-universidade-do-algarve-fmcb-1",
+   "ustanova": "Universidade do Algarve",
+   "jedinica": "Faculdade de Medicina e Ciências Biomédicas",
+   "vrste": [
+    "doktorski"
+   ],
+   "opseg": {
+    "odsjek": "Programa de Doutoramento em Cancro (Programa Internacional)"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "fonte “Arial” ou equivalente, tipo 12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "espaçamento entre linhas de 1,5 no corpo do texto"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "As margens (superior, inferior e laterais) a observar são, em todas as páginas, de pelo menos 2,5 cm",
+     "preporuka": true
+    }
+   },
+   "napomena": "Margine su najmanje vrijednosti. Font izostavljen: \"Arial\" ou equivalente.",
+   "dokumenti": [
+    "https://fmcb.ualg.pt/sites/default/files/inline-files/0010600114.pdf"
+   ]
+  },
+  {
+   "id": "pt-universidade-do-minho-psi",
+   "unos": "pt-universidade-do-minho-psi-1",
+   "ustanova": "Universidade do Minho",
+   "jedinica": "Escola de Psicologia",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "NewsGotT"
+     ],
+     "citat": "Tipo de letra: NewsgotT (tamanho 12)"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Tipo de letra: NewsgotT (tamanho 12)"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Espaçamento: Espaço e meio"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Margens: 2,5 cm em todos os lados"
+    }
+   },
+   "dokumenti": [
+    "https://www.psi.uminho.pt/pt/ensino/1-ciclo/mestrado.integrado/Documents/Crit%C3%A9rios_avalia%C3%A7%C3%A3o_Disserta%C3%A7%C3%A3o_Estudantes.pdf"
+   ]
+  },
+  {
+   "id": "pt-universidade-do-minho-eng",
+   "unos": "pt-universidade-do-minho-eng-1",
+   "ustanova": "Universidade do Minho",
+   "jedinica": "Escola de Engenharia",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "NewsGotT"
+     ],
+     "citat": "usando a fonte NewsGotT (esta fonte deve ser instalada no PC) e uma dimensão de 12, para a letra do texto"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "usando a fonte NewsGotT (esta fonte deve ser instalada no PC) e uma dimensão de 12, para a letra do texto"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "O espaçamento entre linhas deve ser de 1.5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "com margens de 2,5cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.dps.uminho.pt/wp-content/uploads/2026/07/Template_Dissertacao_update-2026-_versao-2.docx",
+    "https://www.dps.uminho.pt/wp-content/uploads/2026/04/Template_Dissertacao_update-2026.docx"
+   ]
+  },
+  {
+   "id": "pt-universidade-lusofona-sve",
+   "unos": "pt-universidade-lusofona-sve-1",
+   "ustanova": "Universidade Lusófona",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski",
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Arial"
+     ],
+     "citat": "O texto deverá ser apresentado em fonte Times New Roman, tamanho 12, ou Arial, tamanho 11"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "O espaçamento entre linhas deverá ser de 1,5 e o texto alinhado"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.8,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 2
+     },
+     "citat": "Lado da lombada: Margem de 3cm. Lado direito: Margem de 2cm Superior: Margem de 2,8cm Inferior: Margem de 2,5cm"
+    }
+   },
+   "napomena": "Veličina ovisi o fontu (Times New Roman 12, Arial 11), izostavljena.",
+   "dokumenti": [
+    "https://www.ulusofona.pt/media/normas-para-elaboracao-e-apresentacao-de-dissertacoes-e-teses.pdf"
+   ]
+  },
+  {
+   "id": "pt-universidade-lusofona-sve",
+   "unos": "pt-universidade-lusofona-sve-2",
+   "ustanova": "Universidade Lusófona",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski",
+    "doktorski"
+   ],
+   "pravila": {
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "O espaçamento entre linhas deverá ser de 1,5 e o texto alinhado"
+    },
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Arial"
+     ],
+     "citat": "O texto deverá ser apresentado em fonte Times New Roman, tamanho 12, ou Arial, tamanho 11"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.8,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 2
+     },
+     "citat": "Lado da lombada: Margem de 3cm. Lado direito: Margem de 2cm Superior: Margem de 2,8cm Inferior: Margem de 2,5cm"
+    }
+   },
+   "napomena": "Veličina ovisi o fontu (Times New Roman 12, Arial 11), izostavljena. Despacho 30/2014, stariji od normi iz 2023. (iste vrijednosti).",
+   "dokumenti": [
+    "https://informatica.ulusofona.pt/wp-content/uploads/sites/57/2018/05/30_2014_homolocao_normas_elaboracao_teses_dissertacoes.pdf",
+    "https://informatica.ulusofona.pt/wp-content/uploads/sites/57/2024/03/ULusofona_template_Tese.docx"
+   ]
+  },
+  {
+   "id": "pt-universidade-portucalense-sve",
+   "unos": "pt-universidade-portucalense-sve-1",
+   "ustanova": "Universidade Portucalense",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski",
+    "doktorski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "o tamanho da letra deve ser 11 no corpo do texto"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "superior - 3 cm; inferior - 3 cm; esquerda - 3,5 cm; direita - 2,5 cm"
+    }
+   },
+   "napomena": "Arial samo preporučen. Prored je točno 18 pt pa je izostavljen.",
+   "dokumenti": [
+    "https://www.upt.pt/wp-content/uploads/2022/03/NORMAS_UPT_formatacao_dissertacoes_teses-011.3_AssDig.pdf"
+   ]
+  }
+ ]
+}

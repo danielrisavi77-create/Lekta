@@ -1,0 +1,1772 @@
+{
+ "zemlja": "jp",
+ "provjereno": "2026-12-27",
+ "provjerio": "agent, po izricitom nalogu vlasnika",
+ "nacin": "svaki citat usporeden sa svjeze preuzetim dokumentom, skenovi procitani lokalnim OCR-om",
+ "zapisi": [
+  {
+   "id": "jp-aichi-gakuin-university-phar",
+   "unos": "jp-aichi-gakuin-university-phar-1",
+   "ustanova": "愛知学院大学",
+   "jedinica": "薬学研究科",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "MS Mincho"
+     ],
+     "citat": "日本語はMS 明朝,アルファベットはTimes New Roman",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "(4)フォントは12 ポイントとし"
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "行間は、1とする"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "上下3 cm、左右3 cmのマージンをとること"
+    }
+   },
+   "napomena": "Latinica Times New Roman, grcka slova Symbol.",
+   "dokumenti": [
+    "https://www.phar.agu.ac.jp/graduate_school/files/judgment_and_completion/06.pdf"
+   ]
+  },
+  {
+   "id": "jp-biwako-seikei-sport-college-sve",
+   "unos": "jp-biwako-seikei-sport-college-sve-1",
+   "ustanova": "びわこ成蹊スポーツ大学",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "MS Mincho"
+     ],
+     "citat": "字体は MS 明朝、大きさは 11 ポイントを原則とする",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "字体は MS 明朝、大きさは 11 ポイントを原則とする"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "余白は、上下および左を 30mm、右を 25mm以上とする",
+     "preporuka": true
+    }
+   },
+   "napomena": "Font i velicina \"u nacelu\"; desna margina najmanje 2,5 cm; engleski Times New Roman. Isto vrijedi za 特定課題研究報告書.",
+   "dokumenti": [
+    "https://biwako-seikei.jp/department/g_overview/pdf/guide_2026_daigakuin.pdf"
+   ]
+  },
+  {
+   "id": "jp-chubu-university-www3",
+   "unos": "jp-chubu-university-www3-1",
+   "ustanova": "中部大学",
+   "jedinica": "国際関係学部",
+   "vrste": [
+    "završni"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "本文の文字の大きさは 10.5 ポイントを標準とする"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 4,
+      "dolje": 3,
+      "lijevo": 4,
+      "desno": 2
+     },
+     "citat": "上 40mm、下 30mm、左 40mm、右 20mm"
+    }
+   },
+   "napomena": "Velicina je \"standard\".",
+   "dokumenti": [
+    "https://portal.chubu.ac.jp/dept/wp-content/uploads/sites/2/2026/06/international-thesis-format-2026-01.pdf"
+   ]
+  },
+  {
+   "id": "jp-doshisha-university-fd5da1e",
+   "unos": "jp-doshisha-university-fd5da1e-1",
+   "ustanova": "同志社大学",
+   "jedinica": "心理学部",
+   "vrste": [
+    "završni"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "明朝"
+     ],
+     "citat": "本文のフォントは明朝体とする",
+     "preporuka": true
+    }
+   },
+   "napomena": "Velicina je raspon 10,5 do 12, desna margina za japanski raspon 15 do 20 mm. Rad na engleskom: gore, dolje i lijevo 30 mm, desno 20 mm.",
+   "dokumenti": [
+    "https://psych.doshisha.ac.jp/admin/wp-content/uploads/2026/03/2026_graduation_thesis_guidelines.pdf"
+   ]
+  },
+  {
+   "id": "jp-doshisha-university-fce98ee",
+   "unos": "jp-doshisha-university-fce98ee-1",
+   "ustanova": "同志社大学",
+   "jedinica": "法学研究科",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "A4判(横書き)10.5ポイント 片面印刷"
+    }
+   },
+   "napomena": "Rad na engleskom: 12 pt Times New Roman.",
+   "dokumenti": [
+    "https://law.doshisha.ac.jp/law/research/masteroutline.html"
+   ]
+  },
+  {
+   "id": "jp-doshisha-university-f1144f3",
+   "unos": "jp-doshisha-university-f1144f3-1",
+   "ustanova": "同志社大学",
+   "jedinica": "神学部",
+   "vrste": [
+    "završni"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "MS Mincho"
+     ],
+     "citat": "フォント:MS明朝、日本語文中の外国語表記については",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "フォントサイズは10.5とする"
+    }
+   },
+   "napomena": "Strane rijeci Century ili Times New Roman. Ista pravila za proljetni i jesenski rok.",
+   "dokumenti": [
+    "https://theo.doshisha.ac.jp/files/sinjm/page/harugakkisotsuron2026.pdf"
+   ]
+  },
+  {
+   "id": "jp-fukuoka-institute-of-technology-sve",
+   "unos": "jp-fukuoka-institute-of-technology-sve-1",
+   "ustanova": "福岡工業大学",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "文字フォントは原則として標準サイズ(10.5Pt)とする"
+    }
+   },
+   "napomena": "Velicina \"u nacelu\"; margine su raspon 2 do 3 cm.",
+   "dokumenti": [
+    "https://www.grd.fit.ac.jp/zaigaku/gakui/syushi_tyuui"
+   ]
+  },
+  {
+   "id": "jp-fukuoka-institute-of-technology-sve",
+   "unos": "jp-fukuoka-institute-of-technology-sve-2",
+   "ustanova": "福岡工業大学",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "文字フォントは原則として標準サイズ(10.5Pt)とする"
+    }
+   },
+   "napomena": "Velicina \"u nacelu\"; margine su raspon 2 do 3 cm.",
+   "dokumenti": [
+    "https://www.grd.fit.ac.jp/zaigaku/gakui/hakushi_tyuui"
+   ]
+  },
+  {
+   "id": "jp-graduate-school-of-health-care-sciences-jikei-institute-sve",
+   "unos": "jp-graduate-school-of-health-care-sciences-jikei-institute-sve-1",
+   "ustanova": "滋慶医療科学大学院大学",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "明朝"
+     ],
+     "citat": "修士学位論文の文字フォントは、日本語の場合は明朝体、10.5 ポイントとし",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "修士学位論文の文字フォントは、日本語の場合は明朝体、10.5 ポイントとし"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "修士学位論文は、上下左右 2.5cmの余白を取り"
+    }
+   },
+   "napomena": "Rad na engleskom: Times New Roman 10,5 pt, dvostruki prored.",
+   "dokumenti": [
+    "https://graduate.juhs.ac.jp/wpapp/wp-content/uploads/2021/04/%E8%AB%96%E6%96%87%E4%BD%9C%E6%88%90%E8%A6%81%E7%B6%B1.pdf"
+   ]
+  },
+  {
+   "id": "jp-health-sciences-university-of-hokkaido-f3ae2a2",
+   "unos": "jp-health-sciences-university-of-hokkaido-f3ae2a2-1",
+   "ustanova": "北海道医療大学",
+   "jedinica": "リハビリテーション科学研究科",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "MS Mincho"
+     ],
+     "citat": "日本語(MS 明朝),英数字(Times)標準,10.5 ポイント",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "日本語(MS 明朝),英数字(Times)標準,10.5 ポイント"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "余白 上下左右 30 mm"
+    }
+   },
+   "napomena": "Latinica i brojke Times.",
+   "dokumenti": [
+    "https://www.hoku-iryo-u.ac.jp/assets/pdf/for/student/syllabus/fy2026/in_rehabili/in_rehabili09.pdf"
+   ]
+  },
+  {
+   "id": "jp-health-sciences-university-of-hokkaido-f3ae2a2",
+   "unos": "jp-health-sciences-university-of-hokkaido-f3ae2a2-2",
+   "ustanova": "北海道医療大学",
+   "jedinica": "リハビリテーション科学研究科",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "MS Mincho"
+     ],
+     "citat": "日本語(MS 明朝),英数字(Times)標準,10.5 ポイント",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "日本語(MS 明朝),英数字(Times)標準,10.5 ポイント"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "余白 上下左右 30 mm"
+    }
+   },
+   "napomena": "Latinica i brojke Times.",
+   "dokumenti": [
+    "https://www.hoku-iryo-u.ac.jp/assets/pdf/for/student/syllabus/fy2026/in_rehabili/in_rehabili07.pdf"
+   ]
+  },
+  {
+   "id": "jp-hiroshima-bunkyo-university-sve",
+   "unos": "jp-hiroshima-bunkyo-university-sve-1",
+   "ustanova": "広島文教大学",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "明朝"
+     ],
+     "citat": "明朝体活字で1ページ文字数を 34 字×30 行=1,020 字とする",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "余白設定は上下左右とも 30mm とする"
+    }
+   },
+   "napomena": "Smjernica iz 2011.",
+   "dokumenti": [
+    "https://www.h-bunkyo.ac.jp/university/wp-content/themes/bunkyo/assets/img/about/airing/%E4%BF%AE%E5%A3%AB%E8%AB%96%E6%96%87%E5%9F%B7%E7%AD%86%E3%82%AC%E3%82%A4%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3.pdf?v=202601030"
+   ]
+  },
+  {
+   "id": "jp-ibaraki-university-gse",
+   "unos": "jp-ibaraki-university-gse-1",
+   "ustanova": "茨城大学",
+   "jedinica": "理工学研究科",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "博士前期課程（量子線科学専攻・機械システム工学専攻・電気電子システム工学専攻・情報工学専攻・都市システム工学専攻）"
+   },
+   "pravila": {
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 2,
+      "desno": 2
+     },
+     "citat": "上・下・左・右に余白(各20mm)を設ける"
+    }
+   },
+   "napomena": "Upute za 2021.",
+   "dokumenti": [
+    "https://www.gse.ibaraki.ac.jp/common/2021/03/2021_guidance04.pdf"
+   ]
+  },
+  {
+   "id": "jp-international-university-of-japan-graduate-school-of-international-relatio",
+   "unos": "jp-international-university-of-japan-graduate-school-of-international-relatio-1",
+   "ustanova": "国際大学",
+   "jedinica": "Graduate School of International Relations",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "prored": {
+     "vrijednost": 2,
+     "citat": "The body of the thesis must be double spaced"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 4,
+      "dolje": 2.5,
+      "lijevo": 4,
+      "desno": 2.5
+     },
+     "citat": "A margin of AT LEAST 4.0 cm MUST be left at the top and left side of each page and a margin of AT LEAST 2.5 cm on the right and bottom",
+     "preporuka": true
+    }
+   },
+   "napomena": "Rad na engleskom; margine su najmanje vrijednosti; velicina 10, 11 ili 12.",
+   "dokumenti": [
+    "https://www.iuj.ac.jp/assets/img/Thesis%20Research%20Report%20Guidelines.pdf"
+   ]
+  },
+  {
+   "id": "jp-international-university-of-japan-graduate-school-of-international-managem",
+   "unos": "jp-international-university-of-japan-graduate-school-of-international-managem-1",
+   "ustanova": "国際大学",
+   "jedinica": "Graduate School of International Management",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "prored": {
+     "vrijednost": 2,
+     "citat": "The body of the research paper must be double spaced"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 4,
+      "desno": 2.5
+     },
+     "citat": "Left: 4.0 cm  Top: 2.5 cm  Right: 2.5 cm  Bottom: 2.5 cm"
+    }
+   },
+   "napomena": "Rad na engleskom; Times New Roman 12 ili Arial 10 samo je preporuka.",
+   "dokumenti": [
+    "https://www.iuj.ac.jp/assets/img/ResearchReport-Thesis_Research_Seminar_Guidelines_for_2526enrollees.pdf",
+    "https://www.iuj.ac.jp/assets/img/ResearchReport-Thesis_Advanced_Seminar_Guidelines_for_2526enrollees.pdf"
+   ]
+  },
+  {
+   "id": "jp-iwate-medical-university-fbe3b88",
+   "unos": "jp-iwate-medical-university-fbe3b88-1",
+   "ustanova": "岩手医科大学",
+   "jedinica": "薬学研究科",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "明朝"
+     ],
+     "citat": "日本語は「明朝体」、英字は「Times New Roman」、フォントサイズは 11 ポイントを基本として",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "日本語は「明朝体」、英字は「Times New Roman」、フォントサイズは 11 ポイントを基本として"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "余白:上 30mm、下 25mm、左右 30mm"
+    }
+   },
+   "napomena": "Font i velicina \"u osnovi\"; latinica Times New Roman.",
+   "dokumenti": [
+    "https://www.iwate-med.ac.jp/wp/wp-content/uploads/2026/09/dd6360cdd84b20ead7372d672a8680e2.pdf"
+   ]
+  },
+  {
+   "id": "jp-j-f-oberlin-university-sve",
+   "unos": "jp-j-f-oberlin-university-sve-1",
+   "ustanova": "桜美林大学",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "左 3cm、右 2.5 cm、上 3cm、下 3cm の余白を残す"
+    }
+   },
+   "napomena": "Prirucnik iz 2016., oznacen kao referentni; 10,5 pt samo uvjetno pa izostavljeno. Isto za 研究成果報告.",
+   "dokumenti": [
+    "https://www.obirin.ac.jp/campus_life/u1ta3s00000627zh-att/reg-2016.pdf"
+   ]
+  },
+  {
+   "id": "jp-japan-healthcare-university-f910cf0",
+   "unos": "jp-japan-healthcare-university-f910cf0-1",
+   "ustanova": "日本医療大学",
+   "jedinica": "保健医療学研究科",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "明朝"
+     ],
+     "citat": "10.5 ポイント/明朝体/左寄せ/40 文字×30 行",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "10.5 ポイント/明朝体/左寄せ/40 文字×30 行"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "マージン:上 25mm、下 25mm、右 25mm、左 25mm"
+    }
+   },
+   "dokumenti": [
+    "https://www.jhu.ac.jp/common/img/content/content_20260603_094149.pdf"
+   ]
+  },
+  {
+   "id": "jp-kagoshima-university-jgsvm",
+   "unos": "jp-kagoshima-university-jgsvm-1",
+   "ustanova": "鹿児島大学",
+   "jedinica": "共同獣医学研究科",
+   "vrste": [
+    "doktorski"
+   ],
+   "opseg": {
+    "odsjek": "論文博士（令和7年度以降入学生および資格審査申請者）"
+   },
+   "pravila": {
+    "prored": {
+     "vrijednost": 2,
+     "citat": "A4 判洋白紙にダブルスペースで印刷したもの"
+    }
+   },
+   "dokumenti": [
+    "http://jgsvm.vet.kagoshima-u.ac.jp/wpo/wp-content/uploads/2025/08/fn401-ronbun-tebiki-R7.pdf"
+   ]
+  },
+  {
+   "id": "jp-kagoshima-university-www3",
+   "unos": "jp-kagoshima-university-www3-1",
+   "ustanova": "鹿児島大学",
+   "jedinica": "医歯学総合研究科",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "医科学専攻（修士課程）"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "明朝"
+     ],
+     "citat": "本文の和文フォントは「明朝」、英文は「Times」",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3.5,
+      "dolje": 3.5,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "上下3.5 cm、左右3.0 cmの余白を設ける"
+    }
+   },
+   "napomena": "Dopusten i slican font; velicina za japanski raspon 10 do 10,5. Engleski: Times 12 pt, dvostruki prored.",
+   "dokumenti": [
+    "https://www2.kufm.kagoshima-u.ac.jp/wpo/wp-content/uploads/2026/11/%E2%98%85%E5%AD%A6%E4%BD%8D%E8%AB%96%E6%96%87%E9%96%A2%E4%BF%82%E8%AB%B8%E6%89%8B%E7%B6%9A%E3%80%90%E4%BF%AE%E5%A3%AB%E8%AB%96%E6%96%87%E3%80%91R8.11%E6%9C%88%E7%89%88.pdf"
+   ]
+  },
+  {
+   "id": "jp-kagoshima-university-f95f297",
+   "unos": "jp-kagoshima-university-f95f297-1",
+   "ustanova": "鹿児島大学",
+   "jedinica": "保健学研究科",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "明朝"
+     ],
+     "citat": "和文の活字は,10~10.5 ポイント,明朝体とし",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3.5,
+      "dolje": 3.5,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "上下 3.5 cm,左右 3.0 cmの余白 を設ける"
+    }
+   },
+   "napomena": "Velicina za japanski raspon 10 do 10,5. Engleski: Times 12 pt, dvostruki prored.",
+   "dokumenti": [
+    "https://www.kufm.kagoshima-u.ac.jp/~g-health/wpo/wp-content/uploads/2026/02/27_%E4%BF%AE%E5%A3%AB%E8%AB%96%E6%96%87%E4%BD%9C%E6%88%90%E8%A6%81%E9%A0%85.pdf"
+   ]
+  },
+  {
+   "id": "jp-kanagawa-university-of-human-services-f15889b",
+   "unos": "jp-kanagawa-university-of-human-services-f15889b-1",
+   "ustanova": "神奈川県立保健福祉大学",
+   "jedinica": "ヘルスイノベーション研究科",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "明朝"
+     ],
+     "citat": "明朝・標準・10.5 ポイント",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "明朝・標準・10.5 ポイント"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "余白 上 30 mm・下 30 mm・右 30 mm・左 30 mm"
+    }
+   },
+   "napomena": "Engleski je preporucen jezik: Times New Roman, dvostruki prored.",
+   "dokumenti": [
+    "https://www.kuhs.ac.jp/att/00239_26044_010.pdf"
+   ]
+  },
+  {
+   "id": "jp-kanagawa-university-of-human-services-f15889b",
+   "unos": "jp-kanagawa-university-of-human-services-f15889b-2",
+   "ustanova": "神奈川県立保健福祉大学",
+   "jedinica": "ヘルスイノベーション研究科",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "明朝"
+     ],
+     "citat": "明朝、標準、10.5 ポイント",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "明朝、標準、10.5 ポイント"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "余白 上 30 mm・下 30 mm・右 30 mm・左 30 mm"
+    }
+   },
+   "napomena": "Engleski: Times New Roman, dvostruki prored. Isto za 課題研究報告書.",
+   "dokumenti": [
+    "https://www.kuhs.ac.jp/att/00239_18081_010.pdf"
+   ]
+  },
+  {
+   "id": "jp-kanagawa-university-of-human-services-fac2b4d",
+   "unos": "jp-kanagawa-university-of-human-services-fac2b4d-1",
+   "ustanova": "神奈川県立保健福祉大学",
+   "jedinica": "保健福祉学研究科",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "明朝"
+     ],
+     "citat": "明朝・標準・10.5 ポイント",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "明朝・標準・10.5 ポイント"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "余白 上 30 mm・下 30 mm・右 30 mm・左 30 mm"
+    }
+   },
+   "napomena": "Engleski: dvostruki prored.",
+   "dokumenti": [
+    "https://www.kuhs.ac.jp/att/00239_03894_010.pdf"
+   ]
+  },
+  {
+   "id": "jp-kanagawa-university-of-human-services-fac2b4d",
+   "unos": "jp-kanagawa-university-of-human-services-fac2b4d-2",
+   "ustanova": "神奈川県立保健福祉大学",
+   "jedinica": "保健福祉学研究科",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "明朝"
+     ],
+     "citat": "明朝・標準・10.5 ポイント",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "明朝・標準・10.5 ポイント"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "余白 上 30 mm・下 30 mm・右 30 mm・左 30 mm"
+    }
+   },
+   "napomena": "Engleski: dvostruki prored.",
+   "dokumenti": [
+    "https://www.kuhs.ac.jp/att/00239_03885_010.pdf"
+   ]
+  },
+  {
+   "id": "jp-kanazawa-seiryo-university-ff49f7f",
+   "unos": "jp-kanazawa-seiryo-university-ff49f7f-1",
+   "ustanova": "金沢星稜大学",
+   "jedinica": "経済学部",
+   "vrste": [
+    "završni"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "明朝"
+     ],
+     "citat": "本文...10.5 ポイント明朝(なお、英数字は、10.5 ポイント Century)",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "本文...10.5 ポイント明朝(なお、英数字は、10.5 ポイント Century)"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "余白...上下 25mm、左右 25mm"
+    }
+   },
+   "napomena": "Dokument je Ekonomskog fakulteta 金沢星稜大学, a ne kratkog koledza iz id-a. Latinica i brojke Century.",
+   "dokumenti": [
+    "https://start.seiryo-u.ac.jp/download/ke199b0000000913-att/ke199b0000000a3n.pdf"
+   ]
+  },
+  {
+   "id": "jp-kobe-gakuin-university-kobegakuin-economics",
+   "unos": "jp-kobe-gakuin-university-kobegakuin-economics-1",
+   "ustanova": "神戸学院大学",
+   "jedinica": "経済学部",
+   "vrste": [
+    "završni"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "明朝"
+     ],
+     "citat": "フォントは明朝10.5ポイント程度",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "フォントは明朝10.5ポイント程度",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "上下30ミリ、右は25ミリ、左は35ミリ(綴じ代を含む)程度の余白",
+     "preporuka": true
+    }
+   },
+   "napomena": "Vrijednosti su \"oko\" (程度).",
+   "dokumenti": [
+    "https://kobegakuin-economics.jp/student/thesis.html"
+   ]
+  },
+  {
+   "id": "jp-kobe-university-web",
+   "unos": "jp-kobe-university-web-1",
+   "ustanova": "神戸大学",
+   "jedinica": "Graduate School of Intercultural Studies",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "A4 判,縦位置,横書き,40 字×30 行,10.5ポイント"
+    }
+   },
+   "napomena": "Ista velicina za engleski rad.",
+   "dokumenti": [
+    "https://web.cla.kobe-u.ac.jp/wp/wp-content/uploads/hakuron_yoryo202609.pdf"
+   ]
+  },
+  {
+   "id": "jp-kumamoto-university-f5ef720",
+   "unos": "jp-kumamoto-university-f5ef720-1",
+   "ustanova": "熊本大学",
+   "jedinica": "保健学教育部",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "MS Gothic"
+     ],
+     "citat": "日本語・英語とも11ポイント、MSゴシック",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "日本語・英語とも11ポイント、MSゴシック"
+    }
+   },
+   "dokumenti": [
+    "https://www.hs.kumamoto-u.ac.jp/graduate/docs/R6.3%E6%9C%88%E4%BF%AE%E4%BA%86%E4%BF%AE%E5%A3%AB%E8%AB%96%E6%96%87%E7%AD%89%E6%8F%90%E5%87%BA%E8%A6%81%E9%A0%98.pdf"
+   ]
+  },
+  {
+   "id": "jp-kyoto-university-kais",
+   "unos": "jp-kyoto-university-kais-1",
+   "ustanova": "京都大学",
+   "jedinica": "農学部",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "明朝"
+     ],
+     "citat": "フォント:明朝体",
+     "preporuka": true
+    }
+   },
+   "napomena": "Velicina je raspon 10,5 do 11 pa izostavljena; margine su samo na slici (2 / 2,5 / 2,5 / 3 cm) bez citljivog rasporeda.",
+   "dokumenti": [
+    "https://www.reseco.kais.kyoto-u.ac.jp/wp-content/uploads/2014/12/d5eacd5d704f8cf106a447508b42280a.pdf"
+   ]
+  },
+  {
+   "id": "jp-kyoto-university-asafas",
+   "unos": "jp-kyoto-university-asafas-1",
+   "ustanova": "京都大学",
+   "jedinica": "アジア・アフリカ地域研究研究科",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 3,
+      "lijevo": 2,
+      "desno": 2
+     },
+     "citat": "左右及び上のマージンは 20 mm以上、下のマージンは 30 mm以上",
+     "preporuka": true
+    }
+   },
+   "napomena": "Doktorat na temelju rada (論文博士); vrijednosti su najmanje.",
+   "dokumenti": [
+    "https://www.asafas.kyoto-u.ac.jp/edu/DoctorThesis2/docs/ronpaku_gakuijuyo2026.pdf"
+   ]
+  },
+  {
+   "id": "jp-mie-university-f67a86e",
+   "unos": "jp-mie-university-f67a86e-1",
+   "ustanova": "三重大学",
+   "jedinica": "地域イノベーション学研究科",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "MS Mincho"
+     ],
+     "citat": "フォントは原則として MS 明朝,10.5 ポイントとする",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "フォントは原則として MS 明朝,10.5 ポイントとする"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3.5,
+      "desno": 3
+     },
+     "citat": "ページマージンは上 30 mm,左 35 mm,右 30 mm,下 30 mm"
+    }
+   },
+   "dokumenti": [
+    "https://www.mie-u.ac.jp/innovation/item/R6%E5%AD%A6%E4%BD%8D%E7%94%B3%E8%AB%8B%E3%81%8A%E3%82%88%E3%81%B3%E5%AF%A9%E6%9F%BB%E6%9B%B8%E9%A1%9E%E4%BD%9C%E6%88%90%E8%A6%81%E9%A0%98_20240626.pdf"
+   ]
+  },
+  {
+   "id": "jp-miyazaki-prefectural-nursing-university-sve",
+   "unos": "jp-miyazaki-prefectural-nursing-university-sve-1",
+   "ustanova": "宮崎県立看護大学",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski",
+    "doktorski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "本文の文字サイズ 11 ポイント"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3.5,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "余白は、左右 3.0 cm、上 3.5 cm、下 3.0 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.mpu.ac.jp/wordpress/wp-content/uploads/2022/05/%EF%BC%88%E5%9F%BA%E6%BA%96%EF%BC%91%EF%BC%8D%E3%83%8F%EF%BC%89%E5%AD%A6%E4%BD%8D%E8%AB%96%E6%96%87%E6%8F%90%E5%87%BA%E7%AD%89%E8%A6%81%E9%A0%98%EF%BC%88R2.4.1%E6%96%BD%E8%A1%8C%EF%BC%89.pdf"
+   ]
+  },
+  {
+   "id": "jp-mukogawa-women-s-university-fe05e69",
+   "unos": "jp-mukogawa-women-s-university-fe05e69-1",
+   "ustanova": "武庫川女子大学",
+   "jedinica": "臨床教育学研究科",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "フォントサイズ(本文) 10.5pt"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 2
+     },
+     "citat": "上 部 余 白 3cm 下 部 余 白 3cm 左 余 白 3cm 右 余 白 2cm"
+    }
+   },
+   "napomena": "Izdanje 2024.",
+   "dokumenti": [
+    "https://rinkyoh.mukogawa-u.ac.jp/wp-content/uploads/2019/07/2024_%E5%8D%9A%E5%A3%AB%E5%AD%A6%E4%BD%8D%E8%AB%8B%E6%B1%82%E8%AB%96%E6%96%87%E4%BD%9C%E6%88%90%E3%81%AE%E6%89%8B%E5%BC%95%E3%81%8D.pdf"
+   ]
+  },
+  {
+   "id": "jp-mukogawa-women-s-university-fe05e69",
+   "unos": "jp-mukogawa-women-s-university-fe05e69-2",
+   "ustanova": "武庫川女子大学",
+   "jedinica": "臨床教育学研究科",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "フォントサイズ(本文) 10.5pt"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 2
+     },
+     "citat": "上 部 余 白 3cm 下 部 余 白 3cm 左 余 白 3cm 右 余 白 2cm"
+    }
+   },
+   "napomena": "Izdanje 2024.",
+   "dokumenti": [
+    "https://rinkyoh.mukogawa-u.ac.jp/wp-content/uploads/2019/07/2024_%E4%BF%AE%E5%A3%AB%E5%AD%A6%E4%BD%8D%E8%AB%8B%E6%B1%82%E8%AB%96%E6%96%87%E4%BD%9C%E6%88%90%E3%81%AE%E6%89%8B%E5%BC%95%E3%81%8D.pdf"
+   ]
+  },
+  {
+   "id": "jp-nagoya-university-www4",
+   "unos": "jp-nagoya-university-www4-1",
+   "ustanova": "名古屋大学",
+   "jedinica": "国際開発研究科",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "MS Mincho"
+     ],
+     "citat": "全角,MS明朝 11ポイント",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "全角,MS明朝 11ポイント"
+    }
+   },
+   "napomena": "Engleski rad: Times New Roman 12. Margine samo na slici.",
+   "dokumenti": [
+    "https://www4.gsid.nagoya-u.ac.jp/currentstudents/wp-content/uploads/sites/3/2023/06/layout202306_J.pdf"
+   ]
+  },
+  {
+   "id": "jp-national-institute-of-fitness-and-sports-in-kanoya-sve",
+   "unos": "jp-national-institute-of-fitness-and-sports-in-kanoya-sve-1",
+   "ustanova": "鹿屋体育大学",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski",
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "明朝"
+     ],
+     "citat": "本文は明朝体、見出しはゴシック体",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "和文は10.5ポイント(本文は明朝体"
+    },
+    "prored": {
+     "vrijednost": 2,
+     "citat": "本文は全角40字30行(ダブルスペース"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2
+     },
+     "citat": "上下2.5cm、左2.5cm、右2cmの余白"
+    }
+   },
+   "napomena": "Engleski tekst: Times New Roman 12. Dokument kaze samo 学位論文, bez razdvajanja magisterija i doktorata.",
+   "dokumenti": [
+    "https://www.nifs-k.ac.jp/wp-content/uploads/2024/05/7-f-5.pdf"
+   ]
+  },
+  {
+   "id": "jp-niigata-university-gens",
+   "unos": "jp-niigata-university-gens-1",
+   "ustanova": "新潟大学",
+   "jedinica": "大学院現代社会文化研究科",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "文字サイズ(本文)10.5 ポイント"
+    }
+   },
+   "napomena": "Najnovije izdanje u snopu (R3.9).",
+   "dokumenti": [
+    "https://www.gens.niigata-u.ac.jp/site/wp-content/uploads/2021/05/2%EF%BC%88R3.9%EF%BC%89D%E8%AB%96%E6%96%87%EF%BC%88%E7%94%B3%E8%AB%8B%EF%BC%89%E6%8F%90%E5%87%BA%E8%A6%81%E9%A0%98.pdf"
+   ]
+  },
+  {
+   "id": "jp-niigata-university-gens",
+   "unos": "jp-niigata-university-gens-2",
+   "ustanova": "新潟大学",
+   "jedinica": "大学院現代社会文化研究科",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "文字サイズ(本文)10.5 ポイント"
+    }
+   },
+   "napomena": "Najnovije izdanje u snopu (R3.9).",
+   "dokumenti": [
+    "https://www.gens.niigata-u.ac.jp/site/wp-content/uploads/2021/05/2%EF%BC%88R3.9%EF%BC%89M%E8%AB%96%E6%96%87%EF%BC%88%E7%94%B3%E8%AB%8B%EF%BC%89%E6%8F%90%E5%87%BA%E8%A6%81%E9%A0%98.pdf"
+   ]
+  },
+  {
+   "id": "jp-niigata-university-of-rehabilitation-sve",
+   "unos": "jp-niigata-university-of-rehabilitation-sve-1",
+   "ustanova": "新潟リハビリテーション大学",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "MS Mincho",
+      "Century"
+     ],
+     "citat": "フォントは原則として MS 明朝または Century",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "大きさは 12 ポイントとします"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3.4,
+      "dolje": 3.4,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "余白は上下 34mm、左右 25 mm"
+    }
+   },
+   "napomena": "Isto za japanski i engleski rad.",
+   "dokumenti": [
+    "https://nur.ac.jp/reha/wp-content/uploads/2026_gs_outline.pdf"
+   ]
+  },
+  {
+   "id": "jp-okayama-university-pharm",
+   "unos": "jp-okayama-university-pharm-1",
+   "ustanova": "岡山大学",
+   "jedinica": "薬学部",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "マージン(上下約3cm,左右約2.5cm)",
+     "preporuka": true
+    }
+   },
+   "napomena": "Margine su priblizne (約). Engleski rad: oko 12 pt, dvostruki prored.",
+   "dokumenti": [
+    "https://www.pharm.okayama-u.ac.jp/master/wp-content/uploads/2026/04/%E3%80%90%E5%AD%A6%E7%94%9F%E7%94%A8%E3%80%91%E4%BF%AE%E5%A3%AB%E8%AB%96%E6%96%87%E5%AF%A9%E6%9F%BB%E5%AE%9F%E6%96%BD%E8%A6%81%E9%A0%98%EF%BC%882027%E5%B9%B43%E6%9C%88%E6%8E%88%E4%B8%8E%EF%BC%89.pdf"
+   ]
+  },
+  {
+   "id": "jp-okinawa-institute-of-science-and-technology-graduate-univers-sve",
+   "unos": "jp-okinawa-institute-of-science-and-technology-graduate-univers-sve-1",
+   "ustanova": "沖縄科学技術大学院大学",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Times New Roman, 12-point font should be used for all main body text",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Times New Roman, 12-point font should be used for all main body text"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "The left margin should be 3 cm. Top, right, and bottom margins should be 2.5 cm."
+    }
+   },
+   "napomena": "Pravila su u odjeljku o prijedlogu teze, a 6.2.3 ih izricito prenosi na tezu. Prored 1,5 za ocjenu, 1 za konacnu predaju, pa izostavljen.",
+   "dokumenti": [
+    "https://www.oist.jp/education/policies-regulations/gs-policies"
+   ]
+  },
+  {
+   "id": "jp-osaka-metropolitan-university-f33ff25",
+   "unos": "jp-osaka-metropolitan-university-f33ff25-1",
+   "ustanova": "大阪公立大学",
+   "jedinica": "経済学研究科",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "12pt のフォントで行間を 1.5 行とする"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "12pt のフォントで行間を 1.5 行とする"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 2,
+      "desno": 2
+     },
+     "citat": "四方 20 mm程度の余白のもと",
+     "preporuka": true
+    }
+   },
+   "napomena": "Doktorat na temelju rada (論文博士); margine priblizne (程度).",
+   "dokumenti": [
+    "https://www.omu.ac.jp/econ/assets/ronbunhakase_shinsei_eco.pdf"
+   ]
+  },
+  {
+   "id": "jp-ryukoku-university-ff1e9e3",
+   "unos": "jp-ryukoku-university-ff1e9e3-1",
+   "ustanova": "龍谷大学",
+   "jedinica": "国際学研究科",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2.5,
+      "lijevo": 2,
+      "desno": 2
+     },
+     "citat": "マージン:上および左右の余白20mm、下余白25mm"
+    }
+   },
+   "napomena": "Rad na engleskom i sl.: 12 pt; za japanski velicina nije navedena.",
+   "dokumenti": [
+    "https://rishu.ryukoku.ac.jp/curriculum/graduate-world/s04/"
+   ]
+  },
+  {
+   "id": "jp-ryukoku-university-ff1e9e3",
+   "unos": "jp-ryukoku-university-ff1e9e3-2",
+   "ustanova": "龍谷大学",
+   "jedinica": "国際学研究科",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2.5,
+      "lijevo": 2,
+      "desno": 2
+     },
+     "citat": "マージン:上および左右の余白20mm、下余白25mm"
+    }
+   },
+   "napomena": "Rad latinicom: 12 pt; za japanski velicina nije navedena.",
+   "dokumenti": [
+    "https://rishu.ryukoku.ac.jp/curriculum/graduate-world/s05/"
+   ]
+  },
+  {
+   "id": "jp-sapporo-city-university-fc9a49d",
+   "unos": "jp-sapporo-city-university-fc9a49d-1",
+   "ustanova": "札幌市立大学",
+   "jedinica": "看護学研究科",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "明朝"
+     ],
+     "citat": "字 体 明朝体 サイズ 10.5ポイント 一 行 36文字",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "・36字×40行 ・10.5ポイント"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "・マージン 上 25mm 下 25mm 右 25mm 左 25mm"
+    }
+   },
+   "napomena": "Engleski rad: Times New Roman 12 pt, dvostruki prored.",
+   "dokumenti": [
+    "https://www2.scu.ac.jp/campuslife/wp-content/uploads/2026/03/2026_tebiki_daigakuin_nd.pdf"
+   ]
+  },
+  {
+   "id": "jp-seisa-university-sve",
+   "unos": "jp-seisa-university-sve-1",
+   "ustanova": "星槎大学",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "MS Mincho"
+     ],
+     "citat": "字体は和文 MS 明朝、英字・数字 Century または Times New Roman を基本とする。",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "字数は 20,000 字程度、文字の大きさは 10.5 ポイント",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "ページの余白は上下左右とも 3cm を基本とする。"
+    }
+   },
+   "napomena": "Uputa je oznacena kao privremena (do veljace 2024.); font i margine \"を基本とする\". Engleski i brojke: Century ili Times New Roman. Ista pravila i za 共生研究論文.",
+   "dokumenti": [
+    "https://star.seisa.ac.jp/file/308094"
+   ]
+  },
+  {
+   "id": "jp-shizuoka-graduate-university-of-public-health-sve",
+   "unos": "jp-shizuoka-graduate-university-of-public-health-sve-1",
+   "ustanova": "静岡社会健康医学大学院大学",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "博士前期課程、課題研究報告書"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "MS Mincho"
+     ],
+     "citat": "書体は MS 明朝、英文の場合は Times New Roman。",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "文字の大きさは 10.5p。"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "左右上下とも 2.5cm の余白を取る。"
+    }
+   },
+   "napomena": "Vrijedi za 課題研究報告書 (様式4); 修士論文 slijedi pravila casopisa. Engleski: Times New Roman. Naslov, pripadnost i ime: MS ゴシック.",
+   "dokumenti": [
+    "https://s-sph.ac.jp/archives/001/202609/%E5%8D%9A%E5%A3%AB%E5%89%8D%E6%9C%9F%E8%AA%B2%E7%A8%8B_%E4%BF%AE%E5%A3%AB%E8%AB%96%E6%96%87%E3%83%BB%E8%AA%B2%E9%A1%8C%E7%A0%94%E7%A9%B6%E5%A0%B1%E5%91%8A%E6%9B%B8%E5%AF%A9%E6%9F%BB%E8%A6%81%E9%A0%98.pdf"
+   ]
+  },
+  {
+   "id": "jp-sophia-university-fh",
+   "unos": "jp-sophia-university-fh-1",
+   "ustanova": "上智大学",
+   "jedinica": "Faculty of Humanities",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "新聞学科"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "明朝"
+     ],
+     "citat": "明朝体フォントを用い、10.5~11 ポイント、1ページ 40 字×30 行程度を標準とする。",
+     "preporuka": true
+    }
+   },
+   "napomena": "Velicina je raspon 10.5 do 11 pt, izostavljena; \"標準とする\".",
+   "dokumenti": [
+    "https://fh.sophia.ac.jp/wp/wp-content/uploads/2026/10/2026%E5%B9%B4%E5%BA%A6%E6%96%B0%E8%81%9E%E5%AD%A6%E7%A7%91%E5%8D%92%E8%AB%96%E5%9F%B7%E7%AD%86%E8%A6%81%E9%A0%98.pdf"
+   ]
+  },
+  {
+   "id": "jp-the-university-of-tokyo-s",
+   "unos": "jp-the-university-of-tokyo-s-1",
+   "ustanova": "東京大学",
+   "jedinica": "理学部",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "地球惑星科学専攻"
+   },
+   "pravila": {
+    "prored": {
+     "vrijednost": 1,
+     "citat": "行間は 1 行あけ(single spacing)"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "余白は、上下 3cm、左右 3cm 程度とること。",
+     "preporuka": true
+    },
+    "font": {
+     "vrijednost": [
+      "MS Mincho"
+     ],
+     "citat": "修士論文は、このスタイルに従って作成するようにしてください。 (MS 明朝*、12 ポイント)",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "修士論文は、このスタイルに従って作成するようにしてください。 (MS 明朝*、12 ポイント)"
+    }
+   },
+   "napomena": "Predlozak: vrijednost je ispisana uz tekst sazetka na stranici \"本文の例\". Engleski: Times 12 pt.",
+   "dokumenti": [
+    "https://www.eps.s.u-tokyo.ac.jp/wp-content/uploads/template2026.3.pdf",
+    "https://www.eps.s.u-tokyo.ac.jp/wp-content/uploads/2021/05/teisai202009-.pdf"
+   ]
+  },
+  {
+   "id": "jp-the-university-of-tokyo-f133cd0",
+   "unos": "jp-the-university-of-tokyo-f133cd0-1",
+   "ustanova": "東京大学",
+   "jedinica": "公共政策学教育部",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "フォントは Times New Roman、文字サイズは 12pt、行間は 1.5 行としてください。",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "フォントは Times New Roman、文字サイズは 12pt、行間は 1.5 行としてください。"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "フォントは Times New Roman、文字サイズは 12pt、行間は 1.5 行としてください。"
+    }
+   },
+   "napomena": "Isto i u engleskoj inacici upute.",
+   "dokumenti": [
+    "https://www.pp.u-tokyo.ac.jp/wp-content/uploads/2026/05/JP_AY2026_GraSPP_Guidelines-for-Thesis-Submission.pdf"
+   ]
+  },
+  {
+   "id": "jp-tokyo-university-of-the-arts-ff38a9d",
+   "unos": "jp-tokyo-university-of-the-arts-ff38a9d-1",
+   "ustanova": "東京芸術大学",
+   "jedinica": "音楽学部",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "楽理科、修士課程音楽文化学(音楽学)"
+   },
+   "pravila": {
+    "margine": {
+     "vrijednost": {
+      "gore": 3.5,
+      "dolje": 2,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "余白は少なくとも、上35mm、左右25mm、下20mm以上とること。",
+     "preporuka": true
+    }
+   },
+   "napomena": "Margine su najmanje vrijednosti. Uputa iz 2019.",
+   "dokumenti": [
+    "http://musicology.geidai.ac.jp/wp/wp-content/uploads/2020/06/07df0adf1dcb06ee37412a98f4237ea7-1.pdf"
+   ],
+   "sken": true
+  },
+  {
+   "id": "jp-tsuruga-nursing-university-fc9a49d",
+   "unos": "jp-tsuruga-nursing-university-fc9a49d-1",
+   "ustanova": "敦賀市立看護大学",
+   "jedinica": "看護学研究科",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "UDフォント"
+     ],
+     "citat": "和文は UD フォント,英文は Times New Roman,数字は半角とする.",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "文字の大きさは 10.5 ポイントとし,用紙 1 枚に(40 字×30 行)1,200 字詰めとする."
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "余白は上下 30mm,左右 25 mm とする."
+    }
+   },
+   "napomena": "Pise samo \"UD フォント\" (skupina fontova). Engleski: Times New Roman.",
+   "dokumenti": [
+    "https://tsuruga-nu.ac.jp/relays/download/262/739/869//?file=/files/libs/4739/202603061502363289.pdf&file_name=%E4%BF%AE%E5%A3%AB%E8%AB%96%E6%96%87%E4%BD%9C%E6%88%90%E8%A6%81%E9%A0%98"
+   ]
+  },
+  {
+   "id": "jp-university-of-occupational-and-environmental-health-japan-f4c6bd6",
+   "unos": "jp-university-of-occupational-and-environmental-health-japan-f4c6bd6-1",
+   "ustanova": "産業医科大学",
+   "jedinica": "医学研究科",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "看護学専攻"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "MS Mincho"
+     ],
+     "citat": "和文の場合は 1 行 40 字(全角、MS 明朝体、10.5 ポイント)×30 行",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "和文の場合は 1 行 40 字(全角、MS 明朝体、10.5 ポイント)×30 行"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "上下左右に各 30mm ずつ余白をとり"
+    }
+   },
+   "napomena": "Engleski: Times New Roman 10.5 pt, dvostruki prored.",
+   "dokumenti": [
+    "https://www.uoeh-u.ac.jp/var/rev0/0090/4725/12641183618.pdf"
+   ]
+  },
+  {
+   "id": "jp-university-of-occupational-and-environmental-health-japan-f4c6bd6",
+   "unos": "jp-university-of-occupational-and-environmental-health-japan-f4c6bd6-2",
+   "ustanova": "産業医科大学",
+   "jedinica": "医学研究科",
+   "vrste": [
+    "doktorski"
+   ],
+   "opseg": {
+    "odsjek": "産業衛生学専攻"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "MS Mincho"
+     ],
+     "citat": "和文の場合は全角,MS 明朝体,10.5 ポイント",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "和文の場合は全角,MS 明朝体,10.5 ポイント"
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "行間は 1 行(31 行/頁)とし"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "余白は上下左右 25mm とし"
+    }
+   },
+   "napomena": "Engleski: Times New Roman 10.5 pt.",
+   "dokumenti": [
+    "https://www.uoeh-u.ac.jp/var/rev0/0090/4656/12641143458.pdf"
+   ]
+  },
+  {
+   "id": "jp-university-of-occupational-and-environmental-health-japan-f4c6bd6",
+   "unos": "jp-university-of-occupational-and-environmental-health-japan-f4c6bd6-3",
+   "ustanova": "産業医科大学",
+   "jedinica": "医学研究科",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "産業衛生学専攻"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "MS Mincho"
+     ],
+     "citat": "和文の場合は全角,MS 明朝体,10.5 ポイント",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "和文の場合は全角,MS 明朝体,10.5 ポイント"
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "行間は 1 行(31 行/頁)とし"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "余白は上下左右 25mm とし"
+    }
+   },
+   "napomena": "Engleski: Times New Roman 10.5 pt.",
+   "dokumenti": [
+    "https://www.uoeh-u.ac.jp/var/rev0/0090/4655/12641143438.pdf"
+   ]
+  },
+  {
+   "id": "jp-university-of-the-ryukyus-fcfc7dd",
+   "unos": "jp-university-of-the-ryukyus-fcfc7dd-1",
+   "ustanova": "琉球大学",
+   "jedinica": "理工学研究科",
+   "vrste": [
+    "magistarski",
+    "doktorski"
+   ],
+   "pravila": {
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Page margins should be set at 2.5 cm (1 inch) for the left, right, top and bottom margins."
+    }
+   },
+   "napomena": "Engleski rad: Times New Roman, 10.5 do 12 pt; prored 1 ili 1.5 (izostavljeno).",
+   "dokumenti": [
+    "https://rais.skr.u-ryukyu.ac.jp/wordpress/wp-content/uploads/binran/R8/02daigakuin/04rikogaku/gses_guidelines_thesis.pdf"
+   ]
+  },
+  {
+   "id": "jp-yamaguchi-university-f1741d4",
+   "unos": "jp-yamaguchi-university-f1741d4-1",
+   "ustanova": "山口大学",
+   "jedinica": "人間社会科学研究科",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "明朝"
+     ],
+     "citat": "日本語の場合「明朝」、英語の場合「Arial」または「Times New Roman」を基本とするが",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "フォントサイズ 10.5 ポイントを基本とする。本文については、ページ番号を割り振ること。"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "A4、 余白 上下 25 mm、 左右 25 mm、 1 行 40 文字、 36 行"
+    }
+   },
+   "napomena": "Dokument kaze samo 学位論文; vrsta (magisterij) je zakljucena, ne pise doslovno. \"を基本とする\", iznimke po struci. Engleski: Arial ili Times New Roman.",
+   "dokumenti": [
+    "https://www.yamaguchi-u.ac.jp/hes/wp-content/uploads/2026/05/24d906dc2ac5fc8c20e30a9ba5531efd.docx"
+   ]
+  }
+ ]
+}

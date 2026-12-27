@@ -366,8 +366,8 @@
    "sporno": {}
   },
   {
-   "id": "in-amity-university-chhattisgarh-sve",
-   "naziv": "AUC",
+   "id": "in-amity-university-sve",
+   "naziv": "Amity University",
    "url": "https://noida.amity.edu/schools/abs/abr/author-guidelines",
    "naslov": "ABR Author Guidelines: Manuscript & Submission Rules",
    "sha256": "43d7bfb21d964a63d17c70171b48b49379b894a023d44b7cdfd02b569b303ce6",
@@ -390,8 +390,8 @@
    "sporno": {}
   },
   {
-   "id": "in-amity-university-chhattisgarh-sve",
-   "naziv": "AUC",
+   "id": "in-amity-university-sve",
+   "naziv": "Amity University",
    "url": "https://noida.amity.edu/schools/abs/abr/author-guidelines?id=3",
    "naslov": "ABR Author Guidelines: Manuscript & Submission Rules",
    "sha256": "b842db431911ff5e73cb33fc5fecfc4dfc4b52bbf240dece91e97c587154d750",
@@ -414,8 +414,8 @@
    "sporno": {}
   },
   {
-   "id": "in-amity-university-chhattisgarh-sve",
-   "naziv": "AUC",
+   "id": "in-amity-university-sve",
+   "naziv": "Amity University",
    "url": "https://noida.amity.edu/schools/abs/abr/author-guidelines?id=2",
    "naslov": "ABR Author Guidelines: Manuscript & Submission Rules",
    "sha256": "e3da80cfba302a3b9e9b98301190e513620829402774d98b2ed3fe1e3a080634",
@@ -439,7 +439,7 @@
   },
   {
    "id": "in-gcoen-sve",
-   "naziv": "GCOEN",
+   "naziv": "Government College of Engineering, Nagpur",
    "url": "https://gcoen.ac.in/downloads/Guidelines_for-B_Tech_Project_Report_Writing_2021-22.DOCX",
    "naslov": "Download File that opens in new window..",
    "sha256": "163820a13ac2cbd24d63a0cc9356eb517ad44815db4c5f99dab6b200745176b4",
@@ -557,7 +557,7 @@
   },
   {
    "id": "in-iihmr-sve",
-   "naziv": "IIHMR",
+   "naziv": "International Institute of Health Management Research, Delhi",
    "url": "https://www.iihmrdelhi.edu.in/uploads/documents/about/IIHMR%20Delhi_Dissertation%20Guidelines.pdf",
    "naslov": "IIHMR Delhi_Dissertation Guidelines.pdf",
    "sha256": "465e49eb0911fbc1efb07c35467a87090eb9cd66c1b5a036406724e896bd8754",
@@ -632,8 +632,8 @@
    "sporno": {}
   },
   {
-   "id": "in-national-institute-of-technical-teachers-training-and-resear-sve-2",
-   "naziv": "National Institute of Technical Teachers Training and Research",
+   "id": "in-national-institute-of-technical-teachers-training-and-resear-2-sve",
+   "naziv": "National Institute of Technical Teachers Training and Research, Chandigarh",
    "url": "http://www.nitttrchd.ac.in/ece/pdf/student/Template_Certificate_for_Thesis_EcE.pdf",
    "naslov": "Template Certificate for Thesis",
    "sha256": "48b6d7fd692dda7e298e60c2ba14bed5ed450b7df55b2a932a63a1491effe89b",
@@ -643,7 +643,7 @@
   },
   {
    "id": "in-rajagiri-college-of-social-sciences-sve",
-   "naziv": "Rajagiri College of Social Sciences",
+   "naziv": "Rajagiri College of Social Sciences (Autonomous)",
    "url": "https://rajagiri.edu/research-workshops-and-conferences",
    "naslov": "Research",
    "sha256": "a7a12409120a3aa0b2a8f2647ad702f0b74ab495bc9e3784e4319169f701f82f",
@@ -728,7 +728,7 @@
   },
   {
    "id": "in-anduat-sve",
-   "naziv": "ANDUAT",
+   "naziv": "Acharya Narendra Deva University of Agriculture and Technology",
    "url": "https://www.nduat.org/pdf/Notice%20regarding%20Thesis%20Submission%202025-26.pdf",
    "naslov": "Notice regarding Thesis Submission 2025-26 [74 KB] Language: English",
    "sha256": "c804f4fa48feb6dcd1d33f521efe02c4fb425de7be1df975e4e6b8f849ecc6ad",
@@ -738,7 +738,7 @@
   },
   {
    "id": "in-anduat-sve",
-   "naziv": "ANDUAT",
+   "naziv": "Acharya Narendra Deva University of Agriculture and Technology",
    "url": "https://nduat.org/pdf/Notification%20MVSc%20Thesis%20submission.pdf",
    "naslov": "Notification MVSc Thesis submission",
    "sha256": "8b02e1e737fcdb7a226fa72c81d9ec97a8e532525770b91464d3c6ded88c6cca",
@@ -770,7 +770,7 @@
   },
   {
    "id": "in-manav-rachna-university-sve",
-   "naziv": "MRU",
+   "naziv": "Manav Rachna University",
    "url": "https://mru.edu.in/wp-content/uploads/2024/02/A-17-Thesis-Format-Guidelines.docx",
    "naslov": "A-17 Thesis-Format-Guidelines",
    "sha256": "21fd64e6fed1daad34dd206f13380a0d870aefdbc9925a699a3a92d35e6f2405",
@@ -794,7 +794,7 @@
   },
   {
    "id": "in-manav-rachna-university-sve",
-   "naziv": "MRU",
+   "naziv": "Manav Rachna University",
    "url": "https://mru.edu.in/wp-content/uploads/2022/05/A-17-Thesis-Format-Guidelines.docx",
    "naslov": "A-17 Thesis-Format-Guidelines",
    "sha256": "ffc7ab626d4a037a0c72c8d403b8a52fc4cdc9efd0ec77468355408b9a71916e",
@@ -818,7 +818,7 @@
   },
   {
    "id": "in-manav-rachna-university-sve",
-   "naziv": "MRU",
+   "naziv": "Manav Rachna University",
    "url": "https://mru.edu.in/wp-content/uploads/2020/12/A-15-Thesis-Format-Guidelines.pdf",
    "naslov": "A-15-Thesis Format & Guidelines",
    "sha256": "e313c528e22821db0d3a50d08b276c943f73f5b168ede64e3313b36771b6be7a",
@@ -1009,7 +1009,7 @@
   },
   {
    "id": "in-u-p-rural-institute-of-medical-sciences-and-research-sve",
-   "naziv": "U.P. Rural Institute of Medical Sciences and Research",
+   "naziv": "Uttar Pradesh University of Medical Sciences",
    "url": "https://www.upums.ac.in/assets/pdf/Examination/5238%20dt%2029.03.25%20reg%20Thesis%20submission%20for%20PG%202022%20dt%20extension.pdf",
    "naslov": "Click Here",
    "sha256": "b42b10dbc351433bc03b160c982653ac6cb5dd921c1bc85c6307e43d52624588",
@@ -1019,7 +1019,7 @@
   },
   {
    "id": "in-u-p-rural-institute-of-medical-sciences-and-research-sve",
-   "naziv": "U.P. Rural Institute of Medical Sciences and Research",
+   "naziv": "Uttar Pradesh University of Medical Sciences",
    "url": "https://www.upums.ac.in/assets/pdf/Examination/4766%20dt%2025.01.25%20reg%20Thesis%20submission%20for%20PG%202020.pdf",
    "naslov": "Click Here",
    "sha256": "d0002de7b644424aaa56cb995fb959302e16ceb35c834baa596b7761bcf05bfa",
@@ -1123,7 +1123,7 @@
   },
   {
    "id": "in-sathyabama-engineering-college-sve",
-   "naziv": "Sathyabama Engineering College",
+   "naziv": "Sathyabama Institute of Science and Technology",
    "url": "https://sist.sathyabama.ac.in/download/phd_forms/new/21.%20Manual%20for%20Preparation%20of%20Thesis.pdf",
    "naslov": "Manual for Preparation of Synopsis",
    "sha256": "b03a6d7df43eaf69911b34692313145d70163eb2a26607dfeb10d18ee1179835",
@@ -1161,7 +1161,7 @@
   },
   {
    "id": "in-sathyabama-engineering-college-sve",
-   "naziv": "Sathyabama Engineering College",
+   "naziv": "Sathyabama Institute of Science and Technology",
    "url": "https://sist.sathyabama.ac.in/download/phd_forms/new/21.%20Manual%20for%20Preparation%20of%20Thesis.doc",
    "naslov": "Manual for Preparation of Synopsis",
    "sha256": "4583d2a2a2e4025f2e9228e26813b7b7de78baf1fd0228d2b321c1ab763e67b6",
@@ -1189,7 +1189,7 @@
   },
   {
    "id": "in-sage-sve",
-   "naziv": "SAGE",
+   "naziv": "SAGE University Bhopal",
    "url": "https://sageuniversity.edu.in/assets/pdf/PhD/PhD-Thesis-Manual.pdf",
    "naslov": "PhD Thesis Preparation Manual",
    "sha256": "ce6a1d81ec7bee80e0a4ff312d55f7b7653caa1884d7f013e7ec9c0fc90cffa4",
@@ -1297,7 +1297,7 @@
   },
   {
    "id": "in-jorhat-engineering-college-sve",
-   "naziv": "JEC",
+   "naziv": "Jorhat Engineering College",
    "url": "https://jecassam.ac.in/wp-content/uploads/2023/11/FORMAT-FOR-PREPARATION-OF-PROJECT-REPORT.pdf",
    "naslov": "Format for Preparation of project report",
    "sha256": "e9daed515df2857eb1d17fb6e2a355de2e333b7ec9c0934f4da551f4db18ebc8",
@@ -1319,7 +1319,7 @@
   },
   {
    "id": "in-iim-bg-sve",
-   "naziv": "IIM BG",
+   "naziv": "Indian Institute of Management Bodh Gaya",
    "url": "https://iimbg.ac.in/conferences/pratibodh-2027/",
    "naslov": "Pratibodh 2027 | Indian Institute of Management Bodh Gaya",
    "sha256": "fff138ac5b6528ff04a89aeee87dc7101041b5f01bbe611a25828dcd3b7d9f5b",
@@ -1378,7 +1378,7 @@
   },
   {
    "id": "in-nit-hamirpur-sve",
-   "naziv": "NIT Hamirpur",
+   "naziv": "National Institute of Technology Hamirpur",
    "url": "https://nith.ac.in/uploads/topics/15826279581924.pdf",
    "naslov": "Old UG Manual",
    "sha256": "2d2cf28d0a90d0404cbb245a5b9238ea368807b744de7d4ef58579f624c74a63",
@@ -1428,7 +1428,7 @@
   },
   {
    "id": "in-jims-vk-sve",
-   "naziv": "JIMS VK",
+   "naziv": "Jagannath International Management School, Vasant Kunj, New Delhi",
    "url": "https://www.jimsd.org/lib/bca/Summer%20Internship%20Project%20Report%20Guidelines.pdf",
    "naslov": "Summer Internship Project Report Guidelines.pdf",
    "sha256": "2990ea488103b5f6cceff47e97be84ed7937093cf91ca699d554b61f07276f05",
@@ -1437,7 +1437,7 @@
   },
   {
    "id": "in-dit-university-sve",
-   "naziv": "DIT University",
+   "naziv": "Dehradun Institute of Technology University",
    "url": "https://www.dituniversity.edu.in/blog/appendix-guidelines-for-writing-project-report-thesis-dissertation",
    "naslov": "Appendix Guidelines for Writing Project Report /Thesis/dissertation",
    "sha256": "c237c79a1633e0b64106f6be3f941a124a8a96a897bd6f95b87e5f5b86914b8d",
@@ -1465,7 +1465,7 @@
   },
   {
    "id": "in-christ-deemed-to-be-university-sve",
-   "naziv": "Christ (Deemed to Be University)",
+   "naziv": "Christ University",
    "url": "https://christuniversity.in/uploads/userfiles/file/PhD%20Thesis%20printing%20Guidelines%20-%20APA%20-%20Updated%2022%20July%202025.pdf",
    "naslov": "PhD Thesis printing Guidelines - APA - Updated 22 July 2025.pdf",
    "sha256": "46b9a9dd023a70657342b1425ebf69950c2036888f5dbfd05d740eab6a5745d1",
@@ -1487,7 +1487,7 @@
   },
   {
    "id": "in-christ-deemed-to-be-university-sve",
-   "naziv": "Christ (Deemed to Be University)",
+   "naziv": "Christ University",
    "url": "https://christuniversity.in/uploads/userfiles/file/ADMISSIONS/2027/BCC/PhD_Thesis_Printing_Guidelines_Revised.pdf",
    "naslov": "PhD_Thesis_Printing_Guidelines_Revised.pdf",
    "sha256": "5966f0a16d57d8346b082574135c837b84c1714de0ac05f5181ca8455bca1cd0",
@@ -1521,7 +1521,7 @@
   },
   {
    "id": "in-maims-sve",
-   "naziv": "MAIMS",
+   "naziv": "Maharaja Agrasen Institute of Management Studies",
    "url": "https://maims.ac.in/wp-content/uploads/2022/02/Guidelines-for-Submission-of-Dissertation-for-BALLB-Xth-Semester-Students.pdf",
    "naslov": "Guidelines for Submission of Dissertation for BALLB Xth Semester Students",
    "sha256": "d8f9cc387a5e56642cf22c12e4546adae8313c7457d3352db142823cccb86ad0",
@@ -1692,7 +1692,7 @@
   },
   {
    "id": "in-sxcmt-sve",
-   "naziv": "SXCMT",
+   "naziv": "Xavier University Patna",
    "url": "https://xup.ac.in/examination-policy/",
    "naslov": "Examination Policy - Xavier University",
    "sha256": "a23c709896164dc905d089edbd7532842430bccfe1b9e7d8dc3269b4188d21e9",
@@ -1732,7 +1732,7 @@
   },
   {
    "id": "in-career-institute-of-technology-and-management-sve",
-   "naziv": "Career institute of Technology and Management",
+   "naziv": "Manav Rachna International Institute of Research and Studies",
    "url": "https://manavrachna.edu.in/assets/docx/A-17%20Thesis-Format-Guidelines.docx",
    "naslov": "Annexure-17",
    "sha256": "d59181d5bc802bcf2bddf1f1a0776fcd538dd2827ccca3ac43854a651d77bfea",
@@ -1775,7 +1775,7 @@
   },
   {
    "id": "in-iit-bombay-sve",
-   "naziv": "IIT Bombay",
+   "naziv": "Indian Institute of Technology Bombay",
    "url": "https://acad.iitb.ac.in/sites/default/files/Guidelines%20for%20preparation%20for%20synopsis-thesis-dissertations-reports.pdf",
    "naslov": "Preparation of Thesis/Dissertations/Reports for Ph.D./M.Tech./M.Phil./M.Des./M.S./DIIT./B.Tech./Dual Degree (B.Tech+M.Tech.)/M.Sc. Students",
    "sha256": "0ce9b263a9152f4e95b0f5a6a3ca86d33370d8cf6e3a5e916e4173edb01177ee",
@@ -1805,7 +1805,7 @@
   },
   {
    "id": "in-chandigarh-university-unnao-sve",
-   "naziv": "Chandigarh University Unnao",
+   "naziv": "Chandigarh University Uttar Pradesh",
    "url": "https://www.culko.in/docs/phd/guidelines-thesis.pdf",
    "naslov": "Guidelines for Ph.D. thesis submission ↗",
    "sha256": "1728ec649361b0fc6f21caf37e61969f79fdd5ccbcdbb1acc659dab65b5c74fa",
@@ -1865,7 +1865,7 @@
   },
   {
    "id": "in-garden-city-university-sve",
-   "naziv": "GCU",
+   "naziv": "Garden City University",
    "url": "https://www.gardencity.university/pdfs/Thesis%20Preparation%20Manual%20&%20Format-2021.docx",
    "naslov": "Thesis Preparation Manual & Format- 2021",
    "sha256": "513d94c05a3dc7733233f99d431f0d73121b6fe555c15cc86bfd353e0e788695",
@@ -1895,7 +1895,7 @@
   },
   {
    "id": "in-garden-city-university-sve",
-   "naziv": "GCU",
+   "naziv": "Garden City University",
    "url": "https://www.gardencity.university/pdfs/Thesis%20Submission%20Checklist.docx",
    "naslov": "Thesis Submission Checklist",
    "sha256": "1c46f5301752c26433dab6489e4fb798257f1cf27b5e101d0da03d36a68c5985",
@@ -1940,7 +1940,7 @@
   },
   {
    "id": "in-national-institute-of-technology-surat-sve",
-   "naziv": "National Institute of Technology, Surat",
+   "naziv": "Sardar Vallabhbhai National Institute of Technology Surat",
    "url": "https://www.svnit.ac.in/Data/Notice/2026/October/BTech%20Project%20Report%20GuideLine%20%20(2).pdf",
    "naslov": "Guideline",
    "sha256": "3f7e016f3b88618da19a05bd623386b40dc2cb811d595a54f2d8e6ff2d0aab67",
@@ -1970,7 +1970,7 @@
   },
   {
    "id": "in-national-institute-of-technology-surat-sve",
-   "naziv": "National Institute of Technology, Surat",
+   "naziv": "Sardar Vallabhbhai National Institute of Technology Surat",
    "url": "https://www.svnit.ac.in/web/department/management/pdf/Capstone%20Project%20Guidelines.pdf",
    "naslov": "Capstone Project & guidelines for report writing",
    "sha256": "bc6d395c101cecb310897c76306014b07ed99051d60ecb676e1bef8d1dfd6460",
@@ -1995,7 +1995,7 @@
   },
   {
    "id": "in-national-institute-of-technology-surat-sve",
-   "naziv": "National Institute of Technology, Surat",
+   "naziv": "Sardar Vallabhbhai National Institute of Technology Surat",
    "url": "https://www.svnit.ac.in/Data/Notice/2026/October/B.Tech-IVth%20Year-7th%20Sem%20Project%20report%20submission.pdf",
    "naslov": "Circular",
    "sha256": "451459be46f4440f320620b6dbdd11e7f693e41b2d438abe71b0b594bd65e7db",
@@ -2046,7 +2046,7 @@
   },
   {
    "id": "in-itm-university-gurgaon-sve",
-   "naziv": "ITM University, Gurgaon",
+   "naziv": "The NorthCap University",
    "url": "https://www.ncuindia.edu/wp-content/uploads/2026/11/1.Guidelines-for-Preparation-of-PhD-Thesis-Nov-2026.pdf",
    "naslov": "1.Guidelines for Preparation of PhD Thesis Nov 2026",
    "sha256": "e6ab7f44643c411d06b06b50d50dbe16416eeff63346afb637a1e7394ae5bafe",
@@ -2083,7 +2083,7 @@
   },
   {
    "id": "in-itm-university-gurgaon-sve",
-   "naziv": "ITM University, Gurgaon",
+   "naziv": "The NorthCap University",
    "url": "https://www.ncuindia.edu/wp-content/uploads/2023/02/44.-Ph.D.-Guidelines-for-Preparation-of-PhD-Thesis.pdf",
    "naslov": "44. Ph.D. Guidelines-for-Preparation-of-PhD-Thesis",
    "sha256": "589f98e6c8ec2ea426a0c1fff9f3e76afe7a3a38adc11779e01dfcefb511888d",
@@ -2130,7 +2130,7 @@
   },
   {
    "id": "in-ndim-sve",
-   "naziv": "NDIM",
+   "naziv": "New Delhi Institute of Management",
    "url": "https://rpm.ndimdelhi.org/pages/submission-guidelines",
    "naslov": "Submit Paper",
    "sha256": "1b79cedf8071b39fb1d8c75515baab6d4a5293396c10cf3ff1dbbf4c47aedab2",
@@ -2308,7 +2308,7 @@
   },
   {
    "id": "in-lucknow-university-sve",
-   "naziv": "Lucknow University",
+   "naziv": "University of Lucknow",
    "url": "https://www.lkouniv.ac.in/site/writereaddata/UploadNews/pdf/C_202611121840310464.pdf",
    "naslov": "Notice Regarding Submission of B.Sc. Semester V Term Papers by 18 November 2026 [ Notice ]",
    "sha256": "bb7a721942fc08046b131e9398d71a4f436e0c6b202787e297c2c1dfb161a682",
@@ -2318,7 +2318,7 @@
   },
   {
    "id": "in-vignan-s-engineering-college-sve",
-   "naziv": "Vignan's Engineering College",
+   "naziv": "Vignan's Foundation for Science, Technology & Research",
    "url": "https://vignan.ac.in/pdf/THESIS_SUBMISSION_FORMAT_Formatted.docx",
    "naslov": "Download",
    "sha256": "ff82ad972a7e57e224fd7ca0e599b2bfd73436130cee0318f3d3d56146621ebf",
@@ -2510,7 +2510,7 @@
   },
   {
    "id": "in-sxcran-sve",
-   "naziv": "SXCRAN",
+   "naziv": "St. Xavier's College, Ranchi",
    "url": "https://sxcran.ac.in/doc/eBooks/Guideelines_Research_Dissertation_revised.pdf",
    "naslov": "FYUGP Research Dissertation Guideline",
    "sha256": "78d3553c67a6df916a58f15a600899a206fd908c60b27480cc31d8830ea2cfe6",
@@ -2681,7 +2681,7 @@
   },
   {
    "id": "in-giani-zail-singh-campus-college-of-engineering-technology-sve",
-   "naziv": "Giani Zail Singh Campus College of Engineering & Technology",
+   "naziv": "Maharaja Ranjit Singh Punjab Technical University",
    "url": "https://www.mrsptu.ac.in/uploads2023/daa_notifications/175_Notification_Corrigendum-Guidelines_regarding_Conduct_Progress_and_Evaluation_of_MTech_Dissertation.pdf",
    "naslov": "175 Notification - Corrigendum-Guidelines regarding Conduct, Progress and Evaluation of MTech Dissertation",
    "sha256": "8b40e5b83ccd0c759c5e99c9670ce19ee9532865e00d518929a042b7510fa470",
@@ -2691,7 +2691,7 @@
   },
   {
    "id": "in-giani-zail-singh-campus-college-of-engineering-technology-sve",
-   "naziv": "Giani Zail Singh Campus College of Engineering & Technology",
+   "naziv": "Maharaja Ranjit Singh Punjab Technical University",
    "url": "https://www.mrsptu.ac.in/uploads2021/daa_notifications/Notification-120%20Extension%20fo%20date%20for%20submission%20of%20PG%20Thesis%20of%20various%20programs15-12-2021.pdf",
    "naslov": "Notification-120 Extension of date for submission of PG Thesis of various programs (MTech/MPharm/MSc etc).",
    "sha256": "ab3986ceb4c7eb5cca17fb70bcc57de4adcd264fefdcd522a6b722e670864c51",
@@ -2762,7 +2762,7 @@
   },
   {
    "id": "in-sids-sve",
-   "naziv": "SIDS",
+   "naziv": "Sibar Institute of Dental Sciences",
    "url": "https://sids.ac.in/wp-content/uploads/2022/07/1.-Dissertation-Guidelines-Dr.-NTRUHS.doc",
    "naslov": "1. Dissertation-Guidelines-Dr.-NTRUHS",
    "sha256": "b16b9cc19d6d4ca79890cb4cea868fea56be135835dbc361f7bd40d0d94a2682",
@@ -2796,7 +2796,7 @@
   },
   {
    "id": "in-sids-sve",
-   "naziv": "SIDS",
+   "naziv": "Sibar Institute of Dental Sciences",
    "url": "https://sids.ac.in/wp-content/uploads/2023/01/PG-Dissertation-Guidelines-Dr.-YSRUHS.pdf",
    "naslov": "PG Dissertation Guidelines – Dr. YSRUHS",
    "sha256": "cd24665fcabb82881c2bd29d88376a8185e8f24835c6fb54a59303eff0ef108c",
@@ -2833,7 +2833,7 @@
   },
   {
    "id": "in-allahabad-university-sve",
-   "naziv": "Allahabad University",
+   "naziv": "University of Allahabad",
    "url": "https://www.allduniv.ac.in/backend/uploads/19/October/2026/pre-presentation_for_ph_d_thesis_submission_of_mr_satyam_tripathi.pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH",
    "naslov": "pre-presentation_for_ph_d_thesis_submission_of_mr_satyam_tripathi.pdf",
    "sha256": "b00ccdc1c0842c986918094a115130f1c6a9b6749fb4744ca73a56464d362373",
@@ -2843,7 +2843,7 @@
   },
   {
    "id": "in-allahabad-university-sve",
-   "naziv": "Allahabad University",
+   "naziv": "University of Allahabad",
    "url": "https://www.allduniv.ac.in/backend/uploads/19/October/2026/pre-ph_d_presentation_for_thesis_submission_of_ms_saiqua_siddiqui_will_be_on_june_20_2024.pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH",
    "naslov": "pre-ph_d_presentation_for_thesis_submission_of_ms_saiqua_siddiqui_will_be_on_june_20_2024.pdf",
    "sha256": "37c800d5ab12acd6d07c76318b14bbdc19b3d38a9f5f742002edabb5d7c70df6",
@@ -2853,7 +2853,7 @@
   },
   {
    "id": "in-allahabad-university-sve",
-   "naziv": "Allahabad University",
+   "naziv": "University of Allahabad",
    "url": "https://www.allduniv.ac.in/backend/uploads/19/October/2026/notice_regarding_pre_presentation_for_ph_d_thesis_submission_of_mr_pramod_kumar_vishwakarm.pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH",
    "naslov": "notice_regarding_pre_presentation_for_ph_d_thesis_submission_of_mr_pramod_kumar_vishwakarm.pdf",
    "sha256": "e194a74c439a159d8e7847e6f1a54c98c2dad823ab976b5d4db34da0453b36fe",
@@ -2863,7 +2863,7 @@
   },
   {
    "id": "in-allahabad-university-sve",
-   "naziv": "Allahabad University",
+   "naziv": "University of Allahabad",
    "url": "https://www.allduniv.ac.in/backend/uploads/19/October/2026/notice_regarding_pre_ph_d_thesis_submission_presentation_of_ms_bushra_khan.pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH",
    "naslov": "notice_regarding_pre_ph_d_thesis_submission_presentation_of_ms_bushra_khan.pdf",
    "sha256": "375baa5342851e61b033d3e373881f6935160a021ea25d4b69b39e391f534576",
@@ -2873,7 +2873,7 @@
   },
   {
    "id": "in-allahabad-university-sve",
-   "naziv": "Allahabad University",
+   "naziv": "University of Allahabad",
    "url": "https://www.allduniv.ac.in/backend/uploads/19/October/2026/notice_regarding_pre_ph_d_thesis_submission_presentation_of_mrs_priyanka_singh.pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH",
    "naslov": "notice_regarding_pre_ph_d_thesis_submission_presentation_of_mrs_priyanka_singh.pdf",
    "sha256": "afc243b388475bf1620e1b34d788be3139970f755af4bc9c58cbe0e409cacf72",
@@ -2883,7 +2883,7 @@
   },
   {
    "id": "in-allahabad-university-sve",
-   "naziv": "Allahabad University",
+   "naziv": "University of Allahabad",
    "url": "https://www.allduniv.ac.in/backend/uploads/19/October/2026/notice_regarding_pre_ph_d_thesis_submission_presentation_of_mrs_deepa_singh.pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH",
    "naslov": "notice_regarding_pre_ph_d_thesis_submission_presentation_of_mrs_deepa_singh.pdf",
    "sha256": "b0f2aab46c95aed5cd560846d00e2e5f24800cf7681ce93eafb25fd67ac58ef3",
@@ -2893,7 +2893,7 @@
   },
   {
    "id": "in-allahabad-university-sve",
-   "naziv": "Allahabad University",
+   "naziv": "University of Allahabad",
    "url": "https://www.allduniv.ac.in/backend/uploads/19/October/2026/notice_regarding_pre_ph_d_thesis_submission_presentation_of_mrs_aarti_jaiswal.pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH",
    "naslov": "notice_regarding_pre_ph_d_thesis_submission_presentation_of_mrs_aarti_jaiswal.pdf",
    "sha256": "9168a2fd38efb4b27199c0ab8919998e0496c288941b5fbe590f641ba0043425",
@@ -2903,7 +2903,7 @@
   },
   {
    "id": "in-allahabad-university-sve",
-   "naziv": "Allahabad University",
+   "naziv": "University of Allahabad",
    "url": "https://www.allduniv.ac.in/backend/uploads/19/October/2026/notice_regarding_pre_ph_d_thesis_submission_presentation_of_mr_praveen_kumar_singh.pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH",
    "naslov": "notice_regarding_pre_ph_d_thesis_submission_presentation_of_mr_praveen_kumar_singh.pdf",
    "sha256": "8ed4f9b52032f40ddc1abd9b8847f0d6db89efafa2cf007084fad16eb7d4dbf0",
@@ -2913,7 +2913,7 @@
   },
   {
    "id": "in-allahabad-university-sve",
-   "naziv": "Allahabad University",
+   "naziv": "University of Allahabad",
    "url": "https://www.allduniv.ac.in/backend/uploads/19/October/2026/notice_regarding_pre_ph_d_thesis_submission_presentation_of_mr_anshu_kumar_singh.pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH",
    "naslov": "notice_regarding_pre_ph_d_thesis_submission_presentation_of_mr_anshu_kumar_singh.pdf",
    "sha256": "ba9b4b418fbbef5b63022eca0a4c138e789232540c2d018eee07504a5275529b",
@@ -2923,7 +2923,7 @@
   },
   {
    "id": "in-allahabad-university-sve",
-   "naziv": "Allahabad University",
+   "naziv": "University of Allahabad",
    "url": "https://www.allduniv.ac.in/backend/uploads/19/October/2026/notice_regarding_pre_-ph_d_presentation_for_thesis_submission_of_ms_rutam_biswal_on_may_9.pdf",
    "naslov": "Open in new tab",
    "sha256": "6973a68315833ed66c458bb5188b73f3e24c7aeb76fbffe7a01f3e5422e16aa4",
@@ -2933,7 +2933,7 @@
   },
   {
    "id": "in-allahabad-university-sve",
-   "naziv": "Allahabad University",
+   "naziv": "University of Allahabad",
    "url": "https://www.allduniv.ac.in/backend/uploads/19/October/2026/notice_regarding_pre_-ph_d_presentation_for_thesis_submission_of_ms_rutam_biswal_on_may_9-1.pdf",
    "naslov": "Open in new tab",
    "sha256": "898af08eb51b3ffaaefdcd614bff36bcf082d97b654b844d04999bf75d4b8350",
@@ -2943,7 +2943,7 @@
   },
   {
    "id": "in-allahabad-university-sve",
-   "naziv": "Allahabad University",
+   "naziv": "University of Allahabad",
    "url": "https://www.allduniv.ac.in/backend/uploads/19/October/2026/notice_regarding_pre_-ph_d_presentation_for_thesis_submission_of_mrs_arushi_pandey.pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH",
    "naslov": "notice_regarding_pre_-ph_d_presentation_for_thesis_submission_of_mrs_arushi_pandey.pdf",
    "sha256": "e665f0c3e6c45b5a5e5ef23dd1a7527f1315387dcff8a26f11bc303158e73d7d",
@@ -2963,7 +2963,7 @@
   },
   {
    "id": "in-calicut-regional-engineering-college-sve",
-   "naziv": "Calicut Regional Engineering College",
+   "naziv": "National Institute of Technology Calicut",
    "url": "https://nitc.ac.in/imgserver/uploads/attachments/phd-thesis-format-guidelines_318_0.docx",
    "naslov": "Print",
    "sha256": "d9058b86f8d5afd87754730607312adf770efd6ccdb27b37926adc942de51111",
@@ -2988,7 +2988,7 @@
   },
   {
    "id": "in-nalanda-international-university-sve",
-   "naziv": "Nalanda International University",
+   "naziv": "Nalanda University",
    "url": "https://nalandauniv.edu.in/programmes/shs-ma-programme/",
    "naslov": "Nalanda University | SHS MA Programme - Nalanda University",
    "sha256": "78c869ddb925dbfccc842036bfc2c2322a7147bc5bc1f7723e64567a5f5e7854",
@@ -3012,7 +3012,7 @@
   },
   {
    "id": "in-nsktu-sve",
-   "naziv": "NSKTU",
+   "naziv": "National Sanskrit University",
    "url": "https://nsktu.ac.in/wp-content/uploads/2026/07/Check-List-for-Submission-of-Thesis.pdf",
    "naslov": "Check List for Submission of Thesis",
    "sha256": "21d9f4fd9ecf9736e5027beddc14bfca8c426a0f723b57be0e2da7a353545336",
@@ -3073,7 +3073,7 @@
   },
   {
    "id": "in-bir-tikendrajit-university-sve",
-   "naziv": "BTU",
+   "naziv": "Bir Tikendrajit University",
    "url": "https://www.birtikendrajituniversity.ac.in/documents/Guidelines_for_thesis.pdf",
    "naslov": "Guidelines for Thesis",
    "sha256": "ab961f3b49582136ae56866eacf5be34062e00a77be932b0a33d0bbc9b91e205",
@@ -3152,8 +3152,8 @@
    }
   },
   {
-   "id": "in-niet-sve-2",
-   "naziv": "NIET",
+   "id": "in-niet-2-sve",
+   "naziv": "Noida Institute of Engineering and Technology",
    "url": "https://www.niet.co.in/assets/frontend/pdf/GUIDELINES-FOR-PREPARING-THE%20M.TECH-THESIS.pdf",
    "naslov": "Guidelines For Preparing the M.Tech Thesis",
    "sha256": "148fe8e0376ce8ee3ca42fa9e62aa1ed72096fb63d8467d4049bd8510a4a97b1",
@@ -3191,7 +3191,7 @@
   },
   {
    "id": "in-deccan-college-sve",
-   "naziv": "Deccan College",
+   "naziv": "Deccan College Post Graduate and Research Institute",
    "url": "https://www.dcpune.ac.in/pdf/MA%20Dissertation%20rules.pdf",
    "naslov": "open in pdf",
    "sha256": "a886931c8f20f187a412f9489bd48ea2daa88b80c49810683e3d5d3a0d0e77bd",
@@ -3272,7 +3272,7 @@
   },
   {
    "id": "in-south-gujarat-university-sve",
-   "naziv": "South Gujarat University",
+   "naziv": "Veer Narmad South Gujarat University",
    "url": "https://vnsgu.ac.in/uploads/assetlinks/f9e4d45f-e893-48e9-b344-d754687c2dac.pdf",
    "naslov": "• Circular for M.Phil/Ph.D. Desertion / Thesis Submission",
    "sha256": "f15d4b0156ee2cd5abfb2f739745badae38ff0492f97e3717ce68bc45e250a53",
@@ -3282,7 +3282,7 @@
   },
   {
    "id": "in-south-gujarat-university-sve",
-   "naziv": "South Gujarat University",
+   "naziv": "Veer Narmad South Gujarat University",
    "url": "https://vnsgu.ac.in/uploads/assetlinks/e697ad28-517c-42e4-8158-6ab4ed90331b.pdf",
    "naslov": "Submission of Soft Copy of PhD Thesis and MPhil Dissertation",
    "sha256": "b5fa60b1abfa5fb09c9e4f49c4b6d509f14457bececd333dffa0a7a8628f4f9e",
@@ -3292,7 +3292,7 @@
   },
   {
    "id": "in-south-gujarat-university-sve",
-   "naziv": "South Gujarat University",
+   "naziv": "Veer Narmad South Gujarat University",
    "url": "https://vnsgu.ac.in/uploads/assetlinks/56b74d26-d468-48dc-b184-9fdbbcd84d99.pdf",
    "naslov": "• Master of Philosophy Thesis Submission Form",
    "sha256": "283b744b200ba0f8499797e1ff0d231c064e53e3be0653c771c211eab0d71041",
@@ -3302,7 +3302,7 @@
   },
   {
    "id": "in-south-gujarat-university-sve",
-   "naziv": "South Gujarat University",
+   "naziv": "Veer Narmad South Gujarat University",
    "url": "https://vnsgu.ac.in/uploads/assetlinks/305fbd3a-083b-49c0-8b3a-01727d9c2053.pdf",
    "naslov": "• Doctor of Philosophy Thesis Submission Form",
    "sha256": "2e3ba5ba0e50c4542a9852f2887d12b01863df686dd1695da6f4b20090205076",
@@ -3312,7 +3312,7 @@
   },
   {
    "id": "in-south-gujarat-university-sve",
-   "naziv": "South Gujarat University",
+   "naziv": "Veer Narmad South Gujarat University",
    "url": "https://vnsgu.ac.in/uploads/assetlinks/1d9caf19-2ce8-43b0-8973-d2229f673b72.pdf",
    "naslov": "Term Paper Submission Date & Topics & Guide List Sem 3 (2025-26)",
    "sha256": "4275b931366f0bbb57d0ae07fd16c1b83e8102c91a88abd1d4fc29f1fdad1367",
@@ -3321,8 +3321,8 @@
    "sporno": {}
   },
   {
-   "id": "in-sage-sve-2",
-   "naziv": "SAGE",
+   "id": "in-sage-2-sve",
+   "naziv": "SAGE University Indore",
    "url": "https://sageuniversity.in/assets/phdcircular/2025/December/Ph.D.%20Thesis_Summary_Submission_Letter_17th_December_2025_1012.pdf",
    "naslov": "• Ph.D. Thesis Summary Submission Letter 17th December 2025 1012",
    "sha256": "6557415dd619ce7e7cb78f3d2e6f682b9e895c4a0d14e4202770272807025c4b",
@@ -3371,7 +3371,7 @@
   },
   {
    "id": "in-dr-subhash-university-sve",
-   "naziv": "DSU",
+   "naziv": "Dr. Subhash University",
    "url": "https://dsuni.ac.in/wp-content/uploads/2026/12/DSU-Thesis-Guidelines.pdf",
    "naslov": "DSU Thesis Guidelines",
    "sha256": "3960863bc664124f88867909d609e6c2aef2c3c4e79de1bebc8f6a7061a2fd73",
@@ -3410,7 +3410,7 @@
   },
   {
    "id": "in-dr-subhash-university-sve",
-   "naziv": "DSU",
+   "naziv": "Dr. Subhash University",
    "url": "https://dsuni.ac.in/wp-content/uploads/2026/09/DSU-Thesis-Guidelines.pdf",
    "naslov": "DSU Thesis Guidelines",
    "sha256": "33ae8e7e13186532af4fdfd732442b7081b5b106e7a34d6f16c9c71757023280",
@@ -3736,7 +3736,7 @@
   },
   {
    "id": "in-dmvrif-sve",
-   "naziv": "DMVRIF",
+   "naziv": "Debapriya Mukhopadhyay Vision Research Institute & Foundation",
    "url": "https://www.dmvri.in/library/dmvrif-insights-publications/the-explorers/content-guidelines",
    "naslov": "DMVRIF - Content Guidelines",
    "sha256": "a51262703b454f1baa6fc002ef41578cce060f69166f4e2375c839fb44f48a4a",
@@ -3760,7 +3760,7 @@
   },
   {
    "id": "in-krishna-university-sve",
-   "naziv": "KRU",
+   "naziv": "Krishna University",
    "url": "https://kru.ac.in/wp-content/uploads/2021/03/RDCircular-for-thesis-template.pdf",
    "naslov": "RDCircular for thesis template",
    "sha256": "dc4142bc123a831c3d3399fb89b81c545ebbb065f65608d6fbbca55e6d5bc1aa",
@@ -3770,7 +3770,7 @@
   },
   {
    "id": "in-sms-varanasi-sve",
-   "naziv": "SMS Varanasi",
+   "naziv": "School of Management Sciences, Varanasi",
    "url": "https://smsvaranasi.ac.in/media/notices/NOTICE---BBA-VI---Faculty---Dissertation-Report-Submission.pdf",
    "naslov": "NOTICE---BBA-VI---Faculty---Dissertation-Report-Submission.pdf",
    "sha256": "48e9140462fe5bdb504aedbe881841b314389b203db9f3dbd8057746f81794e2",
@@ -3780,7 +3780,7 @@
   },
   {
    "id": "in-malla-reddy-vishwavidyapeeth-sve",
-   "naziv": "MRV",
+   "naziv": "Malla Reddy Vishwavidyapeeth",
    "url": "https://mrvv.edu.in/wp-content/uploads/2026/07/MRV-Thesis-Ph.D.-2026-January-Batch-Submission-of-Preliminary-Synopsis-of-Admitted-Students-for-approval-and-allocation-of-Registration-Numbers.pdf",
    "naslov": "MRV- Thesis-Ph.D. 2026 January Batch- Submission of Preliminary Synopsis of Admitted Students for approval and allocation of Registration Numbers",
    "sha256": "9d2d88afdd941aa9cea1e511b7d68971a0254db0d3a7723c60c3aa67a92f8f24",
@@ -3790,7 +3790,7 @@
   },
   {
    "id": "in-malla-reddy-vishwavidyapeeth-sve",
-   "naziv": "MRV",
+   "naziv": "Malla Reddy Vishwavidyapeeth",
    "url": "https://mrvv.edu.in/wp-content/uploads/2026/07/MRV-Thesis-Ph.D.-2025-July-Batch-Submission-of-Preliminary-Synopsis-of-Admitted-Students-for-approval-and-allocation-of-Registration-Numbers.pdf",
    "naslov": "MRV- Thesis-Ph.D. 2025 July Batch- Submission of Preliminary Synopsis of Admitted Students for approval and allocation of Registration Numbers",
    "sha256": "cd0352f76d37bf779f69115883e56cc864e08dcfc6e971fef68b5cad3b0fd35f",
@@ -3800,7 +3800,7 @@
   },
   {
    "id": "in-birla-global-university-sve",
-   "naziv": "BGU",
+   "naziv": "Birla Global University",
    "url": "https://bgu.ac.in/wp-content/uploads/2023/05/Circular-for-an-Open-Seminar-for-Pre-submission-presentation-of-the-Ph.D.-Thesis-by-by-our-scholar-Ms.-Priyadarsini-Pattnaik-27-May-2023.pdf",
    "naslov": "Circular for an Open Seminar for Pre-submission presentation of the Ph.D. Thesis by by our scholar Ms. Priyadarsini Pattnaik-27 May 2023",
    "sha256": "e3178ae7b12498d40771f6b9eb70c141d3861988689f8638e3374f6e5c1400f3",
@@ -3810,7 +3810,7 @@
   },
   {
    "id": "in-rimt-sve",
-   "naziv": "RIMT",
+   "naziv": "RIMT University",
    "url": "https://rimt.ac.in/wp-content/uploads/2024/01/Research-Thesis-Guidelines.pdf",
    "naslov": "Research-Thesis-Guidelines",
    "sha256": "577afd1af49ef9c613b36fd47cd836d891f491f335a4b49e52c59c63ca090975",
@@ -4024,7 +4024,7 @@
   },
   {
    "id": "in-sndt-women-s-university-sve",
-   "naziv": "SNDT Women's University",
+   "naziv": "Shreemati Nathibai Damodar Thackersey Women's University",
    "url": "https://sndt.ac.in/pdf/courses/phd/2024/guidelines-for-preparation-and-submission-of-phd-thesis.pdf",
    "naslov": "guidelines-for-preparation-and-submission-of-phd-thesis.pdf",
    "sha256": "dc3fb96b8ffea1f641123bf316fff39b350f84095ffd5d79328f0afeb8565f03",
@@ -4077,7 +4077,7 @@
   },
   {
    "id": "in-aiims-mg-sve",
-   "naziv": "AIIMS MG",
+   "naziv": "All India Institute of Medical Sciences, Mangalagiri",
    "url": "https://www.aiimsmangalagiri.edu.in/wp-content/uploads/2026/09/Circular-Thesis-Submission-for-July-2026.pdf",
    "naslov": "Circular",
    "sha256": "e7a9ffcec5b9bd2d37cb289b181d1cfd104533afeeb1bed742e190c37808ecaa",
@@ -4087,7 +4087,7 @@
   },
   {
    "id": "in-aiims-mg-sve",
-   "naziv": "AIIMS MG",
+   "naziv": "All India Institute of Medical Sciences, Mangalagiri",
    "url": "https://www.aiimsmangalagiri.edu.in/wp-content/uploads/2024/06/Circular-for-Submission-of-Thesis-Protocol-by-P.G.-Medical-students-JR-Academics-enrolled-in-July-2022-session-at-AIIMS-Mangalagiri.pdf",
    "naslov": "Notice",
    "sha256": "51a0488e27e92cd6e09824ed44da59b3f3cb5e7b00c3b6acab3fc53c16335671",
@@ -4097,7 +4097,7 @@
   },
   {
    "id": "in-aiims-mg-sve",
-   "naziv": "AIIMS MG",
+   "naziv": "All India Institute of Medical Sciences, Mangalagiri",
    "url": "https://www.aiimsmangalagiri.edu.in/wp-content/uploads/2024/06/Circular-for-Submission-of-Thesis-Protocol-by-P.G.-Medical-students-JR-Academics-enrolled-in-January-2023-session-at-AIIMS-Mangalagiri.pdf",
    "naslov": "Notice",
    "sha256": "86e13fda930c87f5a014c43d0681ddbe7b61f18d7d55ad7a7bf6f615a84dafe4",
@@ -4107,7 +4107,7 @@
   },
   {
    "id": "in-aiims-mg-sve",
-   "naziv": "AIIMS MG",
+   "naziv": "All India Institute of Medical Sciences, Mangalagiri",
    "url": "https://www.aiimsmangalagiri.edu.in/wp-content/uploads/2024/06/Circular-for-Submission-of-Thesis-Protocol-by-P.G.-Medical-Students-JR-Academic-enrolled-in-July-2023-session-at-AIIMS-Mangalagiri.pdf",
    "naslov": "Notice",
    "sha256": "7a6925a3b8ac1ac97560f535bff8ecbd368103f0b9a04c921349aa89ac33bb58",
@@ -4117,7 +4117,7 @@
   },
   {
    "id": "in-aiims-mg-sve",
-   "naziv": "AIIMS MG",
+   "naziv": "All India Institute of Medical Sciences, Mangalagiri",
    "url": "https://www.aiimsmangalagiri.edu.in/wp-content/uploads/2024/06/Circular-for-Revised-timeline-for-Submission-of-Thesis-Protocol-by-P.G.-Medical-students-JR-Academics-enrolled-in-the-July-2023-session-at-AIIMS-Mangalagiri.pdf",
    "naslov": "Notice",
    "sha256": "bf94409f372f30e6d2858b6814cdc2042311493aa67363e9db4dfd394b7b4ead",
@@ -4206,8 +4206,8 @@
    "sporno": {}
   },
   {
-   "id": "in-mahatma-gandhi-university-sve-2",
-   "naziv": "Mahatma Gandhi University",
+   "id": "in-mahatma-gandhi-university-2-sve",
+   "naziv": "Mahatma Gandhi University, Nalgonda",
    "url": "https://mguniversity.ac.in/uploads/syllabus/Rules_and_Regulations/UG%20VI%20Sem%20Optional%20Papers%20and%20Guidelines%20for%20Project%20report.pdf",
    "naslov": "UG VI Sem",
    "sha256": "336da3ebaa6976fe414f7121fea73f3d7724d945eb47bc64847b4bd0232c229e",
@@ -4217,7 +4217,7 @@
   },
   {
    "id": "in-uem-jaipur-sve",
-   "naziv": "UEM Jaipur",
+   "naziv": "University of Engineering & Management, Jaipur",
    "url": "https://jaipur.uem.edu.in/department-phd/submission-of-thesis/",
    "naslov": "Guidelines for the Submission of Thesis - UEM Jaipur",
    "sha256": "972f92e8d0088bd81621cf0919051dd6ffc6acd5ae67d427f42be35e04772797",
@@ -4380,7 +4380,7 @@
   },
   {
    "id": "in-sigma-sve",
-   "naziv": "Sigma",
+   "naziv": "Sigma University",
    "url": "https://sigmauniversity.ac.in/wp-content/uploads/2025/06/1.-Research-Policy-Thesis-format-guidelines.pdf",
    "naslov": "Research Policy & Thesis format guidelines",
    "sha256": "67c3a2b3d9d78700515e7c9737a575e87babbe48600e46d76c8c1b2b4792a4b6",
@@ -4419,7 +4419,7 @@
   },
   {
    "id": "in-amravati-university-sve",
-   "naziv": "Amravati University",
+   "naziv": "Sant Gadge Baba Amravati University",
    "url": "https://sgbau.ac.in/PhDCell/pdf/Extension-submission-thesis-2022.pdf",
    "naslov": "Extra-Ordinary Notification No. 315/2022(Extension of Date for submission of thesis for Ph.D. Students",
    "sha256": "d0ac87759fd753f085e1dc9ca5637c6dc567d4a620768368417e61afcd4906d6",
@@ -4522,7 +4522,7 @@
   },
   {
    "id": "in-s-v-university-sve",
-   "naziv": "S. V. University",
+   "naziv": "Sri Venkateswara University",
    "url": "https://svuniversity.edu.in/ph-d-regulations/",
    "naslov": "Ph.D. Regulations – Sri Venkateswara University, Tirupati",
    "sha256": "d0f0f9f05198d692e25afd7850ee0e6a3a6e1411fe08c6dd79f267eb37e97508",

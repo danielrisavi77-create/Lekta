@@ -11459,5 +11459,2933 @@
       "type": "pdf",
       "hash": "bdb05db8186de4d8d8736ae9b8f341c84ac9c635445de88aa4f0d7da83a4aead"
     }
+  },
+  {
+    "id": "in-annexure-19-guidelines-for-thesis-preparation",
+    "kind": "guidelines",
+    "title": "Alliance University: Annexure 19 Guidelines for Thesis Preparation",
+    "url": "https://www.alliance.edu.in/wp-content/uploads/2026/04/Annexure-19-Guidelines-for-Thesis-Preparation.docx",
+    "publisher": "Alliance University",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-annexure-19-guidelines-for-thesis-preparation.txt",
+    "snapshotHash": "fccc8e4e336b2f9a8d9e98a58d1760ceabedcebcd777d016f1661b3fd0d03b68",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "docx",
+      "hash": "42ee41b84afd7922127ab09472c4601289d5da2a08f2a487f397254c6147f399"
+    }
+  },
+  {
+    "id": "in-ph-d-entomology-ph-d-2022-23",
+    "kind": "guidelines",
+    "title": "Faculty of Agriculture, Annamalai University: Ph D Entomology Ph D 2022 23",
+    "url": "https://www.annamalaiuniversity.ac.in/studport/download/Handbook/2022-23/Agri/Ph.D.Entomology%20Ph.D.%202022-23.pdf",
+    "publisher": "Annamalai University",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-ph-d-entomology-ph-d-2022-23.txt",
+    "snapshotHash": "d4abc553ce967d1ca27f9e2d1a0f0a1a484177f788b893219096eb91dbcb4322",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "277a9d533f304cca1fa8150599f81b77f417d12a167caf669ad42602300fc9d1"
+    }
+  },
+  {
+    "id": "in-guidelines-thesis-dissertaion-report-ph-d-b-tech-m-tech",
+    "kind": "guidelines",
+    "title": "Bharatiya Vidya Bhavan's Sardar Patel College of Engineering: Guidelines thesis dissertaion report Ph D, B Tech , M Tech",
+    "url": "https://www.spce.ac.in/Documents/Scheme&Syllabus/Guidelines%20thesis%20dissertaion%20report-%20Ph.D,%20B.%20Tech.%20,%20M.%20Tech.pdf",
+    "publisher": "Bharatiya Vidya Bhavan's Sardar Patel College of Engineering",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-guidelines-thesis-dissertaion-report-ph-d-b-tech-m-tech.txt",
+    "snapshotHash": "1444b8906e504d12d2aa08bd2ff660870a83aaccc812fefee0deadd3e5b25439",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "f0576bcd6c9b00ec3e09533e770ee68fa623c269dd11075670f4d6648e12b3ec"
+    }
+  },
+  {
+    "id": "in-guidelines-for-thesis",
+    "kind": "guidelines",
+    "title": "Bir Tikendrajit University: Guidelines for thesis",
+    "url": "https://www.birtikendrajituniversity.ac.in/documents/Guidelines_for_thesis.pdf",
+    "publisher": "Bir Tikendrajit University",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-guidelines-for-thesis.txt",
+    "snapshotHash": "6e6d16cba1fb5725b0a4e0a634f35f8fd3ccda70ccfe87c43d8b81d0bd9fe2f3",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "ab961f3b49582136ae56866eacf5be34062e00a77be932b0a33d0bbc9b91e205"
+    }
+  },
+  {
+    "id": "in-ph-d-regulations-2022",
+    "kind": "guidelines",
+    "title": "BLDE (Deemed to be University): Ph D Regulations 2022",
+    "url": "https://bldedu.ac.in/wp-content/uploads/2023/08/Ph.D.-Regulations-2022.pdf",
+    "publisher": "BLDE (Deemed to be University)",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-ph-d-regulations-2022.txt",
+    "snapshotHash": "c166be7203a3c9abd80189874f25c685328c70a481a2cbe6ddb45dd706f714f7",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "349995425f9433a30a59fc679a8327cbaa61767e0d2bf6f9d7ace16c3ada3e6f"
+    }
+  },
+  {
+    "id": "in-17-manual-for-preparation-of-phd-thesis",
+    "kind": "guidelines",
+    "title": "Centurion University of Technology and Management: 17 Manual for preparation of Ph D thesis",
+    "url": "https://cutm.ac.in/wp-content/uploads/PhD/2024/17.%20Manual%20for%20preparation%20of%20PhD%20thesis.pdf",
+    "publisher": "Centurion University of Technology and Management",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-17-manual-for-preparation-of-phd-thesis.txt",
+    "snapshotHash": "c0f1027908e6663cf2a5659f387e21ccc43e7761981a94c101c9de23cc04656e",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "2642356433612ceae0f5742dde28b282bd0c2b17aeb5a2dcc2b95592a5467e0a"
+    }
+  },
+  {
+    "id": "in-guidelines-for-preparation-of-phd-thesis",
+    "kind": "guidelines",
+    "title": "Chandigarh University: Guidelines for preparation of phd thesis",
+    "url": "https://www.cuchd.in/phd-me-admissions/brochure/guidelines-for-preparation-of-phd-thesis.pdf",
+    "publisher": "Chandigarh University",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-guidelines-for-preparation-of-phd-thesis.txt",
+    "snapshotHash": "3ef3cac1efc45a828e95ace184d1e987574e9f77854f2607a6d74d2245e70a35",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "6b4d28dc87779915783890130a365335a4569654a864104c16795e3b523316e7"
+    }
+  },
+  {
+    "id": "in-guidelines-thesis",
+    "kind": "guidelines",
+    "title": "Chandigarh University Uttar Pradesh: Guidelines thesis",
+    "url": "https://www.culko.in/docs/phd/guidelines-thesis.pdf",
+    "publisher": "Chandigarh University Uttar Pradesh",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-guidelines-thesis.txt",
+    "snapshotHash": "6649a383028a0c8f0bc5791609c2eee6175ad61942575f81d80a880df754c447",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "note": "Skenirani PDF: citat je procitan sa slike. Boduje se tek kad se s njim slozi neovisan OCR (scripts/svijet/prijepis.mts, ocrTranscript).",
+    "ocrTranscript": {
+      "textHash": "6649a383028a0c8f0bc5791609c2eee6175ad61942575f81d80a880df754c447",
+      "verifiedBy": "OCR i agent, dva neovisna citanja (nalog vlasnika 2026-12-27)",
+      "verifiedAt": "2026-12-27"
+    },
+    "original": {
+      "type": "pdf",
+      "hash": "1728ec649361b0fc6f21caf37e61969f79fdd5ccbcdbb1acc659dab65b5c74fa"
+    }
+  },
+  {
+    "id": "in-guidelines-for-writing-phd-thesis-2024",
+    "kind": "guidelines",
+    "title": "Charotar University of Science and Technology: Guidelines for writing Ph D Thesis 2024",
+    "url": "https://www.charusat.ac.in/assets/files/PHD/Guidelines%20for%20writing%20PhD%20Thesis%202024.pdf",
+    "publisher": "Charotar University of Science and Technology",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-guidelines-for-writing-phd-thesis-2024.txt",
+    "snapshotHash": "4ff74e0ef55d19c7825485dc002b9c05c295d99c8161610a26e2ea8fcd734e2f",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "2fd49205878a33f7dca8fb6a9b72a08d717ff59e08ba1243ce52c807b105f381"
+    }
+  },
+  {
+    "id": "in-phd-regulations-2025",
+    "kind": "guidelines",
+    "title": "Chettinad Academy of Research and Education: Ph D Regulations 2025",
+    "url": "https://care.edu.in/wp-content/uploads/2025/07/PhD_Regulations_2025.pdf",
+    "publisher": "Chettinad Academy of Research and Education",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-phd-regulations-2025.txt",
+    "snapshotHash": "8c6ce3eebdb79670b8ded1a4dcf7121b27dd7e114b37e26e484202c49930c9ef",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "7fc073398da0a650226139fd0cfe6a9c6593bf768188215022e82589317fd12a"
+    }
+  },
+  {
+    "id": "in-guidelines-conduct-of-m-e-thesis-final",
+    "kind": "guidelines",
+    "title": "Chitkara University: Guidelines conduct of M E Thesis final",
+    "url": "https://www.chitkara.edu.in/wp-content/uploads/2014/02/Guidelines-conduct-of-M.E.-Thesis-final.doc",
+    "publisher": "Chitkara University",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-guidelines-conduct-of-m-e-thesis-final.txt",
+    "snapshotHash": "e692a955eb059306905a67eb38a0487da69cabf24190ec60dfb754891017d22f",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "doc",
+      "hash": "d52fdb5997540eda84ac107bf5b1b5689334adb1ce5409bbff533685b160f11f"
+    }
+  },
+  {
+    "id": "in-phd-thesis-printing-guidelines-apa-updated-22-july-2025",
+    "kind": "guidelines",
+    "title": "Christ University: Ph D Thesis printing Guidelines APA Updated 22 July 2025",
+    "url": "https://christuniversity.in/uploads/userfiles/file/PhD%20Thesis%20printing%20Guidelines%20-%20APA%20-%20Updated%2022%20July%202025.pdf",
+    "publisher": "Christ University",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-phd-thesis-printing-guidelines-apa-updated-22-july-2025.txt",
+    "snapshotHash": "5839078147a125b55b94cea1a53df1db8eab395760c11d6c0ca6f428a98e6a4b",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "46b9a9dd023a70657342b1425ebf69950c2036888f5dbfd05d740eab6a5745d1"
+    }
+  },
+  {
+    "id": "in-phd-thesis-printing-guidelines-revised",
+    "kind": "guidelines",
+    "title": "Christ University: Ph D Thesis Printing Guidelines Revised",
+    "url": "https://christuniversity.in/uploads/userfiles/file/ADMISSIONS/2027/BCC/PhD_Thesis_Printing_Guidelines_Revised.pdf",
+    "publisher": "Christ University",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-phd-thesis-printing-guidelines-revised.txt",
+    "snapshotHash": "b0aa691dc7885e63989f55d410ae9658cd7f97a252c760547330467e7d0d67ee",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "5966f0a16d57d8346b082574135c837b84c1714de0ac05f5181ca8455bca1cd0"
+    }
+  },
+  {
+    "id": "in-thesis-format",
+    "kind": "guidelines",
+    "title": "CMR University: Thesis format",
+    "url": "https://cmr.edu.in/wp-content/uploads/2025/09/Thesis-format.pdf",
+    "publisher": "CMR University",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-thesis-format.txt",
+    "snapshotHash": "d47304c98248af4f9cf494e6f7db2dd6fa1855353fa73dc6754629001e443337",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "dd938581e72b94c17a5016cb80902be7b51fafde2af775f35d32cf3e68249d88"
+    }
+  },
+  {
+    "id": "in-guidelines-rules-and-regulations-governing-ph-d-programs",
+    "kind": "guidelines",
+    "title": "COEP Technological University: Guidelines Rules and Regulations Governing Ph D Programs",
+    "url": "https://www.coeptech.ac.in/wp-content/uploads/2025/10/Guidelines-Rules-and-Regulations-Governing-Ph.D-Programs.pdf",
+    "publisher": "COEP Technological University",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-guidelines-rules-and-regulations-governing-ph-d-programs.txt",
+    "snapshotHash": "987d00920f318e1fdf8462d55bbd8a76f13b437c42bb7f3fdd54b8d4196b44a3",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "316336ae26f21a4dcd10849ed5d7ec96c287bfca165acb5cf1f4b7eb5c413bc1"
+    }
+  },
+  {
+    "id": "in-guidelines-for-project-report-viva-voce-ba-bswbva",
+    "kind": "guidelines",
+    "title": "Davangere University: Guidelines for Project Report Viva Voce BA BSWBVA",
+    "url": "https://davangereuniversity.ac.in/wp-content/uploads/2026/06/Guidelines-for-Project-Report-Viva-Voce-BA-BSWBVA.pdf",
+    "publisher": "Davangere University",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-guidelines-for-project-report-viva-voce-ba-bswbva.txt",
+    "snapshotHash": "f623ace33b5b57bd9f0ed24cc519cb9349190508ed8b84ab0ce97974cf2889c5",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "note": "Skenirani PDF: citat je procitan sa slike. Boduje se tek kad se s njim slozi neovisan OCR (scripts/svijet/prijepis.mts, ocrTranscript).",
+    "ocrTranscript": {
+      "textHash": "f623ace33b5b57bd9f0ed24cc519cb9349190508ed8b84ab0ce97974cf2889c5",
+      "verifiedBy": "OCR i agent, dva neovisna citanja (nalog vlasnika 2026-12-27)",
+      "verifiedAt": "2026-12-27"
+    },
+    "original": {
+      "type": "pdf",
+      "hash": "8f8d77ae29c29c7b13ce957531968ae9430677f63240f56928692f5dd32599ef"
+    }
+  },
+  {
+    "id": "in-ma-dissertation-rules",
+    "kind": "guidelines",
+    "title": "Deccan College Post Graduate and Research Institute: MA Dissertation rules",
+    "url": "https://www.dcpune.ac.in/pdf/MA%20Dissertation%20rules.pdf",
+    "publisher": "Deccan College Post Graduate and Research Institute",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-ma-dissertation-rules.txt",
+    "snapshotHash": "a0899610a96682be41e386d8ffa0af1dd6a4b5cc96c540a749f431b33a1b2bab",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "a886931c8f20f187a412f9489bd48ea2daa88b80c49810683e3d5d3a0d0e77bd"
+    }
+  },
+  {
+    "id": "in-appendix-guidelines-for-writing-project-report-thesis-disser",
+    "kind": "guidelines",
+    "title": "Dehradun Institute of Technology University: Appendix guidelines for writing project report thesis dissertation",
+    "url": "https://www.dituniversity.edu.in/blog/appendix-guidelines-for-writing-project-report-thesis-dissertation",
+    "publisher": "Dehradun Institute of Technology University",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-appendix-guidelines-for-writing-project-report-thesis-disser.txt",
+    "snapshotHash": "1ee913f43744abeaff576abe2e252e44af39f622c200b1b86ad2d7535b38911f",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "html",
+      "hash": "c237c79a1633e0b64106f6be3f941a124a8a96a897bd6f95b87e5f5b86914b8d"
+    }
+  },
+  {
+    "id": "in-guidelines-for-writing-master-degree-dissertation",
+    "kind": "guidelines",
+    "title": "Doon University: Guidelines for writing master degree dissertation",
+    "url": "https://www.doonuniversity.ac.in/library/wp-content/uploads/2021/03/Guidelines_for_writing_master_degree_dissertation.pdf",
+    "publisher": "Doon University",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-guidelines-for-writing-master-degree-dissertation.txt",
+    "snapshotHash": "4d06f3b70d0013bc0dc53373e7cd24a2b16a14a9a02bad71bf10bc8fb79e16df",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "5cf35e04093ccfac5e9872877434c218e69f4d0fffac41349616b4b3660e5e5d"
+    }
+  },
+  {
+    "id": "in-ph-d-regulation-2016",
+    "kind": "guidelines",
+    "title": "Dr. M.G.R. Educational and Research Institute: Ph D Regulation 2016",
+    "url": "https://drmgrdu.ac.in/uploads/Research/Regulations/Ph.D_Regulation_2016.pdf",
+    "publisher": "Dr. M.G.R. Educational and Research Institute",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-ph-d-regulation-2016.txt",
+    "snapshotHash": "385c0479bc10cbd2936d437ca8d365368f588b97bf96ecca8799f1beeb043e23",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "d186743d7435aaf23a0054701cb0c2f7487141f49b402bf980908a3769af4481"
+    }
+  },
+  {
+    "id": "in-dsu-thesis-guidelines",
+    "kind": "guidelines",
+    "title": "Dr. Subhash University: DSU Thesis Guidelines",
+    "url": "https://dsuni.ac.in/wp-content/uploads/2026/12/DSU-Thesis-Guidelines.pdf",
+    "publisher": "Dr. Subhash University",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-dsu-thesis-guidelines.txt",
+    "snapshotHash": "930a2b4ff7a39340dd6cb442911b85a00b4ac302d9142e0a43ea79991f1d53a0",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "3960863bc664124f88867909d609e6c2aef2c3c4e79de1bebc8f6a7061a2fd73"
+    }
+  },
+  {
+    "id": "in-thesis-preparation-manual-format-2021",
+    "kind": "guidelines",
+    "title": "Garden City University: Thesis Preparation Manual & Format 2021",
+    "url": "https://www.gardencity.university/pdfs/Thesis%20Preparation%20Manual%20&%20Format-2021.docx",
+    "publisher": "Garden City University",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-thesis-preparation-manual-format-2021.txt",
+    "snapshotHash": "67736352573399a9ab41b3421639d2a4107ea29ca433ac759d4943643e6072d0",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "docx",
+      "hash": "513d94c05a3dc7733233f99d431f0d73121b6fe555c15cc86bfd353e0e788695"
+    }
+  },
+  {
+    "id": "in-guidelines-for-b-tech-project-report-writing-2021-22",
+    "kind": "guidelines",
+    "title": "Government College of Engineering, Nagpur: Guidelines for B Tech Project Report Writing 2021 22",
+    "url": "https://gcoen.ac.in/downloads/Guidelines_for-B_Tech_Project_Report_Writing_2021-22.DOCX",
+    "publisher": "Government College of Engineering, Nagpur",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-guidelines-for-b-tech-project-report-writing-2021-22.txt",
+    "snapshotHash": "50e5bbe5e09628e7a437ea4b4a817ebf3726f792ffd9d9c13a828d10bee559a1",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "docx",
+      "hash": "163820a13ac2cbd24d63a0cc9356eb517ad44815db4c5f99dab6b200745176b4"
+    }
+  },
+  {
+    "id": "in-guidelines-of-phd-thesis-preparation",
+    "kind": "guidelines",
+    "title": "Glocal University: Guidelines of Ph D Thesis Preparation",
+    "url": "https://www.glocaluniversity.edu.in/assets/pdf/Guidelines_of_PhD_Thesis_Preparation.pdf",
+    "publisher": "Glocal University",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-guidelines-of-phd-thesis-preparation.txt",
+    "snapshotHash": "237b962b6023f4df28d8853c547a5d4e53a351b23ebef0c170e736489e361e8b",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "56b992a3199f9b26be16c2a47e16a48777518ce91a61eb47f6237ec141a9d97a"
+    }
+  },
+  {
+    "id": "in-thesis-file-format",
+    "kind": "guidelines",
+    "title": "Punjab Technical University: Thesis File Format",
+    "url": "https://ptu.ac.in/wp-content/uploads/2026/08/Thesis-File-Format.pdf",
+    "publisher": "Punjab Technical University",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-thesis-file-format.txt",
+    "snapshotHash": "01c7d13dd1605ad45fb73a2ce738a844b9a847f76d85e05743d4d554b2f50576",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "e0efae2a6580ac141d4cd4d6a3738700e515028f84afd3341c42d01229b3c7fb"
+    }
+  },
+  {
+    "id": "in-guidelines-for-preparation-for-synopsis-thesis-dissertations",
+    "kind": "guidelines",
+    "title": "Indian Institute of Technology Bombay: Guidelines for preparation for synopsis thesis dissertations reports",
+    "url": "https://acad.iitb.ac.in/sites/default/files/Guidelines%20for%20preparation%20for%20synopsis-thesis-dissertations-reports.pdf",
+    "publisher": "Indian Institute of Technology Bombay",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-guidelines-for-preparation-for-synopsis-thesis-dissertations.txt",
+    "snapshotHash": "9bae972cfc319bcd2376fbe84b848f6a6cd8f7b75dbd2e6e7a40c1168a5e5df2",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "0ce9b263a9152f4e95b0f5a6a3ca86d33370d8cf6e3a5e916e4173edb01177ee"
+    }
+  },
+  {
+    "id": "in-phd-annexure-10-form-phd-thesis-submission",
+    "kind": "guidelines",
+    "title": "Indian Institute of Public Health Gandhinagar: Ph D Annexure 10 Form Ph D Thesis Submission",
+    "url": "https://iiphg.edu.in/images/pdfs/PHD/PhD_Annexure_10_Form_PhD_Thesis_Submission.pdf",
+    "publisher": "Indian Institute of Public Health Gandhinagar",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-phd-annexure-10-form-phd-thesis-submission.txt",
+    "snapshotHash": "9d277fb4d7bde78f0272a876edfd89638ecc63a52aa46927729f8a67df4326b7",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "572bf602c2a5d1fc0fe6f16a3501a1dceba72a15ab4e320c5df44a93ada6e174"
+    }
+  },
+  {
+    "id": "in-1763526705-academic-guidelines-phd-23-24",
+    "kind": "guidelines",
+    "title": "Indian Institute of Science Education and Research Kolkata: Academic guidelines phd 23 24",
+    "url": "https://www.iiserkol.ac.in/assets/images/ck_editor_image/1763526705_academic_guidelines_phd_23-24.pdf",
+    "publisher": "Indian Institute of Science Education and Research Kolkata",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-1763526705-academic-guidelines-phd-23-24.txt",
+    "snapshotHash": "2c57f11274eda1b130bc6aebd2dfbc9dad792d31d28ff87450c8dd03e6c1d4eb",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "4a82dd3f2fb3b120f410f0acd9765b7f71878353f5b3dc331c84459a1bca6e9c"
+    }
+  },
+  {
+    "id": "in-guideline-thesis",
+    "kind": "guidelines",
+    "title": "Indian Institute of Technology Kanpur: Guideline thesis",
+    "url": "https://www.iitk.ac.in/doaa/data/GUIDELINE_THESIS.pdf",
+    "publisher": "Indian Institute of Technology Kanpur",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-guideline-thesis.txt",
+    "snapshotHash": "e43e249dfa2765818a926d7aa24333c0af5969cffdf061a2d8e4379685dac9ff",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "1c576e006deef1b57868a6cda525f197f0bd2d235141495fb1ac892c6e82fca2"
+    }
+  },
+  {
+    "id": "in-phd-thesis-manual",
+    "kind": "guidelines",
+    "title": "Indian Institute of Technology Patna: PHD thesis manual",
+    "url": "https://academics.iitp.ac.in/files/phd_forms/PHD_thesis_manual.docx",
+    "publisher": "Indian Institute of Technology Patna",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-phd-thesis-manual.txt",
+    "snapshotHash": "f50b2884e36692fa3d1898d27abe9cb1ea80244fab210cf6f0faea5e793fa9ad",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "docx",
+      "hash": "4c4f8c8d117d320bfe882940d43bf383b1861a9de80cb295e30ae12b0df38243"
+    }
+  },
+  {
+    "id": "in-1-guidelines-for-preparation-of-phd-thesis-nov-2026",
+    "kind": "guidelines",
+    "title": "The NorthCap University: 1 Guidelines for Preparation of Ph D Thesis Nov 2026",
+    "url": "https://www.ncuindia.edu/wp-content/uploads/2026/11/1.Guidelines-for-Preparation-of-PhD-Thesis-Nov-2026.pdf",
+    "publisher": "The NorthCap University",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-1-guidelines-for-preparation-of-phd-thesis-nov-2026.txt",
+    "snapshotHash": "801a807049372e16573bece2e62317d64e452e592499357b58d0a95c4f1ebbb5",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "e6ab7f44643c411d06b06b50d50dbe16416eeff63346afb637a1e7394ae5bafe"
+    }
+  },
+  {
+    "id": "in-9-ph-d-guideliens-thesis-submission",
+    "kind": "guidelines",
+    "title": "ITM University: 9 Ph D Guideliens Thesis Submission",
+    "url": "https://resources.itmuniversity.ac.in/newweb/pdf/phdformat_students/9.%20Ph.D._Guideliens_Thesis%20Submission.pdf",
+    "publisher": "ITM University",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-9-ph-d-guideliens-thesis-submission.txt",
+    "snapshotHash": "3c595ff489d7f1ff027e8200084b4b45768d57188d46b7af7aa078e005f2691b",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "53a38da83ce207d405b25f04f9520392ec05f0375d849c3c01e184f7a9f15955"
+    }
+  },
+  {
+    "id": "in-m-tech-dissertation-guidelines",
+    "kind": "guidelines",
+    "title": "J.C. Bose University of Science & Technology, YMCA: M Tech Dissertation Guidelines",
+    "url": "https://jcboseust.ac.in/assets/mechanical/uploads/media/M_Tech_Dissertation_Guidelines.pdf",
+    "publisher": "J.C. Bose University of Science & Technology, YMCA",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-m-tech-dissertation-guidelines.txt",
+    "snapshotHash": "9aeaee42eae65cc060f6924b443b928a5c81edf0f8604f6718aa4e7a4133c10b",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "9801f6abf4ff17b57eebc53f9c7deb3a3da29c2dfb7f6fa4e59ad8b682520892"
+    }
+  },
+  {
+    "id": "in-thesis-outlines-ugc-rules-2016",
+    "kind": "guidelines",
+    "title": "Jagannath University Jaipur: Thesis outlines ugc rules 2016",
+    "url": "https://cdn.jagannathuniversity.org/docs/forms/thesis-outlines-ugc-rules-2016.pdf",
+    "publisher": "Jagannath University Jaipur",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-thesis-outlines-ugc-rules-2016.txt",
+    "snapshotHash": "86bea29034012e6d351aebd0de0f7fdafa6df9d162b9f5a69afadd84cde380f2",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "c3bd514816ef5b12fe6b04da35ef6753957e0ae8b5525cc904be5ef02b9fca94"
+    }
+  },
+  {
+    "id": "in-format-for-preparation-of-project-report",
+    "kind": "guidelines",
+    "title": "Jorhat Engineering College: Format for preparation of project report",
+    "url": "https://jecassam.ac.in/wp-content/uploads/2023/11/FORMAT-FOR-PREPARATION-OF-PROJECT-REPORT.pdf",
+    "publisher": "Jorhat Engineering College",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-format-for-preparation-of-project-report.txt",
+    "snapshotHash": "d52f00b84f25f34808baa6de57f767b2ec4ca9c78549989d91c864fbb4c6e87e",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "e9daed515df2857eb1d17fb6e2a355de2e333b7ec9c0934f4da551f4db18ebc8"
+    }
+  },
+  {
+    "id": "in-guidelines-for-submission-of-phd-final-thesis-compressed",
+    "kind": "guidelines",
+    "title": "Kannur University: Guidelines for Submission of Ph D Final Thesis compressed",
+    "url": "https://research.kannuruniversity.ac.in/upload3/Guidelines_for_Submission_of_PhD_Final_Thesis_compressed.pdf",
+    "publisher": "Kannur University",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-guidelines-for-submission-of-phd-final-thesis-compressed.txt",
+    "snapshotHash": "d5914ba8cfb68edca80bb0a8515e2d47475cd5c4f01ed50bf5df95f0ea5dadfa",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "e6768a84f9ad32f54c986064e6b064151558585daff9b44659149d67ed224fed"
+    }
+  },
+  {
+    "id": "in-1796898536-guidelines-for-thesis-preparation-2nd-edition-pri",
+    "kind": "guidelines",
+    "title": "Kerala Veterinary and Animal Sciences University: Guidelines for thesis preparation 2nd edition Printed file",
+    "url": "https://www.kvasu.ac.in/files/1796898536_Guidelines+for+thesis+preparation+2nd+edition+Printed+file.pdf",
+    "publisher": "Kerala Veterinary and Animal Sciences University",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-1796898536-guidelines-for-thesis-preparation-2nd-edition-pri.txt",
+    "snapshotHash": "65b6fad394fa63f7cb1b7f4d8b60c1df3c100d0705d147227dc7c8d11010f1b6",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "5f61b58bc5ed1b75018f9d93033265a19b8ec871d0e267e21c6a6740d6ad2af6"
+    }
+  },
+  {
+    "id": "in-phd-regualtion-2021",
+    "kind": "guidelines",
+    "title": "University of Madras: Phd regualtion 2021",
+    "url": "https://www.unom.ac.in/webportal/uploads/downloads/phd_regualtion_2021.pdf",
+    "publisher": "University of Madras",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-phd-regualtion-2021.txt",
+    "snapshotHash": "929c6e639e0573bc50f31ffbda66fdcefb48da9c9d8b59b5ec0d654aad67211d",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "5036577610e65377a46647944e68124671bd903b41bd21c724fcc95cb9a7c13a"
+    }
+  },
+  {
+    "id": "in-attachments",
+    "kind": "guidelines",
+    "title": "Mahatma Gandhi Central University: Attachments",
+    "url": "https://mgcub.ac.in/storage/syllabus_attendance/attachments/202107110720400ddd1da72a.pdf",
+    "publisher": "Mahatma Gandhi Central University",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-attachments.txt",
+    "snapshotHash": "a4180eaef89609f0e84d5ac128e2a2c534ad6fbb7127fb94b370c46bab8ba9b4",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "d0a38063a7eb650472b30ea2313f660287dc841d6ef7cf6699a7c61e9ff2e962"
+    }
+  },
+  {
+    "id": "in-a-17-thesis-format-guidelines",
+    "kind": "guidelines",
+    "title": "Manav Rachna University: A 17 Thesis Format Guidelines",
+    "url": "https://mru.edu.in/wp-content/uploads/2024/02/A-17-Thesis-Format-Guidelines.docx",
+    "publisher": "Manav Rachna University",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-a-17-thesis-format-guidelines.txt",
+    "snapshotHash": "1e7a3111b13070a303eb855ee9fa5da01deea78de0462cfef1c9a524b8c60fda",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "docx",
+      "hash": "21fd64e6fed1daad34dd206f13380a0d870aefdbc9925a699a3a92d35e6f2405"
+    }
+  },
+  {
+    "id": "in-guidelines-for-preparing-the-ph-d-thesis",
+    "kind": "guidelines",
+    "title": "Mangalayatan University: Guidelines for preparing the ph d thesis",
+    "url": "https://www.mangalayatan.in/Uploaded/PHD-2025/GUIDELINES-FOR-PREPARING-THE-PH.D-THESIS.pdf",
+    "publisher": "Mangalayatan University",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-guidelines-for-preparing-the-ph-d-thesis.txt",
+    "snapshotHash": "30d8afad44020ba31bc0b90686aa25e6aea4eae76e225d3228e93e9f44f2378d",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "5183800f7ac4a5d8db0afe4250c1781220f8bc06c3862209b7198bebd1707199"
+    }
+  },
+  {
+    "id": "in-phd-regulations-jan-2022",
+    "kind": "guidelines",
+    "title": "Manipal University Jaipur: Ph D Regulations Jan 2022",
+    "url": "https://jaipur.manipal.edu/img/pdf/PhD%20Regulations%20Jan%202022.pdf",
+    "publisher": "Manipal University Jaipur",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-phd-regulations-jan-2022.txt",
+    "snapshotHash": "9f3d319188431913ae492b5bf51231b4b9bfa79de1784d56fdcf0cb96d7100ad",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "a427550ad724de4e21d6553e89160f502fed15cc092d248d357b5502f8b44506"
+    }
+  },
+  {
+    "id": "in-shs-ma-programme",
+    "kind": "guidelines",
+    "title": "Nalanda University: Shs ma programme",
+    "url": "https://nalandauniv.edu.in/programmes/shs-ma-programme/",
+    "publisher": "Nalanda University",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-shs-ma-programme.txt",
+    "snapshotHash": "7836a2d795bc07ee3a1f69bdee8baf55ce7b70217cafa53870d7e4fea2803c08",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "html",
+      "hash": "9700e7a83e901e0ff299c14dfcbf082b886539f6d9b792147b35c3e410e91082"
+    }
+  },
+  {
+    "id": "in-methesis-guidelines-with-ppt-and-report-format-for-ece-13-4-",
+    "kind": "guidelines",
+    "title": "National Institute of Technical Teachers Training and Research, Chandigarh: METhesis Guidelines with ppt and report format for ECE 13 4 2026",
+    "url": "http://www.nitttrchd.ac.in/ece/pdf/student/METhesis%20Guidelines%20with%20ppt%20and%20report%20format%20for%20ECE%20-%2013_4_2026.pdf",
+    "publisher": "National Institute of Technical Teachers Training and Research, Chandigarh",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-methesis-guidelines-with-ppt-and-report-format-for-ece-13-4-.txt",
+    "snapshotHash": "298de1b803fb6a315bcfd8ffbb778afdff368811eaa7091e7c89d7216b2df2fd",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "ee0c6eabf59fb21417b4c15718f802de4609a1dfeac7a336e034b6fc17613d17"
+    }
+  },
+  {
+    "id": "in-thesis-preparation-submission-guidelines-phd-pg-10",
+    "kind": "guidelines",
+    "title": "National Institute Of Technology Silchar: Thesis Preparation Submission Guidelines Ph D PG 10",
+    "url": "https://www.nits.ac.in/acrules/Academic_Rules_&_Regulations/Thesis_Preparation_Submission_Guidelines_PhD_PG_10.pdf",
+    "publisher": "National Institute Of Technology Silchar",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-thesis-preparation-submission-guidelines-phd-pg-10.txt",
+    "snapshotHash": "0870a79e93bf205163e793615facaa44b029bb124907a9b73cd4c8f45c54348a",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "note": "Skenirani PDF: citat je procitan sa slike. Boduje se tek kad se s njim slozi neovisan OCR (scripts/svijet/prijepis.mts, ocrTranscript).",
+    "ocrTranscript": {
+      "textHash": "0870a79e93bf205163e793615facaa44b029bb124907a9b73cd4c8f45c54348a",
+      "verifiedBy": "OCR i agent, dva neovisna citanja (nalog vlasnika 2026-12-27)",
+      "verifiedAt": "2026-12-27"
+    },
+    "original": {
+      "type": "pdf",
+      "hash": "5bd1d1832da4708683cae8922d8114729bf3c64df375e00e1ecc963063833c22"
+    }
+  },
+  {
+    "id": "in-btech-project-report-guideline-2",
+    "kind": "guidelines",
+    "title": "Sardar Vallabhbhai National Institute of Technology Surat: BTech Project Report Guide Line (2)",
+    "url": "https://www.svnit.ac.in/Data/Notice/2026/October/BTech%20Project%20Report%20GuideLine%20%20(2).pdf",
+    "publisher": "Sardar Vallabhbhai National Institute of Technology Surat",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-btech-project-report-guideline-2.txt",
+    "snapshotHash": "8388b21ca627f9358aa4c42d498a60f78b92c0f6cc03fbb287a3ba8cdb68f969",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "3f7e016f3b88618da19a05bd623386b40dc2cb811d595a54f2d8e6ff2d0aab67"
+    }
+  },
+  {
+    "id": "in-thesis-guidelines",
+    "kind": "guidelines",
+    "title": "National Institute of Technology Tiruchirappalli: Thesis Guidelines",
+    "url": "https://www.nitt.edu/home/academics/pg_section/Thesis_Guidelines%20.pdf",
+    "publisher": "National Institute of Technology Tiruchirappalli",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-thesis-guidelines.txt",
+    "snapshotHash": "78062b41c1255c5159b8c65e9420d814c0985f4f0f76621210101da10da24beb",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "092c2a80f15efc953e02ec265d698fde8600a9bc31b35e1bb4305c3d2b6921ae"
+    }
+  },
+  {
+    "id": "in-phd-guideline-of-tnu",
+    "kind": "guidelines",
+    "title": "The Neotia University: Phd guideline of tnu",
+    "url": "https://www.tnu.in/wp-content/uploads/2025/05/phd-guideline-of-tnu.pdf",
+    "publisher": "The Neotia University",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-phd-guideline-of-tnu.txt",
+    "snapshotHash": "4e14cd6e257044c8957bc54df144033095001bd7fbc61d72664ab7ae4f030356",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "d82b1038fa0e9435d07b71dd36d58a602c5fc560a422f3c7c1afc4783e6dc4a0"
+    }
+  },
+  {
+    "id": "in-guidelines-for-preparing-the-m-tech-thesis",
+    "kind": "guidelines",
+    "title": "Noida Institute of Engineering and Technology: Guidelines for preparing the m tech thesis",
+    "url": "https://www.niet.co.in/assets/frontend/pdf/GUIDELINES-FOR-PREPARING-THE%20M.TECH-THESIS.pdf",
+    "publisher": "Noida Institute of Engineering and Technology",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-guidelines-for-preparing-the-m-tech-thesis.txt",
+    "snapshotHash": "a88e93cb32c15644503f6e22357d0f78e8d631649d4a4a3b1ab2b72f08f41e5d",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "148fe8e0376ce8ee3ca42fa9e62aa1ed72096fb63d8467d4049bd8510a4a97b1"
+    }
+  },
+  {
+    "id": "in-topics",
+    "kind": "guidelines",
+    "title": "National Institute of Technology Hamirpur: Topics",
+    "url": "https://nith.ac.in/uploads/topics/15826279581924.pdf",
+    "publisher": "National Institute of Technology Hamirpur",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-topics.txt",
+    "snapshotHash": "8666cdd308e5069e348f7936abfc48af291672e788f017fcdf2cb9ceca954ca1",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "2d2cf28d0a90d0404cbb245a5b9238ea368807b744de7d4ef58579f624c74a63"
+    }
+  },
+  {
+    "id": "in-guidelines-for-preparation-and-submission-of-ph-d-thesis-1-5",
+    "kind": "guidelines",
+    "title": "Noida International University: GUIDELINES FOR PREPARATION AND SUBMISSION OF Ph D THESIS 1 5",
+    "url": "https://niu.edu.in/wp-content/uploads/2022/09/GUIDELINES-FOR-PREPARATION-AND-SUBMISSION-OF-Ph.D.-THESIS-1-5.pdf",
+    "publisher": "Noida International University",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-guidelines-for-preparation-and-submission-of-ph-d-thesis-1-5.txt",
+    "snapshotHash": "dbcf95a92c9dc81dcd9e4539b158215e5b7fb9832d716b27baf92ea579f1744c",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "206d06ea1cb1b1c40db1187bbd7d5dbc371c9900eaf9e4762cd8f172d9ebc055"
+    }
+  },
+  {
+    "id": "in-format-for-thesis-submission-along-with-certificates-by-the-",
+    "kind": "guidelines",
+    "title": "Parul University: Format for thesis submission along with certificates by the Ph D scholars",
+    "url": "https://www.paruluniversity.ac.in/wp-content/uploads/2025/12/Format_for_thesis_submission_along_with_certificates_by_the_PhD_scholars.pdf",
+    "publisher": "Parul University",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-format-for-thesis-submission-along-with-certificates-by-the-.txt",
+    "snapshotHash": "60f3e28a56867d5a8b1df5f968d982ef72c802e12d680930265632c33e1d9f06",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "94f7a8c80f1398563c0bb2685b8b42e940d8a38b41344035b023f81e7c72b00a"
+    }
+  },
+  {
+    "id": "in-submission-of-thesis",
+    "kind": "guidelines",
+    "title": "Rajasthan University of Veterinary and Animal Sciences: Submission of Thesis",
+    "url": "https://rajuvas.ac.in/wp-content/uploads/2023/06/submission-of-Thesis.pdf",
+    "publisher": "Rajasthan University of Veterinary and Animal Sciences",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-submission-of-thesis.txt",
+    "snapshotHash": "2518897750f6b5031e142028f2924199c83bb052ff731d114703aa9e5e95ecab",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "10349b604ee2ef3988635ed839254a28cacb242cad3d6fa45ba23992ffdddcba"
+    }
+  },
+  {
+    "id": "in-94126f3f-6445-4656-927d-c57aefa601bc",
+    "kind": "guidelines",
+    "title": "Rajiv Gandhi National University of Law: Službene upute",
+    "url": "https://www.rgnul.ac.in/PDF/94126f3f-6445-4656-927d-c57aefa601bc.pdf",
+    "publisher": "Rajiv Gandhi National University of Law",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-94126f3f-6445-4656-927d-c57aefa601bc.txt",
+    "snapshotHash": "253a343adc194c3c3c514bbdbe334427ea5d916da30f857de19327a26e61d923",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "b8d73820f1566005ceb15f5d19962a9679ad55c090b3040c25f52898540abfb6"
+    }
+  },
+  {
+    "id": "in-research-thesis-guidelines",
+    "kind": "guidelines",
+    "title": "RIMT University: Research Thesis Guidelines",
+    "url": "https://rimt.ac.in/wp-content/uploads/2024/01/Research-Thesis-Guidelines.pdf",
+    "publisher": "RIMT University",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-research-thesis-guidelines.txt",
+    "snapshotHash": "dd7df286344c0b5457340a5deb80b322b0494ba44a36349072fa5197ff493423",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "577afd1af49ef9c613b36fd47cd836d891f491f335a4b49e52c59c63ca090975"
+    }
+  },
+  {
+    "id": "in-synopsis-and-thesis-guidelines",
+    "kind": "guidelines",
+    "title": "RK University: Synopsis and thesis guidelines",
+    "url": "https://rku.ac.in/rkunotification/notification/synopsis-and-thesis-guidelines.pdf",
+    "publisher": "RK University",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-synopsis-and-thesis-guidelines.txt",
+    "snapshotHash": "2e0be1185adcd020e0243eb30da8bed614e4c097b41fba117cb52963630daa63",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "e4ec5cc2d8a329ed573d1b1390221405d513416d27d95232ec4263d38529230e"
+    }
+  },
+  {
+    "id": "in-ph-d-regulations",
+    "kind": "guidelines",
+    "title": "Sri Venkateswara University: Ph d regulations",
+    "url": "https://svuniversity.edu.in/ph-d-regulations/",
+    "publisher": "Sri Venkateswara University",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-ph-d-regulations.txt",
+    "snapshotHash": "90adaf84ab8e5790acd051eebd2549d31759275062c62936d3a99216e1d8dce2",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "html",
+      "hash": "d0f0f9f05198d692e25afd7850ee0e6a3a6e1411fe08c6dd79f267eb37e97508"
+    }
+  },
+  {
+    "id": "in-phd-thesis-manual-4f539f",
+    "kind": "guidelines",
+    "title": "SAGE University Bhopal: Ph D Thesis Manual",
+    "url": "https://sageuniversity.edu.in/assets/pdf/PhD/PhD-Thesis-Manual.pdf",
+    "publisher": "SAGE University Bhopal",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-phd-thesis-manual-4f539f.txt",
+    "snapshotHash": "a1418c5ec407bf7565cf5d2f494a629e676436d0c86be1dddaa8233a2940d762",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "note": "Skenirani PDF: citat je procitan sa slike. Boduje se tek kad se s njim slozi neovisan OCR (scripts/svijet/prijepis.mts, ocrTranscript).",
+    "ocrTranscript": {
+      "textHash": "a1418c5ec407bf7565cf5d2f494a629e676436d0c86be1dddaa8233a2940d762",
+      "verifiedBy": "OCR i agent, dva neovisna citanja (nalog vlasnika 2026-12-27)",
+      "verifiedAt": "2026-12-27"
+    },
+    "original": {
+      "type": "pdf",
+      "hash": "ce6a1d81ec7bee80e0a4ff312d55f7b7653caa1884d7f013e7ec9c0fc90cffa4"
+    }
+  },
+  {
+    "id": "in-21-manual-for-preparation-of-thesis",
+    "kind": "guidelines",
+    "title": "Sathyabama Institute of Science and Technology: 21 Manual for Preparation of Thesis",
+    "url": "https://sist.sathyabama.ac.in/download/phd_forms/new/21.%20Manual%20for%20Preparation%20of%20Thesis.pdf",
+    "publisher": "Sathyabama Institute of Science and Technology",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-21-manual-for-preparation-of-thesis.txt",
+    "snapshotHash": "9a41e101cfd77d17b22125b3d1b9785861be67d79d327f36715d3092c0853117",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "b03a6d7df43eaf69911b34692313145d70163eb2a26607dfeb10d18ee1179835"
+    }
+  },
+  {
+    "id": "in-frmpdf-aspx",
+    "kind": "guidelines",
+    "title": "Sher-e-Kashmir University of Agricultural Sciences and Technology of Kashmir: Frm PDF aspx",
+    "url": "https://www.skuastkashmir.ac.in/frmPDF.aspx?FN=SKUASTK%20Thesis%20Format%202026.pdf",
+    "publisher": "Sher-e-Kashmir University of Agricultural Sciences and Technology of Kashmir",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-frmpdf-aspx.txt",
+    "snapshotHash": "bfc10503d6771fa55ea4bd277822077453edb30c504b521cc162afa422c8d37d",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "bad2ddfe0aeb1d28525f939fd3935526a27aa2f51edb740bdfdd57d8c297fdf4"
+    }
+  },
+  {
+    "id": "in-pg-dissertation-guidelines-dr-ysruhs",
+    "kind": "guidelines",
+    "title": "Sibar Institute of Dental Sciences: PG Dissertation Guidelines Dr YSRUHS",
+    "url": "https://sids.ac.in/wp-content/uploads/2023/01/PG-Dissertation-Guidelines-Dr.-YSRUHS.pdf",
+    "publisher": "Sibar Institute of Dental Sciences",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-pg-dissertation-guidelines-dr-ysruhs.txt",
+    "snapshotHash": "d850d2cede0430f0ebde5dbae4514a7e208bb01898202b63b040b80c49d41e24",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "note": "Skenirani PDF: citat je procitan sa slike. Boduje se tek kad se s njim slozi neovisan OCR (scripts/svijet/prijepis.mts, ocrTranscript).",
+    "ocrTranscript": {
+      "textHash": "d850d2cede0430f0ebde5dbae4514a7e208bb01898202b63b040b80c49d41e24",
+      "verifiedBy": "OCR i agent, dva neovisna citanja (nalog vlasnika 2026-12-27)",
+      "verifiedAt": "2026-12-27"
+    },
+    "original": {
+      "type": "pdf",
+      "hash": "cd24665fcabb82881c2bd29d88376a8185e8f24835c6fb54a59303eff0ef108c"
+    }
+  },
+  {
+    "id": "in-1-research-policy-thesis-format-guidelines",
+    "kind": "guidelines",
+    "title": "Sigma University: 1 Research Policy Thesis format guidelines",
+    "url": "https://sigmauniversity.ac.in/wp-content/uploads/2025/06/1.-Research-Policy-Thesis-format-guidelines.pdf",
+    "publisher": "Sigma University",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-1-research-policy-thesis-format-guidelines.txt",
+    "snapshotHash": "dfdfda212c27f7cb9af13c259adf8164da6d65b881c114a713446881d40a1891",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "67c3a2b3d9d78700515e7c9737a575e87babbe48600e46d76c8c1b2b4792a4b6"
+    }
+  },
+  {
+    "id": "in-guidelines-for-preparation-and-submission-of-phd-thesis",
+    "kind": "guidelines",
+    "title": "Shreemati Nathibai Damodar Thackersey Women's University: Guidelines for preparation and submission of phd thesis",
+    "url": "https://sndt.ac.in/pdf/courses/phd/2024/guidelines-for-preparation-and-submission-of-phd-thesis.pdf",
+    "publisher": "Shreemati Nathibai Damodar Thackersey Women's University",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-guidelines-for-preparation-and-submission-of-phd-thesis.txt",
+    "snapshotHash": "bde0083055da94db812bb7032701233ff173d92308955f167f64f241a06db48e",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "dc3fb96b8ffea1f641123bf316fff39b350f84095ffd5d79328f0afeb8565f03"
+    }
+  },
+  {
+    "id": "in-sbv-phd-2024-regulations",
+    "kind": "guidelines",
+    "title": "Sri Balaji Vidyapeeth University: SBV Ph D 2024 Regulations",
+    "url": "https://images.sbvu.ac.in/wp-content/uploads/2024/09/SBV-PhD-2024-Regulations.pdf",
+    "publisher": "Sri Balaji Vidyapeeth University",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-sbv-phd-2024-regulations.txt",
+    "snapshotHash": "a228b9b69c01ee7a02c9025b099ae98054bd2b6077cb51f746612f50ba247f70",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "611204291ba9d5958c012cfaee15798853f06f08e0c7a7d886de40f2bbcef01b"
+    }
+  },
+  {
+    "id": "in-guidelines-for-preparation-of-ph-d-synopsis-thesis",
+    "kind": "guidelines",
+    "title": "Sri Chandrasekharendra Saraswathi Viswa Mahavidyalaya: Guidelines for Preparation of Ph D Synopsis Thesis",
+    "url": "https://kanchiuniv.ac.in/wp-content/uploads/2022/07/Guidelines-for-Preparation-of-Ph.D.-Synopsis-Thesis.pdf",
+    "publisher": "Sri Chandrasekharendra Saraswathi Viswa Mahavidyalaya",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-guidelines-for-preparation-of-ph-d-synopsis-thesis.txt",
+    "snapshotHash": "9889b2bf67e34fa51caf0e88d1ea5513c2f7a9e5b6d020b0f498137110423eda",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "154cefabc037d8aad0892c83333ef6ab9779417b4f9ee55898ff7f810e707023"
+    }
+  },
+  {
+    "id": "in-guidelines-for-preparation-of-synopsis-and-thesis",
+    "kind": "guidelines",
+    "title": "St. Peter's Institute of Higher Education and Research: Guidelines for Preparation of Synopsis and Thesis",
+    "url": "https://spiher.ac.in/wp-content/uploads/2026/05/Guidelines-for-Preparation-of-Synopsis-and-Thesis.pdf",
+    "publisher": "St. Peter's Institute of Higher Education and Research",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-guidelines-for-preparation-of-synopsis-and-thesis.txt",
+    "snapshotHash": "74fe1d72070089ce2a1efd3fb9250b5d08f1316aaa845526cf2371030e334650",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "a2bf53a610f57591f39933137faf20dd3e0a032a084da47484d8e66c2b66bd46"
+    }
+  },
+  {
+    "id": "in-guideline-for-thesis",
+    "kind": "guidelines",
+    "title": "Sunrise University: Guideline for Thesis",
+    "url": "https://www.sunriseuniversity.in/assets/images/Guideline-for-Thesis.pdf",
+    "publisher": "Sunrise University",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-guideline-for-thesis.txt",
+    "snapshotHash": "058861be71d5f181763a974817f02a230fc351432772469a3bf0c6422c1c6877",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "83da4387a72513c66c454c906588e1c7ff7c4ba530da8b9faf5f01dba5c064ab"
+    }
+  },
+  {
+    "id": "in-guideelines-research-dissertation-revised",
+    "kind": "guidelines",
+    "title": "St. Xavier's College, Ranchi: Guideelines Research Dissertation revised",
+    "url": "https://sxcran.ac.in/doc/eBooks/Guideelines_Research_Dissertation_revised.pdf",
+    "publisher": "St. Xavier's College, Ranchi",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-guideelines-research-dissertation-revised.txt",
+    "snapshotHash": "bc8010b7c16fb8669a5c231fe9b77a21bba2d1c19bd1f0663e6477a9236ada89",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "78d3553c67a6df916a58f15a600899a206fd908c60b27480cc31d8830ea2cfe6"
+    }
+  },
+  {
+    "id": "in-ph-d-regulations-2025-revised",
+    "kind": "guidelines",
+    "title": "Tamil Nadu Dr. M.G.R. Medical University: Ph D Regulations 2025 Revised",
+    "url": "https://www.tnmgrmu.ac.in/wp-content/uploads/2026/11/Ph.D.-Regulations-2025-Revised.pdf",
+    "publisher": "Tamil Nadu Dr. M.G.R. Medical University",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-ph-d-regulations-2025-revised.txt",
+    "snapshotHash": "374a54f373d9f3e0b59d5ff06fb5d35e9936e24ed7d650b895ed6494340da1a1",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "6323b93f8eb13c93c778fbbd70de7c459f01eb15e9107a723fd9746bb1ea41ac"
+    }
+  },
+  {
+    "id": "in-ph-d-regulations-2019f",
+    "kind": "guidelines",
+    "title": "Tamil Nadu Open University: Ph D REGULATIONS 2019f",
+    "url": "https://tnou.ac.in/wp-content/uploads/2020/09/Ph.D.-REGULATIONS-2019f.pdf",
+    "publisher": "Tamil Nadu Open University",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-ph-d-regulations-2019f.txt",
+    "snapshotHash": "18143d96d2085e7841ee90ee71f241855be7db34b461efc00e4a0538af446ca6",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "6d03c8a8ced90780483d38e0e6fb253255d022bb254e8599f3378bcdc7a1ebb1"
+    }
+  },
+  {
+    "id": "in-phd-regulations-updated-on-29-jan-2021-30012021",
+    "kind": "guidelines",
+    "title": "Tamil University: PHD Regulations Updated on 29 jan 2021",
+    "url": "https://www.tamiluniversity.ac.in/tamil/wp-content/uploads/2021/01/PHD-Regulations-Updated-on-29-jan-2021_30012021.pdf",
+    "publisher": "Tamil University",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-phd-regulations-updated-on-29-jan-2021-30012021.txt",
+    "snapshotHash": "1500ce1c10df37a348705a11eadfb51438faac29931f7ea5ec8ff1bb007c8da2",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "dc762e46b4b08ac3483631a205aa6a87ac8f00c48cd65f414f2db5eddb863333"
+    }
+  },
+  {
+    "id": "in-guidelines-for-thesis-preparation",
+    "kind": "guidelines",
+    "title": "Techno India University: Guidelines for Thesis Preparation",
+    "url": "https://www.technoindiauniversity.ac.in/doc/PhD%20Regulation/Guidelines%20for%20Thesis%20Preparation.pdf",
+    "publisher": "Techno India University",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-guidelines-for-thesis-preparation.txt",
+    "snapshotHash": "60fd3c72f44701baf4ab0bbbb54b59fe21447806f6d0643d31ea1fd469c2764c",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "65a99d6f09bb4eb5c9d026f0d57b9aa4f903d9e6188bd0c33f7eba84da992cb9"
+    }
+  },
+  {
+    "id": "in-submission-of-thesis-904f4c",
+    "kind": "guidelines",
+    "title": "University of Engineering & Management, Jaipur: Submission of thesis",
+    "url": "https://jaipur.uem.edu.in/department-phd/submission-of-thesis/",
+    "publisher": "University of Engineering & Management, Jaipur",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-submission-of-thesis-904f4c.txt",
+    "snapshotHash": "da35bdab6849617b5c200470e27429eeb352d64cfb32ee5e8f17d89dc1f21960",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "html",
+      "hash": "69eb8f0f2b4006c99f269adc26de63680cc36985f52fd389b5695656f81d9b5e"
+    }
+  },
+  {
+    "id": "in-thesis-writing-guidelines",
+    "kind": "guidelines",
+    "title": "University of Agricultural Sciences, Bangalore: Thesis writing Guidelines",
+    "url": "https://www.uasbangalore.edu.in/images/academics/Thesis-writing-Guidelines.pdf",
+    "publisher": "University of Agricultural Sciences, Bangalore",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-thesis-writing-guidelines.txt",
+    "snapshotHash": "be9e8c79c0040aa116b91807886de237951f38afa2b8d39c4966f5fe8f6915fa",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "note": "Skenirani PDF: citat je procitan sa slike. Boduje se tek kad se s njim slozi neovisan OCR (scripts/svijet/prijepis.mts, ocrTranscript).",
+    "ocrTranscript": {
+      "textHash": "be9e8c79c0040aa116b91807886de237951f38afa2b8d39c4966f5fe8f6915fa",
+      "verifiedBy": "OCR i agent, dva neovisna citanja (nalog vlasnika 2026-12-27)",
+      "verifiedAt": "2026-12-27"
+    },
+    "original": {
+      "type": "pdf",
+      "hash": "2046a7d8a29474ce35fe93a52b9e018177533179336431be6c27d6d4df1af5b9"
+    }
+  },
+  {
+    "id": "in-ordinance-related-to-research",
+    "kind": "guidelines",
+    "title": "University of Kota: Ordinance Related to Research",
+    "url": "https://uok.ac.in/Ordinance-Related-to-Research",
+    "publisher": "University of Kota",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-ordinance-related-to-research.txt",
+    "snapshotHash": "74d6347f05bf21980559ef250a4ec29b1bfe21c288f283adc90499e826c3acb4",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "6328d6a20a115839f6e0125db33bc959fe462c0016a40aaa2fd6828495179eea"
+    }
+  },
+  {
+    "id": "in-guidelines-for-preparing-the-ph-d-thesis-1",
+    "kind": "guidelines",
+    "title": "Uttarakhand Technical University: GUIDELINES FOR PREPARING THE Ph D Thesis 1",
+    "url": "https://uktech.ac.in/newsletter/GUIDELINES-FOR-PREPARING-THE-Ph.D_Thesis-1.pdf",
+    "publisher": "Uttarakhand Technical University",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-guidelines-for-preparing-the-ph-d-thesis-1.txt",
+    "snapshotHash": "4fed281d24d4dbd9f2096cd329858e4a4450b06aa14b15bf61f7d771e987f851",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "85bdf1875ab1564002ca9761af272f4384b19317d35d7b19573c6a0b71a2d2bf"
+    }
+  },
+  {
+    "id": "in-sop-for-pre-thesis-thesis-submission-2027",
+    "kind": "guidelines",
+    "title": "Uttaranchal University: SOP for Pre thesis Thesis Submission 2027",
+    "url": "https://uudoon.in/phd-programs/includes/pdf/SOP_for_Pre-thesis_Thesis_Submission-2027.pdf",
+    "publisher": "Uttaranchal University",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-sop-for-pre-thesis-thesis-submission-2027.txt",
+    "snapshotHash": "e504ecc30b0824d4bddb84b4bcf614c2034bf5ae4defe68f68ddcbb6fec1b390",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "2117ec43cd58b75aedb7735a7d428d9699d3fd3eeeb023af04e3712d6625a7a5"
+    }
+  },
+  {
+    "id": "in-showpdf-aspx",
+    "kind": "guidelines",
+    "title": "Vidyasagar University: Show Pdf aspx",
+    "url": "http://old.vidyasagar.ac.in/Downloads/ShowPdf.aspx?file=/policies_regulations/phd_regulation_2022.pdf",
+    "publisher": "Vidyasagar University",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-showpdf-aspx.txt",
+    "snapshotHash": "b4635212628227e98b6918c6e934ed36535ac0a65c9191d236d092b611481bda",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "2ee7715075c131506c90a5c242a7458c09b3941e504bea22b264b0284ad42242"
+    }
+  },
+  {
+    "id": "in-thesis-submission-format-formatted",
+    "kind": "guidelines",
+    "title": "Vignan's Foundation for Science, Technology & Research: THESIS SUBMISSION FORMAT Formatted",
+    "url": "https://vignan.ac.in/pdf/THESIS_SUBMISSION_FORMAT_Formatted.docx",
+    "publisher": "Vignan's Foundation for Science, Technology & Research",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-thesis-submission-format-formatted.txt",
+    "snapshotHash": "a2c536412b0c9895484e7bc57d0f50f987e3164745d7162eb8a1d90cdfc6565f",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "docx",
+      "hash": "ff82ad972a7e57e224fd7ca0e599b2bfd73436130cee0318f3d3d56146621ebf"
+    }
+  },
+  {
+    "id": "in-examination-guidelines",
+    "kind": "guidelines",
+    "title": "Visvesvaraya Technological University: Examination guidelines",
+    "url": "https://vtu.ac.in/en/examination-guidelines/",
+    "publisher": "Visvesvaraya Technological University",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-examination-guidelines.txt",
+    "snapshotHash": "4024ab12e87230c863316cc2d8f5b3431c93c8c2a83c301bfc368680d139502b",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "html",
+      "hash": "3e86767698063b03f99c03cfa7ab292a62996928e68ed1f450871252d8546749"
+    }
+  },
+  {
+    "id": "in-24aguideline-for-pre-of-phd-thesis",
+    "kind": "guidelines",
+    "title": "Visvesvaraya Technological University: 24a Guideline for pre of PHD thesis",
+    "url": "https://vtu.ac.in/wp-content/uploads/2019/03/24aGuideline_for_pre_of_PHD_thesis.pdf",
+    "publisher": "Visvesvaraya Technological University",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-24aguideline-for-pre-of-phd-thesis.txt",
+    "snapshotHash": "876f5bacf7edee7703946e39ed7d495393faa73f78bc40eb34c7010d97e24720",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "bda9b0da6507c28380be756f1d7db690d572c5d64ba7aa8dfb53e5c2494510d1"
+    }
+  },
+  {
+    "id": "jp-judgment-and-completion",
+    "kind": "guidelines",
+    "title": "薬学研究科, 愛知学院大学: Judgment and completion",
+    "url": "https://www.phar.agu.ac.jp/graduate_school/files/judgment_and_completion/06.pdf",
+    "publisher": "愛知学院大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-judgment-and-completion.txt",
+    "snapshotHash": "b9ac3306dd1471395f6a461445acdafb1440fa8f335b8be8dffaa43346945568",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "8b8bb7080be1dda027bb9c4b50a6c9f6f9520d615b2a911e17f77f3972f3a94c"
+    }
+  },
+  {
+    "id": "jp-guide-2026-daigakuin",
+    "kind": "guidelines",
+    "title": "びわこ成蹊スポーツ大学: Guide 2026 daigakuin",
+    "url": "https://biwako-seikei.jp/department/g_overview/pdf/guide_2026_daigakuin.pdf",
+    "publisher": "びわこ成蹊スポーツ大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-guide-2026-daigakuin.txt",
+    "snapshotHash": "c9d16e1528562de39256d8ef182d4d8d911447262e9e6e8c2f3e2da265693d8c",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "a7d351e9d50d24609f4709ef32f121c64a3d0881d3f1b7ceac1b05e5de5a4abc"
+    }
+  },
+  {
+    "id": "jp-international-thesis-format-2026-01",
+    "kind": "guidelines",
+    "title": "国際関係学部, 中部大学: International thesis format 2026 01",
+    "url": "https://portal.chubu.ac.jp/dept/wp-content/uploads/sites/2/2026/06/international-thesis-format-2026-01.pdf",
+    "publisher": "中部大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-international-thesis-format-2026-01.txt",
+    "snapshotHash": "4fa7e12a807084b7af4349c56c25858ad717c547260bd2388d4bc056a73a0709",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "90b4f3c0e49fe86aad0f6d5a7fa1319db0c172a00e67243a9847a003b18462d5"
+    }
+  },
+  {
+    "id": "jp-2026-graduation-thesis-guidelines",
+    "kind": "guidelines",
+    "title": "心理学部, 同志社大学: 2026 graduation thesis guidelines",
+    "url": "https://psych.doshisha.ac.jp/admin/wp-content/uploads/2026/03/2026_graduation_thesis_guidelines.pdf",
+    "publisher": "同志社大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-2026-graduation-thesis-guidelines.txt",
+    "snapshotHash": "aeb4bc2ba50b6385904a8aa7039d2c8e4f367a2d268739b05cad8f9423a58c2d",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "729ffc42aebb60a3001801a08c5e9736defc29514fc8aa02b7bca19cf67b0b15"
+    }
+  },
+  {
+    "id": "jp-masteroutline-html",
+    "kind": "guidelines",
+    "title": "法学研究科, 同志社大学: Masteroutline html",
+    "url": "https://law.doshisha.ac.jp/law/research/masteroutline.html",
+    "publisher": "同志社大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-masteroutline-html.txt",
+    "snapshotHash": "ed6217478e92c70c7b2f692926f0db65a42c2d10047b98bd97584fce29305ccd",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "html",
+      "hash": "0511dcbabd86f73985d58e11d2fb4ec4ebe0cfe6603d94ee6a4ff9879c7639a7"
+    }
+  },
+  {
+    "id": "jp-harugakkisotsuron2026",
+    "kind": "guidelines",
+    "title": "神学部, 同志社大学: Harugakkisotsuron2026",
+    "url": "https://theo.doshisha.ac.jp/files/sinjm/page/harugakkisotsuron2026.pdf",
+    "publisher": "同志社大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-harugakkisotsuron2026.txt",
+    "snapshotHash": "fddf0f2eed69a92e40565f205dae197f365face76ddda6dbe8280b846a659fc3",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "038a998bd7897bd71a3fb43e231d65ceb67b2a214dc46da5d475ad23d4c1eaf5"
+    }
+  },
+  {
+    "id": "jp-syushi-tyuui",
+    "kind": "guidelines",
+    "title": "福岡工業大学: Syushi tyuui",
+    "url": "https://www.grd.fit.ac.jp/zaigaku/gakui/syushi_tyuui",
+    "publisher": "福岡工業大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-syushi-tyuui.txt",
+    "snapshotHash": "e448255b75602c6f6bd37101d64a7b6aa37337d9dcefea2f768683c0d20321a3",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "html",
+      "hash": "0b62092b08f809386faa3ceac572690e7f015e5e655c481185d127660a0cb749"
+    }
+  },
+  {
+    "id": "jp-hakushi-tyuui",
+    "kind": "guidelines",
+    "title": "福岡工業大学: Hakushi tyuui",
+    "url": "https://www.grd.fit.ac.jp/zaigaku/gakui/hakushi_tyuui",
+    "publisher": "福岡工業大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-hakushi-tyuui.txt",
+    "snapshotHash": "c2916c5e47dc6b9401ccd7e5923aa2d1e202a8a4205a68292aba2a977efc3747",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "html",
+      "hash": "95d33200a35966a44eb052e77d43e51ff01060886763dc9219195d881e501580"
+    }
+  },
+  {
+    "id": "jp-uploads",
+    "kind": "guidelines",
+    "title": "滋慶医療科学大学院大学: Službene upute",
+    "url": "https://graduate.juhs.ac.jp/wpapp/wp-content/uploads/2021/04/%E8%AB%96%E6%96%87%E4%BD%9C%E6%88%90%E8%A6%81%E7%B6%B1.pdf",
+    "publisher": "滋慶医療科学大学院大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-uploads.txt",
+    "snapshotHash": "acb995f2ca3cfef0698c0f4c3fb7fb6d44b0664b8235d2d0bb041c5be615ced8",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "d509867d37960112439c718db83200d7e9ddce2efc9441990667e270ae058bfb"
+    }
+  },
+  {
+    "id": "jp-in-rehabili09",
+    "kind": "guidelines",
+    "title": "リハビリテーション科学研究科, 北海道医療大学: In rehabili09",
+    "url": "https://www.hoku-iryo-u.ac.jp/assets/pdf/for/student/syllabus/fy2026/in_rehabili/in_rehabili09.pdf",
+    "publisher": "北海道医療大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-in-rehabili09.txt",
+    "snapshotHash": "30a9eb59662aab0f2bbf2f16a84b815b8a9bd76750bb87640192a772438781e6",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "d1e97696ad34e5bba34965edc54e2a8f97a851f35c2adc5e5976a85b6fa10286"
+    }
+  },
+  {
+    "id": "jp-in-rehabili07",
+    "kind": "guidelines",
+    "title": "リハビリテーション科学研究科, 北海道医療大学: In rehabili07",
+    "url": "https://www.hoku-iryo-u.ac.jp/assets/pdf/for/student/syllabus/fy2026/in_rehabili/in_rehabili07.pdf",
+    "publisher": "北海道医療大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-in-rehabili07.txt",
+    "snapshotHash": "437244d1882273b0383b8cbe3205c9a2f1cbcd3a8ec62b8ca6303c27568e2295",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "b7e4c41d94136021fe203413d5dd77d738d640154279566aa174765aea9b17cf"
+    }
+  },
+  {
+    "id": "jp-airing",
+    "kind": "guidelines",
+    "title": "広島文教大学: Airing",
+    "url": "https://www.h-bunkyo.ac.jp/university/wp-content/themes/bunkyo/assets/img/about/airing/%E4%BF%AE%E5%A3%AB%E8%AB%96%E6%96%87%E5%9F%B7%E7%AD%86%E3%82%AC%E3%82%A4%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3.pdf?v=202601030",
+    "publisher": "広島文教大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-airing.txt",
+    "snapshotHash": "e8155c434c2f8f7f9effd7d6f16a07a62e18f852fd17bdf7ec1c22c36651e809",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "e31c245cdfa5fdf62aeed1bfd71d12a2ac7bc644404be11ff027f306189d0134"
+    }
+  },
+  {
+    "id": "jp-2021-guidance04",
+    "kind": "guidelines",
+    "title": "理工学研究科, 茨城大学: 2021 guidance04",
+    "url": "https://www.gse.ibaraki.ac.jp/common/2021/03/2021_guidance04.pdf",
+    "publisher": "茨城大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-2021-guidance04.txt",
+    "snapshotHash": "49ce88f290e492be47b97ae695f99fe93659829b36b02b5e5651c4bf97ac83f7",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "297b5dae0b8faba4ec7d67f584a1f611fe9d349bfe51c5c08e8c110935f5f975"
+    }
+  },
+  {
+    "id": "jp-thesis-research-report-guidelines",
+    "kind": "guidelines",
+    "title": "Graduate School of International Relations, 国際大学: Thesis Research Report Guidelines",
+    "url": "https://www.iuj.ac.jp/assets/img/Thesis%20Research%20Report%20Guidelines.pdf",
+    "publisher": "国際大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-thesis-research-report-guidelines.txt",
+    "snapshotHash": "734aa4766a6191343a93e2824a78b4c2d8d6cba5041b85ea6f5f2b1e9ba38abf",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "891c51685c523060b21182f9f8a51936809ea2000f52bb8eb73f71c596842a36"
+    }
+  },
+  {
+    "id": "jp-researchreport-thesis-research-seminar-guidelines-for-2526en",
+    "kind": "guidelines",
+    "title": "Graduate School of International Management, 国際大学: Research Report Thesis Research Seminar Guidelines for 2526enrollees",
+    "url": "https://www.iuj.ac.jp/assets/img/ResearchReport-Thesis_Research_Seminar_Guidelines_for_2526enrollees.pdf",
+    "publisher": "国際大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-researchreport-thesis-research-seminar-guidelines-for-2526en.txt",
+    "snapshotHash": "d7b519c8ba723d079dacfece1c50f5ad31781b5365964ae5610a8d8f9ac0aca8",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "495d85bccaaf0b58d5b130cae1333f0f251e6771235f515fd4b30549103a43ab"
+    }
+  },
+  {
+    "id": "jp-uploads-0de53d",
+    "kind": "guidelines",
+    "title": "薬学研究科, 岩手医科大学: Službene upute",
+    "url": "https://www.iwate-med.ac.jp/wp/wp-content/uploads/2026/09/dd6360cdd84b20ead7372d672a8680e2.pdf",
+    "publisher": "岩手医科大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-uploads-0de53d.txt",
+    "snapshotHash": "d7facc27fd0f453f4d3ba1024e13f60359657503e4e29bcb93191919a24e094b",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "35acf027495ad9e8ca1809f05c9ac4e7cf31ca4774b532532b8b1f7f8ac04b2b"
+    }
+  },
+  {
+    "id": "jp-content-20260603-094149",
+    "kind": "guidelines",
+    "title": "保健医療学研究科, 日本医療大学: Content",
+    "url": "https://www.jhu.ac.jp/common/img/content/content_20260603_094149.pdf",
+    "publisher": "日本医療大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-content-20260603-094149.txt",
+    "snapshotHash": "eab17814f1c3a6c55afa254b31472ff4dc85225744033e374ec1f631bcb54ca8",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "fa193a6b10b77e8b28c733a03e845929129d1b9a20a7db671ca87228b9cb1841"
+    }
+  },
+  {
+    "id": "jp-fn401-ronbun-tebiki-r7",
+    "kind": "guidelines",
+    "title": "共同獣医学研究科, 鹿児島大学: Fn401 ronbun tebiki R7",
+    "url": "http://jgsvm.vet.kagoshima-u.ac.jp/wpo/wp-content/uploads/2025/08/fn401-ronbun-tebiki-R7.pdf",
+    "publisher": "鹿児島大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-fn401-ronbun-tebiki-r7.txt",
+    "snapshotHash": "1551c0c2dd276d82b4de6238384f97d61dcf300b2cce9b1c5ef76b333f027534",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "99829e2eb8e14867e898fbbd3b437034352ce56bbeb32ce5f79fdc0b0498c864"
+    }
+  },
+  {
+    "id": "jp-uploads-579399",
+    "kind": "guidelines",
+    "title": "保健学研究科, 鹿児島大学: Službene upute",
+    "url": "https://www.kufm.kagoshima-u.ac.jp/~g-health/wpo/wp-content/uploads/2026/02/27_%E4%BF%AE%E5%A3%AB%E8%AB%96%E6%96%87%E4%BD%9C%E6%88%90%E8%A6%81%E9%A0%85.pdf",
+    "publisher": "鹿児島大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-uploads-579399.txt",
+    "snapshotHash": "c930c4caa6b5ce2fd525c8df3eea286c9e3bfe4c130f8b7365c093099a4bcdf6",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "a4d699a5b317097177879da47cbb08ef72de2a2229ef17995144d42f1fe6872f"
+    }
+  },
+  {
+    "id": "jp-dokument",
+    "kind": "guidelines",
+    "title": "ヘルスイノベーション研究科, 神奈川県立保健福祉大学: Službene upute",
+    "url": "https://www.kuhs.ac.jp/att/00239_26044_010.pdf",
+    "publisher": "神奈川県立保健福祉大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-dokument.txt",
+    "snapshotHash": "c001de4c2703a18e3837c5977d8c1ef04f62dff32a07be17221dacd3a7fbb778",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "0df48ecef7f8d3d0e96ec092074c1f5f466c5263dff44087bc3916036a22e0b7"
+    }
+  },
+  {
+    "id": "jp-dokument-2fc314",
+    "kind": "guidelines",
+    "title": "ヘルスイノベーション研究科, 神奈川県立保健福祉大学: Službene upute",
+    "url": "https://www.kuhs.ac.jp/att/00239_18081_010.pdf",
+    "publisher": "神奈川県立保健福祉大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-dokument-2fc314.txt",
+    "snapshotHash": "2afb0be94f3d00ed98bac445f25cc6e4c64506cd6007a5b7ff5ea66740e191e9",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "fa1d4948cb451581520257bde3ddf4cd67a65a98c23d0861e5137eb7869ca956"
+    }
+  },
+  {
+    "id": "jp-dokument-59e11b",
+    "kind": "guidelines",
+    "title": "保健福祉学研究科, 神奈川県立保健福祉大学: Službene upute",
+    "url": "https://www.kuhs.ac.jp/att/00239_03894_010.pdf",
+    "publisher": "神奈川県立保健福祉大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-dokument-59e11b.txt",
+    "snapshotHash": "60c29aa2c25bd35ab2c5b596132f4774eb7b52202be3f9ce12c4a48ff27a7906",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "2653db4994da20cd81e4e3b73b07dc4477fcb8fb026041237b16b478c6d5cd3d"
+    }
+  },
+  {
+    "id": "jp-dokument-a3c700",
+    "kind": "guidelines",
+    "title": "保健福祉学研究科, 神奈川県立保健福祉大学: Službene upute",
+    "url": "https://www.kuhs.ac.jp/att/00239_03885_010.pdf",
+    "publisher": "神奈川県立保健福祉大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-dokument-a3c700.txt",
+    "snapshotHash": "c31cb5ae046dd47c9c2d83b89a3754854affec1027257fca4124b01b22a05ac6",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "2f1903319788e0058104fad3b995f14b0a8630b63879799dd1dd1b92fd76a91b"
+    }
+  },
+  {
+    "id": "jp-download",
+    "kind": "guidelines",
+    "title": "経済学部, 金沢星稜大学: Službene upute",
+    "url": "https://start.seiryo-u.ac.jp/download/ke199b0000000913-att/ke199b0000000a3n.pdf",
+    "publisher": "金沢星稜大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-download.txt",
+    "snapshotHash": "1f0acdc9b3d801dec27863f3f3892286f5c56e597533cd0435b18616403ba1d1",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "7753572cf27abf31b3436a0ca194694b7c05f8da06012b5a6c7296d2142b8aba"
+    }
+  },
+  {
+    "id": "jp-thesis-html",
+    "kind": "guidelines",
+    "title": "経済学部, 神戸学院大学: Thesis html",
+    "url": "https://kobegakuin-economics.jp/student/thesis.html",
+    "publisher": "神戸学院大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-thesis-html.txt",
+    "snapshotHash": "a6c3ac29ee7dec971d20a0691fda446d9f2bed43ce578dad62b844733d9caa4d",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "html",
+      "hash": "90e9d4ba03ec4bfed53f4d001a65c767b7e1440fb18fa20f1bee2492a3fe233e"
+    }
+  },
+  {
+    "id": "jp-hakuron-yoryo202609",
+    "kind": "guidelines",
+    "title": "Graduate School of Intercultural Studies, 神戸大学: Hakuron yoryo202609",
+    "url": "https://web.cla.kobe-u.ac.jp/wp/wp-content/uploads/hakuron_yoryo202609.pdf",
+    "publisher": "神戸大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-hakuron-yoryo202609.txt",
+    "snapshotHash": "5496f0764260e13cd5242ca81f7d8ff5eb03287ea174ba59ee05ad4f577e452d",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "ed1903d7bc61e2c62124d18001340b5693c913bb29a7a07d960141ec87d6b721"
+    }
+  },
+  {
+    "id": "jp-docs",
+    "kind": "guidelines",
+    "title": "保健学教育部, 熊本大学: Docs",
+    "url": "https://www.hs.kumamoto-u.ac.jp/graduate/docs/R6.3%E6%9C%88%E4%BF%AE%E4%BA%86%E4%BF%AE%E5%A3%AB%E8%AB%96%E6%96%87%E7%AD%89%E6%8F%90%E5%87%BA%E8%A6%81%E9%A0%98.pdf",
+    "publisher": "熊本大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-docs.txt",
+    "snapshotHash": "4dd8c392198226e6c1e6752ba6ee3612fe1518795820d6a5c0803fd902569fe5",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "40980e2893760059476b2bee833be0332e8cd6270feaa4b7c5593f48619e345c"
+    }
+  },
+  {
+    "id": "jp-d5eacd5d704f8cf106a447508b42280a",
+    "kind": "guidelines",
+    "title": "農学部, 京都大学: D5eacd5d704f8cf106a447508b42280a",
+    "url": "https://www.reseco.kais.kyoto-u.ac.jp/wp-content/uploads/2014/12/d5eacd5d704f8cf106a447508b42280a.pdf",
+    "publisher": "京都大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-d5eacd5d704f8cf106a447508b42280a.txt",
+    "snapshotHash": "8da575b0c1f76b28d27f2442daef7801d192ba0683c2e78f9b40b286628cf188",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "03a7a9ae0301a1a87534d477994a43dfcfcd3615545965e0c693ada93b176f1a"
+    }
+  },
+  {
+    "id": "jp-ronpaku-gakuijuyo2026",
+    "kind": "guidelines",
+    "title": "アジア・アフリカ地域研究研究科, 京都大学: Ronpaku gakuijuyo2026",
+    "url": "https://www.asafas.kyoto-u.ac.jp/edu/DoctorThesis2/docs/ronpaku_gakuijuyo2026.pdf",
+    "publisher": "京都大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-ronpaku-gakuijuyo2026.txt",
+    "snapshotHash": "f5d0632e5460d5d5d4794c35112857bc6c2e881746689093baac34626d38aef4",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "adb6655ff6ed0c7a0dbd6636f69fb1cf81ea31e958211cca52dca76e519eaf01"
+    }
+  },
+  {
+    "id": "jp-item",
+    "kind": "guidelines",
+    "title": "地域イノベーション学研究科, 三重大学: Item",
+    "url": "https://www.mie-u.ac.jp/innovation/item/R6%E5%AD%A6%E4%BD%8D%E7%94%B3%E8%AB%8B%E3%81%8A%E3%82%88%E3%81%B3%E5%AF%A9%E6%9F%BB%E6%9B%B8%E9%A1%9E%E4%BD%9C%E6%88%90%E8%A6%81%E9%A0%98_20240626.pdf",
+    "publisher": "三重大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-item.txt",
+    "snapshotHash": "5b9783e99d00c1ede61d9c3b4c9e3d0c6c1705b7cc40d0b51f88f3a439f9a133",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "34d85433bbdc46d491811d8fbfd4e2a29305d5c66b42b27df5bd64720097e0a4"
+    }
+  },
+  {
+    "id": "jp-uploads-31c377",
+    "kind": "guidelines",
+    "title": "宮崎県立看護大学: Službene upute",
+    "url": "https://www.mpu.ac.jp/wordpress/wp-content/uploads/2022/05/%EF%BC%88%E5%9F%BA%E6%BA%96%EF%BC%91%EF%BC%8D%E3%83%8F%EF%BC%89%E5%AD%A6%E4%BD%8D%E8%AB%96%E6%96%87%E6%8F%90%E5%87%BA%E7%AD%89%E8%A6%81%E9%A0%98%EF%BC%88R2.4.1%E6%96%BD%E8%A1%8C%EF%BC%89.pdf",
+    "publisher": "宮崎県立看護大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-uploads-31c377.txt",
+    "snapshotHash": "527907b279bcb2eefa06e350558fdf93490fd08968324d2002a60920973cb79d",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "7e70aa08d80844a7798b49353aeeac375431ca4528c5536e915e0568293ea771"
+    }
+  },
+  {
+    "id": "jp-uploads-06ac59",
+    "kind": "guidelines",
+    "title": "臨床教育学研究科, 武庫川女子大学: Službene upute",
+    "url": "https://rinkyoh.mukogawa-u.ac.jp/wp-content/uploads/2019/07/2024_%E5%8D%9A%E5%A3%AB%E5%AD%A6%E4%BD%8D%E8%AB%8B%E6%B1%82%E8%AB%96%E6%96%87%E4%BD%9C%E6%88%90%E3%81%AE%E6%89%8B%E5%BC%95%E3%81%8D.pdf",
+    "publisher": "武庫川女子大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-uploads-06ac59.txt",
+    "snapshotHash": "bfb51cb701236c8e19fc1649d82fa4fb8b8b49d671a227e42bf29a07877ffbe5",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "65204639a62922bed6e180fd9c92b32c9cf86c859a20eeccce1d2fa393af83fc"
+    }
+  },
+  {
+    "id": "jp-uploads-f17985",
+    "kind": "guidelines",
+    "title": "臨床教育学研究科, 武庫川女子大学: Službene upute",
+    "url": "https://rinkyoh.mukogawa-u.ac.jp/wp-content/uploads/2019/07/2024_%E4%BF%AE%E5%A3%AB%E5%AD%A6%E4%BD%8D%E8%AB%8B%E6%B1%82%E8%AB%96%E6%96%87%E4%BD%9C%E6%88%90%E3%81%AE%E6%89%8B%E5%BC%95%E3%81%8D.pdf",
+    "publisher": "武庫川女子大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-uploads-f17985.txt",
+    "snapshotHash": "253f18cbc1877679f5a58ae8d078ddd498e8a9efedfe5d8814d7a158653eb833",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "25e1628f80c844e3039853726240ff9a2b562da177b68e5d5727bfd6ff8fb735"
+    }
+  },
+  {
+    "id": "jp-layout202306-j",
+    "kind": "guidelines",
+    "title": "国際開発研究科, 名古屋大学: Layout202306 J",
+    "url": "https://www4.gsid.nagoya-u.ac.jp/currentstudents/wp-content/uploads/sites/3/2023/06/layout202306_J.pdf",
+    "publisher": "名古屋大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-layout202306-j.txt",
+    "snapshotHash": "6af9dddd42eb1dec5e814d34d4fd9e2518c43e7901d5a6348ba756c69b6520ad",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "6cd515e29a175be13f47201add79a94a24335474f32f9402ce15badbb6705fb3"
+    }
+  },
+  {
+    "id": "jp-uploads-6f42d7",
+    "kind": "guidelines",
+    "title": "鹿屋体育大学: Službene upute",
+    "url": "https://www.nifs-k.ac.jp/wp-content/uploads/2024/05/7-f-5.pdf",
+    "publisher": "鹿屋体育大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-uploads-6f42d7.txt",
+    "snapshotHash": "2189679f857c094f0311b74967236b1cc82a6a0bc71310977d48e647df108428",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "6995e8291a2d9d7bc2ac080a20c4fb8f698ee66699ba9069e25febc4a4ad548a"
+    }
+  },
+  {
+    "id": "jp-uploads-c4b870",
+    "kind": "guidelines",
+    "title": "大学院現代社会文化研究科, 新潟大学: Službene upute",
+    "url": "https://www.gens.niigata-u.ac.jp/site/wp-content/uploads/2021/05/2%EF%BC%88R3.9%EF%BC%89D%E8%AB%96%E6%96%87%EF%BC%88%E7%94%B3%E8%AB%8B%EF%BC%89%E6%8F%90%E5%87%BA%E8%A6%81%E9%A0%98.pdf",
+    "publisher": "新潟大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-uploads-c4b870.txt",
+    "snapshotHash": "53dae8dd78270e175c8a26dd4249d6c56221c7afd0f19c278fc846882b029396",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "e874361a3c302f1ad03b590b4771ff0ce7142ccb82bb738ff0fc89d3c844ece2"
+    }
+  },
+  {
+    "id": "jp-uploads-75abc8",
+    "kind": "guidelines",
+    "title": "大学院現代社会文化研究科, 新潟大学: Službene upute",
+    "url": "https://www.gens.niigata-u.ac.jp/site/wp-content/uploads/2021/05/2%EF%BC%88R3.9%EF%BC%89M%E8%AB%96%E6%96%87%EF%BC%88%E7%94%B3%E8%AB%8B%EF%BC%89%E6%8F%90%E5%87%BA%E8%A6%81%E9%A0%98.pdf",
+    "publisher": "新潟大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-uploads-75abc8.txt",
+    "snapshotHash": "4f4ec7086d859ed8da8002f1db366e13efe9d3203ee7579d78914bfde7de1cb5",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "4341fd5c67f8183b55142fcc3b8bd6c33c8f793bf6b7605a389b2188b99d571f"
+    }
+  },
+  {
+    "id": "jp-2026-gs-outline",
+    "kind": "guidelines",
+    "title": "新潟リハビリテーション大学: 2026 gs outline",
+    "url": "https://nur.ac.jp/reha/wp-content/uploads/2026_gs_outline.pdf",
+    "publisher": "新潟リハビリテーション大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-2026-gs-outline.txt",
+    "snapshotHash": "0e39cec72c0fa18ee9d5850cc2a0a5286de6a7014772b7519f3ab74f9a06c267",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "fc13c483e31d599a1bd81082f99be251352e69eeabdafe9d1a0f966d372b798e"
+    }
+  },
+  {
+    "id": "jp-uploads-66ad1f",
+    "kind": "guidelines",
+    "title": "薬学部, 岡山大学: Službene upute",
+    "url": "https://www.pharm.okayama-u.ac.jp/master/wp-content/uploads/2026/04/%E3%80%90%E5%AD%A6%E7%94%9F%E7%94%A8%E3%80%91%E4%BF%AE%E5%A3%AB%E8%AB%96%E6%96%87%E5%AF%A9%E6%9F%BB%E5%AE%9F%E6%96%BD%E8%A6%81%E9%A0%98%EF%BC%882027%E5%B9%B43%E6%9C%88%E6%8E%88%E4%B8%8E%EF%BC%89.pdf",
+    "publisher": "岡山大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-uploads-66ad1f.txt",
+    "snapshotHash": "f79ddc836a8082de0bec4f4e43eea5003c47ffbf89377a33927196ccef70761a",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "0d4e6f4f5bb1ca41ee62781333ed5ceabfb7b1a3b439189ce72db22f743307d9"
+    }
+  },
+  {
+    "id": "jp-gs-policies",
+    "kind": "guidelines",
+    "title": "沖縄科学技術大学院大学: Gs policies",
+    "url": "https://www.oist.jp/education/policies-regulations/gs-policies",
+    "publisher": "沖縄科学技術大学院大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-gs-policies.txt",
+    "snapshotHash": "70983233a63cb7f83a38c16b7efb35ee699ddf9f92920cd3c7cd0b7caa4e9869",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "html",
+      "hash": "c2291c82111706647f82b3727f2fb3fd0b6c94f329aeb4e0e09c74c04b7b7969"
+    }
+  },
+  {
+    "id": "jp-ronbunhakase-shinsei-eco",
+    "kind": "guidelines",
+    "title": "経済学研究科, 大阪公立大学: Ronbunhakase shinsei eco",
+    "url": "https://www.omu.ac.jp/econ/assets/ronbunhakase_shinsei_eco.pdf",
+    "publisher": "大阪公立大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-ronbunhakase-shinsei-eco.txt",
+    "snapshotHash": "91dba3732b4757bcdc63d84e9634e17ac4a8727093e0d30652e5e713570edd4c",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "510cc64883768aa896f138c251b32e8a41cdaf7fa990f80f091f58fd9a985709"
+    }
+  },
+  {
+    "id": "jp-2026-tebiki-daigakuin-nd",
+    "kind": "guidelines",
+    "title": "看護学研究科, 札幌市立大学: 2026 tebiki daigakuin nd",
+    "url": "https://www2.scu.ac.jp/campuslife/wp-content/uploads/2026/03/2026_tebiki_daigakuin_nd.pdf",
+    "publisher": "札幌市立大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-2026-tebiki-daigakuin-nd.txt",
+    "snapshotHash": "94e1a4565fb03c408fd4224ef19e11e6cef70b50704ab691df868e2bde6ebd09",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "d7b51f5d8298197a5e262b303457d447be86a485a16137151ac99d405a298052"
+    }
+  },
+  {
+    "id": "jp-file",
+    "kind": "guidelines",
+    "title": "星槎大学: Službene upute",
+    "url": "https://star.seisa.ac.jp/file/308094",
+    "publisher": "星槎大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-file.txt",
+    "snapshotHash": "dfb1f0bdf7bd69bdda7498869cdd62c3d089afd7f35a75c8a4aed6201e683d7f",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "07c536b654ce242ccff6aed3f13d2fcfacd7dd1d6feb401961a4a00d3100b0b9"
+    }
+  },
+  {
+    "id": "jp-archives",
+    "kind": "guidelines",
+    "title": "静岡社会健康医学大学院大学: Archives",
+    "url": "https://s-sph.ac.jp/archives/001/202609/%E5%8D%9A%E5%A3%AB%E5%89%8D%E6%9C%9F%E8%AA%B2%E7%A8%8B_%E4%BF%AE%E5%A3%AB%E8%AB%96%E6%96%87%E3%83%BB%E8%AA%B2%E9%A1%8C%E7%A0%94%E7%A9%B6%E5%A0%B1%E5%91%8A%E6%9B%B8%E5%AF%A9%E6%9F%BB%E8%A6%81%E9%A0%98.pdf",
+    "publisher": "静岡社会健康医学大学院大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-archives.txt",
+    "snapshotHash": "e4aaf83e4fd204c4c4197397e34fc343055942927545d94deb4519cc54698e02",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "d66000c481c5b83622319dd77b7354fa9d4cb88608c49f8d72529b1b1880c736"
+    }
+  },
+  {
+    "id": "jp-uploads-28acbb",
+    "kind": "guidelines",
+    "title": "Faculty of Humanities, 上智大学: Službene upute",
+    "url": "https://fh.sophia.ac.jp/wp/wp-content/uploads/2026/10/2026%E5%B9%B4%E5%BA%A6%E6%96%B0%E8%81%9E%E5%AD%A6%E7%A7%91%E5%8D%92%E8%AB%96%E5%9F%B7%E7%AD%86%E8%A6%81%E9%A0%98.pdf",
+    "publisher": "上智大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-uploads-28acbb.txt",
+    "snapshotHash": "a54eaaac4d82e02279db5fcb4aa99b0c9a685e7837a14dee1920a88eae8cafbf",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "ab507095f410368bbaf0535baa85e1ad3baf1c0945692a78a49f876cac24ed43"
+    }
+  },
+  {
+    "id": "jp-template2026-3",
+    "kind": "guidelines",
+    "title": "理学部, 東京大学: Template2026 3",
+    "url": "https://www.eps.s.u-tokyo.ac.jp/wp-content/uploads/template2026.3.pdf",
+    "publisher": "東京大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-template2026-3.txt",
+    "snapshotHash": "ce87768faab4cf8bb41b8292999b8e182ea68b36d684fe4bd3d839abd3247ba8",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "92012b43bec5f2f96cd48e85e62e0113b6046ce7bfa96b9b0b92526beba7c523"
+    }
+  },
+  {
+    "id": "jp-teisai202009",
+    "kind": "guidelines",
+    "title": "理学部, 東京大学: Teisai202009",
+    "url": "https://www.eps.s.u-tokyo.ac.jp/wp-content/uploads/2021/05/teisai202009-.pdf",
+    "publisher": "東京大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-teisai202009.txt",
+    "snapshotHash": "fda96eba9e7f0093c8cffb0987ccafce9f10209006b64a1c86fa42d757f80684",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "b0458b89a9fb7058f649dff6ae68ea358ada3cf28f3b6527fe4b5e9143ecadab"
+    }
+  },
+  {
+    "id": "jp-jp-ay2026-graspp-guidelines-for-thesis-submission",
+    "kind": "guidelines",
+    "title": "公共政策学教育部, 東京大学: JP AY2026 Gra SPP Guidelines for Thesis Submission",
+    "url": "https://www.pp.u-tokyo.ac.jp/wp-content/uploads/2026/05/JP_AY2026_GraSPP_Guidelines-for-Thesis-Submission.pdf",
+    "publisher": "東京大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-jp-ay2026-graspp-guidelines-for-thesis-submission.txt",
+    "snapshotHash": "7fe552a956d63f8f004b1f882f7e75501541289af9a7078905ecc9179436a412",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "dcb4265d6b3423a4ed9e5057b4f4c36b910a640fdc3788e29dd15b6426ecb65b"
+    }
+  },
+  {
+    "id": "jp-uploads-7993cd",
+    "kind": "guidelines",
+    "title": "音楽学部, 東京芸術大学: Službene upute",
+    "url": "http://musicology.geidai.ac.jp/wp/wp-content/uploads/2020/06/07df0adf1dcb06ee37412a98f4237ea7-1.pdf",
+    "publisher": "東京芸術大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-uploads-7993cd.txt",
+    "snapshotHash": "2894806488f7ce4bde1ef2629df2c4ada1cdc471581ef7e3ed21200a0c5733ba",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "note": "Skenirani PDF: citat je procitan sa slike. Boduje se tek kad se s njim slozi neovisan OCR (scripts/svijet/prijepis.mts, ocrTranscript).",
+    "ocrTranscript": {
+      "textHash": "2894806488f7ce4bde1ef2629df2c4ada1cdc471581ef7e3ed21200a0c5733ba",
+      "verifiedBy": "OCR i agent, dva neovisna citanja (nalog vlasnika 2026-12-27)",
+      "verifiedAt": "2026-12-27"
+    },
+    "original": {
+      "type": "pdf",
+      "hash": "d8e5fed4ae804fdfd0ae27908bdaf4c706fc132c2625daedf5b97bd1738d1ae0"
+    }
+  },
+  {
+    "id": "jp-download-65f2c9",
+    "kind": "guidelines",
+    "title": "看護学研究科, 敦賀市立看護大学: Službene upute",
+    "url": "https://tsuruga-nu.ac.jp/relays/download/262/739/869//?file=/files/libs/4739/202603061502363289.pdf&file_name=%E4%BF%AE%E5%A3%AB%E8%AB%96%E6%96%87%E4%BD%9C%E6%88%90%E8%A6%81%E9%A0%98",
+    "publisher": "敦賀市立看護大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-download-65f2c9.txt",
+    "snapshotHash": "0085376d987d14f8d765afb4c76723bd73b2e3c6e9390df770321100c4c3cf46",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "523258681985e2c14847763125315c1410f72c4ab5d02354b8086fc7b72c0ee8"
+    }
+  },
+  {
+    "id": "jp-dokument-300108",
+    "kind": "guidelines",
+    "title": "医学研究科, 産業医科大学: Službene upute",
+    "url": "https://www.uoeh-u.ac.jp/var/rev0/0090/4725/12641183618.pdf",
+    "publisher": "産業医科大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-dokument-300108.txt",
+    "snapshotHash": "0e12753e3396454937ff5ab54fb3586f1a549c3c8a7adbfd8c8eb026d9c23de2",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "eaadd5a0ec5df22076572d69b82c19bb06eb8a043c3a06b983af24b4515962d3"
+    }
+  },
+  {
+    "id": "jp-dokument-f39c1f",
+    "kind": "guidelines",
+    "title": "医学研究科, 産業医科大学: Službene upute",
+    "url": "https://www.uoeh-u.ac.jp/var/rev0/0090/4656/12641143458.pdf",
+    "publisher": "産業医科大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-dokument-f39c1f.txt",
+    "snapshotHash": "397fad3eccb66f4c2eff324537cb59265e4cf01fa4f9232d3537e160a73506d1",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "b04297e2728a42370296304ea297a77a345c038871208c449c4fd838cfb482cd"
+    }
+  },
+  {
+    "id": "jp-dokument-d1664c",
+    "kind": "guidelines",
+    "title": "医学研究科, 産業医科大学: Službene upute",
+    "url": "https://www.uoeh-u.ac.jp/var/rev0/0090/4655/12641143438.pdf",
+    "publisher": "産業医科大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-dokument-d1664c.txt",
+    "snapshotHash": "1810ec6536ef9062383b68e2f928aa6faa4fe033a050908dfc73a79b1787d274",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "8c6bc4cc6784a9bd4e53257928040a05b1b2f620685f5c1ab768af6d50b6e649"
+    }
+  },
+  {
+    "id": "jp-gses-guidelines-thesis",
+    "kind": "guidelines",
+    "title": "理工学研究科, 琉球大学: Gses guidelines thesis",
+    "url": "https://rais.skr.u-ryukyu.ac.jp/wordpress/wp-content/uploads/binran/R8/02daigakuin/04rikogaku/gses_guidelines_thesis.pdf",
+    "publisher": "琉球大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-gses-guidelines-thesis.txt",
+    "snapshotHash": "b1dde690d4320b3e3737ba32bcac1b18f2722b9c9e0dfac205098fc25905b6c0",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "975594aa47a4137f4572bccc92c3768e10ac2e98f163d591fa6e913c1ead5154"
+    }
+  },
+  {
+    "id": "jp-24d906dc2ac5fc8c20e30a9ba5531efd",
+    "kind": "guidelines",
+    "title": "人間社会科学研究科, 山口大学: 24d906dc2ac5fc8c20e30a9ba5531efd",
+    "url": "https://www.yamaguchi-u.ac.jp/hes/wp-content/uploads/2026/05/24d906dc2ac5fc8c20e30a9ba5531efd.docx",
+    "publisher": "山口大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-24d906dc2ac5fc8c20e30a9ba5531efd.txt",
+    "snapshotHash": "301c7948864ed98f76c34696a40b1f0affe512085b580243c17c7fedae034995",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "docx",
+      "hash": "ce572f49c1046121292d43de5550aef3f3c9db97c6843e96ca05d48c60771d03"
+    }
+  },
+  {
+    "id": "pt-normas-e-formatacao-trabalhos-academicos",
+    "kind": "guidelines",
+    "title": "Atlântico Business School: Normas e formatacao trabalhos academicos",
+    "url": "https://www.abs.pt/normas-e-formatacao-trabalhos-academicos/",
+    "publisher": "Atlântico Business School",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-pt/pt-normas-e-formatacao-trabalhos-academicos.txt",
+    "snapshotHash": "ea1917a973ae1b33b1a27aba610eed530e27ffd634cbe573d89a29dd2719a283",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "html",
+      "hash": "7e6d742e2593fe8c16fbb73986024c02e71f884e9ff906f3cb954408fe5544ea"
+    }
+  },
+  {
+    "id": "pt-formatacao-do-trabalho-academico",
+    "kind": "guidelines",
+    "title": "Faculty of Fine Arts, Universidade do Porto: Formatacao do trabalho academico",
+    "url": "https://sdi.fba.up.pt/biblioteca/investigacao-apoio/estrutura/formatacao-do-trabalho-academico/",
+    "publisher": "Universidade do Porto",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-pt/pt-formatacao-do-trabalho-academico.txt",
+    "snapshotHash": "db04ebd5b0d102bc5223711d7a3edaf036d1a61b9ee05312f27d190755651815",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "html",
+      "hash": "3bcabac6f5693891a0b0cad1f7e26bed8296da28c0e0bf3755c72ca76bea3247"
+    }
+  },
+  {
+    "id": "pt-regulamento-mpsic",
+    "kind": "guidelines",
+    "title": "Faculty of Psychology and Education Science, Universidade do Porto: Regulamento MPSIC",
+    "url": "https://www.up.pt/fpceup/documents/316/Regulamento-MPSIC.pdf",
+    "publisher": "Universidade do Porto",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-pt/pt-regulamento-mpsic.txt",
+    "snapshotHash": "0d9c3bd147ec1ab9c20846c5fc9011aaf471c8edeb99d945346db87f07ad477a",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "651eb3c5610e2eaaad2a716559c417d025c50dd5dd8f0ec19b2f0e5cc398f912"
+    }
+  },
+  {
+    "id": "pt-normas-de-funcionamento-da-dissertacao-do-mpsic-v2026-04-08",
+    "kind": "guidelines",
+    "title": "Faculty of Psychology and Education Science, Universidade do Porto: Normas de funcionamento da Dissertacao do MPSIC v2026 04 08",
+    "url": "https://www.up.pt/fpceup/documents/472/Normas_de_funcionamento_da_Dissertacao_do_MPSIC_v2026-04-08.pdf",
+    "publisher": "Universidade do Porto",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-pt/pt-normas-de-funcionamento-da-dissertacao-do-mpsic-v2026-04-08.txt",
+    "snapshotHash": "5b4ca43ababfac52522bbc38800d37f8df5ee3283d47fddef95f812203de4b8f",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "dcc708ccbbd0d35dccbbf62100c48a66047165ec665fde9c549faf363c33883f"
+    }
+  },
+  {
+    "id": "pt-orientacoes-tese-pdpsi",
+    "kind": "guidelines",
+    "title": "Faculty of Psychology and Education Science, Universidade do Porto: Orientacoes Tese PDPSI",
+    "url": "https://www.up.pt/fpceup/documents/325/Orientacoes-Tese-PDPSI.pdf",
+    "publisher": "Universidade do Porto",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-pt/pt-orientacoes-tese-pdpsi.txt",
+    "snapshotHash": "d9cc6c4e62868c27d56e6004ef53082e4405760ef1dc23e8bcadd938d0c66851",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "d26f9b6dd183b24b0b85aae3f7b1026dc98f543641526191e6e91b5aeaad1f59"
+    }
+  },
+  {
+    "id": "pt-orientacoes-tese-pdce",
+    "kind": "guidelines",
+    "title": "Faculty of Psychology and Education Science, Universidade do Porto: Orientacoes Tese PDCE",
+    "url": "https://www.up.pt/fpceup/documents/323/Orientacoes-Tese-PDCE.pdf",
+    "publisher": "Universidade do Porto",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-pt/pt-orientacoes-tese-pdce.txt",
+    "snapshotHash": "ae96c0d9c57c7957e6ca0dd95892ddf3e7f1aff3610ec5d9d40ca36d8a8b1832",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "5c06607ca8fc76ebf056f65c69de0afb8e5ef76afb499f3552efcc59858e7db3"
+    }
+  },
+  {
+    "id": "pt-orientacoes-dissertacao-mtp",
+    "kind": "guidelines",
+    "title": "Faculty of Psychology and Education Science, Universidade do Porto: Orientacoes Dissertacao MTP",
+    "url": "https://www.up.pt/fpceup/documents/321/Orientacoes-Dissertacao-MTP.pdf",
+    "publisher": "Universidade do Porto",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-pt/pt-orientacoes-dissertacao-mtp.txt",
+    "snapshotHash": "41c6cf63d076df835a3b422669349883814d8e5be676cdcb81facf28657279ca",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "5fa11851228cc4accf07d032679f321955f688b3d1e218956d9a61cdff26dba5"
+    }
+  },
+  {
+    "id": "pt-regulamento-da-dissertacao-do-curso-2-ciclo-condicao-fiica-n",
+    "kind": "guidelines",
+    "title": "Instituto Politécnico da Maia: Regulamento da Dissertação do Curso 2º ciclo Condição Fíica no Desporto e Exercicio",
+    "url": "https://www.ipmaia.pt/pt/sobreoipmaia_/Documents/Regulamentos/Curso-Mestrado/CFDE/Regulamento%20da%20Disserta%C3%A7%C3%A3o%20do%20Curso%202%C2%BA%20ciclo%20Condi%C3%A7%C3%A3o%20F%C3%ADica%20no%20Desporto%20e%20Exercicio.pdf",
+    "publisher": "Instituto Politécnico da Maia",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-pt/pt-regulamento-da-dissertacao-do-curso-2-ciclo-condicao-fiica-n.txt",
+    "snapshotHash": "9eee7a00960a671e56ce0e342d92eed2f0838074aaabd0f91a48ca553f3816d7",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "note": "Skenirani PDF: citat je procitan sa slike. Boduje se tek kad se s njim slozi neovisan OCR (scripts/svijet/prijepis.mts, ocrTranscript).",
+    "ocrTranscript": {
+      "textHash": "9eee7a00960a671e56ce0e342d92eed2f0838074aaabd0f91a48ca553f3816d7",
+      "verifiedBy": "OCR i agent, dva neovisna citanja (nalog vlasnika 2026-12-27)",
+      "verifiedAt": "2026-12-27"
+    },
+    "original": {
+      "type": "pdf",
+      "hash": "67d68b582ed77afdf9812a89ad25a59dfb97233fd163a677f8f2b607b66ad5c7"
+    }
+  },
+  {
+    "id": "pt-normas-para-a-elaboracao-de-trabalhos-academicos-e-cientific",
+    "kind": "guidelines",
+    "title": "Instituto Superior de Administração e Gestão: Normas para a elaboracao de trabalhos academicos e cientificos",
+    "url": "https://www.isag.pt/storage/files/normas-para-a-elaboracao-de-trabalhos-academicos-e-cientificos.pdf",
+    "publisher": "Instituto Superior de Administração e Gestão",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-pt/pt-normas-para-a-elaboracao-de-trabalhos-academicos-e-cientific.txt",
+    "snapshotHash": "baf524472bd6f9872c48f1aee56752dfaf070129c2f39f47138a775491db31be",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "9638ccd5986e6bbfb3cea4580addedd2c9271c15e77c422386be8fb1d0264500"
+    }
+  },
+  {
+    "id": "pt-template-para-os-trabalhos-finais-dos-mestrados-dissertacoes",
+    "kind": "guidelines",
+    "title": "ISLA - Instituto Politécnico de Gestão e Tecnologia: Template para os trabalhos finais dos Mestrados Dissertacoes ou Projetos Aplicados ou Relatorios de Estagio",
+    "url": "https://www.islagaia.pt/ficheiros/documentacao-institucional/Diversos/Template%20para%20os%20trabalhos%20finais%20dos%20Mestrados%20Dissertacoes%20ou%20Projetos%20Aplicados%20ou%20Relatorios%20de%20Estagio.docx",
+    "publisher": "ISLA - Instituto Politécnico de Gestão e Tecnologia",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-pt/pt-template-para-os-trabalhos-finais-dos-mestrados-dissertacoes.txt",
+    "snapshotHash": "70435ffda85402144c5cf209dc511041f36a4f612b84cfd8183ea2e68bdea58b",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "docx",
+      "hash": "6b3bab3637bcfcd7904c510acea7e90b0fab17ab66a5d060cf20364eed03a93a"
+    }
+  },
+  {
+    "id": "pt-desp20-2026-regulamento-de-relatorios-dissertacao-projeto-e-",
+    "kind": "guidelines",
+    "title": "ISLA Santarém - Instituto Politécnico: Desp20 2026 REGULAMENTO DE RELATORIOS DISSERTACAO PROJETO E ESTAGIO atualizado1 signed",
+    "url": "https://www.islasantarem.pt/ficheiros/desp20_2026_REGULAMENTO%20DE%20RELATORIOS%20DISSERTACAO%20PROJETO%20E%20ESTAGIO_atualizado1_signed.pdf",
+    "publisher": "ISLA Santarém - Instituto Politécnico",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-pt/pt-desp20-2026-regulamento-de-relatorios-dissertacao-projeto-e-.txt",
+    "snapshotHash": "2226ea23a4852d8e5776682f8bb10d2cf90f1f5639a756242d3eb95ffcf374d7",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "5b891d881f7391e25f159f58000c8c6d641ed271a07fbc95efba6d89f9ee0541"
+    }
+  },
+  {
+    "id": "pt-guiadoutorando-phd-caml",
+    "kind": "guidelines",
+    "title": "Faculdade de Medicina, Universidade de Lisboa: Guia Doutorando Ph D CAML",
+    "url": "https://www.medicina.ulisboa.pt/wp-content/uploads/2026/11/GuiaDoutorando_PhD-CAML.pdf",
+    "publisher": "Universidade de Lisboa",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-pt/pt-guiadoutorando-phd-caml.txt",
+    "snapshotHash": "e8684e7035a115e9362986afa927a4ac4ff2d0f64ddbd1aa6f6d240137f8a24c",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "89c4ee47470778d84bab35fedda39dc56bd1faa322f36c55becc116c97e0e585"
+    }
+  },
+  {
+    "id": "pt-normas-tesesdissertacoes",
+    "kind": "guidelines",
+    "title": "Universidade Aberta: Normas Teses Dissertacoes",
+    "url": "https://portal.uab.pt/wp-content/uploads/2018/02/Normas_TesesDissertacoes.pdf",
+    "publisher": "Universidade Aberta",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-pt/pt-normas-tesesdissertacoes.txt",
+    "snapshotHash": "69d26828d5a464ea0d9e5a750c07dbaf9865fd92ee60cdc3866fe8ca1cdfe54e",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "47ca25c69511aed4251f0f5702e787ad1fa4561c38b16eafd10d9bfc2396cf30"
+    }
+  },
+  {
+    "id": "pt-file",
+    "kind": "guidelines",
+    "title": "Católica | Lisbon School of Law, Universidade Católica Portuguesa: Službene upute",
+    "url": "https://fd.lisboa.ucp.pt/pt-pt/asset/10656/file",
+    "publisher": "Universidade Católica Portuguesa",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-pt/pt-file.txt",
+    "snapshotHash": "654c42e042974dd7d04429e13b2e9efb209e4402b7e2a2ef57e888093811faa4",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "9cecc81e85f237b22fa618b4db3bcd79db821366fe789d3c2cfa7dbf548d1caf"
+    }
+  },
+  {
+    "id": "pt-file-464241",
+    "kind": "guidelines",
+    "title": "Faculdade de Medicina Veterinária, Universidade de Lisboa: Službene upute",
+    "url": "https://biblioteca.fmv.ulisboa.pt/documentos/outros-documentos/4-normas-de-formata%C3%A7%C3%A3o-e-de-reda%C3%A7%C3%A3o-de-teses-de-doutoramento-e-de-disserta%C3%A7%C3%B5es-de-mestrado-da-fmv-ulisboa/file",
+    "publisher": "Universidade de Lisboa",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-pt/pt-file-464241.txt",
+    "snapshotHash": "d99caea59c089ad7a7239dfcb6bf1760d2555850c67a89cf845021acdc898d87",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "b1b895ae5c81e4e85ee6a02ad484126f8eda27492782936e696a04e4bc8998f6"
+    }
+  },
+  {
+    "id": "pt-inline-files",
+    "kind": "guidelines",
+    "title": "Faculdade de Medicina e Ciências Biomédicas, Universidade do Algarve: Inline files",
+    "url": "https://fmcb.ualg.pt/sites/default/files/inline-files/0010600114.pdf",
+    "publisher": "Universidade do Algarve",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-pt/pt-inline-files.txt",
+    "snapshotHash": "8eaec68ed8de1135061d033231e684d5fec319f0ef8075e4607366f821ce23ba",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "15cc16a43b50dfef16e81566d69373c9c5e164bc2964e4c5eccddb15b249bfa0"
+    }
+  },
+  {
+    "id": "pt-criterios-avaliacao-dissertacao-estudantes",
+    "kind": "guidelines",
+    "title": "Escola de Psicologia, Universidade do Minho: Critérios avaliação Dissertação Estudantes",
+    "url": "https://www.psi.uminho.pt/pt/ensino/1-ciclo/mestrado.integrado/Documents/Crit%C3%A9rios_avalia%C3%A7%C3%A3o_Disserta%C3%A7%C3%A3o_Estudantes.pdf",
+    "publisher": "Universidade do Minho",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-pt/pt-criterios-avaliacao-dissertacao-estudantes.txt",
+    "snapshotHash": "bd57890ed636552c63d569401ffdaa5b7ef8e9ab95546385158d304535e175e2",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "4db0bf4c7aacf522d6de13c87a3115ea63aadb87241fca7065311990ba0af889"
+    }
+  },
+  {
+    "id": "pt-normas-para-elaboracao-e-apresentacao-de-dissertacoes-e-tese",
+    "kind": "guidelines",
+    "title": "Universidade Lusófona: Normas para elaboracao e apresentacao de dissertacoes e teses",
+    "url": "https://www.ulusofona.pt/media/normas-para-elaboracao-e-apresentacao-de-dissertacoes-e-teses.pdf",
+    "publisher": "Universidade Lusófona",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-pt/pt-normas-para-elaboracao-e-apresentacao-de-dissertacoes-e-tese.txt",
+    "snapshotHash": "40434e215e88c13e23942129b51b154192894f909b4d1526998f0f736bd8ae8d",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "edb3394ceaaa4af37280089a155ebe2fdafbd926c4553c30854a2aee4a6b0ddf"
+    }
+  },
+  {
+    "id": "pt-30-2014-homolocao-normas-elaboracao-teses-dissertacoes",
+    "kind": "guidelines",
+    "title": "Universidade Lusófona: 30 2014 homolocao normas elaboracao teses dissertacoes",
+    "url": "https://informatica.ulusofona.pt/wp-content/uploads/sites/57/2018/05/30_2014_homolocao_normas_elaboracao_teses_dissertacoes.pdf",
+    "publisher": "Universidade Lusófona",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-pt/pt-30-2014-homolocao-normas-elaboracao-teses-dissertacoes.txt",
+    "snapshotHash": "3e67ecd33c854636e053d3e51a325037e8e92d9a05a2cb0c240861b424798e56",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "4367698ccbb245a0c2d27f60852b9e3dc7a68f9f40f54d761e9fd66149507e54"
+    }
+  },
+  {
+    "id": "pt-normas-upt-formatacao-dissertacoes-teses-011-3-assdig",
+    "kind": "guidelines",
+    "title": "Universidade Portucalense: NORMAS UPT formatacao dissertacoes teses 011 3 Ass Dig",
+    "url": "https://www.upt.pt/wp-content/uploads/2022/03/NORMAS_UPT_formatacao_dissertacoes_teses-011.3_AssDig.pdf",
+    "publisher": "Universidade Portucalense",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-pt/pt-normas-upt-formatacao-dissertacoes-teses-011-3-assdig.txt",
+    "snapshotHash": "ad9014748abadbf90ac85238d52e3f260a04a9d3ea456a74a2cf92a121167131",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "acdbbb374e269df38d9f03e773f9e8ea4673728c9be9ee4a041f13a10b3d2cd1"
+    }
+  },
+  {
+    "id": "in-md-ms-dissertation-website-rules",
+    "kind": "guidelines",
+    "title": "Chettinad Academy of Research and Education: MD MS Dissertation website rules",
+    "url": "https://care.edu.in/wp-content/uploads/2022/09/MD_MS_Dissertation_website_rules.docx",
+    "publisher": "Chettinad Academy of Research and Education",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-md-ms-dissertation-website-rules.txt",
+    "snapshotHash": "74d347f39c06651a0ad950fa53a3f2cfe7765dd52caa4f4bca5f8da8a8929d7d",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "docx",
+      "hash": "b94935ebd01344a58d9d84baafa261355872c98eeaf5b24d022fb5607740e244"
+    }
+  },
+  {
+    "id": "in-notification-guidelines-for-preparation-submission-and-evalu",
+    "kind": "guidelines",
+    "title": "Dibrugarh University: Notification Guidelines for Preparation Submission and Evaluation of Dissertations",
+    "url": "https://oldweb.dibru.ac.in/wp-content/uploads/2022/05/Notification-Guidelines-for-Preparation-Submission-and-Evaluation-of-Dissertations.pdf",
+    "publisher": "Dibrugarh University",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-notification-guidelines-for-preparation-submission-and-evalu.txt",
+    "snapshotHash": "50bf163fd2eee8e638487c785f7bb7ee53fc1b3709a6d495cf41953a017fc851",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "c5fc31b00a304c2a572f423b951e9b292bc5bd75fd2a2a3bf39f586ecc92049a"
+    }
+  },
+  {
+    "id": "in-iihmr-delhi-dissertation-guidelines",
+    "kind": "guidelines",
+    "title": "International Institute of Health Management Research, Delhi: IIHMR Delhi Dissertation Guidelines",
+    "url": "https://www.iihmrdelhi.edu.in/uploads/documents/about/IIHMR%20Delhi_Dissertation%20Guidelines.pdf",
+    "publisher": "International Institute of Health Management Research, Delhi",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-iihmr-delhi-dissertation-guidelines.txt",
+    "snapshotHash": "bc71f377222fd2d070dea4de379022000a2ac6812cbc5278b5c26bfcf293b39c",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "465e49eb0911fbc1efb07c35467a87090eb9cd66c1b5a036406724e896bd8754"
+    }
+  },
+  {
+    "id": "in-guidelines-for-submission-of-dissertation-for-ballb-xth-seme",
+    "kind": "guidelines",
+    "title": "Maharaja Agrasen Institute of Management Studies: Guidelines for Submission of Dissertation for BALLB Xth Semester Students",
+    "url": "https://maims.ac.in/wp-content/uploads/2022/02/Guidelines-for-Submission-of-Dissertation-for-BALLB-Xth-Semester-Students.pdf",
+    "publisher": "Maharaja Agrasen Institute of Management Studies",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-guidelines-for-submission-of-dissertation-for-ballb-xth-seme.txt",
+    "snapshotHash": "b34f939ec340def4982ba35c842e97729e57c5cdb594757c99d7f9efb9389fb4",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "d8f9cc387a5e56642cf22c12e4546adae8313c7457d3352db142823cccb86ad0"
+    }
+  },
+  {
+    "id": "in-student-project-guidelines",
+    "kind": "guidelines",
+    "title": "Poornaprajna Institute of Management: Student project guidelines",
+    "url": "https://pim.ac.in/research/student-project-guidelines/",
+    "publisher": "Poornaprajna Institute of Management",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-student-project-guidelines.txt",
+    "snapshotHash": "66b60dc0934a6327e0426c5f0448fcd070ab4214d32e98f4437719157b2c623e",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "html",
+      "hash": "f436351869672bde208af9b787c6054cc8da1f7e8cc73e1eeedb9bd572998382"
+    }
+  },
+  {
+    "id": "in-sh-college-dissertation-format",
+    "kind": "guidelines",
+    "title": "Sacred Heart College: Sh College Dissertation Format",
+    "url": "https://www.shcollege.ac.in/wp-content/uploads/Sh-College-Dissertation-Format.pdf",
+    "publisher": "Sacred Heart College",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-sh-college-dissertation-format.txt",
+    "snapshotHash": "84153b31f44e534841f96225d0cb95283ae883c54dc989f23021d5d3ccbcf4e7",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "d114c9b2a3a9b7ddb34758a0248215b7a756064c802514657ce153da2ad0bdee"
+    }
+  },
+  {
+    "id": "in-1cm2010421-research-report-dissertation",
+    "kind": "guidelines",
+    "title": "Faculty of Commerce, Sankalchand Patel University: 1cm2010421 research report dissertation",
+    "url": "https://spu.ac.in/wp-content/uploads/2021/04/1CM2010421_RESEARCH-REPORT-DISSERTATION.pdf",
+    "publisher": "Sankalchand Patel University",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-1cm2010421-research-report-dissertation.txt",
+    "snapshotHash": "0e2b1649c5a31c1e4dbaa1d61df8a816368a614ee57dabe6575b0298a96e4f05",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "4c975631d2de2156d1a77e238aa51beab67fcd3bca134b87793659f4376274b2"
+    }
+  },
+  {
+    "id": "in-sbv-dissertation-template",
+    "kind": "guidelines",
+    "title": "Sri Balaji Vidyapeeth University: SBV Dissertation Template",
+    "url": "https://sbvu.ac.in/wp-content/uploads/2021/07/SBV-Dissertation-Template.pdf",
+    "publisher": "Sri Balaji Vidyapeeth University",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-sbv-dissertation-template.txt",
+    "snapshotHash": "1ecce508b8daee65a3e57f704d0ccd3187b212dd1bd97cab77cc3ae86ce96d43",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "473238c718530ac43e29ad643271fc50b504b5a46fb99c03121ca424a7f9dc69"
+    }
+  },
+  {
+    "id": "in-mscn-dissertation-oct2025",
+    "kind": "guidelines",
+    "title": "Tamil Nadu Dr. M.G.R. Medical University: MSc N Dissertation Oct2025",
+    "url": "https://www.tnmgrmu.ac.in/wp-content/uploads/2026/01/MScN-Dissertation-Oct2025.pdf",
+    "publisher": "Tamil Nadu Dr. M.G.R. Medical University",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-mscn-dissertation-oct2025.txt",
+    "snapshotHash": "b2500185e14007bd825639479ff173ba2cf51c5ed43d1246471f12ce2b8663b4",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "d6e82f2ffa6c3be330d1519c31a3a1779906d87467f3a4e11971fa58209d831f"
+    }
+  },
+  {
+    "id": "in-guidelines-for-mpt-dissertation-submission",
+    "kind": "guidelines",
+    "title": "Shrimad Rajchandra College of Physiotherapy, Uka Tarsadia University: Guidelines for MPT Dissertation Submission",
+    "url": "https://www.utu.ac.in/srcp/download/Guidelines%20for%20MPT%20Dissertation%20Submission.pdf",
+    "publisher": "Uka Tarsadia University",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-guidelines-for-mpt-dissertation-submission.txt",
+    "snapshotHash": "d73011c0f67231c903b7c03358709e0fc86bff16fd11716260edd272f6b30ab0",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "5e7c4a6a7163fe19db722bf8b4600b5661a1c51d0403fd5857ab2f4e5e5c209b"
+    }
+  },
+  {
+    "id": "in-announcement-2026-12",
+    "kind": "guidelines",
+    "title": "Uttarakhand Open University: Announcement 2026 12",
+    "url": "https://www.uou.ac.in/sites/default/files/announcement-2026-12/dg8923.pdf",
+    "publisher": "Uttarakhand Open University",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-in/in-announcement-2026-12.txt",
+    "snapshotHash": "4c198683c25d110eb0b47fb226e97f4f31786b17f5866828a5b5aeb385ecfdaa",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "6f71ba7571f17fe97a7ce59fb3e2c5061e68891dc998f1fbec32308a061f24ed"
+    }
+  },
+  {
+    "id": "jp-campus-life",
+    "kind": "guidelines",
+    "title": "桜美林大学: Campus life",
+    "url": "https://www.obirin.ac.jp/campus_life/u1ta3s00000627zh-att/reg-2016.pdf",
+    "publisher": "桜美林大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-campus-life.txt",
+    "snapshotHash": "35a5ae3067e9ca176c16316a81a04365dc7bdfd471c7c0ca10cd80e98b2af37c",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "f318a4ff49b27e84aefe9d289f69a5ae8360c33e93dd135aaa02efebba1f971b"
+    }
+  },
+  {
+    "id": "jp-uploads-5bb1b5",
+    "kind": "guidelines",
+    "title": "医歯学総合研究科, 鹿児島大学: Službene upute",
+    "url": "https://www2.kufm.kagoshima-u.ac.jp/wpo/wp-content/uploads/2026/11/%E2%98%85%E5%AD%A6%E4%BD%8D%E8%AB%96%E6%96%87%E9%96%A2%E4%BF%82%E8%AB%B8%E6%89%8B%E7%B6%9A%E3%80%90%E4%BF%AE%E5%A3%AB%E8%AB%96%E6%96%87%E3%80%91R8.11%E6%9C%88%E7%89%88.pdf",
+    "publisher": "鹿児島大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-uploads-5bb1b5.txt",
+    "snapshotHash": "1f289904f6d75f28db3d19140bbfd74f405a56294aa5733dc5d735714be7b612",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "b6e5d543ce132618694b8e36af52d8407e59739b782030f43e05a872e010664e"
+    }
+  },
+  {
+    "id": "jp-graduate-world",
+    "kind": "guidelines",
+    "title": "国際学研究科, 龍谷大学: Graduate world",
+    "url": "https://rishu.ryukoku.ac.jp/curriculum/graduate-world/s04/",
+    "publisher": "龍谷大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-graduate-world.txt",
+    "snapshotHash": "799867c1ba56fc1c0a62d5621f017a3eb8e010a164567d7811380badc288237a",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "html",
+      "hash": "76f1f7615d7497eac38059d0f815e9d0413f4fe4204f0baa7d99aa862fafa1da"
+    }
+  },
+  {
+    "id": "jp-graduate-world-9f0d4b",
+    "kind": "guidelines",
+    "title": "国際学研究科, 龍谷大学: Graduate world",
+    "url": "https://rishu.ryukoku.ac.jp/curriculum/graduate-world/s05/",
+    "publisher": "龍谷大学",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-jp/jp-graduate-world-9f0d4b.txt",
+    "snapshotHash": "abe97280316ee115ee2a40436efae6afe76c4f7177a76541a0c37184afcb09bb",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "html",
+      "hash": "97a60f223829a753f1f2a74177785dff434586839e2d327afd866cfa0ca9fe64"
+    }
+  },
+  {
+    "id": "pt-elaboracao-de-trabalhos-academicos-sintese-de-orientacoes-pd",
+    "kind": "guidelines",
+    "title": "Escola Superior de Enfermagem de São José de Cluny: Elaboração de Trabalhos Académicos síntese de orientações pdf Versão 1 2",
+    "url": "http://qualidade.esesjcluny.pt/alfresco/d/d/workspace/SpacesStore/745ea6db-5851-4cfd-b881-a979509a4c6c/Elabora%c3%a7%c3%a3o%20de%20Trabalhos%20Acad%c3%a9micos%20-%20s%c3%adntese%20de%20orienta%c3%a7%c3%b5es.pdf%20Vers%c3%a3o%201.2",
+    "publisher": "Escola Superior de Enfermagem de São José de Cluny",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-pt/pt-elaboracao-de-trabalhos-academicos-sintese-de-orientacoes-pd.txt",
+    "snapshotHash": "5a5469e94684d3073d9059df67c0da01736e194d5dffe10dada0f18e0a4f818d",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "e5e2a4bdacecce6211df531bd64d03cab0a6c64e3ac901895d1bd45630792161"
+    }
+  },
+  {
+    "id": "pt-normas-elaboracao-trabalhos-academicos-esesfm",
+    "kind": "guidelines",
+    "title": "Escola Superior de Enfermagem S. Francisco das Misericórdias: Normas elaboracao trabalhos academicos ESESFM",
+    "url": "https://esesfm.pt/wp-content/uploads/2026/10/normas_elaboracao_trabalhos_academicos_ESESFM.pdf",
+    "publisher": "Escola Superior de Enfermagem S. Francisco das Misericórdias",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-pt/pt-normas-elaboracao-trabalhos-academicos-esesfm.txt",
+    "snapshotHash": "182638d6b77966466eb4c2c81367a3a9ae87879fcd38cc9fe83b06c776276483",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "cc85b3d11d16fc37692660195a198cec44918cb7ded8dfb164328ffcef217fea"
+    }
+  },
+  {
+    "id": "pt-orientacoes-para-a-elaboracao-da-dissertacao-16abril2021",
+    "kind": "guidelines",
+    "title": "Faculty of Psychology and Education Science, Universidade do Porto: Orientacoes para a elaboracao da Dissertacao 16abril2021",
+    "url": "https://www.up.pt/fpceup/documents/302/Orientacoes_para_a_elaboracao_da_Dissertacao_16abril2021.pdf",
+    "publisher": "Universidade do Porto",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-pt/pt-orientacoes-para-a-elaboracao-da-dissertacao-16abril2021.txt",
+    "snapshotHash": "96e514fd162c9082f910de9376777558cbc171d72a5b1599f94b8bdbe1133799",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "f14b1eeb6828e42790c3c0d88bca7a0e859aba5aba49c86b813ff84f4b0ee64d"
+    }
+  },
+  {
+    "id": "pt-normas-teses",
+    "kind": "guidelines",
+    "title": "Instituto Politécnico da Maia: Normas teses",
+    "url": "https://www.ipmaia.pt/pt/viver/estudante-instituicao/normas-teses",
+    "publisher": "Instituto Politécnico da Maia",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-pt/pt-normas-teses.txt",
+    "snapshotHash": "73de160e3115b5a3ef6f69627b9eeddce69cce0f095ca6cd5ea14912173a6376",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "html",
+      "hash": "35e0c5ff51120b5fcbcc96e37920e2fafc645a6d1f7c1be16e042b61137146f4"
+    }
+  },
+  {
+    "id": "pt-dissertacoes-relatorios-estagio-orientacoes",
+    "kind": "guidelines",
+    "title": "ESTESC – Escola Superior de Tecnologia da Saúde de Coimbra, Universidade Politécnica de Coimbra: Dissertacoes relatorios estagio orientacoes",
+    "url": "https://www.estesc.ipc.pt/wp-content/uploads/2026/08/dissertacoes_relatorios_estagio_orientacoes.pdf",
+    "publisher": "Universidade Politécnica de Coimbra",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-pt/pt-dissertacoes-relatorios-estagio-orientacoes.txt",
+    "snapshotHash": "569d0eec637039765813c0963459fccbc8281395a36104632ba4c35701cc32f5",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "4b7e23be40c3f91a6a8abd04f750bc9ebb4bdd6cfc1f8c78d4e98a2820dd43a1"
+    }
+  },
+  {
+    "id": "pt-manual-dissertacoes-trabalhos-academicos",
+    "kind": "guidelines",
+    "title": "Instituto Superior de Contabilidade e Administração de Lisboa, Universidade Politécnica de Lisboa: Manual dissertacoes trabalhos academicos",
+    "url": "https://www.iscal.upl.pt/images/documentos/manual_dissertacoes_trabalhos_academicos.pdf",
+    "publisher": "Universidade Politécnica de Lisboa",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-pt/pt-manual-dissertacoes-trabalhos-academicos.txt",
+    "snapshotHash": "ba82c25cfbdc090164120ca5c2cf28bdabd0ad729b03db15cdda9c41e7ca170e",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "20ce2ad603573be7a164a1823d8197be222317602368134d9e22effefdb49f98"
+    }
+  },
+  {
+    "id": "pt-guia-preparacao-dissertacao-13-14-2",
+    "kind": "guidelines",
+    "title": "Instituto Superior Técnico: Guia preparacao dissertacao 13 14 2",
+    "url": "http://graduacao.tecnico.ulisboa.pt/files/sites/54/guia-preparacao-dissertacao-13_14_2.pdf",
+    "publisher": "Instituto Superior Técnico",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-pt/pt-guia-preparacao-dissertacao-13-14-2.txt",
+    "snapshotHash": "358a7fb124f7f48221389dd68e6d12f5a8e07cf62156862b433a76345d8bb480",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "4b054eb70d92ab6d5d69ab595e32e4fbdf8c4746ec10f6aaa4894228c44be516"
+    }
+  },
+  {
+    "id": "pt-template-dissertacao-update-2026-versao-2",
+    "kind": "guidelines",
+    "title": "Escola de Engenharia, Universidade do Minho: Template Dissertacao update 2026 versao 2",
+    "url": "https://www.dps.uminho.pt/wp-content/uploads/2026/07/Template_Dissertacao_update-2026-_versao-2.docx",
+    "publisher": "Universidade do Minho",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-pt/pt-template-dissertacao-update-2026-versao-2.txt",
+    "snapshotHash": "5f296e9c845eb861a1d8c1b1f85a39e17399250fc73ae207285911e3ced68dfc",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "docx",
+      "hash": "fbb98ebe20a6c8a4cf0c43eaf8decf6e46bb53cfafc4ab1bf9fa4c36d21d5b77"
+    }
+  },
+  {
+    "id": "pt-guia-trabalho-academico-estc-2021",
+    "kind": "guidelines",
+    "title": "Escola Superior de Teatro e Cinema, Universidade Politécnica de Lisboa: Guia trabalho academico ESTC 2021",
+    "url": "https://www.estc.upl.pt/sites/default/files/2021-05/guia_trabalho_academico_ESTC_2021.pdf",
+    "publisher": "Universidade Politécnica de Lisboa",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-pt/pt-guia-trabalho-academico-estc-2021.txt",
+    "snapshotHash": "41792c8b959f5a4f2c7bcf49642f5baed2f655a3e5435b35d8f0904288543ea7",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "9c845083a6362fd4ec93354749ca63500c39a39907a80c728823b3787aeecb0c"
+    }
   }
 ]

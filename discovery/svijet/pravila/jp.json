@@ -364,7 +364,7 @@
    "sporno": {}
   },
   {
-   "id": "jp-osaka-central-advanced-mathematical-institute-lib",
+   "id": "jp-osaka-metropolitan-university-lib",
    "naziv": "医学部 医学科",
    "url": "https://lib.omu.ac.jp/wysiwyg/file/download/11/4698",
    "naslov": "9階 企画展示『論文・レポートの書き方2026』(6月8日 - 8月5日)",
@@ -374,7 +374,7 @@
    "sporno": {}
   },
   {
-   "id": "jp-osaka-central-advanced-mathematical-institute-lib",
+   "id": "jp-osaka-metropolitan-university-lib",
    "naziv": "医学部 医学科",
    "url": "https://lib.omu.ac.jp/wysiwyg/file/download/11/4210",
    "naslov": "企画展示「論文・レポートの書き方2025」（6月3日-7月3日）",
@@ -1122,7 +1122,7 @@
   },
   {
    "id": "jp-chubu-gakuin-daigaku-tanki-daigakubu-sve",
-   "naziv": "Chubu Gakuin Daigaku Tanki Daigakubu",
+   "naziv": "中部学院大学短期大学部",
    "url": "https://www.chubu-gu.ac.jp/department/graduate/mgij3a00000035lt-att/tr28pv0000004065.pdf",
    "naslov": "博士学位論文執筆計画書［大学院博士課程］（203KB）",
    "sha256": "5b873795184a9cc32dbea81d28555b06b8fe073fe5e05419c584850e3a936ebb",
@@ -1452,41 +1452,6 @@
    "izPredloska": null
   },
   {
-   "id": "jp-national-institute-for-environmental-studies-sve",
-   "naziv": "国立環境研究所",
-   "url": "https://www.nies.go.jp/social/publications/dp/toukoukitei.html",
-   "naslov": "投稿規定｜ディスカッションペーパー｜国立環境研究所 社会システム領域",
-   "sha256": "539ddd933e0f1924900491f7a9dc2be71dcc25c673c6e4934c0d22726fe7c8ce",
-   "pravila": {
-    "font": {
-     "vrijednost": [
-      "Times New Roman",
-      "明朝"
-     ],
-     "citat": "フォント: 明朝, Times New Roman",
-     "mjesto": "odlomak 44",
-     "nejasno": true
-    },
-    "velicina": {
-     "vrijednost": 10.5,
-     "citat": "フォントサイズ: 10.5pt, 文字数: 40, 字送り: 10.5",
-     "mjesto": "odlomak 45",
-     "nejasno": true
-    },
-    "margine": {
-     "vrijednost": {
-      "gore": 3.5,
-      "dolje": 3,
-      "lijevo": 3,
-      "desno": 3
-     },
-     "citat": "余白: 上35mm, 下・左右30mm",
-     "mjesto": "odlomak 43"
-    }
-   },
-   "sporno": {}
-  },
-  {
    "id": "jp-keio-university-sve",
    "naziv": "慶應義塾大学",
    "url": "https://www.keio.ac.jp/files/f2736d7b258d798c5c5b11d75ad8e644c5808a9a8c2803357e56b6f4d3a050fc",
@@ -1809,8 +1774,8 @@
    "sporno": {}
   },
   {
-   "id": "jp-kanazawa-seiryo-daigaku-joshi-tanki-daigakubu-sve",
-   "naziv": "Kanazawa Seiryo Daigaku Joshi Tanki Daigakubu",
+   "id": "jp-kanazawa-seiryo-university-sve",
+   "naziv": "金沢星稜大学",
    "url": "https://start.seiryo-u.ac.jp/download/ke199b0000000913-att/ke199b0000000a3n.pdf",
    "naslov": "卒業研究論文作成マニュアル［経済学部］",
    "sha256": "7753572cf27abf31b3436a0ca194694b7c05f8da06012b5a6c7296d2142b8aba",
@@ -2120,7 +2085,7 @@
   },
   {
    "id": "jp-japan-healthcare-university-sve",
-   "naziv": "にほんいりょうだいがく",
+   "naziv": "日本医療大学",
    "url": "https://www.jhu.ac.jp/common/img/content/content_20260603_094149.pdf",
    "naslov": "学位論文（修士）提出の手引き",
    "sha256": "fa193a6b10b77e8b28c733a03e845929129d1b9a20a7db671ca87228b9cb1841",
@@ -2152,7 +2117,7 @@
   },
   {
    "id": "jp-kagoshima-university-sve",
-   "naziv": "かごしまだいがく",
+   "naziv": "鹿児島大学",
    "url": "https://www2.kufm.kagoshima-u.ac.jp/wpo/wp-content/uploads/2026/06/%E2%98%85%E5%AD%A6%E4%BD%8D%E8%AB%96%E6%96%87%E9%96%A2%E4%BF%82%E8%AB%B8%E6%89%8B%E7%B6%9A%E3%80%90%E4%BF%AE%E5%A3%AB%E8%AB%96%E6%96%87%E3%80%91R8.6%E6%9C%88%E7%89%88.pdf",
    "naslov": "★学位論文関係諸手続【修士論文】R8.6月版",
    "sha256": "063f985157d99ed4ffbf102f733cada8c8f34236e7c268ebcc668d223bb577f8",
@@ -2180,7 +2145,7 @@
   },
   {
    "id": "jp-kagoshima-university-sve",
-   "naziv": "かごしまだいがく",
+   "naziv": "鹿児島大学",
    "url": "https://www2.kufm.kagoshima-u.ac.jp/wpo/wp-content/uploads/2026/06/%E2%98%85%E5%AD%A6%E4%BD%8D%E8%AB%96%E6%96%87%E9%96%A2%E4%BF%82%E8%AB%B8%E6%89%8B%E7%B6%9A%E3%80%90%E4%BF%AE%E5%A3%AB%E8%AB%96%E6%96%87%E3%80%91R8.6%E6%9C%88%E7%89%88-1.pdf",
    "naslov": "★学位論文関係諸手続【修士論文】R8.6月版",
    "sha256": "0da902a9761274efe5de09cdb36449fd7ef4cf6655b76dfa00c647b575c3d3d4",
@@ -2208,7 +2173,7 @@
   },
   {
    "id": "jp-kagoshima-university-sve",
-   "naziv": "かごしまだいがく",
+   "naziv": "鹿児島大学",
    "url": "https://www2.kufm.kagoshima-u.ac.jp/wpo/wp-content/uploads/2026/11/%E2%98%85%E5%AD%A6%E4%BD%8D%E8%AB%96%E6%96%87%E9%96%A2%E4%BF%82%E8%AB%B8%E6%89%8B%E7%B6%9A%E3%80%90%E4%BF%AE%E5%A3%AB%E8%AB%96%E6%96%87%E3%80%91R8.11%E6%9C%88%E7%89%88.pdf",
    "naslov": "★学位論文関係諸手続【修士論文】R8.11月版",
    "sha256": "b6e5d543ce132618694b8e36af52d8407e59739b782030f43e05a872e010664e",
@@ -2236,7 +2201,7 @@
   },
   {
    "id": "jp-kagoshima-university-sve",
-   "naziv": "かごしまだいがく",
+   "naziv": "鹿児島大学",
    "url": "https://www.kufm.kagoshima-u.ac.jp/~g-health/wpo/wp-content/uploads/2026/02/27_%E4%BF%AE%E5%A3%AB%E8%AB%96%E6%96%87%E4%BD%9C%E6%88%90%E8%A6%81%E9%A0%85.pdf",
    "naslov": "27_修士論文作成要項",
    "sha256": "a4d699a5b317097177879da47cbb08ef72de2a2229ef17995144d42f1fe6872f",
@@ -2266,7 +2231,7 @@
   },
   {
    "id": "jp-kagoshima-university-sve",
-   "naziv": "かごしまだいがく",
+   "naziv": "鹿児島大学",
    "url": "https://www.kufm.kagoshima-u.ac.jp/~g-health/wpo/wp-content/uploads/2026/02/26_%E4%BF%AE%E5%A3%AB%E8%AB%96%E6%96%87%E7%AD%89_%E5%90%84%E7%A8%AE%E6%A7%98%E5%BC%8F.doc",
    "naslov": "26_修士論文等_各種様式",
    "sha256": "e10c60d9c3f19589c6b323755423892e9453fbcbbc22faae9c3eade7b6e14d74",
@@ -2332,40 +2297,6 @@
    },
    "sporno": {},
    "izPredloska": null
-  },
-  {
-   "id": "jp-kobe-university-gsics",
-   "naziv": "English-taught Master's Course (master, Graduate School of International Cooperation Studies)",
-   "url": "https://www.gsics.kobe-u.ac.jp/storage/001/202605/en_Guidelines%20for%20Submission%20of%20Master%27s%20Thesis20260521.pdf",
-   "naslov": "Guidelines for Submission of Master's Thesis",
-   "sha256": "bffac0b69976c2ae9073bb92b5346c4f13ce607aa7bd7452a9ea55f301aff4a5",
-   "pravila": {
-    "font": {
-     "vrijednost": [
-      "Times New Roman"
-     ],
-     "citat": "(2) Page settings and other stylistic requirements: Use Times New Roman",
-     "mjesto": "stranica 1",
-     "nejasno": true
-    },
-    "velicina": {
-     "vrijednost": 12,
-     "citat": "(2) Page settings and other stylistic requirements: Use Times New Roman, 12",
-     "mjesto": "stranica 1",
-     "nejasno": true
-    }
-   },
-   "sporno": {}
-  },
-  {
-   "id": "jp-kobe-university-gsics",
-   "naziv": "English-taught Master's Course (master, Graduate School of International Cooperation Studies)",
-   "url": "https://www.gsics.kobe-u.ac.jp/storage/001/202604/0-2.Doctoral%20Dissertation%20Cover%20Page%20Template%28Sample%29_JP.pdf",
-   "naslov": "PDF",
-   "sha256": "2e45f46afc79384150b31849e5e7d0f546a02996d94113eb27da212dac516fae",
-   "sken": true,
-   "pravila": {},
-   "sporno": {}
   },
   {
    "id": "jp-yokohama-national-university-sve",
@@ -2654,8 +2585,8 @@
    }
   },
   {
-   "id": "jp-kyoto-gaikokugo-tanki-daigaku-sve",
-   "naziv": "Kyoto Gaikokugo Tanki Daigaku",
+   "id": "jp-kyoto-university-of-foreign-studies-sve",
+   "naziv": "京都外国語大学",
    "url": "https://www.kufs.ac.jp/news/detail.html?id=hm4FBO6q",
    "naslov": "基本から分かるレポート・Eメールの書き方（Word操作も！設定も！）【資料】｜新着情報｜京都外国語大学・京都外国語短期大学",
    "sha256": "e484c84a65859c3ed857851b28b00b2c3c843591b4b2fcf17733a2890b36ca02",
@@ -3067,7 +2998,7 @@
   },
   {
    "id": "jp-the-university-of-tokyo-sve",
-   "naziv": "とうきょうだいがく",
+   "naziv": "東京大学",
    "url": "https://www.pp.u-tokyo.ac.jp/wp-content/uploads/2026/05/JP_AY2026_GraSPP_Guidelines-for-Thesis-Submission.pdf",
    "naslov": "642KB",
    "sha256": "dcb4265d6b3423a4ed9e5057b4f4c36b910a640fdc3788e29dd15b6426ecb65b",
@@ -3091,7 +3022,7 @@
   },
   {
    "id": "jp-the-university-of-tokyo-sve",
-   "naziv": "とうきょうだいがく",
+   "naziv": "東京大学",
    "url": "https://www.pp.u-tokyo.ac.jp/wp-content/uploads/2026/05/EN_AY2026_GraSPP_Guidelines-for-Thesis-Submission.pdf",
    "naslov": "479KB",
    "sha256": "c05fabd74111f36c3edf37b2e6ae6a6d72a42b3c3ee037237ffda969356eefd4",

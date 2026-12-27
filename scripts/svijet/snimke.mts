@@ -72,7 +72,7 @@ if (SUSTAV) writeFileSync(LANAC, `${readFileSync(SUSTAV, 'utf8')}\n${existsSync(
 /** curl jer postuje proxy i sustavne certifikate okoline; Nodeov fetch ne. */
 function preuzmi(url: string): Uint8Array | null {
   try {
-    return new Uint8Array(execFileSync('curl', ['-sSfL', '-A', USER_AGENT, ...(SUSTAV ? ['--cacert', LANAC] : []), '--max-time', '90', '--retry', '4', '--retry-all-errors', '--retry-delay', '5', url], { maxBuffer: 64 * 1024 * 1024, stdio: ['ignore', 'pipe', 'ignore'] }));
+    return new Uint8Array(execFileSync('curl', ['-sSfL', '--compressed', '-A', USER_AGENT, ...(SUSTAV ? ['--cacert', LANAC] : []), '--max-time', '90', '--retry', '4', '--retry-all-errors', '--retry-delay', '5', url], { maxBuffer: 64 * 1024 * 1024, stdio: ['ignore', 'pipe', 'ignore'] }));
   } catch {
     return null;
   }
@@ -115,7 +115,7 @@ for (const z of potvrda.zapisi) {
   const nadi = (url: string, dijelovi: string[]): boolean => {
     let pogodak = false;
     for (const [k, { v, citat }] of trazi) {
-      if (pokrivaVrstu(v, url, dijelovi) && nadiCitat(dijelovi, citat)) { trazi.delete(k); pogodak = true; }
+      if (pokrivaVrstu(v, url, dijelovi, zemlja) && nadiCitat(dijelovi, citat)) { trazi.delete(k); pogodak = true; }
     }
     return pogodak;
   };

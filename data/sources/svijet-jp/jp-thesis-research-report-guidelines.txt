@@ -1,0 +1,1031 @@
+1
+THESIS /RESEARCH REPORT GUIDELINES
+Graduate School of International Relations
+Effective on September 1, 2022
+Revised on May 18, 2022
+DEFINITION OF THEIS AND RESEARCH REPORT
+Both thesis and research report require the demonstration of academic and empirical research and critical
+analysis.
+Both have the basic components, such as the statement of problem and purpose in the introduction, research
+question, hypothesis, literature review, analysis of data/text, and conclusion.
+Still, thesis has a higher demand of originality than research report. Thesis requires the author to make
+academic contribution of originality in the field. Originality can be demonstrated in the constructive critical
+analysis of existing thesis and concepts, and/or new empirical findings or knowledge/ideas based on data/text
+analysis (in the field of management, thesis includes both primary and secondary research). A deeper
+discussion of conceptual/theoretical frameworks, empirical findings, and text analysis is thus expected in thesis.
+This means that thesis needs more meticulous arguments on research design, research methodology, and
+discussion of the broader significance of the research than research report.
+Research report can be an empirical analysis of a policy or current affairs with a certain concept/theory to an
+actual situation/policy or an elementary theoretical analysis of an existing concept with literature review to a
+lesser extent (not full secondary research in management).
+Each school and program sets its own rules and regulations for specific components and writing style, and
+the length and format style of a thesis and a research report. However, both as academic documents should
+present bibliography with accurate reference.
+
+2
+I. WRITING GUIDELINES
+※ The writing guidelines will be applied to both Thesis and Research Report.
+ THESIS WRITING
+ A CREATIVE PROCESS
+ Some GENERAL CONSIDERATIONS IN WRITING A PROPOSAL OR THESIS
+ INTRODUCTION
+ TYPING SPECIFICATIONS
+o Type Size
+o Font
+o Chapter Head Pages and Page Layout
+o Margins
+o Format of Thesis
+o Facing Pages
+o Use of Single Spacing
+o Pagination
+o Page Numbers
+o Page Number Location
+o Word Processing
+ THE TEXT OF THE THESIS
+o Tips on Organization and Headings
+o Documentation of Sources in the Text
+o Author-Date-Page Citations
+o Numbered Reference System
+o Footnotes and Endnotes
+o Front and Back Matter
+o Permission-to-Copy Page
+o Signatory Page
+o Abstract
+o Table of Contents
+o List of Figures and List of Tables
+o Acknowledgments
+o Epigraph or Frontispiece
+o Back Matter
+o Bibliography or Reference List
+o Appendices
+ TABLES AND FIGURES
+o Captions and numbering
+o Sources of Tables and Figures
+
+3
+o Oversized Materials
+o Separate Page for the Caption
+o Reduced Type
+o Foldout Pages
+o Pocket Material
+o Photographs
+o Permanent Mounting
+o Copyrighted Materials
+ COPYRIGHT and AUTHORSHIP
+o Materials Copyrighted by Others
+o Previously Published Work
+o First Author Requirement
+o Acceptability of Reprints
+o Classified Material
+ REFERENCE WORKS
+THESIS WRITING
+Graduate students often think that the thesis happens in two distinct phases: doing the research, and writing
+the thesis. This may be the case for some students, but more often, these phases overlap and interact with one
+another. Sometimes it’s difficult to formalize an idea well enough to test, evaluate, analyze, and substantiate
+or prove it until you’ve written it up; the results of your analysis often require you to make changes that
+mean that you have to go back and rewrite parts of the thesis; and the process of developing and testing your
+ideas is almost never complete (there’s always more that you could do) so that many graduate students end
+up “doing research” right up until the day or two before the thesis is turned in.
+The divide-and-conquer approach works as well for writing as it does for research. A problem that many
+graduate students face is that their only goal seems to be “finish the thesis? It is essential that you break this
+down into manageable stages, both in terms of doing the research and when writing the thesis. Tasks that you
+can finish in a week, a day, or even as little as half an hour are much more realistic goals. Try to come up
+with a range of tasks, both in terms of duration and difficulty. That way, on days when you feel energetic and
+enthusiastic, you can sink your teeth into a solid problem, but on days when you’re unmotivated, you can at
+least accomplish and few small tasks and get them off your list.
+It also helps to start writing at a coarse granularity and successively refine your thesis. Don’t sit down and try
+to start writing the entire thesis from beginning to end. First make notes on what you want to cover; then
+organize these into an outline (which will probably change as you progress in your research and writing).
+Start drafting sections, beginning with those you’re most confident about. Do not feel obligated to write it
+perfectly the first time: if you can’t get a paragraph or phrase right, just write something (a rough cut, a note
+
+4
+to yourself, a list of bulleted points) and move on. You can always come back to the hard parts later; the
+important thing is to make steady progress.
+When writing a thesis, or any paper, realize that your audience is almost guaranteed to be less familiar with
+your subject than you are.Explain your motivations, goals, and methodology clearly. Be repetitive without
+being boring, by presenting your ideas at several levels of abstraction,and by using examples to convey the
+ideas in a different way.
+Having a writing friend? is a good idea. If they’re working on their thesis at the same time, so much the
+better, but the most important thing is that they be willing to give you feedback on rough drafts, meet
+regularly to chart your progress and give you psychological support, and preferably that they be familiar
+enough with your field to understand and review your writing.
+A CREATIVE PROCESS
+Writing a master’s thesis is a creative process. Thus its nature and progress can depend very much on the
+candidate and the subject matter. However, a few general principles should be kept in mind:
+ An overall plan for the thesis should be compiled as early as possible and discussed with your
+supervisor. A plan should not be binding, but should be discussed and modified where necessary as
+research and analysis proceed. It is a good idea for candidates to have a draft outline plan together
+with a timetable pinned on a notice board in front of them so that at every moment they are aware of
+where they are and of their immediate goals.
+ Key technical issues should also be addressed in early planning stages. For example, criticism of
+statistical analysis is common among examiners’ reports. The candidate should ensure that adequate
+statistical planning for the project is undertaken early in the project. Advice may be sought from
+supervisors or from other academic who are experienced in the statistical difficulties which can arise
+in many areas. Time spent with these people should lead to a sound experimental design with data
+capable of being analyzed according to standard statistical procedures.
+ Writing should commence as soon as possible. Even starting with very rough notes for paragraphs or
+chapters can give a good early psychological boost. Thesis writing does not necessarily have to start
+with chapter one. Write the easiest sections or chapters first. Again this can encourage a sense of
+progress and achievement. It is common for conclusions and introductions to be written last when
+candidates have a thorough awareness of the purpose and implications of their research.
+Bibliographies should not be left to do until last. With word processing, these can mostly be
+compiled as the reading and research progresses.
+ Candidates should do all their writing on a computer word processor. If they have had no previous
+experience they should arrange with their supervisor to have appropriate instruction. Great care must
+be taken at all times to protect every computer file with multiple backup copies, and not all stored at
+the same location. It is also a good idea to make periodic hard copies, i.e. printouts, of your work.
+
+5
+Research data, notes and chapter drafts may represent several years intense effort by the candidate
+and may be impossible to recreate if they are lost through some electronic, technical or other
+misfortune.
+ Draft sections or chapters should be discussed with your supervisor as early as possible. Your
+supervisor has the duty to examine these carefully and critically and return them promptly.
+Candidates have a right to have considered feedback on whatever they show their supervisors.
+ Supervisors should see chapters at every stage, from rough notes, to early drafts, to revised drafts, to
+the final version. Supervisors should also see drafts of the whole thesis as soon as possible. While
+they may have commented on individual chapters shown to them at different times, they may also
+suggest revisions when all the chapters are seen together in the context of the thesis as a whole.
+ In some disciplines (and sub-disciplines), candidates may be encouraged to publish the results of
+their research when their thesis is completed. Candidates should discuss publishing matters with
+their supervisors and there should be a clear understanding about issues of authorship, choice of
+journal, timing of publication, etc. Where both supervisor and candidate are co-authors each has the
+right to expect that such publications will not be excessively delayed.
+SOME GENERAL CONSIDERATIONS IN WRITING A PROPOSAL OR THESIS
+Graduate students, and some faculty members, are frequently quite concerned about the exact format of a
+thesis and the Graduate School provides a standardized guide for the format. (Past submitted theses are not
+always a reliable duide to your thesis.) Additionally, you can obtain a thesis template which provides a
+general outline for your thesis: Where to put your statement of problem, where to state your hypothesis, etc.
+Regardless of the exact outline you follow, continuous considerations for the following overriding
+principles will be helpful:
+A. A thesis is a piece of written communication. Writing a thesis is not merely an act of theory
+formulation, hypothesis deduction, data collection or analysis. When you write your thesis, those
+activities are already done. Remember that the thesis is basically a piece of written communication.
+To be effective, your communication should be clear and direct. Write what you mean to
+communicate and don’t obfuscate.
+Your thesis, like all good communications, must have a central message. Lead your readers through
+this central message or argument from the beginning to the end and don’t digress.
+B. Your audience is not only the professors on your committee. Your thesis advisor and committee
+members are not the only audience of your thesis. They are the gatekeepers who ensure that the
+quality of your thesis meet certain professional standards. Don’t write to impress the committee.
+Instead, aim at communicating to an educated audience in the scientific community (e.g., imagine
+writing to another graduate student in another university).
+
+6
+C. Writing a thesis is not filling out a form. Your overall thesis is one continuous presentation. There
+is a logical sequence to it and every part is related to other parts as well as to your central theme.
+Outlines and formats are meant to help you in preparing this logical sequence. Don’t sacrifice logical
+sequence and connectedness of parts for the sake of format. Chapters, titles, and headings are meant
+to be dividers and labels throughout your manuscript to guide readers through your thinking. They
+are not part of the text nor do they serve as connectors between different parts of your text. The logic
+and continuity of presentation must be in the text itself. A strategy is to write the thesis without
+headings and insert the headings after you are done.
+D. Your thesis is a presentation of an argument. Through your thesis, you are presenting an argument
+to the scientific community. To you, what is important may be that you have discovered an
+important fact, made a contribution to the literature, etc. The scientific community, however, says
+show me and convince me. To be effective, you must lead the audience through your study.
+Basically, you must tell them several things: What is the background of the study? What did you do
+to seek answers to your questions? and What were the answers? Often times, chapters 1 and 2
+correspond to the first question, chapter 3 corresponds to the second question, and chapters 4 and 5
+correspond to the last question. You need not rigidly adhere to these chapter formats. However, you
+need to lead your readers through these three questions regardless of format.
+INTRODUCTION
+A thesis serves the primary purpose of training the student in the processes of scholarly research and writing
+under the direction of members of the graduate faculty. After the student has graduated and the thesis is
+“published,” it serves as a contribution to human knowledge, useful to other scholars and perhaps a more
+general audience as well. Therefore, the Graduate School of International Relations have established format
+standards that a thesis must meet before it receives final approval as a graduate requirement. This
+publication sets forth those standards. Some thesis requirements are purely technical; others have been
+established to ensure that certain vital information is presented in an orderly, uniform manner.
+The requirements in this publication apply to all theses. They are, however, designed to allow for maximum
+flexibility in minor matters in which standard practices vary among academic disciplines (e.g., reference
+forms). Thus, while you will need to comply with the specifications given here, you will probably also need
+to consult a specialized manual of scholarly style in your field or the style sheet of a leading journal.
+Be careful if using another thesis as a model for yours; remember that this guide is revised from time to
+time, and you must meet current thesis requirements. You have a fair amount of discretion with regard to
+style, but be consistent in format throughout the thesis.
+
+7
+It is expected that the thesis will be written in clear, grammatically correct, that words will be spelled and
+divided correctly, and that punctuation will be standard and appropriate. Therefore, it is advisable to have a
+good desk dictionary and a handbook for grammar and usage during the writing and revision processes.
+TYPING SPECIFICATIONS
+Most important in typing a thesis is consistency of format and adherence to the specific instructions given in
+this guide. It is important to note that all theses must be double or one-and-a-half spaced and pages must be
+numbered throughout. For the final copy, superscripts and subscripts must be typed and equations and
+symbols must be either typed or neatly drafted.
+Type Size
+A thesis must be typewritten on A4 metric size paper (21 cm x 29.7 cm) in a clear and legible font
+(e.g., Times 12 or Arial 10) using a laser writer, or some other printing device which gives a clear,
+legible result.
+A xerox, multilith, or mimeograph copy is acceptable if it is made from a well-typed original and the
+image is clean, clear, dark and sharp. The copy should be free of lines, shadows, and other marks.
+The body of the thesis must be double spaced. Footnotes, bibliographical entries, long quoted
+passages, and items in lists and tables may be single spaced.
+Non-typed materials such as symbols, equations, formulae, diacritical marks, etc. should be in black
+ink.
+Text material is typed on one side of the paper. The manuscript is to be neat in appearance and
+without error.
+Use a standard typeface of 10- 11-, or 12-point size. Do not use italic (script) print except for foreign
+words, book and journal titles, and special emphasis. If you wish, you may use larger size type for
+the title of the thesis and for chapter headings, as long as it is not larger than 18 point. Boldface type
+may also be used on the title page and for headings, as well as in the text for special symbols or for
+emphasis. Reduced type may be used within tables, figures, and appendices, but, in part because of
+microfilming requirements, it should be at least 9 point in size and must be completely legible. If you
+are photocopying an illustration from another source and the copy is not clear and sharp, you may
+need to photo-enlarge the type for readability.
+Font
+
+8
+If at all possible, use the same font for the entire thesis but, if necessary, you may use different fonts
+within tables, figures, and appendices. To avoid distracting variations, changes in the font should be
+kept to a minimum.
+Chapter Head Pages and Page Layout
+Begin each chapter on a new page. Do the same with each element of the front matter (list of tables,
+acknowledgments, etc.), the reference section, and each appendix. Try to avoid typing a heading near
+the bottom of a page unless there is room for at least two lines of text following the heading. Instead,
+you should simply leave a little extra space on that page and begin the heading on the next page. If
+you wish to use a “display” page (a page that shows only the chapter title) at the beginning of
+chapters or appendices, be sure to do so consistently.
+Margins
+A margin of AT LEAST 4.0 cm MUST be left at the top and left side of each page and a margin of
+AT LEAST 2.5 cm on the right and bottom. The margin is determined by the last letter or character
+in the longest line on the page. Everything on the page (including the page number, footnotes, etc.)
+must conform to these requirements. Text should be at least a double-space from the page number.
+These stringent margin requirements are necessary because all edges are trimmed during the binding
+process.
+Format of Thesis
+The manuscript consists of three main parts: the preliminaries, the text, and the references. And it is
+to be arranged in the following sequence:
+1. The preliminaries.
+a. Title page.
+b. Signature page. (approval page)
+c. A blank page, or, if copyrighted, the copyright page
+d. Abstract.
+e. Dedication page. (optional)
+f. Acknowledgment or acknowledgments. (optional)
+g. Table of contents.
+
+9
+h. List of Symbols, tables, figures, illustrations, etc. (if applicable)
+2. The text.
+3. The references.
+a. Appendices. (if applicable)
+b. Notes.
+c. Glossary. (if applicable)
+d. Bibliography.
+e. Addendum. (if applicable)
+Facing Pages
+Figure captions may be placed on facing pages if desired. Margins on facing pages should be
+reversed; that is, the larger margin will always be on the binding side of the page. The page number
+(unless centered) should be placed on the left instead of the right on a facing page.
+Use of Single Spacing
+Single spacing is allowed in certain limited cases: the table of contents, block quotations, headings,
+table titles, figure captions, tables, appendices. It is also permitted within items in the list of tables,
+list of figures, bibliography/reference list, and notes, but double spacing must be used between items
+in these instances.
+Pagination
+Every page is numbered except 1) the title page, which is counted but not numbered, and 2) the
+blank page of copyright notice (following the title page), which is neither counted nor numbered.
+The preliminary pages are numbered in lower-case Roman numerals, beginning with the approval
+page, which is number ii.
+The text and reference pages are numbered in Arabic numerals, beginning with 1 on the first page of
+the text and continuing consecutively to the end of the manuscript including appendices and
+addenda, if any.
+Page Numbers
+
+10
+Every page in the thesis, including those with tables and figures, must be counted. Use small Roman
+numerals for the front matter and Arabic numbers for the text (the text must begin with page 1). The
+only exceptions are the following: the permission-to-copy page in master’s theses and the vita in
+doctoral dissertations are not included in the numbering system and thus are not counted at all; the
+title page and signatory page, although counted, should never show a page number (they are actually
+pages i and ii, respectively). The first page that shows a number is the Abstract, and it always begins
+on page iii. Page numbers should appear on every page that is counted, but you may use a style that
+“hides” the page number on the first page of each major section (e.g., the first page of each chapter
+and each appendix). If you choose this style, be consistent in its use. Make sure that all pages are
+present and in proper order when they are numbered. It is not permissible to number a page with “a”
+or “b” or to skip numbers. Do not embellish page numbers with punctuation (dashes, periods, etc.),
+and do not type the word “page” before the page number.
+Page Number Location
+Page numbers should be placed in the upper right-hand corner at least 2.5 cm from both edges. The
+preliminary pages of the thesis and first page of each chapter may be numbered at the center bottom,
+at least 2.5 cm from the bottom of the page.
+Word Processing
+Many authors type their own theses on personal computers. The hardware and software you use must
+be capable of producing the variety of characters, spacing, etc., required for the proper presentation
+of your work, and you must be sufficiently skilled in the operation of the computer in order to
+prepare correct and appropriate final copy.
+THE TEXT OF THE THESIS
+A thesis has three major parts: the front matter (abstract, table of contents, etc.), the text, and the back
+matter (references, appendices). The text of the thesis is the subject of this section.
+Tips on Organization and Headings
+The text of the thesis is usually divided into chapters and provided with introductory and concluding
+sections, which may or may not be designated as chapters. You will probably also need subheadings
+within the chapters to indicate the orderly progression of topics and their relation to each other. In
+any case, you should decide on an appropriate system of headings and apply it consistently
+throughout the thesis, including front and back matter.
+Two major types of headings are frequently used, one indicating levels of headings by variations in
+capitalization, position, and formatting, and one using a decimal system. All chapter headings should
+
+11
+be typed consistently, however, as well as all first-level subheadings, and so on. For headings, work
+downward from the top without skipping levels. It is not necessary to subdivide each chapter to the
+same degree (you might have first- through fourth-level headings in one chapter but only first- and
+second-level headings in another). Each level of heading should be clearly distinguished
+typographically from the other levels, and the variations should be selected so as to reflect in an
+obvious way the hierarchy of headings (that is, higher level headings should look more important).
+Each subdivision of a first-level heading must be a second-level heading according to your system
+for the thesis as a whole, and each subdivision of a second-level heading must be a third-level
+heading.
+Always allow at least one extra line of space above subheadings, and preferably below as well.
+Without this extra space, it is sometimes difficult to distinguish headings from text. A heading must
+never appear alone at the bottom of a page (a “widow”) without at least two lines of text under it.
+Also keep in mind the conventional wisdom that a unit cannot be divided into a single part, or “you
+can’t have an A without a B.” If you have only one second-level heading under a given first-level
+heading, you should probably incorporate it into the text or, if subdivision is really called for, create
+another second-level heading. Addition- ally, if you have only one appendix, call it simply
+Appendix, not Appendix A.
+Documentation of Sources in the Text
+Source citations are required in the text whenever you use a direct quotation, paraphrase another
+author’s words, or include specific information that is not common knowledge (and is not the result
+of your own research reported in the thesis). Systems of source citation fall generally into three
+categories: (1) parenthetical author-date-page documentation; (2) citation by number, keyed to a
+numbered reference list; and (3) footnotes or endnotes.
+You should select one of these systems and use it throughout the thesis. A thesis using one of the
+first two systems could also include footnotes presenting non-source information or comments.
+Whichever style of documentation you use, the references in the text must correspond exactly to the
+listing of sources at the end of the thesis. You should make certain that all items are included in the
+bibliography or reference list, that authors’ names are spelled consistently and correctly, and that the
+dates are the same in both the text and the reference list.
+Author-Date-Page Citations
+This system is used frequently by authors in the social sciences, including psychology, sociology,
+and most areas of education. It is also used, in a slightly altered form, by some authors in the
+humanities and by many fields of the natural sciences. The American Psychological Association’s
+Style Manual provides detailed instructions in this style, as do the style sheets of many academic
+
+12
+journals that use this style. The author-date-page system indicates, in parentheses at the end of a
+statement, the author’s last name, the year of publication, and the pertinent page number(s). In this
+system, citations must correspond to a bibliography/reference section arranged alphabetically by
+author, so that a reader can easily locate the complete source. In some styles, the page number is
+omitted.
+Numbered Reference System
+This system is used most often by authors in the natural sciences. Detailed instructions are provided
+by manuals such as the American Chemical Society’s Style Manual and by the style sheets of
+journals in these fields. In a numbered reference system, numbers enclosed within parentheses or
+brackets or typed as superscripts correspond to a numbered bibliography or reference list at the end
+of the text.
+Footnotes and Endnotes
+This system is often used by authors in the humanities and fine arts. The Modern Language
+Association’s Style Manual and the Chicago Manual of Style as well as journal style sheets provide
+detailed information on this style. Footnotes or endnotes correspond to an alphabetically arranged
+bibliography. This system uses superscript numbers in the text to indicate notes that may be placed at
+the bottom of the page, the end of the chapter, or the end of the complete text (preceding the
+bibliography). The numbering system for notes may be consecutive throughout the text or may begin
+again with 1 in each chapter. The format for the notes themselves varies among academic
+disciplines. Make certain when you pick a format that it is a note style, not a bibliography style. For
+example, authors’ names in notes are not inverted, as they usually are in bibliographies, and internal
+punctuation is different. If notes are included at the bottom of the page, each note must begin on the
+same page as the corresponding superscript number in the text. A footnote may, however, be
+continued on the following page if necessary.
+Front and Back Matter
+Front Matter The front matter of the thesis includes these items, in the order given:
+ Title page
+ Permission-to-copy page (master’s theses only; not counted or numbered)
+ Signatory page
+ Abstract (always begins on page iii)
+ Table of Contents
+ Lists of Figures, Illustrations, Abbreviations,
+ Maps or Tables (in no particular order)
+ Preface or Acknowledgments (optional)
+
+13
+ Epigraph or Frontispiece (optional)
+The Abstract is the first page that will show a page number and is required in all theses
+The Table of Contents is also required. The Acknowledgments page is optional and must always be
+the last page of the front matter (unless an Epigraph or Frontispiece is included). A Preface usually is
+not necessary in the thesis, but if used it often will incorporate the acknowledgments. If separate
+from the Acknowledgments, the preface comes first A dedication may be included in the
+Acknowledgments, but a separate dedication page is not permitted in the official copy of the thesis.
+An “Introduction” may be chapter 1 or it may precede chapter 1, but it must be numbered as part of
+the text, not as part of the front matter.
+Title Page. The title page is the first page of the thesis (but it does not show a number). Minimum
+margins on the title page are the same as for other pages. Use appropriate vertical spacing between
+the individual items on the page so as to produce an attractive format within these specifications.
+Extra space may be used to good effect above and below the thesis title. Center all lines horizontally
+on the page. A sample title page appears near the end of this guide. Be sure to type all items line for
+line exactly as shown.
+“The International University of Japan” and “The Graduate School” (no quotes) must appear as the
+first two lines on the title page. In addition, be careful to use the correct title of your major on the
+line that reads “A Thesis in ____.” Or “A Research Report in ”
+Type the title of the thesis using capital letters throughout. If it occupies more than one line, double
+space between lines. Express formulas, symbols, and abbreviations in words on the title page, even if
+the “shorthand” forms are conventional in your field of study and are used throughout the thesis
+itself. Be careful to punctuate appropriately. Use your legal name as it appears on your records in the
+Office of Academic Affairs. Your name must appear in exactly the same form each time it is used on
+the thesis (i.e., title page, permission-to-copy page, signatory page, vita).
+If you include a copyright line, you may begin it with either the word “Copyright” or the copyright
+symbol ©. Do not use both. It should be followed by the year and your name. Designate correctly the
+degree you will be receiving, for example:
+Master of Arts in International Relations
+On the date line, indicate the month and year of degree conferral (not the date of the defense or the
+date you submit your thesis). Degrees are conferred in June.
+
+14
+Permission-to-Copy Page
+A statement granting IUJ the right to make single copies of the thesis appears following the title page
+in master’s theses only. It occupies a separate, unnumbered page (do not include it in the pagination)
+and need not be included in personal copies Type this page exactly as shown in the example near the
+back of this guide, and don’t forget to sign it when you submit the final copy to the Office of the
+GSIR.
+Whether or not you choose to include a copyright line on the title page, the thesis is your intellectual
+property. In signing the permission statement you are not relinquishing any rights, but you are
+making it legally possible for the University to produce a photocopy if someone wants to consult
+your work.
+Signatory Page
+When you submit the final copy of your thesis, you must include one signatory page with the
+original signatures of all your committee members or readers. The signatures indicate that these
+persons have approved the thesis as a complete and final work requiring no further alteration as an
+archival document. Before signing, the page must be printed or copied onto thesis-quality paper. The
+signatory page follows permission-to-copy page in a master’s thesis. It does not show a page
+number. A sample signatory page appears near the end of this guide.
+The signatory page will be reviewed for format and accuracy when your thesis is submitted for
+format review. However, in some cases, the signatory page will be signed before the format review
+can be accomplished. Therefore, the Office of Academic Affairs will review any signatory page on
+demand. It can be faxed, mailed, or hand-carried and will be checked immediately. This alleviates
+the need to have signatory pages re-signed due to errors in formatting, spelling, or professorial titles.
+Please make every effort to have the signatory page approved by the Office of Academic Affairs
+before obtaining any signatures.
+The examiner must sign the signatory page. If one of the signatories has a dual role (e.g., thesis
+advisor and head of the department), list both roles under the professorial title. If the sharing of roles
+leaves you with fewer than the required number of signatures (see below), an additional reader must
+be added.
+Abstract
+Every thesis must contain an abstract. An abstract is a concise summary of the thesis, intended to
+inform prospective readers about its content. It usually includes a brief description of the research,
+
+15
+the procedures or methods, and the results or conclusions. An abstract should not include internal
+headings, parenthetical citations of items listed in the reference section, diagrams or other
+illustrations. The abstract follows the signatory page and has the heading “Abstract.” Like the text, it
+must be double or one-and-a-half spaced. It always begins on page iii. There is no restriction on the
+length of the abstract in the thesis.
+Table of Contents
+The table of contents is essentially a topic outline of the thesis. It is compiled by listing the headings
+in the thesis down to whichever level you choose. Keep in mind that there usually is no index in a
+thesis, and thus a fairly detailed table of contents can serve as a useful guide for the reader. The table
+of contents must appear immediately after the abstract and should not show a listing for the abstract,
+the table of contents itself, frontispiece, epigraph, or the vita. All other items in the thesis, however,
+should be listed. List all chapter headings and other major divisions. Be consistent in the level of
+heading that you list; e.g., if you list the second-level subheadings from one chapter, you should list
+the second-level subheadings from all chapters that contain this level. Each level of subheading
+should be consistently indented a few spaces more than the preceding level. If items in the table of
+contents are single spaced, use dot leaders to connect each heading with its page number; dot leaders
+are optional with double spacing.
+Be sure that the headings as listed in the table of contents match word for word and letter for letter
+the headings in the text. Do not, however, underline headings that are underlined in the text (though
+individual terms or book titles may be underlined if appropriate). Align all page numbers on the
+right. Double check to make certain that the listed page numbers are accurate; remember that they
+may change as you make revisions.
+In listing appendices, indicate the title of each appendix, and include the same levels of headings (if
+applicable) as for the text. If you use separate title pages (display pages) for appendices, the number
+of the title page is the one that appears in the table of contents.
+List of Figures and List of Tables
+Include a list of figures (illustrations) and a list of tables if you have one or more items in these
+categories. Use a separate page for each list. List the number, caption, and page number of every
+figure and table in the body of the thesis. You should also list figures and tables in the appendix if
+they have individual numbers and captions. If captions are long, you may stop when you reach the
+first period (or other logical stopping point) in the caption. If you use preceding-page captions, list
+the page on which the figure or table actually appears, not the caption page.
+Acknowledgments
+
+16
+An acknowledgment page is required only if the author has received permission to use previously
+copyrighted material or is obliged to acknowledge grant sources. Otherwise, it is optional. If
+included, it is used to express the author’s professional and personal indebtedness. When writing the
+acknowledgments, be sure that your use of “person” is consistent. If you begin with references to
+“the author,” continue to use third person throughout. If you begin with first person (“I,” “me,”
+“my”), use first person consistently.
+Epigraph or Frontispiece
+Some authors include a quotation (epigraph) or illustration (frontispiece) as the last of the
+preliminary pages. Neither should be listed in the table of contents, though a frontispiece is
+sometimes included in the list of illustrations. The source of an epigraph is indicated below the
+quotation but is not listed in the bibliography or references unless it is also cited in the text. Do
+number the page.
+Back Matter
+The back matter (or end matter) of the thesis may include some or all of the following:
+ Bibliography or reference list (may be in back matter or at end of each chapter)
+ Appendices (if any, they may come either before or after references)
+ Endnotes or Notes (if any, they may be in back matter or at end of each chapter)
+Bibliography or Reference List
+A thesis must include a bibliography or reference section listing all works which are referred to in
+the text, and in some cases other works also consulted in the course of research and writing. This
+section may either precede or follow the appendices (if any), or may appear at the end of each
+chapter. Usually, however, a single section is more convenient and useful for both author and reader.
+The forms used for listing sources in the bibliography/reference section are detailed and
+complicated, and they vary considerably among academic disciplines. For this reason, you will need
+to follow a scholarly style manual or perhaps a recent issue of a leading journal as a guide in
+compiling this section of the thesis. Also see section on “Documentation of Sources in the Text” in
+this guide.
+Appendices
+Material that is considered pertinent to the text of the thesis but is somewhat tangential or very
+detailed raw data, quoted material too long for the text, procedural explanations, etc.) may be placed
+in an appendix. Appendices should be designated A, B, C, etc. (not 1, 2, 3 or I, II, III). If there is
+
+17
+only one appendix, it is called simply Appendix (not Appendix A). The form for the heading is the
+same as that for a chapter title. The heading pattern should follow the system you are using in the
+text for chapter headings.
+If desired, separate display (title) pages preceding appendixes can be used. If one appendix has such
+a display page, all appendices should have them. These pages must be included in the numbering
+system, and the number of the display page is the one that appears in the table of contents. Titles of
+appendices must be listed in the table of contents.
+Appendix material may be single spaced, and the type used in the body of an appendix does not have
+to match that of the thesis text. However, appendices must be numbered consecutively with the text
+of the thesis. It is not acceptable to number the pages A-1, A-2, etc.
+In general, margin and print-size requirements are the same as for the rest of the thesis. Minor
+variations may be acceptable, however, if required by the nature of the material. Consult the GSIR
+Office for a ruling on specific items. Oversized items may be included as pocket material or as
+foldout pages (see section on Oversized Materials below).
+TABLES AND FIGURES
+A table is a columnar arrangement of information, often numbers, organized to save space and convey
+relationships at a glance. A rule of thumb to use in deciding whether given materials are tables or figures is
+that tables can be typed, but figures must be drawn. You may need to consult a style manual in your field as
+an aid in preparing tabular material. A figure is a graphic illustration (that is, it must be drawn or drafted)
+such as a chart, graph, diagram, map, photograph, or plate. You may have figures professionally prepared or
+may draft them yourself if the final product is of high quality. Straight lines must be typed or drawn with a
+ruler in black ink; words included in the figure should be typed unless there are technical reasons why this
+is not possible. You may use color as a means of distinguishing different areas in a figure, but be aware that
+the color will be lost in the microfilmed copy.
+Captions and numbering
+Each table and each figure in the text must have a number and caption. Number them consecutively
+throughout, beginning with 1, or by chapter using a decimal system. In the latter case, the first table
+in chapter 2, for example, would be table 2.1, the second would be table 2.2, and so on. Do not
+number tables and figures by sections in the chapter (as 2.21). In numbering appendix figures and
+tables, you may continue the consecutive numbering system from the text or you may use a separate
+appendix system. You do not have to give tables and figures in the appendix separate numbers or
+include them in the list of figures and tables. They should be included in the list, however, if you
+number them separately. Placing tables and figures in text. To make it easy for your readers to find
+tables or figures, place a table or figure immediately after the first mention of it in the text–on the
+
+18
+same page if there is room, or on the following page. Alternatively, you may group tables and/or
+figures together at the end of each chapter. Tables or figures of peripheral importance to the text may
+be placed in an appendix. All tables and figures must be referred to in the text by number (not by a
+phrase such as “the following table”).
+Sources of Tables and Figures
+If a figure or table is taken from another source, indicate the source at the bottom, either at the end of
+the caption or in a note beginning “Source: . . . .” Source notes are not numbered, even if there are
+other numbered notes. If a figure or table is photocopied from its source, be sure the print is large
+enough to be readable.
+Oversized Materials
+If you are having trouble fitting a table or figure within the margins, even after relaxing the
+margins .25 inch on each side, consult the following options and select the method you prefer.
+Landscape Pages. You may place the table or figure sideways (landscape) on the page. If you do so,
+rotate it 90 degrees counterclockwise from its normal position. Place the table or figure caption
+sideways also so that all parts can be conveniently read together. You must, however, place the page
+number portrait style and in the same location as for other pages.
+Separate Page for the Caption
+You may use the entire typing area for the table or figures and place the caption on a separate page
+preceding it. Type the caption so that it reads in the same direction as the table or figure (landscape
+or portrait) . If you use a facing page for the caption, reverse the location of the page number and
+reverse the left and right margins (see previous section on Facing Pages).
+Reduced Type
+You may photo-reduce the body of the table or figure to meet margin requirements. Do not reduce
+the caption or the page number. The size of the type should be no smaller than 9 point after
+reduction.
+Foldout Pages
+You may place oversized material on a foldout page if necessary, but remember that foldouts can be
+awkward to handle. Paper for foldouts must be xx cm. wide and is usually xx or xx cm long. The left
+edge of the foldout page should be even with the other pages of the thesis, and all folds should be
+made vertically. Folds must be at least 2.5 cm from the right side and at least xx cm. from the left
+
+19
+side (this is to avoid damage to the foldout when pages are trimmed for binding). The right edge of
+the foldout sheet should line up with the right edge of other pages.
+Pocket Material
+You may fold oversized items and include them as pocket material. When the thesis is bound, the
+material will be placed in a pocket attached to the inside back cover. Margin and paper requirements
+do not apply to pocket material. Submit pocket material in an envelope labeled with your name,
+graduation date, and the designation “Pocket Material” at the time of the thesis submission. If the
+material is an appendix, list it in the table of contents; if it is a table or figure, list it in the front
+matter. Use “in pocket” in place of the page number in the table of contents or list of figures or
+tables.
+Photographs
+Photographic illustrations to be used in a thesis must be either original photographs or high-quality
+reproductions. You may use color prints, but it is important to realize that color does not reproduce
+on microfilm. List and caption photographs as figures unless you wish to have a separate list of
+photographs or plates.
+Permanent Mounting
+Be sure that all photographs are permanently attached to the page. Use dry-mounting tissue (applied
+with a warm iron), adhesive sheets, or permanent spray adhesive. Do not use tape, rubber cement, or
+adhesive corners. If they are not secure, you will be asked to re-mount them. Only original photos
+may be mounted in a thesis; any other type of reproduction must be copied directly onto the paper.
+Plates and Tables. If you submit photographic plates, have them produced on relatively lightweight
+stock. You may type or photograph figure numbers, captions, and page numbers on the same page or
+type them on a separate (facing or non-facing) page. Include them in the pagination even if you
+cannot place a page number on them.
+Plates and tables may be of various sizes within the overall limitations that follow. If made on the
+same paper used for the body of the thesis, the regular margin must be observed. Plates, tables,
+photos, etc., smaller than 14.5 cm ~ 23 cm should be mounted neatly on numbered blank sheets of
+A4 size paper. If the plates, tables, or graphs are too large to fit within the margins, the sheet may be
+folded and mounted on a blank sheet. The printing on the sheet, when folded, must fall within the
+regular margins as measured on the blank sheet. The blank sheet is to be numbered in the usual
+manner. On ruled graph paper, the lettering should be within the ruled portion and regular thesis
+margins must be observed. Graphs, drawings, and equations, lines, symbols, and lettering should be
+dark, sharp, neat, and of quality, permanent materials.
+
+20
+Xerography. Xerox copies and duplicators tend to enlarge the original about one percent. This may
+vary slightly from one machine to the next, but this process of enlargement should be kept in mind
+so that margins are not exceeded. GSIR will allow reasonable reduction of maps, charts, graphs,
+tables, and figures provided that the accompanying text is not smaller than the elite type (or Times
+10). It will NOT allow the text of the thesis to be reduced in such a way as to result in print size
+smaller than elite type.
+Copyrighted Materials
+Reproduced in Thesis: If you include photographs or copyrighted illustrations in a thesis, you must
+secure permission to reproduce them. To avoid obtaining letters of permission, you may leave the
+illustrations out of the copy.
+COPYRIGHT AND AUTHORSHIP
+Copyright Copyright is legal protection of intellectual property–in this case, your thesis. This protection
+begins automatically as soon as a work is created. It is up to you to decide if you wish to maintain or
+register your copyright; IUJ has no requirement that you do either. Your copyright gives you the exclusive
+right to print, reprint, copy, sell, and prepare derivative works based on the copyrighted work. It protects an
+author against anyone’s infringement of these rights. There are, however, limitations on your exclusive
+right:
+Others may excerpt portions of your thesis for scholarly work or research without obtaining your
+permission, if the borrowing is “fair use” (see “Fair Use Defined” below). Of course, they must credit you
+as the source. Anything beyond this “fair use” requires your permission.
+In order to maintain your copyright, insert a copyright notice on the thesis title page as shown in the
+example in this guide. This is not required, but it signals to readers that you acknowledge your legal rights
+and that you are the copyright owner. You may also choose to register your claim to copyright. Registration
+is a legal formality that makes a public record of your copyright. It is not a requirement for protection, but
+would be your first step if you ever find it necessary to file a copyright lawsuit. If there is a chance you
+might someday take someone to court for using your work unlawfully (e.g., if you have developed a
+separately marketable item such as a computer program), you may want to complete this procedure.
+You may formally register your claim to copyright. Be sure to include a copyright notice on the title page of
+the thesis if you plan to register your copyright.
+Materials Copyrighted by Others
+You do not need permission to use works in the public domain, i.e., works on which a copyright
+never existed and those on which the copyright has expired; however, you must properly
+
+21
+acknowledge such works. If you use copyrighted works, you must not only acknowledge the source,
+but unless use falls within the doctrine of “fair use” you may not include the material without the
+written permission of the copyright holder.
+Fair Use Defined. Fair Use may be defined as follows:
+The fair use of a copyrighted work for purposes such as criticism, comment…and scholarship, or
+research, is not an infringement of copyright. In determining whether the use made of a work in any
+particular case is a fair use the factors to be considered shall include: 1. the purpose and character of
+the use, including whether such use is for nonprofit educational purposes; 2. the nature of the
+copyrighted work; 3. the amount…of the portion used in relation to the copyrighted work as a whole;
+and 4. the effect of the use upon the…value of the copyrighted work.
+In determining fair use of copyrighted material in theses the GSIR looks for notice of previous
+copyright. If extensive use of copyrighted material is found in your thesis, GSIR will expect to find
+also a letter from the copyright holder granting permission. If not, GSIR will write to you and
+request such a letter. Unless you obtain permission for GSIR to film and sell the material, GSIR will
+delete the material in question when filming copies for sale to the public. Obviously, fair use is both
+a privilege and a source of confusion.
+Letter of Permission. If your borrowing exceeds fair use (for example, if you quote extensively from
+a copyrighted source or if you borrow an entire creation such as a photograph, a cartoon, or a testing
+scale), you must secure written permission. This permission should accompany the first submission
+of your thesis. When you request letters of permission, be sure the grantor is aware that the thesis
+will be “published” through GSIR’s master’s program. If you are the copyright holder of the
+previously copyrighted material, a letter from you to GSIR is sufficient. You are solely responsible if
+you violate the copyright law; neither GSIR nor IUJ will be held liable.
+Previously Published Work
+Work by the thesis author which is published prior to thesis submission (or is shortly expected to be
+published) may be accepted as part of the thesis, provided that the committee approves the work and
+that the published material was written specifically to fulfill thesis requirements. If you submit
+previously published copyrighted work and you are not the copyright holder, a letter of permission
+from the copyright holder must accompany the thesis.
+If your thesis is composed of parts (published or unpublished), a comprehensive introduction should
+be provided. It is also useful to have a conclusion placing the parts in perspective to the whole and
+making recommendations for future research. The styles used in previously published parts may
+follow the styles required by the previous publishers; thus, you may use different styles among parts.
+The pagination of the parts, however, must follow thesis guidelines, i.e., numbering must be
+
+22
+consecutive from page one to the end of the thesis. Front matter is the same as for any other thesis.
+In no case may work for a previous degree be submitted.
+First Author Requirement
+The GSIR may permit you to submit multiple-authored work as thesis material if you are first author
+of the work. Your contributions must be clearly and fully indicated in a preface to the thesis.
+Acceptability of Reprints
+Preprints and reprints are acceptable for inclusion in the thesis if they meet type size, margin, and
+legibility requirements. If there are problems, consult the GSIR Office. Material that does not quite
+meet the usual type size and margin requirements may sometimes be placed in an appendix or in a
+pocket. In such cases, a single display page in the body of the thesis can be used to indicate (for
+example) a chapter number and the title of the material, along with a designation such as “In
+Appendix C” or “In Pocket.”
+Classified Material
+You may not use any information that is restricted or cannot be disseminated to the public in your
+thesis, because one of the primary intents of the thesis effort is to communicate the results of thesis
+authors’ research to the scholarly community. In very unusual cases an arrangement may be made to
+hold the thesis in the Library for a few months before it is sent to GSIR (or in the case of a master’s
+thesis, before it is placed in circulation). If you believe that your thesis requires this type of special
+handling, you may direct a request to the GSIR Office.
+Format In academic areas where research is most often published in the form of journal articles,
+students may wish to have the format of the thesis approximate that of a manuscript to be submitted
+for journal publication. With very minor exceptions, this purpose can generally be accomplished
+within the bounds of the requirements set forth in this guide. The main body of the thesis, for
+example, may be relatively brief, with such sections as the review of literature placed in an appendix.
+Tables and figures whose importance to the text is tangential may also be handled as appendix
+material. Or, as previously noted, the thesis may consist of chapters that are essentially separate
+journal articles.
+REFERENCE WORKS
+Below are several sources which may be consulted for style, grammar, etc. You may also wish to use other
+manuals or journals in your specific field and/or consult the reference section of the MLIC. Online sources
+are also available.
+
+23
+Writing Manuals
+•The MLA Style Manual. (web link: https://style.mla.org/works-cited-a-quick-guide ) Achtert,
+Walter S., and Joseph Gibaldi, eds. The MLA Style Manual. New York: Modern Language
+Association of America, 1985.
+•The Chicago Manual of Style (web link:
+http://www.chicagomanualofstyle.org/tools_citationguide.html ) Chicago Manual of Style. 14th ed.
+Chicago: University of Chicago Press, 1993. Turabian, Kate L. A Manual for Writers of Term
+Papers, Theses, and Dissertations. 6th ed. Chicago: University of Chicago Press, 1996.
+•APA Style (web link: https://owl.english.purdue.edu/owl/resource/560/1/
+Handbooks of Grammar, Usage, and Writing Style
+•Ebbitt, Wilma R., and David R. Ebbitt. Writer’s Guide and Index to English. 7th ed. Glenview, IL:
+Scott, Foresman, 1982.
+•Strunk, William, Jr.. The Elements of Style. West Valley City, UT: Waking Lion Press, 2009.
+
+24
+II. EVALUATION GUIDELINE
+These guidelines are designed to ensure that the thesis/research report constitutes a clear and permanent
+document and represents a standard of quality appropriate for a major graduate institution.
+1. THESIS
+1-1. Length of the Thesis
+A master’s thesis should be based on original investigation and must demonstrate scholarship and critical
+judgement, as well as familiarity with methods of research and relevant literature in the candidate’s field.
+The thesis should be at a high level of originality and should examine a problem in depth. It must be written
+in English and the literary presentation must be satisfactory.
+The main text of a thesis for the International Relations Program (IRP) should contain at least 10,000 words
+but be no longer than 25,000 words including any tables and figures (or for quantitative theses between 70
+and 100 pages including tables, equations and figures). Footnotes and bibliography are excluded. The
+philosophical, methodological or procedural, and synthetic or analytical scope of a thesis must be both
+deeper and broader than that of a term paper in course work. A thesis bears a close correspondence to an
+academic monograph substantiating a specific view.
+Students in the International Development Program (IDP) must write a thesis (quantitative essay) of at least
+25 pages including tables, equations and figures. Footnotes and bibliography are excluded from the page
+count. An IDP student thesis generally corresponds to an academic journal article.
+The text of a thesis in the Public Management and Policy Analysis Program (PMPP) should have more
+than 8,000 words (about 30 pages) excluding preliminaries (e.g., title, abstract, table of contents, and list of
+tables) and references (e.g., glossary and appendices). A PMPP student thesis should correspond to an
+academic journal article in the public management and policy field.
+The rules for the thesis in the Japan-Global Development Program (JGDP) should follow the rules for each
+program which provides the same degree.
+Students should consult the evaluation guide (below) for criteria employed by examiners in assessing a
+thesis.
+1-2. Evaluation of the Thesis
+The Graduate School of International Relations regards the MA thesis as an important stage in a student’s
+intellectual development. It is necessary for students to leave the School with an awareness of their
+achievements and a clear perspective on areas where their cognitive abilities were enhanced. In order to
+
+25
+provide a constructive assessment, examiners are asked to examine submitted theses rigorously based on
+these guidelines.
+The purpose of the thesis is to give evidence of a student’s abilities in collecting and evaluating information,
+critically analyzing theories in the chosen area of inquiry, and constructing, testing and defending a coherent
+argument. The thesis should also demonstrate a student’s ability to present research results concisely and in a
+scholarly form. The master’s thesis should demonstrate that the candidate is capable of original and
+independent work. A literature review is an essential part of the thesis for it frequently establishes the basis
+for a thesis’s claim to originality. In particular, elements of the thesis that are considered to constitute
+original scholarship and an advancement of knowledge must be clearly indicated.
+With the permission of the examiner and the consent of the student examined, at the defense of a thesis, other
+members of the academic staff may attend but may question the candidate only at the discretion of the
+examiner. Only the members of the committee may be present during the post-examination session.
+In the oral examination, the student may be questioned on any aspect of the thesis and will be asked to
+elaborate upon or defend issues arising from the literature review and the research plan contained in the
+thesis. The range of questions may include topics that are not discussed directly in the thesis but that are
+deemed relevant by individual members of the examining committee. The purpose of the oral examination is
+to have the student demonstrate to the examining committee that he/she has a solid understanding of those
+areas relevant to the research, can expand upon and defend those ideas verbally, and has attained a breadth
+and depth of intellectual understanding of the subject matter.
+1-2-1. Evaluation Criteria of the Thesis
+In examining a student’s thesis keep the following general criteria in mind, not necessarily in this order:
+Focus:
+The thesis must show relevance to a research problem and argument. It is crucial that the thesis retains a
+focus on the stated research problem and the proposed argument. It should develop a clear sense of core
+arguments, establish their relationship to the question or research problem being posed, and sustain a focused
+development of the argument throughout the thesis. For every paragraph of a thesis there should be an
+answer to the question: So what?
+Reading. Thorough and critical use of a wide range of literature and theories. It is necessary to clearly
+provide evidence of the range of literature, select the texts most relevant to the thesis topic, find sources
+independently, and follow up references. It must also be clear that the student has a good understanding of
+the literature.
+Research:
+
+26
+Adequacy of research design, consistent interpretation and competent execution must be demonstrated.
+Examiners will scrutinize the research design, its appropriateness for the thesis, and the adequacy of its
+execution. They will look for evidence of an appreciation of the range of different methodologies and of how
+the chosen research design suits the topic, as well as its possible limitations. It is also essential that the data
+generated and discussed are consistent with and support the arguments and interpretations put forward.
+Argument:
+The student must present a thesis and its reasoned defense. It is essential that a distinguished thesis takes up
+an independent position in relation to the relevant literature on the topic. The thesis must clearly demonstrate
+a depth and breadth beyond merely a literature review to establish a clear relation between the literature and
+the research, drawing conclusions and making connections not immediately evident in the existing literature
+itself. It must pursue analysis in addition to description, and the production of a line of reasoning going
+beyond mere reading and a descriptive account of data (where relevant). In other words, the thesis must
+present a coherently organized argument. The thesis must clearly identify a formulated position on the topic
+and support therefore with arguments, dealing with arguments against as well as for it, and arrive at some
+sort of conclusion. This is particularly important in a thesis by definition a thesis needs to actually have a
+“thesis”!
+Presentation:
+The thesis must demonstrate competence in mechanics of essay writing and expression. Spelling, grammar,
+correct use of citations and construction of a bibliography must be impeccable. The bibliography must
+accurately represent all sources and reading. Sources of tables or graphs must be clearly and adequately
+provided. T The quality of expression is also very important. The thesis must structure and organize the topic
+well. The thesis must have: coherence: successive sentences should relate to each other, as should successive
+sections of the essay, and the grammar should make sense, and unity: everything should be clearly related to
+the thesis topic and to the propositions discussed. The thesis must be structured in an appropriate academic
+style, containing those sub-sections required to organize the material with suitable sub-headings to signify
+the progression and structure of its arguments. The table of contents page must correspondingly give a clear
+indication of the structure of the thesis.
+The thesis must be more than a collection of manuscripts. All components must be integrated into a cohesive
+unit with a logical progression from one section/chapter to the next. In order to ensure that the thesis has
+continuity, connecting texts that provide logical “bridges” between different sections/chapters are
+recommended.
+Please also specifically evaluate the thesis for evidence of plagiarism.
+
+27
+1-2-2. Overall Procedure and Performance Evaluation
+At the thesis examination, the examining committee will determine whether the thesis receives a PASS,
+REFERRED, or NON-PASS evaluation:
+Examining Committee
+An examining committee, consisting of two members (Examiner and Supervisor) for an IRP, IDP, PMPP, or
+JGDP thesis, holds an oral examination for each student, and judges the student’s thesis and his/her
+performance in the examination. The committee decides a whether the thesis is acceptable or not in strict
+accordance with examination criteria herein.
+The examining committee may make a recommendation to the Dean’s Office for an award of Distinction.
+The Dean’s Office may then dispatch the thesis to an External Examiner for assessment. The External
+Examiner will evaluate the thesis within the allotted time and report his/her opinion to the Dean’s Office.
+The External Examiner has the option of recommending a thesis with a High Distinction designation.
+(a) All External Examiners will be nominated by the Dean’s Office.
+(b) An External Examiner will assess a thesis if: the examining committee makes a recommendation for
+distinction or if the Dean’s Office decides that an external assessment of a thesis is warranted.
+(c) An External Examiner’s report will be final.
+Grades
+HD Pass with High Distinction
+D Pass Distinction
+P Pass
+NP Non-Pass (Fail)
+PASS
+A thesis passes if it is acceptable in its present form or pending minor revisions. A thesis may pass if no
+substantive changes are required. Changes in the form of corrections to include typographical or grammatical
+errors, minor modifications to the thesis, editorial revisions or the like, may be recommended with a thesis
+classified of pass. The Examine should indicate clearly whether or not some changes are required before
+final acceptance of the thesis by the Graduate School of International Relations. A list of the required
+revisions must be provided by the Examiner to the student and the supervisor and the completion of the
+revisions must be certified to the school by the thesis supervisor or other designated person.
+
+28
+PASS with DISTINCTION
+The thesis worthy of distinction must offer clear evidence of performance at an outstanding level on all of
+the criteria explained above. It must demonstrate a very considerable depth and breadth of knowledge
+evidenced by a critical appreciation of the literature in all its extents and show clear and outstanding ability
+to proceed to independent research. Students with clearly demonstrable originality of thought, command of
+the field and research sophistication producing work of publishable quality in internationally refereed
+journals are candidates for this assessment.
+An External examiner can extend the designation to high distinction for a work of superlative quality, worthy
+of the highest academic grade and outstanding in terms of originality, research, argument and expression.
+Below is a list of criteria for the evaluation of a thesis with high distinction.
+Evaluation Criteria for Recommending a Masters Theses for “Distinction” or “High Distinction”
+1. The research should be an original work making a substantial contribution to the subject under study
+at publishable quality. It must be logically consistent with no major gaps or omissions.
+2. The background research, problem identification, research question and objective must be properly
+and clearly defined.
+3. The author must describe the data and data collection method or process clearly and logically
+without serious lapses. The methodology for achieving properly identified objectives must be
+carefully selected with an appropriate justification.
+4. The author must review the related literature exceptionally well with critical understanding of the
+subject under research. It should not omit important references on the subject.
+5. There must be rigorous analysis and interpretation of data and clear conclusion.
+6. The author must present the findings appropriately, correctly and concisely based on the research
+undertaken by the author.
+7. It must provide, in the case of policy-oriented research, a discussion of current policies and policy
+implications in line with the chosen policy issues. The policy implications must be consistent with
+the objectives, methodology, results of the analysis, and findings.
+8. The overall presentation of the research work must be impressive with scientific research and clear
+writing.
+9. Depending on the thesis’ level of satisfying the criteria mentioned above, the reviewer may
+recommend the thesis to be awarded either “Distinction” or “High Distinction”. High Distinction
+must be awarded only if the research work is of exceptionally high quality. The reviewer can also
+reject both options if she/he is not satisfied with the quality of the research.
+
+29
+REFERRED
+A thesis is referred if it is not acceptable in its present form, but could be acceptable pending major revisions.
+A thesis will be referred if it requires substantive changes such as rewriting a chapter, reinterpretation of
+data, corrections to calculations or additional research in order to attain acceptable standards of coherence
+and integrity in argument and presentation. The nature of the revisions and/or additional work must be
+specified in writing by the Examiner to avoid dispute or ambiguity. When outlining the revisions and or
+additional work required, the Examiner must be as specific as possible. These comments will be passed on to
+the candidate by the School as conditions to be met for the thesis to be passed. The Examiner, in consultation
+with the committee, may decide to reconvene the examining committee and hold another oral exam. The
+outlined revisions must be certified by the examiner (Chairperson) or delegate as having been completed
+satisfactorily. The examining committee remains in being until it has agreed that the thesis is either passed or
+failed.
+NOTES:
+1. The committee may hold another examination after the candidate has carried out further research
+and/or rewritten the thesis, but normally not more than one year later.
+2. A candidate whose thesis does not satisfy the examining committee on the second submission must
+submit a withdraw form to OAA. The failure to do so will result in dismissal.
+3. A thesis cannot be both referred and distinguished.
+NON-PASS
+A thesis will be non-pass if it is unacceptable to the discipline even with substantive revisions. If the thesis is
+non-pass, the student will be notified of the result immediately by the committee. Then the student must
+submit a withdraw form to OAA. The failure to do so will result in dismissal.
+APPEAL
+A student may appeal to the Dean to contest the final grade given by the committee and/or the manner in
+which the examination was conducted by the following procedures.
+An appeal must be made in writing to the Dean, soon after the student is notified of the grade by the
+examining committee or the supervisor.
+After carefully examining the soundness of an appeal, the Dean may take the following actions. The Dean
+shall interview the examining committee members and/or the student, then decide whether to accept or reject
+the appeal. If the appeal is rejected, the result of the original thesis examination stands. If the appeal is
+accepted, the Dean will try to settle the conflict or disagreement. If the settlement ends in failure, the Dean
+will submit the thesis to an external examiner whose decision shall be binding.
+
+30
+1-3. Submission of Thesis
+1-3-1. Submission for the Oral Comprehensive Examination
+By the designated deadline date, two unbound copies of an IRP, IDP, PMPP, or JGDP thesis must be
+submitted to the Office of Academic Affairs (OAA) for distribution to the member(s) of the examining
+committee.
+1. The student should show the final draft to his/her supervisor at least one week before the submission
+deadline
+2. Before the thesis submission, the student should obtain the signature of his/her supervisor on the
+Agreement Letter for the Oral Defense.
+3. The student should submit the Agreement Letter for the Oral Defense along with two copies of the
+complete thesis to OAA by the designated deadline.
+4. The oral defense is in principle based on the thesis submitted to OAA; the examiner reads and
+evaluates the thesis sent from OAA.
+1-3-2. Submission of a thesis with a recommendation for the grade of distinction for the external
+review.
+When a thesis receives a recommendation for the grade of distinction, one copy of the thesis must be
+submitted by the student to OAA within 24 hours after the examination. The copy may be dispatched to an
+external examiner for assessment.
+1-3-3. Submission of the final version of the Thesis
+After completing the examination process, the candidate is obliged to submit one unbound original and one
+unbound copy of the final version of the thesis to the Office of Academic Affairs for final approval on degree
+conferment by the designated deadline date.
+These will be bound. One will be preserved in the Library and one given to the supervisor. Candidates must
+bear binding expenses.
+
+31
+2. RESEARCH REPORT
+2-1. Length of the Research Report
+A research report for IRP should contain the minimum of 5,000 words but should not exceed 8,000 words
+including any tables and figures but footnotes and bibliography are excluded.
+Students in IDP opting for research report must produce an essay, either quantitative or qualitative, of at least
+4,000 words including tables, equations and figures but footnotes and bibliography are excluded.
+A research report for PMPP should have more than 4,000 words including tables and figures, but excluding
+preliminaries (e.g., title, abstract, table of contents, and list of tables) and references (e.g., glossary and
+appendices).
+Students in IPPP should write a research report at least 5,000 words but should not exceed 8,000 words
+including any tables and figures but footnotes and bibliography are excluded.
+The rules for the research report in the Japan-Global Development Program (JGDP) should follow the rules
+for each program which provides the same degree.
+Research report does not require a formal process of examination by an Examining Committee; only the
+approval of supervisor with the grades of either pass or non-pass will be required.
+2-2. Evaluation Criteria of the Research Report
+For evaluation of a research report is based on the following FOUR criteria:
+Research Question /Focus/Relevance:
+Although a research report is a shorter and lighter version of a thesis, it must properly and clearly define the
+research question(s) and objective(s) of the study. It is equally important that the student clearly presents a
+research question/problem and argument, and sustains a focused development of the argument throughout the
+research report.
+Data and Evidence:
+Collection and interpretation of data must be diligently carried out. The student is required to clearly and
+logically describe the data and evidence and their collection method or process without serious lapses.
+Literature Review:
+In order to highlight and justify the worthiness of writing a research report, the student must review the related
+literature with critical understanding of the subject under research.
+
+32
+Reasoning/Writing:
+Following a proper academic writing format, it is expected that the student clearly provides analysis and
+interpretation of data which support his/her argument(s), examines arguments which run counter to his/her
+own, and arrive at some sort of conclusion at the end of his/her research report. The writing style must comply
+with a standard academic paper, written in appropriate academic English with correct use of citations and the
+construction of a bibliography, etc.
+2-3. Submission of the Research Report for evaluation
+By the designated deadline date, the candidate is obliged to submit the research report to his/her supervisor,
+and electronic copy to the network folder so that OAA can conduct a plagiarism check.
+2-4. Submission of final version of the research report
+After completing the examination process, the candidate is obliged to submit one unbound original and one
+unbound copy of the final version of the research report to OAA for final approval on degree conferment by
+the designated deadline date.
+Research Report will be bound. One will be preserved in the Library and one given to the supervisor.
+Candidates must bear binding expenses.
+2-5. Grades
+P Pass
+NP Non-Pass (Fail)
