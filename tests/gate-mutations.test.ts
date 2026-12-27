@@ -13354,9 +13354,10 @@ describe('mutacije: T96 svojstva popravka (fast-check), mutant unutar stvarnog a
     expect(out.failed).toBe(true);
     expect(out.error).toContain('word/document.xml: drugi prolaz nije no-op');
     expect(out.numShrinks).toBeGreaterThan(0);
-    // Smanjen na jedan nositelj teksta: shrinker ostavlja jedan run, a moze ostaviti i prazan odlomak.
+    // Generator može ostaviti samo naslovnicu, tablicu ili literaturu bez runova u tijelu.
     const ce = out.counterexample!;
-    expect(ce.paragraphs.flatMap((p) => p.runs)).toHaveLength(1);
+    const nositelji = [...ce.paragraphs.flatMap((p) => p.runs), ce.cover, ce.table, ce.bibliography];
+    expect(nositelji.filter((x) => x !== null)).toHaveLength(1);
     expect(ce.paragraphs.length).toBeLessThanOrEqual(2);
   }, 120_000);
 
