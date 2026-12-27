@@ -1,3 +1,4 @@
+import { localBibliographyOrder } from '../repair/bibliography-order.ts';
 import {recoverChapters} from '../analysis/chapter-recovery';
 // src/ui/repair-items.ts
 //
@@ -1516,7 +1517,7 @@ export function bibliographyRepairableItem(result: any, profile: any): Repairabl
     const order = rules.sort === 'alphabetical'
       // Kljuc MORA biti isti kao u bodovanoj provjeri "Abecedni poredak literature" (`sortKey`, prvi
       // autor); `fields.authors || rawText` je fixeru davao redoslijed koji je provjera odmah obarala.
-      ? entries.slice().filter((entry: any) => selectedIds.has(String(entry.id))).sort((a: any, b: any) => String(a.sortKey || a.fields?.authors || a.rawText).localeCompare(String(b.sortKey || b.fields?.authors || b.rawText), 'hr')).map((entry: any) => String(entry.id))
+      ? localBibliographyOrder(entries.filter((entry: any) => selectedIds.has(String(entry.id))))
       : undefined;
     return {
       version: 1,
@@ -1862,4 +1863,12 @@ export function pickTargetItem(
 ): RepairableItem | undefined {
   if (!matchKeys?.length) return undefined;
   return items.find((item) => item.matchKeys?.some((key) => matchKeys.includes(key)));
+}
+
+export function tableLayoutRepairableItem(result:any):RepairableItem[] {
+  const targets=result?.details?.tableLayoutTargets;
+  if(!Array.isArray(targets) || !targets.length) return [];
+  return [{ruleId:'table-caption-layout',fixerId:'paragraph-spacing-fixer',
+    label:'Zadrži postojeće naslove uz tablice pri prijelomu stranice',
+    params:{tableLayoutTargets:targets},violated:false,recommended:true}];
 }

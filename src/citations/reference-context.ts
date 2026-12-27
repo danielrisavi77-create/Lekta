@@ -122,6 +122,19 @@ export function contextualCitations(paragraphs:{text:string}[], refs:Entry[], or
       seen.add(key);
       result.push({author:r.author,year:r.year,p:i+1,kind:'narrative',raw});
     }
+    // Ustavni zakon potvrđuje samo isti naslov s istim identifikatorom.
+    for(const m of text.matchAll(/\bUstav Republike \p{Lu}\p{L}+, ustavni zakon br\. \d+\/((?:19|20)\d{2}) Sb\./gu)){
+      for(const r of years.get(m[1])??[]) if(r.text.startsWith(m[0])) add(r,m[0]);
+    }
+    // Isti broj glasila može označavati više akata. Potvrdi i naslov.
+    for(const m of text.matchAll(/\b(Zakon)(?:a|u|om)? (o [\p{L} -]{4,150}) \((?:Narodne novine|NN),? (\d{1,3}\/((?:19|20)\d\d))\)/gu)){
+      const name=m[1]+' '+m[2];
+      for(const r of years.get(m[4])??[]) if(r.author===name && r.text===name+', Narodne novine, '+m[3]+'.') add(r,m[0]);
+    }
+    for(const m of text.matchAll(/\bDugoročn(?:i|og) plan(?:a)? razvoja (\p{Lu}[\p{L} -]{3,80}) ((?:19|20)\d\d)\. do ((?:19|20)\d\d)\. godine[^.!?]{0,80}\((?:Narodne novine|NN),? (\d{1,3}\/\d{2})\)/gu)){
+      const title='Dugoročni plan razvoja '+m[1]+' Republike Hrvatske '+m[2]+'. – '+m[3]+'.';
+      for(const r of years.get(m[2])??[]) if(r.text===title+', Narodne novine, '+m[4]+'.') add(r,m[0]);
+    }
     // Prihvati točnu oznaku u jednom od dvaju oblika samo uz jedinstveni zapis.
     for(const m of text.matchAll(/(?<![\p{L}\d])Direktiv(?:a|u|i|e|om)\s+(\(EU\)\s+)?((?:19|20)\d\d)\/([1-9]\d{0,5})(\/EU)?(?![\p{L}\d/])/gu)){
       if(Boolean(m[1])===Boolean(m[4])) continue;
@@ -141,6 +154,18 @@ export function contextualCitations(paragraphs:{text:string}[], refs:Entry[], or
       const given=last && /(?:^|\s)(\p{Lu}\p{Ll}{2,})\s+$/u.exec(before.slice(0,last.index))?.[1];
       const title=/\b(?:knjizi|knjiga|djelu)\s+(.{5,100})$/iu.exec(before)?.[1];
       const names=given ? [given,given.replace(/a$/,'')] : [];
+      // Dvostruko prezime drugog autora, potvrđeno u istom zapisu.
+      const pair=/(?<!\p{L})(\p{Lu}[\p{L}’-]+) i (\p{Lu}[\p{L}’-]+ \p{Lu}[\p{L}’-]+)$/u.exec(before);
+      if(pair) {
+        const hits=group.filter(r=>r.author===pair[1] && r.text.startsWith(pair[1]+', ') && r.text.split('(')[0].includes(' i '+pair[2]+', '));
+        if(hits.length===1) add(hits[0],pair[0]+' '+m[0]);
+      }
+      // Strano prezime na -i s hrvatskim genitivnim nastavkom -ja.
+      if(given && last && /ija$/u.test(last[1])) {
+        const root=last[1].slice(0,-2);
+        const hits=group.filter(r=>r.author===root && r.text.startsWith(root+', '+given[0]+'. '));
+        if(root.length>=4 && hits.length===1 && !group.some(r=>r.author===last[1])) add(hits[0],last[0]+' '+m[0]);
+      }
       const stems=given && last ? croatianSurnameStems(last[1]) : [];
       for(const r of group) {
         const name=r.author;

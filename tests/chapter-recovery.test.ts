@@ -48,3 +48,43 @@ test('neusklađena dubina broja ispravlja se stilom samo uz potvrdu niza',()=>{
  expect(recoverChapters(rows,[],[],3,[2])).toMatchObject([{paragraphIndex:2,proposedLevel:2}]);
  expect(recoverChapters(rows,[],[],1,[2])).toEqual([]);
 });
+test('sidra izvještaja o izvozu ne uzrokuju skok u poglavljima',()=>{
+ const rows=[h(1,'P1:::Primjer'),h(2,'P2:::Tema'),h(3,'P3:::Tekst'),h(4,'[35 lines total]'),
+   h(5,'P1 (anchor: Primjer…)',5),h(6,'P2 (anchor: Tema…)',5),h(7,'P3 (anchor: Tekst…)',5),h(8,'Poglavlje',5)];
+ expect([...hierarchyExclusions(rows)]).toEqual([5,6,7]);
+ for(const index of [1,4,5]) expect(hierarchyExclusions(rows.filter(p=>p.index!==index)).size).toBe(0);
+ expect(hierarchyExclusions(rows.map(p=>({...p,numbered:true}))).size).toBe(0);
+});
+test('nastavci izvatka zahtijevaju izvorne raspone i podudarne oznake',()=>{
+ const rows=[h(1,'UVOD (paras 1-3)'),h(2,'TEMA (paras 4-6)'),h(3,'ANALIZA (paras 7-9)'),
+   h(4,'UVOD (rest)',5),h(5,'TEMA (rest)',5),h(6,'ANALIZA (rest)',5)];
+ expect([...hierarchyExclusions(rows)]).toEqual([4,5,6]);
+ expect(hierarchyExclusions(rows.slice(1)).size).toBe(0);
+ expect(hierarchyExclusions([...rows,h(7,'Poglavlje',1)]).size).toBe(0);
+ expect(hierarchyExclusions([...rows.slice(0,5),h(6,'PRILOG (rest)',5)]).size).toBe(0);
+});
+test('ponovljeni naslov iza literature mora doslovno odgovarati glavnom poglavlju',()=>{
+ const rows=[h(1,'1.Uvod',2),h(2,'2.Metode',2),h(3,'3. Rezultati',2),h(4,'Literatura',2),h(5,'2.Metode**',2)];
+ expect(recoverChapters(rows,[],[1],3).map(c=>c.proposedLevel)).toEqual([1,1,1,1,1]);
+ rows[4].text='2. Drugi naslov';
+ expect(recoverChapters(rows,[],[1],3)).toEqual([]);
+});
+test('zaključak s oznakom n.0 slijedi prethodno numerirano poglavlje',()=>{
+ const rows=[h(1,'1. Uvod',1),h(2,'2. Metoda',1),h(3,'3. Rezultati',1),h(4,'4.0. ZAKLJUČAK'),h(5,'Tekst zaključka. '.repeat(7))];
+ expect(recoverChapters(rows,[4],[],3).map(c=>c.proposedLevel)).toEqual([1]);
+ expect(recoverChapters(rows.slice(0,4),[4],[],3)).toEqual([]);
+ rows[3].text='6.0. ZAKLJUČAK';
+ expect(recoverChapters(rows,[4],[],3)).toEqual([]);
+});
+test('poglavlje između poznatih razina potvrđuju dva podnaslova',()=>{
+ const rows=[h(1,'2. Metoda',1),h(2,'3.** REZULTATI'),h(3,'3.1. Prvo'),h(4,'3.2.Drugo'),h(5,'4. Zaključak',1)];
+ expect(recoverChapters(rows,[3],[],2).map(c=>c.proposedLevel)).toEqual([1,2,2]);
+ expect(recoverChapters(rows.slice(1),[3],[],2)).toEqual([]);
+ expect(recoverChapters(rows,[3],[],1)).toEqual([]);
+});
+test('oštećena točka u n.0.. samo između potvrđenih glavnih poglavlja',()=>{
+ const rows=[h(1,'1. Uvod',1),h(2,'2.0.. Metode'),h(3,'Primjer. '.repeat(12)),h(4,'3. Rezultati',1),h(5,'4. Zaključak',1)];
+ expect(recoverChapters(rows,[2],[],3).map(c=>c.proposedLevel)).toEqual([1]);
+ rows[1].text='3.0.. Metode';
+ expect(recoverChapters(rows,[2],[],3)).toEqual([]);
+});

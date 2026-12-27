@@ -46,7 +46,7 @@ function decodeXml(value: string): string {
   return value.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&apos;/g, "'").replace(/&amp;/g, '&');
 }
 
-function bodyChildren(documentXml: string): { before: string; children: BodyChild[]; after: string } | null {
+export function bodyChildren(documentXml: string): { before: string; children: BodyChild[]; after: string } | null {
   const body = documentXml.match(/<w:body\b[^>]*>/i);
   const close = documentXml.lastIndexOf('</w:body>');
   if (!body || close < body.index! || body.index == null) return null;

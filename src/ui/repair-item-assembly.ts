@@ -21,6 +21,7 @@ import {
   asRecommendation,
   universalRepairableItems,
   paragraphSpacingRepairableItem,
+  tableLayoutRepairableItem,
   pageNumberingRepairableItem,
   footnoteSpacingRepairableItem,
   pageNumberAlignmentRepairableItem,
@@ -143,6 +144,7 @@ export function buildAllRepairableItems(input: RepairAssemblyInput): RepairableI
           : target !== value);
       })),
     ...only(universalRepairableItems(r?.issues || [])),
+    ...only(tableLayoutRepairableItem(r)),
     ...only(paragraphSpacingRepairableItem(r?.checks || [], profile, r)),
     ...only(pageNumberingRepairableItem(r, profile)),
     ...only(footnoteSpacingRepairableItem(r?.checks || [], profile)),

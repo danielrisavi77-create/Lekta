@@ -33,12 +33,35 @@ function grid(table: Element) {
   return JSON.stringify([attr(direct(direct(table,'w:tblPr'),'w:tblStyle'),'w:val'),widths]);
 }
 
+// Dva odvojena bloka s neprekinutim oznakama redaka i istim stupcima.
+function numberedContinuation(a:Element,b:Element) {
+  if(previous(b)!==a || !TABLE_CAPTION.test(text(previous(a))) || ANY_CAPTION.test(text(next(b)))) return false;
+  for(let n=b.previousSibling;n && n!==a;n=n.previousSibling) {
+    if(n.nodeType===1 && ['fldChar','fldSimple','del','ins','instrText'].some(tag=>els(n as Element,'w:'+tag).length)) return false;
+  }
+  const widths=(t:Element)=>els(direct(t,'w:tblGrid'),'w:gridCol').map(c=>Number(attr(c,'w:w')));
+  const x=widths(a),y=widths(b);
+  const style=(t:Element)=>attr(direct(direct(t,'w:tblPr'),'w:tblStyle'),'w:val');
+  if(style(a)!==style(b) || x.length!==2 || y.length!==2 || !x.every((v,i)=>v>0 && y[i]>0 && Math.abs(v-y[i])<=5)) return false;
+  if([a,b].some(t=>els(t,'w:tr').length<2 || ['tbl','tblCaption','tblHeader','vMerge','fldChar','fldSimple','del','ins'].some(tag=>els(t,'w:'+tag).length))) return false;
+  let prefix='';
+  return [...els(a,'w:tr'),...els(b,'w:tr')].every((r,i)=>{
+    const cells=els(r,'w:tc');
+    if(cells.length!==2 || !els(cells[1],'w:t').some(t=>t.textContent?.trim())) return false;
+    const m=/^(\p{L}+\s+br\.)\s*(\d+)$/iu.exec(els(cells[0],'w:p').map(text).join(' '));
+    if(!m || Number(m[2])!==i+1) return false;
+    if(!i) prefix=m[1];
+    return prefix===m[1];
+  });
+}
+
 /** A one-row tail between a single caption and its source. Never rewrite the XML. */
 export function logicalTables(tables: readonly Element[]): Group[] {
   const groups: Group[] = [];
   for (const table of tables) {
     const prior = groups.at(-1);
-    if (prior && prior.first === prior.last && adjacent(table,'previousSibling',true) === prior.first
+    if (prior && prior.first === prior.last && numberedContinuation(prior.first,table)) prior.last=table;
+    else if (prior && prior.first === prior.last && adjacent(table,'previousSibling',true) === prior.first
         && hasBreakBefore(table) && els(prior.first,'w:tr').length >= 2 && els(table,'w:tr').length === 1
         && !els(table,'w:tblHeader').length && !els(table,'w:tblCaption').length
         && TABLE_CAPTION.test(text(previous(prior.first)))
@@ -50,8 +73,28 @@ export function logicalTables(tables: readonly Element[]): Group[] {
   return groups;
 }
 
+const figureNumber=(s:string)=>/^(?:Slika|Figure)\s+(\d+(?:\.\d+)*)(?=[.:\s]|$)/iu.exec(s)?.[1];
+
+/** Sam URL ispod slike prihvaćamo samo ako ga popis izrijekom navodi kao
+ * izvor iste slike. Sam zapis u popisu ne pokriva izostanak izvora uz sliku. */
+export function listedUrls(paragraphs:readonly {text:string}[]) {
+  const sources=new Map<string,string>();
+  let inside=false;
+  for(const p of paragraphs) {
+    const row=p.text.trim();
+    if(!row) continue;
+    if(/^(?:[\d.]+\s+)?(?:popis slika|list of figures)\s*:?$/iu.test(row)) { inside=true; continue; }
+    if(!inside) continue;
+    const id=figureNumber(row);
+    if(!id) { inside=false; continue; }
+    const match=/\b(?:dostupno na|izvor|source)\s*:?\s*(https?:\/\/[^\s,()]+)/iu.exec(row);
+    sources.set(id,sources.has(id) ? '' : match?.[1]??'');
+  }
+  return sources;
+}
+
 /** One source can cover one logical element. A list entry or unrelated source cannot fill a gap. */
-export function elementSources(tables: Group[], images: Element[], index: ParagraphIndexMap, allowed: ReadonlySet<number>) {
+export function elementSources(tables: Group[], images: Element[], index: ParagraphIndexMap, allowed: ReadonlySet<number>, urls:ReadonlyMap<string,string>=new Map()) {
   const used = new Set<Element>();
   const imageHosts = new Set(images.map(owningParagraph));
   const items = [...tables, ...images.map(image => ({first:image,last:image}))];
@@ -71,12 +114,15 @@ export function elementSources(tables: Group[], images: Element[], index: Paragr
     const standalone = (p: Element | null) => p && !ANY_CAPTION.test(text(p)) && SOURCE_BESIDE.test(text(p)) ? p : null;
     const line = after && caption === after ? next(after) : below;
     const beyondNote = line && !imageHosts.has(line) && /^(?:napomena|note)\s*:/i.test(text(line)) ? next(line) : line;
-    const source = anchoredSource ?? (caption && SOURCE_BESIDE.test(text(caption)) ? caption
+    const url=!table && after && caption===after && line && !imageHosts.has(line)
+      ? /^\((https?:\/\/[^\s()]+)\)$/iu.exec(text(line))?.[1] : undefined;
+    const matchedUrl=url && urls.get(figureNumber(text(caption))??'')===url ? line : null;
+    const source = matchedUrl ?? anchoredSource ?? (caption && SOURCE_BESIDE.test(text(caption)) ? caption
       : beyondNote && !imageHosts.has(beyondNote) ? standalone(beyondNote) : null);
     const unique = source && !used.has(source) ? source : null;
     if (unique) used.add(unique);
     return {kind:table ? 'table' : 'figure', paragraph:at, continued:first !== last,
-      caption:caption ? index.get(caption) : undefined, source:unique ? index.get(unique) : undefined};
+      caption:caption ? index.get(caption) : undefined, ...(unique && matchedUrl ? {listedUrl:true} : {}), source:unique ? index.get(unique) : undefined};
   });
   const missing = links.filter(l => l.source == null);
   return {links, count:links.length - missing.length, missing:missing.map(l=>l.paragraph)};
