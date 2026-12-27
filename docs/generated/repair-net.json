@@ -69,8 +69,8 @@
     },
     {
       "fixerId": "empty-paragraph-fixer",
-      "requested": 6,
-      "changed": 6,
+      "requested": 5,
+      "changed": 5,
       "reasons": {},
       "deadOn": []
     },
@@ -724,7 +724,6 @@
         "bibliography-repair-fixer",
         "citation-bibliography-sync-fixer",
         "consistency-fixer",
-        "empty-paragraph-fixer",
         "field-integrity-fixer",
         "final-document-inspector-fixer",
         "link-doi-fixer",
@@ -733,7 +732,6 @@
       ],
       "promijenili": [
         "bibliography-repair-fixer",
-        "empty-paragraph-fixer",
         "field-integrity-fixer",
         "required-section-fixer",
         "toc-field-fixer"
@@ -1108,7 +1106,7 @@
       "integrityFailure": null
     }
   ],
-  "generatedAt": "2026-12-26T21:00:00.071Z",
-  "generatedFromCommit": "4931ad6a50b1fc46be7efa530d9906ee66122580",
+  "generatedAt": "2026-12-27T18:29:35.097Z",
+  "generatedFromCommit": "ad77aab03de7f6ce12ab91d9fe0b7ce3d73a777c",
   "generator": "npm run repair-net -- --write"
 }

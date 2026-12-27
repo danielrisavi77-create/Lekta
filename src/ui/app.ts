@@ -1242,12 +1242,7 @@ function renderPhaseFourTrust(r: any){
   const download=$('.dl-menu-btn');if(download&&download.firstChild)download.firstChild.textContent='Preuzmi izvještaj ';
   const rerun=$('#newAnalysis');if(rerun){rerun.textContent='Ponovno analiziraj';rerun.title='Ponovno analiziraj dokument nakon izmjena da potvrdiš rezultat.'}
 }
-/* Glavni ulaz u automatski popravak, uz sam rezultat.
-   Panel popravka fizicki zivi u kartici "Spremnost za predaju" (#repairPanelMount), sto korisnik
-   nema kako pogoditi: cak ga ni autor aplikacije nije nasao. Triage ima svoj CTA, ali je uvjetovan
-   I postojanjem triage podataka I brojem auto-popravljivih (auto > 0), pa popravak zna ostati
-   posve neotkriven. Ovaj ulaz ovisi SAMO o tome je li panel stvarno renderiran s necim akcijskim,
-   pa ne moze voditi na prazno. */
+// Ponudi izravan ulaz samo kad u panelu postoji primjenjiv popravak, neovisno o trijaži.
 function renderRepairCta(r: any){
   const el=$('#repairEntry'); if(!el) return;
   const mount=$('#repairPanelMount');

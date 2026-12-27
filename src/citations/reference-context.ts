@@ -1,4 +1,4 @@
-import { croatianSurnameStems } from './author-year';
+import { croatianSurnameStems } from './author-year.ts';
 
 type Entry = {author:string;year:string;text:string};
 type Citation = {author:string;year:string;raw:string;p:number;kind:string};

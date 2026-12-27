@@ -27,7 +27,8 @@ export function nonChapterRows(rows: readonly Row[], kind?:string) {
       if (n>=5) outlineUntil=j;
     }
     if (!/^\d/.test(t)) continue;
-    const prose = /^\d{1,2}\.\s+/.test(t) && t.length>60 &&
+    // Izvan potvrđenog popisa bibliografske retke ne isključujemo kao prozu.
+    const prose = !/\((?:1[5-9]|20)\d{2}[a-z]?\)/i.test(t) && /^\d{1,2}\.\s+/.test(t) && t.length>60 &&
       (/[.!]$/.test(t) || /\n[^\n]*=/.test(t)) &&
       [texts[i-1],texts[i+1]].some(s=>s && /^\d{1,2}\.\s+/.test(s) && s.length>60);
     if (/^\d+\.\s+.*(?:\?|kategorija:).*\|$/iu.test(t) ||

@@ -219,10 +219,10 @@ export const ATOMIC_CASES: ErrorCase[] = [
     id: 'atomic.element.source',
     title: 'Tablica bez navedenog izvora ispod',
     category: 'elements', oracle: 'atomic-fail', profileId: PID, detectableNow: true,
-    // Baza nema stvarnih tablica pa "Izvori ispod" ne emitira; cista varijanta dodaje tablicu I
-    // zadrzava "Izvor:" retke (provjera prolazi), a build ih uklanja (sourceLines < tables+images).
-    cleanBuild: () => mutate((_ps, spec) => { insAfter(spec, /2\. Razrada/, TABLE_RAW, line('Tablica 5. Dodatna s naslovom')); }),
-    build: () => mutate((ps, spec) => { spec.paragraphs = ps.filter((p) => !/^Izvor/.test(p.text)); insAfter(spec, /2\. Razrada/, TABLE_RAW, line('Tablica 5. Dodatna s naslovom')); }),
+    // Isti dokumenti osim izvora neposredno uz tablicu. Udaljeni izvori u
+    // drugim poglavljima ne smiju pokriti tablicu kojoj izvor nedostaje.
+    cleanBuild: () => mutate((_ps, spec) => { insAfter(spec, /2\. Razrada/, TABLE_RAW, line('Tablica 5. Dodatna s naslovom'), line('Izvor: obrada autora')); }),
+    build: () => mutate((_ps, spec) => { insAfter(spec, /2\. Razrada/, TABLE_RAW, line('Tablica 5. Dodatna s naslovom')); }),
     expect: { checkId: 'element.source', title: 'Izvori ispod slika i tablica', kind: 'status', outcome: 'not-pass' },
   },
   {

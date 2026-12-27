@@ -1,4 +1,4 @@
-import { sectionName } from '../utils/helpers';
+import { sectionName } from '../utils/helpers.ts';
 
 type Row = {text:string; headingLevel?:number|null; cell?:unknown; styleId?:string|null};
 

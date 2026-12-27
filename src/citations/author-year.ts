@@ -7,7 +7,7 @@
  * Tipizirano na granici (`: any` za dinamicne citatne strukture i inline callbacke),
  * bez promjene ponasanja; golden snapshoti ostaju nepromijenjeni.
  */
-import { sourceList } from '../analysis/basic-section-variants';
+import { sourceList } from '../analysis/basic-section-variants.ts';
 import { normalize, sectionName } from '../utils/helpers.ts';
 import { bezPristupaIAdresa, godinaURecenici, imaDatumPristupa, jeMjesec, nazivPrijeDatuma, ostatakDatuma } from './zapis-datumi.ts';
 

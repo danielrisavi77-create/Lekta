@@ -250,13 +250,12 @@ describe('sectionInsertFixer (kompozit: prijelom + pgNum + footer + titlePg)', (
     expect(sectionInsertFixer(partsFor(doc), { introParagraphIndex: 2 }).applied).toBe(false);
   });
 
-  it('bez part flowa (nema content-types/rels): prijelom + pgNum vrijede, footer preskocen', () => {
-    const out = sectionInsertFixer(partsFor(singleDoc(), false), { introParagraphIndex: 2 });
-    expect(out.applied).toBe(true);
-    expect(out.parts.documentXml).toContain('<w:pgNumType w:fmt="lowerRoman"');
-    expect(out.parts.documentXml).toContain('<w:pgNumType w:fmt="decimal"');
-    expect(out.parts.documentXml).not.toContain('<w:footerReference');
-    expect(out.afterLabel).not.toContain('podnožju');
+  it('bez content-types i relacija ne ostavlja djelomičan popravak bez vidljivog broja', () => {
+    const parts = partsFor(singleDoc(), false);
+    const out = sectionInsertFixer(parts, { introParagraphIndex: 2 });
+    expect(out.applied).toBe(false);
+    expect(out.parts).toEqual(parts);
+    expect(out.parts.documentXml).toEqual(singleDoc());
   });
 
   it('align se svede na whitelist (zlonamjerni navodnik ne razbija footer XML)', () => {
