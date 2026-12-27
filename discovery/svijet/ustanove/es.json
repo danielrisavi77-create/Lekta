@@ -820,6 +820,24 @@
      "id": "es-universidad-de-jaen-sve",
      "naziv": "Universidad de Jaén",
      "web": "https://www.ujaen.es/"
+    },
+    {
+     "id": "es-universidad-de-jaen-facultad-de-ciencias-experimentales",
+     "naziv": "Facultad de Ciencias Experimentales",
+     "web": "https://www.ujaen.es/",
+     "izDokumenta": true
+    },
+    {
+     "id": "es-universidad-de-jaen-facultad-de-ciencias-sociales-y-juridica",
+     "naziv": "Facultad de Ciencias Sociales y Jurídicas",
+     "web": "https://www.ujaen.es/",
+     "izDokumenta": true
+    },
+    {
+     "id": "es-universidad-de-jaen-facultad-de-humanidades-y-ciencias-de-la",
+     "naziv": "Facultad de Humanidades y Ciencias de la Educación",
+     "web": "https://www.ujaen.es/",
+     "izDokumenta": true
     }
    ]
   },
@@ -1023,6 +1041,18 @@
      "id": "es-universidad-politecnica-de-valencia-polilabs",
      "naziv": "Escuela Técnica Superior de Ingeniería de Edificación",
      "web": "https://polilabs.upv.es/"
+    },
+    {
+     "id": "es-universidad-politecnica-de-valencia-facultad-de-administracion-y-direccion-d",
+     "naziv": "Facultad de Administración y Dirección de Empresas",
+     "web": "https://www.upv.es/",
+     "izDokumenta": true
+    },
+    {
+     "id": "es-universidad-politecnica-de-valencia-escuela-tecnica-superior-de-ingenieros-i",
+     "naziv": "Escuela Técnica Superior de Ingenieros Industriales",
+     "web": "https://www.upv.es/",
+     "izDokumenta": true
     }
    ]
   },
@@ -1222,6 +1252,12 @@
      "id": "es-universidad-autonoma-de-madrid-portal",
      "naziv": "Escuela de Doctorado UAM",
      "web": "https://portal.uam.es/"
+    },
+    {
+     "id": "es-universidad-autonoma-de-madrid-facultad-de-psicologia",
+     "naziv": "Facultad de Psicología",
+     "web": "https://www.uam.es/",
+     "izDokumenta": true
     }
    ]
   },
@@ -1311,6 +1347,24 @@
      "id": "es-universidad-de-valladolid-sve",
      "naziv": "Universidad de Valladolid",
      "web": "https://www.uva.es/"
+    },
+    {
+     "id": "es-universidad-de-valladolid-facultad-de-comercio-y-relaciones-labora",
+     "naziv": "Facultad de Comercio y Relaciones Laborales",
+     "web": "https://www.uva.es/",
+     "izDokumenta": true
+    },
+    {
+     "id": "es-universidad-de-valladolid-facultad-de-medicina",
+     "naziv": "Facultad de Medicina",
+     "web": "https://www.uva.es/",
+     "izDokumenta": true
+    },
+    {
+     "id": "es-universidad-de-valladolid-facultad-de-cc-sociales",
+     "naziv": "Facultad de CC. Sociales",
+     "web": "https://www.uva.es/",
+     "izDokumenta": true
     }
    ]
   },
@@ -1724,6 +1778,30 @@
      "id": "es-universidad-de-salamanca-iemyrhd",
      "naziv": "Instituto de Estudios Medievales y Renacentistas y de Humanidades Digitales (IEMYRhd)",
      "web": "https://iemyrhd.usal.es/"
+    },
+    {
+     "id": "es-universidad-de-salamanca-facultad-de-ciencias-quimicas",
+     "naziv": "Facultad de Ciencias Químicas",
+     "web": "https://www.usal.es/",
+     "izDokumenta": true
+    },
+    {
+     "id": "es-universidad-de-salamanca-facultad-de-biologia",
+     "naziv": "Facultad de Biología",
+     "web": "https://www.usal.es/",
+     "izDokumenta": true
+    },
+    {
+     "id": "es-universidad-de-salamanca-facultad-de-educacion",
+     "naziv": "Facultad de Educación",
+     "web": "https://www.usal.es/",
+     "izDokumenta": true
+    },
+    {
+     "id": "es-universidad-de-salamanca-facultad-de-economia-y-empresa",
+     "naziv": "Facultad de Economía y Empresa",
+     "web": "https://www.usal.es/",
+     "izDokumenta": true
     }
    ]
   },
@@ -1921,6 +1999,12 @@
      "id": "es-universidad-nacional-de-educacion-a-distancia-www2",
      "naziv": "FACULTAD DE EDUCACIÓN",
      "web": "https://www2.uned.es/"
+    },
+    {
+     "id": "es-universidad-nacional-de-educacion-a-distancia-escuela-tecnica-superior-de-ingenieria-i",
+     "naziv": "Escuela Técnica Superior de Ingeniería Informática",
+     "web": "https://www.uned.es/",
+     "izDokumenta": true
     }
    ]
   },
@@ -1954,6 +2038,18 @@
      "id": "es-universidad-europea-miguel-de-cervantes-sve",
      "naziv": "Universidad Europea Miguel de Cervantes",
      "web": "https://www.uemc.es/"
+    },
+    {
+     "id": "es-universidad-europea-miguel-de-cervantes-facultad-de-ciencias-sociales",
+     "naziv": "Facultad de Ciencias Sociales",
+     "web": "https://www.uemc.es/",
+     "izDokumenta": true
+    },
+    {
+     "id": "es-universidad-europea-miguel-de-cervantes-facultad-de-ciencias-de-la-salud",
+     "naziv": "Facultad de Ciencias de la Salud",
+     "web": "https://www.uemc.es/",
+     "izDokumenta": true
     }
    ]
   },
@@ -1996,6 +2092,18 @@
      "id": "es-universidad-de-navarra-tecnun",
      "naziv": "Tecnun. Escuela de Ingeniería",
      "web": "https://tecnun.unav.edu/"
+    },
+    {
+     "id": "es-universidad-de-navarra-facultad-de-ciencias",
+     "naziv": "Facultad de Ciencias",
+     "web": "https://www.unav.edu/",
+     "izDokumenta": true
+    },
+    {
+     "id": "es-universidad-de-navarra-facultad-de-educacion-y-psicologia",
+     "naziv": "Facultad de Educación y Psicología",
+     "web": "https://www.unav.edu/",
+     "izDokumenta": true
     }
    ]
   },
@@ -2053,6 +2161,36 @@
      "id": "es-universidad-de-leon-servicios",
      "naziv": "Escuela de Formación",
      "web": "https://servicios.unileon.es/"
+    },
+    {
+     "id": "es-universidad-de-leon-facultad-de-educacion",
+     "naziv": "Facultad de Educación",
+     "web": "https://www.unileon.es/",
+     "izDokumenta": true
+    },
+    {
+     "id": "es-universidad-de-leon-facultad-de-filosofia-y-letras",
+     "naziv": "Facultad de Filosofía y Letras",
+     "web": "https://www.unileon.es/",
+     "izDokumenta": true
+    },
+    {
+     "id": "es-universidad-de-leon-facultad-de-ciencias-economicas-y-empres",
+     "naziv": "Facultad de Ciencias Económicas y Empresariales",
+     "web": "https://www.unileon.es/",
+     "izDokumenta": true
+    },
+    {
+     "id": "es-universidad-de-leon-facultad-de-derecho",
+     "naziv": "Facultad de Derecho",
+     "web": "https://www.unileon.es/",
+     "izDokumenta": true
+    },
+    {
+     "id": "es-universidad-de-leon-facultad-de-ciencias-del-trabajo",
+     "naziv": "Facultad de Ciencias del Trabajo",
+     "web": "https://www.unileon.es/",
+     "izDokumenta": true
     }
    ]
   },
@@ -2139,6 +2277,12 @@
      "id": "es-universidad-pablo-de-olavide-ciges",
      "naziv": "Escuela de Doctorado",
      "web": "https://ciges.upo.es/"
+    },
+    {
+     "id": "es-universidad-pablo-de-olavide-facultad-de-ciencias-empresariales",
+     "naziv": "Facultad de Ciencias Empresariales",
+     "web": "https://www.upo.es/",
+     "izDokumenta": true
     }
    ]
   },
@@ -2222,6 +2366,18 @@
      "id": "es-universidade-de-santiago-de-compostela-usc",
      "naziv": "Escola de Práctica Xurídica",
      "web": "http://www.usc.es/"
+    },
+    {
+     "id": "es-universidade-de-santiago-de-compostela-facultade-de-relacions-laborais",
+     "naziv": "Facultade de Relacións Laborais",
+     "web": "https://www.usc.gal/",
+     "izDokumenta": true
+    },
+    {
+     "id": "es-universidade-de-santiago-de-compostela-facultade-de-medicina",
+     "naziv": "Facultade de Medicina",
+     "web": "https://www.usc.gal/",
+     "izDokumenta": true
     }
    ]
   },
@@ -2340,6 +2496,18 @@
      "id": "es-universidad-de-malaga-u",
      "naziv": "Escuela de Doctorado de la Universidad de Málaga",
      "web": "https://u.uma.es/"
+    },
+    {
+     "id": "es-universidad-de-malaga-facultad-de-ciencias",
+     "naziv": "Facultad de Ciencias",
+     "web": "https://www.uma.es/",
+     "izDokumenta": true
+    },
+    {
+     "id": "es-universidad-de-malaga-facultad-de-estudios-sociales-y-del-trab",
+     "naziv": "Facultad de Estudios Sociales y del Trabajo",
+     "web": "https://www.uma.es/",
+     "izDokumenta": true
     }
    ]
   },
@@ -3532,6 +3700,12 @@
      "id": "es-universidad-de-granada-trabajosocial",
      "naziv": "Facultad de Trabajo Social",
      "web": "https://trabajosocial.ugr.es/"
+    },
+    {
+     "id": "es-universidad-de-granada-facultad-de-psicologia",
+     "naziv": "Facultad de Psicología",
+     "web": "https://www.ugr.es/",
+     "izDokumenta": true
     }
    ]
   },
@@ -3881,6 +4055,12 @@
      "id": "es-universidad-autonoma-de-barcelona-webs",
      "naziv": "Facultat d'Economia i Empresa",
      "web": "https://webs.uab.cat/"
+    },
+    {
+     "id": "es-universidad-autonoma-de-barcelona-faculty-of-economics-and-business",
+     "naziv": "Faculty of Economics and Business",
+     "web": "https://www.uab.cat/",
+     "izDokumenta": true
     }
    ]
   },
@@ -4355,6 +4535,12 @@
      "id": "es-universidad-de-alicante-eidua",
      "naziv": "Escuela Internacional de Doctorado (EiDUA)",
      "web": "https://eidua.ua.es/"
+    },
+    {
+     "id": "es-universidad-de-alicante-facultad-de-derecho",
+     "naziv": "Facultad de Derecho",
+     "web": "https://www.ua.es/",
+     "izDokumenta": true
     }
    ]
   },
@@ -4371,6 +4557,18 @@
      "id": "es-universidad-catolica-de-avila-sve",
      "naziv": "Universidad Católica de Ávila",
      "web": "https://www.ucavila.es/"
+    },
+    {
+     "id": "es-universidad-catolica-de-avila-facultad-de-ciencias-y-artes",
+     "naziv": "Facultad de Ciencias y Artes",
+     "web": "https://www.ucavila.es/",
+     "izDokumenta": true
+    },
+    {
+     "id": "es-universidad-catolica-de-avila-facultad-de-ciencias-de-la-salud",
+     "naziv": "Facultad de Ciencias de la Salud",
+     "web": "https://www.ucavila.es/",
+     "izDokumenta": true
     }
    ]
   },

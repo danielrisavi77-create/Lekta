@@ -1,0 +1,2081 @@
+{
+ "zemlja": "fr",
+ "provjereno": "2026-12-27",
+ "provjerio": "agent, po izricitom nalogu vlasnika",
+ "nacin": "svaki citat usporeden sa svjeze preuzetim dokumentom, skenovi procitani lokalnim OCR-om",
+ "zapisi": [
+  {
+   "id": "fr-american-university-of-paris-sve",
+   "unos": "fr-american-university-of-paris-sve-1",
+   "ustanova": "American University of Paris",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Graduate Applied Capstone Project (MSIM)"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Calibri",
+      "Helvetica",
+      "Times New Roman"
+     ],
+     "citat": "Calibri, Helvetica, or Times New Roman font size 11-12"
+    },
+    "velicina": {
+     "vrijednost": [
+      11,
+      12
+     ],
+     "citat": "Calibri, Helvetica, or Times New Roman font size 11-12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Line spacing of 1.5."
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 2.54,
+      "desno": 2.54
+     },
+     "citat": "1” margins on top, bottom, left, and right"
+    }
+   },
+   "napomena": "Margine 1 inč; capstone rad umjesto diplomskog",
+   "dokumenti": [
+    "https://www.aup.edu/sites/default/files/download/Academics/academic-resources/graduate-requirements/Applied%20Capstone%20Project%20Guidelines%20Final%20Draft%20MSIM.pdf"
+   ]
+  },
+  {
+   "id": "fr-institut-national-des-sciences-appliquees-de-toulouse-sve",
+   "unos": "fr-institut-national-des-sciences-appliquees-de-toulouse-sve-1",
+   "ustanova": "Institut National des Sciences Appliquées de Toulouse",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "d'une taille suffisante : 12 points en moyenne",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "taper le texte avec un interligne simple qui peut être agrandi",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 1.5,
+      "dolje": 2,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "laisser une marge de 2,5 cm à gauche et à droite, 1,5 cm minimum en haut, 2 cm minimum en bas",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://inscription.insa-toulouse.fr/_attachment/soutenances-de-theses-article/GUIDE_REDACTION_THESE.pdf?download=true"
+   ]
+  },
+  {
+   "id": "fr-nantes-universite-ufr-d-odontologie",
+   "unos": "fr-nantes-universite-ufr-d-odontologie-1",
+   "ustanova": "Nantes Université",
+   "jedinica": "UFR d'Odontologie",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "thèse d'exercice"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": [
+      11,
+      12,
+      13
+     ],
+     "citat": "corps 11, 12 ou 13 / interligne simple"
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "corps 11, 12 ou 13 / interligne simple"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 1.5,
+      "dolje": 2,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Marges : 2,5 cm à gauche et à droite / 1,5 cm en haut / 2 cm en bas"
+    }
+   },
+   "napomena": "Thèse d'exercice",
+   "dokumenti": [
+    "https://odontologie.univ-nantes.fr/medias/fichier/presentation-generale-de-la-these-2022_1661850934405-pdf?ID_FICHE=1557540&INLINE=FALSE"
+   ]
+  },
+  {
+   "id": "fr-nantes-universite-sve",
+   "unos": "fr-nantes-universite-sve-1",
+   "ustanova": "Nantes Université",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "BU Santé, thèse d'exercice et mémoire"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "de taille 12 pour le corps",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Interligne : en général 1,5",
+     "preporuka": true
+    }
+   },
+   "napomena": "Lijeva i desna margina 2 do 2,5 cm, izostavljene",
+   "dokumenti": [
+    "https://odontologie.univ-nantes.fr/medias/fichier/1-these-presentation-bibliographie-sept2022_1674208754122-pdf?ID_FICHE=1557540&INLINE=FALSE"
+   ]
+  },
+  {
+   "id": "fr-nantes-universite-sve",
+   "unos": "fr-nantes-universite-sve-2",
+   "ustanova": "Nantes Université",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "INSPE, mémoire"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "Texte en mode normal (arial 12 pt, retrait de première ligne de 1,25 cm, justifié, interligne 1,5 ligne"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Texte en mode normal (arial 12 pt, retrait de première ligne de 1,25 cm, justifié, interligne 1,5 ligne"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Texte en mode normal (arial 12 pt, retrait de première ligne de 1,25 cm, justifié, interligne 1,5 ligne"
+    }
+   },
+   "dokumenti": [
+    "https://inspe.univ-nantes.fr/medias/fichier/feuille-de-style-memoire-2022_1642672398259-docx?ID_FICHE=1496777&INLINE=FALSE"
+   ]
+  },
+  {
+   "id": "fr-sfu-paris-etablissement-prive-d-enseignement-superieur-sve",
+   "unos": "fr-sfu-paris-etablissement-prive-d-enseignement-superieur-sve-1",
+   "ustanova": "SFU-Paris Etablissement Privé d’Enseignement Supérieur",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "la police doit être de taille 12 avec un interligne de 1,5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "la police doit être de taille 12 avec un interligne de 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3.5,
+      "desno": 3.5
+     },
+     "citat": "Les marges en haut et en bas de chaque page doivent être d’environ 30 mm et\nidentiques sur chaque page. Les marges gauche et droite doivent être d’un\nminimum de 35 mm sur chaque page pour la reliure",
+     "preporuka": true
+    }
+   },
+   "napomena": "Lijevo i desno najmanje 35 mm",
+   "dokumenti": [
+    "https://sfu-paris.fr/wp-content/uploads/MEMOIRES-2024-2025.pdf"
+   ]
+  },
+  {
+   "id": "fr-universite-catholique-de-l-ouest-sve",
+   "unos": "fr-universite-catholique-de-l-ouest-sve-1",
+   "ustanova": "Université catholique de l'ouest",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "opseg": {
+    "odsjek": "Doctorat de Psychanalyse"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "La police : Times New Roman"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "La taille 12 pour le corps du texte"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "L'interligne 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Les marges 2,5"
+    }
+   },
+   "dokumenti": [
+    "https://angers-bu.uco.fr/sites/default/files/documents/feuille_de_style_doctorat_psychanalyse-2_0.docx"
+   ]
+  },
+  {
+   "id": "fr-universite-catholique-de-l-ouest-sve",
+   "unos": "fr-universite-catholique-de-l-ouest-sve-2",
+   "ustanova": "Université catholique de l'ouest",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "opseg": {
+    "odsjek": "Doctorat en Éducation, carriérologie et éthique"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "La police : Times New Roman"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "La taille 12 pour le corps du texte"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "L'interligne 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Les marges 2,5"
+    }
+   },
+   "dokumenti": [
+    "https://angers-bu.uco.fr/sites/default/files/documents/feuille_de_style_doctorat_education_carrierologie_et_ethique.docx"
+   ]
+  },
+  {
+   "id": "fr-universite-clermont-auvergne-lcc",
+   "unos": "fr-universite-clermont-auvergne-lcc-1",
+   "ustanova": "Université Clermont Auvergne",
+   "jedinica": "UFR Langues, Cultures et Communication",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "UFR Langues, Cultures et Communication, Master Information-Communication"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Calibri"
+     ],
+     "citat": "Police : Calibri corps 11."
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Police : Calibri corps 11."
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "Interligne 1. ; Espace : après 6p."
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 4,
+      "dolje": 4,
+      "lijevo": 3.5,
+      "desno": 3.5
+     },
+     "citat": "marge 4 en haut et en bas, 3,5 à gauche et à droite"
+    }
+   },
+   "dokumenti": [
+    "https://lcc.uca.fr/medias/fichier/guide-du-memoire-de-recherche-m1-m2-information-communication_1756810904650-pdf?ID_FICHE=111867&INLINE=FALSE"
+   ]
+  },
+  {
+   "id": "fr-universite-clermont-auvergne-medecine",
+   "unos": "fr-universite-clermont-auvergne-medecine-1",
+   "ustanova": "Université Clermont Auvergne",
+   "jedinica": "UFR de Médecine, maïeutique et métiers de la santé",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "UFR de Médecine, thèse d'exercice"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Taille de police : 12 points"
+    },
+    "prored": {
+     "vrijednost": 2,
+     "citat": "Interligne : 2"
+    }
+   },
+   "napomena": "Thèse d'exercice; zadana samo lijeva margina",
+   "dokumenti": [
+    "https://medecine.uca.fr/medias/fichier/2022-guide-medecine-web_1666689967876-pdf"
+   ]
+  },
+  {
+   "id": "fr-universite-clermont-auvergne-pharmacie",
+   "unos": "fr-universite-clermont-auvergne-pharmacie-1",
+   "ustanova": "Université Clermont Auvergne",
+   "jedinica": "UFR de Pharmacie",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "thèse d'exercice"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Taille de police : 12 points"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Interligne conseillé : espacement 1,5.",
+     "preporuka": true
+    }
+   },
+   "napomena": "Thèse d'exercice; ista pravila u vodiču prije reforme DES i 2023.",
+   "dokumenti": [
+    "https://pharmacie.uca.fr/medias/fichier/1-guide-these-des-court_1795075123512?ID_FICHE=1126798&INLINE=FALSE"
+   ]
+  },
+  {
+   "id": "fr-universite-d-artois-lettres",
+   "unos": "fr-universite-d-artois-lettres-1",
+   "ustanova": "Université d'Artois",
+   "jedinica": "UFR Lettres et Arts",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "UFR de Lettres & Arts, Master Arts, Lettres, Langues"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "en corps 12 avec un interligne de 1,5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "en corps 12 avec un interligne de 1,5"
+    }
+   },
+   "napomena": "Isti tekst u vodičima MEME, LEJ, RIMES i FLE",
+   "dokumenti": [
+    "https://www.lettres.univ-artois.fr/sites/default/files/2026-09/Guide%202026-2027%20Master%20MEME.pdf",
+    "https://www.lettres.univ-artois.fr/sites/default/files/2026-09/Guide%202026-2027%20Master%20ASSV%202509.pdf"
+   ]
+  },
+  {
+   "id": "fr-universite-de-caen-normandie-ufr-sante",
+   "unos": "fr-universite-de-caen-normandie-ufr-sante-1",
+   "ustanova": "Université de Caen Normandie",
+   "jedinica": "UFR Santé",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Faculté des Sciences Pharmaceutiques, thèse d'exercice"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": [
+      11,
+      12
+     ],
+     "citat": "Taille de police : 11 ou 12 points pour le corps du texte"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Interligne 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 1.5,
+      "dolje": 2,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Marges : 2,5 cm à gauche, 2,5 cm à droite, 1,5 cm en haut et 2 cm en bas"
+    }
+   },
+   "napomena": "Thèse d'exercice",
+   "dokumenti": [
+    "https://ufr-sante.unicaen.fr/wp-content/uploads/sites/29/2026/03/UNICAEN_UFRSante_Charte_these_pharmacie-MAJ-03-02-26-1.pdf"
+   ]
+  },
+  {
+   "id": "fr-universite-de-lille-ufr3s",
+   "unos": "fr-universite-de-lille-ufr3s-1",
+   "ustanova": "Université de Lille",
+   "jedinica": "UFR des sciences de santé et du sport UFR3S",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Département de Pharmacie, thèse d'exercice"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "(Arial de préférence)",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "d’une taille suffisante (12 points en moyenne)",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "L'interligne utilisé pour le texte sera de 1,5 maximum.",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 1.5,
+      "dolje": 2,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Les marges seront de 2,5 cm à droite et à gauche, de 1,5 cm en haut et 2 cm en bas"
+    }
+   },
+   "napomena": "Thèse d'exercice",
+   "dokumenti": [
+    "https://ufr3s.univ-lille.fr/pharmacie/formation-initiale/etudes-pharmaceutiques/theses-et-memoires-dinternat/presentation-de-la-these"
+   ]
+  },
+  {
+   "id": "fr-universite-de-lille-ufr3s",
+   "unos": "fr-universite-de-lille-ufr3s-2",
+   "ustanova": "Université de Lille",
+   "jedinica": "UFR des sciences de santé et du sport UFR3S",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "UFR3S, thèse d'exercice de médecine"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Times New Roman"
+     ],
+     "citat": "Utiliser de préférence la police Arial de taille 12 ou éventuellement Times New Roman",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Utiliser de préférence la police Arial de taille 12 ou éventuellement Times New Roman",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 2,
+     "citat": "Un double interligne est recommandé.",
+     "preporuka": true
+    }
+   },
+   "napomena": "Thèse d'exercice",
+   "dokumenti": [
+    "https://ufr3s.univ-lille.fr/fileufr3s/user_upload/ufr3s-formations/medecine-scolarite/theses/2025-07-11-instructions-theses-exercice-de-medecine.pdf"
+   ]
+  },
+  {
+   "id": "fr-universite-de-montpellier-facmedecine",
+   "unos": "fr-universite-de-montpellier-facmedecine-1",
+   "ustanova": "Université de Montpellier",
+   "jedinica": "Faculté de médecine",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "thèse d'exercice"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": [
+      12,
+      13
+     ],
+     "citat": "d'une taille suffisante : 12 ou 13 points",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "avec un interligne simple qui peut être agrandi",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 2.5,
+      "desno": 2
+     },
+     "citat": "2,5 cm à gauche / 2cm à droite, 2 cm minimum en haut, 2 cm minimum en bas",
+     "preporuka": true
+    }
+   },
+   "napomena": "Thèse d'exercice de médecine",
+   "dokumenti": [
+    "https://facmedecine.umontpellier.fr/wp-content/uploads/2022/07/Guide_redacteur_theses_juin2020_relu-1-1.doc"
+   ]
+  },
+  {
+   "id": "fr-universite-de-montpellier-sve",
+   "unos": "fr-universite-de-montpellier-sve-1",
+   "ustanova": "Université de Montpellier",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Master Soin Humanités Société"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": [
+      12,
+      10
+     ],
+     "citat": "en corps 12 points (ou Geneva en corps 10 points) avec interligne 1,5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "en corps 12 points (ou Geneva en corps 10 points) avec interligne 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Les marges sont de 2,5 cm à gauche et à droite ; de 2 cm en haut et en bas"
+    }
+   },
+   "napomena": "10 pt vrijedi za Geneva; M1 ima ista pravila",
+   "dokumenti": [
+    "https://shsmed.edu.umontpellier.fr/files/2026/12/Fiche-Memoire-M2-2026.pdf"
+   ]
+  },
+  {
+   "id": "fr-universite-de-pau-et-des-pays-de-l-adour-ecole-doctorale-sciences-exactes-et-leur",
+   "unos": "fr-universite-de-pau-et-des-pays-de-l-adour-ecole-doctorale-sciences-exactes-et-leur-1",
+   "ustanova": "Université de Pau et des Pays de l'Adour",
+   "jedinica": "École doctorale Sciences exactes et leurs applications",
+   "vrste": [
+    "doktorski"
+   ],
+   "opseg": {
+    "odsjek": "ED 211"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "choose a legible font size 12",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "use single line spacing",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 1.5,
+      "dolje": 2,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "leave a margin of 2.5 cm on the left and right, 1.5 cm at the top and 2 cm at the bottom",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://ed-sea.univ-pau.fr/en/during-the-thesis/writing-your-thesis.html"
+   ]
+  },
+  {
+   "id": "fr-universite-de-picardie-jules-verne-pharmacie",
+   "unos": "fr-universite-de-picardie-jules-verne-pharmacie-1",
+   "ustanova": "Université de Picardie Jules Verne",
+   "jedinica": "UFR de Pharmacie",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "thèse d'exercice"
+   },
+   "pravila": {
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Le texte doit être justifié et l’interligne de 1,5."
+    }
+   },
+   "napomena": "Thèse d'exercice",
+   "dokumenti": [
+    "https://pharmacie.u-picardie.fr/sites/default/files/media/2024-06/guide-de-presentation-de-la-these-dexercice.pdf"
+   ]
+  },
+  {
+   "id": "fr-universite-de-rennes-medecine",
+   "unos": "fr-universite-de-rennes-medecine-1",
+   "ustanova": "Université de Rennes",
+   "jedinica": "Faculté de médecine et maïeutique",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "thèse d'exercice"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Garamond",
+      "Calibri",
+      "Arial",
+      "Times New Roman"
+     ],
+     "citat": "D’utiliser la police Garamond, Colibri, Arial ou Times New Roman",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 10,
+     "citat": "d’une taille suffisante : jamais inférieur à 10",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "De taper le texte avec un interligne à 1.5",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 1.5,
+      "dolje": 2,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "De laisser une marge de 2,5 cm à gauche et à droite, 1,5cm minimum en haut, 2cm minimum en bas",
+     "preporuka": true
+    }
+   },
+   "napomena": "Thèse d'exercice; u izvoru piše 'Colibri'",
+   "dokumenti": [
+    "https://medecine.univ-rennes.fr/sites/medecine.univ-rennes.fr/files/medias/files/Notice%20pre%CC%81sentation%20the%CC%80se%20MAJ%2005122023.pdf"
+   ]
+  },
+  {
+   "id": "fr-universite-de-strasbourg-faculte-de-chirurgie-dentaire",
+   "unos": "fr-universite-de-strasbourg-faculte-de-chirurgie-dentaire-1",
+   "ustanova": "Université de Strasbourg",
+   "jedinica": "Faculté de Chirurgie Dentaire",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "thèse d'exercice"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "Police = Arial • Taille = 12 • Interlignes = 1,5"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Police = Arial • Taille = 12 • Interlignes = 1,5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Police = Arial • Taille = 12 • Interlignes = 1,5"
+    }
+   },
+   "napomena": "thèse d'exercice",
+   "dokumenti": [
+    "https://chirurgie-dentaire.unistra.fr/websites/dentaire/Documents/Theses/Guide_des_theses_2026-2027.pdf"
+   ]
+  },
+  {
+   "id": "fr-universite-de-strasbourg-faculte-des-langues",
+   "unos": "fr-universite-de-strasbourg-faculte-des-langues-1",
+   "ustanova": "Université de Strasbourg",
+   "jedinica": "Faculté des langues",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Licence LLCER Études hébraïques et juives"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Times New Roman 12pts, double interligne"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Times New Roman 12pts, double interligne"
+    },
+    "prored": {
+     "vrijednost": 2,
+     "citat": "Times New Roman 12pts, double interligne"
+    }
+   },
+   "napomena": "mini-mémoire na kraju licence",
+   "dokumenti": [
+    "https://etudes-hebraiques-et-juives.unistra.fr/formation/licence-langues-litteratures-et-civilisations-etrangeres-et-regionales-parcours-etudes-hebraiques-et-juives/odf-cours-LI37MKFH-16597-PR712/"
+   ]
+  },
+  {
+   "id": "fr-universite-de-toulon-sve",
+   "unos": "fr-universite-de-toulon-sve-1",
+   "ustanova": "Université de Toulon",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski",
+    "seminarski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "La taille standard des caractères est de 12 points avec un interligne",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "de 1,5 facilite la lecture du rapport",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://bu.univ-tln.fr/IMG/pdf/guide_redaction_memoires_utln_2015.pdf"
+   ]
+  },
+  {
+   "id": "fr-universite-de-toulouse-sante",
+   "unos": "fr-universite-de-toulouse-sante-1",
+   "ustanova": "Université de Toulouse",
+   "jedinica": "Faculté de santé",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Chirurgie dentaire, thèse d'exercice"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "d'une taille suffisante : 12 points en moyenne",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "laisser une marge de 3 cm à gauche et 2,5 cm à droite, 2 cm minimum en haut et en bas",
+     "preporuka": true
+    }
+   },
+   "napomena": "thèse d'exercice",
+   "dokumenti": [
+    "https://sante.utoulouse.fr/medias/fichier/notice-soutenance-these-2026-2027_1791358172062?ID_FICHE=1134012&INLINE=FALSE"
+   ]
+  },
+  {
+   "id": "fr-universite-de-toulouse-sante",
+   "unos": "fr-universite-de-toulouse-sante-2",
+   "ustanova": "Université de Toulouse",
+   "jedinica": "Faculté de santé",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "DES de médecine générale"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": [
+      11,
+      12
+     ],
+     "citat": "Police 11 à 12, interligne 1,15- 1,5, marges classiques"
+    }
+   },
+   "dokumenti": [
+    "https://sante.utoulouse.fr/medias/fichier/d-distinguer-les-4-modalite-s-du-me-moire-des-mg-2022-4_1774454547093-pdf?ID_FICHE=1123262&INLINE=FALSE"
+   ]
+  },
+  {
+   "id": "fr-universite-de-toulouse-sve",
+   "unos": "fr-universite-de-toulouse-sve-1",
+   "ustanova": "Université de Toulouse",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Santé, thèses d'exercice"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "d'une taille suffisante : 12 points en moyenne",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 1.5,
+      "dolje": 2,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "laisser une marge de 2,5 cm à gauche et à droite, 1,5 cm minimum en haut, 2 cm minimum en bas",
+     "preporuka": true
+    }
+   },
+   "napomena": "thèse d'exercice",
+   "dokumenti": [
+    "https://bibliotheques.utoulouse.fr/medias/fichier/guide-presentation-these-bu-sante_1715004060006-pdf"
+   ]
+  },
+  {
+   "id": "fr-universite-de-tours-med",
+   "unos": "fr-universite-de-tours-med-1",
+   "ustanova": "Université de Tours",
+   "jedinica": "Faculté de médecine - Bienvenue à la Faculté de Médecine",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "d'une taille suffisante : 12 points en moyenne",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "taper le texte avec un interligne simple qui peut être agrandi",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 1.5,
+      "dolje": 2,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "laisser une marge de 2,5 cm à gauche et à droite, 1,5 cm minimum en haut, 2 cm minimum en bas",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://med.univ-tours.fr/medias/fichier/guide-pour-la-redaction-et-la-presentation-des-theses-mesri-2007_1780315713100-pdf?ID_FICHE=603044&INLINE=FALSE"
+   ]
+  },
+  {
+   "id": "fr-universite-de-tours-ufr-lettres-et-langues",
+   "unos": "fr-universite-de-tours-ufr-lettres-et-langues-1",
+   "ustanova": "Université de Tours",
+   "jedinica": "UFR Lettres et Langues",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Département de LEA, Master 2 LCI"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "police (Times New Roman 12), interligne 1,5"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "police (Times New Roman 12), interligne 1,5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "police (Times New Roman 12), interligne 1,5"
+    }
+   },
+   "dokumenti": [
+    "https://lettres.univ-tours.fr/medias/fichier/guide-de-redaction-memoire-de-m2_1546518753042-pdf?ID_FICHE=31273&INLINE=FALSE"
+   ]
+  },
+  {
+   "id": "fr-universite-de-versailles-saint-quentin-en-yvelines-sante",
+   "unos": "fr-universite-de-versailles-saint-quentin-en-yvelines-sante-1",
+   "ustanova": "Université de Versailles Saint-Quentin-en-Yvelines",
+   "jedinica": "UFR Simone Veil - santé",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "thèse d'exercice de médecine"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Calibri"
+     ],
+     "citat": "Utiliser une police lisible sans empâtement (Arial ou Calibri)"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Taper en police de taille 12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Taper le texte en interligne 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 1.5,
+      "dolje": 2,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "2,5 cm à gauche et à droite ; 1,5 cm minimum en haut et 2 cm minimum en bas",
+     "preporuka": true
+    }
+   },
+   "napomena": "thèse d'exercice",
+   "dokumenti": [
+    "https://www.sante.uvsq.fr/medias/fichier/guide-des-theses-ufr-simone-veil-sante-juillet-2026_1790158563462-pdf?ID_FICHE=288070&INLINE=FALSE"
+   ]
+  },
+  {
+   "id": "fr-universite-gustave-eiffel-sve",
+   "unos": "fr-universite-gustave-eiffel-sve-1",
+   "ustanova": "Université Gustave Eiffel",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "d'une taille suffisante : 12 points en moyenne",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "taper le texte avec un interligne simple qui peut être agrandi",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 1.5,
+      "dolje": 2,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "laisser une marge de 2,5 cm à gauche et à droite, 1,5 cm minimum en haut, 2 cm minimum en bas",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.univ-gustave-eiffel.fr/fileadmin/redaction/2_recherche-expertise/2.4_politique-doctorale/ED-VTT/SOUTENANCE/PROCEDURE/UGE_guide-redaction-these-1.pdf"
+   ]
+  },
+  {
+   "id": "fr-universite-lumiere-lyon-2-ufr-lesla",
+   "unos": "fr-universite-lumiere-lyon-2-ufr-lesla-1",
+   "ustanova": "Université Lumière Lyon 2",
+   "jedinica": "UFR LESLA",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Département des Arts de la scène, de l'Image et de l'Écran, Master Arts de la scène et du spectacle vivant"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Le mémoire sera présenté dans une police Times New Roman"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "en taille de caractère 12, interligne 1,5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "en taille de caractère 12, interligne 1,5"
+    }
+   },
+   "dokumenti": [
+    "https://lesla.univ-lyon2.fr/medias/fichier/guide-me-thodologique-me-moire-master-scene-2023-2026_1761659625109-pdf"
+   ]
+  },
+  {
+   "id": "fr-universite-lumiere-lyon-2-ufr-lesla",
+   "unos": "fr-universite-lumiere-lyon-2-ufr-lesla-2",
+   "ustanova": "Université Lumière Lyon 2",
+   "jedinica": "UFR LESLA",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Département Arts de la Scène, de l'Image et de l'Écran, Master Cinéma et Audiovisuel"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "en taille de caractère 12, interligne 1,5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "en taille de caractère 12, interligne 1,5"
+    }
+   },
+   "dokumenti": [
+    "https://lesla.univ-lyon2.fr/medias/fichier/guide-du-memoire-de-recherche-en-master-cinema-et-audiovisuel-2022-2026_1779867950801-pdf"
+   ]
+  },
+  {
+   "id": "fr-universite-marie-et-louis-pasteur-sve",
+   "unos": "fr-universite-marie-et-louis-pasteur-sve-1",
+   "ustanova": "Université Marie et Louis Pasteur",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "BU Santé, mémoires de santé"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Taille de la police : 12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Interligne de 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Laissez une marge de 2,5 cm de chaque côté"
+    }
+   },
+   "dokumenti": [
+    "https://bu.umlp.fr/wp-content/uploads/2023/12/Guide-de-redaction-des-memoires.pdf"
+   ]
+  },
+  {
+   "id": "fr-universite-paris-1-pantheon-sorbonne-ecole-doctorale-de-geographie",
+   "unos": "fr-universite-paris-1-pantheon-sorbonne-ecole-doctorale-de-geographie-1",
+   "ustanova": "Université Paris 1 Panthéon-Sorbonne",
+   "jedinica": "École doctorale de géographie",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "d'une taille suffisante : 12 points en moyenne",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "taper le texte avec un interligne simple qui peut être agrandi",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 1.5,
+      "dolje": 2,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "laisser une marge de 2,5 cm à gauche et à droite, 1,5 cm minimum en haut, 2 cm minimum en bas",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://ed-geographie.pantheonsorbonne.fr/sites/default/files/2022-09/guide_redaction_these_0.pdf"
+   ]
+  },
+  {
+   "id": "fr-universite-paris-nanterre-sve",
+   "unos": "fr-universite-paris-nanterre-sve-1",
+   "ustanova": "Université Paris Nanterre",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "écrire suffisamment gros (12 points en moyenne)",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "utiliser un interligne d’1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "laisser des marges de minimum 2,5 cm de tous les côtés",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://bu.parisnanterre.fr/medias/fichier/20171214-guide-redaction-theses-upn_1561038082094-pdf?INLINE=FALSE"
+   ]
+  },
+  {
+   "id": "fr-universite-sorbonne-nouvelle-sve",
+   "unos": "fr-universite-sorbonne-nouvelle-sve-1",
+   "ustanova": "Université Sorbonne Nouvelle",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "margine": {
+     "vrijednost": {
+      "gore": 1.5,
+      "dolje": 2,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Marge de gauche et droite : 2,5 cm Marge du haut : 1,5 cm minimum Marge du bas : 2 cm minimum",
+     "preporuka": true
+    }
+   },
+   "napomena": "predložak teze",
+   "dokumenti": [
+    "https://www.dbu.univ-paris3.fr/images/DBU/Depot_these/modele6.pdf"
+   ]
+  },
+  {
+   "id": "fr-american-university-of-paris-sve",
+   "unos": "fr-american-university-of-paris-sve-2",
+   "ustanova": "American University of Paris",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Use Times New Roman 12-point as the default font type and size"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Use Times New Roman 12-point as the default font type and size"
+    },
+    "prored": {
+     "vrijednost": 2,
+     "citat": "The thesis should be double-spaced except for quotations longer than four lines"
+    }
+   },
+   "napomena": "Lijeva margina dana kao raspon, margine izostavljene",
+   "dokumenti": [
+    "https://www.aup.edu/sites/default/files/documents/policy/pdf/AA044EN%20-%20Master%27s%20Thesis%20Presentation%20Standards.pdf"
+   ]
+  },
+  {
+   "id": "fr-nantes-universite-ufr-lettres-et-langages",
+   "unos": "fr-nantes-universite-ufr-lettres-et-langages-1",
+   "ustanova": "Nantes Université",
+   "jedinica": "UFR Lettres et langages",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Master Sciences de l'éducation"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "Texte en mode normal : arial 12 pt, justifié, interligne 1,5 ligne"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Texte en mode normal : arial 12 pt, justifié, interligne 1,5 ligne"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Texte en mode normal : arial 12 pt, justifié, interligne 1,5 ligne"
+    }
+   },
+   "napomena": "Predložak; web stranica istog mastera navodi Times New Roman",
+   "dokumenti": [
+    "https://lettreslangages.univ-nantes.fr/medias/fichier/feuille-de-style-memoire-2026-cvg_1783605701381?ID_FICHE=1840901&INLINE=FALSE"
+   ]
+  },
+  {
+   "id": "fr-nantes-universite-ufr-lettres-et-langages",
+   "unos": "fr-nantes-universite-ufr-lettres-et-langages-2",
+   "ustanova": "Nantes Université",
+   "jedinica": "UFR Lettres et langages",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Master SEF"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Police : Times New Roman (taille 12)"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Police : Times New Roman (taille 12)"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Interligne 1,5 ; marges 2,5 cm"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Interligne 1,5 ; marges 2,5 cm"
+    }
+   },
+   "napomena": "Predložak istog mastera navodi Arial",
+   "dokumenti": [
+    "https://lettreslangages.univ-nantes.fr/fr/infos-pratiques-master-sef"
+   ]
+  },
+  {
+   "id": "fr-nimes-universite-sve",
+   "unos": "fr-nimes-universite-sve-1",
+   "ustanova": "Nîmes Université",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "opseg": {
+    "odsjek": "Collège Doctoral LR"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Choisir une typographie lisible de taille 12",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "Définir un interlignage simple, qui permette la prise de note du jury",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 1.5,
+      "dolje": 2,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Laisser une marge de 2.5 cm à gauche et à droite, de 1.5 cm en haut et de 2 cm en bas",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://ed583.unimes.fr/files/2024/09/Consignes-pour-lutilisation-de-la-page-de-couverture.pdf"
+   ]
+  },
+  {
+   "id": "fr-universite-catholique-de-l-ouest-sve",
+   "unos": "fr-universite-catholique-de-l-ouest-sve-3",
+   "ustanova": "Université catholique de l'ouest",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Pour info : Interligne : 1.5"
+    }
+   },
+   "napomena": "Opći predložak knjižnice",
+   "dokumenti": [
+    "https://angers-bu.uco.fr/sites/default/files/documents/feuille_de_style_memoire_maj_2025_2.docx"
+   ]
+  },
+  {
+   "id": "fr-universite-catholique-de-lyon-faculte-de-theologie",
+   "unos": "fr-universite-catholique-de-lyon-faculte-de-theologie-1",
+   "ustanova": "Université catholique de lyon",
+   "jedinica": "Faculté de Théologie",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Le corps du texte est composé en police Times new roman corps 12, en interligne 1,5."
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Le corps du texte est composé en police Times new roman corps 12, en interligne 1,5."
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Le corps du texte est composé en police Times new roman corps 12, en interligne 1,5."
+    }
+   },
+   "dokumenti": [
+    "https://www.ucly.fr/wp-content/uploads/2023/10/reglement-du-cycle-detudes-doctorales.pdf"
+   ]
+  },
+  {
+   "id": "fr-universite-catholique-de-lyon-faculte-de-philosophie",
+   "unos": "fr-universite-catholique-de-lyon-faculte-de-philosophie-1",
+   "ustanova": "Université catholique de lyon",
+   "jedinica": "Faculté de Philosophie",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Le corps du texte est composé en police Times new roman corps 12, en interligne 1,5."
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Le corps du texte est composé en police Times new roman corps 12, en interligne 1,5."
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Le corps du texte est composé en police Times new roman corps 12, en interligne 1,5."
+    }
+   },
+   "dokumenti": [
+    "https://www.ucly.fr/wp-content/uploads/2023/10/reglement-du-cycle-detudes-doctorales-de-la-faculte-de-philosophie-2021.pdf"
+   ]
+  },
+  {
+   "id": "fr-universite-cote-d-azur-ifmk",
+   "unos": "fr-universite-cote-d-azur-ifmk-1",
+   "ustanova": "Université Côte d'Azur",
+   "jedinica": "Faculté de Médecine",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Calibri",
+      "Times New Roman"
+     ],
+     "citat": "Arial 11, Calibri 11 ou Times New Roman 12."
+    },
+    "velicina": {
+     "vrijednost": [
+      11,
+      12
+     ],
+     "citat": "Arial 11, Calibri 11 ou Times New Roman 12."
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Interligne 1,5."
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Marges droite, gauche, haute et basse : 2,5 cm minimum.",
+     "preporuka": true
+    }
+   },
+   "napomena": "Thèse d'exercice (medicina)",
+   "dokumenti": [
+    "https://medecine.univ-cotedazur.fr/medias/fichier/charte-the-se-vote-e-conseil-de-gestion-nov-26_1796895512703-pdf"
+   ]
+  },
+  {
+   "id": "fr-universite-d-artois-sve",
+   "unos": "fr-universite-d-artois-sve-1",
+   "ustanova": "Université d'Artois",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "taille suffisante : 12 points en moyenne",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "taper le texte avec un interligne simple ; il peut être agrandi",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 1.5,
+      "dolje": 2,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "laisser une marge de 2,5 cm à gauche et à droite, 1,5 cm minimum en haut, 2 cm minimum en bas",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.univ-artois.fr/sites/default/files/2019-09/guidederedactiondelathese_0.doc"
+   ]
+  },
+  {
+   "id": "fr-universite-de-caen-normandie-ufr-hss",
+   "unos": "fr-universite-de-caen-normandie-ufr-hss-1",
+   "ustanova": "Université de Caen Normandie",
+   "jedinica": "UFR HSS",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Master Sciences du langage"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times"
+     ],
+     "citat": "(police Times 12 ; interligne 1,5)"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "(police Times 12 ; interligne 1,5)"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "(police Times 12 ; interligne 1,5)"
+    }
+   },
+   "dokumenti": [
+    "https://ufr-hss.unicaen.fr/wp-content/uploads/sites/32/2024/05/Guide-etudes-M-sciences-langage-linguistique-et-FLE.pdf"
+   ]
+  },
+  {
+   "id": "fr-universite-de-caen-normandie-ufr-des-lve",
+   "unos": "fr-universite-de-caen-normandie-ufr-des-lve-1",
+   "ustanova": "Université de Caen Normandie",
+   "jedinica": "UFR des LVE",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Master LLCER-PEC"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Police de caractères : Times New Roman 12"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Police de caractères : Times New Roman 12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Interligne : 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Taille des marges : 2,5 cm"
+    }
+   },
+   "dokumenti": [
+    "https://ufr-lve.unicaen.fr/wp-content/uploads/sites/41/2025/11/Master-LLCER-PEC-Normes-de-presentation-du-projet-de-memoire-PPP.pdf"
+   ]
+  },
+  {
+   "id": "fr-universite-de-lille-ecole-doctorale-sciences-de-l-homme-et-d",
+   "unos": "fr-universite-de-lille-ecole-doctorale-sciences-de-l-homme-et-d-1",
+   "ustanova": "Université de Lille",
+   "jedinica": "École doctorale Sciences de l'Homme et de la Société",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "choisir un caractère de bonne lisibilité d'une taille suffisante : 12 points en moyenne",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "taper le texte avec un interligne simple qui peut être agrandi",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 1.5,
+      "dolje": 2,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "laisser une marge de 2,5 cm à gauche et à droite, 1,5 cm minimum en haut, 2 cm minimum en bas",
+     "preporuka": true
+    }
+   },
+   "napomena": "Ministarski vodič iz 2007. na stranici doktorske škole",
+   "dokumenti": [
+    "https://egshs.univ-lille.fr/fileadmin/user_upload/edshs/Documents/GuidePresentationTheses.pdf"
+   ]
+  },
+  {
+   "id": "fr-universite-de-lorraine-ufr-arts",
+   "unos": "fr-universite-de-lorraine-ufr-arts-1",
+   "ustanova": "Université de Lorraine",
+   "jedinica": "UFR Arts",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Lettres et Langues (Nancy), Master Langues et Sociétés, parcours Mondes Anglophones"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "en police de type Times New Roman 12, interligne 1,5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "en police de type Times New Roman 12, interligne 1,5"
+    }
+   },
+   "dokumenti": [
+    "https://all-nancy.univ-lorraine.fr/sites/default/files/users/user491/Guide-erudi-master-monde-anglophones_26-27.pdf"
+   ]
+  },
+  {
+   "id": "fr-universite-de-lorraine-sve",
+   "unos": "fr-universite-de-lorraine-sve-1",
+   "ustanova": "Université de Lorraine",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Master Sciences du langage, LInguistique et Didactique des DIscours en Santé (LIDDIS)"
+   },
+   "pravila": {
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "mémoire d’une centaine de pages (interligne 1,5)"
+    }
+   },
+   "dokumenti": [
+    "https://shs-metz.univ-lorraine.fr/wp-content/uploads/2025/09/guide_master_sdl_metz_2025-2026.pdf"
+   ]
+  },
+  {
+   "id": "fr-universite-de-lorraine-ufr-arts",
+   "unos": "fr-universite-de-lorraine-ufr-arts-2",
+   "ustanova": "Université de Lorraine",
+   "jedinica": "UFR Arts",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Lettres et Langues (Metz), Département Arts, Master Arts"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Caractères d’imprimerie (ex.) : Corps du texte : Times New Roman, 12, interligne 1,5.",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Caractères d’imprimerie (ex.) : Corps du texte : Times New Roman, 12, interligne 1,5.",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://all-metz.univ-lorraine.fr/sites/default/files/2024-09/24-25%20Guide%20Master%20Arts.pdf"
+   ]
+  },
+  {
+   "id": "fr-universite-de-reims-champagne-ardenne-ufr-de-pharmacie",
+   "unos": "fr-universite-de-reims-champagne-ardenne-ufr-de-pharmacie-1",
+   "ustanova": "Université de Reims Champagne-Ardenne",
+   "jedinica": "UFR de Pharmacie",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Arial"
+     ],
+     "citat": "police ′′Times New Roman′′ ou ′′Arial′′, taille 12"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "police ′′Times New Roman′′ ou ′′Arial′′, taille 12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Le texte imprimé doit être présentée en interligne un et demi"
+    }
+   },
+   "napomena": "Thèse d’exercice",
+   "dokumenti": [
+    "https://www.univ-reims.fr/ufrpharmacie/media-files/69871/guide-des-theses-2025-2026.pdf"
+   ]
+  },
+  {
+   "id": "fr-universite-de-reims-champagne-ardenne-ufr-d-odontologie",
+   "unos": "fr-universite-de-reims-champagne-ardenne-ufr-d-odontologie-1",
+   "ustanova": "Université de Reims Champagne-Ardenne",
+   "jedinica": "UFR d'Odontologie",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Calibri"
+     ],
+     "citat": "Caractère de police : Times new Roman, Calibri"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "le texte principal doit être écrit en taille 12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Interligne : 1.5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3.5,
+      "dolje": 2.5,
+      "lijevo": 4,
+      "desno": 1
+     },
+     "citat": "Marges : Haut : 3,5 cm ; Bas : 2,5 cm ; Gauche : 4 cm ; Droite : 1 cm",
+     "preporuka": true
+    }
+   },
+   "napomena": "Thèse d’exercice",
+   "dokumenti": [
+    "https://www.univ-reims.fr/ufrodontologie/media-files/53387/guide-redactionnel-these-exercice-chirurgie-dentaire.docx"
+   ]
+  },
+  {
+   "id": "fr-universite-de-reims-champagne-ardenne-ufr-de-medecine",
+   "unos": "fr-universite-de-reims-champagne-ardenne-ufr-de-medecine-1",
+   "ustanova": "Université de Reims Champagne-Ardenne",
+   "jedinica": "UFR de Médecine",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Courier",
+      "Arial"
+     ],
+     "citat": "Police : Times New Roman / Courrier/ ou Arial, taille 12."
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Police : Times New Roman / Courrier/ ou Arial, taille 12."
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Interligne 1,5 ● Police"
+    }
+   },
+   "napomena": "Thèse d’exercice",
+   "dokumenti": [
+    "https://www.univ-reims.fr/ufrmedecine/media-files/58159/guide-these-maj-07-24.pdf"
+   ]
+  },
+  {
+   "id": "fr-universite-de-reims-champagne-ardenne-sve",
+   "unos": "fr-universite-de-reims-champagne-ardenne-sve-1",
+   "ustanova": "Université de Reims Champagne-Ardenne",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "dans le corps du texte : 1.5"
+    }
+   },
+   "napomena": "Predložak sveučilišne knjižnice za mémoire",
+   "dokumenti": [
+    "https://www.univ-reims.fr/bu/media-files/5598/presentation_memoire_mars2017.docx"
+   ]
+  },
+  {
+   "id": "fr-universite-de-strasbourg-sve",
+   "unos": "fr-universite-de-strasbourg-sve-1",
+   "ustanova": "Université de Strasbourg",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Master Urbanisme et Aménagement, parcours AUDT"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": [
+      11,
+      12
+     ],
+     "citat": "Marges de 2,5 cm, police au choix de taille 11 ou 12, interligne 1,5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Marges de 2,5 cm, police au choix de taille 11 ou 12, interligne 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Marges de 2,5 cm, police au choix de taille 11 ou 12, interligne 1,5"
+    }
+   },
+   "dokumenti": [
+    "https://geographie.unistra.fr/websites/geographie/Alexis/Livret_Guide_M2_UA_26_27.pdf"
+   ]
+  },
+  {
+   "id": "fr-universite-de-strasbourg-faculte-des-sciences-sociales",
+   "unos": "fr-universite-de-strasbourg-faculte-des-sciences-sociales-1",
+   "ustanova": "Université de Strasbourg",
+   "jedinica": "Faculté des Sciences Sociales",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Institut de sociologie, Master INEDITE"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Garamond"
+     ],
+     "citat": "Texte dans une police dite « à empattement » (TimesNewRoman ou Garamond), au corps 12"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "police de caractère du texte principal en corps 12, marges 3 cm (haut, bas, droite, gauche)"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Le mémoire est dactylographié à intervalle 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "marges 3 cm (haut, bas, droite, gauche)"
+    }
+   },
+   "dokumenti": [
+    "https://sciences-sociales.unistra.fr/websites/sciences-sociales/1-formation/Master/INEDITE/Consignes_redaction_memoire_Master_INEDITE.pdf"
+   ]
+  },
+  {
+   "id": "fr-universite-de-tours-pharma",
+   "unos": "fr-universite-de-tours-pharma-1",
+   "ustanova": "Université de Tours",
+   "jedinica": "Faculté de pharmacie - Accueil - Faculté de Pharmacie",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "UFR de Pharmacie"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Habituellement, la police de caractère est « 12 », l’interligne est « 1,0 »",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "Habituellement, la police de caractère est « 12 », l’interligne est « 1,0 »",
+     "preporuka": true
+    }
+   },
+   "napomena": "Thèse d’exercice",
+   "dokumenti": [
+    "https://pharma.univ-tours.fr/medias/fichier/guide-de-prepa-a-la-these-maj-novembre-2026_1794317991805-pdf?ID_FICHE=418177&INLINE=FALSE"
+   ]
+  },
+  {
+   "id": "fr-universite-du-littoral-cote-d-opale-sve",
+   "unos": "fr-universite-du-littoral-cote-d-opale-sve-1",
+   "ustanova": "Université du littoral côte d'opale",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Département Économie Gestion, Master Management et Commerce International, M2 International Trade & B2B Marketing"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Police standard 12pt, interligne 1,5, marges 2 cm de chaque côté."
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Police standard 12pt, interligne 1,5, marges 2 cm de chaque côté."
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 2,
+      "desno": 2
+     },
+     "citat": "Police standard 12pt, interligne 1,5, marges 2 cm de chaque côté."
+    }
+   },
+   "dokumenti": [
+    "https://www.univ-littoral.fr/wp-content/uploads/2026/11/Guide_m2_ITM.pdf"
+   ]
+  },
+  {
+   "id": "fr-universite-du-littoral-cote-d-opale-sve",
+   "unos": "fr-universite-du-littoral-cote-d-opale-sve-2",
+   "ustanova": "Université du littoral côte d'opale",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Département Économie Gestion, Master Management et Commerce International, M1 International Trade & B2B Marketing"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Police standard 12pt, interligne 1,5, marges 2 cm de chaque côté."
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Police standard 12pt, interligne 1,5, marges 2 cm de chaque côté."
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 2,
+      "desno": 2
+     },
+     "citat": "Police standard 12pt, interligne 1,5, marges 2 cm de chaque côté."
+    }
+   },
+   "dokumenti": [
+    "https://www.univ-littoral.fr/wp-content/uploads/2026/11/Guide_m1_ITM.pdf"
+   ]
+  },
+  {
+   "id": "fr-universite-paris-est-creteil-faculte-de-sciences-economiques-et-de-ge",
+   "unos": "fr-universite-paris-est-creteil-faculte-de-sciences-economiques-et-de-ge-1",
+   "ustanova": "Université Paris-Est Créteil",
+   "jedinica": "Faculté de sciences économiques et de gestion",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Licence 3 Économie et Management de la Santé"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 10,
+     "citat": "utilisez une police de caractères classique (Arial, Times New Roman) et de taille 10."
+    }
+   },
+   "dokumenti": [
+    "https://fseg.u-pec.fr/medias/fichier/livret-de-formation-licence-3-parcours-ems-26-27_1787903182480-pdf"
+   ]
+  },
+  {
+   "id": "fr-universite-toulouse-jean-jaures-ufr-lettres",
+   "unos": "fr-universite-toulouse-jean-jaures-ufr-lettres-1",
+   "ustanova": "Université Toulouse - Jean Jaurès",
+   "jedinica": "UFR Lettres",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Philosophie, Musique, Arts du spectacle et Communication, Département de philosophie, Master"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "police Times New Roman ; taille 12 pour le texte principal, 10 pour les notes de bas de page ; interligne 1,5 pour le texte principal"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "police Times New Roman ; taille 12 pour le texte principal, 10 pour les notes de bas de page ; interligne 1,5 pour le texte principal"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "police Times New Roman ; taille 12 pour le texte principal, 10 pour les notes de bas de page ; interligne 1,5 pour le texte principal"
+    }
+   },
+   "dokumenti": [
+    "https://philosophie.univ-tlse2.fr/medias/fichier/livret-de-l-e-tudiant-e-master-pcp-2026-2027_1788858844474-pdf"
+   ]
+  },
+  {
+   "id": "fr-universite-toulouse-jean-jaures-sve",
+   "unos": "fr-universite-toulouse-jean-jaures-sve-1",
+   "ustanova": "Université Toulouse - Jean Jaurès",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Département Lettres modernes, cinéma et occitan, Master"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Taille de la police de caractère : corps 12.",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "il est recommandé de sélectionner l’interligne 1,5.",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 1.5,
+      "dolje": 2,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Marge gauche et droite : 2,5 cm minimum. Important pour la reliure (voir infra la rubrique « Présentation matérielle du mémoire »). − Marge haut : 1,5 minimum. − Marge bas : 2 cm minimum.",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://lettres-modernes-cinema-occitan.univ-tlse2.fr/medias/fichier/consignes-de-mise-en-forme-du-memoire-de-master-version-mise-a-jour-30-08-2022_1661936143777-pdf?ID_FICHE=155502&INLINE=FALSE"
+   ]
+  }
+ ]
+}

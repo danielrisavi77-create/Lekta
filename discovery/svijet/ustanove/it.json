@@ -351,6 +351,12 @@
      "id": "it-universita-degli-studi-di-cagliari-web",
      "naziv": "Dipartimento di Fisica",
      "web": "https://web.unica.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-cagliari-dipartimento-di-scienze-politiche-e-soci",
+     "naziv": "Dipartimento di Scienze Politiche e Sociali",
+     "web": "https://www.unica.it/",
+     "izDokumenta": true
     }
    ]
   },
@@ -1928,6 +1934,12 @@
      "id": "it-universita-degli-studi-di-siena-www3",
      "naziv": "Dipartimento Filologia e critica delle letterature antiche e moderne",
      "web": "https://www3.unisi.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-siena-dipartimento-di-scienze-della-formazione",
+     "naziv": "Dipartimento di Scienze della formazione, scienze umane e della comunicazione interculturale",
+     "web": "https://www.unisi.it/",
+     "izDokumenta": true
     }
    ]
   },
@@ -1976,6 +1988,18 @@
      "id": "it-universita-degli-studi-di-foggia-sve",
      "naziv": "Università degli Studi di Foggia",
      "web": "https://www.unifg.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-foggia-dipartimento-di-studi-umanistici",
+     "naziv": "Dipartimento di Studi Umanistici",
+     "web": "https://www.unifg.it/",
+     "izDokumenta": true
+    },
+    {
+     "id": "it-universita-degli-studi-di-foggia-dipartimento-di-giurisprudenza",
+     "naziv": "Dipartimento di Giurisprudenza",
+     "web": "https://www.unifg.it/",
+     "izDokumenta": true
     }
    ]
   },
@@ -2772,6 +2796,12 @@
      "id": "it-libera-universita-maria-ss-assunta-sve",
      "naziv": "Libera Università Maria SS. Assunta",
      "web": "https://lumsa.it/"
+    },
+    {
+     "id": "it-libera-universita-maria-ss-assunta-dipartimento-di-scienze-umane",
+     "naziv": "Dipartimento di Scienze umane",
+     "web": "https://lumsa.it/",
+     "izDokumenta": true
     }
    ]
   },
@@ -2825,6 +2855,18 @@
      "id": "it-pontificia-universita-della-santa-croce-en",
      "naziv": "Facoltà di Diritto Canonico",
      "web": "https://en.pusc.it/"
+    },
+    {
+     "id": "it-pontificia-universita-della-santa-croce-facolta-di-teologia",
+     "naziv": "Facoltà di Teologia",
+     "web": "https://www.pusc.it/",
+     "izDokumenta": true
+    },
+    {
+     "id": "it-pontificia-universita-della-santa-croce-facolta-di-filosofia",
+     "naziv": "Facoltà di Filosofia",
+     "web": "https://www.pusc.it/",
+     "izDokumenta": true
     }
    ]
   },
@@ -3050,6 +3092,36 @@
      "id": "it-universita-degli-studi-di-bergamo-sdm",
      "naziv": "SdM: Scuola di Alta Formazione – UniBg",
      "web": "https://sdm.unibg.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-bergamo-dipartimento-di-scienze-umane-e-sociali",
+     "naziv": "Dipartimento di Scienze umane e sociali",
+     "web": "https://www.unibg.it/",
+     "izDokumenta": true
+    },
+    {
+     "id": "it-universita-degli-studi-di-bergamo-dipartimento-di-scienze-aziendali",
+     "naziv": "Dipartimento di Scienze Aziendali",
+     "web": "https://www.unibg.it/",
+     "izDokumenta": true
+    },
+    {
+     "id": "it-universita-degli-studi-di-bergamo-dipartimento-di-scienze-economiche",
+     "naziv": "Dipartimento di Scienze Economiche",
+     "web": "https://www.unibg.it/",
+     "izDokumenta": true
+    },
+    {
+     "id": "it-universita-degli-studi-di-bergamo-dipartimento-di-scienze-economiche-laure",
+     "naziv": "Dipartimento di Scienze Economiche, lauree triennali",
+     "web": "https://www.unibg.it/",
+     "izDokumenta": true
+    },
+    {
+     "id": "it-universita-degli-studi-di-bergamo-dipartimento-di-scienze-aziendali-lauree",
+     "naziv": "Dipartimento di Scienze Aziendali, lauree triennali",
+     "web": "https://www.unibg.it/",
+     "izDokumenta": true
     }
    ]
   },
@@ -3307,6 +3379,12 @@
      "id": "it-universita-della-valle-d-aosta-sve",
      "naziv": "Università della Valle d'Aosta",
      "web": "https://www.univda.it/"
+    },
+    {
+     "id": "it-universita-della-valle-d-aosta-dipartimento-di-scienze-economiche-e-pol",
+     "naziv": "Dipartimento di Scienze Economiche e Politiche",
+     "web": "https://www.univda.it/",
+     "izDokumenta": true
     }
    ]
   },
@@ -4022,6 +4100,12 @@
      "id": "it-universita-lum-giuseppe-degennaro-management",
      "naziv": "Lum School of Management",
      "web": "https://management.lum.it/"
+    },
+    {
+     "id": "it-universita-lum-giuseppe-degennaro-dipartimento-di-scienze-giuridiche-e-del",
+     "naziv": "Dipartimento di Scienze Giuridiche e dell’Impresa",
+     "web": "https://www.lum.it/",
+     "izDokumenta": true
     }
    ]
   },
@@ -4226,6 +4310,18 @@
      "id": "it-universita-degli-studi-della-tuscia-sve",
      "naziv": "Università degli Studi della Tuscia",
      "web": "https://www.unitus.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-della-tuscia-dipartimento-di-scienze-giuridiche-socia",
+     "naziv": "Dipartimento di Scienze Giuridiche, Sociali e Pedagogiche",
+     "web": "https://www.unitus.it/",
+     "izDokumenta": true
+    },
+    {
+     "id": "it-universita-degli-studi-della-tuscia-dipartimento-di-studi-linguistico-letter",
+     "naziv": "Dipartimento di Studi Linguistico-Letterari, Storico-Filosofici e Giuridici",
+     "web": "https://www.unitus.it/",
+     "izDokumenta": true
     }
    ]
   },
@@ -4288,6 +4384,12 @@
      "id": "it-pontificia-universita-san-tommaso-d-aquino-sve",
      "naziv": "Pontificia Università San Tommaso d'Aquino",
      "web": "https://angelicum.it/"
+    },
+    {
+     "id": "it-pontificia-universita-san-tommaso-d-aquino-facolta-di-diritto-canonico",
+     "naziv": "Facoltà di Diritto Canonico",
+     "web": "https://angelicum.it/",
+     "izDokumenta": true
     }
    ]
   },
@@ -5202,6 +5304,12 @@
      "id": "it-universita-degli-studi-di-napoli-federico-ii-sve",
      "naziv": "Università degli Studi di Napoli Federico II",
      "web": "https://www.unina.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-napoli-federico-ii-dipartimento-di-scienze-della-terra-dell",
+     "naziv": "Dipartimento di Scienze della Terra, dell'Ambiente e delle Risorse",
+     "web": "https://www.unina.it/",
+     "izDokumenta": true
     }
    ]
   },
@@ -5560,6 +5668,12 @@
      "id": "it-universita-per-stranieri-di-siena-sve",
      "naziv": "Università per stranieri di Siena",
      "web": "https://www.unistrasi.it/"
+    },
+    {
+     "id": "it-universita-per-stranieri-di-siena-dipartimento-di-studi-umanistici",
+     "naziv": "Dipartimento di Studi Umanistici",
+     "web": "https://www.unistrasi.it/",
+     "izDokumenta": true
     }
    ]
   },

@@ -196,6 +196,12 @@
      "id": "fr-universite-paris-1-pantheon-sorbonne-philosophie",
      "naziv": "UFR de Philosophie",
      "web": "https://philosophie.pantheonsorbonne.fr/"
+    },
+    {
+     "id": "fr-universite-paris-1-pantheon-sorbonne-ecole-doctorale-de-geographie",
+     "naziv": "École doctorale de géographie",
+     "web": "https://www.pantheonsorbonne.fr/",
+     "izDokumenta": true
     }
    ]
   },
@@ -849,6 +855,24 @@
      "id": "fr-universite-de-strasbourg-sve",
      "naziv": "Université de Strasbourg",
      "web": "https://www.unistra.fr/"
+    },
+    {
+     "id": "fr-universite-de-strasbourg-faculte-de-chirurgie-dentaire",
+     "naziv": "Faculté de Chirurgie Dentaire",
+     "web": "https://www.unistra.fr/",
+     "izDokumenta": true
+    },
+    {
+     "id": "fr-universite-de-strasbourg-faculte-des-langues",
+     "naziv": "Faculté des langues",
+     "web": "https://www.unistra.fr/",
+     "izDokumenta": true
+    },
+    {
+     "id": "fr-universite-de-strasbourg-faculte-des-sciences-sociales",
+     "naziv": "Faculté des Sciences Sociales",
+     "web": "https://www.unistra.fr/",
+     "izDokumenta": true
     }
    ]
   },
@@ -1029,6 +1053,24 @@
      "id": "fr-universite-de-reims-champagne-ardenne-mediacenter",
      "naziv": "UFR Sciences Exactes et Naturelles",
      "web": "https://mediacenter.univ-reims.fr/"
+    },
+    {
+     "id": "fr-universite-de-reims-champagne-ardenne-ufr-de-pharmacie",
+     "naziv": "UFR de Pharmacie",
+     "web": "https://www.univ-reims.fr/",
+     "izDokumenta": true
+    },
+    {
+     "id": "fr-universite-de-reims-champagne-ardenne-ufr-d-odontologie",
+     "naziv": "UFR d'Odontologie",
+     "web": "https://www.univ-reims.fr/",
+     "izDokumenta": true
+    },
+    {
+     "id": "fr-universite-de-reims-champagne-ardenne-ufr-de-medecine",
+     "naziv": "UFR de Médecine",
+     "web": "https://www.univ-reims.fr/",
+     "izDokumenta": true
     }
    ]
   },
@@ -1604,6 +1646,18 @@
      "id": "fr-universite-catholique-de-lyon-sve",
      "naziv": "Université catholique de lyon",
      "web": "https://www.ucly.fr/"
+    },
+    {
+     "id": "fr-universite-catholique-de-lyon-faculte-de-theologie",
+     "naziv": "Faculté de Théologie",
+     "web": "https://www.ucly.fr/",
+     "izDokumenta": true
+    },
+    {
+     "id": "fr-universite-catholique-de-lyon-faculte-de-philosophie",
+     "naziv": "Faculté de Philosophie",
+     "web": "https://www.ucly.fr/",
+     "izDokumenta": true
     }
    ]
   },
@@ -1928,6 +1982,12 @@
      "id": "fr-universite-de-pau-et-des-pays-de-l-adour-sve",
      "naziv": "Université de Pau et des Pays de l'Adour",
      "web": "https://www.univ-pau.fr/"
+    },
+    {
+     "id": "fr-universite-de-pau-et-des-pays-de-l-adour-ecole-doctorale-sciences-exactes-et-leur",
+     "naziv": "École doctorale Sciences exactes et leurs applications",
+     "web": "https://www.univ-pau.fr/",
+     "izDokumenta": true
     }
    ]
   },
@@ -3297,6 +3357,12 @@
      "id": "fr-universite-de-lille-ufr3s",
      "naziv": "UFR des sciences de santé et du sport UFR3S",
      "web": "https://ufr3s.univ-lille.fr/"
+    },
+    {
+     "id": "fr-universite-de-lille-ecole-doctorale-sciences-de-l-homme-et-d",
+     "naziv": "École doctorale Sciences de l'Homme et de la Société",
+     "web": "https://www.univ-lille.fr/",
+     "izDokumenta": true
     }
    ]
   },
@@ -3549,6 +3615,12 @@
      "id": "fr-universite-de-tours-pharma",
      "naziv": "Faculté de pharmacie - Accueil - Faculté de Pharmacie",
      "web": "https://pharma.univ-tours.fr/"
+    },
+    {
+     "id": "fr-universite-de-tours-ufr-lettres-et-langues",
+     "naziv": "UFR Lettres et Langues",
+     "web": "https://www.univ-tours.fr/",
+     "izDokumenta": true
     }
    ]
   },
@@ -4222,6 +4294,18 @@
      "id": "fr-nantes-universite-sve",
      "naziv": "Nantes Université",
      "web": "https://www.univ-nantes.fr/"
+    },
+    {
+     "id": "fr-nantes-universite-ufr-d-odontologie",
+     "naziv": "UFR d'Odontologie",
+     "web": "https://www.univ-nantes.fr/",
+     "izDokumenta": true
+    },
+    {
+     "id": "fr-nantes-universite-ufr-lettres-et-langages",
+     "naziv": "UFR Lettres et langages",
+     "web": "https://www.univ-nantes.fr/",
+     "izDokumenta": true
     }
    ]
   },
@@ -4600,6 +4684,12 @@
      "id": "fr-universite-lumiere-lyon-2-lce",
      "naziv": "UFR des Langues",
      "web": "https://lce.univ-lyon2.fr/"
+    },
+    {
+     "id": "fr-universite-lumiere-lyon-2-ufr-lesla",
+     "naziv": "UFR LESLA",
+     "web": "https://www.univ-lyon2.fr/",
+     "izDokumenta": true
     }
    ]
   },
@@ -5426,6 +5516,12 @@
      "id": "fr-universite-toulouse-jean-jaures-sve",
      "naziv": "Université Toulouse - Jean Jaurès",
      "web": "https://www.univ-tlse2.fr/"
+    },
+    {
+     "id": "fr-universite-toulouse-jean-jaures-ufr-lettres",
+     "naziv": "UFR Lettres",
+     "web": "https://www.univ-tlse2.fr/",
+     "izDokumenta": true
     }
    ]
   },
@@ -5900,6 +5996,12 @@
      "id": "fr-universite-de-lorraine-mim",
      "naziv": "Accueil - UFR MIM",
      "web": "https://mim.univ-lorraine.fr/"
+    },
+    {
+     "id": "fr-universite-de-lorraine-ufr-arts",
+     "naziv": "UFR Arts",
+     "web": "https://www.univ-lorraine.fr/",
+     "izDokumenta": true
     }
    ]
   },
@@ -6229,6 +6331,24 @@
      "id": "fr-universite-de-caen-normandie-esix",
      "naziv": "École supérieure d’ingénieurs ESIX Normandie",
      "web": "https://esix.unicaen.fr/"
+    },
+    {
+     "id": "fr-universite-de-caen-normandie-ufr-sante",
+     "naziv": "UFR Santé",
+     "web": "https://www.unicaen.fr/",
+     "izDokumenta": true
+    },
+    {
+     "id": "fr-universite-de-caen-normandie-ufr-hss",
+     "naziv": "UFR HSS",
+     "web": "https://www.unicaen.fr/",
+     "izDokumenta": true
+    },
+    {
+     "id": "fr-universite-de-caen-normandie-ufr-des-lve",
+     "naziv": "UFR des LVE",
+     "web": "https://www.unicaen.fr/",
+     "izDokumenta": true
     }
    ]
   },
@@ -6834,6 +6954,12 @@
      "id": "fr-universite-paris-est-creteil-sve",
      "naziv": "Université Paris-Est Créteil",
      "web": "https://www.u-pec.fr/"
+    },
+    {
+     "id": "fr-universite-paris-est-creteil-faculte-de-sciences-economiques-et-de-ge",
+     "naziv": "Faculté de sciences économiques et de gestion",
+     "web": "https://www.u-pec.fr/",
+     "izDokumenta": true
     }
    ]
   },
