@@ -332,7 +332,32 @@ def value_outside_anchors(value, anchors: list[str]) -> bool:
 
 
 
+_literal_src: dict[str, str] = {}
+
+
+def literal_form(text: str) -> str:
+    """Oblik za doslovnu usporedbu u SVAKOM pismu: NFKC, bez dijakritike, velicine slova i razmaka."""
+    return re.sub(r"\s+", "", fold(unicodedata.normalize("NFKC", text)))
+
+
+def quote_is_literal(full_text: str, quote: str) -> bool:
+    """Stoji li cijeli citat u izvoru kao neprekinut niz.
+
+    `WORD` poznaje samo latinicu, pa cirilicni i japanski citat nema nijedan par rijeci i ispadao je
+    "bez doslovnog ulomka" iako je u izvoru od slova do slova. Kratak niz (ispod 6 znakova) se ne
+    priznaje: takav se nadje u svakom dokumentu.
+    """
+    needle = literal_form(quote)
+    if len(needle) < 6:
+        return False
+    if full_text not in _literal_src:
+        _literal_src[full_text] = literal_form(full_text)
+    return needle in _literal_src[full_text]
+
+
 def quote_found(full_text: str, quote: str) -> bool:
+    if quote_is_literal(full_text, quote):
+        return True
     return quote_coverage(full_text, quote) >= COVERAGE_MIN and numbers_match(full_text, quote)
 
 # Osi na kojima skup dopustenih vrijednosti nije ciljana vrijednost (isto kao kod tvrdnji).
@@ -946,6 +971,24 @@ VALUE_IN_QUOTE_NUMERIC = ("font-size", "line-spacing", "margins", "footnote-size
 VALUE_IN_QUOTE_NAMES = ("font",)
 LENGTH_AXES = ("margins",)
 NAME_SIMILARITY = 0.85
+# Vrijednost ispisana RIJECIMA (oblik bez dijakritike): "másfeles sorköz" je prored 1,5, a "TNR"
+# Times New Roman. To je zapis iste vrijednosti u citatu, ne izostala vrijednost.
+SPACING_WORDS = {
+    "1.5": r"masfel|anderthalb|eineinhalb|one[- ]and[- ](?:a[- ])?half|1 and 1[⁄/]2|jedan i pol|vrstico in pol|espaco e meio|poldrug|jedenapol"
+    r"|једне? и по\b|1\s?(?:½|1\s?[⁄/]\s?2)",
+    "2": r"\bdupla|\bdoppel|zweizeilig|double|dvostruk|dvojn|двострук|дупл|двојн"
+    # Fold skida i japanske znakove zvucnosti: ダブルスペース postaje タフルスヘース.
+    r"|タフルスヘース",
+    "1": r"szimpla|\begyes|\begyszeres|einzeilig|\beinfach|single|jednostruk|enojen|enojn|obi ?cnim? prored"
+    r"|једностру|проред један\b|обичним? проред|единечен",
+}
+NAME_SHORT = {"times new roman": r"\btnr\b|tajms nju roman|тимес неw роман|[тt]imes n[еe]w roman"}
+# Rub u incima: "Left 1.5 inch" je 3,81 cm. Pretvara se samo broj koji uz sebe ima oznaku inca.
+INCH = re.compile(r"(\d+(?:[.,]\d+)?)\s*(?:-\s*)?(?:inch|[\"″”“]|['’′]{1,2})")
+
+
+def _inches_as_cm(folded_quote: str) -> list[float]:
+    return [float(raw.replace(",", ".")) * 2.54 for raw in INCH.findall(folded_quote)]
 
 
 def _length_forms(atom: str) -> set[str]:
@@ -982,6 +1025,8 @@ def value_missing_from_quote(check_id: str, value, quote: str) -> list[str]:
         names = [v for v in (value if isinstance(value, list) else [value]) if v]
         if not names:
             return []
+        if any(re.search(NAME_SHORT.get(fold(str(n)), r"(?!)"), folded_quote) for n in names):
+            return []
         return [] if any(_name_in_quote(n, folded_quote) for n in names) else [str(n) for n in names]
     if check_id not in VALUE_IN_QUOTE_NUMERIC:
         return []
@@ -994,7 +1039,18 @@ def value_missing_from_quote(check_id: str, value, quote: str) -> list[str]:
             atom.replace(".", ","),
             atom.replace(",", "."),
         }
-        if not any(form in folded_quote for form in forms):
+        if check_id.endswith("spacing") and re.search(
+            SPACING_WORDS.get(atom.replace(",", "."), r"(?!)"), folded_quote
+        ):
+            continue
+        if check_id in LENGTH_AXES and any(
+            abs(cm - float(atom.replace(",", "."))) < 0.01 for cm in _inches_as_cm(folded_quote)
+        ):
+            continue
+        # "3, 5 cm": razmak iza decimalnog zareza je pogreska prijepisa, ne druga vrijednost.
+        if not any(form in folded_quote for form in forms) and not any(
+            form in re.sub(r"(\d),\s(\d)(?!\d|[.,]\d)", r"\1,\2", folded_quote) for form in forms
+        ):
             missing.append(atom)
     return missing
 
@@ -1233,6 +1289,38 @@ TAIL_SELFTEST: list[tuple[str, str, object, str, bool]] = [
      "prored - 1,5 redak razmak - prije i poslije - 0 pt poravnanje - obostrano, naslovi podebljani", False),
 ]
 
+# (os, vrijednost, citat, stoji li vrijednost u citatu)
+WORDS_SELFTEST: list[tuple[str, object, str, bool]] = [
+    ("line-spacing", 1.5, "másfeles sorközzel", True),
+    ("line-spacing", 2, "Double-spacing should be used in the text", True),
+    ("line-spacing", 2, "másfeles sorközzel", False),
+    ("line-spacing", 1.5, "dupla sorköz", False),
+    ("font-size", 1.5, "másfeles sorközzel", False),
+    ("font", ["Times New Roman"], "TNR betűtípus", True),
+    ("font", ["Arial"], "TNR betűtípus", False),
+    ("line-spacing", 1.5, "Zeilenabstand 1 1⁄2-zeilig", True),
+    ("line-spacing", 2, "Проред: дупли", True),
+    ("line-spacing", 1, "Проред: дупли", False),
+    ("line-spacing", 2, "ダブルスペースで印刷", True),
+    ("line-spacing", 1.5, "проред 1, 5", True),
+    ("margins", {"left": 3.81, "right": 2.54}, "Left: 1.5 inch, right: 1 inch", True),
+    ("margins", {"left": 3.81, "right": 2.54}, "Left: 1.5 cm, right: 1 cm", False),
+    ("margins", {"left": 3.175, "top": 1.905}, "Left – 1.25′′, Top – 0.75′′", True),
+    ("font", ["Times New Roman"], "Фонт Тimes Nеw Roman", True),
+]
+
+# (izvor, citat, stoji li citat doslovno u izvoru)
+LITERAL_SELFTEST: list[tuple[str, str, bool]] = [
+    ("Текст се куца. Проред: дупли, фонт 12.", "Проред: дупли", True),
+    ("Текст се куца. Проред: један, фонт 12.", "Проред: дупли", False),
+    ("余白は上下左右 25mm とし、", "余白は上下左右25mm", True),
+    ("余白は上下左右 30mm とし、", "余白は上下左右25mm", False),
+    ("Zeilenabstand 1½-zeilig", "Zeilenabstand 1 1⁄2-zeilig", True),
+    ("Zeilenabstand ½-zeilig", "Zeilenabstand 1⁄2-zeilig", True),
+    ("a 12 b", "12", False),
+]
+
+
 def selftest() -> int:
     """Vraca broj promasaja. Nula znaci da suzenje razlikuje oba smjera."""
     failures = 0
@@ -1293,8 +1381,22 @@ def selftest() -> int:
             failures += 1
             print(f"  PROMASAJ [natuknica] ocekivano {expected_text!r}, dobiveno {got!r}: {label}")
 
+    for check_id, value, quote, expected in WORDS_SELFTEST:
+        got = not value_missing_from_quote(check_id, value, quote)
+        if got != expected:
+            failures += 1
+            print(f"  PROMASAJ [rijecima] ocekivano {expected}, dobiveno {got}: {quote}")
+
+    for src, quote, expected in LITERAL_SELFTEST:
+        got = quote_is_literal(src, quote)
+        if got != expected:
+            failures += 1
+            print(f"  PROMASAJ [doslovno] ocekivano {expected}, dobiveno {got}: {quote}")
+
     total = (
         len(COVERS_SELFTEST)
+        + len(LITERAL_SELFTEST)
+        + len(WORDS_SELFTEST)
         + len(real)
         + len(ANCHOR_SELFTEST)
         + len(NUMBERS_SELFTEST)
@@ -1371,7 +1473,7 @@ def main() -> None:
                     )
 
         # `.rar` nema citac, ali ima pratitelja `-text.txt` (izvuceno iz arhive), pa ulazi ovdje.
-        if not rel.lower().endswith((".pdf", ".docx", ".doc", ".html", ".htm", ".rar")):
+        if not rel.lower().endswith((".pdf", ".docx", ".doc", ".html", ".htm", ".rar", ".txt")):
             # .doc / .docx / .html / .rar se ovdje NE citaju. Prijavljuje se kao NEREVIDIRANO, ne kao
             # uredno: sutnja o neprovjerenom je isti kvar kao lazno zeleno.
             unreadable += 1

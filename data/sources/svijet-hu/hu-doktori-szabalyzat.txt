@@ -1,0 +1,1435 @@
+AZ ORSZÁGOS RABBIKÉPZŐ – ZSIDÓ EGYETEM SZABÁLYZATAI
+_______________________________________________________________________________
+Ikt. szám: 20220218/1
+(A kezdőirat száma: 20190412/1
+további iratok számai: 20201016/1
+20191030/1
+20190826/1
+20190926/1
+DI/20231106)
+A ZSIDÓ VALLÁSTUDOMÁNYI DOKTORI ISKOLA
+DOKTORI SZABÁLYZATA
+Budapest
+2023. szeptember 22. – 7. Tishri 5784.
+
+
+
+Tartalomjegyzék
+Tartalom
+Tartalomjegyzék .............................................................................................................................. 3
+PREAMBULUM ....................................................................................................................................... 5
+I. Általános rendelkezések............................................................................................................... 5
+A Doktori Szabályzat jogforrásai, hatálya, tagozódása ............................................................................ 5
+Értelmező rendelkezések .......................................................................................................................... 5
+Terminológiai meghatározások ................................................................................................................ 6
+A képzés és a fokozatszerzés egyetemi szervezete...................................................................................8
+A Doktori Iskola és az Egyetemi Doktori Tanács...................................................................................10
+A Doktori Iskola titkársága .................................................................................................................... 10
+II. A képzés és a fokozatszerzés financiális feltételei.................................................................... 11
+Államilag támogatott (ösztöndíjas) képzés ............................................................................................ 11
+Önköltséges képzés ................................................................................................................................ 12
+III. A felvételi eljárásrend .............................................................................................................. 12
+A képzések meghirdetése és létszámkerete ............................................................................................12
+A felvételi eljárás.................................................................................................................................... 12
+A felvételi meghallgatás .........................................................................................................................13
+A felvételi döntés....................................................................................................................................14
+IV. A képzés ................................................................................................................................... 15
+Általános rendelkezések .........................................................................................................................15
+Nyelvi követelmények ............................................................................................................................ 15
+A 2016 előtti, hároméves képzésre vonatkozó szabályok ...................................................................... 16
+A nyolc féléves képzésre vonatkozó szabályok ..................................................................................... 16
+Az egyénileg fölkészülőkre vonatkozó szabályok .................................................................................17
+A doktoranduszokra vonatkozó rendelkezések ......................................................................................17
+Más egyetemről érkező doktoranduszokra vonatkozó rendelkezések....................................................18
+Egyes hallgatók közös doktori képzése (co-tutelle) ............................................................................... 19
+V. Fokozatszerzés .......................................................................................................................... 19
+Közös rendelkezések ..............................................................................................................................19
+A fokozatszerzési eljárásra történő jelentkezés ......................................................................................20
+A doktorjelölti jogviszony ......................................................................................................................20
+A doktori szigorlat .................................................................................................................................. 21
+A komplex vizsga ...................................................................................................................................22
+VI. A doktori értekezéssel kapcsolatos rendelkezések .................................................................. 23
+Az értekezés benyújtásának ideje, előfeltételei, menete ........................................................................ 23
+A doktori értekezésre vonatkozó rendelkezések, elvárások ...................................................................25
+A tézisfüzetre vonatkozó rendelkezések .................................................................................................27
+A védési eljárás....................................................................................................................................... 27
+A doktori fokozat minősítése..................................................................................................................29
+A doktori oklevél és a doktorrá avatás ...................................................................................................29
+A kitüntetéses doktorrá avatás ................................................................................................................30
+A doktori matricula.................................................................................................................................30
+VII. Egyéb eljárások ...................................................................................................................... 30
+A külföldön szerzett tudományos fokozat honosítása ............................................................................ 30
+A doctor honoris causa kitüntető cím .....................................................................................................31
+A doktori fokozat visszavonása ..............................................................................................................31
+Jogorvoslati lehetőség ............................................................................................................................ 32
+
+Minőségbiztosítás ...................................................................................................................................32
+VIII. A doktorandusz hallgatók által fizetendő díjak és térítések.................................................. 33
+IX. Vegyes és záró rendelkezések ................................................................................................. 33
+X. Függelék ................................................................................................................................... 35
+1. sz. melléklet........................................................................................................................................ 35
+2. sz. melléklet........................................................................................................................................ 36
+3. sz. melléklet........................................................................................................................................ 37
+4. sz. melléklet........................................................................................................................................ 38
+
+Az OR-ZSE Zsidó Vallástudományi Doktori Iskolájának Szabályzata
+5
+PREAMBULUM
+Az Országos Rabbiképző – Zsidó Egyetem (a továbbiakban: Egyetem) a nemzeti felsőoktatásról
+szóló 2011. évi CCIV. törvény (a továbbiakban: Nftv.) szerint, továbbá az egyetem alapító okiratában
+és az egyetemi SZMSZ-ben foglaltaknak megfelelően tudományos fokozat odaítélésére jogosult a
+„Hittudomány (Theology)” tudományterületen, a „Hittudományok” tudományágban (továbbiakban:
+tudományág).
+Általános rendelkezések
+A Doktori Szabályzat jogforrásai, hatálya, tagozódása
+1. §
+(1) Az Országos Rabbiképző – Zsidó Egyetem Doktori Szabályzatának (a továbbiakban: DSz)
+szabályozási hátterét a következő jogforrások alkotják:
+(a) a nemzeti felsőoktatásról szóló 2011. évi CCIV. törvény,
+(b) a doktori iskolákról, a doktori eljárás rendjéről és a habilitációról szóló 387/2012. (XII.
+19.) Kormány rendelet (a továbbiakban: Korm. rend.),
+(c) a külföldi bizonyítványok és oklevelek elismeréséről szóló 2001. évi C. törvény,
+(d) a létesítés és működés akkreditációs követelményeiről szóló 2016/6/V/1. számú MAB
+határozat,
+(e) az OR-ZSE Szervezeti és Működési Szabályzata.
+(2) A szabályzat hatálya kiterjed elsődlegesen:
+(a) az Egyetemen szervezett doktori képzésben és a doktori fokozatszerzési eljárásban részt
+vevő doktoranduszokra;
+(b) a doktori képzésben és a doktori fokozatszerzési eljárásban részt vevő, illetve
+közreműködő oktatókra;
+(c) valamint az eljárásokban nevesített egyéb szervekre és személyekre.
+(3) Mindezek alapján az Egyetem Szenátusa (a továbbiakban: Szenátus) az SZMSZ Hallgatói
+Követelményrendszerének részét képező egyetemi doktori szabályzatot a következő
+szövegezésben fogadja el.
+Értelmező rendelkezések
+2. §
+(1) A doktori képzés a tudományág sajátosságaihoz és a doktorandusz igényeihez igazodó egyéni
+vagy csoportos felkészítés keretében (a továbbiakban: doktori képzés) folyó képzési és
+kutatási tevékenység, ami rendszeres beszámoltatási elemeket is magába foglal.
+(2) A doktori fokozat a tudományág magas színvonalú ismeretét, az önálló kutatómunkára való
+alkalmasságot, és annak nemzetközi mutatókkal igazolt új, vagy újszerű eredményekkel
+gazdagító művelését tanúsítja.
+(3) A doktori képzést akkreditált doktori iskolában lehet folytatni.
+
+Az OR-ZSE Zsidó Vallástudományi Doktori Iskolájának Szabályzata
+6
+(4) A képzés formái a következők:
+(a) államilag támogatott,
+(b) önköltséges.
+(5) Egyéni felkészülő kizárólag önköltséges képzésben vehet részt.
+Terminológiai meghatározások
+3. §
+(1) Egyetemi doktorandusz nyilvántartás: a doktori képzésbe felvételt nyert és az abban részt
+vevő doktorandusz hallgatókról a Doktori Iskola titkársága által vezetett nyilvántartás;
+(2) egyetemi doktori nyilvántartás: az egyetemen doktori fokozatot szerzett személyekről és a
+fokozat adatairól vezetett egyetemi nyilvántartás;
+(3) doktorandusz: államilag támogatott vagy önköltséges doktori képzésben részt vevő, hallgatói
+jogviszonnyal rendelkező hallgató, akit a felsőoktatásra vonatkozó jogszabályokban
+meghatározott jogok illetnek és kötelezettségek terhelnek;
+(4) doktorandusz-jelölt: olyan személy, aki államilag támogatott vagy önköltséges doktori
+képzésre jelentkezését már benyújtotta, de akinek fölvételéről az Egyetemi Doktori Tanács
+még döntést nem hozott;
+(5) doktorjelölt: az a hallgató, aki a 2016. 9. hó 1. előtt megkezdett képzésben szerzett
+abszolutóriumot és (újra) hallgatói jogviszonyba kerül az egyetemmel doktori fokozat
+megszerzése céljából;
+(6) doktori értekezés:
+(a) A doktorjelölt/doktorandusz által készített hosszabb disszertáció (írásmű, alkotás),
+amellyel bizonyítja, hogy a fokozat követelményeinek megfelelő tudományos munkát
+elvégezte.
+(7) doktori fokozat: a doktori tanács által odaítélhető fokozat, mely megszerzésének feltételeit a
+vonatkozó jogszabályok keretei között az Egyetem a doktori szabályzatában állapítja meg;
+(8) doktori fokozatszerzési eljárás:
+(a) a doktori fokozat megszerzésére irányuló eljárás a 2016.09.01. előtt felvettek esetében,
+(b) a doktori képzésnek a sikeres komplex vizsgát követő, kutatási és disszertáció készítési
+szakasza a nyolc féléves képzés esetében;
+(9) Egyetemi Doktori Tanács: (a továbbiakban: EDT): a doktori képzés szervezésére, a
+tudományos fokozat (PhD), odaítélésére létrehozott testület, mely a doktori képzés
+tekintetében önálló döntéshozatali jogosultsággal rendelkezik, különösen a doktori képzés
+programjának jóváhagyása, a képzésre felvétel, a fokozatszerzési eljárás indítása, valamint a
+doktori fokozat odaítélése tekintetében. Az EDT az Egyetemen ellátja mindazon feladatokat,
+amelyeket a Korm. rend. egyfelől a felsőoktatási intézmény doktori tanácsának, másfelől
+pedig az egyes doktori iskolák tanácsának hatáskörébe utal;
+(10) doktori képzés: a tudományterület sajátosságaihoz és a doktorandusz igényeihez igazodó
+egyéni vagy csoportos felkészítés keretében folyó képzési, kutatási és beszámolási
+tevékenység;
+
+Az OR-ZSE Zsidó Vallástudományi Doktori Iskolájának Szabályzata
+7
+(11) doktori ösztöndíj: az államilag támogatott doktori képzésben részt vevő magyar
+állampolgárságú hallgató, illetve jogszabály vagy nemzetközi megállapodás alapján a magyar
+állampolgárságú hallgatókkal azonos elbírálás alá eső külföldi hallgatók részére jogszabály
+alapján nyújtható pénzbeli támogatás;
+(12) doktori szabályzat: a felsőoktatási intézmény szervezetéről és működéséről rendelkező
+szabályzat része, amely tartalmazza a doktori képzés és a fokozat odaítélésének és a doktori
+iskolák működésének részletes szabályait;
+(13) doktori téma: olyan kutatási részterület, amely alkalmas arra, hogy kidolgozása során a
+doktorandusz – a témavezető(k) irányításával – elsajátítsa a tudományos módszerek
+alkalmazását, értékelhető tudományos eredményhez jusson, és erről tudományos
+közlemények, tudományos előadások, majd doktori értekezés formájában bizonyosságot
+tegyen;
+(14) doktori tézisek: a tudományos nyilvánosság számára készülő, összefoglaló jellegű mű, amely
+a doktorjelölt azon tudományos eredményeit mutatja be, amelyek alapján a fokozatszerzési
+eljárás során tanúbizonyságát adja annak, hogy eleget tett a tudományos fokozat
+megszerzéséhez szükséges általános és speciális feltételeknek;
+(15) képzési és kutatási szakasz: a doktori képzés első szervezett szakasza, mely az első négy
+félévet öleli föl és amelyet a komplex vizsga zár le;
+(16) komplex vizsga: a doktori képzés során, a negyedik félév végén, a képzési és kutatási szakasz
+lezárásaként és a kutatási és disszertációs szakasz előfeltételeként vizsgabizottság előtt tett,
+két vizsgarészből álló olyan számonkérési forma, amelynek elméleti részében a vizsgázó
+elméleti felkészültségét mérik, a disszertációs részben pedig a vizsgázó addig elért
+tudományos előrehaladásáról hivatott számot adni; Az egyéni felkészülők a komplex vizsga
+sikeres letételével – a doktori felvételi és képzési követelmények teljesülése esetén –
+kapcsolódhatnak be a doktori képzésbe.
+(17) kredit: a hallgatói tanulmányi munka pontokban kifejezett mértékegysége, amit a
+doktorandusz a hallgatói kötelezettségek teljesítése során szerez meg a Doktori Iskola
+előírásainak megfelelően; azt a becsült időt fejezi ki, amennyi a meghatározott ismeretek
+megszerzéséhez, a követelmények teljesítéséhez szükséges. Egy kredit átlagosan 30
+munkaórát jelent, és megszerzése független a tudásra kapott értékeléstől.
+(18) kutatási és disszertációs szakasz: a doktori képzés második, a komplex vizsgát követő
+szakasza, ami a fokozatszerzési eljárás része, melynek célja a tudományos fokozat (PhD)
+megszerzése;
+(19) külföldi részképzés: a doktori képzés része, amelyben a doktorandusz a doktori témájához
+kapcsolódó – a témavezető által jóváhagyott – olyan munkaprogram alapján vesz részt, amely
+biztosítja az adott tanulmányi időszak érvényességét az egyetem doktori képzési
+programjában.
+(20) műhelyvita: a doktorandusz doktori értekezés-tervezetének a munkahelyi közösség és a
+szakmabeli oktatók, kutatók jelenlétében történő előadása, bírálata, részletes megvitatása;
+(21) nyilvános vita: a doktorandusz által készített, a tudományos fokozat elnyerésének alapjául
+szolgáló doktori értekezés bíráló bizottság előtti és hivatalos bírálók (opponensek)
+közreműködése/jelenléte melletti, ismertetése, tudományos eredményeinek bemutatása; a
+
+Az OR-ZSE Zsidó Vallástudományi Doktori Iskolájának Szabályzata
+8
+bírálat és a vita során felmerült kérdések, érdemi kifogások, vélemények széles körű szakmai
+kompetenciát igazoló megválaszolása;
+(22) opponens vagy bíráló: a doktori értekezés bírálatát elkészítő, tudományos fokozattal és az
+adott doktori értekezés témájának tekintetében releváns tudományos publikációk
+visszaigazolta kompetenciával rendelkező szakember;
+(23) témakiíró: olyan tudományos fokozattal rendelkező aktív oktató vagy kutató, akinek
+témahirdetését az EDT jóváhagyta, és aki a felvételi eljárás ideje alatt majdani lehetséges
+témavezetőként megfelelő szakmai és tudományos kompetenciával, felelősen segíti a doktori
+képzésre jelentkező doktorandusz-jelöltet.
+(24) témavezető: a doktorandusz doktori témájának vezetője, olyan tudományos fokozattal
+rendelkező oktató vagy kutató, aki a www.doktori.hu oldalon aktuálisan adatokat közöl,
+akinek témahirdetését az EDT jóváhagyta, és aki ennek alapján felelősen irányítja és segíti a
+témán dolgozó doktorandusz tanulmányait, kutatási munkáját, valamint kutatási
+eredményeinek megjelentetését, nemzetközi kapcsolatok építését, konferenciákon történő
+részvételét, a doktorjelölt fokozatszerzésre való fölkészülését. A jelöltnek egyidejűleg két
+témavezetője is lehet (társtémavezetők), akik egyként felelősek a doktorandusz tudományos
+előmeneteléért. Egy témavezetőnek a doktori iskolai képzés keretein belül legfeljebb négy
+témavezetettje lehet. Társ-témavezető lehet az az OR-ZSÉ-vel munkaviszonyban nem álló
+oktató vagy kutató is, aki 70. életévét betöltötte, és megfelel az ODT/MAB témavezetőkre
+vonatkozó elvárásainak. A külső státuszú témavezető mellé szükséges egy belső státuszú
+társtémavezető kijelölése, aki a szakmai munka mellett biztosítja a rendszeres kapcsolatot az
+EDT-vel.
+A képzés és a fokozatszerzés egyetemi szervezete
+4. §
+(1) A képzéssel és a fokozatszerzéssel kapcsolatos szabályozási, döntési, szervezési,
+lebonyolítási, adminisztrációs és nyilvántartási feladatok az alábbiak szerint oszlanak meg:
+Az Egyetemi Doktori Tanács
+(2) Az Egyetemen folyó doktori képzés szervezésére, a fokozatszerzéssel kapcsolatos
+szabályozási, döntési, szervezési, lebonyolítási, adminisztrációs és nyilvántartási feladatok
+ellátására a Szenátus Egyetemi Doktori Tanácsot (a továbbiakban: EDT) hoz létre.
+(3) az EDT alapító tagjait a Szenátus választja a (4)–(5) bekezdéseket figyelembe véve az
+Egyetem egyetemi tanárai és docensei közül. A továbbiakban a Doktori Tanács új tagjainak
+megválasztása az EDT hatásköre.
+(4) Az EDT létszáma legalább tíz fő. Ebből hét a törzstagság feltételeinek megfelelő (négy
+egyetemi tanár, közülük egy emeritus/emerita is lehet) oktató, kettő az Egyetemmel
+
+Az OR-ZSE Zsidó Vallástudományi Doktori Iskolájának Szabályzata
+9
+foglalkoztatási jogviszonyban nem álló tudományos fokozattal rendelkező személy, és egy
+doktorandusz képviselő.
+(5) A Egyetemi Doktori Tanács emeritus/emerita professzorának tagsága 3 évre szól,
+hosszabbítása újabb 3 évre többször is lehetséges. Amennyiben az OR-ZSE-nak csak egy
+egyetemi tanár emeritusa/emeritája van, nem kell választást tartani. Több professor
+emeritus/emerita esetében a Doktori Tanács dönt arról, ki maradjon a EDT szavazati jogú
+tagja.
+(6) Az EDT maga választja meg az elnökét, akit e döntés alapján a rektor bíz meg. Az EDT elnöki
+pozícióját csak professzori címmel rendelkező személy töltheti be. Az EDT elnöke nem lehet
+a rektor. Az EDT elnökének megbízatása legfeljebb 5 évre szól, megbízatása többször
+ismételhető.
+(7) Az EDT szükség szerinti gyakorisággal, de félévente legalább egyszer ülésezik.
+(8) Az üléseket jelenléti, elektronikus, vagy hibrid formában is meg lehet tartani.
+(9) Az EDT akkor határozatképes, ha a szavazati jogú tagok több mint a fele (személyes vagy
+elektronikus módon) jelen van. Az EDT határozatait általában nyílt szavazással, egyszerű
+szótöbbséggel hozza. Szavazategyenlőség esetén az elnök szavazata dönt. Személyi ügyekben
+az EDT titkos szavazással dönt. Az EDT indokolt esetben ülésen kívül, írásbeli szavazással is
+határozhat. Az írásbeli szavazás elektronikus úton történik, oly módon, hogy a határozati
+javaslatot az EDT elnöke határidő tűzésével megküldi a tagoknak, akik „igen”, „nem” vagy
+„tartózkodom” szavazatot adhatnak le. A titkos szavazást igénylő kérdésekben elektronikus
+úton is biztosítani kell azt, hogy csak a szavazás összesített végeredménye legyen ismert, de
+a szavazatok ne legyenek a szavazók személyéhez köthetők. A szavazás akkor érvényes, ha
+abban a kitűzött határidőn belül a szavazati jogú tagok több mint fele részt vesz. A szavazás
+eredményét egyszerű többségi döntés szerint határozzák meg, szavazategyenlőség esetén az
+elnök szavazata dönt. Az írásbeli szavazás eredményéről a jegyzőkönyvvezető és az EDT
+elnöke által hitelesített jegyzőkönyvet kell felvenni, amelynek egy kiadmányát a tagok részére
+meg kell küldeni.
+(10) ) Az EDT hatásköre, hogy
+(a) kialakítja és felügyeli a doktori képzés, a fokozatszerzés és a habilitáció egyetemi
+rendszerét, ilyen minőségében megalkotja a jelen szabályzatot, mely egyben a Doktori
+Iskola (továbbiakban: DI) Működési Szabályzata is,
+(b) biztosítja a tudományos fokozat minőségét, az odaítélendő tudományos fokozat
+nemzetközi ekvivalenciáját,
+(c) döntést hoz a képzést és a fokozatszerzést érintő minden stratégiai kérdésben,
+(d) határoz
+(1) a tudományterületre jutó állami források (ösztöndíjas keret) felosztásáról,
+valamint a forrásfelhasználás ellenőrzési módjáról,
+(2) a DI vezetőjéról,
+(3) a doktori témakiírók, témavezetők és a DI oktatóinak személyéről,
+(4) a doktori felvételi bizottság tagjairól,
+(5) a doktori felvételi bizottság javaslata, rangsorolása alapján a pályázók
+felvételéről,
+
+Az OR-ZSE Zsidó Vallástudományi Doktori Iskolájának Szabályzata
+10
+(6) a doktoranduszok doktori témájáról, illetve indokolt esetben annak
+módosításáról,
+(7) a doktoranduszok doktori kutatási terveinek jóváhagyásáról, a tantárgyakról és
+azok kreditértékeiről,
+(8) a komplex vizsga vizsgabizottságának személyi összetételéről,
+(9) a fokozatszerzési eljárás indításáról, a szigorlati és bíráló bizottságok
+összetételéről,
+(e) odaítéli a tudományos fokozatot (PhD),
+(f) dönt az általa odaítélt tudományos fokozat (PhD) esetleges visszavonásáról,
+(g) határoz külföldön szerzett tudományos fokozatok honosításáról,
+(h) véleményezi a rektor által tiszteletbeli doktori vagy tiszteletbeli doktori és professzori
+(doctor et professor honoris causa) cím adományozására vonatkozó javaslatait,
+(i) döntést hoz a DI esetleges megszüntetésére tett rektori javaslatról,
+(j) a Szenátus részére rendszeresen értékeli az Egyetemen folyó doktori képzést,
+(k) kifejti véleményét a fokozatszerzést, a doktori képzést és a fokozatszerzést érintő minden
+egyetemi szintű kérdésről, továbbá valamennyi olyan esetben, amikor az Egyetem
+rektora, vagy annak Szenátusa erre fölkéri.
+(11) Az EDT elnöke
+(a) irányítja az EDT munkáját,
+(b) összehívja és vezeti az EDT ülését, (az ülések összehívását az elnöknél a DI vezetője is
+kezdeményezheti).
+(c) együttműködik a DI vezetőjével,
+(d) mint az EDT képviseletében eljáró személy a doktori fokozatot szerzett személyeket a
+az Egyetemi Doktori Tanács ünnepélyes ülésén doktorrá avatja,
+(e) Az OR-ZSE EDT-t képviseli az Országos Doktori Tanács ülésein.
+(12) A doktori képzést és a fokozatszerzést illetően a Szenátus az a döntéshozó testület, mely
+(a) elfogadja a Doktori Szabályzatot (SZMSZ, 20. §. (6) (d) albekezdés),
+(b) dönt az Egyetemi Doktori Tanács támogató javaslatára a külföldön szerzett, a zsidó hit-
+illetve vallástudomány tárgykörébe eső értekezéssel szerzett tudományos fokozat
+elismeréséről (honosításáról),
+(c) megerősíti a DI megszüntetéséről az Egyetemi Doktori Tanács által meghozott esetleges
+döntést,
+(d) határoz újabb doktori iskola esetleges alapításáról,
+(e) dönt a rektor tiszteletbeli doktori (doctor honoris causa) vagy tiszteletbeli doktori és
+professzori (doctor et professor honoris causa) cím adományozására vonatkozó
+javaslatairól.
+(13) A doktori képzést és a fokozatszerzést illetően a rektor az a felsőbb vezető, aki
+(a) a Szenátus doktori iskola létesítésére vonatkozó döntése után kéri az Oktatási Hivataltól az
+iskola nyilvántartásba vételét,
+(b) az EDT javaslata alapján kinevezi a Doktori Iskola vezetőjét legfeljebb öt éves időtartamra,
+mely kinevezés többször is meghosszabbítható,
+
+Az OR-ZSE Zsidó Vallástudományi Doktori Iskolájának Szabályzata
+11
+(c) dönt a kitüntetéses doktorrá avatásra történő felterjesztésről,
+(d) javaslatot tesz a Szenátusnak a tiszteletbeli doktori és professzori címek (doctor et professor
+honoris causa) adományozásáról.
+A Doktori Iskola
+5. §
+(1) A Doktori Iskola látja el az OR-ZSE-n a doktori képzést és annak nyilvántartását.
+(2) A Doktori Iskola vezetőjét az „egyetemi tanár” munkaköri címmel rendelkező törzstagok
+közül – a törzstagok többségének javaslatára – az EDT választja, és a rektor nevezi ki
+legfeljebb ötéves időtartamra A kinevezés többször is hosszabbítható. A DI vezetője nem lehet
+a rektor.
+(3) A Doktori Iskola vezetőjét a rektor menti föl.
+(4) A Doktori Iskola vezetőjét pótlék illeti meg, melynek bruttó összege a pótlékalap 120%-a. A
+pótlék mértékéről az SZMSZ 27. §-a rendelkezik.
+(5) DI vezetője felel az iskola tudományos színvonaláért, oktatási munkájáért, valamint a DI
+titkárságának tevékenységéért.
+(6) A DI vezetője javaslatot tehet az EDT összeghívására, napirendjének kialakítására.
+(7) A DI törzstagja az lehet, aki megfelel a Korm.rend. 2. §-ának (3)–(5) bekezdéseiben foglalt
+feltételeknek és a Magyar Felsőoktatási Akkreditációs Bizottság törzstagként elfogadja.
+(8) Az OR-ZSE fenntartójával, a Magyarországi Zsidó Hitközségek Szövetségével
+(MAZSIHISZ) szolgálati jogviszonyban álló „egyházi” személyek a törzstagság
+szempontjából teljes munkaidőben foglalkoztatottnak minősülnek. Törzstag lehet továbbá a
+MAZSIHISZ által fenntartott kutatóhelyen alkalmazott tudományos kutató az OR-ZSE és a
+MAZSIHISZ által kötött megállapodás alapján, amennyiben a (7) bekezdésbe foglalt
+feltételeknek megfelel
+(9) A törzstagnak rendelkeznie kell a DI-ban kiírt témával.
+A Doktori Iskola titkársága
+6. §
+(1) A doktori képzéssel kapcsolatos valamennyi ügyviteli, adminisztrációs tevékenység ellátása
+a DI titkárságának a feladata. Munkáját a DI vezetője irányítja és felügyeli.
+(2) A DI titkársága ellenőrzi a Doktori Iskolában közreműködő oktatók, illetve doktoranduszok
+tudománymetriai adatainak nyilvántartását.
+(3) A DI titkársága doktori anyakönyvet vezet azokról a személyekről, akik a Doktori Iskolába
+fölvételt nyertek és a képzésben részt vesznek, valamint fokozatszerzésre jelentkeztek és
+tudományos fokozatot szereztek.
+(4) A FIR-nek történő adatszolgáltatást a DI titkársága köteles naprakészen elvégezni. E
+kötelezettség teljesítéséhez a Tanulmányi Hivatal segítsége igénybe vehető.
+(5) A DI titkársága végzi a nyilvántartások vezetését:
+(a) a doktori képzésre felvételt nyert hallgatókról,
+
+Az OR-ZSE Zsidó Vallástudományi Doktori Iskolájának Szabályzata
+12
+(b) a doktori képzésben részt vevő hallgatókról,
+(c) az adott félévben meghirdetett tantárgyakról és tanegységekről,
+(d) a tanulmányi kötelezettségek és a kutatómunka teljesítéséről,
+(e) jogviszony szüneteltetéséről,
+(f) a sikeres/sikertelen komplex vizsgát teljesített doktoranduszokról,
+(g) az abszolutóriumot szerzett doktoranduszokról,
+(h) a doktorjelöltekről,
+(i) a fokozatszerzési eljárásokról,
+(j) a doktori fokozatot szerzett személyekről.
+(6) A doktori értekezéseket, valamint a magyar és idegen nyelvű téziseket a DI titkársága a védés
+előtt legalább két héttel nyilvánosságra hozza az egyetem honlapján és a dokroti.hu-n. Az
+értekezés készítőjének kérésére a legfeljebb két évig történő késleltetésről a nyilvánosságra
+hozatal előtt az EDT hoz döntést (lásd Nftv. 53/A § (1)).
+(7) A DI adatszolgáltatásra a hatályos jogszabályok szerint köteles a doktori képzésben és
+fokozatszerzésben illetékes – EMMI, ODT, MAB, Országos Felsőoktatási Információs
+Központ (OFIK), Egyetem, egyéb utasítás szerinti – szerveknek.
+A témavezető
+7§
+(1) A felvételi eljárás ideje alatt majdani lehetséges témavezetőként megfelelő szakmai és
+tudományos kompetenciával, felelősen segíti a doktori képzésre jelentkező doktorandusz-
+jelöltet.
+a. nyilatkozik a témavezetés elvállalásáról,
+b. segít összeállítani a DI-ba a felvételire beadandó munkatervet,
+c. segít világos témameghatározást tenni.
+(2) A témavezető felelősen irányítja és segíti a témán dolgozó doktorandusz
+(a) tanulmányait,
+i. egyeztet a doktorandusszal az adott félévre meghirdetett lehetőségek közül az
+előírt és/vagy választott tantárgyak elektronikus tanulmányi rendszer -ba
+történő felvételéről,
+ii. minden szemeszterben megtartja vagy megszervezi a kutatószeminárium és a
+szakirodalom feldolgozás tanegységeket,
+iii. figyelemmel kíséri a doktorandusz tanulmányi előrehaladását,
+iv. előírhat egy második fejezetvitát,
+(b) kutatási munkáját,
+i. figyelemmel kíséri az értekezés írásának haladását,
+ii. egyeztet a doktorandusszal az esetleges témapontosításról, címváltoztatásról,
+(c) kutatási eredményeinek megjelentetését,
+(d) hazai és nemzetközi tudományos kapcsolatok építését,
+(e) hazai és nemzetközi konferenciákon történő részvételét,
+
+Az OR-ZSE Zsidó Vallástudományi Doktori Iskolájának Szabályzata
+13
+(f) a doktorjelölt fokozatszerzésre való fölkészülését,
+(g) az oktatásba való bekapcsolódását (pl. javasolja előadás, kurzus/szeminárium
+tartását).
+(h) Ha a jelöltnek egyidejűleg két témavezetője van (társtémavezetők), azok egyként
+felelősek a doktorandusz tudományos előmeneteléért.
+(3) szakmailag támogatja a doktorandusz esetleges külföldi részképzésben való részvételét,
+a. jóváhagyja a külföldi részképzés munkaprogramját, hogy az elvégzett tárgyak
+jóváírhatók lehessenek az egyetem doktori képzési programjában,
+b. javaslatot tesz az EDT-nek a doktorandusz külföldi részképzésben hallgatott
+tárgyainak, illetve kutatási tevékenység elismeréséről,
+(4) javaslatot tesz az EDT felé a doktorandusz párhuzamos képzésben hallgatott tárgyainak,
+illetve kutatási tevékenységének elismeréséről,
+(5) A korábbi hároméves képzés szerint végzett hallgatók esetén
+a. javaslatot tesz az EDT-nek a doktori szigorlati tárgyakra vagy témakörökre, valamint
+a szigorlati és/vagy bíráló bizottság összetételére,
+b. egyeztet a doktorjelölttel a szigorlat időpontjáról és azt legalább 10 nappal a szigorlat
+előtt jelzi az EDT felé,
+(6) meghívottként részt vesz a komplex vizsgán,
+a. előzetesen írásban és/vagy a vizsgán szóban értékeli a vizsgázó munkáját,
+felkészültségét,
+(7) a DI vezetőjével közösen megszervezi a doktorandusz műhelyvitáját,
+a. írásban nyilatkozik a doktorandusz értekezésének műhelyvitára bocsátásáról,
+(8) javaslatot tesz az értekezés bírálóbizottsági elnökének és tagjainak a személyére,
+(9) egyeztet a doktorjelölttel az értekezés nyilvános vitájának időpontjáról,
+(10) kérelmezheti az EDT-nél a védés idegen nyelven történő lefolytatását.
+A képzés és a fokozatszerzés financiális feltételei
+Államilag támogatott (ösztöndíjas) képzés
+8. §
+(1) Az államilag támogatott képzés keretében a hallgató által térítésmentesen igénybe vehető
+szolgáltatások a következők:
+(a) a képzési programban meghatározott oktatási és tanulmányi követelmények
+teljesítéséhez, az abszolutórium megszerzéséhez szükséges előadások,
+szemináriumok, konzultációk, gyakorlati foglalkozások, terepgyakorlatok,
+beszámolók, vizsgák,
+(b) a felsőoktatási intézmény létesítményeinek – könyvtár, nyelvi laboratórium,
+számítástechnikai és egyéb eszközeinek – használata,
+(c) a képzéssel vagy fokozatszerzéssel kapcsolatos okiratok első alkalommal történő
+kiadása.
+
+Az OR-ZSE Zsidó Vallástudományi Doktori Iskolájának Szabályzata
+14
+(2) Amennyiben a doktorandusz hallgató részt vesz a felsőoktatási intézmény oktatással,
+kutatással összefüggő tevékenységében, az munkavégzésnek minősül, melyre az Nftv. 44. §
+vonatkozik.
+(3) A külföldi doktorandusz, ha tanulmányait nemzetközi megállapodás vagy kétoldalú
+kulturális-tudományos egyezmények és csereprogramok keretében végzi, az ösztöndíjat,
+valamint a doktori képzés költségeit az ágazatilag illetékes minisztérium külön költségvetési
+keretből megtérítheti az Egyetemnek. Ennek megfelelően az ilyen jogállású külföldi hallgató
+a magyar hallgatóval azonos elbírálás alá esik, és felvétel esetén őt is azonos hallgatói jogállás
+illeti meg.
+(4) Az Egyetem által folyósított állami doktori ösztöndíj havi összegét a mindenkori költségvetési
+törvény állapítja meg. Az ösztöndíj folyósítására vonatkozó szabályokat a Hallgatói
+Követelményrendszer Hallgatói juttatások és térítések szabályzata tartalmazza.
+Önköltséges képzés
+9. §
+(1) Önköltséges képzésre az a jelentkező vehető fel, aki nyilatkozatában kötelezi magát 0 0
+bekezdésben írt szolgáltatások díjának megtérítésére. A képzéssel kapcsolatosan fölmerülő
+díjakról jelen szabályzat 0-a rendelkezik.
+(2) (2) (1) bekezdéstől eltérően a doktorandusz tudományos kutatási programjával összefüggő
+további díjat a Doktori Iskola működési szabályzata állapíthat meg.
+A felvételi eljárásrend
+A képzések meghirdetése és létszámkerete
+10. §
+(1) A rektor a Doktori Iskolához kapcsolódó képzési formákat, az ezekre történő felvétel
+lehetőségeit és feltételeit az EMMI által tanévenként kiadott felvételi tájékoztatóban, a
+Doktori Iskola saját, rendszeresen frissített internetes felületén, az Oktatási Hivatal erre a célra
+rendszeresített hírportálján, a www.felvi.hu-n, és az Országos Doktori Tanács hivatalos
+adatbázisában, a www.doktori.hu-n hirdeti meg.
+(2) Az Országos Doktori Tanács határozza meg a doktori képzésre biztosított államilag
+támogatott hallgatói létszámkeret felsőoktatási intézmények közötti elosztásának elvét. Az
+önköltséges képzésben részt vevő magyar és nem magyar állampolgárságú doktoranduszok
+létszámát az iskolák kapacitásának függvényében, a Doktori Iskola vezetőjének
+előterjesztésére az Egyetemi Doktori Tanács hagyja jóvá.
+A felvételi eljárás
+11. §
+(1) A doktori képzésben való részvételre vonatkozó pályázatot a Zsidó Vallástudományi Doktori
+Iskolának címezve a DI titkárságához kell benyújtani a Doktori Iskola honlapján, illetve 0 (1)-
+es bekezdésében fölsorolt helyeken közzétett időpontig.
+(2) 2. § (4) bekezdés (a) albekezdés szerinti képzésre az jelentkezhetik, aki:
+
+Az OR-ZSE Zsidó Vallástudományi Doktori Iskolájának Szabályzata
+15
+(a) legalább „jó” minősítésű hittudományi egyetemi végzettséggel, teológiai
+mesterfokozattal (MA), továbbá vallástudományi, bölcsészeti, társadalomtudományi és
+egyéb humán tudományos mesterfokozattal (MA), továbbá esetlegesen
+természettudományi végzettséggel rendelkezik, ha oklevele minősítése legalább „jó”. E
+követelmény alól három évnél régebben szerzett oklevél esetében, igazolt tudományos
+teljesítmény alapján mentesség nyerhető,
+(b) a Doktori Iskola által elfogadott világnyelvek egyikéből (angol, német, francia, spanyol)
+vagy bibliai héber, illetve ivrit nyelvből legalább egy középfokú, „C” vagy „B2” típusú
+állami, vagy azzal egyenértékű nyelvvizsgával rendelkezik,
+(c) Biblia-, illetve Talmud-tudományi doktori téma választása esetén középfokú, „C” vagy
+„B2” típusú állami, vagy azzal egyenértékű héber nyelvtudással rendelkezik,
+(d) előzetesen a
+(e) a képzésre utolsó éves egyetemi hallgató is jelentkezhet, felvételt azonban – egyéb
+feltételek teljesítése mellett – csak diplomájának megszerzése után nyerhet.
+(3) A felvételi eljárás során használatos Jelentkezési lap című formanyomtatvány a Doktori Iskola
+honlapjáról letölthető.
+(4) A Jelentkezési laphoz csatolandó:
+(a) szakmai önéletrajz,
+(b) egyetemi vagy MA-oklevél,
+(c) nyelvismeretet igazoló bizonyítvány(ok),
+(d) esetleges szakmai publikációinak jegyzéke,
+(e) a képzési- és kutatási témavázlat,
+(f) 0. (1) bekezdésében jelzett felületeken nyilvánosságra hozott egyéb esetleges
+követelményeket igazoló dokumentumok,
+(g) az eljárási díj befizetésének igazolása.
+(h) a kiválasztott témakiírótól beszerzett témavezetői nyilatkozat
+(5) Az önköltséges képzésre történő jelentkezéshez – (3) bekezdésben felsoroltokon túl –
+nyilatkozatot kell mellékelni arról, hogy a pályázó a felvétel esetén vállalja a szabályzatban
+meghatározott költségtérítést. Ha a jelentkező helyett más szervezet vállalja magára a képzési
+költségeket, akkor nyilatkozaton a szervezet nyilatkozata értendő.
+(6) A pályázó részletezni köteles az eddigi életútján már elért kutatási eredményeket, valamint
+esetleges tudományos diákköri tevékenységét.
+(7) A Doktori Iskola titkársága, valamint a témakiíró segítséget nyújt a pályázat összeállításában,
+a kutatási feladat és az előzetes témavázlat kidolgozásában.
+(8) A beérkezett pályázatokat a DI titkársága alaki szempontból ellenőrzi, szükség esetén a
+pályázót határidő kitűzésével hiánypótlásra szólítja föl.
+A felvételi meghallgatás
+12. §
+(1) Felvételi meghallgatásra kizárólag az alaki és tartalmi szempontból megfelelő pályázatot
+benyújtók hívhatók meg.
+
+Az OR-ZSE Zsidó Vallástudományi Doktori Iskolájának Szabályzata
+16
+(2) A felvételi meghallgatást a DI titkársága szervezi.
+(3) A felvételi meghallgatásokat a EDT által esetileg fölállított felvételi bizottsága folytatja le.
+(4) A felvételi meghallgatás célja, hogy a bizottság képet nyerjen a jelölt emberi és szakmai
+habitusáról, doktori munkájával kapcsolatos elképzeléseiről, eddigi tudományos
+tevékenységéről és nyelvismeretéről. A bizottság külön-külön értékeli a jelentkezőket, majd
+javasolja, vagy nem javasolja felvételüket. A Felvételi Bizottság a javasolt jelentkezőket
+pontszámmal alátámasztott rangsorba rendezi.
+(5) A Felvételi Bizottság a következő értékelési szempont szerint értékeli a pályázót:
+1 emberi és szakmai habitus 1 – 5 pont
+2 eddigi tudományos teljesítmény 1 – 5 pont
+3 idegen nyelvi tudás 1 – 5 pont
+(6) A felvételi bizottság a pályázókat véleményezi és – 1–5 közötti – értékelő pontozást
+alkalmazva titkos szavazással kialakítja állásfoglalását: javasolja, feltételesen javasolja, vagy
+nem javasolja a pályázó felvételét.
+(7) A Felvételi Bizottság rangsorolja a felvételre javasolt pályázókat és a rangsort az EDT elé
+terjeszti.
+(8) Felvételt csak olyan személy nyerhet, akinek az átlaga minimum a kétharmad, azaz legalább
+8 pont.
+A felvételi döntés
+13. §
+(1) Az EDT a felvételi bizottság rangsorát fölhasználva dönt az államilag támogatott és
+költségtérítéses képzésre pályázók sorrendjéről.
+(2) Túljelentkezés esetén az EDT felajánlhatja az államilag támogatott képzésre jelentkezőnek
+az önköltséges képzési formát.
+(3) Az EDT a javaslatok alapján, a keretszámok, és a rendelkezésre álló kapacitás
+figyelembevételével június 30-ig, dönt a felvételről. Amennyiben pótfelvételi szükséges,
+úgy az ebben érintettek esetében a döntés időpontja a tanév kezdetét megelőző nap.
+(4) A pályázat elutasításra kerül, amennyiben nem felel meg a doktori képzés felvételi
+követelményeinek.
+(5) A pályázó a döntésről az azt követő 14 munkanapon belül írásos értesítést kap a Doktori
+Iskola titkárságától.
+(6) A felvételt nyert pályázó esetében a felvételi értesítés tartalmazza:
+(a) a képzési és esetleges támogatási formát,
+(b) a beiratkozás időpontját és a szükséges okiratok listáját.
+(7) Amennyiben a pályázó a felvételi követelményeknek megfelelt, de az államilag támogatott
+képzésre helyhiány miatt nem nyert felvételt, akkor 0 (5) bekezdése szerinti nyilatkozat
+benyújtásával további külön eljárás nélkül felvételt nyer az önköltséges képzésre.
+(8) Az elutasító határozat indokolandó.
+
+Az OR-ZSE Zsidó Vallástudományi Doktori Iskolájának Szabályzata
+17
+(9) A felvételre vonatkozó elutasító döntés ellen – amennyiben ez jogszabályt, vagy egyetemi
+szabályzatot sért – az érintett a döntés kézhezvételétől számított 15 munkanapon belül
+fellebbezéssel élhet. A fellebbezés az SZMSZ 209. §-ában meghatározottak szerint
+terjesztendő elő.
+A képzés
+Általános rendelkezések
+14. §
+(1) A képzés keretében a doktorandusz a témavezető irányításával a DI által jóváhagyott
+munkaterv alapján tanulmányokat folytat és egyéni kutatómunkát végez.
+(2) A képzés időtartama nyolc félév, amely két-két négy féléves szakaszra bomlik.
+(3) A képzés az egyes programok tanterveiben meghatározott kötelező és választott tantárgyak
+elméleti előadásainak meghallgatásából, az előírt feladatok elvégzéséből és a vizsgák
+sikeres letételéből, a szükséges kreditek megszerzéséből áll. A doktori képzés során 240
+kredit szerzendő.
+(4) A kötelező és a választható tantárgyak követelményeit és a tantárgyakat a DI képzési terve
+tartalmazza.
+Nyelvi követelmények
+15. §
+(1) A nyelvi követelmény:
+(a) az első idegen nyelv ismeretének igazolására a képzésre történő felvételkor megkövetelt
+legalább „B2” szintű anyanyelvétől eltérő nyelvismeret
+(b) amennyiben az első nyelvismerete héber, akkor a második idegen nyelv ismeretének
+igazolására legkésőbb a doktori értekezés benyújtásakor megkövetelt legalább alapfokú
+nyelvismeret valamely világnyelvből.
+(c) ha az első idegen nyelvismerete nem héber, akkor a héber ismeretének igazolására
+legkésőbb a doktori értekezés benyújtásakor megkövetelt legalább alapfokú héber
+nyelvismeret, vagy a felsőoktatási intézmény által szervezett héber nyelvi vizsga.
+A képzésre vonatkozó szabályok
+16. §
+(1) A doktori képzés az alábbi szakaszokra bomlik:
+(a) 1–4 félév: képzési és kutatási szakasz,
+(b) 5–8 félév: kutatási és disszertációs szakasz.
+(2) A doktori képzés során, a negyedik aktív félév végén, a képzés képzési és kutatási szakaszának
+lezárásaként és a kutatási és disszertációs szakasz megkezdésének feltételeként komplex
+vizsgát kell teljesíteni, amely méri és értékeli a tanulmányi, kutatási előmenetelt.
+(3) A felsőoktatási intézmény annak a doktorandusznak, aki a doktori képzésben az előírt
+krediteket megszerezte, végbizonyítványt (abszolutóriumot) állít ki.
+
+Az OR-ZSE Zsidó Vallástudományi Doktori Iskolájának Szabályzata
+18
+(4) (1) bekezdés (b) albekezdés szerinti szakaszba bekapcsolódhat az is, aki a fokozatszerzésre
+egyénileg készült fel, föltéve, hogy teljesítette a felvételi és a doktori képzés követelményeit
+és teljesítette a komplex vizsgát (a továbbiakban: egyénileg fölkészülő).
+(5) A doktorandusznak a komplex vizsgát követő három éven belül a doktori szabályzatban
+meghatározottak szerint doktori értekezést kell benyújtania. Ez a határidő különös
+méltányolást érdemlő, a Nftv. 45. § (2) bekezdésében szabályozott esetekben, legfeljebb egy
+tanévvel a doktori szabályzatban meghatározottak szerint meghosszabbítható. A
+fokozatszerzési eljárásban a hallgatói jogviszony szüneteltetése legfeljebb két félév lehet.
+Az egyénileg fölkészülőkre vonatkozó szabályok
+18. §
+(1) 0. (1) bekezdés (b) albekezdése szerinti képzési szakaszba a felvételi és a doktori képzés első
+szakasza követelményeinek való megfelelés esetén a komplex vizsga teljesítésével az
+egyénileg fölkészülő is bekapcsolódhat.
+(2) Az egyénileg fölkészülő erre vonatkozó kérelemmel fordul az EDT-hez. A benyújtott kérelmet
+az EDT alaki szempontból ellenőrzi, szükség esetén határidő kitűzésével hiánypótlásra
+szólítva föl a kérelmezőt.
+(3) (1) bekezdésben leírt feltételeknek való megfelelést az EDT határozza, illetve állapítja meg.
+(4) A DI elismeri a komplex vizsgára bocsátás föltételéül meghatározott minimum krediteket.
+(5) A komplex vizsga sikeres teljesítését követően a hallgatói jogviszonyba kerülő doktorandusz
+kérelmére további krediteket is el lehet ismerni. Ekkor 0 (1) bekezdésének (b) albekezdése
+szerinti képzési szakasz időtartama ennek megfelelően csökken.
+A doktoranduszokra vonatkozó rendelkezések
+19. §
+(1) Az államilag támogatott képzésben részt vevő doktorandusz 48 hónapon át állami forrásból
+ösztöndíjat kap. Az ösztöndíj mértékét jogszabály állapítja meg.
+(2) A hallgató – az EDT engedélyével – más DI-ban párhuzamos képzésben vehet részt.
+(3) A párhuzamos képzésben hallgatott tárgyak, illetve kutatási tevékenység elismeréséről a
+témavezető javaslatára az EDT dönt.
+(4) A doktorandusz, témavezetőjének szakmai támogatása mellett, külföldi részképzésben vehet
+részt, a külföldi képzés során végzett munka a doktori programba beszámítható.
+(5) A külföldi részképzésben hallgatott tárgyak, illetve kutatási tevékenység elismeréséről a
+témavezető javaslatára az EDT dönt.
+(6) Az állami ösztöndíjat a legfeljebb hat hónapig tartó külföldi részképzés idejére folyósítani
+kell, de tizenkét hónapon túli távollét esetén már nem. A hattól tizenkét hónapig terjedő
+intervallumban a Doktori Iskola vezetője dönti el, hogy a doktorandusz részesülhet-e
+ösztöndíjban.
+(7) A doktorandusz diákigazolványt igényelhet.
+(8) A doktorandusz kötelezettségei:
+
+Az OR-ZSE Zsidó Vallástudományi Doktori Iskolájának Szabályzata
+19
+(a) Az egyes félévek elején, a megadott határidőig köteles jelezni a NEPTUN tanulmányi
+rendszeren keresztül, képzésének folytatási szándékát.
+(b) A elektronikus tanulmányi rendszerben fölveszi az adott félévre meghirdetett lehetőségek
+közül az előírt és/vagy választott tantárgyakat a témavezetővel való egyeztetést követően.
+(c) A doktorandusz az elektronikus tanulmányi rendszer kezeléséhez igénybe veheti a
+Tanulmányi Hivatal segítségét.
+(9) A doktorandusz fölkészülését és kutatómunkáját a témavezető irányítja és segíti.
+(10) A doktorandusz kutatási programját a Doktori Iskola vezetőjének előterjesztésére az EDT
+véleményezi és hagyja jóvá.
+(11) A doktoranduszok saját intézményi képviselettel rendelkeznek, s doktorandusz
+önkormányzatot (DÖK-öt) hozhatnak létre az Nftv. 63. §-ának megfelelően.
+(12) Ha az államilag támogatott hallgatói létszámkeretre fölvett hallgatónak a tanulmányai
+befejezése előtt megszűnik a hallgatói jogviszonya, vagy tanulmányait költségtérítéses
+képzésben folytatja tovább, helyére a felsőoktatási intézményben költségtérítéses formában
+tanulmányokat folytató hallgató léphet. Erről az EDT dönt.
+(13) Amennyiben a doktorandusz (8) bekezdés a) pontjában leírtak helyett a NEPTUN tanulmányi
+rendszerben a félév státuszát passzívra állítja, akkor hallgatói jogviszonya szünetel. A
+szünetelésére vonatkozó szabályok:
+(a) A hallgatói jogviszony egybefüggő szüneteltetésének ideje nem lehet hosszabb, mint két
+félév.
+(b) A hallgató több alkalommal is élhet a hallgatói jogviszonyának szüneteltetésével.
+(c) Az első szünetelésre csak az első szemeszter sikeres teljesítése után kerülhet sor (kivéve
+lásd SZMSZ 231. § (2)).
+(d) Az önköltséges képzésben részt vevő doktoranduszt hallgatói jogviszony szünetelése
+alatt az önköltség fizetési kötelezettség nem terheli.
+(14) A doktorandusz doktori feladatain túlmenő kötelezettségeket 0 (2) bekezdése szerint
+vállalhat.
+(15) Ha a doktorandusz a komplex vizsgát nem tudja teljesíteni, a következő nappal megszűnik a
+hallgatói jogviszonya.
+(16) A felvételt nyert doktorandusznak a beiratkozáskor nyilatkozatot kell aláírnia arról, hogy a
+doktori képzésre vonatkozó dokumentumokat figyelmesen tanulmányozta, azokból
+kötelezettségeit és jogait maradéktalanul megismerte.
+Más egyetemről érkező doktoranduszokra vonatkozó rendelkezések
+20. §
+(1) A Doktori Iskolába részképzésre jelentkező doktoranduszok fogadásról az EDT dönt. E döntés
+jogát átruházhatja a Doktori Iskola vezetőjére.
+(2) A más egyetemről érkező, részképzésben részt vevő doktorandusz számára a képzés végén a
+Doktori Iskola igazolást ad ki, mely részletesen föltünteti az elvégzett tanegységeket, azok
+kreditértékét és értékelését.
+(3) (2) szerinti igazolás kérésre és térítés ellenében idegen nyelven is kiadható.
+
+Az OR-ZSE Zsidó Vallástudományi Doktori Iskolájának Szabályzata
+20
+(4) (2) szerinti igazolás magyar és az angol nyelven történő első kiállítása térítésmentes.
+Egyes hallgatók közös doktori képzése (co-tutelle)
+21. §
+(1) A rektor keretmegállapodást köthet külföldi egyetemmel egyes hallgatók kettős témavezetésű
+doktori képzésének biztosítására (úgynevezett co-tutelle keretmegállapodás). Ilyen
+megállapodás megkötését az Egyetemi Doktori Tanács is kezdeményezheti a rektornál.
+(2) (1) bekezdés szerinti szerződés csak akkor köthető, ha az annak alapján megszerzett doktori
+fokozat eleget tesz a jelen Szabályzatban meghatározott követelményeknek.
+(3) A szerződésnek rendelkeznie kell a tanulmányok folytatásának rendjéről, a két oktatási
+intézményben folytatott tanulmányi időről és annak ütemezésről, a beiratkozás, a
+finanszírozás szabályairól, a tanulmányok szüneteltetésnek és megszüntetésének
+lehetőségéről, a doktori eljárás különleges szabályairól, a doktori értekezés és a tézisek
+nyelvéről, a doktori fokozatot tanúsító oklevél kiállításának szabályairól.
+(4) (1) bekezdés szerinti keretmegállapodást magyar nyelven is el kell készíteni. A szerződési
+mintát a rektor utasításban szabályozza. Ettől eltérni csak nemzetközi egyezmény vagy a
+szerződő másik félre vonatkozó külföldi jogszabály alapján lehet. Az aláírt
+keretmegállapodást, illetőleg a szerződést – a rektor nevében – a Rektori Hivatal jelenti be az
+Oktatási Hivatalnak nyilvántartásba vétel céljából.
+Fokozatszerzés
+Közös rendelkezések
+22. §
+(1) A fokozatszerzési eljárás:
+(a) 0 (1) bekezdés (a) pontjában megnevezett hallgatók estében a végbizonyítvány
+(abszolutórium) megszerzését követő eljárás, melyre külön kell bejelentkezni,
+(b) 0 (1) bekezdés (b) pontjában megnevezett hallgatók estében a fokozatszerzési eljárás a
+kutatási és disszertációs szakasz.
+(2) A fokozat megszerzésének feltételei a korábbi hároméves képzés elvégzése után abszolvált
+hallgatók számára:
+(a) a doktori szigorlat eredményes letétele,
+(b) a Doktori Iskola korábbi, 2014-es Doktori Szabályzatának 27–29. §-aiban meghatározott
+feltételek teljesítése.
+(3) A fokozat megszerzésének feltételei a doktori képzésben:
+(a) a komplex vizsga eredményes letétele,
+(b) az önálló tudományos munkásságának a DI működési szabályzata szerinti dokumentálása,
+(c) az előírt 240 kredit teljesítésével a végbizonyítvány (abszolutórium) megszerzése,
+(d) a nyelvi követelmények teljesítése,
+(e) a kutatómunka eredményeit kifejtő, jelen szabályzat 0-ban részletezett tudományos
+doktori értekezés benyújtása,
+
+Az OR-ZSE Zsidó Vallástudományi Doktori Iskolájának Szabályzata
+21
+(f) a kutatómunka eredményeinek és a doktori értekezésnek nyilvános vita során történő
+megvédése.
+(4) A fokozatszerzésre vonatkozó eljárás megindítását a korábbi hároméves képzésben
+abszolutóriumot szerzetteknek kérelmezniük kell.
+(5) Fokozatszerzésre a doktori képzésben nem szükséges külön jelentkezni, a komplex vizsga
+sikeres teljesítésével és a következő félévre való beiratkozással a fokozatszerzési eljárás
+kezdetét veszi.
+A fokozatszerzési eljárásra történő jelentkezés
+23. §
+(1) A korábbi hároméves képzés után szerzett abszoluróriummal:
+(a) fokozatszerzési eljárásra jelen szabályzat függelékének e szerinti nyomtatványon, az ott
+megjelölt mellékletek csatolásával kell jelentkezni.
+(b) A beérkezett jelentkezést a DI titkársága alaki szempontból ellenőrzi, szükség esetén
+határidő kitűzésével hiánypótlásra szólítja föl a pályázót.
+(c) Az alakilag megfelelő pályázatokat az EDT tartalmi és szakmai szempontból vizsgálja.
+Amennyiben a jelentkező által benyújtott dokumentumok alapján megállapítható, hogy a
+fokozatszerzésre történő jelentkezés feltételeinek megfelel, vagyis rendelkezik
+abszolutóriummal, illetve második nyelvvizsgával/nyelvi vizsgával, a doktori témavezető
+javaslata alapján az EDT jóváhagyja a doktori szigorlati tárgyakat vagy témaköröket,
+valamint javaslatot tesz a szigorlati és/vagy bíráló bizottság összetételére, melyről a DI
+vezetőjének előterjesztése alapján az EDT dönt.
+(d) A fokozatszerzésre irányuló kérelem elfogadásáról vagy elutasításáról az EDT
+határozatban értesíti a jelentkezőt.
+(2) A doktori képzés esetén a komplex vizsga sikeres teljesítésével kezdődik meg a
+fokozatszerzési eljárás, amely a kutatási és disszertációs szakasz.
+A doktorjelölti jogviszony
+24. §
+(1) A doktorjelölti jogviszony a hároméves képzés után szerzett abszolutóriummal doktori
+fokozatszerzési eljárásra jelentkezők esetében a jelentkezés elfogadásával jön létre. A
+doktorjelölti jogviszony keretében kell teljesíteni a doktori cím megszerzéséhez szükséges
+követelményeket.
+(2) A doktorandusz a komplex vizsgát követő három éven belül jelen szabályzat 0-ában
+meghatározottak szerinti doktori értekezést nyújt be.
+(3) Ha a jelölt különös méltányolást érdemlő okból a komplex vizsgát követő három éven belül
+még nem tud disszertációt benyújtani, akkor az Egyetemi Doktori Tanács az értekezés
+megírására fordított időt legfeljebb tizenkét hónappal meghosszabbíthatja.
+(4) A fokozatszerzési eljárásban a hallgatói jogviszony szünetelése legfeljebb két félév lehet.
+(5) A doktorjelölt jogaira és kötelezettségeire – ha jogszabály másként nem rendelkezik – a
+hallgatói jogokra és kötelezettségekre vonatkozó szabályokat kell alkalmazni.
+
+Az OR-ZSE Zsidó Vallástudományi Doktori Iskolájának Szabályzata
+22
+(6) A doktorjelölti jogviszony létrejöttekor a DI doktorjelölti törzslapot állít ki.
+(7) A doktorjelölti jogviszony megszűnik a fokozatszerzési eljárás lezárásával, vagy a 2016.
+szeptember elseje előtt indult képzés esetén akkor, ha a doktorjelölt a jogviszony létesítésének
+napjától számított két éven belül nem nyújtja be a doktori értekezését.
+A doktori szigorlat
+25. §
+(1) A doktori szigorlat a korábbi hároméves doktori képzés után abszolvált doktorjelölt tágabb
+kutatási szakterületén szerzett ismereteinek összefoglaló, áttekintő jellegű ismeretellenőrzési
+formája az EDT által jóváhagyott tárgyak vagy témakörök szerint.
+(2) A doktori szigorlatoztatásban kizárólag tudományos fokozattal (CSc, PhD, indokolt esetben
+DLA) rendelkező oktató, illetve kutató működhetik közre.
+(3) A doktori szigorlatot a fokozatszerzésre történő jelentkezési kérelem elfogadásától számított
+két éven belül Doktori Szigorlati Bizottság előtt kell letenni. A doktorjelölt témavezetője nem
+lehet a bizottság tagja.
+(4) A Doktori Szigorlati Bizottságot az EDT választja, a következő összetételben:
+(a) elnök: az Egyetemmel foglalkoztatási jogviszonyban lévő egyetemi tanár, habilitált
+egyetemi docens, habilitált főiskolai tanár vagy az Egyetem professor emeritusa lehet.
+(b) tagok: legalább 2 fő, a szigorlati tárgyaknak, témaköröknek megfelelő kutatási területen
+működő, tudományos fokozattal rendelkező oktató, kutató, akik közül legalább egy nem
+áll az egyetemmel foglalkoztatási jogviszonyban,
+(c) jegyző: az adott kutatási területen jártas, az Egyetemmel foglalkoztatási jogviszonyban
+álló oktató, kutató vagy doktorandusz hallgató. A jegyző nem rendelkezik szavazati
+joggal.
+(5) A doktori szigorlat értékelése során a bizottság tagjai egyenként pontozzák a doktorjelölt
+teljesítményét 1-5 fokozatú skálán. A szigorlat minősítése a pontok egyszerű számtani átlaga
+(az átlagpont) alapján állapítandó meg. Az eredményt közvetlenül a szigorlat után ki kell
+hirdetni. A szigorlat eredménye az átlagpont alapján az alábbiak szerint határozandó meg:
+summa cum laude 5,00 – 4,35
+cum laude 4,34 – 3,65
+rite 3,64 – 3,00
+insufficienter 2,95 – 1,00
+(6) Sikertelen a szigorlat, ha eredménye insufficienter.
+(7) Sikertelen szigorlat javítására hat hónap elteltével, egyszer van mód.
+(8) A szigorlat időpontját a doktorjelölt témavezetője egyezteti és azt legalább 10 nappal a
+szigorlat előtt jelzi az EDT felé. A doktori szigorlattal kapcsolatos adminisztrációs feladatokat
+a DI titkársága látja el.
+(9) A doktori szigorlatról jegyzőkönyvet vezet a jegyző, melyet a tagok aláírásukkal hitelesítenek.
+A jegyzőkönyv nyilvános.
+
+Az OR-ZSE Zsidó Vallástudományi Doktori Iskolájának Szabályzata
+23
+(10) A védésre csak a doktori szigorlat letétele után kerülhet sor.
+A komplex vizsga
+26. §
+(1) A komplex vizsga a doktori képzésben részt vevő doktorandusz kutatási szakterületén szerzett
+ismereteinek összefoglaló, áttekintő jellegű ismeret-ellenőrzési formája. Ennek keretében
+vizsgálja a bizottság a jelölt képességét arra, hogy meg tudja-e írni a disszertációját az
+elkövetkező két-három éven belül.
+(2) A komplex vizsgában kizárólag tudományos fokozattal (CSc, PhD, indokolt esetben DLA)
+rendelkező oktató, illetve kutató működhetik közre.
+(3) A komplex vizsga két részből áll, melyek az alábbi sorrendben követik egymást:
+(a) elméleti rész: a vizsgázó elméleti felkészültségét mérik fel legalább két tárgyból és/vagy
+témakörből tett vizsgán; a tárgyak és/vagy témakörök listáját a Doktori Iskola képzési
+terve tartalmazza. Az elméleti vizsgának lehet írásbeli része is.
+(b) disszertációs rész: a vizsgázó tudományos előrehaladásáról ad számot. A vizsgázó előadás
+formájában ad számot szakirodalmi ismereteiről, beszámol kutatási eredményeiről,
+ismerteti a doktori képzés második szakaszára vonatkozó kutatási tervét, valamint a
+disszertáció elkészítésének és az eredmények publikálásának ütemezését.
+(4) A komplex vizsgát a képzési és kutatási szakasz lezárásaként a negyedik aktív félév végén
+kell teljesíteni.
+(5) A komplex vizsgát a komplex vizsgabizottság előtt kell letenni, amely legalább három tagból
+áll. A vizsgabizottságnak nem lehet tagja az érintett doktorandusz témavezetője, de a komplex
+vizsgára meg kell hívni.
+(6) A komplex vizsgabizottságot az EDT jelöli ki a következő összetétellel:
+(a) elnök: az Egyetemmel foglalkoztatási jogviszonyban álló egyetemi tanár, habilitált
+egyetemi docens, habilitált főiskolai tanár, vagy az MTA doktora címmel rendelkező
+oktató, kutató, továbbá az Egyetem professor emeritusa lehet.
+(b) tagok: két fő, a vizsga tárgyainak megfelelő kutatási területen működő vezető oktató,
+tudományos fokozattal rendelkező kutató, a tagok közül legalább egy nem áll az
+egyetemmel foglalkoztatási jogviszonyban,
+(c) jegyző: az adott kutatási területen jártas, az Egyetemmel foglalkoztatási jogviszonyban
+álló oktató, kutató vagy doktorandusz hallgató. A jegyző nem rendelkezik szavazati
+joggal.
+(7) (6) bekezdés (b) albekezdése szerinti tagok közül jelölendő ki a pótelnök. A tagokkal
+megegyező számú póttagot is jelölni kell.
+(8) A témavezető előzetesen írásban és/vagy a vizsgán szóban értékeli a vizsgázó munkáját,
+felkészültségét.
+(9) A komplex vizsgáról szöveges értékelést is tartalmazó jegyzőkönyv készül. A vizsgabizottság
+külön-külön értékeli a vizsga elméleti és disszertációs részét.
+(10) A komplex vizsga értékelése kétfokozatú, megfelelt vagy nem megfelelt minősítés lehet.
+
+Az OR-ZSE Zsidó Vallástudományi Doktori Iskolájának Szabályzata
+24
+(11) A komplex vizsga sikeres, amennyiben a bizottság tagjainak több mint fele mindkét
+vizsgarészt megfeleltnek ítéli meg.
+(12) A sikertelen elméleti vizsga esetén ez a rész az adott vizsgaidőszakban egy alkalommal
+ismételhető.
+(13) A komplex vizsgát követő képzési szakaszban a doktorandusz legföljebb két alkalommal
+készülő disszertációjának egy-egy fejezetét nyilvános vitában védheti meg, amiért őt tíz–tíz
+kreditpont illeti meg.
+a) Egy ilyen fejezetvita kötelező. A témavezető azonban egy másodikat is előírhat.
+b) A fejezetvitára a doktorandusz disszertációjának egy elkészült, legalább 12000 szó
+terjedelmű, a tudományos publikációk szabályai szerint szerkesztett, lábjegyzetelt,
+szakirodalmi hivatkozásokkal és bibliográfiával ellátott fejezetét nyújtja be a
+témavezetőnek.
+c) A témavezető doktori iskola adminisztrátorának segítségével megszervezi a vitát, aki
+azt a honlapon is közzéteszi.
+d) A témavezető által felkért két belső (szükség esetén külső/intézményen kívüli)
+opponens írásos formában is elkészíti az értékelését.
+e) A vita minimum 40, maximum 90 perces, melynek során a doktorandusz további
+szempontokat kap az eddigi kutatási eredmények feldolgozásának korrekciójához és a
+munka folytatásához.
+f) A vita minimum 3 fős bizottság előtt (témavezető, belső bíráló, belső/külső bíráló)
+zajlik.
+g) A fejezetvita tanegység kollokvium, azt a bizottság értékelése alapján a témavezető
+jegyzi.
+h) Az eredményről a doktorandusz részére közvetlenül a vita után tájékoztatást kell adni.
+A doktori értekezéssel és védéssel kapcsolatos rendelkezések
+Az értekezés benyújtásának előfeltételei, ideje, menete
+27. §
+Műhelyvita
+(1) A doktori értekezés benyújtása előtt (egyéni fölkészülés esetén is) műhelyvitát kell lefolytatni,
+melyet a DI vezetőjével közösen a doktorjelölt témavezetője szervez meg.
+(a) A műhelyvita célja, hogy az értekezés tervezet témáját jól ismerő, szakmailag hozzáértő
+közönség tárja föl a dolgozat hiányosságait, tudatosítsa a jelöltben az értekezés értékeit,
+illetve nyújtson segítséget az értekezés minél jobb minőségben történő véglegesítéséhez.
+(2) A műhelyvitára bocsátás feltétele a témavezető írásbeli jóváhagyó nyilatkozatának és az
+értekezés egy fűzött példányának a DI Titkárságára való benyújtása, valamint a 28. § (1) (b)-
+ben megadott mennyiségű és minőségű publikációk megléte. A feltételek fennállását a DI
+vezetője bírálja el, és ez alapján dönt a műhelyvita megrendezhetőségéről.
+(3) A Doktori Iskola vezetője az EDT javaslatára az egyik, az ún. belső bírálót a DI oktatói közül,
+míg a másikat, az ún. külső bírálót a DI szervezetétől független szakértők közül kéri föl. A
+
+Az OR-ZSE Zsidó Vallástudományi Doktori Iskolájának Szabályzata
+25
+bírálók a vita előtt legalább két héttel megkapják a műhelyvitára bocsájtott értekezés kéziratát.
+Bírálati szakvéleményüket tartoznak írásban benyújtani.
+(4) A műhelyvita levezető elnöke a Doktori Iskola „egyetemi tanár” munkaköri címmel
+rendelkező egyik törzstagja.
+(5) A műhelyvitára meg kell hívni a Doktori Iskola oktatóit, kutatóit, hallgatóit. További
+személyek bevonásáról a Doktori Iskola vezetője dönt.
+(6) A műhelyvita során állást kell foglalni arról, hogy az értekezés:
+(a) A választott témát a korszerű kutatási módszereket alkalmazva, és minden fontosabb
+részletére kiterjedően készült-e?
+(b) Megfelel-e a tartalmi és a formai követelményeknek?
+(c) A jelölt önálló tudományos kutatói tevékenységének eredménye-e?
+(d) Tartalmaz-e új tudományos eredményt, eredményeket?
+(7) A műhelyvitáról jegyzőkönyvet kell készíteni, mely a benyújtott értekezéshez mellékelendő,
+mely tartalmazza a résztvevők körét, kérdéseik és megállapításaik lényegét, valamint a vita
+összegzett állásfoglalását, amely lehet:
+(a) az értekezés átdolgozás nélkül (vagy kisebb, lényeget nem érintő átdolgozásokkal)
+további eljárásra újabb műhelyvita megtartása nélkül alkalmas;
+(b) az értekezés lényeget érintő átdolgozásokkal, újabb műhelyvita megtartása nélkül további
+eljárásra alkalmas;
+(c) az értekezés csak teljes átdolgozással, újabb műhelyvita megtartásával alkalmas a további
+eljárásra.
+(8) A vita összegzett állásfoglalásának kialakításában a műhelyvita végén történő nyílt
+szavazásban csak azok a tudományos fokozattal rendelkező személyek vehetnek részt, akik a
+műhelyvita során mindvégig jelen voltak. Szavazategyenlőség esetén a levezető elnök döntése
+mérvadó.
+(9) Sikertelen műhelyvita esetén a doktorandusz még két lehetőséget kap, harmadszori elutasítás
+után ugyanazon értekezéssel többé nem próbálkozhat.
+(10) A műhelyvita jegyzőkönyve mellett jelenléti ív is készítendő, mely tartalmazza a résztvevők
+nevét, tudományos fokozatát, munkahelyét, elérhetőségeit és aláírását.
+(11) A műhelyvita lefolytatásáról készült jegyzőkönyvet, az opponensi véleményeket és a jelenléti
+ívet az EDT-hez kell benyújtani a DI titkárságán keresztül.
+(12) A műhelyvita anyagát a Doktori Iskola korlátozottan teheti nyilvánossá.
+A doktori értekezés benyújtása
+(1) A doktori értekezés benyújtása:
+(a) A hároméves képzés utáni abszolutóriummal rendelkező hallgató esetén a jelentkezéssel
+egyidejűleg, vagy az elfogadást követő két éven belül a doktorjelöltnek be kell nyújtania
+a doktori értekezését, de minden esetben a műhelyvita lefolytatását követően. A
+műhelyvita lefolytatásáról készült jegyzőkönyvet és a jelenléti ívet a doktori értekezéssel
+benyújtott anyaghoz csatolja a DI titkára.
+
+Az OR-ZSE Zsidó Vallástudományi Doktori Iskolájának Szabályzata
+26
+(b) A doktori értekezés benyújtásakor igazolni kell három olyan publikáció megjelenését
+vagy közlésre történő elfogadását, mely ISBN vagy ISSN számmal ellátott, lektorált (peer
+reviewed), referált (közismert adatbázisban fellelhető) szakmai kiadványban vagy
+kiadványként jelent meg. Kétséges esetekben az OR-ZSE Tudományos Tanácsa jogosult
+dönteni a publikáció elfogadásában.
+(2) Az (1) bekezdés 0 albekezdése szerinti esetben a doktorjelölt jelen szabályzat függelékének e
+szerinti adatlapon nyújtja be kérelmét a védési eljárásra.
+(3) A DI titkársága alaki szempontból ellenőrzi, szükség esetén határidő kitűzésével hiánypótlásra
+szólítja fel a doktorjelöltet.
+(4) Az alakilag megfelelő pályázatokat az EDT tartalmi és szakmai szempontból vizsgálja.
+Amennyiben a jelentkező által benyújtott dokumentumok alapján megállapítható, hogy a
+védésre történő jelentkezés feltételeinek megfelel, a doktori témavezető javaslata alapján az
+EDT dönt a bírálóbizottság elnökének és tagjainak a személyéről.
+(5) Az értekezéshez a doktorjelöltnek csatolnia kell jelen szabályzat függelékében 38. oldalon
+található szerinti nyilatkozatát arról, hogy:
+(a) az értekezést önállóan készítette,
+(b) a megadott irodalmon kívül más segédeszközt nem használt,
+(c) mások szövegét lehetőleg szó szerint, idézőjelek között, forrásjelöléssel idézi,
+(d) más szerzők eredményeit vagy gondolatait a forrás megadásával használja föl.
+(6) Az értekezés befogadása és nyilvántartásba vétele a DI titkárságának a feladata.
+A doktori értekezésre vonatkozó rendelkezések, elvárások
+28. §
+(1) Az értekezés a doktorjelölt kutatási célkitűzéseit, a vonatkozó szakirodalom összefoglalását,
+a vizsgálati módszereit és eredményeit, az önálló egyéni következtetéseit és új tudományos
+eredményét (eredményeit) bemutató, összegző jellegű munka.
+(2) Az értekezés tartalmazza a következő elemeket:
+(a) a doktorjelölt és témavezetőjének, illetve témavezetőinek nevét, tudományos fokozatát,
+címeit;
+(b) az értekezés címét és alcímét;
+(c) a tudományos probléma megfogalmazását;
+(d) a kutatási célokat;
+(e) a kutatási módszereket;
+(f) az összegző következtetéseket;
+(g) tömör megfogalmazásban az új tudományos eredményt (eredményeket);
+(h) a hivatkozott irodalom jegyzékét;
+(i) a doktorjelöltnek a témakörből készült publikációs jegyzékét;
+(3) Az értekezéssel szembeni további elvárás, hogy az
+(a) feleljen meg a tudományos írásművekkel szemben támasztott formai és tartalmi
+követelményeknek;
+(b) tartalmazzon új tudományos eredményt;
+
+Az OR-ZSE Zsidó Vallástudományi Doktori Iskolájának Szabályzata
+27
+(c) bizonyítsa, hogy a pályázó önálló problémafeltáró, kísérletező, elemző és rendszerező,
+kreatív kutatómunkára alkalmas, az értekezéssel kapcsolatos témakörben mélyreható
+ismeretekkel rendelkezik és azokat alkotó módon képes felhasználni, alkalmazni;
+(d) a témát jól átgondolt és áttekinthető rendszerezésben, korszerűen fejtse ki, majd foglalja
+össze, röviden értékelve a vonatkozó szakirodalmat;
+(e) reálisan határozza meg saját kutatási célkitűzéseit; plasztikusan mutassa be a saját
+föltevéseit, vizsgálati módszereit és eredményeit, önálló következtetéseit és az ezekből
+fakadó új tudományos eredményt (eredményeket).
+(4) Az értekezés formai követelményei:
+(a) az értekezés mellékletekkel, esetleg függelékkel kiegészített szöveges része legyen
+összhangban a választott kutatási témával;
+(b) legyen ellátva tartalom- és a felhasznált irodalom jegyzékével, az esetlegesen szükséges
+ábrákkal, táblázatokkal, a jelölt eddig, e témában megjelent publikációinak jegyzékével;
+(c) az értekezésen a szerző tüntesse föl az Egyetem és a DI megnevezését, az értekezés címét,
+a pályázó és a témavezető(k) nevét, tudományos fokozatát, munkaköri címét, a megírás
+évét és helyét;
+(d) ha korábban ez nem történik meg, az irodalmi hivatkozások bibliográfiai adatait az
+értekezés végén részletezze, és a szövegben minden egyes előfordulás alkalmával
+egyértelmű utalás történjék a forrásműre;
+(e) az értekezést elsődlegesen magyar nyelven, a papírlap egyik oldalára, Times New Roman,
+Garamond vagy hasonló, úgynevezett francia renaissance–antiqua betűtípussal, 12 pontos
+betűnagysággal, számozott oldalakkal, 1,5 sortávolsággal, keménykötésben (3 pld.) és
+spirálozva (2 pld.) egymással megegyező 5 példányban kell elkészíteni és benyújtani + 1
+példányban elektronikus adathordozón;
+(f) az értekezés – az EDT előzetes hozzájárulása esetén – idegen nyelven is elkészíthető;
+(g) a szerző a nyomtatott változattal egy időben nyújtsa be az értekezés digitális, tartalmában
+és külső megjelenésében a nyomtatott változattal megegyező, egy-egy szabványos (pdf
+és valamilyen szövegszerkesztői formátum)) formátumú tömörítetlen és jelszavazás
+nélküli állományként is;
+(h) a doktori értekezés minimális terjedelme a jegyzetekkel együtt, de a mellékletek nélkül
+legalább 7, legfeljebb 10 szerzői ív = 280.000–400.000 leütés legyen. 400 000 karakternél
+hosszabb terjedelmű értekezés is benyújtható, a terjedelemmel arányos, magasabb
+összegű doktori eljárási díj befizetése mellett. A teljedelembe nem számít bele a
+bibliográfia (irodalomjegyzék), a tartalomjegyzék, a szövegközlés, az ábrák,
+illusztrációk, rajzok vagy egyéb szemléltető anyagok, az esetleges köszönetnyilvánítás,
+illetve az idegen nyelvű rezümé.
+(i) Az értekezésként elfogadható ókori vagy középkori eminens forrásszöveg klasszikus
+vagy zsidó nyelvből történő fordítása esetén az ahhoz készített legalább 90 000
+karakternyi tudományos szaktanulmány. Ebben az esetben a bírálóbizottság a tudományos
+minősítő eljárás során mind a fordítás minőségét, mind pedig a kísérőtanulmány
+szaktudományos kvalitásait vizsgálja;
+
+Az OR-ZSE Zsidó Vallástudományi Doktori Iskolájának Szabályzata
+28
+(j) az értekezés angol és/vagy héber nyelvű összefoglalását.
+(5) A doktori értekezés benyújtásának további feltétele, hogy a doktori értekezés benyújtójának
+ne folyjék ugyanezen tudományágban doktori fokozatszerzési eljárása, illetve ne legyen két
+éven belül sikertelenül zárult doktori védése. A doktori értekezés benyújtásakor a
+doktorjelölt/doktorandusz írásban minderről nyilatkozni is köteles.
+(6) A szabályszerűen benyújtott értekezést a DI titkársága a műhelyvita jegyzőkönyvével és
+mellékleteivel együtt megküldi az opponenseknek, akik a felkéréstől számított két hónapon
+belül, írásban bírálatot készítenek az értekezésről és a tézisekről. A bírálatot három
+példányban, aláírva kell a DI titkárságára eljuttatni.
+(7) Az opponensi bírálatokat a doktorjelölt vagy doktorandusz részére a DI titkársága
+haladéktalanul megküldi, aki azokra legfeljebb egy oktatási hónapon belül köteles írásban
+válaszolni.
+(8) Az értekezés csak két támogató opponensi bírálat és az elfogadott viszontválasz esetén tehető
+közzé a Doktori Iskola saját honlapján, valamint az Országos Doktori Tanács doktori
+adatbázisában, a www.doktori.hu oldalon.
+(9) Amennyiben az egyik opponens bírálata elutasító, akkor az EDT által javasolt harmadik
+hivatalos bírálót kell fölkérni.
+(10) Amennyiben mindkét bírálat, vagy a harmadik opponens bírálata is elutasító, új doktori
+értekezést kell készíteni, mely legkorábban egy naptári év elteltével nyújtható be.
+(11) Ha a bírálók, vagy mások plágium gyanúját jelzik, akkor az EDT fegyelmi vizsgálatot folytat
+le, s amennyiben a plágium beigazolódik, akkor a jelöltet kizárhatja a doktori
+fokozatszerzésből.
+(12) Az értekezés kizárólag (8) bekezdésben foglalt feltételek teljesülése esetén bocsátható
+nyilvános vitára, azaz anélkül nem védhető doktori értekezés.
+A tézisfüzetre vonatkozó rendelkezések
+29. §
+(1) A legfeljebb húsz oldal terjedelmű tézisfüzet magyar és angol nyelven is elkészítendő.
+(2) A tézisfüzet tartalmazza:
+(a) a doktorjelölt és témavezetőjének, illetve témavezetőinek nevét;
+(b) az értekezés címét;
+(c) a tudományos probléma megfogalmazását;
+(d) a kutatási célokat és módszereket;
+(e) az összegző következtetéseket;
+(f) az új tudományos eredményt (eredményeket);
+(g) a doktorjelöltnek a témakörhöz kapcsolódó tudományos publikációs jegyzékét, valamint
+(h) a doktorjelölt szakmai–tudományos életrajzát.
+(3) A doktori értekezés tézisfüzete az önálló tudományos munkásság eredményeit összefoglalóan
+taglalja, az eredményeket egységes, önmagában érthető rendszerben mutatja be, az új
+megállapításokat tételesen, a pályázó szakmai publikációira építve.
+
+Az OR-ZSE Zsidó Vallástudományi Doktori Iskolájának Szabályzata
+29
+(4) A tézisfüzet sokszorosítása és az értekezés nyilvános vitáján a résztvevők között történő
+kiosztása a doktorjelölt feladata.
+A védési eljárás
+30. §
+(1) A doktori értekezés benyújtását követő egy éven belül a doktorjelöltnek vagy a
+doktorandusznak nyilvános vitában kell megvédeni az értekezését a kijelölt bíráló bizottság
+előtt (védési eljárás).
+(2) A bíráló bizottságba csak az értekezés témakörének megfelelő kutatási területen működő,
+tudományos fokozattal (CSc, PhD, indokolt esetben DLA) rendelkező személy jelölhető
+azzal, hogy a tagok közül legalább egy nem áll foglalkoztatási jogviszonyban az Egyetemmel.
+(3) A minimum hat, maximum nyolc fős bíráló bizottság összetétele:
+(a) elnök: az Egyetemmel foglalkoztatási jogviszonyban álló „egyetemi tanár” munkaköri
+címmel rendelkező oktató vagy az egyetemmel foglalkoztatási jogviszonyban álló
+habilitált egyetemi docens, vagy habilitált főiskolai tanár vagy az Egyetem professor
+emeritusa/emeritája.
+(b) tagok:
+i. a belsős tag(ok),
+ii. a bírálók,
+iii. külsős tag
+iv. jegyző: az Egyetemmel foglalkoztatási jogviszonyban álló adjunktus, docens,
+főiskolai vagy egyetemi tanár.
+(c) póttagok: az EDT a vizsga zavartalan lebonyolítása érdekében póttagokat is kijelöl az
+elnök, tag, külsős tag és a jegyző tagok mellé.
+(4) A bíráló bizottságnak nem lehet tagja:
+(a) a témavezető,
+(b) aki a doktorjelölttel az értekezés témakörében közösen publikált,
+(c) más olyan személy, aki a jelölttel függelmi viszonyban áll,
+(d) a doktorjelölt vagy a doktorandusz Ptk. szerinti hozzátartozója,
+(e) vagy akitől az ügy tárgyilagos elbírálása bármely más okból nem várható el.
+(5) Az értekezés nyilvános vitájának időpontját a doktorjelölt témavezetője egyezteti, ügyelve
+arra, hogy az legalább tizennégy nappal a közzétételt követő időpontra essék. A vitáról
+értesíteni kell az Egyetem belső és a szakma országos nyilvánosságát, amiről a DI titkársága
+gondoskodik.
+(6) A doktori értekezést a magyar anyanyelvű doktorjelölt magyar nyelven védheti meg, azonban
+a témavezető kérelmére a védés az EDT előzetes engedélyével idegen nyelven is lefolytatható.
+Amennyiben az értekezés idegen nyelven készült, és a védés is idegen nyelvű, akkor a
+bírálatot az adott idegen nyelven is el kell készíteni. Az idegen nyelvű védés lebonyolításának
+adminisztratív ügyeit és annak költségeit a doktorandusz tartozik fedezni.
+(7) A bíráló bizottság tagjait az EDT kéri föl. A bírálóbizottság összetételével szemben a
+doktorjelölt nyolc napon belül – kizárólag összeférhetetlenség vagy elfogultság esetén – a
+
+Az OR-ZSE Zsidó Vallástudományi Doktori Iskolájának Szabályzata
+30
+EDT-hoz írásban kifogást nyújthat be. Kifogás elfogadása esetén, a bizottságba új tagot kell
+jelölni.
+(8) A védési eljárás (nyilvános vita):
+(a) a vitát a bizottság elnöke nyitja meg és vezeti,
+(b) a témavezető ismerteti a doktorjelölt tudományos életrajzát,
+(c) a doktorjelölt szabad előadásban, legfeljebb 30 percben ismerteti értekezésének téziseit,
+(d) az opponensek ismertetik bírálataikat, a meg nem jelent opponens bírálatát a DI titkára
+ismerteti,
+(e) a doktorjelölt válaszol a bírálatokra,
+(f) a doktorjelölt a bizottsági tagok, a hivatalos bírálók és a jelenlévők felmerülő kérdéseire,
+észrevételeire szóban válaszol,
+(g) a vita lezárását követően a bizottság zárt ülésen, titkos szavazással dönt az értekezés
+elfogadásáról vagy elutasításáról,
+(h) az elnök a szavazás eredményét nyilvánosan kihirdeti,
+(i) a jegyző felolvassa a bizottság állásfoglalását és az elfogadott új vagy újszerű tudományos
+eredményeket.
+(9) (8) bekezdés szerinti eljárásra csakis akkor kerülhet sor, ha a meghirdetett időpontban a bíráló
+bizottság kijelölt tagjai közül jelen van az elnök vagy a pótelnök, minimum az egyik
+opponens, legalább még két tag, valamint a jegyző. Amennyiben az elutasító véleményt
+megfogalmazó bíráló részt vesz a védési eljárásban, úgy távollétében a vita nem folytatható
+le.
+(10) A bíráló bizottság (8) bekezdés (g) albekezdése szerinti zárt ülésen, 1–5 fokozatú skálán
+pontozza a doktorjelölt értekezését és előadását. A pontszámok egyszerű átlagaként ki kell
+számítani az átlagpontot. A védés eredményét az átlagpont alapján az alábbiak szerint kell
+meghatározni:
+summa cum laude 5,00 – 4,35
+cum laude 4,34 – 3,65
+rite 3,64 – 3,00
+insufficienter 2,95 – 1,00
+(11) A védési eljárásról jegyzőkönyv készül.
+A doktori fokozat minősítése
+31. §
+(1) A hároméves képzés abszolutóriumával szerzett doktori fokozat minősítését a szigorlat és a
+védés átlagpontjának egyszerű számtani átlaga alapján kell megállapítani. A fokozat
+minősítése:
+summa cum laude 5,00 – 4,35
+
+Az OR-ZSE Zsidó Vallástudományi Doktori Iskolájának Szabályzata
+31
+cum laude 4,34 – 3,65
+rite 3,64 – 3,00
+(2) A doktori képzésben a doktori fokozat minősítése 0. § (10) bekezdése szerinti minősítéssel
+egyezik meg.
+(3) A DI titkársága a fokozat megszerzése után a doktori értekezés egy nyomtatott példányát
+átadja az Egyetem könyvtárának archiválás céljából, valamint annak elektronikus változatát,
+illetve annak téziseit közzététel céljából föltölti az Országos Doktori Tanács adatbázisába,
+valamint a Doktori Iskola honlapjának megfelelő nyilvántartásába. A DI titkársága a doktori
+fokozatot szerzett személyekről vagy az elutasításokról szóló döntéseket és adatokat átadja a
+Tanulmányi Hivatalnak, hogy az a elektronikus tanulmányi rendszerben történő rögzítés után
+onnan a FIR-be történő adatszolgáltatási kötelezettségnek – a fokozat odaítélésétől, illetve a
+sikertelen eljárás lezárásától számított 15 napon belül az Oktatási Hivatal részére eleget –
+tudjon tenni.
+A doktori oklevél és a doktorrá avatás
+32. §
+(1) A doktori oklevél tartalmazza az Országos Rabbiképző – Zsidó Egyetem nevét, a Zsidó
+Vallástudományi Doktori Iskola bélyegzőjét, az oklevél birtokosának nevét, születésének
+helyét és idejét, a tudományterületet, a tudományágat. Az oklevél és a betétlap jelen szabályzat
+függelékének szerint készül el, amit magyar és angol – kérésre pedig német, latin vagy héber
+– nyelven a DI állít ki.
+(2) A németül, latinul vagy héberül, illetve másodpéldányban kiállított okiratért az Egyetem
+különdíjat számíthat föl.
+(3) Az Egyetem a doktori fokozat megszerzése után a hallgató kérésére két hónapon belül hiteles,
+az odaítélés tényleges dátumával ellátott oklevél-másolatot adhat ki, az eredeti oklevél az
+ünnepélyes félévzáró Szenátus ülésen kerül átadásra.
+(4) A doktori fokozatot szerzett személyeket szemeszterenként egy alkalommal, nyilvános,
+ünnepélyes -EDT ülésen avatják doktorrá.
+(5) A Doktori Iskolában tudományos fokozatot (PhD) szerzett személyek nevük mellett
+használhatják a „PhD” vagy a „Dr.” rövidítést.
+A kitüntetéses doktorrá avatás
+33. §
+(1) Az Egyetem rektora – a köztársasági elnök előzetes hozzájárulásával – „Promotio sub
+auspiciis praesidentis Rei Publicae” kitüntetéssel avatja doktorrá azt, akinek a
+középiskolában és a felsőoktatási intézményben, valamint a doktori képzésben folytatott
+tanulmányai során a teljesítményét mindig a legmagasabbra értékelték, ha az ilyen példás
+
+Az OR-ZSE Zsidó Vallástudományi Doktori Iskolájának Szabályzata
+32
+előmenetelű személy a doktori fokozatszerzési eljárás során is kiemelkedő teljesítményt
+nyújtott. A kitüntetéses doktorrá avatás részletes feltételeit a Kormány állapítja meg.
+(2) A kitüntetéses doktorrá avatást a doktorjelölt az EDT-hez – a nyilvános vitát követő 15 napon
+belül – benyújtott írásbeli kérelemben kezdeményezi. A kérelemhez mellékelni kell a
+Korm. rend. 18. § (1)–(3) bekezdésében meghatározott követelmények teljesülését igazoló
+okiratok hitelesített másolatát.
+(3) A doktori fokozat odaítélése esetén, amennyiben a kérelem megfelel valamennyi feltételnek,
+az Egyetemi Doktori Tanács előterjesztésére a rektor dönt a felterjesztésről, kezdeményezve
+a felsőoktatásért felelős miniszternél a kitüntetéses doktorrá avatást.
+A doktori matricula
+34. §
+(1) A DI titkársága nyilvántartást vezet a doktori fokozatszerzési eljárás részét képező
+szigorlatokról, komplex vizsgákról, munkahelyi vitákról, doktori védésekről és a doktori
+fokozatszerzésekről. Mivel a doktori eljárások nyilvánosak, ezért az odaítélt doktori
+fokozatokról szóló nyilvántartásba bárki betekinthet.
+(2) A tudományos fokozat megszerzését követően a doktori értekezést el kell helyezni az
+Egyetem Könyvtárában. A doktori értekezés nyilvános, bárki számára hozzáférhető.
+(3) A doktori értekezés és annak tézisei nyilvántartását elektronikus formában az intézmény
+honlapján külön adatbázisban magyar és angol, esetleg más, a hittudomány sajátosságainak
+megfelelő nyelven, valamint a Magyar Tudományos Művek Tárában, az általánosan
+elfogadott nemzetközi gyakorlatnak megfelelő (DOI) azonosítóval ellátva bárki számára
+szabadon hozzáférhetővé kell tenni.
+(4) A DI titkársága a sikeres fokozatszerzés tényét, a fokozat odaítélését rögzítő határozat alapján,
+az Egyetem doktori anyakönyvébe bevezeti.
+Egyéb eljárások
+A külföldön szerzett tudományos fokozat honosítása
+35. §
+(1) Az EDT doktori fokozatként honosíthatja a külföldön szerzett tudományos fokozatot akkor,
+ha a tudományos fokozat megszerzésének követelményei megfelelnek, vagy kiegészítő
+feltételek előírásával és azok teljesítésével megfeleltethetők a fokozat megszerzéséhez előírt
+követelményeknek.
+(2) A nosztrifikáció iránti kérelmet a Doktori Iskolához kell benyújtani, mellékelve az előfeltételt
+jelentő egyenértékű egyetemi, MA, MSc végzettséget igazoló és a külföldi tudományos
+fokozatról szóló okmányt, valamint annak magyar nyelvű hiteles fordítását, illetve azt a
+tudományos értekezést, mely a külhoni fokozatszerzés alapját képezte.
+(3) A DI vezetője (2) bekezdés szerinti dokumentumokat és szükség szerint a külföldi eljárás
+alapjául szolgáló értekezést szakmailag fölülvizsgálja, illetve fölülvizsgáltatja, majd az így
+megszületett szakvéleménnyel az EDT elé terjeszti döntéshozatal céljából.
+
+Az OR-ZSE Zsidó Vallástudományi Doktori Iskolájának Szabályzata
+33
+(4) Amennyiben az EDT határozata alapján a tudományos fokozat honosítható, a hiteles fordítás
+a döntésnek megfelelő záradékkal látható el.
+(5) Az EDT határozatában a tudományos fokozat honosítást kiegészítő feltételekhez kötheti
+(különösen, de nem kizárólagosan: az előírt nyelvismeret igazolása, komplex vizsga letétele),
+melyek vállalásáról a kérelmezőnek előzetesen nyilatkoznia kell.
+A doctor honoris causa kitüntető cím
+36. §
+(1) Rektori előterjesztés alapján tiszteletbeli doktori (doctor honoris causa) címet adományozhat
+a Szenátus a nemzetközi elismertséggel rendelkező, tudományos munkássággal és az egyetem
+érdekében kiemelkedő tevékenységet kifejtő személynek.
+(2) A rektor javaslatát az Egyetemi Doktori Tanács előzetesen véleményezi.
+(3) A tiszteletbeli doktorrá avatás ünnepi nyilvános egyetemi doktori tanácsülésen, vagy a
+kitüntetett magyarországi látogatásának alkalmából rendezett egyéb ünnepélyes esemény
+keretei között történik.
+A doktori fokozat visszavonása
+37. §
+(1) Ha az odaítélt doktori fokozatot valaki úgy szerezte meg, hogy tudatosan, részben vagy
+egészben sajátjaként mutatta be más szellemi alkotását, vagy értekezésében tudatosan hamis,
+esetleg hamisított adatokat használt, és ezzel az eljáró testületet vagy személyt megtévesztette,
+illetve tévedésben tartotta, a doktori fokozat visszavonandó.
+(2) A doktori fokozat visszavonása iránti eljárást bárki kezdeményezheti az EDT elnökénél, ha
+(1) bekezdésben foglaltakat igazolja, vagy megalapozottan valószínűsíti.
+(3) A doktori fokozat visszavonásáról az EDT dönt.
+(4) Az EDT elnöke köteles az EDT határozatát kikérni arról, hogy (1) bekezdésben foglaltak
+ténylegesen megállapíthatóak-e az érintett személy fokozatszerző eljárásával kapcsolatban. A
+tudományos fokozat visszavonása iránti eljárás akkor folytatható le, ha a fokozat birtokosa az
+eljárás kezdeményezésekor még él.
+(5) A doktori fokozat visszavonása iránti eljárásban szakértő(k) bízható(k) meg, és meg kell
+hallgatni az érdekeltet. Ha az érdekelt ismételt szabályos értesítés ellenére sem jelenik meg,
+vagy kéri meghallgatásának mellőzését, az EDT a meghallgatás mellőzésével is jogosult
+érdemi döntést hozni.
+(6) Ha az eredeti szerző kezdeményezésére indított eljárásban a szerzői jogok megsértését jogerős
+bírói ítélet az eljárás megindítása előtt már megállapította, az EDT köteles eljárás lefolytatása
+nélkül visszavonni a fokozatot.
+(7) Az EDT ülésén a doktori fokozat visszavonása ügyében az EDT elnöke az előterjesztő.
+(8) A doktori fokozat visszavonásáról az EDT elnöke írásban értesíti az érdekeltet és fölszólítja a
+doktori oklevelének visszaadására.
+(9) Az EDT által visszavont doktori fokozat újabb eljárásban sem szerezhető vissza.
+(10) A jogerős visszavonó határozatot az Egyetem nyilvánosságra hozza.
+
+Az OR-ZSE Zsidó Vallástudományi Doktori Iskolájának Szabályzata
+34
+Jogorvoslati lehetőség
+38. §
+(1) A Doktori Iskola hallgatója vagy a doktori képzésbe jelentkező az EDT doktori ügyekben
+hozott döntése, intézkedése, vagy intézkedésének elmulasztása ellen a jogorvoslattal élhet.
+(2) A fellebbezést a doktorandusz indokolni tartozik.
+(3) A jogorvoslati határidő a közléstől, ennek hiányában a tudomására jutástól számított tizenöt
+nap.
+(4) A jogorvoslati eljárást az Egyetemi Hallgatói Felülbírálati Bizottságon keresztül az SZMSZ
+206–231. §§-ai szerinti rendben kell kezdeményezni és lebonyolítani.
+Minőségbiztosítás
+39. §
+(1) Az EDT az Egyetem minőségbiztosítási mechanizmusainak a keretében, az OR-ZSE
+Szervezeti és Működési Szabályzatának 77–82. §-aiban, Minőségbiztosítási tervben, valamint
+az Akkreditációs és Minőségügyi Bizottságról rendelkező 36. §-ban lefektetett elveknek és
+eljárásrendeknek megfelelően alakítja ki a doktori képzés és fokozatszerzés
+minőségbiztosításának elveit, illetve módszereit, és kíséri nyomon azok megvalósulását, méri
+azok hatékonyságát, állapítja meg azok korrekciójának esetleges szükségességét.
+(2) Az EDT minőségbiztosítási tevékenysége során szorosan együttműködik az Akkreditációs és
+Minőségügyi Bizottsággal.
+(3) Az EDT minőségbiztosító tevékenysége során folyamatosan és folyamataiban kíséri
+figyelemmel a Doktori Iskola működését.
+(a) véleményezi a doktori témahirdetéseket,
+(b) meghatározza a komplex vizsga tárgyait,
+(c) rendszeresen értékeli a doktoranduszok munkáját,
+(d) a komplex vizsga és a fejezetviták keretében ellenőrzi a készülő disszertációk
+tudományos színvonalát,
+(e) hallgatói visszajelzések alapján értékeli a doktori iskola oktatóit,
+(f) az eredmények kiértékelése alapján módosítja a képzési és értékelési rendet.
+(4) Munkájához fölhasználja a doktoranduszoknak és a Doktori Iskolában öt éven belül fokozatot
+szerzetteknek a visszajelzéseit, bevonja a Doktorandusz Önkormányzatot az intézményi
+minőségfejlesztési folyamatokba.
+(5) Az Egyetemi Doktori Tanács az Akkreditációs és Minőségügyi Bizottság által a
+Minőségbiztosítási Szabályzat alapján elkészülő éves Minőségbiztosítási Jelentés-nek a
+doktori képzésre vonatkozó részeit megvitatja, annak alapján, ha szükséges,
+minőségbiztosítási cselekvéstervet készít.
+A doktorandusz hallgatók által fizetendő díjak és térítések
+40. §
+(1) Az állami ösztöndíjban nem részesülő doktorandusz hallgató költségtérítést fizet.
+
+Az OR-ZSE Zsidó Vallástudományi Doktori Iskolájának Szabályzata
+35
+(2) Az Egyetem a képzési költség összegét, a részleges, vagy teljes mentesség eseteit, a fizetendő
+díjak összegét, az önköltség számítás alapján, évről évre nyilvánosságra hozza.
+(3) A szervezett doktori képzésre és egyénileg történő felkészülésre, valamint a doktori
+fokozatszerzésre jelentkezők eljárási, okmány-kiállítási díjat, illetve pótdíjat fizetnek.
+(4) Eljárási, illetve okmány-kiállítási díjat kell fizetni:
+(a) szervezett képzésre, vagy egyéni felkészülésre történő jelentkezésért;
+(b) doktori fokozatszerzési eljárás elindításáért;
+(c) tudományos fokozat honosításáért.
+(5) Pótdíjat kell fizetni a félévenként esedékes tanulmányok folytatásának a regisztrációs
+időszakban történt elmulasztása, valamint késve történő bejelentése esetén, többedszeri
+másolat igénylésekor, okirat vagy igazolás nem angol, illetve magyar nyelven történő
+kiállításáért.
+(6) Valamennyi hallgatói és oktatói részről megjelenő költségtényező összeg évente az EDT
+elnöke és a Pénzügyi, Gazdasági és Személyzeti Hivatal gazdasági vezetője részéről
+újratárgyalásra és szükség esetén korrigálásra kerül.
+(7) Az új díjtételeket az Egyetem a tanév végén a DI honlapján teszi közzé.
+Vegyes és záró rendelkezések
+41. §
+(1) A doktoranduszra az Egyetem Szervezeti és Működési Szabályzata hallgatókra vonatkozó
+rendelkezései csak akkor és annyiban nem hatályosak, amennyiben az adott szabályzati pont
+ezt jelzi.
+(2) A jelen szabályzathoz a következő függelékek tartoznak:
+(a) Jelentkezési lap fokozatszerzési eljárásra ()
+(b) Plágiumnyilatkozat ()
+(3) Jelen szabályzat a Szenátus döntését követő napon lép hatályba.
+(4) A hatálybalépéssel egyidejűleg a korábbi Doktori Szabályzat hatályát veszti.
+(5) Az Egyetem doktori szabályzatát az Egyetem Doktori Iskolájának honlapján is közzé kell
+tenni.
+Budapest, 2023. szeptember 22. – 7. Tishri 5784
+….................................................
+Dr. Balázs Gábor
+rektorhelyettes
+Záradék:
+Jelen szabályzatot a Szenátus 1/12/1/2024. számú határozatával fogadta el.
+A Szabályzat folyamatosan frissül a mindenkori szenátusi határozatok értelmében.
+
+Az OR-ZSE Zsidó Vallástudományi Doktori Iskolájának Szabályzata
+36
+Függelék
+1. sz. melléklet1
+1 Törlésre került az EDT 2020. 02. 25-i ülésén.
+
+Az OR-ZSE Zsidó Vallástudományi Doktori Iskolájának Szabályzata
+37
+2. sz. melléklet
+Jelentkezési lap
+Fokozatszerzési eljárásra (doktorjelölt státusz)
+Törzskönyvi szám:
+Személyi adatok
+Név:
+Születési név:
+Anyja neve: Állampolgárság:
+Nemzetiség:
+Születési hely: év: hó: nap:
+Levelezési cím:
+E-mail címe: Telefonszám:
+Munkahely neve és címe:
+MTMT azonosító (Regisztráció a https://www.mtmt.hu/ oldalon.:
+Képzés típusa állami ösztöndíjas
+költségtérítéses
+egyénileg felkészülő
+Nyelvismeret Foka Típusa Bizonyítvány száma, kelte
+A doktori iskola neve:
+A fogadó tanszék neve:
+A fölkért témavezető (témakiíró) (név, tudományos fokozat, beosztás):
+A téma címe:
+Tudományága:
+A szervezett képzés megkezdésének időpontja:
+A szervezett képzésben halasztott évek száma:
+Az abszolutórium megszerzésének időpontja és a kreditek száma:
+Doktori szigorlat (ha volt) időpontja (év, hó, nap):
+Doktori értekezéstervezet védésének tervezett időpontja (év, hó, nap ):
+Doktori értekezés védésének tervezett időpontja (év, hó, nap):
+Mellékletek:
+Egyetemi oklevél másolata
+Doktori abszolutórium másolata (szervezett képzés esetén)
+Önéletrajz egyes szám harmadik személyben (max. 1 oldal, aláírt)
+Publikációs lista (elsősorban az értekezés témakörében megjelent lektorált magyar és idegen nyelvű publikációk)
+Nyelvvizsga bizonyítványok másolata
+Témavezetői ajánlás
+.…..…..................................................
+Dátum: Jelentkező aláírása
+
+Az OR-ZSE Zsidó Vallástudományi Doktori Iskolájának Szabályzata
+38
+3. sz. melléklet
+Plágiumnyilatkozat
+Alulírott (: ………………........................................) jelen nyilatkozat aláírásával kijelentem, hogy a
+…………………………………………………………………………………………………………
+………………………..
+című doktori értekezés (a továbbiakban: értekezés) önálló munkám, az értekezés készítése során
+betartottam a szerzői jogról szóló 1999. évi LXXVI. tv. szabályait, valamint az Országos Rabbiképző
+– Zsidó Egyetem által előírt, az értekezés készítésére vonatkozó szabályokat, különösen a
+hivatkozások és idézések tekintetében.
+Tudomásul veszem, hogy szakdolgozat esetén plágiumnak/szerzői jogsértésnek számít:
+• szó szerinti idézet közlése idézőjel és hivatkozás megjelölése nélkül;
+• tartalmi idézet hivatkozás megjelölése nélkül;
+• más szerző publikált gondolatainak saját gondolatként történő föltüntetése.
+Alulírott kijelentem, hogy a plágium fogalmát, büntetőjogi és fegyelmi összefüggéseit megismertem,
+és tudományul veszem, hogy plágium esetén értekezésemet az egyetem visszautasítja, utólagos
+kiderülése esetén pedig a plágium alapján odaítélt tudományos fokozatot visszavonhatja.
+Kijelentem továbbá, hogy az értekezés készítése során az önálló munka kitétel tekintetében a
+témavezetőt, a bíráló bizottságot és a fokozatszerzés többi résztvevőjét nem tévesztettem meg.
+Jelen nyilatkozat aláírásával tudomásul veszem, hogy amennyiben bizonyítható, hogy a dolgozatot
+nem magam készítettem, vagy a dolgozattal kapcsolatban szerzői jogsértés ténye merül fel, az
+Országos Rabbiképző – Zsidó Egyetem Doktori Tanácsa az értekezést elfogadhatatlannak minősíti,
+az így szerzett tudományos fokozatot pedig visszavonja.
+….......................................................
+doktorjelölt
+Budapest,……………….
