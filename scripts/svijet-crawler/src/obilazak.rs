@@ -97,6 +97,8 @@ pub async fn obidi(u: Ustanova, staro: Vec<Zapis>, o: Arc<Okolina>) -> Ishod {
     let (mut hostovi, mut vidjeno, mut red, mut skraceno) = (HashMap::<String, Host>::new(), HashSet::<String>::new(), BinaryHeap::new(), false);
     let mut prvi_kvar = None;
     let mut odjeljci = HashMap::<String, u32>::new();
+    // Host na kojem uputa jos nije nadjena trosi cijeli svoj broj zahtjeva, a ne samo prvi dio.
+    let mut nasao: HashSet<String> = staro.values().filter(|z| z.presuda == Some(Presuda::Upute)).filter_map(|z| Url::parse(&z.url).ok()?.host_str().map(str::to_string)).collect();
     let (mut bez_pretrage, mut spora_pretraga) = (HashSet::<String>::new(), HashSet::<String>::new());
     let (mut mapa, mut trazeno, mut http, mut u_letu) = (0, HashSet::<String>::new(), false, FuturesUnordered::new());
     vidjeno.insert(kljuc(&polazna));
@@ -123,7 +125,7 @@ pub async fn obidi(u: Ustanova, staro: Vec<Zapis>, o: Arc<Okolina>) -> Ishod {
             let ime = url.host_str().unwrap_or("").to_string();
             if z.veza.ocjena < 10 && z.veza.vrsta != Vrsta::Pocetna && u.tudji.iter().any(|t| na_webu(svoj(&ime), t)) { continue }
             let h = hostovi.entry(ime.clone()).or_insert_with(|| Host { slobodan: sada, zauzet: false, robots: None, kvarova: 0, radio: false, broj: 0 });
-            if h.odustao() || h.broj >= p.zahtjeva || (h.broj >= p.po_hostu && z.veza.ocjena < 7) { skraceno |= h.radio; continue }
+            if h.odustao() || h.broj >= p.zahtjeva || (h.broj >= p.po_hostu && z.veza.ocjena < 7 && nasao.contains(&ime)) { skraceno |= h.radio; continue }
             let (plodan, jalov) = (iskustvo.plodan(&url), iskustvo.jalov(&url));
             match &h.robots {
                 Some(Err(e)) => {
@@ -258,6 +260,7 @@ pub async fn obidi(u: Ustanova, staro: Vec<Zapis>, o: Arc<Okolina>) -> Ishod {
                 if let Some(prije) = staro.remove(&kljuc(&Url::parse(&z.veza.url).expect("url"))) { if prije.sha == s.sha { s.mirno = prije.mirno + 1 } }
                 if s.vrsta == Vrsta::Pocetna { ishod.web = s.url.clone(); ishod.stanje = if s.veze.is_empty() { "trazi preglednik" } else { "u redu" }.into() }
                 let svoja = pripada(&url, &domene, p.proba);
+                if s.presuda == Some(Presuda::Upute) { nasao.insert(url.host_str().unwrap_or("").to_string()); }
                 s.veze.retain_mut(|v| Url::parse(&v.url).is_ok_and(|x| pripada(&x, &domene, p.proba) || uputa_izvana(v, &x, svoja, &domene)));
                 if s.vrsta == Vrsta::Mapa { s.veze.retain(|v| v.vrsta != Vrsta::Mapa || { mapa += 1; mapa <= 8 }) }
                 if wordpress && svoja && trazeno.insert(ime.clone()) && trazeno.len() <= 6 {

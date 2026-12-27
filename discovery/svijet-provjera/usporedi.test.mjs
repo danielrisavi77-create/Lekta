@@ -53,3 +53,11 @@ test('pregledano.jsonl razlikuje krivu presudu, sken i neprocitano', () => {
   const [r] = usporedi(mjerilo, { ...podaci, stranice: [], pregledano: [z('2.pdf', 'ne'), z('3.pdf', 'sken')] });
   assert.deepEqual(r.redovi.slice(1, 4).map((x) => x.razlog), ['krivo presudjeno', 'sken, nije ocitan', 'nije procitano']);
 });
+
+test('isti dokument na drugoj adresi istog weba je nadjen, a kratko ime ili drugi web nije dokaz', () => {
+  const nalaz = (...url) => ({ ...podaci, upute: url.map((x) => ({ url: x, sha: x })) });
+  const ishod = (trazeno, nadjeno) => usporedi([{ zemlja: 'XX', fakulteti: [{ id: 'a', web: 'https://fa.uni.hr/', ishod: 'nadjeno', upute: [u(trazeno)] }] }], nalaz(nadjeno))[0].po.nadjeno;
+  assert.equal(ishod('fa.uni.hr/stari/Pravila_izrade_rada.pdf', 'https://fa.uni.hr/novi/Pravila_izrade_rada.pdf'), 1);
+  assert.equal(ishod('fa.uni.hr/stari/Upute.pdf', 'https://fa.uni.hr/novi/Upute.pdf'), 0);
+  assert.equal(ishod('fa.uni.hr/stari/Pravila_izrade_rada.pdf', 'https://fb.uni.hr/novi/Pravila_izrade_rada.pdf'), 0);
+});

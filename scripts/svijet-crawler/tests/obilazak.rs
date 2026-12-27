@@ -247,3 +247,18 @@ async fn crawl_delay_ne_ceka_zahtjev_u_tijeku() {
     m.dohvati(&url, "127.0.0.1", "", &znano, 1 << 20).await;
     assert!(t.elapsed() >= Duration::from_millis(290), "razmak iz robots.txt mora vrijediti vec za iduci zahtjev");
 }
+
+#[tokio::test]
+async fn web_bez_upute_dobiva_cijeli_broj_zahtjeva() {
+    let (url, dnevnik) = posluzitelj(true).await;
+    let u = Ustanova { id: "u".into(), drzava: "HR".into(), jezik: "en".into(), url: format!("{url}arhiva/"), ..Default::default() };
+    let uputa = Zapis { ustanova: "u".into(), url: format!("{url}thesis"), vrsta: Vrsta::Stranica, sha: "x".into(), etag: None, izmjena: None, krug: 1, mirno: 0, presuda: Some(Presuda::Upute), naziv: "Thesis guidelines".into(), veze: vec![] };
+    for (staro, sve) in [(vec![], true), (vec![uputa], false)] {
+        dnevnik.lock().unwrap().clear();
+        let mut o = Arc::into_inner(s_granicama(2, 40, 40)).unwrap();
+        o.postavke.po_hostu = 5;
+        obidi(u.clone(), staro, Arc::new(o)).await;
+        let odjeli = dnevnik.lock().unwrap().iter().filter(|x| x.1.starts_with("/odjel/2")).count();
+        assert_eq!(odjeli == 10, sve, "procitano odjela: {odjeli}");
+    }
+}
