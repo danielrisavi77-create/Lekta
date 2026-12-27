@@ -34,6 +34,10 @@ function publishedByGazette(t:string) {
 
 // U složenoj bilješci čitaj autora neposredno uz op. cit., ne prvu riječ objašnjenja.
 function repeatedAuthor(before:string) {
+  // Izvornik može sadržavati točku-zarez. Ime prevoditelja čitaj samo
+  // neposredno nakon izričite oznake izvora i ispred "op. cit.".
+  const translator=/(?:^|\s)Prijevod na temelju:\s+(\p{Lu}[\p{L}’'-]+),\s*(?:\p{Lu}\.\s*){1,3},\s*$/u.exec(before);
+  if(translator) return translator[1];
   const divider=before.lastIndexOf(';');
   const tail=(divider>=0 && legalYears(before.slice(0,divider)).length ? before.slice(divider+1) : before).replace(/[,\s]+$/g,'');
   const match=/(?:^|[,:;\s])((?:du |de |van |von )?\p{Lu}[\p{L}'’\-]+(?:\s+\p{Lu}[\p{L}'’\-]+)?),\s*(?:\p{Lu}\.\s*){1,4}$/u.exec(tail);
@@ -73,7 +77,7 @@ function nonStatuteUse(text:string, pos:number, token:string, kind:string) {
  const before=text.slice(Math.max(0,pos-120),pos);
  const after=text.slice(pos+token.length,pos+token.length+160);
  if(token==='SFRJ' && /Službeni list\s+$/iu.test(before) && /^,\s*br\.\s*\d+\//u.test(after)) return true;
- if(kind==='domesticCase' && /^(?:VTSRH|VUSRH|VKRH|VPSRH)$/u.test(token) && /^,\s*(?:Rev|Revr|Gž|Pž|Usž|Gr1)\s+\d+\//u.test(after)) return true;
+ if(kind==='domesticCase' && /^(?:VTSRH|VUSRH|VKRH|VPSRH)$/u.test(token) && /^,\s*(?:Rev|Revr|Gž|Pž|Usž|Gr1)(?:\s+|-)\d+\//u.test(after)) return true;
  if(token==='CJ' && !before.trim() && /^\.\s*\d+,\s*\d+,\s*\d+/.test(after)) return true;
  if(token==='AA' && /\(Impp\.\s+[\p{L} ]+ $/u.test(before) && after.startsWith(')')) return true;
  // Kratica u naslovu članka ili nazivu časopisa prije volumena.

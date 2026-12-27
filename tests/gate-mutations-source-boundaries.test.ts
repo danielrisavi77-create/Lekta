@@ -64,3 +64,20 @@ test('naslovni izvor prijevoda, datum i kratice u pravnom kontekstu',async()=>{
    expect(await run(s=>once(s,key,key==='!hasAccessDate(t)'?'true':key.replace('if(','if(false && ')))).not.toEqual(expected);
  }
 });
+
+test('izričiti autor prijevoda ima prednost pred naslovom izvornika',async()=>{
+ const obs=(m:typeof law)=>{
+   const note=(author:string)=>'Gai. Inst. 1. 2: „Primjer; nastavak.“ Prijevod na temelju: '+author+', A., op. cit. u bilj. 1.';
+   const mismatch=(author:string)=>m.buildLegalCitationEngine([
+    {id:1,text:'Ivić, A., Naslov djela, Zagreb, 2024., str. 13.'},
+    {id:2,text:note(author)},
+    {id:3,text:'VTSRH, Pž-123/03 od 14. rujna 2006.'}
+   ],[],[]).problems.filter((p:any)=>['opcitAuthor','lawAcronym'].includes(p.kind)).map((p:any)=>p.kind);
+   return [m.legalOpCitData(note('Ivić'))?.author,mismatch('Ivić'),mismatch('Ilić')];
+ };
+ const expected=['Ivić',[],['opcitAuthor']];
+ const run=(mutate:(s:string)=>string)=>withMutants([{relative:'src/citations/legal-citation.ts',mutate}],obs);
+ expect(obs(law)).toEqual(expected);
+ expect(await run(s=>s)).toEqual(expected);
+ expect(await run(s=>once(s,'if(translator) return translator[1];',''))).not.toEqual(expected);
+});
