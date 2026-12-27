@@ -1,0 +1,265 @@
+{
+ "zemlja": "IN",
+ "fakulteti": [
+  {
+   "id": "in-iittp",
+   "naziv": "Indian Institute of Technology Tirupati",
+   "sveuciliste": "Indian Institute of Technology Tirupati",
+   "web": "https://www.iittp.ac.in/",
+   "ishod": "nedostupno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Početna stranica i sitemap.xml vraćaju samo okvir aplikacije bez čitljivih poveznica.",
+   "pregledano": [
+    "https://www.iittp.ac.in/sitemap.xml"
+   ],
+   "upute": []
+  },
+  {
+   "id": "in-iitr",
+   "naziv": "Indian Institute of Technology Roorkee",
+   "sveuciliste": "Indian Institute of Technology Roorkee",
+   "web": "https://www.iitr.ac.in/",
+   "ishod": "nema",
+   "provjereno": "2026-12-27",
+   "biljeska": "Na stranicama Academics i knjižnice nađena je zbirka e-Thesis, bez uputa za pisanje u pregledanom izborniku.",
+   "pregledano": [
+    "https://iitr.ac.in/Academics/Downloads.html",
+    "https://mgcl.iitr.ac.in/"
+   ],
+   "upute": []
+  },
+  {
+   "id": "in-iitdh",
+   "naziv": "Indian Institute of Technology Dharwad",
+   "sveuciliste": "Indian Institute of Technology Dharwad",
+   "web": "https://www.iitdh.ac.in/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Pravilnik za istraživački magisterij, MS-R.7.2 propisuje rok predaje nakon seminara i postupak obrane.",
+   "upute": [
+    {
+     "url": "https://iitdh.ac.in//sites/default/files/2023-10/Senate%20Approved%20MS%20Ordinances.pdf",
+     "sha": "8f0567c748fffc4b395c5265",
+     "vrsta": "diplomski",
+     "oblikovanje": false,
+     "nacin": "web",
+     "nadjenoNa": "https://www.iitdh.ac.in/"
+    }
+   ]
+  },
+  {
+   "id": "in-iith",
+   "naziv": "Indian Institute of Technology Hyderabad",
+   "sveuciliste": "Indian Institute of Technology Hyderabad",
+   "web": "https://www.iith.ac.in/",
+   "ishod": "nema",
+   "provjereno": "2026-12-27",
+   "biljeska": "Post Graduation i Academic Forms sadrže obrasce za ocjenu i izbor ispitivača. Nisu nađene upute za izradu rada.",
+   "pregledano": [
+    "https://iith.ac.in/academics/post-graduate/",
+    "https://iith.ac.in/academics/forms/"
+   ],
+   "upute": []
+  },
+  {
+   "id": "in-iitb",
+   "naziv": "Indian Institute of Technology Bombay",
+   "sveuciliste": "Indian Institute of Technology Bombay",
+   "web": "https://www.iitb.ac.in/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Upute Academic Office iz srpnja 2025. za više razina studija, odjeljak 2.1 propisuje Times New Roman 12 pt i prored 1,5.",
+   "upute": [
+    {
+     "url": "https://acad.iitb.ac.in/sites/default/files/Guidelines%20for%20preparation%20for%20synopsis-thesis-dissertations-reports.pdf",
+     "sha": "0ce9b263a9152f4e95b0f5a6",
+     "vrsta": "vise",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://acad.iitb.ac.in/academics/rules/guidelines"
+    }
+   ]
+  },
+  {
+   "id": "in-iitd",
+   "naziv": "Indian Institute of Technology Delhi",
+   "sveuciliste": "Indian Institute of Technology Delhi",
+   "web": "https://www.iitd.ac.in/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Doktorski pravilnik, odjeljak R.14 i obrazac za predaju disertacije.",
+   "upute": [
+    {
+     "url": "https://academics.iitd.ac.in/wp-content/uploads/2026/09/PhD_Ordinances_Regulations_Updated_Senate23092026.pdf",
+     "sha": "af69c3cb4e706da4efe00105",
+     "vrsta": "doktorski",
+     "oblikovanje": false,
+     "nacin": "web",
+     "nadjenoNa": "https://academics.iitd.ac.in/ph-d-ordinance/"
+    }
+   ]
+  },
+  {
+   "id": "in-iitgoa",
+   "naziv": "Indian Institute of Technology Goa",
+   "sveuciliste": "Indian Institute of Technology Goa",
+   "web": "https://www.iitgoa.ac.in/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Priručnik M.Tech, odjeljak 5.7 uređuje predaju nakon obrane i obvezni obrazac.",
+   "upute": [
+    {
+     "url": "https://iitgoa.ac.in/wp-content/uploads/MTech_Manual_Ver-2.0.pdf",
+     "sha": "a115ef633f923bc1e8e1f45e",
+     "vrsta": "diplomski",
+     "oblikovanje": false,
+     "nacin": "web",
+     "nadjenoNa": "https://iitgoa.ac.in/academic-rules-regulations/"
+    }
+   ]
+  },
+  {
+   "id": "in-iitrpr",
+   "naziv": "Indian Institute of Technology Ropar",
+   "sveuciliste": "Indian Institute of Technology Ropar",
+   "web": "https://www.iitrpr.ac.in/",
+   "ishod": "nedostupno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Početna stranica i sitemap.xml ne daju čitljiv sadržaj ni poveznice u statičkom prikazu.",
+   "pregledano": [
+    "https://www.iitrpr.ac.in/sitemap.xml"
+   ],
+   "upute": []
+  },
+  {
+   "id": "in-iitjammu",
+   "naziv": "Indian Institute of Technology Jammu",
+   "sveuciliste": "Indian Institute of Technology Jammu",
+   "web": "https://www.iitjammu.ac.in/",
+   "ishod": "nedostupno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Početna stranica i sitemap.xml vraćaju okvir aplikacije bez poveznica u statičkom prikazu.",
+   "pregledano": [
+    "https://www.iitjammu.ac.in/sitemap.xml"
+   ],
+   "upute": []
+  },
+  {
+   "id": "in-iitj",
+   "naziv": "Indian Institute of Technology Jodhpur",
+   "sveuciliste": "Indian Institute of Technology Jodhpur",
+   "web": "https://www.iitj.ac.in/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Academic Regulations, odjeljak 26.10 uređuje predaju i ocjenu doktorskog rada.",
+   "upute": [
+    {
+     "url": "https://www.iitj.ac.in/office-of-academics/en/academic-regulations",
+     "sha": "930af6223eec9dd844725839",
+     "vrsta": "doktorski",
+     "oblikovanje": false,
+     "nacin": "web",
+     "nadjenoNa": "https://www.iitj.ac.in/office-of-academics/en/academics"
+    }
+   ]
+  },
+  {
+   "id": "in-iitkgp",
+   "naziv": "Indian Institute of Technology Kharagpur",
+   "sveuciliste": "Indian Institute of Technology Kharagpur",
+   "web": "https://www.iitkgp.ac.in/",
+   "ishod": "nema",
+   "provjereno": "2026-12-27",
+   "biljeska": "U pregledima akademskih programa i knjižnice nije pronađen priručnik za izradu rada.",
+   "pregledano": [
+    "https://www.iitkgp.ac.in/navpage/academics",
+    "https://www.iitkgp.ac.in/academics-library"
+   ],
+   "upute": []
+  },
+  {
+   "id": "in-iitp",
+   "naziv": "Indian Institute of Technology Patna",
+   "sveuciliste": "Indian Institute of Technology Patna",
+   "web": "https://www.iitp.ac.in/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Upute M.Tech i priručnik za doktorande propisuju oblikovanje naslova, Times New Roman ili Arial i margine.",
+   "upute": [
+    {
+     "url": "https://academics.iitp.ac.in/files/mtech_forms/MTech-Thesis-Format-Final-1.pdf",
+     "sha": "6734ef3788e6b96be701451a",
+     "vrsta": "diplomski",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://academics.iitp.ac.in/index.php?option=com_content&view=article&id=78&Itemid=265"
+    },
+    {
+     "url": "https://academics.iitp.ac.in/files/phd_forms/PHD_thesis_manual.docx",
+     "sha": "4c4f8c8d117d320bfe882940",
+     "vrsta": "doktorski",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://academics.iitp.ac.in/index.php?option=com_content&view=article&id=78&Itemid=265"
+    }
+   ]
+  },
+  {
+   "id": "in-iitmandi",
+   "naziv": "Indian Institute of Technology Mandi",
+   "sveuciliste": "Indian Institute of Technology Mandi",
+   "web": "https://www.iitmandi.ac.in/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Pravilnik za doktorande od 2026., odjeljak R.22 uređuje rok predaje i izvještaj o plagiranju.",
+   "upute": [
+    {
+     "url": "https://iitmandi.ac.in/pdf/ordinances/Ordinances_PhD_2026_onwards.pdf",
+     "sha": "79a909f7f1193b3bcf5fc86d",
+     "vrsta": "doktorski",
+     "oblikovanje": false,
+     "nacin": "web",
+     "nadjenoNa": "https://iitmandi.ac.in/ordinances"
+    }
+   ]
+  },
+  {
+   "id": "in-iitism",
+   "naziv": "Indian Institute of Technology (Indian School of Mines) Dhanbad",
+   "sveuciliste": "Indian Institute of Technology (Indian School of Mines) Dhanbad",
+   "web": "https://www.iitism.ac.in/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Standard Format of Thesis nakon 40. stranice doktorskog priručnika za korice propisuje Times New Roman, naslov 24 pt i ime autora 18 pt.",
+   "upute": [
+    {
+     "url": "https://people1.iitism.ac.in/~download/academic_manuals/0ef620e1-617a-4c51-a81a-758af18dd58a.pdf",
+     "sha": "c4728ec0cd0a6eb1e2c0cca3",
+     "vrsta": "doktorski",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://academics.iitism.ac.in/"
+    }
+   ]
+  },
+  {
+   "id": "in-iitk",
+   "naziv": "Indian Institute of Technology Kanpur",
+   "sveuciliste": "Indian Institute of Technology Kanpur",
+   "web": "https://www.iitk.ac.in/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Upute za izradu rada preporučuju A4, određuju margine u 2.2 i dvostruki prored glavnog teksta u 2.5.",
+   "upute": [
+    {
+     "url": "https://www.iitk.ac.in/doaa/data/thesisguide.pdf",
+     "sha": "1c576e006deef1b57868a6cd",
+     "vrsta": "vise",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.iitk.ac.in/doaa/"
+    }
+   ]
+  }
+ ]
+}

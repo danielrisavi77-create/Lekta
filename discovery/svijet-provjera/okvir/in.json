@@ -1,0 +1,145 @@
+{
+ "izvori": [
+  "https://www.iitsystem.ac.in/"
+ ],
+ "fakulteti": [
+  {
+   "id": "in-iitkgp",
+   "naziv": "Indian Institute of Technology Kharagpur",
+   "sveuciliste": "Indian Institute of Technology Kharagpur",
+   "web": "https://www.iitkgp.ac.in/"
+  },
+  {
+   "id": "in-iitb",
+   "naziv": "Indian Institute of Technology Bombay",
+   "sveuciliste": "Indian Institute of Technology Bombay",
+   "web": "https://www.iitb.ac.in/"
+  },
+  {
+   "id": "in-iitm",
+   "naziv": "Indian Institute of Technology Madras",
+   "sveuciliste": "Indian Institute of Technology Madras",
+   "web": "https://www.iitm.ac.in/"
+  },
+  {
+   "id": "in-iitk",
+   "naziv": "Indian Institute of Technology Kanpur",
+   "sveuciliste": "Indian Institute of Technology Kanpur",
+   "web": "https://www.iitk.ac.in/"
+  },
+  {
+   "id": "in-iitd",
+   "naziv": "Indian Institute of Technology Delhi",
+   "sveuciliste": "Indian Institute of Technology Delhi",
+   "web": "https://www.iitd.ac.in/"
+  },
+  {
+   "id": "in-iitg",
+   "naziv": "Indian Institute of Technology Guwahati",
+   "sveuciliste": "Indian Institute of Technology Guwahati",
+   "web": "https://www.iitg.ac.in/"
+  },
+  {
+   "id": "in-iitr",
+   "naziv": "Indian Institute of Technology Roorkee",
+   "sveuciliste": "Indian Institute of Technology Roorkee",
+   "web": "https://www.iitr.ac.in/"
+  },
+  {
+   "id": "in-iitbbs",
+   "naziv": "Indian Institute of Technology Bhubaneswar",
+   "sveuciliste": "Indian Institute of Technology Bhubaneswar",
+   "web": "https://www.iitbbs.ac.in/"
+  },
+  {
+   "id": "in-iith",
+   "naziv": "Indian Institute of Technology Hyderabad",
+   "sveuciliste": "Indian Institute of Technology Hyderabad",
+   "web": "https://www.iith.ac.in/"
+  },
+  {
+   "id": "in-iitp",
+   "naziv": "Indian Institute of Technology Patna",
+   "sveuciliste": "Indian Institute of Technology Patna",
+   "web": "https://www.iitp.ac.in/"
+  },
+  {
+   "id": "in-iitgn",
+   "naziv": "Indian Institute of Technology Gandhinagar",
+   "sveuciliste": "Indian Institute of Technology Gandhinagar",
+   "web": "https://www.iitgn.ac.in/"
+  },
+  {
+   "id": "in-iitj",
+   "naziv": "Indian Institute of Technology Jodhpur",
+   "sveuciliste": "Indian Institute of Technology Jodhpur",
+   "web": "https://www.iitj.ac.in/"
+  },
+  {
+   "id": "in-iitrpr",
+   "naziv": "Indian Institute of Technology Ropar",
+   "sveuciliste": "Indian Institute of Technology Ropar",
+   "web": "https://www.iitrpr.ac.in/"
+  },
+  {
+   "id": "in-iiti",
+   "naziv": "Indian Institute of Technology Indore",
+   "sveuciliste": "Indian Institute of Technology Indore",
+   "web": "https://www.iiti.ac.in/"
+  },
+  {
+   "id": "in-iitmandi",
+   "naziv": "Indian Institute of Technology Mandi",
+   "sveuciliste": "Indian Institute of Technology Mandi",
+   "web": "https://www.iitmandi.ac.in/"
+  },
+  {
+   "id": "in-iitbhu",
+   "naziv": "Indian Institute of Technology (BHU) Varanasi",
+   "sveuciliste": "Indian Institute of Technology (BHU) Varanasi",
+   "web": "https://www.iitbhu.ac.in/"
+  },
+  {
+   "id": "in-iitpkd",
+   "naziv": "Indian Institute of Technology Palakkad",
+   "sveuciliste": "Indian Institute of Technology Palakkad",
+   "web": "https://iitpkd.ac.in/"
+  },
+  {
+   "id": "in-iittp",
+   "naziv": "Indian Institute of Technology Tirupati",
+   "sveuciliste": "Indian Institute of Technology Tirupati",
+   "web": "https://www.iittp.ac.in/"
+  },
+  {
+   "id": "in-iitism",
+   "naziv": "Indian Institute of Technology (Indian School of Mines) Dhanbad",
+   "sveuciliste": "Indian Institute of Technology (Indian School of Mines) Dhanbad",
+   "web": "https://www.iitism.ac.in/"
+  },
+  {
+   "id": "in-iitbhilai",
+   "naziv": "Indian Institute of Technology Bhilai",
+   "sveuciliste": "Indian Institute of Technology Bhilai",
+   "web": "https://www.iitbhilai.ac.in/"
+  },
+  {
+   "id": "in-iitgoa",
+   "naziv": "Indian Institute of Technology Goa",
+   "sveuciliste": "Indian Institute of Technology Goa",
+   "web": "https://www.iitgoa.ac.in/"
+  },
+  {
+   "id": "in-iitjammu",
+   "naziv": "Indian Institute of Technology Jammu",
+   "sveuciliste": "Indian Institute of Technology Jammu",
+   "web": "https://www.iitjammu.ac.in/"
+  },
+  {
+   "id": "in-iitdh",
+   "naziv": "Indian Institute of Technology Dharwad",
+   "sveuciliste": "Indian Institute of Technology Dharwad",
+   "web": "https://www.iitdh.ac.in/"
+  }
+ ]
+}
