@@ -23,7 +23,8 @@ import { jezikZemlje } from '../../discovery/svijet/jezik.mjs';
 import { createOcr } from '../source-watch/ocr.mjs';
 import { createReader } from '../source-watch/reader.mjs';
 import { fileMightNamePerson } from '../source-watch/text.mjs';
-import { dodaj, odlomci, odziv, zaCitanje, type Procitano, type UzorakDokumenta } from './citanje.mts';
+import { dodaj, odlomci, zaCitanje, type Procitano, type UzorakDokumenta } from './citanje.mts';
+import { izmjeriKrugove, ogledniDokumenti, type Nalaz, type Neovisno } from './mjerilo.mts';
 import { imaVrste, type Zapis } from './izvori.mts';
 
 /** Ispod ovoga krug ne ide na citanje: prvi je krug Svicarske dao 5 zapisa, a dublji 29. */
@@ -45,18 +46,16 @@ const RAD = `.harvest-cache/svijet/${kod}`;
 interface Opis { kod: string; naziv: string; adresa?: string; ocr?: string[] }
 interface Popis { ustanove: { naziv: string; sastavnice: { id: string; naziv: string }[] }[] }
 interface Potvrda { zapisi: Zapis[] }
-interface Nalaz extends UzorakDokumenta { ustanova: string; naziv?: string; presuda: string }
 interface Dokument extends Nalaz { datoteka: string; odlomci: string[]; sken?: boolean }
 
 const opis = json<Opis[]>('discovery/svijet/zemlje.json')!.find((z) => z.kod === kod.toUpperCase());
 const popis = json<Popis>(`discovery/svijet/ustanove/${kod}.json`);
 const potvrdaPut = `discovery/svijet/potvrda/${kod}.json`;
 /** Ogledni dokumenti: vlastiti popis i neovisno mjerilo druge provjere, ako ga zemlja ima. */
-const neovisno = json<{ fakulteti: { id: string; upute?: UzorakDokumenta[] }[] }>(`discovery/svijet-provjera/mjerilo/${kod}.json`)?.fakulteti ?? [];
-const ogledni = [
-  ...neovisno.flatMap((f) => f.upute ?? []),
-  ...(json<{ dokumenti: UzorakDokumenta[] }>(`discovery/svijet/mjerilo/${kod}.json`)?.dokumenti ?? []),
-].filter((d, i, svi) => svi.findIndex((x) => x.url === d.url) === i);
+const ogledni = ogledniDokumenti(
+  json<{ dokumenti: UzorakDokumenta[] }>(`discovery/svijet/mjerilo/${kod}.json`)?.dokumenti ?? [],
+  json<Neovisno>(`discovery/svijet-provjera/mjerilo/${kod}.json`)?.fakulteti ?? [],
+);
 
 /** Sve sto zemlja mora imati; `prije` je potrebno vec za citanje, ostalo za objavu. */
 function uvjeti(): { ime: string; ima: boolean; prije?: boolean }[] {
@@ -81,9 +80,7 @@ function trazi(samoPrije: boolean): void {
 async function pripremi(): Promise<void> {
   trazi(true);
   if (!krugovi.length) throw new Error('navedi izlaznu mapu pretrazivaca');
-  const nalazi = krugovi.flatMap((k) => readFileSync(join(k, 'upute.jsonl'), 'utf8').split('\n').filter(Boolean).map((r) => JSON.parse(r) as Nalaz))
-    .filter((n) => n.ustanova.startsWith(`${kod}-`));
-  const mjera = odziv(ogledni, nalazi);
+  const { nalazi, mjera } = izmjeriKrugove(kod, krugovi, ogledni);
   console.log(`odziv: ${mjera.nadeno}/${ogledni.length} poznatih dokumenata`);
   // Prvi krug mora biti dovoljno dubok; dopuna samo dodaje nove dokumente zemlji koja pravila vec ima.
   if (dopuna && !json<Potvrda>(potvrdaPut)?.zapisi.length) throw new Error(`${kod}: --dopuna trazi zemlju koja vec ima pravila`);
