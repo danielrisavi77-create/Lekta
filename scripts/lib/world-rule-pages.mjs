@@ -9,7 +9,7 @@ export const COUNTRY_SLUGS = {
   MK: 'sjeverna-makedonija',
 };
 
-export const worldUnitPath = (country, unitId) => `/fakulteti/${COUNTRY_SLUGS[country]}/${unitId}/`;
+const worldUnitPath = (country, unitId) => `/fakulteti/${COUNTRY_SLUGS[country]}/${unitId}/`;
 
 const cm = (n) => String(n).replace('.', ',');
 /** Kratak zapis koji stane u tablicu na mobitelu. */
