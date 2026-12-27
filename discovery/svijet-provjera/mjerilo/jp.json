@@ -1,0 +1,270 @@
+{
+ "zemlja": "JP",
+ "fakulteti": [
+  {
+   "id": "jp-hokudai",
+   "naziv": "Hokkaido University",
+   "sveuciliste": "Hokkaido University",
+   "web": "https://www.global.hokudai.ac.jp/",
+   "ishod": "nema",
+   "provjereno": "2026-12-27",
+   "biljeska": "Među informacijama za studente i nastavnim uputama (教務情報) nije nađena uputa za rad.",
+   "pregledano": [
+    "https://www.hokudai.ac.jp/for-student/",
+    "https://www.hokudai.ac.jp/gakusei/instruction-info/"
+   ],
+   "upute": []
+  },
+  {
+   "id": "jp-iwate-u",
+   "naziv": "Iwate University",
+   "sveuciliste": "Iwate University",
+   "web": "https://www.iwate-u.ac.jp/english/index.html",
+   "ishod": "nema",
+   "provjereno": "2026-12-27",
+   "biljeska": "Pregled studentskih priručnika i doktorskih studija tehnike i veterine nije dao zasebne upute za rad.",
+   "pregledano": [
+    "https://www.iwate-u.ac.jp/campus/course/post-20.html",
+    "https://www.iwate-u.ac.jp/academics/graduate/se.html",
+    "https://www.iwate-u.ac.jp/academics/graduate/vet.html"
+   ],
+   "upute": []
+  },
+  {
+   "id": "jp-otaru-uc",
+   "naziv": "Otaru University of Commerce",
+   "sveuciliste": "Otaru University of Commerce",
+   "web": "https://english.otaru-uc.ac.jp/",
+   "ishod": "nema",
+   "provjereno": "2026-12-27",
+   "biljeska": "U izbornicima za studente i za studijske programe nisu nađene upute za izradu rada.",
+   "pregledano": [
+    "https://www.otaru-uc.ac.jp/student/",
+    "https://www.otaru-uc.ac.jp/education/"
+   ],
+   "upute": []
+  },
+  {
+   "id": "jp-tokushima-u",
+   "naziv": "Tokushima University",
+   "sveuciliste": "Tokushima University",
+   "web": "https://www.tokushima-u.ac.jp/english/",
+   "ishod": "nema",
+   "provjereno": "2026-12-27",
+   "biljeska": "U pregledima odjela, nastave i studentskog života nisu nađene upute za rad.",
+   "pregledano": [
+    "https://www.tokushima-u.ac.jp/department/",
+    "https://www.tokushima-u.ac.jp/campus/"
+   ],
+   "upute": []
+  },
+  {
+   "id": "jp-tufs",
+   "naziv": "Tokyo University of Foreign Studies",
+   "sveuciliste": "Tokyo University of Foreign Studies",
+   "web": "https://www.tufs.ac.jp/english/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Predaja za ožujak 2027. Sažetak završnog rada za 国際日本学部 traži A4 i oko 400 engleskih riječi ili 1000 japanskih znakova, ovisno o jeziku rada. Diplomske upute traže A4 i oko 2000 japanskih znakova ili 500 riječi na stranom jeziku.",
+   "upute": [
+    {
+     "url": "https://www.tufs.ac.jp/documents/student/graduation/2027march_graduation01.pdf",
+     "sha": "1c5d69ab90c5cdc5133390f0",
+     "vrsta": "zavrsni",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.tufs.ac.jp/student/graduation/ug4_sotsuron.html"
+    },
+    {
+     "url": "https://www.tufs.ac.jp/documents/student/pg-support/ms_thesis/2703_1jp_Instruction_for_submitting_master_thesis.pdf",
+     "sha": "bf189f2a777710d9a3125cc0",
+     "vrsta": "diplomski",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.tufs.ac.jp/student/pg-support/ms_thesis/index.html"
+    }
+   ]
+  },
+  {
+   "id": "jp-yamanashi",
+   "naziv": "University of Yamanashi",
+   "sveuciliste": "University of Yamanashi",
+   "web": "https://www.yamanashi.ac.jp/en/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Kriteriji ocjene diplomskog i doktorskog rada uključuju sustavnost izlaganja i strukturu bez konkretnih pravila prijeloma.",
+   "upute": [
+    {
+     "url": "https://www.yamanashi.ac.jp/wp-content/uploads/2016/01/gakuironbunhyoukakijun_syushi.pdf",
+     "sha": "cadbacdacf8278089d7e92c8",
+     "vrsta": "diplomski",
+     "oblikovanje": false,
+     "nacin": "web",
+     "nadjenoNa": "https://www.yamanashi.ac.jp/about/53"
+    },
+    {
+     "url": "https://www.yamanashi.ac.jp/wp-content/uploads/2016/01/c5edaf13d0c34405137a09dfa97d1551.pdf",
+     "sha": "c1571fbdb484437b9d926f6f",
+     "vrsta": "doktorski",
+     "oblikovanje": false,
+     "nacin": "web",
+     "nadjenoNa": "https://www.yamanashi.ac.jp/about/53"
+    }
+   ]
+  },
+  {
+   "id": "jp-osaka-kyoiku",
+   "naziv": "Osaka Kyoiku University",
+   "sveuciliste": "Osaka Kyoiku University",
+   "web": "https://osaka-kyoiku.ac.jp/en/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Kriteriji za ocjenu radova traže primjereno citiranje i akademski oblik bez preciziranja stila.",
+   "upute": [
+    {
+     "url": "https://osaka-kyoiku.ac.jp/faculty/policy/gakui_kijun.html",
+     "sha": "18eb89930182a8b0a14166fb",
+     "vrsta": "vise",
+     "oblikovanje": false,
+     "nacin": "web",
+     "nadjenoNa": "https://osaka-kyoiku.ac.jp/"
+    }
+   ]
+  },
+  {
+   "id": "jp-shiga-u",
+   "naziv": "Shiga University",
+   "sveuciliste": "Shiga University",
+   "web": "https://www.shiga-u.ac.jp/",
+   "ishod": "nema",
+   "provjereno": "2026-12-27",
+   "biljeska": "U studentskom izborniku i na stranicama obrazovanja, ekonomije i podatkovnih znanosti nisu nađene upute za pisanje rada.",
+   "pregledano": [
+    "https://www.shiga-u.ac.jp/student/",
+    "https://www.edu.shiga-u.ac.jp/",
+    "https://www.econ.shiga-u.ac.jp/",
+    "https://www.ds.shiga-u.ac.jp/"
+   ],
+   "upute": []
+  },
+  {
+   "id": "jp-kagoshima-u",
+   "naziv": "Kagoshima University",
+   "sveuciliste": "Kagoshima University",
+   "web": "https://www.kagoshima-u.ac.jp/en/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Kriteriji za prvu razinu poslijediplomskog studija humanističkih i društvenih znanosti uređuju povjerenstvo i ocjenu rada.",
+   "upute": [
+    {
+     "url": "https://www.kagoshima-u.ac.jp/education/R8-gakushin-jinshaken-hakushizenkikatei.pdf",
+     "sha": "187a781c565b3df7ebb86e2a",
+     "vrsta": "diplomski",
+     "oblikovanje": false,
+     "nacin": "web",
+     "nadjenoNa": "https://www.kagoshima-u.ac.jp/education/post-35.html"
+    }
+   ]
+  },
+  {
+   "id": "jp-nitech",
+   "naziv": "Nagoya Institute of Technology",
+   "sveuciliste": "Nagoya Institute of Technology",
+   "web": "https://www.nitech.ac.jp/eng/index.html",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Kriteriji ocjene diplomskih i doktorskih radova traže primjereno citiranje. Stranica za prijavu doktorata zasebno objavljuje arhivu obrazaca.",
+   "pregledano": [
+    "https://www.nitech.ac.jp/edu/hakase.html"
+   ],
+   "upute": [
+    {
+     "url": "https://www.nitech.ac.jp/edu/thesis_examination_criteria.html",
+     "sha": "06a29e67506870b49277d06f",
+     "vrsta": "vise",
+     "oblikovanje": false,
+     "nacin": "web",
+     "nadjenoNa": "https://www.nitech.ac.jp/edu/"
+    }
+   ]
+  },
+  {
+   "id": "jp-fukuoka-edu",
+   "naziv": "University of Teacher Education Fukuoka",
+   "sveuciliste": "University of Teacher Education Fukuoka",
+   "web": "https://www.fukuoka-edu.ac.jp/english/",
+   "ishod": "nema",
+   "provjereno": "2026-12-27",
+   "biljeska": "Pregled studentske stranice, programa i karte weba nije dao upute za izradu rada.",
+   "pregledano": [
+    "https://www.fukuoka-edu.ac.jp/students_guardian/",
+    "https://www.fukuoka-edu.ac.jp/faculty/",
+    "https://www.fukuoka-edu.ac.jp/sitemap/"
+   ],
+   "upute": []
+  },
+  {
+   "id": "jp-ocha",
+   "naziv": "Ochanomizu University",
+   "sveuciliste": "Ochanomizu University",
+   "web": "https://www.ocha.ac.jp/en/index.html",
+   "ishod": "nema",
+   "provjereno": "2026-12-27",
+   "biljeska": "Nađeni su popisi već obranjenih radova (学位論文), bez uputa za njihovu izradu u pregledanim izbornicima.",
+   "pregledano": [
+    "https://www.ocha.ac.jp/campuslife/index.html",
+    "https://www.dc.ocha.ac.jp/index.html"
+   ],
+   "upute": []
+  },
+  {
+   "id": "jp-kumamoto-u",
+   "naziv": "Kumamoto University",
+   "sveuciliste": "Kumamoto University",
+   "web": "https://ewww.kumamoto-u.ac.jp/en/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Medicinski studij objavljuje kriterije za doktorski rad i završni ispit, uključujući uvjete za prihvaćanje objavljenog članka.",
+   "upute": [
+    {
+     "url": "https://www.kumamoto-u.ac.jp/kyouiku/gakui_shinsa/gakui_shinsa-file/202606_ikyou_hakase.pdf",
+     "sha": "f1bec5f7abde7a4165371368",
+     "vrsta": "doktorski",
+     "oblikovanje": false,
+     "nacin": "web",
+     "nadjenoNa": "https://www.kumamoto-u.ac.jp/kyouiku/gakui_shinsa"
+    }
+   ]
+  },
+  {
+   "id": "jp-shizuoka",
+   "naziv": "Shizuoka University",
+   "sveuciliste": "Shizuoka University",
+   "web": "https://www.shizuoka.ac.jp/english/",
+   "ishod": "nema",
+   "provjereno": "2026-12-27",
+   "biljeska": "Studentska stranica, nastavni poslovi i pregled diplomskih studija nisu dali upute za izradu rada.",
+   "pregledano": [
+    "https://www.shizuoka.ac.jp/public/student/",
+    "https://www.shizuoka.ac.jp/education/affairs/",
+    "https://www.shizuoka.ac.jp/subject/graduate/"
+   ],
+   "upute": []
+  },
+  {
+   "id": "jp-u-fukui",
+   "naziv": "University of Fukui",
+   "sveuciliste": "University of Fukui",
+   "web": "https://www.u-fukui.ac.jp/eng/",
+   "ishod": "nema",
+   "provjereno": "2026-12-27",
+   "biljeska": "Studentski izbornik, karta weba i nastavni poslovi nisu dali upute za izradu rada.",
+   "pregledano": [
+    "https://www.u-fukui.ac.jp/user_student/",
+    "https://www.u-fukui.ac.jp/sitemap/",
+    "https://www.u-fukui.ac.jp/cont_life/academic/"
+   ],
+   "upute": []
+  }
+ ]
+}
