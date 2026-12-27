@@ -3936,6 +3936,164 @@
     ]
   },
   {
+    "id": "de-julius-maximilians-universitat-wurzburg-sve-institut-fur-geographie-und-geologie-b-sc-geographie",
+    "unitId": "de-julius-maximilians-universitat-wurzburg-sve",
+    "name": "Institut für Geographie und Geologie, B.Sc. Geographie",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Institut für Geographie und Geologie, B.Sc. Geographie"
+    ],
+    "rules": {},
+    "facts": [
+      "Veličina slova: 11 ili 12 pt (preporuka)",
+      "Prored: 1,5 (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [
+      "Preporuka izvora, veličina slova: 11 ili 12 pt.",
+      "Preporuka izvora, prored: 1,5."
+    ],
+    "sources": [
+      {
+        "title": "Julius-Maximilians-Universität Würzburg: Studienende gegen ende des studiums",
+        "url": "https://www.geographie.uni-wuerzburg.de/studium/studienende-gegen-ende-des-studiums/"
+      }
+    ]
+  },
+  {
+    "id": "de-julius-maximilians-universitat-wurzburg-sve-medizinische-fakultat",
+    "unitId": "de-julius-maximilians-universitat-wurzburg-sve",
+    "name": "Medizinische Fakultät",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Medizinische Fakultät"
+    ],
+    "rules": {},
+    "facts": [
+      "Veličina slova: 12 pt (preporuka)",
+      "Prored: 1,5 (preporuka)",
+      "Margine: gore 3, dolje 3, lijevo 3, desno 3 cm (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [
+      "Preporuka izvora, veličina slova: 12 pt.",
+      "Preporuka izvora, prored: 1,5.",
+      "Preporuka izvora, margine: gore 3, dolje 3, lijevo 3, desno 3 cm."
+    ],
+    "sources": [
+      {
+        "title": "Julius-Maximilians-Universität Würzburg: Promotion",
+        "url": "https://www.med.uni-wuerzburg.de/fachschaft/studium-klinik/promotion/"
+      }
+    ]
+  },
+  {
+    "id": "de-julius-maximilians-universitat-wurzburg-sve-institut-fur-padagogik-lehrstuhl-fur-empirische-bildungsforschung",
+    "unitId": "de-julius-maximilians-universitat-wurzburg-sve",
+    "name": "Institut für Pädagogik, Lehrstuhl für Empirische Bildungsforschung",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final",
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Institut für Pädagogik, Lehrstuhl für Empirische Bildungsforschung"
+    ],
+    "rules": {
+      "font": [
+        "Arial",
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 3,
+        "right": 4,
+        "bottom": 3,
+        "left": 3
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Arial ili Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 3, dolje 3, lijevo 3, desno 4 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Julius-Maximilians-Universität Würzburg: Abschlussarbeiten",
+        "url": "https://www.paedagogik.uni-wuerzburg.de/bildungsforschung/studium-und-lehre/abschlussarbeiten/"
+      }
+    ]
+  },
+  {
+    "id": "de-julius-maximilians-universitat-wurzburg-sve-institut-fur-deutsche-philologie-lehrstuhl-fur-deutsche-sprachwissenschaft",
+    "unitId": "de-julius-maximilians-universitat-wurzburg-sve",
+    "name": "Institut für deutsche Philologie, Lehrstuhl für deutsche Sprachwissenschaft",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Institut für deutsche Philologie, Lehrstuhl für deutsche Sprachwissenschaft"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Julius-Maximilians-Universität Würzburg: Stilblatt",
+        "url": "https://www.germanistik.uni-wuerzburg.de/sprawi/studium-und-lehre/pruefungen/stilblatt/"
+      }
+    ]
+  },
+  {
     "id": "de-julius-maximilians-universitat-wurzburg-biologie-fachgruppe-didaktik-biologie",
     "unitId": "de-julius-maximilians-universitat-wurzburg-biologie",
     "name": "Fachgruppe Didaktik Biologie",
@@ -5421,6 +5579,40 @@
     ]
   },
   {
+    "id": "de-universitat-greifswald-sve-historisches-institut-seminarski",
+    "unitId": "de-universitat-greifswald-sve",
+    "name": "Historisches Institut",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Historisches Institut"
+    ],
+    "rules": {},
+    "facts": [
+      "Font: Times New Roman (preporuka)",
+      "Veličina slova: 12 pt (preporuka)",
+      "Prored: 1,5 (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [
+      "Preporuka izvora, font: Times New Roman.",
+      "Preporuka izvora, veličina slova: 12 pt.",
+      "Preporuka izvora, prored: 1,5."
+    ],
+    "sources": [
+      {
+        "title": "Universität Greifswald: Tipps zum schreiben von hausarbeiten",
+        "url": "https://geschichte.uni-greifswald.de/institut/mitarbeitende/fachschaftsrat/fsr-tipps/tipps-zum-schreiben-von-hausarbeiten/"
+      }
+    ]
+  },
+  {
     "id": "de-universitat-zu-koln-sve-institut-fur-wirtschaftspolitik",
     "unitId": "de-universitat-zu-koln-sve",
     "name": "Institut für Wirtschaftspolitik",
@@ -5519,6 +5711,42 @@
       {
         "title": "Universität zu Köln: Pruefungsamt lp verbuchung",
         "url": "https://mathedidaktik.uni-koeln.de/lehre/pruefungsamt-lp-verbuchung"
+      }
+    ]
+  },
+  {
+    "id": "de-universitat-zu-koln-sve-mathematisch-naturwissenschaftliche-fakultat-m-sc-biochemistry-and-molecular-medicine",
+    "unitId": "de-universitat-zu-koln-sve",
+    "name": "Mathematisch-Naturwissenschaftliche Fakultät, M.Sc. Biochemistry and Molecular Medicine",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Mathematisch-Naturwissenschaftliche Fakultät, M.Sc. Biochemistry and Molecular Medicine"
+    ],
+    "rules": {
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true
+    },
+    "facts": [
+      "Veličina slova: 12 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Universität zu Köln: Module information",
+        "url": "https://chemie.uni-koeln.de/studium-lehre/biochemistry-and-molecular-medicine-master-of-science/module-information"
       }
     ]
   },
@@ -5874,6 +6102,52 @@
       {
         "title": "Philosophische Fakultät, Universität zu Köln: 2025 10 20 Richtlinien",
         "url": "https://evtheol.phil-fak.uni-koeln.de/sites/evtheol/user_upload/2025-10-20_Richtlinien.pdf"
+      }
+    ]
+  },
+  {
+    "id": "de-universitat-zu-koln-phil-fak-musikwissenschaftliches-institut",
+    "unitId": "de-universitat-zu-koln-phil-fak",
+    "name": "Musikwissenschaftliches Institut",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar",
+      "final",
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Musikwissenschaftliches Institut"
+    ],
+    "rules": {
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 3,
+        "right": 4,
+        "bottom": 3,
+        "left": 2
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 3, dolje 3, lijevo 2, desno 4 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Philosophische Fakultät, Universität zu Köln: Verfassen wissenschaftlicher arbeiten",
+        "url": "https://musikwissenschaft.phil-fak.uni-koeln.de/studium/studium-uebersicht/verfassen-wissenschaftlicher-arbeiten"
       }
     ]
   },
@@ -6270,6 +6544,41 @@
       {
         "title": "Fachhochschule Potsdam: Službene upute",
         "url": "https://www.fh-potsdam.de/medien/dokument/leitfaden-hausarbeiten-emw/download?inline"
+      }
+    ]
+  },
+  {
+    "id": "de-fachhochschule-potsdam-sve-fachbereich-sozial-und-bildungswissenschaften-b-a-bildung-und-erziehung-in-der-kindheit",
+    "unitId": "de-fachhochschule-potsdam-sve",
+    "name": "Fachbereich Sozial- und Bildungswissenschaften, B.A. Bildung und Erziehung in der Kindheit",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar",
+      "final"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Fachbereich Sozial- und Bildungswissenschaften, B.A. Bildung und Erziehung in der Kindheit"
+    ],
+    "rules": {},
+    "facts": [
+      "Veličina slova: 12 ili 11 pt (preporuka)",
+      "Prored: 1,5 (preporuka)",
+      "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 3 cm (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [
+      "Preporuka izvora, veličina slova: 12 ili 11 pt.",
+      "Preporuka izvora, prored: 1,5.",
+      "Preporuka izvora, margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 3 cm."
+    ],
+    "sources": [
+      {
+        "title": "Fachhochschule Potsdam: Službene upute",
+        "url": "https://www.fh-potsdam.de/en/media/1484/download?inline"
       }
     ]
   },
@@ -8720,6 +9029,39 @@
     ]
   },
   {
+    "id": "de-universitat-mannheim-sve-mannheim-institute-for-sustainable-energy-studies-mises",
+    "unitId": "de-universitat-mannheim-sve",
+    "name": "Mannheim Institute for Sustainable Energy Studies (MISES)",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final",
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Mannheim Institute for Sustainable Energy Studies (MISES)"
+    ],
+    "rules": {},
+    "facts": [
+      "Veličina slova: 12 pt (preporuka)",
+      "Prored: 1,5 (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [
+      "Preporuka izvora, veličina slova: 12 pt.",
+      "Preporuka izvora, prored: 1,5."
+    ],
+    "sources": [
+      {
+        "title": "Universität Mannheim: Thesis betreuung",
+        "url": "https://www.uni-mannheim.de/mises/lehre/thesis-betreuung/"
+      }
+    ]
+  },
+  {
     "id": "de-universitat-mannheim-bwl-chair-of-sme-research-and-entrepreneurship",
     "unitId": "de-universitat-mannheim-bwl",
     "name": "Chair of SME Research and Entrepreneurship",
@@ -9580,6 +9922,252 @@
     ]
   },
   {
+    "id": "de-ruprecht-karls-universitat-heidelberg-sve-alfred-weber-institut-fur-wirtschaftswissenschaften-chair-of-international-and-development-politics",
+    "unitId": "de-ruprecht-karls-universitat-heidelberg-sve",
+    "name": "Alfred-Weber-Institut für Wirtschaftswissenschaften, Chair of International and Development Politics",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Alfred-Weber-Institut für Wirtschaftswissenschaften, Chair of International and Development Politics"
+    ],
+    "rules": {
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Veličina slova: 12 pt",
+      "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Ruprecht-Karls-Universität Heidelberg: Službene upute",
+        "url": "https://backend.awi.uni-heidelberg.de/de/dokumente/informationen-zu-bachelorarbeiten/download"
+      }
+    ]
+  },
+  {
+    "id": "de-ruprecht-karls-universitat-heidelberg-sve-institut-fur-geowissenschaften",
+    "unitId": "de-ruprecht-karls-universitat-heidelberg-sve",
+    "name": "Institut für Geowissenschaften",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Institut für Geowissenschaften"
+    ],
+    "rules": {},
+    "facts": [
+      "Font: Arial (preporuka)",
+      "Veličina slova: 11 pt (preporuka)",
+      "Prored: 1,5 (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [
+      "Preporuka izvora, font: Arial.",
+      "Preporuka izvora, veličina slova: 11 pt.",
+      "Preporuka izvora, prored: 1,5."
+    ],
+    "sources": [
+      {
+        "title": "Ruprecht-Karls-Universität Heidelberg: Službene upute",
+        "url": "https://backend.geow.uni-heidelberg.de/de/dokumente/leitfaden-zur-anfertigung-von-msc-arbeiten/download"
+      }
+    ]
+  },
+  {
+    "id": "de-ruprecht-karls-universitat-heidelberg-sve-institut-fur-geowissenschaften-zavrsni",
+    "unitId": "de-ruprecht-karls-universitat-heidelberg-sve",
+    "name": "Institut für Geowissenschaften",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Institut für Geowissenschaften"
+    ],
+    "rules": {},
+    "facts": [
+      "Font: Arial (preporuka)",
+      "Veličina slova: 11 pt (preporuka)",
+      "Prored: 1,5 (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [
+      "Preporuka izvora, font: Arial.",
+      "Preporuka izvora, veličina slova: 11 pt.",
+      "Preporuka izvora, prored: 1,5."
+    ],
+    "sources": [
+      {
+        "title": "Ruprecht-Karls-Universität Heidelberg: Službene upute",
+        "url": "https://backend.geow.uni-heidelberg.de/de/dokumente/leitfaden-zur-anfertigung-von-bsc-arbeiten/download"
+      }
+    ]
+  },
+  {
+    "id": "de-ruprecht-karls-universitat-heidelberg-sve-institut-fur-pharmazie-und-molekulare-biotechnologie-ipmb",
+    "unitId": "de-ruprecht-karls-universitat-heidelberg-sve",
+    "name": "Institut für Pharmazie und Molekulare Biotechnologie (IPMB)",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final",
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Institut für Pharmazie und Molekulare Biotechnologie (IPMB)"
+    ],
+    "rules": {
+      "font": [
+        "Arial",
+        "Times Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Arial ili Times Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Ruprecht-Karls-Universität Heidelberg: Službene upute",
+        "url": "https://backend.ingwiss.uni-heidelberg.de/de/dokumente/leitfadenbachelor-masterarbeit/download"
+      }
+    ]
+  },
+  {
+    "id": "de-ruprecht-karls-universitat-heidelberg-sve-agyptologisches-institut",
+    "unitId": "de-ruprecht-karls-universitat-heidelberg-sve",
+    "name": "Ägyptologisches Institut",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Ägyptologisches Institut"
+    ],
+    "rules": {
+      "font": [
+        "Arial",
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true
+    },
+    "facts": [
+      "Font: Arial ili Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5 (preporuka)",
+      "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [
+      "Preporuka izvora, prored: 1,5.",
+      "Preporuka izvora, margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm."
+    ],
+    "sources": [
+      {
+        "title": "Ruprecht-Karls-Universität Heidelberg: Službene upute",
+        "url": "https://backend.aegy.uni-heidelberg.de/de/dokumente/leitfaden-fuer-hausarbeiten/download"
+      }
+    ]
+  },
+  {
+    "id": "de-ruprecht-karls-universitat-heidelberg-sve-ba-classical-archaeology-and-byzantine-archaeology-and-art-history",
+    "unitId": "de-ruprecht-karls-universitat-heidelberg-sve",
+    "name": "BA Classical Archaeology and Byzantine Archaeology and Art History",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "BA Classical Archaeology and Byzantine Archaeology and Art History"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman",
+        "Arial"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true
+    },
+    "facts": [
+      "Font: Times New Roman ili Arial",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Ruprecht-Karls-Universität Heidelberg: Službene upute",
+        "url": "https://backend.arch.uni-heidelberg.de/en/documents/guidelines-ba-thesis-classical-and-byzantine-archaeology/download"
+      }
+    ]
+  },
+  {
     "id": "de-ruprecht-karls-universitat-heidelberg-eth-institut-fur-ethnologie",
     "unitId": "de-ruprecht-karls-universitat-heidelberg-eth",
     "name": "Institut für Ethnologie",
@@ -9718,6 +10306,58 @@
     ]
   },
   {
+    "id": "de-ruprecht-karls-universitat-heidelberg-ibw-institut-fur-bildungswissenschaft-abteilung-personale-kompetenzen-im-schulischen-kontext",
+    "unitId": "de-ruprecht-karls-universitat-heidelberg-ibw",
+    "name": "Institut für Bildungswissenschaft, Abteilung Personale Kompetenzen im schulischen Kontext",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final",
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Institut für Bildungswissenschaft, Abteilung Personale Kompetenzen im schulischen Kontext"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman",
+        "Arial"
+      ],
+      "checkFont": true,
+      "size": [
+        12,
+        11
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Times New Roman ili Arial",
+      "Veličina slova: 12 ili 11 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Faculty of Behavioural and Cultural Studies Education Studies, Ruprecht-Karls-Universität Heidelberg: Službene upute",
+        "url": "https://backend.ibw.uni-heidelberg.de/de/dokumente/leitfaden-abschlussarbeiten/download"
+      }
+    ]
+  },
+  {
     "id": "de-ruprecht-karls-universitat-heidelberg-ingwiss-studiengang-molekulare-biotechnologie",
     "unitId": "de-ruprecht-karls-universitat-heidelberg-ingwiss",
     "name": "Studiengang Molekulare Biotechnologie",
@@ -9801,6 +10441,42 @@
       {
         "title": "Faculty of Philosophy Religious Studies, Ruprecht-Karls-Universität Heidelberg: Službene upute",
         "url": "https://backend.irw.uni-heidelberg.de/de/dokumente/leitfaden-zum-recherchieren-und-schreiben-wissenschaftlicher-arbeiten/download"
+      }
+    ]
+  },
+  {
+    "id": "de-ruprecht-karls-universitat-heidelberg-theologie-systematische-theologie",
+    "unitId": "de-ruprecht-karls-universitat-heidelberg-theologie",
+    "name": "Systematische Theologie",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Systematische Theologie"
+    ],
+    "rules": {
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true
+    },
+    "facts": [
+      "Veličina slova: 12 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Liberal Arts Faculty of Theology (DE), Ruprecht-Karls-Universität Heidelberg: Službene upute",
+        "url": "https://backend.theologie.uni-heidelberg.de/de/dokumente/pruefungsanforderungen-in-systematischer-theologie-oktober-2026/download"
       }
     ]
   },
@@ -10549,6 +11225,55 @@
       {
         "title": "Universität Koblenz: Hausarbeit seminararbeit",
         "url": "https://www.uni-koblenz.de/de/bildungswissenschaften/institut-fuer-grundschulpaedagogik/studium/hausarbeit-seminararbeit"
+      }
+    ]
+  },
+  {
+    "id": "de-universitat-koblenz-sve-institut-fur-musikwissenschaft-und-musikpadagogik-musikwissenschaft",
+    "unitId": "de-universitat-koblenz-sve",
+    "name": "Institut für Musikwissenschaft und Musikpädagogik, Musikwissenschaft",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Institut für Musikwissenschaft und Musikpädagogik, Musikwissenschaft"
+    ],
+    "rules": {
+      "font": [
+        "Open Sans"
+      ],
+      "checkFont": true,
+      "size": [
+        10
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.5,
+        "right": 3.5,
+        "bottom": 2,
+        "left": 3.5
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Open Sans",
+      "Veličina slova: 10 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2, lijevo 3,5, desno 3,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Universität Koblenz: Službene upute",
+        "url": "https://www.uni-koblenz.de/de/philologie-kulturwissenschaften/musik/studium/informationen-fuer-studierende/leitfaden_muwi_2026.pdf/@@download/file"
       }
     ]
   },
@@ -13997,6 +14722,55 @@
     ]
   },
   {
+    "id": "at-karl-franzens-universitat-graz-sve-institut-fur-bildungsforschung-und-padagoginnenbildung-master-inclusive-education",
+    "unitId": "at-karl-franzens-universitat-graz-sve",
+    "name": "Institut für Bildungsforschung und PädagogInnenbildung, Master Inclusive Education",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Institut für Bildungsforschung und PädagogInnenbildung, Master Inclusive Education"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Karl-Franzens-Universität Graz: Studienabschluss im master inclusive education",
+        "url": "https://bildungsforschung.uni-graz.at/de/studienservice/studienabschluss-im-master-inclusive-education/"
+      }
+    ]
+  },
+  {
     "id": "at-karl-franzens-universitat-graz-rechtswissenschaftliche-institut-fur-offentliches-recht",
     "unitId": "at-karl-franzens-universitat-graz-rechtswissenschaftliche",
     "name": "Institut für Öffentliches Recht",
@@ -15160,6 +15934,160 @@
       {
         "title": "Universität für Musik und darstellende Kunst Graz: Leitfaden BA Arbeiten LA Studium ME IME 2023",
         "url": "https://imig.kug.ac.at/fileadmin/03_Microsites/01_Kuenstlerisch_wissenschaftliche_Einheiten/01_Institute/Institut_05_Musikpaedagogik/02_Studium/Downloads/Leitfaden_BA_ArbeitenLA-Studium_ME_IME_2023.pdf"
+      }
+    ]
+  },
+  {
+    "id": "at-universitat-innsbruck-sve-institut-fur-amerikastudien-master-anglistik-und-amerikanistik",
+    "unitId": "at-universitat-innsbruck-sve",
+    "name": "Institut für Amerikastudien, Master Anglistik und Amerikanistik",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Institut für Amerikastudien, Master Anglistik und Amerikanistik"
+    ],
+    "rules": {},
+    "facts": [
+      "Prored: 2 (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [
+      "Preporuka izvora, prored: 2."
+    ],
+    "sources": [
+      {
+        "title": "Universität Innsbruck: Masters thesis",
+        "url": "https://www.uibk.ac.at/en/amerikastudien/studies/ma-anglistik-und-amerikanistik/masters-thesis/"
+      }
+    ]
+  },
+  {
+    "id": "at-universitat-innsbruck-sve-rechtswissenschaftliche-fakultat-institut-fur-theorie-und-zukunft-des-rechts",
+    "unitId": "at-universitat-innsbruck-sve",
+    "name": "Rechtswissenschaftliche Fakultät, Institut für Theorie und Zukunft des Rechts",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Rechtswissenschaftliche Fakultät, Institut für Theorie und Zukunft des Rechts"
+    ],
+    "rules": {},
+    "facts": [
+      "Font: Times New Roman ili Arial (preporuka)",
+      "Veličina slova: 12 ili 11 pt (preporuka)",
+      "Prored: 1,5 (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [
+      "Preporuka izvora, font: Times New Roman ili Arial.",
+      "Preporuka izvora, veličina slova: 12 ili 11 pt.",
+      "Preporuka izvora, prored: 1,5."
+    ],
+    "sources": [
+      {
+        "title": "Universität Innsbruck: Diplom und masterarbeiten",
+        "url": "https://www.uibk.ac.at/de/zukunftsrecht/lehre/diplom-und-masterarbeiten/"
+      }
+    ]
+  },
+  {
+    "id": "at-universitat-innsbruck-sve-institut-fur-sprachwissenschaft",
+    "unitId": "at-universitat-innsbruck-sve",
+    "name": "Institut für Sprachwissenschaft",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Institut für Sprachwissenschaft"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Universität Innsbruck: Wissenschaftliches arbeiten",
+        "url": "https://www.uibk.ac.at/de/sprachwissenschaft/studium/wissenschaftliches-arbeiten/"
+      }
+    ]
+  },
+  {
+    "id": "at-universitat-innsbruck-sve-institut-fur-sprachwissenschaft-master-sprachwissenschaft",
+    "unitId": "at-universitat-innsbruck-sve",
+    "name": "Institut für Sprachwissenschaft, Master Sprachwissenschaft",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Institut für Sprachwissenschaft, Master Sprachwissenschaft"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2,
+        "left": 2.5
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2, lijevo 2,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Universität Innsbruck: Die masterarbeit",
+        "url": "https://www.uibk.ac.at/de/sprachwissenschaft/studium/die-masterarbeit/"
       }
     ]
   },
@@ -16756,6 +17684,47 @@
       {
         "title": "Université de Strasbourg: Livret Guide M2 UA 26 27",
         "url": "https://geographie.unistra.fr/websites/geographie/Alexis/Livret_Guide_M2_UA_26_27.pdf"
+      }
+    ]
+  },
+  {
+    "id": "fr-universite-de-strasbourg-sve-faculte-des-langues-master-llcer-parcours-etudes-moyen-orientales-et-mediterraneennes",
+    "unitId": "fr-universite-de-strasbourg-sve",
+    "name": "Faculté des langues, Master LLCER, parcours Études moyen-orientales et méditerranéennes",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Faculté des langues, Master LLCER, parcours Études moyen-orientales et méditerranéennes"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Université de Strasbourg: Odf cours LJR6LFST LJR3JC03",
+        "url": "https://etudes-hebraiques-et-juives.unistra.fr/formation/master-langues-litteratures-et-civilisations-etrangeres-et-regionales-parcours-etudes-moyen-orientales-et-mediterraneennes-arabes-hebraiques-neo-helleniques-persanes-et-turques/odf-cours-LJR6LFST-16592-LJR3JC03/"
       }
     ]
   },
@@ -24420,6 +25389,82 @@
       {
         "title": "Escola de Enxeñaría de Telecomunicación, Universidad de Vigo: Estudosmet tfmnormativa",
         "url": "https://teleco.uvigo.es/documentos/organizacion-academica/estudosmet-tfmnormativa/"
+      }
+    ]
+  },
+  {
+    "id": "es-universidad-de-vigo-teleco-escola-de-enxenaria-de-telecomunicacion-grao-en-enxenaria-de-tecnoloxias-de-telecomunicacion",
+    "unitId": "es-universidad-de-vigo-teleco",
+    "name": "Escola de Enxeñaría de Telecomunicación, Grao en Enxeñaría de Tecnoloxías de Telecomunicación",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Escola de Enxeñaría de Telecomunicación, Grao en Enxeñaría de Tecnoloxías de Telecomunicación"
+    ],
+    "rules": {
+      "spacing": 1,
+      "checkSpacing": true
+    },
+    "facts": [
+      "Font: Times New Roman ili Baskerville (preporuka)",
+      "Veličina slova: 10 pt (preporuka)",
+      "Prored: 1",
+      "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [
+      "Preporuka izvora, font: Times New Roman ili Baskerville.",
+      "Preporuka izvora, veličina slova: 10 pt.",
+      "Preporuka izvora, margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm."
+    ],
+    "sources": [
+      {
+        "title": "Escola de Enxeñaría de Telecomunicación, Universidad de Vigo: Gett realizacion do tfg",
+        "url": "https://teleco.uvigo.es/documentos/normativa/gett-2/gett_realizacion_do_tfg/"
+      }
+    ]
+  },
+  {
+    "id": "es-universidad-de-vigo-teleco-escola-de-enxenaria-de-telecomunicacion-mestrado-en-enxenaria-de-telecomunicacion",
+    "unitId": "es-universidad-de-vigo-teleco",
+    "name": "Escola de Enxeñaría de Telecomunicación, Mestrado en Enxeñaría de Telecomunicación",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Escola de Enxeñaría de Telecomunicación, Mestrado en Enxeñaría de Telecomunicación"
+    ],
+    "rules": {
+      "spacing": 1,
+      "checkSpacing": true
+    },
+    "facts": [
+      "Font: Times New Roman ili Baskerville (preporuka)",
+      "Veličina slova: 12 pt (preporuka)",
+      "Prored: 1",
+      "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [
+      "Preporuka izvora, font: Times New Roman ili Baskerville.",
+      "Preporuka izvora, veličina slova: 12 pt.",
+      "Preporuka izvora, margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm."
+    ],
+    "sources": [
+      {
+        "title": "Escola de Enxeñaría de Telecomunicación, Universidad de Vigo: Estudosmet tfmnormativa",
+        "url": "https://teleco.uvigo.es/en/documentos/organizacion-academica-en/estudosmet-tfmnormativa/"
       }
     ]
   },

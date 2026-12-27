@@ -2,10 +2,10 @@
 
 Stil: **Autor-godina (službene upute Fakulteta šumarstva i drvne tehnologije)** (token `sumfak`)
 Izvor: Upute za izradu završnog i diplomskog rada, poglavlje Pravila citiranja i izrada popisa literature (Fakultet šumarstva i drvne tehnologije, Sveučilište u Zagrebu) (`sumfak-upute-zavrsni-diplomski-2024`)
-Snapshot: `data/sources/sumfak/sumfak-upute-zavrsni-diplomski-2024.docx` (hash `16c870fde070...`)
+Snapshot: `data/sources/sumfak/sumfak-upute-zavrsni-diplomski-2024.txt` (hash `bb491122147c...`)
 
 ## knjiga  [str. 1] (worked-example)
-Otvori PDF: `data/sources/sumfak/sumfak-upute-zavrsni-diplomski-2024.docx#page=1`
+Otvori PDF: `data/sources/sumfak/sumfak-upute-zavrsni-diplomski-2024.txt#page=1`
 ```
 TEMPLATE: {authors}, {year}: {title}, {publisher}, {place}[[, {pages}]].
 QUOTE   : Eckenwalder, J. E., 2009: Conifers of the world, Timber Press, Portland, 744 str.   [grep: OK]
@@ -16,7 +16,7 @@ NAPOMENA: Oblik: Prezime, Inicijal(i). (dotted-spaced), godina: Naslov, Izdavac,
 ```
 
 ## poglavlje  [str. 1] (derived)
-Otvori PDF: `data/sources/sumfak/sumfak-upute-zavrsni-diplomski-2024.docx#page=1`
+Otvori PDF: `data/sources/sumfak/sumfak-upute-zavrsni-diplomski-2024.txt#page=1`
 ```
 TEMPLATE: {authors}, {year}: {title}. U: {editor} (ur.), {container}. {publisher}, {place}[[, {pages}]].
 QUOTE   : Pervan, S., Prekrat, S., Gorišek, Ž., Straže, A., Humar, M., 2006: Effect of steaming on colour and chemistry of cherrywood (Prunus avium L.). Wood structure and properties ’06, IUFRO, 3. 9. 2006, Zvolen, Slovačka.   [grep: OK]
@@ -25,7 +25,7 @@ NAPOMENA: Izvor NEMA primjer poglavlja u knjizi s urednikom. Najblizi zanr je 'R
 ```
 
 ## clanak  [str. 1] (worked-example)
-Otvori PDF: `data/sources/sumfak/sumfak-upute-zavrsni-diplomski-2024.docx#page=1`
+Otvori PDF: `data/sources/sumfak/sumfak-upute-zavrsni-diplomski-2024.txt#page=1`
 ```
 TEMPLATE: {authors}, {year}: {title}. {container}, {volume}: {pages}.[[ {url}.]]
 QUOTE   : Kärki, T., 2001: Variation of wood density and shrinkage in European aspen (Populus tremula). Holz als Roh- und Werkstoff, 59: 79-84. http://dx.doi.org/10.1007/s001070050479.   [grep: OK]
@@ -36,7 +36,7 @@ NAPOMENA: Oblik: autori, godina: Naslov. Casopis, godiste: prva-zadnja stranica.
 ```
 
 ## mrezni  [str. 1] (worked-example)
-Otvori PDF: `data/sources/sumfak/sumfak-upute-zavrsni-diplomski-2024.docx#page=1`
+Otvori PDF: `data/sources/sumfak/sumfak-upute-zavrsni-diplomski-2024.txt#page=1`
 ```
 TEMPLATE: {authors}[[ {year}:]] {title}. {url} (Pristupljeno {accessed})
 QUOTE   : IUFRO 2021: International Union of Forest Research Organization. https://www.iufro.org/ (Pristupljeno 19. 1. 2021.)   [grep: OK]
@@ -47,7 +47,7 @@ NAPOMENA: Oblik: autor godina: Naslov. URL (Pristupljeno DD. M. GGGG.). Za mrezn
 ```
 
 ## zavrsni  [str. 1] (derived)
-Otvori PDF: `data/sources/sumfak/sumfak-upute-zavrsni-diplomski-2024.docx#page=1`
+Otvori PDF: `data/sources/sumfak/sumfak-upute-zavrsni-diplomski-2024.txt#page=1`
 ```
 TEMPLATE: {authors}, {year}: {title}. {institution}, {place}.
 QUOTE   : Eckenwalder, J. E., 2009: Conifers of the world, Timber Press, Portland, 744 str.   [grep: OK]
@@ -56,7 +56,7 @@ NAPOMENA: Izvor opsirno opisuje strukturu zavrsnog i diplomskog rada, ali NEMA p
 ```
 
 ## propis  [str. 1] (derived)
-Otvori PDF: `data/sources/sumfak/sumfak-upute-zavrsni-diplomski-2024.docx#page=1`
+Otvori PDF: `data/sources/sumfak/sumfak-upute-zavrsni-diplomski-2024.txt#page=1`
 ```
 TEMPLATE: {title}. {container}[[, {issue}]].
 QUOTE   : Prezime autora, inicijal(i) osobnoga imena, godina: Naslov.   [grep: OK]

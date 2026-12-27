@@ -2,10 +2,10 @@
 
 Stil: **Brojčani stil citiranja (službene smjernice GrAFOS)** (token `grafos-brojcani`)
 Izvor: Smjernice za izradu i oblikovanje diplomskih i završnih radova (Građevinski i arhitektonski fakultet Osijek, 2022.), t. 3.4 (`grafos-smjernice-2022`)
-Snapshot: `data/sources/grafos/grafos-smjernice-2022.docx` (hash `6916e4f1620c...`)
+Snapshot: `data/sources/grafos/grafos-smjernice-2022.txt` (hash `441b12b9b903...`)
 
 ## knjiga  [str. 1] (rule-text)
-Otvori PDF: `data/sources/grafos/grafos-smjernice-2022.docx#page=1`
+Otvori PDF: `data/sources/grafos/grafos-smjernice-2022.txt#page=1`
 ```
 TEMPLATE: {authors}, {title}, {publisher}, {place}, {year}.
 QUOTE   : Prezime autora, inicijali imena, naslov knjige, izdavač, mjesto, godina izdanja.   [grep: OK]
@@ -14,7 +14,7 @@ NAPOMENA: Redak u izvoru je shematski (opisna polja s doslovnom interpunkcijom),
 ```
 
 ## poglavlje  [str. 1] (derived)
-Otvori PDF: `data/sources/grafos/grafos-smjernice-2022.docx#page=1`
+Otvori PDF: `data/sources/grafos/grafos-smjernice-2022.txt#page=1`
 ```
 TEMPLATE: {authors}, {title}, {container}[[, sv. {volume}]][[, str. {pages}]], {place}, {year}.
 QUOTE   : Prezime autora, inicijali imena, naslov članka, naziv konferencije, sv. (broj sveska), str.  (stranice) od – do, mjesto, godina izdanja.   [grep: OK]
@@ -23,7 +23,7 @@ NAPOMENA: Izvor daje oblik samo za clanak objavljen u zborniku konferencije: aut
 ```
 
 ## clanak  [str. 1] (rule-text)
-Otvori PDF: `data/sources/grafos/grafos-smjernice-2022.docx#page=1`
+Otvori PDF: `data/sources/grafos/grafos-smjernice-2022.txt#page=1`
 ```
 TEMPLATE: {authors}, {title}, {container}[[, br. {issue}]][[, sv. {volume}]], str. {pages}, {year}.
 QUOTE   : Prezime autora, inicijali imena, naslov rada, naziv časopisa, broj časopisa (br./No.), broj sveska (sv./Vol.), str. (pp.) od – do, mjesec i godina izdanja.   [grep: OK]
@@ -32,7 +32,7 @@ NAPOMENA: Shematski redak (opisna polja + objasnjenja etiketa u zagradama), ne k
 ```
 
 ## mrezni  [str. 1] (rule-text)
-Otvori PDF: `data/sources/grafos/grafos-smjernice-2022.docx#page=1`
+Otvori PDF: `data/sources/grafos/grafos-smjernice-2022.txt#page=1`
 ```
 TEMPLATE: {authors}, {title}, {url}, {accessed}.
 QUOTE   : Prezime autora, inicijali imena, naslov članka, poveznica na izvor, datum pristupanja mrežnom izvoru.   [grep: OK]
@@ -41,7 +41,7 @@ NAPOMENA: Shematski redak, ne konkretan citat, pa je kind rule-text i nema examp
 ```
 
 ## zavrsni  [str. 1] (derived)
-Otvori PDF: `data/sources/grafos/grafos-smjernice-2022.docx#page=1`
+Otvori PDF: `data/sources/grafos/grafos-smjernice-2022.txt#page=1`
 ```
 TEMPLATE: {authors}, {title}, {institution}, {place}, {year}.
 QUOTE   : Prezime autora, inicijali imena, naslov knjige, izdavač, mjesto, godina izdanja.   [grep: OK]
@@ -50,7 +50,7 @@ NAPOMENA: Smjernice ne obraduju citiranje zavrsnih i diplomskih radova; predloza
 ```
 
 ## propis  [str. 1] (derived)
-Otvori PDF: `data/sources/grafos/grafos-smjernice-2022.docx#page=1`
+Otvori PDF: `data/sources/grafos/grafos-smjernice-2022.txt#page=1`
 ```
 TEMPLATE: {title} ({container} {issue}).
 QUOTE   : Pri pisanju rada nužno je koristiti jedinice Međunarodni sustav mjernih jedinica (SI) i one koje su u skladu sa Zakonom o mjernim jedinicama (NN 58/1993).   [grep: OK]

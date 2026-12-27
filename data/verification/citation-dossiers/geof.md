@@ -2,10 +2,10 @@
 
 Stil: **GEOF autor-godina (službeni Naputak za ocjenske radove)** (token `geof`)
 Izvor: Opći naputak za pisanje ocjenskih radova na Geodetskom fakultetu (`geof-naputak-ocjenski-2000`)
-Snapshot: `data/sources/geof/geof-naputak-ocjenski-2000.pdf` (hash `c68ba17ed259...`)
+Snapshot: `data/sources/geof/geof-naputak-ocjenski-2000.txt` (hash `510079a4a203...`)
 
 ## knjiga  [str. 3] (worked-example)
-Otvori PDF: `data/sources/geof/geof-naputak-ocjenski-2000.pdf#page=3`
+Otvori PDF: `data/sources/geof/geof-naputak-ocjenski-2000.txt#page=3`
 ```
 TEMPLATE: {authors} ({year}): {title}, {publisher}, {place}.
 QUOTE   : Lovric, P. (1988): Opća kartografija, Sveučilišna naklada Liber, Zagreb.   [grep: OK]
@@ -16,7 +16,7 @@ NAPOMENA: Rule-text redoslijed: prezime autora (vise ih se odvaja zarezom), inic
 ```
 
 ## clanak  [str. 3] (worked-example)
-Otvori PDF: `data/sources/geof/geof-naputak-ocjenski-2000.pdf#page=3`
+Otvori PDF: `data/sources/geof/geof-naputak-ocjenski-2000.txt#page=3`
 ```
 TEMPLATE: {authors} ({year}): {title}, {container} {volume}, {pages}.
 QUOTE   : Čolić, K. (1996): Geodezija u Hrvatskoj 1991-1994, Geodetski list 1, 17-28.   [grep: OK]
@@ -27,7 +27,7 @@ NAPOMENA: Rule-text nabraja: prezime autora, inicijali imena, godina u zagradi, 
 ```
 
 ## poglavlje  [str. 3] (derived)
-Otvori PDF: `data/sources/geof/geof-naputak-ocjenski-2000.pdf#page=3`
+Otvori PDF: `data/sources/geof/geof-naputak-ocjenski-2000.txt#page=3`
 ```
 TEMPLATE: {authors} ({year}): {title}, u: {editor} (ur.), {container}, {publisher}, {place}[[, {pages}]].
 QUOTE   : Lovric, P. (1988): Opća kartografija, Sveučilišna naklada Liber, Zagreb.   [grep: OK]
@@ -36,7 +36,7 @@ NAPOMENA: Naputak ne obraduje poglavlje u zborniku. Predlozak je izveden iz obli
 ```
 
 ## mrezni  [str. 3] (derived)
-Otvori PDF: `data/sources/geof/geof-naputak-ocjenski-2000.pdf#page=3`
+Otvori PDF: `data/sources/geof/geof-naputak-ocjenski-2000.txt#page=3`
 ```
 TEMPLATE: {authors} ({year}): {title}, {url}[[, pristupljeno {accessed}]].
 QUOTE   : prezime autora (ako iz ima više odvajaju se zarezom), inicijali imena, godina u   [grep: OK]
@@ -45,7 +45,7 @@ NAPOMENA: Naputak (iz 2000.) ne obraduje mrezne izvore. Predlozak je izveden iz 
 ```
 
 ## zavrsni  [str. 3] (derived)
-Otvori PDF: `data/sources/geof/geof-naputak-ocjenski-2000.pdf#page=3`
+Otvori PDF: `data/sources/geof/geof-naputak-ocjenski-2000.txt#page=3`
 ```
 TEMPLATE: {authors} ({year}): {title}, {institution}, {place}.
 QUOTE   : Lovric, P. (1988): Opća kartografija, Sveučilišna naklada Liber, Zagreb.   [grep: OK]
@@ -54,7 +54,7 @@ NAPOMENA: Naputak ne obraduje citiranje zavrsnih/diplomskih radova. Predlozak iz
 ```
 
 ## propis  [str. 3] (derived)
-Otvori PDF: `data/sources/geof/geof-naputak-ocjenski-2000.pdf#page=3`
+Otvori PDF: `data/sources/geof/geof-naputak-ocjenski-2000.txt#page=3`
 ```
 TEMPLATE: {title} ({year}): {container}[[ {issue}]].
 QUOTE   : Čolić, K. (1996): Geodezija u Hrvatskoj 1991-1994, Geodetski list 1, 17-28.   [grep: OK]

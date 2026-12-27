@@ -1,0 +1,472 @@
+SVEUČILIŠTE U DUBROVNIKU
+FAKULTET ELEKTROTEHNIKE I PRIMIJENJENOG RAČUNARSTVA
+IME I PREZIME
+NASLOV RADA
+VRSTA RADA (SEMINARSKI, ZAVRŠNI ILI DIPLOMSKI RAD)
+Dubrovnik, mjesec, godina.SVEUČILIŠTE U DUBROVNIKU
+FAKULTET ELEKTROTEHNIKE I PRIMIJENJENOG RAČUNARSTVA
+NASLOV RADA
+VRSTA RADA (SEMINARSKI, ZAVRŠNI ILI DIPLOMSKI RAD)
+Studij:
+Kolegij:
+Mentor:
+Komentor: (izbrisati ako komentor nije dodijeljen)
+Student:
+Dubrovnik, mjesec, godina.SAŽETAK
+Kod izrade završnih i diplomskih radova potrebno je izraditi i sažetak rada na hrvatskome i
+engleskom jeziku. U sažetku se iznosi pregled, odnosno jezgrovit prikaz cijelog rada. Svrha mu
+je kratko i brzo informirati čitatelja o sadržaju rada i rezultatima istraživanja. Sažetak i
+zaključak nisu istoznačnice. Sama riječ „sažetak“ upućuje na sažeti prikaz rada i nema obilježja
+i namjeru zaključka. Naslov „SAŽETAK“ piše se velikim slovima lijevo poravnato, na vrhu
+stranice. U sažetku se jasno definira problem i cilj istraživanja, kao i glavni rezultati
+istraživanja. Sažetak treba biti duljine od 100 do 300 riječi. Iza sažetka obavezno se navode tri
+do pet ključnih riječi, poredane po abecedi.
+Ključne riječi: prva ključna riječ; druga ključna riječ; treća ključna riječ;… peta ključna riječ
+ABSTRACT
+The abstract and keywords in English should be identical to the Croatian original, taking into
+account the spelling and stylistic specifics of the English language.
+Keywords: keyword 1; keyword 2; keyword 3; … keyword 5SADRŽAJ
+1 UVOD ................................................................................................................................ 1
+1.1 Definicija rada ............................................................................................................. 1
+1.2 Svrha i ciljevi rada ....................................................................................................... 1
+1.3 Metodologija rada ........................................................................................................ 1
+1.4 Struktura rada .............................................................................................................. 1
+2 TEORIJSKI DIO RADA .................................................................................................... 3
+2.1 Struktura rada .............................................................................................................. 3
+2.1.1 Citiranje i referenciranje ....................................................................................... 3
+2.1.2 Korištenje IEEE sustava referenciranja ................................................................ 4
+2.2 Poštivanje etičkih normi u istraživanju ....................................................................... 4
+3 EMPIRIJSKI DIO RADA .................................................................................................. 5
+3.1 Opis eksperimenta ili model sustava ........................................................................... 5
+3.2 Detalji eksperimenta ili implementacije sustava ......................................................... 5
+3.3 Ostvareni rezultati ........................................................................................................ 5
+3.3.1 Oblikovanje tablica .............................................................................................. 5
+3.3.2 Oblikovanje slika .................................................................................................. 6
+3.3.3 Oblikovanje primjera programskog koda ............................................................. 6
+3.3.4 Označavanje ostalih grafičkih prikaza ................................................................. 7
+3.3.5 Označavanje formula ............................................................................................ 7
+3.4 Razmatranje rezultata .................................................................................................. 8
+4 ZAKLJUČAK .................................................................................................................. 10
+5 LITERATURA ................................................................................................................. 11
+6 PRILOZI ........................................................................................................................... 12
+6.1 Popis tablica ............................................................................................................... 12
+6.2 Popis slika .................................................................................................................. 12
+6.3 Popis primjera koda ................................................................................................... 12
+6.4 Implementacije programskog koda ........................................................................... 12
+6.4.1 Implementacija Heap sorta u programskom jeziku Java [6] ............................. 12
+6.4.2 Implementacija Heap sorta u programskom jeziku Python [6] ......................... 13Napomene:
+Izrazi koji se koriste u ovom predlošku, a imaju rodno značenje, odnose se jednako na muški
+i ženski rod.
+Prijenos teksta na novu stranicu se obavezno radi umetanjem oznake za
+prijelaz na novu stranicu (naredbom „Page Break“ koja se nalazi u kartici
+„Insert“), a ne nizom „Entera“!
+Po završetku rada treba automatski stvoriti tablicu sadržaja.
+Ako su naslovi poglavlja i
+potpoglavlja označeni stilovima
+„Heading 1“ – „Heading 3“, u MS
+Wordu to se može načiniti
+odabirom naredbe „Table of
+Contents“ kartice „References“.
+Sažetak i tablica sadržaja ne trebaju imati redni broj stranice.
+Ostatak teksta (osim izjave) u donjem desnom kutu podnožja
+svake stranice treba imati redni broj stranice. Redni broj
+stranice umeće se naredbom „Page Number“ u kartici „Insert“.
+Izabrati umetanje rednog broja stranice na dno stranice
+(„Bottom of Page“) i željeni stil.
+Prijelaz između različitih stilova radi se
+umetanjem prijeloma sekcije (Section Break).
+Umetanje prijelaza se radi izborom naredbe
+„Section Breaks“ iz kartice „Layout“.
+Želite li da se prilikom prijeloma sekcije odradi i
+prijelaz na novu stranicu, izabrati „Section
+Breaks->Next page“.1
+1 UVOD
+Uvod je obvezan dio studentskih radova. Iz same riječi „uvod“ proizlazi i njegovo značenje –
+„nekoga uvoditi u nešto“. Uvodom čitatelja treba uvesti u područje koje rad obrađuje. Čitanjem
+uvoda čitatelj se treba upoznati s područjem i predmetom istraživanja, ciljevima istraživanja,
+sažetkom dosadašnjih istraživanja, metodama koje su korištene tijekom obrade zadane teme te
+strukturom ocjenskog rada. Uvod treba biti jasan, kratak i jezgrovit – ne dulji od dvije stranice.
+Sadržajna preporuka za uvod ocjenskog rada je da se u njemu opiše tema ocjenskog rada,
+navede zbog čega je ta tema značajna te koja je bila motivacija studenta za odabir teme.
+Kod duljih radova (završnog ili diplomskog), uvodno poglavlje se može podijeliti u više
+potpoglavlja. Jedna moguća podjela uvodnog poglavlja na potpoglavlja navedena je u nastavku.
+1.1 Definicija rada
+U ovom potpoglavlju definira se predmet istraživanja odnosno tema ocjenskog rada. Navodi se
+zbog čega je ta tema značajna te koja je bila motivacija autora za odabir teme.
+1.2 Svrha i ciljevi rada
+U ovom potpoglavlju navode se svrha i ciljevi istraživanja opisanog u ocjenskom radu. Na
+temelju svrhe, postavljenih ciljeva i predmeta istraživanja, ovisno o vrsti rada mogu se opisati
+postavljene hipoteze.
+1.3 Metodologija rada
+U ovom potpoglavlju sažeto se opisuju metode koje su korištene u istraživanju.
+1.4 Struktura rada
+U ovom potpoglavlju opisuje se struktura rada (broj poglavlja i kratak opis sadržaja koji čitatelj
+može pronaći u određenom poglavlju).2
+Napomene:
+Nazive i strukturu poglavlja i potpoglavlja ocjenskog rada studenti definiraju u dogovoru s
+mentorom.
+Kod otvaranja novih poglavlja i potpoglavlja potrebno je
+primijeniti stilove naslova („Heading 1“, „Heading 2“, ili
+„Heading 3“). Za oblikovanje poglavlja koristi se stil
+„Heading 1“, za oblikovanje potpoglavlja prve razine stil
+„Heading 2“, a za potpoglavlja treće razine stil „Heading 3“.
+Dublja razrada potpoglavlja na 4. razinu najčešće nije potrebna na ocjenskim radovima
+preddiplomske i diplomske razine, ali ju student u dogovoru s mentorom možete koristiti pri
+pisanju diplomskog rada ako je neophodna.
+Razradu sadržaja poglavlja na 5. i dublje razine ne treba koristiti!
+Novo poglavlje (razine 1 razrade sadržaja) uvijek ide na novu stranicu (to je podešeno u stilu
+„Heading 1“ ovog predloška).3
+2 TEORIJSKI DIO RADA
+Izlaganje (razrada teme) najčešće se sastoji od dva dijela: teorijskog i empirijskog dijela rada.
+U teorijskom dijelu rada razmatraju se postojeće spoznaje o problemu koji se istražuje kroz
+obradu relevantne literature. Tekst mora biti smisleno i logički podijeljen na više cjelina, koje
+mogu imati podcjeline. Teorijski dio rada ne bi smio biti samo tehnička kompilacija tuđih
+radova, već autor mora jasno profilirati i svoje stavove o ključnim pitanjima na bazi kritičkog
+promišljanja i obrađene literature. U ovom dijelu rada obvezno se i uobičajenim načinom citira
+(poziva) na tuđe stavove, spoznaje i formulacije, odnosno navodi korištena literatura (izvori) u
+referencama unutar teksta. Bilješke u radu trebate označavati sustavom brojčanih bilješki
+korištenjem IEEE sustava referenciranja [1].
+2.1 Struktura rada
+Dijelovi (poglavlja) i poddijelovi (potpoglavlja) radova sastavljeni su od odlomaka, tj. od više
+rečenica povezanih tako da čine koherentnu cjelinu, a istodobno predstavljaju dio veće cjeline.
+Odlomak je cjelina povezana s jednom mišlju ili jednom idejom te se vizualno proredom u
+tekstu odvaja od drugog odlomka koji obuhvaća drugu srodnu misao ili ideju. Nije
+preporučljivo previše niti premalo odlomaka na pojedinoj stranici. To ovisi o konkretnom
+sadržaju, a preporuča se od tri do pet odlomaka na jednoj stranici. Misaona povezanost, odnosno
+sadržajna nit mora biti prisutna od početka do kraja rada. Razmrvljenost, isprekidanost, samo
+nabacane, a nepovezane misli (podaci, ideje ili činjenice) nisu prihvatljive.
+Ilustracije i tablice se sa svim bitnim elementima umeću na odgovarajuća mjesta u tekstu i to
+tako da se najprije u tekstu najavi određena ilustracija ili tablica (time se naznačava veza između
+ilustracije odnosno tablice i teksta), potom se prikažu, i tek nakon toga komentiraju, ali ne na
+način da se prepričava (ponavlja) ono što je očito iz prikazane ilustracije ili tablice.
+2.1.1 Citiranje i referenciranje
+Tijekom izrade ocjenskog rada student se koristi relevantnim knjigama, člancima, pravilnicima
+i ostalim izvorima koje treba preuzeti i navesti u svom radu. Preuzimanje obuhvaća postupke
+sažimanja, prepričavanja i interpretiranja izvornog teksta (parafraziranje) te doslovno
+navođenje tuđih misli (citiranje). Kod parafraziranja autor mora voditi računa o tome da
+parafraziranjem vjerno prikaže izvorno djelo. Kod citiranja, autor pod navodnicima doslovno
+navodi izvorni tekst autora [2].
+Ako se preuzima tekst drugog autora bez navođenja izvora, riječ je o plagiranju. Plagiranje
+označava preuzimanje tuđih ideja, mišljenja stavova, rezultata i sl. bez navođenja originalnog
+izvora, čime se tuđi rad prikazuje kao vlastito djelo [2]. Unatoč tome što je strogo zabranjeno,
+plagiranje je „kao pojava raširen problem u svijetu na svim razinama obrazovanja.“ [2]
+Na kraju rada u poglavlju s popisom literature trebaju se navesti svi citirani izvori prema
+redosljedu citiranja u tekstu rada, korištenjem pravila IEEE sustava referenciranja [1].4
+2.1.2 Korištenje IEEE sustava referenciranja
+Kod IEEE sustava referenciranja na mjestu na kojem se poziva na vanjski izvor, unutar uglatih
+zagrada se navodi redni broj reference u tekstu. Ako se na istom mjestu navodi više referenci,
+one se navode jedna iza druge, primjerice [1], [2], [3].
+Ako su reference koje se navode u nizu, dovoljno je navesti oznaku prve i posljednje reference,
+a između njih staviti znak spojnice [1]–[3].
+2.2 Poštivanje etičkih normi u istraživanju
+Uz konzistentno navođenje korištenih radova drugih autora, od studenta se očekuje da poštuje
+etičke norme u svim fazama pisanja rada, posebice u fazi prikupljanja primarnih podataka.
+Student mora zadržati objektivnost, te bilježiti i prikazivati točne i potpune podatke.5
+3 EMPIRIJSKI DIO RADA
+Empirijski odnosno praktični dio rada se izrađuje po potrebi, ovisno o vrsti ocjenskog rada i u
+dogovoru s mentorom. Neki studentski radovi (npr. seminarski rad) ne moraju imati empirijski
+dio. Empirijski dio rada može se realizirati kao opis praktične izrade nekog konkretnog projekta
+(npr. izrada softvera ili hardvera) ili kroz opis rezultata provedenog istraživanja.
+Student u radu mora logično povezati teorijske osnove i relevantne spoznaje, činjenice, dokaze
+i misli s ostvarenim rezultatima. Pri tumačenju rezultata student treba biti samostalan, realan i
+objektivan u prosuđivanju, donošenju ocjena i davanju prijedloga. Svoju odgovornost potvrđuje
+argumentima i dokazima.
+3.1 Opis eksperimenta ili model sustava
+U ovom dijelu rada ovisno o vrsti problema koji je tema ocjenskog rada, opisuju se postavke
+provedenog eksperimenta, korišteni materijali i metode ili model sustava koji se realizira.
+3.2 Detalji eksperimenta ili implementacije sustava
+U ovom dijelu rada opisuju se detalji provedbe eksperimenta ili detalji realizacije sustava.
+3.3 Ostvareni rezultati
+U ovom dijelu rada navode se i opisuju rezultati ostvarenim provedbom eksperimenta odnosno
+opisuje se realizirani sustav.
+Rezultati se najčešće opisuju navođenjem podataka u tablicama ili na slikama. Svaku tablicu,
+sliku i druge prikaze treba najprije u tekstu najaviti, odnosno referencirati se na njih i tek nakon
+toga komentirati njihov sadržaj, ali ne na način da se prepričava (ponavlja) ono što je očito iz
+prikazane ilustracije ili tablice.
+Tablice i slike koje se preuzimaju od drugih obavezno se moraju referencirati u tekstu na isti
+način kao tekst koji preuzima ili parafrazira.
+3.3.1 Oblikovanje tablica
+Svaku tablicu treba označiti labelom „Tablica“, rednim brojem (prema njezinom pojavljivanju
+u tekstu) i naslovom iznad tablice. Tablicu i naslov treba horizontalno centrirati.
+Brojevi u tablicama moraju biti poravnati uz desni rub tablice, tekst uz lijevi rub tablice, dok
+zaglavlje tablice treba biti centrirano. Tekst u zaglavlju tablice uobičajeno se piše podebljanim
+slovima (bold).
+Preporuka je u tablicama koristiti font veličine 10 uz prored 1.
+Kod velikih tablica po potrebi se može koristiti i manji font, te vodoravna landscape orijentacija
+stranice na kojoj se prikazuje tablica.6
+U tablici 1 prikazan je broj studenata koji su u Republici Hrvatskoj u razdoblju između nastavne
+2013./2014. i 2018./2019. godine studirali na studijskim programima iz područja tehničkih
+znanosti, polja elektrotehnika i računarstvo.
+Tablica 1 Broj studenata elektrotehnike i računarstva u Republici Hrvatskoj u razdoblju od
+2013/2014 do 2018/2019. godine [3]
+Polje znanosti 2013/2014 2014/2015 2015/2016 2016/2017 2017/2018 2018/2019
+Elektrotehnika 7.128 7.043 6.677 6.807 6.679 6.468
+Računarstvo 5.994 6.529 6.461 6.886 7.180 7.443
+3.3.2 Oblikovanje slika
+Svaku sliku treba označiti labelom „Slika“, rednim brojem (prema njezinom pojavljivanju u
+tekstu) i opisom ispod slike. Sliku i opis treba horizontalno centrirati.
+Na slici 1 prikazan je broj redovnih studenata koji su u Republici Hrvatskoj u razdoblju između
+nastavne 2016./2017. i 2017./2018. godine studirali na studijskim programima
+visokoobrazovnih ustanova u Republici Hrvatskoj.
+Slika 1 Broj redovnih studenata koji su u Republici Hrvatskoj u nastavnim 2016./2017. i 2017./2018.
+godinama studirali na studijskim programima visokoobrazovnih ustanova u Republici Hrvatskoj [4]
+3.3.3 Oblikovanje primjera programskog koda
+Svaki primjer programskog koda treba označiti odgovarajućom labelom. Preporuka je koristiti
+posebnu labelu (npr. „Primjer koda“). Način označavanja i referenciranja primjera
+programskog koda isti je kao kod označavanja slika.
+Kod unosa programskog koda preporuka je koristiti proporcionalni font (npr. Consolas, Courier
+New i sl.) veličine 10.
+0
+20000
+40000
+60000
+80000
+100000
+120000
+2016/2017 2017/2018
+Broj redovnih studenata
+Sveučilište Veleučilište Visoka škola7
+Preporuka je retke primjera na stranici oblikovati tako da svi redci budu prikazani na istoj
+stranici. Dulje primjere programskog koda (primjeri koji ne mogu stati na jednu stranicu)
+navesti u poglavlju priloga, a u tekstu se referencirati na njih.
+Primjer koda 1 prikazuje pseudokod Heap sort algoritma.
+Heapify(A as array, n as int, i as int){
+max = i
+leftchild = 2i + 1
+rightchild = 2i + 2
+if (leftchild <= n) and (A[i] < A[leftchild])
+max = leftchild
+else
+max = i
+if (rightchild <= n) and (A[max] > A[rightchild])
+max = rightchild
+if (max != i)
+swap(A[i], A[max])
+Heapify(A, n, max)
+}
+Heapsort(A as array) {
+n = length(A)
+for i = n/2 downto 1
+Heapify(A, n ,i)
+for i = n downto 2
+exchange A[1] with A[i]
+A.heapsize = A.heapsize - 1
+Heapify(A, i, 0)
+}
+Primjer koda 1 Pseudokod Heap sort algoritma [5]
+U poglavlju s prilozima 6.4 prikazane su dvije implementacije Heap sort algoritma,
+implementacija u programskom jeziku Java (potpoglavlje 6.4.1) i u programskom jeziku Python
+(potpoglavlje 6.4.2) [6].
+3.3.4 Označavanje ostalih grafičkih prikaza
+U dogovoru s mentorom student može posebnim labelama označiti i druge vrste grafičkih
+prikaza (npr. grafikone, skice,…). Pravila označavanja i korištenja su u tom slučaju identična
+kao kod slika.
+3.3.5 Označavanje formula
+Formule u tekstu rada treba numerirati rednim brojevima. Redni broj se stavlja uz desni rub
+stranice u ravnini formule unutar okruglih zagrada.
+Formula 1 prikazuje rekurzivnu definiciju Fibonaccijevog niza [7].
+𝐹
+𝑛+1
+= 𝐹
+𝑛
++ 𝐹
+𝑛−1
+uz uvjete 𝐹
+1
+= 1, 𝐹
+2
+= 1 (1)8
+3.4 Razmatranje rezultata
+U ovom dijelu se razmatraju dobiveni rezultati. Student treba vrednovati ostvarene rezultate i
+vlastito rješenje problema, razmotriti probleme koji su se javili prilikom rješavanja zadatka te,
+ako je na temelju vlastitog iskustva uočio neka moguća poboljšanja rješenja, spomenuti ih.
+Također navesti smjernice za mogući daljnji rad na predmetnom problemu.9
+Napomena:
+Upute za slike, tablice, primjere koda:
+− Labela, broj i naslov slika i primjera koda stavljaju se ispod slika, a tablica iznad
+tablica.
+− Izbjegavajte postavljanje slika, tablica i primjera koda prije njihovog prvog
+spominjanja u tekstu.
+− Ako se slike, tablice, primjeri koda i sl. preuzimaju iz drugih izvora i nisu vaš izvorni
+autorski rad, obavezno se u naslovu ili opisu navodi referenca na izvor.
+− Naslov/opis se može unijeti tako da se prvo
+pozicionirate na mjesto na koje želite
+umetnuti naslov/opis. Nakon toga
+izaberete naredbu „Insert Caption“ iz
+kartice „References“.
+− Za unos opisa slika ili naslova tablica u MS Wordu možete koristiti naredbu „Insert
+Caption“ tako da kliknete desnom tipkom miša na sliku ili tablicu kojoj želite dodati
+opis/naslov i izaberete naredbu „Insert Caption“. Nakon toga u prozoru „Caption“
+izaberete tekst labele („Slika“ ili „Tablica“) te unesete tekst opisa/naslova.
+− Ako trebate napraviti labelu koja ne postoji (npr. „Primjer koda“) u prozoru
+„Caption“ izaberete gumb „New label“ te dodate novi naziv labele koji možete koristiti
+u dokumentu.10
+4 ZAKLJUČAK
+U zaključku se sažeto iznose glavni rezultati i spoznaje do kojih se došlo temeljem istraživanja,
+te se ukazuje na (ne)podudaranje teorijskih spoznaja i empirijskih dokaza. Nadalje, potrebno je
+navesti eventualna ograničenja istraživanja, kao i moguće smjerove budućih istraživanja. U
+zaključku se ne navode tuđi citati niti se poziva na izvore bilo koje vrste, dok je preporučeni
+opseg zaključka maksimalno jedna stranica.11
+5 LITERATURA
+Napomena:
+U popisu literature, koji u radu slijedi nakon zaključka treba navesti sve korištene izvore
+literature, vodeći se pravilima po pojedinom tipu izvora. Svi navedeni izvori moraju u tekstu
+rada biti referencirani.
+Za pravila navođenja prema vrstama rada obavezno proučite dokument [1]!
+[1] IEEE, „IEEE reference guide,“ IEEE Periodicals, 2018, pristupljeno 5.11.2021. [Online].
+Preuzeto s: https://ieeeauthorcenter.ieee.org/wp-content/uploads/IEEE-Reference-
+Guide.pdf
+[2] Carnet, „Citiranje u digitalnom okruženju,“ e-Škole priručnik, Zagreb: Carnet, 2018,
+pristupljeno 8.11.2021. [Online]. Preuzeto s: https://pilot.e-skole.hr/wp-
+content/uploads/2018/03/Prirucnik_Citiranje-u-digitalnom-okruzenju-1.pdf
+[3] Agencija za znanost i visoko obrazovanje, „Broj studenata po akademskoj godini,
+području i polju znanosti (2013/14 - 2018/19),“ 2020, pristupljeno 5.11.2021. [Online].
+Preuzeto s: https://www.azvo.hr/hr/visoko-obrazovanje/statistike/2124
+[4] Agencija za znanost i visoko obrazovanje, „Agencija za znanost i visoko obrazovanje, „Broj
+studenata prema načinu studiranja, vrsti ustanove i akademskoj godini (1. i 2. razina),“
+2019, pristupljeno 5.11.2021. [Online]. Preuzeto s: https://www.azvo.hr/hr/visoko-
+obrazovanje/statistike/2116
+[5] A. Shukla, „Heap sort,“ 14.9.2019, pristupljeno 5.11.2021. [Online]. Preuzeto s:
+https://fullyunderstood.com/pseudocodes/heap-sort/
+[6] GeeksforGeeks, „Heap sort,“ 14.9.2021, pristupljeno 5.11.2021. [Online]. Preuzeto s:
+https://www.geeksforgeeks.org/heap-sort/
+[7] A. Dujella, „Fibonaccijevi brojevi,“ Zagreb: Matematičko društvo, 2000, pristupljeno
+6.11.2021. [Online]. Preuzeto s:
+https://www.academia.edu/23261446/Fibonaccijevi_brojevi12
+6 PRILOZI
+6.1 Popis tablica
+Tablica 1 Broj studenata elektrotehnike i računarstva u Republici Hrvatskoj u razdoblju od
+2013/2014 do 2018/2019. godine [3] ......................................................................................... 6
+6.2 Popis slika
+Slika 1 Broj redovnih studenata koji su u Republici Hrvatskoj u nastavnim 2016./2017. i
+2017./2018. godinama studirali na studijskim programima visokoobrazovnih ustanova u
+Republici Hrvatskoj [4] .............................................................................................................. 6
+6.3 Popis primjera koda
+Primjer koda 1 Pseudokod Heap sort algoritma [5] .................................................................. 7
+6.4 Implementacije programskog koda
+6.4.1 Implementacija Heap sorta u programskom jeziku Java [6]
+// Java program for implementation of Heap Sort
+public class HeapSort {
+public void sort(int arr[]) {
+int n = arr.length;
+// Build heap (rearrange array)
+for (int i = n / 2 - 1; i >= 0; i--)
+heapify(arr, n, i);
+// One by one extract an element from heap
+for (int i = n - 1; i > 0; i--) {
+// Move current root to end
+int temp = arr[0];
+arr[0] = arr[i];
+arr[i] = temp;
+// call max heapify on the reduced heap
+heapify(arr, i, 0);
+}
+}
+// To heapify a subtree rooted with node i which is
+// an index in arr[]. n is size of heap
+void heapify(int arr[], int n, int i) {
+int largest = i; // Initialize largest as root
+int l = 2 * i + 1; // left = 2*i + 1
+int r = 2 * i + 2; // right = 2*i + 2
+// If left child is larger than root
+if (l < n && arr[l] > arr[largest])
+largest = l;13
+// If right child is larger than largest so far
+if (r < n && arr[r] > arr[largest])
+largest = r;
+// If largest is not root
+if (largest != i) {
+int swap = arr[i];
+arr[i] = arr[largest];
+arr[largest] = swap;
+// Recursively heapify the affected sub-tree
+heapify(arr, n, largest);
+}
+}
+/* A utility function to print array of size n */
+static void printArray(int arr[]) {
+int n = arr.length;
+for (int i = 0; i < n; ++i)
+System.out.print(arr[i] + " ");
+System.out.println();
+}
+// Driver code
+public static void main(String args[]) {
+int arr[] = { 12, 11, 13, 5, 6, 7 };
+int n = arr.length;
+HeapSort ob = new HeapSort();
+ob.sort(arr);
+System.out.println("Sorted array is");
+printArray(arr);
+}
+}
+6.4.2 Implementacija Heap sorta u programskom jeziku Python [6]
+# Python program for implementation of heap Sort
+# To heapify subtree rooted at index i.
+# n is size of heap
+def heapify(arr, n, i):
+largest = i # Initialize largest as root
+l = 2 * i + 1 # left = 2*i + 1
+r = 2 * i + 2 # right = 2*i + 2
+# See if left child of root exists and is
+# greater than root
+if l < n and arr[largest] < arr[l]:
+largest = l
+# See if right child of root exists and is
+# greater than root
+if r < n and arr[largest] < arr[r]:
+largest = r
+# Change root, if needed
+if largest != i:
+arr[i], arr[largest] = arr[largest], arr[i] # swap
+# Heapify the root.14
+heapify(arr, n, largest)
+# The main function to sort an array of given size
+def heapSort(arr):
+n = len(arr)
+# Build a maxheap.
+for i in range(n//2 - 1, -1, -1):
+heapify(arr, n, i)
+# One by one extract elements
+for i in range(n-1, 0, -1):
+arr[i], arr[0] = arr[0], arr[i] # swap
+heapify(arr, i, 0)
+# Driver code
+arr = [12, 11, 13, 5, 6, 7]
+heapSort(arr)
+n = len(arr)
+print("Sorted array is")
+for i in range(n):
+print("%d" % arr[i]),15
+Napomene:
+U priloge se stavljaju materijali koji nisu neophodni za praćenje teksta ocjenskog rada. Pored
+popisa tablica slika i sl. to su najčešće dulji ispisi duljeg programskog koda, detaljne sheme
+uređaja i sl.
+Popis tablica, slika, primjera koda, i sl se radi automatski ako su se koristili naputci za
+označavanje slika, tablica i primjera koda.
+Iz kartice „References“ izabere se
+naredba „Insert Table of Figures“.
+U prozoru „Table of Figures“
+izabere se „Caption label“ za koji
+se želi generirati popis.
+Unosom nove tablice ili slike popis se ažurira klikom na popis desnom tipkom i odabirom
+naredbe „Update field“.16
+Ako su broj tablica/slika i njihovi naslovi i opisi ostali
+nepromijenjeni, ažurirate samo redne brojeve stranica
+(„Update page numbers only“).
+Ako su u dokument dodane nove tablice/slike ili ste
+mijenjali njihove opise, ažurirate čitavu tablicu („Update
+entire table“).IZJAVA
+Izjavljujem pod punom moralnom odgovornošću da sam seminarski / završni / diplomski rad
+izradio/la samostalno, isključivo znanjem stečenim na studijima Sveučilišta u Dubrovniku,
+služeći se navedenim izvorima podataka i uz stručno vodstvo mentora titula Ime Prezime
+Mentora, i komentora titula Ime Prezime komentora kome/kojoj/kojima se još jednom srdačno
+zahvaljujem.
+Ime i prezime studentaNapomene:
+Tekst izjave prilagoditi vrsti ocjenskog rada koji se piše (seminarski/završni/diplomski rad) i
+mentorstvu (mentor i komentor ili samo mentor).
+Student se može (ali ne mora) u tekstu izjave zahvaliti mentoru/komentoru na pomoći pri
+izradi rada.
+Ne zaboravite u izjavu upisati vlastito ime i prezime.
+Studenti izjavu obavezno vlastoručno potpisuju.
+U PDF dokument se mora umetnuti skenirana vlastoručno potpisana izjava!

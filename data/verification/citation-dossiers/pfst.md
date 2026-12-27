@@ -2,10 +2,10 @@
 
 Stil: **Numeričko navođenje u kutnim zagradama (službene upute PFST)** (token `pfst`)
 Izvor: Upute za izradu diplomskih i drugih ocjenskih radova, Pomorski fakultet u Splitu (2022) (`pfst-upute-ocjenski-2022`)
-Snapshot: `data/sources/pfst/pfst-upute-ocjenski-2022.pdf` (hash `a0cff8bd6cc0...`)
+Snapshot: `data/sources/pfst/pfst-upute-ocjenski-2022.txt` (hash `de502340d2ec...`)
 
 ## knjiga  [str. 25] (worked-example)
-Otvori PDF: `data/sources/pfst/pfst-upute-ocjenski-2022.pdf#page=25`
+Otvori PDF: `data/sources/pfst/pfst-upute-ocjenski-2022.txt#page=25`
 ```
 TEMPLATE: {authors}: {title}[[, {volume}]], {publisher}, {place}, {year}.
 QUOTE   : [1] Bošnjak, I.: Telekomunikacijski promet I, Fakultet prometnih znanosti, Zagreb, 2001.   [grep: OK]
@@ -16,7 +16,7 @@ NAPOMENA: Pravilo (str. 11): najprije prezime pa inicijali imena odvojeni zarezo
 ```
 
 ## clanak  [str. 25] (worked-example)
-Otvori PDF: `data/sources/pfst/pfst-upute-ocjenski-2022.pdf#page=25`
+Otvori PDF: `data/sources/pfst/pfst-upute-ocjenski-2022.txt#page=25`
 ```
 TEMPLATE: {authors}: {title}, {container}[[, {place}]], {volume}[[, {issue}]], {year}[[, str. {pages}]].
 QUOTE   : [7] Lucky, R. W.: Automatic equalization for digital communication, Bell Syst. Tech. J.,   [grep: OK]
@@ -27,7 +27,7 @@ NAPOMENA: Pravilo (str. 11): prezime, inicijali imena, naslov rada (italic), nas
 ```
 
 ## poglavlje  [str. 12] (derived)
-Otvori PDF: `data/sources/pfst/pfst-upute-ocjenski-2022.pdf#page=12`
+Otvori PDF: `data/sources/pfst/pfst-upute-ocjenski-2022.txt#page=12`
 ```
 TEMPLATE: {authors}: {title}, u: {editor} (ur.), {container}, {publisher}, {place}, {year}[[, str. {pages}]].
 QUOTE   : Za ostale izvore na odgovarajući način se primjenjuje način navođenja kao za knjige.   [grep: OK]
@@ -36,7 +36,7 @@ NAPOMENA: Izvor nema primjer poglavlja u zborniku. Red je izveden iz oblika za k
 ```
 
 ## mrezni  [str. 25] (worked-example)
-Otvori PDF: `data/sources/pfst/pfst-upute-ocjenski-2022.pdf#page=25`
+Otvori PDF: `data/sources/pfst/pfst-upute-ocjenski-2022.txt#page=25`
 ```
 TEMPLATE: [[{authors}: ]][[{title}. ]][[{year}. ]]{url}, (pristupljeno {accessed}).
 QUOTE   : [3] Bruckman, A.: Approaches to managing deviant behavior in virtual communities. Apr.   [grep: OK]
@@ -47,7 +47,7 @@ NAPOMENA: Pravilo (str. 11): prezime(na) i inicijali autora ako su poznati, nasl
 ```
 
 ## zavrsni  [str. 25] (worked-example)
-Otvori PDF: `data/sources/pfst/pfst-upute-ocjenski-2022.pdf#page=25`
+Otvori PDF: `data/sources/pfst/pfst-upute-ocjenski-2022.txt#page=25`
 ```
 TEMPLATE: {authors}: {title}, {container}, {institution}, {place}, {year}.
 QUOTE   : [11] Williams, J: Narrow-band analyzer, doktorska disertacija, Dept. Elect. Eng., Harvard   [grep: OK]
@@ -59,7 +59,7 @@ NAPOMENA: Pravilo (str. 11) izjednacava disertacije i magistarske radove s knjig
 ```
 
 ## propis  [str. 11] (worked-example)
-Otvori PDF: `data/sources/pfst/pfst-upute-ocjenski-2022.pdf#page=11`
+Otvori PDF: `data/sources/pfst/pfst-upute-ocjenski-2022.txt#page=11`
 ```
 TEMPLATE: {title} ({container}, br. {issue}).
 QUOTE   : Primjer: Pružanje usluga informacijskog društva u Hrvatskoj je uređeno Zakonom o   [grep: OK]

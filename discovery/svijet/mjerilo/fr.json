@@ -1,0 +1,65 @@
+{
+  "napomena": "Dokumenti nađeni neovisno, običnom web tražilicom 2026-12-27. Mjere što pretraživač propušta; ne služe mu kao polazište.",
+  "dokumenti": [
+    {
+      "id": "fr-universite-toulouse-jean-jaures-ufr-lettres",
+      "url": "https://lettres-modernes-cinema-occitan.univ-tlse2.fr/medias/fichier/consignes-de-mise-en-forme-du-memoire-de-master-2016-17_1481558029720-pdf"
+    },
+    {
+      "id": "fr-universite-paris-nanterre-sve",
+      "url": "https://www.parisnanterre.fr/medias/fichier/guide-du-memoire-nanterre_1408455300496-pdf"
+    },
+    {
+      "id": "fr-universite-de-caen-normandie-ufr-des-lve",
+      "url": "https://ufr-lve.unicaen.fr/wp-content/uploads/sites/41/2023/12/MasterLLCER-PEC-Normes-memoire.pdf"
+    },
+    {
+      "id": "fr-universite-de-reims-champagne-ardenne-sve",
+      "url": "https://www.univ-reims.fr/media-files/63037/consignes_ter_psto_2024_2025.pdf"
+    },
+    {
+      "id": "fr-universite-paris-saclay-sve",
+      "url": "https://www.universite-paris-saclay.fr/sites/default/files/media/2020-01/consignes_soutenance_finale.pdf"
+    },
+    {
+      "id": "fr-universite-lumiere-lyon-2-lce",
+      "url": "https://langues.univ-lyon2.fr/medias/fichier/guide-de-re-daction-du-me-moire-de-recherche-master-llcer-anglais-2026-2027_1783932457150-pdf"
+    },
+    {
+      "id": "fr-universite-jean-moulin-lyon-iii-sve",
+      "url": "https://facdeslangues.univ-lyon3.fr/medias/fichier/memoire-et-stage-m2-cahier-des-charges-2026-27_1783517323930-pdf"
+    },
+    {
+      "id": "fr-institut-catholique-de-paris-sve",
+      "url": "https://sebina.icp.fr/sebina/repository/opac/normes_memoire_%202ecycle_theologicum.pdf"
+    },
+    {
+      "id": "fr-universite-clermont-auvergne-pharmacie",
+      "url": "https://pharmacie.uca.fr/medias/fichier/guide-these-pharmacie-2023_1701764133870-pdf"
+    },
+    {
+      "id": "fr-universite-de-picardie-jules-verne-pharmacie",
+      "url": "https://pharmacie.u-picardie.fr/sites/default/files/media/2024-06/guide-de-presentation-de-la-these-dexercice.pdf"
+    },
+    {
+      "id": "fr-universite-de-bordeaux-sante",
+      "url": "https://bibliotheques.u-bordeaux.fr/download_file/view/2c4f3d6d-5ad9-4c1b-9dc0-d850e9f288ef/425"
+    },
+    {
+      "id": "fr-universite-de-strasbourg-sve",
+      "url": "https://geographie.unistra.fr/websites/geographie/Ressources/Bibliotheque/Poly_present_memoires.pdf"
+    },
+    {
+      "id": "fr-universite-de-toulouse-sante",
+      "url": "https://bibliotheques.univ-tlse3.fr/medias/fichier/guide-presentation-these-bu-sante_1715004060006-pdf"
+    },
+    {
+      "id": "fr-universite-de-lille-ufr3s",
+      "url": "https://ufr3s.univ-lille.fr/fileufr3s/user_upload/ufr3s-formations/medecine-scolarite/theses/2025-07-11-instructions-theses-exercice-de-medecine.pdf"
+    },
+    {
+      "id": "fr-universite-marie-et-louis-pasteur-sve",
+      "url": "https://bu.univ-fcomte.fr/wp-content/uploads/2023/07/Guide-du-thesard-pharmacie_BU-Sante.pdf"
+    }
+  ]
+}

@@ -1,97 +1,201 @@
 [
   {
-    "file": "data/sources/agr/agr-upute-diplomski-2019.pdf",
+    "file": "data/sources/agr/agr-predlozak-diplomski-2026.txt",
     "unitId": "agr",
-    "page": 4,
-    "wording": "IZJAVA STUDENTA O AKADEMSKOJ ČESTITOSTI \n \nJa, _______________________________________________ , JMBAG ___________________ , \n \nizjavljujem da sam samostalno izradila/izradio diplomski rad pod naslovom: \n \n______________________________________________________________________________ \n \nSvojim potpisom jamčim: \n− da sam jedina autorica/jedini autor ovoga diplomskog rada \n− da su svi korišteni izvori literature, kako objavljeni tako i neobjavljeni, primjereno citirani ili parafrazirani, \nte popisani u literaturi na kraju rada \n− da ovaj diplomski rad ne sadrži dijelove radova predanih na Agronomskom fakultetu ili drugim \nustanovama visokog obrazovanja radi završetka sveučilišnoga ili stručnog studija \n− da je elektronička verzija ovoga diplomskog rada identična tiskanoj koju je pregledalo Povjerenstvo i \nodobrio mentor \n− da sam upoznata/upoznat s odredbama Etičkoga kodeksa Sveučilišta u Zagrebu (čl. 19.). \n \n \nU Zagrebu, ____________________ \n \n \n_____________________________ \n (datum) (potpis studenta) \n \n2. \nStruktura i sadržaj diplomskog rada \n(arbitrarno – prema oblik",
+    "page": 1,
+    "wording": "IZJAVA STUDENTA O AKADEMSKOJ ČESTITOSTI Ja, Ime Prezime, JMBAG XXXXXXXXXX, rođen/a dd.mm.gggg. u Naziv mjesta, izjavljujem da sam samostalno izradila/izradio diplomski rad pod naslovom: NASLOV RADA NASLOV RADA NASLOV RADA Svojim potpisom jamčim: da sam jedina autorica/jedini autor ovoga diplomskoga rada; da je Sveučilište u Zagrebu Agronomski fakultet nositelj svih prava intelektualnoga vlasništva u odnosu na navedeni rad; da su svi korišteni izvori literature, kako objavljeni tako i neobjavljeni, citirani ili parafrazirani na odgovarajući način te popisani u literaturi na kraju rada; da je u radu osigurano etičko, odgovorno i transparentno korištenje umjetne inteligencije, u skladu sa Smjernicama za korištenje alata umjetne inteligencije na Sveučilištu u Zagrebu Agronomskom fakultetu da ovaj diplomski rad ne sadrži dijelove radova predanih na Agronomskom fakultetu ili drugim ustanovama visokog obrazovanja radi završetka sveučilišnog ili stručnog studija; da je elektronička verzija ovoga diplomskoga rada identična tiskanoj koju je odobrio mentor; da sam upoznata/upoznat s odredbama Etičkoga kodeksa Sveučilišta u Zagrebu (Čl. 19). U Zagrebu, dana _______________ ____________________",
     "accepted": true,
     "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
   },
   {
-    "file": "data/sources/agr/agr-upute-zavrsni-2017.pdf",
+    "file": "data/sources/agr/agr-predlozak-zavrsni-2026.txt",
     "unitId": "agr",
-    "page": 4,
-    "wording": "IZJAVA STUDENTA O AKADEMSKOJ ČESTITOSTI \n \nJa, _______________________________________________ , JMBAG ___________________ , \n \nizjavljujem da sam samostalno izradila/izradio završni rad pod naslovom: \n \n______________________________________________________________________________ \n \nSvojim potpisom jamčim: \n− da sam jedina autorica/jedini autor ovoga završnog rada \n− da su svi korišteni izvori literature, kako objavljeni tako i neobjavljeni, primjereno citirani ili parafrazirani, \nte popisani u literaturi na kraju rada \n− da ovaj završni rad ne sadrži dijelove radova predanih na Agronomskom fakultetu ili drugim ustanovama \nvisokog obrazovanja radi završetka sveučilišnoga ili stručnog studija \n− da je elektronička verzija ovoga završnog rada identična tiskanoj koju je odobrio mentor \n− da sam upoznata/upoznat s odredbama Etičkoga kodeksa Sveučilišta u Zagrebu (čl. 19.). \n \n \nU Zagrebu, ____________________ \n \n \n_____________________________ \n (datum) (potpis studenta) \n \n2. \nStruktura i sadržaj završnog rada \n(prema obliku / tipu rada) \n \nZavršni rad preddiplomskog studija može biti: a)",
+    "page": 1,
+    "wording": "IZJAVA STUDENTA O AKADEMSKOJ ČESTITOSTI Ja, Ime Prezime, JMBAG XXXXXXXXXX, izjavljujem da sam samostalno izradila/izradio završni rad pod naslovom: NASLOV RADA NASLOV RADA NASLOV RADA Svojim potpisom jamčim: da sam jedina autorica/jedini autor ovoga završnoga rada; da je Sveučilište u Zagrebu Agronomski fakultet nositelj svih prava intelektualnoga vlasništva u odnosu na navedeni rad; da su svi korišteni izvori literature, kako objavljeni tako i neobjavljeni, citirani ili parafrazirani na odgovarajući način te popisani u literaturi na kraju rada; da je u radu osigurano etičko, odgovorno i transparentno korištenje umjetne inteligencije, u skladu sa Smjernicama za korištenje alata umjetne inteligencije na Sveučilištu u Zagrebu Agronomskom fakultetu da ovaj završni rad ne sadrži dijelove radova predanih na Agronomskom fakultetu ili drugim ustanovama visokog obrazovanja radi završetka sveučilišnog ili stručnog studija; da je elektronička verzija ovoga završnoga rada identična tiskanoj koju je odobrio mentor; da sam upoznata/upoznat s odredbama Etičkoga kodeksa Sveučilišta u Zagrebu (Čl. 19). U Zagrebu, dana _______________ ______________________ Potpis studenta / studentice SVEUČILIŠTE",
     "accepted": true,
     "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
   },
   {
-    "file": "data/sources/alu/alu-okiru-upute-2015.pdf",
+    "file": "data/sources/agr/agr-upute-diplomski-2019.txt",
+    "unitId": "agr",
+    "page": 4,
+    "wording": "IZJAVA STUDENTA O AKADEMSKOJ ČESTITOSTI\nJa, _______________________________________________ , JMBAG ___________________ ,\nizjavljujem da sam samostalno izradila/izradio diplomski rad pod naslovom:\n______________________________________________________________________________\nSvojim potpisom jamčim:\n- da sam jedina autorica/jedini autor ovoga diplomskog rada\n- da su svi korišteni izvori literature, kako objavljeni tako i neobjavljeni, primjereno citirani ili parafrazirani,\nte popisani u literaturi na kraju rada\n- da ovaj diplomski rad ne sadrži dijelove radova predanih na Agronomskom fakultetu ili drugim\nustanovama visokog obrazovanja radi završetka sveučilišnoga ili stručnog studija\n- da je elektronička verzija ovoga diplomskog rada identična tiskanoj koju je pregledalo Povjerenstvo i\nodobrio mentor\n- da sam upoznata/upoznat s odredbama Etičkoga kodeksa Sveučilišta u Zagrebu (čl. 19.).\nU Zagrebu, ____________________ _____________________________\n(datum) (potpis studenta)\n2. Struktura i sadržaj diplomskog rada\n(arbitrarno – prema obliku / tipu rada)\nDiplomski rad prema obliku / tipu može biti: a) istraživački, b) stručno-projektni ili c) pregledni rad. Rad s\nprovedenim istraživanje",
+    "accepted": true,
+    "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
+  },
+  {
+    "file": "data/sources/agr/agr-upute-zavrsni-2017.txt",
+    "unitId": "agr",
+    "page": 4,
+    "wording": "IZJAVA STUDENTA O AKADEMSKOJ ČESTITOSTI\nJa, _______________________________________________ , JMBAG ___________________ ,\nizjavljujem da sam samostalno izradila/izradio završni rad pod naslovom:\n______________________________________________________________________________\nSvojim potpisom jamčim:\n− da sam jedina autorica/jedini autor ovoga završnog rada\n− da su svi korišteni izvori literature, kako objavljeni tako i neobjavljeni, primjereno citirani ili parafrazirani,\nte popisani u literaturi na kraju rada\n− da ovaj završni rad ne sadrži dijelove radova predanih na Agronomskom fakultetu ili drugim ustanovama\nvisokog obrazovanja radi završetka sveučilišnoga ili stručnog studija\n− da je elektronička verzija ovoga završnog rada identična tiskanoj koju je odobrio mentor\n− da sam upoznata/upoznat s odredbama Etičkoga kodeksa Sveučilišta u Zagrebu (čl. 19.).\nU Zagrebu, ____________________ _____________________________\n(datum) (potpis studenta)\n2. Struktura i sadržaj završnog rada\n(prema obliku / tipu rada)\nZavršni rad preddiplomskog studija može biti: a) kompilacijski rad, b) projektni rad ili zadatak te c)\nistraživački rad, tj. rad s provedenim istraživanjem koji može, ali ne mora imat",
+    "accepted": true,
+    "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
+  },
+  {
+    "file": "data/sources/alu/alu-okiru-upute-2015.txt",
     "unitId": "alu",
     "page": 8,
-    "wording": "IZJAVA O AUTORSTVU\nIzjava o autorstvu:\nNa temelju člana 0000000 statuta Sveučilišta u Zagrebu izjavljujem da sam autor(ica)\ndiplomskog rada pod naslovom ........(naslov diplomskog rada)\nU Zagrebu ........dan, mjesec i godina\nIme i prezime \nPotpis\n12) 9. PRILOZI",
+    "wording": "IZJAVA O AUTORSTVU\nIzjava o autorstvu:\nNa temelju člana 0000000 statuta Sveučilišta u Zagrebu izjavljujem da sam autor(ica)\ndiplomskog rada pod naslovom ........(naslov diplomskog rada)\nU Zagrebu ........dan, mjesec i godina Ime i prezime\nPotpis\n12) 9. PRILOZI",
     "accepted": true,
     "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
   },
   {
-    "file": "data/sources/biolos/biolos-pravilnik-zavrsni-2023.pdf",
+    "file": "data/sources/biolos/biolos-pravilnik-zavrsni-2023.txt",
     "unitId": "biolos",
     "page": 12,
-    "wording": "IZJAVA O IZVORNOSTI ZAVRŠNOG/DIPLOMSKOG RADA \nJa _______________________________ \ns punom \n{Ime i prezime studenta, JMBAG) \nmaterijalnom i moralnom odgovornošću izjavljujem kako sam ovaj rad samostalno izradio/izradila te da u \nnjemu nema kopiranih ili prepisanih dijelova teksta tuđih radova, a da nisu označeni kao citati s napisanim \nizvorom odakle su preuzeti. \nU Osijeku, ----------\nVlastoručni potpis studenta \nll",
+    "wording": "IZJAVA O IZVORNOSTI ZAVRŠNOG/DIPLOMSKOG RADA\nJa\n__________________________________________________________\ns punom\n{Ime i prezime studenta, JMBAG)\nmaterijalnom i moralnom odgovornošću izjavljujem kako sam ovaj rad samostalno izradio/izradila te da u\nnjemu nema kopiranih ili prepisanih dijelova teksta tuđih radova, a da nisu označeni kao citati s napisanim\nizvorom odakle su preuzeti.\nU Osijeku,\n-----------------\nVlastoručni potpis studenta\nll",
     "accepted": true,
     "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
   },
   {
-    "file": "data/sources/effectus/effectus-pravilnik-2023.pdf",
+    "file": "data/sources/effectus/effectus-pravilnik-2023.txt",
     "unitId": "effectus",
     "page": 37,
-    "wording": "IZJAVA \nO AKADEMSKOJ ČESTITOSTI, \nSUGLASNOSTI ZA OBJAVU RADA U REPOZITORIJIMA \nI ISTOVJETNOSTI DIGITALNE I TISKANE VERZIJE RADA \n \n1. \nKojom izjavljujem i svojim potpisom potvrđujem da je ________________________ \n(navesti vrstu rada: završni / diplomski) rad isključivo rezultat osobnoga rada koji se \ntemelji na mojim istraživanjima i oslanja se na objavljenu literaturu. Potvrđujem \npoštivanje nepovredivosti autorstva te točno citiranje radova drugih autora i referiranje na \nnjih. \n2. Kojom izjavljujem da sam suglasan/suglasna da se trajno pohrani i objavi moj rad u javno \ndostupnom repozitoriju (u skladu s odredbama Zakona visokom obrazovanju i \nznanstvenoj djelatnosti, NN br. 119/2022). \n3. izjavljujem da sam autor/autorica predanog rada i da je sadržaj predane elektroničke \ndatoteke u potpunosti istovjetan sa dovršenom tiskanom verzijom rada predanom u svrhu \nobrane istog. \n \nIme i prezime studenta/studentice: \nOIB: \ne-mail za kontakt: \nNaziv studija: \nNaslov rada:",
+    "wording": "IZJAVA\nO AKADEMSKOJ ČESTITOSTI,\nSUGLASNOSTI ZA OBJAVU RADA U REPOZITORIJIMA\nI ISTOVJETNOSTI DIGITALNE I TISKANE VERZIJE RADA\n1. Kojom izjavljujem i svojim potpisom potvrđujem da je ________________________\n(navesti vrstu rada: završni / diplomski) rad isključivo rezultat osobnoga rada koji se\ntemelji na mojim istraživanjima i oslanja se na objavljenu literaturu. Potvrđujem\npoštivanje nepovredivosti autorstva te točno citiranje radova drugih autora i referiranje na\nnjih.\n2. Kojom izjavljujem da sam suglasan/suglasna da se trajno pohrani i objavi moj rad u javno\ndostupnom repozitoriju (u skladu s odredbama Zakona visokom obrazovanju i\nznanstvenoj djelatnosti, NN br. 119/2022).\n3. izjavljujem da sam autor/autorica predanog rada i da je sadržaj predane elektroničke\ndatoteke u potpunosti istovjetan sa dovršenom tiskanom verzijom rada predanom u svrhu\nobrane istog.\nIme i prezime studenta/studentice:\nOIB:\ne-mail za kontakt:\nNaziv studija:\nNaslov rada:\nU Zagrebu, ______________________________ godine\nPotpis ____________________________",
     "accepted": true,
     "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
   },
   {
-    "file": "data/sources/efzg/efzg-upute-specijalisticki-2021.pdf",
+    "file": "data/sources/efos/efos-upute-studentski-2023.txt",
+    "unitId": "efos",
+    "page": 1,
+    "wording": "Izjavu o akademskoj čestitosti, pravu prijenosa intelektualnog vlasništva, suglasnosti za objavu u institucijskim repozitorijima i istovjetnosti digitalne i tiskane verzije rada (u daljnjem tekstu Izjava) – tekst Izjave dan je uz svaki rad u nastavku ovog materijala • Sažetak i ključne riječi na hrvatskom i engleskom jeziku, kao i druge obvezne dijelove rada koji su propisani za svaki rad u nastavku. Za svaku vrstu rada propisana su i obvezna poglavlja koje treba navesti u radu, a po potrebi dodavati željena potpoglavlja i odjeljke. Bez obveznih dijelova rad neće moći biti prihvaćen. Završni rad na stručnom i sveučilišnom prijediplomskom studiju te diplomski rad na sveučilišnom diplomskom studiju trebaju biti dostavljeni u količini i obliku propisanima Pravilnikom o završnim radovima i diplomskim ispitima. Prilikom predaje rada, student je dužan predati i potpisanu Izjavu kojom izjavljuje i svojim potpisom potvrđuje: da je rad isključivo rezultat osobnoga rada koji se temelji na vlastitim istraživanjima i oslanja se na objavljenu literaturu, potvrđuje poštivanje nepovredivosti autorstva te ispravno citiranje i referenciranje radova drugih autora da je Ekonomski fakultet u Osijeku b",
+    "accepted": true,
+    "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
+  },
+  {
+    "file": "data/sources/efst/efst-upute-specijalisticki-2024.txt",
+    "unitId": "efst",
+    "page": 30,
+    "wording": "IZJAVA O AKADEMSKOJ ČESTITOSTI\nIZJAVA O AKADEMSKOJ ČESTITOSTI\nIzjavljujem i svojim potpisom potvrđujem da je specijalistički rad isključivo rezultat mog vlastitog rada koji\nse temelji na mojim istraživanjima i oslanja se na objavljenu literaturu, a što pokazuju korištene bilješke i\nbibliografija.\nIzjavljujem da nijedan dio rada nije napisan na nedozvoljen način, odnosno da je prepisan iz necitiranog\nizvora te da nijedan dio rada ne krši bilo čija autorska prava.\nIzjavljujem, također, da nijedan dio rada nije iskorišten za bilo koji drugi rad u bilo kojoj drugoj\nvisokoškolskoj, znanstvenoj ili obrazovnoj ustanovi.\n________________________\n(vlastoručni potpis studenta)\n________________________\n(mjesto i datum)",
+    "accepted": true,
+    "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
+  },
+  {
+    "file": "data/sources/efzg/efzg-upute-specijalisticki-2021.txt",
     "unitId": "efzg",
     "page": 16,
-    "wording": "IZJAVA O AKADEMSKOJ ČESTITOSTI \n \n \nIzjavljujem i svojim potpisom potvrđujem da je sveučilišni specijalistički rad / seminarski rad \nisključivo rezultat mog vlastitog rada koji se temelji na mojim istraživanjima i oslanja se na \nobjavljenu literaturu, a što pokazuju korištene bilješke i bibliografija. \n \nIzjavljujem da nijedan dio rada nije napisan na nedozvoljen način, odnosno da je prepisan iz \nnecitiranog izvora te da nijedan dio rada ne krši bilo čija autorska prava. \n \nIzjavljujem, također, da nijedan dio rada nije iskorišten za bilo koji drugi rad u bilo kojoj drugoj \nvisokoškolskoj, znanstvenoj ili obrazovnoj ustanovi. \n \n \n \n (vlastoručni potpis studenta) \n \n \n \n (mjesto i datum) \n \n \n \n \nSTATEMENT ON THE ACADEMIC INTEGRITY \n \n \nI hereby declare and confirm by my signature that the final thesis is the sole result of my own \nwork based on my research and relies on the published literature, as shown in the listed notes \nand bibliography. \n \nI declare that no part of the thesis has been written in an unauthorized manner, i.e., it is not \ntranscribed from the non-cited work, and that no part of the thesis infringes any of the \ncopyrights. \n \nI also declare that no part of",
+    "wording": "IZJAVA O AKADEMSKOJ ČESTITOSTI\nIzjavljujem i svojim potpisom potvrđujem da je sveučilišni specijalistički rad / seminarski rad\nisključivo rezultat mog vlastitog rada koji se temelji na mojim istraživanjima i oslanja se na\nobjavljenu literaturu, a što pokazuju korištene bilješke i bibliografija.\nIzjavljujem da nijedan dio rada nije napisan na nedozvoljen način, odnosno da je prepisan iz\nnecitiranog izvora te da nijedan dio rada ne krši bilo čija autorska prava.\nIzjavljujem, također, da nijedan dio rada nije iskorišten za bilo koji drugi rad u bilo kojoj drugoj\nvisokoškolskoj, znanstvenoj ili obrazovnoj ustanovi.\n(vlastoručni potpis studenta)\n(mjesto i datum)\nSTATEMENT ON THE ACADEMIC INTEGRITY\nI hereby declare and confirm by my signature that the final thesis is the sole result of my own\nwork based on my research and relies on the published literature, as shown in the listed notes\nand bibliography.\nI declare that no part of the thesis has been written in an unauthorized manner, i.e., it is not\ntranscribed from the non-cited work, and that no part of the thesis infringes any of the\ncopyrights.\nI also declare that no part of the thesis has been used for any other work in any other hig",
     "accepted": true,
     "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
   },
   {
-    "file": "data/sources/efzg/efzg-upute-strucni-diplomski-racunovodstvo.pdf",
+    "file": "data/sources/efzg/efzg-upute-strucni-diplomski-racunovodstvo.txt",
     "unitId": "efzg",
     "page": 8,
-    "wording": "Izjava o akademskoj čestitosti \n \nIZJAVA O AKADEMSKOJ ČESTITOSTI \nIzjavljujem i svojim potpisom potvrđujem da je diplomski rad / seminarski rad / prijava teme \ndiplomskog rada isključivo rezultat mog vlastitog rada koji se temelji na mojim istraživanjima i oslanja \nse na objavljenu literaturu, a što pokazuju korištene bilješke i bibliografija. \nIzjavljujem da nijedan dio rada / prijave teme nije napisan na nedozvoljen način, odnosno da je \nprepisan iz necitiranog izvora te da nijedan dio rada / prijave teme ne krši bilo čija autorska prava. \nIzjavljujem, također, da nijedan dio rada / prijave teme nije iskorišten za bilo koji drugi rad u bilo \nkojoj drugoj visokoškolskoj, znanstvenoj ili obrazovnoj ustanovi. \n____________________________________ \n(vlastoručni potpis studenta) \n____________________________________ \n(mjesto i datum) \n \nSTATEMENT ON THE ACADEMIC INTEGRITY \nI hereby declare and confirm by my signature that the final thesis is the sole result of my own work \nbased on my research and relies on the published literature, as shown in the listed notes and \nbibliography. \nI declare that no part of the thesis has been written in an unauthorized manner, i.e., it is not \ntransc",
+    "wording": "Izjava o akademskoj čestitosti\nIZJAVA O AKADEMSKOJ ČESTITOSTI\nIzjavljujem i svojim potpisom potvrđujem da je diplomski rad / seminarski rad / prijava teme\ndiplomskog rada isključivo rezultat mog vlastitog rada koji se temelji na mojim istraživanjima i oslanja\nse na objavljenu literaturu, a što pokazuju korištene bilješke i bibliografija.\nIzjavljujem da nijedan dio rada / prijave teme nije napisan na nedozvoljen način, odnosno da je\nprepisan iz necitiranog izvora te da nijedan dio rada / prijave teme ne krši bilo čija autorska prava.\nIzjavljujem, također, da nijedan dio rada / prijave teme nije iskorišten za bilo koji drugi rad u bilo\nkojoj drugoj visokoškolskoj, znanstvenoj ili obrazovnoj ustanovi.\n____________________________________\n(vlastoručni potpis studenta)\n____________________________________\n(mjesto i datum)\nSTATEMENT ON THE ACADEMIC INTEGRITY\nI hereby declare and confirm by my signature that the final thesis is the sole result of my own work\nbased on my research and relies on the published literature, as shown in the listed notes and\nbibliography.\nI declare that no part of the thesis has been written in an unauthorized manner, i.e., it is not\ntranscribed from the non-cite",
     "accepted": true,
     "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
   },
   {
-    "file": "data/sources/ffos/ffos-germanistika-diplomski-2025.pdf",
+    "file": "data/sources/ferit/ferit-pravilnik-zavrsni-diplomski-2024.txt",
+    "unitId": "ferit",
+    "page": 50,
+    "wording": "IZJAVA O IZVORNOSTI RADA\nOsijek,\nIme i prezime Pristupnika:\nStudij:\nMat. br. Pristupnika, godina\nupisa:\nTurnitin podudaranje [%]:\nOvom izjavom izjavljujem da je rad pod nazivom:\nizrađen pod vodstvom mentora\ni sumentora\nmoj vlastiti rad i prema mom najboljem znanju ne sadrži prethodno objavljene ili neobjavljene pisane\nmaterijale drugih osoba, osim onih koji su izričito priznati navođenjem literature i drugih izvora\ninformacija.\nIzjavljujem da je intelektualni sadržaj navedenog rada proizvod mog vlastitog rada, osim u onom dijelu\nza koji mi je bila potrebna pomoć mentora, sumentora i drugih osoba, a što je izričito navedeno u radu.\nPotpis pristupnika:",
+    "accepted": true,
+    "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
+  },
+  {
+    "file": "data/sources/ffos/ffos-germanistika-diplomski-2025.txt",
     "unitId": "ffos",
     "page": 16,
-    "wording": "Izjava o akademskoj čestitosti i suglasnosti za javno objavljivanje – \nVorlage \n \nIzjavljujem s punom materijalnom i moralnom odgovornošću da sam ovaj rad samostalno \nnapisala/napisao, da je rad nastao samostalnim istraživanjem zadane teme, da u njemu \nnema kopiranih ili prepisanih dijelova teksta tuđih radova koji nisu označeni kao citati s \nnavođenjem izvora odakle su preneseni, da je u radu odgovorno primijenjena suvremena \ntehnologija, odnosno da rad nije autorstvo umjetne inteligencije, što pokazuje i \nbibliografija upotrijebljena tijekom obrade teme. \n \nSvjesna sam/svjestan san da je predaja završnog ili diplomskog rada čiji je sadržaj djelo \ndrugog studenta, treće osobe ili umjetne inteligencije, prepisivanje većeg dijela ili cijelog \nzavršnog ili diplomskog rada teška povreda studentskih obveza i etičkih načela znanstvene \nčestitosti, koja podliježe stegovnoj odgovornosti. \n \n \nU Osijeku, datum \n \n \n \n \n \nime i prezime studenta, \nJMBAG",
+    "wording": "Izjava o akademskoj čestitosti i suglasnosti za javno objavljivanje –\nVorlage\nIzjavljujem s punom materijalnom i moralnom odgovornošću da sam ovaj rad samostalno\nnapisala/napisao, da je rad nastao samostalnim istraživanjem zadane teme, da u njemu\nnema kopiranih ili prepisanih dijelova teksta tuđih radova koji nisu označeni kao citati s\nnavođenjem izvora odakle su preneseni, da je u radu odgovorno primijenjena suvremena\ntehnologija, odnosno da rad nije autorstvo umjetne inteligencije, što pokazuje i\nbibliografija upotrijebljena tijekom obrade teme.\nSvjesna sam/svjestan san da je predaja završnog ili diplomskog rada čiji je sadržaj djelo\ndrugog studenta, treće osobe ili umjetne inteligencije, prepisivanje većeg dijela ili cijelog\nzavršnog ili diplomskog rada teška povreda studentskih obveza i etičkih načela znanstvene\nčestitosti, koja podliježe stegovnoj odgovornosti.\nU Osijeku, datum\nime i prezime studenta,\nJMBAG",
     "accepted": true,
     "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
   },
   {
-    "file": "data/sources/ffos/ffos-germanistika-zavrsni-2025.pdf",
+    "file": "data/sources/ffos/ffos-germanistika-zavrsni-2025.txt",
     "unitId": "ffos",
     "page": 15,
-    "wording": "Izjava o akademskoj čestitosti i suglasnosti za javno objavljivanje – \nVorlage \n \nIzjavljujem s punom materijalnom i moralnom odgovornošću da sam ovaj rad samostalno \nnapisala/napisao, da je rad nastao samostalnim istraživanjem zadane teme, da u njemu \nnema kopiranih ili prepisanih dijelova teksta tuđih radova koji nisu označeni kao citati s \nnavođenjem izvora odakle su preneseni, da je u radu odgovorno primijenjena suvremena \ntehnologija, odnosno da rad nije autorstvo umjetne inteligencije, što pokazuje i \nbibliografija upotrijebljena tijekom obrade teme. \n \nSvjesna sam/svjestan san da je predaja završnog ili diplomskog rada čiji je sadržaj djelo \ndrugog studenta, treće osobe ili umjetne inteligencije, prepisivanje većeg dijela ili cijelog \nzavršnog ili diplomskog rada teška povreda studentskih obveza i etičkih načela znanstvene \nčestitosti, koja podliježe stegovnoj odgovornosti. \n \n \nU Osijeku, datum \n \n \n \n \n \nime i prezime studenta, \nJMBAG",
+    "wording": "Izjava o akademskoj čestitosti i suglasnosti za javno objavljivanje –\nVorlage\nIzjavljujem s punom materijalnom i moralnom odgovornošću da sam ovaj rad samostalno\nnapisala/napisao, da je rad nastao samostalnim istraživanjem zadane teme, da u njemu\nnema kopiranih ili prepisanih dijelova teksta tuđih radova koji nisu označeni kao citati s\nnavođenjem izvora odakle su preneseni, da je u radu odgovorno primijenjena suvremena\ntehnologija, odnosno da rad nije autorstvo umjetne inteligencije, što pokazuje i\nbibliografija upotrijebljena tijekom obrade teme.\nSvjesna sam/svjestan san da je predaja završnog ili diplomskog rada čiji je sadržaj djelo\ndrugog studenta, treće osobe ili umjetne inteligencije, prepisivanje većeg dijela ili cijelog\nzavršnog ili diplomskog rada teška povreda studentskih obveza i etičkih načela znanstvene\nčestitosti, koja podliježe stegovnoj odgovornosti.\nU Osijeku, datum\nime i prezime studenta,\nJMBAG",
     "accepted": true,
     "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
   },
   {
-    "file": "data/sources/ffos/ffos-pravilnik-radovi.pdf",
+    "file": "data/sources/ffos/ffos-jezikoslovlje-upute-doktorski-2021.txt",
+    "unitId": "ffos",
+    "page": 16,
+    "wording": "IZJAVA O AKADEMSKOJ ČESTITOSTI\nIzjavljujem s punom materijalnom i moralnom odgovornošću da sam ovaj rad samostalno\nnapravio/la te da u njemu nema kopiranih ili prepisanih dijelova teksta tuđih radova, a da nisu\noznačeni kao citati s napisanim izvorom odakle su preneseni. Svojim vlastoručnim potpisom\npotvrđujem da sam suglasan/na da Filozofski fakultet Osijek trajno pohrani i javno objavi ovaj\nmoj rad u internetskoj bazi doktorskih radova knjižnice Filozofskog fakulteta Osijek, knjižnice\nSveučilišta Josipa Jurja Strossmayera u Osijeku i Nacionalne i sveučilišne knjižnice u Zagrebu.\nMjesto i datum Potpis doktoranda",
+    "accepted": true,
+    "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
+  },
+  {
+    "file": "data/sources/ffos/ffos-knjizevnost-upute-doktorski-2022.txt",
+    "unitId": "ffos",
+    "page": 16,
+    "wording": "IZJAVA O AKADEMSKOJ ČESTITOSTI\nIzjavljujem s punom materijalnom i moralnom odgovornošću da sam ovaj rad samostalno\nnapravio/la te da u njemu nema kopiranih ili prepisanih dijelova teksta tuđih radova, a da nisu\noznačeni kao citati s napisanim izvorom odakle su preneseni. Svojim vlastoručnim potpisom\npotvrđujem da sam suglasan/na da Filozofski fakultet Osijek trajno pohrani i javno objavi ovaj\nmoj rad u internetskoj bazi doktorskih radova knjižnice Filozofskog fakulteta Osijek, knjižnice\nSveučilišta Josipa Jurja Strossmayera u Osijeku i Nacionalne i sveučilišne knjižnice u Zagrebu.\nMjesto i datum Potpis doktoranda",
+    "accepted": true,
+    "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
+  },
+  {
+    "file": "data/sources/ffos/ffos-pedagogija-upute-doktorski-2022.txt",
+    "unitId": "ffos",
+    "page": 1,
+    "wording": "Izjava o akademskoj čestitosti (v. privitak 2) Stranica s informacijama o mentoru/mentorima. Zahvale (neobavezno). Sažetak na jeziku na kojemu je rad napisan. Ključne riječi. Sadržaj. Tekst rada (počevši s Uvodom). Zaključak. Popis literature. Prilozi (neobavezno). Životopis autora s popisom objavljenih djela. Izjava lektora (v. privitak 3). Korice logo Filozofskoga fakulteta: 3 cm od gornjeg ruba U sredini stranice treba pisati: Ime i prezime NASLOV Doktorski rad Pri dnu stranice treba pisati: Mjesto, godina. Stranice koje prethode sadržaju rada (naslovnice) Na prvoj stranici doktorskoga rada koji se piše na hrvatskom jeziku ispisuje se tekst kao na koricama, i to u gornjem dijelu, pri vrhu: SVEUČILIŠTE JOSIPA JURJA STROSSMAYERA U OSIJEKU FILOZOFSKI FAKULTET U sredini stranice treba pisati: Ime i prezime NASLOV Doktorski rad Pri dnu stranice treba pisati: Mjesto, godina. Druga stranica rada koji se piše na hrvatskom jeziku sadrži iste podatke, ali na engleskom jeziku (v. privitak 1). Na trećoj stranici rada koji je na hrvatskom jeziku ispisuje se u gornjem dijelu, pri vrhu: SVEUČILIŠTE JOSIPA JURJA STROSSMAYERA U OSIJEKU FILOZOFSKI FAKULTET U sredini stranice treba pisati: Ime i p",
+    "accepted": true,
+    "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
+  },
+  {
+    "file": "data/sources/ffos/ffos-pravilnik-radovi-2025-procisceni.txt",
+    "unitId": "ffos",
+    "page": 1,
+    "wording": "Izjava o akademskoj čestitosti pisane na hrvatskom jeziku (zbog podataka potrebnih za pohranjivanje rada u digitalnom repozitoriju Filozofskog fakulteta u Osijeku) - popuniti Obrazac 2 — Mišljenje o radu u mrežnoj aplikaciji Intranet obrasci — prijediplomski studiji/Intranet obrasci — diplomski studiji i priložiti datoteku s konačnom inačicom završnog/diplomskog rada - obvezno unijeti imena članova ispitnoga povjerenstva i jednoga zamjenskog člana - obvezno unijeti dogovoreni termin obrane završnog/diplomskog rada - zaključati Obrazac 2 najkasnije 7 kalendarskih dana prije utvrđenog roka obrane završnog rada. (3) Nakon što je zaključao Obrazac 2, mentor je dužan uputiti studenta u Ured za studente i studije na predaju dokumentacije potrebne za provedbu obrane završnog/diplomskog rada. (4) Ured za studente i studije otvara ispitni rok. Ispitno povjerenstvo za obranu završnog/diplomskog rada Članak 11. (1) Ispitno povjerenstvo i zamjenskog člana povjerenstva predlaže mentor i upisuje ga u odgovarajuću mrežnu aplikaciju (Intranet obrasci — prijediplomski studiji/Intranet obrasci — diplomski studiji), u Obrazac 2 — Mišljenje o radu. (2) Dekan u odgovarajućoj aplikaciji (/ntranet obrasc",
+    "accepted": true,
+    "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
+  },
+  {
+    "file": "data/sources/ffos/ffos-pravilnik-radovi.txt",
     "unitId": "ffos",
     "page": 12,
-    "wording": "Izjava o akademskoj čestitosti i o suglasnosti za javno objavljivanje \n \nObveza je studenta da donju Izjavu vlastoručno potpiše i umetne kao treću stranicu završnoga, \nodnosno diplomskog rada. \n \n \n \n \nIZJAVA \n \n \n \nIzjavljujem s punom materijalnom i moralnom odgovornošću da sam ovaj rad samostalno \nnapisao/napisala te da u njemu nema kopiranih ili prepisanih dijelova teksta tuđih radova, a da \nnisu označeni kao citati s navođenjem izvora odakle su preneseni. \n \nSvojim vlastoručnim potpisom potvrđujem da sam suglasan/suglasna da Filozofski fakultet u \nOsijeku trajno pohrani i javno objavi ovaj moj rad u internetskoj bazi završnih i diplomskih \nradova knjižnice Filozofskog fakulteta u Osijeku, knjižnice Sveučilišta Josipa Jurja \nStrossmayera u Osijeku i Nacionalne i sveučilišne knjižnice u Zagrebu. \n \n \n \n \nU Osijeku, __________________ \n \n \n \n \n \n \n \n \n \n \n \n \n \n_______________________________ \nIme i prezime studenta, JMBAG",
+    "wording": "Izjava o akademskoj čestitosti i o suglasnosti za javno objavljivanje\nObveza je studenta da donju Izjavu vlastoručno potpiše i umetne kao treću stranicu završnoga,\nodnosno diplomskog rada.\nIZJAVA\nIzjavljujem s punom materijalnom i moralnom odgovornošću da sam ovaj rad samostalno\nnapisao/napisala te da u njemu nema kopiranih ili prepisanih dijelova teksta tuđih radova, a da\nnisu označeni kao citati s navođenjem izvora odakle su preneseni.\nSvojim vlastoručnim potpisom potvrđujem da sam suglasan/suglasna da Filozofski fakultet u\nOsijeku trajno pohrani i javno objavi ovaj moj rad u internetskoj bazi završnih i diplomskih\nradova knjižnice Filozofskog fakulteta u Osijeku, knjižnice Sveučilišta Josipa Jurja\nStrossmayera u Osijeku i Nacionalne i sveučilišne knjižnice u Zagrebu.\nU Osijeku, __________________\n_______________________________\nIme i prezime studenta, JMBAG",
     "accepted": true,
     "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
   },
   {
-    "file": "data/sources/ffzg/ffzg-etnologija-diplomski-2019.pdf",
+    "file": "data/sources/ffri/ffri-hjk-upute-zavrsni.txt",
+    "unitId": "ffri",
+    "page": 1,
+    "wording": "Izjava o izvornosti završnoga rada (Prilog 3) Sadržaj/Kazalo Uvod Metodologija izlaganje teme Zaključak Popis literature Prilozi (slikovni, grafički i zvučni zapisi) Sažetak i ključne riječi (na hrvatskome jeziku) Naslov i ključne riječi (na engleskom jeziku) U dogovoru s mentorom metodologija primijenjena na obradu/istraživanje teme rada može biti uvrštena i kao dio Uvoda. Uređenje teksta završnoga rada u poglavljima koja su navedena od 3. do 12. točke : Postava stranice: sve margine 2,5 cm Font za tijelo teksta: Times New Roman 14 pt (po potrebi i u dogovoru s mentorom moguća je uporaba i drugih fontova) Font za bilješke (fusnote): Times New Roman 10 pt (po potrebi i u dogovoru s mentorom moguća je uporaba i fontova drugih tipova i veličina) Prored: 1,5 i u tijelu teksta i u bilješkama (fusnotama) Prvi redak teksta uvučen: 1,25 cm Poravnanje: obostrano Obrojčavanje stranica: u podnožju stranice, desno (obrojčavanje stranica počinje od prve stranice poglavlja Uvoda) Obrojčavanje odjeljaka i hijerarhijski organiziranih dijelova sadržaja u tijelu teksta: 1. 1.1. 1.1.1. 1.1.2. (…) 1.2. 1.2.1. 1.2.2. (…) 2. 2.1. (…) Ako je student tijekom studija izradio rad (ili više radova) koji po",
+    "accepted": true,
+    "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
+  },
+  {
+    "file": "data/sources/ffri/ffri-pravilnik-zavrsni-2026.txt",
+    "unitId": "ffri",
+    "page": 1,
+    "wording": "Izjava o autorstvu (vlastoručno potpisana) 5. Sadržaj 6. Uvod 7. Glavni dio — razrada teme 8. Zaključak 9. Popis literature 10. Sažetak i ključne riječi na jeziku pisanja rada 11. Naslov, sažetak i ključne riječi na engleskom odnosno hrvatskom jeziku (ako je rad pisan na drugom jeziku). 12. Prilozi (npr. slikovni grafički, zvučni zapisi i sl). (2) Osim formalnih elemenata i stavka 1. ovog članka Vijeće odsjeka može donijeti dodatne upute za izradu završnoga rada. 7. Prihvaćanje završnoga rada Članak 11. (1) Prvu radnu verziju završnoga rada student treba dostaviti mentoru elektroničkom poštom najkasnije do sredine svibnja tekuće akademske godine. (2) Mentor daje studentu povratnu informaciju najkasnije u roku od 15 dana od primitka rada. (3) Ako završni rad po mišljenju mentora ne zadovoljava svojom kvalitetom i opsegom, vraća se studentu na doradu. (4) Dorađenu verziju završnoga rada student treba dostaviti najkasnije do kraja lipnja tekuće akademske godine. (5) Mentor daje završne primjedbe najkasnije do 15. srpnja tekuće akademske godine. Članak 12. (KLASA: 007-01/23-01/60, URBROJ: 2170-1-41-01-03-04-26-5 od 29.01.2026. godine, stupanje na snagu: 06.02.2026.) (1) Sukladno kalend",
+    "accepted": true,
+    "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
+  },
+  {
+    "file": "data/sources/ffzg/ffzg-etnologija-diplomski-2019.txt",
     "unitId": "ffzg",
     "page": 3,
-    "wording": "Izjavom o autorstvu \n3. Sadržaj \n4. Uvod \n5. Razrada teme \n6. Zakljuþak \n7. Popis priloga \n8. Popis literature \n9. Naslov, sažetak rada (100 – 150 rijeþi) i kljuþne rijeþi (3 – 5) na hrvatskom i engleskom \njeziku. \n \nNaslovnica \nNaslovna stranica mora sadržavati sljedeüe podatke: Sveuþilište u Zagrebu, Filozofski fakultet, \nOdsjek za etnologiju i kulturnu antropologiju, \"Diplomski rad\", naslov diplomskog rada, ime i \nprezime studenta/studentice, ime i prezime mentora/mentorice s pripadajuüom titulom, mjesto te \nmjesec i godina predaje diplomskog rada. \n \nStranica s Izjavom o autorstvu \nIzjavljujem pod punom moralnom odgovornošüu da sam diplomski rad XY izradio/la potpuno \nsamostalno uz struþno vodstvo mentora/ice XY. Svi podaci navedeni u radu su istiniti i \nprikupljeni u skladu s etiþkim standardom struke. Rad je pisan u duhu dobre akademske prakse \nkoja izriþito podržava nepovredivost autorskog prava te ispravno citiranje i referenciranje radova \ndrugih autora. \nVlastoruþni potpis studenta \n \n \n Sadržaj \nSadržaj diplomskog rada sastoji se od brojþano oznaþenih naslova i podnaslova pojedinih \npoglavlja i potpoglavlja s pripadajuüim poþetnim brojevima stranica.",
+    "wording": "Izjavom o autorstvu\n3. Sadržaj\n4. Uvod\n5. Razrada teme\n6. Zakljuþak\n7. Popis priloga\n8. Popis literature\n9. Naslov, sažetak rada (100 – 150 rijeþi) i kljuþne rijeþi (3 – 5) na hrvatskom i engleskom\njeziku.\nNaslovnica\nNaslovna stranica mora sadržavati sljedeüe podatke: Sveuþilište u Zagrebu, Filozofski fakultet,\nOdsjek za etnologiju i kulturnu antropologiju, \"Diplomski rad\", naslov diplomskog rada, ime i\nprezime studenta/studentice, ime i prezime mentora/mentorice s pripadajuüom titulom, mjesto te\nmjesec i godina predaje diplomskog rada.\nStranica s Izjavom o autorstvu\nIzjavljujem pod punom moralnom odgovornošüu da sam diplomski rad XY izradio/la potpuno\nsamostalno uz struþno vodstvo mentora/ice XY. Svi podaci navedeni u radu su istiniti i\nprikupljeni u skladu s etiþkim standardom struke. Rad je pisan u duhu dobre akademske prakse\nkoja izriþito podržava nepovredivost autorskog prava te ispravno citiranje i referenciranje radova\ndrugih autora.\nVlastoruþni potpis studenta\nSadržaj\nSadržaj diplomskog rada sastoji se od brojþano oznaþenih naslova i podnaslova pojedinih\npoglavlja i potpoglavlja s pripadajuüim poþetnim brojevima stranica.",
     "accepted": true,
     "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
   },
   {
-    "file": "data/sources/ffzg/ffzg-pedagogija-diplomski-2024.pdf",
+    "file": "data/sources/ffzg/ffzg-pedagogija-diplomski-2024.txt",
     "unitId": "ffzg",
     "page": 6,
-    "wording": "Izjava o akademskoj čestitosti \n \nOvime izjavljujem da je diplomski rad naziva (umetnuti naslov) rezultat isključivo moga \nistraživačkog rada na literaturi i/li istraživačkim podacima, uz mentorovo/mentoričino (obrisati \nvišak) savjetovanje i vođenje, te da su svi izvori navedeni u tekstu i popisu literature korišteni u skladu \ns konvencijama pozivanja na izvore u akademskome pismu.",
+    "wording": "Izjava o akademskoj čestitosti\nOvime izjavljujem da je diplomski rad naziva (umetnuti naslov) rezultat isključivo moga\nistraživačkog rada na literaturi i/li istraživačkim podacima, uz mentorovo/mentoričino (obrisati\nvišak) savjetovanje i vođenje, te da su svi izvori navedeni u tekstu i popisu literature korišteni u skladu\ns konvencijama pozivanja na izvore u akademskome pismu.",
+    "accepted": true,
+    "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
+  },
+  {
+    "file": "data/sources/ffzg/ffzg-psihologija-diplomski-2024.txt",
+    "unitId": "ffzg",
+    "page": 1,
+    "wording": "izjava o izvornosti rada, sadržaj, te stranica sa sažecima se ne računaju u taj opseg. Stranice s popisom referenci, tj. poglavlje literatura ne računaju se u maksimalni opseg od 30 stranica. Isto tako, ako postoje prilozi na kraju rada, oni se ne računaju u maksimalni opseg od 30 stranica. Formatiranje stranice teksta i nekih njegovih karakteristika je sljedeća: margine: sve 2,54 cm (lijevo, desno, gore, dolje) font: veličina 12, Times New Roman prored: 1,5 potrebno je uvući prvi red svakog novog odlomka ne stavlja se dodatni razmak između odlomaka stranice moraju biti označene rednim brojem, na dnu po sredini stranice počevši od Uvoda (Uvod mora biti na prvoj stranici) tekst se piše lijevo poravnato sve dijelove teksta koji se žele istaknuti valja pisati italikom (kurzivom; ne bold niti podcrtano) glavne naslove treba pisati sukladno APA standardima (vidi ispod) Izgled prve, naslovne stranice je propisan (vidi ispod) i na njoj nema oznake broja stranice. Druga stranica je Izjava o izvornosti rada (vidi ispod), također bez broja stranice. Treća stranica je Sadržaj, također bez broja stranice. Četvrta stranica sadrži Naslov rada, Sažetak te Ključne riječi na hrvatskom i engleskom j",
+    "accepted": true,
+    "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
+  },
+  {
+    "file": "data/sources/fgag/fgag-predlozak-diplomski-2026.txt",
+    "unitId": "fgag",
+    "page": 1,
+    "wording": "IZJAVA O AKADEMSKOJ ČESTITOSTI kojom ja, ime i prezime, JMBAG: xxxxx, student/ica Fakulteta građevinarstva, arhitekture i geodezije Sveučilišta u Splitu, kao autor/ica ovog diplomskog rada izjavljujem da sam ga izradio/la samostalno pod mentorstvom prof. dr. sc. ime i prezime / komentorstvom prof. dr. sc. ime i prezime. U radu sam primijenio/la metodologiju znanstvenoistraživačkog rada i koristio/la literaturu koja je navedena na kraju rada. Tuđe spoznaje, zaključke, teorije, formulacije i grafičke prikaze koje sam izravno ili parafrazirajući naveo/la u radu citirao/la sam i povezao/la s korištenim bibliografskim jedinicama. (vlastoručni potpis studenta/ice) Naslov Sažetak: Sažetak Ključne riječi: Ključne riječi Naslov na stranom jeziku Abstract: Abstract Keywords: Keywords Sadržaj TOC \\o \"1-3\" \\h \\z \\u 1. PRVA RAZINA NASLOVA PAGEREF _Toc170718919 \\h 1 1.1 Druga razina naslova PAGEREF _Toc170718920 \\h 1 1.1.1 Treća razina naslova PAGEREF _Toc170718921 \\h 1 1.1.2 Označavanje grafičkih priloga i tablica PAGEREF _Toc170718922 \\h 1 Literatura (stil Literatura) PAGEREF _Toc170718923 \\h 2 Običan tekst pisati s obostranim ravnanjem, font Times New Roman, veličina slova 12, prored 1.5 reda",
     "accepted": true,
     "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
   },
@@ -99,135 +203,167 @@
     "file": "data/sources/forenzika/forenzika-pravilnik-diplomski.pdf",
     "unitId": "forenzika",
     "page": 14,
-    "wording": "Izjava o akademskoj čestitosti \n \n \nJa, _____________________________, izjavljujem da je moj diplomski rad pod naslovom \n__________________________________________________ \n__________________________________________________________________________ \nrezultat mojega vlastitog rada, da se temelji na mojim istraživanjima te da se oslanja na izvore \ni radove navedene u bilješkama i popisu literature. Nijedan dio ovoga rada nije napisan na \nnedopušten način, odnosno nije prepisan bez citiranja i ne krši ničija autorska prava. \nIzjavljujem da nijedan dio ovoga rada nije iskorišten u nijednom drugom radu pri bilo kojoj \ndrugoj visokoškolskoj, znanstvenoj, obrazovnoj ili inoj ustanovi. \nSadržaj mojega rada u potpunosti odgovara sadržaju obranjenoga i nakon obrane uređenoga \nrada. \n \n \nSplit, __________________ \n \nPotpis studenta/studentice: ______________________",
+    "wording": "Izjava o akademskoj čestitosti\nJa, _____________________________, izjavljujem da je moj diplomski rad pod naslovom\n__________________________________________________\n__________________________________________________________________________\nrezultat mojega vlastitog rada, da se temelji na mojim istraživanjima te da se oslanja na izvore\ni radove navedene u bilješkama i popisu literature. Nijedan dio ovoga rada nije napisan na\nnedopušten način, odnosno nije prepisan bez citiranja i ne krši ničija autorska prava.\nIzjavljujem da nijedan dio ovoga rada nije iskorišten u nijednom drugom radu pri bilo kojoj\ndrugoj visokoškolskoj, znanstvenoj, obrazovnoj ili inoj ustanovi.\nSadržaj mojega rada u potpunosti odgovara sadržaju obranjenoga i nakon obrane uređenoga\nrada.\nSplit, __________________\nPotpis studenta/studentice: ______________________",
     "accepted": true,
     "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
   },
   {
-    "file": "data/sources/fpz/fpz-upute-2026.pdf",
+    "file": "data/sources/fpz/fpz-upute-2026.txt",
     "unitId": "fpz",
     "page": 51,
-    "wording": "Izjava o akademskoj čestitosti i suglasnosti \nSveučilište u Zagrebu \nFakultet prometnih znanosti \nUlica Lavoslava Vukelića 4, 10000 Zagreb \nIZJAVA O AKADEMSKOJ ČESTITOSTI I SUGLASNOSTI \nIzjavljujem i svojim potpisom potvrđujem da je ____________________________________ \n \n \n \n \n \n \n \n \n \n(vrsta rada) \nisključivo rezultat mojega vlastitog rada koji se temelji na mojim istraživanjima i oslanja se na \nobjavljenu literaturu, a što pokazuju upotrijebljene bilješke i bibliografija. Izjavljujem da \nnijedan dio rada nije napisan na nedopušten način, odnosno da je prepisan iz necitiranog rada \nte da nijedan dio rada ne krši bilo čija autorska prava. Izjavljujem, također, da nijedan dio rada \nnije iskorišten za bilo koji drugi rad u bilo kojoj drugoj visokoškolskoj, znanstvenoj ili \nobrazovnoj ustanovi. \nSvojim potpisom potvrđujem i dajem suglasnost za javnu objavu završnog/diplomskog rada \npod naslovom ______________________________________________ , u Nacionalni \nrepozitorij završnih i diplomskih radova ZIR. \n Student/ica: \nU Zagrebu, ______________ \n \n \n \n______________________",
+    "wording": "Izjava o akademskoj čestitosti i suglasnosti\nSveučilište u Zagrebu\nFakultet prometnih znanosti\nUlica Lavoslava Vukelića 4, 10000 Zagreb\nIZJAVA O AKADEMSKOJ ČESTITOSTI I SUGLASNOSTI\nIzjavljujem i svojim potpisom potvrđujem da je ____________________________________\n(vrsta rada)\nisključivo rezultat mojega vlastitog rada koji se temelji na mojim istraživanjima i oslanja se na\nobjavljenu literaturu, a što pokazuju upotrijebljene bilješke i bibliografija. Izjavljujem da\nnijedan dio rada nije napisan na nedopušten način, odnosno da je prepisan iz necitiranog rada\nte da nijedan dio rada ne krši bilo čija autorska prava. Izjavljujem, također, da nijedan dio rada\nnije iskorišten za bilo koji drugi rad u bilo kojoj drugoj visokoškolskoj, znanstvenoj ili\nobrazovnoj ustanovi.\nSvojim potpisom potvrđujem i dajem suglasnost za javnu objavu završnog/diplomskog rada\npod naslovom ______________________________________________ , u Nacionalni\nrepozitorij završnih i diplomskih radova ZIR.\nStudent/ica:\nU Zagrebu, ______________ ______________________\n(ime i prezime, potpis)",
     "accepted": true,
     "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
   },
   {
-    "file": "data/sources/fpz/fpz-upute-zavrsni-diplomski-2018.pdf",
+    "file": "data/sources/fpz/fpz-upute-zavrsni-diplomski-2018.txt",
     "unitId": "fpz",
     "page": 53,
-    "wording": "Izjava o akademskoj čestitosti i suglasnosti \nSveučilište u Zagrebu \nFakultet prometnih znanosti \nVukelićeva 4, 10000 Zagreb \nIZJAVA O AKADEMSKOJ ČESTITOSTI I SUGLASNOSTI \nIzjavljujem i svojim potpisom potvrđujem da je ____________________________________ \n \n \n \n \n \n \n \n \n \n(vrsta rada) \nisključivo rezultat mojega vlastitog rada koji se temelji na mojim istraživanjima i oslanja se na \nobjavljenu literaturu, a što pokazuju upotrijebljene bilješke i bibliografija. Izjavljujem da \nnijedan dio rada nije napisan na nedopušten način, odnosno da je prepisan iz necitiranog rada \nte da nijedan dio rada ne krši bilo čija autorska prava. Izjavljujem, također, da nijedan dio rada \nnije iskorišten za bilo koji drugi rad u bilo kojoj drugoj visokoškolskoj, znanstvenoj ili \nobrazovnoj ustanovi. \nSvojim potpisom potvrđujem i dajem suglasnost za javnu objavu završnog/diplomskog rada \npod \nnaslovom \n______________________________________________, \nu \nNacionalni \nrepozitorij završnih i diplomskih radova ZIR. \n Student/ica: \nU Zagrebu ____________ \n \n \n \n \n______________________ \n \n \n \n \n \n \n \n \n \n (p",
+    "wording": "Izjava o akademskoj čestitosti i suglasnosti\nSveučilište u Zagrebu\nFakultet prometnih znanosti\nVukelićeva 4, 10000 Zagreb\nIZJAVA O AKADEMSKOJ ČESTITOSTI I SUGLASNOSTI\nIzjavljujem i svojim potpisom potvrđujem da je ____________________________________\n(vrsta rada)\nisključivo rezultat mojega vlastitog rada koji se temelji na mojim istraživanjima i oslanja se na\nobjavljenu literaturu, a što pokazuju upotrijebljene bilješke i bibliografija. Izjavljujem da\nnijedan dio rada nije napisan na nedopušten način, odnosno da je prepisan iz necitiranog rada\nte da nijedan dio rada ne krši bilo čija autorska prava. Izjavljujem, također, da nijedan dio rada\nnije iskorišten za bilo koji drugi rad u bilo kojoj drugoj visokoškolskoj, znanstvenoj ili\nobrazovnoj ustanovi.\nSvojim potpisom potvrđujem i dajem suglasnost za javnu objavu završnog/diplomskog rada\npod naslovom ______________________________________________, u Nacionalni\nrepozitorij završnih i diplomskih radova ZIR.\nStudent/ica:\nU Zagrebu ____________ ______________________\n(potpis)",
     "accepted": true,
     "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
   },
   {
-    "file": "data/sources/fpzg/fpzg-upute-akademski-radovi-2026.pdf",
+    "file": "data/sources/fpzg/fpzg-upute-akademski-radovi-2026.txt",
     "unitId": "fpzg",
     "page": 16,
-    "wording": "izjava o autorstvu \nrada i poštivanju etičkih pravila u akademskom radu: \n \nIzjavljujem da sam diplomski rad / završni specijalistički rad (naslov) , koji sam \npredao/la na ocjenu mentoru/ici (titula ime prezime mentora/ice) , napisao/la \nsamostalno i da je u potpunosti riječ o mojem autorskom radu. Također, izjavljujem \nda dotični rad nije objavljen ni korišten u svrhe ispunjenja nastavnih obaveza na \novom ili nekom drugom učilištu, te da na temelju njega nisam stekao/la ECTS-\nbodove. \n \nNadalje, izjavljujem da sam u radu poštivao/la etička pravila znanstvenog i \nakademskog rada, a posebno članke 16-19. Etičkoga kodeksa Sveučilišta u Zagrebu. \n \n (ime i prezime studenta/ice) \nSveučilište u Zagrebu \nFakultet političkih znanosti \nDiplomski studij politologije \n \n \nIme i prezime studenta/ice \n \n \nNASLOV RADA \n \nDIPLOMSKI RAD \n \n \n \nZagreb, godina \nSveučilište u Zagrebu \nFakultet političkih znanosti \nDiplomski studij novinarstva \n \n \nIme i prezime studenta/ice \n \n \nNASLOV RADA \n \nDIPLOMSKI RAD \n \n \n \nZagreb, godina \nSveučilište u Zagrebu \nFakultet političkih znanosti \nPoslijediplomski sveučilišni \nspecijalistički studij naziv studija \n \nIme i prezime studenta/ice",
+    "wording": "izjava o autorstvu\nrada i poštivanju etičkih pravila u akademskom radu:\nIzjavljujem da sam diplomski rad / završni specijalistički rad (naslov) , koji sam\npredao/la na ocjenu mentoru/ici (titula ime prezime mentora/ice) , napisao/la\nsamostalno i da je u potpunosti riječ o mojem autorskom radu. Također, izjavljujem\nda dotični rad nije objavljen ni korišten u svrhe ispunjenja nastavnih obaveza na\novom ili nekom drugom učilištu, te da na temelju njega nisam stekao/la ECTS-\nbodove.\nNadalje, izjavljujem da sam u radu poštivao/la etička pravila znanstvenog i\nakademskog rada, a posebno članke 16-19. Etičkoga kodeksa Sveučilišta u Zagrebu.\n(ime i prezime studenta/ice)\nSveučilište u Zagrebu\nFakultet političkih znanosti\nDiplomski studij politologije\nIme i prezime studenta/ice\nNASLOV RADA\nDIPLOMSKI RAD\nZagreb, godina\nSveučilište u Zagrebu\nFakultet političkih znanosti\nDiplomski studij novinarstva\nIme i prezime studenta/ice\nNASLOV RADA\nDIPLOMSKI RAD\nZagreb, godina\nSveučilište u Zagrebu\nFakultet političkih znanosti\nPoslijediplomski sveučilišni\nspecijalistički studij naziv studija\nIme i prezime studenta/ice\nNASLOV RADA\nZAVRŠNI SPECIJALISTIČKI\nRAD\nZagreb, godina\nSveučilište u Zagrebu\nFakultet poli",
     "accepted": true,
     "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
   },
   {
-    "file": "data/sources/fpzpu/fpzpu-pravilnik-zavrsni-2019-procisceni.pdf",
+    "file": "data/sources/fpzpu/fpzpu-pravilnik-zavrsni-2019-procisceni.txt",
     "unitId": "fpzpu",
     "page": 7,
-    "wording": "IZJAVA O AKADEMSKOJ ČESTITOSTI \n \n \nJa, \ndolje \npotpisani \n_________________________, \nkandidat \nza \nprvostupnika \n______________________________________________ovime izjavljujem da je ovaj Završni \nrad rezultat isključivo mojega vlastitog rada, da se temelji na mojim istraživanjima te da se \noslanja na objavljenu literaturu kao što to pokazuju korištene bilješke i bibliografija. Izjavljujem \nda niti jedan dio Završnog rada nije napisan na nedozvoljen način, odnosno da je prepisan iz \nkojega necitiranog rada, te da ikoji dio rada krši bilo čija autorska prava. Izjavljujem, također, \nda nijedan dio rada nije iskorišten za koji drugi rad pri bilo kojoj drugoj visokoškolskoj, \nznanstvenoj ili radnoj ustanovi. \n \n \n Student \n \n \n \n \n \n \n \n______________________ \n \n \n \n \nU Puli, _________, ________ godine",
+    "wording": "IZJAVA O AKADEMSKOJ ČESTITOSTI\nJa, dolje potpisani _________________________, kandidat za prvostupnika\n______________________________________________ovime izjavljujem da je ovaj Završni\nrad rezultat isključivo mojega vlastitog rada, da se temelji na mojim istraživanjima te da se\noslanja na objavljenu literaturu kao što to pokazuju korištene bilješke i bibliografija. Izjavljujem\nda niti jedan dio Završnog rada nije napisan na nedozvoljen način, odnosno da je prepisan iz\nkojega necitiranog rada, te da ikoji dio rada krši bilo čija autorska prava. Izjavljujem, također,\nda nijedan dio rada nije iskorišten za koji drugi rad pri bilo kojoj drugoj visokoškolskoj,\nznanstvenoj ili radnoj ustanovi.\nStudent\n______________________\nU Puli, _________, ________ godine",
     "accepted": true,
     "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
   },
   {
-    "file": "data/sources/ftrr/ftrr-pravilnik-zavrsni-diplomski.pdf",
+    "file": "data/sources/ftrr/ftrr-pravilnik-zavrsni-diplomski.txt",
     "unitId": "ftrr",
     "page": 5,
-    "wording": "Izjavu o autorstvu rada (Prilog 5) \n− postupati sukladno napucima mentora, komentora i članova povjerenstva \n− pristupiti izradi rada na način da pokaže sposobnost povezivanja stečenog znanja s \nkonkretnim zadatkom, kao i samostalnost u rješavanju problema struke na razini \nzvanja stečenog završetkom studija. \n \nII. \nPrijava teme završnog/diplomskog rada \nČlanak 8. \n(1) Student ispunjava obrazac Prijava teme završnog/diplomskog rada (Prilog 2) te ga u \npisanom ili elektroničkom obliku predaje u Ured za studente i studije. \n(2) Naslov teme rada mora biti specifičan i informativan te što je više moguće određivati \nsadržaj rada. U naslovu rada treba izbjegavati kratice.",
+    "wording": "Izjavu o autorstvu rada (Prilog 5)\n− postupati sukladno napucima mentora, komentora i članova povjerenstva\n− pristupiti izradi rada na način da pokaže sposobnost povezivanja stečenog znanja s\nkonkretnim zadatkom, kao i samostalnost u rješavanju problema struke na razini\nzvanja stečenog završetkom studija.\nII. Prijava teme završnog/diplomskog rada\nČlanak 8.\n(1) Student ispunjava obrazac Prijava teme završnog/diplomskog rada (Prilog 2) te ga u\npisanom ili elektroničkom obliku predaje u Ured za studente i studije.\n(2) Naslov teme rada mora biti specifičan i informativan te što je više moguće određivati\nsadržaj rada. U naslovu rada treba izbjegavati kratice.",
     "accepted": true,
     "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
   },
   {
-    "file": "data/sources/hks/hks-opce-upute-diplomski-2023.pdf",
+    "file": "data/sources/geoteh/geoteh-upute-diplomski-2026.txt",
+    "unitId": "geoteh",
+    "page": 9,
+    "wording": "Izjava o akademskoj čestitosti\nIZJAVA O AKADEMSKOJ ČESTITOSTI\nIzjavljujem i svojim potpisom potvrđujem da je diplomski rad pod naslovom:\n_________________________________________________________________________\nrezultat mog vlastitog rada koji se temelji na istraživanjima te objavljenoj i citiranoj literaturi\nte je izrađen pod mentorstvom *akademska titula i ime i prezime mentora i/ili komentora*.\nIzjavljujem da nijedan dio rada nije napisan na nedozvoljen način, odnosno da je prepisan iz\nnecitiranog rada te da nijedan dio rada ne krši bilo čija autorska prava. Izjavljujem također, da\nnijedan dio rada nije iskorišten za bilo koji drugi rad u bilo kojoj drugoj visokoškolskoj,\nznanstvenoj ili obrazovnoj ustanovi.\nU Varaždinu, ______________\n____________________________\n(Ime i prezime)\n_____________________________\n(Vlastoručni potpis)",
+    "accepted": true,
+    "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
+  },
+  {
+    "file": "data/sources/geoteh/geoteh-upute-zavrsni-2026.txt",
+    "unitId": "geoteh",
+    "page": 9,
+    "wording": "Izjava o akademskoj čestitosti\nIZJAVA O AKADEMSKOJ ČESTITOSTI\nIzjavljujem i svojim potpisom potvrđujem da je završni rad pod naslovom:\n_________________________________________________________________________\nrezultat mog vlastitog rada koji se temelji na istraživanjima te objavljenoj i citiranoj literaturi te\nje izrađen pod mentorstvom *akademska titula i ime i prezime mentora i/ili komentora*.\nIzjavljujem da nijedan dio rada nije napisan na nedozvoljen način, odnosno da je prepisan iz\nnecitiranog rada te da nijedan dio rada ne krši bilo čija autorska prava. Izjavljujem također, da\nnijedan dio rada nije iskorišten za bilo koji drugi rad u bilo kojoj drugoj visokoškolskoj,\nznanstvenoj ili obrazovnoj ustanovi.\nU Varaždinu, ______________\n____________________________\n(Ime i prezime)\n_____________________________\n(Vlastoručni potpis)",
+    "accepted": true,
+    "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
+  },
+  {
+    "file": "data/sources/hks/hks-opce-upute-diplomski-2023.txt",
     "unitId": "hks",
     "page": 6,
-    "wording": "IZJAVA O AKADEMSKOJ ČESTITOSTI) \n \n \n_____________________________ \n (Ime i prezime studenta) \n \n \n \n \n \nIZJAVA O AKADEMSKOJ ČESTITOSTI \n \n \n \nkojom izjavljujem i potpisom potvrđujem da je diplomski rad: \n \n__________________________________________________________________________________ \n(naslov diplomskog rada) \nisključivo rezultat mog vlastitog i samostalnog rada koji se temelji na mojim istraživanjima i \nobjavljenoj literaturi, a dijelovi rada, nalazi ili ideje koje su u radu citirane ili se temelje na \ndrugim izvorima su jasno označeni kao takvi te navedeni u popisu literature. \n \nIzjavljujem da nijedan dio rada nije napisan na nedopušten način, odnosno nije prepisan iz \nnecitiranog rada, te nijedan dio rada ne krši bilo čija autorska prava. \n \nIzjavljujem da nijedan dio rada nije iskorišten za bilo koji drugi rad u drugoj visokoškolskoj, \nznanstvenoj ili obrazovnoj ustanovi. \n \n \n \nU Zagrebu, _____________ \n \n \n \n \n ______________________ \n \n \n \n \n \n \n \n \n \n (potpis)",
+    "wording": "IZJAVA O AKADEMSKOJ ČESTITOSTI)\n_____________________________\n(Ime i prezime studenta)\nIZJAVA O AKADEMSKOJ ČESTITOSTI\nkojom izjavljujem i potpisom potvrđujem da je diplomski rad:\n__________________________________________________________________________________\n(naslov diplomskog rada)\nisključivo rezultat mog vlastitog i samostalnog rada koji se temelji na mojim istraživanjima i\nobjavljenoj literaturi, a dijelovi rada, nalazi ili ideje koje su u radu citirane ili se temelje na\ndrugim izvorima su jasno označeni kao takvi te navedeni u popisu literature.\nIzjavljujem da nijedan dio rada nije napisan na nedopušten način, odnosno nije prepisan iz\nnecitiranog rada, te nijedan dio rada ne krši bilo čija autorska prava.\nIzjavljujem da nijedan dio rada nije iskorišten za bilo koji drugi rad u drugoj visokoškolskoj,\nznanstvenoj ili obrazovnoj ustanovi.\nU Zagrebu, _____________ ______________________\n(potpis)",
     "accepted": true,
     "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
   },
   {
-    "file": "data/sources/kbf/kbf-upute-zavrsni-diplomski-2017.pdf",
+    "file": "data/sources/kbf/kbf-upute-zavrsni-diplomski-2017.txt",
     "unitId": "kbf",
     "page": 16,
-    "wording": "Izjava o autorstvu rada \n \nSVEUČILIŠTE U ZAGREBU \nKATOLIČKI BOGOSLOVNI FAKULTET \nPrilog 5 \n \nIZJAVA O AUTORSTVU ZAVRŠNOGA/DIPLOMSKOGA RADA \n(izaberite odgovarajuću riječ s obzirom na vrstu svojega rada) \n \n \n \nIzjavljujem da je moj završni/diplomski rad ___________________________________________ \n(napišite naslov svojega rada) \nizvorni rezultat mojeg rada te da su svi korišteni izvori, kako objavljeni tako i neobjavljeni, \nprimjereno citirani ili parafrazirani te navedeni u popisu literature na kraju rada. \n \n \n \n \n \n \n \n \n \n \nU Zagrebu, ________________________ \n (datum i godina) \n______________________________________ \n (vlastoručni potpis studenta/studentice)",
+    "wording": "Izjava o autorstvu rada\nSVEUČILIŠTE U ZAGREBU\nKATOLIČKI BOGOSLOVNI FAKULTET\nPrilog 5\nIZJAVA O AUTORSTVU ZAVRŠNOGA/DIPLOMSKOGA RADA\n(izaberite odgovarajuću riječ s obzirom na vrstu svojega rada)\nIzjavljujem da je moj završni/diplomski rad ___________________________________________\n(napišite naslov svojega rada)\nizvorni rezultat mojeg rada te da su svi korišteni izvori, kako objavljeni tako i neobjavljeni,\nprimjereno citirani ili parafrazirani te navedeni u popisu literature na kraju rada.\nU Zagrebu, ________________________\n(datum i godina)\n______________________________________\n(vlastoručni potpis studenta/studentice)",
     "accepted": true,
     "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
   },
   {
-    "file": "data/sources/kifos/kifos-upute-2024.pdf",
+    "file": "data/sources/kifos/kifos-upute-2024.txt",
     "unitId": "kifos",
     "page": 9,
-    "wording": "IZJAVA \nO AKADEMSKOJ ČESTITOSTI, \nSUGLASNOSTI ZA OBJAVU U INSTITUCIJSKIM REPOZITORIJIMA \nI ISTOVJETNOSTI DIGITALNE I TISKANE VERZIJE RADA \n \n1. Kojom izjavljujem i svojim potpisom potvrđujem da je ________________________ \n(navesti vrstu rada: završni/diplomski) rad isključivo rezultat osobnoga rada koji se temelji \nna vlastitim istraživanjima i oslanja se na objavljenu literaturu. Potvrđujem poštivanje \nnepovredivosti autorstva te točno citiranje radova drugih autora i referiranje na njih. \n2. Kojom izjavljujem da sam suglasan/suglasna da se trajno pohrani i objavi moj rad u \nInstitucijskom digitalnom repozitoriju Kineziološkog fakulteta Osijek, Repozitoriju \nSveučilišta Josipa Jurja Strossmayera u Osijeku te javno dostupnom Repozitoriju \nNacionalne i sveučilišne knjižnice u Zagrebu (u skladu s odredbama Zakona o visokom \nobrazovanju i znanstvenoj djelatnosti „Narodne novine“ br. 119/22.). \n3. Izjavljujem da sam autor/autorica predanog rada i da je sadržaj predane elektroničke \ndatoteke u potpunosti istovjetan sa dovršenom tiskanom verzijom rada predanom u svrhu \nobrane istog. \n \nIme i prezime studenta/studentice: \nJMBA",
+    "wording": "IZJAVA\nO AKADEMSKOJ ČESTITOSTI,\nSUGLASNOSTI ZA OBJAVU U INSTITUCIJSKIM REPOZITORIJIMA\nI ISTOVJETNOSTI DIGITALNE I TISKANE VERZIJE RADA\n1. Kojom izjavljujem i svojim potpisom potvrđujem da je ________________________\n(navesti vrstu rada: završni/diplomski) rad isključivo rezultat osobnoga rada koji se temelji\nna vlastitim istraživanjima i oslanja se na objavljenu literaturu. Potvrđujem poštivanje\nnepovredivosti autorstva te točno citiranje radova drugih autora i referiranje na njih.\n2. Kojom izjavljujem da sam suglasan/suglasna da se trajno pohrani i objavi moj rad u\nInstitucijskom digitalnom repozitoriju Kineziološkog fakulteta Osijek, Repozitoriju\nSveučilišta Josipa Jurja Strossmayera u Osijeku te javno dostupnom Repozitoriju\nNacionalne i sveučilišne knjižnice u Zagrebu (u skladu s odredbama Zakona o visokom\nobrazovanju i znanstvenoj djelatnosti „Narodne novine“ br. 119/22.).\n3. Izjavljujem da sam autor/autorica predanog rada i da je sadržaj predane elektroničke\ndatoteke u potpunosti istovjetan sa dovršenom tiskanom verzijom rada predanom u svrhu\nobrane istog.\nIme i prezime studenta/studentice:\nJMBAG:\nSlužbeni e-mail:\nNaziv studija:\nNaslov rada:\nMentor/mentorica završnog / diploms",
     "accepted": true,
     "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
   },
   {
-    "file": "data/sources/pbf/pbf-upute-diplomski-2018.pdf",
+    "file": "data/sources/pbf/pbf-upute-diplomski-2018.txt",
     "unitId": "pbf",
     "page": 6,
-    "wording": "izjavom o izvornosti ispod koje se navodi ime i prezime \nstudenta te vlastoručni potpis: Izjavljujem da je ovaj diplomski rad izvorni rezultat mojeg rada te da se \nu njegovoj izradi nisam koristio/la drugim izvorima, osim onih koji su u njemu navedeni. Ovu stranicu \ntreba uključiti u digitalni oblik diplomskog rada u pdf formatu kao skeniranu potpisanu stranicu. \n \n5.5. Tablice i slike \n \nNazivi svih tablica unutar rada pišu se iznad tablica. Nazivi svih slikovnih prikaza unutar rada pišu se \nispod slika. Sve tablice i slikovni prikazi moraju biti citirani u tekstu, bilo kao dio rečenice ili na kraju \nrečenice (navedeni u zagradi). Sve slike i tablice moraju biti označene u rastućem nizu počevši od broja \n1 kroz sva poglavlja do kraja diplomskog rada. Svaka tablica i slika mora imati naveden literaturni navod \nrada iz kojeg su preuzeti koji odgovara izvoru informacije, osim onih koje prikazuju eksperimentalne \nuvjete i rezultate istraživanja ili su studentovo vlastito autorsko djelo. \n \n5.6. Jedinice i kemijska nomenklatura \n \nUkoliko se u radu navodi više od tri jednadžbe potrebno ih je numerirati u rastućem nizu u uglatoj \nzagradi, npr. 1. Koristiti SI sustav jedinica i pisat",
+    "wording": "izjavom o izvornosti ispod koje se navodi ime i prezime\nstudenta te vlastoručni potpis: Izjavljujem da je ovaj diplomski rad izvorni rezultat mojeg rada te da se\nu njegovoj izradi nisam koristio/la drugim izvorima, osim onih koji su u njemu navedeni. Ovu stranicu\ntreba uključiti u digitalni oblik diplomskog rada u pdf formatu kao skeniranu potpisanu stranicu.\n5.5. Tablice i slike\nNazivi svih tablica unutar rada pišu se iznad tablica. Nazivi svih slikovnih prikaza unutar rada pišu se\nispod slika. Sve tablice i slikovni prikazi moraju biti citirani u tekstu, bilo kao dio rečenice ili na kraju\nrečenice (navedeni u zagradi). Sve slike i tablice moraju biti označene u rastućem nizu počevši od broja\n1 kroz sva poglavlja do kraja diplomskog rada. Svaka tablica i slika mora imati naveden literaturni navod\nrada iz kojeg su preuzeti koji odgovara izvoru informacije, osim onih koje prikazuju eksperimentalne\nuvjete i rezultate istraživanja ili su studentovo vlastito autorsko djelo.\n5.6. Jedinice i kemijska nomenklatura\nUkoliko se u radu navodi više od tri jednadžbe potrebno ih je numerirati u rastućem nizu u uglatoj\nzagradi, npr. 1. Koristiti SI sustav jedinica i pisati ih na ujednačeni nači",
     "accepted": true,
     "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
   },
   {
-    "file": "data/sources/pravo/pravo-scsr-upute-diplomski-2021.pdf",
+    "file": "data/sources/pravo/pravo-scsr-upute-diplomski-2021.txt",
     "unitId": "pravo",
     "page": 10,
-    "wording": "Izjava o izvornosti \n \nJa, ____________________ (ime i prezime studenta/ice) pod punom moralnom, materijalnom i \nkaznenom odgovornošću, izjavljujem da sam isključivi autor/ica diplomskog rada te da u radu nisu na \nnedozvoljeni način (bez pravilnog citiranja) korišteni dijelovi tuđih radova te da se prilikom izrade rada \nnisam koristio/-la drugim izvorima do onih navedenih u radu. \n \n \nIme i prezime: \nDatum:",
+    "wording": "Izjava o izvornosti\nJa, ____________________ (ime i prezime studenta/ice) pod punom moralnom, materijalnom i\nkaznenom odgovornošću, izjavljujem da sam isključivi autor/ica diplomskog rada te da u radu nisu na\nnedozvoljeni način (bez pravilnog citiranja) korišteni dijelovi tuđih radova te da se prilikom izrade rada\nnisam koristio/-la drugim izvorima do onih navedenih u radu.\nIme i prezime:\nDatum:",
     "accepted": true,
     "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
   },
   {
-    "file": "data/sources/pravo/pravo-scsr-upute-poslijediplomski.pdf",
+    "file": "data/sources/pravo/pravo-scsr-upute-poslijediplomski.txt",
     "unitId": "pravo",
     "page": 20,
-    "wording": "IZJAVA O AUTORSTVU \n \nJa _______________________________izjavljujem da sam autor/ica (vrsta rada) pod \nnazivom____________________________________________________________________ \n___________________________________________________________________________\n___________________________________________________________________________. \nPotpisom jamčim: \n- \nda je predloženi rad isključivo rezultat mog vlastitog istraživačkog rada \n- \nda su radovi i mišljenja drugih autora/ica, koje koristim, jasno navedeni i označeni u \ntekstu, te u popisu literature. \n \nU Zagrebu, _______________________ \n \nPotpis autora/ice:__________________________",
+    "wording": "IZJAVA O AUTORSTVU\nJa _______________________________izjavljujem da sam autor/ica (vrsta rada) pod\nnazivom____________________________________________________________________\n___________________________________________________________________________\n___________________________________________________________________________.\nPotpisom jamčim:\n- da je predloženi rad isključivo rezultat mog vlastitog istraživačkog rada\n- da su radovi i mišljenja drugih autora/ica, koje koristim, jasno navedeni i označeni u\ntekstu, te u popisu literature.\nU Zagrebu, _______________________\nPotpis autora/ice:__________________________",
     "accepted": false,
     "qualityNote": "premalo slova naspram ostalih znakova"
   },
   {
-    "file": "data/sources/pravo/pravo-scsr-upute-zavrsni-2024.pdf",
+    "file": "data/sources/pravo/pravo-scsr-upute-zavrsni-2024.txt",
     "unitId": "pravo",
     "page": 7,
-    "wording": "Izjava o izvornosti \n \nJa, ____________________ (ime i prezime studenta/ice) pod punom moralnom, materijalnom i \nkaznenom odgovornošću, izjavljujem da sam isključivi autor/ica završnog rada te da u radu nisu na \nnedozvoljeni način (bez pravilnog citiranja) korišteni dijelovi tuđih radova te da se prilikom izrade \nrada nisam koristio/-la drugim izvorima do onih navedenih u radu. \n \n \nIme i prezime: \n \n \n \nDatum:",
+    "wording": "Izjava o izvornosti\nJa, ____________________ (ime i prezime studenta/ice) pod punom moralnom, materijalnom i\nkaznenom odgovornošću, izjavljujem da sam isključivi autor/ica završnog rada te da u radu nisu na\nnedozvoljeni način (bez pravilnog citiranja) korišteni dijelovi tuđih radova te da se prilikom izrade\nrada nisam koristio/-la drugim izvorima do onih navedenih u radu.\nIme i prezime:\nDatum:",
     "accepted": true,
     "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
   },
   {
-    "file": "data/sources/unidu/unidu-ekonomija-prirucnik-2024.pdf",
+    "file": "data/sources/uaos/uaos-pravilnik-2026.txt",
+    "unitId": "uaos",
+    "page": 1,
+    "wording": "Izjava o akademskoj čestitosti i o suglasnosti za objavljivanje rada (koja je sastavni dio ovog Pravilnika), pri čemu se pod potonjim podrazumijeva objava rada u javnoj internetskoj bazi (u digitalnom repozitoriju) diplomskih radova knjižnice Akademije za umjetnost i kulturu u Osijeku, knjižnice Sveučilišta Josipa Jurja Strossmayera u Osijeku i Nacionalne i sveučilišne knjižnice u Zagrebu. Navedena Izjava sastavni je dio diplomskog rada se obavezno umeće kao treća stranica diplomskog rada (4) Nakon obrane, student je u roku od sedam dana dužan dostaviti jedan primjerak diplomskog (1) (2) (3) (4) rada u Ured za studente isključivo u elektroničkom obliku (format pdf). Ukoliko je Ispitno povjerenstvo za ocjenu i obranu završnog/diplomskog rada na obrani odnosno na završnom/diplomskom ispitu sugeriralo izmjene rada, student je dužan dostaviti ažuriranu inačicu u elektroničkom obliku. U slučaju da student ne dostavi navedene inačice rada, neće mu biti uručena diploma. Članak 15. Nakon upotpunjavanja prijave Predsjednik povjerenstva za završne i diplomske ispite na prijedlog mentora imenuje Ispitno povjerenstvo za ocjenu i obranu diplomskoga rada (u daljnjem tekstu: Ispitno povjerenstvo)",
+    "accepted": true,
+    "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
+  },
+  {
+    "file": "data/sources/unidu/unidu-ekonomija-prirucnik-2024.txt",
     "unitId": "unidu",
     "page": 11,
-    "wording": "Izjava o autorstvu i izvornosti rada \nTekst izjave o autorstvu i izvornosti rada, tj. izjave da ste samostalno izradili svoj završni/diplomski \nrad i korektno citirali tuđe radove, možete naći u predlošku za izradu rada koji prati ovaj priručnik.",
+    "wording": "Izjava o autorstvu i izvornosti rada\nTekst izjave o autorstvu i izvornosti rada, tj. izjave da ste samostalno izradili svoj završni/diplomski\nrad i korektno citirali tuđe radove, možete naći u predlošku za izradu rada koji prati ovaj priručnik.",
     "accepted": true,
     "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
   },
   {
-    "file": "data/sources/unidu/unidu-povijest-upute.pdf",
+    "file": "data/sources/unidu/unidu-povijest-upute.txt",
     "unitId": "unidu",
     "page": 3,
-    "wording": "izjavu o autorstvu rada. Izjava treba biti na stranici \nkoja prethodi sadržaju rada, izgledati kako je navedeno na sljedećem primjeru te biti vlastoručno \npotpisana. \n \nIzjava o autorstvu rada: \nJa, (upisati ime i prezime), izjavljujem da je moj završni rad pod naslovom (upisati naslov) \nrezultat moga vlastitog rada, izrađen pod stručnim vodstvom (upisati titulu, ime i prezime \nmentora i titulu, ime i prezime komentora, ako postoji), u sklopu preddiplomskog studija \n“Povijest Jadrana i Mediterana” na Sveučilištu u Dubrovniku. Ni jedan dio ovoga rada nije \nnapisan na nedopušten način, tj. nije prepisan bez citiranja izvora podataka i ne krši bilo čija \nautorska prava. \n \n__________________________________ \nIme prezime \n(Upisati ime i prezime te vlastoručno \npotpisati u tiskanom primjerku rada) \n \n \n4) Sadržaj prikazuje strukturu rada, odnosno popis poglavlja i potpoglavlja, te oznaku broja stranice \nna kojoj pojedini dio rada počinje. Dijelovi rada (poglavlja i potpoglavlja) označavaju se arapskim \nrednim brojevima i to tako da glavno poglavlje ima samo jedan broj (1., 2., 3.), a da se dijelovima \nunutar glavnog poglavlja (i/ili potpoglavlja) dodaju brojevi odvojeni točkom (tako se",
+    "wording": "izjavu o autorstvu rada. Izjava treba biti na stranici\nkoja prethodi sadržaju rada, izgledati kako je navedeno na sljedećem primjeru te biti vlastoručno\npotpisana.\nIzjava o autorstvu rada:\nJa, (upisati ime i prezime), izjavljujem da je moj završni rad pod naslovom (upisati naslov)\nrezultat moga vlastitog rada, izrađen pod stručnim vodstvom (upisati titulu, ime i prezime\nmentora i titulu, ime i prezime komentora, ako postoji), u sklopu preddiplomskog studija\n“Povijest Jadrana i Mediterana” na Sveučilištu u Dubrovniku. Ni jedan dio ovoga rada nije\nnapisan na nedopušten način, tj. nije prepisan bez citiranja izvora podataka i ne krši bilo čija\nautorska prava.\n__________________________________\nIme prezime\n(Upisati ime i prezime te vlastoručno\npotpisati u tiskanom primjerku rada)\n4) Sadržaj prikazuje strukturu rada, odnosno popis poglavlja i potpoglavlja, te oznaku broja stranice\nna kojoj pojedini dio rada počinje. Dijelovi rada (poglavlja i potpoglavlja) označavaju se arapskim\nrednim brojevima i to tako da glavno poglavlje ima samo jedan broj (1., 2., 3.), a da se dijelovima\nunutar glavnog poglavlja (i/ili potpoglavlja) dodaju brojevi odvojeni točkom (tako se, primjerice,",
     "accepted": true,
     "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
   },
   {
-    "file": "data/sources/unipu/fet-naputak-radovi.pdf",
+    "file": "data/sources/unipu/fet-naputak-radovi.txt",
     "unitId": "unipu",
     "page": 14,
-    "wording": "IZJAVA O AKADEMSKOJ ČESTITOSTI \n \n \nJa, dolje potpisani _________________________, kandidat za prvostupnika ekonomije/poslovne \nekonomije, smjera _____________________ ovime izjavljujem da je ovaj Završni rad rezultat isključivo \nmojega vlastitog rada, da se temelji na mojim istraživanjima te da se oslanja na objavljenu literaturu \nkao što to pokazuju korištene bilješke i bibliografija. Izjavljujem da niti jedan dio Završnog rada nije \nnapisan na nedozvoljen način, odnosno da je prepisan iz kojega necitiranog rada, te da ikoji dio rada \nkrši bilo čija autorska prava. Izjavljujem, također, da nijedan dio rada nije iskorišten za koji drugi rad \npri bilo kojoj drugoj visokoškolskoj, znanstvenoj ili radnoj ustanovi. \n \n Student \n______________________ \n \n \n \n \n \nU Puli, _________, ________ godine",
+    "wording": "IZJAVA O AKADEMSKOJ ČESTITOSTI\nJa, dolje potpisani _________________________, kandidat za prvostupnika ekonomije/poslovne\nekonomije, smjera _____________________ ovime izjavljujem da je ovaj Završni rad rezultat isključivo\nmojega vlastitog rada, da se temelji na mojim istraživanjima te da se oslanja na objavljenu literaturu\nkao što to pokazuju korištene bilješke i bibliografija. Izjavljujem da niti jedan dio Završnog rada nije\nnapisan na nedozvoljen način, odnosno da je prepisan iz kojega necitiranog rada, te da ikoji dio rada\nkrši bilo čija autorska prava. Izjavljujem, također, da nijedan dio rada nije iskorišten za koji drugi rad\npri bilo kojoj drugoj visokoškolskoj, znanstvenoj ili radnoj ustanovi.\nStudent\n______________________\nU Puli, _________, ________ godine",
     "accepted": true,
     "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
   },
   {
-    "file": "data/sources/unipu/tfpu-naputak-radovi-2025.pdf",
+    "file": "data/sources/unipu/fooz-upute-radovi.txt",
+    "unitId": "unipu",
+    "page": 1,
+    "wording": "izjavu o akademskoj čestitosti i izjavu o korištenju autorskog djela u tiskanom obliku. Opseg i sadržaj završnog rada Opseg završnog rada je minimalno 30 stranica. Završni rad treba biti napisan u formatu A4; vrsta slova: Arial; veličina slova teksta 12; podrubne bilješke 10; prored 1,5; prored u bilješci 1,0; margine 2,5 cm u digitalnom obliku (na CD-u), a sastoji se od: - prve ili vanjske naslovne stranice - druge ili unutarnje naslovne stranice - potpisane izjave o akademskoj čestitosti - potpisane izjave o korištenju autorskog djela - sadržaja - uvoda - obrade teme - zaključka - popisa literature i drugih izvora podataka koji su upotrijebljeni u izradi završnog rada - priloga (ako postoje) - sažetka na hrvatskom jeziku, jeziku na kojem je rad pisan i na engleskom jeziku - ključne riječi na hrvatskom jeziku, jeziku na kojem je rad pisan i na engleskom jeziku. 1. Tekst završnog rada mora početi uvodom, a sadrži još glavna poglavlja, zaključak, popis korištene literature, priloge, popis tablica i grafikona te sažetak na hrvatskom jeziku, jeziku na kojem je rad pisan i engleskom jeziku. Naslov rada mora biti kratak i jasan i mora odražavati sadržaj rada. 2. Uvod kreće od općeg prem",
+    "accepted": true,
+    "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
+  },
+  {
+    "file": "data/sources/unipu/tfpu-naputak-radovi-2025.txt",
     "unitId": "unipu",
     "page": 8,
-    "wording": "IZJAVA O AKADEMSKOJ ČESTITOSTI \n \n \nJa, dolje potpisani _________________________, kandidat za magistra \n______________________________________________ovime izjavljujem da je \novaj Diplomski rad rezultat isključivo mojega vlastitog rada, da se temelji na mojim \nistraživanjima te da se oslanja na objavljenu literaturu kao što to pokazuju korištene \nbilješke i bibliografija. Izjavljujem da niti jedan dio Diplomskog rada nije napisan na \nnedozvoljen način, odnosno da je prepisan iz kojega necitiranog rada, te da ikoji \ndio rada krši bilo čija autorska prava. Izjavljujem, također, da nijedan dio rada nije \niskorišten za koji drugi rad pri bilo kojoj drugoj visokoškolskoj, znanstvenoj ili radnoj \nustanovi. \n \n \n \n Student \n______________________ \n \n \n \n \n \nU Puli, _________, ________ godine",
+    "wording": "IZJAVA O AKADEMSKOJ ČESTITOSTI\nJa, dolje potpisani _________________________, kandidat za magistra\n______________________________________________ovime izjavljujem da je\novaj Diplomski rad rezultat isključivo mojega vlastitog rada, da se temelji na mojim\nistraživanjima te da se oslanja na objavljenu literaturu kao što to pokazuju korištene\nbilješke i bibliografija. Izjavljujem da niti jedan dio Diplomskog rada nije napisan na\nnedozvoljen način, odnosno da je prepisan iz kojega necitiranog rada, te da ikoji\ndio rada krši bilo čija autorska prava. Izjavljujem, također, da nijedan dio rada nije\niskorišten za koji drugi rad pri bilo kojoj drugoj visokoškolskoj, znanstvenoj ili radnoj\nustanovi.\nStudent\n______________________\nU Puli, _________, ________ godine",
     "accepted": true,
     "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
   },
@@ -235,7 +371,7 @@
     "file": "data/sources/unipu/unipu-pravilnik-diplomski-2019.pdf",
     "unitId": "unipu",
     "page": 7,
-    "wording": "IZJAVA O AKADEMSKOJ ČESTITOSTI \n \n \nJa, dolje potpisani _________________________, kandidat za magistra ______ ovime \nizjavljujem da je ovaj Diplomski rad rezultat isključivo mojega vlastitog rada, da se temelji \nna mojim istraživanjima te da se oslanja na objavljenu literaturu kao što to pokazuju \nkorištene bilješke i bibliografija. Izjavljujem da niti jedan dio Diplomskog rada nije napisan \nna nedozvoljen način, odnosno da je prepisan iz kojega necitiranog rada, te da ikoji dio \nrada krši bilo čija autorska prava. Izjavljujem, također, da nijedan dio rada nije iskorišten \nza koji drugi rad pri bilo kojoj drugoj visokoškolskoj, znanstvenoj ili radnoj ustanovi. \n \n \n \n \n Student \n \n \n \n \n \n \n \n______________________ \n \n \n \n \nU Puli, _________, ________ godine",
+    "wording": "IZJAVA O AKADEMSKOJ ČESTITOSTI\nJa, dolje potpisani _________________________, kandidat za magistra ______ ovime\nizjavljujem da je ovaj Diplomski rad rezultat isključivo mojega vlastitog rada, da se temelji\nna mojim istraživanjima te da se oslanja na objavljenu literaturu kao što to pokazuju\nkorištene bilješke i bibliografija. Izjavljujem da niti jedan dio Diplomskog rada nije napisan\nna nedozvoljen način, odnosno da je prepisan iz kojega necitiranog rada, te da ikoji dio\nrada krši bilo čija autorska prava. Izjavljujem, također, da nijedan dio rada nije iskorišten\nza koji drugi rad pri bilo kojoj drugoj visokoškolskoj, znanstvenoj ili radnoj ustanovi.\nStudent\n______________________\nU Puli, _________, ________ godine",
     "accepted": true,
     "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
   },
@@ -243,39 +379,39 @@
     "file": "data/sources/unipu/unipu-pravilnik-zavrsni-2019.pdf",
     "unitId": "unipu",
     "page": 7,
-    "wording": "IZJAVA O AKADEMSKOJ ČESTITOSTI \n \n \nJa, \ndolje \npotpisani \n_________________________, \nkandidat \nza \nprvostupnika \n______________________________________________ovime izjavljujem da je ovaj Završni \nrad rezultat isključivo mojega vlastitog rada, da se temelji na mojim istraživanjima te da se \noslanja na objavljenu literaturu kao što to pokazuju korištene bilješke i bibliografija. Izjavljujem \nda niti jedan dio Završnog rada nije napisan na nedozvoljen način, odnosno da je prepisan iz \nkojega necitiranog rada, te da ikoji dio rada krši bilo čija autorska prava. Izjavljujem, također, \nda nijedan dio rada nije iskorišten za koji drugi rad pri bilo kojoj drugoj visokoškolskoj, \nznanstvenoj ili radnoj ustanovi. \n \n \n Student \n \n \n \n \n \n \n \n______________________ \n \n \n \n \nU Puli, _________, ________ godine",
+    "wording": "IZJAVA O AKADEMSKOJ ČESTITOSTI\nJa, dolje potpisani _________________________, kandidat za prvostupnika\n______________________________________________ovime izjavljujem da je ovaj Završni\nrad rezultat isključivo mojega vlastitog rada, da se temelji na mojim istraživanjima te da se\noslanja na objavljenu literaturu kao što to pokazuju korištene bilješke i bibliografija. Izjavljujem\nda niti jedan dio Završnog rada nije napisan na nedozvoljen način, odnosno da je prepisan iz\nkojega necitiranog rada, te da ikoji dio rada krši bilo čija autorska prava. Izjavljujem, također,\nda nijedan dio rada nije iskorišten za koji drugi rad pri bilo kojoj drugoj visokoškolskoj,\nznanstvenoj ili radnoj ustanovi.\nStudent\n______________________\nU Puli, _________, ________ godine",
     "accepted": true,
     "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
   },
   {
-    "file": "data/sources/unizd/unizd-ekologija-upute-diplomski.pdf",
+    "file": "data/sources/unizd/unizd-ekologija-upute-diplomski.txt",
     "unitId": "unizd",
     "page": 12,
-    "wording": "Izjava o akademskoj čestitosti \n \n \nJa, _______________________________________________ ovime izjavljujem da je moj \n_______________ \nrad \npod \nnaslovom \n________________________________________________________________________________\n______________________________________________________________________ \nrezultat \nmojega vlastitog rada, koji se temelji na mojim istraživanjima i oslanja se na izvore i objavljenu \nliteraturu kao što pokazuju korištene bilješke i popis korištene literature. Niti jedan dio mojega rada \nnije napisan na nedopušten način, odnosno nije prepisan iz bilo kojeg necitiranog rada i ne krši bilo \nčija autorska prava. Izjavljujem također da niti jedan dio rada nije korišten za bilo koji drugi rad pri \nbilo kojoj drugoj visokoškolskoj ili znanstvenoj ustanovi ili pravnoj osobi. Sadržaj mojega rada u \npotpunosti odgovara sadržaju obranjenog i nakon obrane uređenog rada. \nU Zadru, ____________________",
+    "wording": "Izjava o akademskoj čestitosti\nJa, _______________________________________________ ovime izjavljujem da je moj\n_______________ rad pod naslovom\n________________________________________________________________________________\n______________________________________________________________________ rezultat\nmojega vlastitog rada, koji se temelji na mojim istraživanjima i oslanja se na izvore i objavljenu\nliteraturu kao što pokazuju korištene bilješke i popis korištene literature. Niti jedan dio mojega rada\nnije napisan na nedopušten način, odnosno nije prepisan iz bilo kojeg necitiranog rada i ne krši bilo\nčija autorska prava. Izjavljujem također da niti jedan dio rada nije korišten za bilo koji drugi rad pri\nbilo kojoj drugoj visokoškolskoj ili znanstvenoj ustanovi ili pravnoj osobi. Sadržaj mojega rada u\npotpunosti odgovara sadržaju obranjenog i nakon obrane uređenog rada.\nU Zadru, ____________________",
     "accepted": true,
     "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
   },
   {
-    "file": "data/sources/unizd/unizd-ekologija-upute-zavrsni.pdf",
+    "file": "data/sources/unizd/unizd-ekologija-upute-zavrsni.txt",
     "unitId": "unizd",
     "page": 12,
-    "wording": "Izjava o akademskoj čestitosti \n \n \nJa, _______________________________________________ ovime izjavljujem da je moj \n_______________ \nrad \npod \nnaslovom \n________________________________________________________________________________\n______________________________________________________________________ \nrezultat \nmojega vlastitog rada, koji se temelji na mojim istraživanjima i oslanja se na izvore i objavljenu \nliteraturu kao što pokazuju korištene bilješke i popis korištene literature. Niti jedan dio mojega rada \nnije napisan na nedopušten način, odnosno nije prepisan iz bilo kojeg necitiranog rada i ne krši bilo \nčija autorska prava. Izjavljujem također da niti jedan dio rada nije korišten za bilo koji drugi rad pri \nbilo kojoj drugoj visokoškolskoj ili znanstvenoj ustanovi ili pravnoj osobi. Sadržaj mojega rada u \npotpunosti odgovara sadržaju obranjenog i nakon obrane uređenog rada. \nU Zadru, ____________________",
+    "wording": "Izjava o akademskoj čestitosti\nJa, _______________________________________________ ovime izjavljujem da je moj\n_______________ rad pod naslovom\n________________________________________________________________________________\n______________________________________________________________________ rezultat\nmojega vlastitog rada, koji se temelji na mojim istraživanjima i oslanja se na izvore i objavljenu\nliteraturu kao što pokazuju korištene bilješke i popis korištene literature. Niti jedan dio mojega rada\nnije napisan na nedopušten način, odnosno nije prepisan iz bilo kojeg necitiranog rada i ne krši bilo\nčija autorska prava. Izjavljujem također da niti jedan dio rada nije korišten za bilo koji drugi rad pri\nbilo kojoj drugoj visokoškolskoj ili znanstvenoj ustanovi ili pravnoj osobi. Sadržaj mojega rada u\npotpunosti odgovara sadržaju obranjenog i nakon obrane uređenog rada.\nU Zadru, ____________________",
     "accepted": true,
     "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
   },
   {
-    "file": "data/sources/unizd/unizd-zdravstvo-pravilnik-diplomski-2022.pdf",
+    "file": "data/sources/unizd/unizd-zdravstvo-pravilnik-diplomski-2022.txt",
     "unitId": "unizd",
     "page": 10,
-    "wording": "Izjava o akademskoj čestitosti \nJa, ime i prezime studenta/studentice, ovime izjavljujem da je moj diplomski rad \npod naslovom naslov diplomskog rada rezultat mojega vlastitog rada, da se temelji na \nmojim istraživanjima te da se oslanja na izvore i radove navedene u bilješkama i popisu \nliterature. Ni jedan dio mojega rada nije napisan na nedopušten način, odnosno nije \nprepisan iz necitiranih radova i ne krši bilo čija autorska prava. \nIzjavljujem da ni jedan dio ovoga rada nije iskorišten u kojem drugom radu pri bilo \nkojoj drugoj visokoškolskoj, znanstvenoj, obrazovnoj ili inoj ustanovi. \nSadržaj mojega rada u potpunosti odgovara sadržaju obranjenoga i nakon obrane \nuređenoga rada. \nZadar, datum",
+    "wording": "Izjava o akademskoj čestitosti\nJa, ime i prezime studenta/studentice, ovime izjavljujem da je moj diplomski rad\npod naslovom naslov diplomskog rada rezultat mojega vlastitog rada, da se temelji na\nmojim istraživanjima te da se oslanja na izvore i radove navedene u bilješkama i popisu\nliterature. Ni jedan dio mojega rada nije napisan na nedopušten način, odnosno nije\nprepisan iz necitiranih radova i ne krši bilo čija autorska prava.\nIzjavljujem da ni jedan dio ovoga rada nije iskorišten u kojem drugom radu pri bilo\nkojoj drugoj visokoškolskoj, znanstvenoj, obrazovnoj ili inoj ustanovi.\nSadržaj mojega rada u potpunosti odgovara sadržaju obranjenoga i nakon obrane\nuređenoga rada.\nZadar, datum",
     "accepted": true,
     "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
   },
   {
-    "file": "data/sources/unizd/unizd-zdravstvo-pravilnik-zavrsni-2022.pdf",
+    "file": "data/sources/unizd/unizd-zdravstvo-pravilnik-zavrsni-2022.txt",
     "unitId": "unizd",
     "page": 9,
-    "wording": "Izjava o akademskoj čestitosti \nJa, ime i prezime studenta/studentice, ovime izjavljujem da je moj završni rad pod \nnaslovom naslov završnog rada rezultat mojega vlastitog rada, da se temelji na mojim \nistraživanjima te da se oslanja na izvore i radove navedene u bilješkama i popisu literature. \nNi jedan dio mojega rada nije napisan na nedopušten način, odnosno nije prepisan iz \nnecitiranih radova i ne krši bilo čija autorska prava. \nIzjavljujem da ni jedan dio ovoga rada nije iskorišten u kojem drugom radu pri bilo \nkojoj drugoj visokoškolskoj, znanstvenoj, obrazovnoj ili inoj ustanovi. \nSadržaj mojega rada u potpunosti odgovara sadržaju obranjenoga i nakon obrane \nuređenoga rada. \nZadar, datum",
+    "wording": "Izjava o akademskoj čestitosti\nJa, ime i prezime studenta/studentice, ovime izjavljujem da je moj završni rad pod\nnaslovom naslov završnog rada rezultat mojega vlastitog rada, da se temelji na mojim\nistraživanjima te da se oslanja na izvore i radove navedene u bilješkama i popisu literature.\nNi jedan dio mojega rada nije napisan na nedopušten način, odnosno nije prepisan iz\nnecitiranih radova i ne krši bilo čija autorska prava.\nIzjavljujem da ni jedan dio ovoga rada nije iskorišten u kojem drugom radu pri bilo\nkojoj drugoj visokoškolskoj, znanstvenoj, obrazovnoj ili inoj ustanovi.\nSadržaj mojega rada u potpunosti odgovara sadržaju obranjenoga i nakon obrane\nuređenoga rada.\nZadar, datum",
     "accepted": true,
     "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
   },
@@ -283,7 +419,7 @@
     "file": "data/sources/unizd/zdravstvo--2022_Pravilnik_o_izradi_i_obrani_diplomskog_rada.pdf",
     "unitId": "unizd",
     "page": 10,
-    "wording": "Izjava o akademskoj čestitosti \nJa, ime i prezime studenta/studentice, ovime izjavljujem da je moj diplomski rad \npod naslovom naslov diplomskog rada rezultat mojega vlastitog rada, da se temelji na \nmojim istraživanjima te da se oslanja na izvore i radove navedene u bilješkama i popisu \nliterature. Ni jedan dio mojega rada nije napisan na nedopušten način, odnosno nije \nprepisan iz necitiranih radova i ne krši bilo čija autorska prava. \nIzjavljujem da ni jedan dio ovoga rada nije iskorišten u kojem drugom radu pri bilo \nkojoj drugoj visokoškolskoj, znanstvenoj, obrazovnoj ili inoj ustanovi. \nSadržaj mojega rada u potpunosti odgovara sadržaju obranjenoga i nakon obrane \nuređenoga rada. \nZadar, datum",
+    "wording": "Izjava o akademskoj čestitosti\nJa, ime i prezime studenta/studentice, ovime izjavljujem da je moj diplomski rad\npod naslovom naslov diplomskog rada rezultat mojega vlastitog rada, da se temelji na\nmojim istraživanjima te da se oslanja na izvore i radove navedene u bilješkama i popisu\nliterature. Ni jedan dio mojega rada nije napisan na nedopušten način, odnosno nije\nprepisan iz necitiranih radova i ne krši bilo čija autorska prava.\nIzjavljujem da ni jedan dio ovoga rada nije iskorišten u kojem drugom radu pri bilo\nkojoj drugoj visokoškolskoj, znanstvenoj, obrazovnoj ili inoj ustanovi.\nSadržaj mojega rada u potpunosti odgovara sadržaju obranjenoga i nakon obrane\nuređenoga rada.\nZadar, datum",
     "accepted": true,
     "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
   },
@@ -291,39 +427,47 @@
     "file": "data/sources/unizd/zdravstvo--2022_Pravilnik_o_izradi_i_obrani_zavrsnog_rada.pdf",
     "unitId": "unizd",
     "page": 9,
-    "wording": "Izjava o akademskoj čestitosti \nJa, ime i prezime studenta/studentice, ovime izjavljujem da je moj završni rad pod \nnaslovom naslov završnog rada rezultat mojega vlastitog rada, da se temelji na mojim \nistraživanjima te da se oslanja na izvore i radove navedene u bilješkama i popisu literature. \nNi jedan dio mojega rada nije napisan na nedopušten način, odnosno nije prepisan iz \nnecitiranih radova i ne krši bilo čija autorska prava. \nIzjavljujem da ni jedan dio ovoga rada nije iskorišten u kojem drugom radu pri bilo \nkojoj drugoj visokoškolskoj, znanstvenoj, obrazovnoj ili inoj ustanovi. \nSadržaj mojega rada u potpunosti odgovara sadržaju obranjenoga i nakon obrane \nuređenoga rada. \nZadar, datum",
+    "wording": "Izjava o akademskoj čestitosti\nJa, ime i prezime studenta/studentice, ovime izjavljujem da je moj završni rad pod\nnaslovom naslov završnog rada rezultat mojega vlastitog rada, da se temelji na mojim\nistraživanjima te da se oslanja na izvore i radove navedene u bilješkama i popisu literature.\nNi jedan dio mojega rada nije napisan na nedopušten način, odnosno nije prepisan iz\nnecitiranih radova i ne krši bilo čija autorska prava.\nIzjavljujem da ni jedan dio ovoga rada nije iskorišten u kojem drugom radu pri bilo\nkojoj drugoj visokoškolskoj, znanstvenoj, obrazovnoj ili inoj ustanovi.\nSadržaj mojega rada u potpunosti odgovara sadržaju obranjenoga i nakon obrane\nuređenoga rada.\nZadar, datum",
     "accepted": true,
     "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
   },
   {
-    "file": "data/sources/veleknin/veleknin.pdf",
+    "file": "data/sources/veleknin/veleknin.txt",
     "unitId": "veleknin",
     "page": 22,
-    "wording": "IZJAVA O AKADEMSKOJ ČESTITOSTI \n \nJa, upišite ime i prezime (Matični broj: upišite matični broj) izjavljujem i svojim potpisom \npotvrđujem da je završni rad pod naslovom: upišite naslov rada isključivo rezultat mog \nvlastitog rada koji se temelji na mojim istraživanjima i oslanja se na objavljenu literaturu, a \nšto pokazuju korištene bilješke i bibliografija. Izjavljujem da nijedan dio rada nije napisan na \nnedopušten način, odnosno da nije prepisan iz necitiranog rada, te da nijedan dio rada ne krši \nbilo čija autorska prava. Izjavljujem, također, da nijedan dio rada nije iskorišten za bilo koji \ndrugi rad u bilo kojoj drugoj visokoškolskoj, znanstvenoj ili obrazovnoj ustanovi. \n \nKnin, upišite datum \n \n \nPotpis studenta/ice: ____________________________",
+    "wording": "IZJAVA O AKADEMSKOJ ČESTITOSTI\nJa, upišite ime i prezime (Matični broj: upišite matični broj) izjavljujem i svojim potpisom\npotvrđujem da je završni rad pod naslovom: upišite naslov rada isključivo rezultat mog\nvlastitog rada koji se temelji na mojim istraživanjima i oslanja se na objavljenu literaturu, a\nšto pokazuju korištene bilješke i bibliografija. Izjavljujem da nijedan dio rada nije napisan na\nnedopušten način, odnosno da nije prepisan iz necitiranog rada, te da nijedan dio rada ne krši\nbilo čija autorska prava. Izjavljujem, također, da nijedan dio rada nije iskorišten za bilo koji\ndrugi rad u bilo kojoj drugoj visokoškolskoj, znanstvenoj ili obrazovnoj ustanovi.\nKnin, upišite datum\nPotpis studenta/ice: ____________________________",
     "accepted": true,
     "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
   },
   {
-    "file": "data/sources/vhzk/vhzk.pdf",
+    "file": "data/sources/vhzk/vhzk.txt",
     "unitId": "vhzk",
     "page": 14,
-    "wording": "Izjava o akademskoj čestitosti i dozvoli za javno objavljivanje \n \n VELEUČILIŠTE HRVATSKO ZAGORJE KRAPINA \n \n \n \n \n \n \n \n \nI ZJ AV A O AK ADEMSKOJ ČESTITOSTI \n \n \nJa, upišite Ime i Prezime izjavljujem da je moj završni rad pod naslovom upišite naslov rada izvorni rezultat \nmojeg rada, da se temelji na mojim istraživanjima, te da se u njegovoj izradi nisam koristio drugim izvorima \nosim onima koji su u njemu navedeni u bilješkama i popisu literature. Za izradu rada su korištene etički \nprikladne i prihvatljive metode i tehnike rada. \nIzjavljujem da nijedan dio rada nije napisan na nedozvoljen način, odnosno da nije prepisan iz necitiranog \nrada te da nijedan dio rada ne krši bilo čija autorska prava. Također izjavljujem, da nijedan dio rada nije \niskorišten za bilo koji drugi rad u bilo kojoj drugoj visokoškolskoj, znanstvenoj ili obrazovnoj ustanovi. \n \nSadržaj mojega rada u potpunosti odgovara sadržaju obranjenoga rada. \n \nSvojim vlastoručnim potpisom potvrđujem da sam suglasan da se moj završni rad javno objavi na internetu. \n \n \nU Krapini, datum \n \n \n \n \nime i prezime studenta",
+    "wording": "Izjava o akademskoj čestitosti i dozvoli za javno objavljivanje\nVELEUČILIŠTE HRVATSKO ZAGORJE KRAPINA\nI Z J A V A O A K A D E M S K O J Č E S T I T O S T I\nJa, upišite Ime i Prezime izjavljujem da je moj završni rad pod naslovom upišite naslov rada izvorni rezultat\nmojeg rada, da se temelji na mojim istraživanjima, te da se u njegovoj izradi nisam koristio drugim izvorima\nosim onima koji su u njemu navedeni u bilješkama i popisu literature. Za izradu rada su korištene etički\nprikladne i prihvatljive metode i tehnike rada.\nIzjavljujem da nijedan dio rada nije napisan na nedozvoljen način, odnosno da nije prepisan iz necitiranog\nrada te da nijedan dio rada ne krši bilo čija autorska prava. Također izjavljujem, da nijedan dio rada nije\niskorišten za bilo koji drugi rad u bilo kojoj drugoj visokoškolskoj, znanstvenoj ili obrazovnoj ustanovi.\nSadržaj mojega rada u potpunosti odgovara sadržaju obranjenoga rada.\nSvojim vlastoručnim potpisom potvrđujem da sam suglasan da se moj završni rad javno objavi na internetu.\nU Krapini, datum\nime i prezime studenta",
     "accepted": true,
     "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
   },
   {
-    "file": "data/sources/vnt/vnt-pravilnik-zavrsni-2025.pdf",
+    "file": "data/sources/vkjs/vkjs-pravilnik-zavrsni-radovi-2019.txt",
+    "unitId": "vkjs",
+    "page": 11,
+    "wording": "IZJAVA O AUTORSTVU\nJa, _______________________________, izjavljujem da sam autor završnog rada pod\nnazivom ___________________________________________________________________\n___________________________________________________________________________\n___________________________________________________________________________.\nPotpisom jamčim:\n- da je predloženi rad isključivo rezultat mog vlastitog rada,\n- da su radovi i mišljenja drugih autora, koje koristim, jasno navedeni i označeni u\ntekstu, te u popisu literature,\n- da sam u radu poštivao pravila znanstvenog i akademskog rada.\nPotpis studenta:_____________________________\nIZJAVA\no davanju odobrenja za objavljivanje rada u digitalnom repozitoriju\nIzjavljujem da dajem odobrenje za objavljivanje svog završnog rada u digitalnom\nrepozitoriju Knjižnice Visoke policijske škole bez vremenskog ograničenja i novčane\nnadoknade.\nPotpis studenta:______________________________\nU Zagrebu, .........................\nPrilog 6\nUPUTE\nza izradu seminarskog i završnog rada",
+    "accepted": true,
+    "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
+  },
+  {
+    "file": "data/sources/vnt/vnt-pravilnik-zavrsni-2025.txt",
     "unitId": "vnt",
     "page": 18,
-    "wording": "Izjava o akademskoj čestitosti \n \n \nJa, IME i PREZIME izjavljujem i svojim potpisom potvrđujem da je moj završni rad naslova: \nNASLOV RADA isključivo rezultat mog vlastitog rada koji se temelji na mojim \nistraživanjima i oslanja se na objavljenu literaturu, a što pokazuju korištene bilješke i \nbibliografija. Izjavljujem da nijedan dio rada nije napisan na nedozvoljen način, odnosno da je \nprepisan iz necitiranog rada, te da nijedan dio rada ne krši bilo čija autorska prava. \nIzjavljujem, također, da nijedan dio rada nije iskorišten za bilo koji drugi rad u bilo kojoj \ndrugoj visokoškolskoj, znanstvenoj ili obrazovnoj ustanovi. \n \n \nNapomena (izbrisati pri izradi): TISKANA VERZIJA (obrisati za digitalni oblik): \n \nStudent/ica: \n \nU Gospiću, DATUM \n______________________ \n \n(potpis) \n \n \nNapomena (izbrisati pri izradi): DIGITALNA VERZIJA (obrisati za tiskani oblik): \n \n \nStudent/ica: \nU Gospiću, DATUM \nIME i PREZIME",
+    "wording": "Izjava o akademskoj čestitosti\nJa, IME i PREZIME izjavljujem i svojim potpisom potvrđujem da je moj završni rad naslova:\nNASLOV RADA isključivo rezultat mog vlastitog rada koji se temelji na mojim\nistraživanjima i oslanja se na objavljenu literaturu, a što pokazuju korištene bilješke i\nbibliografija. Izjavljujem da nijedan dio rada nije napisan na nedozvoljen način, odnosno da je\nprepisan iz necitiranog rada, te da nijedan dio rada ne krši bilo čija autorska prava.\nIzjavljujem, također, da nijedan dio rada nije iskorišten za bilo koji drugi rad u bilo kojoj\ndrugoj visokoškolskoj, znanstvenoj ili obrazovnoj ustanovi.\nNapomena (izbrisati pri izradi): TISKANA VERZIJA (obrisati za digitalni oblik):\nStudent/ica:\nU Gospiću, DATUM ______________________\n(potpis)\nNapomena (izbrisati pri izradi): DIGITALNA VERZIJA (obrisati za tiskani oblik):\nStudent/ica:\nU Gospiću, DATUM IME i PREZIME",
     "accepted": true,
     "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
   },
   {
-    "file": "data/sources/vus/vus-pravilnik-zavrsni-diplomski-2023.pdf",
+    "file": "data/sources/vus/vus-pravilnik-zavrsni-diplomski-2023.txt",
     "unitId": "vus",
     "page": 29,
-    "wording": "IZJAVA O AKADEMSKOJ ČESTITOSTI \n \nJa, \n \n \n \n \n \n \n, student/ica Veleučilišta u Šibeniku, JMBAG\n \n \n \n izjavljujem pod materijalnom i kaznenom odgovornošću i svojim potpisom \npotvrđujem da je moj završni/diplomski rad na stručnom prijediplomskom / stručnom diplomskom \nstudiju _____________________ pod naslovom: \n \n \n________________________\n \n________________________________________________________________________ \nisključivo rezultat mog vlastitog rada koji se temelji na mojim istraživanjima i oslanja se na \nobjavljenu literaturu, a što pokazuju korištene bilješke i bibliografija. \nIzjavljujem da nijedan dio rada nije napisan na nedozvoljen način, odnosno da je prepisan iz \nnecitiranog rada, te da nijedan dio rada ne krši bilo čija autorska prava. \nIzjavljujem, također, da nijedan dio rada nije iskorišten za bilo koji drugi rad u bilo kojoj drugoj \nvisokoškolskoj, znanstvenoj ili obrazovnoj ustanovi. \n \nU Šibeniku, ____________________ \n \n \nStudent/ica: \n_____________________",
+    "wording": "IZJAVA O AKADEMSKOJ ČESTITOSTI\nJa, , student/ica Veleučilišta u Šibeniku, JMBAG\nizjavljujem pod materijalnom i kaznenom odgovornošću i svojim potpisom\npotvrđujem da je moj završni/diplomski rad na stručnom prijediplomskom / stručnom diplomskom\nstudiju _____________________ pod naslovom: ________________________\n________________________________________________________________________\nisključivo rezultat mog vlastitog rada koji se temelji na mojim istraživanjima i oslanja se na\nobjavljenu literaturu, a što pokazuju korištene bilješke i bibliografija.\nIzjavljujem da nijedan dio rada nije napisan na nedozvoljen način, odnosno da je prepisan iz\nnecitiranog rada, te da nijedan dio rada ne krši bilo čija autorska prava.\nIzjavljujem, također, da nijedan dio rada nije iskorišten za bilo koji drugi rad u bilo kojoj drugoj\nvisokoškolskoj, znanstvenoj ili obrazovnoj ustanovi.\nU Šibeniku, ____________________\nStudent/ica:\n_____________________",
     "accepted": true,
     "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
   }

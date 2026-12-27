@@ -2,10 +2,10 @@
 
 Stil: **Autor-godina (službene upute VEVU za završni rad)** (token `vevu`)
 Izvor: Upute za izradu završnog rada (VEVU) (`vevu-upute-zavrsni`)
-Snapshot: `data/sources/vevu/vevu.pdf` (hash `66d1e460151a...`)
+Snapshot: `data/sources/vevu/vevu.txt` (hash `60ed2eb116d7...`)
 
 ## knjiga  [str. 11] (derived)
-Otvori PDF: `data/sources/vevu/vevu.pdf#page=11`
+Otvori PDF: `data/sources/vevu/vevu.txt#page=11`
 ```
 TEMPLATE: {authors} ({year}) {title}. {place}: {publisher}.
 QUOTE   : Prezime, inicijal(i) autora. (godina izdavanja) Naslov: podnaslov. Podatak o izdanju.   [grep: OK]
@@ -14,7 +14,7 @@ NAPOMENA: Oblik uzet izravno iz sematskog oblika za knjigu u izvoru (sekcija '*K
 ```
 
 ## poglavlje  [str. 11] (derived)
-Otvori PDF: `data/sources/vevu/vevu.pdf#page=11`
+Otvori PDF: `data/sources/vevu/vevu.txt#page=11`
 ```
 TEMPLATE: {authors} ({year}) {title}. U: {editor} (ur.) {container}[[ (str. {pages})]]. {place}: {publisher}.
 QUOTE   : Prezime, inicijal(i) autora. (godina izdavanja) Naslov: podnaslov. Podatak o izdanju.   [grep: OK]
@@ -23,7 +23,7 @@ NAPOMENA: Izvor (u isjecku) NE navodi zaseban oblik za poglavlje u zborniku; eks
 ```
 
 ## clanak  [str. 11] (derived)
-Otvori PDF: `data/sources/vevu/vevu.pdf#page=11`
+Otvori PDF: `data/sources/vevu/vevu.txt#page=11`
 ```
 TEMPLATE: {authors} ({year}) {title}. {container} {volume}[[({issue})]][[: {pages}]].
 QUOTE   : Prezime, inicijal(i) autora. (godina izdavanja) Naslov: podnaslov. Podatak o izdanju.   [grep: OK]
@@ -32,7 +32,7 @@ NAPOMENA: Izvor (u isjecku) NE navodi zaseban oblik za clanak u casopisu; ekstra
 ```
 
 ## mrezni  [str. 11] (derived)
-Otvori PDF: `data/sources/vevu/vevu.pdf#page=11`
+Otvori PDF: `data/sources/vevu/vevu.txt#page=11`
 ```
 TEMPLATE: {authors} ({year}) {title}. {url} Pristupljeno {accessed}.
 QUOTE   : Prezime, inicijal(i) autora. (godina izdavanja) Naslov: podnaslov. Podatak o izdanju.   [grep: OK]
@@ -41,7 +41,7 @@ NAPOMENA: Izvor (u isjecku) NE navodi zaseban oblik za mrezni izvor niti pristup
 ```
 
 ## zavrsni  [str. 11] (derived)
-Otvori PDF: `data/sources/vevu/vevu.pdf#page=11`
+Otvori PDF: `data/sources/vevu/vevu.txt#page=11`
 ```
 TEMPLATE: {authors} ({year}) {title} (završni rad). {place}: {institution}.
 QUOTE   : Prezime, inicijal(i) autora. (godina izdavanja) Naslov: podnaslov. Podatak o izdanju.   [grep: OK]
@@ -50,7 +50,7 @@ NAPOMENA: Izvor (u isjecku) NE navodi oblik za citiranje zavrsnih/diplomskih rad
 ```
 
 ## propis  [str. 11] (derived)
-Otvori PDF: `data/sources/vevu/vevu.pdf#page=11`
+Otvori PDF: `data/sources/vevu/vevu.txt#page=11`
 ```
 TEMPLATE: {title}. {container}[[ {issue}]].
 QUOTE   : Prezime, inicijal(i) autora. (godina izdavanja) Naslov: podnaslov. Podatak o izdanju.   [grep: OK]

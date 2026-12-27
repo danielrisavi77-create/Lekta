@@ -1,0 +1,146 @@
+UPUTE ZA OBLIKOVANJE DIPLOMSKOG RADA
+ODSJEK ZA PSIHOLOGIJU
+FILOZOFSKI FAKULTET SVEUČILIŠTA U OSIJEKU
+1
+UPUTE ZA OBLIKOVANJE DIPLOMSKOG RADA
+Opseg je diplomskog rada ograničen na 30 stranica teksta (broje se i arapskim brojevima
+označavaju stranice od početka Uvoda do kraja rada).
+• Veličina je stranice A4 (210x297 mm).
+• Sve četiri rubnice trebaju biti veličine 25 mm.
+• Rad treba pisati fontom Times New Roman, veličine 12 točaka uz prored 1.5.
+• Stranice trebaju biti označene rednim brojem, u desnom donjem kutu.
+• Tekst treba pisati s poravnanjem lijeve i desne rubnice.
+Formalno uređenje teksta treba biti sukladno APA standardima (6. izdanje) za objavljivanje
+znanstvenih radova (engl. Publication Manual of the American Psychological Association,
+Sixth Edition). U nastavku je ovog dokumenta sažetak temeljnih standarda za objavljivanje
+znanstvenih radova. Također, navedeni su i dodatni izvori na kojima možete potražiti
+detaljnije informacije o APA standardima.
+Forma teksta, uobičajena za pisanje znanstvenog rada, sadrži sljedeće elemente: uvod, cilj,
+problem, metoda (sudionici, instrumenti, postupak), rezultati, rasprava, zaključak,
+literatura (prilozi iznimno i bez narušavanja opsega teksta).
+Diplomskom se radu korišteni psihologijski instrumenti smiju prilagati jedino u slučaju
+kada ste Vi autor istog.UPUTE ZA OBLIKOVANJE DIPLOMSKOG RADA
+ODSJEK ZA PSIHOLOGIJU
+FILOZOFSKI FAKULTET SVEUČILIŠTA U OSIJEKU
+2
+Formalni je izgled prve, naslovne stranice propisan (Slika 1.)
+Slika 1. Izgled prve stranice diplomskog rada.UPUTE ZA OBLIKOVANJE DIPLOMSKOG RADA
+ODSJEK ZA PSIHOLOGIJU
+FILOZOFSKI FAKULTET SVEUČILIŠTA U OSIJEKU
+3
+Druga je stranica sadržaj (Slika 2), u kojem se nalaze stranice glavnih naslova i podnaslova
+rada (u okviru jedne stranice).
+Slika 2. Izgled druge stranice diplomskog rada.UPUTE ZA OBLIKOVANJE DIPLOMSKOG RADA
+ODSJEK ZA PSIHOLOGIJU
+FILOZOFSKI FAKULTET SVEUČILIŠTA U OSIJEKU
+4
+Treća stranica sadržava 1) naslov rada na hrvatskom i engleskom jeziku, 2) sažetak rada na
+hrvatskom i engleskom jeziku te 3) ključne riječi na hrvatskom i engleskom jeziku (Slika 3.).
+Sažetak rada treba sadržavati cilj i metodologiju istraživanja te najvažnije rezultate rada (u
+okviru jedne stranice).
+Slika 3. Izgled treće stranice diplomskog rada.UPUTE ZA OBLIKOVANJE DIPLOMSKOG RADA
+ODSJEK ZA PSIHOLOGIJU
+FILOZOFSKI FAKULTET SVEUČILIŠTA U OSIJEKU
+5
+Kratke upute za oblikovanje teksta diplomskog rada
+Na Slici 4 prikazan je način 1) oblikovanja naslova i podnaslova u tekstu rada te 2)
+navođenja referenci unutar teksta.
+•
+Slika 4. Način oblikovanja naslova i podnaslova te navođenja referenci unutar teksta.UPUTE ZA OBLIKOVANJE DIPLOMSKOG RADA
+ODSJEK ZA PSIHOLOGIJU
+FILOZOFSKI FAKULTET SVEUČILIŠTA U OSIJEKU
+6
+Temeljna načela tabličnog prikazivanja
+ Iste podatke treba prikazati ili tablično ili grafički
+ Svaka tablica treba sadržavati redni broj i naslov
+ Sve tablice u tekstu trebaju biti oblikovane na isti način
+ Treba izbjegavati okomite crte u tablicama, a vodoravnima treba odvajati tek
+zaglavlje tablice od ostalog dijela, ili pak neke cjeline tablice međusobno
+ Vrijednosti je u redovima ili stupcima potrebno logički poredati (primjerice,.
+logično je da se najprije prikaže aritmetička sredina pa onda standardna
+devijacija, a ne obrnuto).
+ Ukoliko se neki podatak iz tablice želi istaknuti, to se može učiniti
+zvjezdicom (npr. statistička značajnost).
+ Navođenje se tablice u tekstu radi preko rednog broja (npr. vidi Tablicu 3; ili u Tablici
+3 nalaze se rezultati...)
+ Tablica je poravnata u lijevo, prilagođena prozoru (engl. Autofit to Window) .
+Temeljna su načela tabličnog i grafičkog prikazivanja predočena na Slikama 5, 6, 7.UPUTE ZA OBLIKOVANJE DIPLOMSKOG RADA
+ODSJEK ZA PSIHOLOGIJU
+FILOZOFSKI FAKULTET SVEUČILIŠTA U OSIJEKU
+7
+Slika 5. Temeljna načela tabličnog prikazivanja (1).UPUTE ZA OBLIKOVANJE DIPLOMSKOG RADA
+ODSJEK ZA PSIHOLOGIJU
+FILOZOFSKI FAKULTET SVEUČILIŠTA U OSIJEKU
+8
+Statistički simboli i statističke vrijednosti u tekstu
+ Svi se statistički simboli, kako u tablicama tako i u tekstu, pišu kosim slovima
+(kurziv), osim grčkih slova
+ Ukoliko se statistički simboli koriste u tekstu, moraju sadržavati toliko informacija da
+čitatelji u potpunosti mogu razumjeti tekst. Primjerice, uz simbole koji označavaju
+statističku značajnost razlike trebaju se navesti i pripadajući stupnjevi slobode i razina
+značajnosti, tj. vjerojatnost slučajne pojave: npr. ukoliko se u tekstu spominju rezultati
+statističkih analiza, onda treba napisati:
+ kod analize varijance: F(2,40) = 9.45, p < .01; (2 i 40 su stupnjevi slobode)
+ za t-test: t(68) = 1.54, p > .05; (68 su stupnjevi slobode)
+ za Pearsonov koeficijent korelacije: r(101) = -.65, p < .01 (101 su stupnjevi
+slobode)
+ kod hi-kvadrat testa treba navesti i stupnjeve slobode i ukupni broj opažanja
+(npr. χ2 (5, N = 150) = 9.76, p < .01) (5 su stupnjevi slobode a 150 veličina
+uzorka)
+Simboli nekih najčešće korištenih statističkih vrijednosti
+Simbol Značenje Simbol Značenje
+M aritmetička sredina N ukupni broj ispitanika
+SD standardna devijacija n broj ispitanika u subuzorku
+df stupnjevi slobode z z – vrijednost
+r Pearsonov koeficijent korelacije R koeficijent multiple korelacije
+F F-omjer kod analize varijance χ2 hi – kvadrat test
+t t – test Σ zbroj
+p Vjerojatnost r s Spearmanov (rang) k. Korelacije
+β
+Standardizirani koeficijent u multiploj
+ Cronbachov indeks int. konzistencije
+regresiji
+Simbole nekih najčešće korištenih statističkih vrijednosti nije potrebno dodatno pojašnjavati u tekstu
+ili ispod tablice.UPUTE ZA OBLIKOVANJE DIPLOMSKOG RADA
+ODSJEK ZA PSIHOLOGIJU
+FILOZOFSKI FAKULTET SVEUČILIŠTA U OSIJEKU
+9
+Slika 6. Temeljna načela tabličnog prikazivanja (2).UPUTE ZA OBLIKOVANJE DIPLOMSKOG RADA
+ODSJEK ZA PSIHOLOGIJU
+FILOZOFSKI FAKULTET SVEUČILIŠTA U OSIJEKU
+10
+Slika 7. Temeljna načela tabličnog prikazivanja (3).UPUTE ZA OBLIKOVANJE DIPLOMSKOG RADA
+ODSJEK ZA PSIHOLOGIJU
+FILOZOFSKI FAKULTET SVEUČILIŠTA U OSIJEKU
+11
+Temeljna načela grafičkog prikazivanja
+ Svaki grafički prikaz (svaka ilustracija koja nije tablica) treba imati redni broj i
+naslov te po potrebi i legendu te mora biti jasan sam po sebi. Naziv grafičkog prikaza
+je slika.
+ Redni se broj i naslov grafičkog prikaza (slike) nalazi ispod grafičkog prikaza.
+ Navođenje se grafičkog prikaza u tekstu čini preko rednog broja slike (npr. vidi Sliku
+1; na Slici 1 prikazan je…)
+ Naslov se slike piše normalno, ne u kurzivu. Prored je teksta u naslovu slike 1.5, a
+veličina slova 12 točaka
+ Grafički prikaz treba biti centriran na stranici
+Slika 8. Način grafičkog prikazivanja.UPUTE ZA OBLIKOVANJE DIPLOMSKOG RADA
+ODSJEK ZA PSIHOLOGIJU
+FILOZOFSKI FAKULTET SVEUČILIŠTA U OSIJEKU
+12
+Izgled popisa referenci
+ Ukoliko je referenca duža od jednog reda, tekst se u ostalim redovima uvlači za 1 cm
+(opcija viseće (engl. hanging) u Wordu).
+ Prored je unutar pojedine reference 1.5 točaka.
+ Pojedine se reference ne odvajaju proredom.
+Slika 9. Temeljna načela navođenja literature.UPUTE ZA OBLIKOVANJE DIPLOMSKOG RADA
+ODSJEK ZA PSIHOLOGIJU
+FILOZOFSKI FAKULTET SVEUČILIŠTA U OSIJEKU
+13
+Korisni izvori informacija
+Publication Manual of the American Psychological Association, Sixth Edition (Knjižnica
+FFOS)
+http://www.apastyle.org/
+http://www.apastyle.org/manual/index.aspx
+http://www.apastyle.org/learn/tutorials/basics-tutorial.aspx
+http://www.apastyle.org/search.aspx?query=&fq=StyleContentTypeFilt:%22Sample%2
+0paper%22&sort=ContentDateSort%20desc

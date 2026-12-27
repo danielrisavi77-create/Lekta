@@ -1,0 +1,339 @@
+{
+ "izvori": [
+  "https://www.ucm.es/facultades",
+  "https://www.uam.es/uam/vida-universitaria/facultades",
+  "https://www.ugr.es/universidad/organizacion/facultades-escuelas"
+ ],
+ "fakulteti": [
+  {
+   "id": "es-ucm-bellas-artes",
+   "naziv": "Facultad de Bellas Artes",
+   "sveuciliste": "Universidad Complutense de Madrid",
+   "web": "https://bellasartes.ucm.es/"
+  },
+  {
+   "id": "es-ucm-ciencias-biologicas",
+   "naziv": "Facultad de Ciencias Biológicas",
+   "sveuciliste": "Universidad Complutense de Madrid",
+   "web": "https://biologicas.ucm.es/"
+  },
+  {
+   "id": "es-ucm-ciencias-de-la-documentacion",
+   "naziv": "Facultad de Ciencias de la Documentación",
+   "sveuciliste": "Universidad Complutense de Madrid",
+   "web": "https://documentacion.ucm.es/"
+  },
+  {
+   "id": "es-ucm-ciencias-de-la-informacion",
+   "naziv": "Facultad de Ciencias de la Información",
+   "sveuciliste": "Universidad Complutense de Madrid",
+   "web": "https://ccinformacion.ucm.es/"
+  },
+  {
+   "id": "es-ucm-ciencias-economicas-y-empresariales",
+   "naziv": "Facultad de Ciencias Económicas y Empresariales",
+   "sveuciliste": "Universidad Complutense de Madrid",
+   "web": "https://economicasyempresariales.ucm.es/"
+  },
+  {
+   "id": "es-ucm-ciencias-fisicas",
+   "naziv": "Facultad de Ciencias Físicas",
+   "sveuciliste": "Universidad Complutense de Madrid",
+   "web": "https://fisicas.ucm.es/"
+  },
+  {
+   "id": "es-ucm-ciencias-geologicas",
+   "naziv": "Facultad de Ciencias Geológicas",
+   "sveuciliste": "Universidad Complutense de Madrid",
+   "web": "https://geologicas.ucm.es/"
+  },
+  {
+   "id": "es-ucm-ciencias-matematicas",
+   "naziv": "Facultad de Ciencias Matemáticas",
+   "sveuciliste": "Universidad Complutense de Madrid",
+   "web": "https://matematicas.ucm.es/"
+  },
+  {
+   "id": "es-ucm-ciencias-politicas-y-sociologia",
+   "naziv": "Facultad de Ciencias Políticas y Sociología",
+   "sveuciliste": "Universidad Complutense de Madrid",
+   "web": "https://politicasysociologia.ucm.es/"
+  },
+  {
+   "id": "es-ucm-ciencias-quimicas",
+   "naziv": "Facultad de Ciencias Químicas",
+   "sveuciliste": "Universidad Complutense de Madrid",
+   "web": "https://quimicas.ucm.es/"
+  },
+  {
+   "id": "es-ucm-comercio-y-turismo",
+   "naziv": "Facultad de Comercio y Turismo",
+   "sveuciliste": "Universidad Complutense de Madrid",
+   "web": "https://comercioyturismo.ucm.es/"
+  },
+  {
+   "id": "es-ucm-derecho",
+   "naziv": "Facultad de Derecho",
+   "sveuciliste": "Universidad Complutense de Madrid",
+   "web": "https://derecho.ucm.es/"
+  },
+  {
+   "id": "es-ucm-educacion-centro-de-formacion-del-profesorado",
+   "naziv": "Facultad de Educación – Centro de Formación del Profesorado",
+   "sveuciliste": "Universidad Complutense de Madrid",
+   "web": "https://educacion.ucm.es/"
+  },
+  {
+   "id": "es-ucm-enfermeria-fisioterapia-y-podologia",
+   "naziv": "Facultad de Enfermería, Fisioterapia y Podología",
+   "sveuciliste": "Universidad Complutense de Madrid",
+   "web": "https://enfermeria.ucm.es/"
+  },
+  {
+   "id": "es-ucm-estudios-estadisticos",
+   "naziv": "Facultad de Estudios Estadísticos",
+   "sveuciliste": "Universidad Complutense de Madrid",
+   "web": "https://estudiosestadisticos.ucm.es/"
+  },
+  {
+   "id": "es-ucm-farmacia",
+   "naziv": "Facultad de Farmacia",
+   "sveuciliste": "Universidad Complutense de Madrid",
+   "web": "https://farmacia.ucm.es/"
+  },
+  {
+   "id": "es-ucm-filologia",
+   "naziv": "Facultad de Filología",
+   "sveuciliste": "Universidad Complutense de Madrid",
+   "web": "https://filologia.ucm.es/"
+  },
+  {
+   "id": "es-ucm-filosofia",
+   "naziv": "Facultad de Filosofía",
+   "sveuciliste": "Universidad Complutense de Madrid",
+   "web": "https://filosofia.ucm.es/"
+  },
+  {
+   "id": "es-ucm-geografia-e-historia",
+   "naziv": "Facultad de Geografía e Historia",
+   "sveuciliste": "Universidad Complutense de Madrid",
+   "web": "https://geografiaehistoria.ucm.es/"
+  },
+  {
+   "id": "es-ucm-informatica",
+   "naziv": "Facultad de Informática",
+   "sveuciliste": "Universidad Complutense de Madrid",
+   "web": "https://informatica.ucm.es/"
+  },
+  {
+   "id": "es-ucm-medicina",
+   "naziv": "Facultad de Medicina",
+   "sveuciliste": "Universidad Complutense de Madrid",
+   "web": "https://medicina.ucm.es/"
+  },
+  {
+   "id": "es-ucm-odontologia",
+   "naziv": "Facultad de Odontología",
+   "sveuciliste": "Universidad Complutense de Madrid",
+   "web": "https://odontologia.ucm.es/"
+  },
+  {
+   "id": "es-ucm-optica-y-optometria",
+   "naziv": "Facultad de Óptica y Optometría",
+   "sveuciliste": "Universidad Complutense de Madrid",
+   "web": "https://optica.ucm.es/"
+  },
+  {
+   "id": "es-ucm-psicologia",
+   "naziv": "Facultad de Psicología",
+   "sveuciliste": "Universidad Complutense de Madrid",
+   "web": "https://psicologia.ucm.es/"
+  },
+  {
+   "id": "es-ucm-trabajo-social",
+   "naziv": "Facultad de Trabajo Social",
+   "sveuciliste": "Universidad Complutense de Madrid",
+   "web": "https://trabajosocial.ucm.es/"
+  },
+  {
+   "id": "es-ucm-veterinaria",
+   "naziv": "Facultad de Veterinaria",
+   "sveuciliste": "Universidad Complutense de Madrid",
+   "web": "https://veterinaria.ucm.es/"
+  },
+  {
+   "id": "es-uam-ciencias",
+   "naziv": "Facultad de Ciencias",
+   "sveuciliste": "Universidad Autónoma de Madrid",
+   "web": "https://www.uam.es/ciencias/inicio"
+  },
+  {
+   "id": "es-uam-ciencias-economicas-y-empresariales",
+   "naziv": "Facultad de Ciencias Económicas y Empresariales",
+   "sveuciliste": "Universidad Autónoma de Madrid",
+   "web": "https://www.uam.es/economicas/inicio"
+  },
+  {
+   "id": "es-uam-derecho",
+   "naziv": "Facultad de Derecho",
+   "sveuciliste": "Universidad Autónoma de Madrid",
+   "web": "https://www.uam.es/derecho/inicio"
+  },
+  {
+   "id": "es-uam-filosofia-y-letras",
+   "naziv": "Facultad de Filosofía y Letras",
+   "sveuciliste": "Universidad Autónoma de Madrid",
+   "web": "https://www.uam.es/fyl/inicio"
+  },
+  {
+   "id": "es-uam-formacion-de-profesorado-y-educacion",
+   "naziv": "Facultad de Formación de Profesorado y Educación",
+   "sveuciliste": "Universidad Autónoma de Madrid",
+   "web": "https://www.uam.es/educacion/inicio"
+  },
+  {
+   "id": "es-uam-medicina",
+   "naziv": "Facultad de Medicina",
+   "sveuciliste": "Universidad Autónoma de Madrid",
+   "web": "https://www.uam.es/medicina/inicio"
+  },
+  {
+   "id": "es-uam-psicologia",
+   "naziv": "Facultad de Psicología",
+   "sveuciliste": "Universidad Autónoma de Madrid",
+   "web": "https://www.uam.es/psicologia/inicio"
+  },
+  {
+   "id": "es-ugr-bellas-artes",
+   "naziv": "Facultad de Bellas Artes",
+   "sveuciliste": "Universidad de Granada",
+   "web": "https://bellasartes.ugr.es/"
+  },
+  {
+   "id": "es-ugr-ciencias",
+   "naziv": "Facultad de Ciencias",
+   "sveuciliste": "Universidad de Granada",
+   "web": "https://fciencias.ugr.es/"
+  },
+  {
+   "id": "es-ugr-ciencias-economicas-y-empresariales",
+   "naziv": "Facultad de Ciencias Económicas y Empresariales",
+   "sveuciliste": "Universidad de Granada",
+   "web": "https://fccee.ugr.es/"
+  },
+  {
+   "id": "es-ugr-ciencias-politicas-y-sociologia",
+   "naziv": "Facultad de Ciencias Políticas y Sociología",
+   "sveuciliste": "Universidad de Granada",
+   "web": "https://polisocio.ugr.es/"
+  },
+  {
+   "id": "es-ugr-ciencias-sociales-y-tecnologias-digitales-de-melilla",
+   "naziv": "Facultad de Ciencias Sociales y Tecnologías Digitales de Melilla",
+   "sveuciliste": "Universidad de Granada",
+   "web": "https://faciso.ugr.es/"
+  },
+  {
+   "id": "es-ugr-ciencias-de-la-educacion",
+   "naziv": "Facultad de Ciencias de la Educación",
+   "sveuciliste": "Universidad de Granada",
+   "web": "https://educacion.ugr.es/"
+  },
+  {
+   "id": "es-ugr-ciencias-de-la-educacion-y-del-deporte-de-melilla",
+   "naziv": "Facultad de Ciencias de la Educación y del Deporte de Melilla",
+   "sveuciliste": "Universidad de Granada",
+   "web": "https://faedumel.ugr.es/"
+  },
+  {
+   "id": "es-ugr-ciencias-de-la-salud",
+   "naziv": "Facultad de Ciencias de la Salud",
+   "sveuciliste": "Universidad de Granada",
+   "web": "https://cienciasdelasalud.ugr.es/"
+  },
+  {
+   "id": "es-ugr-ciencias-de-la-salud-de-ceuta",
+   "naziv": "Facultad de Ciencias de la Salud de Ceuta",
+   "sveuciliste": "Universidad de Granada",
+   "web": "https://cienciassaludceuta.ugr.es/"
+  },
+  {
+   "id": "es-ugr-ciencias-de-la-salud-de-melilla",
+   "naziv": "Facultad de Ciencias de la Salud de Melilla",
+   "sveuciliste": "Universidad de Granada",
+   "web": "https://cienciassaludmelilla.ugr.es/"
+  },
+  {
+   "id": "es-ugr-ciencias-del-deporte",
+   "naziv": "Facultad de Ciencias del Deporte",
+   "sveuciliste": "Universidad de Granada",
+   "web": "https://deporte.ugr.es/"
+  },
+  {
+   "id": "es-ugr-comunicacion-y-documentacion",
+   "naziv": "Facultad de Comunicación y Documentación",
+   "sveuciliste": "Universidad de Granada",
+   "web": "https://fcd.ugr.es/"
+  },
+  {
+   "id": "es-ugr-derecho",
+   "naziv": "Facultad de Derecho",
+   "sveuciliste": "Universidad de Granada",
+   "web": "https://derecho.ugr.es/"
+  },
+  {
+   "id": "es-ugr-educacion-economia-y-tecnologia-de-ceuta",
+   "naziv": "Facultad de Educación, Economía y Tecnología de Ceuta",
+   "sveuciliste": "Universidad de Granada",
+   "web": "https://feetce.ugr.es/"
+  },
+  {
+   "id": "es-ugr-farmacia",
+   "naziv": "Facultad de Farmacia",
+   "sveuciliste": "Universidad de Granada",
+   "web": "https://farmacia.ugr.es/"
+  },
+  {
+   "id": "es-ugr-filosofia-y-letras",
+   "naziv": "Facultad de Filosofía y Letras",
+   "sveuciliste": "Universidad de Granada",
+   "web": "https://filosofiayletras.ugr.es/"
+  },
+  {
+   "id": "es-ugr-medicina",
+   "naziv": "Facultad de Medicina",
+   "sveuciliste": "Universidad de Granada",
+   "web": "https://medicina.ugr.es/"
+  },
+  {
+   "id": "es-ugr-odontologia",
+   "naziv": "Facultad de Odontología",
+   "sveuciliste": "Universidad de Granada",
+   "web": "https://odontologia.ugr.es/"
+  },
+  {
+   "id": "es-ugr-psicologia",
+   "naziv": "Facultad de Psicología",
+   "sveuciliste": "Universidad de Granada",
+   "web": "https://facultadpsicologia.ugr.es/"
+  },
+  {
+   "id": "es-ugr-relaciones-laborales-y-recursos-humanos",
+   "naziv": "Facultad de Relaciones Laborales y Recursos Humanos",
+   "sveuciliste": "Universidad de Granada",
+   "web": "https://laborales.ugr.es/"
+  },
+  {
+   "id": "es-ugr-trabajo-social",
+   "naziv": "Facultad de Trabajo Social",
+   "sveuciliste": "Universidad de Granada",
+   "web": "https://trabajosocial.ugr.es/"
+  },
+  {
+   "id": "es-ugr-traduccion-e-interpretacion",
+   "naziv": "Facultad de Traducción e Interpretación",
+   "sveuciliste": "Universidad de Granada",
+   "web": "https://fti.ugr.es/"
+  }
+ ]
+}

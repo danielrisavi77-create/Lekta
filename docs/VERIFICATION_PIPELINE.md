@@ -82,7 +82,8 @@ Ovo je proširenje postojećeg validatora plus golden harnessa. CI ne dopušta c
 SourceEntry {
   id, kind ('pravilnik'|'program-page'|'guidelines'|'citation-style'|'template'),
   title, url, publisher,
-  fetchedAt, snapshotPath (nepromjenjiv PDF), snapshotHash,
+  fetchedAt, snapshotPath (nepromjenjiv tekst dokumenta, iznimno cijela datoteka), snapshotHash,
+  original (vrsta i sha256 dokumenta na url, kad je spremljen samo tekst),
   validityClass ('stable'|'volatile'),
   lastChecked
 }

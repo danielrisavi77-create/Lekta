@@ -2833,6 +2833,179 @@
    "dokumenti": [
     "https://www.wu.ac.at/fileadmin/wu/d/bizcomm/03_Lehre/Thesis_Style_Guide_Bizcomm.pdf"
    ]
+  },
+  {
+   "id": "at-karl-franzens-universitat-graz-sve",
+   "unos": "at-karl-franzens-universitat-graz-sve-8",
+   "ustanova": "Karl-Franzens-Universität Graz",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Institut für Bildungsforschung und PädagogInnenbildung, Master Inclusive Education"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Schrift: Times New Roman"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Schriftgröße: 12 Pkt."
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand: 1 1⁄2-zeilig"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "links 3 cm Einzug, oben, unten und rechts je 2,5 cm Abstand vom Seitenrand"
+    }
+   },
+   "dokumenti": [
+    "https://bildungsforschung.uni-graz.at/de/studienservice/studienabschluss-im-master-inclusive-education/"
+   ]
+  },
+  {
+   "id": "at-universitat-innsbruck-sve",
+   "unos": "at-universitat-innsbruck-sve-1",
+   "ustanova": "Universität Innsbruck",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Institut für Amerikastudien, Master Anglistik und Amerikanistik"
+   },
+   "pravila": {
+    "prored": {
+     "vrijednost": 2,
+     "citat": "It is recommended to format thesis as it will be submitted in final version from the beginning, i.e. double-spaced",
+     "preporuka": true
+    }
+   },
+   "napomena": "Navodi i lijevu marginu 5 cm; ostale margine nisu zadane.",
+   "dokumenti": [
+    "https://www.uibk.ac.at/en/amerikastudien/studies/ma-anglistik-und-amerikanistik/masters-thesis/"
+   ]
+  },
+  {
+   "id": "at-universitat-innsbruck-sve",
+   "unos": "at-universitat-innsbruck-sve-2",
+   "ustanova": "Universität Innsbruck",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Rechtswissenschaftliche Fakultät, Institut für Theorie und Zukunft des Rechts"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Arial"
+     ],
+     "citat": "Schriftart: Times New Roman oder Arial",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": [
+      12,
+      11
+     ],
+     "citat": "Schriftgröße: 12 pt (oder 11 pt bei Arial)",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand: 1,5",
+     "preporuka": true
+    }
+   },
+   "napomena": "Margine zadane rasponom, izostavljene.",
+   "dokumenti": [
+    "https://www.uibk.ac.at/de/zukunftsrecht/lehre/diplom-und-masterarbeiten/"
+   ]
+  },
+  {
+   "id": "at-universitat-innsbruck-sve",
+   "unos": "at-universitat-innsbruck-sve-3",
+   "ustanova": "Universität Innsbruck",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Institut für Sprachwissenschaft"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Schriftart: Times New Roman"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Schriftgrad: 12 pt"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand: 1,5"
+    }
+   },
+   "dokumenti": [
+    "https://www.uibk.ac.at/de/sprachwissenschaft/studium/wissenschaftliches-arbeiten/"
+   ]
+  },
+  {
+   "id": "at-universitat-innsbruck-sve",
+   "unos": "at-universitat-innsbruck-sve-4",
+   "ustanova": "Universität Innsbruck",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Institut für Sprachwissenschaft, Master Sprachwissenschaft"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Schriftart: Times New Roman"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Schriftgröße:12 pt"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand: 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "2,5 cm oben, 2 cm unten, 2,5 cm links und rechts"
+    }
+   },
+   "dokumenti": [
+    "https://www.uibk.ac.at/de/sprachwissenschaft/studium/die-masterarbeit/"
+   ]
   }
  ]
 }

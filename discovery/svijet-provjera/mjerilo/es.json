@@ -1,0 +1,353 @@
+{
+ "zemlja": "ES",
+ "fakulteti": [
+  {
+   "id": "es-uam-derecho",
+   "naziv": "Facultad de Derecho",
+   "sveuciliste": "Universidad Autónoma de Madrid",
+   "web": "https://www.uam.es/derecho/inicio",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "TFG je samostalan rad pod vodstvom mentora. Stranica opisuje izbor tema, bez dvije potvrđene stavke oblikovanja.",
+   "upute": [
+    {
+     "url": "https://www.uam.es/derecho/estudios/tfg",
+     "sha": "240755748c754f9a67ff67d8",
+     "vrsta": "zavrsni",
+     "oblikovanje": false,
+     "nacin": "web",
+     "nadjenoNa": "https://www.uam.es/derecho/estudiantes/tramites-gestiones"
+    }
+   ]
+  },
+  {
+   "id": "es-ucm-geografia-e-historia",
+   "naziv": "Facultad de Geografía e Historia",
+   "sveuciliste": "Universidad Complutense de Madrid",
+   "web": "https://geografiaehistoria.ucm.es/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Vodič za TFG navodi gornje granice za prored (1,5), veličinu slova (12 pt) i margine (3 cm).",
+   "upute": [
+    {
+     "url": "https://geografiaehistoria.ucm.es/TFG",
+     "sha": "6377f2d2ca14196bb8c0b7eb",
+     "vrsta": "zavrsni",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://geografiaehistoria.ucm.es/grado"
+    }
+   ]
+  },
+  {
+   "id": "es-ugr-farmacia",
+   "naziv": "Facultad de Farmacia",
+   "sveuciliste": "Universidad de Granada",
+   "web": "https://farmacia.ugr.es/",
+   "ishod": "nedostupno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Poveznica iz imenika Sveučilišta u Granadi vodi na farmacia.ugr.es. Dohvat zaustavljen jer robots.txt vraća HTTP 500.",
+   "upute": []
+  },
+  {
+   "id": "es-ucm-enfermeria-fisioterapia-y-podologia",
+   "naziv": "Facultad de Enfermería, Fisioterapia y Podología",
+   "sveuciliste": "Universidad Complutense de Madrid",
+   "web": "https://enfermeria.ucm.es/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Predložak za sestrinstvo zadaje naslovnicu i raspored sadržaja. Španjolski i engleski sažetak imaju po najviše 250 riječi. Opći pravilnik uređuje i postupak obrane.",
+   "upute": [
+    {
+     "url": "https://enfermeria.ucm.es/file/plantilla-memoria-tfg-enfer?ver",
+     "sha": "d1ed7c4623c6b41f344ba760",
+     "vrsta": "zavrsni",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://enfermeria.ucm.es/trabajo-fin-grado"
+    },
+    {
+     "url": "https://enfermeria.ucm.es/file/normativa-tfg-11-ed?ver",
+     "sha": "cc1c476d94782ea476230f9e",
+     "vrsta": "zavrsni",
+     "oblikovanje": false,
+     "nacin": "web",
+     "nadjenoNa": "https://enfermeria.ucm.es/trabajo-fin-grado"
+    }
+   ]
+  },
+  {
+   "id": "es-ucm-odontologia",
+   "naziv": "Facultad de Odontología",
+   "sveuciliste": "Universidad Complutense de Madrid",
+   "web": "https://odontologia.ucm.es/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Pravilnik za TFG navodi margine od najmanje 1,5 cm, prored 1,5, Times 12 ili ekvivalent i citiranje prema Vancouveru.",
+   "upute": [
+    {
+     "url": "https://www.ucm.es/odontologiagrado/file/tfg-normativa?ver",
+     "sha": "6042ec4503217e575f2d97d5",
+     "vrsta": "zavrsni",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.ucm.es/odontologiagrado/file/tfg-normativa"
+    }
+   ]
+  },
+  {
+   "id": "es-ugr-comunicacion-y-documentacion",
+   "naziv": "Facultad de Comunicación y Documentación",
+   "sveuciliste": "Universidad de Granada",
+   "web": "https://fcd.ugr.es/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Smjernice za studije Información y Documentación i Comunicación Audiovisual navode Times New Roman 12 pt za tekst i 10 pt za fusnote te položaj logotipa na naslovnici.",
+   "upute": [
+    {
+     "url": "https://fcd.ugr.es/sites/centros/fcd/public/inline-files/DIRECTRICESELABORACIONTFGgid.pdf",
+     "sha": "1b393c6c594b5475c7e6908c",
+     "vrsta": "zavrsni",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://fcd.ugr.es/docencia/trabajo-fin-grado/informacion-documentacion"
+    },
+    {
+     "url": "https://fcd.ugr.es/sites/centros/fcd/public/inline-files/NormativaElaboracionPresentacionTFG_v2.pdf",
+     "sha": "abf9c102c3227151e794338d",
+     "vrsta": "zavrsni",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://fcd.ugr.es/docencia/trabajo-fin-grado/comunicacion-audiovisual"
+    }
+   ]
+  },
+  {
+   "id": "es-uam-ciencias-economicas-y-empresariales",
+   "naziv": "Facultad de Ciencias Económicas y Empresariales",
+   "sveuciliste": "Universidad Autónoma de Madrid",
+   "web": "https://www.uam.es/economicas/inicio",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Upute za upis TFG-a i protokol javne obrane TFM-a uređuju postupak. U pregledanim dokumentima nisu potvrđene dvije stavke oblikovanja.",
+   "upute": [
+    {
+     "url": "https://www.uam.es/economicas/media/doc/1606981645535/tfg-instrucciones-2.pdf",
+     "sha": "3baa922db8c2f9f75f24ae92",
+     "vrsta": "zavrsni",
+     "oblikovanje": false,
+     "nacin": "web",
+     "nadjenoNa": "https://www.uam.es/economicas/estudiantes/tramites-y-gestiones/tfg"
+    },
+    {
+     "url": "https://www.uam.es/economicas/media/doc/1606976801062/protocolo-tfm-economicas-1.pdf",
+     "sha": "65422e4c026c0c15c53a2c21",
+     "vrsta": "diplomski",
+     "oblikovanje": false,
+     "nacin": "web",
+     "nadjenoNa": "https://www.uam.es/economicas/estudiantes/normativa"
+    }
+   ]
+  },
+  {
+   "id": "es-ucm-trabajo-social",
+   "naziv": "Facultad de Trabajo Social",
+   "sveuciliste": "Universidad Complutense de Madrid",
+   "web": "https://trabajosocial.ucm.es/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Vodič za TFG 2026./27. navodi obostrano poravnanje, Arial ili Verdanu 11 pt i prored 1,5.",
+   "upute": [
+    {
+     "url": "https://trabajosocial.ucm.es/file/03-07-26-gu%C3%8Da-docente-tfg-2026-27?ver",
+     "sha": "e3c5d0d8a61997b97b924bc0",
+     "vrsta": "zavrsni",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://trabajosocial.ucm.es/file/03-07-26-gu%C3%8Da-docente-tfg-2026-27"
+    }
+   ]
+  },
+  {
+   "id": "es-uam-psicologia",
+   "naziv": "Facultad de Psicología",
+   "sveuciliste": "Universidad Autónoma de Madrid",
+   "web": "https://www.uam.es/psicologia/inicio",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Pomoćni dokument uz vodič za TFG navodi APA 7, slova 12 pt i prored 1,5 ili dvostruki.",
+   "upute": [
+    {
+     "url": "https://www.uam.es/psicologia/media/doc/1606983355114/docapoyoguiatfg-2026-07-24.pdf",
+     "sha": "9fbb62df551768dae8a74df7",
+     "vrsta": "zavrsni",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.uam.es/psicologia/estudios/grado/tfg"
+    }
+   ]
+  },
+  {
+   "id": "es-ucm-ciencias-geologicas",
+   "naziv": "Facultad de Ciencias Geológicas",
+   "sveuciliste": "Universidad Complutense de Madrid",
+   "web": "https://geologicas.ucm.es/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Geologija u vodiču za 2024./25. propisuje Arial 11 pt i prored 1,2 za glavni tekst. Upute za geološko inženjerstvo navode Arial 11 pt i abecedni poredak literature.",
+   "upute": [
+    {
+     "url": "https://geologicas.ucm.es/data/cont/docs/19-2024-10-07-Guia%20del%20curso%2024-25_TFG.pdf",
+     "sha": "63d70b11d40b5db4aac29699",
+     "vrsta": "zavrsni",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://geologicas.ucm.es/grado"
+    },
+    {
+     "url": "https://geologicas.ucm.es/data/cont/docs/19-2016-02-19-Organizacion%20y%20estructura.pdf",
+     "sha": "5c8a4c7870b10108e9162bd5",
+     "vrsta": "zavrsni",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://geologicas.ucm.es/grado"
+    }
+   ]
+  },
+  {
+   "id": "es-ucm-ciencias-matematicas",
+   "naziv": "Facultad de Ciencias Matemáticas",
+   "sveuciliste": "Universidad Complutense de Madrid",
+   "web": "https://matematicas.ucm.es/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Odjeljak IV.2 propisuje A4 i standardiziranu naslovnicu. Opseg od 20 do 40 stranica bez priloga je preporuka.",
+   "upute": [
+    {
+     "url": "https://matematicas.ucm.es/file/normativa-tfg-2026-2027?ver=",
+     "sha": "c6934801505a0ebd19e4beab",
+     "vrsta": "zavrsni",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://matematicas.ucm.es/trabajos-de-fin-de-grado-"
+    }
+   ]
+  },
+  {
+   "id": "es-ugr-ciencias-de-la-salud",
+   "naziv": "Facultad de Ciencias de la Salud",
+   "sveuciliste": "Universidad de Granada",
+   "web": "https://cienciasdelasalud.ugr.es/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Sestrinstvo traži propisanu naslovnicu te sažetak do 250 riječi iza sadržaja. Fizioterapija i radna terapija navode Arial ili Times New Roman 11 ili 12 pt te prored 1,5 ili 2.",
+   "upute": [
+    {
+     "url": "https://grados.ugr.es/ramas/ciencias-salud/grado-enfermeria/trabajo-fin-grado/guia-docente",
+     "sha": "e63bb5478ba6588faf2fdd6a",
+     "vrsta": "zavrsni",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://cienciasdelasalud.ugr.es/docencia/trabajo-fin-grado"
+    },
+    {
+     "url": "https://grados.ugr.es/ramas/ciencias-salud/grado-fisioterapia/trabajo-fin-grado/guia-docente",
+     "sha": "cf77be346791e37dd7d06d3f",
+     "vrsta": "zavrsni",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://cienciasdelasalud.ugr.es/docencia/trabajo-fin-grado"
+    },
+    {
+     "url": "https://grados.ugr.es/ramas/ciencias-salud/grado-terapia-ocupacional/trabajo-fin-grado/guia-docente",
+     "sha": "d9f2a4bf8795d42214b746f4",
+     "vrsta": "zavrsni",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://cienciasdelasalud.ugr.es/docencia/trabajo-fin-grado"
+    }
+   ]
+  },
+  {
+   "id": "es-ucm-informatica",
+   "naziv": "Facultad de Informática",
+   "sveuciliste": "Universidad Complutense de Madrid",
+   "web": "https://informatica.ucm.es/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Pravilnik navodi naslov na španjolskom i engleskom na naslovnici, sadržaj te najviše deset ključnih riječi na oba jezika.",
+   "upute": [
+    {
+     "url": "https://informatica.ucm.es/file/normativa-tfg-actual?ver",
+     "sha": "81bd972b064be81d800da2fd",
+     "vrsta": "zavrsni",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://informatica.ucm.es/tfgs-2026-2027"
+    }
+   ]
+  },
+  {
+   "id": "es-ucm-educacion-centro-de-formacion-del-profesorado",
+   "naziv": "Facultad de Educación – Centro de Formación del Profesorado",
+   "sveuciliste": "Universidad Complutense de Madrid",
+   "web": "https://educacion.ucm.es/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Četiri vodiča za TFG 2026./27. (Educación Infantil, Primaria, Social i Pedagogía) određuju Arial 11 pt, prored 1,5 i razmak od 6 pt između odlomaka.",
+   "upute": [
+    {
+     "url": "https://educacion.ucm.es/file/guia-tfg-inf-2026-27?ver",
+     "sha": "bbb664b7efac1ad0323839a4",
+     "vrsta": "zavrsni",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://educacion.ucm.es/tfg"
+    },
+    {
+     "url": "https://educacion.ucm.es/file/guia-tfg-pri-2026-27?ver",
+     "sha": "7901f2a5630fa53b82fa0014",
+     "vrsta": "zavrsni",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://educacion.ucm.es/tfg"
+    },
+    {
+     "url": "https://educacion.ucm.es/file/guia-tfg-soc-2026-27?ver",
+     "sha": "cb1249e00e1842c775443d9e",
+     "vrsta": "zavrsni",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://educacion.ucm.es/tfg"
+    },
+    {
+     "url": "https://educacion.ucm.es/file/guia-tfg-ped-2026-27?ver",
+     "sha": "7b5844921e6aa946e9afeff3",
+     "vrsta": "zavrsni",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://educacion.ucm.es/tfg"
+    }
+   ]
+  },
+  {
+   "id": "es-ugr-educacion-economia-y-tecnologia-de-ceuta",
+   "naziv": "Facultad de Educación, Economía y Tecnología de Ceuta",
+   "sveuciliste": "Universidad de Granada",
+   "web": "https://feetce.ugr.es/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Upute La originalidad y los aspectos formales navode A4, Times New Roman, prored 1,5 i numeriranje stranica dolje desno.",
+   "upute": [
+    {
+     "url": "https://feetce.ugr.es/sites/centros/feetce/public/inline-files/LA-ORIGINALIDAD-Y-LOS-ASPECTOS-FORMALES-DE-LOS-TRABAJOS-ACADEMICOS.pdf",
+     "sha": "d509b96393169decba57df79",
+     "vrsta": "zavrsni",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://feetce.ugr.es/docencia/trabajo-fin-grado/orientaciones"
+    }
+   ]
+  }
+ ]
+}

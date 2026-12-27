@@ -2,10 +2,10 @@
 
 Stil: **FER numeričko navođenje (službene upute za diplomski rad, ZEMRIS)** (token `fer`)
 Izvor: Upute za izradu diplomskog rada (FER, ZEMRIS predlozak) (`fer-upute-diplomski-zemris`)
-Snapshot: `data/sources/fer/fer-upute-diplomski-zemris.pdf` (hash `853f096a6496...`)
+Snapshot: `data/sources/fer/fer-upute-diplomski-zemris.txt` (hash `d053c6069378...`)
 
 ## knjiga  [str. 16] (derived)
-Otvori PDF: `data/sources/fer/fer-upute-diplomski-zemris.pdf#page=16`
+Otvori PDF: `data/sources/fer/fer-upute-diplomski-zemris.txt#page=16`
 ```
 TEMPLATE: {authors}, {title}[[, {publisher}]], {year}.
 QUOTE   : 3. izdavač (ako je poznat),   [grep: OK]
@@ -14,7 +14,7 @@ NAPOMENA: Izvor nema worked-example za knjigu; predlozak izveden iz popisa eleme
 ```
 
 ## poglavlje  [str. 16] (derived)
-Otvori PDF: `data/sources/fer/fer-upute-diplomski-zemris.pdf#page=16`
+Otvori PDF: `data/sources/fer/fer-upute-diplomski-zemris.txt#page=16`
 ```
 TEMPLATE: {authors}, {title}, {container}[[, {publisher}]], str. {pages}, {year}.
 QUOTE   : 5. stranice „od-od“ (ako se radi o poglavlju knjige ili zbornika radova, ili članku nekog   [grep: OK]
@@ -23,7 +23,7 @@ NAPOMENA: Izvor propisuje stranice od-do za poglavlje knjige ili zbornika, ali n
 ```
 
 ## clanak  [str. 16] (derived)
-Otvori PDF: `data/sources/fer/fer-upute-diplomski-zemris.pdf#page=16`
+Otvori PDF: `data/sources/fer/fer-upute-diplomski-zemris.txt#page=16`
 ```
 TEMPLATE: {authors}, {title}, {container}, str. {pages}, {year}.
 QUOTE   : 5. stranice „od-od“ (ako se radi o poglavlju knjige ili zbornika radova, ili članku nekog   [grep: OK]
@@ -32,7 +32,7 @@ NAPOMENA: Izvor trazi stranice od-do za clanak casopisa, ali casopis (container)
 ```
 
 ## mrezni  [str. 16] (worked-example)
-Otvori PDF: `data/sources/fer/fer-upute-diplomski-zemris.pdf#page=16`
+Otvori PDF: `data/sources/fer/fer-upute-diplomski-zemris.txt#page=16`
 ```
 TEMPLATE: [[{authors}, ]]{title}, {url}, {accessed}
 QUOTE   : 2. Repozitorij predmeta Završni rad, http://www.fer.unizg.hr/predmet/zavrad, 2. 7. 2013.   [grep: OK]
@@ -43,7 +43,7 @@ NAPOMENA: Primjer iz Literature predloska; redni broj '2.' je oznaka mjesta u nu
 ```
 
 ## zavrsni  [str. 16] (derived)
-Otvori PDF: `data/sources/fer/fer-upute-diplomski-zemris.pdf#page=16`
+Otvori PDF: `data/sources/fer/fer-upute-diplomski-zemris.txt#page=16`
 ```
 TEMPLATE: {authors}, {title}, {institution}, {year}.
 QUOTE   : Svaka reference bi se trebala sastojati od:   [grep: OK]
@@ -52,7 +52,7 @@ NAPOMENA: Upute ne obraduju citiranje zavrsnih/diplomskih radova; predlozak izve
 ```
 
 ## propis  [str. 16] (derived)
-Otvori PDF: `data/sources/fer/fer-upute-diplomski-zemris.pdf#page=16`
+Otvori PDF: `data/sources/fer/fer-upute-diplomski-zemris.txt#page=16`
 ```
 TEMPLATE: {title}, {container}[[, {issue}]], {year}.
 QUOTE   : Elemente referenci odvojiti zarezom.   [grep: OK]

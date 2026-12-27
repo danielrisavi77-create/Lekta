@@ -431,6 +431,16 @@
       "lastVerified": null
     },
     {
+      "profileId": "at-karl-franzens-universitat-graz-sve-institut-fur-bildungsforschung-und-padagoginnenbildung-master-inclusive-education",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
       "profileId": "at-karl-franzens-universitat-graz-sve-institut-fur-erziehungs-und-bildungswissenschaft-masterstudien",
       "scoredMachineCheckable": 1,
       "scoredTotal": 1,
@@ -1109,6 +1119,46 @@
       "ratio": 1,
       "state": "scored",
       "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "at-universitat-innsbruck-sve-institut-fur-amerikastudien-master-anglistik-und-amerikanistik",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 1,
+      "advisory": 1,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "at-universitat-innsbruck-sve-institut-fur-sprachwissenschaft",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "at-universitat-innsbruck-sve-institut-fur-sprachwissenschaft-master-sprachwissenschaft",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "at-universitat-innsbruck-sve-rechtswissenschaftliche-fakultat-institut-fur-theorie-und-zukunft-des-rechts",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 3,
+      "advisory": 3,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
     },
     {
       "profileId": "at-universitat-mozarteum-salzburg-sve-bachelorarbeiten-unterrichtsfacher-me-ime",
@@ -4211,6 +4261,16 @@
       "lastVerified": "2026-12-27"
     },
     {
+      "profileId": "de-fachhochschule-potsdam-sve-fachbereich-sozial-und-bildungswissenschaften-b-a-bildung-und-erziehung-in-der-kindheit",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 3,
+      "advisory": 3,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
       "profileId": "de-fachhochschule-potsdam-sve-studiengang-bildung-und-erziehung-in-der-kindheit",
       "scoredMachineCheckable": 0,
       "scoredTotal": 0,
@@ -5461,6 +5521,46 @@
       "lastVerified": "2026-12-27"
     },
     {
+      "profileId": "de-julius-maximilians-universitat-wurzburg-sve-institut-fur-deutsche-philologie-lehrstuhl-fur-deutsche-sprachwissenschaft",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-julius-maximilians-universitat-wurzburg-sve-institut-fur-geographie-und-geologie-b-sc-geographie",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 2,
+      "advisory": 2,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "de-julius-maximilians-universitat-wurzburg-sve-institut-fur-padagogik-lehrstuhl-fur-empirische-bildungsforschung",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-julius-maximilians-universitat-wurzburg-sve-medizinische-fakultat",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 3,
+      "advisory": 3,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
       "profileId": "de-julius-maximilians-universitat-wurzburg-theologie-diplomski",
       "scoredMachineCheckable": 4,
       "scoredTotal": 4,
@@ -6131,6 +6231,16 @@
       "lastVerified": "2026-12-27"
     },
     {
+      "profileId": "de-ruprecht-karls-universitat-heidelberg-ibw-institut-fur-bildungswissenschaft-abteilung-personale-kompetenzen-im-schulischen-kontext",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
       "profileId": "de-ruprecht-karls-universitat-heidelberg-ingwiss-studiengang-molekulare-biotechnologie",
       "scoredMachineCheckable": 4,
       "scoredTotal": 4,
@@ -6149,6 +6259,86 @@
       "ratio": 0,
       "state": "advisory-only",
       "lastVerified": null
+    },
+    {
+      "profileId": "de-ruprecht-karls-universitat-heidelberg-sve-agyptologisches-institut",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 4,
+      "advisory": 2,
+      "ratio": 0.5,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-ruprecht-karls-universitat-heidelberg-sve-alfred-weber-institut-fur-wirtschaftswissenschaften-chair-of-international-and-development-politics",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-ruprecht-karls-universitat-heidelberg-sve-ba-classical-archaeology-and-byzantine-archaeology-and-art-history",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-ruprecht-karls-universitat-heidelberg-sve-institut-fur-geowissenschaften",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 3,
+      "advisory": 3,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "de-ruprecht-karls-universitat-heidelberg-sve-institut-fur-geowissenschaften-zavrsni",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 3,
+      "advisory": 3,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "de-ruprecht-karls-universitat-heidelberg-sve-institut-fur-pharmazie-und-molekulare-biotechnologie-ipmb",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-ruprecht-karls-universitat-heidelberg-theologie-seminarski",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 3,
+      "advisory": 3,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "de-ruprecht-karls-universitat-heidelberg-theologie-systematische-theologie",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
     },
     {
       "profileId": "de-technische-hochschule-brandenburg-informatik-diplomski",
@@ -6681,6 +6871,16 @@
       "lastVerified": "2026-12-27"
     },
     {
+      "profileId": "de-universitat-greifswald-sve-historisches-institut-seminarski",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 3,
+      "advisory": 3,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
       "profileId": "de-universitat-greifswald-sve-institut-fur-anglistik-und-amerikanistik-english-linguistics",
       "scoredMachineCheckable": 2,
       "scoredTotal": 2,
@@ -7001,6 +7201,16 @@
       "lastVerified": "2026-12-27"
     },
     {
+      "profileId": "de-universitat-koblenz-sve-institut-fur-musikwissenschaft-und-musikpadagogik-musikwissenschaft",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
       "profileId": "de-universitat-leipzig-fakultat-fur-lebenswissenschaften-studiengang-b-sc-psychologie",
       "scoredMachineCheckable": 1,
       "scoredTotal": 1,
@@ -7209,6 +7419,16 @@
       "ratio": 1,
       "state": "scored",
       "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-universitat-mannheim-sve-mannheim-institute-for-sustainable-energy-studies-mises",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 2,
+      "advisory": 2,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
     },
     {
       "profileId": "de-universitat-mannheim-sve-mises",
@@ -7581,6 +7801,16 @@
       "lastVerified": "2026-12-27"
     },
     {
+      "profileId": "de-universitat-zu-koln-phil-fak-musikwissenschaftliches-institut",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
       "profileId": "de-universitat-zu-koln-phil-fak-portugiesisch-brasilianisches-institut",
       "scoredMachineCheckable": 2,
       "scoredTotal": 2,
@@ -7605,6 +7835,16 @@
       "scoredMachineCheckable": 4,
       "scoredTotal": 4,
       "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-universitat-zu-koln-sve-mathematisch-naturwissenschaftliche-fakultat-m-sc-biochemistry-and-molecular-medicine",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
       "advisory": 0,
       "ratio": 1,
       "state": "scored",
@@ -9507,6 +9747,26 @@
       "machineCheckable": 4,
       "advisory": 0,
       "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "es-universidad-de-vigo-teleco-escola-de-enxenaria-de-telecomunicacion-grao-en-enxenaria-de-tecnoloxias-de-telecomunicacion",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 4,
+      "advisory": 3,
+      "ratio": 0.25,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "es-universidad-de-vigo-teleco-escola-de-enxenaria-de-telecomunicacion-mestrado-en-enxenaria-de-telecomunicacion",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 4,
+      "advisory": 3,
+      "ratio": 0.25,
       "state": "scored",
       "lastVerified": "2026-12-27"
     },
@@ -12085,6 +12345,16 @@
       "scoredMachineCheckable": 4,
       "scoredTotal": 4,
       "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "fr-universite-de-strasbourg-sve-faculte-des-langues-master-llcer-parcours-etudes-moyen-orientales-et-mediterraneennes",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
       "advisory": 0,
       "ratio": 1,
       "state": "scored",
@@ -16447,6 +16717,26 @@
       "machineCheckable": 3,
       "advisory": 0,
       "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-diplomski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 4,
+      "advisory": 3,
+      "ratio": 0.25,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-zavrsni",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 4,
+      "advisory": 3,
+      "ratio": 0.25,
       "state": "scored",
       "lastVerified": "2026-12-27"
     },
@@ -29251,8 +29541,8 @@
       "lastVerified": "2026-12-24"
     }
   ],
-  "scoredMachineCheckable": 10215,
-  "scoredTotal": 10325,
+  "scoredMachineCheckable": 10266,
+  "scoredTotal": 10376,
   "scoredNonMachineCheckable": 110,
   "nonMachineCheckableByCheckId": {
     "citation-style": 71,

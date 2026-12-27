@@ -75,7 +75,7 @@ export function projectEvidenceEntry(entry: unknown, sourceIndex: SourceIndex): 
 export function buildEvidenceIndex(
   draftFiles: Array<Record<string, unknown>>,
   sourceIndex: SourceIndex,
-  snapshotHashes: ReadonlyMap<string, string>,
+  snapshotHashes: ReadonlyMap<string, readonly string[]>,
 ): Record<string, ServedEvidenceEntry[]> {
   const aggregate: AggregatedDraftFile[] = [];
   const single: FanoutDraftFile[] = [];
@@ -95,8 +95,8 @@ export function buildEvidenceIndex(
     const disputed = new Set(entries.filter((e) => e?.status === 'needs-recheck').map((e) => text(e.quote)));
     for (const entry of entries) {
       if (!entry || !isRuleScored(entry) || !text(entry.sourcePage) || disputed.has(text(entry.quote))) continue;
-      const hash = snapshotHashes.get(text(entry.sourceId));
-      if (!hash || entry.verifiedHash !== hash) continue;
+      // Snimka i, kad je ona samo tekst dokumenta, original iz kojeg je izvucena.
+      if (!snapshotHashes.get(text(entry.sourceId))?.includes(text(entry.verifiedHash))) continue;
       const row = projectEvidenceEntry(entry, sourceIndex);
       if (row) (out[id] ??= []).push(row);
     }

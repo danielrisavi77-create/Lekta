@@ -2,10 +2,10 @@
 
 Stil: **FPZG autor-godina (službena Pravila navođenja)** (token `fpzg`)
 Izvor: Pravila navođenja bibliografskih jedinica i citatnica na Fakultetu političkih znanosti (`fpzg-pravila-navodenja-citiranja`)
-Snapshot: `data/sources/fpzg/fpzg-pravila-navodenja-citiranja-2026.pdf` (hash `56df35ca9ab1...`)
+Snapshot: `data/sources/fpzg/fpzg-pravila-navodenja-citiranja-2026.txt` (hash `025c17ab7b1e...`)
 
 ## knjiga  [str. 1] (worked-example)
-Otvori PDF: `data/sources/fpzg/fpzg-pravila-navodenja-citiranja-2026.pdf#page=1`
+Otvori PDF: `data/sources/fpzg/fpzg-pravila-navodenja-citiranja-2026.txt#page=1`
 ```
 TEMPLATE: {authors} ({year}) {title}. {place}: {publisher}.
 QUOTE   : Buchberger, Iva (2012) Kritičko mišljenje. Priručnik kritičkog mišljenja, slušanja, čitanja i pisanja.   [grep: OK]
@@ -16,7 +16,7 @@ NAPOMENA: Puna imena (ne inicijali); bez tocke iza (godina); naslov kurzivom u i
 ```
 
 ## poglavlje  [str. 1] (worked-example)
-Otvori PDF: `data/sources/fpzg/fpzg-pravila-navodenja-citiranja-2026.pdf#page=1`
+Otvori PDF: `data/sources/fpzg/fpzg-pravila-navodenja-citiranja-2026.txt#page=1`
 ```
 TEMPLATE: {authors} ({year}) {title}. U: {editor} (ur) {container}[[ (str. {pages})]]. {place}: {publisher}.
 QUOTE   : poglavlje s 1 autorom /icom u zborniku s 1 urednikom/icom:   [grep: OK]
@@ -27,7 +27,7 @@ NAPOMENA: Primjer: Petak, Zdravko (2001) Proracunska politika Sabora. U: Kasapov
 ```
 
 ## clanak  [str. 2] (worked-example)
-Otvori PDF: `data/sources/fpzg/fpzg-pravila-navodenja-citiranja-2026.pdf#page=2`
+Otvori PDF: `data/sources/fpzg/fpzg-pravila-navodenja-citiranja-2026.txt#page=2`
 ```
 TEMPLATE: {authors} ({year}) {title}. {container} {volume}[[({issue})]][[: {pages}]].[[ {url} Pristupljeno {accessed}.]]
 QUOTE   : clanak u casopisu:   [grep: OK]
@@ -38,7 +38,7 @@ NAPOMENA: Primjer: Prpi, Ivan (2001) Napomena o shvaanju suverena u Ustavu Repub
 ```
 
 ## mrezni  [str. 3] (worked-example)
-Otvori PDF: `data/sources/fpzg/fpzg-pravila-navodenja-citiranja-2026.pdf#page=3`
+Otvori PDF: `data/sources/fpzg/fpzg-pravila-navodenja-citiranja-2026.txt#page=3`
 ```
 TEMPLATE: {authors} ({year}) {title}. {url} Pristupljeno {accessed}.
 QUOTE   : individualni autori/ce:   [grep: OK]
@@ -49,7 +49,7 @@ NAPOMENA: Primjer: Aastrup, Jesper (2005) Change in Networks... http://www.impgr
 ```
 
 ## zavrsni  [str. 5] (worked-example)
-Otvori PDF: `data/sources/fpzg/fpzg-pravila-navodenja-citiranja-2026.pdf#page=5`
+Otvori PDF: `data/sources/fpzg/fpzg-pravila-navodenja-citiranja-2026.txt#page=5`
 ```
 TEMPLATE: {authors} ({year}) {title} (neobjavljen diplomski rad). {place}: {institution}.
 QUOTE   : diplomski i magistarski radovi:   [grep: OK]
@@ -60,7 +60,7 @@ NAPOMENA: Primjer: Zguri, Borna (2009) Diplomacija nedrzavnih aktera: studija sl
 ```
 
 ## propis  [str. 3] (worked-example)
-Otvori PDF: `data/sources/fpzg/fpzg-pravila-navodenja-citiranja-2026.pdf#page=3`
+Otvori PDF: `data/sources/fpzg/fpzg-pravila-navodenja-citiranja-2026.txt#page=3`
 ```
 TEMPLATE: {authors} ({year}) {title}. {container}[[ {issue}]].[[ {url} Pristupljeno {accessed}.]]
 QUOTE   : iz sluzbenog glasila:   [grep: OK]

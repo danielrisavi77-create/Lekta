@@ -79,6 +79,7 @@
     "projection-freshness": "node scripts/projection-freshness.mjs",
     "projection-verify": "node scripts/projection-verify.mjs",
     "regen:all": "node scripts/regen-all.mjs",
+    "svijet:zemlja": "vite-node scripts/svijet/zemlja.mts --",
     "svijet:izvori": "vite-node scripts/svijet/snimke.mts",
     "svijet:prijepis": "vite-node scripts/svijet/prijepis.mts",
     "svijet:tekst": "vite-node scripts/svijet/tekst.mts",

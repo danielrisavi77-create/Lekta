@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "audited": 9670,
+  "audited": 9721,
   "unreadable": 46,
   "findings": [
     {
@@ -8,7 +8,7 @@
       "ruleId": "adu-snimanje-diplomski--justify",
       "checkId": "justify",
       "sourceId": "adu-pravilnik-snimanje-2024",
-      "snapshot": "data/sources/adu/adu-pravilnik-snimanje-2024.docx",
+      "snapshot": "data/sources/adu/adu-pravilnik-snimanje-2024.txt",
       "quote": "Preporučeno je obostrano poravnanje teksta, te korištenje fonta Times New Roman za glavni tekst, a Arial za tekst u tabelama.",
       "problems": [
         "kvalifikator u citatu bodovanog pravila: 'preporuceno'"
@@ -19,7 +19,7 @@
       "ruleId": "algebra-bernays-seminarski--font-size",
       "checkId": "font-size",
       "sourceId": "algebra-bernays-upute-seminarski-2015",
-      "snapshot": "data/sources/algebra/algebra-bernays-upute-seminarski-2015.pdf",
+      "snapshot": "data/sources/algebra/algebra-bernays-upute-seminarski-2015.txt",
       "quote": "veličina slova u tekstu (font size) treba biti 12 točaka",
       "problems": [
         "citat odsjecen, recenica se nastavlja: , a naslovi i podnaslovi trebaju biti nešto veći (14 ili 16 točaka); 2."
@@ -30,7 +30,7 @@
       "ruleId": "algebra-bernays-seminarski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "algebra-bernays-upute-seminarski-2015",
-      "snapshot": "data/sources/algebra/algebra-bernays-upute-seminarski-2015.pdf",
+      "snapshot": "data/sources/algebra/algebra-bernays-upute-seminarski-2015.txt",
       "quote": "prored (line spacing) treba biti 1,5 u glavnom tekstu rada",
       "problems": [
         "citat odsjecen, recenica se nastavlja: , jednostruki (1) u bilješkama (fusnotama); 3."
@@ -41,7 +41,7 @@
       "ruleId": "algebra-bernays-seminarski--page-numbers",
       "checkId": "page-numbers",
       "sourceId": "algebra-bernays-upute-seminarski-2015",
-      "snapshot": "data/sources/algebra/algebra-bernays-upute-seminarski-2015.pdf",
+      "snapshot": "data/sources/algebra/algebra-bernays-upute-seminarski-2015.txt",
       "quote": "stranice u radu treba označiti rednim (arapskim) brojevima. Preporučuje se da se brojevi stranica stavljaju u donji desni kut.",
       "problems": [
         "kvalifikator u citatu bodovanog pravila: 'preporucuje'"
@@ -52,7 +52,7 @@
       "ruleId": "efst-specijalisticki--page-numbers",
       "checkId": "page-numbers",
       "sourceId": "efst-upute-specijalisticki-2024",
-      "snapshot": "data/sources/efst/efst-upute-specijalisticki-2024.pdf",
+      "snapshot": "data/sources/efst/efst-upute-specijalisticki-2024.txt",
       "quote": "numeriranje stranica rada arapskim brojevima u donjem desnom uglu stranice počevši od stranice s uvodom nadalje",
       "problems": [
         "citat odsjecen, recenica se nastavlja: (ne numerira se naslovnica, sažetak, stranica sa Izjavom o akademskoj čestitosti i sadržaj rada),  kod naslov"
@@ -63,7 +63,7 @@
       "ruleId": "fdmri-diplomski--abstract-length",
       "checkId": "abstract-length",
       "sourceId": "fdmri-naputak-diplomski-2025",
-      "snapshot": "data/sources/fdmri/fdmri-naputak-diplomski-2025.pdf",
+      "snapshot": "data/sources/fdmri/fdmri-naputak-diplomski-2025.txt",
       "quote": "U sažetku je potrebno ukratko, na jednoj stranici, s najviše 250 riječi, prikazati najvažnije dijelove diplomskog rada.",
       "problems": [
         "kvalifikator u citatu bodovanog pravila: 'najvise'"
@@ -74,7 +74,7 @@
       "ruleId": "fdmri-zavrsni--abstract-length",
       "checkId": "abstract-length",
       "sourceId": "fdmri-naputak-zavrsni-2024",
-      "snapshot": "data/sources/fdmri/fdmri-naputak-zavrsni-2024.pdf",
+      "snapshot": "data/sources/fdmri/fdmri-naputak-zavrsni-2024.txt",
       "quote": "U sažetku je potrebno ukratko, na jednoj stranici, s najviše 250 riječi, prikazati najvažnije dijelove završnog rada.",
       "problems": [
         "kvalifikator u citatu bodovanog pravila: 'najvise'"
@@ -85,7 +85,7 @@
       "ruleId": "fetpu-seminarski--font",
       "checkId": "font",
       "sourceId": "fet-naputak-seminarski-2016",
-      "snapshot": "data/sources/fetpu/fet-naputak-seminarski-2016.pdf",
+      "snapshot": "data/sources/fetpu/fet-naputak-seminarski-2016.txt",
       "quote": "Glavni dio teksta rada treba pisati fontom Arial, veličine slova 12 uz prored 1,5 i normalne margine (sve po 2,5 cm).",
       "problems": [
         "dokument se odrice (str. 2: 'Preporučuje')"
@@ -96,7 +96,7 @@
       "ruleId": "fetpu-seminarski--font-size",
       "checkId": "font-size",
       "sourceId": "fet-naputak-seminarski-2016",
-      "snapshot": "data/sources/fetpu/fet-naputak-seminarski-2016.pdf",
+      "snapshot": "data/sources/fetpu/fet-naputak-seminarski-2016.txt",
       "quote": "Glavni dio teksta rada treba pisati fontom Arial, veličine slova 12 uz prored 1,5 i normalne margine (sve po 2,5 cm).",
       "problems": [
         "dokument se odrice (str. 2: 'Preporučuje')"
@@ -107,7 +107,7 @@
       "ruleId": "fetpu-seminarski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "fet-naputak-seminarski-2016",
-      "snapshot": "data/sources/fetpu/fet-naputak-seminarski-2016.pdf",
+      "snapshot": "data/sources/fetpu/fet-naputak-seminarski-2016.txt",
       "quote": "Glavni dio teksta rada treba pisati fontom Arial, veličine slova 12 uz prored 1,5 i normalne margine (sve po 2,5 cm).",
       "problems": [
         "dokument se odrice (str. 2: 'Preporučuje')"
@@ -118,7 +118,7 @@
       "ruleId": "fetpu-seminarski--margins",
       "checkId": "margins",
       "sourceId": "fet-naputak-seminarski-2016",
-      "snapshot": "data/sources/fetpu/fet-naputak-seminarski-2016.pdf",
+      "snapshot": "data/sources/fetpu/fet-naputak-seminarski-2016.txt",
       "quote": "Glavni dio teksta rada treba pisati fontom Arial, veličine slova 12 uz prored 1,5 i normalne margine (sve po 2,5 cm).",
       "problems": [
         "dokument se odrice (str. 2: 'Preporučuje')"
@@ -129,7 +129,7 @@
       "ruleId": "fetpu-seminarski--justify",
       "checkId": "justify",
       "sourceId": "fet-naputak-seminarski-2016",
-      "snapshot": "data/sources/fetpu/fet-naputak-seminarski-2016.pdf",
+      "snapshot": "data/sources/fetpu/fet-naputak-seminarski-2016.txt",
       "quote": "Rad treba pisati s obostranim poravnanjem",
       "problems": [
         "dokument se odrice (str. 2: 'Preporučuje')"
@@ -140,7 +140,7 @@
       "ruleId": "fetpu-seminarski--page-numbers",
       "checkId": "page-numbers",
       "sourceId": "fet-naputak-seminarski-2016",
-      "snapshot": "data/sources/fetpu/fet-naputak-seminarski-2016.pdf",
+      "snapshot": "data/sources/fetpu/fet-naputak-seminarski-2016.txt",
       "quote": "stranice numerirati u donjem desnom uglu počevši od poglavlja Uvod.",
       "problems": [
         "dokument se odrice (str. 2: 'Preporučuje')"
@@ -151,7 +151,7 @@
       "ruleId": "fetpu-seminarski--page-number-start-at-intro",
       "checkId": "page-number-start-at-intro",
       "sourceId": "fet-naputak-seminarski-2016",
-      "snapshot": "data/sources/fetpu/fet-naputak-seminarski-2016.pdf",
+      "snapshot": "data/sources/fetpu/fet-naputak-seminarski-2016.txt",
       "quote": "stranice numerirati u donjem desnom uglu počevši od poglavlja Uvod.",
       "problems": [
         "dokument se odrice (str. 2: 'Preporučuje')"
@@ -162,7 +162,7 @@
       "ruleId": "fetpu-seminarski--page-count",
       "checkId": "page-count",
       "sourceId": "fet-naputak-seminarski-2016",
-      "snapshot": "data/sources/fetpu/fet-naputak-seminarski-2016.pdf",
+      "snapshot": "data/sources/fetpu/fet-naputak-seminarski-2016.txt",
       "quote": "Preporučljiv opseg seminarskog rada je 10 – 15 stranica računajući od početka Uvoda do kraja Zaključka.",
       "problems": [
         "dokument se odrice (str. 2: 'Preporučuje')"
@@ -173,7 +173,7 @@
       "ruleId": "fetpu-seminarski--toc",
       "checkId": "toc",
       "sourceId": "fet-naputak-seminarski-2016",
-      "snapshot": "data/sources/fetpu/fet-naputak-seminarski-2016.pdf",
+      "snapshot": "data/sources/fetpu/fet-naputak-seminarski-2016.txt",
       "quote": "Na posebnoj stranici naslovljenoj Sadržaj se navodi popis naslova svih poglavlja i podpoglavlja u radu",
       "problems": [
         "dokument se odrice (str. 2: 'Preporučuje')"
@@ -184,7 +184,7 @@
       "ruleId": "fetpu-seminarski--required-sections-intro",
       "checkId": "required-sections",
       "sourceId": "fet-naputak-seminarski-2016",
-      "snapshot": "data/sources/fetpu/fet-naputak-seminarski-2016.pdf",
+      "snapshot": "data/sources/fetpu/fet-naputak-seminarski-2016.txt",
       "quote": "Uvodom započinje svaki seminarski rad i on se smatra prvim poglavljem rada te sukladno tome i započinje numeracija stranica, kao i numeracija naslova poglavlja (uvijek započinje sa 1. Uvod).",
       "problems": [
         "dokument se odrice (str. 2: 'Preporučuje')"
@@ -195,7 +195,7 @@
       "ruleId": "fetpu-seminarski--required-sections-references",
       "checkId": "required-sections",
       "sourceId": "fet-naputak-seminarski-2016",
-      "snapshot": "data/sources/fetpu/fet-naputak-seminarski-2016.pdf",
+      "snapshot": "data/sources/fetpu/fet-naputak-seminarski-2016.txt",
       "quote": "U popisu korištene literature navode se bibliografski izvori korišteni pri izradi",
       "problems": [
         "dokument se odrice (str. 2: 'Preporučuje')"
@@ -206,7 +206,7 @@
       "ruleId": "fetpu-seminarski--heading-rules",
       "checkId": "heading-rules",
       "sourceId": "fet-naputak-seminarski-2016",
-      "snapshot": "data/sources/fetpu/fet-naputak-seminarski-2016.pdf",
+      "snapshot": "data/sources/fetpu/fet-naputak-seminarski-2016.txt",
       "quote": "Treba izbjegavati pisanje seminarskih radova na više od tri naslovne razine.",
       "problems": [
         "dokument se odrice (str. 2: 'Preporučuje')"
@@ -217,7 +217,7 @@
       "ruleId": "fetpu-seminarski--element-caption-labels",
       "checkId": "element-caption-rules",
       "sourceId": "fet-naputak-seminarski-2016",
-      "snapshot": "data/sources/fetpu/fet-naputak-seminarski-2016.pdf",
+      "snapshot": "data/sources/fetpu/fet-naputak-seminarski-2016.txt",
       "quote": "Svaka grupacija prikaza mora biti označena svojom naznakom (Tablica, Grafikon, Slika) i rednim brojem",
       "problems": [
         "dokument se odrice (str. 2: 'Preporučuje')"
@@ -228,7 +228,7 @@
       "ruleId": "fetpu-seminarski--element-caption-source",
       "checkId": "element-caption-rules",
       "sourceId": "fet-naputak-seminarski-2016",
-      "snapshot": "data/sources/fetpu/fet-naputak-seminarski-2016.pdf",
+      "snapshot": "data/sources/fetpu/fet-naputak-seminarski-2016.txt",
       "quote": "Ispod svakog prikaza mora se neizostavno označiti izvor podataka.",
       "problems": [
         "dokument se odrice (str. 2: 'Preporučuje')"
@@ -250,7 +250,7 @@
       "ruleId": "ffri-pedagogija-seminarski--citation-style",
       "checkId": "citation-style",
       "sourceId": "ffri-ped-upute-pisani-radovi-2017",
-      "snapshot": "data/sources/ffri/ffri-ped-upute-pisani-radovi-2017.pdf",
+      "snapshot": "data/sources/ffri/ffri-ped-upute-pisani-radovi-2017.txt",
       "quote": "prilikom navođenja literature koristi se APA standard",
       "problems": [
         "citat odsjecen, recenica se nastavlja: 3 Upute za navođenje literature prema APA standardu  Popis literature na kraju svakog rada dokumentira taj ra"
@@ -272,7 +272,7 @@
       "ruleId": "foozos-doktorski--font",
       "checkId": "font",
       "sourceId": "foozos-upute-doktorski-2026",
-      "snapshot": "data/sources/foozos/foozos-upute-doktorski-2026.pdf",
+      "snapshot": "data/sources/foozos/foozos-upute-doktorski-2026.txt",
       "quote": "Tip pisma (font): obavezna potpora svih hrvatskih znakova – preporučuje se Times New Roman",
       "problems": [
         "kvalifikator u citatu bodovanog pravila: 'preporucuje'"
@@ -283,7 +283,7 @@
       "ruleId": "foozpu-seminarski--footnote-size",
       "checkId": "footnote-size",
       "sourceId": "fooz-upute-seminarski-2023",
-      "snapshot": "data/sources/foozpu/fooz-upute-seminarski-2023.pdf",
+      "snapshot": "data/sources/foozpu/fooz-upute-seminarski-2023.txt",
       "quote": "veličina slova u tekstu (font size) treba biti 12 točaka, podrubne bilješke (fusnote) trebaju biti 10 točaka, a naslovi i podnaslovi 14 točaka;",
       "problems": [
         "citat odsjecen, recenica se nastavlja: - prored treba biti 1,5 u glavnom tekstu rada, a jednostruki (1) u podrubnim bilješkama (fusnotama); - tekst t"
@@ -294,7 +294,7 @@
       "ruleId": "kbfst-doktorski--font-size",
       "checkId": "font-size",
       "sourceId": "kbfst-pravilnik-pds-izmjene-2022",
-      "snapshot": "data/sources/kbfst/kbfst-pravilnik-pds-izmjene-2022.pdf",
+      "snapshot": "data/sources/kbfst/kbfst-pravilnik-pds-izmjene-2022.txt",
       "quote": "Times New Roman, 12",
       "problems": [
         "citat odsjecen, recenica se nastavlja:  poravnanje teksta obostrano  prored: 1,5  uvlaka prvog retka u odlomku: 1,25 cm Vrsta i veličina slova u b"
@@ -305,7 +305,7 @@
       "ruleId": "kbfst-doktorski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "kbfst-pravilnik-pds-izmjene-2022",
-      "snapshot": "data/sources/kbfst/kbfst-pravilnik-pds-izmjene-2022.pdf",
+      "snapshot": "data/sources/kbfst/kbfst-pravilnik-pds-izmjene-2022.txt",
       "quote": "prored: 1,5",
       "problems": [
         "citat odsjecen, recenica se nastavlja:  uvlaka prvog retka u odlomku: 1,25 cm Vrsta i veličina slova u bilješkama:  Times New Roman, 10  poravnanj"
@@ -316,7 +316,7 @@
       "ruleId": "kbfst-zavrsni--footnote-size",
       "checkId": "footnote-size",
       "sourceId": "kbfst-pravila-citiranja-2026",
-      "snapshot": "data/sources/kbfst/kbfst-pravila-citiranja-2026.pdf",
+      "snapshot": "data/sources/kbfst/kbfst-pravila-citiranja-2026.txt",
       "quote": "12 (osnovni tekst); 11 (sažetci, ključne riječi i izdvojeni citati); 10 (bilješke)",
       "problems": [
         "citat odsjecen, recenica se nastavlja: Prored 1,5 (osnovni tekst); 1 (bilješke i izdvojeni citati) Poravnanje obostrano Bilješke na dnu stranice, num"
@@ -338,7 +338,7 @@
       "ruleId": "kifst-doktorski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "kifst-upute-doktorska-disertacija",
-      "snapshot": "data/sources/kifst/kifst-upute-doktorska-disertacija.docx",
+      "snapshot": "data/sources/kifst/kifst-upute-doktorska-disertacija.txt",
       "quote": "Oblikovanje teksta - koristiti prored 1,5",
       "problems": [
         "citat odsjecen, recenica se nastavlja: Font- tekst : Times New Roman 12 pt Font – naslovi: Times New Roman 14pt BOLD Font – podnaslovi: Times New Rom"
@@ -360,7 +360,7 @@
       "ruleId": "ktfst-doktorski--margins",
       "checkId": "margins",
       "sourceId": "ktfst-upute-formalno-oblikovanje-doktorski",
-      "snapshot": "data/sources/ktfst/ktfst-upute-formalno-oblikovanje-doktorski.docx",
+      "snapshot": "data/sources/ktfst/ktfst-upute-formalno-oblikovanje-doktorski.txt",
       "quote": "Lijeva margina: 3,0 cm Desna margina: 2,5 cm Gornja i donja margina: 2,5 cm",
       "problems": [
         "citat odsjecen, recenica se nastavlja: Naslovnica ima sve margine od 3,0 cm Ilustracije (Tablice i slike) Sve tablice i slike (grafovi, fotografije, "
@@ -371,7 +371,7 @@
       "ruleId": "logri-seminarski--required-sections",
       "checkId": "required-sections",
       "sourceId": "logri-smjernice-radovi",
-      "snapshot": "data/sources/logri/logri-smjernice-studentski-radovi.pdf",
+      "snapshot": "data/sources/logri/logri-smjernice-studentski-radovi.txt",
       "quote": "studentski seminarski radovi u pravilu se sastoje od: Uvoda, Razrade teme (nekoliko potpoglavlja), Zaključka i Literature",
       "problems": [
         "kvalifikator u citatu bodovanog pravila: 'u pravilu'"
@@ -382,7 +382,7 @@
       "ruleId": "medri-farmacija-diplomski--abstract-length",
       "checkId": "abstract-length",
       "sourceId": "medri-naputak-diplomski-farmacija-2025",
-      "snapshot": "data/sources/medri/medri-naputak-diplomski-farmacija-2025.docx",
+      "snapshot": "data/sources/medri/medri-naputak-diplomski-farmacija-2025.txt",
       "quote": "Sažetak se nalazi iza zaključka i ukratko (na jednoj stranici, najviše 250 riječi) prikazuje najbitnije činjenice / rezultate diplomskog rada.",
       "problems": [
         "kvalifikator u citatu bodovanog pravila: 'najvise'"
@@ -393,7 +393,7 @@
       "ruleId": "medri-medicina-diplomski--abstract-length",
       "checkId": "abstract-length",
       "sourceId": "medri-naputak-diplomski-2026",
-      "snapshot": "data/sources/medri/medri-medicina.pdf",
+      "snapshot": "data/sources/medri/medri-medicina.txt",
       "quote": "Sažetak se nalazi iza zaključka i ukratko (na jednoj stranici, najviše 250 riječi) prikazuje najbitnije u diplomskom radu.",
       "problems": [
         "kvalifikator u citatu bodovanog pravila: 'najvise'"
@@ -404,7 +404,7 @@
       "ruleId": "medri-menadzment-zdravstvo-specijalisticki--font-size",
       "checkId": "font-size",
       "sourceId": "medri-naputak-menadzment-zdravstvo-2021",
-      "snapshot": "data/sources/medri/medri-naputak-menadzment-zdravstvo-2021.pdf",
+      "snapshot": "data/sources/medri/medri-naputak-menadzment-zdravstvo-2021.txt",
       "quote": "Za ispis treba rabiti pismo veličine 10 do 12 tipografskih točaka čitljive vrste s obvezatnom potporom svih hrvatskih znakova.",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 11)"
@@ -415,7 +415,7 @@
       "ruleId": "medri-promocija-zdravlja-specijalisticki--font-size",
       "checkId": "font-size",
       "sourceId": "medri-naputak-promocija-zdravlja-2021",
-      "snapshot": "data/sources/medri/medri-naputak-promocija-zdravlja-2021.pdf",
+      "snapshot": "data/sources/medri/medri-naputak-promocija-zdravlja-2021.txt",
       "quote": "Za ispis treba rabiti pismo veličine 10 do 12 tipografskih točaka čitljive vrste s obvezatnom potporom svih hrvatskih znakova.",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 11)"
@@ -426,7 +426,7 @@
       "ruleId": "medri-psihijatrija-specijalisticki--font-size",
       "checkId": "font-size",
       "sourceId": "medri-naputak-psihijatrija-2021",
-      "snapshot": "data/sources/medri/medri-naputak-psihijatrija-2021.pdf",
+      "snapshot": "data/sources/medri/medri-naputak-psihijatrija-2021.txt",
       "quote": "Za ispis treba rabiti pismo veličine 10 do 12 tipografskih točaka čitljive vrste s obvezatnom potporom svih hrvatskih znakova.",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 11)"
@@ -437,7 +437,7 @@
       "ruleId": "mefst-doktorski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "mefst-naputak-doktorski",
-      "snapshot": "data/sources/mefst/mefst-naputak-za-izradu-doktorskog-rada.pdf",
+      "snapshot": "data/sources/mefst/mefst-naputak-za-izradu-doktorskog-rada.txt",
       "quote": "Preporuča se koristiti prored 1.5, Times New Roman font veličine 12.",
       "problems": [
         "kvalifikator u citatu bodovanog pravila: 'preporuca'"
@@ -448,7 +448,7 @@
       "ruleId": "rgnf-diplomski--abstract-length",
       "checkId": "abstract-length",
       "sourceId": "rgnf-predlozak-2022",
-      "snapshot": "data/sources/rgnf/rgnf-predlozak-2022.docx",
+      "snapshot": "data/sources/rgnf/rgnf-predlozak-2022.txt",
       "quote": "Najviše 2500 znakova ubrajajući i razmake.",
       "problems": [
         "kvalifikator u citatu bodovanog pravila: 'najvise'"
@@ -459,7 +459,7 @@
       "ruleId": "rgnf-zavrsni--abstract-length",
       "checkId": "abstract-length",
       "sourceId": "rgnf-predlozak-2022",
-      "snapshot": "data/sources/rgnf/rgnf-predlozak-2022.docx",
+      "snapshot": "data/sources/rgnf/rgnf-predlozak-2022.txt",
       "quote": "Najviše 2500 znakova ubrajajući i razmake.",
       "problems": [
         "kvalifikator u citatu bodovanog pravila: 'najvise'"
@@ -708,424 +708,6 @@
       ]
     },
     {
-      "profileId": "de-universitat-duisburg-essen-fakultat-fur-abteilung-maschinenbau-institut-fur-produkt-engineering-transportsysteme-und-logistik",
-      "ruleId": "de-universitat-duisburg-essen-fakultat-fur-abteilung-maschinenbau-institut-fur-produkt-engineering-transportsysteme-und-logistik--margins",
-      "checkId": "margins",
-      "sourceId": "de-leitfaden-abschlussarbeiten-20200301",
-      "snapshot": "data/sources/svijet-de/de-leitfaden-abschlussarbeiten-20200301.txt",
-      "quote": "Die Seitenränder sollen drei cm auf der linken, zwei cm an der rechten Seite und jeweils zwei cm am oberen und unteren Seitenrand betragen.",
-      "problems": [
-        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2, 3)"
-      ]
-    },
-    {
-      "profileId": "de-universitat-duisburg-essen-fakultat-fur-abteilung-maschinenbau-transportsysteme-und-logistik",
-      "ruleId": "de-universitat-duisburg-essen-fakultat-fur-abteilung-maschinenbau-transportsysteme-und-logistik--margins",
-      "checkId": "margins",
-      "sourceId": "de-leitfaden-zur-erstellung-ma",
-      "snapshot": "data/sources/svijet-de/de-leitfaden-zur-erstellung-ma.txt",
-      "quote": "Die Seitenränder sollen drei cm auf der linken, zwei cm an der rechten Seite und jeweils zwei cm am oberen und unteren Seitenrand betragen.",
-      "problems": [
-        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2, 3)"
-      ]
-    },
-    {
-      "profileId": "de-universitat-stuttgart-sve-doktorski",
-      "ruleId": "de-universitat-stuttgart-sve-doktorski--font-size",
-      "checkId": "font-size",
-      "sourceId": "de-promotionsordnung-22-02-2016-mit-merkblatt",
-      "snapshot": "data/sources/svijet-de/de-promotionsordnung-22-02-2016-mit-merkblatt.txt",
-      "quote": "Die Schriftgröße für den laufenden Text soll 12-14 Punkte betragen.",
-      "problems": [
-        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 13)"
-      ]
-    },
-    {
-      "profileId": "de-universitat-stuttgart-gsame-doktorski",
-      "ruleId": "de-universitat-stuttgart-gsame-doktorski--font-size",
-      "checkId": "font-size",
-      "sourceId": "de-promotionsordnung-22-02-2016-mit-merkblatt",
-      "snapshot": "data/sources/svijet-de/de-promotionsordnung-22-02-2016-mit-merkblatt.txt",
-      "quote": "Die Schriftgröße für den laufenden Text soll 12-14 Punkte betragen.",
-      "problems": [
-        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 13)"
-      ]
-    },
-    {
-      "profileId": "de-universitat-stuttgart-informatik-doktorski",
-      "ruleId": "de-universitat-stuttgart-informatik-doktorski--font-size",
-      "checkId": "font-size",
-      "sourceId": "de-promotionsordnung-22-02-2016-mit-merkblatt",
-      "snapshot": "data/sources/svijet-de/de-promotionsordnung-22-02-2016-mit-merkblatt.txt",
-      "quote": "Die Schriftgröße für den laufenden Text soll 12-14 Punkte betragen.",
-      "problems": [
-        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 13)"
-      ]
-    },
-    {
-      "profileId": "de-universitat-stuttgart-fakultat-2-bau-und-doktorski",
-      "ruleId": "de-universitat-stuttgart-fakultat-2-bau-und-doktorski--font-size",
-      "checkId": "font-size",
-      "sourceId": "de-promotionsordnung-22-02-2016-mit-merkblatt",
-      "snapshot": "data/sources/svijet-de/de-promotionsordnung-22-02-2016-mit-merkblatt.txt",
-      "quote": "Die Schriftgröße für den laufenden Text soll 12-14 Punkte betragen.",
-      "problems": [
-        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 13)"
-      ]
-    },
-    {
-      "profileId": "es-conservatorio-superior-de-musica-de-cordoba-sve-zavrsni",
-      "ruleId": "es-conservatorio-superior-de-musica-de-cordoba-sve-zavrsni--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "es-guia-tfg-25-26",
-      "snapshot": "data/sources/svijet-es/es-guia-tfg-25-26.txt",
-      "quote": "Interlineado: 1 ́5",
-      "problems": [
-        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
-      ]
-    },
-    {
-      "profileId": "es-conservatorio-superior-de-musica-de-cordoba-sve-zavrsni",
-      "ruleId": "es-conservatorio-superior-de-musica-de-cordoba-sve-zavrsni--margins",
-      "checkId": "margins",
-      "sourceId": "es-guia-tfg-25-26",
-      "snapshot": "data/sources/svijet-es/es-guia-tfg-25-26.txt",
-      "quote": "Márgenes: 2’50 cm (superior, inferior, izquierda y derecha)",
-      "problems": [
-        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2,5, 2.5)"
-      ]
-    },
-    {
-      "profileId": "es-universidad-del-atlantico-medio-sve-area-de-comunicacion",
-      "ruleId": "es-universidad-del-atlantico-medio-sve-area-de-comunicacion--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "es-descargardocumentoweb",
-      "snapshot": "data/sources/svijet-es/es-descargardocumentoweb.txt",
-      "quote": "Interlineado: espacio sencillo en el cuerpo del párrafo",
-      "problems": [
-        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
-      ]
-    },
-    {
-      "profileId": "es-universidad-de-jaen-facultad-de-ciencias-sociales-y-zavrsni",
-      "ruleId": "es-universidad-de-jaen-facultad-de-ciencias-sociales-y-zavrsni--margins",
-      "checkId": "margins",
-      "sourceId": "es-normas-de-estilo-y-defensa-tfg-25-26",
-      "snapshot": "data/sources/svijet-es/es-normas-de-estilo-y-defensa-tfg-25-26.txt",
-      "quote": "Márgenes de 2’5 ctms.",
-      "problems": [
-        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2,5, 2.5)"
-      ]
-    },
-    {
-      "profileId": "es-universidad-de-zaragoza-fccsyd-grado-en-odontologia",
-      "ruleId": "es-universidad-de-zaragoza-fccsyd-grado-en-odontologia--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "es-normativa-tfg-grado-odontologia-v2",
-      "snapshot": "data/sources/svijet-es/es-normativa-tfg-grado-odontologia-v2.txt",
-      "quote": "márgenes de 2 ́5 cm, interlineado de 1 ́5, tipo de letra Arial 11 o equivalente.",
-      "problems": [
-        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
-      ]
-    },
-    {
-      "profileId": "es-universidad-de-zaragoza-fccsyd-grado-en-odontologia",
-      "ruleId": "es-universidad-de-zaragoza-fccsyd-grado-en-odontologia--margins",
-      "checkId": "margins",
-      "sourceId": "es-normativa-tfg-grado-odontologia-v2",
-      "snapshot": "data/sources/svijet-es/es-normativa-tfg-grado-odontologia-v2.txt",
-      "quote": "márgenes de 2 ́5 cm, interlineado de 1 ́5, tipo de letra Arial 11 o equivalente.",
-      "problems": [
-        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2,5, 2.5)"
-      ]
-    },
-    {
-      "profileId": "es-universidad-a-distancia-de-madrid-sve-grado-en-administracion-y-direccion-de-empresas",
-      "ruleId": "es-universidad-a-distancia-de-madrid-sve-grado-en-administracion-y-direccion-de-empresas--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "es-instrucciones-tfg-ade",
-      "snapshot": "data/sources/svijet-es/es-instrucciones-tfg-ade.txt",
-      "quote": "a un espacio y medio, con márgenes superiores, inferiores y laterales de 2,5 cm",
-      "problems": [
-        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
-      ]
-    },
-    {
-      "profileId": "es-universidad-nacional-de-educacion-a-distancia-escuela-zavrsni",
-      "ruleId": "es-universidad-nacional-de-educacion-a-distancia-escuela-zavrsni--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "es-25-normativa-tfg-etsiinformatica",
-      "snapshot": "data/sources/svijet-es/es-25-normativa-tfg-etsiinformatica.txt",
-      "quote": "El texto deberá tener un tamaño de 12 puntos con un interlineado de espacio y medio.",
-      "problems": [
-        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
-      ]
-    },
-    {
-      "profileId": "es-universidad-de-leon-facultad-de-filosofia-y-letras-grado-en-informacion-y-documentacion",
-      "ruleId": "es-universidad-de-leon-facultad-de-filosofia-y-letras-grado-en-informacion-y-documentacion--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "es-normativa-tfg-informacion-y-documentacion-2026",
-      "snapshot": "data/sources/svijet-es/es-normativa-tfg-informacion-y-documentacion-2026.txt",
-      "quote": "Espacio interlineal sencillo.",
-      "problems": [
-        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
-      ]
-    },
-    {
-      "profileId": "es-universidad-de-leon-facultad-de-filosofia-y-letras-grado-en-lengua-espanola-y-su-literatura",
-      "ruleId": "es-universidad-de-leon-facultad-de-filosofia-y-letras-grado-en-lengua-espanola-y-su-literatura--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "es-reglamento-tfg-lengua-y-literatura-2024-25",
-      "snapshot": "data/sources/svijet-es/es-reglamento-tfg-lengua-y-literatura-2024-25.txt",
-      "quote": "páginas escritas a espacio y medio de interlineado",
-      "problems": [
-        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
-      ]
-    },
-    {
-      "profileId": "es-universidad-de-leon-facultad-de-ciencias-del-trabajo-zavrsni",
-      "ruleId": "es-universidad-de-leon-facultad-de-ciencias-del-trabajo-zavrsni--margins",
-      "checkId": "margins",
-      "sourceId": "es-reglamento-tfg-facultad-ciencias-del-trabajo",
-      "snapshot": "data/sources/svijet-es/es-reglamento-tfg-facultad-ciencias-del-trabajo.txt",
-      "quote": "Márgenes izquierdo y derecho, 3 cm • Márgenes superior e inferior, 2’5 cm",
-      "problems": [
-        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2,5, 2.5)"
-      ]
-    },
-    {
-      "profileId": "es-universidad-pablo-de-olavide-facultad-de-ciencias-zavrsni",
-      "ruleId": "es-universidad-pablo-de-olavide-facultad-de-ciencias-zavrsni--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "es-normas-de-estilo-de-elaboracion-y-presentacion-de-los-tfg-fc",
-      "snapshot": "data/sources/svijet-es/es-normas-de-estilo-de-elaboracion-y-presentacion-de-los-tfg-fc.txt",
-      "quote": "Espaciado interlineal: sencillo.",
-      "problems": [
-        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
-      ]
-    },
-    {
-      "profileId": "es-universidade-de-santiago-de-compostela-sve-master-en-gestion-del-patrimonio-artistico-y-arquitectonico-museos-y-mercado-del-arte",
-      "ruleId": "es-universidade-de-santiago-de-compostela-sve-master-en-gestion-del-patrimonio-artistico-y-arquitectonico-museos-y-mercado-del-arte--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "es-rgltfm-definitivo",
-      "snapshot": "data/sources/svijet-es/es-rgltfm-definitivo.txt",
-      "quote": "Interlineado: 1'5 li.",
-      "problems": [
-        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
-      ]
-    },
-    {
-      "profileId": "es-universidade-de-santiago-de-compostela-sve-master-en-gestion-del-patrimonio-artistico-y-arquitectonico-museos-y-mercado-del-arte",
-      "ruleId": "es-universidade-de-santiago-de-compostela-sve-master-en-gestion-del-patrimonio-artistico-y-arquitectonico-museos-y-mercado-del-arte--margins",
-      "checkId": "margins",
-      "sourceId": "es-rgltfm-definitivo",
-      "snapshot": "data/sources/svijet-es/es-rgltfm-definitivo.txt",
-      "quote": "Márgenes: Superior e inferior 3'5 cm., derecha y izquierda: 3 cm.",
-      "problems": [
-        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 3,5, 3.5)"
-      ]
-    },
-    {
-      "profileId": "es-universidade-de-santiago-de-compostela-usc-facultade-de-xeografia-e-historia",
-      "ruleId": "es-universidade-de-santiago-de-compostela-usc-facultade-de-xeografia-e-historia--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "es-guia-breve-para-a-elaboracion-dos-traballos-de-fin-de-grao-0",
-      "snapshot": "data/sources/svijet-es/es-guia-breve-para-a-elaboracion-dos-traballos-de-fin-de-grao-0.txt",
-      "quote": "Tamaño de fonte: 12 pt 3. Interlineado: 1’5 li.",
-      "problems": [
-        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
-      ]
-    },
-    {
-      "profileId": "es-universidade-de-santiago-de-compostela-usc-facultade-de-xeografia-e-historia",
-      "ruleId": "es-universidade-de-santiago-de-compostela-usc-facultade-de-xeografia-e-historia--margins",
-      "checkId": "margins",
-      "sourceId": "es-guia-breve-para-a-elaboracion-dos-traballos-de-fin-de-grao-0",
-      "snapshot": "data/sources/svijet-es/es-guia-breve-para-a-elaboracion-dos-traballos-de-fin-de-grao-0.txt",
-      "quote": "Marxes: Superior e inferior 3’5 cm., derecha e izquierda: 3 cm.",
-      "problems": [
-        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 3,5, 3.5)"
-      ]
-    },
-    {
-      "profileId": "es-universidade-de-santiago-de-compostela-usc-master-de-atencion-sanitaria-xestion-e-coidados",
-      "ruleId": "es-universidade-de-santiago-de-compostela-usc-master-de-atencion-sanitaria-xestion-e-coidados--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "es-caracteristicas-de-tfm-criterios-de-avaliacion",
-      "snapshot": "data/sources/svijet-es/es-caracteristicas-de-tfm-criterios-de-avaliacion.txt",
-      "quote": "O interlineado será de espacio e medio.",
-      "problems": [
-        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
-      ]
-    },
-    {
-      "profileId": "es-universidade-de-santiago-de-compostela-facultade-cf7527-grao-en-medicina-e-grao-en-odontoloxia",
-      "ruleId": "es-universidade-de-santiago-de-compostela-facultade-cf7527-grao-en-medicina-e-grao-en-odontoloxia--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "es-guia-do-tfg-do-grao-en-medicina-e-do-grao-en-odontoloxia-pdf",
-      "snapshot": "data/sources/svijet-es/es-guia-do-tfg-do-grao-en-medicina-e-do-grao-en-odontoloxia-pdf.txt",
-      "quote": "Entreliñado sinxelo.",
-      "problems": [
-        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
-      ]
-    },
-    {
-      "profileId": "es-universidad-de-las-illes-balears-sve-facultat-d-economia-i-empresa",
-      "ruleId": "es-universidad-de-las-illes-balears-sve-facultat-d-economia-i-empresa--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "es-norm-tfgs-fee-2025-07-14-pdf",
-      "snapshot": "data/sources/svijet-es/es-norm-tfgs-fee-2025-07-14-pdf.txt",
-      "quote": "Paràgraf: espaiat o interlineat senzill.",
-      "problems": [
-        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
-      ]
-    },
-    {
-      "profileId": "es-universidad-de-cadiz-cctrabajo-master-en-mediacion",
-      "ruleId": "es-universidad-de-cadiz-cctrabajo-master-en-mediacion--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "es-orientaciones-generales-realizacion-tfm",
-      "snapshot": "data/sources/svijet-es/es-orientaciones-generales-realizacion-tfm.txt",
-      "quote": "Debe haber un interlineado de 1'5",
-      "problems": [
-        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
-      ]
-    },
-    {
-      "profileId": "es-universidad-de-cadiz-derecho-zavrsni",
-      "ruleId": "es-universidad-de-cadiz-derecho-zavrsni--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "es-guia-trabajo-fin-de-grado-2018",
-      "snapshot": "data/sources/svijet-es/es-guia-trabajo-fin-de-grado-2018.txt",
-      "quote": "e interlineado de espacio y medio",
-      "problems": [
-        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
-      ]
-    },
-    {
-      "profileId": "es-universidad-de-granada-fcd-grado-en-comunicacion-audiovisual",
-      "ruleId": "es-universidad-de-granada-fcd-grado-en-comunicacion-audiovisual--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "es-normativaelaboracionpresentaciontfg-v2",
-      "snapshot": "data/sources/svijet-es/es-normativaelaboracionpresentaciontfg-v2.txt",
-      "quote": "a espacio y medio, tipo de letra Times New Roman tamaño 12 (10 para las notas a pie de página) y con márgenes globales de 2’5 cm.",
-      "problems": [
-        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
-      ]
-    },
-    {
-      "profileId": "es-universidad-de-granada-fcd-grado-en-comunicacion-audiovisual",
-      "ruleId": "es-universidad-de-granada-fcd-grado-en-comunicacion-audiovisual--margins",
-      "checkId": "margins",
-      "sourceId": "es-normativaelaboracionpresentaciontfg-v2",
-      "snapshot": "data/sources/svijet-es/es-normativaelaboracionpresentaciontfg-v2.txt",
-      "quote": "a espacio y medio, tipo de letra Times New Roman tamaño 12 (10 para las notas a pie de página) y con márgenes globales de 2’5 cm.",
-      "problems": [
-        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2,5, 2.5)"
-      ]
-    },
-    {
-      "profileId": "es-universidad-de-alcala-sve-master-universitario-en-ciencias-y-tecnologias-analiticas-y-bioanaliticas",
-      "ruleId": "es-universidad-de-alcala-sve-master-universitario-en-ciencias-y-tecnologias-analiticas-y-bioanaliticas--font-size",
-      "checkId": "font-size",
-      "sourceId": "es-reglamento-tfm-aprobado-cca-mu-ciencias-y-tecnologias-analit",
-      "snapshot": "data/sources/svijet-es/es-reglamento-tfm-aprobado-cca-mu-ciencias-y-tecnologias-analit.txt",
-      "quote": "escritas a un espacio y medio en letra Times New Roman de doce puntos",
-      "problems": [
-        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 12)"
-      ]
-    },
-    {
-      "profileId": "es-universidad-de-alcala-sve-master-universitario-en-ciencias-y-tecnologias-analiticas-y-bioanaliticas",
-      "ruleId": "es-universidad-de-alcala-sve-master-universitario-en-ciencias-y-tecnologias-analiticas-y-bioanaliticas--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "es-reglamento-tfm-aprobado-cca-mu-ciencias-y-tecnologias-analit",
-      "snapshot": "data/sources/svijet-es/es-reglamento-tfm-aprobado-cca-mu-ciencias-y-tecnologias-analit.txt",
-      "quote": "escritas a un espacio y medio en letra Times New Roman de doce puntos",
-      "problems": [
-        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
-      ]
-    },
-    {
-      "profileId": "es-escuela-universitaria-de-magisterio-fray-luis-de-leon-grado-en-educacion-primaria",
-      "ruleId": "es-escuela-universitaria-de-magisterio-fray-luis-de-leon-grado-en-educacion-primaria--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "es-guias-docentes",
-      "snapshot": "data/sources/svijet-es/es-guias-docentes.txt",
-      "quote": "Interlineado: Espacio y medio",
-      "problems": [
-        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
-      ]
-    },
-    {
-      "profileId": "es-escuela-universitaria-de-magisterio-fray-luis-de-leon-grado-en-maestro-en-educacion-infantil",
-      "ruleId": "es-escuela-universitaria-de-magisterio-fray-luis-de-leon-grado-en-maestro-en-educacion-infantil--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "es-guias-docentes-502a22",
-      "snapshot": "data/sources/svijet-es/es-guias-docentes-502a22.txt",
-      "quote": "Interlineado: Espacio y medio",
-      "problems": [
-        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
-      ]
-    },
-    {
-      "profileId": "es-universidad-de-vigo-teleco-zavrsni",
-      "ruleId": "es-universidad-de-vigo-teleco-zavrsni--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "es-estudosgett-tfg-normativa",
-      "snapshot": "data/sources/svijet-es/es-estudosgett-tfg-normativa.txt",
-      "quote": "Os párrafos de texto terán interlineado sinxelo",
-      "problems": [
-        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
-      ]
-    },
-    {
-      "profileId": "es-universidad-de-vigo-teleco-mestrado-en-enxenaria-de-telecomunicacion",
-      "ruleId": "es-universidad-de-vigo-teleco-mestrado-en-enxenaria-de-telecomunicacion--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "es-estudosmet-tfmnormativa",
-      "snapshot": "data/sources/svijet-es/es-estudosmet-tfmnormativa.txt",
-      "quote": "Os parágrafos de texto terán entreliñado sinxelo",
-      "problems": [
-        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
-      ]
-    },
-    {
-      "profileId": "es-universidad-de-vigo-webfdxp-master-universitario-en-direccion-publica-y-liderazgo-institucional",
-      "ruleId": "es-universidad-de-vigo-webfdxp-master-universitario-en-direccion-publica-y-liderazgo-institucional--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "es-reglamento-tfm-master-universitario-en-direccion-publica-y-l",
-      "snapshot": "data/sources/svijet-es/es-reglamento-tfm-master-universitario-en-direccion-publica-y-l.txt",
-      "quote": "Tipografía e interlineado: Arial o Times New Roman, tamaño 12, espacio y medio.",
-      "problems": [
-        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
-      ]
-    },
-    {
-      "profileId": "fr-universite-de-reims-champagne-ardenne-ufr-de-pharmacie-diplomski",
-      "ruleId": "fr-universite-de-reims-champagne-ardenne-ufr-de-pharmacie-diplomski--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "fr-guide-des-theses-2025-2026",
-      "snapshot": "data/sources/svijet-fr/fr-guide-des-theses-2025-2026.txt",
-      "quote": "Le texte imprimé doit être présentée en interligne un et demi",
-      "problems": [
-        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
-      ]
-    },
-    {
-      "profileId": "in-cmr-university-sve-doktorski",
-      "ruleId": "in-cmr-university-sve-doktorski--margins",
-      "checkId": "margins",
-      "sourceId": "in-thesis-format",
-      "snapshot": "data/sources/svijet-in/in-thesis-format.txt",
-      "quote": "Top Edge: 1 inch (25 mm) Left Side: 1 1⁄2 inch (38 mm) Bottom Edge: 1 inch (25 mm) Right Side: 1 inch (25 mm)",
-      "problems": [
-        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 3,81, 3.81)"
-      ]
-    },
-    {
       "profileId": "in-maims-sve-ballb",
       "ruleId": "in-maims-sve-ballb--margins",
       "checkId": "margins",
@@ -1134,28 +716,6 @@
       "quote": "Margin from the left should be 1.5 inches, with top, bottom and right handmargin at I inch",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2,54, 2.54)"
-      ]
-    },
-    {
-      "profileId": "in-s-v-university-sve-doktorski",
-      "ruleId": "in-s-v-university-sve-doktorski--margins",
-      "checkId": "margins",
-      "sourceId": "in-ph-d-regulations",
-      "snapshot": "data/sources/svijet-in/in-ph-d-regulations.txt",
-      "quote": "The lay-out should provide 11⁄2 inch on the left side, 1 inch on top and bottom1 inch on the right side",
-      "problems": [
-        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 3,81, 3.81)"
-      ]
-    },
-    {
-      "profileId": "it-accademia-albertina-delle-belle-arti-sve-corso-di-diploma-in-conservazione-e-valorizzazione-del-patrimonio-artistico-contemporaneo",
-      "ruleId": "it-accademia-albertina-delle-belle-arti-sve-corso-di-diploma-in-conservazione-e-valorizzazione-del-patrimonio-artistico-contemporaneo--font-size",
-      "checkId": "font-size",
-      "sourceId": "it-regolamento-tesi",
-      "snapshot": "data/sources/svijet-it/it-regolamento-tesi.txt",
-      "quote": "Times, Times New Roman, in corpo da 10 a 12",
-      "problems": [
-        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 11)"
       ]
     },
     {
@@ -1178,28 +738,6 @@
       "quote": "appendici eventuali è di 12/14 pt",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 13)"
-      ]
-    },
-    {
-      "profileId": "it-universita-degli-studi-della-tuscia-dipartimento-9086a0-modello-dike",
-      "ruleId": "it-universita-degli-studi-della-tuscia-dipartimento-9086a0-modello-dike--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "it-modello-per-la-stesura-tesi-dike",
-      "snapshot": "data/sources/svijet-it/it-modello-per-la-stesura-tesi-dike.txt",
-      "quote": "c) interlinea: doppia",
-      "problems": [
-        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2)"
-      ]
-    },
-    {
-      "profileId": "it-pontificia-facolta-teologica-di-sicilia-sve-diplomski",
-      "ruleId": "it-pontificia-facolta-teologica-di-sicilia-sve-diplomski--margins",
-      "checkId": "margins",
-      "sourceId": "it-regolamento-fatesi-in-fase-di-aggiornamento",
-      "snapshot": "data/sources/svijet-it/it-regolamento-fatesi-in-fase-di-aggiornamento.txt",
-      "quote": "con un margine di tre cm. per ogni lato, che utilizza il font Times New Roman di 12 pt con interlinea 1,5",
-      "problems": [
-        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 3)"
       ]
     },
     {
@@ -1262,7 +800,7 @@
       "ruleId": "uaos-kmm-seminarski--citation-style",
       "checkId": "citation-style",
       "sourceId": "uaos-kmm-upute-studentski-radovi-2019",
-      "snapshot": "data/sources/uaos/uaos-kmm-upute-studentski-radovi-2019.docx",
+      "snapshot": "data/sources/uaos/uaos-kmm-upute-studentski-radovi-2019.txt",
       "quote": "Kao preporučeni se način navođenja preporuča harvardski sustav.",
       "problems": [
         "kvalifikator u citatu bodovanog pravila: 'preporuca'"
@@ -1273,7 +811,7 @@
       "ruleId": "unin-doktorski--font",
       "checkId": "font",
       "sourceId": "unin-upute-doktorski-obrazac12",
-      "snapshot": "data/sources/unin/unin-upute-doktorski-obrazac12.docx",
+      "snapshot": "data/sources/unin/unin-upute-doktorski-obrazac12.txt",
       "quote": "Font (tip pisma): obavezna potpora svih hrvatskih znakova – Times New Roman",
       "problems": [
         "citat odsjecen, recenica se nastavlja: Veličina pisma: 12 tipografskih točaka Prored: 1,5 redak Lijeva i desna margina: 2,5 cm Gornja i donja margina"
@@ -1284,7 +822,7 @@
       "ruleId": "unin-doktorski--font-size",
       "checkId": "font-size",
       "sourceId": "unin-upute-doktorski-obrazac12",
-      "snapshot": "data/sources/unin/unin-upute-doktorski-obrazac12.docx",
+      "snapshot": "data/sources/unin/unin-upute-doktorski-obrazac12.txt",
       "quote": "Veličina pisma: 12 tipografskih točaka",
       "problems": [
         "citat odsjecen, recenica se nastavlja: Prored: 1,5 redak Lijeva i desna margina: 2,5 cm Gornja i donja margina: 2,5 cm Rubovi korica (margine): Font "
@@ -1295,7 +833,7 @@
       "ruleId": "unin-doktorski--margins",
       "checkId": "margins",
       "sourceId": "unin-upute-doktorski-obrazac12",
-      "snapshot": "data/sources/unin/unin-upute-doktorski-obrazac12.docx",
+      "snapshot": "data/sources/unin/unin-upute-doktorski-obrazac12.txt",
       "quote": "Lijeva i desna margina: 2,5 cm Gornja i donja margina: 2,5 cm",
       "problems": [
         "citat odsjecen, recenica se nastavlja: Rubovi korica (margine): Font (tip pisma): obavezna potpora svih hrvatskih znakova – Arial Veličina pisma: 16 "
@@ -1306,7 +844,7 @@
       "ruleId": "unizd-zdravstvo-diplomski--abstract-length",
       "checkId": "abstract-length",
       "sourceId": "unizd-zdravstvo-pravilnik-2022-diplomski",
-      "snapshot": "data/sources/unizd/unizd-zdravstvo-pravilnik-diplomski-2022.pdf",
+      "snapshot": "data/sources/unizd/unizd-zdravstvo-pravilnik-diplomski-2022.txt",
       "quote": "Sažetak- najviše 250 riječi na hrvatskom i engleskom jeziku.",
       "problems": [
         "kvalifikator u citatu bodovanog pravila: 'najvise'"
@@ -1317,7 +855,7 @@
       "ruleId": "unizd-zdravstvo-zavrsni--abstract-length",
       "checkId": "abstract-length",
       "sourceId": "unizd-zdravstvo-pravilnik-2022",
-      "snapshot": "data/sources/unizd/unizd-zdravstvo-pravilnik-zavrsni-2022.pdf",
+      "snapshot": "data/sources/unizd/unizd-zdravstvo-pravilnik-zavrsni-2022.txt",
       "quote": "Sažetak- najviše 250 riječi na hrvatskom i engleskom jeziku.",
       "problems": [
         "kvalifikator u citatu bodovanog pravila: 'najvise'"
@@ -1328,7 +866,7 @@
       "ruleId": "veleri-diplomski--abstract-length",
       "checkId": "abstract-length",
       "sourceId": "veleri-upute-formalni-izgled",
-      "snapshot": "data/sources/veleri/veleri.pdf",
+      "snapshot": "data/sources/veleri/veleri.txt",
       "quote": "Sažetak se piše u jednom odlomku i obuhvaća najviše 200 riječi.",
       "problems": [
         "kvalifikator u citatu bodovanog pravila: 'najvise'"
@@ -1339,7 +877,7 @@
       "ruleId": "veleri-zavrsni--abstract-length",
       "checkId": "abstract-length",
       "sourceId": "veleri-upute-formalni-izgled",
-      "snapshot": "data/sources/veleri/veleri.pdf",
+      "snapshot": "data/sources/veleri/veleri.txt",
       "quote": "Sažetak se piše u jednom odlomku i obuhvaća najviše 200 riječi.",
       "problems": [
         "kvalifikator u citatu bodovanog pravila: 'najvise'"
@@ -1350,7 +888,7 @@
       "ruleId": "vnt-seminarski--font-size",
       "checkId": "font-size",
       "sourceId": "vnt-upute-seminarski-2012",
-      "snapshot": "data/sources/vnt/vnt-upute-seminarski-2012.pdf",
+      "snapshot": "data/sources/vnt/vnt-upute-seminarski-2012.txt",
       "quote": "Preporučuje se veličina slova 12, font Times New Roman, prored 1,5 te poravnanje uz oba ruba stranice.",
       "problems": [
         "kvalifikator u citatu bodovanog pravila: 'preporucuje'"
@@ -1361,7 +899,7 @@
       "ruleId": "vub-sestrinstvo-diplomski-seminarski--abstract-length",
       "checkId": "abstract-length",
       "sourceId": "vub-sestrinstvo-diplomski-upute-seminarski-2024",
-      "snapshot": "data/sources/vub/vub-upute-seminarski-diplomski-sestrinstvo-2024.doc",
+      "snapshot": "data/sources/vub/vub-upute-seminarski-diplomski-sestrinstvo-2024.txt",
       "quote": "Sažetak nije Zaključak i ne smije biti predug (od 100 do najviše 300 riječi).",
       "problems": [
         "kvalifikator u citatu bodovanog pravila: 'najvise'"
@@ -1372,7 +910,7 @@
       "ruleId": "vub-sestrinstvo-seminarski--abstract-length",
       "checkId": "abstract-length",
       "sourceId": "vub-sestrinstvo-upute-seminarski-2022",
-      "snapshot": "data/sources/vub/vub-upute-seminarski-2022.doc",
+      "snapshot": "data/sources/vub/vub-upute-seminarski-2022.txt",
       "quote": "Sažetak nije Zaključak i ne smije biti predug (od 100 do najviše 300 riječi).",
       "problems": [
         "kvalifikator u citatu bodovanog pravila: 'najvise'"
@@ -1383,7 +921,7 @@
       "ruleId": "vub-zavrsni-sestrinstvo--abstract-length",
       "checkId": "abstract-length",
       "sourceId": "vub-sestrinstvo-upute-zavrsni",
-      "snapshot": "data/sources/vub/vub-sestrinstvo-upute-zavrsni.doc",
+      "snapshot": "data/sources/vub/vub-sestrinstvo-upute-zavrsni.txt",
       "quote": "Sažetak nije Zaključak i ne smije biti predug (od 100 do najviše 300 riječi).",
       "problems": [
         "kvalifikator u citatu bodovanog pravila: 'najvise'"
@@ -1405,7 +943,7 @@
       "ruleId": "vuka-poslovni-specijalisticki--font-size",
       "checkId": "font-size",
       "sourceId": "vuka-poslovni-upute",
-      "snapshot": "data/sources/vuka/vuka-poslovni-upute.pdf",
+      "snapshot": "data/sources/vuka/vuka-poslovni-upute.txt",
       "quote": "odabrati veličinu slova teksta 12 (Arial ili Times New Roman)",
       "problems": [
         "citat odsjecen, recenica se nastavlja:  za bilješke (“fusnote“ ) odabrati veličinu slova 10,  za naslove glava 16 bold te ih je potrebno pisati šta"
@@ -1438,7 +976,7 @@
       "ruleId": "vuv-seminarski--margins",
       "checkId": "margins",
       "sourceId": "vuv-upute-seminarski-2025",
-      "snapshot": "data/sources/vuv/vuv-upute-seminarski-2025.pdf",
+      "snapshot": "data/sources/vuv/vuv-upute-seminarski-2025.txt",
       "quote": "margine: - 2,5 cm s gornje i donje strane - 2 cm s desne i 3 cm s lijeve strane",
       "problems": [
         "citat odsjecen, recenica se nastavlja: • prored: - 1,5 u glavnom dijelu teksta - 1 u pozivnim bilješkama (fusnotama) • vrsta slova: Times New Roman •"
@@ -1449,7 +987,7 @@
       "ruleId": "vuv-seminarski--font-size",
       "checkId": "font-size",
       "sourceId": "vuv-upute-seminarski-2025",
-      "snapshot": "data/sources/vuv/vuv-upute-seminarski-2025.pdf",
+      "snapshot": "data/sources/vuv/vuv-upute-seminarski-2025.txt",
       "quote": "font 12 u tekstu",
       "problems": [
         "citat odsjecen, recenica se nastavlja: - font 10 u fusnotama (pozivnim bilješkama) - font 10 u endnotama (krajnjim bilješkama) • poravnanje reda (mar"
@@ -1460,7 +998,7 @@
       "ruleId": "vuv-seminarski--footnote-size",
       "checkId": "footnote-size",
       "sourceId": "vuv-upute-seminarski-2025",
-      "snapshot": "data/sources/vuv/vuv-upute-seminarski-2025.pdf",
+      "snapshot": "data/sources/vuv/vuv-upute-seminarski-2025.txt",
       "quote": "font 10 u fusnotama (pozivnim bilješkama)",
       "problems": [
         "citat odsjecen, recenica se nastavlja: - font 10 u endnotama (krajnjim bilješkama) • poravnanje reda (margine): obostrano • uvlaka odlomka: 10 mm • r"
@@ -1471,7 +1009,7 @@
       "ruleId": "vuv-seminarski--page-numbers",
       "checkId": "page-numbers",
       "sourceId": "vuv-upute-seminarski-2025",
-      "snapshot": "data/sources/vuv/vuv-upute-seminarski-2025.pdf",
+      "snapshot": "data/sources/vuv/vuv-upute-seminarski-2025.txt",
       "quote": "numeracija stranica: na desnoj strani podnožja stranice",
       "problems": [
         "citat odsjecen, recenica se nastavlja: (u istom tipu i veličini slova) • numeracija se ne stavlja: - na naslovnu stranicu - na stranicu sa sadržajem "

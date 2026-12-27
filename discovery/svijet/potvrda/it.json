@@ -5839,6 +5839,71 @@
    "dokumenti": [
     "https://apps.uniroma3.it/public/dottorati/pdf/88ad0ba2-0fe1-42c5-b6b8-b43bedb22469.pdf"
    ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-lecce-scienzeumanesociali",
+   "unos": "it-universita-degli-studi-di-lecce-scienzeumanesociali-3",
+   "ustanova": "Università degli Studi di Lecce",
+   "jedinica": "Dipartimento di Scienze Umane e Sociali - Università del Salento",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Formato carattere: Times New Roman 12, interlinea 1,5"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Times New Roman 12, interlinea 1,5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "interlinea 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 4,
+      "dolje": 4,
+      "lijevo": 4,
+      "desno": 4
+     },
+     "citat": "margine superiore 4 cm; margine inferiore 4 cm; margine sinistro 4 cm; margine destro 4 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.scienzeumanesociali.unisalento.it/documents/1356337/18269509/RegolamentoProvaFinale_2022+%281%29.pdf/fd9fe1ce-c01a-87ae-2c4b-ffec2585a662"
+   ]
+  },
+  {
+   "id": "it-conservatorio-di-musica-san-pietro-a-majella-sve",
+   "unos": "it-conservatorio-di-musica-san-pietro-a-majella-sve-1",
+   "ustanova": "Conservatorio di Musica San Pietro a Majella",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Scuola di composizione, prova finale (tesi)"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 14,
+     "citat": "carattere new roman, corpo 14"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "interlinea 1 e 1⁄2"
+    }
+   },
+   "napomena": "Font piše kao 'new roman'; margine samo desno 3 i lijevo 4.",
+   "dokumenti": [
+    "https://www.sanpietroamajella.it/richiesta-tesi/"
+   ]
   }
  ]
 }

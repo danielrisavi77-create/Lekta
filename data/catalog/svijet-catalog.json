@@ -94165,7 +94165,7 @@
         "programs": [
           "Opći profil fakulteta"
         ],
-        "status": "research"
+        "status": "generic"
       },
       {
         "id": "de-ruprecht-karls-universitat-heidelberg-verkult",
@@ -120626,7 +120626,7 @@
         "programs": [
           "Opći profil fakulteta"
         ],
-        "status": "research"
+        "status": "generic"
       }
     ]
   },

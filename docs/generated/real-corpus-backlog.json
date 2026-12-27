@@ -1,7 +1,7 @@
 {
   "generatedFrom": "docs/generated/faculty-matrix.json",
-  "totalProfiles": 2191,
-  "profilesWithoutSample": 2186,
+  "totalProfiles": 2194,
+  "profilesWithoutSample": 2189,
   "entries": [
     {
       "profileId": "adu-snimanje-diplomski",
@@ -4834,6 +4834,12 @@
       "offeredOptionCount": 0
     },
     {
+      "profileId": "de-ruprecht-karls-universitat-heidelberg-theologie-seminarski",
+      "unitId": "de-ruprecht-karls-universitat-heidelberg-theologie",
+      "facultyLabel": "de-ruprecht-karls-universitat-heidelberg-theologie",
+      "offeredOptionCount": 0
+    },
+    {
       "profileId": "de-technische-hochschule-brandenburg-informatik-diplomski",
       "unitId": "de-technische-hochschule-brandenburg-informatik",
       "facultyLabel": "de-technische-hochschule-brandenburg-informatik",
@@ -7747,6 +7753,18 @@
       "profileId": "it-conservatorio-di-musica-nino-rota-sve-zavrsni",
       "unitId": "it-conservatorio-di-musica-nino-rota-sve",
       "facultyLabel": "it-conservatorio-di-musica-nino-rota-sve",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-diplomski",
+      "unitId": "it-conservatorio-di-musica-umberto-giordano-sve",
+      "facultyLabel": "it-conservatorio-di-musica-umberto-giordano-sve",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-zavrsni",
+      "unitId": "it-conservatorio-di-musica-umberto-giordano-sve",
+      "facultyLabel": "it-conservatorio-di-musica-umberto-giordano-sve",
       "offeredOptionCount": 0
     },
     {

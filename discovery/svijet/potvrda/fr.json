@@ -2075,6 +2075,37 @@
    "dokumenti": [
     "https://lettres-modernes-cinema-occitan.univ-tlse2.fr/medias/fichier/consignes-de-mise-en-forme-du-memoire-de-master-version-mise-a-jour-30-08-2022_1661936143777-pdf?ID_FICHE=155502&INLINE=FALSE"
    ]
+  },
+  {
+   "id": "fr-universite-de-strasbourg-sve",
+   "unos": "fr-universite-de-strasbourg-sve-2",
+   "ustanova": "Université de Strasbourg",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Faculté des langues, Master LLCER, parcours Études moyen-orientales et méditerranéennes"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "interligne 1,5, Times New Roman 12 pts"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Times New Roman 12 pts"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "interligne 1,5"
+    }
+   },
+   "dokumenti": [
+    "https://etudes-hebraiques-et-juives.unistra.fr/formation/master-langues-litteratures-et-civilisations-etrangeres-et-regionales-parcours-etudes-moyen-orientales-et-mediterraneennes-arabes-hebraiques-neo-helleniques-persanes-et-turques/odf-cours-LJR6LFST-16592-LJR3JC03/"
+   ]
   }
  ]
 }

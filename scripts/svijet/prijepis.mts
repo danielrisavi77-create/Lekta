@@ -19,7 +19,8 @@ const pokreni = promisify(execFile);
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 const zemlja = (process.argv[2] ?? '').toLowerCase();
 /** Jezici OCR-a po pismu i jeziku dokumenata zemlje; prvi je najcesci. */
-const JEZICI: Record<string, string[]> = { ba: ['bos+hrv+srp_latn', 'srp+eng'], rs: ['srp+eng', 'srp_latn'], me: ['srp_latn', 'srp+eng'], si: ['slv'], mk: ['mkd+eng'], in: ['eng'], jp: ['jpn+eng'], pt: ['por+eng'], de: ['deu+eng'], at: ['deu+eng'], ch: ['deu+fra+eng', 'ita+eng'], fr: ['fra+eng'], es: ['spa+eng'], it: ['ita+eng'] };
+const JEZICI = Object.fromEntries((JSON.parse(readFileSync(join(ROOT, 'discovery/svijet/zemlje.json'), 'utf8')) as Array<{ kod: string; ocr?: string[] }>)
+  .flatMap((z) => (z.ocr ? [[z.kod.toLowerCase(), z.ocr]] : []))) as Record<string, string[]>;
 if (!JEZICI[zemlja]) throw new Error(`koristenje: vite-node scripts/svijet/prijepis.mts <${Object.keys(JEZICI).join('|')}>`);
 
 const { potvrda } = ucitajPotvrdu(ROOT, zemlja);

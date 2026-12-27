@@ -1,0 +1,260 @@
+S V E U Č I L I Š T E U Z A G R E B U
+DR.08 Upute za oblikovanje doktorskoga rada
+DR.08 Upute za oblikovanje doktorskoga rada
+1
+Upute za oblikovanje doktorskoga rada
+Doktorski se rad može pisati na hrvatskom, engleskom ili drugom jeziku koji je predviđen
+elaboratom doktorskog studija.
+- Tekst doktorskoga rada treba biti gramatički i pravopisno ispravan i bez tiskarskih
+pogrešaka.
+- Rad treba biti ispisan na papiru formata A4 (210 mm x 297 mm).
+o preporuča se nazive poglavlja pisati velikim podebljanim (bold) slovima, a nazive
+potpoglavlja kurzivom.
+- Tekst treba biti logično razdijeljen u odjeljke.
+- Stranice trebaju biti numerirane. Broje se sve stranice od Uvoda do kraja rada. Numeracija
+se piše u donjem desnom kutu.
+- Predani rad treba biti uvezan.
+Postavke stranice
+- Font (tip pisma): obavezna potpora svih hrvatskih znakova (npr. Times New Roman)
+- Veličina pisma: 12 tipografskih točaka
+- Prored: 1,5 redak
+- Lijeva i desna margina: 2,5 cm
+- Gornja i donja margina: 2,5 cm
+- Naslovnica ima drugačije margine!
+- Izgled korica – Hrbat: ime autora godina obrane doktorski rad
+Ilustracije (tablice i slike)
+- Sve tablice i slike (grafikoni, fotografije, crteži, sheme, dijagrami, histogrami, karte...)
+trebaju imati odgovarajući naslov i biti numerirane.
+- Brojevi i naslovi tablica nalaze se uvijek iznad tablica.
+- Brojevi i naslovi slika nalaze se uvijek ispod slika.
+- Ako ilustracija nije izvoran doprinos autora obavezno je navođenje izvora (ako je ilustracija
+već objavljena), odnosno autora (ako ilustracija još nije objavljena) od kojeg je preuzeta.
+Izvor se navodi neposredno ispod ilustracije.
+- Ako je ilustracija reprodukcija umjetničkog djela, navodi se autor (ako je poznat), naslov te
+ostali nužni podaci relevantni za pojedine umjetničke vrste.
+- Opće pravilo je da se u svim pisanim radovima uvijek jasno mora odvojiti tuđi tekst, tuđe
+spoznaje i tuđi podaci od autorova teksta, njegovih zaključaka, spoznaja, ideja, podataka i
+sl. Od drugih se autora mogu preuzeti manji dijelovi teksta, ali se to uvijek mora označiti na
+jasan i uobičajen način. Detaljne upute o pisanju radova, citiranju i referiranju, doktorandiS V E U Č I L I Š T E U Z A G R E B U
+DR.08 Upute za oblikovanje doktorskoga rada
+DR.08 Upute za oblikovanje doktorskoga rada
+2
+trebaju potražiti u odgovarajućoj literaturi koja je dominantna u pojedinoj struci (harvardski
+stil, oksfordski stil, čikaški stil i sl.).
+Rad mora sadržavati:
+- Korice na jeziku kojim je rad pisan
+- Naslovnicu na jeziku kojim je rad pisan
+- Iza nje slijedi naslovnica na engleskom, ako rad nije pisan engleskim jezikom; ako jest,
+onda na hrvatskom jeziku
+- Bibliografski podaci
+- Izjava o izvornosti
+- Ocjena doktorskog rada - treba sadržavati datum obrane doktorskog rada te imena članova
+Povjerenstva za obranu doktorskog rada i naznačenu poziciju za njihove potpise
+- Stranica s informacijama o mentoru / mentorima
+- Zahvale (neobavezno)
+- Sažetak i ključne riječi na hrvatskom i engleskom jeziku, tj. jeziku različitom od onoga na
+kojem je pisan tekst djela
+o Ako je doktorski rad pisan na hrvatskom jeziku, obvezan je prošireni sažetak na
+engleskom jeziku, dok je za doktorski rad pisan na engleskom jeziku obvezan
+prošireni sažetak na hrvatskom jeziku.
+o Sažetak treba omogućiti čitatelju razumijevanje cilja rada, metode istraživanja,
+rezultate s bitnim obrazloženjima te autorove zaključke. Sažetak treba sadržavati
+ključne riječi.
+- Sadržaj
+- Popis kratica; Popis tablica; Popis slika
+- Uvod - kratki osvrt na istraživanu tematiku (do tri stranice)
+- Hipoteze i ciljevi istraživanja - u obliku u prijavi nacrta doktorskog rada odobrenog od strane
+Senata Sveučilišta u Zagrebu
+- Pregled relevantne literature
+- Materijal i metode rada
+- Rezultati istraživanja
+- Rasprava - nije manje od 36 000 znakova s razmacima
+- Zaključci - jasni i znanstveno utemeljeni odgovori (osvrti) utemeljeni na rezultatima
+istraživanja jasno povezani sa postavljenim istraživačkim hipotezama.
+- Popis literature
+o Navode se svi radovi koji su u doktorskom radu citirani, kao i oni na koje se autor
+poziva. Jednako tako, u popisu ne smiju biti radovi koji nisu citirani, niti oni na koje
+se u radu ne upućuje.S V E U Č I L I Š T E U Z A G R E B U
+DR.08 Upute za oblikovanje doktorskoga rada
+DR.08 Upute za oblikovanje doktorskoga rada
+3
+o Za detaljnije navođenje literature, doktorande se upućuje na odgovarajuću literaturu.
+o Navođenje literature treba biti u skladu s uputama za časopis Agriculturae
+Conspectus Scientificus: https://acs.agr.hr/
+- Prilozi (neobavezno)
+o Ako se pri izradi rada koriste određeni prilozi (primjerice objavljeni radovi, određene
+ankete, obrasci i sl.), njih treba dodati na kraju rada. Mogu se označiti PRILOG A,
+PRILOG B… ili PRILOG 1, PRILOG 2...
+- Životopis autora s popisom objavljenih radova autora
+o Životopis treba biti napisan u trećem licu jednine, a opsegom ne smije prelaziti 1800
+znakova.S V E U Č I L I Š T E U Z A G R E B U
+DR.08 Upute za oblikovanje doktorskoga rada
+DR.08 Upute za oblikovanje doktorskoga rada
+4
+Korice za rad pisan na hrvatskom jeziku
+Lijeva margina 3.0 cm Gornja margina 3.0 cm
+Naziv sastavnice
+(Arial 16)
+Ime i prezime
+(Arial 16)
+NASLOV RADA
+(Arial 22, Bold)
+DOKTORSKI RAD
+(Arial 16)
+Zagreb, godina
+(Arial 14)
+Donja margina 3.0 cm Desna margina 3.0 cmS V E U Č I L I Š T E U Z A G R E B U
+DR.08 Upute za oblikovanje doktorskoga rada
+DR.08 Upute za oblikovanje doktorskoga rada
+5
+Naslovnica na hrvatskom jeziku
+Lijeva margina 3.0 cm Gornja margina 3.0 cm
+Naziv sastavnice
+(Arial 16)
+Ime i prezime
+(Arial 16)
+NASLOV RADA
+(Arial 22, Bold)
+DOKTORSKI RAD
+(Arial 16)
+Mentor(i):
+(Arial 16)
+Zagreb, godina
+(Arial 14)
+Donja margina 3.0 cm Desna margina 3.0 cmS V E U Č I L I Š T E U Z A G R E B U
+DR.08 Upute za oblikovanje doktorskoga rada
+DR.08 Upute za oblikovanje doktorskoga rada
+6
+Naslovnica na engleskom jeziku
+Lijeva margina 3.0 cm Gornja margina 3.0 cm
+Name of the faculty
+(Arial 16)
+Doctoral candidate's first and last name
+(Arial 16)
+DISSERTATION TITLE
+(Arial 22, Bold)
+DOCTORAL DISSERTATION
+(Arial 16)
+Mentor(s):
+(Arial 16)
+Zagreb, year
+(Arial, 14)
+Donja margina 3.0 cm Desna margina 3.0 cmS V E U Č I L I Š T E U Z A G R E B U
+DR.08 Upute za oblikovanje doktorskoga rada
+DR.08 Upute za oblikovanje doktorskoga rada
+7
+Korice za rad pisan na engleskom jeziku
+Lijeva margina 3.0 cm Gornja margina 3.0 cm
+Name of the constituent
+(Arial 16)
+Full name of doctoral candidate
+(Arial 16)
+THESIS TITLE
+(Arial 22, Bold)
+DOCTORAL THESIS
+(Arial 16)
+Zagreb, year
+(Arial, 14)
+Donja margina 3.0 cm Desna margina 3.0 cmS V E U Č I L I Š T E U Z A G R E B U
+DR.08 Upute za oblikovanje doktorskoga rada
+DR.08 Upute za oblikovanje doktorskoga rada
+8
+Naslovnica na engleskom jeziku
+Lijeva margina 3.0 cm Gornja margina 3.0 cm
+Name of constituent
+(Arial 16)
+Full name of doctoral candidate
+(Arial 16)
+THESIS TITLE
+(Arial 22, Bold)
+DOCTORAL THESIS
+(Arial 16)
+Mentor(s):
+(Arial 16)
+Zagreb, year
+(Arial, 14)
+Donja margina 3.0 cm Desna margina 3.0 cmS V E U Č I L I Š T E U Z A G R E B U
+DR.08 Upute za oblikovanje doktorskoga rada
+DR.08 Upute za oblikovanje doktorskoga rada
+9
+Naslovnica na hrvatskom jeziku
+Lijeva margina 3.0 cm Gornja margina 3.0 cm
+Naziv sastavnice
+(Arial 16)
+Ime i prezime
+(Arial 16)
+NASLOV RADA
+(Arial 22, Bold)
+DOKTORSKI RAD
+(Arial 16)
+Mentor(i):
+(Arial 16)
+Zagreb, godina
+(Arial 14)
+Donja margina 3.0 cm Desna margina 3.0 cmS V E U Č I L I Š T E U Z A G R E B U
+DR.08 Upute za oblikovanje doktorskoga rada
+DR.08 Upute za oblikovanje doktorskoga rada
+10
+Korice za dvojni doktorski rad
+Lijeva margina 3.0 cm
+UNIZG constituent name
+(Arial 16)
+Gornja margina 3.0 cm
+Logo partnerskog sveučilišta
+Partner university name
+(Arial 16)
+Full name of doctoral candidate
+(Arial 16)
+THESIS TITLE
+(Arial 22, Bold)
+INTERNATIONAL DUAL DOCTORAL THESIS
+(Arial 16)
+Zagreb, year
+(Arial, 14)
+Donja margina 3.0 cm Desna margina 3.0 cmS V E U Č I L I Š T E U Z A G R E B U
+DR.08 Upute za oblikovanje doktorskoga rada
+DR.08 Upute za oblikovanje doktorskoga rada
+11
+Naslovnica za dvojni doktorski rad
+Lijeva margina 3.0 cm
+UNIZG constituent name
+(Arial 16)
+Gornja margina 3.0 cm
+Logo partnerskog sveučilišta
+Partner university name
+(Arial 16)
+Full name of doctoral candidate
+(Arial 16)
+THESIS TITLE
+(Arial 22, Bold)
+INTERNATIONAL DUAL DOCTORAL THESIS
+(Arial 16)
+Mentors:
+(Arial 16)
+Zagreb, year
+(Arial, 14)
+Donja margina 3.0 cm Desna margina 3.0 cmS V E U Č I L I Š T E U Z A G R E B U
+DR.08 Upute za oblikovanje doktorskoga rada
+DR.08 Upute za oblikovanje doktorskoga rada
+12
+Naslovnica za dvojni doktorski rad na hrvatskom jeziku
+Lijeva margina 3.0 cm Gornja margina 3.0 cm
+Logo partnerskog sveučilišta
+Naziv sastavnice SuZ
+(Arial 16)
+Naziv partnerskog sveučilišta
+(Arial 16)
+Ime i prezime
+(Arial 16)
+NASLOV RADA
+(Arial 22, Bold)
+MEĐUNARODNI DVOJNI DOKTORSKI RAD
+(Arial 16)
+Mentori:
+(Arial 16)
+Zagreb, godina
+(Arial 14)
+Donja margina 3.0 cm Desna margina 3.0 cmS V E U Č I L I Š T E U Z A G R E B U
+DR.08 Upute za oblikovanje doktorskoga rada
+DR.08 Upute za oblikovanje doktorskoga rada
+13

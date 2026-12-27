@@ -2,10 +2,10 @@
 
 Stil: **Vancouver (službene upute VUB)** (token `vancouver`)
 Izvor: Upute za izradu diplomskog rada (Veleučilište u Bjelovaru) (`vub-upute-diplomski-2025`)
-Snapshot: `data/sources/vub/vub.pdf` (hash `bd6702cb3ca7...`)
+Snapshot: `data/sources/vub/vub.txt` (hash `e14709ee2ab2...`)
 
 ## STYLE-PIN dokaz  [str. 13] (rule-text)
-Otvori PDF: `data/sources/vub/vub.pdf#page=13`
+Otvori PDF: `data/sources/vub/vub.txt#page=13`
 ```
 PIN     : izvor propisuje stil "vancouver" -> format ostaje obiteljski motor
 QUOTE   : Citirati relevantne studije koristeći odgovarajući citatni stil (npr. Vancouver).   [grep: OK]

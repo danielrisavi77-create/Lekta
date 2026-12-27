@@ -190,11 +190,21 @@ export interface SourceEntry {
   fetchedAt: string | null;
   snapshotPath: string | null;
   snapshotHash: string | null;
-  /** Kad je snimka samo tekst dokumenta: vrsta i sha256 originala na `url`. */
-  original?: { type: string; hash: string };
+  /**
+   * Kad je snimka samo tekst dokumenta: vrsta i sha256 originala na `url`. `scannedPages`: original ima
+   * stranice koje su slika. `ocr`: tekst je strojni prijepis skena, a ne sloj teksta.
+   */
+  original?: { type: string; hash: string; scannedPages?: boolean; ocr?: boolean };
   validityClass: SourceValidityClass;
   lastChecked: string | null;
 }
+
+/**
+ * Je li pravilo potvrdeno na ovoj snimci. Snimka koja je samo tekst dokumenta vrijedi i za pravilo
+ * potvrdeno na originalu, jer je tekst izvucen bas iz njega (`original.hash`).
+ */
+export const verifiedOnSnapshot = (source: Pick<SourceEntry, 'snapshotHash' | 'original'>, verifiedHash: string): boolean =>
+  verifiedHash === source.snapshotHash || verifiedHash === source.original?.hash;
 
 /** Radnja u verifikacijskom ledgeru (VERIFICATION_PIPELINE.md sekcija 8). */
 export type LedgerAction =

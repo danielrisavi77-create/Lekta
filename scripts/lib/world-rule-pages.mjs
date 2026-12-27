@@ -1,23 +1,9 @@
 // Javne stranice s pravilima za jedinice izvan Hrvatske: jedna po fakultetu, s odjeljkom za svaku vrstu
 // rada i poveznicom na izvorni dokument. Dokument se ne prenosi (odluka 2026-12-27), pa je stranica
 // citljiv prikaz pravila, a mjerodavan ostaje izvor. Sadrzaj je iskljucivo iz profila.
-export const COUNTRY_SLUGS = {
-  BA: 'bosna-i-hercegovina',
-  RS: 'srbija',
-  ME: 'crna-gora',
-  SI: 'slovenija',
-  MK: 'sjeverna-makedonija',
-  IN: 'indija',
-  JP: 'japan',
-  PT: 'portugal',
-  DE: 'njemacka',
-  AT: 'austrija',
-  CH: 'svicarska',
-  HU: 'madarska',
-  FR: 'francuska',
-  ES: 'spanjolska',
-  IT: 'italija',
-};
+import zemlje from '../../discovery/svijet/zemlje.json' with { type: 'json' };
+
+export const COUNTRY_SLUGS = Object.fromEntries(zemlje.flatMap((z) => (z.adresa ? [[z.kod, z.adresa]] : [])));
 
 const worldUnitPath = (country, unitId) => `/fakulteti/${COUNTRY_SLUGS[country]}/${unitId}/`;
 

@@ -6554,6 +6554,10 @@
       "offeredOptionCount": 0
     },
     {
+      "profileId": "de-ruprecht-karls-universitat-heidelberg-theologie-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
       "profileId": "de-eberhard-karls-universitat-tubingen-medizin-doktorski",
       "offeredOptionCount": 0
     },
@@ -7523,6 +7527,14 @@
     },
     {
       "profileId": "it-universita-degli-studi-di-siena-dispoc-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-diplomski",
       "offeredOptionCount": 0
     },
     {
@@ -26110,7 +26122,7 @@
     }
   ],
   "summary": {
-    "profileCount": 2191,
+    "profileCount": 2194,
     "profileOptionCount": 2121,
     "rowCount": 2121,
     "fixerCount": 6,

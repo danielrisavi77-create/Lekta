@@ -2,10 +2,10 @@
 
 Stil: **Autor-godina (službene upute Veleučilišta u Rijeci)** (token `veleri`)
 Izvor: Upute za izradu i formalni izgled završnog/diplomskog rada (Veleučilište u Rijeci) (`veleri-upute-formalni-izgled`)
-Snapshot: `data/sources/veleri/veleri.pdf` (hash `bcd508baf145...`)
+Snapshot: `data/sources/veleri/veleri.txt` (hash `2f3e10b786f3...`)
 
 ## knjiga  [str. 6] (worked-example)
-Otvori PDF: `data/sources/veleri/veleri.pdf#page=6`
+Otvori PDF: `data/sources/veleri/veleri.txt#page=6`
 ```
 TEMPLATE: {authors}, {title}[[, {volume}]], {publisher}, {place}, {year}.
 QUOTE   : Dujanić, M., Osnove menadžmenta, Veleučilište u Rijeci, Rijeka, 2006.   [grep: OK]
@@ -16,7 +16,7 @@ NAPOMENA: Oblik: Prezime, I., Naslov, Izdavac, Mjesto, Godina. Prezime + inicija
 ```
 
 ## poglavlje  [str. 6] (worked-example)
-Otvori PDF: `data/sources/veleri/veleri.pdf#page=6`
+Otvori PDF: `data/sources/veleri/veleri.txt#page=6`
 ```
 TEMPLATE: {authors}, {title}, {container}, {publisher}, {place}, {year}.[[, str. {pages}.]]
 QUOTE   : Horvat, Đ., Nedović Čubarkapa, M., Učinkovitost upravljanja dobavnim lancem primjenom   [grep: OK]
@@ -27,7 +27,7 @@ NAPOMENA: Kategorija 'Rad u zborniku, poglavlje u knjizi, esej u zbirci'. Oblik:
 ```
 
 ## clanak  [str. 6] (worked-example)
-Otvori PDF: `data/sources/veleri/veleri.pdf#page=6`
+Otvori PDF: `data/sources/veleri/veleri.txt#page=6`
 ```
 TEMPLATE: {authors}, {title}, {container}[[, vol. {volume}]][[, {year}.]][[, br. {issue}]][[, str. {pages}.]]
 QUOTE   : Pašalić, Ž., Prometni sustavi i prometna tržišta, Suvremeni promet, vol. 29, 2009., br. 1-2, str.   [grep: OK]
@@ -38,7 +38,7 @@ NAPOMENA: Oblik: Autor, Naslov clanka, Casopis, vol. X, Godina., br. Y, str. A-B
 ```
 
 ## mrezni  [str. 7] (worked-example)
-Otvori PDF: `data/sources/veleri/veleri.pdf#page=7`
+Otvori PDF: `data/sources/veleri/veleri.txt#page=7`
 ```
 TEMPLATE: {authors}, {title}, {container}[[, vol. {volume}]][[, {year}.]][[, br. {issue}.]], Dostupno na: {url} ({accessed})
 QUOTE   : Papageorgiou, G., Modeliranje i simulacija transportnih sustava: pristup planiranja scenarija,   [grep: OK]
@@ -49,7 +49,7 @@ NAPOMENA: Clanak na web-stranici s poznatim autorom: Prezime, I., naslov clanka,
 ```
 
 ## zavrsni  [str. 6] (derived)
-Otvori PDF: `data/sources/veleri/veleri.pdf#page=6`
+Otvori PDF: `data/sources/veleri/veleri.txt#page=6`
 ```
 TEMPLATE: {authors}, {title}, {institution}, {place}, {year}.
 QUOTE   : Na kraju rada slijedi Popis korištene literature koju navodimo ovako (ili odabrati stil APA 6):   [grep: OK]
@@ -58,7 +58,7 @@ NAPOMENA: Upute NE daju primjer citiranja zavrsnog/diplomskog rada kao IZVORA u 
 ```
 
 ## propis  [str. 5] (worked-example)
-Otvori PDF: `data/sources/veleri/veleri.pdf#page=5`
+Otvori PDF: `data/sources/veleri/veleri.txt#page=5`
 ```
 TEMPLATE: {title} ({container}, {issue}[[; u daljnjem tekstu: {institution}]]).
 QUOTE   : Zakon o radu (NN, 93/14., 127/17.; u daljnjem tekstu: ZR ili Zakon).   [grep: OK]

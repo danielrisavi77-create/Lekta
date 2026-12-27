@@ -16,6 +16,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import { belongsTo, decoded, pageKey, siteOf } from '../../scripts/source-watch/core.mjs';
 import { mentionedYears, sha256 } from '../../scripts/source-watch/extract.mjs';
 import { createFetcher, resolveUrl } from '../../scripts/source-watch/fetcher.mjs';
+import { jezikZemlje } from './jezik.mjs';
 import { documentFormat } from '../../scripts/source-watch/read.mjs';
 import { createReader } from '../../scripts/source-watch/reader.mjs';
 import { fileMightNamePerson } from '../../scripts/source-watch/text.mjs';
@@ -217,7 +218,7 @@ async function main() {
     .filter(({ s }) => !SIROKO || !['pravila', 'nedostupno'].includes(prije.find((n) => n.id === s.id)?.stanje));
   const proxy = process.env.HTTPS_PROXY && process.env.NODE_USE_ENV_PROXY === '1';
   // Iza proxyja imena razrjesava proxy, pa lokalna provjera adrese nije moguca.
-  const fetcher = createFetcher({ delayMs: 600, timeoutMs: 15_000, globalLimit: 24, budgetMs: 3 * 3_600_000, ...(proxy && { resolveHost: async () => [] }) });
+  const fetcher = createFetcher({ jezik: jezikZemlje(kod), delayMs: 600, timeoutMs: 15_000, globalLimit: 24, budgetMs: 3 * 3_600_000, ...(proxy && { resolveHost: async () => [] }) });
   const nalazi = new Map();
   let i = 0;
   const spremi = () => {

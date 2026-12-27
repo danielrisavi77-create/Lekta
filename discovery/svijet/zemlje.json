@@ -22,7 +22,12 @@
    "latinica",
    "ćirilica"
   ],
-  "ustanove": "discovery/svijet/ustanove/ba.json"
+  "ustanove": "discovery/svijet/ustanove/ba.json",
+  "adresa": "bosna-i-hercegovina",
+  "ocr": [
+   "bos+hrv+srp_latn",
+   "srp+eng"
+  ]
  },
  {
   "kod": "RS",
@@ -34,7 +39,12 @@
    "ćirilica",
    "latinica"
   ],
-  "ustanove": null
+  "ustanove": null,
+  "adresa": "srbija",
+  "ocr": [
+   "srp+eng",
+   "srp_latn"
+  ]
  },
  {
   "kod": "ME",
@@ -47,7 +57,12 @@
    "latinica",
    "ćirilica"
   ],
-  "ustanove": null
+  "ustanove": null,
+  "adresa": "crna-gora",
+  "ocr": [
+   "srp_latn",
+   "srp+eng"
+  ]
  },
  {
   "kod": "SI",
@@ -58,7 +73,11 @@
   "pisma": [
    "latinica"
   ],
-  "ustanove": null
+  "ustanove": null,
+  "adresa": "slovenija",
+  "ocr": [
+   "slv"
+  ]
  },
  {
   "kod": "MK",
@@ -69,7 +88,11 @@
   "pisma": [
    "ćirilica"
   ],
-  "ustanove": null
+  "ustanove": null,
+  "adresa": "sjeverna-makedonija",
+  "ocr": [
+   "mkd+eng"
+  ]
  },
  {
   "kod": "IN",
@@ -81,7 +104,11 @@
   "pisma": [
    "latinica"
   ],
-  "ustanove": null
+  "ustanove": null,
+  "adresa": "indija",
+  "ocr": [
+   "eng"
+  ]
  },
  {
   "kod": "JP",
@@ -93,7 +120,11 @@
   "pisma": [
    "japansko"
   ],
-  "ustanove": null
+  "ustanove": null,
+  "adresa": "japan",
+  "ocr": [
+   "jpn+eng"
+  ]
  },
  {
   "kod": "PT",
@@ -105,7 +136,11 @@
   "pisma": [
    "latinica"
   ],
-  "ustanove": null
+  "ustanove": null,
+  "adresa": "portugal",
+  "ocr": [
+   "por+eng"
+  ]
  },
  {
   "kod": "DE",
@@ -117,7 +152,11 @@
   "pisma": [
    "latinica"
   ],
-  "ustanove": null
+  "ustanove": null,
+  "adresa": "njemacka",
+  "ocr": [
+   "deu+eng"
+  ]
  },
  {
   "kod": "AT",
@@ -129,7 +168,11 @@
   "pisma": [
    "latinica"
   ],
-  "ustanove": null
+  "ustanove": null,
+  "adresa": "austrija",
+  "ocr": [
+   "deu+eng"
+  ]
  },
  {
   "kod": "CH",
@@ -143,7 +186,12 @@
   "pisma": [
    "latinica"
   ],
-  "ustanove": null
+  "ustanove": null,
+  "adresa": "svicarska",
+  "ocr": [
+   "deu+fra+eng",
+   "ita+eng"
+  ]
  },
  {
   "kod": "FR",
@@ -155,7 +203,11 @@
   "pisma": [
    "latinica"
   ],
-  "ustanove": null
+  "ustanove": null,
+  "adresa": "francuska",
+  "ocr": [
+   "fra+eng"
+  ]
  },
  {
   "kod": "ES",
@@ -168,7 +220,11 @@
   "pisma": [
    "latinica"
   ],
-  "ustanove": null
+  "ustanove": null,
+  "adresa": "spanjolska",
+  "ocr": [
+   "spa+eng"
+  ]
  },
  {
   "kod": "IT",
@@ -180,7 +236,11 @@
   "pisma": [
    "latinica"
   ],
-  "ustanove": null
+  "ustanove": null,
+  "adresa": "italija",
+  "ocr": [
+   "ita+eng"
+  ]
  },
  {
   "kod": "HU",
@@ -192,6 +252,10 @@
   "pisma": [
    "latinica"
   ],
-  "ustanove": "discovery/svijet/ustanove/hu.json"
+  "ustanove": "discovery/svijet/ustanove/hu.json",
+  "adresa": "madarska",
+  "ocr": [
+   "hun"
+  ]
  }
 ]
