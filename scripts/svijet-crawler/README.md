@@ -99,7 +99,7 @@ dokumenti s nje. Poveznica na pohranu u oblaku (SharePoint, Google Drive) zapisu
 ondje uglavnom ne dopusta preuzimanje programima, pa je provjerava covjek.
 
 Zbirka dokumenata na drugoj domeni istog imena (`foi.unizg.hr` prema `dokumenti.foi.hr`) pripada ustanovi. `--zahtjeva` i
-`--po-hostu` vrijede za svaki host, a `--ukupno` za cijelu ustanovu, pa fakulteti na poddomenama ne dijele jedan broj;
+`--po-hostu` vrijede za svaki host, a `--ukupno` za cijelu ustanovu, pa fakulteti na poddomenama ne dijele jedan broj (`--po-hostu` tek kad je na hostu uputa vec nadjena);
 njihove naslovnice idu rano na red.
 
 Web slozen u pregledniku (Vue i slicno) nema sve poveznice u HTML-u: izbornik se tada cita iz podataka stranice (`id`,

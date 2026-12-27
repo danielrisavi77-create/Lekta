@@ -28,10 +28,16 @@ function kljuc(url) {
   } catch { return url; }
 }
 
+/** Isti dokument na istom webu zna biti na vise adresa; kratko ime (`1.pdf`, `Upute.docx`) nije dokaz da je isti. */
+function imenjak(url) {
+  const ime = kljuc(url).split('?')[0].split('/').pop();
+  return /\.(pdf|docx?|odt|zip)$/i.test(ime) && ime.length >= 20 ? `ime:${gazdina(url)}/${ime.toLowerCase()}` : null;
+}
+
 const RAZLOZI = ['nadjeno', 'krivo presudjeno', 'vidjeno, nije procitano', 'poveznica nije vidjena', 'sken, nije ocitan', 'necitljivo', 'nije procitano', 'web nedostupan', 'fakultet nije u popisu', 'nije poznato'];
 
 function indeks({ upute, webovi, stranice, sjeme, pregledano = [] }) {
-  const nalazi = new Map(upute.flatMap((x) => [[kljuc(x.url), x], [`sha:${x.sha}`, x]]));
+  const nalazi = new Map(upute.flatMap((x) => [[kljuc(x.url), x], [`sha:${x.sha}`, x], [imenjak(x.url), x]]).filter(([k]) => k));
   const procitano = new Map(stranice.flatMap((z) => [[kljuc(z.url), z], [`sha:${z.sha}`, z]]));
   const vidjeno = new Set(stranice.flatMap((z) => (z.veze ?? []).map((v) => kljuc(v.url))));
   const propusteno = new Set(webovi.flatMap((w) => (w.propusteno ?? []).map(([url]) => kljuc(url))));
@@ -43,7 +49,7 @@ function indeks({ upute, webovi, stranice, sjeme, pregledano = [] }) {
 function presudi(uputa, fakultet, i) {
   const k = kljuc(uputa.url);
   const s = uputa.sha ? `sha:${uputa.sha}` : null;
-  if (i.nalazi.has(k) || (s && i.nalazi.has(s))) return 'nadjeno';
+  if (i.nalazi.has(k) || i.nalazi.has(imenjak(uputa.url)) || (s && i.nalazi.has(s))) return 'nadjeno';
   if (i.procitano.has(k) || (s && i.procitano.has(s))) return 'krivo presudjeno';
   // pregledano.jsonl: sto je crawler procitao i kako je presudio.
   const z = i.pregled.get(k);

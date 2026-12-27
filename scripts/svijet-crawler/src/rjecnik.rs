@@ -60,6 +60,8 @@ const UZOR: u16 = 512;
 const CASOPIS: u16 = 1024;
 /// Prazan rad s postavljenim stilovima: oblik je u datoteci, a ne u recenicama.
 const PREDLOZAK: u16 = 2048;
+/// Pravila cijelog studija ("Pravila doktorskih studija") znaju u jednom poglavlju propisati i oblik rada.
+const STUDIJ: u16 = 4096;
 
 pub struct Rjecnik { nazivi: Popis, oblik: Popis, rad: Popis, trazi: HashMap<String, String>, jezici: HashMap<String, u32> }
 
@@ -67,7 +69,7 @@ pub struct Rjecnik { nazivi: Popis, oblik: Popis, rad: Popis, trazi: HashMap<Str
 pub struct Citac<'a> { r: &'a Rjecnik, jezici: u32 }
 
 #[derive(serde::Deserialize)]
-struct Jezik { uputa: Vec<String>, rad: Vec<String>, put: Vec<String>, #[serde(default)] slabo: Vec<String>, #[serde(default)] objava: Vec<String>, #[serde(default)] akti: Vec<String>, #[serde(default)] postupak: Vec<String>, #[serde(default)] izrada: Vec<String>, #[serde(default)] uzor: Vec<String>, #[serde(default)] casopis: Vec<String>, #[serde(default)] predlozak: Vec<String>, ne: Vec<String>, trazi: String }
+struct Jezik { uputa: Vec<String>, rad: Vec<String>, put: Vec<String>, #[serde(default)] slabo: Vec<String>, #[serde(default)] objava: Vec<String>, #[serde(default)] akti: Vec<String>, #[serde(default)] postupak: Vec<String>, #[serde(default)] izrada: Vec<String>, #[serde(default)] uzor: Vec<String>, #[serde(default)] casopis: Vec<String>, #[serde(default)] predlozak: Vec<String>, #[serde(default)] studij: Vec<String>, ne: Vec<String>, trazi: String }
 
 #[derive(Debug, PartialEq, Clone, Copy, serde::Serialize, serde::Deserialize)]
 #[serde(rename_all = "lowercase")]
@@ -84,7 +86,7 @@ impl Rjecnik {
             let bit = 1u32 << i;
             jezici.insert(kod.clone(), bit);
             rad.extend(x.rad.iter().map(|w| (w.clone(), (RAD, bit))));
-            for (w, k) in [(x.uputa, UPUTA), (x.rad, RAD), (x.put, PUT), (x.slabo, SLABO), (x.objava, OBJAVA), (x.akti, AKTI), (x.postupak, POSTUPAK), (x.izrada, IZRADA), (x.uzor, UZOR), (x.casopis, CASOPIS), (x.predlozak, PREDLOZAK | UPUTA), (x.ne, NE)] { n.extend(w.into_iter().map(|w| (w, (k, bit)))) }
+            for (w, k) in [(x.uputa, UPUTA), (x.rad, RAD), (x.put, PUT), (x.slabo, SLABO), (x.objava, OBJAVA), (x.akti, AKTI), (x.postupak, POSTUPAK), (x.izrada, IZRADA), (x.uzor, UZOR), (x.casopis, CASOPIS), (x.predlozak, PREDLOZAK | UPUTA), (x.studij, STUDIJ), (x.ne, NE)] { n.extend(w.into_iter().map(|w| (w, (k, bit)))) }
             trazi.insert(kod, x.trazi);
         }
         // Slova A do H su vrste oblika; prve tri (font, prored, margine) nose najvise.
@@ -116,7 +118,7 @@ impl Citac<'_> {
         let z = self.oznake(naziv);
         if Self::odbij(z) { return 0 }
         let blizu = na_stranici_o_radu || self.o_radu(mjesto);
-        match (z & UPUTA != 0, z & RAD != 0, blizu) { (true, true, _) => 10, (true, _, true) => 7, (_, true, true) => 4, _ => 0 }
+        match (z & UPUTA != 0, z & RAD != 0, blizu) { (true, true, _) => 10, (true, _, true) => 7, (_, true, true) => 4, (true, ..) if z & STUDIJ != 0 => 4, _ => 0 }
     }
 
     pub fn stranica(&self, naziv: &str, mjesto: &str) -> u32 {
@@ -228,6 +230,11 @@ mod tests {
             assert!(r.za(j).predlozak(n), "{n}");
             assert_eq!(r.za(j).dokument(n, "", false), 10, "{n}");
         }
+        // Pravila studija ne spominju rad u nazivu, a znaju propisati njegov oblik; opci akti i dalje ne vrijede zahtjeva.
+        for (j, n) in [("cnr", "Pravila doktorskih studija"), ("hr", "Pravilnik o doktorskom studiju"), ("sr", "Правилник о докторским студијама"), ("sl", "Pravilnik o podiplomskem študiju"), ("hu", "Doktori szabályzat"), ("mk", "Правилник за втор циклус студии"), ("en", "Doctoral studies regulations"), ("pl", "Regulamin studiów")] {
+            assert_eq!(r.za(j).dokument(n, "", false), 4, "{n}");
+        }
+        assert_eq!((r.za("cnr").dokument("Pravila kućnog reda", "", false), r.za("hr").dokument("Raspored doktorskog studija", "", false)), (0, 0));
         assert!(!r.za("hr").predlozak("Upute za završni rad") && !r.za("hr").predlozak("Predstavljanje studija"));
         for (j, n) in [("hr", "Pravilnik o postupku provedbe završetka studija za studije STRO"), ("sr", "Правилник о завршетку студија"), ("sl", "Pravilnik o zaključku študija"), ("hu", "Záróvizsga szabályzat"), ("cs", "Pravidla státních závěrečných zkoušek"), ("pl", "Regulamin egzaminu dyplomowego"), ("es", "Reglamento de trabajos de titulación"), ("mk", "Правилник за завршување на студии")] {
             assert_eq!(r.za(j).dokument(n, "", false), 10, "{n}");
