@@ -39,7 +39,7 @@ async fn main() -> std::io::Result<()> {
     let istodobno = broj("--istodobno", 1000);
     let postavke = Postavke { ukupno: broj("--ukupno", 1500), zahtjeva: broj("--zahtjeva", 60), po_hostu: broj("--po-hostu", 30), hostova: broj("--hostova", 8), rok: Duration::from_secs(broj("--rok", 240) as u64), strpljenje: Duration::from_secs(120), razmak: Duration::from_secs(1), proba: false, krug };
     let jezgri = std::thread::available_parallelism().map_or(4, |n| n.get());
-    let preglednik = opcija("--preglednik").and_then(|p| Preglednik::pokreni("node", &[&p, "6"], 6).map_err(|e| eprintln!("bez preglednika: {e}")).ok());
+    let preglednik = opcija("--preglednik").and_then(|p| Preglednik::pokreni("node", &[&p, "12"], 12).map_err(|e| eprintln!("bez preglednika: {e}")).ok());
     let o = Arc::new(Okolina { mreza: Mreza::nova(istodobno, Duration::from_millis(1000), Duration::from_secs(30), false), rjecnik: Rjecnik::novi(), citaca: tokio::sync::Semaphore::new(jezgri * 3), postavke, preglednik });
     let (t, n) = (Instant::now(), ustanove.iter().map(|u| 1 + u.jos.len()).sum::<usize>());
     let jos: HashMap<String, Vec<(String, String)>> = ustanove.iter().map(|u| (u.id.clone(), u.jos.clone())).collect();
