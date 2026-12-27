@@ -73,6 +73,10 @@ Poslije kruga:
 - `rezerva.mjs <izlaz> <sjeme> <izlaz/rezerva.jsonl>`: za ustanove bez ijedne upute trazi adrese u javnom popisu Common
   Crawla. Uzima samo adrese; crawler ih iduci krug (iz `--stanje`) cita s pravog weba po istim pravilima. Adrese weba
   koji se brani od robota (`rucno`) ne dohvaca nitko osim covjeka.
+- `nejasno.mjs izdvoji <izlaz> <pregled.jsonl>`: za presudu `mozda` izdvaja pocetak i najvise cetiri odlomka o izgledu
+  rada, bez odlomaka s imenom osobe, pa ih mali model ili covjek razvrsta u `da`, `ne` ili `nejasno`; `nejasno.mjs upisi`
+  sprema odgovore kao prijedloge bez teksta (`potvrdjeno: false`). Pokrece se rucno, ne u krugu; `pregled.jsonl` ne ide
+  u repo. Skenove ne izdvaja, njih gleda covjek.
 
 Ustanova na poddomeni (`grf.unizg.hr`) dobiva samo nalaze sa svog weba, a sveuciliste (`unizg.hr`) sa svih svojih poddomena.
 Isti dokument zato moze stajati i uz fakultet i uz njegovo sveuciliste. Odsjeci koji dijele isti host ne razlikuju se.
