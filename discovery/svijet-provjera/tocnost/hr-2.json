@@ -1,0 +1,352 @@
+{
+ "krug": "52028548314",
+ "sjeme": "svijet-provjera-1",
+ "provjereno": "2026-12-27",
+ "nacin": "model je procijenio naslov, signale i pocetak teksta",
+ "zbroj": {
+  "upute": "15/16",
+  "mozda": "5/12",
+  "sve": "20/33",
+  "nijeProvjereno": 7
+ },
+ "nalazi": [
+  {
+   "n": 1,
+   "ustanova": "simet",
+   "sha": "3de3b8c86d963daedf8f3612",
+   "url": "https://www.simet.unizg.hr/sites/default/files/prilozeno/Obrazac%20ZR-1.doc",
+   "crawler": "mozda",
+   "tocno": false,
+   "razlog": "obrazac ili prijava"
+  },
+  {
+   "n": 2,
+   "ustanova": "erf",
+   "sha": "ba5b786114e83db3df96ae99",
+   "url": "https://www.erf.unizg.hr/_download/repository/erfunizg_upute_za_pisanje_diplomskog_rada.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 3,
+   "ustanova": "vuv",
+   "sha": "82e65a3cb997f8c89e5451ec",
+   "url": "https://vuv.hr/wp-content/uploads/2025/04/UPUTE-ZA-PRIPREMU-I-PISANJE-ZAVR%C5%A0NOG-RADA-2025-final-korekcija.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 4,
+   "ustanova": "03e9akr35",
+   "sha": "82e65a3cb997f8c89e5451ec",
+   "url": "https://vuv.hr/wp-content/uploads/2025/04/UPUTE-ZA-PRIPREMU-I-PISANJE-ZAVR%C5%A0NOG-RADA-2025-final-korekcija.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 5,
+   "ustanova": "uaos",
+   "sha": "91b3f58e70a748f1899f543e",
+   "url": "https://www.uaos.unios.hr/wp-content/uploads/2021/11/Upute-za-pisanje-rada-2.-konferencija.docx",
+   "crawler": "upute",
+   "tocno": false,
+   "razlog": "upute za skup"
+  },
+  {
+   "n": 6,
+   "ustanova": "biolos",
+   "sha": "d6b8ab19839bc61b3a04ea8e",
+   "url": "https://www.biologija.unios.hr/wp-content/uploads/2024/07/Diplomski-rad_naslovnicaTDKBDCizjava_02.07.2024.docx",
+   "crawler": "mozda",
+   "tocno": true
+  },
+  {
+   "n": 7,
+   "ustanova": "agr",
+   "sha": "063ac1590d83a26cc5330392",
+   "url": "https://www.agr.unizg.hr/upload/nastava/ms_dipl_rad_predlozak_azurirano_2026.docx",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 8,
+   "ustanova": "erf",
+   "sha": "b627d13678e587773f6e3735",
+   "url": "https://www.erf.unizg.hr/o_fakultetu/ustroj_i_upravljanje/odsjeci/odsjek_za_poremecaje_u_ponasanju",
+   "crawler": "mozda",
+   "tocno": false,
+   "razlog": "web stranica bez upute"
+  },
+  {
+   "n": 9,
+   "ustanova": "vub",
+   "sha": "b5718fb628d57ae0477c67a8",
+   "url": "https://vub.hr/wp-content/uploads/2024/12/Predlozak-zavrsnog-rada-Mehatronika.docx",
+   "crawler": "mozda",
+   "tocno": true
+  },
+  {
+   "n": 10,
+   "ustanova": "ffos",
+   "sha": "ad2fd26aa82c3851af200e8a",
+   "url": "https://www.ffos.unios.hr/wp-content/uploads/2025/11/APA-upute.pdf",
+   "crawler": "mozda",
+   "tocno": true
+  },
+  {
+   "n": 11,
+   "ustanova": "gradri",
+   "sha": "84ca526afbd5ab85a9ae92fa",
+   "url": "https://gradri.uniri.hr/wp-content/uploads/2022/06/GF-Zavrsni-i-Diplomski-rad-upute-2022.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 12,
+   "ustanova": "ffst",
+   "sha": "88db9e1b71eceac231c1ae81",
+   "url": "https://www.ffst.unist.hr/knjiznica",
+   "crawler": "mozda",
+   "tocno": false,
+   "razlog": "web stranica bez upute"
+  },
+  {
+   "n": 13,
+   "ustanova": "efos",
+   "sha": "e03b5941c8d34006a075dce2",
+   "url": "https://www.efos.unios.hr/wp-content/uploads/2023/11/09_Upute-o-otvaranju-obracunu-i-isplati-putnih-naloga.pdf",
+   "crawler": "sken",
+   "tocno": false,
+   "razlog": "nevezan dokument"
+  },
+  {
+   "n": 14,
+   "ustanova": "unidu",
+   "sha": "cad847688168098279efd013",
+   "url": "https://www.unidu.hr/wp-content/plugins/quarascope/download.php?file=26398",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 15,
+   "ustanova": "ffpu",
+   "sha": "196ba803ff4e8cd9c0f95e72",
+   "url": "https://ffpu.unipu.hr/_download/repository/2021-07-23-Pravilnik_o_izmjenama_i_dopunama__Pravilnika_o_zavrsnom_radu_i_zavrsnom_koncertu_na_preddiplomskim_sveucilisnim_i_strucnim_studijima.pdf",
+   "crawler": "mozda",
+   "tocno": true
+  },
+  {
+   "n": 16,
+   "ustanova": "geof",
+   "sha": "d51e082fa6e7f8f7d8f653ca",
+   "url": "https://www.geof.unizg.hr/wp-content/uploads/2024/05/Pravilnik-o-zavrsnom-ispitu-na-sveucilisnom-prijediplomskom-studiju-Geodezija-i-geoinformatika.pdf",
+   "crawler": "sken",
+   "tocno": null,
+   "razlog": "sken bez teksta"
+  },
+  {
+   "n": 17,
+   "ustanova": "00mv6sv71",
+   "sha": "5f709a7a4722d73b3a0f2238",
+   "url": "https://www.grad.unizg.hr/_download/repository/Z_GF_OBRAZAC_2_1%5B1%5D.pdf",
+   "crawler": "sken",
+   "tocno": false,
+   "razlog": "obrazac ili prijava"
+  },
+  {
+   "n": 18,
+   "ustanova": "grad",
+   "sha": "5f709a7a4722d73b3a0f2238",
+   "url": "https://www.grad.unizg.hr/_download/repository/Z_GF_OBRAZAC_2_1%5B1%5D.pdf",
+   "crawler": "sken",
+   "tocno": false,
+   "razlog": "obrazac ili prijava"
+  },
+  {
+   "n": 19,
+   "ustanova": "fpzg",
+   "sha": "f15775b9f96c08bfb1367499",
+   "crawler": "mozda",
+   "tocno": false,
+   "razlog": "studentski rad"
+  },
+  {
+   "n": 20,
+   "ustanova": "vevu",
+   "sha": "208f0db71cd7d14522c2edae",
+   "url": "https://vevu.hr/wp-content/uploads/2021/08/50P-r-i-l-o-g-1-Zahtjev-za-odobrenje-teme-zavrsnog-diplomskog-rada.doc",
+   "crawler": "mozda",
+   "tocno": false,
+   "razlog": "obrazac ili prijava"
+  },
+  {
+   "n": 21,
+   "ustanova": "sfzg",
+   "sha": "f3c685a443b265e7ad97fc46",
+   "url": "https://www.sfzg.unizg.hr/_images/50340791/Naputak%20za%20oblikovanje%20disertacije.docx",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 22,
+   "ustanova": "fpzpu",
+   "sha": "a1e273dbb25df236c81fba2f",
+   "url": "https://fooz.unipu.hr/_download/repository/Upute%20za%20pisanje%20seminarskih%2C%20zavr%C5%A1nih%20i%20diplomskih%20radova.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 23,
+   "ustanova": "foozpu",
+   "sha": "a1e273dbb25df236c81fba2f",
+   "url": "https://fooz.unipu.hr/_download/repository/Upute%20za%20pisanje%20seminarskih%2C%20zavr%C5%A1nih%20i%20diplomskih%20radova.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 24,
+   "ustanova": "evtos",
+   "sha": "0a5a726ed889907a5cd21249",
+   "url": "https://www.etvos.hr/wp-content/uploads/2024/02/2.2.1.-Pravilnik-o-zavrsnim-i-diplomskim-radovima.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 25,
+   "ustanova": "geof",
+   "sha": "28c1c396318599ca3f474108",
+   "url": "https://www.geof.unizg.hr/wp-content/uploads/2024/11/FV_11_355_5-o-ispitnim-rokovima-za-Zavrsni-ispit-na-sveucilisnom-prijediplomskom-studiju-Gig-u-ak.-god.-2024._2025-1.pdf",
+   "crawler": "sken",
+   "tocno": false,
+   "razlog": "nevezan dokument"
+  },
+  {
+   "n": 26,
+   "ustanova": "fpzg",
+   "sha": "bb3e562dde685502da86abff",
+   "crawler": "mozda",
+   "tocno": false,
+   "razlog": "studentski rad"
+  },
+  {
+   "n": 27,
+   "ustanova": "00mv6sv71",
+   "sha": "cac42903e6449b0ebfc21c30",
+   "url": "https://www.rgn.unizg.hr/images/studentska_referada/2025/Uputa_za_izradu_i_obranu_zavr%C5%A1nog_i_diplomskog_rada_202511.pdf",
+   "crawler": "sken",
+   "tocno": null,
+   "razlog": "zastita od robota"
+  },
+  {
+   "n": 28,
+   "ustanova": "rgnf",
+   "sha": "cac42903e6449b0ebfc21c30",
+   "url": "https://www.rgn.unizg.hr/images/studentska_referada/2025/Uputa_za_izradu_i_obranu_zavr%C5%A1nog_i_diplomskog_rada_202511.pdf",
+   "crawler": "sken",
+   "tocno": null,
+   "razlog": "zastita od robota"
+  },
+  {
+   "n": 29,
+   "ustanova": "zsem",
+   "sha": "0c254d268e6ce707d176f8e0",
+   "url": "https://zsem.hr/wp-content/uploads/2024/11/Pravilnik-o-izradi-i-obrani-zavrsnog-rada-na-prijediplomskim-strucnim-studijima-2023.docx.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 30,
+   "ustanova": "biolos",
+   "sha": "f38c64ef96d6818cd0d11393",
+   "url": "https://www.biologija.unios.hr/vijece-odjela-za-biologiju/",
+   "crawler": "mozda",
+   "tocno": false,
+   "razlog": "web stranica bez upute"
+  },
+  {
+   "n": 31,
+   "ustanova": "vub",
+   "sha": "8ae7173355dd09cec3abcdab",
+   "url": "https://vub.hr/wp-content/uploads/2024/12/Pravilnik-o-diplomskom-radu-VUB-a.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 32,
+   "ustanova": "05r8dqr10",
+   "sha": "e0c27537c7257f2bc818b3cf",
+   "url": "https://www.inf.uniri.hr/images/dokumenti/pravilnici/Pravilnik_o_zavrsnom_radu_INF_2024.pdf",
+   "crawler": "sken",
+   "tocno": null,
+   "razlog": "sken bez teksta"
+  },
+  {
+   "n": 33,
+   "ustanova": "inf",
+   "sha": "e0c27537c7257f2bc818b3cf",
+   "url": "https://www.inf.uniri.hr/images/dokumenti/pravilnici/Pravilnik_o_zavrsnom_radu_INF_2024.pdf",
+   "crawler": "sken",
+   "tocno": null,
+   "razlog": "sken bez teksta"
+  },
+  {
+   "n": 34,
+   "ustanova": "ffst",
+   "sha": "3667bb569d505cacc8bddfa9",
+   "url": "https://www.ffst.unist.hr/_download/repository/Pravilnik%20o%20zavr%C5%A1nom%20i%20diplomskom%20radu%202024..pdf",
+   "crawler": "mozda",
+   "tocno": true
+  },
+  {
+   "n": 35,
+   "ustanova": "fpzpu",
+   "sha": "8ac08d9904c0ce59f6c66211",
+   "url": "https://tfpu.unipu.hr/_download/repository/4_naputak_o_zavrsno_diplomskom_radu.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 36,
+   "ustanova": "tfpu",
+   "sha": "8ac08d9904c0ce59f6c66211",
+   "url": "https://tfpu.unipu.hr/_download/repository/4_naputak_o_zavrsno_diplomskom_radu.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 37,
+   "ustanova": "efos",
+   "sha": "e03b5941c8d34006a075dce2",
+   "url": "https://www.efos.unios.hr/wp-content/uploads/2023/06/Upute-o-otvaranju-obracunu-i-isplati-putnih-naloga.pdf",
+   "crawler": "sken",
+   "tocno": false,
+   "razlog": "nevezan dokument"
+  },
+  {
+   "n": 38,
+   "ustanova": "05sw4wc49",
+   "sha": "3dec6665f9fe19b3e4b24c3a",
+   "url": "https://www.biologija.unios.hr/wp-content/uploads/2026/06/Upute-o-nacinu-podnosenja-i-pripremi-dokumentacije-u-postupcima-izbora-nastavnika-i-znanstvenika-na-sveucilistima-i-znanstvenim-institutima.pdf",
+   "crawler": "sken",
+   "tocno": null,
+   "razlog": "sken bez teksta"
+  },
+  {
+   "n": 39,
+   "ustanova": "biolos",
+   "sha": "3dec6665f9fe19b3e4b24c3a",
+   "url": "https://www.biologija.unios.hr/wp-content/uploads/2026/06/Upute-o-nacinu-podnosenja-i-pripremi-dokumentacije-u-postupcima-izbora-nastavnika-i-znanstvenika-na-sveucilistima-i-znanstvenim-institutima.pdf",
+   "crawler": "sken",
+   "tocno": null,
+   "razlog": "sken bez teksta"
+  },
+  {
+   "n": 40,
+   "ustanova": "fmtu",
+   "sha": "46d446afdc141c2a858861c7",
+   "url": "https://fthm.uniri.hr/wp-content/uploads/2025/11/3-Upute-za-zavrsni-rad-2025-EN.pdf",
+   "crawler": "upute",
+   "tocno": true
+  }
+ ]
+}

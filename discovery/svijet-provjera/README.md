@@ -87,6 +87,13 @@ ograničenje od oko 200 zahtjeva, a poddomene fakulteta ostanu slabo ili nimalo 
 - Uzorak je nad recima `upute.jsonl`, pa sadrži i isti dokument dvaput: različitih je točnih 100 od 148 provjerenih.
 - Studentski radovi nose imena autora u izlazu crawlera; ovdje im adresa i naziv nisu zapisani.
 
+## Hrvatska nakon popravka (run 52028548314, master b0b38bbd)
+
+- **Pronalazak:** 14 od 24 (prije 13), fakulteti 9 od 15 (bez promjene). Svih 10 propusta je `nije procitano`.
+- **Točnost** (`tocnost/hr-2.json`): `upute` 15/16 (prije 20/27), `mozda` 5/12 (prije 1/13), ukupno 20/33.
+- 7 od 40 nalaza nije provjereno (5 skenova bez teksta, 2 zaštita od robota), pa zbroj nije izravno usporediv s 21/40.
+- Od 13 netočnih: obrasci i prijave 4, nevezani dokumenti 3, web stranice 3, disertacije 2, upute za skup 1.
+
 ## Pokretanje
 
 ```bash
