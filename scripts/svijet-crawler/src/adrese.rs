@@ -85,9 +85,13 @@ pub fn preseljena(web: &str, cilj: &str) -> bool {
 /// Naslovnica drugog hosta: na webu sveucilista to je obicno fakultet, pa ide rano i s punom dubinom.
 pub fn naslovnica(url: &Url) -> bool { url.path().len() <= 1 && url.query().is_none() }
 
+pub fn put_iza_ljestve(f: &str) -> bool { f.trim_start_matches('!').strip_prefix('/').is_some_and(|x| !x.is_empty()) }
+
 pub fn kljuc(url: &Url) -> String {
     let host = url.host_str().unwrap_or("").trim_start_matches("www.");
     let mut k = format!("{host}{}", url.path().trim_end_matches('/'));
+    // Web slozen u pregledniku zna drzati stranice iza `#/`: samo je tada dio iza `#` zasebna adresa.
+    if let Some(f) = url.fragment().filter(|f| put_iza_ljestve(f)) { k.push('#'); k.push_str(f) }
     if let Some(p) = url.port() { k = format!("{p}:{k}") }
     if let Some(q) = url.query() { let q: Vec<&str> = q.split('&').filter(|x| !x.is_empty() && !x.starts_with("utm_") && !x.starts_with("@=") && !x.starts_with("amp=") && !x.starts_with("noamp=") && (!x.starts_with("lang=") || *x == "lang=en")).collect(); if !q.is_empty() { k.push('?'); k.push_str(&q.join("&")) } }
     k

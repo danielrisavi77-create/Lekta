@@ -2,6 +2,7 @@
 use crate::adrese::*;
 use crate::citaj;
 use crate::dohvat::{Mreza, Odgovor};
+use crate::preglednik::Preglednik;
 use crate::rjecnik::{Presuda, Rjecnik};
 use crate::robots::Robots;
 use futures::stream::{FuturesUnordered, StreamExt};
@@ -57,7 +58,7 @@ enum Obrada {
     Kvar(u16, Option<Duration>, String),
 }
 
-pub struct Okolina { pub mreza: Mreza, pub rjecnik: Rjecnik, pub citaca: Semaphore, pub postavke: Postavke }
+pub struct Okolina { pub mreza: Mreza, pub rjecnik: Rjecnik, pub citaca: Semaphore, pub postavke: Postavke, pub preglednik: Option<Preglednik> }
 
 pub async fn obidi(u: Ustanova, staro: Vec<Zapis>, o: Arc<Okolina>) -> Ishod {
     let (pocetak, p) = (Instant::now(), &o.postavke);
@@ -273,7 +274,8 @@ async fn robots(o: &Okolina, url: &str, host: &str, znano: &ETagCache) -> Obrada
 }
 
 async fn obradi(o: &Arc<Okolina>, z: &Zadatak, url: &Url, host: &str, u: &Ustanova, znano: &ETagCache) -> Obrada {
-    let granica = match z.veza.vrsta { Vrsta::Dokument => 20 << 20, Vrsta::Mapa => 12 << 20, _ => 4 << 20 };
+    // Uputa zna biti iza adrese bez nastavka (`/api/media/file/1`), pa i takva dobiva granicu dokumenta.
+    let granica = match z.veza.vrsta { Vrsta::Dokument => 20 << 20, Vrsta::Stranica if z.veza.ocjena >= 9 => 20 << 20, Vrsta::Mapa => 12 << 20, _ => 4 << 20 };
     let (vrsta, bajtovi, etag, izmjena) = match o.mreza.dohvati(url.as_str(), host, &u.jezik, znano, granica).await {
         Odgovor::Tijelo { vrsta, bajtovi, etag, izmjena } => (vrsta, bajtovi, etag, izmjena),
         Odgovor::Isto => return Obrada::Isto,
@@ -283,7 +285,7 @@ async fn obradi(o: &Arc<Okolina>, z: &Zadatak, url: &Url, host: &str, u: &Ustano
     let mut s = Zapis { ustanova: u.id.clone(), url: url.to_string(), vrsta: z.veza.vrsta, sha: citaj::sazmi(&bajtovi), etag, izmjena, krug: 0, mirno: 0, presuda: None, naziv: z.veza.naziv.clone(), veze: vec![] };
     // Napusten posluzitelj zna na sve odgovoriti s 200 i praznim tijelom: ustanova je vjerojatno na novoj adresi.
     if matches!(z.veza.vrsta, Vrsta::Stranica | Vrsta::Dokument | Vrsta::Pocetna) && bajtovi.trim_ascii().is_empty() { return Obrada::Kvar(204, None, "prazan odgovor".into()) }
-    let _mjesto = o.citaca.acquire().await.expect("semafor");
+    let mjesto = o.citaca.acquire().await.expect("semafor");
     if matches!(z.veza.vrsta, Vrsta::Stranica | Vrsta::Dokument | Vrsta::Pocetna) && (bajtovi.starts_with(b"%PDF") || bajtovi.starts_with(b"PK\x03\x04") || bajtovi.starts_with(&[0xd0, 0xcf, 0x11, 0xe0])) {
         s.vrsta = Vrsta::Dokument;
         let mut tekst = citaj::dokument(bajtovi.clone()).await;
@@ -299,6 +301,29 @@ async fn obradi(o: &Arc<Okolina>, z: &Zadatak, url: &Url, host: &str, u: &Ustano
         return Obrada::Gotovo(Box::new(s), false);
     }
     if z.veza.vrsta == Vrsta::Dokument && !vrsta.contains("html") { s.presuda = Some(Presuda::Necitljivo); return Obrada::Gotovo(Box::new(s), false) }
+    let mut gotova = None;
+    if matches!(z.veza.vrsta, Vrsta::Stranica | Vrsta::Dokument | Vrsta::Pocetna) {
+        let (html, adresa) = (citaj::dekodiraj(&bajtovi, &vrsta), url.clone());
+        let Ok((mut d, skripta, zid)) = tokio::task::spawn_blocking(move || {
+            let d = citaj::stranica(&html, &adresa);
+            let prazna = d.veze.len() < 3;
+            let zid = prazna && citaj::provjera_posjetitelja(&d.naslov, &html);
+            (d, prazna && html.contains("<script"), zid)
+        }).await else { return Obrada::Kvar(200, None, "stranica se ne moze procitati".into()) };
+        if zid { return Obrada::Kvar(403, None, "zastita od robota".into()) }
+        if let Some(c) = d.dalje.take().filter(|c| d.veze.len() < 3 && kljuc(c) != kljuc(url)) { return Obrada::Skok(c.into()) }
+        if let (true, Some(p)) = (skripta, &o.preglednik) {
+            drop(mjesto);
+            if let Some(x) = p.slozi(url.as_str()).await {
+                // Skripta je pocetnu preselila na drugi host: ostatak obilaska mora krenuti odande.
+                if let (Vrsta::Pocetna, Ok(c)) = (z.veza.vrsta, Url::parse(&x.url)) { if c.host_str() != url.host_str() { return Obrada::Skok(c.into()) } }
+                d = citaj::slozena(x);
+                // Kostur je isti i kad se sadrzaj promijeni, pa se iduci krug ne smije osloniti na njegov ETag.
+                (s.etag, s.izmjena) = (None, None);
+            }
+        }
+        gotova = Some(d);
+    }
     let (o, url, ocjena, naziv, u) = (o.clone(), url.clone(), z.veza.ocjena, z.veza.naziv.clone(), u.clone());
     // Citanje stranice trosi procesor, pa ide izvan mreznih niti.
     tokio::task::spawn_blocking(move || {
@@ -332,8 +357,7 @@ async fn obradi(o: &Arc<Okolina>, z: &Zadatak, url: &Url, host: &str, u: &Ustano
                 }
             }
             _ => {
-                let html = citaj::dekodiraj(&bajtovi, &vrsta);
-                let d = citaj::stranica(&html, &url);
+                let d = gotova.expect("stranica");
                 wordpress = d.wordpress;
                 let o_radu = r.o_radu(&format!("{} {}", d.naslov, url.path()));
                 // Skriveni kod stranice mijenja se pri svakom dohvatu; promjenu mjeri vidljivi tekst.

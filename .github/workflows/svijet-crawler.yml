@@ -7,6 +7,7 @@ on:
   pull_request:
     paths:
       - 'scripts/svijet-crawler/**'
+      - 'discovery/svijet/preglednik.mjs'
       - '.github/workflows/svijet-crawler.yml'
 
   workflow_dispatch:
@@ -64,7 +65,8 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      # Playwright iz lockfilea upravlja Chromeom koji je vec na runneru, pa se preglednik ne preuzima.
+      - uses: ./.github/actions/setup-deps
         with:
           node-version: '24'
       - name: Citac PDF-a
@@ -84,10 +86,11 @@ jobs:
         env:
           DRZAVA: ${{ matrix.drzava }}
           RAD: ${{ runner.temp }}
+          PREGLEDNIK_PUT: /usr/bin/google-chrome
         run: |
           node scripts/svijet-crawler/sjeme.mjs sve "$RAD/sjeme.jsonl" "$DRZAVA"
           stanje=(); if [ -f "$RAD/stanje/stranice.jsonl" ]; then stanje=(--stanje "$RAD/stanje"); fi
-          scripts/svijet-crawler/target/release/svijet --sjeme "$RAD/sjeme.jsonl" --izlaz "$RAD/izlaz" "${stanje[@]}" --zahtjeva 200 --po-hostu 100 --rok 360
+          scripts/svijet-crawler/target/release/svijet --sjeme "$RAD/sjeme.jsonl" --izlaz "$RAD/izlaz" "${stanje[@]}" --preglednik scripts/svijet-crawler/preglednik.mjs --zahtjeva 200 --po-hostu 100 --rok 360
           mkdir -p "$RAD/stanje" && cp "$RAD/izlaz/stranice.jsonl" "$RAD/izlaz/sazetak.json" "$RAD/stanje/"
           # Za mjerenje propusta: sto je procitano, bez naziva i popisa poveznica.
           jq -c '{ustanova, url, vrsta, presuda}' "$RAD/izlaz/stranice.jsonl" > "$RAD/izlaz/pregledano.jsonl"
