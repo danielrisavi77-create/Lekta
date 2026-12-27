@@ -16,7 +16,7 @@ svoju, pecenu vrijednost iz ovog istog recepta (`data/generated/repair-params-by
 vidi `src/repair/param-authority.ts`) i klijentovu ignorira. Klijentov `params` vrijedi jos
 samo tamo gdje fakultetskog pravila nema (univerzalna higijena), i to se biljezi u odgovoru
 (`paramSources`). Zato je recept po fakultetu izrazen kao PODACI, ne kao tekst:
-jedna masina, `754` skupova vrijednosti.
+jedna masina, `724` skupova vrijednosti.
 
 Vrijednosti dolaze iz onoga sto zivi engine stvarno cita (`rules` profila; ciljane
 vrijednosti racuna `paramsForCheck` u `src/ui/repair-items.ts`), a provenijencija
@@ -25,10 +25,10 @@ pravilo nije vezano uz potvrdjen izvor - ne nagadja se.
 
 ## Opseg
 
-- profila: **754**
+- profila: **724**
 - s popravkom po UPUTI FAKULTETA: **464**
-- samo univerzalna higijena (prazni odlomci), bez potvrdjenih tehnickih pravila: **290**
-- ukupno stavki recepta: **3924**
+- samo univerzalna higijena (prazni odlomci), bez potvrdjenih tehnickih pravila: **260**
+- ukupno stavki recepta: **3864**
 
 Sto se NE popravlja automatski: sadrzaj, argument, citati i literatura (osim provjere
 postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
@@ -6916,30 +6916,11 @@ nametali vrijednost koju fakultet nije propisao.
 - `ba-evropski-univerzitet-kallos-tuzla-pf-seminarski` (Pravni fakultet, Evropski univerzitet Kallos Tuzla · seminarski rad)
 - `ba-evropski-univerzitet-kallos-tuzla-sve-seminarski` (Evropski univerzitet Kallos Tuzla · seminarski rad)
 - `ba-evropski-univerzitet-kallos-tuzla-tf-seminarski` (Tehnički fakultet, Evropski univerzitet Kallos Tuzla · seminarski rad)
-- `ba-internacionalni-univerzitet-u-sarajevu-aide-diplomski` (Artificial Intelligence and Data Engineering, International University of Sarajevo · magistarski rad)
-- `ba-internacionalni-univerzitet-u-sarajevu-aide-doktorski` (Artificial Intelligence and Data Engineering, International University of Sarajevo · doktorski rad)
-- `ba-internacionalni-univerzitet-u-sarajevu-arch-diplomski` (Architecture, International University of Sarajevo · magistarski rad)
-- `ba-internacionalni-univerzitet-u-sarajevu-arch-doktorski` (Architecture, International University of Sarajevo · doktorski rad)
-- `ba-internacionalni-univerzitet-u-sarajevu-ceit-diplomski` (Computer Education and Instructional Technology, International University of Sarajevo · magistarski rad)
-- `ba-internacionalni-univerzitet-u-sarajevu-ceit-doktorski` (Computer Education and Instructional Technology, International University of Sarajevo · doktorski rad)
-- `ba-internacionalni-univerzitet-u-sarajevu-cse-diplomski` (Computer Sciences and Engineering, International University of Sarajevo · magistarski rad)
-- `ba-internacionalni-univerzitet-u-sarajevu-cse-doktorski` (Computer Sciences and Engineering, International University of Sarajevo · doktorski rad)
-- `ba-internacionalni-univerzitet-u-sarajevu-cult-diplomski` (Cultural Studies, International University of Sarajevo · magistarski rad)
-- `ba-internacionalni-univerzitet-u-sarajevu-cult-doktorski` (Cultural Studies, International University of Sarajevo · doktorski rad)
-- `ba-internacionalni-univerzitet-u-sarajevu-dmed-diplomski` (Dental Medicine, International University of Sarajevo · magistarski rad)
-- `ba-internacionalni-univerzitet-u-sarajevu-dmed-doktorski` (Dental Medicine, International University of Sarajevo · doktorski rad)
-- `ba-internacionalni-univerzitet-u-sarajevu-econ-diplomski` (Economics, International University of Sarajevo · magistarski rad)
-- `ba-internacionalni-univerzitet-u-sarajevu-econ-doktorski` (Economics, International University of Sarajevo · doktorski rad)
-- `ba-internacionalni-univerzitet-u-sarajevu-ee-diplomski` (Electrical and Electronics Engineering, International University of Sarajevo · magistarski rad)
-- `ba-internacionalni-univerzitet-u-sarajevu-ee-doktorski` (Electrical and Electronics Engineering, International University of Sarajevo · doktorski rad)
-- `ba-internacionalni-univerzitet-u-sarajevu-elit-diplomski` (English Language and Literature, International University of Sarajevo · magistarski rad)
-- `ba-internacionalni-univerzitet-u-sarajevu-elit-doktorski` (English Language and Literature, International University of Sarajevo · doktorski rad)
-- `ba-internacionalni-univerzitet-u-sarajevu-elt-diplomski` (English Language and Literature, Teaching, International University of Sarajevo · magistarski rad)
-- `ba-internacionalni-univerzitet-u-sarajevu-elt-doktorski` (English Language and Literature, Teaching, International University of Sarajevo · doktorski rad)
 - `ba-internacionalni-univerzitet-u-sarajevu-fass-diplomski` (Faculty of Arts and Social Sciences, International University of Sarajevo · magistarski rad)
 - `ba-internacionalni-univerzitet-u-sarajevu-fass-doktorski` (Faculty of Arts and Social Sciences, International University of Sarajevo · doktorski rad)
 - `ba-internacionalni-univerzitet-u-sarajevu-fba-diplomski` (Faculty of Business and Administration, International University of Sarajevo · magistarski rad)
 - `ba-internacionalni-univerzitet-u-sarajevu-fba-doktorski` (Faculty of Business and Administration, International University of Sarajevo · doktorski rad)
+- `ba-internacionalni-univerzitet-u-sarajevu-fba-zavrsni` (Faculty of Business and Administration, International University of Sarajevo · završni rad)
 - `ba-internacionalni-univerzitet-u-sarajevu-fedu-diplomski` (Faculty of Education, International University of Sarajevo · magistarski rad)
 - `ba-internacionalni-univerzitet-u-sarajevu-fedu-doktorski` (Faculty of Education, International University of Sarajevo · doktorski rad)
 - `ba-internacionalni-univerzitet-u-sarajevu-fens-diplomski` (Faculty of Engineering and Natural Sciences, International University of Sarajevo · magistarski rad)
@@ -6949,32 +6930,6 @@ nametali vrijednost koju fakultet nije propisao.
 - `ba-internacionalni-univerzitet-u-sarajevu-flw-doktorski` (Faculty of Law, International University of Sarajevo · doktorski rad)
 - `ba-internacionalni-univerzitet-u-sarajevu-fms-diplomski` (Faculty of Medical Sciences, International University of Sarajevo · magistarski rad)
 - `ba-internacionalni-univerzitet-u-sarajevu-fms-doktorski` (Faculty of Medical Sciences, International University of Sarajevo · doktorski rad)
-- `ba-internacionalni-univerzitet-u-sarajevu-gbe-diplomski` (Genetics and Bioengineering, International University of Sarajevo · magistarski rad)
-- `ba-internacionalni-univerzitet-u-sarajevu-gbe-doktorski` (Genetics and Bioengineering, International University of Sarajevo · doktorski rad)
-- `ba-internacionalni-univerzitet-u-sarajevu-htm-diplomski` (Hospitality and Tourism Management, International University of Sarajevo · magistarski rad)
-- `ba-internacionalni-univerzitet-u-sarajevu-htm-doktorski` (Hospitality and Tourism Management, International University of Sarajevo · doktorski rad)
-- `ba-internacionalni-univerzitet-u-sarajevu-ibf-diplomski` (International Business and Finance, International University of Sarajevo · magistarski rad)
-- `ba-internacionalni-univerzitet-u-sarajevu-ibf-doktorski` (International Business and Finance, International University of Sarajevo · doktorski rad)
-- `ba-internacionalni-univerzitet-u-sarajevu-ie-diplomski` (Industrial Engineering, International University of Sarajevo · magistarski rad)
-- `ba-internacionalni-univerzitet-u-sarajevu-ie-doktorski` (Industrial Engineering, International University of Sarajevo · doktorski rad)
-- `ba-internacionalni-univerzitet-u-sarajevu-mac-diplomski` (Media and Communication, International University of Sarajevo · magistarski rad)
-- `ba-internacionalni-univerzitet-u-sarajevu-mac-doktorski` (Media and Communication, International University of Sarajevo · doktorski rad)
-- `ba-internacionalni-univerzitet-u-sarajevu-man-diplomski` (Management, International University of Sarajevo · magistarski rad)
-- `ba-internacionalni-univerzitet-u-sarajevu-man-doktorski` (Management, International University of Sarajevo · doktorski rad)
-- `ba-internacionalni-univerzitet-u-sarajevu-me-diplomski` (Mechanical Engineering, International University of Sarajevo · magistarski rad)
-- `ba-internacionalni-univerzitet-u-sarajevu-me-doktorski` (Mechanical Engineering, International University of Sarajevo · doktorski rad)
-- `ba-internacionalni-univerzitet-u-sarajevu-med-diplomski` (Medicine, International University of Sarajevo · magistarski rad)
-- `ba-internacionalni-univerzitet-u-sarajevu-med-doktorski` (Medicine, International University of Sarajevo · doktorski rad)
-- `ba-internacionalni-univerzitet-u-sarajevu-psir-diplomski` (Political Science and International Relations, International University of Sarajevo · magistarski rad)
-- `ba-internacionalni-univerzitet-u-sarajevu-psir-doktorski` (Political Science and International Relations, International University of Sarajevo · doktorski rad)
-- `ba-internacionalni-univerzitet-u-sarajevu-psy-diplomski` (Psychology, International University of Sarajevo · magistarski rad)
-- `ba-internacionalni-univerzitet-u-sarajevu-psy-doktorski` (Psychology, International University of Sarajevo · doktorski rad)
-- `ba-internacionalni-univerzitet-u-sarajevu-se-diplomski` (Software Engineering, International University of Sarajevo · magistarski rad)
-- `ba-internacionalni-univerzitet-u-sarajevu-se-doktorski` (Software Engineering, International University of Sarajevo · doktorski rad)
-- `ba-internacionalni-univerzitet-u-sarajevu-tlt-diplomski` (Turkish Language and Literature, International University of Sarajevo · magistarski rad)
-- `ba-internacionalni-univerzitet-u-sarajevu-tlt-doktorski` (Turkish Language and Literature, International University of Sarajevo · doktorski rad)
-- `ba-internacionalni-univerzitet-u-sarajevu-vacd-diplomski` (Visual Arts and Visual Communications Design, International University of Sarajevo · magistarski rad)
-- `ba-internacionalni-univerzitet-u-sarajevu-vacd-doktorski` (Visual Arts and Visual Communications Design, International University of Sarajevo · doktorski rad)
 - `ba-ipi-sve-zavrsni` (IPI Akademija · završni rad)
 - `ba-ius-sve-diplomski` (International University of Sarajevo · magistarski rad)
 - `ba-ius-sve-doktorski` (International University of Sarajevo · doktorski rad)
@@ -7103,6 +7058,22 @@ nametali vrijednost koju fakultet nije propisao.
 - `ba-unsa-gf-diplomski` (Građevinski fakultet, Univerzitet u Sarajevu · magistarski rad)
 - `ba-unsa-mf-zavrsni` (Medicinski fakultet, Univerzitet u Sarajevu · završni rad)
 - `ba-unsa-ppf-zavrsni` (Poljoprivredno-prehrambeni fakultet, Univerzitet u Sarajevu · završni rad)
+- `ba-unvi-fakultet-informacionih-tehnologija-diplomski` (Fakultet informacijskih tehnologija, Sveučilište/Univerzitet "Vitez" · magistarski rad)
+- `ba-unvi-fakultet-informacionih-tehnologija-doktorski` (Fakultet informacijskih tehnologija, Sveučilište/Univerzitet "Vitez" · doktorski rad)
+- `ba-unvi-fakultet-informacionih-tehnologija-seminarski` (Fakultet informacijskih tehnologija, Sveučilište/Univerzitet "Vitez" · seminarski rad)
+- `ba-unvi-fakultet-informacionih-tehnologija-zavrsni` (Fakultet informacijskih tehnologija, Sveučilište/Univerzitet "Vitez" · završni rad)
+- `ba-unvi-fakultet-poslovne-ekonomije-diplomski` (Fakultet poslovne ekonomije, Sveučilište/Univerzitet "Vitez" · magistarski rad)
+- `ba-unvi-fakultet-poslovne-ekonomije-doktorski` (Fakultet poslovne ekonomije, Sveučilište/Univerzitet "Vitez" · doktorski rad)
+- `ba-unvi-fakultet-poslovne-ekonomije-seminarski` (Fakultet poslovne ekonomije, Sveučilište/Univerzitet "Vitez" · seminarski rad)
+- `ba-unvi-fakultet-poslovne-ekonomije-zavrsni` (Fakultet poslovne ekonomije, Sveučilište/Univerzitet "Vitez" · završni rad)
+- `ba-unvi-fakultet-zdravstvenih-studija-diplomski` (Fakultet zdravstvenih studija, Sveučilište/Univerzitet "Vitez" · magistarski rad)
+- `ba-unvi-fakultet-zdravstvenih-studija-doktorski` (Fakultet zdravstvenih studija, Sveučilište/Univerzitet "Vitez" · doktorski rad)
+- `ba-unvi-fakultet-zdravstvenih-studija-seminarski` (Fakultet zdravstvenih studija, Sveučilište/Univerzitet "Vitez" · seminarski rad)
+- `ba-unvi-fakultet-zdravstvenih-studija-zavrsni` (Fakultet zdravstvenih studija, Sveučilište/Univerzitet "Vitez" · završni rad)
+- `ba-unvi-pravni-fakultet-diplomski` (Pravni fakultet, Sveučilište/Univerzitet "Vitez" · magistarski rad)
+- `ba-unvi-pravni-fakultet-doktorski` (Pravni fakultet, Sveučilište/Univerzitet "Vitez" · doktorski rad)
+- `ba-unvi-pravni-fakultet-seminarski` (Pravni fakultet, Sveučilište/Univerzitet "Vitez" · seminarski rad)
+- `ba-unvi-pravni-fakultet-zavrsni` (Pravni fakultet, Sveučilište/Univerzitet "Vitez" · završni rad)
 - `ba-unvi-sve-diplomski` (Sveučilište/Univerzitet "Vitez" · magistarski rad)
 - `ba-unvi-sve-doktorski` (Sveučilište/Univerzitet "Vitez" · doktorski rad)
 - `ba-unvi-sve-seminarski` (Sveučilište/Univerzitet "Vitez" · seminarski rad)
@@ -7148,7 +7119,6 @@ nametali vrijednost koju fakultet nije propisao.
 - `ba-visoka-skola-logos-centar-mostaru-sve-zavrsni` (Visoka škola "Logos centar" Mostar · završni rad)
 - `ba-visoka-skola-za-turizam-i-hotelijerstvo-trebinje-sve-diplomski` (Visoka škola za turizam i hotelijerstvo Trebinje · diplomski rad)
 - `ba-vstim-sve-zavrsni` (VSTIM · završni rad)
-- `ba-vstim-vstim-konjic-zavrsni` (Visoka škola za turizam i menadžment Konjic, VSTIM · završni rad)
 - `dizajn-diplomski` (Studij dizajna (Arhitektonski fakultet), diplomski rad)
 - `ebus-diplomski` (Europska poslovna skola Zagreb, diplomski (specijalisticki) rad)
 - `ebus-zavrsni` (Europska poslovna skola Zagreb, zavrsni rad)

@@ -282,126 +282,6 @@
     "toc",
     "page-numbers"
   ],
-  "ba-internacionalni-univerzitet-u-sarajevu-aide-diplomski": [
-    "justify",
-    "paper-size",
-    "toc",
-    "page-numbers"
-  ],
-  "ba-internacionalni-univerzitet-u-sarajevu-aide-doktorski": [
-    "justify",
-    "paper-size",
-    "toc",
-    "page-numbers"
-  ],
-  "ba-internacionalni-univerzitet-u-sarajevu-arch-diplomski": [
-    "justify",
-    "paper-size",
-    "toc",
-    "page-numbers"
-  ],
-  "ba-internacionalni-univerzitet-u-sarajevu-arch-doktorski": [
-    "justify",
-    "paper-size",
-    "toc",
-    "page-numbers"
-  ],
-  "ba-internacionalni-univerzitet-u-sarajevu-ceit-diplomski": [
-    "justify",
-    "paper-size",
-    "toc",
-    "page-numbers"
-  ],
-  "ba-internacionalni-univerzitet-u-sarajevu-ceit-doktorski": [
-    "justify",
-    "paper-size",
-    "toc",
-    "page-numbers"
-  ],
-  "ba-internacionalni-univerzitet-u-sarajevu-cse-diplomski": [
-    "justify",
-    "paper-size",
-    "toc",
-    "page-numbers"
-  ],
-  "ba-internacionalni-univerzitet-u-sarajevu-cse-doktorski": [
-    "justify",
-    "paper-size",
-    "toc",
-    "page-numbers"
-  ],
-  "ba-internacionalni-univerzitet-u-sarajevu-cult-diplomski": [
-    "justify",
-    "paper-size",
-    "toc",
-    "page-numbers"
-  ],
-  "ba-internacionalni-univerzitet-u-sarajevu-cult-doktorski": [
-    "justify",
-    "paper-size",
-    "toc",
-    "page-numbers"
-  ],
-  "ba-internacionalni-univerzitet-u-sarajevu-dmed-diplomski": [
-    "justify",
-    "paper-size",
-    "toc",
-    "page-numbers"
-  ],
-  "ba-internacionalni-univerzitet-u-sarajevu-dmed-doktorski": [
-    "justify",
-    "paper-size",
-    "toc",
-    "page-numbers"
-  ],
-  "ba-internacionalni-univerzitet-u-sarajevu-econ-diplomski": [
-    "justify",
-    "paper-size",
-    "toc",
-    "page-numbers"
-  ],
-  "ba-internacionalni-univerzitet-u-sarajevu-econ-doktorski": [
-    "justify",
-    "paper-size",
-    "toc",
-    "page-numbers"
-  ],
-  "ba-internacionalni-univerzitet-u-sarajevu-ee-diplomski": [
-    "justify",
-    "paper-size",
-    "toc",
-    "page-numbers"
-  ],
-  "ba-internacionalni-univerzitet-u-sarajevu-ee-doktorski": [
-    "justify",
-    "paper-size",
-    "toc",
-    "page-numbers"
-  ],
-  "ba-internacionalni-univerzitet-u-sarajevu-elit-diplomski": [
-    "justify",
-    "paper-size",
-    "toc",
-    "page-numbers"
-  ],
-  "ba-internacionalni-univerzitet-u-sarajevu-elit-doktorski": [
-    "justify",
-    "paper-size",
-    "toc",
-    "page-numbers"
-  ],
-  "ba-internacionalni-univerzitet-u-sarajevu-elt-diplomski": [
-    "justify",
-    "paper-size",
-    "toc",
-    "page-numbers"
-  ],
-  "ba-internacionalni-univerzitet-u-sarajevu-elt-doktorski": [
-    "justify",
-    "paper-size",
-    "toc",
-    "page-numbers"
-  ],
   "ba-internacionalni-univerzitet-u-sarajevu-fass-diplomski": [
     "justify",
     "paper-size",
@@ -421,6 +301,13 @@
     "page-numbers"
   ],
   "ba-internacionalni-univerzitet-u-sarajevu-fba-doktorski": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "ba-internacionalni-univerzitet-u-sarajevu-fba-zavrsni": [
+    "line-spacing",
     "justify",
     "paper-size",
     "toc",
@@ -475,162 +362,6 @@
     "page-numbers"
   ],
   "ba-internacionalni-univerzitet-u-sarajevu-fms-doktorski": [
-    "justify",
-    "paper-size",
-    "toc",
-    "page-numbers"
-  ],
-  "ba-internacionalni-univerzitet-u-sarajevu-gbe-diplomski": [
-    "justify",
-    "paper-size",
-    "toc",
-    "page-numbers"
-  ],
-  "ba-internacionalni-univerzitet-u-sarajevu-gbe-doktorski": [
-    "justify",
-    "paper-size",
-    "toc",
-    "page-numbers"
-  ],
-  "ba-internacionalni-univerzitet-u-sarajevu-htm-diplomski": [
-    "justify",
-    "paper-size",
-    "toc",
-    "page-numbers"
-  ],
-  "ba-internacionalni-univerzitet-u-sarajevu-htm-doktorski": [
-    "justify",
-    "paper-size",
-    "toc",
-    "page-numbers"
-  ],
-  "ba-internacionalni-univerzitet-u-sarajevu-ibf-diplomski": [
-    "justify",
-    "paper-size",
-    "toc",
-    "page-numbers"
-  ],
-  "ba-internacionalni-univerzitet-u-sarajevu-ibf-doktorski": [
-    "justify",
-    "paper-size",
-    "toc",
-    "page-numbers"
-  ],
-  "ba-internacionalni-univerzitet-u-sarajevu-ie-diplomski": [
-    "justify",
-    "paper-size",
-    "toc",
-    "page-numbers"
-  ],
-  "ba-internacionalni-univerzitet-u-sarajevu-ie-doktorski": [
-    "justify",
-    "paper-size",
-    "toc",
-    "page-numbers"
-  ],
-  "ba-internacionalni-univerzitet-u-sarajevu-mac-diplomski": [
-    "justify",
-    "paper-size",
-    "toc",
-    "page-numbers"
-  ],
-  "ba-internacionalni-univerzitet-u-sarajevu-mac-doktorski": [
-    "justify",
-    "paper-size",
-    "toc",
-    "page-numbers"
-  ],
-  "ba-internacionalni-univerzitet-u-sarajevu-man-diplomski": [
-    "justify",
-    "paper-size",
-    "toc",
-    "page-numbers"
-  ],
-  "ba-internacionalni-univerzitet-u-sarajevu-man-doktorski": [
-    "justify",
-    "paper-size",
-    "toc",
-    "page-numbers"
-  ],
-  "ba-internacionalni-univerzitet-u-sarajevu-me-diplomski": [
-    "justify",
-    "paper-size",
-    "toc",
-    "page-numbers"
-  ],
-  "ba-internacionalni-univerzitet-u-sarajevu-me-doktorski": [
-    "justify",
-    "paper-size",
-    "toc",
-    "page-numbers"
-  ],
-  "ba-internacionalni-univerzitet-u-sarajevu-med-diplomski": [
-    "justify",
-    "paper-size",
-    "toc",
-    "page-numbers"
-  ],
-  "ba-internacionalni-univerzitet-u-sarajevu-med-doktorski": [
-    "justify",
-    "paper-size",
-    "toc",
-    "page-numbers"
-  ],
-  "ba-internacionalni-univerzitet-u-sarajevu-psir-diplomski": [
-    "justify",
-    "paper-size",
-    "toc",
-    "page-numbers"
-  ],
-  "ba-internacionalni-univerzitet-u-sarajevu-psir-doktorski": [
-    "justify",
-    "paper-size",
-    "toc",
-    "page-numbers"
-  ],
-  "ba-internacionalni-univerzitet-u-sarajevu-psy-diplomski": [
-    "justify",
-    "paper-size",
-    "toc",
-    "page-numbers"
-  ],
-  "ba-internacionalni-univerzitet-u-sarajevu-psy-doktorski": [
-    "justify",
-    "paper-size",
-    "toc",
-    "page-numbers"
-  ],
-  "ba-internacionalni-univerzitet-u-sarajevu-se-diplomski": [
-    "justify",
-    "paper-size",
-    "toc",
-    "page-numbers"
-  ],
-  "ba-internacionalni-univerzitet-u-sarajevu-se-doktorski": [
-    "justify",
-    "paper-size",
-    "toc",
-    "page-numbers"
-  ],
-  "ba-internacionalni-univerzitet-u-sarajevu-tlt-diplomski": [
-    "justify",
-    "paper-size",
-    "toc",
-    "page-numbers"
-  ],
-  "ba-internacionalni-univerzitet-u-sarajevu-tlt-doktorski": [
-    "justify",
-    "paper-size",
-    "toc",
-    "page-numbers"
-  ],
-  "ba-internacionalni-univerzitet-u-sarajevu-vacd-diplomski": [
-    "justify",
-    "paper-size",
-    "toc",
-    "page-numbers"
-  ],
-  "ba-internacionalni-univerzitet-u-sarajevu-vacd-doktorski": [
     "justify",
     "paper-size",
     "toc",
@@ -1603,6 +1334,102 @@
     "toc",
     "page-numbers"
   ],
+  "ba-unvi-fakultet-informacionih-tehnologija-diplomski": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "ba-unvi-fakultet-informacionih-tehnologija-doktorski": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "ba-unvi-fakultet-informacionih-tehnologija-seminarski": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "ba-unvi-fakultet-informacionih-tehnologija-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "ba-unvi-fakultet-poslovne-ekonomije-diplomski": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "ba-unvi-fakultet-poslovne-ekonomije-doktorski": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "ba-unvi-fakultet-poslovne-ekonomije-seminarski": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "ba-unvi-fakultet-poslovne-ekonomije-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "ba-unvi-fakultet-zdravstvenih-studija-diplomski": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "ba-unvi-fakultet-zdravstvenih-studija-doktorski": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "ba-unvi-fakultet-zdravstvenih-studija-seminarski": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "ba-unvi-fakultet-zdravstvenih-studija-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "ba-unvi-pravni-fakultet-diplomski": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "ba-unvi-pravni-fakultet-doktorski": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "ba-unvi-pravni-fakultet-seminarski": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "ba-unvi-pravni-fakultet-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
   "ba-unvi-sve-diplomski": [
     "justify",
     "paper-size",
@@ -1951,14 +1778,6 @@
     "page-numbers"
   ],
   "ba-vstim-sve-zavrsni": [
-    "line-spacing",
-    "margins",
-    "justify",
-    "paper-size",
-    "toc",
-    "page-numbers"
-  ],
-  "ba-vstim-vstim-konjic-zavrsni": [
     "line-spacing",
     "margins",
     "justify",

@@ -3,8 +3,8 @@
   "schemaVersion": 1,
   "source": "lekta data/profiles/verified-profiles.json",
   "counts": {
-   "units": 263,
-   "profiles": 752
+   "units": 243,
+   "profiles": 722
   },
   "statusLabels": {
    "verified": "Pravila potvrđena",
@@ -179,86 +179,6 @@
    ]
   },
   {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-aide",
-   "name": "BA-INTERNACIONALNI-UNIVERZITET-U-SARAJEVU-AIDE",
-   "profiles": [
-    "ba-internacionalni-univerzitet-u-sarajevu-aide-diplomski",
-    "ba-internacionalni-univerzitet-u-sarajevu-aide-doktorski"
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-arch",
-   "name": "BA-INTERNACIONALNI-UNIVERZITET-U-SARAJEVU-ARCH",
-   "profiles": [
-    "ba-internacionalni-univerzitet-u-sarajevu-arch-diplomski",
-    "ba-internacionalni-univerzitet-u-sarajevu-arch-doktorski"
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-ceit",
-   "name": "BA-INTERNACIONALNI-UNIVERZITET-U-SARAJEVU-CEIT",
-   "profiles": [
-    "ba-internacionalni-univerzitet-u-sarajevu-ceit-diplomski",
-    "ba-internacionalni-univerzitet-u-sarajevu-ceit-doktorski"
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-cse",
-   "name": "BA-INTERNACIONALNI-UNIVERZITET-U-SARAJEVU-CSE",
-   "profiles": [
-    "ba-internacionalni-univerzitet-u-sarajevu-cse-diplomski",
-    "ba-internacionalni-univerzitet-u-sarajevu-cse-doktorski"
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-cult",
-   "name": "BA-INTERNACIONALNI-UNIVERZITET-U-SARAJEVU-CULT",
-   "profiles": [
-    "ba-internacionalni-univerzitet-u-sarajevu-cult-diplomski",
-    "ba-internacionalni-univerzitet-u-sarajevu-cult-doktorski"
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-dmed",
-   "name": "BA-INTERNACIONALNI-UNIVERZITET-U-SARAJEVU-DMED",
-   "profiles": [
-    "ba-internacionalni-univerzitet-u-sarajevu-dmed-diplomski",
-    "ba-internacionalni-univerzitet-u-sarajevu-dmed-doktorski"
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-econ",
-   "name": "BA-INTERNACIONALNI-UNIVERZITET-U-SARAJEVU-ECON",
-   "profiles": [
-    "ba-internacionalni-univerzitet-u-sarajevu-econ-diplomski",
-    "ba-internacionalni-univerzitet-u-sarajevu-econ-doktorski"
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-ee",
-   "name": "BA-INTERNACIONALNI-UNIVERZITET-U-SARAJEVU-EE",
-   "profiles": [
-    "ba-internacionalni-univerzitet-u-sarajevu-ee-diplomski",
-    "ba-internacionalni-univerzitet-u-sarajevu-ee-doktorski"
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-elit",
-   "name": "BA-INTERNACIONALNI-UNIVERZITET-U-SARAJEVU-ELIT",
-   "profiles": [
-    "ba-internacionalni-univerzitet-u-sarajevu-elit-diplomski",
-    "ba-internacionalni-univerzitet-u-sarajevu-elit-doktorski"
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-elt",
-   "name": "BA-INTERNACIONALNI-UNIVERZITET-U-SARAJEVU-ELT",
-   "profiles": [
-    "ba-internacionalni-univerzitet-u-sarajevu-elt-diplomski",
-    "ba-internacionalni-univerzitet-u-sarajevu-elt-doktorski"
-   ]
-  },
-  {
    "id": "ba-internacionalni-univerzitet-u-sarajevu-fass",
    "name": "BA-INTERNACIONALNI-UNIVERZITET-U-SARAJEVU-FASS",
    "profiles": [
@@ -271,7 +191,8 @@
    "name": "BA-INTERNACIONALNI-UNIVERZITET-U-SARAJEVU-FBA",
    "profiles": [
     "ba-internacionalni-univerzitet-u-sarajevu-fba-diplomski",
-    "ba-internacionalni-univerzitet-u-sarajevu-fba-doktorski"
+    "ba-internacionalni-univerzitet-u-sarajevu-fba-doktorski",
+    "ba-internacionalni-univerzitet-u-sarajevu-fba-zavrsni"
    ]
   },
   {
@@ -305,110 +226,6 @@
    "profiles": [
     "ba-internacionalni-univerzitet-u-sarajevu-fms-diplomski",
     "ba-internacionalni-univerzitet-u-sarajevu-fms-doktorski"
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-gbe",
-   "name": "BA-INTERNACIONALNI-UNIVERZITET-U-SARAJEVU-GBE",
-   "profiles": [
-    "ba-internacionalni-univerzitet-u-sarajevu-gbe-diplomski",
-    "ba-internacionalni-univerzitet-u-sarajevu-gbe-doktorski"
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-htm",
-   "name": "BA-INTERNACIONALNI-UNIVERZITET-U-SARAJEVU-HTM",
-   "profiles": [
-    "ba-internacionalni-univerzitet-u-sarajevu-htm-diplomski",
-    "ba-internacionalni-univerzitet-u-sarajevu-htm-doktorski"
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-ibf",
-   "name": "BA-INTERNACIONALNI-UNIVERZITET-U-SARAJEVU-IBF",
-   "profiles": [
-    "ba-internacionalni-univerzitet-u-sarajevu-ibf-diplomski",
-    "ba-internacionalni-univerzitet-u-sarajevu-ibf-doktorski"
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-ie",
-   "name": "BA-INTERNACIONALNI-UNIVERZITET-U-SARAJEVU-IE",
-   "profiles": [
-    "ba-internacionalni-univerzitet-u-sarajevu-ie-diplomski",
-    "ba-internacionalni-univerzitet-u-sarajevu-ie-doktorski"
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-mac",
-   "name": "BA-INTERNACIONALNI-UNIVERZITET-U-SARAJEVU-MAC",
-   "profiles": [
-    "ba-internacionalni-univerzitet-u-sarajevu-mac-diplomski",
-    "ba-internacionalni-univerzitet-u-sarajevu-mac-doktorski"
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-man",
-   "name": "BA-INTERNACIONALNI-UNIVERZITET-U-SARAJEVU-MAN",
-   "profiles": [
-    "ba-internacionalni-univerzitet-u-sarajevu-man-diplomski",
-    "ba-internacionalni-univerzitet-u-sarajevu-man-doktorski"
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-me",
-   "name": "BA-INTERNACIONALNI-UNIVERZITET-U-SARAJEVU-ME",
-   "profiles": [
-    "ba-internacionalni-univerzitet-u-sarajevu-me-diplomski",
-    "ba-internacionalni-univerzitet-u-sarajevu-me-doktorski"
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-med",
-   "name": "BA-INTERNACIONALNI-UNIVERZITET-U-SARAJEVU-MED",
-   "profiles": [
-    "ba-internacionalni-univerzitet-u-sarajevu-med-diplomski",
-    "ba-internacionalni-univerzitet-u-sarajevu-med-doktorski"
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-psir",
-   "name": "BA-INTERNACIONALNI-UNIVERZITET-U-SARAJEVU-PSIR",
-   "profiles": [
-    "ba-internacionalni-univerzitet-u-sarajevu-psir-diplomski",
-    "ba-internacionalni-univerzitet-u-sarajevu-psir-doktorski"
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-psy",
-   "name": "BA-INTERNACIONALNI-UNIVERZITET-U-SARAJEVU-PSY",
-   "profiles": [
-    "ba-internacionalni-univerzitet-u-sarajevu-psy-diplomski",
-    "ba-internacionalni-univerzitet-u-sarajevu-psy-doktorski"
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-se",
-   "name": "BA-INTERNACIONALNI-UNIVERZITET-U-SARAJEVU-SE",
-   "profiles": [
-    "ba-internacionalni-univerzitet-u-sarajevu-se-diplomski",
-    "ba-internacionalni-univerzitet-u-sarajevu-se-doktorski"
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-tlt",
-   "name": "BA-INTERNACIONALNI-UNIVERZITET-U-SARAJEVU-TLT",
-   "profiles": [
-    "ba-internacionalni-univerzitet-u-sarajevu-tlt-diplomski",
-    "ba-internacionalni-univerzitet-u-sarajevu-tlt-doktorski"
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-vacd",
-   "name": "BA-INTERNACIONALNI-UNIVERZITET-U-SARAJEVU-VACD",
-   "profiles": [
-    "ba-internacionalni-univerzitet-u-sarajevu-vacd-diplomski",
-    "ba-internacionalni-univerzitet-u-sarajevu-vacd-doktorski"
    ]
   },
   {
@@ -942,6 +759,46 @@
    ]
   },
   {
+   "id": "ba-unvi-fakultet-informacionih-tehnologija",
+   "name": "BA-UNVI-FAKULTET-INFORMACIONIH-TEHNOLOGIJA",
+   "profiles": [
+    "ba-unvi-fakultet-informacionih-tehnologija-diplomski",
+    "ba-unvi-fakultet-informacionih-tehnologija-doktorski",
+    "ba-unvi-fakultet-informacionih-tehnologija-seminarski",
+    "ba-unvi-fakultet-informacionih-tehnologija-zavrsni"
+   ]
+  },
+  {
+   "id": "ba-unvi-fakultet-poslovne-ekonomije",
+   "name": "BA-UNVI-FAKULTET-POSLOVNE-EKONOMIJE",
+   "profiles": [
+    "ba-unvi-fakultet-poslovne-ekonomije-diplomski",
+    "ba-unvi-fakultet-poslovne-ekonomije-doktorski",
+    "ba-unvi-fakultet-poslovne-ekonomije-seminarski",
+    "ba-unvi-fakultet-poslovne-ekonomije-zavrsni"
+   ]
+  },
+  {
+   "id": "ba-unvi-fakultet-zdravstvenih-studija",
+   "name": "BA-UNVI-FAKULTET-ZDRAVSTVENIH-STUDIJA",
+   "profiles": [
+    "ba-unvi-fakultet-zdravstvenih-studija-diplomski",
+    "ba-unvi-fakultet-zdravstvenih-studija-doktorski",
+    "ba-unvi-fakultet-zdravstvenih-studija-seminarski",
+    "ba-unvi-fakultet-zdravstvenih-studija-zavrsni"
+   ]
+  },
+  {
+   "id": "ba-unvi-pravni-fakultet",
+   "name": "BA-UNVI-PRAVNI-FAKULTET",
+   "profiles": [
+    "ba-unvi-pravni-fakultet-diplomski",
+    "ba-unvi-pravni-fakultet-doktorski",
+    "ba-unvi-pravni-fakultet-seminarski",
+    "ba-unvi-pravni-fakultet-zavrsni"
+   ]
+  },
+  {
    "id": "ba-unvi-sve",
    "name": "BA-UNVI-SVE",
    "profiles": [
@@ -1104,13 +961,6 @@
    "name": "BA-VSTIM-SVE",
    "profiles": [
     "ba-vstim-sve-zavrsni"
-   ]
-  },
-  {
-   "id": "ba-vstim-vstim-konjic",
-   "name": "BA-VSTIM-VSTIM-KONJIC",
-   "profiles": [
-    "ba-vstim-vstim-konjic-zavrsni"
    ]
   },
   {
@@ -4036,626 +3886,6 @@
    ]
   },
   {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-aide-diplomski",
-   "unitId": "ba-internacionalni-univerzitet-u-sarajevu-aide",
-   "label": "Artificial Intelligence and Data Engineering, International University of Sarajevo · magistarski rad",
-   "status": "partial",
-   "workTypes": [
-    "graduate"
-   ],
-   "verifiedAt": "2026-12-27",
-   "font": "Times New Roman",
-   "size": 12,
-   "spacing": 1.5,
-   "margins": {
-    "top": 2.5,
-    "right": 2.5,
-    "bottom": 3,
-    "left": 4
-   },
-   "facts": [
-    "Font: Times New Roman",
-    "Veličina slova: 12 pt",
-    "Prored: 1,5",
-    "Margine: gore 2,5, dolje 3, lijevo 4, desno 2,5 cm"
-   ],
-   "sources": [
-    {
-     "t": "International University of Sarajevo: Msc project and thesis template se 2025",
-     "u": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/msc_project_and_thesis_template_se_2025.docx"
-    }
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-aide-doktorski",
-   "unitId": "ba-internacionalni-univerzitet-u-sarajevu-aide",
-   "label": "Artificial Intelligence and Data Engineering, International University of Sarajevo · doktorski rad",
-   "status": "partial",
-   "workTypes": [
-    "doctoral"
-   ],
-   "verifiedAt": "2026-12-27",
-   "font": "Times New Roman",
-   "size": 12,
-   "spacing": 1.5,
-   "margins": {
-    "top": 2.5,
-    "right": 2.5,
-    "bottom": 3,
-    "left": 4
-   },
-   "facts": [
-    "Font: Times New Roman",
-    "Veličina slova: 12 pt",
-    "Prored: 1,5",
-    "Margine: gore 2,5, dolje 3, lijevo 4, desno 2,5 cm"
-   ],
-   "sources": [
-    {
-     "t": "International University of Sarajevo: Phd thesis template psy 2025",
-     "u": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/phd_thesis_template_psy_2025.docx"
-    }
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-arch-diplomski",
-   "unitId": "ba-internacionalni-univerzitet-u-sarajevu-arch",
-   "label": "Architecture, International University of Sarajevo · magistarski rad",
-   "status": "partial",
-   "workTypes": [
-    "graduate"
-   ],
-   "verifiedAt": "2026-12-27",
-   "font": "Times New Roman",
-   "size": 12,
-   "spacing": 1.5,
-   "margins": {
-    "top": 2.5,
-    "right": 2.5,
-    "bottom": 3,
-    "left": 4
-   },
-   "facts": [
-    "Font: Times New Roman",
-    "Veličina slova: 12 pt",
-    "Prored: 1,5",
-    "Margine: gore 2,5, dolje 3, lijevo 4, desno 2,5 cm"
-   ],
-   "sources": [
-    {
-     "t": "International University of Sarajevo: Msc project and thesis template se 2025",
-     "u": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/msc_project_and_thesis_template_se_2025.docx"
-    }
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-arch-doktorski",
-   "unitId": "ba-internacionalni-univerzitet-u-sarajevu-arch",
-   "label": "Architecture, International University of Sarajevo · doktorski rad",
-   "status": "partial",
-   "workTypes": [
-    "doctoral"
-   ],
-   "verifiedAt": "2026-12-27",
-   "font": "Times New Roman",
-   "size": 12,
-   "spacing": 1.5,
-   "margins": {
-    "top": 2.5,
-    "right": 2.5,
-    "bottom": 3,
-    "left": 4
-   },
-   "facts": [
-    "Font: Times New Roman",
-    "Veličina slova: 12 pt",
-    "Prored: 1,5",
-    "Margine: gore 2,5, dolje 3, lijevo 4, desno 2,5 cm"
-   ],
-   "sources": [
-    {
-     "t": "International University of Sarajevo: Phd thesis template psy 2025",
-     "u": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/phd_thesis_template_psy_2025.docx"
-    }
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-ceit-diplomski",
-   "unitId": "ba-internacionalni-univerzitet-u-sarajevu-ceit",
-   "label": "Computer Education and Instructional Technology, International University of Sarajevo · magistarski rad",
-   "status": "partial",
-   "workTypes": [
-    "graduate"
-   ],
-   "verifiedAt": "2026-12-27",
-   "font": "Times New Roman",
-   "size": 12,
-   "spacing": 1.5,
-   "margins": {
-    "top": 2.5,
-    "right": 2.5,
-    "bottom": 3,
-    "left": 4
-   },
-   "facts": [
-    "Font: Times New Roman",
-    "Veličina slova: 12 pt",
-    "Prored: 1,5",
-    "Margine: gore 2,5, dolje 3, lijevo 4, desno 2,5 cm"
-   ],
-   "sources": [
-    {
-     "t": "International University of Sarajevo: Msc project and thesis template se 2025",
-     "u": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/msc_project_and_thesis_template_se_2025.docx"
-    }
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-ceit-doktorski",
-   "unitId": "ba-internacionalni-univerzitet-u-sarajevu-ceit",
-   "label": "Computer Education and Instructional Technology, International University of Sarajevo · doktorski rad",
-   "status": "partial",
-   "workTypes": [
-    "doctoral"
-   ],
-   "verifiedAt": "2026-12-27",
-   "font": "Times New Roman",
-   "size": 12,
-   "spacing": 1.5,
-   "margins": {
-    "top": 2.5,
-    "right": 2.5,
-    "bottom": 3,
-    "left": 4
-   },
-   "facts": [
-    "Font: Times New Roman",
-    "Veličina slova: 12 pt",
-    "Prored: 1,5",
-    "Margine: gore 2,5, dolje 3, lijevo 4, desno 2,5 cm"
-   ],
-   "sources": [
-    {
-     "t": "International University of Sarajevo: Phd thesis template psy 2025",
-     "u": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/phd_thesis_template_psy_2025.docx"
-    }
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-cse-diplomski",
-   "unitId": "ba-internacionalni-univerzitet-u-sarajevu-cse",
-   "label": "Computer Sciences and Engineering, International University of Sarajevo · magistarski rad",
-   "status": "partial",
-   "workTypes": [
-    "graduate"
-   ],
-   "verifiedAt": "2026-12-27",
-   "font": "Times New Roman",
-   "size": 12,
-   "spacing": 1.5,
-   "margins": {
-    "top": 2.5,
-    "right": 2.5,
-    "bottom": 3,
-    "left": 4
-   },
-   "facts": [
-    "Font: Times New Roman",
-    "Veličina slova: 12 pt",
-    "Prored: 1,5",
-    "Margine: gore 2,5, dolje 3, lijevo 4, desno 2,5 cm"
-   ],
-   "sources": [
-    {
-     "t": "International University of Sarajevo: Msc project and thesis template se 2025",
-     "u": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/msc_project_and_thesis_template_se_2025.docx"
-    }
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-cse-doktorski",
-   "unitId": "ba-internacionalni-univerzitet-u-sarajevu-cse",
-   "label": "Computer Sciences and Engineering, International University of Sarajevo · doktorski rad",
-   "status": "partial",
-   "workTypes": [
-    "doctoral"
-   ],
-   "verifiedAt": "2026-12-27",
-   "font": "Times New Roman",
-   "size": 12,
-   "spacing": 1.5,
-   "margins": {
-    "top": 2.5,
-    "right": 2.5,
-    "bottom": 3,
-    "left": 4
-   },
-   "facts": [
-    "Font: Times New Roman",
-    "Veličina slova: 12 pt",
-    "Prored: 1,5",
-    "Margine: gore 2,5, dolje 3, lijevo 4, desno 2,5 cm"
-   ],
-   "sources": [
-    {
-     "t": "International University of Sarajevo: Phd thesis template psy 2025",
-     "u": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/phd_thesis_template_psy_2025.docx"
-    }
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-cult-diplomski",
-   "unitId": "ba-internacionalni-univerzitet-u-sarajevu-cult",
-   "label": "Cultural Studies, International University of Sarajevo · magistarski rad",
-   "status": "partial",
-   "workTypes": [
-    "graduate"
-   ],
-   "verifiedAt": "2026-12-27",
-   "font": "Times New Roman",
-   "size": 12,
-   "spacing": 1.5,
-   "margins": {
-    "top": 2.5,
-    "right": 2.5,
-    "bottom": 3,
-    "left": 4
-   },
-   "facts": [
-    "Font: Times New Roman",
-    "Veličina slova: 12 pt",
-    "Prored: 1,5",
-    "Margine: gore 2,5, dolje 3, lijevo 4, desno 2,5 cm"
-   ],
-   "sources": [
-    {
-     "t": "International University of Sarajevo: Msc project and thesis template se 2025",
-     "u": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/msc_project_and_thesis_template_se_2025.docx"
-    }
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-cult-doktorski",
-   "unitId": "ba-internacionalni-univerzitet-u-sarajevu-cult",
-   "label": "Cultural Studies, International University of Sarajevo · doktorski rad",
-   "status": "partial",
-   "workTypes": [
-    "doctoral"
-   ],
-   "verifiedAt": "2026-12-27",
-   "font": "Times New Roman",
-   "size": 12,
-   "spacing": 1.5,
-   "margins": {
-    "top": 2.5,
-    "right": 2.5,
-    "bottom": 3,
-    "left": 4
-   },
-   "facts": [
-    "Font: Times New Roman",
-    "Veličina slova: 12 pt",
-    "Prored: 1,5",
-    "Margine: gore 2,5, dolje 3, lijevo 4, desno 2,5 cm"
-   ],
-   "sources": [
-    {
-     "t": "International University of Sarajevo: Phd thesis template psy 2025",
-     "u": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/phd_thesis_template_psy_2025.docx"
-    }
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-dmed-diplomski",
-   "unitId": "ba-internacionalni-univerzitet-u-sarajevu-dmed",
-   "label": "Dental Medicine, International University of Sarajevo · magistarski rad",
-   "status": "partial",
-   "workTypes": [
-    "graduate"
-   ],
-   "verifiedAt": "2026-12-27",
-   "font": "Times New Roman",
-   "size": 12,
-   "spacing": 1.5,
-   "margins": {
-    "top": 2.5,
-    "right": 2.5,
-    "bottom": 3,
-    "left": 4
-   },
-   "facts": [
-    "Font: Times New Roman",
-    "Veličina slova: 12 pt",
-    "Prored: 1,5",
-    "Margine: gore 2,5, dolje 3, lijevo 4, desno 2,5 cm"
-   ],
-   "sources": [
-    {
-     "t": "International University of Sarajevo: Msc project and thesis template se 2025",
-     "u": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/msc_project_and_thesis_template_se_2025.docx"
-    }
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-dmed-doktorski",
-   "unitId": "ba-internacionalni-univerzitet-u-sarajevu-dmed",
-   "label": "Dental Medicine, International University of Sarajevo · doktorski rad",
-   "status": "partial",
-   "workTypes": [
-    "doctoral"
-   ],
-   "verifiedAt": "2026-12-27",
-   "font": "Times New Roman",
-   "size": 12,
-   "spacing": 1.5,
-   "margins": {
-    "top": 2.5,
-    "right": 2.5,
-    "bottom": 3,
-    "left": 4
-   },
-   "facts": [
-    "Font: Times New Roman",
-    "Veličina slova: 12 pt",
-    "Prored: 1,5",
-    "Margine: gore 2,5, dolje 3, lijevo 4, desno 2,5 cm"
-   ],
-   "sources": [
-    {
-     "t": "International University of Sarajevo: Phd thesis template psy 2025",
-     "u": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/phd_thesis_template_psy_2025.docx"
-    }
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-econ-diplomski",
-   "unitId": "ba-internacionalni-univerzitet-u-sarajevu-econ",
-   "label": "Economics, International University of Sarajevo · magistarski rad",
-   "status": "partial",
-   "workTypes": [
-    "graduate"
-   ],
-   "verifiedAt": "2026-12-27",
-   "font": "Times New Roman",
-   "size": 12,
-   "spacing": 1.5,
-   "margins": {
-    "top": 2.5,
-    "right": 2.5,
-    "bottom": 3,
-    "left": 4
-   },
-   "facts": [
-    "Font: Times New Roman",
-    "Veličina slova: 12 pt",
-    "Prored: 1,5",
-    "Margine: gore 2,5, dolje 3, lijevo 4, desno 2,5 cm"
-   ],
-   "sources": [
-    {
-     "t": "International University of Sarajevo: Msc project and thesis template se 2025",
-     "u": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/msc_project_and_thesis_template_se_2025.docx"
-    }
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-econ-doktorski",
-   "unitId": "ba-internacionalni-univerzitet-u-sarajevu-econ",
-   "label": "Economics, International University of Sarajevo · doktorski rad",
-   "status": "partial",
-   "workTypes": [
-    "doctoral"
-   ],
-   "verifiedAt": "2026-12-27",
-   "font": "Times New Roman",
-   "size": 12,
-   "spacing": 1.5,
-   "margins": {
-    "top": 2.5,
-    "right": 2.5,
-    "bottom": 3,
-    "left": 4
-   },
-   "facts": [
-    "Font: Times New Roman",
-    "Veličina slova: 12 pt",
-    "Prored: 1,5",
-    "Margine: gore 2,5, dolje 3, lijevo 4, desno 2,5 cm"
-   ],
-   "sources": [
-    {
-     "t": "International University of Sarajevo: Phd thesis template psy 2025",
-     "u": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/phd_thesis_template_psy_2025.docx"
-    }
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-ee-diplomski",
-   "unitId": "ba-internacionalni-univerzitet-u-sarajevu-ee",
-   "label": "Electrical and Electronics Engineering, International University of Sarajevo · magistarski rad",
-   "status": "partial",
-   "workTypes": [
-    "graduate"
-   ],
-   "verifiedAt": "2026-12-27",
-   "font": "Times New Roman",
-   "size": 12,
-   "spacing": 1.5,
-   "margins": {
-    "top": 2.5,
-    "right": 2.5,
-    "bottom": 3,
-    "left": 4
-   },
-   "facts": [
-    "Font: Times New Roman",
-    "Veličina slova: 12 pt",
-    "Prored: 1,5",
-    "Margine: gore 2,5, dolje 3, lijevo 4, desno 2,5 cm"
-   ],
-   "sources": [
-    {
-     "t": "International University of Sarajevo: Msc project and thesis template se 2025",
-     "u": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/msc_project_and_thesis_template_se_2025.docx"
-    }
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-ee-doktorski",
-   "unitId": "ba-internacionalni-univerzitet-u-sarajevu-ee",
-   "label": "Electrical and Electronics Engineering, International University of Sarajevo · doktorski rad",
-   "status": "partial",
-   "workTypes": [
-    "doctoral"
-   ],
-   "verifiedAt": "2026-12-27",
-   "font": "Times New Roman",
-   "size": 12,
-   "spacing": 1.5,
-   "margins": {
-    "top": 2.5,
-    "right": 2.5,
-    "bottom": 3,
-    "left": 4
-   },
-   "facts": [
-    "Font: Times New Roman",
-    "Veličina slova: 12 pt",
-    "Prored: 1,5",
-    "Margine: gore 2,5, dolje 3, lijevo 4, desno 2,5 cm"
-   ],
-   "sources": [
-    {
-     "t": "International University of Sarajevo: Phd thesis template psy 2025",
-     "u": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/phd_thesis_template_psy_2025.docx"
-    }
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-elit-diplomski",
-   "unitId": "ba-internacionalni-univerzitet-u-sarajevu-elit",
-   "label": "English Language and Literature, International University of Sarajevo · magistarski rad",
-   "status": "partial",
-   "workTypes": [
-    "graduate"
-   ],
-   "verifiedAt": "2026-12-27",
-   "font": "Times New Roman",
-   "size": 12,
-   "spacing": 1.5,
-   "margins": {
-    "top": 2.5,
-    "right": 2.5,
-    "bottom": 3,
-    "left": 4
-   },
-   "facts": [
-    "Font: Times New Roman",
-    "Veličina slova: 12 pt",
-    "Prored: 1,5",
-    "Margine: gore 2,5, dolje 3, lijevo 4, desno 2,5 cm"
-   ],
-   "sources": [
-    {
-     "t": "International University of Sarajevo: Msc project and thesis template se 2025",
-     "u": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/msc_project_and_thesis_template_se_2025.docx"
-    }
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-elit-doktorski",
-   "unitId": "ba-internacionalni-univerzitet-u-sarajevu-elit",
-   "label": "English Language and Literature, International University of Sarajevo · doktorski rad",
-   "status": "partial",
-   "workTypes": [
-    "doctoral"
-   ],
-   "verifiedAt": "2026-12-27",
-   "font": "Times New Roman",
-   "size": 12,
-   "spacing": 1.5,
-   "margins": {
-    "top": 2.5,
-    "right": 2.5,
-    "bottom": 3,
-    "left": 4
-   },
-   "facts": [
-    "Font: Times New Roman",
-    "Veličina slova: 12 pt",
-    "Prored: 1,5",
-    "Margine: gore 2,5, dolje 3, lijevo 4, desno 2,5 cm"
-   ],
-   "sources": [
-    {
-     "t": "International University of Sarajevo: Phd thesis template psy 2025",
-     "u": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/phd_thesis_template_psy_2025.docx"
-    }
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-elt-diplomski",
-   "unitId": "ba-internacionalni-univerzitet-u-sarajevu-elt",
-   "label": "English Language and Literature, Teaching, International University of Sarajevo · magistarski rad",
-   "status": "partial",
-   "workTypes": [
-    "graduate"
-   ],
-   "verifiedAt": "2026-12-27",
-   "font": "Times New Roman",
-   "size": 12,
-   "spacing": 1.5,
-   "margins": {
-    "top": 2.5,
-    "right": 2.5,
-    "bottom": 3,
-    "left": 4
-   },
-   "facts": [
-    "Font: Times New Roman",
-    "Veličina slova: 12 pt",
-    "Prored: 1,5",
-    "Margine: gore 2,5, dolje 3, lijevo 4, desno 2,5 cm"
-   ],
-   "sources": [
-    {
-     "t": "International University of Sarajevo: Msc project and thesis template se 2025",
-     "u": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/msc_project_and_thesis_template_se_2025.docx"
-    }
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-elt-doktorski",
-   "unitId": "ba-internacionalni-univerzitet-u-sarajevu-elt",
-   "label": "English Language and Literature, Teaching, International University of Sarajevo · doktorski rad",
-   "status": "partial",
-   "workTypes": [
-    "doctoral"
-   ],
-   "verifiedAt": "2026-12-27",
-   "font": "Times New Roman",
-   "size": 12,
-   "spacing": 1.5,
-   "margins": {
-    "top": 2.5,
-    "right": 2.5,
-    "bottom": 3,
-    "left": 4
-   },
-   "facts": [
-    "Font: Times New Roman",
-    "Veličina slova: 12 pt",
-    "Prored: 1,5",
-    "Margine: gore 2,5, dolje 3, lijevo 4, desno 2,5 cm"
-   ],
-   "sources": [
-    {
-     "t": "International University of Sarajevo: Phd thesis template psy 2025",
-     "u": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/phd_thesis_template_psy_2025.docx"
-    }
-   ]
-  },
-  {
    "id": "ba-internacionalni-univerzitet-u-sarajevu-fass-diplomski",
    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-fass",
    "label": "Faculty of Arts and Social Sciences, International University of Sarajevo · magistarski rad",
@@ -4680,6 +3910,10 @@
     "Margine: gore 2,5, dolje 3, lijevo 4, desno 2,5 cm"
    ],
    "sources": [
+    {
+     "t": "Fakultet umjetnosti i društvenih znanosti (FASS), International University of Sarajevo: Fass thesis dissertation manual 2023",
+     "u": "https://elit.ius.edu.ba/sites/default/files/docs/fass-thesis-dissertation-manual-2023.pdf"
+    },
     {
      "t": "International University of Sarajevo: Msc project and thesis template se 2025",
      "u": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/msc_project_and_thesis_template_se_2025.docx"
@@ -4712,6 +3946,10 @@
    ],
    "sources": [
     {
+     "t": "Fakultet umjetnosti i društvenih znanosti (FASS), International University of Sarajevo: Fass thesis dissertation manual 2023",
+     "u": "https://elit.ius.edu.ba/sites/default/files/docs/fass-thesis-dissertation-manual-2023.pdf"
+    },
+    {
      "t": "International University of Sarajevo: Phd thesis template psy 2025",
      "u": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/phd_thesis_template_psy_2025.docx"
     }
@@ -4742,6 +3980,10 @@
     "Margine: gore 2,5, dolje 3, lijevo 4, desno 2,5 cm"
    ],
    "sources": [
+    {
+     "t": "Projekti, radovi i disertacije (Comprehensive Manual), International University of Sarajevo: 4 fba comprehensive manual for projects theses and dissertations",
+     "u": "https://med.ius.edu.ba/sites/default/files/docs/4.-fba-comprehensive-manual-for-projects-theses-and-dissertations.pdf"
+    },
     {
      "t": "International University of Sarajevo: Msc project and thesis template se 2025",
      "u": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/msc_project_and_thesis_template_se_2025.docx"
@@ -4774,8 +4016,41 @@
    ],
    "sources": [
     {
+     "t": "Projekti, radovi i disertacije (Comprehensive Manual), International University of Sarajevo: 4 fba comprehensive manual for projects theses and dissertations",
+     "u": "https://med.ius.edu.ba/sites/default/files/docs/4.-fba-comprehensive-manual-for-projects-theses-and-dissertations.pdf"
+    },
+    {
      "t": "International University of Sarajevo: Phd thesis template psy 2025",
      "u": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/phd_thesis_template_psy_2025.docx"
+    }
+   ]
+  },
+  {
+   "id": "ba-internacionalni-univerzitet-u-sarajevu-fba-zavrsni",
+   "unitId": "ba-internacionalni-univerzitet-u-sarajevu-fba",
+   "label": "Faculty of Business and Administration, International University of Sarajevo · završni rad",
+   "status": "partial",
+   "workTypes": [
+    "final"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "margins": {
+    "top": 2.5,
+    "right": 2.5,
+    "bottom": 3,
+    "left": 4
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Margine: gore 2,5, dolje 3, lijevo 4, desno 2,5 cm"
+   ],
+   "sources": [
+    {
+     "t": "Projekti, radovi i disertacije (Comprehensive Manual), International University of Sarajevo: 4 fba comprehensive manual for projects theses and dissertations",
+     "u": "https://med.ius.edu.ba/sites/default/files/docs/4.-fba-comprehensive-manual-for-projects-theses-and-dissertations.pdf"
     }
    ]
   },
@@ -5039,812 +4314,6 @@
    "id": "ba-internacionalni-univerzitet-u-sarajevu-fms-doktorski",
    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-fms",
    "label": "Faculty of Medical Sciences, International University of Sarajevo · doktorski rad",
-   "status": "partial",
-   "workTypes": [
-    "doctoral"
-   ],
-   "verifiedAt": "2026-12-27",
-   "font": "Times New Roman",
-   "size": 12,
-   "spacing": 1.5,
-   "margins": {
-    "top": 2.5,
-    "right": 2.5,
-    "bottom": 3,
-    "left": 4
-   },
-   "facts": [
-    "Font: Times New Roman",
-    "Veličina slova: 12 pt",
-    "Prored: 1,5",
-    "Margine: gore 2,5, dolje 3, lijevo 4, desno 2,5 cm"
-   ],
-   "sources": [
-    {
-     "t": "International University of Sarajevo: Phd thesis template psy 2025",
-     "u": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/phd_thesis_template_psy_2025.docx"
-    }
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-gbe-diplomski",
-   "unitId": "ba-internacionalni-univerzitet-u-sarajevu-gbe",
-   "label": "Genetics and Bioengineering, International University of Sarajevo · magistarski rad",
-   "status": "partial",
-   "workTypes": [
-    "graduate"
-   ],
-   "verifiedAt": "2026-12-27",
-   "font": "Times New Roman",
-   "size": 12,
-   "spacing": 1.5,
-   "margins": {
-    "top": 2.5,
-    "right": 2.5,
-    "bottom": 3,
-    "left": 4
-   },
-   "facts": [
-    "Font: Times New Roman",
-    "Veličina slova: 12 pt",
-    "Prored: 1,5",
-    "Margine: gore 2,5, dolje 3, lijevo 4, desno 2,5 cm"
-   ],
-   "sources": [
-    {
-     "t": "International University of Sarajevo: Msc project and thesis template se 2025",
-     "u": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/msc_project_and_thesis_template_se_2025.docx"
-    }
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-gbe-doktorski",
-   "unitId": "ba-internacionalni-univerzitet-u-sarajevu-gbe",
-   "label": "Genetics and Bioengineering, International University of Sarajevo · doktorski rad",
-   "status": "partial",
-   "workTypes": [
-    "doctoral"
-   ],
-   "verifiedAt": "2026-12-27",
-   "font": "Times New Roman",
-   "size": 12,
-   "spacing": 1.5,
-   "margins": {
-    "top": 2.5,
-    "right": 2.5,
-    "bottom": 3,
-    "left": 4
-   },
-   "facts": [
-    "Font: Times New Roman",
-    "Veličina slova: 12 pt",
-    "Prored: 1,5",
-    "Margine: gore 2,5, dolje 3, lijevo 4, desno 2,5 cm"
-   ],
-   "sources": [
-    {
-     "t": "International University of Sarajevo: Phd thesis template psy 2025",
-     "u": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/phd_thesis_template_psy_2025.docx"
-    }
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-htm-diplomski",
-   "unitId": "ba-internacionalni-univerzitet-u-sarajevu-htm",
-   "label": "Hospitality and Tourism Management, International University of Sarajevo · magistarski rad",
-   "status": "partial",
-   "workTypes": [
-    "graduate"
-   ],
-   "verifiedAt": "2026-12-27",
-   "font": "Times New Roman",
-   "size": 12,
-   "spacing": 1.5,
-   "margins": {
-    "top": 2.5,
-    "right": 2.5,
-    "bottom": 3,
-    "left": 4
-   },
-   "facts": [
-    "Font: Times New Roman",
-    "Veličina slova: 12 pt",
-    "Prored: 1,5",
-    "Margine: gore 2,5, dolje 3, lijevo 4, desno 2,5 cm"
-   ],
-   "sources": [
-    {
-     "t": "International University of Sarajevo: Msc project and thesis template se 2025",
-     "u": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/msc_project_and_thesis_template_se_2025.docx"
-    }
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-htm-doktorski",
-   "unitId": "ba-internacionalni-univerzitet-u-sarajevu-htm",
-   "label": "Hospitality and Tourism Management, International University of Sarajevo · doktorski rad",
-   "status": "partial",
-   "workTypes": [
-    "doctoral"
-   ],
-   "verifiedAt": "2026-12-27",
-   "font": "Times New Roman",
-   "size": 12,
-   "spacing": 1.5,
-   "margins": {
-    "top": 2.5,
-    "right": 2.5,
-    "bottom": 3,
-    "left": 4
-   },
-   "facts": [
-    "Font: Times New Roman",
-    "Veličina slova: 12 pt",
-    "Prored: 1,5",
-    "Margine: gore 2,5, dolje 3, lijevo 4, desno 2,5 cm"
-   ],
-   "sources": [
-    {
-     "t": "International University of Sarajevo: Phd thesis template psy 2025",
-     "u": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/phd_thesis_template_psy_2025.docx"
-    }
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-ibf-diplomski",
-   "unitId": "ba-internacionalni-univerzitet-u-sarajevu-ibf",
-   "label": "International Business and Finance, International University of Sarajevo · magistarski rad",
-   "status": "partial",
-   "workTypes": [
-    "graduate"
-   ],
-   "verifiedAt": "2026-12-27",
-   "font": "Times New Roman",
-   "size": 12,
-   "spacing": 1.5,
-   "margins": {
-    "top": 2.5,
-    "right": 2.5,
-    "bottom": 3,
-    "left": 4
-   },
-   "facts": [
-    "Font: Times New Roman",
-    "Veličina slova: 12 pt",
-    "Prored: 1,5",
-    "Margine: gore 2,5, dolje 3, lijevo 4, desno 2,5 cm"
-   ],
-   "sources": [
-    {
-     "t": "International University of Sarajevo: Msc project and thesis template se 2025",
-     "u": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/msc_project_and_thesis_template_se_2025.docx"
-    }
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-ibf-doktorski",
-   "unitId": "ba-internacionalni-univerzitet-u-sarajevu-ibf",
-   "label": "International Business and Finance, International University of Sarajevo · doktorski rad",
-   "status": "partial",
-   "workTypes": [
-    "doctoral"
-   ],
-   "verifiedAt": "2026-12-27",
-   "font": "Times New Roman",
-   "size": 12,
-   "spacing": 1.5,
-   "margins": {
-    "top": 2.5,
-    "right": 2.5,
-    "bottom": 3,
-    "left": 4
-   },
-   "facts": [
-    "Font: Times New Roman",
-    "Veličina slova: 12 pt",
-    "Prored: 1,5",
-    "Margine: gore 2,5, dolje 3, lijevo 4, desno 2,5 cm"
-   ],
-   "sources": [
-    {
-     "t": "International University of Sarajevo: Phd thesis template psy 2025",
-     "u": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/phd_thesis_template_psy_2025.docx"
-    }
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-ie-diplomski",
-   "unitId": "ba-internacionalni-univerzitet-u-sarajevu-ie",
-   "label": "Industrial Engineering, International University of Sarajevo · magistarski rad",
-   "status": "partial",
-   "workTypes": [
-    "graduate"
-   ],
-   "verifiedAt": "2026-12-27",
-   "font": "Times New Roman",
-   "size": 12,
-   "spacing": 1.5,
-   "margins": {
-    "top": 2.5,
-    "right": 2.5,
-    "bottom": 3,
-    "left": 4
-   },
-   "facts": [
-    "Font: Times New Roman",
-    "Veličina slova: 12 pt",
-    "Prored: 1,5",
-    "Margine: gore 2,5, dolje 3, lijevo 4, desno 2,5 cm"
-   ],
-   "sources": [
-    {
-     "t": "International University of Sarajevo: Msc project and thesis template se 2025",
-     "u": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/msc_project_and_thesis_template_se_2025.docx"
-    }
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-ie-doktorski",
-   "unitId": "ba-internacionalni-univerzitet-u-sarajevu-ie",
-   "label": "Industrial Engineering, International University of Sarajevo · doktorski rad",
-   "status": "partial",
-   "workTypes": [
-    "doctoral"
-   ],
-   "verifiedAt": "2026-12-27",
-   "font": "Times New Roman",
-   "size": 12,
-   "spacing": 1.5,
-   "margins": {
-    "top": 2.5,
-    "right": 2.5,
-    "bottom": 3,
-    "left": 4
-   },
-   "facts": [
-    "Font: Times New Roman",
-    "Veličina slova: 12 pt",
-    "Prored: 1,5",
-    "Margine: gore 2,5, dolje 3, lijevo 4, desno 2,5 cm"
-   ],
-   "sources": [
-    {
-     "t": "International University of Sarajevo: Phd thesis template psy 2025",
-     "u": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/phd_thesis_template_psy_2025.docx"
-    }
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-mac-diplomski",
-   "unitId": "ba-internacionalni-univerzitet-u-sarajevu-mac",
-   "label": "Media and Communication, International University of Sarajevo · magistarski rad",
-   "status": "partial",
-   "workTypes": [
-    "graduate"
-   ],
-   "verifiedAt": "2026-12-27",
-   "font": "Times New Roman",
-   "size": 12,
-   "spacing": 1.5,
-   "margins": {
-    "top": 2.5,
-    "right": 2.5,
-    "bottom": 3,
-    "left": 4
-   },
-   "facts": [
-    "Font: Times New Roman",
-    "Veličina slova: 12 pt",
-    "Prored: 1,5",
-    "Margine: gore 2,5, dolje 3, lijevo 4, desno 2,5 cm"
-   ],
-   "sources": [
-    {
-     "t": "International University of Sarajevo: Msc project and thesis template se 2025",
-     "u": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/msc_project_and_thesis_template_se_2025.docx"
-    }
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-mac-doktorski",
-   "unitId": "ba-internacionalni-univerzitet-u-sarajevu-mac",
-   "label": "Media and Communication, International University of Sarajevo · doktorski rad",
-   "status": "partial",
-   "workTypes": [
-    "doctoral"
-   ],
-   "verifiedAt": "2026-12-27",
-   "font": "Times New Roman",
-   "size": 12,
-   "spacing": 1.5,
-   "margins": {
-    "top": 2.5,
-    "right": 2.5,
-    "bottom": 3,
-    "left": 4
-   },
-   "facts": [
-    "Font: Times New Roman",
-    "Veličina slova: 12 pt",
-    "Prored: 1,5",
-    "Margine: gore 2,5, dolje 3, lijevo 4, desno 2,5 cm"
-   ],
-   "sources": [
-    {
-     "t": "International University of Sarajevo: Phd thesis template psy 2025",
-     "u": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/phd_thesis_template_psy_2025.docx"
-    }
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-man-diplomski",
-   "unitId": "ba-internacionalni-univerzitet-u-sarajevu-man",
-   "label": "Management, International University of Sarajevo · magistarski rad",
-   "status": "partial",
-   "workTypes": [
-    "graduate"
-   ],
-   "verifiedAt": "2026-12-27",
-   "font": "Times New Roman",
-   "size": 12,
-   "spacing": 1.5,
-   "margins": {
-    "top": 2.5,
-    "right": 2.5,
-    "bottom": 3,
-    "left": 4
-   },
-   "facts": [
-    "Font: Times New Roman",
-    "Veličina slova: 12 pt",
-    "Prored: 1,5",
-    "Margine: gore 2,5, dolje 3, lijevo 4, desno 2,5 cm"
-   ],
-   "sources": [
-    {
-     "t": "International University of Sarajevo: Msc project and thesis template se 2025",
-     "u": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/msc_project_and_thesis_template_se_2025.docx"
-    }
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-man-doktorski",
-   "unitId": "ba-internacionalni-univerzitet-u-sarajevu-man",
-   "label": "Management, International University of Sarajevo · doktorski rad",
-   "status": "partial",
-   "workTypes": [
-    "doctoral"
-   ],
-   "verifiedAt": "2026-12-27",
-   "font": "Times New Roman",
-   "size": 12,
-   "spacing": 1.5,
-   "margins": {
-    "top": 2.5,
-    "right": 2.5,
-    "bottom": 3,
-    "left": 4
-   },
-   "facts": [
-    "Font: Times New Roman",
-    "Veličina slova: 12 pt",
-    "Prored: 1,5",
-    "Margine: gore 2,5, dolje 3, lijevo 4, desno 2,5 cm"
-   ],
-   "sources": [
-    {
-     "t": "International University of Sarajevo: Phd thesis template psy 2025",
-     "u": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/phd_thesis_template_psy_2025.docx"
-    }
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-me-diplomski",
-   "unitId": "ba-internacionalni-univerzitet-u-sarajevu-me",
-   "label": "Mechanical Engineering, International University of Sarajevo · magistarski rad",
-   "status": "partial",
-   "workTypes": [
-    "graduate"
-   ],
-   "verifiedAt": "2026-12-27",
-   "font": "Times New Roman",
-   "size": 12,
-   "spacing": 1.5,
-   "margins": {
-    "top": 2.5,
-    "right": 2.5,
-    "bottom": 3,
-    "left": 4
-   },
-   "facts": [
-    "Font: Times New Roman",
-    "Veličina slova: 12 pt",
-    "Prored: 1,5",
-    "Margine: gore 2,5, dolje 3, lijevo 4, desno 2,5 cm"
-   ],
-   "sources": [
-    {
-     "t": "International University of Sarajevo: Msc project and thesis template se 2025",
-     "u": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/msc_project_and_thesis_template_se_2025.docx"
-    }
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-me-doktorski",
-   "unitId": "ba-internacionalni-univerzitet-u-sarajevu-me",
-   "label": "Mechanical Engineering, International University of Sarajevo · doktorski rad",
-   "status": "partial",
-   "workTypes": [
-    "doctoral"
-   ],
-   "verifiedAt": "2026-12-27",
-   "font": "Times New Roman",
-   "size": 12,
-   "spacing": 1.5,
-   "margins": {
-    "top": 2.5,
-    "right": 2.5,
-    "bottom": 3,
-    "left": 4
-   },
-   "facts": [
-    "Font: Times New Roman",
-    "Veličina slova: 12 pt",
-    "Prored: 1,5",
-    "Margine: gore 2,5, dolje 3, lijevo 4, desno 2,5 cm"
-   ],
-   "sources": [
-    {
-     "t": "International University of Sarajevo: Phd thesis template psy 2025",
-     "u": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/phd_thesis_template_psy_2025.docx"
-    }
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-med-diplomski",
-   "unitId": "ba-internacionalni-univerzitet-u-sarajevu-med",
-   "label": "Medicine, International University of Sarajevo · magistarski rad",
-   "status": "partial",
-   "workTypes": [
-    "graduate"
-   ],
-   "verifiedAt": "2026-12-27",
-   "font": "Times New Roman",
-   "size": 12,
-   "spacing": 1.5,
-   "margins": {
-    "top": 2.5,
-    "right": 2.5,
-    "bottom": 3,
-    "left": 4
-   },
-   "facts": [
-    "Font: Times New Roman",
-    "Veličina slova: 12 pt",
-    "Prored: 1,5",
-    "Margine: gore 2,5, dolje 3, lijevo 4, desno 2,5 cm"
-   ],
-   "sources": [
-    {
-     "t": "International University of Sarajevo: Msc project and thesis template se 2025",
-     "u": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/msc_project_and_thesis_template_se_2025.docx"
-    }
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-med-doktorski",
-   "unitId": "ba-internacionalni-univerzitet-u-sarajevu-med",
-   "label": "Medicine, International University of Sarajevo · doktorski rad",
-   "status": "partial",
-   "workTypes": [
-    "doctoral"
-   ],
-   "verifiedAt": "2026-12-27",
-   "font": "Times New Roman",
-   "size": 12,
-   "spacing": 1.5,
-   "margins": {
-    "top": 2.5,
-    "right": 2.5,
-    "bottom": 3,
-    "left": 4
-   },
-   "facts": [
-    "Font: Times New Roman",
-    "Veličina slova: 12 pt",
-    "Prored: 1,5",
-    "Margine: gore 2,5, dolje 3, lijevo 4, desno 2,5 cm"
-   ],
-   "sources": [
-    {
-     "t": "International University of Sarajevo: Phd thesis template psy 2025",
-     "u": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/phd_thesis_template_psy_2025.docx"
-    }
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-psir-diplomski",
-   "unitId": "ba-internacionalni-univerzitet-u-sarajevu-psir",
-   "label": "Political Science and International Relations, International University of Sarajevo · magistarski rad",
-   "status": "partial",
-   "workTypes": [
-    "graduate"
-   ],
-   "verifiedAt": "2026-12-27",
-   "font": "Times New Roman",
-   "size": 12,
-   "spacing": 1.5,
-   "margins": {
-    "top": 2.5,
-    "right": 2.5,
-    "bottom": 3,
-    "left": 4
-   },
-   "facts": [
-    "Font: Times New Roman",
-    "Veličina slova: 12 pt",
-    "Prored: 1,5",
-    "Margine: gore 2,5, dolje 3, lijevo 4, desno 2,5 cm"
-   ],
-   "sources": [
-    {
-     "t": "International University of Sarajevo: Msc project and thesis template se 2025",
-     "u": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/msc_project_and_thesis_template_se_2025.docx"
-    }
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-psir-doktorski",
-   "unitId": "ba-internacionalni-univerzitet-u-sarajevu-psir",
-   "label": "Political Science and International Relations, International University of Sarajevo · doktorski rad",
-   "status": "partial",
-   "workTypes": [
-    "doctoral"
-   ],
-   "verifiedAt": "2026-12-27",
-   "font": "Times New Roman",
-   "size": 12,
-   "spacing": 1.5,
-   "margins": {
-    "top": 2.5,
-    "right": 2.5,
-    "bottom": 3,
-    "left": 4
-   },
-   "facts": [
-    "Font: Times New Roman",
-    "Veličina slova: 12 pt",
-    "Prored: 1,5",
-    "Margine: gore 2,5, dolje 3, lijevo 4, desno 2,5 cm"
-   ],
-   "sources": [
-    {
-     "t": "International University of Sarajevo: Phd thesis template psy 2025",
-     "u": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/phd_thesis_template_psy_2025.docx"
-    }
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-psy-diplomski",
-   "unitId": "ba-internacionalni-univerzitet-u-sarajevu-psy",
-   "label": "Psychology, International University of Sarajevo · magistarski rad",
-   "status": "partial",
-   "workTypes": [
-    "graduate"
-   ],
-   "verifiedAt": "2026-12-27",
-   "font": "Times New Roman",
-   "size": 12,
-   "spacing": 1.5,
-   "margins": {
-    "top": 2.5,
-    "right": 2.5,
-    "bottom": 3,
-    "left": 4
-   },
-   "facts": [
-    "Font: Times New Roman",
-    "Veličina slova: 12 pt",
-    "Prored: 1,5",
-    "Margine: gore 2,5, dolje 3, lijevo 4, desno 2,5 cm"
-   ],
-   "sources": [
-    {
-     "t": "International University of Sarajevo: Msc project and thesis template se 2025",
-     "u": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/msc_project_and_thesis_template_se_2025.docx"
-    }
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-psy-doktorski",
-   "unitId": "ba-internacionalni-univerzitet-u-sarajevu-psy",
-   "label": "Psychology, International University of Sarajevo · doktorski rad",
-   "status": "partial",
-   "workTypes": [
-    "doctoral"
-   ],
-   "verifiedAt": "2026-12-27",
-   "font": "Times New Roman",
-   "size": 12,
-   "spacing": 1.5,
-   "margins": {
-    "top": 2.5,
-    "right": 2.5,
-    "bottom": 3,
-    "left": 4
-   },
-   "facts": [
-    "Font: Times New Roman",
-    "Veličina slova: 12 pt",
-    "Prored: 1,5",
-    "Margine: gore 2,5, dolje 3, lijevo 4, desno 2,5 cm"
-   ],
-   "sources": [
-    {
-     "t": "International University of Sarajevo: Phd thesis template psy 2025",
-     "u": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/phd_thesis_template_psy_2025.docx"
-    }
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-se-diplomski",
-   "unitId": "ba-internacionalni-univerzitet-u-sarajevu-se",
-   "label": "Software Engineering, International University of Sarajevo · magistarski rad",
-   "status": "partial",
-   "workTypes": [
-    "graduate"
-   ],
-   "verifiedAt": "2026-12-27",
-   "font": "Times New Roman",
-   "size": 12,
-   "spacing": 1.5,
-   "margins": {
-    "top": 2.5,
-    "right": 2.5,
-    "bottom": 3,
-    "left": 4
-   },
-   "facts": [
-    "Font: Times New Roman",
-    "Veličina slova: 12 pt",
-    "Prored: 1,5",
-    "Margine: gore 2,5, dolje 3, lijevo 4, desno 2,5 cm"
-   ],
-   "sources": [
-    {
-     "t": "International University of Sarajevo: Msc project and thesis template se 2025",
-     "u": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/msc_project_and_thesis_template_se_2025.docx"
-    }
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-se-doktorski",
-   "unitId": "ba-internacionalni-univerzitet-u-sarajevu-se",
-   "label": "Software Engineering, International University of Sarajevo · doktorski rad",
-   "status": "partial",
-   "workTypes": [
-    "doctoral"
-   ],
-   "verifiedAt": "2026-12-27",
-   "font": "Times New Roman",
-   "size": 12,
-   "spacing": 1.5,
-   "margins": {
-    "top": 2.5,
-    "right": 2.5,
-    "bottom": 3,
-    "left": 4
-   },
-   "facts": [
-    "Font: Times New Roman",
-    "Veličina slova: 12 pt",
-    "Prored: 1,5",
-    "Margine: gore 2,5, dolje 3, lijevo 4, desno 2,5 cm"
-   ],
-   "sources": [
-    {
-     "t": "International University of Sarajevo: Phd thesis template psy 2025",
-     "u": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/phd_thesis_template_psy_2025.docx"
-    }
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-tlt-diplomski",
-   "unitId": "ba-internacionalni-univerzitet-u-sarajevu-tlt",
-   "label": "Turkish Language and Literature, International University of Sarajevo · magistarski rad",
-   "status": "partial",
-   "workTypes": [
-    "graduate"
-   ],
-   "verifiedAt": "2026-12-27",
-   "font": "Times New Roman",
-   "size": 12,
-   "spacing": 1.5,
-   "margins": {
-    "top": 2.5,
-    "right": 2.5,
-    "bottom": 3,
-    "left": 4
-   },
-   "facts": [
-    "Font: Times New Roman",
-    "Veličina slova: 12 pt",
-    "Prored: 1,5",
-    "Margine: gore 2,5, dolje 3, lijevo 4, desno 2,5 cm"
-   ],
-   "sources": [
-    {
-     "t": "International University of Sarajevo: Msc project and thesis template se 2025",
-     "u": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/msc_project_and_thesis_template_se_2025.docx"
-    }
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-tlt-doktorski",
-   "unitId": "ba-internacionalni-univerzitet-u-sarajevu-tlt",
-   "label": "Turkish Language and Literature, International University of Sarajevo · doktorski rad",
-   "status": "partial",
-   "workTypes": [
-    "doctoral"
-   ],
-   "verifiedAt": "2026-12-27",
-   "font": "Times New Roman",
-   "size": 12,
-   "spacing": 1.5,
-   "margins": {
-    "top": 2.5,
-    "right": 2.5,
-    "bottom": 3,
-    "left": 4
-   },
-   "facts": [
-    "Font: Times New Roman",
-    "Veličina slova: 12 pt",
-    "Prored: 1,5",
-    "Margine: gore 2,5, dolje 3, lijevo 4, desno 2,5 cm"
-   ],
-   "sources": [
-    {
-     "t": "International University of Sarajevo: Phd thesis template psy 2025",
-     "u": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/phd_thesis_template_psy_2025.docx"
-    }
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-vacd-diplomski",
-   "unitId": "ba-internacionalni-univerzitet-u-sarajevu-vacd",
-   "label": "Visual Arts and Visual Communications Design, International University of Sarajevo · magistarski rad",
-   "status": "partial",
-   "workTypes": [
-    "graduate"
-   ],
-   "verifiedAt": "2026-12-27",
-   "font": "Times New Roman",
-   "size": 12,
-   "spacing": 1.5,
-   "margins": {
-    "top": 2.5,
-    "right": 2.5,
-    "bottom": 3,
-    "left": 4
-   },
-   "facts": [
-    "Font: Times New Roman",
-    "Veličina slova: 12 pt",
-    "Prored: 1,5",
-    "Margine: gore 2,5, dolje 3, lijevo 4, desno 2,5 cm"
-   ],
-   "sources": [
-    {
-     "t": "International University of Sarajevo: Msc project and thesis template se 2025",
-     "u": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/msc_project_and_thesis_template_se_2025.docx"
-    }
-   ]
-  },
-  {
-   "id": "ba-internacionalni-univerzitet-u-sarajevu-vacd-doktorski",
-   "unitId": "ba-internacionalni-univerzitet-u-sarajevu-vacd",
-   "label": "Visual Arts and Visual Communications Design, International University of Sarajevo · doktorski rad",
    "status": "partial",
    "workTypes": [
     "doctoral"
@@ -9237,6 +7706,502 @@
    ]
   },
   {
+   "id": "ba-unvi-fakultet-informacionih-tehnologija-diplomski",
+   "unitId": "ba-unvi-fakultet-informacionih-tehnologija",
+   "label": "Fakultet informacijskih tehnologija, Sveučilište/Univerzitet \"Vitez\" · magistarski rad",
+   "status": "partial",
+   "workTypes": [
+    "graduate"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 2.5,
+    "right": 2.5,
+    "bottom": 2.5,
+    "left": 4
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5",
+    "Margine: gore 2,5, dolje 2,5, lijevo 4, desno 2,5 cm"
+   ],
+   "sources": [
+    {
+     "t": "Sveučilište/Univerzitet \"Vitez\": Uputstvo za izradu magistarskog rada",
+     "u": "https://unvi.edu.ba/pravila/Uputstva_2025_2026/Uputstvo_za_izradu_magistarskog_rada.pdf"
+    }
+   ]
+  },
+  {
+   "id": "ba-unvi-fakultet-informacionih-tehnologija-doktorski",
+   "unitId": "ba-unvi-fakultet-informacionih-tehnologija",
+   "label": "Fakultet informacijskih tehnologija, Sveučilište/Univerzitet \"Vitez\" · doktorski rad",
+   "status": "partial",
+   "workTypes": [
+    "doctoral"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 2.5,
+    "right": 2.5,
+    "bottom": 2.5,
+    "left": 4
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5",
+    "Margine: gore 2,5, dolje 2,5, lijevo 4, desno 2,5 cm"
+   ],
+   "sources": [
+    {
+     "t": "Sveučilište/Univerzitet \"Vitez\": Uputstvo za izradu dr disertacije",
+     "u": "https://unvi.edu.ba/pravila/Uputstva_2025_2026/Uputstvo_za_izradu_dr.disertacije.pdf"
+    }
+   ]
+  },
+  {
+   "id": "ba-unvi-fakultet-informacionih-tehnologija-seminarski",
+   "unitId": "ba-unvi-fakultet-informacionih-tehnologija",
+   "label": "Fakultet informacijskih tehnologija, Sveučilište/Univerzitet \"Vitez\" · seminarski rad",
+   "status": "partial",
+   "workTypes": [
+    "seminar"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 2.5,
+    "right": 2.5,
+    "bottom": 2.5,
+    "left": 4
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5",
+    "Margine: gore 2,5, dolje 2,5, lijevo 4, desno 2,5 cm"
+   ],
+   "sources": [
+    {
+     "t": "Sveučilište/Univerzitet \"Vitez\": Uputstvo za izradu seminarskog rada",
+     "u": "https://unvi.edu.ba/pravila/Uputstva_2025_2026/Uputstvo_za_izradu_seminarskog_rada.pdf"
+    }
+   ]
+  },
+  {
+   "id": "ba-unvi-fakultet-informacionih-tehnologija-zavrsni",
+   "unitId": "ba-unvi-fakultet-informacionih-tehnologija",
+   "label": "Fakultet informacijskih tehnologija, Sveučilište/Univerzitet \"Vitez\" · završni rad",
+   "status": "partial",
+   "workTypes": [
+    "final"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 2.5,
+    "right": 2.5,
+    "bottom": 2.5,
+    "left": 4
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5",
+    "Margine: gore 2,5, dolje 2,5, lijevo 4, desno 2,5 cm"
+   ],
+   "sources": [
+    {
+     "t": "Sveučilište/Univerzitet \"Vitez\": Uputstva za izradu završnog rada",
+     "u": "https://unvi.edu.ba/pravila/Uputstva_2025_2026/Uputstva_za_izradu_zavrsnog_rada.pdf"
+    }
+   ]
+  },
+  {
+   "id": "ba-unvi-fakultet-poslovne-ekonomije-diplomski",
+   "unitId": "ba-unvi-fakultet-poslovne-ekonomije",
+   "label": "Fakultet poslovne ekonomije, Sveučilište/Univerzitet \"Vitez\" · magistarski rad",
+   "status": "partial",
+   "workTypes": [
+    "graduate"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 2.5,
+    "right": 2.5,
+    "bottom": 2.5,
+    "left": 4
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5",
+    "Margine: gore 2,5, dolje 2,5, lijevo 4, desno 2,5 cm"
+   ],
+   "sources": [
+    {
+     "t": "Sveučilište/Univerzitet \"Vitez\": Uputstvo za izradu magistarskog rada",
+     "u": "https://unvi.edu.ba/pravila/Uputstva_2025_2026/Uputstvo_za_izradu_magistarskog_rada.pdf"
+    }
+   ]
+  },
+  {
+   "id": "ba-unvi-fakultet-poslovne-ekonomije-doktorski",
+   "unitId": "ba-unvi-fakultet-poslovne-ekonomije",
+   "label": "Fakultet poslovne ekonomije, Sveučilište/Univerzitet \"Vitez\" · doktorski rad",
+   "status": "partial",
+   "workTypes": [
+    "doctoral"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 2.5,
+    "right": 2.5,
+    "bottom": 2.5,
+    "left": 4
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5",
+    "Margine: gore 2,5, dolje 2,5, lijevo 4, desno 2,5 cm"
+   ],
+   "sources": [
+    {
+     "t": "Sveučilište/Univerzitet \"Vitez\": Uputstvo za izradu dr disertacije",
+     "u": "https://unvi.edu.ba/pravila/Uputstva_2025_2026/Uputstvo_za_izradu_dr.disertacije.pdf"
+    }
+   ]
+  },
+  {
+   "id": "ba-unvi-fakultet-poslovne-ekonomije-seminarski",
+   "unitId": "ba-unvi-fakultet-poslovne-ekonomije",
+   "label": "Fakultet poslovne ekonomije, Sveučilište/Univerzitet \"Vitez\" · seminarski rad",
+   "status": "partial",
+   "workTypes": [
+    "seminar"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 2.5,
+    "right": 2.5,
+    "bottom": 2.5,
+    "left": 4
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5",
+    "Margine: gore 2,5, dolje 2,5, lijevo 4, desno 2,5 cm"
+   ],
+   "sources": [
+    {
+     "t": "Sveučilište/Univerzitet \"Vitez\": Uputstvo za izradu seminarskog rada",
+     "u": "https://unvi.edu.ba/pravila/Uputstva_2025_2026/Uputstvo_za_izradu_seminarskog_rada.pdf"
+    }
+   ]
+  },
+  {
+   "id": "ba-unvi-fakultet-poslovne-ekonomije-zavrsni",
+   "unitId": "ba-unvi-fakultet-poslovne-ekonomije",
+   "label": "Fakultet poslovne ekonomije, Sveučilište/Univerzitet \"Vitez\" · završni rad",
+   "status": "partial",
+   "workTypes": [
+    "final"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 2.5,
+    "right": 2.5,
+    "bottom": 2.5,
+    "left": 4
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5",
+    "Margine: gore 2,5, dolje 2,5, lijevo 4, desno 2,5 cm"
+   ],
+   "sources": [
+    {
+     "t": "Sveučilište/Univerzitet \"Vitez\": Uputstva za izradu završnog rada",
+     "u": "https://unvi.edu.ba/pravila/Uputstva_2025_2026/Uputstva_za_izradu_zavrsnog_rada.pdf"
+    }
+   ]
+  },
+  {
+   "id": "ba-unvi-fakultet-zdravstvenih-studija-diplomski",
+   "unitId": "ba-unvi-fakultet-zdravstvenih-studija",
+   "label": "Fakultet zdravstvenih studija, Sveučilište/Univerzitet \"Vitez\" · magistarski rad",
+   "status": "partial",
+   "workTypes": [
+    "graduate"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 2.5,
+    "right": 2.5,
+    "bottom": 2.5,
+    "left": 4
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5",
+    "Margine: gore 2,5, dolje 2,5, lijevo 4, desno 2,5 cm"
+   ],
+   "sources": [
+    {
+     "t": "Sveučilište/Univerzitet \"Vitez\": Uputstvo za izradu magistarskog rada",
+     "u": "https://unvi.edu.ba/pravila/Uputstva_2025_2026/Uputstvo_za_izradu_magistarskog_rada.pdf"
+    }
+   ]
+  },
+  {
+   "id": "ba-unvi-fakultet-zdravstvenih-studija-doktorski",
+   "unitId": "ba-unvi-fakultet-zdravstvenih-studija",
+   "label": "Fakultet zdravstvenih studija, Sveučilište/Univerzitet \"Vitez\" · doktorski rad",
+   "status": "partial",
+   "workTypes": [
+    "doctoral"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 2.5,
+    "right": 2.5,
+    "bottom": 2.5,
+    "left": 4
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5",
+    "Margine: gore 2,5, dolje 2,5, lijevo 4, desno 2,5 cm"
+   ],
+   "sources": [
+    {
+     "t": "Sveučilište/Univerzitet \"Vitez\": Uputstvo za izradu dr disertacije",
+     "u": "https://unvi.edu.ba/pravila/Uputstva_2025_2026/Uputstvo_za_izradu_dr.disertacije.pdf"
+    }
+   ]
+  },
+  {
+   "id": "ba-unvi-fakultet-zdravstvenih-studija-seminarski",
+   "unitId": "ba-unvi-fakultet-zdravstvenih-studija",
+   "label": "Fakultet zdravstvenih studija, Sveučilište/Univerzitet \"Vitez\" · seminarski rad",
+   "status": "partial",
+   "workTypes": [
+    "seminar"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 2.5,
+    "right": 2.5,
+    "bottom": 2.5,
+    "left": 4
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5",
+    "Margine: gore 2,5, dolje 2,5, lijevo 4, desno 2,5 cm"
+   ],
+   "sources": [
+    {
+     "t": "Sveučilište/Univerzitet \"Vitez\": Uputstvo za izradu seminarskog rada",
+     "u": "https://unvi.edu.ba/pravila/Uputstva_2025_2026/Uputstvo_za_izradu_seminarskog_rada.pdf"
+    }
+   ]
+  },
+  {
+   "id": "ba-unvi-fakultet-zdravstvenih-studija-zavrsni",
+   "unitId": "ba-unvi-fakultet-zdravstvenih-studija",
+   "label": "Fakultet zdravstvenih studija, Sveučilište/Univerzitet \"Vitez\" · završni rad",
+   "status": "partial",
+   "workTypes": [
+    "final"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 2.5,
+    "right": 2.5,
+    "bottom": 2.5,
+    "left": 4
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5",
+    "Margine: gore 2,5, dolje 2,5, lijevo 4, desno 2,5 cm"
+   ],
+   "sources": [
+    {
+     "t": "Sveučilište/Univerzitet \"Vitez\": Uputstva za izradu završnog rada",
+     "u": "https://unvi.edu.ba/pravila/Uputstva_2025_2026/Uputstva_za_izradu_zavrsnog_rada.pdf"
+    }
+   ]
+  },
+  {
+   "id": "ba-unvi-pravni-fakultet-diplomski",
+   "unitId": "ba-unvi-pravni-fakultet",
+   "label": "Pravni fakultet, Sveučilište/Univerzitet \"Vitez\" · magistarski rad",
+   "status": "partial",
+   "workTypes": [
+    "graduate"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 2.5,
+    "right": 2.5,
+    "bottom": 2.5,
+    "left": 4
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5",
+    "Margine: gore 2,5, dolje 2,5, lijevo 4, desno 2,5 cm"
+   ],
+   "sources": [
+    {
+     "t": "Sveučilište/Univerzitet \"Vitez\": Uputstvo za izradu magistarskog rada",
+     "u": "https://unvi.edu.ba/pravila/Uputstva_2025_2026/Uputstvo_za_izradu_magistarskog_rada.pdf"
+    }
+   ]
+  },
+  {
+   "id": "ba-unvi-pravni-fakultet-doktorski",
+   "unitId": "ba-unvi-pravni-fakultet",
+   "label": "Pravni fakultet, Sveučilište/Univerzitet \"Vitez\" · doktorski rad",
+   "status": "partial",
+   "workTypes": [
+    "doctoral"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 2.5,
+    "right": 2.5,
+    "bottom": 2.5,
+    "left": 4
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5",
+    "Margine: gore 2,5, dolje 2,5, lijevo 4, desno 2,5 cm"
+   ],
+   "sources": [
+    {
+     "t": "Sveučilište/Univerzitet \"Vitez\": Uputstvo za izradu dr disertacije",
+     "u": "https://unvi.edu.ba/pravila/Uputstva_2025_2026/Uputstvo_za_izradu_dr.disertacije.pdf"
+    }
+   ]
+  },
+  {
+   "id": "ba-unvi-pravni-fakultet-seminarski",
+   "unitId": "ba-unvi-pravni-fakultet",
+   "label": "Pravni fakultet, Sveučilište/Univerzitet \"Vitez\" · seminarski rad",
+   "status": "partial",
+   "workTypes": [
+    "seminar"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 2.5,
+    "right": 2.5,
+    "bottom": 2.5,
+    "left": 4
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5",
+    "Margine: gore 2,5, dolje 2,5, lijevo 4, desno 2,5 cm"
+   ],
+   "sources": [
+    {
+     "t": "Sveučilište/Univerzitet \"Vitez\": Uputstvo za izradu seminarskog rada",
+     "u": "https://unvi.edu.ba/pravila/Uputstva_2025_2026/Uputstvo_za_izradu_seminarskog_rada.pdf"
+    }
+   ]
+  },
+  {
+   "id": "ba-unvi-pravni-fakultet-zavrsni",
+   "unitId": "ba-unvi-pravni-fakultet",
+   "label": "Pravni fakultet, Sveučilište/Univerzitet \"Vitez\" · završni rad",
+   "status": "partial",
+   "workTypes": [
+    "final"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 2.5,
+    "right": 2.5,
+    "bottom": 2.5,
+    "left": 4
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5",
+    "Margine: gore 2,5, dolje 2,5, lijevo 4, desno 2,5 cm"
+   ],
+   "sources": [
+    {
+     "t": "Sveučilište/Univerzitet \"Vitez\": Uputstva za izradu završnog rada",
+     "u": "https://unvi.edu.ba/pravila/Uputstva_2025_2026/Uputstva_za_izradu_zavrsnog_rada.pdf"
+    }
+   ]
+  },
+  {
    "id": "ba-unvi-sve-diplomski",
    "unitId": "ba-unvi-sve",
    "label": "Sveučilište/Univerzitet \"Vitez\" · magistarski rad",
@@ -10567,28 +9532,6 @@
    "id": "ba-vstim-sve-zavrsni",
    "unitId": "ba-vstim-sve",
    "label": "VSTIM · završni rad",
-   "status": "partial",
-   "workTypes": [
-    "final"
-   ],
-   "verifiedAt": "2026-12-27",
-   "font": "Times New Roman",
-   "size": 12,
-   "facts": [
-    "Font: Times New Roman",
-    "Veličina slova: 12 pt"
-   ],
-   "sources": [
-    {
-     "t": "VSTIM: Pravilnik završni rad",
-     "u": "https://vstim.ba/wp-content/uploads/2018/06/Pravilnik-završni-rad.docx.pdf"
-    }
-   ]
-  },
-  {
-   "id": "ba-vstim-vstim-konjic-zavrsni",
-   "unitId": "ba-vstim-vstim-konjic",
-   "label": "Visoka škola za turizam i menadžment Konjic, VSTIM · završni rad",
    "status": "partial",
    "workTypes": [
     "final"

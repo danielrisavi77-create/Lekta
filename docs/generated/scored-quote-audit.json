@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "audited": 4219,
+  "audited": 4100,
   "unreadable": 88,
   "findings": [
     {
@@ -512,6 +512,50 @@
     {
       "profileId": "ba-unvi-sve-doktorski",
       "ruleId": "ba-unvi-sve-doktorski--font-size",
+      "checkId": "font-size",
+      "sourceId": "ba-uputstvo-za-izradu-dr-disertacije",
+      "snapshot": "data/sources/svijet-ba/ba-uputstvo-za-izradu-dr-disertacije.pdf",
+      "quote": "Osnovni tekst koristi veličinu fonta 12 pt",
+      "problems": [
+        "citat odsjecen, recenica se nastavlja: , dok se naslovi poglavlja ističu veličinom 14 pt i podebljanim stilom."
+      ]
+    },
+    {
+      "profileId": "ba-unvi-fakultet-informacionih-tehnologija-doktorski",
+      "ruleId": "ba-unvi-fakultet-informacionih-tehnologija-doktorski--font-size",
+      "checkId": "font-size",
+      "sourceId": "ba-uputstvo-za-izradu-dr-disertacije",
+      "snapshot": "data/sources/svijet-ba/ba-uputstvo-za-izradu-dr-disertacije.pdf",
+      "quote": "Osnovni tekst koristi veličinu fonta 12 pt",
+      "problems": [
+        "citat odsjecen, recenica se nastavlja: , dok se naslovi poglavlja ističu veličinom 14 pt i podebljanim stilom."
+      ]
+    },
+    {
+      "profileId": "ba-unvi-fakultet-poslovne-ekonomije-doktorski",
+      "ruleId": "ba-unvi-fakultet-poslovne-ekonomije-doktorski--font-size",
+      "checkId": "font-size",
+      "sourceId": "ba-uputstvo-za-izradu-dr-disertacije",
+      "snapshot": "data/sources/svijet-ba/ba-uputstvo-za-izradu-dr-disertacije.pdf",
+      "quote": "Osnovni tekst koristi veličinu fonta 12 pt",
+      "problems": [
+        "citat odsjecen, recenica se nastavlja: , dok se naslovi poglavlja ističu veličinom 14 pt i podebljanim stilom."
+      ]
+    },
+    {
+      "profileId": "ba-unvi-fakultet-zdravstvenih-studija-doktorski",
+      "ruleId": "ba-unvi-fakultet-zdravstvenih-studija-doktorski--font-size",
+      "checkId": "font-size",
+      "sourceId": "ba-uputstvo-za-izradu-dr-disertacije",
+      "snapshot": "data/sources/svijet-ba/ba-uputstvo-za-izradu-dr-disertacije.pdf",
+      "quote": "Osnovni tekst koristi veličinu fonta 12 pt",
+      "problems": [
+        "citat odsjecen, recenica se nastavlja: , dok se naslovi poglavlja ističu veličinom 14 pt i podebljanim stilom."
+      ]
+    },
+    {
+      "profileId": "ba-unvi-pravni-fakultet-doktorski",
+      "ruleId": "ba-unvi-pravni-fakultet-doktorski--font-size",
       "checkId": "font-size",
       "sourceId": "ba-uputstvo-za-izradu-dr-disertacije",
       "snapshot": "data/sources/svijet-ba/ba-uputstvo-za-izradu-dr-disertacije.pdf",

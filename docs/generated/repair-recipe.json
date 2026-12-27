@@ -3724,646 +3724,6 @@
     ]
   },
   {
-    "id": "ba-internacionalni-univerzitet-u-sarajevu-aide-diplomski",
-    "label": "Artificial Intelligence and Data Engineering, International University of Sarajevo · magistarski rad",
-    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-aide",
-    "status": "partial",
-    "workTypes": [
-      "graduate"
-    ],
-    "items": [
-      {
-        "ruleId": "cross-file-submission-consistency-assisted",
-        "fixerId": "submission-metadata-fixer",
-        "label": "Usklađivanje predajnog paketa",
-        "scope": "opce",
-        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
-        "params": {
-          "version": 1,
-          "fields": []
-        },
-        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
-      },
-      {
-        "ruleId": "empty-paragraphs-universal",
-        "fixerId": "empty-paragraph-fixer",
-        "label": "Prazni odlomci",
-        "scope": "opce",
-        "target": "uklanjanje viska praznih odlomaka",
-        "params": {},
-        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
-      }
-    ]
-  },
-  {
-    "id": "ba-internacionalni-univerzitet-u-sarajevu-aide-doktorski",
-    "label": "Artificial Intelligence and Data Engineering, International University of Sarajevo · doktorski rad",
-    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-aide",
-    "status": "partial",
-    "workTypes": [
-      "doctoral"
-    ],
-    "items": [
-      {
-        "ruleId": "cross-file-submission-consistency-assisted",
-        "fixerId": "submission-metadata-fixer",
-        "label": "Usklađivanje predajnog paketa",
-        "scope": "opce",
-        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
-        "params": {
-          "version": 1,
-          "fields": []
-        },
-        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
-      },
-      {
-        "ruleId": "empty-paragraphs-universal",
-        "fixerId": "empty-paragraph-fixer",
-        "label": "Prazni odlomci",
-        "scope": "opce",
-        "target": "uklanjanje viska praznih odlomaka",
-        "params": {},
-        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
-      }
-    ]
-  },
-  {
-    "id": "ba-internacionalni-univerzitet-u-sarajevu-arch-diplomski",
-    "label": "Architecture, International University of Sarajevo · magistarski rad",
-    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-arch",
-    "status": "partial",
-    "workTypes": [
-      "graduate"
-    ],
-    "items": [
-      {
-        "ruleId": "cross-file-submission-consistency-assisted",
-        "fixerId": "submission-metadata-fixer",
-        "label": "Usklađivanje predajnog paketa",
-        "scope": "opce",
-        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
-        "params": {
-          "version": 1,
-          "fields": []
-        },
-        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
-      },
-      {
-        "ruleId": "empty-paragraphs-universal",
-        "fixerId": "empty-paragraph-fixer",
-        "label": "Prazni odlomci",
-        "scope": "opce",
-        "target": "uklanjanje viska praznih odlomaka",
-        "params": {},
-        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
-      }
-    ]
-  },
-  {
-    "id": "ba-internacionalni-univerzitet-u-sarajevu-arch-doktorski",
-    "label": "Architecture, International University of Sarajevo · doktorski rad",
-    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-arch",
-    "status": "partial",
-    "workTypes": [
-      "doctoral"
-    ],
-    "items": [
-      {
-        "ruleId": "cross-file-submission-consistency-assisted",
-        "fixerId": "submission-metadata-fixer",
-        "label": "Usklađivanje predajnog paketa",
-        "scope": "opce",
-        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
-        "params": {
-          "version": 1,
-          "fields": []
-        },
-        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
-      },
-      {
-        "ruleId": "empty-paragraphs-universal",
-        "fixerId": "empty-paragraph-fixer",
-        "label": "Prazni odlomci",
-        "scope": "opce",
-        "target": "uklanjanje viska praznih odlomaka",
-        "params": {},
-        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
-      }
-    ]
-  },
-  {
-    "id": "ba-internacionalni-univerzitet-u-sarajevu-ceit-diplomski",
-    "label": "Computer Education and Instructional Technology, International University of Sarajevo · magistarski rad",
-    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-ceit",
-    "status": "partial",
-    "workTypes": [
-      "graduate"
-    ],
-    "items": [
-      {
-        "ruleId": "cross-file-submission-consistency-assisted",
-        "fixerId": "submission-metadata-fixer",
-        "label": "Usklađivanje predajnog paketa",
-        "scope": "opce",
-        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
-        "params": {
-          "version": 1,
-          "fields": []
-        },
-        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
-      },
-      {
-        "ruleId": "empty-paragraphs-universal",
-        "fixerId": "empty-paragraph-fixer",
-        "label": "Prazni odlomci",
-        "scope": "opce",
-        "target": "uklanjanje viska praznih odlomaka",
-        "params": {},
-        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
-      }
-    ]
-  },
-  {
-    "id": "ba-internacionalni-univerzitet-u-sarajevu-ceit-doktorski",
-    "label": "Computer Education and Instructional Technology, International University of Sarajevo · doktorski rad",
-    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-ceit",
-    "status": "partial",
-    "workTypes": [
-      "doctoral"
-    ],
-    "items": [
-      {
-        "ruleId": "cross-file-submission-consistency-assisted",
-        "fixerId": "submission-metadata-fixer",
-        "label": "Usklađivanje predajnog paketa",
-        "scope": "opce",
-        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
-        "params": {
-          "version": 1,
-          "fields": []
-        },
-        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
-      },
-      {
-        "ruleId": "empty-paragraphs-universal",
-        "fixerId": "empty-paragraph-fixer",
-        "label": "Prazni odlomci",
-        "scope": "opce",
-        "target": "uklanjanje viska praznih odlomaka",
-        "params": {},
-        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
-      }
-    ]
-  },
-  {
-    "id": "ba-internacionalni-univerzitet-u-sarajevu-cse-diplomski",
-    "label": "Computer Sciences and Engineering, International University of Sarajevo · magistarski rad",
-    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-cse",
-    "status": "partial",
-    "workTypes": [
-      "graduate"
-    ],
-    "items": [
-      {
-        "ruleId": "cross-file-submission-consistency-assisted",
-        "fixerId": "submission-metadata-fixer",
-        "label": "Usklađivanje predajnog paketa",
-        "scope": "opce",
-        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
-        "params": {
-          "version": 1,
-          "fields": []
-        },
-        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
-      },
-      {
-        "ruleId": "empty-paragraphs-universal",
-        "fixerId": "empty-paragraph-fixer",
-        "label": "Prazni odlomci",
-        "scope": "opce",
-        "target": "uklanjanje viska praznih odlomaka",
-        "params": {},
-        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
-      }
-    ]
-  },
-  {
-    "id": "ba-internacionalni-univerzitet-u-sarajevu-cse-doktorski",
-    "label": "Computer Sciences and Engineering, International University of Sarajevo · doktorski rad",
-    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-cse",
-    "status": "partial",
-    "workTypes": [
-      "doctoral"
-    ],
-    "items": [
-      {
-        "ruleId": "cross-file-submission-consistency-assisted",
-        "fixerId": "submission-metadata-fixer",
-        "label": "Usklađivanje predajnog paketa",
-        "scope": "opce",
-        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
-        "params": {
-          "version": 1,
-          "fields": []
-        },
-        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
-      },
-      {
-        "ruleId": "empty-paragraphs-universal",
-        "fixerId": "empty-paragraph-fixer",
-        "label": "Prazni odlomci",
-        "scope": "opce",
-        "target": "uklanjanje viska praznih odlomaka",
-        "params": {},
-        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
-      }
-    ]
-  },
-  {
-    "id": "ba-internacionalni-univerzitet-u-sarajevu-cult-diplomski",
-    "label": "Cultural Studies, International University of Sarajevo · magistarski rad",
-    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-cult",
-    "status": "partial",
-    "workTypes": [
-      "graduate"
-    ],
-    "items": [
-      {
-        "ruleId": "cross-file-submission-consistency-assisted",
-        "fixerId": "submission-metadata-fixer",
-        "label": "Usklađivanje predajnog paketa",
-        "scope": "opce",
-        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
-        "params": {
-          "version": 1,
-          "fields": []
-        },
-        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
-      },
-      {
-        "ruleId": "empty-paragraphs-universal",
-        "fixerId": "empty-paragraph-fixer",
-        "label": "Prazni odlomci",
-        "scope": "opce",
-        "target": "uklanjanje viska praznih odlomaka",
-        "params": {},
-        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
-      }
-    ]
-  },
-  {
-    "id": "ba-internacionalni-univerzitet-u-sarajevu-cult-doktorski",
-    "label": "Cultural Studies, International University of Sarajevo · doktorski rad",
-    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-cult",
-    "status": "partial",
-    "workTypes": [
-      "doctoral"
-    ],
-    "items": [
-      {
-        "ruleId": "cross-file-submission-consistency-assisted",
-        "fixerId": "submission-metadata-fixer",
-        "label": "Usklađivanje predajnog paketa",
-        "scope": "opce",
-        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
-        "params": {
-          "version": 1,
-          "fields": []
-        },
-        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
-      },
-      {
-        "ruleId": "empty-paragraphs-universal",
-        "fixerId": "empty-paragraph-fixer",
-        "label": "Prazni odlomci",
-        "scope": "opce",
-        "target": "uklanjanje viska praznih odlomaka",
-        "params": {},
-        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
-      }
-    ]
-  },
-  {
-    "id": "ba-internacionalni-univerzitet-u-sarajevu-dmed-diplomski",
-    "label": "Dental Medicine, International University of Sarajevo · magistarski rad",
-    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-dmed",
-    "status": "partial",
-    "workTypes": [
-      "graduate"
-    ],
-    "items": [
-      {
-        "ruleId": "cross-file-submission-consistency-assisted",
-        "fixerId": "submission-metadata-fixer",
-        "label": "Usklađivanje predajnog paketa",
-        "scope": "opce",
-        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
-        "params": {
-          "version": 1,
-          "fields": []
-        },
-        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
-      },
-      {
-        "ruleId": "empty-paragraphs-universal",
-        "fixerId": "empty-paragraph-fixer",
-        "label": "Prazni odlomci",
-        "scope": "opce",
-        "target": "uklanjanje viska praznih odlomaka",
-        "params": {},
-        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
-      }
-    ]
-  },
-  {
-    "id": "ba-internacionalni-univerzitet-u-sarajevu-dmed-doktorski",
-    "label": "Dental Medicine, International University of Sarajevo · doktorski rad",
-    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-dmed",
-    "status": "partial",
-    "workTypes": [
-      "doctoral"
-    ],
-    "items": [
-      {
-        "ruleId": "cross-file-submission-consistency-assisted",
-        "fixerId": "submission-metadata-fixer",
-        "label": "Usklađivanje predajnog paketa",
-        "scope": "opce",
-        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
-        "params": {
-          "version": 1,
-          "fields": []
-        },
-        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
-      },
-      {
-        "ruleId": "empty-paragraphs-universal",
-        "fixerId": "empty-paragraph-fixer",
-        "label": "Prazni odlomci",
-        "scope": "opce",
-        "target": "uklanjanje viska praznih odlomaka",
-        "params": {},
-        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
-      }
-    ]
-  },
-  {
-    "id": "ba-internacionalni-univerzitet-u-sarajevu-econ-diplomski",
-    "label": "Economics, International University of Sarajevo · magistarski rad",
-    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-econ",
-    "status": "partial",
-    "workTypes": [
-      "graduate"
-    ],
-    "items": [
-      {
-        "ruleId": "cross-file-submission-consistency-assisted",
-        "fixerId": "submission-metadata-fixer",
-        "label": "Usklađivanje predajnog paketa",
-        "scope": "opce",
-        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
-        "params": {
-          "version": 1,
-          "fields": []
-        },
-        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
-      },
-      {
-        "ruleId": "empty-paragraphs-universal",
-        "fixerId": "empty-paragraph-fixer",
-        "label": "Prazni odlomci",
-        "scope": "opce",
-        "target": "uklanjanje viska praznih odlomaka",
-        "params": {},
-        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
-      }
-    ]
-  },
-  {
-    "id": "ba-internacionalni-univerzitet-u-sarajevu-econ-doktorski",
-    "label": "Economics, International University of Sarajevo · doktorski rad",
-    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-econ",
-    "status": "partial",
-    "workTypes": [
-      "doctoral"
-    ],
-    "items": [
-      {
-        "ruleId": "cross-file-submission-consistency-assisted",
-        "fixerId": "submission-metadata-fixer",
-        "label": "Usklađivanje predajnog paketa",
-        "scope": "opce",
-        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
-        "params": {
-          "version": 1,
-          "fields": []
-        },
-        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
-      },
-      {
-        "ruleId": "empty-paragraphs-universal",
-        "fixerId": "empty-paragraph-fixer",
-        "label": "Prazni odlomci",
-        "scope": "opce",
-        "target": "uklanjanje viska praznih odlomaka",
-        "params": {},
-        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
-      }
-    ]
-  },
-  {
-    "id": "ba-internacionalni-univerzitet-u-sarajevu-ee-diplomski",
-    "label": "Electrical and Electronics Engineering, International University of Sarajevo · magistarski rad",
-    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-ee",
-    "status": "partial",
-    "workTypes": [
-      "graduate"
-    ],
-    "items": [
-      {
-        "ruleId": "cross-file-submission-consistency-assisted",
-        "fixerId": "submission-metadata-fixer",
-        "label": "Usklađivanje predajnog paketa",
-        "scope": "opce",
-        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
-        "params": {
-          "version": 1,
-          "fields": []
-        },
-        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
-      },
-      {
-        "ruleId": "empty-paragraphs-universal",
-        "fixerId": "empty-paragraph-fixer",
-        "label": "Prazni odlomci",
-        "scope": "opce",
-        "target": "uklanjanje viska praznih odlomaka",
-        "params": {},
-        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
-      }
-    ]
-  },
-  {
-    "id": "ba-internacionalni-univerzitet-u-sarajevu-ee-doktorski",
-    "label": "Electrical and Electronics Engineering, International University of Sarajevo · doktorski rad",
-    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-ee",
-    "status": "partial",
-    "workTypes": [
-      "doctoral"
-    ],
-    "items": [
-      {
-        "ruleId": "cross-file-submission-consistency-assisted",
-        "fixerId": "submission-metadata-fixer",
-        "label": "Usklađivanje predajnog paketa",
-        "scope": "opce",
-        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
-        "params": {
-          "version": 1,
-          "fields": []
-        },
-        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
-      },
-      {
-        "ruleId": "empty-paragraphs-universal",
-        "fixerId": "empty-paragraph-fixer",
-        "label": "Prazni odlomci",
-        "scope": "opce",
-        "target": "uklanjanje viska praznih odlomaka",
-        "params": {},
-        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
-      }
-    ]
-  },
-  {
-    "id": "ba-internacionalni-univerzitet-u-sarajevu-elit-diplomski",
-    "label": "English Language and Literature, International University of Sarajevo · magistarski rad",
-    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-elit",
-    "status": "partial",
-    "workTypes": [
-      "graduate"
-    ],
-    "items": [
-      {
-        "ruleId": "cross-file-submission-consistency-assisted",
-        "fixerId": "submission-metadata-fixer",
-        "label": "Usklađivanje predajnog paketa",
-        "scope": "opce",
-        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
-        "params": {
-          "version": 1,
-          "fields": []
-        },
-        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
-      },
-      {
-        "ruleId": "empty-paragraphs-universal",
-        "fixerId": "empty-paragraph-fixer",
-        "label": "Prazni odlomci",
-        "scope": "opce",
-        "target": "uklanjanje viska praznih odlomaka",
-        "params": {},
-        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
-      }
-    ]
-  },
-  {
-    "id": "ba-internacionalni-univerzitet-u-sarajevu-elit-doktorski",
-    "label": "English Language and Literature, International University of Sarajevo · doktorski rad",
-    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-elit",
-    "status": "partial",
-    "workTypes": [
-      "doctoral"
-    ],
-    "items": [
-      {
-        "ruleId": "cross-file-submission-consistency-assisted",
-        "fixerId": "submission-metadata-fixer",
-        "label": "Usklađivanje predajnog paketa",
-        "scope": "opce",
-        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
-        "params": {
-          "version": 1,
-          "fields": []
-        },
-        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
-      },
-      {
-        "ruleId": "empty-paragraphs-universal",
-        "fixerId": "empty-paragraph-fixer",
-        "label": "Prazni odlomci",
-        "scope": "opce",
-        "target": "uklanjanje viska praznih odlomaka",
-        "params": {},
-        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
-      }
-    ]
-  },
-  {
-    "id": "ba-internacionalni-univerzitet-u-sarajevu-elt-diplomski",
-    "label": "English Language and Literature, Teaching, International University of Sarajevo · magistarski rad",
-    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-elt",
-    "status": "partial",
-    "workTypes": [
-      "graduate"
-    ],
-    "items": [
-      {
-        "ruleId": "cross-file-submission-consistency-assisted",
-        "fixerId": "submission-metadata-fixer",
-        "label": "Usklađivanje predajnog paketa",
-        "scope": "opce",
-        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
-        "params": {
-          "version": 1,
-          "fields": []
-        },
-        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
-      },
-      {
-        "ruleId": "empty-paragraphs-universal",
-        "fixerId": "empty-paragraph-fixer",
-        "label": "Prazni odlomci",
-        "scope": "opce",
-        "target": "uklanjanje viska praznih odlomaka",
-        "params": {},
-        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
-      }
-    ]
-  },
-  {
-    "id": "ba-internacionalni-univerzitet-u-sarajevu-elt-doktorski",
-    "label": "English Language and Literature, Teaching, International University of Sarajevo · doktorski rad",
-    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-elt",
-    "status": "partial",
-    "workTypes": [
-      "doctoral"
-    ],
-    "items": [
-      {
-        "ruleId": "cross-file-submission-consistency-assisted",
-        "fixerId": "submission-metadata-fixer",
-        "label": "Usklađivanje predajnog paketa",
-        "scope": "opce",
-        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
-        "params": {
-          "version": 1,
-          "fields": []
-        },
-        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
-      },
-      {
-        "ruleId": "empty-paragraphs-universal",
-        "fixerId": "empty-paragraph-fixer",
-        "label": "Prazni odlomci",
-        "scope": "opce",
-        "target": "uklanjanje viska praznih odlomaka",
-        "params": {},
-        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
-      }
-    ]
-  },
-  {
     "id": "ba-internacionalni-univerzitet-u-sarajevu-fass-diplomski",
     "label": "Faculty of Arts and Social Sciences, International University of Sarajevo · magistarski rad",
     "unitId": "ba-internacionalni-univerzitet-u-sarajevu-fass",
@@ -4466,6 +3826,38 @@
     "status": "partial",
     "workTypes": [
       "doctoral"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-fba-zavrsni",
+    "label": "Faculty of Business and Administration, International University of Sarajevo · završni rad",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-fba",
+    "status": "partial",
+    "workTypes": [
+      "final"
     ],
     "items": [
       {
@@ -4751,838 +4143,6 @@
     "id": "ba-internacionalni-univerzitet-u-sarajevu-fms-doktorski",
     "label": "Faculty of Medical Sciences, International University of Sarajevo · doktorski rad",
     "unitId": "ba-internacionalni-univerzitet-u-sarajevu-fms",
-    "status": "partial",
-    "workTypes": [
-      "doctoral"
-    ],
-    "items": [
-      {
-        "ruleId": "cross-file-submission-consistency-assisted",
-        "fixerId": "submission-metadata-fixer",
-        "label": "Usklađivanje predajnog paketa",
-        "scope": "opce",
-        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
-        "params": {
-          "version": 1,
-          "fields": []
-        },
-        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
-      },
-      {
-        "ruleId": "empty-paragraphs-universal",
-        "fixerId": "empty-paragraph-fixer",
-        "label": "Prazni odlomci",
-        "scope": "opce",
-        "target": "uklanjanje viska praznih odlomaka",
-        "params": {},
-        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
-      }
-    ]
-  },
-  {
-    "id": "ba-internacionalni-univerzitet-u-sarajevu-gbe-diplomski",
-    "label": "Genetics and Bioengineering, International University of Sarajevo · magistarski rad",
-    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-gbe",
-    "status": "partial",
-    "workTypes": [
-      "graduate"
-    ],
-    "items": [
-      {
-        "ruleId": "cross-file-submission-consistency-assisted",
-        "fixerId": "submission-metadata-fixer",
-        "label": "Usklađivanje predajnog paketa",
-        "scope": "opce",
-        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
-        "params": {
-          "version": 1,
-          "fields": []
-        },
-        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
-      },
-      {
-        "ruleId": "empty-paragraphs-universal",
-        "fixerId": "empty-paragraph-fixer",
-        "label": "Prazni odlomci",
-        "scope": "opce",
-        "target": "uklanjanje viska praznih odlomaka",
-        "params": {},
-        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
-      }
-    ]
-  },
-  {
-    "id": "ba-internacionalni-univerzitet-u-sarajevu-gbe-doktorski",
-    "label": "Genetics and Bioengineering, International University of Sarajevo · doktorski rad",
-    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-gbe",
-    "status": "partial",
-    "workTypes": [
-      "doctoral"
-    ],
-    "items": [
-      {
-        "ruleId": "cross-file-submission-consistency-assisted",
-        "fixerId": "submission-metadata-fixer",
-        "label": "Usklađivanje predajnog paketa",
-        "scope": "opce",
-        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
-        "params": {
-          "version": 1,
-          "fields": []
-        },
-        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
-      },
-      {
-        "ruleId": "empty-paragraphs-universal",
-        "fixerId": "empty-paragraph-fixer",
-        "label": "Prazni odlomci",
-        "scope": "opce",
-        "target": "uklanjanje viska praznih odlomaka",
-        "params": {},
-        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
-      }
-    ]
-  },
-  {
-    "id": "ba-internacionalni-univerzitet-u-sarajevu-htm-diplomski",
-    "label": "Hospitality and Tourism Management, International University of Sarajevo · magistarski rad",
-    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-htm",
-    "status": "partial",
-    "workTypes": [
-      "graduate"
-    ],
-    "items": [
-      {
-        "ruleId": "cross-file-submission-consistency-assisted",
-        "fixerId": "submission-metadata-fixer",
-        "label": "Usklađivanje predajnog paketa",
-        "scope": "opce",
-        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
-        "params": {
-          "version": 1,
-          "fields": []
-        },
-        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
-      },
-      {
-        "ruleId": "empty-paragraphs-universal",
-        "fixerId": "empty-paragraph-fixer",
-        "label": "Prazni odlomci",
-        "scope": "opce",
-        "target": "uklanjanje viska praznih odlomaka",
-        "params": {},
-        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
-      }
-    ]
-  },
-  {
-    "id": "ba-internacionalni-univerzitet-u-sarajevu-htm-doktorski",
-    "label": "Hospitality and Tourism Management, International University of Sarajevo · doktorski rad",
-    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-htm",
-    "status": "partial",
-    "workTypes": [
-      "doctoral"
-    ],
-    "items": [
-      {
-        "ruleId": "cross-file-submission-consistency-assisted",
-        "fixerId": "submission-metadata-fixer",
-        "label": "Usklađivanje predajnog paketa",
-        "scope": "opce",
-        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
-        "params": {
-          "version": 1,
-          "fields": []
-        },
-        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
-      },
-      {
-        "ruleId": "empty-paragraphs-universal",
-        "fixerId": "empty-paragraph-fixer",
-        "label": "Prazni odlomci",
-        "scope": "opce",
-        "target": "uklanjanje viska praznih odlomaka",
-        "params": {},
-        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
-      }
-    ]
-  },
-  {
-    "id": "ba-internacionalni-univerzitet-u-sarajevu-ibf-diplomski",
-    "label": "International Business and Finance, International University of Sarajevo · magistarski rad",
-    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-ibf",
-    "status": "partial",
-    "workTypes": [
-      "graduate"
-    ],
-    "items": [
-      {
-        "ruleId": "cross-file-submission-consistency-assisted",
-        "fixerId": "submission-metadata-fixer",
-        "label": "Usklađivanje predajnog paketa",
-        "scope": "opce",
-        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
-        "params": {
-          "version": 1,
-          "fields": []
-        },
-        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
-      },
-      {
-        "ruleId": "empty-paragraphs-universal",
-        "fixerId": "empty-paragraph-fixer",
-        "label": "Prazni odlomci",
-        "scope": "opce",
-        "target": "uklanjanje viska praznih odlomaka",
-        "params": {},
-        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
-      }
-    ]
-  },
-  {
-    "id": "ba-internacionalni-univerzitet-u-sarajevu-ibf-doktorski",
-    "label": "International Business and Finance, International University of Sarajevo · doktorski rad",
-    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-ibf",
-    "status": "partial",
-    "workTypes": [
-      "doctoral"
-    ],
-    "items": [
-      {
-        "ruleId": "cross-file-submission-consistency-assisted",
-        "fixerId": "submission-metadata-fixer",
-        "label": "Usklađivanje predajnog paketa",
-        "scope": "opce",
-        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
-        "params": {
-          "version": 1,
-          "fields": []
-        },
-        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
-      },
-      {
-        "ruleId": "empty-paragraphs-universal",
-        "fixerId": "empty-paragraph-fixer",
-        "label": "Prazni odlomci",
-        "scope": "opce",
-        "target": "uklanjanje viska praznih odlomaka",
-        "params": {},
-        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
-      }
-    ]
-  },
-  {
-    "id": "ba-internacionalni-univerzitet-u-sarajevu-ie-diplomski",
-    "label": "Industrial Engineering, International University of Sarajevo · magistarski rad",
-    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-ie",
-    "status": "partial",
-    "workTypes": [
-      "graduate"
-    ],
-    "items": [
-      {
-        "ruleId": "cross-file-submission-consistency-assisted",
-        "fixerId": "submission-metadata-fixer",
-        "label": "Usklađivanje predajnog paketa",
-        "scope": "opce",
-        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
-        "params": {
-          "version": 1,
-          "fields": []
-        },
-        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
-      },
-      {
-        "ruleId": "empty-paragraphs-universal",
-        "fixerId": "empty-paragraph-fixer",
-        "label": "Prazni odlomci",
-        "scope": "opce",
-        "target": "uklanjanje viska praznih odlomaka",
-        "params": {},
-        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
-      }
-    ]
-  },
-  {
-    "id": "ba-internacionalni-univerzitet-u-sarajevu-ie-doktorski",
-    "label": "Industrial Engineering, International University of Sarajevo · doktorski rad",
-    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-ie",
-    "status": "partial",
-    "workTypes": [
-      "doctoral"
-    ],
-    "items": [
-      {
-        "ruleId": "cross-file-submission-consistency-assisted",
-        "fixerId": "submission-metadata-fixer",
-        "label": "Usklađivanje predajnog paketa",
-        "scope": "opce",
-        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
-        "params": {
-          "version": 1,
-          "fields": []
-        },
-        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
-      },
-      {
-        "ruleId": "empty-paragraphs-universal",
-        "fixerId": "empty-paragraph-fixer",
-        "label": "Prazni odlomci",
-        "scope": "opce",
-        "target": "uklanjanje viska praznih odlomaka",
-        "params": {},
-        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
-      }
-    ]
-  },
-  {
-    "id": "ba-internacionalni-univerzitet-u-sarajevu-mac-diplomski",
-    "label": "Media and Communication, International University of Sarajevo · magistarski rad",
-    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-mac",
-    "status": "partial",
-    "workTypes": [
-      "graduate"
-    ],
-    "items": [
-      {
-        "ruleId": "cross-file-submission-consistency-assisted",
-        "fixerId": "submission-metadata-fixer",
-        "label": "Usklađivanje predajnog paketa",
-        "scope": "opce",
-        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
-        "params": {
-          "version": 1,
-          "fields": []
-        },
-        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
-      },
-      {
-        "ruleId": "empty-paragraphs-universal",
-        "fixerId": "empty-paragraph-fixer",
-        "label": "Prazni odlomci",
-        "scope": "opce",
-        "target": "uklanjanje viska praznih odlomaka",
-        "params": {},
-        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
-      }
-    ]
-  },
-  {
-    "id": "ba-internacionalni-univerzitet-u-sarajevu-mac-doktorski",
-    "label": "Media and Communication, International University of Sarajevo · doktorski rad",
-    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-mac",
-    "status": "partial",
-    "workTypes": [
-      "doctoral"
-    ],
-    "items": [
-      {
-        "ruleId": "cross-file-submission-consistency-assisted",
-        "fixerId": "submission-metadata-fixer",
-        "label": "Usklađivanje predajnog paketa",
-        "scope": "opce",
-        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
-        "params": {
-          "version": 1,
-          "fields": []
-        },
-        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
-      },
-      {
-        "ruleId": "empty-paragraphs-universal",
-        "fixerId": "empty-paragraph-fixer",
-        "label": "Prazni odlomci",
-        "scope": "opce",
-        "target": "uklanjanje viska praznih odlomaka",
-        "params": {},
-        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
-      }
-    ]
-  },
-  {
-    "id": "ba-internacionalni-univerzitet-u-sarajevu-man-diplomski",
-    "label": "Management, International University of Sarajevo · magistarski rad",
-    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-man",
-    "status": "partial",
-    "workTypes": [
-      "graduate"
-    ],
-    "items": [
-      {
-        "ruleId": "cross-file-submission-consistency-assisted",
-        "fixerId": "submission-metadata-fixer",
-        "label": "Usklađivanje predajnog paketa",
-        "scope": "opce",
-        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
-        "params": {
-          "version": 1,
-          "fields": []
-        },
-        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
-      },
-      {
-        "ruleId": "empty-paragraphs-universal",
-        "fixerId": "empty-paragraph-fixer",
-        "label": "Prazni odlomci",
-        "scope": "opce",
-        "target": "uklanjanje viska praznih odlomaka",
-        "params": {},
-        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
-      }
-    ]
-  },
-  {
-    "id": "ba-internacionalni-univerzitet-u-sarajevu-man-doktorski",
-    "label": "Management, International University of Sarajevo · doktorski rad",
-    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-man",
-    "status": "partial",
-    "workTypes": [
-      "doctoral"
-    ],
-    "items": [
-      {
-        "ruleId": "cross-file-submission-consistency-assisted",
-        "fixerId": "submission-metadata-fixer",
-        "label": "Usklađivanje predajnog paketa",
-        "scope": "opce",
-        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
-        "params": {
-          "version": 1,
-          "fields": []
-        },
-        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
-      },
-      {
-        "ruleId": "empty-paragraphs-universal",
-        "fixerId": "empty-paragraph-fixer",
-        "label": "Prazni odlomci",
-        "scope": "opce",
-        "target": "uklanjanje viska praznih odlomaka",
-        "params": {},
-        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
-      }
-    ]
-  },
-  {
-    "id": "ba-internacionalni-univerzitet-u-sarajevu-me-diplomski",
-    "label": "Mechanical Engineering, International University of Sarajevo · magistarski rad",
-    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-me",
-    "status": "partial",
-    "workTypes": [
-      "graduate"
-    ],
-    "items": [
-      {
-        "ruleId": "cross-file-submission-consistency-assisted",
-        "fixerId": "submission-metadata-fixer",
-        "label": "Usklađivanje predajnog paketa",
-        "scope": "opce",
-        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
-        "params": {
-          "version": 1,
-          "fields": []
-        },
-        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
-      },
-      {
-        "ruleId": "empty-paragraphs-universal",
-        "fixerId": "empty-paragraph-fixer",
-        "label": "Prazni odlomci",
-        "scope": "opce",
-        "target": "uklanjanje viska praznih odlomaka",
-        "params": {},
-        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
-      }
-    ]
-  },
-  {
-    "id": "ba-internacionalni-univerzitet-u-sarajevu-me-doktorski",
-    "label": "Mechanical Engineering, International University of Sarajevo · doktorski rad",
-    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-me",
-    "status": "partial",
-    "workTypes": [
-      "doctoral"
-    ],
-    "items": [
-      {
-        "ruleId": "cross-file-submission-consistency-assisted",
-        "fixerId": "submission-metadata-fixer",
-        "label": "Usklađivanje predajnog paketa",
-        "scope": "opce",
-        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
-        "params": {
-          "version": 1,
-          "fields": []
-        },
-        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
-      },
-      {
-        "ruleId": "empty-paragraphs-universal",
-        "fixerId": "empty-paragraph-fixer",
-        "label": "Prazni odlomci",
-        "scope": "opce",
-        "target": "uklanjanje viska praznih odlomaka",
-        "params": {},
-        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
-      }
-    ]
-  },
-  {
-    "id": "ba-internacionalni-univerzitet-u-sarajevu-med-diplomski",
-    "label": "Medicine, International University of Sarajevo · magistarski rad",
-    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-med",
-    "status": "partial",
-    "workTypes": [
-      "graduate"
-    ],
-    "items": [
-      {
-        "ruleId": "cross-file-submission-consistency-assisted",
-        "fixerId": "submission-metadata-fixer",
-        "label": "Usklađivanje predajnog paketa",
-        "scope": "opce",
-        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
-        "params": {
-          "version": 1,
-          "fields": []
-        },
-        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
-      },
-      {
-        "ruleId": "empty-paragraphs-universal",
-        "fixerId": "empty-paragraph-fixer",
-        "label": "Prazni odlomci",
-        "scope": "opce",
-        "target": "uklanjanje viska praznih odlomaka",
-        "params": {},
-        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
-      }
-    ]
-  },
-  {
-    "id": "ba-internacionalni-univerzitet-u-sarajevu-med-doktorski",
-    "label": "Medicine, International University of Sarajevo · doktorski rad",
-    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-med",
-    "status": "partial",
-    "workTypes": [
-      "doctoral"
-    ],
-    "items": [
-      {
-        "ruleId": "cross-file-submission-consistency-assisted",
-        "fixerId": "submission-metadata-fixer",
-        "label": "Usklađivanje predajnog paketa",
-        "scope": "opce",
-        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
-        "params": {
-          "version": 1,
-          "fields": []
-        },
-        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
-      },
-      {
-        "ruleId": "empty-paragraphs-universal",
-        "fixerId": "empty-paragraph-fixer",
-        "label": "Prazni odlomci",
-        "scope": "opce",
-        "target": "uklanjanje viska praznih odlomaka",
-        "params": {},
-        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
-      }
-    ]
-  },
-  {
-    "id": "ba-internacionalni-univerzitet-u-sarajevu-psir-diplomski",
-    "label": "Political Science and International Relations, International University of Sarajevo · magistarski rad",
-    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-psir",
-    "status": "partial",
-    "workTypes": [
-      "graduate"
-    ],
-    "items": [
-      {
-        "ruleId": "cross-file-submission-consistency-assisted",
-        "fixerId": "submission-metadata-fixer",
-        "label": "Usklađivanje predajnog paketa",
-        "scope": "opce",
-        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
-        "params": {
-          "version": 1,
-          "fields": []
-        },
-        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
-      },
-      {
-        "ruleId": "empty-paragraphs-universal",
-        "fixerId": "empty-paragraph-fixer",
-        "label": "Prazni odlomci",
-        "scope": "opce",
-        "target": "uklanjanje viska praznih odlomaka",
-        "params": {},
-        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
-      }
-    ]
-  },
-  {
-    "id": "ba-internacionalni-univerzitet-u-sarajevu-psir-doktorski",
-    "label": "Political Science and International Relations, International University of Sarajevo · doktorski rad",
-    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-psir",
-    "status": "partial",
-    "workTypes": [
-      "doctoral"
-    ],
-    "items": [
-      {
-        "ruleId": "cross-file-submission-consistency-assisted",
-        "fixerId": "submission-metadata-fixer",
-        "label": "Usklađivanje predajnog paketa",
-        "scope": "opce",
-        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
-        "params": {
-          "version": 1,
-          "fields": []
-        },
-        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
-      },
-      {
-        "ruleId": "empty-paragraphs-universal",
-        "fixerId": "empty-paragraph-fixer",
-        "label": "Prazni odlomci",
-        "scope": "opce",
-        "target": "uklanjanje viska praznih odlomaka",
-        "params": {},
-        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
-      }
-    ]
-  },
-  {
-    "id": "ba-internacionalni-univerzitet-u-sarajevu-psy-diplomski",
-    "label": "Psychology, International University of Sarajevo · magistarski rad",
-    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-psy",
-    "status": "partial",
-    "workTypes": [
-      "graduate"
-    ],
-    "items": [
-      {
-        "ruleId": "cross-file-submission-consistency-assisted",
-        "fixerId": "submission-metadata-fixer",
-        "label": "Usklađivanje predajnog paketa",
-        "scope": "opce",
-        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
-        "params": {
-          "version": 1,
-          "fields": []
-        },
-        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
-      },
-      {
-        "ruleId": "empty-paragraphs-universal",
-        "fixerId": "empty-paragraph-fixer",
-        "label": "Prazni odlomci",
-        "scope": "opce",
-        "target": "uklanjanje viska praznih odlomaka",
-        "params": {},
-        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
-      }
-    ]
-  },
-  {
-    "id": "ba-internacionalni-univerzitet-u-sarajevu-psy-doktorski",
-    "label": "Psychology, International University of Sarajevo · doktorski rad",
-    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-psy",
-    "status": "partial",
-    "workTypes": [
-      "doctoral"
-    ],
-    "items": [
-      {
-        "ruleId": "cross-file-submission-consistency-assisted",
-        "fixerId": "submission-metadata-fixer",
-        "label": "Usklađivanje predajnog paketa",
-        "scope": "opce",
-        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
-        "params": {
-          "version": 1,
-          "fields": []
-        },
-        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
-      },
-      {
-        "ruleId": "empty-paragraphs-universal",
-        "fixerId": "empty-paragraph-fixer",
-        "label": "Prazni odlomci",
-        "scope": "opce",
-        "target": "uklanjanje viska praznih odlomaka",
-        "params": {},
-        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
-      }
-    ]
-  },
-  {
-    "id": "ba-internacionalni-univerzitet-u-sarajevu-se-diplomski",
-    "label": "Software Engineering, International University of Sarajevo · magistarski rad",
-    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-se",
-    "status": "partial",
-    "workTypes": [
-      "graduate"
-    ],
-    "items": [
-      {
-        "ruleId": "cross-file-submission-consistency-assisted",
-        "fixerId": "submission-metadata-fixer",
-        "label": "Usklađivanje predajnog paketa",
-        "scope": "opce",
-        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
-        "params": {
-          "version": 1,
-          "fields": []
-        },
-        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
-      },
-      {
-        "ruleId": "empty-paragraphs-universal",
-        "fixerId": "empty-paragraph-fixer",
-        "label": "Prazni odlomci",
-        "scope": "opce",
-        "target": "uklanjanje viska praznih odlomaka",
-        "params": {},
-        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
-      }
-    ]
-  },
-  {
-    "id": "ba-internacionalni-univerzitet-u-sarajevu-se-doktorski",
-    "label": "Software Engineering, International University of Sarajevo · doktorski rad",
-    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-se",
-    "status": "partial",
-    "workTypes": [
-      "doctoral"
-    ],
-    "items": [
-      {
-        "ruleId": "cross-file-submission-consistency-assisted",
-        "fixerId": "submission-metadata-fixer",
-        "label": "Usklađivanje predajnog paketa",
-        "scope": "opce",
-        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
-        "params": {
-          "version": 1,
-          "fields": []
-        },
-        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
-      },
-      {
-        "ruleId": "empty-paragraphs-universal",
-        "fixerId": "empty-paragraph-fixer",
-        "label": "Prazni odlomci",
-        "scope": "opce",
-        "target": "uklanjanje viska praznih odlomaka",
-        "params": {},
-        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
-      }
-    ]
-  },
-  {
-    "id": "ba-internacionalni-univerzitet-u-sarajevu-tlt-diplomski",
-    "label": "Turkish Language and Literature, International University of Sarajevo · magistarski rad",
-    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-tlt",
-    "status": "partial",
-    "workTypes": [
-      "graduate"
-    ],
-    "items": [
-      {
-        "ruleId": "cross-file-submission-consistency-assisted",
-        "fixerId": "submission-metadata-fixer",
-        "label": "Usklađivanje predajnog paketa",
-        "scope": "opce",
-        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
-        "params": {
-          "version": 1,
-          "fields": []
-        },
-        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
-      },
-      {
-        "ruleId": "empty-paragraphs-universal",
-        "fixerId": "empty-paragraph-fixer",
-        "label": "Prazni odlomci",
-        "scope": "opce",
-        "target": "uklanjanje viska praznih odlomaka",
-        "params": {},
-        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
-      }
-    ]
-  },
-  {
-    "id": "ba-internacionalni-univerzitet-u-sarajevu-tlt-doktorski",
-    "label": "Turkish Language and Literature, International University of Sarajevo · doktorski rad",
-    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-tlt",
-    "status": "partial",
-    "workTypes": [
-      "doctoral"
-    ],
-    "items": [
-      {
-        "ruleId": "cross-file-submission-consistency-assisted",
-        "fixerId": "submission-metadata-fixer",
-        "label": "Usklađivanje predajnog paketa",
-        "scope": "opce",
-        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
-        "params": {
-          "version": 1,
-          "fields": []
-        },
-        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
-      },
-      {
-        "ruleId": "empty-paragraphs-universal",
-        "fixerId": "empty-paragraph-fixer",
-        "label": "Prazni odlomci",
-        "scope": "opce",
-        "target": "uklanjanje viska praznih odlomaka",
-        "params": {},
-        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
-      }
-    ]
-  },
-  {
-    "id": "ba-internacionalni-univerzitet-u-sarajevu-vacd-diplomski",
-    "label": "Visual Arts and Visual Communications Design, International University of Sarajevo · magistarski rad",
-    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-vacd",
-    "status": "partial",
-    "workTypes": [
-      "graduate"
-    ],
-    "items": [
-      {
-        "ruleId": "cross-file-submission-consistency-assisted",
-        "fixerId": "submission-metadata-fixer",
-        "label": "Usklađivanje predajnog paketa",
-        "scope": "opce",
-        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
-        "params": {
-          "version": 1,
-          "fields": []
-        },
-        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
-      },
-      {
-        "ruleId": "empty-paragraphs-universal",
-        "fixerId": "empty-paragraph-fixer",
-        "label": "Prazni odlomci",
-        "scope": "opce",
-        "target": "uklanjanje viska praznih odlomaka",
-        "params": {},
-        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
-      }
-    ]
-  },
-  {
-    "id": "ba-internacionalni-univerzitet-u-sarajevu-vacd-doktorski",
-    "label": "Visual Arts and Visual Communications Design, International University of Sarajevo · doktorski rad",
-    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-vacd",
     "status": "partial",
     "workTypes": [
       "doctoral"
@@ -9708,6 +8268,518 @@
     ]
   },
   {
+    "id": "ba-unvi-fakultet-informacionih-tehnologija-diplomski",
+    "label": "Fakultet informacijskih tehnologija, Sveučilište/Univerzitet \"Vitez\" · magistarski rad",
+    "unitId": "ba-unvi-fakultet-informacionih-tehnologija",
+    "status": "partial",
+    "workTypes": [
+      "graduate"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "ba-unvi-fakultet-informacionih-tehnologija-doktorski",
+    "label": "Fakultet informacijskih tehnologija, Sveučilište/Univerzitet \"Vitez\" · doktorski rad",
+    "unitId": "ba-unvi-fakultet-informacionih-tehnologija",
+    "status": "partial",
+    "workTypes": [
+      "doctoral"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "ba-unvi-fakultet-informacionih-tehnologija-seminarski",
+    "label": "Fakultet informacijskih tehnologija, Sveučilište/Univerzitet \"Vitez\" · seminarski rad",
+    "unitId": "ba-unvi-fakultet-informacionih-tehnologija",
+    "status": "partial",
+    "workTypes": [
+      "seminar"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "ba-unvi-fakultet-informacionih-tehnologija-zavrsni",
+    "label": "Fakultet informacijskih tehnologija, Sveučilište/Univerzitet \"Vitez\" · završni rad",
+    "unitId": "ba-unvi-fakultet-informacionih-tehnologija",
+    "status": "partial",
+    "workTypes": [
+      "final"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "ba-unvi-fakultet-poslovne-ekonomije-diplomski",
+    "label": "Fakultet poslovne ekonomije, Sveučilište/Univerzitet \"Vitez\" · magistarski rad",
+    "unitId": "ba-unvi-fakultet-poslovne-ekonomije",
+    "status": "partial",
+    "workTypes": [
+      "graduate"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "ba-unvi-fakultet-poslovne-ekonomije-doktorski",
+    "label": "Fakultet poslovne ekonomije, Sveučilište/Univerzitet \"Vitez\" · doktorski rad",
+    "unitId": "ba-unvi-fakultet-poslovne-ekonomije",
+    "status": "partial",
+    "workTypes": [
+      "doctoral"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "ba-unvi-fakultet-poslovne-ekonomije-seminarski",
+    "label": "Fakultet poslovne ekonomije, Sveučilište/Univerzitet \"Vitez\" · seminarski rad",
+    "unitId": "ba-unvi-fakultet-poslovne-ekonomije",
+    "status": "partial",
+    "workTypes": [
+      "seminar"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "ba-unvi-fakultet-poslovne-ekonomije-zavrsni",
+    "label": "Fakultet poslovne ekonomije, Sveučilište/Univerzitet \"Vitez\" · završni rad",
+    "unitId": "ba-unvi-fakultet-poslovne-ekonomije",
+    "status": "partial",
+    "workTypes": [
+      "final"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "ba-unvi-fakultet-zdravstvenih-studija-diplomski",
+    "label": "Fakultet zdravstvenih studija, Sveučilište/Univerzitet \"Vitez\" · magistarski rad",
+    "unitId": "ba-unvi-fakultet-zdravstvenih-studija",
+    "status": "partial",
+    "workTypes": [
+      "graduate"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "ba-unvi-fakultet-zdravstvenih-studija-doktorski",
+    "label": "Fakultet zdravstvenih studija, Sveučilište/Univerzitet \"Vitez\" · doktorski rad",
+    "unitId": "ba-unvi-fakultet-zdravstvenih-studija",
+    "status": "partial",
+    "workTypes": [
+      "doctoral"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "ba-unvi-fakultet-zdravstvenih-studija-seminarski",
+    "label": "Fakultet zdravstvenih studija, Sveučilište/Univerzitet \"Vitez\" · seminarski rad",
+    "unitId": "ba-unvi-fakultet-zdravstvenih-studija",
+    "status": "partial",
+    "workTypes": [
+      "seminar"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "ba-unvi-fakultet-zdravstvenih-studija-zavrsni",
+    "label": "Fakultet zdravstvenih studija, Sveučilište/Univerzitet \"Vitez\" · završni rad",
+    "unitId": "ba-unvi-fakultet-zdravstvenih-studija",
+    "status": "partial",
+    "workTypes": [
+      "final"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "ba-unvi-pravni-fakultet-diplomski",
+    "label": "Pravni fakultet, Sveučilište/Univerzitet \"Vitez\" · magistarski rad",
+    "unitId": "ba-unvi-pravni-fakultet",
+    "status": "partial",
+    "workTypes": [
+      "graduate"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "ba-unvi-pravni-fakultet-doktorski",
+    "label": "Pravni fakultet, Sveučilište/Univerzitet \"Vitez\" · doktorski rad",
+    "unitId": "ba-unvi-pravni-fakultet",
+    "status": "partial",
+    "workTypes": [
+      "doctoral"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "ba-unvi-pravni-fakultet-seminarski",
+    "label": "Pravni fakultet, Sveučilište/Univerzitet \"Vitez\" · seminarski rad",
+    "unitId": "ba-unvi-pravni-fakultet",
+    "status": "partial",
+    "workTypes": [
+      "seminar"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "ba-unvi-pravni-fakultet-zavrsni",
+    "label": "Pravni fakultet, Sveučilište/Univerzitet \"Vitez\" · završni rad",
+    "unitId": "ba-unvi-pravni-fakultet",
+    "status": "partial",
+    "workTypes": [
+      "final"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
     "id": "ba-unvi-sve-diplomski",
     "label": "Sveučilište/Univerzitet \"Vitez\" · magistarski rad",
     "unitId": "ba-unvi-sve",
@@ -11119,38 +10191,6 @@
     "id": "ba-vstim-sve-zavrsni",
     "label": "VSTIM · završni rad",
     "unitId": "ba-vstim-sve",
-    "status": "partial",
-    "workTypes": [
-      "final"
-    ],
-    "items": [
-      {
-        "ruleId": "cross-file-submission-consistency-assisted",
-        "fixerId": "submission-metadata-fixer",
-        "label": "Usklađivanje predajnog paketa",
-        "scope": "opce",
-        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
-        "params": {
-          "version": 1,
-          "fields": []
-        },
-        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
-      },
-      {
-        "ruleId": "empty-paragraphs-universal",
-        "fixerId": "empty-paragraph-fixer",
-        "label": "Prazni odlomci",
-        "scope": "opce",
-        "target": "uklanjanje viska praznih odlomaka",
-        "params": {},
-        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
-      }
-    ]
-  },
-  {
-    "id": "ba-vstim-vstim-konjic-zavrsni",
-    "label": "Visoka škola za turizam i menadžment Konjic, VSTIM · završni rad",
-    "unitId": "ba-vstim-vstim-konjic",
     "status": "partial",
     "workTypes": [
       "final"

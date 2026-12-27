@@ -837,16 +837,7 @@
       },
       {
         "id": "ba-untz-rektorat",
-        "name": "Pravilnici Univerziteta",
-        "family": "mixed",
-        "programs": [
-          "Opći profil fakulteta"
-        ],
-        "status": "research"
-      },
-      {
-        "id": "ba-univerzitet-u-tuzli-rggf",
-        "name": "Faculty of Mining, Geology and Civil Engineering",
+        "name": "Univerzitet u Tuzli",
         "family": "mixed",
         "programs": [
           "Opći profil fakulteta"
@@ -935,7 +926,7 @@
       },
       {
         "id": "ba-unze-rektorat",
-        "name": "Pravilnici Univerziteta",
+        "name": "Univerzitet u Zenici",
         "family": "mixed",
         "programs": [
           "Opći profil fakulteta"
@@ -1118,6 +1109,42 @@
           "Opći profil fakulteta"
         ],
         "status": "generic"
+      },
+      {
+        "id": "ba-unvi-fakultet-informacionih-tehnologija",
+        "name": "Fakultet informacijskih tehnologija",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-unvi-fakultet-poslovne-ekonomije",
+        "name": "Fakultet poslovne ekonomije",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-unvi-fakultet-zdravstvenih-studija",
+        "name": "Fakultet zdravstvenih studija",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "ba-unvi-pravni-fakultet",
+        "name": "Pravni fakultet",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
       }
     ]
   },
@@ -1165,15 +1192,6 @@
       {
         "id": "ba-sinergija-sve",
         "name": "Univerzitet Sinergija",
-        "family": "mixed",
-        "programs": [
-          "Opći profil fakulteta"
-        ],
-        "status": "research"
-      },
-      {
-        "id": "ba-univerzitetska-sinergija-mikrotik",
-        "name": "Mikrotik akademija Univerziteta Sinergija",
         "family": "mixed",
         "programs": [
           "Opći profil fakulteta"
@@ -1285,96 +1303,6 @@
         "status": "generic"
       },
       {
-        "id": "ba-internacionalni-univerzitet-u-sarajevu-aide",
-        "name": "Artificial Intelligence and Data Engineering",
-        "family": "mixed",
-        "programs": [
-          "Opći profil fakulteta"
-        ],
-        "status": "generic"
-      },
-      {
-        "id": "ba-internacionalni-univerzitet-u-sarajevu-arch",
-        "name": "Architecture",
-        "family": "mixed",
-        "programs": [
-          "Opći profil fakulteta"
-        ],
-        "status": "generic"
-      },
-      {
-        "id": "ba-internacionalni-univerzitet-u-sarajevu-ceit",
-        "name": "Computer Education and Instructional Technology",
-        "family": "mixed",
-        "programs": [
-          "Opći profil fakulteta"
-        ],
-        "status": "generic"
-      },
-      {
-        "id": "ba-internacionalni-univerzitet-u-sarajevu-cse",
-        "name": "Computer Sciences and Engineering",
-        "family": "mixed",
-        "programs": [
-          "Opći profil fakulteta"
-        ],
-        "status": "generic"
-      },
-      {
-        "id": "ba-internacionalni-univerzitet-u-sarajevu-cult",
-        "name": "Cultural Studies",
-        "family": "mixed",
-        "programs": [
-          "Opći profil fakulteta"
-        ],
-        "status": "generic"
-      },
-      {
-        "id": "ba-internacionalni-univerzitet-u-sarajevu-dmed",
-        "name": "Dental Medicine",
-        "family": "mixed",
-        "programs": [
-          "Opći profil fakulteta"
-        ],
-        "status": "generic"
-      },
-      {
-        "id": "ba-internacionalni-univerzitet-u-sarajevu-econ",
-        "name": "Economics",
-        "family": "mixed",
-        "programs": [
-          "Opći profil fakulteta"
-        ],
-        "status": "generic"
-      },
-      {
-        "id": "ba-internacionalni-univerzitet-u-sarajevu-ee",
-        "name": "Electrical and Electronics Engineering",
-        "family": "mixed",
-        "programs": [
-          "Opći profil fakulteta"
-        ],
-        "status": "generic"
-      },
-      {
-        "id": "ba-internacionalni-univerzitet-u-sarajevu-elit",
-        "name": "English Language and Literature",
-        "family": "mixed",
-        "programs": [
-          "Opći profil fakulteta"
-        ],
-        "status": "generic"
-      },
-      {
-        "id": "ba-internacionalni-univerzitet-u-sarajevu-elt",
-        "name": "English Language and Literature, Teaching",
-        "family": "mixed",
-        "programs": [
-          "Opći profil fakulteta"
-        ],
-        "status": "generic"
-      },
-      {
         "id": "ba-internacionalni-univerzitet-u-sarajevu-fass",
         "name": "Faculty of Arts and Social Sciences",
         "family": "mixed",
@@ -1422,123 +1350,6 @@
       {
         "id": "ba-internacionalni-univerzitet-u-sarajevu-fms",
         "name": "Faculty of Medical Sciences",
-        "family": "mixed",
-        "programs": [
-          "Opći profil fakulteta"
-        ],
-        "status": "generic"
-      },
-      {
-        "id": "ba-internacionalni-univerzitet-u-sarajevu-gbe",
-        "name": "Genetics and Bioengineering",
-        "family": "mixed",
-        "programs": [
-          "Opći profil fakulteta"
-        ],
-        "status": "generic"
-      },
-      {
-        "id": "ba-internacionalni-univerzitet-u-sarajevu-htm",
-        "name": "Hospitality and Tourism Management",
-        "family": "mixed",
-        "programs": [
-          "Opći profil fakulteta"
-        ],
-        "status": "generic"
-      },
-      {
-        "id": "ba-internacionalni-univerzitet-u-sarajevu-ibf",
-        "name": "International Business and Finance",
-        "family": "mixed",
-        "programs": [
-          "Opći profil fakulteta"
-        ],
-        "status": "generic"
-      },
-      {
-        "id": "ba-internacionalni-univerzitet-u-sarajevu-ie",
-        "name": "Industrial Engineering",
-        "family": "mixed",
-        "programs": [
-          "Opći profil fakulteta"
-        ],
-        "status": "generic"
-      },
-      {
-        "id": "ba-internacionalni-univerzitet-u-sarajevu-mac",
-        "name": "Media and Communication",
-        "family": "mixed",
-        "programs": [
-          "Opći profil fakulteta"
-        ],
-        "status": "generic"
-      },
-      {
-        "id": "ba-internacionalni-univerzitet-u-sarajevu-man",
-        "name": "Management",
-        "family": "mixed",
-        "programs": [
-          "Opći profil fakulteta"
-        ],
-        "status": "generic"
-      },
-      {
-        "id": "ba-internacionalni-univerzitet-u-sarajevu-me",
-        "name": "Mechanical Engineering",
-        "family": "mixed",
-        "programs": [
-          "Opći profil fakulteta"
-        ],
-        "status": "generic"
-      },
-      {
-        "id": "ba-internacionalni-univerzitet-u-sarajevu-med",
-        "name": "Medicine",
-        "family": "mixed",
-        "programs": [
-          "Opći profil fakulteta"
-        ],
-        "status": "generic"
-      },
-      {
-        "id": "ba-internacionalni-univerzitet-u-sarajevu-psir",
-        "name": "Political Science and International Relations",
-        "family": "mixed",
-        "programs": [
-          "Opći profil fakulteta"
-        ],
-        "status": "generic"
-      },
-      {
-        "id": "ba-internacionalni-univerzitet-u-sarajevu-psy",
-        "name": "Psychology",
-        "family": "mixed",
-        "programs": [
-          "Opći profil fakulteta"
-        ],
-        "status": "generic"
-      },
-      {
-        "id": "ba-internacionalni-univerzitet-u-sarajevu-se",
-        "name": "Software Engineering",
-        "family": "mixed",
-        "programs": [
-          "Opći profil fakulteta"
-        ],
-        "status": "generic"
-      },
-      {
-        "id": "ba-internacionalni-univerzitet-u-sarajevu-tlt",
-        "name": "Turkish Language and Literature",
-        "family": "mixed",
-        "programs": [
-          "Opći profil fakulteta"
-        ],
-        "status": "generic"
-      },
-      {
-        "id": "ba-internacionalni-univerzitet-u-sarajevu-vacd",
-        "name": "Visual Arts and Visual Communications Design",
         "family": "mixed",
         "programs": [
           "Opći profil fakulteta"
@@ -1699,11 +1510,11 @@
     "country": "BA",
     "countryName": "Bosna i Hercegovina",
     "id": "ba-university-of-travnik",
-    "name": "University of Travnik",
+    "name": "Univerzitet u Travniku",
     "units": [
       {
         "id": "ba-university-of-travnik-sve",
-        "name": "University of Travnik",
+        "name": "Univerzitet u Travniku",
         "family": "mixed",
         "programs": [
           "Opći profil fakulteta"
@@ -1733,11 +1544,11 @@
     "country": "BA",
     "countryName": "Bosna i Hercegovina",
     "id": "ba-eubd",
-    "name": "EUBD",
+    "name": "Evropski univerzitet Brčko distrikta",
     "units": [
       {
         "id": "ba-eubd-sve",
-        "name": "EUBD",
+        "name": "Evropski univerzitet Brčko distrikta",
         "family": "mixed",
         "programs": [
           "Opći profil fakulteta"
@@ -1755,7 +1566,7 @@
       },
       {
         "id": "ba-eubd-fakultet-politickih-nauka",
-        "name": "Fakultet politickih nauka",
+        "name": "Fakultet političkih nauka",
         "family": "mixed",
         "programs": [
           "Opći profil fakulteta"
@@ -1773,7 +1584,7 @@
       },
       {
         "id": "ba-eubd-pedagoski-fakultet",
-        "name": "Pedagoski fakultet",
+        "name": "Pedagoški fakultet",
         "family": "mixed",
         "programs": [
           "Opći profil fakulteta"
@@ -1869,64 +1680,11 @@
     "country": "BA",
     "countryName": "Bosna i Hercegovina",
     "id": "ba-independent-university-banja-luka",
-    "name": "Independent University Banja Luka",
+    "name": "Nezavisni univerzitet Banja Luka",
     "units": [
       {
         "id": "ba-independent-university-banja-luka-sve",
-        "name": "Independent University Banja Luka",
-        "family": "mixed",
-        "programs": [
-          "Opći profil fakulteta"
-        ],
-        "status": "research"
-      }
-    ]
-  },
-  {
-    "country": "BA",
-    "countryName": "Bosna i Hercegovina",
-    "id": "ba-sveuciliste-vitez",
-    "name": "Sveučilište Vitez",
-    "units": [
-      {
-        "id": "ba-sveuciliste-vitez-sve",
-        "name": "Sveučilište Vitez",
-        "family": "mixed",
-        "programs": [
-          "Opći profil fakulteta"
-        ],
-        "status": "research"
-      },
-      {
-        "id": "ba-sveuciliste-vitez-fakultet-informacionih-tehnologija",
-        "name": "Fakultet informacijskih tehnologija",
-        "family": "mixed",
-        "programs": [
-          "Opći profil fakulteta"
-        ],
-        "status": "research"
-      },
-      {
-        "id": "ba-sveuciliste-vitez-fakultet-poslovne-ekonomije",
-        "name": "Fakultet poslovne ekonomije",
-        "family": "mixed",
-        "programs": [
-          "Opći profil fakulteta"
-        ],
-        "status": "research"
-      },
-      {
-        "id": "ba-sveuciliste-vitez-fakultet-zdravstvenih-studija",
-        "name": "Fakultet zdravstvenih studija",
-        "family": "mixed",
-        "programs": [
-          "Opći profil fakulteta"
-        ],
-        "status": "research"
-      },
-      {
-        "id": "ba-sveuciliste-vitez-pravni-fakultet",
-        "name": "Pravni fakultet",
+        "name": "Nezavisni univerzitet Banja Luka",
         "family": "mixed",
         "programs": [
           "Opći profil fakulteta"
@@ -1975,19 +1733,13 @@
     "countryName": "Bosna i Hercegovina",
     "id": "ba-vstim",
     "name": "VSTIM",
+    "aliases": [
+      "Visoka škola za turizam i menadžment Konjic"
+    ],
     "units": [
       {
         "id": "ba-vstim-sve",
         "name": "VSTIM",
-        "family": "mixed",
-        "programs": [
-          "Opći profil fakulteta"
-        ],
-        "status": "generic"
-      },
-      {
-        "id": "ba-vstim-vstim-konjic",
-        "name": "Visoka škola za turizam i menadžment Konjic",
         "family": "mixed",
         "programs": [
           "Opći profil fakulteta"

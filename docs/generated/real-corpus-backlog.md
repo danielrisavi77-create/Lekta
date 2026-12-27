@@ -2,7 +2,7 @@
 
 > Profili bez ijednog stvarnog DOCX uzorka za real-corpus testiranje, rangirani silazno po broju ponudjenih repair opcija (offeredOptionCount) - gdje bi sljedeci stvarni uzorak najvise vrijedio. Izvor: docs/generated/faculty-matrix.json (`npm run repair-faculty-matrix`).
 
-Ukupno profila bez uzorka: **749/754**.
+Ukupno profila bez uzorka: **719/724**.
 
 ## Akademija dramske umjetnosti (adu)
 
@@ -921,56 +921,6 @@ Ukupno profila bez uzorka: **749/754**.
 
 - **ba-evropski-univerzitet-kallos-tuzla-tf-seminarski** — 0 ponudjenih opcija
 
-## ba-internacionalni-univerzitet-u-sarajevu-aide (ba-internacionalni-univerzitet-u-sarajevu-aide)
-
-- **ba-internacionalni-univerzitet-u-sarajevu-aide-diplomski** — 0 ponudjenih opcija
-- **ba-internacionalni-univerzitet-u-sarajevu-aide-doktorski** — 0 ponudjenih opcija
-
-## ba-internacionalni-univerzitet-u-sarajevu-arch (ba-internacionalni-univerzitet-u-sarajevu-arch)
-
-- **ba-internacionalni-univerzitet-u-sarajevu-arch-diplomski** — 0 ponudjenih opcija
-- **ba-internacionalni-univerzitet-u-sarajevu-arch-doktorski** — 0 ponudjenih opcija
-
-## ba-internacionalni-univerzitet-u-sarajevu-ceit (ba-internacionalni-univerzitet-u-sarajevu-ceit)
-
-- **ba-internacionalni-univerzitet-u-sarajevu-ceit-diplomski** — 0 ponudjenih opcija
-- **ba-internacionalni-univerzitet-u-sarajevu-ceit-doktorski** — 0 ponudjenih opcija
-
-## ba-internacionalni-univerzitet-u-sarajevu-cse (ba-internacionalni-univerzitet-u-sarajevu-cse)
-
-- **ba-internacionalni-univerzitet-u-sarajevu-cse-diplomski** — 0 ponudjenih opcija
-- **ba-internacionalni-univerzitet-u-sarajevu-cse-doktorski** — 0 ponudjenih opcija
-
-## ba-internacionalni-univerzitet-u-sarajevu-cult (ba-internacionalni-univerzitet-u-sarajevu-cult)
-
-- **ba-internacionalni-univerzitet-u-sarajevu-cult-diplomski** — 0 ponudjenih opcija
-- **ba-internacionalni-univerzitet-u-sarajevu-cult-doktorski** — 0 ponudjenih opcija
-
-## ba-internacionalni-univerzitet-u-sarajevu-dmed (ba-internacionalni-univerzitet-u-sarajevu-dmed)
-
-- **ba-internacionalni-univerzitet-u-sarajevu-dmed-diplomski** — 0 ponudjenih opcija
-- **ba-internacionalni-univerzitet-u-sarajevu-dmed-doktorski** — 0 ponudjenih opcija
-
-## ba-internacionalni-univerzitet-u-sarajevu-econ (ba-internacionalni-univerzitet-u-sarajevu-econ)
-
-- **ba-internacionalni-univerzitet-u-sarajevu-econ-diplomski** — 0 ponudjenih opcija
-- **ba-internacionalni-univerzitet-u-sarajevu-econ-doktorski** — 0 ponudjenih opcija
-
-## ba-internacionalni-univerzitet-u-sarajevu-ee (ba-internacionalni-univerzitet-u-sarajevu-ee)
-
-- **ba-internacionalni-univerzitet-u-sarajevu-ee-diplomski** — 0 ponudjenih opcija
-- **ba-internacionalni-univerzitet-u-sarajevu-ee-doktorski** — 0 ponudjenih opcija
-
-## ba-internacionalni-univerzitet-u-sarajevu-elit (ba-internacionalni-univerzitet-u-sarajevu-elit)
-
-- **ba-internacionalni-univerzitet-u-sarajevu-elit-diplomski** — 0 ponudjenih opcija
-- **ba-internacionalni-univerzitet-u-sarajevu-elit-doktorski** — 0 ponudjenih opcija
-
-## ba-internacionalni-univerzitet-u-sarajevu-elt (ba-internacionalni-univerzitet-u-sarajevu-elt)
-
-- **ba-internacionalni-univerzitet-u-sarajevu-elt-diplomski** — 0 ponudjenih opcija
-- **ba-internacionalni-univerzitet-u-sarajevu-elt-doktorski** — 0 ponudjenih opcija
-
 ## ba-internacionalni-univerzitet-u-sarajevu-fass (ba-internacionalni-univerzitet-u-sarajevu-fass)
 
 - **ba-internacionalni-univerzitet-u-sarajevu-fass-diplomski** — 0 ponudjenih opcija
@@ -980,6 +930,7 @@ Ukupno profila bez uzorka: **749/754**.
 
 - **ba-internacionalni-univerzitet-u-sarajevu-fba-diplomski** — 0 ponudjenih opcija
 - **ba-internacionalni-univerzitet-u-sarajevu-fba-doktorski** — 0 ponudjenih opcija
+- **ba-internacionalni-univerzitet-u-sarajevu-fba-zavrsni** — 0 ponudjenih opcija
 
 ## ba-internacionalni-univerzitet-u-sarajevu-fedu (ba-internacionalni-univerzitet-u-sarajevu-fedu)
 
@@ -1001,71 +952,6 @@ Ukupno profila bez uzorka: **749/754**.
 
 - **ba-internacionalni-univerzitet-u-sarajevu-fms-diplomski** — 0 ponudjenih opcija
 - **ba-internacionalni-univerzitet-u-sarajevu-fms-doktorski** — 0 ponudjenih opcija
-
-## ba-internacionalni-univerzitet-u-sarajevu-gbe (ba-internacionalni-univerzitet-u-sarajevu-gbe)
-
-- **ba-internacionalni-univerzitet-u-sarajevu-gbe-diplomski** — 0 ponudjenih opcija
-- **ba-internacionalni-univerzitet-u-sarajevu-gbe-doktorski** — 0 ponudjenih opcija
-
-## ba-internacionalni-univerzitet-u-sarajevu-htm (ba-internacionalni-univerzitet-u-sarajevu-htm)
-
-- **ba-internacionalni-univerzitet-u-sarajevu-htm-diplomski** — 0 ponudjenih opcija
-- **ba-internacionalni-univerzitet-u-sarajevu-htm-doktorski** — 0 ponudjenih opcija
-
-## ba-internacionalni-univerzitet-u-sarajevu-ibf (ba-internacionalni-univerzitet-u-sarajevu-ibf)
-
-- **ba-internacionalni-univerzitet-u-sarajevu-ibf-diplomski** — 0 ponudjenih opcija
-- **ba-internacionalni-univerzitet-u-sarajevu-ibf-doktorski** — 0 ponudjenih opcija
-
-## ba-internacionalni-univerzitet-u-sarajevu-ie (ba-internacionalni-univerzitet-u-sarajevu-ie)
-
-- **ba-internacionalni-univerzitet-u-sarajevu-ie-diplomski** — 0 ponudjenih opcija
-- **ba-internacionalni-univerzitet-u-sarajevu-ie-doktorski** — 0 ponudjenih opcija
-
-## ba-internacionalni-univerzitet-u-sarajevu-mac (ba-internacionalni-univerzitet-u-sarajevu-mac)
-
-- **ba-internacionalni-univerzitet-u-sarajevu-mac-diplomski** — 0 ponudjenih opcija
-- **ba-internacionalni-univerzitet-u-sarajevu-mac-doktorski** — 0 ponudjenih opcija
-
-## ba-internacionalni-univerzitet-u-sarajevu-man (ba-internacionalni-univerzitet-u-sarajevu-man)
-
-- **ba-internacionalni-univerzitet-u-sarajevu-man-diplomski** — 0 ponudjenih opcija
-- **ba-internacionalni-univerzitet-u-sarajevu-man-doktorski** — 0 ponudjenih opcija
-
-## ba-internacionalni-univerzitet-u-sarajevu-me (ba-internacionalni-univerzitet-u-sarajevu-me)
-
-- **ba-internacionalni-univerzitet-u-sarajevu-me-diplomski** — 0 ponudjenih opcija
-- **ba-internacionalni-univerzitet-u-sarajevu-me-doktorski** — 0 ponudjenih opcija
-
-## ba-internacionalni-univerzitet-u-sarajevu-med (ba-internacionalni-univerzitet-u-sarajevu-med)
-
-- **ba-internacionalni-univerzitet-u-sarajevu-med-diplomski** — 0 ponudjenih opcija
-- **ba-internacionalni-univerzitet-u-sarajevu-med-doktorski** — 0 ponudjenih opcija
-
-## ba-internacionalni-univerzitet-u-sarajevu-psir (ba-internacionalni-univerzitet-u-sarajevu-psir)
-
-- **ba-internacionalni-univerzitet-u-sarajevu-psir-diplomski** — 0 ponudjenih opcija
-- **ba-internacionalni-univerzitet-u-sarajevu-psir-doktorski** — 0 ponudjenih opcija
-
-## ba-internacionalni-univerzitet-u-sarajevu-psy (ba-internacionalni-univerzitet-u-sarajevu-psy)
-
-- **ba-internacionalni-univerzitet-u-sarajevu-psy-diplomski** — 0 ponudjenih opcija
-- **ba-internacionalni-univerzitet-u-sarajevu-psy-doktorski** — 0 ponudjenih opcija
-
-## ba-internacionalni-univerzitet-u-sarajevu-se (ba-internacionalni-univerzitet-u-sarajevu-se)
-
-- **ba-internacionalni-univerzitet-u-sarajevu-se-diplomski** — 0 ponudjenih opcija
-- **ba-internacionalni-univerzitet-u-sarajevu-se-doktorski** — 0 ponudjenih opcija
-
-## ba-internacionalni-univerzitet-u-sarajevu-tlt (ba-internacionalni-univerzitet-u-sarajevu-tlt)
-
-- **ba-internacionalni-univerzitet-u-sarajevu-tlt-diplomski** — 0 ponudjenih opcija
-- **ba-internacionalni-univerzitet-u-sarajevu-tlt-doktorski** — 0 ponudjenih opcija
-
-## ba-internacionalni-univerzitet-u-sarajevu-vacd (ba-internacionalni-univerzitet-u-sarajevu-vacd)
-
-- **ba-internacionalni-univerzitet-u-sarajevu-vacd-diplomski** — 0 ponudjenih opcija
-- **ba-internacionalni-univerzitet-u-sarajevu-vacd-doktorski** — 0 ponudjenih opcija
 
 ## ba-ipi-sve (ba-ipi-sve)
 
@@ -1396,6 +1282,34 @@ Ukupno profila bez uzorka: **749/754**.
 
 - **ba-unsa-ppf-zavrsni** — 0 ponudjenih opcija
 
+## ba-unvi-fakultet-informacionih-tehnologija (ba-unvi-fakultet-informacionih-tehnologija)
+
+- **ba-unvi-fakultet-informacionih-tehnologija-diplomski** — 0 ponudjenih opcija
+- **ba-unvi-fakultet-informacionih-tehnologija-doktorski** — 0 ponudjenih opcija
+- **ba-unvi-fakultet-informacionih-tehnologija-seminarski** — 0 ponudjenih opcija
+- **ba-unvi-fakultet-informacionih-tehnologija-zavrsni** — 0 ponudjenih opcija
+
+## ba-unvi-fakultet-poslovne-ekonomije (ba-unvi-fakultet-poslovne-ekonomije)
+
+- **ba-unvi-fakultet-poslovne-ekonomije-diplomski** — 0 ponudjenih opcija
+- **ba-unvi-fakultet-poslovne-ekonomije-doktorski** — 0 ponudjenih opcija
+- **ba-unvi-fakultet-poslovne-ekonomije-seminarski** — 0 ponudjenih opcija
+- **ba-unvi-fakultet-poslovne-ekonomije-zavrsni** — 0 ponudjenih opcija
+
+## ba-unvi-fakultet-zdravstvenih-studija (ba-unvi-fakultet-zdravstvenih-studija)
+
+- **ba-unvi-fakultet-zdravstvenih-studija-diplomski** — 0 ponudjenih opcija
+- **ba-unvi-fakultet-zdravstvenih-studija-doktorski** — 0 ponudjenih opcija
+- **ba-unvi-fakultet-zdravstvenih-studija-seminarski** — 0 ponudjenih opcija
+- **ba-unvi-fakultet-zdravstvenih-studija-zavrsni** — 0 ponudjenih opcija
+
+## ba-unvi-pravni-fakultet (ba-unvi-pravni-fakultet)
+
+- **ba-unvi-pravni-fakultet-diplomski** — 0 ponudjenih opcija
+- **ba-unvi-pravni-fakultet-doktorski** — 0 ponudjenih opcija
+- **ba-unvi-pravni-fakultet-seminarski** — 0 ponudjenih opcija
+- **ba-unvi-pravni-fakultet-zavrsni** — 0 ponudjenih opcija
+
 ## ba-unvi-sve (ba-unvi-sve)
 
 - **ba-unvi-sve-diplomski** — 0 ponudjenih opcija
@@ -1500,10 +1414,6 @@ Ukupno profila bez uzorka: **749/754**.
 ## ba-vstim-sve (ba-vstim-sve)
 
 - **ba-vstim-sve-zavrsni** — 0 ponudjenih opcija
-
-## ba-vstim-vstim-konjic (ba-vstim-vstim-konjic)
-
-- **ba-vstim-vstim-konjic-zavrsni** — 0 ponudjenih opcija
 
 ## Europska poslovna škola Zagreb (ebus)
 

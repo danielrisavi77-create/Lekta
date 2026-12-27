@@ -1,7 +1,7 @@
 {
   "generatedFrom": "docs/generated/faculty-matrix.json",
-  "totalProfiles": 754,
-  "profilesWithoutSample": 749,
+  "totalProfiles": 724,
+  "profilesWithoutSample": 719,
   "entries": [
     {
       "profileId": "adu-snimanje-diplomski",
@@ -2830,126 +2830,6 @@
       "offeredOptionCount": 0
     },
     {
-      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-aide-diplomski",
-      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-aide",
-      "facultyLabel": "ba-internacionalni-univerzitet-u-sarajevu-aide",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-aide-doktorski",
-      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-aide",
-      "facultyLabel": "ba-internacionalni-univerzitet-u-sarajevu-aide",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-arch-diplomski",
-      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-arch",
-      "facultyLabel": "ba-internacionalni-univerzitet-u-sarajevu-arch",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-arch-doktorski",
-      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-arch",
-      "facultyLabel": "ba-internacionalni-univerzitet-u-sarajevu-arch",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-ceit-diplomski",
-      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-ceit",
-      "facultyLabel": "ba-internacionalni-univerzitet-u-sarajevu-ceit",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-ceit-doktorski",
-      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-ceit",
-      "facultyLabel": "ba-internacionalni-univerzitet-u-sarajevu-ceit",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-cse-diplomski",
-      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-cse",
-      "facultyLabel": "ba-internacionalni-univerzitet-u-sarajevu-cse",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-cse-doktorski",
-      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-cse",
-      "facultyLabel": "ba-internacionalni-univerzitet-u-sarajevu-cse",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-cult-diplomski",
-      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-cult",
-      "facultyLabel": "ba-internacionalni-univerzitet-u-sarajevu-cult",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-cult-doktorski",
-      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-cult",
-      "facultyLabel": "ba-internacionalni-univerzitet-u-sarajevu-cult",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-dmed-diplomski",
-      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-dmed",
-      "facultyLabel": "ba-internacionalni-univerzitet-u-sarajevu-dmed",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-dmed-doktorski",
-      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-dmed",
-      "facultyLabel": "ba-internacionalni-univerzitet-u-sarajevu-dmed",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-econ-diplomski",
-      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-econ",
-      "facultyLabel": "ba-internacionalni-univerzitet-u-sarajevu-econ",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-econ-doktorski",
-      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-econ",
-      "facultyLabel": "ba-internacionalni-univerzitet-u-sarajevu-econ",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-ee-diplomski",
-      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-ee",
-      "facultyLabel": "ba-internacionalni-univerzitet-u-sarajevu-ee",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-ee-doktorski",
-      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-ee",
-      "facultyLabel": "ba-internacionalni-univerzitet-u-sarajevu-ee",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-elit-diplomski",
-      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-elit",
-      "facultyLabel": "ba-internacionalni-univerzitet-u-sarajevu-elit",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-elit-doktorski",
-      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-elit",
-      "facultyLabel": "ba-internacionalni-univerzitet-u-sarajevu-elit",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-elt-diplomski",
-      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-elt",
-      "facultyLabel": "ba-internacionalni-univerzitet-u-sarajevu-elt",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-elt-doktorski",
-      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-elt",
-      "facultyLabel": "ba-internacionalni-univerzitet-u-sarajevu-elt",
-      "offeredOptionCount": 0
-    },
-    {
       "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fass-diplomski",
       "unitId": "ba-internacionalni-univerzitet-u-sarajevu-fass",
       "facultyLabel": "ba-internacionalni-univerzitet-u-sarajevu-fass",
@@ -2969,6 +2849,12 @@
     },
     {
       "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fba-doktorski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-fba",
+      "facultyLabel": "ba-internacionalni-univerzitet-u-sarajevu-fba",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fba-zavrsni",
       "unitId": "ba-internacionalni-univerzitet-u-sarajevu-fba",
       "facultyLabel": "ba-internacionalni-univerzitet-u-sarajevu-fba",
       "offeredOptionCount": 0
@@ -3025,162 +2911,6 @@
       "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fms-doktorski",
       "unitId": "ba-internacionalni-univerzitet-u-sarajevu-fms",
       "facultyLabel": "ba-internacionalni-univerzitet-u-sarajevu-fms",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-gbe-diplomski",
-      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-gbe",
-      "facultyLabel": "ba-internacionalni-univerzitet-u-sarajevu-gbe",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-gbe-doktorski",
-      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-gbe",
-      "facultyLabel": "ba-internacionalni-univerzitet-u-sarajevu-gbe",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-htm-diplomski",
-      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-htm",
-      "facultyLabel": "ba-internacionalni-univerzitet-u-sarajevu-htm",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-htm-doktorski",
-      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-htm",
-      "facultyLabel": "ba-internacionalni-univerzitet-u-sarajevu-htm",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-ibf-diplomski",
-      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-ibf",
-      "facultyLabel": "ba-internacionalni-univerzitet-u-sarajevu-ibf",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-ibf-doktorski",
-      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-ibf",
-      "facultyLabel": "ba-internacionalni-univerzitet-u-sarajevu-ibf",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-ie-diplomski",
-      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-ie",
-      "facultyLabel": "ba-internacionalni-univerzitet-u-sarajevu-ie",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-ie-doktorski",
-      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-ie",
-      "facultyLabel": "ba-internacionalni-univerzitet-u-sarajevu-ie",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-mac-diplomski",
-      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-mac",
-      "facultyLabel": "ba-internacionalni-univerzitet-u-sarajevu-mac",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-mac-doktorski",
-      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-mac",
-      "facultyLabel": "ba-internacionalni-univerzitet-u-sarajevu-mac",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-man-diplomski",
-      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-man",
-      "facultyLabel": "ba-internacionalni-univerzitet-u-sarajevu-man",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-man-doktorski",
-      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-man",
-      "facultyLabel": "ba-internacionalni-univerzitet-u-sarajevu-man",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-me-diplomski",
-      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-me",
-      "facultyLabel": "ba-internacionalni-univerzitet-u-sarajevu-me",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-me-doktorski",
-      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-me",
-      "facultyLabel": "ba-internacionalni-univerzitet-u-sarajevu-me",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-med-diplomski",
-      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-med",
-      "facultyLabel": "ba-internacionalni-univerzitet-u-sarajevu-med",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-med-doktorski",
-      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-med",
-      "facultyLabel": "ba-internacionalni-univerzitet-u-sarajevu-med",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-psir-diplomski",
-      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-psir",
-      "facultyLabel": "ba-internacionalni-univerzitet-u-sarajevu-psir",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-psir-doktorski",
-      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-psir",
-      "facultyLabel": "ba-internacionalni-univerzitet-u-sarajevu-psir",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-psy-diplomski",
-      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-psy",
-      "facultyLabel": "ba-internacionalni-univerzitet-u-sarajevu-psy",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-psy-doktorski",
-      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-psy",
-      "facultyLabel": "ba-internacionalni-univerzitet-u-sarajevu-psy",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-se-diplomski",
-      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-se",
-      "facultyLabel": "ba-internacionalni-univerzitet-u-sarajevu-se",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-se-doktorski",
-      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-se",
-      "facultyLabel": "ba-internacionalni-univerzitet-u-sarajevu-se",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-tlt-diplomski",
-      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-tlt",
-      "facultyLabel": "ba-internacionalni-univerzitet-u-sarajevu-tlt",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-tlt-doktorski",
-      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-tlt",
-      "facultyLabel": "ba-internacionalni-univerzitet-u-sarajevu-tlt",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-vacd-diplomski",
-      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-vacd",
-      "facultyLabel": "ba-internacionalni-univerzitet-u-sarajevu-vacd",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-vacd-doktorski",
-      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-vacd",
-      "facultyLabel": "ba-internacionalni-univerzitet-u-sarajevu-vacd",
       "offeredOptionCount": 0
     },
     {
@@ -3952,6 +3682,102 @@
       "offeredOptionCount": 0
     },
     {
+      "profileId": "ba-unvi-fakultet-informacionih-tehnologija-diplomski",
+      "unitId": "ba-unvi-fakultet-informacionih-tehnologija",
+      "facultyLabel": "ba-unvi-fakultet-informacionih-tehnologija",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unvi-fakultet-informacionih-tehnologija-doktorski",
+      "unitId": "ba-unvi-fakultet-informacionih-tehnologija",
+      "facultyLabel": "ba-unvi-fakultet-informacionih-tehnologija",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unvi-fakultet-informacionih-tehnologija-seminarski",
+      "unitId": "ba-unvi-fakultet-informacionih-tehnologija",
+      "facultyLabel": "ba-unvi-fakultet-informacionih-tehnologija",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unvi-fakultet-informacionih-tehnologija-zavrsni",
+      "unitId": "ba-unvi-fakultet-informacionih-tehnologija",
+      "facultyLabel": "ba-unvi-fakultet-informacionih-tehnologija",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unvi-fakultet-poslovne-ekonomije-diplomski",
+      "unitId": "ba-unvi-fakultet-poslovne-ekonomije",
+      "facultyLabel": "ba-unvi-fakultet-poslovne-ekonomije",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unvi-fakultet-poslovne-ekonomije-doktorski",
+      "unitId": "ba-unvi-fakultet-poslovne-ekonomije",
+      "facultyLabel": "ba-unvi-fakultet-poslovne-ekonomije",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unvi-fakultet-poslovne-ekonomije-seminarski",
+      "unitId": "ba-unvi-fakultet-poslovne-ekonomije",
+      "facultyLabel": "ba-unvi-fakultet-poslovne-ekonomije",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unvi-fakultet-poslovne-ekonomije-zavrsni",
+      "unitId": "ba-unvi-fakultet-poslovne-ekonomije",
+      "facultyLabel": "ba-unvi-fakultet-poslovne-ekonomije",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unvi-fakultet-zdravstvenih-studija-diplomski",
+      "unitId": "ba-unvi-fakultet-zdravstvenih-studija",
+      "facultyLabel": "ba-unvi-fakultet-zdravstvenih-studija",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unvi-fakultet-zdravstvenih-studija-doktorski",
+      "unitId": "ba-unvi-fakultet-zdravstvenih-studija",
+      "facultyLabel": "ba-unvi-fakultet-zdravstvenih-studija",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unvi-fakultet-zdravstvenih-studija-seminarski",
+      "unitId": "ba-unvi-fakultet-zdravstvenih-studija",
+      "facultyLabel": "ba-unvi-fakultet-zdravstvenih-studija",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unvi-fakultet-zdravstvenih-studija-zavrsni",
+      "unitId": "ba-unvi-fakultet-zdravstvenih-studija",
+      "facultyLabel": "ba-unvi-fakultet-zdravstvenih-studija",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unvi-pravni-fakultet-diplomski",
+      "unitId": "ba-unvi-pravni-fakultet",
+      "facultyLabel": "ba-unvi-pravni-fakultet",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unvi-pravni-fakultet-doktorski",
+      "unitId": "ba-unvi-pravni-fakultet",
+      "facultyLabel": "ba-unvi-pravni-fakultet",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unvi-pravni-fakultet-seminarski",
+      "unitId": "ba-unvi-pravni-fakultet",
+      "facultyLabel": "ba-unvi-pravni-fakultet",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unvi-pravni-fakultet-zavrsni",
+      "unitId": "ba-unvi-pravni-fakultet",
+      "facultyLabel": "ba-unvi-pravni-fakultet",
+      "offeredOptionCount": 0
+    },
+    {
       "profileId": "ba-unvi-sve-diplomski",
       "unitId": "ba-unvi-sve",
       "facultyLabel": "ba-unvi-sve",
@@ -4219,12 +4045,6 @@
       "profileId": "ba-vstim-sve-zavrsni",
       "unitId": "ba-vstim-sve",
       "facultyLabel": "ba-vstim-sve",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "ba-vstim-vstim-konjic-zavrsni",
-      "unitId": "ba-vstim-vstim-konjic",
-      "facultyLabel": "ba-vstim-vstim-konjic",
       "offeredOptionCount": 0
     },
     {
