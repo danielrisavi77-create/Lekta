@@ -1,0 +1,34 @@
+/** Uredan popis jedinica jedne zemlje: svaka web-adresa jednom, kod prave ustanove i s vlastitom oznakom. */
+import { belongsTo } from '../../scripts/source-watch/core.mjs';
+import { svedi } from './pojmovi.mjs';
+
+const otkodiraj = (t) => { try { return decodeURIComponent(t); } catch { return t; } };
+export const oznaka = (t) => svedi(otkodiraj(t)).replace(/[^a-z0-9]+/g, '-').slice(0, 60).replace(/^-|-$/g, '');
+const domacin = (web) => new URL(web).hostname.replace(/^www\./, '');
+const adresa = (s) => (s.podstranica ? s.web.replace(/^https?:\/\/(?:www\.)?/, '').replace(/\/$/, '') : domacin(s.web));
+
+/**
+ * Sveuciliste na svojim stranicama navodi i fakultete drugih sveucilista. Takav fakultet ide ustanovi cija je to
+ * domena. Oznaka je kljuc pod kojim se cuvaju nalazi, pa bi dvije iste oznake pregazile jedna drugu.
+ */
+export function urediJedinice(ustanove) {
+  const domene = ustanove.map((u) => domacin(u.sastavnice[0].web));
+  const vlasnik = (web) => {
+    const moguce = domene.map((d, i) => ({ d, i })).filter(({ d }) => belongsTo(domacin(web), [d])).sort((a, b) => b.d.length - a.d.length);
+    return moguce[0]?.i;
+  };
+  const adrese = new Set(); const oznake = new Set(); const jedinice = ustanove.map(() => []);
+  const stavi = (i, s, osnova) => {
+    if (adrese.has(adresa(s))) return;
+    let id = osnova; for (let n = 2; oznake.has(id); n += 1) id = `${osnova}-${n}`;
+    adrese.add(adresa(s)); oznake.add(id); jedinice[i].push({ ...s, id });
+  };
+  const tudje = [];
+  ustanove.forEach((u, i) => u.sastavnice.forEach((s, j) => {
+    const pravi = j === 0 ? i : vlasnik(s.web) ?? i;
+    if (pravi !== i && domene[pravi] !== domene[i]) tudje.push([pravi, s]);
+    else stavi(i, s, s.podstranica ? `${u.id}-${oznaka(new URL(s.web).pathname)}` : s.id);
+  }));
+  for (const [i, s] of tudje) stavi(i, s, `${ustanove[i].id}-${oznaka(domacin(s.web).split('.')[0])}`);
+  return ustanove.map((u, i) => ({ ...u, sastavnice: jedinice[i] })).filter((u) => u.sastavnice.length);
+}

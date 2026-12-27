@@ -51,7 +51,9 @@ export const imaPravila = (oblik) => ['font', 'velicina', 'prored', 'margine'].f
 const inacice = (web) => {
   const u = new URL(web);
   const drugi = u.hostname.startsWith('www.') ? u.hostname.slice(4) : `www.${u.hostname}`;
-  return [web, web.replace(u.hostname, drugi), web.replace(/^https:/, 'http:').replace(u.hostname, drugi), web.replace(/^https:/, 'http:')];
+  // Registar cesto pamti staru http adresu ili staru podstranicu; naslovnica preko https i dalje postoji.
+  const sigurna = web.replace(/^http:/, 'https:'); const obicna = web.replace(/^https:/, 'http:');
+  return [...new Set([web, sigurna, sigurna.replace(u.hostname, drugi), obicna, obicna.replace(u.hostname, drugi), `https://${u.hostname}/`, `https://${drugi}/`])];
 };
 
 /** Adrese iz karte weba (sitemap): popis svih stranica koji ustanova sama objavljuje. */
@@ -104,6 +106,7 @@ export async function pretraziSastavnicu(sastavnica, jezici, { fetcher, reader, 
       else if (!kandidati.has(kljuc)) kandidati.set(kljuc, { url: cilj, naslov: text.slice(0, 160), ocjena: vrijednost(text, putanja, pojmovi) - (OBRAZAC.test(svedi(`${text} ${putanja}`)) ? 6 : 0) });
       return;
     }
+    if (sastavnica.podstranica && !`${u.pathname}/`.startsWith(`${new URL(sastavnica.web).pathname.replace(/\/$/, '')}/`)) return;
     const ocjena = vrijednost(text, putanja, pojmovi) - dubina;
     // Ista skripta s mnogo parametara (popis programa) ne smije potrositi cijeli pregled.
     const istih = poPutanji.get(u.pathname) ?? 0;
@@ -135,11 +138,11 @@ export async function pretraziSastavnicu(sastavnica, jezici, { fetcher, reader, 
     if (dubina === 0) {
       const html = Buffer.from(got.bytes).toString('latin1');
       naRadu = false;
-      for (const adresa of await izKarte(new URL(got.url).origin, fetcher)) dodaj(adresa, '', 1);
+      if (!sastavnica.podstranica) for (const adresa of await izKarte(new URL(got.url).origin, fetcher)) dodaj(adresa, '', 1);
       // Mnoge ustanove koriste WordPress: njegova trazilica nalazi stranice kojih nema u izborniku.
-      if (/wp-(?:content|includes)/.test(html)) for (const upit of UPITI[jezici[0]] ?? []) red.push({ url: new URL(`/?s=${encodeURIComponent(upit)}`, got.url).href, ocjena: 8, dubina: 1 });
+      if (!sastavnica.podstranica && /wp-(?:content|includes)/.test(html)) for (const upit of UPITI[jezici[0]] ?? []) red.push({ url: new URL(`/?s=${encodeURIComponent(upit)}`, got.url).href, ocjena: 8, dubina: 1 });
       // Knjiznica datoteka: dokument koji je objavljen, a s nijedne stranice vise nije povezan.
-      if (/wp-(?:content|includes)/.test(html)) for (const rijec of KNJIZNICA[jezici[0]] ?? []) {
+      if (!sastavnica.podstranica && /wp-(?:content|includes)/.test(html)) for (const rijec of KNJIZNICA[jezici[0]] ?? []) {
         // WordPress zna biti u podmapi; adresu sucelja objavljuje sam u zaglavlju stranice.
         const api = /https?:\/\/[^"'\s]+\/wp-json\//.exec(html)?.[0].replace(/^http:/, new URL(got.url).protocol) ?? new URL('/wp-json/', got.url).href;
         const popis = await fetcher.get(`${api}wp/v2/media?per_page=100&search=${encodeURIComponent(rijec)}`);
@@ -182,6 +185,12 @@ export async function pretraziSastavnicu(sastavnica, jezici, { fetcher, reader, 
   return nalaz;
 }
 
+/** Dokument koji ovaj put nije naden nije time i nestao: ostaje na popisu, a `pravila.mjs` provjerava postoji li jos. */
+export function zadrziPoznato(staro, novo) {
+  const ima = (d) => novo.dokumenti.some((x) => pageKey(x.url) === pageKey(d.url) || (x.sha256 && x.sha256 === d.sha256));
+  return { ...novo, dokumenti: [...novo.dokumenti, ...(staro?.dokumenti ?? []).filter((d) => !ima(d))] };
+}
+
 const stanje = (n) => (n.dokumenti.some((d) => imaPravila(d.oblik)) ? 'pravila' : n.dokumenti.some((d) => d.sken) ? 'sken' : n.dokumenti.length ? 'dokument bez pravila oblikovanja' : n.zapreka ? 'nedostupno' : 'ništa');
 
 async function main() {
@@ -212,7 +221,8 @@ async function main() {
     while (i < poslovi.length) {
       const { s, u } = poslovi[i++];
       const n = await pretraziSastavnicu(s, u.jezici, { fetcher, reader, preglednik }).catch((e) => ({ id: s.id, naziv: s.naziv, web: s.web, stranica: 0, zapreka: String(e.message).slice(0, 120), dokumenti: [] }));
-      nalazi.set(s.id, { ...n, stanje: stanje(n) });
+      const spojeno = zadrziPoznato(prije.find((x) => x.id === s.id), n);
+      nalazi.set(s.id, { ...spojeno, stanje: stanje(spojeno) });
       spremi();
       console.log(`${s.id}: ${stanje(n)} (${n.stranica} str., ${n.dokumenti.length} dok.)${n.zapreka ? ` ${n.zapreka}` : ''}`);
     }

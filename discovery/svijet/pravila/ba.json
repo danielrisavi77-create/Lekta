@@ -1,0 +1,4818 @@
+{
+ "zemlja": "BA",
+ "inacica": 3,
+ "dokumenti": [
+  {
+   "id": "ba-unsa-alu",
+   "naziv": "Akademija likovnih umjetnosti",
+   "url": "https://alu.unsa.ba/wp-content/uploads/2025/03/PRVI-CIKLUS-Prijedlog-pravilnika-o-zavrsnom-radu-6.3.2025_.pdf",
+   "naslov": "PRVI CIKLUS &#8211; Prijedlog pravilnika o završnom radu 6.3.2025_",
+   "sha256": "71a696f93069d4e44f858f575c1019a70ac2d6ed2e8cb4e79ac77d285789da0e",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-alu",
+   "naziv": "Akademija likovnih umjetnosti",
+   "url": "https://alu.unsa.ba/wp-content/uploads/2025/03/DRUGI-CIKLUS-Prijedlog-pravilnika-o-zavrsnom-radu-6.3.2025_.pdf",
+   "naslov": "DRUGI CIKLUS &#8211; Prijedlog pravilnika o završnom radu 6.3.2025_",
+   "sha256": "772858390f16e6e61e96a24c0cfe0baa9928b6301662ac8387cf497b5b941cdc",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-alu",
+   "naziv": "Akademija likovnih umjetnosti",
+   "url": "https://alu.unsa.ba/wp-content/uploads/2023/09/Pravilnik-o-zavrsnom-radu-II-ciklus.pdf",
+   "naslov": "Pravilnik o završnom radu II ciklus",
+   "sha256": "f941ba7d74ed2d632d2f333fc3e524eea819408e652bd41c81890a1a1f7d2d11",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "sadrži: - najmanje 30 a najviše 50 stranica pisanog teksta sa obrazloženjem rada pisanih veličinom slova od 12",
+     "mjesto": "stranica 2"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-alu",
+   "naziv": "Akademija likovnih umjetnosti",
+   "url": "https://alu.unsa.ba/wp-content/uploads/2023/09/Pravilnik-o-zavrsnom-radu-I-ciklus.pdf",
+   "naslov": "Pravilnik o zavrsnom radu I ciklus",
+   "sha256": "29ade8060edead38fb1c19faf552d4a1b18c4ba4a06bb19e0d0adf4f22f263df",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "sadrži: - najmanje 10 a najviše 20 stranica pisanog teksta sa obrazloženjem rada pisanih veliĉinom slova od 12",
+     "mjesto": "stranica 2"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-af",
+   "naziv": "Arhitektonski fakultet",
+   "url": "https://af.unsa.ba/wp-content/uploads/2023/11/Pravilnik-o-zavrsnom-radu_2023_11_14.pdf",
+   "naslov": "Pravilnik o završnom radu_2023_11_14",
+   "sha256": "cfca7120193cab8a365979455dc02eeb5ce075f45f01c37754491df3bd6375e4",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-af",
+   "naziv": "Arhitektonski fakultet",
+   "url": "https://af.unsa.ba/wp-content/uploads/2023/12/Obrazac-ZR3-AF_2023–-Zahtjev-za-ocjenu-i-odbranu-zavrsnog-rada-II-ciklusa.docx",
+   "naslov": "Obrazac-ZR3-AF_2023–-Zahtjev-za-ocjenu-i-odbranu-zavrsnog-rada-II-ciklusa",
+   "sha256": "cdb94d12f3c09d62815ed48c9fb1abae87e4f009a2ff7240e6fd41ebc099e557",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-af",
+   "naziv": "Arhitektonski fakultet",
+   "url": "https://af.unsa.ba/wp-content/uploads/2023/11/Obrazac-ZR3-AF_2023–-Zahtjev-za-ocjenu-i-odbranu-zavrsnog-rada-II-ciklusa.docx",
+   "naslov": "Obrazac ZR3-AF_2023– Zahtjev za ocjenu i odbranu završnog rada II ciklusa",
+   "sha256": "3f8b8137e565a190a1dd59a56fc04524e13e828dbc7c63eb9cb8e5cbf1c8839f",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-af",
+   "naziv": "Arhitektonski fakultet",
+   "url": "https://af.unsa.ba/wp-content/uploads/2023/11/Obrazac-ZR3.1-AF_2023-Izjava-o-autenticnosti-zavrsnog-rada-II-ciklusa.docx",
+   "naslov": "Obrazac ZR3.1-AF_2023- Izjava o autentičnosti završnog rada II ciklusa",
+   "sha256": "64ee4704ebf75c679be1797d7d8b7f7bda3bf381121b7394c861cd3ad1d7f4d4",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-efsa",
+   "naziv": "Ekonomski fakultet",
+   "url": "https://www.efsa.unsa.ba/ef/sites/default/files/pravilnik_magistarski_postdiplomski_studij_0.pdf",
+   "naslov": "PRAVILNIK O MAGISTARSKIM POSTDIPLOMSKIM STUDIJIMA",
+   "sha256": "1a50ea8bc01f066bebc26bc42eb6b67f9a6fa765dd06e853210fc5b2c91beb63",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-efsa",
+   "naziv": "Ekonomski fakultet",
+   "url": "https://www.efsa.unsa.ba/ef/sites/default/files/procedura_prijave_predaje_i_odbrane_zavrsnog_rada_na_prvom_ciklusu_studija_1.pdf",
+   "naslov": "Procedura prijave, predaje i odbrane diplomskog rada na prvom ciklusu studija | Ekonomski fakultet u Sarajevu",
+   "sha256": "c513563d4304630f5232a16b976bb57d279961bcae2cb6fdd37ebe0f93267dba",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-efsa",
+   "naziv": "Ekonomski fakultet",
+   "url": "https://www.efsa.unsa.ba/ef/sites/default/files/obrazac_zahtjev_za_odbranu_zavrsnog_rada_i_ciklus.docx",
+   "naslov": "Procedura prijave, predaje i odbrane diplomskog rada na prvom ciklusu studija | Ekonomski fakultet u Sarajevu",
+   "sha256": "fc27c1e2d2be79517f6891a8353440f2b5cb7293d6ff192fd6aa6af210db11f1",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-efsa",
+   "naziv": "Ekonomski fakultet",
+   "url": "https://www.efsa.unsa.ba/ef/sites/default/files/obrazac_zahtjev_za_provjeru_uskladenosti_rada_sa_smjernicama_za_tehnicko_uredjenje_zavrsnih_rada_i_ciklus_1.docx",
+   "naslov": "Procedura prijave, predaje i odbrane diplomskog rada na prvom ciklusu studija | Ekonomski fakultet u Sarajevu",
+   "sha256": "c63043ec1bd479a5f02b0817b8f64b20080368a13676c9e5a5e08ed30b0f55ee",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-efsa",
+   "naziv": "Ekonomski fakultet",
+   "url": "https://www.efsa.unsa.ba/ef/sites/default/files/procedure_prijave_predaje_i_odbrane_zavrsnog_rada.pdf",
+   "naslov": "Procedure prijave, predaje i odbrane završnog rada na drugom ciklusu studija | Ekonomski fakultet u Sarajevu",
+   "sha256": "717f8ddf435a60b5d4c796a3b015c2398b254512ee1842976e36ed1e99f82c1a",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-efsa",
+   "naziv": "Ekonomski fakultet",
+   "url": "https://www.efsa.unsa.ba/ef/sites/default/files/uputstvo_za_pripremu_prijave_i_pisanje_zavrsnog_rada.pdf",
+   "naslov": "Procedure prijave, predaje i odbrane završnog rada na drugom ciklusu studija | Ekonomski fakultet u Sarajevu",
+   "sha256": "0b21773f022bbc8f5ce56b9358a0c2277e649a590d8404f4eec783767d750369",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-efsa",
+   "naziv": "Ekonomski fakultet",
+   "url": "https://www.efsa.unsa.ba/ef/sites/default/files/obrazac_zahtjev_za_provjeru_uskladenosti_rada_sa_smjernicama_za_tehnicko_uredjenje_zavrsnih_rada.docx",
+   "naslov": "Procedure prijave, predaje i odbrane završnog rada na drugom ciklusu studija | Ekonomski fakultet u Sarajevu",
+   "sha256": "0bddc1e0ae1e615a7ce2898729fa02909a7af1614e8d3ea3de782312fd4e5a8c",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-efsa",
+   "naziv": "Ekonomski fakultet",
+   "url": "https://www.efsa.unsa.ba/ef/sites/default/files/obrazac_zahtjev_za_ocjenu_i_odbranu_zavrsnog_rada_0_0.docx",
+   "naslov": "Procedure prijave, predaje i odbrane završnog rada na drugom ciklusu studija | Ekonomski fakultet u Sarajevu",
+   "sha256": "283c343d044078f2a26cf5edd06abe3ae99666fc82d5e1e3555af373f429da6e",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-fin",
+   "naziv": "Fakultet islamskih nauka",
+   "url": "https://fin.unsa.ba/wp-content/uploads/2024/09/FIN-Pravilnik-seminarski-radovi-eseji-ZA-WEB.pdf",
+   "naslov": "FIN Pravilnik (seminarski radovi &#8211; eseji) ZA WEB",
+   "sha256": "25d08ddc66fbaf026db4646ae12737baa1845eb28290659703d7f456861353a9",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Član 11 (Vrsta pisma i veličina slova) (1) Seminarski rad (esej) piše se u pismu Times New Roman",
+     "mjesto": "stranica 9"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "(2) Veličina slova u osnovnom tekstu je 12",
+     "mjesto": "stranica 9"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "sedam hiljada (27.000) karaktera sa praznim prostorima (characters with spaces) teksta proreda 1,5",
+     "mjesto": "stranica 8"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 2.54,
+      "desno": 2.54
+     },
+     "citat": "(5) Margine s desne i lijeve te gornje i donje strane teksta širine su 2,54 cm",
+     "mjesto": "stranica 8"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-fin",
+   "naziv": "Fakultet islamskih nauka",
+   "url": "https://fin.unsa.ba/wp-content/uploads/2023/11/Obrazac-ZR3_Zahtjev-za-ocjenu-i-odbranu-zavrsnog-rada.docx",
+   "naslov": "Obrazac ZR3_Zahtjev za ocjenu i odbranu završnog rada",
+   "sha256": "01d637ceec27f7ed8f17df189e5339e615ccbce0ee554875254d99dc728b273f",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-fin",
+   "naziv": "Fakultet islamskih nauka",
+   "url": "https://fin.unsa.ba/wp-content/uploads/2023/05/Hodogram-aktivnosti-II-ciklus-prijava-i-predaja-završnog-rada-web.docx",
+   "naslov": "Hodogram aktivnosti II ciklus prijava i predaja završnog rada web",
+   "sha256": "9d0231dca16ce9215738ed43fca5ce5d4279efbb47d2a99842f1ef31c5dc9f6d",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-fpn",
+   "naziv": "Fakultet političkih nauka",
+   "url": "https://fpn.unsa.ba/b/wp-content/uploads/2019/12/STRUKTURA-I-TEHNI%C4%8CKE-ODLIKE-MA-RADA.pdf",
+   "naslov": "STRUKTURA I TEHNIČKE ODLIKE MA RADA",
+   "sha256": null,
+   "nestalo": true
+  },
+  {
+   "id": "ba-unsa-fasto",
+   "naziv": "Fakultet sporta i tjelesnog odgoja",
+   "url": "https://fasto.unsa.ba/wp-content/uploads/2026/02/Obrazac-ZR1-zavrsnog-rada.docx",
+   "naslov": "Obrazac ZR1 završnog rada",
+   "sha256": "aefea2d224978abf20a857e6a83c25847034ba91bd919b443ce8a53783481e92",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-fasto",
+   "naziv": "Fakultet sporta i tjelesnog odgoja",
+   "url": "https://fasto.unsa.ba/wp-content/uploads/2014/10/Obrazac_ZR1_2020_2021.doc",
+   "naslov": "ovdje",
+   "sha256": "cfb767893f79b3b327ac0a42721a0608e6408c7aab2758ee9fc8c389d08b8b59",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-fasto",
+   "naziv": "Fakultet sporta i tjelesnog odgoja",
+   "url": "https://fasto.unsa.ba/wp-content/uploads/2014/10/Obrazac_ZR2.doc",
+   "naslov": "ovdje",
+   "sha256": "3f1f8ad008cc020114e83a8d8d604102417b9af786c6a2f5be0071d7cd9864ea",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-fsk",
+   "naziv": "Fakultet za saobraćaj i komunikacije",
+   "url": "https://fsk.unsa.ba/wp/wp-content/uploads/2023/01/OBRAZAC-DS-1-PRIJAVA-TEME-DOKTORSKE-DISERTACIJE.docx",
+   "naslov": "OBRAZAC DS 1 – PRIJAVA TEME DOKTORSKE DISERTACIJE",
+   "sha256": "0e21c2b24a9b64ad78ae1c6926041c9af0f692355f1ccd6d5c2f69ec0fdf0eb7",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-fsk",
+   "naziv": "Fakultet za saobraćaj i komunikacije",
+   "url": "https://fsk.unsa.ba/wp/wp-content/uploads/2023/01/OBRAZAC-DS-2-PRIJAVA-PROJEKTA-DOKTORSKE-DISERTACIJE_0.docx",
+   "naslov": "OBRAZAC DS 2 – PRIJAVA PROJEKTA DOKTORSKE DISERTACIJE_",
+   "sha256": "5d7d926fd38e3f2a93c73790a10e5c24baedcd7f647b8d437f67e4de3075aa64",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-fsk",
+   "naziv": "Fakultet za saobraćaj i komunikacije",
+   "url": "https://fsk.unsa.ba/wp/wp-content/uploads/2023/01/OBRAZAC-DS-7-PRIJAVA-RADNE-VERZIJE-DOKTORSKE-DISERTACIJE_0.docx",
+   "naslov": "OBRAZAC DS 7 – PRIJAVA RADNE VERZIJE DOKTORSKE DISERTACIJE_",
+   "sha256": "68ccda84769fa27686f4f17378dd3d35dd91eca1690e2aa5df239c14df25a9c3",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-fu",
+   "naziv": "Fakultet za upravu",
+   "url": "https://fu.unsa.ba/wp-content/uploads/2021/04/UPUTSTVO-ZA-PREDAJU-ZAVRŠNOG-RADA.pdf",
+   "naslov": "UPUTSTVO ZA PREDAJU ZAVRŠNOG RADA",
+   "sha256": "aff641777b877fe9cbe29c0cca1928081c252cfa002c55eacf597571c348dbfe",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-fu",
+   "naziv": "Fakultet za upravu",
+   "url": "https://fu.unsa.ba/wp-content/uploads/2020/01/Uputstvo-za-prijavu-izradu-i-odbranu-završnog-rada-na-I-i-II-ciklusu-studija.pdf",
+   "naslov": "Uputstvo za prijavu, izradu i odbranu završnog rada na I i II ciklusu studija",
+   "sha256": "db322eff5cfe3e6f3c9b680c20c2bc3ab359f5ae3857fde41a34e496dbb4f9d0",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "1,5 prored,justify (obostrano poravnanje teksta) Izdvajanje Times New Roman",
+     "mjesto": "stranica 6"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "1,5 prored,justify (obostrano poravnanje teksta) Izdvajanje Times New Roman 12",
+     "mjesto": "stranica 6"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "1,5 prored",
+     "mjesto": "stranica 6",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": " Margine teksta: gornja 2cm; donja: 2cm; lijeva 2,5cm; desna 2,5cm",
+     "mjesto": "stranica 5"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-fu",
+   "naziv": "Fakultet za upravu",
+   "url": "https://fu.unsa.ba/wp-content/uploads/2019/10/Obrazac-ZR3-FU-Zahtjev-za-ocjenu-i-odbranu-završnog-rada.docx",
+   "naslov": "Obrazac ZR3 -FU Zahtjev za ocjenu i odbranu završnog rada",
+   "sha256": "29a9ae56f6852f43661d36710a7f116e14c19dfa3305ed3b2e7aa7c0b77e297e",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-fu",
+   "naziv": "Fakultet za upravu",
+   "url": "https://fu.unsa.ba/wp-content/uploads/2019/10/OBRAZAC-DS-1FU-PRIJAVA-TEME-DOKTORSKE-DISERTACIJE.docx",
+   "naslov": "Obrazac DS1 – Prijava teme doktorske disertacije",
+   "sha256": "8471e19a175b52257936e02643a65a85a1e1cc99785d5025bc843a9479de8579",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-fu",
+   "naziv": "Fakultet za upravu",
+   "url": "https://fu.unsa.ba/wp-content/uploads/2019/10/OBRAZAC-DS-2-FU-PRIJAVA-PROJEKTA-DOKTORSKE-DISERTACIJE_0.docx",
+   "naslov": "Obrazac DS2 – Prijava projekta doktorske disertacije",
+   "sha256": "92658c866ce85745820da3289a58efc9660ce5b160d9d5fbb0980f6b9a5b9459",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-fu",
+   "naziv": "Fakultet za upravu",
+   "url": "https://fu.unsa.ba/wp-content/uploads/2019/10/OBRAZAC-DS-7-FU-PRIJAVA-RADNE-VERZIJE-DOKTORSKE-DISERTACIJE_0.docx",
+   "naslov": "Obrazac DS7 – Prijava radne verzije doktorske disertacije",
+   "sha256": "38255cede4b74161b40c156e0ee6afb99ad5201b793ffd865d1ebbc0abd362f1",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-fzs",
+   "naziv": "Fakultet zdravstvenih studija",
+   "url": "https://www.fzs.unsa.ba/wp-content/uploads/2026/10/Uputstvo-za-pisanje-Zavrsnog-rada-II-ciklusa-studija.docx",
+   "naslov": "Uputstvo-za-pisanje-Zavrsnog-rada-II-ciklusa-studija",
+   "sha256": "d93e58e83309e81fcfa615126a167f5fcf7cfc03ba9e29bc73ad15da6c88f673",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "- Tip slova (Font): Times New Roman",
+     "mjesto": "odlomak 43",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "- Veličina slova (Font size): 12",
+     "mjesto": "odlomak 44",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "- Prored (Line spacing): 1,5",
+     "mjesto": "odlomak 45",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "- Margine (lijeva i desna margina 2,5 cm, a gornja i donja margina 3 cm",
+     "mjesto": "odlomak 47"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-fzs",
+   "naziv": "Fakultet zdravstvenih studija",
+   "url": "https://www.fzs.unsa.ba/wp-content/uploads/2026/10/Uputstvo-za-pripremu-doktorske-disertacije.pdf",
+   "naslov": "Uputstvo za pripremu doktorske disertacije",
+   "sha256": "16b93c9587c8cbe02d9ac6d57978c79fcbf6c44c21256b1d56cf7ac87e5a8b89",
+   "pravila": {
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Prored 1,5",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Margine top i bottom 2,5 cm, left i right 2,5 cm",
+     "mjesto": "stranica 3"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-fzs",
+   "naziv": "Fakultet zdravstvenih studija",
+   "url": "https://www.fzs.unsa.ba/wp-content/uploads/2026/10/DS1-Prijava-teme.docx",
+   "naslov": "Obrazac DS1 – Prijava teme doktorske disertacije Preuzmi obrazac",
+   "sha256": "e4be166a7cd6732d75a83dbf24042e5eb2cc53a028675c881c0d74a79cba6dbf",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-fzs",
+   "naziv": "Fakultet zdravstvenih studija",
+   "url": "https://www.fzs.unsa.ba/wp-content/uploads/2026/10/DS7-Prijava-radne-verzije.docx",
+   "naslov": "Obrazac DS7 – Prijava radne verzije doktorske disertacije Preuzmi obrazac",
+   "sha256": "68ccda84769fa27686f4f17378dd3d35dd91eca1690e2aa5df239c14df25a9c3",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-fzs",
+   "naziv": "Fakultet zdravstvenih studija",
+   "url": "https://www.fzs.unsa.ba/wp-content/uploads/2026/10/DS1-2024-Prijava-teme.docx",
+   "naslov": "Obrazac DS1 – Prijava teme doktorske disertacije Preuzmi obrazac",
+   "sha256": "0e21c2b24a9b64ad78ae1c6926041c9af0f692355f1ccd6d5c2f69ec0fdf0eb7",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-ffsa",
+   "naziv": "Farmaceutski fakultet",
+   "url": "https://www.ffsa.unsa.ba/podaci/Nastava/zavrsni_radovi/Obrazac_ZR7.docx",
+   "naslov": "Obrazac ZR 7",
+   "sha256": "65b731a3d7b38e7ad6ffc5ca876cd01218742423072a7287b825085f655e1d9e",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-ffsa",
+   "naziv": "Farmaceutski fakultet",
+   "url": "https://www.ffsa.unsa.ba/podaci/Nastava/zavrsni_radovi/Obrazac_ZR6.docx",
+   "naslov": "Obrazac ZR 6",
+   "sha256": "97efa9abe5eaa6aaa1cd8098d69e9bab3a0ed9a76f83ce39fe70d59d26bc9f35",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-ffsa",
+   "naziv": "Farmaceutski fakultet",
+   "url": "https://www.ffsa.unsa.ba/podaci/Nastava/zavrsni_radovi/Obrazac_ZR5.docx",
+   "naslov": "Obrazac ZR 5",
+   "sha256": "0c3e0e6a117f2c8d48ca44fff3325104545f10e577df1ad6687f5d402e5e36ef",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-ffsa",
+   "naziv": "Farmaceutski fakultet",
+   "url": "https://www.ffsa.unsa.ba/podaci/Nastava/zavrsni_radovi/Obrazac_ZR4.docx",
+   "naslov": "Obrazac ZR 4",
+   "sha256": "c81191c51767e7181fb36cccc099316212628867bd01b8bdaaaeabc6fe489473",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-ffsa",
+   "naziv": "Farmaceutski fakultet",
+   "url": "https://www.ffsa.unsa.ba/podaci/Nastava/zavrsni_radovi/Obrazac_ZR3.docx",
+   "naslov": "Obrazac ZR 3",
+   "sha256": "a3a039cd0d0befcef0c76d33ed7a20af3d7950868bc7d8a799ec29d4308dd9c0",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-ffsa",
+   "naziv": "Farmaceutski fakultet",
+   "url": "https://www.ffsa.unsa.ba/podaci/Nastava/zavrsni_radovi/Obrazac_ZR2.docx",
+   "naslov": "Obrazac ZR 2",
+   "sha256": "475f328a18c881f90746528a59142195deaa4da4ad5d2a67784151aa03146259",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-ffsa",
+   "naziv": "Farmaceutski fakultet",
+   "url": "https://www.ffsa.unsa.ba/podaci/Nastava/zavrsni_radovi/Obrazac_ZR1.docx",
+   "naslov": "Obrazac ZR 1",
+   "sha256": "321ebe5408253aa2d5d8673ceb1d60663bd03490eb4ba3a7653b5d1dee26e66c",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-ff",
+   "naziv": "Filozofski fakultet",
+   "url": "https://ff.unsa.ba/wp-content/uploads/ffunsa-legacy/0574828dca24-Obrazac-ZR3-Zahtjev-za-ocjenu-i-odbranu-zavrsnog-rada-Prvi-ciklus.docx",
+   "naslov": "0574828dca24-Obrazac-ZR3-Zahtjev-za-ocjenu-i-odbranu-zavrsnog-rada-Prvi-ciklus",
+   "sha256": "da1ea4dcd94c63fb02763ebb0bac4109aa85b05ece5d94811148f5d1e836f9fd",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-gf",
+   "naziv": "Građevinski fakultet",
+   "url": "https://gf.unsa.ba/wp-content/uploads/2024/09/Upute-za-pisanje-MASTER-RADOVA_2024_25.docx",
+   "naslov": "Upute za pisanje MASTER RADOVA_2024_25",
+   "sha256": "df806c5f6dfc210a6952fca516fd16fff747c550844d359626c40b34eab62640",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "Osnovni tekst (Normal) treba da je font Arial",
+     "mjesto": "odlomak 152"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Osnovni tekst (Normal) treba da je font Arial 12",
+     "mjesto": "odlomak 152"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Margine teksta trebaju biti: lijeva 2,5 cm, desna 2,5 cm, gornja i donja 2,5 cm",
+     "mjesto": "odlomak 150"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-kbf",
+   "naziv": "Katolički bogoslovni fakultet",
+   "url": "https://kbf.unsa.ba/wp-content/uploads/2026/09/UPUTE-ZA-PISANJE-ZAVRSNOG-RADA.pdf",
+   "naslov": "UPUTE-ZA-PISANJE-ZAVRSNOG-RADA",
+   "sha256": "a96009ef1a2426a0e7e21b0ebafd7671be9f96a3c849d634336f8bf53cbc9969",
+   "sken": true,
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "e Rad treba pisati fontom Times New Roman",
+     "mjesto": "stranica 1"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "e Rad treba pisati fontom Times New Roman, veličine 12",
+     "mjesto": "stranica 1"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "e Rad treba pisati fontom Times New Roman, veličine 12pt uz prored 1,5",
+     "mjesto": "stranica 1"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-kbf",
+   "naziv": "Katolički bogoslovni fakultet",
+   "url": "https://kbf.unsa.ba/wp-content/uploads/2020/10/Upute-za-pisanje-zavrsnog-rada-1.pdf",
+   "naslov": "Upute za pisanje zavrsnog rada",
+   "sha256": "c89128dbbe7e0155493dc600b5b1893431c0711f454837a520f02fdec6f38306",
+   "sken": true,
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "e Rad treba pisati fontom Times New Roman",
+     "mjesto": "stranica 1"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "e Rad treba pisati fontom Times New Roman, veličine 12",
+     "mjesto": "stranica 1"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "e Rad treba pisati fontom Times New Roman, veličine 12pt uz prored 1,5",
+     "mjesto": "stranica 1"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-kbf",
+   "naziv": "Katolički bogoslovni fakultet",
+   "url": "https://kbf.unsa.ba/wp-content/uploads/2020/10/Obrazac-9-IZJAVA-O-AUTENTICNOSTI-ZAVRSNOG-RADA-1.pdf",
+   "naslov": "Obrazac 9 &#8211; IZJAVA O AUTENTICNOSTI ZAVRSNOG RADA",
+   "sha256": "33b61dff86226aab54ed388e5e75bf3f6c987d57eda76fbe2e37a4e663a6365a",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-kbf",
+   "naziv": "Katolički bogoslovni fakultet",
+   "url": "https://kbf.unsa.ba/wp-content/uploads/2020/10/Obrazac-8-IZJAVA-O-POHRANI-ZAVRSNOG-RADA-U-KNJIZNICI-KBF-A-U-SARAJEVU-TE-OBJAVI-NA-INTERNET-STRANICI-FAKULTETA-I-OBJAVI-U-REPOZITORIJU-ZAVRSNIH-RADOVA-UNIVERZITETA-U-SARAJEVU-1.pdf",
+   "naslov": "Obrazac 8 &#8211; IZJAVA O POHRANI ZAVRSNOG RADA U KNJIZNICI KBF-A U SARAJEVU TE OBJAVI NA INTERNET STRANICI FAKULTETA I OBJAVI U REPOZITORIJU ZAVRSNIH RADOVA U",
+   "sha256": "1888c08c1c25b1e8ed43dc152a395aabfb362e3022c20fd3e05090a8a261a90d",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-kbf",
+   "naziv": "Katolički bogoslovni fakultet",
+   "url": "https://kbf.unsa.ba/wp-content/uploads/2020/10/Obrazac-2-PRIJAVA-ZA-PRISTUP-ZAVRSNOM-ISPITU.pdf",
+   "naslov": "preuzmi PDF",
+   "sha256": "4f4a73dfd3e256a9e09304ec06adfb8f4717ae88bd93ff3d316ee9b1b45a76e7",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-kbf",
+   "naziv": "Katolički bogoslovni fakultet",
+   "url": "https://kbf.unsa.ba/wp-content/uploads/2020/10/Obrazac-5-PRIJAVA-ZA-PONOVNI-PRISTUP-ZAVRSNOM-ISPITU.pdf",
+   "naslov": "preuzmi PDF",
+   "sha256": "f24fa76f182ed6b525dbbb4092efa14c66e32449d0660762cacc7725f0108f06",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-kbf",
+   "naziv": "Katolički bogoslovni fakultet",
+   "url": "https://kbf.unsa.ba/wp-content/uploads/2020/11/Obrazac-1.docx",
+   "naslov": "– preuzmi WORD",
+   "sha256": "5cd122ce1341e3a4154a4459c7f3d10da64eb8f540e4cc6d9a4fdfbf4a73120a",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-kbf",
+   "naziv": "Katolički bogoslovni fakultet",
+   "url": "https://kbf.unsa.ba/wp-content/uploads/2020/11/Obrazac-2.docx",
+   "naslov": "– preuzmi WORD",
+   "sha256": "e59a70462b497d4b212c86052bc584d8a0ae2344d25c0344e7245dd3b1a519c7",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-kbf",
+   "naziv": "Katolički bogoslovni fakultet",
+   "url": "https://kbf.unsa.ba/wp-content/uploads/2020/11/Obrazac-3.docx",
+   "naslov": "– preuzmi WORD",
+   "sha256": "9d919c66e8ab89fb6de5d8ef038c535d7df17a0d19606e802fa41c0cd9ffffb1",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-mf",
+   "naziv": "Medicinski fakultet",
+   "url": "https://mf.unsa.ba/wp-content/uploads/2025/03/Zavrsni-radovi-uputstvo-za-pisanje-BHS.pdf",
+   "naslov": "Završni radovi, uputstvo za pisanje BHS",
+   "sha256": "c8c59ec1f8bb27fafd503ef110ee8343dc46c329510131ebd3c86ae52378650a",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Font: Times New Roman",
+     "mjesto": "stranica 11",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Stranica treba da sadrži 30 redaka uz veličinu slova 12",
+     "mjesto": "stranica 11",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 2
+     },
+     "citat": "Lijeva margina treba da bude 3 cm, desna margina 2 cm, gornja i donja margina 2,5 cm",
+     "mjesto": "stranica 11"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-mf",
+   "naziv": "Medicinski fakultet",
+   "url": "https://mf.unsa.ba/wp-content/uploads/2025/03/Zavrsni-radovi-procedura-odbrane-BHS.pdf",
+   "naslov": "Procedura odbrane završnog rada Preuzmi",
+   "sha256": "da8fbab40f369f40fcfa7dde1ecf3d42b0f6233011c6ed28854e70c1d1cac149",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-mf",
+   "naziv": "Medicinski fakultet",
+   "url": "https://mf.unsa.ba/wp-content/uploads/2026/05/Obrazac_ZR3.docx",
+   "naslov": "Zahtjev za ocjenu i odbranu završnog rada Preuzmi",
+   "sha256": "d150d1a5e9fbc5a593bff699eaca97fdaa039522e3ed9ef21ac6c2bf7a467bfe",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-mas",
+   "naziv": "Muzička akademija",
+   "url": "https://mas.unsa.ba/sites/default/files/DP%201%20Obrazac.docx",
+   "naslov": "OBRAZAC DP1 - ZAHTJEV ZA PROVJERU DOKTORSKE DISERTACIJE primjenom softvera za detekciju potencijalnog plagijarizma",
+   "sha256": "aa33b98aa123dab2d4c657ee42618d0751adcde1852c2044e73c086c00d8680e",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-pf",
+   "naziv": "Pedagoški fakultet",
+   "url": "https://www.pf.unsa.ba/images/dokumenti_PDF/PRAVILNIK_O_DIPLOMSKOM_RADU.pdf",
+   "naslov": "",
+   "sha256": "b0c5c799f1da32ec703cc4233067693ed4fd726cbb9c1bf7c68f84f3d53ce1ce",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-pf",
+   "naziv": "Pedagoški fakultet",
+   "url": "https://www.pf.unsa.ba/images/dokumenti_PDF/pravilnik_o_zavrsnom_radu_na_II_ciklusu.pdf",
+   "naslov": "",
+   "sha256": "7a135caad5df8a813a35f09dc0c6723c02e57a5df8f17547558ae8cbbb4f73d5",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-pf",
+   "naziv": "Pedagoški fakultet",
+   "url": "https://pf.unsa.ba/images/dokumenti_PDF/Zavrsni_rad_upute_II_ciklus_studija.pdf",
+   "naslov": "Upute za završni rad",
+   "sha256": "15a05dc1f0e84bbef9e8a6f09901a0cac7ac5cdfeb1e224af1b453f0389a2cd3",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-pf",
+   "naziv": "Pedagoški fakultet",
+   "url": "https://www.pf.unsa.ba/images/dokumenti_PDF/20211008_procedure_pisanja_zavrsnog_rada_II_ciklus.pdf",
+   "naslov": "Procedure pisanja završnog rada na II cklusu studija",
+   "sha256": "b4dcd7dca8e3365c50cfe4292f0b39235e543e2486386b32f11713069a7f5215",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-pf",
+   "naziv": "Pedagoški fakultet",
+   "url": "https://www.pf.unsa.ba/images/20261126_Vodic_kroz_zavrsni_rad_II_ciklus_lektorisano.pdf",
+   "naslov": "VODIČ ZA IZRADU I ODBRANU ZAVRŠNOG RADA",
+   "sha256": "dae3e977d7e801429ba67edb1747eb0fa524eb5a791b88a622ad777ecfc4d829",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-pf",
+   "naziv": "Pedagoški fakultet",
+   "url": "https://www.pf.unsa.ba/images/Obrazac_ZR3_1.pdf",
+   "naslov": "Zahtjev za ocjenu i odbranu završnog rada (II ciklus studija)",
+   "sha256": "dda758f455d7cf200bd90637a64a0eea43d31bf4e532c8df29ce063e869289a0",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-pf",
+   "naziv": "Pedagoški fakultet",
+   "url": "https://www.pf.unsa.ba/images/Obrazac_ZR4_2.pdf",
+   "naslov": "Saglasnost za temu završnog rada (II ciklus studija)",
+   "sha256": "69761a3da46e577a6cfec0adc027b2d7b08f9fad92c6d82f64eb2f719682021c",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-pf",
+   "naziv": "Pedagoški fakultet",
+   "url": "https://www.pf.unsa.ba/images/obrasci_zavrsni_rad/20240604_procedura_izrade_i_odbrane_zavrsnog_rada.pdf",
+   "naslov": "PROCEDURA IZRADE I ODBRANE ZAVRŠNOG RADA",
+   "sha256": "debb8a1406a491d0b8ce232f4732b7dcc2b1809972e2c4e5476274f1ae3d9dc4",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-pf",
+   "naziv": "Pedagoški fakultet",
+   "url": "https://www.pf.unsa.ba/images/obrasci_zavrsni_rad/III/20240604_procedura_prijave_i_odbrane_doktorske_disertacije.pdf",
+   "naslov": "PROCEDURA IZRADE I ODBRANE DOKTORSKE DISERTACIJE",
+   "sha256": "2684db40a93af6ea3f9275664c3cce7994451c484ebd3ef617451d6e7dc3c8de",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-pf",
+   "naziv": "Pedagoški fakultet",
+   "url": "https://www.pf.unsa.ba/images/obrasci_zavrsni_rad/III/20240604_OBRAZAC_DS_1_-_PRIJAVA_TEME_DOKTORSKE_DISERTACIJE_2.docx",
+   "naslov": "Obrazac DS1",
+   "sha256": "0e21c2b24a9b64ad78ae1c6926041c9af0f692355f1ccd6d5c2f69ec0fdf0eb7",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-pf",
+   "naziv": "Pedagoški fakultet",
+   "url": "https://www.pf.unsa.ba/images/obrasci_zavrsni_rad/III/20240604_OBRAZAC_DS_2_-_PRIJAVA_PROJEKTA_DOKTORSKE_DISERTACIJE_0_1.docx",
+   "naslov": "Obrazac DS2",
+   "sha256": "5d7d926fd38e3f2a93c73790a10e5c24baedcd7f647b8d437f67e4de3075aa64",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-pf",
+   "naziv": "Pedagoški fakultet",
+   "url": "https://www.pf.unsa.ba/images/obrasci_zavrsni_rad/III/20240604_OBRAZAC_DS_7_-_PRIJAVA_RADNE_VERZIJE_DOKTORSKE_DISERTACIJE_0_1.docx",
+   "naslov": "Obrazac DS7",
+   "sha256": "68ccda84769fa27686f4f17378dd3d35dd91eca1690e2aa5df239c14df25a9c3",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-ppf",
+   "naziv": "Poljoprivredno-prehrambeni fakultet",
+   "url": "https://ppf.unsa.ba/uploads/Dokumenti/Uputstva%20za%20izradu%20ZR.pdf",
+   "naslov": "UPUTSTVA ZA IZRADU ZAVRŠNOG RADA",
+   "sha256": "769a583432aa289dada471dde7e4b4174f751b645ad2d91e9c066cde6cdcc5a7",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Fontovi Preporučeni font za pisanje osnovnog dijela teksta završnog rada je Times New Roman",
+     "mjesto": "stranica 9"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Prored U pisanju završnog rada koristiti prored 1,5",
+     "mjesto": "stranica 9"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "Margine Margine se podešavaju na: 3,5 cm lijeva, 2,5 cm gornja, 2,5 cm donja i 2,5 cm desna",
+     "mjesto": "stranica 9"
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": "Fontovi Preporučeni font za pisanje osnovnog dijela teksta završnog rada je Times New Roman 12",
+      "mjesto": "stranica 9"
+     },
+     {
+      "vrijednost": 14,
+      "citat": "Na prvoj stranici rada koristi se Times New Roman 14",
+      "mjesto": "stranica 9"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ba-unsa-ppf",
+   "naziv": "Poljoprivredno-prehrambeni fakultet",
+   "url": "https://www.ppf.unsa.ba/uploads/Dokumenti/Procedure%20prijave%20i%20odbrane%20zavrsnog%20rada%20II%20ciklusa%202021-22.pdf",
+   "naslov": "Procedura prijave i odbrane završnog rada II ciklusa",
+   "sha256": "ea4ecd5445cd8b97253d0589c76c3f97d267c1fb974f39e954dbc79db6d9b09a",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-pfsa",
+   "naziv": "Pravni fakultet",
+   "url": "https://pfsa.unsa.ba/pf/wp-content/uploads/2023/02/Upute-za-izradu-seminarskog-rada-HPBiH.pdf",
+   "naslov": "Upute za izradu seminarskog rada HPBiH",
+   "sha256": "f37ce8d143ec74403c21619f04824f5552eeee9ac519310c12608b0530ce9c0d",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "te usmena odbrana rada određuju bodove koje kandidati ostvaruju ▪ Tehnički uvjeti: font Times New Roman",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "teme, te usmena odbrana rada određuju bodove koje kandidati ostvaruju ▪ Tehnički uvjeti: font Times New Roman 12",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "rada određuju bodove koje kandidati ostvaruju ▪ Tehnički uvjeti: font Times New Roman 12, prored 1,5",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-pfsa",
+   "naziv": "Pravni fakultet",
+   "url": "https://pfsa.unsa.ba/pf/wp-content/uploads/2022/10/Upute-za-izradu-seminarskog-rada-HDBiH.pdf",
+   "naslov": "I čas &#8211; Upute za izradu seminarskog rada HDBiH",
+   "sha256": "b1dab42cdbdbcdeb62682122ef973a2f1bafb26f839d95adb96066e927e3769c",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "te usmena odbrana rada određuju bodove koje kandidati ostvaruju ▪ Tehnički uvjeti: font Times New Roman",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "teme, te usmena odbrana rada određuju bodove koje kandidati ostvaruju ▪ Tehnički uvjeti: font Times New Roman 12",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "rada određuju bodove koje kandidati ostvaruju ▪ Tehnički uvjeti: font Times New Roman 12, prored 1,5",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-pfsa",
+   "naziv": "Pravni fakultet",
+   "url": "https://pfsa.unsa.ba/pf/wp-content/uploads/2022/02/Upute-za-izradu-seminarskog-rada-HPBiH-1.pdf",
+   "naslov": "Upute za izradu seminarskog rada HPBiH",
+   "sha256": "a7ec5489db458a66e7f963826da6d009be6d768670aa3914e4fdaf18f73be609",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "te usmena odbrana rada određuju bodove koje kandidati ostvaruju ▪ Tehnički uvjeti: font Times New Roman",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "teme, te usmena odbrana rada određuju bodove koje kandidati ostvaruju ▪ Tehnički uvjeti: font Times New Roman 12",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "rada određuju bodove koje kandidati ostvaruju ▪ Tehnički uvjeti: font Times New Roman 12, prored 1,5",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-pfsa",
+   "naziv": "Pravni fakultet",
+   "url": "https://pfsa.unsa.ba/pf/wp-content/uploads/2022/02/Upute-za-izradu-seminarskog-rada-HPBiH.pdf",
+   "naslov": "Upute za izradu seminarskog rada HPBiH",
+   "sha256": "7d38300222f6c5f5e5d387b0263589a16ad9c6c2cd143b0fdb64f495ded93576",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "te usmena odbrana rada određuju bodove koje kandidati ostvaruju ▪ Tehnički uvjeti: font Times New Roman",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "teme, te usmena odbrana rada određuju bodove koje kandidati ostvaruju ▪ Tehnički uvjeti: font Times New Roman 12",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "rada određuju bodove koje kandidati ostvaruju ▪ Tehnički uvjeti: font Times New Roman 12, prored 1,5",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-pfsa",
+   "naziv": "Pravni fakultet",
+   "url": "https://pfsa.unsa.ba/pf/wp-content/uploads/2021/10/Upute-za-izradu-seminarskog-rada-HDBiH.pdf",
+   "naslov": "Upute za izradu seminarskog rada HDBiH",
+   "sha256": "f442f2ced2490f56b8257b100657bad6717c02a8816f2ce176dd1b6a8eb188d2",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "te usmena odbrana rada određuju bodove koje kandidati ostvaruju ▪ Tehnički uvjeti: font Times New Roman",
+     "mjesto": "stranica 9",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "teme, te usmena odbrana rada određuju bodove koje kandidati ostvaruju ▪ Tehnički uvjeti: font Times New Roman 12",
+     "mjesto": "stranica 9",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "rada određuju bodove koje kandidati ostvaruju ▪ Tehnički uvjeti: font Times New Roman 12, prored 1,5",
+     "mjesto": "stranica 9",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-pfsa",
+   "naziv": "Pravni fakultet",
+   "url": "https://pfsa.unsa.ba/pf/wp-content/uploads/2021/10/Upute-za-izradu-seminarskog-rada.pdf",
+   "naslov": "Upute za izradu seminarskog rada",
+   "sha256": "f70606b5de2e2a3c9bbd2f1fedb92fab6f48122662eeda2cd777f7ecc578c063",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "te usmena odbrana rada određuju bodove koje kandidati ostvaruju ▪ Tehnički uvjeti: font Times New Roman",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "teme, te usmena odbrana rada određuju bodove koje kandidati ostvaruju ▪ Tehnički uvjeti: font Times New Roman 12",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "rada određuju bodove koje kandidati ostvaruju ▪ Tehnički uvjeti: font Times New Roman 12, prored 1,5",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-pfsa",
+   "naziv": "Pravni fakultet",
+   "url": "https://pfsa.unsa.ba/pf/wp-content/uploads/2020/10/Upute-za-izradu-seminarskog-rada.pdf",
+   "naslov": "Upute za izradu seminarskog rada",
+   "sha256": "33837d84f93d94e39ed7b0e29ff43fad914b287e6c15a367335586d6118a9829",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "te usmena odbrana rada određuju bodove koje kandidati ostvaruju ▪ Tehnički uvjeti: font Times New Roman",
+     "mjesto": "stranica 9",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "teme, te usmena odbrana rada određuju bodove koje kandidati ostvaruju ▪ Tehnički uvjeti: font Times New Roman 12",
+     "mjesto": "stranica 9",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "rada određuju bodove koje kandidati ostvaruju ▪ Tehnički uvjeti: font Times New Roman 12, prored 1,5",
+     "mjesto": "stranica 9",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-pfsa",
+   "naziv": "Pravni fakultet",
+   "url": "https://pfsa.unsa.ba/pf/wp-content/uploads/2017/12/pravilnik-Specijalističkog-studija.pdf",
+   "naslov": "pravilnik Specijalističkog studija",
+   "sha256": "1a8f7b45745071e1ccee2b30cb3b82ab42984d6a6417f8e1f7e7ee73a2a11979",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-pfsa",
+   "naziv": "Pravni fakultet",
+   "url": "https://pfsa.unsa.ba/pf/wp-content/uploads/2022/02/Upute-za-prijavu-seminarskog-rada.pdf",
+   "naslov": "Upute za prijavu seminarskog rada",
+   "sha256": "6fd0f61e3ebc7815aca37036e8284c8bc1a1a4e42bdac3140a08a62db0e791f2",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-vfs",
+   "naziv": "Veterinarski fakultet",
+   "url": "https://vfs.unsa.ba/portal/wp-content/uploads/2024/02/PROCEDURA-UPISA-NA-SPECIJALISTICKI-STUDIJ-2024.pdf",
+   "naslov": "PROCEDURA UPISA NA SPECIJALISTIČKI STUDIJ",
+   "sha256": "e62d7838aa47b9297c76af92a7aa96569f3adbaa9ff9f5933bed4888acce2cf2",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-vfs",
+   "naziv": "Veterinarski fakultet",
+   "url": "https://vfs.unsa.ba/portal/wp-content/uploads/2026/09/OBRAZAC-DS-1-PRIJAVA-TEME-DOKTORSKE-DISERTACIJE.docx",
+   "naslov": "OBRAZAC DS 1 – PRIJAVA TEME DOKTORSKE DISERTACIJE",
+   "sha256": "0e21c2b24a9b64ad78ae1c6926041c9af0f692355f1ccd6d5c2f69ec0fdf0eb7",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-vfs",
+   "naziv": "Veterinarski fakultet",
+   "url": "https://vfs.unsa.ba/portal/wp-content/uploads/2026/09/OBRAZAC-DS-2-PRIJAVA-PROJEKTA-DOKTORSKE-DISERTACIJE_0.docx",
+   "naslov": "OBRAZAC DS 2 – PRIJAVA PROJEKTA DOKTORSKE DISERTACIJE",
+   "sha256": "5d7d926fd38e3f2a93c73790a10e5c24baedcd7f647b8d437f67e4de3075aa64",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unsa-vfs",
+   "naziv": "Veterinarski fakultet",
+   "url": "https://vfs.unsa.ba/portal/wp-content/uploads/2026/09/OBRAZAC-DS-7-PRIJAVA-RADNE-VERZIJE-DOKTORSKE-DISERTACIJE_0.docx",
+   "naslov": "OBRAZAC DS 7 – PRIJAVA RADNE VERZIJE DOKTORSKE DISERTACIJE",
+   "sha256": "68ccda84769fa27686f4f17378dd3d35dd91eca1690e2aa5df239c14df25a9c3",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-sum-alu",
+   "naziv": "Akademija likovnih umjetnosti",
+   "url": "https://alu.sum.ba/wp-content/uploads/sites/5/2023/09/Pravilnik-o-doktorskoj-umjetnickoj-disertaciji.pdf",
+   "naslov": "PREUZMI OBRAZAC",
+   "sha256": "81860f4c67351a8ba2845242176cd0bbaf05e988fcf7e345852bfd6d1789be41",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-sum-alu",
+   "naziv": "Akademija likovnih umjetnosti",
+   "url": "https://alu.sum.ba/wp-content/uploads/sites/5/2023/09/1.-Pravilnik-za-pisanje-zavrsnog-rada-ALU.doc",
+   "naslov": "PREUZMI OBRAZAC",
+   "sha256": "f25f003e80177a7fa5708a0442c1572724b09ddd342a6734b4bdd3b01bbed148",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Calibri",
+      "Helvetica"
+     ],
+     "citat": "Preporuča se font iste debljine (Arial, Helvetica, Calibri",
+     "mjesto": "odlomak 34",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "VELIČINA PISMA U TEKSTU: 11",
+     "mjesto": "odlomak 36"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "PRORED: 1,5",
+     "mjesto": "odlomak 37",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 2,
+      "lijevo": 3,
+      "desno": 2
+     },
+     "citat": "MARGINE: gornja 3 cm, donja 2 cm, lijeva 3 cm, desna 2 cm",
+     "mjesto": "odlomak 39"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-sum-alu",
+   "naziv": "Akademija likovnih umjetnosti",
+   "url": "https://alu.sum.ba/wp-content/uploads/sites/5/2023/09/Pravilnik-za-pisanje-diplomskog-rada-ALU.doc",
+   "naslov": "PREUZMI OBRAZAC",
+   "sha256": "c77610c2823842b0b76dae7f49becc06c7d5aa9f3ed30f59160b07ec3e3cf9d8",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Calibri",
+      "Helvetica"
+     ],
+     "citat": "Preporuča se font iste debljine (Arial, Helvetica, Calibri",
+     "mjesto": "odlomak 40",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "VELIČINA PISMA U TEKSTU: 11",
+     "mjesto": "odlomak 42"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "PRORED: 1,5",
+     "mjesto": "odlomak 43",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "margine": [
+     {
+      "vrijednost": {
+       "gore": 3,
+       "dolje": 2,
+       "lijevo": 3,
+       "desno": 2
+      },
+      "citat": "MARGINE: gornja 3 cm, donja 2 cm, lijeva 3 cm, desna 2 cm",
+      "mjesto": "odlomak 45"
+     },
+     {
+      "vrijednost": {
+       "gore": 3,
+       "dolje": 3,
+       "lijevo": 3,
+       "desno": 3
+      },
+      "citat": "KORICE imaju drukčije margine (sve margine su 3 cm",
+      "mjesto": "odlomak 46"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ba-sum-alu",
+   "naziv": "Akademija likovnih umjetnosti",
+   "url": "https://alu.sum.ba/wp-content/uploads/sites/5/2023/09/prijava-teme-diplomskog-2.doc",
+   "naslov": "PREUZMI OBRAZAC",
+   "sha256": "bd38f83888994ec92d8585ec66e7f653795ffd0a2fcc4e875f6cfa91fa6edf81",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-sum-alu",
+   "naziv": "Akademija likovnih umjetnosti",
+   "url": "https://alu.sum.ba/wp-content/uploads/sites/5/2023/09/Pravilnik-o-doktorskim-studijima-web.pdf",
+   "naslov": "PREUZMI OBRAZAC",
+   "sha256": "07f7304ecfc71ab1674ab35bb86f50bb4e58d53f60aa4c79c00f4ad981a52b0c",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-sum-alu",
+   "naziv": "Akademija likovnih umjetnosti",
+   "url": "https://alu.sum.ba/wp-content/uploads/sites/5/2023/06/Obrazac-prijava-na-diplomski-studij.docx",
+   "naslov": "PREUZMI OBRAZAC",
+   "sha256": "4bbf4b9bfe68bc80251dc962982c42f0338dafe4c18d589798ac5e8196f240f9",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-sum-aptf",
+   "naziv": "Agronomski i prehrambeno-tehnološki fakultet",
+   "url": "https://aptf.sum.ba/images/doktorski_studij_2025/Pravilnik_o_doktorskom_studiju_APTF-a_7_5_2025.pdf",
+   "naslov": "Pravilnik o doktorskom studiju Agronomskog i prehrambeno-tehnološkog fakulteta u Mostaru s izmjenama i dopunama",
+   "sha256": "9545027de4d83c158d4453783d21d6eba3c931fcb8c5966bd708ecebe442d5aa",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "ne treba biti manji od 100 niti veći od 200 stranica uz normalan prored, A4 format, font veličine 12",
+     "mjesto": "stranica 36",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-sum-aptf",
+   "naziv": "Agronomski i prehrambeno-tehnološki fakultet",
+   "url": "https://aptf.sum.ba/images/doktorski_studij_2025/PRAVILNIK-O-DOKTORSKIM-STUDIJIMA-NA-SVEUCILISTU-U-MOSTARU.pdf",
+   "naslov": "Pravilnik o poslijediplomskom doktorskom studiju Sveučilišta u Mostaru",
+   "sha256": "92c908c93115de65dca751d1b0c50b71ae467d47a9c1ed586832431619866665",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-sum-aptf",
+   "naziv": "Agronomski i prehrambeno-tehnološki fakultet",
+   "url": "https://aptf.sum.ba/images/preuzimanje/doktorski/3obrazac_za_upis_na_doktorski_studij.pdf",
+   "naslov": "Obr_Dr_1 Prijavni obrazac prilikom upisa",
+   "sha256": "deba5052e464486b46c184e7a5d2524076eaea0dede9faf41141911e4ddbf32c",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-sum-ef",
+   "naziv": "Ekonomski fakultet",
+   "url": "https://ef.sum.ba/sites/default/files/pravilnici-upute/Pravilnik%20o%20diplomskom%20radu.pdf",
+   "naslov": "Pravilnik o diplomskom radu",
+   "sha256": "28abc8fbdd951350d071361858baa3691f42b5887f25cf1cc954910dbd8d5f00",
+   "sken": true,
+   "pravila": {
+    "prored": {
+     "vrijednost": 1,
+     "citat": "TNR 10, obostrano poravnanje, prored 1",
+     "mjesto": "stranica 7",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-sum-ef",
+   "naziv": "Ekonomski fakultet",
+   "url": "https://ef.sum.ba/sites/default/files/pravilnici-upute/7.%20PROTOKOL%20OBRANE%20DIPLOMSKOG%20RADA.docx",
+   "naslov": "Protokol obrane diplomskog rada",
+   "sha256": "94c54aae189eb8c21c56e5776b4fe7ecdfdc86e9877df1b222aa6f7886be8e04",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-sum-ef",
+   "naziv": "Ekonomski fakultet",
+   "url": "https://ef.sum.ba/sites/default/files/pravilnici-upute/Pravilnik_o%20zavrsnom_radu.pdf",
+   "naslov": "Pravilnik o završnom radu (NOVO)",
+   "sha256": "d45e506a09310c39e84441ae8fa41d1aa9ffb3955f531ea9d2e0f96d450edbbc",
+   "sken": true,
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Tekst rada piše se Times New Roman",
+     "mjesto": "stranica 2"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Tekst rada piše se Times New Roman pismom, veličina 12",
+     "mjesto": "stranica 2"
+    }
+   },
+   "sporno": {
+    "prored": [
+     {
+      "vrijednost": 1.5,
+      "citat": "prored 1,5",
+      "mjesto": "stranica 2",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 1,
+      "citat": "TNR 10, obostrano poravnanje, prored 1",
+      "mjesto": "stranica 8",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "ba-sum-ef",
+   "naziv": "Ekonomski fakultet",
+   "url": "https://ef.sum.ba/sites/default/files/pravilnici-upute/PRAVILNIK%20O%20DOKTORSKOM%20STUDIJU_2017.pdf",
+   "naslov": "Pravilnik o organizaciji i izvođenju poslijediplomskih doktorskih studija",
+   "sha256": "387331df4259c9291c8334119248c0f5798e73741fce0dde387fe475e739f001",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "precizno, ali u pravilu ne treba biti manji od 200 niti veći od 400 stranica A4 formata, font veličine 12",
+     "mjesto": "stranica 12",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "ne treba biti manji od 200 niti veći od 400 stranica A4 formata, font veličine 12 i prored 1,5",
+     "mjesto": "stranica 12",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-sum-ef",
+   "naziv": "Ekonomski fakultet",
+   "url": "https://ef.sum.ba/sites/default/files/pravilnici-upute/Prijava%20teme%20diplomskog%20rada%20-%20NOVO_0.pdf",
+   "naslov": "Prijava teme diplomskog rada (NOVO)",
+   "sha256": "6e7776d6e052e06e4a1cdda7fe938b9d4f732c3de36e922ed2d81e0230f96352",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-sum-farf",
+   "naziv": "Farmaceutski fakultet",
+   "url": "https://farf.sum.ba/wp-content/uploads/2025/04/PRAVILNIK-O-ZAVRSNOM-I-DIPLOMSKOM-RADU-NA-FARMACEUTSKOM-FAKULTETU-SVEUCILISTA-U-MOSTARU.pdf",
+   "naslov": "PRAVILNIK O ZAVRŠNOM I DIPLOMSKOM RADU NA FARMACEUTSKOM FAKULTETU SVEUČILIŠTA U MOSTARU",
+   "sha256": "c2f8c3b54165f129c748629b3791d38c510544b5e8324cf1d6278a17f5f476de",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-sum-farf",
+   "naziv": "Farmaceutski fakultet",
+   "url": "https://farf.sum.ba/wp-content/uploads/2026/08/1.-Predlozak-diplomskog-rada-studij-FARMACIJA.docx",
+   "naslov": "1. Predložak diplomskog rada – studij FARMACIJA",
+   "sha256": "f1eaf89ce295cf318a8a82856fcfc1630944f7a1377d5388edf8962f64599575",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-sum-farf",
+   "naziv": "Farmaceutski fakultet",
+   "url": "https://farf.sum.ba/wp-content/uploads/2026/08/2.-Predlozak-zavrsnog-rada-studij-KOZMETOLOGIJA.docx",
+   "naslov": "2. Predložak završnog rada – studij KOZMETOLOGIJA",
+   "sha256": "78a995d3b05a8e7dd8003e0c6607816a2ec4d23a7b03790bbdbc85a5c73c6b88",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-sum-farf",
+   "naziv": "Farmaceutski fakultet",
+   "url": "https://farf.sum.ba/wp-content/uploads/2026/08/3.-Predlozak-zavrsnog-rada-studij-LABORATORIJSKA-BIOMEDICINIA.docx",
+   "naslov": "3. Predložak završnog rada – studij LABORATORIJSKA BIOMEDICINIA",
+   "sha256": "140eec9b4f052cb52a47b28dadb70ac5ed378cbbb399104abab091628b7ecbf1",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-sum-farf",
+   "naziv": "Farmaceutski fakultet",
+   "url": "https://farf.sum.ba/wp-content/uploads/2026/08/7.-Prilog-4.-Upute-za-pisanje-zavrsnog-i-diplomskog-rada.docx",
+   "naslov": "7. Prilog 4. Upute za pisanje završnog i diplomskog rada",
+   "sha256": "9f3974cfcc930430d9e9f9b964a5aa770382235e48c5c41a2460845dd2fd06e3",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "rad se piše stilom Times New Roman",
+     "mjesto": "odlomak 70"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "rad se piše stilom Times New Roman, veličine 12",
+     "mjesto": "odlomak 70"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "rad se piše stilom Times New Roman, veličine 12, prored 1,5",
+     "mjesto": "odlomak 70"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "margine rada trebaju iznositi 2,5 cm sa svih",
+     "mjesto": "odlomak 71"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-sum-farf",
+   "naziv": "Farmaceutski fakultet",
+   "url": "https://farf.sum.ba/wp-content/uploads/2025/04/Pravilnik-o-doktorskim-studijima-na-SUM-2024.pdf",
+   "naslov": "Pravilnik o doktorskim studijima na SUM-2024",
+   "sha256": "a8d9759b351b7efc2363e6e9154bed7b7b6e8a560fdb10a36ca89594e143bedb",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-sum-farf",
+   "naziv": "Farmaceutski fakultet",
+   "url": "https://farf.sum.ba/wp-content/uploads/2026/08/5.-Prilog-2.-Obrazac-za-prijavu-teme-diplomskog-rada.docx",
+   "naslov": "5. Prilog 2. Obrazac za prijavu teme diplomskog rada",
+   "sha256": "3d71ca04ec18f8a59aa70853188b3f6802d7a60f25df6b407febe2f6fd6fd5cd",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-sum-farf",
+   "naziv": "Farmaceutski fakultet",
+   "url": "https://farf.sum.ba/wp-content/uploads/2026/08/6.-Prilog-3.-Obrazac-za-promjenu-teme-i-mentora-zavrsnog-ili-diplomskog-rada.docx",
+   "naslov": "6. Prilog 3. Obrazac za promjenu teme i mentora završnog ili diplomskog rada",
+   "sha256": "b59deb6d4c3e970d1cb1947c8f38f29ad31305b5c0ffba890d0a939b060be781",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-sum-ff",
+   "naziv": "Filozofski fakultet",
+   "url": "https://ff.sum.ba/wp-content/uploads/sites/20/2026/10/Pravilnik-o-zavrsnome-i-diplomskome-radu_sa-prilozima_2026-1.pdf",
+   "naslov": "",
+   "sha256": "40b9ed1f1290341711448a34c6eb0b6a3c52fb7a9f5aaf917911b9de9b9511a8",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Font pisanja treba biti Times New Roman",
+     "mjesto": "stranica 11"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Font pisanja treba biti Times New Roman, veličina slova 12",
+     "mjesto": "stranica 11"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Prored treba biti 1,5",
+     "mjesto": "stranica 11",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3.5,
+      "dolje": 3,
+      "lijevo": 3.5,
+      "desno": 3
+     },
+     "citat": "Naslov Margine trebaju iznositi: gornja i lijeva 3,5 cm, donja i desna 3 cm",
+     "mjesto": "stranica 11"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-sum-ff",
+   "naziv": "Filozofski fakultet",
+   "url": "https://ff.sum.ba/wp-content/uploads/sites/20/2026/10/Prilog-1.-Upute-za-izradu-rada.pdf",
+   "naslov": "",
+   "sha256": "8c49bc9b38ca29902e7e307d0438d05904e10aea89094c48faf9ff40ff63b008",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Font pisanja treba biti Times New Roman",
+     "mjesto": "stranica 6"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Font pisanja treba biti Times New Roman, veličina slova 12",
+     "mjesto": "stranica 6"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Prored treba biti 1,5",
+     "mjesto": "stranica 6",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3.5,
+      "dolje": 3,
+      "lijevo": 3.5,
+      "desno": 3
+     },
+     "citat": "Naslov Margine trebaju iznositi: gornja i lijeva 3,5 cm, donja i desna 3 cm",
+     "mjesto": "stranica 6"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-sum-fgag",
+   "naziv": "Fakultet građevinarstva, arhitekture i geodezije",
+   "url": "https://fgag.sum.ba/Nastava/ZR/ZR-01_Pravilnik.pdf",
+   "naslov": "Pravilnik o izradi i obrani Završnog rada",
+   "sha256": "96c7b2b1d08640383da08048fe6269bc794db0ed22751ae3319a335b45b67519",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-sum-fgag",
+   "naziv": "Fakultet građevinarstva, arhitekture i geodezije",
+   "url": "https://fgag.sum.ba/Nastava/ZR/ZR-02-01_Naputak_Prilog-1.docx",
+   "naslov": "FGAG SUM - Fakultet građevinarstva, arhitekture i geodezije Sveučilišta u Mostaru / Faculty of Civil Engineering, Architecture and Geodesy University of Mostar ",
+   "sha256": "287820851af043e6a931f8405139f8cc5e608c1f9ca2042b3a283974130ba579",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-sum-fgag",
+   "naziv": "Fakultet građevinarstva, arhitekture i geodezije",
+   "url": "https://fgag.sum.ba/Nastava/ZR/ZR-02-02_Naputak_Prilog-2.docx",
+   "naslov": "FGAG SUM - Fakultet građevinarstva, arhitekture i geodezije Sveučilišta u Mostaru / Faculty of Civil Engineering, Architecture and Geodesy University of Mostar ",
+   "sha256": "33f5af2e51e1c963647437a8d0d900352ec26395324186846009eb270a8f999a",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-sum-fgag",
+   "naziv": "Fakultet građevinarstva, arhitekture i geodezije",
+   "url": "https://fgag.sum.ba/Nastava/ZR/ZR-02-03_Naputak_Prilog-3.docx",
+   "naslov": "FGAG SUM - Fakultet građevinarstva, arhitekture i geodezije Sveučilišta u Mostaru / Faculty of Civil Engineering, Architecture and Geodesy University of Mostar ",
+   "sha256": "6c60128a9f69a4107375cf19904c458bf43d3ac040a994fc403feb005c2bbf47",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-sum-fgag",
+   "naziv": "Fakultet građevinarstva, arhitekture i geodezije",
+   "url": "https://fgag.sum.ba/Nastava/ZR/ZR-02-04_Naputak_Prilog-4.docx",
+   "naslov": "FGAG SUM - Fakultet građevinarstva, arhitekture i geodezije Sveučilišta u Mostaru / Faculty of Civil Engineering, Architecture and Geodesy University of Mostar ",
+   "sha256": "1bc223a41f0371d8a5c9da0176c89eacca07a3a672f90c1235925ed585776cdf",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-sum-fgag",
+   "naziv": "Fakultet građevinarstva, arhitekture i geodezije",
+   "url": "https://fgag.sum.ba/Nastava/ZR/ZR-02-05_Naputak_Prilog-5.docx",
+   "naslov": "FGAG SUM - Fakultet građevinarstva, arhitekture i geodezije Sveučilišta u Mostaru / Faculty of Civil Engineering, Architecture and Geodesy University of Mostar ",
+   "sha256": "cb59ef949c1e99ba567a462fae28358a35372c3d3a5e7e9a66f7f66f9fd87e56",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-sum-fgag",
+   "naziv": "Fakultet građevinarstva, arhitekture i geodezije",
+   "url": "https://fgag.sum.ba/Nastava/DR/DR-01_Pravilnik.pdf",
+   "naslov": "Pravilnik o izradi i obrani Diplomskog rada",
+   "sha256": "48750d7bb3dfb9fda25e9406b5338fef6b7046457cb89191c0d0d0ab93eeb0af",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-sum-fgag",
+   "naziv": "Fakultet građevinarstva, arhitekture i geodezije",
+   "url": "https://fgag.sum.ba/Nastava/DR/DR-02-01_Prilog-1_Naslov-korice.docx",
+   "naslov": "FGAG SUM - Fakultet građevinarstva, arhitekture i geodezije Sveučilišta u Mostaru / Faculty of Civil Engineering, Architecture and Geodesy University of Mostar ",
+   "sha256": "0072e36814be87085f848d4b3b4595f06601b5c6ce33ea26de52a5498fc70f14",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-sum-fpmoz",
+   "naziv": "Fakultet prirodoslovno-matematičkih i odgojnih znanosti",
+   "url": "https://fpmoz.sum.ba/wp-content/uploads/sites/2/2024/03/2.-Pravilnik-o-zavrsnom-i-diplomskom-radu-FPMOZ-2.pdf",
+   "naslov": "♦ Pravilnik o završnom i diplomskom radu",
+   "sha256": "39c12d115070b28725ed2b483d3ff9e49a3048d62bafd689be0eb8c498343b90",
+   "sken": true,
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Font pisanja treba biti Times New Roman",
+     "mjesto": "stranica 13"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Font pisanja treba biti Times New Roman, veličina slova 12",
+     "mjesto": "stranica 13"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Prored treba biti 1,5",
+     "mjesto": "stranica 13",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3.5,
+      "dolje": 3,
+      "lijevo": 3.5,
+      "desno": 3
+     },
+     "citat": "Naslov Margine trebaju iznositi: gornja i lijeva 3,5 cm, donja i desna 3 cm",
+     "mjesto": "stranica 13"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-sum-fpmoz",
+   "naziv": "Fakultet prirodoslovno-matematičkih i odgojnih znanosti",
+   "url": "https://fpmoz.sum.ba/wp-content/uploads/sites/2/2026/03/Nastavni-plan-i-program-doktorskog-studija-Pedagogija.pdf",
+   "naslov": "NPP doktorskog studija Pedagogija i Pravilnik o doktorskim studijima – Fakultet prirodoslovno-matematičkih i odgojnih znanosti",
+   "sha256": "26b3ba40ea3bde72434935839d1cb2f18dc782c15417247b16e51b8260e2cf34",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-sum-fpmoz",
+   "naziv": "Fakultet prirodoslovno-matematičkih i odgojnih znanosti",
+   "url": "https://fpmoz.sum.ba/wp-content/uploads/sites/2/2026/03/Pravilnik-o-doktorskim-studijima-na-SUM_1711458775_93.pdf",
+   "naslov": "NPP doktorskog studija Pedagogija i Pravilnik o doktorskim studijima – Fakultet prirodoslovno-matematičkih i odgojnih znanosti",
+   "sha256": "c0b01f48f71bddb3a29161f25b0215fe51da517acc8296c29b4603e4475db068",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-sum-fpmoz",
+   "naziv": "Fakultet prirodoslovno-matematičkih i odgojnih znanosti",
+   "url": "https://fpmoz.sum.ba/wp-content/uploads/sites/2/2024/03/pravilnik-doktorski-studiji_1552393251.pdf",
+   "naslov": "♦ Pravilnik o doktorskim studijima na Sveučilištu u Mostaru",
+   "sha256": "9ac5596394af54c770937ceba99e45a514aa39ad983581b7d56242cc4ee8580a",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-sum-fzs",
+   "naziv": "Fakultet zdravstvenih studija",
+   "url": "https://fzs.sum.ba/wp-content/uploads/2024/12/PRAVILNIK-O-IZRADI-I-OBRANI-DIPLOMSKOG-RADA-FZS-17.05.2022.pdf",
+   "naslov": "Pravilnik o izradi i obrani diplomskog rada FZS 17.05.2022.",
+   "sha256": "b96a1989bbdfa28aac683640293a4831cd5c80320df01abb1f62def79fc440ec",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-sum-fzs",
+   "naziv": "Fakultet zdravstvenih studija",
+   "url": "https://fzs.sum.ba/wp-content/uploads/2017/03/Pravilnik-o-doktorskoj-umjetnickoj-disertaciji.pdf",
+   "naslov": "Pravilnik o doktorskoj umjetničkoj disertaciji",
+   "sha256": "81860f4c67351a8ba2845242176cd0bbaf05e988fcf7e345852bfd6d1789be41",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-sum-fzs",
+   "naziv": "Fakultet zdravstvenih studija",
+   "url": "https://fzs.sum.ba/wp-content/uploads/2017/02/PRAVILNIK-O-IZRADI-I-OBRANI-ZAVRSNOG-RADA-FZS.pdf",
+   "naslov": "Pravilnik o izradi i obrani završnog rada",
+   "sha256": "e8f82e98cd0d4ea1c50caa87805530bbe16afbbc7b85cd1a849322cd520f9bf3",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Završni rad, bez priloga, treba sadržavati najmanje 20 kartica teksta ispisanih fontom Times New Roman",
+     "mjesto": "stranica 4"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "(1) Završni rad, bez priloga, treba sadržavati najmanje 20 kartica teksta ispisanih fontom Times New Roman, 12",
+     "mjesto": "stranica 4"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-sum-fzs",
+   "naziv": "Fakultet zdravstvenih studija",
+   "url": "https://fzs.sum.ba/wp-content/uploads/2024/05/PRAVILNIK-O-DOKTORSKIM-STUDIJIMA-NA-SVEUCILISTU-U-MOSTARU-14.03.2024-1.pdf",
+   "naslov": "Pravilnik o doktorskim studijima na Sveučilištu u Mostaru",
+   "sha256": "92c908c93115de65dca751d1b0c50b71ae467d47a9c1ed586832431619866665",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-sum-mef",
+   "naziv": "Medicinski fakultet",
+   "url": "https://mef.sum.ba/wp-content/uploads/2026/10/6-Uputa-za-pisanje-diplomskog-rada_v2026.pdf",
+   "naslov": "Upute za pisanje diplomskog rada Upute · inačica v2026. PDF",
+   "sha256": "12ad2894bb6fc2f7179c42a9ef1873105f96365cf2016c5904e4524aa5f14be7",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Životopis ne treba prelaziti više od jedne stranice pisano stilom diplomskog rada (font Times New Roman",
+     "mjesto": "stranica 17"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Životopis ne treba prelaziti više od jedne stranice pisano stilom diplomskog rada (font Times New Roman, veličina 12",
+     "mjesto": "stranica 17"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "više od jedne stranice pisano stilom diplomskog rada (font Times New Roman, veličina 12, prored 1,5",
+     "mjesto": "stranica 17"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Margine: Normal (gornja: 2,5 cm; donja: 2,5 cm; lijeva 2,5 cm; desna: 2.5 cm",
+     "mjesto": "stranica 4"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-sum-mef",
+   "naziv": "Medicinski fakultet",
+   "url": "https://mef.sum.ba/wp-content/uploads/2026/10/2-hodogram-za-izradu-diplomskg-rada-v2026-1.pdf",
+   "naslov": "Hodogram izrade diplomskog rada Pregled postupka · inačica v2026. PDF",
+   "sha256": "135a65bbf65d4315499274f5aea56225bbd952e8073f0a3d4b91114e09c8c2ee",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-sum-mef",
+   "naziv": "Medicinski fakultet",
+   "url": "https://mef.sum.ba/wp-content/uploads/2026/10/1-Pravilnik_o_izradi_i_obrani_diplomskog_rada-1.pdf",
+   "naslov": "Izrada i obrana diplomskog rada Pravilnik Medicinskog fakulteta. PDF",
+   "sha256": "d02ef1fd9933d3779b17230767dbc087af052640dcc009345a7fe9580e7b12db",
+   "sken": true,
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Za ispis treba rabiti font Times New Roman",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Za ispis treba rabiti font Times New Roman veličine 12",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "na papiru standardne veličine (A4, 210 x 297 mm), sa slobodnim rubnicima od 2,5 cm i u proredu od 1,5",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-sum-mef",
+   "naziv": "Medicinski fakultet",
+   "url": "https://mef.sum.ba/dentalna/wp-content/uploads/2026/06/Uputa-za-pisanje-diplomskog-rada_v2026.pdf",
+   "naslov": "Uputa za pisanje diplomskog rada (2026.)PDF",
+   "sha256": "0e1f3bc1e1d1e5af5845df7757f8e19952dab9669491c12a56d41726efad5131",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Životopis ne treba prelaziti više od jedne stranice pisano stilom diplomskog rada (font Times New Roman",
+     "mjesto": "stranica 18"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Životopis ne treba prelaziti više od jedne stranice pisano stilom diplomskog rada (font Times New Roman, veličina 12",
+     "mjesto": "stranica 18"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "više od jedne stranice pisano stilom diplomskog rada (font Times New Roman, veličina 12, prored 1,5",
+     "mjesto": "stranica 18"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Margine: Normal (gornja: 2,5 cm; donja: 2,5 cm; lijeva 2,5 cm; desna: 2.5 cm",
+     "mjesto": "stranica 4"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-sum-mef",
+   "naziv": "Medicinski fakultet",
+   "url": "https://mef.sum.ba/wp-content/uploads/2026/12/Naputak-za-uredjivanje-doktorske-disertacije.pdf",
+   "naslov": "PDFNaputak za uređivanje doktorske disertacije↗",
+   "sha256": "0bf3fde605f7e04a5d52d612076eafaa96a8414859c18101a06c94970519de18",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "U programu Word pisati slovima Times New Roman",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "U programu Word pisati slovima Times New Roman veličine 12",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Prored 1,5",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "Margine: lijeva 3,5 cm (radi uveza), ostale 2,5 cm",
+     "mjesto": "stranica 1"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-sum-mef",
+   "naziv": "Medicinski fakultet",
+   "url": "https://mef.sum.ba/wp-content/uploads/2026/11/Upute-za-pisanje-seminarskog-rada-etika-medicina-I-2024.pdf",
+   "naslov": "Upute za pisanje seminarskog rada",
+   "sha256": "9d28c48120bc04fa9c59d71567c1485afebd284ca96aad41628e4744b294f0a0",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unibl-aggf",
+   "naziv": "Arhitektonsko-građevinsko-geodetski fakultet",
+   "url": "https://aggf.unibl.org/uploads/attachment/strana/1234/Pravilnik_o_postupku_provjere_originalnosti_zavr%C5%A1nih_radova_studenta_na_II_i_III_ciklusu.pdf",
+   "naslov": "Pravilnik_o_postupku_provjere_originalnosti_završnih_radova_studenta_na_II_i_III_ciklusu.pdf",
+   "sha256": "a396ac71d176b73d895302ab81d7977a002ac5654a896cd395224800e9a74e4b",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unibl-aggf",
+   "naziv": "Arhitektonsko-građevinsko-geodetski fakultet",
+   "url": "https://aggf.unibl.org/uploads/attachment/strana/1234/Pravilnik_o_prijavi__izradi_i_odbrani_zavr%C5%A1nog_rada_1._ciklusa.pdf",
+   "naslov": "Pravilnik o prijavi, izradi i odbrani završnog rada 1. ciklusa.pdf",
+   "sha256": "f84ad4d1f9f185d22ae03e705c9a931f448edad5c0fcdec0584a5b016be197f3",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unibl-aggf",
+   "naziv": "Arhitektonsko-građevinsko-geodetski fakultet",
+   "url": "https://aggf.unibl.org/uploads/attachment/strana/1234/Pravilnik_o_prijavi__izradi_i_odbrani_zavr%C5%A1nog_rada_2._ciklusa.pdf",
+   "naslov": "Pravilnik o prijavi, izradi i odbrani završnog rada 2. ciklusa.pdf",
+   "sha256": "1082a78c358f063dc574bcba45d82dfa0d66c88074d762e531001780c4f61a1e",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unibl-etf",
+   "naziv": "Elektrotehnički fakultet",
+   "url": "https://etf.unibl.org/images/akta/pravilnici/Pravilnik-o-zavrsnim-radovima-drugog-ciklusa-etf.pdf",
+   "naslov": "",
+   "sha256": "182a5742ecc1eabbf00048ce517025a4d77d7108969f2341ce2d3c0e83fb8f68",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unibl-etf",
+   "naziv": "Elektrotehnički fakultet",
+   "url": "https://etf.unibl.org/images/akta/pravilnici/Pravilnik-o-sadrzajuizgledu-i-digitalnom-repozitorijumu-doktorskih-disertacija.pdf",
+   "naslov": "",
+   "sha256": "4f61204c5ffd8bda85b7bd0bc407d6d03538fbce79e7d51682a22bd4b1032919",
+   "sken": true,
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Докторска дисертација се пише у фонту Times New Roman",
+     "mjesto": "stranica 4"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-unibl-etf",
+   "naziv": "Elektrotehnički fakultet",
+   "url": "https://etf.unibl.org/attachments/article/620/OBRAZAC-PRIJAVA%20ODBRANE%20MAGISTARSKOG%20RADA%20II%20CIKLUSA.doc",
+   "naslov": "",
+   "sha256": "35955084d8dfbce61de54a1b6acf18c4d3b46127262835cd5b814eb551b14fc2",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unibl-fbn",
+   "naziv": "Fakultet bezbjednosnih nauka",
+   "url": "https://fbn.unibl.org/wp-content/uploads/2023/06/prilozi-pravilniku.doc",
+   "naslov": "Прилози: Правилник о пријави и изради завршног рада на другом циклусу студија (word)",
+   "sha256": "2ade814edaed1e38cdc89b3c3a4692d30db43bb866014a1b3a93f8761e6884d5",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unibl-ff",
+   "naziv": "Filozofski fakultet",
+   "url": "https://ff.unibl.org/wp-content/uploads/2026/01/pravilnik-o-prijavi-i-izradi-master-rada.pdf",
+   "naslov": "ПРАВИЛНИК о пријави, изради и одбрани завршног (мастер) рада на другом циклусу студија на Филозофском факултету Универзитета у Бањој Луци",
+   "sha256": "92750d8890c2e320cdb60753302603d779f4c94f9ecc4651c82a3fd53ea956c5",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unibl-ffvs",
+   "naziv": "Fakultet fizičkog vaspitanja i sporta",
+   "url": "https://ffvs.unibl.org/_files/ugd/93ef34_1e51ed57c145487584a93c19c13bd61e.pdf",
+   "naslov": "Pravilnik o master radu",
+   "sha256": "548d1c92be222cdae0530a6224ba34d586b1179bc556e4c55b1eb27f0beb7553",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unibl-flf",
+   "naziv": "Filološki fakultet",
+   "url": "https://flf.unibl.org/images/Pravilnici%20-%20Poslovnici/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA_%D0%B4%D0%B8%D0%BF%D0%BB%D0%BE%D0%BC%D1%81%D0%BA%D0%B8-1.pdf",
+   "naslov": "Правила студирања на I циклусу студија Филолошког факултета Универзитета у Бањој Луци",
+   "sha256": "d7a6c508fa509e18b81ce00cf19b8fc612e3399edcba2cc05330e022da42d7ea",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Препоручује се да обим рада износи најмање 30 страница текста формата А4, писаног фонтом Times New Roman",
+     "mjesto": "stranica 2"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Рад се пише словима величине 12",
+     "mjesto": "stranica 3"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Рад се пише словима величине 12 pt, проредом 1,5",
+     "mjesto": "stranica 3"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-unibl-fpn",
+   "naziv": "Fakultet političkih nauka",
+   "url": "https://fpn.unibl.org/wp-content/uploads/2026/10/%D1%83%D0%BF%D1%83%D1%82%D1%81%D1%82%D0%B2%D0%BE-%D0%B7%D0%B0-%D1%83%D0%BF%D0%B8%D1%81-2026-2027-1.pdf",
+   "naslov": "Упутство за упис на прву годину другог циклуса (мастер) студија Факултета политичких наука у школској 2026/27. години - Факултет политичких наука",
+   "sha256": "63101d9f01c399ed2a7dbb47f52cfd01a662d5198a7e1206a7b6a9d80df1bd3f",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unibl-fpn",
+   "naziv": "Fakultet političkih nauka",
+   "url": "https://fpn.unibl.org/wp-content/uploads/2023/01/pravilnik-o-prijavi-i-izradi-master-rada-fpn-2018.pdf",
+   "naslov": "Pravilnik o prijavi i izradi master rada FPN 2018",
+   "sha256": "b8224f5aba12381fc0a43c1078b34644bc73520fc5b7b8dc799dde472f5db54c",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unibl-med",
+   "naziv": "Medicinski fakultet",
+   "url": "https://med.unibl.org/wp-content/uploads/2021/03/UPUTSTVO-ZA-PISANJE-DIPLOMSKOG-RADA.docx",
+   "naslov": "Упутство за писање семинарског и дипломског рада",
+   "sha256": "37730c7fb8282ed9395953ce1510aa58cb0cf8a66cf51832eb87b064f0ccf0ae",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Radi postizanja veće preglednosti rada preporučuje se upotreba slova tipa \"Times New Roman",
+     "mjesto": "odlomak 53",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Radi postizanja veće preglednosti rada preporučuje se upotreba slova tipa \"Times New Roman\" veličine 12",
+     "mjesto": "odlomak 53",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Prored u tekstu rada treba da bude 1,5",
+     "mjesto": "odlomak 52"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-unibl-med",
+   "naziv": "Medicinski fakultet",
+   "url": "https://med.unibl.org/wp-content/uploads/2020/10/pravilnik_o_diplomskim_RADU.pdf",
+   "naslov": "Правилник о дипломским раду",
+   "sha256": "be02c7ff731e2b4b61f79fcb58afd4ba8bc5bef634fc3046c0ec9582efc8e3d5",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unibl-med",
+   "naziv": "Medicinski fakultet",
+   "url": "https://med.unibl.org/wp-content/uploads/2023/05/Pravilnik-o-radu-Specijalistickog-centra-Dentalna-klinika.pdf",
+   "naslov": "Правилник о раду Специјалистичког центра Дентална клиника",
+   "sha256": "f2194ebc91fdc37973de6fdacc30bc3035db0862d87984f17454cf3d7739638c",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unibl-med",
+   "naziv": "Medicinski fakultet",
+   "url": "https://med.unibl.org/wp-content/uploads/2023/05/Pravilnik-o-mjerilima-za-ostvarivanje-prava-na-isplatu-novcanih-naknada-u-Specijalistickom-centru-Dentalna-klinika.pdf",
+   "naslov": "Правилник о мјерилима за остваривање права на исплату новчаних накнада у Специјалистичком центру Дентална клиника",
+   "sha256": "1a1b5924cf2344f47676bd840fd21d73e104f78279191de05ef74ef9ef261d25",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unibl-pmf",
+   "naziv": "Prirodno-matematički fakultet",
+   "url": "https://pmf.unibl.org/wp-content/uploads/2024/01/uputstvo-dipl-1.pdf",
+   "naslov": "Упутство за израду завршног рада - 1.циклус",
+   "sha256": "b1d3126720002a27a3d8b5cbf3b2c7ba5e1214b0f980af703494a3fb4a4516c8",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unibl-pmf",
+   "naziv": "Prirodno-matematički fakultet",
+   "url": "https://pmf.unibl.org/wp-content/uploads/2024/01/Pravilnik-o-zavrsnom-radu-na-I-ciklusu-studija.pdf",
+   "naslov": "Правилник за израду завршног рада - 1. циклус",
+   "sha256": "a8a8abff3e2685f80b758f636fb8d76d886b0f3d6b3f9688fee5419ec65c5d07",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unibl-pmf",
+   "naziv": "Prirodno-matematički fakultet",
+   "url": "https://pmf.unibl.org/wp-content/uploads/2025/11/Izmjene-Pravilnika-diplomski-s.r.pdf",
+   "naslov": "Правилник о измјенама и допунама Правилника о завршном раду студената на I циклусу студија",
+   "sha256": "e6ca3ced9bddcfa3505d7bd83c15f7f384e15339e2d5ebe41c1206bffdba0fad",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unibl-pmf",
+   "naziv": "Prirodno-matematički fakultet",
+   "url": "https://pmf.unibl.org/wp-content/uploads/2024/01/Pravilnik-o-zavrsnom-radu-na-II-ciklusu-studija.pdf",
+   "naslov": "Правилник о изради завршног рада - 2. циклус",
+   "sha256": "b6c270a25edb58a1e0266e7c2aede8db5f228e9007bbad418f7c04d5b4a763f8",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unibl-pmf",
+   "naziv": "Prirodno-matematički fakultet",
+   "url": "https://pmf.unibl.org/wp-content/uploads/2026/09/prijava-teme-II-ciklus-Obrazac-za-prijavu-zavrsnog-rada-2.-ciklus.doc",
+   "naslov": "Образац за пријаву завршног рада 2. циклус",
+   "sha256": "f687a63a5ccc55cb6bdbb97a277125d5dcd1dfeab84447d13fae443cbba78ffc",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unibl-rf",
+   "naziv": "Rudarski fakultet",
+   "url": "https://www.rf.unibl.org/wp-content/uploads/2017/12/PRAVILNIK-O-ZAVRSNOM-RADU-I-i-II-kon.pdf",
+   "naslov": "ПРАВИЛНИК О ЗАВРШНОМ РАДУ 1 И 2 КОН.",
+   "sha256": "c82f7113fecb1cefd20a8d11c0e17a764c44929ee972a17ddac3a4e1377f7a17",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unibl-sf",
+   "naziv": "Šumarski fakultet",
+   "url": "https://sf.unibl.org/dokumenti/pravilnici/Prilog%204%20-%20Forma%20i%20sadraj%20zavrnog%20rada.pdf",
+   "naslov": "ПРЕУЗМИ",
+   "sha256": "845028263d0037600810e02d45fbe50fce985ae4206e6585862de2c81c3c61cf",
+   "pravila": {
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "које се пишу у Times New Roman 10 pts), sa 1,15 проредом, уз обострано поравнање и маргине: лијева 3,5 cm, десна, горња и доња 2,5 cm",
+     "mjesto": "stranica 1"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-unibl-sf",
+   "naziv": "Šumarski fakultet",
+   "url": "https://sf.unibl.org/dokumenti/pravilnici/Prilog%203%20-%20Forma%20i%20sadraj%20zavrnog%20rada%20-%20II%20ciklus.pdf",
+   "naslov": "ПРЕУЗМИ",
+   "sha256": "d70f6302ea657c3c1dd5650cb78286fc38c690654f8b4a9ff015aa759b39d07a",
+   "pravila": {
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "које се пишу у Times New Roman 10 pts), sa 1,15 проредом, уз обострано поравнање и маргине: лијева 3,5 cm, десна, горња и доња 2,5 cm",
+     "mjesto": "stranica 1"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-unibl-tf",
+   "naziv": "Tehnološki fakultet",
+   "url": "https://tf.unibl.org/wp-content/uploads/2020/06/UPUTSTVO-za-pisanje-zavrsnog-rada-TF_finalna-verzija.pdf",
+   "naslov": "УПУТСТВО ЗА ПИСАЊЕ ЗАВРШНОГ РАДА",
+   "sha256": "4ffeeee740a423f6a43656e0636142e37c189c7ecf7db3b8c4a19e3d026b15ae",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "Dalje za pisanje teksta podesite Normal stil, font Arial",
+     "mjesto": "stranica 5"
+    },
+    "velicina": {
+     "vrijednost": 10,
+     "citat": "Dalje za pisanje teksta podesite Normal stil, font Arial, veličine 10",
+     "mjesto": "stranica 5"
+    },
+    "prored": {
+     "vrijednost": 1.15,
+     "citat": "Tekst rada se piše u stilu Normal, font Arial, 10 pt, prored 1,15",
+     "mjesto": "stranica 2"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Format stranice je A4 (21 x 29,7 cm), a sve margine (gornju, donju, lijevu i desnu) je potrebno podesiti na 2.5 cm",
+     "mjesto": "stranica 2"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-univerzitet-u-banja-luci-sve",
+   "naziv": "Univerzitet u Banja Luci",
+   "url": "https://unibl.org/uploads/files/strane/pravilnici/2026/Pravilnik.doktorska.disertacija.pdf",
+   "naslov": "Правилник о садржају, изгледу и дигиталном репозиторијуму докторских дисертација/ докторских умјетничких радова на Универзитету у Бањој Луци",
+   "sha256": "5f24f7fb55e72ff2a2cebc42cfa9fcc0b27bbcafdcdc1bd05e23b30295a14377",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Докторска дисертација/докторски умјетнички рад се пише у фонту „Times New Roman",
+     "mjesto": "stranica 4"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-univerzitet-u-banja-luci-sve",
+   "naziv": "Univerzitet u Banja Luci",
+   "url": "https://unibl.org/uploads/files/strane/pravilnici/2026/26.1Pravilnik%20o%20izmjenama%20pravilnika%20o%20sadrzaju%20digitalnom%20repozitorijumu%20doktorskih%20disertacija.pdf",
+   "naslov": "Правилник о измјени Правилника о садржају, изгледу и дигиталном репозиторијуму докторских дисертација/докторских умјетничких радова на Универзитету у Бањој Луци",
+   "sha256": "2a27b43943e14532dfc06838235b2a88c947c490e1797c3a55a8c362614817ec",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-univerzitet-u-banja-luci-sve",
+   "naziv": "Univerzitet u Banja Luci",
+   "url": "https://unibl.org/uploads/files/strane/zakoni_i_interni_propisi/2017/Pravilnici/31.Pravilnik-repozitorijum-magistarski.pdf",
+   "naslov": "Правилник о садржају, изгледу и дигиталном репозиторијуму мастер/ магистарских радова на Универзитету у Бањој Луци",
+   "sha256": "940ee4d8bdaa3d1e00859d151aa9c2f8d3c67439bf6508cafc71b147c3eb356b",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Мастер/магистарски рад се пише у фонту Times New Roman",
+     "mjesto": "stranica 4"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-univerzitet-u-banja-luci-sve",
+   "naziv": "Univerzitet u Banja Luci",
+   "url": "https://unibl.org/uploads/files/strane/pravilnici/2026/27.1%20Pravilnik%20o%20izmjenama%20pravilnika%20o%20sadrzaju%20izgledu%20digitalnom%20repozitorijumu%20master%20magistarskih%20radova.pdf",
+   "naslov": "Правилник о измјени Правилника о садржају, изгледу и дигиталном репозиторијуму мастер/магистарских радова на Универзитету у Бањој Луци",
+   "sha256": "43b158c722f6900ef80ed917a424bb2e3093a5b50f063861252f926e0f46692b",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-ues-alutb",
+   "naziv": "Akademija likovnih umjetnosti Trebinje",
+   "url": "https://www.alutb.ues.rs.ba/wp-content/uploads/2021/02/Pravilnik-o-MASTER-Studiju.pdf",
+   "naslov": "Pravilnik o MASTER Studiju",
+   "sha256": "549661e950dc33a721a9db2cad0f4c7ec2cce3690142deaf0f192abd2cd74056",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-ues-alutb",
+   "naziv": "Akademija likovnih umjetnosti Trebinje",
+   "url": "https://wp.alutb.ues.rs.ba/wp-content/uploads/2021/02/Pravilnik-o-MASTER-Studiju.pdf",
+   "naslov": "ПРЕУЗМИ",
+   "sha256": null,
+   "zapreka": "mreža: ERR_TLS_CERT_ALTNAME_INVALID"
+  },
+  {
+   "id": "ba-ues-efb",
+   "naziv": "Ekonomski fakultet Brčko",
+   "url": "https://www.efb.ues.rs.ba/wp-content/uploads/2025/06/obrazac-prijava-zavrsnog-rada-prvi-ciklus.pdf",
+   "naslov": "obrazac &#8211; prijava zavrsnog rada &#8211; prvi ciklus",
+   "sha256": "313c7653186e399b5537a861d300df7577492c4af42f0b57ac2ab1467abf9c72",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-ues-efb",
+   "naziv": "Ekonomski fakultet Brčko",
+   "url": "https://www.efb.ues.rs.ba/wp-content/uploads/2024/09/Obrazac-prijave-zavrsnog-rada-prvi-ciklus-1.docx",
+   "naslov": "Obrazac prijave zavrsnog rada prvi ciklus",
+   "sha256": "cdd128faf179378083b21f63d48419f743e5a5726d8f5045b49c5c02bf5c89fc",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-ues-efb",
+   "naziv": "Ekonomski fakultet Brčko",
+   "url": "https://www.efb.ues.rs.ba/wp-content/uploads/2026/10/Obrazac-za-seminarski-rad-TiAB.docx",
+   "naslov": "ТЕОРИЈА И АНАЛИЗА БИЛАНСА - образац за семинарски рад",
+   "sha256": "561e54a2ac3d271069ca91f682b2bf386a266c70046f6b378cc4eed28870d494",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-ues-efb",
+   "naziv": "Ekonomski fakultet Brčko",
+   "url": "https://www.efb.ues.rs.ba/wp-content/uploads/2025/10/Obrazac-za-seminarski-rad-TiAB.docx",
+   "naslov": "ТЕОРИЈА И АНАЛИЗА БИЛАНСА - образац за семинарски рад",
+   "sha256": "a392ef53717ef36b1ec371cf0b2bac44a37ef250058c26751297f48cc5d58b5c",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-ues-ekofis",
+   "naziv": "Ekonomski fakultet Pale",
+   "url": "https://ekofis.ues.rs.ba/wp-content/uploads/2010/09/Pravilnik-o-nacinu-i-postupku-izrade-i-odbrane-zavrsnog-rada-I-i-II-ciklus-studija-2013.pdf",
+   "naslov": "Правилник-о-нацину-и-поступку-израде-и-одбране-заврсног-рада-И-и-ИИ-циклус-студија-2013",
+   "sha256": "18da3e463f691acb267ea918da3f4ad9987813c74111efe656f8973e72c6974f",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Формат текста: А4 , маргине све по 2 см, проред 1,5, фонд Times New Roman",
+     "mjesto": "stranica 5"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Формат текста: А4 , маргине све по 2 см, проред 1,5, фонд Times New Roman 12",
+     "mjesto": "stranica 5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Формат текста: А4 , маргине све по 2 см, проред 1,5",
+     "mjesto": "stranica 5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 2,
+      "desno": 2
+     },
+     "citat": "Формат текста А4, маргине све по 2 цм",
+     "mjesto": "stranica 2"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-ues-ekofis",
+   "naziv": "Ekonomski fakultet Pale",
+   "url": "https://ekofis.ues.rs.ba/images/dokumenti/Treci%20ciklus/Doktorska%20disertacija/Uputstvo-za-izradu-doktorske-disertacije.docx",
+   "naslov": "Упутство за израду докторске дисертације",
+   "sha256": "b7812ee4f6af0ee0e20628202f350e3c074cbd9a4608af2579090380d4e13490",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Book Antiqua",
+      "Cambria",
+      "Garamond",
+      "Times New Roman"
+     ],
+     "citat": "(фонт) којим се пише основни текст докторске дисертације треба да буде типа антиква (Times New Roman, Garamond, Cambria, Minion, Book Antiqua",
+     "mjesto": "odlomak 4"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Текст се исписује словима величине 12",
+     "mjesto": "odlomak 26"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Проред текста треба да буде подешен на 1,5",
+     "mjesto": "odlomak 4"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-ues-ekofis",
+   "naziv": "Ekonomski fakultet Pale",
+   "url": "https://www.ekofis.ues.rs.ba/images/dokumenti/Drugi%20ciklus/Korice.docx",
+   "naslov": "Изглед насловне стране по Правилнику члан 13. став 2.",
+   "sha256": "fde94080277b2bc6b434b9303211324d43ce804c959e37f70b9b9a9644e6f82d",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-ues-ff",
+   "naziv": "Filozofski fakultet",
+   "url": "https://ff.ues.rs.ba/wp-content/uploads/2017/09/Pravilnik-o-izmjeni-i-dopuni-Pravilnika-o-studiranju-na-doktorskim-studijama-1.pdf",
+   "naslov": "Pravilnik-o-izmjeni-i-dopuni-Pravilnika-o-studiranju-na-doktorskim-studijama",
+   "sha256": "598c55a8df5dffb7a2062140314bb2621a3c4812960843b97f6a46d91ef05cda",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-ues-ff",
+   "naziv": "Filozofski fakultet",
+   "url": "https://ff.ues.rs.ba/wp-content/uploads/2017/09/uis-pravilnik-o-studiranju-na-doktorskim-studijama-1-1.pdf",
+   "naslov": "uis-pravilnik-o-studiranju-na-doktorskim-studijama (1) (1)",
+   "sha256": "b557256972c63922575fea5fd1b52cb0f7bb0588c257bef6455f860761723304",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-ues-ff",
+   "naziv": "Filozofski fakultet",
+   "url": "https://ff.ues.rs.ba/wp-content/uploads/2017/09/pravilnik-o-studiranju-na-doktorskim-studijama-1.pdf",
+   "naslov": "pravilnik-o-studiranju-na-doktorskim-studijama-1",
+   "sha256": "4f73ae0a7132e27e3291f2ff1c8d2626f98195ed010feff12704807cd3ac0fa5",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-ues-ff",
+   "naziv": "Filozofski fakultet",
+   "url": "https://ff.ues.rs.ba/wp-content/uploads/2017/09/Prijava-teme.pdf",
+   "naslov": "Пријава теме докторске дисертације – Правилник о студирању на III циклусу студија на Универзитету у Источном Сарајеву 27. 12. 2019. године",
+   "sha256": "accdd0e0592b6c2945361b5fd4fc9cd630fa5955947658ac6ea912fb4e1dbad6",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-ues-ffvis",
+   "naziv": "Fakultet fizičkog vaspitanja i sporta",
+   "url": "https://ffvis.ues.rs.ba/docs/studijski_program/phd/pravilnici_i_dokumentacija_doktorske/prilog-5.-uputstvo-za-izradu-doktorske-disertacije.pdf",
+   "naslov": "07 Студијски план и програмprilog 5. uputstvo za izradu doktorske disertacije",
+   "sha256": "ab2da63f3089dccafc7eb6273fc12cde77db1ae7cb914d5693a2240def18c2de",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Book Antiqua",
+      "Cambria",
+      "Garamond",
+      "Times New Roman"
+     ],
+     "citat": "(фонт) којим се пише основни текст докторске дисертације треба да буде типа антиква (Times New Roman, Garamond, Cambria, Minion, Book Antiqua",
+     "mjesto": "stranica 1"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Текст се исписује словима величине 12",
+     "mjesto": "stranica 2"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Проред текста треба да буде подешен на 1,5",
+     "mjesto": "stranica 1"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-ues-fpm",
+   "naziv": "Fakultet za proizvodnju i menadžment",
+   "url": "https://fpm.ues.rs.ba/wp-content/uploads/2026/04/uputstvo-za-izradu-zavrsnog-rada-i-ciklus.pdf",
+   "naslov": "Uputstvo-za-izradu-zavrsnog-rada-I-ciklus",
+   "sha256": "ec0dcb937fe6ef55449be7d58bf895e10cd35a7ad02aa934657f2a6006ea0325",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Ради постизања веће прегледности рада препоручује се писање текста словаима типа Тимес Неw Rоман",
+     "mjesto": "stranica 3"
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": "слова за податке садржане у илустрацији треба прилагодити величини слова у тексту (11 или 12 pts",
+      "mjesto": "stranica 5"
+     },
+     {
+      "vrijednost": 11,
+      "citat": "Величина слова за податке садржане у илустрацији треба прилагодити величини слова у тексту (11",
+      "mjesto": "stranica 5"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ba-ues-fpm",
+   "naziv": "Fakultet za proizvodnju i menadžment",
+   "url": "https://fpm.ues.rs.ba/wp-content/uploads/2014/02/uputstvo-za-izradu-seminarskog-rada.doc",
+   "naslov": "Енергија и друштво - упутство за израду семинарског рада - Факултет за производњу и менаџмент Требиње",
+   "sha256": null,
+   "nestalo": true
+  },
+  {
+   "id": "ba-ues-fpm",
+   "naziv": "Fakultet za proizvodnju i menadžment",
+   "url": "https://fpm.ues.rs.ba/wp-content/uploads/2014/02/%D1%83%D0%BF%D1%83%D1%82%D1%81%D0%B2%D0%BE-%D0%B7%D0%B0-%D0%B8%D0%B7%D1%80%D0%B0%D0%B4%D1%83-%D1%81%D0%B5%D0%BC%D0%B8%D0%BD%D0%B0%D1%80%D1%81%D0%BA%D0%BE%D0%B3-%D1%80%D0%B0%D0%B4%D0%B0.doc",
+   "naslov": "Енергија и друштво - упутство за израду сем.рада - Факултет за производњу и менаџмент Требиње",
+   "sha256": null,
+   "nestalo": true
+  },
+  {
+   "id": "ba-ues-fpm",
+   "naziv": "Fakultet za proizvodnju i menadžment",
+   "url": "https://fpm.ues.rs.ba/wp-content/uploads/2014/02/%D1%83%D0%BF%D1%83%D1%82%D1%81%D1%82%D0%B2%D0%BE-%D0%B7%D0%B0-%D0%B8%D0%B7%D1%80%D0%B0%D0%B4%D1%83-%D1%81%D0%B5%D0%BC%D0%B8%D0%BD%D0%B0%D1%80%D1%81%D0%BA%D0%BE%D0%B3-%D1%80%D0%B0%D0%B4%D0%B0.doc",
+   "naslov": "Основи маркетинга - упутство за израду сем.рада - Факултет за производњу и менаџмент Требиње",
+   "sha256": null,
+   "nestalo": true
+  },
+  {
+   "id": "ba-ues-fpm",
+   "naziv": "Fakultet za proizvodnju i menadžment",
+   "url": "https://fpm.ues.rs.ba/wp-content/uploads/2024/05/Uputstvo-za-izradu-zavrsnog-rada-I-ciklus.pdf",
+   "naslov": "Упутство за израду Завршног рада на првом циклусу студија на Факултету за производњу и менаџмент Требиње Универзитета у Источном Сарајеву",
+   "sha256": null,
+   "nestalo": true
+  },
+  {
+   "id": "ba-ues-fpm",
+   "naziv": "Fakultet za proizvodnju i menadžment",
+   "url": "https://fpm.ues.rs.ba/wp-content/uploads/2014/02/%D1%83%D0%BF%D1%83%D1%82%D1%81%D1%82%D0%B2%D0%BE-%D0%B7%D0%B0-%D0%B8%D0%B7%D1%80%D0%B0%D0%B4%D1%83-%D1%81%D0%B5%D0%BC%D0%B8%D0%BD%D0%B0%D1%80%D1%81%D0%BA%D0%BE%D0%B3-%D1%80%D0%B0%D0%B4%D0%B02.doc",
+   "naslov": "Истраживање тржишта - упутство за израду сем. рада - Факултет за производњу и менаџмент Требиње",
+   "sha256": null,
+   "nestalo": true
+  },
+  {
+   "id": "ba-ues-fpm",
+   "naziv": "Fakultet za proizvodnju i menadžment",
+   "url": "https://fpm.ues.rs.ba/wp-content/uploads/2014/02/%D1%83%D0%BF%D1%83%D1%82%D1%81%D1%82%D0%B2%D0%BE-%D0%B7%D0%B0-%D0%B8%D0%B7%D1%80%D0%B0%D0%B4%D1%83-%D1%81%D0%B5%D0%BC%D0%B8%D0%BD%D0%B0%D1%80%D1%81%D0%BA%D0%BE%D0%B3-%D1%80%D0%B0%D0%B4%D0%B01.doc",
+   "naslov": "Управљање пројектима - упутство за израду сем.рада - Факултет за производњу и менаџмент Требиње",
+   "sha256": null,
+   "nestalo": true
+  },
+  {
+   "id": "ba-ues-maf",
+   "naziv": "Mašinski fakultet",
+   "url": "https://www.maf.ues.rs.ba/wp-content/uploads/2021/06/UPUTSTVA-ZA-PISANJE-RADA.pdf",
+   "naslov": "УПУТСТВА ЗА ПИСАЊЕ РАДА",
+   "sha256": "c751b75a1591d66d785628e3898131d836b796bcbdb32116476d5e8956532a86",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Times New Roman"
+     ],
+     "citat": "Koristiti font Times New Roman ili Arial",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Tekst rada pisati veličinom fonta 12",
+     "mjesto": "stranica 1"
+    },
+    "prored": {
+     "vrijednost": 1.15,
+     "citat": "Tekst rada pisati veličinom fonta 12 sa proredom 1,15",
+     "mjesto": "stranica 1"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Stranica je A4 formata sa marginama 2,5 cm na svakoj",
+     "mjesto": "stranica 1"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-ues-maf",
+   "naziv": "Mašinski fakultet",
+   "url": "https://www.maf.ues.rs.ba/wp-content/uploads/2021/06/UPUTSTVA-ZA-PISANJE-RADA-1.pdf",
+   "naslov": "УПУТСТВА ЗА ПИСАЊЕ РАДА",
+   "sha256": "4a2518c30a06c46008d1aa57cad352daa8f30c6d33f1d35fd240367eb39377fd",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Times New Roman"
+     ],
+     "citat": "Koristiti font Times New Roman ili Arial",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Tekst rada pisati veličinom fonta 12",
+     "mjesto": "stranica 1"
+    },
+    "prored": {
+     "vrijednost": 1.15,
+     "citat": "Tekst rada pisati veličinom fonta 12 sa proredom 1,15",
+     "mjesto": "stranica 1"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Stranica je A4 formata sa marginama 2,5 cm na svakoj",
+     "mjesto": "stranica 1"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-ues-maf",
+   "naziv": "Mašinski fakultet",
+   "url": "https://www.maf.ues.rs.ba/wp-content/uploads/2021/11/II-1.1-Obrazac-za-odobrenje-teme-Master-zavrsni-rad-3.docx",
+   "naslov": "II - 1.1 ОБРАЗАЦ ЗА ОДОБРЕЊЕ ТЕМЕ - Мастер завршни рад",
+   "sha256": "92538d02e243c4178ea5038f57e4916fd140679f5880384f2feab693755a935a",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-ues-maf",
+   "naziv": "Mašinski fakultet",
+   "url": "https://www.maf.ues.rs.ba/wp-content/uploads/2021/11/II-1.2-Obrazac-za-prijavu-zavrsnog-rada-Master-zavrsni-rad-1.docx",
+   "naslov": "II - 1.2 ОБРАЗАЦ ЗА ПРИЈАВУ ЗАВРШНОГ РАДА - Мастер завршни рад",
+   "sha256": "1491381efbc3757b68903929482af063de5e47366c4bbe36829ca95f7bb91855",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-ues-maf",
+   "naziv": "Mašinski fakultet",
+   "url": "https://www.maf.ues.rs.ba/wp-content/uploads/2021/11/II-3-Obrazac-za-termin-odbrane-Master-rad.docx",
+   "naslov": "II - 3. ОБРАЗАЦ ЗА ТЕРМИН ОДБРАНЕ - Мастер рад",
+   "sha256": "4281e79f694468bcd094b8216a77f8f6593353dba1c986f8c37b53799dbd536f",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-ues-mak",
+   "naziv": "Muzička akademija",
+   "url": "https://www.mak.ues.rs.ba/wp-content/uploads/2018/02/obrazac-zavrsni-rad.docx",
+   "naslov": "obrazac-zavrsni-rad | Muzička Akademija Univerziteta u Istočnom Sarajevu",
+   "sha256": "2dc846d0340ff392b474a7d3b05e4ce76e7790f9521241325d9322eb35b7858e",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-ues-mef",
+   "naziv": "Medicinski fakultet",
+   "url": "https://www.mef.ues.rs.ba/wp-content/uploads/2024/02/4.-DEF-Pravilnik-o-izradi-DIPL-ZAVRSNOG-rada-1.doc",
+   "naslov": "4. DEF! Pravilnik o izradi DIPL-ZAVRSNOG rada (1)",
+   "sha256": "91f4df10a04d6f23d49901852d56a498ac7ca78bc97684153c6e54b58b163e18",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-ues-mef",
+   "naziv": "Medicinski fakultet",
+   "url": "https://www.mef.ues.rs.ba/wp-content/uploads/2016/10/uis-medicinski-pravilnik-o-izradi-i-odbrani-diplomskog-rada.pdf",
+   "naslov": "Правилник о изради и одбрани дипломског рада",
+   "sha256": "d9820fa86d67cb3036bdfe6124f1a1eb0d64fcdd9da9d78d67791ab7dc2362cb",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Члан 15 Дипломски рад, писан фонтом Times New Roman",
+     "mjesto": "stranica 3"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "2.) Обавезан фонт је Times New Roman, величине 12",
+     "mjesto": "stranica 5",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-ues-mef",
+   "naziv": "Medicinski fakultet",
+   "url": "https://www.mef.ues.rs.ba/wp-content/uploads/2020/08/Uputstvo-za-izradu-doktorske-disertacije.docx",
+   "naslov": "Упутство за израду докторске дисертације",
+   "sha256": "b7812ee4f6af0ee0e20628202f350e3c074cbd9a4608af2579090380d4e13490",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Book Antiqua",
+      "Cambria",
+      "Garamond",
+      "Times New Roman"
+     ],
+     "citat": "(фонт) којим се пише основни текст докторске дисертације треба да буде типа антиква (Times New Roman, Garamond, Cambria, Minion, Book Antiqua",
+     "mjesto": "odlomak 4"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Текст се исписује словима величине 12",
+     "mjesto": "odlomak 26"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Проред текста треба да буде подешен на 1,5",
+     "mjesto": "odlomak 4"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-ues-mef",
+   "naziv": "Medicinski fakultet",
+   "url": "https://www.mef.ues.rs.ba/wp-content/uploads/2019/04/Uputstvo1_specijalistički-ispit-1.doc",
+   "naslov": "Uputstvo1_specijalistički-ispit (1)",
+   "sha256": "f12b11f745a839a7576af524c18e4568880ec1276ebc7ccf3709cda9218dd327",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-ues-mef",
+   "naziv": "Medicinski fakultet",
+   "url": "https://www.mef.ues.rs.ba/wp-content/uploads/2018/01/Uputstvo1_specijalistički-ispit.docx",
+   "naslov": "Uputstvo1_specijalistički ispit",
+   "sha256": "f1425da7fa189bb9c9797547cf89a9a95d16e40cda8e53043dc640df23d46945",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-ues-mef",
+   "naziv": "Medicinski fakultet",
+   "url": "https://www.mef.ues.rs.ba/wp-content/uploads/2020/05/Pravilnik-o-specijalistickom-centru-za-Stomatologiju-2020.pdf",
+   "naslov": "Правилник о специјалистичком центру за Стоматологију 2020",
+   "sha256": "7a83d99c4acee376a7415bfd1aab8279c07d35c09aa59f19535b3ff03f56e97a",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-ues-mef",
+   "naziv": "Medicinski fakultet",
+   "url": "https://www.mef.ues.rs.ba/wp-content/uploads/2016/10/uis-medicinski-pravilnik-o-magistarskim-studijama.pdf",
+   "naslov": "Правилник о магистарским студијама",
+   "sha256": "753469d73c77724c41f91b467a9809cf5f29b3f280d483a5c8b4e6f32071d244",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-ues-mef",
+   "naziv": "Medicinski fakultet",
+   "url": "https://www.mef.ues.rs.ba/wp-content/uploads/2018/01/Uputstvo2_specijalistički-staž.docx",
+   "naslov": "Uputstvo2_specijalistički staž",
+   "sha256": "0266d17d8ef92d4e11649954d23c90d461ec20c8a22fb98864b1f712197a02df",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-ues-pfb",
+   "naziv": "Pedagoški fakultet",
+   "url": "https://www.pfb.ues.rs.ba/StraniceFajlovi/4_10-uputstvo-za-pisanje-diplomskog-rada.pdf",
+   "naslov": "Упутство за писање дипломског рада",
+   "sha256": "000fc631fae5824ed43b2da0f5e24887d64370fe4076151147cdfb573edab471",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "ЗА ПИСАЊЕ ДИПЛОМСКОГ РАДА Дипломски рад се пише у програму Microsoft Office Word, фонт Times New Roman",
+     "mjesto": "stranica 1"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "ЗА ПИСАЊЕ ДИПЛОМСКОГ РАДА Дипломски рад се пише у програму Microsoft Office Word, фонт Times New Roman, величина слова 12",
+     "mjesto": "stranica 1"
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "рад се пише у програму Microsoft Office Word, фонт Times New Roman, величина слова 12 pt, проред 1,0",
+     "mjesto": "stranica 1"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-ues-pfb",
+   "naziv": "Pedagoški fakultet",
+   "url": "https://www.pfb.ues.rs.ba/StraniceFajlovi/3_11-uputstvo-za-pisanje-master-rada.pdf",
+   "naslov": "Упутство за писање мастер рада",
+   "sha256": "e6e4ed8ef7d2ae70c25e4bf2b597e8d8137eee25f8d51e0d4ba3d447965ff7d6",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "МАСТЕР НАУЧНОИСТРАЖИВАЧКОГ РАДА Мастер рад се пише у програму Microsoft Office Word, фонт Times New Roman",
+     "mjesto": "stranica 1"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "МАСТЕР НАУЧНОИСТРАЖИВАЧКОГ РАДА Мастер рад се пише у програму Microsoft Office Word, фонт Times New Roman, величина слова 12",
+     "mjesto": "stranica 1"
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "рад се пише у програму Microsoft Office Word, фонт Times New Roman, величина слова 12 pt, проред 1,0",
+     "mjesto": "stranica 1"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-ues-pfb",
+   "naziv": "Pedagoški fakultet",
+   "url": "https://www.pfb.ues.rs.ba/pdf/UPUTSTVO%20ZA%20UPIS.pdf",
+   "naslov": "Упутство за упис",
+   "sha256": "b362de89cfce72903eca5abb5c9f90d318020e03490e4ca2a77d9d6828e2863b",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-ues-pfb",
+   "naziv": "Pedagoški fakultet",
+   "url": "https://www.pfb.ues.rs.ba/StraniceFajlovi/3_1-omr-1-obrazac-za-prijavu-teme-master-rada.doc",
+   "naslov": "омр-1 Образац за пријаву теме мастер рада",
+   "sha256": "f4bb7e76a9a94ac64d7307b0603137d06b121a7dc884a5886624917f70b029ec",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-ues-pfb",
+   "naziv": "Pedagoški fakultet",
+   "url": "https://www.pfb.ues.rs.ba/PropisiFajlovi/9-pravilnik-o-pri%D1%98avi-izradi-i-odbrani-zavrsnog-rada.pdf",
+   "naslov": "ПРАВИЛНИК О ПРИЈАВИ, ИЗРАДИ И ОДБРАНИ ЗАВРШНОГ РАДА",
+   "sha256": "b13d625406154f16436a49d669bc0d7b1708a44cd54b526406a0455c180bc333",
+   "pravila": {
+    "prored": {
+     "vrijednost": 1,
+     "citat": "Оријентационо, обим рада треба да буде 20 до 40 куцаних страница једноструког проред",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-ues-tfzv",
+   "naziv": "Tehnološki fakultet",
+   "url": "https://www.tfzv.ues.rs.ba/wp-content/uploads/2018/04/Uputstvo-za-izradu-diplomskog-rada.doc",
+   "naslov": "Упутство за израду дипломског рада",
+   "sha256": "1798b4a068b7e62eb4b68ab0bee7f8d46b6d319330ac6f7492e08bad287d652f",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-ues-tfzv",
+   "naziv": "Tehnološki fakultet",
+   "url": "https://www.tfzv.ues.rs.ba/wp-content/uploads/2018/04/Uputstvo-za-izradu-magistarskog-rada-821_2005.doc",
+   "naslov": "Упутство за израду магистарског рада 821_2005",
+   "sha256": "daf42166dc88b9c8ea37b1cc91b17ad40a4b3398e87810aea60e6d6de35741e5",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-ues-tfzv",
+   "naziv": "Tehnološki fakultet",
+   "url": "https://www.tfzv.ues.rs.ba/wp-content/uploads/2018/04/Uputstvo-za-izradu-master-rada.doc",
+   "naslov": "Упутство за израду мастер рада",
+   "sha256": "3f62deec302dd702a7644bb5429b3b424ce655a7764130dccb0f97924a46f473",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-ues-tfzv",
+   "naziv": "Tehnološki fakultet",
+   "url": "https://www.tfzv.ues.rs.ba/wp-content/uploads/2020/01/Prilog-5.-Uputstvo-za-izradu-doktorske-disertacije.docx",
+   "naslov": "Прилог 5 – Упутство за израду докторске дисертације",
+   "sha256": "c91d3b3cd815c8b249cb96371ed0033530356bec757d6ea736cc08a0412fdf78",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Book Antiqua",
+      "Cambria",
+      "Garamond",
+      "Times New Roman"
+     ],
+     "citat": "(фонт) којим се пише основни текст докторске дисертације треба да буде типа антиква (Times New Roman, Garamond, Cambria, Minion, Book Antiqua",
+     "mjesto": "odlomak 4"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Текст се исписује словима величине 12",
+     "mjesto": "odlomak 26"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Проред текста треба да буде подешен на 1,5",
+     "mjesto": "odlomak 4"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-ues-tfzv",
+   "naziv": "Tehnološki fakultet",
+   "url": "https://www.tfzv.ues.rs.ba/wp-content/uploads/2018/04/Prijava-diplomskog-ispita-obrazac.doc",
+   "naslov": "Пријава дипломског испита – образац",
+   "sha256": "e83b769aa21f8a66cd7239fca85974f525944141f89d9ddbcccefcee2629ca3c",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-ues-tfzv",
+   "naziv": "Tehnološki fakultet",
+   "url": "https://www.tfzv.ues.rs.ba/wp-content/uploads/2018/04/Uputstvo-za-izradu-doktorskog-rada.doc",
+   "naslov": "Uputstvo za izradu doktorskog rada",
+   "sha256": "beb52279995f93109fcaf966e4e5bbd72a597a3311cfa6c1428910cc1fb56a4f",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-untz-ff",
+   "naziv": "Filozofski fakultet",
+   "url": "https://ff.untz.ba/wp-content/uploads/2025/11/PRAVILNIK-o-formiranju-repozitorija-doktorskih-disertacija.pdf",
+   "naslov": "PRAVILNIK o formiranju repozitorija doktorskih disertacija",
+   "sha256": "93cf308bcb8d9a07237b16e74867b30a7be7e11115e9715f225785377c1d2c91",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-untz-ff",
+   "naziv": "Filozofski fakultet",
+   "url": "https://ff.untz.ba/wp-content/uploads/2025/11/PRAVILNIK-NOVI_o_zavrsnom_magistarskom_radu_na_II_ciklusu_studija_na_UnTz_18_06_2025.pdf",
+   "naslov": "PRAVILNIK (NOVI)_o_zavrsnom_magistarskom_radu_na_II_ciklusu_studija_na_UnTz_18_06_2025",
+   "sha256": "d22a82aa0a0e0111a672b222a23e145215f415b63e9240c5b03f6b2f6315f1c2",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-untz-tf",
+   "naziv": "Tehnološki fakultet",
+   "url": "https://tf.untz.ba/wp-content/uploads/2025/12/PRAVILNIK_o_zavrsnom_magistarskom_radu_na_II_ciklusu_studija_na_UnTz_18_06_2025.pdf",
+   "naslov": "PRAVILNIK_o_zavrsnom_magistarskom_radu_na_II_ciklusu_studija_na_UnTz_18_06_2025",
+   "sha256": "d22a82aa0a0e0111a672b222a23e145215f415b63e9240c5b03f6b2f6315f1c2",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-untz-tf",
+   "naziv": "Tehnološki fakultet",
+   "url": "https://tf.untz.ba/wp-content/uploads/2025/12/PRAVILNIK-o-formiranju-repozitorija-doktorskih-disertacija.pdf",
+   "naslov": "PRAVILNIK o formiranju repozitorija doktorskih disertacija",
+   "sha256": "93cf308bcb8d9a07237b16e74867b30a7be7e11115e9715f225785377c1d2c91",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-untz-rektorat",
+   "naziv": "Pravilnici Univerziteta",
+   "url": "https://untz.ba/wp-content/uploads/2026/06/PRAVILNIK_o_izmjenama_i_dopunama_Pravilnika_o_zavrsnom_radu_na_I_i_integriranom_I_i_II_ciklusu_studija_UnTz_03_06_2026.pdf",
+   "naslov": "PRAVILNIK izmjenama i dopunama Pravilnika o završnom radu na prvom i integriranom prvom i drugom ciklusu studija Univerziteta u Tuzli",
+   "sha256": "333769830a9b58daa176473847e064ddb6aecaf84971d32a512900ba18212505",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-untz-rektorat",
+   "naziv": "Pravilnici Univerziteta",
+   "url": "https://untz.ba/wp-content/uploads/2026/03/PRAVILNIK_o_izmjeni_Pravilnika_o_zavrsnom_magistarskom_radu_na_drugom_ciklusu_studija_na_UnTz_11_03_2026.pdf",
+   "naslov": "PRAVILNIK o izmjeni Pravilnika o završnom magistarskom radu na drugom ciklusu studija na Univerzitetu u Tuzli",
+   "sha256": "721dee6f3ef5d8f6cf442f6b7e7bd87f7e31227f54bbe1628aeb09dbc6695159",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-untz-rektorat",
+   "naziv": "Pravilnici Univerziteta",
+   "url": "https://untz.ba/wp-content/uploads/2025/11/PRAVILNIK_o_izmjenama_i_dopunama_Pravilnika_o_zavrsnom_magistarskom_radu_na_II_ciklusu_studija_na_UnTz_05_11_2025.pdf",
+   "naslov": "PRAVILNIK o izmjenama i dopunama Pravilnika o završnom magistarskom radu na drugom ciklusu studija na Univerzitetu u Tuzli",
+   "sha256": "7a25a38319e690f90625d00108c8f0b83aeb75b2a7b8a40100fe8a53f5b17ebf",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-untz-rektorat",
+   "naziv": "Pravilnici Univerziteta",
+   "url": "https://untz.ba/wp-content/uploads/2025/09/PRAVILNIK_o_zavrsnom_radu_na_I_i_integriranom_I_i_II_ciklusu_studija_UnTz_10_09_2025.pdf",
+   "naslov": "PRAVILNIK o završnom radu na prvom i integriranom prvom i drugom ciklusu studija Univerziteta u Tuzli",
+   "sha256": "dbb4902051b1206f6cd070f7bbd1683f473fce54627d17ee28b7f9683491b2e2",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-untz-rektorat",
+   "naziv": "Pravilnici Univerziteta",
+   "url": "https://untz.ba/wp-content/uploads/2025/06/PRAVILNIK_o_zavrsnom_magistarskom_radu_na_II_ciklusu_studija_na_UnTz_18_06_2025.pdf",
+   "naslov": "PRAVILNIK o završnom magistarskom radu na drugom ciklusu studija na Univerzitetu u Tuzli",
+   "sha256": "d22a82aa0a0e0111a672b222a23e145215f415b63e9240c5b03f6b2f6315f1c2",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-untz-rektorat",
+   "naziv": "Pravilnici Univerziteta",
+   "url": "https://untz.ba/wp-content/uploads/2026/11/PRAVILNIK_o_dopuni_Pravilnika_o_trecem_ciklusu_doktorskom_studiju_na_UnTz_peti_precisceni_tekst_04_11_2026.pdf",
+   "naslov": "PRAVILNIK o dopuni Pravilnika o trećem ciklusu &#8211; doktorskom studiju na Univerzitetu u Tuzli (Peti prečišćeni tekst)",
+   "sha256": "7a3d9bcd7704108d881bb23b5a59215bc9ff312f59d02cef4ce178de3a2ad8b8",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-untz-rektorat",
+   "naziv": "Pravilnici Univerziteta",
+   "url": "https://untz.ba/wp-content/uploads/2026/04/PRAVILNIK_o_izmjenama_i_dopunama_Pravilnika_o_trecem_ciklusu_doktorskom_studiju_na_UnTz_peti_precisceni_tekst_22_04_2026.pdf",
+   "naslov": "PRAVILNIK o izmjenama i dopunama Pravilnika o trećem ciklusu – doktorskom studiju na Univerzitetu u Tuzli (Peti prečišćeni tekst)",
+   "sha256": "dab1c5317350e3a7fb5e67f4f259cbcae26c666d0b097d8a4a685c5ad9594b34",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-untz-rektorat",
+   "naziv": "Pravilnici Univerziteta",
+   "url": "https://untz.ba/wp-content/uploads/2026/01/PRAVILNIK_o_zajednickom_doktorskom_studiju_na_UnTz_Drugi_precisceni_tekst_21_01_2026.pdf",
+   "naslov": "PRAVILNIK o zajedničkom doktorskom studiju na Univerzitetu u Tuzli (Drugi prečišćeni tekst)",
+   "sha256": "44bc83bb576c092779009631a093b38eceba46949e9ff0e25c7df7f816325234",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-untz-rektorat",
+   "naziv": "Pravilnici Univerziteta",
+   "url": "https://untz.ba/wp-content/uploads/2026/01/PRAVILNIK_o_izmjenama_i_dopunama_Pravilnika_o_zajednickom_doktorskom_studiju_na_UnTz_Precisceni_tekst_21_01_2026.pdf",
+   "naslov": "PRAVILNIK o izmjenama i dopunama Pravilnika o zajedničkom doktorskom studiju na Univerzitetu u Tuzli (Prečišćeni tekst)",
+   "sha256": "d3324389d5dc869746d93bdc8869226bc4c4acb68f44bbafa6e326536ebe5f7d",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-untz-rektorat",
+   "naziv": "Pravilnici Univerziteta",
+   "url": "https://untz.ba/wp-content/uploads/2025/11/PRAVILNIK_o_izmjenama_i_dopunama_Pravilnika_o_trecem_ciklusu_doktorskom_studiju_na_UnTz_peti_precisceni_tekst_05_11_2025.pdf",
+   "naslov": "PRAVILNIK o izmjenama i dopunama Pravilnika o trećem ciklusu – doktorskom studiju na Univerzitetu u Tuzli (Peti prečišćeni tekst)",
+   "sha256": "7fd075d44ef64c3f15ab346409ed0e0387da43c0e5c7794a4eba6c95e8e3259e",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-untz-rektorat",
+   "naziv": "Pravilnici Univerziteta",
+   "url": "https://untz.ba/wp-content/uploads/2024/02/PRAVILNIK_o_izmjenama_i_dopunama_Pravilnika_o_trecem_ciklusu_doktorskom_studiju_na_UnTz_cetvrti_precisceni_tekst_07_02_2024.pdf",
+   "naslov": "PRAVILNIK o izmjenama i dopunama Pravilnika o trećem ciklusu – doktorskom studiju na Univerzitetu u Tuzli (Četvrti prečišćeni tekst)",
+   "sha256": "650397c9948e87df2bc87cc7c6ddaebdcda9f03213eb36b146ed7d80a58d5e31",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-untz-rektorat",
+   "naziv": "Pravilnici Univerziteta",
+   "url": "https://untz.ba/wp-content/uploads/2023/11/PRAVILNIK_o_izmjenama_Pravilnika_o_prihodima_i_rashodima_treceg_ciklusa_studija_doktorski_studij_na_fakultetima_Akademiji_UnTz_22_11_2023.pdf",
+   "naslov": "PRAVILNIK o izmjenama Pravilnika o prihodima i rashodima trećeg ciklusa studija &#8211; doktorski studij na fakultetima/Akademiji Univerziteta u Tuzli",
+   "sha256": "c9d702c5fb2b096f40ef4a9c1b5733c49536fddf5c9c6b29b0c131cd7751ab28",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unze-ff",
+   "naziv": "Filozofski fakultet",
+   "url": "https://ff.unze.ba/wp-content/uploads/2016/12/upute-za-pisanje-seminarskih-i-diplomskih-radova.pdf",
+   "naslov": "Upute za izradu seminarskih radova - Filozofski fakultet Univerziteta u Zenici",
+   "sha256": "adf2ca06244c15797ce0bf3ae9aab8fa62c534eb913948d6cca7011f75cd5b0b",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Die Schriftart sollte Times New Roman",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Die Schriftart sollte Times New Roman, Schriftgröße 12",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-unze-ef",
+   "naziv": "Ekonomski fakultet",
+   "url": "https://ef.unze.ba/wp-content/uploads/2025/01/Pravilnik-o-repozitorijima-doktorskih-i-magistarskih-radova-Univerziteta-u-Zenici.pdf",
+   "naslov": "Pravilnik o repozitorijima doktorskih i magistarskih radova Univerziteta u Zenici",
+   "sha256": "a1212b6bf0bb0354e5edfdc14fb2823f4d18eada3c61b0b4f57666a3399d3ff3",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unze-prf",
+   "naziv": "Pravni fakultet",
+   "url": "https://prf.unze.ba/Docs/uputstvo%20za%20izradu%20seminarskih%20radova.pdf",
+   "naslov": "Uputstvo za izradu seminarskih radova",
+   "sha256": "87ef4e5271d0496ed31553d9ca992a2b5fd4a5d31afe71a587a160f861dd542e",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "kako je navedeno u primjeru (font 14, Times New Roman), a ostali tekst u fontu 12, takođe Times New Roman",
+     "mjesto": "stranica 7"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "u primjeru (font 14, Times New Roman), a ostali tekst u fontu 12, takođe Times New Roman, prored je 1,5",
+     "mjesto": "stranica 7"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-unze-prf",
+   "naziv": "Pravni fakultet",
+   "url": "https://www.prf.unze.ba/wp-content/uploads/2026/02/2_A_Procedura-za-prijavu-odobrenje-izradu-i-odbranu-magistarskog-rada.pdf",
+   "naslov": "2_A_Procedura za prijavu, odobrenje, izradu i odbranu magistarskog rada",
+   "sha256": "586b9d49d4c921dcac2b51936feacc8ac1a318bcb418599d8b6b3b903552eda0",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unze-prf",
+   "naziv": "Pravni fakultet",
+   "url": "https://www.prf.unze.ba/wp-content/uploads/2026/02/2_B_Procedura-za-prijavu-odobrenje-izradu-i-odbranu-magistarskog-rada.pdf",
+   "naslov": "2_B_Procedura za prijavu, odobrenje, izradu i odbranu magistarskog rada",
+   "sha256": "66359e1325ef03cb607e464b1de04561fa02dd02be3b666a1e818050d237f0ae",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unze-prf",
+   "naziv": "Pravni fakultet",
+   "url": "https://www.prf.unze.ba/wp-content/uploads/2026/02/3_C_Procedura-za-prijavu-odobrenje-izradu-i-odbranu-doktorskog-rada.pdf",
+   "naslov": "3_C_Procedura za prijavu, odobrenje, izradu i odbranu doktorskog rada",
+   "sha256": "d0af208b1e3a7105e9f1f1fc469c8ea445f1d30161b180f60d1fd40edeeb477c",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unze-ipf",
+   "naziv": "Islamski pedagoški fakultet",
+   "url": "https://www.ipf.unze.ba/wp-content/uploads/2023/04/Pravilnik-o-tehnickim-karakteristikama-diplomskog-magistarskog-i-doktorskog-rada-Univerziteta-u-Zenici.pdf",
+   "naslov": "Pravilnik o tehnickim karakteristikama diplomskog, magistarskog i doktorskog rada Univerziteta u Zenici",
+   "sha256": "496dc460c90809861cf9015d9583610fc498f3d038e121f20d9913324ec8faa1",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "(Font) (1) Rad se štampa fontom Times New Roman",
+     "mjesto": "stranica 3"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "iz kojeg je pisan rad – navodi se u diplomskim radovima – malim štampanim slovima, veličine fonta (Font size) 12",
+     "mjesto": "stranica 4"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "(Font) (1) Rad se štampa fontom Times New Roman, veličina (Font size) 12, bez bolda, prored (Line spacing) 1,5",
+     "mjesto": "stranica 3"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "(2) Margine rada iznose po 25 mm s lijeve i desne strane (lijeva i desna margina), te po 25 mm prema gore i prema dolje (gornja i donja",
+     "mjesto": "stranica 3"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-unze-ipf",
+   "naziv": "Islamski pedagoški fakultet",
+   "url": "https://www.ipf.unze.ba/wp-content/uploads/2017/10/Pravilnik-o-tehnickim-karakteristikama-diplomskog-magistarskog-i-doktorskog-rada-Univerziteta-u-Zenici.pdf",
+   "naslov": "Pravilnik o tehnickim karakteristikama diplomskog, magistarskog i doktorskog rada Univerziteta u Zenici",
+   "sha256": "72375bed5ec12003086be10fa095d8da773d4ae0f76db8a529197748b460e9ab",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "(Font) (1) Rad se štampa fontom Times New Roman",
+     "mjesto": "stranica 3"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "iz kojeg je pisan rad – navodi se u diplomskim radovima – malim štampanim slovima, veličine fonta (Font size) 12",
+     "mjesto": "stranica 4"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "(Font) (1) Rad se štampa fontom Times New Roman, veličina (Font size) 12, bez bolda, prored (Line spacing) 1,5",
+     "mjesto": "stranica 3"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "(2) Margine rada iznose po 25 mm s lijeve i desne strane (lijeva i desna margina), te po 25 mm prema gore i prema dolje (gornja i donja",
+     "mjesto": "stranica 3"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-unze-ipf",
+   "naziv": "Islamski pedagoški fakultet",
+   "url": "https://www.ipf.unze.ba/wp-content/uploads/2017/10/Pravilnik-o-repozitorijama-doktorskih-i-magistarskih-radova-Univerziteta-u-Zenici.pdf",
+   "naslov": "Pravilnik o repozitorijama doktorskih i magistarskih radova Univerziteta u Zenici",
+   "sha256": "5d9d5d2a4bb73e2f3342d69a69473d353368364703276c1c8b95187c9032961f",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unze-ipf",
+   "naziv": "Islamski pedagoški fakultet",
+   "url": "https://www.ipf.unze.ba/wp-content/uploads/2024/03/11_B_Procedura-za-izradu-diplomskog-rada_izmjena-14_06_2016.pdf",
+   "naslov": "11_B_Procedura za izradu diplomskog rada_izmjena 14_06_2016",
+   "sha256": "f3a4e7f7e7b020d8c2c2d57beb8e8ae081a33ce20834e60cbe9572e3a08340ac",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unze-ipf",
+   "naziv": "Islamski pedagoški fakultet",
+   "url": "https://www.ipf.unze.ba/wp-content/uploads/2024/10/Pravilnik-o-organizovanju-dodiplomskog-magistarskog-i-doktorskog-studija-na-UNZE-25.09.2024.pdf",
+   "naslov": "Pravilnik o organizovanju dodiplomskog, magistarskog i doktorskog studija na UNZE &#8211; 25.09.2024.",
+   "sha256": "de369c1c55914a36eca4c268e97a47fd3189d1d22216a0fcfb3ac1779a93b368",
+   "sken": true,
+   "procitano": "prvih 40 stranica",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unze-ipf",
+   "naziv": "Islamski pedagoški fakultet",
+   "url": "https://www.ipf.unze.ba/wp-content/uploads/2024/03/Procedura-za-prijavu-odobrenje-izradu-i-odbranu-doktorskog-rada.pdf",
+   "naslov": "Procedura za prijavu, odobrenje, izradu i odbranu doktorskog rada",
+   "sha256": "0cbe1d8cd26dbabd3641a2b37833b98b03481296fc68d36d697a150b647636b0",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unze-ipf",
+   "naziv": "Islamski pedagoški fakultet",
+   "url": "https://www.ipf.unze.ba/wp-content/uploads/2019/03/PROCEDURA-PRIJAVE-PROJEKTA-DOKTORSKE-DISERTACIJE.doc",
+   "naslov": "Procedura prijave projekta doktorske disertacije",
+   "sha256": "8c9f8d758e9c4db0a0ace74868b3ef2fef4a8bf5cbb8e039f09ce75ad7c6234d",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unze-rektorat",
+   "naziv": "Pravilnici Univerziteta",
+   "url": "https://unze.ba/wp-content/uploads/2023/07/Pravilnik-o-repozitorijima-doktorskih-i-magistarskih-radova-UNZE-juli-2015.pdf",
+   "naslov": "Pravilnik o repozitorijima doktorskih i magistarskih radova UNZE &#8211; juli 2015",
+   "sha256": "a1212b6bf0bb0354e5edfdc14fb2823f4d18eada3c61b0b4f57666a3399d3ff3",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unze-rektorat",
+   "naziv": "Pravilnici Univerziteta",
+   "url": "https://unze.ba/wp-content/uploads/2020/05/Pravilnik-o-dopuni-Pravilnika-o-tehničkim-karakteristikama-izrade-diplomskog-magistarskog-i-doktorskog-rada-na-Univerzitetu-u-Zenici.pdf",
+   "naslov": "Pravilnik o dopuni Pravilnika o tehničkim karakteristikama izrade diplomskog, magistarskog i doktorskog rada na Univerzitetu u Zenici",
+   "sha256": "770181295420c4c9c7f067bc42c6273eef2ebe534f0f00f11f37dcaf7525a036",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unmo-ef",
+   "naziv": "Ekonomski fakultet",
+   "url": "https://ef.unmo.ba/Upload/Dokumenti/Uputstvo%20o%20izgledu%20i%20formi%20doktorske%20disertacije-4700102.docx",
+   "naslov": "",
+   "sha256": "7be54f49878942776306419d6ef353a912a8e7546426c7da1e494eccfa270034",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Oblik pisma (font) kojim se štampa doktorski rad treba da bude Times New Roman",
+     "mjesto": "odlomak 6"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Veličina pisma u tekstu doktorskog rada treba da bude 12",
+     "mjesto": "odlomak 6"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-unmo-gf",
+   "naziv": "Građevinski fakultet",
+   "url": "https://gf.unmo.ba/media/1739/osnovne-tehni%C4%8Dke-upute-za-izradu-diplomskog-rada.pdf",
+   "naslov": "Osnovne tehničke upute za izradu diplomskog rada Preuzmi - Veličina fajla: 229KB",
+   "sha256": "672e8007634718811372a631f36a7ebe55bbef1be401ad5cb2294ebc129fd3da",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": " Odabrati font Times New Roman",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": " Odabrati font Times New Roman, veličinu slova 12",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": " Odabrati font Times New Roman, veličinu slova 12 pts i prored 1.5",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-unmo-gf",
+   "naziv": "Građevinski fakultet",
+   "url": "https://gf.unmo.ba/media/1218/obrazac-za-prijavu-teme-diplomskog-rada-ii-ciklus-verzija-a.pdf",
+   "naslov": "Obrazac za prijavu teme diplomskog rada II ciklusa, verzija A Preuzmi - Veličina fajla: 91KB",
+   "sha256": "9eea05d9afbcc7c3b376d0372013ae072c6cac5c1fd88ba958565d4333d4e927",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unmo-gf",
+   "naziv": "Građevinski fakultet",
+   "url": "https://gf.unmo.ba/media/1219/obrazac-za-prijavu-teme-diplomskog-rada-ii-ciklus-verzija-b.pdf",
+   "naslov": "Obrazac za prijavu teme diplomskog rada II ciklusa, verzija B Preuzmi - Veličina fajla: 90KB",
+   "sha256": "11cf0ad53d4cc4c1c202d7af698eaa7a0a66d3162bf2200ac58e68efd4453ac2",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unmo-mf",
+   "naziv": "Mašinski fakultet",
+   "url": "https://mf.unmo.ba/media/1227/uputstvo_za_pisanje_zavr%C5%A1nog_rada.pdf",
+   "naslov": "Uputstvo za pisanje završnog rada Preuzimanje - Veličina datoteke: 837KB",
+   "sha256": "45786049d4ea7b26e49b125e635c22513e0874ad2ebbcfe966ca798161b58be2",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Odabrati veličinu slova 12 i prored 1.5, preporučuje se font Times New Roman",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Odabrati veličinu slova 12",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Odabrati veličinu slova 12 i prored 1.5",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-unmo-mf",
+   "naziv": "Mašinski fakultet",
+   "url": "https://mf.unmo.ba/media/2374/uputstvo_za_pisanje_diplomskog_rada.docx",
+   "naslov": "Uputstvo za izradu diplomskog rada Preuzimanje - Veličina datoteke: 299KB",
+   "sha256": "dc90178a53a90e5b8f46c805354f940206bb2a43f0b0951673f7af95f9a91494",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Odabrati veličinu slova 12 i prored 1.5, preporučuje se font Times New Roman",
+     "mjesto": "odlomak 52",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Odabrati veličinu slova 12",
+     "mjesto": "odlomak 52",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Odabrati veličinu slova 12 i prored 1.5",
+     "mjesto": "odlomak 52",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-unmo-mf",
+   "naziv": "Mašinski fakultet",
+   "url": "https://mf.unmo.ba/media/1995/procedura_za_prijavu_i_odbranu_diplomskog_rada_ii_ciklusa_za_studente.pdf",
+   "naslov": "Procedura za prijavu i odbranu diplomskog rada Preuzimanje - Veličina datoteke: 85KB",
+   "sha256": "119ff288784d63cb6e3afdcc2757bdf986433ef5bec9dea94c581fb58f2b2343",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unmo-nf",
+   "naziv": "Nastavnički fakultet",
+   "url": "https://nf.unmo.ba/media/fw3d2yhb/obrazac_prijave_teme_diplomskog_rada_na_ii_ciklusu.pdf",
+   "naslov": "Obrazac prijave teme diplomskog rada-II ciklus/diplomski studij Preuzimanje - veličina datoteke: 129KB",
+   "sha256": "c4a953f397ac7fd8aedb8630be29212e1a839877f9cd1d2cda5f04457ebd8847",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unmo-nf",
+   "naziv": "Nastavnički fakultet",
+   "url": "https://nf.unmo.ba/media/vstfnyz4/pravilnik_o_prijavi.pdf",
+   "naslov": "Pravilnik o prijavi, izradi i odbrani magistarskog rada",
+   "sha256": "d3d3659da9414bfad3f27f532b0e88f0755a796002e18e0f75356341fe3f77a3",
+   "pravila": {
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Uvezna margina je 3 cm, poravnanje obostrano, prored teksta 1,5",
+     "mjesto": "stranica 13"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-unvi-sve",
+   "naziv": "Sveučilište/Univerzitet \"Vitez\"",
+   "url": "https://unvi.edu.ba/pravila/Uputstva_2025_2026/Uputstvo_za_izradu_seminarskog_rada.pdf",
+   "naslov": "Vidi detaljnije",
+   "sha256": "5545533687bfc2875c4f3acd25bf7343bf2eb8904a224e7003a5ef290a4dd30c",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "terminologije, u obimu od 20 do 30 stranica, A4 formata, fontom veličine 12, pismom Times New Roman",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "uz korištenje naučne i stručne terminologije, u obimu od 20 do 30 stranica, A4 formata, fontom veličine 12",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "2.7.Prored i razmaci U glavnom tekstu koristi se prored 1,5",
+     "mjesto": "stranica 11"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 4,
+      "desno": 2.5
+     },
+     "citat": "2.5.Margine i format Rad se piše na papiru formata A4, s jasno definiranim marginama: lijeva margina iznosi 4 cm, a gornja, donja i desna 2,5 cm",
+     "mjesto": "stranica 11"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-unvi-sve",
+   "naziv": "Sveučilište/Univerzitet \"Vitez\"",
+   "url": "https://unvi.edu.ba/pravila/Uputstva_2025_2026/Uputstva_za_izradu_zavrsnog_rada.pdf",
+   "naslov": "Vidi detaljnije",
+   "sha256": "e68fa24f98f645cec40375201f0612e5e4c678046ea0788f5ea35245b7d5a80a",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "terminologije, u obimu od 40 do 60 stranica, A4 formata, fontom veličine 12, pismom Times New Roman",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "uz korištenje naučne i stručne terminologije, u obimu od 40 do 60 stranica, A4 formata, fontom veličine 12",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Prored i razmaci U glavnom tekstu koristi se prored 1,5",
+     "mjesto": "stranica 11"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 4,
+      "desno": 2.5
+     },
+     "citat": "Margine i format Rad se piše na papiru formata A4, s jasno definiranim marginama: lijeva margina iznosi 4 cm, a gornja, donja i desna 2,5 cm",
+     "mjesto": "stranica 11"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-unvi-sve",
+   "naziv": "Sveučilište/Univerzitet \"Vitez\"",
+   "url": "https://unvi.edu.ba/pravila/Uputstva_2025_2026/Uputstvo_za_izradu_magistarskog_rada.pdf",
+   "naslov": "Vidi detaljnije",
+   "sha256": "8adde03c008696d19730d43b5d6c5970eae0116559b2af4d1e9188b5666ef186",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Oblikovanje teksta Cijeli tekst rada piše se fontom Times New Roman",
+     "mjesto": "stranica 8"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Osnovni tekst piše se veličinom 12",
+     "mjesto": "stranica 8"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Prored i razmaci U glavnom tekstu koristi se prored 1,5",
+     "mjesto": "stranica 8"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 4,
+      "desno": 2.5
+     },
+     "citat": "Margine i format Rad se piše na papiru formata A4, s jasno definiranim marginama: lijeva margina iznosi 4 cm, a gornja, donja i desna 2,5 cm",
+     "mjesto": "stranica 8"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-unvi-sve",
+   "naziv": "Sveučilište/Univerzitet \"Vitez\"",
+   "url": "https://unvi.edu.ba/pravila/Uputstva_2025_2026/Uputstvo_za_izradu_dr.disertacije.pdf",
+   "naslov": "Vidi detaljnije",
+   "sha256": "084bf467830e3197ff205efd73db82b63831d8b0aa4369c9ed2761940ed47da1",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Oblikovanje teksta Cijeli tekst rada piše se fontom Times New Roman",
+     "mjesto": "stranica 9"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Osnovni tekst koristi veličinu fonta 12",
+     "mjesto": "stranica 9"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Prored i razmaci U glavnom tekstu primjenjuje se prored od 1,5",
+     "mjesto": "stranica 9"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 4,
+      "desno": 2.5
+     },
+     "citat": "Margine i format Rad se piše na papiru formata A4, uz jasno definirane margine: lijeva margina iznosi 4 cm, dok su gornja, donja i desna postavljene na 2,5 cm",
+     "mjesto": "stranica 9"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-unvi-sve",
+   "naziv": "Sveučilište/Univerzitet \"Vitez\"",
+   "url": "https://unvi.edu.ba/pravila/PRAVILNIK%20O%20RADU%20VIJECA%20ZA%20POSDIPLOMSKE%20I%20DOKTORSKE%20STUDIJE.pdf",
+   "naslov": "A19.Poslovnik o radu Vijeća za postdiplomske i doktorske studije – oktobar 2012",
+   "sha256": "ef7f5d8cf060c2e387c4027d93f1d5c1330116cbc57a0ac0fc412d520663c6be",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-sinergija-sve",
+   "naziv": "Univerzitet Sinergija",
+   "url": "https://sinergija.edu.ba/wp-content/uploads/2024/07/Pravilnik-o-polaganju-zavrsnog-rada-na-I-i-II-ciklusu-studija.pdf",
+   "naslov": "Pravilnik o polaganju završnog rada na I i II ciklusu studija",
+   "sha256": "91abbb466024e687081a607cd4ce5e48f06627aa2f9d75b9f0136be28754b101",
+   "sken": true,
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "TEHNIČKA STRUKTURA DIPLOMSKOC RADA Diplomski rad se piše fontom Times New Roman",
+     "mjesto": "stranica 6"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "TEHNIČKA STRUKTURA DIPLOMSKOC RADA Diplomski rad se piše fontom Times New Roman, veličina slova je 12",
+     "mjesto": "stranica 6"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-sinergija-sve",
+   "naziv": "Univerzitet Sinergija",
+   "url": "https://sinergija.edu.ba/wp-content/uploads/2021/11/Uputstvo-za-pisanje-master-rada.doc",
+   "naslov": "Uputstvo za pisanje master rada",
+   "sha256": "b24257469bf404fff1c99e9e6480efc2db91d55f0a845cfe900639768b94960c",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Vaš rad treba da bude formata A4 (290x217) i obavezno otkucan u fontu Times New Roman",
+     "mjesto": "odlomak 19"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Veličina slova je 12",
+     "mjesto": "odlomak 19",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-sinergija-sve",
+   "naziv": "Univerzitet Sinergija",
+   "url": "https://sinergija.edu.ba/wp-content/uploads/2026/10/PROCEDURA-DIPLOMSKOG-RADA.pdf",
+   "naslov": "PROCEDURA-DIPLOMSKOG-RADA",
+   "sha256": "23b6a50fab9e4dfbb69b51e998a6947fb29b846a4a5a74c237cb9ee7bfb2c176",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-sinergija-sve",
+   "naziv": "Univerzitet Sinergija",
+   "url": "https://sinergija.edu.ba/wp-content/uploads/2025/09/PROCEDURA-DIPLOMSKOG-RADA.pdf",
+   "naslov": "PROCEDURA-DIPLOMSKOG-RADA",
+   "sha256": "10dd7be3828c375caaa7d35414e97d036984005580617be77ad345008d10853f",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-sinergija-sve",
+   "naziv": "Univerzitet Sinergija",
+   "url": "https://sinergija.edu.ba/wp-content/uploads/2023/11/PROCEDURA-DIPLOMSKOG-RADA.pdf",
+   "naslov": "PROCEDURA-DIPLOMSKOG-RADA",
+   "sha256": "dcf99db7e78b1802ec1e7a8631f209acc6a91108d0143de243f1cc6e5639fb24",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-sinergija-sve",
+   "naziv": "Univerzitet Sinergija",
+   "url": "https://sinergija.edu.ba/wp-content/uploads/2022/08/PROCEDURA-DIPLOMSKOG-RADA.pdf",
+   "naslov": "PROCEDURA DIPLOMSKOG RADA",
+   "sha256": "733c7459e791f2d72800d6e6e6399814828c6105b68bf2ca86dfd58c513defbe",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-sinergija-sve",
+   "naziv": "Univerzitet Sinergija",
+   "url": "https://sinergija.edu.ba/wp-content/uploads/2026/12/Uputstvo-za-studente-na-master-akademskim-studijama-2026-2027.pdf",
+   "naslov": "Uputstvo za studente na master akademskim studijama 2026-2027",
+   "sha256": "8d7b183a74697521ed6d714e8056ef5967c1c0f6e1981d25d209cde1c925ab15",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-sinergija-sve",
+   "naziv": "Univerzitet Sinergija",
+   "url": "https://sinergija.edu.ba/wp-content/uploads/2025/11/Uputstvo-za-master-studije-ak-2025-26.pdf",
+   "naslov": "Uputstvo za master studije &#8211; ak 2025-26",
+   "sha256": "774d26d154725ff9acabdfe2c3eb780aa30cfcbfa8f752c33cfe6faaf259bd06",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-sinergija-sve",
+   "naziv": "Univerzitet Sinergija",
+   "url": "https://sinergija.edu.ba/wp-content/uploads/2025/09/UPUTSTVO-ZA-MASTER-STUDENTE-2024-25.pdf",
+   "naslov": "UPUTSTVO-ZA-MASTER-STUDENTE-2024-25",
+   "sha256": "4bcdd130096667eab5113f5286dfa06ca3ac4ed02003ea5c68ca3f46830e4600",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-sinergija-sve",
+   "naziv": "Univerzitet Sinergija",
+   "url": "https://sinergija.edu.ba/wp-content/uploads/2024/12/UPUTSTVO-ZA-MASTER-STUDENTE-2024-25.pdf",
+   "naslov": "UPUTSTVO ZA MASTER STUDENTE 2024-25",
+   "sha256": "7cb64d6e1513487d3e9ede34d399820e9a0a65cdbc16ccbd72d9a4018be54523",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-sinergija-sve",
+   "naziv": "Univerzitet Sinergija",
+   "url": "https://sinergija.edu.ba/wp-content/uploads/2023/12/UPUTSTVO-ZA-MASTER-STUDENTE-2023-24.pdf",
+   "naslov": "UPUTSTVO ZA MASTER STUDENTE 2023-24",
+   "sha256": "1012a610e8052b57f6cc3ab95c4f1383c6935283636025bcea5748a8d5c4da0f",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-sinergija-sve",
+   "naziv": "Univerzitet Sinergija",
+   "url": "https://sinergija.edu.ba/wp-content/uploads/2023/08/UPUTSTVO-ZA-MASTER-STUDENTE-2022-23.pdf",
+   "naslov": "UPUTSTVO-ZA-MASTER-STUDENTE-2022-23",
+   "sha256": "31b3a5a4d9600027c9e065ec8c21941537cada0de94fdafd13b8401c65277b5a",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-ubn-sve",
+   "naziv": "Univerzitet Bijeljina",
+   "url": "https://www.ubn.rs.ba/download/Uputstva/UPUTSTVO_ZA_IZRADU_SEMINARSKOG_RADA_NA_UNIVERZITETU_BIJELJINA.doc",
+   "naslov": "Word - uputstvo za seminarski rad - Latinica",
+   "sha256": "dfec3a38020dc77130eff27489d06509139a95c8f8e1ad94f3548efdd67098d7",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Veličina fonta (font size) 12-Times New Roman",
+     "mjesto": "odlomak 15",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Veličina fonta (font size) 12",
+     "mjesto": "odlomak 15",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "(font size) 12-Times New Roman, ravnanje teksta obostrano (Justify), a tekst pisati bez proreda (Line Spasing Single",
+     "mjesto": "odlomak 15"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 1.8,
+      "desno": 1.8
+     },
+     "citat": "Margins: top/bottom 20 mm, left/right 18 mm",
+     "mjesto": "odlomak 14"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-ubn-sve",
+   "naziv": "Univerzitet Bijeljina",
+   "url": "https://www.ubn.rs.ba/download/Uputstva/UPUTSTVO_ZA_IZRADU_SEMINARSKOG_RADA_NA_UNIVERZITETU_BIJELJINA.pdf",
+   "naslov": "Pdf - uputstvo za seminarski rad - Latinica",
+   "sha256": "a1af7977593ff6d0f53953a2a7c3ad472d22f9ab19fbff23c0956928f066d7e9",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Veličina fonta (font size) 12-Times New Roman",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Veličina fonta (font size) 12",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "(font size) 12-Times New Roman, ravnanje teksta obostrano (Justify), a tekst pisati bez proreda (Line Spasing Single",
+     "mjesto": "stranica 2"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 1.8,
+      "desno": 1.8
+     },
+     "citat": "Margins: top/bottom 20 mm, left/right 18 mm",
+     "mjesto": "stranica 2"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-ubn-sve",
+   "naziv": "Univerzitet Bijeljina",
+   "url": "https://www.ubn.rs.ba/download/Uputstva/%D0%A3%D0%9F%D0%A3%D0%A2%D0%A1%D0%A2%D0%92%D0%9E_%D0%97%D0%90_%D0%98%D0%97%D0%A0%D0%90%D0%94%D0%A3_%D0%A1%D0%95%D0%9C%D0%98%D0%9D%D0%90%D0%A0%D0%A1%D0%9A%D0%9E%D0%93_%D0%A0%D0%90%D0%94%D0%90_%D0%9D%D0%90_%D0%A3%D0%9D%D0%98%D0%92%D0%95%D0%A0%D0%97%D0%98%D0%A2%D0%95%D0%A2%D0%A3_%D0%91%D0%98%D0%88%D0%95%D0%89%D0%98%D0%9D%D0%90.doc",
+   "naslov": "Word - uputstvo za seminarski rad - Ćirilica",
+   "sha256": "f0f3a949bf068f2f11b74a70539aba2abed86303e5de756dafb7e5661076a87e",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Вeличинa фoнтa (font size) 12-Times New Roman",
+     "mjesto": "odlomak 15",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Вeличинa фoнтa (font size) 12",
+     "mjesto": "odlomak 15",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "(font size) 12-Times New Roman, рaвнaњe тeкстa обострано (Justify), a тeкст писaти бeз прoрeдa (Line Spasing Single",
+     "mjesto": "odlomak 15"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 1.8,
+      "desno": 1.8
+     },
+     "citat": "Margins: top/bottom 20 mm, left/right 18 mm",
+     "mjesto": "odlomak 14"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-ubn-sve",
+   "naziv": "Univerzitet Bijeljina",
+   "url": "https://www.ubn.rs.ba/download/Uputstva/%D0%A3%D0%9F%D0%A3%D0%A2%D0%A1%D0%A2%D0%92%D0%9E_%D0%97%D0%90_%D0%98%D0%97%D0%A0%D0%90%D0%94%D0%A3_%D0%A1%D0%95%D0%9C%D0%98%D0%9D%D0%90%D0%A0%D0%A1%D0%9A%D0%9E%D0%93_%D0%A0%D0%90%D0%94%D0%90_%D0%9D%D0%90_%D0%A3%D0%9D%D0%98%D0%92%D0%95%D0%A0%D0%97%D0%98%D0%A2%D0%95%D0%A2%D0%A3_%D0%91%D0%98%D0%88%D0%95%D0%89%D0%98%D0%9D%D0%90.pdf",
+   "naslov": "Pdf - uputstvo za seminarski rad - Ćirilica",
+   "sha256": "1291f133171eedd6d6f29110882121467f3af51123a2d02f5c2ad6ca1c6ab142",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Вeличинa фoнтa (font size) 12-Times New Roman",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Вeличинa фoнтa (font size) 12",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "(font size) 12-Times New Roman, рaвнaњe тeкстa обострано (Justify), a тeкст писaти бeз прoрeдa (Line Spasing Single",
+     "mjesto": "stranica 2"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 1.8,
+      "desno": 1.8
+     },
+     "citat": "Margins: top/bottom 20 mm, left/right 18 mm",
+     "mjesto": "stranica 2"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-ubn-sve",
+   "naziv": "Univerzitet Bijeljina",
+   "url": "https://www.ubn.rs.ba/Akreditacija/Studenti/3.pravilnik_o_izradi_i_odbrani_zavrsnog_rada.pdf",
+   "naslov": "Pravilnik o izradi i odbrani završnog rada",
+   "sha256": "0e61e4d852e886b788c9e10d624cb53c4ebd0271a5ff89eed9cfb1666764a85f",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "У раду користити фонт Times New Roman",
+     "mjesto": "stranica 9",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "реду према презимену првог аутора и хронолошким редом код радова истог аутора, и то у фонт стилу regular величине 11",
+     "mjesto": "stranica 10",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.15,
+     "citat": "Рад куцати проредом (1,15",
+     "mjesto": "stranica 8"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "Користити маргине: 3,5 cm лијева, а по 2,5 cm горња, доња и десна",
+     "mjesto": "stranica 8"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-ups-sve",
+   "naziv": "Univerzitet za poslovne studije",
+   "url": "https://univerzitetps.com/wp-content/uploads/2026/01/Pravilnik-o-nacinu-i-postupku-pripreme-i-odbrane-zavrsnog-rada-na-prvom-ciklusu-akademskih-studija.pdf",
+   "naslov": "Pravilnik-o-nacinu-i-postupku-pripreme-i-odbrane-zavrsnog-rada-na-prvom-ciklusu-akademskih-studija",
+   "sha256": "05f1f4a4a18db2fee640137ef1f478da4621f6e94dee8cb5a0b4265729ba715c",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-ups-sve",
+   "naziv": "Univerzitet za poslovne studije",
+   "url": "https://univerzitetps.com/wp-content/uploads/2023/09/Pravilnik-o-nacinu-i-postupku-pripreme-i-odbrane-zavrsnog-rada-I-ciklusa-studija-240-ECTS.pdf",
+   "naslov": "Pravilnik o načinu i postupku pripreme i odbrane završnog rada I ciklusa studija-240 ECTS",
+   "sha256": "bb5b6fb0d98527e8c9dfb7ff9f674c1181b9920895f41d13aef5855fe1451580",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-ups-sve",
+   "naziv": "Univerzitet za poslovne studije",
+   "url": "https://univerzitetps.com/wp-content/uploads/2023/06/Pravilnik_o_odbrani_zavrsnog_rada.pdf",
+   "naslov": "Pravilnik_o_odbrani_zavrsnog_rada",
+   "sha256": "47d73829deefb821ebd749317cd5f0d2261af9583bc97879cbe66d451995c691",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-ups-sve",
+   "naziv": "Univerzitet za poslovne studije",
+   "url": "https://univerzitetps.com/wp-content/uploads/2023/06/Uputstvo-za-seminarske-radove-diplomske-itd.pdf",
+   "naslov": "Uputstvo-za-seminarske-radove-diplomske-itd.",
+   "sha256": "30855c5fa047378fac33b7f244be92b06db20d49291881ae2168ef5aef09a4d0",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Veličina slova i margine Preporučuje se korišćenje slova tipa Times New Roman",
+     "mjesto": "stranica 15",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "pisati malim slovima font 12 Sam tekst doktorske disertacije treba pisati istim slovima, font 12",
+     "mjesto": "stranica 15"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "Lijeva margina treba iznositi 3 cm (radi uvezivanja), a ostale tri margine po 2,5 cm",
+     "mjesto": "stranica 15"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-internacionalni-univerzitet-u-sarajevu-elit",
+   "naziv": "Fakulteti i programi",
+   "url": "https://elit.ius.edu.ba/sites/default/files/docs/fass-thesis-dissertation-manual-2023.pdf",
+   "naslov": "1 - FASS THESIS/DISSERTATION MANUAL",
+   "sha256": "f9fe8cee78d6e61cf62695596756709bec6e552d89acf8d1e7722c55e3112333",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "FONT The student must use Times New Roman",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "FONT The student must use Times New Roman the 12",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 3,
+      "lijevo": 4,
+      "desno": 2.5
+     },
+     "citat": "THESIS/DISSERTATION MANUAL MARGINS The margins must be set as follows: • LEFT 4 cm • TOP 2.5 cm • RIGHT 2.5 cm • BOTTOM 3.0 cm",
+     "mjesto": "stranica 5"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-internacionalni-univerzitet-u-sarajevu-mac",
+   "naziv": "Fakulteti i programi",
+   "url": "https://mac.ius.edu.ba/sites/default/files/docs/fass-thesis-dissertation-manual-2023.pdf",
+   "naslov": "1 - FASS THESIS/DISSERTATION MANUAL",
+   "sha256": "f9fe8cee78d6e61cf62695596756709bec6e552d89acf8d1e7722c55e3112333",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "FONT The student must use Times New Roman",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "FONT The student must use Times New Roman the 12",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 3,
+      "lijevo": 4,
+      "desno": 2.5
+     },
+     "citat": "THESIS/DISSERTATION MANUAL MARGINS The margins must be set as follows: • LEFT 4 cm • TOP 2.5 cm • RIGHT 2.5 cm • BOTTOM 3.0 cm",
+     "mjesto": "stranica 5"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-internacionalni-univerzitet-u-sarajevu-vacd",
+   "naziv": "Fakulteti i programi",
+   "url": "https://vacd.ius.edu.ba/sites/default/files/docs/fass-thesis-dissertation-manual-2023.pdf",
+   "naslov": "1 - FASS THESIS/DISSERTATION MANUAL",
+   "sha256": "f9fe8cee78d6e61cf62695596756709bec6e552d89acf8d1e7722c55e3112333",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "FONT The student must use Times New Roman",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "FONT The student must use Times New Roman the 12",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 3,
+      "lijevo": 4,
+      "desno": 2.5
+     },
+     "citat": "THESIS/DISSERTATION MANUAL MARGINS The margins must be set as follows: • LEFT 4 cm • TOP 2.5 cm • RIGHT 2.5 cm • BOTTOM 3.0 cm",
+     "mjesto": "stranica 5"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-eubd-sve",
+   "naziv": "EUBD",
+   "url": "https://eubd.edu.ba/03-OS/2-1.Uputstvo-za-praksu.pdf",
+   "naslov": "Search Results for “uputstvo završni rad” – EVROPSKI UNIVERZITET",
+   "sha256": "39370900bd12e9dfbf5cecc262fcd3f664f9735dbade2c3b46daf40da6d59c62",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-eubd-sve",
+   "naziv": "EUBD",
+   "url": "https://eubd.edu.ba/03-OS/2-4.Obrazac-Tehnicki.pdf",
+   "naslov": "Search Results for “uputstvo završni rad” – EVROPSKI UNIVERZITET",
+   "sha256": "6291670766948b5442ed3b46de25e936bf7fd2afcc602a8be7bc221b0395b4fa",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-eubd-sve",
+   "naziv": "EUBD",
+   "url": "https://eubd.edu.ba/03-OS/2-5.Obrazac-Pedagoski.pdf",
+   "naslov": "Search Results for “uputstvo završni rad” – EVROPSKI UNIVERZITET",
+   "sha256": "7486bb0c916909db39f24b290e7c4f4af2156acf5887948c62890b746c839742",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-upa-ekf",
+   "naziv": "Fakultet za ekonomiju biznis i menadžment",
+   "url": "https://ekf.privrednaakademija.edu.ba/wp-content/uploads/2023/11/Uputstvo-za-izradu-seminarskog-rada-.pdf",
+   "naslov": "Uputstvo za izradu seminarskog rada",
+   "sha256": "deb4e0a905c9bbb9fd1c385284d5d8cdbd97096987b4b33652f9296888c648a0",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "1 odabrati font Times New Roman",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "1 odabrati font Times New Roman 2 odabrati veličinu slova 12 i prored 1.5",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "font Times New Roman 2 odabrati veličinu slova 12 i prored 1.5, 3 koristiti sledeće margine za Page Setup – Top 2,5 cm, Bottom 2 cm, Left 3 cm, Right 2,5 cm",
+     "mjesto": "stranica 8"
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 11,
+      "citat": "koristi se font Times New Roman, veličina 11",
+      "mjesto": "stranica 6",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 12,
+      "citat": "1 odabrati font Times New Roman 2 odabrati veličinu slova 12",
+      "mjesto": "stranica 8",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "ba-upa-ekf",
+   "naziv": "Fakultet za ekonomiju biznis i menadžment",
+   "url": "https://ekf.privrednaakademija.edu.ba/wp-content/uploads/2023/11/PA-PPF-Uputstvo-za-pisanje-diplomskog-rada.pdf",
+   "naslov": "Uputstvo za pisanje diplomskog rada",
+   "sha256": "8b1b8ff91c81f90734f4bbfa9596181563af4afabe91f0245396cb7ce0ccc717",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "pristup zahtjeva poštovanje nekih pravila vezanih za preglednost rada: 1 odabrati font Times New Roman",
+     "mjesto": "stranica 7",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "za preglednost rada: 1 odabrati font Times New Roman 2 odabrati veličinu slova 12 i prored 1.5",
+     "mjesto": "stranica 7",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "font Times New Roman 2 odabrati veličinu slova 12 i prored 1.5, 3 koristiti sledeće margine za Page Setup – Top 2,5 cm, Bottom 2 cm, Left 3 cm, Right 2,5 cm",
+     "mjesto": "stranica 7"
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 11,
+      "citat": "koristi se font Times New Roman, veličina 11",
+      "mjesto": "stranica 5",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 12,
+      "citat": "nekih pravila vezanih za preglednost rada: 1 odabrati font Times New Roman 2 odabrati veličinu slova 12",
+      "mjesto": "stranica 7",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "ba-upa-ekf",
+   "naziv": "Fakultet za ekonomiju biznis i menadžment",
+   "url": "https://ekf.privrednaakademija.edu.ba/wp-content/uploads/2024/05/pravilnik_o_formi_sadrzaju_i_nacinu_arhiviranja_master_radova.pdf",
+   "naslov": "PRAVILNIK O FORMI, SADRŽAJU I NAČINU ARHIVIRANJA",
+   "sha256": "dee019a28202646478a3b3df6a4c108a96805fca0bdf21f103498808cc70bed2",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-upa-ekf",
+   "naziv": "Fakultet za ekonomiju biznis i menadžment",
+   "url": "https://ekf.privrednaakademija.edu.ba/wp-content/uploads/2024/05/pravilnik_o_formi_i_nacinu_arhiviranja_diplomskih_radova_i_doktorske_disertacije-1.pdf",
+   "naslov": "PRAVILNIK O FORMI, SADRŽAJU I NAČINU ARHIVIRANJA",
+   "sha256": "549c3b0418202548e554a585e0c14f0ca785297792ea0b54fa744359712ecf28",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-upa-ekf",
+   "naziv": "Fakultet za ekonomiju biznis i menadžment",
+   "url": "https://ekf.privrednaakademija.edu.ba/wp-content/uploads/2024/05/pravilnik_o_formi_sadrzaju_i_nacinu_arhiviranja_diplomski-radova1.pdf",
+   "naslov": "PRAVILNIK O FORMI, SADRŽAJU I NAČINU ARHIVIRANJA",
+   "sha256": "dbd572f2a1746017fcd54bf053e41a1d21f34df87ecc3ce5f4fd01ecfa2149c9",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-upa-ekf",
+   "naziv": "Fakultet za ekonomiju biznis i menadžment",
+   "url": "https://ekf.privrednaakademija.edu.ba/wp-content/uploads/2024/05/obrazac_zadatka_master_rada_2016.pdf",
+   "naslov": "OBRAZAC ZADATKA MASTER RADA",
+   "sha256": "63ae7b8ca7ba4efaee7d50103bf21931c534ccf7b26b07d5b1294a86b86d3f34",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-upa-fzn",
+   "naziv": "Fakultet zdravstvenih i biomedicinskih nauka",
+   "url": "https://fzn.privrednaakademija.edu.ba/wp-content/uploads/2025/06/INSTRUCTIONS-FOR-CREATING-A-DOCTORAL-DISSERTATION.pdf",
+   "naslov": "Guidelines and Resources for Writing a Doctoral Dissertation - Fakultet zdravstvenih i biomedicinskih nauka",
+   "sha256": "56f6f5d6fb450804becbba44e6215a6ee589e7307854b4f1ca6098fe83e9b619",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-upa-fzn",
+   "naziv": "Fakultet zdravstvenih i biomedicinskih nauka",
+   "url": "https://fzn.privrednaakademija.edu.ba/wp-content/uploads/2025/04/Uputstvo-za-izradu-zavrsnog-magistarskog-rada.doc",
+   "naslov": "Uputstva i resursi za pisanje magistarskog rada - Fakultet zdravstvenih i biomedicinskih nauka",
+   "sha256": "bee322e9130b949e4d37923165a6234bfd58f3843772d529efca7fd0425398a5",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-upa-fzn",
+   "naziv": "Fakultet zdravstvenih i biomedicinskih nauka",
+   "url": "https://fzn.privrednaakademija.edu.ba/wp-content/uploads/2025/04/Instructions-for-creation-final-masters-work.pdf",
+   "naslov": "Instructions and resources for preparing a master’s thesis - Fakultet zdravstvenih i biomedicinskih nauka",
+   "sha256": "109d6768812bad11761e282630d668ad0abfab2129109541eab84c48c5e22503",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-upa-fzn",
+   "naziv": "Fakultet zdravstvenih i biomedicinskih nauka",
+   "url": "https://fzn.privrednaakademija.edu.ba/wp-content/uploads/2025/04/Instructions-for-writing-a-thesis.pdf",
+   "naslov": "Guidelines and resources for preparing a thesis - Fakultet zdravstvenih i biomedicinskih nauka",
+   "sha256": "c4d93400a3d029f6b8117f3cee3a4461633af4c2c0e6f9ceadc918456b00dcba",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-upa-fzn",
+   "naziv": "Fakultet zdravstvenih i biomedicinskih nauka",
+   "url": "https://fzn.privrednaakademija.edu.ba/wp-content/uploads/2025/02/Uputstvo-za-izradu-seminarskog-rada.pdf",
+   "naslov": "Uputstvo i resursi za izradu seminarskog rada - Fakultet zdravstvenih i biomedicinskih nauka",
+   "sha256": "48310b7aa5ad74d258498c546c90bc9acce4e9e313af3ae6bd89bc7778c91a37",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-upa-fzn",
+   "naziv": "Fakultet zdravstvenih i biomedicinskih nauka",
+   "url": "https://fzn.privrednaakademija.edu.ba/wp-content/uploads/2023/11/Uputstvo-za-izradu-seminarskog-rada-.pdf",
+   "naslov": "Uputstvo i resuri za izradu seminarskog rada - Fakultet zdravstvenih i biomedicinskih nauka",
+   "sha256": "cc3f4b68cebed67cb5f4039c9071a0171c19df668bca126c6229ca8e2f7f77db",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-upa-fzn",
+   "naziv": "Fakultet zdravstvenih i biomedicinskih nauka",
+   "url": "https://fzn.privrednaakademija.edu.ba/wp-content/uploads/2025/04/Regulations-on-the-form-and-method-of-archiving-the-masters.pdf",
+   "naslov": "Instructions and resources for preparing a master’s thesis - Fakultet zdravstvenih i biomedicinskih nauka",
+   "sha256": "7f98ff1f06baa7d897448d250409bcfef856d79ba4b310bccf038be834cc2f51",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-upa-pef",
+   "naziv": "Fakultet pedagoških nauka i umjetnosti",
+   "url": "https://pef.privrednaakademija.edu.ba/wp-content/uploads/2024/05/pravilnik_o_formi_i_nacinu_arhiviranja_diplomskih_radova_i_doktorske_disertacije-1.pdf",
+   "naslov": "pravilnik_o_formi_i_nacinu_arhiviranja_diplomskih_radova_i_doktorske_disertacije 1",
+   "sha256": "8ea1d471ca91fdb4ca0605dbdefdc2f0cf0d89c00f53dd5c69c597d9e2332a56",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-upa-pef",
+   "naziv": "Fakultet pedagoških nauka i umjetnosti",
+   "url": "https://pef.privrednaakademija.edu.ba/wp-content/uploads/2024/05/pravilnik_o_formi_sadrzaju_i_nacinu_arhiviranja_master_radova.pdf",
+   "naslov": "pravilnik_o_formi_sadrzaju_i_nacinu_arhiviranja_master_radova",
+   "sha256": "a113808bb9b191cb16cf2cc54ad5a47801195d0803215afe6e48575fd931ff4f",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-upa-pef",
+   "naziv": "Fakultet pedagoških nauka i umjetnosti",
+   "url": "https://pef.privrednaakademija.edu.ba/wp-content/uploads/2024/05/pravilnik_o_formi_sadrzaju_i_nacinu_arhiviranja_diplomski-radova1.pdf",
+   "naslov": "pravilnik_o_formi_sadrzaju_i_nacinu_arhiviranja_diplomski radova1",
+   "sha256": "18bb3b38aa639ff777a7c600dc3bd90eedea28f099997236be805715002742f5",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-upa-pef",
+   "naziv": "Fakultet pedagoških nauka i umjetnosti",
+   "url": "https://pef.privrednaakademija.edu.ba/wp-content/uploads/2024/05/Uputstvo-za-pisanje-pristupnog-rada.pdf",
+   "naslov": "Uputstvo za pisanje pristupnog rada",
+   "sha256": "c86198f38e287b2812fb5d40e3eba7980c24899522da49131922961c8ca7a92f",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-upa-pef",
+   "naziv": "Fakultet pedagoških nauka i umjetnosti",
+   "url": "https://pef.privrednaakademija.edu.ba/wp-content/uploads/2024/05/obrazac_zadatka_master_rada_2016.pdf",
+   "naslov": "obrazac_zadatka_master_rada_2016",
+   "sha256": "6b1493faaa01c54900c6c9e7c86507ec08ec1edb5e43a4d8e177c0a178751cac",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-upa-ppf",
+   "naziv": "Pravni fakultet Saznaj više →",
+   "url": "https://ppf.privrednaakademija.edu.ba/wp-content/uploads/2024/05/pravilnik_o_formi_sadrzaju_i_nacinu_arhiviranja_master_radova.pdf",
+   "naslov": "pravilnik_o_formi_sadrzaju_i_nacinu_arhiviranja_master_radova",
+   "sha256": "dee019a28202646478a3b3df6a4c108a96805fca0bdf21f103498808cc70bed2",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-upa-ppf",
+   "naziv": "Pravni fakultet Saznaj više →",
+   "url": "https://ppf.privrednaakademija.edu.ba/wp-content/uploads/2024/05/pravilnik_o_formi_i_nacinu_arhiviranja_diplomskih_radova_i_doktorske_disertacije-1.pdf",
+   "naslov": "pravilnik_o_formi_i_nacinu_arhiviranja_diplomskih_radova_i_doktorske_disertacije 1",
+   "sha256": "549c3b0418202548e554a585e0c14f0ca785297792ea0b54fa744359712ecf28",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-upa-ppf",
+   "naziv": "Pravni fakultet Saznaj više →",
+   "url": "https://ppf.privrednaakademija.edu.ba/wp-content/uploads/2023/11/Uputstvo-za-izradu-seminarskog-rada-.pdf",
+   "naslov": "Uputstvo za izradu seminarskog rada-",
+   "sha256": "deb4e0a905c9bbb9fd1c385284d5d8cdbd97096987b4b33652f9296888c648a0",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "1 odabrati font Times New Roman",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "1 odabrati font Times New Roman 2 odabrati veličinu slova 12 i prored 1.5",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "font Times New Roman 2 odabrati veličinu slova 12 i prored 1.5, 3 koristiti sledeće margine za Page Setup – Top 2,5 cm, Bottom 2 cm, Left 3 cm, Right 2,5 cm",
+     "mjesto": "stranica 8"
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 11,
+      "citat": "koristi se font Times New Roman, veličina 11",
+      "mjesto": "stranica 6",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 12,
+      "citat": "1 odabrati font Times New Roman 2 odabrati veličinu slova 12",
+      "mjesto": "stranica 8",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "ba-upa-ppf",
+   "naziv": "Pravni fakultet Saznaj više →",
+   "url": "https://ppf.privrednaakademija.edu.ba/wp-content/uploads/2023/11/PA-PPF-Uputstvo-za-pisanje-diplomskog-rada.pdf",
+   "naslov": "PA-PPF-Uputstvo za pisanje diplomskog rada",
+   "sha256": "8b1b8ff91c81f90734f4bbfa9596181563af4afabe91f0245396cb7ce0ccc717",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "pristup zahtjeva poštovanje nekih pravila vezanih za preglednost rada: 1 odabrati font Times New Roman",
+     "mjesto": "stranica 7",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "za preglednost rada: 1 odabrati font Times New Roman 2 odabrati veličinu slova 12 i prored 1.5",
+     "mjesto": "stranica 7",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "font Times New Roman 2 odabrati veličinu slova 12 i prored 1.5, 3 koristiti sledeće margine za Page Setup – Top 2,5 cm, Bottom 2 cm, Left 3 cm, Right 2,5 cm",
+     "mjesto": "stranica 7"
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 11,
+      "citat": "koristi se font Times New Roman, veličina 11",
+      "mjesto": "stranica 5",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 12,
+      "citat": "nekih pravila vezanih za preglednost rada: 1 odabrati font Times New Roman 2 odabrati veličinu slova 12",
+      "mjesto": "stranica 7",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "ba-upa-ppf",
+   "naziv": "Pravni fakultet Saznaj više →",
+   "url": "https://ppf.privrednaakademija.edu.ba/wp-content/uploads/2024/05/pravilnik_o_formi_sadrzaju_i_nacinu_arhiviranja_diplomski-radova1.pdf",
+   "naslov": "pravilnik_o_formi_sadrzaju_i_nacinu_arhiviranja_diplomski radova1",
+   "sha256": "dbd572f2a1746017fcd54bf053e41a1d21f34df87ecc3ce5f4fd01ecfa2149c9",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-upa-ppf",
+   "naziv": "Pravni fakultet Saznaj više →",
+   "url": "https://ppf.privrednaakademija.edu.ba/wp-content/uploads/2023/11/PA-PPF-UPUTSTVO-ZA-IZRADU-PRISTUPNOG-RADA.pdf",
+   "naslov": "PA-PPF-UPUTSTVO ZA IZRADU PRISTUPNOG RADA",
+   "sha256": "3ccda8b0ae6faa8f0451c65dbb958c68d1c6c29247879720ccfab63f7ab04f74",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "1 odabrati font Times New Roman",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "1 odabrati font Times New Roman 2 odabrati veličinu slova 12 i prored 1.5",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "font Times New Roman 2 odabrati veličinu slova 12 i prored 1.5, 3 koristiti sledeće margine za Page Setup – Top 2,5 cm, Bottom 2 cm, Left 3 cm, Right 2,5 cm",
+     "mjesto": "stranica 8"
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 11,
+      "citat": "koristi se font Times New Roman, veličina 11",
+      "mjesto": "stranica 6",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 12,
+      "citat": "1 odabrati font Times New Roman 2 odabrati veličinu slova 12",
+      "mjesto": "stranica 8",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "ba-upa-ppf",
+   "naziv": "Pravni fakultet Saznaj više →",
+   "url": "https://ppf.privrednaakademija.edu.ba/wp-content/uploads/2024/05/obrazac_zadatka_master_rada_2016.pdf",
+   "naslov": "obrazac_zadatka_master_rada_2016",
+   "sha256": "63ae7b8ca7ba4efaee7d50103bf21931c534ccf7b26b07d5b1294a86b86d3f34",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-univerzitet-pim-sve",
+   "naziv": "Univerzitet PIM",
+   "url": "https://univerzitetpim.edu.ba/wp-content/uploads/2024/08/Pravilnik-o-izradi-i-odbrani-zavrsnih-radova-2021.pdf",
+   "naslov": "Pravilnik o izradi i odbrani zavrsnih radova 2021",
+   "sha256": "3c7954ecacdf92bff61e2ee1949055f079ce17d271b733d112ced2adfeb48f94",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-univerzitet-pim-sve",
+   "naziv": "Univerzitet PIM",
+   "url": "https://univerzitetpim.edu.ba/wp-content/uploads/2023/07/Pravilnik-o-izradi-diplomskih-magistarskih-i-doktorskih-radova-tehnicka-uputstva.pdf",
+   "naslov": "Pravilnik-o-izradi-diplomskih-magistarskih-i-doktorskih-radova-tehnicka-uputstva",
+   "sha256": "10047b32a96127f79c9752ef00f67be3dd36103e5166a745bff8c6b5df08b0e3",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Oblik paragrafa i rukopis Za cijeli tekst upotrebljavajte rukopis sa fontom Times New Roman",
+     "mjesto": "stranica 1"
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": "ruba papira i gornje margine, u vrijednosti od 15mm, na središnjem dijelu stranice, sa veličinom 12",
+      "mjesto": "stranica 2",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 11,
+      "citat": "Veličina slova iznosi 11",
+      "mjesto": "stranica 5",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "ba-univerzitet-pim-sve",
+   "naziv": "Univerzitet PIM",
+   "url": "https://univerzitetpim.edu.ba/wp-content/uploads/2021/04/Pravilnik-o-izradi-i-odbrani-zavrsnih-radova-2021.pdf",
+   "naslov": "Pravilnik o izradi i odbrani zavrsnih radova 2021",
+   "sha256": "a2d400b0018da5f9ec40b8cee56d56c18cdccc84c26afcc95e423d072bb92fa8",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-univerzitet-pim-sve",
+   "naziv": "Univerzitet PIM",
+   "url": "https://univerzitetpim.edu.ba/wp-content/uploads/2024/07/Izrada-zavrsnog-rada-tehnicka-uputstva.pdf",
+   "naslov": "Izrada završnog rada &#8211; tehnička uputstva",
+   "sha256": "3800cd7d12b0f55480ad98c39e23c850b40a659d05234672889896f89036cdde",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "FORMAT RADA Oblik paragrafa i rukopis Tekst rada se piše fontom Times New Roman",
+     "mjesto": "stranica 2"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Line spacing = 1.5",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-univerzitet-pim-sve",
+   "naziv": "Univerzitet PIM",
+   "url": "https://univerzitetpim.edu.ba/wp-content/uploads/2023/07/K2_18-Pravilnik-o-doktorskim-studijima.pdf",
+   "naslov": "K2_18-Pravilnik-o-doktorskim-studijima",
+   "sha256": "05946cd4440b3a4d3489027290995eb7a82a228cd63a4c5eac3e3ef8d85fcb95",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-univerzitet-pim-pravnifakultet",
+   "naziv": "Pravni fakultet",
+   "url": "https://pravnifakultet.edu.ba/wp-content/uploads/2017/04/Pravilnik-o-izradi-i-odbrani-završnih-radova.pdf",
+   "naslov": "Pravilnik o izradi i odbrani završnih radova",
+   "sha256": "84003e2cfdca0a361fb9a6258db568dc9691dbe262a846561b3688af3b06caeb",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-univerzitet-pim-pravnifakultet",
+   "naziv": "Pravni fakultet",
+   "url": "https://pravnifakultet.edu.ba/wp-content/uploads/2017/04/Tehničko-uputstvo-za-oblikovanje-završnog-rada.pdf",
+   "naslov": "Tehničko uputstvo za oblikovanje završnog rada",
+   "sha256": "01203086bb19c043f215099f39267f28b125edcedd87326c8a07d8f0952fe016",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Oblik paragrafa i rukopis Za cijeli tekst upotrebljavajte rukopis sa fontom Times New Roman",
+     "mjesto": "stranica 1"
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": "ruba papira i gornje margine, u vrijednosti od 15mm, na središnjem dijelu stranice, sa veličinom 12",
+      "mjesto": "stranica 2",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 11,
+      "citat": "Veličina slova iznosi 11",
+      "mjesto": "stranica 5",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "ba-univerzitet-pim-pravnifakultet",
+   "naziv": "Pravni fakultet",
+   "url": "https://pravnifakultet.edu.ba/wp-content/uploads/2017/04/Obrazac-Dispozicije-završnog-rada.doc",
+   "naslov": "Obrazac Dispozicije završnog rada",
+   "sha256": "6b1ce2a72251ca0b0c2a4d58b92ffc5c0d98b87ae85d168e03c8c3b4e320881d",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-vstim-sve",
+   "naziv": "VSTIM",
+   "url": "https://vstim.ba/wp-content/uploads/2018/06/Pravilnik-završni-rad.docx.pdf",
+   "naslov": "Pravilnik završni rad.docx",
+   "sha256": "194515af2e901b1b4afbdf89f48e21f676f00a59425e97056cb46fcea3b0fb0b",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Opseg rada je od 20 do 25 stranica A4 formata, a tekst je pisan u Times New Roman",
+     "mjesto": "stranica 3"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Opseg rada je od 20 do 25 stranica A4 formata, a tekst je pisan u Times New Roman fontu, veličine 12",
+     "mjesto": "stranica 3"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-visoka-skola-logos-centar-mostaru-sve",
+   "naziv": "Visoka škola \"Logos centar\" Mostaru",
+   "url": "https://logos-centar.com/Files/Pravilnici/Pravilnik_o_zavrsnom_radu_visoke_skole_Logos_centar_Mostar.pdf?123",
+   "naslov": "Pravilnik o završnom radu Visoke škole \"Logos centar\" u MostaruPDF",
+   "sha256": "3043565456abf8ee7459b00954df2c193fc23c4d27f499358428e393b1c514d7",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Završni rad se piše u Microsoft Word-u koristeći slova Times New Roman",
+     "mjesto": "stranica 2"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Završni rad se piše u Microsoft Word-u koristeći slova Times New Roman veličine 12",
+     "mjesto": "stranica 2"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Završni rad se piše u Microsoft Word-u koristeći slova Times New Roman veličine 12 s proredom 1,5",
+     "mjesto": "stranica 2"
+    }
+   },
+   "sporno": {}
+  }
+ ]
+}

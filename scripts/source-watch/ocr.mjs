@@ -1,5 +1,5 @@
 /**
- * Tekst skeniranog PDF-a: poppler ga pretvori u slike, a tesseract s hrvatskim rjecnikom u tekst.
+ * Tekst skeniranog PDF-a: poppler ga pretvori u slike, a tesseract s rjecnikom jezika (zadano hrvatski) u tekst.
  * Oba alata su sustavski programi i rade lokalno; bez njih sken ide na rucni pregled kao i prije.
  */
 import { execFile } from 'node:child_process';
@@ -13,7 +13,7 @@ const MAX_PAGES = 8;
 const PARALLEL = 4;
 
 /** Vraca funkciju bytes => { pages, cut }, ili null kad se sken ne moze procitati. Jedan dokument odjednom. */
-export function createOcr({ exec = run, maxPages = MAX_PAGES, timeoutMs = 60_000 } = {}) {
+export function createOcr({ exec = run, maxPages = MAX_PAGES, timeoutMs = 60_000, lang = 'hrv' } = {}) {
   let chain = Promise.resolve();
   const read = async (bytes) => {
     const dir = await mkdtemp(join(tmpdir(), 'source-watch-ocr-'));
@@ -27,7 +27,7 @@ export function createOcr({ exec = run, maxPages = MAX_PAGES, timeoutMs = 60_000
       const pages = [];
       for (let i = 0; i < Math.min(images.length, maxPages); i += PARALLEL) {
         const batch = images.slice(i, Math.min(i + PARALLEL, maxPages));
-        const read = await Promise.all(batch.map((image) => exec('tesseract', [image, 'stdout', '-l', 'hrv', '--psm', '6'], options)));
+        const read = await Promise.all(batch.map((image) => exec('tesseract', [image, 'stdout', '-l', lang, '--psm', '6'], options)));
         pages.push(...read.map((r) => r.stdout));
       }
       return pages.length ? { pages, cut: images.length > maxPages } : null;
