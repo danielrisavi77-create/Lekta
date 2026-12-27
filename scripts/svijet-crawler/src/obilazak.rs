@@ -121,7 +121,7 @@ pub async fn obidi(u: Ustanova, staro: Vec<Zapis>, o: Arc<Okolina>) -> Ishod {
                 let n = odjeljci.entry(odjeljak(&url)).or_default();
                 // Visak iz istog odjeljka ide na kraj reda: mali web zna sve drzati u jednoj mapi, a popis radova ne smije biti prvi.
                 // WordPress drzi sve stranice u korijenu, pa korijen smije dati vise od pojedinog odjeljka.
-                if *n >= match (odjeljak(&url).contains(['/', '?']), z.veza.ocjena) { (false, _) => 60, (_, 5..) => 12, _ => 6 } { (z.ocjena, z.plitko, z.zadnje) = (0, 0, true); red.push(z); continue }
+                if *n >= match (odjeljak(&url).contains(['/', '?']), z.veza.ocjena) { (false, _) => 60, (_, 5..) => 12, _ => 6 } { (z.ocjena, z.zadnje) = (0, true); red.push(z); continue }
                 *n += 1;
             }
             h.zauzet = true;

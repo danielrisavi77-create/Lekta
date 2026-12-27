@@ -41,7 +41,7 @@ async fn posluzitelj(pretraga_radi: bool) -> (String, Dnevnik) {
                         "/document" => ("200 OK", "<title>Documents</title><embed src='/shown.pdf'><a href='/document/download/7'>Download</a>".to_string()),
                         // Cijeli web u jednoj mapi: uputa je iza vise stranica nego sto odjeljak daje odmah.
                         "/mapa/" => ("200 OK", (1..=9).map(|i| format!("<a href='/static/s{i}'>Department {i}</a>")).collect()),
-                        "/static/s9" | "/static/s1" => ("200 OK", "<title>Department</title><a href='/thesis'>Thesis guidelines</a>".to_string()),
+                        "/static/s1" => ("200 OK", "<title>Department</title><a href='/thesis'>Thesis guidelines</a>".to_string()),
                         // Posluzitelj koji nakratko zapne usred obilaska.
                         "/zastoj/" => ("200 OK", (1..=5).map(|i| format!("<a href='/spor/{i}'>Thesis {i}</a>")).collect()),
                         x if x.starts_with("/spor/") && d.lock().unwrap().iter().filter(|x| x.1.starts_with("/spor/")).count() <= 4 => ("503 Service Unavailable", String::new()),
@@ -125,6 +125,8 @@ async fn obilazak_puta(put: &str) -> Vec<String> {
 async fn web_u_jednoj_mapi_cita_se_do_kraja() {
     let d = obilazak_puta("mapa").await;
     assert_eq!(d.iter().filter(|x| x.starts_with("/static/")).count(), 9, "{d:?}");
+    // Uputa je samo na stranici s kraja reda.
+    assert!(d.iter().any(|x| x == "/thesis"), "{d:?}");
 }
 
 #[tokio::test]
