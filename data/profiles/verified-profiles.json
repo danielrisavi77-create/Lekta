@@ -156610,5 +156610,3985 @@
     ],
     "ruleAuthority": "official-sources-only",
     "fieldValidation": null
+  },
+  {
+    "id": "hu-nke-sve-doktorski",
+    "unitId": "hu-nke-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial",
+    "profileLabel": "Nemzeti Közszolgálati Egyetem · doktorski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": false,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za doktorski rad. Boduje se: font, veličina slova, prored. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Nemzeti Közszolgálati Egyetem: Doktori Szabalyzat hataly 2019 II 01",
+        "url": "https://www.uni-nke.hu/document/uni-nke-hu/Doktori-Szabalyzat-hataly-2019-II-01.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-nke-antk-doktorski",
+    "unitId": "hu-nke-antk",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial",
+    "profileLabel": "Államtudományi és Nemzetközi Tanulmányok Kar, Nemzeti Közszolgálati Egyetem · doktorski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": false,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za doktorski rad. Boduje se: font, veličina slova, prored. Iz općih pravila ustanove: font, veličina slova, prored. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Nemzeti Közszolgálati Egyetem: Doktori Szabalyzat hataly 2019 II 01",
+        "url": "https://www.uni-nke.hu/document/uni-nke-hu/Doktori-Szabalyzat-hataly-2019-II-01.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-nke-hhk-doktorski",
+    "unitId": "hu-nke-hhk",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial",
+    "profileLabel": "Hadtudományi és Honvédtisztképző Kar, Nemzeti Közszolgálati Egyetem · doktorski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": false,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za doktorski rad. Boduje se: font, veličina slova, prored. Iz općih pravila ustanove: font, veličina slova, prored. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Nemzeti Közszolgálati Egyetem: Doktori Szabalyzat hataly 2019 II 01",
+        "url": "https://www.uni-nke.hu/document/uni-nke-hu/Doktori-Szabalyzat-hataly-2019-II-01.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-nke-rtk-doktorski",
+    "unitId": "hu-nke-rtk",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial",
+    "profileLabel": "Rendészettudományi Kar, Nemzeti Közszolgálati Egyetem · doktorski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": false,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za doktorski rad. Boduje se: font, veličina slova, prored. Iz općih pravila ustanove: font, veličina slova, prored. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Nemzeti Közszolgálati Egyetem: Doktori Szabalyzat hataly 2019 II 01",
+        "url": "https://www.uni-nke.hu/document/uni-nke-hu/Doktori-Szabalyzat-hataly-2019-II-01.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-nke-vtk-doktorski",
+    "unitId": "hu-nke-vtk",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial",
+    "profileLabel": "Víztudományi Kar, Nemzeti Közszolgálati Egyetem · doktorski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": false,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za doktorski rad. Boduje se: font, veličina slova, prored. Iz općih pravila ustanove: font, veličina slova, prored. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Nemzeti Közszolgálati Egyetem: Doktori Szabalyzat hataly 2019 II 01",
+        "url": "https://www.uni-nke.hu/document/uni-nke-hu/Doktori-Szabalyzat-hataly-2019-II-01.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-nke-nitk-doktorski",
+    "unitId": "hu-nke-nitk",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial",
+    "profileLabel": "Nemeskürty István Tanárképző Kar, Nemzeti Közszolgálati Egyetem · doktorski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": false,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za doktorski rad. Boduje se: font, veličina slova, prored. Iz općih pravila ustanove: font, veličina slova, prored. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Nemzeti Közszolgálati Egyetem: Doktori Szabalyzat hataly 2019 II 01",
+        "url": "https://www.uni-nke.hu/document/uni-nke-hu/Doktori-Szabalyzat-hataly-2019-II-01.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-bme-gtk-zavrsni",
+    "unitId": "hu-bme-gtk",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Gazdaság- és Társadalomtudományi Kar, Budapesti Műszaki és Gazdaságtudományi Egyetem · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": false,
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Veličina slova: 12 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Boduje se: veličina slova, prored. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "veličina slova",
+      "prored"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Gazdaság- és Társadalomtudományi Kar, Budapesti Műszaki és Gazdaságtudományi Egyetem: Regulations of the BME GTK on the preparation of bachelor and master theses",
+        "url": "https://www.gtk.bme.hu/en/wp-content/uploads/sites/2/2021/05/Regulations-of-the-BME-GTK-on-the-preparation-of-bachelor-and-master-theses.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-bme-gtk-diplomski",
+    "unitId": "hu-bme-gtk",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Gazdaság- és Társadalomtudományi Kar, Budapesti Műszaki és Gazdaságtudományi Egyetem · diplomski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": false,
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Veličina slova: 12 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za diplomski rad. Boduje se: veličina slova, prored. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "veličina slova",
+      "prored"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Gazdaság- és Társadalomtudományi Kar, Budapesti Műszaki és Gazdaságtudományi Egyetem: Regulations of the BME GTK on the preparation of bachelor and master theses",
+        "url": "https://www.gtk.bme.hu/en/wp-content/uploads/sites/2/2021/05/Regulations-of-the-BME-GTK-on-the-preparation-of-bachelor-and-master-theses.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-de-ajk-zavrsni",
+    "unitId": "hu-de-ajk",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Állam- és Jogtudományi Kar, Debreceni Egyetem · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": false,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Boduje se: font, veličina slova, prored. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Állam- és Jogtudományi Kar, Debreceni Egyetem: Thesis",
+        "url": "https://jog.unideb.hu/en/thesis"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-de-ajk-diplomski",
+    "unitId": "hu-de-ajk",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Állam- és Jogtudományi Kar, Debreceni Egyetem · diplomski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": false,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za diplomski rad. Boduje se: font, veličina slova, prored. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Állam- és Jogtudományi Kar, Debreceni Egyetem: Thesis",
+        "url": "https://jog.unideb.hu/en/thesis"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-de-fok-diplomski",
+    "unitId": "hu-de-fok",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Fogorvostudományi Kar, Debreceni Egyetem · diplomski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 3,
+        "bottom": 2.5,
+        "left": 3
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 3 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za diplomski rad. Boduje se: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Fogorvostudományi Kar, Debreceni Egyetem: 2015 16 tok dipl c",
+        "url": "https://dental.unideb.hu/sites/default/files/upload_documents/2015-16_tok_dipl_c.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-de-mk-zavrsni",
+    "unitId": "hu-de-mk",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Műszaki Kar, Debreceni Egyetem · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Boduje se: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Műszaki Kar, Debreceni Egyetem: De mk thesis formatting requirements 0",
+        "url": "https://eng.unideb.hu/sites/default/files/de-mk_thesis_formatting_requirements_0.docx"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-de-mk-diplomski",
+    "unitId": "hu-de-mk",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Műszaki Kar, Debreceni Egyetem · diplomski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za diplomski rad. Boduje se: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Műszaki Kar, Debreceni Egyetem: De mk thesis formatting requirements 0",
+        "url": "https://eng.unideb.hu/sites/default/files/de-mk_thesis_formatting_requirements_0.docx"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-ekke-sve-zavrsni",
+    "unitId": "hu-ekke-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Eszterházy Károly Katolikus Egyetem · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Boduje se: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Eszterházy Károly Katolikus Egyetem: Eb82f738a9b367202f80eedd39c5ed0442f0f786",
+        "url": "https://uni-eszterhazy.hu/api/media/file/eb82f738a9b367202f80eedd39c5ed0442f0f786"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-ekke-sve-diplomski",
+    "unitId": "hu-ekke-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Eszterházy Károly Katolikus Egyetem · diplomski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za diplomski rad. Boduje se: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Eszterházy Károly Katolikus Egyetem: Eb82f738a9b367202f80eedd39c5ed0442f0f786",
+        "url": "https://uni-eszterhazy.hu/api/media/file/eb82f738a9b367202f80eedd39c5ed0442f0f786"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-ekke-bmk-zavrsni",
+    "unitId": "hu-ekke-bmk",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Bölcsészettudományi Kar, Eszterházy Károly Katolikus Egyetem · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Boduje se: font, veličina slova, prored, margine. Iz općih pravila ustanove: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Eszterházy Károly Katolikus Egyetem: Eb82f738a9b367202f80eedd39c5ed0442f0f786",
+        "url": "https://uni-eszterhazy.hu/api/media/file/eb82f738a9b367202f80eedd39c5ed0442f0f786"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-ekke-bmk-diplomski",
+    "unitId": "hu-ekke-bmk",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Bölcsészettudományi Kar, Eszterházy Károly Katolikus Egyetem · diplomski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za diplomski rad. Boduje se: font, veličina slova, prored, margine. Iz općih pravila ustanove: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Eszterházy Károly Katolikus Egyetem: Eb82f738a9b367202f80eedd39c5ed0442f0f786",
+        "url": "https://uni-eszterhazy.hu/api/media/file/eb82f738a9b367202f80eedd39c5ed0442f0f786"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-ekke-gtk-zavrsni",
+    "unitId": "hu-ekke-gtk",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Gazdaság- és Társadalomtudományi Kar, Eszterházy Károly Katolikus Egyetem · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Boduje se: font, veličina slova, prored, margine. Iz općih pravila ustanove: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Eszterházy Károly Katolikus Egyetem: Eb82f738a9b367202f80eedd39c5ed0442f0f786",
+        "url": "https://uni-eszterhazy.hu/api/media/file/eb82f738a9b367202f80eedd39c5ed0442f0f786"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-ekke-gtk-diplomski",
+    "unitId": "hu-ekke-gtk",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Gazdaság- és Társadalomtudományi Kar, Eszterházy Károly Katolikus Egyetem · diplomski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za diplomski rad. Boduje se: font, veličina slova, prored, margine. Iz općih pravila ustanove: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Eszterházy Károly Katolikus Egyetem: Eb82f738a9b367202f80eedd39c5ed0442f0f786",
+        "url": "https://uni-eszterhazy.hu/api/media/file/eb82f738a9b367202f80eedd39c5ed0442f0f786"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-ekke-mk-zavrsni",
+    "unitId": "hu-ekke-mk",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Művészeti Kar, Eszterházy Károly Katolikus Egyetem · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Boduje se: font, veličina slova, prored, margine. Iz općih pravila ustanove: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Eszterházy Károly Katolikus Egyetem: Eb82f738a9b367202f80eedd39c5ed0442f0f786",
+        "url": "https://uni-eszterhazy.hu/api/media/file/eb82f738a9b367202f80eedd39c5ed0442f0f786"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-ekke-mk-diplomski",
+    "unitId": "hu-ekke-mk",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Művészeti Kar, Eszterházy Károly Katolikus Egyetem · diplomski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za diplomski rad. Boduje se: font, veličina slova, prored, margine. Iz općih pravila ustanove: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Eszterházy Károly Katolikus Egyetem: Eb82f738a9b367202f80eedd39c5ed0442f0f786",
+        "url": "https://uni-eszterhazy.hu/api/media/file/eb82f738a9b367202f80eedd39c5ed0442f0f786"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-ekke-ik-zavrsni",
+    "unitId": "hu-ekke-ik",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Informatikai Kar, Eszterházy Károly Katolikus Egyetem · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Boduje se: font, veličina slova, prored, margine. Iz općih pravila ustanove: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Eszterházy Károly Katolikus Egyetem: Eb82f738a9b367202f80eedd39c5ed0442f0f786",
+        "url": "https://uni-eszterhazy.hu/api/media/file/eb82f738a9b367202f80eedd39c5ed0442f0f786"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-ekke-ik-diplomski",
+    "unitId": "hu-ekke-ik",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Informatikai Kar, Eszterházy Károly Katolikus Egyetem · diplomski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za diplomski rad. Boduje se: font, veličina slova, prored, margine. Iz općih pravila ustanove: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Eszterházy Károly Katolikus Egyetem: Eb82f738a9b367202f80eedd39c5ed0442f0f786",
+        "url": "https://uni-eszterhazy.hu/api/media/file/eb82f738a9b367202f80eedd39c5ed0442f0f786"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-ekke-pk-zavrsni",
+    "unitId": "hu-ekke-pk",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Pedagógiai Kar, Eszterházy Károly Katolikus Egyetem · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Boduje se: font, veličina slova, prored, margine. Iz općih pravila ustanove: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Eszterházy Károly Katolikus Egyetem: Eb82f738a9b367202f80eedd39c5ed0442f0f786",
+        "url": "https://uni-eszterhazy.hu/api/media/file/eb82f738a9b367202f80eedd39c5ed0442f0f786"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-ekke-pk-diplomski",
+    "unitId": "hu-ekke-pk",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Pedagógiai Kar, Eszterházy Károly Katolikus Egyetem · diplomski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za diplomski rad. Boduje se: font, veličina slova, prored, margine. Iz općih pravila ustanove: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Eszterházy Károly Katolikus Egyetem: Eb82f738a9b367202f80eedd39c5ed0442f0f786",
+        "url": "https://uni-eszterhazy.hu/api/media/file/eb82f738a9b367202f80eedd39c5ed0442f0f786"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-ekke-ttk-zavrsni",
+    "unitId": "hu-ekke-ttk",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Természettudományi Kar, Eszterházy Károly Katolikus Egyetem · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Boduje se: font, veličina slova, prored, margine. Iz općih pravila ustanove: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Eszterházy Károly Katolikus Egyetem: Eb82f738a9b367202f80eedd39c5ed0442f0f786",
+        "url": "https://uni-eszterhazy.hu/api/media/file/eb82f738a9b367202f80eedd39c5ed0442f0f786"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-ekke-ttk-diplomski",
+    "unitId": "hu-ekke-ttk",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Természettudományi Kar, Eszterházy Károly Katolikus Egyetem · diplomski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za diplomski rad. Boduje se: font, veličina slova, prored, margine. Iz općih pravila ustanove: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Eszterházy Károly Katolikus Egyetem: Eb82f738a9b367202f80eedd39c5ed0442f0f786",
+        "url": "https://uni-eszterhazy.hu/api/media/file/eb82f738a9b367202f80eedd39c5ed0442f0f786"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-ehe-sve-diplomski",
+    "unitId": "hu-ehe-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Evangélikus Hittudományi Egyetem · diplomski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1,
+      "margins": {
+        "top": 3,
+        "right": 3,
+        "bottom": 3,
+        "left": 3
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1",
+      "Margine: gore 3, dolje 3, lijevo 3, desno 3 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za diplomski rad. Boduje se: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Evangélikus Hittudományi Egyetem: Diplomamunka hataridok temabejelentes 2026 27",
+        "url": "https://uni.lutheran.hu/wp-content/uploads/2026/09/Diplomamunka-hataridok-temabejelentes-2026-27.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-kre-ajk-doktorski",
+    "unitId": "hu-kre-ajk",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial",
+    "profileLabel": "Állam- és Jogtudományi Kar, Károli Gáspár Református Egyetem · doktorski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za doktorski rad. Boduje se: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Állam- és Jogtudományi Kar, Károli Gáspár Református Egyetem: Službene upute",
+        "url": "https://ajk.kre.hu/images/doc2021/doktori/AJDI_Mukodesi_Szabalyzata_2021_06_28_2019_09_01.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-mte-sve-zavrsni",
+    "unitId": "hu-mte-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Magyar Táncművészeti Egyetem · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": false,
+      "checkMargins": true,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3.5
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Boduje se: font, veličina slova, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Magyar Táncművészeti Egyetem: Study matters",
+        "url": "https://mte.eu/en/study-matters/"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-mte-sve-diplomski",
+    "unitId": "hu-mte-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Magyar Táncművészeti Egyetem · diplomski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": false,
+      "checkMargins": true,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3.5
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za diplomski rad. Boduje se: font, veličina slova, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Magyar Táncművészeti Egyetem: Study matters",
+        "url": "https://mte.eu/en/study-matters/"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-me-ajk-zavrsni",
+    "unitId": "hu-me-ajk",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Állam- és Jogtudományi Kar, Miskolci Egyetem · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": false,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Boduje se: font, veličina slova, prored. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Állam- és Jogtudományi Kar, Miskolci Egyetem: Regulations for preparing the thesis",
+        "url": "https://jogikar.uni-miskolc.hu/files/4621/REGULATIONS%20FOR%20PREPARING%20THE%20THESIS.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-oe-amk-zavrsni",
+    "unitId": "hu-oe-amk",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Alba Regia Kar, Óbudai Egyetem · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": false,
+      "checkSpacing": false,
+      "checkMargins": true,
+      "margins": {
+        "top": 4,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3.5
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Margine: gore 4, dolje 2,5, lijevo 3,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Boduje se: margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Alba Regia Kar, Óbudai Egyetem: Ellenorzo lista szakdolgozat leadasa elott 2025",
+        "url": "https://amk.uni-obuda.hu/wp-content/uploads/2025/03/Ellenorzo_lista_szakdolgozat_leadasa_elott_2025.docx"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-oe-amk-diplomski",
+    "unitId": "hu-oe-amk",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Alba Regia Kar, Óbudai Egyetem · diplomski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": false,
+      "checkSpacing": false,
+      "checkMargins": true,
+      "margins": {
+        "top": 4,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3.5
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Margine: gore 4, dolje 2,5, lijevo 3,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za diplomski rad. Boduje se: margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Alba Regia Kar, Óbudai Egyetem: Ellenorzo lista szakdolgozat leadasa elott 2025",
+        "url": "https://amk.uni-obuda.hu/wp-content/uploads/2025/03/Ellenorzo_lista_szakdolgozat_leadasa_elott_2025.docx"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-oe-bgk-zavrsni",
+    "unitId": "hu-oe-bgk",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Bánki Donát Gépész és Biztonságtechnikai Mérnöki Kar, Óbudai Egyetem · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 4,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3.5
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 4, dolje 2,5, lijevo 3,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Boduje se: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Bánki Donát Gépész és Biztonságtechnikai Mérnöki Kar, Óbudai Egyetem: V6 Szakdolgozat Diplomamunka formai kovetelmeny",
+        "url": "https://bgk.uni-obuda.hu/wp-content/uploads/2026/06/V6_Szakdolgozat-Diplomamunka-formai-kovetelmeny.docx"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-oe-bgk-diplomski",
+    "unitId": "hu-oe-bgk",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Bánki Donát Gépész és Biztonságtechnikai Mérnöki Kar, Óbudai Egyetem · diplomski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 4,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3.5
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 4, dolje 2,5, lijevo 3,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za diplomski rad. Boduje se: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Bánki Donát Gépész és Biztonságtechnikai Mérnöki Kar, Óbudai Egyetem: V6 Szakdolgozat Diplomamunka formai kovetelmeny",
+        "url": "https://bgk.uni-obuda.hu/wp-content/uploads/2026/06/V6_Szakdolgozat-Diplomamunka-formai-kovetelmeny.docx"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-oe-kvk-zavrsni",
+    "unitId": "hu-oe-kvk",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Kandó Kálmán Villamosmérnöki Kar, Óbudai Egyetem · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 4,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3.5
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 4, dolje 2,5, lijevo 3,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Boduje se: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Kandó Kálmán Villamosmérnöki Kar, Óbudai Egyetem: Szakdolgozat diplomamunka",
+        "url": "https://kvk.uni-obuda.hu/szakdolgozat-diplomamunka/"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-oe-kvk-diplomski",
+    "unitId": "hu-oe-kvk",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Kandó Kálmán Villamosmérnöki Kar, Óbudai Egyetem · diplomski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 4,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3.5
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 4, dolje 2,5, lijevo 3,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za diplomski rad. Boduje se: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Kandó Kálmán Villamosmérnöki Kar, Óbudai Egyetem: Szakdolgozat diplomamunka",
+        "url": "https://kvk.uni-obuda.hu/szakdolgozat-diplomamunka/"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-orzse-sve-doktorski",
+    "unitId": "hu-orzse-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial",
+    "profileLabel": "Országos Rabbiképző - Zsidó Egyetem · doktorski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": false,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za doktorski rad. Boduje se: font, veličina slova, prored. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Országos Rabbiképző - Zsidó Egyetem: Doktori es Habilitacios Szabalyzat 2014",
+        "url": "https://or-zse.hu/wp-content/uploads/2024/05/Doktori-es-Habilitacios-Szabalyzat-2014.pdf"
+      },
+      {
+        "title": "Országos Rabbiképző - Zsidó Egyetem: Službene upute",
+        "url": "https://or-zse.hu/wp-content/uploads/2026/11/DSZ_2026.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-ppke-btk-zavrsni",
+    "unitId": "hu-ppke-btk",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Bölcsészet- és Társadalomtudományi Kar, Pázmány Péter Katolikus Egyetem · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": false,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Boduje se: font, veličina slova, prored. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Bölcsészet- és Társadalomtudományi Kar, Pázmány Péter Katolikus Egyetem: Amit a BA s szakdolgozatirashoz idejekoran tudni kell",
+        "url": "https://btk.ppke.hu/storage/tinymce/uploads/Amit-a--BA--s-szakdolgozatirashoz-idejekoran-tudni-kell.pdf?u=1d99iZ"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-pte-kpvk-zavrsni",
+    "unitId": "hu-pte-kpvk",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Kultúratudományi, Pedagógusképző és Vidékfejlesztési Kar, Pécsi Tudományegyetem · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3.5
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Boduje se: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Kultúratudományi, Pedagógusképző és Vidékfejlesztési Kar, Pécsi Tudományegyetem: Szakdolgozat keszitesi utmutato kt hatarozattal",
+        "url": "https://kpvk.pte.hu/sites/kpvk.pte.hu/files/szakdolgozat_keszitesi_utmutato_kt_hatarozattal.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-se-sve-doktorski",
+    "unitId": "hu-se-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial",
+    "profileLabel": "Semmelweis Egyetem · doktorski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 3,
+        "right": 3,
+        "bottom": 3,
+        "left": 3
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 3, dolje 3, lijevo 3, desno 3 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za doktorski rad. Boduje se: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Semmelweis Egyetem: ANG KH Uj Doktori Szabalyzat Mellekletei 2021aprilisszenatusrahonlapra 1",
+        "url": "https://semmelweis.hu/phd/files/2022/03/ANG_KH_Uj-Doktori-Szabalyzat-Mellekletei-2021aprilisszenatusrahonlapra-1.docx"
+      },
+      {
+        "title": "Semmelweis Egyetem: ORGANIZATIONAL AND OPERATIONAL RULES after 1 september 2020",
+        "url": "https://semmelweis.hu/phd/files/2023/09/ORGANIZATIONAL-AND-OPERATIONAL-RULES-after-1-september-2020.docx"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-se-aok-diplomski",
+    "unitId": "hu-se-aok",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Általános Orvostudományi Kar, Semmelweis Egyetem · diplomski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": false,
+      "checkMargins": false,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za diplomski rad. Boduje se: font, veličina slova. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Általános Orvostudományi Kar, Semmelweis Egyetem: Thesis requirements MED",
+        "url": "https://semmelweis.hu/registrar/files/2025/10/thesis_requirements_MED.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-se-aok-doktorski",
+    "unitId": "hu-se-aok",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial",
+    "profileLabel": "Általános Orvostudományi Kar, Semmelweis Egyetem · doktorski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 3,
+        "right": 3,
+        "bottom": 3,
+        "left": 3
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 3, dolje 3, lijevo 3, desno 3 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za doktorski rad. Boduje se: font, veličina slova, prored, margine. Iz općih pravila ustanove: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Semmelweis Egyetem: ANG KH Uj Doktori Szabalyzat Mellekletei 2021aprilisszenatusrahonlapra 1",
+        "url": "https://semmelweis.hu/phd/files/2022/03/ANG_KH_Uj-Doktori-Szabalyzat-Mellekletei-2021aprilisszenatusrahonlapra-1.docx"
+      },
+      {
+        "title": "Semmelweis Egyetem: ORGANIZATIONAL AND OPERATIONAL RULES after 1 september 2020",
+        "url": "https://semmelweis.hu/phd/files/2023/09/ORGANIZATIONAL-AND-OPERATIONAL-RULES-after-1-september-2020.docx"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-se-gytk-doktorski",
+    "unitId": "hu-se-gytk",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial",
+    "profileLabel": "Gyógyszerésztudományi Kar, Semmelweis Egyetem · doktorski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 3,
+        "right": 3,
+        "bottom": 3,
+        "left": 3
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 3, dolje 3, lijevo 3, desno 3 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za doktorski rad. Boduje se: font, veličina slova, prored, margine. Iz općih pravila ustanove: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Semmelweis Egyetem: ANG KH Uj Doktori Szabalyzat Mellekletei 2021aprilisszenatusrahonlapra 1",
+        "url": "https://semmelweis.hu/phd/files/2022/03/ANG_KH_Uj-Doktori-Szabalyzat-Mellekletei-2021aprilisszenatusrahonlapra-1.docx"
+      },
+      {
+        "title": "Semmelweis Egyetem: ORGANIZATIONAL AND OPERATIONAL RULES after 1 september 2020",
+        "url": "https://semmelweis.hu/phd/files/2023/09/ORGANIZATIONAL-AND-OPERATIONAL-RULES-after-1-september-2020.docx"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-se-fok-doktorski",
+    "unitId": "hu-se-fok",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial",
+    "profileLabel": "Fogorvostudományi Kar, Semmelweis Egyetem · doktorski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 3,
+        "right": 3,
+        "bottom": 3,
+        "left": 3
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 3, dolje 3, lijevo 3, desno 3 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za doktorski rad. Boduje se: font, veličina slova, prored, margine. Iz općih pravila ustanove: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Semmelweis Egyetem: ANG KH Uj Doktori Szabalyzat Mellekletei 2021aprilisszenatusrahonlapra 1",
+        "url": "https://semmelweis.hu/phd/files/2022/03/ANG_KH_Uj-Doktori-Szabalyzat-Mellekletei-2021aprilisszenatusrahonlapra-1.docx"
+      },
+      {
+        "title": "Semmelweis Egyetem: ORGANIZATIONAL AND OPERATIONAL RULES after 1 september 2020",
+        "url": "https://semmelweis.hu/phd/files/2023/09/ORGANIZATIONAL-AND-OPERATIONAL-RULES-after-1-september-2020.docx"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-se-etk-zavrsni",
+    "unitId": "hu-se-etk",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Egészségtudományi Kar, Semmelweis Egyetem · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Boduje se: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Egészségtudományi Kar, Semmelweis Egyetem: Guidelines thesis 2023",
+        "url": "https://semmelweis.hu/etk/files/2026/07/Guidelines_thesis_2023.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-se-etk-diplomski",
+    "unitId": "hu-se-etk",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Egészségtudományi Kar, Semmelweis Egyetem · diplomski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za diplomski rad. Boduje se: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Egészségtudományi Kar, Semmelweis Egyetem: Guidelines thesis 2023",
+        "url": "https://semmelweis.hu/etk/files/2026/07/Guidelines_thesis_2023.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-se-etk-doktorski",
+    "unitId": "hu-se-etk",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial",
+    "profileLabel": "Egészségtudományi Kar, Semmelweis Egyetem · doktorski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 3,
+        "right": 3,
+        "bottom": 3,
+        "left": 3
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 3, dolje 3, lijevo 3, desno 3 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za doktorski rad. Boduje se: font, veličina slova, prored, margine. Iz općih pravila ustanove: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Semmelweis Egyetem: ANG KH Uj Doktori Szabalyzat Mellekletei 2021aprilisszenatusrahonlapra 1",
+        "url": "https://semmelweis.hu/phd/files/2022/03/ANG_KH_Uj-Doktori-Szabalyzat-Mellekletei-2021aprilisszenatusrahonlapra-1.docx"
+      },
+      {
+        "title": "Semmelweis Egyetem: ORGANIZATIONAL AND OPERATIONAL RULES after 1 september 2020",
+        "url": "https://semmelweis.hu/phd/files/2023/09/ORGANIZATIONAL-AND-OPERATIONAL-RULES-after-1-september-2020.docx"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-se-ekk-doktorski",
+    "unitId": "hu-se-ekk",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial",
+    "profileLabel": "Egészségügyi Közszolgálati Kar, Semmelweis Egyetem · doktorski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 3,
+        "right": 3,
+        "bottom": 3,
+        "left": 3
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 3, dolje 3, lijevo 3, desno 3 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za doktorski rad. Boduje se: font, veličina slova, prored, margine. Iz općih pravila ustanove: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Semmelweis Egyetem: ANG KH Uj Doktori Szabalyzat Mellekletei 2021aprilisszenatusrahonlapra 1",
+        "url": "https://semmelweis.hu/phd/files/2022/03/ANG_KH_Uj-Doktori-Szabalyzat-Mellekletei-2021aprilisszenatusrahonlapra-1.docx"
+      },
+      {
+        "title": "Semmelweis Egyetem: ORGANIZATIONAL AND OPERATIONAL RULES after 1 september 2020",
+        "url": "https://semmelweis.hu/phd/files/2023/09/ORGANIZATIONAL-AND-OPERATIONAL-RULES-after-1-september-2020.docx"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-se-pak-doktorski",
+    "unitId": "hu-se-pak",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial",
+    "profileLabel": "Pető András Kar, Semmelweis Egyetem · doktorski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 3,
+        "right": 3,
+        "bottom": 3,
+        "left": 3
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 3, dolje 3, lijevo 3, desno 3 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za doktorski rad. Boduje se: font, veličina slova, prored, margine. Iz općih pravila ustanove: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Semmelweis Egyetem: ANG KH Uj Doktori Szabalyzat Mellekletei 2021aprilisszenatusrahonlapra 1",
+        "url": "https://semmelweis.hu/phd/files/2022/03/ANG_KH_Uj-Doktori-Szabalyzat-Mellekletei-2021aprilisszenatusrahonlapra-1.docx"
+      },
+      {
+        "title": "Semmelweis Egyetem: ORGANIZATIONAL AND OPERATIONAL RULES after 1 september 2020",
+        "url": "https://semmelweis.hu/phd/files/2023/09/ORGANIZATIONAL-AND-OPERATIONAL-RULES-after-1-september-2020.docx"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-sze-ahjk-zavrsni",
+    "unitId": "hu-sze-ahjk",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Audi Hungaria Járműmérnöki Kar, Széchenyi István Egyetem · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": false,
+      "font": [
+        "Tahoma"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Tahoma",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Boduje se: font, veličina slova, prored. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Audi Hungaria Járműmérnöki Kar, Széchenyi István Egyetem: AHJK Szakdolgozat es Diplomamunka ellenorzo lista",
+        "url": "https://ahjk.sze.hu/wp-content/uploads/2026/11/AHJK-Szakdolgozat-es-Diplomamunka-ellenorzo-lista.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-sze-ahjk-diplomski",
+    "unitId": "hu-sze-ahjk",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Audi Hungaria Járműmérnöki Kar, Széchenyi István Egyetem · diplomski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": false,
+      "font": [
+        "Tahoma"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Tahoma",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za diplomski rad. Boduje se: font, veličina slova, prored. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Audi Hungaria Járműmérnöki Kar, Széchenyi István Egyetem: AHJK Szakdolgozat es Diplomamunka ellenorzo lista",
+        "url": "https://ahjk.sze.hu/wp-content/uploads/2026/11/AHJK-Szakdolgozat-es-Diplomamunka-ellenorzo-lista.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-szte-etszk-zavrsni",
+    "unitId": "hu-szte-etszk",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Egészségtudományi és Szociális Képzési Kar, Szegedi Tudományegyetem · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": false,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Times New Roman"
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Boduje se: font, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Egészségtudományi és Szociális Képzési Kar, Szegedi Tudományegyetem: Download php",
+        "url": "https://etszk.u-szeged.hu/download.php?docID=151914"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-szte-etszk-diplomski",
+    "unitId": "hu-szte-etszk",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Egészségtudományi és Szociális Képzési Kar, Szegedi Tudományegyetem · diplomski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": false,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Times New Roman"
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za diplomski rad. Boduje se: font, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Egészségtudományi és Szociális Képzési Kar, Szegedi Tudományegyetem: Download php",
+        "url": "https://etszk.u-szeged.hu/download.php?docID=151914"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-szte-fok-diplomski",
+    "unitId": "hu-szte-fok",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Fogorvostudományi Kar, Szegedi Tudományegyetem · diplomski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": false,
+      "checkMargins": true,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3.5
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za diplomski rad. Boduje se: font, veličina slova, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Fogorvostudományi Kar, Szegedi Tudományegyetem: Download php",
+        "url": "https://www.stoma.u-szeged.hu/download.php?docID=158714"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-szte-mgk-zavrsni",
+    "unitId": "hu-szte-mgk",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Mezőgazdasági Kar, Szegedi Tudományegyetem · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Boduje se: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Mezőgazdasági Kar, Szegedi Tudományegyetem: Download php",
+        "url": "https://mgk.u-szeged.hu/download.php?docID=191553"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-szte-mgk-diplomski",
+    "unitId": "hu-szte-mgk",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Mezőgazdasági Kar, Szegedi Tudományegyetem · diplomski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za diplomski rad. Boduje se: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Mezőgazdasági Kar, Szegedi Tudományegyetem: Download php",
+        "url": "https://mgk.u-szeged.hu/download.php?docID=191553"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-szte-ttik-zavrsni",
+    "unitId": "hu-szte-ttik",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Természettudományi és Informatikai Kar, Szegedi Tudományegyetem · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Boduje se: veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Természettudományi és Informatikai Kar, Szegedi Tudományegyetem: Download php",
+        "url": "https://sci.u-szeged.hu/download.php?docID=50365"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-szte-ttik-diplomski",
+    "unitId": "hu-szte-ttik",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Természettudományi és Informatikai Kar, Szegedi Tudományegyetem · diplomski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za diplomski rad. Boduje se: veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Természettudományi és Informatikai Kar, Szegedi Tudományegyetem: Download php",
+        "url": "https://sci.u-szeged.hu/download.php?docID=50365"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-szfe-sve-zavrsni",
+    "unitId": "hu-szfe-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Színház- és Filmművészeti Egyetem · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Boduje se: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Színház- és Filmművészeti Egyetem: Sz FE Szakdolgozat fomai kov rendszere 2023 04 05",
+        "url": "https://szfe.hu/wp-content/uploads/2023/10/SzFE-Szakdolgozat-fomai-kov.-rendszere-2023.04.05_.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-szfe-sve-diplomski",
+    "unitId": "hu-szfe-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Színház- és Filmművészeti Egyetem · diplomski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za diplomski rad. Boduje se: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Színház- és Filmművészeti Egyetem: Sz FE Szakdolgozat fomai kov rendszere 2023 04 05",
+        "url": "https://szfe.hu/wp-content/uploads/2023/10/SzFE-Szakdolgozat-fomai-kov.-rendszere-2023.04.05_.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-edutus-sve-zavrsni",
+    "unitId": "hu-edutus-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Edutus Egyetem · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": false,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Boduje se: font, veličina slova, prored. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Edutus Egyetem: Ttmutat E szakdolgozat kasz°tashez2022csz",
+        "url": "https://www.edutus.hu/wp-content/uploads/2023/11/ttmutatE-szakdolgozat-kasz%C2%B0tashez2022csz.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "hu-edutus-sve-diplomski",
+    "unitId": "hu-edutus-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Edutus Egyetem · diplomski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": false,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za diplomski rad. Boduje se: font, veličina slova, prored. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Edutus Egyetem: Ttmutat E szakdolgozat kasz°tashez2022csz",
+        "url": "https://www.edutus.hu/wp-content/uploads/2023/11/ttmutatE-szakdolgozat-kasz%C2%B0tashez2022csz.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
   }
 ]

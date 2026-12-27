@@ -8508,6 +8508,262 @@
     {
       "profileId": "it-universita-degli-studi-roma-tre-economia-doktorski",
       "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-nke-sve-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-nke-antk-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-nke-hhk-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-nke-rtk-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-nke-vtk-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-nke-nitk-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-bme-gtk-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-bme-gtk-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-de-ajk-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-de-ajk-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-de-fok-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-de-mk-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-de-mk-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-ekke-sve-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-ekke-sve-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-ekke-bmk-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-ekke-bmk-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-ekke-gtk-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-ekke-gtk-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-ekke-mk-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-ekke-mk-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-ekke-ik-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-ekke-ik-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-ekke-pk-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-ekke-pk-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-ekke-ttk-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-ekke-ttk-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-ehe-sve-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-kre-ajk-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-mte-sve-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-mte-sve-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-me-ajk-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-oe-amk-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-oe-amk-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-oe-bgk-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-oe-bgk-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-oe-kvk-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-oe-kvk-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-orzse-sve-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-ppke-btk-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-pte-kpvk-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-se-sve-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-se-aok-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-se-aok-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-se-gytk-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-se-fok-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-se-etk-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-se-etk-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-se-etk-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-se-ekk-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-se-pak-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-sze-ahjk-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-sze-ahjk-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-szte-etszk-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-szte-etszk-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-szte-fok-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-szte-mgk-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-szte-mgk-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-szte-ttik-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-szte-ttik-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-szfe-sve-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-szfe-sve-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-edutus-sve-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "hu-edutus-sve-diplomski",
+      "offeredOptionCount": 0
     }
   ],
   "rows": [
@@ -25854,7 +26110,7 @@
     }
   ],
   "summary": {
-    "profileCount": 2127,
+    "profileCount": 2191,
     "profileOptionCount": 2121,
     "rowCount": 2121,
     "fixerCount": 6,

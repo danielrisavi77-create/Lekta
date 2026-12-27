@@ -197,3 +197,22 @@ describe('naslovnice na njemackom i francuskom', () => {
     expect(nadeno?.unitId).toBe(unitId);
   });
 });
+
+describe('naslovnice na madarskom', () => {
+  const popis = [{
+    id: 'hu-pecs', country: 'HU', countryName: 'HU', name: 'Pécsi Tudományegyetem',
+    units: [{ id: 'hu-pecs-sve', name: 'Cijela ustanova' }, { id: 'hu-pecs-btk', name: 'Bölcsészettudományi Kar' }],
+  }] as unknown as WorldInstitution[];
+  const read = (tekst: string) => detectWorldCover(popis, `Pécsi Tudományegyetem\nBölcsészettudományi Kar\n${tekst}`, () => null);
+
+  it.each([
+    ['Szakdolgozat\nEgy példa', 'final'],
+    ['Diplomamunka\nEgy példa', 'graduate'],
+    ['Doktori (PhD) értekezés\nEgy példa', 'doctoral'],
+    // Rijec iza sadrzaja nije na naslovnici, pa ne odlucuje o vrsti rada.
+    ['Egy példa\nTartalomjegyzék\nSzakdolgozat', null],
+  ])('%j', (tekst, workType) => {
+    expect(read(tekst)?.unitId).toBe('hu-pecs-btk');
+    expect(read(tekst)?.workType ?? null).toBe(workType);
+  });
+});
