@@ -1,0 +1,304 @@
+{
+ "izvor": "discovery/svijet/nalazi/at.json",
+ "commit": "46c5da8f87b1b65bb382d3876ddc77e77cb2651b",
+ "sjeme": "svijet-provjera-1",
+ "provjereno": "2026-12-27",
+ "nacin": "Izvedeni nalazi iz repozitorija, bez izvornih presuda crawlera. Iz svakog nalazi[].dokumenti uzeta je adresa uz oznaku ustanove, zatim uzorak(..., x => x.url, 40). SHA-256 je otisak izvornih bajtova. Model je pregledao sadržaj i odabrane ulomke nakon podudaranja cijelog otiska, za skenove i OCR ili prikaz stranice. Točno znači upute za izradu završnog, diplomskog ili doktorskog rada s barem dvije stavke oblikovanja. Nepotvrđeni sadržaj ostaje bez ocjene. Zbroj se odnosi samo na ocijenjene nalaze.",
+ "zbroj": {
+  "uzorak": 40,
+  "tocno": 38,
+  "netocno": 0,
+  "nijeProvjereno": 2,
+  "sve": "38/38"
+ },
+ "nalazi": [
+  {
+   "n": 1,
+   "ustanova": "at-medizinische-universitat-wien-sve",
+   "sha256": "ca1ca350c01cdb91cb1b1c4c1c8a87e84b242ac40a74f599b3657742e82c3ba5",
+   "url": "https://www.meduniwien.ac.at/web/studierende/mein-studium/doctoral-programme-of-applied-medical-science-un-790-202/doctoral-thesis/doctoral-thesis-submission/",
+   "tocno": true
+  },
+  {
+   "n": 2,
+   "ustanova": "at-umit-tirol-privatuniversitat-fur-gesundheitswissenschaften-u-sve",
+   "sha256": "d01205fe4a54311e6ad155704ac83341c7175727ff152a89c2dd452969cae9ab",
+   "url": "https://www.umit-tirol.at/data.cfm?vpath=ma-wartbare-inhalte/ma-downloadfiles/leitfaden-bwgst-ablauf-bachelorarbeit_stand-09-2026_23092026&download=yes",
+   "tocno": true
+  },
+  {
+   "n": 3,
+   "ustanova": "at-medizinische-universitat-wien-sve",
+   "sha256": "281d1accffdc30b7be6ae336a6cf6f3cf8c21247224b1260f42147c9743f1232",
+   "url": "https://www.meduniwien.ac.at/web/en/studierende/mein-studium/doctoral-programme-of-applied-medical-science-un-790-202/doctoral-thesis/doctoral-thesis-submission/",
+   "tocno": true
+  },
+  {
+   "n": 4,
+   "ustanova": "at-private-padagogische-hochschule-der-diozese-linz-sve",
+   "sha256": "064a0a0f633a6701bf3dfe61275e2843b235904e3e1cd1edaeb91068e143a7e7",
+   "url": null,
+   "tocno": true,
+   "urlIzostavljen": "Poveznica s javnim kontrolnim kodom za preuzimanje."
+  },
+  {
+   "n": 5,
+   "ustanova": "at-modul-university-vienna-sve",
+   "sha256": "4a39d68ea77b07b1ba1e6a9dbce92c5608337a8dc90ace65a1e9b7026857779f",
+   "url": "https://aas.modul.ac.at/MU/MUDoc.pl?file=doc346.pdf&did=346",
+   "tocno": true,
+   "razlog": "Završni projekt, prored 1,5 i margine 2,54 cm."
+  },
+  {
+   "n": 6,
+   "ustanova": "at-padagogische-hochschule-viktor-frankl-hochschule-sve",
+   "sha256": "0405f5892b55c3d9f77dba2f4673d7da7dba2c9bb4a9ba312199b12a60c5e58c",
+   "url": "https://www.phk.ac.at/fileadmin-ph_kaernten/user_upload/Studium/Primarstufe/Guideline_Bachelorarbeit_Primar_Dezember_2025.pdf",
+   "tocno": true
+  },
+  {
+   "n": 7,
+   "ustanova": "at-montanuniversitat-leoben-sve",
+   "sha256": "6bd14933de9acc697fbba0fb071b6996c6272b12243bad05f39b80b096a7e9e7",
+   "url": "https://wbw.unileoben.ac.at/fileadmin/shares/unileoben/lehrstuehle_department_institute/wbw/docs/2023_Template-Thesis_WBW_Rev10_EN.docx",
+   "tocno": true
+  },
+  {
+   "n": 8,
+   "ustanova": "at-kirchliche-padagogische-hochschule-wien-niederosterreich-sve",
+   "sha256": "9296070704e1e8ae108395a2bef85f30d2be07b06799254082c1dfd4d7eb539d",
+   "url": "https://kphvie.ac.at/fileadmin/Dateien_KPH/Ausbildung_Allgemein/Masterstudium_Primarstufe/MA_Dokumentvorlage_Primarstufe_20250911.docx",
+   "tocno": true
+  },
+  {
+   "n": 9,
+   "ustanova": "at-bertha-von-suttner-privatuniversitat-st-polten-gmbh-sve",
+   "sha256": "bcd733e5fbfa87010ec48f7a06654576df92ba202d268de907264152a1652d4a",
+   "url": "https://suttneruni.at/sites/default/files/2021-02/BSU%20Richtlinien%20Abschlussarbeiten_20210208.pdf",
+   "tocno": true
+  },
+  {
+   "n": 10,
+   "ustanova": "at-umit-tirol-privatuniversitat-fur-gesundheitswissenschaften-u-sve",
+   "sha256": "488ed2487647f511a1b785d8e7477e40b121be4acaa57085336622881322d3ba",
+   "url": "https://www.umit-tirol.at/data.cfm?vpath=ma-wartbare-inhalte/ma-downloadfiles/05k8-leitfaden---abschlussarbeit-ulg-mediation-amp-konfliktmanagement201458&download=yes",
+   "tocno": true
+  },
+  {
+   "n": 11,
+   "ustanova": "at-universitat-mozarteum-salzburg-sve",
+   "sha256": "41ff5bfbb38037217e8d27231e77f2916aa34b40ef92c1a163f14caeeb5983a2",
+   "url": "https://apex.moz.ac.at/apex/mbl/pdf/959809",
+   "tocno": null,
+   "razlog": "robots.txt vraća HTTP 503"
+  },
+  {
+   "n": 12,
+   "ustanova": "at-padagogische-hochschule-tirol-sve",
+   "sha256": "1fe05fed2d9f28dfa6464db1f538705fb6c37d7f16a82784cc1dc3cf80de2cc8",
+   "url": "https://cms.ph-tirol.ac.at/documents/Abschlussarbeit_Vorlage.docx",
+   "tocno": true
+  },
+  {
+   "n": 13,
+   "ustanova": "at-karl-franzens-universitat-graz-sve",
+   "sha256": "ed544f59d567b636394dffb735b2cd7513bdce8e9ae815e28c9fc1986b5b04f6",
+   "url": "https://static.uni-graz.at/fileadmin/_files/_nawi_sites/_biologie/StudienserviceFiles/Abschlussarbeiten-Vorlage_Begleitschreiben_Februar2024.pdf",
+   "tocno": true,
+   "razlog": "Popratne upute za upotrebu predloška pri oblikovanju rada."
+  },
+  {
+   "n": 14,
+   "ustanova": "at-paris-lodron-universitat-salzburg-sve",
+   "sha256": "4e9e6abf626e647ebac7b6acac78a0248f95d423383eb3191d7d21764490125d",
+   "url": "https://www.plus.ac.at/wp-content/uploads/2026/05/Leitfaden_Druck_von_Abschlussarbeiten_130226-1.pdf",
+   "tocno": true
+  },
+  {
+   "n": 15,
+   "ustanova": "at-private-padagogische-hochschule-der-diozese-linz-sve",
+   "sha256": "12c004759dd93b4995e78fc495f273513728d8c2372148519791718ce8ad687d",
+   "url": null,
+   "tocno": true,
+   "urlIzostavljen": "Poveznica s javnim kontrolnim kodom za preuzimanje."
+  },
+  {
+   "n": 16,
+   "ustanova": "at-paris-lodron-universitat-salzburg-sve",
+   "sha256": "83ee030fa18b4b08232055a78d571a594c47e7fb4747e8854b556a2a11c2fd4f",
+   "url": "https://www.plus.ac.at/wp-content/uploads/2026/11/Merkblatt_Abschlussarbeiten_Schallmoser_November-2026.pdf",
+   "tocno": true
+  },
+  {
+   "n": 17,
+   "ustanova": "at-medizinische-universitat-innsbruck-sve",
+   "sha256": "28e34472d385c094ccdd89ef29e6ce37e3bd8cb2fafd38a742a0e82b78e7277d",
+   "url": "https://www.i-med.ac.at/studium/formulare/phd/richtlinie-zur-erstellung-einer-diplomarbeit-und-masterarbeit_19-12-2018.pdf",
+   "tocno": true
+  },
+  {
+   "n": 18,
+   "ustanova": "at-karl-franzens-universitat-graz-sve",
+   "sha256": "1ca579f387500f8162feec35bb9512017302e7d670c28411be6242b2cb603e33",
+   "url": "https://static.uni-graz.at/fileadmin/_files/_nawi_sites/_biologie/StudienserviceFiles/Thesis-Template_Explanations_February2024.pdf",
+   "tocno": true
+  },
+  {
+   "n": 19,
+   "ustanova": "at-padagogische-hochschule-viktor-frankl-hochschule-sve",
+   "sha256": "90fd489cc6ba0210a84da896efd953cd85231b8c22e8791e7b8af3c5ffc95985",
+   "url": "https://www.phk.ac.at/fileadmin-ph_kaernten/user_upload/Studium/Studienguide/Abschlussarbeiten/Master_Primar/Guideline_Masterarbeiten_Primar_122025.pdf",
+   "tocno": true
+  },
+  {
+   "n": 20,
+   "ustanova": "at-universitat-mozarteum-salzburg-sve",
+   "sha256": "098097b7ee2e3885b88cd7116b0951b3f7c3acccf2bc16ad0c88bef5f639d1f1",
+   "url": "https://apex.moz.ac.at/apex/mbl/pdf/832133",
+   "tocno": null,
+   "razlog": "robots.txt vraća HTTP 503"
+  },
+  {
+   "n": 21,
+   "ustanova": "at-paris-lodron-universitat-salzburg-sve",
+   "sha256": "5ef5bd6e5d9644db79628ec30b8d1b7a9f92667560375e52e6a23311e49f1c38",
+   "url": "https://www.plus.ac.at/wp-content/uploads/2026/10/Leitfaden-fuer-die-Anmeldung-Einreichung-und-Beurteilung-der-Masterarbeit_WiWi_ab-Okt-2026.pdf",
+   "tocno": true
+  },
+  {
+   "n": 22,
+   "ustanova": "at-montanuniversitat-leoben-sve",
+   "sha256": "2d4426ec76a0c4a5b1937b65328560f18608676261e21293cce2ca1ea2cd5aff",
+   "url": "https://www.unileoben.ac.at/fileadmin/shares/unileoben/lehrstuehle_department_institute/avaw/dateien/lehre/Vorlage_Abschlussarbeit.docx",
+   "tocno": true
+  },
+  {
+   "n": 23,
+   "ustanova": "at-kirchliche-padagogische-hochschule-wien-niederosterreich-sve",
+   "sha256": "169ad161213785ec214876fe873d49854090c34db83a1d4f5e70c4d123adbd98",
+   "url": "https://kphvie.ac.at/fileadmin/Dateien_KPH/Ausbildung_Allgemein/Bachelorarbeit/BA_Dokumentvorlage_Primarstufe_20261019.docx",
+   "tocno": true
+  },
+  {
+   "n": 24,
+   "ustanova": "at-universitat-wien-sve",
+   "sha256": "315a871b13d9a2280897967b66d32d8741207edd27f3859a45b8e682e5cada2e",
+   "url": "https://spl-ksa.univie.ac.at/fileadmin/user_upload/spl-ksa/Schreibrichtlinien/Richtlinien_fuer_das_Verfassen_wissenschaftlicher_Arbeiten_in_der_KSA2026.pdf",
+   "tocno": true
+  },
+  {
+   "n": 25,
+   "ustanova": "at-private-padagogische-hochschule-der-diozese-linz-sve",
+   "sha256": "6fa5aae99fbd91158f72cd8e68981e7b97ca587b53f5145ef6839f0a7be50c31",
+   "url": null,
+   "tocno": true,
+   "urlIzostavljen": "Poveznica s javnim kontrolnim kodom za preuzimanje."
+  },
+  {
+   "n": 26,
+   "ustanova": "at-padagogische-hochschule-viktor-frankl-hochschule-sve",
+   "sha256": "a1e0ba665e485b76abbac85364e53f4e079e5be9e2b3517924af88734c85c824",
+   "url": "https://www.phk.ac.at/fileadmin-ph_kaernten/user_upload/Studium/Studienguide/Abschlussarbeiten/Master_AB/Guideline_Masterarbeiten_SEK_AB_Mai26.pdf",
+   "tocno": true
+  },
+  {
+   "n": 27,
+   "ustanova": "at-universitat-wien-sve",
+   "sha256": "18a955e11ce82e550859deb66f1c33045a013d868895660831fc1c9dc094c1ef",
+   "url": "https://ssc-rechtswissenschaften.univie.ac.at/fileadmin/user_upload/ssc-rechtswissenschaften/Formulare/IREWI/Master_IREWI/Leitfaden_Masterarbeit_Internationale_Rechtswissenschaften_BF.pdf",
+   "tocno": true
+  },
+  {
+   "n": 28,
+   "ustanova": "at-private-padagogische-hochschule-der-diozese-linz-sve",
+   "sha256": "5cd037178479726bc7fe625b9f4a04aef524d2e5e62a4c6420283b09e11ae4d6",
+   "url": null,
+   "tocno": true,
+   "urlIzostavljen": "Poveznica s javnim kontrolnim kodom za preuzimanje."
+  },
+  {
+   "n": 29,
+   "ustanova": "at-padagogische-hochschule-viktor-frankl-hochschule-sve",
+   "sha256": "40829382df09a5ff19e74e03b2529983245e87d542ba9128487014b7d2cb46fb",
+   "url": "https://www.phk.ac.at/fileadmin-ph_kaernten/user_upload/Studium/Studienguide/Abschlussarbeiten/Guideline_Bachelorarbeit_Elementar_Dezember2025.pdf",
+   "tocno": true
+  },
+  {
+   "n": 30,
+   "ustanova": "at-paris-lodron-universitat-salzburg-sve",
+   "sha256": "d5c80dfe478fcadbb7da27d25f535b3602cc593a70fd308cdd2aa750f81b1fc2",
+   "url": "https://www.plus.ac.at/wp-content/uploads/2026/10/Leitfaden-fuer-die-Anmeldung-Einreichung-und-Beurteilung-der-Dissertation-RW_ab-September-2026.pdf",
+   "tocno": true
+  },
+  {
+   "n": 31,
+   "ustanova": "at-paris-lodron-universitat-salzburg-sve",
+   "sha256": "6a57207baecafa92efd0899e36827e94dd4e59021dcf6f2de66f794362121e74",
+   "url": "https://www.plus.ac.at/wp-content/uploads/2026/02/Leitfaden_Druck_von_Abschlussarbeiten_161225.pdf",
+   "tocno": true
+  },
+  {
+   "n": 32,
+   "ustanova": "at-universitat-innsbruck-sve",
+   "sha256": "d877239fe362f672be6125cc8944fd9d17b2b9902511a7c70c55d5622ba9cedf",
+   "url": "https://www.uibk.ac.at/media/filer_public/93/d4/93d46e32-da77-4922-9f1e-d5cbed0622a3/leitfaden-fur-die-erstellung-von-masterarbeiten_fdfsprachen_2026_3.pdf",
+   "tocno": true
+  },
+  {
+   "n": 33,
+   "ustanova": "at-karl-franzens-universitat-graz-sve",
+   "sha256": "1f1bef660f84d08b07bbc85c085535ca32b050d9d716659c8f4c3af44251c72d",
+   "url": "https://static.uni-graz.at/fileadmin/_files/_rewi_sites/_oeffentliches-recht/DA_Diss/Bezemek_Diplomarbeits-Leitfaden.pdf",
+   "tocno": true
+  },
+  {
+   "n": 34,
+   "ustanova": "at-universitat-wien-sve",
+   "sha256": "c30f2e1fda1c68a301bc25de5458e02907e879242467b5d9cc161be28b1d2a8b",
+   "url": "https://demography.univie.ac.at/master-programme-global-demography/how-to-complete-your-masters-programme",
+   "tocno": true
+  },
+  {
+   "n": 35,
+   "ustanova": "at-paris-lodron-universitat-salzburg-sve",
+   "sha256": "5ddc3f1b6b523c24ef719cdf8a266a2861c987d126c70c84088bd4b6e0c3f411",
+   "url": "https://www.plus.ac.at/wp-content/uploads/2026/10/Leitfaden-fuer-die-Anmeldung-Einreichung-und-Beurteilung-der-DissertationWiWi_ab-Oktober-2026.pdf",
+   "tocno": true
+  },
+  {
+   "n": 36,
+   "ustanova": "at-umit-tirol-privatuniversitat-fur-gesundheitswissenschaften-u-sve",
+   "sha256": "5c15a4b3ad9770bc80afc3830d78b9a24ff3211e9deaf0e3d8cd58e1af6504e4",
+   "url": "https://www.umit-tirol.at/data.cfm?vpath=ma-wartbare-inhalte/ma-downloadfiles/05k13-leitfaden---wissenschaftliche-arbeiten-pw224007&download=yes",
+   "tocno": true
+  },
+  {
+   "n": 37,
+   "ustanova": "at-universitat-innsbruck-sve",
+   "sha256": "c3df569d5c0015b422d798bdf7daff5c99ec155bb708458f63236632e949861a",
+   "url": "https://www.uibk.ac.at/media/filer_public/2d/08/2d083502-0fe5-4c6c-921b-1cc4bd0c507b/leitfaden-fur-die-erstellung-von-bachelorarbeiten_fdfsprachen.pdf",
+   "tocno": true
+  },
+  {
+   "n": 38,
+   "ustanova": "at-paris-lodron-universitat-salzburg-sve",
+   "sha256": "f296ee7cb1eaa0897ec5d1f47fafdff24e751dc2c51df786287288637e48124e",
+   "url": "https://www.plus.ac.at/wp-content/uploads/2026/11/Leitfaden_Druck_von_Abschlussarbeiten_011026.pdf",
+   "tocno": true
+  },
+  {
+   "n": 39,
+   "ustanova": "at-paris-lodron-universitat-salzburg-sve",
+   "sha256": "b41735b2e10f34c6c902c876f127b7a90c9f1926cb030302b8e4705f3b28d1ba",
+   "url": "https://www.plus.ac.at/wp-content/uploads/2026/10/Leitfaden-fuer-die-Anmeldung-Einreichung-und-Beurteilung-der-Diplomarbeit_ab-Oktober-2026.pdf",
+   "tocno": true
+  },
+  {
+   "n": 40,
+   "ustanova": "at-padagogische-hochschule-tirol-sve",
+   "sha256": "cba7e37401c97443eec251ec7a88ceca499495f4b9f80861d2b2168fd10bddea",
+   "url": "https://cms.ph-tirol.ac.at/?pfh_download=CCXBm1m3j1eMsKhV1wAvclPaP7zJoWFp",
+   "tocno": true
+  }
+ ]
+}
