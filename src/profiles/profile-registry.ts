@@ -80,6 +80,11 @@ export function profileRulesLoaded(profileId: string): boolean {
   return _states.get(profileId) === 'loaded';
 }
 
+/** Profil postoji, a njegova pravila tek treba dohvatiti (nisu ni ucitana ni odbijena). */
+export function rulesPending<T extends { id: string }>(profile: T | null | undefined): profile is T {
+  return !!profile && !profileRulesLoaded(profile.id) && !profileRulesFailed(profile.id);
+}
+
 /** Je li zadnji pokusaj dohvata za profil propao (UI tada posteno degradira). */
 export function profileRulesFailed(profileId: string): boolean {
   return _states.get(profileId) === 'failed';

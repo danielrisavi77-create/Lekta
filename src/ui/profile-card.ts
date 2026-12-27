@@ -32,6 +32,8 @@ export interface ProfileCardData {
   readonly nesiguran: boolean;
   readonly needsStudy?: boolean;
   readonly conflict?: string;
+  /** Pravila se jos dohvacaju: podaci su iz popisa profila, a oznaka ne tvrdi nista o pravilima. */
+  readonly pravilaStizu?: boolean;
   /** Dohvat pravila fakulteta je pao; provjera ide po općim pravilima (`profileRulesFailed`). */
   readonly pravilaNedostupna?: boolean;
   /** Uz `pravilaNedostupna`: posluzitelj vec nosi pravila druge objave (`rules_version_mismatch`). */
@@ -75,8 +77,8 @@ export function renderProfileCard(data: ProfileCardData, escapeHtml: Escape): st
   const { faculty = '', work = '', style = '' } = data.pretpostavke ?? {};
   const pretpostavke = [faculty, work, style].filter(Boolean);
   return `<div class="ap-kartica${data.nesiguran ? ' ap-nesigurno' : ''}">`
-    + `<div class="ap-head"><span class="profile-status ${escapeHtml(data.statusKey)}">`
-    + `${data.statusKey === 'verified' ? '✓' : '●'} ${escapeHtml(data.statusLabel)}</span></div>`
+    + `<div class="ap-head"><span class="profile-status ${escapeHtml(data.pravilaStizu ? 'generic' : data.statusKey)}">`
+    + `${data.pravilaStizu ? '● Dohvaćam pravila…' : `${data.statusKey === 'verified' ? '✓' : '●'} ${escapeHtml(data.statusLabel)}`}</span></div>`
     + '<div class="ap-tijelo">'
     + `<div class="ap-ustanova">${escapeHtml(data.naslov)}</div>`
     + (data.studij ? `<div class="ap-studij">${escapeHtml(data.studij)}</div>` : '')
@@ -84,7 +86,8 @@ export function renderProfileCard(data: ProfileCardData, escapeHtml: Escape): st
     // Godina se IZOSTAVLJA kad je nema, umjesto da se napise nesto priblizno: `verifiedAt` je datum
     // kad je covjek citao izvor, a "ak. godina verifikacije" NE znaci "pravila vrijede za tu
     // godinu" (vidi biljesku uz `academicYear` u `profile-schema.ts`).
-    + redak('Pravila provjerena', data.statusKey === 'verified' ? data.akademskaGodina : null)
+    // Godina stize s pravilima; dotad redak cuva mjesto da se gumb ispod kartice ne pomakne.
+    + redak('Pravila provjerena', data.statusKey === 'verified' ? (data.pravilaStizu ? 'stiže' : data.akademskaGodina) : null)
     + redak('Citiranje', style && data.citiranje ? `${data.citiranje} · pretpostavka` : data.citiranje)
     + '</div>'
     // Redak "Pravila provjerena" je gore samo za potvrdjen profil: za djelomican ili neprovjeren bi
