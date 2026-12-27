@@ -262,7 +262,7 @@ async fn obradi(o: &Arc<Okolina>, z: &Zadatak, url: &Url, host: &str, u: &Ustano
         return Obrada::Gotovo(Box::new(s), false);
     }
     if z.veza.vrsta == Vrsta::Dokument && !vrsta.contains("html") { s.presuda = Some(Presuda::Necitljivo); return Obrada::Gotovo(Box::new(s), false) }
-    let (o, url, ocjena, u) = (o.clone(), url.clone(), z.veza.ocjena, u.clone());
+    let (o, url, ocjena, naziv, u) = (o.clone(), url.clone(), z.veza.ocjena, z.veza.naziv.clone(), u.clone());
     // Citanje stranice trosi procesor, pa ide izvan mreznih niti.
     tokio::task::spawn_blocking(move || {
         let (r, ovdje) = (o.rjecnik.za(&u.jezik), url.host_str().map(str::to_string));
@@ -304,6 +304,11 @@ async fn obradi(o: &Arc<Okolina>, z: &Zadatak, url: &Url, host: &str, u: &Ustano
                 if ocjena < 100 { s.presuda = Some(match r.presudi(&d.tekst, ocjena) { Presuda::Sken => Presuda::Ne, p => p }) }
                 if !d.naslov.is_empty() && s.presuda.is_some() { s.naziv = d.naslov.clone() }
                 s.veze = d.veze.iter().filter_map(|(u, n)| veza(u, n, o_radu, s.vrsta == Vrsta::Pocetna)).collect();
+                // Stranica jedne upute cesto samo prikazuje dokument ili nudi gumb "Preuzmi": naziv je na poveznici koja vodi na nju.
+                if (9..100).contains(&ocjena) {
+                    let gumbi = d.veze.iter().map(|(u, _)| u).filter(|u| preuzimanje(u) && u.host_str() == ovdje.as_deref()).take(3);
+                    s.veze.extend(d.umetnuto.iter().filter(|u| dokument(u)).chain(gumbi).map(|u| Veza { ocjena: 10, vrsta: Vrsta::Dokument, url: u.to_string(), naziv: naziv.clone() }));
+                }
             }
         }
         s.veze.sort_by(|a, b| b.cmp(a));

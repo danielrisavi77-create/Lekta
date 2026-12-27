@@ -50,19 +50,21 @@ pub fn nastavak(url: &Url) -> String {
 pub fn dokument(url: &Url) -> bool {
     matches!(nastavak(url).as_str(), "pdf" | "doc" | "docx" | "dotx" | "dot" | "odt" | "rtf")
 }
+/// Gumb za preuzimanje bez nastavka datoteke (`/document/download/226`).
+pub fn preuzimanje(url: &Url) -> bool { url.path_segments().is_some_and(|mut p| p.any(|x| matches!(x, "download" | "preuzmi" | "preuzimanje"))) }
 /// Prijava i dijeljenje vode na istu stranicu pod beskonacno mnogo adresa.
 pub fn prijava(url: &Url) -> bool { url.query().is_some_and(|q| { let q = q.to_ascii_lowercase(); ["returnurl=", "redirect", "frompage=", "replytocom=", "add-to-cart", "share="].iter().any(|x| q.contains(x)) }) }
 /// Moodle pod drugim imenom (`digit.tvz.hr/mod/book/view.php`) ima tisuce stranica predmeta, a upute drzi iza prijave.
 pub fn preskoci_datoteku(url: &Url) -> bool { PRESKOCI.contains(&nastavak(url).as_str()) || (url.path().contains("/mod/") || url.path().contains("/course/")) && url.path().ends_with("/view.php") }
 /// Jezici na koje sveucilista prevode svoj web; prvi dio puta s tudjim kodom je prijevod iste stranice.
 const PRIJEVODI: [&str; 32] = ["en", "eng", "english", "bs", "hr", "sr", "sl", "mk", "sq", "hu", "it", "de", "fr", "es", "pt", "ro", "bg", "el", "cs", "sk", "pl", "uk", "ru", "tr", "nl", "sv", "zh", "ja", "ko", "ar", "cnr", "me"];
-/// Prijevod i daljnje stranice popisa ponavljaju ono sto vec stoji na jeziku ustanove.
+/// Prijevod, filtar (`?c[0]=21`) i daljnje stranice popisa ponavljaju ono sto vec stoji na jeziku ustanove.
 pub fn sporedna(url: &Url, jezik: &str) -> bool {
     let glavni = jezik.split(',').next().unwrap_or("");
     // Srodni jezici u BiH, Srbiji i Crnoj Gori cesto su ravnopravne inacice, a ne prijevod.
     let nas = |x: &str| x.get(..2) == glavni.get(..2) || jezik.split(',').any(|j| j == x) || matches!(glavni, "bs" | "sr" | "cnr") && matches!(x, "bs" | "sr" | "hr" | "cnr" | "me");
     !glavni.is_empty() && url.path_segments().and_then(|mut p| p.next()).is_some_and(|x| PRIJEVODI.contains(&x) && !nas(x))
-        || url.query_pairs().any(|(k, v)| matches!(&*k, "page" | "paged" | "stranica") && v.parse::<u32>().is_ok())
+        || url.query_pairs().any(|(k, v)| matches!(&*k, "page" | "paged" | "stranica") && v.parse::<u32>().is_ok() || k.contains('['))
 }
 
 /// Zbirka dokumenata iste ustanove na drugoj domeni (`foi.unizg.hr/hr/dokumenti` vodi na `dokumenti.foi.hr`): isto
@@ -126,6 +128,8 @@ mod tests {
         for ip in ["10.1.1.1", "169.254.169.254", "::ffff:127.0.0.1", "fd00::1", "100.64.0.1"] { assert!(privatna(ip.parse().unwrap()), "{ip}") }
         assert!(!privatna("161.53.72.1".parse().unwrap()));
         assert_eq!(domena("law.ox.ac.uk"), Some("ox.ac.uk"));
+        for (u, da) in [("https://d.hr/document/download/226", true), ("https://d.hr/downloads", false)] { assert_eq!(preuzimanje(&Url::parse(u).unwrap()), da, "{u}") }
+        assert!(sporedna(&Url::parse("https://d.hr/document/?c%5B0%5D=21&f=").unwrap(), "hr") && !sporedna(&Url::parse("https://d.hr/document/?f=").unwrap(), "hr"));
         for (u, da) in [("https://gf.unsa.ba/", true), ("https://gf.unsa.ba", true), ("https://gf.unsa.ba/studij", false), ("https://gf.unsa.ba/?p=1", false)] { assert_eq!(naslovnica(&Url::parse(u).unwrap()), da, "{u}") }
         for (h, w) in [("www.grf.unizg.hr", "grf.unizg.hr"), ("www.unizg.hr", "unizg.hr"), ("web.kifst.unist.hr", "kifst.unist.hr"), ("www2.scpo.si", "scpo.si"), ("en.kg.ac.rs", "kg.ac.rs"), ("www.hr", "www.hr"), ("127.0.0.1", "127.0.0.1")] { assert_eq!(svoj(h), w) }
         assert!(na_webu("mapmf.pmf.unizg.hr", "pmf.unizg.hr") && !na_webu("kbf.unizg.hr", "grf.unizg.hr") && !na_webu("xgrf.unizg.hr", "grf.unizg.hr") && na_webu("kbf.unizg.hr", "unizg.hr"));

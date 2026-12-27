@@ -29,10 +29,11 @@ async fn posluzitelj() -> (String, Dnevnik) {
                     let prvi_put = { let mut d = d.lock().unwrap(); d.push((Instant::now(), put.clone(), uvjetno)); d.iter().filter(|x| x.1 == put).count() == 1 };
                     let (kod, t) = match put.as_str() {
                         "/robots.txt" => ("200 OK", "User-agent: *\nDisallow: /tajno".to_string()),
-                        "/" => ("200 OK", "<a href='/thesis'>Thesis guidelines</a><a href='/tajno/thesis-guidelines'>Thesis guidelines</a><a href='http://tudje.example/thesis-guidelines'>Thesis guidelines</a><a href='/news'>News</a><img src='/wp-content/x.png'>".to_string()),
+                        "/" => ("200 OK", "<a href='/thesis'>Thesis guidelines</a><a href='/tajno/thesis-guidelines'>Thesis guidelines</a><a href='http://tudje.example/thesis-guidelines'>Thesis guidelines</a><a href='/document'>Thesis guidelines template</a><a href='/news'>News</a><img src='/wp-content/x.png'>".to_string()),
                         // Prvi dohvat upute pada: crawler je mora pokusati jos jednom.
                         "/thesis" if prvi_put => ("500 Internal Server Error", String::new()),
                         "/thesis" => ("200 OK", format!("<title>Thesis guidelines</title><p>{UPUTA}</p>")),
+                        "/document" => ("200 OK", "<title>Documents</title><embed src='/shown.pdf'><a href='/document/download/7'>Download</a>".to_string()),
                         _ => ("404 Not Found", String::new()),
                     };
                     let o = if uvjetno { "HTTP/1.1 304 Not Modified\r\n\r\n".to_string() } else { format!("HTTP/1.1 {kod}\r\ncontent-type: {}\r\netag: \"a\"\r\ncontent-length: {}\r\n\r\n{t}", if put == "/robots.txt" { "text/plain" } else { "text/html" }, t.len()) };
@@ -62,6 +63,7 @@ async fn pristojan_obilazak_i_drugi_krug() {
     let putovi: Vec<&str> = d.iter().map(|x| x.1.as_str()).collect();
     assert_eq!(putovi[0], "/robots.txt");
     assert!(putovi.contains(&"/thesis") && !putovi.iter().any(|p| p.contains("tajno") || p.contains("news")), "{putovi:?}");
+    assert!(["/shown.pdf", "/document/download/7"].iter().all(|p| putovi.contains(p)), "umetnuti dokument i gumb za preuzimanje: {putovi:?}");
     assert_eq!(putovi.iter().filter(|p| p.starts_with("/wp-json")).count(), 1, "nakon prvog 404 pretraga staje: {putovi:?}");
     assert!(d.windows(2).all(|w| w[1].0 - w[0].0 >= Duration::from_millis(55)), "razmak");
 

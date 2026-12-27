@@ -54,6 +54,8 @@ Zbirka dokumenata na drugoj domeni istog imena (`foi.unizg.hr` prema `dokumenti.
 `--po-hostu` vrijede za svaki host, a `--ukupno` za cijelu ustanovu, pa fakulteti na poddomenama ne dijele jedan broj;
 njihove naslovnice idu rano na red.
 
+Kad poveznica na uputu vodi na stranicu, cita se i dokument umetnut u nju te gumb za preuzimanje bez nastavka datoteke.
+
 ## Proba 26. 12. 2026.
 
 500 ustanova iz registra ROR, 20 drzava po 25, na 4 jezgre.
