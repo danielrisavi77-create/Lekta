@@ -1,5 +1,7 @@
 //! Rijeci na 18 jezika (`rjecnik.json`, `oblik.json`; dijeli ih i `discovery/svijet`): naziv poveznice bira sto se cita, a sadrzaj odlucuje.
+use crate::adrese::{naziv_i_mjesto, nastavak};
 use aho_corasick::AhoCorasick;
+use spider::url::Url;
 use std::collections::{BTreeMap, HashMap};
 use unicode_normalization::UnicodeNormalization;
 
@@ -14,14 +16,14 @@ pub fn pojednostavi(tekst: &str) -> String {
     out
 }
 
-struct Popis { ac: AhoCorasick, vrsta: Vec<(u8, u32)>, granica: Vec<bool> }
+struct Popis { ac: AhoCorasick, vrsta: Vec<(u16, u32)>, granica: Vec<bool> }
 
 impl Popis {
-    fn novi(rijeci: Vec<(String, (u8, u32))>) -> Self {
+    fn novi(rijeci: Vec<(String, (u16, u32))>) -> Self {
         // Ista rijec u dva srodna jezika ("diplomski rad") smije se brojati samo jednom.
-        let mut spojeno = BTreeMap::<(String, u8), u32>::new();
+        let mut spojeno = BTreeMap::<(String, u16), u32>::new();
         for (w, (k, bit)) in rijeci { *spojeno.entry((w, k)).or_default() |= bit }
-        let r: Vec<(String, (u8, u32))> = spojeno.into_iter().map(|((w, k), bit)| (w, (k, bit))).map(|(w, k)| {
+        let r: Vec<(String, (u16, u32))> = spojeno.into_iter().map(|((w, k), bit)| (w, (k, bit))).map(|(w, k)| {
             let p = pojednostavi(&w);
             (if w.ends_with(' ') { p[1..].to_string() } else { p.trim().to_string() }, k)
         }).filter(|(w, _)| !w.trim().is_empty()).collect();
@@ -30,7 +32,7 @@ impl Popis {
         let vrsta = r.iter().map(|x| x.1).collect();
         Popis { ac: AhoCorasick::new(r.iter().map(|x| x.0.as_str())).expect("rjecnik"), vrsta, granica }
     }
-    fn broji(&self, t: &str, jezici: u32, mut f: impl FnMut(u8)) {
+    fn broji(&self, t: &str, jezici: u32, mut f: impl FnMut(u16)) {
         for m in self.ac.find_overlapping_iter(t) {
             let i = m.pattern().as_usize();
             if self.vrsta[i].1 & jezici == 0 { continue }
@@ -43,13 +45,19 @@ impl Popis {
 fn srodni(jezik: &str) -> std::slice::Iter<'_, &str> { match jezik { "bs" | "cnr" => ["sr", "hr"].iter(), _ => SVI.iter().find(|x| **x == jezik).map_or([].iter(), |x| std::slice::from_ref(x).iter()) } }
 const SVI: [&str; 18] = ["en", "hr", "sl", "de", "fr", "es", "pt", "it", "pl", "cs", "tr", "uk", "id", "ja", "zh", "sr", "hu", "mk"];
 
-const UPUTA: u8 = 1;
-const RAD: u8 = 2;
-const PUT: u8 = 4;
-const NE: u8 = 8;
-const SLABO: u8 = 16;
-const OBJAVA: u8 = 32;
-const AKTI: u8 = 64;
+const UPUTA: u16 = 1;
+const RAD: u16 = 2;
+const PUT: u16 = 4;
+const NE: u16 = 8;
+const SLABO: u16 = 16;
+const OBJAVA: u16 = 32;
+const AKTI: u16 = 64;
+/// Obrasci i radnje oko rada (prijava teme, izvjesce o ocjeni): o obliku rada ne govore.
+const POSTUPAK: u16 = 128;
+const IZRADA: u16 = 256;
+/// Primjer ili metodologija izrade: uputa, ali prevruca rijec za trazenje.
+const UZOR: u16 = 512;
+const CASOPIS: u16 = 1024;
 
 pub struct Rjecnik { nazivi: Popis, oblik: Popis, rad: Popis, trazi: HashMap<String, String>, jezici: HashMap<String, u32> }
 
@@ -57,7 +65,7 @@ pub struct Rjecnik { nazivi: Popis, oblik: Popis, rad: Popis, trazi: HashMap<Str
 pub struct Citac<'a> { r: &'a Rjecnik, jezici: u32 }
 
 #[derive(serde::Deserialize)]
-struct Jezik { uputa: Vec<String>, rad: Vec<String>, put: Vec<String>, #[serde(default)] slabo: Vec<String>, #[serde(default)] objava: Vec<String>, #[serde(default)] akti: Vec<String>, ne: Vec<String>, trazi: String }
+struct Jezik { uputa: Vec<String>, rad: Vec<String>, put: Vec<String>, #[serde(default)] slabo: Vec<String>, #[serde(default)] objava: Vec<String>, #[serde(default)] akti: Vec<String>, #[serde(default)] postupak: Vec<String>, #[serde(default)] izrada: Vec<String>, #[serde(default)] uzor: Vec<String>, #[serde(default)] casopis: Vec<String>, ne: Vec<String>, trazi: String }
 
 #[derive(Debug, PartialEq, Clone, Copy, serde::Serialize, serde::Deserialize)]
 #[serde(rename_all = "lowercase")]
@@ -74,12 +82,12 @@ impl Rjecnik {
             let bit = 1u32 << i;
             jezici.insert(kod.clone(), bit);
             rad.extend(x.rad.iter().map(|w| (w.clone(), (RAD, bit))));
-            for (w, k) in [(x.uputa, UPUTA), (x.rad, RAD), (x.put, PUT), (x.slabo, SLABO), (x.objava, OBJAVA), (x.akti, AKTI), (x.ne, NE)] { n.extend(w.into_iter().map(|w| (w, (k, bit)))) }
+            for (w, k) in [(x.uputa, UPUTA), (x.rad, RAD), (x.put, PUT), (x.slabo, SLABO), (x.objava, OBJAVA), (x.akti, AKTI), (x.postupak, POSTUPAK), (x.izrada, IZRADA), (x.uzor, UZOR), (x.casopis, CASOPIS), (x.ne, NE)] { n.extend(w.into_iter().map(|w| (w, (k, bit)))) }
             trazi.insert(kod, x.trazi);
         }
         // Slova A do H su vrste oblika; prve tri (font, prored, margine) nose najvise.
         let red = ["font", "prored", "margina", "citat", "literatura", "naslovnica", "numeracija", "sazetak"];
-        let oblik = red.iter().enumerate().flat_map(|(i, k)| o[*k].iter().map(move |w| (w.clone(), (i as u8, u32::MAX)))).collect();
+        let oblik = red.iter().enumerate().flat_map(|(i, k)| o[*k].iter().map(move |w| (w.clone(), (i as u16, u32::MAX)))).collect();
         Rjecnik { nazivi: Popis::novi(n), oblik: Popis::novi(oblik), rad: Popis::novi(rad), trazi, jezici }
     }
 
@@ -91,13 +99,13 @@ impl Rjecnik {
 }
 
 impl Citac<'_> {
-    fn oznake(&self, naziv: &str) -> u8 { let mut z = 0; self.r.nazivi.broji(&pojednostavi(naziv), self.jezici, |k| z |= k); z }
+    fn oznake(&self, naziv: &str) -> u16 { let mut z = 0; self.r.nazivi.broji(&pojednostavi(naziv), self.jezici, |k| z |= k); z }
 
     /// Govori li naziv ili adresa o studentskom radu (stranica o radovima daje kontekst svojim poveznicama).
     pub fn o_radu(&self, naziv: &str) -> bool { self.oznake(naziv) & RAD != 0 }
 
     /// "Obrana diplomskog rada" je objava, a "Upute za izradu i obranu diplomskog rada" uputa: uputa o radu nadjacava odbijanje.
-    fn odbij(z: u8) -> bool { z & NE != 0 || z & OBJAVA != 0 && z & (UPUTA | RAD) != UPUTA | RAD }
+    fn odbij(z: u16) -> bool { z & NE != 0 || z & OBJAVA != 0 && z & (UPUTA | RAD) != UPUTA | RAD }
 
     pub fn odbijeno(&self, naziv: &str) -> bool { Self::odbij(self.oznake(naziv)) }
 
@@ -114,6 +122,24 @@ impl Citac<'_> {
         if Self::odbij(z) { return 0 }
         let blizu = self.o_radu(mjesto);
         match (z & UPUTA != 0, z & RAD != 0, z & PUT != 0) { (true, true, _) => 10, (true, ..) if blizu => 9, (_, true, true) => 7, (_, true, _) => 6, _ if z & AKTI != 0 => 6, (_, _, true) => 5, (true, ..) => 4, _ if blizu || z & SLABO != 0 => 3, _ => 0 }
+    }
+
+    /// Zadnja rijec o nalazu, prema nazivu i adresi: sadrzaj stranice studija ili gotovog rada zna izgledati kao uputa.
+    /// `None` znaci da nije nalaz. Vrijedi i za presude iz prijasnjih krugova.
+    pub fn nalaz(&self, presuda: Presuda, dokument: bool, naziv: &str, url: &Url) -> Option<Presuda> {
+        let (ime, mjesto) = naziv_i_mjesto(naziv, url);
+        let z = self.oznake(&ime);
+        if z & POSTUPAK != 0 && z & IZRADA == 0 || (z | self.oznake(&mjesto)) & CASOPIS != 0 || dokument && Self::odbij(z) { return None }
+        let (uputa, rad) = (z & (UPUTA | UZOR) != 0, z & RAD != 0);
+        match presuda {
+            // Naslov stranice nosi i ime weba, pa se ondje trazi izricita uputa o radu.
+            Presuda::Upute if !dokument && !uputa => Some(Presuda::Mozda),
+            Presuda::Mozda if !dokument && !(uputa && (rad || self.o_radu(&mjesto))) => None,
+            // PDF nazvan samo po radu najcesce je predani rad; prazni predlozak je Word.
+            Presuda::Upute if dokument && !uputa && rad && nastavak(url) == "pdf" => Some(Presuda::Mozda),
+            Presuda::Mozda if dokument && !uputa && rad && nastavak(url) == "pdf" => None,
+            p => Some(p),
+        }
     }
 
     /// Koliko puta tekst govori kao uputa ili pravilnik; sam studentski rad to ne cini.
@@ -170,6 +196,25 @@ mod tests {
         assert!(h.stranica("Dokumenti", "") > h.stranica("Studenti", ""), "na sporom webu popis akata ide prije opcih stranica");
         // Pocetak rijeci: "hypothesis" nije "thesis".
         assert!(!r.o_radu("hypothesis") && r.o_radu("bachelor-thesis"));
+    }
+    #[test]
+    fn naziv_ima_zadnju_rijec() {
+        let r = Rjecnik::novi();
+        let h = r.za("hr");
+        let n = |p, dokument, naziv: &str, put: &str| h.nalaz(p, dokument, naziv, &Url::parse(&format!("https://f.hr{put}")).unwrap());
+        let (u, m) = (Presuda::Upute, Presuda::Mozda);
+        for (naziv, put) in [("Prijava teme doktorskog rada", "/Obrazac_04.doc"), ("DR.10 Izvještaj o ocjeni doktorskog rada s uputama", "/a.doc"), ("Upute za prijavu teme doktorskog rada", "/a.doc"), ("Molba za produljenje predaje završnog rada", "/a.doc"), ("Ana Anić (javni uvid do 8. rujna)", "/zavrsni-rad.pdf"), ("Manuscript preparation", "/casopis/a.pdf")] {
+            assert_eq!(n(u, true, naziv, put), None, "{naziv}");
+        }
+        for (naziv, put) in [("Naputak za prijavu, oblikovanje i opremu diplomskog rada", "/a.pdf"), ("Upute za prijavu, izradu i obranu završnog rada", "/a.pdf"), ("Primjer diplomskog rada", "/a.pdf"), ("Preuzimanje", "/1.pdf"), ("Obrazac br. 9 Specijalistički rad", "/a.docx")] {
+            assert_eq!(n(u, true, naziv, put), Some(u), "{naziv}");
+        }
+        assert_eq!((n(u, true, "Doktorski rad Ana Anić", "/a.pdf"), n(m, true, "Doktorski rad Ana Anić", "/a.pdf"), n(m, true, "Završni rad", "/a.dotx")), (Some(m), None, Some(m)));
+        // Stranica studija nabraja sve o radu, ali nije uputa; casopis daje upute svojim autorima.
+        assert_eq!((n(u, false, "Socijalna pedagogija", "/studiji/diplomski"), n(m, false, "Socijalna pedagogija", "/studiji/diplomski"), n(u, false, "Acta", "/nakladnistvo/acta")), (Some(m), None, None));
+        assert_eq!((n(u, false, "Upute za pisanje seminarskih radova", "/upute"), n(m, false, "Smjernice", "/diplomski-rad/smjernice")), (Some(u), Some(m)));
+        assert_eq!(n(m, false, "Pravila za pisanje i izrada diplomskog rada", "/diplomandi"), Some(m));
+        assert_eq!(r.za("sl").nalaz(u, true, "Skupne usmeritve za pripravo zaključnih del", &Url::parse("https://f.si/a.pdf").unwrap()), Some(u));
     }
     #[test]
     fn srodni_jezici() {

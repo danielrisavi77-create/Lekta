@@ -30,6 +30,11 @@ procitati), `stranice.jsonl` (stanje za iduci krug), `sazetak.json`. Izlaz se ne
 ponovno cita i prenosi u nalaze po fakultetu. Dokumenti se citaju u memoriji
 i ne spremaju.
 
+Prije zapisa `src/nalazi.rs` sredi popis: naziv i adresa imaju zadnju rijec (stranica bez rijeci o uputi najvise je
+`mozda`, a prijave teme, izvjesca i upute autorima casopisa otpadaju), uputa s poddomene pripisuje se fakultetu ciji je
+to web, a ne sveucilistu koje ju je pronaslo, i ustanove iste drzave na istoj pocetnoj adresi vode se kao jedna (`isto`
+u `webovi.jsonl`, `uz` u sjemenu). `uputa` i `mozda` u sazetku broje razlicite dokumente.
+
 ## Pravila ponasanja
 
 - robots.txt po RFC 9309: najdulje pravilo pobjeduje, 4xx znaci bez ogranicenja, 5xx ili mrezni kvar potpunu zabranu.
