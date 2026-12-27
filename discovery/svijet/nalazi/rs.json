@@ -27,8 +27,53 @@
    "web": "http://www.bg.ac.rs/",
    "stranica": 0,
    "zapreka": "mreža: ENOTFOUND",
-   "dokumenti": [],
-   "stanje": "nedostupno"
+   "dokumenti": [
+    {
+     "url": "https://bg.ac.rs/files/sr/studije/studije-uni/UPUTSTVO_ZA_PRIJAVU_I_IZRADU_MASTER_RADA_EPUK_2017.pdf",
+     "naslov": "Упутство за пријаву и израду мастер рада",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "712222dce11fb4654249c70ba45a71ccffaf147dc9358adda3cb355f724fb028"
+    },
+    {
+     "url": "https://info.fpn.bg.ac.rs/sites/default/files/prilozi/2025-06/Uputstvo-za-izradu-master-radova.doc",
+     "naslov": "Упутства за писање завршног рада на мастер академским студијама",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "06b299d6f9aede6d8d5463cf9111d926c690f7c9155f06340fe4a1796c179fa1"
+    },
+    {
+     "url": "https://www.tfbor.bg.ac.rs/files/doc/normativna-akta/4.Uputstvo_disertacija.pdf",
+     "naslov": "Упутство о облику и садржају докторске дисертације Упутство о облику и садржају докторске дисертације (opens in a new tab)",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "d4cd69280f8c00305a3674d0b67ae5c5bf55acb347b2dfa021220a17eadbb958"
+    }
+   ],
+   "stanje": "pravila"
   },
   {
    "id": "rs-megatrend-univerzitet-sve",
@@ -36,8 +81,84 @@
    "web": "http://megatrend.edu.rs/",
    "stranica": 0,
    "zapreka": "mreža: ENOTFOUND",
-   "dokumenti": [],
-   "stanje": "nedostupno"
+   "dokumenti": [
+    {
+     "url": "https://megatrend.edu.rs/wp-content/uploads/2022/03/Prilog-2.3.-Uputstvo-o-izradi-zavrsnog-rada-prvog-stepena.pdf",
+     "naslov": "Prilog 2.3.-Uputstvo o izradi zavrsnog rada &#8211; prvog stepena",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "1c5edee9322de5f0e892f2f60ff7fe6bb0dea5049b95e643334a0491a0308db2"
+    },
+    {
+     "url": "https://megatrend.edu.rs/wp-content/uploads/2018/06/Uputstvo-za-izradu-zavrsnog-rada-na-studijama-prvog-stepena-1.doc",
+     "naslov": "Uputstvo-za-izradu-zavrsnog-rada-na-studijama-prvog-stepena-1",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "7db7c4e34a40ab5b985ec353e24ccd7a16880d0faa5a8d431f1419d6946cc0a1"
+    },
+    {
+     "url": "https://megatrend.edu.rs/wp-content/uploads/2018/06/Uputstvo-za-izradu-zavrsnog-rada-na-studijama-prvog-stepena-1-1.doc",
+     "naslov": "Uputstvo-za-izradu-zavrsnog-rada-na-studijama-prvog-stepena-1-1",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "88f2d8f9a74755ee228dd961d6b4b51cec5997340e8a1f8b266625c1f644af27"
+    },
+    {
+     "url": "https://megatrend.edu.rs/wp-content/uploads/2018/12/Q3.01.02-UPUTSTVO-ZA-IZRADU-SEMINARSKOG-RADA-Izdanje-1-1-1.pdf",
+     "naslov": "Q3.01.02-UPUTSTVO-ZA-IZRADU-SEMINARSKOG-RADA-Izdanje-1-1-1",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "562f910f3ab06c1c11c588465b21a60a80b76f66344ac3fe6ef323ba8aa29f90"
+    },
+    {
+     "url": "https://megatrend.edu.rs/wp-content/uploads/2018/06/Q3.01.02-UPUTSTVO-ZA-IZRADU-SEMINARSKOG-RADA-Izdanje-1-1-1.pdf",
+     "naslov": "Q3.01.02-UPUTSTVO-ZA-IZRADU-SEMINARSKOG-RADA-Izdanje-1-1-1",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "49ace2a5f26bda5fa64902c323847b665d3dbe701197356f8f0a691b75d6ed0b"
+    }
+   ],
+   "stanje": "pravila"
   },
   {
    "id": "rs-univerzitet-umetnosti-u-beogradu-sve",
@@ -443,8 +564,22 @@
    "web": "http://union.edu.rs/",
    "stranica": 0,
    "zapreka": "mreža: ENOTFOUND",
-   "dokumenti": [],
-   "stanje": "nedostupno"
+   "dokumenti": [
+    {
+     "url": "https://union.edu.rs/data/akti/opsti-akti/vazeci/Pravilnik-o-obaveznim-elementima-i-postupku-provere-originalnosti-doktorskih-disertacija-i-doktorskih-umetnickih-projekata-koji-se-brane-na-Univerzitetu-Union-u-Beogradu.pdf",
+     "naslov": "Правилник о обавезним елементима и поступку провере оригиналности докторских дисертација и докторских уметничких пројеката који се бране на Универзитету Унион у",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "450ec1b4d68f5e48b680edef0a90e1c0a99cdf9cb67891192a24651dbba73236"
+    }
+   ],
+   "stanje": "pravila"
   },
   {
    "id": "rs-kpu-sve",
@@ -606,6 +741,48 @@
      ],
      "godine": [],
      "sha256": "81a5282d8f697b370b966f5d1f6df98f4e85d7eec8fc423e7465655bc92c9628"
+    },
+    {
+     "url": "https://mbs.edu.rs/studentski-servis/zavrsni-radovi/",
+     "naslov": "Završni radovi | MBS - Visoka škola modernog biznisa",
+     "format": "html",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "f12a83b9ded08d53261b1115bd161d93c8d162e0832ce93f6657d77a49b1bc45"
+    },
+    {
+     "url": "https://mbs.edu.rs/studentski-servis/master-radovi/",
+     "naslov": "Master radovi | MBS - Visoka škola modernog biznisa",
+     "format": "html",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "975744cb4e7284cc5202131810d49ead9027b45f0873fc19d32bdbfd125a13bf"
+    },
+    {
+     "url": "https://mbs.edu.rs/diplomski-radovi/",
+     "naslov": "Diplomski radovi | MBS - Visoka škola modernog biznisa",
+     "format": "html",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "b3fd1c00e6589cf9c94817d4241a19818b690db9f0cf397add215d726278ffeb"
     }
    ],
    "stanje": "pravila"
@@ -1613,8 +1790,24 @@
    "web": "http://www.vzs.edu.rs/",
    "stranica": 0,
    "zapreka": "mreža: ENOTFOUND",
-   "dokumenti": [],
-   "stanje": "nedostupno"
+   "dokumenti": [
+    {
+     "url": "https://www.vzs.edu.rs/vzs/materijal/Uputstvo.pdf",
+     "naslov": "Uputstvo za izradu i tehničku obradu stručnih radova (PDF)",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "4c493988f2527f877429e46fd45fbb947310b1e89f72b31d1321210c4b109a50"
+    }
+   ],
+   "stanje": "pravila"
   },
   {
    "id": "rs-assb-sve",
@@ -2340,8 +2533,23 @@
    "web": "https://fsfv.ni.ac.rs/",
    "stranica": 24,
    "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
+   "dokumenti": [
+    {
+     "url": "https://fsfv.ni.ac.rs/dokumenti/download-file?path=dd%252Fuputstvo_za_oblikovanje_objavljivanje_i_dostavljanje_doktorskih_disertacija_za_digitalni_repozitorijum_4.doc",
+     "naslov": "Упутство за обликовање, објављивање и достављање докторске дисертације за дигитални репозиторијум",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "163b1de9e09c72594ceb74d0b696d0508eea5ab0ef00104046051dc7c87e169a"
+    }
+   ],
+   "stanje": "pravila"
   },
   {
    "id": "rs-univerzitet-u-nisu-gaf",
@@ -2629,8 +2837,23 @@
    "web": "https://www.pmf.ni.ac.rs/",
    "stranica": 24,
    "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
+   "dokumenti": [
+    {
+     "url": "https://www.pmf.ni.ac.rs/?wpfb_dl=80",
+     "naslov": "Uputstvo za oblikovanje doktorske disertacije (1.0 MiB) Preuzmi Uputstvo za oblikovanje doktorske disertacije",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "530e097bda4a2e1b0ef5852abf5fc3afeb4082771cf20537456b8b77fcdc1bc3"
+    }
+   ],
+   "stanje": "pravila"
   },
   {
    "id": "rs-univerzitet-u-nisu-poljfak",
@@ -2817,8 +3040,22 @@
    "web": "https://www.uns.ac.rs/",
    "stranica": 24,
    "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
+   "dokumenti": [
+    {
+     "url": "https://www.uns.ac.rs/index.php/component/jdownloads/send/35-pravilnici/126-pravilnik-o-nagradivanju-studenata-2",
+     "naslov": "Правилник о награђивању студената Download",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "973dd5cd4d8f36d7943f5ef91651b0a270fd72d503af3870bb993e62c4d6d79d"
+    }
+   ],
+   "stanje": "pravila"
   },
   {
    "id": "rs-univerzitet-u-novom-sadu-akademija",

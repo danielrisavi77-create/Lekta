@@ -44,6 +44,7 @@ describe('vrijednosti pravila iz teksta pravilnika', () => {
   ])('margine: %s', (tekst, ocekivano) => { expect(iz(tekst).pravila.margine?.vrijednost).toEqual(ocekivano); });
 
   it('velicina naslova i fusnote ne postaje velicina teksta', () => {
+    expect(iz('Besedilo v kazalih je pisano v pisavi Arial 11.').pravila.velicina).toBeUndefined();
     expect(iz('Naslovi poglavlja: Times New Roman, veličina 14. Tekst rada piše se slovima veličine 12. Fusnote veličine 10.').pravila.velicina.vrijednost).toBe(12);
     expect(iz('Naslov poglavlja piše se veličinom slova 14.').pravila.velicina).toBeUndefined();
     expect(iz('Проред у тексту рада треба бити од 1,0 до 1,14.').pravila.prored).toBeUndefined();

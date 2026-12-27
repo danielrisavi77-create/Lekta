@@ -118,6 +118,36 @@
      ],
      "godine": [],
      "sha256": "ca77e0b41278204cb4f9c00f179dfbdada7e1ec35fefd6f8977e106252b3e349"
+    },
+    {
+     "url": "https://bc-naklo.si/wp-content/uploads/2025/01/6-Tehnicna-navodila-verzija-6-1.-10.-2023-z.v.pdf",
+     "naslov": "6-Tehnična navodila ( verzija 6 &#8211; 1. 10. 2023) &#8211; z.v.",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "aabfba71eb15aa9eba0bdf16be8c53c396f63b2c899e9bc4573797f6c1edfa29"
+    },
+    {
+     "url": "https://bc-naklo.si/wp-content/uploads/2024/10/6-Tehnicna-navodila-verzija-6-1.-10.-2023.pdf",
+     "naslov": "6-Tehnična navodila ( verzija 6 &#8211; 1. 10. 2023)",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "fda2877acfd6e465513b155a031c3ba5422beaca1cee4c04a3cdab669520b421"
     }
    ],
    "stanje": "pravila"
@@ -198,10 +228,37 @@
    "id": "si-fakultete-za-komercialne-in-poslovne-vede-sve",
    "naziv": "Fakultete za Komercialne in Poslovne Vede",
    "web": "http://www.fkpv.si/",
-   "stranica": 0,
-   "zapreka": "mreža: ENOTFOUND",
-   "dokumenti": [],
-   "stanje": "nedostupno"
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.fkpv.si/wp-content/uploads/2016/09/pravilnik-o-mn-24-3-2022-st-18-1.pdf",
+     "naslov": "Pravilnik o magistrski nalogi",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "1b92afa39a5732519943c7268825bc1d4e788f15d85cf3ae988463700b2c8140"
+    },
+    {
+     "url": "https://www.fkpv.si/wp-content/uploads/2016/09/pravilnik-o-izvajanju-doktorskega-studija-14-5-2025-st-30.pdf",
+     "naslov": "Pravilnik o izvajanju doktorskega študija",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "c74f199448604e691c2a0e5501c1d5522aa31da34b7dee713fddcff35abbd5cb"
+    }
+   ],
+   "stanje": "pravila"
   },
   {
    "id": "si-mednarodna-fakulteta-za-druzbene-in-poslovne-studije-sve",
@@ -339,8 +396,54 @@
    "web": "https://fds.nova-uni.si/",
    "stranica": 1,
    "zapreka": "stranica se slaže tek u pregledniku",
-   "dokumenti": [],
-   "stanje": "nedostupno"
+   "dokumenti": [
+    {
+     "url": "https://fds.nova-uni.si/wp-content/uploads/2026/10/Tehnicna-navodila-za-izdelavo-zakljucnih-del-veljavna-od-1.10.2026.pdf",
+     "naslov": "Tehnična navodila za izdelavo zaključnih del (veljavna od 1.10.2026)",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "c71b12cf1a47a0db8e5751b6efd0e7961000c472b82bdbe8073eddcfcfa03ca0"
+    },
+    {
+     "url": "https://fds.nova-uni.si/wp-content/uploads/2026/10/TEHNICNA-NAVODILA-2025.pdf",
+     "naslov": "TEHNICNA-NAVODILA-2025",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "4dad9f9f7939dda2c3a74ccc41eb6ab7e42aa1c85cd162be44ca92ce6f4c84ea"
+    },
+    {
+     "url": "https://fds.nova-uni.si/wp-content/uploads/2019/07/Tehnic%CC%8Cna-navodila-za-izdelavo-zaklj.-nalog-oktober-2018.pdf",
+     "naslov": "Tehnična navodila za izdelavo zaklj. nalog (oktober 2018)",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "781a2f51478bf0af5eb848a5400a8426df0fccef514a8d6a85a205e060cc89bc"
+    }
+   ],
+   "stanje": "pravila"
   },
   {
    "id": "si-alma-mater-europaea-sve",
@@ -375,8 +478,52 @@
    "web": "https://www.dobabusiness-school.eu/",
    "stranica": 2,
    "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
+   "dokumenti": [
+    {
+     "url": "https://www.doba.si/ftp/dokumenti/Pravilniki-DF/Pravilnik_o_izvajanju_doktorskem_studiju_na_DOBA_Fakulteta_SLO.pdf",
+     "naslov": "Pravilnik o izvajanju doktorskega študija na DOBA Fakulteti",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "eecff50f7f28a46984622cf827e298c2f90050ae024cf29c0a82668d97bb9b16"
+    },
+    {
+     "url": "https://www.fakulteta.doba.si/upload/akti_df/navodila_za_pripravo_pisnih_nalog_na_doktorskem_studiju.pdf",
+     "naslov": "Navodila za pripravo pisnih nalog na doktorskem študiju",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "da516f045e8f0cdd8a06a9881b8fa381c9ff02d2ca1787e1cae89a99811eb1c5"
+    },
+    {
+     "url": "https://www.fakulteta.doba.si/upload/akti_df/navodila_za_pripravo_pisnih_nalog_na_dodiplomskem_in_magistrskem_studiju.pdf",
+     "naslov": "Navodila za pripravo pisnih nalog na dodiplomskem in magistrskem študiju",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "cf5ee91239645581174d7d10005e85bd079ddaed31475dca0c6c9a666ccda80e"
+    }
+   ],
+   "stanje": "pravila"
   },
   {
    "id": "si-visokosolsko-sredisce-novo-mesto-sve",
@@ -440,6 +587,7 @@
      "format": "pdf",
      "oblik": [
       "velicina",
+      "margine",
       "citiranje",
       "opseg"
      ],
@@ -449,7 +597,8 @@
      "sha256": "ecfe98fa048e2b2eed9e9cf7976c2032e8fff7e7cd09c3757249261812d3c4ea"
     }
    ],
-   "stanje": "dokument bez pravila oblikovanja"
+   "izostavljeno": 1,
+   "stanje": "pravila"
   },
   {
    "id": "si-visoka-sola-za-upravljanje-in-poslovanje-novo-mesto-sve",
@@ -464,8 +613,8 @@
    "id": "si-gea-college-sve",
    "naziv": "GEA College",
    "web": "http://gea-college.si/",
-   "stranica": 1,
-   "zapreka": "stranica se slaže tek u pregledniku",
+   "stranica": 0,
+   "zapreka": "mreža: ENOTFOUND",
    "dokumenti": [],
    "stanje": "nedostupno"
   },
@@ -611,14 +760,30 @@
    "web": "http://www.esnm.si/",
    "stranica": 0,
    "zapreka": "mreža: ENOTFOUND",
-   "dokumenti": [],
-   "stanje": "nedostupno"
+   "dokumenti": [
+    {
+     "url": "https://www.esnm.si/?ddownload=11545",
+     "naslov": "Navodila za izdelavo seminarskih, projektnih in zaključnih nalog",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "9f13751733945fbbed15328e66bd5c709553eb33c072bf92d06a0b3f1d2ed9a4"
+    }
+   ],
+   "stanje": "pravila"
   },
   {
    "id": "si-institut-rs-za-socialno-varstvo-sve",
    "naziv": "Inštitut RS za Socialno Varstvo",
    "web": "http://www.irssv.si/",
-   "stranica": 2,
+   "stranica": 11,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
@@ -662,6 +827,7 @@
      "naslov": "NAVODILA ZA PRIPRAVO DIPLOMSKEGA DELA",
      "format": "pdf",
      "oblik": [
+      "font",
       "velicina",
       "prored",
       "margine",
@@ -676,6 +842,7 @@
      "naslov": "NAVODILA_ZA_PRIPRAVO_DIPLOMSKEGA_DELA_NOVA_GG_31FBE",
      "format": "pdf",
      "oblik": [
+      "font",
       "velicina",
       "prored",
       "margine",
@@ -690,6 +857,7 @@
      "naslov": "NAVODILA_ZA_PRIPRAVO_SEMINARSKE_NALOGE_VSPI",
      "format": "word",
      "oblik": [
+      "font",
       "prored",
       "margine",
       "citiranje",
@@ -705,10 +873,10 @@
    "id": "si-b-b-sve",
    "naziv": "B & B",
    "web": "http://www.bb.si/",
-   "stranica": 9,
-   "zapreka": null,
+   "stranica": 0,
+   "zapreka": "mreža: ENOTFOUND",
    "dokumenti": [],
-   "stanje": "ništa"
+   "stanje": "nedostupno"
   },
   {
    "id": "si-bic-ljubljana-sve",
@@ -716,17 +884,62 @@
    "web": "http://www.bic-lj.si/",
    "stranica": 14,
    "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
+   "dokumenti": [
+    {
+     "url": "https://www.bic-lj.si/sites/default/files/inline-files/Diplomsko%20delo%20-%20predloga%20%28v2%29.docx",
+     "naslov": "Predloga za diplomsko delo Diplomsko delo - predloga (v2).docx",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "4dc05364a2b9ea7778e3354f1d48ba38f2c0b8f278abecd7636e0b2d0ae88edf"
+    }
+   ],
+   "stanje": "pravila"
   },
   {
    "id": "si-visoka-zdravstvena-sola-v-celju-sve",
    "naziv": "Visoka zdravstvena šola v Celju",
    "web": "http://www.vzsce.si/",
-   "stranica": 1,
-   "zapreka": "stranica se slaže tek u pregledniku",
-   "dokumenti": [],
-   "stanje": "nedostupno"
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.fzvce.si/wp-content/uploads/2024/12/Pravilnik-magistrsko-delo-2.-stopnja_26.11.24_final.pdf",
+     "naslov": "Pravilnik o postopku priprave in zagovora magistrskega dela",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "9f6ee4bed344f9b5b4bcc45c456cc155114640d52e5042abcafddfffc0f6647a"
+    },
+    {
+     "url": "https://www.fzvce.si/wp-content/uploads/2024/12/Pravilnik-o-diplomiranju-FZVCE_26.11.24_final.pdf",
+     "naslov": "Pravilnik o postopku priprave in zagovora diplomskega dela",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "d88a32a3cb7ecb51c9e0183530049d4578ee20a9ef3ed2a6ff7e57173a5fa113"
+    },
+    {
+     "url": "https://www.fzvce.si/wp-content/uploads/2025/05/Pravilnik-o-izvedbi-diplomskega-izpita-na-FZVCE_sprejet_9.4.25.pdf",
+     "naslov": "Pravilnik o izvedbi diplomskega izpita",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "11eab0f4486e879bb84a1a86f0b89ce130fa44025ace4a825ef4b07fe9ef96a2"
+    }
+   ],
+   "stanje": "dokument bez pravila oblikovanja"
   },
   {
    "id": "si-izobrazevalni-center-piramida-maribor-sve",
@@ -770,8 +983,64 @@
    "web": "http://www.scpet.net/",
    "stranica": 0,
    "zapreka": "mreža: ENOTFOUND",
-   "dokumenti": [],
-   "stanje": "nedostupno"
+   "dokumenti": [
+    {
+     "url": "https://www.scpet.si/wp-content/uploads/2026/12/Navodila_za_izdelavo_pisnih_nalog_SC_PET_STSS-TEK.pdf",
+     "naslov": "Navodila_za_izdelavo_pisnih_nalog_SC_PET_STSŠ-TEK",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "4467085acb8f6f3069e94018d4f83102a411df53ae34795ee1fbbe761c59e496"
+    },
+    {
+     "url": "https://www.scpet.si/wp-content/uploads/2026/12/Navodila_za_izdelavo_pisnih_nalog_SC_PET_STSS-EKT.pdf",
+     "naslov": "Navodila_za_izdelavo_pisnih_nalog_SC_PET_STSŠ-EKT",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "406239299f4edd52e59ca14a61c91e8cb011f512b5595f70a998103b57ba81d5"
+    },
+    {
+     "url": "https://www.scpet.si/wp-content/uploads/2022/12/Navodila_za_izdelavo_pisnih_nalog_2022.pdf",
+     "naslov": "Navodila_za_izdelavo_pisnih_nalog_2022",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "d068720f07e67769ebf1aa9f13482e59605299993e7dc78756ca3b7092f3744c"
+    },
+    {
+     "url": "https://www.scpet.si/wp-content/uploads/2019/10/Navodila_za_izdelavo_pisnih_nalog_2011.pdf",
+     "naslov": "Navodila_za_izdelavo_pisnih_nalog_2011",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "c0d90c1d2e238794f24ac06c352dfd0724032e64cf2cb38dd8e313635c28bb59"
+    }
+   ],
+   "stanje": "pravila"
   },
   {
    "id": "si-solski-center-postojna-sve",
@@ -786,10 +1055,26 @@
    "id": "si-solski-center-sentjur-sve",
    "naziv": "Šolski Center Šentjur",
    "web": "http://www.sc-s.si/",
-   "stranica": 1,
-   "zapreka": "stranica se slaže tek u pregledniku",
-   "dokumenti": [],
-   "stanje": "nedostupno"
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://sc-s.si/wp-content/uploads/2023/02/navodila-za-izdelavo-diplomske-naloge-2018.pdf",
+     "naslov": "navodila za izdelavo diplomske naloge 2018",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "8da8b48ab6b51e07fe60135cca3a0a846109cdc883ebad42550d86a6374c54ef"
+    }
+   ],
+   "izostavljeno": 1,
+   "stanje": "pravila"
   },
   {
    "id": "si-solski-center-skofja-loka-sve",
@@ -817,7 +1102,9 @@
      "url": "https://scsl.si/files/2026/06/Obrazec-diplomska-naloga-D1-V1.1-navodila.pdf",
      "naslov": "h",
      "format": "pdf",
-     "oblik": [],
+     "oblik": [
+      "margine"
+     ],
      "godine": [],
      "sha256": "c9281a140b10fbcc61612b66f353badb8d3727f2015c590964dea96ba04130cc"
     }
@@ -866,8 +1153,36 @@
    "web": "https://www.um.si/",
    "stranica": 24,
    "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
+   "dokumenti": [
+    {
+     "url": "https://moja.um.si/student/Documents/Pravilniki/Pravilnik_o_doktorskem_studiju_na_UM_(UPB2).pdf",
+     "naslov": "Pravilnik o doktorskem študiju na Univerzi v Mariboru",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "440e38f378ac233a5d2a000de0145237085dabb76b4f423f080c246c14e45613"
+    },
+    {
+     "url": "https://moja.um.si/novice/Documents/Predloga_dispozicije_teme_doktorske_disertacije_UM_final_SLO_od_1_6_2026.docx",
+     "naslov": "Predlog dispozicije teme doktorske disertacije (velja od 1. 6. 2026) (docx; 43 KB)",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "160cfcf993a8d993493ab59e36cbf0406502b56ba34540af15a727f3b113c7fa"
+    }
+   ],
+   "stanje": "pravila"
   },
   {
    "id": "si-univerza-v-mariboru-biologija",
@@ -876,13 +1191,14 @@
    "stranica": 22,
    "zapreka": null,
    "dokumenti": [],
+   "izostavljeno": 1,
    "stanje": "ništa"
   },
   {
    "id": "si-univerza-v-mariboru-epf",
    "naziv": "Ekonomsko-poslovna fakulteta",
    "web": "https://www.epf.um.si/",
-   "stranica": 7,
+   "stranica": 8,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
@@ -920,6 +1236,7 @@
      "oblik": [
       "font",
       "velicina",
+      "margine",
       "opseg"
      ],
      "godine": [],
@@ -968,7 +1285,9 @@
      "naslov": "Pravilniki in dokumenti za prijavo teme in izdelavo doktorske disertacije - FERI",
      "format": "word",
      "oblik": [
+      "font",
       "velicina",
+      "margine",
       "opseg"
      ],
      "godine": [],
@@ -1003,6 +1322,7 @@
      "naslov": "Pravilniki in dokumenti za prijavo teme in izdelavo doktorske disertacije - FERI",
      "format": "word",
      "oblik": [
+      "font",
       "velicina",
       "margine",
       "citiranje",
@@ -1043,39 +1363,26 @@
     {
      "url": "https://ff.um.si/wp-content/uploads/Pravilnik-o-doktorskem-studiju-na-Univerzi-v-Mariboru-UPB-2-1.pdf",
      "naslov": "Pravilnik-o-doktorskem-studiju-na-Univerzi-v-Mariboru-UPB-2-1",
-     "format": "pdf",
-     "oblik": [
-      "velicina",
-      "opseg"
-     ],
+     "format": "html",
+     "oblik": [],
      "godine": [],
-     "sha256": "fc5362c3bc71a930ea20e2ca02c87bdb1bf361e43037597b67ae0754662f2cb2"
+     "sha256": "34c3cafb13d5597179576a941b813523bcca8040e9dd6e53837c6a94566a0b71"
     },
     {
      "url": "https://ff.um.si/wp-content/uploads/Pravilnik-o-doktorskem-študiju-na-Univerzi-v-Mariboru-NPB2.pdf",
      "naslov": "Pravilnik o doktorskem študiju na Univerzi v Mariboru &#8211; NPB2",
-     "format": "pdf",
-     "oblik": [
-      "velicina",
-      "opseg"
-     ],
+     "format": "html",
+     "oblik": [],
      "godine": [],
-     "sha256": "8014bcac5d2625aa1c4a9ffd6d07f7b44fed1b8673c1d0c612051c6788af5a06"
+     "sha256": "4afc2ea7322cb11347b960c1aa9d3b51cfca6cc1fb531eb2b470c94ad34b69d4"
     },
     {
      "url": "https://ff.um.si/wp-content/uploads/Navodila-za-pisanje-zaključnih-del-na-FF-UM.pdf",
      "naslov": "Navodila za pisanje zaključnih del na FF UM",
-     "format": "pdf",
-     "oblik": [
-      "font",
-      "velicina",
-      "prored",
-      "margine",
-      "citiranje",
-      "opseg"
-     ],
+     "format": "html",
+     "oblik": [],
      "godine": [],
-     "sha256": "d94164ac0556003e2b56a4c4b3abc5b887de00bdfde83aef7ad91fb97101dbdd"
+     "sha256": "146158ddf41da1c22d378683fce6db6cb7670a9b9d5f12fab70a237ddea0141c"
     },
     {
      "url": "https://ff.um.si/wp-content/uploads/2.1-Obrazec-Prijava-teme-doktorske-disertacije.docx",
@@ -1087,7 +1394,7 @@
     }
    ],
    "izostavljeno": 2,
-   "stanje": "pravila"
+   "stanje": "dokument bez pravila oblikovanja"
   },
   {
    "id": "si-univerza-v-mariboru-fgpa",
@@ -1109,79 +1416,93 @@
     {
      "url": "https://www.fgpa.um.si/wp-content/uploads/2025/12/Navodila-za-oddajo-zakljucnega-dela-na-2.-stopnji.pdf",
      "naslov": "Navodila za oddajo zaključnega dela na 2. stopnji",
-     "format": "pdf",
-     "oblik": [
-      "opseg"
-     ],
+     "format": "html",
+     "oblik": [],
      "godine": [],
-     "sha256": "8bb20badc6d5012c4c0f8cc0e63c3b11b3fb2a7c6daf26761924ec599041dfdf"
+     "sha256": "4e1a4fb980d29e1d21e6ccc6e1507116cb8f84353457b81cc870c8abef27e9c2"
     },
     {
      "url": "https://www.fgpa.um.si/wp-content/uploads/2024/05/Navodila-za-oddajo-zakljucnega-dela-na-2.-st.pdf",
      "naslov": "Navodila za oddajo zaključnega dela na 2. st",
-     "format": "pdf",
-     "oblik": [
-      "opseg"
-     ],
+     "format": "html",
+     "oblik": [],
      "godine": [],
-     "sha256": "ad39dad5d95ba4b7271a069e373457276a31d56bd7709da2a592270ec5376e73"
+     "sha256": "45b353353f63411965da916d8d7db6ec607deaa8b02b9b07cd3dbd62a46addaa"
     },
     {
      "url": "https://www.fgpa.um.si/wp-content/uploads/2024/05/Navodila-za-oddajo-zakljucnega-dela-na-2.-st.doc",
      "naslov": "Navodila za oddajo zaključnega dela na 2. st",
-     "format": "word",
-     "oblik": [
-      "opseg"
-     ],
+     "format": "html",
+     "oblik": [],
      "godine": [],
-     "sha256": "3baad29aeddbb5bd1d11e870b9fe0d7420c3ed5f81ede4e02bf62291c226d912"
+     "sha256": "e06a1d9bf71b0e073967c3cafd6006aebf4cf0cc77b99840782bcb5db0f77d78"
     },
     {
      "url": "https://www.fgpa.um.si/wp-content/uploads/2024/05/Navodila-za-oddajo-zakljucnega-dela-na-2.-stopnji.doc",
      "naslov": "Navodila za oddajo zaključnega dela na 2. stopnji",
-     "format": "word",
-     "oblik": [
-      "opseg"
-     ],
+     "format": "html",
+     "oblik": [],
      "godine": [],
-     "sha256": "3fcd85c490d00e832c24fe48bb55b81c6df313463b7ba555f70f5d54599d2684"
+     "sha256": "4cb3662e93227ec6a10c29414239f156e0dc205ad6906624e03790518ca6eea3"
     },
     {
      "url": "https://www.fgpa.um.si/wp-content/uploads/2024/02/Navodila-za-oddajo-zakljucnega-dela-na-2.-stopnji-1.pdf",
      "naslov": "Navodila za oddajo zaključnega dela na 2. stopnji",
-     "format": "pdf",
-     "oblik": [
-      "opseg"
-     ],
+     "format": "html",
+     "oblik": [],
      "godine": [],
-     "sha256": "a99b11b87f58744599b43e4a6eb0308f78b206a4de48cd79b8c0211608e0d58d"
+     "sha256": "6462ec0efef08da73e05c495d0339d95d1ed9d56aa5388028d6eeb4819b8beb2"
     },
     {
      "url": "https://www.fgpa.um.si/wp-content/uploads/2024/02/Navodila-za-oddajo-zakljucnega-dela-na-2.-stopnji.pdf",
      "naslov": "Navodila za oddajo zaključnega dela na 2. stopnji",
-     "format": "pdf",
-     "oblik": [
-      "opseg"
-     ],
+     "format": "html",
+     "oblik": [],
      "godine": [],
-     "sha256": "08766ba15d10fd66dcb9b836e3773244c28eea8c15ed703e115bb56a1dfa47e3"
+     "sha256": "280bf2730ce268ddfb23e0e0dd5084b6fe9565c7455a9cad1cedefe6cfd45992"
     },
     {
      "url": "https://www.fgpa.um.si/wp-content/uploads/2023/07/Navodila-za-izdelavo-zakljucnega-dela-FGPA-UM-1.docx",
      "naslov": "Navodila-za-izdelavo-zakljucnega-dela-FGPA-UM-1",
-     "format": "word",
-     "oblik": [
-      "font",
-      "prored",
-      "margine",
-      "citiranje",
-      "opseg"
-     ],
+     "format": "html",
+     "oblik": [],
      "godine": [],
-     "sha256": "d096e0b970b76724f84f6ac95a90b5418173cf15067c6aabd7f7f88b109278e8"
+     "sha256": "51f645df3d7164eb298a5f1f1e9688a55f69088a8df3aece83570ff5ae1e33ba"
+    },
+    {
+     "url": "https://www.fgpa.um.si/wp-content/uploads/2023/07/Navodila-za-izdelavo-zakljucnega-dela-FGPA-UM-2.docx",
+     "naslov": "Navodila-za-izdelavo-zakljucnega-dela-FGPA-UM-2",
+     "format": "html",
+     "oblik": [],
+     "godine": [],
+     "sha256": "dde4aee16c7d7294794e487cb23445c09cfdd95938c9a3af4862eaa4a6ae9b6f"
+    },
+    {
+     "url": "https://www.fgpa.um.si/wp-content/uploads/2023/05/Navodila-za-izdelavo-zakljucnega-dela-FGPA-UM-2.docx",
+     "naslov": "Navodila za izdelavo zaključnega dela FGPA UM",
+     "format": "html",
+     "oblik": [],
+     "godine": [],
+     "sha256": "24e1f067886c42334a6f617c85e12ca92eb190e88c3b2af004c5b54fd8ca3e08"
+    },
+    {
+     "url": "https://www.fgpa.um.si/wp-content/uploads/2023/05/Navodila-za-izdelavo-zakljucnega-dela-FGPA-UM-1.docx",
+     "naslov": "Navodila za izdelavo zaključnega dela FGPA UM",
+     "format": "html",
+     "oblik": [],
+     "godine": [],
+     "sha256": "318138a45c2d7d402acb5e0eb437348933557c1257efcff436ca2301383644bd"
+    },
+    {
+     "url": "https://www.fgpa.um.si/wp-content/uploads/2023/05/Navodila-za-izdelavo-zakljucnega-dela-FGPA-UM.docx",
+     "naslov": "Navodila za izdelavo zaključnega dela FGPA UM",
+     "format": "html",
+     "oblik": [],
+     "godine": [],
+     "sha256": "c0c96dae5008abb9cc0e6e8e26b6d19d758ce81f0664001c1141ea4c40c64b27"
     }
    ],
-   "stanje": "pravila"
+   "stanje": "dokument bez pravila oblikovanja"
   },
   {
    "id": "si-univerza-v-mariboru-fkbv",
@@ -1264,7 +1585,9 @@
      "naslov": "Pravilnik o doktorskem študiju na Univerzi v Mariboru (UPB 2)_novo25",
      "format": "word",
      "oblik": [
+      "font",
       "velicina",
+      "margine",
       "opseg"
      ],
      "godine": [],
@@ -1293,7 +1616,9 @@
      "naslov": "Pravilnik-o-doktorskem-studiju-na-Univerzi-v-Mariboru-stev.-012-2018-1-uradno-precisceno-besedilo-UPB1",
      "format": "pdf",
      "oblik": [
+      "font",
       "velicina",
+      "margine",
       "opseg"
      ],
      "godine": [],
@@ -1308,10 +1633,39 @@
      ],
      "godine": [],
      "sha256": "42ece12225f1fbbcc0f39c04d425bb6c66ffedad325e7f73be57d118ea399ffe"
+    },
+    {
+     "url": "https://www.fkkt.um.si/wp-content/uploads/2026/06/Predloga_dispozicije_teme_doktorske_disertacije_UM_final_ANG_od_1_6_2026.docx",
+     "naslov": "Doctoral Dissertation Topic Outline Proposal UM",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "3f72cc286237b7b1e25209ab0c96305ec52f26f805e8ee9d98f4a2ccb954979b"
+    },
+    {
+     "url": "https://www.fkkt.um.si/wp-content/uploads/2026/06/Predloga-dispozicije-teme-doktorske-disertacije-UM-V6-cistopis_novo1.6.26.docx",
+     "naslov": "Predloga dispozicije teme doktorske disertacije UM",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "6d63f64ee0fac3c265fbe9a9ad67ca683cc8628b35491fd1d88fcd9d2a611ad6"
     }
    ],
    "izostavljeno": 1,
-   "stanje": "dokument bez pravila oblikovanja"
+   "stanje": "pravila"
   },
   {
    "id": "si-univerza-v-mariboru-fl",
@@ -1383,6 +1737,7 @@
      "naslov": "Navodila-za-pripravo-dispozicije-doktorske-disertacije-veljavnost-od-1.-10.-2016",
      "format": "pdf",
      "oblik": [
+      "margine",
       "opseg"
      ],
      "godine": [],
@@ -1403,6 +1758,7 @@
      "naslov": "Predloga-za-zakljucna-dela_25.11.2025",
      "format": "word",
      "oblik": [
+      "margine",
       "citiranje",
       "opseg"
      ],
@@ -1414,6 +1770,7 @@
      "naslov": "Predloga-za-zakljucna-dela_06.03.2024",
      "format": "word",
      "oblik": [
+      "margine",
       "citiranje",
       "opseg"
      ],
@@ -1425,6 +1782,7 @@
      "naslov": "Predloga za zaključna dela 11.12.2023",
      "format": "word",
      "oblik": [
+      "margine",
       "opseg"
      ],
      "godine": [],
@@ -1514,7 +1872,9 @@
      "naslov": "NOV_Pravilnik-o-doktorskem-studiju-na-Univerzi-v-Mariboru-UPB-2",
      "format": "pdf",
      "oblik": [
+      "font",
       "velicina",
+      "margine",
       "opseg"
      ],
      "godine": [],
@@ -1525,7 +1885,9 @@
      "naslov": "Pravilnik o doktorskem studiju na UM-(UPB 2)-24-6-2025",
      "format": "pdf",
      "oblik": [
+      "font",
       "velicina",
+      "margine",
       "opseg"
      ],
      "godine": [],
@@ -1546,15 +1908,44 @@
      "naslov": "Pravilnik o doktorskem študiju na Univerzi v Mariboru (NPB 3)-JANUAR24",
      "format": "pdf",
      "oblik": [
+      "font",
       "velicina",
+      "margine",
       "opseg"
      ],
      "godine": [],
      "sha256": "a7a65e824b54c3e79653b9c89dbda2385dabf0bbae6b4bf9b0376f3eca3ab762"
+    },
+    {
+     "url": "https://www.fnm.um.si/wp-content/uploads/2022/02/Pravilnik-o-doktorskem-studiju-na-Univerzi-v-Mariboru-NPB2.pdf",
+     "naslov": "Pravilnik o doktorskem študiju – neuradno prečiščeno besedilo NPB2",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "8014bcac5d2625aa1c4a9ffd6d07f7b44fed1b8673c1d0c612051c6788af5a06"
+    },
+    {
+     "url": "https://www.fnm.um.si/wp-content/uploads/2021/01/Predloga-dispozicije-teme-doktorske-disertacije-UM-V6-cistopis.docx",
+     "naslov": "dispozicija doktorske disertacije",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "ab9228ead909d0ba20da8d2d515dbf8cb2a09a6203c62f66fc1028be62e4bc71"
     }
    ],
    "izostavljeno": 14,
-   "stanje": "dokument bez pravila oblikovanja"
+   "stanje": "pravila"
   },
   {
    "id": "si-univerza-v-mariboru-fov",
@@ -1631,16 +2022,6 @@
      "sha256": "9689b2875c562c32082e212feda9e4c0c104de004f7bbf800e31cd7aa0812e00"
     },
     {
-     "url": "https://www.fov.um.si/wp-content/uploads/predloga_zakljucno_delo_1.stopnja_posodobljeno-2025.docx",
-     "naslov": "predloga_zakljucno_delo_1.stopnja_posodobljeno 2025",
-     "format": "word",
-     "oblik": [
-      "opseg"
-     ],
-     "godine": [],
-     "sha256": "6499d2d19eedd97e69dc54abbdfb89efacacdd122499a46119dd086acf87b75e"
-    },
-    {
      "url": "https://www.fov.um.si/wp-content/uploads/predloga_zakljucno_delo_2.stopnja_posodobljeno-2025.docx",
      "naslov": "predloga_zakljucno_delo_2.stopnja_posodobljeno 2025",
      "format": "word",
@@ -1651,6 +2032,16 @@
      "sha256": "bc5560f38ef5474be6b4f71af2610e554e1ee19fa99dd3beecca2c1ba9617d1f"
     },
     {
+     "url": "https://www.fov.um.si/wp-content/uploads/predloga_zakljucno_delo_1.stopnja_posodobljeno-2025.docx",
+     "naslov": "predloga_zakljucno_delo_1.stopnja_posodobljeno 2025",
+     "format": "word",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "6499d2d19eedd97e69dc54abbdfb89efacacdd122499a46119dd086acf87b75e"
+    },
+    {
      "url": "https://www.fov.um.si/wp-content/uploads/predloga_zakljucno_delo_2.stopnja_posodobljeno-2025.pdf",
      "naslov": "predloga_zakljucno_delo_2.stopnja_posodobljeno 2025",
      "format": "pdf",
@@ -1659,10 +2050,24 @@
      ],
      "godine": [],
      "sha256": "a8e7e69683539a88991cfbf457b645e11518f5eea85dfb0d07f3184906167b60"
+    },
+    {
+     "url": "https://www.fov.um.si/wp-content/uploads/Predloga-dispozicije-teme-doktorske-disertacije-FOVum-final-od1.1.26dalje.docx",
+     "naslov": "dispozicijo doktorske disertacije",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "9275b0f2e0dae6710c7f77e4bacddb4afb1160a3b88dc6a7f2413376d5b698dd"
     }
    ],
    "izostavljeno": 2,
-   "stanje": "sken"
+   "stanje": "pravila"
   },
   {
    "id": "si-univerza-v-mariboru-fs",
@@ -1711,6 +2116,7 @@
      "naslov": "Obrazec za presojo zaključnega dela",
      "format": "word",
      "oblik": [
+      "font",
       "opseg"
      ],
      "godine": [],
@@ -1721,7 +2127,9 @@
      "naslov": "",
      "format": "pdf",
      "oblik": [
+      "font",
       "velicina",
+      "margine",
       "opseg"
      ],
      "godine": [],
@@ -1740,7 +2148,9 @@
      "naslov": "Pravilnik o doktorskem študiju na Univerzi v Mariboru UPB 2",
      "format": "pdf",
      "oblik": [
+      "font",
       "velicina",
+      "margine",
       "opseg"
      ],
      "godine": [],
@@ -1757,6 +2167,84 @@
    "stranica": 24,
    "zapreka": null,
    "dokumenti": [
+    {
+     "url": "https://www.ft.um.si/wp-content/uploads/ZD4_PREDLOGA-ZA-PRIPRAVO-ZAKLJUCNIH-DEL.docx",
+     "naslov": "PREDLOGA ZA ZAKLJUČNA DELA",
+     "format": "word",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "2367097d97e6a1f4b79f497e3f5d690911627e01ee95db606276236c3bcfd01c"
+    },
+    {
+     "url": "https://www.ft.um.si/wp-content/uploads/Predloga-za-pripravo-seminarskih-nalog_nova-2.docx",
+     "naslov": "Predloga za pripravo seminarskih nalog",
+     "format": "word",
+     "oblik": [],
+     "godine": [],
+     "sha256": "37a88829b0abee270dabacbc8767ce12f731a08bda3af394b7f6fdd3abb799b6"
+    },
+    {
+     "url": "https://www.ft.um.si/wp-content/uploads/1.-Predloga-dispozicije-teme-doktorske-disertacije-UM.docx",
+     "naslov": "predloga dispozicije teme doktorske dizertacije",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "cfa578a75d99cb685f0e2f593eefda6ba1cfbe1909de6fcff1b54623667adaee"
+    },
+    {
+     "url": "https://www.ft.um.si/wp-content/uploads/2.8-Predloga-za-pripravo-dispozicije-zakljucnih-del-1.docx",
+     "naslov": "Dispozicijo v e-obliki (Word)",
+     "format": "word",
+     "oblik": [],
+     "godine": [],
+     "sha256": "b6a0ae4a0246eca3b88c106cb540357984536a23dda86c6a9de8b505c0a3d1db"
+    },
+    {
+     "url": "https://www.ft.um.si/wp-content/uploads/ZD17_NAVODILO-ZA-PRIPRAVO-DISPOZICIJE-DIPLOMSKIH-DEL-IN-MAGISTRSKIH-DEL.pdf",
+     "naslov": "Navodila za pripravo dispozicije diplomskih in magistrskih del",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "9f2e09f714ba483f05f905ddfac9cf1604f1beb19900f5d8fd32a8862638b886"
+    },
+    {
+     "url": "https://www.ft.um.si/wp-content/uploads/Pravilnik-o-doktorskem-studiju-na-FT-UM.pdf",
+     "naslov": "Pravilnik o doktorskem študiju na ft um",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "0f850dc7ae43fc2702b2a331e2554f3efc7c9f4fa7888f231a24e99492d155a8",
+     "sken": true
+    },
+    {
+     "url": "https://www.ft.um.si/wp-content/uploads/DOK8_Obrazec-za-mentorja-po-Pravilniku-o-doktorskem-studiju.pdf",
+     "naslov": "obrazec ZA MENTORJA Po pravilniku o doktorskem študiju",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "32976fcd4212511a4a9bdfaeb7caf28c67a4842a1b577195bc3a06d9ec73f5e5"
+    },
+    {
+     "url": "https://www.ft.um.si/wp-content/uploads/DOK9_Obrazec-za-somentorja-po-Pravilniku-o-doktorskem-studiju.pdf",
+     "naslov": "obrazec ZA soMENTORJA Po pravilniku o doktorskem študiju",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "678df450497bd43a76bae2a7eb47362ccc2aba3dce7f1101c9a9bd04dd5fe397"
+    },
     {
      "url": "https://www.ft.um.si/wp-content/uploads/2.8-Pravilnik-o-postopku-priprave-in-zagovora-zakljucnega-dela-na-studijskih-programih-prve-in-druge-stopnje.pdf",
      "naslov": "2.8 Pravilnik o postopku priprave in zagovora zaključnega dela na študijskih programih prve in druge stopnje",
@@ -1778,31 +2266,6 @@
      "sha256": "1fddd25781c9ad7ef025e36cf835ce90b8ee2e7b74694f96e471cf9a3a36de50"
     },
     {
-     "url": "https://www.ft.um.si/wp-content/uploads/DOK9_Obrazec-za-somentorja-po-Pravilniku-o-doktorskem-studiju.pdf",
-     "naslov": "DOK9_Obrazec za somentorja po Pravilniku o doktorskem študiju",
-     "format": "pdf",
-     "oblik": [],
-     "godine": [],
-     "sha256": "678df450497bd43a76bae2a7eb47362ccc2aba3dce7f1101c9a9bd04dd5fe397"
-    },
-    {
-     "url": "https://www.ft.um.si/wp-content/uploads/DOK8_Obrazec-za-mentorja-po-Pravilniku-o-doktorskem-studiju.pdf",
-     "naslov": "DOK8_Obrazec za mentorja po Pravilniku o doktorskem študiju",
-     "format": "pdf",
-     "oblik": [],
-     "godine": [],
-     "sha256": "32976fcd4212511a4a9bdfaeb7caf28c67a4842a1b577195bc3a06d9ec73f5e5"
-    },
-    {
-     "url": "https://www.ft.um.si/wp-content/uploads/Pravilnik-o-doktorskem-studiju-na-FT-UM.pdf",
-     "naslov": "Pravilnik o doktorskem študiju na FT UM",
-     "format": "pdf",
-     "oblik": [],
-     "godine": [],
-     "sha256": "0f850dc7ae43fc2702b2a331e2554f3efc7c9f4fa7888f231a24e99492d155a8",
-     "sken": true
-    },
-    {
      "url": "https://www.ft.um.si/wp-content/uploads/PRAVILNIK-O-POSTOPKU-PRIPRAVE-IN-ZAGOVORA-ZAKLJUCNIK-DEL-NA-FT-UM_redakcisjki-popravki-marec.pdf",
      "naslov": "PRAVILNIK O POSTOPKU PRIPRAVE IN ZAGOVORA ZAKLJUČNIK DEL NA FT UM_redakcisjki popravki marec",
      "format": "pdf",
@@ -1820,19 +2283,6 @@
      ],
      "godine": [],
      "sha256": "b124988fd7f6502c04a978b5ee6980491bd01dd7254883e58b1e9ea2190cf89e"
-    },
-    {
-     "url": "https://www.ft.um.si/wp-content/uploads/ZD17_NAVODILO-ZA-PRIPRAVO-DISPOZICIJE-DIPLOMSKIH-DEL-IN-MAGISTRSKIH-DEL.pdf",
-     "naslov": "ZD17_NAVODILO ZA PRIPRAVO DISPOZICIJE DIPLOMSKIH DEL IN MAGISTRSKIH DEL",
-     "format": "pdf",
-     "oblik": [
-      "font",
-      "velicina",
-      "prored",
-      "opseg"
-     ],
-     "godine": [],
-     "sha256": "9f2e09f714ba483f05f905ddfac9cf1604f1beb19900f5d8fd32a8862638b886"
     },
     {
      "url": "https://www.ft.um.si/wp-content/uploads/2.8-Navodilo-za-pripravo-dispozicije-diplomskih-del-in-magistrskih-del.pdf",
@@ -1859,26 +2309,9 @@
      ],
      "godine": [],
      "sha256": "182a87a563cb43e45151ef744ebab07e30d6c39561aceeb1a02638dde378942d"
-    },
-    {
-     "url": "https://www.ft.um.si/wp-content/uploads/2.8-Predloga-za-pripravo-dispozicije-zakljucnih-del-1.docx",
-     "naslov": "2.8-Predloga-za-pripravo-dispozicije-zakljucnih-del",
-     "format": "word",
-     "oblik": [],
-     "godine": [],
-     "sha256": "b6a0ae4a0246eca3b88c106cb540357984536a23dda86c6a9de8b505c0a3d1db"
-    },
-    {
-     "url": "https://www.ft.um.si/wp-content/uploads/ZD4_PREDLOGA-ZA-PRIPRAVO-ZAKLJUCNIH-DEL.docx",
-     "naslov": "ZD4_PREDLOGA ZA PRIPRAVO ZAKLJUČNIH DEL",
-     "format": "word",
-     "oblik": [
-      "opseg"
-     ],
-     "godine": [],
-     "sha256": "2367097d97e6a1f4b79f497e3f5d690911627e01ee95db606276236c3bcfd01c"
     }
    ],
+   "izostavljeno": 4,
    "stanje": "pravila"
   },
   {
@@ -1916,7 +2349,7 @@
      "sha256": "b565b8ebb5f3e0430c1c11c3dffe20dcd06eaf7d20bc4863f3d4971eafc16661"
     }
    ],
-   "izostavljeno": 12,
+   "izostavljeno": 13,
    "stanje": "pravila"
   },
   {
@@ -1932,11 +2365,36 @@
    "id": "si-univerza-v-mariboru-mf",
    "naziv": "Medicinska fakulteta",
    "web": "https://www.mf.um.si/",
-   "stranica": 9,
+   "stranica": 24,
    "zapreka": null,
-   "dokumenti": [],
-   "izostavljeno": 3,
-   "stanje": "ništa"
+   "dokumenti": [
+    {
+     "url": "https://mf.um.si/wp-content/uploads/2025/07/Navodila-o-preverjanju-podobnosti-vsebine-elektronske-oblike-zakljucnega-dela-z-drugimi-deli.pdf",
+     "naslov": "Navodila-o-preverjanju-podobnosti-vsebine-elektronske-oblike-zakljucnega-dela-z-drugimi-deli",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "88694aa6ef85f3a85b7cc31c23f9b90b597ece0296be1a516cf1a2c1368995bf"
+    },
+    {
+     "url": "https://mf.um.si/wp-content/uploads/2025/07/EN-Pravilnik-o-doktorskem-studiju-na-UM_en.pdf",
+     "naslov": "EN &#8211; Pravilnik o doktorskem studiju na UM_en",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "09021c77c5a79c211b1822a43af6a6eaf5146c8c383dcf9d13ea4e2b47acea90"
+    }
+   ],
+   "izostavljeno": 6,
+   "stanje": "pravila"
   },
   {
    "id": "si-univerza-v-mariboru-pef",
@@ -2027,6 +2485,46 @@
      "godine": [],
      "sha256": "14a526537431445f7e23359e3d167bdeeebef20725ae2f077c7febdf7cf2ac1f",
      "sken": true
+    },
+    {
+     "url": "https://pef.um.si/studij/studij/zakljucno-delo/",
+     "naslov": "Navodila za pripravo zaključnih del (od 1. 6. 2026 naprej) - Pedagoška Fakulteta UM",
+     "format": "html",
+     "oblik": [
+      "font",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "84a78615523bb458e6a14f80d2ffd78a7b193232ce745333bb8dc19c27d98d1a"
+    },
+    {
+     "url": "https://pef.um.si/wp-content/uploads/2025/08/Pravilnik-o-doktorskem-studiju-na-Univerzi-v-Mariboru-UPB-2.docx?x89843",
+     "naslov": "Pravilnik o doktorskem študiju na Univerzi v Mariboru (UPB 2)",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "0603df8b375773a0dd2ebf0d581e5d504401580f9141d9cfa01bdf352471e7d3"
+    },
+    {
+     "url": "https://pef.um.si/wp-content/uploads/2025/11/Predloga-dispozicije-teme-doktorske-disertacije-UM-glava-PEF.docx?x89843",
+     "naslov": "Predloga dispozicije teme doktorske disertacije-velja od 1.6.2026",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "6b1cb7e9ecf218d4f9348475566e8a5114756efd6993ef0d9e4ea6636add4220"
     }
    ],
    "stanje": "pravila"
@@ -2065,10 +2563,79 @@
      "oblik": [],
      "godine": [],
      "sha256": "12b9322df5152cb87d68d600aa5947f8886cf2908b9c787b5052be824f066e61"
+    },
+    {
+     "url": "https://www.pf.um.si/site/assets/files/5670/predloga_dispozicije_teme_doktorske_disertacije_um_final_ang_od_1_6_2026.docx",
+     "naslov": "Predloga dispozicije teme doktorske disertacije UM (v ang. jeziku) - Doctoral Dissertation Outline_velja od 1.6.2026",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "3f72cc286237b7b1e25209ab0c96305ec52f26f805e8ee9d98f4a2ccb954979b"
+    },
+    {
+     "url": "https://www.pf.um.si/site/assets/files/5449/pravilnik_o_doktorskem_studiju_na_univerzi_v_mariboru_upb_2.pdf",
+     "naslov": "Pravilnik o doktorskem študiju na Univerzi v Mariboru",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "b2322f2a16d778d135fd1ff9236b30a10e81bd1116e5256f48e783d9db9dd169"
+    },
+    {
+     "url": "https://www.pf.um.si/site/assets/files/5449/pravilnik_o_doktorskem_programu_pravo_-_cistopis_15_12_2016_finale.pdf",
+     "naslov": "Pravilnik o doktorskem programu Pravo (velja v določilih, kjer ni v nasprotju s Pravilnikom o doktorskem študiju na UM in akreditacijo študijskega programa 3. s",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "2d318961d526d775bc0daca26b072227fa7861fd8037cd3efa7ee6ca82260c96"
+    },
+    {
+     "url": "https://www.pf.um.si/site/assets/files/5670/predloga_dispozicije_teme_doktorske_disertacije_um_1_6_2026.docx",
+     "naslov": "Predloga dispozicije teme doktorske disertacije UM_velja od 1.6.2026",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "ab9228ead909d0ba20da8d2d515dbf8cb2a09a6203c62f66fc1028be62e4bc71"
+    },
+    {
+     "url": "https://www.pf.um.si/site/assets/files/5670/predloga_dispozicije_teme_doktorske_disertacije_um.docx",
+     "naslov": "Predloga dispozicije teme doktorske disertacije UM",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "6acb9c589e158211d7555e84713e9a4219772cf7730f8f0e0e52e2a762f9cab5"
     }
    ],
    "izostavljeno": 7,
-   "stanje": "dokument bez pravila oblikovanja"
+   "stanje": "pravila"
   },
   {
    "id": "si-institut-informacijskih-znanosti-maribor-sve",
@@ -2095,6 +2662,7 @@
    "stranica": 24,
    "zapreka": null,
    "dokumenti": [],
+   "izostavljeno": 9,
    "stanje": "ništa"
   },
   {
@@ -2112,8 +2680,39 @@
    "web": "https://ung.si/",
    "stranica": 24,
    "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
+   "dokumenti": [
+    {
+     "url": "https://ung.si/documents/2409/Masters_thesis_sample_with_instructions_HRfpLGY.pdf",
+     "naslov": "PDF",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "37ebcf66c54647f06821f15782fd5698de8bbd8cd6ac495ad3e1ea59c37064c8"
+    },
+    {
+     "url": "https://ung.si/documents/2408/Masters_thesis_sample_with_instructions_Su7FTaf.doc",
+     "naslov": "DOC",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "aaa504807018287ed262cc271cf9c1f65e68ea603d640a3a5d22f60552095045"
+    }
+   ],
+   "stanje": "pravila"
   },
   {
    "id": "si-univerza-v-novi-gorici-au",
@@ -2146,7 +2745,7 @@
    "id": "si-college-of-accounting-sve",
    "naziv": "College of Accounting",
    "web": "https://www.vsr.si/",
-   "stranica": 22,
+   "stranica": 24,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
@@ -2164,11 +2763,10 @@
    "id": "si-univerza-na-primorskem-sve",
    "naziv": "Univerza na Primorskem",
    "web": "https://www.upr.si/",
-   "stranica": 24,
-   "zapreka": null,
+   "stranica": 1,
+   "zapreka": "stranica se slaže tek u pregledniku",
    "dokumenti": [],
-   "izostavljeno": 1,
-   "stanje": "ništa"
+   "stanje": "nedostupno"
   },
   {
    "id": "si-univerza-na-primorskem-famnit",
@@ -2306,10 +2904,85 @@
      "godine": [],
      "sha256": "787d13953f32702887ed63cb44d05b73a942b30bb8f11b26664cca24194580b9",
      "sken": true
+    },
+    {
+     "url": "https://fvz.upr.si/wp-content/uploads/2025/10/6_Navodila_za_pripravo_doktorske_disertacije_UP_FVZ_23.10.2025_pdf.pdf",
+     "naslov": "6_Navodila_za_pripravo_doktorske_disertacije_UP_FVZ_23.10.2025_pdf",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "ad751adf5fdce752077b5ba2649b788b52db8467927fab1a686ce9ca2a456fed"
+    },
+    {
+     "url": "https://fvz.upr.si/wp-content/uploads/2025/10/5_Navodila_za_pripravo_magistrske_naloge_UP_FVZ_23.10.2025_pdf.pdf",
+     "naslov": "5_Navodila_za_pripravo_magistrske_naloge_UP_FVZ_23.10.2025_pdf",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "4afebb6a040c85c92e7168d588c268be9889ed571c553960b3ed4d57077147b4"
+    },
+    {
+     "url": "https://fvz.upr.si/wp-content/uploads/2022/05/Navodila-za-pripravo-pisnih-izdelkov-na-UP-FVZ_25.4.2022.pdf",
+     "naslov": "Navodila za pripravo pisnih izdelkov na UP FVZ_25.4.2022",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "15d298ab22dc43ec1e4b1eaaacdad76f5a44c50f144097e0740a537199f0201e"
+    },
+    {
+     "url": "https://fvz.upr.si/wp-content/uploads/2021/05/NAVODILA-ZA-PISANJE-PISNIH-IZDELKOV-UP-FVZ.pdf",
+     "naslov": "NAVODILA ZA PISANJE PISNIH IZDELKOV UP FVZ",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "c9431fa1e947cf5a8da8b16ec7ada220ff4ce0eb8dc7ccf7fe43efa885e4e15c"
+    },
+    {
+     "url": "https://fvz.upr.si/wp-content/uploads/2019/03/Navodila-za-pripravo-pisnih-izdelkov-na-UP-Fakulteti-za-vede-o-zdravju-NOVO.pdf",
+     "naslov": "Navodila za pripravo pisnih izdelkov na UP Fakulteti za vede o zdravju &#8211; NOVO!",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "cd5388b77125d00abc3b225b3ddb8e0b34a141a522186c68fe8400c220f5061b"
     }
    ],
-   "izostavljeno": 4,
-   "stanje": "sken"
+   "izostavljeno": 7,
+   "stanje": "pravila"
   },
   {
    "id": "si-univerza-na-primorskem-pef",
@@ -2317,8 +2990,54 @@
    "web": "https://www.pef.upr.si/",
    "stranica": 24,
    "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
+   "dokumenti": [
+    {
+     "url": "https://www.pef.upr.si/mma/smernice-za-izdelavo-zakljucnih-del-up-pef-september-2015/20150929155639/?m=1443534999",
+     "naslov": "Smernice za izdelavo zaključnih del UP PEF Smernice za izdelavo zaključnih del UP PEF",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "213c4ff5c4124cc37187bd9aa305cd14c1af05b20e20c7ecadac0ecff4796e3d"
+    },
+    {
+     "url": "https://www.pef.upr.si/mma/Smernice_za_izdelavo_zakljucnih_del_UP_PEF-_08102024.pdf/2024101810334054/?m=1729240420",
+     "naslov": "Smernice za izdelavo zaključnih del UP PEF Smernice za izdelavo zaključnih del UP PEF",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "a0c701fa2ae30c0bb9c9685753c5aedb591a911c5c05b9e60d7c65ac44762c1b"
+    },
+    {
+     "url": "https://www.pef.upr.si/mma/Smernice__izd_zakll_del_UP_PEF-sprem_maj26_cist.pdf/2026071508064021/?m=1784095600",
+     "naslov": "Smernice za izdelavo zaključnih del UP PEF Smernice za izdelavo zaključnih del UP PEF",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "64773c62065b876c17168dc47ea727241838c299564201c4c96147ed301cc29c"
+    }
+   ],
+   "stanje": "pravila"
   },
   {
    "id": "si-univerza-na-primorskem-turistica",
@@ -2327,6 +3046,7 @@
    "stranica": 24,
    "zapreka": null,
    "dokumenti": [],
+   "izostavljeno": 2,
    "stanje": "ništa"
   },
   {
@@ -2400,6 +3120,7 @@
      "format": "pdf",
      "oblik": [
       "velicina",
+      "margine",
       "citiranje",
       "opseg"
      ],
@@ -2409,7 +3130,8 @@
      "sha256": "ecfe98fa048e2b2eed9e9cf7976c2032e8fff7e7cd09c3757249261812d3c4ea"
     }
    ],
-   "stanje": "dokument bez pravila oblikovanja"
+   "izostavljeno": 1,
+   "stanje": "pravila"
   },
   {
    "id": "si-unm-fei",
@@ -2441,9 +3163,24 @@
      ],
      "godine": [],
      "sha256": "8c4cb23a25a534118d470772655c4eaac6b916b3500642d59e37b2a7a0f88d96"
+    },
+    {
+     "url": "https://fei.uni-nm.si/uploads/_custom/01_unmfei/Pravni_akti/UNM_FEI_navodila_za_pisanje_pisnih_izdelkov_14_februar_2024_01.pdf",
+     "naslov": "Navodila za pisanje pisnih izdelkov na dodiplomskih in podiplomskih programih",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "94e8b7aeb10286a6ae4b808c1fb2d59629ee4c6050ffd835a43aef67bafbc7b0"
     }
    ],
-   "stanje": "dokument bez pravila oblikovanja"
+   "stanje": "pravila"
   },
   {
    "id": "si-unm-fpuv",
@@ -2497,6 +3234,7 @@
      "format": "pdf",
      "oblik": [
       "velicina",
+      "margine",
       "citiranje",
       "opseg"
      ],
@@ -2506,7 +3244,8 @@
      "sha256": "ecfe98fa048e2b2eed9e9cf7976c2032e8fff7e7cd09c3757249261812d3c4ea"
     }
    ],
-   "stanje": "dokument bez pravila oblikovanja"
+   "izostavljeno": 1,
+   "stanje": "pravila"
   },
   {
    "id": "si-unm-fs",
@@ -2563,6 +3302,7 @@
      "naslov": "Pravilnik o postopku priprave in zagovora doktorske disertacije",
      "format": "pdf",
      "oblik": [
+      "font",
       "velicina",
       "prored",
       "margine",
@@ -2609,11 +3349,23 @@
      "naslov": "Pravilnik o postopku priprave in zagovora doktorske disertacije (22. 5. 2026)",
      "format": "pdf",
      "oblik": [
+      "margine",
       "citiranje",
       "opseg"
      ],
      "godine": [],
      "sha256": "2a8be3ce92f30b04f4c4a33b95db9b9f1ad8d637f46ce4487d506ddb65452efe"
+    },
+    {
+     "url": "https://fzv.uni-nm.si/uploads/fzv/public/document/177-rules_on_the_preparation_and_defence_of_doctoral_dissertation_22_2_2024_sl.pdf",
+     "naslov": "Rules on the preparation and defence of doctoral dissertation_22. 2. 2024",
+     "format": "pdf",
+     "oblik": [
+      "prored",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "4b43210aea38279a9cb60f84de01fce778b46136f176aed553033ced5679071c"
     },
     {
      "url": "https://fzv.uni-nm.si/uploads/fzv/public/document/169-pravilnik_o_postopku_priprave_in_zagovora_zakljucne_naloge_22_2_2024_sl.pdf",
@@ -2626,6 +3378,36 @@
      ],
      "godine": [],
      "sha256": "9c21963f3a54cf65f8b9dcd517705d615d384793dc6521c5590e182459d8cd23"
+    },
+    {
+     "url": "https://fzv.uni-nm.si/uploads/fzv/public/document/173-173-navodila_za_pisanje_pisnih_izdelkov_23-05-2024_sl_sl.pdf",
+     "naslov": "Navodila za pisanje pisnih izdelkov_23.5.2024",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "0cd3cb0e0c319a69c31b41c9f6179a2f9745f2b80c3eeb60f39270acb2b0d083"
+    },
+    {
+     "url": "https://fzv.uni-nm.si/uploads/fzv/public/document/174-ang_navodila_za_pisanje_pisnih_izdelkov_2352024_sl.pdf",
+     "naslov": "ANG Navodila za pisanje pisnih izdelkov_23.5.2024",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "1982119e58c2c51f836e719864b55dfd724203bd1fa529e91188fc29c23bc25b"
     },
     {
      "url": "https://fzv.uni-nm.si/uploads/fzv/public/document/197-pravilnik_o_izvedbi_diplomskega_izpita_in_diplomiranju_zn_19122025_sl.pdf",
@@ -2648,15 +3430,26 @@
      "sha256": "c91545073c16fc0feb0bb1f2084f166942ae5d91b1368d7fb5d087826c8e539a"
     }
    ],
-   "stanje": "dokument bez pravila oblikovanja"
+   "stanje": "pravila"
   },
   {
    "id": "si-unm-fini-sve",
    "naziv": "UNM FINI",
    "web": "https://www.fini-unm.si/",
-   "stranica": 24,
+   "stranica": 20,
    "zapreka": null,
    "dokumenti": [
+    {
+     "url": "https://www.fini-unm.si/wp-content/uploads/2024/12/Pravilnik-o-doktorskem-studiju_sprejeto.pdf",
+     "naslov": "Pravilnik",
+     "format": "pdf",
+     "oblik": [
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "464950da7b31d48541225f61adc104d9b85263c3706606e2533d2c406e5f49c5"
+    },
     {
      "url": "https://www.fini-unm.si/wp-content/uploads/2019/04/Pravilnik_o_diplomski_in_magistrski_nalogi_05.pdf",
      "naslov": "Pravilnik_o_diplomski_in_magistrski_nalogi_05",
@@ -2665,17 +3458,6 @@
      "godine": [],
      "sha256": null,
      "zapreka": "HTTP 404"
-    },
-    {
-     "url": "https://www.fini-unm.si/wp-content/uploads/2024/12/Pravilnik-o-doktorskem-studiju_sprejeto.pdf",
-     "naslov": "Pravilnik o doktorskem študiju_sprejeto",
-     "format": "pdf",
-     "oblik": [
-      "citiranje",
-      "opseg"
-     ],
-     "godine": [],
-     "sha256": "464950da7b31d48541225f61adc104d9b85263c3706606e2533d2c406e5f49c5"
     },
     {
      "url": "https://www.fini-unm.si/wp-content/uploads/2023/06/Pravilnik-o-doktorskem-študiju__čistopis_sprejeto.pdf",
@@ -2732,7 +3514,7 @@
      "sha256": "637b61fe2b8640f0aedfa9c0cec89d49d90c6fe74738104a0411a3b0f97870a4"
     }
    ],
-   "izostavljeno": 1,
+   "izostavljeno": 3,
    "stanje": "dokument bez pravila oblikovanja"
   },
   {
@@ -2825,6 +3607,7 @@
      "naslov": "Pravilnik o doktorskem študiju Univerze v Ljubljani",
      "format": "pdf",
      "oblik": [
+      "margine",
       "opseg"
      ],
      "godine": [],
@@ -2851,7 +3634,7 @@
      "sha256": "dccd5abc9a3cb0b3be6544ca0b9b4fd70c6d4ac811c12a8ae55db3182374f684"
     }
    ],
-   "izostavljeno": 15,
+   "izostavljeno": 16,
    "stanje": "pravila"
   },
   {
@@ -2958,6 +3741,7 @@
      "naslov": "pravilnik_doktorski_hid_agrft_od_20_21",
      "format": "word",
      "oblik": [
+      "margine",
       "citiranje",
       "opseg"
      ],
@@ -3089,6 +3873,14 @@
      "sha256": "f2cb1d968b18076c62e5e953333dc08e27babd81a03789362d9b3c0f0f68123c"
     },
     {
+     "url": "https://www.aluo.uni-lj.si/wp-content/uploads/2025/05/6.-konferenca-KzTV-UL-ALUO_Tehnicna-navodila-za-pripravo-znanstvenega-plakata.pdf",
+     "naslov": "6. konferenca KzTV UL ALUO_Tehnična navodila za pripravo znanstvenega plakata",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "6eef33e489db66efa1b90ff977e8dfc0c2f5619684eb183d9593f974392b4036"
+    },
+    {
      "url": "https://www.aluo.uni-lj.si/wp-content/uploads/2026/04/V3_Smernice-za-snovanje-pripravo-in-izvedbo-zakljucne-razstave-Odprta-akademija-v-studijskem-letu-2025_26.pdf",
      "naslov": "V3_Smernice za snovanje, pripravo in izvedbo zaključne razstave Odprta akademija v študijskem letu 2025_26",
      "format": "pdf",
@@ -3117,8 +3909,23 @@
    "web": "https://www.bf.uni-lj.si/",
    "stranica": 24,
    "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
+   "dokumenti": [
+    {
+     "url": "https://www.bf.uni-lj.si/mma/Navodila_za_pripravo_zakljucnih_pisnih_izdelkov_na_BF_2026.pdf/2026022013314333/?m=1771590703",
+     "naslov": "Povezava na dokument Navodili za pripravo zaključnih pisnih izdelkov na Biotehniški fakulteti UL Odpira se v novem oknu",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "d3331780686c6c57dcf8f318ea276e1f70b08ad78fd71ffc8c9fcbe07ed85aef"
+    }
+   ],
+   "stanje": "pravila"
   },
   {
    "id": "si-univerza-v-ljubljani-ef",
@@ -3160,6 +3967,7 @@
      "naslov": "00_URBANIZEM_Pravilnik_zakljucno-delo_dop_2022_AK",
      "format": "pdf",
      "oblik": [
+      "font",
       "citiranje"
      ],
      "godine": [],
@@ -3222,10 +4030,36 @@
      "oblik": [],
      "godine": [],
      "sha256": "a11cb59f645ee84e2f77aec3b6419ae9e18c48fa99f97bbf8a465e125d495691"
+    },
+    {
+     "url": "https://www.fa.uni-lj.si/wp-content/uploads/p_en_01_USU_Navodila-za-diplomsko-delo_dop_2022.pdf",
+     "naslov": "p_en_01_USU_Navodila-za-diplomsko-delo_dop_2022",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "70b2ec4be7235896bb244636df8e9073015604646e2565eb0275f81b28b6a45b"
+    },
+    {
+     "url": "https://www.fa.uni-lj.si/wp-content/uploads/p_en_01_MSU_Navodila-za-magistrsko-delo_dop_2022.pdf",
+     "naslov": "p_en_01_MSU_Navodila-za-magistrsko-delo_dop_2022",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "60679df1c745c8409d8d12f9d986052660170e88cd863c7d9f94dd9c02825d64"
     }
    ],
    "izostavljeno": 5,
-   "stanje": "dokument bez pravila oblikovanja"
+   "stanje": "pravila"
   },
   {
    "id": "si-univerza-v-ljubljani-fdv",
@@ -3249,6 +4083,7 @@
      "naslov": "Pravila in navodila",
      "format": "pdf",
      "oblik": [
+      "font",
       "opseg"
      ],
      "godine": [],
@@ -3289,10 +4124,24 @@
      ],
      "godine": [],
      "sha256": "f5c746645f5743d7097b484daa3d785464b669634dbc01da292e257aac736ddc"
+    },
+    {
+     "url": "https://www.fdv.uni-lj.si/docs/default-source/doktorski-studij-3-stopnje/template-for-final-thesis-writing-at-the-3rd-study-cycle-fdv.dot?sfvrsn=0",
+     "naslov": "Template for final thesis writing at the 3rd study cycle FDV Template for final thesis writing at the 3rd study cycle FDV",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "7a43f6fbb69e0bb4f8c343db38e91889ec09f8fc076bf981816d32e1b666e235"
     }
    ],
    "izostavljeno": 22,
-   "stanje": "dokument bez pravila oblikovanja"
+   "stanje": "pravila"
   },
   {
    "id": "si-univerza-v-ljubljani-fe",
@@ -3339,11 +4188,38 @@
      "naslov": "Navodila za izvajanje doktorskega študija na Fakulteti za elektrotehniko Univerze v Ljubljani",
      "format": "pdf",
      "oblik": [
+      "font",
+      "margine",
       "citiranje",
       "opseg"
      ],
      "godine": [],
      "sha256": "7b511a361919c536cc7d14544b65181fe45ef35e96ab00eb14471d81bbb1b09a"
+    },
+    {
+     "url": "https://fe.uni-lj.si/wp-content/uploads/2025/02/Navodila-za-doktorski-studij-UL-FE.docx",
+     "naslov": "Navodila za doktorski študij UL FE",
+     "format": "word",
+     "oblik": [
+      "font",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "d4d03606b1177b45d8d2144bfe57e46ddf80c2ccc297646aa32ab304d8853710"
+    },
+    {
+     "url": "https://fe.uni-lj.si/wp-content/uploads/2024/04/Navodila-za-doktorski-studij-UL-FE.pdf",
+     "naslov": "Navodila za doktorski študij UL FE",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "86736ad3e95496b73ec1dc839714a8fd0358dc5e84d8be52f08fda0d50e64ef2"
     }
    ],
    "izostavljeno": 5,
@@ -3442,6 +4318,7 @@
      "naslov": "Pravilnik o doktorskem študiju UL",
      "format": "pdf",
      "oblik": [
+      "margine",
       "opseg"
      ],
      "godine": [],
@@ -3667,8 +4544,22 @@
    "web": "https://www.fpp.uni-lj.si/",
    "stranica": 24,
    "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
+   "dokumenti": [
+    {
+     "url": "https://www.fpp.uni-lj.si/mma/-/2024071710091815/?m=1775542029",
+     "naslov": "Navodila za oblikovanje zaključnih del Navodila za oblikovanje zaključnih del",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "e1eb708980f05721088965fa0eb6460a537168cb5e631d0d0b4d53534d854a20"
+    }
+   ],
+   "stanje": "pravila"
   },
   {
    "id": "si-univerza-v-ljubljani-fri",
@@ -3742,6 +4633,7 @@
      "naslov": "Navodila za doktorski študij Računalništvo in informatika",
      "format": "pdf",
      "oblik": [
+      "font",
       "citiranje",
       "opseg"
      ],
@@ -3889,9 +4781,65 @@
      ],
      "godine": [],
      "sha256": "6192c22d8c576ee68fba4e69e052575d1b7e85af8a9547d1e29369222cd9d6b1"
+    },
+    {
+     "url": "https://www.fs.uni-lj.si/wp-content/uploads/2024/05/Guidelines-for-the-preparation-and-design-of-final-theses-v2.pdf",
+     "naslov": "Guidelines for the preparation and design of final theses",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "da164be27484126f4127a46fca130a3e1c902ceba9a0cdf818dd115193fb9c31"
+    },
+    {
+     "url": "https://www.fs.uni-lj.si/wp-content/uploads/2023/05/Thesis-template-1.docx",
+     "naslov": "Thesis template",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "4f600654f2bfafa2895220666f9f158ad54f80e4abad1d297bd83d0a0aca7e2e"
+    },
+    {
+     "url": "https://www.fs.uni-lj.si/wp-content/uploads/2026/04/Predloga-zakljucnih-del-na-FS-dvostransko.docx",
+     "naslov": "Faculty templates (double-sided)",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "d6e7ad81146d69b024cc65889c123b24aa4ee6d052d89d61e99fb358a7b27afe"
+    },
+    {
+     "url": "https://www.fs.uni-lj.si/wp-content/uploads/2026/04/Navodila-za-izdelavo-in-oblikovni-izgled-zakljucnih-nalog-diplomskih-in-magistrskih-del-1.doc",
+     "naslov": "Guidelines for the preparation and formatting of final, Bachelor’s, and Master’s theses",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "6eda19fe66b086cc238bbb669bd17e0c5bf0cf545a6ac1e8679d0ad3350bdf44"
     }
    ],
-   "izostavljeno": 3,
+   "izostavljeno": 5,
    "stanje": "pravila"
   },
   {
@@ -3900,8 +4848,36 @@
    "web": "https://www.fsd.uni-lj.si/",
    "stranica": 24,
    "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
+   "dokumenti": [
+    {
+     "url": "https://www.fsd.uni-lj.si/mma/kako_napisemo_diplomsko_ali_magistrsko_delo_marec_2026pdf/2026031914413340/",
+     "naslov": "Kako napišemo diplomsko delo Kako napišemo diplomsko delo",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "a97773c9c70eec386654236209883b32330903852aee94cc94590eac9633771d"
+    },
+    {
+     "url": "https://www.fsd.uni-lj.si/mma/kako_uredimo_studijsko_besedilopdf/2026012614523211/",
+     "naslov": "\"Kako uredimo študijsko besedilo \"Kako uredimo študijsko besedilo",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "ff94127a6ebd9ef666afb6b03462ff9901f2e58dac0c5f73c5694e90a4d83888"
+    }
+   ],
+   "stanje": "pravila"
   },
   {
    "id": "si-univerza-v-ljubljani-fsp",
@@ -4007,6 +4983,7 @@
      "naslov": "Pravilnik o diplomskem in magistrskem delu (velja od 19.5.2022)",
      "format": "pdf",
      "oblik": [
+      "margine",
       "citiranje",
       "opseg"
      ],
@@ -4040,6 +5017,7 @@
      "naslov": "Pravilnik o izvajanju doktorskega študija na Naravoslovnotehniški fakulteti (velja od 13.6.2024)",
      "format": "pdf",
      "oblik": [
+      "margine",
       "opseg"
      ],
      "godine": [],
@@ -4050,6 +5028,7 @@
      "naslov": "Dopolnitve Pravilnika o izvajanju doktorskega študija na Naravoslovnotehniški fakulteti (velja od 2.10.2025)",
      "format": "pdf",
      "oblik": [
+      "margine",
       "opseg"
      ],
      "godine": [],
@@ -4081,7 +5060,7 @@
      "sha256": "06666bff505a6eb626f52f95c478e147c47df5e3312712e668582d67f9feb05b"
     }
    ],
-   "izostavljeno": 4,
+   "izostavljeno": 5,
    "stanje": "pravila"
   },
   {
@@ -4119,6 +5098,7 @@
      "oblik": [
       "font",
       "velicina",
+      "prored",
       "opseg"
      ],
      "godine": [],
@@ -4151,6 +5131,33 @@
      "oblik": [],
      "godine": [],
      "sha256": "0bde4763c734dcf7864dcdf6ca7811827cc7b4d7e5a95d98fdaebd443b7e6d07"
+    },
+    {
+     "url": "https://www.pef.uni-lj.si/studij/kognitivna-znanost/magistrsko-delo/",
+     "naslov": "Magistrsko delo & teme | Pedagoška fakulteta",
+     "format": "html",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "9eb8df18a9b37be8612201cdf3482c933dc58c80e77fce76f3f52b341c174b63"
+    },
+    {
+     "url": "https://www.pef.uni-lj.si/wp-content/uploads/2025/10/KZ_Master_thesis_proposal_-_guidelines_for_preparation__CogSci_.pdf",
+     "naslov": "Guidelines for preparing a master thesis proposal",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "c71b69e974a4ef08197e4d060affbe0641b11e6756cdf1e3a32392f1877e5d47"
     }
    ],
    "izostavljeno": 3,
@@ -4191,9 +5198,23 @@
      ],
      "godine": [],
      "sha256": "013ab487574dcb2b21ed41e7d2726a5d8d7e2ea7b0fe043182c6750b0b232806"
+    },
+    {
+     "url": "https://fd.si/wp-content/uploads/2026/05/NAVODILA-ZA-OBLIKOVANJE-PISNIH-IZDELKOV-sprejeto-25.-9.-2025-.pdf",
+     "naslov": "NAVODILA-ZA-OBLIKOVANJE-PISNIH-IZDELKOV-sprejeto-25.-9.-2025",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "6646c0f9dea308caede546eed61f27b8fac1361b7e25f4e2a2f0191dc625b2d6"
     }
    ],
-   "stanje": "dokument bez pravila oblikovanja"
+   "stanje": "pravila"
   },
   {
    "id": "si-school-centre-celje-sve",
@@ -4208,10 +5229,10 @@
    "id": "si-solski-center-kranj-sve",
    "naziv": "Šolski center Kranj",
    "web": "http://www.sckr.si/",
-   "stranica": 1,
-   "zapreka": "stranica se slaže tek u pregledniku",
+   "stranica": 4,
+   "zapreka": null,
    "dokumenti": [],
-   "stanje": "nedostupno"
+   "stanje": "ništa"
   },
   {
    "id": "si-ekonomska-sola-celje-sve",
@@ -4228,8 +5249,69 @@
    "web": "http://www.scng.si/",
    "stranica": 0,
    "zapreka": "mreža: ENOTFOUND",
-   "dokumenti": [],
-   "stanje": "nedostupno"
+   "dokumenti": [
+    {
+     "url": "https://knjiznica.scng.si/wp-content/uploads/sites/16/2026/10/Priloga-B_2026-Tehnicna_navodila_za_dipl_naloge20-1.doc",
+     "naslov": "Tehnična navodila za diplomsko nalogo",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "dba7cdc73f4a4b3451f2dc766e57cae6ee5a87cd4e6401656c1eb9b6ab3170a7"
+    },
+    {
+     "url": "https://bts.scng.si/wp-content/uploads/sites/5/2021/05/Navodila-za-zakljucno-nalogo-ZI-a.pdf",
+     "naslov": "Navodila za zaključno nalogo ZI a",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "37f3922b49fb3bc97f3d3d0a16364b4a9896679bc449620f49b8b9c101dc1fb7"
+    },
+    {
+     "url": "https://knjiznica.scng.si/wp-content/uploads/sites/16/2026/10/Navodila_za-_seminarskeGZS_2020.pdf",
+     "naslov": "Navodila za seminarsko nalogo GZŠ",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "b8643169d251b7aade0e3d38d0848bc5fbe0efbe485389e5a6deb9d51e27a273"
+    },
+    {
+     "url": "https://bts.scng.si/wp-content/uploads/sites/5/2021/01/Navodila-za-zakljucno-nalogo-ZI.pdf",
+     "naslov": "Navodila za zaključno nalogo ZI",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "144dc12c3c2b957bc507fd0bd35260c43e8ac216432d4bd07a6ee60c211eb3ae"
+    }
+   ],
+   "stanje": "pravila"
   },
   {
    "id": "si-solski-center-velenje-sve",
@@ -4237,8 +5319,23 @@
    "web": "http://www.scv.si/",
    "stranica": 0,
    "zapreka": "mreža: ENOTFOUND",
-   "dokumenti": [],
-   "stanje": "nedostupno"
+   "dokumenti": [
+    {
+     "url": "https://www.scv.si/wp-content/uploads/2026/09/Navodila-za-diplomsko-nalogo_maj-17.doc",
+     "naslov": "Navodila za diplomsko nalogo_maj 17",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "e00c5a1b4ae476a2d832b49b351ca413c8a7a06f9b441f3dbc380e2b20f10fc3"
+    }
+   ],
+   "stanje": "pravila"
   },
   {
    "id": "si-tehniski-solski-center-maribor-sve",

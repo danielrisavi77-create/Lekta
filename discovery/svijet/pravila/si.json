@@ -292,6 +292,135 @@
    "sporno": {}
   },
   {
+   "id": "si-biotehniski-center-naklo-sve",
+   "naziv": "Biotehniški Center Naklo",
+   "url": "https://bc-naklo.si/wp-content/uploads/2025/01/6-Tehnicna-navodila-verzija-6-1.-10.-2023-z.v.pdf",
+   "naslov": "6-Tehnična navodila ( verzija 6 &#8211; 1. 10. 2023) &#8211; z.v.",
+   "sha256": "aabfba71eb15aa9eba0bdf16be8c53c396f63b2c899e9bc4573797f6c1edfa29",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "brez nepotrebnih polpraznih strani in naj bo obojestransko poravnano, napisano s pisavo Times New Roman",
+     "mjesto": "stranica 31"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Besedilo naloge pišemo z navadnim slogom, ki mu določimo pisavo Times New Roman, 12 pt, razmik med vrsticami naj bo 1,5",
+     "mjesto": "stranica 6"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "Robovi: zgoraj, spodaj, levo: 3 cm, desno: 2,5 cm",
+     "mjesto": "stranica 30"
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": "brez nepotrebnih polpraznih strani in naj bo obojestransko poravnano, napisano s pisavo Times New Roman, velikost 12",
+      "mjesto": "stranica 31"
+     },
+     {
+      "vrijednost": 10,
+      "citat": "nadpisana arabska številka v besedilu, zaporedno oštevilčena, pod črto pa številka v velikosti 10",
+      "mjesto": "stranica 30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "si-biotehniski-center-naklo-sve",
+   "naziv": "Biotehniški Center Naklo",
+   "url": "https://bc-naklo.si/wp-content/uploads/2024/10/6-Tehnicna-navodila-verzija-6-1.-10.-2023.pdf",
+   "naslov": "6-Tehnična navodila ( verzija 6 &#8211; 1. 10. 2023)",
+   "sha256": "fda2877acfd6e465513b155a031c3ba5422beaca1cee4c04a3cdab669520b421",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "brez nepotrebnih polpraznih strani in naj bo obojestransko poravnano, napisano s pisavo Times New Roman",
+     "mjesto": "stranica 31"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Besedilo naloge pišemo z navadnim slogom, ki mu določimo pisavo Times New Roman, 12 pt, razmik med vrsticami naj bo 1,5",
+     "mjesto": "stranica 6"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "Robovi: zgoraj, spodaj, levo: 3 cm, desno: 2,5 cm",
+     "mjesto": "stranica 30"
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": "brez nepotrebnih polpraznih strani in naj bo obojestransko poravnano, napisano s pisavo Times New Roman, velikost 12",
+      "mjesto": "stranica 31"
+     },
+     {
+      "vrijednost": 10,
+      "citat": "nadpisana arabska številka v besedilu, zaporedno oštevilčena, pod črto pa številka v velikosti 10",
+      "mjesto": "stranica 30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "si-fakultete-za-komercialne-in-poslovne-vede-sve",
+   "naziv": "Fakultete za Komercialne in Poslovne Vede",
+   "url": "https://www.fkpv.si/wp-content/uploads/2016/09/pravilnik-o-mn-24-3-2022-st-18-1.pdf",
+   "naslov": "Pravilnik o magistrski nalogi",
+   "sha256": "1b92afa39a5732519943c7268825bc1d4e788f15d85cf3ae988463700b2c8140",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Times New Roman"
+     ],
+     "citat": "v formatu A4 z 1,5 razmikom med vrsticami (30 vrstic na stran), velikosti črk 12 v pisavi Times New Roman ali Arial",
+     "mjesto": "stranica 5",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "obsegu od 80 do 96 strani v formatu A4 z 1,5 razmikom med vrsticami (30 vrstic na stran), velikosti črk 12",
+     "mjesto": "stranica 5",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "člen Magistrska naloga mora biti napisana v obsegu od 80 do 96 strani v formatu A4 z 1,5 razmik",
+     "mjesto": "stranica 5"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "si-fakultete-za-komercialne-in-poslovne-vede-sve",
+   "naziv": "Fakultete za Komercialne in Poslovne Vede",
+   "url": "https://www.fkpv.si/wp-content/uploads/2016/09/pravilnik-o-izvajanju-doktorskega-studija-14-5-2025-st-30.pdf",
+   "naslov": "Pravilnik o izvajanju doktorskega študija",
+   "sha256": "c74f199448604e691c2a0e5501c1d5522aa31da34b7dee713fddcff35abbd5cb",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
    "id": "si-mednarodna-fakulteta-za-druzbene-in-poslovne-studije-sve",
    "naziv": "Mednarodna Fakulteta za Družbene in Poslovne Študije",
    "url": "https://mfdps.si/wp-content/uploads/2026/11/34-2026_Pravilnik-o-doktorskem-studiju.pdf",
@@ -389,6 +518,120 @@
    "sha256": "396e0d92ceee5d4eb284b40148df0a9ae62d4bb7b707c18e063225dc7be0f5cb",
    "pravila": {},
    "sporno": {}
+  },
+  {
+   "id": "si-graduate-school-of-government-and-european-studies-sve",
+   "naziv": "Graduate School of Government and European Studies",
+   "url": "https://fds.nova-uni.si/wp-content/uploads/2026/10/Tehnicna-navodila-za-izdelavo-zakljucnih-del-veljavna-od-1.10.2026.pdf",
+   "naslov": "Tehnična navodila za izdelavo zaključnih del (veljavna od 1.10.2026)",
+   "sha256": "477bc5b98d5071662661fcfd80ed29d4b780f4b0d7269eafb4aca4536460f103",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "si-graduate-school-of-government-and-european-studies-sve",
+   "naziv": "Graduate School of Government and European Studies",
+   "url": "https://fds.nova-uni.si/wp-content/uploads/2026/10/TEHNICNA-NAVODILA-2025.pdf",
+   "naslov": "TEHNICNA-NAVODILA-2025",
+   "sha256": "671a8b4a36dc7b2770663e3bd7f0b389c2f6f52db8399b9e27008cea73841d65",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "si-graduate-school-of-government-and-european-studies-sve",
+   "naziv": "Graduate School of Government and European Studies",
+   "url": "https://fds.nova-uni.si/wp-content/uploads/2019/07/Tehnic%CC%8Cna-navodila-za-izdelavo-zaklj.-nalog-oktober-2018.pdf",
+   "naslov": "Tehnična navodila za izdelavo zaklj. nalog (oktober 2018)",
+   "sha256": "c9b19b2c8987af7bfcdb3ba1b0d339769f15578a0c404551c85d0a7c5c5e98e1",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "si-doba-fakulteta-sve",
+   "naziv": "DOBA Fakulteta",
+   "url": "https://www.doba.si/ftp/dokumenti/Pravilniki-DF/Pravilnik_o_izvajanju_doktorskem_studiju_na_DOBA_Fakulteta_SLO.pdf",
+   "naslov": "Pravilnik o izvajanju doktorskega študija na DOBA Fakulteti",
+   "sha256": "eecff50f7f28a46984622cf827e298c2f90050ae024cf29c0a82668d97bb9b16",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 14,
+     "citat": "izpolnjeno in podpisano potrdilo o slovnični ustreznosti disertacije (obrazec DD-14",
+     "mjesto": "stranica 11"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "si-doba-fakulteta-sve",
+   "naziv": "DOBA Fakulteta",
+   "url": "https://www.fakulteta.doba.si/upload/akti_df/navodila_za_pripravo_pisnih_nalog_na_doktorskem_studiju.pdf",
+   "naslov": "Navodila za pripravo pisnih nalog na doktorskem študiju",
+   "sha256": "da516f045e8f0cdd8a06a9881b8fa381c9ff02d2ca1787e1cae89a99811eb1c5",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "TEHNIČNO OBLIKOVANJE NALOGE 3.1 Oblikovanje besedila  Besedilo je pisano s pisavo Times New Roman",
+     "mjesto": "stranica 9"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Oblika in velikost črk v samem besedilu je mala tiskana in 12",
+     "mjesto": "stranica 9"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": " Širina robov: levi 2,5 cm, desni 2,5 cm, zgornji 2 cm, spodnji 2 cm",
+     "mjesto": "stranica 9"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "si-doba-fakulteta-sve",
+   "naziv": "DOBA Fakulteta",
+   "url": "https://www.fakulteta.doba.si/upload/akti_df/navodila_za_pripravo_pisnih_nalog_na_dodiplomskem_in_magistrskem_studiju.pdf",
+   "naslov": "Navodila za pripravo pisnih nalog na dodiplomskem in magistrskem študiju",
+   "sha256": "cf5ee91239645581174d7d10005e85bd079ddaed31475dca0c6c9a666ccda80e",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "O TEHNIČNEM OBLIKOVANJU NALOGE 4.1 Oblikovanje besedila  Besedilo je pisano s pisavo Times New Roman",
+     "mjesto": "stranica 20"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": " Širina robov: levi 2,5 cm, desni 2,5 cm, zgornji 2 cm, spodnji 2 cm",
+     "mjesto": "stranica 20"
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": "Oblika in velikost črk v samem besedilu je mala tiskana in 12",
+      "mjesto": "stranica 20"
+     },
+     {
+      "vrijednost": 10,
+      "citat": "Praktičnost uporabe rezultatov  Ustrezen stil pisanja in uporaba strokovne terminologije 10 TOČK",
+      "mjesto": "stranica 43"
+     }
+    ]
+   }
   },
   {
    "id": "si-visokosolsko-sredisce-novo-mesto-sve",
@@ -532,12 +775,84 @@
    "zapreka": "robots.txt ne dopušta"
   },
   {
+   "id": "si-ekonomska-sola-novo-mesto-sve",
+   "naziv": "Ekonomska Šola Novo Mesto",
+   "url": "https://www.esnm.si/?ddownload=11545",
+   "naslov": "Navodila za izdelavo seminarskih, projektnih in zaključnih nalog",
+   "sha256": "9f13751733945fbbed15328e66bd5c709553eb33c072bf92d06a0b3f1d2ed9a4",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Calibri",
+      "Times New Roman"
+     ],
+     "citat": "vrsta pisave: Times New Roman, Arial ali Calibri",
+     "mjesto": "stranica 7",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "velikost pisave: 12",
+     "mjesto": "stranica 7",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "robovi: zgornji 25 mm, spodnji 25 mm, levi 30 mm, desni 25 mm",
+     "mjesto": "stranica 7"
+    }
+   },
+   "sporno": {
+    "prored": [
+     {
+      "vrijednost": 1.5,
+      "citat": "med vrsticami je razmik 1,5",
+      "mjesto": "stranica 7",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 1,
+      "citat": "ima običajno dve vrstici, med katerima je razmik 1",
+      "mjesto": "stranica 10",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
    "id": "si-visoka-sola-za-proizvodno-inzenirstvo-sve",
    "naziv": "Visoka Sola Za Proizvodno Inzenirstvo",
    "url": "https://vspi.si/wp-content/uploads/2026/12/NAVODILA-ZA-PRIPRAVO-DIPLOMSKEGA-DELA.pdf",
    "naslov": "NAVODILA ZA PRIPRAVO DIPLOMSKEGA DELA",
-   "sha256": "1b0035f99e9f4d9c8dd7b5e626cbf30c3152be11fb4e7dbeff29b725ad06b2c0",
-   "pravila": {},
+   "sha256": "840c8437590b22fc3a492f8bd2a68b35cebb47ee4be818cbbb7ccbdc3451fe1e",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Tahoma"
+     ],
+     "citat": "(IZGLED PRVE STRANI DIPLOMSKEGA DELA - pisava Tahoma",
+     "mjesto": "stranica 10",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "(IZGLED PRVE STRANI DIPLOMSKEGA DELA - pisava Tahoma, velikost 12",
+     "mjesto": "stranica 10",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "Razmik med vrsticami je 1",
+     "mjesto": "stranica 5",
+     "nejasno": true
+    }
+   },
    "sporno": {}
   },
   {
@@ -545,8 +860,29 @@
    "naziv": "Visoka Sola Za Proizvodno Inzenirstvo",
    "url": "https://vspi.si/wp-content/uploads/2025/05/NAVODILA_ZA_PRIPRAVO_DIPLOMSKEGA_DELA_NOVA_GG_31FBE.pdf",
    "naslov": "NAVODILA_ZA_PRIPRAVO_DIPLOMSKEGA_DELA_NOVA_GG_31FBE",
-   "sha256": "f27ec2e6a1eb9f58f30f4f52dd8d5c3a3faf17a2b510cecb593ca62c65e3a952",
-   "pravila": {},
+   "sha256": "8870d4b2390d43be4566dd8aed240d3f65c1981936be27bfbf8d54e0d403e8ec",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Tahoma"
+     ],
+     "citat": "(IZGLED PRVE STRANI DIPLOMSKEGA DELA - pisava Tahoma",
+     "mjesto": "stranica 10",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "(IZGLED PRVE STRANI DIPLOMSKEGA DELA - pisava Tahoma, velikost 12",
+     "mjesto": "stranica 10",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "Razmik med vrsticami je 1",
+     "mjesto": "stranica 5",
+     "nejasno": true
+    }
+   },
    "sporno": {}
   },
   {
@@ -554,8 +890,221 @@
    "naziv": "Visoka Sola Za Proizvodno Inzenirstvo",
    "url": "https://vspi.si/wp-content/uploads/2025/05/NAVODILA_ZA_PRIPRAVO_SEMINARSKE_NALOGE_VSPI.doc",
    "naslov": "NAVODILA_ZA_PRIPRAVO_SEMINARSKE_NALOGE_VSPI",
-   "sha256": "97af7cc75774b6e1cfb60260b694124268495b8a9c1882928ca3844968dc437d",
+   "sha256": "72bd5bce3c27350772781ef90f2f501227f9b3295014b7a4652d3c84f95ef40a",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Tahoma"
+     ],
+     "citat": "Uporabljena naj bo pisava Tahoma",
+     "mjesto": "odlomak 43",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "Razmik med vrsticami je 1",
+     "mjesto": "odlomak 43",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "si-bic-ljubljana-sve",
+   "naziv": "BIC Ljubljana",
+   "url": "https://www.bic-lj.si/sites/default/files/inline-files/Diplomsko%20delo%20-%20predloga%20%28v2%29.docx",
+   "naslov": "Predloga za diplomsko delo Diplomsko delo - predloga (v2).docx",
+   "sha256": "4dc05364a2b9ea7778e3354f1d48ba38f2c0b8f278abecd7636e0b2d0ae88edf",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "Številka strani je Arial",
+     "mjesto": "odlomak 71",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "si-visoka-zdravstvena-sola-v-celju-sve",
+   "naziv": "Visoka zdravstvena šola v Celju",
+   "url": "https://www.fzvce.si/wp-content/uploads/2024/12/Pravilnik-magistrsko-delo-2.-stopnja_26.11.24_final.pdf",
+   "naslov": "Pravilnik o postopku priprave in zagovora magistrskega dela",
+   "sha256": "e66f8a3cc09a220d63a564998741586b94c808dddd16f7d31208a1aad6e30a48",
    "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "si-visoka-zdravstvena-sola-v-celju-sve",
+   "naziv": "Visoka zdravstvena šola v Celju",
+   "url": "https://www.fzvce.si/wp-content/uploads/2024/12/Pravilnik-o-diplomiranju-FZVCE_26.11.24_final.pdf",
+   "naslov": "Pravilnik o postopku priprave in zagovora diplomskega dela",
+   "sha256": "5f5ce490377bd442a034fad92370502bb4b887756218cbdaea1403be0467a074",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "si-visoka-zdravstvena-sola-v-celju-sve",
+   "naziv": "Visoka zdravstvena šola v Celju",
+   "url": "https://www.fzvce.si/wp-content/uploads/2025/05/Pravilnik-o-izvedbi-diplomskega-izpita-na-FZVCE_sprejet_9.4.25.pdf",
+   "naslov": "Pravilnik o izvedbi diplomskega izpita",
+   "sha256": "d6bb8d6bd83b17b3c34503ba2541b6447188c84e36e92c6f93f37d550b7437a8",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-sve",
+   "naziv": "Šolski Center za Pošto, Ekonomijo in Telekomunikacije",
+   "url": "https://www.scpet.si/wp-content/uploads/2026/12/Navodila_za_izdelavo_pisnih_nalog_SC_PET_STSS-TEK.pdf",
+   "naslov": "Navodila_za_izdelavo_pisnih_nalog_SC_PET_STSŠ-TEK",
+   "sha256": "4467085acb8f6f3069e94018d4f83102a411df53ae34795ee1fbbe761c59e496",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Vrsta pisave in velikost črk: Times New Roman",
+     "mjesto": "stranica 9",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Grafi: imajo sredinsko poravnavo in velikost pisave 12",
+     "mjesto": "stranica 12",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "Robovi: Levi rob naj bo širok 3 cm, desni, zgornji in spodnji rob pa 2,5 cm",
+     "mjesto": "stranica 9"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-sve",
+   "naziv": "Šolski Center za Pošto, Ekonomijo in Telekomunikacije",
+   "url": "https://www.scpet.si/wp-content/uploads/2026/12/Navodila_za_izdelavo_pisnih_nalog_SC_PET_STSS-EKT.pdf",
+   "naslov": "Navodila_za_izdelavo_pisnih_nalog_SC_PET_STSŠ-EKT",
+   "sha256": "406239299f4edd52e59ca14a61c91e8cb011f512b5595f70a998103b57ba81d5",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Vrsta pisave in velikost črk: Times New Roman",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Grafi: imajo sredinsko poravnavo in velikost pisave 12",
+     "mjesto": "stranica 11",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "Robovi: Levi rob naj bo širok 3 cm, desni, zgornji in spodnji rob pa 2,5 cm",
+     "mjesto": "stranica 8"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-sve",
+   "naziv": "Šolski Center za Pošto, Ekonomijo in Telekomunikacije",
+   "url": "https://www.scpet.si/wp-content/uploads/2022/12/Navodila_za_izdelavo_pisnih_nalog_2022.pdf",
+   "naslov": "Navodila_za_izdelavo_pisnih_nalog_2022",
+   "sha256": "d068720f07e67769ebf1aa9f13482e59605299993e7dc78756ca3b7092f3744c",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Times New Roman"
+     ],
+     "citat": "številčenja poglavij tu ni 11 Pisava in oblika besedila Velikost črk: 12 pt Pisava: Arial ali Times New Roman",
+     "mjesto": "stranica 21"
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 10,
+      "citat": "Velikost besedila je 8–10 pt",
+      "mjesto": "stranica 7"
+     },
+     {
+      "vrijednost": 12,
+      "citat": "številčenja poglavij tu ni 11 Pisava in oblika besedila Velikost črk: 12",
+      "mjesto": "stranica 21"
+     }
+    ]
+   }
+  },
+  {
+   "id": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-sve",
+   "naziv": "Šolski Center za Pošto, Ekonomijo in Telekomunikacije",
+   "url": "https://www.scpet.si/wp-content/uploads/2019/10/Navodila_za_izdelavo_pisnih_nalog_2011.pdf",
+   "naslov": "Navodila_za_izdelavo_pisnih_nalog_2011",
+   "sha256": "c0d90c1d2e238794f24ac06c352dfd0724032e64cf2cb38dd8e313635c28bb59",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Priporočljiva velikost črk je 12",
+     "mjesto": "stranica 5",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "si-solski-center-sentjur-sve",
+   "naziv": "Šolski Center Šentjur",
+   "url": "https://sc-s.si/wp-content/uploads/2023/02/navodila-za-izdelavo-diplomske-naloge-2018.pdf",
+   "naslov": "navodila za izdelavo diplomske naloge 2018",
+   "sha256": "8da8b48ab6b51e07fe60135cca3a0a846109cdc883ebad42550d86a6374c54ef",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "brez nepotrebnih polpraznih strani in naj bo obojestransko poravnan, napisan je s pisavo Times New Roman",
+     "mjesto": "stranica 21"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "brez nepotrebnih polpraznih strani in naj bo obojestransko poravnan, napisan je s pisavo Times New Roman, velikosti 12",
+     "mjesto": "stranica 21"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Med vrsticami je 1,5 vrstični razmik",
+     "mjesto": "stranica 21",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3.5,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "h) uporabljena literatura in viri i) priloge 3.2 OBLIKOVANJE DIPLOMSKE NALOGE 3.2.1 Robovi besedila Zgornji rob (nad besedilom) je 3,5 cm, spodnji 3,0 cm (na dnu), levi 3,0 cm in desni 2,5 cm",
+     "mjesto": "stranica 10"
+    }
+   },
    "sporno": {}
   },
   {
@@ -607,6 +1156,31 @@
    "sporno": {}
   },
   {
+   "id": "si-univerza-v-mariboru-sve",
+   "naziv": "Univerza v Mariboru",
+   "url": "https://moja.um.si/student/Documents/Pravilniki/Pravilnik_o_doktorskem_studiju_na_UM_(UPB2).pdf",
+   "naslov": "Pravilnik o doktorskem študiju na Univerzi v Mariboru",
+   "sha256": "440e38f378ac233a5d2a000de0145237085dabb76b4f423f080c246c14e45613",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "si-univerza-v-mariboru-sve",
+   "naziv": "Univerza v Mariboru",
+   "url": "https://moja.um.si/novice/Documents/Predloga_dispozicije_teme_doktorske_disertacije_UM_final_SLO_od_1_6_2026.docx",
+   "naslov": "Predlog dispozicije teme doktorske disertacije (velja od 1. 6. 2026) (docx; 43 KB)",
+   "sha256": "160cfcf993a8d993493ab59e36cbf0406502b56ba34540af15a727f3b113c7fa",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Tehnične specifikacije: velikost pisave 11",
+     "mjesto": "odlomak 62",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
    "id": "si-univerza-v-mariboru-fe",
    "naziv": "Fakulteta za energetiko",
    "url": "https://www.fe.um.si/images/Referat/DR/2018_1a_Prijava_temeDD_SLO_Obrazec_za_mentorja_po_Pravilniku_o_doktorskem_tudiju_FE.doc",
@@ -620,7 +1194,7 @@
    "naziv": "Fakulteta za elektrotehniko, računalništvo in informatiko",
    "url": "https://feri.um.si/studij/programi/tretja-stopnja/info/pravilniki-in-dokumenti/",
    "naslov": "Pravilniki in dokumenti za prijavo teme in izdelavo doktorske disertacije - FERI",
-   "sha256": "098ba49fd60a3b9c078582eddc22037dd312f18f81291c573904fdefad7c2165",
+   "sha256": "cffbe64721a9d6d2cdae1146fa386431221c9cb332ee36e707872ebd896bc8cb",
    "pravila": {},
    "sporno": {}
   },
@@ -946,6 +1520,158 @@
    "sporno": {}
   },
   {
+   "id": "si-univerza-v-mariboru-fgpa",
+   "naziv": "Fakulteta za gradbeništvo, prometno inženirstvo in arhitekturo",
+   "url": "https://www.fgpa.um.si/wp-content/uploads/2023/07/Navodila-za-izdelavo-zakljucnega-dela-FGPA-UM-2.docx",
+   "naslov": "Navodila-za-izdelavo-zakljucnega-dela-FGPA-UM-2",
+   "sha256": "d096e0b970b76724f84f6ac95a90b5418173cf15067c6aabd7f7f88b109278e8",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Calibri"
+     ],
+     "citat": "Besedilo naj bo napisano s proporcionalno obliko pisave Calibri",
+     "mjesto": "odlomak 165"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Velikost pisave za besedilo naj bo dvanajst (12",
+     "mjesto": "odlomak 165"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Razmik med vrsticami naj bo 1,5",
+     "mjesto": "odlomak 183",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "Robovi besedila naj bodo zgoraj in spodaj oddaljeni 30 mm od roba strani, na levi (notranji) strani 35 mm in na desni (zunanji) strani 25 mm",
+     "mjesto": "odlomak 182"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "si-univerza-v-mariboru-fgpa",
+   "naziv": "Fakulteta za gradbeništvo, prometno inženirstvo in arhitekturo",
+   "url": "https://www.fgpa.um.si/wp-content/uploads/2023/05/Navodila-za-izdelavo-zakljucnega-dela-FGPA-UM-2.docx",
+   "naslov": "Navodila za izdelavo zaključnega dela FGPA UM",
+   "sha256": "d096e0b970b76724f84f6ac95a90b5418173cf15067c6aabd7f7f88b109278e8",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Calibri"
+     ],
+     "citat": "Besedilo naj bo napisano s proporcionalno obliko pisave Calibri",
+     "mjesto": "odlomak 165"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Velikost pisave za besedilo naj bo dvanajst (12",
+     "mjesto": "odlomak 165"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Razmik med vrsticami naj bo 1,5",
+     "mjesto": "odlomak 183",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "Robovi besedila naj bodo zgoraj in spodaj oddaljeni 30 mm od roba strani, na levi (notranji) strani 35 mm in na desni (zunanji) strani 25 mm",
+     "mjesto": "odlomak 182"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "si-univerza-v-mariboru-fgpa",
+   "naziv": "Fakulteta za gradbeništvo, prometno inženirstvo in arhitekturo",
+   "url": "https://www.fgpa.um.si/wp-content/uploads/2023/05/Navodila-za-izdelavo-zakljucnega-dela-FGPA-UM-1.docx",
+   "naslov": "Navodila za izdelavo zaključnega dela FGPA UM",
+   "sha256": "d096e0b970b76724f84f6ac95a90b5418173cf15067c6aabd7f7f88b109278e8",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Calibri"
+     ],
+     "citat": "Besedilo naj bo napisano s proporcionalno obliko pisave Calibri",
+     "mjesto": "odlomak 165"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Velikost pisave za besedilo naj bo dvanajst (12",
+     "mjesto": "odlomak 165"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Razmik med vrsticami naj bo 1,5",
+     "mjesto": "odlomak 183",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "Robovi besedila naj bodo zgoraj in spodaj oddaljeni 30 mm od roba strani, na levi (notranji) strani 35 mm in na desni (zunanji) strani 25 mm",
+     "mjesto": "odlomak 182"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "si-univerza-v-mariboru-fgpa",
+   "naziv": "Fakulteta za gradbeništvo, prometno inženirstvo in arhitekturo",
+   "url": "https://www.fgpa.um.si/wp-content/uploads/2023/05/Navodila-za-izdelavo-zakljucnega-dela-FGPA-UM.docx",
+   "naslov": "Navodila za izdelavo zaključnega dela FGPA UM",
+   "sha256": "d096e0b970b76724f84f6ac95a90b5418173cf15067c6aabd7f7f88b109278e8",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Calibri"
+     ],
+     "citat": "Besedilo naj bo napisano s proporcionalno obliko pisave Calibri",
+     "mjesto": "odlomak 165"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Velikost pisave za besedilo naj bo dvanajst (12",
+     "mjesto": "odlomak 165"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Razmik med vrsticami naj bo 1,5",
+     "mjesto": "odlomak 183",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "Robovi besedila naj bodo zgoraj in spodaj oddaljeni 30 mm od roba strani, na levi (notranji) strani 35 mm in na desni (zunanji) strani 25 mm",
+     "mjesto": "odlomak 182"
+    }
+   },
+   "sporno": {}
+  },
+  {
    "id": "si-univerza-v-mariboru-fkkt",
    "naziv": "Fakulteta za kemijo in kemijsko tehnologijo",
    "url": "https://www.fkkt.um.si/wp-content/uploads/2024/07/Navodila_za_kvalitetno_diplomsko_delo.pdf",
@@ -1042,6 +1768,48 @@
    "naslov": "Navodila o pripravi in oddaji elektronske oblike zaključnih del v DKUM",
    "sha256": "42ece12225f1fbbcc0f39c04d425bb6c66ffedad325e7f73be57d118ea399ffe",
    "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "si-univerza-v-mariboru-fkkt",
+   "naziv": "Fakulteta za kemijo in kemijsko tehnologijo",
+   "url": "https://www.fkkt.um.si/wp-content/uploads/2026/06/Predloga_dispozicije_teme_doktorske_disertacije_UM_final_ANG_od_1_6_2026.docx",
+   "naslov": "Doctoral Dissertation Topic Outline Proposal UM",
+   "sha256": "3f72cc286237b7b1e25209ab0c96305ec52f26f805e8ee9d98f4a2ccb954979b",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Technical specifications: font size 11",
+     "mjesto": "odlomak 62",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Technical specifications: font size 11 pt, single spacing, margins of 2.5 cm on all",
+     "mjesto": "odlomak 62"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "si-univerza-v-mariboru-fkkt",
+   "naziv": "Fakulteta za kemijo in kemijsko tehnologijo",
+   "url": "https://www.fkkt.um.si/wp-content/uploads/2026/06/Predloga-dispozicije-teme-doktorske-disertacije-UM-V6-cistopis_novo1.6.26.docx",
+   "naslov": "Predloga dispozicije teme doktorske disertacije UM",
+   "sha256": "6d63f64ee0fac3c265fbe9a9ad67ca683cc8628b35491fd1d88fcd9d2a611ad6",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Tehnične specifikacije: velikost pisave 11",
+     "mjesto": "odlomak 62",
+     "nejasno": true
+    }
+   },
    "sporno": {}
   },
   {
@@ -1243,6 +2011,31 @@
    "sporno": {}
   },
   {
+   "id": "si-univerza-v-mariboru-fnm",
+   "naziv": "Fakulteta za naravoslovje in matematiko",
+   "url": "https://www.fnm.um.si/wp-content/uploads/2022/02/Pravilnik-o-doktorskem-studiju-na-Univerzi-v-Mariboru-NPB2.pdf",
+   "naslov": "Pravilnik o doktorskem študiju – neuradno prečiščeno besedilo NPB2",
+   "sha256": "8014bcac5d2625aa1c4a9ffd6d07f7b44fed1b8673c1d0c612051c6788af5a06",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "si-univerza-v-mariboru-fnm",
+   "naziv": "Fakulteta za naravoslovje in matematiko",
+   "url": "https://www.fnm.um.si/wp-content/uploads/2021/01/Predloga-dispozicije-teme-doktorske-disertacije-UM-V6-cistopis.docx",
+   "naslov": "dispozicija doktorske disertacije",
+   "sha256": "ab9228ead909d0ba20da8d2d515dbf8cb2a09a6203c62f66fc1028be62e4bc71",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Tehnične specifikacije: velikost pisave 11",
+     "mjesto": "odlomak 62",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
    "id": "si-univerza-v-mariboru-fov",
    "naziv": "Fakulteta za organizacijske vede",
    "url": "https://www.fov.um.si/wp-content/uploads/Navodila-za-zakljucna-dela_28.10.2026.pdf",
@@ -1311,18 +2104,18 @@
   {
    "id": "si-univerza-v-mariboru-fov",
    "naziv": "Fakulteta za organizacijske vede",
-   "url": "https://www.fov.um.si/wp-content/uploads/predloga_zakljucno_delo_1.stopnja_posodobljeno-2025.docx",
-   "naslov": "predloga_zakljucno_delo_1.stopnja_posodobljeno 2025",
-   "sha256": "6499d2d19eedd97e69dc54abbdfb89efacacdd122499a46119dd086acf87b75e",
+   "url": "https://www.fov.um.si/wp-content/uploads/predloga_zakljucno_delo_2.stopnja_posodobljeno-2025.docx",
+   "naslov": "predloga_zakljucno_delo_2.stopnja_posodobljeno 2025",
+   "sha256": "bc5560f38ef5474be6b4f71af2610e554e1ee19fa99dd3beecca2c1ba9617d1f",
    "pravila": {},
    "sporno": {}
   },
   {
    "id": "si-univerza-v-mariboru-fov",
    "naziv": "Fakulteta za organizacijske vede",
-   "url": "https://www.fov.um.si/wp-content/uploads/predloga_zakljucno_delo_2.stopnja_posodobljeno-2025.docx",
-   "naslov": "predloga_zakljucno_delo_2.stopnja_posodobljeno 2025",
-   "sha256": "bc5560f38ef5474be6b4f71af2610e554e1ee19fa99dd3beecca2c1ba9617d1f",
+   "url": "https://www.fov.um.si/wp-content/uploads/predloga_zakljucno_delo_1.stopnja_posodobljeno-2025.docx",
+   "naslov": "predloga_zakljucno_delo_1.stopnja_posodobljeno 2025",
+   "sha256": "6499d2d19eedd97e69dc54abbdfb89efacacdd122499a46119dd086acf87b75e",
    "pravila": {},
    "sporno": {}
   },
@@ -1333,6 +2126,22 @@
    "naslov": "predloga_zakljucno_delo_2.stopnja_posodobljeno 2025",
    "sha256": "a8e7e69683539a88991cfbf457b645e11518f5eea85dfb0d07f3184906167b60",
    "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "si-univerza-v-mariboru-fov",
+   "naziv": "Fakulteta za organizacijske vede",
+   "url": "https://www.fov.um.si/wp-content/uploads/Predloga-dispozicije-teme-doktorske-disertacije-FOVum-final-od1.1.26dalje.docx",
+   "naslov": "dispozicijo doktorske disertacije",
+   "sha256": "9275b0f2e0dae6710c7f77e4bacddb4afb1160a3b88dc6a7f2413376d5b698dd",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Tehnične specifikacije: velikost pisave 11",
+     "mjesto": "odlomak 54",
+     "nejasno": true
+    }
+   },
    "sporno": {}
   },
   {
@@ -1424,9 +2233,81 @@
   {
    "id": "si-univerza-v-mariboru-ft",
    "naziv": "Fakulteta za turizem",
+   "url": "https://www.ft.um.si/wp-content/uploads/ZD4_PREDLOGA-ZA-PRIPRAVO-ZAKLJUCNIH-DEL.docx",
+   "naslov": "PREDLOGA ZA ZAKLJUČNA DELA",
+   "sha256": "734ac834518c048ed571b482fbf9cf67463e25b399fccb3befe561a9ce8b1cef",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "si-univerza-v-mariboru-ft",
+   "naziv": "Fakulteta za turizem",
+   "url": "https://www.ft.um.si/wp-content/uploads/Predloga-za-pripravo-seminarskih-nalog_nova-2.docx",
+   "naslov": "Predloga za pripravo seminarskih nalog",
+   "sha256": "2bd5167f803522d0b6289c7fe148294f64e6d278191931bec56a24075d6b604f",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "si-univerza-v-mariboru-ft",
+   "naziv": "Fakulteta za turizem",
+   "url": "https://www.ft.um.si/wp-content/uploads/1.-Predloga-dispozicije-teme-doktorske-disertacije-UM.docx",
+   "naslov": "predloga dispozicije teme doktorske dizertacije",
+   "sha256": "187126b77b7d17f9243679952765e46331733dcf16d72e3d7ca1489b14243922",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "si-univerza-v-mariboru-ft",
+   "naziv": "Fakulteta za turizem",
+   "url": "https://www.ft.um.si/wp-content/uploads/2.8-Predloga-za-pripravo-dispozicije-zakljucnih-del-1.docx",
+   "naslov": "Dispozicijo v e-obliki (Word)",
+   "sha256": "c0d2a34ecdfc6facd52f206969fa91a2448a6637a6d2c41969b3572c2d76bc9c",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "si-univerza-v-mariboru-ft",
+   "naziv": "Fakulteta za turizem",
+   "url": "https://www.ft.um.si/wp-content/uploads/ZD17_NAVODILO-ZA-PRIPRAVO-DISPOZICIJE-DIPLOMSKIH-DEL-IN-MAGISTRSKIH-DEL.pdf",
+   "naslov": "Navodila za pripravo dispozicije diplomskih in magistrskih del",
+   "sha256": "c901f300b65846106c8cd25b84e80ebae42209a9a3efcf7cd6376e3acf80465f",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "si-univerza-v-mariboru-ft",
+   "naziv": "Fakulteta za turizem",
+   "url": "https://www.ft.um.si/wp-content/uploads/Pravilnik-o-doktorskem-studiju-na-FT-UM.pdf",
+   "naslov": "Pravilnik o doktorskem študiju na ft um",
+   "sha256": "33a16c258f2908f62aafac8492f464e9ce7ae742eb6b17e6523e0f59c802086f",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "si-univerza-v-mariboru-ft",
+   "naziv": "Fakulteta za turizem",
+   "url": "https://www.ft.um.si/wp-content/uploads/DOK8_Obrazec-za-mentorja-po-Pravilniku-o-doktorskem-studiju.pdf",
+   "naslov": "obrazec ZA MENTORJA Po pravilniku o doktorskem študiju",
+   "sha256": "c745c56c56d516074cb814b802612f7f65baee52a1b10e8cfd0118f7f2da5971",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "si-univerza-v-mariboru-ft",
+   "naziv": "Fakulteta za turizem",
+   "url": "https://www.ft.um.si/wp-content/uploads/DOK9_Obrazec-za-somentorja-po-Pravilniku-o-doktorskem-studiju.pdf",
+   "naslov": "obrazec ZA soMENTORJA Po pravilniku o doktorskem študiju",
+   "sha256": "eaaecc4038bab518f8fbc9f2684aca548e561810c5eb1bb472d773ac69f1d53f",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "si-univerza-v-mariboru-ft",
+   "naziv": "Fakulteta za turizem",
    "url": "https://www.ft.um.si/wp-content/uploads/2.8-Pravilnik-o-postopku-priprave-in-zagovora-zakljucnega-dela-na-studijskih-programih-prve-in-druge-stopnje.pdf",
    "naslov": "2.8 Pravilnik o postopku priprave in zagovora zaključnega dela na študijskih programih prve in druge stopnje",
-   "sha256": "0f90aa183273759f146d7743a3a76db714144730249c1a13ae8b88ea93f7844e",
+   "sha256": "325931310a7a7f761541ef84e655074b6da72bcf6d28afa20c6607fa9b380b7f",
    "pravila": {},
    "sporno": {}
   },
@@ -1435,41 +2316,7 @@
    "naziv": "Fakulteta za turizem",
    "url": "https://www.ft.um.si/wp-content/uploads/2.7.4-Predloga-za-zakljucna-dela.docx",
    "naslov": "2.7.4 Predloga za zaključna dela",
-   "sha256": "1fddd25781c9ad7ef025e36cf835ce90b8ee2e7b74694f96e471cf9a3a36de50",
-   "pravila": {
-    "velicina": {
-     "vrijednost": 12,
-     "citat": "delu lista, ostalo oblikovanje je enako kot v pričujoči predlogi (pokončen tekst, velikost 12",
-     "mjesto": "odlomak 31"
-    }
-   },
-   "sporno": {}
-  },
-  {
-   "id": "si-univerza-v-mariboru-ft",
-   "naziv": "Fakulteta za turizem",
-   "url": "https://www.ft.um.si/wp-content/uploads/DOK9_Obrazec-za-somentorja-po-Pravilniku-o-doktorskem-studiju.pdf",
-   "naslov": "DOK9_Obrazec za somentorja po Pravilniku o doktorskem študiju",
-   "sha256": "678df450497bd43a76bae2a7eb47362ccc2aba3dce7f1101c9a9bd04dd5fe397",
-   "pravila": {},
-   "sporno": {}
-  },
-  {
-   "id": "si-univerza-v-mariboru-ft",
-   "naziv": "Fakulteta za turizem",
-   "url": "https://www.ft.um.si/wp-content/uploads/DOK8_Obrazec-za-mentorja-po-Pravilniku-o-doktorskem-studiju.pdf",
-   "naslov": "DOK8_Obrazec za mentorja po Pravilniku o doktorskem študiju",
-   "sha256": "32976fcd4212511a4a9bdfaeb7caf28c67a4842a1b577195bc3a06d9ec73f5e5",
-   "pravila": {},
-   "sporno": {}
-  },
-  {
-   "id": "si-univerza-v-mariboru-ft",
-   "naziv": "Fakulteta za turizem",
-   "url": "https://www.ft.um.si/wp-content/uploads/Pravilnik-o-doktorskem-studiju-na-FT-UM.pdf",
-   "naslov": "Pravilnik o doktorskem študiju na FT UM",
-   "sha256": "0f850dc7ae43fc2702b2a331e2554f3efc7c9f4fa7888f231a24e99492d155a8",
-   "sken": true,
+   "sha256": "58d10b6accc987b0d6cedac6b6e720b4e9d659f4ca335e09bf99d61c07c4020d",
    "pravila": {},
    "sporno": {}
   },
@@ -1478,8 +2325,7 @@
    "naziv": "Fakulteta za turizem",
    "url": "https://www.ft.um.si/wp-content/uploads/PRAVILNIK-O-POSTOPKU-PRIPRAVE-IN-ZAGOVORA-ZAKLJUCNIK-DEL-NA-FT-UM_redakcisjki-popravki-marec.pdf",
    "naslov": "PRAVILNIK O POSTOPKU PRIPRAVE IN ZAGOVORA ZAKLJUČNIK DEL NA FT UM_redakcisjki popravki marec",
-   "sha256": "d531fad63996c5ddc890f0b851bc2aa34c6bae218b191e3332dba4a92e76b57d",
-   "sken": true,
+   "sha256": "d3f7f5cd2db216a472911543e5d487cd60c470113965a9767fb65fd67c481642",
    "pravila": {},
    "sporno": {}
   },
@@ -1488,39 +2334,8 @@
    "naziv": "Fakulteta za turizem",
    "url": "https://www.ft.um.si/wp-content/uploads/PRAVILNIK-O-POSTOPKU-PRIPRAVE-IN-ZAGOVORA-ZAKLJUCNIK-DEL-NA-FT-UM.pdf",
    "naslov": "PRAVILNIK O POSTOPKU PRIPRAVE IN ZAGOVORA ZAKLJUČNIK DEL NA FT UM",
-   "sha256": "b124988fd7f6502c04a978b5ee6980491bd01dd7254883e58b1e9ea2190cf89e",
+   "sha256": "02c8252eac17edfa3a636b20b06fed6e66cd4aceef604ac64f669321c720f64b",
    "pravila": {},
-   "sporno": {}
-  },
-  {
-   "id": "si-univerza-v-mariboru-ft",
-   "naziv": "Fakulteta za turizem",
-   "url": "https://www.ft.um.si/wp-content/uploads/ZD17_NAVODILO-ZA-PRIPRAVO-DISPOZICIJE-DIPLOMSKIH-DEL-IN-MAGISTRSKIH-DEL.pdf",
-   "naslov": "ZD17_NAVODILO ZA PRIPRAVO DISPOZICIJE DIPLOMSKIH DEL IN MAGISTRSKIH DEL",
-   "sha256": "9f2e09f714ba483f05f905ddfac9cf1604f1beb19900f5d8fd32a8862638b886",
-   "pravila": {
-    "font": {
-     "vrijednost": [
-      "Arial",
-      "Calibri",
-      "Tahoma",
-      "Times New Roman"
-     ],
-     "citat": "Pri pisanju dispozicije uporabljamo pisavo tipa Times New Roman, Arial, Tahoma ali Calibri",
-     "mjesto": "stranica 2"
-    },
-    "velicina": {
-     "vrijednost": 12,
-     "citat": "Pri pisanju dispozicije uporabljamo pisavo tipa Times New Roman, Arial, Tahoma ali Calibri, 12",
-     "mjesto": "stranica 2"
-    },
-    "prored": {
-     "vrijednost": 1.5,
-     "citat": "Razmik med vrsticami je 1,5",
-     "mjesto": "stranica 2",
-     "nejasno": true
-    }
-   },
    "sporno": {}
   },
   {
@@ -1528,30 +2343,8 @@
    "naziv": "Fakulteta za turizem",
    "url": "https://www.ft.um.si/wp-content/uploads/2.8-Navodilo-za-pripravo-dispozicije-diplomskih-del-in-magistrskih-del.pdf",
    "naslov": "2.8 Navodilo za pripravo dispozicije diplomskih del in magistrskih del",
-   "sha256": "1cc342cc6aff5e0ea8eb776db942c583c0923fb5fb502dd70f5b21793fdba370",
-   "pravila": {
-    "font": {
-     "vrijednost": [
-      "Arial",
-      "Calibri",
-      "Tahoma",
-      "Times New Roman"
-     ],
-     "citat": " Pri pisanju dispozicije uporabljamo pisavo tipa Times New Roman, Arial, Tahoma ali Calibri",
-     "mjesto": "stranica 2"
-    },
-    "velicina": {
-     "vrijednost": 12,
-     "citat": " Pri pisanju dispozicije uporabljamo pisavo tipa Times New Roman, Arial, Tahoma ali Calibri, 12",
-     "mjesto": "stranica 2"
-    },
-    "prored": {
-     "vrijednost": 1.5,
-     "citat": " Razmik med vrsticami je 1,5",
-     "mjesto": "stranica 2",
-     "nejasno": true
-    }
-   },
+   "sha256": "30cbf911fbbdffa9ad87215d29123eae5da6df0e87188424688028ad44ff38bf",
+   "pravila": {},
    "sporno": {}
   },
   {
@@ -1559,54 +2352,8 @@
    "naziv": "Fakulteta za turizem",
    "url": "https://www.ft.um.si/wp-content/uploads/2.7.2-Navodili-za-pripravo-dispozicije-diplomskih-del-in-magistrskih-del.pdf",
    "naslov": "2.7.2 Navodili za pripravo dispozicije diplomskih del in magistrskih del",
-   "sha256": "182a87a563cb43e45151ef744ebab07e30d6c39561aceeb1a02638dde378942d",
-   "pravila": {
-    "font": {
-     "vrijednost": [
-      "Arial",
-      "Calibri",
-      "Tahoma",
-      "Times New Roman"
-     ],
-     "citat": " Pri pisanju dispozicije uporabljamo pisavo tipa Times New Roman, Arial, Tahoma ali Calibri",
-     "mjesto": "stranica 2"
-    },
-    "velicina": {
-     "vrijednost": 12,
-     "citat": " Pri pisanju dispozicije uporabljamo pisavo tipa Times New Roman, Arial, Tahoma ali Calibri, 12",
-     "mjesto": "stranica 2"
-    },
-    "prored": {
-     "vrijednost": 1.5,
-     "citat": " Razmik med vrsticami je 1,5",
-     "mjesto": "stranica 2",
-     "nejasno": true
-    }
-   },
-   "sporno": {}
-  },
-  {
-   "id": "si-univerza-v-mariboru-ft",
-   "naziv": "Fakulteta za turizem",
-   "url": "https://www.ft.um.si/wp-content/uploads/2.8-Predloga-za-pripravo-dispozicije-zakljucnih-del-1.docx",
-   "naslov": "2.8-Predloga-za-pripravo-dispozicije-zakljucnih-del",
-   "sha256": "b6a0ae4a0246eca3b88c106cb540357984536a23dda86c6a9de8b505c0a3d1db",
+   "sha256": "946a0a755235d9b2f05e9431a9ead702b3cd08ff3b844049d033800679537eef",
    "pravila": {},
-   "sporno": {}
-  },
-  {
-   "id": "si-univerza-v-mariboru-ft",
-   "naziv": "Fakulteta za turizem",
-   "url": "https://www.ft.um.si/wp-content/uploads/ZD4_PREDLOGA-ZA-PRIPRAVO-ZAKLJUCNIH-DEL.docx",
-   "naslov": "ZD4_PREDLOGA ZA PRIPRAVO ZAKLJUČNIH DEL",
-   "sha256": "2367097d97e6a1f4b79f497e3f5d690911627e01ee95db606276236c3bcfd01c",
-   "pravila": {
-    "velicina": {
-     "vrijednost": 12,
-     "citat": "delu lista, ostalo oblikovanje je enako kot v pričujoči predlogi (pokončen tekst, velikost 12",
-     "mjesto": "odlomak 41"
-    }
-   },
    "sporno": {}
   },
   {
@@ -1662,6 +2409,31 @@
    "naslov": "Pravilnik o zaključnih delih UM FVV",
    "sha256": "b565b8ebb5f3e0430c1c11c3dffe20dcd06eaf7d20bc4863f3d4971eafc16661",
    "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "si-univerza-v-mariboru-mf",
+   "naziv": "Medicinska fakulteta",
+   "url": "https://mf.um.si/wp-content/uploads/2025/07/Navodila-o-preverjanju-podobnosti-vsebine-elektronske-oblike-zakljucnega-dela-z-drugimi-deli.pdf",
+   "naslov": "Navodila-o-preverjanju-podobnosti-vsebine-elektronske-oblike-zakljucnega-dela-z-drugimi-deli",
+   "sha256": "88694aa6ef85f3a85b7cc31c23f9b90b597ece0296be1a516cf1a2c1368995bf",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "si-univerza-v-mariboru-mf",
+   "naziv": "Medicinska fakulteta",
+   "url": "https://mf.um.si/wp-content/uploads/2025/07/EN-Pravilnik-o-doktorskem-studiju-na-UM_en.pdf",
+   "naslov": "EN &#8211; Pravilnik o doktorskem studiju na UM_en",
+   "sha256": "09021c77c5a79c211b1822a43af6a6eaf5146c8c383dcf9d13ea4e2b47acea90",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "outline proposal of the dissertation shall not exceed 20 pages from chapter 1 to 4, with font size 11",
+     "mjesto": "stranica 12",
+     "nejasno": true
+    }
+   },
    "sporno": {}
   },
   {
@@ -1778,6 +2550,40 @@
    "sporno": {}
   },
   {
+   "id": "si-univerza-v-mariboru-pef",
+   "naziv": "Pedagoška fakulteta",
+   "url": "https://pef.um.si/studij/studij/zakljucno-delo/",
+   "naslov": "Navodila za pripravo zaključnih del (od 1. 6. 2026 naprej) - Pedagoška Fakulteta UM",
+   "sha256": "84a78615523bb458e6a14f80d2ffd78a7b193232ce745333bb8dc19c27d98d1a",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "si-univerza-v-mariboru-pef",
+   "naziv": "Pedagoška fakulteta",
+   "url": "https://pef.um.si/wp-content/uploads/2025/08/Pravilnik-o-doktorskem-studiju-na-Univerzi-v-Mariboru-UPB-2.docx?x89843",
+   "naslov": "Pravilnik o doktorskem študiju na Univerzi v Mariboru (UPB 2)",
+   "sha256": "0603df8b375773a0dd2ebf0d581e5d504401580f9141d9cfa01bdf352471e7d3",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "si-univerza-v-mariboru-pef",
+   "naziv": "Pedagoška fakulteta",
+   "url": "https://pef.um.si/wp-content/uploads/2025/11/Predloga-dispozicije-teme-doktorske-disertacije-UM-glava-PEF.docx?x89843",
+   "naslov": "Predloga dispozicije teme doktorske disertacije-velja od 1.6.2026",
+   "sha256": "6b1cb7e9ecf218d4f9348475566e8a5114756efd6993ef0d9e4ea6636add4220",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Tehnične specifikacije: velikost pisave 11",
+     "mjesto": "odlomak 56",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
    "id": "si-univerza-v-mariboru-pf",
    "naziv": "Pravna fakulteta",
    "url": "https://www.pf.um.si/site/assets/files/3911/pravilnik_o_postopku_priprave_in_zagovora_zakljucnega_dela_na_studijskih_programih_prve_in_druge_stopnje_um-_upb1-_2021.pdf",
@@ -1802,6 +2608,130 @@
    "naslov": "PF - Pravilnik o izdelavi diplomskih del vseh stopenj študija v tujem jeziku na UM",
    "sha256": "12b9322df5152cb87d68d600aa5947f8886cf2908b9c787b5052be824f066e61",
    "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "si-univerza-v-mariboru-pf",
+   "naziv": "Pravna fakulteta",
+   "url": "https://www.pf.um.si/site/assets/files/5670/predloga_dispozicije_teme_doktorske_disertacije_um_final_ang_od_1_6_2026.docx",
+   "naslov": "Predloga dispozicije teme doktorske disertacije UM (v ang. jeziku) - Doctoral Dissertation Outline_velja od 1.6.2026",
+   "sha256": "3f72cc286237b7b1e25209ab0c96305ec52f26f805e8ee9d98f4a2ccb954979b",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Technical specifications: font size 11",
+     "mjesto": "odlomak 62",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Technical specifications: font size 11 pt, single spacing, margins of 2.5 cm on all",
+     "mjesto": "odlomak 62"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "si-univerza-v-mariboru-pf",
+   "naziv": "Pravna fakulteta",
+   "url": "https://www.pf.um.si/site/assets/files/5449/pravilnik_o_doktorskem_studiju_na_univerzi_v_mariboru_upb_2.pdf",
+   "naslov": "Pravilnik o doktorskem študiju na Univerzi v Mariboru",
+   "sha256": "b2322f2a16d778d135fd1ff9236b30a10e81bd1116e5256f48e783d9db9dd169",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "si-univerza-v-mariboru-pf",
+   "naziv": "Pravna fakulteta",
+   "url": "https://www.pf.um.si/site/assets/files/5449/pravilnik_o_doktorskem_programu_pravo_-_cistopis_15_12_2016_finale.pdf",
+   "naslov": "Pravilnik o doktorskem programu Pravo (velja v določilih, kjer ni v nasprotju s Pravilnikom o doktorskem študiju na UM in akreditacijo študijskega programa 3. s",
+   "sha256": "2d318961d526d775bc0daca26b072227fa7861fd8037cd3efa7ee6ca82260c96",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "si-univerza-v-mariboru-pf",
+   "naziv": "Pravna fakulteta",
+   "url": "https://www.pf.um.si/site/assets/files/5670/predloga_dispozicije_teme_doktorske_disertacije_um_1_6_2026.docx",
+   "naslov": "Predloga dispozicije teme doktorske disertacije UM_velja od 1.6.2026",
+   "sha256": "ab9228ead909d0ba20da8d2d515dbf8cb2a09a6203c62f66fc1028be62e4bc71",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Tehnične specifikacije: velikost pisave 11",
+     "mjesto": "odlomak 62",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "si-univerza-v-mariboru-pf",
+   "naziv": "Pravna fakulteta",
+   "url": "https://www.pf.um.si/site/assets/files/5670/predloga_dispozicije_teme_doktorske_disertacije_um.docx",
+   "naslov": "Predloga dispozicije teme doktorske disertacije UM",
+   "sha256": "6acb9c589e158211d7555e84713e9a4219772cf7730f8f0e0e52e2a762f9cab5",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Tehnične specifikacije: velikost pisave 12",
+     "mjesto": "odlomak 49",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "si-univerza-v-novi-gorici-sve",
+   "naziv": "Univerza v Novi Gorici",
+   "url": "https://ung.si/documents/2409/Masters_thesis_sample_with_instructions_HRfpLGY.pdf",
+   "naslov": "PDF",
+   "sha256": "37ebcf66c54647f06821f15782fd5698de8bbd8cd6ac495ad3e1ea59c37064c8",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The Times New Roman",
+     "mjesto": "stranica 18",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The Times New Roman font should be used (font size 12",
+     "mjesto": "stranica 18",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "si-univerza-v-novi-gorici-sve",
+   "naziv": "Univerza v Novi Gorici",
+   "url": "https://ung.si/documents/2408/Masters_thesis_sample_with_instructions_Su7FTaf.doc",
+   "naslov": "DOC",
+   "sha256": "aaa504807018287ed262cc271cf9c1f65e68ea603d640a3a5d22f60552095045",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The Times New Roman",
+     "mjesto": "odlomak 74",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The Times New Roman font should be used (font size 12",
+     "mjesto": "odlomak 74",
+     "nejasno": true
+    }
+   },
    "sporno": {}
   },
   {
@@ -1911,6 +2841,276 @@
    "sporno": {}
   },
   {
+   "id": "si-univerza-na-primorskem-fvz",
+   "naziv": "UP Fakulteta za vede o zdravju",
+   "url": "https://fvz.upr.si/wp-content/uploads/2025/10/6_Navodila_za_pripravo_doktorske_disertacije_UP_FVZ_23.10.2025_pdf.pdf",
+   "naslov": "6_Navodila_za_pripravo_doktorske_disertacije_UP_FVZ_23.10.2025_pdf",
+   "sha256": "ad751adf5fdce752077b5ba2649b788b52db8467927fab1a686ce9ca2a456fed",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "JEDRO NALOGE Navaden (Normal) – slog navadnega besedila Times New Roman",
+     "mjesto": "stranica 6"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "JEDRO NALOGE Navaden (Normal) – slog navadnega besedila Times New Roman, 12",
+     "mjesto": "stranica 6"
+    },
+    "prored": {
+     "vrijednost": 1.15,
+     "citat": "(Normal) – slog navadnega besedila Times New Roman, 12 pt, obojestranska poravnava, razmik med vrsticami 1,15",
+     "mjesto": "stranica 6"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.8,
+      "dolje": 2.8,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Možnosti za PDF: ISO 19005-1 skladen (PDF/A) Slika 1: Shranjevanje v format PDF-A 3.2 Robovi Zgornji in spodnji rob besedila sta od roba strani oddaljena 28 mm, desni in levi rob pa 25 mm",
+     "mjesto": "stranica 4"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "si-univerza-na-primorskem-fvz",
+   "naziv": "UP Fakulteta za vede o zdravju",
+   "url": "https://fvz.upr.si/wp-content/uploads/2025/10/5_Navodila_za_pripravo_magistrske_naloge_UP_FVZ_23.10.2025_pdf.pdf",
+   "naslov": "5_Navodila_za_pripravo_magistrske_naloge_UP_FVZ_23.10.2025_pdf",
+   "sha256": "4afebb6a040c85c92e7168d588c268be9889ed571c553960b3ed4d57077147b4",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "JEDRO NALOGE Navaden (Normal) – slog navadnega besedila Times New Roman",
+     "mjesto": "stranica 5"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "JEDRO NALOGE Navaden (Normal) – slog navadnega besedila Times New Roman, 12",
+     "mjesto": "stranica 5"
+    },
+    "prored": {
+     "vrijednost": 1.15,
+     "citat": "(Normal) – slog navadnega besedila Times New Roman, 12 pt, obojestranska poravnava, razmik med vrsticami 1,15",
+     "mjesto": "stranica 5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.8,
+      "dolje": 2.8,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Možnosti za PDF: ISO 19005-1 skladen (PDF/A) Slika 1: Shranjevanje v format PDF-A 3.2 Robovi Zgornji in spodnji rob besedila sta od roba strani oddaljena 28 mm, desni in levi rob pa 25 mm",
+     "mjesto": "stranica 3"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "si-univerza-na-primorskem-fvz",
+   "naziv": "UP Fakulteta za vede o zdravju",
+   "url": "https://fvz.upr.si/wp-content/uploads/2022/05/Navodila-za-pripravo-pisnih-izdelkov-na-UP-FVZ_25.4.2022.pdf",
+   "naslov": "Navodila za pripravo pisnih izdelkov na UP FVZ_25.4.2022",
+   "sha256": "15d298ab22dc43ec1e4b1eaaacdad76f5a44c50f144097e0740a537199f0201e",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "JEDRO NALOGE Navaden (Normal) – slog navadnega besedila Times New Roman",
+     "mjesto": "stranica 26"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "JEDRO NALOGE Navaden (Normal) – slog navadnega besedila Times New Roman, 12",
+     "mjesto": "stranica 26"
+    },
+    "prored": {
+     "vrijednost": 1.15,
+     "citat": "(Normal) – slog navadnega besedila Times New Roman, 12 pt, obojestranska poravnava, razmik med vrsticami 1,15",
+     "mjesto": "stranica 26"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.8,
+      "dolje": 2.8,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Študijski program, Institucija, leto 3.3 Robovi Slika 1: Shranjevanje v format PDF-A Robovi besedila: zgornji in spodnji rob 28 mm, desni in levi rob 25 mm",
+     "mjesto": "stranica 24"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "si-univerza-na-primorskem-fvz",
+   "naziv": "UP Fakulteta za vede o zdravju",
+   "url": "https://fvz.upr.si/wp-content/uploads/2021/05/NAVODILA-ZA-PISANJE-PISNIH-IZDELKOV-UP-FVZ.pdf",
+   "naslov": "NAVODILA ZA PISANJE PISNIH IZDELKOV UP FVZ",
+   "sha256": "c9431fa1e947cf5a8da8b16ec7ada220ff4ce0eb8dc7ccf7fe43efa885e4e15c",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "JEDRO NALOGE Navaden (Normal) – slog navadnega besedila Times New Roman",
+     "mjesto": "stranica 25"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "JEDRO NALOGE Navaden (Normal) – slog navadnega besedila Times New Roman, 12",
+     "mjesto": "stranica 25"
+    },
+    "prored": {
+     "vrijednost": 1.15,
+     "citat": "(Normal) – slog navadnega besedila Times New Roman, 12 pt, obojestranska poravnava, razmik med vrsticami 1,15",
+     "mjesto": "stranica 25"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.8,
+      "dolje": 2.8,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Študijski program, Institucija, leto 3.3 Robovi Slika 1: Shranjevanje v format PDF-A Robovi besedila: zgornji in spodnji rob 28 mm, desni in levi rob 25 mm",
+     "mjesto": "stranica 23"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "si-univerza-na-primorskem-fvz",
+   "naziv": "UP Fakulteta za vede o zdravju",
+   "url": "https://fvz.upr.si/wp-content/uploads/2019/03/Navodila-za-pripravo-pisnih-izdelkov-na-UP-Fakulteti-za-vede-o-zdravju-NOVO.pdf",
+   "naslov": "Navodila za pripravo pisnih izdelkov na UP Fakulteti za vede o zdravju &#8211; NOVO!",
+   "sha256": "cd5388b77125d00abc3b225b3ddb8e0b34a141a522186c68fe8400c220f5061b",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "(Times New Roman",
+     "mjesto": "stranica 29",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.15,
+     "citat": "(Normal) – slog navadnega besedila Times New Roman, 12 pt, obojestranska poravnava, razmik med vrsticami 1,15",
+     "mjesto": "stranica 25"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.8,
+      "dolje": 2.8,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Študijski program, Institucija, leto 19 f Slika 1: Shranjevanje v format PDF-A 3.3 Robovi Robovi besedila: zgornji in spodnji rob 28 mm, desni in levi rob 25 mm",
+     "mjesto": "stranica 23"
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 11,
+      "citat": "Times New Roman 11",
+      "mjesto": "stranica 12",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 12,
+      "citat": "Times New Roman, 12",
+      "mjesto": "stranica 25",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "si-univerza-na-primorskem-pef",
+   "naziv": "UP Pedagoška fakulteta",
+   "url": "https://www.pef.upr.si/mma/smernice-za-izdelavo-zakljucnih-del-up-pef-september-2015/20150929155639/?m=1443534999",
+   "naslov": "Smernice za izdelavo zaključnih del UP PEF Smernice za izdelavo zaključnih del UP PEF",
+   "sha256": "213c4ff5c4124cc37187bd9aa305cd14c1af05b20e20c7ecadac0ecff4796e3d",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "pisave se upošteva:  celotno besedilo je zapisano v navadni pisavi (pokončni znaki) Arial",
+     "mjesto": "stranica 18"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": " razmik med vrsticami 1,5",
+     "mjesto": "stranica 17",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "si-univerza-na-primorskem-pef",
+   "naziv": "UP Pedagoška fakulteta",
+   "url": "https://www.pef.upr.si/mma/Smernice_za_izdelavo_zakljucnih_del_UP_PEF-_08102024.pdf/2024101810334054/?m=1729240420",
+   "naslov": "Smernice za izdelavo zaključnih del UP PEF Smernice za izdelavo zaključnih del UP PEF",
+   "sha256": "a0c701fa2ae30c0bb9c9685753c5aedb591a911c5c05b9e60d7c65ac44762c1b",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "pisave se upošteva: − celotno besedilo je zapisano v navadni pisavi (pokončni znaki) Arial",
+     "mjesto": "stranica 20"
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "− velikost črk jedrnega (tekočega) besedila je 11",
+     "mjesto": "stranica 20"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "− razmik med vrsticami 1,5",
+     "mjesto": "stranica 19",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "si-univerza-na-primorskem-pef",
+   "naziv": "UP Pedagoška fakulteta",
+   "url": "https://www.pef.upr.si/mma/Smernice__izd_zakll_del_UP_PEF-sprem_maj26_cist.pdf/2026071508064021/?m=1784095600",
+   "naslov": "Smernice za izdelavo zaključnih del UP PEF Smernice za izdelavo zaključnih del UP PEF",
+   "sha256": "64773c62065b876c17168dc47ea727241838c299564201c4c96147ed301cc29c",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "pisave se upošteva: − celotno besedilo je zapisano v navadni pisavi (pokončni znaki) Arial",
+     "mjesto": "stranica 18"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "− razmik med vrsticami 1,5",
+     "mjesto": "stranica 17",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
    "id": "si-unm-sve",
    "naziv": "UNM",
    "url": "https://uni-nm.si/uploads/_custom/Pravilnik_o_preverjanju_podobnosti_vsebine_zakljucnega_dela_studija_in_pogojih_za_njegovo_zacasno_nedostopnost_vsebine_28.9.2023.pdf",
@@ -1972,6 +3172,74 @@
    "sha256": "8c4cb23a25a534118d470772655c4eaac6b916b3500642d59e37b2a7a0f88d96",
    "pravila": {},
    "sporno": {}
+  },
+  {
+   "id": "si-unm-fei",
+   "naziv": "Fakulteta za ekonomijo in informatiko",
+   "url": "https://fei.uni-nm.si/uploads/_custom/01_unmfei/Pravni_akti/UNM_FEI_navodila_za_pisanje_pisnih_izdelkov_14_februar_2024_01.pdf",
+   "naslov": "Navodila za pisanje pisnih izdelkov na dodiplomskih in podiplomskih programih",
+   "sha256": "94e8b7aeb10286a6ae4b808c1fb2d59629ee4c6050ffd835a43aef67bafbc7b0",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 14,
+     "citat": "Zapis PRIIMEK, IME in DIPLOMSKA NALOGA/MAGISTRSKO DELO je zapisan v obliki črk kot na platnici v velikosti 14",
+     "mjesto": "stranica 42"
+    },
+    "prored": {
+     "vrijednost": 1.15,
+     "citat": "Razmik med vrsticami je 1,15",
+     "mjesto": "stranica 32",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 2
+     },
+     "citat": "Robovi strani: levi rob je (zaradi vezave) 3 cm, desni rob 2 cm, zgornji rob 2,5 cm, spodnji rob 2,5 cm",
+     "mjesto": "stranica 32"
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "Pisava: Arial",
+      "mjesto": "stranica 32",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Tahoma"
+      ],
+      "citat": "Tahoma",
+      "mjesto": "stranica 32",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "Tahoma, velikost pisave 11 točk, Times New Roman",
+      "mjesto": "stranica 32",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial",
+       "Tahoma",
+       "Times New Roman"
+      ],
+      "citat": "Ime Priimek, pred.) Arial, Times New Roman ali Tahoma",
+      "mjesto": "stranica 37",
+      "nejasno": true
+     }
+    ]
+   }
   },
   {
    "id": "si-unm-fpuv",
@@ -2119,11 +3387,145 @@
   {
    "id": "si-unm-fzv",
    "naziv": "Fakulteta za zdravstvene vede",
+   "url": "https://fzv.uni-nm.si/uploads/fzv/public/document/177-rules_on_the_preparation_and_defence_of_doctoral_dissertation_22_2_2024_sl.pdf",
+   "naslov": "Rules on the preparation and defence of doctoral dissertation_22. 2. 2024",
+   "sha256": "4b43210aea38279a9cb60f84de01fce778b46136f176aed553033ced5679071c",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "si-unm-fzv",
+   "naziv": "Fakulteta za zdravstvene vede",
    "url": "https://fzv.uni-nm.si/uploads/fzv/public/document/169-pravilnik_o_postopku_priprave_in_zagovora_zakljucne_naloge_22_2_2024_sl.pdf",
    "naslov": "Pravilnik o postopku priprave in zagovora zaključne naloge (22. 2. 2024)",
    "sha256": "9c21963f3a54cf65f8b9dcd517705d615d384793dc6521c5590e182459d8cd23",
    "pravila": {},
    "sporno": {}
+  },
+  {
+   "id": "si-unm-fzv",
+   "naziv": "Fakulteta za zdravstvene vede",
+   "url": "https://fzv.uni-nm.si/uploads/fzv/public/document/173-173-navodila_za_pisanje_pisnih_izdelkov_23-05-2024_sl_sl.pdf",
+   "naslov": "Navodila za pisanje pisnih izdelkov_23.5.2024",
+   "sha256": "0cd3cb0e0c319a69c31b41c9f6179a2f9745f2b80c3eeb60f39270acb2b0d083",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 14,
+     "citat": "IME in DIPLOMSKA NALOGA/MAGISTRSKO DELO/DOKTORSKA DISERTACIJA je zapisan v obliki črk kot na platnici v velikosti 14",
+     "mjesto": "stranica 33"
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "Razmik med vrsticami je 1",
+     "mjesto": "stranica 22",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Arial",
+       "Tahoma"
+      ],
+      "citat": "Pisava: Arial ali Tahoma",
+      "mjesto": "stranica 22",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "Pisava: Arial ali Tahoma, Gill Sans MT, velikost pisave 11, Times New Roman",
+      "mjesto": "stranica 22",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "dodanim znanstvenim in habilitacijskim nazivom) Mesec, leto UDK (pripravi ga knjižnica) Arial",
+      "mjesto": "stranica 32",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Tahoma",
+       "Times New Roman"
+      ],
+      "citat": "in habilitacijskim nazivom) Mesec, leto UDK (pripravi ga knjižnica) Arial, Gill Sans MT, Times New Roman ali Tahoma",
+      "mjesto": "stranica 32",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "si-unm-fzv",
+   "naziv": "Fakulteta za zdravstvene vede",
+   "url": "https://fzv.uni-nm.si/uploads/fzv/public/document/174-ang_navodila_za_pisanje_pisnih_izdelkov_2352024_sl.pdf",
+   "naslov": "ANG Navodila za pisanje pisnih izdelkov_23.5.2024",
+   "sha256": "1982119e58c2c51f836e719864b55dfd724203bd1fa529e91188fc29c23bc25b",
+   "pravila": {
+    "prored": {
+     "vrijednost": 1,
+     "citat": "The line spacing is 1",
+     "mjesto": "stranica 27",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Arial",
+       "Tahoma"
+      ],
+      "citat": "Font: Arial or Tahoma",
+      "mjesto": "stranica 27",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "Font: Arial or Tahoma, Gill Sans MT, font size 11, Times New Roman",
+      "mjesto": "stranica 27",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "New Roman or Tahoma, 14 point (centre alignment, no line spacing) DOCTORAL DISSERTATION Arial",
+      "mjesto": "stranica 38",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Tahoma",
+       "Times New Roman"
+      ],
+      "citat": "14 point (centre alignment, no line spacing) DOCTORAL DISSERTATION Arial, Gill Sans MT, Times New Roman or Tahoma",
+      "mjesto": "stranica 38",
+      "nejasno": true
+     }
+    ],
+    "velicina": [
+     {
+      "vrijednost": 11,
+      "citat": "Font: Arial or Tahoma, Gill Sans MT, font size 11",
+      "mjesto": "stranica 27",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 12,
+      "citat": "Font: Arial or Tahoma, Gill Sans MT, font size 11, Times New Roman font size 12",
+      "mjesto": "stranica 27",
+      "nejasno": true
+     }
+    ]
+   }
   },
   {
    "id": "si-unm-fzv",
@@ -2146,17 +3548,18 @@
   {
    "id": "si-unm-fini-sve",
    "naziv": "UNM FINI",
-   "url": "https://www.fini-unm.si/wp-content/uploads/2019/04/Pravilnik_o_diplomski_in_magistrski_nalogi_05.pdf",
-   "naslov": "Pravilnik_o_diplomski_in_magistrski_nalogi_05",
-   "sha256": null,
-   "nestalo": true
+   "url": "https://www.fini-unm.si/wp-content/uploads/2024/12/Pravilnik-o-doktorskem-studiju_sprejeto.pdf",
+   "naslov": "Pravilnik",
+   "sha256": "5045db2ac8664ba4c37f961987e12f1d9a73960057933cfd41b92222b87dbdad",
+   "pravila": {},
+   "sporno": {}
   },
   {
    "id": "si-unm-fini-sve",
    "naziv": "UNM FINI",
-   "url": "https://www.fini-unm.si/wp-content/uploads/2024/12/Pravilnik-o-doktorskem-studiju_sprejeto.pdf",
-   "naslov": "Pravilnik o doktorskem študiju_sprejeto",
-   "sha256": "464950da7b31d48541225f61adc104d9b85263c3706606e2533d2c406e5f49c5",
+   "url": "https://www.fini-unm.si/wp-content/uploads/2019/04/Pravilnik_o_diplomski_in_magistrski_nalogi_05.pdf",
+   "naslov": "Pravilnik_o_diplomski_in_magistrski_nalogi_05",
+   "sha256": "8c305955f7954c2a3d98a5c1299dbc830e5456f23395ace1f969f4da9cac4149",
    "pravila": {},
    "sporno": {}
   },
@@ -2165,14 +3568,8 @@
    "naziv": "UNM FINI",
    "url": "https://www.fini-unm.si/wp-content/uploads/2023/06/Pravilnik-o-doktorskem-študiju__čistopis_sprejeto.pdf",
    "naslov": "Pravilnik o doktorskem študiju__čistopis_sprejeto",
-   "sha256": "f9681392ed64c747297d385dbd4b6206b9a2a131befd66c9ec83066bbfef5f20",
-   "pravila": {
-    "velicina": {
-     "vrijednost": 10,
-     "citat": "je napisana v angleščini, mora imeti kot sestavni del uvod, sklep in obsežen povzetek v slovenskem jeziku v obsegu 10",
-     "mjesto": "stranica 7"
-    }
-   },
+   "sha256": "308c4166550ae1bf6933ff822d9b22ee506e06c357a901a16ce77c07bc96951c",
+   "pravila": {},
    "sporno": {}
   },
   {
@@ -2180,8 +3577,9 @@
    "naziv": "UNM FINI",
    "url": "https://www.fini-unm.si/wp-content/uploads/2019/04/37_02_FINI_PRAVILNIK_DOKTORSKI_sTUDIJ_SLO_ANG.pdf",
    "naslov": "37_02_FINI_PRAVILNIK_DOKTORSKI_sTUDIJ_SLO_ANG",
-   "sha256": null,
-   "nestalo": true
+   "sha256": "d1f6c5a7400fde1d748fd0a89ac5484ea162d76b7dfcacf9865c1c491eff5070",
+   "pravila": {},
+   "sporno": {}
   },
   {
    "id": "si-fakulteta-za-uporabne-druzbene-studije-v-novi-gorici-sve",
@@ -2341,212 +3739,52 @@
    "naziv": "Spletna stran akademije (Odpre se v novem oknu)",
    "url": "https://www.agrft.uni-lj.si/wp-content/uploads/2026/09/Navodila-za-izdelavo-in-oddajo-diplomskega-ali-magistrskega-dela-1.pdf",
    "naslov": "Navodila za izdelavo in oddajo diplomskega ali magistrskega dela 1",
-   "sha256": "012ec5f7a91bb8bc50f3760193763325b61f4320bb55f0cb2cd1cb8f1f327a58",
-   "pravila": {
-    "font": {
-     "vrijednost": [
-      "Times New Roman"
-     ],
-     "citat": "2.3 Izbor črk Primeren črkopis je Times New Roman",
-     "mjesto": "stranica 7",
-     "nejasno": true
-    },
-    "margine": {
-     "vrijednost": {
-      "gore": 2.5,
-      "dolje": 2,
-      "lijevo": 3,
-      "desno": 2
-     },
-     "citat": "Širina robov: levi 3 cm (širši zaradi vezave), desni 2 cm, zgornji 2,5 cm, spodnji od roba papirja do številke strani 2 cm",
-     "mjesto": "stranica 6"
-    }
-   },
-   "sporno": {
-    "velicina": [
-     {
-      "vrijednost": 12,
-      "citat": "Velikost črk besedila naj bo 12",
-      "mjesto": "stranica 7"
-     },
-     {
-      "vrijednost": 11,
-      "citat": "zapišemo ločeno od sobesedila, brez narekovajev, z enojnim odmikom od levega roba, velikost črk je 11",
-      "mjesto": "stranica 14"
-     }
-    ]
-   }
+   "sha256": "93b2eda4eda1dc43060da80a42117acafcaa1f9ab57ae6f393977e34b7c1093f",
+   "pravila": {},
+   "sporno": {}
   },
   {
    "id": "si-univerza-v-ljubljani-agrft",
    "naziv": "Spletna stran akademije (Odpre se v novem oknu)",
    "url": "https://www.agrft.uni-lj.si/wp-content/uploads/2026/09/Navodila-za-izdelavo-in-oddajo-diplomskega-ali-magistrskega-dela.pdf",
    "naslov": "Navodila za izdelavo in oddajo diplomskega ali magistrskega dela",
-   "sha256": "98cdc2e63e037483210cca09963d18bbc4180c8731a9b149d33d2d8eed7846a1",
-   "pravila": {
-    "font": {
-     "vrijednost": [
-      "Times New Roman"
-     ],
-     "citat": "2.3 Izbor črk Primeren črkopis je Times New Roman",
-     "mjesto": "stranica 7",
-     "nejasno": true
-    },
-    "margine": {
-     "vrijednost": {
-      "gore": 2.5,
-      "dolje": 2,
-      "lijevo": 3,
-      "desno": 2
-     },
-     "citat": "Širina robov: levi 3 cm (širši zaradi vezave), desni 2 cm, zgornji 2,5 cm, spodnji od roba papirja do številke strani 2 cm",
-     "mjesto": "stranica 6"
-    }
-   },
-   "sporno": {
-    "velicina": [
-     {
-      "vrijednost": 12,
-      "citat": "Velikost črk besedila naj bo 12",
-      "mjesto": "stranica 7"
-     },
-     {
-      "vrijednost": 11,
-      "citat": "zapišemo ločeno od sobesedila, brez narekovajev, z enojnim odmikom od levega roba, velikost črk je 11",
-      "mjesto": "stranica 14"
-     }
-    ]
-   }
+   "sha256": "943a0d6071223bac47d14da720aa3f5321999cc7011a51eb177da696f6c42c5d",
+   "pravila": {},
+   "sporno": {}
   },
   {
    "id": "si-univerza-v-ljubljani-agrft",
    "naziv": "Spletna stran akademije (Odpre se v novem oknu)",
    "url": "https://www.agrft.uni-lj.si/wp-content/uploads/2026/08/Navodila-za-izdelavo-in-oddajo-diplomskega-ali-magistrskega-dela_2026.pdf",
    "naslov": "Navodila za izdelavo in oddajo diplomskega ali magistrskega dela_2026",
-   "sha256": "4de37a5e48901938068c6996d3ec217544570cbab085f3d27bbe30e5488b5940",
-   "pravila": {
-    "font": {
-     "vrijednost": [
-      "Times New Roman"
-     ],
-     "citat": "2.3 Izbor črk Primeren črkopis je Times New Roman",
-     "mjesto": "stranica 7",
-     "nejasno": true
-    },
-    "margine": {
-     "vrijednost": {
-      "gore": 2.5,
-      "dolje": 2,
-      "lijevo": 3,
-      "desno": 2
-     },
-     "citat": "Širina robov: levi 3 cm (širši zaradi vezave), desni 2 cm, zgornji 2,5 cm, spodnji od roba papirja do številke strani 2 cm",
-     "mjesto": "stranica 6"
-    }
-   },
-   "sporno": {
-    "velicina": [
-     {
-      "vrijednost": 12,
-      "citat": "Velikost črk besedila naj bo 12",
-      "mjesto": "stranica 7"
-     },
-     {
-      "vrijednost": 11,
-      "citat": "zapišemo ločeno od sobesedila, brez narekovajev, z enojnim odmikom od levega roba, velikost črk je 11",
-      "mjesto": "stranica 14"
-     }
-    ]
-   }
+   "sha256": "aa75475973342e5543823faf577421d685f86c48952ee852ed12464e1a2b40e2",
+   "pravila": {},
+   "sporno": {}
   },
   {
    "id": "si-univerza-v-ljubljani-agrft",
    "naziv": "Spletna stran akademije (Odpre se v novem oknu)",
    "url": "https://www.agrft.uni-lj.si/wp-content/uploads/2025/11/Navodila_za_izdelavo_diplomskega_magistrskega_dela_2.docx",
    "naslov": "Navodila_za_izdelavo_diplomskega_magistrskega_dela_2",
-   "sha256": "154d2c17dc6543f839028b06d067b178202a0550f2f49151f7b67beb8c4d1757",
-   "pravila": {
-    "font": {
-     "vrijednost": [
-      "Times New Roman"
-     ],
-     "citat": "Primeren črkopis je Times New Roman",
-     "mjesto": "odlomak 72",
-     "nejasno": true
-    },
-    "margine": {
-     "vrijednost": {
-      "gore": 2.5,
-      "dolje": 2,
-      "lijevo": 3,
-      "desno": 2
-     },
-     "citat": "Širina robov: levi 3 cm (širši zaradi vezave), desni 2 cm, zgornji 2,5 cm, spodnji od roba papirja do številke strani 2 cm",
-     "mjesto": "odlomak 68"
-    }
-   },
-   "sporno": {
-    "velicina": [
-     {
-      "vrijednost": 12,
-      "citat": "Velikost črk besedila naj bo 12",
-      "mjesto": "odlomak 72"
-     },
-     {
-      "vrijednost": 11,
-      "citat": "zapišemo ločeno od sobesedila, brez narekovajev, z enojnim odmikom od levega roba, velikost črk je 11",
-      "mjesto": "odlomak 138"
-     }
-    ]
-   }
+   "sha256": "5b1bc4f67adf025f98c05cb52aa6056880e478780690153267c61b664da7da78",
+   "pravila": {},
+   "sporno": {}
   },
   {
    "id": "si-univerza-v-ljubljani-agrft",
    "naziv": "Spletna stran akademije (Odpre se v novem oknu)",
    "url": "https://www.agrft.uni-lj.si/wp-content/uploads/2025/06/Navodila_za_izdelavo_diplomskega_magistrskega_dela_2.docx",
    "naslov": "Navodila_za_izdelavo_diplomskega_magistrskega_dela_2",
-   "sha256": "43cbb9ae2548b7e50449d70c0f592a3bad8b2911c39106a1a54cca0cbe643391",
-   "pravila": {
-    "font": {
-     "vrijednost": [
-      "Times New Roman"
-     ],
-     "citat": "Primeren črkopis je Times New Roman",
-     "mjesto": "odlomak 72",
-     "nejasno": true
-    },
-    "margine": {
-     "vrijednost": {
-      "gore": 2.5,
-      "dolje": 2,
-      "lijevo": 3,
-      "desno": 2
-     },
-     "citat": "Širina robov: levi 3 cm (širši zaradi vezave), desni 2 cm, zgornji 2,5 cm, spodnji od roba papirja do številke strani 2 cm",
-     "mjesto": "odlomak 68"
-    }
-   },
-   "sporno": {
-    "velicina": [
-     {
-      "vrijednost": 12,
-      "citat": "Velikost črk besedila naj bo 12",
-      "mjesto": "odlomak 72"
-     },
-     {
-      "vrijednost": 11,
-      "citat": "zapišemo ločeno od sobesedila, brez narekovajev, z enojnim odmikom od levega roba, velikost črk je 11",
-      "mjesto": "odlomak 138"
-     }
-    ]
-   }
+   "sha256": "69d33710be75138a85d6b04add98875dc5043d4ebaaa26ec95f3846d696cddaa",
+   "pravila": {},
+   "sporno": {}
   },
   {
    "id": "si-univerza-v-ljubljani-agrft",
    "naziv": "Spletna stran akademije (Odpre se v novem oknu)",
    "url": "https://www.agrft.uni-lj.si/wp-content/uploads/2025/07/Obrazec_soglasje-mentorja-za-oddajo-dr.-disertacije_HID-3.docx",
    "naslov": "Soglasje študijskega mentorja za oddajo doktorske disertacije (Humanistika in družboslovje)",
-   "sha256": "45e14b43f84ec8a179553433790d2e136e25adc3be141ebd12dd039ca2534c13",
+   "sha256": "053ccd45ab0870dbf224c803ca0e6466426608e17b07cadecb57ee61f6871582",
    "pravila": {},
    "sporno": {}
   },
@@ -2555,7 +3793,7 @@
    "naziv": "Spletna stran akademije (Odpre se v novem oknu)",
    "url": "https://www.agrft.uni-lj.si/wp-content/uploads/2025/07/Obrazec_soglasje-somentorja-za-oddajo-dr.-disertacije_HID-4.docx",
    "naslov": "Soglasje študijskega somentorja za oddajo doktorske disertacije (Humanistika in družboslovje)",
-   "sha256": "531493c72ff38877681a65ec655fa26be89e30933a69e1ff8409038ce06b29ed",
+   "sha256": "e8e0d4cc859fde13ae5e4c09af241f33a99e70e79324515116fd71fb71f3886e",
    "pravila": {},
    "sporno": {}
   },
@@ -2564,7 +3802,7 @@
    "naziv": "Spletna stran akademije (Odpre se v novem oknu)",
    "url": "https://www.agrft.uni-lj.si/wp-content/uploads/2022/02/Pravilnik_doktorskega_studijskega_programa.pdf",
    "naslov": "Pravilnik_doktorskega_studijskega_programa",
-   "sha256": "07c688da8310bd6329fb19663d33c4e3839a70906518786ab388e361502d9a1b",
+   "sha256": "112ac113a6dff0fa2c0fdafffcbbc1e937e5d6e7118e1e4cc59b6d597479672a",
    "pravila": {},
    "sporno": {}
   },
@@ -2573,7 +3811,7 @@
    "naziv": "Spletna stran akademije (Odpre se v novem oknu)",
    "url": "https://www.agrft.uni-lj.si/wp-content/uploads/2022/02/pravilnik_doktorski_hid_agrft_od_20_21.docx",
    "naslov": "pravilnik_doktorski_hid_agrft_od_20_21",
-   "sha256": "34dcc60466aa4b9e1d99a1839d7c4f443cfcf129cd69caaef75caa7fb051be24",
+   "sha256": "298136ba780d7853a6cfdd45cb99bcf9a0e4d5b6bd8ba7357b9dee4d5b28af89",
    "pravila": {},
    "sporno": {}
   },
@@ -2715,6 +3953,15 @@
   {
    "id": "si-univerza-v-ljubljani-aluo",
    "naziv": "Spletna stran akademije (Odpre se v novem oknu)",
+   "url": "https://www.aluo.uni-lj.si/wp-content/uploads/2025/05/6.-konferenca-KzTV-UL-ALUO_Tehnicna-navodila-za-pripravo-znanstvenega-plakata.pdf",
+   "naslov": "6. konferenca KzTV UL ALUO_Tehnična navodila za pripravo znanstvenega plakata",
+   "sha256": "6eef33e489db66efa1b90ff977e8dfc0c2f5619684eb183d9593f974392b4036",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "si-univerza-v-ljubljani-aluo",
+   "naziv": "Spletna stran akademije (Odpre se v novem oknu)",
    "url": "https://www.aluo.uni-lj.si/wp-content/uploads/2026/04/V3_Smernice-za-snovanje-pripravo-in-izvedbo-zakljucne-razstave-Odprta-akademija-v-studijskem-letu-2025_26.pdf",
    "naslov": "V3_Smernice za snovanje, pripravo in izvedbo zaključne razstave Odprta akademija v študijskem letu 2025_26",
    "sha256": "5a8c920e16d15a04e24115e0b899c331a34c4f890a8e08c3cfb71cf414b1209b",
@@ -2728,6 +3975,38 @@
    "naslov": "Navodila Talpas za pedagoge &#8211; Dopolnitev prijave diplomske teme",
    "sha256": "13bd0a5be20262efe2c2b800c31e2ac8810a68d4eeed53075125abc2739b0e0d",
    "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "si-univerza-v-ljubljani-bf",
+   "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
+   "url": "https://www.bf.uni-lj.si/mma/Navodila_za_pripravo_zakljucnih_pisnih_izdelkov_na_BF_2026.pdf/2026022013314333/?m=1771590703",
+   "naslov": "Povezava na dokument Navodili za pripravo zaključnih pisnih izdelkov na Biotehniški fakulteti UL Odpira se v novem oknu",
+   "sha256": "d3331780686c6c57dcf8f318ea276e1f70b08ad78fd71ffc8c9fcbe07ed85aef",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "besedila je v običajnem slogu (normal), črke so črne barve in velikosti 12 pik pisave Times New Roman",
+     "mjesto": "stranica 8"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Pisava samega besedila je v običajnem slogu (normal), črke so črne barve in velikosti 12",
+     "mjesto": "stranica 8"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "v Ljubljani, Biotehniška fakulteta, 2026 2 1.2 OBLIKOVANJE BESEDILA 1.2.1 Strani in robovi Zaključno delo naj ima vse robove enake: približno 25 mm",
+     "mjesto": "stranica 8"
+    }
+   },
    "sporno": {}
   },
   {
@@ -2825,6 +4104,46 @@
    "sporno": {}
   },
   {
+   "id": "si-univerza-v-ljubljani-fa",
+   "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
+   "url": "https://www.fa.uni-lj.si/wp-content/uploads/p_en_01_USU_Navodila-za-diplomsko-delo_dop_2022.pdf",
+   "naslov": "p_en_01_USU_Navodila-za-diplomsko-delo_dop_2022",
+   "sha256": "70b2ec4be7235896bb244636df8e9073015604646e2565eb0275f81b28b6a45b",
+   "pravila": {
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "3.2 Text margins It is recommended that the top margin (above the text) is 30mm, the bottom margin is 30mm, the left margin (inside) is 30mm and the right margin (outside) is 25mm",
+     "mjesto": "stranica 4"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "si-univerza-v-ljubljani-fa",
+   "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
+   "url": "https://www.fa.uni-lj.si/wp-content/uploads/p_en_01_MSU_Navodila-za-magistrsko-delo_dop_2022.pdf",
+   "naslov": "p_en_01_MSU_Navodila-za-magistrsko-delo_dop_2022",
+   "sha256": "60679df1c745c8409d8d12f9d986052660170e88cd863c7d9f94dd9c02825d64",
+   "pravila": {
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "3.2 Text margins It is recommended that the top margin (above the text) is 30mm, the bottom margin is 30mm, the left margin (inside) is 30mm and the right margin (outside) is 25mm",
+     "mjesto": "stranica 4"
+    }
+   },
+   "sporno": {}
+  },
+  {
    "id": "si-univerza-v-ljubljani-fdv",
    "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
    "url": "https://www.fdv.uni-lj.si/docs/default-source/magistrski-studij-2-stopnje/pravilnik-o-preverjanju-podobnosti-vsebine-elektronske-oblike-zakljucnega-dela-in-pogojih-za-zacasno-nedostopnost.pdf?sfvrsn=6",
@@ -2906,6 +4225,22 @@
    }
   },
   {
+   "id": "si-univerza-v-ljubljani-fdv",
+   "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
+   "url": "https://www.fdv.uni-lj.si/docs/default-source/doktorski-studij-3-stopnje/template-for-final-thesis-writing-at-the-3rd-study-cycle-fdv.dot?sfvrsn=0",
+   "naslov": "Template for final thesis writing at the 3rd study cycle FDV Template for final thesis writing at the 3rd study cycle FDV",
+   "sha256": "7a43f6fbb69e0bb4f8c343db38e91889ec09f8fc076bf981816d32e1b666e235",
+   "pravila": {
+    "prored": {
+     "vrijednost": 1,
+     "citat": "Line spacing for the summary is 1",
+     "mjesto": "odlomak 25",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
    "id": "si-univerza-v-ljubljani-fe",
    "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
    "url": "https://fe.uni-lj.si/wp-content/uploads/2026/08/NAVODILO-ZA-ODDAJO-ELEKTRONSKEGA-IZVODA-ZAKLJUCNEGA-DELA_2026.pdf",
@@ -2945,6 +4280,24 @@
    "url": "https://fe.uni-lj.si/wp-content/uploads/2025/02/Navodila-za-doktorski-studij-UL-FE.pdf",
    "naslov": "Navodila za izvajanje doktorskega študija na Fakulteti za elektrotehniko Univerze v Ljubljani",
    "sha256": "7b511a361919c536cc7d14544b65181fe45ef35e96ab00eb14471d81bbb1b09a",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "si-univerza-v-ljubljani-fe",
+   "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
+   "url": "https://fe.uni-lj.si/wp-content/uploads/2025/02/Navodila-za-doktorski-studij-UL-FE.docx",
+   "naslov": "Navodila za doktorski študij UL FE",
+   "sha256": "d4d03606b1177b45d8d2144bfe57e46ddf80c2ccc297646aa32ab304d8853710",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "si-univerza-v-ljubljani-fe",
+   "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
+   "url": "https://fe.uni-lj.si/wp-content/uploads/2024/04/Navodila-za-doktorski-studij-UL-FE.pdf",
+   "naslov": "Navodila za doktorski študij UL FE",
+   "sha256": "86736ad3e95496b73ec1dc839714a8fd0358dc5e84d8be52f08fda0d50e64ef2",
    "pravila": {},
    "sporno": {}
   },
@@ -3209,6 +4562,34 @@
    "naslov": "Pravilnik o zaključnih delih na magistrskih študijskih programih OM",
    "sha256": "0e304285c8a7a2b79c449fa0f45c41e8b614861e5035bf823d7722dd69d6b2d7",
    "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "si-univerza-v-ljubljani-fpp",
+   "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
+   "url": "https://www.fpp.uni-lj.si/mma/-/2024071710091815/?m=1775542029",
+   "naslov": "Navodila za oblikovanje zaključnih del Navodila za oblikovanje zaključnih del",
+   "sha256": "e1eb708980f05721088965fa0eb6460a537168cb5e631d0d0b4d53534d854a20",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "biti napisana z obojestransko poravnavo, velikost črk naj bo 12, pisavi Univerza Sans ali Arial",
+     "mjesto": "stranica 3"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Besedila morajo biti napisana z obojestransko poravnavo, velikost črk naj bo 12",
+     "mjesto": "stranica 3"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "z obojestransko poravnavo, velikost črk naj bo 12, pisavi Univerza Sans ali Arial, razmik med vrsticami pa 1,5",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    }
+   },
    "sporno": {}
   },
   {
@@ -3546,6 +4927,144 @@
    "sporno": {}
   },
   {
+   "id": "si-univerza-v-ljubljani-fs",
+   "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
+   "url": "https://www.fs.uni-lj.si/wp-content/uploads/2024/05/Guidelines-for-the-preparation-and-design-of-final-theses-v2.pdf",
+   "naslov": "Guidelines for the preparation and design of final theses",
+   "sha256": "da164be27484126f4127a46fca130a3e1c902ceba9a0cdf818dd115193fb9c31",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Format of the thesis – hard-cover copy The thesis should be written in Times New Roman",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Format of the thesis – hard-cover copy The thesis should be written in Times New Roman font, 12",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "si-univerza-v-ljubljani-fs",
+   "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
+   "url": "https://www.fs.uni-lj.si/wp-content/uploads/2023/05/Thesis-template-1.docx",
+   "naslov": "Thesis template",
+   "sha256": "4f600654f2bfafa2895220666f9f158ad54f80e4abad1d297bd83d0a0aca7e2e",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "should begin with a capital letter and end without final punctuation, and should be in Times New Roman",
+     "mjesto": "odlomak 242",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 11,
+      "citat": "should begin with a capital letter and end without final punctuation, and should be in Times New Roman upright, size 11",
+      "mjesto": "odlomak 242",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 12,
+      "citat": "top and 12 pt",
+      "mjesto": "odlomak 242",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "si-univerza-v-ljubljani-fs",
+   "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
+   "url": "https://www.fs.uni-lj.si/wp-content/uploads/2026/04/Predloga-zakljucnih-del-na-FS-dvostransko.docx",
+   "naslov": "Faculty templates (double-sided)",
+   "sha256": "d6e7ad81146d69b024cc65889c123b24aa4ee6d052d89d61e99fb358a7b27afe",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "z veliko začetnico in zaključi brez končnega ločila ter naj bo pisan v pokončnem tisku Times New Roman",
+     "mjesto": "odlomak 229"
+    },
+    "prored": {
+     "vrijednost": 2,
+     "citat": "krepkega tiska (Times New Roman, 12 pt), ki naj bo od predhodnega besedila ločen z razmikom 2",
+     "mjesto": "odlomak 163"
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": "še dodatno ločiti posamezne dele besedila, lahko uporabite eno vrstico krepkega tiska (Times New Roman, 12",
+      "mjesto": "odlomak 163"
+     },
+     {
+      "vrijednost": 11,
+      "citat": "z veliko začetnico in zaključi brez končnega ločila ter naj bo pisan v pokončnem tisku Times New Roman, velikost 11",
+      "mjesto": "odlomak 229"
+     }
+    ]
+   }
+  },
+  {
+   "id": "si-univerza-v-ljubljani-fs",
+   "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
+   "url": "https://www.fs.uni-lj.si/wp-content/uploads/2026/04/Navodila-za-izdelavo-in-oblikovni-izgled-zakljucnih-nalog-diplomskih-in-magistrskih-del-1.doc",
+   "naslov": "Guidelines for the preparation and formatting of final, Bachelor’s, and Master’s theses",
+   "sha256": "6eda19fe66b086cc238bbb669bd17e0c5bf0cf545a6ac1e8679d0ad3350bdf44",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Naloga naj bo pisana s pisavo Times New Roman",
+     "mjesto": "odlomak 46"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Naloga naj bo pisana s pisavo Times New Roman, velikosti 12",
+     "mjesto": "odlomak 46"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "si-univerza-v-ljubljani-fsd",
+   "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
+   "url": "https://www.fsd.uni-lj.si/mma/kako_napisemo_diplomsko_ali_magistrsko_delo_marec_2026pdf/2026031914413340/",
+   "naslov": "Kako napišemo diplomsko delo Kako napišemo diplomsko delo",
+   "sha256": "a97773c9c70eec386654236209883b32330903852aee94cc94590eac9633771d",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "si-univerza-v-ljubljani-fsd",
+   "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
+   "url": "https://www.fsd.uni-lj.si/mma/kako_uredimo_studijsko_besedilopdf/2026012614523211/",
+   "naslov": "\"Kako uredimo študijsko besedilo \"Kako uredimo študijsko besedilo",
+   "sha256": "ff94127a6ebd9ef666afb6b03462ff9901f2e58dac0c5f73c5694e90a4d83888",
+   "pravila": {
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Ima pet do deset vrstic in je postavljen z enojnim medvrstičnim razmikom (glavno besedilo ima razmik 1,5",
+     "mjesto": "stranica 11"
+    }
+   },
+   "sporno": {}
+  },
+  {
    "id": "si-univerza-v-ljubljani-mf",
    "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
    "url": "https://www.mf.uni-lj.si/download_file/view/24679/476",
@@ -3862,11 +5381,206 @@
    "sporno": {}
   },
   {
+   "id": "si-univerza-v-ljubljani-pef",
+   "naziv": "Faculty of Education",
+   "url": "https://www.pef.uni-lj.si/studij/kognitivna-znanost/magistrsko-delo/",
+   "naslov": "Magistrsko delo & teme | Pedagoška fakulteta",
+   "sha256": "9eb8df18a9b37be8612201cdf3482c933dc58c80e77fce76f3f52b341c174b63",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Times New Roman"
+     ],
+     "citat": "Magistrsko delo praviloma obsega od 80000 do 200000 znakov brez presledkov, velikost črk Times New Roman ali Arial",
+     "mjesto": "odlomak 119",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Magistrsko delo praviloma obsega od 80000 do 200000 znakov brez presledkov, velikost črk Times New Roman ali Arial 12",
+     "mjesto": "odlomak 119",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "si-univerza-v-ljubljani-pef",
+   "naziv": "Faculty of Education",
+   "url": "https://www.pef.uni-lj.si/wp-content/uploads/2025/10/KZ_Master_thesis_proposal_-_guidelines_for_preparation__CogSci_.pdf",
+   "naslov": "Guidelines for preparing a master thesis proposal",
+   "sha256": "c71b69e974a4ef08197e4d060affbe0641b11e6756cdf1e3a32392f1877e5d47",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Formatting Font: Times New Roman",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Line spacing: 1,5",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": "Formatting Font: Times New Roman, size 12",
+      "mjesto": "stranica 1",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 11,
+      "citat": "references may be size 11",
+      "mjesto": "stranica 1",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
    "id": "si-fakulteta-za-dizajn-sve",
    "naziv": "Fakulteta za Dizajn",
    "url": "https://fd.si/wp-content/uploads/2025/09/Pravilnik-o-zakljucnih-delih-na-FD-spremembe-september-2025.pdf",
    "naslov": "Pravilnik o zaključnih delih na FD, spremembe september 2025",
-   "sha256": "013ab487574dcb2b21ed41e7d2726a5d8d7e2ea7b0fe043182c6750b0b232806",
+   "sha256": "39b58cf02f974142047c108c29632b560fe9854a17211b3c929c1e40db31347c",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "si-fakulteta-za-dizajn-sve",
+   "naziv": "Fakulteta za Dizajn",
+   "url": "https://fd.si/wp-content/uploads/2026/05/NAVODILA-ZA-OBLIKOVANJE-PISNIH-IZDELKOV-sprejeto-25.-9.-2025-.pdf",
+   "naslov": "NAVODILA-ZA-OBLIKOVANJE-PISNIH-IZDELKOV-sprejeto-25.-9.-2025",
+   "sha256": "cbda52daf04a8d031b566e7b90629f5a2b2e466e5fbb8cf7b0054ddabaf9dc12",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "si-solski-center-nova-gorica-sve",
+   "naziv": "Šolski center Nova Gorica",
+   "url": "https://knjiznica.scng.si/wp-content/uploads/sites/16/2026/10/Priloga-B_2026-Tehnicna_navodila_za_dipl_naloge20-1.doc",
+   "naslov": "Tehnična navodila za diplomsko nalogo",
+   "sha256": "dba7cdc73f4a4b3451f2dc766e57cae6ee5a87cd4e6401656c1eb9b6ab3170a7",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Pisava (font) je predpisana: Times New Roman",
+     "mjesto": "odlomak 29"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Razmik med vrsticami: 12 pt",
+     "mjesto": "odlomak 31",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "si-solski-center-nova-gorica-sve",
+   "naziv": "Šolski center Nova Gorica",
+   "url": "https://bts.scng.si/wp-content/uploads/sites/5/2021/05/Navodila-za-zakljucno-nalogo-ZI-a.pdf",
+   "naslov": "Navodila za zaključno nalogo ZI a",
+   "sha256": "37f3922b49fb3bc97f3d3d0a16364b4a9896679bc449620f49b8b9c101dc1fb7",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Times New Roman"
+     ],
+     "citat": "1.2 OSTALA TEHNIČNA NAVODILA Izbor pisave (font): Arial ali Times New Roman",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Velikost pisave (font): 12",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Razmik med vrsticami: 1,5",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "si-solski-center-nova-gorica-sve",
+   "naziv": "Šolski center Nova Gorica",
+   "url": "https://knjiznica.scng.si/wp-content/uploads/sites/16/2026/10/Navodila_za-_seminarskeGZS_2020.pdf",
+   "naslov": "Navodila za seminarsko nalogo GZŠ",
+   "sha256": "b8643169d251b7aade0e3d38d0848bc5fbe0efbe485389e5a6deb9d51e27a273",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "Izbor in velikost pisave: Arial",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Izbor pisave (font): Arial, besedilo naj bo obojestransko poravnano Velikost pisave (font): 11",
+     "mjesto": "stranica 2"
+    },
+    "prored": {
+     "vrijednost": 1.2,
+     "citat": "(font): Arial, besedilo naj bo obojestransko poravnano Velikost pisave (font): 11 pt/pik Razmik med vrsticami: 1,2",
+     "mjesto": "stranica 2"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "si-solski-center-nova-gorica-sve",
+   "naziv": "Šolski center Nova Gorica",
+   "url": "https://bts.scng.si/wp-content/uploads/sites/5/2021/01/Navodila-za-zakljucno-nalogo-ZI.pdf",
+   "naslov": "Navodila za zaključno nalogo ZI",
+   "sha256": "144dc12c3c2b957bc507fd0bd35260c43e8ac216432d4bd07a6ee60c211eb3ae",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Times New Roman"
+     ],
+     "citat": "1.2 OSTALA TEHNIČNA NAVODILA Izbor pisave (font): Arial ali Times New Roman",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Velikost pisave (font): 12",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Razmik med vrsticami: 1,5",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "si-solski-center-velenje-sve",
+   "naziv": "Šolski Center Velenje",
+   "url": "https://www.scv.si/wp-content/uploads/2026/09/Navodila-za-diplomsko-nalogo_maj-17.doc",
+   "naslov": "Navodila za diplomsko nalogo_maj 17",
+   "sha256": "8d35f391ca75f0efa06c31e7fa716ad4486675a24f47d82c5e1ec66833e1c313",
    "pravila": {},
    "sporno": {}
   }

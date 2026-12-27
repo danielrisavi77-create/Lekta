@@ -250,6 +250,38 @@
    "sporno": {}
   },
   {
+   "id": "ba-unsa-fasto",
+   "naziv": "Fakultet sporta i tjelesnog odgoja",
+   "url": "https://fasto.unsa.ba/wp-content/uploads/2014/10/Pravila_izrade_master_rada.pdf",
+   "naslov": "Pravila_izrade_master_rada",
+   "sha256": "851e4ff1bb54c0f31ff8192050fde51f6c5c49b3ebdc5003e8bbf245e401b098",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "tekstTimes New Roman 12 pt.1,5 prored, justify (obostrano poravnanje teksta) IzdvajanjeTimes New Roman",
+     "mjesto": "stranica 2"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "tekstTimes New Roman 12 pt.1,5 prored, justify (obostrano poravnanje teksta) IzdvajanjeTimes New Roman 12",
+     "mjesto": "stranica 2"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 2.5,
+      "desno": 2
+     },
+     "citat": "Dole desno Margine teksta: gornja 2cm; donja 2cm; lijeva 2,5cm",
+     "mjesto": "stranica 2"
+    }
+   },
+   "sporno": {}
+  },
+  {
    "id": "ba-unsa-fsk",
    "naziv": "Fakultet za saobraćaj i komunikacije",
    "url": "https://fsk.unsa.ba/wp/wp-content/uploads/2023/01/OBRAZAC-DS-1-PRIJAVA-TEME-DOKTORSKE-DISERTACIJE.docx",
@@ -561,27 +593,8 @@
    "naziv": "Katolički bogoslovni fakultet",
    "url": "https://kbf.unsa.ba/wp-content/uploads/2026/09/UPUTE-ZA-PISANJE-ZAVRSNOG-RADA.pdf",
    "naslov": "UPUTE-ZA-PISANJE-ZAVRSNOG-RADA",
-   "sha256": "a96009ef1a2426a0e7e21b0ebafd7671be9f96a3c849d634336f8bf53cbc9969",
-   "sken": true,
-   "pravila": {
-    "font": {
-     "vrijednost": [
-      "Times New Roman"
-     ],
-     "citat": "e Rad treba pisati fontom Times New Roman",
-     "mjesto": "stranica 1"
-    },
-    "velicina": {
-     "vrijednost": 12,
-     "citat": "e Rad treba pisati fontom Times New Roman, veličine 12",
-     "mjesto": "stranica 1"
-    },
-    "prored": {
-     "vrijednost": 1.5,
-     "citat": "e Rad treba pisati fontom Times New Roman, veličine 12pt uz prored 1,5",
-     "mjesto": "stranica 1"
-    }
-   },
+   "sha256": "0dd5dd6135ba5bb2cbbfa1216df53a66195e7a34212375f41db99bd7d1fb1814",
+   "pravila": {},
    "sporno": {}
   },
   {
@@ -589,27 +602,8 @@
    "naziv": "Katolički bogoslovni fakultet",
    "url": "https://kbf.unsa.ba/wp-content/uploads/2020/10/Upute-za-pisanje-zavrsnog-rada-1.pdf",
    "naslov": "Upute za pisanje zavrsnog rada",
-   "sha256": "c89128dbbe7e0155493dc600b5b1893431c0711f454837a520f02fdec6f38306",
-   "sken": true,
-   "pravila": {
-    "font": {
-     "vrijednost": [
-      "Times New Roman"
-     ],
-     "citat": "e Rad treba pisati fontom Times New Roman",
-     "mjesto": "stranica 1"
-    },
-    "velicina": {
-     "vrijednost": 12,
-     "citat": "e Rad treba pisati fontom Times New Roman, veličine 12",
-     "mjesto": "stranica 1"
-    },
-    "prored": {
-     "vrijednost": 1.5,
-     "citat": "e Rad treba pisati fontom Times New Roman, veličine 12pt uz prored 1,5",
-     "mjesto": "stranica 1"
-    }
-   },
+   "sha256": "4cf2d31ddd2b40e09017199d22f914551507046593d841b87fcdeb68771ce6fc",
+   "pravila": {},
    "sporno": {}
   },
   {
@@ -617,7 +611,7 @@
    "naziv": "Katolički bogoslovni fakultet",
    "url": "https://kbf.unsa.ba/wp-content/uploads/2020/10/Obrazac-9-IZJAVA-O-AUTENTICNOSTI-ZAVRSNOG-RADA-1.pdf",
    "naslov": "Obrazac 9 &#8211; IZJAVA O AUTENTICNOSTI ZAVRSNOG RADA",
-   "sha256": "33b61dff86226aab54ed388e5e75bf3f6c987d57eda76fbe2e37a4e663a6365a",
+   "sha256": "d055b8afcc12a6e176deaba0646f7f56b3605862441dfa8064ac4c43dd59f008",
    "pravila": {},
    "sporno": {}
   },
@@ -626,7 +620,7 @@
    "naziv": "Katolički bogoslovni fakultet",
    "url": "https://kbf.unsa.ba/wp-content/uploads/2020/10/Obrazac-8-IZJAVA-O-POHRANI-ZAVRSNOG-RADA-U-KNJIZNICI-KBF-A-U-SARAJEVU-TE-OBJAVI-NA-INTERNET-STRANICI-FAKULTETA-I-OBJAVI-U-REPOZITORIJU-ZAVRSNIH-RADOVA-UNIVERZITETA-U-SARAJEVU-1.pdf",
    "naslov": "Obrazac 8 &#8211; IZJAVA O POHRANI ZAVRSNOG RADA U KNJIZNICI KBF-A U SARAJEVU TE OBJAVI NA INTERNET STRANICI FAKULTETA I OBJAVI U REPOZITORIJU ZAVRSNIH RADOVA U",
-   "sha256": "1888c08c1c25b1e8ed43dc152a395aabfb362e3022c20fd3e05090a8a261a90d",
+   "sha256": "1b4064c05726409ca171af285021ce5b0d29e23e20e66592463957dbdf31d9ef",
    "pravila": {},
    "sporno": {}
   },
@@ -635,7 +629,7 @@
    "naziv": "Katolički bogoslovni fakultet",
    "url": "https://kbf.unsa.ba/wp-content/uploads/2020/10/Obrazac-2-PRIJAVA-ZA-PRISTUP-ZAVRSNOM-ISPITU.pdf",
    "naslov": "preuzmi PDF",
-   "sha256": "4f4a73dfd3e256a9e09304ec06adfb8f4717ae88bd93ff3d316ee9b1b45a76e7",
+   "sha256": "87de53510c9ff315ec77473c11b327e3567d3654b42419b389604d194617e841",
    "pravila": {},
    "sporno": {}
   },
@@ -644,7 +638,7 @@
    "naziv": "Katolički bogoslovni fakultet",
    "url": "https://kbf.unsa.ba/wp-content/uploads/2020/10/Obrazac-5-PRIJAVA-ZA-PONOVNI-PRISTUP-ZAVRSNOM-ISPITU.pdf",
    "naslov": "preuzmi PDF",
-   "sha256": "f24fa76f182ed6b525dbbb4092efa14c66e32449d0660762cacc7725f0108f06",
+   "sha256": "98fa942309395f9c9c9cf5a99fce0b5834cfe968517c53624313743b7a19cc52",
    "pravila": {},
    "sporno": {}
   },
@@ -653,7 +647,7 @@
    "naziv": "Katolički bogoslovni fakultet",
    "url": "https://kbf.unsa.ba/wp-content/uploads/2020/11/Obrazac-1.docx",
    "naslov": "– preuzmi WORD",
-   "sha256": "5cd122ce1341e3a4154a4459c7f3d10da64eb8f540e4cc6d9a4fdfbf4a73120a",
+   "sha256": "b9cd5e67fd1ed726d4f2e608aa1dbd7459cd6f08b049bd81037ae6a762ad8f04",
    "pravila": {},
    "sporno": {}
   },
@@ -662,7 +656,7 @@
    "naziv": "Katolički bogoslovni fakultet",
    "url": "https://kbf.unsa.ba/wp-content/uploads/2020/11/Obrazac-2.docx",
    "naslov": "– preuzmi WORD",
-   "sha256": "e59a70462b497d4b212c86052bc584d8a0ae2344d25c0344e7245dd3b1a519c7",
+   "sha256": "5718873f588285bf711be4c55d594e9b8a872754ef257bc2e1d0d7f8b9f84a94",
    "pravila": {},
    "sporno": {}
   },
@@ -671,7 +665,7 @@
    "naziv": "Katolički bogoslovni fakultet",
    "url": "https://kbf.unsa.ba/wp-content/uploads/2020/11/Obrazac-3.docx",
    "naslov": "– preuzmi WORD",
-   "sha256": "9d919c66e8ab89fb6de5d8ef038c535d7df17a0d19606e802fa41c0cd9ffffb1",
+   "sha256": "889c9993996e66b2f86710aba386b51eb1e29cb3fb8bbbf2483b0603ad5bb205",
    "pravila": {},
    "sporno": {}
   },
@@ -1330,6 +1324,90 @@
    "sporno": {}
   },
   {
+   "id": "ba-sum-aptf",
+   "naziv": "Agronomski i prehrambeno-tehnološki fakultet",
+   "url": "https://aptf.sum.ba/images/preuzimanje/zavrsni/Obr_BS_1_naputak_za_zavrni_rad.doc",
+   "naslov": "Naputak za završni rad",
+   "sha256": "8b5861631dd87ff69488b80f70e6a8e5cb7e9b12251fb8366e4fb4b29c3747ca",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Za unos teksta koristi se font Times New Roman",
+     "mjesto": "odlomak 37"
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": "Za unos teksta koristi se font Times New Roman, veličine 12",
+      "mjesto": "odlomak 37"
+     },
+     {
+      "vrijednost": 10,
+      "citat": "- tekst temeljne dokumentacijske kartice: 10 pt",
+      "mjesto": "odlomak 41"
+     }
+    ],
+    "prored": [
+     {
+      "vrijednost": 1.15,
+      "citat": "Za unos teksta koristi se font Times New Roman, veličine 12 pt, s obostranim poravnanjem, proreda 1,15",
+      "mjesto": "odlomak 37"
+     },
+     {
+      "vrijednost": 1,
+      "citat": "- tekst temeljne dokumentacijske kartice: 10 pt, jednostruki prored",
+      "mjesto": "odlomak 41"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ba-sum-aptf",
+   "naziv": "Agronomski i prehrambeno-tehnološki fakultet",
+   "url": "https://aptf.sum.ba/images/preuzimanje/diplomski/Obr_MSc_1_naputak_za_diplomski_rad.doc",
+   "naslov": "Naputak za diplomski rad",
+   "sha256": "d4b5b9ee31ba55b70df220ca5fd2acd370ae3a7d3a15960550578789c0962dbb",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Za unos teksta koristi se font Times New Roman",
+     "mjesto": "odlomak 58"
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": "Za unos teksta koristi se font Times New Roman, veličine 12",
+      "mjesto": "odlomak 58"
+     },
+     {
+      "vrijednost": 10,
+      "citat": "- tekst temeljne dokumentacijske kartice: 10 pt",
+      "mjesto": "odlomak 61"
+     }
+    ],
+    "prored": [
+     {
+      "vrijednost": 1.5,
+      "citat": "Za unos teksta koristi se font Times New Roman, veličine 12 pt, s obostranim poravnanjem, proreda 1,5",
+      "mjesto": "odlomak 58"
+     },
+     {
+      "vrijednost": 1,
+      "citat": "- tekst temeljne dokumentacijske kartice: 10 pt, jednostruki prored",
+      "mjesto": "odlomak 61"
+     }
+    ]
+   }
+  },
+  {
    "id": "ba-sum-ef",
    "naziv": "Ekonomski fakultet",
    "url": "https://ef.sum.ba/sites/default/files/pravilnici-upute/Pravilnik%20o%20diplomskom%20radu.pdf",
@@ -1602,6 +1680,136 @@
    "sporno": {}
   },
   {
+   "id": "ba-sum-ff",
+   "naziv": "Filozofski fakultet",
+   "url": "https://arhiva.ff.sum.ba/sites/default/files/slike-staticke-stranice/Upute%20za%20izradu%20Zavrsnog%20rada%2C%20Studij%20psihologije.pdf",
+   "naslov": "Upute za izradu Završnog rada",
+   "sha256": "5dd993192a4c518427bd2a17d09785bcee22a3c2f387ef3f2762852048070aa6",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "rad mora udovoljiti sljedećim zahtjevima: a) Rad mora biti izraĊen na raĉunalu: - slovima Times New Roman",
+     "mjesto": "stranica 2"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "a) Rad mora biti izraĊen na raĉunalu: - slovima Times New Roman C, veliĉina fonta 12 - gornja i lijeva margina 3,5cm, donja i desna margina 2,5 cm",
+     "mjesto": "stranica 2"
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": "rad mora udovoljiti sljedećim zahtjevima: a) Rad mora biti izraĊen na raĉunalu: - slovima Times New Roman C, veliĉina fonta 12",
+      "mjesto": "stranica 2"
+     },
+     {
+      "vrijednost": 11,
+      "citat": "Veliĉina slova teksta je 11",
+      "mjesto": "stranica 9"
+     }
+    ],
+    "prored": [
+     {
+      "vrijednost": 1.5,
+      "citat": "C, veliĉina fonta 12 - gornja i lijeva margina 3,5cm, donja i desna margina 2,5 cm - prored 1,5",
+      "mjesto": "stranica 2",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 1,
+      "citat": "pismo (font) veliĉine 10, prored jednostruk",
+      "mjesto": "stranica 18",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "ba-sum-ff",
+   "naziv": "Filozofski fakultet",
+   "url": "https://arhiva.ff.sum.ba/sites/default/files/slike-staticke-stranice/Upute%20za%20izradu%20Diplomskog%20rada%2C%20Studij%20psihologije.pdf",
+   "naslov": "Upute za izradu Diplomskog rada",
+   "sha256": "e48cc4f47307f9c884a629eb476cc09ac7c00e80b01371b4c4f6df693050a53c",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "rad mora udovoljiti sljedećim zahtjevima: a) Rad mora biti izraĊen na raĉunalu: - slovima Times New Roman",
+     "mjesto": "stranica 3"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "a) Rad mora biti izraĊen na raĉunalu: - slovima Times New Roman C, veliĉina fonta 12 - gornja i lijeva margina 3,5cm, donja i desna margina 2,5 cm",
+     "mjesto": "stranica 3"
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": "rad mora udovoljiti sljedećim zahtjevima: a) Rad mora biti izraĊen na raĉunalu: - slovima Times New Roman C, veliĉina fonta 12",
+      "mjesto": "stranica 3"
+     },
+     {
+      "vrijednost": 11,
+      "citat": "Veliĉina slova teksta je 11",
+      "mjesto": "stranica 9"
+     }
+    ],
+    "prored": [
+     {
+      "vrijednost": 1.5,
+      "citat": "C, veliĉina fonta 12 - gornja i lijeva margina 3,5cm, donja i desna margina 2,5 cm - prored 1,5",
+      "mjesto": "stranica 3",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 1,
+      "citat": "pismo (font) veliĉine 10, prored jednostruk",
+      "mjesto": "stranica 17",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "ba-sum-ff",
+   "naziv": "Filozofski fakultet",
+   "url": "https://arhiva.ff.sum.ba/sites/default/files/dokumenti-obrasci/Upute%20za%20izradu%20i%20oblikovanje%20doktorske%20disertacije.pdf",
+   "naslov": "Upute za izradu i oblikovanje doktorske disertacije",
+   "sha256": "8b89646179bf9c0adaf860b065df9fb4888aa895b437adf75f591e321455c8bd",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Tekst se piše fontom Times New Roman",
+     "mjesto": "stranica 1"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Tekst se piše fontom Times New Roman s 12",
+     "mjesto": "stranica 1"
+    }
+   },
+   "sporno": {}
+  },
+  {
    "id": "ba-sum-fgag",
    "naziv": "Fakultet građevinarstva, arhitekture i geodezije",
    "url": "https://fgag.sum.ba/Nastava/ZR/ZR-01_Pravilnik.pdf",
@@ -1790,6 +1998,46 @@
    "sha256": "92c908c93115de65dca751d1b0c50b71ae467d47a9c1ed586832431619866665",
    "sken": true,
    "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-sum-fzs",
+   "naziv": "Fakultet zdravstvenih studija",
+   "url": "https://fzs.sum.ba/wp-content/uploads/2023/04/Upute-za-oblikovanje-doktorske-disertacije.pdf",
+   "naslov": "Upute za oblikovanje doktorske disertacije",
+   "sha256": "439a5df24444d95ea6d35d8a4c7eb3677d2af7cdcde66576390f667d04c3a446",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Za ispis treba koristiti font (tip pisma) - Times New Roman",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Za ispis treba koristiti font (tip pisma) - Times New Roman s 12",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "slobodnim rubnicima od 3,5 cm za lijevi, 2,5 cm desni, gornji i donji rub stranice te u proredu 1,5",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Margine trebaju biti: sve osim uvezne 2,5 cm",
+     "mjesto": "stranica 4"
+    }
+   },
    "sporno": {}
   },
   {
@@ -2032,7 +2280,7 @@
    "naziv": "Filozofski fakultet",
    "url": "https://ff.unibl.org/wp-content/uploads/2026/01/pravilnik-o-prijavi-i-izradi-master-rada.pdf",
    "naslov": "ПРАВИЛНИК о пријави, изради и одбрани завршног (мастер) рада на другом циклусу студија на Филозофском факултету Универзитета у Бањој Луци",
-   "sha256": "92750d8890c2e320cdb60753302603d779f4c94f9ecc4651c82a3fd53ea956c5",
+   "sha256": "54d3b5bed104573fc97f568c449cfe4d833a1a39bf28e83a64e772c28012a0f3",
    "pravila": {},
    "sporno": {}
   },
@@ -2146,6 +2394,37 @@
    "sha256": "1a1b5924cf2344f47676bd840fd21d73e104f78279191de05ef74ef9ef261d25",
    "sken": true,
    "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "ba-unibl-mf",
+   "naziv": "Mašinski fakultet",
+   "url": "https://mf.unibl.org/wp-content/uploads/documents/Dokumenti/Uputstvo%20za%20pisanje%20zavrsnog%20rada%20MF%202018.docx",
+   "naslov": "Упутство за писање завршног рада МФ 2018",
+   "sha256": "bd9b8d11a5deb30eb6551fadfa0ade91be06f2d9bdcc626a53c475b3a1321df2",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Cambria",
+      "Times New Roman"
+     ],
+     "citat": "Одабрати величину слова 12 и проред 1.2 (максимално 1.25), препоручује се фонт Times New Roman или Cambria",
+     "mjesto": "odlomak 85",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "курзив, лијево поравнање, растојање 12 pt",
+     "mjesto": "odlomak 111",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.2,
+     "citat": "Одабрати величину слова 12 и проред 1.2",
+     "mjesto": "odlomak 85",
+     "nejasno": true
+    }
+   },
    "sporno": {}
   },
   {
@@ -3525,6 +3804,36 @@
    "sporno": {}
   },
   {
+   "id": "ba-unmo-fit",
+   "naziv": "Fakultet informacijskih tehnologija",
+   "url": "https://fit.ba/content/f6fe1f8a-fb3e-4252-90ee-351fbccd1568",
+   "naslov": "Pravila studiranja",
+   "sha256": "1bcd4d3c31bdc83b74f4209add1e09c9fbcfda62545e17838e76e8d0b4cf8651",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": " Odabrati font Times New Roman",
+     "mjesto": "stranica 15",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": " Odabrati font Times New Roman, veličinu slova 12",
+     "mjesto": "stranica 15",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": " Odabrati font Times New Roman, veličinu slova 12 pts i prored 1.5",
+     "mjesto": "stranica 15",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
    "id": "ba-unvi-sve",
    "naziv": "Sveučilište/Univerzitet \"Vitez\"",
    "url": "https://unvi.edu.ba/pravila/Uputstva_2025_2026/Uputstvo_za_izradu_seminarskog_rada.pdf",
@@ -4018,6 +4327,33 @@
    "sporno": {}
   },
   {
+   "id": "ba-ubn-sve",
+   "naziv": "Univerzitet Bijeljina",
+   "url": "https://akademski-pregled.ubn.rs.ba/index.php/ap/libraryFiles/downloadPublic/1",
+   "naslov": "Uputstvo za tehničku pripremu rada Uputstvo i šablon za tehničku pripremu rada",
+   "sha256": "ca8378959a220802daa36c08c4fd4b87d3833954d3de5f60898ead458d42d41d",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Prilikom pisanja rada treba koristiti slova Times New Roman",
+     "mjesto": "odlomak 28"
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Tokom pisanja apstrakta treba koristiti slova Times New Roman, veličina fonta (font size) 11",
+     "mjesto": "odlomak 19"
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "Veličina fonta (font size) 11, ravnanje teksta Justify, a tekst pisati bez proreda (Line Spasing Single",
+     "mjesto": "odlomak 29"
+    }
+   },
+   "sporno": {}
+  },
+  {
    "id": "ba-ups-sve",
    "naziv": "Univerzitet za poslovne studije",
    "url": "https://univerzitetps.com/wp-content/uploads/2026/01/Pravilnik-o-nacinu-i-postupku-pripreme-i-odbrane-zavrsnog-rada-na-prvom-ciklusu-akademskih-studija.pdf",
@@ -4075,6 +4411,508 @@
      },
      "citat": "Lijeva margina treba iznositi 3 cm (radi uvezivanja), a ostale tri margine po 2,5 cm",
      "mjesto": "stranica 15"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-ius-sve",
+   "naziv": "International University of Sarajevo",
+   "url": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/phd_thesis_template_psy_2025.docx",
+   "naslov": "PHD Thesis Template PSY 2025",
+   "sha256": "76145bf6169b532655e6bcd8f879e29f5ee4a9d927ff6759e1dc473667319d0b",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The thesis should be formatted with Times New Roman",
+     "mjesto": "odlomak 101",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Line spacing should be 1.5",
+     "mjesto": "odlomak 101",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 3,
+      "lijevo": 4,
+      "desno": 2.5
+     },
+     "citat": "Margins should be set to 4 cm on the left, 3 cm at the bottom, and 2.5 cm at the top and right",
+     "mjesto": "odlomak 101"
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": "The thesis should be formatted with Times New Roman font, using 12",
+      "mjesto": "odlomak 101"
+     },
+     {
+      "vrijednost": 10,
+      "citat": "thesis should be formatted with Times New Roman font, using 12pt for the main text and 10pt",
+      "mjesto": "odlomak 101"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ba-ius-sve",
+   "naziv": "International University of Sarajevo",
+   "url": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/phd_thesis_template_cse_2025.docx",
+   "naslov": "PHD Thesis Template CSE 2025",
+   "sha256": "d93c5ee8793fa97fae530b903c0de746621b8ce81a16a16086ae2f3862fe89be",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The thesis should be formatted with Times New Roman",
+     "mjesto": "odlomak 102",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Line spacing should be 1.5",
+     "mjesto": "odlomak 102",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 3,
+      "lijevo": 4,
+      "desno": 2.5
+     },
+     "citat": "Margins should be set to 4 cm on the left, 3 cm at the bottom, and 2.5 cm at the top and right",
+     "mjesto": "odlomak 102"
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": "The thesis should be formatted with Times New Roman font, using 12",
+      "mjesto": "odlomak 102"
+     },
+     {
+      "vrijednost": 10,
+      "citat": "thesis should be formatted with Times New Roman font, using 12pt for the main text and 10pt",
+      "mjesto": "odlomak 102"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ba-ius-sve",
+   "naziv": "International University of Sarajevo",
+   "url": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/msc_project_and_thesis_template_se_2025.docx",
+   "naslov": "MSc Project and Thesis Template SE 2025",
+   "sha256": "e740e686e69bb82eda9213cbbd716ec40fcf6f02fde4c1095e3a7d3d6def87d8",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The thesis should be formatted with Times New Roman",
+     "mjesto": "odlomak 90",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Line spacing should be 1.5",
+     "mjesto": "odlomak 90",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 3,
+      "lijevo": 4,
+      "desno": 2.5
+     },
+     "citat": "Margins should be set to 4 cm on the left, 3 cm at the bottom, and 2.5 cm at the top and right",
+     "mjesto": "odlomak 90"
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": "The thesis should be formatted with Times New Roman font, using 12",
+      "mjesto": "odlomak 90"
+     },
+     {
+      "vrijednost": 10,
+      "citat": "thesis should be formatted with Times New Roman font, using 12pt for the main text and 10pt",
+      "mjesto": "odlomak 90"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ba-ius-sve",
+   "naziv": "International University of Sarajevo",
+   "url": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/msc_project_and_thesis_template_cse_2025.docx",
+   "naslov": "MSc Project and Thesis Template CSE 2025",
+   "sha256": "15ab31219a6d443bbd9a1a2f85f93ceac4962140a5f9c60dd4f3f85cdad5953c",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The thesis should be formatted with Times New Roman",
+     "mjesto": "odlomak 90",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Line spacing should be 1.5",
+     "mjesto": "odlomak 90",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 3,
+      "lijevo": 4,
+      "desno": 2.5
+     },
+     "citat": "Margins should be set to 4 cm on the left, 3 cm at the bottom, and 2.5 cm at the top and right",
+     "mjesto": "odlomak 90"
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": "The thesis should be formatted with Times New Roman font, using 12",
+      "mjesto": "odlomak 90"
+     },
+     {
+      "vrijednost": 10,
+      "citat": "thesis should be formatted with Times New Roman font, using 12pt for the main text and 10pt",
+      "mjesto": "odlomak 90"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ba-ius-sve",
+   "naziv": "International University of Sarajevo",
+   "url": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/me_phd_thesis_template_2025_17032025.docx",
+   "naslov": "ME_PHD Thesis Template 2025_17032025",
+   "sha256": "e38dca05d3a00dcf8dd19867b4ea488dba33416a354db423d9175684f0c8265e",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The thesis should be formatted with Times New Roman",
+     "mjesto": "odlomak 105",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Line spacing should be 1.5",
+     "mjesto": "odlomak 105",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 3,
+      "lijevo": 4,
+      "desno": 2.5
+     },
+     "citat": "Margins should be set to 4 cm on the left, 3 cm at the bottom, and 2.5 cm at the top and right",
+     "mjesto": "odlomak 105"
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": "The thesis should be formatted with Times New Roman font, using 12",
+      "mjesto": "odlomak 105"
+     },
+     {
+      "vrijednost": 10,
+      "citat": "thesis should be formatted with Times New Roman font, using 12pt for the main text and 10pt",
+      "mjesto": "odlomak 105"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ba-ius-sve",
+   "naziv": "International University of Sarajevo",
+   "url": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/me_msc_project_and_thesis_template_2025.docx",
+   "naslov": "ME_MSc Project and Thesis Template 2025",
+   "sha256": "4e8d6cfb4e6dec9252bc04130c5e6428c5f51d9b3eaba0ce8fa44dfb470ef773",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The thesis should be formatted with Times New Roman",
+     "mjesto": "odlomak 93",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Line spacing should be 1.5",
+     "mjesto": "odlomak 93",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 3,
+      "lijevo": 4,
+      "desno": 2.5
+     },
+     "citat": "Margins should be set to 4 cm on the left, 3 cm at the bottom, and 2.5 cm at the top and right",
+     "mjesto": "odlomak 93"
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": "The thesis should be formatted with Times New Roman font, using 12",
+      "mjesto": "odlomak 93"
+     },
+     {
+      "vrijednost": 10,
+      "citat": "thesis should be formatted with Times New Roman font, using 12pt for the main text and 10pt",
+      "mjesto": "odlomak 93"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ba-ius-sve",
+   "naziv": "International University of Sarajevo",
+   "url": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/ma_project_and_thesis_template_psy_2025.docx",
+   "naslov": "MA Project and Thesis Template PSY 2025",
+   "sha256": "99d2d38e991051ac1cfd1c3dc19695a4c4f8c4a6f242ee0d63d1be97b6d8f243",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The thesis/project should be formatted with Times New Roman",
+     "mjesto": "odlomak 89",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Line spacing should be 1.5",
+     "mjesto": "odlomak 89",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 3,
+      "lijevo": 4,
+      "desno": 2.5
+     },
+     "citat": "Margins should be set to 4 cm on the left, 3 cm at the bottom, and 2.5 cm at the top and right",
+     "mjesto": "odlomak 89"
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": "The thesis/project should be formatted with Times New Roman font, using 12",
+      "mjesto": "odlomak 89"
+     },
+     {
+      "vrijednost": 10,
+      "citat": "should be formatted with Times New Roman font, using 12pt for the main text and 10pt",
+      "mjesto": "odlomak 89"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ba-ius-sve",
+   "naziv": "International University of Sarajevo",
+   "url": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/gbe_phd_dissertation_template_2025.docx",
+   "naslov": "GBE PhD Dissertation Template 2025",
+   "sha256": "84051d15af386f67c5f6ab0ba6dd1a8f7d9abba323c248cb41b19d948df72b12",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The dissertation should be formatted with Times New Roman",
+     "mjesto": "odlomak 109",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Line spacing should be 1.5",
+     "mjesto": "odlomak 109",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 3,
+      "lijevo": 4,
+      "desno": 2.5
+     },
+     "citat": "Margins should be set to 4 cm on the left, 3 cm at the bottom, and 2.5 cm at the top and right",
+     "mjesto": "odlomak 109"
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": "The dissertation should be formatted with Times New Roman font, using 12",
+      "mjesto": "odlomak 109"
+     },
+     {
+      "vrijednost": 10,
+      "citat": "should be formatted with Times New Roman font, using 12pt for the main text and 10pt",
+      "mjesto": "odlomak 109"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ba-ius-sve",
+   "naziv": "International University of Sarajevo",
+   "url": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/gbe_msc_project_and_thesis_template_2025.docx",
+   "naslov": "GBE MSc Project and Thesis Template 2025",
+   "sha256": "50afe6899d7fb13cab9978dd304fadfd276c997440f37e085ef2c08085e42171",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The thesis should be formatted with Times New Roman",
+     "mjesto": "odlomak 97",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Line spacing should be 1.5",
+     "mjesto": "odlomak 97",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 3,
+      "lijevo": 4,
+      "desno": 2.5
+     },
+     "citat": "Margins should be set to 4 cm on the left, 3 cm at the bottom, and 2.5 cm at the top and right",
+     "mjesto": "odlomak 97"
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": "The thesis should be formatted with Times New Roman font, using 12",
+      "mjesto": "odlomak 97"
+     },
+     {
+      "vrijednost": 10,
+      "citat": "thesis should be formatted with Times New Roman font, using 12pt for the main text and 10pt",
+      "mjesto": "odlomak 97"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ba-ius-sve",
+   "naziv": "International University of Sarajevo",
+   "url": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/elit_ma_thesis_template.docx",
+   "naslov": "ELIT MA Thesis Template",
+   "sha256": "0a45b71eb6be7748efadbb4e8e75bef8231f4d41477a8794b61b9f74b99ef458",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The thesis should be written in Times New Roman",
+     "mjesto": "odlomak 80",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Line spacing should be 1.5",
+     "mjesto": "odlomak 80",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 3,
+      "lijevo": 4,
+      "desno": 2.5
+     },
+     "citat": "Margins should be set to 4 cm on the left, 3 cm at the bottom, and 2.5 cm at the top and right",
+     "mjesto": "odlomak 80"
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": "The thesis should be written in Times New Roman font, using 12",
+      "mjesto": "odlomak 80"
+     },
+     {
+      "vrijednost": 10,
+      "citat": "The thesis should be written in Times New Roman font, using 12pt for the main text and 10pt",
+      "mjesto": "odlomak 80"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ba-ius-sve",
+   "naziv": "International University of Sarajevo",
+   "url": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/eee_phd_thesis_template_manual.docx",
+   "naslov": "EEE_PhD Thesis__Template_Manual",
+   "sha256": "670e2a9ee3b0f2817d83e3ea6facdfde6782e1042f95fdc690f69e9aef995706",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The page number should be \"vii,\" written in 12pt",
+     "mjesto": "odlomak 91",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-ius-sve",
+   "naziv": "International University of Sarajevo",
+   "url": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/eee_master_thesis_template_manual.docx",
+   "naslov": "EEE_Master Thesis__Template_Manual",
+   "sha256": "e9bd7793d6aeb952b562bfb0e833d4b6ed93c5cf20eaed732f3dd1ec32bf805a",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The page number should be \"vii,\" written in 12pt",
+     "mjesto": "odlomak 79",
+     "nejasno": true
     }
    },
    "sporno": {}
@@ -4148,6 +4986,40 @@
    "sporno": {}
   },
   {
+   "id": "ba-internacionalni-univerzitet-u-sarajevu-med",
+   "naziv": "Fakulteti i programi",
+   "url": "https://med.ius.edu.ba/sites/default/files/docs/4.-fba-comprehensive-manual-for-projects-theses-and-dissertations.pdf",
+   "naslov": "1 - Comprehensive Manual for Projects, Thesis, and Dissertation",
+   "sha256": "001777697fbb5da6443240144a43e7a20b4dc141e190c874da052b1f92a1faae",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "top and right: 2.5 cm (1 inch) Font: Times New Roman",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "25 LIST OF FIGURES 2.5 cm 2.5 cm4 cm 2*12 pts",
+     "mjesto": "stranica 25",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 3,
+      "lijevo": 4,
+      "desno": 2.5
+     },
+     "citat": "or British - either is acceptable, but must be used consistently) Paper size: A4 Margins: Left: 4 cm (1.6 inches); bottom: 3 cm (1.2 inches); top and right: 2.5 cm",
+     "mjesto": "stranica 8"
+    }
+   },
+   "sporno": {}
+  },
+  {
    "id": "ba-internacionalni-univerzitet-u-sarajevu-vacd",
    "naziv": "Fakulteti i programi",
    "url": "https://vacd.ius.edu.ba/sites/default/files/docs/fass-thesis-dissertation-manual-2023.pdf",
@@ -4177,6 +5049,43 @@
      },
      "citat": "THESIS/DISSERTATION MANUAL MARGINS The margins must be set as follows: • LEFT 4 cm • TOP 2.5 cm • RIGHT 2.5 cm • BOTTOM 3.0 cm",
      "mjesto": "stranica 5"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ba-ipi-sve",
+   "naziv": "IPI Akademija",
+   "url": "https://ipi-akademija.ba/file/pravilnik-zavrsni-rad-precisceni-tekst/24",
+   "naslov": "Pravilnik o završnom radu i završnom ispitu Preuzmi datoteku PRAVILNIK ZAVRSNI RAD (prečišćeni tekst)",
+   "sha256": "060d122534ea6b5fe1836164fd14d41bb479ec235aeaa9e149cc6f9b02a9de7c",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Završni rad se piše u Microsoft Word-u koristeći slova Times New Roman",
+     "mjesto": "stranica 3"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Završni rad se piše u Microsoft Word-u koristeći slova Times New Roman veličine 12",
+     "mjesto": "stranica 3"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Završni rad se piše u Microsoft Word-u koristeći slova Times New Roman veličine 12 s proredom 1,5",
+     "mjesto": "stranica 3"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "Lijeva margina iznosi 3 cm, a sve ostale 2,5 cm",
+     "mjesto": "stranica 3"
     }
    },
    "sporno": {}
@@ -4347,7 +5256,7 @@
    "naziv": "Fakultet zdravstvenih i biomedicinskih nauka",
    "url": "https://fzn.privrednaakademija.edu.ba/wp-content/uploads/2025/06/INSTRUCTIONS-FOR-CREATING-A-DOCTORAL-DISSERTATION.pdf",
    "naslov": "Guidelines and Resources for Writing a Doctoral Dissertation - Fakultet zdravstvenih i biomedicinskih nauka",
-   "sha256": "56f6f5d6fb450804becbba44e6215a6ee589e7307854b4f1ca6098fe83e9b619",
+   "sha256": "9fb77606469a147557d2c0a0ea74893d2590ea6621ec0535d546384af8065489",
    "pravila": {},
    "sporno": {}
   },
@@ -4356,7 +5265,7 @@
    "naziv": "Fakultet zdravstvenih i biomedicinskih nauka",
    "url": "https://fzn.privrednaakademija.edu.ba/wp-content/uploads/2025/04/Uputstvo-za-izradu-zavrsnog-magistarskog-rada.doc",
    "naslov": "Uputstva i resursi za pisanje magistarskog rada - Fakultet zdravstvenih i biomedicinskih nauka",
-   "sha256": "bee322e9130b949e4d37923165a6234bfd58f3843772d529efca7fd0425398a5",
+   "sha256": "536cd22eb19e94568d8888c56617b4e1046ae7fa5332efc41182dde7e569e2da",
    "pravila": {},
    "sporno": {}
   },
@@ -4365,7 +5274,7 @@
    "naziv": "Fakultet zdravstvenih i biomedicinskih nauka",
    "url": "https://fzn.privrednaakademija.edu.ba/wp-content/uploads/2025/04/Instructions-for-creation-final-masters-work.pdf",
    "naslov": "Instructions and resources for preparing a master’s thesis - Fakultet zdravstvenih i biomedicinskih nauka",
-   "sha256": "109d6768812bad11761e282630d668ad0abfab2129109541eab84c48c5e22503",
+   "sha256": "6a43c6ec3fbf8f387f01dbee73d8939b02723b17d509aec223cafdd0e0ff0447",
    "pravila": {},
    "sporno": {}
   },
@@ -4374,7 +5283,7 @@
    "naziv": "Fakultet zdravstvenih i biomedicinskih nauka",
    "url": "https://fzn.privrednaakademija.edu.ba/wp-content/uploads/2025/04/Instructions-for-writing-a-thesis.pdf",
    "naslov": "Guidelines and resources for preparing a thesis - Fakultet zdravstvenih i biomedicinskih nauka",
-   "sha256": "c4d93400a3d029f6b8117f3cee3a4461633af4c2c0e6f9ceadc918456b00dcba",
+   "sha256": "45480c822624c081e4b668ad8f1d503b9ec17ec53adec140ecd659fb0d74a41b",
    "pravila": {},
    "sporno": {}
   },
@@ -4383,7 +5292,7 @@
    "naziv": "Fakultet zdravstvenih i biomedicinskih nauka",
    "url": "https://fzn.privrednaakademija.edu.ba/wp-content/uploads/2025/02/Uputstvo-za-izradu-seminarskog-rada.pdf",
    "naslov": "Uputstvo i resursi za izradu seminarskog rada - Fakultet zdravstvenih i biomedicinskih nauka",
-   "sha256": "48310b7aa5ad74d258498c546c90bc9acce4e9e313af3ae6bd89bc7778c91a37",
+   "sha256": "1beeef89b3f745fbd01c69a087dcd402a8669fee1f7320ced6aca1e9da0552f8",
    "pravila": {},
    "sporno": {}
   },
@@ -4392,7 +5301,7 @@
    "naziv": "Fakultet zdravstvenih i biomedicinskih nauka",
    "url": "https://fzn.privrednaakademija.edu.ba/wp-content/uploads/2023/11/Uputstvo-za-izradu-seminarskog-rada-.pdf",
    "naslov": "Uputstvo i resuri za izradu seminarskog rada - Fakultet zdravstvenih i biomedicinskih nauka",
-   "sha256": "cc3f4b68cebed67cb5f4039c9071a0171c19df668bca126c6229ca8e2f7f77db",
+   "sha256": "c4f135568a10e7471cee2d65003d1a3fc904ecc917219d492a6d8ec42b407452",
    "pravila": {},
    "sporno": {}
   },
@@ -4401,7 +5310,7 @@
    "naziv": "Fakultet zdravstvenih i biomedicinskih nauka",
    "url": "https://fzn.privrednaakademija.edu.ba/wp-content/uploads/2025/04/Regulations-on-the-form-and-method-of-archiving-the-masters.pdf",
    "naslov": "Instructions and resources for preparing a master’s thesis - Fakultet zdravstvenih i biomedicinskih nauka",
-   "sha256": "7f98ff1f06baa7d897448d250409bcfef856d79ba4b310bccf038be834cc2f51",
+   "sha256": "1ec3db25fc3340ae33bf0ab49eb51fb0a575a9e0f0dca85da6ea932760004a55",
    "pravila": {},
    "sporno": {}
   },
@@ -4410,7 +5319,7 @@
    "naziv": "Fakultet pedagoških nauka i umjetnosti",
    "url": "https://pef.privrednaakademija.edu.ba/wp-content/uploads/2024/05/pravilnik_o_formi_i_nacinu_arhiviranja_diplomskih_radova_i_doktorske_disertacije-1.pdf",
    "naslov": "pravilnik_o_formi_i_nacinu_arhiviranja_diplomskih_radova_i_doktorske_disertacije 1",
-   "sha256": "8ea1d471ca91fdb4ca0605dbdefdc2f0cf0d89c00f53dd5c69c597d9e2332a56",
+   "sha256": "7f1bc9d8e9eca8d723143368ff480ebd876df36a4c9d51c9f6bdc23a3197f2c0",
    "pravila": {},
    "sporno": {}
   },
@@ -4419,7 +5328,7 @@
    "naziv": "Fakultet pedagoških nauka i umjetnosti",
    "url": "https://pef.privrednaakademija.edu.ba/wp-content/uploads/2024/05/pravilnik_o_formi_sadrzaju_i_nacinu_arhiviranja_master_radova.pdf",
    "naslov": "pravilnik_o_formi_sadrzaju_i_nacinu_arhiviranja_master_radova",
-   "sha256": "a113808bb9b191cb16cf2cc54ad5a47801195d0803215afe6e48575fd931ff4f",
+   "sha256": "0d9d83db855edf1576191c92a42965cede9ddccbd41037ea3105b784e40d9200",
    "pravila": {},
    "sporno": {}
   },
@@ -4428,7 +5337,7 @@
    "naziv": "Fakultet pedagoških nauka i umjetnosti",
    "url": "https://pef.privrednaakademija.edu.ba/wp-content/uploads/2024/05/pravilnik_o_formi_sadrzaju_i_nacinu_arhiviranja_diplomski-radova1.pdf",
    "naslov": "pravilnik_o_formi_sadrzaju_i_nacinu_arhiviranja_diplomski radova1",
-   "sha256": "18bb3b38aa639ff777a7c600dc3bd90eedea28f099997236be805715002742f5",
+   "sha256": "49f18fb171c5f587bfb807081ac82c7cd92ac4845227085be274ba7cd7a7a924",
    "pravila": {},
    "sporno": {}
   },
@@ -4437,7 +5346,7 @@
    "naziv": "Fakultet pedagoških nauka i umjetnosti",
    "url": "https://pef.privrednaakademija.edu.ba/wp-content/uploads/2024/05/Uputstvo-za-pisanje-pristupnog-rada.pdf",
    "naslov": "Uputstvo za pisanje pristupnog rada",
-   "sha256": "c86198f38e287b2812fb5d40e3eba7980c24899522da49131922961c8ca7a92f",
+   "sha256": "ab95ac7f5ab5855061fd09396dbf8a58b1f89a698c53b57d4bbe930bd9db7080",
    "pravila": {},
    "sporno": {}
   },
@@ -4446,7 +5355,7 @@
    "naziv": "Fakultet pedagoških nauka i umjetnosti",
    "url": "https://pef.privrednaakademija.edu.ba/wp-content/uploads/2024/05/obrazac_zadatka_master_rada_2016.pdf",
    "naslov": "obrazac_zadatka_master_rada_2016",
-   "sha256": "6b1493faaa01c54900c6c9e7c86507ec08ec1edb5e43a4d8e177c0a178751cac",
+   "sha256": "bc87a1d0c2740238fbc050c2bfe281412f26d20b4036edc036f4844e5c2a9653",
    "pravila": {},
    "sporno": {}
   },

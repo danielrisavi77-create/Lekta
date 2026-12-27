@@ -19,7 +19,7 @@ import { documentFormat } from '../../scripts/source-watch/read.mjs';
 import { createReader } from '../../scripts/source-watch/reader.mjs';
 import { fileMightNamePerson } from '../../scripts/source-watch/text.mjs';
 import { createPreglednik } from './preglednik.mjs';
-import { KNJIZNICA, UPITI, jePravilo, oRadu, sastaviPojmove, svedi, vrijednost } from './pojmovi.mjs';
+import { KNJIZNICA, UPITI, jePravilo, oRadu, sastaviPojmove, svedi, uzorakRijeci, vrijednost } from './pojmovi.mjs';
 
 const MAPA = dirname(fileURLToPath(import.meta.url));
 const STRANICA = 24;
@@ -41,7 +41,10 @@ const OBLIK = {
   citiranje: /\bapa\b|harvard|vancouver|chicago|\bmla\b|ieee|fusnot|citir/,
   opseg: /(?:stranic|strana|strani|kartic|rijeci|reci|pages|words)\w*/,
 };
-export const oblikovanje = (tekst) => { const t = svedi(tekst); return Object.keys(OBLIK).filter((k) => OBLIK[k].test(t)); };
+/** Rijeci za jezike izvan `OBLIK` dolaze iz zajednickog popisa; `margina` je ondje sto su ovdje `margine`. */
+const ZAJEDNICKI = JSON.parse(readFileSync(join(MAPA, '../../scripts/svijet-crawler/oblik.json'), 'utf8'));
+const DOPUNA = Object.fromEntries([['font', 'font'], ['prored', 'prored'], ['margine', 'margina']].map(([k, z]) => [k, uzorakRijeci(ZAJEDNICKI[z])]));
+export const oblikovanje = (tekst) => { const t = svedi(tekst); return Object.keys(OBLIK).filter((k) => OBLIK[k].test(t) || DOPUNA[k]?.test(t)); };
 /** Ista datoteka na vise adresa (godisnje mape, http i https) jedan je dokument; ostaje prva, najvaznija. */
 export const bezPonavljanja = (dokumenti) => dokumenti.filter((d, i) => !d.sha256 || dokumenti.findIndex((x) => x.sha256 === d.sha256) === i);
 /** Pravilo oblikovanja je tek ono sto odreduje izgled stranice; sam opseg ili spomen citata nije dovoljan. */
@@ -79,6 +82,18 @@ async function izKarte(origin, fetcher) {
 
 /** Stranica bez ijedne poveznice, a sa skriptama, slaze se tek u pregledniku. */
 const okvir = (html) => /<i?frame\b[^>]*\bsrc=["']?([^"'\s>]+)/i.exec(html)?.[1] ?? /http-equiv=["']?refresh["']?[^>]*url=["']?([^"'\s>]+)/i.exec(html)?.[1] ?? null;
+
+/** Dohvati i procitaj jednog kandidata: sto propisuje, otisak i zapreka. */
+export async function procitajDokument({ url, naslov }, { fetcher, reader }) {
+  const got = await fetcher.get(url);
+  if (got.kind !== 'dohvaceno') return { url, naslov, format: null, oblik: [], godine: [], sha256: null, zapreka: got.reason ?? got.kind };
+  const { value: doc, reason } = await reader.read({ input: got });
+  return {
+    url, naslov, format: documentFormat(got.url, got.contentType, got.bytes), oblik: doc ? oblikovanje(doc.text) : [],
+    godine: [...new Set(mentionedYears(`${naslov} ${decoded(url)}`))].sort(), sha256: sha256(got.bytes),
+    ...(doc?.scanned && { sken: true }), ...(!doc && { zapreka: reason }),
+  };
+}
 
 export async function pretraziSastavnicu(sastavnica, jezici, { fetcher, reader, preglednik = null }) {
   const pojmovi = sastaviPojmove(jezici);
@@ -171,14 +186,7 @@ export async function pretraziSastavnicu(sastavnica, jezici, { fetcher, reader, 
     }
   }
   for (const k of [...kandidati.values()].sort((a, b) => b.ocjena - a.ocjena).slice(0, DOKUMENATA)) {
-    const got = await fetcher.get(k.url);
-    if (got.kind !== 'dohvaceno') { nalaz.dokumenti.push({ url: k.url, naslov: k.naslov, format: null, oblik: [], godine: [], sha256: null, zapreka: got.reason ?? got.kind }); continue; }
-    const { value: doc, reason } = await reader.read({ input: got });
-    nalaz.dokumenti.push({
-      url: k.url, naslov: k.naslov, format: documentFormat(got.url, got.contentType, got.bytes), oblik: doc ? oblikovanje(doc.text) : [],
-      godine: [...new Set(mentionedYears(`${k.naslov} ${decoded(k.url)}`))].sort(), sha256: sha256(got.bytes),
-      ...(doc?.scanned && { sken: true }), ...(!doc && { zapreka: reason }),
-    });
+    nalaz.dokumenti.push(await procitajDokument(k, { fetcher, reader }));
   }
   nalaz.dokumenti = bezPonavljanja(nalaz.dokumenti);
   if (izostavljeno.size) nalaz.izostavljeno = izostavljeno.size;
@@ -191,7 +199,7 @@ export function zadrziPoznato(staro, novo) {
   return { ...novo, dokumenti: [...novo.dokumenti, ...(staro?.dokumenti ?? []).filter((d) => !ima(d))] };
 }
 
-const stanje = (n) => (n.dokumenti.some((d) => imaPravila(d.oblik)) ? 'pravila' : n.dokumenti.some((d) => d.sken) ? 'sken' : n.dokumenti.length ? 'dokument bez pravila oblikovanja' : n.zapreka ? 'nedostupno' : 'ništa');
+export const stanje = (n) => (n.dokumenti.some((d) => imaPravila(d.oblik)) ? 'pravila' : n.dokumenti.some((d) => d.sken) ? 'sken' : n.dokumenti.length ? 'dokument bez pravila oblikovanja' : n.zapreka ? 'nedostupno' : 'ništa');
 
 async function main() {
   const [kod, ...rest] = process.argv.slice(2);
