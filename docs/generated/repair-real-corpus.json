@@ -1548,12 +1548,12 @@
       "expectationProvenance": "derived",
       "outcome": "pass",
       "before": {
-        "checkCount": 20,
+        "checkCount": 21,
         "passCount": 5,
         "score": 52
       },
       "after": {
-        "checkCount": 20,
+        "checkCount": 21,
         "passCount": 11,
         "score": 91
       },

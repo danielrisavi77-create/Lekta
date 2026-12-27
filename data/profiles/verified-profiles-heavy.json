@@ -14992,7 +14992,8 @@
         }
       },
       "quoteLocatorRequired": true,
-      "accessDate": false
+      "accessDate": false,
+      "pageMin": 30
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (EFFECTUS veleučilište), čitano izravno.",
@@ -15135,7 +15136,8 @@
         }
       },
       "quoteLocatorRequired": true,
-      "accessDate": false
+      "accessDate": false,
+      "pageMin": 45
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (EFFECTUS veleučilište), čitano izravno.",
