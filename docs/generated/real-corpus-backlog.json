@@ -1,7 +1,7 @@
 {
   "generatedFrom": "docs/generated/faculty-matrix.json",
-  "totalProfiles": 2194,
-  "profilesWithoutSample": 2189,
+  "totalProfiles": 2195,
+  "profilesWithoutSample": 2190,
   "entries": [
     {
       "profileId": "adu-snimanje-diplomski",
@@ -2765,6 +2765,12 @@
     },
     {
       "profileId": "alu-novi-mediji-diplomski",
+      "unitId": "alu",
+      "facultyLabel": "Akademija likovnih umjetnosti",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "alu-zavrsni",
       "unitId": "alu",
       "facultyLabel": "Akademija likovnih umjetnosti",
       "offeredOptionCount": 0

@@ -2,7 +2,7 @@
 
 > Profili bez ijednog stvarnog DOCX uzorka za real-corpus testiranje, rangirani silazno po broju ponudjenih repair opcija (offeredOptionCount) - gdje bi sljedeci stvarni uzorak najvise vrijedio. Izvor: docs/generated/faculty-matrix.json (`npm run repair-faculty-matrix`).
 
-Ukupno profila bez uzorka: **2189/2194**.
+Ukupno profila bez uzorka: **2190/2195**.
 
 ## Akademija dramske umjetnosti (adu)
 
@@ -34,6 +34,7 @@ Ukupno profila bez uzorka: **2189/2194**.
 - **alu-grafika-diplomski** — 0 ponudjenih opcija
 - **alu-nastavnicki-diplomski** — 0 ponudjenih opcija
 - **alu-novi-mediji-diplomski** — 0 ponudjenih opcija
+- **alu-zavrsni** — 0 ponudjenih opcija
 
 ## Akademija primijenjenih umjetnosti u Rijeci (apuri)
 

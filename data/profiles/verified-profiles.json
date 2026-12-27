@@ -160772,5 +160772,118 @@
     ],
     "ruleAuthority": "official-sources-only",
     "fieldValidation": null
+  },
+  {
+    "id": "alu-zavrsni",
+    "unitId": "alu",
+    "programs": [
+      "Prijediplomski studiji Akademije likovnih umjetnosti"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Akademija likovnih umjetnosti, završni rad",
+    "verifiedAt": "2026-12-27",
+    "documentDate": "2026-07-03",
+    "rules": {
+      "checkFont": false,
+      "checkSize": false,
+      "checkSpacing": false,
+      "checkMargins": false,
+      "checkJustify": false,
+      "charMin": 3000,
+      "charMax": 35000,
+      "keywordLanguages": "hr+en",
+      "requireBilingualAbstracts": true,
+      "requiredSections": [
+        {
+          "key": "naslovnica",
+          "label": "naslovnica",
+          "terms": [
+            "naslovnica",
+            "naslovna stranica"
+          ]
+        },
+        {
+          "key": "izjava",
+          "label": "izjava o akademskoj čestitosti",
+          "terms": [
+            "izjava o akademskoj čestitosti"
+          ]
+        },
+        {
+          "key": "sadrzaj",
+          "label": "sadržaj",
+          "terms": [
+            "sadržaj"
+          ]
+        },
+        {
+          "key": "sazetak",
+          "label": "sažetak",
+          "terms": [
+            "sažetak",
+            "abstract"
+          ]
+        },
+        {
+          "key": "uvod",
+          "label": "uvod",
+          "terms": [
+            "uvod"
+          ]
+        },
+        {
+          "key": "zakljucak",
+          "label": "zaključak",
+          "terms": [
+            "zaključak"
+          ]
+        },
+        {
+          "key": "literatura",
+          "label": "popis literature",
+          "terms": [
+            "literatura",
+            "popis literature"
+          ]
+        },
+        {
+          "key": "zivotopis",
+          "label": "životopis autora",
+          "terms": [
+            "životopis",
+            "životopis autora"
+          ]
+        }
+      ]
+    },
+    "facts": [],
+    "note": "Vrijedi za studije Slikarstvo, Grafika, Kiparstvo, Likovna kultura, Animirani film i Novi mediji. Oblikovanje (Times New Roman 12, prored 1,5, margine 2,5 cm, A4, obostrano poravnanje) Pravilnik samo preporučuje. Ta preporuka stoji iza odredbi za Nove medije i ne kaže vrijedi li za sve studije. Animirani film i Novi mediji imaju i dodatne obvezne dijelove u posebnim odredbama.",
+    "sources": [
+      {
+        "title": "Pravilnik o završnom radu (Akademija likovnih umjetnosti Sveučilišta u Zagrebu, 2026)",
+        "url": "https://www.alu.unizg.hr/akademija/dokumenti/541/pravilnik_o_zavrsnom_radu_2026.pdf"
+      }
+    ],
+    "sourceHierarchy": [
+      "Pravilnik o završnom radu (Akademija likovnih umjetnosti Sveučilišta u Zagrebu, 2026)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "Opseg pisanog dijela",
+      "Obvezni dijelovi rada",
+      "Sažetak i ključne riječi na hrvatskom i engleskom"
+    ],
+    "advisoryScope": [
+      "Vrsta slova",
+      "Veličina slova",
+      "Prored",
+      "Margine",
+      "Format papira",
+      "Obostrano poravnanje",
+      "Broj ključnih riječi"
+    ]
   }
 ]

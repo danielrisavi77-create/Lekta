@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "rules": 10376,
-  "units": 6721,
+  "rules": 10386,
+  "units": 6731,
   "proposals": [
     {
       "sourceId": "adu-montaza-diplomski",
@@ -2541,6 +2541,376 @@
         "count": 1,
         "sources": [
           "mechanical"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "alu-pravilnik-zavrsni-2026",
+      "checkId": "char-count",
+      "sourcePage": "Clanak 3(5), str. 2",
+      "value": {
+        "min": 3000,
+        "max": 35000
+      },
+      "quote": "Pisani dio završnoga rada može imati najmanje 3000 do maksimalno 35000 znakova (što uključuje i razmake)",
+      "ruleCount": 1,
+      "profileIds": [
+        "alu-zavrsni"
+      ],
+      "ruleIds": [
+        "alu-zavrsni--char-count"
+      ],
+      "proposedModality": "permission",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "permission"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "ublazavanje u citatu (permission): pripisivanje osi je citanje, ne uzorak"
+      ]
+    },
+    {
+      "sourceId": "alu-pravilnik-zavrsni-2026",
+      "checkId": "font",
+      "sourcePage": "Prilog, str. 8",
+      "value": [
+        "Times New Roman"
+      ],
+      "quote": "Rad treba pisati fontom Times New Roman, veličine 12 pt, uz prored 1,5.",
+      "ruleCount": 1,
+      "profileIds": [
+        "alu-zavrsni"
+      ],
+      "ruleIds": [
+        "alu-zavrsni--font"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "directive"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "alu-pravilnik-zavrsni-2026",
+      "checkId": "font-size",
+      "sourcePage": "Prilog, str. 8",
+      "value": [
+        12
+      ],
+      "quote": "Rad treba pisati fontom Times New Roman, veličine 12 pt, uz prored 1,5.",
+      "ruleCount": 1,
+      "profileIds": [
+        "alu-zavrsni"
+      ],
+      "ruleIds": [
+        "alu-zavrsni--font-size"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "directive"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "alu-pravilnik-zavrsni-2026",
+      "checkId": "justify",
+      "sourcePage": "Prilog, str. 8",
+      "value": true,
+      "quote": "Rad treba pisati s obostranim poravnanjem (justify).",
+      "ruleCount": 1,
+      "profileIds": [
+        "alu-zavrsni"
+      ],
+      "ruleIds": [
+        "alu-zavrsni--justify"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "directive"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "alu-pravilnik-zavrsni-2026",
+      "checkId": "keyword-languages",
+      "sourcePage": "Clanak 5(4), str. 4",
+      "value": "hr+en",
+      "quote": "Sažetak i ključne riječi na hrvatskom i engleskom jeziku",
+      "ruleCount": 1,
+      "profileIds": [
+        "alu-zavrsni"
+      ],
+      "ruleIds": [
+        "alu-zavrsni--keyword-languages"
+      ],
+      "proposedModality": null,
+      "proposedScope": "whole",
+      "modalityMarks": [],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata"
+      ]
+    },
+    {
+      "sourceId": "alu-pravilnik-zavrsni-2026",
+      "checkId": "keywords",
+      "sourcePage": "Clanak 5(3), str. 4",
+      "value": {
+        "min": 3,
+        "max": 6
+      },
+      "quote": "oko tri do šest ključnih riječi",
+      "ruleCount": 1,
+      "profileIds": [
+        "alu-zavrsni"
+      ],
+      "ruleIds": [
+        "alu-zavrsni--keywords"
+      ],
+      "proposedModality": null,
+      "proposedScope": "whole",
+      "modalityMarks": [],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata"
+      ]
+    },
+    {
+      "sourceId": "alu-pravilnik-zavrsni-2026",
+      "checkId": "line-spacing",
+      "sourcePage": "Prilog, str. 8",
+      "value": 1.5,
+      "quote": "Rad treba pisati fontom Times New Roman, veličine 12 pt, uz prored 1,5.",
+      "ruleCount": 1,
+      "profileIds": [
+        "alu-zavrsni"
+      ],
+      "ruleIds": [
+        "alu-zavrsni--line-spacing"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "directive"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "alu-pravilnik-zavrsni-2026",
+      "checkId": "margins",
+      "sourcePage": "Prilog, str. 8",
+      "value": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "quote": "trebaju biti 2,5 cm sa svake strane.",
+      "ruleCount": 1,
+      "profileIds": [
+        "alu-zavrsni"
+      ],
+      "ruleIds": [
+        "alu-zavrsni--margins"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "directive"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "alu-pravilnik-zavrsni-2026",
+      "checkId": "paper-size",
+      "sourcePage": "Prilog, str. 8",
+      "value": [
+        "A4"
+      ],
+      "quote": "Format rada je A4 (210 x 297 mm).",
+      "ruleCount": 1,
+      "profileIds": [
+        "alu-zavrsni"
+      ],
+      "ruleIds": [
+        "alu-zavrsni--paper-size"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "alu-pravilnik-zavrsni-2026",
+      "checkId": "required-sections",
+      "sourcePage": "Clanak 5(4), str. 4",
+      "value": [
+        {
+          "key": "naslovnica",
+          "label": "naslovnica",
+          "terms": [
+            "naslovnica",
+            "naslovna stranica"
+          ]
+        },
+        {
+          "key": "izjava",
+          "label": "izjava o akademskoj čestitosti",
+          "terms": [
+            "izjava o akademskoj čestitosti"
+          ]
+        },
+        {
+          "key": "sadrzaj",
+          "label": "sadržaj",
+          "terms": [
+            "sadržaj"
+          ]
+        },
+        {
+          "key": "sazetak",
+          "label": "sažetak",
+          "terms": [
+            "sažetak",
+            "abstract"
+          ]
+        },
+        {
+          "key": "uvod",
+          "label": "uvod",
+          "terms": [
+            "uvod"
+          ]
+        },
+        {
+          "key": "zakljucak",
+          "label": "zaključak",
+          "terms": [
+            "zaključak"
+          ]
+        },
+        {
+          "key": "literatura",
+          "label": "popis literature",
+          "terms": [
+            "literatura",
+            "popis literature"
+          ]
+        },
+        {
+          "key": "zivotopis",
+          "label": "životopis autora",
+          "terms": [
+            "životopis",
+            "životopis autora"
+          ]
+        }
+      ],
+      "quote": "Pisani dio završnoga rada mora sadržavati:",
+      "ruleCount": 1,
+      "profileIds": [
+        "alu-zavrsni"
+      ],
+      "ruleIds": [
+        "alu-zavrsni--required-sections"
+      ],
+      "proposedModality": "obligation",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "obligation"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
         ]
       },
       "resolved": true,

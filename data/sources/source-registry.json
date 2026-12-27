@@ -31126,5 +31126,24 @@
       "type": "html",
       "hash": "86cfb0aa24e2dea9b7be89d2cf71bf92a450ffb01cf5dc720e18ad3a5b1f2cc3"
     }
+  },
+  {
+    "id": "alu-pravilnik-zavrsni-2026",
+    "kind": "regulation",
+    "title": "Pravilnik o završnom radu (Akademija likovnih umjetnosti Sveučilišta u Zagrebu, 2026)",
+    "url": "https://www.alu.unizg.hr/akademija/dokumenti/541/pravilnik_o_zavrsnom_radu_2026.pdf",
+    "publisher": "Akademija likovnih umjetnosti Sveucilista u Zagrebu",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/alu/alu-pravilnik-zavrsni-2026.txt",
+    "snapshotHash": "63c492fad38a6529851d36a5f944b9fb3a4ebeec00404aca8da538fdd5ba980f",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "note": "Vrijedi za svih sest prijediplomskih studija od ak. god. 2025./2026. Sken s losim tekstnim slojem: prijepis je OCR, a brojke i popis dijelova agent je neovisno procitao sa slike stranica 2, 4 i 8. Upute za oblikovanje u Prilogu naslovljene su PREPORUKA. Ime potpisnika je izostavljeno.",
+    "original": {
+      "type": "pdf",
+      "hash": "4c0dcdb6d502ed44d7e0521de32c0266783967c93e697f4a30441db6b28c0f74",
+      "scannedPages": true,
+      "ocr": true
+    }
   }
 ]

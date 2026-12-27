@@ -1,0 +1,265 @@
+{
+  "faculty": "alu",
+  "institution": "unizg",
+  "catalogPrograms": [
+    "Prijediplomski studiji Akademije likovnih umjetnosti"
+  ],
+  "sources": [
+    {
+      "id": "alu-pravilnik-zavrsni-2026",
+      "kind": "regulation",
+      "title": "Pravilnik o završnom radu (Akademija likovnih umjetnosti Sveučilišta u Zagrebu, 2026)",
+      "url": "https://www.alu.unizg.hr/akademija/dokumenti/541/pravilnik_o_zavrsnom_radu_2026.pdf",
+      "publisher": "Akademija likovnih umjetnosti Sveucilista u Zagrebu",
+      "fetchedAt": "2026-12-27",
+      "snapshotPath": "data/sources/alu/alu-pravilnik-zavrsni-2026.txt",
+      "snapshotHash": "63c492fad38a6529851d36a5f944b9fb3a4ebeec00404aca8da538fdd5ba980f",
+      "validityClass": "stable",
+      "lastChecked": "2026-12-27",
+      "note": "Vrijedi za svih sest prijediplomskih studija od ak. god. 2025./2026. Sken s losim tekstnim slojem: prijepis je OCR, a brojke i popis dijelova agent je neovisno procitao sa slike stranica 2, 4 i 8. Upute za oblikovanje u Prilogu naslovljene su PREPORUKA. Ime potpisnika je izostavljeno.",
+      "original": {
+        "type": "pdf",
+        "hash": "4c0dcdb6d502ed44d7e0521de32c0266783967c93e697f4a30441db6b28c0f74",
+        "scannedPages": true,
+        "ocr": true
+      }
+    }
+  ],
+  "profiles": [
+    {
+      "id": "alu-zavrsni",
+      "unitId": "alu",
+      "programs": [
+        "Prijediplomski studiji Akademije likovnih umjetnosti"
+      ],
+      "workTypes": [
+        "final"
+      ],
+      "status": "partial",
+      "profileLabel": "Akademija likovnih umjetnosti, završni rad",
+      "verifiedAt": "2026-12-27",
+      "documentDate": "2026-07-03",
+      "rules": {
+        "checkFont": false,
+        "checkSize": false,
+        "checkSpacing": false,
+        "checkMargins": false,
+        "checkJustify": false,
+        "charMin": 3000,
+        "charMax": 35000,
+        "keywordLanguages": "hr+en",
+        "requireBilingualAbstracts": true,
+        "requiredSections": [
+          {
+            "key": "naslovnica",
+            "label": "naslovnica",
+            "terms": [
+              "naslovnica",
+              "naslovna stranica"
+            ]
+          },
+          {
+            "key": "izjava",
+            "label": "izjava o akademskoj čestitosti",
+            "terms": [
+              "izjava o akademskoj čestitosti"
+            ]
+          },
+          {
+            "key": "sadrzaj",
+            "label": "sadržaj",
+            "terms": [
+              "sadržaj"
+            ]
+          },
+          {
+            "key": "sazetak",
+            "label": "sažetak",
+            "terms": [
+              "sažetak",
+              "abstract"
+            ]
+          },
+          {
+            "key": "uvod",
+            "label": "uvod",
+            "terms": [
+              "uvod"
+            ]
+          },
+          {
+            "key": "zakljucak",
+            "label": "zaključak",
+            "terms": [
+              "zaključak"
+            ]
+          },
+          {
+            "key": "literatura",
+            "label": "popis literature",
+            "terms": [
+              "literatura",
+              "popis literature"
+            ]
+          },
+          {
+            "key": "zivotopis",
+            "label": "životopis autora",
+            "terms": [
+              "životopis",
+              "životopis autora"
+            ]
+          }
+        ]
+      },
+      "facts": [],
+      "note": "Vrijedi za studije Slikarstvo, Grafika, Kiparstvo, Likovna kultura, Animirani film i Novi mediji. Oblikovanje (Times New Roman 12, prored 1,5, margine 2,5 cm, A4, obostrano poravnanje) Pravilnik samo preporučuje. Ta preporuka stoji iza odredbi za Nove medije i ne kaže vrijedi li za sve studije. Animirani film i Novi mediji imaju i dodatne obvezne dijelove u posebnim odredbama.",
+      "sources": [
+        {
+          "title": "Pravilnik o završnom radu (Akademija likovnih umjetnosti Sveučilišta u Zagrebu, 2026)",
+          "url": "https://www.alu.unizg.hr/akademija/dokumenti/541/pravilnik_o_zavrsnom_radu_2026.pdf"
+        }
+      ],
+      "sourceHierarchy": [
+        "Pravilnik o završnom radu (Akademija likovnih umjetnosti Sveučilišta u Zagrebu, 2026)"
+      ],
+      "ruleAuthority": "official-program-guidelines",
+      "normativeScope": [
+        "Opseg pisanog dijela",
+        "Obvezni dijelovi rada",
+        "Sažetak i ključne riječi na hrvatskom i engleskom"
+      ],
+      "advisoryScope": [
+        "Vrsta slova",
+        "Veličina slova",
+        "Prored",
+        "Margine",
+        "Format papira",
+        "Obostrano poravnanje",
+        "Broj ključnih riječi"
+      ]
+    }
+  ],
+  "ledger": [
+    {
+      "id": "led-alu-zavrsni--char-count-agent-2026-12-27",
+      "ruleId": "alu-zavrsni--char-count",
+      "profileId": "alu-zavrsni",
+      "action": "verified",
+      "actor": "agent (nalog vlasnika 2026-12-27)",
+      "timestamp": "2026-12-27",
+      "sourceId": "alu-pravilnik-zavrsni-2026",
+      "sourcePage": "Clanak 3(5), str. 2",
+      "quote": "Pisani dio završnoga rada može imati najmanje 3000 do maksimalno 35000 znakova (što uključuje i razmake)",
+      "note": "Nalog vlasnika 2026-12-27: citat stoji u snimci, a agent ga je neovisno procitao sa slike stranice."
+    },
+    {
+      "id": "led-alu-zavrsni--required-sections-agent-2026-12-27",
+      "ruleId": "alu-zavrsni--required-sections",
+      "profileId": "alu-zavrsni",
+      "action": "verified",
+      "actor": "agent (nalog vlasnika 2026-12-27)",
+      "timestamp": "2026-12-27",
+      "sourceId": "alu-pravilnik-zavrsni-2026",
+      "sourcePage": "Clanak 5(4), str. 4",
+      "quote": "Pisani dio završnoga rada mora sadržavati:",
+      "note": "Nalog vlasnika 2026-12-27: citat stoji u snimci, a agent ga je neovisno procitao sa slike stranice."
+    },
+    {
+      "id": "led-alu-zavrsni--keyword-languages-agent-2026-12-27",
+      "ruleId": "alu-zavrsni--keyword-languages",
+      "profileId": "alu-zavrsni",
+      "action": "verified",
+      "actor": "agent (nalog vlasnika 2026-12-27)",
+      "timestamp": "2026-12-27",
+      "sourceId": "alu-pravilnik-zavrsni-2026",
+      "sourcePage": "Clanak 5(4), str. 4",
+      "quote": "Sažetak i ključne riječi na hrvatskom i engleskom jeziku",
+      "note": "Nalog vlasnika 2026-12-27: citat stoji u snimci, a agent ga je neovisno procitao sa slike stranice."
+    },
+    {
+      "id": "led-alu-zavrsni--keywords-agent-2026-12-27",
+      "ruleId": "alu-zavrsni--keywords",
+      "profileId": "alu-zavrsni",
+      "action": "verified",
+      "actor": "agent (nalog vlasnika 2026-12-27)",
+      "timestamp": "2026-12-27",
+      "sourceId": "alu-pravilnik-zavrsni-2026",
+      "sourcePage": "Clanak 5(3), str. 4",
+      "quote": "oko tri do šest ključnih riječi",
+      "note": "Nalog vlasnika 2026-12-27: citat stoji u snimci, a agent ga je neovisno procitao sa slike stranice."
+    },
+    {
+      "id": "led-alu-zavrsni--font-agent-2026-12-27",
+      "ruleId": "alu-zavrsni--font",
+      "profileId": "alu-zavrsni",
+      "action": "verified",
+      "actor": "agent (nalog vlasnika 2026-12-27)",
+      "timestamp": "2026-12-27",
+      "sourceId": "alu-pravilnik-zavrsni-2026",
+      "sourcePage": "Prilog, str. 8",
+      "quote": "Rad treba pisati fontom Times New Roman, veličine 12 pt, uz prored 1,5.",
+      "note": "Nalog vlasnika 2026-12-27: citat stoji u snimci, a agent ga je neovisno procitao sa slike stranice."
+    },
+    {
+      "id": "led-alu-zavrsni--font-size-agent-2026-12-27",
+      "ruleId": "alu-zavrsni--font-size",
+      "profileId": "alu-zavrsni",
+      "action": "verified",
+      "actor": "agent (nalog vlasnika 2026-12-27)",
+      "timestamp": "2026-12-27",
+      "sourceId": "alu-pravilnik-zavrsni-2026",
+      "sourcePage": "Prilog, str. 8",
+      "quote": "Rad treba pisati fontom Times New Roman, veličine 12 pt, uz prored 1,5.",
+      "note": "Nalog vlasnika 2026-12-27: citat stoji u snimci, a agent ga je neovisno procitao sa slike stranice."
+    },
+    {
+      "id": "led-alu-zavrsni--line-spacing-agent-2026-12-27",
+      "ruleId": "alu-zavrsni--line-spacing",
+      "profileId": "alu-zavrsni",
+      "action": "verified",
+      "actor": "agent (nalog vlasnika 2026-12-27)",
+      "timestamp": "2026-12-27",
+      "sourceId": "alu-pravilnik-zavrsni-2026",
+      "sourcePage": "Prilog, str. 8",
+      "quote": "Rad treba pisati fontom Times New Roman, veličine 12 pt, uz prored 1,5.",
+      "note": "Nalog vlasnika 2026-12-27: citat stoji u snimci, a agent ga je neovisno procitao sa slike stranice."
+    },
+    {
+      "id": "led-alu-zavrsni--justify-agent-2026-12-27",
+      "ruleId": "alu-zavrsni--justify",
+      "profileId": "alu-zavrsni",
+      "action": "verified",
+      "actor": "agent (nalog vlasnika 2026-12-27)",
+      "timestamp": "2026-12-27",
+      "sourceId": "alu-pravilnik-zavrsni-2026",
+      "sourcePage": "Prilog, str. 8",
+      "quote": "Rad treba pisati s obostranim poravnanjem (justify).",
+      "note": "Nalog vlasnika 2026-12-27: citat stoji u snimci, a agent ga je neovisno procitao sa slike stranice."
+    },
+    {
+      "id": "led-alu-zavrsni--margins-agent-2026-12-27",
+      "ruleId": "alu-zavrsni--margins",
+      "profileId": "alu-zavrsni",
+      "action": "verified",
+      "actor": "agent (nalog vlasnika 2026-12-27)",
+      "timestamp": "2026-12-27",
+      "sourceId": "alu-pravilnik-zavrsni-2026",
+      "sourcePage": "Prilog, str. 8",
+      "quote": "trebaju biti 2,5 cm sa svake strane.",
+      "note": "Nalog vlasnika 2026-12-27: citat stoji u snimci, a agent ga je neovisno procitao sa slike stranice."
+    },
+    {
+      "id": "led-alu-zavrsni--paper-size-agent-2026-12-27",
+      "ruleId": "alu-zavrsni--paper-size",
+      "profileId": "alu-zavrsni",
+      "action": "verified",
+      "actor": "agent (nalog vlasnika 2026-12-27)",
+      "timestamp": "2026-12-27",
+      "sourceId": "alu-pravilnik-zavrsni-2026",
+      "sourcePage": "Prilog, str. 8",
+      "quote": "Format rada je A4 (210 x 297 mm).",
+      "note": "Nalog vlasnika 2026-12-27: citat stoji u snimci, a agent ga je neovisno procitao sa slike stranice."
+    }
+  ]
+}

@@ -354,6 +354,23 @@
       "gates": []
     },
     {
+      "profileId": "alu-zavrsni",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "char-count",
+        "font",
+        "font-size",
+        "justify",
+        "keyword-languages",
+        "keywords",
+        "line-spacing",
+        "margins",
+        "paper-size",
+        "required-sections"
+      ],
+      "gates": []
+    },
+    {
       "profileId": "dizajn-diplomski",
       "kind": "rule-shape-unusable",
       "scoredCheckIds": [
@@ -435,10 +452,10 @@
     "no-scored-rules": 32,
     "assisted-profile-gated": 10,
     "not-repairable-by-nature": 6,
-    "rule-shape-unusable": 9,
-    "total": 57
+    "rule-shape-unusable": 10,
+    "total": 58
   },
-  "generatedAt": "2026-12-27T03:41:22.990Z",
-  "generatedFromCommit": "ea15296d1f8f26f9704458a50302f220c732dceb",
+  "generatedAt": "2026-12-27T17:51:27.662Z",
+  "generatedFromCommit": "46735efdf6f1bf08c09269d9389f443d5b038b31",
   "generator": "npm run repair-gap"
 }

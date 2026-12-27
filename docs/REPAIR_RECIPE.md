@@ -16,7 +16,7 @@ svoju, pecenu vrijednost iz ovog istog recepta (`data/generated/repair-params-by
 vidi `src/repair/param-authority.ts`) i klijentovu ignorira. Klijentov `params` vrijedi jos
 samo tamo gdje fakultetskog pravila nema (univerzalna higijena), i to se biljezi u odgovoru
 (`paramSources`). Zato je recept po fakultetu izrazen kao PODACI, ne kao tekst:
-jedna masina, `2194` skupova vrijednosti.
+jedna masina, `2195` skupova vrijednosti.
 
 Vrijednosti dolaze iz onoga sto zivi engine stvarno cita (`rules` profila; ciljane
 vrijednosti racuna `paramsForCheck` u `src/ui/repair-items.ts`), a provenijencija
@@ -25,10 +25,10 @@ pravilo nije vezano uz potvrdjen izvor - ne nagadja se.
 
 ## Opseg
 
-- profila: **2194**
+- profila: **2195**
 - s popravkom po UPUTI FAKULTETA: **464**
-- samo univerzalna higijena (prazni odlomci), bez potvrdjenih tehnickih pravila: **1730**
-- ukupno stavki recepta: **6804**
+- samo univerzalna higijena (prazni odlomci), bez potvrdjenih tehnickih pravila: **1731**
+- ukupno stavki recepta: **6806**
 
 Sto se NE popravlja automatski: sadrzaj, argument, citati i literatura (osim provjere
 postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
@@ -6907,6 +6907,7 @@ nametali vrijednost koju fakultet nije propisao.
 - `alu-grafika-diplomski` (Akademija likovnih umjetnosti, Grafički odsjek, diplomski rad)
 - `alu-nastavnicki-diplomski` (Akademija likovnih umjetnosti, Nastavnički odsjek, diplomski rad)
 - `alu-novi-mediji-diplomski` (Akademija likovnih umjetnosti, Odsjek za animirani film i nove medije, diplomski rad)
+- `alu-zavrsni` (Akademija likovnih umjetnosti, završni rad)
 - `at-anton-bruckner-privatuniversitat-sve-diplomski` (Anton Bruckner Privatuniversität · magistarski rad)
 - `at-anton-bruckner-privatuniversitat-sve-zavrsni` (Anton Bruckner Privatuniversität · završni rad)
 - `at-bertha-von-suttner-privatuniversitat-st-polten-gmbh-sve-diplomski` (Bertha von Suttner Privatuniversität St. Pölten GmbH · magistarski rad)

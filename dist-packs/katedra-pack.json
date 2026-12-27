@@ -4,7 +4,7 @@
   "source": "lekta data/profiles/verified-profiles.json",
   "counts": {
    "units": 1056,
-   "profiles": 2192
+   "profiles": 2193
   },
   "statusLabels": {
    "verified": "Pravila potvrđena",
@@ -73,7 +73,8 @@
     "alu-konzerviranje-seminarski",
     "alu-nastavnicki-diplomski",
     "alu-novi-mediji-diplomski",
-    "alu-slikarstvo-diplomski"
+    "alu-slikarstvo-diplomski",
+    "alu-zavrsni"
    ]
   },
   {
@@ -9575,6 +9576,51 @@
     {
      "t": "Pravilnik o diplomskom radu i diplomskom ispitu (Akademija likovnih umjetnosti, 2014)",
      "u": "https://www.alu.unizg.hr/akademija/dokumenti/193/PRAVILNIK_O_DIPLOMSKOM_RADU_I_DIPLOMSKOM_ISPITU_lipanj_2014.pdf"
+    }
+   ]
+  },
+  {
+   "id": "alu-zavrsni",
+   "unitId": "alu",
+   "label": "Akademija likovnih umjetnosti, završni rad",
+   "status": "partial",
+   "workTypes": [
+    "final"
+   ],
+   "verifiedAt": "2026-12-27",
+   "charMin": 3000,
+   "charMax": 35000,
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 2.5,
+    "right": 2.5,
+    "bottom": 2.5,
+    "left": 2.5
+   },
+   "justify": true,
+   "sections": [
+    "naslovnica",
+    "izjava o akademskoj čestitosti",
+    "sadržaj",
+    "sažetak",
+    "uvod",
+    "zaključak",
+    "popis literature",
+    "životopis autora"
+   ],
+   "writing": {
+    "keywords": {
+     "min": 3,
+     "max": 6
+    },
+    "bilingualAbstract": true
+   },
+   "sources": [
+    {
+     "t": "Pravilnik o završnom radu (Akademija likovnih umjetnosti Sveučilišta u Zagrebu, 2026)",
+     "u": "https://www.alu.unizg.hr/akademija/dokumenti/541/pravilnik_o_zavrsnom_radu_2026.pdf"
     }
    ]
   },

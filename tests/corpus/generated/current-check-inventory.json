@@ -186,7 +186,7 @@
     "uniqueIssueTitles": 77,
     "intakeRejectCodes": 6,
     "compiledCheckIds": 39,
-    "profiles": 2194,
+    "profiles": 2195,
     "checksWithoutSource": 25,
     "checksWithStableId": 0
   },
@@ -46457,6 +46457,26 @@
         "sections": 0,
         "words": 0,
         "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "alu-zavrsni",
+      "unitId": "alu",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 0,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 1,
+        "words": 0,
+        "struktura": 1,
         "fusnote": 0
       }
     }
