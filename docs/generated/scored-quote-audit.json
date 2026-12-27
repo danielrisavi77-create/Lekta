@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "audited": 3556,
-  "unreadable": 5763,
+  "unreadable": 5781,
   "findings": [
     {
       "profileId": "adu-snimanje-diplomski",
@@ -483,6 +483,17 @@
       "sourceId": "at-index-php-57873e",
       "snapshot": "data/sources/svijet-at/at-index-php-57873e.txt",
       "quote": "Zeilenabstand: 1 1⁄2",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "at-karl-franzens-universitat-graz-sve-institut-fur-bildungsforschung-und-padagoginnenbildung-master-inclusive-education",
+      "ruleId": "at-karl-franzens-universitat-graz-sve-institut-fur-bildungsforschung-und-padagoginnenbildung-master-inclusive-education--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "at-studienabschluss-im-master-inclusive-education",
+      "snapshot": "data/sources/svijet-at/at-studienabschluss-im-master-inclusive-education.txt",
+      "quote": "Zeilenabstand: 1 1⁄2-zeilig",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
       ]
@@ -1374,6 +1385,28 @@
       "sourceId": "es-estudosmet-tfmnormativa",
       "snapshot": "data/sources/svijet-es/es-estudosmet-tfmnormativa.txt",
       "quote": "Os parágrafos de texto terán entreliñado sinxelo",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
+      ]
+    },
+    {
+      "profileId": "es-universidad-de-vigo-teleco-escola-de-enxenaria-de-telecomunicacion-grao-en-enxenaria-de-tecnoloxias-de-telecomunicacion",
+      "ruleId": "es-universidad-de-vigo-teleco-escola-de-enxenaria-de-telecomunicacion-grao-en-enxenaria-de-tecnoloxias-de-telecomunicacion--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "es-gett-realizacion-do-tfg",
+      "snapshot": "data/sources/svijet-es/es-gett-realizacion-do-tfg.txt",
+      "quote": "de texto terán interlineado sinxelo, con renglón libre",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
+      ]
+    },
+    {
+      "profileId": "es-universidad-de-vigo-teleco-escola-de-enxenaria-de-telecomunicacion-mestrado-en-enxenaria-de-telecomunicacion",
+      "ruleId": "es-universidad-de-vigo-teleco-escola-de-enxenaria-de-telecomunicacion-mestrado-en-enxenaria-de-telecomunicacion--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "es-estudosmet-tfmnormativa-92cc6b",
+      "snapshot": "data/sources/svijet-es/es-estudosmet-tfmnormativa-92cc6b.txt",
+      "quote": "de texto terán entreliñado sinxelo, con renglón libre",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
       ]

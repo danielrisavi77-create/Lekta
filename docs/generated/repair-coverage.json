@@ -7526,6 +7526,14 @@
       "offeredOptionCount": 0
     },
     {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
       "profileId": "it-universita-degli-studi-di-foggia-dipartimento-di-studi-zavrsni",
       "offeredOptionCount": 0
     },
@@ -25854,7 +25862,7 @@
     }
   ],
   "summary": {
-    "profileCount": 2127,
+    "profileCount": 2129,
     "profileOptionCount": 2121,
     "rowCount": 2121,
     "fixerCount": 6,

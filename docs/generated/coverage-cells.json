@@ -7,17 +7,17 @@
     "realCorpusSource": "docs/generated/repair-real-corpus.json"
   },
   "summary": {
-    "cellCount": 65937,
+    "cellCount": 65999,
     "coveredCount": 3888,
-    "uncoveredCount": 62049,
+    "uncoveredCount": 62111,
     "resolvedCount": 2344,
     "byReason": {
-      "profil-ne-propisuje-os": 36658,
-      "univerzalna-higijena-bez-dokaza": 16585,
+      "profil-ne-propisuje-os": 36694,
+      "univerzalna-higijena-bez-dokaza": 16603,
       "closed-loop-nije-rijesio": 0,
       "nema-dokaza": 298,
-      "ceka-ljudski-odabir": 4254,
-      "trazi-ulaz-izvan-dokumenta": 4254
+      "ceka-ljudski-odabir": 4258,
+      "trazi-ulaz-izvan-dokumenta": 4258
     }
   },
   "cells": [
@@ -372984,6 +372984,378 @@
     },
     {
       "profileId": "it-universita-degli-studi-di-siena-dispoc-diplomski",
+      "fixerId": "submission-metadata-fixer",
+      "status": "nepokriveno",
+      "reason": "trazi-ulaz-izvan-dokumenta"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-zavrsni",
+      "fixerId": "margins-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-zavrsni",
+      "fixerId": "paper-size-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-zavrsni",
+      "fixerId": "font-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-zavrsni",
+      "fixerId": "line-spacing-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-zavrsni",
+      "fixerId": "alignment-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-zavrsni",
+      "fixerId": "paragraph-spacing-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-zavrsni",
+      "fixerId": "page-numbering-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-zavrsni",
+      "fixerId": "footer-page-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-zavrsni",
+      "fixerId": "section-insert-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-zavrsni",
+      "fixerId": "empty-paragraph-fixer",
+      "status": "nepokriveno",
+      "reason": "univerzalna-higijena-bez-dokaza"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-zavrsni",
+      "fixerId": "footnote-spacing-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-zavrsni",
+      "fixerId": "page-number-alignment-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-zavrsni",
+      "fixerId": "toc-field-fixer",
+      "status": "nepokriveno",
+      "reason": "univerzalna-higijena-bez-dokaza"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-zavrsni",
+      "fixerId": "heading-format-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-zavrsni",
+      "fixerId": "heading-style-fixer",
+      "status": "nepokriveno",
+      "reason": "univerzalna-higijena-bez-dokaza"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-zavrsni",
+      "fixerId": "title-page-fixer",
+      "status": "nepokriveno",
+      "reason": "trazi-ulaz-izvan-dokumenta"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-zavrsni",
+      "fixerId": "footnote-typography-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-zavrsni",
+      "fixerId": "heading-case-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-zavrsni",
+      "fixerId": "element-caption-fixer",
+      "status": "nepokriveno",
+      "reason": "univerzalna-higijena-bez-dokaza"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-zavrsni",
+      "fixerId": "bibliography-repair-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-zavrsni",
+      "fixerId": "citation-bibliography-sync-fixer",
+      "status": "nepokriveno",
+      "reason": "ceka-ljudski-odabir"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-zavrsni",
+      "fixerId": "legal-footnote-repair-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-zavrsni",
+      "fixerId": "final-document-inspector-fixer",
+      "status": "nepokriveno",
+      "reason": "univerzalna-higijena-bez-dokaza"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-zavrsni",
+      "fixerId": "table-figure-rescue-fixer",
+      "status": "nepokriveno",
+      "reason": "univerzalna-higijena-bez-dokaza"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-zavrsni",
+      "fixerId": "section-surgery-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-zavrsni",
+      "fixerId": "field-integrity-fixer",
+      "status": "nepokriveno",
+      "reason": "univerzalna-higijena-bez-dokaza"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-zavrsni",
+      "fixerId": "croatian-typography-fixer",
+      "status": "nepokriveno",
+      "reason": "univerzalna-higijena-bez-dokaza"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-zavrsni",
+      "fixerId": "consistency-fixer",
+      "status": "nepokriveno",
+      "reason": "ceka-ljudski-odabir"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-zavrsni",
+      "fixerId": "required-section-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-zavrsni",
+      "fixerId": "link-doi-fixer",
+      "status": "nepokriveno",
+      "reason": "univerzalna-higijena-bez-dokaza"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-zavrsni",
+      "fixerId": "submission-metadata-fixer",
+      "status": "nepokriveno",
+      "reason": "trazi-ulaz-izvan-dokumenta"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-diplomski",
+      "fixerId": "margins-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-diplomski",
+      "fixerId": "paper-size-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-diplomski",
+      "fixerId": "font-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-diplomski",
+      "fixerId": "line-spacing-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-diplomski",
+      "fixerId": "alignment-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-diplomski",
+      "fixerId": "paragraph-spacing-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-diplomski",
+      "fixerId": "page-numbering-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-diplomski",
+      "fixerId": "footer-page-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-diplomski",
+      "fixerId": "section-insert-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-diplomski",
+      "fixerId": "empty-paragraph-fixer",
+      "status": "nepokriveno",
+      "reason": "univerzalna-higijena-bez-dokaza"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-diplomski",
+      "fixerId": "footnote-spacing-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-diplomski",
+      "fixerId": "page-number-alignment-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-diplomski",
+      "fixerId": "toc-field-fixer",
+      "status": "nepokriveno",
+      "reason": "univerzalna-higijena-bez-dokaza"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-diplomski",
+      "fixerId": "heading-format-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-diplomski",
+      "fixerId": "heading-style-fixer",
+      "status": "nepokriveno",
+      "reason": "univerzalna-higijena-bez-dokaza"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-diplomski",
+      "fixerId": "title-page-fixer",
+      "status": "nepokriveno",
+      "reason": "trazi-ulaz-izvan-dokumenta"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-diplomski",
+      "fixerId": "footnote-typography-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-diplomski",
+      "fixerId": "heading-case-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-diplomski",
+      "fixerId": "element-caption-fixer",
+      "status": "nepokriveno",
+      "reason": "univerzalna-higijena-bez-dokaza"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-diplomski",
+      "fixerId": "bibliography-repair-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-diplomski",
+      "fixerId": "citation-bibliography-sync-fixer",
+      "status": "nepokriveno",
+      "reason": "ceka-ljudski-odabir"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-diplomski",
+      "fixerId": "legal-footnote-repair-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-diplomski",
+      "fixerId": "final-document-inspector-fixer",
+      "status": "nepokriveno",
+      "reason": "univerzalna-higijena-bez-dokaza"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-diplomski",
+      "fixerId": "table-figure-rescue-fixer",
+      "status": "nepokriveno",
+      "reason": "univerzalna-higijena-bez-dokaza"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-diplomski",
+      "fixerId": "section-surgery-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-diplomski",
+      "fixerId": "field-integrity-fixer",
+      "status": "nepokriveno",
+      "reason": "univerzalna-higijena-bez-dokaza"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-diplomski",
+      "fixerId": "croatian-typography-fixer",
+      "status": "nepokriveno",
+      "reason": "univerzalna-higijena-bez-dokaza"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-diplomski",
+      "fixerId": "consistency-fixer",
+      "status": "nepokriveno",
+      "reason": "ceka-ljudski-odabir"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-diplomski",
+      "fixerId": "required-section-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-diplomski",
+      "fixerId": "link-doi-fixer",
+      "status": "nepokriveno",
+      "reason": "univerzalna-higijena-bez-dokaza"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-diplomski",
       "fixerId": "submission-metadata-fixer",
       "status": "nepokriveno",
       "reason": "trazi-ulaz-izvan-dokumenta"

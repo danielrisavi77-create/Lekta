@@ -9,6 +9,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { createFetcher } from '../../scripts/source-watch/fetcher.mjs';
+import { jezikZemlje } from './jezik.mjs';
 import { createReader } from '../../scripts/source-watch/reader.mjs';
 import './lanac.mjs';
 import { stranicaUmjestoDokumenta } from './pravila.mjs';
@@ -50,7 +51,7 @@ async function main() {
   const jedinice = new Set(JSON.parse(readFileSync(staza('ustanove'), 'utf8')).ustanove.flatMap((u) => u.sastavnice.map((s) => s.id)));
   const greske = greskeOblika(zapisi, jedinice);
   const proxy = process.env.HTTPS_PROXY && process.env.NODE_USE_ENV_PROXY === '1';
-  const fetcher = createFetcher({ delayMs: 300, timeoutMs: 25_000, globalLimit: 24, ...(proxy && { resolveHost: async () => [] }) });
+  const fetcher = createFetcher({ jezik: jezikZemlje(kod), delayMs: 300, timeoutMs: 25_000, globalLimit: 24, ...(proxy && { resolveHost: async () => [] }) });
   const tekst = new Map(); const adrese = [...new Set(zapisi.filter((z) => !z.sken).flatMap((z) => z.dokumenti))]; let i = 0;
   await Promise.all(Array.from({ length: 12 }, async () => {
     const reader = createReader();

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "rules": 9928,
-  "units": 6410,
+  "rules": 9946,
+  "units": 6427,
   "proposals": [
     {
       "sourceId": "adu-montaza-diplomski",
@@ -6312,6 +6312,131 @@
       "reasons": []
     },
     {
+      "sourceId": "at-die-masterarbeit",
+      "checkId": "font",
+      "sourcePage": "odlomak 122",
+      "value": [
+        "Times New Roman"
+      ],
+      "quote": "Schriftart: Times New Roman",
+      "ruleCount": 1,
+      "profileIds": [
+        "at-universitat-innsbruck-sve-institut-fur-sprachwissenschaft-master-sprachwissenschaft"
+      ],
+      "ruleIds": [
+        "at-universitat-innsbruck-sve-institut-fur-sprachwissenschaft-master-sprachwissenschaft--font"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "at-die-masterarbeit",
+      "checkId": "font-size",
+      "sourcePage": "odlomak 123",
+      "value": [
+        12
+      ],
+      "quote": "Schriftgröße:12 pt",
+      "ruleCount": 1,
+      "profileIds": [
+        "at-universitat-innsbruck-sve-institut-fur-sprachwissenschaft-master-sprachwissenschaft"
+      ],
+      "ruleIds": [
+        "at-universitat-innsbruck-sve-institut-fur-sprachwissenschaft-master-sprachwissenschaft--font-size"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "at-die-masterarbeit",
+      "checkId": "line-spacing",
+      "sourcePage": "odlomak 121",
+      "value": 1.5,
+      "quote": "Zeilenabstand: 1,5",
+      "ruleCount": 1,
+      "profileIds": [
+        "at-universitat-innsbruck-sve-institut-fur-sprachwissenschaft-master-sprachwissenschaft"
+      ],
+      "ruleIds": [
+        "at-universitat-innsbruck-sve-institut-fur-sprachwissenschaft-master-sprachwissenschaft--line-spacing"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "at-die-masterarbeit",
+      "checkId": "margins",
+      "sourcePage": "odlomak 124",
+      "value": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2,
+        "left": 2.5
+      },
+      "quote": "2,5 cm oben, 2 cm unten, 2,5 cm links und rechts",
+      "ruleCount": 1,
+      "profileIds": [
+        "at-universitat-innsbruck-sve-institut-fur-sprachwissenschaft-master-sprachwissenschaft"
+      ],
+      "ruleIds": [
+        "at-universitat-innsbruck-sve-institut-fur-sprachwissenschaft-master-sprachwissenschaft--margins"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
       "sourceId": "at-final-thesis-submission-checklist-08-2025",
       "checkId": "font",
       "sourcePage": "str. 4",
@@ -9210,6 +9335,131 @@
       "reasons": []
     },
     {
+      "sourceId": "at-studienabschluss-im-master-inclusive-education",
+      "checkId": "font",
+      "sourcePage": "odlomak 89",
+      "value": [
+        "Times New Roman"
+      ],
+      "quote": "Schrift: Times New Roman",
+      "ruleCount": 1,
+      "profileIds": [
+        "at-karl-franzens-universitat-graz-sve-institut-fur-bildungsforschung-und-padagoginnenbildung-master-inclusive-education"
+      ],
+      "ruleIds": [
+        "at-karl-franzens-universitat-graz-sve-institut-fur-bildungsforschung-und-padagoginnenbildung-master-inclusive-education--font"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "at-studienabschluss-im-master-inclusive-education",
+      "checkId": "font-size",
+      "sourcePage": "odlomak 90",
+      "value": [
+        12
+      ],
+      "quote": "Schriftgröße: 12 Pkt.",
+      "ruleCount": 1,
+      "profileIds": [
+        "at-karl-franzens-universitat-graz-sve-institut-fur-bildungsforschung-und-padagoginnenbildung-master-inclusive-education"
+      ],
+      "ruleIds": [
+        "at-karl-franzens-universitat-graz-sve-institut-fur-bildungsforschung-und-padagoginnenbildung-master-inclusive-education--font-size"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "at-studienabschluss-im-master-inclusive-education",
+      "checkId": "line-spacing",
+      "sourcePage": "odlomak 91",
+      "value": 1.5,
+      "quote": "Zeilenabstand: 1 1⁄2-zeilig",
+      "ruleCount": 1,
+      "profileIds": [
+        "at-karl-franzens-universitat-graz-sve-institut-fur-bildungsforschung-und-padagoginnenbildung-master-inclusive-education"
+      ],
+      "ruleIds": [
+        "at-karl-franzens-universitat-graz-sve-institut-fur-bildungsforschung-und-padagoginnenbildung-master-inclusive-education--line-spacing"
+      ],
+      "proposedModality": null,
+      "proposedScope": "body",
+      "modalityMarks": [],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata"
+      ]
+    },
+    {
+      "sourceId": "at-studienabschluss-im-master-inclusive-education",
+      "checkId": "margins",
+      "sourcePage": "odlomak 92",
+      "value": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3
+      },
+      "quote": "links 3 cm Einzug, oben, unten und rechts je 2,5 cm Abstand vom Seitenrand",
+      "ruleCount": 1,
+      "profileIds": [
+        "at-karl-franzens-universitat-graz-sve-institut-fur-bildungsforschung-und-padagoginnenbildung-master-inclusive-education"
+      ],
+      "ruleIds": [
+        "at-karl-franzens-universitat-graz-sve-institut-fur-bildungsforschung-und-padagoginnenbildung-master-inclusive-education--margins"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
       "sourceId": "at-thesis-style-guide-bizcomm",
       "checkId": "font",
       "sourcePage": "str. 5",
@@ -9323,6 +9573,97 @@
       ],
       "proposedModality": "directive",
       "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "at-wissenschaftliches-arbeiten",
+      "checkId": "font",
+      "sourcePage": "odlomak 118",
+      "value": [
+        "Times New Roman"
+      ],
+      "quote": "Schriftart: Times New Roman",
+      "ruleCount": 1,
+      "profileIds": [
+        "at-universitat-innsbruck-sve-institut-fur-sprachwissenschaft"
+      ],
+      "ruleIds": [
+        "at-universitat-innsbruck-sve-institut-fur-sprachwissenschaft--font"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "at-wissenschaftliches-arbeiten",
+      "checkId": "font-size",
+      "sourcePage": "odlomak 119",
+      "value": [
+        12
+      ],
+      "quote": "Schriftgrad: 12 pt",
+      "ruleCount": 1,
+      "profileIds": [
+        "at-universitat-innsbruck-sve-institut-fur-sprachwissenschaft"
+      ],
+      "ruleIds": [
+        "at-universitat-innsbruck-sve-institut-fur-sprachwissenschaft--font-size"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "at-wissenschaftliches-arbeiten",
+      "checkId": "line-spacing",
+      "sourcePage": "odlomak 117",
+      "value": 1.5,
+      "quote": "Zeilenabstand: 1,5",
+      "ruleCount": 1,
+      "profileIds": [
+        "at-universitat-innsbruck-sve-institut-fur-sprachwissenschaft"
+      ],
+      "ruleIds": [
+        "at-universitat-innsbruck-sve-institut-fur-sprachwissenschaft--line-spacing"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
       "modalityMarks": [
         "bare-indicative"
       ],
@@ -56341,6 +56682,35 @@
       ]
     },
     {
+      "sourceId": "es-estudosmet-tfmnormativa-92cc6b",
+      "checkId": "line-spacing",
+      "sourcePage": "str. 12",
+      "value": 1,
+      "quote": "de texto terán entreliñado sinxelo, con renglón libre",
+      "ruleCount": 1,
+      "profileIds": [
+        "es-universidad-de-vigo-teleco-escola-de-enxenaria-de-telecomunicacion-mestrado-en-enxenaria-de-telecomunicacion"
+      ],
+      "ruleIds": [
+        "es-universidad-de-vigo-teleco-escola-de-enxenaria-de-telecomunicacion-mestrado-en-enxenaria-de-telecomunicacion--line-spacing"
+      ],
+      "proposedModality": null,
+      "proposedScope": "body",
+      "modalityMarks": [],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata"
+      ]
+    },
+    {
       "sourceId": "es-fccee-normas-de-estilo-tfg-es",
       "checkId": "font",
       "sourcePage": "str. 1",
@@ -57033,6 +57403,35 @@
       "resolved": true,
       "needsHuman": false,
       "reasons": []
+    },
+    {
+      "sourceId": "es-gett-realizacion-do-tfg",
+      "checkId": "line-spacing",
+      "sourcePage": "str. 11",
+      "value": 1,
+      "quote": "de texto terán interlineado sinxelo, con renglón libre",
+      "ruleCount": 1,
+      "profileIds": [
+        "es-universidad-de-vigo-teleco-escola-de-enxenaria-de-telecomunicacion-grao-en-enxenaria-de-tecnoloxias-de-telecomunicacion"
+      ],
+      "ruleIds": [
+        "es-universidad-de-vigo-teleco-escola-de-enxenaria-de-telecomunicacion-grao-en-enxenaria-de-tecnoloxias-de-telecomunicacion--line-spacing"
+      ],
+      "proposedModality": null,
+      "proposedScope": "body",
+      "modalityMarks": [],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata"
+      ]
     },
     {
       "sourceId": "es-guia-breve-del-tfg-22-23",
@@ -96561,6 +96960,97 @@
       "reasons": []
     },
     {
+      "sourceId": "fr-odf-cours-ljr6lfst-16592-ljr3jc03",
+      "checkId": "font",
+      "sourcePage": "odlomak 93",
+      "value": [
+        "Times New Roman"
+      ],
+      "quote": "interligne 1,5, Times New Roman 12 pts",
+      "ruleCount": 1,
+      "profileIds": [
+        "fr-universite-de-strasbourg-sve-faculte-des-langues-master-llcer-parcours-etudes-moyen-orientales-et-mediterraneennes"
+      ],
+      "ruleIds": [
+        "fr-universite-de-strasbourg-sve-faculte-des-langues-master-llcer-parcours-etudes-moyen-orientales-et-mediterraneennes--font"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "fr-odf-cours-ljr6lfst-16592-ljr3jc03",
+      "checkId": "font-size",
+      "sourcePage": "odlomak 93",
+      "value": [
+        12
+      ],
+      "quote": "Times New Roman 12 pts",
+      "ruleCount": 1,
+      "profileIds": [
+        "fr-universite-de-strasbourg-sve-faculte-des-langues-master-llcer-parcours-etudes-moyen-orientales-et-mediterraneennes"
+      ],
+      "ruleIds": [
+        "fr-universite-de-strasbourg-sve-faculte-des-langues-master-llcer-parcours-etudes-moyen-orientales-et-mediterraneennes--font-size"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "fr-odf-cours-ljr6lfst-16592-ljr3jc03",
+      "checkId": "line-spacing",
+      "sourcePage": "odlomak 93",
+      "value": 1.5,
+      "quote": "interligne 1,5",
+      "ruleCount": 1,
+      "profileIds": [
+        "fr-universite-de-strasbourg-sve-faculte-des-langues-master-llcer-parcours-etudes-moyen-orientales-et-mediterraneennes"
+      ],
+      "ruleIds": [
+        "fr-universite-de-strasbourg-sve-faculte-des-langues-master-llcer-parcours-etudes-moyen-orientales-et-mediterraneennes--line-spacing"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
       "sourceId": "fr-presentation-de-la-these",
       "checkId": "margins",
       "sourcePage": "odlomak 101",
@@ -120363,6 +120853,42 @@
       "ruleIds": [
         "it-conservatorio-di-musica-carlo-gesualdo-da-venosa-diplomski--margins",
         "it-conservatorio-di-musica-carlo-gesualdo-da-venosa-zavrsni--margins"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "it-norme-redazionali-tesi-e-frontrespizio",
+      "checkId": "margins",
+      "sourcePage": "str. 2",
+      "value": {
+        "top": 3,
+        "right": 3,
+        "bottom": 3,
+        "left": 3.5
+      },
+      "quote": "Margini: Superiore 3 cm Inferiore 3 cm Sinistro 3,5 cm Destro 3,0 cm",
+      "ruleCount": 2,
+      "profileIds": [
+        "it-conservatorio-di-musica-umberto-giordano-sve-diplomski",
+        "it-conservatorio-di-musica-umberto-giordano-sve-zavrsni"
+      ],
+      "ruleIds": [
+        "it-conservatorio-di-musica-umberto-giordano-sve-diplomski--margins",
+        "it-conservatorio-di-musica-umberto-giordano-sve-zavrsni--margins"
       ],
       "proposedModality": "directive",
       "proposedScope": "whole",

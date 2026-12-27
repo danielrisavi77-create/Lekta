@@ -142695,6 +142695,136 @@
     "fieldValidation": null
   },
   {
+    "id": "it-conservatorio-di-musica-umberto-giordano-sve-zavrsni",
+    "unitId": "it-conservatorio-di-musica-umberto-giordano-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Conservatorio di Musica Umberto Giordano · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 3,
+        "right": 3,
+        "bottom": 3,
+        "left": 3.5
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman (preporuka)",
+      "Veličina slova: 12 pt (preporuka)",
+      "Prored: 1,5 (preporuka)",
+      "Margine: gore 3, dolje 3, lijevo 3,5, desno 3 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Boduje se: margine. Samo preporuka izvora, bez bodova: font, veličina slova, prored. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "margine"
+    ],
+    "advisoryScope": [
+      "font (izvor navodi kao preporuku)",
+      "veličina slova (izvor navodi kao preporuku)",
+      "prored (izvor navodi kao preporuku)",
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Conservatorio di Musica Umberto Giordano: Norme redazionali tesi e frontrespizio",
+        "url": "https://www.conservatoriofoggia.it/wp-content/uploads/2019/04/Norme-redazionali-tesi-e-frontrespizio.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "it-conservatorio-di-musica-umberto-giordano-sve-diplomski",
+    "unitId": "it-conservatorio-di-musica-umberto-giordano-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Conservatorio di Musica Umberto Giordano · magistarski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 3,
+        "right": 3,
+        "bottom": 3,
+        "left": 3.5
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman (preporuka)",
+      "Veličina slova: 12 pt (preporuka)",
+      "Prored: 1,5 (preporuka)",
+      "Margine: gore 3, dolje 3, lijevo 3,5, desno 3 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za magistarski rad. Boduje se: margine. Samo preporuka izvora, bez bodova: font, veličina slova, prored. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "margine"
+    ],
+    "advisoryScope": [
+      "font (izvor navodi kao preporuku)",
+      "veličina slova (izvor navodi kao preporuku)",
+      "prored (izvor navodi kao preporuku)",
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Conservatorio di Musica Umberto Giordano: Norme redazionali tesi e frontrespizio",
+        "url": "https://www.conservatoriofoggia.it/wp-content/uploads/2019/04/Norme-redazionali-tesi-e-frontrespizio.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
     "id": "it-universita-degli-studi-di-foggia-dipartimento-di-studi-zavrsni",
     "unitId": "it-universita-degli-studi-di-foggia-dipartimento-di-studi",
     "programs": [

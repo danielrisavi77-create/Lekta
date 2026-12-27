@@ -27707,5 +27707,165 @@
       "type": "docx",
       "hash": "8183f9f70c8c08376a7502a7735c50ca2d14106dbf5bd04ba2fd8cbfc24321f2"
     }
+  },
+  {
+    "id": "at-studienabschluss-im-master-inclusive-education",
+    "kind": "guidelines",
+    "title": "Karl-Franzens-Universität Graz: Studienabschluss im master inclusive education",
+    "url": "https://bildungsforschung.uni-graz.at/de/studienservice/studienabschluss-im-master-inclusive-education/",
+    "publisher": "Karl-Franzens-Universität Graz",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-at/at-studienabschluss-im-master-inclusive-education.txt",
+    "snapshotHash": "68ec508d305054103c6377974fa5026036d2f627ebfb44e17035d8dbab9f2612",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "html",
+      "hash": "8783c01607655f59a485a304147f898598351678055793496176446b2a7a1b88"
+    }
+  },
+  {
+    "id": "at-masters-thesis",
+    "kind": "guidelines",
+    "title": "Universität Innsbruck: Masters thesis",
+    "url": "https://www.uibk.ac.at/en/amerikastudien/studies/ma-anglistik-und-amerikanistik/masters-thesis/",
+    "publisher": "Universität Innsbruck",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-at/at-masters-thesis.txt",
+    "snapshotHash": "8fa2f3aa43bcf25d297da546e28a1ed4c5ca5a31ede081737dd4b777f541754a",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "html",
+      "hash": "0e6db96289f3e767889e7cad05512fa2972a90a5b435dfa88330599ef5be645d"
+    }
+  },
+  {
+    "id": "at-diplom-und-masterarbeiten",
+    "kind": "guidelines",
+    "title": "Universität Innsbruck: Diplom und masterarbeiten",
+    "url": "https://www.uibk.ac.at/de/zukunftsrecht/lehre/diplom-und-masterarbeiten/",
+    "publisher": "Universität Innsbruck",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-at/at-diplom-und-masterarbeiten.txt",
+    "snapshotHash": "538d2867b45207730d56d41d5ce4bc3c1bb44a0c79151782dcce552502199827",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "html",
+      "hash": "530bf1f57e6f02a99d460ac43a8befb95cb8379469f132097694135a3da5ef01"
+    }
+  },
+  {
+    "id": "at-wissenschaftliches-arbeiten",
+    "kind": "guidelines",
+    "title": "Universität Innsbruck: Wissenschaftliches arbeiten",
+    "url": "https://www.uibk.ac.at/de/sprachwissenschaft/studium/wissenschaftliches-arbeiten/",
+    "publisher": "Universität Innsbruck",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-at/at-wissenschaftliches-arbeiten.txt",
+    "snapshotHash": "e9ff48e27fbecc7c1c02adf635db5f8a6a30be13ec86f27e0601f5091262f9c6",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "html",
+      "hash": "fd14d9546c10911ed45e49f15ad3b7eae2989910329d3d5b543646882ab946f1"
+    }
+  },
+  {
+    "id": "at-die-masterarbeit",
+    "kind": "guidelines",
+    "title": "Universität Innsbruck: Die masterarbeit",
+    "url": "https://www.uibk.ac.at/de/sprachwissenschaft/studium/die-masterarbeit/",
+    "publisher": "Universität Innsbruck",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-at/at-die-masterarbeit.txt",
+    "snapshotHash": "7a92ef1dc868af8c814e623fc89899b6fe7eb071dab2e0cfb888c1022070b638",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "html",
+      "hash": "b29ffe8e1ce282f7189820e2b4af0136aab21f20c2b38fbcb2b53a6cbfc7c486"
+    }
+  },
+  {
+    "id": "fr-odf-cours-ljr6lfst-16592-ljr3jc03",
+    "kind": "guidelines",
+    "title": "Université de Strasbourg: Odf cours LJR6LFST LJR3JC03",
+    "url": "https://etudes-hebraiques-et-juives.unistra.fr/formation/master-langues-litteratures-et-civilisations-etrangeres-et-regionales-parcours-etudes-moyen-orientales-et-mediterraneennes-arabes-hebraiques-neo-helleniques-persanes-et-turques/odf-cours-LJR6LFST-16592-LJR3JC03/",
+    "publisher": "Université de Strasbourg",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-fr/fr-odf-cours-ljr6lfst-16592-ljr3jc03.txt",
+    "snapshotHash": "b4adc493c4d6e3d7623a647cb32e7edd13375135cde1307cd2f4a34acd694bba",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "html",
+      "hash": "2fc0ece6fa18b11529fccb3415af3886ff46dc461750c961447728dd39ee53e4"
+    }
+  },
+  {
+    "id": "it-norme-redazionali-tesi-e-frontrespizio",
+    "kind": "guidelines",
+    "title": "Conservatorio di Musica Umberto Giordano: Norme redazionali tesi e frontrespizio",
+    "url": "https://www.conservatoriofoggia.it/wp-content/uploads/2019/04/Norme-redazionali-tesi-e-frontrespizio.pdf",
+    "publisher": "Conservatorio di Musica Umberto Giordano",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-it/it-norme-redazionali-tesi-e-frontrespizio.txt",
+    "snapshotHash": "4d2d750515649fb7413e40efcde5c113f168a310e3df9a9ed1b48694274f7f20",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "7cd201a7a36683bb92eac0170b06db99debebd8c747ee0dbd10ab3f48e54b5e9"
+    }
+  },
+  {
+    "id": "it-fd9fe1ce-c01a-87ae-2c4b-ffec2585a662-e6144f",
+    "kind": "guidelines",
+    "title": "Dipartimento di Scienze Umane e Sociali - Università del Salento, Università degli Studi di Lecce: Službene upute",
+    "url": "https://www.scienzeumanesociali.unisalento.it/documents/1356337/18269509/RegolamentoProvaFinale_2022+%281%29.pdf/fd9fe1ce-c01a-87ae-2c4b-ffec2585a662",
+    "publisher": "Università degli Studi di Lecce",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-it/it-fd9fe1ce-c01a-87ae-2c4b-ffec2585a662-e6144f.txt",
+    "snapshotHash": "1bdead9fef92bb87dbf76cf7b0b19a0f5f8c4c3b94781343e0ab848e5ba4de0c",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "9b5e812310964667203b90add13bf89638e79d4e73f5378c5e7c44b99ee2d479"
+    }
+  },
+  {
+    "id": "es-gett-realizacion-do-tfg",
+    "kind": "guidelines",
+    "title": "Escola de Enxeñaría de Telecomunicación, Universidad de Vigo: Gett realizacion do tfg",
+    "url": "https://teleco.uvigo.es/documentos/normativa/gett-2/gett_realizacion_do_tfg/",
+    "publisher": "Universidad de Vigo",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-es/es-gett-realizacion-do-tfg.txt",
+    "snapshotHash": "dadeeb5524641a1b95b3d5570fa19284c77906ed15e7bad175d4a4ff760aae8c",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "6b305630ec8c9a0460518d85de3d9b1d69ed9c515128e2dac802462b17936152"
+    }
+  },
+  {
+    "id": "es-estudosmet-tfmnormativa-92cc6b",
+    "kind": "guidelines",
+    "title": "Escola de Enxeñaría de Telecomunicación, Universidad de Vigo: Estudosmet tfmnormativa",
+    "url": "https://teleco.uvigo.es/en/documentos/organizacion-academica-en/estudosmet-tfmnormativa/",
+    "publisher": "Universidad de Vigo",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/svijet-es/es-estudosmet-tfmnormativa-92cc6b.txt",
+    "snapshotHash": "db15d8a27e446612705779808b35b2b1882445eb8af447e95081fc1bddd05c9c",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "original": {
+      "type": "pdf",
+      "hash": "68feaaba192cde4b94a3eb62314dc1d085447be778fd6cce77c7c477f9577105"
+    }
   }
 ]

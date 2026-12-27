@@ -9,7 +9,7 @@ import type { Pravilo, Zapis } from './izvori.mts';
 const PODACI: Record<'font' | 'velicina' | 'prored' | 'margine', RegExp> = {
   font: /times\s*new|arial|calibri|garamond|cambria|helvetica|verdana|palatino|тајмс|明朝|ゴシック/i,
   velicina: /(?:schriftgr|taille|tama[ñn]|tamanho|dimensione|corpo|corps|mida|size|veli[čc]in|велич|голем|velikost|roman|arial|calibri|garamond).{0,30}?1[0-4](?!\d)|1[0-4][- ]?(?:punkt|ポイント|pt)|(?<![\d.,])1[0-4](?:[.,]5)?\s*[-–]?\s*(?:pts?\b|points?|punt|pont)/i,
-  prored: /(?:zeilenabst|inter(?:ligne|linea|lineado|lineat)|espa[çc]|entrelin|spac|prored|проред|razma[kc]|размак|行間).{0,40}?(?:\d|simple|double|doble|sencillo|singol|doppi|duplo)|\d.{0,3}zeilig|espacio y medio|doble espacio/i,
+  prored: /(?:zeilenabst|inter(?:ligne|linea|lineado|lineat|li[ñn]ado)|entreli[ñn]|espa[çc]|entrelin|spac|prored|проред|razma[kc]|размак|行間).{0,40}?(?:\d|simple|double|doble|sencillo|sinxelo|singol|doppi|duplo)|\d.{0,3}zeilig|espacio y medio|doble espacio/i,
   margine: /(?:r[aä]nd|marg|marž|marz|марг|余白).{0,80}?\d|(?:links|rechts|oben|unten)\s*:?\s*\d/i,
 };
 export const konkretnihPodataka = (odlomci: readonly string[]): number => Object.values(PODACI).filter((re) => odlomci.some((t) => re.test(t))).length;
@@ -45,7 +45,7 @@ export function odlomci(tekst: string, najvise = 2600): string[] {
 }
 
 const RIJEC_PROREDA: Record<string, RegExp> = {
-  1: /simple|sencill|singol|single|einzeilig|einfach|jednostruk|enojni/i,
+  1: /simple|sencill|sinxel|singol|single|einzeilig|einfach|jednostruk|enojni/i,
   1.5: /medio|mezz|et demi|one.and.a.half|anderthalb|eineinhalb|1½|1 ?1\/2|mitg|meio/i,
   2: /doble|doppi|double|doppelt|zweizeilig|dvostruk|duplo/i,
 };
@@ -60,7 +60,7 @@ const latinicom = (t: string): string => t.replace(/[а-я]+(?=[a-z])|(?<=[a-z])
 
 /** Zasto vrijednost ne slijedi iz svog citata; prazno kad slijedi. Citat je dokaz samo ako je vrijednost u njemu. */
 export function neskladCitata(polje: string, { vrijednost: v, citat }: Pravilo): string[] {
-  const c = latinicom(citat.normalize('NFKC').toLowerCase()).replace(/1 ?1\u20442/g, '1.5').replace(/(\d)[,’'´](\d)/g, '$1.$2').replace(/(?<![\d.])1, 5(?!\d)/g, '1.5');
+  const c = latinicom(citat.normalize('NFKC').toLowerCase()).replace(/1 (?:(?:e|y|i|et|und|and) )?1\u20442|11\u20442/g, '1.5').replace(/(\d)[,’'´](\d)/g, '$1.$2').replace(/(?<![\d.])1, 5(?!\d)/g, '1.5');
   const brojevi = [...(c.match(/\d+(?:\.\d+)?/g) ?? []).map(Number), ...RIJEC_BROJA.filter(([re]) => re.test(c)).map(([, n]) => n)];
   const ima = (x: number): boolean => brojevi.some((b) => b === x || Math.abs(b / 10 - x) < 0.001 || Math.abs(b * 2.54 - x) < 0.03);
   if (polje === 'font') return [v].flat().map(String).filter((f) => { const ime = f.toLowerCase().split(/\s/)[0]!; return !c.includes(ime) && !FONT_DRUKCIJE[ime]?.test(c); }).map((f) => `font ${f}`);

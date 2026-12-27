@@ -1,7 +1,7 @@
 {
   "generatedFrom": "docs/generated/faculty-matrix.json",
-  "totalProfiles": 2127,
-  "profilesWithoutSample": 2122,
+  "totalProfiles": 2129,
+  "profilesWithoutSample": 2124,
   "entries": [
     {
       "profileId": "adu-snimanje-diplomski",
@@ -7363,6 +7363,18 @@
       "profileId": "it-conservatorio-di-musica-nino-rota-sve-zavrsni",
       "unitId": "it-conservatorio-di-musica-nino-rota-sve",
       "facultyLabel": "it-conservatorio-di-musica-nino-rota-sve",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-diplomski",
+      "unitId": "it-conservatorio-di-musica-umberto-giordano-sve",
+      "facultyLabel": "it-conservatorio-di-musica-umberto-giordano-sve",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-zavrsni",
+      "unitId": "it-conservatorio-di-musica-umberto-giordano-sve",
+      "facultyLabel": "it-conservatorio-di-musica-umberto-giordano-sve",
       "offeredOptionCount": 0
     },
     {

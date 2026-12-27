@@ -10,6 +10,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { sha256 } from '../../scripts/source-watch/extract.mjs';
 import { createFetcher } from '../../scripts/source-watch/fetcher.mjs';
+import { jezikZemlje } from './jezik.mjs';
 import { createOcr } from '../../scripts/source-watch/ocr.mjs';
 import { createReader } from '../../scripts/source-watch/reader.mjs';
 import { izvuciPravila } from './izvuci.mjs';
@@ -56,7 +57,7 @@ async function main() {
   const kljuc = (d) => `${d.id} ${d.url}`;
   const staro = new Map(prije.dokumenti.map((d) => [kljuc(d), d]));
   const proxy = process.env.HTTPS_PROXY && process.env.NODE_USE_ENV_PROXY === '1';
-  const fetcher = createFetcher({ delayMs: 600, timeoutMs: 20_000, globalLimit: RADNIKA, budgetMs: 3_600_000, ...(proxy && { resolveHost: async () => [] }) });
+  const fetcher = createFetcher({ jezik: jezikZemlje(kod), delayMs: 600, timeoutMs: 20_000, globalLimit: RADNIKA, budgetMs: 3_600_000, ...(proxy && { resolveHost: async () => [] }) });
   const skenovi = new Map();
   const citacSkena = (jezik) => skenovi.get(jezik) ?? skenovi.set(jezik, createOcr({ lang: RJECNIK[jezik] ?? 'eng', maxPages: STRANICA_SKENA, timeoutMs: 120_000 })).get(jezik);
 

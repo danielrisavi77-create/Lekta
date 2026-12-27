@@ -13997,6 +13997,55 @@
     ]
   },
   {
+    "id": "at-karl-franzens-universitat-graz-sve-institut-fur-bildungsforschung-und-padagoginnenbildung-master-inclusive-education",
+    "unitId": "at-karl-franzens-universitat-graz-sve",
+    "name": "Institut für Bildungsforschung und PädagogInnenbildung, Master Inclusive Education",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Institut für Bildungsforschung und PädagogInnenbildung, Master Inclusive Education"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Karl-Franzens-Universität Graz: Studienabschluss im master inclusive education",
+        "url": "https://bildungsforschung.uni-graz.at/de/studienservice/studienabschluss-im-master-inclusive-education/"
+      }
+    ]
+  },
+  {
     "id": "at-karl-franzens-universitat-graz-rechtswissenschaftliche-institut-fur-offentliches-recht",
     "unitId": "at-karl-franzens-universitat-graz-rechtswissenschaftliche",
     "name": "Institut für Öffentliches Recht",
@@ -15160,6 +15209,160 @@
       {
         "title": "Universität für Musik und darstellende Kunst Graz: Leitfaden BA Arbeiten LA Studium ME IME 2023",
         "url": "https://imig.kug.ac.at/fileadmin/03_Microsites/01_Kuenstlerisch_wissenschaftliche_Einheiten/01_Institute/Institut_05_Musikpaedagogik/02_Studium/Downloads/Leitfaden_BA_ArbeitenLA-Studium_ME_IME_2023.pdf"
+      }
+    ]
+  },
+  {
+    "id": "at-universitat-innsbruck-sve-institut-fur-amerikastudien-master-anglistik-und-amerikanistik",
+    "unitId": "at-universitat-innsbruck-sve",
+    "name": "Institut für Amerikastudien, Master Anglistik und Amerikanistik",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Institut für Amerikastudien, Master Anglistik und Amerikanistik"
+    ],
+    "rules": {},
+    "facts": [
+      "Prored: 2 (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [
+      "Preporuka izvora, prored: 2."
+    ],
+    "sources": [
+      {
+        "title": "Universität Innsbruck: Masters thesis",
+        "url": "https://www.uibk.ac.at/en/amerikastudien/studies/ma-anglistik-und-amerikanistik/masters-thesis/"
+      }
+    ]
+  },
+  {
+    "id": "at-universitat-innsbruck-sve-rechtswissenschaftliche-fakultat-institut-fur-theorie-und-zukunft-des-rechts",
+    "unitId": "at-universitat-innsbruck-sve",
+    "name": "Rechtswissenschaftliche Fakultät, Institut für Theorie und Zukunft des Rechts",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Rechtswissenschaftliche Fakultät, Institut für Theorie und Zukunft des Rechts"
+    ],
+    "rules": {},
+    "facts": [
+      "Font: Times New Roman ili Arial (preporuka)",
+      "Veličina slova: 12 ili 11 pt (preporuka)",
+      "Prored: 1,5 (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [
+      "Preporuka izvora, font: Times New Roman ili Arial.",
+      "Preporuka izvora, veličina slova: 12 ili 11 pt.",
+      "Preporuka izvora, prored: 1,5."
+    ],
+    "sources": [
+      {
+        "title": "Universität Innsbruck: Diplom und masterarbeiten",
+        "url": "https://www.uibk.ac.at/de/zukunftsrecht/lehre/diplom-und-masterarbeiten/"
+      }
+    ]
+  },
+  {
+    "id": "at-universitat-innsbruck-sve-institut-fur-sprachwissenschaft",
+    "unitId": "at-universitat-innsbruck-sve",
+    "name": "Institut für Sprachwissenschaft",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Institut für Sprachwissenschaft"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Universität Innsbruck: Wissenschaftliches arbeiten",
+        "url": "https://www.uibk.ac.at/de/sprachwissenschaft/studium/wissenschaftliches-arbeiten/"
+      }
+    ]
+  },
+  {
+    "id": "at-universitat-innsbruck-sve-institut-fur-sprachwissenschaft-master-sprachwissenschaft",
+    "unitId": "at-universitat-innsbruck-sve",
+    "name": "Institut für Sprachwissenschaft, Master Sprachwissenschaft",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Institut für Sprachwissenschaft, Master Sprachwissenschaft"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2,
+        "left": 2.5
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2, lijevo 2,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Universität Innsbruck: Die masterarbeit",
+        "url": "https://www.uibk.ac.at/de/sprachwissenschaft/studium/die-masterarbeit/"
       }
     ]
   },
@@ -16756,6 +16959,47 @@
       {
         "title": "Université de Strasbourg: Livret Guide M2 UA 26 27",
         "url": "https://geographie.unistra.fr/websites/geographie/Alexis/Livret_Guide_M2_UA_26_27.pdf"
+      }
+    ]
+  },
+  {
+    "id": "fr-universite-de-strasbourg-sve-faculte-des-langues-master-llcer-parcours-etudes-moyen-orientales-et-mediterraneennes",
+    "unitId": "fr-universite-de-strasbourg-sve",
+    "name": "Faculté des langues, Master LLCER, parcours Études moyen-orientales et méditerranéennes",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Faculté des langues, Master LLCER, parcours Études moyen-orientales et méditerranéennes"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Université de Strasbourg: Odf cours LJR6LFST LJR3JC03",
+        "url": "https://etudes-hebraiques-et-juives.unistra.fr/formation/master-langues-litteratures-et-civilisations-etrangeres-et-regionales-parcours-etudes-moyen-orientales-et-mediterraneennes-arabes-hebraiques-neo-helleniques-persanes-et-turques/odf-cours-LJR6LFST-16592-LJR3JC03/"
       }
     ]
   },
@@ -24420,6 +24664,82 @@
       {
         "title": "Escola de Enxeñaría de Telecomunicación, Universidad de Vigo: Estudosmet tfmnormativa",
         "url": "https://teleco.uvigo.es/documentos/organizacion-academica/estudosmet-tfmnormativa/"
+      }
+    ]
+  },
+  {
+    "id": "es-universidad-de-vigo-teleco-escola-de-enxenaria-de-telecomunicacion-grao-en-enxenaria-de-tecnoloxias-de-telecomunicacion",
+    "unitId": "es-universidad-de-vigo-teleco",
+    "name": "Escola de Enxeñaría de Telecomunicación, Grao en Enxeñaría de Tecnoloxías de Telecomunicación",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Escola de Enxeñaría de Telecomunicación, Grao en Enxeñaría de Tecnoloxías de Telecomunicación"
+    ],
+    "rules": {
+      "spacing": 1,
+      "checkSpacing": true
+    },
+    "facts": [
+      "Font: Times New Roman ili Baskerville (preporuka)",
+      "Veličina slova: 10 pt (preporuka)",
+      "Prored: 1",
+      "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [
+      "Preporuka izvora, font: Times New Roman ili Baskerville.",
+      "Preporuka izvora, veličina slova: 10 pt.",
+      "Preporuka izvora, margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm."
+    ],
+    "sources": [
+      {
+        "title": "Escola de Enxeñaría de Telecomunicación, Universidad de Vigo: Gett realizacion do tfg",
+        "url": "https://teleco.uvigo.es/documentos/normativa/gett-2/gett_realizacion_do_tfg/"
+      }
+    ]
+  },
+  {
+    "id": "es-universidad-de-vigo-teleco-escola-de-enxenaria-de-telecomunicacion-mestrado-en-enxenaria-de-telecomunicacion",
+    "unitId": "es-universidad-de-vigo-teleco",
+    "name": "Escola de Enxeñaría de Telecomunicación, Mestrado en Enxeñaría de Telecomunicación",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Escola de Enxeñaría de Telecomunicación, Mestrado en Enxeñaría de Telecomunicación"
+    ],
+    "rules": {
+      "spacing": 1,
+      "checkSpacing": true
+    },
+    "facts": [
+      "Font: Times New Roman ili Baskerville (preporuka)",
+      "Veličina slova: 12 pt (preporuka)",
+      "Prored: 1",
+      "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [
+      "Preporuka izvora, font: Times New Roman ili Baskerville.",
+      "Preporuka izvora, veličina slova: 12 pt.",
+      "Preporuka izvora, margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm."
+    ],
+    "sources": [
+      {
+        "title": "Escola de Enxeñaría de Telecomunicación, Universidad de Vigo: Estudosmet tfmnormativa",
+        "url": "https://teleco.uvigo.es/en/documentos/organizacion-academica-en/estudosmet-tfmnormativa/"
       }
     ]
   },

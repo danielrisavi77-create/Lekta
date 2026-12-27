@@ -431,6 +431,16 @@
       "lastVerified": null
     },
     {
+      "profileId": "at-karl-franzens-universitat-graz-sve-institut-fur-bildungsforschung-und-padagoginnenbildung-master-inclusive-education",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
       "profileId": "at-karl-franzens-universitat-graz-sve-institut-fur-erziehungs-und-bildungswissenschaft-masterstudien",
       "scoredMachineCheckable": 1,
       "scoredTotal": 1,
@@ -1109,6 +1119,46 @@
       "ratio": 1,
       "state": "scored",
       "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "at-universitat-innsbruck-sve-institut-fur-amerikastudien-master-anglistik-und-amerikanistik",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 1,
+      "advisory": 1,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "at-universitat-innsbruck-sve-institut-fur-sprachwissenschaft",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "at-universitat-innsbruck-sve-institut-fur-sprachwissenschaft-master-sprachwissenschaft",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "at-universitat-innsbruck-sve-rechtswissenschaftliche-fakultat-institut-fur-theorie-und-zukunft-des-rechts",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 3,
+      "advisory": 3,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
     },
     {
       "profileId": "at-universitat-mozarteum-salzburg-sve-bachelorarbeiten-unterrichtsfacher-me-ime",
@@ -9511,6 +9561,26 @@
       "lastVerified": "2026-12-27"
     },
     {
+      "profileId": "es-universidad-de-vigo-teleco-escola-de-enxenaria-de-telecomunicacion-grao-en-enxenaria-de-tecnoloxias-de-telecomunicacion",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 4,
+      "advisory": 3,
+      "ratio": 0.25,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "es-universidad-de-vigo-teleco-escola-de-enxenaria-de-telecomunicacion-mestrado-en-enxenaria-de-telecomunicacion",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 4,
+      "advisory": 3,
+      "ratio": 0.25,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
       "profileId": "es-universidad-de-vigo-teleco-mestrado-en-enxenaria-de-telecomunicacion",
       "scoredMachineCheckable": 1,
       "scoredTotal": 1,
@@ -12085,6 +12155,16 @@
       "scoredMachineCheckable": 4,
       "scoredTotal": 4,
       "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "fr-universite-de-strasbourg-sve-faculte-des-langues-master-llcer-parcours-etudes-moyen-orientales-et-mediterraneennes",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
       "advisory": 0,
       "ratio": 1,
       "state": "scored",
@@ -15277,6 +15357,26 @@
       "machineCheckable": 3,
       "advisory": 0,
       "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-diplomski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 4,
+      "advisory": 3,
+      "ratio": 0.25,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-zavrsni",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 4,
+      "advisory": 3,
+      "ratio": 0.25,
       "state": "scored",
       "lastVerified": "2026-12-27"
     },
@@ -28081,8 +28181,8 @@
       "lastVerified": "2026-12-24"
     }
   ],
-  "scoredMachineCheckable": 9818,
-  "scoredTotal": 9928,
+  "scoredMachineCheckable": 9836,
+  "scoredTotal": 9946,
   "scoredNonMachineCheckable": 110,
   "nonMachineCheckableByCheckId": {
     "citation-style": 71,

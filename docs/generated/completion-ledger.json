@@ -1468,6 +1468,40 @@
       "pdfClaimLabel": null
     },
     {
+      "profileId": "at-karl-franzens-universitat-graz-sve-institut-fur-bildungsforschung-und-padagoginnenbildung-master-inclusive-education",
+      "unitId": "at-karl-franzens-universitat-graz-sve",
+      "workType": "graduate",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema službenim uputama; automatski popravak pokriva samo opću higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "generic",
+        "citation": "generic",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 4,
+        "scoredTotal": 4,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil",
+        "profil nije u fakultetskoj matrici, pa za njega nema automatskih testova"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
       "profileId": "at-karl-franzens-universitat-graz-sve-institut-fur-erziehungs-und-bildungswissenschaft-masterstudien",
       "unitId": "at-karl-franzens-universitat-graz-sve",
       "workType": "graduate",
@@ -4200,6 +4234,144 @@
       },
       "blockedReasons": [
         "nijedna repair opcija nije ponudjena za ovaj profil",
+        "profil nije u fakultetskoj matrici, pa za njega nema automatskih testova"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "at-universitat-innsbruck-sve-institut-fur-amerikastudien-master-anglistik-und-amerikanistik",
+      "unitId": "at-universitat-innsbruck-sve",
+      "workType": "graduate",
+      "programIds": [],
+      "program": "missing",
+      "rules": "advisory-only",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "E",
+      "claimLabel": "nema bodovanih pravila iz službenog izvora",
+      "assetDetail": {
+        "titlePage": "generic",
+        "citation": "generic",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 0,
+        "scoredTotal": 0,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "strop: bez bodovanog pravila iz sluzbenog izvora razina A nije dostizna nijednim brojem radova",
+        "pravila postoje, ali nijedno nije bodovano (izvor ili verifikacija nedostaju)",
+        "profil nije u fakultetskoj matrici, pa za njega nema automatskih testova"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "at-universitat-innsbruck-sve-institut-fur-sprachwissenschaft",
+      "unitId": "at-universitat-innsbruck-sve",
+      "workType": "seminar",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema službenim uputama; automatski popravak pokriva samo opću higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "generic",
+        "citation": "generic",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 3,
+        "scoredTotal": 3,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil",
+        "profil nije u fakultetskoj matrici, pa za njega nema automatskih testova"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "at-universitat-innsbruck-sve-institut-fur-sprachwissenschaft-master-sprachwissenschaft",
+      "unitId": "at-universitat-innsbruck-sve",
+      "workType": "graduate",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema službenim uputama; automatski popravak pokriva samo opću higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "generic",
+        "citation": "generic",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 4,
+        "scoredTotal": 4,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil",
+        "profil nije u fakultetskoj matrici, pa za njega nema automatskih testova"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "at-universitat-innsbruck-sve-rechtswissenschaftliche-fakultat-institut-fur-theorie-und-zukunft-des-rechts",
+      "unitId": "at-universitat-innsbruck-sve",
+      "workType": "graduate",
+      "programIds": [],
+      "program": "missing",
+      "rules": "advisory-only",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "E",
+      "claimLabel": "nema bodovanih pravila iz službenog izvora",
+      "assetDetail": {
+        "titlePage": "generic",
+        "citation": "generic",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 0,
+        "scoredTotal": 0,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "strop: bez bodovanog pravila iz sluzbenog izvora razina A nije dostizna nijednim brojem radova",
+        "pravila postoje, ali nijedno nije bodovano (izvor ili verifikacija nedostaju)",
         "profil nije u fakultetskoj matrici, pa za njega nema automatskih testova"
       ],
       "pdfProof": null,
@@ -40053,6 +40225,74 @@
       "pdfClaimLabel": null
     },
     {
+      "profileId": "es-universidad-de-vigo-teleco-escola-de-enxenaria-de-telecomunicacion-grao-en-enxenaria-de-tecnoloxias-de-telecomunicacion",
+      "unitId": "es-universidad-de-vigo-teleco",
+      "workType": "final",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema službenim uputama; automatski popravak pokriva samo opću higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "generic",
+        "citation": "generic",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 1,
+        "scoredTotal": 1,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil",
+        "profil nije u fakultetskoj matrici, pa za njega nema automatskih testova"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "es-universidad-de-vigo-teleco-escola-de-enxenaria-de-telecomunicacion-mestrado-en-enxenaria-de-telecomunicacion",
+      "unitId": "es-universidad-de-vigo-teleco",
+      "workType": "graduate",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema službenim uputama; automatski popravak pokriva samo opću higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "generic",
+        "citation": "generic",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 1,
+        "scoredTotal": 1,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil",
+        "profil nije u fakultetskoj matrici, pa za njega nema automatskih testova"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
       "profileId": "es-universidad-de-vigo-teleco-mestrado-en-enxenaria-de-telecomunicacion",
       "unitId": "es-universidad-de-vigo-teleco",
       "workType": "graduate",
@@ -48732,6 +48972,40 @@
       "evidence": {
         "scoredMachineCheckable": 4,
         "scoredTotal": 4,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil",
+        "profil nije u fakultetskoj matrici, pa za njega nema automatskih testova"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "fr-universite-de-strasbourg-sve-faculte-des-langues-master-llcer-parcours-etudes-moyen-orientales-et-mediterraneennes",
+      "unitId": "fr-universite-de-strasbourg-sve",
+      "workType": "graduate",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema službenim uputama; automatski popravak pokriva samo opću higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "generic",
+        "citation": "generic",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 3,
+        "scoredTotal": 3,
         "bulkPending": 0,
         "offeredRepairOptions": 0,
         "facultySpecificRepairOptions": 0,
@@ -59484,6 +59758,72 @@
       "evidence": {
         "scoredMachineCheckable": 3,
         "scoredTotal": 3,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-diplomski",
+      "unitId": "it-conservatorio-di-musica-umberto-giordano-sve",
+      "workType": "graduate",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema službenim uputama; automatski popravak pokriva samo opću higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "generic",
+        "citation": "generic",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 1,
+        "scoredTotal": 1,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-umberto-giordano-sve-zavrsni",
+      "unitId": "it-conservatorio-di-musica-umberto-giordano-sve",
+      "workType": "final",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema službenim uputama; automatski popravak pokriva samo opću higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "generic",
+        "citation": "generic",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 1,
+        "scoredTotal": 1,
         "bulkPending": 0,
         "offeredRepairOptions": 0,
         "facultySpecificRepairOptions": 0,
@@ -103071,83 +103411,83 @@
     }
   ],
   "summary": {
-    "rowCount": 3079,
-    "profileCount": 2808,
+    "rowCount": 3089,
+    "profileCount": 2818,
     "byProgram": {
       "official": 0,
       "derived": 20,
-      "missing": 3057,
+      "missing": 3067,
       "unsupported": 2
     },
     "byRules": {
-      "verified": 2520,
+      "verified": 2528,
       "bulk-pending": 29,
-      "advisory-only": 503,
+      "advisory-only": 505,
       "none": 27
     },
     "byRepair": {
       "faculty-specific": 448,
       "universal-hygiene": 23,
-      "manual-only": 2608
+      "manual-only": 2618
     },
     "byProof": {
       "real-docx-pass": 43,
       "synthetic-pass": 440,
       "review": 0,
-      "not-run": 2596
+      "not-run": 2606
     },
     "byProofSource": {
       "profile": 19,
       "unit-work-type": 24,
-      "none": 3036
+      "none": 3046
     },
     "byAssets": {
       "exact-official": 14,
       "exact-derived": 6,
       "reused": 4,
-      "generic": 3053,
+      "generic": 3063,
       "unknown": 2
     },
     "byTitlePage": {
       "exact-official": 227,
       "exact-derived": 131,
       "reused": 103,
-      "generic": 2616,
+      "generic": 2626,
       "unknown": 2
     },
     "byCitation": {
       "exact-official": 301,
       "exact-derived": 0,
       "reused": 0,
-      "generic": 2776,
+      "generic": 2786,
       "unknown": 2
     },
     "byDeclaration": {
       "exact-official": 53,
       "exact-derived": 0,
       "reused": 0,
-      "generic": 3024,
+      "generic": 3034,
       "unknown": 2
     },
     "byClaim": {
       "A": 40,
       "B": 379,
       "C": 29,
-      "D": 2101,
-      "E": 530
+      "D": 2109,
+      "E": 532
     },
     "byPdfClaim": {
       "A-pdf": 0
     },
-    "programGaps": 3057,
+    "programGaps": 3067,
     "programsWithoutProfile": [
       "fpzg: Združeni interdisciplinarni diplomski studij o jugoistočnoj Europi",
       "pravo: Erasmus Mundus Joint Master – Redesigning the Post-Industrial City (MSc RePIC)"
     ],
     "nationalClaimBlockers": [
-      "3057 redaka nema evidentiran studijski program (sluzbeni Upisnik jos nije sinkroniziran)",
+      "3067 redaka nema evidentiran studijski program (sluzbeni Upisnik jos nije sinkroniziran)",
       "2 evidentiranih programa nema nijedan profil: fpzg: Združeni interdisciplinarni diplomski studij o jugoistočnoj Europi; pravo: Erasmus Mundus Joint Master – Redesigning the Post-Industrial City (MSc RePIC)",
-      "2660 redaka nije na razini A ili B (popravak nije dokazan na dokumentu)"
+      "2670 redaka nije na razini A ili B (popravak nije dokazan na dokumentu)"
     ]
   }
 }

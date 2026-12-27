@@ -9,22 +9,22 @@
     "E": "nema bodovanih pravila iz službenog izvora"
   },
   "counts": {
-    "E": 474,
-    "D": 1900,
+    "E": 476,
+    "D": 1908,
     "B": 371,
     "C": 29,
     "A": 34
   },
   "countsByRegistry": {
     "E": 348,
-    "D": 1345,
+    "D": 1347,
     "B": 371,
     "C": 29,
     "A": 34
   },
   "countsByLegalDepartment": {
-    "D": 555,
-    "E": 126
+    "D": 561,
+    "E": 128
   },
   "proofNotes": {
     "profile": "",
@@ -158,6 +158,7 @@
     "at-karl-franzens-universitat-graz-rechtswissenschaftliche-institut-fur-offentliches-recht": "D",
     "at-karl-franzens-universitat-graz-sve-department-of-environmental-systems-sciences": "E",
     "at-karl-franzens-universitat-graz-sve-institut-fur-bewegungswissenschaften-sport-und-gesundheit": "E",
+    "at-karl-franzens-universitat-graz-sve-institut-fur-bildungsforschung-und-padagoginnenbildung-master-inclusive-education": "D",
     "at-karl-franzens-universitat-graz-sve-institut-fur-erziehungs-und-bildungswissenschaft-masterstudien": "D",
     "at-karl-franzens-universitat-graz-sve-institut-fur-geographie-und-raumforschung": "E",
     "at-karl-franzens-universitat-graz-sve-institut-fur-operations-und-information-systems": "E",
@@ -226,6 +227,10 @@
     "at-universitat-fur-musik-und-darstellende-kunst-graz-sve-lehramtsstudium-musikerziehung-instrumentalmusikerziehung": "D",
     "at-universitat-innsbruck-fakultat-fur-lehrerinnenbildung-institut-fur-fachdidaktik-bereich-didaktik-der-sprachen": "D",
     "at-universitat-innsbruck-fakultat-fur-lehrerinnenbildung-institut-fur-fachdidaktik-bereich-didaktik-der-sprachen-zavrsni": "D",
+    "at-universitat-innsbruck-sve-institut-fur-amerikastudien-master-anglistik-und-amerikanistik": "E",
+    "at-universitat-innsbruck-sve-institut-fur-sprachwissenschaft": "D",
+    "at-universitat-innsbruck-sve-institut-fur-sprachwissenschaft-master-sprachwissenschaft": "D",
+    "at-universitat-innsbruck-sve-rechtswissenschaftliche-fakultat-institut-fur-theorie-und-zukunft-des-rechts": "E",
     "at-universitat-mozarteum-salzburg-sve-bachelorarbeiten-unterrichtsfacher-me-ime": "D",
     "at-universitat-mozarteum-salzburg-sve-instrumentalstudium-konzertfach-bachelor-und-masterstudien": "D",
     "at-universitat-mozarteum-salzburg-sve-studien-gesang-lied-oper-und-musiktheater": "D",
@@ -1066,6 +1071,8 @@
     "es-universidad-de-vigo-fets-zavrsni": "D",
     "es-universidad-de-vigo-fisioterapia-master-universitario-en-exercicio-terapeutico-en-fisioterapia": "D",
     "es-universidad-de-vigo-mar-zavrsni": "D",
+    "es-universidad-de-vigo-teleco-escola-de-enxenaria-de-telecomunicacion-grao-en-enxenaria-de-tecnoloxias-de-telecomunicacion": "D",
+    "es-universidad-de-vigo-teleco-escola-de-enxenaria-de-telecomunicacion-mestrado-en-enxenaria-de-telecomunicacion": "D",
     "es-universidad-de-vigo-teleco-mestrado-en-enxenaria-de-telecomunicacion": "D",
     "es-universidad-de-vigo-teleco-zavrsni": "D",
     "es-universidad-de-vigo-webfdxp-master-universitario-en-direccion-publica-y-liderazgo-institucional": "D",
@@ -1324,6 +1331,7 @@
     "fr-universite-de-strasbourg-faculte-de-chirurgie-dentaire-these-d-exercice": "D",
     "fr-universite-de-strasbourg-faculte-des-langues-licence-llcer-etudes-hebraiques-et-juives": "D",
     "fr-universite-de-strasbourg-faculte-des-sciences-sociales-institut-de-sociologie-master-inedite": "D",
+    "fr-universite-de-strasbourg-sve-faculte-des-langues-master-llcer-parcours-etudes-moyen-orientales-et-mediterraneennes": "D",
     "fr-universite-de-strasbourg-sve-master-urbanisme-et-amenagement-parcours-audt": "D",
     "fr-universite-de-toulon-seatech-diplomski": "E",
     "fr-universite-de-toulon-sve-diplomski": "E",
@@ -1643,6 +1651,8 @@
     "it-conservatorio-di-musica-lucio-campiani-sve-zavrsni": "D",
     "it-conservatorio-di-musica-nino-rota-sve-diplomski": "D",
     "it-conservatorio-di-musica-nino-rota-sve-zavrsni": "D",
+    "it-conservatorio-di-musica-umberto-giordano-sve-diplomski": "D",
+    "it-conservatorio-di-musica-umberto-giordano-sve-zavrsni": "D",
     "it-conservatorio-di-musica-vecchi-tonelli-sve-diplomski": "D",
     "it-conservatorio-di-musica-vecchi-tonelli-sve-zavrsni": "D",
     "it-libera-universita-carlo-cattaneo-sve-diplomski": "D",

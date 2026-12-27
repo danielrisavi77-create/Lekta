@@ -3,6 +3,7 @@
  *
  *   npm run svijet:zemlja -- <kod>                    sto zemlji nedostaje (izlaz 1 dok nije potpuna)
  *   npm run svijet:zemlja -- <kod> pripremi <krug...> mjeri krug prema oglednom popisu i slaze snopove za citanje
+ *                                                     s --dopuna zemlja koja vec ima pravila cita i krug slabijeg odziva
  *   npm run svijet:zemlja -- <kod> slozi              odgovori citaca -> potvrda, samo ono sto slijedi iz citata
  *   npm run svijet:zemlja -- <kod> dovrsi             izvori, prijepisi, tekst, profili i projekcije
  *
@@ -18,6 +19,7 @@ import { stranicaUmjestoDokumenta } from '../../discovery/svijet/pravila.mjs';
 import { greskeOblika } from '../../discovery/svijet/provjeri-potvrdu.mjs';
 import { sha256 } from '../source-watch/extract.mjs';
 import { createFetcher } from '../source-watch/fetcher.mjs';
+import { jezikZemlje } from '../../discovery/svijet/jezik.mjs';
 import { createOcr } from '../source-watch/ocr.mjs';
 import { createReader } from '../source-watch/reader.mjs';
 import { fileMightNamePerson } from '../source-watch/text.mjs';
@@ -32,7 +34,9 @@ const ZNAKOVA_U_SNOPU = 60_000;
 const RADNIKA = 12;
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
-const [kod = '', korak, ...krugovi] = process.argv.slice(2);
+const [kod = '', korak, ...ostalo] = process.argv.slice(2);
+const dopuna = ostalo.includes('--dopuna');
+const krugovi = ostalo.filter((a) => a !== '--dopuna');
 const put = (rel: string): string => join(ROOT, rel);
 const json = <T,>(rel: string): T | null => (existsSync(put(rel)) ? JSON.parse(readFileSync(put(rel), 'utf8')) as T : null);
 const spremi = (rel: string, x: unknown): void => writeFileSync(put(rel), `${JSON.stringify(x, null, 1)}\n`);
@@ -76,7 +80,9 @@ async function pripremi(): Promise<void> {
     .filter((n) => n.ustanova.startsWith(`${kod}-`));
   const mjera = odziv(ogledni, nalazi.map((n) => n.url));
   console.log(`odziv: ${mjera.nadeno}/${ogledni.length} poznatih dokumenata`);
-  if (mjera.nadeno < ogledni.length * NAJMANJI_ODZIV) throw new Error(`premalo za citanje, propusteno:\n${mjera.propusteno.map((u) => `  - ${u}`).join('\n')}`);
+  // Prvi krug mora biti dovoljno dubok; dopuna samo dodaje nove dokumente zemlji koja pravila vec ima.
+  if (dopuna && !json<Potvrda>(potvrdaPut)?.zapisi.length) throw new Error(`${kod}: --dopuna trazi zemlju koja vec ima pravila`);
+  if (!dopuna && mjera.nadeno < ogledni.length * NAJMANJI_ODZIV) throw new Error(`premalo za citanje, propusteno:\n${mjera.propusteno.map((u) => `  - ${u}`).join('\n')}`);
 
   const jedinice = new Set(popis!.ustanove.flatMap((u) => u.sastavnice.map((s) => s.id)));
   const poznato = new Set((json<Potvrda>(potvrdaPut)?.zapisi ?? []).flatMap((z) => z.dokumenti));
@@ -85,7 +91,7 @@ async function pripremi(): Promise<void> {
   mkdirSync(put(`${RAD}/tekst`), { recursive: true });
   for (const f of readdirSync(put(RAD))) if (/^(?:snop|odg)-/.test(f)) rmSync(put(`${RAD}/${f}`));
   const proxy = process.env.HTTPS_PROXY && process.env.NODE_USE_ENV_PROXY === '1';
-  const mreza = createFetcher({ delayMs: 600, timeoutMs: 20_000, globalLimit: RADNIKA, budgetMs: 3_600_000, ...(proxy && { resolveHost: async () => [] }) });
+  const mreza = createFetcher({ jezik: jezikZemlje(kod), delayMs: 600, timeoutMs: 20_000, globalLimit: RADNIKA, budgetMs: 3_600_000, ...(proxy && { resolveHost: async () => [] }) });
   const ocr = createOcr({ lang: opis!.ocr![0], maxPages: 40, timeoutMs: 120_000 });
   const dokumenti = new Map<string, Dokument>();
   const nedostupno: string[] = [];

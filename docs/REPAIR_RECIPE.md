@@ -16,7 +16,7 @@ svoju, pecenu vrijednost iz ovog istog recepta (`data/generated/repair-params-by
 vidi `src/repair/param-authority.ts`) i klijentovu ignorira. Klijentov `params` vrijedi jos
 samo tamo gdje fakultetskog pravila nema (univerzalna higijena), i to se biljezi u odgovoru
 (`paramSources`). Zato je recept po fakultetu izrazen kao PODACI, ne kao tekst:
-jedna masina, `2127` skupova vrijednosti.
+jedna masina, `2129` skupova vrijednosti.
 
 Vrijednosti dolaze iz onoga sto zivi engine stvarno cita (`rules` profila; ciljane
 vrijednosti racuna `paramsForCheck` u `src/ui/repair-items.ts`), a provenijencija
@@ -25,10 +25,10 @@ pravilo nije vezano uz potvrdjen izvor - ne nagadja se.
 
 ## Opseg
 
-- profila: **2127**
+- profila: **2129**
 - s popravkom po UPUTI FAKULTETA: **464**
-- samo univerzalna higijena (prazni odlomci), bez potvrdjenih tehnickih pravila: **1663**
-- ukupno stavki recepta: **6670**
+- samo univerzalna higijena (prazni odlomci), bez potvrdjenih tehnickih pravila: **1665**
+- ukupno stavki recepta: **6674**
 
 Sto se NE popravlja automatski: sadrzaj, argument, citati i literatura (osim provjere
 postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
@@ -7668,6 +7668,8 @@ nametali vrijednost koju fakultet nije propisao.
 - `it-conservatorio-di-musica-lucio-campiani-sve-zavrsni` (Conservatorio di Musica "Lucio Campiani" · završni rad)
 - `it-conservatorio-di-musica-nino-rota-sve-diplomski` (Conservatorio di Musica Nino Rota · magistarski rad)
 - `it-conservatorio-di-musica-nino-rota-sve-zavrsni` (Conservatorio di Musica Nino Rota · završni rad)
+- `it-conservatorio-di-musica-umberto-giordano-sve-diplomski` (Conservatorio di Musica Umberto Giordano · magistarski rad)
+- `it-conservatorio-di-musica-umberto-giordano-sve-zavrsni` (Conservatorio di Musica Umberto Giordano · završni rad)
 - `it-conservatorio-di-musica-vecchi-tonelli-sve-diplomski` (Conservatorio di musica "Vecchi Tonelli" · magistarski rad)
 - `it-conservatorio-di-musica-vecchi-tonelli-sve-zavrsni` (Conservatorio di musica "Vecchi Tonelli" · završni rad)
 - `it-libera-universita-carlo-cattaneo-sve-diplomski` (Libera Università Carlo Cattaneo · magistarski rad)

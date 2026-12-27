@@ -568,6 +568,84 @@
         "verifiedHash": "764175864a87d6940ceb05bd43f73c975fa246577d5c8c4aeec621ea713d37db"
       }
     ],
+    "fr-universite-de-strasbourg-sve-faculte-des-langues-master-llcer-parcours-etudes-moyen-orientales-et-mediterraneennes": [
+      {
+        "ruleId": "fr-universite-de-strasbourg-sve-faculte-des-langues-master-llcer-parcours-etudes-moyen-orientales-et-mediterraneennes--font",
+        "checkId": "font",
+        "value": [
+          "Times New Roman"
+        ],
+        "category": "format",
+        "label": "Font",
+        "modality": "directive",
+        "scope": "body",
+        "modalitySource": "agent-read",
+        "authority": "general",
+        "sourceId": "fr-odf-cours-ljr6lfst-16592-ljr3jc03",
+        "sourcePage": "odlomak 93",
+        "quote": "interligne 1,5, Times New Roman 12 pts",
+        "machineCheckable": true,
+        "autoFixable": false,
+        "fixerId": null,
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
+        "reviewedBy": null,
+        "lastVerified": "2026-12-27",
+        "confirmedVia": "agent-owner-order",
+        "verifiedHash": "b4adc493c4d6e3d7623a647cb32e7edd13375135cde1307cd2f4a34acd694bba"
+      },
+      {
+        "ruleId": "fr-universite-de-strasbourg-sve-faculte-des-langues-master-llcer-parcours-etudes-moyen-orientales-et-mediterraneennes--font-size",
+        "checkId": "font-size",
+        "value": [
+          12
+        ],
+        "category": "format",
+        "label": "Veličina slova",
+        "modality": "directive",
+        "scope": "body",
+        "modalitySource": "agent-read",
+        "authority": "general",
+        "sourceId": "fr-odf-cours-ljr6lfst-16592-ljr3jc03",
+        "sourcePage": "odlomak 93",
+        "quote": "Times New Roman 12 pts",
+        "machineCheckable": true,
+        "autoFixable": false,
+        "fixerId": null,
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
+        "reviewedBy": null,
+        "lastVerified": "2026-12-27",
+        "confirmedVia": "agent-owner-order",
+        "verifiedHash": "b4adc493c4d6e3d7623a647cb32e7edd13375135cde1307cd2f4a34acd694bba"
+      },
+      {
+        "ruleId": "fr-universite-de-strasbourg-sve-faculte-des-langues-master-llcer-parcours-etudes-moyen-orientales-et-mediterraneennes--line-spacing",
+        "checkId": "line-spacing",
+        "value": 1.5,
+        "category": "format",
+        "label": "Prored",
+        "modality": "directive",
+        "scope": "body",
+        "modalitySource": "agent-read",
+        "authority": "general",
+        "sourceId": "fr-odf-cours-ljr6lfst-16592-ljr3jc03",
+        "sourcePage": "odlomak 93",
+        "quote": "interligne 1,5",
+        "machineCheckable": true,
+        "autoFixable": false,
+        "fixerId": null,
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
+        "reviewedBy": null,
+        "lastVerified": "2026-12-27",
+        "confirmedVia": "agent-owner-order",
+        "verifiedHash": "b4adc493c4d6e3d7623a647cb32e7edd13375135cde1307cd2f4a34acd694bba"
+      }
+    ],
     "fr-universite-de-strasbourg-faculte-de-chirurgie-dentaire-these-d-exercice": [
       {
         "ruleId": "fr-universite-de-strasbourg-faculte-de-chirurgie-dentaire-these-d-exercice--font",

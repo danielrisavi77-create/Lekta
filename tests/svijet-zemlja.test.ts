@@ -2,6 +2,7 @@ import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { dodaj, konkretnihPodataka, neskladCitata, odlomci, odziv, zaCitanje, type Procitano } from '../scripts/svijet/citanje.mts';
 import { cjeline, imaVrste } from '../scripts/svijet/izvori.mts';
+import { jezikZemlje } from '../discovery/svijet/jezik.mjs';
 
 const popis = { ustanove: [{ naziv: 'Sveuciliste A', sastavnice: [{ id: 'xx-a-sve', naziv: 'Sveuciliste A' }, { id: 'xx-a-pravo', naziv: 'Pravo' }] }] };
 const procitano = (x: Partial<Procitano> = {}): Procitano => ({ id: 'xx-a-pravo', url: 'https://a.example/upute.pdf', vrste: ['diplomski'], pravila: { velicina: { v: 12, c: 'Schriftgröße 12 Punkt' } }, ...x });
@@ -55,6 +56,11 @@ describe('slaganje potvrde', () => {
     expect(odbijeno).toHaveLength(4);
     expect(odbijeno[2]).toContain('ne slijedi iz citata: velicina 11');
   });
+  it('prored ispisan rijecju ili razlomkom priznaje samo kao tu vrijednost', () => {
+    const prored = (v: number, c: string): number => dodaj([], [procitano({ pravila: { prored: { v, c } } })], popis).zapisi.length;
+    expect([prored(1, 'texto terán interlineado sinxelo'), prored(1.5, 'interlinea 1 e ½'), prored(1.5, 'Zeilenabstand 1½')]).toEqual([1, 1, 1]);
+    expect([prored(1, 'interlinea 1 e ½'), prored(2, 'texto terán interlineado sinxelo')]).toEqual([0, 0]);
+  });
 });
 
 describe('zemlja prije objave', () => {
@@ -79,5 +85,14 @@ describe('zemlja prije objave', () => {
     const t = (await cjeline(new TextEncoder().encode(html), 'html')).join(' ');
     expect(t).toContain('Schriftgröße 12');
     expect(t).toContain('Rand 3 cm');
+  });
+});
+
+describe('jezik zahtjeva', () => {
+  it('stranica se trazi na jeziku zemlje, a engleski je zadnji', () => {
+    expect(jezikZemlje('de')).toMatch(/^de,en;q=/);
+    expect(jezikZemlje('ba')).toMatch(/^bs,hr;q=0\.\d,sr;q=0\.\d,en;q=0\.\d$/);
+    expect(jezikZemlje('in')).toMatch(/^en,hi;q=/);
+    expect(jezikZemlje('xx')).toBe('en');
   });
 });

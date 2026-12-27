@@ -2,7 +2,7 @@
 
 > Profili bez ijednog stvarnog DOCX uzorka za real-corpus testiranje, rangirani silazno po broju ponudjenih repair opcija (offeredOptionCount) - gdje bi sljedeci stvarni uzorak najvise vrijedio. Izvor: docs/generated/faculty-matrix.json (`npm run repair-faculty-matrix`).
 
-Ukupno profila bez uzorka: **2122/2127**.
+Ukupno profila bez uzorka: **2124/2129**.
 
 ## Akademija dramske umjetnosti (adu)
 
@@ -2964,6 +2964,11 @@ Ukupno profila bez uzorka: **2122/2127**.
 
 - **it-conservatorio-di-musica-nino-rota-sve-diplomski** — 0 ponudjenih opcija
 - **it-conservatorio-di-musica-nino-rota-sve-zavrsni** — 0 ponudjenih opcija
+
+## it-conservatorio-di-musica-umberto-giordano-sve (it-conservatorio-di-musica-umberto-giordano-sve)
+
+- **it-conservatorio-di-musica-umberto-giordano-sve-diplomski** — 0 ponudjenih opcija
+- **it-conservatorio-di-musica-umberto-giordano-sve-zavrsni** — 0 ponudjenih opcija
 
 ## it-conservatorio-di-musica-vecchi-tonelli-sve (it-conservatorio-di-musica-vecchi-tonelli-sve)
 

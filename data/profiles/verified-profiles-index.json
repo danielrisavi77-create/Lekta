@@ -25141,6 +25141,28 @@
     "status": "partial"
   },
   {
+    "id": "it-conservatorio-di-musica-umberto-giordano-sve-zavrsni",
+    "unitId": "it-conservatorio-di-musica-umberto-giordano-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-conservatorio-di-musica-umberto-giordano-sve-diplomski",
+    "unitId": "it-conservatorio-di-musica-umberto-giordano-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
     "id": "it-universita-degli-studi-di-foggia-dipartimento-di-studi-zavrsni",
     "unitId": "it-universita-degli-studi-di-foggia-dipartimento-di-studi",
     "programs": [

@@ -267,6 +267,12 @@
     "toc",
     "page-numbers"
   ],
+  "at-karl-franzens-universitat-graz-sve-institut-fur-bildungsforschung-und-padagoginnenbildung-master-inclusive-education": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
   "at-karl-franzens-universitat-graz-sve-institut-fur-erziehungs-und-bildungswissenschaft-masterstudien": [
     "font",
     "font-size",
@@ -821,6 +827,39 @@
     "page-numbers"
   ],
   "at-universitat-innsbruck-fakultat-fur-lehrerinnenbildung-institut-fur-fachdidaktik-bereich-didaktik-der-sprachen-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "at-universitat-innsbruck-sve-institut-fur-amerikastudien-master-anglistik-und-amerikanistik": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "at-universitat-innsbruck-sve-institut-fur-sprachwissenschaft": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "at-universitat-innsbruck-sve-institut-fur-sprachwissenschaft-master-sprachwissenschaft": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "at-universitat-innsbruck-sve-rechtswissenschaftliche-fakultat-institut-fur-theorie-und-zukunft-des-rechts": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
     "justify",
     "paper-size",
     "toc",
@@ -7046,6 +7085,24 @@
     "toc",
     "page-numbers"
   ],
+  "es-universidad-de-vigo-teleco-escola-de-enxenaria-de-telecomunicacion-grao-en-enxenaria-de-tecnoloxias-de-telecomunicacion": [
+    "font",
+    "font-size",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-vigo-teleco-escola-de-enxenaria-de-telecomunicacion-mestrado-en-enxenaria-de-telecomunicacion": [
+    "font",
+    "font-size",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
   "es-universidad-de-vigo-teleco-mestrado-en-enxenaria-de-telecomunicacion": [
     "font",
     "font-size",
@@ -8734,6 +8791,13 @@
     "page-numbers"
   ],
   "fr-universite-de-strasbourg-faculte-des-sciences-sociales-institut-de-sociologie-master-inedite": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-de-strasbourg-sve-faculte-des-langues-master-llcer-parcours-etudes-moyen-orientales-et-mediterraneennes": [
+    "margins",
     "justify",
     "paper-size",
     "toc",
@@ -10998,6 +11062,24 @@
   ],
   "it-conservatorio-di-musica-nino-rota-sve-zavrsni": [
     "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-conservatorio-di-musica-umberto-giordano-sve-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-conservatorio-di-musica-umberto-giordano-sve-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
     "justify",
     "paper-size",
     "toc",
