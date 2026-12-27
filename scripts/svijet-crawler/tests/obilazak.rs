@@ -39,6 +39,13 @@ async fn posluzitelj(pretraga_radi: bool) -> (String, Dnevnik) {
                         "/thesis" if prvi_put => ("500 Internal Server Error", String::new()),
                         "/thesis" => ("200 OK", format!("<title>Thesis guidelines</title><p>{UPUTA}</p>")),
                         "/document" => ("200 OK", "<title>Documents</title><embed src='/shown.pdf'><a href='/document/download/7'>Download</a>".to_string()),
+                        // Cijeli web u jednoj mapi: uputa je iza vise stranica nego sto odjeljak daje odmah.
+                        "/mapa/" => ("200 OK", (1..=9).map(|i| format!("<a href='/static/s{i}'>Department {i}</a>")).collect()),
+                        "/static/s9" | "/static/s1" => ("200 OK", "<title>Department</title><a href='/thesis'>Thesis guidelines</a>".to_string()),
+                        // Posluzitelj koji nakratko zapne usred obilaska.
+                        "/zastoj/" => ("200 OK", (1..=5).map(|i| format!("<a href='/spor/{i}'>Thesis {i}</a>")).collect()),
+                        x if x.starts_with("/spor/") && d.lock().unwrap().iter().filter(|x| x.1.starts_with("/spor/")).count() <= 4 => ("503 Service Unavailable", String::new()),
+                        x if x.starts_with("/static/") || x.starts_with("/spor/") => ("200 OK", "<title>Department</title>".to_string()),
                         _ => ("404 Not Found", String::new()),
                     };
                     let o = if uvjetno { "HTTP/1.1 304 Not Modified\r\n\r\n".to_string() } else { format!("HTTP/1.1 {kod}\r\ncontent-type: {}\r\netag: \"a\"\r\ncontent-length: {}\r\n\r\n{t}", if put == "/robots.txt" { "text/plain" } else { "text/html" }, t.len()) };
@@ -104,4 +111,24 @@ async fn spora_pretraga_ne_odbacuje_web() {
     obidi(u, vec![], okolina(1)).await;
     let d = dnevnik.lock().unwrap();
     assert!(d.iter().any(|x| x.1 == "/info"), "obicne stranice citaju se i kad pretraga ne odgovara: {d:?}");
+}
+
+async fn obilazak_puta(put: &str) -> Vec<String> {
+    let (url, dnevnik) = posluzitelj(true).await;
+    let u = Ustanova { id: "u".into(), drzava: "HR".into(), jezik: "en".into(), url: format!("{}{put}/", url) };
+    obidi(u, vec![], s_granicama(1, 60, 60)).await;
+    let d = dnevnik.lock().unwrap();
+    d.iter().map(|x| x.1.clone()).collect()
+}
+
+#[tokio::test]
+async fn web_u_jednoj_mapi_cita_se_do_kraja() {
+    let d = obilazak_puta("mapa").await;
+    assert_eq!(d.iter().filter(|x| x.starts_with("/static/")).count(), 9, "{d:?}");
+}
+
+#[tokio::test]
+async fn kratki_zastoj_ne_prekida_obilazak() {
+    let d = obilazak_puta("zastoj").await;
+    assert!((1..=5).all(|i| d.iter().any(|x| *x == format!("/spor/{i}"))), "{d:?}");
 }
