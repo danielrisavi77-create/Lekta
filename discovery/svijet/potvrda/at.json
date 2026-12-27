@@ -1,0 +1,1995 @@
+{
+ "zemlja": "at",
+ "provjereno": "2026-12-27",
+ "provjerio": "agent, po izricitom nalogu vlasnika",
+ "nacin": "svaki citat usporeden sa svjeze preuzetim dokumentom, skenovi procitani lokalnim OCR-om",
+ "zapisi": [
+  {
+   "id": "at-bertha-von-suttner-privatuniversitat-st-polten-gmbh-sve",
+   "unos": "at-bertha-von-suttner-privatuniversitat-st-polten-gmbh-sve-1",
+   "ustanova": "Bertha von Suttner Privatuniversität St. Pölten GmbH",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Times New Roman"
+     ],
+     "citat": "Schriftart: Arial 11pt oder Times New Roman 12pt"
+    },
+    "velicina": {
+     "vrijednost": [
+      11,
+      12
+     ],
+     "citat": "Schriftart: Arial 11pt oder Times New Roman 12pt"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand: 1,5-zeilig"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "Seitenränder: innerer Rand 3 cm, oben, unten und äußerer Rand je 2,5 cm"
+    }
+   },
+   "dokumenti": [
+    "https://suttneruni.at/sites/default/files/2021-02/BSU%20Richtlinien%20Abschlussarbeiten_20210208.pdf"
+   ]
+  },
+  {
+   "id": "at-karl-franzens-universitat-graz-rechtswissenschaftliche-fakultat",
+   "unos": "at-karl-franzens-universitat-graz-rechtswissenschaftliche-fakultat-1",
+   "ustanova": "Karl-Franzens-Universität Graz",
+   "jedinica": "Rechtswissenschaftliche Fakultät",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Institut für Öffentliches Recht"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Als Schriftart ist Times New Roman zu verwenden."
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Schriftgröße: 12 Punkt im Fließtext"
+    }
+   },
+   "dokumenti": [
+    "https://static.uni-graz.at/fileadmin/_files/_rewi_sites/_oeffentliches-recht/DA_Diss/Bezemek_Diplomarbeits-Leitfaden.pdf"
+   ]
+  },
+  {
+   "id": "at-karl-franzens-universitat-graz-sve",
+   "unos": "at-karl-franzens-universitat-graz-sve-1",
+   "ustanova": "Karl-Franzens-Universität Graz",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Institut für Operations und Information Systems"
+   },
+   "pravila": {
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "soll im Allgemeinen 60-80 A4-Seiten (eineinhalbzeilig)",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Die Ränder sind so zu wählen, dass die Arbeit auch nach dem Binden gut les-\nbar ist (mindestens 2,5 cm)",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://static.uni-graz.at/fileadmin/_files/_sowi_sites/_operations/Lehre/Richtlinien/MA-Richtlinien_BA_WI-abSS21.pdf"
+   ]
+  },
+  {
+   "id": "at-kirchliche-padagogische-hochschule-wien-niederosterreich-sve",
+   "unos": "at-kirchliche-padagogische-hochschule-wien-niederosterreich-sve-1",
+   "ustanova": "Kirchliche Pädagogische Hochschule Wien/Niederösterreich",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Masterstudium Lehramt Primarstufe"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Calibri",
+      "Times New Roman"
+     ],
+     "citat": "Standardschrift: Calibri oder Times New Roman"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Text: Schriftgröße 12pt"
+    },
+    "prored": {
+     "vrijednost": 1.3,
+     "citat": "Zeilenabstand: 1,3"
+    }
+   },
+   "dokumenti": [
+    "https://kphvie.ac.at/fileadmin/Dateien_KPH/Ausbildung_Allgemein/Masterstudium_Primarstufe/MA_Dokumentvorlage_Primarstufe_20250911.docx"
+   ]
+  },
+  {
+   "id": "at-kirchliche-padagogische-hochschule-wien-niederosterreich-sve",
+   "unos": "at-kirchliche-padagogische-hochschule-wien-niederosterreich-sve-2",
+   "ustanova": "Kirchliche Pädagogische Hochschule Wien/Niederösterreich",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Bachelorstudium Lehramt Primarstufe"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Calibri",
+      "Times New Roman"
+     ],
+     "citat": "Standardschrift: Calibri oder Times New Roman"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Text: Schriftgröße 12pt"
+    },
+    "prored": {
+     "vrijednost": 1.3,
+     "citat": "Zeilenabstand: 1,3"
+    }
+   },
+   "dokumenti": [
+    "https://kphvie.ac.at/fileadmin/Dateien_KPH/Ausbildung_Allgemein/Bachelorarbeit/BA_Dokumentvorlage_Primarstufe_20261019.docx"
+   ]
+  },
+  {
+   "id": "at-kirchliche-padagogische-hochschule-wien-niederosterreich-sve",
+   "unos": "at-kirchliche-padagogische-hochschule-wien-niederosterreich-sve-3",
+   "ustanova": "Kirchliche Pädagogische Hochschule Wien/Niederösterreich",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Hochschullehrgänge mit Bachelorabschluss"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Times New Roman"
+     ],
+     "citat": "„Arial“, 12pt-Schrift bzw. „Times New Roman“, 12pt-Schrift"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "„Arial“, 12pt-Schrift bzw. „Times New Roman“, 12pt-Schrift"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "1 1⁄2 Zeilenabstand für den Fließtext"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 3,
+      "desno": 2
+     },
+     "citat": "Seitenränder: links 3 cm, oben, unten, rechts 2 cm"
+    }
+   },
+   "dokumenti": [
+    "https://kphvie.ac.at/fileadmin/Dateien_KPH/Zentrum_f_Weiterbildung/05_Abgabe_der_Bachelor-_Masterarbeit_in_der_Weiterbildung/02_Abgabe_Bachelorarbeit/01_KPH-ZfWB_Handbuch_Bachelorarbeit_2026-10.pdf"
+   ]
+  },
+  {
+   "id": "at-medizinische-universitat-innsbruck-sve",
+   "unos": "at-medizinische-universitat-innsbruck-sve-1",
+   "ustanova": "Medizinische Universität Innsbruck",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski",
+    "doktorski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Schriftgröße 11 pt. und ein leicht lesbarer Font wie Arial"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "soll für den reinen Text 1,5-facher Zeilenabstand"
+    }
+   },
+   "napomena": "Zadan samo desni korekturni rub 2,5 cm",
+   "dokumenti": [
+    "https://www.i-med.ac.at/studium/formulare/phd/richtlinie-zur-erstellung-einer-diplomarbeit-und-masterarbeit_19-12-2018.pdf"
+   ]
+  },
+  {
+   "id": "at-medizinische-universitat-wien-sve",
+   "unos": "at-medizinische-universitat-wien-sve-1",
+   "ustanova": "Medizinische Universität Wien",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "opseg": {
+    "odsjek": "Doctoral Programme of Applied Medical Science (UN790)"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "Arial 11 pt; line spacing: 1,5 lines; margin: 2-3 cm",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Arial 11 pt; line spacing: 1,5 lines; margin: 2-3 cm",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Arial 11 pt; line spacing: 1,5 lines; margin: 2-3 cm",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.meduniwien.ac.at/web/studierende/mein-studium/doctoral-programme-of-applied-medical-science-un-790-202/doctoral-thesis/doctoral-thesis-submission/"
+   ]
+  },
+  {
+   "id": "at-medizinische-universitat-wien-sve",
+   "unos": "at-medizinische-universitat-wien-sve-2",
+   "ustanova": "Medizinische Universität Wien",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "opseg": {
+    "odsjek": "PhD-Studium"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "Text should be typed in Arial 11, black, 1.5 spacing, justified."
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Text should be typed in Arial 11, black, 1.5 spacing, justified."
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Text should be typed in Arial 11, black, 1.5 spacing, justified."
+    }
+   },
+   "dokumenti": [
+    "https://www.meduniwien.ac.at/web/fileadmin/content/serviceeinrichtungen/studienabteilung/studium/PhD/PDF_2024/Final_thesis_submission_checklist_08.2025.pdf"
+   ]
+  },
+  {
+   "id": "at-montanuniversitat-leoben-sve",
+   "unos": "at-montanuniversitat-leoben-sve-1",
+   "ustanova": "Montanuniversität Leoben",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Lehrstuhl Wirtschafts- und Betriebswissenschaften"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "Schriftart und Text Arial 11pt",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Schriftart und Text Arial 11pt",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.2,
+     "citat": "Zeilenabstand TextMehrfach 1,2 pt",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "Seitenränder links 35 mm\nrechts 25 mm\noben 25 mm\nunten 25 mm",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://wbw.unileoben.ac.at/fileadmin/shares/unileoben/lehrstuehle_department_institute/wbw/docs/2023_Vorlage-Abschlussarbeit_WBW_Rev10_DE.docx"
+   ]
+  },
+  {
+   "id": "at-padagogische-hochschule-steiermark-sve",
+   "unos": "at-padagogische-hochschule-steiermark-sve-1",
+   "ustanova": "Pädagogische Hochschule Steiermark",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Bachelorstudium Lehramt Primarstufe (180 ECTS-AP)"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Schriftgröße: 12 Punkt"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand: 1,5-zeilig"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "Ränder: links 3,5 cm, rechts 2,5 cm, oben und unten je 2,0 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.phst.at/fileadmin/Redakteure/Dokumente/ZIDAs/Studienabteilung/leitlinie-bachelorarbeit-primar_v2_2026-02-26.pdf"
+   ]
+  },
+  {
+   "id": "at-padagogische-hochschule-steiermark-sve",
+   "unos": "at-padagogische-hochschule-steiermark-sve-2",
+   "ustanova": "Pädagogische Hochschule Steiermark",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Bachelorstudium Lehramt Primarstufe (240 ECTS-AP)"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Schriftgröße: 12 Punkt"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand: 1,5-zeilig"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "Ränder: links 3,5 cm, rechts 2,5 cm, oben und unten je 2,0 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.phst.at/fileadmin/Redakteure/Dokumente/ZIDAs/Studienabteilung/leitlinie-bachelorarbeit-primar-240-ec_v2_2026-02-26.pdf"
+   ]
+  },
+  {
+   "id": "at-padagogische-hochschule-steiermark-sve",
+   "unos": "at-padagogische-hochschule-steiermark-sve-3",
+   "ustanova": "Pädagogische Hochschule Steiermark",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Außerordentliches Bachelorstudium Inklusive Elementarpädagogik"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Schriftgröße: 12 Punkt",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand: 1,5-zeilig",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "Ränder: links 3,5 cm, rechts 2,5 cm, oben und unten je 2,0 cm",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.phst.at/fileadmin/Redakteure/Dokumente/ZIDAs/Studienabteilung/PHVSO_BA_CE_Inklusive_Elementarp%C3%A4dagogik_Kriterien_2025.pdf"
+   ]
+  },
+  {
+   "id": "at-padagogische-hochschule-steiermark-sve",
+   "unos": "at-padagogische-hochschule-steiermark-sve-4",
+   "ustanova": "Pädagogische Hochschule Steiermark",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Lehramt Sekundarstufe Berufsbildung, Fachbereich Erziehung, Bildung und Entwicklungsbegleitung; Soziales"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Schriftgröße: 12 Punkt",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand: 1,5-zeilig",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "Ränder: links 3,5 cm, rechts 2,5 cm, oben und unten je 2,0 cm",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.phst.at/fileadmin/Redakteure/Dokumente/ZIDAs/Studienabteilung/Bachelorrichtlinien_Sekundarstufe_BB_EBE_Soziales_2023.pdf"
+   ]
+  },
+  {
+   "id": "at-padagogische-hochschule-steiermark-sve",
+   "unos": "at-padagogische-hochschule-steiermark-sve-5",
+   "ustanova": "Pädagogische Hochschule Steiermark",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Masterstudium Lehramt Primarstufe (60/90 ECTS-AP)"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Schriftgröße: 12 Punkt"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand: 1,5-zeilig"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "Ränder: links 3,5 cm, rechts 2,5 cm, oben und unten je 2,0 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.phst.at/fileadmin/Redakteure/Dokumente/Masterarbeit_Primar/neue-leitlinie-masterarbeit-primar-60-90-ec_1-1_v2_2026-02-26.pdf"
+   ]
+  },
+  {
+   "id": "at-padagogische-hochschule-steiermark-sve",
+   "unos": "at-padagogische-hochschule-steiermark-sve-6",
+   "ustanova": "Pädagogische Hochschule Steiermark",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Masterstudium Lehramt Primarstufe (120 ECTS-AP)"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Schriftgröße: 12 Punkt"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand: 1,5-zeilig"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "Ränder: links 3,5 cm, rechts 2,5 cm, oben und unten je 2,0 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.phst.at/fileadmin/Redakteure/Dokumente/Masterarbeit_Primar/neue-leitlinie-masterarbeit-primar-120-ec_2-0_v2_2026-02-26.pdf"
+   ]
+  },
+  {
+   "id": "at-padagogische-hochschule-steiermark-sve",
+   "unos": "at-padagogische-hochschule-steiermark-sve-7",
+   "ustanova": "Pädagogische Hochschule Steiermark",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Lehramt Sekundarstufe Berufsbildung, Fachbereiche DATG und FSES"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Schriftgröße: 12 Punkt",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand: 1,5-zeilig",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "Ränder: links 3,5 cm, rechts 2,5 cm, oben und unten je 2,0 cm",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.phst.at/fileadmin/Redakteure/Dokumente/Bachelorrichtlinien_VSO_Sekundarstufe_BB_DATG_FSES_202001.pdf"
+   ]
+  },
+  {
+   "id": "at-padagogische-hochschule-steiermark-sve",
+   "unos": "at-padagogische-hochschule-steiermark-sve-8",
+   "ustanova": "Pädagogische Hochschule Steiermark",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Lehramt Sekundarstufe Berufsbildung, Fachbereiche Ernährung sowie Information und Kommunikation"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Schriftgröße: 12 Punkt",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand: 1,5-zeilig",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "Ränder: links 3,5 cm, rechts 2,5 cm, oben und unten je 2,0 cm",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.phst.at/fileadmin/Redakteure/Dokumente/Bachelorrichtlinien_Sekundarstufe_IK_E_201810.pdf"
+   ]
+  },
+  {
+   "id": "at-padagogische-hochschule-steiermark-sve",
+   "unos": "at-padagogische-hochschule-steiermark-sve-9",
+   "ustanova": "Pädagogische Hochschule Steiermark",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Bachelorstudium Elementarpädagogik"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Schriftgröße: 12 Punkt",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand: 1,5-zeilig",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "Ränder: links 3,5 cm, rechts 2,5 cm, oben und unten je 2,0 cm",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.phst.at/fileadmin/Redakteure/Dokumente/Bac_Elementarpaedagogik_Kriteren_final.pdf"
+   ]
+  },
+  {
+   "id": "at-padagogische-hochschule-steiermark-sve",
+   "unos": "at-padagogische-hochschule-steiermark-sve-10",
+   "ustanova": "Pädagogische Hochschule Steiermark",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Masterstudium Lehramt Sekundarstufe Allgemeinbildung, Bildungswissenschaftliche Grundlagen"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Schriftgröße: 12 Punkt",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand: 1,5-zeilig",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "Ränder: links 3,5 cm, rechts 2,5 cm, oben und unten je 2,0 cm",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.phst.at/fileadmin/Redakteure/Dokumente/BWG_MT_Masterarbeit_Kriterien_Sek_AB_20200214.pdf"
+   ]
+  },
+  {
+   "id": "at-padagogische-hochschule-steiermark-sve",
+   "unos": "at-padagogische-hochschule-steiermark-sve-11",
+   "ustanova": "Pädagogische Hochschule Steiermark",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Lehramt Sekundarstufe Allgemeinbildung, Bildungswissenschaftliche Grundlagen"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Schriftgröße: 12 Punkt"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand: 1,5-zeilig"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "Ränder: links 3,5 cm, rechts 2,5 cm, oben und unten je 2,0 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.phst.at/fileadmin/Redakteure/Dokumente/Anleitungen/Bachelorrichtlinien_VSO_BWG_Sek_AB_20170320.pdf"
+   ]
+  },
+  {
+   "id": "at-padagogische-hochschule-steiermark-sve",
+   "unos": "at-padagogische-hochschule-steiermark-sve-12",
+   "ustanova": "Pädagogische Hochschule Steiermark",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Masterstudium Lehramt Sekundarstufe Berufsbildung"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Schriftgröße: 12 Punkt"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand: 1,5-zeilig"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "Ränder: links 3,5 cm, rechts 2,5 cm, oben und unten je 2,0 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.phst.at/fileadmin/Redakteure/Dokumente/2020_10_06_Leitlinie_Masterarbeit_LA_SekBB_V1.pdf"
+   ]
+  },
+  {
+   "id": "at-padagogische-hochschule-tirol-sve",
+   "unos": "at-padagogische-hochschule-tirol-sve-1",
+   "ustanova": "Pädagogische Hochschule Tirol",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "Standard Fließtext: Schriftart Arial 12 Pt.; Zeilenabstand 1,5"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Standard Fließtext: Schriftart Arial 12 Pt.; Zeilenabstand 1,5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Standard Fließtext: Schriftart Arial 12 Pt.; Zeilenabstand 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "linker Rand 3,5 cm, rechter/unterer Rand 2,5 cm und oberer Rand 3,0 cm"
+    }
+   },
+   "dokumenti": [
+    "https://cms.ph-tirol.ac.at/documents/Abschlussarbeit_Vorlage.docx"
+   ]
+  },
+  {
+   "id": "at-padagogische-hochschule-viktor-frankl-hochschule-sve",
+   "unos": "at-padagogische-hochschule-viktor-frankl-hochschule-sve-1",
+   "ustanova": "Pädagogische Hochschule Viktor Frankl Hochschule",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Masterstudium Lehramt Primarstufe"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Schriftgröße: 12 Punkt"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand: 1,5-zeilig"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "Ränder: links 3,5 cm, rechts 2,5 cm, oben und unten je 2,0 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.phk.ac.at/fileadmin-ph_kaernten/user_upload/Studium/Studienguide/Abschlussarbeiten/Master_Primar/Guideline_Masterarbeiten_Primar_122025.pdf"
+   ]
+  },
+  {
+   "id": "at-padagogische-hochschule-viktor-frankl-hochschule-sve",
+   "unos": "at-padagogische-hochschule-viktor-frankl-hochschule-sve-2",
+   "ustanova": "Pädagogische Hochschule Viktor Frankl Hochschule",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Masterstudium Lehramt Sekundarstufe Allgemeinbildung"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Schriftgröße: 12 Punkt"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand: 1,5-zeilig"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "Ränder: links 3,5 cm, rechts 2,5 cm, oben und unten je 2,0 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.phk.ac.at/fileadmin-ph_kaernten/user_upload/Studium/Studienguide/Abschlussarbeiten/Master_AB/Guideline_Masterarbeiten_SEK_AB_Mai26.pdf"
+   ]
+  },
+  {
+   "id": "at-padagogische-hochschule-viktor-frankl-hochschule-sve",
+   "unos": "at-padagogische-hochschule-viktor-frankl-hochschule-sve-3",
+   "ustanova": "Pädagogische Hochschule Viktor Frankl Hochschule",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Bachelorstudium Elementarpädagogik"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Schriftgröße: 12 Punkt"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand: 1,5-zeilig"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "Ränder: links 3,5 cm, rechts 2,5 cm, oben und unten je 2,0 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.phk.ac.at/fileadmin-ph_kaernten/user_upload/Studium/Studienguide/Abschlussarbeiten/Guideline_Bachelorarbeit_Elementar_Dezember2025.pdf"
+   ]
+  },
+  {
+   "id": "at-padagogische-hochschule-viktor-frankl-hochschule-sve",
+   "unos": "at-padagogische-hochschule-viktor-frankl-hochschule-sve-4",
+   "ustanova": "Pädagogische Hochschule Viktor Frankl Hochschule",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Bachelorstudium Lehramt Primarstufe"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Schriftgröße: 12 Punkt"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand: 1,5-zeilig"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "Ränder: links 3,5 cm, rechts 2,5 cm, oben und unten je 2,0 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.phk.ac.at/fileadmin-ph_kaernten/user_upload/Studium/Primarstufe/Guideline_Bachelorarbeit_Primar_Dezember_2025.pdf"
+   ]
+  },
+  {
+   "id": "at-paris-lodron-universitat-salzburg-sve",
+   "unos": "at-paris-lodron-universitat-salzburg-sve-1",
+   "ustanova": "Paris-Lodron-Universität Salzburg",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Aptos",
+      "Times New Roman",
+      "Calibri",
+      "Arial"
+     ],
+     "citat": "Aptos, Times New Roman, Calibri oder Arial, 11 oder 12 Punkt",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": [
+      11,
+      12
+     ],
+     "citat": "Aptos, Times New Roman, Calibri oder Arial, 11 oder 12 Punkt",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand: 1,5-zeilig",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Ränder: oben 2,5 cm, unten 2 cm, links und rechts 2,5 cm",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.plus.ac.at/wp-content/uploads/2026/11/Leitfaden_Druck_von_Abschlussarbeiten_011026.pdf"
+   ]
+  },
+  {
+   "id": "at-paris-lodron-universitat-salzburg-rechts-und-wirtschaftswissenschaftliche",
+   "unos": "at-paris-lodron-universitat-salzburg-rechts-und-wirtschaftswissenschaftliche-1",
+   "ustanova": "Paris-Lodron-Universität Salzburg",
+   "jedinica": "Rechts- und Wirtschaftswissenschaftliche Fakultät",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Masterstudium Wirtschaftswissenschaften"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Calibri",
+      "Arial"
+     ],
+     "citat": "Times New Roman, Calibri oder Arial, 11 oder 12 Punkt",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": [
+      11,
+      12
+     ],
+     "citat": "Times New Roman, Calibri oder Arial, 11 oder 12 Punkt",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand: 1,5-zeilig",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Ränder: oben 2,5 cm, unten 2 cm, links und rechts 2,5 cm",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.plus.ac.at/wp-content/uploads/2026/10/Leitfaden-fuer-die-Anmeldung-Einreichung-und-Beurteilung-der-Masterarbeit_WiWi_ab-Okt-2026.pdf"
+   ]
+  },
+  {
+   "id": "at-paris-lodron-universitat-salzburg-rechts-und-wirtschaftswissenschaftliche",
+   "unos": "at-paris-lodron-universitat-salzburg-rechts-und-wirtschaftswissenschaftliche-2",
+   "ustanova": "Paris-Lodron-Universität Salzburg",
+   "jedinica": "Rechts- und Wirtschaftswissenschaftliche Fakultät",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Masterstudium Recht und Wirtschaft"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Calibri",
+      "Arial"
+     ],
+     "citat": "Times New Roman, Calibri oder Arial, 11 oder 12 Punkt",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": [
+      11,
+      12
+     ],
+     "citat": "Times New Roman, Calibri oder Arial, 11 oder 12 Punkt",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand: 1,5-zeilig",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Ränder: oben 2,5 cm, unten 2 cm, links und rechts 2,5 cm",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.plus.ac.at/wp-content/uploads/2026/10/Leitfaden-fuer-die-Anmeldung-Einreichung-und-Beurteilung-der-Masterarbeit_RW_ab-Oktober-2026-.pdf"
+   ]
+  },
+  {
+   "id": "at-paris-lodron-universitat-salzburg-rechts-und-wirtschaftswissenschaftliche",
+   "unos": "at-paris-lodron-universitat-salzburg-rechts-und-wirtschaftswissenschaftliche-3",
+   "ustanova": "Paris-Lodron-Universität Salzburg",
+   "jedinica": "Rechts- und Wirtschaftswissenschaftliche Fakultät",
+   "vrste": [
+    "doktorski"
+   ],
+   "opseg": {
+    "odsjek": "Doktorat Wirtschaftswissenschaften"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Calibri",
+      "Arial"
+     ],
+     "citat": "Times New Roman, Calibri oder Arial, 11 oder 12 Punkt",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": [
+      11,
+      12
+     ],
+     "citat": "Times New Roman, Calibri oder Arial, 11 oder 12 Punkt",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand: 1,5-zeilig",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Ränder: oben 2,5 cm, unten 2 cm, links und rechts 2,5 cm",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.plus.ac.at/wp-content/uploads/2026/10/Leitfaden-fuer-die-Anmeldung-Einreichung-und-Beurteilung-der-DissertationWiWi_ab-Oktober-2026.pdf"
+   ]
+  },
+  {
+   "id": "at-paris-lodron-universitat-salzburg-rechts-und-wirtschaftswissenschaftliche",
+   "unos": "at-paris-lodron-universitat-salzburg-rechts-und-wirtschaftswissenschaftliche-4",
+   "ustanova": "Paris-Lodron-Universität Salzburg",
+   "jedinica": "Rechts- und Wirtschaftswissenschaftliche Fakultät",
+   "vrste": [
+    "doktorski"
+   ],
+   "opseg": {
+    "odsjek": "Doktorat Rechtswissenschaften"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Calibri",
+      "Arial"
+     ],
+     "citat": "Times New Roman, Calibri oder Arial, 11 oder 12 Punkt",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": [
+      11,
+      12
+     ],
+     "citat": "Times New Roman, Calibri oder Arial, 11 oder 12 Punkt",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand: 1,5-zeilig",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Ränder: oben 2,5 cm, unten 2 cm, links und rechts 2,5 cm",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.plus.ac.at/wp-content/uploads/2026/10/Leitfaden-fuer-die-Anmeldung-Einreichung-und-Beurteilung-der-Dissertation-RW_ab-September-2026.pdf"
+   ]
+  },
+  {
+   "id": "at-paris-lodron-universitat-salzburg-rechts-und-wirtschaftswissenschaftliche",
+   "unos": "at-paris-lodron-universitat-salzburg-rechts-und-wirtschaftswissenschaftliche-5",
+   "ustanova": "Paris-Lodron-Universität Salzburg",
+   "jedinica": "Rechts- und Wirtschaftswissenschaftliche Fakultät",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Diplomstudium Rechtswissenschaften"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Calibri",
+      "Arial"
+     ],
+     "citat": "Times New Roman, Calibri oder Arial, 11 oder 12 Punkt",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": [
+      11,
+      12
+     ],
+     "citat": "Times New Roman, Calibri oder Arial, 11 oder 12 Punkt",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand: 1,5-zeilig",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Ränder: oben 2,5 cm, unten 2 cm, links und rechts 2,5 cm",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.plus.ac.at/wp-content/uploads/2026/10/Leitfaden-fuer-die-Anmeldung-Einreichung-und-Beurteilung-der-Diplomarbeit_ab-Oktober-2026.pdf"
+   ]
+  },
+  {
+   "id": "at-paris-lodron-universitat-salzburg-sve",
+   "unos": "at-paris-lodron-universitat-salzburg-sve-2",
+   "ustanova": "Paris-Lodron-Universität Salzburg",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Strafrecht und Strafverfahrensrecht"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Arial"
+     ],
+     "citat": "Schriftart: Times New Roman 12 Pkt oder Arial 11 Pkt."
+    },
+    "velicina": {
+     "vrijednost": [
+      12,
+      11
+     ],
+     "citat": "Schriftart: Times New Roman 12 Pkt oder Arial 11 Pkt."
+    },
+    "prored": {
+     "vrijednost": 1.15,
+     "citat": "Zeilenabstand mindestens 1,15 zeilig",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Seitenränder: jeweils 2,5 cm."
+    }
+   },
+   "dokumenti": [
+    "https://www.plus.ac.at/wp-content/uploads/2026/11/Merkblatt_Abschlussarbeiten_Schallmoser_November-2026.pdf"
+   ]
+  },
+  {
+   "id": "at-paris-lodron-universitat-salzburg-fachbereich-offentliches-recht",
+   "unos": "at-paris-lodron-universitat-salzburg-fachbereich-offentliches-recht-1",
+   "ustanova": "Paris-Lodron-Universität Salzburg",
+   "jedinica": "Fachbereich Öffentliches Recht",
+   "vrste": [
+    "magistarski",
+    "doktorski"
+   ],
+   "opseg": {
+    "odsjek": "Verfassungs- und Verwaltungsrecht"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Schriftart: Times New Roman"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Schriftgröße: Fließtext und Verzeichnisse 12 Pt."
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand: 1,5 Zeilen"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Seitenabstand: 2,5 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.plus.ac.at/wp-content/uploads/2026/11/Leitfaden_Dipl_Diss_11-2026.pdf"
+   ]
+  },
+  {
+   "id": "at-private-padagogische-hochschule-der-diozese-linz-sve",
+   "unos": "at-private-padagogische-hochschule-der-diozese-linz-sve-1",
+   "ustanova": "Private Pädagogische Hochschule der Diözese Linz",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Hochschullehrgänge ohne Masterabschluss"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Calibri",
+      "Arial"
+     ],
+     "citat": "Schriftart: Calibri oder Arial"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Schriftgröße: 12 Punkt"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand: 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "Seitenränder: 3 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.phdl.at/index.php?eID=dumpFile&t=f&f=9949&token=99e96fc552ba88dc504ad1b75050fda830a45ef1"
+   ]
+  },
+  {
+   "id": "at-private-padagogische-hochschule-der-diozese-linz-sve",
+   "unos": "at-private-padagogische-hochschule-der-diozese-linz-sve-2",
+   "ustanova": "Private Pädagogische Hochschule der Diözese Linz",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Hochschullehrgänge mit Masterabschluss"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Calibri",
+      "Arial"
+     ],
+     "citat": "Schriftart: Calibri oder Arial"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Schriftgröße: 12 Punkt"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand: 1,5"
+    }
+   },
+   "dokumenti": [
+    "https://www.phdl.at/index.php?eID=dumpFile&t=f&f=13271&token=b9ebb1a211648b142ce9e48dc7f938ad549b587e"
+   ]
+  },
+  {
+   "id": "at-private-padagogische-hochschule-der-diozese-linz-sve",
+   "unos": "at-private-padagogische-hochschule-der-diozese-linz-sve-3",
+   "ustanova": "Private Pädagogische Hochschule der Diözese Linz",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Arial"
+     ],
+     "citat": "in den Schriftarten Times New Roman oder Arial, Schriftgröße 12 Punkt, Zeilenabstand 1,5-fach"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Schriftgröße: 12 pt"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand: 1 1⁄2"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 4,
+      "desno": 3.5
+     },
+     "citat": "Vorderseite: oben 3 cm, unten 3 cm, links 4 cm, rechts 3,5 cm"
+    }
+   },
+   "napomena": "Margine za prednju stranu; na poleđini lijevo 3,5, desno 4",
+   "dokumenti": [
+    "https://www.phdl.at/index.php?eID=dumpFile&t=f&f=5883&token=0e6b177c4e7464b4f63c9e8f001d378274d213f5",
+    "https://www.phdl.at/index.php?eID=dumpFile&t=f&f=852&token=476e4c609fc2a1c0ab9be3ca7e01b0e4d265eca9"
+   ]
+  },
+  {
+   "id": "at-private-padagogische-hochschule-der-diozese-linz-sve",
+   "unos": "at-private-padagogische-hochschule-der-diozese-linz-sve-5",
+   "ustanova": "Private Pädagogische Hochschule der Diözese Linz",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "seminarski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Die Schriftgröße sollte 12pt mit einem Zeilenabstand von 1,5pt betragen"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Die Schriftgröße sollte 12pt mit einem Zeilenabstand von 1,5pt betragen"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 2,
+      "desno": 2
+     },
+     "citat": "Seitenränder sollten nicht zu knapp bemes-\nsen sein (mindestens 2 cm",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.phdl.at/index.php?eID=dumpFile&t=f&f=5884&token=c6615ae0120d689942b52f2c0f42382c83c6cbd8"
+   ]
+  },
+  {
+   "id": "at-umit-tirol-privatuniversitat-fur-gesundheitswissenschaften-u-sve",
+   "unos": "at-umit-tirol-privatuniversitat-fur-gesundheitswissenschaften-u-sve-1",
+   "ustanova": "UMIT TIROL - Privatuniversität für Gesundheitswissenschaften und -technologie",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Bachelorstudium Wirtschaft, Gesundheits- und Sporttourismus"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Arial",
+      "Calibri"
+     ],
+     "citat": "Empfohlen: Times New Roman oder Arial/Calibri",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": [
+      12,
+      11
+     ],
+     "citat": "Textkörper: meist 12 pt (alternativ Arial/Calibri 11 pt)",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "1,5 Zeilen im Fließtext (üblich und empfohlen)",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.umit-tirol.at/data.cfm?vpath=ma-wartbare-inhalte/ma-downloadfiles/leitfaden-bwgst-ablauf-bachelorarbeit_stand-09-2026_23092026&download=yes"
+   ]
+  },
+  {
+   "id": "at-umit-tirol-privatuniversitat-fur-gesundheitswissenschaften-u-sve",
+   "unos": "at-umit-tirol-privatuniversitat-fur-gesundheitswissenschaften-u-sve-2",
+   "ustanova": "UMIT TIROL - Privatuniversität für Gesundheitswissenschaften und -technologie",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Universitätslehrgang Mediation und Konfliktmanagement"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "Schriftart: Arial"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Schriftgröße: laufender Text: 12 Punkt"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "Seitenränder: 3 cm oben, unten und links, 2,5 cm rechts"
+    }
+   },
+   "dokumenti": [
+    "https://www.umit-tirol.at/data.cfm?vpath=ma-wartbare-inhalte/ma-downloadfiles/05k8-leitfaden---abschlussarbeit-ulg-mediation-amp-konfliktmanagement201458&download=yes"
+   ]
+  },
+  {
+   "id": "at-umit-tirol-privatuniversitat-fur-gesundheitswissenschaften-u-sve",
+   "unos": "at-umit-tirol-privatuniversitat-fur-gesundheitswissenschaften-u-sve-3",
+   "ustanova": "UMIT TIROL - Privatuniversität für Gesundheitswissenschaften und -technologie",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski",
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Department für Pflegewissenschaft und Gerontologie"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Times New Roman"
+     ],
+     "citat": "Schriftart: Arial oder Times New Roman"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Schriftgröße: Laufender Text 12 Pt"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "Seitenränder: 3 cm oben, unten und links, 2,5 cm rechts"
+    }
+   },
+   "dokumenti": [
+    "https://www.umit-tirol.at/data.cfm?vpath=ma-wartbare-inhalte/ma-downloadfiles/05k13-leitfaden---wissenschaftliche-arbeiten-pw224007&download=yes"
+   ]
+  },
+  {
+   "id": "at-universitat-innsbruck-fakultat-fur-lehrerinnenbildung",
+   "unos": "at-universitat-innsbruck-fakultat-fur-lehrerinnenbildung-1",
+   "ustanova": "Universität Innsbruck",
+   "jedinica": "Fakultät für LehrerInnenbildung",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Institut für Fachdidaktik, Bereich Didaktik der Sprachen"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Schriftart Times\nNew Roman; 12pt"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Schriftart Times\nNew Roman; 12pt"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "oben: 2,5; links und rechts: 2,5; unten: 2"
+    }
+   },
+   "dokumenti": [
+    "https://www.uibk.ac.at/media/filer_public/93/d4/93d46e32-da77-4922-9f1e-d5cbed0622a3/leitfaden-fur-die-erstellung-von-masterarbeiten_fdfsprachen_2026_3.pdf"
+   ]
+  },
+  {
+   "id": "at-universitat-innsbruck-fakultat-fur-lehrerinnenbildung",
+   "unos": "at-universitat-innsbruck-fakultat-fur-lehrerinnenbildung-2",
+   "ustanova": "Universität Innsbruck",
+   "jedinica": "Fakultät für LehrerInnenbildung",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Institut für Fachdidaktik, Bereich Didaktik der Sprachen"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Schriftart Times\nNew Roman; 12pt"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Schriftart Times\nNew Roman; 12pt"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "oben: 2,5; links und rechts: 2,5; unten: 2"
+    }
+   },
+   "dokumenti": [
+    "https://www.uibk.ac.at/media/filer_public/2d/08/2d083502-0fe5-4c6c-921b-1cc4bd0c507b/leitfaden-fur-die-erstellung-von-bachelorarbeiten_fdfsprachen.pdf"
+   ]
+  },
+  {
+   "id": "at-universitat-mozarteum-salzburg-sve",
+   "unos": "at-universitat-mozarteum-salzburg-sve-1",
+   "ustanova": "Universität Mozarteum Salzburg",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Instrumentalstudium (Konzertfach), Bachelor- und Masterstudien"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Calibri",
+      "Arial"
+     ],
+     "citat": "Times New Roman = 12\nCalibri = 12\nArial = 11,5"
+    },
+    "velicina": {
+     "vrijednost": [
+      12,
+      11.5
+     ],
+     "citat": "Times New Roman = 12\nCalibri = 12\nArial = 11,5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 3,
+      "desno": 2
+     },
+     "citat": "Seitenrand rechts/oben/unten max. 2 cm\nSeitenrand links (für Bindung) max. 3 cm",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://apex.moz.ac.at/apex/mbl/pdf/959809"
+   ]
+  },
+  {
+   "id": "at-universitat-mozarteum-salzburg-sve",
+   "unos": "at-universitat-mozarteum-salzburg-sve-2",
+   "ustanova": "Universität Mozarteum Salzburg",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Studien Gesang, Lied, Oper und Musiktheater"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Calibri",
+      "Arial"
+     ],
+     "citat": "Times New Roman = 12\nCalibri = 12\nArial = 11,5"
+    },
+    "velicina": {
+     "vrijednost": [
+      12,
+      11.5
+     ],
+     "citat": "Times New Roman = 12\nCalibri = 12\nArial = 11,5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 3,
+      "desno": 2
+     },
+     "citat": "Seitenrand rechts/oben/unten max. 2 cm\nSeitenrand links (für Bindung) max. 3 cm",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://apex.moz.ac.at/apex/mbl/pdf/832133"
+   ]
+  },
+  {
+   "id": "at-universitat-wien-sve",
+   "unos": "at-universitat-wien-sve-1",
+   "ustanova": "Universität Wien",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Studiengang Internationale Rechtswissenschaften"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": [
+      12,
+      11
+     ],
+     "citat": "z. B. Times New Roman 12 pt oder Arial 11 pt), Zeilenabstand 1,5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "z. B. Times New Roman 12 pt oder Arial 11 pt), Zeilenabstand 1,5"
+    }
+   },
+   "dokumenti": [
+    "https://ssc-rechtswissenschaften.univie.ac.at/fileadmin/user_upload/ssc-rechtswissenschaften/Formulare/IREWI/Master_IREWI/Leitfaden_Masterarbeit_Internationale_Rechtswissenschaften_BF.pdf"
+   ]
+  },
+  {
+   "id": "at-universitat-wien-sve",
+   "unos": "at-universitat-wien-sve-2",
+   "ustanova": "Universität Wien",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Master's programme Global Demography"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Body text: 11pt",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "with an appropriate font size and 1.5 line spacing"
+    }
+   },
+   "dokumenti": [
+    "https://demography.univie.ac.at/master-programme-global-demography/how-to-complete-your-masters-programme"
+   ]
+  },
+  {
+   "id": "at-universitat-wien-sve",
+   "unos": "at-universitat-wien-sve-3",
+   "ustanova": "Universität Wien",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski",
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Institut für Kultur- und Sozialanthropologie"
+   },
+   "pravila": {
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Das Dokument sollte das Format A4 mit einem Rand von ca. 2,5 cm haben.",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Der Lauftext sollte mit einem Zeilenabstand von 1,5 formatiert sein."
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Verwenden Sie eine gängige Schriftart in 12 Punkt Schriftgröße."
+    }
+   },
+   "dokumenti": [
+    "https://spl-ksa.univie.ac.at/fileadmin/user_upload/spl-ksa/Schreibrichtlinien/Richtlinien_fuer_das_Verfassen_wissenschaftlicher_Arbeiten_in_der_KSA2026.pdf"
+   ]
+  },
+  {
+   "id": "at-universitat-wien-ktf",
+   "unos": "at-universitat-wien-ktf-1",
+   "ustanova": "Universität Wien",
+   "jedinica": "Katholisch-Theologische Fakultät",
+   "vrste": [
+    "završni",
+    "magistarski",
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Fachbereich Liturgiewissenschaft und Sakramententheologie"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "font mit Schriftgröße 12 pt in Blocksatz und einem Zeilenabstand von 1,5 Zeilen"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "font mit Schriftgröße 12 pt in Blocksatz und einem Zeilenabstand von 1,5 Zeilen"
+    }
+   },
+   "dokumenti": [
+    "https://lit-ktf.univie.ac.at/fileadmin/user_upload/lit-ktf/Studium/Downloads_Zitierrichtlinien/Zitierrichtlinien_fuer_wissenschaftliche_Arbeiten.pdf"
+   ]
+  },
+  {
+   "id": "at-universitat-wien-sve",
+   "unos": "at-universitat-wien-sve-4",
+   "ustanova": "Universität Wien",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Forschungsgruppe Strategisches Management"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Bitte verwenden Sie Times New Roman, 11 Punkt, doppelter Zeilenabstand."
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Bitte verwenden Sie Times New Roman, 11 Punkt, doppelter Zeilenabstand."
+    },
+    "prored": {
+     "vrijednost": 2,
+     "citat": "Bitte verwenden Sie Times New Roman, 11 Punkt, doppelter Zeilenabstand."
+    }
+   },
+   "dokumenti": [
+    "https://ais.univie.ac.at/de/studium/strategisches-management/masterarbeit"
+   ]
+  },
+  {
+   "id": "at-universitat-wien-sve",
+   "unos": "at-universitat-wien-sve-5",
+   "ustanova": "Universität Wien",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Masterstudium Pflegewissenschaft"
+   },
+   "pravila": {
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand: 1,5"
+    }
+   },
+   "dokumenti": [
+    "https://studium-pflegewissenschaft.univie.ac.at/master-pflegewissenschaft/studienabschluss"
+   ]
+  },
+  {
+   "id": "at-universitat-wien-sve",
+   "unos": "at-universitat-wien-sve-6",
+   "ustanova": "Universität Wien",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Studiengang Afrikawissenschaften"
+   },
+   "pravila": {
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "in einer üblichen Formatierung aufweisen (also etwa Times New Roman, 1 1⁄2 Zeilenabstand)",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://spl-oastb.univie.ac.at/master/studienabschluss"
+   ]
+  },
+  {
+   "id": "at-universitat-wien-sve",
+   "unos": "at-universitat-wien-sve-7",
+   "ustanova": "Universität Wien",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Studiengang Südasien-, Tibet- und Buddhismuskunde"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Schrift: 12-Punkt, einheitliche Schriftart für Fließtext und Transliteration"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand: 1,5-fach"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 3,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Seitenränder: Oben 2 cm, unten 3 cm, links 2,5 cm, rechts 2,5 cm"
+    }
+   },
+   "dokumenti": [
+    "https://spl-oastb.univie.ac.at/master/studienabschluss"
+   ]
+  }
+ ]
+}

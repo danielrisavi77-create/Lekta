@@ -1,0 +1,231 @@
+Eingereicht von:Vorname Mittelname NachnameMailadresse@fau.deMatrikelnummer:MatrikelnummerStudiengang:StudiengangReferentin:Prof. Dr. Kathrin M. Möslein / Prof. Dr. Angela RothBetreuer/in:Betreuer/inBearbeitungszeit:TT.MM.JJJJ bis TT.MM.JJJJJEingereicht von:Vorname Mittelname NachnameMailadresse@fau.deMatrikelnummer:MatrikelnummerStudiengang:StudiengangReferentin:Prof. Dr. Kathrin M. Möslein / Prof. Dr. Angela RothBetreuer/in:Betreuer/inBearbeitungszeit:TT.MM.JJJJ bis TT.MM.JJJJJTitel der ArbeitWissenschaftliche Arbeit zur Erlangung des akademischen GradesHier Bezeichnung des Grades (z.B. „Master of Science“)im StudiengangHier Bezeichnung des Studiengangs (z.B. „International Information Systems“)an derFriedrich-Alexander-Universität Erlangen-NürnbergTitel der ArbeitWissenschaftliche Arbeit zur Erlangung des akademischen GradesHier Bezeichnung des Grades (z.B. „Master of Science“)im StudiengangHier Bezeichnung des Studiengangs (z.B. „International Information Systems“)an derFriedrich-Alexander-Universität Erlangen-NürnbergFriedrich-Alexander-Universität Erlangen-NürnbergLehrstuhl für Wirtschaftsinformatik, insb. Innovation und WertschöpfungLange Gasse 20, 90403 Nürnberg, www.wi1.fau.deFriedrich-Alexander-Universität Erlangen-NürnbergLehrstuhl für Wirtschaftsinformatik, insb. Innovation und WertschöpfungLange Gasse 20, 90403 Nürnberg, www.wi1.fau.de
+
+Eingereicht von:Vorname Mittelname Nachname
+
+Mailadresse@fau.de
+
+Matrikelnummer:Matrikelnummer
+
+Studiengang:Studiengang
+
+Referentin:Prof. Dr. Kathrin M. Möslein / Prof. Dr. Angela Roth
+
+Betreuer/in:Betreuer/in
+
+Bearbeitungszeit:TT.MM.JJJJ bis TT.MM.JJJJJ
+
+Eingereicht von:Vorname Mittelname Nachname
+
+Mailadresse@fau.de
+
+Matrikelnummer:Matrikelnummer
+
+Studiengang:Studiengang
+
+Referentin:Prof. Dr. Kathrin M. Möslein / Prof. Dr. Angela Roth
+
+Betreuer/in:Betreuer/in
+
+Bearbeitungszeit:TT.MM.JJJJ bis TT.MM.JJJJJ
+
+Titel der Arbeit
+
+Wissenschaftliche Arbeit zur Erlangung des akademischen GradesHier Bezeichnung des Grades (z.B. „Master of Science“)im Studiengang
+
+Hier Bezeichnung des Studiengangs (z.B. „International Information Systems“)
+
+an der
+
+Friedrich-Alexander-Universität Erlangen-Nürnberg
+
+Titel der Arbeit
+
+Wissenschaftliche Arbeit zur Erlangung des akademischen GradesHier Bezeichnung des Grades (z.B. „Master of Science“)im Studiengang
+
+Hier Bezeichnung des Studiengangs (z.B. „International Information Systems“)
+
+an der
+
+Friedrich-Alexander-Universität Erlangen-Nürnberg
+
+Friedrich-Alexander-Universität Erlangen-Nürnberg
+
+Lehrstuhl für Wirtschaftsinformatik, insb. Innovation und Wertschöpfung
+
+Lange Gasse 20, 90403 Nürnberg, www.wi1.fau.de
+
+Friedrich-Alexander-Universität Erlangen-Nürnberg
+
+Lehrstuhl für Wirtschaftsinformatik, insb. Innovation und Wertschöpfung
+
+Lange Gasse 20, 90403 Nürnberg, www.wi1.fau.de
+
+Abstract
+
+Inhaltsverzeichnis
+
+AbstractII
+
+InhaltsverzeichnisIII
+
+AbbildungsverzeichnisIV
+
+TabellenverzeichnisV
+
+AbkürzungsverzeichnisVI
+
+SymbolverzeichnisVII
+
+1Einleitung1
+
+1.1Problemstellung1
+
+1.2Zielstellung und Aufbau der Arbeit1
+
+2Erster Abschnitt des Hauptteils2
+
+2.1Erster Unterabschnitt2
+
+2.1.1Erster Unterabschnitt auf dritter Ebene2
+
+2.1.2Zweiter Unterabschnitt auf dritter Ebene2
+
+2.2Zweiter Unterabschnitt2
+
+3Weiterer Abschnitt des Hauptteils3
+
+4Weiteres Kapitel4
+
+5Fazit5
+
+5.1Zusammenfassung5
+
+5.2Limitationen und weiterer Forschungsbedarf5
+
+LiteraturverzeichnisVII
+
+AnhangVIII
+
+Abschließende ErklärungIX
+
+Abbildungsverzeichnis
+
+Abbildung 11: FAU Logo3
+
+Abbildung 12: Kleineres FAU Logo3
+
+Tabellenverzeichnis
+
+Tabelle 11: Ich bin eine Tabelle3
+
+Abkürzungsverzeichnis
+
+BBNBundeseinheitliche Betriebsnummer
+
+CCGCentrale für Coorganisation
+
+DFÜDatenfernübertragung
+
+dpidots per inch
+
+EANEuropäische Artikelnumerierung
+
+GoMGrundsätze ordnungsmäßiger Modellierung
+
+VBAVisual Basic for Applications
+
+WWSWarenwirtschaftssystem
+
+ZfBZeitschrift für Betriebswirtschaft
+
+ZuOZuordnung
+
+Symbolverzeichnis
+
+a0Anschaffungsauszahlung in t = 0
+
+CKapitalwert
+
+dtEinzahlungsüberschuss in Bezug auf t
+
+iKalkulationszinsfuß
+
+nNutzungsdauer
+
+qZinsfaktor 1 + i
+
+rsAbstand der Stufe s in cm vom Seitenrand
+
+sStufenindex
+
+tPeriodenindex
+
+Einleitung
+
+Problemstellung
+
+[Schriftart Times New Roman oder Arial, Schriftgröße 12, Zeilenabstand 1,5-fach]
+
+[…]
+
+Abbildung 11: FAU Logo
+
+Quelle: […]
+
+[…]
+
+Abbildung 12: Kleineres FAU Logo
+
+Quelle: […]
+
+[…]
+
+Zielstellung und Aufbau der Arbeit
+
+Tabelle 11: Ich bin eine Tabelle
+
+Schriftgröße
+
+Times New Roman
+
+10
+
+pt
+
+Quelle: […]
+
+[…]
+
+Erster Abschnitt des Hauptteils
+
+Erster Unterabschnitt
+
+Erster Unterabschnitt auf dritter Ebene
+
+Zweiter Unterabschnitt auf dritter Ebene
+
+Zweiter Unterabschnitt
+
+Weiterer Abschnitt des Hauptteils
+
+Weiteres Kapitel
+
+Fazit
+
+Zusammenfassung
+
+Limitationen und weiterer Forschungsbedarf
+
+Literaturverzeichnis
+
+Anhang
+
+Abschließende Erklärung
+
+Ich versichere, dass ich die Arbeit ohne fremde Hilfe, ohne Benutzung anderer als der angegebenen Quellen angefertigt habe, und dass die Arbeit in gleicher oder ähnlicher Form noch keiner anderen Prüfungsbehörde vorgelegen hat und von dieser als Teil einer Prüfungsleistung angenommen wurde. Alle Ausführungen, die wörtlich oder sinngemäß übernommen wurden oder von einer KI erstellt wurden, sind als solche gekennzeichnet. Alle Kernkonstrukte wissenschaftlicher Arbeiten sowie von Projektarbeiten, z.B. Ideen, Gedankengänge, Argumentationen, Prozesse, Abbildungen, Tabellen oder ähnliches, an deren inhaltlicher Erstellung eine KI beteiligt war, sind ebenfalls als solche zu kennzeichnen.
+
+Nürnberg, den TT.MM.JJJJ
+
+___________________________________
+
+Unterschrift des Verfassers/der Verfasserin

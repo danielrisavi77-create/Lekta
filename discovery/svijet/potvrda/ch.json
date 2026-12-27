@@ -1,0 +1,201 @@
+{
+ "zemlja": "ch",
+ "provjereno": "2026-12-27",
+ "provjerio": "agent, po izricitom nalogu vlasnika",
+ "nacin": "svaki citat usporeden sa svjeze preuzetim dokumentom, skenovi procitani lokalnim OCR-om",
+ "zapisi": [
+  {
+   "id": "ch-eth-lausanne-sti",
+   "unos": "ch-eth-lausanne-sti-1",
+   "ustanova": "ETH Lausanne",
+   "jedinica": "School of Engineering STI",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.2,
+      "desno": 2
+     },
+     "citat": "Left 3.2 cm, Right 2 cm, Top and Bottom 2.5 cm",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://sti.epfl.ch/wp-content/uploads/2023/02/Project_Report_Template-SMT.docx"
+   ]
+  },
+  {
+   "id": "ch-fachhochschule-nordwestschweiz-fhnw-sve",
+   "unos": "ch-fachhochschule-nordwestschweiz-fhnw-sve-1",
+   "ustanova": "Fachhochschule Nordwestschweiz FHNW",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski",
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Hochschule für Soziale Arbeit"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Arial"
+     ],
+     "citat": "Schriftgrösse: 12 Punkte (Times New Roman) resp. 11 Punkte (Arial)"
+    },
+    "velicina": {
+     "vrijednost": [
+      12,
+      11
+     ],
+     "citat": "Schriftgrösse: 12 Punkte (Times New Roman) resp. 11 Punkte (Arial)"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand: Schaltung 1.5 Zeilen"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Rand: 2.5 cm (links und rechts, oben und unten)"
+    }
+   },
+   "dokumenti": [
+    "https://www.fhnw.ch/++api++/de/die-fhnw/bibliothek-fhnw/lernen-und-arbeiten/wissenschaftliches-arbeiten/media/leitfaden-wiss-arbeiten_hsa_fhnw.pdf/@@inline-file/file"
+   ]
+  },
+  {
+   "id": "ch-universitat-st-gallen-aca",
+   "unos": "ch-universitat-st-gallen-aca-1",
+   "ustanova": "Universität St.Gallen",
+   "jedinica": "School of Finance",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Lehrstuhl für Controlling / Performance Management"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Schriftart: Times New Roman"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Fliesstext: 12 pt"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand: 1.5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "Oben: 2.5 cm • Unten: 2.0 cm • Links: 3.5 cm • Rechts: 2.5 cm"
+    }
+   },
+   "dokumenti": [
+    "https://aca.unisg.ch/fileadmin/user_upload/HSG_ROOT/Institut_ACA/Moeller/2026_CPM_Leitfaden_fuer_Abschlussarbeiten_DE.pdf"
+   ]
+  },
+  {
+   "id": "ch-universitat-zurich-medizinische-fakultat",
+   "unos": "ch-universitat-zurich-medizinische-fakultat-1",
+   "ustanova": "Universität Zürich",
+   "jedinica": "Medizinische Fakultät",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Masterarbeit"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times Roman",
+      "Arial"
+     ],
+     "citat": "Schriftarten: Times Roman 12, oder bei Arial 11 oder 12, Zeilenabstand 1.5, Seitenrand 2.5 cm."
+    },
+    "velicina": {
+     "vrijednost": [
+      12,
+      11
+     ],
+     "citat": "Schriftarten: Times Roman 12, oder bei Arial 11 oder 12, Zeilenabstand 1.5, Seitenrand 2.5 cm."
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Schriftarten: Times Roman 12, oder bei Arial 11 oder 12, Zeilenabstand 1.5, Seitenrand 2.5 cm."
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Schriftarten: Times Roman 12, oder bei Arial 11 oder 12, Zeilenabstand 1.5, Seitenrand 2.5 cm."
+    }
+   },
+   "dokumenti": [
+    "https://med.unisg.ch/fileadmin/user_upload/HSG_ROOT/Institut_MED/Lehre/Joint_Medical_Master/Kurzanleitung_Masterarbeit_August_2022_09_12.pdf"
+   ]
+  },
+  {
+   "id": "ch-universitat-st-gallen-sve",
+   "unos": "ch-universitat-st-gallen-sve-1",
+   "ustanova": "Universität St.Gallen",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Institut für Produktions- und Supply Chain Management"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Schrittgrösse: 11 (exkl. Überschriften)",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.2,
+     "citat": "Zeilenabstand: 1.2",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Seitenränder: oben 2.5cm, links 2.5cm, rechts 2.5cm, unten 2cm",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://pscm.unisg.ch/fileadmin/user_upload/form_csv/PSCM/Supply_Chain_Management/Fuer_Studenten/PSCM-HSG_Leitfaden_fuer_studentische_Abschlussarbeiten_im_Bereich_SCM_Stand_August_2026_2.pdf"
+   ]
+  }
+ ]
+}

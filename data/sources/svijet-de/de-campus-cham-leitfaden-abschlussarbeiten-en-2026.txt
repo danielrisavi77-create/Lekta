@@ -1,0 +1,620 @@
+www.th-deg.de/en
+Campus Cham
+THESIS GUIDELINE
+CAMPUS CHAM
+
+www.th-deg.de/en2 3
+TABLE OF CONTENTS
+The following thesis guideline on structuring papers against a tech-
+nical and/or scientific backdrop is in accordance with the standards
+generally applied by German universities. Principally, this guideline
+neither is to be deemed an official instruction by Campus Cham, the
+Faculty of Applied Natural Sciences and Industrial Engineering nor the
+Deggendorf Institute of Technology. Moreover, this guideline does not
+raise any claim to completeness but instead summarises the most es-
+sential information on structuring scientific papers from the editorial
+point of view. Any deviating or supplementary requirements of indi-
+vidual supervisors cannot be ruled out entirely. As a consequence, in
+any event, content and formalities are to be discussed primarily with
+the individual supervisor in charge.
+1 PREFACE TO THESIS GUIDELINE
+1 Preface to Thesis Guideline 3
+2 From Topic Selection to Thesis Submission 3
+2.1 Topic Selection 4
+2.2 Looking for a Supervisor 4
+2.3 Exposé 5
+2.4 Registration Process 6
+2.5 Drafting Stage 6
+2.6 Submission Process 7
+3 Outer & Inner Form 7
+3.1 Page Count 7
+3.2 Text & Page Layout 7
+3.3 Linguistic Style 7
+3.4 Orthography 8
+3.5 Illustrations and Tables 9
+3.6 Formulas, Figures and Physical Quantities 9
+4 Content Aspects 10
+4.1 Thesis Structure 10
+4.1.1 Overview of the structure 10
+4.2 Formalities 11
+4.2.1 Title Page 11
+4.2.2 Restriction Note/Non-Disclosure Agreement 11
+4.2.3 Inexpedient Components: Acknowledgement 11
+4.2.4 Statement of Authorship 11
+4.2.5 Index of Abbreviations 11
+4.2.6 Abstract 12
+4.3 Core Content 12
+4.3.1 Introduction 12
+4.3.2 Groundwork/Fundamental Principles 12
+4.3.3 Methodology 12
+4.3.4 Results 13
+4.3.5 Summary & Prospects 13
+4.3.6 Bibliography 13
+4.3.7 Appendix 14
+4.3.8 Statement on the use of AI 15
+5 Presentation / Defence 16
+6 Checklist 17
+
+www.th-deg.de/en4 5
+2 FROM TOPIC SELECTION TO THESIS SUBMISSION
+2.1 TOPIC SELECTION - GUIDING QUESTIONS
+Entitling your Topic
+Pay attention to a concrete, meaningful and linguistically correct wording of your thesis title. A title length between one and two lines is re-
+commended. The title selected will emerge on your graduation documents and renders employers the very fi rst impression of your scientifi c
+competencies.
+Internal vs. External Thesis
+Apart from a DIT supervisor, you are also allocated a company supervisor in external theses. Frequently, a particular topic has already been pre-
+defi ned by the company you are about to conduct your thesis with.
+Internal Thesis External Thesis
+No balancing act between company supervisor and DIT supervisor Insights into the working environment; head start for the application
+process: you already have one foot in the door; salary
+Freer, scientific composition with your own topic proposal or a topic
+proposal given by your supervisor
+Practice-oriented form
+2.2 LOOKING FOR A SUPERVISOR
+Draw up a specific topic proposal in answer to the questions stated un-
+der Topic Selection 2.1
+Conduct your own independent research on the DIT website: Who fi ts
+your topic best, technically speaking? Apart from supervisors on Cam-
+pus Cham, you can also request other professionally qualifi ed super-
+visors from the eight DIT faculties:
+Link to the Faculties: www.th-deg.de/en/students/faculties
+Potential supervisors are also located on the current seventeen technology campuses, DIT research institutes specialised on specific core themes.
+Link to the Technology Campuses: www.th-deg.de/en/research/technology-campuses
+Which topics have already struck a chord with you during your lectures?
+Do you have any particular knowledge, skills or interests you could cover?
+How relevant is your topic in the industry or your aspired working area?
+Which current position does your topic occupy within the research environment?
+To what extent is your topic similar to other topics?
+What makes your topic different from those related topics?
+What do you plan to fi nd out with your thesis? Which further sub-questions might arise in the process?
+Is sufficient literature and statistical data available on this topic? How reliable, credible and objective are your sources?
+Show initiative: independently contact supervisors preferred based on your previous research and ask them for their supervisory capacity. A
+targeted and well-justifi ed supervisor research in combination with a well-elaborated topic proposal already allows for a positive first impression!
+2.3 EXPOSÉ
+The exposé is a kind of project plan for your work. The aim of the exposé is to present the research question and its practical and academic re-
+levance, to provide a structured overview of the planned approach (sample, methodology, statistical analysis) and to set out the timetable for
+conducting the experiment and writing the final thesis.
+The exposé:
+• provides an overview of the research idea
+• organises the research project in terms of content and timing
+• convinces the supervisor that the topic is relevant
+• ensures that the research project is carried out in accordance with DIT guidelines and in line with good academic practice
+• saves time when writing your thesis, as important preparatory work has already been carried out
+• ensures that you take the right approach when conducting your research and carrying out statistical analysis, as you have already
+discussed all key methodological aspects with your supervisor on the basis of the exposé.
+For Bachelor thesis:
+• 3–6 pages of text (for the definition of a page of text, see Chapter 3.1), plus – as with the final thesis – a cover page, a declaration on the use
+of AI, a bibliography and, where applicable, an appendix
+• Bibliography describing the current state of research: at least 6 high-quality, up-to-date academic sources on the topic
+For Master thesis:
+• 5 - 8 pages of text (for the defi nition of a page of text, see Chapter 3.1), plus – as with the final thesis – a cover page, a declaration on the use
+of AI, a bibliography and, where applicable, an appendix
+• Bibliography describing the current state of research: at least 10 high-quality, up-to-date academic sources on the topic
+The rules set out in Chapter 4 apply to citations and the bibliography.
+
+www.th-deg.de/en6 7
+Outline of the exposé: Table 1 shows the key points of the exposé’s outline. Structure points 1–4 provide key components of your thesis, which
+you can incorporate into the relevant chapters. By drawing up a provisional outline for your thesis and a timetable, you establish the basic
+framework for the entire thesis and develop a guiding thread that runs through the entire workflow of the writing process.
+Tipp: Visualise your entire project as if it were a poster. Make an effort to draw up an honest and realistic timetable. This is important so that
+you have enough time at the end to analyse and discuss your results.
+Table 1: Outline of the exposé
+2.4 REGISTRATION PROCESS
+Please register and submit your thesis directly via the Primuss portal. Further details and the upload fields can be found in the Primuss portal
+at: Registration/Submission of Thesis.
+For any content-related questions, please contact the person responsible at the Centre for Studies.
+https://www.th-deg.de/en/study-with-us/advice-support/admin-centre
+For any technical questions, problems regarding the upload or similar, please contact the Primuss support.
+(primuss-support@th-deg.de).
+2.5 DRAFTING STAGE
+• Independently arrange individual supervisory meetings.
+• At best, autonomously prepare yourself for each supervisory session, for instance, reflect on specific queries on problem-solving
+difficulties or software requirements that appeared during the drafting stage of your thesis.
+• Regularly work on parts and sections of your thesis so that your supervisor can give you valuable feedback at different drafting
+stages of your final thesis.
+• At the end of each supervisory session, take notes of specific sub-goals you intend to achieve until the next supervisory session.
+Master Seminar
+• Together with your supervisor, by the end of your thesis processing time, arrange an appointment for the oral presentation your final thesis.
+• This presentation is part of the overall grade for your final thesis.
+• Bachelor Module: Bachelor Thesis (12 ECTS) – Bachelor Seminar (3 ECTS)
+• Master Module: Master Thesis (22 ECTS) – Master Seminar (2 ECTS)
+• Length of Presentation: approx. 15min /
+• Subsequent examiner questions: approx. 15min
+2.6 SUBMISSION PROCESS
+Please register and submit your thesis directly via the Primuss portal. Further details and the upload fields can be found in the Primuss portal at:
+Registration/Submission of Thesis.
+Upon your supervisor‘s request, a hard-bound written copy of your thesis additionally is to be submitted. Please get in contact with your super-
+visor in advance.
+For any content-related questions, please contact the person responsible at the Centre for Studies.
+https://www.th-deg.de/en/study-with-us/advice-support/admin-centre
+For any technical questions, problems regarding the upload or similar, please contact the Primuss support.
+(primuss-support@th-deg.de).
+3 | OUTER & INNER FORM
+3.1 PAGE COUNT
+For bachelor theses, an approximate number of 50 text pages is recommended. For master theses, an approximate number of 80 text pages is
+recommended. This page count excludes the table of contents, the bibliography, formula directories or the appendix. A margin of tolerance of
+plus/minus 10% of text volume is accepted. Any individual deviations from this page count are to be clarified with the supervisor initially.
+Further recommendation: The content-related quality of final theses generally does not rise proportionally with the page count. Frequently, the
+focus on the most significant topical aspects is more meaningful than long-winded, wordy explanations of irrelevant details.
+3.2 TEXT AND PAGE LAYOUT
+All pages are to be printed one-sided in DIN A4 format.
+Type of Font font types sans serif, e.g. Arial, Verdana.
+Use a coherent font type for capitals, equations, text passages, image/table captions and page numbers.
+Font Size 11pt – 12pt; chapter headings: 14 pt.
+Font Colour black
+Margins top and bottom: 2.5 cm; left: 3 cm; right: 2 cm
+Line Spacing 1.5 single-spaced
+Header and Footer consecutive page numbers
+Formatting justification with automatic hyphenation (continuous text)
+Structure 1, 1.1, 1.2, 1.3, 2, 2.1, 2.1.1, 2.2…
+The different structure levels are numbered with the Arabic number system. The final structure level is not concluded with a dot.
+Page Numbers right-aligned on the right-hand side
+3.3 LINGUISTIC STYLE
+Scientific papers pursue an objective and concise language style, i.e., all steps and results are to be transparent and understandable for third
+parties to meet the requirement of verifiability. You are thus to select precise descriptions defining all steps, results and terminology used in a
+definite, graspable, and clear manner.
+Outline of the exposé
+Cover page
+Statement on the use of AI See Chapter 4.3.8
+1. Introduction • Description of the problem you wish to solve
+• Explanation of the (practical) relevance of your topic
+2. Objective • Formulation of the specific research question
+• Overview of the idea and the approach in the thesis
+3. Current state of research • A brief overview of what has already been investigated in this area
+• Identification of gaps in knowledge or the need to carry out studies
+or tests
+• Preliminary research hypotheses
+4. Study design • Description of the sample and the recruitment process
+• Description of the study procedure
+• Equipment required
+• Statistical analysis: A detailed description of the statistical
+methods and the statistical analysis, and the rationale for using
+the chosen methods
+5. Preliminary outline of the thesis May change during the workflow
+6. Time table Drawing up a timetable covering the stages from the submission of
+the proposal, through the research process, to the presentation (for a
+Bachelor’s thesis) / defence (for a Master’s thesis)
+7. Bibliography References used in the exposé
+
+www.th-deg.de/en8 9
+3.4 ORTHOGRAPHY
+Orthographical Rules Examples
+Figures bigger than twelve are written as numbers
+in the continuous text.
+13, 14, 15, 16…
+Figures smaller than twelve are written out fully in the continuous
+text, except for physical quantities.
+The circuit consists of four diodes with a current load capacity
+of 8 A each.
+Technical compound words are joined with a hyphen in German. In
+English-speaking areas, no hyphen but a space is to be put between
+figure and unit.
+230 V power supply,
+5 Ω resistor
+The following abbreviations consist of two words and are
+to be separated from one another with a space.
+e.g.
+etc.
+i.e.
+Refrain from putting a space after the opening bracket and before the
+closing bracket if you want to include additional information.
+… (according to DIN 1421).
+• Use the spellchecker of your text programme
+• Revise your final thesis in several stages, not all at once.
+• Read your written work out loud.
+• Typos are often identified if the work is not read directly after writing but a few days later to get some distance.
+• Two heads are better than one: It’s best to have your written work proofread by a non-specialist.
+3.5 ILLUSTRATIONS AND TABLES
+Each table is to be entitled. The table content is to be taken up within the continuous text passages.
+Recommendations Addition
+Illustrations are to be included in their original form or quality. Generating an illustration in a vector graphic programme or a table in
+a text system, for instance, allows for a higher quality of illustrations.
+Clearly associated image captions in the same font as the continuous
+text.
+Background colour, line weight, caption, size and grid of time and
+frequency responses.
+Illustrations and tables are to divide the text between paragraphs. Illustrations are not to be framed.
+Illustrations and tables are to remain within the page margins. Avoid placing illustrations or tables on one single page, except for
+result presentations in long text passages.
+The emblem of the DIT is exclusively to be used on the thesis title
+page in the required form.
+A company emblem may neither be used outside or inside the thesis.
+Table 1: Criteria for using illustrations
+3.6 FORMULAS, FIGURES AND PHYSICAL QUANTITIES
+Dos Don‘ts
+An alphabetically sorted formula or abbreviation directory is recom-
+mended at the very beginning of your thesis.
+Do not write out units within technical contexts.
+As far as possible, internationally recognized formula symbols are
+to be used, e.g. „I“ for the current. Once the formula symbol is used
+for the very first time in the text without being included in a separate
+formula directory, an explanation is necessary for the corresponding
+formula.
+Sentences are concluded using a dot, an exclamation mark, or a ques-
+tion mark. Should an equation be at the very end of the sentence, the
+dot is to be placed upon the equation. In this case, the equation is not
+to be introduced by a colon either.
+Physical quantities are to be placed in one line. Automatic hyphena-
+tion might call for a fixed space to be put.
+Do not start a sentence with formula symbols or figures.
+A space is put between the numerical value and the unit, e.g., 2,3 A. In
+German-speaking areas, the decimal separator is a comma. In compa-
+rison, a dot is used in English-speaking areas instead.
+When specifying physical quantities with decimal separators, there is
+no space to be put after the comma.
+Physical quantities and equations are to be written in the same font
+type and font size as the text passages.
+The unit of physical quantities is not to be written in italics. In terms
+of equations, not only units but also constants, such as „e“, „i“ or „j“
+are written as an imaginary unit. Furthermore, the „d“ standing for
+differentials or integrals is not to be written in italics.
+Formulas are either left-justified or set centrally. Upon a heading with text, you are not to continue the text with an
+illustration, table or an equation.
+Should formulas be numbered in the text, the corresponding figure
+is either placed to the right of the equation or right justified at the
+right margin. Equations are to be written outside of sentences or to
+be included within sentences, including punctuation. Equations in
+paragraphs are to be placed on one line.
+The multiplication symbol „·“ is to be preferred and is not to be writ-
+ten using the „x“ symbol standing for an equation or cross product.
+Equally, multiplications neither are to be written as „*“ nor using a
+normal dot „.“
+Table 3: Recommendations and objections on writing physical quantities
+Recommendations Examples
+Do not write in the first person under any circumstances. „Initially, I measured the voltage at the output terminals“.
+Use passive voice. „The voltage was initially measured at the output terminals“.
+Avoid using trivial subordinate clauses or multi-clause sentences too
+convoluted.
+„Taking a closer look at the curve, one notices that…“
+Use active clauses of statement. „The curve illustrates that…“
+Avoid starting sentences with conjunctions. „And…“, „That…“, „So…“
+Avoid using abbreviations commonly used in oral language. „trfr = transformer“, „ACC = accumulator“, „alu = aluminium“
+Avoid using redundant filler words. Try it out: omit the filling word. If
+the predicate stays the same, the expletive is redundant.
+„also“, „now“, „still“
+Phrase complete sentences. subject, predicate, object
+Avoid vague or too general statements implying that something has
+not been successful or that the author is not confident in their state-
+ment.
+„The following chapter is meant to demonstrate…“
+Use precise statements to express that your research goal in fact has
+been reached.
+„The following chapter demonstrates…“
+Avoid accumulating unspecific terms. „synergy“, „process“, „system“, „procedure“
+Avoid set phrases that might give your readership the impression
+that you are looking for gap fillers to meet the page count required or
+that you question their short-term memory.
+„As already shown by illustration 3“, „As already described
+in chapter 7…“
+Headers in technical texts/contexts • do not indicate any sources, abbreviations, or punctuation
+• Are not underlined or indented
+Headers in technical texts/contexts • are best to fit on one single line
+• start with capital letters and are put in bold within the text
+• have the same font type as the text
+Avoid personal opinions or conclusions. unfortunately, fortunately etc.
+Avoid exaggeration. enormously, vastly, drastically etc.
+
+www.th-deg.de/en10 11
+4 | CONTENT ASPECTS
+4.1 THESIS STRUCTURE
+When writing your thesis, the individual points of the exposé are developed in detail in accordance with academic guidelines. To ensure you do
+not lose sight of the main thread and to avoid repetition of content, it is important that you structure your work rigorously. Below you will find
+guidance on how to achieve this.
+4.1.1 OVERVIEW OF THE STRUCTURE
+The structure set out in Table 4 has proved effective. It should therefore be followed in the thesis. The lists of figures and tables at the
+beginning of the thesis help the reader to find their way around. The list of abbreviations is provided for quick reference to any abbreviations
+used in the thesis.
+The main body of the text begins with the introduction and ends with the conclusions. In empirical studies, the main body of the text essentially
+consists of two parts: the theoretical section (Chapters 2 and 3) and the empirical section (Chapters 4 and 5). Each chapter has a specific core
+objective (see Table 5). The core objective determines the content. You must ensure that the content of the chapters does not overlap.
+Tipp: When writing, always bear in mind which chapter you are currently working on and what the main aim of that chapter is.
+Table 4: An overview of the structure of a thesis
+Table 5: Overview of the main themes of the text section
+4.2 FORMALITIES
+4.2.1 TITLE PAGE
+4.2.2 RESTRICTION NOTE / NON-DISCLOSURE AGREEMENT
+For the disclosure of sensitive data, some companies may ask for a non-disclosure agreement within the framework of the final thesis, which
+serves to exclude third parties viewing the thesis content explicitly within a separate restriction note. This process is not supported by the DIT
+and is to be avoided in consultation with the corresponding company.
+4.2.3 INEXPEDIENT COMPONENTS: ACKNOWLEDGEMENTS
+Optionally, an acknowledgment dedicated to people involved may be incorporated into the final thesis:
+• Company supervisor and key staff involved
+• DIT supervisor
+• Inner circle (e.g., parents, friends)
+4.2.4 STATEMENT OF AUTHORSHIP
+This document is to be filled in, signed and incorporated into the final thesis.
+4.2.5 INDEX OF ABBREVIATIONS
+For first-time use in the text, technical abbreviations are to be written out fully once and put in brackets. Commonly used abbreviations (e.g., etc.)
+are not to be noted within this index of abbreviations, which is to be sorted alphabetically.
+An overview of the structure of a thesis
+Headings in the table of contents Content
+Title page • Use the provided cover page (see Appendix)
+• Page 1, but this does not appear on the cover page
+Acknowledgements Optional; usually only required for doctoral theses and postdoctoral
+theses
+I. Statement on the use of AI See Chapter 4.3.8
+II. Abstract • Bachelor thesis in German; Master thesis additionally in englisch
+• 300 – 400 words, Structure similar to the main text
+III. Table of Contents
+IV. Abbildungsverzeichnis
+V. List of Figures
+VI. Index of Abbreviations • List of abbreviations used in this thesis, with explanations of their
+meanings in alphabetical order
+• Abbreviations are nevertheless introduced within the main text
+1 Introduction
+2 Current state of research Theoretical Section
+3 Research question and hypotheses
+4 Methodology
+Empirical Section5 Results
+6 Discussion
+7 Summary and Prospects
+Bibliography
+Appendix
+Restriction Note / Non-Disclosure Agreement Use of the template (see Appendix)
+Overview of the main themes of the text section
+Chapter Content
+1 Introduction Aim: Introduction to the topic and overview of the thesis
+What practical or current situation or problem has prompted the idea for this thesis?
+2 Current state of research Demonstrating relevance and providing background knowledge
+• Presenting theories, models, standard procedures, …, which are necessary for understanding the topic
+• Literature review on the research question (relevant literature!)
+3 Research question and
+hypotheses
+Stating the specific aim of the work
+• A clear statement of the aim of the work (research question)
+• A specific formulation of the null and alternative hypotheses
+4 Methodology Description of the experimental procedure and methodology
+• Description of subject selection and the planned recruitment process (inclusion/exclusion criteria;
+information sessions; informed consent; …)
+• Detailed description of the procedure and conduct of the study, with justification where applicable
+• Description of the experimental design, including justification for the choice of methods and detailed
+information on the equipment used
+• Detailed description of the statistical methods
+5 Results Neutral description of the results (no interpretation)
+• Descriptive Section:
+• Description of the participants (age, gender distribution; …); clarification of the final number of partici-
+pants (explain drop-outs, outliers and exclusions);
+• Presentation of the results essential to understanding the work (1RM results, urine density; HR; …)
+• Do not include any results that are not referred to in the discussion!
+• The choice of presentation format significantly influences the assessment of this chapter, as it is
+essential for understanding the work
+• Results of hypothesis testing
+6 Discussion Interpretation of the results
+• Brief summary of the key findings (do not repeat the results section)
+• Addressing methodological errors, outliers, compliance issues, etc.
+• Placing the results within the research landscape
+• Highlighting the contribution of your own data to the current state of research
+• Limitations
+7 Summary and Prospects Conclusion and Outlook
+• Formulation of the key messages of your work (the highlights of your discussion)
+• Significance for the practical context described in the introduction (= Conclusion / Implications for
+training practice)
+
+www.th-deg.de/en12 13
+4.1.6 ABSTRACT
+The abstract is optional for potential publication and describes complex problems and work results under the specification of key words.
+Recommended word count: 300 - 400 words
+4.3 CORE CONTENT
+The research question or the detailed task definition are to be formulated clearly at the start of the thesis. Also, this is to be marked within the
+structure. Keep oriented on the complex problem or research question you are dealing with in your final thesis. This common thread is to run
+through your thesis in order to clarify the coherence between the individual chapters.
+4.3.1 INTRODUCTION
+Captivate your readerships’ interest in your topic right from the beginning and, for instance, put your topic on a larger scale!
+• Historical reference, development over time, e.g., quotations
+• Relevance (reference of facts, key figures, recent developments)
+• Definition of a central concept within your area of research
+Showcase the relevance of your topic by covering the following questions in the introduction part:
+• Which fundamental goal you plan to pursue with your final thesis?
+• What is the state-of-the-art or latest state of research in your topic?
+• Have parts of your research question already been treated elsewhere?
+• Which open research questions still justify your final thesis?
+• Which methodological approach have you taken for problem-solving?
+• Were there any pros or cons associated with your solution approaches?
+• Draw a relation to the table of contents: How is your final thesis structured?
+Recommended page count: 1-3 pages
+4.3.2 GROUNDWORK/FUNDAMENTAL PRINCIPLES
+Within the section of groundwork and fundamental principles, you are to describe the background of your final thesis in detail. Particular topics
+that require specific technical knowledge call for a repetition and explanation of the groundwork and fundamental principles your thesis idea
+is based upon. This section further explains all elements necessary for understanding the consecutive methodological chapters. For instance,
+theories and models that contributed towards answering research question, are described precisely. Moreover, key terms and concepts of the
+final thesis are to be described and delineated.
+Which scientific/technical principles have you required to solve the task? Which empirical results already exist on your topic? Have there been
+any approaches taken by other authors who have dealt with your task or a similar research question before?
+Recommended page count: approx. 8 - 16 pages
+4.3.3 METHODOLOGY
+This part makes for the core component of your final this and explains the approach taken methodologically. You can either draft a separate chap-
+ter for individual problems or separate them logically from one another, e.g., problem analysis, process selection, execution, and implementation.
+Clearly highlight your own work from previous work conducted by someone else. What has been developed and implemented within the frame-
+work of your final thesis? Pin down your topic into a scientific context: Which previous groundwork and theoretical backgrounds have already
+been available in advance? What is the latest state of research?
+Within this section, you are to describe the solution to the task or problem completely, i.e., any material or research related to your topic investi-
+gated is to be expounded as gapless as possible.
+Is your thesis practically oriented?
+Conduct measurements and describe the devices used, their measuring accuracy as well as experimental test setups.
+Is your thesis theoretically oriented?
+For instance, describe models, circuit plans, simulations, requirements, structural elements, or data sets.
+Demonstrate your thoughts clearly.
+Why have you decided for method A instead of method B, for example?
+Recommended page count: 2-4 chapters with 10 - 20 pages each
+4.3.4 RESULTS
+In this part, you are to initially present and explain the results, which are later interpreted based on the task or research question posed.
+In this section, results are neither evaluated nor discussed yet. The clear, precise representation of results, from simple to complex, is to be writ-
+ten in past tense. Instead, this section is to show why the methodology used in the previous chapters have (or have not) solved the initial task or
+research question stated in the introduction part. Comparisons between your own solution and the processes described within the section on the
+latest state of technology, are best to be depicted by means of tables or graphics.
+Has your testing been comprehensive?
+• First of all, describe the individual results obtained.
+• Then, summarise the most essential results, for instance, using a clearly structured table.
+• If you used illustrations, make sure to explain them within the continuous text passages.
+Have you determined inaccuracies with measured data?
+• Deal with their effect on the results.
+Applicability of your results: Which specific findings were you able to obtain from your final thesis?
+• Are your results applicable to any other company divisions?
+• Are your results applicable to any other companies of the same sector or type (e.g., corporation, medium-sized business?)
+• Are your results applicable to any other scenarios?
+Recommended page count: 4 - 12 pages
+4.2.5 SUMMARY & PROSPECTS
+• Summarise your scientific work succinctly. Again, refer to the research question/task, the solution approach taken, the most crucial results
+and their evaluation. Precisely answer the questions posed in the introduction part (4.2.1) without discussing new trains of thought in the
+conclusion.
+• Reflect upon your final thesis again from a distance and reflect critically: What worked well, what could have worked better?
+• Which answer could you find to your research question?
+• Provide your readers with an outlook on the future given the fact that scientific problems can rarely ever be shed light on all their facets. Was
+it not possible to answer all aspects of the research question or have even new questions arisen in the process that yield further ideas for
+possible solution approaches?
+Recommended page count: 1-3 pages
+4.2.6 BIBLIOGRAPHY
+Scientific papers, such as final theses, are to be composed in a righteous and honest way. All sources used are to be verified by correct citation
+including the respective literature reference. Following the main text, all sources cited within your thesis are to be referenced in accordance with
+the DIN norms. Sources are either numbered upon the respective citation order or alphabetically sorted.
+[1] Leschik, M.: Word für Windows 6.0, Wissenschaftlich Arbeiten, optimal. 2. Aufl. Koschenbroich, bhv-Verlag, 1994.
+[2] Jäger, H.: Persönliche Mitteilung. Göppingen, FHTE, 1999.
+Within the continuous text itself, the corresponding citation is to be quoted by means of squared brackets, for instance:
+…according to [1, page 233], this process can be facilitated using joints.
+Avoid plagiarism and clearly highlight your sources. Reliable sources encompass specialist/technical literature, articles in technical journals or
+specialist articles from reputable authors published on the Internet.
+Always specify the actual date you accessed respective web sources on.
+Rodemann, Julian (2020): Chemie-Nobelpreis geht an zwei Genforscherinnen, in Süddeutsche.de, 08.10.2020,
+[online] https://www.sueddeutsche.de/wissen/nobelpreis-2020-chemie-1.5057356 [accessed on 11.12.2020]
+
+www.th-deg.de/en14 15
+General Recommendations for Literature Research :
+• read the abstract at the beginning of the article
+• consider the structure of the article
+• highlight important content or key words and take notes
+• skim-read the text and only use selected content of the article
+• critically examine content and compare or combine the chis content with further literature
+Recommended Reading
+[1] Ebel, H. F.: Bachelor-, Master- und Doktorarbeit: Anleitungen für den naturwissenschaftlich-technischen Nachwuchs.
+4. Aufl. Wiley-VCH Verlag GmbH & Co. KGaA, 2009.
+[2] Hohmann, S.: Wissenschaftliches Arbeiten für Naturwissenschaftler, Ingenieure und Mathematiker. Springer Vieweg, 2014.
+[3] Leschik, M.: Word für Windows 6.0, Wissenschaftlich Arbeiten, optimal. 2. Aufl. Koschenbroich, bhv-Verlag, 1994.
+[4] Standop, E.: Die Form der wissenschaftlichen Arbeit. 14. Aufl., Heidelberg, Wiesbaden: Quelle & Meyer, 1994.
+[5] Theisen, M.: Wissenschaftliches Arbeiten: Erfolgreich bei Bachelor- und Masterarbeit. 18. Aufl. München: Vahlen, 2013.
+[6] Weissgerber, M.: Schreiben in technischen Berufen: Der Ratgeber für Ingenieure und Techniker: Berichte, Dokumentationen, Präsentationen,
+Fachartikel, Schulungsunterlagen. Publicis Publishing, 2010.
+[7] Werder, L.: Lehrbuch des wissenschaftlichen Schreibens. Berlin, Milow: Schibri, 1993.
+4.3.7 APPENDIX
+As soon as your thesis is comprised of comprehensive materials, for instance, measurement and computation results or data sheets of devices,
+including an appendix is highly recommended. Programming codes, for example, are to be saved onto the electronic data carrier and not to be
+included in the print version.
+• Separate the appendix by a separate title page from the rest of your written work
+• Depending on the type and extent of your thesis, the appendix could be divided up into several sections,
+all of which are to be indicated on the table of contents.
+• A separate numbering of each individual attachment is recommended, e.g. A1, A1.1, A1.2, A2, A3…
+A1: Registration Form
+A2: Title Page
+A3: Restriction Note / Non-Disclosure Agreement
+A4: Statement of Authorship
+4.3.8 STATEMENT ON THE USE OF AI
+Caution is generally advised when using AI tools; this applies in particular to their use in an academic context. As a rule, AI-generated texts appear
+perfectly coherent at first, cursory glance. On closer inspection, however, they usually consist of clichés and text with very limited informative
+value. Furthermore, AI tools may ‘invent’ sources, statements or similar; ‘forget’ previous user instructions, contexts or similar; make false state-
+ments; contradict themselves; etc. (AI hallucinations, AI dementia, …). Accordingly, when using such tools, it is important to enter precise and
+targeted prompts (see prompt engineering, etc.), to critically analyse the generated texts several times, and to verify all statements scientifically
+using the usual, ‘traditional’ methods.
+Although the use of AI is not generally prohibited, it is advisable to limit its use – if at all – to specific stages of the process. Furthermore, AI tools
+do not automatically reduce the time required for the respective process steps; on the contrary, they can even lead to longer processing times
+and, due to interfaces that are sometimes ‘cluttered’, can also cause distraction (see, amongst others, Latzel & Glauner, 2024).
+Whether you decide for or against the use of AI tools in your work – in any case, you must state this right at the start of both your work and your
+abstract. The wording is provided below.
+Draft text for the statement on the use of AI
+Statement on the use of AI
+Were artificial intelligence (AI) or AI tools used in the course of this work?
+o YES
+o NO
+If yes:
+In what form/which AI tools?
+List here all the AI tools, websites, plug-ins, apps/programmes, etc. that you have used
+What were they used for, and how?
+For each tool/website/app, etc. that you used, describe how you used it, which process steps it supported, etc.
+Reflection
+Did you find the use of AI to be more helpful or more unhelpful, and why? Would you be more likely to recommend its use in the context of
+academic work or advise against it, and why?
+Final declaration
+o I hereby declare that the information I have provided regarding the use of AI is complete and truthful.
+Declaration of Consent
+o I agree that my details regarding the use of AI may be stored and analysed anonymously for research purposes and for the
+quality management of the NUW degree programmes.
+Signature
+[Your signature]
+
+www.th-deg.de/en16 17
+6 | CHECK LIST
+Please enter your thesis registration in Primuss and
+generate the registration form as a pdf file.
+Please submit the agreed form of thesis to the lecturer
+and upload the required documents to Primuss
+(zip file of the thesis and approved thesis topic).
+The pdf file, signed by the student,
+must then be uploaded back to the portal.
+The Centre for Studies ensures that all documents have
+been uploaded correctly and sets the thesis status to
+‘submitted’ (please be patient here as well.
+If everything is in order, the online submission date is
+recorded as submission date.)
+The supervisor does not need to sign,
+he/she will receive an email and can confirm
+the registration digitally.
+Upon your supervisor‘s request, a hard-bound written copy
+of your thesis additionally is to be submitted.
+Please get in contact with your supervisor in advance.
+It is crucial that, within the allotted time (see Chapter 2.5), you present and discuss the key findings of your work in a clear and comprehensible
+manner. You need only include details of your approach and methodology to the extent that your audience understands what you have done.
+In the case of questionnaires, for example, you should show a few sample questions. Use graphs and images to summarise information. In
+sports science studies, for example, schematic diagrams of the research procedure can aid understanding. Photographs of the experimental
+setup also help to visualise the process and liven up the presentation. Interested members of the audience can ask for further details during the
+discussion.
+5 | PRESENTATION / DEFENCE
+The structure of the presentation is based on that of the thesis and has been streamlined to focus on the essentials, namely the main argu-
+ments and key findings. The quality of the presentation is determined primarily by its central theme.
+The following table provides an overview of the structure.
+Structure of the presentation
+1 Title slide The title slide is the first impression of the presentation
+• Type of thesis
+• Title of thesis
+• Name
+• Date of presentation / defence
+• DIT logo
+2 Agenda A brief overview of the presentation’s agenda. It does not need to correspond to the structure of the thesis.
+Tipp: Keep it short.
+3 Introduction to the topic The following points are important to consider at the outset:
+• What is the aim of this thesis?
+• Why is the topic relevant?
+4 Research topic Essential background knowledge
+• Explanation of key technical terms, theories and models
+• Presenting complex relationships in a simplified way (for quick understanding)
+5 Methodology Explanation of the research methods used
+6 Results Key findings of the study
+7 Discussion Discussion of the results, taking into account the theoretical background and the current state of research
+8 Conclusions and further research directions
+9 References
+
+www.th-deg.de/en
+Version 3.0, 09.07.2026
+Editors:
+Stefanie Dierlmeier, M.Sc.,
+Prof. Dipl.-Phys. Jürgen Wittmann,
+Prof. Dr.-Ing. Peter Firsching,
+Prof. Dr. Frank Denk

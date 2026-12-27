@@ -748,6 +748,12 @@
      "id": "ch-universitat-zurich-sve",
      "naziv": "Universität Zürich",
      "web": "https://uzh.ch/"
+    },
+    {
+     "id": "ch-universitat-zurich-medizinische-fakultat",
+     "naziv": "Medizinische Fakultät",
+     "web": "https://uzh.ch/",
+     "izDokumenta": true
     }
    ]
   },
@@ -839,25 +845,6 @@
      "id": "ch-swiss-data-science-center-sve",
      "naziv": "Swiss Data Science Center",
      "web": "https://datascience.ch/"
-    }
-   ]
-  },
-  {
-   "id": "ch-life-science-zurich",
-   "naziv": "Life Science Zurich",
-   "ror": "https://ror.org/02jxpdd90",
-   "jezici": [
-    "de",
-    "fr",
-    "it",
-    "en"
-   ],
-   "zapreka": "mreža: ENOTFOUND",
-   "sastavnice": [
-    {
-     "id": "ch-life-science-zurich-sve",
-     "naziv": "Life Science Zurich",
-     "web": "https://www.lifesciencezurich.ch/"
     }
    ]
   },
@@ -1143,24 +1130,6 @@
      "id": "ch-fachhochschule-graubunden-sve",
      "naziv": "Fachhochschule Graubünden",
      "web": "https://www.fhgr.ch/"
-    }
-   ]
-  },
-  {
-   "id": "ch-bff-bern-berufs-fach-und-fortbildungsschule-bern",
-   "naziv": "BFF BERN, Berufs-, Fach- und Fortbildungsschule Bern",
-   "ror": "https://ror.org/038923331",
-   "jezici": [
-    "de",
-    "fr",
-    "it",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "ch-bff-bern-berufs-fach-und-fortbildungsschule-bern-sve",
-     "naziv": "BFF BERN, Berufs-, Fach- und Fortbildungsschule Bern",
-     "web": "https://www.bffbern.ch/"
     }
    ]
   },

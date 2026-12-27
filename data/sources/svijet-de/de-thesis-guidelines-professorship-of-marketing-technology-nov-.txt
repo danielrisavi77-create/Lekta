@@ -1,0 +1,1920 @@
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing and Technology
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing & Technology
+Prof. Dr. David Finken
+Visitor: Augustenstraße 44,
+Postal: Arcisstraße, 21 80333
+Munich, Germany
+E. marktech@mgt.tum.de
+www.msl.mgt.tum.de/mt/
+www.tum.de
+1/36
+Technical University of Munich | TUM School of Management | Arcisstraße 21 | 80333 Munich
+Professorship of Marketing & Technology | Augustenstraße 44 | 80333 Munich | 4th floor
+For internal use only
+To students at the TUM School of Management / Other Schools
+Munich, latest update – 15. November 2026
+THESIS APPLICATION PROCESS, EXPECTATIONS, RESEARCH
+TOPICS, AND GENERAL GUIDELINES
+Dear students,
+Thank you for your interest in writing your thesis at the Professorship of Marketing & Technology.
+Both the Bachelor’s thesis (3 months; 12 ECTS) and the Master’s thesis (6 months; 30 ECTS) are
+designed as quantitative and empirical research projects. Literature reviews are possible for a
+Bachelor’s thesis in exceptional cases.
+The thesis is intended to demonstrate that you can:
+§ Conduct independent scientific research
+§ Critically evaluate and synthesize academic literature
+§ Develop and test research questions and hypotheses
+§ Collect and analyze empirical data
+§ Manage a complex research project independently
+Your thesis must be written in academic English and follow the formatting and style guidelines of the
+American Psychological Association (APA).
+Your central responsibility is to manage your thesis project, which includes all administration (e.g.,
+scheduling appointments with the respective supervisors). You will get access to a OneDrive folder
+to exchange all necessary information (“Semester_Master/Bachelor_First name_Second Name”).
+You will receive a starter package on methods after the registration of the thesis.
+
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing and Technology
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing & Technology
+Prof. Dr. David Finken
+Visitor: Augustenstraße 44,
+Postal: Arcisstraße, 21 80333
+Munich, Germany
+E. marktech@mgt.tum.de
+www.msl.mgt.tum.de/mt/
+www.tum.de
+2/36
+Application Process
+You can apply for a bachelor’s or master’s thesis four times a year. The application deadline is
+binding.
+Table 1. Deadlines for applications
+Desired Start Period Application Deadline Feedback on Application
+January, February, March December 1 (previous year) December 15 (previous year)
+April, May, June March 1 March 15
+July, August, September June 1 June 15
+October, November, December September 1 September 15
+All applications must be submitted through the Microsoft Forms application form. To fill in the form
+in one sitting, please prepare:
+§ Up-to-date CV.
+§ Transcript of records including the listed requirements for writing your thesis.
+§ Signed form of Agreement for Empirical Thesis Projects (Appendix 2).
+§ If applicable: Confirmation of involvement of the company.
+Please note: Incomplete applications or applications with multiple documents will NOT be
+considered.
+Considerations for both bachelor’s and master’s theses:
+§ Make sure to check the program-specific academic and examination regulations (FPSO) of
+your degree program to find out whether you have fulfilled the requirements to start your final
+thesis.
+§ Consider the respective application period.
+§ Consider the information below on formatting (Formal Criteria), AI usage (Appendix 1), and the
+Declaration of Originality and Disclosure of AI Usage (Appendix 3).
+§ Consider whether a topic is designed for a master’s and/or bachelor’s thesis.
+§ Consider that we can only supervise a total of 20 theses/semester (bachelor’s and
+master’s).
+§ Should you aim to write your thesis with a company, you will be responsible for obtaining
+official access to the company’s data and for all processes, including GDPR compliance.
+§ Should you aim to write your thesis in collaboration with a student from another discipline,
+clearly indicate the contribution each student makes (e.g., a collaboration between a student
+from computer science and a student from management).
+§ Typically, successful applicants possess the following profile:
+§ Master’s students have completed or are currently participating in the required seminars.
+§ Possess a good understanding of empirical research methods (e.g., inferential statistics and
+coding in R, Stata, or Python).
+§ Can independently manage projects.
+§ Maintain an above-average academic record.
+§ Are interested in consumer technology interactions.
+Please note that this profile serves as a general guideline rather than a set of strict prerequisites. The
+cover letter provides an excellent opportunity for you to highlight equivalent skills if your background
+deviates from these criteria, as well as to provide context for any potential shortcomings (e.g.,
+regarding your academic record). We highly encourage you to use this opportunity to present a
+comprehensive and competitive application.
+
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing and Technology
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing & Technology
+Prof. Dr. David Finken
+Visitor: Augustenstraße 44,
+Postal: Arcisstraße, 21 80333
+Munich, Germany
+E. marktech@mgt.tum.de
+www.msl.mgt.tum.de/mt/
+www.tum.de
+3/36
+Extra specifications for master’s thesis:
+Students must have successfully completed at least one of the following courses and participate
+in the second one during the thesis process. Please note that completion does not guarantee a
+thesis spot. Students should indicate their status regarding these two courses in their cover letter /
+the application survey.
+Prior to Thesis
+– Advanced Seminar in “Technology Marketing” (MGT001489S)
+– Seminar “Introduction to Survey Methods & Data Evaluation” (MGT001496S)
+– Advanced Seminar in “Consumer Research” (WIB08001)
+During Thesis
+– Master Thesis Colloquium
+Before final grades for the thesis are published, both courses must be successfully completed.
+Process after positive feedback on your application
+First two weeks after positive feedback:
+§ Confirm the positive feedback (max. 3 days after positive feedback)
+§ Schedule a meeting with the thesis supervisor
+§ Discuss the direction of the thesis project
+Please note: Should you receive positive feedback, and we do not hear from you within a maximum
+of three days, we will proceed with the next student in line.
+Within the following six weeks:
+§ Preparation of research proposal and time schedule (see Formal Criteria)
+§ Feedback on the research proposal: supervision is only possible if the proposal meets the
+minimum threshold.
+§ Official registration of thesis through your supervisor:
+– Your supervisor at our professorship will register you online on the portal of the TUM
+School of Management
+– You will then receive a notification via email
+Work phase:
+We aim to immerse you as much as possible in our research activities during your thesis. Please
+consider the following:
+§ Operational work time: approx. 9 weeks (Bachelor) / approx. 22 weeks (Master)
+§ Your responsibilities: conceptual work, literature review, data collection, and analysis.
+§ Compulsory participation and presentation in the Professorship’s Master Thesis Colloquium
+Please contact your supervisor. S/he will add you to the Moodle class. The next Colloquium is
+scheduled for January 28–29, 2027.
+§ Attendance at the Professorship’s Research Seminars (upon email invitation)
+Final submission:
+Submission documents should include the following and must be submitted via a OneDrive
+subfolder: “FinalSubmission_Firstname_Secondname”
+
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing and Technology
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing & Technology
+Prof. Dr. David Finken
+Visitor: Augustenstraße 44,
+Postal: Arcisstraße, 21 80333
+Munich, Germany
+E. marktech@mgt.tum.de
+www.msl.mgt.tum.de/mt/
+www.tum.de
+4/36
+§ Preregistration(s), if needed
+§ Final thesis in Word or PDF
+§ Access to the final Zotero file (ideally, you invite the supervising researcher upfront)
+§ Data in raw and edited form
+§ MAXQDA files, if applicable (only qualitative research)
+§ Code for analyzing and replicating findings (e.g., R, Python, Stata, or SPSS)
+Students should send an official email to their supervisor informing them that all documents are
+online.
+Individual thesis publication
+For your thesis, you are typically collaborating with researchers of the Professorship of Marketing &
+Technology and engaging with the latest research projects. Due to academic competition, you are
+unfortunately not allowed to publish your thesis, disclose results to third parties, or sell any
+scientific outcome without prior written consent from Prof. Dr. David Finken.
+Grades
+Students receive their grades within 1–2 months after submission. Grades are objectively
+determined, based on the following criteria, rated on a German grading scale 1–6.
+Criteria involve, among others:
+§ Project management and personal initiative during the thesis: preparation at appointments,
+coordination of appointments, management of the whole process
+§ Thesis:
+– Abstract & Introduction: structure, relevance, motivation, theory, methods, results,
+contributions
+– Review of literature: selection, separation, research gap, literature table, statement of
+contribution
+– Theory: theories covered and explained, examples included, reasonable deduction of
+questions / inductively motivated, hypotheses are uniquely formulated
+– Methodology: structured, descriptive, stimuli implementation, Qualtrics survey,
+preregistration, measurement, outline, effort
+– Reporting of results: completeness, citation style, appropriate tests, objective writing
+– Discussion: summary of results, interpretation, contributions (theory & practice),
+limitations, conclusions
+– Citation: references are cited following APA 7, complete bibliography
+– Appendix: all materials for the study, additional statistics (e.g., factor analysis), correct
+link to main document, references
+– Style: flow between chapters, scientific terms, consistency, readability, correct spelling
+and grammar
+– Format: Please check the Formal Criteria below for more detailed information.
+Feedback
+Students have the chance to get feedback on their thesis 2 weeks after grades are
+communicated. Students need to actively contact the supervising researcher.
+
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing and Technology
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing & Technology
+Prof. Dr. David Finken
+Visitor: Augustenstraße 44,
+Postal: Arcisstraße, 21 80333
+Munich, Germany
+E. marktech@mgt.tum.de
+www.msl.mgt.tum.de/mt/
+www.tum.de
+5/36
+Overview of Thesis Project
+Topics are supervised by the respective researchers and will be co-defined/adjusted in individual
+sessions. Please note that we update topics (delete or include new topics) once a critical mass of
+students is engaging with a specific topic.
+Thesis supervisors include:
+§ Dr. Nienke Buters
+§ Ms. Keerti Aiyengar, M.Sc.
+§ Mr. Xiang Gu, M.Sc.
+§ Mr. Lennard Ufer, M.Sc.
+§ Mr. Michael Gaigl, M.Sc.
+§ Ms. Ehbal Ablimit, M.Sc.
+§ Prof. Dr. David Finken
+Please note: not every thesis supervisor is available every semester.
+Additional topic suggestions
+We are open to topics outside of our research stream such as your own topic suggestions or
+industry collaborations. Due to high demand, we may prioritize applications with clear academic
+focus where team members of the Professorship of Marketing & Technology have expertise in
+supervising your thesis project.
+Please note:
+§ A general market research project or a product positioning strategy are both directions that
+are very unlikely to be applicable for a bachelor’s or master’s thesis. For that purpose, we
+clearly recommend finding fellow students for a Project Study set-up.
+§ Analyzing sales data from a company or AI chatbot interaction data, however, can lead to a
+very promising bachelor’s or master’s thesis. The precise research direction needs to be
+discussed upfront, and the company needs to sign a written agreement for potential
+publication of the data in anonymized form.
+
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing and Technology
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing & Technology
+Prof. Dr. David Finken
+Visitor: Augustenstraße 44,
+Postal: Arcisstraße, 21 80333
+Munich, Germany
+E. marktech@mgt.tum.de
+www.msl.mgt.tum.de/mt/
+www.tum.de
+6/36
+Supervisor: Dr. Nienke Buters
+Research interest: Morality in consumer behavior; political consumerism; relationships in the age of
+AI
+Methods
+§ Elaborate literature review
+§ Laboratory and online experiments to establish causal effects
+§ Quantitative data analysis using advanced methodological approaches (e.g., multilevel
+regression, moderation, mediation, etc.) in R
+TOPIC 1 CONSUMER BEHAVIOR IN TIMES OF GEOPOLITICAL CONFLICT
+SHORT
+DESCRIPTION
+This thesis aims to understand how geopolitical conflicts affect consumer
+behavior and what motives drive changes in consumer behavior. How
+important are ethical considerations? What drives consumers to boycott or
+buycott products from the involved countries? Does it matter whether the
+conflict is military or economic?
+The thesis is conducted full-time over a period of six months and builds on
+a working paper.
+LEVEL Master (in collaboration with Kathariana Dölphins, ETH Zürich)
+LITERATURE
+§ Mukherjee, S., & Althuizen, N. (2020). Brand activism: Does courting
+controversy help or hurt a brand? International Journal of Research in
+Marketing, 37(4), 772–788.
+https://doi.org/10.1016/j.ijresmar.2020.02.008
+§ Catapano, R., & Tormala, Z. L. (n.d.). Do I Support That It’s Good or
+Oppose That It’s Bad? The Effect of Support-Oppose Framing on
+Attitude Sharing.
+§ Neilson, L. A. (2010). Boycott or buycott? Understanding political
+consumerism. Journal of Consumer Behaviour, 9(3), 214–227.
+https://doi.org/10.1002/cb.313
+§ Copeland, L. (2014). Conceptualizing Political Consumerism: How
+Citizenship Norms Differentiate Boycotting from Buycotting. Political
+Studies, 62(1_suppl), 172–186. https://doi.org/10.1111/1467-
+9248.12067
+§ Baumeister, R. F., Bratslavsky, E., Finkenauer, C., & Vohs, K. D. (2001).
+Bad is Stronger than Good. Review of General Psychology, 5(4), 323–
+370. https://doi.org/10.1037/1089-2680.5.4.323
+METHOD(S)
+§ Extensive literature review
+§ Online surveys
+§ Quantitative research methods
+SPECIFIC
+PREREQUISITES
+§ Structured and independent working style
+§ Knowledge of experimental research methods and analysis
+§ Proficiency in reading and understanding academic articles
+§ Proficiency in scientific writing (English)
+§ Proficiency in R
+
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing and Technology
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing & Technology
+Prof. Dr. David Finken
+Visitor: Augustenstraße 44,
+Postal: Arcisstraße, 21 80333
+Munich, Germany
+E. marktech@mgt.tum.de
+www.msl.mgt.tum.de/mt/
+www.tum.de
+7/36
+TOPIC 2 CONSUMER RELATIONSHIPS TOWARDS AI
+SHORT
+DESCRIPTION
+This thesis examines how consumers maintain or quit relationships with AI.
+Many published works examine AI relationship formation (attachment,
+anthropomorphism, trust) and overlook maintenance economics (equity,
+exchange) or dissolution. In this thesis, we are using theories from social
+psychology (e.g., Social Equity Theory) to better understand how
+consumers’ relationships to AI might be similar to or different from human–
+human relationships.
+The thesis is conducted full-time over a period of six months and builds on
+a working paper.
+LEVEL Master
+LITERATURE (main
+theories)
+§ Social Exchange Theory / Interdependence Theory (Thibaut & Kelley,
+1959)
+§ Equity Theory (Walster, Walster & Berscheid, 1978)
+§ Communal vs. Exchange Relationships (Clark & Mills, 1979)
+METHOD(S)
+§ Extensive literature review
+§ Online surveys
+§ Quantitative research methods
+SPECIFIC
+PREREQUISITES
+§ Structured and independent working style
+§ Knowledge of experimental research methods and analysis
+§ Proficiency in reading and understanding academic articles
+§ Proficiency in scientific writing (English)
+§ Proficiency in R
+
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing and Technology
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing & Technology
+Prof. Dr. David Finken
+Visitor: Augustenstraße 44,
+Postal: Arcisstraße, 21 80333
+Munich, Germany
+E. marktech@mgt.tum.de
+www.msl.mgt.tum.de/mt/
+www.tum.de
+8/36
+Supervisor: Keerti Aiyengar, M.Sc.
+Research interest: Human-AI collaboration in marketing and organizational contexts, with a focus
+on how artificial intelligence can influence human judgment, decision-making, and perception.
+Emphasis on consumer and managerial responses to AI systems.
+Methods
+§ Laboratory and online experiments to establish causal effects
+§ Quantitative data analysis using advanced methodological approaches (e.g., SEM,
+moderation, mediation, mixed methods, etc.)
+§ Qualitative data analysis using surveys and interviews
+§ Longitudinal studies
+TOPIC 1 SYSTEMATIC LITERATURE REVIEW ON HUMAN-AI COLLABORATION
+SHORT
+DESCRIPTION
+This thesis will involve conducting a systematic literature review on a topic
+at the intersection of human-AI collaboration and organizational behavior,
+synthesizing empirical findings to map the current state of knowledge and
+identify gaps in the literature.
+Possible topics to explore:
+1. Automation Bias in Human-AI Collaboration
+2. How Does AI Introduction Affect Team Dynamics? A Review of
+Interpersonal and Group-Level Outcomes
+3. Antecedents of Algorithmic Aversion and Algorithmic Appreciation
+LEVEL Bachelor
+LITERATURE
+§ Romeo, G., & Conti, D. (2026). Exploring automation bias in human–AI
+collaboration: a review and implications for explainable AI. AI &
+SOCIETY, 41(1), 259-278.
+§ Lee, J., Bae, J., Ryu, E., Kim, D., Lyu, H., Yun, M., & Zimmerman, J.
+(2025, September). Group Dynamics in AI Trust Formation: Modeling
+Attitudinal and Behavioral Trust in Team Decision-Making. In
+Proceedings of the Human Factors and Ergonomics Society Annual
+Meeting (Vol. 69, No. 1, pp. 422-426). Sage CA: Los Angeles, CA: SAGE
+Publications.
+§ Qin, X., Zhou, X., Chen, C., Wu, D., Zhou, H., Dong, X., ... & Lu, J. G.
+(2025). AI aversion or appreciation? A capability–personalization
+framework and a meta-analytic review. Psychological Bulletin, 151(5),
+580.
+§ Jussupow, E., Benbasat, I., & Heinzl, A. (2024). An integrative
+perspective on algorithm aversion and appreciation in decision-making.
+MIS Quarterly, 48(4), 1575-1590.
+METHOD(S)
+§ Systematic Literature Review
+§ PRISMA
+§ Interviews (if interested)
+SPECIFIC
+PREREQUISITES
+§ Structured and independent working style
+§ Knowledge of inferential statistical methods
+§ Proficiency in scientific writing (English)
+§ Proficiency in R (programming language)
+
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing and Technology
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing & Technology
+Prof. Dr. David Finken
+Visitor: Augustenstraße 44,
+Postal: Arcisstraße, 21 80333
+Munich, Germany
+E. marktech@mgt.tum.de
+www.msl.mgt.tum.de/mt/
+www.tum.de
+9/36
+TOPIC 2 THE LAST STEP IN HUMAN-AI COLLABORATION: DOES IT MATTER
+WHO FINISHES THE JOB?
+SHORT
+DESCRIPTION
+This thesis will explore how the order of contributions in human-AI
+collaboration (HAIC) shapes consumer perceptions. Many services and
+products are now created jointly by humans and AI, with one party acting
+first and the other last. Consumers are often told, or can infer, who made
+the final contribution, and this may change how they judge the output and
+the company behind it.
+The project aims to investigate whether, when, and why the last step
+(human vs. AI) affects consumers’ reactions. Students are encouraged to
+develop their own angle, for example by choosing the outcomes they want
+to explain (e.g., trust, evaluations, adoption intentions, etc.), the contexts
+in which the effect may be stronger or weaker (e.g., task type, consumer
+characteristics, industry), and the psychological explanations behind it
+(e.g., perceived responsibility, authenticity, etc.).
+The thesis is conducted full-time over a period of six months.
+LEVEL Master
+LITERATURE
+§ Haupt, M., Freidank, J., & Haas, A. (2025). Consumer responses to
+human-AI collaboration at organizational frontlines: Strategies to escape
+algorithm aversion in content creation. Review of Managerial Science,
+19(2), 377–413.
+§ Dietvorst, B. J., Simmons, J. P., & Massey, C. (2015). Algorithm
+aversion: People erroneously avoid algorithms after seeing them err.
+Journal of Experimental Psychology: General, 144(1), 114–126.
+§ Longoni, C., Bonezzi, A., & Morewedge, C. K. (2019). Resistance to
+medical advice from artificial intelligence. Journal of Consumer
+Research, 46(4), 629–650.
+METHOD(S)
+§ Experiments (online or lab)
+§ Field study
+§ Interviews (if interested, e.g., to explore consumer reasoning in advance)
+SPECIFIC
+PREREQUISITES
+§ Basic knowledge of experimental design and statistics
+§ Basic knowledge of survey tools (e.g., Qualtrics) and statistical software
+(e.g., R, SPSS)
+§ Structured and independent working style
+
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing and Technology
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing & Technology
+Prof. Dr. David Finken
+Visitor: Augustenstraße 44,
+Postal: Arcisstraße, 21 80333
+Munich, Germany
+E. marktech@mgt.tum.de
+www.msl.mgt.tum.de/mt/
+www.tum.de
+10/36
+TOPIC 3 DRIVERS OF WORD-OF-MOUTH (WOM) OF AI USAGE: WHY DO PEOPLE
+ENCOURAGE OR DISCOURAGE AI USE?
+SHORT
+DESCRIPTION
+This thesis will explore the psychological and behavioral drivers behind
+individuals’ willingness to engage in word-of-mouth (WOM) regarding
+artificial intelligence (AI) usage. As AI tools become increasingly embedded
+in everyday work and consumption, individuals frequently share opinions,
+recommendations, or warnings about these technologies.
+The project aims to investigate what motivates people to encourage or
+discourage adoption of AI in others. Potential factors include trust in AI,
+perceived usefulness, ethical concerns, social norms, and individual
+differences in technology perceptions.
+The thesis is conducted full-time over a period of six months.
+LEVEL Master
+LITERATURE
+§ Liu, H., Jayawardhena, C., Shukla, P., Osburg, V. S., & Yoganathan, V.
+(2024). Electronic word of mouth 2.0 (eWOM 2.0)–The evolution of
+eWOM research in the new age. Journal of Business Research, 176,
+114587.
+§ Huete-Alcocer, N. (2017). A literature review of word of mouth and
+electronic word of mouth: Implications for consumer behavior. Frontiers
+in Psychology, 8, 1256.
+§ Vázquez-Casielles, R., Suárez-Álvarez, L., & Río-Lanza, A. B. D. (2013).
+The word of mouth dynamic: How positive (and negative) WOM drives
+purchase probability: An analysis of interpersonal and non-interpersonal
+factors. Journal of Advertising Research, 53(1), 43-60.
+METHOD(S) § Interviews
+§ Experiments (if interested)
+SPECIFIC
+PREREQUISITES
+§ Knowledge of German may be an advantage for interviews
+§ Willingness to learn MAXQDA
+§ Structured and independent working style
+
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing and Technology
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing & Technology
+Prof. Dr. David Finken
+Visitor: Augustenstraße 44,
+Postal: Arcisstraße, 21 80333
+Munich, Germany
+E. marktech@mgt.tum.de
+www.msl.mgt.tum.de/mt/
+www.tum.de
+11/36
+Supervisor: Xiang Gu, M.Sc.
+Research interest: How consumers use other people’s experiences, in online reviews and AI-
+generated review summaries, to forecast their own enjoyment of products; research methodology
+Methods
+§ Laboratory experiments
+§ Quantitative content analysis of online reviews and AI-generated text
+§ Systematic literature review
+TOPIC 1 WHAT DO AI-GENERATED REVIEW SUMMARIES SAY WHEN
+CONSUMERS DISAGREE?
+SHORT
+DESCRIPTION
+Online retailers increasingly display an AI-generated summary of customer
+reviews above the reviews themselves. Some products please almost
+every buyer; others divide them. This thesis examines how platform-
+generated summaries describe products that customers disagree about.
+The student collects and archives the product pages of a sample of
+products that display an AI-generated review summary (approx. 150),
+records each product’s rating distribution, and codes the summaries with
+a structured coding scheme: length, register, whether and how
+disagreement among reviewers is mentioned, how the balance of positive
+and negative verdicts is expressed, and whether minority opinions appear.
+Product pages are collected by hand. The central question is whether the
+content of a summary changes with the dispersion of the product’s
+ratings.
+Possible questions to explore:
+1. Does the summary of a polarizing product read differently from the
+summary of a product most buyers agree on?
+2. Which opinions survive summarization: majority views, minority
+views, or both?
+3. How do summaries express quantity (“many customers”, “some
+customers”), and how does that wording relate to the actual rating
+distribution?
+LEVEL Bachelor
+LITERATURE
+§ Cai, Y., Shang, Y., & Cheng, M. (2026). Do AI summaries tell the whole
+story? A qualitative study of AI-generated hotel review summaries.
+Current Issues in Tourism. Advance online publication.
+§ He, S. X., & Bond, S. D. (2015). Why is the crowd divided? Attribution for
+dispersion in online word of mouth. Journal of Consumer Research,
+41(6), 1509–1527.
+§ Hu, N., Zhang, J., & Pavlou, P. A. (2009). Overcoming the J-shaped
+distribution of product reviews. Communications of the ACM, 52(10),
+144–147.
+§ Krippendorff, K. (2018). Content analysis: An introduction to its
+methodology (4th ed.). SAGE.
+
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing and Technology
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing & Technology
+Prof. Dr. David Finken
+Visitor: Augustenstraße 44,
+Postal: Arcisstraße, 21 80333
+Munich, Germany
+E. marktech@mgt.tum.de
+www.msl.mgt.tum.de/mt/
+www.tum.de
+12/36
+§ Wang, Y., Zhang, Z., Wang, C., Li, Z., Law, R., & Zhang, Z. (2026). Too
+concise to decide? The impact of AI-generated review summaries on
+tourist decision satisfaction. Tourism Management, 115, 105415.
+METHOD(S)
+§ Quantitative content analysis
+§ Development of a coding scheme; intercoder reliability
+§ Inferential statistics (e.g., regression)
+SPECIFIC
+PREREQUISITES
+§ Structured and independent working style
+§ Careful, systematic work with large amounts of text
+§ Knowledge of inferential statistical methods
+§ Proficiency in scientific writing (English)
+§ Proficiency in R (programming language)
+
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing and Technology
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing & Technology
+Prof. Dr. David Finken
+Visitor: Augustenstraße 44,
+Postal: Arcisstraße, 21 80333
+Munich, Germany
+E. marktech@mgt.tum.de
+www.msl.mgt.tum.de/mt/
+www.tum.de
+13/36
+TOPIC 2 SYSTEMATIC LITERATURE REVIEW ON AI-GENERATED REVIEW
+SUMMARIES
+SHORT
+DESCRIPTION
+Since 2023, major platforms such as Amazon have added AI-generated
+review summaries to their product pages, and research on how these
+summaries affect consumers has grown quickly across marketing,
+information systems, and tourism and hospitality research. This thesis
+conducts a systematic literature review of empirical studies on AI-
+generated review summaries. Each study is coded for its design, stimuli,
+product category, comparison conditions, and outcome measures, and
+the coded study database is a central output of the thesis. The review
+maps the current state of knowledge and identifies conceptual and
+methodological gaps.
+Possible topics to explore:
+1. How Do AI-Generated Review Summaries Affect Consumer
+Judgment and Choice? A Review of Designs and Outcomes
+2. Summaries versus Individual Reviews: What Do Studies Compare,
+and What Do They Hold Constant?
+3. Does It Matter That the Summary Was Written by AI? A Review of
+Disclosure and Source Effects
+LEVEL Bachelor
+LITERATURE
+§ Babić Rosario, A., de Valck, K., & Sotgiu, F. (2020). Conceptualizing the
+electronic word-of-mouth process: What we know and need to know
+about eWOM creation, exposure, and evaluation. Journal of the
+Academy of Marketing Science, 48(3), 422–448.
+§ Deng, L., Li, C., & Ye, Q. (2026). Cool or poor: Assessing the
+effectiveness of GenAI-powered review summary feature on the OTA
+platform. Tourism Management, 114, 105388.
+§ Jia, S. (J.), Chi, O. H., & Chi, C. G. (2025). Unpacking the impact of AI vs.
+human-generated review summary on hotel booking intentions.
+International Journal of Hospitality Management, 126, 104030.
+§ Page, M. J., McKenzie, J. E., Bossuyt, P. M., Boutron, I., Hoffmann, T.
+C., Mulrow, C. D., ... & Moher, D. (2021). The PRISMA 2020 statement:
+An updated guideline for reporting systematic reviews. BMJ, 372, n71.
+§ Shi, S., Zhang, Y., Xu, X., Filieri, R., & Jia, R. (2026). Biased or credible?
+Investigating perceived persuasiveness of AI-generated review
+summaries in online travel platforms. Tourism Management, 117,
+105446.
+METHOD(S)
+§ Systematic Literature Review
+§ PRISMA
+§ Coding of study characteristics
+SPECIFIC
+PREREQUISITES
+§ Structured and independent working style
+§ Proficiency in reading and understanding academic articles
+§ Proficiency in scientific writing (English)
+
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing and Technology
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing & Technology
+Prof. Dr. David Finken
+Visitor: Augustenstraße 44,
+Postal: Arcisstraße, 21 80333
+Munich, Germany
+E. marktech@mgt.tum.de
+www.msl.mgt.tum.de/mt/
+www.tum.de
+14/36
+TOPIC 3 TASTE OR NOISE? MEASURING DISAGREEMENT ABOUT UNFAMILIAR
+MUSIC
+SHORT
+DESCRIPTION
+People often disagree about how much they enjoy the same piece of
+music. Part of that disagreement reflects genuine differences in taste; part
+of it is noise, since the same listener does not give the same rating twice.
+This thesis separates the two. The student selects a set of unfamiliar,
+Creative-Commons-licensed music clips and runs laboratory sessions in
+which participants listen to and rate a subset of the clips, rate some clips a
+second time to estimate test–retest reliability, and write short reviews of
+what they heard. Using mixed-effects models, the thesis estimates for
+each clip how much listeners differ in their enjoyment once rating noise is
+removed. The clip set, the ratings, and the review corpus feed into an
+ongoing research project of the professorship on how consumers forecast
+their own enjoyment from other people’s experiences.
+Possible questions to explore:
+1. How much of the variance in enjoyment ratings is taste, and how
+much is occasion noise?
+2. Do clips differ in how much they divide listeners, and what
+characterizes the most divisive ones?
+3. Do listeners with higher musical sophistication deviate more, or
+less, from the average listener?
+4. How do the written reviews of divisive clips differ from those of
+clips most listeners agree on?
+LEVEL Master
+LITERATURE
+§ Gilbert, D. T., Killingsworth, M. A., Eyre, R. N., & Wilson, T. D. (2009).
+The surprising power of neighborly advice. Science, 323(5921), 1617–
+1619.
+§ He, S. X., & Bond, S. D. (2013). Word-of-mouth and the forecasting of
+consumption enjoyment. Journal of Consumer Psychology, 23(4), 464–
+482.
+§ Judd, C. M., Westfall, J., & Kenny, D. A. (2012). Treating stimuli as a
+random factor in social psychology: A new and comprehensive solution
+to a pervasive but largely ignored problem. Journal of Personality and
+Social Psychology, 103(1), 54–69.
+§ Müllensiefen, D., Gingras, B., Musil, J., & Stewart, L. (2014). The
+musicality of non-musicians: An index for assessing musical
+sophistication in the general population. PLoS ONE, 9(2), e89642.
+§ Müller-Trede, J., Choshen-Hillel, S., Barneron, M., & Yaniv, I. (2018). The
+wisdom of crowds in matters of taste. Management Science, 64(4),
+1779–1803.
+METHOD(S)
+§ Laboratory study with repeated ratings (test–retest)
+§ Mixed-effects models with crossed random effects (participants and
+clips)
+§ (Optional) Content analysis of the written reviews
+
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing and Technology
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing & Technology
+Prof. Dr. David Finken
+Visitor: Augustenstraße 44,
+Postal: Arcisstraße, 21 80333
+Munich, Germany
+E. marktech@mgt.tum.de
+www.msl.mgt.tum.de/mt/
+www.tum.de
+15/36
+SPECIFIC
+PREREQUISITES
+§ Structured and independent working style
+§ Reliability in organizing and running laboratory sessions with participants
+§ Knowledge of inferential statistical methods, ideally mixed-effects
+models
+§ Proficiency in scientific writing (English)
+§ Proficiency in R (programming language)
+§ Interest in music is an advantage; no musical training required
+
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing and Technology
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing & Technology
+Prof. Dr. David Finken
+Visitor: Augustenstraße 44,
+Postal: Arcisstraße, 21 80333
+Munich, Germany
+E. marktech@mgt.tum.de
+www.msl.mgt.tum.de/mt/
+www.tum.de
+16/36
+Supervisor: Lennard Ufer, M.Sc.
+Research interest: Generative AI optimization (GAIO) and AI-mediated information retrieval in
+marketing and organizational digital sales contexts, with a focus on the content, authority, and
+technical signals that influence how AI-powered search systems select, prioritize, cite, and present
+brands, products, and websites. Emphasis on digital visibility, consumer information search, and
+managerial implications across platforms such as OpenAI ChatGPT and Google AI
+Overviews/Gemini.
+Methods
+§ Laboratory and online experiments to establish causal effects
+§ Comparative platform analysis
+§ Quantitative content analysis of AI-generated answers
+§ Online experiments (optional)
+§ Interviews with practitioners (optional)
+
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing and Technology
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing & Technology
+Prof. Dr. David Finken
+Visitor: Augustenstraße 44,
+Postal: Arcisstraße, 21 80333
+Munich, Germany
+E. marktech@mgt.tum.de
+www.msl.mgt.tum.de/mt/
+www.tum.de
+17/36
+Supervisor: Michael Gaigl, M.Sc.
+Research interest: Employee and consumer responses to agentic AI. At work: psychological
+ownership, territoriality, and resistance to AI systems. In consumer decision making: how AI-
+mediated search changes search breadth and depth, decision comfort, and trust.
+Methods
+§ Systematic literature reviews and concept development
+§ Laboratory, online, and field experiments to establish causal effects
+§ Quantitative data analysis (e.g., mediation, moderation, SEM)
+TOPIC 1 SYSTEMATIC LITERATURE REVIEW ON PSYCHOLOGICAL OWNERSHIP
+IN THE AGE OF WORKPLACE AI
+SHORT
+DESCRIPTION
+Employees experience their work as “mine”. This psychological ownership
+develops through controlling the work, knowing it intimately, and investing
+oneself in it. Generative and agentic AI affects all three routes. Yet
+ownership does not simply disappear: it can be lost, shift to new targets
+such as skills, prompts, and workflows, or attach to the AI itself. This
+thesis reviews research on psychological ownership in organizations and
+asks how workplace AI changes what employees feel ownership over.
+Possible topics to explore:
+1. Losing Ownership: How AI Changes the Routes to Ownership
+2. Shifting Ownership: From Output to Skills, Prompts, and
+Workflows
+3. Owning the AI: When Employees Experience AI Tools as “Mine”
+LEVEL Bachelor
+LITERATURE
+§ Pierce, J. L., Kostova, T., & Dirks, K. T. (2001). Toward a theory of
+psychological ownership in organizations. Academy of Management
+Review, 26(2), 298-310.
+§ Dawkins, S., Tian, A. W., Newman, A., & Martin, A. (2017). Psychological
+ownership: A review and research agenda. Journal of Organizational
+Behavior, 38(2), 163-183.
+§ Zhang, Y., Liu, G., Zhang, L., Xu, S., & Cheung, M. W.-L. (2021).
+Psychological ownership: A meta-analysis and comparison of multiple
+forms of attachment in the workplace. Journal of Management, 47(3),
+745-770.
+§ Draxler, F., Werner, A., Lehmann, F., Hoppe, M., Schmidt, A., Buschek,
+D., & Welsch, R. (2024). The AI ghostwriter effect: When users do not
+perceive ownership of AI-generated text but self-declare as authors.
+ACM Transactions on Computer-Human Interaction, 31(2), 1-40.
+§ Zou, H., Fang, Y., Sun, H., & Lim, K. H. (2026). Contribute to MY IT
+service: Encouraging technology extra-role behaviors in user-artifact
+interactions from a psychological ownership perspective. Information
+Systems Research, 37(3), 1966-1993.
+METHOD(S)
+§ Systematic Literature Review (PRISMA)
+§ Concept-centric synthesis (Webster & Watson)
+§ Interviews (if interested)
+SPECIFIC
+PREREQUISITES
+§ Structured and independent working style
+§ Proficiency in reading and understanding academic articles
+§ Proficiency in scientific writing (English)
+§ Transparent documentation of the search process
+
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing and Technology
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing & Technology
+Prof. Dr. David Finken
+Visitor: Augustenstraße 44,
+Postal: Arcisstraße, 21 80333
+Munich, Germany
+E. marktech@mgt.tum.de
+www.msl.mgt.tum.de/mt/
+www.tum.de
+18/36
+Supervisor: Ehbal Ablimit, M.Sc.
+Research interest: Perception and interaction in Virtual Reality, with a focus on psychological
+distance, spatial and temporal distance, and personal space.
+Methods
+§ Laboratory experiments
+§ Interviews
+§ Secondary data analysis (e.g., text data)
+TOPIC 1 DISTANCE PERCEPTION AND PERSONAL SPACE IN VR
+SHORT
+DESCRIPTION
+This full-time, six-month thesis examines how perceptual distortions in
+Virtual Reality (VR) affect distance perception and personal space.
+Students will develop or adapt a VR environment, conduct a laboratory
+experiment, and analyze how variations in VR design influence perceptual
+and social outcomes, contributing to ongoing research on perception and
+interaction in immersive environments.
+LEVEL Master
+LITERATURE
+§ Bailenson, J. N., Blascovich, J., Beall, A. C., & Loomis, J. M. (2003).
+Interpersonal distance in immersive virtual environments. Personality and
+Social Psychology Bulletin, 29(7), 819–833.Creem-Regehr, S. H.,
+§ Stefanucci, J. K., Thompson, W. B., & Creem, S. H. (2022). Perceiving
+distance in virtual reality: A review. ACM Computing Surveys.
+§ Hall, E. T. (1966). The Hidden Dimension.
+§ Bailenson, J. N., et al. (2025). Five canonical findings from 30 years of
+VR research. Nature Human Behaviour.
+§ Cummings, J. J., & Bailenson, J. N. (2016). How immersive is enough?
+Media Psychology.
+§ Uysal, E., Finken, D., et al. (2025). Virtually mine: Understanding
+consumer responses to virtual reality product presentations. Journal of
+Retailing.
+METHOD(S)
+§ Experiments (laboratory, VR-based)
+§ Development or adaptation of VR environments
+§ (Optional) Pre-study interviews to explore perceptions of interpersonal
+distance
+SPECIFIC
+PREREQUISITES
+§ Structured and independent working style
+§ Knowledge of inferential statistical methods
+§ Proficiency in scientific writing (English)
+§ Proficiency in R (programming language)
+§ Interest in Virtual Reality and willingness to work with VR tools (e.g.,
+Unity / Unreal Engine; VR goggles will be provided by the professorship)
+
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing and Technology
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing & Technology
+Prof. Dr. David Finken
+Visitor: Augustenstraße 44,
+Postal: Arcisstraße, 21 80333
+Munich, Germany
+E. marktech@mgt.tum.de
+www.msl.mgt.tum.de/mt/
+www.tum.de
+19/36
+TOPIC 2 TIME PERCEPTION AND TEMPORAL DISTANCE IN VR
+SHORT
+DESCRIPTION
+This full-time, six-month thesis investigates how Virtual Reality (VR)
+influences temporal distance – the subjective perception of how near or far
+events feel in time. Students will develop or adapt a VR environment,
+conduct a laboratory experiment, and analyze how immersive experiences
+shape time-related perceptions, decision-making, or behavior, contributing
+to ongoing research on psychological distance in immersive technologies.
+LEVEL Master
+LITERATURE
+§ Schatzschneider, C., Bruder, G., & Steinicke, F. (2016). Who turned the
+clock? Effects of manipulated zeitgebers, cognitive load and immersion
+on time estimation.
+§ Ghomi, M. (2018). The effects of immersion and increased cognitive load
+on time estimation in a virtual reality environment (T)
+§ Stefanucci, J. K., Thompson, W. B., & Creem, S. H. (2022). Perceiving
+distance in virtual reality: A review. ACM Computing Surveys.
+§ Hall, E. T. (1966). The Hidden Dimension.
+§ Bailenson, J. N., et al. (2025). Five canonical findings from 30 years of
+VR research. Nature Human Behaviour.
+§ Cummings, J. J., & Bailenson, J. N. (2016). How immersive is enough?
+Media Psychology.
+§ Uysal, E., Finken, D., et al. (2025). Virtually mine: Understanding
+consumer responses to virtual reality product presentations. Journal of
+Retailing.
+METHOD(S)
+§ Experiments (laboratory, VR-based)
+§ Development or adaptation of VR environments
+§ (Optional) Pre-study interviews to explore perceptions of temporal
+distance
+SPECIFIC
+PREREQUISITES
+§ Structured and independent working style
+§ Knowledge of inferential statistical methods
+§ Proficiency in scientific writing (English)
+§ Proficiency in R (programming language)
+§ Interest in Virtual Reality and willingness to work with VR tools (e.g.,
+Unity / Unreal Engine; VR goggles will be provided by the professorship)
+
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing and Technology
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing & Technology
+Prof. Dr. David Finken
+Visitor: Augustenstraße 44,
+Postal: Arcisstraße, 21 80333
+Munich, Germany
+E. marktech@mgt.tum.de
+www.msl.mgt.tum.de/mt/
+www.tum.de
+20/36
+TOPIC 3 UNDERSTANDING DESIGN ELEMENTS OF VIRTUAL REALITY
+SHORT
+DESCRIPTION
+This thesis investigates how certain unique design elements of VR shape
+consumer experiences in VR. Design elements are discussed in mutual
+agreement between the supervisor and the Master’s thesis candidate.
+Students are expected to synthesize recent literature and co-develop a
+niche element they aim to investigate. Ideally, the design element has
+marketer-relevant consequences.
+Students are expected to develop a VR environment or borrow from
+existing VR environments. Students are expected to conduct consumer
+interviews to motivate underlying reasoning and a laboratory experiment.
+The thesis is conducted full-time over a period of six months.
+LEVEL Master
+LITERATURE
+§ Pizzi, G., Scarpi, D., Pichierri, M., & Vannucci, V. (2019). Virtual reality,
+real reactions?: Comparing consumers’ perceptions and shopping
+orientation across physical and virtual-reality retail stores. Computers in
+Human Behavior, 96, 1-12.
+§ Yoo, K., Welden, R., Hewett, K., & Haenlein, M. (2023). The merchants of
+meta: A research agenda to understand the future of retailing in the
+metaverse. Journal of Retailing, 99(2), 173-192.
+§ Uysal, E., Finken, D., Krämer, M., Alavi, S., Jun, Y., & Schendzielarz, D.
+(2025). Virtually mine: Understanding consumer responses to virtual
+reality product presentations. Journal of Retailing.
+§ Bailenson, J. N., DeVeaux, C., Han, E., Markowitz, D. M., Santoso, M., &
+Wang, P. (2025). Five canonical findings from 30 years of psychological
+experimentation in virtual reality. Nature Human Behaviour, 9(7), 1328-
+1338.
+§ Cummings, J. J., & Bailenson, J. N. (2016). How immersive is enough? A
+meta-analysis of the effect of immersive technology on user
+presence. Media Psychology, 19(2), 272-309.
+§ Bailenson, J. N., Blascovich, J., Beall, A. C., & Loomis, J. M. (2003).
+Interpersonal distance in immersive virtual environments. Personality and
+Social Psychology Bulletin, 29(7), 819-833.
+§ Bailenson, J., Patel, K., Nielsen, A., Bajscy, R., Jung, S. H., & Kurillo, G.
+(2008). The effect of interactivity on learning physical actions in virtual
+reality. Media Psychology, 11(3), 354-376.
+METHOD(S) § Experiments (online or laboratory)
+§ Interviews
+SPECIFIC
+PREREQUISITES
+§ Structured and independent working style
+§ Proficiency in scientific writing (English)
+§ Proficiency in R (programming language)
+§ Willingness to learn MAXQDA
+§ Development of a VR environment with Unity / Unreal Engine (VR
+goggles will be provided by the professorship)
+
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing and Technology
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing & Technology
+Prof. Dr. David Finken
+Visitor: Augustenstraße 44,
+Postal: Arcisstraße, 21 80333
+Munich, Germany
+E. marktech@mgt.tum.de
+www.msl.mgt.tum.de/mt/
+www.tum.de
+21/36
+Supervisor: Prof. Dr. David Finken
+Research interest: Perception of and interaction with emerging technologies such as AR, VR, or
+generative AI
+Methods
+§ Experiments to establish causality (field, online, laboratory)
+§ Interviews
+§ Secondary data analysis (e.g., text data)
+TOPIC 1A PERCEPTION OF ARTIFICIAL COMPANION USERS
+TOPIC 1B RELATIONSHIPS WITH AI COMPANIONS
+SHORT
+DESCRIPTION
+This thesis investigates how users of artificial companions are perceived
+by others who observe interactions with such companions. It aims to test
+underlying theoretical mechanisms derived inductively from consumer
+interviews. The thesis is conducted full-time over a period of six months
+and builds on an ongoing working paper:
+Finken, D. and Chae, R., Unintended Social Penalty Effect of Using
+Artificial Intelligence Companions (October 07, 2025). Available at
+SSRN: https://ssrn.com/abstract=5574877
+LEVEL Master (in co-supervision with Rebecca Chae, Santa Clara University)
+LITERATURE
+§ De Freitas, J., Oğuz-Uğuralp, Z., Uğuralp, A. K., & Puntoni, S. (2025). AI
+companions reduce loneliness. Journal of Consumer Research, ucaf040.
+§ Mukherjee, P., Agarwal, M. K., & Chatterjee, S. (2026). The Effect of AI
+Companions’ Expressed Positive Affect on Consumer Engagement
+Intentions: The Moderating Role of Consumer Loneliness. Journal of
+Consumer Behaviour.
+§ Puntoni, S., Reczek, R. W., Giesler, M., & Botti, S. (2021). Consumers
+and artificial intelligence: An experiential perspective. Journal of
+Marketing, 85(1), 131-151.
+§ Zhang, R., Li, H., Meng, H., Zhan, J., Gan, H., & Lee, Y. C. (2025). The
+dark side of AI companionship: A taxonomy of harmful algorithmic
+behaviors in human–AI relationships. In Proceedings of the 2025 CHI
+Conference on Human Factors in Computing Systems (pp. 1-17).
+§ Zhang, Y., Zhao, D., Hancock, J. T., Kraut, R., & Yang, D. (2025). The
+rise of AI companions: how human-chatbot relationships influence well-
+being. arXiv preprint arXiv:2506.12605.
+§ Zehnle, M., Hildebrand, C., & Valenzuela, A. (2025). Not all AI is created
+equal: A meta-analysis revealing drivers of AI resistance across markets,
+methods, and time. International Journal of Research in Marketing.
+METHOD(S)
+§ Experiments
+§ Interviews
+§ Development of an artificial companion
+SPECIFIC
+PREREQUISITES
+§ Structured and independent working style
+§ Proficiency in scientific writing (English)
+§ Proficiency in R (programming language)
+§ Knowledge of German is an advantage for interviews
+§ Willingness to learn MAXQDA
+
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing and Technology
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing & Technology
+Prof. Dr. David Finken
+Visitor: Augustenstraße 44,
+Postal: Arcisstraße, 21 80333
+Munich, Germany
+E. marktech@mgt.tum.de
+www.msl.mgt.tum.de/mt/
+www.tum.de
+22/36
+TOPIC 2 VIRTUAL REALITY AND PROSOCIAL BEHAVIOR
+SHORT
+DESCRIPTION
+This thesis investigates whether and under what conditions Virtual Reality
+can motivate users to donate more or less. Students are expected to
+synthesize recent literature on donation and find an underlying theory on
+why VR increases or decreases donation behavior.
+Students are expected to develop a VR environment or borrow from
+existing VR environments. Students are expected to conduct consumer
+interviews to motivate underlying reasoning and a laboratory experiment.
+The thesis is conducted full-time over a period of six months.
+LEVEL Master (in co-supervision with Oskar Wróblewski and Thomas Scheurer,
+ETH Zürich)
+LITERATURE
+§ Kristofferson, K., Daniels, M. E., & Morales, A. C. (2022). Using virtual
+reality to increase charitable donations. Marketing Letters, 33(1), 75-87.
+§ Nouri, I., Bouallegue, S., Ibrahim, S., & Bouzaabia, R. (2026). The effect
+of immersive virtual reality on mental imagery and donation intention: the
+moderating role of cybersickness. Journal of Humanities and Applied
+Social Sciences, 8(1), 45-66.
+§ Kandaurova, M., & Lee, S. H. M. (2019). The effects of Virtual Reality (VR)
+on charitable giving: The role of empathy, guilt, responsibility, and social
+exclusion. Journal of Business Research, 100, 571-580.
+§ Nelson, K. M., Anggraini, E., & Schlüter, A. (2020). Virtual reality as a tool
+for environmental conservation and fundraising. PLOS ONE, 15(4),
+e0223631.
+METHOD(S) § Experiments (online or laboratory)
+§ Interviews
+SPECIFIC
+PREREQUISITES
+§ Structured and independent working style
+§ Proficiency in scientific writing (English)
+§ Proficiency in R (programming language)
+§ Development of a VR environment with Unity / Unreal Engine (VR
+goggles will be provided by the professorship)
+
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing and Technology
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing & Technology
+Prof. Dr. David Finken
+Visitor: Augustenstraße 44,
+Postal: Arcisstraße, 21 80333
+Munich, Germany
+E. marktech@mgt.tum.de
+www.msl.mgt.tum.de/mt/
+www.tum.de
+23/36
+Formal Criteria
+Scientific practices
+Your final thesis is scientific work and therefore you must adhere to scientific practices such as
+Literature Research, Literature Management, and Citing. Especially for bachelor’s students, the
+final thesis can be the first major scientific work they are confronted with which can be overwhelming
+for some students. The TUM university library has a variety of great offers for students who are
+working on their final thesis. For the best possible outcome, we therefore highly recommend using
+the courses and classes they offer to familiarize yourself with scientific practices. You can find the
+course program as well as other offers and information on the library website.
+Literature Research
+The first step to work with references is to find and get access to them. The library offers you free full
+access to a great variety of literature, e-journals, and databases for your literature research. The
+online catalog (OPAC) might be a good starting point for you.
+§ Overview – Searching and Finding with the University Library
+§ Course – Literature Research 1 – Tools for Studying
+§ Course – Literature Research 2 – Search Strategies for Seminar Papers and Theses
+Importantly, consider predominantly journals with higher rankings such as from the following:
+§ VHB-Ranking: A* / A
+§ FT50 Journal List
+§ General Interest Journal: Science, Nature, PNAS
+§ Field-Specific Top Journals
+Reference Management
+Managing your references manually can be tedious and prone to error, especially if you have a huge
+amount of literature and sources that you’re working with. Reference management programs
+simplify the process and make it easier to handle your references. Zotero is recommended;
+however, students are free to use others, such as Citavi and EndNote. Import the APA citation style
+once you start creating the references.
+§ Learn how to install Citavi or EndNote with a campus license
+§ Citavi – Introductory Course | Advanced Course
+§ EndNote – Introductory Course | Advanced Course
+§ Zotero – Introductory Video
+Citation
+Correct citing is one of the most important prerequisites for good scientific practice. There are
+different citation styles used for different scientific fields. The university library offers a Citation
+Guide, which gives an overview of the three main styles:
+§ author-year system
+§ number system
+§ footnote system
+In economic and social sciences, the author-year system has established itself and is widely used by
+most researchers. A very popular and approved author-year citation style is APA. It is required that
+you follow the APA style when writing your thesis. The university library also offers a great E-Course
+on Moodle which we recommend if you’re unsure about citing:
+§ Citation Guide
+
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing and Technology
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing & Technology
+Prof. Dr. David Finken
+Visitor: Augustenstraße 44,
+Postal: Arcisstraße, 21 80333
+Munich, Germany
+E. marktech@mgt.tum.de
+www.msl.mgt.tum.de/mt/
+www.tum.de
+24/36
+§ Course – Cite It Right
+Number of required references
+There are no clearly defined guidelines for the number of required references. If you write a more
+theory-based paper, you will certainly use more external sources than if you work primarily with your
+own data. It also depends a lot on the length of your work. As a rule of thumb, you should have at
+least two references for every written page. For example, if you write five pages, you should use at
+least ten sources. Nevertheless, it is very much dependent on the individual approach.
+Scientific Writing in English
+If you need support since English is not your native language or if you want to refine your scientific
+writing style, you can look at the offers of the TUM Language Center. Something that might be
+particularly interesting for you is the service of the English Writing Center. You can book an
+appointment there, bring your English text and work on it with professional language instructors.
+Layout
+Overall guidelines:
+§ Format: DIN A4
+§ Continuous pagination
+– Main part: Arabic numerals (1, 2, 3, ...)
+– Appendix: Roman numerals (I, II, III, ...)
+§ Font according to the TUM Corporate Design:
+– Arial or TUM Neue Helvetica (non-serif)
+– Times New Roman (serif)
+§ Font size: 11 pt (Arial or TUM Neue Helvetica), 12 pt (Times New Roman)
+§ Line spacing: 1.5-spaced lines
+§ Margins (for printing):
+– Left margin: 2.5 cm
+– Right margin: 2.5 cm
+– Upper margin: 2.5 cm
+– Lower margin: 2.5 cm
+Figures and tables:
+§ Each figure and table should be referred to in the text. If you don’t refer to it, you probably
+don’t need it at all.
+§ Each figure and table must be numbered consecutively and must be labeled by a caption:
+– Figure: Caption is placed underneath
+– Table: Caption is placed above
+§ Figures should not be used as placeholders or for decorative purposes (except for the title or
+cover page).
+§ Figures and tables that originate from other sources must be marked as such.
+§ If a figure or table is created based on an external source, this must also be noted.
+Research Proposal and Time Schedule
+The research proposal is the first milestone (prior to registration) during your final thesis process. It is
+a short document (1–3 pages) that should provide an initial structure of the planned research project
+containing the following sections:
+§ Motivation of the research: Why is it relevant?
+§ Description of the research question: State one specific question you will be looking into
+§ Thesis Goals: What are your goals for the thesis?
+§ Methods and Approach: How will you collect data, and what methods will you use?
+
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing and Technology
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing & Technology
+Prof. Dr. David Finken
+Visitor: Augustenstraße 44,
+Postal: Arcisstraße, 21 80333
+Munich, Germany
+E. marktech@mgt.tum.de
+www.msl.mgt.tum.de/mt/
+www.tum.de
+25/36
+§ Time Schedule: Create a workflow
+Before starting to work on the thesis proposal, please schedule a meeting with your supervisor.
+Typically, this meeting happens shortly after you have received feedback on your application for a
+thesis.
+The research proposal will allow you and your supervisor to get an overview of your work and
+determine which methods will be used to address the thesis goals. In addition, you should include a
+schedule. Since the available time is limited, it is advised to break down the project into work
+packages and set deadlines. You should also plan for buffers in case of unexpected events.
+Thesis Length
+The thesis length might vary depending on the topic and methodology. The writing style should be
+as concise and precise as possible (quality over quantity). As a reference, we suggest:
+§ Bachelor’s thesis: 30–40 pages (if 1.5-line spacing is used)
+§ Master’s thesis: 40–60 pages (if 1.5-line spacing is used)
+Appendix, list of illustrations, list of tables, list of references and cover sheet do not count against
+the word limit. Additional materials should always be attached to the appendix.
+Thesis Structure
+Every thesis is different, of course, but there is a recommended structure that you should stick to:
+1. Cover Sheet and Declaration of
+Originality / Disclosure of AI Usage
+2. Blocking Note / Collaboration
+Agreement (might apply when working
+with a company)
+3. Abstract including keywords
+4. Table of contents
+5. List of tables
+6. List of figures
+7. List of abbreviations (if needed)
+8. Introduction
+9. State of Science / Literature
+10. Theory / Conceptual Framework /
+Hypotheses
+11. Methodological approach
+12. Analysis and Reporting results
+13. General Discussion
+14. Summary and Future Outlook
+15. References
+16. Appendix
+Cover Sheet and Declaration of Originality / Disclosure of AI Usage
+The cover sheet is located at the beginning of your thesis (English language only) and must contain
+the following information:
+§ TUM Logo
+§ Title
+§ Subtitle (if applicable)
+§ The degree that you are obtaining
+§ Supervisor
+§ Your contact information
+§ Date of submission
+The templates for the cover sheet and both declarations are in Appendix 3.
+With the Declaration of Originality, you declare that you have completed the thesis independently.
+With the Disclosure of AI Usage, you report for which activities you used AI tools. Both follow the
+cover sheet.
+
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing and Technology
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing & Technology
+Prof. Dr. David Finken
+Visitor: Augustenstraße 44,
+Postal: Arcisstraße, 21 80333
+Munich, Germany
+E. marktech@mgt.tum.de
+www.msl.mgt.tum.de/mt/
+www.tum.de
+26/36
+Abstract
+The Abstract should be a precise summary of your research question, the methods you used, and
+the substantial findings and discussions of your thesis. It should be as precise as possible and
+should not be longer than 200 words. Someone who has not read your whole work should be able
+to understand your approach and major findings just by reading the abstract. Make sure to include
+the following elements—as discussed in the Advanced Seminar (Technology Marketing):
+§ Relevance & Research question
+§ Literature, Theory
+§ Methods
+§ Main results and implications
+Table of Contents
+Your table of contents illustrates the structure of your thesis. The chapters should be clearly
+distinguished from each other in terms of content. The size of each chapter, subchapter and section
+should be well-balanced. If you break down one chapter, there should be at least two resulting
+subchapters (otherwise it doesn’t make sense to break it down). The chapters should be numbered
+in ascending order, and page numbers must be indicated. The level of subdividing should not
+exceed four levels (i.e., your last numbering level should be 1.1.1.1).
+A common practice is to structure your work using the hourglass method: from general to specific
+and back to general.
+You start with a general introduction, which gets more specific once you talk about your concrete
+research questions. You do the same in the theory part, where you start with the general theories
+and then tailor them to your individual research question. The same goes for the methods. In the
+second part of your thesis, you adopt the opposite approach. Report and discuss your individual
+research results, and then end the discussion by putting them in a broader context and providing an
+outlook.
+List of tables, figures, and abbreviations
+You should have individual lists for tables, figures, and abbreviations. Of course, this only makes
+sense if several figures or tables were used. If abbreviations are considered to be common
+knowledge (such as “e.g.”), they can be used in the text without prior definition and do not appear in
+the list of abbreviations. When an abbreviation is used for the first time, it must be defined and
+appear in the list of abbreviations.
+Introduction
+In the first part of the introduction, you should describe the starting point and the motivation behind
+your research questions. Try to provide answers to the following questions:
+§ Why and for whom is this topic relevant?
+§ What is already known about the topic and what remains open?
+§ What is your research question?
+§ Which definitions are relevant to answer your research question?
+§ What methods are you using and how did the results turn out?
+§ What are you contributing to with your work (see literature)?
+In the next part, you will briefly explain the concrete objectives and the methods you’re using to get
+there.
+State of Science / Literature
+In this part of your thesis, you should provide an overview of relevant literature and showcase how
+your work is contributing to that literature. Try to ask yourself the following questions:
+
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing and Technology
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing & Technology
+Prof. Dr. David Finken
+Visitor: Augustenstraße 44,
+Postal: Arcisstraße, 21 80333
+Munich, Germany
+E. marktech@mgt.tum.de
+www.msl.mgt.tum.de/mt/
+www.tum.de
+27/36
+§ What does the reader need to know to fully follow my thoughts?
+§ What is known about the topic so far?
+§ To what literature am I contributing with my work?
+§ What is the research gap in my field of work?
+§ Create a literature review
+Importantly, there is no need to review all papers in a field. Choose the area of literature you are
+contributing to.
+Theory / Conceptual Framework / Hypotheses
+In this part of your thesis, you should give a theoretical overview and motivate your hypotheses. Try
+to ask yourself the following questions:
+§ What theories are you using to help explain your predictions?
+§ What hypotheses can you derive for your own work?
+§ How can I visualize the conceptual model?
+Methodological approach
+In this chapter you should first describe in general terms the methods you have used and how they
+work. Assume an educated reader. Then you go into your individual research design and how
+exactly you applied these methods. Be as transparent as possible.
+§ Experimental design and measurements: Explain your experimental design (if applicable) and
+the measurements used to operationalize constructs.
+§ Information on data collection/data cleaning: You are responsible for collecting your data.
+Make sure to participate in research projects of your fellow student friends / colleagues. Sign
+up to participate in research projects at https://tum-participantpool.sona-
+systems.com/default.aspx?p_language=EN
+Please note: To use the Participant Pool for data collection for your own work, you need to
+receive a total of 20 credit points. 20 credit points are equivalent to participating in 18–20
+studies. As the Participant Pool just got set up recently, the first generation(s) of research may reach
+the level of 18–20 studies by the end of their thesis.
+Analysis and reporting results
+Here you should present your results clearly and concisely. Please read recent papers published in
+the Journal of Consumer Research or Journal of Marketing Research on how to report results. Do
+not become creative in reporting your results.
+Try to divide the results into logical sections that make them easier for the reader to follow.
+§ What are your findings?
+§ Which results stand out the most?
+§ Distinguish between results you predicted in your preregistration (e.g., on AsPredicted.org) and
+ancillary analysesh/ps://aspredicted.org/ you conduct for exploratory purposes
+General Discussion
+In this chapter, you will focus on the main findings of your results and discuss them in the context of
+your research questions and literature.
+§ What are the main findings?
+§ Which findings are in accordance with the literature?
+§ Are there findings that are unexpected and why?
+§ Which of your hypotheses has been confirmed?
+§ To what literature are you contributing—distinguish between theoretical and practical
+contributions?
+Summary and Future Outlook
+
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing and Technology
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing & Technology
+Prof. Dr. David Finken
+Visitor: Augustenstraße 44,
+Postal: Arcisstraße, 21 80333
+Munich, Germany
+E. marktech@mgt.tum.de
+www.msl.mgt.tum.de/mt/
+www.tum.de
+28/36
+The central results are summarized here once again. The framework closes when the statements
+from the introduction are taken up again. Here, the limitations of one’s own research can also be
+pointed out and possibilities for future research projects can be opened.
+References
+All sources and references must be included in the list of references. Utilize reference management
+tools such as Zotero. References need to be sorted in alphabetical order.
+Appendix
+The appendix contains additional information such as data sets or tables that you refer to in the text,
+but which are often too extensive to include directly in the body text. Results of the work, such as
+posters or self-contained case studies, can also appear in the appendix. The pages in the appendix
+do not count as part of the regular page count. It is recommended to paginate the appendix with
+Roman instead of Arabic numerals.
+
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing and Technology
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing & Technology
+Prof. Dr. David Finken
+Visitor: Augustenstraße 44,
+Postal: Arcisstraße, 21 80333
+Munich, Germany
+E. marktech@mgt.tum.de
+www.msl.mgt.tum.de/mt/
+www.tum.de
+29/36
+Appendix 1
+Guidelines for the Use of AI Tools in Reports, Seminar Papers, and Theses
+Professorship of Marketing & Technology
+These guidelines define how students may and may not use AI tools (e.g., ChatGPT, Gemini, GitHub
+Copilot, Grammarly, DeepL, etc.) when writing project reports, seminar papers, bachelor’s theses,
+and master’s theses at the Professorship of Marketing & Technology. They supplement the official AI
+policies of the Technical University of Munich (TUM). If in doubt, please always ask your supervisor
+before using a tool.
+1. General Principles
+§ You are fully responsible for the originality, correctness, and academic integrity of your work.
+§ AI tools may assist you but must not replace your independent research, reasoning, or writing.
+§ All use of AI tools must be transparent, documented, and appropriate.
+§ You must follow all school and TUM-wide policies regarding academic integrity and AI.
+2. Allowed Uses of AI Tools
+The table in Appendix 3 (Disclosure of AI Usage) lists all activities for which you may use AI tools.
+Common permitted uses include:
+Language Support
+§ Grammar correction, spell checking, and style refinement.
+§ Translation of text you have written yourself.
+Condition: You must carefully verify the correctness of all AI-generated suggestions. AI-generated
+or AI-translated text must never be included verbatim in the final document without manual revision.
+Idea Exploration and Clarification
+§ Brainstorming research questions.
+§ Getting high-level explanations of concepts (without copying text).
+§ Generating examples to deepen your understanding (not to include verbatim in the final
+document).
+Programming Support
+§ Code completion and debugging suggestions.
+§ Explanation of error messages.
+Condition: You must understand, verify, and take responsibility for any code you submit.
+3. Prohibited Uses of AI Tools
+Students are not allowed to use AI tools for any of the following:
+Generating Substantial Parts of the Thesis, Seminar Paper, or Project Report
+§ Writing full paragraphs, sections, or the entire document.
+§ Paraphrasing sources via AI instead of reading and synthesizing them.
+§ Using AI-generated text as a substitute for your own academic writing.
+Fabricating or Manipulating Content
+§ Inventing citations, sources, data, proofs, or experiments.
+§ Generating literature summaries without reading the original papers.
+§ Producing code, models, or results you do not fully understand.
+Undisclosed AI Use
+§ Any use of AI tools that is not properly documented.
+
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing and Technology
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing & Technology
+Prof. Dr. David Finken
+Visitor: Augustenstraße 44,
+Postal: Arcisstraße, 21 80333
+Munich, Germany
+E. marktech@mgt.tum.de
+www.msl.mgt.tum.de/mt/
+www.tum.de
+30/36
+4. Required Documentation of AI Use
+All AI use must be documented in the Disclosure of AI Usage, which follows the Declaration of
+Originality (template in Appendix 3).
+5. Best Practices for Responsible Use
+§ Always critically evaluate AI outputs; never assume correctness.
+§ Keep notes or screenshots documenting your workflow when relevant.
+§ Make sure academic contributions (modeling, analyses, proofs, derivations) are your own
+work.
+§ When unsure whether a certain use is acceptable, ask your supervisor before you proceed.
+6. Consequences of Misuse
+Violations of these guidelines or of TUM’s academic integrity policies may lead to:
+§ Rejection of the thesis, seminar paper, or project report.
+§ A failing grade.
+§ Reporting to TUM’s examination committee for academic misconduct.
+For example: Fabricating references can directly lead to grade reduction. Should a larger number
+of fabricated references be identified, further measures will be subject to the consequences listed
+above.
+7. TUM Guidelines on ChatGPT/LLM usage:
+https://www.prolehre.tum.de/fileadmin/w00btq/www/Angebote_Broschueren_Handreichungen/P
+roLehre_Handreichung_ChatGPT_EN.pdf
+8. Use of Turnitin for Plagiarism and AI-Generated Text Detection
+This procedure follows the official TUM Guidelines for Dealing with Plagiarism and for the Use of
+Plagiarism Detection Software, which outline the university-wide standards for handling suspected
+plagiarism and the permissible use of automated detection systems. To ensure compliance with
+TUM’s standards of academic integrity, your submitted work may be checked using Turnitin
+(https://turnitin.tum.de/).
+Turnitin is used to detect:
+§ Plagiarism or uncredited use of external sources,
+§ AI-generated text that has not been properly disclosed or is inconsistent with the declared use
+of AI tools.
+Before being uploaded to Turnitin, your work will be anonymized (e.g., removal of the title page and
+any parts containing your name, student number, or other identifying information). By submitting
+your work, you consent to its anonymized upload and analysis by Turnitin. The system compares
+your submission against a large database of academic texts, web content, and prior submissions to
+identify potential irregularities.
+Turnitin reports do not automatically imply misconduct but may lead to further clarification or an
+investigation if significant issues are detected.
+9. Final Remarks
+AI tools can be useful assistance, but they cannot replace academic thinking and writing. Your
+report, seminar paper, or thesis must reflect your own understanding, insights, and contributions.
+Use AI responsibly, transparently, and within the rules.
+
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing and Technology
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing & Technology
+Prof. Dr. David Finken
+Visitor: Augustenstraße 44,
+Postal: Arcisstraße, 21 80333
+Munich, Germany
+E. marktech@mgt.tum.de
+www.msl.mgt.tum.de/mt/
+www.tum.de
+31/36
+Appendix 2
+TUM School of Management
+Agreement for Empirical Thesis Projects
+at the Professorship of Marketing & Technology (Prof. Dr. David Finken)
+between
+TUM, Professorship of Marketing & Technology, Arcisstraße 21, 80333 Munich
+and
+_______________________________________
+- hereinafter the student (singular) -
+Ms / Mr ___________________, born on _________________, has applied for their (Master’s /
+Bachelor’s; period from ___________ to ___________ [approximate date]) thesis at the Professorship
+of Marketing & Technology, TUM School of Management, on the overarching topic area:
+[please enter priority 1 and 2] _________________________________________________________ .
+As part of the (Master’s / Bachelor’s) thesis, the student will be introduced to current research topics
+of the Professorship of Marketing & Technology. In doing so, it is possible that the student will come
+into contact with current research topics or results as well as data from previous research and/or will
+independently collect data. Research directions and topics are the intellectual property of the
+Professorship, TUM School of Management. Should circumstances require it, the student will sign a
+non-disclosure agreement. As such the student agrees with the following:
+- The student makes the data generated freely available to the Professorship of Marketing
+& Technology (TUM). Collaborations with firms require agreements that are signed upfront
+and are the responsibility of the student.
+- The student does not publish it, disclose it to third parties, or sell any scientific outcome
+without the Professorship’s written consent.
+Accordingly, the rights of use to the data are transferred to the Professorship of Marketing &
+Technology.
+The work performed in connection with the (Master’s [30 ECTS] / Bachelor’s [12 ECTS]) thesis,
+including the preparation of the thesis, is to be regarded as part of the student’s academic
+coursework to obtain their degree. Even if parts of it are incorporated into later publications, this
+does not automatically entitle the student to be named in those publications as co-authors. Students
+will be listed, in any case, in the acknowledgement of scientific publications.
+Location, date _____________________ Location, date ______________________
+Prof. Dr. David Finken first name, second name (sign digital)
+
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing and Technology
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing & Technology
+Prof. Dr. David Finken
+Visitor: Augustenstraße 44,
+Postal: Arcisstraße, 21 80333
+Munich, Germany
+E. marktech@mgt.tum.de
+www.msl.mgt.tum.de/mt/
+www.tum.de
+32/36
+Appendix 3
+Title page
+Title of work
+Subtitle
+Thesis for the degree of:
+B.Sc. / M.Sc.
+at the TUM School of Management at the Technical University of Munich.
+Examiner Prof. Dr. David Finken
+Supervised by SUPERVISING RESEARCHER
+Submitted by Martin Mustermann
+Musterweg 20
+80999 München
++49 89 123 456 89
+Field of study e.g., Management and Technology
+Matriculation No. Number
+Submitted on Date in Munich
+
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing and Technology
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing & Technology
+Prof. Dr. David Finken
+Visitor: Augustenstraße 44,
+Postal: Arcisstraße, 21 80333
+Munich, Germany
+E. marktech@mgt.tum.de
+www.msl.mgt.tum.de/mt/
+www.tum.de
+33/36
+Declaration of Originality
+I hereby certify that the thesis I have submitted is entirely my own work. I have relied solely
+on the sources that are duly cited within the document.
+Insert Signature
+Place, 15 December 2026
+
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing and Technology
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing & Technology
+Prof. Dr. David Finken
+Visitor: Augustenstraße 44,
+Postal: Arcisstraße, 21 80333
+Munich, Germany
+E. marktech@mgt.tum.de
+www.msl.mgt.tum.de/mt/
+www.tum.de
+34/36
+Disclosure of AI Usage
+The table shows for which activities you may use generative AI tools in your thesis,
+following the Guidelines for the Use of AI Tools of the Professorship of Marketing &
+Technology. For every permitted activity, tick whether you used AI. If you did, name the
+tool, the period of use, and the sections of your thesis affected.
+Permitted: you may use AI for this activity; report every use in this table.
+Not permitted: you must not use AI for this activity.
+Tool: provider, product, and the model or version shown in the interface (e.g., OpenAI ChatGPT, GPT-5). Period
+of use: month(s) of use. Sections affected: chapter or section numbers (e.g., 2.1, 4.3, Appendix B).
+☐ I did not use any AI tools for this thesis.
+Activity Policy Used? Tool (provider,
+product,
+model/version)
+Period of
+use
+Sections
+affected
+Idea generation
+Brainstorm research questions; get
+explanations of concepts and
+theories.
+The final research question is your
+own.
+Permitted ☐ Yes
+☐ No
+Theory and hypotheses
+Derive hypotheses, build the
+conceptual framework, argue the
+contribution.
+Not permitted — — — —
+Literature search
+Find and screen candidate papers;
+get explanations of passages in
+papers you have read.
+Read and cite every paper from the
+original source.
+Permitted ☐ Yes
+☐ No
+Literature synthesis
+Summarize or paraphrase sources,
+write the literature review, fill the
+literature table, identify the research
+gap.
+Not permitted — — — —
+Study design
+Find suitable designs and methods;
+get feedback on design choices and
+power analyses.
+Justify every design decision with
+academic sources.
+Permitted ☐ Yes
+☐ No
+Survey and stimulus materials
+Draft or check survey items,
+instructions, and recruitment texts;
+create or edit stimuli (e.g., product
+images).
+Take established scales from the
+original source. Report AI-generated
+stimuli in the Method section.
+Permitted ☐ Yes
+☐ No
+
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing and Technology
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing & Technology
+Prof. Dr. David Finken
+Visitor: Augustenstraße 44,
+Postal: Arcisstraße, 21 80333
+Munich, Germany
+E. marktech@mgt.tum.de
+www.msl.mgt.tum.de/mt/
+www.tum.de
+35/36
+Activity Policy Used? Tool (provider,
+product,
+model/version)
+Period of
+use
+Sections
+affected
+Synthetic data
+Generate simulated data to test your
+survey flow, code, or power analysis;
+use LLM-simulated respondents as
+part of the agreed research design.
+Label synthetic data as such; never
+mix it with or present it as collected
+data.
+Permitted ☐ Yes
+☐ No
+Coding
+Write, complete, debug, and explain
+code (R, Python, Stata) for data
+preparation and analysis.
+You understand every line you submit.
+Permitted ☐ Yes
+☐ No
+Data analysis
+Run or check analyses with an AI tool
+(e.g., by uploading an anonymized
+data set).
+Upload only anonymized data without
+personal information. The code you
+submit reproduces every reported
+result.
+Permitted ☐ Yes
+☐ No
+Interpretation
+Interpret results; derive theoretical
+and managerial implications;
+formulate limitations.
+Not permitted — — — —
+Structuring the text
+Get feedback on the outline of the
+thesis or of individual chapters.
+Permitted ☐ Yes
+☐ No
+Writing text
+Generate new paragraphs, sections,
+the abstract, or titles; expand
+passages of your text.
+Not permitted — — — —
+Language editing and rewriting
+Correct grammar and spelling;
+improve the wording of, rewrite, or
+shorten passages you wrote.
+Check every suggestion; AI output
+never enters the thesis without your
+manual revision.
+Permitted ☐ Yes
+☐ No
+Translation
+Translate text you wrote yourself (e.g.,
+from German into English).
+Revise every translation manually.
+Permitted ☐ Yes
+☐ No
+Figures and tables
+Get help designing charts, tables, or
+conceptual figures.
+Charts come from your own code and
+data.
+Permitted ☐ Yes
+☐ No
+References
+Format or check reference entries
+(APA 7).
+Every entry comes from your
+reference manager; AI never supplies
+a reference.
+Permitted ☐ Yes
+☐ No
+
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing and Technology
+Technical University of Munich
+TUM School of Management
+Professorship of Marketing & Technology
+Prof. Dr. David Finken
+Visitor: Augustenstraße 44,
+Postal: Arcisstraße, 21 80333
+Munich, Germany
+E. marktech@mgt.tum.de
+www.msl.mgt.tum.de/mt/
+www.tum.de
+36/36
+Activity Policy Used? Tool (provider,
+product,
+model/version)
+Period of
+use
+Sections
+affected
+Other activity
+Any use not listed above, including AI
+as part of the research design (e.g.,
+LLM-based text classification).
+Agree on it with your supervisor
+before use and describe it in the
+Method section. Your description:
+Ask your
+supervisor first
+☐ Yes
+☐ No
+By signing, I confirm that:
+- I used AI tools only for the activities marked as permitted above, and the table lists
+every use.
+- I have critically reviewed, verified, and revised all AI-generated output, and I take full
+responsibility for the content of this thesis. AI tools are not authors of this thesis.
+- I have checked all references against their original sources. The thesis contains no
+fabricated (“hallucinated”) references.
+- I have not entered personal data of study participants or confidential company data
+into AI tools.
+- I keep a record of my AI use (e.g., prompts and outputs) and can provide it on
+request.
+- My use of AI tools complies with the regulations of the Technical University of
+Munich
+(https://www.prolehre.tum.de/fileadmin/w00btq/www/Angebote_Broschueren_Hand
+reichungen/ProLehre_Handreichung_ChatGPT_EN.pdf) and the Guidelines for the
+Use of AI Tools of the Professorship of Marketing & Technology.
+Insert Signature
+Place, 15 December 2026

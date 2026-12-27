@@ -1,0 +1,281 @@
+DER PRÜFUNGSAUSSCHUSS
+DES FACHBEREICHES WIRTSCHAFTSWISSENSCHAFTEN
+DER HOCHSCHULE DÜSSELDORF
+Richtlinien für die Anfertigung der Thesis
+Diese Thesis-Richtlinien gelten erst ab dem WS 2026/27, dienen aber bereits
+im SoSe 2026 der Orientierung. Die Änderungen der eidesstattlichen Versicherung
+sind nur deklaratorischer Natur, d.h. bereits auf Basis der geltenden
+Thesis-Richtlinien ist die Verwendung von KI-Tools offenzulegen.
+Inhalt
+1. Allgemeine Hinweise .................................................................................................... 1
+2. Formale Gestaltung der Thesis .................................................................................... 3
+3. Muster des Titelblatts ................................................................................................... 4
+4. Muster eines Sperrvermerks zur Sicherung der Vertraulichkeit................................... 5
+5. Muster einer Tabelle zur Offenlegung der verwendeten KI-Tools ............................... 6
+Eidesstattliche Versicherung ............................................................................................ 7
+Stand: 04/2026
+
+1
+1. Allgemeine Hinweise
+Die Thesis wird im Rahmen der Bachelor- oder Masterprüfung angefertigt.
+Rechtsgrundlagen sind die jeweiligen (Rahmen-) Prüfungsordnungen der Studiengänge.
+Bitte beachten Sie auch die Beschreibung des Studienmoduls „Thesis“ in den jeweiligen
+Modulhandbüchern. Die Zulassung zur Thesis erfolgt durch den Prüfungsausschuss auf
+Antrag (Formblatt) der Studierenden und sofern die Zulassungsvoraussetzungen
+vorliegen. Die Anträge sind zu richten an:
+Studienbüro Wirtschaftswissenschaften
+Hochschule Düsseldorf
+Münsterstr. 156, Gebäude 2, Raum 02.1.034
+40476 Düsseldorf
+Weitere Auskünfte erteilt das Studienbüro. Bitte beachten Sie die auf den Webseiten des
+Fachbereichs ausgehängten Sprechzeiten.
+Mit der Thesis erbringen Sie den Nachweis, dass Sie in der Lage sind, ein Ihnen gestelltes
+Thema in einem bestimmten zeitlichen Rahmen und stofflichen Umfang wissenschaftlich
+zu bearbeiten. Damit ist die themabezogene Wissensverarbeitung unter Anwendung
+wirtschafts- und sozialwissenschaftlicher Methoden wesentliches Merkmal dieser Arbeit.
+Vor Antritt der Thesis empfiehlt es sich, entsprechende Veranstaltungsangebote des
+Fachbereichs Wirtschaftswissenschaften, der Hochschulbibliothek oder des ZWeK der
+Hochschule Düsseldorf zum Thema „wissenschaftliches Arbeiten und Schreiben“ zu
+nutzen sowie sich mit Standardliteratur zum wissenschaftlichen Arbeiten vertraut zu
+machen, beispielsweise (stets in aktueller Auflage):
+• Bänsch, A./ Alewell, D.: Wissenschaftliches Arbeiten, 12. Auflage, München 2020;
+• Hesen, B. Wissenschaftliches Arbeiten: Vorlagen und Techniken für das Bachelor-,
+Master- und Promotionsstudium, 4. Aufl., Berlin 2021;
+• Schenk, H.-O.: Die Examensarbeit – Ein Leitfaden für Wirtschafts- und
+Sozialwissenschaftler, Göttingen 2005;
+• Theisen, M.R.: Wissenschaftliches Arbeiten, 19. Aufl., München 2024.
+
+2
+Bitte beachten Sie in dieser Standardliteratur nicht zuletzt die Passagen zum Thema der
+guten wissenschaftlichen Praxis. Da jede Form des Plagiats als Täuschungsversuch zu
+werten ist, verweisen wir zudem auf die diesbezüglichen Regelungen der
+Prüfungsordnungen.
+Sämtliche bei Erstellung der Thesis verwendeten KI-Tools sind hinsichtlich Art und Umfang
+offenzulegen. Für die Dokumentation der verwendeten KI-Tools findet sich im Anhang 5
+dieser Thesis-Richtlinien eine Muster-Tabelle. Soweit diese Tabelle nicht genügt, um Art
+und/oder Umfang der mittels KI-Tools generierten Inhalte offenzulegen, sind zusätzliche
+konkrete Angaben in den Fußnoten erforderlich (z. B. wenn Abbildungen oder Übersichten
+mit Hilfe einer KI erstellt wurden), eine Auflistung der verwendeten Prompts ist aber nicht
+erforderlich. Unter keinen Umständen darf der Einsatz von KI-Tools dazu führen, dass es
+sich nicht mehr um eine eigenständige wissenschaftliche Arbeit handelt.
+Im Falle einer Erkrankung während der Anfertigung der Thesis ist eine Verlängerung der
+Bearbeitungszeit möglich. Bitte beachten Sie, dass eine Verlängerung nur max. zwei
+Wochen beträgt. Die Erkrankung ist dazu unverzüglich nach ihrem Beginn mit einem
+schriftlichen Antrag auf Verlängerung dem Studienbüro mitzuteilen und mit einem
+ärztlichen Attest glaubhaft zu machen.
+Als Anlage werden diesen Hinweisen Erläuterungen zur formalen Gestaltung und das
+Muster eines Titelblatts beigefügt.
+Die Thesis ist zu dem mitgeteilten Abgabetermin in dreifacher Ausfertigung im Studienbüro
+abzugeben. Eine digitale Fassung ist ebenfalls an das Studienbüro unter der Funktions-E-
+Mailadresse und die Prüfer/innen zu mailen. Zusätzlich sind sämtliche zitierten Quellen der
+Thesis auf explizite Nachfrage der Prüfer/innen unverzüglich in digitaler Form den
+Prüfern/innen zur Verfügung zu stellen.
+Der Prüfungsausschuss des Fachbereiches Wirtschaftswissenschaften wünscht Ihnen
+viel Erfolg bei der Anfertigung Ihrer Thesis!
+Düsseldorf, 29. April 2026
+FÜR DEN PRÜFUNGSAUSSCHUSS DER VORSITZENDE
+gez. Prof. Dr. Peter C. Fischer
+
+3
+2. Formale Gestaltung der Thesis
+a. Das Thema der Thesis muss wörtlich mit dem gestellten und durch den Prüfungsausschuss
+mitgeteilten Thema übereinstimmen.
+b. Kopieren Sie das Titelblatt der Thesis zusätzlich auf die äußere Umschlagseite Ihrer
+gebundenen Thesis.
+c. Als Umschlag der Arbeiten ist ein Softcover zu wählen. Gebunden werden die Arbeiten mit
+haltbaren Klebebindungen.
+d. Die Thesis ist maschinenschriftlich auf DIN A4 anzufertigen. Der Zeilenabstand beträgt 1,5,
+die Schriftgröße beträgt 12, der Schrifttyp ist Arial. Der Zeilenabstand der Fußnoten beträgt 1
+und die Schriftgröße beträgt 10.
+e. Der linke Seitenabstand beträgt 3 cm, der rechte Seitenabstand 2,5 cm. Der obere und
+untere Seitenabstand betragen jeweils 2 cm.
+f. Orientierungswert für den Umfang des Textteils der Bachelorthesis (also ohne Gliederung,
+Verzeichnisse und Anhang) sind 50 Seiten (+/-10%), die einseitig auszudrucken sind. Im
+Studiengang Taxation 3in1 (B.A.) gelten gesonderte Regelungen zum Umfang der Thesis.
+Der Umfang der Masterthesen wird von der jeweiligen Studiengangsleitung festgelegt.
+g. Die Thesis ist in drei Exemplaren flexibel gebunden im Studienbüro einzureichen. Die
+Abgabe der digitalen Version der Thesis gem. § 16 Abs. 1 der Rahmen-PO Bachelor bzw.
+Master erfolgt durch Übersendung einer Email mit einer digitalen Version (z. B. .pdf) an das
+Studienbüro (pruefung.wiwi@hs-duesseldorf.de) mit Kopie (cc) an den/die Betreuer/in und
+den/die Zweitprüfer/in. Die Versendung muss von der Hochschulemailadresse der Studierenden
+erfolgen und muss innerhalb derselben Frist erfolgen wie die Abgabe der physischen Thesis.
+h. Ein Exemplar trägt oben rechts auf dem Einband die Aufschrift: „Original“.
+i. Vor dem Titelblatt mit dem Thema der Thesis ist ein Leerblatt einzubinden. Das Titelblatt ist
+nach dem beigefügten Muster zu gestalten. Nach dem Titelblatt folgt das Inhaltsverzeichnis.
+j. Die Thesis schließt mit einer eidesstattlichen Versicherung entsprechend dem diesen
+Richtlinien beigefügten Muster (siehe Ziffer 6). Die Ergänzungen des Musters können
+handschriftlich vorgenommen werden.
+Diese eidesstattliche Versicherung und die Kenntnisnahme der Belehrung sind in jedem der drei
+Exemplare mit Ortsangabe und Datum eigenhändig zu unterschreiben (Unterschriften nicht
+kopieren!) und die Erklärungen werden als letzte Seite vor dem Leerblatt eingefügt.
+
+4
+3. Muster des Titelblatts
+Hinweis: Für die Einband- bzw. Sichtseite und als erste Druckseite,
+im Original ohne eckige Klammern
+[Bachelor-/ Master-] Thesis
+Die Auswirkung der Produktivitätssteigerung
+auf die Preispolitik der Unternehmen
+vorgelegt von: Erika Muster, Matr.-Nr.: XXXXXX
+aus Musterstadt
+angefertigt im Rahmen der Bachelorprüfung/ Masterprüfung
+für den Studiengang XY
+am Fachbereich Wirtschaftswissenschaften
+der Hochschule Düsseldorf
+Bearbeitungszeitraum: [z.B. 05.09.2016 – 14.11.2016]
+ggf. Verlängerung: [z.B. 21.11.2016 – 28.11.2016]
+Betreuer/in: Prof. Dr. ...
+Zweiter Prüfer/in: Prof. Dr. ...
+
+5
+4. Muster eines Sperrvermerks zur
+Sicherung der Vertraulichkeit
+Sofern die Thesis in Kooperation mit einem Unternehmen geschrieben wird und
+vertrauliche Unternehmensdaten enthält, kann das Titelblatt um einen Sperrvermerk
+ergänzt werden. Es ist wichtig, dass der Sperrvermerk gut sichtbar auf dem Titelblatt
+steht. Neben dem Titelblatt werden keine weiteren Vertraulichkeitsvereinbarungen mit
+den Unternehmen geschlossen, die Prüfer/innen unterliegen bereits von Amts wegen der
+Verpflichtung zur Verschwiegenheit. Folgender Mustertext kann auf dem Deckblatt
+verwendet werden
+Sperrvermerk
+Die vorliegende Thesis mit dem Titel „Titel“ enthält vertrauliche Daten des
+Unternehmens XY.
+Die Thesis darf nur dem Erst- und Zweitgutachter, Mitgliedern des
+Prüfungsausschusses und befugten Mitarbeitern des Studienbüros zugänglich
+gemacht werden. Eine Veröffentlichung und Vervielfältigung der Thesis ist – auch
+in Auszügen – nicht gestattet. Abweichende Verfahrensweisen bedürfen einer
+ausdrücklichen Genehmigung des Unternehmens XY. Gesetzliche
+Verpflichtungen zur Offenlegung bleiben hiervon unberührt.
+Darüber hinaus werden keine Vertraulichkeitsvereinbarungen mit der
+Hochschule oder den Betreuern geschlossen.
+
+6
+5. Muster einer Tabelle zur Offenlegung
+der verwendeten KI-Tools
+Mit Hilfe der nachstehende Muster-Tabelle soll im Anhang der Thesis präzise und
+nachvollziehbar Art und Umfang der verwendeten KI-Dienste (oder ähnlicher Tools)
+dokumentiert und offengelegt werden.
+Eingesetztes
+KI-Tool
+Einsatzform Betroffene Teile
+der Arbeit
+Ggf. weitere
+Erläuterungen
+ChatGPT
+(Modell GPT-4o)
+Brainstorming,
+Ideengenerierung und
+erstes Feedback zur
+Strukturierung der
+Forschungsfrage
+Einleitung (Kapitel 1)
+und Gliederung
+Die KI-Vorschläge
+wurden kritisch geprüft,
+diskutiert und stark
+modifiziert.
+Gemini
+(Modell Gemini 3.1 Pro)
+Unterstützung bei
+der Erstellung von
+Python-Code für die
+Datenbereinigung und
+Visualisierung.
+Methodik (Kapitel 3.2),
+Datenanalyse (Kapitel
+4) und Anhang C
+(Skripte)
+Die generierten Code-
+Snippets wurden
+manuell auf fachliche
+Richtigkeit geprüft und
+lokal ausgeführt.
+DeepL Write
+(Pro Version)
+Korrekturlesen,
+Überprüfung der
+Grammatik,
+Rechtschreibung und
+stilistische Glättung.
+Gesamte Arbeit Das Tool wurde
+ausschließlich zur
+formalen
+Sprachverbesserung
+genutzt. Es wurden
+keine inhaltlichen
+Veränderungen durch
+die KI vorgenommen.
+Perplexity AI
+(Modell Claude 3 Opus)
+Unterstützung bei der
+initialen Literatur-
+recherche und
+Zusammenfassung
+englischsprachiger
+Papers.
+Stand der Forschung
+(Kapitel 2.1 bis 2.3)
+Die KI diente nur dem
+ersten Überblick. Alle
+zitierten Originalquellen
+wurden im Nachgang
+vollständig selbstständig
+gelesen, verifiziert und
+eigenhändig zitiert.
+DeepL Translator Übersetzung von
+fremdsprachigen Zitaten
+(Spanisch) ins
+Deutsche.
+Analyse
+(Kapitel 5)
+Die Übersetzungen
+wurden auf fachliche
+und kontextuelle
+Korrektheit geprüft. Die
+Originalzitate sind als
+Fußnoten beigefügt.
+Midjourney
+(Version v6)
+Generierung eines
+konzeptionellen
+Symbolbildes zur
+Veranschaulichung des
+abstrakten Prozesses.
+Abbildung 3
+(Seite 14)
+Der genaue Prompt für
+die Bildgenerierung ist
+im Abbildungs-
+verzeichnis hinterlegt.
+
+Eidesstattliche Versicherung
+_ _
+Name, Vorname Matrikelnummer
+Hiermit versichere ich an Eides Statt, dass ich die Bachelorarbeit/Masterarbeit
+(nicht Zutreffendes bitte streichen) mit dem Titel
+_
+_
+eigenständig und ohne unzulässige fremde Hilfe verfasst habe. Ich habe keine anderen als die ange-
+gebenen Quellen, KI-Tools und Hilfsmittel benutzt und die aus fremden Quellen oder KI-Tools direkt oder
+indirekt übernommenen Inhalte als solche kenntlich gemacht. Für den Fall, dass die Arbeit zusätzlich auf
+einem Datenträger eingereicht wird, erkläre ich, dass die schriftliche und die elektronische Form vollständig
+übereinstimmen. Die Arbeit hat in gleicher oder ähnlicher Form noch in keinem Prüfungsverfahren
+vorgelegen. Sie wurde bisher auch nicht veröffentlicht. Ich erkläre mich damit einverstanden, dass die Arbeit
+mit Hilfe computergestützter Methoden auf Plagiate oder die Verwendung von KI-Tools hin überprüft wird.
+_ _
+Ort, Datum Unterschrift
+Belehrung
+Die vorsätzliche oder auch nur fahrlässig falsche Abgabe einer eidesstattlichen Versicherung ist strafbar:
+§ 156 StGB – Falsche Versicherung an Eides Statt
+Wer vor einer zur Abnahme einer Versicherung an Eides Statt zuständigen Behörde eine solche
+Versicherung falsch abgibt oder unter Berufung auf eine solche Versicherung falsch aussagt, wird mit
+Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft.
+§ 161 StGB – Fahrlässiger Falscheid; fahrlässige falsche Versicherung an Eides Statt
+(1) Wenn eine der in den §§ 154 bis 156 bezeichneten Handlungen aus Fahrlässigkeit begangen worden
+ist, so tritt Freiheitsstrafe bis zu einem Jahr oder Geldstrafe ein.
+(2) Straflosigkeit tritt ein, wenn der Täter die falsche Angabe rechtzeitig berichtigt. Die Vorschriftendes
+§ 158 Abs. 2 und 3 gelten entsprechend.
+Die vorstehende Belehrung habe ich zur Kenntnis genommen
+_ _
+Ort, Datum Unterschrift
+Eidesstattliche Versicherung Stand Mai 2026

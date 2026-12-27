@@ -1,0 +1,418 @@
+1
+Hinweise zur Gestaltung von Masterarbeiten am
+Institut für Marketing und Management (M2) (Stand: 15.11.2026)
+1. Organisatorische Hinweise
+Unverbindliche
+Anmeldung:
+Sie können sich zum vierten Fachsemester des Masters unter Berück-
+sichtigung der vom Büro des Studiendekans angegebenen Fristen (vor
+dem 01.04. bzw. vor dem 01.10.) bei uns zur Masterarbeit anmelden.
+Beachten Sie, dass Sie sich vor der Anmeldung bewerben müssen, Infor-
+mationen finden Sie hierzu auf unserer Webseite.
+Betreuung: Nach erfolgreicher Bewerbung mit einer positiven Rückmeldung seitens
+des Instituts (M2), wird Ihnen Anfang März/September eine themenspe-
+zifische Betreuungsperson zugeteilt.
+Offizielle
+Anmeldung:
+Nach der Abstimmung des Titels Ihrer Masterarbeit mit der Ihnen zuge-
+wiesenen Betreuungsperson füllen Sie das Vergabeblatt (Anmeldung
+Masterarbeit) vollständig aus (Institutskürzel: MKM; Prüfer: Prof. Dr.
+Walsh) und senden es vor dem 01.04. bzw. vor dem 01.10. per E-Mail
+an info@m2.uni-hannover.de. In dem Text der E-Mail sollte zusätzlich
+der Titel Ihrer Arbeit (DE und ENG) zu finden sein. Bei verspäteter Ein-
+reichung des Vergabeblatts an das Institut, ist eine Betreuung der Mas-
+terarbeit nicht möglich.
+Bearbeitungszeit:
+Mündliche Zwi-
+schenprüfung
+(gültig für Anmel-
+dungen ab dem
+01.01.2027):
+Die Bearbeitungszeit beträgt sechs Monate und beginnt mit der vom Prü-
+fer vorgenommenen Unterzeichnung des Vergabeblatts.
+Die mündliche Zwischenprüfung umfasst eine 15-minütige Präsentation
+zum Forschungsthema und zum aktuellen Forschungsstand mit anschlie-
+ßender Diskussion (ca. 10 Minuten). Der Präsentationstermin findet nach
+etwa der Hälfte der Bearbeitungszeit statt und wird vor der Anmeldung
+bekanntgegeben. Die mündliche Zwischenprüfung trägt mit 30% zur
+Endnote bei.
+Abgabe der
+Masterarbeit
+(Studiendekanat):
+Nach Anmeldung der Masterarbeit erhalten Sie vom Studiendekanat eine
+Bestätigung Ihrer erfolgreichen Anmeldung, in der sich auch Informati-
+onen über den genauen Abgabezeitpunkt und der Abgabeform der Mas-
+terarbeit befinden. Jegliche Änderung (z. B. Schreibverlängerungen
+durch Krankheit) müssen direkt bei dem Studiendekanat beantragt und
+von diesem bestätigt werden. Folgen Sie bei der Abgabe an das Studien-
+dekanat den Schritten der „Checkliste Abgabe Abschlussarbeiten“. Hin-
+weis: Setzen Sie bei Abgabe Ihre Betreuungsperson (NICHT Prof.
+Walsh) in CC.
+Abgabe der
+Masterarbeit
+(Institut M2):
+Zusätzlich zur Abgabe beim Studiendekanat bitten wir um die rein digi-
+tale Einreichung Ihrer Arbeit samt aller Datensätze und zugehörigen Da-
+teien. Laden Sie diese in Ihre persönliche Seafile-Cloud der Universität
+hoch und senden uns einen Downloadlink an info@m2.uni-hannover.de
+(Betreuungsperson in CC). Ihre persönliche Seafile-Cloud finden Sie in
+
+2
+StudIP unter der Wolke. Erstellen Sie einen Ordner, in den Sie folgende
+Dokumente (Dateiformat in Klammern) hochladen:
+• Abschlussarbeit (.pdf)
+• Excel-Tabelle Ihrer Literaturrecherche (>25 Quellen; .xlsx)
+• Rohdatensatz (unbereinigter Datensatz; .sav)
+• Finaler Datensatz (.sav)
+• Bei Nutzung: Syntax (.sav) mit der Sie die Analysen gerechnet haben
+• Bei Nutzung von SmartPLS: Exportieren Sie das Projekt (File → Ex-
+port Project) und stellen Sie uns die exportierte Zip-Datei (Daten,
+Modell) zur Verfügung.
+• Bei Nutzung von AMOS: Modelldatei (.amw)
+• Vollständig ausgefüllt und unterschiebende Erklärung zur Nutzung
+von KI-basierten Tools (siehe 4. Zusätzliche Hinweise, .pdf).
+• Die Druckversion des Fragebogens aus Unipark (.pdf).
+2. Allgemeine Formerfordernisse
+Format: DIN A4 (weiß)
+Schriftart: Der Text ist in der Schriftart Times New Roman, Schriftgröße 12 zu
+verfassen. Fußnoten, Beschriftungen von Abbildungen und Tabellen
+sind in derselben Schriftart, jedoch mit Schriftgröße 10 zu erstellen.
+Zeilenabstand: Der Text ist mit 1,5-zeiligem Abstand und der Fußnoten-, Abbildungs-
+und Tabellenbereich mit einfachem Zeilenabstand zu formatieren.
+Überschriften sind im Text entsprechend ihrer Bedeutung durch grö-
+ßere Abstände zum Vortext herauszustellen.
+Absatzformatierung: Sowohl Text- als auch Fußnoten-, Abbildungs- und Tabellenbereich
+sind im Blocksatz zu verfassen. Des Weiteren sind Worte entsprechend
+der Duden-Regelungen zu trennen (Silbentrennung).
+Bei der Formatierung von Texten ist auf eine klare und korrekte Ab-
+satzgestaltung zu achten. Absätze sollen inhaltlich sinnvoll genutzt und
+durch einen Sondereinzug (Erste Zeile: 1cm) in der neuen Zeile deut-
+lich gemacht werden. Absätze mit größerem Abstand sind nicht erlaubt.
+Der Sondereinzug gilt nicht für die erste Zeile nach einer Überschrift.
+Beispiel:
+Abbildungen
+und Tabellen:
+Die Abbildungen und Tabellen sind selbst und einheitlich zu erstellen
+(keine gescannten Abbildungen oder Screenshots verwenden) und in
+einem Abbildungs- bzw. Tabellenverzeichnis aufzuführen. Titel, Name
+
+3
+und Quelle sind direkt unter der jeweiligen Abbildung bzw. Tabelle zu
+platzieren. Im Text müssen eindeutige Verweise (z.B. vgl. Abbildung
+1; Abbildung 1 ist zu entnehmen…) und Erklärungen zu jeder Abbil-
+dung und Tabelle gegeben werden.
+Seitenränder: Der Seitenrand hat oben 2,5 cm, links 4 cm, rechts 2 cm und unten
+ebenfalls 2 cm zu betragen.
+Seitenzahlen: Die Seitenzahlen sind zentriert unter dem Text anzuordnen. Vor und
+nach dem Textteil werden fortlaufend römische Ziffern genutzt. Für
+den Textteil werden arabische Ziffern verwendet. Weitere Erklärung
+siehe „Ordnungsschema“.
+Abkürzungen: Abkürzungen sollten wohlüberlegt eingesetzt werden. Dies bietet sich
+besonders dann an, wenn der Gebrauch allgemein üblich und der Ge-
+winn an zusätzlichem Platz beträchtlich ist sowie Wiederholungen
+dadurch vermieden werden können. Abkürzungen, die nicht im Duden
+auftauchen, müssen im Abkürzungs- und Akronymverzeichnis erklärt
+werden. Der abzukürzende Ausdruck muss bei der ersten Verwendung
+ungekürzt aufgeführt werden. Darauf folgt die Abkürzung in runden
+Klammern. Von dort an wird lediglich die Abkürzung verwendet. Ab-
+kürzungen aus reiner Bequemlichkeit (etwa „Mark.Seg.“ für „Markt-
+segmente“) sind nicht erlaubt.
+Abstract: Nach dem Titelblatt wird der Arbeit eine maximal 1.000 Zeichen (inkl.
+Leerzeichen) umfassende Zusammenfassung (Abstract) in deutscher
+Sprache vorangestellt. Dieser Abstract wird im Präsens verfasst und
+soll Ziel, Vorgehen und Ergebnis der Arbeit darstellen. Es sollte alle
+erforderlichen Informationen enthalten und ohne Rückgriff auf die voll-
+ständige Arbeit verständlich sein.
+Einleitung: Die Einleitung (1. Kapitel) enthält die Problemstellung, die Zielsetzung
+und das Vorgehen. In der Problemstellung wird das Thema der Arbeit
+formuliert, seine Relevanz erörtert und der aktuelle Forschungsstand
+dargelegt. Dieser Teil der Arbeit dient der Einordnung des Themas in
+einen größeren thematischen Zusammenhang und der Abgrenzung ge-
+genüber anderen Problemstellungen. Folgend wird/werden die be-
+nannte/n Forschungslücke/n aufgegriffen und die Zielsetzung der eige-
+nen Arbeit explizit vorgestellt. Schließlich wird die Gliederung der Ar-
+beit begründend skizziert.
+Seitenumfang: Es sind 70 Text-Seiten +/- 10% (d. h. Seiten ohne Inhalts-, Abkür-
+zungs-, Literaturverzeichnis usw.) zu erstellen. Themenspezifisch, ins-
+besondere bei Masterarbeiten mit umfangreichen empirischen Analy-
+sen, können nach Absprache mit der Betreuungsperson auch umfassen-
+dere Ausarbeitungen verfasst werden.
+Zitierweise im Text: Zitatbelege werden als Kurzbelege in runden Klammern im direkten
+Anschluss an das Zitat in den Fließ- bzw. Fußnotentext aufgenommen.
+Das Zitieren mittels Fußnoten ist nicht zugelassen.
+
+4
+Sinngemäße Ent- oder Anlehnungen werden durch ein vorangestell-
+tes „vgl.“ markiert, z.B. (vgl. Walsh 2002, S. 250).
+Bei wörtlichen Zitaten wird der Inhalt in Anführungszeichen gesetzt
+und ohne „vgl.“ markiert, z.B. (Walsh 2002, S. 250). Änderungen des
+Quelltextes sind dabei durch eckige Klammern kenntlich zu machen.
+Auslassungen sind durch drei Punkte in eckigen Klammern […] kennt-
+lich zu machen. Die Verwendung wörtlicher Zitate sollte dosiert ver-
+wendet werden.
+Bei Quellenangaben, die sich nur auf einen Teil der Quelle beziehen
+(Regelfall), wird die Seitenzahl dieses Teils durch ein Komma getrennt
+hinter dem Erscheinungsjahr angegeben. Bei wörtlichen Zitaten sind
+die Seitenzahlen immer anzugeben. Nur wenn auf die gesamte Quelle
+und nicht nur auf einen Teil der Quelle verwiesen wird, sind die Seiten-
+zahlen nicht anzugeben.
+Im Fließtext werden mehrere Quellenangaben in alphabetischer Rei-
+henfolge angegeben und durch ein Semikolon und eine Leerstelle ge-
+trennt. Beispiel: (vgl. Müller et al. 2020; Walsh 2002a; Walsh 2002b)
+Bei Quellen von zwei Autoren/innen werden auch beide Autoren/innen
+genannt und durch ein „&“-Zeichen angegeben. Dabei wird die Reihen-
+folge übernommen, die in der Publikation angeführt ist. Beispiel: (vgl.
+Brylla & Walsh 2021)
+Bei drei oder mehr Autoren/innen wird nur der Name des Erstautors/der
+Erstautorin gefolgt von „et al.“ angegeben. Im Literaturverzeichnis
+müssen jedoch alle Autoren/innen genannt werden. Beispiel: (vgl. Wie-
+dmann et al. 2019, S. 16f.)
+Neben der Quellenangabe am Satzende ist gelegentlich auch die An-
+gabe am Satzanfang zulässig. In diesem Fall entfällt die erneute Nen-
+nung der Quelle am Satzende. Beispiel: „Walsh et al. (2026, S. 250f.)
+zeigen, dass …“
+Aus einer Quelle abgewandelte Abbildungen und Tabellen erhalten den
+Zusatz „Quelle: In Anlehnung an…“. Vollständig selbst erstellte Ab-
+bildungen und Tabellen erhalten den Zusatz: „Quelle: Eigene Darstel-
+lung“.
+Täuschungs-
+versuche:
+Wir überprüfen jede Arbeit darauf, ob ein Täuschungsversuch vorliegt.
+Ein Täuschungsversuch umfasst u.a. die Übernahme von Textpassagen
+ohne Angabe von Quellen und das Generieren von Texten mit KI-
+Tools. Wissenschaftliche Arbeiten werden mithilfe von Plagiatssoft-
+ware überprüft.
+Ordnungsschema: ▪ Titelblatt
+▪ Abstract (nicht im Inhaltsverzeichnis aufzuführen)
+▪ Inhaltsverzeichnis (nicht im Inhaltsverzeichnis aufzuführen)
+▪ Abbildungsverzeichnis
+
+5
+▪ Tabellenverzeichnis
+▪ Abkürzungsverzeichnis
+▪ Inhalt (grobe Orientierung!)
+o Einleitung
+o Grundlagen
+o Bezugsrahmen (Modellteil)
+o Empirische Untersuchung
+o Diskussion
+▪ Literaturverzeichnis
+▪ Anhangsverzeichnis (nicht im Inhaltsverzeichnis aufzuführen)
+▪ Anhang
+▪ Ehrenwörtliche Erklärung
+Die Seiten des Abstracts, Inhalts-, Abkürzungs-, Abbildungs-, und Ta-
+bellenverzeichnisses werden mit römischen Ziffern durchnummeriert,
+der Textteil und das Literaturverzeichnis mit arabischen Ziffern. Das
+Titelblatt sowie die leeren Blätter und die ehrenwörtliche Erklärung
+sind nicht zu nummerieren.
+Für den Anhang empfiehlt sich das gleiche Notationsverfahren.
+Allerdings wird den römischen bzw. arabischen Seitenzahlen ein „A“
+vorangestellt (AI, AII, A1, A2 etc.).
+Umfasst der Anhang mehrere Teile, sollte jeder Teil mit einer Kennung
+versehen werden (z. B. Anhang 1, Anhang 2, ...).
+Anordnung der
+Gliederungspunkte:
+Die Gliederungspunkte sind im Inhaltsverzeichnis nach folgendem
+Schema auszurichten (Beispiel):
+2 Begriffliche und konzeptionelle Grundlagen
+2.1 Nation Branding
+2.1.1 Der kompetitive Vorteil von Nationen
+2.1.2 Vom Product Branding zum Nation Branding
+2.1.3 …
+Die Gliederungsüberschriften im Textteil werden im Blocksatz mit
+konstantem Einzug bündig formatiert: (Beispiel):
+2 Begriffliche und konzeptionelle Grundlagen
+2.1 Nation Branding
+2.1.1 Der kompetitive Vorteil von Nationen
+Weitere allgemeine Hinweise:
+▪ Positionen, die in der Gliederung auf derselben Stufe stehen, müs-
+sen inhaltlich den gleichen Rang einnehmen
+
+6
+▪ Auf eine Untergliederung sollte mindestens eine weitere folgen
+(also bei Untergliederung in 2.1 folgt mindestens 2.2)
+▪ Unter jeder Gliederungsebene ist ein Text (mind. eine halbe Seite)
+zu verfassen
+Bitte unbedingt
+beachten:
+Bei der Abgabe von Masterarbeiten ist darauf zu achten, dass oben ge-
+nanntes Ordnungsschema eingehalten wird. Außerdem muss das auf
+dem Titelblatt der Masterarbeit abgedruckte Thema entsprechend der
+buchstäblichen Genauigkeit und Interpunktion mit dem auf dem Verga-
+beblatt stehenden Arbeitstitel übereinstimmen.
+Anhang: Der Anhang enthält alle Informationen, die benötigt werden, um die in
+der Arbeit dargelegten Behauptungen zu überprüfen oder um eine Rep-
+likation der Untersuchung durchführen zu können. Material, wie um-
+fangreiche Berechnungen statistischer Analyseverfahren, kann im An-
+hang der Arbeit nachgestellt werden. Der Anhang sollte keine im Text
+genannten Informationen enthalten, sondern dient lediglich zu dessen
+Vertiefung. Jeder Eintrag im Anhang muss im Text erwähnt und chro-
+nologisch nach dem Vorkommen der Verweise im Text aufgeführt wer-
+den. Der Anhang sollte durch ein Anhangsverzeichnis eingeleitet wer-
+den.
+3. Das Literaturverzeichnis
+Allgemeine
+Informationen:
+Das Literaturverzeichnis enthält sämtliche beim Verfassen der Arbeit
+herangezogene Quellen. Jede Quellenangabe im Text muss auch im Li-
+teraturverzeichnis zu finden sein und umgekehrt. Gesprächsprotokolle
+und/oder empirische Ergebnisse, welche im Anhang aufgeführt sind,
+werden nicht in das Literaturverzeichnis aufgenommen. Das Literatur-
+verzeichnis ist unbedingt alphabetisch nach Autorennamen (Buchstabe
+für Buchstabe) zu ordnen. Als zweites Kriterium für die Reihenfolge
+im Literaturverzeichnis dient das Erscheinungsjahr. Die älteste Veröf-
+fentlichung wird zuerst genannt (aufsteigend). Sollte eine Publikation
+derselben Autorin/desselben Autors im gleichen Jahr veröffentlicht
+worden sein, so werden diese alphabetisch nach dem Titel aufgeführt.
+Die Publikationen werden durch Kleinbuchstaben (a, b, c usw.) num-
+meriert, um die Quellenangabe im Text unterscheiden zu können.
+Das Literaturverzeichnis ist nicht nach unterschiedlichen Quellenarten
+zu untergliedern.
+Format: Sondereinzug: Hängend 1cm; Einfacher Zeilenabstand
+Unbekannter
+Verfasser:
+Ist der Verfasser einer Quelle nicht bekannt, so ist die Quelle mit „o.V.“
+zu kennzeichnen.
+Unbekanntes
+Erscheinungsjahr:
+Sofern das Erscheinungsjahr nicht feststellbar ist, wird der Zusatz „o.J.“
+genutzt.
+
+7
+Beispiele für Literaturangaben:
+Monographien
+Backhaus, K., Erichson, B., Plinke, W., & Weiber, R. (2008). Multivariate Analysemethoden.
+Eine Anwendungsorientierte Einführung. 12. Aufl. Berlin: Springer.
+Herausgeberbände/Sammelwerke
+Lasslop, I. (2005). Identitätsorientierte Führung von Luxusmarken. In Meffert, H., Burmann,
+C., Koers, M. (Hrsg.), Markenmanagement. Identitätsorientierte Markenführung (S. 469-
+494). 2. Aufl. Wiesbaden: Gabler.
+Tichy, N. M. (1981). Networks in Organizations. In: Nystrom, P. C., Starbuck, W. H. (Eds.),
+Handbook of Organizational Design (pp. 225-249). Vol. 2. Oxford: Oxford University
+Press.
+Zeitschriftenartikel (Paper)
+Albrecht, A. K., Walsh, G., & Beatty, S. E. (2017). Perceptions of group versus individual
+service failures and their effects on customer outcomes: The role of attributions and cus-
+tomer entitlement. Journal of Service Research, 20(2), 188-203.
+Walsh, G. & Beatty, S. E. (2007). Customer-based corporate reputation of a service firm: scale
+development and validation. Journal of the Academy of Marketing Science, 35(1), 127-
+143.
+Internetquellen
+Olins, W. (2002). Branding the Nation – the historical context. http://www.wallyolins.com/in-
+cludes/branding.pdf. Abgerufen am TT.MM.JJJJ.
+4. Zusätzliche Hinweise
+Literatur-
+recherche:
+Die LUH bietet den Zugang zu einer Vielzahl an Literatur in den Off-
+und Online-Bibliotheken (über VPN zu erreichen). Suchmaschinen
+und Datenbanken wie Google Scholar, Web of Science, EBSCO etc.
+ermöglichen eine fundierte Recherche. Zudem hilft bei der Online-
+recherche die Nutzung von Suchoperatoren, um die Suche zu präzi-
+sieren.
+Journals: Englischsprachige Fachzeitschriften sind als wichtigste Quelle von
+wissenschaftlichen Arbeiten an unserem Institut zu verwenden. Es
+existieren zahlreiche Fachzeitschriften mit unterschiedlichen
+Schwerpunkten und Zielgruppen. Die wichtigsten sind: Journal of
+Marketing Research, Journal of Marketing, Journal of Consumer Re-
+search, Marketing Science u.w.
+Einen Hinweis darauf, ob es sich bei der Fachzeitschrift um ein hoch-
+rangiges Journal handelt, liefert das aktuelle VHB Ranking.
+
+8
+Durchführung
+empirischer
+Studien:
+Teil der Abschlussarbeit ist die Durchführung einer empirischen Stu-
+die. Für die Auswertung der Daten ist geeignete Software (SPSS,
+SmartPLS) an den Computern im ITS-Pool installiert. Onlineumfra-
+gen können auf der Plattform des Anbieters Unipark erstellt und geh-
+ostet werden. Die Empfehlung der notwendigen Software erfolgt in
+Absprache mit der Betreuungsperson.
+Literaturtabelle
+Forschungslücke:
+Verpflichtender Teil der Abschlussarbeit ist die Erstellung einer Li-
+teraturtabelle, mit Hilfe derer Sie Ihre Forschungslücke hervorheben.
+Die Platzierung einer solchen Literaturtabelle wird üblicherweise in
+der Einleitung erwartet. Wählen Sie aus Ihrer umfassenden Excel-
+Literaturtabelle (gemeint ist die Tabelle mit >25 Papern) die 15 wich-
+tigsten Quellen (+/-10 %) und nehmen Sie Ihre eigene Arbeit als
+letzte Zeile auf. Aus der Tabelle soll die Forschungslücke ersichtlich
+werden, die Sie mit Ihrer Arbeit schließen. Orientieren Sie sich bei
+der Erstellung an Beispielen aus diversen Papern. (Beispiele: Bödde-
+ker et al. (2025) Table 1; Funke et al. (2026) Table 1; Schaarschmidt
+et al. (2022) Table 1; Schreiner et al. (2025) Table 1; Stichnoth et al.
+(2026) Table 1)
+Szenario-
+Beschreibung:
+Verpflichtender Teil der Abschlussarbeit (bei einer szenariobasierten
+Studie) ist die Erstellung einer Tabelle, in der Sie die Szenarien aus
+Ihrer Umfrage im Anhang darstellen. Orientieren Sie sich bei der Er-
+stellung an Beispielen aus diversen Papern. (Beispiele: Albrecht et
+al. (2019) Appendix A Table AI; Burkhart & Bode (2025) Appendix
+B Table B1; Schaefers et al. 2021 Appendix A Table A1)
+Limitationen &
+Forschungsfragen:
+Verpflichtender Teil der Abschlussarbeit ist die Erstellung einer Ta-
+belle, in der Sie die wichtigsten Limitationen Ihrer Arbeit und rele-
+vante zukünftige Forschungsfragen hervorheben. Orientieren Sie
+sich bei der Erstellung an Beispielen aus diversen Papern. (Beispiele:
+Blut et al. (2018) Table 6; Schaarschmidt et al. (2022) Table 14;
+Winkler & Krzeminska 2024 Table I)
+Konstrukte und
+Items mit Reliabili-
+täts- und Validitäts-
+maßen:
+Verpflichtender Teil der Abschlussarbeit ist die Erstellung einer ta-
+bellarischen Übersicht über die Konstrukte und Items (samt Quellen)
+mit Reliabilitäts- und Validitätsmaßen. Orientieren Sie sich bei der
+Erstellung an Beispielen aus diversen Papern. (Beispiele: Funke et al.
+(2026) Appendix D; Schaarschmidt et al. (2022) Appendix C; Schae-
+fers et al. 2021 Appendix B)
+Probandensuche: Jede Umfrage benötigt eine angemessene Anzahl an Probanden. Die
+genaue Stichprobengröße ist von Art und Umfang der Studie abhän-
+gig und wird mit der Betreuungsperson besprochen (i. d. R. bereinigt
+n > 300, bei quantitativen Studien).
+Die Akquise einer großen Anzahl von Probanden ist nicht immer
+leicht, zeigt aber Fleiß und Engagement. Bei Online-Umfragen bietet
+sich eine Verbreitung über soziale Netzwerke, Verteiler und Foren
+an. Aber auch das Verteilen von Plakaten/Flyern in der Universität,
+beim Hausarzt, Friseur etc. helfen bei der Akquise. Kreativität zahlt
+
+9
+sich hier aus! Es ist darauf zu achten, dass vor dem Bespielen des
+jeweiligen Kanals erforderliche Berechtigungen vorhanden oder ein-
+geholt worden sind.
+Ein Incentive, z.B. in Form eines Gewinnspiels um einen (kleinen)
+Gutschein oder eine Spende, kann die Rücklaufquote erhöhen.
+Das Fälschen oder Manipulieren von Daten fällt auf und ist ein
+Täuschungsversuch, der das Nichtbestehen der Abschlussarbeit
+zur Folge hat. Die Daten werden während und nach der Daten-
+erhebung mittels Software untersucht.
+KI-Nutzung: Bei der Verwendung von Künstlicher Intelligenz (KI) im Rahmen
+von Studien- oder Forschungsarbeiten ist darauf zu achten, dass die
+geltenden Vorgaben des Instituts strikt eingehalten werden. Die Ver-
+wendung von KI zur Generierung von Textpassagen ist im Rahmen
+von wissenschaftlichen Arbeiten am Institut für Marketing und Ma-
+nagement untersagt. Erlaubt ist hingegen der unterstützende Einsatz
+von KI-Tools für Hilfstätigkeiten wie bspw. Rechtschreib- und
+Grammatikprüfung oder Formatierung. Dieser Einsatz muss jedoch
+kenntlich gemacht werden. Die institutsbezogene Erklärung zur KI-
+Nutzung (KI Erklärung) ist verpflichtend auszufüllen und zu unter-
+schreiben. Sie dient der Transparenz und Nachvollziehbarkeit des
+KI-Einsatzes und stellt sicher, dass akademische Standards gewahrt
+bleiben. Die Erklärung zur KI-Nutzung muss als separates Dokument
+bei der Abgabe der Arbeit unterschrieben an das Institut gesendet
+werden. Bei Hinweisen auf die Verwendung von KI zur Generierung
+von Textpassagen und Modellen (theoretische, konzeptionelle Mo-
+delle) werden Arbeiten grundsätzlich mit 5,0 (nicht bestanden) be-
+wertet.
+Sollten Sie mehr Platz benötigen, als in der Dateivorlage vorgegeben,
+kontaktieren Sie bitte Ihre Betreuungsperson
+5. Vorlagen
+Titelblatt &
+Versicherung Ei-
+genständigkeit:
+Die aktuellen Vorlagen des Titelblatts und der Versicherung der Ei-
+genständigkeit finden Sie auf der Seite des Studiendekanats. Prüfen
+Sie kurz vor Ihrer Abgabe erneut, dass Sie stehts die aktuellen Versi-
+onen nutzen.

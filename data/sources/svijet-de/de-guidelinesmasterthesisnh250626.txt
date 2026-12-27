@@ -1,0 +1,109 @@
+Your Thesis Journey: A Guide to Success
+Guidelines for Your Thesis
+Supervised by Jun.-Prof. Dr. Niklas Häusle
+Version 1.4
+Requirements:
+• Enrollment: You must be a student at Leipzig University.
+• Coursework:
+o Bachelor Students: You must have taken or currently be enrolled in:
+§ “Introduction to Insurance”
+§ “Current Insurance Related Topics” or “Product and Marketing Strategies
+for Insurance Companies”
+o Master Students:
+§ You must have taken the course “Insurance Management“ or
+“Accounting for Insurance”
+• Attendance: Attendance in at least one "Hauptseminar"-series is mandatory.
+Thesis Process:
+The thesis process with Niklas Häusle is structured in five steps.
+Step 1: Idea Proposal
+• Prepare an email outlining 3 potential thesis ideas. Include if possible:
+o Possible research question
+o Intended data sources (if applicable)
+o Methods you propose using
+• If you don’t have any ideas, we have some backup options.
+• I will then either directly reply to your email or I will suggest to schedule a meeting with
+me to discuss these ideas. The goal is to select the most suitable topic.
+• Then a binding start date (usually 2-3 weeks after topic selection) for the thesis will be
+set. This date will be used for the official registration of the thesis with the examination
+office (Prüfungsamt).
+• Note: Please do not reuse topics that have already been covered in previous theses.
+A list of all previously completed thesis topics can be found on the chair’s homepage.
+
+Step 2: Detailed Structure
+• Expand your chosen topic into a 2-3 page outline, including:
+o Proposed thesis structure
+o Bullet points for each subsection
+• It is recommended to send this outline to Niklas Häusle to receive additional feedback.
+Step 3: Independent Research Phase
+• Conduct your research, test the discussed hypotheses, and compile initial results. If you
+have specific questions feel free to reach out to the PhD students at our institute or
+myself.
+Step 4: Discussion of the Results (“Colloquium”)
+• Schedule a meeting with Niklas Häusle for the colloquium. In this meeting we will
+discuss your results. This should be at least 6 weeks before you plan to submit your
+thesis. (Bachelor: 10 Minutes presentation + 15 minutes discussion. Master: 15 minutes
+presentation + 15 minutes discussion).
+Final Step: Submission
+• Finalize your thesis document and submit.
+Additional Support:
+• If you have specific questions during your thesis work, feel free to reach out to me or a
+PhD student (currently David Bozetti, Marcel Kartsch or Markus König) at our institute.
+Methods for Your Thesis:
+Suggested Methods:
+• Standard empirical analysis (regression methods, causal inference)
+• Machine learning techniques (non-parametric methods, CNNs, RNNs, etc.)
+• Classic economic theory (model and proof-based)
+• For thesis regarding insurance accounting and regulatory questions: qualitative methods
+
+Possible Thesis Topics:
+You may choose topics broadly related to insurance and risk management. This includes (non-
+exhaustive):
+• Large-scale balance sheet analysis of insurance companies
+• Social insurance (pension schemes, long-term care insurance)
+• Solvency II
+• Risk transfers to capital markets (e.g., insurance-linked securities)
+• Climate change and insurance markets
+• Digitalization in insurance markets
+• Empirical examinations of innovative insurance business models
+• Big data analytics in insurance
+• Health Insurance
+• BaFin regulatory changes
+• IFRS 17 and financial reporting
+• Model risk management in insurance
+• Insurance distribution (e.g., brokers)
+• Operational resilience and third-party risk
+• Reinsurance markets and reinsurance cycle dynamics
+• ORSA and enterprise risk management practices
+• Customer lifecycle management
+Formal Requirements:
+• Page Count:
+o Bachelor’s thesis: 30 pages (±10%), including references, excluding appendix
+o Master’s thesis: 50 pages (±10%), including references, excluding appendix
+• Writing Language: English or German
+• Programming Languages:
+All common languages are acceptable. However, R is recommended for traditional
+statistical analysis, while Python works well for more advanced machine learning
+methods.
+• Citation Style: APA format is required for all citations.
+If you're using LaTeX, you can easily generate citations by going to Google Scholar,
+clicking on "Cite", then selecting BibTeX and copying the entry.
+• Formatting:
+o You may write your thesis in LaTeX (recommended: Overleaf) or Microsoft Word
+o Use font size 12 and 1.5 line spacing
+• Submission Requirements:
+
+o The thesis must be submitted electronically over the Campus Management
+System.
+o The official submission deadline is set by the examination office (Prüfungsamt)
+o In addition, email your source files to your supervisor (e.g., .docx for Word, or .tex
+and .bib for LaTeX)
+Usage of AI Tools:
+If you use generative AI tools (such as ChatGPT or Deepseek) in your thesis:
+• Clearly describe the specific tasks the AI was used for.
+• Share/Attach (either via print or the share feature) the complete AI-generated prompt
+history along with your thesis submission.
+• If you use AI, don’t outsource your mental thinking in the process. Your thesis should be
+a learning experience, if you rely on it too much you don’t learn anything. Just some
+food for thought: https://www.media.mit.edu/projects/your-brain-on-
+chatgpt/overview/ , https://blogs.worldbank.org/en/investinpeople/a-warning-shot-
+for-human-capital--evidence-of-an-ai-learning-pen

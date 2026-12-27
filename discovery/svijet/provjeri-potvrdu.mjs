@@ -32,7 +32,7 @@ export function greskeOblika(zapisi, jedinice) {
     for (const [p, r] of Object.entries(z.pravila ?? {})) {
       if (!POLJA.has(p) || !r.citat) g(`${p}: nepoznato polje ili nema citata`);
       const v = r.vrijednost;
-      const uredno = p === 'font' ? Array.isArray(v) && v.length > 0 : p === 'velicina' ? v >= 8 && v <= 14 : p === 'prored' ? v >= 1 && v <= 2 : ['gore', 'dolje', 'lijevo', 'desno'].every((k) => v?.[k] >= 1 && v[k] <= 6);
+      const uredno = p === 'font' ? Array.isArray(v) && v.length > 0 : p === 'velicina' ? [v].flat().length > 0 && [v].flat().every((x) => x >= 8 && x <= 14) : p === 'prored' ? v >= 1 && v <= 2 : ['gore', 'dolje', 'lijevo', 'desno'].every((k) => v?.[k] >= 1 && v[k] <= 6);
       if (!uredno) g(`${p}: vrijednost izvan raspona`);
     }
   }

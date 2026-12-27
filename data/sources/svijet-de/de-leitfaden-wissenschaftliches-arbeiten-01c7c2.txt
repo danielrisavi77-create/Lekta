@@ -1,0 +1,559 @@
+Institut für Betriebswirtschaftliche Steuerlehre · Leibniz Universität Hannover
+
+🌐 English version
+
+Inhalt
+
+Vorwort
+
+1 Ziele einer wissenschaftlichen Arbeit
+
+2 Betreuung der Arbeit
+
+3 Inhaltliche Anforderungen
+
+4 Formale Anforderungen
+
+5 Zitierweise
+
+6 Umgang mit Künstlicher Intelligenz (KI)
+
+7 Hinweise zur Nutzung von Statistiksoftware
+
+8 Hinweise zur Präsentation bei Seminar- und Abschlussarbeiten
+
+9 Häufige Fehler
+
+📄 Leitfaden als PDF
+
+Leitfaden zum Verfassen wissenschaftlicher Arbeiten
+
+Seminar-, Bachelor- und Masterarbeiten
+
+Vorwort
+
+Liebe Studierende,
+
+wir freuen uns, dass Sie sich dafür entschieden haben, Ihre Seminar-, Bachelor- oder Masterarbeit an unserem Institut zu schreiben. Unsere Erfahrung lehrt uns, dass gelegentlich inhaltliche und formale Fehler auftreten, die sich leicht vermeiden lassen. Daher ist es das Ziel dieses Leitfadens, Ihnen beim Erstellen Ihrer Abschlussarbeit behilflich zu sein. Der Leitfaden enthält die wesentlichen Anforderungen unseres Instituts an eine wissenschaftliche Arbeit sowohl hinsichtlich des Inhalts als auch der formalen Darstellung.
+
+Wir wünschen Ihnen für Ihre Seminar-, Bachelor- oder Masterarbeit viel Erfolg!
+
+1 Ziele einer wissenschaftlichen Arbeit
+
+Ziel Ihrer Arbeit ist es, zu zeigen, dass Sie in der Lage sind, das gestellte Thema (Ihre Forschungsfrage) selbständig wissenschaftlich zu bearbeiten. Sie sollen Probleme erkennen, darstellen und ggf. Lösungsansätze aufzeigen. Dazu ist es notwendig, das Thema klar abzugrenzen und Ihre Forschungsfrage genau festzulegen. Die relevante Literatur ist zu sichten und zu systematisieren. Dabei müssen die Diskussionen in der Literatur erkannt und (innerhalb des gewählten Schwerpunktes) vollständig benannt werden. Zudem sollten Sie Ihre eigene Arbeit in den aktuellen Forschungsstand einordnen. Im Hauptteil der Arbeit sollen Sie mit einer geeigneten wissenschaftlichen Methodik (z. B. empirische Datenanalyse, formal-analytische Modellanalyse, steuerrechtlich-normative Analyse) eine Antwort auf Ihre Forschungsfrage finden. Dabei sollen eigene Gedanken entwickelt werden, die zu selbständigen Lösungsansätzen ausgearbeitet werden (v. a. bei Masterarbeiten sehr wichtig).
+
+2 Betreuung der Arbeit
+
+2.1 Treffen mit der Betreuung
+
+Regelmäßige Treffen mit dem betreuenden Mitarbeiter oder der betreuenden Mitarbeiterin sind ein wesentlicher Bestandteil Ihrer wissenschaftlichen Arbeit. Diese Treffen bieten die Gelegenheit, den Fortschritt der Arbeit zu besprechen, Feedback zu erhalten und eventuelle Probleme zu lösen.
+
+Die Anzahl der Treffen variiert je nach Thema und Komplexität der Arbeit. Insgesamt sollten jedoch mindestens zwei Treffen stattfinden.
+
+Erstes Treffen (ca. 2 Wochen nach Anmeldung):
+
+Zweck: Besprechung der Gliederung und der Forschungsfrage.
+
+Vorbereitung: Sichten Sie die Literatur, erstellen Sie eine vorläufige Gliederung und formulieren Sie eine erste Forschungsfrage oder erste Hypothesen.
+
+Zweites Treffen (spätestens nach der Hälfte der Bearbeitungszeit):
+
+Zweck: Besprechung der Analysen und Methodik.
+
+Vorbereitung: Bereiten Sie einen Zwischenbericht vor (Stichpunkte), der die bisher durchgeführten Analysen und die angewandte Methodik beschreibt.
+
+Zusätzliche Treffen:
+
+Diese können bei Bedarf vereinbart werden, zum Beispiel um die finalen Forschungsfragen bzw. Hypothesen zu besprechen oder erste Ergebnisse zu präsentieren.
+
+Die Betreuung während einer wissenschaftlichen Arbeit ist ein wertvolles Hilfsmittel, das Ihnen helfen kann, Ihre Arbeit zu strukturieren und qualitativ zu verbessern. Durch eine gute Vorbereitung der Treffen mit Ihrem betreuenden Mitarbeiter oder Ihrer betreuenden Mitarbeiterin können Sie das Beste aus der Betreuung herausholen. Oft ist es hilfreich, wenn Sie Ihrem Betreuer oder Ihrer Betreuerin vor dem Treffen einige Informationen per E-Mail zukommen lassen, z. B. eine Gliederung, die Forschungsfrage, die Methodik, das Untersuchungsdesign etc. Nutzen Sie die Ressourcen, die Ihnen zur Verfügung stehen, und bleiben Sie flexibel und offen für Anpassungen und Feedback. Sie sind selbst verantwortlich für die Vereinbarung der Termine. Dazu einfach die betreuende Person per E-Mail anschreiben und einen Termin vereinbaren (online oder vor Ort).
+
+2.2 Bearbeitungszeit und Präsentation bei Abschlussarbeiten
+
+Nach der Prüfungsordnung in der Fassung ab 01.10.2026 besteht das Modul Bachelor- bzw. Masterarbeit aus zwei Teilleistungen: der schriftlichen Arbeit (70 %) und einer Präsentation (30 %). Beide Teilleistungen müssen für sich bestanden sein. Wird eine von ihnen mit 5,0 bewertet, ist das gesamte Modul nicht bestanden und muss wiederholt werden (§ 7 Abs. 6).
+
+Die Bearbeitungszeit beträgt bei Bachelorarbeiten (15 LP) drei Monate, bei Masterarbeiten sechs Monate. Sie beginnt mit der Ausgabe des Themas, nicht mit dem Tag der Anmeldung (§ 7 Abs. 4).
+
+An unserem Institut findet die Präsentation als Verteidigung der Arbeit nach dem Ende der Bearbeitungszeit statt, in der Regel zwei bis drei Wochen nach der Abgabe. In einer mündlichen Prüfung stellen Sie Forschungsfrage, Vorgehensweise und zentrale Ergebnisse Ihrer Arbeit vor und diskutieren sie anschließend:
+
+Bachelorarbeit: 20 Minuten (10 Minuten Präsentation, 10 Minuten Diskussion).
+
+Masterarbeit: 30 Minuten (10 Minuten Präsentation, 20 Minuten Diskussion).
+
+Senden Sie Ihre Präsentationsfolien spätestens drei Tage vor dem Termin an Ihre Betreuerin oder Ihren Betreuer. Für die Gestaltung des Vortrags gelten die Hinweise in Kapitel 8.
+
+Ab wann gilt das?Maßgeblich ist das Anmeldedatum Ihrer Arbeit: Die neue Regelung gilt für Masterarbeiten mit Anmeldung ab dem 01.01.2027 und für Bachelorarbeiten mit Anmeldung ab dem 01.04.2027. Für Arbeiten, die bis zum 31.12.2026 (Master) bzw. bis zum 31.03.2027 (Bachelor) angemeldet werden, gilt die bisherige Regelung: ohne Präsentation, mit der bisherigen Bearbeitungszeit und den bisherigen Leistungspunkten.
+
+3 Inhaltliche Anforderungen
+
+3.1 Gliederung und allgemeine Hinweise
+
+Jede Arbeit sollte der folgenden Gliederung entsprechen:
+
+Titelblatt
+
+Verzeichnisse (Inhalts-, Abkürzungs-, Symbol-, Tabellen-, Abbildungsverzeichnis)
+
+Textteil
+
+Literaturverzeichnis
+
+(evtl.) Anhang
+
+Ehrenwörtliche Erklärung
+
+Die Gliederung (bzw. das Inhaltsverzeichnis) sollte den Aufbau der Arbeit sowie die Gedankenführung und die Schwerpunktbildung klar abbilden. Sie sollte logisch, widerspruchsfrei und wiederholungsfrei sein. Innerhalb der einzelnen Gliederungspunkte ist auf eine schlüssige Gedankenführung zu achten. Die Argumentation sollte einen logischen Aufbau haben und in klarem, flüssigem Stil das Verständnis und die Lesbarkeit fördern. Komplizierte sprachliche Wortkonstruktionen sollten vermieden werden. Kapitel und Abschnitte mit gleichem Gewicht sollten auch in etwa die gleiche Seitenanzahl umfassen. Anhand der Überschriften sollten die Schwerpunkte der Arbeit in knapper Form ersichtlich werden können. Sie sollten möglichst selbständig formulieren und sich nicht zu eng an literarische Vorlagen halten.
+
+3.2 Textteil
+
+3.2.1 Einleitung
+
+In der Einleitung sind das Thema bzw. die Problemstellung vorzustellen und abzugrenzen. Sie sollte in etwa wie folgt aufgebaut sein: Zunächst erfolgt eine theoretische Einführung in die Thematik. Dabei sollte die Einleitung jedoch keine Vorwegnahme des Hauptteils darstellen. Die Gedankenfolge der Argumentation und die Zielsetzung der eigenen Arbeit sind zu skizzieren. Speziell die begründete Themenabgrenzung ist bei vielen Arbeiten unbefriedigend. Benennen Sie immer klar Ihre zu untersuchende Forschungsfrage. Die Einleitung schließt mit einer kurzen Darstellung des Aufbaus der eigenen Arbeit.
+
+TippDamit die Einleitung ihre Aufgaben erfüllen kann, schreiben Sie die Einleitung erst zum Schluss.
+
+3.2.2 Literaturüberblick
+
+Der Einleitung folgt regelmäßig ein Literaturüberblick. In diesem Literaturüberblick ist der aktuelle Forschungsstand, also das verfügbare Wissen zu einem spezifischen Themengebiet, zu präsentieren. Dazu sollten die relevanten Arbeiten mit Autor (Jahr) und einer kurzen, zusammenfassenden Inhaltsangabe (Schwerpunkt, Methodik und Ergebnis der Untersuchung) dargestellt werden. Es sollte auf Unterschiede bzw. Gemeinsamkeiten sowohl zwischen den Arbeiten der einzelnen Autoren als auch zum eigenen Forschungsprojekt eingegangen werden und insofern eine Einordnung der eigenen Arbeit in den wissenschaftlichen Stand der Forschung erfolgen. Die jüngere Literatur (und ggf. die Rechtsprechung) ist umfassend zu verarbeiten, aktuelle Entwicklungen sind zu berücksichtigen. Das erfordert eine intensive und sorgfältige Literaturrecherche und insbesondere auch die Suche nach internationaler, wissenschaftlicher Literatur sowie die Durchsicht der für das jeweilige Thema relevanten Zeitschriften. Hilfreich sind hierzu die Datenbanken der Universitätsbibliothek (z. B. EconLit, beck-online). Wissenschaftliche Literatur ist zudem häufig gut unter scholar.google.de zu finden und dort teilweise bereits mit den Datenbanken der LUH verlinkt. Bei der Verarbeitung der älteren Literatur ist eine geeignete Auswahl zu treffen, die sich an Aktualität und Nähe zum Thema orientieren sollte. Bücher sind im Regelfall in der neuesten Auflage zu verwenden. Jedes fremde Gedankengut ist sowohl bei wörtlicher als auch bei sinngemäßer Übernahme durch Angabe der Quelle zu kennzeichnen. Es ist zu beachten, dass grundsätzlich die Originalquelle anzugeben ist.
+
+Hinweis
+
+Achten Sie bei einschlägiger Literatur darauf, sowohl den Schwerpunkt, die Methodik als auch das Ergebnis der Untersuchung ausreichend zu erläutern. Dazu folgendes Beispiel:
+
+Falsch: Emerson et al. (2020) zeigten, dass sich die Steuerplanungsstrategie auf das Investitionsverhalten auswirkt.
+
+Richtig: Emerson et al. (2020) haben ein Experiment mit 106 chinesischen Bankangestellten durchgeführt. Sie stellten fest, dass die Investitionsabsichten geringer sind, wenn das Unternehmen Gewinne in ein Steuerparadies verlagert, als wenn es Gewinne in ein Land mit demselben Steuersatz wie das Mutterunternehmen verlagert.
+
+Qualität der Quellen
+
+Vorrang haben begutachtete Aufsätze aus Fachzeitschriften.
+
+Working Papers sind zulässig, wenn sie aktuell sind und aus etablierten Reihen stammen (z. B. NBER, CEPR, CESifo, ZEW).
+
+Liegt eine veröffentlichte Fassung vor, ist diese zu zitieren und nicht das Working Paper, da sich Ergebnisse zwischen den Fassungen ändern können.
+
+Studentische Abschlussarbeiten sind nur ausnahmsweise heranzuziehen, als solche zu kennzeichnen und nicht als tragende Evidenz zu verwenden.
+
+3.2.3 Analyse und Ergebnisse der Untersuchung
+
+Die Analyse und Ergebnisse der eigenen Untersuchung bilden den Kern der Arbeit. Hierbei ist eine strukturierte und nachvollziehbare Bearbeitung der Problemstellung von Bedeutung. Im Laufe der Analyse ist es wichtig, dass Sie Ihre Schwerpunktsetzung begründen. Halten Sie sich an inhaltliche Stringenz und verfolgen Sie stets den in der Gliederung aufgezeigten „roten Faden“. In jedem Fall müssen die Hauptergebnisse der eigenen Arbeit präsentiert und auch kritisch gewürdigt werden.
+
+3.2.4 Schluss/Fazit
+
+In der Schlussbetrachtung sind die wichtigsten Ergebnisse der in der Einleitung aufgeworfenen Forschungsfragen unter besonderer Berücksichtigung eigenständig entwickelter Lösungsansätze zusammenzufassen. Bei empirischen Arbeiten erfolgt ein kurzes Resümee der Resultate der statistischen Analyse. Dabei ist auch auf die Grenzen der Untersuchung einzugehen, d. h. es sind mögliche Punkte, die die Aussagekraft bzw. Repräsentativität der eigenen Untersuchung einschränken, zu benennen. Die Schlussbetrachtung dient nicht der Behebung von Schwächen des Hauptteils und sollte daher keine zusätzlichen Diskussionen enthalten. In der Schlussbetrachtung kann ein Ausblick auf weiteren Forschungsbedarf gegeben werden.
+
+4 Formale Anforderungen
+
+4.1 Formatierung
+
+Die Arbeiten sind im DIN A4-Format (einseitig) zu erstellen. Die Seitenränder sind wie folgt einzuhalten:
+
+links: 4 cm
+
+rechts: 2 cm
+
+unten: 2 cm
+
+oben: 3 cm
+
+Absätze sind nicht durch eine Leerzeile, sondern einheitlich durch einen Abstand von 8 bis 12 pt zu trennen. Für den Text ist in der Schriftart Times New Roman die Schriftgröße 12, bei Arial 11 zu verwenden. Es ist ein Zeilenabstand von 1,5 einzuhalten. Fußnoten sind in der gleichen Schriftart wie der Text zu halten, jedoch verringert sich die Schriftgröße um 2 bei einzeiligem Zeilenabstand. Text und Fußnoten sollten einheitlich im Blocksatz formatiert werden.
+
+4.2 Umfang
+
+Eine Seminararbeit umfasst 15, eine Bachelorarbeit 20 Textseiten. Bei Masterarbeiten wird ein Textumfang von 60 Seiten erwartet. Diese Angaben verstehen sich inkl. Tabellen und Abbildungen. Sämtliche Verzeichnisse, das Deckblatt sowie der Anhang sind jedoch bei diesen Angaben nicht berücksichtigt. Der Umfang der Textseiten darf um höchstens 10 % über- oder unterschritten werden.
+
+4.3 Abgabe
+
+Alle Arbeiten (Seminar-, Bachelor- und Masterarbeiten) sind in elektronischer Form per E-Mail an Prof. Dr. Blaufus sowie die betreuende Mitarbeiterin oder den betreuenden Mitarbeiter des Instituts zu schicken. Abschlussarbeiten (Bachelor- und Masterarbeiten) sind außerdem per Mail an das Studiendekanat zu senden. Die betreuende Mitarbeiterin oder der betreuende Mitarbeiter sowie Prof. Dr. Blaufus sind dabei in „cc“ zu setzen.
+
+Sollten Sie im Rahmen Ihrer Arbeit Daten erhoben und/oder Daten empirisch ausgewertet haben, reichen Sie bitte den kompletten Datensatz (d. h. den Rohdatensatz sowie ggf. den bearbeiteten Datensatz) und den entsprechenden Code des von Ihnen benutzten Statistikprogramms (z. B. das Stata-Do-File) digital bei der betreuenden Mitarbeiterin oder dem betreuenden Mitarbeiter des Instituts per E-Mail oder Upload-Link (z. B. Seafile) ein. Dies gilt gleichermaßen für Simulationen und Berechnungen jeder Art (z. B. Tabellenkalkulationen in Excel): Reichen Sie hierzu ebenfalls die vollständigen Dateien einschließlich aller Formeln, Berechnungsschritte und ggf. Makros digital ein. Durch die Abgabe des Datensatzes und des Codes soll es Ihrer Betreuerin oder Ihrem Betreuer ermöglicht werden, ohne Rückfragen Ihre Auswertungen, Simulationen und Berechnungen nachzuvollziehen und zu überprüfen.
+
+Elektronische Quellen müssen ebenfalls digital eingereicht werden. Diese umfassen solche Quellen, die nicht als Druckausgabe, sondern ausschließlich im Internet zu finden sind. Neben Inhalten auf Internetseiten und Online-Artikeln zählen auch Working Paper dazu. Da sich diese Quellen stetig verändern können, sind sie unter Angabe des Datums und der URL mit den entsprechenden Seitenangaben digital mit der Arbeit abzugeben (elektronisch per Upload oder E-Mail an den betreuenden Mitarbeiter oder die betreuende Mitarbeiterin).
+
+HinweisUm eine Internetseite oder einen Online-Artikel in ein druckfähiges Dokument umzuwandeln, können Sie einen PDF-Druck verwenden (Drucken > als PDF speichern).
+
+4.4 Gliederung
+
+Es ist ein numerisches Gliederungssystem zu verwenden. Wenn ein Abschnitt untergliedert wird, müssen immer mindestens zwei Unterpunkte aufgeführt werden. Sinnvollerweise sollte eine Gliederungstiefe von vier Ebenen nicht überschritten werden. Auch ist eine insgesamt zu starke Gliederung der Arbeit zu vermeiden, d. h. die einzelnen Kapitel sollten nicht weniger als eine halbe Seite umfassen.
+
+4.5 Titelseite
+
+Für Bachelor- und Masterarbeiten verwenden Sie die uniweite Vorlage „Titelblatt“. Das Studiendekanat stellt sie in der jeweils gültigen Fassung auf seinen Seiten „Während der Bachelorarbeit“ bzw. „Während der Masterarbeit“ bereit; laden Sie sie bitte immer dort herunter. Die Titelseite einer Seminararbeit finden Sie auf der Deckblätter-Seite der Universität.
+
+4.6 Seitenzahlen
+
+Die Seiten des Textteils werden, beginnend mit der Ziffer 1, mit arabischen Zahlen nummeriert. Die Seiten sämtlicher Verzeichnisse sind mit römischen Zahlen zu nummerieren, beginnend beim Inhaltsverzeichnis. Die Seiten des Literaturverzeichnisses und des Anhangs werden ebenfalls mit römischen Zahlen nummeriert. Die Nummerierung der vorhergehenden Verzeichnisse wird fortgeführt. Das Titelblatt enthält keine Seitenzahl.
+
+4.7 Verzeichnisse
+
+Dem Titelblatt folgt ein Inhaltsverzeichnis mit Seitenangaben. Die im Inhaltsverzeichnis aufgeführten Überschriften sind im Text im gleichen Wortlaut zu wiederholen. Das Anhangsverzeichnis sowie die Ehrenwörtliche Erklärung sind nicht im Inhaltsverzeichnis aufzuführen. Daran anschließend ist ein vollständiges Abkürzungs- und ggf. ein Symbolverzeichnis aufzuführen. Abkürzungen, die im DUDEN aufgeführt sind, müssen nicht mit aufgenommen werden. Grundsätzlich sollten Abkürzungen so sparsam wie möglich verwendet werden. Dem Textteil sind ebenfalls ein Tabellen- und ein Abbildungsverzeichnis voranzustellen. Als Richtlinie gilt hierfür: Bei mehr als drei Tabellen bzw. Abbildungen ist ein entsprechendes Verzeichnis zu erstellen. Dem Anhang ist ein Anhangsverzeichnis (Inhaltsverzeichnis für den Anhang) voranzustellen. Das Literaturverzeichnis enthält vollständige Angaben über die gesamte verwendete Literatur, so dass einem Dritten die Möglichkeit gegeben wird, auf die Quellen zurückzugreifen. Es darf nur Literatur aufgeführt werden, auf die im Text bereits verwiesen wurde. Achten Sie darauf, dass der Zitatnachweis mit dem Literaturverzeichnis übereinstimmt und dort eindeutig zu identifizieren ist.
+
+TippMachen Sie einen Cross-Check: Zunächst überprüfen Sie, ob alle verwendeten Quellen in der Arbeit im Literaturverzeichnis aufgeführt sind. Dann überprüfen Sie, ob sämtliche Literatur im Literaturverzeichnis auch verwendet wurde. Übrigens: Mit einem Literaturverwaltungsprogramm entfällt dieser Punkt (vgl. Abschnitt 5.6).
+
+4.8 Formeln, Abbildungen und Tabellen
+
+Formeln, Abbildungen und Tabellen sind unabhängig voneinander fortlaufend zu nummerieren. Des Weiteren sind die vorgenannten Elemente in die relevanten Textpassagen einzuordnen und in den Text einzubinden. Auf eine aussagekräftige Bezeichnung der Abbildungen und Tabellen ist zu achten. Für die Zitierung von Abbildungen, Tabellen und Formeln gilt Folgendes: Bei der unveränderten Übernahme dieser Elemente ist die Quelle zu nennen und ein „entnommen aus“ voranzustellen. Wird eine gegebene Darstellung vom Verfasser verändert, ist der Quellenangabe ein „in Anlehnung an“ hinzuzufügen. Bei selbst entwickelten Abbildungen und Tabellen ist der Zusatz „eigene Darstellung“ zu ergänzen.
+
+HinweisWichtige Abbildungen und Tabellen, welche die Hauptergebnisse der eigenen Arbeit zeigen, dürfen nicht in den Anhang, sondern müssen in den Text integriert werden.
+
+4.9 Gendergerechte Sprache
+
+Die LUH Hannover hat sich zur (sprachlichen) Gleichbehandlung von Männern und Frauen verpflichtet. Dementsprechend ist es auch in wissenschaftlichen Arbeiten notwendig, geschlechtergerecht zu formulieren. Neben einer neutralen Formulierung (z. B. Studierende oder Teilnehmende) können Sie auch einen Gender-Disclaimer in die Fußnote bei der ersten Nennung einer geschlechterspezifischen Form aufnehmen.
+
+Beispiel„Die in der Abschlussarbeit gewählte männliche Form bezieht sich immer zugleich auf alle Geschlechter.“
+
+4.10 Umgang mit Programmiercode
+
+Wenn Sie im Rahmen der Arbeit einen Programmiercode entwickelt haben (bspw. in Python), dann können Sie kleinere Ausschnitte des Programmiercodes in der Arbeit zitieren und kommentieren. Das bietet sich insbesondere für solche Code-Passagen an, die für die Arbeit entscheidend sind, bei denen Sie besondere Schwierigkeiten überwunden haben oder eine besonders elegante Lösung entwickelt haben. Längere Code-Beispiele oder ausführlichere Auszüge aus einem Datensatz sollten in den Anhang der Arbeit verlagert werden.
+
+Stellen Sie Programmcode in einer Monospace-Schriftart im Fließtext dar (z. B. Courier New) und somit nicht als Screenshot aus dem Editor. Optional sind bei den Codepassagen Zeilennummern.
+
+4.11 Anhang
+
+Im Anhang sind z. B. formale Beweisführungen sowie tabellarische Übersichten und Ergänzungen anzuordnen, die eine untergeordnete Bedeutung haben oder aufgrund des Umfangs nicht in den Textfluss gehören. Es ist an den entsprechenden Textstellen auf den Anhang zu verweisen. Achten Sie darauf, dass die Arbeit auch ohne Anhang verständlich sein muss.
+
+Darüber hinaus gilt:
+
+Ergebnisse, auf die sich der Text stützt (z. B. weitere Modelle, Robustheits- und Sensitivitätsanalysen), sind in der Arbeit selbst darzustellen, mindestens als tabellarische Übersicht im Anhang. Ein bloßer Verweis auf die digital eingereichten Dateien (Abschnitt 4.3) genügt nicht; diese dienen der Überprüfung, nicht der Darstellung.
+
+Bei eigenen Erhebungen (Experiment, Umfrage, Interview) ist das Erhebungsinstrument im Anhang wiederzugeben: Fragebogen, Instruktionen, Verständnisfragen und Treatment-Texte im Wortlaut.
+
+Werden Sprachmodelle selbst untersucht, gehören die verwendeten Prompts (System- und Nutzerprompts, Modellversion, Parameter wie Temperatur) als Teil des Erhebungsinstruments in den Anhang. Die Dokumentationspflicht nach Abschnitt 6.5 betrifft dagegen KI als Hilfsmittel beim Erstellen der Arbeit.
+
+4.12 Ehrenwörtliche Erklärung
+
+Einer jeden Arbeit ist als letzte Seite eine ehrenwörtliche Erklärung anzufügen. Sie ist mit Ort und Datum zu versehen und eigenhändig zu unterschreiben. Bei Bachelor- und Masterarbeiten verwenden Sie den Text „Versicherung der Eigenständigkeit“ (gültig ab 01.10.2026), den das Studiendekanat auf seinen Seiten „Während der Bachelorarbeit“ bzw. „Während der Masterarbeit“ bereitstellt; maßgeblich ist stets die dort veröffentlichte Fassung. Bei Seminararbeiten verwenden Sie bitte die folgende Erklärung:
+
+„Hiermit versichere ich, dass ich die vorliegende Arbeit selbstständig verfasst und keine anderen als die angegebenen Quellen und Hilfsmittel benutzt habe, dass alle Stellen der Arbeit, die wörtlich oder sinngemäß aus anderen Quellen übernommen wurden, als solche kenntlich gemacht sind und dass die Arbeit in gleicher oder ähnlicher Form noch keiner Prüfungsbehörde vorgelegt wurde. Ferner versichere ich, dass ich KI-basierte Werkzeuge nur im zulässigen Rahmen und entsprechend den Vorgaben dieses Leitfadens sowie der KI-Richtlinie der Leibniz Universität Hannover eingesetzt und jede über eine zulässige Unterstützung hinausgehende Nutzung in der Arbeit gekennzeichnet und im Anhang vollständig dokumentiert habe.“
+
+5 Zitierweise
+
+WichtigAm Institut gilt eine einheitliche Zitierweise: der APA-Stil (7. Auflage) – ein Autor-Jahr-System, das im laufenden Text zitiert und ohne Fußnoten als Quellennachweis auskommt. Bei jedem Verweis auf eine konkrete Aussage, ein Ergebnis oder eine Textpassage ist immer die genaue Seitenzahl anzugeben; lediglich beim Verweis auf ein Werk in seiner Gesamtheit entfällt sie. Fußnoten sind nur noch für ergänzende inhaltliche Anmerkungen zulässig, nicht für Quellennachweise.
+
+5.1 Zitierweise im Text
+
+Der Quellennachweis erfolgt im laufenden Text durch Angabe von Autor und Erscheinungsjahr. Wird der Autor bereits im Satz genannt, folgt in Klammern nur das Jahr (ggf. mit Seitenzahl). Wird der Autor nicht im Satz genannt, stehen Autor, Jahr und Seite gemeinsam in der Klammer. Wörtliche Zitate werden durch Anführungszeichen und die genaue Seitenzahl kenntlich gemacht. Ein „vgl.“ wird im APA-Stil nicht verwendet – auch nicht bei sinngemäßer Übernahme.
+
+und vs. &Bei zwei Autoren gilt: Im laufenden Satz verbinden Sie die Namen mit „und“, innerhalb der Klammer sowie im Literaturverzeichnis mit dem kaufmännischen „&“. Ab drei Autorinnen und Autoren nennen Sie bereits ab der ersten Nennung nur den ersten Namen und ergänzen „et al.“ (et alii = und andere).
+
+Beispiele
+
+Hanlon und Heitzman (2010, S. 130) sind der Auffassung, dass …
+
+Die Studie zeigt, dass … (Hanlon & Heitzman, 2010, S. 130).
+
+„Although the effects of taxes on ‘real’ corporate decisions are at times difficult to document, they are important to examine.“ (Hanlon & Heitzman, 2010, S. 168)
+
+… wie sich empirisch zeigt (Jacob et al., 2019, S. 3144).
+
+5.2 Wichtige Regeln beim Zitieren
+
+Im Rahmen einer wissenschaftlichen Arbeit gilt es beim Zitieren Folgendes zu beachten:
+
+Wörtliche Zitate sind durch doppelte Anführungszeichen einzugrenzen („…“).
+
+Werden in einem wörtlichen Zitat Worte weggelassen, so ist dies durch drei Punkte in eckigen Klammern deutlich zu machen […].
+
+Die wörtliche Übernahme von Literaturstellen sollte grundsätzlich die Ausnahme bilden und möglichst kurzgehalten werden.
+
+Eigene Ergänzungen in einem wörtlichen Zitat sind kenntlich zu machen (z. B. durch den eingeklammerten Zusatz „[Anmerkung des Verfassers]“).
+
+Beim Verweis auf eine konkrete Aussage ist die genaue Seitenzahl anzugeben. Ein „f.“ verweist zusätzlich auf die folgende Seite; von „ff.“ ist abzusehen – geben Sie stattdessen den genauen Seitenbereich an (z. B. S. 130–133).
+
+Wird eine Quelle in ihrer Gesamtheit angesprochen, so erfolgt die Quellenangabe ohne Seitenangabe.
+
+Mehrere Belege in einer Klammer werden alphabetisch nach dem ersten Autor geordnet und durch Semikola getrennt (z. B. Hardeck et al., 2019; Jacob et al., 2019; Roberts et al., 2005). Mehrere Werke desselben Autors werden chronologisch mit Komma genannt (z. B. Alm, 2014a, 2014b).
+
+Zitieren Sie grundsätzlich aus der Originalquelle. Ist diese nicht zugänglich, darf ausnahmsweise nach Sekundärliteratur zitiert werden; geben Sie dann Original und tatsächliche Fundstelle an (z. B. Sundaramurthy & Lewis, 2003, S. 397, zit. nach Roberts et al., 2005, S. 7).
+
+Zitieren Sie die Fassung einer Quelle, die Sie tatsächlich verwendet haben (z. B. Zeitschriftenaufsatz oder Working Paper), und beziehen Sie Seitenangaben auf genau diese Fassung.
+
+Wenn Sie ein Interview durchgeführt haben, fügen Sie eine Abschrift des Interviews als Anhang bei und verweisen Sie im Text darauf. Ein Verweis im Literaturverzeichnis ist nicht erforderlich.
+
+WichtigSie sollten bei der Zitation sehr sorgfältig sein. Hier gilt: Zitieren Sie im Zweifelsfall lieber einmal zu viel als einmal zu wenig. Werden nämlich Sätze oder Absätze von anderen Personen übernommen, ohne diese zu erwähnen, spricht man von Plagiat und Ihre Arbeit wird zwangsläufig mit einer 5,0 bewertet. Plagiat wird auch dann begangen, wenn Sie eine Aussage in einer Quelle lediglich umschreiben oder ein englischer Text nur übersetzt wird, ohne die Originalquelle anzugeben.
+
+5.3 Literaturverzeichnis
+
+Im Literaturverzeichnis werden alle im Text zitierten Quellen – und nur diese – nach dem APA-Stil aufgeführt und alphabetisch nach dem Nachnamen des ersten Autors geordnet. Mehrere Schriften desselben Verfassers werden chronologisch (die früheste zuerst) sortiert; Schriften, die ein Verfasser allein erstellt hat, stehen vor gemeinsam verfassten. Liegen mehrere Veröffentlichungen desselben Verfassers oder Autorenteams aus demselben Jahr vor, werden sie durch Kleinbuchstaben am Erscheinungsjahr unterschieden (2014a, 2014b); diese Kennzeichnung wird auch im Text verwendet. Tabelle 1 zeigt den Aufbau je Quellentyp; sofern ein DOI vorhanden ist, wird er am Ende als https://doi.org/… ergänzt.
+
+Tabelle 1: Aufbau der Quellenangaben im APA-Stil
+
+Quellentyp
+
+Aufbau der Quellenangabe (APA)
+
+Monographie / Buch
+
+Nachname, V., & Nachname, V. (Jahr). Titel: Untertitel (Aufl.). Verlag.
+
+Beitrag in Sammelwerk
+
+Nachname, V. (Jahr). Titel des Beitrags. In V. Nachname (Hrsg.), Titel des Sammelwerks (Aufl., S. xx–xx). Verlag.
+
+Beitrag in Gesetzeskommentar
+
+Nachname, V. (Jahr). Kommentierung zu § … [Gesetz]. In V. Nachname (Hrsg.), Titel des Kommentars (Aufl. bzw. Loseblatt, Stand). Verlag.
+
+Aufsatz in Zeitschrift
+
+Nachname, V., & Nachname, V. (Jahr). Titel des Aufsatzes. Name der Zeitschrift, Jahrgang(Heft), Seiten. https://doi.org/
+
+Zeitungsartikel
+
+Nachname, V. (Jahr, Tag. Monat). Titel des Artikels. Name der Zeitung. URL
+
+Abschlussarbeit / Dissertation
+
+Nachname, V. (Jahr). Titel [Masterarbeit bzw. Dissertation, Hochschule]. Datenbank bzw. Abgerufen am TT.MM.JJJJ von URL
+
+Working Paper / Diskussionspapier
+
+Nachname, V. (Jahr). Titel (Reihe Nr. xx). Herausgeber. https://doi.org/ bzw. Abgerufen am TT.MM.JJJJ von URL
+
+Preprint (z. B. SSRN, arXiv)
+
+Nachname, V. (Jahr). Titel [Preprint]. Server. https://doi.org/
+
+Internet-/Onlinequelle
+
+Nachname, V. bzw. Organisation. (Jahr). Titel. Abgerufen am TT.MM.JJJJ von URL
+
+Beispiele
+
+Backhaus, K., Erichson, B., Plinke, W., & Weiber, R. (2021). Multivariate Analysemethoden: Eine anwendungsorientierte Einführung (16. Aufl.). Springer Gabler.
+
+Hanlon, M., & Heitzman, S. (2010). A review of tax research. Journal of Accounting and Economics, 50(2–3), 127–178.
+
+Alm, J. (2014a). Does an uncertain tax system encourage „aggressive tax planning“? Economic Analysis and Policy, 44(1), 30–38.
+
+Mustermann, M. (2024). Titel der Arbeit [Masterarbeit, Leibniz Universität Hannover]. Abgerufen am 01.03.2025 von URL
+
+Mustermann, M., & Musterfrau, E. (2024). Titel des Papiers [Preprint]. SSRN. https://doi.org/…
+
+Abschlussarbeiten, Working Papers und Preprints sind im Verzeichnis als solche zu kennzeichnen (Zusatz in eckigen Klammern bzw. Reihe und Nummer); ein Beispiel für ein Working Paper findet sich in Abschnitt 5.5.
+
+Sofern Rechtsquellen verwendet werden, ist das Literaturverzeichnis zur besseren Übersicht in zwei Teile zu gliedern: (1) die wissenschaftliche Literatur (nach APA, siehe oben) und (2) ein gesondertes Verzeichnis der Rechtsquellen (Urteile und Verwaltungsanweisungen; siehe Abschnitt 5.4).
+
+5.4 Rechtsquellen: Gesetze, Urteile und Verwaltungsanweisungen
+
+Für deutsche Rechts- und Steuerquellen gibt es keine passende APA-Entsprechung; hier gilt daher die folgende Sonderkonvention. Gesetze werden nur im Text mit Paragraph und Gesetz genannt (z. B. § 8a KStG) und nicht ins Verzeichnis aufgenommen; ein wörtliches Zitat ist nur erforderlich, wenn der genaue Wortlaut wiedergegeben und ausgelegt wird. Gerichtsurteile und Verwaltungsanweisungen werden mit Gericht bzw. Behörde, Datum, Aktenzeichen und Fundstelle angegeben – im Text in Kurzform, im gesonderten Verzeichnis der Rechtsquellen vollständig.
+
+Beispiele (im Text)
+
+… wie der BFH entschieden hat (BFH, Beschluss v. 11.05.2005 – VII B 244/04).
+
+… entgegen der Auffassung der Finanzverwaltung (BMF-Schreiben v. 15.07.2004).
+
+Beispiele (Verzeichnis der Rechtsquellen)
+
+BFH, Beschluss v. 11.05.2005 – VII B 244/04, BStBl. II 2006, 201.
+
+BMF-Schreiben v. 15.07.2004, BStBl. I 2004, 593–603.
+
+OFD Hannover, Verfügung v. 16.06.1995, DStR 1995, 1151.
+
+5.5 Elektronische Quellen
+
+Onlinequellen werden wie gedruckte Quellen mit Autor bzw. herausgebender Organisation und Jahr zitiert. Fehlt ein Autor, tritt die Organisation an seine Stelle; fehlt das Jahr, steht „o. J.“ Am Ende steht bei Onlinequellen stets das Abrufdatum, gefolgt von der vollständigen URL, in der Form „Abgerufen am TT.MM.JJJJ von URL“.
+
+Beispiele
+
+Handelsblatt. (2021). Die Vor- und Nachteile des bedingungslosen Grundeinkommens. Abgerufen am 01.03.2021 von https://www.handelsblatt.com/finanzen/steuern-recht/steuern/grundeinkommen-in-deutschland-die-vor-und-nachteile-des-bedingungslosen-grundeinkommens/25623926.html
+
+Macht, W. (o. J.). Gemeiner Wert / 2 Abgrenzung zum Teilwert. Abgerufen am 28.12.2020 von https://www.haufe.de/finance/haufe-finance-office-premium/gemeiner-wert-2-ab-grenzung-zum-teilwert_idesk_PI20354_HI1091392.html
+
+Torgler, B., & Schneider, F. (2004). Does culture influence tax morale? Evidence from different European countries (CREMA Working Paper No. 2004-17). Abgerufen am 05.04.2012 von http://www.crema-research.ch/papers/2004-17.pdf
+
+5.6 Literaturverwaltung
+
+Für die Erfassung Ihrer Quellen und die automatische Erzeugung von Kurzbelegen und Literaturverzeichnis empfehlen wir die Nutzung eines Literaturverwaltungsprogramms (z. B. Citavi, Zotero oder EndNote). Ein solches Programm erspart Ihnen den fehleranfälligen manuellen Abgleich und erstellt das Verzeichnis automatisch im gewählten Stil. Einen Überblick über gängige Programme sowie die an der LUH verfügbaren Zugänge und Schulungen bietet die TIB-Seite zur Literaturverwaltung.
+
+6 Umgang mit Künstlicher Intelligenz (KI)
+
+KI-gestützte Werkzeuge (z. B. das zentral bereitgestellte LUHKI, ChatGPT, DeepL, Elicit oder Perplexity) sind aus dem wissenschaftlichen Arbeiten nicht mehr wegzudenken und können Sie an vielen Stellen sinnvoll unterstützen. Unser Institut steht ihrem Einsatz grundsätzlich offen gegenüber – unter der Voraussetzung, dass die wissenschaftliche Eigenleistung erkennbar bleibt und die Nutzung transparent gemacht wird. Verbindlicher Rahmen ist die Richtlinie für den Einsatz von KI in der Hochschullehre der LUH (in Kraft seit Juni 2025). Bei Widersprüchen gilt stets die offizielle Richtlinie, nicht dieser Leitfaden.
+
+GrundsatzKI unterstützt Ihren Arbeitsprozess, ist aber selbst keine wissenschaftliche Quelle. Sie ersetzt weder die eigene Literaturrecherche noch das eigene Denken, Analysieren und Formulieren. Die intellektuelle Kernleistung Ihrer Arbeit müssen Sie selbst erbringen.
+
+6.1 Grundprinzipien
+
+Eigenständigkeit: Die tragende gedankliche und schriftliche Leistung muss von Ihnen stammen. KI ist Hilfsmittel, nicht Ersatz.
+
+Transparenz: Jede über triviale Hilfstätigkeiten hinausgehende Nutzung ist offenzulegen (siehe Abschnitt 6.5).
+
+Kritische Prüfung: KI-Ausgaben beruhen auf Wahrscheinlichkeiten und können falsch sein. Insbesondere werden Literaturquellen häufig frei erfunden („Halluzinationen“), auch wenn sie täuschend echt aussehen. Prüfen Sie jede Aussage und jede Quelle an der Originalquelle nach.
+
+Datenschutz: Keine personenbezogenen oder vertraulichen Daten in Prompts eingeben (siehe Abschnitt 6.4).
+
+Urheberrecht und Verantwortung: Sie tragen die volle Verantwortung für den Inhalt Ihrer Arbeit – auch für alles, was eine KI beigesteuert hat. Fehler der KI sind Ihre Fehler.
+
+6.2 Erlaubte Nutzung
+
+Als unterstützendes Hilfsmittel ist der Einsatz von KI insbesondere für folgende Zwecke zulässig:
+
+Literaturrecherche als Einstieg (ersetzt aber nicht die Suche in Fachdatenbanken wie EconLit oder beck-online);
+
+Zusammenfassung und Erschließung von Texten (unter Beachtung des Urheberrechts, siehe Abschnitt 6.4);
+
+Ideenfindung, Strukturierung und Unterstützung bei der Gliederung;
+
+Unterstützung beim Verständnis von Begriffen, Konzepten und Methoden;
+
+sprachliche Überarbeitung, Rechtschreib- und Grammatikkorrektur, Stilverbesserung;
+
+Übersetzung einzelner Textpassagen;
+
+Unterstützung beim Erstellen und Überprüfen von Programmcode für die reproduzierbare Datenaufbereitung und -auswertung;
+
+Unterstützung bei der Gestaltung von Abbildungen, Tabellen und Präsentationsfolien.
+
+6.3 Unzulässige Nutzung
+
+Nicht zulässig ist insbesondere:
+
+die Übernahme KI-generierten Textes ohne Kennzeichnung und ohne Prüfung der inhaltlichen Korrektheit – dies gilt als Plagiat bzw. Täuschungsversuch;
+
+das Verfassen zusammenhängender Textteile durch die KI, sodass keine erkennbare Eigenleistung mehr vorliegt;
+
+das Generieren (Erfinden) von Daten – dies ist ein schwerwiegender Täuschungsversuch;
+
+die eigentliche empirische Primäranalyse allein durch die KI (die statistische Auswertung und ihre Interpretation müssen von Ihnen stammen und nachvollziehbar dokumentiert sein);
+
+die Eingabe personenbezogener, sensibler oder vertraulicher Daten (siehe Abschnitt 6.4).
+
+WichtigDas Nicht-Angeben genutzter KI stellt ebenso einen Täuschungsversuch dar wie das unerlaubte Verfassen wesentlicher Teile durch die KI. Dokumentieren Sie Ihre Nutzung daher ehrlich und vollständig. Im Zweifel gilt: lieber einmal zu viel angeben als zu wenig (vgl. Abschnitt 5.2).
+
+6.4 Datenschutz und geschützte Daten
+
+Nach der KI-Richtlinie der LUH sind vorrangig die zentral von der LUH bereitgestellten KI-Systeme (LUHKI) zu nutzen. Beachten Sie zudem:
+
+Die Eingabe personenbezogener Daten in KI-Systeme ist ohne ausdrückliche Genehmigung des KI-Rats der LUH unzulässig. Anonymisieren Sie Daten oder verzichten Sie auf ihre Eingabe.
+
+Die Eingabe vertraulicher Forschungsdaten, Unternehmensdaten oder Geschäftsgeheimnisse in KI-Systeme ist untersagt.
+
+Geben Sie nur Daten ein, die zur Bearbeitung tatsächlich erforderlich sind, und achten Sie darauf, ob und wie der Anbieter Ihre Eingaben weiterverwendet (z. B. zum Training).
+
+6.5 Dokumentation der KI-Nutzung
+
+Jede über triviale Hilfstätigkeiten (z. B. reine Rechtschreibkorrektur) hinausgehende Nutzung ist in einer Tabelle im Anhang zu dokumentieren. Aus ihr muss hervorgehen, welches Tool Sie wofür, wie und an welcher Stelle der Arbeit eingesetzt haben. Verweisen Sie im Anhangsverzeichnis auf diese Tabelle.
+
+Tabelle 2: Dokumentation der KI-Nutzung (Muster)
+
+Tool
+
+Wofür genutzt?
+
+Wie genutzt?
+
+Betroffene(r) Teil(e) der Arbeit
+
+Version
+
+LUHKI
+
+Gliederungserstellung
+
+Ideen für die Gliederung gesammelt, Vorschlag anschließend selbst überarbeitet
+
+Kapitel 2 und 4
+
+GPT-4o
+
+DeepL Write
+
+Sprachliche Überarbeitung
+
+Grammatik- und Stilkorrektur ohne inhaltliche Änderungen
+
+gesamte Arbeit
+
+Web-Version
+
+6.6 Zitation von KI-Ausgaben
+
+Wird eine konkrete Ausgabe der KI übernommen (nicht nur unterstützend genutzt), ist sie wie eine Quelle zu behandeln und zusätzlich ins Literaturverzeichnis aufzunehmen. Als direktes Zitat gilt die exakte Übernahme von Text- oder Grafikoutputs, als indirektes Zitat die paraphrasierte Wiedergabe. Verwenden Sie folgendes Format:
+
+Beispiele
+
+Kurzbeleg im Text: (LUHKI, 2026) bzw. (LUHKI, 2026; siehe Anhang X für den Chatverlauf).
+
+Vollbeleg im Literaturverzeichnis (APA): LUHKI. (2026). GPT-4o [Large language model]. https://luhki.uni-hannover.de
+
+6.7 Auswirkungen auf die Bewertung
+
+KI-generierte, übernommene Passagen werden in der Bewertung wie fremde Übernahmen behandelt: An diesen Stellen liegt keine Eigenleistung vor. Hinzu kommt, dass die Quellengüte einer KI-Ausgabe – Stichwort Halluzinationen – deutlich niedriger einzuschätzen ist als etwa die eines wissenschaftlichen Aufsatzes; auch Brüche in Stil und Wortwahl fallen negativ auf. Ein sinnvoller Einsatz besteht daher nicht darin, die KI Aufgaben übernehmen zu lassen, sondern sie unterstützend einzusetzen, sodass Ihre eigene Leistung klar erkennbar bleibt.
+
+7 Hinweise zur Nutzung von Statistiksoftware
+
+Sollten Sie an unserem Institut eine empirische Arbeit schreiben, können Sie die Auswertungen prinzipiell mit jeder beliebigen Software durchführen (z. B. Stata, R oder SPSS). Der Code sollte dabei gut kommentiert und nachvollziehbar sein.
+
+EmpfehlungWir empfehlen Ihnen bei empirischen Arbeiten die Statistiksoftware Stata. Diese können Sie kostenlos im its-Pool an der LUH nutzen. Es gibt außerdem relativ kostengünstige 6-Monats-Lizenzen für Studierende (ca. 50 €). Zudem bieten wir einen Grundlagenkurs für Stata bei ILIAS an (weitere Infos zum Kurs Einführung in das wissenschaftliche Arbeiten). Beachten Sie außerdem, dass Sie von Ihrem betreuenden Mitarbeiter bzw. Ihrer betreuenden Mitarbeiterin lediglich für Stata Unterstützung bei Fragen zur Programmierung erhalten.
+
+8 Hinweise zur Präsentation bei Seminar- und Abschlussarbeiten
+
+8.1 Gestaltung des Vortrags
+
+Dem Vortrag sollte eine Gliederung (sprich ein roter Faden) zugrunde liegen.
+
+Folgenden Ablauf sollten Sie zudem bei dem Vortrag berücksichtigen:
+
+Einleitung (Vorstellung des Themas bzw. der Forschungsfrage)
+
+Hauptteil (Vorstellung des Gegenstandes, Analysen und Diskussion)
+
+Schluss (Zusammenfassung und Reflexion wesentlicher und zentraler Sachverhalte, ggf. auf offene Fragen verweisen sowie Diskussionsanstöße geben)
+
+Die Inhalte sollten möglichst frei vorgetragen werden.
+
+Stellen Sie sich bzw. Ihre Gruppe zu Beginn kurz mit Namen vor.
+
+Üben Sie den Vortrag im Vorfeld insbesondere hinsichtlich des Zeitmanagements.
+
+8.2 Folien
+
+Nummerieren Sie die Folien.
+
+Verwenden Sie eine gut lesbare Schrift wie z. B. Arial oder Times New Roman.
+
+Verwenden Sie mindestens die Schriftgröße 20 pt.
+
+Überfrachten Sie die Folie nicht mit Text – Abbildungen sind häufig aussagekräftiger.
+
+Sie brauchen geschätzt pro Folie mindestens drei bis vier Minuten Redezeit. Achten Sie also darauf, nicht zu viele Folien zu verwenden.
+
+Seien Sie sparsam mit dem Einsatz von Farben und Effekten und setzen Sie diese nur gezielt ein. Nutzen Sie ein schlichtes Foliendesign (weißer Hintergrund und schwarze Schrift).
+
+Fügen Sie auf den Folien Literaturnachweise als Kurzbelege ein und erstellen Sie eine letzte Folie mit einem ausführlichen Literaturverzeichnis.
+
+9 Häufige Fehler
+
+Abschließend werden einige Fehler, die im Rahmen von Seminar- und Abschlussarbeiten immer wieder auftreten, aufgezeigt. Nutzen Sie diese Auflistung als Checkliste für Ihre eigene Arbeit und vergewissern Sie sich, dass Sie diese Fehler ausschließen können.
+
+Formale Fehler
+
+Nach Paragraphen- und vor Prozent-Zeichen wird ein Leerzeichen vergessen.
+
+Fehlerhafte Sortierung von Umlauten im Literaturverzeichnis.
+
+Im Anhang wird ein Abbildungs- und Tabellenverzeichnis erstellt.
+
+Ein Anhangsverzeichnis fehlt.
+
+Vergessene alphabetische Sortierung des Abkürzungs- und Symbolverzeichnisses.
+
+Fußnoten (für Anmerkungen) enden nicht mit einem Punkt.
+
+Vortragsfolien sind nicht nummeriert.
+
+Es wird ein „vgl.“ verwendet, obwohl der APA-Stil ohne „vgl.“ zitiert.
+
+Working Papers und Abschlussarbeiten werden im Literaturverzeichnis nicht als solche gekennzeichnet.
+
+Methodische Fehler
+
+Prozentpunkte werden mit Prozent verwechselt.
+
+Der Datensatz wird ungenau beschrieben.
+
+Die aufgestellten Hypothesen passen nicht zur Forschungsfrage.
+
+Die aufgestellten Hypothesen werden nicht beantwortet.

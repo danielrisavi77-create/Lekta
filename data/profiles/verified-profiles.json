@@ -123813,5 +123813,5900 @@
     ],
     "ruleAuthority": "official-sources-only",
     "fieldValidation": null
+  },
+  {
+    "id": "de-freie-hochschule-stuttgart-sve-zavrsni",
+    "unitId": "de-freie-hochschule-stuttgart-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Freie Hochschule Stuttgart · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 3,
+        "right": 3,
+        "bottom": 2,
+        "left": 3
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 3, dolje 2, lijevo 3, desno 3 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Boduje se: veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Freie Hochschule Stuttgart: Leitlinien BA MA Thesis 30 09 26",
+        "url": "https://www.freie-hochschule-stuttgart.de/fileadmin/user_upload/freie-hochschule-stuttgart/bibliothek/Wissenschaftliches_Arbeiten/Leitlinien_BA-MA-Thesis_30.09.26.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-freie-hochschule-stuttgart-sve-diplomski",
+    "unitId": "de-freie-hochschule-stuttgart-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Freie Hochschule Stuttgart · magistarski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 3,
+        "right": 3,
+        "bottom": 2,
+        "left": 3
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 3, dolje 2, lijevo 3, desno 3 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za magistarski rad. Boduje se: veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Freie Hochschule Stuttgart: Leitlinien BA MA Thesis 30 09 26",
+        "url": "https://www.freie-hochschule-stuttgart.de/fileadmin/user_upload/freie-hochschule-stuttgart/bibliothek/Wissenschaftliches_Arbeiten/Leitlinien_BA-MA-Thesis_30.09.26.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-fachhochschule-fur-verwaltung-und-dienstleistung-seminarski",
+    "unitId": "de-fachhochschule-fur-verwaltung-und-dienstleistung",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial",
+    "profileLabel": "Fachbereich Polizei, Fachhochschule für Verwaltung und Dienstleistung · seminarski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Arial"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 6,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Arial",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 6 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za seminarski rad. Boduje se: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Fachbereich Polizei, Fachhochschule für Verwaltung und Dienstleistung: Anlage 08 Formale Gestaltung wissenschaftlicher Arbeiten",
+        "url": "https://www.fhvd-sh.de/wp-content/uploads/sites/3/2026/09/Anlage-08-Formale-Gestaltung-wissenschaftlicher-Arbeiten_240826.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-fachhochschule-fur-verwaltung-und-dienstleistung-zavrsni",
+    "unitId": "de-fachhochschule-fur-verwaltung-und-dienstleistung",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Fachbereich Polizei, Fachhochschule für Verwaltung und Dienstleistung · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Arial"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 6,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Arial",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 6 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Boduje se: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Fachbereich Polizei, Fachhochschule für Verwaltung und Dienstleistung: Anlage 08 Formale Gestaltung wissenschaftlicher Arbeiten",
+        "url": "https://www.fhvd-sh.de/wp-content/uploads/sites/3/2026/09/Anlage-08-Formale-Gestaltung-wissenschaftlicher-Arbeiten_240826.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-julius-maximilians-universitat-wurzburg-med-doktorski",
+    "unitId": "de-julius-maximilians-universitat-wurzburg-med",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial",
+    "profileLabel": "Medizinische Fakultät, Julius-Maximilians-Universität Würzburg · doktorski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "size": [
+        11,
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 3,
+        "right": 3,
+        "bottom": 3,
+        "left": 3
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Veličina slova: 11 ili 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 3, dolje 3, lijevo 3, desno 3 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za doktorski rad. Boduje se: veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Medizinische Fakultät, Julius-Maximilians-Universität Würzburg: Leitfaden Dissertationsarbeit",
+        "url": "https://www.med.uni-wuerzburg.de/fileadmin/03000000/user_upload/dateien_studiendekanat/Mewis/Leitfaden_Dissertationsarbeit.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-hochschule-dusseldorf-fachbereich-zavrsni",
+    "unitId": "de-hochschule-dusseldorf-fachbereich",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Fachbereich Wirtschaftswissenschaften, Hochschule Düsseldorf · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Arial"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2,
+        "right": 2.5,
+        "bottom": 2,
+        "left": 3
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Arial",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2, dolje 2, lijevo 3, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Boduje se: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Fachbereich Wirtschaftswissenschaften, Hochschule Düsseldorf: Thesis Richtlinien Wirtschaftswissenschaften",
+        "url": "https://wiwi.hs-duesseldorf.de/studium/pruefungen/Documents/Thesis-Richtlinien-Wirtschaftswissenschaften.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-hochschule-dusseldorf-fachbereich-diplomski",
+    "unitId": "de-hochschule-dusseldorf-fachbereich",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Fachbereich Wirtschaftswissenschaften, Hochschule Düsseldorf · magistarski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Arial"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2,
+        "right": 2.5,
+        "bottom": 2,
+        "left": 3
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Arial",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2, dolje 2, lijevo 3, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za magistarski rad. Boduje se: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Fachbereich Wirtschaftswissenschaften, Hochschule Düsseldorf: Thesis Richtlinien Wirtschaftswissenschaften",
+        "url": "https://wiwi.hs-duesseldorf.de/studium/pruefungen/Documents/Thesis-Richtlinien-Wirtschaftswissenschaften.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-hochschule-dusseldorf-fachbereich-sozial-und-zavrsni",
+    "unitId": "de-hochschule-dusseldorf-fachbereich-sozial-und",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Fachbereich Sozial- und Kulturwissenschaften, Hochschule Düsseldorf · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": false,
+      "size": [
+        11,
+        12,
+        13
+      ],
+      "spacing": 1.5,
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Veličina slova: 11 ili 12 ili 13 pt (preporuka)",
+      "Prored: 1,5 (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Izvor navodi samo preporuke, pa se ništa ne boduje. Samo preporuka izvora, bez bodova: veličina slova, prored. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [],
+    "advisoryScope": [
+      "veličina slova (izvor navodi kao preporuku)",
+      "prored (izvor navodi kao preporuku)",
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Fachbereich Sozial- und Kulturwissenschaften, Hochschule Düsseldorf: Info Thesis SK",
+        "url": "https://soz-kult.hs-duesseldorf.de/studium/pruefung/Documents/Info_Thesis_SK.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-hochschule-dusseldorf-fachbereich-sozial-und-diplomski",
+    "unitId": "de-hochschule-dusseldorf-fachbereich-sozial-und",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Fachbereich Sozial- und Kulturwissenschaften, Hochschule Düsseldorf · magistarski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": false,
+      "size": [
+        11,
+        12,
+        13
+      ],
+      "spacing": 1.5,
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Veličina slova: 11 ili 12 ili 13 pt (preporuka)",
+      "Prored: 1,5 (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za magistarski rad. Izvor navodi samo preporuke, pa se ništa ne boduje. Samo preporuka izvora, bez bodova: veličina slova, prored. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [],
+    "advisoryScope": [
+      "veličina slova (izvor navodi kao preporuku)",
+      "prored (izvor navodi kao preporuku)",
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Fachbereich Sozial- und Kulturwissenschaften, Hochschule Düsseldorf: Info Thesis SK",
+        "url": "https://soz-kult.hs-duesseldorf.de/studium/pruefung/Documents/Info_Thesis_SK.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-hessische-lehrkrafteakademie-sve-diplomski",
+    "unitId": "de-hessische-lehrkrafteakademie-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Hessische Lehrkräfteakademie · magistarski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": false,
+      "checkSpacing": true,
+      "checkMargins": false,
+      "spacing": 1.5,
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za magistarski rad. Boduje se: prored. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "prored"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Hessische Lehrkräfteakademie: Wissenschaftliche hausarbeit",
+        "url": "https://lehrkraefteakademie.hessen.de/ausbildung-von-lehrkraeften/erste-staatspruefung/wissenschaftliche-hausarbeit"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-kunstakademie-munster-sve-seminarski",
+    "unitId": "de-kunstakademie-munster-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial",
+    "profileLabel": "Kunstakademie Münster · seminarski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Times New Roman",
+        "Arial"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 1.5,
+        "bottom": 2.5,
+        "left": 3.5
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman ili Arial",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3,5, desno 1,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za seminarski rad. Boduje se: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Kunstakademie Münster: Infomappe Leitfaden wissenschaftliches Arbeiten",
+        "url": "https://www.kunstakademie-muenster.de/fileadmin/media/Website/Studierendenservice/studienordnungen/Allgemeine_Unterlagen/Infomappe_Leitfaden_wissenschaftliches_Arbeiten_201900605.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-nbs-northern-business-school-hochschule-fur-management-seminarski",
+    "unitId": "de-nbs-northern-business-school-hochschule-fur-management",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial",
+    "profileLabel": "NBS Northern Business School - Hochschule für Management und Sicherheit · seminarski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Arial"
+      ],
+      "size": [
+        11
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 3,
+        "bottom": 2.5,
+        "left": 3
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Arial",
+      "Veličina slova: 11 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 3 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za seminarski rad. Boduje se: font, veličina slova, prored, margine. Iz općih pravila ustanove: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "NBS Northern Business School - Hochschule für Management und Sicherheit: Leitfaden Wissenschaftliches Arbeiten",
+        "url": "https://www.nbs.de/wp-content/uploads/2026/09/Leitfaden-Wissenschaftliches-Arbeiten.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-nbs-northern-business-school-hochschule-fur-management-zavrsni",
+    "unitId": "de-nbs-northern-business-school-hochschule-fur-management",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "NBS Northern Business School - Hochschule für Management und Sicherheit · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Arial"
+      ],
+      "size": [
+        11
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 3,
+        "bottom": 2.5,
+        "left": 3
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Arial",
+      "Veličina slova: 11 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 3 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Boduje se: font, veličina slova, prored, margine. Iz općih pravila ustanove: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "NBS Northern Business School - Hochschule für Management und Sicherheit: Leitfaden Wissenschaftliches Arbeiten",
+        "url": "https://www.nbs.de/wp-content/uploads/2026/09/Leitfaden-Wissenschaftliches-Arbeiten.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-nbs-northern-business-school-hochschule-fur-management-diplomski",
+    "unitId": "de-nbs-northern-business-school-hochschule-fur-management",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "NBS Northern Business School - Hochschule für Management und Sicherheit · magistarski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Arial"
+      ],
+      "size": [
+        11
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 3,
+        "bottom": 2.5,
+        "left": 3
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Arial",
+      "Veličina slova: 11 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 3 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za magistarski rad. Boduje se: font, veličina slova, prored, margine. Iz općih pravila ustanove: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "NBS Northern Business School - Hochschule für Management und Sicherheit: Leitfaden Wissenschaftliches Arbeiten",
+        "url": "https://www.nbs.de/wp-content/uploads/2026/09/Leitfaden-Wissenschaftliches-Arbeiten.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-th-koln-fakultat-fur-informatik-und-ingenieurwis-zavrsni",
+    "unitId": "de-th-koln-fakultat-fur-informatik-und-ingenieurwis",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Fakultät für Informatik und Ingenieurwissenschaften, TH Köln · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": false,
+      "size": [
+        12,
+        11
+      ],
+      "spacing": 1.5,
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Veličina slova: 12 ili 11 pt (preporuka)",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Boduje se: prored. Samo preporuka izvora, bez bodova: veličina slova. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "prored"
+    ],
+    "advisoryScope": [
+      "veličina slova (izvor navodi kao preporuku)",
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Fakultät für Informatik und Ingenieurwissenschaften, TH Köln: Abschlussarbeiten merkblatt",
+        "url": "https://www.th-koeln.de/mam/downloads/deutsch/hochschule/fakultaeten/informatik_und_ingenieurwissenschaften/20190110_abschlussarbeiten_merkblatt.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-th-koln-fakultat-fur-informatik-und-ingenieurwis-diplomski",
+    "unitId": "de-th-koln-fakultat-fur-informatik-und-ingenieurwis",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Fakultät für Informatik und Ingenieurwissenschaften, TH Köln · magistarski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": false,
+      "size": [
+        12,
+        11
+      ],
+      "spacing": 1.5,
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Veličina slova: 12 ili 11 pt (preporuka)",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za magistarski rad. Boduje se: prored. Samo preporuka izvora, bez bodova: veličina slova. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "prored"
+    ],
+    "advisoryScope": [
+      "veličina slova (izvor navodi kao preporuku)",
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Fakultät für Informatik und Ingenieurwissenschaften, TH Köln: Abschlussarbeiten merkblatt",
+        "url": "https://www.th-koeln.de/mam/downloads/deutsch/hochschule/fakultaeten/informatik_und_ingenieurwissenschaften/20190110_abschlussarbeiten_merkblatt.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-ostfalia-hochschule-fur-angewandte-wissenschaften-seminarski",
+    "unitId": "de-ostfalia-hochschule-fur-angewandte-wissenschaften",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial",
+    "profileLabel": "Fakultät Fahrzeugtechnik, Ostfalia Hochschule für Angewandte Wissenschaften · seminarski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Arial",
+        "Times New Roman"
+      ],
+      "size": [
+        11,
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Arial ili Times New Roman (preporuka)",
+      "Veličina slova: 11 ili 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za seminarski rad. Boduje se: veličina slova, prored, margine. Samo preporuka izvora, bez bodova: font. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "font (izvor navodi kao preporuku)",
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Fakultät Fahrzeugtechnik, Ostfalia Hochschule für Angewandte Wissenschaften: Leitfaden zur Erstellung wissenschaftlicher Arbeiten Vorlage",
+        "url": "https://www.ostfalia.de/fileadmin/user_upload/Fakultaeten/f/Formulare_und_Dokumente/Informationen/Leitfaden_zur_Erstellung_wissenschaftlicher_Arbeiten_Vorlage.docx"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-ostfalia-hochschule-fur-angewandte-wissenschaften-zavrsni",
+    "unitId": "de-ostfalia-hochschule-fur-angewandte-wissenschaften",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Fakultät Fahrzeugtechnik, Ostfalia Hochschule für Angewandte Wissenschaften · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Arial",
+        "Times New Roman"
+      ],
+      "size": [
+        11,
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Arial ili Times New Roman (preporuka)",
+      "Veličina slova: 11 ili 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Boduje se: veličina slova, prored, margine. Samo preporuka izvora, bez bodova: font. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "font (izvor navodi kao preporuku)",
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Fakultät Fahrzeugtechnik, Ostfalia Hochschule für Angewandte Wissenschaften: Leitfaden zur Erstellung wissenschaftlicher Arbeiten Vorlage",
+        "url": "https://www.ostfalia.de/fileadmin/user_upload/Fakultaeten/f/Formulare_und_Dokumente/Informationen/Leitfaden_zur_Erstellung_wissenschaftlicher_Arbeiten_Vorlage.docx"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-ostfalia-hochschule-fur-angewandte-wissenschaften-diplomski",
+    "unitId": "de-ostfalia-hochschule-fur-angewandte-wissenschaften",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Fakultät Fahrzeugtechnik, Ostfalia Hochschule für Angewandte Wissenschaften · magistarski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Arial",
+        "Times New Roman"
+      ],
+      "size": [
+        11,
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Arial ili Times New Roman (preporuka)",
+      "Veličina slova: 11 ili 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za magistarski rad. Boduje se: veličina slova, prored, margine. Samo preporuka izvora, bez bodova: font. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "font (izvor navodi kao preporuku)",
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Fakultät Fahrzeugtechnik, Ostfalia Hochschule für Angewandte Wissenschaften: Leitfaden zur Erstellung wissenschaftlicher Arbeiten Vorlage",
+        "url": "https://www.ostfalia.de/fileadmin/user_upload/Fakultaeten/f/Formulare_und_Dokumente/Informationen/Leitfaden_zur_Erstellung_wissenschaftlicher_Arbeiten_Vorlage.docx"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-hochschule-fur-technik-und-wirtschaft-berlin-f2-zavrsni",
+    "unitId": "de-hochschule-fur-technik-und-wirtschaft-berlin-f2",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Fachbereich 2, Hochschule für Technik und Wirtschaft Berlin · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": false,
+      "checkMargins": true,
+      "font": [
+        "Verdana",
+        "Arial",
+        "Times New Roman"
+      ],
+      "size": [
+        10,
+        11,
+        12
+      ],
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Verdana ili Arial ili Times New Roman (preporuka)",
+      "Veličina slova: 10 ili 11 ili 12 pt (preporuka)",
+      "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Izvor navodi samo preporuke, pa se ništa ne boduje. Samo preporuka izvora, bez bodova: font, veličina slova, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [],
+    "advisoryScope": [
+      "font (izvor navodi kao preporuku)",
+      "veličina slova (izvor navodi kao preporuku)",
+      "margine (izvor navodi kao preporuku)",
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Fachbereich 2, Hochschule für Technik und Wirtschaft Berlin: Formatierungshinweise",
+        "url": "https://www.f2.htw-berlin.de/studium/abschlussarbeit/formatierungshinweise"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-hochschule-fur-technik-und-wirtschaft-berlin-f2-diplomski",
+    "unitId": "de-hochschule-fur-technik-und-wirtschaft-berlin-f2",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Fachbereich 2, Hochschule für Technik und Wirtschaft Berlin · magistarski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": false,
+      "checkMargins": true,
+      "font": [
+        "Verdana",
+        "Arial",
+        "Times New Roman"
+      ],
+      "size": [
+        10,
+        11,
+        12
+      ],
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Verdana ili Arial ili Times New Roman (preporuka)",
+      "Veličina slova: 10 ili 11 ili 12 pt (preporuka)",
+      "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za magistarski rad. Izvor navodi samo preporuke, pa se ništa ne boduje. Samo preporuka izvora, bez bodova: font, veličina slova, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [],
+    "advisoryScope": [
+      "font (izvor navodi kao preporuku)",
+      "veličina slova (izvor navodi kao preporuku)",
+      "margine (izvor navodi kao preporuku)",
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Fachbereich 2, Hochschule für Technik und Wirtschaft Berlin: Formatierungshinweise",
+        "url": "https://www.f2.htw-berlin.de/studium/abschlussarbeit/formatierungshinweise"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-albert-ludwigs-universitat-freiburg-theologische-seminarski",
+    "unitId": "de-albert-ludwigs-universitat-freiburg-theologische",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial",
+    "profileLabel": "Theologische Fakultät, Albert-Ludwigs-Universität Freiburg · seminarski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Times New Roman",
+        "Arial"
+      ],
+      "size": [
+        12,
+        11
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 3,
+        "left": 2.5
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman ili Arial (preporuka)",
+      "Veličina slova: 12 ili 11 pt (preporuka)",
+      "Prored: 1,5 (preporuka)",
+      "Margine: gore 2,5, dolje 3, lijevo 2,5, desno 2,5 cm (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za seminarski rad. Izvor navodi samo preporuke, pa se ništa ne boduje. Samo preporuka izvora, bez bodova: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [],
+    "advisoryScope": [
+      "font (izvor navodi kao preporuku)",
+      "veličina slova (izvor navodi kao preporuku)",
+      "prored (izvor navodi kao preporuku)",
+      "margine (izvor navodi kao preporuku)",
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Theologische Fakultät, Albert-Ludwigs-Universität Freiburg: Wissenschaftliches Arbeiten in der Theologie Ein Leitfaden",
+        "url": "https://www.uni-freiburg.de/wp-content/uploads/sites/235/Wissenschaftliches-Arbeiten-in-der-Theologie.-Ein-Leitfaden.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-albert-ludwigs-universitat-freiburg-theologische-zavrsni",
+    "unitId": "de-albert-ludwigs-universitat-freiburg-theologische",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Theologische Fakultät, Albert-Ludwigs-Universität Freiburg · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Times New Roman",
+        "Arial"
+      ],
+      "size": [
+        12,
+        11
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 3,
+        "left": 2.5
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman ili Arial (preporuka)",
+      "Veličina slova: 12 ili 11 pt (preporuka)",
+      "Prored: 1,5 (preporuka)",
+      "Margine: gore 2,5, dolje 3, lijevo 2,5, desno 2,5 cm (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Izvor navodi samo preporuke, pa se ništa ne boduje. Samo preporuka izvora, bez bodova: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [],
+    "advisoryScope": [
+      "font (izvor navodi kao preporuku)",
+      "veličina slova (izvor navodi kao preporuku)",
+      "prored (izvor navodi kao preporuku)",
+      "margine (izvor navodi kao preporuku)",
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Theologische Fakultät, Albert-Ludwigs-Universität Freiburg: Wissenschaftliches Arbeiten in der Theologie Ein Leitfaden",
+        "url": "https://www.uni-freiburg.de/wp-content/uploads/sites/235/Wissenschaftliches-Arbeiten-in-der-Theologie.-Ein-Leitfaden.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-albert-ludwigs-universitat-freiburg-theologische-diplomski",
+    "unitId": "de-albert-ludwigs-universitat-freiburg-theologische",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Theologische Fakultät, Albert-Ludwigs-Universität Freiburg · magistarski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Times New Roman",
+        "Arial"
+      ],
+      "size": [
+        12,
+        11
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 3,
+        "left": 2.5
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman ili Arial (preporuka)",
+      "Veličina slova: 12 ili 11 pt (preporuka)",
+      "Prored: 1,5 (preporuka)",
+      "Margine: gore 2,5, dolje 3, lijevo 2,5, desno 2,5 cm (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za magistarski rad. Izvor navodi samo preporuke, pa se ništa ne boduje. Samo preporuka izvora, bez bodova: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [],
+    "advisoryScope": [
+      "font (izvor navodi kao preporuku)",
+      "veličina slova (izvor navodi kao preporuku)",
+      "prored (izvor navodi kao preporuku)",
+      "margine (izvor navodi kao preporuku)",
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Theologische Fakultät, Albert-Ludwigs-Universität Freiburg: Wissenschaftliches Arbeiten in der Theologie Ein Leitfaden",
+        "url": "https://www.uni-freiburg.de/wp-content/uploads/sites/235/Wissenschaftliches-Arbeiten-in-der-Theologie.-Ein-Leitfaden.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-hochschule-fur-soziale-arbeit-und-padagogik-sve-zavrsni",
+    "unitId": "de-hochschule-fur-soziale-arbeit-und-padagogik-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Hochschule für Soziale Arbeit und Pädagogik · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "size": [
+        11,
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 3,
+        "left": 3
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Veličina slova: 11 ili 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 3, lijevo 3, desno 2,5 cm (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Boduje se: veličina slova, prored. Samo preporuka izvora, bez bodova: margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "veličina slova",
+      "prored"
+    ],
+    "advisoryScope": [
+      "margine (izvor navodi kao preporuku)",
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Hochschule für Soziale Arbeit und Pädagogik: 2023 06 27 HSAP Leitfaden Bachelorarbeit",
+        "url": "https://www.hsap.de/fileadmin/hsap/user_upload/Pruefungsamt/2023_06_27_HSAP_Leitfaden_Bachelorarbeit.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-heinrich-heine-universitat-dusseldorf-medizinische-doktorski",
+    "unitId": "de-heinrich-heine-universitat-dusseldorf-medizinische",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial",
+    "profileLabel": "Medizinische Fakultät, Heinrich-Heine-Universität Düsseldorf · doktorski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": false,
+      "size": [
+        11,
+        12
+      ],
+      "spacing": 1.5,
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Veličina slova: 11 ili 12 pt",
+      "Prored: 1,5 (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za doktorski rad. Boduje se: veličina slova. Samo preporuka izvora, bez bodova: prored. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "veličina slova"
+    ],
+    "advisoryScope": [
+      "prored (izvor navodi kao preporuku)",
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Medizinische Fakultät, Heinrich-Heine-Universität Düsseldorf: D 2024 03 22 GZ Leitfaden zur Erstellung von publ basierten Dissertationen",
+        "url": "https://www.graduiertenzentrum-medizin.hhu.de/fileadmin/redaktion/Fakultaeten/Medizinische_Fakultaet/Graduiertenzentrum/Dok_Leitfaden_Checkliste/D_2024-03-22_GZ-Leitfaden_zur_Erstellung_von_publ.-basierten_Dissertationen.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-hochschule-niederrhein-fachbereich-textil-und-seminarski",
+    "unitId": "de-hochschule-niederrhein-fachbereich-textil-und",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial",
+    "profileLabel": "Fachbereich Textil- und Bekleidungstechnik, Hochschule Niederrhein · seminarski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": false,
+      "font": [
+        "Arial",
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Arial ili Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za seminarski rad. Boduje se: font, veličina slova, prored. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Fachbereich Textil- und Bekleidungstechnik, Hochschule Niederrhein: Leitfaden fuer Abschlussarbeiten aktualisiert 09 03 2020",
+        "url": "https://www.hs-niederrhein.de/fileadmin/dateien/FB07/Studium/Abschlussarbeiten/Leitfaden_fuer_Abschlussarbeiten_aktualisiert_09_03_2020.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-hochschule-niederrhein-fachbereich-textil-und-zavrsni",
+    "unitId": "de-hochschule-niederrhein-fachbereich-textil-und",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Fachbereich Textil- und Bekleidungstechnik, Hochschule Niederrhein · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": false,
+      "font": [
+        "Arial",
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Arial ili Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Boduje se: font, veličina slova, prored. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Fachbereich Textil- und Bekleidungstechnik, Hochschule Niederrhein: Leitfaden fuer Abschlussarbeiten aktualisiert 09 03 2020",
+        "url": "https://www.hs-niederrhein.de/fileadmin/dateien/FB07/Studium/Abschlussarbeiten/Leitfaden_fuer_Abschlussarbeiten_aktualisiert_09_03_2020.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-hochschule-niederrhein-fachbereich-textil-und-diplomski",
+    "unitId": "de-hochschule-niederrhein-fachbereich-textil-und",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Fachbereich Textil- und Bekleidungstechnik, Hochschule Niederrhein · magistarski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": false,
+      "font": [
+        "Arial",
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Arial ili Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za magistarski rad. Boduje se: font, veličina slova, prored. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Fachbereich Textil- und Bekleidungstechnik, Hochschule Niederrhein: Leitfaden fuer Abschlussarbeiten aktualisiert 09 03 2020",
+        "url": "https://www.hs-niederrhein.de/fileadmin/dateien/FB07/Studium/Abschlussarbeiten/Leitfaden_fuer_Abschlussarbeiten_aktualisiert_09_03_2020.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-hochschule-niederrhein-fachbereich-oecotrophologie-seminarski",
+    "unitId": "de-hochschule-niederrhein-fachbereich-oecotrophologie",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial",
+    "profileLabel": "Fachbereich Oecotrophologie, Hochschule Niederrhein · seminarski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "size": [
+        11,
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2,
+        "right": 2,
+        "bottom": 2,
+        "left": 4
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Veličina slova: 11 ili 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2, dolje 2, lijevo 4, desno 2 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za seminarski rad. Boduje se: veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Fachbereich Oecotrophologie, Hochschule Niederrhein: Onlineversion farbig Hinweise zur Gestaltung wissenschaftlicher Arbeiten Dez 2023",
+        "url": "https://www.hs-niederrhein.de/fileadmin/bilder/FB05/Studierende/Onlineversion_farbig_Hinweise_zur_Gestaltung_wissenschaftlicher_Arbeiten_Dez_2023.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-hochschule-niederrhein-fachbereich-oecotrophologie-zavrsni",
+    "unitId": "de-hochschule-niederrhein-fachbereich-oecotrophologie",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Fachbereich Oecotrophologie, Hochschule Niederrhein · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "size": [
+        11,
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2,
+        "right": 2,
+        "bottom": 2,
+        "left": 4
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Veličina slova: 11 ili 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2, dolje 2, lijevo 4, desno 2 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Boduje se: veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Fachbereich Oecotrophologie, Hochschule Niederrhein: Onlineversion farbig Hinweise zur Gestaltung wissenschaftlicher Arbeiten Dez 2023",
+        "url": "https://www.hs-niederrhein.de/fileadmin/bilder/FB05/Studierende/Onlineversion_farbig_Hinweise_zur_Gestaltung_wissenschaftlicher_Arbeiten_Dez_2023.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-hochschule-niederrhein-fachbereich-oecotrophologie-diplomski",
+    "unitId": "de-hochschule-niederrhein-fachbereich-oecotrophologie",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Fachbereich Oecotrophologie, Hochschule Niederrhein · magistarski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "size": [
+        11,
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2,
+        "right": 2,
+        "bottom": 2,
+        "left": 4
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Veličina slova: 11 ili 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2, dolje 2, lijevo 4, desno 2 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za magistarski rad. Boduje se: veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Fachbereich Oecotrophologie, Hochschule Niederrhein: Onlineversion farbig Hinweise zur Gestaltung wissenschaftlicher Arbeiten Dez 2023",
+        "url": "https://www.hs-niederrhein.de/fileadmin/bilder/FB05/Studierende/Onlineversion_farbig_Hinweise_zur_Gestaltung_wissenschaftlicher_Arbeiten_Dez_2023.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-technische-hochschule-deggendorf-sve-zavrsni",
+    "unitId": "de-technische-hochschule-deggendorf-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Technische Hochschule Deggendorf · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "size": [
+        11,
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2,
+        "bottom": 2.5,
+        "left": 3
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Veličina slova: 11 ili 12 pt (preporuka)",
+      "Prored: 1,5 (preporuka)",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2 cm (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Izvor navodi samo preporuke, pa se ništa ne boduje. Samo preporuka izvora, bez bodova: veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [],
+    "advisoryScope": [
+      "veličina slova (izvor navodi kao preporuku)",
+      "prored (izvor navodi kao preporuku)",
+      "margine (izvor navodi kao preporuku)",
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Technische Hochschule Deggendorf: Leitfaden abschlussarbeiten en",
+        "url": "https://www.th-deg.de/Studierende/Antraege-und-Organisatorisches/abschlussarbeiten/leitfaden_abschlussarbeiten_en.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-technische-hochschule-deggendorf-sve-diplomski",
+    "unitId": "de-technische-hochschule-deggendorf-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Technische Hochschule Deggendorf · magistarski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "size": [
+        11,
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2,
+        "bottom": 2.5,
+        "left": 3
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Veličina slova: 11 ili 12 pt (preporuka)",
+      "Prored: 1,5 (preporuka)",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2 cm (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za magistarski rad. Izvor navodi samo preporuke, pa se ništa ne boduje. Samo preporuka izvora, bez bodova: veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [],
+    "advisoryScope": [
+      "veličina slova (izvor navodi kao preporuku)",
+      "prored (izvor navodi kao preporuku)",
+      "margine (izvor navodi kao preporuku)",
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Technische Hochschule Deggendorf: Leitfaden abschlussarbeiten en",
+        "url": "https://www.th-deg.de/Studierende/Antraege-und-Organisatorisches/abschlussarbeiten/leitfaden_abschlussarbeiten_en.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-technische-hochschule-deggendorf-fakultat-angewandte-zavrsni",
+    "unitId": "de-technische-hochschule-deggendorf-fakultat-angewandte",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Fakultät Angewandte Naturwissenschaften und Wirtschaftsingenieurwesen, Technische Hochschule Deggendorf · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "size": [
+        11,
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2,
+        "bottom": 2.5,
+        "left": 3
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Veličina slova: 11 ili 12 pt (preporuka)",
+      "Prored: 1,5 (preporuka)",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2 cm (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Izvor navodi samo preporuke, pa se ništa ne boduje. Samo preporuka izvora, bez bodova: veličina slova, prored, margine. Iz općih pravila ustanove: veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [],
+    "advisoryScope": [
+      "veličina slova (izvor navodi kao preporuku)",
+      "prored (izvor navodi kao preporuku)",
+      "margine (izvor navodi kao preporuku)",
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Technische Hochschule Deggendorf: Leitfaden abschlussarbeiten en",
+        "url": "https://www.th-deg.de/Studierende/Antraege-und-Organisatorisches/abschlussarbeiten/leitfaden_abschlussarbeiten_en.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-technische-hochschule-deggendorf-fakultat-angewandte-diplomski",
+    "unitId": "de-technische-hochschule-deggendorf-fakultat-angewandte",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Fakultät Angewandte Naturwissenschaften und Wirtschaftsingenieurwesen, Technische Hochschule Deggendorf · magistarski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "size": [
+        11,
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2,
+        "bottom": 2.5,
+        "left": 3
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Veličina slova: 11 ili 12 pt (preporuka)",
+      "Prored: 1,5 (preporuka)",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2 cm (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za magistarski rad. Izvor navodi samo preporuke, pa se ništa ne boduje. Samo preporuka izvora, bez bodova: veličina slova, prored, margine. Iz općih pravila ustanove: veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [],
+    "advisoryScope": [
+      "veličina slova (izvor navodi kao preporuku)",
+      "prored (izvor navodi kao preporuku)",
+      "margine (izvor navodi kao preporuku)",
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Technische Hochschule Deggendorf: Leitfaden abschlussarbeiten en",
+        "url": "https://www.th-deg.de/Studierende/Antraege-und-Organisatorisches/abschlussarbeiten/leitfaden_abschlussarbeiten_en.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-europa-universitat-viadrina-frankfurt-juristische-seminarski",
+    "unitId": "de-europa-universitat-viadrina-frankfurt-juristische",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial",
+    "profileLabel": "Juristische Fakultät, Europa-Universität Viadrina Frankfurt · seminarski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": false,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za seminarski rad. Boduje se: font, veličina slova, prored. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Juristische Fakultät, Europa-Universität Viadrina Frankfurt: Hinweise zur Anfertigung von Anfaenger Innen Fortgeschrittenen Hausarbeiten Februar 2023 2",
+        "url": "https://www.rewi.europa-uni.de/de/studium/studien-und-pruefungsangelegenheiten/_dokumente-hausarbeiten/Hinweise-zur-Anfertigung-von-AnfaengerInnen_Fortgeschrittenen-Hausarbeiten_Februar-2023_2_.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-hochschule-schmalkalden-fakultat-seminarski",
+    "unitId": "de-hochschule-schmalkalden-fakultat",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial",
+    "profileLabel": "Fakultät Wirtschaftswissenschaften, Hochschule Schmalkalden · seminarski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "size": [
+        11,
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 3,
+        "right": 2.5,
+        "bottom": 3,
+        "left": 2.5
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Veličina slova: 11 ili 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 3, dolje 3, lijevo 2,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za seminarski rad. Boduje se: veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Fakultät Wirtschaftswissenschaften, Hochschule Schmalkalden: Hinweise zur Gestaltung wissenschaftlicher Arbeiten",
+        "url": "https://www.hs-schmalkalden.de/fileadmin/portal/Dokumente/Fakult%C3%A4t_WI/Downloads/Gestaltung_wiss._Arbeiten/Hinweise_zur_Gestaltung_wissenschaftlicher_Arbeiten.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-hochschule-schmalkalden-fakultat-zavrsni",
+    "unitId": "de-hochschule-schmalkalden-fakultat",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Fakultät Wirtschaftswissenschaften, Hochschule Schmalkalden · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "size": [
+        11,
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 3,
+        "right": 2.5,
+        "bottom": 3,
+        "left": 2.5
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Veličina slova: 11 ili 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 3, dolje 3, lijevo 2,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Boduje se: veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Fakultät Wirtschaftswissenschaften, Hochschule Schmalkalden: Hinweise zur Gestaltung wissenschaftlicher Arbeiten",
+        "url": "https://www.hs-schmalkalden.de/fileadmin/portal/Dokumente/Fakult%C3%A4t_WI/Downloads/Gestaltung_wiss._Arbeiten/Hinweise_zur_Gestaltung_wissenschaftlicher_Arbeiten.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-hochschule-schmalkalden-fakultat-diplomski",
+    "unitId": "de-hochschule-schmalkalden-fakultat",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Fakultät Wirtschaftswissenschaften, Hochschule Schmalkalden · magistarski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "size": [
+        11,
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 3,
+        "right": 2.5,
+        "bottom": 3,
+        "left": 2.5
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Veličina slova: 11 ili 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 3, dolje 3, lijevo 2,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za magistarski rad. Boduje se: veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Fakultät Wirtschaftswissenschaften, Hochschule Schmalkalden: Hinweise zur Gestaltung wissenschaftlicher Arbeiten",
+        "url": "https://www.hs-schmalkalden.de/fileadmin/portal/Dokumente/Fakult%C3%A4t_WI/Downloads/Gestaltung_wiss._Arbeiten/Hinweise_zur_Gestaltung_wissenschaftlicher_Arbeiten.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-hochschule-mainz-fachbereich-wirtschaft-seminarski",
+    "unitId": "de-hochschule-mainz-fachbereich-wirtschaft",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial",
+    "profileLabel": "Fachbereich Wirtschaft, Hochschule Mainz · seminarski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Arial"
+      ],
+      "size": [
+        11
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2,
+        "right": 1.5,
+        "bottom": 2,
+        "left": 4.5
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Arial",
+      "Veličina slova: 11 pt",
+      "Prored: 1,5",
+      "Margine: gore 2, dolje 2, lijevo 4,5, desno 1,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za seminarski rad. Boduje se: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Fachbereich Wirtschaft, Hochschule Mainz: Leitfaden wissenschaftlicher Arbeiten Deutsch 25 03 26",
+        "url": "https://www.hs-mainz.de/fileadmin/Wirtschaft/Services/Pruefungsamt/pdf/Downloads/leitfaden/Leitfaden_wissenschaftlicher_Arbeiten_Deutsch_25-03-26.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-hochschule-mainz-fachbereich-wirtschaft-zavrsni",
+    "unitId": "de-hochschule-mainz-fachbereich-wirtschaft",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Fachbereich Wirtschaft, Hochschule Mainz · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Arial"
+      ],
+      "size": [
+        11
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2,
+        "right": 1.5,
+        "bottom": 2,
+        "left": 4.5
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Arial",
+      "Veličina slova: 11 pt",
+      "Prored: 1,5",
+      "Margine: gore 2, dolje 2, lijevo 4,5, desno 1,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Boduje se: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Fachbereich Wirtschaft, Hochschule Mainz: Leitfaden wissenschaftlicher Arbeiten Deutsch 25 03 26",
+        "url": "https://www.hs-mainz.de/fileadmin/Wirtschaft/Services/Pruefungsamt/pdf/Downloads/leitfaden/Leitfaden_wissenschaftlicher_Arbeiten_Deutsch_25-03-26.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-hochschule-mainz-fachbereich-wirtschaft-diplomski",
+    "unitId": "de-hochschule-mainz-fachbereich-wirtschaft",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Fachbereich Wirtschaft, Hochschule Mainz · magistarski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Arial"
+      ],
+      "size": [
+        11
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2,
+        "right": 1.5,
+        "bottom": 2,
+        "left": 4.5
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Arial",
+      "Veličina slova: 11 pt",
+      "Prored: 1,5",
+      "Margine: gore 2, dolje 2, lijevo 4,5, desno 1,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za magistarski rad. Boduje se: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Fachbereich Wirtschaft, Hochschule Mainz: Leitfaden wissenschaftlicher Arbeiten Deutsch 25 03 26",
+        "url": "https://www.hs-mainz.de/fileadmin/Wirtschaft/Services/Pruefungsamt/pdf/Downloads/leitfaden/Leitfaden_wissenschaftlicher_Arbeiten_Deutsch_25-03-26.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-universitat-mannheim-bwl-zavrsni",
+    "unitId": "de-universitat-mannheim-bwl",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Fakultät für Betriebswirtschaftslehre, Universität Mannheim · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Calibri"
+      ],
+      "size": [
+        11
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2,
+        "left": 2.5
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Calibri",
+      "Veličina slova: 11 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2, lijevo 2,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Boduje se: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Fakultät für Betriebswirtschaftslehre, Universität Mannheim: Merkblatt zur Anfertigung der Bachelorarbeit",
+        "url": "https://www.bwl.uni-mannheim.de/media/Lehrstuehle/bwl/Woywode/Merkblatt_zur_Anfertigung_der_Bachelorarbeit.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-theologische-hochschule-friedensau-sve-zavrsni",
+    "unitId": "de-theologische-hochschule-friedensau-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Theologische Hochschule Friedensau · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Boduje se: veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Theologische Hochschule Friedensau: Dekanat und pruefungsamt friedensau",
+        "url": "https://www.thh-friedensau.de/uebersicht-der-studiengaenge/dekanat-und-pruefungsamt-friedensau/"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-theologische-hochschule-friedensau-sve-diplomski",
+    "unitId": "de-theologische-hochschule-friedensau-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Theologische Hochschule Friedensau · magistarski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za magistarski rad. Boduje se: veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Theologische Hochschule Friedensau: Dekanat und pruefungsamt friedensau",
+        "url": "https://www.thh-friedensau.de/uebersicht-der-studiengaenge/dekanat-und-pruefungsamt-friedensau/"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-eberhard-karls-universitat-tubingen-medizin-doktorski",
+    "unitId": "de-eberhard-karls-universitat-tubingen-medizin",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial",
+    "profileLabel": "Medizinische Fakultät, Eberhard Karls Universität Tübingen · doktorski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Arial",
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 3,
+        "right": 3,
+        "bottom": 3,
+        "left": 3
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Arial ili Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 3, dolje 3, lijevo 3, desno 3 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za doktorski rad. Boduje se: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Medizinische Fakultät, Eberhard Karls Universität Tübingen: NEU Merkblatt Betreuung Promotionsverfahren Dr med deutsch 2025",
+        "url": "https://www.medizin.uni-tuebingen.de/files/download/05oEmDbgpJbGBElOBYkrAwqa/NEU_Merkblatt_Betreuung_%20Promotionsverfahren_Dr.med._deutsch_2025.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-hochschule-fur-musik-freiburg-fachbereich-seminarski",
+    "unitId": "de-hochschule-fur-musik-freiburg-fachbereich",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial",
+    "profileLabel": "Fachbereich Musikpädagogik, Hochschule für Musik Freiburg · seminarski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Arial",
+        "Times New Roman",
+        "Cambria"
+      ],
+      "size": [
+        11
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2,
+        "left": 3.5
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Arial ili Times New Roman ili Cambria",
+      "Veličina slova: 11 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2, lijevo 3,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za seminarski rad. Boduje se: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Fachbereich Musikpädagogik, Hochschule für Musik Freiburg: Richtlinien Hausarbeiten überarbeitet",
+        "url": "https://www.mh-freiburg.de/fileadmin/Studium/Lehramt_Musik/Richtlinien_Hausarbeiten_%C3%BCberarbeitet.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-hochschule-fur-angewandte-wissenschaften-kiel-seminarski",
+    "unitId": "de-hochschule-fur-angewandte-wissenschaften-kiel",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial",
+    "profileLabel": "Fachbereich Gesundheit, Hochschule für Angewandte Wissenschaften Kiel · seminarski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Verdana"
+      ],
+      "size": [
+        11
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Verdana",
+      "Veličina slova: 11 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za seminarski rad. Boduje se: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Fachbereich Gesundheit, Hochschule für Angewandte Wissenschaften Kiel: Leitfaden zur gestaltung wissenschaftlicher arbeiten fachbereich gesundheit version 2 0 final 15 09 2026",
+        "url": "https://www.haw-kiel.de/fileadmin/data/pflege/leitfaeden/leitfaden_zur_gestaltung_wissenschaftlicher_arbeiten_fachbereich_gesundheit_version_2.0_final_15.09.2026.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-hochschule-fur-angewandte-wissenschaften-kiel-zavrsni",
+    "unitId": "de-hochschule-fur-angewandte-wissenschaften-kiel",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Fachbereich Gesundheit, Hochschule für Angewandte Wissenschaften Kiel · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Verdana"
+      ],
+      "size": [
+        11
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Verdana",
+      "Veličina slova: 11 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Boduje se: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Fachbereich Gesundheit, Hochschule für Angewandte Wissenschaften Kiel: Leitfaden zur gestaltung wissenschaftlicher arbeiten fachbereich gesundheit version 2 0 final 15 09 2026",
+        "url": "https://www.haw-kiel.de/fileadmin/data/pflege/leitfaeden/leitfaden_zur_gestaltung_wissenschaftlicher_arbeiten_fachbereich_gesundheit_version_2.0_final_15.09.2026.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-universitat-leipzig-theologische-fakultat-seminarski",
+    "unitId": "de-universitat-leipzig-theologische-fakultat",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial",
+    "profileLabel": "Theologische Fakultät, Universität Leipzig · seminarski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2,
+        "right": 4,
+        "bottom": 2,
+        "left": 2
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2, dolje 2, lijevo 2, desno 4 cm (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za seminarski rad. Boduje se: veličina slova, prored. Samo preporuka izvora, bez bodova: margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "veličina slova",
+      "prored"
+    ],
+    "advisoryScope": [
+      "margine (izvor navodi kao preporuku)",
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Theologische Fakultät, Universität Leipzig: Handreichung Richtlinien und Hinweise für Wissenschaftliche Arbeiten PrüA 27 01 2025 01",
+        "url": "https://www.theol.uni-leipzig.de/fileadmin/Fakult%C3%A4t_Theologie/Dokumente/Studienb%C3%BCro/Downloadbereich/Handreichung-Richtlinien_und_Hinweise_f%C3%BCr_Wissenschaftliche_Arbeiten-Pr%C3%BCA_27.01.2025_01.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-evangelische-hochschule-rheinland-westfalen-lippe-sve-zavrsni",
+    "unitId": "de-evangelische-hochschule-rheinland-westfalen-lippe-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Evangelische Hochschule Rheinland-Westfalen-Lippe · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Times New Roman",
+        "Arial"
+      ],
+      "size": [
+        12,
+        11
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 3,
+        "right": 3,
+        "bottom": 3,
+        "left": 3
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman ili Arial",
+      "Veličina slova: 12 ili 11 pt",
+      "Prored: 1,5",
+      "Margine: gore 3, dolje 3, lijevo 3, desno 3 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Boduje se: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Evangelische Hochschule Rheinland-Westfalen-Lippe: Wissenschaftliches arbeiten html",
+        "url": "https://www.evh-bochum.de/wissenschaftliches-arbeiten.html?_hash=N_a_r6yCbOpkUY-0VyqMf1hFEw2lq--m_Zs0iNpa66s&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A2238%3B%7D&d=attachment&f=Handreichung_zur+Anfertigung_wissenschaftlicher_Arbeiten.pdf&p=Dateiablage%2Fstudieren%2Fstudienorganisation%2Fstud_service_pruefamt%2FHandreichung_zur+Anfertigung_wissenschaftlicher_Arbeiten.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-evangelische-hochschule-rheinland-westfalen-lippe-sve-diplomski",
+    "unitId": "de-evangelische-hochschule-rheinland-westfalen-lippe-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Evangelische Hochschule Rheinland-Westfalen-Lippe · magistarski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Times New Roman",
+        "Arial"
+      ],
+      "size": [
+        12,
+        11
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 3,
+        "right": 3,
+        "bottom": 3,
+        "left": 3
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman ili Arial",
+      "Veličina slova: 12 ili 11 pt",
+      "Prored: 1,5",
+      "Margine: gore 3, dolje 3, lijevo 3, desno 3 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za magistarski rad. Boduje se: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Evangelische Hochschule Rheinland-Westfalen-Lippe: Wissenschaftliches arbeiten html",
+        "url": "https://www.evh-bochum.de/wissenschaftliches-arbeiten.html?_hash=N_a_r6yCbOpkUY-0VyqMf1hFEw2lq--m_Zs0iNpa66s&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A2238%3B%7D&d=attachment&f=Handreichung_zur+Anfertigung_wissenschaftlicher_Arbeiten.pdf&p=Dateiablage%2Fstudieren%2Fstudienorganisation%2Fstud_service_pruefamt%2FHandreichung_zur+Anfertigung_wissenschaftlicher_Arbeiten.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-universitat-rostock-wsf-seminarski",
+    "unitId": "de-universitat-rostock-wsf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial",
+    "profileLabel": "Wirtschafts- und Sozialwissenschaftliche Fakultät, Universität Rostock · seminarski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Arial",
+        "Times New Roman"
+      ],
+      "size": [
+        11,
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2,
+        "left": 2.5
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Arial ili Times New Roman (preporuka)",
+      "Veličina slova: 11 ili 12 pt (preporuka)",
+      "Prored: 1,5 (preporuka)",
+      "Margine: gore 2,5, dolje 2, lijevo 2,5, desno 2,5 cm (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za seminarski rad. Izvor navodi samo preporuke, pa se ništa ne boduje. Samo preporuka izvora, bez bodova: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [],
+    "advisoryScope": [
+      "font (izvor navodi kao preporuku)",
+      "veličina slova (izvor navodi kao preporuku)",
+      "prored (izvor navodi kao preporuku)",
+      "margine (izvor navodi kao preporuku)",
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Wirtschafts- und Sozialwissenschaftliche Fakultät, Universität Rostock: Reader Wissenschaftliches Arbeiten",
+        "url": "https://www.starthilfe.uni-rostock.de/storages/uni-rostock/Alle_WSF/Starthilfe/Reader/Reader_-_Wissenschaftliches_Arbeiten.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-universitat-rostock-wsf-zavrsni",
+    "unitId": "de-universitat-rostock-wsf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Wirtschafts- und Sozialwissenschaftliche Fakultät, Universität Rostock · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Arial",
+        "Times New Roman"
+      ],
+      "size": [
+        11,
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2,
+        "left": 2.5
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Arial ili Times New Roman (preporuka)",
+      "Veličina slova: 11 ili 12 pt (preporuka)",
+      "Prored: 1,5 (preporuka)",
+      "Margine: gore 2,5, dolje 2, lijevo 2,5, desno 2,5 cm (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Izvor navodi samo preporuke, pa se ništa ne boduje. Samo preporuka izvora, bez bodova: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [],
+    "advisoryScope": [
+      "font (izvor navodi kao preporuku)",
+      "veličina slova (izvor navodi kao preporuku)",
+      "prored (izvor navodi kao preporuku)",
+      "margine (izvor navodi kao preporuku)",
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Wirtschafts- und Sozialwissenschaftliche Fakultät, Universität Rostock: Reader Wissenschaftliches Arbeiten",
+        "url": "https://www.starthilfe.uni-rostock.de/storages/uni-rostock/Alle_WSF/Starthilfe/Reader/Reader_-_Wissenschaftliches_Arbeiten.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-universitat-rostock-wsf-diplomski",
+    "unitId": "de-universitat-rostock-wsf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Wirtschafts- und Sozialwissenschaftliche Fakultät, Universität Rostock · magistarski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Arial",
+        "Times New Roman"
+      ],
+      "size": [
+        11,
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2,
+        "left": 2.5
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Arial ili Times New Roman (preporuka)",
+      "Veličina slova: 11 ili 12 pt (preporuka)",
+      "Prored: 1,5 (preporuka)",
+      "Margine: gore 2,5, dolje 2, lijevo 2,5, desno 2,5 cm (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za magistarski rad. Izvor navodi samo preporuke, pa se ništa ne boduje. Samo preporuka izvora, bez bodova: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [],
+    "advisoryScope": [
+      "font (izvor navodi kao preporuku)",
+      "veličina slova (izvor navodi kao preporuku)",
+      "prored (izvor navodi kao preporuku)",
+      "margine (izvor navodi kao preporuku)",
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Wirtschafts- und Sozialwissenschaftliche Fakultät, Universität Rostock: Reader Wissenschaftliches Arbeiten",
+        "url": "https://www.starthilfe.uni-rostock.de/storages/uni-rostock/Alle_WSF/Starthilfe/Reader/Reader_-_Wissenschaftliches_Arbeiten.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-hochschule-fur-wirtschaft-und-gesellschaft-ludwi-7dba29-seminarski",
+    "unitId": "de-hochschule-fur-wirtschaft-und-gesellschaft-ludwi-7dba29",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial",
+    "profileLabel": "Fachbereich III Dienstleistungen & Consulting, Hochschule für Wirtschaft und Gesellschaft Ludwigshafen · seminarski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "size": [
+        11,
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 3,
+        "bottom": 2.5,
+        "left": 3
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Veličina slova: 11 ili 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 3 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za seminarski rad. Boduje se: veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Fachbereich III Dienstleistungen & Consulting, Hochschule für Wirtschaft und Gesellschaft Ludwigshafen: Hinweise wissenschaftliches Arbeiten FB3",
+        "url": "https://www.hwg-lu.de/fileadmin/Archiv/fachbereiche/fachbereich-3/Fuer_Studierende/Allgemeine_Dokumente/Hinweise_wissenschaftliches_Arbeiten_FB3_012021.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-hochschule-fur-wirtschaft-und-gesellschaft-ludwi-7dba29-zavrsni",
+    "unitId": "de-hochschule-fur-wirtschaft-und-gesellschaft-ludwi-7dba29",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Fachbereich III Dienstleistungen & Consulting, Hochschule für Wirtschaft und Gesellschaft Ludwigshafen · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "size": [
+        11,
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 3,
+        "bottom": 2.5,
+        "left": 3
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Veličina slova: 11 ili 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 3 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Boduje se: veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Fachbereich III Dienstleistungen & Consulting, Hochschule für Wirtschaft und Gesellschaft Ludwigshafen: Hinweise wissenschaftliches Arbeiten FB3",
+        "url": "https://www.hwg-lu.de/fileadmin/Archiv/fachbereiche/fachbereich-3/Fuer_Studierende/Allgemeine_Dokumente/Hinweise_wissenschaftliches_Arbeiten_FB3_012021.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-hochschule-fur-wirtschaft-und-gesellschaft-ludwi-7dba29-diplomski",
+    "unitId": "de-hochschule-fur-wirtschaft-und-gesellschaft-ludwi-7dba29",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Fachbereich III Dienstleistungen & Consulting, Hochschule für Wirtschaft und Gesellschaft Ludwigshafen · magistarski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "size": [
+        11,
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 3,
+        "bottom": 2.5,
+        "left": 3
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Veličina slova: 11 ili 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 3 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za magistarski rad. Boduje se: veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Fachbereich III Dienstleistungen & Consulting, Hochschule für Wirtschaft und Gesellschaft Ludwigshafen: Hinweise wissenschaftliches Arbeiten FB3",
+        "url": "https://www.hwg-lu.de/fileadmin/Archiv/fachbereiche/fachbereich-3/Fuer_Studierende/Allgemeine_Dokumente/Hinweise_wissenschaftliches_Arbeiten_FB3_012021.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-hochschule-harz-fachbereich-verwaltungswissenschaften-zavrsni",
+    "unitId": "de-hochschule-harz-fachbereich-verwaltungswissenschaften",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Fachbereich Verwaltungswissenschaften, Hochschule Harz · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": false,
+      "checkMargins": false,
+      "font": [
+        "Arial"
+      ],
+      "size": [
+        11
+      ],
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Arial",
+      "Veličina slova: 11 pt"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Boduje se: font, veličina slova. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Fachbereich Verwaltungswissenschaften, Hochschule Harz: Vorlage Gestaltung Bachelorarbeit",
+        "url": "https://www.hs-harz.de/user-mounts/127_m2363/Vorlage_Gestaltung-Bachelorarbeit.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-westsachsische-hochschule-zwickau-fakultat-diplomski",
+    "unitId": "de-westsachsische-hochschule-zwickau-fakultat",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Fakultät Kraftfahrzeugtechnik, Westsächsische Hochschule Zwickau · magistarski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": false,
+      "size": [
+        12,
+        11
+      ],
+      "spacing": 1.5,
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Veličina slova: 12 ili 11 pt (preporuka)",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za magistarski rad. Boduje se: prored. Samo preporuka izvora, bez bodova: veličina slova. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "prored"
+    ],
+    "advisoryScope": [
+      "veličina slova (izvor navodi kao preporuku)",
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Fakultät Kraftfahrzeugtechnik, Westsächsische Hochschule Zwickau: Vorlage Abschlussarbeit",
+        "url": "https://www.whz.de/fileadmin/fakultaeten/kft/docs/studium/hinweise_diplomarbeiten/Vorlage_Abschlussarbeit.docx"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-westsachsische-hochschule-zwickau-fakultat-automobil-seminarski",
+    "unitId": "de-westsachsische-hochschule-zwickau-fakultat-automobil",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial",
+    "profileLabel": "Fakultät Automobil- und Maschinenbau, Westsächsische Hochschule Zwickau · seminarski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": false,
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Veličina slova: 12 pt (preporuka)",
+      "Prored: 1,5 (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za seminarski rad. Izvor navodi samo preporuke, pa se ništa ne boduje. Samo preporuka izvora, bez bodova: veličina slova, prored. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [],
+    "advisoryScope": [
+      "veličina slova (izvor navodi kao preporuku)",
+      "prored (izvor navodi kao preporuku)",
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Fakultät Automobil- und Maschinenbau, Westsächsische Hochschule Zwickau: 4 Leitfaden Wissenschaftliches Arbeiten neu",
+        "url": "https://www.whz.de/fileadmin/fakultaeten/amb/docs/studium/Studienorganisation/Abschlussarbeit/4_Leitfaden_Wissenschaftliches_Arbeiten_neu.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-westsachsische-hochschule-zwickau-fakultat-automobil-zavrsni",
+    "unitId": "de-westsachsische-hochschule-zwickau-fakultat-automobil",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Fakultät Automobil- und Maschinenbau, Westsächsische Hochschule Zwickau · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": false,
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Veličina slova: 12 pt (preporuka)",
+      "Prored: 1,5 (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Izvor navodi samo preporuke, pa se ništa ne boduje. Samo preporuka izvora, bez bodova: veličina slova, prored. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [],
+    "advisoryScope": [
+      "veličina slova (izvor navodi kao preporuku)",
+      "prored (izvor navodi kao preporuku)",
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Fakultät Automobil- und Maschinenbau, Westsächsische Hochschule Zwickau: 4 Leitfaden Wissenschaftliches Arbeiten neu",
+        "url": "https://www.whz.de/fileadmin/fakultaeten/amb/docs/studium/Studienorganisation/Abschlussarbeit/4_Leitfaden_Wissenschaftliches_Arbeiten_neu.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-westsachsische-hochschule-zwickau-fakultat-automobil-diplomski",
+    "unitId": "de-westsachsische-hochschule-zwickau-fakultat-automobil",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Fakultät Automobil- und Maschinenbau, Westsächsische Hochschule Zwickau · magistarski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": false,
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Veličina slova: 12 pt (preporuka)",
+      "Prored: 1,5 (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za magistarski rad. Izvor navodi samo preporuke, pa se ništa ne boduje. Samo preporuka izvora, bez bodova: veličina slova, prored. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [],
+    "advisoryScope": [
+      "veličina slova (izvor navodi kao preporuku)",
+      "prored (izvor navodi kao preporuku)",
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Fakultät Automobil- und Maschinenbau, Westsächsische Hochschule Zwickau: 4 Leitfaden Wissenschaftliches Arbeiten neu",
+        "url": "https://www.whz.de/fileadmin/fakultaeten/amb/docs/studium/Studienorganisation/Abschlussarbeit/4_Leitfaden_Wissenschaftliches_Arbeiten_neu.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-technische-hochschule-mannheim-et-zavrsni",
+    "unitId": "de-technische-hochschule-mannheim-et",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Fakultät für Elektrotechnik, Technische Hochschule Mannheim · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": false,
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Veličina slova: 12 pt (preporuka)",
+      "Prored: 1,5 (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Izvor navodi samo preporuke, pa se ništa ne boduje. Samo preporuka izvora, bez bodova: veličina slova, prored. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [],
+    "advisoryScope": [
+      "veličina slova (izvor navodi kao preporuku)",
+      "prored (izvor navodi kao preporuku)",
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Fakultät für Elektrotechnik, Technische Hochschule Mannheim: Studien und abschlussarbeiten html",
+        "url": "https://www.et.hs-mannheim.de/set/studien-und-abschlussarbeiten.html"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-technische-hochschule-mannheim-et-diplomski",
+    "unitId": "de-technische-hochschule-mannheim-et",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Fakultät für Elektrotechnik, Technische Hochschule Mannheim · magistarski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": false,
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Veličina slova: 12 pt (preporuka)",
+      "Prored: 1,5 (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za magistarski rad. Izvor navodi samo preporuke, pa se ništa ne boduje. Samo preporuka izvora, bez bodova: veličina slova, prored. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [],
+    "advisoryScope": [
+      "veličina slova (izvor navodi kao preporuku)",
+      "prored (izvor navodi kao preporuku)",
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Fakultät für Elektrotechnik, Technische Hochschule Mannheim: Studien und abschlussarbeiten html",
+        "url": "https://www.et.hs-mannheim.de/set/studien-und-abschlussarbeiten.html"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-technische-hochschule-brandenburg-informatik-zavrsni",
+    "unitId": "de-technische-hochschule-brandenburg-informatik",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Fachbereich Informatik und Medien, Technische Hochschule Brandenburg · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": true,
+      "checkSpacing": false,
+      "checkMargins": false,
+      "size": [
+        11,
+        12,
+        13
+      ],
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Veličina slova: 11 ili 12 ili 13 pt (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Izvor navodi samo preporuke, pa se ništa ne boduje. Samo preporuka izvora, bez bodova: veličina slova. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [],
+    "advisoryScope": [
+      "veličina slova (izvor navodi kao preporuku)",
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Fachbereich Informatik und Medien, Technische Hochschule Brandenburg: THB Leitfaden Abschlussarbeiten fuer Studierende 2026",
+        "url": "https://informatik.th-brandenburg.de/fileadmin/user_upload/fb-informatik/dokumente/Vorlage_Poster_Abschlussarbeit/THB-Leitfaden_Abschlussarbeiten_fuer_Studierende_2026.docx"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-technische-hochschule-brandenburg-informatik-diplomski",
+    "unitId": "de-technische-hochschule-brandenburg-informatik",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Fachbereich Informatik und Medien, Technische Hochschule Brandenburg · magistarski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": true,
+      "checkSpacing": false,
+      "checkMargins": false,
+      "size": [
+        11,
+        12,
+        13
+      ],
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Veličina slova: 11 ili 12 ili 13 pt (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za magistarski rad. Izvor navodi samo preporuke, pa se ništa ne boduje. Samo preporuka izvora, bez bodova: veličina slova. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [],
+    "advisoryScope": [
+      "veličina slova (izvor navodi kao preporuku)",
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Fachbereich Informatik und Medien, Technische Hochschule Brandenburg: THB Leitfaden Abschlussarbeiten fuer Studierende 2026",
+        "url": "https://informatik.th-brandenburg.de/fileadmin/user_upload/fb-informatik/dokumente/Vorlage_Poster_Abschlussarbeit/THB-Leitfaden_Abschlussarbeiten_fuer_Studierende_2026.docx"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-universitat-stuttgart-sve-doktorski",
+    "unitId": "de-universitat-stuttgart-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial",
+    "profileLabel": "Universität Stuttgart · doktorski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "size": [
+        12,
+        13,
+        14
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2,
+        "right": 2,
+        "bottom": 2,
+        "left": 2
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Veličina slova: 12 ili 13 ili 14 pt",
+      "Prored: 1,5",
+      "Margine: gore 2, dolje 2, lijevo 2, desno 2 cm (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za doktorski rad. Boduje se: veličina slova, prored. Samo preporuka izvora, bez bodova: margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "veličina slova",
+      "prored"
+    ],
+    "advisoryScope": [
+      "margine (izvor navodi kao preporuku)",
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Universität Stuttgart: Promotionsordnung 22 02 2016 mit Merkblatt",
+        "url": "https://www.f04.uni-stuttgart.de/documents/Promotionsordnung_-22.02.2016_mit-Merkblatt.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-universitat-stuttgart-gsame-doktorski",
+    "unitId": "de-universitat-stuttgart-gsame",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial",
+    "profileLabel": "Graduate School of Exellence advanced Manufacturing Engineering (GSaME), Universität Stuttgart · doktorski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "size": [
+        12,
+        13,
+        14
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2,
+        "right": 2,
+        "bottom": 2,
+        "left": 2
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Veličina slova: 12 ili 13 ili 14 pt",
+      "Prored: 1,5",
+      "Margine: gore 2, dolje 2, lijevo 2, desno 2 cm (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za doktorski rad. Boduje se: veličina slova, prored. Samo preporuka izvora, bez bodova: margine. Iz općih pravila ustanove: veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "veličina slova",
+      "prored"
+    ],
+    "advisoryScope": [
+      "margine (izvor navodi kao preporuku)",
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Universität Stuttgart: Promotionsordnung 22 02 2016 mit Merkblatt",
+        "url": "https://www.f04.uni-stuttgart.de/documents/Promotionsordnung_-22.02.2016_mit-Merkblatt.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-universitat-stuttgart-informatik-doktorski",
+    "unitId": "de-universitat-stuttgart-informatik",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial",
+    "profileLabel": "Fachbereich Informatik, Universität Stuttgart · doktorski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "size": [
+        12,
+        13,
+        14
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2,
+        "right": 2,
+        "bottom": 2,
+        "left": 2
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Veličina slova: 12 ili 13 ili 14 pt",
+      "Prored: 1,5",
+      "Margine: gore 2, dolje 2, lijevo 2, desno 2 cm (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za doktorski rad. Boduje se: veličina slova, prored. Samo preporuka izvora, bez bodova: margine. Iz općih pravila ustanove: veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "veličina slova",
+      "prored"
+    ],
+    "advisoryScope": [
+      "margine (izvor navodi kao preporuku)",
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Universität Stuttgart: Promotionsordnung 22 02 2016 mit Merkblatt",
+        "url": "https://www.f04.uni-stuttgart.de/documents/Promotionsordnung_-22.02.2016_mit-Merkblatt.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-universitat-stuttgart-fakultat-6-luft-und-doktorski",
+    "unitId": "de-universitat-stuttgart-fakultat-6-luft-und",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial",
+    "profileLabel": "Fakultät 6 Luft- und Raumfahrttechnik und Geodäsie, Universität Stuttgart · doktorski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "size": [
+        11
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2,
+        "right": 2,
+        "bottom": 2,
+        "left": 2
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Veličina slova: 11 pt",
+      "Prored: 1,5",
+      "Margine: gore 2, dolje 2, lijevo 2, desno 2 cm (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za doktorski rad. Boduje se: veličina slova, prored. Samo preporuka izvora, bez bodova: margine. Iz općih pravila ustanove: margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "veličina slova",
+      "prored"
+    ],
+    "advisoryScope": [
+      "margine (izvor navodi kao preporuku)",
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Fakultät 6 Luft- und Raumfahrttechnik und Geodäsie, Universität Stuttgart: Handreichung zur Promotion Fakultaet 6 final",
+        "url": "https://www.f06.uni-stuttgart.de/files/phd/Handreichung-zur-Promotion-Fakultaet-6_final.pdf"
+      },
+      {
+        "title": "Universität Stuttgart: Promotionsordnung 22 02 2016 mit Merkblatt",
+        "url": "https://www.f04.uni-stuttgart.de/documents/Promotionsordnung_-22.02.2016_mit-Merkblatt.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-universitat-stuttgart-fakultat-2-bau-und-zavrsni",
+    "unitId": "de-universitat-stuttgart-fakultat-2-bau-und",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Fakultät 2: Bau- und Umweltingenieurwissenschaften, Universität Stuttgart · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": true,
+      "checkSpacing": false,
+      "checkMargins": true,
+      "size": [
+        11,
+        12
+      ],
+      "margins": {
+        "top": 2,
+        "right": 2,
+        "bottom": 2,
+        "left": 2
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Veličina slova: 11 ili 12 pt (preporuka)",
+      "Margine: gore 2, dolje 2, lijevo 2, desno 2 cm (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Izvor navodi samo preporuke, pa se ništa ne boduje. Samo preporuka izvora, bez bodova: veličina slova, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [],
+    "advisoryScope": [
+      "veličina slova (izvor navodi kao preporuku)",
+      "margine (izvor navodi kao preporuku)",
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Fakultät 2: Bau- und Umweltingenieurwissenschaften, Universität Stuttgart: Leitfaden Abschlussarbeit Fak 02",
+        "url": "https://www.uni-stuttgart.de/studium/studienangebot_assets/bauingenieurwesen/pdf/Leitfaden_Abschlussarbeit_Fak_02.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-universitat-stuttgart-fakultat-2-bau-und-diplomski",
+    "unitId": "de-universitat-stuttgart-fakultat-2-bau-und",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Fakultät 2: Bau- und Umweltingenieurwissenschaften, Universität Stuttgart · magistarski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": true,
+      "checkSpacing": false,
+      "checkMargins": true,
+      "size": [
+        11,
+        12
+      ],
+      "margins": {
+        "top": 2,
+        "right": 2,
+        "bottom": 2,
+        "left": 2
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Veličina slova: 11 ili 12 pt (preporuka)",
+      "Margine: gore 2, dolje 2, lijevo 2, desno 2 cm (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za magistarski rad. Izvor navodi samo preporuke, pa se ništa ne boduje. Samo preporuka izvora, bez bodova: veličina slova, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [],
+    "advisoryScope": [
+      "veličina slova (izvor navodi kao preporuku)",
+      "margine (izvor navodi kao preporuku)",
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Fakultät 2: Bau- und Umweltingenieurwissenschaften, Universität Stuttgart: Leitfaden Abschlussarbeit Fak 02",
+        "url": "https://www.uni-stuttgart.de/studium/studienangebot_assets/bauingenieurwesen/pdf/Leitfaden_Abschlussarbeit_Fak_02.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-universitat-stuttgart-fakultat-2-bau-und-doktorski",
+    "unitId": "de-universitat-stuttgart-fakultat-2-bau-und",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial",
+    "profileLabel": "Fakultät 2: Bau- und Umweltingenieurwissenschaften, Universität Stuttgart · doktorski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "size": [
+        12,
+        13,
+        14
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2,
+        "right": 2,
+        "bottom": 2,
+        "left": 2
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Veličina slova: 12 ili 13 ili 14 pt",
+      "Prored: 1,5",
+      "Margine: gore 2, dolje 2, lijevo 2, desno 2 cm (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za doktorski rad. Boduje se: veličina slova, prored. Samo preporuka izvora, bez bodova: margine. Iz općih pravila ustanove: veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "veličina slova",
+      "prored"
+    ],
+    "advisoryScope": [
+      "margine (izvor navodi kao preporuku)",
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Universität Stuttgart: Promotionsordnung 22 02 2016 mit Merkblatt",
+        "url": "https://www.f04.uni-stuttgart.de/documents/Promotionsordnung_-22.02.2016_mit-Merkblatt.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-hochschule-fur-judische-studien-sve-seminarski",
+    "unitId": "de-hochschule-fur-judische-studien-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial",
+    "profileLabel": "Hochschule für Jüdische Studien · seminarski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2,
+        "left": 2.5
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2, lijevo 2,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za seminarski rad. Boduje se: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Hochschule für Jüdische Studien: Information zu Schriftlichen Hausarbeiten",
+        "url": "https://www.hfjs.eu/fileadmin/user_upload/Zentrale_Einrichtungen/Pr%C3%BCfungsamt/Kursteilnahme__Fehlzeiten__Schriftliche_Hausarbeiten/Information_zu_Schriftlichen_Hausarbeiten.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-hochschule-fur-angewandte-wissenschaften-landshut-zavrsni",
+    "unitId": "de-hochschule-fur-angewandte-wissenschaften-landshut",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Fakultät Betriebswirtschaft, Hochschule für angewandte Wissenschaften Landshut · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2,
+        "right": 1.5,
+        "bottom": 1.5,
+        "left": 3
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2, dolje 1,5, lijevo 3, desno 1,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Boduje se: veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Fakultät Betriebswirtschaft, Hochschule für angewandte Wissenschaften Landshut: Leitfaden Bachelorarbeit Stand 25 06 2024",
+        "url": "https://www.haw-landshut.de/static/Fakultaet_BW/1_Studium/4_Laufender_Studienbetrieb/6_Abschlussarbeiten/Leitfaden_Bachelorarbeit_Stand_25.06.2024.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-katholische-hochschule-mainz-fachbereich-praktische-seminarski",
+    "unitId": "de-katholische-hochschule-mainz-fachbereich-praktische",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial",
+    "profileLabel": "Fachbereich Praktische Theologie, Katholische Hochschule Mainz · seminarski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": false,
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Veličina slova: 12 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za seminarski rad. Boduje se: veličina slova, prored. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "veličina slova",
+      "prored"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Fachbereich Praktische Theologie, Katholische Hochschule Mainz: Richtlinien zu Haus und Seminararbeiten und zur Bachelorarbeit im Fachbereich Praktische Theologie",
+        "url": "https://www.kh-mz.de/fileadmin/Daten/Downloads/Wissenschaftliches_Arbeiten/Richtlinien_zu_Haus-_und_Seminararbeiten_und_zur_Bachelorarbeit_im_Fachbereich_Praktische_Theologie.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-katholische-hochschule-mainz-fachbereich-praktische-zavrsni",
+    "unitId": "de-katholische-hochschule-mainz-fachbereich-praktische",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Fachbereich Praktische Theologie, Katholische Hochschule Mainz · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": false,
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Veličina slova: 12 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Boduje se: veličina slova, prored. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "veličina slova",
+      "prored"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Fachbereich Praktische Theologie, Katholische Hochschule Mainz: Richtlinien zu Haus und Seminararbeiten und zur Bachelorarbeit im Fachbereich Praktische Theologie",
+        "url": "https://www.kh-mz.de/fileadmin/Daten/Downloads/Wissenschaftliches_Arbeiten/Richtlinien_zu_Haus-_und_Seminararbeiten_und_zur_Bachelorarbeit_im_Fachbereich_Praktische_Theologie.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "de-friedrich-schiller-universitat-jena-physikalisch-doktorski",
+    "unitId": "de-friedrich-schiller-universitat-jena-physikalisch",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial",
+    "profileLabel": "Physikalisch-Astronomische Fakultät, Friedrich-Schiller-Universität Jena · doktorski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": true,
+      "checkSpacing": false,
+      "checkMargins": true,
+      "size": [
+        11,
+        12
+      ],
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Veličina slova: 11 ili 12 pt",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za doktorski rad. Boduje se: veličina slova. Samo preporuka izvora, bez bodova: margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "veličina slova"
+    ],
+    "advisoryScope": [
+      "margine (izvor navodi kao preporuku)",
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Physikalisch-Astronomische Fakultät, Friedrich-Schiller-Universität Jena: Merkblatt zur dissertation neu",
+        "url": "https://www.physik.uni-jena.de/pafmedia/215468/merkblatt-zur-dissertation-neu.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "at-padagogische-hochschule-tirol-sve-zavrsni",
+    "unitId": "at-padagogische-hochschule-tirol-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Pädagogische Hochschule Tirol · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Arial"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 3,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3.5
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Arial",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 3, dolje 2,5, lijevo 3,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Boduje se: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Pädagogische Hochschule Tirol: Abschlussarbeit Vorlage",
+        "url": "https://cms.ph-tirol.ac.at/documents/Abschlussarbeit_Vorlage.docx"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "at-padagogische-hochschule-tirol-sve-diplomski",
+    "unitId": "at-padagogische-hochschule-tirol-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Pädagogische Hochschule Tirol · magistarski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Arial"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 3,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3.5
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Arial",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 3, dolje 2,5, lijevo 3,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za magistarski rad. Boduje se: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Pädagogische Hochschule Tirol: Abschlussarbeit Vorlage",
+        "url": "https://cms.ph-tirol.ac.at/documents/Abschlussarbeit_Vorlage.docx"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "at-bertha-von-suttner-privatuniversitat-st-polten-gmbh-sve-zavrsni",
+    "unitId": "at-bertha-von-suttner-privatuniversitat-st-polten-gmbh-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Bertha von Suttner Privatuniversität St. Pölten GmbH · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Arial",
+        "Times New Roman"
+      ],
+      "size": [
+        11,
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Arial ili Times New Roman",
+      "Veličina slova: 11 ili 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Boduje se: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Bertha von Suttner Privatuniversität St. Pölten GmbH: BSU Richtlinien Abschlussarbeiten",
+        "url": "https://suttneruni.at/sites/default/files/2021-02/BSU%20Richtlinien%20Abschlussarbeiten_20210208.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "at-bertha-von-suttner-privatuniversitat-st-polten-gmbh-sve-diplomski",
+    "unitId": "at-bertha-von-suttner-privatuniversitat-st-polten-gmbh-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Bertha von Suttner Privatuniversität St. Pölten GmbH · magistarski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Arial",
+        "Times New Roman"
+      ],
+      "size": [
+        11,
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Arial ili Times New Roman",
+      "Veličina slova: 11 ili 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za magistarski rad. Boduje se: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Bertha von Suttner Privatuniversität St. Pölten GmbH: BSU Richtlinien Abschlussarbeiten",
+        "url": "https://suttneruni.at/sites/default/files/2021-02/BSU%20Richtlinien%20Abschlussarbeiten_20210208.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "at-private-padagogische-hochschule-der-diozese-linz-sve-seminarski",
+    "unitId": "at-private-padagogische-hochschule-der-diozese-linz-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial",
+    "profileLabel": "Private Pädagogische Hochschule der Diözese Linz · seminarski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2,
+        "right": 2,
+        "bottom": 2,
+        "left": 2
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2, dolje 2, lijevo 2, desno 2 cm (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za seminarski rad. Boduje se: veličina slova, prored. Samo preporuka izvora, bez bodova: margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "veličina slova",
+      "prored"
+    ],
+    "advisoryScope": [
+      "margine (izvor navodi kao preporuku)",
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Private Pädagogische Hochschule der Diözese Linz: Index php",
+        "url": "https://www.phdl.at/index.php?eID=dumpFile&t=f&f=5884&token=c6615ae0120d689942b52f2c0f42382c83c6cbd8"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "at-private-padagogische-hochschule-der-diozese-linz-sve-zavrsni",
+    "unitId": "at-private-padagogische-hochschule-der-diozese-linz-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Private Pädagogische Hochschule der Diözese Linz · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Times New Roman",
+        "Arial"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 3,
+        "right": 3.5,
+        "bottom": 3,
+        "left": 4
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman ili Arial",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 3, dolje 3, lijevo 4, desno 3,5 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Boduje se: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "margine"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Private Pädagogische Hochschule der Diözese Linz: Index php",
+        "url": "https://www.phdl.at/index.php?eID=dumpFile&t=f&f=852&token=476e4c609fc2a1c0ab9be3ca7e01b0e4d265eca9"
+      },
+      {
+        "title": "Private Pädagogische Hochschule der Diözese Linz: Index php",
+        "url": "https://www.phdl.at/index.php?eID=dumpFile&t=f&f=5883&token=0e6b177c4e7464b4f63c9e8f001d378274d213f5"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "at-medizinische-universitat-innsbruck-sve-diplomski",
+    "unitId": "at-medizinische-universitat-innsbruck-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Medizinische Universität Innsbruck · magistarski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": false,
+      "size": [
+        11
+      ],
+      "spacing": 1.5,
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Veličina slova: 11 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za magistarski rad. Boduje se: veličina slova, prored. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "veličina slova",
+      "prored"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Medizinische Universität Innsbruck: Richtlinie zur erstellung einer diplomarbeit und masterarbeit 19 12 2018",
+        "url": "https://www.i-med.ac.at/studium/formulare/phd/richtlinie-zur-erstellung-einer-diplomarbeit-und-masterarbeit_19-12-2018.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "at-medizinische-universitat-innsbruck-sve-doktorski",
+    "unitId": "at-medizinische-universitat-innsbruck-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial",
+    "profileLabel": "Medizinische Universität Innsbruck · doktorski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": false,
+      "size": [
+        11
+      ],
+      "spacing": 1.5,
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Veličina slova: 11 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za doktorski rad. Boduje se: veličina slova, prored. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "veličina slova",
+      "prored"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Medizinische Universität Innsbruck: Richtlinie zur erstellung einer diplomarbeit und masterarbeit 19 12 2018",
+        "url": "https://www.i-med.ac.at/studium/formulare/phd/richtlinie-zur-erstellung-einer-diplomarbeit-und-masterarbeit_19-12-2018.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "at-medizinische-universitat-innsbruck-skalpell-diplomski",
+    "unitId": "at-medizinische-universitat-innsbruck-skalpell",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Österreichische Hochschüler:innenschaft an der Med. Univ. & Studienvertretung Human- und Zahnmedizin, PhD, Medizinische Universität Innsbruck · magistarski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": false,
+      "size": [
+        11
+      ],
+      "spacing": 1.5,
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Veličina slova: 11 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za magistarski rad. Boduje se: veličina slova, prored. Iz općih pravila ustanove: veličina slova, prored. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "veličina slova",
+      "prored"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Medizinische Universität Innsbruck: Richtlinie zur erstellung einer diplomarbeit und masterarbeit 19 12 2018",
+        "url": "https://www.i-med.ac.at/studium/formulare/phd/richtlinie-zur-erstellung-einer-diplomarbeit-und-masterarbeit_19-12-2018.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "at-medizinische-universitat-innsbruck-skalpell-doktorski",
+    "unitId": "at-medizinische-universitat-innsbruck-skalpell",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial",
+    "profileLabel": "Österreichische Hochschüler:innenschaft an der Med. Univ. & Studienvertretung Human- und Zahnmedizin, PhD, Medizinische Universität Innsbruck · doktorski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": false,
+      "size": [
+        11
+      ],
+      "spacing": 1.5,
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Veličina slova: 11 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za doktorski rad. Boduje se: veličina slova, prored. Iz općih pravila ustanove: veličina slova, prored. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "veličina slova",
+      "prored"
+    ],
+    "advisoryScope": [
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Medizinische Universität Innsbruck: Richtlinie zur erstellung einer diplomarbeit und masterarbeit 19 12 2018",
+        "url": "https://www.i-med.ac.at/studium/formulare/phd/richtlinie-zur-erstellung-einer-diplomarbeit-und-masterarbeit_19-12-2018.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "at-paris-lodron-universitat-salzburg-sve-zavrsni",
+    "unitId": "at-paris-lodron-universitat-salzburg-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Paris-Lodron-Universität Salzburg · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Aptos",
+        "Times New Roman",
+        "Calibri",
+        "Arial"
+      ],
+      "size": [
+        11,
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2,
+        "left": 2.5
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Aptos ili Times New Roman ili Calibri ili Arial (preporuka)",
+      "Veličina slova: 11 ili 12 pt (preporuka)",
+      "Prored: 1,5 (preporuka)",
+      "Margine: gore 2,5, dolje 2, lijevo 2,5, desno 2,5 cm (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Izvor navodi samo preporuke, pa se ništa ne boduje. Samo preporuka izvora, bez bodova: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [],
+    "advisoryScope": [
+      "font (izvor navodi kao preporuku)",
+      "veličina slova (izvor navodi kao preporuku)",
+      "prored (izvor navodi kao preporuku)",
+      "margine (izvor navodi kao preporuku)",
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Paris-Lodron-Universität Salzburg: Leitfaden Druck von Abschlussarbeiten",
+        "url": "https://www.plus.ac.at/wp-content/uploads/2026/11/Leitfaden_Druck_von_Abschlussarbeiten_011026.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "at-paris-lodron-universitat-salzburg-sve-diplomski",
+    "unitId": "at-paris-lodron-universitat-salzburg-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Paris-Lodron-Universität Salzburg · magistarski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Aptos",
+        "Times New Roman",
+        "Calibri",
+        "Arial"
+      ],
+      "size": [
+        11,
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2,
+        "left": 2.5
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Aptos ili Times New Roman ili Calibri ili Arial (preporuka)",
+      "Veličina slova: 11 ili 12 pt (preporuka)",
+      "Prored: 1,5 (preporuka)",
+      "Margine: gore 2,5, dolje 2, lijevo 2,5, desno 2,5 cm (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za magistarski rad. Izvor navodi samo preporuke, pa se ništa ne boduje. Samo preporuka izvora, bez bodova: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [],
+    "advisoryScope": [
+      "font (izvor navodi kao preporuku)",
+      "veličina slova (izvor navodi kao preporuku)",
+      "prored (izvor navodi kao preporuku)",
+      "margine (izvor navodi kao preporuku)",
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Paris-Lodron-Universität Salzburg: Leitfaden Druck von Abschlussarbeiten",
+        "url": "https://www.plus.ac.at/wp-content/uploads/2026/11/Leitfaden_Druck_von_Abschlussarbeiten_011026.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "at-paris-lodron-universitat-salzburg-rechts-und-zavrsni",
+    "unitId": "at-paris-lodron-universitat-salzburg-rechts-und",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Rechts- und Wirtschaftswissenschaftliche Fakultät, Paris-Lodron-Universität Salzburg · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Aptos",
+        "Times New Roman",
+        "Calibri",
+        "Arial"
+      ],
+      "size": [
+        11,
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2,
+        "left": 2.5
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Aptos ili Times New Roman ili Calibri ili Arial (preporuka)",
+      "Veličina slova: 11 ili 12 pt (preporuka)",
+      "Prored: 1,5 (preporuka)",
+      "Margine: gore 2,5, dolje 2, lijevo 2,5, desno 2,5 cm (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Izvor navodi samo preporuke, pa se ništa ne boduje. Samo preporuka izvora, bez bodova: font, veličina slova, prored, margine. Iz općih pravila ustanove: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [],
+    "advisoryScope": [
+      "font (izvor navodi kao preporuku)",
+      "veličina slova (izvor navodi kao preporuku)",
+      "prored (izvor navodi kao preporuku)",
+      "margine (izvor navodi kao preporuku)",
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Paris-Lodron-Universität Salzburg: Leitfaden Druck von Abschlussarbeiten",
+        "url": "https://www.plus.ac.at/wp-content/uploads/2026/11/Leitfaden_Druck_von_Abschlussarbeiten_011026.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "at-paris-lodron-universitat-salzburg-rechts-und-diplomski",
+    "unitId": "at-paris-lodron-universitat-salzburg-rechts-und",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Rechts- und Wirtschaftswissenschaftliche Fakultät, Paris-Lodron-Universität Salzburg · magistarski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Aptos",
+        "Times New Roman",
+        "Calibri",
+        "Arial"
+      ],
+      "size": [
+        11,
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2,
+        "left": 2.5
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Aptos ili Times New Roman ili Calibri ili Arial (preporuka)",
+      "Veličina slova: 11 ili 12 pt (preporuka)",
+      "Prored: 1,5 (preporuka)",
+      "Margine: gore 2,5, dolje 2, lijevo 2,5, desno 2,5 cm (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za magistarski rad. Izvor navodi samo preporuke, pa se ništa ne boduje. Samo preporuka izvora, bez bodova: font, veličina slova, prored, margine. Iz općih pravila ustanove: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [],
+    "advisoryScope": [
+      "font (izvor navodi kao preporuku)",
+      "veličina slova (izvor navodi kao preporuku)",
+      "prored (izvor navodi kao preporuku)",
+      "margine (izvor navodi kao preporuku)",
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Paris-Lodron-Universität Salzburg: Leitfaden Druck von Abschlussarbeiten",
+        "url": "https://www.plus.ac.at/wp-content/uploads/2026/11/Leitfaden_Druck_von_Abschlussarbeiten_011026.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "at-paris-lodron-universitat-salzburg-fachbereich-zavrsni",
+    "unitId": "at-paris-lodron-universitat-salzburg-fachbereich",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Fachbereich Öffentliches Recht, Paris-Lodron-Universität Salzburg · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Aptos",
+        "Times New Roman",
+        "Calibri",
+        "Arial"
+      ],
+      "size": [
+        11,
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2,
+        "left": 2.5
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Aptos ili Times New Roman ili Calibri ili Arial (preporuka)",
+      "Veličina slova: 11 ili 12 pt (preporuka)",
+      "Prored: 1,5 (preporuka)",
+      "Margine: gore 2,5, dolje 2, lijevo 2,5, desno 2,5 cm (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Izvor navodi samo preporuke, pa se ništa ne boduje. Samo preporuka izvora, bez bodova: font, veličina slova, prored, margine. Iz općih pravila ustanove: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [],
+    "advisoryScope": [
+      "font (izvor navodi kao preporuku)",
+      "veličina slova (izvor navodi kao preporuku)",
+      "prored (izvor navodi kao preporuku)",
+      "margine (izvor navodi kao preporuku)",
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Paris-Lodron-Universität Salzburg: Leitfaden Druck von Abschlussarbeiten",
+        "url": "https://www.plus.ac.at/wp-content/uploads/2026/11/Leitfaden_Druck_von_Abschlussarbeiten_011026.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "at-paris-lodron-universitat-salzburg-fachbereich-diplomski",
+    "unitId": "at-paris-lodron-universitat-salzburg-fachbereich",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Fachbereich Öffentliches Recht, Paris-Lodron-Universität Salzburg · magistarski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Aptos",
+        "Times New Roman",
+        "Calibri",
+        "Arial"
+      ],
+      "size": [
+        11,
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2,
+        "left": 2.5
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Aptos ili Times New Roman ili Calibri ili Arial (preporuka)",
+      "Veličina slova: 11 ili 12 pt (preporuka)",
+      "Prored: 1,5 (preporuka)",
+      "Margine: gore 2,5, dolje 2, lijevo 2,5, desno 2,5 cm (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za magistarski rad. Izvor navodi samo preporuke, pa se ništa ne boduje. Samo preporuka izvora, bez bodova: font, veličina slova, prored, margine. Iz općih pravila ustanove: font, veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [],
+    "advisoryScope": [
+      "font (izvor navodi kao preporuku)",
+      "veličina slova (izvor navodi kao preporuku)",
+      "prored (izvor navodi kao preporuku)",
+      "margine (izvor navodi kao preporuku)",
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Paris-Lodron-Universität Salzburg: Leitfaden Druck von Abschlussarbeiten",
+        "url": "https://www.plus.ac.at/wp-content/uploads/2026/11/Leitfaden_Druck_von_Abschlussarbeiten_011026.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  {
+    "id": "ch-eth-lausanne-sti-diplomski",
+    "unitId": "ch-eth-lausanne-sti",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "School of Engineering STI, ETH Lausanne · magistarski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": false,
+      "checkSpacing": false,
+      "checkMargins": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2,
+        "bottom": 2.5,
+        "left": 3.2
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Margine: gore 2,5, dolje 2,5, lijevo 3,2, desno 2 cm (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za magistarski rad. Izvor navodi samo preporuke, pa se ništa ne boduje. Samo preporuka izvora, bez bodova: margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [],
+    "advisoryScope": [
+      "margine (izvor navodi kao preporuku)",
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "School of Engineering STI, ETH Lausanne: Project Report Template SMT",
+        "url": "https://sti.epfl.ch/wp-content/uploads/2023/02/Project_Report_Template-SMT.docx"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
   }
 ]
