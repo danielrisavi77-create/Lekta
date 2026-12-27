@@ -50,6 +50,10 @@ async fn posluzitelj(pretraga_radi: bool) -> (String, Dnevnik) {
                         "/zid/" => ("200 OK", (1..=6).map(|i| format!("<a href='/zidano/{i}'>Thesis {i}</a>")).collect()),
                         x if x.starts_with("/zidano/") => ("200 OK", "<title>Just a moment...</title><script src='/x.js'></script>".to_string()),
                         "/arhiva/" => ("200 OK", (20..=29).map(|i| format!("<a href='/odjel/{i}'>Department {i}</a>")).chain(["<a href='/odjel/thesis-guidelines'>Thesis guidelines</a>".into()]).collect()),
+                        // Pravilnik o studiju otkriva se tek na stranici odjela.
+                        "/akti/" => ("200 OK", (1..=9).map(|i| format!("<a href='/akti/{i}'>Department {i}</a>")).collect()),
+                        x if x.starts_with("/akti/") && !x.ends_with(".pdf") => ("200 OK", format!("<title>Department</title><a href='{x}.pdf'>Rules of doctoral studies</a>")),
+                        "/objave/" => ("200 OK", (1..=9).map(|i| format!("<a href='/akti/{i}'>Studenti {i}</a>")).chain(["<a href='/blog/7/akti'>Propisi i dokumenta</a><a href='/blog/7/gosti'>Studenti u posjetu</a>".into()]).collect()),
                         "/static/s1" => ("200 OK", "<title>Department</title><a href='/thesis'>Thesis guidelines</a>".to_string()),
                         // Posluzitelj koji nakratko zapne usred obilaska.
                         "/zastoj/" => ("200 OK", (1..=5).map(|i| format!("<a href='/spor/{i}'>Thesis {i}</a>")).collect()),
@@ -276,6 +280,32 @@ async fn web_bez_upute_dobiva_cijeli_broj_zahtjeva() {
         obidi(u.clone(), staro, Arc::new(o)).await;
         let odjeli = dnevnik.lock().unwrap().iter().filter(|x| x.1.starts_with("/odjel/2")).count();
         assert_eq!(odjeli == 10, sve, "procitano odjela: {odjeli}");
+    }
+}
+
+#[tokio::test]
+async fn popis_propisa_medju_objavama_cita_se_prije_stranica_za_studente() {
+    let (url, dnevnik) = posluzitelj(true).await;
+    obidi(Ustanova { id: "u".into(), drzava: "ME".into(), jezik: "sr,hr".into(), url: format!("{url}objave/"), ..Default::default() }, vec![], s_granicama(1, 60, 60)).await;
+    let d: Vec<String> = dnevnik.lock().unwrap().iter().map(|x| x.1.clone()).collect();
+    let red = |put: &str| d.iter().position(|x| x.starts_with(put)).unwrap_or(usize::MAX);
+    assert!(red("/blog/7/akti") < red("/akti/") && red("/akti/") < red("/blog/7/gosti"), "{d:?}");
+}
+
+/// Web s nadjenom uputom prestaje na redovnom broju zahtjeva, ali pravilnik koji je vec otkrio ipak procita.
+#[tokio::test]
+async fn otkriven_pravilnik_cita_se_i_preko_redovnog_broja() {
+    let (url, dnevnik) = posluzitelj(true).await;
+    let u = Ustanova { id: "u".into(), drzava: "HR".into(), jezik: "en".into(), url: format!("{url}akti/"), ..Default::default() };
+    let uputa = Zapis { ustanova: "u".into(), url: format!("{url}thesis"), vrsta: Vrsta::Stranica, sha: "x".into(), etag: None, izmjena: None, krug: 1, mirno: 0, presuda: Some(Presuda::Upute), naziv: "Thesis guidelines".into(), veze: vec![] };
+    for po_hostu in 12..=15 {
+        dnevnik.lock().unwrap().clear();
+        let mut o = Arc::into_inner(s_granicama(2, 60, 60)).unwrap();
+        o.postavke.po_hostu = po_hostu;
+        obidi(u.clone(), vec![uputa.clone()], Arc::new(o)).await;
+        let d: Vec<String> = dnevnik.lock().unwrap().iter().map(|x| x.1.clone()).collect();
+        let odjeli: Vec<&String> = d.iter().filter(|x| x.starts_with("/akti/") && x.len() == 7).collect();
+        assert!(!odjeli.is_empty() && odjeli.len() < 9 && odjeli.iter().all(|x| d.contains(&format!("{x}.pdf"))), "{po_hostu}: {d:?}");
     }
 }
 
