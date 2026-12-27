@@ -4,10 +4,10 @@
  *   "Ustanova, Naslov, <adresa>", "Naslov, <adresa>" (mrezni izvor)
  *
  * Konzervativno: ime osobe trazi inicijal ili oblik "Prezime, Ime", ustanova kljucnu rijec, a naslov
- * jasnu granicu. Kad granica nije sigurna, polje ostaje prazno, a zapis nesiguran. Cist modul, bez DOM-a.
+ * jasnu granicu. Kad granica nije sigurna, zapis je oznacen nesigurnim. Cist modul, bez DOM-a.
  */
 import type { CitationInput } from '../tools/citation.ts';
-import { maskaAdresa } from './zapis-datumi.ts';
+import { makniOznaceno, maskaAdresa } from './zapis-datumi.ts';
 
 type Polja = Partial<CitationInput>;
 
@@ -22,8 +22,8 @@ const OSOBE: Array<{ re: RegExp; ime: (m: RegExpExecArray) => string }> = [
   { re: new RegExp(`(${INICIJALI})\\s?(${PREZIME})`, 'uy'), ime: (m) => `${m[2]}, ${m[1]}` },
 ];
 const GRAD = /^(?:zagreb|split|rijeka|osijek|zadar|pula|dubrovnik|varaždin|šibenik|karlovac|sisak|slavonski brod|požega|čakovec|đakovo|vukovar|samobor|jastrebarsko|koprivnica|bjelovar|opatija|beograd|novi sad|sarajevo|mostar|ljubljana|maribor|podgorica|skopje|beč|wien|london|oxford|cambridge|new york|berlin|münchen|paris|pariz|rim|chicago|amsterdam|boston)$/iu;
-/** "Zagreb, Split:" i "Tom I.:" imaju oblik osobe, ali to nisu. */
-const NIJE_PREZIME = new RegExp(`${GRAD.source}|^(?:tom|svezak|knjiga|dio|rat|poglavlje)$`, 'iu');
+/** "Zagreb, Split:" i "Tom I.:" imaju oblik osobe, ali to nisu. "London, J." jest osoba. */
+const SVEZAK = /^(?:tom|svezak|knjiga|dio|rat|poglavlje)$/iu;
 const VEZNIK = /\s?(?:[;,/&]\s?(?:(?:i|te|and|und|&)\s)?|\s(?:i|te|and|und)\s)\s?/uy;
 const I_DRUGI = /,?\s?(?:(?:i|te)\s(?:sur\.|suradnici|dr\.)|et\sal\.?)/uy;
 const UREDNIK = /,?\s?\((?:ur|prir|eds?)\.?\)/iuy;
@@ -47,7 +47,7 @@ function osobeNaPocetku(s: string): PopisOsoba | null {
     let m: RegExpExecArray | null = null;
     for (const o of OSOBE) if ((m = na(o.re, at))) { imena.push(o.ime(m)); break; }
     if (!m) break;
-    if (NIJE_PREZIME.test(m[1])) { imena.pop(); break; }
+    if (SVEZAK.test(m[1]) || (GRAD.test(m[1]) && /\p{Ll}$/u.test(m[2]))) { imena.pop(); break; }
     kraj = at + m[0].length;
     const v = na(VEZNIK, kraj);
     if (!v) break;
@@ -76,13 +76,25 @@ export const ravniNavodnici = (s: string): string => s.replace(NAVOD, '"$1"');
 const IZDAVAC = /naklad|izdava[čc]|knjig|\bpress\b|verlag|publish|fakultet|sveu[čc]ili[šs]t|veleu[čc]ili[šs]t|narodne novine|d\.\s?o\.\s?o/iu;
 const KOORDINATA = /^(?:(?:str|br|god|vol|sv|knj|izd|pp?|no|ur)(?:\.|\s?\d)|(?:u|in)\s?:|(?:dostupno|preuzeto)(?!\p{L})|(?:neobjavljen\p{L}*\s)?(?:zavr[sš]ni|diplomski|doktorsk[ia]|magistarski|specijalisti[cč]ki)\s(?:rad|disertacij))/iu;
 const UZ_GODINU = String.raw`(?:\d{1,2}\.\s?(?:\d{1,2}\.|\p{Ll}+)\s?)?(?:19|20)\d{2}[a-z]?`;
-const GODINA_NA_KRAJU = new RegExp(String.raw`[\s.,;(]+${UZ_GODINU}\.?\)?[.,;]?$`, 'u');
+/** Samo godina odvojena zarezom, zagradom ili tockom; gola godina na kraju ("Primjer 1991.") dio je naslova. */
+const GODINA_NA_KRAJU = new RegExp(String.raw`(?:[,;(]\s*|\.\s+)${UZ_GODINU}\.?\)?[.,;]?$`, 'u');
 
 /** Godina u polozaju godine izdanja (iza zareza, u zagradi, iza tocke), ne godina iz recenice. */
 const GODINA_IZDANJA = new RegExp(
-  String.raw`(?:^|[,(;\]]\s*|\.\s+|\s(?=\S+\s*$))(?:\d{1,2}\.\s?(?:\d{1,2}\.|\p{Ll}+)\s?)?((?:19|20)\d{2})[a-z]?(?!\.?\s*(?:godin|god\b|g\.|[-–]))(?=\s*$|\.?\)|\s*[,;[(]|\s*\.\s*(?:$|[,;[(\p{Lu}]))`, 'gu');
+  String.raw`(?:^|[,(;\]]\s*|\.\s+|\s(?=\S+\s*$))(?:\d{1,2}\.\s?(?:\d{1,2}\.|\p{Ll}+)\s?)?((?:19|20)\d{2})[a-z]?(?:\.?\s?(?:godin[ae]|god\.?|g\.)(?=\s*(?:$|[,;.)])))?(?!\.?\s*(?:godin|god\b|g\.|[-–]))(?=\s*$|\.?\)|\s*[,;[(]|\s*\.\s*(?:$|[,;[(\p{Lu}]))`, 'gu');
 
-function godinaIzdanja(tekst: string): string {
+/** Godina ranijeg izdanja ("1989 (1905)", "(1. izdanje 1987.)", "Prvo izdanje: 1987.") nije godina ovog izdanja. */
+const RANIJE_IZDANJE = [
+  /(?<=(?:19|20)\d{2}[a-z]?\.?,?\s?)[([](?:19|20)\d{2}\.?[)\]]/g,
+  /\([^()]*(?:izdanj|izd\.|pretisak|pretiskan|izvorn|original|reprint|objavljen|first\s(?:ed|publ))[^()]*\)/giu,
+  /(?<!\p{L})(?:prvo|prvotno|1\.|izvorno|originalno)\s(?:izdanje|izd\.|objavljeno|izvorno)?\s?:?\s?(?:iz\s)?(?:19|20)\d{2}/giu,
+  /(?<!\p{L})(?:pretisak|reprint|izvornik)\p{L}*\s?:?\s?(?:iz(?:danja)?\s(?:iz\s)?)?(?:19|20)\d{2}/giu,
+];
+
+const bezRanijih = (s: string): string => RANIJE_IZDANJE.reduce((t, re) => t.replace(re, ' '), s);
+
+function godinaIzdanja(sirovo: string): string {
+  const tekst = bezRanijih(sirovo);
   const mjesta = [...tekst.matchAll(GODINA_IZDANJA)];
   if (mjesta.length) return mjesta[mjesta.length - 1][1];
   // Nema polozaja, ali je u ostatku zapisa samo jedna godina ("br. 2/2015").
@@ -107,8 +119,13 @@ function izdvojiNaslov(tekst: string, recenica: Recenica): Naslov {
 
   const zagrada = /\s\((?:19|20)\d{2}[a-z]?\.?\)/.exec(tekst);
   let [glava, nastavak] = recenica(tekst);
-  // Rezervna podjela recenice reze i na rednom broju ("Primjer 1990. godine, ..."); to nije kraj naslova.
-  if (/\d$/.test(glava) && /^\p{Ll}/u.test(nastavak)) { glava = tekst.replace(/\.\s*$/, ''); nastavak = ''; }
+  // Nastavak malim slovom ili crticom nije nova recenica ("Primjer 1990. godine", "1918. - 2008.", "Čekaj... što").
+  for (let i = 0; i < 5 && /^(?:\p{Ll}|[-–])/u.test(nastavak) && !KOORDINATA.test(nastavak); i++) {
+    const od = tekst.length - nastavak.length;
+    const [dalje, ostatak] = recenica(nastavak);
+    glava = tekst.slice(0, od + dalje.length);
+    nastavak = ostatak;
+  }
   if (zagrada && zagrada.index < glava.length) glava = tekst.slice(0, zagrada.index);
   const dijelovi = glava.split(/,\s+/);
   let uzeto = 1;
@@ -119,7 +136,7 @@ function izdvojiNaslov(tekst: string, recenica: Recenica): Naslov {
     || (!!nastavak && !dalje.some((d) => IZDAVAC.test(d) || GRAD.test(ocisti(d)) || KOORDINATA.test(d) || /\d/.test(d)));
   const sirovi = cijela ? glava : dijelovi.slice(0, uzeto).join(', ');
   const naslov = ocisti(sirovi.replace(GODINA_NA_KRAJU, ''));
-  const prvi = ocisti((dalje[0] ?? '').replace(GODINA_NA_KRAJU, ''));
+  const prvi = ocisti((dalje[0] ?? '').replace(/\s+(?:19|20)\d{2}\D*$/, ''));
   // Jedna rijec ispred nabrajanja ("Rat, Mir, Pravo") nije siguran naslov ako iza ne slijedi izdavac, mjesto ili godina.
   if (!cijela && !/\s/.test(naslov) && prvi && !IZDAVAC.test(prvi) && !GRAD.test(prvi) && !/^\d/.test(prvi)) return nista;
   if (GRAD.test(naslov) || !/\p{L}{2}/u.test(naslov) || KOORDINATA.test(naslov)) return nista;
@@ -146,22 +163,26 @@ export function parsirajIzaDvotocke(ostatak: string, f: Polja, recenica: Recenic
   const tijelo = bezOznaka(adresa >= 0 ? ostatak.slice(0, adresa) : ostatak);
   const n = izdvojiNaslov(tijelo, recenica);
   if (n.naslov) { f.title = n.naslov; izdavacIMjesto(n.iza, f); }
+  else f.title = ocisti(tijelo.replace(GODINA_NA_KRAJU, '')); // granica nije sigurna: nista se ne gubi
   const str = /(?<!\p{L})(?:str|pp?)\.\s?(\d+\s?[-–]\s?\d+)/iu.exec(n.iza);
   if (str) f.pages = str[1].replace(/\s+/g, '');
-  const godina = godinaIzdanja(n.iza);
+  const godina = godinaIzdanja(`${n.iza} ${adresa >= 0 ? maskaAdresa(ostatak.slice(adresa)) : ''}`.trim());
   if (godina) f.year = godina;
   return n.siguran;
 }
 
 /** Oznake uz adresu koje ne nose podatak: "[Internet]", "[online]", "Dostupno na:". */
 function bezOznaka(s: string): string {
-  return s.replace(/\[\s?(?:internet|online|mrežno|mrežni izvor)\s?\]/giu, ' ')
-    .replace(/(?<!\p{L})(?:(?:dostupno|raspoloživo|preuzeto|available|retrieved)\s(?:na|sa?|at|from)(?:\s(?:adresi|stranici|linku|poveznici))?|url|link|poveznica|izvor)\s?:?\s*<?\s*$/iu, ' ')
-    .replace(/\s+([.,;])/g, '$1').replace(/([.,;])(?:\s?[.,;])+/g, '$1').replace(/\s+/g, ' ').trim();
+  return makniOznaceno(s.replace(/\[\s?(?:internet|online|mrežno|mrežni izvor)\s?\]/giu, '\u0001')
+    .replace(/(?<!\p{L})(?:(?:dostupno|raspoloživo|preuzeto|available|retrieved)(?:\s(?:na|sa?|at|from))?(?:\s(?:adresi|stranici|linku|poveznici))?|url|link|poveznica|izvor)\s?:?\s*<?\s*$/iu, ' ')
+    .replace(/\s+([.,;])/g, '$1'));
 }
 
 const USTANOVA = /^(?:\p{Lu}[\p{L}-]*\s){0,3}(?:zavod|ministarstvo|agencija|vlada|ured|sveučilište|veleučilište|fakultet|komora|komisija|banka|udruga|akademija|savez|parlament|sabor|vijeće|županija|općina|organizacija|(?:centar|institut|fond)\sza|ministry|commission|agency|university|institute|office|bank|council|organi[sz]ation)(?!\p{L})/iu;
 const PUNO_IME = new RegExp(`^(${PREZIME}),\\s\\p{Lu}\\p{Ll}+(?:[-\\s]\\p{Lu}\\p{Ll}+)?(?=\\.\\s)`, 'u');
+/** "Horvat A, Marić IB, skupina. Naslov": barem dvije jedinice, inicijali bez tocke, popis zavrsava tockom. */
+const VANCOUVER_POPIS = new RegExp(`^(?:${PREZIME}\\s\\p{Lu}{1,3},\\s?){1,40}[^.,]{2,60}(?=\\.\\s)`, 'u');
+const VANCOUVER_IME = new RegExp(`^(${PREZIME})\\s(\\p{Lu}{1,3})$`, 'u');
 const BEZ_GODINE = /^\s?\((?:b\.\s?[dg]\.|n\.\s?d\.|s\.\s?a\.|bez\s(?:godine|datuma))\)[.,:]?\s*/iu;
 
 /** Autor ustanova s pocetka tijela i tekst iza nje, ili null. */
@@ -174,7 +195,8 @@ function ustanovaNaPocetku(tijelo: string): { ime: string; dvotocka: boolean; os
 
 /**
  * Mrezni izvor (tekst je vec bez datuma pristupa). Vraca `null` kad zapis pripada APA grani, inace je li
- * podjela sigurna. Bez sigurnog autora ili naslova polja ostaju prazna. Adresu i DOI upisuje pozivatelj.
+ * podjela sigurna. Kad nije, pozivatelj prednost daje
+ * cistom paru iz APA grane. Adresu i DOI upisuje pozivatelj.
  */
 export function parsirajMrezni(s: string, f: Polja, recenica: Recenica): boolean | null {
   const adresa = /https?:\/\/[^\s,;<>]+|www\.[^\s,;<>]+/i.exec(s);
@@ -183,7 +205,9 @@ export function parsirajMrezni(s: string, f: Polja, recenica: Recenica): boolean
   const tijelo = bezOznaka(s.slice(0, adresa.index).replace(/[\s(<[]+$/, ' '));
   // Puno ime ("Prezime, Ime. Naslov") ovdje je sigurno tek kad iza njega stoji tocka.
   const puno = PUNO_IME.exec(tijelo);
-  const imena = osobeNaPocetku(tijelo) ?? (puno && !NIJE_PREZIME.test(puno[1]) ? { imena: puno[0], kraj: puno[0].length } : null);
+  const vanc = VANCOUVER_POPIS.exec(tijelo);
+  const imena = vanc ? { imena: vanc[0].split(/,\s?/).map((x) => x.replace(VANCOUVER_IME, (_m, prezime: string, i: string) => `${prezime}, ${[...i].join('. ')}.`)).join('; '), kraj: vanc[0].length }
+    : osobeNaPocetku(tijelo) ?? (puno && !GRAD.test(puno[1]) ? { imena: puno[0], kraj: puno[0].length } : null);
 
   // "Autor (2019). Naslov. <adresa>", "Prezime, I. 2019. Naslov. <adresa>" i "Ustanova, 2019, Naslov" cita APA grana.
   const g = /(?<!\d)(?:19|20)\d{2}(?!\d)/.exec(tijelo);
@@ -205,9 +229,12 @@ export function parsirajMrezni(s: string, f: Polja, recenica: Recenica): boolean
   };
 
   if (imena) {
-    const m = /^\s?[.,:]?\s*(?=[\p{Lu}\d„“”"»«])/u.exec(tijelo.slice(imena.kraj));
+    // Ime koje popis nije progutao znaci da popis nije potpun; tada ne vrijedi ni podjela.
+    const m = /^\s?[.,:]?\s*(?!(?:&|[^,.]{2,40},)\s*\p{Lu}[^,.]{0,2}\.)(?=[\p{Lu}\d„“”"»«])/u.exec(tijelo.slice(imena.kraj));
     if (m) return upisi(imena.imena, izdvojiNaslov(tijelo.slice(imena.kraj + m[0].length), recenica));
   }
+  // Samo osobe i godina: ime nije naslov.
+  if (imena && !/\p{L}{2}/u.test(tijelo.slice(imena.kraj))) return upisi(imena.imena, { naslov: '', iza: tijelo.slice(imena.kraj), siguran: false });
   const ust = ustanovaNaPocetku(tijelo);
   if (ust) return upisi(ust.ime, izdvojiNaslov(ust.ostatak, recenica));
 
@@ -220,10 +247,12 @@ export function parsirajMrezni(s: string, f: Polja, recenica: Recenica): boolean
   if (pon && pon[3].startsWith(pon[1])) return upisi(pon[1].trim(), izdvojiNaslov(tijelo.slice(tijelo.indexOf(':') + 1).trim(), recenica));
 
   const jezgra = ocisti(tijelo.replace(GODINA_NA_KRAJU, ''));
-  // Dvije recenice bez godine ("Portal. Naslov. <adresa>") APA grana vec dijeli na autora i naslov.
-  if (!g && /\p{L}{2}\.\s+\p{Lu}/u.test(jezgra)) return null;
-  // Samo naslov: jedan dio od barem tri rijeci, bez velikim slovom pisanog nastavka koji bi mogao biti naslov uz portal.
-  const jedan = !/[.,:;|]\s+[\p{Lu}\d„“”"»«]|\s[–-]\s/u.test(jezgra) && jezgra.split(/\s+/).length >= 3 && !USTANOVA.test(jezgra);
-  upisi('', jedan ? { naslov: jezgra, iza: tijelo.slice(tijelo.indexOf(jezgra) + jezgra.length), siguran: false } : { naslov: '', iza: tijelo, siguran: false });
+  // Autor i naslov se ne razlucuju ("Portal, Naslov", "Naslov: podnaslov"): cijeli tekst je nesiguran naslov.
+  upisi('', { naslov: jezgra, iza: tijelo.slice(tijelo.indexOf(jezgra) + jezgra.length), siguran: false });
+  // Godina unutar nerazlucenog teksta vrijedi samo iza zareza, tocke sa zarezom ili u zagradi ("Primjer 1991." je naslov).
+  if (!f.year) {
+    const y = [...bezRanijih(tijelo).matchAll(GODINA_IZDANJA)].filter((m) => /^[,;(]/.test(m[0])).pop();
+    if (y) f.year = y[1];
+  }
   return false;
 }

@@ -91,6 +91,11 @@ describe('pozivatelji parsera: godina pristupa nije godina izdanja', () => {
     expect(s.missingFromBibliography).toEqual([]);
   });
 
+  it('adresa bez https ("www.") uz datum pristupa nije zapis bez godine', () => {
+    const w = analyzeBibliographyStructure(['Uvod.', 'Literatura', 'Zavod za primjere, Primjer naslova, www.example.org/a (10.5.2020.)'].map((text, i) => ({ index: i + 1, text })));
+    expect(w.entries.map((e) => [e.fields.title, e.flags])).toEqual([['Primjer naslova', []]]);
+  });
+
   it('redoslijed popravka ne ovisi o poljima parsera: kljuc je autor iz bodovane provjere', () => {
     expect(s.entries.map((e) => e.sortKey)).toEqual(['horvat i.: primjer naslova', 'kovač', 'zavod za primjere', 'zavod za primjere']);
     expect(s.alphabetical.expected).toBe(true);

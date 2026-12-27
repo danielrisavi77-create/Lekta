@@ -145,7 +145,7 @@ export function analyzeBibliographyStructure(
     const author = firstAuthor(fields, reference.author || '');
     const year = String(fields.year || godinaIzvanPristupa(rawText, reference.year)).toLowerCase();
     // Mrezni izvor s datumom pristupa, a bez datuma objave, potpun je oblik (isti kriterij kao `samoPristup`).
-    const bezGodine = String((reference as { noDate?: unknown }).noDate || '') || (!year && fields.url && nosiDatumPristupa(rawText) ? '(samo datum pristupa)' : '');
+    const bezGodine = String((reference as { noDate?: unknown }).noDate || '') || (!year && /https?:\/\/|www\./i.test(rawText) && nosiDatumPristupa(rawText) ? '(samo datum pristupa)' : '');
     const quality = confidence(fields, rawText, bezGodine);
     const key = canonical(rawText);
     entries.push({

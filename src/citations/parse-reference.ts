@@ -673,6 +673,15 @@ function parseApa(original: string, fields: Partial<CitationInput>): SourceType 
   return type;
 }
 
+/** Autor i naslov bez adrese i oznake pristupa; autor i bez godine (inace je progutao ostatak zapisa). */
+function cistPar(f: Partial<CitationInput>): boolean {
+  const oznaka = /https?:|www\.|\[(?:internet|online)|(?<!\p{L})(?:dostupno|preuzeto|pristupljeno|accessed|retrieved|available)(?!\p{L})/iu;
+  const naslov = (f.title ?? '').replace(/[\s.,<(]*(?:https?:\/\/|www\.).*$/i, '').replace(/^[\s:;,.)\]]+/, '')
+    .replace(/^(?:url|link|poveznica|izvor)(?!\p{L}|\s\p{L})/iu, '').replace(/\s*\[(?:internet|online)\]\s*$/iu, '');
+  return !!f.authors && f.authors.length <= 200 && !oznaka.test(f.authors) && !/\d{4}/.test(f.authors)
+    && /\p{L}{3}/u.test(naslov) && !oznaka.test(naslov);
+}
+
 /** "Prezime, I.: Naslov, ...". Ostatak iza dvotocke cita grana ciji oblik ima; autori su vec sigurni. */
 function parseColonAuthor(original: string, fields: Partial<CitationInput>): { type: SourceType; siguran: boolean } | null {
   const d = autorDvotocka(original);
@@ -709,15 +718,25 @@ export function parseReference(raw: string, style: BulkStyle = 'auto'): ParsedRe
   else if (style === 'ieee' || (style === 'auto' && looksLikeIeee(original))) type = parseIeee(original, fields);
   else if (style === 'chicago' || (style === 'auto' && looksLikeChicago(original))) type = parseChicago(original, fields);
   else {
-    const mrezni = style === 'auto' ? parsirajMrezni(original, fields, firstSentence) : null;
-    if (mrezni === null) type = parseApa(original, fields);
-    else { siguran = mrezni; upisiAdrese(original, fields); type = guessType(original.toLowerCase(), fields); }
+    const mrezna: Partial<CitationInput> = {};
+    const mrezni = style === 'auto' ? parsirajMrezni(original, mrezna, firstSentence) : null;
+    type = parseApa(original, fields);
+    // Nesigurna mrezna podjela ne smije istisnuti cist par autora i naslova iz APA grane.
+    if (mrezni !== null && (mrezni || !cistPar(fields))) {
+      siguran = mrezni;
+      for (const k of Object.keys(fields) as Array<keyof CitationInput>) delete fields[k];
+      upisiAdrese(original, fields);
+      Object.assign(fields, mrezna);
+      type = guessType(original.toLowerCase(), fields);
+    }
   }
 
   // Zajednicko ciscenje (svi stilovi): naslov bez DOI/URL repa, uredničkog/prijevodnog/izdanjskog
   // parentetickog repa i zavrsne interpunkcije.
   if (fields.title) {
     fields.title = fields.title
+      .replace(/^[\s:;,.)\]]+(?=[^\s:;,.)\]])/, '')                 // "Autor (2019): Naslov"
+      .replace(/\s*\[(?:internet|online)\]\s*$/i, '')
       .replace(/[\s.,]*(?:https?:\/\/\S+|doi:\s*\S+|\b10\.\d{4,9}\/\S+).*$/i, '')                                    // "Naslov? https://doi.org/..." -> makni DOI/URL rep
       .replace(/\s*\([^)]*\b(?:Eds?|Urednici?|Ur|Prir)\.?\)\s*$/i, '')                                               // "(, Ed.)", "(J. Smith, Ed.)", "(I. Ivic, ur.)"
       .replace(/\s*\((?:prev|preveo|prevela|prijevod|trans|[\d.]+\s*izd|\d+(?:st|nd|rd|th)?\s*ed)\b[^)]*\)\s*$/i, '') // "(prev. ...)", "(3. izd.)", "(2nd ed.)"
@@ -732,6 +751,9 @@ export function parseReference(raw: string, style: BulkStyle = 'auto'): ParsedRe
       .replace(/(?<=\p{Ll})\.$/u, '') // makni tocku iza rijeci (korporativni autor), ne iza inicijala
       .trim();
   }
+
+  // Ostatak skinute adrese (":", "URL:") nije izdavac.
+  if (fields.publisher && /^\P{L}*(?:url|link)?\P{L}*$/iu.test(fields.publisher)) delete fields.publisher;
 
   const filled = Object.values(fields).filter(Boolean).length;
   return { type, fields, lowConfidence: !siguran || filled <= 2 };

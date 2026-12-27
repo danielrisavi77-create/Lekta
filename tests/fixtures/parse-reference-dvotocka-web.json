@@ -158,6 +158,7 @@
     "raw": "Horvat, I.: Rat, Mir, Pravo, 2015.",
     "type": "knjiga",
     "fields": {
+      "title": "Rat, Mir, Pravo",
       "year": "2015",
       "authors": "Horvat, I."
     },
@@ -167,9 +168,9 @@
     "raw": "Državni zavod za primjere, Primjer naslova o ustroju grada, https://example.org/a (10.5.2020.)",
     "type": "mrezni",
     "fields": {
+      "url": "https://example.org/a",
       "authors": "Državni zavod za primjere",
-      "title": "Primjer naslova o ustroju grada",
-      "url": "https://example.org/a"
+      "title": "Primjer naslova o ustroju grada"
     },
     "lowConfidence": false
   },
@@ -177,10 +178,10 @@
     "raw": "Horvat I. Primjer naslova [Internet]. 2015 [pristupljeno 10.5.2020.]. Dostupno na: https://example.org/a",
     "type": "mrezni",
     "fields": {
+      "url": "https://example.org/a",
       "authors": "Horvat, I.",
       "title": "Primjer naslova",
-      "year": "2015",
-      "url": "https://example.org/a"
+      "year": "2015"
     },
     "lowConfidence": false
   },
@@ -188,10 +189,10 @@
     "raw": "Zavod za primjere: Primjer naslova (2019). Zavod za primjere [online]. Dostupno na: https://example.org/a [1.2.2020.]",
     "type": "mrezni",
     "fields": {
+      "url": "https://example.org/a",
       "authors": "Zavod za primjere",
       "title": "Primjer naslova",
-      "year": "2019",
-      "url": "https://example.org/a"
+      "year": "2019"
     },
     "lowConfidence": false
   },
@@ -199,10 +200,10 @@
     "raw": "Primjer Portal: Primjer naslova (2019). Primjer Portal [online]. Dostupno na: https://example.org/a [1.2.2020.]",
     "type": "mrezni",
     "fields": {
+      "url": "https://example.org/a",
       "authors": "Primjer Portal",
       "title": "Primjer naslova",
-      "year": "2019",
-      "url": "https://example.org/a"
+      "year": "2019"
     },
     "lowConfidence": false
   },
@@ -210,8 +211,9 @@
     "raw": "Primjer Portal: Primjer naslova (2019). Dostupno na: https://example.org/a [1.2.2020.]",
     "type": "mrezni",
     "fields": {
-      "year": "2019",
-      "url": "https://example.org/a"
+      "url": "https://example.org/a",
+      "title": "Primjer Portal: Primjer naslova",
+      "year": "2019"
     },
     "lowConfidence": true
   },
@@ -219,8 +221,8 @@
     "raw": "Primjer naslova o gradu, https://example.org/a (1.2.2020.)",
     "type": "mrezni",
     "fields": {
-      "title": "Primjer naslova o gradu",
-      "url": "https://example.org/a"
+      "url": "https://example.org/a",
+      "title": "Primjer naslova o gradu"
     },
     "lowConfidence": true
   },
@@ -228,10 +230,10 @@
     "raw": "Horvat, I., „Primjer naslova“, 12.3.2019. [online]. https://example.org/a",
     "type": "mrezni",
     "fields": {
+      "url": "https://example.org/a",
       "authors": "Horvat, I.",
       "title": "Primjer naslova",
-      "year": "2019",
-      "url": "https://example.org/a"
+      "year": "2019"
     },
     "lowConfidence": false
   },
@@ -239,10 +241,10 @@
     "raw": "Horvat, I., Primjer naslova, Primjer Portal, 12.3.2019., https://example.org/a (pristupljeno 1. veljače 2020.)",
     "type": "mrezni",
     "fields": {
+      "url": "https://example.org/a",
       "authors": "Horvat, I.",
       "title": "Primjer naslova",
-      "year": "2019",
-      "url": "https://example.org/a"
+      "year": "2019"
     },
     "lowConfidence": false
   },
@@ -266,8 +268,8 @@
     "raw": "Primjer naslova stranice, https://example.org/a, pristupljeno 10. svibnja 2020.",
     "type": "mrezni",
     "fields": {
-      "title": "Primjer naslova stranice",
-      "url": "https://example.org/a"
+      "url": "https://example.org/a",
+      "title": "Primjer naslova stranice"
     },
     "lowConfidence": true
   },
@@ -275,8 +277,8 @@
     "raw": "Primjer naslova stranice. Dostupno na: https://example.org/a (Pristupljeno: 10.05.2020.)",
     "type": "mrezni",
     "fields": {
-      "title": "Primjer naslova stranice",
-      "url": "https://example.org/a"
+      "url": "https://example.org/a",
+      "title": "Primjer naslova stranice"
     },
     "lowConfidence": true
   },
@@ -284,7 +286,8 @@
     "raw": "Primjer Portal, Primjer naslova, https://example.org/a, 10.5.2020.",
     "type": "mrezni",
     "fields": {
-      "url": "https://example.org/a"
+      "url": "https://example.org/a",
+      "title": "Primjer Portal, Primjer naslova"
     },
     "lowConfidence": true
   },
@@ -292,9 +295,9 @@
     "raw": "Zavod za primjere (b.d.). Primjer naslova. https://example.org/a (10.5.2020.)",
     "type": "mrezni",
     "fields": {
+      "url": "https://example.org/a",
       "authors": "Zavod za primjere",
-      "title": "Primjer naslova",
-      "url": "https://example.org/a"
+      "title": "Primjer naslova"
     },
     "lowConfidence": false
   },
@@ -302,9 +305,9 @@
     "raw": "Zavod za primjere. Primjer naslova. Retrieved May 10, 2020, from https://example.org/a",
     "type": "mrezni",
     "fields": {
+      "url": "https://example.org/a",
       "authors": "Zavod za primjere",
-      "title": "Primjer naslova",
-      "url": "https://example.org/a"
+      "title": "Primjer naslova"
     },
     "lowConfidence": false
   },
@@ -320,7 +323,8 @@
     "raw": "Zavod za primjere, https://example.org/a (10.5.2020.)",
     "type": "mrezni",
     "fields": {
-      "url": "https://example.org/a"
+      "url": "https://example.org/a",
+      "title": "Zavod za primjere"
     },
     "lowConfidence": true
   },

@@ -39,6 +39,14 @@ describe('mutacije: oblici zapisa literature', () => {
       'web-dvojbeno: year=2020',
       'web-engleski: year=2020',
       'web-objava-i-pristup: year=2020',
+      'web-tri-tocke: year=2020',
+      'web-objava-iza-adrese: year=2020',
+      'web-naslov-godina: year=2020',
+      'apa-par-ostaje: authors=',
+      'apa-par-ostaje: title=Primjer portala. Primjer naslova stranice',
+      'apa-par-ostaje: year=2020',
+      'apa-par-ostaje: lowConfidence=true',
+      'apa-popis-autora: year=',
     ]);
   }, 60_000);
 
@@ -55,6 +63,12 @@ describe('mutacije: oblici zapisa literature', () => {
       'web-samo-adresa: year=2020',
       'web-godina-u-adresi: year=2020',
       'web-dvojbeno: year=2020',
+      'web-tri-tocke: year=2020',
+      'web-naslov-godina: year=2020',
+      'apa-par-ostaje: authors=',
+      'apa-par-ostaje: title=Primjer portala. Primjer naslova stranice',
+      'apa-par-ostaje: year=2020',
+      'apa-par-ostaje: lowConfidence=true',
     ]);
   }, 60_000);
 
@@ -66,7 +80,7 @@ describe('mutacije: oblici zapisa literature', () => {
   }, 60_000);
 
   it('MUTANT "grad je osoba": naslov s gradovima dobiva autora', async () => {
-    expect(await parser(OBLICI, 'if (NIJE_PREZIME.test(m[1])) { imena.pop(); break; }', '')).toEqual([
+    expect(await parser(OBLICI, ' || (GRAD.test(m[1]) && /\\p{Ll}$/u.test(m[2]))', '')).toEqual([
       'nije-osoba-gradovi: authors=Zagreb, Split',
       'nije-osoba-gradovi: title=primjer gradova',
       'nije-osoba-gradovi: place=Zagreb',
@@ -78,7 +92,30 @@ describe('mutacije: oblici zapisa literature', () => {
     expect(await parser(OBLICI, "if (!cijela && !/\\s/.test(naslov) && prvi", "if (false && prvi")).toEqual(['nabrajanje: title=Rat', 'nabrajanje: lowConfidence=false']);
   }, 60_000);
 
-  it('MUTANT "dvojbeno je naslov": portal i naslov spajaju se u naslov', async () => {
-    expect(await parser(OBLICI, "const jedan = !/[.,:;|]\\s+[\\p{Lu}\\d„“”\"»«]|\\s[–-]\\s/u.test(jezgra) && ", 'const jedan = ')).toEqual(['web-dvojbeno: title=Primjer Portal, Primjer naslova']);
+  it('MUTANT "nesigurna podjela istiskuje APA par"', async () => {
+    expect(await parser(PARSER, '(mrezni || !cistPar(fields))', 'true')).toEqual([
+      'apa-par-ostaje: authors=',
+      'apa-par-ostaje: title=Primjer portala. Primjer naslova stranice',
+      'apa-par-ostaje: lowConfidence=true',
+      'godina-dvotocka: authors=',
+      'godina-dvotocka: title=Primjer portala 2015: Primjer naslova',
+      'godina-dvotocka: year=',
+      'godina-dvotocka: lowConfidence=true',
+    ]);
+  }, 60_000);
+
+  it('MUTANT "ranije izdanje": godina iz zagrade postaje godina izdanja', async () => {
+    expect(await parser(OBLICI, 'RANIJE_IZDANJE.reduce((t, re) => t.replace(re, \' \'), s)', 's')).toEqual([
+      'pretisak-zagrada: year=1905',
+      'prvo-izdanje-zagrada: year=1987',
+      'pretisak-iz: year=1987',
+      'prvo-izdanje: year=1987',
+    ]);
+  }, 60_000);
+
+  it('MUTANT "ranije izdanje" u popravku: sufiks a/b dobiva godina pretiska', async () => {
+    expect(await popravak(OBLICI, 'RANIJE_IZDANJE.reduce((t, re) => t.replace(re, \' \'), s)', 's')).toEqual([
+      'pretisak: Horvat, I.: Prvi primjer, Zagreb, 1989 (1905a). | Horvat, I.: Drugi primjer, Zagreb, 1989 (1905b).',
+    ]);
   }, 60_000);
 });
