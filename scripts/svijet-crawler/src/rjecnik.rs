@@ -78,6 +78,9 @@ pub enum Presuda { Upute, Mozda, Ne, Sken, Necitljivo, Vanjsko }
 impl Default for Rjecnik { fn default() -> Self { Self::novi() } }
 
 impl Rjecnik {
+    /// Otisak popisa rijeci: kad se promijeni, zapamcene stranice treba procitati iznova.
+    pub fn otisak() -> String { crate::citaj::sazmi(include_bytes!("../rjecnik.json")) }
+
     pub fn novi() -> Self {
         let j: BTreeMap<String, Jezik> = serde_json::from_str(include_str!("../rjecnik.json")).expect("rjecnik.json");
         let o: BTreeMap<String, Vec<String>> = serde_json::from_str(include_str!("../oblik.json")).expect("oblik.json");

@@ -262,3 +262,18 @@ async fn web_bez_upute_dobiva_cijeli_broj_zahtjeva() {
         assert_eq!(odjeli == 10, sve, "procitano odjela: {odjeli}");
     }
 }
+
+#[tokio::test]
+async fn nova_rijec_vrijedi_i_na_nepromijenjenoj_stranici() {
+    // Stranica se nije mijenjala (304), a zapis iz starog rjecnika nema poveznicu na uputu.
+    for (promijenjen, upute) in [(false, 0), (true, 1)] {
+        let (url, _) = posluzitelj(true).await;
+        let u = Ustanova { id: "u".into(), drzava: "HR".into(), jezik: "en".into(), url: format!("{url}static/s1"), ..Default::default() };
+        let mut z = Zapis { ustanova: "u".into(), url: format!("{url}static/s1"), vrsta: Vrsta::Pocetna, sha: "x".into(), etag: Some("\"a\"".into()), izmjena: None, krug: 5, mirno: 3, presuda: None, naziv: String::new(), veze: vec![] };
+        if promijenjen { z.zastari(6) }
+        assert_eq!(obidi(u, vec![z], okolina(6)).await.upute, upute, "rjecnik promijenjen: {promijenjen}");
+    }
+    let mut d = Zapis { ustanova: "u".into(), url: "https://x.hr/a.pdf".into(), vrsta: Vrsta::Dokument, sha: "x".into(), etag: Some("a".into()), izmjena: None, krug: 5, mirno: 3, presuda: Some(Presuda::Ne), naziv: String::new(), veze: vec![] };
+    d.zastari(6);
+    assert_eq!((d.krug, d.mirno, d.etag.is_some()), (5, 3, true), "dokument nema poveznica pa se ne preuzima ponovno");
+}
