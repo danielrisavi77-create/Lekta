@@ -95,7 +95,7 @@ function ispisi(rezultati, propusti = false) {
   return redci.join('\n');
 }
 
-function mjerila(mapa = new URL('./mjerilo/', import.meta.url)) {
+export function mjerila(mapa = new URL('./mjerilo/', import.meta.url)) {
   return readdirSync(mapa).filter((f) => f.endsWith('.json')).sort().map((f) => JSON.parse(readFileSync(new URL(f, mapa), 'utf8')));
 }
 
