@@ -20013,6 +20013,47 @@
     ]
   },
   {
+    "id": "es-universidad-de-zaragoza-veterinaria-masteres",
+    "unitId": "es-universidad-de-zaragoza-veterinaria",
+    "name": "Másteres",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Másteres"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Facultad de Veterinaria, Universidad de Zaragoza: Desarrollo tfm 2013",
+        "url": "https://veterinaria.unizar.es/sites/veterinaria/files/archivos/ACADEMICO/desarrollo_tfm_2013.pdf"
+      }
+    ]
+  },
+  {
     "id": "es-universidad-politecnica-de-valencia-culturabbaa-grados-en-bellas-artes-conservacion-y-restauracion-de-bienes-culturales-y-diseno-y-tecnologias-creativas",
     "unitId": "es-universidad-politecnica-de-valencia-culturabbaa",
     "name": "Grados en Bellas Artes, Conservación y Restauración de Bienes Culturales y Diseño y Tecnologías Creativas",

@@ -24973,11 +24973,20 @@
     "url": "https://veterinaria.unizar.es/sites/veterinaria/files/archivos/ACADEMICO/desarrollo_tfm_2013.pdf",
     "publisher": "Universidad de Zaragoza",
     "fetchedAt": "2026-12-27",
-    "snapshotPath": "data/sources/svijet-es/es-desarrollo-tfm-2013.pdf",
-    "snapshotHash": "e853bfa5892af8fa2e2d688d90fb090ef3f8a8d07af7c44ba73fa82d6b54c298",
+    "snapshotPath": "data/sources/svijet-es/es-desarrollo-tfm-2013.txt",
+    "snapshotHash": "aa06b0d167daa908918e3733337c52ffc884a2d8915e2fba393c609d42ddb04d",
     "validityClass": "stable",
     "lastChecked": "2026-12-27",
-    "note": "Skenirani PDF: citat je procitan sa slike. Boduje se tek kad se s njim slozi neovisan OCR (scripts/svijet/prijepis.mts, ocrTranscript)."
+    "note": "Skenirani PDF: citat je procitan sa slike. Boduje se tek kad se s njim slozi neovisan OCR (scripts/svijet/prijepis.mts, ocrTranscript).",
+    "ocrTranscript": {
+      "textHash": "aa06b0d167daa908918e3733337c52ffc884a2d8915e2fba393c609d42ddb04d",
+      "verifiedBy": "OCR i agent, dva neovisna citanja (nalog vlasnika 2026-12-27)",
+      "verifiedAt": "2026-12-27"
+    },
+    "original": {
+      "type": "pdf",
+      "hash": "e853bfa5892af8fa2e2d688d90fb090ef3f8a8d07af7c44ba73fa82d6b54c298"
+    }
   },
   {
     "id": "es-directrices-tfg-tfm-fcs-2026-27",

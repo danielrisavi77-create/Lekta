@@ -9811,6 +9811,16 @@
       "lastVerified": "2026-12-27"
     },
     {
+      "profileId": "es-universidad-de-zaragoza-veterinaria-masteres",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
       "profileId": "es-universidad-del-atlantico-medio-sve-area-de-comunicacion",
       "scoredMachineCheckable": 3,
       "scoredTotal": 3,
@@ -28071,8 +28081,8 @@
       "lastVerified": "2026-12-24"
     }
   ],
-  "scoredMachineCheckable": 9815,
-  "scoredTotal": 9925,
+  "scoredMachineCheckable": 9818,
+  "scoredTotal": 9928,
   "scoredNonMachineCheckable": 110,
   "nonMachineCheckableByCheckId": {
     "citation-style": 71,

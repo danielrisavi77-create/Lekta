@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "nazivnici": {
     "registriranihProfila": 2127,
-    "ledgerRedaka": 3078,
-    "ledgerJedinstvenihProfila": 2807,
+    "ledgerRedaka": 3079,
+    "ledgerJedinstvenihProfila": 2808,
     "objasnjenje": "Redaka je vise od profila jer profil s vise vrsta rada nosi po redak za svaku. Jedinstvenih profila u ledgeru je vise nego u registru jer ledger biljezi i retke koji nisu registrirani profili; oni su izdvojeni u `anomalije`."
   },
   "anomalije": {
@@ -479,6 +479,7 @@
       "es-universidad-de-zaragoza-veterinaria-grado-en-veterinaria",
       "es-universidad-de-zaragoza-veterinaria-master-universitario-en-calidad-seguridad-y-tecnologia-de-los-alimentos",
       "es-universidad-de-zaragoza-veterinaria-master-universitario-en-salud-global",
+      "es-universidad-de-zaragoza-veterinaria-masteres",
       "es-universidad-del-atlantico-medio-sve-area-de-comunicacion",
       "es-universidad-del-atlantico-medio-sve-grado-en-cine",
       "es-universidad-europea-miguel-de-cervantes-facultad-f96dcf-master-modalidad-hibrida-y-virtual",
@@ -711,7 +712,7 @@
       "trgovacko-pravo"
     ]
   },
-  "generatedAt": "2026-12-27T15:02:00.401Z",
-  "generatedFromCommit": "72ce23555d22898d0f764b3ab91969b0eaaa86e3",
+  "generatedAt": "2026-12-27T15:13:57.139Z",
+  "generatedFromCommit": "247d12633dd5b7cb4c7280031f962bc1b3c0c9d7",
   "generator": "npm run status"
 }

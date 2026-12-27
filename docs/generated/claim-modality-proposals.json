@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "rules": 9925,
-  "units": 6407,
+  "rules": 9928,
+  "units": 6410,
   "proposals": [
     {
       "sourceId": "adu-montaza-diplomski",
@@ -53859,6 +53859,97 @@
       ],
       "ruleIds": [
         "es-universidad-de-zaragoza-fcsh-master-universitario-en-psicologia-general-sanitaria--line-spacing"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "es-desarrollo-tfm-2013",
+      "checkId": "font",
+      "sourcePage": "str. 1",
+      "value": [
+        "Times New Roman"
+      ],
+      "quote": "se redactará con una letra Times New Roman de 12 puntos y un interlineado de 1.5",
+      "ruleCount": 1,
+      "profileIds": [
+        "es-universidad-de-zaragoza-veterinaria-masteres"
+      ],
+      "ruleIds": [
+        "es-universidad-de-zaragoza-veterinaria-masteres--font"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "es-desarrollo-tfm-2013",
+      "checkId": "font-size",
+      "sourcePage": "str. 1",
+      "value": [
+        12
+      ],
+      "quote": "se redactará con una letra Times New Roman de 12 puntos y un interlineado de 1.5",
+      "ruleCount": 1,
+      "profileIds": [
+        "es-universidad-de-zaragoza-veterinaria-masteres"
+      ],
+      "ruleIds": [
+        "es-universidad-de-zaragoza-veterinaria-masteres--font-size"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "es-desarrollo-tfm-2013",
+      "checkId": "line-spacing",
+      "sourcePage": "str. 1",
+      "value": 1.5,
+      "quote": "se redactará con una letra Times New Roman de 12 puntos y un interlineado de 1.5",
+      "ruleCount": 1,
+      "profileIds": [
+        "es-universidad-de-zaragoza-veterinaria-masteres"
+      ],
+      "ruleIds": [
+        "es-universidad-de-zaragoza-veterinaria-masteres--line-spacing"
       ],
       "proposedModality": "directive",
       "proposedScope": "body",

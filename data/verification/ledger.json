@@ -143687,5 +143687,41 @@
     "sourcePage": "str. 8",
     "quote": "carattere Times New Roman, corpo 12, interlinea 1,5",
     "note": "Citat strojno potvrden u registriranoj snimci; vrijednost i citat procitao agent po nalogu vlasnika 2026-12-27. Covjek izvor nije pojedinacno citao."
+  },
+  {
+    "id": "led-es-universidad-de-zaragoza-veterinaria-masteres--font-verified-2026-12-27",
+    "ruleId": "es-universidad-de-zaragoza-veterinaria-masteres--font",
+    "profileId": "es-universidad-de-zaragoza-veterinaria-masteres",
+    "action": "verified",
+    "actor": "agent (nalog vlasnika 2026-12-27)",
+    "timestamp": "2026-12-27",
+    "sourceId": "es-desarrollo-tfm-2013",
+    "sourcePage": "str. 1",
+    "quote": "se redactará con una letra Times New Roman de 12 puntos y un interlineado de 1.5",
+    "note": "Citat strojno potvrden u registriranoj snimci; vrijednost i citat procitao agent po nalogu vlasnika 2026-12-27. Covjek izvor nije pojedinacno citao."
+  },
+  {
+    "id": "led-es-universidad-de-zaragoza-veterinaria-masteres--font-size-verified-2026-12-27",
+    "ruleId": "es-universidad-de-zaragoza-veterinaria-masteres--font-size",
+    "profileId": "es-universidad-de-zaragoza-veterinaria-masteres",
+    "action": "verified",
+    "actor": "agent (nalog vlasnika 2026-12-27)",
+    "timestamp": "2026-12-27",
+    "sourceId": "es-desarrollo-tfm-2013",
+    "sourcePage": "str. 1",
+    "quote": "se redactará con una letra Times New Roman de 12 puntos y un interlineado de 1.5",
+    "note": "Citat strojno potvrden u registriranoj snimci; vrijednost i citat procitao agent po nalogu vlasnika 2026-12-27. Covjek izvor nije pojedinacno citao."
+  },
+  {
+    "id": "led-es-universidad-de-zaragoza-veterinaria-masteres--line-spacing-verified-2026-12-27",
+    "ruleId": "es-universidad-de-zaragoza-veterinaria-masteres--line-spacing",
+    "profileId": "es-universidad-de-zaragoza-veterinaria-masteres",
+    "action": "verified",
+    "actor": "agent (nalog vlasnika 2026-12-27)",
+    "timestamp": "2026-12-27",
+    "sourceId": "es-desarrollo-tfm-2013",
+    "sourcePage": "str. 1",
+    "quote": "se redactará con una letra Times New Roman de 12 puntos y un interlineado de 1.5",
+    "note": "Citat strojno potvrden u registriranoj snimci; vrijednost i citat procitao agent po nalogu vlasnika 2026-12-27. Covjek izvor nije pojedinacno citao."
   }
 ]

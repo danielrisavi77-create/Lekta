@@ -4155,6 +4155,84 @@
         "verifiedHash": "0b1d15eb06c6dcced5686b354423fc9632b7c4e1505c7b07f6e95761fdc21cd8"
       }
     ],
+    "es-universidad-de-zaragoza-veterinaria-masteres": [
+      {
+        "ruleId": "es-universidad-de-zaragoza-veterinaria-masteres--font",
+        "checkId": "font",
+        "value": [
+          "Times New Roman"
+        ],
+        "category": "format",
+        "label": "Font",
+        "modality": "directive",
+        "scope": "body",
+        "modalitySource": "agent-read",
+        "authority": "program-page",
+        "sourceId": "es-desarrollo-tfm-2013",
+        "sourcePage": "str. 1",
+        "quote": "se redactará con una letra Times New Roman de 12 puntos y un interlineado de 1.5",
+        "machineCheckable": true,
+        "autoFixable": false,
+        "fixerId": null,
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
+        "reviewedBy": null,
+        "lastVerified": "2026-12-27",
+        "confirmedVia": "agent-owner-order",
+        "verifiedHash": "aa06b0d167daa908918e3733337c52ffc884a2d8915e2fba393c609d42ddb04d"
+      },
+      {
+        "ruleId": "es-universidad-de-zaragoza-veterinaria-masteres--font-size",
+        "checkId": "font-size",
+        "value": [
+          12
+        ],
+        "category": "format",
+        "label": "Veličina slova",
+        "modality": "directive",
+        "scope": "body",
+        "modalitySource": "agent-read",
+        "authority": "program-page",
+        "sourceId": "es-desarrollo-tfm-2013",
+        "sourcePage": "str. 1",
+        "quote": "se redactará con una letra Times New Roman de 12 puntos y un interlineado de 1.5",
+        "machineCheckable": true,
+        "autoFixable": false,
+        "fixerId": null,
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
+        "reviewedBy": null,
+        "lastVerified": "2026-12-27",
+        "confirmedVia": "agent-owner-order",
+        "verifiedHash": "aa06b0d167daa908918e3733337c52ffc884a2d8915e2fba393c609d42ddb04d"
+      },
+      {
+        "ruleId": "es-universidad-de-zaragoza-veterinaria-masteres--line-spacing",
+        "checkId": "line-spacing",
+        "value": 1.5,
+        "category": "format",
+        "label": "Prored",
+        "modality": "directive",
+        "scope": "body",
+        "modalitySource": "agent-read",
+        "authority": "program-page",
+        "sourceId": "es-desarrollo-tfm-2013",
+        "sourcePage": "str. 1",
+        "quote": "se redactará con una letra Times New Roman de 12 puntos y un interlineado de 1.5",
+        "machineCheckable": true,
+        "autoFixable": false,
+        "fixerId": null,
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
+        "reviewedBy": null,
+        "lastVerified": "2026-12-27",
+        "confirmedVia": "agent-owner-order",
+        "verifiedHash": "aa06b0d167daa908918e3733337c52ffc884a2d8915e2fba393c609d42ddb04d"
+      }
+    ],
     "es-universidad-politecnica-de-valencia-culturabbaa-grados-en-bellas-artes-conservacion-y-restauracion-de-bienes-culturales-y-diseno-y-tecnologias-creativas": [
       {
         "ruleId": "es-universidad-politecnica-de-valencia-culturabbaa-grados-en-bellas-artes-conservacion-y-restauracion-de-bienes-culturales-y-diseno-y-tecnologias-creativas--font",

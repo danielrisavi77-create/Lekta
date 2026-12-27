@@ -10,7 +10,7 @@
   },
   "counts": {
     "E": 474,
-    "D": 1899,
+    "D": 1900,
     "B": 371,
     "C": 29,
     "A": 34
@@ -23,7 +23,7 @@
     "A": 34
   },
   "countsByLegalDepartment": {
-    "D": 554,
+    "D": 555,
     "E": 126
   },
   "proofNotes": {
@@ -1096,6 +1096,7 @@
     "es-universidad-de-zaragoza-veterinaria-grado-en-veterinaria": "D",
     "es-universidad-de-zaragoza-veterinaria-master-universitario-en-calidad-seguridad-y-tecnologia-de-los-alimentos": "D",
     "es-universidad-de-zaragoza-veterinaria-master-universitario-en-salud-global": "D",
+    "es-universidad-de-zaragoza-veterinaria-masteres": "D",
     "es-universidad-del-atlantico-medio-sve-area-de-comunicacion": "D",
     "es-universidad-del-atlantico-medio-sve-grado-en-cine": "D",
     "es-universidad-europea-miguel-de-cervantes-facultad-c04152-diplomski": "D",
