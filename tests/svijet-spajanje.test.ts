@@ -8,6 +8,8 @@ import { citatBezOsobe, imaIme, nazivBezOsobe } from '../discovery/svijet/osobe.
 import { jePravilo, sastaviPojmove } from '../discovery/svijet/pojmovi.mjs';
 // @ts-expect-error alat je obican .mjs bez tipova
 import { oblikovanje } from '../discovery/svijet/pretrazi.mjs';
+// @ts-expect-error alat je obican .mjs bez tipova
+import { spojiIsteWebove } from '../scripts/svijet-crawler/registar.mjs';
 
 const ustanove = [{ id: 'xx-a', jezici: ['sl'], sastavnice: [
   { id: 'xx-a-sve', naziv: 'Sveuciliste', web: 'https://www.a.xx/' }, { id: 'xx-a-fk', naziv: 'Fakultet', web: 'https://fk.a.xx/' },
@@ -92,5 +94,11 @@ describe('zajednicki rjecnik', () => {
       expect((x[k] as string[]).length, `${jezik}.${k}`).toBeGreaterThan(0);
       expect((x[k] as string[]).every((w) => w.trim().length > 1 || /[\u3000-\u9fff]/.test(w)), `${jezik}.${k}`).toBe(true);
     }
+  });
+
+  it('jedinice na istoj adresi u sjemenu su jedan web, a odjeli na istom hostu nisu', () => {
+    const popis = [['bth', 'https://www.u.hr/'], ['odh', 'http://u.hr'], ['a', 'https://u.hr/a/'], ['b', 'https://u.hr/b'], ['f', 'https://f.u.hr/']].map(([id, url]) => ({ id, url }));
+    expect(spojiIsteWebove(popis)).toEqual([{ ...popis[0], uz: ['odh'] }, popis[2], popis[3], popis[4]]);
+    expect(popis[0]).not.toHaveProperty('uz');
   });
 });

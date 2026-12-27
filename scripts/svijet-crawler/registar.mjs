@@ -33,3 +33,17 @@ export async function ustanove(drzava) {
   if (nadjeno.size !== ukupno) throw new Error(`ROR ${drzava}: ${nadjeno.size} od ${ukupno} ustanova`);
   return [...nadjeno.values()];
 }
+
+export const host = (url) => new URL(url).hostname.replace(/^www\./, '');
+
+/** Isti web u istoj drzavi cita se jednom; ostale jedinice navodi `uz`. */
+export function spojiIsteWebove(popis) {
+  const po = new Map();
+  for (const x of popis) {
+    const u = new URL(x.url);
+    const k = `${host(x.url)}${u.pathname.replace(/\/+$/, '')}${u.search}`;
+    if (po.has(k)) (po.get(k).uz ??= []).push(x.id);
+    else po.set(k, { ...x });
+  }
+  return [...po.values()];
+}

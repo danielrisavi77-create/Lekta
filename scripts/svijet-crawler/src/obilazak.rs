@@ -14,7 +14,7 @@ use std::time::{Duration, Instant};
 use tokio::sync::Semaphore;
 
 #[derive(Deserialize, Clone, Debug)]
-pub struct Ustanova { pub id: String, pub drzava: String, pub jezik: String, pub url: String }
+pub struct Ustanova { pub id: String, pub drzava: String, pub jezik: String, pub url: String, #[serde(default)] pub uz: Vec<String> }
 
 /// `ukupno` vrijedi za ustanovu, a `zahtjeva` i `po_hostu` (bez uputa) za svaki njezin host: fakultet na poddomeni ima svoj broj.
 #[derive(Clone)]
@@ -37,8 +37,8 @@ impl Zapis {
     pub fn na_redu(&self, krug: u32) -> bool { matches!(self.vrsta, Vrsta::Pocetna | Vrsta::Mapa) || krug.saturating_sub(self.krug) >= 1 << self.mirno.min(3) }
 }
 
-#[derive(Serialize, Default, Debug)]
-pub struct Ishod { pub id: String, pub drzava: String, pub stanje: String, pub zahtjeva: usize, pub hostova: usize, pub upute: usize, pub mozda: usize, pub skenova: usize, pub vanjskih: usize, pub sekundi: f64, #[serde(skip_serializing_if = "Vec::is_empty")] pub propusteno: Vec<(String, String)>, #[serde(skip)] pub zapisi: Vec<Zapis> }
+#[derive(Serialize, Default, Debug, Clone)]
+pub struct Ishod { pub id: String, pub drzava: String, pub stanje: String, pub zahtjeva: usize, pub hostova: usize, pub upute: usize, pub mozda: usize, pub skenova: usize, pub vanjskih: usize, pub sekundi: f64, /** Pocetna adresa nakon preusmjeravanja. */ pub web: String, #[serde(skip_serializing_if = "Option::is_none")] pub isto: Option<String>, #[serde(skip_serializing_if = "Vec::is_empty")] pub propusteno: Vec<(String, String)>, #[serde(skip)] pub zapisi: Vec<Zapis> }
 
 #[derive(PartialEq, Eq, PartialOrd, Ord, Clone)]
 struct Zadatak { ocjena: u32, plitko: u32, veza: Veza, skokova: u8, ponovno: bool, zadnje: bool }
@@ -202,7 +202,7 @@ pub async fn obidi(u: Ustanova, staro: Vec<Zapis>, o: Arc<Okolina>) -> Ishod {
                 { let h = hostovi.get_mut(&ime).expect("host"); h.kvarova = 0; h.radio = true; }
                 let Some(mut s) = Url::parse(&z.veza.url).ok().and_then(|x| staro.remove(&kljuc(&x))) else { continue };
                 (s.mirno, s.krug) = (s.mirno + 1, p.krug);
-                if s.vrsta == Vrsta::Pocetna { ishod.stanje = "u redu".into() }
+                if s.vrsta == Vrsta::Pocetna { (ishod.stanje, ishod.web) = ("u redu".into(), s.url.clone()) }
                 dodaj_veze(&s.veze, z.plitko, &mut red, &mut vidjeno);
                 ishod.zapisi.push(s);
             }
@@ -211,7 +211,7 @@ pub async fn obidi(u: Ustanova, staro: Vec<Zapis>, o: Arc<Okolina>) -> Ishod {
                 s.krug = p.krug;
                 let url = Url::parse(&s.url).expect("url");
                 if let Some(prije) = staro.remove(&kljuc(&Url::parse(&z.veza.url).expect("url"))) { if prije.sha == s.sha { s.mirno = prije.mirno + 1 } }
-                if s.vrsta == Vrsta::Pocetna { ishod.stanje = if s.veze.is_empty() { "trazi preglednik" } else { "u redu" }.into() }
+                if s.vrsta == Vrsta::Pocetna { ishod.web = s.url.clone(); ishod.stanje = if s.veze.is_empty() { "trazi preglednik" } else { "u redu" }.into() }
                 let svoja = pripada(&url, &domene, p.proba);
                 s.veze.retain_mut(|v| Url::parse(&v.url).is_ok_and(|x| pripada(&x, &domene, p.proba) || uputa_izvana(v, &x, svoja, &domene)));
                 if s.vrsta == Vrsta::Mapa { s.veze.retain(|v| v.vrsta != Vrsta::Mapa || { mapa += 1; mapa <= 8 }) }
