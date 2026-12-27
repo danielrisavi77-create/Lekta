@@ -2,10 +2,10 @@
 
 Stil: **Brojčani stil citiranja (službene upute Odjela za kemiju u Osijeku)** (token `kemos-brojcani`)
 Izvor: Upute za pisanje završnog / diplomskog rada, Sveučilište u Osijeku, Odjel za kemiju (lipanj 2024.) (`kemos-upute-radovi-2024`)
-Snapshot: `data/sources/kemos/kemos-upute-radovi-2024.pdf` (hash `c4e0f565e130...`)
+Snapshot: `data/sources/kemos/kemos-upute-radovi-2024.txt` (hash `697bd8e30313...`)
 
 ## knjiga  [str. 11] (worked-example)
-Otvori PDF: `data/sources/kemos/kemos-upute-radovi-2024.pdf#page=11`
+Otvori PDF: `data/sources/kemos/kemos-upute-radovi-2024.txt#page=11`
 ```
 TEMPLATE: {authors}, {title}, {publisher}, {place}, {year}[[, p. {pages}]].
 QUOTE   : 2. E. Wingender, Gene Regulation in Eukaryotes, VCH, Weinheim, 1993, p. 215.   [grep: OK]
@@ -16,7 +16,7 @@ NAPOMENA: Redni broj '2.' je pozicijska oznaka popisa literature i nije dio pred
 ```
 
 ## poglavlje  [str. 11] (derived)
-Otvori PDF: `data/sources/kemos/kemos-upute-radovi-2024.pdf#page=11`
+Otvori PDF: `data/sources/kemos/kemos-upute-radovi-2024.txt#page=11`
 ```
 TEMPLATE: {authors}, {title}, u: {container}, {publisher}, {place}, {year}[[, p. {pages}]].
 QUOTE   : *primjere, citata i bilješki pogledajte u posebnom prilogu – prilog 3.   [grep: OK]
@@ -25,7 +25,7 @@ NAPOMENA: Ekstrakcija ne sadrzi primjer za poglavlje u knjizi ili zborniku (puni
 ```
 
 ## clanak  [str. 11] (worked-example)
-Otvori PDF: `data/sources/kemos/kemos-upute-radovi-2024.pdf#page=11`
+Otvori PDF: `data/sources/kemos/kemos-upute-radovi-2024.txt#page=11`
 ```
 TEMPLATE: {authors}, {title}. {container} {year}, {volume}, {pages}.
 QUOTE   : 1. M. Martins-Costa, J. M. Anglada, J. S. Francisco M. Ruiz-López, The Aqueous Surface as   [grep: OK]
@@ -37,7 +37,7 @@ NAPOMENA: Nastavak prelomljenih redaka u izvoru: 'an Efficient Transient Stop fo
 ```
 
 ## mrezni  [str. 11] (worked-example)
-Otvori PDF: `data/sources/kemos/kemos-upute-radovi-2024.pdf#page=11`
+Otvori PDF: `data/sources/kemos/kemos-upute-radovi-2024.txt#page=11`
 ```
 TEMPLATE: {title}. URL: {url} ({accessed})
 QUOTE   : 3. Hrvatsko knjižničarsko društvo. URL: http://www.hkdrustvo.hr/ (10.11.2024.)   [grep: OK]
@@ -48,7 +48,7 @@ NAPOMENA: Redni broj '3.' je pozicijska oznaka popisa i nije dio predloska. Prim
 ```
 
 ## zavrsni  [str. 10] (derived)
-Otvori PDF: `data/sources/kemos/kemos-upute-radovi-2024.pdf#page=10`
+Otvori PDF: `data/sources/kemos/kemos-upute-radovi-2024.txt#page=10`
 ```
 TEMPLATE: {authors}, {title}, {institution}, {place}, {year}.
 QUOTE   : Na kraju je teksta potrebno pobrojati i napisati korištenu literatura. Djela koja su navedena u tekstu   [grep: OK]
@@ -57,7 +57,7 @@ NAPOMENA: Upute ne obraduju citiranje zavrsnih i diplomskih radova; predlozak je
 ```
 
 ## propis  [str. 11] (derived)
-Otvori PDF: `data/sources/kemos/kemos-upute-radovi-2024.pdf#page=11`
+Otvori PDF: `data/sources/kemos/kemos-upute-radovi-2024.txt#page=11`
 ```
 TEMPLATE: {title}, {container}, br. {issue}.
 QUOTE   : *primjere, citata i bilješki pogledajte u posebnom prilogu – prilog 3.   [grep: OK]

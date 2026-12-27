@@ -1,0 +1,94 @@
+Sveučilište u Zagrebu
+Prirodoslovno-matematički fakultet
+Geološki odsjek
+Ime Prezime
+NASLOV
+Seminar III
+Sveučilišni prijediplomski studij Geologija
+Mentor:
+Ime Prezime
+Zagreb, godina.II
+TEMELJNA DOKUMENTACIJSKA KARTICA
+Sveučilište u Zagrebu
+Prirodoslovno-matematički fakultet
+Geološki odsjek
+Seminar III
+NASLOV
+Ime Prezime
+Rad je izrađen: Napisati naziv i adresu zavoda/odsjeka/institucije i u kojoj je rad izrađen
+Sažetak:
+Preporuka, do 200 riječi.
+Ključne riječi: do šest riječi, redoslijed prema važnosti ovisno o temi rada
+Rad sadrži: x+VI stranica, x slika, x tablica, x literaturnih navoda i x tabli
+Jezik izvornika: hrvatski …
+Rad je pohranjen u: Središnja geološka knjižnica, Geološki odsjek, PMF
+Mentor:
+Ocjenjivači:
+Datum završnog ispita: 10. siječnja, 2016.III
+BASIC DOCUMENTATION CARD
+University of Zagreb
+Faculty of Science
+Department of Geology
+Seminar III
+TITLE
+Name Surname
+Thesis completed in:
+Abstract:
+Up to circa 200 words.
+Keywords: up to six words, ordered by significance according to the thesis content
+Seminar contains: x+VI pages, x figures, x tables, x references, and x plates
+Original in: Croatian …
+Thesis deposited in: Central Geological Library, Department of Geology, Faculty of
+Science
+Supervisor:
+Reviewers:
+Date of the final exam: January 10, 2016Ime Prezime, Seminar III Sadržaj
+IV
+Sadržaj
+Po završetku rada treba automatski stvoriti sadržaj. Za više detalja vidi predložak za
+pisanje diplomskih radova.
+Stranice do Uvoda se numeriraju rimskim brojevima, no na prvu stranicu i stranicu
+sa zahvalama (ako je imate) ne pišete broj stranice, pa Temeljna dokumentacijska kartica
+ima numeraciju II odnosno III. Ukoliko će vaš rad sadržavati Table i Priloge, oni slijede na
+kraju rada i također se numeriraju rimskim brojevima, s time da se njihova numeracija
+nastavlja na ovu iz prvog dijela.
+Prikazana struktura rada predstavlja preporučeni osnovni oblik, koji treba
+prilagoditi vlastitom radu i njegovom sadržaju, ovisno o temi rada!Ime Prezime, Seminar III Uvod
+1
+1. Uvod
+Koristiti Times New Roman, font 12, prored 1,5. Prvi odlomak svakog poglavlja se ne
+uvlači, dok ostali imaju uvlaku. Prva stranica Uvoda numerira se arapskim bojem 1.
+Za detalje o pisanju uvoda i ostalih poglavlja vidi upute za pisanje diplomskih
+radova.Ime Prezime, Seminar III Pregled dosadašnjih istraživanja
+2
+2. Pregled dosadašnjih istraživanjaIme Prezime, Seminar III Materijali i metode istraživanja
+3
+3. Materijali i metode istraživanjaIme Prezime, Seminar III Rezultati
+4
+4. RezultatiIme Prezime, Seminar III Rasprava
+5
+5. RaspravaIme Prezime, Seminar III Zaključak
+6
+6. Zaključak
+Preporučuje se duljina sažetka od jedne stranice.Ime Prezime, Seminar III Literatura
+7
+7. Literatura
+Popis literature navodi se na kraju rada. Redoslijed navođenja literature je abecedni. Ovdje
+je primjer kako se pišu reference, ali za više detalja o pisanju referenci pogledajte
+predložak za pisanje diplomskih radova:
+BANNER, J.L. (2004): Radiogenic isotopes: systematics and applications to earth surface
+processes and chemical stratigraphy. Earth-Science Reviews, 65, 141–149.Ime Prezime, Seminar III Prilozi
+V
+8. Table
+Ovisno o temi rada, ukoliko imate veći broj fotografija ili fotomikrografija, da se ne bi
+previše opterećivao tekst rada (Rezultati) i isti zbog toga bio nepregledan, bolje je izdvojiti
+ih u poglavlje Table, a u tekstu se pozivati na njih, slično kao i na slike ili tablice.
+Preporuka je da poglavlje Table printate obostrano, tako da opis Table 1 bude na
+lijevoj strani, a slike Table 1 na desnoj.Ime Prezime, Seminar III Prilozi
+VI
+TABLA 1
+1 Opis slike…
+2 Opis slike…
+3 Opis slike.Ime Prezime, Seminar III Prilozi
+VII
+TABLA 1

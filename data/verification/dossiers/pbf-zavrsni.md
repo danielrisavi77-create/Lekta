@@ -52,7 +52,7 @@ Scored ukupno: 13. Vec ljudski potvrdjeno: 0. Za audit (bulk): 13. Needs-recheck
 - Vrijednost: `true`
 - Autoritet: program-page
 - Izvor: pbf-upute-zavrsni-2025 - odjeljak Pisanje završnog rada
-- Snapshot: `data/sources/pbf/pbf-upute-zavrsni-2025.docx`
+- Snapshot: `data/sources/pbf/pbf-upute-zavrsni-2025.txt`
 - Citat: "Predložak također sadrži i obavezan izgled naslovne i početnih stranica rada (temeljne dokumentacijske kartice na hrvatskom i engleskom jeziku te sadržaj), kod kojih postavke teksta također nije dozvoljeno mijenjati."
 
 ### heading-rules - Oblikovanje naslova po razinama
@@ -66,7 +66,7 @@ Scored ukupno: 13. Vec ljudski potvrdjeno: 0. Za audit (bulk): 13. Needs-recheck
 - Vrijednost: `["uvod","teorijski dio","zakljucak","literatura"]`
 - Autoritet: program-page
 - Izvor: pbf-upute-zavrsni-2025 - odjeljak Pisanje završnog rada
-- Snapshot: `data/sources/pbf/pbf-upute-zavrsni-2025.docx`
+- Snapshot: `data/sources/pbf/pbf-upute-zavrsni-2025.txt`
 - Citat: "Ukoliko se piše TEORIJSKI završni rad, obvezni su sljedeći dijelovi rada tj. poglavlja: naslov rada, sažetak, uvod, teorijski dio, zaključak i popis literature."
 
 ### abstract-length - Sažetak do 150 riječi (hrvatski i engleski)
@@ -94,6 +94,6 @@ Scored ukupno: 13. Vec ljudski potvrdjeno: 0. Za audit (bulk): 13. Needs-recheck
 - Vrijednost: `{"captionPosition":{"table":"above","figure":"below"}}`
 - Autoritet: program-page
 - Izvor: pbf-upute-zavrsni-2025 - odjeljak Obrada rezultata
-- Snapshot: `data/sources/pbf/pbf-upute-zavrsni-2025.docx`
+- Snapshot: `data/sources/pbf/pbf-upute-zavrsni-2025.txt`
 - Citat: "Naziv tablice se piše iznad tablice."
 

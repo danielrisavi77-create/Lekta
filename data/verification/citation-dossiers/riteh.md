@@ -2,10 +2,10 @@
 
 Stil: **Numeričko citiranje u uglatim zagradama (službene upute RiTeh)** (token `riteh`)
 Izvor: Upute za izradu završnog i diplomskog rada (Tehnički fakultet u Rijeci) (`riteh-upute-radovi-2025`)
-Snapshot: `data/sources/riteh/riteh.pdf` (hash `017dda8a9896...`)
+Snapshot: `data/sources/riteh/riteh.txt` (hash `268517cfb9e3...`)
 
 ## knjiga  [str. 7] (worked-example)
-Otvori PDF: `data/sources/riteh/riteh.pdf#page=7`
+Otvori PDF: `data/sources/riteh/riteh.txt#page=7`
 ```
 TEMPLATE: {authors}: "{title}", {publisher}, {place}, {year}.
 QUOTE   : [1] Poor, H.: “An Introduction to Signal Detection and Estimation”, Springer-Verlag, New York,   [grep: OK]
@@ -16,7 +16,7 @@ NAPOMENA: Autori family-first s inicijalima (Prezime, I.), vise autora odvojeno 
 ```
 
 ## clanak  [str. 7] (worked-example)
-Otvori PDF: `data/sources/riteh/riteh.pdf#page=7`
+Otvori PDF: `data/sources/riteh/riteh.txt#page=7`
 ```
 TEMPLATE: {authors}: "{title}", {container}[[, Vol. {volume}]][[, No. {issue}]][[, pp. {pages}]], {year}.
 QUOTE   : Frequency Signals”, IEEE Trans. Ind. Electron., Vol. 44, No. 2, pp. 258-264, 1997.   [grep: OK]
@@ -27,7 +27,7 @@ NAPOMENA: Naziv casopisa, zatim Vol. (godiste), No. (broj), pp. (raspon stranica
 ```
 
 ## mrezni  [str. 7] (worked-example)
-Otvori PDF: `data/sources/riteh/riteh.pdf#page=7`
+Otvori PDF: `data/sources/riteh/riteh.txt#page=7`
 ```
 TEMPLATE: {authors}: "{title}", s Interneta, {url}, {accessed}.
 QUOTE   : [4] Ally, M.: “Osnovne obrazovne teorije online učenja”, s Interneta,   [grep: OK]
@@ -38,7 +38,7 @@ NAPOMENA: Uz internetsku adresu obvezno se navode autor citiranog materijala i t
 ```
 
 ## zavrsni  [str. 7] (worked-example)
-Otvori PDF: `data/sources/riteh/riteh.pdf#page=7`
+Otvori PDF: `data/sources/riteh/riteh.txt#page=7`
 ```
 TEMPLATE: {authors}: "{title}", doktorska disertacija, {institution}, {place}, {year}.
 QUOTE   : [3] Williams, J.: “Narrow-band Analyzer”, doktorska disertacija, Dept. Elect. Eng., Harvard Univ.,   [grep: OK]
@@ -49,7 +49,7 @@ NAPOMENA: Jedini primjer studentskog/kvalifikacijskog rada u izvoru je doktorska
 ```
 
 ## poglavlje  [str. 6] (derived)
-Otvori PDF: `data/sources/riteh/riteh.pdf#page=6`
+Otvori PDF: `data/sources/riteh/riteh.txt#page=6`
 ```
 TEMPLATE: {authors}: "{title}", u: {editor} (ur.), {container}, {publisher}, {place}, {year}.
 QUOTE   : [1] Prezime1, I1.; Prezime2, I2.; Prezime3, I3.: “Naslov knjige“, Izdavač, mjesto izdavanja, godina.   [grep: OK]
@@ -58,7 +58,7 @@ NAPOMENA: Izvor ne daje primjer poglavlja u uredjenoj knjizi/zborniku. Predlozak
 ```
 
 ## propis  [str. 7] (derived)
-Otvori PDF: `data/sources/riteh/riteh.pdf#page=7`
+Otvori PDF: `data/sources/riteh/riteh.txt#page=7`
 ```
 TEMPLATE: {title}, {container}[[, br. {issue}]], {year}.
 QUOTE   : Postoje različiti izvori informacija, a kao literaturu je najbolje koristiti stručne knjige i   [grep: OK]

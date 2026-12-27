@@ -2,10 +2,10 @@
 
 Stil: **APA autor-godina, hrvatska prilagodba (službene upute KIF)** (token `kif`)
 Izvor: Upute za izradu diplomskog/specijalističkog diplomskog rada (Kineziološki fakultet Sveučilišta u Zagrebu) (`kif-upute-diplomski-2023`)
-Snapshot: `data/sources/kif/kif-upute-diplomski-zavrsni.pdf` (hash `aa87190f7f1f...`)
+Snapshot: `data/sources/kif/kif-upute-diplomski-zavrsni.txt` (hash `aed14bae827b...`)
 
 ## knjiga  [str. 16] (worked-example)
-Otvori PDF: `data/sources/kif/kif-upute-diplomski-zavrsni.pdf#page=16`
+Otvori PDF: `data/sources/kif/kif-upute-diplomski-zavrsni.txt#page=16`
 ```
 TEMPLATE: {authors} ({year}). {title}. {place}: {publisher}.
 QUOTE   : Kessler, M. (2003). Epidemiološke studije. Zagreb: Školska knjiga.   [grep: OK]
@@ -16,7 +16,7 @@ NAPOMENA: Knjiga s dva autora: 'Babi, V. i Snajder, V. (2000). Atletika. Zagreb:
 ```
 
 ## poglavlje  [str. 17] (worked-example)
-Otvori PDF: `data/sources/kif/kif-upute-diplomski-zavrsni.pdf#page=17`
+Otvori PDF: `data/sources/kif/kif-upute-diplomski-zavrsni.txt#page=17`
 ```
 TEMPLATE: {authors} ({year}). {title}. U {editor} (ur.), {container}[[ (str. {pages})]]. {place}: {publisher}.
 QUOTE   : Tokić, M. (2014). Platonova gimnastika. U I. Zagorac (ur.), O sportu drugačije   [grep: OK]
@@ -27,7 +27,7 @@ NAPOMENA: Nastavak primjera u izvoru: '(str. 25-34). Zagreb: Hrvatsko filozofsko
 ```
 
 ## clanak  [str. 17] (worked-example)
-Otvori PDF: `data/sources/kif/kif-upute-diplomski-zavrsni.pdf#page=17`
+Otvori PDF: `data/sources/kif/kif-upute-diplomski-zavrsni.txt#page=17`
 ```
 TEMPLATE: {authors} ({year}). {title}. {container}, {volume}[[({issue})]], {pages}.[[ {doiUrl}]]
 QUOTE   : Bezjak, R. i Cecić Erpič, S. (2021). The relationship between actual and self-per-   [grep: OK]
@@ -38,7 +38,7 @@ NAPOMENA: Primjer prelomljen u izvoru; cjelina: '... self-perceived physical fit
 ```
 
 ## mrezni  [str. 16] (derived)
-Otvori PDF: `data/sources/kif/kif-upute-diplomski-zavrsni.pdf#page=16`
+Otvori PDF: `data/sources/kif/kif-upute-diplomski-zavrsni.txt#page=16`
 ```
 TEMPLATE: {authors} ({year}). {title}.[[ {container}.]] {url}
 QUOTE   : le izvore možete konzultirati ovu stranicu ili priručnik Publication Manual of the   [grep: OK]
@@ -47,7 +47,7 @@ NAPOMENA: Izvor nema primjer mrezne stranice; za ostale izvore upucuje na APA st
 ```
 
 ## zavrsni  [str. 17] (worked-example)
-Otvori PDF: `data/sources/kif/kif-upute-diplomski-zavrsni.pdf#page=17`
+Otvori PDF: `data/sources/kif/kif-upute-diplomski-zavrsni.txt#page=17`
 ```
 TEMPLATE: {authors} ({year}). {title} ({container}). {institution}, {place}.
 QUOTE   : izvedbe u futsalu (doktorska disertacija). Kineziološki fakultet, Zagreb.   [grep: OK]
@@ -58,7 +58,7 @@ NAPOMENA: Sekcija izvora: 'KAKO NAVODITI DOKTORSKE, MAGISTARSKE I DIPLOMSKE RADN
 ```
 
 ## propis  [str. 15] (derived)
-Otvori PDF: `data/sources/kif/kif-upute-diplomski-zavrsni.pdf#page=15`
+Otvori PDF: `data/sources/kif/kif-upute-diplomski-zavrsni.txt#page=15`
 ```
 TEMPLATE: {title} ({year}). {container}[[, {issue}]].
 QUOTE   : Kineziološkom fakultetu koristi se American Psychological Association APA stil ci-   [grep: OK]

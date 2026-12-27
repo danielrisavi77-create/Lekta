@@ -2,10 +2,10 @@
 
 Stil: **Harvard (Pravilnik o diplomskom radu, Libertas)** (token `harvard`)
 Izvor: Pravilnik o diplomskom radu (Libertas, srpanj 2024) (`libertas-pravilnik-diplomski-2024`)
-Snapshot: `data/sources/libertas/libertas-pravilnik-diplomski-2024.pdf` (hash `38cd29c599d7...`)
+Snapshot: `data/sources/libertas/libertas-pravilnik-diplomski-2024.txt` (hash `4ad3a47b85cb...`)
 
 ## STYLE-PIN dokaz  [str. 4] (rule-text)
-Otvori PDF: `data/sources/libertas/libertas-pravilnik-diplomski-2024.pdf#page=4`
+Otvori PDF: `data/sources/libertas/libertas-pravilnik-diplomski-2024.txt#page=4`
 ```
 PIN     : izvor propisuje stil "harvard" -> format ostaje obiteljski motor
 QUOTE   : Za citiranje se preporuča koristiti američki (harvardski) stil koji je detaljnije opisan u prilogu   [grep: OK]

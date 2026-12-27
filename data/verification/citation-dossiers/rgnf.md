@@ -2,10 +2,10 @@
 
 Stil: **Harvard autor-godina (službene upute RGNF)** (token `rgnf-harvard`)
 Izvor: Predlozak za izradu završnog i diplomskog rada (Rudarsko-geološko-naftni fakultet) (`rgnf-predlozak-2022`)
-Snapshot: `data/sources/rgnf/rgnf-predlozak-2022.docx` (hash `1773255a260c...`)
+Snapshot: `data/sources/rgnf/rgnf-predlozak-2022.txt` (hash `f40cc35e91cd...`)
 
 ## knjiga  [str. 1] (worked-example)
-Otvori PDF: `data/sources/rgnf/rgnf-predlozak-2022.docx#page=1`
+Otvori PDF: `data/sources/rgnf/rgnf-predlozak-2022.txt#page=1`
 ```
 TEMPLATE: {authors} {year}. {title}.[[ {volume}. izdanje.]] {place}: {publisher}.
 QUOTE   : JOVIČIĆ, V., MILJKOVIĆ, M., NUIĆ, J., ULJIĆ, H., VUKIĆ, M. 1987. Sigurnost i tehnička zaštita u   rudarstvu. Tuzla: Univerzitetska knjiga.   [grep: OK]
@@ -16,7 +16,7 @@ NAPOMENA: Struktura: PREZIME, INICIJAL(I) AUTORA. GODINA. Naziv rada. Izdanje (a
 ```
 
 ## poglavlje  [str. 1] (derived)
-Otvori PDF: `data/sources/rgnf/rgnf-predlozak-2022.docx#page=1`
+Otvori PDF: `data/sources/rgnf/rgnf-predlozak-2022.txt#page=1`
 ```
 TEMPLATE: {authors} {year}. {title}. U: {editor} (ur.) {container}. {place}: {publisher}[[, str. {pages}]].
 QUOTE   : PREZIME, INICIJAL(I) AUTORA. GODINA. Naziv rada. Izdanje (ako nije prvo). Mjesto izdavanja: Nakladnik.   [grep: OK]
@@ -25,7 +25,7 @@ NAPOMENA: Izvor NEMA vlastiti primjer poglavlja u knjizi/zborniku. Template izve
 ```
 
 ## clanak  [str. 1] (worked-example)
-Otvori PDF: `data/sources/rgnf/rgnf-predlozak-2022.docx#page=1`
+Otvori PDF: `data/sources/rgnf/rgnf-predlozak-2022.txt#page=1`
 ```
 TEMPLATE: {authors} {year}. {title}. {container}, {volume}[[({issue})]], str. {pages}.
 QUOTE   : MATIĆ, M., PERIĆ, P. 1999. Slijeganje površine terena uzrokovan podzemnom eksploatacijom. Građevinar, 43(6), str. 5-17.   [grep: OK]
@@ -36,7 +36,7 @@ NAPOMENA: Struktura: PREZIME, INICIJAL(I) AUTORA. GODINA. Naslov clanka. Naslov 
 ```
 
 ## mrezni  [str. 1] (worked-example)
-Otvori PDF: `data/sources/rgnf/rgnf-predlozak-2022.docx#page=1`
+Otvori PDF: `data/sources/rgnf/rgnf-predlozak-2022.txt#page=1`
 ```
 TEMPLATE: {authors} {year}. {title}. URL: {url} ({accessed})
 QUOTE   : VIADUKT d.d. 2006. Tunel Sleme. URL: http://www.viadukt.hr/ tunel-sleme-desna-cijev  (3.9.2006.)   [grep: OK]
@@ -48,7 +48,7 @@ NAPOMENA: Struktura: PREZIME, INICIJAL(I) AUTORA. GODINA. Naziv teksta/web stran
 ```
 
 ## zavrsni  [str. 1] (worked-example)
-Otvori PDF: `data/sources/rgnf/rgnf-predlozak-2022.docx#page=1`
+Otvori PDF: `data/sources/rgnf/rgnf-predlozak-2022.txt#page=1`
 ```
 TEMPLATE: {authors} {year}. {title}.[[ {container}.]] {place}: {institution}[[, {issue}]].
 QUOTE   : MIKO, S., PEH, Z., ŠPARICA, M. 2001. Geokemijski atlas zapadne Hrvatske. Izvještaj. Zagreb: Institut za geološka istraživanja, 36/2001.   [grep: OK]
@@ -59,7 +59,7 @@ NAPOMENA: Ista struktura pokriva projekte, studije, elaborate, disertacije te di
 ```
 
 ## propis  [str. 1] (worked-example)
-Otvori PDF: `data/sources/rgnf/rgnf-predlozak-2022.docx#page=1`
+Otvori PDF: `data/sources/rgnf/rgnf-predlozak-2022.txt#page=1`
 ```
 TEMPLATE: {container} br. {issue}. {title}. {place}: {publisher}
 QUOTE   : NARODNE NOVINE br. 142/13. Pravilnik o istraživanju i eksploataciji mineralnih sirovina. Zagreb: Narodne novine d.d.   [grep: OK]

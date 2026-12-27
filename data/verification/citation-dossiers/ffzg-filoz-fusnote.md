@@ -2,10 +2,10 @@
 
 Stil: **Fusnotni stil Odsjeka za filozofiju (službene upute FFZG)** (token `filoz-fusnote`)
 Izvor: Upute za oblikovanje diplomskoga rada na studiju filozofije (Odsjek za filozofiju, Filozofski fakultet u Zagrebu) (`ffzg-filoz-diplomski-2019`)
-Snapshot: `data/sources/ffzg/ffzg-filoz-diplomski-2019.pdf` (hash `ba222ed21e3a...`)
+Snapshot: `data/sources/ffzg/ffzg-filoz-diplomski-2019.txt` (hash `89e53d262802...`)
 
 ## knjiga  [str. 5] (rule-text)
-Otvori PDF: `data/sources/ffzg/ffzg-filoz-diplomski-2019.pdf#page=5`
+Otvori PDF: `data/sources/ffzg/ffzg-filoz-diplomski-2019.txt#page=5`
 ```
 TEMPLATE: {authors}, {title}, {publisher}, {place}, {year}.
 QUOTE   : Prezime, Ime [autora], Naslov knjige, Izdavač, Mjesto izdavanja, godina izdavanja.   [grep: OK]
@@ -16,7 +16,7 @@ NAPOMENA: Izvor daje shematski redak (bez konkretne instance) pa je kind rule-te
 ```
 
 ## poglavlje  [str. 5] (rule-text)
-Otvori PDF: `data/sources/ffzg/ffzg-filoz-diplomski-2019.pdf#page=5`
+Otvori PDF: `data/sources/ffzg/ffzg-filoz-diplomski-2019.txt#page=5`
 ```
 TEMPLATE: {authors}, „{title}”, u: {editor} (ur.), {container}, {publisher}, {place}, {year}, str. {pages}.
 QUOTE   : Prezime, Ime [autora], „Naslov rada/poglavlja iz zbornika/knjige“, u: Prezime, Ime   [grep: OK]
@@ -25,7 +25,7 @@ NAPOMENA: Nastavak prelomljenog retka u izvoru: '[urednika/autora] (ur.), Naslov
 ```
 
 ## clanak  [str. 5] (rule-text)
-Otvori PDF: `data/sources/ffzg/ffzg-filoz-diplomski-2019.pdf#page=5`
+Otvori PDF: `data/sources/ffzg/ffzg-filoz-diplomski-2019.txt#page=5`
 ```
 TEMPLATE: {authors}, „{title}”, {container}, {volume}[[ ({issue})]], {year}, str. {pages}.
 QUOTE   : Prezime, Ime [autora], „Naslov rada“, Naslov časopisa, XX (X) [godište časopisa (svezak/broj   [grep: OK]
@@ -34,7 +34,7 @@ NAPOMENA: Nastavak prelomljenog retka u izvoru: 'casopisa)], godina izdavanja, s
 ```
 
 ## mrezni  [str. 5] (rule-text)
-Otvori PDF: `data/sources/ffzg/ffzg-filoz-diplomski-2019.pdf#page=5`
+Otvori PDF: `data/sources/ffzg/ffzg-filoz-diplomski-2019.txt#page=5`
 ```
 TEMPLATE: {authors}, „{title}”, {url} (pristup: {accessed}).
 QUOTE   : Prezime, Ime [autora], „Naslov teksta“, internetska adresa (pristup: [datum pristupa]).   [grep: OK]
@@ -43,7 +43,7 @@ NAPOMENA: Vrijedi za tekstove s internetskih stranica koji nisu objavljeni u zna
 ```
 
 ## zavrsni  [str. 5] (derived)
-Otvori PDF: `data/sources/ffzg/ffzg-filoz-diplomski-2019.pdf#page=5`
+Otvori PDF: `data/sources/ffzg/ffzg-filoz-diplomski-2019.txt#page=5`
 ```
 TEMPLATE: {authors}, {title}, {institution}, {place}, {year}.
 QUOTE   : Prezime, Ime [autora], Naslov knjige, Izdavač, Mjesto izdavanja, godina izdavanja.   [grep: OK]
@@ -52,7 +52,7 @@ NAPOMENA: Upute Odsjeka za filozofiju NE obraduju citiranje zavrsnih/diplomskih 
 ```
 
 ## propis  [str. 5] (derived)
-Otvori PDF: `data/sources/ffzg/ffzg-filoz-diplomski-2019.pdf#page=5`
+Otvori PDF: `data/sources/ffzg/ffzg-filoz-diplomski-2019.txt#page=5`
 ```
 TEMPLATE: {title}, {container}[[, {issue}]][[, {year}]].
 QUOTE   : Prezime, Ime [autora], „Naslov rada“, Naslov časopisa, XX (X) [godište časopisa (svezak/broj   [grep: OK]

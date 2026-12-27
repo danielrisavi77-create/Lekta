@@ -2,10 +2,10 @@
 
 Stil: **Vancouver (ICMJE, službene upute SFZG)** (token `vancouver`)
 Izvor: Naputak za tehničko oblikovanje i izradu diplomskog rada na Stomatološkom fakultetu Sveučilišta u Zagrebu (`sfzg-naputak-diplomski-2024`)
-Snapshot: `data/sources/sfzg/sfzg-naputak-diplomski-2024.pdf` (hash `830c7620b5aa...`)
+Snapshot: `data/sources/sfzg/sfzg-naputak-diplomski-2024.txt` (hash `74db747372e1...`)
 
 ## STYLE-PIN dokaz  [str. 9] (rule-text)
-Otvori PDF: `data/sources/sfzg/sfzg-naputak-diplomski-2024.pdf#page=9`
+Otvori PDF: `data/sources/sfzg/sfzg-naputak-diplomski-2024.txt#page=9`
 ```
 PIN     : izvor propisuje stil "vancouver" -> format ostaje obiteljski motor
 QUOTE   : prema International Committee of Medical Journal Editors – ICMJE (ranije Vancouverski stil).   [grep: OK]

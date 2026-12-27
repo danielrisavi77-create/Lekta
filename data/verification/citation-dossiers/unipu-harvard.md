@@ -2,10 +2,10 @@
 
 Stil: **Harvard autor-godina (službene upute FET Pula)** (token `harvard`)
 Izvor: Naputak za izradu završnih i diplomskih radova (Fakultet ekonomije i turizma, Sveučilište Jurja Dobrile u Puli) (`fet-naputak-radovi`)
-Snapshot: `data/sources/unipu/fet-naputak-radovi.pdf` (hash `68059a4cab8c...`)
+Snapshot: `data/sources/unipu/fet-naputak-radovi.txt` (hash `898c005be3f3...`)
 
 ## knjiga  [str. 10] (worked-example)
-Otvori PDF: `data/sources/unipu/fet-naputak-radovi.pdf#page=10`
+Otvori PDF: `data/sources/unipu/fet-naputak-radovi.txt#page=10`
 ```
 TEMPLATE: {authors} ({year}.) {title}.[[ {volume}.]] {place}: {publisher}.
 QUOTE   : NEVILLE, C. (2010.) The Complete Guide to Referencing and Avoiding Plagiarism.   [grep: NEMA EKSTRAKCIJE]
@@ -16,7 +16,7 @@ NAPOMENA: Popis literature, knjiga jedan autor (str. 10). Obrazac: 'PREZIME, Ini
 ```
 
 ## clanak  [str. 11] (worked-example)
-Otvori PDF: `data/sources/unipu/fet-naputak-radovi.pdf#page=11`
+Otvori PDF: `data/sources/unipu/fet-naputak-radovi.txt#page=11`
 ```
 TEMPLATE: {authors} ({year}.) {title}. {container}. {volume}[[ ({issue})]]. str. {pages}.
 QUOTE   : TEFTS, K. i BLAKSEE, S. (2000.) Did you hear the one about Boolean operators?   [grep: NEMA EKSTRAKCIJE]
@@ -27,7 +27,7 @@ NAPOMENA: Clanak u tiskanome casopisu (str. 11). Obrazac: 'PREZIME, Inicijal ime
 ```
 
 ## mrezni  [str. 11] (worked-example)
-Otvori PDF: `data/sources/unipu/fet-naputak-radovi.pdf#page=11`
+Otvori PDF: `data/sources/unipu/fet-naputak-radovi.txt#page=11`
 ```
 TEMPLATE: {authors} ({year}.) {title}.[[ {container}. [Online] {volume} ({issue}). str.{pages}.]] Dostupno na: {url}. [Pristupljeno: {accessed}]
 QUOTE   : WILSON, J. (1995.) Enter the cyberpunk librarian: future directions in cyberspace.   [grep: NEMA EKSTRAKCIJE]
@@ -38,7 +38,7 @@ NAPOMENA: Clanak u online casopisu (str. 11). Obrazac: '... Naziv casopisa. [Onl
 ```
 
 ## poglavlje  [str. 10] (derived)
-Otvori PDF: `data/sources/unipu/fet-naputak-radovi.pdf#page=10`
+Otvori PDF: `data/sources/unipu/fet-naputak-radovi.txt#page=10`
 ```
 TEMPLATE: {authors} ({year}.) {title}. U: {editor} (ur.) {container}[[ (str. {pages})]]. {place}: {publisher}.
 QUOTE   : PREZIME, Inicijal imena. (godina izdanja.) Naslov knjige italic slovima. Izdanje knjige   [grep: NEMA EKSTRAKCIJE]
@@ -47,7 +47,7 @@ NAPOMENA: Harvard dio ekstrakcije preskace stavke 3-6 popisa literature (str. 10
 ```
 
 ## zavrsni  [str. 10] (derived)
-Otvori PDF: `data/sources/unipu/fet-naputak-radovi.pdf#page=10`
+Otvori PDF: `data/sources/unipu/fet-naputak-radovi.txt#page=10`
 ```
 TEMPLATE: {authors} ({year}.) {title}. Završni rad. {place}: {institution}.
 QUOTE   : PREZIME, Inicijal imena. (godina izdanja.) Naslov knjige italic slovima. Izdanje knjige   [grep: NEMA EKSTRAKCIJE]
@@ -56,7 +56,7 @@ NAPOMENA: Naputak ne obraduje citiranje zavrsnih/diplomskih radova u popisu lite
 ```
 
 ## propis  [str. 10] (derived)
-Otvori PDF: `data/sources/unipu/fet-naputak-radovi.pdf#page=10`
+Otvori PDF: `data/sources/unipu/fet-naputak-radovi.txt#page=10`
 ```
 TEMPLATE: {title} ({year}.) {container}[[ {issue}]].
 QUOTE   : PREZIME, Inicijal imena. (godina izdanja.) Naslov knjige italic slovima. Izdanje knjige   [grep: NEMA EKSTRAKCIJE]

@@ -2,10 +2,10 @@
 
 Stil: **GRF numerički stil (službene upute za završni rad)** (token `grf`)
 Izvor: Upute za izradu završnog rada (Grafički fakultet Sveučilišta u Zagrebu) (`grf-upute-zavrsni`)
-Snapshot: `data/sources/grf/grf-upute-zavrsni.pdf` (hash `fb5934de22d9...`)
+Snapshot: `data/sources/grf/grf-upute-zavrsni.txt` (hash `564f6de524ab...`)
 
 ## knjiga  [str. 5] (derived)
-Otvori PDF: `data/sources/grf/grf-upute-zavrsni.pdf#page=5`
+Otvori PDF: `data/sources/grf/grf-upute-zavrsni.txt#page=5`
 ```
 TEMPLATE: {authors}, {title},[[ {publisher},]] {place}, {year}.
 QUOTE   : za knjige   [grep: OK]
@@ -14,7 +14,7 @@ NAPOMENA: Primjer izvora pod 'za knjige' zapravo prikazuje prilog u uredjenoj kn
 ```
 
 ## poglavlje  [str. 5] (worked-example)
-Otvori PDF: `data/sources/grf/grf-upute-zavrsni.pdf#page=5`
+Otvori PDF: `data/sources/grf/grf-upute-zavrsni.txt#page=5`
 ```
 TEMPLATE: {authors}, {title}, u {container}, ({editor}, ur.), {place}, {year}.[[ {pages}.]]
 QUOTE   : 1. D. Babić, D. Jurečić, A.Tomaš, Interakcije u doradnom procesu kao rezultat   [grep: OK]
@@ -25,7 +25,7 @@ NAPOMENA: Cijeli primjer (spojeni redci): D. Babi, D. Jureci, A.Tomas, Interakci
 ```
 
 ## clanak  [str. 5] (worked-example)
-Otvori PDF: `data/sources/grf/grf-upute-zavrsni.pdf#page=5`
+Otvori PDF: `data/sources/grf/grf-upute-zavrsni.txt#page=5`
 ```
 TEMPLATE: {authors}, {container}, {volume} ({year}), {pages}.
 QUOTE   : 3. V.D. Stanković, M. Gojo, Surf. Coat. Technol., 81 (1996), 225-232.   [grep: OK]
@@ -36,7 +36,7 @@ NAPOMENA: Casopisni oblik NE sadrzi naslov clanka; naziv casopisa je u primjeru 
 ```
 
 ## mrezni  [str. 5] (worked-example)
-Otvori PDF: `data/sources/grf/grf-upute-zavrsni.pdf#page=5`
+Otvori PDF: `data/sources/grf/grf-upute-zavrsni.txt#page=5`
 ```
 TEMPLATE: [[{authors}, ]][[{title}, ]]{url}, {accessed}.
 QUOTE   : 4. www.heidelberg.com, 11.12.2006.   [grep: OK]
@@ -47,7 +47,7 @@ NAPOMENA: Izvor uz primjer daje i pravilo: 'po redoslijedu citiranja navesti web
 ```
 
 ## zavrsni  [str. 6] (worked-example)
-Otvori PDF: `data/sources/grf/grf-upute-zavrsni.pdf#page=6`
+Otvori PDF: `data/sources/grf/grf-upute-zavrsni.txt#page=6`
 ```
 TEMPLATE: {authors}, {title}, diplomski rad, {institution}, {place}, {year}.
 QUOTE   : 5. P. Pavičić, Utjecaj gume na okoliš, doktorska disertacija, (odnosno magistarski rad,   [grep: OK]
@@ -58,7 +58,7 @@ NAPOMENA: Primjer izvora je doktorska disertacija: P. Pavici, Utjecaj gume na ok
 ```
 
 ## propis  [str. 6] (derived)
-Otvori PDF: `data/sources/grf/grf-upute-zavrsni.pdf#page=6`
+Otvori PDF: `data/sources/grf/grf-upute-zavrsni.txt#page=6`
 ```
 TEMPLATE: {title}, {container}, {issue}.
 QUOTE   : U literaturu se ne uvrštavaju skripta, bilješke s predavanja, upute proizvođača, pro-   [grep: OK]

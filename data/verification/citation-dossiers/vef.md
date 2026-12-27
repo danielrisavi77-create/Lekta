@@ -2,10 +2,10 @@
 
 Stil: **VEF autor-godina (službeni Naputak za diplomski rad)** (token `vef`)
 Izvor: Naputak za prijavu, pisanje i oblikovanje diplomskog rada (Veterinarski fakultet Sveučilišta u Zagrebu) (`vef-naputak-diplomski-2024`)
-Snapshot: `data/sources/vef/vef-naputak-diplomski-2024.pdf` (hash `de34916f3dda...`)
+Snapshot: `data/sources/vef/vef-naputak-diplomski-2024.txt` (hash `605f62187e1e...`)
 
 ## knjiga  [str. 11] (worked-example)
-Otvori PDF: `data/sources/vef/vef-naputak-diplomski-2024.pdf#page=11`
+Otvori PDF: `data/sources/vef/vef-naputak-diplomski-2024.txt#page=11`
 ```
 TEMPLATE: {authors} ({year}): {title}. [[{volume}. izd., ]]{publisher}, {place}[[, str. {pages}]].
 QUOTE   : AITKEN, I. D. (2007): Diseases of Sheep. 4. izd., Blackwell Publishing, Oxford, str. 602- 603.   [grep: OK]
@@ -16,7 +16,7 @@ NAPOMENA: Prezime autora VELIKIM slovima, inicijali s tockom i razmakom (I. D.);
 ```
 
 ## poglavlje  [str. 11] (worked-example)
-Otvori PDF: `data/sources/vef/vef-naputak-diplomski-2024.pdf#page=11`
+Otvori PDF: `data/sources/vef/vef-naputak-diplomski-2024.txt#page=11`
 ```
 TEMPLATE: {authors} ({year}): {title}. U: {container} ({editor}, Ur.), {publisher}, {place}[[, str. {pages}]].
 QUOTE   : LAMMLER, C. H., G. HAHN (1994): Streptokokken. U: Hanbdbuch der bakteriellen Infektionen   [grep: OK]
@@ -27,7 +27,7 @@ NAPOMENA: Prvi autor invertiran (Prezime, inicijali), sljedeci autor inicijali p
 ```
 
 ## clanak  [str. 10] (derived)
-Otvori PDF: `data/sources/vef/vef-naputak-diplomski-2024.pdf#page=10`
+Otvori PDF: `data/sources/vef/vef-naputak-diplomski-2024.txt#page=10`
 ```
 TEMPLATE: {authors} ({year}): {title}. {container} {volume}[[({issue})]], {pages}.
 QUOTE   : - brojčane podatke: godina izdanja knjige ili časopisa, volumen, broj i stranica članka   [grep: OK]
@@ -36,7 +36,7 @@ NAPOMENA: Izvedeno. Ekstrakcija sadrzi naslov 'Rad u casopisu:' (str. 11), ali j
 ```
 
 ## mrezni  [str. 11] (worked-example)
-Otvori PDF: `data/sources/vef/vef-naputak-diplomski-2024.pdf#page=11`
+Otvori PDF: `data/sources/vef/vef-naputak-diplomski-2024.txt#page=11`
 ```
 TEMPLATE: {authors} ({year}): {title}. [[{publisher}, ]]{place}. {url} ({accessed})
 QUOTE   : EUROPEAN EVALUATION NETWORK FOR RURAL DEVELOPMENT (2010): Working paper on   [grep: OK]
@@ -48,7 +48,7 @@ NAPOMENA: Korporativni/organizacijski autor VELIKIM slovima, godina u zagradi + 
 ```
 
 ## zavrsni  [str. 11] (derived)
-Otvori PDF: `data/sources/vef/vef-naputak-diplomski-2024.pdf#page=11`
+Otvori PDF: `data/sources/vef/vef-naputak-diplomski-2024.txt#page=11`
 ```
 TEMPLATE: {authors} ({year}): {title} (diplomski rad). {institution}, {place}.
 QUOTE   : AITKEN, I. D. (2007): Diseases of Sheep. 4. izd., Blackwell Publishing, Oxford, str. 602- 603.   [grep: OK]
@@ -57,7 +57,7 @@ NAPOMENA: Izvedeno. Naputak opisuje kako se pise diplomski rad, ali NE daje prim
 ```
 
 ## propis  [str. 11] (worked-example)
-Otvori PDF: `data/sources/vef/vef-naputak-diplomski-2024.pdf#page=11`
+Otvori PDF: `data/sources/vef/vef-naputak-diplomski-2024.txt#page=11`
 ```
 TEMPLATE: {title} ({container}, br. {issue}).
 QUOTE   : Zakon o državnoj potpori u poljoprivredi, ribarstvu i šumarstvu (Narodne novine, br. 87/02).   [grep: OK]

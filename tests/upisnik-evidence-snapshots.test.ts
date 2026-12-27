@@ -133,14 +133,18 @@ describe('Upisnik citati u registriranim snimkama', () => {
     expect(await synthetic(quote, data, { ...doc!, url })).toEqual([]);
   });
   it('DOCX citat se nalazi', async () => {
-    const registry = JSON.parse(readFileSync(resolve(root, 'data/sources/source-registry.json'), 'utf8')) as SnapshotSource[];
-    const file = JSON.parse(readFileSync(resolve(root, 'data/programs/upisnik-profile-decisions.json'), 'utf8')) as UpisnikEvidenceFile;
-    const rows = [...file.decisions, ...file.exclusions, ...(file.integratedGraduateCoverage ?? [])];
-    const row = rows.find((r) => registry.some((s) => s.url === r.evidence.sourceUrl && s.snapshotPath?.endsWith('.docx')));
-    expect(row).toBeDefined();
-    const doc = registry.find((r) => r.url === row!.evidence.sourceUrl)!;
-    const data = bytes(doc.snapshotPath!);
-    expect(await synthetic(row!.evidence.quote, data, { ...doc, url })).toEqual([]);
+    const path = 'data/sources/vub/vub-tehnicki-upute-zavrsni.docx';
+    const quote = 'Pri pisanju završnog rada potrebno je voditi računa o formalnom izgledu rada.';
+    expect(await synthetic(quote, bytes(path), source(path, bytes(path)))).toEqual([]);
+  });
+  it('tekst umjesto dokumenta nosi citat, a strojni prijepis skena bez potvrde ne nosi', async () => {
+    const path = 'data/sources/test/upute.txt';
+    const data = new TextEncoder().encode(`Prva stranica.\f${good}`);
+    const original = { type: 'pdf', hash: 'a'.repeat(64) };
+    const dulji = new TextEncoder().encode(`${good} ${'Dulji tekst stranice. '.repeat(20)}`);
+    expect(await synthetic(good, dulji, { ...source(path, dulji), original })).toEqual([]);
+    expect((await synthetic(good, dulji, { ...source(path, dulji), original: { ...original, ocr: true } })).join(' ')).toMatch(/bez OCR pratitelja/);
+    expect((await synthetic(good, data, { ...source(path, data), original })).join(' ')).toMatch(/bez OCR pratitelja/);
   });
   it('nova odluka s neregistriranim URL-om pada', async () => {
     expect((await verifyUpisnikEvidenceSnapshots(makeFile(url, good), [], () => null, empty, baseline)).join(' ')).toMatch(/nova obvezujuca odluka/);

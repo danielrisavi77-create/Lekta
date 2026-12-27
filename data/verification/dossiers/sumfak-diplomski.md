@@ -10,6 +10,6 @@ Scored ukupno: 14. Vec ljudski potvrdjeno: 13. Za audit (bulk): 1. Needs-recheck
 - Vrijednost: `{"enMaxChars":1000,"spaces":"included"}`
 - Autoritet: program-page
 - Izvor: sumfak-upute-zavrsni-diplomski-2024 - odjeljak Struktura i sadržaj završnoga i diplomskoga rada (docx bez stranica)
-- Snapshot: `data/sources/sumfak/sumfak-upute-zavrsni-diplomski-2024.docx`
+- Snapshot: `data/sources/sumfak/sumfak-upute-zavrsni-diplomski-2024.txt`
 - Citat: "Opseg je sažetka do 1000 znakova s razmacima."
 

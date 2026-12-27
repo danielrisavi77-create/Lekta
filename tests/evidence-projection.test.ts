@@ -16,7 +16,7 @@ import type { SourceIndex } from '../src/profiles/profile-rules-contract';
  */
 
 const ROOT = resolve(__dirname, '..');
-const HASHES = new Map([['test-upute', 'test-hash']]);
+const HASHES = new Map([['test-upute', ['test-hash']]]);
 const INDEX: SourceIndex = { 'test-upute': { title: 'Sluzbene upute', url: 'https://example.test/u.pdf' } };
 
 function draftEntry(over: Record<string, unknown> = {}): Record<string, unknown> {

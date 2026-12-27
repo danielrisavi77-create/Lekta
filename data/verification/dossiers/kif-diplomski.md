@@ -10,13 +10,13 @@ Scored ukupno: 13. Vec ljudski potvrdjeno: 11. Za audit (bulk): 2. Needs-recheck
 - Vrijednost: `true`
 - Autoritet: program-page
 - Izvor: kif-upute-oblikovanje-diplomski - Prilog 1. Upute za oblikovanje diplomskog rada, Openito - oblikovanje
-- Snapshot: `data/sources/kif/kif-upute-oblikovanje-diplomski.pdf`
+- Snapshot: `data/sources/kif/kif-upute-oblikovanje-diplomski.txt`
 - Citat: "poravnanje – obostrano"
 
 ### reference-count - Najmanji broj referenci
 - Vrijednost: `20`
 - Autoritet: program-page
 - Izvor: kif-upute-diplomski-2023 - str. 27, odjeljak 7 sadrzaj, LITERATURA
-- Snapshot: `data/sources/kif/kif-upute-diplomski-zavrsni.pdf`
+- Snapshot: `data/sources/kif/kif-upute-diplomski-zavrsni.txt`
 - Citat: "minimalno 20 referenci"
 

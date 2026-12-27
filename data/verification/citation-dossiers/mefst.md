@@ -2,10 +2,10 @@
 
 Stil: **Vancouver numeričko (službena Uputa MEFST)** (token `mefst`)
 Izvor: Uputa za oblikovanje diplomskoga rada (MEFST, 2021) (`mefst-uputa-diplomski-2021`)
-Snapshot: `data/sources/mefst/mefst-uputa-diplomski-2021.pdf` (hash `cf9fae26b635...`)
+Snapshot: `data/sources/mefst/mefst-uputa-diplomski-2021.txt` (hash `70fe372cd162...`)
 
 ## knjiga  [str. 16] (derived)
-Otvori PDF: `data/sources/mefst/mefst-uputa-diplomski-2021.pdf#page=16`
+Otvori PDF: `data/sources/mefst/mefst-uputa-diplomski-2021.txt#page=16`
 ```
 TEMPLATE: {authors}. {title}.[[ {volume} izdanje.]] {place}: {publisher}; {year}.
 QUOTE   : Prezime1 I1, Prezime2 I2. Naslov poglavlja. U: Autorknjigeprezime1 I1, Autorknjigeprezime2   [grep: OK]
@@ -14,7 +14,7 @@ NAPOMENA: Uputa IMA zasebnu sekciju Knjiga (sadrzaj, str. 15 dokumenta), ali ta 
 ```
 
 ## poglavlje  [str. 16] (worked-example)
-Otvori PDF: `data/sources/mefst/mefst-uputa-diplomski-2021.pdf#page=16`
+Otvori PDF: `data/sources/mefst/mefst-uputa-diplomski-2021.txt#page=16`
 ```
 TEMPLATE: {authors}. {title}. U: {editor}, urednici. {container}.[[ {volume} izdanje.]] {place}: {publisher}; {year}.[[ str. {pages}.]]
 QUOTE   : Blaxter PS, Farnsworth TP. Social health and class inequalities. U: Carter C, Peel JR, urednici.   [grep: OK]
@@ -25,7 +25,7 @@ NAPOMENA: Sekcija 'Poglavlje knjige', 'Primjer u konacnom formatu'. Verbalni pre
 ```
 
 ## clanak  [str. 13] (worked-example)
-Otvori PDF: `data/sources/mefst/mefst-uputa-diplomski-2021.pdf#page=13`
+Otvori PDF: `data/sources/mefst/mefst-uputa-diplomski-2021.txt#page=13`
 ```
 TEMPLATE: {authors}. {title}. {container}. {year};{volume}:{pages}.
 QUOTE   : Primjer (Pubmed): Zivkovic PM, Matetic A, Tadin Hadjina I, Rusic D, Vilovic M, Supe-   [grep: OK]
@@ -37,7 +37,7 @@ NAPOMENA: Sekcija 'Publikacije' propisuje redoslijed prozom: prezime + inicijal 
 ```
 
 ## mrezni  [str. 16] (worked-example)
-Otvori PDF: `data/sources/mefst/mefst-uputa-diplomski-2021.pdf#page=16`
+Otvori PDF: `data/sources/mefst/mefst-uputa-diplomski-2021.txt#page=16`
 ```
 TEMPLATE: {authors}. {title} [Internet]. {place}: {publisher}; {year} [citirano {accessed}]. Dostupno na: {url}
 QUOTE   : Diabetes Australia. Diabetes globally [Internet]. Canberra ACT: Diabetes Australia; 2012   [grep: OK]
@@ -48,7 +48,7 @@ NAPOMENA: Sekcija 'Pocetna stanica, Homepage', 'Primjer u konacnom formatu'. Ver
 ```
 
 ## zavrsni  [str. 1] (derived)
-Otvori PDF: `data/sources/mefst/mefst-uputa-diplomski-2021.pdf#page=1`
+Otvori PDF: `data/sources/mefst/mefst-uputa-diplomski-2021.txt#page=1`
 ```
 TEMPLATE: {authors}. {title} [diplomski rad]. {place}: {institution}; {year}.
 QUOTE   : Disertacije............................................................................................................................. 16   [grep: OK]
@@ -57,7 +57,7 @@ NAPOMENA: Uputa IMA sekciju Disertacije (sadrzaj, str. 16 dokumenta), ali njezin
 ```
 
 ## propis  [str. 13] (derived)
-Otvori PDF: `data/sources/mefst/mefst-uputa-diplomski-2021.pdf#page=13`
+Otvori PDF: `data/sources/mefst/mefst-uputa-diplomski-2021.txt#page=13`
 ```
 TEMPLATE: {title}. {container}[[ {issue}]].
 QUOTE   : Literatura se navodi Vancouver stilom kako je prikazano. Literatura bi trebala poglavito biti   [grep: OK]

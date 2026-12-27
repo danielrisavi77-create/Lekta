@@ -2,10 +2,10 @@
 
 Stil: **Pravne fusnote (službene upute PRAVRI)** (token `pravri-fusnote`)
 Izvor: Upute za izradu studentskih pisanih radova (PRAVRI, rev. 2023) (`pravri-upute-radovi-2023`)
-Snapshot: `data/sources/pravri/pravri-upute-radovi-2023.pdf` (hash `1943a0cbb283...`)
+Snapshot: `data/sources/pravri/pravri-upute-radovi-2023.txt` (hash `2ac6461f210e...`)
 
 ## knjiga  [str. 18] (worked-example)
-Otvori PDF: `data/sources/pravri/pravri-upute-radovi-2023.pdf#page=18`
+Otvori PDF: `data/sources/pravri/pravri-upute-radovi-2023.txt#page=18`
 ```
 TEMPLATE: {authors}, {title}[[, {volume}. izd.]], {place}, {publisher}, {year}.
 QUOTE   : Petranović, Anamari, Obligationes iuris romani: breviarum, Rijeka, Pravni fakultet Sveučilišta,   [grep: OK]
@@ -16,7 +16,7 @@ NAPOMENA: Poglavlje 6.1.1: autor (prezime, ime), naslov (podnaslov iza dvotocja)
 ```
 
 ## clanak  [str. 20] (worked-example)
-Otvori PDF: `data/sources/pravri/pravri-upute-radovi-2023.pdf#page=20`
+Otvori PDF: `data/sources/pravri/pravri-upute-radovi-2023.txt#page=20`
 ```
 TEMPLATE: {authors}, {title}, {container}[[, vol. {volume}]][[, br. {issue}]]({year})[[, str. {pages}]]
 QUOTE   : Žunić Kovačević, Nataša, Gadžo, Stjepan, Institut zakonskog poreznog jamstva nakon novele   [grep: OK]
@@ -27,7 +27,7 @@ NAPOMENA: Poglavlje 6.2: 'bitni su podatci o autoru (prezime, ime ili inicijali 
 ```
 
 ## poglavlje  [str. 20] (worked-example)
-Otvori PDF: `data/sources/pravri/pravri-upute-radovi-2023.pdf#page=20`
+Otvori PDF: `data/sources/pravri/pravri-upute-radovi-2023.txt#page=20`
 ```
 TEMPLATE: {authors}, {title}, u: {editor} (eds.), {container}, {place}, {publisher}, {year}.[[, str. {pages}.]]
 QUOTE   : Benacchio, Gian Antonio,Winkler, Sandra, The Europeanisation of Law : Imposition or Natural   [grep: OK]
@@ -39,7 +39,7 @@ NAPOMENA: Poglavlje 6.2.1 (Clanak ili poglavlje u knjizi): autori, naslov poglav
 ```
 
 ## mrezni  [str. 20] (derived)
-Otvori PDF: `data/sources/pravri/pravri-upute-radovi-2023.pdf#page=20`
+Otvori PDF: `data/sources/pravri/pravri-upute-radovi-2023.txt#page=20`
 ```
 TEMPLATE: {authors}, {title}[[, {container}]][[, {year}]], {url} ({accessed}).
 QUOTE   : Isto se pravilo primjenjuje kod citiranje članka u časopisu (podatci o autoru (prezime, ime ili   [grep: OK]
@@ -48,7 +48,7 @@ NAPOMENA: Poglavlje 6.2.2 (Clanak s interneta) propisuje ista polja kao clanak '
 ```
 
 ## zavrsni  [str. 18] (derived)
-Otvori PDF: `data/sources/pravri/pravri-upute-radovi-2023.pdf#page=18`
+Otvori PDF: `data/sources/pravri/pravri-upute-radovi-2023.txt#page=18`
 ```
 TEMPLATE: {authors}, {title}[[, {place}]], {institution}, {year}.
 QUOTE   : 6.1.1. Kod citiranja knjige bitni su podatci o autoru (prezime, ime ili inicijali imena), naslov   [grep: OK]
@@ -57,7 +57,7 @@ NAPOMENA: Upute ne obraduju citiranje zavrsnih/diplomskih radova kao izvora. Pre
 ```
 
 ## propis  [str. 17] (derived)
-Otvori PDF: `data/sources/pravri/pravri-upute-radovi-2023.pdf#page=17`
+Otvori PDF: `data/sources/pravri/pravri-upute-radovi-2023.txt#page=17`
 ```
 TEMPLATE: {title}, {container}[[, br. {issue}]][[, str. {pages}]].
 QUOTE   : Uredba Vijeća (EZ) br. 2001/2003 od 27. studenog 2003 o nadležnosti, priznavanju i ovrsi   [grep: OK]

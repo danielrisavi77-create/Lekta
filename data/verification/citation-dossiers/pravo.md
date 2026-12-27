@@ -2,10 +2,10 @@
 
 Stil: **Pravni fakultet: pravne fusnote (službene upute)** (token `pravo-fusnote`)
 Izvor: Upute za oblikovanje i uređenje teksta i navođenje izvora (Pravni fakultet u Zagrebu) (`pravo-upute-oblikovanje-2024`)
-Snapshot: `data/sources/pravo/pravo-upute-oblikovanje-diplomski-zavrsni-2024.pdf` (hash `1917a74d113d...`)
+Snapshot: `data/sources/pravo/pravo-upute-oblikovanje-diplomski-zavrsni-2024.txt` (hash `ebb9aa281a82...`)
 
 ## knjiga  [str. 5-6] (worked-example)
-Otvori PDF: `data/sources/pravo/pravo-upute-oblikovanje-diplomski-zavrsni-2024.pdf#page=5`
+Otvori PDF: `data/sources/pravo/pravo-upute-oblikovanje-diplomski-zavrsni-2024.txt#page=5`
 ```
 TEMPLATE: {authors}, {title}[[, {volume}. izdanje]], {publisher}, {place}, {year}.
 QUOTE   : Horvat, M.; Petrak, M., Rimsko pravo, 17. izdanje, Pravni fakultet Sveučilišta u Zagrebu,   [grep: OK]
@@ -16,7 +16,7 @@ NAPOMENA: Bibliografski (popis literature) oblik BEZ stranica: 'U popisu literat
 ```
 
 ## clanak  [str. 6] (worked-example)
-Otvori PDF: `data/sources/pravo/pravo-upute-oblikovanje-diplomski-zavrsni-2024.pdf#page=6`
+Otvori PDF: `data/sources/pravo/pravo-upute-oblikovanje-diplomski-zavrsni-2024.txt#page=6`
 ```
 TEMPLATE: {authors}, {title}, {container}[[, vol. {volume}]][[, br. {issue}]], {year}.[[, str. {pages}.]]
 QUOTE   : Apostolova Maršavelski, M., O problemu porijekla rimske hipoteke, Zbornik Pravnog fakulteta   [grep: OK]
@@ -27,7 +27,7 @@ NAPOMENA: U popisu literature navode se prva i zadnja stranica clanka (str. 345-
 ```
 
 ## poglavlje  [str. 6] (worked-example)
-Otvori PDF: `data/sources/pravo/pravo-upute-oblikovanje-diplomski-zavrsni-2024.pdf#page=6`
+Otvori PDF: `data/sources/pravo/pravo-upute-oblikovanje-diplomski-zavrsni-2024.txt#page=6`
 ```
 TEMPLATE: {authors}, {title}, u: {editor} (ur.), {container}, {publisher}, {place}, {year}.[[, str. {pages}.]]
 QUOTE   : Petrak, M., The Byzantine Emperor in Medieval Dalmatian Exultets, u: Slootjes, D.;   [grep: OK]
@@ -38,7 +38,7 @@ NAPOMENA: Urednici se odvajaju tockom sa zarezom i upisuju u obliku 'Prezime, I.
 ```
 
 ## mrezni  [str. 8] (worked-example)
-Otvori PDF: `data/sources/pravo/pravo-upute-oblikovanje-diplomski-zavrsni-2024.pdf#page=8`
+Otvori PDF: `data/sources/pravo/pravo-upute-oblikovanje-diplomski-zavrsni-2024.txt#page=8`
 ```
 TEMPLATE: {authors}, {title}[[, {container}]][[, {year}.]], dostupno na: {url} ({accessed}).
 QUOTE   : Primjer: Koske, I.; Naru, F.; Beiter, P.; Wanner, I., Regulatory Management Practices in OECD   [grep: OK]
@@ -49,7 +49,7 @@ NAPOMENA: Oblik: autori, naslov, (naziv stranice/publikacije), godina, dostupno 
 ```
 
 ## propis  [str. 8-9] (worked-example)
-Otvori PDF: `data/sources/pravo/pravo-upute-oblikovanje-diplomski-zavrsni-2024.pdf#page=8`
+Otvori PDF: `data/sources/pravo/pravo-upute-oblikovanje-diplomski-zavrsni-2024.txt#page=8`
 ```
 TEMPLATE: {title}[[ (dalje u tekstu: {institution})]], {container}[[, br. {issue}]].
 QUOTE   : Primjer za navođenje zakona u bilješci: Zakon o obveznim odnosima (dalje u tekstu: ZOO),   [grep: OK]
@@ -60,7 +60,7 @@ NAPOMENA: Uvedena kratica zakona ide u polje institution (opcionalno); brojevi s
 ```
 
 ## zavrsni  [str. 5] (derived)
-Otvori PDF: `data/sources/pravo/pravo-upute-oblikovanje-diplomski-zavrsni-2024.pdf#page=5`
+Otvori PDF: `data/sources/pravo/pravo-upute-oblikovanje-diplomski-zavrsni-2024.txt#page=5`
 ```
 TEMPLATE: {authors}, {title}, {institution}, {place}, {year}.
 QUOTE   : Prezime autora, prvo slovo imena autora s točkom, naslov djela (u kurzivu), broj izdanja (ako   [grep: OK]

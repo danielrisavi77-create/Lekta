@@ -20,7 +20,6 @@ inace bi "Times New Roman 12" moglo doci iz teksta u kojem su znamenke pomijesan
 
 from __future__ import annotations
 
-import glob
 import json
 import os
 import re
@@ -29,7 +28,7 @@ import sys
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "lib"))
-from pdf_text import open_pdf  # noqa: E402  (pdfplumber, MIT; vidi scripts/lib/pdf_text.py)
+from pdf_text import domestic_documents, open_pdf  # noqa: E402  (pdfplumber, MIT; vidi scripts/lib/pdf_text.py)
 SOURCES = os.path.join(ROOT, "data", "sources")
 OUT = os.path.join(ROOT, "docs", "generated", "rule-candidates.json")
 DOSSIER_DIR = os.path.join(ROOT, "data", "verification", "rule-dossiers")
@@ -104,7 +103,7 @@ def main() -> None:
 
     candidates: list[dict] = []
     for unit_id in units:
-        for path in sorted(glob.glob(os.path.join(SOURCES, unit_id, "*.pdf"))):
+        for path in domestic_documents(os.path.join(SOURCES, unit_id)):
             candidates.extend(scan(path, unit_id))
 
     by_unit: dict[str, dict[str, int]] = {}

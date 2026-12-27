@@ -1,0 +1,139 @@
+1
+KNJIŽNICA
+UPUTE ZA IZRADU SEMINARSKOG RADA
+uredila Renata Velaj, knjižničar2
+1. O SEMINARSKOM RADU
+Seminarski rad je samostalna, stručna obrada izabrane teme. Pravilnom izradom seminarskih
+radova studenti proširuju i produbljuju znanje iz sadržaja nastavnog programa, stječu iskustvo
+u pisanju stručnih radova i samostalnom služenju aktualnom literaturom u pismenoj obradi
+teme, te se na taj način tijekom studija pravovremeno i kvalitetno pripremaju za izradu
+završnog rada.
+Studenti temu seminarskog rada odabiru sa popisa objavljenih tema ili dogovaraju s
+nastavnikom. Način izrade (struktura, metode, elementi) seminarskog rada kao i izvori
+podataka i način citiranja literature ukratko su objašnjeni u Uputama za izradu seminarskog
+rada. Predmetni nastavnici će tijekom izrade seminarskog rada u vrijeme redovitih
+konzultacija i/ili putem informatičkog sustava EduNet-a pomoći studentima savjetima i
+sugestijama oko pisanja rada ili izvora literature.
+Pripreme za pisanje rada započinju ispravnim razumijevanjem teme i u skladu s tim
+prikupljanjem relevantne literature. Literaturu će predložiti nastavnici, a studenti je mogu
+dodatno proširiti. Sljedeći korak je sastavljanje okvirnog plana rada te prikupljanje i pregled
+literature.3
+1.1. Struktura seminarskog rada
+Struktura seminarskog rada sastoji se od nekoliko elemenata:
+a) Naslov
+Naslov se navodi na naslovnoj stranici
+b) Sadržaj
+Sadržaj seminarskog rada detaljno označuje poglavlja po stranicama uključujući popis
+literature i priloge. Sadržaj se sastavlja kada je seminarski rad gotov. Izrada seminarskog rada
+u Microsoft Wordu omogućava automatsku izradu sadržaja (kazala)
+c) Uvod
+U uvodu treba navesti osnovne postavke koji će biti obrađene u seminarskom radu i
+kompoziciju rada.
+d) Izlaganje teme
+Pri izlaganju teme treba razložiti i razvijati temu seminarskog rada - objektivno, stručno i
+logički povezujući djelovanja, dokaze i misli. Pri izlaganju teme studenti se mogu služiti
+intervjuima, anketama, studijama i eksperimentima koji su strukovno i znanstveno
+utemeljeni. O metodologiji i metodama znanstvenog i stručnog istraživanja studenti mogu
+saznati više u knjigama Metodologija i tehnologija izrade znanstvenog i stručnog djela i
+Temelji znanstveno istraživačkog rada.
+Pri izlaganju se preuzimaju i navode misli, teze i zaključci drugih autora pri čemu treba voditi
+brigu o pravilnom citiranju. Citirani navodi ne bi trebali biti predugi niti bi ih smjelo biti
+previše, no preporuča se koristiti širok izbor literature i autora. Tekst izlaganja treba biti
+podijeljen na poglavlja i po potrebi na podpoglavlja koja moraju biti logički povezana, a
+svako poglavlje treba se smisleno nastavljati na prijašnje i naravno, biti povezano sa
+naslovom poglavlja.4
+e) Zaključak
+Zaključak je sistematična i skraćena sinteza rezultata i spoznaja do kojih se dolazi pri izradi
+rada. U zaključku je poželjno izraziti vlastiti stav, mišljenje i prijedloge vezane uz problem.
+Zaključak treba biti razmjerno kratak.
+f) Popis literature
+Svaki podatak koji se unosi u seminarski rad, svako znanje, teorija ili misao koju upotrijebimo
+ima svoga autora. Svaki navod drugog autora koji nije označen kao takav jest plagijat. Kod
+pisanja teksta misli drugih autora označavaju se kratkim bilješkama (fusnotama), a potpuni
+popis korištene literature navodi se u poglavlju Popis literature.
+Pravila citiranja literature u tekstu i popisu literature opisana su u Uputama za citiranje
+literature i potrebno je pridržavati ih se u potpunosti.
+g) Popis grafova, slika i tablica (ako postoje)
+h) Popis priloga ( ako postoje )
+1.2. Prikupljanje literature
+O literaturi potrebnoj za izradu seminarskog rada studentima se preporuča konzultirati s
+predmetnim nastavnikom.
+Literatura se može tražiti neposredno u knjižnicama ili putem online kataloga. Popis knjiga i
+časopisa Knjižnice RRiF Visoke škole dostupan je na internet stranici Visoke škole (Službe i
+servisi→Knjižnica→Baze podataka). Baze podataka u kojima se mogu, klasificirano po
+područjima, pretraživati publikacije koje imaju otvoren pristup nalaze se na internet
+stranici(Službe i servisi→ Knjižnica→Baze podataka).5
+2. OBLIKOVANJE SEMINARSKOG RADA
+Seminarski rad piše se u Microsoft Word Windows programu. Rad treba biti napisan u skladu
+s jezičnim i pravopisnim pravilima. Rad treba biti pisan u odlomcima (pasusima), razmak
+između odlomaka treba postaviti na 12 pt, a tekst obostrano poravnati. Veličina proreda: 1.5.
+Opseg rada, način i termin prezentacije ovise o temi i predmet su dogovora sa predmetnim
+nastavnikom.
+2.1. Font teksta
+Font teksta treba biti Times New Roman, veličine 12 s proredom 1.5, poravnat s obje strane
+uvlačenjem prvog reda pasusa. Naslovi glavnih poglavlja pišu se veličinom 14 podebljanim
+slovima (na prvom nivou). Naslovi podpoglavlja pišu se veličinom 12 malim, podebljanim
+slovima (na drugom nivou), a naslovi unutar podpoglavlja veličinom 12 malim slovima (na
+trećem nivou).
+glavni naslov poglavlja NASLOV – 14, velika slova, podebljano (1.)
+naslov podpoglavlja Naslov – 12, mala slova, podebljano (1.1.)
+naslovi unutar podpoglavlja Naslov – 12, mala slova, podebljano, koso (1.1.1.)
+Tekst koji označava slike, tablice i grafikone piše se podebljanim slovima.6
+2.2. Margine
+Margine su 3 cm sa lijeve i 2 cm sa desne strane, margine gore i dolje 2,5 cm
+2.3. Numeriranje stranica
+Stranice trebaju biti numerirane. Numeriranje započinje sa uvodom ( Uvod je stranica br. 1).
+Brojevi stranica nižu se bez prekida do kraja rada, uključujući priloge. Brojevi stranice trebaju
+biti na dnu stranice, sredina.
+2.4. Naslovna stranica
+Naslovna stranica mora sadržavati sljedeće podatke (Prilog 1) :
+RRiF VISOKA ŠKOLA ZA FINANCIJSKI MENADŽMENT (12 bold)
+PREDDILOMSKI STRUČNI STUDIJ RAČUNOVODSTVO I FINANACIJE (10) ili
+DIPLOMSKI SPECIJALISTIČKI STRUČNI STUDIJ KORPORATIVNE FINANCIJE (10)
+SEMINARSKI RAD (12)
+TEMA SEMINARSKOG RADA (12 bold)
+Naziv kolegija (12)
+Ime i prezime predmetnog nastavnika (12)
+Ime i prezime studenta (12)
+Zagreb, godina (12)
+2.5. Poglavlja
+Naslovi poglavlja moraju biti kratki i jasni te numerirani arapskim brojevima. Naslovi glavnih
+poglavlja su prvi nivo, a mogu imati podpoglavlja koja se numeriraju dvoznamenkastim
+(drugi nivo), odnosno troznamenkastim (treći nivo) brojevima, ali ne više od toga. Iza broja
+koji označuje nivo treba stajati točka (1.; 1.1. ; 1.1.1.; 1.1.2. itd.).
+Za razliku od podpoglavlja u drugom i trećem nivou, naslove glavnih poglavlja (naslove
+prvog nivoa) uvijek treba započeti na novoj stranici.7
+2.6. Tablice, slike, grafikoni
+Sve tablice, slike ili grafikoni trebaju biti numerirani arapskim brojevima. Broj, naziv i izvor
+navode se ispod tablice, slike ili grafikona :
+Tablica 1 :Kretanje stanovništva, zaposlenih i nezaposlenih (1994-2002)
+Izvor:Hrvatska gospodarska komora. URL:http://hgk.biznet.hr/hgk/tekst.php [pristupljeno 28.
+siječnja 2009.]
+Graf 1.:Kretanje stanovništva i ukupno zaposlenih, 1994-2002
+Izvor:HGK. URL:http://hgk.biznet.hr/hgk/tekst.php [pristupljeno 28. siječnja 2009.]8
+2.7. Bilješke (fusnote), citiranje i popis literature
+Svaki podatak koji se unosi u seminarski rad, svako znanje, teorija ili misao koju
+upotrijebimo ima svoga autora. Zbog javnog interesa za slobodni protok informacija
+svatko se ima pravo služiti radovima drugih autora, no time što je njihovo djelo ( ili dio
+njihovog djela ) upotrijebljeno za pisanje novog rada daje im pravo navoda autorstva.
+Svaki navod drugog autora koji nije označen kao takav jest plagijat.
+Kod pisanja teksta misli drugih autora označavaju se kratkim bilješkama (fusnotama),
+a potpuni popis korištene literature navodi se u poglavlju Popis literature.
+Pravila citiranja literature u tekstu i popisu literature opisana su u Uputama za citiranje
+literature i potrebno je pridržavati ih se u potpunosti.
+2.8. Sadržaj seminarskog rada
+Sadržaj treba napraviti automatski u wordu (generirati iz teksta).
+2.9. Uvez i broj primjeraka
+Nastavniku treba predati jedan primjerak uvezanog seminarskog rada. Iznimno, ako to
+nastavnik zatraži uz pisani treba predati i rad na CD-u.9
+Prilog 1:
+RRiF VISOKA ŠKOLA ZA FINANCIJSKI MENADŽMENT (12 bold)
+PREDDILOMSKI STRUČNI STUDIJ RAČUNOVODSTVO I FINANACIJE (10)
+ili
+DIPLOMSKI SPECIJALISTIČKI STRUČNI STUDIJ KORPORATIVNE FINANCIJE (10)
+SEMINARSKI RAD (12)
+RAČUN DOBITI I GUBITAKA (12 bold)
+Student: Ivan Ivić (12)
+Kolegij: Računovodstvo (12)
+Predmetni nastavnik: Jasna Vuk, dipl. oec., predavač (12)
+Zagreb, 2014.

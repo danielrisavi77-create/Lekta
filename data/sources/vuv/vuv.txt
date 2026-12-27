@@ -1,0 +1,702 @@
+UPUTE ZA PRIPREMU I PISANJE ZAVRŠNOG I DIPLOMSKOG
+RADA
+(stručni prijediplomski studij i stručni diplomski studij)
+Upute za pripremu i pisanje završnog i diplomskog rada služe studentima Veleučilišta u Virovitici
+kao glavna smjernica pri izradi završnih i diplomskih radova na prijediplomskoj i diplomskoj razini.
+Završni/diplomski rad predstavlja samostalno stručno djelo studenta u kome student pod
+voditeljstvom mentora obrađuje određenu temu. Tema završnog/diplomskog rada može se
+odnositi na teorijsku, praktičnu ili teorijsko-praktičnu problematiku, pri čemu je preporučljivo
+dovođenje teorijskih spoznaja u izravnu vezu s rješavanjem aktualnih praktičnih problema.
+Osnovna svrha izrade i obrane završnog/diplomskog rada je dokaz:
+✓ Sposobnosti primjene znanja stečenih tijekom studija
+✓ Sposobnosti primjene primjerenih metoda u obradi odabrane teme.
+✓ Sposobnosti korištenja relevantnih tuđih spoznaja, stavova i činjenica koje su objavljene u
+korištenoj literaturi.
+✓ Sposobnosti pravilne obrade ilustracija (tablica, grafikona, slika i crteža)
+✓ Sposobnosti i vještine pisanja stručnih radova.
+1. Priprema za izradu završnog/diplomskog rada
+1.1. Dogovor s mentorom o izboru teme završnog/diplomskog rada
+Temu završnog/diplomskog rada može predložiti student ili mentor. Naslov završnog/diplomskog
+rada student određuje u dogovoru s mentorom. Izabrana tema i predloženi sadržaj predstavljaju
+osnovni okvir za pristupanje prikupljanju literature i drugih izvora informacija i podataka koje
+student namjerava koristiti pri obradi teme i pisanju završnog/diplomskog rada.
+1.2. Prikupljanje literature i ostalih izvora
+Prikupljanje i čitanje stručne literature nužan je preduvjet daljnjega samostalnoga rada studenata.
+U prikupljanju stručne literature i ostalih izvora informacija i podataka uputno je koristiti usluge
+Knjižnice Veleučilišta u Virovitici te ostale dostupne knjižnice. Također je uputno koristiti ostale
+izvore poput online izvora kojima pripadaju razni portali, baze podataka, periodičke publikacije imonografije, ali i ostale službene internetske stranice. Prilikom prikupljanja literature putem online
+izvora studenti moraju paziti da se koristi relevantan i kvalitetan izvor. Kvaliteti
+završnog/diplomskog rada pridonijeti će i korištenje radova iz stručnih i znanstvenih časopisa,
+zbornika i s konferencija.
+1.3. Određivanje strukture završnog/diplomskog rada
+Strukturu završnog/diplomskog rada predlaže student i konačno ju određuje u dogovoru s
+mentorom, čime se osigurava sustavnost, jasnoća i uvid u temeljne probleme i područja koja će
+završni/diplomski rad obuhvaćati. Struktura završnog/diplomskog rada ovisit će o pristupu i
+metodologiji obrade odabrane teme.
+1. Naslov
+2. Zadatak završnog/diplomskog rada
+3. Sažetak i ključne riječi (na hrvatskom i engleskom jeziku)
+4. Sadržaj
+5. Uvod
+6. Razrada teme po poglavljima (broj poglavlja i potpoglavlja ovisi o obimu teme)
+7. Osvrt na mogućnosti praktične primjene
+8. Zaključak
+9. Popis literature
+10. Popis grafičkih ilustracija (tablice, grafikoni i slike)
+11. Popis korištenih alata umjetne inteligencije
+12. Prilozi (Izjava o autorstvu i Odobrenje za objavljivanje završnog/diplomskog rada u
+digitalnom repozitoriju
+*Ukoliko tema završnog/diplomskog rada osim teorijske razrade problematike obuhvaća i
+empirijsko istraživanje s osvrtom na praktičnu primjenu rezultata istraživanja, struktura
+završnog/diplomskog rada sadrži:
+1. Naslov
+2. Zadatak završnog/diplomskog rada
+3. Sažetak i ključne riječi (na hrvatskom i engleskom jeziku)
+4. Sadržaj
+5. Uvod
+6. Teorijski dio - razrada teme po poglavljima (broj poglavlja i potpoglavlja ovisi o obimu
+teme)
+7. Osvrt Empirijski dio - cilj i zadaci istraživanja, opis primijenjenih metoda i postupaka
+istraživanja te interpretacija rezultata istraživanja i rasprava
+8. Zaključak
+9. Popis literature
+10. Popis grafičkih ilustracija (tablice, grafikoni i slike)
+11. Popis korištenih alata umjetne inteligencije12. Prilozi (Izjava o autorstvu i Odobrenje za objavljivanje završnog/diplomskog rada u
+digitalnom repozitoriju
+*Sažetak i ključne riječi na engleskom jeziku nisu obavezan dio strukture završnog/diplomskog rada.
+U slučaju da se u završnom/diplomskom radu sažetak i ključne riječi navedu i na engleskom jeziku
+potrebno je poštivati pravila engleskog jezika.
+2. Pisanje završnog/diplomskog rada
+2.1. Osnovni parametri za pisanje završnog/diplomskog rada
+• Završni/diplomski rad treba biti pisan na hrvatskom jeziku te pravopisno i gramatički
+ispravan
+• vrsta papira: standardni A4 papir
+• margine: - 2,5 cm s gornje i donje strane
+- 2 cm s desne i 3 cm s lijeve strane
+• prored: - 1,5 u glavnom dijelu teksta
+- 1 u pozivnim bilješkama (fusnotama)
+• vrsta slova: Times New Roman
+• veličina slova: - font 14 u naslovnoj stranici
+- font 14 u naslovima poglavlja
+- font 12 u naslovima potpoglavlja
+- font 12 u tekstu
+- font 10 u fusnotama (pozivnim bilješkama)
+- font 10 u endnotama (krajnjim bilješkama)
+• poravnanje reda (margine): obostrano
+• uvlaka odlomka: 10 mm
+• razmak između naslova, podnaslova i teksta: 1 red
+• numeracija stranica: na desnoj strani podnožja stranice (u istom tipu i veličini slova)
+• numeracija se ne stavlja: - na naslovnu stranicu
+- na stranicu sa sadržajem
+• početak numeriranja: od uvoda (arapskim brojkama)
+• opseg rada (ne računajući naslovnu stranicu, sadržaj i priloge):
+- prijediplomski studij - između 20-35 stranica
+- diplomski studij - između 35-60 stranica
+• naslovna stranica sastoji se od: - korica (omotna ili vanjska stranica)
+- potkorica (unutarnja stranica)
+PREDLOŽAK naslovnih stranica za prijediplomsku razinu i diplomsku razinu nalazi se na
+sljedećim stranicama po rasporedu kako slijedi:
+- izgled korica – prijediplomski- Izgled potkorica – prijediplomski
+- Izgled korica – diplomski
+- Izgled potkorica - diplomski
+2.2. Naslovna stranicaVELEUČILIŠTE U VIROVITICI
+Stručni prijediplomski studij Menadžment
+IME I PREZIME STUDENTA
+NASLOV ZAVRŠNOG RADA
+ZAVRŠNI RAD
+VIROVITICA, KALENDARSKA GODINA.VELEUČILIŠTE U VIROVITICI
+Stručni prijediplomski studij Menadžment
+NASLOV ZAVRŠNOG RADA
+ZAVRŠNI RAD
+Predmet: naziv predmeta
+Mentor: Student:
+Ime i prezime (titula) Ime i prezime
+VIROVITICA, KALENDARSKA GODINA.VELEUČILIŠTE U VIROVITICI
+Stručni diplomski studij Menadžment
+IME I PREZIME STUDENTA
+NASLOV DIPLOMSKOG RADA
+DIPLOMSKI RAD
+VIROVITICA, KALENDARSKA GODINA.VELEUČILIŠTE U VIROVITICI
+Stručni diplomski studij Menadžment
+NASLOV DIPLOMSKOG RADA DIPLOMSKI RAD
+Predmet: naziv predmeta
+Mentor: Student:
+Ime i prezime (titula) Ime i prezime
+VIROVITICA, KALENDARSKA GODINA.2.3. Zadatak završnog/diplomskog rada
+Iza potkorica (ispred sažetka) u rad umetnuti zadatak završnog/diplomskog rada potpisan od
+strane mentora (obrazac 2).
+2.4. Sažetak i ključne riječi
+Na zasebnoj stranici se iza zadatka završnog/diplomskog rada, a ispred sadržaja, nalaze naslov,
+sažetak i kljucne rijeci završnog/diplomskog rada na hrvatskom i engleskom jeziku. Naslov rada
+je obavezan na hrvatskom i engleskom jeziku, dok su sažetak i ključne riječi obavezni samo na
+hrvatskom, a na engleskom po izboru. Prored u sažetku ide 1,0. Primjer stranice sažetka:
+NASLOV ZAVRŠNOG/DIPLOMSKOG RADA NA HRVATSKOM JEZIKU
+(1 red prazno)
+NASLOV ZAVRŠNOG/DIPLOMSKOG RADA NA ENGLESKOM
+JEZIKU (obavezan)
+(1 red prazno)
+SAŽETAK - Sažetak treba imati 200 do 250 riječi i piše se u jednom odlomku, u trećem
+licu i pasivu. Tekst sažetka je pisan koso (italic) vrstom slova Times New Roman i fontom
+12. U njemu se ne citira. Sažetak je jezgroviti prikaz cijelog rada te u njemu trebaju biti
+sadržane najvažnije informacije o radu. Na prvom mjestu navode se cilj i svrha rada, zatim
+se objašnjava teorijski i metodološki pristup opisu problematike. Ukoliko se radi o
+istraživanju, navode se odabrane metode i uzorak istraživanja. Na kraju se navodi glavni
+rezultat i doprinos rada.
+(1 red prazno)
+Ključne rijeci: 3 do 5 ključnih riječi
+(2 reda prazno)
+SUMMARY - Sažetak na engleskom jeziku je prijevod sažetka na hrvatskom jeziku. Tekst
+sažetka mora biti napisan na standardnom engleskom jeziku uvažavajući pravopisne i
+gramatičke norme u engleskom jeziku. Nije dopušteno napisati tekst sažetka koristeći neki
+oblik strojnog prevođenja, npr. Google prevoditelj. Sažetak na engleskom nije obavezan
+i odabir je studenta (isto je i za ključne riječi).
+(1 red prazno)
+Keywords : prijevod ključnih riječi na engleskom jeziku2.5. Sadržaj
+Sadržaj predstavlja tematski sažetak rada i daje uvid u stranice rada na kojima se nalaze naslovi
+poglavlja i potpoglavlja. Naslov „SADRŽAJ“ piše se velikim slovima centrirano na vrhu stranice font
+14, podebljano (bold). Stranica sadržaja ostaje nenumerirana. Naslovi poglavlja u sadržaju pišu se
+velikim slovima font 12. Naslovi potpoglavlja pišu se malim slovima font 12. Prored između redaka
+mora biti 1,5 i bez razmaka između odlomaka.
+Primjer sadržaja:
+SADRŽAJ (velikim slovima, podebljano, font 14, centrirano)
+(1 red prazno)
+1. UVOD (velikim slovima, font 12)……………………………………………… 1
+2. NASLOV 1 (velikim slovima, font 12)………………………………………… 2
+2.1. Podnaslov 1 (malim slovima, font 12)………………………………………. 2
+2.2. Podnaslov 2 (malim slovima, font 12)……………………………………… 3
+2.3. .......... ………………………………………………………………………………4
+3. NASLOV 2 (velikim slovima, font 12)…………………………………………. 4
+4. NASLOV............ ………………………………………………………………..5
+5. ZAKLJUČAK (velikim slovima, font 12)……………………………………… 5
+6. POPIS LITERATURE (velikim slovima, font 12)……………………………... 6
+7. POPIS ILUSTRACIJA (velikim slovima, font 12)……………………………... 7
+8. POPIS KORIŠTENIH ALATA UMJETNE INTELIGENCIJE (velikim slovima,
+font 12)……………………………...........................................................................8
+9. PRILOZI (velikim slovima, font 12)…………………………………….............9
+2.6. Uvod
+Tekst završnog/diplomskog rada započinje uvodom. Naslov „UVOD" označava se arapskim
+brojem 1. i piše se velikim slovima centrirano na vrhu stranice font 14, podebljano (bold). Uvod
+sadrži osnovne naznake teme i problema koji se u završnom/diplomskom radu obraduje, razlog
+izbora teme proučavanja, autorov pristup problemu, opis strukture i kompozicijske podjele rada
+te kratku najavu pojedinih dijelova završnog/diplomskog rada. Prva stranica uvoda označava se
+arapskim brojem 1. Prored između redaka mora biti 1,5 i bez razmaka između odlomaka.
+Primjer pisanja uvoda na temu „Transformacijsko vodstvo-vodstvo 1. stoljeća“:UVOD
+Menadžment je u svijetu poznata funkcija kojom se upravlja resursima. Ponekad ti isti resursi
+su ljudske prirode, a nekada su resursi više orijentirani u pogledu tvrtke odnosno orjentacija se
+bazira na upravljanje tvrtkama. Menadžment je isto tako i sustavni način usmjeravanja raznih
+poslova i organizacija koje se vežu za poslove, usmjeravanja ljudi odnosno ljudskih resursa te na
+posljetku upravljanje i usmjeravanje resursa proizvodima i uslugama.
+Proučavanje upravljanja ljudskim resursima odnosno potencijalima otkriva aspekte istih;
+problematiku, potencijale, prednosti i nedostatke. Upravljanje ljudskim potencijalima jedna je od
+najvažnijih funkcija modernog menadžmenta koja svoju primjenu ima na svim organizacijskim
+razinama. Njena se sustavna provedba mora odvijati sveobuhvatno na svim područjima kojima se
+u sklopu poslovnog procesa upravlja. Ljudski potencijal definira se kao ukupnost znanja,
+sposobnosti, ponašanja, socijalnih obilježja, psiholoških osobina, te realiziranih ili latentnih
+kreativnih mogućnosti ljudi u nekom društvu, organizacija ili zajednici.
+Problematika rada usmjerena je na definiranje menadžmenta ljudskim resursima te njegova
+važnost za cijelu organizaciju. U uvodnom dijelu govoriti će se o motivacijskim čimbenicima koji
+mogu poboljšati produktivnost radnog osoblja te ujedno i poboljšati financijsko stanje tvrtki i
+organizacija u kojima ti isti zaposlenici rade. Govoriti će se i o manipulaciji zaposlenika te
+problematici koja je vezana za taj isti problem te će se napraviti usporedba između već spomenute
+manipulacije sa motivacijom. Nadalje, će se govoriti o poduzećima odnosno o menadžmentu
+ljudskih potencijala u poduzećima i suvremenim organizacijama. Posebna pažnja pridonosi
+proučavanju procesa upravljanja resursima u tvrtki. Nažalost u današnje doba korupcija je sve više
+prisutna i isto tako neadekvatno etičko ponašanje menadžera i zaposlenika tvrtke. Zbog toga će se
+pažnja posvetiti i društveno odgovornom poslovanju, koje ima vrlo važnu ulogu u organizacijama
+jer se treba etički usmjeriti i poslovati što znači poštivati suradnike i pružiti im maksimalnu dozu
+poštovanja. Ova tema govori ponajviše o modernom menadžmentu te ciljevima istoga. Svrha ovoga
+rada je definirati menadžment ljudskih potencijala, pojasniti o opisati važnost motivacije u
+poslovanju, naglasiti pogrešnost manipulacije i neodgovornog ponašanja prema zaposlenicima te
+objasniti trendove i ciljeve u menadžmentu ljudskih potencijala. Pri kraju rada nalazi se tematika
+strategije menadžmenta ljudskih potencijala.
+1. Naznaka
+teme
+2. Razlog
+izbora teme
+3. Najava
+dijelova rada2.7. Razrada teme
+U razradi teme, odnosno problema koji se obrađuje, cjelokupan sadržaj teksta koji se izlaže u
+seminarskom radu treba biti smisleno raspodijeljen na poglavlja i potpoglavlja. Broj poglavlja i
+potpoglavlja ovisit će o obimu teme, odnosno problema koji se obrađuje. Naslov poglavlja piše
+se velikim slovima centrirano na vrhu stranice font 14, podebljano (bold) i označava se arapskim
+brojkama 1., 2., 3... (ovisno o broju poglavlja). Naslov potpoglavlja piše se malim slovima centrirano
+font 12, podebljano (bold) i označava se arapskim brojkama 1.1., 1.2., 1.3., ili 1.1.1., 1.1.2., 1.1.3.
+(ovisno o broju potpoglavlja). Općenito, složenost strukture rada ovisi o vrsti i odrednicama
+sadržaja koji se obrađuje, no opća preporuka glasi da radi lakšega praćenja i preglednosti teksta,
+raščlanjivanje unutar jednog poglavlja ne bi trebalo prelaziti tri razine (1.1.1. naslov potpoglavlja
+treće razine piše se malim slovima centrirano font 12). Poglavlje i potpoglavlje ne započinje na
+zasebnoj stranici. Između poglavlja/potpoglavlja i teksta stavlja se jedan prazan red i bez razmaka
+između odlomaka.
+Općenito, složenost strukture rada ovisi o vrsti i odrednicama sadržaja koji se obrađuje, no opća
+preporuka glasi: radi lakšega praćenja i preglednosti teksta, raščlanjivanje unutar jednog poglavlja
+ne bi trebalo prelaziti tri razine (1.1.1.).
+Što se tiče razrade teme studenti trebaju paziti na gramatička i pravopisna pravila hrvatskog jezika
+(npr. jezična ispravnost teksta, što čini određeni odlomak i sl.).
+2.7.1. Empirijski dio rada*
+*Ukoliko završni/diplomski rad osim teorijske razrade problematike obuhvaća i
+empirijsko istraživanje, tada empirijski dio rada sadrži:
+a) Potpoglavlje u kome se iznosi cilj i zadaci istraživanja, osnovne varijable i hipoteze
+istraživanja te opis primijenjenih metoda i postupaka istraživanja
+- naslov potpoglavlja piše se malim slovima font 12, podebljano (bold) i označava se
+arapskim brojkama
+b) Potpoglavlje u kome se iznose dobiveni rezultati istraživanja i njihova interpretacija
+- naslov potpoglavlja piše se malim slovima font 12, podebljano (bold) i označava se
+arapskim brojkama
+c) Potpoglavlje koje sadrži raspravu dobivenih rezultata s osvrtom na mogućnosti njihove
+primjene u svrhu poboljšanja prakse
+- naslov potpoglavlja piše se malim slovima font 12, podebljano (bold) i označava se
+arapskim brojkama.2.7.2. Tablice, grafikoni i slike
+Svaku tablicu, grafikon i sliku u radu treba označiti rednim brojem i naslovom slovima font 11,
+bold. Ukoliko tablica, grafikon ili slika nije autorov rad obvezno treba naznačiti izvor iz koga je
+preuzet sa svim podacima koje sadrži (font 11, italic). Ukoliko je izvor iz internetskog izvora pored
+riječi „Izvor:“ piše se naziv stranice, link na kojem je dostupan (ne duži od tri reda) i datum
+posjećenosti. No, ukoliko je duži piše se naziv stranice i oznaka pozivne bilješke u kojoj će bit
+sadržan dostupan link s datumom posjećenosti. Brojevi i slova u tablicama i grafičkim prikazima
+pišu se fontom 11. U izvoru se pišu podaci prema primjerima. Ukoliko radite neku novu grafičku
+ilustraciju prema podacima iz nekog izvora tada prije svih podataka stavljate „prilagođeno prema“,
+a ukoliko ste vi autor podataka (npr. proveli ste istraživanje) iz ilustracije samo tada stavljate autor
+rada u izvor.
+Primjer grafičkih prikaza može se vidjeti na sljedećem primjeru:
+Tablica 1. Broj stanovnika gradova i općina u Virovitičko-podravskoj županiji
+Izvor: Ravlić, Ž. (2010). Položaj žena u rukovodećim strukturama službi jedinica lokalne i područne
+(regionalne) samouprave na primjeru Virovitičko podravske županije, visoka škola za menadžment u
+turizmu i informatici u Virovitici, neobjavljeni završni rad, str. 34
+Grafikon 1. Tromjesečni obračun PDV-a
+Izvor: Državni zavod za statistiku, www.dzs.hr (21.04.2017)Tablica 2. Samoprocjena jezičnih vještina
+Izvor: Jezična putovnica – obrazac i uputstva europass1
+2.7.3. Citiranje i parafraziranje
+Citiranje je doslovno preuzimanje manjeg dijela originalnog teksta. Prilikom citiranja originalni dio
+teksta prenosi se doslovno u tekst rada uz označavanje u navodnicima. Prihvatljiv je citat do 5
+redaka teksta.
+Primjer citiranja: (doslovno preuzimanje tuđeg teksta u navodnicima)
+Jedan autor
+Pojmovi se zasnivaju na iskustvenom mišljenju kojim "gradimo takve skupove iskustvenih
+elemenata koje nikad nismo aktualno doživjeli"(Marković, 1971:272). Zakonski tekstovi citiraju
+se u samom tekstu rada, uz navođenje punog naziva propisa (kada se prvi put citira) i skraćenice
+za sve iduće citate, pri čemu se u zagradi navodi o kojemu se članku, stavku, alineji i dr. propisa
+radi.
+Dva autora
+„Korporativne društvene inicijative (akcije) su najvažnije aktivnosti koje korporacija poduzima
+kako bi podržala društvo i ostvarila svoje opredjeljenje za društveno odgovorno poslovanje“
+(Kotler i Lee, 2009:15).
+Tri autora
+„Analizu rizika možemo promatrati kao postupak u kojem su rizici iz procesa identifikacije rizika
+grupirani, filtrirani i sortirani po značaju“ (Andrijanić, Gregurek, Merkaš, 2016:161).
+1 http://europass.cedefop.europa.eu/sites/default/files/elp/UserT6zdbSAhVHQBQKHdK5BoYQ_AUIBigB&biw=
+1317&bih=611&dpr=1#tbm=isch&q=invest48563DocsImages/Dokumenti%20za%20web/Izvje%C5%A1bazaC
+DXPHZ%C4info48dkzzth%87+iertkC4%8Dki+zavbbrsh&site=webhp&source=lnms&tbm=isch&sa=X&ved=0a
+hUKEwjjoc e%20o%20provedbi%20SOZT_do% template_hr.doc (21.04.2017.)Četiri i više autora
+„Obiteljski i bračni status osobe je još jedna važna demografska varijabla, jer utječe na
+potrošačeve prioritete pri trošenju novca“ (Solomon i sur., 2015:10).
+Primjer citiranja pravnih propisa:
+"Plaća je iznos isplaćen za radnikov rad u bruto iznosu" (čl. 83. st. 1. Zakona o radu, NN 149/09.).
+Primjer citiranja sekundarnog teksta:
+Ukoliko se citira sekundarni tekst, odnosno tekst koji je kao izvor citiranja već korišten u radu iz
+kojega se citira, potrebno je navesti oba izvora (primjer: Ivić, 2009:16 prema Kovač, 2003). Prvi
+izvor je onaj kojeg je student našao, a drugi onaj koji je u tom izvoru spomenut.
+Halmi (1999:42 prema Milić, 1978:132) metodologiju promatra kao "posebnu logičku disciplinu
+čiji je zadatak proučavanje i razvijanje logičkih okvira znanstvene spoznaje, ali i istraživačkih
+sredstava i postupaka koje određena znanost ili grupa srodnih znanosti primjenjuje u svojim
+istraživanjima kako bi došla do novih znanstvenih spoznaja“.
+Metodologija se može promatrati kao "posebna logička disciplina čiji je zadatak proučavanje i
+razvijanje logičkih okvira znanstvene spoznaje, ali i istraživačkih sredstava i postupaka koje
+određena znanost ili grupa srodnih znanosti primjenjuje u svojim istraživanjima kako bi došla do
+novih znanstvenih spoznaja“ (Halmi, 1999:42 prema Milić, 1978:132).
+Primjer citiranja sa izostavljenim dijelovima teksta:
+Tekst se može citirati i tako da se s ciljem sažimanja i izdvajanja bitnoga njegovi pojedini dijelovi
+izostave. Izostavljeni dijelovi označavaju se trotočjem (...).
+Okretanje prema tradicionalnim elementima i kulturnim obrascima lokalne kulture odraz je
+suprostavljenosti dviju dimenzija: tradicionalne i nove (globalne). Friedman (2003:42)
+tradicionalnu dimenziju opisuje kao maslinu koja „...nas ukorjenjuje, usidruje i smješta nekomu
+na ovom svijetu... maslinska nam stabla daju toplinu obitelji, radost individualnosti, intimnost
+osobnih rituala... i samouvjerenost i sigurnost potrebnu da izađemo i susretnemo se s drugima...„
+a globalnu dimenziju opisuje kao Lexus koji predstavlja „ ... sva ona propupala svjetska tržišta...
+i računalne tehnologije kojima se danas služimo u potrazi za višim životnim standardom.“
+Primjer citiranja kada nisu poznati autori:
+„DOP je kratica za društvo odgovorno poslovanje. O DOP-u govorimo kada neka tvrtka, iznad
+strogo zakonom propisanih obaveza, integrira brigu za okoliš i društvo u sustav donošenja
+odluka.“ (Hrvatska gospodarska komora, 2010).
+Parafraziranje podrazumijeva uključivanje većeg dijela teksta drugog autora u vlastiti tekst.
+Prilikom parafraziranja originalni dio teksta prenosi se isključivo svojim riječima, slijedeći temeljne
+postavke originalnog teksta. Kod parafraziranja je potrebno voditi računa da parafrazirani
+(prepričani) tekst ne izgubi smisao izvornog teksta. Preuzimanje tuđih ostvarenja (tuđeg teksta)
+bez navođenja autora nedopušteno je i predstavlja plagijat. Za navođenje izvora parafraze s dva,
+tri, četiri i više autora pravila vrijede kao kod citiranja samo bez pripadajuće stranice.Primjer parafraziranja:
+Znanstvena hipoteza predstavlja misaono-teorijsku dopunu izvjesnih praznina u poznavanju
+određene pojave ili čitavog sklopa pojave čije izvjesne segmente, dijelove ili aspekte već
+poznajemo, dok u logičkom smislu hipoteza predstavlja stav, odnosno iskaz određenog
+predmetnog značenja i pretpostavljene spoznajne vrijednosti koju treba provjeriti (Šešić, 1978).
+Primjer parafraziranja istovremeno više autora:
+U literaturi se mogu naći različite vrste modela znanstvenog istraživanja koje su se razvile iz
+logički različitih misaonih postupaka, a primjenjuju se u različitim vrstama istraživanja, kao i
+njihove brojne klasifikacije (Mejovšek, 2008; Belak, 2005; Zelenika, 2000; Baban i sur., 2000;
+Mužić, 1973; Mužić, 1999; Žugaj, 1997; Ivanović, 1996).
+Literatura za koju nema imena i prezimena autora navodi se u tekstu tako da se navodi naziv
+stranice/članka i godina te za citate i stranica (ako se nalazi na više stranica).
+2.7.4. Korištenje pozivnih bilježaka (fusnota)
+U tekstu je moguće koristiti pozivne bilješke (fusnote):
+✓ eksplikativne (kao dopunska objašnjenja pojedinih dijelova teksta)
+✓ komparativne (upućuju na neki drugi izvor koji obrađuje istu ili sličnu problematiku)
+✓ dokumentarne (upućuju na korištenu literaturu) i njih NE KORISTIMO.
+Pozivne bilješke pišu se na dnu stranice odvojene crtom od glavnog teksta, označene arapskim
+brojevima koji se u tekstu pišu kronološki u neprekinutom nizu od početka do kraja rada. Zbog
+moguće nepreglednosti rada, a u svrhu izbjegavanja dugih linkova online izvore obavezno stavljati
+u fusnote za reference, za izvore grafičkih prikaza linkove duže od 3 reda staviti u fusnotu, a kraće
+linkove uz naziv i datum staviti u izvor.
+Primjeri dokumentarnih fusnota
+Početak 21. Stoljeća smatra se vremenom neizvjesnosti i porasta općeg globalnog
+nezadovoljstva u kome je otpor prema nejednakosti, siromaštvu i nametanju nemilosrdnih tržišnih
+pravila razvijenih zemalja, izražen socijalnim nemirima i lokalnim ratovima, dodatno poduprijet
+antiglobalizacijskim pokretima i djelovanjem raznovrsnih nevladinih organizacija civilnog
+društva na nacionalnim i transnacionalnoj razini koje preuzimaju protekcionistički ulogu
+korektivne naravi.2 primjer parafraziranja
+Paradigma koja zagovara individualnost, otvorenost, kritičnost i bijeg od rigidnih teorija, krajem
+prošlog stoljeća dramatično je najavila nezaustavljive društvene preokrete te duboke i dalekosežne
+promjene u vremenu kada „staro počinje umirati, a novo se još nije rodilo.“3
+primjer citiranja
+2 Milardović, A. (2004). Pod globalnim šeširom. Društva i države u tranziciji i globalizaciji. Zagreb, CPI
+3 Srića, V. (1993). Upravljanje kreativnošću, Zagreb, Školska knjiga, str. 43Primjeri eksplikativnih fusnota
+Svijet na pragu 21. stoljeća za većinu teoretičara promjena predstavlja doba razmeđe između
+modernizma i postmodernizma. Modernizam4 kao rezultat industrijalizacije, znanstveno -
+tehnološke revolucije i sveopćeg gospodarskog i civilizacijskog napretka krajem 20. stoljeća počeo
+je pokazivati vlastito naličje, a želja za mijenjanjem svijeta rezultirala je suprotnim učincima.
+Sve veći broj upozorenja usmjeren je prema globalizacijskim rizicima5 uzrokovanima globalnom
+hiperproduktivnošću koji se ogledaju u pojavi ilegalnih migracija, globalnog narkotržišta,
+globalno organiziranog kriminala i globalnog terorizma koji nadilaze mogućnost nadzora unutar
+nacionalnih država.
+Globalizacijski trend uštede na račun smanjenja troškova radne snage i otvaranja pogona u
+siromašnim zemljama i zemljama Trećeg svijeta s jeftinom radnom snagom utire put stvaranju tzv.
+slobodnih proizvodnih zona6 i povećanju profita bez odgovornosti za zagađivanje okoliša.
+Tijek ilegalnih masovnih migracija uglavnom se odvija iz nerazvijenih u razvijene zapadne
+zemlje7, pri čemu se useljavanje u "obećane" visokorazvijene zemlje može promatrati i kao rezultat
+neravnopravnog odnosa globalizatora i globaliziranih.
+Primjeri komparativnih fusnota
+Metoda analize često se koristi u ekonomskim istraživanjima u kojima se najčešće primjenjuju
+metoda kvantitativne, kvalitativne, makroekonomske i mikroekonomske analize.8
+Općenito, stav menadžera prema međunarodnom poslovanju u različitim zemljama povezan je s
+već opisanim etnocentričnim, policentričnim i egocentričnim pristupom9 prilagođavanju
+4 Pojam modernizma u širem smislu označava prijelaz iz tradicionalnog, seoskog i agrarnog društva u sekularno,
+urbano i industrijsko društvo, dok se u užem smislu odnosi na složene društvene promjene koje se zbivaju u
+postrenesansnoj Europi kao posljedica progresivne ideje temeljene na ideji slobode i kreacije. Modernizaciju u
+globalnim okvirima prate međunarodne napetosti, sukobi i ratovi, kolonijalna osvajanja, utrka u naoružanju i širenje
+jaza između bogatih i siromašnih zemalja (Spajić-Vrkaš, V., Kukoč, M., Bašić, S. (2000). Interdisciplinarni rječnik.
+Zagreb: Hrvatsko povjerenstvo za UNESCO, str. 330-331).
+5 Promišljajući posljedice različitih učinaka gobalizacije njemački sociolog Ulrich Beck društvo rizika spominje kao
+nusprodukt globalizacije i globalizma kao ideološkog okvira globalizacije (Beck, U. (2004). Moć protiv moći u doba
+globalizacije, nova svjetskopolitička ekonomija. Zagreb: Školska knjiga, str. 146)
+6 Naomi Klein slobodne proizvodne zone opisuje kao globalizacijsku epidemiju poslovanja multinacionalnih i
+transnacionalnih kompanija koje, zamjenjujući postojeću ugovornu off-shore proizvodnjom u siromašnim zemljama,
+naglasak poslovanja stavljaju na marketing u smislu prodavanja marke (imena i logotipa), a ne proizvoda. Ušteda se
+pritom ostvaruje preseljenjem proizvodnje na područja jeftine radne snage prema kojoj ne postoji gotovo nikakva
+odgovornost, čime se ugrožava socijalna ravnoteža, ne samo zemlje iz koje kompanija dolazi (zbog otpuštanja
+domicilne radne snage), nego i zemlje u koju je proizvodnja preseljena (zbog eksploatiranja jeftine radne snage),
+(Klein, N. (2002). No logo. Zagreb: VBZ, str. 150-151).
+7 Primjer ilegalnih migracija ilustriraju razvijene zemlje Europske Unije koje pokušavaju oblikovati razne akcijske
+planove za borbu protiv ilegalnih migracija, stvarati zaštitnu politiku prema azilantima i jačati suradnju sa zemljama
+preko kojih vode glavni putevi ilegalnih migracija i trgovine ljudima usmjerenu na usklađivanje demografskih kretanja
+unutar Europske Unije.
+8 Opširnije o metodama ekonomske analize u Zelenika, R. (2000). Metodologija i tehnologija izrade znanstvenog i
+stručnog djela. Rijeka: Ekonomski fakultet u Rijeci (str. 328-330).
+9 Usp. Certo, S. C., Certo, S. T. (2008). Moderni menadžment. Zagreb: Mate d.o.o., str. 121multinacionalnih kompanija novim tržištima te posljedično s doživljajem superiornosti vlastite
+menadžerske prakse ili svijesti menadžera o potrebi prilagođavanja vlastitog menadžerskog stila
+tradiciji zemlje s kojom, odnosno u kojoj kompanija posluje.
+Pokušajem određivanja i definiranja pojma globalizacije u današnje se vrijeme bave mnogi autori
+uslijed čega se u različitim izvorima mogu naći brojne i raznovrsne definicije globalizacije.10
+Pokušajem određivanja i definiranja pojma globalizacije bavili su se mnogi autori11 i stoga postoje
+brojne i raznovrsne definicije globalizacije.
+Pojam kombiniranja kvantitativnog i kvalitativnog pristupa različiti autori12 povezuju s pojmom
+triangulacije13 kao postupka koji podrazumijeva primjenu višestrukih izvora podataka, metoda ili
+teorija u procesu rješavanja problema.
+2.8. Zaključak
+Tekst završnog/diplomskog rada završava zaključkom u kojemu ukratko treba prikazati spoznaje
+do kojih se u radu došlo i njihov doprinos poboljšanju neposredne prakse. Naslov „ZAKLJUČAK“
+piše se velikim slovima centrirano na vrhu stranice font 14, podebljano (bold) i označava se
+arapskom brojkom.
+Primjer pisanja zaključka na temu „Transformacijsko vodstvo-vodstvo 1. stoljeća“:
+10 http://www.dadalos.org/globalisierung_hr/grundkurs_5.htm, (6.4.2011)
+11 Beck, 2004:46; Milardović, 2004:78, 2002:123; Stiglitz, 2004:64; Friedman, 2003:96; Gray, 2002:78; Giddens,
+1991:134.
+12 Tkalac Verčić i sur., 2010; Cohen i sur., 2007; Halmi, 2005; Mužić, 1999.
+13 Pojam triangulacije izvorno je u originalnom i doslovnom smislu vezan za tehniku fizičkog mjerenja, odnosno
+preciznog određivanja glavnih točaka kao lokacijskih markera pri geodetskoj izmjeri pomoću trokuta u kojima je
+poznata dužina jedne stranice i sva tri kuta (Anić i sur., 2002; Cohen i sur., 2007). Analogijom, triangulacijske tehnike
+u društvenim znanostima pokušavaju ocrtati ili potpunije objasniti bogatstvo i složenost ljudskog ponašanja
+proučavajući ga s više aspekata uz korištenje kvalitativnog i kvantitativnog pristupa, a prve ideje o primjeni
+triangulacije potječu od Campbella i Fiskea (1959) te Webba i suradnika (1966), a temelje se na potrebi potvrđivanja
+nalaza raznovrsnih metoda radi osnaživanja dobivenih zaključaka, poglavito kada je u pitanju primjena kvalitativnog
+pristupa istraživanjima (Milas, 2009).1. Uvodni
+dio
+zaključka
+2. Glavni
+dio zaključka
+ZAKLJUČAK
+Menadžment je u svijetu poznata funkcija kojom se upravlja resursima. Ponekad ti isti resursi
+su ljudske prirode, a nekada su resursi više orijentirani u pogledu tvrtke odnosno orjentacija se
+bazira na upravljanje tvrtkama. Menadžment je isto tako i sustavni način usmjeravanja raznih
+poslova i organizacija koje se vežu za poslove, usmjeravanja ljudi odnosno ljudskih resursa te na
+posljetku upravljanje i usmjeravanje resursa proizvodima i uslugama.
+Proučavanje upravljanja ljudskim resursima odnosno potencijalima otkriva aspekte istih;
+problematiku, potencijale, prednosti i nedostatke. Upravljanje ljudskim potencijalima jedna je od
+najvažnijih funkcija modernog menadžmenta koja svoju primjenu ima na svim organizacijskim
+razinama. Njena se sustavna provedba mora odvijati sveobuhvatno na svim područjima kojima se
+u sklopu poslovnog procesa upravlja. Ljudski potencijal definira se kao ukupnost znanja,
+sposobnosti, ponašanja, socijalnih obilježja, psiholoških osobina, te realiziranih ili latentnih
+kreativnih mogućnosti ljudi u nekom društvu, organizacija ili zajednici.
+Problematika rada usmjerena je na definiranje menadžmenta ljudskim resursima te njegova
+važnost za cijelu organizaciju. U uvodnom dijelu govoriti će se o motivacijskim čimbenicima koji
+mogu poboljšati produktivnost radnog osoblja te ujedno i poboljšati financijsko stanje tvrtki i
+organizacija u kojima ti isti zaposlenici rade. Govoriti će se i o manipulaciji zaposlenika te
+problematici koja je vezana za taj isti problem te će se napraviti usporedba između već spomenute
+manipulacije sa motivacijom. Nadalje, će se govoriti o poduzećima odnosno o menadžmentu
+ljudskih potencijala u poduzećima i suvremenim organizacijama. Posebna pažnja pridonosi
+proučavanju procesa upravljanja resursima u tvrtki. Nažalost u današnje doba korupcija je sve više
+prisutna i isto tako neadekvatno etičko ponašanje menadžera i zaposlenika tvrtke. Zbog toga će se
+pažnja posvetiti i društveno odgovornom poslovanju, koje ima vrlo važnu ulogu u organizacijama
+jer se treba etički usmjeriti i poslovati što znači poštivati suradnike i pružiti im maksimalnu dozu
+poštovanja. Ova tema govori ponajviše o modernom menadžmentu te ciljevima istoga. Svrha
+ovoga rada je definirati menadžment ljudskih potencijala, pojasniti o opisati važnost motivacije u
+poslovanju, naglasiti pogrešnost manipulacije i neodgovornog ponašanja prema zaposlenicima te
+objasniti trendove i ciljeve u menadžmentu ljudskih potencijala. Pri kraju rada nalazi se tematika
+strategije menadžmenta ljudskih potencijala.
+3. Završni
+dio
+zaključka2.9. Popis literature
+Popis korištene literature piše se iza zaključka (prije popisa ilustracija). Naslov "POPIS LITERATURE"
+piše se velikim slovima centrirano na vrhu stranice font 14, podebljano (bold) i označava se
+arapskom brojkom. Redni brojevi korištenih izvora označavaju se arapskim brojevima. U slučaju
+većeg broja raznovrsnih izvora, potrebno ih je razvrstati po skupinama: internetski izvori (stranice),
+propisi, enciklopedije, materijali stručnih organizacija i udruženja i slično. Unutar svake skupine
+izvori se nižu abecednim redom prema prvom slovu prezimena autora (u slučaju vise autora prema
+prvom slovu prezimena prvog autora). Ukoliko autor publikacije ne postoji (npr. enciklopedija),
+publikacija se navodi prema prvoj riječi naslova. Ukoliko se navodi referenca za koju nema dolje
+predstaavljen primjer, referenca se navodi prema APA standardima i smjernicama za navođenje
+literature (https://apastyle.apa.org/style-grammar-guidelines/citations).
+Primjeri navođenja literature:
+Knjige:
+1. Bahtijarević-Šiber, F. (2002). Menadžment ljudskih potencijala. Zagreb: Golden Marketing
+2. Festinger, L., Katz, D. (1953). Research Methods in Behavioral Science. New York: The
+Dryden Press
+Članci u časopisima:
+3. Boxall, P., Purcell, J. (2000). Strategic human resource management: where have we come from
+and where should we be going? International Journal of Management Reviews Vol. 2. No. 2..
+Newhampton: PRODO. str. 183-203
+4. Sekulić-Majurec, A. (2000). Kvantitativni i/ili kvalitativni pristup istraživanjima društvenih
+fenomena. Napredak vol. 141/3. Zagreb: Profil. str. 289-300
+Članci u zbornicima radova:
+5. Garača, N. (2009). Utjecaj marketinške komunikacije na razvoj ljudskih vrijednosti. U:
+Bedeković, V. (ur.) Zbornik radova Visoke škole za menadžment u turizmu i informatici u
+Virovitici. I.(1). Virovitica: Visoka škola za menadžment u turizmu i informatici. str. 21-28
+6. Karlsen, G. E. (2002). Educational policy and educational programmes in the Europian Union:
+a tool for political integration and economic competition. In: Ibanez-Matrin, J. A., Jover, G.
+(eds.) Education in Europe: polices and Politics. 2. Dordrecht: Kluwer Academic Publishers.
+str. 23-49
+Rječnici, enciklopedije i leksikoni
+7. Rječnik stranih riječi (1990). Zagreb: Nakladni zavod Matice Hrvatske Hrvatska enciklopedijaPropisi:
+8. Zakon o zaštiti tržišnog natjecanja. NN 79/09
+Elektronički izvori:
+Prezime, inicijal imena autora (ako postoji). (godina nastanka dokumenta (ako postoji)): Naslov:
+podnaslov, Potpuna URL adresa (datum pristupa dokumentu)
+Članak u elektroničkom časopisu: (bazi podataka)
+Prezime, inicijal imena autora. (godina objave časopisa): Naslov rada: podnaslov. Naslov časopisa
+oznaka sveska/godišta, broj(godina), početna-završna stranica, Potpuna URL adresa (datum
+pristupa dokumentu)
+Primjer članka u html-u:
+9. Fielding, N., Schreier, M. (2001). Introduction: On the Compatibility betwen Qualitative and
+Quantitative Research Mrthods. Qualitative Social Research, Online Journal.
+http://quvalitative-research.net/fgs-eng.htm (22.2.2022.)
+10. Petrić, K., Vranić, R. (2002). Učenje na daljinu: mogući model. Časopis Edupoint 2, br.2..
+http://edupoint.carnet.hr/casopis/aktualni/index.html (22.2.2022.)
+Primjer članka u pdf-u:
+11. Arnold, M. (2003). Libraries and early literacy: raising a reader. American Libraries 34, 8.. str.
+25-31. http://web.ebscohost.com/ehost/pdfviewer/pdfviewer?sid=c9973066-64de-4d00-bd12-
+f58ecc829694%40sessionmgr104&vid=5&hid=127 (6.11.2022.)
+12. Krlić, M., Hasnić, D. (2011). Upravljanje zaštitom u sakralnoj umjetnosti– teorijske
+pretpostavke. Vjesnik bibliotekara Hrvatske 54, br.1/2. str. 1-36.
+http://www.hkdrustvo.hr/datoteke/1145/vbh/God.54(2011) (30.9.2022.)
+Članak na mrežnoj stranici:
+Prezime, inicijal imena autora. (godina objave članka (ako postoji): Naslov: podnaslov, Potpuna
+URL adresa (datum pristupa dokumentu)
+Primjer:
+13. Lauder, J., Matheson, A. (2015). Newsplan 2000 project: completion report to the heritage
+lottery fund, http://www.bl.uk/about/cooperation/pdf/newsplan2000final.pdf (13.2.2022.)
+Primjer članka na mrežnoj stranici koji nema autora:14. Državni zavod za statistiku (2021). Kaznena djela protiv pravosuđa 1998-2008, Studije i analize
+109. http://www.dzs.hr/Hrv/publication/studije/Studije-i-analize_109.pdf (21.4.2022.)
+15. Dynamic action plan, (2022). http://www.minervaeurope.org/publications/dap/dap.pdf
+(15.11.2005.)
+16. Hrvatska gospodarska komora (2010). O projektu Indeks DOP-a. https://dop.hgk.hr/
+(22.6.2022.)
+Mrežna stranica:
+Naslov stranice. Potpuna URL adresa (datum pristupa stranici)
+Primjer:
+17. Hrvatsko knjižničarsko društvo. http://www.hkdrustvo.hr/ (15.3.2022.)
+18. Viking River Cruise, http://www.vikingcruises.com/press/press-releases/great-british- baking-
+show-sponsorship.html (28.9.2022.)
+Natuknica u elektroničkoj enciklopediji:
+Prezime, inicijal imena autora natuknice (ako postoji). Naslov natuknice. Naslov enciklopedije.
+(godina online izdavanja): Nakladnik. URL adresa (datum pristupa)
+Primjer:
+19. Book. Encyclopaedia Britannica Online. Encyclopedia Britannica, (1999).
+http://www.britannica.com/EBchecked/topic/73295/book (15.7.2022.)
+CD-ROM:
+Podaci se navode ovisno o tome radi li se o knjizi, časopisu, zborniku. Na kraju se dodaje oznaka
+[CD-ROM]
+Primjer:
+20. Čulo, M., Felber, S. (2004). Free vs. fee-based library services in Eastern Slovenia. Library
+and information in multicultural societies: proceedings / the 12th Bobcatsss symposium 26- 28
+January 2004. in Riga, Latvia. Boras: University College. str. 76-83. [CD-ROM]
+Listserv, newsgroup, e-mail:
+Prezime, inicijal imena autora (ako je poznato). Predmet poruke (subject), datum poruke ako se
+razlikuje od datuma kad je pročitana. Adresa listserv ili newslist računala poslužitelja (datum
+pristupa - čitanja poruke)Kod osobnih e-mail poruka izostavlja se adresa.
+Primjer listserv poruke:
+21. Levitt, J. Fourth discussion topic. Euro_Student_ASIST@yahoogroups.com (5.4.2003.)
+Primjer newsgroup poruke:
+22. Ferić, P. Novosti, 25.02.2022. hr.soc.grad.osijek. (15.3.2022.)
+Primjer e-mail poruke:
+23. Cameron, M. Library. Osobna poruka. (15.3.2022.)
+USMENI IZVORI
+*Ovdje se može koristiti i navesti kao izvor i npr. predavanje koje je poslušano na YouTubeu
+(postoje snimke s raznih sveučilišta gdje profesori iznose tematiku). U tom slučaju za mjesto i
+datum održavanja, navest ćete kako piše ispod zapisa, ako nema mjesta onda ide [s.l.], a ako nema
+datuma [s.a.].
+Primjer takvog predavanja: https://www.youtube.com/watch?v=hrKu6w2HLdE&t=3079s
+Ako naziv kolegija i ustanove nije vidljiv iz zapisa, ne mora ga se navesti. Važno je da na kraju bude
+navedeno u zagradi da je predavanje: [Predavanje]
+Predavanje:
+Prezime, inicijal Imena autora. Naslov predavanja. Naslov kolegija/skupa unutar kojeg je održano
+predavanje. Naziv ustanove u kojoj je održano predavanje. Mjesto, datum održanog predavanja.
+[Predavanje]
+Primjer:
+24. Arnold, T. Informacija vs podatak. Uvod u informaciju. Sveučilište J. J. Strossmayer,
+Filozofski fakultet, Odsjek za informacijske znanosti. Osijek, 5. 3. 2021. [Predavanje]
+Intervju:
+Prezime, inicijal imena intervjuirane osobe. Osobni intervju. Datum intervjua. Primjer:
+25. Jurčić, Lj. Osobni intervju (11.3.2021.)
+AUDIOVIZUALNA GRAĐA (zvučna kaseta, video kaseta, DVD, CD):
+Prezime, inicijal Imena autora. (godina izdavanja): Naslov. Mjesto: Izdavač, [Medij]
+Primjer:26. Adcock, F. (1999): The poetry quartets. London: The British Council: Bloodaxe Books, [CD]
+27. Wai, L. (2003). Yoga. Ljubljana: Videoart, [DVD]
+Alati umjetne inteligencije:
+Organizacija odgovorna za razvoj alata umjetne inteligencije (godina primjene alata). Korišteni
+alat umjetne inteligencije [opis korištenog alata]. Dostupno na: link
+Primjer:
+28. OpenAI (2025). ChatGPT [AI alat za generiranje teksta]. Dostupno na: https://openai.com
+29. Gamma Tech, Inc. (2025). Gamma [AI alat za generiranje prezentacija, web-mjesta i sl.].
+Dostupno na: https://gamma.app/hr
+2.10. Popis ilustracija
+Naslov „POPIS ILUSTRACIJA" piše se velikim slovima centrirano na vrhu stranice font 14,
+podebljano (bold) i označava se arapskom brojkom. Ilustracije obuhvaćaju tablice, grafikone i slike.
+Pojavljuje li se u radu više od jedne vrste ilustracija, popis tablica, grafikona i slika navodi se
+odvojeno.
+Primjeri navođenja ilustracija:
+Slike:
+1. Slika 1. Naziv slike
+2. Slika 2. Naziv slike...
+Tablice:
+3. Tablica 1. Naziv tablice
+4. Tablica 2. Naziv tablice...
+Grafikoni:
+5. Grafikon 1. Naziv grafikona
+6. Grafikon 2. Naziv grafikona...
+2.11. Popis korištenih alata umjetne inteligencije
+Načini na koje studenti mogu koristiti alate umjetne inteligencije opisani su u dokumentu „Upute
+o korištenju alata umjetne inteligencije za studente“ koji se nalazi na mrežnoj stranici Veleučilišta(u Priručniku za studente), poveznica: https://vuv.hr/wp-content/uploads/2024/12/UPUTE-O-
+KORIS%CC%8CTENJU-ALATA-UMJETNE-INTELIGENCIJE-ZA-STUDENTE_web.pdf. Ako su studenti
+koristili alate umjetne inteligencije poput ChatGPT-a tijekom izrade seminarskog rada, završnog
+ili diplomskog rada, potrebno je to jasno i transparentno navesti u tekstu korištenjem endnote
+(krajnje bilješke).
+Primjer navođenja korištenih alata umjetne inteligencije u tekstu:
+Upravljanje ljudskim potencijalima igra ključnu ulogu u održivom razvoju poduzeća jer doprinosi
+dugoročnoj stabilnosti i konkurentnosti. Ulaganjem u edukaciju, dobrobit zaposlenika i etičko
+poslovanje, poduzeće jača produktivnost i lojalnost radnika. Integracijom održivosti u radne
+procese, organizacije postaju inovativne i otporne na promjene, čime osiguravaju dugoročan
+uspjeh i pozitivan doprinos zajednici te okolišu.(a)
+Održivo organiziranje ljudskih potencijala uključuje ravnotežu između ekonomskih, društvenih i
+ekoloških ciljeva poduzeća. Ključno je ulagati u razvoj zaposlenika kroz edukacije i usavršavanja,
+osigurati dobre radne uvjete te poticati inkluzivnost i raznolikost. Fleksibilni oblici rada smanjuju
+stres i poboljšavaju produktivnost, dok briga o zdravlju i dobrobiti zaposlenika doprinosi
+dugoročnom uspjehu. Održive prakse, poput digitalizacije i smanjenja otpada, integriraju
+ekološku odgovornost u poslovanje. Kroz etičko upravljanje i poticanje inovacija, poduzeće stvara
+motivirano i angažirano radno okruženje, pridonoseći dugoročnom uspjehu i pozitivnom
+društvenom utjecaju.(b)
+Za svaku endnotu potrebno je navesti: korišteni alat umjetne inteligencije, godina i link, postavljeni
+upit i dobiveni odgovor. Endnote će se nalaziti na kraju cijelog teksta pisanog rada odvojene crtom
+od glavnog teksta, označene malim slovom abecede u zagradi. Endnota se piše u fontu Times
+New Roman, veličine 10 s proredom 1,0 uz obostrano poravnanje. Korišteni alat umjetne
+inteligencije, godina i link se još pišu podebljano kako bi se odvojili od pitanja i odgovora, a u
+svrhu veće preglednosti.
+Primjer popisa korištenih alata umjetne inteligencije (na sljedećoj stranici):POPIS KORIŠTENIH ALATA UMJETNE INTELIGENCIJE
+Autor rada potvrđuje da su svi korišteni alati umjetne inteligencije primijenjeni u skladu s etičkim
+standardima te da su njihovi rezultati dodatno verificirani.
+________________________
+(a) OpenAI. (2024). ChatGPT [AI alat za generiranje teksta]. Dostupno na: https://openai.com
+Pitanje:
+U kakvoj je vezi upravljanje ljudskim potencijalima i održivi razvoj poduzeća? Napiši kratak tekst do 500 riječi.
+Odgovor:
+Upravljanje ljudskim potencijalima i održivi razvoj poduzeća
+Upravljanje ljudskim potencijalima (HRM) i održivi razvoj poduzeća usko su povezani jer održivi poslovni modeli
+ovise o angažiranosti, razvoju i dobrobiti zaposlenika. Moderni koncepti održivog razvoja ne obuhvaćaju samo
+ekološke aspekte, već i društvene i ekonomske dimenzije, pri čemu ljudski kapital igra ključnu ulogu.
+1. Razvoj zaposlenika kao temelj održivosti
+Održivost poduzeća podrazumijeva dugoročnu stabilnost i konkurentnost, a to se postiže ulaganjem u znanje i vještine
+zaposlenika. Kroz sustavne edukacije, treniranje i prilike za napredovanje, poduzeća osiguravaju inovativnost i
+prilagodljivost tržišnim promjenama. Kvalitetno upravljanje ljudskim potencijalima uključuje osnaživanje
+zaposlenika, poticanje kreativnosti i pružanje prilika za cjeloživotno učenje.
+2. Zadovoljstvo zaposlenika i produktivnost
+Društveno odgovorno poslovanje prepoznaje zaposlenike kao ključne dionike, pa poduzeća koja ulažu u njihove
+potrebe bilježe veću produktivnost i lojalnost. Osiguravanje ravnoteže između poslovnog i privatnog života, pravedna
+plaća i poticajna radna atmosfera doprinose dugoročnoj održivosti poslovanja. Primjeri kompanija koje se vode ovim
+principima pokazuju da zadovoljni zaposlenici ostvaruju bolje poslovne rezultate i smanjuju fluktuaciju radne snage.
+3. Etičko poslovanje i korporativna kultura
+HRM ima važnu ulogu u oblikovanju korporativne kulture i promicanju etičkog poslovanja. Kroz transparentne
+procese zapošljavanja, rodnu ravnopravnost, uključivost i poticanje raznolikosti, poduzeća ne samo da jačaju svoju
+reputaciju, već i doprinose društvenoj održivosti. Poticajna organizacijska kultura koja promiče vrijednosti
+odgovornog poslovanja može pozitivno utjecati na motivaciju zaposlenika i percepciju brenda kod potrošača.
+4. Zdravlje i dobrobit zaposlenika
+Poduzeća koja se zalažu za održivost sve više ulažu u programe očuvanja zdravlja zaposlenika, poput inicijativa za
+mentalno zdravlje, ergonomskih radnih prostora i fleksibilnih radnih uvjeta. Takve mjere smanjuju bolovanja,
+povećavaju angažiranost i doprinose dugoročnom uspjehu kompanije.
+5. Ekološka održivost kroz HR strategije
+HRM može igrati ključnu ulogu u implementaciji ekoloških politika poduzeća. Kroz edukaciju zaposlenika o održivim
+praksama, poticanje „zelenih“ inicijativa unutar radnog okruženja i uključivanje zaposlenika u društveno odgovorne
+projekte, organizacije jačaju svoju održivost i smanjuju negativan utjecaj na okoliš.
+Zaključno, održivi razvoj poduzeća nije moguć bez strateškog upravljanja ljudskim potencijalima. Inkluzivna i
+odgovorna HR politika osigurava dugoročni rast, inovacije i pozitivan društveni utjecaj, stvarajući poduzeća koja su
+konkurentna, etična i otporna na promjene.
+(b) OpenAI. (2024). ChatGPT [AI alat za generiranje teksta]. Dostupno na: https://openai.com
+Pitanje:
+Kako organizirati ljudske potencijale na održiv način? Napiši u obliku kratkog teksta od 100 riječi.
+Odgovor:
+Održivo organiziranje ljudskih potencijala uključuje ravnotežu između ekonomskih, društvenih i ekoloških ciljeva
+poduzeća. Ključno je ulagati u razvoj zaposlenika kroz edukacije i usavršavanja, osigurati dobre radne uvjete te
+poticati inkluzivnost i raznolikost. Fleksibilni oblici rada smanjuju stres i poboljšavaju produktivnost, dok briga o
+zdravlju i dobrobiti zaposlenika doprinosi dugoročnom uspjehu. Održive prakse, poput digitalizacije i smanjenja
+otpada, integriraju ekološku odgovornost u poslovanje. Kroz etičko upravljanje i poticanje inovacija, poduzeće stvara
+motivirano i angažirano radno okruženje, pridonoseći dugoročnom uspjehu i pozitivnom društvenom utjecaju.2.11.1. Etička napomena
+Studenti su odgovorni za provjeru točnosti i pouzdanosti informacija dobivenih putem alata
+umjetne inteligencije te za ispravljanje mogućih pristranosti i netočnosti. Na kraju rada može se
+dodati napomena o etičnosti korištenja AI alata: „Autor rada potvrđuje da su svi korišteni alati
+umjetne inteligencije primijenjeni u skladu s etičkim standardima te da su njihovi rezultati dodatno
+verificirani.“ Odgovornost za sadržaj generiran pomoću alata umjetne inteligencije leži na
+studentima koji su te alate koristili pri izradi svojih radova. Važno je napomenuti kako studenti
+prilikom korištenja alata umjetne inteligencije ne smiju unositi osjetljive ili privatne podatke koji
+nisu u skladu s odgovarajućim normama i zakonodavnim okvirom.
+2.12. Prilozi
+Prilozi obuhvaćaju sve eventualne dokumente koji su potrebni za dodatno obrazlaganje teme
+seminarskog rada kao što su skenirani dokumenti, određeni obrasci i slično. Svi prilozi u pdf verziji
+se spajaju s finalom verzijom rada u pdf-u stavljajući ih na kraj rada. Kada je rad gotov šalje se
+predmetnom nastavniku u wordu-u i u pdf/A verziji sa svim prilozima ukoliko ih ima.
+Izjavu o autorstvu (obrazac 5) i Odobrenje za objavljivanje završnog/diplomskog rada (obrazac 6)
+u digitalnom repozitoriju student ispunjava s točnim podacima i potpisuje vlastoručno te ih prilaže
+kao zadnje stranice završnog/diplomskog rada. Navedeni dokumenti preuzimaju se s internetske
+stranice Veleučilišta gdje se nalaze i Upute za pripremu i pisanje završnog/diplomskog rada.
+3. Obrana završnog/diplomskog rada
+Prije javne obrane student je dužan predati završni / diplomski rad u PDF/A formatu tajniku
+Povjerenstva za završni i diplomski rad, te ga pohraniti u Digitalni akademski arhiv i
+repozitorij (sustav Dabar).
+Završni/diplomski rad student brani uz korištenje Power Point prezentacije (predložak treba
+preuzeti s web stranice Veleučilišta) koja treba sadržavati:
+prikaz glavnih dijelova završnog/diplomskog rada
+prikaz osnovnih spoznaja i zaključaka do kojih se u radu došloprikaz autorove primjene teorijskog dijela problematike u neposrednoj praksi.
+Opseg prezentacije: - prijediplomski studij 10-15 slajdova (10 minuta)
+- diplomski studij 10-15 slajdova (15 minuta).

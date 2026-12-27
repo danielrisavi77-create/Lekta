@@ -2,10 +2,10 @@
 
 Stil: **Fusnotni stil Bogoslovske smotre (službene upute KBF)** (token `kbf-fusnote`)
 Izvor: Upute za izradu završnoga i diplomskoga rada (Katolički bogoslovni fakultet Sveučilišta u Zagrebu) (`kbf-upute-zavrsni-diplomski-2017`)
-Snapshot: `data/sources/kbf/kbf-upute-zavrsni-diplomski-2017.pdf` (hash `be1213970cdb...`)
+Snapshot: `data/sources/kbf/kbf-upute-zavrsni-diplomski-2017.txt` (hash `4335941ed2b8...`)
 
 ## knjiga  [str. 9] (worked-example)
-Otvori PDF: `data/sources/kbf/kbf-upute-zavrsni-diplomski-2017.pdf#page=9`
+Otvori PDF: `data/sources/kbf/kbf-upute-zavrsni-diplomski-2017.txt#page=9`
 ```
 TEMPLATE: {authors}, {title}, {place}, {year}.
 QUOTE   : Željko MARDEŠIĆ, Rascjep u svetome, Zagreb, 2007.   [grep: OK]
@@ -16,7 +16,7 @@ NAPOMENA: Prvo navodenje u biljesci: Ime PREZIME (prezime verzalom), naslov, mje
 ```
 
 ## poglavlje  [str. 9] (derived)
-Otvori PDF: `data/sources/kbf/kbf-upute-zavrsni-diplomski-2017.pdf#page=9`
+Otvori PDF: `data/sources/kbf/kbf-upute-zavrsni-diplomski-2017.txt#page=9`
 ```
 TEMPLATE: {authors}, {title}, u: {editor} (ur.), {container}, {place}, {year}.
 QUOTE   : Knjige i zbornici radova:   [grep: OK]
@@ -25,7 +25,7 @@ NAPOMENA: Izvor ima kategoriju 'Knjige i zbornici radova', ali primjer za rad u 
 ```
 
 ## clanak  [str. 10] (worked-example)
-Otvori PDF: `data/sources/kbf/kbf-upute-zavrsni-diplomski-2017.pdf#page=10`
+Otvori PDF: `data/sources/kbf/kbf-upute-zavrsni-diplomski-2017.txt#page=10`
 ```
 TEMPLATE: {authors}, {title}, u: {container}, {year}.
 QUOTE   : Christoph SCHÖNBORN, Finding design in nature, u: The New York Times, 7.   [grep: OK]
@@ -36,7 +36,7 @@ NAPOMENA: Primjer je novinski clanak, prelomljen u izvoru: '... The New York Tim
 ```
 
 ## mrezni  [str. 10] (worked-example)
-Otvori PDF: `data/sources/kbf/kbf-upute-zavrsni-diplomski-2017.pdf#page=10`
+Otvori PDF: `data/sources/kbf/kbf-upute-zavrsni-diplomski-2017.txt#page=10`
 ```
 TEMPLATE: {authors}, {title}[[ ({year})]], u: {url} ({accessed}).
 QUOTE   : Walter KASPER, Informazioni, riflessioni e valutazioni del momento   [grep: OK]
@@ -47,7 +47,7 @@ NAPOMENA: Pravilo iz izvora: 'Dokumenti i materijali u elektronickom obliku (u z
 ```
 
 ## zavrsni  [str. 9] (derived)
-Otvori PDF: `data/sources/kbf/kbf-upute-zavrsni-diplomski-2017.pdf#page=9`
+Otvori PDF: `data/sources/kbf/kbf-upute-zavrsni-diplomski-2017.txt#page=9`
 ```
 TEMPLATE: {authors}, {title}, {institution}, {place}, {year}.
 QUOTE   : Željko MARDEŠIĆ, Rascjep u svetome, Zagreb, 2007.   [grep: OK]
@@ -56,7 +56,7 @@ NAPOMENA: Upute NE obraduju citiranje zavrsnih/diplomskih radova; predlozak izve
 ```
 
 ## propis  [str. 8] (derived)
-Otvori PDF: `data/sources/kbf/kbf-upute-zavrsni-diplomski-2017.pdf#page=8`
+Otvori PDF: `data/sources/kbf/kbf-upute-zavrsni-diplomski-2017.txt#page=8`
 ```
 TEMPLATE: {title}, u: {container}[[, br. {issue}]][[, {year}]].
 QUOTE   : Prilikom navođenje literature potrebno je dosljedno se pridržavati pravila o navođenju   [grep: OK]

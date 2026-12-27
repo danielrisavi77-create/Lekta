@@ -2,10 +2,10 @@
 
 Stil: **Vancouver numeričko (službeni Naputak MEDRI)** (token `medri`)
 Izvor: Naputak za prijavu, oblikovanje i izradu diplomskog rada - Farmacija (MEDRI, 2025) (`medri-naputak-diplomski-farmacija-2025`)
-Snapshot: `data/sources/medri/medri-naputak-diplomski-farmacija-2025.docx` (hash `ea0173f92c1e...`)
+Snapshot: `data/sources/medri/medri-naputak-diplomski-farmacija-2025.txt` (hash `74b1b3099e4d...`)
 
 ## knjiga  [str. 1] (worked-example)
-Otvori PDF: `data/sources/medri/medri-naputak-diplomski-farmacija-2025.docx#page=1`
+Otvori PDF: `data/sources/medri/medri-naputak-diplomski-farmacija-2025.txt#page=1`
 ```
 TEMPLATE: {authors}. {title}.[[ {volume}. izd.]] {place}: {publisher}; {year}.
 QUOTE   : Šolić F, Žauhar G. Fizika za medicinare. 2. izd. Rijeka: Medicinski fakultet Sveučilišta u Rijeci; 2013.   [grep: OK]
@@ -16,7 +16,7 @@ NAPOMENA: Sekcija 'Pravila i primjeri navođenja najčešće korištenih djela: 
 ```
 
 ## poglavlje  [str. 1] (worked-example)
-Otvori PDF: `data/sources/medri/medri-naputak-diplomski-farmacija-2025.docx#page=1`
+Otvori PDF: `data/sources/medri/medri-naputak-diplomski-farmacija-2025.txt#page=1`
 ```
 TEMPLATE: {authors}. {title}. U: {editor}, eds. {container}.[[ {volume}.]] {place}: {publisher}; {year}.[[ p. {pages}.]]
 QUOTE   : Kone BC. Metabolic basis of solute transport. U: Brenner BM, Rector FC, eds. Brenner and Rector‘s the kidney. 8th ed. Vol. 1. Philadelphia: Saunders Elsevier; c2008. p. 130-55.   [grep: OK]
@@ -27,7 +27,7 @@ NAPOMENA: Sekcija 'poglavlje / rad u zborniku'. Urednici u istom obliku kao auto
 ```
 
 ## clanak  [str. 1] (worked-example)
-Otvori PDF: `data/sources/medri/medri-naputak-diplomski-farmacija-2025.docx#page=1`
+Otvori PDF: `data/sources/medri/medri-naputak-diplomski-farmacija-2025.txt#page=1`
 ```
 TEMPLATE: {authors}. {title}. {container}. {year}; {volume}[[({issue})]]: {pages}.
 QUOTE   : Sigelman CK, Schoenrock CJ, Spanhel CL, Hromas SG, Winer JL, Budd EC, et al. Surveying mentally retarded persons: responsiveness and response validity in three samples. Am J Ment Defic. 1980; 84(5): 479-86.   [grep: OK]
@@ -38,7 +38,7 @@ NAPOMENA: Sekcija 'ČLANAK, u tiskanom časopisu'. Skraceni naziv casopisa (Am J
 ```
 
 ## mrezni  [str. 1] (worked-example)
-Otvori PDF: `data/sources/medri/medri-naputak-diplomski-farmacija-2025.docx#page=1`
+Otvori PDF: `data/sources/medri/medri-naputak-diplomski-farmacija-2025.txt#page=1`
 ```
 TEMPLATE: [[{authors}. ]]{title} [Internet].[[ {place}: {publisher};]] {year}[[ [ažurirano {volume}; citirano {accessed}] ]].[[ Dostupno na: {url}]]
 QUOTE   : Cancer-Pain.org [Internet]. New York: Association of Cancer Online Resources, Inc.; c2000- 01 [ažurirano 16.5.2002.; citirano 9.7.2002.].  Dostupno na:  http://www.cancer- pain.org   [grep: OK]
@@ -49,7 +49,7 @@ NAPOMENA: Sekcija 'MREŽNA STRANICA'. Primjer nema autora (naslov na prvom mjest
 ```
 
 ## zavrsni  [str. 1] (derived)
-Otvori PDF: `data/sources/medri/medri-naputak-diplomski-farmacija-2025.docx#page=1`
+Otvori PDF: `data/sources/medri/medri-naputak-diplomski-farmacija-2025.txt#page=1`
 ```
 TEMPLATE: {authors}. {title} [diplomski rad].[[ {place}:]] {institution}; {year}.
 QUOTE   : Više primjera za navođenje literature možete potražiti u knjizi Citing Medicine, na poveznici   [grep: OK]
@@ -58,7 +58,7 @@ NAPOMENA: Izvor ne egzemplificira citiranje zavrsnih/diplomskih radova; oblik je
 ```
 
 ## propis  [str. 1] (derived)
-Otvori PDF: `data/sources/medri/medri-naputak-diplomski-farmacija-2025.docx#page=1`
+Otvori PDF: `data/sources/medri/medri-naputak-diplomski-farmacija-2025.txt#page=1`
 ```
 TEMPLATE: {title}. {container}[[ {issue}]].
 QUOTE   : Prilikom pisanja rada koriste se različiti izvori znanja (članci, knjige, mrežne stranice, pravni propisi, …)koji se nazivaju literatura (reference, referencije).   [grep: OK]

@@ -2,10 +2,10 @@
 
 Stil: **Autor-godina (službene upute VUV)** (token `vuv`)
 Izvor: Upute za izradu završnog/diplomskog rada (Veleučilište u Virovitici) (`vuv-upute-radovi-2025`)
-Snapshot: `data/sources/vuv/vuv.pdf` (hash `82e65a3cb997...`)
+Snapshot: `data/sources/vuv/vuv.txt` (hash `d65eed3ad427...`)
 
 ## knjiga  [str. 16] (worked-example)
-Otvori PDF: `data/sources/vuv/vuv.pdf#page=16`
+Otvori PDF: `data/sources/vuv/vuv.txt#page=16`
 ```
 TEMPLATE: {authors} ({year}). {title}. {place}, {publisher}.
 QUOTE   : Milardović, A. (2004). Pod globalnim šeširom. Društva i države u tranziciji i globalizaciji. Zagreb, CPI   [grep: OK]
@@ -16,7 +16,7 @@ NAPOMENA: Oblik iz primjera fusnote 2: 'Prezime, I. (godina). Naslov. Mjesto, Iz
 ```
 
 ## poglavlje  [str. 2] (derived)
-Otvori PDF: `data/sources/vuv/vuv.pdf#page=2`
+Otvori PDF: `data/sources/vuv/vuv.txt#page=2`
 ```
 TEMPLATE: {authors} ({year}). {title}. U: {editor} (ur.), {container}[[ (str. {pages})]]. {place}, {publisher}.
 QUOTE   : zbornika i s konferencija.   [grep: OK]
@@ -25,7 +25,7 @@ NAPOMENA: Izvor spominje zbornike i radove s konferencija kao izvore, ali NE daj
 ```
 
 ## clanak  [str. 2] (derived)
-Otvori PDF: `data/sources/vuv/vuv.pdf#page=2`
+Otvori PDF: `data/sources/vuv/vuv.txt#page=2`
 ```
 TEMPLATE: {authors} ({year}). {title}. {container}, {volume}[[({issue})]][[, str. {pages}]].
 QUOTE   : korištenje radova iz stručnih i znanstvenih časopisa   [grep: OK]
@@ -34,7 +34,7 @@ NAPOMENA: Izvor preporucuje koristenje radova iz strucnih i znanstvenih casopisa
 ```
 
 ## mrezni  [str. 13] (derived)
-Otvori PDF: `data/sources/vuv/vuv.pdf#page=13`
+Otvori PDF: `data/sources/vuv/vuv.txt#page=13`
 ```
 TEMPLATE: {authors} ({year}). {title}. Dostupno na: {url} ({accessed}).
 QUOTE   : piše se naziv stranice, link na kojem je dostupan (ne duži od tri reda) i datum   [grep: OK]
@@ -43,7 +43,7 @@ NAPOMENA: Izvor za online izvore trazi naziv stranice, link (ne duzi od tri reda
 ```
 
 ## zavrsni  [str. 13] (worked-example)
-Otvori PDF: `data/sources/vuv/vuv.pdf#page=13`
+Otvori PDF: `data/sources/vuv/vuv.txt#page=13`
 ```
 TEMPLATE: {authors} ({year}). {title}, {institution}, neobjavljeni završni rad[[, str. {pages}]].
 QUOTE   : Ravlić, Ž. (2010). Položaj žena u rukovodećim strukturama službi jedinica lokalne i područne   [grep: OK]
@@ -54,7 +54,7 @@ NAPOMENA: Primjer izvora ispod tablice (str. 13, prelomljen preko tri retka): 'R
 ```
 
 ## propis  [str. 15] (derived)
-Otvori PDF: `data/sources/vuv/vuv.pdf#page=15`
+Otvori PDF: `data/sources/vuv/vuv.txt#page=15`
 ```
 TEMPLATE: {title}, {container} {issue}.
 QUOTE   : (čl. 83. st. 1. Zakona o radu, NN 149/09.)   [grep: OK]

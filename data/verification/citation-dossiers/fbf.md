@@ -2,10 +2,10 @@
 
 Stil: **Vancouver numeričko (službene upute FBF)** (token `fbf`)
 Izvor: Uputa za prijavu teme i oblikovanje završnog specijalističkog rada (Farmaceutsko-biokemijski fakultet, 2014) (`fbf-upute-spec-2014`)
-Snapshot: `data/sources/fbf/fbf-upute-spec-2014.pdf` (hash `f9442b886142...`)
+Snapshot: `data/sources/fbf/fbf-upute-spec-2014.txt` (hash `a9da79f2816f...`)
 
 ## clanak  [str. 3] (worked-example)
-Otvori PDF: `data/sources/fbf/fbf-upute-spec-2014.pdf#page=3`
+Otvori PDF: `data/sources/fbf/fbf-upute-spec-2014.txt#page=3`
 ```
 TEMPLATE: {authors}. {title}. {container} {year};{volume}:{pages}.
 QUOTE   : Marusteri M, Bacarea V.Comparing groups for statistical differences:How to chose the   [grep: OK]
@@ -16,7 +16,7 @@ NAPOMENA: Puni redak (prelomljen u ekstrakciji): 'Marusteri M, Bacarea V.Compari
 ```
 
 ## poglavlje  [str. 3] (worked-example)
-Otvori PDF: `data/sources/fbf/fbf-upute-spec-2014.pdf#page=3`
+Otvori PDF: `data/sources/fbf/fbf-upute-spec-2014.txt#page=3`
 ```
 TEMPLATE: {authors}. {title}. U: {editor}, ur. {container}. {publisher}, {year};{pages}.
 QUOTE   : O Donnell VB. Eicosanoid-Based Signaling. U: Jacob K, Winyard PG, ur. Redox Signaling   [grep: OK]
@@ -27,7 +27,7 @@ NAPOMENA: Puni redak (prelomljen u ekstrakciji): 'O Donnell VB. Eicosanoid-Based
 ```
 
 ## knjiga  [str. 3] (derived)
-Otvori PDF: `data/sources/fbf/fbf-upute-spec-2014.pdf#page=3`
+Otvori PDF: `data/sources/fbf/fbf-upute-spec-2014.txt#page=3`
 ```
 TEMPLATE: {authors}. {title}.[[ {place}:]] {publisher}, {year}.
 QUOTE   : osmišljeno ispitivanje, i prijedlog teme rada. Literatura se navodi Vancouverskim stilom,   [grep: OK]
@@ -36,7 +36,7 @@ NAPOMENA: Izvor nema primjer za samostalnu knjigu; oblik je izveden iz primjera 
 ```
 
 ## mrezni  [str. 3] (derived)
-Otvori PDF: `data/sources/fbf/fbf-upute-spec-2014.pdf#page=3`
+Otvori PDF: `data/sources/fbf/fbf-upute-spec-2014.txt#page=3`
 ```
 TEMPLATE: {authors}. {title}.[[ {container}.]] Dostupno na: {url} (pristupljeno {accessed}).
 QUOTE   : osmišljeno ispitivanje, i prijedlog teme rada. Literatura se navodi Vancouverskim stilom,   [grep: OK]
@@ -45,7 +45,7 @@ NAPOMENA: Izvor ne obraduje mrezne izvore; oblik i datum pristupa izvedeni su iz
 ```
 
 ## zavrsni  [str. 3] (derived)
-Otvori PDF: `data/sources/fbf/fbf-upute-spec-2014.pdf#page=3`
+Otvori PDF: `data/sources/fbf/fbf-upute-spec-2014.txt#page=3`
 ```
 TEMPLATE: {authors}. {title} (diplomski rad).[[ {place}:]] {institution}, {year}.
 QUOTE   : osmišljeno ispitivanje, i prijedlog teme rada. Literatura se navodi Vancouverskim stilom,   [grep: OK]
@@ -54,7 +54,7 @@ NAPOMENA: Izvor ne obraduje citiranje zavrsnih, diplomskih ni specijalistickih r
 ```
 
 ## propis  [str. 3] (derived)
-Otvori PDF: `data/sources/fbf/fbf-upute-spec-2014.pdf#page=3`
+Otvori PDF: `data/sources/fbf/fbf-upute-spec-2014.txt#page=3`
 ```
 TEMPLATE: {title}. {container}[[ {issue}]].
 QUOTE   : osmišljeno ispitivanje, i prijedlog teme rada. Literatura se navodi Vancouverskim stilom,   [grep: OK]

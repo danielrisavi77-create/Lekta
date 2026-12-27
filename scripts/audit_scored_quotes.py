@@ -24,6 +24,7 @@ from __future__ import annotations
 
 import collections
 import difflib
+import functools
 import glob
 import importlib.util
 import json
@@ -594,6 +595,13 @@ def evidence_text(rel_path: str) -> str:
 _scanned: dict[str, bool] = {}
 
 
+@functools.lru_cache(maxsize=1)
+def scanned_originals() -> frozenset[str]:
+    """Tekstovi ciji original ima stranice koje su slika bez teksta."""
+    with open(os.path.join(ROOT, "data", "sources", "source-registry.json"), encoding="utf-8") as fh:
+        return frozenset(s["snapshotPath"] for s in json.load(fh) if (s.get("original") or {}).get("scannedPages"))
+
+
 def has_scanned_pages(rel_path: str) -> bool:
     """Ima li dokument stranica koje su SLIKA bez teksta (skenirani dio).
 
@@ -607,7 +615,10 @@ def has_scanned_pages(rel_path: str) -> bool:
         return _scanned[rel_path]
     result = False
     path = os.path.join(ROOT, rel_path.replace("/", os.sep))
-    if os.path.exists(path) and path.lower().endswith(".pdf"):
+    if rel_path.lower().endswith(".txt"):
+        # Tekst ne pokazuje sto je u originalu bila slika, pa to pamti registar (scripts/izvori_u_tekst.py).
+        result = rel_path in scanned_originals()
+    elif os.path.exists(path) and path.lower().endswith(".pdf"):
         try:
             doc = vrc.open_pdf(path)
             try:
@@ -1371,7 +1382,10 @@ def main() -> None:
                     )
 
         # `.rar` nema citac, ali ima pratitelja `-text.txt` (izvuceno iz arhive), pa ulazi ovdje.
-        if not rel.lower().endswith((".pdf", ".docx", ".doc", ".html", ".htm", ".rar")):
+        # Strani tekstovi (`svijet-*`) ovdje ostaju nerevidirani: rjecnik revizije je hrvatski, a njihove
+        # citate doslovno provjerava tests/svijet-profili.test.ts.
+        domaci_tekst = rel.lower().endswith(".txt") and not rel.startswith("data/sources/svijet-")
+        if not domaci_tekst and not rel.lower().endswith((".pdf", ".docx", ".doc", ".html", ".htm", ".rar")):
             # .doc / .docx / .html / .rar se ovdje NE citaju. Prijavljuje se kao NEREVIDIRANO, ne kao
             # uredno: sutnja o neprovjerenom je isti kvar kao lazno zeleno.
             unreadable += 1

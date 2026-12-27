@@ -17,8 +17,10 @@ pokvari. Profili i pravila su najcesca vrsta zadatka u `docs/agents/tasks.json`.
 
 - Bodovano pravilo ima izvor iz registra, snimku sa sha256, lokator i doslovan citat koji je podniz
   jednog odlomka snimke. Bez toga vrijednost ne boduje.
-- Strane ustanove (`data/sources/svijet-*`): u repou je samo tekst dokumenta; poveznica i sha256 originala
-  su u registru (`original`). Red: `svijet:izvori`, `svijet:prijepis`, `svijet:tekst`, `svijet:profili`.
+- U repou je samo tekst sluzbenog dokumenta; poveznica i sha256 originala su u registru (`original`), a pravilo
+  potvrdeno na originalu ostaje potvrdeno. Domace pretvara `python scripts/izvori_u_tekst.py`, strane
+  (`data/sources/svijet-*`) `svijet:izvori`, `svijet:prijepis`, `svijet:tekst`, `svijet:profili`. Cijeli ostaju
+  predlosci, datoteke koje cita kod i skenovi bez prijepisa.
 - `sourcePage` bez rucne potvrde ostaje `null`. Ne pogadjaj stranicu ni odjeljak.
 - Studentski radovi nikad nisu izvor pravila, ni kao "primjer kako fakultet radi".
 - Opseg: izvor za diplomske i zavrsne radove ne pokriva automatski specijalisticki ili doktorski rad

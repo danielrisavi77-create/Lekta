@@ -12283,6 +12283,14 @@ describe('mutacije: Upisnik dokaz u snimci', () => {
     const mutant = await copyWith((s) => s.replace("if (createHash('sha256').update(bytes).digest('hex') !== source.snapshotHash)", "if (false && createHash('sha256').update(bytes).digest('hex') !== source.snapshotHash)"));
     expect(await mutant.verifyUpisnikEvidenceSnapshots(file, [source], () => wrong, ratchet, baselineRatchet)).toEqual([]);
   });
+  it('uklanjanje oznake strojnog prijepisa propusta tekst skena koji nitko nije potvrdio', async () => {
+    const tekst = encoder.encode(`${fixture} ${'dulji tekst '.repeat(30)}`);
+    const src = { ...source, snapshotPath: path.replace(/\.[a-z]+$/u, '.txt'), snapshotHash: hash(tekst), original: { type: 'pdf', hash: 'a'.repeat(64), ocr: true } };
+    const provjera = (m: typeof import('../src/programs/upisnik-evidence-snapshots')) =>
+      m.verifyUpisnikEvidenceSnapshots(file, [src], (p) => p === src.snapshotPath ? tekst : null, ratchet, baselineRatchet);
+    expect((await provjera(await import('../src/programs/upisnik-evidence-snapshots'))).join(' ')).toMatch(/bez OCR pratitelja/);
+    expect(await provjera(await copyWith((s) => s.replace('!source.original?.ocr && ', '')))).toEqual([]);
+  });
   it('uklanjanje ratchet provjere propusta novu neregistriranu odluku', async () => {
     expect((await baseline(goodBytes, source, undefined, [])).join(' ')).toMatch(/nova obvezujuca odluka/);
     const mutant = await copyWith((s) => s.replace('if (!ratchetKeys.has(key))', 'if (false && !ratchetKeys.has(key))'));
@@ -12359,7 +12367,7 @@ describe('mutacije: Upisnik dokaz u snimci', () => {
     const { pdfSource } = scanned();
     const wrongPdf = companionWith('0'.repeat(64), sha(fixture));
     expect((await scannedRun(wrongPdf, pdfSource)).join(' ')).toMatch(/skenirana snimka bez OCR pratitelja/);
-    expect(await scannedRun(wrongPdf, pdfSource, (s) => s.replace("if (lines[0] !== `# snapshotHash: ${source.snapshotHash}`)", "if (false && lines[0] !== `# snapshotHash: ${source.snapshotHash}`)"))).toEqual([]);
+    expect(await scannedRun(wrongPdf, pdfSource, (s) => s.replace("if (lines[0] !== `# snapshotHash: ${source.original?.hash ?? source.snapshotHash}`)", "if (false && lines[0] !== `# snapshotHash: ${source.original?.hash ?? source.snapshotHash}`)"))).toEqual([]);
   });
   it('uklanjanje provjere hasha tijela propusta pratitelj kojem drugi redak ne odgovara tijelu', async () => {
     const { scan, pdfSource } = scanned();
