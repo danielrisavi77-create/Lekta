@@ -1,0 +1,821 @@
+Richtlinien
+zur formalen, inhaltlichen und sprachlichen Gestaltung
+von wissenschaftlichen Arbeiten
+(Bachelor-, Seminar-, Masterarbeiten)
+Lehrstuhl für Marketing & Innovation
+Professorin Dr. Sabine Kuester
+[Stand: Januar 2024]
+
+Seite 2
+Inhalt
+Inhalt ........................................................................................................................................................2
+1. Vorbemerkungen..................................................................................................................................3
+1.1 Geltungsbereich .............................................................................................................................3
+1.2 Ziel wissenschaftlicher Arbeiten.....................................................................................................3
+1.3 Voraussetzungen ............................................................................................................................3
+1.4 Anfertigungszeitraum .....................................................................................................................3
+1.5 Anzahl einzureichender Exemplare ................................................................................................4
+2. Gestaltung wissenschaftlicher Arbeiten...............................................................................................4
+2.1 Formale Gestaltung ........................................................................................................................5
+2.1.1 Grundlagen ..............................................................................................................................5
+2.1.1.1 Art des Papiers und Bindung der Arbeit ...........................................................................5
+2.1.1.2 Sprache .............................................................................................................................5
+2.1.1.3 Schrift und Layout ............................................................................................................5
+2.1.1.4 Abbildungen und Tabellen ...............................................................................................6
+2.1.1.5 Umfang .............................................................................................................................7
+2.1.2 Organisation der Arbeit ...........................................................................................................8
+2.1.2.1 Titelblatt ...........................................................................................................................8
+2.1.2.2 Abstract ............................................................................................................................9
+2.1.2.3 Inhaltsverzeichnis .............................................................................................................9
+2.1.2.4 Abbildungs-, Tabellen-, Abkürzungs-, Symbol-, und Anhangsverzeichnis......................10
+2.1.2.5 Textseiten .......................................................................................................................11
+2.1.2.6 Anhang ...........................................................................................................................11
+2.1.2.7 Literaturverzeichnis ........................................................................................................12
+2.1.2.8 Eidesstattliche Erklärung ................................................................................................14
+2.1.3 Auswahl und Verwendung von Literatur...............................................................................15
+2.1.3.1 Literatursuche und -auswertung ....................................................................................15
+2.1.3.2 Zitate und Quellenangaben ............................................................................................17
+2.2 Inhaltliche Gestaltung ..................................................................................................................19
+2.2.1 Einführendes Kapitel .............................................................................................................20
+2.2.2 Grundlagenteil der Arbeit .....................................................................................................21
+2.2.3 Literaturüberblick ..................................................................................................................22
+2.2.4 Eigene Empirie .......................................................................................................................22
+2.2.5 Schlussbetrachtung ...............................................................................................................23
+2.3 Sprachliche Gestaltung .................................................................................................................23
+3. Prüfungsordnung ................................................................................................................................24
+4. Vorschrift zur Sicherung guter wissenschaftlicher Praxis ..................................................................24
+5. Generalpass ........................................................................................................................................25
+6. Anhang................................................................................................................................................26
+
+Seite 3
+1. Vorbemerkungen
+1.1 Geltungsbereich
+Die folgenden Ausführungen gelten als allgemeine Richtlinien zur Gestaltung von Bachelor-, Seminar-,
+Masterarbeiten (im Folgenden: wissenschaftliche Arbeiten) am Lehrstuhl für Marketing & Innovation
+der Universität Mannheim.
+1.2 Ziel wissenschaftlicher Arbeiten
+Laut Prüfungsordnung der Fakultät für Betriebswirtschaftslehre der Universität Mannheim soll mit der
+wissenschaftlichen Arbeit gezeigt werden, dass ein Studierender in der Lage ist, innerhalb einer vorge-
+gebenen Frist ein Problem aus einem Fachbereich selbstständig nach wissenschaftlichen Methoden zu
+bearbeiten.
+1.3 Voraussetzungen
+Voraussetzung für die Anfertigung der Masterarbeit ist die erfolgreiche Absolvierung eines Seminars
+an einem der Marketing-Lehrstühle (Module MKT 7100, 7200, 7300, 7400 oder 7500). Die Vorausset-
+zungen für den Besuch der Seminare befinden sich aufgelistet nach Studierenden-Kohorten auf den
+jeweiligen Informationsseiten der Lehrstühle. Wir empfehlen die Seminararbeit an dem Lehrstuhl zu
+schreiben, an dem beabsichtigt wird, die Masterarbeit zu schreiben. Dadurch wird eine frühzeitige Ein-
+bindung in die jeweiligen Forschungs- und Projektarbeiten des jeweiligen Lehrstuhls erreicht.
+1.4 Anfertigungszeitraum
+• Die Bachelorarbeit ist innerhalb des vom Prüfungsamt festgelegten Zeitraums zu bearbeiten.
+• Die Seminararbeit ist im vom Lehrstuhl festgelegten Zeitraum zu bearbeiten.
+• Die Anmeldung der Masterarbeit kann an jedem Werktag des Jahres stattfinden und wird in-
+dividuell festgelegt.
+• Die Masterarbeit ist 20 Wochen nach dem Anmeldetermin abzugeben (Ausnahmen können je
+nach Prüfungsordnung bestehen). Eine Fristverlängerung ist nur in Ausnahmefällen und aus
+zwingenden Gründen möglich und muss rechtzeitig beantragt werden.
+• Die elektronische Version der Bachelorarbeiten muss spätestens bis zur vom Prüfungsaus-
+schuss festgelegten Uhrzeit am Abgabetag auf dem Prüfungsilias hochgeladen worden sein.
+
+Seite 4
+• Die elektronische Version der Seminar- und Masterarbeit muss spätestens bis 12:00 Uhr (Mit-
+tag) am Abgabetag eingegangen sein.
+• Die Druckversion/en der Bachelorarbeiten sind nach Absprache mit der Betreuenden Person
+entsprechend abzugeben.
+• Die Druckversion/en der Bachelor-, Seminar- und Masterarbeiten müssen ebenfalls spätestens
+bis 12:00 Uhr (Mittag) am Abgabetag am Lehrstuhl persönlich oder postalisch abgegeben wer-
+den.
+1.5 Anzahl einzureichender Exemplare
+Masterarbeiten sind in doppelter schriftlicher Ausfertigung im Sekretariat abzugeben. Seminararbei-
+ten sind in einfacher schriftlicher Ausfertigung im Sekretariat abzugeben. Bachelorarbeiten sind nach
+Absprache mit dem entsprechenden Betreuer abzugeben.
+Ferner ist jede Arbeit digital als MS-Word-Dokument und als pdf-Dokument einzureichen. Bachelorar-
+beiten sind über das Prüfungsilias hochzuladen. Seminar- und Masterarbeiten sind an die E-Mail-Ad-
+resse kuestsubmit@bwl.uni-mannheim.de zu senden (Betreuer/in bitte in CC setzen). Hierbei ist der
+Name des Studierenden sowohl im Betreff als auch im Dateinamen anzugeben. Die elektronische Ver-
+sion muss die gesamte Arbeit als eine vollständige Datei (Deckblatt, Verzeichnisse, Text, Literaturver-
+zeichnis, Anhang) beinhalten.
+Bei empirischen Arbeiten (in der Regel Masterarbeiten) sind der erhobene Datensatz und die detai-
+lierte Vorgehensweise bei der Datenanalyse zusätzlich in Form eines Datenanhangs per Email einzu-
+reichen (z. B. als SPSS Datendatei oder Excel-Datei). Nähere Informationen hierzu finden sich im Kapitel
+2.1.2.6 ‚Anhang‘.
+2. Gestaltung wissenschaftlicher Arbeiten
+Die Güte einer wissenschaftlichen Arbeit lässt sich auf die Einhaltung formaler, inhaltlicher und sprach-
+licher Kriterien zurückführen. Diese werden in den folgenden Ausführungen definiert.
+
+Seite 5
+2.1 Formale Gestaltung
+2.1.1 Grundlagen
+Es wird darauf hingewiesen, dass die selbstständige Erarbeitung der formalen Gestaltung einer Arbeit
+auf Basis der vorliegenden Richtlinien auch einen Teil der Prüfungsleistung darstellt.
+2.1.1.1 Art des Papiers und Bindung der Arbeit
+Es ist weißes DIN-A4-Papier zu verwenden, welches einseitig zu beschreiben ist. Bachelor- sowie Semi-
+nararbeiten sind mit einem Spiralrücken zu versehen, Masterarbeiten müssen in Buchform gebunden
+werden. Ferner wird bei Masterarbeiten auf dem Buchrücken die Angabe des Namens der Kandida-
+tin/des Kandidaten verlangt.
+2.1.1.2 Sprache
+Generell begrüßt der Lehrstuhl Arbeiten, die in englischer Sprache verfasst sind. Eine Verfassung in
+deutscher Sprache ist ebenfalls möglich.
+2.1.1.3 Schrift und Layout
+Bei der Anfertigung schriftlicher Arbeiten ist generell auf ein klares, einheitliches Layout und auf Voll-
+ständigkeit zu achten. Für Schrift und Layout gelten folgende Regelungen:
+• Schrift:
+o Schriftart: Times New Roman
+o Schriftgröße 12 in Text, Verzeichnissen und Anhängen
+o Mindestens Schriftgröße 10 in Abbildungen und Tabellen (Ausnahmen können mit
+der/dem Betreuer/in abgesprochen werden)
+o Überschriften erster Ebene in Schriftgröße 14 (fett), Überschriften zweiter Ebene in
+Schriftgröße 12 (fett) und Überschriften dritter Ebene in Schriftgröße 12 (nicht fett)
+• Layout:
+o DIN A4 Format
+o Seitenrand: alle vier Seitenränder (oben, unten, links, rechts) mit 2,5 cm
+o Keine Kopf-/Fußzeilen, Ausnahme: Seitenzahlen
+o Seitenzahlen rechts unten
+
+Seite 6
+o Doppelter Zeilenabstand (2-zeilig) für Bachelor- und Masterarbeiten und 1,5-zeiliger
+Abstand für Seminararbeiten
+o Abstand vor jeder Überschrift: 12 Punkt
+o Blocksatz
+o Sinnvolle Einteilung in einzelne Absätze, bestehend aus mindestens drei Sätzen (aus-
+genommen von der Drei-Satz-Regel sind Ein- und Überleitungen vor bzw. zwischen Ka-
+piteln)
+o Jedes Kapitel auf der untersten Gliederungsebene muss mindestens zwei Absätze ent-
+halten
+o Einzug jeder ersten Zeile eines Absatzes: 0,5 cm
+o Automatischer Abstand nach jedem Absatz: 6 Punkt
+o Automatische Silbentrennung
+2.1.1.4 Abbildungen und Tabellen
+Das Einbringen von Abbildungen und Tabellen in den Text wird empfohlen, denn sie dienen dazu, Sach-
+verhalte und Zusammenhänge zu veranschaulichen und/oder zusammenzufassen. Die Platzierung der
+Abbildungen bzw. Tabellen innerhalb der Arbeit sollte dementsprechend gewählt werden. Besonders
+bei Abbildungen ist darauf zu achten, dass sie einen Mehrwert zum Text liefern (z. B. komplexe Sach-
+verhalte übersichtlich zusammenfassen oder veranschaulichen). Andernfalls ist keine Abbildung nötig.
+Alle Abbildungen und Tabellen sind vom Autor selbst zu erstellen. Eingescannte oder kopierte Vorlagen
+werden – auch bei Verwendung einer Originalvorlage – nicht akzeptiert. Jede Abbildung und Tabelle
+muss so beschriftet und erläutert sein, dass sie inhaltlich verständlich ist. Jede Abbildung ist oben und
+unten mit einem Rahmen zu versehen.
+Abbildungen und Tabellen sind in den Text zu integrieren. Innerhalb des Textes muss auf die Abbildung
+bzw. Tabelle Bezug genommen werden. Alle Abbildungen/Tabellen müssen nummeriert sein und einen
+Titel tragen, der Auskunft über ihren Inhalt gibt. Die Nummerierung kann durchgängig sein oder sich
+auf ein Kapitel beziehen. Nummerierung und Titel erscheinen zentriert über der Abbildung/Tabelle, für
+die Nummerierung sind Großbuchstaben zu verwenden.
+
+Seite 7
+Quellenangaben sind direkt unter den jeweiligen Abbildungen bzw. Tabellen zu positionieren. Die
+Quellenangaben kommen hinter das Wort „Quelle:“. Ferner muss die Seitenzahl der Quelle mit ange-
+geben werden.
+Beispiel für die Quellenangabe einer eigens erstellten Abbildung bzw. Tabelle:
+Quelle: Eigene Darstellung
+Source: Author’s own work
+Beispiel für die Quellenangabe einer Abbildung bzw. Tabelle, die in Anlehnung an ihre Ori-
+ginalquelle verändert, erweitert oder ergänzt wurde:
+Quelle: in Anlehnung an Kotabe und Helsen (2004, S. 407)
+Source: Adapted from Kotabe und Helsen (2004, p. 407)
+Beispiel für die Quellenangabe einer Abbildung bzw. Tabelle, die ohne jegliche Verände-
+rung aus der Originalquelle entnommen wurde:
+Quelle: Kotabe and Helsen (2004, S. 407)
+Source: Kotabe and Helsen (2004, p. 407)
+Beispielhafte Darstellungen einer Abbildung und Tabelle mit vollständiger Beschriftung innerhalb einer
+wissenschaftlichen Arbeit finden sich in Anhang 1 und 2. Des Weiteren wird empfohlen, sich bei der
+Erstellung von Abbildungen und Tabellen an aktuellen Artikeln im Journal of Marketing zu orientieren.
+2.1.1.5 Umfang
+Bachelorarbeiten haben einen Umfang von 20 Textseiten mit 10 % Toleranz (der Umfang darf demnach
+um 2 Seiten über- oder unterschritten werden). Seminararbeiten müssen mindestens 15, maximal 20
+Textseiten umfassen. Bei Masterarbeiten beträgt die maximale Seitenzahl 35 Textseiten. Beim Umfang
+von Seminar- und Masterarbeiten gelten keine Toleranzen.
+Zusätzlich dürfen Titelblatt, Abstract, Inhalts-, Abbildungs-, Tabellen- und sonstige Verzeichnisse sowie
+der Anhang und Literaturverzeichnis sollten normalerweise insgesamt maximal 35 Seiten umfassen
+(Evtl. Ausnahmen können mit der/dem Betreuer/in besprochen werden).
+
+Seite 8
+2.1.2 Organisation der Arbeit
+Folgendes Schema wird für die formale Ordnung einer wissenschaftlichen Arbeit empfohlen:
+• Titelblatt
+• Abstract
+• Inhaltsverzeichnis
+• Abbildungsverzeichnis
+• Tabellenverzeichnis
+• Abkürzungsverzeichnis
+• (ggf. Symbolverzeichnis)
+• (ggf. Anhangverzeichnis)
+• Textseiten
+• Anhang
+• Literaturverzeichnis
+• Eidesstattliche Erklärung
+2.1.2.1 Titelblatt
+Das Titelblatt soll folgende Informationen enthalten:
+• das Thema der Arbeit,
+• bei Seminararbeiten: Titel des Seminars,
+• Lehrstuhl für Marketing & Innovation, Univ.-Professorin Dr. Sabine Kuester,
+• den Namen des Betreuers/der Betreuerin
+• den Vor- und Nachnamen der/des Studierenden mit deren/dessen Anschrift,
+• bei Seminararbeiten: die Semesterzahl und Fachrichtung
+• bei Bachelorarbeiten: Kohorte
+• Matrikelnummer
+• Ortsangabe und Abgabedatum
+
+Seite 9
+Für eine beispielhafte Darstellung eines Titelblatts in deutscher sowie englischer Sprache siehe
+Anhang 3. Die Angaben, die im Beispiel kursiv geschrieben sind, sind vom/von der Studierenden ent-
+sprechend einzusetzen. Bitte geben Sie dabei die Adresse an, unter der Sie an der Universität Mann-
+heim gemeldet sind.
+2.1.2.2 Abstract
+Jede wissenschaftliche Arbeit muss einen „Abstract“ beinhalten. Der Abstract sollte eine kurze Be-
+schreibung des Ziels der Arbeit, der Untersuchung, die Untersuchungsmethoden und -gestaltung, die
+Ergebnisse und Schlussfolgerungen beinhalten und bei Bachelorarbeiten nicht mehr als 200 Wörter,
+bei Seminararbeiten nicht mehr als 250 Wörter sowie bei Masterarbeiten nicht mehr als 300 Wörter
+umfassen. Der Abstract darf keine reine Wiederholung der Einleitung sein.
+Bei Masterarbeiten müssen unter dem Abstract drei bis fünf Schlüsselbegriffe genannt werden, die
+den Inhalt der Arbeit möglichst umfassend widerspiegeln. Zudem soll die Methodik der Arbeit benannt
+werden (z. B. qualitativ – Interviews; quantitativ – Szenarioexperiment etc.)
+2.1.2.3 Inhaltsverzeichnis
+Im Inhaltsverzeichnis erscheinen alle der Titelseite folgenden Bestandteile der Arbeit unter Angabe der
+jeweiligen Seitenzahl. Das Inhaltsverzeichnis ergibt sich im Wesentlichen aus der Gliederung der wis-
+senschaftlichen Arbeit, die in Absprache mit dem Betreuer/der Betreuerin entstanden ist. Die Gliede-
+rung muss in numerischer Ordnung nach dem Abstufungsprinzip erfolgen. Es sollte dabei beachtet
+werden, dass jede Untergliederung mindestens zwei Gliederungspunkte aufweisen muss (beispiels-
+weise muss einem Unterpunkt 1.1 auch ein Unterpunkt 1.2 usw. folgen). Außer dem Titelblatt sind
+sämtliche Seiten zu nummerieren, wobei der Abstract sowie alle folgenden Verzeichnisse mit römi-
+schen Ziffern (I, II, III etc.) nummeriert werden. Eine Aufnahme des Inhaltsverzeichnisses selbst ins In-
+haltsverzeichnis ist nicht nötig. Der eigentliche Text, ein eventueller Anhang, das Literaturverzeichnis
+und die eidesstattliche Erklärung sollten fortlaufend mit arabischen Seitenzahlen (1, 2, 3 etc.) numme-
+riert werden. Die einzelnen Punkte des Inhaltsverzeichnisses sind mit den entsprechenden Seitenan-
+gaben zu versehen. Die hier aufgeführten Gliederungspunkte müssen sich auf der angegebenen Sei-
+tenzahl im Text mit Gliederungspunkt und Titel wiederfinden lassen.
+
+Seite 10
+Das Inhaltsverzeichnis hat den logischen Aufbau, d. h. den „roten Faden“ der Arbeit widerzuspiegeln
+und muss themenbezogen aussagefähig sein. Aus diesem Grund ist zum einen auf eine verständliche
+und aussagekräftige Formulierung der einzelnen Gliederungspunkte zu achten, zum anderen den nach-
+folgenden Überlegungen Rechnung zu tragen.
+Eine folgerichtige und in sich geschlossene Gedankenführung zeigt sich auch in einem logisch einwand-
+freien und leicht erfassbaren Inhaltsverzeichnis. Gliederungspunkte der gleichen Ebene (z. B. 2.1, 2.2,
+2.3) müssen von der gleichen übergeordneten Problemstellung ausgehen und müssen sachlich den
+gleichen Rang einnehmen. Es ist zu empfehlen, insgesamt bei Masterarbeiten nicht mehr als vier (z. B.
+2.1.1.1), bei Bachelor- und Seminararbeiten nicht mehr als drei Gliederungsebenen (z. B. 2.1.1) zu ver-
+wenden. Gliederungspunkte sollten so kurz wie möglich in substantivierter Ausdrucksweise formuliert
+sein, wobei Unterpunkte keine wortgetreue Wiedergabe des übergeordneten Punktes darstellen dür-
+fen. Ferner muss darauf geachtet werden, dass die Gliederungspunkte so formuliert sind, dass sie den
+Inhalt des Gliederungspunktes wiedergeben. Außerdem ist darauf zu achten, dass Überschriften nicht
+genauso lauten wie der Titel der Arbeit. Anhang 4 (deutsche und englische Version) veranschaulicht
+ein Beispiel eines Inhaltsverzeichnisses.
+2.1.2.4 Abbildungs-, Tabellen-, Abkürzungs-, Symbol-, und Anhangsverzeichnis
+Ein Abbildungs-, Tabellen- bzw. Anhangsverzeichnis ist zu erstellen, sobald in der wissenschaftlichen
+Arbeit eine Abbildung, Tabelle bzw. ein Anhang verwendet wird. Bei der Angabe der jeweiligen Abbil-
+dungen, Tabellen und Anhänge müssen im jeweiligen Verzeichnis die jeweiligen Seitenzahlen der Plat-
+zierung im Text aufgeführt werden. Abkürzungs- und Symbolverzeichnisse sind nur dann zu erstellen,
+soweit Abkürzungen und Symbole in der Arbeit verwendet wurden bzw. zu erklären sind. Abkürzungen,
+die im Duden aufgeführt sind, müssen nicht in ein Abkürzungsverzeichnis aufgenommen werden (Bei-
+spiel einer nicht aufzuführenden Abkürzung ist „f.“ bei Seitenangaben, um die nachfolgende Seite,
+„ff.“ um die nachfolgenden Seiten nach der angegebenen Seite miteinzubeziehen). Allgemein ist anzu-
+merken, dass ein sparsamer Gebrauch von Abkürzungen im Sinne des Leseflusses empfohlen wird. Ab-
+kürzungen sind einzuführen. Das heißt, dass Abkürzungen, die im Abkürzungsverzeichnis stehen, bei
+der erstmaligen Nennung im Text in ausgeschriebener Form vorgestellt werden.
+Beispiel: Die Masterarbeit beschäftigt sich mit Business-to-Business (B2B) Marketing…
+
+Seite 11
+Werden innerhalb der Arbeit Symbole verwendet, ist ein separates Symbolverzeichnis mit jeweils kom-
+primierter Erklärung der einzelnen Symbole zu erstellen. Dieses Verzeichnis ersetzt jedoch nicht die
+Erklärung des Symbols, wenn es das erste Mal innerhalb des Textes benutzt wird. Ein Beispiel eines
+solchen Symbols ist „n“ für die Stichprobengröße. Alle Verzeichnisse müssen Nummerierung, Titel und
+die jeweilige Seitenzahl der jeweils verzeichneten Abbildungen/Tabellen/Anhänge enthalten. Für alle
+Verzeichnisse gilt, dass jedes Verzeichnis auf einer neuen Seite begonnen wird.
+2.1.2.5 Textseiten
+Die Textseiten umfassen die schriftlichen Ausführungen des Themas, gegliedert nach den im Inhalts-
+verzeichnis aufgelisteten (Unter-)Kapiteln. Es ist festzuhalten, dass eine Einleitung in ein Kapitel bzw.
+eine Überleitung von einem zum anderen Kapitel erwünscht sind.
+2.1.2.6 Anhang
+In den Anhang gehören Zusatzinformationen, die für das unmittelbare Verständnis des Textes nicht
+nötig sind und den Gesamtzusammenhang der Arbeit stören würden. Es handelt sich folglich um ver-
+tiefende bzw. ergänzende Information. Z. B. sind umfangreiche Darstellungen wie Fragebögen, Litera-
+turüberblicke, statistische Auswertungen etc. in den Anhang zu stellen. Da die einzelnen Anhänge im-
+mer einen Bezug zu mindestens einem Teil der Arbeit haben müssen, muss innerhalb des Textes auf
+jeden Anhang mindestens einmal verwiesen werden.
+Platzprobleme im Text dürfen nicht dazu führen, dass Abbildungen bzw. Tabellen, welche zum Ver-
+ständnis des Textes notwendig sind, in den Anhang gestellt werden. Alle Informationen, die für das
+Verständnis der Arbeit notwendig sind, dürfen nicht in den Anhang ausgelagert werden.
+Für Seminararbeiten ist die Erarbeitung einer tabellarischen Übersicht der Kernliteratur des behan-
+delten Themas ein verpflichtender Anhang. Beispielhafte Kategorien zur Strukturierung des tabellari-
+schen Literaturüberblicks sind Autor(en)/Jahr/Zeitschrift, Forschungsschwerpunkt, theoretische
+Grundlage, Stichprobe, Methodik und Kernergebnisse.
+Wissenschaftliche Arbeiten, die die Analyse und Auswertung von Daten beinhaltet, müssen diese Da-
+ten in gängigem elektronischen Format in Form eines Datenanhangs in der Abgabe-Email enthalten (z.
+B. als SPSS Datendatei oder Excel-Datei). Durchgeführte Analysen müssen nachvollziehbar sein – zum
+Beispiel indem der SPSS-Analysecode oder bei qualitativen Analysen eine Word-Datei mit ausführlicher
+
+Seite 12
+Analysebeschreibung zusätzlich in der Email mitgeliefert wird. Fragebögen müssen ebenfalls als elekt-
+ronischer Datenanhang in der elektronischen (online) Version der Arbeit verfügbar sein. Interviewtran-
+skripte sind auch als Datenanhang in der elektronischen Version in der Email einzureichen). Bei Fragen
+diesbezüglich wird eine Rücksprache mit dem Betreuer/der Betreuerin empfohlen.
+2.1.2.7 Literaturverzeichnis
+Hinsichtlich der Erstellung und Formatierung eines Literaturverzeichnisses kann bei Seminar-, Ba-
+chelor-, und Masterabschlussarbeiten direkt auf die Richtlinien der American Marketing Association
+(AMA) bzw. auf das Journal of Marketing zurückgegriffen werden. Gängige Literaturverwaltungssoft-
+ware (z. B., Zotero oder Citavi) ermöglicht die einfache Formatierung anhand der genannten Richtlinien
+per Word Plug-In. Die Nutzung dieser Software wird dringend empfohlen.
+Das Literaturverzeichnis muss alphabetisch und chronologisch nach Autoren geordnet sein. Mehrere
+Werke eines Autors werden nach dem Erscheinungsjahr beginnend mit dem ältesten Werk geordnet.
+Bei mehreren Werken eines Autors aus einem Jahr werden hinter der Jahreszahl Kleinbuchstaben be-
+ginnend mit „a“ eingeführt. Hat ein Autor in Zusammenhang mit mehreren Autoren ein Werk verfasst,
+so ist dieses Werk im Literaturverzeichnis im Anschluss an seine Einzelveröffentlichungen aufzuneh-
+men. Dabei werden erst die Werke mit einem Ko-Autor in alphabetischer und chronologischer Reihen-
+folge zitiert, dann die mit zwei Ko-Autoren usw. Auch wenn ein Werk mehr als drei Autoren hat, wer-
+den alle explizit im Literaturverzeichnis erwähnt. Zeitschriften, Bücher, Dissertationen, Internetquellen
+werden nicht getrennt aufgeführt, sondern in die alphabetische und chronologische Ausführung inte-
+griert. Dies gilt sowohl für Arbeiten in deutscher als auch in englischer Sprache.
+Beispiel für die chronologische Ordnung im Literaturverzeichnis:
+Kuester, Sabine (2003)
+Kuester, Sabine (2005)
+Kuester, Sabine und Silke C. Hess (1994)
+Kuester, Sabine und Monika C. Schuhmacher (1990)
+Kuester, Sabine und Monika C. Schuhmacher (1995)
+Kuester, Sabine, Barbara Broermann und Monika C. Schuhmacher (1995a)
+Kuester, Sabine, Barbara Broermann und Monika C. Schuhmacher (1995b)
+
+Seite 13
+Kuester, Sabine, Andreas Hildesheim und Monika C. Schuhmacher (1999)
+Beispiel für die Angabe eines Buches:
+Homburg, Christian, Sabine Kuester und Harley Krohmer (2013), Marketing Management,
+2. Auflage, London: McGraw-Hill Education.
+Beispiel für die Angabe einer Zeitschrift
+Kuester, Sabine, Christian Homburg und Silke C. Hess (2012), “Externally Directed and In-
+ternally Directed Market Launch Management: The Role of Organizational Factors in In-
+fluencing New Product Success,” Journal of Product Innovation Management, 29(1), 38-
+52.
+Beispiel für die Angabe von Sammelwerken:
+Bettman, James R. und Mita Sujan (1987), “Research in Consumer Information Processing,”
+in Review of Marketing, Michael J. Houston, Hrsg. Chicago: American Marketing Associ-
+ation, 197-235.
+Beispiel für die Angabe von Internetquellen:
+Kuester, Sabine (2013), Forschungsprofil des Lehrstuhls für ABWL und Marketing III,
+(26.02.2013) [URL: http://kuester.bwl.uni-mannheim.de/de/forschung/uebersicht/].
+Anmerkung zur Verwendung von Internetquellen: Die Angabe des Datums in Klammern verweist auf
+das Datum der Informationsabfrage der genannten URL. Seit dem Abrufdatum der Internetseite sollten
+nicht mehr als fünf Monate vor dem Abgabetermin verstrichen sein. Vor allem bei Internetquellen ist
+oftmals der Autor nicht erkenntlich. Ist dies der Fall, so ist dieser mit o. V. (ohne Verfasser) bei Arbeiten
+in deutscher Sprache und n. p. (no publisher) bei Arbeiten in englischer Sprache auszuweisen.
+Grundsätzlich muss der Verfasser einer wissenschaftlichen Arbeit das Literaturverzeichnis vor Abgabe
+auf Genauigkeit der Angaben und Zeichensetzung überprüfen. Hier sei nochmals darauf verwiesen,
+dass jede Literaturangabe immer mit einem Punkt endet. Jede Quellenangabe im Text muss im Litera-
+turverzeichnis aufgeführt sein. Umgekehrt muss jede Quelle im Literaturverzeichnis als wörtliches oder
+sinngemäßes Zitat im Text verwendet werden.
+
+Seite 14
+2.1.2.8 Eidesstattliche Erklärung
+Die Prüfungsordnung der Universität Mannheim für die Fakultät Betriebswirtschaftslehre verlangt für
+jede wissenschaftliche Arbeit eine eidesstattliche Erklärung. Eine nicht unterschriebene wissenschaft-
+liche Arbeit kann nicht entgegengenommen werden. Bitte beachten Sie, dass neben der eigenhändig
+unterschriebenen Printversion auch digital eingereichte Versionen eine eingescannte Unterschrift un-
+terhalb der eidesstaatlichen Erklärung enthalten müssen. Die Ausnahme besteht bei Bachelorarbeiten,
+welche über das Prüfungsilias hochzuladen sind, da im Prozess des Hochladens die eidesstattliche Er-
+klärung abgefragt wird, weshalb diese nicht der Arbeit angehängt werden muss. Für Arbeiten in deut-
+scher Sprache ist der folgende Wortlaut zu verwenden:
+Hiermit versichere ich, dass diese Abschlussarbeit von mir persönlich verfasst wurde und
+dass ich keinerlei fremde Hilfe in Anspruch genommen habe, die nicht aus meinen Angaben
+ersichtlich wird. Ebenso versichere ich, dass diese Arbeit oder Teile daraus weder von mir
+selbst noch von anderen als Leistungsnachweise andernorts eingereicht wurden. Wörtliche
+oder sinngemäße Übernahmen aus anderen Schriften und Veröffentlichungen in gedruck-
+ter oder elektronischer Form sind gekennzeichnet. Sämtliche Sekundärliteratur und sons-
+tige Quellen sind nachgewiesen und in der Bibliografie aufgeführt. Das Gleiche gilt für gra-
+phische Darstellungen und Bilder sowie für alle Internet-Quellen und von KI-basierten An-
+wendungen generierte Antworten. Ich bin ferner damit einverstanden, dass meine Arbeit
+zum Zwecke eines Plagiatsabgleichs in elektronischer Form anonymisiert versendet und ge-
+speichert werden kann. Mir ist bekannt, dass von der Korrektur der Arbeit abgesehen wer-
+den kann, wenn diese Erklärung nicht erteilt wird.
+Ort, Datum
+[Eigenhändige Unterschrift]
+Vor- und Nachname
+Für wissenschaftliche Arbeiten in englischer Sprache ist neben der englischsprachigen, eidesstaatlichen
+Erklärung (s.u.) auch die Erklärung in deutscher Sprache (s.o.) anzufügen. Der Wortlaut der englisch-
+sprachigen Erklärung lautet wie folgt:
+
+Seite 15
+I hereby declare that I have written this thesis myself and that I have not used any outside
+help that is not apparent from the information I have provided. I also assure that this thesis
+or parts thereof have not been submitted by myself or by others as a performance record
+elsewhere. Literal or analogous adoptions from other writings and publications in printed
+or electronic form are marked. All secondary literature and other sources are identified and
+listed in the bibliography. The same applies to graphical representations and images as well
+as to all internet sources and answers generated by AI-based applications. I further agree
+that my work may be sent and stored anonymously in electronic form for the purpose of
+plagiarism checking. I am aware that correction of the work may be waived if this declara-
+tion is not given.
+City, Date
+[Handwritten Personal Signature]
+First- and last name
+Eine handschriftliche Unterschrift ist zwingend notwendig und kann nicht durch eine elektronisch ein-
+gefügte Unterschrift ersetzt werden.
+2.1.3 Auswahl und Verwendung von Literatur
+2.1.3.1 Literatursuche und -auswertung
+Vor Verfassen einer wissenschaftlichen Arbeit bedarf es einer adäquaten Literaturauswahl sowie einer
+korrekten und kritischen Literaturauswertung. Es sollte sowohl ein qualitativ als auch quantitativ an-
+gemessener Literaturrahmen gewählt werden. Es sollte dabei immer die neueste Auflage einer Quelle
+herangezogen und stets die Primärquelle verwendet werden.
+Ferner sollte jegliche Literatur in Frage gestellt, auf Schwachstellen sowie auf Widersprüche hin unter-
+sucht werden. Dies stellt die eigene Leistung des Autors dar. Generell soll eine wissenschaftliche Arbeit
+den aktuellen Forschungsstand zum Zeitpunkt der Abgabe wiedergeben. „Aktuell“ bedeutet jedoch
+nicht, dass ausschließlich Literatur der letzten Jahre verwendet werden darf.
+
+Seite 16
+Bei der Literatursuche ist es wichtig, die Relevanz eines Artikels oder Buches zu überprüfen. Hierfür
+sollte man immer erst den Abstract, die Einleitung und die Zusammenfassung lesen. Für eine zielge-
+richtete Literatursuche und -auswertung empfiehlt sich die frühe Festlegung von Forschungsfragen.
+Diese ergeben sich aus dem Ziel der wissenschaftlichen Arbeit und ermöglichen auf dessen/deren Basis
+die Anfertigung einer Gliederung. Das Ziel und die Forschungsfragen sowie das Inhaltsverzeichnis soll-
+ten mit dem Betreuer/der Betreuerin abgesprochen werden. Dies fördert die Literaturauswertung an-
+hand einer Struktur und ermöglicht frühzeitiges Erkennen von Gliederungspunkten, bei denen noch
+Literatur fehlt.
+Aussagen, die man innerhalb der wissenschaftlichen Arbeit trifft, müssen anhand verschiedener Lite-
+raturquellen verifiziert werden. Quellen dürfen nicht einfach unkritisch übernommen werden, sondern
+sind zu bewerten. Das heißt aber nicht, dass so viele Literaturquellen wie möglich angegeben werden
+sollen, sondern dass Aussagen anhand verschiedener, für das Thema relevante Quellen diversifiziert
+werden. Hier wird ausdrücklich darauf hingewiesen, dass wichtige Quellen im Original zu lesen sind.
+Sekundärzitate sind nur in sehr seltenen Ausnahmefällen erlaubt, z. B. wenn die Quelle weder in Mann-
+heim noch über eine Fernleihe verfügbar ist. Alle Quellen müssen äußerst gründlich gelesen werden.
+Welche Literatur qualitativ angemessen ist, sollte im Einzelfall mit dem Betreuer/der Betreuerin be-
+sprochen werden. Grundsätzlich gilt jedoch (in absteigender Wichtigkeit):
+• Artikel in renommierten internationalen Fachzeitschriften (z. B. Journal of Marketing, Journal
+of Marketing Research, Journal of Consumer Research, Marketing Science, Journal of Product
+Innovation Management, International Journal of Research in Marketing, Journal of Service
+Research und alle anderen für das jeweilige Thema relevanten Zeitschriften) stellen die weit-
+aus wichtigste Quelle für die Literaturauswahl dar. Das aktuelle JOURQUAL-Ranking des Ver-
+bands der Hochschullehrer für Betriebswirtschaft bietet ein Ranking von betriebswirtschaftlich
+relevanten Zeitschriften. Für den Beleg eines Argumentes gilt grundsätzlich: Je höher im Ran-
+king und je aktueller die Quelle, desto besser.
+• Lehrbücher: Da Lehrbücher lediglich Forschungsergebnisse zusammenfassen, ist ein Verweis
+auf diese auf ein Minimum zu beschränken.
+
+Seite 17
+• Internetquellen: Grundsätzlich dürfen nur seriöse Quellen als Referenz angegeben werden.
+Wikipedia dient zum Beispiel zwar zum allgemeinen Verständnis verschiedener Sachverhalte,
+für die Arbeit sollten jedoch eher Fachzeitschriften als Quellen angewandt werden.
+• sonstige Werke zu dem relevanten Thema, Wörterbücher etc.
+Folgende Ansatzmöglichkeiten für die Literatursuche haben sich als besonders zielführend erwiesen:
+• Schlagwortkataloge und Datenbankrecherche, wie z. B. der „Business Source Premier“ von
+EBSCO (http://search.epnet.com, Zugang über die Universitätsbibliothek Mannheim)
+• Direkte Recherche in Fachzeitschriften (z. B. Journal of Product Innovation Management:
+http://onlinelibrary.wiley.com/journal/10.1111/(ISSN)1540-5885; Journal of Consumer Rese-
+arch: http://www.ejcr.org/)
+• Google Scholar (http://scholar.google.de/)
+• Liste von Veröffentlichungen einschlägiger Autoren, oft zu finden auf der (Universitäts-) Home-
+page
+• Cross References: Bereits gefundene, für das Thema relevante Artikel sowie (Lehr-)Bücher be-
+inhalten Literaturangaben. In manchen Internet-Datenbanken (auch bei Google Scholar) wird
+zudem auf Quellen verwiesen, die ihrerseits den gerade betrachteten Artikel zitieren.
+2.1.3.2 Zitate und Quellenangaben
+Hinsichtlich der Erstellung und Formatierung von Quellenangaben bei Zitaten kann bei Seminar-, Ba-
+chelor-, und Masterabschlussarbeiten direkt auf die Richtlinien der American Marketing Association
+(AMA) bzw. auf das Journal of Marketing zurückgegriffen werden. Gängige Literaturverwaltungssoft-
+ware (z. B. Zotero oder Citavi) ermöglicht die einfache Formatierung anhand der genannten Richtlinien
+per Plug-In. Die Verwendung dieser Software wird dringend empfohlen.
+Durch Zitate (wörtlich oder sinngemäß) wird im Text auf das Gedankengut anderer hingewiesen. Wört-
+liche Zitate sollten die Ausnahme, sinngemäße Zitate die Regel bilden. Insgesamt ist jedes fremde Ge-
+dankengut als solches kenntlich zu machen. Einwandfreies Zitieren ist Ausdruck wissenschaftlicher Ehr-
+lichkeit.
+
+Seite 18
+Bei sinngemäßen (d. h., nicht wörtlich wiedergegebenen) Zitaten genügt die Kennzeichnung im Text
+durch Autor und Jahr. Diese Verfahrensweise gilt, wie im Folgenden anhand von Beispielen verdeut-
+licht wird, bei bis zu drei Autoren. Bei mehr als drei Autoren pro Quelle wird nur der erste Autor mit
+dem Zusatz „et al.“ genannt (z. B. Kuester et al. 2008).
+Beispiel 1:
+Unter dem Begriff Befragung kann man ein schriftliches, persönliches, telefonisches oder
+elektronisches Interview verstehen (Atteslander 2003; Kuester et al. 2008).
+Beispiel 2:
+Verschiedene Autoren geben eine Übersicht über Vor- und Nachteile verschiedener Befra-
+gungsformen (Atteslander 2003; Czaja und Blair 1996; Schnell, Hill und Esser 1999). [An-
+merkung: Bei mehreren Quellen ist die Liste alphabetisch sortiert.]
+Die wörtliche Wiedergabe einer Textpassage oder eines Satzes anderer Autoren ist ein direktes Zitat
+und als solches durch Anführungszeichen am Anfang und Ende des wörtlichen Zitats kenntlich zu ma-
+chen. Bei der Quellenangabe eines direkten Zitats ist zu beachten, dass eine Seitenangabe gemacht
+wird.
+Beispiel 1:
+„Nicht der Interviewer, sondern der Fragebogen muss schlau sein.“ (Schmidt 1992, S. 9)
+„Not the interviewer, but the questionnaire must be smart.” (Schmidt 1992, p. 9)
+Beispiel 2:
+
+Seite 19
+Atteslander (2003, S. 145) versteht unter dem Begriff Befragung „ein schriftliches, persön-
+liches, telefonisches oder elektronisches Interview.“
+Atteslander (2003, p. 145) defines the term survey as “a written, personal, telephonic or
+electronic interview.”
+Mit wörtlichen Zitaten ist sparsam umzugehen. Diese sollten nur verwendet werden, wenn ein Autor
+einen Sachverhalt besonders prägnant formuliert hat oder dieser aufgrund von Sinnverlusten nicht in
+eigenen Worten formuliert werden kann. Werden zu häufig wörtliche Zitate verwendet, entsteht der
+Eindruck, dass der Text nicht dem eigenen Gedankengut des Verfassers entspricht, sondern eine Anei-
+nanderreihung fremder Aussagen ist. Dies deutet auf eine mangelnde Verarbeitung der Literatur hin.
+Wörtliche Zitate und Quellenangaben erfordern grundsätzlich buchstäbliche Genauigkeit. Abweichun-
+gen vom Original sind deshalb durch einen in Klammern gesetzten Hinweis, z. B. „(Anm. d. Verf.)“, zu
+kennzeichnen. Hervorhebungen im zitierten Text sollten grundsätzlich übernommen werden; eigene
+Hervorhebungen sind mit dem Zusatz „(Herv. durch den Verf.)“ zu kennzeichnen; Auslassungen wer-
+den durch fortlaufende Punkte „…“ angezeigt. Ein wörtliches Zitat sollte nicht mehr als zwei bis drei
+Sätze umfassen. Schließlich ist jedes Zitat darauf zu prüfen, ob es nicht – aus dem Zusammenhang
+gerissen – ein falsches Bild ergibt.
+Direkte Zitate aus englischen Quellen müssen in der Regel nicht übersetzt werden. Zitate in einer an-
+deren Fremdsprache erfordern eine Übersetzung unter Angabe des Übersetzers. Die Quellenangabe
+wird in der Regel am Ende des (Neben-)Satzes integriert, außer sie bezieht sich explizit nur auf einen
+Begriff oder einen Satzteil. Ferner ist bei Quellenangaben und Zitaten auf höchste Genauigkeit, auch
+bei der Zeichensetzung und Form, zu achten.
+2.2 Inhaltliche Gestaltung
+Grundsätzlich gelten für die inhaltliche Gestaltung einer wissenschaftlichen Arbeit folgende Regelun-
+gen:
+• Der logische Aufbau ist das A und O einer erfolgreichen Arbeit und der Schlüssel zu einem
+„Roten Faden“. Dazu ist in Absprache mit dem Betreuer/der Betreuerin eine Gliederung zu
+
+Seite 20
+erstellen. Als Rahmen hierzu dienen die Ausführungen in 2.1.1 bis 2.1.4. Auf Basis der Gliede-
+rung wird zu gegebener Zeit das Inhaltsverzeichnis der wissenschaftlichen Arbeit erstellt.
+• Eine Ausgewogenheit der einzelnen (Unter-)Kapitel ist wichtig. Die Länge eines (Unter-)Kapi-
+tels muss die Bedeutung der behandelten Problematik für die Arbeit widerspiegeln. Diese gibt
+dem weiteren Vorgehen eine Struktur. In jeder Gliederungsebene müssen mindestens zwei
+(Unter-) Kapitel vorhanden sein (bspw. muss auf ein 2.1.1 auch ein 2.1.2 folgen).
+• Aussagen müssen so präzise wie möglich formuliert werden. Undifferenzierte Urteile sind zu
+vermeiden. Begründungen für Urteile und eine kritische Betrachtung der gesichteten Literatur
+sind essentiell. Ferner ist es wichtig, das Gelesene und Geschriebene immer wieder zu reflek-
+tieren. Dies erleichtert die Diskussion der Sachverhalte und ermöglicht einen logischen Aufbau
+der Arbeit.
+• Am Anfang eines jeden Hauptkapitels (z. B. 3. Methodik) ist eine Positionierung der im Kapitel
+betrachteten Sachverhalte vorzunehmen. Ferner sollte am Ende jedes Hauptkapitels eine Zu-
+sammenfassung des im Kapitel Erarbeiteten erfolgen. Zwischen einzelnen Unterkapiteln be-
+darf es einer kurzen Überleitung, um so den logischen Zusammenhang zu verdeutlichen.
+• Exkurse sind nicht erwünscht, da sie in wissenschaftlichen Arbeiten den Eindruck erwecken,
+dass man den behandelten Aspekt nicht in die Gliederung einarbeiten konnte. Das Verwenden
+von Exkursen weist folglich auf einen unvollständigen Aufbau der Arbeit hin. Das Gleiche gilt
+für Fußnoten.
+2.2.1 Einführendes Kapitel
+Eine wissenschaftliche Arbeit beginnt mit einer Einleitung, die die wissenschaftliche und praktische
+Relevanz der Thematik, Herleitung sowie Ausführungen zu den Forschungsfragen und zum Gang der
+Untersuchung beinhalten. Die Einleitung zeigt daher zunächst die Bedeutung des Themas in einem
+größeren Kontext und grenzt das Themengebiet ein. Anschließend erfolgt die Herleitung der For-
+schungsfrage(n) (Frage-/Problemstellung), die klar und adäquat formuliert ist/sind und deren Beant-
+wortung das eigentliche Ziel der Arbeit darstellt. Grundsätzlich ist es empfehlenswert, die Forschungs-
+frage(n) so früh wie möglich zu formulieren. Dies ermöglicht auch eine zielgerichtete und effiziente
+Literaturauswahl und -auswertung. Es sollte nicht auf die Ergebnisse der Arbeit eingegangen werden.
+
+Seite 21
+Zuletzt wird ein Überblick über den Aufbau der Arbeit und die weitere Vorgehensweise gegeben. Zu-
+sammenfassend sollte eine Einleitung auf folgende Fragen eingehen:
+• Was ist die Problemstellung? Warum ist es wichtig/relevant?
+• Was wollen Sie zur Lösung des Problems und zur Beantwortung der Forschungsfragen beitra-
+gen?
+• Welchen übergeordneten Beitrag (zur Forschung) liefert Ihre Arbeit?
+• Wie werden Sie vorgehen, um das Ziel der Arbeit zu erreichen?
+Man sollte als Gliederungspunkt nicht schlicht die Überschrift „Einleitung“ wählen, sondern eine den
+Inhalt kennzeichnende Überschrift. Insgesamt müssen auch im einführenden Kapitel Quellenangaben
+gemacht werden, dabei sollten die Quellen einschlägig bzw. aktuell sein.
+2.2.2 Grundlagenteil der Arbeit
+Jede wissenschaftliche Arbeit bedarf eines Kapitels, in dem grundlegende (das heißt, zum allgemeinen
+Verständnis der Bearbeitung der Fragestellung zwingend notwendige) Definitionen, Konzepte und The-
+orien behandelt werden. Dies sollte so früh wie möglich geschehen.
+Begriffe sind zu definieren, sofern sie hinsichtlich ihres Inhalts nicht als allgemein vereinbart gelten
+können. Begriffe, die im Verlauf der Arbeit relevant werden, sind jeweils zu gegebener Zeit zu definie-
+ren. Dabei sollten Definitionen danach ausgewählt werden, ob sie zum Verständnis der vorliegenden
+Themenstellung beitragen. Ist eine allgemeine, anerkannte Definition vorhanden, ist diese zu verwen-
+den. Es sei hier angemerkt, dass es im Allgemeinen nicht zielführend ist, verschiedene in der Literatur
+verwendete Varianten aufzuzählen bzw. zu diskutieren. Eine einmal gewählte Definition sollte konse-
+quent im Verlauf der gesamten Arbeit beibehalten werden.
+Im Grundlagenteil Ihrer Arbeit müssen sie einen theoretischen Rahmen für den Rest Ihrer Arbeit be-
+reitstellen, der hilft, Ihre Arbeit zu verstehen und zu strukturieren. Präsentieren und diskutieren Sie
+nur die Theorien und Konzepte, welche Sie auch wirklich im Verlauf Ihrer Arbeit anwenden. Wenden
+Sie diese Theorien und Konzepte konsequent in Ihrer Arbeit an und bestätigen Sie damit die Relevanz
+der gewählten Grundlagen für Ihre Forschung.
+
+Seite 22
+2.2.3 Literaturüberblick
+Bei literaturbasierten Arbeiten (in der Regel Seminar- oder Bachelorarbeiten), müssen Sie hier Ihre
+Forschungsfragen beantworten. Diskutieren Sie kritisch die Ergebnisse der bestehenden Literatur und
+präsentieren Sie verschiedene Standpunkte. Wenn Sie eine Arbeit schreiben, die auf eigener empiri-
+scher Forschung basiert (in der Regel Masterarbeiten, evtl. Seminararbeiten), ist dies das Kapitel, in
+dem Sie Ihre Hypothesen als Ausgangspunkt für den folgenden empirischen Teil Ihrer Arbeit ableiten
+sollten.
+Bei literaturbasierten Arbeiten erfolgt in diesem Teil der Arbeit die Bearbeitung bzw. Beantwortung
+der in der Einleitung formulierten Forschungsfragen. Eine lückenlose und widerspruchsfreie Argumen-
+tations- bzw. Beweiskette muss entwickelt werden. Die Forschungsfragen sind in angekündigter Form
+vollständig zu behandeln. Alle Ausführungen sind ausschließlich auf die Beantwortung der Forschungs-
+fragen auszurichten. Bei jedem behandelten Aspekt sollte man sich deshalb die Frage stellen, ob er
+hierzu einen Beitrag leisten kann. Sollte es sich bei einem Abschnitt nicht um einen notwendigen Teil-
+schritt in der fragestellungsbezogenen Argumentationskette handeln, ist dieser ersatzlos zu streichen.
+Liegt eine Vielzahl an relevanten empirischen Studien vor, wird empfohlen, einen Überblick über die
+Ergebnisse dieser Studien zu geben. Dies kann anhand einer Tabelle veranschaulicht werden. Dabei
+sollte genau darauf eingegangen werden, wie sich die Ergebnisse ent- bzw. widersprechen. Ferner
+sollte diskutiert werden, warum es zu ähnlichen oder unterschiedlichen Ergebnissen kommt. Es ist bei-
+spielsweise zu untersuchen, inwiefern sich die einzelnen Studien in ihrer Vorgehensweise unterschei-
+den und ob dies die Unterschiedlichkeit der Ergebnisse erklärt. Diese kritische Betrachtung der wissen-
+schaftlichen Studien in einem Gebiet ist essentieller Bestandteil der Arbeit.
+2.2.4 Eigene Empirie
+Bei empirischen Arbeiten erfolgt in diesem Kapitel die Bearbeitung bzw. Beantwortung der Forschungs-
+fragen. Eine lückenlose und widerspruchsfreie Beweiskette muss entwickelt werden. Die Forschungs-
+fragen sind in angekündigter Form vollständig zu behandeln. Alle Ausführungen sind ausschließlich auf
+die Beantwortung der Forschungsfragen auszurichten. Dem im einführenden Kapitel vorgestellten
+Gang der Untersuchung muss entsprochen werden.
+
+Seite 23
+Stellen Sie sicher, dass Sie detaillierte Informationen und Begründungen für die gewählte Methodik
+geben. Es wird empfohlen, auf folgende Aspekte einzugehen und dieses Kapitel entsprechend durch
+Unterkapitel zu strukturieren: Methodik (Datenquellen, Ansatz der Datenverarbeitung, Information
+über die getroffenen Maßnahmen zur Sicherung der Zuverlässigkeit und Validität Ihrer Daten) und Er-
+gebnisse (auch hier ist auf die logische Strukturierung Ihrer Ergebnisse zu achten).
+2.2.5 Schlussbetrachtung
+Jede wissenschaftliche Arbeit endet mit einem Schlusskapitel. Hier ist auf die im ersten Kapitel ge-
+nannte Frage-/Problemstellung einzugehen, da es wichtig ist zu zeigen, was man in der Arbeit gelernt
+hat. Die anfangs gestellte Frage wird hier beantwortet, um aus der Arbeit eine „runde Sache“ zu ma-
+chen, so dass Harmonie zwischen der Frage-/Problemstellung und den im Schlussteil ausgewiesenen
+Themenergebnissen besteht. Es sollte nicht auf neue Aspekte eingegangen werden.
+Zur Abrundung einer wissenschaftlichen Arbeit sollten ferner folgende Aspekte aufgegriffen werden:
+• Kritische Diskussion der Erkenntnisse mit Bezug zu bestehenden wissenschaftlichen Erkennt-
+nissen
+• Zusammenfassung der Ergebnisse sowie Herausstellung des wissenschaftlichen Beitrags
+• Implikationen für Forschung und Praxis
+• Limitationen (Hinweise auf methodisch bedingte Einschränkungen im Gültigkeitsrahmen der
+Ergebnisse sowie Hinweise auf nicht behandelte, aber mit dem Thema verbundene Fragen)
+• Hinweise auf weiteren Forschungsbedarf sowie ggfs. Einschätzungen und Prognosen hinsicht-
+lich der weiteren Entwicklung bestimmter Strukturen und/oder Prozesse
+2.3 Sprachliche Gestaltung
+Eine wissenschaftliche Arbeit muss aus klaren Gedanken in klarer Abfolge bestehen, d. h. Gedanken-
+gänge sind in eindeutig verständlicher, inhaltlich aussagefähiger und prägnanter Weise zu verfassen.
+Dabei entspricht ein Absatz einem Gedankengang (nicht einem Gedanken). Es bedarf einer sachlich
+klaren Sprache mit sprachlichem Variantenreichtum. Wenn möglich sind kurze Sätze mit eindeutigen
+Bezügen einzusetzen, d. h. jeder Satz muss inhaltlich etwas aussagen. Es ist darauf zu achten, dass jeder
+begonnene Gedankengang inhaltlich ausgeführt wird. Ferner sind journalistische oder saloppe Formu-
+lierungen zu vermeiden.
+
+Seite 24
+Eine wissenschaftliche Arbeit sollte frei von Grammatik-, Rechtschreib- und Zeichensetzungsfehlern
+sein. Falls die Arbeit vermehrt solche Fehler beinhaltet, führt dies zu Punktabzug. Bezüglich der Ver-
+wendung englischer Fachbegriffe in einer in deutscher Sprache verfassten Arbeit gilt folgende Rege-
+lung: Gibt es einen deutschen Fachbegriff, so ist dieser zu verwenden. Ist dies nicht der Fall, sollte das
+englische Fachwort übernommen werden. Die Verwendung von allgemeinen Fremdwörtern sollte auf
+das Notwendigste begrenzt sein.
+In einer wissenschaftlichen Arbeit in deutscher Sprache sollte weder die „Ich-Form“ noch die „Wir-
+Form“ verwendet werden. Grund dafür ist, dass wissenschaftliches Arbeiten fordert, verwendetes
+fremdes Gedankengut als solches zu kennzeichnen. Somit sind die restlichen Passagen bereits als Ei-
+genleistungen des Autors erkannt. Bei der Erstellung von wissenschaftlichen Arbeiten in englischer
+Sprache kann die „Wir-Form“, jedoch nicht die „Ich-Form“ angewandt werden.
+3. Prüfungsordnung
+Die Bachelor- bzw. Masterarbeit ist Teil der Prüfungsakte. Zwar mag das Urheberrecht beim Verfasser
+liegen, so muss dennoch für eine Veröffentlichung bzw. einen Verkauf der Bachelor-, Seminar- bzw.
+Masterarbeit die Lehrstuhlinhaberin kontaktiert werden.
+4. Vorschrift zur Sicherung guter wissenschaftlicher Praxis
+Es ist von größter Wichtigkeit, dass alle wissenschaftlichen Arbeiten dem strengsten Anspruch guter
+wissenschaftlicher Arbeit genügen. Obwohl eigentlich selbstverständlich, wird hier nochmals darauf
+hingewiesen, dass Quellen, die in der erstellten Arbeit verarbeitet werden, vollständig und ausnahms-
+los zu kennzeichnen sind. Dies gilt auch für eigene Arbeiten (bspw. die Verwendung von Gedanken aus
+der Seminararbeit, die in der Masterarbeit genutzt werden). Ist eine Aussage nicht eindeutig einer
+Quelle zugeordnet, wird davon ausgegangen, dass sie den eigenen Gedanken des Autoren/der Autorin
+der wissenschaftlichen Arbeit entspringen. Im Zweifelsfall sollte der Betreuer/die Betreuerin konsul-
+tiert werden.
+
+Seite 25
+Es sei darauf verwiesen, dass der Lehrstuhl für Marketing & Innovation die einzelnen Arbeiten intensiv
+auf das Vorliegen von Plagiaten prüft. Sollte dies nachgewiesen werden, so muss der Studierende mit
+prüfungsrechtlichen Sanktionen im Sinne des Nicht-Bestehens der Bachelor-, Seminar-, Masterarbeit
+bzw. der nachträglichen Aberkennung des erworbenen universitären Abschlusses rechnen.
+5. Generalpass
+Diese Empfehlungen zur formalen Gestaltung von wissenschaftlichen Arbeiten können keinen An-
+spruch auf Vollständigkeit erheben. Darüber hinaus stellen sie keine allgemeingültigen Grundsätze dar,
+sondern lediglich verbindliche Regelungen des Lehrstuhls für Marketing & Innovation. Maßgebend sind
+die mit der Lehrstuhlinhaberin oder den Assistenten bzw. Assistentinnen geführten persönlichen Ge-
+spräche.
+
+Seite 26
+6. Anhang
+Anhang 1: Beispiel einer Abbildung
+ABBILDUNG 1
+Preisfairness: Ein konzeptioneller Bezugsrahmen
+Quelle: in Anlehnung an Xia, Monroe und Cox (2004, S. 2)
+
+Seite 27
+Anhang 2: Beispiel einer Tabelle
+TABELLE 1
+Nationale Wettbewerbsrangliste
+Land Punkte Rang
+USA 72,6 1
+Hong Kong 62,6 2
+Finnland 60,0 3
+Schweden 59,9 4
+Belgien 59,1 5
+Singapur 58,9 6
+Großbritannien 58,1 7
+Quelle: in Anlehnung an Kotabe und Helsen (2004, S. 36)
+
+Seite 28
+Anhang 3: Deckblatt
+Cover Page
+Falls Seminar: Titel des Seminars
+Titel der Bachelorarbeit/Seminarbeit/Masterarbeit
+vorgelegt am
+Lehrstuhl für Marketing & Innovation
+Prof. Dr. Sabine Kuester
+Betreuer/in:
+Titel, Name des Betreuers
+Universität Mannheim
+von
+cand. rer. oec. Vorname Nachname
+Straße mit Hausnummer
+Postleitzahl und Ort
+E-Mail
+Matrikelnummer
+Falls Seminararbeit: Semesteranzahl Fachrichtung
+Falls Bachelorarbeit: Kohorte
+Mannheim, am Tag Monat Jahr
+In case of seminar: Title of the seminar
+Title of the bachelor thesis, seminar paper, or master thesis.
+Chair of Marketing & Innovation
+Prof. Dr. Sabine Kuester
+Advisor:
+Advisor’s Name
+University of Mannheim
+by
+cand. rer. oec. First and last name
+street and house number
+area code and city
+email address
+matriculation number
+In case of seminar paper: number of semester and field of study
+In case of bachelor thesis: cohort
+Mannheim, Day Month Year
+
+Seite 29
+Anhang 4: Inhaltsverzeichnis
+Table of Contents
+Inhaltsverzeichnis
+Abstract I
+Abbildungsverzeichnis III
+Tabellenverzeichnis V
+Abkürzungsverzeichnis VII
+1. Die Relevanz der Fragebogengestaltung 1
+2. Konzeptionelle Grundlagen 3
+2.1 Fragebogengestaltung 3
+2.1.1 Prozess der Marktforschung 3
+2.1.2 Prozess der Fragebogengestaltung 7
+2.2 Modelle des Antwortverhaltens 15
+2.2.1 S-R-Modell 15
+2.2.2 S-O-R-Modell 21
+3. Bestandsaufnahme der Literatur 33
+3.1 Frageninhalte 33
+3.2 Fragenformate 34
+3.2.1 Offene versus geschlossene Fragen 34
+3.2.2 Skalierungsverfahren 38
+3.2.3 …
+4. …
+5. Schlussbetrachtung 59
+Anhang 61
+Literaturverzeichnis 65
+Eidesstattliche Erklärung 84
+Table of Contents
+Abstract I
+List of Figures III
+List of Tables V
+List of Abbreviations VII
+1. Relevance of Questionnaires 1
+2. Conceptual Foundation 3
+2.1 The Design of Questionnaire 3
+2.1.1 The Research Cycle 3
+2.1.2 The Process of Questionnaire Design 7
+2.2 Models of Answering 15
+2.2.1 S-R Model 15
+2.2.2 S-O-R Model 21
+3. Review of the Literature 33
+3.1 Question Content 33
+3.2 Question Format 34
+3.2.1 Open-ended versus Closed Questions 34
+3.2.2 Methods of Scaling 38
+3.2.3 …
+4. …
+5. Conclusion 59
+Appendices 61
+Bibliography 65
+Declaration 84
+
+Seite 30
+Anhang 5: Checkliste zur Abgabe der wissenschaftlichen Arbeit
+ Die Gliederungstexte der vorangestellten Gliederung sind identisch mit den in der Arbeitsausführung aus-
+gewiesenen Gliederungstexten.
+ Alle Elemente des Themas sind in den Gliederungsüberschriften enthalten.
+ Die im Tabellenverzeichnis aufgeführten Tabellen befinden sich im Text und auf jede wird innerhalb des
+Textes Bezug genommen. Jede Tabelle ist dabei richtig nummeriert.
+ Die im Abbildungsverzeichnis aufgeführten Abbildungen befinden sich im Text und auf jede wird innerhalb
+des Textes Bezug genommen. Jede Abbildung ist dabei richtig nummeriert.
+ Die im Abkürzungsverzeichnis aufgeführten Abkürzungen befinden sich im Text.
+ Die im Anhangsverzeichnis aufgeführten Anhänge befinden sich im Anhang und stehen in Bezug zum Text.
+Jeder Anhang ist dabei richtig nummeriert.
+ Das Literaturverzeichnis ist korrekt und vollständig.
+ Alle Seitenzahlen sind korrekt angegeben.
+Alle der folgenden Aspekte sind gegeben:
+ Fließender Text mit konsequenter und bewusster Absatzbildung.
+ Jeder unterste Gliederungspunkt eines Kapitels besteht aus mindestens zwei Absätzen.
+ Definition der grundlegenden Begriffe des Themas.
+ Zitierweise ist korrekt und Seitenangaben stimmen.
+ Alle zitierten Quellen im Text sind im Literaturverzeichnis aufgeführt und alle Belege im Literaturverzeichnis
+sind im Text zitiert.
+ Einklang der im Schlussteil präsentierten Ergebnisse mit den in der Frage-/ Problemstellung angekündigten
+Untersuchungsinhalten.
+ Der angekündigte „Gang der Arbeit“ entspricht dem tatsächlich vollzogenen Untersuchungsprozess.
+ Harmonie zwischen den Definitionen einzelner Begriffe und ihrer Verwendung während der gesamten Ar-
+beit.
+ Die Arbeit hat keine themenfremde bzw. bzgl. des Themas unnötige Passagen (jeder Satz ist ein notwendiger
+Satz).
+ Die Argumentationskette ist lückenlos und in sich widerspruchsfrei.
+ Die Arbeit ist frei von bloßen Behauptungen bzw. Spekulationen, „eigentlichen“ Werturteilen, Ungenauig-
+keiten bzw. Oberflächlichkeit, Trivialitäten, ungerechtfertigten Wiederholungen und Stilmängeln.

@@ -1538,6 +1538,12 @@
      "naziv": "Fachbereich Öffentliches Recht",
      "web": "https://www.plus.ac.at/",
      "izDokumenta": true
+    },
+    {
+     "id": "at-paris-lodron-universitat-salzburg-fachbereich-germanistik",
+     "naziv": "Fachbereich Germanistik",
+     "web": "https://www.plus.ac.at/",
+     "izDokumenta": true
     }
    ]
   },

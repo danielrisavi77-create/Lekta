@@ -2,7 +2,7 @@
 
 > Profili bez ijednog stvarnog DOCX uzorka za real-corpus testiranje, rangirani silazno po broju ponudjenih repair opcija (offeredOptionCount) - gdje bi sljedeci stvarni uzorak najvise vrijedio. Izvor: docs/generated/faculty-matrix.json (`npm run repair-faculty-matrix`).
 
-Ukupno profila bez uzorka: **1660/1665**.
+Ukupno profila bez uzorka: **2122/2127**.
 
 ## Akademija dramske umjetnosti (adu)
 
@@ -885,6 +885,11 @@ Ukupno profila bez uzorka: **1660/1665**.
 
 - **agromed-zavrsni** — 0 ponudjenih opcija
 
+## at-anton-bruckner-privatuniversitat-sve (at-anton-bruckner-privatuniversitat-sve)
+
+- **at-anton-bruckner-privatuniversitat-sve-diplomski** — 0 ponudjenih opcija
+- **at-anton-bruckner-privatuniversitat-sve-zavrsni** — 0 ponudjenih opcija
+
 ## at-bertha-von-suttner-privatuniversitat-st-polten-gmbh-sve (at-bertha-von-suttner-privatuniversitat-st-polten-gmbh-sve)
 
 - **at-bertha-von-suttner-privatuniversitat-st-polten-gmbh-sve-diplomski** — 0 ponudjenih opcija
@@ -905,10 +910,19 @@ Ukupno profila bez uzorka: **1660/1665**.
 - **at-padagogische-hochschule-tirol-sve-diplomski** — 0 ponudjenih opcija
 - **at-padagogische-hochschule-tirol-sve-zavrsni** — 0 ponudjenih opcija
 
-## at-paris-lodron-universitat-salzburg-fachbereich (at-paris-lodron-universitat-salzburg-fachbereich)
+## at-padagogische-hochschule-wien-sve (at-padagogische-hochschule-wien-sve)
 
-- **at-paris-lodron-universitat-salzburg-fachbereich-diplomski** — 0 ponudjenih opcija
-- **at-paris-lodron-universitat-salzburg-fachbereich-zavrsni** — 0 ponudjenih opcija
+- **at-padagogische-hochschule-wien-sve-zavrsni** — 0 ponudjenih opcija
+
+## at-paris-lodron-universitat-salzburg-fachbereich-2d1f81 (at-paris-lodron-universitat-salzburg-fachbereich-2d1f81)
+
+- **at-paris-lodron-universitat-salzburg-fachbereich-2d1f81-diplomski** — 0 ponudjenih opcija
+- **at-paris-lodron-universitat-salzburg-fachbereich-2d1f81-zavrsni** — 0 ponudjenih opcija
+
+## at-paris-lodron-universitat-salzburg-fachbereich-6dc01e (at-paris-lodron-universitat-salzburg-fachbereich-6dc01e)
+
+- **at-paris-lodron-universitat-salzburg-fachbereich-6dc01e-diplomski** — 0 ponudjenih opcija
+- **at-paris-lodron-universitat-salzburg-fachbereich-6dc01e-zavrsni** — 0 ponudjenih opcija
 
 ## at-paris-lodron-universitat-salzburg-rechts-und (at-paris-lodron-universitat-salzburg-rechts-und)
 
@@ -1485,11 +1499,38 @@ Ukupno profila bez uzorka: **1660/1665**.
 
 - **ch-eth-lausanne-sti-diplomski** — 0 ponudjenih opcija
 
+## ch-haute-ecole-pedagogique-du-canton-de-vaud-sve (ch-haute-ecole-pedagogique-du-canton-de-vaud-sve)
+
+- **ch-haute-ecole-pedagogique-du-canton-de-vaud-sve-diplomski** — 0 ponudjenih opcija
+- **ch-haute-ecole-pedagogique-du-canton-de-vaud-sve-zavrsni** — 0 ponudjenih opcija
+
+## ch-hes-so-hemu-hochschule-fur-musik-sve (ch-hes-so-hemu-hochschule-fur-musik-sve)
+
+- **ch-hes-so-hemu-hochschule-fur-musik-sve-diplomski** — 0 ponudjenih opcija
+
+## ch-universitat-bern-rechtswissenschaftliche-fakultat (ch-universitat-bern-rechtswissenschaftliche-fakultat)
+
+- **ch-universitat-bern-rechtswissenschaftliche-fakultat-diplomski** — 0 ponudjenih opcija
+- **ch-universitat-bern-rechtswissenschaftliche-fakultat-zavrsni** — 0 ponudjenih opcija
+
+## ch-universitat-lausanne-faculte-des-geosciences-et-de-l (ch-universitat-lausanne-faculte-des-geosciences-et-de-l)
+
+- **ch-universitat-lausanne-faculte-des-geosciences-et-de-l-doktorski** — 0 ponudjenih opcija
+
+## ch-universitat-luzern-wirtschaftswissenschaftliche (ch-universitat-luzern-wirtschaftswissenschaftliche)
+
+- **ch-universitat-luzern-wirtschaftswissenschaftliche-diplomski** — 0 ponudjenih opcija
+- **ch-universitat-luzern-wirtschaftswissenschaftliche-zavrsni** — 0 ponudjenih opcija
+
 ## de-albert-ludwigs-universitat-freiburg-theologische (de-albert-ludwigs-universitat-freiburg-theologische)
 
 - **de-albert-ludwigs-universitat-freiburg-theologische-diplomski** — 0 ponudjenih opcija
 - **de-albert-ludwigs-universitat-freiburg-theologische-seminarski** — 0 ponudjenih opcija
 - **de-albert-ludwigs-universitat-freiburg-theologische-zavrsni** — 0 ponudjenih opcija
+
+## de-deutsche-hochschule-der-polizei-sve (de-deutsche-hochschule-der-polizei-sve)
+
+- **de-deutsche-hochschule-der-polizei-sve-diplomski** — 0 ponudjenih opcija
 
 ## de-eberhard-karls-universitat-tubingen-medizin (de-eberhard-karls-universitat-tubingen-medizin)
 
@@ -1509,6 +1550,11 @@ Ukupno profila bez uzorka: **1660/1665**.
 - **de-fachhochschule-fur-verwaltung-und-dienstleistung-seminarski** — 0 ponudjenih opcija
 - **de-fachhochschule-fur-verwaltung-und-dienstleistung-zavrsni** — 0 ponudjenih opcija
 
+## de-folkwang-universitat-der-kunste-fachbereich-1 (de-folkwang-universitat-der-kunste-fachbereich-1)
+
+- **de-folkwang-universitat-der-kunste-fachbereich-1-diplomski** — 0 ponudjenih opcija
+- **de-folkwang-universitat-der-kunste-fachbereich-1-zavrsni** — 0 ponudjenih opcija
+
 ## de-freie-hochschule-stuttgart-sve (de-freie-hochschule-stuttgart-sve)
 
 - **de-freie-hochschule-stuttgart-sve-diplomski** — 0 ponudjenih opcija
@@ -1518,6 +1564,10 @@ Ukupno profila bez uzorka: **1660/1665**.
 
 - **de-friedrich-schiller-universitat-jena-physikalisch-doktorski** — 0 ponudjenih opcija
 
+## de-georg-august-universitat-gottingen-juristische-fakultat (de-georg-august-universitat-gottingen-juristische-fakultat)
+
+- **de-georg-august-universitat-gottingen-juristische-fakultat-seminarski** — 0 ponudjenih opcija
+
 ## de-heinrich-heine-universitat-dusseldorf-medizinische (de-heinrich-heine-universitat-dusseldorf-medizinische)
 
 - **de-heinrich-heine-universitat-dusseldorf-medizinische-doktorski** — 0 ponudjenih opcija
@@ -1525,6 +1575,12 @@ Ukupno profila bez uzorka: **1660/1665**.
 ## de-hessische-lehrkrafteakademie-sve (de-hessische-lehrkrafteakademie-sve)
 
 - **de-hessische-lehrkrafteakademie-sve-diplomski** — 0 ponudjenih opcija
+
+## de-hochschule-darmstadt-fachbereich-soziale-arbeit (de-hochschule-darmstadt-fachbereich-soziale-arbeit)
+
+- **de-hochschule-darmstadt-fachbereich-soziale-arbeit-diplomski** — 0 ponudjenih opcija
+- **de-hochschule-darmstadt-fachbereich-soziale-arbeit-seminarski** — 0 ponudjenih opcija
+- **de-hochschule-darmstadt-fachbereich-soziale-arbeit-zavrsni** — 0 ponudjenih opcija
 
 ## de-hochschule-dusseldorf-fachbereich (de-hochschule-dusseldorf-fachbereich)
 
@@ -1541,9 +1597,18 @@ Ukupno profila bez uzorka: **1660/1665**.
 - **de-hochschule-fur-angewandte-wissenschaften-kiel-seminarski** — 0 ponudjenih opcija
 - **de-hochschule-fur-angewandte-wissenschaften-kiel-zavrsni** — 0 ponudjenih opcija
 
-## de-hochschule-fur-angewandte-wissenschaften-landshut (de-hochschule-fur-angewandte-wissenschaften-landshut)
+## de-hochschule-fur-angewandte-wissenschaften-landshu-551070 (de-hochschule-fur-angewandte-wissenschaften-landshu-551070)
 
-- **de-hochschule-fur-angewandte-wissenschaften-landshut-zavrsni** — 0 ponudjenih opcija
+- **de-hochschule-fur-angewandte-wissenschaften-landshu-551070-diplomski** — 0 ponudjenih opcija
+- **de-hochschule-fur-angewandte-wissenschaften-landshu-551070-zavrsni** — 0 ponudjenih opcija
+
+## de-hochschule-fur-angewandte-wissenschaften-landshu-58c18a (de-hochschule-fur-angewandte-wissenschaften-landshu-58c18a)
+
+- **de-hochschule-fur-angewandte-wissenschaften-landshu-58c18a-zavrsni** — 0 ponudjenih opcija
+
+## de-hochschule-fur-gestaltung-offenbach-fachbereich (de-hochschule-fur-gestaltung-offenbach-fachbereich)
+
+- **de-hochschule-fur-gestaltung-offenbach-fachbereich-seminarski** — 0 ponudjenih opcija
 
 ## de-hochschule-fur-judische-studien-sve (de-hochschule-fur-judische-studien-sve)
 
@@ -1556,6 +1621,12 @@ Ukupno profila bez uzorka: **1660/1665**.
 ## de-hochschule-fur-soziale-arbeit-und-padagogik-sve (de-hochschule-fur-soziale-arbeit-und-padagogik-sve)
 
 - **de-hochschule-fur-soziale-arbeit-und-padagogik-sve-zavrsni** — 0 ponudjenih opcija
+
+## de-hochschule-fur-technik-und-wirtschaft-berlin-f1 (de-hochschule-fur-technik-und-wirtschaft-berlin-f1)
+
+- **de-hochschule-fur-technik-und-wirtschaft-berlin-f1-diplomski** — 0 ponudjenih opcija
+- **de-hochschule-fur-technik-und-wirtschaft-berlin-f1-seminarski** — 0 ponudjenih opcija
+- **de-hochschule-fur-technik-und-wirtschaft-berlin-f1-zavrsni** — 0 ponudjenih opcija
 
 ## de-hochschule-fur-technik-und-wirtschaft-berlin-f2 (de-hochschule-fur-technik-und-wirtschaft-berlin-f2)
 
@@ -1578,6 +1649,11 @@ Ukupno profila bez uzorka: **1660/1665**.
 - **de-hochschule-mainz-fachbereich-wirtschaft-seminarski** — 0 ponudjenih opcija
 - **de-hochschule-mainz-fachbereich-wirtschaft-zavrsni** — 0 ponudjenih opcija
 
+## de-hochschule-mei-en-fh-und-fortbildungszentrum (de-hochschule-mei-en-fh-und-fortbildungszentrum)
+
+- **de-hochschule-mei-en-fh-und-fortbildungszentrum-seminarski** — 0 ponudjenih opcija
+- **de-hochschule-mei-en-fh-und-fortbildungszentrum-zavrsni** — 0 ponudjenih opcija
+
 ## de-hochschule-niederrhein-fachbereich-oecotrophologie (de-hochschule-niederrhein-fachbereich-oecotrophologie)
 
 - **de-hochschule-niederrhein-fachbereich-oecotrophologie-diplomski** — 0 ponudjenih opcija
@@ -1590,20 +1666,52 @@ Ukupno profila bez uzorka: **1660/1665**.
 - **de-hochschule-niederrhein-fachbereich-textil-und-seminarski** — 0 ponudjenih opcija
 - **de-hochschule-niederrhein-fachbereich-textil-und-zavrsni** — 0 ponudjenih opcija
 
+## de-hochschule-pforzheim-businesspf (de-hochschule-pforzheim-businesspf)
+
+- **de-hochschule-pforzheim-businesspf-diplomski** — 0 ponudjenih opcija
+- **de-hochschule-pforzheim-businesspf-seminarski** — 0 ponudjenih opcija
+- **de-hochschule-pforzheim-businesspf-zavrsni** — 0 ponudjenih opcija
+
 ## de-hochschule-schmalkalden-fakultat (de-hochschule-schmalkalden-fakultat)
 
 - **de-hochschule-schmalkalden-fakultat-diplomski** — 0 ponudjenih opcija
 - **de-hochschule-schmalkalden-fakultat-seminarski** — 0 ponudjenih opcija
 - **de-hochschule-schmalkalden-fakultat-zavrsni** — 0 ponudjenih opcija
 
+## de-htw-dresden-fakultat-informatik-mathematik (de-htw-dresden-fakultat-informatik-mathematik)
+
+- **de-htw-dresden-fakultat-informatik-mathematik-diplomski** — 0 ponudjenih opcija
+- **de-htw-dresden-fakultat-informatik-mathematik-zavrsni** — 0 ponudjenih opcija
+
+## de-julius-maximilians-universitat-wurzburg-chemie (de-julius-maximilians-universitat-wurzburg-chemie)
+
+- **de-julius-maximilians-universitat-wurzburg-chemie-zavrsni** — 0 ponudjenih opcija
+
 ## de-julius-maximilians-universitat-wurzburg-med (de-julius-maximilians-universitat-wurzburg-med)
 
 - **de-julius-maximilians-universitat-wurzburg-med-doktorski** — 0 ponudjenih opcija
+
+## de-julius-maximilians-universitat-wurzburg-theologie (de-julius-maximilians-universitat-wurzburg-theologie)
+
+- **de-julius-maximilians-universitat-wurzburg-theologie-diplomski** — 0 ponudjenih opcija
+- **de-julius-maximilians-universitat-wurzburg-theologie-zavrsni** — 0 ponudjenih opcija
+
+## de-katholische-hochschule-mainz-fachbereich-gesundheit-und (de-katholische-hochschule-mainz-fachbereich-gesundheit-und)
+
+- **de-katholische-hochschule-mainz-fachbereich-gesundheit-und-diplomski** — 0 ponudjenih opcija
+- **de-katholische-hochschule-mainz-fachbereich-gesundheit-und-seminarski** — 0 ponudjenih opcija
+- **de-katholische-hochschule-mainz-fachbereich-gesundheit-und-zavrsni** — 0 ponudjenih opcija
 
 ## de-katholische-hochschule-mainz-fachbereich-praktische (de-katholische-hochschule-mainz-fachbereich-praktische)
 
 - **de-katholische-hochschule-mainz-fachbereich-praktische-seminarski** — 0 ponudjenih opcija
 - **de-katholische-hochschule-mainz-fachbereich-praktische-zavrsni** — 0 ponudjenih opcija
+
+## de-katholische-hochschule-mainz-fachbereich-soziale-arbeit (de-katholische-hochschule-mainz-fachbereich-soziale-arbeit)
+
+- **de-katholische-hochschule-mainz-fachbereich-soziale-arbeit-diplomski** — 0 ponudjenih opcija
+- **de-katholische-hochschule-mainz-fachbereich-soziale-arbeit-seminarski** — 0 ponudjenih opcija
+- **de-katholische-hochschule-mainz-fachbereich-soziale-arbeit-zavrsni** — 0 ponudjenih opcija
 
 ## de-kunstakademie-munster-sve (de-kunstakademie-munster-sve)
 
@@ -1621,10 +1729,22 @@ Ukupno profila bez uzorka: **1660/1665**.
 - **de-ostfalia-hochschule-fur-angewandte-wissenschaften-seminarski** — 0 ponudjenih opcija
 - **de-ostfalia-hochschule-fur-angewandte-wissenschaften-zavrsni** — 0 ponudjenih opcija
 
+## de-rheinisch-westfalische-technische-hochschule-aac-28190a (de-rheinisch-westfalische-technische-hochschule-aac-28190a)
+
+- **de-rheinisch-westfalische-technische-hochschule-aac-28190a-diplomski** — 0 ponudjenih opcija
+- **de-rheinisch-westfalische-technische-hochschule-aac-28190a-seminarski** — 0 ponudjenih opcija
+- **de-rheinisch-westfalische-technische-hochschule-aac-28190a-zavrsni** — 0 ponudjenih opcija
+
 ## de-technische-hochschule-brandenburg-informatik (de-technische-hochschule-brandenburg-informatik)
 
 - **de-technische-hochschule-brandenburg-informatik-diplomski** — 0 ponudjenih opcija
 - **de-technische-hochschule-brandenburg-informatik-zavrsni** — 0 ponudjenih opcija
+
+## de-technische-hochschule-brandenburg-wirtschaft (de-technische-hochschule-brandenburg-wirtschaft)
+
+- **de-technische-hochschule-brandenburg-wirtschaft-diplomski** — 0 ponudjenih opcija
+- **de-technische-hochschule-brandenburg-wirtschaft-seminarski** — 0 ponudjenih opcija
+- **de-technische-hochschule-brandenburg-wirtschaft-zavrsni** — 0 ponudjenih opcija
 
 ## de-technische-hochschule-deggendorf-fakultat-angewandte (de-technische-hochschule-deggendorf-fakultat-angewandte)
 
@@ -1641,6 +1761,12 @@ Ukupno profila bez uzorka: **1660/1665**.
 - **de-technische-hochschule-mannheim-et-diplomski** — 0 ponudjenih opcija
 - **de-technische-hochschule-mannheim-et-zavrsni** — 0 ponudjenih opcija
 
+## de-technische-hochschule-wildau-sve (de-technische-hochschule-wildau-sve)
+
+- **de-technische-hochschule-wildau-sve-diplomski** — 0 ponudjenih opcija
+- **de-technische-hochschule-wildau-sve-seminarski** — 0 ponudjenih opcija
+- **de-technische-hochschule-wildau-sve-zavrsni** — 0 ponudjenih opcija
+
 ## de-th-koln-fakultat-fur-informatik-und-ingenieurwis (de-th-koln-fakultat-fur-informatik-und-ingenieurwis)
 
 - **de-th-koln-fakultat-fur-informatik-und-ingenieurwis-diplomski** — 0 ponudjenih opcija
@@ -1651,6 +1777,26 @@ Ukupno profila bez uzorka: **1660/1665**.
 - **de-theologische-hochschule-friedensau-sve-diplomski** — 0 ponudjenih opcija
 - **de-theologische-hochschule-friedensau-sve-zavrsni** — 0 ponudjenih opcija
 
+## de-theologische-hochschule-reutlingen-sve (de-theologische-hochschule-reutlingen-sve)
+
+- **de-theologische-hochschule-reutlingen-sve-diplomski** — 0 ponudjenih opcija
+- **de-theologische-hochschule-reutlingen-sve-seminarski** — 0 ponudjenih opcija
+- **de-theologische-hochschule-reutlingen-sve-zavrsni** — 0 ponudjenih opcija
+
+## de-tu-bergakademie-freiberg-chemie (de-tu-bergakademie-freiberg-chemie)
+
+- **de-tu-bergakademie-freiberg-chemie-diplomski** — 0 ponudjenih opcija
+- **de-tu-bergakademie-freiberg-chemie-seminarski** — 0 ponudjenih opcija
+
+## de-tu-bergakademie-freiberg-sve (de-tu-bergakademie-freiberg-sve)
+
+- **de-tu-bergakademie-freiberg-sve-diplomski** — 0 ponudjenih opcija
+- **de-tu-bergakademie-freiberg-sve-seminarski** — 0 ponudjenih opcija
+
+## de-universitat-hamburg-uke (de-universitat-hamburg-uke)
+
+- **de-universitat-hamburg-uke-doktorski** — 0 ponudjenih opcija
+
 ## de-universitat-leipzig-theologische-fakultat (de-universitat-leipzig-theologische-fakultat)
 
 - **de-universitat-leipzig-theologische-fakultat-seminarski** — 0 ponudjenih opcija
@@ -1658,6 +1804,12 @@ Ukupno profila bez uzorka: **1660/1665**.
 ## de-universitat-mannheim-bwl (de-universitat-mannheim-bwl)
 
 - **de-universitat-mannheim-bwl-zavrsni** — 0 ponudjenih opcija
+
+## de-universitat-regensburg-fakultat-fur-katholische (de-universitat-regensburg-fakultat-fur-katholische)
+
+- **de-universitat-regensburg-fakultat-fur-katholische-diplomski** — 0 ponudjenih opcija
+- **de-universitat-regensburg-fakultat-fur-katholische-seminarski** — 0 ponudjenih opcija
+- **de-universitat-regensburg-fakultat-fur-katholische-zavrsni** — 0 ponudjenih opcija
 
 ## de-universitat-rostock-wsf (de-universitat-rostock-wsf)
 
@@ -1687,6 +1839,10 @@ Ukupno profila bez uzorka: **1660/1665**.
 
 - **de-universitat-stuttgart-sve-doktorski** — 0 ponudjenih opcija
 
+## de-universitat-trier-theologie-trier (de-universitat-trier-theologie-trier)
+
+- **de-universitat-trier-theologie-trier-seminarski** — 0 ponudjenih opcija
+
 ## de-westsachsische-hochschule-zwickau-fakultat-automobil (de-westsachsische-hochschule-zwickau-fakultat-automobil)
 
 - **de-westsachsische-hochschule-zwickau-fakultat-automobil-diplomski** — 0 ponudjenih opcija
@@ -1701,6 +1857,462 @@ Ukupno profila bez uzorka: **1660/1665**.
 
 - **ebus-diplomski** — 0 ponudjenih opcija
 - **ebus-zavrsni** — 0 ponudjenih opcija
+
+## es-bsm-universitat-pompeu-fabra-alumni (es-bsm-universitat-pompeu-fabra-alumni)
+
+- **es-bsm-universitat-pompeu-fabra-alumni-diplomski** — 0 ponudjenih opcija
+
+## es-bsm-universitat-pompeu-fabra-esecretaria (es-bsm-universitat-pompeu-fabra-esecretaria)
+
+- **es-bsm-universitat-pompeu-fabra-esecretaria-diplomski** — 0 ponudjenih opcija
+
+## es-bsm-universitat-pompeu-fabra-sve (es-bsm-universitat-pompeu-fabra-sve)
+
+- **es-bsm-universitat-pompeu-fabra-sve-diplomski** — 0 ponudjenih opcija
+
+## es-conservatori-superior-de-musica-de-castello-sve (es-conservatori-superior-de-musica-de-castello-sve)
+
+- **es-conservatori-superior-de-musica-de-castello-sve-zavrsni** — 0 ponudjenih opcija
+
+## es-conservatorio-superior-de-musica-de-cordoba-sve (es-conservatorio-superior-de-musica-de-cordoba-sve)
+
+- **es-conservatorio-superior-de-musica-de-cordoba-sve-zavrsni** — 0 ponudjenih opcija
+
+## es-la-universidad-de-nuevas-tecnologias-deporte-y-salud (es-la-universidad-de-nuevas-tecnologias-deporte-y-salud)
+
+- **es-la-universidad-de-nuevas-tecnologias-deporte-y-salud-diplomski** — 0 ponudjenih opcija
+- **es-la-universidad-de-nuevas-tecnologias-deporte-y-salud-zavrsni** — 0 ponudjenih opcija
+
+## es-universidad-autonoma-de-barcelona-cita (es-universidad-autonoma-de-barcelona-cita)
+
+- **es-universidad-autonoma-de-barcelona-cita-doktorski** — 0 ponudjenih opcija
+
+## es-universidad-autonoma-de-barcelona-contrasenya (es-universidad-autonoma-de-barcelona-contrasenya)
+
+- **es-universidad-autonoma-de-barcelona-contrasenya-doktorski** — 0 ponudjenih opcija
+
+## es-universidad-autonoma-de-barcelona-faculty-of-economics (es-universidad-autonoma-de-barcelona-faculty-of-economics)
+
+- **es-universidad-autonoma-de-barcelona-faculty-of-economics-doktorski** — 0 ponudjenih opcija
+- **es-universidad-autonoma-de-barcelona-faculty-of-economics-zavrsni** — 0 ponudjenih opcija
+
+## es-universidad-autonoma-de-barcelona-serveis (es-universidad-autonoma-de-barcelona-serveis)
+
+- **es-universidad-autonoma-de-barcelona-serveis-doktorski** — 0 ponudjenih opcija
+
+## es-universidad-autonoma-de-barcelona-sve (es-universidad-autonoma-de-barcelona-sve)
+
+- **es-universidad-autonoma-de-barcelona-sve-doktorski** — 0 ponudjenih opcija
+
+## es-universidad-autonoma-de-barcelona-webs (es-universidad-autonoma-de-barcelona-webs)
+
+- **es-universidad-autonoma-de-barcelona-webs-doktorski** — 0 ponudjenih opcija
+
+## es-universidad-catolica-de-murcia-escuelaidiomas (es-universidad-catolica-de-murcia-escuelaidiomas)
+
+- **es-universidad-catolica-de-murcia-escuelaidiomas-diplomski** — 0 ponudjenih opcija
+- **es-universidad-catolica-de-murcia-escuelaidiomas-zavrsni** — 0 ponudjenih opcija
+
+## es-universidad-catolica-de-murcia-iradio (es-universidad-catolica-de-murcia-iradio)
+
+- **es-universidad-catolica-de-murcia-iradio-diplomski** — 0 ponudjenih opcija
+- **es-universidad-catolica-de-murcia-iradio-zavrsni** — 0 ponudjenih opcija
+
+## es-universidad-catolica-de-murcia-sve (es-universidad-catolica-de-murcia-sve)
+
+- **es-universidad-catolica-de-murcia-sve-diplomski** — 0 ponudjenih opcija
+- **es-universidad-catolica-de-murcia-sve-zavrsni** — 0 ponudjenih opcija
+
+## es-universidad-catolica-de-valencia-san-vicente-mar-62f9a3 (es-universidad-catolica-de-valencia-san-vicente-mar-62f9a3)
+
+- **es-universidad-catolica-de-valencia-san-vicente-mar-62f9a3-doktorski** — 0 ponudjenih opcija
+
+## es-universidad-de-alcala-ciencias (es-universidad-de-alcala-ciencias)
+
+- **es-universidad-de-alcala-ciencias-zavrsni** — 0 ponudjenih opcija
+
+## es-universidad-de-alcala-derecho (es-universidad-de-alcala-derecho)
+
+- **es-universidad-de-alcala-derecho-zavrsni** — 0 ponudjenih opcija
+
+## es-universidad-de-alcala-educacion (es-universidad-de-alcala-educacion)
+
+- **es-universidad-de-alcala-educacion-zavrsni** — 0 ponudjenih opcija
+
+## es-universidad-de-alcala-farmacia (es-universidad-de-alcala-farmacia)
+
+- **es-universidad-de-alcala-farmacia-zavrsni** — 0 ponudjenih opcija
+
+## es-universidad-de-alicante-facultad-de-derecho (es-universidad-de-alicante-facultad-de-derecho)
+
+- **es-universidad-de-alicante-facultad-de-derecho-zavrsni** — 0 ponudjenih opcija
+
+## es-universidad-de-cadiz-ccmaryambientales (es-universidad-de-cadiz-ccmaryambientales)
+
+- **es-universidad-de-cadiz-ccmaryambientales-zavrsni** — 0 ponudjenih opcija
+
+## es-universidad-de-cadiz-ccsociales (es-universidad-de-cadiz-ccsociales)
+
+- **es-universidad-de-cadiz-ccsociales-diplomski** — 0 ponudjenih opcija
+- **es-universidad-de-cadiz-ccsociales-zavrsni** — 0 ponudjenih opcija
+
+## es-universidad-de-cadiz-derecho (es-universidad-de-cadiz-derecho)
+
+- **es-universidad-de-cadiz-derecho-zavrsni** — 0 ponudjenih opcija
+
+## es-universidad-de-cadiz-economicas (es-universidad-de-cadiz-economicas)
+
+- **es-universidad-de-cadiz-economicas-zavrsni** — 0 ponudjenih opcija
+
+## es-universidad-de-cadiz-filosofia (es-universidad-de-cadiz-filosofia)
+
+- **es-universidad-de-cadiz-filosofia-diplomski** — 0 ponudjenih opcija
+
+## es-universidad-de-cadiz-nauticas (es-universidad-de-cadiz-nauticas)
+
+- **es-universidad-de-cadiz-nauticas-diplomski** — 0 ponudjenih opcija
+- **es-universidad-de-cadiz-nauticas-zavrsni** — 0 ponudjenih opcija
+
+## es-universidad-de-granada-educacion (es-universidad-de-granada-educacion)
+
+- **es-universidad-de-granada-educacion-zavrsni** — 0 ponudjenih opcija
+
+## es-universidad-de-granada-faciso (es-universidad-de-granada-faciso)
+
+- **es-universidad-de-granada-faciso-zavrsni** — 0 ponudjenih opcija
+
+## es-universidad-de-granada-facultad-de-psicologia (es-universidad-de-granada-facultad-de-psicologia)
+
+- **es-universidad-de-granada-facultad-de-psicologia-zavrsni** — 0 ponudjenih opcija
+
+## es-universidad-de-granada-faedumel (es-universidad-de-granada-faedumel)
+
+- **es-universidad-de-granada-faedumel-zavrsni** — 0 ponudjenih opcija
+
+## es-universidad-de-granada-laborales (es-universidad-de-granada-laborales)
+
+- **es-universidad-de-granada-laborales-zavrsni** — 0 ponudjenih opcija
+
+## es-universidad-de-granada-trabajosocial (es-universidad-de-granada-trabajosocial)
+
+- **es-universidad-de-granada-trabajosocial-zavrsni** — 0 ponudjenih opcija
+
+## es-universidad-de-jaen-facultad-de-ciencias-experimentales (es-universidad-de-jaen-facultad-de-ciencias-experimentales)
+
+- **es-universidad-de-jaen-facultad-de-ciencias-experimentales-zavrsni** — 0 ponudjenih opcija
+
+## es-universidad-de-jaen-facultad-de-ciencias-sociales-y (es-universidad-de-jaen-facultad-de-ciencias-sociales-y)
+
+- **es-universidad-de-jaen-facultad-de-ciencias-sociales-y-zavrsni** — 0 ponudjenih opcija
+
+## es-universidad-de-jaen-facultad-de-humanidades-y-ciencias (es-universidad-de-jaen-facultad-de-humanidades-y-ciencias)
+
+- **es-universidad-de-jaen-facultad-de-humanidades-y-ciencias-zavrsni** — 0 ponudjenih opcija
+
+## es-universidad-de-leon-facultad-de-ciencias-del-trabajo (es-universidad-de-leon-facultad-de-ciencias-del-trabajo)
+
+- **es-universidad-de-leon-facultad-de-ciencias-del-trabajo-zavrsni** — 0 ponudjenih opcija
+
+## es-universidad-de-leon-facultad-de-ciencias-economicas-y (es-universidad-de-leon-facultad-de-ciencias-economicas-y)
+
+- **es-universidad-de-leon-facultad-de-ciencias-economicas-y-zavrsni** — 0 ponudjenih opcija
+
+## es-universidad-de-leon-facultad-de-educacion (es-universidad-de-leon-facultad-de-educacion)
+
+- **es-universidad-de-leon-facultad-de-educacion-zavrsni** — 0 ponudjenih opcija
+
+## es-universidad-de-malaga-facultad-de-ciencias (es-universidad-de-malaga-facultad-de-ciencias)
+
+- **es-universidad-de-malaga-facultad-de-ciencias-zavrsni** — 0 ponudjenih opcija
+
+## es-universidad-de-malaga-facultad-de-estudios-sociales-y (es-universidad-de-malaga-facultad-de-estudios-sociales-y)
+
+- **es-universidad-de-malaga-facultad-de-estudios-sociales-y-diplomski** — 0 ponudjenih opcija
+- **es-universidad-de-malaga-facultad-de-estudios-sociales-y-zavrsni** — 0 ponudjenih opcija
+
+## es-universidad-de-salamanca-adventia (es-universidad-de-salamanca-adventia)
+
+- **es-universidad-de-salamanca-adventia-zavrsni** — 0 ponudjenih opcija
+
+## es-universidad-de-salamanca-facultad-de-biologia (es-universidad-de-salamanca-facultad-de-biologia)
+
+- **es-universidad-de-salamanca-facultad-de-biologia-zavrsni** — 0 ponudjenih opcija
+
+## es-universidad-de-salamanca-facultad-de-educacion (es-universidad-de-salamanca-facultad-de-educacion)
+
+- **es-universidad-de-salamanca-facultad-de-educacion-zavrsni** — 0 ponudjenih opcija
+
+## es-universidad-de-valladolid-facultad-de-comercio-y (es-universidad-de-valladolid-facultad-de-comercio-y)
+
+- **es-universidad-de-valladolid-facultad-de-comercio-y-zavrsni** — 0 ponudjenih opcija
+
+## es-universidad-de-vigo-aero (es-universidad-de-vigo-aero)
+
+- **es-universidad-de-vigo-aero-diplomski** — 0 ponudjenih opcija
+- **es-universidad-de-vigo-aero-zavrsni** — 0 ponudjenih opcija
+
+## es-universidad-de-vigo-bioloxia (es-universidad-de-vigo-bioloxia)
+
+- **es-universidad-de-vigo-bioloxia-zavrsni** — 0 ponudjenih opcija
+
+## es-universidad-de-vigo-fcced (es-universidad-de-vigo-fcced)
+
+- **es-universidad-de-vigo-fcced-zavrsni** — 0 ponudjenih opcija
+
+## es-universidad-de-vigo-fccee (es-universidad-de-vigo-fccee)
+
+- **es-universidad-de-vigo-fccee-zavrsni** — 0 ponudjenih opcija
+
+## es-universidad-de-vigo-fccxxt (es-universidad-de-vigo-fccxxt)
+
+- **es-universidad-de-vigo-fccxxt-zavrsni** — 0 ponudjenih opcija
+
+## es-universidad-de-vigo-fcou (es-universidad-de-vigo-fcou)
+
+- **es-universidad-de-vigo-fcou-zavrsni** — 0 ponudjenih opcija
+
+## es-universidad-de-vigo-fets (es-universidad-de-vigo-fets)
+
+- **es-universidad-de-vigo-fets-zavrsni** — 0 ponudjenih opcija
+
+## es-universidad-de-vigo-mar (es-universidad-de-vigo-mar)
+
+- **es-universidad-de-vigo-mar-zavrsni** — 0 ponudjenih opcija
+
+## es-universidad-de-vigo-teleco (es-universidad-de-vigo-teleco)
+
+- **es-universidad-de-vigo-teleco-zavrsni** — 0 ponudjenih opcija
+
+## es-universidad-de-zaragoza-fecem (es-universidad-de-zaragoza-fecem)
+
+- **es-universidad-de-zaragoza-fecem-zavrsni** — 0 ponudjenih opcija
+
+## es-universidad-de-zaragoza-magister (es-universidad-de-zaragoza-magister)
+
+- **es-universidad-de-zaragoza-magister-zavrsni** — 0 ponudjenih opcija
+
+## es-universidad-de-zaragoza-medicina (es-universidad-de-zaragoza-medicina)
+
+- **es-universidad-de-zaragoza-medicina-zavrsni** — 0 ponudjenih opcija
+
+## es-universidad-europea-miguel-de-cervantes-facultad-c04152 (es-universidad-europea-miguel-de-cervantes-facultad-c04152)
+
+- **es-universidad-europea-miguel-de-cervantes-facultad-c04152-diplomski** — 0 ponudjenih opcija
+- **es-universidad-europea-miguel-de-cervantes-facultad-c04152-zavrsni** — 0 ponudjenih opcija
+
+## es-universidad-europea-miguel-de-cervantes-facultad-f96dcf (es-universidad-europea-miguel-de-cervantes-facultad-f96dcf)
+
+- **es-universidad-europea-miguel-de-cervantes-facultad-f96dcf-zavrsni** — 0 ponudjenih opcija
+
+## es-universidad-internacional-menendez-pelayo-sve (es-universidad-internacional-menendez-pelayo-sve)
+
+- **es-universidad-internacional-menendez-pelayo-sve-doktorski** — 0 ponudjenih opcija
+
+## es-universidad-nacional-de-educacion-a-distancia-escuela (es-universidad-nacional-de-educacion-a-distancia-escuela)
+
+- **es-universidad-nacional-de-educacion-a-distancia-escuela-zavrsni** — 0 ponudjenih opcija
+
+## es-universidad-pablo-de-olavide-facultad-de-ciencias (es-universidad-pablo-de-olavide-facultad-de-ciencias)
+
+- **es-universidad-pablo-de-olavide-facultad-de-ciencias-zavrsni** — 0 ponudjenih opcija
+
+## es-universidad-politecnica-de-cataluna-epseb (es-universidad-politecnica-de-cataluna-epseb)
+
+- **es-universidad-politecnica-de-cataluna-epseb-diplomski** — 0 ponudjenih opcija
+- **es-universidad-politecnica-de-cataluna-epseb-doktorski** — 0 ponudjenih opcija
+- **es-universidad-politecnica-de-cataluna-epseb-zavrsni** — 0 ponudjenih opcija
+
+## es-universidad-politecnica-de-cataluna-epsem (es-universidad-politecnica-de-cataluna-epsem)
+
+- **es-universidad-politecnica-de-cataluna-epsem-doktorski** — 0 ponudjenih opcija
+
+## es-universidad-politecnica-de-cataluna-epsevg (es-universidad-politecnica-de-cataluna-epsevg)
+
+- **es-universidad-politecnica-de-cataluna-epsevg-doktorski** — 0 ponudjenih opcija
+
+## es-universidad-politecnica-de-cataluna-eseiaat (es-universidad-politecnica-de-cataluna-eseiaat)
+
+- **es-universidad-politecnica-de-cataluna-eseiaat-diplomski** — 0 ponudjenih opcija
+- **es-universidad-politecnica-de-cataluna-eseiaat-doktorski** — 0 ponudjenih opcija
+- **es-universidad-politecnica-de-cataluna-eseiaat-zavrsni** — 0 ponudjenih opcija
+
+## es-universidad-politecnica-de-cataluna-fib (es-universidad-politecnica-de-cataluna-fib)
+
+- **es-universidad-politecnica-de-cataluna-fib-doktorski** — 0 ponudjenih opcija
+
+## es-universidad-politecnica-de-cataluna-fme (es-universidad-politecnica-de-cataluna-fme)
+
+- **es-universidad-politecnica-de-cataluna-fme-doktorski** — 0 ponudjenih opcija
+
+## es-universidad-politecnica-de-cataluna-fnb (es-universidad-politecnica-de-cataluna-fnb)
+
+- **es-universidad-politecnica-de-cataluna-fnb-doktorski** — 0 ponudjenih opcija
+
+## es-universidad-politecnica-de-cataluna-foot (es-universidad-politecnica-de-cataluna-foot)
+
+- **es-universidad-politecnica-de-cataluna-foot-doktorski** — 0 ponudjenih opcija
+
+## es-universidad-politecnica-de-cataluna-marq (es-universidad-politecnica-de-cataluna-marq)
+
+- **es-universidad-politecnica-de-cataluna-marq-doktorski** — 0 ponudjenih opcija
+
+## es-universidad-politecnica-de-cataluna-sve (es-universidad-politecnica-de-cataluna-sve)
+
+- **es-universidad-politecnica-de-cataluna-sve-doktorski** — 0 ponudjenih opcija
+
+## es-universidad-politecnica-de-cataluna-talent (es-universidad-politecnica-de-cataluna-talent)
+
+- **es-universidad-politecnica-de-cataluna-talent-doktorski** — 0 ponudjenih opcija
+
+## es-universidad-politecnica-de-valencia-ideas (es-universidad-politecnica-de-valencia-ideas)
+
+- **es-universidad-politecnica-de-valencia-ideas-diplomski** — 0 ponudjenih opcija
+- **es-universidad-politecnica-de-valencia-ideas-zavrsni** — 0 ponudjenih opcija
+
+## es-universidad-pompeu-fabra-giving (es-universidad-pompeu-fabra-giving)
+
+- **es-universidad-pompeu-fabra-giving-doktorski** — 0 ponudjenih opcija
+
+## es-universidad-pompeu-fabra-sve (es-universidad-pompeu-fabra-sve)
+
+- **es-universidad-pompeu-fabra-sve-doktorski** — 0 ponudjenih opcija
+
+## fr-american-university-of-paris-sve (fr-american-university-of-paris-sve)
+
+- **fr-american-university-of-paris-sve-diplomski** — 0 ponudjenih opcija
+
+## fr-institut-national-des-sciences-appliquees-de-toulouse (fr-institut-national-des-sciences-appliquees-de-toulouse)
+
+- **fr-institut-national-des-sciences-appliquees-de-toulouse-doktorski** — 0 ponudjenih opcija
+
+## fr-sfu-paris-etablissement-prive-d-enseignement-superieur (fr-sfu-paris-etablissement-prive-d-enseignement-superieur)
+
+- **fr-sfu-paris-etablissement-prive-d-enseignement-superieur-diplomski** — 0 ponudjenih opcija
+- **fr-sfu-paris-etablissement-prive-d-enseignement-superieur-zavrsni** — 0 ponudjenih opcija
+
+## fr-universite-catholique-de-l-ouest-sve (fr-universite-catholique-de-l-ouest-sve)
+
+- **fr-universite-catholique-de-l-ouest-sve-diplomski** — 0 ponudjenih opcija
+
+## fr-universite-catholique-de-lyon-faculte-de-philosophie (fr-universite-catholique-de-lyon-faculte-de-philosophie)
+
+- **fr-universite-catholique-de-lyon-faculte-de-philosophie-doktorski** — 0 ponudjenih opcija
+
+## fr-universite-catholique-de-lyon-faculte-de-theologie (fr-universite-catholique-de-lyon-faculte-de-theologie)
+
+- **fr-universite-catholique-de-lyon-faculte-de-theologie-doktorski** — 0 ponudjenih opcija
+
+## fr-universite-cote-d-azur-ifmk (fr-universite-cote-d-azur-ifmk)
+
+- **fr-universite-cote-d-azur-ifmk-diplomski** — 0 ponudjenih opcija
+
+## fr-universite-d-artois-droit (fr-universite-d-artois-droit)
+
+- **fr-universite-d-artois-droit-doktorski** — 0 ponudjenih opcija
+
+## fr-universite-d-artois-egass (fr-universite-d-artois-egass)
+
+- **fr-universite-d-artois-egass-doktorski** — 0 ponudjenih opcija
+
+## fr-universite-d-artois-eia (fr-universite-d-artois-eia)
+
+- **fr-universite-d-artois-eia-doktorski** — 0 ponudjenih opcija
+
+## fr-universite-d-artois-fsa (fr-universite-d-artois-fsa)
+
+- **fr-universite-d-artois-fsa-doktorski** — 0 ponudjenih opcija
+
+## fr-universite-d-artois-hgp (fr-universite-d-artois-hgp)
+
+- **fr-universite-d-artois-hgp-doktorski** — 0 ponudjenih opcija
+
+## fr-universite-d-artois-langues (fr-universite-d-artois-langues)
+
+- **fr-universite-d-artois-langues-doktorski** — 0 ponudjenih opcija
+
+## fr-universite-d-artois-lettres (fr-universite-d-artois-lettres)
+
+- **fr-universite-d-artois-lettres-doktorski** — 0 ponudjenih opcija
+
+## fr-universite-d-artois-sciences (fr-universite-d-artois-sciences)
+
+- **fr-universite-d-artois-sciences-doktorski** — 0 ponudjenih opcija
+
+## fr-universite-d-artois-staps (fr-universite-d-artois-staps)
+
+- **fr-universite-d-artois-staps-doktorski** — 0 ponudjenih opcija
+
+## fr-universite-d-artois-sve (fr-universite-d-artois-sve)
+
+- **fr-universite-d-artois-sve-doktorski** — 0 ponudjenih opcija
+
+## fr-universite-de-lille-ecole-doctorale-sciences-de-l-homme (fr-universite-de-lille-ecole-doctorale-sciences-de-l-homme)
+
+- **fr-universite-de-lille-ecole-doctorale-sciences-de-l-homme-doktorski** — 0 ponudjenih opcija
+
+## fr-universite-de-reims-champagne-ardenne-candidatures (fr-universite-de-reims-champagne-ardenne-candidatures)
+
+- **fr-universite-de-reims-champagne-ardenne-candidatures-diplomski** — 0 ponudjenih opcija
+
+## fr-universite-de-reims-champagne-ardenne-ent (fr-universite-de-reims-champagne-ardenne-ent)
+
+- **fr-universite-de-reims-champagne-ardenne-ent-diplomski** — 0 ponudjenih opcija
+
+## fr-universite-de-reims-champagne-ardenne-mediacenter (fr-universite-de-reims-champagne-ardenne-mediacenter)
+
+- **fr-universite-de-reims-champagne-ardenne-mediacenter-diplomski** — 0 ponudjenih opcija
+
+## fr-universite-de-reims-champagne-ardenne-sve (fr-universite-de-reims-champagne-ardenne-sve)
+
+- **fr-universite-de-reims-champagne-ardenne-sve-diplomski** — 0 ponudjenih opcija
+
+## fr-universite-de-reims-champagne-ardenne-ufr-d-odontologie (fr-universite-de-reims-champagne-ardenne-ufr-d-odontologie)
+
+- **fr-universite-de-reims-champagne-ardenne-ufr-d-odontologie-diplomski** — 0 ponudjenih opcija
+
+## fr-universite-de-reims-champagne-ardenne-ufr-de-medecine (fr-universite-de-reims-champagne-ardenne-ufr-de-medecine)
+
+- **fr-universite-de-reims-champagne-ardenne-ufr-de-medecine-diplomski** — 0 ponudjenih opcija
+
+## fr-universite-de-reims-champagne-ardenne-ufr-de-pharmacie (fr-universite-de-reims-champagne-ardenne-ufr-de-pharmacie)
+
+- **fr-universite-de-reims-champagne-ardenne-ufr-de-pharmacie-diplomski** — 0 ponudjenih opcija
+
+## fr-universite-de-toulon-seatech (fr-universite-de-toulon-seatech)
+
+- **fr-universite-de-toulon-seatech-diplomski** — 0 ponudjenih opcija
+
+## fr-universite-de-toulon-sve (fr-universite-de-toulon-sve)
+
+- **fr-universite-de-toulon-sve-diplomski** — 0 ponudjenih opcija
+
+## fr-universite-de-tours-med (fr-universite-de-tours-med)
+
+- **fr-universite-de-tours-med-doktorski** — 0 ponudjenih opcija
+
+## fr-universite-gustave-eiffel-sve (fr-universite-gustave-eiffel-sve)
+
+- **fr-universite-gustave-eiffel-sve-doktorski** — 0 ponudjenih opcija
+
+## fr-universite-paris-1-pantheon-sorbonne-ecole-doctorale-de (fr-universite-paris-1-pantheon-sorbonne-ecole-doctorale-de)
+
+- **fr-universite-paris-1-pantheon-sorbonne-ecole-doctorale-de-doktorski** — 0 ponudjenih opcija
+
+## fr-universite-paris-nanterre-sve (fr-universite-paris-nanterre-sve)
+
+- **fr-universite-paris-nanterre-sve-doktorski** — 0 ponudjenih opcija
+
+## fr-universite-sorbonne-nouvelle-nation (fr-universite-sorbonne-nouvelle-nation)
+
+- **fr-universite-sorbonne-nouvelle-nation-doktorski** — 0 ponudjenih opcija
+
+## fr-universite-sorbonne-nouvelle-planning (fr-universite-sorbonne-nouvelle-planning)
+
+- **fr-universite-sorbonne-nouvelle-planning-doktorski** — 0 ponudjenih opcija
+
+## fr-universite-sorbonne-nouvelle-sve (fr-universite-sorbonne-nouvelle-sve)
+
+- **fr-universite-sorbonne-nouvelle-sve-doktorski** — 0 ponudjenih opcija
 
 ## Geodetski fakultet (geof)
 
@@ -2294,6 +2906,633 @@ Ukupno profila bez uzorka: **1660/1665**.
 - **in-visvesvaraya-technological-university-vcetputtur-diplomski** — 0 ponudjenih opcija
 - **in-visvesvaraya-technological-university-vcetputtur-doktorski** — 0 ponudjenih opcija
 - **in-visvesvaraya-technological-university-vcetputtur-zavrsni** — 0 ponudjenih opcija
+
+## it-accademia-di-belle-arti-di-sassari-sve (it-accademia-di-belle-arti-di-sassari-sve)
+
+- **it-accademia-di-belle-arti-di-sassari-sve-diplomski** — 0 ponudjenih opcija
+- **it-accademia-di-belle-arti-di-sassari-sve-zavrsni** — 0 ponudjenih opcija
+
+## it-conservatorio-di-musica-a-vivaldi-didattica (it-conservatorio-di-musica-a-vivaldi-didattica)
+
+- **it-conservatorio-di-musica-a-vivaldi-didattica-diplomski** — 0 ponudjenih opcija
+- **it-conservatorio-di-musica-a-vivaldi-didattica-zavrsni** — 0 ponudjenih opcija
+
+## it-conservatorio-di-musica-a-vivaldi-sve (it-conservatorio-di-musica-a-vivaldi-sve)
+
+- **it-conservatorio-di-musica-a-vivaldi-sve-diplomski** — 0 ponudjenih opcija
+- **it-conservatorio-di-musica-a-vivaldi-sve-zavrsni** — 0 ponudjenih opcija
+
+## it-conservatorio-di-musica-b-maderna-g-lettimi-sve (it-conservatorio-di-musica-b-maderna-g-lettimi-sve)
+
+- **it-conservatorio-di-musica-b-maderna-g-lettimi-sve-zavrsni** — 0 ponudjenih opcija
+
+## it-conservatorio-di-musica-carlo-gesualdo-da-venosa (it-conservatorio-di-musica-carlo-gesualdo-da-venosa)
+
+- **it-conservatorio-di-musica-carlo-gesualdo-da-venosa-diplomski** — 0 ponudjenih opcija
+- **it-conservatorio-di-musica-carlo-gesualdo-da-venosa-zavrsni** — 0 ponudjenih opcija
+
+## it-conservatorio-di-musica-di-perugia-sve (it-conservatorio-di-musica-di-perugia-sve)
+
+- **it-conservatorio-di-musica-di-perugia-sve-diplomski** — 0 ponudjenih opcija
+- **it-conservatorio-di-musica-di-perugia-sve-zavrsni** — 0 ponudjenih opcija
+
+## it-conservatorio-di-musica-g-b-martini-sve (it-conservatorio-di-musica-g-b-martini-sve)
+
+- **it-conservatorio-di-musica-g-b-martini-sve-diplomski** — 0 ponudjenih opcija
+- **it-conservatorio-di-musica-g-b-martini-sve-zavrsni** — 0 ponudjenih opcija
+
+## it-conservatorio-di-musica-g-f-ghedini-sve (it-conservatorio-di-musica-g-f-ghedini-sve)
+
+- **it-conservatorio-di-musica-g-f-ghedini-sve-zavrsni** — 0 ponudjenih opcija
+
+## it-conservatorio-di-musica-girolamo-frescobaldi-sve (it-conservatorio-di-musica-girolamo-frescobaldi-sve)
+
+- **it-conservatorio-di-musica-girolamo-frescobaldi-sve-diplomski** — 0 ponudjenih opcija
+- **it-conservatorio-di-musica-girolamo-frescobaldi-sve-zavrsni** — 0 ponudjenih opcija
+
+## it-conservatorio-di-musica-giuseppe-verdi-sve (it-conservatorio-di-musica-giuseppe-verdi-sve)
+
+- **it-conservatorio-di-musica-giuseppe-verdi-sve-diplomski** — 0 ponudjenih opcija
+- **it-conservatorio-di-musica-giuseppe-verdi-sve-zavrsni** — 0 ponudjenih opcija
+
+## it-conservatorio-di-musica-lucio-campiani-sve (it-conservatorio-di-musica-lucio-campiani-sve)
+
+- **it-conservatorio-di-musica-lucio-campiani-sve-diplomski** — 0 ponudjenih opcija
+- **it-conservatorio-di-musica-lucio-campiani-sve-zavrsni** — 0 ponudjenih opcija
+
+## it-conservatorio-di-musica-nino-rota-sve (it-conservatorio-di-musica-nino-rota-sve)
+
+- **it-conservatorio-di-musica-nino-rota-sve-diplomski** — 0 ponudjenih opcija
+- **it-conservatorio-di-musica-nino-rota-sve-zavrsni** — 0 ponudjenih opcija
+
+## it-conservatorio-di-musica-vecchi-tonelli-sve (it-conservatorio-di-musica-vecchi-tonelli-sve)
+
+- **it-conservatorio-di-musica-vecchi-tonelli-sve-diplomski** — 0 ponudjenih opcija
+- **it-conservatorio-di-musica-vecchi-tonelli-sve-zavrsni** — 0 ponudjenih opcija
+
+## it-libera-universita-carlo-cattaneo-sve (it-libera-universita-carlo-cattaneo-sve)
+
+- **it-libera-universita-carlo-cattaneo-sve-diplomski** — 0 ponudjenih opcija
+- **it-libera-universita-carlo-cattaneo-sve-zavrsni** — 0 ponudjenih opcija
+
+## it-libera-universita-internazionale-degli-studi-sociali (it-libera-universita-internazionale-degli-studi-sociali)
+
+- **it-libera-universita-internazionale-degli-studi-sociali-diplomski** — 0 ponudjenih opcija
+- **it-libera-universita-internazionale-degli-studi-sociali-zavrsni** — 0 ponudjenih opcija
+
+## it-pontificia-facolta-teologica-di-sicilia-sve (it-pontificia-facolta-teologica-di-sicilia-sve)
+
+- **it-pontificia-facolta-teologica-di-sicilia-sve-diplomski** — 0 ponudjenih opcija
+
+## it-pontificia-universita-della-santa-croce-facolta-388ccb (it-pontificia-universita-della-santa-croce-facolta-388ccb)
+
+- **it-pontificia-universita-della-santa-croce-facolta-388ccb-diplomski** — 0 ponudjenih opcija
+- **it-pontificia-universita-della-santa-croce-facolta-388ccb-doktorski** — 0 ponudjenih opcija
+
+## it-pontificia-universita-della-santa-croce-facolta-80e336 (it-pontificia-universita-della-santa-croce-facolta-80e336)
+
+- **it-pontificia-universita-della-santa-croce-facolta-80e336-diplomski** — 0 ponudjenih opcija
+
+## it-pontificia-universita-san-tommaso-d-aquino-facolta-di (it-pontificia-universita-san-tommaso-d-aquino-facolta-di)
+
+- **it-pontificia-universita-san-tommaso-d-aquino-facolta-di-diplomski** — 0 ponudjenih opcija
+- **it-pontificia-universita-san-tommaso-d-aquino-facolta-di-doktorski** — 0 ponudjenih opcija
+
+## it-sapienza-universita-di-roma-bessa (it-sapienza-universita-di-roma-bessa)
+
+- **it-sapienza-universita-di-roma-bessa-diplomski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-bessa-doktorski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-bessa-zavrsni** — 0 ponudjenih opcija
+
+## it-sapienza-universita-di-roma-chimica (it-sapienza-universita-di-roma-chimica)
+
+- **it-sapienza-universita-di-roma-chimica-diplomski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-chimica-doktorski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-chimica-zavrsni** — 0 ponudjenih opcija
+
+## it-sapienza-universita-di-roma-chirurgia (it-sapienza-universita-di-roma-chirurgia)
+
+- **it-sapienza-universita-di-roma-chirurgia-diplomski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-chirurgia-doktorski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-chirurgia-zavrsni** — 0 ponudjenih opcija
+
+## it-sapienza-universita-di-roma-coris (it-sapienza-universita-di-roma-coris)
+
+- **it-sapienza-universita-di-roma-coris-diplomski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-coris-doktorski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-coris-zavrsni** — 0 ponudjenih opcija
+
+## it-sapienza-universita-di-roma-dba (it-sapienza-universita-di-roma-dba)
+
+- **it-sapienza-universita-di-roma-dba-diplomski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-dba-doktorski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-dba-zavrsni** — 0 ponudjenih opcija
+
+## it-sapienza-universita-di-roma-dcgs (it-sapienza-universita-di-roma-dcgs)
+
+- **it-sapienza-universita-di-roma-dcgs-diplomski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-dcgs-doktorski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-dcgs-zavrsni** — 0 ponudjenih opcija
+
+## it-sapienza-universita-di-roma-dctf (it-sapienza-universita-di-roma-dctf)
+
+- **it-sapienza-universita-di-roma-dctf-diplomski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-dctf-doktorski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-dctf-zavrsni** — 0 ponudjenih opcija
+
+## it-sapienza-universita-di-roma-dei (it-sapienza-universita-di-roma-dei)
+
+- **it-sapienza-universita-di-roma-dei-diplomski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-dei-doktorski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-dei-zavrsni** — 0 ponudjenih opcija
+
+## it-sapienza-universita-di-roma-dff (it-sapienza-universita-di-roma-dff)
+
+- **it-sapienza-universita-di-roma-dff-diplomski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-dff-doktorski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-dff-zavrsni** — 0 ponudjenih opcija
+
+## it-sapienza-universita-di-roma-diaee (it-sapienza-universita-di-roma-diaee)
+
+- **it-sapienza-universita-di-roma-diaee-diplomski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-diaee-doktorski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-diaee-zavrsni** — 0 ponudjenih opcija
+
+## it-sapienza-universita-di-roma-diap (it-sapienza-universita-di-roma-diap)
+
+- **it-sapienza-universita-di-roma-diap-diplomski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-diap-doktorski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-diap-zavrsni** — 0 ponudjenih opcija
+
+## it-sapienza-universita-di-roma-dicea (it-sapienza-universita-di-roma-dicea)
+
+- **it-sapienza-universita-di-roma-dicea-diplomski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-dicea-doktorski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-dicea-zavrsni** — 0 ponudjenih opcija
+
+## it-sapienza-universita-di-roma-dicma (it-sapienza-universita-di-roma-dicma)
+
+- **it-sapienza-universita-di-roma-dicma-diplomski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-dicma-doktorski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-dicma-zavrsni** — 0 ponudjenih opcija
+
+## it-sapienza-universita-di-roma-diet (it-sapienza-universita-di-roma-diet)
+
+- **it-sapienza-universita-di-roma-diet-diplomski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-diet-doktorski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-diet-zavrsni** — 0 ponudjenih opcija
+
+## it-sapienza-universita-di-roma-dipantichita (it-sapienza-universita-di-roma-dipantichita)
+
+- **it-sapienza-universita-di-roma-dipantichita-diplomski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-dipantichita-doktorski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-dipantichita-zavrsni** — 0 ponudjenih opcija
+
+## it-sapienza-universita-di-roma-dipfilosofia (it-sapienza-universita-di-roma-dipfilosofia)
+
+- **it-sapienza-universita-di-roma-dipfilosofia-diplomski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-dipfilosofia-doktorski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-dipfilosofia-zavrsni** — 0 ponudjenih opcija
+
+## it-sapienza-universita-di-roma-dippsi (it-sapienza-universita-di-roma-dippsi)
+
+- **it-sapienza-universita-di-roma-dippsi-diplomski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-dippsi-doktorski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-dippsi-zavrsni** — 0 ponudjenih opcija
+
+## it-sapienza-universita-di-roma-disg (it-sapienza-universita-di-roma-disg)
+
+- **it-sapienza-universita-di-roma-disg-diplomski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-disg-doktorski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-disg-zavrsni** — 0 ponudjenih opcija
+
+## it-sapienza-universita-di-roma-disp (it-sapienza-universita-di-roma-disp)
+
+- **it-sapienza-universita-di-roma-disp-diplomski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-disp-doktorski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-disp-zavrsni** — 0 ponudjenih opcija
+
+## it-sapienza-universita-di-roma-disse (it-sapienza-universita-di-roma-disse)
+
+- **it-sapienza-universita-di-roma-disse-diplomski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-disse-doktorski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-disse-zavrsni** — 0 ponudjenih opcija
+
+## it-sapienza-universita-di-roma-dmcm (it-sapienza-universita-di-roma-dmcm)
+
+- **it-sapienza-universita-di-roma-dmcm-diplomski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-dmcm-doktorski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-dmcm-zavrsni** — 0 ponudjenih opcija
+
+## it-sapienza-universita-di-roma-dmm (it-sapienza-universita-di-roma-dmm)
+
+- **it-sapienza-universita-di-roma-dmm-diplomski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-dmm-doktorski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-dmm-zavrsni** — 0 ponudjenih opcija
+
+## it-sapienza-universita-di-roma-dmsp (it-sapienza-universita-di-roma-dmsp)
+
+- **it-sapienza-universita-di-roma-dmsp-diplomski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-dmsp-doktorski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-dmsp-zavrsni** — 0 ponudjenih opcija
+
+## it-sapienza-universita-di-roma-dmtp (it-sapienza-universita-di-roma-dmtp)
+
+- **it-sapienza-universita-di-roma-dmtp-diplomski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-dmtp-doktorski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-dmtp-zavrsni** — 0 ponudjenih opcija
+
+## it-sapienza-universita-di-roma-dpdcs (it-sapienza-universita-di-roma-dpdcs)
+
+- **it-sapienza-universita-di-roma-dpdcs-diplomski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-dpdcs-doktorski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-dpdcs-zavrsni** — 0 ponudjenih opcija
+
+## it-sapienza-universita-di-roma-dppss (it-sapienza-universita-di-roma-dppss)
+
+- **it-sapienza-universita-di-roma-dppss-diplomski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-dppss-doktorski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-dppss-zavrsni** — 0 ponudjenih opcija
+
+## it-sapienza-universita-di-roma-droap (it-sapienza-universita-di-roma-droap)
+
+- **it-sapienza-universita-di-roma-droap-diplomski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-droap-doktorski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-droap-zavrsni** — 0 ponudjenih opcija
+
+## it-sapienza-universita-di-roma-dsb (it-sapienza-universita-di-roma-dsb)
+
+- **it-sapienza-universita-di-roma-dsb-diplomski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-dsb-doktorski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-dsb-zavrsni** — 0 ponudjenih opcija
+
+## it-sapienza-universita-di-roma-dsbmc (it-sapienza-universita-di-roma-dsbmc)
+
+- **it-sapienza-universita-di-roma-dsbmc-diplomski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-dsbmc-doktorski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-dsbmc-zavrsni** — 0 ponudjenih opcija
+
+## it-sapienza-universita-di-roma-dsdra (it-sapienza-universita-di-roma-dsdra)
+
+- **it-sapienza-universita-di-roma-dsdra-diplomski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-dsdra-doktorski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-dsdra-zavrsni** — 0 ponudjenih opcija
+
+## it-sapienza-universita-di-roma-dsg (it-sapienza-universita-di-roma-dsg)
+
+- **it-sapienza-universita-di-roma-dsg-diplomski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-dsg-doktorski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-dsg-zavrsni** — 0 ponudjenih opcija
+
+## it-sapienza-universita-di-roma-dsge (it-sapienza-universita-di-roma-dsge)
+
+- **it-sapienza-universita-di-roma-dsge-diplomski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-dsge-doktorski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-dsge-zavrsni** — 0 ponudjenih opcija
+
+## it-sapienza-universita-di-roma-dspmi (it-sapienza-universita-di-roma-dspmi)
+
+- **it-sapienza-universita-di-roma-dspmi-diplomski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-dspmi-doktorski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-dspmi-zavrsni** — 0 ponudjenih opcija
+
+## it-sapienza-universita-di-roma-dss (it-sapienza-universita-di-roma-dss)
+
+- **it-sapienza-universita-di-roma-dss-diplomski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-dss-doktorski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-dss-zavrsni** — 0 ponudjenih opcija
+
+## it-sapienza-universita-di-roma-dst (it-sapienza-universita-di-roma-dst)
+
+- **it-sapienza-universita-di-roma-dst-diplomski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-dst-doktorski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-dst-zavrsni** — 0 ponudjenih opcija
+
+## it-sapienza-universita-di-roma-ecodir (it-sapienza-universita-di-roma-ecodir)
+
+- **it-sapienza-universita-di-roma-ecodir-diplomski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-ecodir-doktorski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-ecodir-zavrsni** — 0 ponudjenih opcija
+
+## it-sapienza-universita-di-roma-iso (it-sapienza-universita-di-roma-iso)
+
+- **it-sapienza-universita-di-roma-iso-diplomski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-iso-doktorski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-iso-zavrsni** — 0 ponudjenih opcija
+
+## it-sapienza-universita-di-roma-lcm (it-sapienza-universita-di-roma-lcm)
+
+- **it-sapienza-universita-di-roma-lcm-diplomski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-lcm-doktorski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-lcm-zavrsni** — 0 ponudjenih opcija
+
+## it-sapienza-universita-di-roma-management (it-sapienza-universita-di-roma-management)
+
+- **it-sapienza-universita-di-roma-management-diplomski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-management-doktorski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-management-zavrsni** — 0 ponudjenih opcija
+
+## it-sapienza-universita-di-roma-mat (it-sapienza-universita-di-roma-mat)
+
+- **it-sapienza-universita-di-roma-mat-diplomski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-mat-doktorski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-mat-zavrsni** — 0 ponudjenih opcija
+
+## it-sapienza-universita-di-roma-memotef (it-sapienza-universita-di-roma-memotef)
+
+- **it-sapienza-universita-di-roma-memotef-diplomski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-memotef-doktorski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-memotef-zavrsni** — 0 ponudjenih opcija
+
+## it-sapienza-universita-di-roma-misu (it-sapienza-universita-di-roma-misu)
+
+- **it-sapienza-universita-di-roma-misu-diplomski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-misu-doktorski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-misu-zavrsni** — 0 ponudjenih opcija
+
+## it-sapienza-universita-di-roma-nesmos (it-sapienza-universita-di-roma-nesmos)
+
+- **it-sapienza-universita-di-roma-nesmos-diplomski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-nesmos-doktorski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-nesmos-zavrsni** — 0 ponudjenih opcija
+
+## it-sapienza-universita-di-roma-neuma (it-sapienza-universita-di-roma-neuma)
+
+- **it-sapienza-universita-di-roma-neuma-diplomski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-neuma-doktorski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-neuma-zavrsni** — 0 ponudjenih opcija
+
+## it-sapienza-universita-di-roma-organidisenso (it-sapienza-universita-di-roma-organidisenso)
+
+- **it-sapienza-universita-di-roma-organidisenso-diplomski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-organidisenso-doktorski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-organidisenso-zavrsni** — 0 ponudjenih opcija
+
+## it-sapienza-universita-di-roma-pdta (it-sapienza-universita-di-roma-pdta)
+
+- **it-sapienza-universita-di-roma-pdta-diplomski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-pdta-doktorski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-pdta-zavrsni** — 0 ponudjenih opcija
+
+## it-sapienza-universita-di-roma-saimlal (it-sapienza-universita-di-roma-saimlal)
+
+- **it-sapienza-universita-di-roma-saimlal-diplomski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-saimlal-doktorski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-saimlal-zavrsni** — 0 ponudjenih opcija
+
+## it-sapienza-universita-di-roma-saras (it-sapienza-universita-di-roma-saras)
+
+- **it-sapienza-universita-di-roma-saras-diplomski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-saras-doktorski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-saras-zavrsni** — 0 ponudjenih opcija
+
+## it-sapienza-universita-di-roma-sbai (it-sapienza-universita-di-roma-sbai)
+
+- **it-sapienza-universita-di-roma-sbai-diplomski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-sbai-doktorski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-sbai-zavrsni** — 0 ponudjenih opcija
+
+## it-sapienza-universita-di-roma-sciac (it-sapienza-universita-di-roma-sciac)
+
+- **it-sapienza-universita-di-roma-sciac-diplomski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-sciac-doktorski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-sciac-zavrsni** — 0 ponudjenih opcija
+
+## it-sapienza-universita-di-roma-seai (it-sapienza-universita-di-roma-seai)
+
+- **it-sapienza-universita-di-roma-seai-diplomski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-seai-doktorski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-seai-zavrsni** — 0 ponudjenih opcija
+
+## it-sapienza-universita-di-roma-sia (it-sapienza-universita-di-roma-sia)
+
+- **it-sapienza-universita-di-roma-sia-diplomski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-sia-doktorski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-sia-zavrsni** — 0 ponudjenih opcija
+
+## it-sapienza-universita-di-roma-smcmt (it-sapienza-universita-di-roma-smcmt)
+
+- **it-sapienza-universita-di-roma-smcmt-diplomski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-smcmt-doktorski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-smcmt-zavrsni** — 0 ponudjenih opcija
+
+## it-sapienza-universita-di-roma-somaf (it-sapienza-universita-di-roma-somaf)
+
+- **it-sapienza-universita-di-roma-somaf-diplomski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-somaf-doktorski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-somaf-zavrsni** — 0 ponudjenih opcija
+
+## it-sapienza-universita-di-roma-sve (it-sapienza-universita-di-roma-sve)
+
+- **it-sapienza-universita-di-roma-sve-diplomski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-sve-doktorski** — 0 ponudjenih opcija
+- **it-sapienza-universita-di-roma-sve-zavrsni** — 0 ponudjenih opcija
+
+## it-seminario-arcivescovile-di-milano-teologiamilano (it-seminario-arcivescovile-di-milano-teologiamilano)
+
+- **it-seminario-arcivescovile-di-milano-teologiamilano-diplomski** — 0 ponudjenih opcija
+
+## it-universita-degli-studi-della-basilicata-diing (it-universita-degli-studi-della-basilicata-diing)
+
+- **it-universita-degli-studi-della-basilicata-diing-diplomski** — 0 ponudjenih opcija
+- **it-universita-degli-studi-della-basilicata-diing-zavrsni** — 0 ponudjenih opcija
+
+## it-universita-degli-studi-della-campania-luigi-vanv-d41562 (it-universita-degli-studi-della-campania-luigi-vanv-d41562)
+
+- **it-universita-degli-studi-della-campania-luigi-vanv-d41562-diplomski** — 0 ponudjenih opcija
+
+## it-universita-degli-studi-della-tuscia-dipartimento-27d392 (it-universita-degli-studi-della-tuscia-dipartimento-27d392)
+
+- **it-universita-degli-studi-della-tuscia-dipartimento-27d392-doktorski** — 0 ponudjenih opcija
+
+## it-universita-degli-studi-della-tuscia-dipartimento-9086a0 (it-universita-degli-studi-della-tuscia-dipartimento-9086a0)
+
+- **it-universita-degli-studi-della-tuscia-dipartimento-9086a0-doktorski** — 0 ponudjenih opcija
+
+## it-universita-degli-studi-della-tuscia-sve (it-universita-degli-studi-della-tuscia-sve)
+
+- **it-universita-degli-studi-della-tuscia-sve-doktorski** — 0 ponudjenih opcija
+
+## it-universita-degli-studi-di-bergamo-dipartimento-d-1571b3 (it-universita-degli-studi-di-bergamo-dipartimento-d-1571b3)
+
+- **it-universita-degli-studi-di-bergamo-dipartimento-d-1571b3-diplomski** — 0 ponudjenih opcija
+- **it-universita-degli-studi-di-bergamo-dipartimento-d-1571b3-zavrsni** — 0 ponudjenih opcija
+
+## it-universita-degli-studi-di-bergamo-dipartimento-d-599801 (it-universita-degli-studi-di-bergamo-dipartimento-d-599801)
+
+- **it-universita-degli-studi-di-bergamo-dipartimento-d-599801-diplomski** — 0 ponudjenih opcija
+- **it-universita-degli-studi-di-bergamo-dipartimento-d-599801-zavrsni** — 0 ponudjenih opcija
+
+## it-universita-degli-studi-di-bergamo-dipartimento-d-7ce403 (it-universita-degli-studi-di-bergamo-dipartimento-d-7ce403)
+
+- **it-universita-degli-studi-di-bergamo-dipartimento-d-7ce403-diplomski** — 0 ponudjenih opcija
+- **it-universita-degli-studi-di-bergamo-dipartimento-d-7ce403-zavrsni** — 0 ponudjenih opcija
+
+## it-universita-degli-studi-di-bergamo-dipartimento-d-c1e7a3 (it-universita-degli-studi-di-bergamo-dipartimento-d-c1e7a3)
+
+- **it-universita-degli-studi-di-bergamo-dipartimento-d-c1e7a3-diplomski** — 0 ponudjenih opcija
+- **it-universita-degli-studi-di-bergamo-dipartimento-d-c1e7a3-zavrsni** — 0 ponudjenih opcija
+
+## it-universita-degli-studi-di-bergamo-dipartimento-d-e5482d (it-universita-degli-studi-di-bergamo-dipartimento-d-e5482d)
+
+- **it-universita-degli-studi-di-bergamo-dipartimento-d-e5482d-diplomski** — 0 ponudjenih opcija
+- **it-universita-degli-studi-di-bergamo-dipartimento-d-e5482d-zavrsni** — 0 ponudjenih opcija
+
+## it-universita-degli-studi-di-bergamo-sdm (it-universita-degli-studi-di-bergamo-sdm)
+
+- **it-universita-degli-studi-di-bergamo-sdm-diplomski** — 0 ponudjenih opcija
+- **it-universita-degli-studi-di-bergamo-sdm-zavrsni** — 0 ponudjenih opcija
+
+## it-universita-degli-studi-di-bergamo-sve (it-universita-degli-studi-di-bergamo-sve)
+
+- **it-universita-degli-studi-di-bergamo-sve-diplomski** — 0 ponudjenih opcija
+- **it-universita-degli-studi-di-bergamo-sve-zavrsni** — 0 ponudjenih opcija
+
+## it-universita-degli-studi-di-catania-dei (it-universita-degli-studi-di-catania-dei)
+
+- **it-universita-degli-studi-di-catania-dei-zavrsni** — 0 ponudjenih opcija
+
+## it-universita-degli-studi-di-foggia-dipartimento-di-studi (it-universita-degli-studi-di-foggia-dipartimento-di-studi)
+
+- **it-universita-degli-studi-di-foggia-dipartimento-di-studi-diplomski** — 0 ponudjenih opcija
+- **it-universita-degli-studi-di-foggia-dipartimento-di-studi-zavrsni** — 0 ponudjenih opcija
+
+## it-universita-degli-studi-di-foggia-dipartimento-di (it-universita-degli-studi-di-foggia-dipartimento-di)
+
+- **it-universita-degli-studi-di-foggia-dipartimento-di-zavrsni** — 0 ponudjenih opcija
+
+## it-universita-degli-studi-di-lecce-matfis (it-universita-degli-studi-di-lecce-matfis)
+
+- **it-universita-degli-studi-di-lecce-matfis-zavrsni** — 0 ponudjenih opcija
+
+## it-universita-degli-studi-di-lecce-scienzegiuridiche (it-universita-degli-studi-di-lecce-scienzegiuridiche)
+
+- **it-universita-degli-studi-di-lecce-scienzegiuridiche-diplomski** — 0 ponudjenih opcija
+- **it-universita-degli-studi-di-lecce-scienzegiuridiche-zavrsni** — 0 ponudjenih opcija
+
+## it-universita-degli-studi-di-lecce-scienzeumanesociali (it-universita-degli-studi-di-lecce-scienzeumanesociali)
+
+- **it-universita-degli-studi-di-lecce-scienzeumanesociali-diplomski** — 0 ponudjenih opcija
+- **it-universita-degli-studi-di-lecce-scienzeumanesociali-zavrsni** — 0 ponudjenih opcija
+
+## it-universita-degli-studi-di-macerata-spocri (it-universita-degli-studi-di-macerata-spocri)
+
+- **it-universita-degli-studi-di-macerata-spocri-diplomski** — 0 ponudjenih opcija
+- **it-universita-degli-studi-di-macerata-spocri-zavrsni** — 0 ponudjenih opcija
+
+## it-universita-degli-studi-di-messina-scipog (it-universita-degli-studi-di-messina-scipog)
+
+- **it-universita-degli-studi-di-messina-scipog-diplomski** — 0 ponudjenih opcija
+- **it-universita-degli-studi-di-messina-scipog-zavrsni** — 0 ponudjenih opcija
+
+## it-universita-degli-studi-di-milano-lin (it-universita-degli-studi-di-milano-lin)
+
+- **it-universita-degli-studi-di-milano-lin-diplomski** — 0 ponudjenih opcija
+- **it-universita-degli-studi-di-milano-lin-zavrsni** — 0 ponudjenih opcija
+
+## it-universita-degli-studi-di-modena-e-reggio-emilia-a2a7cd (it-universita-degli-studi-di-modena-e-reggio-emilia-a2a7cd)
+
+- **it-universita-degli-studi-di-modena-e-reggio-emilia-a2a7cd-diplomski** — 0 ponudjenih opcija
+- **it-universita-degli-studi-di-modena-e-reggio-emilia-a2a7cd-zavrsni** — 0 ponudjenih opcija
+
+## it-universita-degli-studi-di-modena-e-reggio-emilia-dismi (it-universita-degli-studi-di-modena-e-reggio-emilia-dismi)
+
+- **it-universita-degli-studi-di-modena-e-reggio-emilia-dismi-diplomski** — 0 ponudjenih opcija
+- **it-universita-degli-studi-di-modena-e-reggio-emilia-dismi-zavrsni** — 0 ponudjenih opcija
+
+## it-universita-degli-studi-di-modena-e-reggio-emilia-dscg (it-universita-degli-studi-di-modena-e-reggio-emilia-dscg)
+
+- **it-universita-degli-studi-di-modena-e-reggio-emilia-dscg-diplomski** — 0 ponudjenih opcija
+- **it-universita-degli-studi-di-modena-e-reggio-emilia-dscg-zavrsni** — 0 ponudjenih opcija
+
+## it-universita-degli-studi-di-modena-e-reggio-emilia-dslc (it-universita-degli-studi-di-modena-e-reggio-emilia-dslc)
+
+- **it-universita-degli-studi-di-modena-e-reggio-emilia-dslc-diplomski** — 0 ponudjenih opcija
+- **it-universita-degli-studi-di-modena-e-reggio-emilia-dslc-zavrsni** — 0 ponudjenih opcija
+
+## it-universita-degli-studi-di-modena-e-reggio-emilia-fim (it-universita-degli-studi-di-modena-e-reggio-emilia-fim)
+
+- **it-universita-degli-studi-di-modena-e-reggio-emilia-fim-diplomski** — 0 ponudjenih opcija
+- **it-universita-degli-studi-di-modena-e-reggio-emilia-fim-zavrsni** — 0 ponudjenih opcija
+
+## it-universita-degli-studi-di-padova-biomed (it-universita-degli-studi-di-padova-biomed)
+
+- **it-universita-degli-studi-di-padova-biomed-zavrsni** — 0 ponudjenih opcija
+
+## it-universita-degli-studi-di-padova-geoscienze (it-universita-degli-studi-di-padova-geoscienze)
+
+- **it-universita-degli-studi-di-padova-geoscienze-diplomski** — 0 ponudjenih opcija
+
+## it-universita-degli-studi-di-parma-gspi (it-universita-degli-studi-di-parma-gspi)
+
+- **it-universita-degli-studi-di-parma-gspi-diplomski** — 0 ponudjenih opcija
+- **it-universita-degli-studi-di-parma-gspi-zavrsni** — 0 ponudjenih opcija
+
+## it-universita-degli-studi-di-perugia-lettere (it-universita-degli-studi-di-perugia-lettere)
+
+- **it-universita-degli-studi-di-perugia-lettere-diplomski** — 0 ponudjenih opcija
+- **it-universita-degli-studi-di-perugia-lettere-zavrsni** — 0 ponudjenih opcija
+
+## it-universita-degli-studi-di-roma-foro-italico-sve (it-universita-degli-studi-di-roma-foro-italico-sve)
+
+- **it-universita-degli-studi-di-roma-foro-italico-sve-diplomski** — 0 ponudjenih opcija
+
+## it-universita-degli-studi-di-sassari-ingegneria (it-universita-degli-studi-di-sassari-ingegneria)
+
+- **it-universita-degli-studi-di-sassari-ingegneria-diplomski** — 0 ponudjenih opcija
+- **it-universita-degli-studi-di-sassari-ingegneria-zavrsni** — 0 ponudjenih opcija
+
+## it-universita-degli-studi-di-siena-dispoc (it-universita-degli-studi-di-siena-dispoc)
+
+- **it-universita-degli-studi-di-siena-dispoc-diplomski** — 0 ponudjenih opcija
+- **it-universita-degli-studi-di-siena-dispoc-zavrsni** — 0 ponudjenih opcija
+
+## it-universita-degli-studi-di-trento-sociologia (it-universita-degli-studi-di-trento-sociologia)
+
+- **it-universita-degli-studi-di-trento-sociologia-diplomski** — 0 ponudjenih opcija
+- **it-universita-degli-studi-di-trento-sociologia-zavrsni** — 0 ponudjenih opcija
+
+## it-universita-degli-studi-guglielmo-marconi-sspl (it-universita-degli-studi-guglielmo-marconi-sspl)
+
+- **it-universita-degli-studi-guglielmo-marconi-sspl-diplomski** — 0 ponudjenih opcija
+- **it-universita-degli-studi-guglielmo-marconi-sspl-zavrsni** — 0 ponudjenih opcija
+
+## it-universita-degli-studi-guglielmo-marconi-sve (it-universita-degli-studi-guglielmo-marconi-sve)
+
+- **it-universita-degli-studi-guglielmo-marconi-sve-diplomski** — 0 ponudjenih opcija
+- **it-universita-degli-studi-guglielmo-marconi-sve-zavrsni** — 0 ponudjenih opcija
+
+## it-universita-degli-studi-roma-tre-economia (it-universita-degli-studi-roma-tre-economia)
+
+- **it-universita-degli-studi-roma-tre-economia-doktorski** — 0 ponudjenih opcija
+
+## it-universita-della-valle-d-aosta-dipartimento-di-scienze (it-universita-della-valle-d-aosta-dipartimento-di-scienze)
+
+- **it-universita-della-valle-d-aosta-dipartimento-di-scienze-diplomski** — 0 ponudjenih opcija
+- **it-universita-della-valle-d-aosta-dipartimento-di-scienze-zavrsni** — 0 ponudjenih opcija
+
+## it-universita-di-pisa-di (it-universita-di-pisa-di)
+
+- **it-universita-di-pisa-di-diplomski** — 0 ponudjenih opcija
+
+## it-universita-di-pisa-jus (it-universita-di-pisa-jus)
+
+- **it-universita-di-pisa-jus-diplomski** — 0 ponudjenih opcija
+
+## it-universita-lum-giuseppe-degennaro-dipartimento-di (it-universita-lum-giuseppe-degennaro-dipartimento-di)
+
+- **it-universita-lum-giuseppe-degennaro-dipartimento-di-diplomski** — 0 ponudjenih opcija
+- **it-universita-lum-giuseppe-degennaro-dipartimento-di-zavrsni** — 0 ponudjenih opcija
+
+## it-universita-per-stranieri-di-siena-dipartimento-di-studi (it-universita-per-stranieri-di-siena-dipartimento-di-studi)
+
+- **it-universita-per-stranieri-di-siena-dipartimento-di-studi-diplomski** — 0 ponudjenih opcija
+- **it-universita-per-stranieri-di-siena-dipartimento-di-studi-zavrsni** — 0 ponudjenih opcija
+
+## it-universita-telematica-unitelma-sapienza-sve (it-universita-telematica-unitelma-sapienza-sve)
+
+- **it-universita-telematica-unitelma-sapienza-sve-diplomski** — 0 ponudjenih opcija
+- **it-universita-telematica-unitelma-sapienza-sve-zavrsni** — 0 ponudjenih opcija
 
 ## jp-aichi-gakuin-university-phar (jp-aichi-gakuin-university-phar)
 

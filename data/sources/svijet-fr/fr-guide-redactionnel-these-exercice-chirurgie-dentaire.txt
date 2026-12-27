@@ -1,0 +1,689 @@
+UNIVERSITE de REIMS CHAMPAGNE-ARDENNE
+
+UNITE DE FORMATION ET DE RECHERCHE
+
+D'ODONTOLOGIE
+
+Année :                                      N°
+
+THESE
+
+en vue de l'Obtention du
+
+DIPLOME D'ETAT
+
+de
+
+DOCTEUR EN CHIRURGIE DENTAIRE
+
+Par
+
+Né(e) le : 
+
+Titre de la thèse
+
+Présentée et soutenue publiquement le : 
+
+JURY
+
+Président(e):Madame/Monsieur le professeur …..
+
+Assesseurs : Madame/Monsieur le docteur (Nom directeu(rice))
+
+Madame/Monsieur le docteur
+
+Madame/Monsieur le docteur
+
+Liste des professeurs = pages de garde fournie par la scolarité en échange du bon à tirer signé par le(a) directeur(rice) de thèse et le doyen de la faculté (partie 4.1)
+
+Ne jamais reprendre les pages de garde transmises par un autre étudiant car elles sont susceptibles d’être obsolètes !
+
+Dédicace au(à la) président(e) de thèse
+
+Copier et coller ici ses titres
+
+Dédicace personnelle (texte aligné à droite de la page)
+
+Dédicace au(à la) directeur(rice) de thèse
+
+Copier et coller ici ses titres
+
+Dédicace personnelle (texte aligné à droite de la page)
+
+Dédicace au 3e membre du jury de thèse
+
+Copier et coller ici ses titres
+
+Dédicace personnelle (texte aligné à droite de la page)
+
+Dédicace au 4e membre du jury de thèse
+
+Copier et coller ici ses titres
+
+Dédicace personnelle (texte aligné à droite de la page)
+
+Dédicaces à la famille, aux amis, ..
+
+A mes parents, …..
+
+A …, ….
+
+A…., …
+
+…
+
+Les opinions exprimées dans cette thèse n'engagent que leur auteur
+
+et en aucun cas l'U.F.R. d'Odontologie de REIMS.
+
+Liste des abréviations (Style : Titre centré)
+
+L’ensemble des abréviations doit être listé et décrit dans l’ordre alphabétique. Chaque abréviation doit être définie lors de la première apparition dans le texte.
+
+BU Bibliothèque Universitaire
+
+CCU-AH Chef de Clinique des Universités-Assistant des Hôpitaux
+
+CSCT Certificat de synthèse clinique et thérapeutique
+
+DFGSO Diplôme de Formation Générale en Sciences Odontologiques
+
+DFASO Diplôme de Formation Approfondie en Sciences Odontologiques
+
+DUMAS Dépôt Universitaire de Mémoires Après Soutenance
+
+GED logiciel de Gestion Électronique des Documents
+
+MCU-PH Maître de Conférences des Universités-Praticien Hospitalier
+
+PEB Prêt Entre Bibliothèques
+
+PH Praticien Hospitalier
+
+PU-PH Professeur d’Université-Praticien Hospitalier
+
+SUDOC Système Universitaire de Documentation
+
+T1 1ère Année de Thèse (6e A)
+
+URCA Université de Reims Champagne Ardenne
+
+Introduction (Style : Titre : Introduction et Conclusion)
+
+Ce guide rédactionnel reprend l’ensemble des informations relatives à la thèse disponibles dans la rubrique « thèse d’exercice » du site de la faculté dentaire de Reims. Ce document a été conçu de manière à répondre aux exigences de rédaction : vous pouvez l’utiliser et remplacer les titres/contenus par vos propos.
+
+L’introduction place le contexte de la thèse. Une à deux pages sont suffisantes. Le dernier paragraphe de l’introduction décrit les objectifs de la thèse et présente succinctement les différentes parties qui la composent.
+
+Chapitre 1 : Hiérarchie américaine (Style Titre 1)
+
+Sous chapitre 1 (Style Titre 2)
+
+Sous sous chapitre 1 (Style Titre 3)
+
+Sous sous sous chapitre 1 (Style Titre 4)
+
+Paragraphe 1 : (Style paragraphe) le texte doit toujours être justifié. Les références doivent être citées soit à la fin de la phrase, soit juste après l’auteur principal de l’étude citée (ex : Dupont et al. (N° ref inscrite automatiquement par Zotero). Se référer au chapitre sur l’intégration des références bibliographiques).
+
+Paragraphe 2 : Ce passage est mis en forme pour les paragraphes terminant un chapitre ou sous chapitre (etc.) de manière à espacer un peu plus la partie suivante. (Style : paragraphe fin de chapitre). Cela évite de placer un espace.
+
+Sous sous sous chapitre 2
+
+Paragraphe
+
+Sous sous chapitre 1
+
+Paragraphe
+
+Sous chapitre 2
+
+Paragraphe
+
+Règles de rédaction et contenu
+
+ Mise en page
+
+Ce document a été conçu de manière à répondre aux exigences de rédaction (police, taille, marges, hiérarchie, etc.). Vous pouvez utiliser ce document et remplacer les titres/contenus par vos propos. Des styles ont été créés et doivent être utilisés (Titre 1, Titre 2, Paragraphe, Figure, Tableau, Dédicaces jury, etc.)
+
+Pour rappel, voici les recommandations de rédaction générale :
+
+Marges : Haut : 3,5 cm ;  Bas : 2,5 cm ; Gauche : 4 cm ; Droite : 1 cm
+
+Numérotation des pages : Située à 1,5 cm en haut et au centre de la page.La pagination est continue et elle commence à partir de la page « Les opinions exprimées […] » et s'achève en dernière page (y compris bibliographie et table des matières). La 4e de couverture ne doit pas être numérotée.
+
+Interligne : 1.5
+
+Caractère de police : Times new Roman, Calibri
+
+Taille de la police : le texte principal doit être écrit en taille 12
+
+Numérotation des chapitres : Plan de rédaction des chapitres à la numérotation dite "américaine" : 1. - 1.1. - 1.1.1. - 1.1.1.1. -
+
+ Illustrations
+
+Figures
+
+Des propos peuvent être illustrés par des figures, qui doivent respecter les règles anti-plagiat (voir sous-chapitre 3.3).  Une figure est tout ce qui peut être considéré comme une image en dehors des tableaux : une photographie, un schéma, un diagramme, etc.
+
+Les figures suivent une numérotation en chiffres arabes et doivent être appelées dans le texte. La légende doit se situer sous l’image. Utilisez le style « Légende Figure » qui apporte automatiquement la mise en forme du texte, la numérotation automatique et la mise à jour de la table des figures.
+
+Ex : « Le texte d’une des versions du logo de la faculté dentaire de Reims est écrit en bleu et violet (Figure 1). »
+
+Logo de la faculté dentaire de Reims
+
+Plusieurs images peuvent composer une même figure. Pour cela il faut faire apparaître des lettres permettant de les décrire dans la légende et/ou dans le texte :
+
+soit ces lettres sont apposés sur les images via Word (Cliquer sur « Insérer », « Zone de texte ») (Figure 2) :
+
+b)b)a)a)           
+
+b)
+
+b)
+
+a)
+
+a)
+
+Logos : a) de l’URCA ; b) de la faculté dentaire de Reims
+
+soit il est possible de créer un tableau et de supprimer les bordures (Figure 3) :
+
+a)
+
+b)
+
+Logos : a) de la faculté dentaire de Reims ; b) de l’URCA 
+
+Tableaux
+
+Des tableaux peuvent être inclus dans le manuscrit. Chaque tableau doit être numéroté en chiffre romain et appelé dans le texte. La légende doit se situer au-dessus. Utilisez le style « Légende Tableaux » qui apporte automatiquement la mise en forme du texte, la numérotation automatique et la mise à jour de la table des tableaux.
+
+Ex : « La formation en odontologie comprend un enseignement préclinique puis un enseignement clinique hospitalier (Tableau I). L’enseignement préclinique de 1er cycle se réalise sur deux années mêlant enseignement théorique et apprentissage des actes dentaires sur simulateur (DFGSO2 et DFGSO3. L’enseignement clinique comporte un stage hospitalier de trois ans durant lequel les étudiants seront amenés à soigner des patients, sous la responsabilité des enseignants […] »
+
+Description des enseignements en fonction des années de formation en odontologie
+
+Enseignement en odontologie
+
+Année
+
+Enseignement de 1er cycle préclinique
+
+DFGSO2*
+
+DFGSO3
+
+Enseignement de 2e cycle : 
+
+Enseignement théorique et stage clinique hospitalier 
+
+DFASO1**
+
+DFASO2
+
+Enseignement de 3e cycle : Thèse
+
+T1
+
+  * Diplôme de Formation Générale en Sciences Odontologiques
+
+** Diplôme de Formation Approfondie en Sciences Odontologiques
+
+Pour regrouper des données numériques (ou autre) il est parfois plus agréable de les présenter sous une forme de tableau plus épuré (Tableau II). NB : L'apparence du tableau est à la discrétion du candidat et du(de la) directeur(rice) de thèse.
+
+Valeurs obtenues en fonction des surfaces
+
+Substrat
+
+Valeur initiale
+
+Valeur finale
+
+Surface n°1
+
+0.10
+
+0.50
+
+Surface n°2
+
+0.10
+
+0.50
+
+Surface n°3
+
+0.10
+
+0.50
+
+ Plagiat
+
+Déclaration anti-plagiat
+
+Le candidat doit remplir et signer la Déclaration anti-plagiat (Annexe 1) qui sera à remettre après la soutenance avec l’ensemble des autres éléments du dossier.  
+
+Pour éviter tout risque de plagiat vous retrouverez l’ensemble des informations utiles : Guide sur le plagiat. Pour plus d’informations, veuillez consulter la rubrique : Rédaction : citation des sources et notions de plagiat.
+
+Quelques règles à propos des illustrations
+
+Lorsque vous voulez intégrer des illustrations, 3 possibilités se présentent à vous : 
+
+1. Création d'une figure : vous en êtes l'auteur, il n'y a rien à spécifier dans la légende.
+
+2. Reproduction identique d'une figure : l'auteur doit avoir été contacté et il doit vous avoir autorisé à utiliser sa figure. L'auteur doit être indiqué :
+
+- soit en mentionnant son nom et la référence bibliographique (ex : "DUPONT (N° ref)"),
+
+- soit en n'indiquant que la référence bibliographique (ex : "(N° ref)")
+
+(attention : le scan d’un tableau doit être de grande qualité, sinon il est nécessaire de le saisir à nouveau vous-même)
+
+3. Figure existante mais modifiée : ajouter dans la légende "d'après…" par exemple :
+
+- soit "d'après DUPONT et al. (N° ref) et DURANT et al. (N° ref)"),
+
+- soit en n'indiquant que les références bibliographiques : "d'après (N° ref1) et (N° ref2)")
+
+Ces règles sont valables pour toutes les figures : tableaux, photos, figures, diagrammes, schémas, etc.
+
+Consentement de patients d’utilisation de photographies 
+
+L’accord du patient (ou autre personne) doit être obtenu officiellement si vous voulez utilisez des photographies réalisées durant les séances de soins ou pour illustrer vos propos.
+
+Vous pouvez utiliser un exemple de consentement en français et en anglais placées en annexe de ce guide rédactionnel (Annexes 7 et 8). Ce consentement doit être impérativement signé par le patient.
+
+Règle de nomenclature
+
+Veiller particulièrement aux règles d'écriture des spécialités, noms de marque, etc. 
+
+(ex : Permlastic®, Kerr).
+
+Sujet de thèse
+
+ Choix du sujet
+
+Le sujet de thèse ne doit pas avoir été traité dans les 5 dernières années ni à Reims ni dans une autre ville de France. Pour savoir si le sujet a été traité :
+
+Consulter le catalogue des « sujets de thèses en odontologie » recensant les sujets de thèse en cours déposés par les étudiants de la faculté dentaire de Reims.
+
+Consulter le catalogue SUDOC recensant, entre autre, les thèses produites en France.
+
+Vous retrouverez les informations dans l’onglet « Choisir son sujet de thèse » disponible sur le site de la BU.
+
+ Choix du directeur de thèse
+
+Il est préférable de choisir comme directeur(rice) de thèse, un(e) enseignant(e) titulaire appartenant au département concernant la thématique du sujet de thèse choisi. Il faut obtenir l’accord de cet enseignant (ex : un enseignant en parodontologie pour une thèse en parodontologie). La liste des enseignants et leur statut est disponible sur le site de la faculté dentaire en cliquant sur l’onglet « Enseignements / Départements ».
+
+ Démarches pour déposer officiellement le sujet de thèse choisi
+
+Compléter la « Demande d'agrément de sujet de thèse » disponible en Annexe 2. Ce document est téléchargeable sur le site de la faculté dans la rubrique « Sujet de thèse » ou en cliquant directement sur le titre de l’annexe de ce document.
+
+Rédiger un résumé de votre projet de thèse en .doc ou .docx.
+
+Réaliser une première recherche bibliographique selon les méthodes données par la formation de la BU Santé. Rendre une dizaine (ou plus) de références bibliographiques dans un fichier .doc ou .docx.
+
+Faire impérativement signer ce document par le(a) directeur(rice) de thèse.
+
+Compléter l’« attestation de sujet de thèse en odontologie » (document BU) disponible en Annexe 3. Ce document est téléchargeable sur le site de la faculté dans la rubrique « Sujet de thèse » ou en cliquant directement sur le titre de l’annexe de ce document.
+
+Remettre tous les documents à la scolarité pour obtenir la signature de validation de votre sujet par le doyen de la faculté. Il vous est possible de les transmettre par mail : adeline.kosir@univ-reims.fr, nathalie.antoni@univ-reims.fr, solenne.soler@univ-reims.fr
+
+ Formation à la recherche bibliographique
+
+Au cours de la 5ème et de la 6ème année, des formations obligatoires à la recherche documentaire et à l’outil de gestion de références bibliographiques Zotero sont organisées par la BU (dates communiquées par la scolarité). Par ailleurs, la BU du pôle santé propose quotidiennement sur rendez-vous (1h environ) une aide à la recherche documentaire ou à la rédaction de la bibliographie.
+
+Par téléphone : 03 26 91 80 08
+
+Par mail : bu-sante@univ-reims.fr
+
+Sur place : à l’accueil de la BU du pôle Santé
+
+La prise d’un rdv individuel ne peut se substituer au suivi des formations de groupe et ne donnera pas lieu à la remise d’une attestation de formation.
+
+Vous pouvez consulter la page « Se former à la recherche documentaire » sur le site de la BU Santé.
+
+Pour plus d’informations à propos de la bibliographie dans le manuscrit, consultez les informations placées à la page « Bibliographie » de ce document ou consulter la rubrique dédiée sur le site de la faculté dentaire.
+
+Formalités administratives relatives à la soutenance
+
+Ces étapes doivent être entreprises une fois l’ensemble de la thèse rédigée numériquement, corrigée par le(a) directeur(rice) de thèse et après obtention de son accord.
+
+Démarches à réaliser avant la soutenance
+
+Vérification des références bibliographiques et de la 4e de couverture 
+
+L’autorisation du directeur(rice) de soumission à la BU santé de votre bibliographie doit être obtenue. Pour cela, vous devez compléter le document d’autorisation (Annexe 4) et le faire signer par votre directeur.
+
+Vous devez ensuite transmettre  par mail votre bibliographie, la 4e de couverture (Page en fin de ce document) et l’autorisation du directeur(rice) de soumission à la BU santé pour la vérification des références bibliographiques et le choix des mots-clés. La BU délivrera une attestation de relecture de la bibliographie qui permettra d’obtenir le bon à tirer (mail BU santé thèses : theses.busante@univ-reims.fr)
+
+« Bon à tirer » = Autorisation de soutenance
+
+L'imprimé d'autorisation de soutenance (bon à tirer) vous sera remis en échange de l'attestation de la BU. Sur ce document, doit figurer le nom du candidat, sa date de naissance, le titre de la thèse et les membres du jury.
+
+Une fois renseigné, cet imprimé doit être signé par le directeur(rice) de thèse avant d’être visé par le président(e) de thèse. 
+
+Enfin, le document doit être déposé auprès de la scolarité qui remettra alors à l’étudiant les pages de garde et un imprimé d'enregistrement.
+
+Choix du jury de thèse 
+
+Le choix du jury de thèse se fait en concertation avec le directeur de thèse. Le jury doit comporter :
+
+un président de thèse : obligatoirement un professeur d’université (PU-PH), qui peut être aussi le directeur de thèse.
+
+au minimum 3 assesseurs : dont 2 enseignants titulaires, maîtres de conférences (MCU-PH) ou professeurs d’université (PU-PH).
+
+un 4e membre choisi librement en lien avec le sujet de thèse (MCU-PH, CCU-AH, PH, praticien attaché, chirurgien-dentiste libéral, …).
+
+un éventuel membre invité.
+
+Vous pouvez consulter la liste des enseignants et leur statut en cliquant sur l’onglet « Enseignements / Départements » du site de la faculté dentaire de Reims.
+
+Après obtention de l’accord des différents membres du jury, la composition des membres du jury et leurs qualités doivent figurer sur le « bon à tirer ». Le choix de ce jury sera ensuite validé par le doyen de la faculté dentaire lors de la signature du "Bon à tirer".
+
+Date de soutenance
+
+La date de soutenance est choisie en concertation avec le(a) directeur(rice) de thèse ainsi qu’avec les membres du jury et en fonction des disponibilités de la faculté. Veillez à contacter la scolarité pour connaître les disponibilités de soutenance. Un délai impératif de 10 jours sera exigé entre le dépôt des thèses et la date de soutenance.
+
+La date de soutenance sera arrêtée lors du dépôt des thèses à la scolarité.
+
+Les exemplaires destinés aux membres du jury doivent être remis par le candidat au minimum 10 jours avant la date de la soutenance.
+
+Exemplaires de la thèse
+
+La version manuscrite n’est plus à déposer auprès de la scolarité ni auprès de la BU santé. Seule la version numérique en word et pdf vous sera demandée. 
+
+La courtoisie voudrait que le candidat interroge chacun des membres de son jury de la remise d’un exemplaire imprimé. En ce cas, des paramètres d’impression seront à suivre.
+
+Paramètres d’impression
+
+L’impression doit être réalisée selon les paramètres suivants :
+
+recto simple sur papier blanc de bonne qualité (grammage 80g minimum) de format A4 (210 mm x 297 mm).
+
+relier : bande adhésive toilée noire - tout autre reliure est exclue !
+
+couvrir : couverture cartonnée, en bleu (= 1ère et 4e de couverture)
+
+Nombre d’exemplaires 
+
+Le nombre d'exemplaires à imprimer varie donc en fonction du nombre des membres du jury et de leur volonté d’avoir le document sous forme pdf ou imprimée. Prévoir un tirage d'au moins 1 à 5 exemplaires (ou plus) ventilés de la façon suivante :
+
+Jury : 4 au maximum à remettre aux membres du jury par le candidat lui-même. (Forme numérique ou papier selon la volonté du membre du jury)
+
+Candidat : 1 (si nécessaire)
+
+Les thèses soutenues à partir de janvier 2023 seront déposées au format électronique à la BU. Le quitus sera délivré selon les modalités détaillées paragraphes 4.3.1 et 4.3.2 ci-dessous.
+
+Lieux d’impression
+
+La demande d’impression peut être réalisée auprès d’une imprimerie en ville de votre choix ou de l’imprimerie centrale de l’université. À noter que l’impression par l’imprimerie centrale de l’université est moins chère qu’une impression en dehors de la structure de l’URCA mais les délais sont plus longs.
+
+Veiller à bien tenir compte des délais en fonction de la remise des exemplaires de thèse aux membres du jury et de la date de soutenance prévue, à savoir que celle-ci est arrêtée lors du dépôt de thèse à la scolarité.
+
+ Soutenance
+
+Après avoir suivi les démarches à réaliser avant la soutenance, celle-ci peut enfin avoir lieu. La soutenance est orale et publique, en langue française. Elle peut être soutenue à l'aide de documents audio-visuels. Elle se déroule de la manière suivante :
+
+Exposé oral du candidat d'une durée de 20 minutes.
+
+Discussion avec les membres du jury.
+
+Délibérations du jury.
+
+Après les délibérations, le jury rend publique ses décisions qui ne peuvent être, pour chaque candidat, que les suivantes :
+
+Thèse refusée.
+
+Thèse acceptée avec éventuellement les mentions Passable / Honorable / Très honorable.
+
+Après acceptation, le candidat prononcera le serment d'Hippocrate dont un exemplaire papier lui sera remis par le président du jury.
+
+Le jour de la soutenance, le doctorant présente le formulaire "Dépôt électronique de la thèse" à son(a) directeur(rice) de thèse (Annexe 5). Celui-ci autorise ou non la diffusion de la thèse sur DUMAS (voir paragraphe 4.3.5 ci-dessous) par remplissage et signature de la 1ère page du document.
+
+ Le candidat doit ensuite procéder aux démarches à réaliser après la soutenance (4.3).
+
+Démarches à réaliser après la soutenance
+
+Dossier à déposer
+
+Après la soutenance, le candidat doit déposer les éléments suivants afin de récupérer le quitus :
+
+La thèse, version soutenue ou corrigée si le jury a demandé des corrections, au format pdf. et Word/LibreOffice.
+
+Le formulaire « Dépôt électronique de la thèse d'exercice » complété et signé (Annexe 5)
+
+La déclaration anti-plagiat signée (Annexe 1)
+
+Modalités de dépôt du dossier
+
+Le candidat dépose les éléments décrits ci-dessus, selon les modalités suivantes :
+
+si le fichier ne dépasse pas 200 Mo : sur le Bureau virtuel rubrique « Documents / Échange de fichiers »
+
+si le fichier dépasse 200 Mo, sur : https://filesender.renater.fr/
+
+Le candidat envoie ensuite le lien généré à : theses.busante@univ-reims.fr, en précisant sa filière et la date de la soutenance.
+
+Quitus
+
+Le quitus est délivré à la réception du dossier complet et à condition que le déposant soit à jour de ses emprunts à la bibliothèque.
+
+Ce quitus est obligatoire pour retirer l’attestation provisoire de soutenance et par la suite le diplôme d’État de Docteur en Chirurgie dentaire (rubrique « remise du diplôme »).
+
+Diffusion et valorisation
+
+Les thèses électroniques seront déposées sur la GED (logiciel de Gestion Électronique des Documents) de la BU où elles seront accessibles en intranet aux membres de la communauté URCA. À l’exception des thèses qui présentent un caractère de confidentialité avéré qui seront stockées sur une archive en interne puis déposées sur la GED à la fin de la période de confidentialité.
+
+Les thèses seront référencées dans le catalogue de la BU et signalées dans le SUDOC.
+
+Le service de PEB (Prêt Entre Bibliothèques) de la BU pourra fournir une copie au format pdf aux demandeurs des autres universités françaises.
+
+Afin de leur donner une visibilité nationale et internationale, les travaux validés par le directeur de thèse (1ère page du formulaire « Dépôt électronique de la thèse d’exercice ») seront en sus déposés sur la plateforme DUMAS.
+
+Thèses confidentielles
+
+Les thèses confidentielles seront stockées dans une archive non visible et non accessible. Ces travaux seront catalogués et signalés sur le SUDOC. A la fin de la période de confidentialité, ils seront déposés sur la GED.
+
+Conclusion (Style : Titre : Introduction et Conclusion)
+
+La conclusion doit être assez succincte : 1 à 2 pages suffisent.
+
+Bibliographie (Style : Titre Centré)
+
+Des outils de gestion de références tels que Zotero permettent de constituer une bibliothèque d’articles à partir des bases de données, d’apporter automatiquement les références citées et de créer directement à partir de celle-ci une bibliographie au format Vancouver. Ces outils sont donc à utiliser dès le début de la thèse.
+
+Seules doivent figurer les références citées effectivement dans la thèse, dans l’ordre d’apparition dans le texte. Elles doivent être rédigées selon les règles fournies par la bibliothèque :
+
+Mémo bibliographie 
+
+ Guide de présentation des références bibliographiques des mémoires et thèses de santé
+
+Vous pouvez retrouver l’ensemble des conseils relatifs aux références bibliographiques dans la rubrique Bibliographie du site de la faculté dentaire de Reims et sur le site de la BU dans l'onglet "Rédiger sa bibliographie".
+
+Vous retrouverez l’ensemble des informations pour éviter tout risque de plagiat : Guide sur le plagiat.
+
+Plusieurs bases de données et de documents pourront alimenter votre thèse. Pour trouver des documents, consulter la rubrique « Bibliothèque numérique » du site de la BU. A partir de cette page il est possible :
+
+de rechercher un document dans le catalogue de la BU de Reims.
+
+d’accéder, à partir du répertoire, aux revues et livres numériques auxquels est abonnée la BU.
+
+d’accéder aux ressources électroniques via l’onglet « Sciences et techniques, Santé » :  (Cochrane Library, HAL, Initiatives Santé – Éditions CdP (accès aux revues numériques « Cahiers de Prothèses » , « Clinic » , "Journal de Parodontologie et d'Implantologie Orale" et "Implant"), PubMed, Saga Web (Normes AFNOR/ISO), Science Direct – Elsevier, Scopus, Wiley (revues principalement accès endodontologie, revue "Gerodontology", ...)
+
+Table des matières
+
+Liste des abréviations (Style : Titre centré)2
+
+Introduction (Style : Titre : Introduction et Conclusion)3
+
+1.Chapitre 1 : Hiérarchie américaine (Style Titre 1)4
+
+1.1.Sous chapitre 1 (Style Titre 2)4
+
+1.1.1.Sous sous chapitre 1 (Style Titre 3)4
+
+1.1.2.Sous sous chapitre 14
+
+1.2.Sous chapitre 24
+
+2.Règles de rédaction et contenu4
+
+2.1.Mise en page4
+
+2.2.Illustrations5
+
+2.2.1.Figures5
+
+2.2.2.Tableaux6
+
+2.3.Plagiat7
+
+2.3.1.Déclaration anti-plagiat7
+
+2.3.2.Quelques règles à propos des illustrations8
+
+2.3.3.Consentement de patients d’utilisation de photographies8
+
+2.3.4.Règle de nomenclature8
+
+3.Sujet de thèse9
+
+3.1.Choix du sujet9
+
+3.2.Choix du directeur de thèse9
+
+3.3.Démarches pour déposer officiellement le sujet de thèse choisi9
+
+3.4.Formation à la recherche bibliographique10
+
+4.Formalités administratives relatives à la soutenance10
+
+4.1.Démarches à réaliser avant la soutenance11
+
+4.1.1.Vérification des références bibliographiques et de la 4e de couverture11
+
+4.1.2.« Bon à tirer » = Autorisation de soutenance11
+
+4.1.3.Choix du jury de thèse11
+
+4.1.4.Date de soutenance12
+
+4.1.5.Exemplaires de la thèse12
+
+4.2.Soutenance13
+
+4.3.Démarches à réaliser après la soutenance14
+
+4.3.1.Dossier à déposer14
+
+4.3.2.Modalités de dépôt du dossier14
+
+4.3.3.Quitus14
+
+4.3.4.Diffusion et valorisation15
+
+4.3.5.Thèses confidentielles15
+
+Conclusion (Style : Titre : Introduction et Conclusion)16
+
+Bibliographie (Style : Titre Centré)17
+
+Table des matières18
+
+Table des annexes20
+
+Table des figures21
+
+Table des tableaux22
+
+Mettre à jour la table pour afficher vos modifications.
+
+Table des annexes
+
+Annexe 1 :Déclaration anti-plagiat23
+
+Annexe 2 :Demande d’agrément du sujet de thèse24
+
+Annexe 3 :Attestation de sujet de thèse en odontologie (document BU)25
+
+Annexe 4 :Autorisation de soumission pour validation de la bibliographie27
+
+Annexe 5 :Dépôt électronique de la thèse d'exercice28
+
+Annexe 6 :Document présenté au format paysage31
+
+Annexe 7 :Consentement d’utilisation de photographies (version française)32
+
+Annexe 8 :Consentement d’utilisation de photographies (version anglaise)33
+
+Pensez à mettre à jour la table pour afficher vos légendes !
+
+(clic droit sur le texte de la table : cliquer sur « mettre à jour les champs » puis cliquer sur « mettre à jour toute la table »)
+
+Table des figures
+
+Figure 1 :Logo de la faculté dentaire de Reims5
+
+Figure 2 :Logos : a) de l’URCA ; b) de la faculté dentaire de Reims6
+
+Figure 3 :Logos : a) de la faculté dentaire de Reims ; b) de l’URCA6
+
+Pensez à mettre à jour la table pour afficher vos légendes !
+
+(clic droit sur le texte de la table : cliquer sur « mettre à jour les champs » puis cliquer sur « mettre à jour toute la table »)
+
+Table des tableaux
+
+Tableau I :Description des enseignements en fonction des années de formation en odontologie7
+
+Tableau II :Valeurs obtenues en fonction des surfaces7
+
+Pensez à mettre à jour la table pour afficher vos légendes !
+
+(clic droit sur le texte de la table : cliquer sur « mettre à jour les champs » puis cliquer sur « mettre à jour toute la table »)
+
+Déclaration anti-plagiat
+
+Demande d’agrément du sujet de thèse
+
+Attestation de sujet de thèse en odontologie (document BU)
+
+Autorisation de soumission pour validation de la bibliographie
+
+Dépôt électronique de la thèse d'exercice 
+
+ Document présenté au format paysage
+
+Consentement d’utilisation de photographies (version française)
+
+Consentement d’utilisation de photographies (version anglaise)
+
+NOM, Prénom
+
+Titre de la thèse
+
+Thèse d’exercice. Chirurgie-Dentaire. Reims : Année de soutenance
+
+RÉSUMÉ
+
+Compléter ce document.
+
+Après validation par le(a) directeur(rice) de thèse : transmettre la bibliographie et la 4e de couverture à la bibliothèque à l'adresse suivante : 
+
+theses.busante@univ-reims.fr
+
+Mots clés MeSH :
+
+Ces mots-clés sont indispensables au signalement de la thèse dans le catalogue SUDOC (Système Universitaire de Documentation). Ils sont validés par les bibliothécaires (en même temps que la vérification de la bibliographie).
+
+Le site HeTOP permet de trouver les mots MeSH français appropriés.
+
+JURY
+
+Président :    Pr NOM Prénom
+
+Assesseurs : Dr NOM Prénom (directeur(rice) souligné(e))
+
+                     Dr NOM Prénom
+
+                     Dr NOM Prénom

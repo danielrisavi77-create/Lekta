@@ -140,6 +140,7 @@ jobs:
             ${{ runner.temp }}/izlaz/upute.jsonl
             ${{ runner.temp }}/izlaz/webovi.jsonl
             ${{ runner.temp }}/izlaz/inacice.jsonl
+            ${{ runner.temp }}/izlaz/vazece.jsonl
             ${{ runner.temp }}/izlaz/ocr.jsonl
             ${{ runner.temp }}/izlaz/rezerva.jsonl
             ${{ runner.temp }}/izlaz/pregledano.jsonl

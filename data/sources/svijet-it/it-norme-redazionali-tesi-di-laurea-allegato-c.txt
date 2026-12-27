@@ -1,0 +1,263 @@
+Pagina 1 di 6
+Regolamento Tesi di Laurea - All. C – Norme redazionali
+Conservatorio di musica
+“
+Carlo Gesualdo da Venosa”
+di POTENZA
+NORME REDAZIONALI PER LE TESI DI LAUREA
+PREMESSA
+Tesi e sue parti vanno inviate preferibilmente in Rich Text Format (.RTF) o in Documento di Word 97-
+2003 (.DOC).
+Il primo passo è quello di scrivere una presentazione (abstract) della ricerca che s’intende sviluppare,
+strutturare un INDICE provvisorio del lavoro, e intraprendere una breve ma efficace ricerca
+bibliografica, partendo dai dizionari enciclopedici Deum e The new Grove dictionary.
+È bene chiarire che le affermazioni che non riguardano situazioni e nozioni universalmente diffuse e
+conosciute (per esempio: ‘Mozart ha scritto l’opera Le Nozze di Figaro’, ‘Beethoven ha scritto nove
+sinfonie’) vanno supportate con un’appropriata citazione delle fonti secondarie da cui si sono ricavate
+certe notizie (anche e soprattutto per onestà intellettuale), siano esse fonti dirette, o ipotesi formulate
+su considerazioni di altro autore.
+Per una gestione ottimale del lavoro tra relatore e laureando è preferibile che per ogni capitolo
+dell’elaborato si crei uno specifico file di Word.
+FRONTESPIZIO
+L’elaborato dovrà essere corredato dal frontespizio definito dall’Istituzione.
+IMPOSTAZIONE GRAFICA
+Si consiglia di usare il font Times New Roman in corpo 12 per il carattere del testo, corpo 10 per
+l’infratesto e per le note a pie’ di pagina.
+Per quanto riguarda le impostazioni di paragrafo: interlinea 1,5, con rientro, in tutti e tre i casi (testo,
+infratesto, e note), della prima riga del paragrafo di 1 cm.
+L’infratesto deve essere impostato con un rientro a sinistra e a destra di 1 cm, e preceduto e succeduto
+da una riga vuota (è preferibile impostare 12 pt di spaziatura prima e dopo: Formato > Paragrafo >
+Spaziatura).
+Titoli di capitolo, di paragrafo e di sottoparagrafo andranno differenziati graficamente, evitando
+preferibilmente la numerazione con sistemi di numeri o lettere.
+Evitare sempre l’uso del grassetto e della sottolineatura nel testo.
+La pagina (A4) va predisposta coi seguenti margini: superiore mm. 40, inferiore mm. 35, sinistro mm.
+40, destro mm. 35.
+CORRETTA DIGITAZIONE DEL TESTO
+Le virgolette semplici (‘ ’) si usano:
+
+Pagina 2 di 6
+ quando si utilizzano parole di uso comune dando loro una sfumatura di significato particolare
+rispetto alle abitudini correnti
+ in generale, quando si vuole mettere ‘tra virgolette’ qualsiasi cosa che non sia una citazione.
+Per quanto riguarda le citazioni inserite nel testo si useranno le virgolette cosiddette caporali («
+»; per gli utenti Windows: ALT+174 e ALT+175= « »; per gli utenti Macintosh: ALT+& e
+ALT+Maiuscolo+& = “ ”). Se la citazione supera le tre righe, oppure ogni qualvolta è desiderio
+dell’autore marcare il passo citato con ogni evidenza, andare a capo ed usare le impostazioni
+dell’infratesto, evitando l’uso delle virgolette caporali. Se ci sono citazioni all’interno della citazione
+si usano le virgolette doppie acute (“ ”). L’uso delle doppie virgolette caporali va inoltre esteso a: titoli
+di giornali o periodici, capitoli o paragrafi di un libro, arie d’opera, brani musicali il cui titolo sia
+costituito dall’incipit testuale.
+Se ci sono integrazioni od omissioni di parole o di porzioni di testo, queste vanno
+scrupolosamente segnalate con tre puntini tra parentesi quadre in tondo («xxxxxx […] yyyyyy»).
+L’espressione sic posta tra parentesi quadre in tondo di seguito a parole scorrette, serve ad
+indicare che l’errore era nell’originale.
+Quanto alle citazioni di brani in lingua straniera, queste andranno riportate esattamente nella
+lingua originale; la traduzione, se si ritiene effettivamente necessaria, andrà posta in nota a pie’ pagina.
+Per quanto riguarda le citazioni di versi poetici:
+ quando sono brevi e nel corso del discorso testuale, si usino gli stessi criteri delle citazioni
+testuali (virgolette caporali), separando i versi con il segno ǀ
+ quando si cita un intero brano poetico, si usino i criteri visti per citazioni di più di tre righe,
+rispettando la suddivisione dei versi andando a capo.
+In italiano si ha sempre l’accento grave, salvo per la ‘e’ chiusa (perché, giacché, affinché) che è
+importante differenziare (in caso di incertezza controllare su di un qualsiasi vocabolario).
+Utilizzare il corsivo per tutti i casi in cui si impiegano parole in lingua straniera, compreso il
+latino (tout court, ave atque vale, …), salvo quando si usano termini tecnici mutuati dal latino e d’uso
+corrente in italiano come, ad esempio, ‘etc.’, ‘incipit’ o ‘climax’. Utilizzare il tratto medio (–; per gli
+utenti Windows: ALT+0150; per gli utenti Macintosh: ALT+ tratto breve) per isolare un inciso
+all’interno di un periodo. Si utilizzi il tratto breve (detto trait d’union: -) per unire elementi di una
+parola composta, per sillabare una parola a fine riga, per gli intervalli numerici (ad es.: 1998-1999;
+oppure pp. 152-153). Nota bene: gli anni e gli intervalli di pagine devono essere sempre riportati per
+intero.
+Separare una parola dall’altra con un solo spazio. Non inserire nessuno spazio: prima di un segno
+di punteggiatura, tra l’apertura di una parentesi o di virgolette e la parola che segue, tra la chiusura di
+una parentesi o di virgolette e la parola che precede, prima e dopo un apostrofo. Inserire, invece, un
+solo spazio: dopo ogni segno di punteggiatura (escluso il caso di virgola o punto decimale), tra
+l’apertura di una parentesi e la parola prece- dente e tra la chiusura di una parentesi e la parola che
+segue, tra il tratto medio (–) e la parola precedente e seguente.
+Se vi sono Tabelle prendete preventivamente accordi col relatore o, nel caso di una pubblicazione
+scientifica, con la redazione della casa editrice che vi guiderà nelle modalità più corrette da seguire.
+Per la sillabazione di testi latini nella scrittura musicale non sempre si possono adottare le regole
+del latino classico (e neanche dell’italiano): si faccia pertanto riferimento, soprattutto se si tratta di
+testo sacro, al comportamento del Liber usualis. Errori ricorrenti sono: om-nes (da sillabarsi o-mnes),
+sanc-tus (da sillabarsi san-ctus), assump-tus (da sillabarsi assum-ptus), etc.
+Quanto all’inserimento dei numeri di nota nel corpo del testo, essi seguiranno sempre, quando
+presente, il segno di punteggiatura:
+… sempre che, come suggerito dai grammatici francesi,1 non s’abbia da tenere in considerazione la
+tesi di Tal de’ Tali.2
+
+Pagina 3 di 6
+e non: … dai grammatici francesi1 […] la tesi di Tal de’ Tali2.
+Riguardo alle citazioni nel corpo del testo, il punto fermo seguirà sempre la chiusura delle virgolette:
+… per terminare la questione». e non: ‘… per terminare la questione.»’
+È da evitare assolutamente l’uso del doppio punto: ‘.».’, se non dove il primo sia interrogativo od
+esclamativo:
+‘… così!».’ o ‘… così?».’
+ABBREVIAZIONI
+Si deve evitare il più possibile l’uso delle abbreviazioni nel corpo del testo principale. Salvo casi di
+opportunità particolare, l’uso delle abbreviazioni andrebbe limitato alle note, alle appendici e alle
+tabelle.
+a.a anno accademico n.s. nuovaseria
+ac.di a cura di N.d.t. nota del Traduttore
+app. appendice N.d.c. nota del curatore
+anast. anastatico op. opera
+art. articolo/i p.,pp. pagina/e
+autogr. autografo/i rist. ristampa
+b., bb. battuta/e rv recto, verso
+cap.,capp. capitolo/i sec., secc. secolo/i
+cit.,citt. citato/i fig., figg. figura/e
+cod.,codd. codice/i s.a. senza anno
+datt. dattiloscritto s.d. senza data
+ed. edizione s.e. senza editore
+ed. by edited by sg., sgg. seguente/i
+Es. esempio (didascalia) s.l. senza luogo
+f., ff. foglio/i suppl. supplemento
+fasc. fascicolo/i t.,tt. tomo/i
+Fig. figura (didascalia) Tab. tabella (didascalia)
+hrsg. von herausegegeben von tav.,tavv. tavola/e
+misc. miscellanea trad. traduzione
+ms., mss. manoscritto/i v.,vv. verso/i
+n.,nn. numero/i vol.,voll. volume/i
+n.n. non numerato
+ILLUSTRAZIONI E IMMAGINI
+Le illustrazioni e immagini, dovranno essere inserite esattamente nel testo, corredate di didascalia e
+numero progressivo.
+
+Pagina 4 di 6
+ESEMPI MUSICALI
+Per Esempio si intende un passo in notazione musicale. Gli esempi musicali dovranno essere redatti
+con grafia chiara e leggibile, completi di ogni parte (testi vocali, indicazioni agogiche, accollature,
+ecc.), numerati e corredati della rispettiva didascalia (Es. 1. F. Chopin, Berceuse, bb. 12-15). Se redatti
+ex novo, dovranno essere impaginati preferibilmente con software di notazione musicale, ed esportati
+come file immagine in formato .tiff o .jpeg, alla risoluzione di almeno 30 dpi, e in giustezza massima
+pari a 12 cm. Se scansionati, o estratti da partiture a stampa già esistenti, dovranno essere
+preferibilmente di pubblico dominio, se coperti da diritto d’autore, dovrà essere richiesta la liberatoria
+per la pubblicazione ad uso scientifico degli stessi. Nel testo, evitare formule del tipo: “come si può
+vedere dall’esempio seguente”; bisogna sempre indicare il numero dell’esempio: “come si può vedere
+dall’Es. 5”.
+FIGURE E TABELLE
+Per Figura si intende uno schema in forma grafica, per Tabella un insieme ordinato di numeri o di dati.
+Le figure e tabelle devono essere inserite nel testo e vanno numerate progressivamente a seconda della
+loro successione corredati della relativa didascalia (Tab. 1. Serie dodecafoniche e loro inversioni; Fig.
+1. Grafico schenkeriano). Nel testo bisogna riportare il riferimento all’immagine e alla tabella di
+pertinenza tramite una parentesi: (fig. 1; tab. 1), (figg. 2-3; tabb. 2-3). Le didascalie a qualsiasi tipo di
+esempio o immagine devono indicare informazioni complete sulla fonte e sull’autore, oltre
+all’eventuale autorizzazione alla riproduzione.
+Alla fine della tesi inserire la lista delle immagini e delle tabella.
+COPYRIGHT
+L’autore è responsabile della richiesta di permessi per la riproduzione di esempi musicali e di ogni
+altro materiale protetto dalle leggi del copyright.
+NOTAZIONE E TERMINI MUSICALI
+A. I nomi delle note musicali di norma si scrivono in corsivo minuscolo (do, mi), ad eccezione dei
+casi indicati nel punto successivo;
+B. i nomi delle tonalità o degli accordi (non di singole note) si scrivono con il nome della nota in
+tondo maiuscolo e l’indicazione maggiore/minore, anche abbreviata con Magg./min. (tonalità di
+Mi Magg., Sonata in Sol minore). Il nome della nota in tondo maiuscolo si usa anche per indicare
+gli strumenti traspositori (corni in Fa);
+C. per il titolo di una composizione ci si attiene alle indicazioni suggerite dai seguenti esempi (con il
+genere musicale e la tonalità in maiuscolo non corsivo):
+La Creazione di Haydn
+la Sonata “Patetica” di Beethoven
+la Nona Sinfonia di Beethoven, lo Studio op. 25 n. 1 di Chopin, l’Allegro iniziale della Sinfonia
+n. 38, la Sonata in Mi maggiore op. 13, la Waldstein Sonate;
+D. per le alterazioni delle note usare # (per il diesis) e b (per il bemolle), senza spazio fra il nome
+della nota e il simbolo d’alterazione (fa#, mib);
+E. quando è necessario indicare la collocazione d’ottava di una nota, il numero va posto in pedice
+(fa2); per convenzione, l’ottava del do centrale corrisponde al numero 3;
+F. i gradi della scala si scrivono in numeri romani maiuscoli;
+G. le indicazioni dinamiche si scrivono in corsivo (pianissimo, forte, ecc.); vanno scritte in corsivo
+(non grassetto) anche le indicazioni dinamiche abbreviate (p, ppp, ff, sf);
+H. gli incipit verbali di un pezzo di musica vocale si scrivono in corsivo (l’aria Amami Alfredo, la
+Cantata Jesu meine Freude, l’Osanna dalla Messa in Re minore);
+
+Pagina 5 di 6
+I. i nomi delle istituzioni (anche se straniere) si scrivono in tondo e senza virgolette (il
+Conservatorio Benedetto Marcello, l’Internationales Musikinstitut di Darmstadt).
+RIFERIMENTI BIBLIOGRAFICI
+I riferimenti bibliografici nelle note a pie’ pagina devono essere quanto più è possibile complete di
+tutti gli elementi (si consiglia di prestare la massima attenzione nel prendere nota di tutte le indicazioni
+riportate sul frontespizio e sul retro del frontespizio di ogni volume citato).
+• Monografie
+NOME COGNOME in maiuscoletto per esteso, Titolo in corsivo, numero arabo dei volumi (se più di uno),
+luogo di edizione (se straniero non tradurlo mai), editore, anno di edizione (in caso di riedizione,
+mettere il numero dell’edizione in apice dopo l’anno), rinvio alla p. od alle pp., e se il volume fa parte
+di una collana mettere tra parentesi tonde (titolo della collana in corsivo, la curatela, e il numero di
+serie del volume):
+LORENZO BIANCONI, Il Seicento, Torino, EDT, 19932, pp. 92-98 (Storia della musica, a cura della Società
+Italiana di Musicologia, 5).
+• Saggi da volumi miscellanei
+NOME COGNOME in maiuscoletto per esteso, Titolo del saggio in corsivo, Titolo della miscellanea in
+corsivo preceduto da ‘in’, nome e cognome per esteso di chi ha curato la miscellanea preceduto da ‘a
+cura di’, luogo di edizione (se straniero non tradurlo mai), editore, anno di edizione, rinvio alla p. o
+alle pp., e, in caso di articolo tradotto in italiano, dopo il segno interpuntivo di punto e virgola (;) il
+titolo originale dell’articolo in corsivo, etc.:
+CARL DAHLHAUS, Le strutture temporali nel teatro d’opera, in La drammaturgia musicale, a cura di Lorenzo
+Bianconi, Bologna, Il Mulino, 1986, pp. 183-193; ed. orig. Zeitstrukturen in der Oper, «Die Musikforschung»,
+XXXIV, 1981.
+MICHELE GIRARDI, Il verismo musicale alla ricerca dei suoi tutori. Alcuni modelli di “Pagliacci” nel teatro
+di “Fin de siécle”, in Ruggero Leoncavallo nel suo tempo, Atti del 1° Convegno internazionale di Studi
+(Locarno, 3-5 ottobre 1991), a cura di Jürgen Maehder e Lorenza Guiot, Milano, Casa Musicale
+Sonzogno, 1993, pp. 61-70.
+• Articoli di riviste
+NOME COGNOME in maiuscoletto per esteso, Titolo dell’articolo in corsivo, «Nome della rivista» tra
+virgolette doppie basse caporali, annata o volume della rivista in cifra romana in maiuscoletto, numero
+di fascicolo in cifra araba separato da barra /, anno solare della pubblicazione della rivista, pagina o
+pagine dell’intero articolo, e dopo il segno interpuntivo di due punti (:) la pagina o le pagine che
+interessano:
+VIRGILIO BERNARDONI, Il femminile secondo Illica. Osservazioni in margine ai libretti per Mascagni,
+«Studi Musicali», XXIII/1, 1994, pp. 203-229: 210-216.
+Uso di ‘cfr.’, ‘passim’, ‘ivi’, ‘ibidem’, ‘idem’ e ‘cit.’.
+Il conferatur (in forma abbreviata e non in corsivo: cfr. = ‘si confronti’) si usa quando si vuol fare
+riferimento ad un libro, un saggio od un articolo in generale, ovvero ad un libro, un saggio od un
+articolo senza che nel testo sia stato riportato dallo stesso in un passo virgolettato pur richiamandone
+un concetto:
+Riguardo alla vita ed alle opere di Giacomo Puccini, cfr. M. GIRARDI, Giacomo Puccini. L’arte internazionale
+di un musicista italiano, Venezia, Marsilio, 20002.
+
+Pagina 6 di 6
+Cfr. M. GIRARDI, Giacomo Puccini. L’arte internazionale di un musicista italiano, Venezia, Marsilio, 20002, p.
+179.
+All’uopo, può seguire in nota, dopo i due punti e tra virgolette caporali, il testo cui si fa riferimento:
+Cfr. M. GIRARDI, Giacomo Puccini. L’arte internazionale di un musicista italiano, Venezia, Marsilio, 20002, p.
+179: «La struttura formale del primo atto di Tosca è determinata dalle ricorrenze degli accordi di Scarpia.
+L’esplosivo inizio imprime una potente accelerazione alle scene che si susseguiranno».
+Il passim (che vale: “in più luoghi”) si usa, in luogo dell’indicazione del numero di pagina ed in
+corsivo, quando l’oggetto della citazione ricorre frequentemente nel testo citato.
+L’ivi (volgare da ubi, non in corsivo) si usa quando si cita uno stesso testo in due note immediatamente
+di seguito; nella seconda si userà ivi, seguito dal numero di pagina:
+1
+M. GIRARDI, Giacomo Puccini. L’arte internazionale di un musicista italiano, Vene- zia, Marsilio, 20002, p. 23.
+2
+Ivi, p. 98.
+L’ibidem (da ubi + idem) si usa, in corsivo e per esteso, quando si fa riferimento alla stessa pagina
+dello stesso testo in due note immediatamente di seguito; nella seconda si userà Ibidem:
+1
+M. GIRARDI, Giacomo Puccini. L’arte internazionale di un musicista italiano, Venezia, Marsilio, 20002, p. 23.
+2
+Ibidem.
+L’IDEM (in tondo e maiuscoletto) si usa quando si cita un testo diverso di uno stesso autore in due note
+di seguito:
+1
+MICHELE GIRARDI, Giacomo Puccini. L’arte internazionale di un musicista italiano, Venezia, Marsilio, 20002.
+2
+IDEM, Fedora, una prima donna sull’orlo di una crisi di nervi, p.d.s., Teatro Regio di Torino, Stagione lirica
+1999, pp. 9-20.
+Il cit. (abbr. di ‘citato’) s’usa, nella forma abbreviata non in corsivo, per indicare il luogo da cui è presa
+indirettamente una citazione, o, posto dopo un titolo, significando che l’opera è stata già citata in nota
+in precedenza. In tal caso il titolo dell’opera, se piuttosto esteso, andrà riportato in modo sintetico
+(senza sottotitolo, per esempio), e senza le consuete indicazioni di stampa:
+1
+Cit. in MICHELE GIRARDI, Giacomo Puccini. L’arte internazionale di un musicista italiano, Venezia, Marsilio,
+20002, p. 34.
+…
+4
+MICHELE GIRARDI, Giacomo Puccini, cit., p. 34.
+SITOGRAFIA
+Oltre alla bibliografia la tesi può contenere una sitografia: si tratta di un elenco di indirizzi web
+consultati, da disporre in ordine alfabetico. Nella tesi le citazioni dal web possono essere di vario
+genere:
+ si può citare semplicemente un sito di riferimento; esempio: http://www.puccini.it [consultato
+il 9 gennaio 2020].
+ si può citare un articolo preso da un sito web; esempio: MICHELE GIRARDI, Un dì all’azzurro
+spazio, Torino, 2003, http://www-5.unipv.it/girardi/saggi/AC-TO2003.pdf [consultato il 9
+gennaio 2020].

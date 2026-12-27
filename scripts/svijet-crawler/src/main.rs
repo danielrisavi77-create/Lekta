@@ -5,10 +5,20 @@ use std::io::{BufRead, BufReader, BufWriter, Write};
 use std::path::Path;
 use std::sync::{atomic::Ordering::Relaxed, Arc};
 use std::time::{Duration, Instant};
-use svijet::{dohvat::Mreza, jedinice::{jedinica, preuzmi, udruzi, vlasnici}, nalazi::{razlicitih, sredi, Nalaz}, obilazak::*, preglednik::Preglednik, raspored::Odmor, rjecnik::{Presuda, Rjecnik}};
+use svijet::{dohvat::Mreza, jedinice::{jedinica, preuzmi, udruzi, vlasnici}, nalazi::{razlicitih, sredi, Nalaz}, obilazak::*, preglednik::Preglednik, raspored::{prolazno, Odmor}, rjecnik::{Presuda, Rjecnik}};
 
 fn citaj<T: serde::de::DeserializeOwned>(p: &Path) -> Vec<T> {
     std::fs::File::open(p).map(|f| BufReader::new(f).lines().map_while(Result::ok).filter_map(|l| serde_json::from_str(&l).ok()).collect()).unwrap_or_default()
+}
+
+/// Mreza jednog sveucilista zna nakratko zakazati, pa web bez odgovora dobiva jos jedan obilazak pet minuta poslije.
+async fn obidi_dvaput(u: Ustanova, staro: Vec<Zapis>, o: Arc<Okolina>) -> Ishod {
+    let mut r = obidi(u.clone(), staro, o.clone()).await;
+    // Kasni kvar se ne ponavlja: drugi obilazak ne bi stao u krug.
+    if !prolazno(&r) || r.sekundi > 200.0 { return r }
+    tokio::time::sleep(Duration::from_secs(300)).await;
+    let zapisi = std::mem::take(&mut r.zapisi);
+    obidi(u, zapisi, o).await
 }
 
 #[tokio::main]
@@ -19,6 +29,9 @@ async fn main() -> std::io::Result<()> {
     let izlaz = opcija("--izlaz").expect("--izlaz");
     let izlaz = Path::new(&izlaz);
     std::fs::create_dir_all(izlaz)?;
+    // Dva obilaska na istom racunalu otimaju si procesor, pa webovi istjecu bez svoje krivnje. Drugi ceka dok prvi ne zavrsi.
+    let brava = std::fs::File::create(std::env::temp_dir().join("svijet-crawler.brava"))?;
+    if brava.try_lock().is_err() { eprintln!("ceka drugi obilazak na ovom racunalu"); brava.lock()? }
     let mut ustanove = udruzi(citaj(Path::new(&opcija("--sjeme").expect("--sjeme"))));
     let (mut staro, mut krug) = (HashMap::<String, Vec<Zapis>>::new(), 1);
     if let Some(s) = opcija("--stanje") { 
@@ -39,7 +52,7 @@ async fn main() -> std::io::Result<()> {
     let istodobno = broj("--istodobno", 1000);
     let postavke = Postavke { ukupno: broj("--ukupno", 1500), zahtjeva: broj("--zahtjeva", 60), po_hostu: broj("--po-hostu", 30), hostova: broj("--hostova", 8), rok: Duration::from_secs(broj("--rok", 240) as u64), strpljenje: Duration::from_secs(120), razmak: Duration::from_secs(1), proba: false, krug };
     let jezgri = std::thread::available_parallelism().map_or(4, |n| n.get());
-    let preglednik = opcija("--preglednik").and_then(|p| Preglednik::pokreni("node", &[&p, "6"], 6).map_err(|e| eprintln!("bez preglednika: {e}")).ok());
+    let preglednik = opcija("--preglednik").and_then(|p| Preglednik::pokreni("node", &[&p, "12"], 12).map_err(|e| eprintln!("bez preglednika: {e}")).ok());
     let o = Arc::new(Okolina { mreza: Mreza::nova(istodobno, Duration::from_millis(1000), Duration::from_secs(30), false), rjecnik: Rjecnik::novi(), citaca: tokio::sync::Semaphore::new(jezgri * 3), postavke, preglednik });
     let (t, n) = (Instant::now(), ustanove.iter().map(|u| 1 + u.jos.len()).sum::<usize>());
     let jos: HashMap<String, Vec<(String, String)>> = ustanove.iter().map(|u| (u.id.clone(), u.jos.clone())).collect();
@@ -53,7 +66,7 @@ async fn main() -> std::io::Result<()> {
     let (mut gotovo, mut ishodi, mut nalazi, mut krivulja) = (0, HashMap::<String, Ishod>::new(), Vec::<Nalaz>::new(), vec![]);
     // Ustanove krecu postupno: nalet od tisucu novih veza u istoj sekundi zagusi mrezu i imena prije nego obilazak pocne.
     let polazak = broj("--polazak", 25).max(1) as f64;
-    let mut tok = futures::stream::iter(ustanove.into_iter().enumerate().map(|(i, u)| { let s = staro.remove(&u.id).unwrap_or_default(); let (o, odmor) = (o.clone(), odmori.get(&u.id).filter(|x| x.traje(sada, odmah)).cloned()); async move { if let Some(x) = odmor { return Ok(x.ishod(&u.drzava, s)) } tokio::time::sleep_until((t + Duration::from_secs_f64(i as f64 / polazak)).into()).await; tokio::spawn(obidi(u, s, o)).await } })).buffer_unordered(broj("--ustanova", 4000));
+    let mut tok = futures::stream::iter(ustanove.into_iter().enumerate().map(|(i, u)| { let s = staro.remove(&u.id).unwrap_or_default(); let (o, odmor) = (o.clone(), odmori.get(&u.id).filter(|x| x.traje(sada, odmah)).cloned()); async move { if let Some(x) = odmor { return Ok(x.ishod(&u.drzava, s)) } tokio::time::sleep_until((t + Duration::from_secs_f64(i as f64 / polazak)).into()).await; tokio::spawn(obidi_dvaput(u, s, o)).await } })).buffer_unordered(broj("--ustanova", 4000));
     let mut sat = tokio::time::interval(Duration::from_secs(10));
     loop {
         tokio::select! {

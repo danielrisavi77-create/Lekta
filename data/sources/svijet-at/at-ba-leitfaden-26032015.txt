@@ -1,0 +1,577 @@
+Pädagogische Hochschule Wien | Grenzackerstraße 18 | 1100 Wien | ÖSTERREICH | www.phwien.ac.at | Tel. +43 1 601 18-0 1/14
+Bezeichnung bzw. Dateiname: Erstellt: Geprüft: Freigegeben: Version:
+BA_Leitlinien_1.0.docx Greller/Grössing Grössing Greller 1.0 vom 2015-01-08
+Leitfaden
+für die Erstellung von Bachelorarbeiten an
+der Pädagogischen Hochschule Wien
+Inhalt
+1. Ziele der Bachelorarbeit
+2. Anforderungsprofil
+2.1. Allgemeine wissenschaftliche Standards
+2.2. Wissenschaftliche Kriterien
+2.3. Grundsätzliches zur Umsetzung wissenschaftlicher Vorgehensweisen
+3. Themenwahl und Betreuung der Bachelorarbeit
+3.1. Grundsätzliches
+3.2. Themenwahl
+3.3. Betreuung
+4. Formale Gestaltung von Bachelorarbeiten
+4.1. Typographie und Layout
+4.2. Umfang
+4.3. Abstract
+4.4. Quellennachweis
+4.4.1. Zur Bedeutung des richtigen Zitierens
+4.4.2. Quellen
+4.4.3. Zitate
+4.4.4. Plagiate und Copyright
+4.5. Rechtschreibung
+4.6. Abbildungen, Grafiken und Tabellen
+4.7. Deckblatt und eidesstattliche Erklärung
+5. Beurteilungskriterien für Bachelorarbeiten
+6. Termine für die Bachelorarbeit
+
+Leitlinien für die Bachelorarbeit 2
+Pädagogische Hochschule Wien | Grenzackerstraße 18 | 1100 Wien | ÖSTERREICH | www.phwien.ac.at | Tel. +43 1 601 18-0 2/14
+Bezeichnung bzw. Dateiname: Erstellt: Geprüft: Freigegeben: Version:
+BA_Leitlinien_1.0.docx Greller/Grössing Grössing Greller 1.0 vom 2014-09-01
+1. Ziele der Bachelorarbeit
+Mit der Erstellung einer Bachelorarbeit sollen die Studierenden den Nachweis erbrin-
+gen, eine wissenschaftlich-professionsorientierte Fragestellung systematisch und
+nach wissenschaftlichen Kriterien zu bearbeiten und abfassen zu können. Konkret sol-
+len die Kompetenzen des eigenständigen wissenschaftlichen Arbeitens aufgezeigt
+werden. Diese beinhalten u.a. selbständig umfassende Literaturrecherchen durchzu-
+führen, theoretische Literatur und empirische Daten kritisch aufzuarbeiten und zu ana-
+lysieren, sowie einen eigenen Standpunkt zu entwickeln und diesen in einem präzise
+formulierten Text auch schlüssig begründen zu können. Erwartet wird eine differen-
+zierte Auseinandersetzung mit dem internationalen wissenschaftlichen Diskurs zu ei-
+nem Thema (inklusive fremdsprachige Fachliteratur). Zentral sind eine eigenständig
+Reflexion der einbezogenen Literatur und Forschung sowie die Nachvollziehbarkeit
+der Argumentation.
+2. Anforderungsprofil
+2.1. Allgemeine wissenschaftliche Standards
+Bachelorarbeiten sind nach wissenschaftlichen Kriterien abzufassen, wobei allge-
+mein gültige Standards zu berücksichtigen sind. So müssen Aussagen begründet sein
+und dürfen nicht widersprüchlich oder unlogisch dargestellt werden (stringente Argu-
+mentation). Die Kernaussage muss klar erkennbar und logisch nachvollziehbar sein.
+Meinungen und Vermutungen sind klar abzugrenzen. Des Weiteren ist lückenlos an-
+zugeben, wie man zu Aussagen und Ergebnissen gelangt ist (Nachvollziehbarkeit
+und Transparenz). Die Argumentation hat der Beantwortung der zugrunde gelegten
+Fragestellung zu dienen. Ebenso nachvollziehbar müssen Methoden und Herange-
+hensweisen sowie der Umfang der Studie klar und deutlich beschrieben werden. Be-
+sonders in quantitativen Untersuchungen sind das Ausmaß und eventuelle Limitatio-
+nen der Datenerhebung von entscheidender Bedeutung.
+Bei Übernahme von fremdem geistigem Eigentum sind ethische Standards einzuhal-
+ten. Quellen sind unmissverständlich und recherchierbar anzugeben (auch solche aus
+dem Internet). Fehlerhafte und unvollständige Angaben entsprechen nicht dem Stan-
+dard wissenschaftlicher Praxis und Redlichkeit. Werden aus anderen Quellen Inhalte
+ohne Angabe übernommen, so handelt es sich um ein Plagiat, das zu einer negativen
+Bewertung der gesamten Arbeit führt.
+Ethische Standards betreffen aber auch den Umgang mit den „Beforschten“: Diese
+sind über die Ziele eines Forschungsprojekts und die Verwendung ihrer Daten zu in-
+formieren. Auf Wunsch sind ihnen die Ergebnisse zugänglich zu machen. Der Schutz
+persönlicher Rechte ist zu gewährleisten (z.B. Datenschutz durch Anonymisierung o-
+der Aggregieren), insbesondere wenn es sich dabei um Minderjährige handelt. Auch
+ist auf nicht-diskriminierende Formulierung in der Sprache zu achten.
+Eine orthographisch und grammatikalisch korrekte Sprache ist Voraussetzung für eine
+positive Beurteilung.
+
+Leitlinien für die Bachelorarbeit 3
+Pädagogische Hochschule Wien | Grenzackerstraße 18 | 1100 Wien | ÖSTERREICH | www.phwien.ac.at | Tel. +43 1 601 18-0 3/14
+Bezeichnung bzw. Dateiname: Erstellt: Geprüft: Freigegeben: Version:
+BA_Leitlinien_1.0.docx Greller/Grössing Grössing Greller 1.0 vom 2014-09-01
+2.2. Wissenschaftliche Kriterien
+Die erwartete Forschungskompetenz zeigt sich einerseits darin, dass unterschiedliche
+theoretische Ansätze sowie aktuelle Forschungsergebnisse korrekt wiedergegeben
+werden und daraus eine Problemstellung argumentativ abgeleitet werden kann. Ande-
+rerseits dokumentiert sich der Forschungsaspekt in der Anwendung von Forschungs-
+methoden sowie in der selbstständigen und theoretisch reflektierten Interpretation der
+Forschungsergebnisse. Die wissenschaftliche Erkenntnisgewinnung ist in mehrfacher
+Form möglich: a) durch empirische Forschungsmethoden, b) durch nicht-empirische
+Forschungsmethoden, c) durch experimentelle Forschung.
+ad a) Erkenntnisgewinnung durch empirische Forschungsmethoden (Tatsa-
+chenforschung)
+Empirisch ausgerichtete Bildungsforschung zielt darauf ab, Bildungsprozesse sowie
+deren Bedingungen und Ergebnisse zu untersuchen. Auf Basis von gegenstandsadä-
+quaten und klar formulierten Fragestellungen werden qualitative und/oder quantitative
+empirische Forschungsmethoden ausgewählt. Ihr Ziel ist es, erfahrungswissen-
+schaftlich abgesichertes Wissen bereit zu stellen, mit dem die Bildungswirklichkeit bes-
+ser verstanden werden kann. In einem eigenen Kapitel wird die methodische Heran-
+gehensweise dokumentiert und damit die Nachvollziehbarkeit gewährleistet. Folgende
+Aspekte werden dabei behandelt:
+• Formulierung einer oder mehrerer Forschungsfragen bei qualitativ orientierten
+Forschungsprojekten bzw. von Hypothesen bei quantitativ angelegten For-
+schungsvorhaben (Problemaufriss).
+• Grundsätzliche Überlegungen zum Forschungsdesign (z.B. Einzelfallstudie,
+Querschnittdesign, Selbst-/Fremdevaluation, Aktionsforschung), zur Stichprobe
+und zur Rolle als Forscher/in.
+• Erhebungsmethoden: Interviews, Beobachtungen, Gruppendiskussionen,
+schriftliche Befragungen, nicht-reaktive Erhebungsmethoden (z.B. Fotos, Bil-
+der, statistische Daten, Artefakte, Dokumente) etc. Die Auswahl ist zu begrün-
+den. Wesentliche Kennzeichen sowie mögliche Limitationen sind herauszuar-
+beiten.
+• Auswertungsmethoden: qualitative und quantitative Inhaltsanalysen, statisti-
+sche Verfahren, hermeneutische Verfahren, Bild- und Videoanalysen, sequenz-
+analytische Verfahren etc. Die wesentlichen Schritte der Auswertung sind offen
+zu legen und nachvollziehbar zu beschreiben.
+• Durchführung: Angaben zur Auswahl der Personen(kreise) bzw. Daten, Arbeits-
+schritte, Sicherung der Daten (z.B. Tonband, Video, Transkriptionen, Fragebo-
+gen, Forschungstagebuch).
+Die Ergebnisse der Forschungsarbeit werden in einem eigenen Kapitel sowohl
+sprachlich gefasst als auch in Form von Tabellen, Diagrammen, Grafiken, Abbildungen
+und/oder Interviewausschnitten dokumentiert und präzisiert. Diese Ausführungen bil-
+den die Basis für die anschließende Interpretation, Schlussfolgerung und kritische Re-
+flexion. Die Ergebnisse müssen einen Bezug zur gewählten Fragestellung sowie zu
+den theoretischen Ausführungen haben.
+
+Leitlinien für die Bachelorarbeit 4
+Pädagogische Hochschule Wien | Grenzackerstraße 18 | 1100 Wien | ÖSTERREICH | www.phwien.ac.at | Tel. +43 1 601 18-0 4/14
+Bezeichnung bzw. Dateiname: Erstellt: Geprüft: Freigegeben: Version:
+BA_Leitlinien_1.0.docx Greller/Grössing Grössing Greller 1.0 vom 2014-09-01
+ad b) Erkenntnisgewinnung durch nicht-empirische Forschungsmethoden
+Erkenntnisgewinnung ist auch durch eine eigenständige theoretische Auseinanderset-
+zung mit bereits existierenden theoretischen Ansätzen und empirischen Untersuchun-
+gen zu einem Thema möglich. Ausgangspunkt ist auch hier eine selbst gewählte Fra-
+gestellung. Auf Basis eines ausgewiesenen und eigenen theoretischen Standpunkts,
+durch Rekontextualisierung vorliegender Erkenntnisse und/oder durch das Aufzeigen
+von neuen Rahmenbedingungen werden vorhandene Erkenntnisse kritisch analysiert.
+Defizite, Einseitigkeiten und/oder Widersprüche sind aufzuzeigen und zu benennen.
+Das methodische Verfahren, das dabei eingesetzt wird, ist die Hermeneutik. Herme-
+neutik (griech. „Auslegekunst“) ist die Lehre vom Verstehen. Ziel ist es, Texte, Bilder
+oder sonstige Darstellungen immer wieder aus kontrastiven und komparativen Blick-
+winkeln und größeren Aussagenzusammenhänge auszulegen, unterschiedliche Inter-
+pretationen anzubieten, und Schlussfolgerungen daraus zu ziehen. Dabei sind auf die
+Nachvollziehbarkeit der Gedankengänge und eine durchgehende Argumentationslinie
+zu achten.
+Den Schlusspunkt und das Ergebnis einer solchen theoriegeleiteten Auseinanderset-
+zung können neue Einsichten bilden, die Entwicklung von neuen Konzepten oder Mo-
+dellen, oder auch das Aufzeigen von Forschungsdesiderata. Ebenso können neue Hy-
+pothesen formuliert werden. Dabei ist entscheidend, inwieweit es gelingt Erkenntnisse
+für das Berufsfeld und die eigene Unterrichtsarbeit zu generieren.
+ad c) Ein weiterer Ansatz ist die experimentelle Forschung
+Die experimentelle Forschung in den Bildungswissenschaften zielt darauf ab, neue
+Kontextualisierungen und Umsetzungen zu erarbeiten und zu testen. Dabei kann es
+sich um alte Anwendungen mit neuen Werkzeugen handeln (z.B. Lehre mit Neuen
+Medien) oder um gänzlich neue Ansätze (z.B. forschendes und entdeckendes Lernen).
+Die Durchführung komparativer und kontrastiver Tests in Gegenüberstellung zu Alt-
+hergebrachtem ist dabei das Hauptaugenmerk. Zielgruppe sowie Testumgebung und
+Kontrollumgebung müssen in ihren kritischen Rahmenbedingungen genau beschrie-
+ben werten, gefolgt von einer Auswertung die sowohl empirischen als auch nicht-em-
+pirischen Charakter haben kann. Wichtig ist, dass auch negative Ergebnisse zu wis-
+senschaftlichen Erkenntnissen führen können.
+2.3. Grundsätzliches zur Umsetzung wissenschaftlicher Vorgehens-
+weisen
+Im Zuge der Bachelorarbeit werden durch wissenschaftliches Arbeiten eigenständig
+Erkenntnisse gewonnen. Eine verbreitete Struktur für wissenschaftliches Arbeiten ist
+IMRaD: Introduction – Methods – Results and Discussion.
+a) Am Anfang der Bachelorarbeit steht eine Einleitung samt Darlegung der Problem-
+stellung, in welcher der aktuelle Forschungsstand zum Thema und das For-
+schungsinteresse der Arbeit dokumentiert werden. Bei JEDER wissenschaftlichen
+Arbeit gibt es eine oder mehrere Forschungsfragen oder auch Thesen, die einer
+
+Leitlinien für die Bachelorarbeit 5
+Pädagogische Hochschule Wien | Grenzackerstraße 18 | 1100 Wien | ÖSTERREICH | www.phwien.ac.at | Tel. +43 1 601 18-0 5/14
+Bezeichnung bzw. Dateiname: Erstellt: Geprüft: Freigegeben: Version:
+BA_Leitlinien_1.0.docx Greller/Grössing Grössing Greller 1.0 vom 2014-09-01
+Textkritik unterzogen werden. Hypothesen sind spezielle Formulierungen solcher
+Fragen im quantitativen Bereich.
+Oftmals ist es hilfreich verwendete Konzepte und Fachtermini klarzustellen und mit
+einer Arbeitsdefinition (gültig für die vorliegende Arbeit) zu unterlegen. Auch Ab-
+grenzung der Konzepte („was ist nicht drin“) ist ein wichtiger Punkt. Diese Arbeits-
+definition kann sich an vorhandene anlehnen, mit Verweis auf den Urheber. Die
+definierten Konzepte und Begriffe sind durchgehend so in der Arbeit zu verwenden
+um Widersprüche zu vermeiden.
+b) Geben Sie Erläuterungen zur wissenschaftlichen Herangehensweise an das Prob-
+lem (Definition, Problemrahmen) entsprechend Ihrer Forschungsfrage oder These
+mit Hilfe von Fachbegriffen und begründen Sie Ihre Auswahl:
+Beschreiben Sie den (theoretischen) Standpunkt, von dem aus Sie das Thema
+bzw. die Fragestellung bearbeiten wollen. Belegen Sie diesen durch Referenz-
+werke aus der internationalen Fachliteratur. Skizzieren Sie Ihre (theoretischen)
+Vorannahmen, die der Bachelorarbeit zugrunde liegen.
+Es ist auf die Nachvollziehbarkeit der Gedankengänge und eine durchgehende Ar-
+gumentationslinie zu achten. Achten Sie auch darauf, dass Texte und ihr methodo-
+logischer Entstehungs- und Bedeutungshintergrund logisch in Beziehung gesetzt
+werden müssen, damit eine durchgehende Argumentationslinie gewährleistet ist.
+- Im Falle einer empirischen Forschung beschreiben Sie die Vorgehensweise
+für die Bearbeitung Ihrer Forschungsfrage: z.B. Einzelfallstudie, Querschnittde-
+sign, Selbst- bzw. Fremdevaluation, Aktionsforschung, quasi-experimentelles
+Design. Erklären Sie Ihr Herangehen bezüglich Stichprobe, quantitativem oder
+qualitativem Verfahren, Erhebungsmethode (Interviews, Beobachtungen, Grup-
+pendiskussionen, schriftliche Befragungen, nichtreaktive Erhebungsmethoden,
+etc.), die Datenlage, Erhebungsumfang und Auswertungsmethode (Inhaltsana-
+lyse, statistische Verfahren, hermeneutische Verfahren, Bild- und Videoanaly-
+sen, sequenzanalytische Verfahren etc.).
+- Bei nicht-empirischer Forschung sind die systematische Vorgangsweise und
+die Arbeitsschritte offen zu legen. Es gibt verschiedene Verfahren (z.B. seman-
+tische Sprachanalyse, hermeneutischer Zirkel, phänomenologische Reduktion,
+Verfahren des Vergleichs etc.). Erklären Sie, ob Sie z.B. hermeneutisch-textkri-
+tisch, phänomenologisch, transzendentalkritisch oder gesellschaftskritisch an
+Ihre Arbeit herangehen wollen. Skizzieren Sie ihre Vorgehensweise, indem Sie
+z.B. unterschiedliche literarische Deutungs- und Systemversuche gegenüber-
+stellen. Verdeutlichen Sie Ihre gezogenen Schlüsse.
+- Im Falle von experimenteller Forschung erklären Sie das Design der Testung
+(Kontext, Dauer, Zielpersonen) und Evaluierung. Beschreiben Sie die Parame-
+ter der Kontrolle und Vergleichsmessungen, damit die Ergebnisse in ein nach-
+vollziehbares Maß eingeordnet werden können. Außerdem sollten die (Mess-
+)Kriterien und ihre Wichtigkeit für die Beantwortung der Forschungsfrage klar-
+gestellt werden.
+
+Leitlinien für die Bachelorarbeit 6
+Pädagogische Hochschule Wien | Grenzackerstraße 18 | 1100 Wien | ÖSTERREICH | www.phwien.ac.at | Tel. +43 1 601 18-0 6/14
+Bezeichnung bzw. Dateiname: Erstellt: Geprüft: Freigegeben: Version:
+BA_Leitlinien_1.0.docx Greller/Grössing Grössing Greller 1.0 vom 2014-09-01
+c) Die Ergebnisse der Forschungsarbeit werden in einem eigenen Kapitel systema-
+tisch strukturiert und schriftlich bzw. auch in Form von Tabellen, Diagrammen, Gra-
+fiken, Abbildungen und/oder Interviewauswertungen und -ausschnitten dokumen-
+tiert und präzisiert. Die Ergebnisse müssen einen Bezug zu der/n gewählten Fra-
+gestellung/en bzw. Hypothese/n sowie zu den theoretischen Ausführungen haben.
+d) Auf der Basis der Forschungsergebnisse werden die anschließende Diskussion,
+Interpretation, Bewertung und kritische Reflexion durchgeführt oder auch wei-
+tere Fragestellungen bzw. Hypothesen formuliert sowie allfällige Schlussfolgerun-
+gen für die Praxis (in der Schule, in der Aus- und Weiterbildung) gezogen.
+Die herangezogenen Quellen werden in einem Literaturverzeichnis zusammengefasst
+(siehe Abschnitt 4.4.).
+Die wichtigsten Aspekte der Arbeit samt zentralen Ergebnissen werden in einer Kurz-
+fassung in Deutsch und Englisch („Abstract“) dargestellt und an den Anfang der Arbeit
+gestellt.
+3. Themenwahl und Betreuung der Bachelorarbeit
+3.1. Grundsätzliches
+Grundsätzlich hat jede Studierende und jeder Studierende im Bachelorstudium eine
+Bachelorarbeit zu verfassen.
+Bachelorarbeiten sind prinzipiell Einzelarbeiten. Wenn mehrere Studierende an einem
+größeren Forschungsprojekt beteiligt sind bzw. ein solches durchführen, so können
+die Bachelorarbeiten zwar in einem fachlichen Zusammenhang stehen, müssen je-
+doch getrennte Schwerpunkte aufweisen. Die Bearbeitung eines Themas kann auch
+zu zweit erfolgen. Dies bedarf jedoch einer gesonderten Genehmigung durch die In-
+stitutsleitung. Die einzelnen Kapitel müssen dann den jeweiligen Autor/innen genau
+zuordenbar sein.
+Die Termine zur Einreichung bzw. Abgabe werden vom betreuenden Institut festgelegt.
+3.2. Themenwahl
+Gemäß den im Mitteilungsblatt (§ 32 HG) publizierten Bestimmungen ist die Voraus-
+setzung für die Vereinbarung eines Themas die erfolgreiche Absolvierung der Stu-
+dieneingang- und Orientierungsphase. Studierende können Themenvorschläge für
+Bachelorarbeiten bei möglichen Betreuerinnen oder Betreuern einbringen. Ebenso
+können Lehrende Themen für Bachelorarbeiten vergeben. Der Titel bzw. das Arbeits-
+thema der Bachelorarbeit muss jedoch einen Fachbezug und das Erkenntnisinteresse
+erkennen lassen.
+Gemäß der im Mitteilungsblatt der PH Wien veröffentlichten Prüfungsordnung sind fol-
+gende Bestimmungen zu beachten.
+A) Im Bereich Allgemeinbildung (VS-, SO- und HS/NMS-Ausbildung) sind zwei Vari-
+anten möglich:
+
+Leitlinien für die Bachelorarbeit 7
+Pädagogische Hochschule Wien | Grenzackerstraße 18 | 1100 Wien | ÖSTERREICH | www.phwien.ac.at | Tel. +43 1 601 18-0 7/14
+Bezeichnung bzw. Dateiname: Erstellt: Geprüft: Freigegeben: Version:
+BA_Leitlinien_1.0.docx Greller/Grössing Grössing Greller 1.0 vom 2014-09-01
+(1) Es wird ein Thema aus einem der Studienfachbereiche Humanwissenschaf-
+ten, Fachwissenschaften, (Fach-)Didaktiken, Schulpraktische Studien und
+Ergänzende Studien gewählt. Die Betreuung erfolgt durch eine oder einen
+Themensteller.
+(2) Man wählt ein Thema, das sich aus zwei der oben genannten Studienfachbe-
+reichen ergibt. Auch dann betreuen beide Themenstellerinnen bzw. Themen-
+steller die Bachelorarbeit in gleichem Ausmaß.
+Die Studierenden haben das Thema der Bachelorarbeit mit einer oder einem
+Lehrenden zu vereinbaren und auf einem entsprechenden Formular in der Stu-
+dien- und Prüfungsabteilung einzureichen.
+B) Im Bereich Berufsbildung müssen Bachelorarbeiten studienfachbereichsübergrei-
+fend verfasst werden.
+3.3. Betreuung
+Das Thema der Bachelorarbeit ist mit einer Lehrenden bzw. einem Lehrenden (Betreu-
+erin/Betreuer) der PH Wien mit fachlicher und wissenschaftlicher Qualifikation (Master-
+Niveau oder höher) zu vereinbaren.
+Über die Annahme des Arbeitstitels und des Konzepts der Bachelorarbeit entscheidet
+der/die Betreuer/in. Die Themenvereinbarung ist von der zuständigen Institutsleitung
+zu genehmigen. Diese bestellt den Betreuer/die Betreuerin und eine zweite fachlich
+qualifizierte Lehrkraft (Zweitleser/in) zu Mitgliedern der Prüfungskommission. Die Be-
+treuung umfasst
+sowohl die Unterstützung des/der Studierenden bei der Erstellung der Einreichung der
+Bachelorarbeit als auch bei deren Ausarbeitung.
+Ein einmaliger Themenwechsel ist zulässig, führt jedoch nicht zu einer Erhöhung der
+zulässigen Anzahl an Prüfungswiederholungen und bedarf einer gesonderten Geneh-
+migung durch das zuständige Institut.
+Nach der Begutachtung der schriftlichen Arbeit erstellt jedes Mitglied der Prüfungs-
+kommission ein schriftliches Gutachten über die Bachelorarbeit und bringt einen Be-
+urteilungsvorschlag ein. Die beiden Mitglieder der Prüfungskommission entscheiden
+auf Grundlage dieser Gutachten einstimmig über die Beurteilung der Bachelorarbeit
+nach der fünfstufigen Notenskala. Die Beurteilung der Bachelorarbeit hat innerhalb von
+acht Arbeitswochen zu erfolgen.
+Kommt keine Einigung zustande, entscheidet eine erweiterte Prüfungskommission, die
+aus den beiden Beurteilern /Beurteilerinnen und einem/einer von der zuständigen In-
+stitutsleitung bestellten Vorsitzenden zusammengesetzt ist. Die erweiterte Prüfungs-
+kommission hat mit Stimmenmehrheit innerhalb von zwei weiteren Arbeitswochen zu
+entscheiden – Stimmenthaltung ist unzulässig.
+Die Bachelorarbeit kann vier Mal zur Approbation vorgelegt werden. Die überarbeitete
+Fassung kann frühestens zwei Monate nach Bekanntgabe der negativen Gesamtbe-
+urteilung neuerlich eingereicht werden. Die vierte Beurteilung hat durch eine erweiterte
+Prüfungskommission zu erfolgen, die aus den beiden Beurteilern/Beurteilerinnen und
+
+Leitlinien für die Bachelorarbeit 8
+Pädagogische Hochschule Wien | Grenzackerstraße 18 | 1100 Wien | ÖSTERREICH | www.phwien.ac.at | Tel. +43 1 601 18-0 8/14
+Bezeichnung bzw. Dateiname: Erstellt: Geprüft: Freigegeben: Version:
+BA_Leitlinien_1.0.docx Greller/Grössing Grössing Greller 1.0 vom 2014-09-01
+einem/einer von der zuständigen Institutsleitung bestellten Vorsitzenden zusammen-
+gesetzt ist. Die erweiterte Prüfungskommission hat mit Stimmenmehrheit innerhalb
+von zwei weiteren Arbeitswochen zu entscheiden – Stimmenthaltung ist unzulässig.
+4. Formale Gestaltung von Bachelorarbeiten
+4.1. Typographie und Layout
+Die Arbeit wird einseitig mit einem entsprechenden Textverarbeitungssystem auf ei-
+nem PC unter Beachtung der folgenden Regeln verfasst:
+♦ Papierformal: A4, weiß
+♦ Schriftgröße: Schriftgröße 12 pt. Times New Roman oder 11 pt. Arial
+♦ Zeilenabstand: 1,5-zeilig
+♦ Ränder: links, rechts und oben je 3 cm; unten 2 cm
+♦ Seitennummerierung: Außer auf dem Deckblatt muss auf allen Seiten eine Seiten-
+zahl angegeben sein.
+♦ Die Arbeit wird fest gebunden: schwarzer Einband, Name der Verfasserin/des Ver-
+fassers auf dem Rücken.
+♦ Abgabe Bachelorarbeit: Die Studierenden geben zwei gedruckte Exemplare ein-
+schließlich zweier Datenträger (2 CDs oder DVDs) in der Studienabteilung
+ab. In einem Exemplar der Bachelorarbeit hat die CD/DVD auf der letzten Seite
+der Bachelorarbeit in einer Datenträgerhülle befestigt zu sein. Das zweite
+Exemplar der Bachelorarbeit wird getrennt in Druck sowie auf CD/DVD in einer
+Hartplastikhülle abgegeben. Die digitale Version der Arbeit muss in PDF/A kom-
+patiblem Format erfolgen.
+Auf dem gebundenen Buchrücken muss Vor- und Zuname aufgedruckt sein.
+Die Beschriftung der CD/DVD hat wie folgt zu erfolgen, direkt auf der Disk:
+Vor- und Zuname, Matrikelnummer, Studienjahr.
+♦ Positiv beurteilte Bachelorarbeiten sind vor der Verleihung des akademischen Gra-
+des der Bibliothek der Pädagogischen Hochschule, an welcher der akademische
+Grad verliehen wird, zur Verfügung zu stellen und von dieser im Sinne des §49
+Hochschulgesetz 2005 zu veröffentlichen.
+♦ Dazugehörige Werkstücke oder Materialien müssen bei den gewählten Themen-
+steller/inne/n abgegeben werden.
+4.2. Umfang
+Als Richtwert für den Umfang einer Bachelorarbeit gelten 9.000 bis 15.000 Wörter
+Originaltext. Unter Originaltext werden der von der Verfasserin/vom Verfasser selb-
+ständig verfasste Text, selbst hergestellte Tabellen und Grafiken verstanden. Zum
+Text zählen hingegen nicht: Verzeichnisse, eingefügte Abbildungen, Tabellen, Texte
+(z.B. Lehrpläne, Erlässe, Kopien aus Schulbüchern, Tabellen der Statistik Austria)
+und dgl., die nicht selbst erstellt, sondern aus anderen Quellen übernommen wurden.
+
+Leitlinien für die Bachelorarbeit 9
+Pädagogische Hochschule Wien | Grenzackerstraße 18 | 1100 Wien | ÖSTERREICH | www.phwien.ac.at | Tel. +43 1 601 18-0 9/14
+Bezeichnung bzw. Dateiname: Erstellt: Geprüft: Freigegeben: Version:
+BA_Leitlinien_1.0.docx Greller/Grössing Grössing Greller 1.0 vom 2014-09-01
+Der oben angeführte Richtwert kann nach Absprache mit dem/r Betreuer/in auch un-
+terschritten werden, wenn ein entsprechend anerkanntes Äquivalent (z. B. Lehrvideo,
+Computerprogramm) eigenständig entwickelt wird. Dieses muss bei dem/r gewählten
+Themensteller/in eingereicht werden. Der/ die Themensteller/in entscheidet über die
+Äquivalenz.
+4.3. Abstract
+Zu jeder Bachelorarbeit ist ein Abstract sowohl in deutscher als auch in englischer
+Sprache zu verfassen (Umfang jeweils etwa 100 bis 150 Wörter). Der Abstract findet
+Aufnahme im „Verzeichnis der Bachelorarbeiten der Pädagogischen Hochschule
+Wien“, das regelmäßig publiziert wird.
+4.4. Quellennachweis
+4.4.1. Zur Bedeutung des richtigen Zitierens
+Im Sinne des Grundsatzes der wissenschaftlichen Redlichkeit müssen alle in einer
+Bachelorarbeit verwendeten Werke anderer Autorinnen oder Autoren für alle zugäng-
+lich und nachvollziehbar gemacht werden. Das heißt, jeder Gedanke, jede Argumen-
+tationskette, jede Illustration, jede Tabelle, jeder Text usw., die aus Büchern, Zeitschrif-
+ten oder sonstigen Materialien übernommen werden, müssen durch Quellenangaben
+belegt werden. Werden fremde Inhalte ohne Angabe der Autorinnen oder Autoren wie-
+dergegeben, so handelt es sich um Plagiate.
+4.4.2. Quellen
+Neben Büchern und Fachzeitschriften gibt es auch noch eine Vielzahl weiterer Quel-
+len. In einigen geisteswissenschaftlichen Fächern (z.B. Geschichte, Germanistik, The-
+ologie) wird zusätzlich zwischen Primärquellen und Sekundärquellen unterschieden.
+In den Sozial- und Naturwissenschaften ist eine solche Unterscheidung nicht üblich.
+(Primär-)Quellen können sein ... Sekundärquellen
+• Fachbücher
+• Ergebnisse von Umfragen
+• Protokolle
+• Zeitungsberichte
+• Gesetze
+• Vorträge
+• Schul- und Kinderbücher
+• Ideengeschichtliche Werke (z.B. Bibel ...)
+• Originalwerke von Schriftstellern
+(wissenschaftliche) Literatur zu einem
+Thema, die Primärquellen sichtet, kri-
+tisch analysiert und interpretiert
+Was nun Primär- und was Sekundärquelle ist, wird vor allem durch den Forschungs-
+zusammenhang bestimmt:
+• Will man z.B. eine Arbeit über Goethe schreiben, sind alle Schriften Goethes
+
+Leitlinien für die Bachelorarbeit 10
+Pädagogische Hochschule Wien | Grenzackerstraße 18 | 1100 Wien | ÖSTERREICH | www.phwien.ac.at | Tel. +43 1 601 18-0 10/14
+Bezeichnung bzw. Dateiname: Erstellt: Geprüft: Freigegeben: Version:
+BA_Leitlinien_1.0.docx Greller/Grössing Grössing Greller 1.0 vom 2014-09-01
+Primärquellen und alles, was über ihn und sein Werk geschrieben wurde, Se-
+kundärquelle.
+• Will man nun aber eine spezielle Interpretation von Goethes Schriften in einer
+schriftlichen Abhandlung bewerten, sind nicht nur Goethes Schriften, sondern
+auch die Schriften der betreffenden Interpretinnen oder der betreffenden Inter-
+preten Primärquelle.
+Aus diesem Grund kann die obige Tabelle zur Unterscheidung zwischen Primär- und
+Sekundärquellen nur eine grobe sein.
+4.4.3. Zitate
+Für das richtige Zitieren sind folgende Links hilfreich:
+http://www.youtube.com/watch?v=l1sy2-M-0iU
+http://www.uni-ak.ac.at/culture/culth_LV/Rein-EkwA/RichtigesZitieren.pdf
+4.4.4. Plagiate und Copyright
+Das Plagiieren (Abschreiben) fremden geistigen Eigentums ist ein Vergehen nicht nur
+in wissenschaftlicher Hinsicht sondern auch in zivilrechtlicher. Es kann ernste Konse-
+quenzen nach sich ziehen, wie die negative Beurteilung der Bachelorarbeit oder der
+nachträglichen Aberkennung der Qualifikation u.U. mit Verlust des Arbeitsplatzes.
+Auch zivilrechtliche Schritte können in Folge einer Missachtung der Copyright Gesetz-
+gebung gesetzt werden.
+Die Pädagogische Hochschule Wien verfügt über eine Plagiatsprüfungssoftware, mit
+der Arbeiten geprüft werden können. Bei Verdacht auf ein Plagiat werden von der Be-
+treuerin oder vom Betreuer entsprechende Schritte eingeleitet.
+Es ist daher unbedingt notwendig die üblichen Regeln des Zitierens (wie oben be-
+schrieben) einzuhalten. Die Verwendung von creative commons lizensierten Materia-
+lien (Bildern, Karten, etc.) kann unter den dafür vorgesehenen Bedingungen Copyright
+Probleme vermeiden.
+4.5. Rechtschreibung
+Für die Rechtschreibung ist die jeweils neueste Ausgabe des Österreichischen Wör-
+terbuches verbindlich. Dies gilt auch für die Schreibweise von Zahlen. Vor der Abgabe
+ist die Arbeit auf die Angemessenheit des Sprachstils bzw. die grammatikalische und
+orthographische Richtigkeit zu überprüfen. Ein entsprechender Passus ist der Ba-
+chelorarbeit beizufügen. Eine formal einwandfreie Arbeit ist die Voraussetzung für eine
+positive Beurteilung. Gemäß §5(4) der Prüfungsordnung der PH Wien schließen be-
+sonders schwerwiegende und/oder gehäufte Mängel im Bereich der Textproduktion
+bzw. der Orthographie eine positive Beurteilung aus.
+
+Leitlinien für die Bachelorarbeit 11
+Pädagogische Hochschule Wien | Grenzackerstraße 18 | 1100 Wien | ÖSTERREICH | www.phwien.ac.at | Tel. +43 1 601 18-0 11/14
+Bezeichnung bzw. Dateiname: Erstellt: Geprüft: Freigegeben: Version:
+BA_Leitlinien_1.0.docx Greller/Grössing Grössing Greller 1.0 vom 2014-09-01
+4.6. Abbildungen, Grafiken und Tabellen
+♦ Abbildungen (z.B. Fotos) werden fortlaufend nummeriert und erhalten beschrei-
+bende Kurztexte unter der Abbildung.
+Beispiel: Abbildung 4: Ausstattung einer Volksschule 1955
+♦ Grafiken und Tabellen werden ebenfalls fortlaufend nummeriert, erhalten den be-
+schreibenden Kurztext jedoch oberhalb der Graphik bzw. Tabelle.
+Beispiel: Tabelle 8: Kinder mit deutscher bzw. nicht-deutscher Erstsprache in aus-
+gewählten Schultypen (Schuljahr 2006/07)
+♦ Abbildungen, Tabellen oder Grafiken, die unverändert oder modifiziert aus Bü-
+chern, Zeitschriften oder anderen Quellen entnommen wurden, sind mit einer
+Quellenangabe zu versehen.
+Bei unveränderter Übernahme sieht das z.B. so aus:
+Quelle: Statistik Austria 2007, S. 27
+Bei Modifikation steht dann z.B. dort:
+Quelle: vgl. Statistik Austria 2007, S. 76
+Das gesamte Kurzzitat einer unverändert übernommenen Abbildung oder Grafik
+lautet daher korrekt:
+Abbildung 12: Hochschulabsolventinnen/Hochschulabsolventen in Österreich
+nach Alter und Geschlecht (Quelle: Statistik Austria 2007, S. 27)
+Im Literaturverzeichnis wird die Langform der Quelle wie bei einem Textzitat an-
+gegeben.
+♦ Formeln werden 0,5 bis 1 cm vom linken Schreibrand eingerückt und in die Inter-
+punktion einbezogen. Vor und nach Formeln wird jeweils eine halbe oder eine
+ganze Zeile frei gelassen.
+4.7. Deckblatt und eidesstattliche Erklärung
+Auf dem Deckblatt für die Bachelorarbeit sind folgende Informationen festzuhalten:
+Thema, Name der Studierenden bzw. des Studierenden, Lehramt, Themenstellerinnen
+bzw. Themensteller, Ort, Datum.
+Die gedruckte Form muss eine schriftliche eidesstattliche Erklärung der Studierenden
+oder des Studierenden enthalten, dass die Arbeit selbstständig verfasst wurde und
+keine anderen als die angegebenen Hilfsmittel verwendet wurden (Plagiatserklärung).
+Der Bachelorarbeit ist unmittelbar nach dem Deckblatt folgender Passus (Plagiatser-
+klärung) beizufügen, mit Datum zu versehen und eigenhändig zu unterschreiben.
+„Ich erkläre eidesstattlich, dass ich die eingereichte Bachelorarbeit selbst-
+ständig angefertigt und die mit ihr unmittelbar verbundenen Tätigkeiten
+selbst erbracht habe. Ich erkläre weiters, dass ich keine anderen als die
+angegebenen Hilfsmittel benutzt habe. Alle aus gedruckten, ungedruckten
+Werken oder dem Internet im Wortlaut oder im wesentlichen Inhalt über-
+nommenen Formulierungen und Konzepte sind gemäß den Regeln für wis-
+
+Leitlinien für die Bachelorarbeit 12
+Pädagogische Hochschule Wien | Grenzackerstraße 18 | 1100 Wien | ÖSTERREICH | www.phwien.ac.at | Tel. +43 1 601 18-0 12/14
+Bezeichnung bzw. Dateiname: Erstellt: Geprüft: Freigegeben: Version:
+BA_Leitlinien_1.0.docx Greller/Grössing Grössing Greller 1.0 vom 2014-09-01
+senschaftliche Arbeiten zitiert und durch genaue Quellenangaben gekenn-
+zeichnet. Die eingereichte Bachelorarbeit ist noch keiner anderen Prüfungs-
+behörde vorgelegt worden. Ich bin mir bewusst, dass eine falsche Erklärung
+rechtliche Folgen haben wird.“
+5. Beurteilungskriterien für Bachelorarbeiten
+§5(4) aus der Prüfungsordnung der PH Wien: Kriterien für die Beurteilung der Bachelo-
+rarbeit
+(1) Eigenständiges Arbeiten und Abfassung nach wissenschaftlichen Kriterien
+• Kritischer Umgang mit Literaturquellen
+• Themenadäquate und den Kriterien einer wissenschaftlichen Arbeit genü-
+gende Gliederung der Bachelorarbeit
+• Begriffsklärung durch präzise Definition
+• Stringente Argumentationsketten
+• Wissenschaftliche Standards bei der Erhebung, Auswertung und Interpreta-
+tion von Daten
+(2) Differenzierte Auseinandersetzung mit dem Thema
+• Entwicklung eines Problembewusstseins für die Thematik
+• Entwicklung von passenden Fragestellungen
+• Konsequente Verfolgung der Fragestellungen durch die gesamte Arbeit
+• Entwicklung eines eigenen Standpunkts
+(3) Reflektiertes Einbeziehen einschlägiger Fachliteratur
+• Differenzierte Auseinandersetzung mit der einschlägigen Fachliteratur
+• Darstellung von kontrastierenden theoretischen Modellen und Gedankenge-
+bäuden
+• Verständnis des internationalen wissenschaftlichen Diskurses im Themenbe-
+reich
+• Einbeziehung fremdsprachiger Fachliteratur
+(4) Aktuelle Bezugnahme auf relevante Forschungsergebnisse
+• Adäquate Einbeziehung des aktuellen Wissensstandes des betreffenden
+Fachbereichs bzw. der betreffenden zwei Fachbereiche
+• Verortung der Thematik im Spektrum der gegenwärtigen Bildungs- bzw. Bil-
+dungsforschungsdiskussion
+(5) Systematische Verknüpfung von Theorie und Praxisreflexion
+• Logische Schlüssigkeit des theoretischen Teils der Bachelorarbeit
+• Deutliche Sichtbarmachung des eigenständigen Forschungsteils
+• Klare Formulierung von Fragestellungen bzw. Hypothesen
+• Anwendung adäquater Forschungsmethoden
+• Offenlegung der Auswahl der Forschungsmethoden
+• Präzise Auswertung der erhobenen Daten und korrekte Darstellung der Er-
+gebnisse
+
+Leitlinien für die Bachelorarbeit 13
+Pädagogische Hochschule Wien | Grenzackerstraße 18 | 1100 Wien | ÖSTERREICH | www.phwien.ac.at | Tel. +43 1 601 18-0 13/14
+Bezeichnung bzw. Dateiname: Erstellt: Geprüft: Freigegeben: Version:
+BA_Leitlinien_1.0.docx Greller/Grössing Grössing Greller 1.0 vom 2014-09-01
+• Fundierte Diskussion und Reflexion der Forschungsergebnisse unter Einbe-
+ziehung des theoretischen Teils der Arbeit und im Hinblick auf die eingangs
+formulierten Fragestellungen bzw. Hypothesen und im Hinblick auf das zu-
+künftige Berufsfeld
+(6) Sprachlich-argumentative Klarheit und Eigenständigkeit der Darstellung
+• Korrekte und präzise Anwendung der Fachsprache
+• Eigenständige Formulierungen
+(7) Formale Korrektheit
+• Einwandfreie formale Ausführung
+• Sprachliche und orthographische Richtigkeit
+• Korrekte Textproduktion
+• Durchgängige Einhaltung von Zitierregeln
+(8) Darstellung des Berufsfeldbezuges
+• Deutlicher Bezug zum pädagogischen Berufsfeld
+(9) Gendergerechte Formulierungen
+• Gemäß dem Rundschreiben 2002/22, GZ.15.510/17-VII/B/2/02 des Bun-
+desministeriums für Unterricht, Kunst und Kultur zur Sprachlichen Gleich-
+behandlung ist auf eine geschlechtergerechte Sprache zu achten. Dieses
+Dokument ist abrufbar unter: http://www.eduhi.at/dl/2002-22.pdf
+(30.08.2014).
+(10) Präsentation und Argumentation der Arbeit im Rahmen der Defensio
+In den Arbeiten sind Verstöße gegen die sachliche und sprachliche Richtigkeit so an-
+zuzeichnen, dass die Anmerkungen den einzelnen Begutachterinnen und/oder Begut-
+achtern zweifelsfrei zugeordnet werden können.
+Die Beurteilung der Bachelorarbeit erfolgt durch die Mitglieder der Prüfungskom-
+mission (Betreuer/in, Zweitleser/in) nach der fünfstufigen Notenskala.
+Das unkorrigierte Exemplar der Bachelorarbeit wird in der Bibliothek der Pädagogi-
+schen Hochschule Wien veröffentlicht.
+6. Termine für die Bachelorarbeit
+Gemäß § 12 Abs. 5 Hochschul-Curriculaverordnung, §3 Abs. 2b und § 4 Abs. 2 der
+Prüfungsordnung der Pädagogischen Hochschule Wien wurden folgende Fristen
+festgelegt:
+Die Genehmigung der Themenvereinbarung mit der Betreuerin oder dem Betreuer
+sowie einer Zweitleserin oder einem Zweitleser durch die Leitung des zuständigen In-
+stituts ist zumindest drei Monate vor der geplanten Abgabe der Arbeit einzuholen.
+
+Leitlinien für die Bachelorarbeit 14
+Pädagogische Hochschule Wien | Grenzackerstraße 18 | 1100 Wien | ÖSTERREICH | www.phwien.ac.at | Tel. +43 1 601 18-0 14/14
+Bezeichnung bzw. Dateiname: Erstellt: Geprüft: Freigegeben: Version:
+BA_Leitlinien_1.0.docx Greller/Grössing Grössing Greller 1.0 vom 2014-09-01
+Die Beurteilung der Bachelorarbeit durch die Prüfungskommission hat innerhalb von
+acht Arbeitswochen zu erfolgen. Im Falle der Beurteilung der Bachelorarbeit durch
+eine erweiterte Prüfungskommission verlängert sich diese Frist um weitere zwei Ar-
+beitswochen.
+Termin für die Abgabe der Bachelorarbeit, wenn die Beurteilung bis vor den jewei-
+ligen Sommerferien erfolgen bzw. eine Teilnahme an der Abschlussfeier möglich sein
+soll:
+17. April, 12:00 Uhr,
+sofern dieser Tag an einen Samstag oder gesetzlichen Feiertag fällt, der darauf fol-
+gende Werktag. Eine spätere Abgabe ist jederzeit möglich, schließt allerdings eine
+Teilnahme an der Sponsion im Sommer desselben Jahres aus.

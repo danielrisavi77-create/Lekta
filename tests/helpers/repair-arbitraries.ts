@@ -52,6 +52,9 @@ export interface DocModel {
   letter: boolean;
   /** Dva uzastopna strukturno prazna odlomka iza prvog odlomka: meta empty-paragraph-fixera. */
   emptyPair: boolean;
+  table: string[][] | null;
+  cover: string | null;
+  bibliography: string[] | null;
 }
 
 // Tekst: slova (i hrvatska), razmaci, NBSP i znakovi koje XML mora escapeati.
@@ -102,6 +105,9 @@ export const docModelArb: fc.Arbitrary<DocModel> = fc.record({
   marginTwips: fc.constantFrom(1134, 1701, 2268),
   letter: fc.boolean(),
   emptyPair: fc.boolean(),
+  table: fc.option(fc.array(fc.tuple(textArb, textArb), { minLength: 1, maxLength: 3 }), { nil: null, freq: 2 }),
+  cover: fc.option(textArb, { nil: null, freq: 2 }),
+  bibliography: fc.option(fc.array(textArb, { minLength: 1, maxLength: 3 }), { nil: null, freq: 2 }),
 });
 
 function esc(s: string): string {
@@ -191,6 +197,14 @@ function buildParts(m: DocModel): { name: string; xml: string }[] {
     })
     .join('');
 
+  const paragraph = (t: string) => `<w:p><w:r><w:t xml:space="preserve">${esc(t)}</w:t></w:r></w:p>`;
+  const cover = m.cover ? paragraph('Naslov rada ' + m.cover) + '<w:p><w:r><w:br w:type="page"/></w:r></w:p>' : '';
+  const table = m.table ? '<w:tbl><w:tblPr/><w:tblGrid><w:gridCol w:w="2400"/><w:gridCol w:w="2400"/></w:tblGrid>' +
+    m.table.map(row => '<w:tr>' + row.map(cell => `<w:tc>${paragraph(cell)}</w:tc>`).join('') + '</w:tr>').join('') +
+    '</w:tbl>' : '';
+  const bibliography = m.bibliography ? paragraph('Literatura') +
+    m.bibliography.map((t, i) => paragraph(`Autor, A. (${2000 + i}). ${t}`)).join('') : '';
+
   const hasFootnotes = footnotes.length > 0;
   const parts = [
     {
@@ -224,7 +238,7 @@ function buildParts(m: DocModel): { name: string; xml: string }[] {
     },
     {
       name: 'word/document.xml',
-      xml: `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document ${W}><w:body>${body}${SECT(m)}</w:body></w:document>`,
+      xml: `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document ${W}><w:body>${cover}${body}${table}${bibliography}${SECT(m)}</w:body></w:document>`,
     },
     { name: 'word/styles.xml', xml: STYLES_XML },
   ];
@@ -258,6 +272,9 @@ export async function packageIssues(bytes: Uint8Array): Promise<string[]> {
 
 /** Klasa ulaza koju generator mora stvarno proizvoditi (CLAUDE.md: dokaz klase ulaza). */
 export interface ModelClasses {
+  table: boolean;
+  cover: boolean;
+  bibliography: boolean;
   field: boolean;
   emptyRun: boolean;
   multiSection: boolean;
@@ -288,6 +305,9 @@ export function classify(m: DocModel): ModelClasses {
     noBreakHyphen: pieces.includes('nbh'),
     lineOverride: m.paragraphs.some((p) => p.lineOverride !== null),
     emptyPair: m.emptyPair,
+    table: !!m.table,
+    cover: !!m.cover,
+    bibliography: !!m.bibliography,
   };
 }
 

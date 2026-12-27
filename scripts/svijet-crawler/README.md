@@ -79,7 +79,8 @@ Zapamcena stranica cuva samo poveznice koje je tadasnji rjecnik priznao. Kad se 
 
 Raspored (`src/raspored.rs`, `odmor.jsonl`): web procitan do kraja opet je na redu za 6 dana, a onaj koji robota odbije
 (403, 429, provjera posjetitelja) nakon 3, pa 6, 12 i 24 dana. Dok odmara ne dobiva nijedan zahtjev, a prijasnji nalazi
-ostaju. `--odmah` (u workflowu `odmah`) preskace odmor procitanih webova, nikad onih koji su odbili.
+ostaju. Web koji se ne javi zbog kvara mreze obilazi se jos jednom nakon pet minuta.
+`--odmah` (u workflowu `odmah`) preskace odmor procitanih webova, nikad onih koji su odbili.
 
 Poslije kruga:
 
@@ -87,6 +88,8 @@ Poslije kruga:
   otisak i presuda, nikad tekst; isti sadrzaj cita se jednom. Presuda `upute` trazi ljudsku potvrdu.
 - `inacice.mjs <izlaz>`: `inacice.jsonl` povezuje godisnje inacice istog dokumenta i kaze koja je najnovija. Nista ne
   brise, a kad nije sigurno pise `nejasno`.
+  `vazece.jsonl` je `upute.jsonl` bez izdanja za koja je sigurno da su starija; nejasna ostaju.
+- Na jednom racunalu radi jedan obilazak: drugi ceka da prvi zavrsi, jer bi si inace oteli procesor i webovi bi istjecali.
 - `rezerva.mjs <izlaz> <sjeme> <izlaz/rezerva.jsonl>`: za ustanove bez ijedne upute trazi adrese u javnom popisu Common
   Crawla. Uzima samo adrese; crawler ih iduci krug (iz `--stanje`) cita s pravog weba po istim pravilima. Adrese weba
   koji se brani od robota (`rucno`) ne dohvaca nitko osim covjeka.

@@ -1,0 +1,250 @@
+→ BU Santé Nantes
+Thèse : guide pour la présentation et la rédaction de la
+bibliographie
+Table des matières
+1- La bibliographie de la thèse ou du mémoire...............................................................................................2
+Droit d'auteur..............................................................................................................................................2
+Rédaction des références bibliographiques :..............................................................................................2
+2- Présentation et rédaction de la bibliographie : Norme de Vancouver.......................................................4
+1- Article de revue imprimé....................................................................................................................4
+2. Article de revue en ligne.....................................................................................................................4
+3. Article avec un DOI (digital object identifier).....................................................................................4
+4. Article de revue [Epub ahead of print ] ou [sous presse]...................................................................4
+5. Article issu d'un traité EMC (à partir d'EM Premium)........................................................................5
+6. Ouvrage..............................................................................................................................................5
+7. Chapitre d'ouvrage.............................................................................................................................5
+8. Thèse imprimée..................................................................................................................................5
+9. Thèse électronique.............................................................................................................................6
+10. Mémoire...........................................................................................................................................6
+11. Communication à une conférence...................................................................................................6
+12. Congrès : compte - rendu.................................................................................................................7
+13. Page internet....................................................................................................................................7
+14. Rapport.............................................................................................................................................7
+15. Texte juridique en ligne....................................................................................................................7
+3- Présentation de la thèse..............................................................................................................................8
+Pages de couverture et dos de la thèse......................................................................................................8
+Éléments intérieurs de la thèse..................................................................................................................8
+Recommandations de rédaction.................................................................................................................8
+Présentation matérielle..............................................................................................................................8
+Les liens utiles.............................................................................................................................................8
+FORMADOCT...............................................................................................................................................8
+bu-sante-formation@univ-nantes.fr
+
+1- La bibliographie de la thèse ou du mémoire
+Son rôle :
+ citer les travaux utilisés pour étayer un travail de recherche
+ donner l’état de la littérature sur un sujet pendant une période déterminée
+Les références bibliographiques doivent permettre, sans aucune ambiguïté,
+l'identification des documents.
+La norme ISO 690 d’août 2010 décrit tous les éléments qui constituent une référence
+bibliographique.
+Droit d'auteur
+Lors de la rédaction de votre travail universitaire, vous devez respecter le droit d'auteur.
+Quelques règles essentielles :
+Citez vos sources (nom de l'auteur, nom de l'ouvrage ou de la revue, date d'édition, titre de
+l'article, mention des pages)
+Les citations doivent être mise en évidence : italiques /guillemets
+Pour en savoir plus :
+Dossier plagiat de l'université de Nantes
+Droit d’auteur et plagiat / BU Nantes
+Droits d’auteur et diffusion / Université Paris Descartes
+Je publie, quels sont mes droits ?
+Rédaction des références bibliographiques :
+Le style de présentation de votre bibliographie peut varier selon les disciplines (Vancouver pour la
+santé,
+A.P. A. pour la psychologie...) et les documents dans lesquels vous rédigez votre bibliographie (article /
+thèse).
+Le style Vancouver : classement des références par ordre chronologique dans la bibliographie. Les
+références sont numérotées selon leur ordre d'apparition dans le corps du texte (chiffre arabe et
+entre parenthèses).
+Le style Harvard : classement alphabétique de la bibliographie. Les références sont appelées
+dans le texte par le nom du premier auteur et l'année de parution de l'article cité.
+Le style A.P.A.: classement alphabétique de la bibliographie. Les références sont appelées dans le
+texte par le nom du premier auteur et l'année de parution de l'article cité. Présentation utilisée en
+psychologie, orthophonie,...
+Vous pouvez utiliser un logiciel de gestion de références bibliographiques pour réaliser votre
+bibliographie : Endnote, Mendeley, Zotero sont les plus courants. L'emploi de ce logiciel n'exclut pas
+la vérification des références (il est préférable de modifier celles-ci dans votre base).
+bu-sante-formation@univ-nantes.fr
+
+Pour en savoir plus :
+ABES : Espace pour les doctorants – Thèses [Internet]. [cité 14 oct 2015]. Disponible
+sur: http://www.abes.fr/Theses/Espace-pour-les-doctorants
+Maisonneuve H, Lorette G, Maruani A, Huguier M. La rédaction médicale. 4e éd. Rueil-
+Malmaison : Doin, 2010. (Cet ouvrage est disponible à la BU Santé , à la cote W4 RED).
+Association française de normalisation, & Leresche Françoise. (2011). Normes de catalogage:
+Normes fondamentales. La Plaine Saint-Denis: AFNOR.
+Citing medicine : NLM Style Guide for Authors, Editors, and Publishers
+Université de Montréal : Citer selon le style Vancouver
+Les normes de A.P.A. / Université de Liège – Réseau des bibliothèques
+bu-sante-formation@univ-nantes.fr
+
+2- Présentation et rédaction de la bibliographie :
+Norme de Vancouver
+1- Article de revue imprimé
+Nom P, Nom P. Titre de l’article. Titre de la revue abrégée. Année ; volume (no du fascicule) : page
+début-page fin
+Murphy SA, Boden C. Benchmarking participation of Canadian university health sciences librarians in
+systematic reviews. J Med Libr Assoc. Avr 2015;103(2):73-8.
+ si plus de 6 auteurs, la mention « et al. » s’ajoute à la suite du 6è auteur
+ liste des titres des revues en abrégé sur https://www.ncbi.nlm.nih.gov/nlmcatalog/journals
+ privilégier le titre de l’article en français pour les travaux universitaires
+2. Article de revue en ligne
+Nom P, Nom P. Titre de l’article. Titre de la revue abrégée. [Internet]. jour mois année ;[cité jour
+mois année];Pagination. Disponible sur : http://
+Beck-Cormier S, Escande M, Souilhol C, Vandormael-Pournin S, Sourice S, Pilet P, et al. Notchless Is
+Required for Axial Skeleton Formation in Mice. PLOS ONE [Internet]. 29 mai 2014 [cité 28 août
+2019];9(5):e98507. Disponible sur:
+https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0098507
+• vérifier dans Préférences de Zotero / Citer / Style si « Option de citations » . est cochée.
+3. Article avec un DOI (digital object identifier)
+Nom P, Nom P. Titre de l’article. Titre de la revue abrégée. Année;volume (no du fascicule):page
+début-page fin.doi:no de doi
+Bartfeld S, Clevers H. Stem cell-derived organoids and their application for medical research and patient
+treatment. Journal of Molecular Medicine. juill 2017;95(7):729-38. https://doi.org/doi:10.1007/s00109-017-
+1531-7
+• le DOI se substitue à l’adresse URL
+4. Article de revue [Epub ahead of print ] ou [sous presse]
+Nom P, Nom P. Titre de l’article. Titre de la revue abrégée. [Internet]. Année; [cité jour mois année];
+[Publish Ahead of Print]. Disponible sur http://
+Cho Y, Chong D, Yang S, Kang B. Hydraulic Transcrestal Sinus Lift: Different Patterns of Elevation in Pig
+Sinuses. Implant Dentistry [Internet]. 30 mai 2017 [cité 2 juin 2017];Publish Ahead of Print. Disponible
+sur: h ttps://insights.ovid.com/crossref?an=00008505-900000000-99350
+• si article non publié, mentionner [ Publish Ahead of Print ]
+bu-sante-formation@univ-nantes.fr
+
+5. Article issu d'un traité EMC (à partir d'EM Premium)
+Nom P, Nom P. Titre de l’article. EMC - Nom du traité. [Internet]. Année[cité jour mois année];
+volume (no du fascicule).Disponible sur http://
+Zenati L, Raybaud H. Piercing et santé orale : entre phénomène de société et problème de santé
+publique. EMC - Médecine buccale [Internet]. 2012 [cité 28 août 2019];7(3):1-12 [Article 28-928-C-10].
+Disponible sur: https://www.em-premium.com/article/1098237/resultatrecherche/2
+• EMC n’est pas compatible avec Zotero• recommandations : Rajouter dans la notice Zotero : « EMC - nom du traité »• dans la zone Publication. compléter avec la tomaison et la pagination (informations disponibles en
+fin d’article)
+6. Ouvrage
+Nom P. Titre de l’ouvrage. No rééd. Ville : Nom de l’éditeur;année. Pagination (Titre de la
+collection ; numéro de la collection)
+Mouillet É. Les essentiels de la recherche bibliographique en santé: chercher, organiser, publier.
+Montrouge, France: Doin; 2016. 203 p.
+• La mention d'édition doit être signalée à partir de la 2e édition
+7. Chapitre d'ouvrage
+Nom, P. Nom, P. Titre du chapitre. In : Auteur(s) du livre (si différent(s)). Titre du livre. No de
+volume. No de l’édition. Ville : Editeur ; année de publication. page début-page fin
+Mazeau M, Lirondière S. L’ordinateur pour l’école. In: L’enfant dyspraxique et les apprentissages :
+coordonner les actions thérapeutiques et scolaires. Issy-les-Moulineaux: Elsevier Masson; 2010. p. 75-99.
+8. Thèse imprimée
+Nom, P. Titre [Thèse exercice] ou [Thèse d’état] .Université de soutenance. UFR ; année de
+publication. p.
+Candais C. Le retour à la nature avec la cueillette de plantes sauvages alimentaires: bienfaits ou
+dangers ? [Thèse d’exercice]. [Nantes, France]: Université de Nantes. Unité de Formation et de
+Recherche de Sciences Pharmaceutiques et Biologiques; 2019.136 p.
+Fhima D. Apport des nanotechnologies en endodontie [Thèse d’exercice]. [Paris, France]: Université Paris
+Diderot - Paris 7. UFR d’Odontologie; 2017.
+• vérifier si le type de document est correct, contrôler les auteurs dans Zotero• noter la ville de soutenance• insérer l’Université de soutenance et l’UFR
+bu-sante-formation@univ-nantes.fr
+
+9. Thèse électronique
+Nom, P. Titre [Thèse exercice] ou [Thèse d’état de doctorat] .[ Lieu de soutenance, France]:
+Université de soutenance. UFR ; année de publication. [cité jour mois année. Disponible sur :
+http//
+Jacquemont L. Lymphocytes T CD8+ mémoires et devenir du greffon en transplantation [Internet] [Thèse
+de doctorat]. [Nantes, France]: Université de Nantes; 2018 [cité 7 sept 2019]. Disponible sur:
+http://archive.bu.univ-nantes.fr/pollux/show.action?id=1b4580c4-a9ad-46f3-acfd-22dfc8c065be
+Nyom G. La recherche clinique sur les maladies rares en Europe: difficultés rencontrées et contraintes de
+mise en place dans les essais cliniques pédiatriques [Internet] [Thèse d’exercice]. [Aix-Marseille, France]:
+Aix-Marseille Université. Faculté de Pharmacie; 2019 [cité 7 sept 2019]. Disponible sur:
+http://www.sudoc.abes.fr//DB=2.1/SET=12/TTL=2/
+• corriger le type de document sur la fiche de Zotero
+• remplacer si besoin la mention [phd] par [Thèse de doctorat]
+• ajouter Thèse d’exercice ou Thèse de doctorat , dans le champ thèse, dans la fiche Zotero .
+• compléter avec la mention d’UFR
+• noter l’URL et la date d’importation sur Zotero
+10. Mémoire
+Nom, P. Titre [Mémoire de xxx]. [Ville, France]:Université de soutenance. UFR ; année. p.
+Sorin C. Grossesse des villes, grossesse des champs: le suivi de grossesse en milieu rural et en milieu
+urbain. [Mémoire de sage-femme]. [Nantes,France]: Université de Nantes. Unité de Formation et de
+Recherche de Médecine; 2014. 80 p.
+• préciser l'Université de soutenance et l'U.F.R.
+• noter la ville dans Lieu sur Zotero
+11. Communication à une conférence
+Nom, P. Nom, P. Titre de la communication. In : Noms des rédacteurs. Titre de la conférence.
+Ville : Editeur ; année de publication. page début-page fin
+Christensen S, Oppacher F. An analysis of Koza's computational effort statistic for genetic programming.
+Dans: Foster JA, Lutton E, Miller J, Ryan C, Tettamanzi AG, rédacteurs. Genetic programming. EuroGP
+2002: Proceedings of the 5th European Conference on Genetic Programming; 3 au 5 avr 2002; Kinsdale,
+Ireland. Berlin: Springer; 2002. p. 182-91.
+• pour une communication , créer un chapitre d’ouvrage
+bu-sante-formation@univ-nantes.fr
+
+12. Congrès : compte - rendu
+Nom, P. Nom, P. Titre du congrès. Ville : Editeur ; année de publication. pagination
+Lacau St Guily J, Reyt É, Fumat C, Société française d’oto-rhino-laryngologie et de chirurgie de la face et
+du cou. Actualités et innovations en cancérologie des voies aéro-digestives supérieures. Issy-les-
+Moulineaux, France: Elsevier Masson; 2015. xxi+324 p.
+13. Page internet
+Auteur(s) ou organisme. Titre de la page [Internet].Date[cité jour mois année]. Disponible sur :
+http://
+Haute Autorité de Santé. Pertes de connaissance brèves de l’adulte : prise en charge diagnostique et
+thérapeutique des syncopes [Internet]. 2008 [cité 7 oct 2015]. Disponible sur:
+http://www.has-sante.fr/portail/jcms/c_681605/pertes-de-connaissance-breves-de-ladulte-prise-en-
+chargediagnostique-et-therapeutique-des-syncopes
+• compléter dans Zotero la date de publication : peut être mise entre [] si identifiable sur le site
+• cette présentation peut être utilisée pour citer un rapport, disponible en PDF, et dont les
+mentions ne sont pas récupérées par Zotero
+14. Rapport
+Auteur(s), Organisme. Titre du rapport .Editeur ;Date édition. Nombre de pages. Collection. No du
+rapport
+Chassang M, Gautier A, FRANCE. Conseil économique, social et environnemental. Les maladies
+chroniques. Paris: Journaux officiels; 2019 juin p. 106. (Journal officiel de la République française, avis et
+rapports du Conseil économique, social et environnemental). Report No.: 41119-0014.
+• créer un rapport sur Zotero
+15. Texte juridique en ligne
+Auteur (France ou République française). Titre du texte [internet]. [cité jour mois année]. Disponible
+sur : http://
+République française. Décret n° 2010-1229 du 19 octobre 2010 relatif à la télémédecine [Internet].
+Legifrance du 19 octobre 2010 [cité 11 février 2016]. Disponible sur:
+https://www.legifrance.gouv.fr/eli/decret/2010/10/19/2010-1229/jo/texte
+• pour citer la référence consultée en ligne , enregistrer la comme page web
+• compléter dans Zotero dans la zone Auteur : France ou République française
+• noter l’URL
+bu-sante-formation@univ-nantes.fr
+
+3- Présentation de la thèse
+Avertissement : vous trouverez ci-dessous un résumé des pratiques à l'Université de Nantes. Consultez
+votre directeur de thèse et votre UFR pour tout complément d'information
+Pages de couverture et dos de la thèse
+- Page de couverture : identique à la page de titre
+- Page de dos (4ème de couverture) : auteur-titre, résumé, mots-clés Mesh (+ titre, résumé et mots-clés en
+anglais pour les thèses de doctorat), ...
+Éléments intérieurs de la thèse
+- Page de titre : mentions de l'Université/UFR, année, titre, prénom, nom de l'auteur, des membres du
+jury, du directeur de thèse, ...
+- Pages liminaires : dédicace, remerciements aux membres du jury, ...
+- Table des matières
+- Corps de la thèse
+- Bibliographie
+- Annexes : listes des abréviations, tableaux, articles, entretiens / questionnaires si nécessaires.
+Recommandations de rédaction
+- La pagination débute à la page de titre et continue jusqu'à la dernière (incluant les annexes)
+- Impression en recto ou recto-verso
+- Marges : 2 à 2,5 cm droite-gauche ; 2 cm haut-bas, texte justifié
+- Interligne : en général 1,5
+- Polices : sobres, type « Times New Roman » de taille 12 pour le corps et 13-15 pour les titres de chapitres
+- Feuilles de styles : à déterminer avec votre directeur de thèse
+- Chapitres et sous chapitres : les numéroter (possibilité d'automatiser la numérotation ainsi que l'édition
+de la table des matières)
+- Thèses rédigées partiellement en anglais : joindre titre, résumé et mots-clés dans les deux langues
+- Bibliographie : de préférence numérotée, peut être simplifiée grâce à l'utilisation d'un logiciel de gestion
+de références bibliographiques (Zotero, Mendeley, Endnote…)
+Présentation matérielle
+- Assemblage par thermocollage des pages et de la couverture (pas de spirales)
+- Couverture cartonnée (grammage : env. 160gr/m2), si possible d'un seul tenant (recto-dos-verso), teinte
+claire
+Les liens utiles
+Pour trouver des thèses électroniques sur Nantilus, utiliser la recherche avancée, cocher « En ligne »,
+sélectionner « Notes de thèse » et saisir votre recherche, par exemple : Thèse médecine nantes 2014
+FORMADOCT
+site de référence des doctorants de l'UBL qui souhaitent améliorer leur veille ou s'informer sur le dépôt de
+leur thèse : https://formadoct.doctorat-bretagneloire.fr/
+Des questions ? : bu-sante-contact@univ-nantes.fr
+bu-sante-formation@univ-nantes.fr

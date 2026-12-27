@@ -1,0 +1,630 @@
+Studienberatung GP
+FACHBEREICH GESUNDHEIT UND PFLEGE | KATHOLISCHE HOCHSCHULE MAINZ
+Leitfaden
+ZUR ERSTELLUNG EINER WISSENSCHAFTLICHEN ARBEIT
+AM FACHBEREICH GESUNDHEIT UND PFLEGE
+
+1
+Vorwort
+Dieser Leitfaden dient zum Nachlesen, wie eine wissenschaftliche Arbeit (Hausarbeit, Thesis)
+am Fachbereich Gesundheit und Pflege zu gestalten ist.
+Für Hausarbeiten gilt grundsätzlich, dass Sie den Arbeitsauftrag erfüllen. Inhaltlich können im
+Textteil also verschiedene Schwerpunkte gesetzt werden. Der Aufbau des Textteils dient zur
+Orientierung für Hausarbeiten und Thesis.
+Lesen Sie den Arbeitsauftrag zu Ihrem jeweiligen Modul, dieser gibt Schwerpunkte
+vor.
+Beispiel in BAGP 3 (Wissenschaftliches Arbeiten): der Schwerpunkt liegt in der Recherche und
+Bewertung der recherchierten Studien in Bezug auf die Forschungsfrage. Vernachlässigt wird
+der theoretische Teil, eine umfängliche Diskussion oder Implikation (Auswirkung auf Praxis
+und Forschung).
+Der Leitfaden ersetzt nicht die Lehrveranstaltungen zu BAGP 3 „Wissenschaftliches
+Arbeiten“. Erst wenn Sie diese Lehrveranstaltung absolviert haben, haben Sie die notwendi-
+gen Fähigkeiten erfahren.
+Der Leitfaden dient nach dem Bestehen zur Aktualisierung Ihres weiteren Vorgehens. Das
+betrifft am meisten die Zitation nach APA. Diese wird regelmäßig durch APA aktualisiert,
+was sich auf diesen Leitfaden auswirkt.
+
+Inhalt
+Formale Gestaltung einer wissenschaftlichen Arbeit................................................... 1
+Seitenzahlen ............................................................................................................ 2
+Gendern/ geschlechtergerechte Sprache ................................................................... 4
+Zitationsstil am Fachbereich GP ................................................................................ 5
+Zitation im Text: wörtlich, sinngemäß, sekundär .......................................................... 6
+Formaler Aufbau einer wissenschaftlichen Hausarbeit ............................................... 8
+Deckblatt ................................................................................................................. 9
+Muster Deckblatt ................................................................................................ 10
+Inhaltsverzeichnis .................................................................................................. 11
+Verzeichnis der Tabellen und Abbildungen, Abkürzungsverzeichnis ............................ 12
+Textteil ................................................................................................................... 13
+Einleitung ........................................................................................................... 14
+Hauptteil ............................................................................................................ 15
+Schlussteil ......................................................................................................... 15
+Literaturverzeichnis ................................................................................................ 16
+Anhang .................................................................................................................. 17
+Eidesstattliche Erklärung (Selbständigkeitserklärung) ............................................... 18
+Muster Selbständigkeitserklärung ........................................................................ 18
+Abgabe der Hausarbeit ........................................................................................... 19
+Kommunikation mit Betreuenden ............................................................................ 20
+
+1
+Formale Gestaltung einer wissenschaftlichen Arbeit
+Im Folgenden wird erläutert, wie die Form einer wissenschaftlichen Arbeit auszusehen hat.
+Das oberste Prinzip bei der Anfertigung einer wissenschaftlichen Arbeit ist Einheitlichkeit.
+Das bedeutet, dass sich für eine -aus mehreren möglichen- wissenschaftlich korrekte Vorge-
+hensweisen entschieden wird und diese konsequent auf eine Arbeit angewendet wird.
+Seitenlayout
+Die Seitenränder sollen im Dokument einheitlich gestaltet sein. Zu beachten ist, dass zur Kor-
+rektur der Hausarbeit genügend Seitenrand zur Verfügung steht.
+Beispiel: links: 2,5 cm oder 3 cm
+rechts: 4 cm oder 3 cm
+oben: 2,5 cm oder 2,5 cm
+unten: 2,5 cm oder 2,5 cm
+Die Abbildung soll verdeutlichen, wie das Textfeld durch die
+Seitenränder (in blau) verändert wird. Sie legen die Seitenränder in
+Ihrem Schreibprogramm fest. Bitte färben Sie die Seitenränder
+nicht ein.
+Schriftart
+Die Schriftarten unterscheiden sich in Serifen und serifenlose (= „Sans Serif“) Schriften. Für
+die Hausarbeiten sind serifenlose Schriften zu verwenden wie z. B. „Arial“, da sie gut lesbar
+sind.
+Beispiele für serifenlose Schriftarten in MS Office Word: Arial, Verdana, Trebuchet MS
+Weitere serifenlose Schriftarten können Sie im Internet recherchieren.
+Wählen Sie die Schriftgröße je nach Grundschrift 11 oder 12 Punkte.
+In diesem Skript wurde die Schriftart „Tahoma“ in der Schriftgröße „11“ verwendet.
+Absatz
+Der Absatz (Textkörper) ist mit einem 1,5-fachen Zeilenabstand einzustellen. Der Text ist links-
+bündig oder im Blocksatz auszurichten. Bei Verwendung des Blocksatzes ist die automatische
+Silbentrennung einzustellen.
+Abb. DIN-A4-Blatt mit Seitenrän-
+dern (blau dargestellt)
+
+2
+Seitenzahlen
+Die Hausarbeit ist mit Seitenzahlen zu versehen, allerdings sind nicht alle Teile der Hausarbeit
+davon betroffen.
+Grundsätzlich gilt: Alles, was vor der Einleitung dargestellt wird, wird in römischen Ziffern
+gezählt. Mit der Einleitung erfolgt die Zählung mit arabischen Ziffern. Mit einem Anhang
+erfolgt eine neue Zählung ab I (römische Ziffern).
+In der nachstehenden Tabelle sind alle Teile einer Hausarbeit ausgewiesen, die Seitenzahlen
+erhalten.
+Teil der
+Hausarbeit
+Zählung Darstellung
+der Seiten-
+zahl
+Anwendung
+Deckblatt Römische Ziffern
+(Seite i oder I)
+Keine Seiten-
+zahl
+NUR THESIS:
+Abstract
+Römische Ziffern
+(Seite ii oder II)
+Keine Seiten-
+zahl
+Entsprechend sind die Ver-
+zeichnisse an die Seiten-
+zählung und Seitennum-
+merierung anzupassen.
+Inhaltsverzeichnis Römische Ziffern
+(Seite ii oder II)
+Keine Seiten-
+zahl
+Mehrere Verzeich-
+nisse:
+z.B. Inhaltsverzeichnis,
+Abbildungsverzeich-
+nis/
+Tabellenverzeichnis/
+Abkürzungsverzeichnis
+Römische Ziffern ii, iii, iv, v
+oder
+II, III, IV, V
+usw.
+Inhaltsverzeichnis – ii oder
+II
+Abbildungsverzeichnis – iii
+oder III
+Tabellenverzeichnis – iv
+oder IV
+Abkürzungsverzeichnis v
+oder V.
+Es kommen nicht zwangs-
+läufig alle Verzeichnisse in
+jeder Arbeit zur Anwen-
+dung.
+Einleitung, Hauptteil,
+Schlussteil, Literatur-
+verzeichnis
+Arabische Ziffern 1, 2, 3
+Anhang (auch meh-
+rere)
+Fortlaufende Num-
+merierung mit vo-
+rangestellten, römi-
+schen Ziffern und
+Seitennummerierung
+mit römischen Zif-
+fern, neu beginnend
+Anhang I – Vorgaben der
+Inhaltsanalyse nach May-
+ring……...…...I
+Anhang II –
+Codes………………II
+Anhang III – Tran-
+skript……….IV
+Eidesstattliche Erklä-
+rung
+Keine Nummerie-
+rung
+Keine Seiten-
+zahl
+Erläuterungen:
+
+3
+Das Deckblatt ist Teil der Hausarbeit und zählt als Seite I (= römisch eins). Tatsächlich steht
+auf der Seite allerdings keine Seitenzahl.
+Bei einem Verzeichnis, nämlich dem Inhaltsverzeichnis, steht am Ende der Seite ebenfalls
+keine Seitenzahl. Gedanklich zählt sie Seite II (= römisch zwei).
+Werden mehrere Verzeichnisse (z.B. bei einer Abschlussarbeit) angelegt, dann erhalten
+alle Verzeichnisse (auch das Inhaltsverzeichnis) eine Seitenzahl in römische Ziffern.
+Die Ausführungen der Arbeit von der Einleitung bis zum letzten (Schluss-)Wort und das
+Literaturverzeichnis werden mit arabischen Ziffern (1, 2, 3…) ausgewiesen.
+Anhänge werden mit römischen Ziffern (I, II, III) fortlaufend nummeriert. Die Nummerierung
+kann sowohl vor der Bezeichnung des Anhangs als auch nachrangig zur Bezeichnung erfolgen:
+z. B. I Anhang oder Anhang I. Der Anhang wird mit römischen Seitenzahlen (I, II, III…) in
+neuer Zählung ausgewiesen.
+Die Eidesstattliche Erklärung ist kein Bestandteil der Arbeit, sondern ein Dokument, das
+der Arbeit beigefügt wird. Daher erhält sie weder eine Nummerierung noch eine Seitenzahl.
+Ebenso wird die Eidesstattliche Erklärung nicht im Inhaltsverzeichnis aufgeführt.
+Römische Ziffern – Übersicht:
+
+4
+Gendern/ geschlechtergerechte Sprache
+Die Hausarbeit soll personenbezogen geschlechtergerecht verfasst werden, um so die gesell-
+schaftliche Realität abzubilden. Nun sind Texte, in denen alle Geschlechter genannt werden,
+wenig lesefreundlich. Es gibt aber dennoch die Möglichkeit geschlechtergerecht zu schreiben.
+Geschlechtergerechtigkeit lässt sich zunächst dadurch erreichen, dass der beschriebene For-
+schungsgegenstand in den Mittelpunkt rückt (= Vermeiden von Geschlechtern)
+Statt:
+Die Autor*innen zeigen in ihren Ergebnissen, dass „professionelles […] Handeln […] nicht nur auf Evi-
+denzstudien angewiesen“ (Haid, A. & Steiner, J., 2022, 6) sind, sondern dass zum professionellen Han-
+deln ebenso eine interne und soziale Evidenz gehört.
+Gegenstand im Mittelpunkt:
+Professionelles Handeln setzt sich aus der externen, der internen und der sozialen Evidenz
+zusammen. Unter Externer Evidenz ist hierbei die aktuelle Forschungslage (Studien) zu ver-
+stehen (vgl. Haid, A. & Steiner, J., 2022, 7)
+Der Fachbereich Gesundheit und Pflege empfiehlt folgenden gendergerechten Sprachge-
+brauch beim Schreiben von wissenschaftlichen Arbeiten:
+• Verwendung der Partizip-Form
+o z. B: wissenschaftliche Mitarbeitende
+o oder auch „herausgegeben von“ statt „Herausgeber“, „geschrieben von“ statt „Au-
+tor
+• Verwendung geschlechtsneutraler Oberbegriffe
+o Beschäftigte, Team, Anwesende, Studierende, Fachkräfte, Lehrkräfte, Medizini-
+sches Personal, Eltern, Geschwister, Leitung, Pflegekraft
+• Verwendung des Sternchens
+o z. B. Bewohner*innen
+• Bevorzugung von Nominativ- statt Dativformen
+o (s. Bsp. Bewohner*innen unten)
+• Bevorzugung der Pluralform zur Vermeidung von langen Ausdrücken
+o z. B. „Sichtweise der Bewohner*innen“ statt „Sichtweise des*der Bewohner*in“
+Das Hinzufügen eines Gendersternchens funktioniert bei Personenbezeichnungen am besten
+im Plural. Die dazugehörigen Artikel und Pronomen erhalten dann keine Gendersternchen. Der
+Lesefluss und die Verständlichkeit bleiben dadurch erhalten. Das nur an wenigen Stellen er-
+scheinende Sternchen kann mühelos mitgelesen werden.
+("Genderleicht“).
+
+5
+Beispiel
+•
+„die Bewohner*innen“ im Nominativ benutzen und dadurch Formen wie „den
+Bewohnern*innen“ vermeiden
+Der Journalismus z.B. bemüht sich um aktive Formulierungen.
+Beispiel:
+„Die Bewohnerinnen und Bewohner haben einen Fragebogen erhalten“. Soll es lieber ein
+Gendersternchen sein? Dann platzieren sie es zwischen den Wortstamm und die weibli-
+che Endung: Bewohner*innen. Dann kommt es auch im Dativ nicht zu der von Ihnen
+vorgeschlagenen Version: den Bewohnern*innen.
+Das Einfügen einer Fußnote mit einem Hinweis bei der ersten Verwendung einer bestimmten
+Geschlechtsform gilt als veraltet und ist daher bitte nicht mehr zu verwenden!
+Zitationsstil am Fachbereich GP
+Die Quellen werden nach festgelegten Regularien (= Zitationsstil) offengelegt. Um korrekt zu
+zitieren, gibt es unterschiedliche Zitationsstile. Der Fachbereich Gesundheit und Pflege
+hat sich für einen Zitationsstil entschieden:
+APA (American Psychological Association).
+Es wird in der Regel nach der neuesten APA-Richtlinie zitiert. Derzeit ist die 7. Auflage die
+aktuelle (Stand: Januar 2026).
+Im Internet finden sich zahlreiche Handreichungen. Ein Beispiel ist scribbr.
+Andere Zitationsstile sind bspw. Harvard, die Deutsche Zitierweise, Vancouver, Chicago,
+OSCOLA, MLA, IEEE, Turabian, AMA, ACS, NLM, AAA oder APSA. Wenn Sie einen anderen
+Zitationsstil verwenden wollen, ist es dringend ratsam, diesen vor dem Verfassen der
+Arbeit mit der oder den betreuenden Person(en) abzusprechen.
+Der Zitationsstil wirkt sich auf die formale Gestaltung der Zitate im Text und der Zitation im
+Literaturverzeichnis aus.
+
+6
+Zitation im Text: wörtlich, sinngemäß, sekundär
+Eine wissenschaftliche Arbeit stützt sich immer auf bereits gewonnene Erkenntnisse aus der
+Wissenschaft. Um die wissenschaftlichen Prinzipien Redlichkeit und Wahrheit zu erfüllen,
+müssen also die verwendeten Erkenntnisse von anderen mit Quellen nachvollziehbar belegt
+werden.
+Verwendete Erkenntnisse sind bspw. Behauptungen, Daten, Fakten oder Meinungen von
+anderen Personen.
+Zitation im Text
+Die Quellenangabe im Text kann als
+• wörtliches Zitat
+• sinngemäßes Zitat oder
+• Sekundärzitat erfolgen.
+Wörtliches Zitat
+Wörtliche Zitate sind wort-, buchstaben- und satzzeichengetreue Wiedergaben. Das bedeutet,
+dass auch Hervorhebungen oder Kursivsetzungen wie in der Originalfassung übernommen
+werden müssen.
+Wörtliche Zitate werden mit doppelten Anführungszeichen versehen. Danach folgt in
+Klammern die Quellenangabe. Die Zitation im Text ist der aktuellen Fassung der APA
+beschrieben.
+Die Verwendung eines wörtlichen Zitats erfolgt dann, wenn die originale Formulierung so
+prägnant ist oder der Mehrwert so hoch, dass die eigene Formulierung dies nicht darstellen
+oder wiedergeben kann. Gleichzeitig ist darauf zu achten, dass keine „Zitatencollage“ entsteht,
+indem sich wörtliche Zitate aneinanderreihen.
+Sinngemäßes Zitat (= Paraphrasieren)
+Sinngemäße Zitate enthalten keine Anführungszeichen.Die Quellenangabe erfolgt in der Regel
+mit der Nennung der Autor*in und Jahr. Genaueres zur Zitation im Text ist in der APA
+nachzulesen.
+Das sinngemäße Zitat ist die häufigste Form, die in einer Hausarbeit oder Thesis verwendet
+wird. Es werden Aussagen, Argumentationslinien, Passagen oder Gedanken anderer Werke
+(Studien, Herausgeberwerke, Monografien, Inhalte von Webseiten) in eigenen Worten
+formuliert (=paraphasiert).
+Sekundärzitate
+Wenn sich auf eine Quelle bezogen wird, die in einer anderen Quelle gefunden wird, ist das
+ein sogenanntes Sekundärzitat.
+Wenn die Primärliteratur nicht zitiert werden kann (bspw. Literatur ist vergriffen/ kann nicht
+besorgt werden), wird die zu zitierende Quelle indirekt gekennzeichnet. Das Zitationsvorgehen
+im Text steht in der neuen Fassung der APA.
+Im Literaturverzeichnis steht nur die Quelle, die tatsächlich gelesen wurde.
+
+7
+Sekundärzitate werden nur dann verwendet, wenn die Originalquelle nicht mehr
+oder nur schwer verfügbar ist. Die Verwendung eines Sekundärzitates sollte das
+letzte Mittel der Wahl sein.
+TIPP: Nutzen Sie den Zitationsbutton auf PubMed (Suchoberfläche für biomedizinsche
+Datenbanken), um sich die korrekte Zitation zu erleichtern.
+
+8
+Formaler Aufbau einer wissenschaftlichen Hausarbeit
+Es gibt nicht
+den allgemein gültigen formalen Aufbau einer wissenschaftlichen Hausarbeit. Je
+nach Themenschwerpunkt variiert die Gliederung einer wissenschaftlichen Arbeit: deutlich wird
+dies an den verschiedenen Arten einer Abschlussarbeit (= Thesis) hier am Fachbereich. Eine
+Literaturarbeit unterscheidet sich von einer empirischen Arbeit bzw. Konzeptarbeit.
+Daher soll im folgenden ein Grundgerüst für eine Gliederung einer wissenschaftlichen Arbeit
+dargestellt werden, die im Prinzip aus drei Teilen besteht.
+Vorspann
+Der Vorspann besteht aus dem Deckblatt, (bei der Masterthesis:) Abstract und Inhaltsverzeich-
+nis. Bei umfangreichen Arbeiten kann ein Abbildungs- und Tabellenverzeichnis notwendig wer-
+den. Ein Abkürzungsverzeichnis ist nur dann nötig, wenn spezielle und/ oder nicht gängige
+Abkürzungen verwendet werden. Die Notwendigkeit des Abbildungs- und Tabellenverzeichnis-
+ses sowie des Abkürzungsverzeichnisses kann in einem Gespräch mit den Betreuenden geklärt
+werden.
+Die Nummerierung des Vorspanns erfolgt mit römischen Ziffern (s. Seitenzahlen). Dabei wird
+das Titelblatt nicht nummeriert (aber gleichzeitig gezählt. Je nach Ausführung der Arbeit erhält
+das Inhaltsverzeichnis dementsprechend die „II“ („ii“) als Seitenzahl.
+Textteil oder Hauptteil
+Der Textteil stellt den Kern der wissenschaftlichen Arbeit dar, in dem die Bearbeitung des
+Themas in Worten erläutert wird. Weitere Ausführungen hierzu finden Sie unter „Textteil/
+Hauptteil“ sowie „Einleitung“.
+Nachspann
+Der Nachspann besteht aus dem Literaturverzeichnis, in dem die verarbeiteten Quellen alpha-
+betisch aufgelistet werden, dem Anhang und der Eidesstattlichen Erklärung. Weitere Ausfüh-
+rungen nehmen Sie entsprechend den Handouts.
+Vorspann (frontmatter)
+• Deckblatt
+• Abstract
+• Inhaltsverzeichnis
+• Abbildungs-und
+Tabellenverzeichnis
+• Abkürzungsverzeichnis
+Textteil (mainmatter)
+• Einleitung
+• Haupteil
+• Unterkapitel
+• Schlussteil
+• Unterkapitel
+Nachspann
+(backmatter)
+• Literaturverzeichnis
+• Anhang
+• Eidesstattliche
+Erklärung
+
+9
+Deckblatt
+Das Deckblatt muss folgende Angaben unbedingt enthalten
+• Name der Hochschule: Katholische Hochschule Mainz
+• Fachbereich Gesundheit und Pflege
+• Modulnummer und Titel des Moduls
+Beispiel: BAGP 3 Wissenschaftliches Arbeiten
+• Name der Betreuerin/ des Betreuers mit akademischem Titel:
+Beispiel: Prof.in Dr. S. Bensch
+Zu beachten ist, dass bei „Professorin“ die folgende Abkürzung verwendet wird: Prof.in
+• exakter, vollständiger Titel der Arbeit
+• Der eigene Vor- und Zuname
+• Studiengang: Bachelorstudiengang Gesundheit und Pflege
+• Semester: 3. Semester*
+• Matrikelnummer
+• E-Mailadresse
+• Abgabetermin
+* Wo finde ich das richtige Semester? Unter: Prüfungsamt: Prüfungstermine
+(Prüfungstermine: Katholische Hochschule Mainz (kh-mz.de))
+
+10
+Muster Deckblatt
+Katholische Hochschule Mainz
+Fachbereich Gesundheit und Pflege
+Modulnummer: Titel des Moduls
+Name der*des Betreuenden mit akademischem Titel
+Titel
+Ggf. Untertitel
+Vorname Name der*des Studierenden
+Studiengang
+Leistungssemester
+Matrikelnummer
+Studentische E-Mailadresse
+Abgabedatum
+
+11
+Inhaltsverzeichnis
+Das Inhaltsverzeichnis gibt den Aufbau der Arbeit wieder, wobei die Leser*innen eine erste
+Orientierung über den Argumentationsstrang („
+Roter Faden“) erhalten sollen.
+Anhand des Inhaltsverzeichnis entscheidet sich für Lesende, ob die wissenschaftliche Arbeit
+interessant und nützlich ist. Die Gliederung ist gleichermaßen die
+Werbung für die gesamte
+Arbeit.
+Ein Hauptkriterium der Gliederung ist die Übersichtlichkeit, daher sollte es deshalb nicht über-
+differenziert ausfallen. Eine sinnvolle Gliederungstiefe sollte vier Ebenen nicht überschreiten
+(hinter der letzten Stelle steht kein Punkt).
+Übereinstimmung
+Im Inhaltsverzeichnis werden alle Teile der Arbeit aufgeführt, die nach dem Inhaltsverzeichnis
+folgen. Die Kapitelüberschriften müssen mit denen im Text übereinstimmen und mit den kor-
+rekten Seitenzahlen versehen sein.
+Ob und welche Seitenzahlen im Inhaltsverzeichnis angegeben werden, wird im Handout „Sei-
+tenzahlen“ beschrieben.
+Logik
+Gleichgewichtige Kapitel müssen sich auch auf der gleichen Gliederungsebene wiederfinden.
+Vorbereitung zur Besprechung mit Betreuenden
+Anhand einer vorbereiteten Gliederung kann ein fruchtbares Gespräch mit Betreuenden ent-
+stehen: Es wird in keinem Fall eine Bewertung wie „gut“ zu erwarten sein. Es kann jedoch
+eine Stellungnahme gegeben werden, ob der Studierende sich auf dem „richtigen Weg“ be-
+findet oder eine Themenverfehlung droht.
+„Wer A sagt, muss auch B sagen“
+Wird ein Kapitel oder ein Unterkapitel weiter untergliedert, müssen mindestens zwei Un-
+terpunkte gebildet werden.
+Kapitelüberschriften
+Kapitelüberschriften sollten möglichst prägnant, ausdrucksvoll und kurz formuliert sein. Eine
+Formulierung im Nominalstil (Substantivierung) bietet sich dabei an. Nach der Überschrift er-
+folgt kein Punkt. Wird eine Überschrift als Frage formuliert, wird ein Fragezeichen ans Ende
+gesetzt. Die Kapitelüberschrift ist so zu wählen, dass der Inhalt des Kapitels widergespiegelt
+wird.
+Beispiel:
+Nominalstil: Formaler Aufbau einer wissenschaftlichen Arbeit
+Verbalstil: Wie wird ein Argument in einer wissenschaftlichen Arbeit aufgebaut?
+Nummerische Gliederung der Kapitel
+Die Kapitelüberschriften erhalten vorangestellte Kapitelnummern in arabischer Schreibweise
+(1, 2, 3 usw.). Ausnahme bildet die Einleitung: sie erhält keine Kapitelnummer!
+
+12
+Verzeichnis der Tabellen und Abbildungen, Abkürzungsverzeichnis
+Tabellen und Abbildungen
+Werden Tabellen und bzw. oder Abbildungen im Textteil verwendet (aus Literaturquellen oder
+selbst erstellte), dann werden alle Tabellen und Abbildungen in einem Verzeichnis aufgeführt.
+Jede Tabelle/ Abbildung wird mit einer Nummer (z. B. Tab. 1, Abb. 1) und einer Überschrift
+versehen. In dem jeweiligen Verzeichnis wird die Nummer, die zeichengetreue Überschrift der
+Tabelle/ Abbildung sowie die Seite, auf der sich die Tabelle/ Abbildung in der Arbeit befindet,
+angegeben.
+Abkürzungen
+Ein Abkürzungsverzeichnis ist dann erforderlich, wenn mehrdeutige oder eigene Abkürzungen
+verwendet werden. Mehrdeutig heißt, dass die Abkürzung je nach Kontext Unterschiedliches
+bedeutet. In einer Arbeit/ Thesis wird meist eine bestimmte Bedeutung einer mehrdeutigen
+Abkürzung verwendet.
+Beispiele für mehrdeutige Abkürzungen:
+Abkürzung Erläuterung
+PEP Produktionsentstehungsprozess
+Politisch exponierte Person
+Präventionsprogramm für Expansives Problemverhalten
+Prozess- und Embodimentfokussierte Psychologie
+HWS Halswirbelsäule
+Harnwegsinfekt
+PNF Propriozeptive neuromuskuläre Fazilitation
+Perkutane Nadelfasziotomie
+Allgemeinsprachliche Abkürzungen, die z.B. im Duden oder anderen üblichen Lexika zu finden
+sind, benötigen kein Abkürzungsverzeichnis.
+Beispiele für gängige Abkürzungen: z.B., bspw., usw., S., Bd., Hg., Hrsg. etc.
+Abkürzungen im Textteil
+Im Textteil wird der abzukürzende Begriff bei ersten Mal in der Verwendung komplett ausge-
+schrieben. In der daran anschließenden Klammer erfolgt die Abkürzung. Im weiteren Verlauf
+wird im Textteil weiterhin die Abkürzung allein verwendet.
+Allgemeinsprachliche Abkürzungen werden ohne Erläuterung verwendet
+Einsortierung und Seitennummerierung in der Gliederung der Arbeit/ Thesis
+Das Tabellen- bzw. Abbildungsverzeichnis und ebenso das Abkürzungsverzeichnis ist dem In-
+haltsverzeichnis unmittelbar nachgestellt.
+Alle diese Verzeichnisse werden dazu im Inhaltsverzeichnis aufgelistet.
+Die Verzeichnisse werden mit römischen Seitenzahlen nummeriert.
+
+13
+Textteil
+Der Textteil bildet die Mitte der wissenschaftlichen Arbeit (der Hausarbeit oder der Thesis),
+in der das Thema der Arbeit schriftlich behandelt wird.
+Bei der Formulierung des Textes soll eine geschlechtergerechte Sprache (Gendern) ange-
+wendet werden.
+Alle Bestandteile im Textteil benötigen Quellen, auf die sich mit einer Zitation berufen wird.
+Bestandteile des Textteils
+Einleitung
+Hauptteil
+Schlussteil
+
+14
+Einleitung
+Ziel und Inhalt
+Die Einleitung gibt einen Überblick über den Inhalt der gesamten Arbeit.
+Dies betrifft die Problemstellung, die Forschungsfrage(n) bzw. die Zielsetzungen, inhaltliche
+Abgrenzungen und den Aufbau der Arbeit.
+Sie erläutert die Problemstellung und deren Relevanz, skizziert den Gang der Argumentation
+und kann auf die Gründe für das eigene Interesse am Thema verweisen. Die Leitfragen oder
+Hypothesen für die Arbeit werden deutlich herausgearbeitet.
+Eingrenzungen in der Thematik werden hinsichtlich der Problemstellung dargestellt. Dabei
+wird das Thema auf die Forschungsfragen bezogen und darüberhinausgehende Probleme
+werden davon abgegrenzt.
+Ausführliche Erläuterungen zum wissenschaftlichen Kontext der Thematik, Aufzählungen von
+Definitionen oder die Darstellung von Tabellen bzw. Abbildungen sind keine Bestandteile ei-
+ner Einleitung. Definitionen gehören in den theoretischen Teil einer Arbeit.
+In der Einleitung kann der Aufbau der Arbeit dargestellt werden. Dafür können ein bis zwei
+Sätze pro Kapitel aufgewendet werden.
+Formale Gestaltung
+Bereits in der Einleitung werden Quellen angegeben. Die Einleitung erfolgt ohne vorange-
+stellte Kapitelnummer. Ab der Einleitung werden die Seiten mit arabischen Ziffern (1, 2, 3,
+usw.) nummeriert.
+Umfang der Einleitung in einer Hausarbeit bzw. Thesis
+Als Faustregel umfassen Einleitungen einer Seminar-Hausarbeit eine bis anderthalb Seiten,
+der Bachelorthesis zwei bis drei und der Masterthesis drei bis vier Seiten.
+
+15
+Hauptteil
+Im Hauptteil wird das Thema in Kapiteln der Arbeit behandelt. Die Kapitel sollen logisch
+aufeinander aufgebaut sein, so dass für den Leser ein „roter Faden“ erkennbar wird. Inhalte
+werden dabei vom Allgemeinen zum Speziellen hin verarbeitet. Dadurch ergeben sich
+Unterkapitel. Eine Überleitung von einem zum nächsten Kapitel ist sinnvoll, wenn der
+Zusammenhang zwischen den Kapiteln nicht leicht erkennbar ist.
+Im Wesentlichen besteht der Hauptteil aus den folgenden Bestandteilen:
+• Theoretischer Teil: Darstellung des aktuellen Forschungsstands mit notwendigen (=
+für das Verständnis der Leserschaft) Hintergrundinformationen z.B. Theorien, Modellen,
+(Begriffs-) Definitionen, Studienlage (mit empirischen Daten), ggf. einer strukturierten
+Literaturrecherche sowie (Hypo-) Thesen.
+• Methodischer Teil: Darstellung des Vorgehens je nach Art der Arbeit. Bei literaturge-
+stützten Arbeiten erfolgt eine ausführliche, strukturierte Literaturrecherche mit ggf. ei-
+nem Werturteil zur recherchierten Studienlage. Empirische Arbeiten stellen das For-
+schungsdesign inkl. Setting (Ort der Datenerhebung), Teilnehmende (mit Ein- und Aus-
+schlusskriterien sowie Anzahl), Erhebungsinstrumente (z.B. Fragebogen oder Interviews),
+Messinstrumente (angewandte Methode), Datenanalyse (Art der Datensammlung, Statis-
+tik)
+• Ergebnisse: Darstellung der Auswertung und Ergebnisse (bezogen auf die Messverfah-
+ren) inklusive Tabellen und Abbildungen
+• Diskussion: Interpretation der Ergebnisse in Bezug auf
+o die eingangs gestellte(n) Forschungsfrage(n)
+o der Verfahrensweise in der Arbeit mit Rückschlüssen
+Schlussteil
+Der Schlussteil vollendet die wissenschaftliche Arbeit durch eine Zusammenfassung der
+Kernaussagen, einem Resümee sowie der Bedeutung für die Praxis oder einem Ausblick.
+Im Schlussteil werden keine neuen Daten mehr verarbeitet (diese kommen zwingend in den
+Hauptteil!), sondern zukünftige Entwicklungen, weiterführende Fragen oder Forschungsanlie-
+gen formuliert. Ebenso kann die Arbeit durch einen Rückbezug zur Einleitung abgerundet
+werden.
+
+16
+Literaturverzeichnis
+Das Literaturverzeichnis stellt die Wiedergabe der angewendeten Zitate (Text, Bilder,
+Darstellungen, Tabellen) der eigenen wissenschaftlichen Arbeit dar. Quellen für das
+Verzeichnis können z.B. Bücher, Zeitschriften, Gesetze, Internetquellen, Interviews und
+Statistiken u.v.m. sein.
+Die Angaben im Verzeichnis werden alphabetisch von A bis Z gelistet, bezogen auf die
+Nachnamen der Autorenschaft.
+
+17
+Anhang
+In den Anhang werden ausführliche statistische Auswertungen, erläuternde Darstellungen wie
+Bilder oder Grafiken, Tabellen sowie weitere Unterlagen aufgeführt, die aufgrund ihrer Größe
+den Lesefluss stören oder die Ausführungen im Text zwar sinnhaft ergänzen, aber nicht für
+das Verständnis notwendig sind.
+Der Anhang erhält eine neue Seitennummerierung mit römischen Ziffern, beginnend bei „I“
+(bzw. „i“).
+Die einzelnen Anhänge sind im Inhaltsverzeichnis aufgeführt. Bei mehreren Anhängen werden
+diese zudem mit vorangestellten, römischen Ziffern durchnummeriert.Beispiel:
+I. Abstracts der ausgewählten Studien………………………………………………..….I
+II. Tabellarische Suchhistorie in verschiedenen Datenbanken………………............VI
+III. Zeitplan zur Erstellung einer Hausarbeit von der Recherche bis zur Abgabe….VIII
+
+18
+Eidesstattliche Erklärung (Selbständigkeitserklärung)
+Mit der Erklärung wird versichert, dass die Arbeit eigenständig verfasst und nur die aufge-
+führten Hilfsmittel benutzt wurden. Sie muss handschriftlich (z.B. Handschrift digitalisiert ein-
+fügen) mit eine Orts- und Datumsangabe unterzeichnet werden. Wenn Sie die Arbeit per E-
+Mail in digitaler Form abgeben, scannen Sie Ihre unterschriebene Erklärung ein und fügen
+Sie dem gesamten Dokument bei.
+Fehlt die Eidesstattliche Erklärung in der abgegebenen Prüfungsleistung, so wird die Prü-
+fungsleistung nicht angenommen und ist automatisch damit nicht bestanden. (Prüfungsord-
+nung BAGP und MAGP vom 22.12.2021 §16)
+Muster Selbständigkeitserklärung
+Die Muster der Selbständigkeitserklärung finden Sie auf der Homepage im Prüfungsamt unter
+dem Titel „Eidesstattliche Erklärung“: Downloads Prüfungen | Katholische Hochschule
+Mainz
+
+19
+Abgabe der Hausarbeit
+Die wissenschaftliche Arbeit ist geschrieben, gedruckt und muss nun „nur“ noch abgegeben
+werden. Aber wie, wann und bei wem? Hier gibt es Antworten auf die allerletzten Fragen im
+Prozess einer wissenschaftlichen Arbeit.
+Digitale Abgabe
+Schriftliche Arbeiten (Hausarbeiten, Portfolios, Berichte etc.) werden digital per Mail an die
+Dozierenden fristgerecht (= spätestens zum letztmöglichen bekanntgegebenen
+Abgabetermin) abgegeben. Bei mehreren Dozierenden werden diese in Absprache an eine*n
+bestimmten abgegeben. Erkundigen Sie sich ggf. bei Ihren Dozierenden.
+Für die Bachelor- und Masterthesis ist eine digitale Abgabe notwendig und erfolgt per Mail an
+die Betreuung.
+Abgabe in Papierform
+Die Abgabe von wissenschaftlichen Arbeiten (Seminararbeiten, Thesis) erfolgt ebenfalls in
+Papierform. Diese muss fristgerecht zum spätesten Abgabetermin (Prüfungstermine) im
+Prüfungsamt erfolgen. Die Abgabe kann persönlich oder postalisch erfolgen. Bei Letzterem
+gilt der Poststempel (= letzter Prüfungstermin).
+Heftung
+Die Seiten der wissenschaftlichen Arbeit in Papierform sollen zusammengefügt und nicht als
+lose Blätter abgegeben werden (keine Büroklammern!). Das Zusammenfügen kann durch
+eine Heftklammer (umgangssprachlich: Tacker) oder mit einem Heftstreifen erfolgen. Die Ab-
+gabe in Papierform sollte möglichst plastikfrei geschehen.
+
+20
+Kommunikation mit Betreuenden
+Wenn eine wissenschaftliche Arbeit zusätzlich an Betreuenden per Mail versendet werden, ist
+eine klare, eindeutige Kommunikation sehr hilfreich.
+Speichername der wissenschaftlichen Arbeit
+Die Dozierenden erhalten am Ende von Seminaren meist viele Seminararbeiten und wenn
+jede als „Hausarbeit.final.docx“ gekennzeichnet ist, ist es schwer diese auseinanderzuhalten.
+Daher erfolgt hier ein Tipp zur Speicherung des Dokuments: Datum-Modulnummer-
+Nachname. Genauso kann ein prägnanter Titel (aus der Hausarbeit) gewählt werden oder
+auch eine Kombination.
+Beispiele:
+• 2024-03-29_Modul 3_Ohlde
+• 2024-03-29_Modul 3_Diagnostik SPSS_Ohlde
+• 2024-03-29_Ohlde_Laxvox
+E-Mail-Kontakt
+Wenn eine Anfrage zur Hausarbeit per Mail gestellt wird, dann ist nützlich, von Anfang an
+professionell zu kommunizieren.
+Absender
+Daher sollte im Kontext der Hochschule immer die studentische E-Mailadresse verwendet
+werden, da jede*r als Studierende*r ein wichtiger Teil der Hochschule ist. (Später im Beruf
+würde man den Vorgesetzten ja auch von der Dienstadresse aus schreiben und nur im
+Ausnahmefall bspw. bei Krankheit von der privaten Adresse eine E-Mail versenden).
+Betreff
+Bei jeder E-Mail gibt es eine Betreffzeile, die kurz und prägnant auf den Inhalt hinweisen
+sollte. Geht es bspw. um die Hausarbeit in Modul 3 „wissenschaftliches Arbeiten“, dann ist
+nützlich, diese Information in der Betreffzeile zu geben.
+Beispiel: Frage zu Literaturangaben in der Hausarbeit zu Modul 3
+Mit einem Blick wissen die Dozierenden dann, was der Inhalt der Mail ist.
+Adressat
+Viele Dozierende sind nicht formell, was bspw. erworbene Titel (Professor*in, Doktor)
+betrifft. Gleichzeitig ist Höflichkeit immer noch unerlässlich. Dies äußert sich in der Anrede
+des Adressaten:Sehr geehrte Frau Xyz oderSehr geehrter Herr Abc.
+Es ist hilfreich, die Dozierenden selbst zu fragen, wie sie angesprochen werden möchten.
+Wenn man es nicht weiß, dann erfolgt die Anrede immer in der formellen Form mit Titeln
+oder Funktion:
+„
+Sehr geehrter Frau Prof.in Dr. Reißig“ oder „
+sehr geehrter Prof. Dr. Struck“
+Text
+Jede E-Mail beginnt mit einer Anrede (s. Adressat) und endet mit einer Grußformel.
+
+21
+Beispiel einer Grußformel: mit freundlichen Grüßen, viele Grüße, herzliche Grüße
+Es ist in der professionellen Kommunikation unhöflich, Abkürzungen wie „MfG“ oder „LG“ in
+der Grußformel zu verwenden.
+Das Anliegen oder die Frage sollte klar, prägnant und kurz erläutert oder benannt werden.

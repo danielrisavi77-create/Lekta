@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "audited": 3556,
-  "unreadable": 4153,
+  "unreadable": 5763,
   "findings": [
     {
       "profileId": "adu-snimanje-diplomski",
@@ -499,6 +499,17 @@
       ]
     },
     {
+      "profileId": "at-kirchliche-padagogische-hochschule-wien-zentrum-fur-weiterbildung-masterarbeit",
+      "ruleId": "at-kirchliche-padagogische-hochschule-wien-zentrum-fur-weiterbildung-masterarbeit--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "at-01-kph-zfwb-handbuch-masterarbeit-2026-10",
+      "snapshot": "data/sources/svijet-at/at-01-kph-zfwb-handbuch-masterarbeit-2026-10.txt",
+      "quote": "1 1⁄2 Zeilenabstand für den Fließtext",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
       "profileId": "at-universitat-wien-sve-forschungsgruppe-strategisches-management",
       "ruleId": "at-universitat-wien-sve-forschungsgruppe-strategisches-management--line-spacing",
       "checkId": "line-spacing",
@@ -507,6 +518,28 @@
       "quote": "Bitte verwenden Sie Times New Roman, 11 Punkt, doppelter Zeilenabstand.",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2)"
+      ]
+    },
+    {
+      "profileId": "at-anton-bruckner-privatuniversitat-sve-zavrsni",
+      "ruleId": "at-anton-bruckner-privatuniversitat-sve-zavrsni--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "at-leitfaden-deutsch-ba",
+      "snapshot": "data/sources/svijet-at/at-leitfaden-deutsch-ba.txt",
+      "quote": "Standardschrift; 1 1⁄2 Zeilenabstand; Schriftgrad 12 pt",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "at-anton-bruckner-privatuniversitat-sve-diplomski",
+      "ruleId": "at-anton-bruckner-privatuniversitat-sve-diplomski--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "at-leitfaden-deutsch-ma",
+      "snapshot": "data/sources/svijet-at/at-leitfaden-deutsch-ma.txt",
+      "quote": "Standardschrift; 1 1⁄2 Zeilenabstand; Schriftgrad 12 pt",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
       ]
     },
     {
@@ -554,6 +587,28 @@
       ]
     },
     {
+      "profileId": "de-friedrich-alexander-universitat-erlangen-nurnberg-phil-institut-fur-alte-sprachen-lehrstuhl-fur-klassische-philologie-latein",
+      "ruleId": "de-friedrich-alexander-universitat-erlangen-nurnberg-phil-institut-fur-alte-sprachen-lehrstuhl-fur-klassische-philologie-latein--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "de-schriftliche-hausarbeit",
+      "snapshot": "data/sources/svijet-de/de-schriftliche-hausarbeit.txt",
+      "quote": "Abstand im Text 1 1⁄2 zeilig",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "de-julius-maximilians-universitat-wurzburg-wiwi-professur-fur-wirtschaftsjournalismus-und-wirtschaftskommunikation",
+      "ruleId": "de-julius-maximilians-universitat-wurzburg-wiwi-professur-fur-wirtschaftsjournalismus-und-wirtschaftskommunikation--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "de-hinweise-fuer-die-anfertigung-von-seminararbeiten-und-thesen",
+      "snapshot": "data/sources/svijet-de/de-hinweise-fuer-die-anfertigung-von-seminararbeiten-und-thesen.txt",
+      "quote": "Zeilenabstand von 1 1⁄2",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
       "profileId": "de-universitat-hamburg-sve-institut-fur-historische-musikwissenschaft",
       "ruleId": "de-universitat-hamburg-sve-institut-fur-historische-musikwissenschaft--line-spacing",
       "checkId": "line-spacing",
@@ -565,12 +620,56 @@
       ]
     },
     {
+      "profileId": "de-universitat-greifswald-sve-erziehungswissenschaft",
+      "ruleId": "de-universitat-greifswald-sve-erziehungswissenschaft--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "de-apa7th-ed-leitfaden-print",
+      "snapshot": "data/sources/svijet-de/de-apa7th-ed-leitfaden-print.txt",
+      "quote": "Doppelter Zeilenabstand; auch bei Zitaten",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2)"
+      ]
+    },
+    {
+      "profileId": "de-universitat-zu-koln-jura-institut-fur-neuere-privatrechtsgeschichte-deutsche-und-rheinische-rechtsgeschichte",
+      "ruleId": "de-universitat-zu-koln-jura-institut-fur-neuere-privatrechtsgeschichte-deutsche-und-rheinische-rechtsgeschichte--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "de-hinweise-zur-ausarbeitung",
+      "snapshot": "data/sources/svijet-de/de-hinweise-zur-ausarbeitung.txt",
+      "quote": "Der Zeilenabstand ist im Text anderthalbzeilig",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
       "profileId": "de-universitat-zu-koln-phil-fak-institut-fur-deutsche-sprache-und-literatur-ii",
       "ruleId": "de-universitat-zu-koln-phil-fak-institut-fur-deutsche-sprache-und-literatur-ii--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "de-merkblatt-formatvorgabenidslii-abschlussarbeiten",
       "snapshot": "data/sources/svijet-de/de-merkblatt-formatvorgabenidslii-abschlussarbeiten.txt",
       "quote": "anderthalbzeilige Zeilenabstände",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "de-universitat-zu-koln-phil-fak-portugiesisch-brasilianisches-institut",
+      "ruleId": "de-universitat-zu-koln-phil-fak-portugiesisch-brasilianisches-institut--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "de-1909-leitfaden-pbi-01",
+      "snapshot": "data/sources/svijet-de/de-1909-leitfaden-pbi-01.txt",
+      "quote": "Allgemein wird Schriftgröße 12 verwendet und der Text im eineinhalbzeiligen Abstand",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "de-humboldt-universitat-zu-berlin-ub-institut-fur-geschichtswissenschaften",
+      "ruleId": "de-humboldt-universitat-zu-berlin-ub-institut-fur-geschichtswissenschaften--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "de-merkblatt-sha",
+      "snapshot": "data/sources/svijet-de/de-merkblatt-sha.txt",
+      "quote": "Im Haupttext inkl. Verzeichnisse ist anderthalbfacher Zeilenabstand",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
       ]
@@ -664,12 +763,78 @@
       ]
     },
     {
+      "profileId": "de-universitat-mannheim-bwl-lehrstuhl-fur-wirtschaftspadagogik",
+      "ruleId": "de-universitat-mannheim-bwl-lehrstuhl-fur-wirtschaftspadagogik--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "de-wipaed-rausch-hinweise-zu-schriftlichen-arbeiten-24nov2026",
+      "snapshot": "data/sources/svijet-de/de-wipaed-rausch-hinweise-zu-schriftlichen-arbeiten-24nov2026.txt",
+      "quote": "Der Zeilenabstand ist 11⁄2-zeilig, Schriftgröße 11, Arial",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "de-hochschule-fur-musik-und-theater-rostock-sve-institut-fur-musikwissenschaft-musikpadagogik-und-musiktheorie",
+      "ruleId": "de-hochschule-fur-musik-und-theater-rostock-sve-institut-fur-musikwissenschaft-musikpadagogik-und-musiktheorie--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "de-leitfaden-wissenschaftliche-hausarbeiten",
+      "snapshot": "data/sources/svijet-de/de-leitfaden-wissenschaftliche-hausarbeiten.txt",
+      "quote": "Zeilenabstand 1 1⁄2-zeilig",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
       "profileId": "de-eberhard-karls-universitat-tubingen-medizin-doktorski",
       "ruleId": "de-eberhard-karls-universitat-tubingen-medizin-doktorski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "de-neu-merkblatt-betreuung-promotionsverfahren-dr-med-deutsch-2",
       "snapshot": "data/sources/svijet-de/de-neu-merkblatt-betreuung-promotionsverfahren-dr-med-deutsch-2.txt",
       "quote": "Zeilenabstand: 1 1⁄2-zeilig; Literaturverzeichnis einzeilig",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "de-duale-hochschule-gera-eisenach-sve-bachelorstudiengang-soziale-arbeit",
+      "ruleId": "de-duale-hochschule-gera-eisenach-sve-bachelorstudiengang-soziale-arbeit--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "de-hinweise-wissenschaftliches-arbeiten-soziales",
+      "snapshot": "data/sources/svijet-de/de-hinweise-wissenschaftliches-arbeiten-soziales.txt",
+      "quote": "Zeilenabstand Text: 1 1⁄2 - zeiliger Zeilenabstand",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "de-duale-hochschule-sachsen-sve-staatliche-studienakademie-bautzen",
+      "ruleId": "de-duale-hochschule-sachsen-sve-staatliche-studienakademie-bautzen--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "de-04012025-richtlinien-fur-wissenschatliches-arbeiten-dhsn-bz",
+      "snapshot": "data/sources/svijet-de/de-04012025-richtlinien-fur-wissenschatliches-arbeiten-dhsn-bz.txt",
+      "quote": "Der Schriftblock ist 1 1/2 zeilig (Grundzeilenabstand)",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "de-universitat-bremen-sve-professur-fur-volkswirtschaftslehre-insbes-innovations-und-strukturokonomik",
+      "ruleId": "de-universitat-bremen-sve-professur-fur-volkswirtschaftslehre-insbes-innovations-und-strukturokonomik--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "de-abschluss-und-hausarbeiten",
+      "snapshot": "data/sources/svijet-de/de-abschluss-und-hausarbeiten.txt",
+      "quote": "Zeilenabstand: 1 1⁄2 facher im Haupttext",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "de-hochschule-merseburg-fachbereich-soziale-arbeit-medien-kultur-professur-fur-medien-und-kulturwissenschaften",
+      "ruleId": "de-hochschule-merseburg-fachbereich-soziale-arbeit-medien-kultur-professur-fur-medien-und-kulturwissenschaften--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "de-ef-wiss-arbeiten-meissner",
+      "snapshot": "data/sources/svijet-de/de-ef-wiss-arbeiten-meissner.txt",
+      "quote": "anderthalbfachem Zeilenabstand mit Schriftgröße 12 geschrieben.",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
       ]
@@ -702,6 +867,28 @@
       "checkId": "margins",
       "sourceId": "de-leitfaden-abschlussarbeiten-20200301",
       "snapshot": "data/sources/svijet-de/de-leitfaden-abschlussarbeiten-20200301.txt",
+      "quote": "Die Seitenränder sollen drei cm auf der linken, zwei cm an der rechten Seite und jeweils zwei cm am oberen und unteren Seitenrand betragen.",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2, 3)"
+      ]
+    },
+    {
+      "profileId": "de-universitat-duisburg-essen-fakultat-fur-abteilung-maschinenbau-transportsysteme-und-logistik",
+      "ruleId": "de-universitat-duisburg-essen-fakultat-fur-abteilung-maschinenbau-transportsysteme-und-logistik--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "de-leitfaden-zur-erstellung-ma",
+      "snapshot": "data/sources/svijet-de/de-leitfaden-zur-erstellung-ma.txt",
+      "quote": "Der Text ist in Arial mit einer Schriftgröße von 11pt bei 11⁄2fachem Zeilenab",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "de-universitat-duisburg-essen-fakultat-fur-abteilung-maschinenbau-transportsysteme-und-logistik",
+      "ruleId": "de-universitat-duisburg-essen-fakultat-fur-abteilung-maschinenbau-transportsysteme-und-logistik--margins",
+      "checkId": "margins",
+      "sourceId": "de-leitfaden-zur-erstellung-ma",
+      "snapshot": "data/sources/svijet-de/de-leitfaden-zur-erstellung-ma.txt",
       "quote": "Die Seitenränder sollen drei cm auf der linken, zwei cm an der rechten Seite und jeweils zwei cm am oberen und unteren Seitenrand betragen.",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2, 3)"
@@ -829,8 +1016,8 @@
       ]
     },
     {
-      "profileId": "de-hochschule-fur-angewandte-wissenschaften-landshut-zavrsni",
-      "ruleId": "de-hochschule-fur-angewandte-wissenschaften-landshut-zavrsni--line-spacing",
+      "profileId": "de-hochschule-fur-angewandte-wissenschaften-landshu-58c18a-zavrsni",
+      "ruleId": "de-hochschule-fur-angewandte-wissenschaften-landshu-58c18a-zavrsni--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "de-leitfaden-bachelorarbeit-stand-25-06-2024",
       "snapshot": "data/sources/svijet-de/de-leitfaden-bachelorarbeit-stand-25-06-2024.txt",
@@ -859,6 +1046,380 @@
       "quote": "Zeilenabstand: eineinhalb zeilig",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "de-friedrich-schiller-universitat-jena-sve-institut-fur-germanistische-literaturwissenschaft",
+      "ruleId": "de-friedrich-schiller-universitat-jena-sve-institut-fur-germanistische-literaturwissenschaft--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "de-handreichung-hausarbeiten-aktuelle-version",
+      "snapshot": "data/sources/svijet-de/de-handreichung-hausarbeiten-aktuelle-version.txt",
+      "quote": "Die Schriftgröße beträgt 12 Punkte, Zeilenabstand eineinhalbfach",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "es-conservatorio-superior-de-musica-de-cordoba-sve-zavrsni",
+      "ruleId": "es-conservatorio-superior-de-musica-de-cordoba-sve-zavrsni--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "es-guia-tfg-25-26",
+      "snapshot": "data/sources/svijet-es/es-guia-tfg-25-26.txt",
+      "quote": "Interlineado: 1 ́5",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "es-conservatorio-superior-de-musica-de-cordoba-sve-zavrsni",
+      "ruleId": "es-conservatorio-superior-de-musica-de-cordoba-sve-zavrsni--margins",
+      "checkId": "margins",
+      "sourceId": "es-guia-tfg-25-26",
+      "snapshot": "data/sources/svijet-es/es-guia-tfg-25-26.txt",
+      "quote": "Márgenes: 2’50 cm (superior, inferior, izquierda y derecha)",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2,5, 2.5)"
+      ]
+    },
+    {
+      "profileId": "es-universidad-del-atlantico-medio-sve-area-de-comunicacion",
+      "ruleId": "es-universidad-del-atlantico-medio-sve-area-de-comunicacion--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "es-descargardocumentoweb",
+      "snapshot": "data/sources/svijet-es/es-descargardocumentoweb.txt",
+      "quote": "Interlineado: espacio sencillo en el cuerpo del párrafo",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
+      ]
+    },
+    {
+      "profileId": "es-universidad-de-jaen-facultad-de-ciencias-sociales-y-zavrsni",
+      "ruleId": "es-universidad-de-jaen-facultad-de-ciencias-sociales-y-zavrsni--margins",
+      "checkId": "margins",
+      "sourceId": "es-normas-de-estilo-y-defensa-tfg-25-26",
+      "snapshot": "data/sources/svijet-es/es-normas-de-estilo-y-defensa-tfg-25-26.txt",
+      "quote": "Márgenes de 2’5 ctms.",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2,5, 2.5)"
+      ]
+    },
+    {
+      "profileId": "es-universidad-de-zaragoza-fccsyd-grado-en-odontologia",
+      "ruleId": "es-universidad-de-zaragoza-fccsyd-grado-en-odontologia--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "es-normativa-tfg-grado-odontologia-v2",
+      "snapshot": "data/sources/svijet-es/es-normativa-tfg-grado-odontologia-v2.txt",
+      "quote": "márgenes de 2 ́5 cm, interlineado de 1 ́5, tipo de letra Arial 11 o equivalente.",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "es-universidad-de-zaragoza-fccsyd-grado-en-odontologia",
+      "ruleId": "es-universidad-de-zaragoza-fccsyd-grado-en-odontologia--margins",
+      "checkId": "margins",
+      "sourceId": "es-normativa-tfg-grado-odontologia-v2",
+      "snapshot": "data/sources/svijet-es/es-normativa-tfg-grado-odontologia-v2.txt",
+      "quote": "márgenes de 2 ́5 cm, interlineado de 1 ́5, tipo de letra Arial 11 o equivalente.",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2,5, 2.5)"
+      ]
+    },
+    {
+      "profileId": "es-universidad-a-distancia-de-madrid-sve-grado-en-administracion-y-direccion-de-empresas",
+      "ruleId": "es-universidad-a-distancia-de-madrid-sve-grado-en-administracion-y-direccion-de-empresas--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "es-instrucciones-tfg-ade",
+      "snapshot": "data/sources/svijet-es/es-instrucciones-tfg-ade.txt",
+      "quote": "a un espacio y medio, con márgenes superiores,\ninferiores y laterales de 2,5 cm",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "es-universidad-nacional-de-educacion-a-distancia-escuela-zavrsni",
+      "ruleId": "es-universidad-nacional-de-educacion-a-distancia-escuela-zavrsni--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "es-25-normativa-tfg-etsiinformatica",
+      "snapshot": "data/sources/svijet-es/es-25-normativa-tfg-etsiinformatica.txt",
+      "quote": "El texto deberá tener un tamaño de 12 puntos con un interlineado de espacio y medio.",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "es-universidad-de-leon-facultad-de-filosofia-y-letras-grado-en-informacion-y-documentacion",
+      "ruleId": "es-universidad-de-leon-facultad-de-filosofia-y-letras-grado-en-informacion-y-documentacion--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "es-normativa-tfg-informacion-y-documentacion-2026",
+      "snapshot": "data/sources/svijet-es/es-normativa-tfg-informacion-y-documentacion-2026.txt",
+      "quote": "Espacio interlineal sencillo.",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
+      ]
+    },
+    {
+      "profileId": "es-universidad-de-leon-facultad-de-filosofia-y-letras-grado-en-lengua-espanola-y-su-literatura",
+      "ruleId": "es-universidad-de-leon-facultad-de-filosofia-y-letras-grado-en-lengua-espanola-y-su-literatura--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "es-reglamento-tfg-lengua-y-literatura-2024-25",
+      "snapshot": "data/sources/svijet-es/es-reglamento-tfg-lengua-y-literatura-2024-25.txt",
+      "quote": "páginas escritas a espacio y medio de interlineado",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "es-universidad-de-leon-facultad-de-ciencias-del-trabajo-zavrsni",
+      "ruleId": "es-universidad-de-leon-facultad-de-ciencias-del-trabajo-zavrsni--margins",
+      "checkId": "margins",
+      "sourceId": "es-reglamento-tfg-facultad-ciencias-del-trabajo",
+      "snapshot": "data/sources/svijet-es/es-reglamento-tfg-facultad-ciencias-del-trabajo.txt",
+      "quote": "Márgenes izquierdo y derecho, 3 cm • Márgenes superior e inferior, 2’5 cm",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2,5, 2.5)"
+      ]
+    },
+    {
+      "profileId": "es-universidad-pablo-de-olavide-facultad-de-ciencias-zavrsni",
+      "ruleId": "es-universidad-pablo-de-olavide-facultad-de-ciencias-zavrsni--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "es-normas-de-estilo-de-elaboracion-y-presentacion-de-los-tfg-fc",
+      "snapshot": "data/sources/svijet-es/es-normas-de-estilo-de-elaboracion-y-presentacion-de-los-tfg-fc.txt",
+      "quote": "Espaciado interlineal: sencillo.",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
+      ]
+    },
+    {
+      "profileId": "es-universidade-de-santiago-de-compostela-sve-master-en-gestion-del-patrimonio-artistico-y-arquitectonico-museos-y-mercado-del-arte",
+      "ruleId": "es-universidade-de-santiago-de-compostela-sve-master-en-gestion-del-patrimonio-artistico-y-arquitectonico-museos-y-mercado-del-arte--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "es-rgltfm-definitivo",
+      "snapshot": "data/sources/svijet-es/es-rgltfm-definitivo.txt",
+      "quote": "Interlineado: 1'5 li.",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "es-universidade-de-santiago-de-compostela-sve-master-en-gestion-del-patrimonio-artistico-y-arquitectonico-museos-y-mercado-del-arte",
+      "ruleId": "es-universidade-de-santiago-de-compostela-sve-master-en-gestion-del-patrimonio-artistico-y-arquitectonico-museos-y-mercado-del-arte--margins",
+      "checkId": "margins",
+      "sourceId": "es-rgltfm-definitivo",
+      "snapshot": "data/sources/svijet-es/es-rgltfm-definitivo.txt",
+      "quote": "Márgenes: Superior e inferior 3'5 cm., derecha y izquierda: 3 cm.",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 3,5, 3.5)"
+      ]
+    },
+    {
+      "profileId": "es-universidade-de-santiago-de-compostela-usc-facultade-de-xeografia-e-historia",
+      "ruleId": "es-universidade-de-santiago-de-compostela-usc-facultade-de-xeografia-e-historia--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "es-guia-breve-para-a-elaboracion-dos-traballos-de-fin-de-grao-0",
+      "snapshot": "data/sources/svijet-es/es-guia-breve-para-a-elaboracion-dos-traballos-de-fin-de-grao-0.txt",
+      "quote": "Tamaño de fonte: 12 pt 3. Interlineado: 1’5 li.",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "es-universidade-de-santiago-de-compostela-usc-facultade-de-xeografia-e-historia",
+      "ruleId": "es-universidade-de-santiago-de-compostela-usc-facultade-de-xeografia-e-historia--margins",
+      "checkId": "margins",
+      "sourceId": "es-guia-breve-para-a-elaboracion-dos-traballos-de-fin-de-grao-0",
+      "snapshot": "data/sources/svijet-es/es-guia-breve-para-a-elaboracion-dos-traballos-de-fin-de-grao-0.txt",
+      "quote": "Marxes: Superior e inferior 3’5 cm., derecha e izquierda: 3 cm.",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 3,5, 3.5)"
+      ]
+    },
+    {
+      "profileId": "es-universidade-de-santiago-de-compostela-usc-master-de-atencion-sanitaria-xestion-e-coidados",
+      "ruleId": "es-universidade-de-santiago-de-compostela-usc-master-de-atencion-sanitaria-xestion-e-coidados--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "es-caracteristicas-de-tfm-criterios-de-avaliacion",
+      "snapshot": "data/sources/svijet-es/es-caracteristicas-de-tfm-criterios-de-avaliacion.txt",
+      "quote": "O interlineado será de espacio e medio.",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "es-universidade-de-santiago-de-compostela-facultade-cf7527-grao-en-medicina-e-grao-en-odontoloxia",
+      "ruleId": "es-universidade-de-santiago-de-compostela-facultade-cf7527-grao-en-medicina-e-grao-en-odontoloxia--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "es-guia-do-tfg-do-grao-en-medicina-e-do-grao-en-odontoloxia-pdf",
+      "snapshot": "data/sources/svijet-es/es-guia-do-tfg-do-grao-en-medicina-e-do-grao-en-odontoloxia-pdf.txt",
+      "quote": "Entreliñado sinxelo.",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
+      ]
+    },
+    {
+      "profileId": "es-universidad-de-las-illes-balears-sve-facultat-d-economia-i-empresa",
+      "ruleId": "es-universidad-de-las-illes-balears-sve-facultat-d-economia-i-empresa--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "es-norm-tfgs-fee-2025-07-14-pdf",
+      "snapshot": "data/sources/svijet-es/es-norm-tfgs-fee-2025-07-14-pdf.txt",
+      "quote": "Paràgraf: espaiat o interlineat senzill.",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
+      ]
+    },
+    {
+      "profileId": "es-universidad-de-cadiz-cctrabajo-master-en-mediacion",
+      "ruleId": "es-universidad-de-cadiz-cctrabajo-master-en-mediacion--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "es-orientaciones-generales-realizacion-tfm",
+      "snapshot": "data/sources/svijet-es/es-orientaciones-generales-realizacion-tfm.txt",
+      "quote": "Debe haber un interlineado de 1'5",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "es-universidad-de-cadiz-derecho-zavrsni",
+      "ruleId": "es-universidad-de-cadiz-derecho-zavrsni--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "es-guia-trabajo-fin-de-grado-2018",
+      "snapshot": "data/sources/svijet-es/es-guia-trabajo-fin-de-grado-2018.txt",
+      "quote": "e interlineado de espacio\ny medio",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "es-universidad-de-granada-fcd-grado-en-comunicacion-audiovisual",
+      "ruleId": "es-universidad-de-granada-fcd-grado-en-comunicacion-audiovisual--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "es-normativaelaboracionpresentaciontfg-v2",
+      "snapshot": "data/sources/svijet-es/es-normativaelaboracionpresentaciontfg-v2.txt",
+      "quote": "a espacio y medio, tipo de letra Times New Roman tamaño 12 (10 para las notas a pie de página) y con márgenes globales de 2’5 cm.",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "es-universidad-de-granada-fcd-grado-en-comunicacion-audiovisual",
+      "ruleId": "es-universidad-de-granada-fcd-grado-en-comunicacion-audiovisual--margins",
+      "checkId": "margins",
+      "sourceId": "es-normativaelaboracionpresentaciontfg-v2",
+      "snapshot": "data/sources/svijet-es/es-normativaelaboracionpresentaciontfg-v2.txt",
+      "quote": "a espacio y medio, tipo de letra Times New Roman tamaño 12 (10 para las notas a pie de página) y con márgenes globales de 2’5 cm.",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2,5, 2.5)"
+      ]
+    },
+    {
+      "profileId": "es-universidad-de-alcala-sve-master-universitario-en-ciencias-y-tecnologias-analiticas-y-bioanaliticas",
+      "ruleId": "es-universidad-de-alcala-sve-master-universitario-en-ciencias-y-tecnologias-analiticas-y-bioanaliticas--font-size",
+      "checkId": "font-size",
+      "sourceId": "es-reglamento-tfm-aprobado-cca-mu-ciencias-y-tecnologias-analit",
+      "snapshot": "data/sources/svijet-es/es-reglamento-tfm-aprobado-cca-mu-ciencias-y-tecnologias-analit.txt",
+      "quote": "escritas a un espacio y medio en letra Times New Roman de doce puntos",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 12)"
+      ]
+    },
+    {
+      "profileId": "es-universidad-de-alcala-sve-master-universitario-en-ciencias-y-tecnologias-analiticas-y-bioanaliticas",
+      "ruleId": "es-universidad-de-alcala-sve-master-universitario-en-ciencias-y-tecnologias-analiticas-y-bioanaliticas--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "es-reglamento-tfm-aprobado-cca-mu-ciencias-y-tecnologias-analit",
+      "snapshot": "data/sources/svijet-es/es-reglamento-tfm-aprobado-cca-mu-ciencias-y-tecnologias-analit.txt",
+      "quote": "escritas a un espacio y medio en letra Times New Roman de doce puntos",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "es-escuela-universitaria-de-magisterio-fray-luis-de-leon-grado-en-educacion-primaria",
+      "ruleId": "es-escuela-universitaria-de-magisterio-fray-luis-de-leon-grado-en-educacion-primaria--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "es-guias-docentes",
+      "snapshot": "data/sources/svijet-es/es-guias-docentes.txt",
+      "quote": "Interlineado: Espacio y medio",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "es-escuela-universitaria-de-magisterio-fray-luis-de-leon-grado-en-maestro-en-educacion-infantil",
+      "ruleId": "es-escuela-universitaria-de-magisterio-fray-luis-de-leon-grado-en-maestro-en-educacion-infantil--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "es-guias-docentes-502a22",
+      "snapshot": "data/sources/svijet-es/es-guias-docentes-502a22.txt",
+      "quote": "Interlineado: Espacio y medio",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "es-universidad-de-vigo-teleco-zavrsni",
+      "ruleId": "es-universidad-de-vigo-teleco-zavrsni--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "es-estudosgett-tfg-normativa",
+      "snapshot": "data/sources/svijet-es/es-estudosgett-tfg-normativa.txt",
+      "quote": "Os párrafos de texto terán interlineado sinxelo",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
+      ]
+    },
+    {
+      "profileId": "es-universidad-de-vigo-teleco-mestrado-en-enxenaria-de-telecomunicacion",
+      "ruleId": "es-universidad-de-vigo-teleco-mestrado-en-enxenaria-de-telecomunicacion--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "es-estudosmet-tfmnormativa",
+      "snapshot": "data/sources/svijet-es/es-estudosmet-tfmnormativa.txt",
+      "quote": "Os parágrafos de texto terán entreliñado sinxelo",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
+      ]
+    },
+    {
+      "profileId": "es-universidad-de-vigo-webfdxp-master-universitario-en-direccion-publica-y-liderazgo-institucional",
+      "ruleId": "es-universidad-de-vigo-webfdxp-master-universitario-en-direccion-publica-y-liderazgo-institucional--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "es-reglamento-tfm-master-universitario-en-direccion-publica-y-l",
+      "snapshot": "data/sources/svijet-es/es-reglamento-tfm-master-universitario-en-direccion-publica-y-l.txt",
+      "quote": "Tipografía e interlineado: Arial o Times New Roman, tamaño 12, espacio y medio.",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "fr-universite-de-reims-champagne-ardenne-ufr-de-pharmacie-diplomski",
+      "ruleId": "fr-universite-de-reims-champagne-ardenne-ufr-de-pharmacie-diplomski--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "fr-guide-des-theses-2025-2026",
+      "snapshot": "data/sources/svijet-fr/fr-guide-des-theses-2025-2026.txt",
+      "quote": "Le texte imprimé doit être présentée en interligne un et demi",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "fr-american-university-of-paris-sve-diplomski",
+      "ruleId": "fr-american-university-of-paris-sve-diplomski--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "fr-aa044en-master-s-thesis-presentation-standards",
+      "snapshot": "data/sources/svijet-fr/fr-aa044en-master-s-thesis-presentation-standards.txt",
+      "quote": "The thesis should be double-spaced except for quotations longer than four lines",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2)"
+      ]
+    },
+    {
+      "profileId": "fr-american-university-of-paris-sve-graduate-applied-capstone-project-msim",
+      "ruleId": "fr-american-university-of-paris-sve-graduate-applied-capstone-project-msim--margins",
+      "checkId": "margins",
+      "sourceId": "fr-applied-capstone-project-guidelines-final-draft-msim",
+      "snapshot": "data/sources/svijet-fr/fr-applied-capstone-project-guidelines-final-draft-msim.txt",
+      "quote": "1” margins on top, bottom, left, and right",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2,54, 2.54)"
       ]
     },
     {
@@ -2784,6 +3345,94 @@
       "quote": "The lay-out should provide 11⁄2 inch on the left side, 1 inch on top and bottom1 inch on the right side",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2,54, 2.54, 3,81, 3.81)"
+      ]
+    },
+    {
+      "profileId": "it-accademia-albertina-delle-belle-arti-sve-corso-di-diploma-in-conservazione-e-valorizzazione-del-patrimonio-artistico-contemporaneo",
+      "ruleId": "it-accademia-albertina-delle-belle-arti-sve-corso-di-diploma-in-conservazione-e-valorizzazione-del-patrimonio-artistico-contemporaneo--font-size",
+      "checkId": "font-size",
+      "sourceId": "it-regolamento-tesi",
+      "snapshot": "data/sources/svijet-it/it-regolamento-tesi.txt",
+      "quote": "Times, Times New Roman, in corpo da 10 a 12",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 11)"
+      ]
+    },
+    {
+      "profileId": "it-universita-degli-studi-di-modena-e-reggio-emilia-96c15a-corso-di-laurea-magistrale-in-salute-e-sport",
+      "ruleId": "it-universita-degli-studi-di-modena-e-reggio-emilia-96c15a-corso-di-laurea-magistrale-in-salute-e-sport--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "it-corso-di-laurea-magistrale-salute-e-2",
+      "snapshot": "data/sources/svijet-it/it-corso-di-laurea-magistrale-salute-e-2.txt",
+      "quote": "L’interlinea deve essere di 11⁄2.",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "it-pontificia-universita-della-santa-croce-sve-istituto-superiore-di-scienze-religiose",
+      "ruleId": "it-pontificia-universita-della-santa-croce-sve-istituto-superiore-di-scienze-religiose--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "it-metodologia-per-lo-studio",
+      "snapshot": "data/sources/svijet-it/it-metodologia-per-lo-studio.txt",
+      "quote": "usare il carattere Times o Times New Roman, corpo 12 punti, interlinea 1, 5, giustificato",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-lucio-campiani-sve-zavrsni",
+      "ruleId": "it-conservatorio-di-musica-lucio-campiani-sve-zavrsni--font-size",
+      "checkId": "font-size",
+      "sourceId": "it-linee-guida-per-la-redazione-della-tesi",
+      "snapshot": "data/sources/svijet-it/it-linee-guida-per-la-redazione-della-tesi.txt",
+      "quote": "appendici eventuali è di 12/14 pt",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 13)"
+      ]
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-lucio-campiani-sve-diplomski",
+      "ruleId": "it-conservatorio-di-musica-lucio-campiani-sve-diplomski--font-size",
+      "checkId": "font-size",
+      "sourceId": "it-linee-guida-per-la-redazione-della-tesi",
+      "snapshot": "data/sources/svijet-it/it-linee-guida-per-la-redazione-della-tesi.txt",
+      "quote": "appendici eventuali è di 12/14 pt",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 13)"
+      ]
+    },
+    {
+      "profileId": "it-universita-degli-studi-della-tuscia-dipartimento-9086a0-modello-dike",
+      "ruleId": "it-universita-degli-studi-della-tuscia-dipartimento-9086a0-modello-dike--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "it-modello-per-la-stesura-tesi-dike",
+      "snapshot": "data/sources/svijet-it/it-modello-per-la-stesura-tesi-dike.txt",
+      "quote": "c) interlinea: doppia",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2)"
+      ]
+    },
+    {
+      "profileId": "it-scuola-superiore-meridionale-sve-phd-in-global-history-and-governance",
+      "ruleId": "it-scuola-superiore-meridionale-sve-phd-in-global-history-and-governance--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "it-ghg-guidelines-for-the-submission-of-the-phd-dissertation-09",
+      "snapshot": "data/sources/svijet-it/it-ghg-guidelines-for-the-submission-of-the-phd-dissertation-09.txt",
+      "quote": "The main text of the manuscript must be one-and-a-half-spaced",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "it-pontificia-facolta-teologica-di-sicilia-sve-diplomski",
+      "ruleId": "it-pontificia-facolta-teologica-di-sicilia-sve-diplomski--margins",
+      "checkId": "margins",
+      "sourceId": "it-regolamento-fatesi-in-fase-di-aggiornamento",
+      "snapshot": "data/sources/svijet-it/it-regolamento-fatesi-in-fase-di-aggiornamento.txt",
+      "quote": "con un margine di tre cm. per ogni lato, che utilizza il font Times New Roman di 12 pt con interlinea 1,5",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 3)"
       ]
     },
     {

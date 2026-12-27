@@ -1,0 +1,112 @@
+1
+NORMAS DE ESTILO PARA LA REDACCIÓN DE LA MEMORIA DEL TRABAJO
+FIN DE GRADO Y PARA SU DEFENSA ORAL
+1. La memoria del TFG debe estar redactada en español. Debe incluir un resumen tanto en
+español como en inglés o francés.
+2. Podrá redactarse en otro idioma distinto al español, siempre que dicho idioma se encuentre
+entre los que se han utilizado en la impartición del Grado y cuente con el visto bueno del
+tutor o tutora. En estos casos, el TFG se acompañará de un resumen y de unas conclusiones
+en español.
+3. La memoria de TFG deberá tener una extensión mínima de 30 páginas. El documento se
+presentará electrónicamente y, si así lo exige el tutor o tutora, impreso por ambas caras, con
+un formato de papel DIN A4 y debidamente encuadernado.
+4. La portada de la memoria se ajustará al modelo propuesto por la Comisión de Trabajo Fin
+de Grado de la Facultad de Ciencias Sociales y Jurídicas publicado en la web de la misma.
+5. La memoria estará compuesta, al menos, por las siguientes partes:
+a) Un índice en el que se hagan constar todos los capítulos, apartados, bibliografía y
+posibles anexos que se incluyan en la memoria, debidamente paginado.
+b) Unas conclusiones finales, en las que se resuman las ideas principales desarrolladas
+por el/la alumno/a.
+c) Una bibliografía en orden alfabético en función del primer apellido del primer autor.
+6. El texto de la memoria se redactará en atención a los siguientes criterios:
+° Tipo de letra Times New Roman 12.
+° Márgenes de 2’5 ctms. Se podrá utilizar espaciado entre párrafos y sangría en la
+primera línea de cada párrafo.
+° Texto justificado.
+° Figuras o tablas en el texto que no excedan del formato DIN A4. Éstas llevarán un
+título en la parte superior y una referencia bibliográfica y/o fuente en la parte
+inferior. Del mismo modo, en el texto se hará referencia a la correspondiente figura
+o tabla.
+° Citas textuales en cursiva y entrecomilladas, referenciadas con la correspondiente
+cita bibliográfica, ya sea al pie, o en el propio texto en relación a la bibliografía
+insertada al final del trabajo.
+° Las páginas estarán numeradas.
+7. Para las citas bibliográficas podrá utilizarse el sistema de cita al pie o bien en el propio texto
+referenciada a la bibliografía anexa.
+
+2
+8. En el caso de emplear las citas al pie, se utilizará el siguiente sistema:
+° Tipo de letra Times Roman 10.
+° El nombre del autor/es en minúscula, comenzando por el apellido o apellidos,
+seguidos de su inicial.
+° La fecha de publicación se pondrá entre paréntesis.
+° Las monografías se citarán en cursiva.
+° La/s página/s precedidas de la abreviatura p o pp.
+° Editorial.
+Ejemplos:
+Bellomo, M. (1996). La Europa del Derecho Común, Roma, Il Cigno Galileo Galilei, pp.
+123-124.
+Reimann, M. (1989). The Historical School Against Codification: Savigny, Carter, and
+the Defeat of the New York Civil Code, American Journal of Comparative Law 37, pp.
+95-119.
+Una vez citada la obra, si se desea citar de nuevo, únicamente se incluirá el apellido (o
+apellidos) y las palabras iniciales del título (en cursiva, si es un libro; o el título integro
+entrecomillado, si es un artículo o capítulo de libro), así como del paginado, que se
+indicará de forma abreviada, ya en singular (p.), ya en plural (pp.): Bellomo, La Europa,
+p.54.)
+9. En el caso de optar por el listado bibliográfico al final del trabajo, se recomienda seguir las
+normas APA (https://normas-apa.org/referencias/), que se resumen básicamente en los
+siguientes aspectos:
+° Para citar en el texto un trabajo de un único autor se hará de la siguiente forma:
+“Texto citado” (Alonso, 2012) o Alonso (2012) afirma que “Texto citado”.
+° Para citar en el texto un trabajo de varios autores se pondrán todos los apellidos
+de los autores (Ej.: Pérez, Martínez y Fernández, 2013), mientras que las
+siguientes veces se utilizará “et al.” (Ej.: Pérez et al., 2013)
+° Para referenciar en la bibliografía, se utilizarán las mismas normas establecidas
+para las citas al pie.
+Ejemplos:
+- LIBRO IMPRESO
+Apellido, Inicial del nombre. (Año). Título del libro en cursiva (Edición, si aplica).
+Editorial.
+Ejemplo: Kidder, T. (1981). The soul of a new machine. MA: Little, Brown &
+Company.
+- LIBRO ELECTRÓNICO
+Apellido, Inicial del nombre. (Año). Título del libro en cursiva (Edición, si aplica).
+Editorial. DOI o URL.
+Ejemplo: Peña, R. (2020). Psicología de la educación. Ediciones UNAM.
+https://doi.org/10.1017/9781108643872
+
+3
+- CAPITULO DE LIBRO
+Apellido, Inicial del nombre. y apellido, Inicial del nombre. (año). Título del
+capítulo. En Inicial del nombre. Apellido (Ed.), Título del libro (pp. xx-xx). Editorial
+Apellido, Inicial del nombre. y Apellido, Inicial del nombre. (año). Título del
+capítulo. En Inicial del nombre. Apellido e Inicial del nombre. Apellido
+(Eds.), Título del libro (pp. xx-xx). Editorial. http://www.url.com
+Apellido, Inicial del nombre. y Apellido, Inicial del nombre. (año). Título del
+capítulo. En Inicial del nombre. Apellido (Ed.), Título del libro (pp. xx-xx).
+Editorial. https://doi.org/xxxxxxxxx
+Ejemplo: Labajo, J. (2003). Body and voice: The construction of gender in
+flamenco. En T. Magrini (Ed.), Music and gender: perspectives from the
+Mediterranean (pp. 67-86). University of Chicago Press.
+- ARTÍCULO EN REVISTA
+Apellido, Inicial del nombre. y Apellido, Inicial del nombre. (Año). Título del
+artículo. Nombre de la Revista en Cursiva, Volumen(Número), página inicio–página
+fin. DOI o URL.
+Ejemplo: Ramírez, M., & Soto, P. (2018). El impacto de la inteligencia artificial en
+la economía global. Revista de Tecnología Avanzada, 15(2), 45-60.
+https://doi.org/10.1037/rev0000123
+- PÁGINA WEB
+Páginas web con contenido estático
+Apellido, Inicial del nombre., Apellido, Inicial del nombre., y Apellido, Inicial del
+nombre. (20 de mayo de 2020). Título del artículo de la página web. Nombre del
+sitio web. https://url.com
+Páginas web con actualizaciones frecuentes
+Apellido, Inicial del nombre. y Apellido, Inicial del nombre. (20 de mayo de 2020).
+Título del artículo de la página web. Nombre del sitio web. Recuperado el día mes
+año de https://url.com
+Formato especial dentro de una página web
+Apellido, Inicial del nombre. (03 de agosto de 2020). Título del archivo [Archivo
+Excel]. Nombre del sitio web. https://url.com
+10. En relación a la defensa del TFG, se realizará mediante exposición oral, según los términos
+establecidos por el tutor o tutora y podrá ser ante un tribunal, si así lo decide el tutor o tutora.

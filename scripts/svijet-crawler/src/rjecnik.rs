@@ -203,6 +203,9 @@ mod tests {
         assert_eq!((h.dokument("Upute autorima", "/diplomski-rad", true), h.stranica("Obrana diplomskog rada", "")), (0, 0));
         assert_eq!((h.dokument("Obavijest o javnoj obrani teme doktorskog rada", "", true), h.stranica("Obavijest o javnoj obrani doktorske disertacije", "")), (0, 0));
         assert_eq!(h.dokument("Priručnik za izradu i obranu završnih radova", "", false), 10);
+        for (j, n) in [("hr", "Preporuke za pisanje diplomskih radova"), ("sr", "Metodološka uputstva"), ("sr", "Препоруке за израду завршног рада"), ("sl", "Priporočila za izdelavo diplomskega dela"), ("hu", "Ajánlások a szakdolgozat elkészítéséhez"), ("de", "Empfehlungen zur Erstellung einer Masterarbeit")] { assert_eq!(svi.za(j).dokument(n, "", false), 10, "{n}") }
+        // Preporuke su i dio gotovog rada, pa sama rijec nije uputa.
+        assert_eq!((h.dokument("Preporuke Vijeća Europe", "", true), svi.za("en").dokument("graduate_manual_2025_2026.pdf", "", false)), (0, 6));
         for n in ["DR.08 formalno oblikovanje rada", "Dokumentacija_za_izradu_zavrsnih_radova"] { assert_eq!(h.dokument(n, "", false), 10, "{n}") }
         // Predani rad na uvidu nosi ime studenta i nije uputa; oblikovanje i dokumentacija bez rada nisu nista.
         assert_eq!((h.dokument("Ana Anić (javni uvid do 15. prosinca)", "/zavrsni-rad", true), h.dokument("Oblikovanje web stranice", "", false), h.dokument("Natječajna dokumentacija", "", false)), (0, 0, 0));
