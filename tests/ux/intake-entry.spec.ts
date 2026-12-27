@@ -416,12 +416,16 @@ async function tabDo(page: Page, gumb: Locator): Promise<boolean> {
 }
 
 /** Profil u obrascu i tekst kartice, za usporedbu dvaju tokova nad istim radom. */
-const profilObrasca = (page: Page) => page.evaluate(() => ({
-  unit: (document.getElementById('unitSelect') as HTMLSelectElement).value,
-  program: (document.getElementById('programSelect') as HTMLSelectElement).value,
-  workType: (document.getElementById('workType') as HTMLSelectElement).value,
-  kartica: document.getElementById('analyzeProfile')?.textContent ?? '',
-}));
+/** Kartica stoji i dok pravila stizu, pa se cita tek konacna. */
+const profilObrasca = async (page: Page) => {
+  await expect(page.locator('#analyzeProfile .profile-status')).not.toContainText('Dohvaćam pravila', { timeout: 30_000 });
+  return page.evaluate(() => ({
+    unit: (document.getElementById('unitSelect') as HTMLSelectElement).value,
+    program: (document.getElementById('programSelect') as HTMLSelectElement).value,
+    workType: (document.getElementById('workType') as HTMLSelectElement).value,
+    kartica: document.getElementById('analyzeProfile')?.textContent ?? '',
+  }));
+};
 
 test('Z32: tipkovnicom "Prebaci" mijenja fakultet, a fokus se vraca na "Analiziraj dokument"', async ({ page }) => {
   await doRadaSPotvrdjenimFer(page);
