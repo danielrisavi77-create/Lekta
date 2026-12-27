@@ -1,11 +1,35 @@
 /** Uredan popis jedinica jedne zemlje: svaka web-adresa jednom, kod prave ustanove i s vlastitom oznakom. */
 import { belongsTo } from '../../scripts/source-watch/core.mjs';
+import { nazivBezOsobe } from './osobe.mjs';
 import { svedi } from './pojmovi.mjs';
 
 const otkodiraj = (t) => { try { return decodeURIComponent(t); } catch { return t; } };
 export const oznaka = (t) => svedi(otkodiraj(t)).replace(/[^a-z0-9]+/g, '-').slice(0, 60).replace(/^-|-$/g, '');
 const domacin = (web) => new URL(web).hostname.replace(/^www\./, '');
 const adresa = (s) => (s.podstranica ? s.web.replace(/^https?:\/\/(?:www\.)?/, '').replace(/\/$/, '') : domacin(s.web));
+
+const ZNAKOVI = { amp: '&', quot: '"', apos: "'", nbsp: ' ' };
+const naglasci = { acute: '\u0301', caron: '\u030c', uml: '\u0308', grave: '\u0300', circ: '\u0302', tilde: '\u0303', cedil: '\u0327', ring: '\u030a' };
+/** Dio stranica u nazivu poveznice nosi HTML zapise ("l&eacute;karsk&aacute;"). */
+export const cistiNaziv = (t) => t.replace(/&#(x?)([0-9a-f]+);/gi, (_, h, n) => String.fromCodePoint(parseInt(n, h ? 16 : 10)))
+  .replace(/&([a-z])(acute|caron|uml|grave|circ|tilde|cedil|ring);/gi, (_, z, n) => (z + naglasci[n.toLowerCase()]).normalize('NFC'))
+  .replace(/&(amp|quot|apos|nbsp);/g, (_, z) => ZNAKOVI[z]).replace(/\s+/g, ' ').trim();
+
+/**
+ * Isti fakultet sveuciliste cesto poveze i s pomocnim adresama (imenik, raspored, repozitorij) pod istim nazivom.
+ * Ostaje najkraca adresa: "fmk.utb.cz", a ne "diplomky.fmk.utb.cz". Samo sveuciliste (prva jedinica) ostaje uvijek.
+ */
+export function jedanPoNazivu(ustanove) {
+  return ustanove.map((u) => {
+    const [sve, ...ostale] = u.sastavnice.map((s) => ({ ...s, naziv: nazivBezOsobe(cistiNaziv(s.naziv)) }));
+    const najbolja = new Map();
+    for (const s of ostale) {
+      const k = svedi(s.naziv); const dosad = najbolja.get(k);
+      if (!dosad || adresa(s).length < adresa(dosad).length) najbolja.set(k, s);
+    }
+    return { ...u, sastavnice: [sve, ...ostale.filter((s) => najbolja.get(svedi(s.naziv)) === s)] };
+  });
+}
 
 /**
  * Sveuciliste na svojim stranicama navodi i fakultete drugih sveucilista. Takav fakultet ide ustanovi cija je to

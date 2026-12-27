@@ -1,0 +1,3272 @@
+{
+ "zemlja": "CZ",
+ "pregledano": "2026-12-27",
+ "nalazi": [
+  {
+   "id": "cz-vysoka-skola-aplikovane-psychologie-sve",
+   "naziv": "Vysoká škola aplikované psychologie",
+   "web": "http://www.vsaps.cz/",
+   "stranica": 121,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-unicorn-university-sve",
+   "naziv": "Unicorn University",
+   "web": "https://unicornuniversity.net/",
+   "stranica": 23,
+   "zapreka": "trazi preglednik",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "cz-stredoevropsky-technologicky-institut-masarykova-univerzita-sve",
+   "naziv": "Středoevropský technologický institut – Masarykova univerzita",
+   "web": "http://muni.ceitec.cz/",
+   "stranica": 105,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-centrum-pro-studium-vysokeho-skolstvi-sve",
+   "naziv": "Centrum pro studium vysokého školství",
+   "web": "http://www.csvs.cz/",
+   "stranica": 54,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-akademie-sting-sve",
+   "naziv": "Akademie Sting",
+   "web": "http://www.sting.cz/",
+   "stranica": 52,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-univerzita-jana-amose-komenskeho-praha-sve",
+   "naziv": "Univerzita Jana Amose Komenského Praha",
+   "web": "http://www.ujak.cz/",
+   "stranica": 31,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-evropska-vyzkumna-univerzita-sve",
+   "naziv": "Evropská výzkumná univerzita",
+   "web": "https://eruni.org/",
+   "stranica": 103,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-film-academy-of-miroslav-ondricek-sve",
+   "naziv": "Film Academy of Miroslav Ondříček",
+   "web": "http://www.filmovka.cz/",
+   "stranica": 80,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-moravska-vysoka-skola-olomouc-sve",
+   "naziv": "Moravská Vysoká Skola Olomouc",
+   "web": "https://www.mvso.cz/",
+   "stranica": 94,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.mvso.cz/files/smernice-pro-zaverecne-prace-mvso-2024.pdf",
+     "naslov": "smernice-pro-zaverecne-prace-mvso-2024.pdf",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "ade4ab8d76049c3548b3eb4fdacd9f218c61097a8c85b5fb301d57a4ced2f913"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "cz-ostravska-univerzita-v-ostrave-sve",
+   "naziv": "Ostravská univerzita v Ostravě",
+   "web": "https://www.osu.cz/",
+   "stranica": 200,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-ostravska-univerzita-v-ostrave-ff",
+   "naziv": "Filozofická fakulta",
+   "web": "https://ff.osu.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-ostravska-univerzita-v-ostrave-fss",
+   "naziv": "Fakulta sociálních studií",
+   "web": "https://fss.osu.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-ostravska-univerzita-v-ostrave-fu",
+   "naziv": "Fakulta umění",
+   "web": "https://fu.osu.cz/",
+   "stranica": 67,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-ostravska-univerzita-v-ostrave-lf",
+   "naziv": "Lékařská fakulta se zapojila do důležitého výzkumného projektu",
+   "web": "https://lf.osu.cz/",
+   "stranica": 106,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-ostravska-univerzita-v-ostrave-pdf",
+   "naziv": "Pedagogická fakulta",
+   "web": "https://pdf.osu.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-ostravska-univerzita-v-ostrave-prf",
+   "naziv": "Přírodovědecká fakulta",
+   "web": "https://prf.osu.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-institut-postgradualniho-vzdelavani-ve-zdravotnictvi-sve",
+   "naziv": "Institut postgraduálního vzdělávání ve zdravotnictví",
+   "web": "https://www.ipvz.cz/",
+   "stranica": 106,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-panevropska-univerzita-a-s-sve",
+   "naziv": "Panevropská univerzita, a.s.",
+   "web": "https://www.peuni-international.eu/",
+   "stranica": 28,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-upce-sve",
+   "naziv": "UPCE",
+   "web": "https://www.upce.cz/",
+   "stranica": 200,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.upce.cz/vazba-zaverecnych-praci",
+     "naslov": "Vazba závěrečných prací | Univerzita Pardubice",
+     "format": "html",
+     "oblik": [
+      "font",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "fd0efd80e055cc86e45f230adfe7b13dce8b761101f4c4d2ad580d4324faa540"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "cz-upce-dfjp",
+   "naziv": "Dopravní fakulta Jana Pernera",
+   "web": "https://dfjp.upce.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-upce-fcht",
+   "naziv": "Fakulta chemicko-technologická",
+   "web": "https://fcht.upce.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-upce-fei",
+   "naziv": "Fakulta elektrotechniky a informatiky",
+   "web": "https://fei.upce.cz/",
+   "stranica": 104,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-upce-fes",
+   "naziv": "Fakulta ekonomicko-správní",
+   "web": "https://fes.upce.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-upce-ff",
+   "naziv": "Fakulta filozofická",
+   "web": "https://ff.upce.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://ff.upce.cz/uhv/Kvalifika%C4%8Dn%C3%AD%20pr%C3%A1ce",
+     "naslov": "Kvalifikační práce | Univerzita Pardubice",
+     "format": "html",
+     "oblik": [
+      "font",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "a85a905db6eb38c6df50229ed113288bc1657a7f1905c8979d489705d0fc1a5f"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "cz-upce-fr",
+   "naziv": "Fakulta restaurování",
+   "web": "https://fr.upce.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://fr.upce.cz/sites/default/files/global/2026-07/7210/Organizacni%20pokyny%20a%20formalni%20uprava%20bakalarske%20prace%20_2023_136937.pdf",
+     "naslov": "Organizační pokyny a formální úprava bakalářské práce platné od AR 2023/2024 - pdf",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [
+      2023
+     ],
+     "sha256": "3840867aade98df9ca3953bca2b8bd082071c7325d2bf1ffeeeed6e7a19c1c44"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "cz-upce-fzs",
+   "naziv": "Fakulta zdravotnických studií",
+   "web": "https://fzs.upce.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-upce-studuj",
+   "naziv": "Fakulta restaurování | Studuj UPCE",
+   "web": "https://studuj.upce.cz/",
+   "stranica": 100,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-vysoka-skola-socialne-spravni-sve",
+   "naziv": "Vysoká Škola Sociálně Správní",
+   "web": "http://www.vsss.cz/",
+   "stranica": 107,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-janackova-akademie-muzickych-umeni-v-brne-sve",
+   "naziv": "Janáčkova Akademie Múzických Umění v Brně",
+   "web": "https://www.jamu.cz/",
+   "stranica": 200,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-janackova-akademie-muzickych-umeni-v-brne-df",
+   "naziv": "Divadelní fakulta",
+   "web": "https://df.jamu.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-janackova-akademie-muzickych-umeni-v-brne-hf",
+   "naziv": "Hudební fakulta",
+   "web": "https://hf.jamu.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-central-european-institute-of-technology-sve",
+   "naziv": "Central European Institute of Technology",
+   "web": "https://www.ceitec.eu/",
+   "stranica": 111,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-cevro-institut-sve",
+   "naziv": "CEVRO Institut",
+   "web": "https://www.cevro.cz/",
+   "stranica": 102,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-prague-city-university-sve",
+   "naziv": "Prague City University",
+   "web": "https://www.praguecityuniversity.cz/",
+   "stranica": 12,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-metropolitni-univerzita-praha-sve",
+   "naziv": "Metropolitní univerzita Praha",
+   "web": "https://www.mup.cz/",
+   "stranica": 133,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-stredni-prumyslova-skola-a-obchodni-akademie-uhersky-brod-sve",
+   "naziv": "Střední Průmyslová škola a Obchodní Akademie Uherský Brod",
+   "web": "http://www.spsoa-ub.cz/",
+   "stranica": 91,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-vysoka-skola-financni-a-spravni-sve",
+   "naziv": "Vysoká škola finanční a správní",
+   "web": "https://www.vsfs.cz/",
+   "stranica": 200,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-prazska-podnikatelska-skola-sve",
+   "naziv": "Prazska podnikatelska skola",
+   "web": "https://www.pbs-education.cz/",
+   "stranica": 35,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-univerzita-karlova-v-praze-sve",
+   "naziv": "Univerzita Karlova v Praze",
+   "web": "https://www.cuni.cz/",
+   "stranica": 200,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-univerzita-karlova-v-praze-cts",
+   "naziv": "Rozšířené kolegium rektora",
+   "web": "https://www.cts.cuni.cz/",
+   "stranica": 102,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-univerzita-karlova-v-praze-faf",
+   "naziv": "Farmaceutická fakulta v Hradci Králové",
+   "web": "https://www.faf.cuni.cz/",
+   "stranica": 107,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-univerzita-karlova-v-praze-ff",
+   "naziv": "Filozofická fakulta",
+   "web": "https://www.ff.cuni.cz/",
+   "stranica": 200,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.ff.cuni.cz/studium/bakalarske-a-magisterske-studium/uspesne-dokonceni-studia/zaverecne-prace/metodicke-pokyny-doporucena-formalni-uprava-zaverecne-kvalifikacni-prace/",
+     "naslov": "Metodické pokyny – doporučená formální úprava závěrečné kvalifikační práce | Filozofická fakulta Univerzity Karlovy",
+     "format": "html",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "52abfdc1fa477952d0141860b3e6a47285826654e74721cf952c5c125d515fe7"
+    },
+    {
+     "url": "https://www.ff.cuni.cz/studium/bakalarske-a-magisterske-studium/uspesne-dokonceni-studia/zaverecne-prace/metodicke-pokyny-doporucena-formalni-uprava-zaverecne-kvalifikacni-prace/?view=full",
+     "naslov": "Metodické pokyny – doporučená formální úprava závěrečné kvalifikační práce | Filozofická fakulta Univerzity Karlovy",
+     "format": "html",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "5f7afb6727b2f6b02e44ed9736c0776257d98e7b10ae5db037dededc9a873ac2"
+    },
+    {
+     "url": "https://www.ff.cuni.cz/studium/bakalarske-a-magisterske-studium/uspesne-dokonceni-studia/zaverecne-prace/metodicke-pokyny-doporucena-formalni-uprava-zaverecne-kvalifikacni-prace/?print=pdf",
+     "naslov": "Metodické pokyny – doporučená formální úprava závěrečné kvalifikační práce | Filozofická fakulta Univerzity Karlovy",
+     "format": "html",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "ed8a0243b0c7962252b10e94cea2cd75f4010bfc36f79c4e13c9423f8ec579eb"
+    },
+    {
+     "url": "https://www.ff.cuni.cz/studium/bakalarske-a-magisterske-studium/uspesne-dokonceni-studia/zaverecne-prace/metodicke-pokyny-doporucena-formalni-uprava-zaverecne-kvalifikacni-prace/?view=mobile",
+     "naslov": "Metodické pokyny – doporučená formální úprava závěrečné kvalifikační práce | Filozofická fakulta Univerzity Karlovy",
+     "format": "html",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "fef2c3a8dec46a651c9a49e783d5cf15f3670ffb98272784c26fd46b74e4d9cf"
+    },
+    {
+     "url": "https://www.ff.cuni.cz/studium/bakalarske-a-magisterske-studium/uspesne-dokonceni-studia/zaverecne-prace/metodicke-pokyny-doporucena-formalni-uprava-zaverecne-kvalifikacni-prace/?print=pdf&view=full",
+     "naslov": "Metodické pokyny – doporučená formální úprava závěrečné kvalifikační práce | Filozofická fakulta Univerzity Karlovy",
+     "format": "html",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "3eb19cf508acf7a1143224655a538483ac289ddb7ed47e31a3e5e7d2879e56d7"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "cz-univerzita-karlova-v-praze-fhs",
+   "naziv": "Fakulta humanitních studií",
+   "web": "https://fhs.cuni.cz/",
+   "stranica": 200,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-univerzita-karlova-v-praze-fsv",
+   "naziv": "Fakulta sociálních věd",
+   "web": "https://www.fsv.cuni.cz/",
+   "stranica": 200,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-univerzita-karlova-v-praze-ftvs",
+   "naziv": "Fakulta tělesné výchovy a sportu",
+   "web": "https://www.ftvs.cuni.cz/",
+   "stranica": 197,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.ftvs.cuni.cz/en/students/international-students/administration-regulations-and-rules/bachelors-and-masters-thesis-process-requirements-and-submission",
+     "naslov": "Bachelor’s and Master’s Thesis: Process, Requirements, and Submission | FTVS UK",
+     "format": "html",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "386c5c5f1453d091b7c0dec63c4b67825970ea7366ee0a7982e49f556b745824"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "cz-univerzita-karlova-v-praze-htf",
+   "naziv": "Husitská teologická fakulta",
+   "web": "https://htf.cuni.cz/",
+   "stranica": 76,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-univerzita-karlova-v-praze-ktf",
+   "naziv": "Katolická teologická fakulta",
+   "web": "https://www.ktf.cuni.cz/",
+   "stranica": 130,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-univerzita-karlova-v-praze-lf1",
+   "naziv": "1. lékařská fakulta",
+   "web": "https://www.lf1.cuni.cz/",
+   "stranica": 167,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-univerzita-karlova-v-praze-lf2",
+   "naziv": "2. lékařská fakulta",
+   "web": "https://www.lf2.cuni.cz/",
+   "stranica": 71,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-univerzita-karlova-v-praze-lf3",
+   "naziv": "3. lékařská fakulta",
+   "web": "https://www.lf3.cuni.cz/",
+   "stranica": 80,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-univerzita-karlova-v-praze-lfhk",
+   "naziv": "Lékařská fakulta v Hradci Králové",
+   "web": "https://www.lfhk.cuni.cz/",
+   "stranica": 159,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-univerzita-karlova-v-praze-lfp",
+   "naziv": "Lékařská fakulta v Plzni",
+   "web": "https://www.lfp.cuni.cz/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "cz-univerzita-karlova-v-praze-mff",
+   "naziv": "Matematicko-fyzikální fakulta",
+   "web": "https://www.mff.cuni.cz/",
+   "stranica": 200,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-univerzita-karlova-v-praze-natur",
+   "naziv": "Přírodovědecká fakulta",
+   "web": "https://www.natur.cuni.cz/",
+   "stranica": 1,
+   "zapreka": "robots.txt ne dopusta",
+   "dokumenti": [
+    {
+     "url": "https://natur.cuni.cz/geologie/ustavy-a-pracoviste/upsg/studium/pokyny-k-priprave-bakalarskych-a-diplomovych-praci",
+     "naslov": "Pokyny k přípravě bakalářských a diplomových prací | PřF UK",
+     "format": "html",
+     "oblik": [
+      "font",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "cc063fc304788bf64769593180ffeb13194b9de95f3e619716b513c08ee976a9"
+    },
+    {
+     "url": "https://natur.cuni.cz/fakulta/organizacni-struktura/organy-fakulty/dekan-a-kolegium/opatreni-dekana/opatreni-dekana-c-13-2023",
+     "naslov": "Opatření děkana č. 13/2023 | PřF UK",
+     "format": "html",
+     "oblik": [
+      "font",
+      "prored"
+     ],
+     "godine": [],
+     "sha256": "475856aa0fe9f331afb24c0d5eeab993ffeffdbd82ebc986800a04b08fde4c89"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "cz-univerzita-karlova-v-praze-pedf",
+   "naziv": "Pedagogická fakulta",
+   "web": "https://www.pedf.cuni.cz/",
+   "stranica": 188,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://wwwmod.pedf.cuni.cz/udeska/files/opatreni_dekana/priloha__4_vzor_diplomove_prace_(english_version).docx",
+     "naslov": "Master's thesis",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "ca31fbde9d16ea0cc4036a560e0ced4c0f8ff1094c3f8e2fa2b973c5202972b6"
+    },
+    {
+     "url": "https://wwwmod.pedf.cuni.cz/udeska/files/opatreni_dekana/priloha_3__vzor_bakalarske_prace_(english_version).docx",
+     "naslov": "Bachelor’s thesis",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "1521edbd68034890d2910528d4e1cfb2158a9949393d9b1d3c94ca4ff6cdf33a"
+    },
+    {
+     "url": "https://wwwmod.pedf.cuni.cz/udeska/files/opatreni_dekana/priloha_2_vzor_diplomova_prace.docx",
+     "naslov": "vzor diplomové práce",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "b22e3565f29328e3560d9b6f3688b2dfd871976afc846d81a7aaf031d91f285b"
+    },
+    {
+     "url": "https://pedf.cuni.cz/PEDF-337.html",
+     "naslov": "Formální a technické informace k disertační práci - Pedagogická fakulta",
+     "format": "html",
+     "oblik": [
+      "font",
+      "margine",
+      "citiranje"
+     ],
+     "godine": [],
+     "sha256": "684d00bf411102e2f1956c389a2121b2c3cc0b1217e384416156af3d8c482064"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "cz-univerzita-karlova-v-praze-prf",
+   "naziv": "Právnická fakulta",
+   "web": "https://www.prf.cuni.cz/",
+   "stranica": 200,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.prf.cuni.cz/sites/default/files/uploads/files/%C5%A0ablona%20diserta%C4%8Dn%C3%AD%20pr%C3%A1ce_0.docx",
+     "naslov": "doc Vzor disertační práce",
+     "format": "word",
+     "oblik": [
+      "font",
+      "prored",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "be3bc4e0927d83ed63dbf4c4adf9f0240cf0f29f220069f1165975936651e16f"
+    },
+    {
+     "url": "https://www.prf.cuni.cz/sites/default/files/uploads/files/%C5%A0ablona%20diserta%C4%8Dn%C3%AD%20pr%C3%A1ce.pdf",
+     "naslov": "pdf",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "0f4cced717993dd4e1e6e349d56701b43bf7a4c499d9413b7980a69f1aa643ce"
+    },
+    {
+     "url": "https://knihovna.prf.cuni.cz/sites/default/files/uploads/files/disertacni.docx",
+     "naslov": "DOCX",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored"
+     ],
+     "godine": [],
+     "sha256": "9bc9f301e834b466de4f6d84fc0869d0b21cc5e5fbba9805d30c5d215ea1d133"
+    },
+    {
+     "url": "https://www.prf.cuni.cz/sites/default/files/soubory/2026-12/%C5%A0ablona%20diplomov%C3%A9%20pr%C3%A1ce.docx",
+     "naslov": "Šablona diplomové práce.docx Šablona diplomové práce.docx",
+     "format": "word",
+     "oblik": [
+      "font",
+      "prored",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "e96a720a0c8e118dc7fe3d49c258cbe4b5fd86f1869db63af822466fc7482ce3"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "cz-univerzita-karlova-v-praze-web",
+   "naziv": "Evangelická teologická fakulta",
+   "web": "https://web.etf.cuni.cz/",
+   "stranica": 73,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-architectural-institute-in-prague-sve",
+   "naziv": "Architectural Institute in Prague",
+   "web": "http://www.archip.eu/",
+   "stranica": 54,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-vysoka-skola-ekonomicka-v-praze-sve",
+   "naziv": "Vysoká škola ekonomická v Praze",
+   "web": "https://www.vse.cz/",
+   "stranica": 200,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://kfop.vse.cz/pro-studenty/navazujici-magisterske-studium/diplomove-prace/",
+     "naslov": "Diplomové práce – Katedra financí a oceňování podniku – Vysoká škola ekonomická v Praze",
+     "format": "html",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "citiranje"
+     ],
+     "godine": [],
+     "sha256": "cc50014320f0020f9a28fee0a5c383668769bf038fa7de09b33483b7e535bee8"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "cz-vysoka-skola-ekonomicka-v-praze-fba",
+   "naziv": "Faculty of Business Administration",
+   "web": "https://fba.vse.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://fba.vse.cz/students/general-information/diploma-thesis/",
+     "naslov": "Diploma Thesis – Faculty of Business Administration – Prague University of Economics and Business",
+     "format": "html",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "7445f8f6f9bb5bff5a74e6a3202f8fb483274d267065c0d6405711194e6bf03d"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "cz-vysoka-skola-ekonomicka-v-praze-ffu",
+   "naziv": "Fakulta financí a účetnictví",
+   "web": "https://ffu.vse.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-vysoka-skola-ekonomicka-v-praze-fir",
+   "naziv": "Faculty of International Relations",
+   "web": "https://fir.vse.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-vysoka-skola-ekonomicka-v-praze-fis",
+   "naziv": "Fakulta informatiky a statistiky",
+   "web": "https://fis.vse.cz/",
+   "stranica": 114,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-vysoka-skola-ekonomicka-v-praze-fm",
+   "naziv": "Fakulta managementu",
+   "web": "https://www.fm.vse.cz/",
+   "stranica": 200,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-vysoka-skola-ekonomicka-v-praze-fmv",
+   "naziv": "Fakulta mezinárodních vztahů",
+   "web": "https://fmv.vse.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-vysoka-skola-ekonomicka-v-praze-fph",
+   "naziv": "Fakulta podnikohospodářská",
+   "web": "https://fph.vse.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://fph.vse.cz/studenti/doktorske-studium/studenti-pem/studijni-povinnosti-pem/velka-obhajoba-disertacni-prace-pem/",
+     "naslov": "Velká obhajoba disertační práce (PEM a EK) – Fakulta podnikohospodářská – Vysoká škola ekonomická v Praze",
+     "format": "html",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine"
+     ],
+     "godine": [],
+     "sha256": "e0f87e4b05ae822a31ef397fe9066ac5fa2bad9c9fcf968c39b3e65c67fbb23e"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "cz-vysoka-skola-ekonomicka-v-praze-nf",
+   "naziv": "Národohospodářská fakulta",
+   "web": "https://nf.vse.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://nf.vse.cz/wp-content/uploads/page/1069/Metodicke-pokyny-pro-psani-zaverecnych-praci-brezen-2024.pdf",
+     "naslov": "Metodické pokyny pro psaní bakalářských a diplomových prací na NF VŠE v Praze",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "5a52678abb94e02fc0d66cee0ed8ba293ddea4bc13f860670d023fb409b8edca"
+    },
+    {
+     "url": "https://nf.vse.cz/wp-content/uploads/2025_10_OD_Metodika-pro-psani-zaverecnych-praci.pdf",
+     "naslov": "Metodické pokyny pro psaní bakalářských a diplomových prací na NF VŠE v Praze",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "af0c3933e25c9525e29ea210f1464692d1cd240094320e2bbc33cdf43fa883b7"
+    },
+    {
+     "url": "https://nf.vse.cz/homepage/studenti/doktorske-studium/disertacni-prace-a-statni-doktorska-zkouska/",
+     "naslov": "Disertační práce a státní doktorská zkouška – Národohospodářská fakulta – Vysoká škola ekonomická v Praze",
+     "format": "html",
+     "oblik": [
+      "font",
+      "prored"
+     ],
+     "godine": [],
+     "sha256": "e2e4e8e070a6bd40e1db549e5fa565ec33cf2937ab5dd1422c65f2a6d4e6391f"
+    },
+    {
+     "url": "https://nf.vse.cz/wp-content/uploads/page/666/Nalezitosti-disertacni-prace.doc",
+     "naslov": "Náležitosti a formální úprava disertační práce (*.doc)",
+     "format": "word",
+     "oblik": [
+      "font",
+      "prored"
+     ],
+     "godine": [],
+     "sha256": "77a6eebcab70e5641bd5a4a58a5886c2713bc83d9837c4562224ddf7cece520e"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "cz-vysoka-skola-telesne-vychovy-a-sportu-palestra-sve",
+   "naziv": "Vysoká škola telesné výchovy a sportu Palestra",
+   "web": "http://vstvs.palestra.cz/",
+   "stranica": 108,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-archeologicky-ustav-av-cr-brno-sve",
+   "naziv": "Archeologický ústav AV ČR, Brno",
+   "web": "https://www.arub.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-vysoka-skola-umeleckoprumyslova-v-praze-sve",
+   "naziv": "Vysoká škola uměleckoprůmyslová v Praze",
+   "web": "https://www.umprum.cz/",
+   "stranica": 200,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-policejni-akademie-ceske-republiky-sve",
+   "naziv": "Policejní Akademie České Republiky",
+   "web": "http://www.polac.cz/",
+   "stranica": 3,
+   "zapreka": "trazi preglednik",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "cz-masaryk-university-sve",
+   "naziv": "Masaryk University",
+   "web": "https://www.muni.cz/",
+   "stranica": 200,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-masaryk-university-econ",
+   "naziv": "Ekonomicko-správní fakulta MU | MUNI ECON",
+   "web": "https://www.econ.muni.cz/",
+   "stranica": 182,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-masaryk-university-fi",
+   "naziv": "Fakulta informatiky",
+   "web": "https://www.fi.muni.cz/",
+   "stranica": 153,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.fi.muni.cz/studies/bachelor-diploma-theses/instructions.html",
+     "naslov": "Guidelines for writing bachelor’s and master’s theses | FI MU",
+     "format": "html",
+     "oblik": [
+      "font",
+      "prored",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "e44362bc6f3f6c126ebfa92cbc82b67ae5556a679f3bcf40145e7d3eccc3a9fc"
+    },
+    {
+     "url": "https://www.fi.muni.cz/studies/bachelor-diploma-theses/instructions.html.cs",
+     "naslov": "Pokyny k vypracování bakalářských a diplomových prací | FI MU",
+     "format": "html",
+     "oblik": [
+      "font",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "649314fa13e66cb9f557045de6d9f04bba4134b5011da391fab62984e2929652"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "cz-masaryk-university-fsps",
+   "naziv": "Fakulta sportovních studií",
+   "web": "https://www.fsps.muni.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-masaryk-university-fss",
+   "naziv": "Fakulta sociálních studií",
+   "web": "https://www.fss.muni.cz/",
+   "stranica": 200,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-masaryk-university-law",
+   "naziv": "Právnická fakulta",
+   "web": "https://www.law.muni.cz/",
+   "stranica": 170,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-masaryk-university-med",
+   "naziv": "Lékařská fakulta",
+   "web": "https://www.med.muni.cz/",
+   "stranica": 112,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-masaryk-university-ped",
+   "naziv": "Pedagogická fakulta",
+   "web": "https://www.ped.muni.cz/",
+   "stranica": 110,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-masaryk-university-pharm",
+   "naziv": "Farmaceutická fakulta",
+   "web": "https://www.pharm.muni.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.pharm.muni.cz/phd/phd-studenti/statni-zaverecna-zkouska/sablona-disertacni-prace",
+     "naslov": "Šablona disertační práce | Farmaceutická fakulta MU | MUNI PHARM",
+     "format": "html",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "3598cad89430041a931ce41f79a74105297f70526739694c49787391efe24cc3"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "cz-masaryk-university-phil",
+   "naziv": "Filozofická fakulta",
+   "web": "https://www.phil.muni.cz/",
+   "stranica": 200,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-masaryk-university-sci",
+   "naziv": "Přírodovědecká fakulta",
+   "web": "https://www.sci.muni.cz/",
+   "stranica": 185,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-technicka-univerzita-v-liberci-sve",
+   "naziv": "Technická univerzita v Liberci",
+   "web": "https://www.tul.cz/",
+   "stranica": 200,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-technicka-univerzita-v-liberci-art",
+   "naziv": "Faculty of Arts and Architecture",
+   "web": "https://art.tul.cz/",
+   "stranica": 28,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-technicka-univerzita-v-liberci-doc",
+   "naziv": "Fakulta umění a architektury",
+   "web": "https://doc.tul.cz/",
+   "stranica": 1,
+   "zapreka": "robots.txt ne dopusta",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "cz-technicka-univerzita-v-liberci-ef",
+   "naziv": "Ekonomická fakulta",
+   "web": "https://www.ef.tul.cz/",
+   "stranica": 82,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.ef.tul.cz/zpracovani-zaverecnych-praci",
+     "naslov": "Vše o zpracování závěrečných pracích - Ekonomická fakulta TUL",
+     "format": "html",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "059f573333c31331679a88a08e7d8e63bc2abd65443e1f9ab7761da2d0f4ca2e"
+    },
+    {
+     "url": "https://www.ef.tul.cz/en/zpracovani-zaverecnych-praci",
+     "naslov": "- Faculty of Economics TUL",
+     "format": "html",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "748dd8a4e2989e7da0e2c145fdb47fb21a04909ee07ac940437fac42042812a2"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "cz-technicka-univerzita-v-liberci-en",
+   "naziv": "Faculty of Textile Engineering",
+   "web": "https://en.shop.tul.cz/",
+   "stranica": 2,
+   "zapreka": "certifikat",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "cz-technicka-univerzita-v-liberci-fm",
+   "naziv": "Fakulta mechatroniky, informatiky a mezioborových studií",
+   "web": "https://www.fm.tul.cz/",
+   "stranica": 102,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-technicka-univerzita-v-liberci-fp",
+   "naziv": "Fakulta přírodovědně-humanitní a pedagogická",
+   "web": "https://www.fp.tul.cz/",
+   "stranica": 200,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-technicka-univerzita-v-liberci-fs",
+   "naziv": "Fakulta strojní",
+   "web": "https://www.fs.tul.cz/",
+   "stranica": 67,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-technicka-univerzita-v-liberci-ft",
+   "naziv": "Fakulta textilní",
+   "web": "https://www.ft.tul.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-technicka-univerzita-v-liberci-fzs",
+   "naziv": "Fakulta zdravotnických studií",
+   "web": "https://www.fzs.tul.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-technicka-univerzita-v-liberci-novy",
+   "naziv": "Faculty of Mechanical Engineering",
+   "web": "https://novy.tul.cz/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "cz-vum-s-r-o-sve",
+   "naziv": "VÚM s.r.o.",
+   "web": "http://www.vumlekarensky.cz/",
+   "stranica": 6,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-slezska-univerzita-v-opave-sve",
+   "naziv": "Slezská Univerzita v Opavě",
+   "web": "https://www.slu.cz/",
+   "stranica": 15,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-vysoka-skola-logistiky-sve",
+   "naziv": "Vysoká Skola Logistiky",
+   "web": "http://vslg.cz/",
+   "stranica": 102,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-ambis-vysoka-skola-a-s-sve",
+   "naziv": "AMBIS vysoká škola, a.s.",
+   "web": "https://www.ambis.cz/",
+   "stranica": 78,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-skoda-auto-vysoka-skola-sve",
+   "naziv": "Škoda Auto Vysoká škola",
+   "web": "https://www.savs.cz/",
+   "stranica": 106,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-ceska-krestanska-akademie-sve",
+   "naziv": "Česká Křesťanská Akademie",
+   "web": "http://www.krestanskaakademie.cz/",
+   "stranica": 62,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-jihoceska-univerzita-v-ceskych-budejovicich-sve",
+   "naziv": "Jihočeská univerzita v Českých Budějovicích",
+   "web": "https://www.jcu.cz/",
+   "stranica": 200,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-jihoceska-univerzita-v-ceskych-budejovicich-ef",
+   "naziv": "Ekonomická fakulta",
+   "web": "https://www.ef.jcu.cz/",
+   "stranica": 102,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-jihoceska-univerzita-v-ceskych-budejovicich-ff",
+   "naziv": "Filozofická fakulta",
+   "web": "https://www.ff.jcu.cz/",
+   "stranica": 122,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-jihoceska-univerzita-v-ceskych-budejovicich-frov",
+   "naziv": "Fakulta rybářství a ochrany vod",
+   "web": "https://www.frov.jcu.cz/",
+   "stranica": 102,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-jihoceska-univerzita-v-ceskych-budejovicich-fzt",
+   "naziv": "Fakulta zemědělská a technologická Faculty of Agriculture and Technology",
+   "web": "https://www.fzt.jcu.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-jihoceska-univerzita-v-ceskych-budejovicich-pf",
+   "naziv": "Pedagogická fakulta",
+   "web": "https://www.pf.jcu.cz/",
+   "stranica": 200,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-jihoceska-univerzita-v-ceskych-budejovicich-prf",
+   "naziv": "Přírodovědecká fakulta",
+   "web": "https://www.prf.jcu.cz/",
+   "stranica": 113,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.prf.jcu.cz/cz/fakulta/dokumenty/opatreni-prodekanu/p11",
+     "naslov": "P11 - o předkládání bakalářských, diplomových prací a rigorózních na Přírodovědecké fakultě JU - Přírodovědecká fakulta JU",
+     "format": "html",
+     "oblik": [
+      "font",
+      "prored",
+      "margine"
+     ],
+     "godine": [],
+     "sha256": "b9eaf66035780652ecf8f4b56f329cb03fca91afc5107499c6d46a5727126e44"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "cz-jihoceska-univerzita-v-ceskych-budejovicich-tf",
+   "naziv": "Teologická fakulta",
+   "web": "https://www.tf.jcu.cz/",
+   "stranica": 139,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://wiki.tf.jcu.cz/index.php/Form%C3%A1ln%C3%AD_po%C5%BEadavky_na_kvalifika%C4%8Dn%C3%AD_pr%C3%A1ci",
+     "naslov": "Formální požadavky na kvalifikační práci – TF WIKI",
+     "format": "html",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "2ceaf67aeb76baa043b9db772f5be1a140ad22ae781b7630ecd927bef7643ac8"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "cz-jihoceska-univerzita-v-ceskych-budejovicich-zf",
+   "naziv": "Fakulta zemědělská a technologická",
+   "web": "https://www.zf.jcu.cz/",
+   "stranica": 104,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-jihoceska-univerzita-v-ceskych-budejovicich-zsf",
+   "naziv": "Zdravotně sociální fakulta",
+   "web": "https://www.zsf.jcu.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-vysoke-uceni-technicke-v-brne-sve",
+   "naziv": "Vysoké Učení Technické v Brně",
+   "web": "https://www.vut.cz/",
+   "stranica": 200,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.fch.vut.cz/vav/rizeni/smernice-61-2017-vedecke-spisy-pdf-p234686",
+     "naslov": "Směrnice č. 61/2017: Vědecké spisy",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "286d0897d18998a66ee6011cea88da0115abd11bac14e1aa559fbc0e64109e09"
+    },
+    {
+     "url": "https://www.fch.vut.cz/studenti/studium/ban/typograficka-pravidla-pro-zpracovani-vskp-p171801",
+     "naslov": "typografická pravidla",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "0ccf3a2bd8d4096be66b3557c23a1844819fc6bb288a77653c12e181e616480d"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "cz-vysoke-uceni-technicke-v-brne-fa",
+   "naziv": "Fakulta architektury",
+   "web": "https://www.fa.vutbr.cz/",
+   "stranica": 134,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-vysoke-uceni-technicke-v-brne-favu",
+   "naziv": "Fakulta výtvarných umění",
+   "web": "https://www.favu.vutbr.cz/",
+   "stranica": 200,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-vysoke-uceni-technicke-v-brne-fce",
+   "naziv": "Fakulta stavební",
+   "web": "https://www.fce.vutbr.cz/",
+   "stranica": 200,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-vysoke-uceni-technicke-v-brne-fch",
+   "naziv": "Fakulta chemická",
+   "web": "https://www.fch.vutbr.cz/",
+   "stranica": 104,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-vysoke-uceni-technicke-v-brne-fekt",
+   "naziv": "Fakulta elektrotechniky a komunikačních technologií",
+   "web": "https://www.fekt.vut.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-vysoke-uceni-technicke-v-brne-fit",
+   "naziv": "Fakulta informačních technologií",
+   "web": "https://www.fit.vut.cz/",
+   "stranica": 103,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.fit.vut.cz/study/theses/theses-advice/",
+     "naslov": "Užitečné rady pro psaní práce",
+     "format": "html",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "cd9e2b17ea790874107205f9dd2d91cfd32a54f7d38c50439ef22b0119a8f2ae"
+    },
+    {
+     "url": "https://www.fit.vut.cz/study/theses/theses-advice/.en",
+     "naslov": "Useful advice for writing a thesis",
+     "format": "html",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "f96fbc6afba267c14beb0ae1044c95652e512bacf5c952a8a529ef86bdc8c292"
+    },
+    {
+     "url": "https://www.fit.vut.cz/study/theses/theses-advice/.cs",
+     "naslov": "Užitečné rady pro psaní práce",
+     "format": "html",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "00cea062fcaf649e3d6152384a3cb3c7695f99fd7b1eb177bb3eb9f00a130894"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "cz-vysoke-uceni-technicke-v-brne-fp",
+   "naziv": "Fakulta podnikatelská",
+   "web": "https://www.fp.vutbr.cz/",
+   "stranica": 119,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-vysoke-uceni-technicke-v-brne-fp-2",
+   "naziv": "Fakulta podnikatelská, VUT v Brně",
+   "web": "https://www.fp.vut.cz/",
+   "stranica": 117,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-vysoke-uceni-technicke-v-brne-fsi",
+   "naziv": "Fakulta strojního inženýrství",
+   "web": "https://www.fsi.vutbr.cz/",
+   "stranica": 104,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-vysoke-uceni-technicke-v-brne-vutbr",
+   "naziv": "Kolegium rektora",
+   "web": "https://www.vutbr.cz/",
+   "stranica": 200,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-center-for-economic-research-and-graduate-education-economic-sve",
+   "naziv": "Center for Economic Research and Graduate Education – Economics Institute",
+   "web": "http://www.cerge-ei.cz/",
+   "stranica": 122,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-vysoka-skola-ekonomie-a-managementu-sve",
+   "naziv": "Vysoká škola ekonomie a managementu",
+   "web": "https://www.vsem.cz/",
+   "stranica": 106,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-ustredni-vojenska-nemocnice-sve",
+   "naziv": "Ústřední Vojenská Nemocnice",
+   "web": "https://www.uvn.cz/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "cz-anglo-americka-vysoka-skola-sve",
+   "naziv": "Anglo-americká vysoká škola",
+   "web": "https://www.aauni.edu/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-pvsps-sve",
+   "naziv": "PVŠPS",
+   "web": "https://www.pvsps.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-ceske-vysoke-uceni-technicke-v-praze-sve",
+   "naziv": "České vysoké učení technické v Praze",
+   "web": "https://www.cvut.cz/",
+   "stranica": 200,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-ceske-vysoke-uceni-technicke-v-praze-fa",
+   "naziv": "Fakulta architektury (FA)",
+   "web": "https://www.fa.cvut.cz/",
+   "stranica": 102,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-ceske-vysoke-uceni-technicke-v-praze-fbmi",
+   "naziv": "Fakulta biomedicínského inženýrství (FBMI)",
+   "web": "https://www.fbmi.cvut.cz/",
+   "stranica": 126,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.fbmi.cvut.cz/cs/student/bakalarske-diplomove-prace",
+     "naslov": "BAKALÁŘSKÉ/DIPLOMOVÉ (ZÁVĚREČNÉ) PRÁCE v akademickém roce 2026/2027 | Fakulta biomedicínského inženýrství ČVUT v Praze",
+     "format": "html",
+     "oblik": [
+      "font",
+      "margine",
+      "opseg"
+     ],
+     "godine": [
+      2026
+     ],
+     "sha256": "727e23f28c8ff3c707cb1e0fe22f50ff21291352c27eff354355bd68e7450034"
+    },
+    {
+     "url": "https://www.fbmi.cvut.cz/cs/student/bakalarske-diplomove-prace-informace",
+     "naslov": "Bakalářské a diplomové práce | Fakulta biomedicínského inženýrství ČVUT v Praze",
+     "format": "html",
+     "oblik": [
+      "font",
+      "margine"
+     ],
+     "godine": [],
+     "sha256": "687afb76bfe0b6ba040b5de4516b98c0c2acff18d8cfd264c8e191088ddf3212"
+    },
+    {
+     "url": "https://www.fbmi.cvut.cz/index.php/cs/student/bakalarske-diplomove-prace",
+     "naslov": "BAKALÁŘSKÉ/DIPLOMOVÉ (ZÁVĚREČNÉ) PRÁCE v akademickém roce 2026/2027 | Fakulta biomedicínského inženýrství ČVUT v Praze",
+     "format": "html",
+     "oblik": [
+      "font",
+      "margine",
+      "opseg"
+     ],
+     "godine": [
+      2026
+     ],
+     "sha256": "be5a3fe3dd27821bcb00e7f9596486fa5b43488158f54fc083d1f61266a4313e"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "cz-ceske-vysoke-uceni-technicke-v-praze-fd",
+   "naziv": "Fakulta dopravní (FD)",
+   "web": "https://www.fd.cvut.cz/",
+   "stranica": 200,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-ceske-vysoke-uceni-technicke-v-praze-fel",
+   "naziv": "Fakulta elektrotechnická (FEL)",
+   "web": "https://www.fel.cvut.cz/",
+   "stranica": 9,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-ceske-vysoke-uceni-technicke-v-praze-fit",
+   "naziv": "Fakulta informačních technologií (FIT)",
+   "web": "https://fit.cvut.cz/",
+   "stranica": 200,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-ceske-vysoke-uceni-technicke-v-praze-fjfi",
+   "naziv": "Fakulta jaderná a fyzikálně inženýrská (FJFI)",
+   "web": "https://www.fjfi.cvut.cz/",
+   "stranica": 200,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-ceske-vysoke-uceni-technicke-v-praze-fs",
+   "naziv": "Fakulta strojní (FS)",
+   "web": "https://www.fs.cvut.cz/",
+   "stranica": 139,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-ceske-vysoke-uceni-technicke-v-praze-web",
+   "naziv": "Fakulta stavební (FSv)",
+   "web": "https://web.fsv.cvut.cz/",
+   "stranica": 2,
+   "zapreka": "prevelik ili krive vrste",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "cz-tiffin-university-prague-sve",
+   "naziv": "Tiffin University Prague",
+   "web": "http://tiffinprague.cz/",
+   "stranica": 2,
+   "zapreka": "tunnel error: unsuccessful",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "cz-brno-international-business-school-sve",
+   "naziv": "Brno International Business School",
+   "web": "http://www.bibs.cz/",
+   "stranica": 41,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-westmoravian-college-trebic-sve",
+   "naziv": "Westmoravian College Třebíč",
+   "web": "http://www.zmvs.cz/",
+   "stranica": 5,
+   "zapreka": "HTTP 403",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "cz-narodni-pedagogicky-institut-ceske-republiky-sve",
+   "naziv": "Národní pedagogický institut České republiky",
+   "web": "https://www.npi.cz/",
+   "stranica": 200,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-neisse-university-sve",
+   "naziv": "Neisse University",
+   "web": "https://www.neisse-uni.org/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "cz-vysoka-skola-evropskych-a-regionalnich-studii-sve",
+   "naziv": "Vysoká škola Evropských a Regionálních Studií",
+   "web": "https://vsers.cz/",
+   "stranica": 190,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-zapadoceska-univerzita-v-plzni-sve",
+   "naziv": "Západočeská univerzita v Plzni",
+   "web": "https://www.zcu.cz/",
+   "stranica": 200,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-zapadoceska-univerzita-v-plzni-fav",
+   "naziv": "Fakulta aplikovaných věd",
+   "web": "https://www.fav.zcu.cz/",
+   "stranica": 102,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-zapadoceska-univerzita-v-plzni-fdu",
+   "naziv": "Fakulta designu a umění Ladislava Sutnara",
+   "web": "https://www.fdu.zcu.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-zapadoceska-univerzita-v-plzni-fek",
+   "naziv": "Fakulta ekonomická ZČU v Plzni",
+   "web": "https://www.fek.zcu.cz/",
+   "stranica": 130,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://fek.zcu.cz/blob.php?table=internet_list&type=FileType&file=Data&name=FileName&idname=IDInternet&id=6262",
+     "naslov": "Metodika kvalifikačních prací na FEK",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "c96aab2639ecacdab91800c7465ebf67ab3d0563593c4b348ab74192d77fe437"
+    },
+    {
+     "url": "https://fek.zcu.cz/blob.php?table=internet_list&type=FileType&file=Data&name=FileName&idname=IDInternet&id=5592",
+     "naslov": "Doporučená šablona - diplomová práce (verze 10/2026)",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "ffa90ddffa0b6ca0d119bf0dfc97296e9aaff3eef4a13da501eba78a79ed4eba"
+    },
+    {
+     "url": "https://fek.zcu.cz/blob.php?table=internet_list&type=FileType&file=Data&name=FileName&idname=IDInternet&id=6324",
+     "naslov": "Metodická příručka k vypracování bakalářské a diplomové práce - aktuální (verze 11/2026)",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "9861c4c04b7cd311ed7fc7ed0ec6aa3ba5bfe9226e897143ab96529dc233cb9c"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "cz-zapadoceska-univerzita-v-plzni-fel",
+   "naziv": "Fakulta elektrotechnická",
+   "web": "https://www.fel.zcu.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-zapadoceska-univerzita-v-plzni-ff",
+   "naziv": "Fakulta filozofická",
+   "web": "https://www.ff.zcu.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-zapadoceska-univerzita-v-plzni-fpe",
+   "naziv": "Fakulta pedagogická ZČU",
+   "web": "https://www.fpe.zcu.cz/",
+   "stranica": 102,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-zapadoceska-univerzita-v-plzni-fpr",
+   "naziv": "Fakulta právnická",
+   "web": "https://www.fpr.zcu.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.fpr.zcu.cz/cs/Research/law.html",
+     "naslov": "Časopis Právnické listy",
+     "format": "html",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "15e4f77f27b3dc80c85f126364c3854d63d37d4ffb8a03e8b71e8047d17c368c"
+    },
+    {
+     "url": "https://www.fpr.zcu.cz/en/Research/law.html",
+     "naslov": "Journal Právnické listy",
+     "format": "html",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "d05d746bdc80f9f41fa96cbc86f1ef83b8daee4ba6e1cffb3d698d9841327445"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "cz-zapadoceska-univerzita-v-plzni-fst",
+   "naziv": "Fakulta strojní",
+   "web": "https://www.fst.zcu.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-zapadoceska-univerzita-v-plzni-fzs",
+   "naziv": "Fakulta zdravotnických studií",
+   "web": "https://www.fzs.zcu.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-ceska-zemedelska-univerzita-v-praze-sve",
+   "naziv": "Česká zemědělská univerzita v Praze",
+   "web": "https://www.czu.cz/",
+   "stranica": 200,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-ceska-zemedelska-univerzita-v-praze-af",
+   "naziv": "Fakulta agrobiologie, potravinových a přírodních zdrojů",
+   "web": "https://www.af.czu.cz/",
+   "stranica": 93,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.af.czu.cz/dl/41206?lang=cs",
+     "naslov": "Pokyny pro psaní diplomových prací na FAPPZ platné od r. 2021",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "4f0f66eb8718937a66a954db88c214c3a25f3cf9b1a1dc202f266f27d7b5052c"
+    },
+    {
+     "url": "https://www.af.czu.cz/dl/41205?lang=cs",
+     "naslov": "Pokyny pro psaní bakalářských prací na FAPPZ platné od r. 2021",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "2922365deb906189ef517958a590c16044edabc04596ccdce1dcfd088c904f29"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "cz-ceska-zemedelska-univerzita-v-praze-fld",
+   "naziv": "Fakulta lesnická a dřevařská",
+   "web": "https://www.fld.czu.cz/",
+   "stranica": 98,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.fld.czu.cz/dl/147210?lang=cs",
+     "naslov": "Metodické pokyny pro zpracování závěrečné práce (platné od AR 2025/2026)",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [
+      2025
+     ],
+     "sha256": "4134276ad7dfbd15408a8de361701a657db56ee804e6fd0d20961eebb9a19f78"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "cz-ceska-zemedelska-univerzita-v-praze-ftz",
+   "naziv": "Fakulta tropického zemědělství",
+   "web": "https://www.ftz.czu.cz/",
+   "stranica": 85,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.ftz.czu.cz/dl/48973?lang=cs",
+     "naslov": "Research proposal (metodika disertační práce)",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "7ca4ecf66173ccd9b1d59a20889d5bd6e03c83d02f33c5ec9b81ae180ec2e76e"
+    },
+    {
+     "url": "https://www.ftz.czu.cz/dl/126884?lang=cs",
+     "naslov": "PhD thesis guidelines 2024",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "e02269cd646159727c77ab842a1c082c12d910ac7b29568362a9925730db6ab4"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "cz-ceska-zemedelska-univerzita-v-praze-fzp",
+   "naziv": "Fakulta životního prostředí",
+   "web": "https://www.fzp.czu.cz/",
+   "stranica": 76,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-ceska-zemedelska-univerzita-v-praze-pef",
+   "naziv": "Provozně ekonomická fakulta",
+   "web": "https://www.pef.czu.cz/",
+   "stranica": 161,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.pef.czu.cz/dl/49535?lang=cs",
+     "naslov": "Požadavky pro předkládání diplomových prací PEF",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "066428fd5731acf326b7ddd53b727f723418e814e28d7c17884b7fdb73fdc278"
+    },
+    {
+     "url": "https://www.pef.czu.cz/dl/49534?lang=cs",
+     "naslov": "Požadavky pro předkládání bakalářských prací PEF",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "796e8f8d5d49e544fba316860822474b620937e7a111653dc4cd4ac236aac66c"
+    },
+    {
+     "url": "https://www.pef.czu.cz/dl/62520?lang=en",
+     "naslov": "Instructions for submitting a master thesis",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "79c50127d5cae222acb48eea616039ea21c783d7578cf0cac8a967b217f1fb37"
+    },
+    {
+     "url": "https://www.pef.czu.cz/dl/62519?lang=en",
+     "naslov": "Instructions for submitting a bachelor thesis",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "7c863df2bae6a29f83dce005d266ffb56681b5b459604aff2ea77864c6aa39ec"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "cz-ceska-zemedelska-univerzita-v-praze-tf",
+   "naziv": "Technická fakulta",
+   "web": "https://www.tf.czu.cz/",
+   "stranica": 81,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-university-of-new-york-in-prague-sve",
+   "naziv": "University of New York in Prague",
+   "web": "https://www.unyp.cz/",
+   "stranica": 103,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-vysoka-skola-obchodni-a-hotelova-sve",
+   "naziv": "Vysoká škola obchodní a hotelová",
+   "web": "http://www.hotskolabrno.cz/",
+   "stranica": 70,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-international-prague-university-sve",
+   "naziv": "International Prague University",
+   "web": "http://www.interpragueuniver.cz/",
+   "stranica": 87,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://praguniver.com/cs/doporuceni-pro-psani-seminarnich-a-diplomovych-praci/",
+     "naslov": "Doporučení pro psaní seminárních a diplomových prací | IEP",
+     "format": "html",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "ef884d28bb68723e82d0630636dc666e046b978778b4b754e3748a45823716ba"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "cz-vysoka-skola-newton-sve",
+   "naziv": "Vysoká škola NEWTON",
+   "web": "https://www.newton.university/",
+   "stranica": 200,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-univerzita-obrany-sve",
+   "naziv": "Univerzita Obrany",
+   "web": "https://www.unob.cz/",
+   "stranica": 200,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-univerzita-obrany-fvl",
+   "naziv": "Fakulta vojenského leadershipu",
+   "web": "https://fvl.unob.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-univerzita-obrany-fvt",
+   "naziv": "Fakulta vojenských technologií",
+   "web": "https://fvt.unob.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-univerzita-obrany-vlf",
+   "naziv": "Vojenská lékařská fakulta",
+   "web": "https://vlf.unob.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-univerzita-tomase-bati-ve-zline-sve",
+   "naziv": "Univerzita Tomáše Bati ve Zlíně",
+   "web": "https://www.utb.cz/",
+   "stranica": 200,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-univerzita-tomase-bati-ve-zline-fai",
+   "naziv": "Fakulta aplikované informatiky",
+   "web": "https://fai.utb.cz/",
+   "stranica": 103,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-univerzita-tomase-bati-ve-zline-fame",
+   "naziv": "Fakulta managementu a ekonomiky",
+   "web": "https://fame.utb.cz/",
+   "stranica": 102,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-univerzita-tomase-bati-ve-zline-fhs",
+   "naziv": "Fakulta humanitních studií",
+   "web": "https://fhs.utb.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-univerzita-tomase-bati-ve-zline-flkr",
+   "naziv": "Fakulta logistiky a krizového řízení",
+   "web": "https://flkr.utb.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-univerzita-tomase-bati-ve-zline-fmk",
+   "naziv": "Fakulta multimediálních komunikací",
+   "web": "https://fmk.utb.cz/",
+   "stranica": 200,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-univerzita-tomase-bati-ve-zline-ft",
+   "naziv": "Fakulta technologická",
+   "web": "https://ft.utb.cz/",
+   "stranica": 109,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-akademie-vytvarnych-umeni-v-praze-sve",
+   "naziv": "Akademie výtvarných umění v Praze",
+   "web": "https://www.avu.cz/",
+   "stranica": 103,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-univerzita-palackeho-v-olomouci-sve",
+   "naziv": "Univerzita Palackého v Olomouci",
+   "web": "https://www.upol.cz/",
+   "stranica": 200,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://historie.upol.cz/studijni-zalezitosti/zaverecne-prace/",
+     "naslov": "Závěrečné práce: Katedra historie",
+     "format": "html",
+     "oblik": [
+      "font",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "f1492260573330e1be5062a46e26928a62c8aa2ce58351450064bb42cc96462f"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "cz-univerzita-palackeho-v-olomouci-cmtf",
+   "naziv": "Cyrilometodějská teologická fakulta",
+   "web": "https://www.cmtf.upol.cz/",
+   "stranica": 102,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-univerzita-palackeho-v-olomouci-ff",
+   "naziv": "Filozofická fakulta",
+   "web": "https://www.ff.upol.cz/",
+   "stranica": 102,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-univerzita-palackeho-v-olomouci-ftk",
+   "naziv": "Fakulta tělesné kultury",
+   "web": "https://ftk.upol.cz/",
+   "stranica": 132,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-univerzita-palackeho-v-olomouci-fzv",
+   "naziv": "Fakulta zdravotnických věd",
+   "web": "https://www.fzv.upol.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-univerzita-palackeho-v-olomouci-lf",
+   "naziv": "Lékařská fakulta",
+   "web": "https://www.lf.upol.cz/",
+   "stranica": 102,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-univerzita-palackeho-v-olomouci-pdf",
+   "naziv": "Pedagogická fakulta",
+   "web": "https://www.pdf.upol.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-univerzita-palackeho-v-olomouci-pf",
+   "naziv": "Právnická fakulta",
+   "web": "https://www.pf.upol.cz/",
+   "stranica": 102,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-univerzita-palackeho-v-olomouci-prf",
+   "naziv": "Přírodovědecká fakulta",
+   "web": "https://www.prf.upol.cz/",
+   "stranica": 102,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-soukroma-vysoka-skola-ekonomicka-znojmo-sve",
+   "naziv": "Soukromá Vysoká Skola Ekonomická Znojmo",
+   "web": "http://www.svse.cz/",
+   "stranica": 84,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-vysoka-skola-obchodni-v-praze-sve",
+   "naziv": "Vysoká škola obchodní v Praze",
+   "web": "http://www.vso.cz/",
+   "stranica": 3,
+   "zapreka": "HTTP 403",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "cz-veterinarni-a-farmaceuticka-univerzita-brno-sve",
+   "naziv": "Veterinární a Farmaceutická Univerzita Brno",
+   "web": "https://www.vetuni.cz/",
+   "stranica": 6,
+   "zapreka": "connection closed before message completed",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "cz-univerzita-jana-evangelisty-purkyne-v-usti-nad-labem-sve",
+   "naziv": "Univerzita Jana Evangelisty Purkyně v Ústí nad Labem",
+   "web": "https://www.ujep.cz/",
+   "stranica": 200,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-univerzita-jana-evangelisty-purkyne-v-usti-nad-labem-en",
+   "naziv": "Faculty of Arts",
+   "web": "https://en.ff.ujep.cz/",
+   "stranica": 150,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-univerzita-jana-evangelisty-purkyne-v-usti-nad-labem-fse",
+   "naziv": "Faculty of Social and Economic Studies",
+   "web": "https://www.fse.ujep.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-univerzita-jana-evangelisty-purkyne-v-usti-nad-labem-fsi",
+   "naziv": "Faculty of Mechanical Engineering",
+   "web": "https://fsi.ujep.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://fsi.ujep.cz/wp-content/uploads/2025/11/SD_2_2025_P%C5%99%C3%ADloha-6-%C5%A0ablona-FSI-pro-z%C3%A1v%C4%9Bre%C4%8Dn%C3%A9-pr%C3%A1ce.docx",
+     "naslov": "Šablona FSI Pro závěrečné práce",
+     "format": "word",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "9a834010b0da4af2469ccec52bef0e7bf270cb9d13fa19ee2b7453e42e686786"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "cz-univerzita-jana-evangelisty-purkyne-v-usti-nad-labem-fud",
+   "naziv": "Faculty of Art and Design",
+   "web": "https://fud.ujep.cz/",
+   "stranica": 174,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-univerzita-jana-evangelisty-purkyne-v-usti-nad-labem-fzp",
+   "naziv": "Faculty of Environment",
+   "web": "https://www.fzp.ujep.cz/",
+   "stranica": 127,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.fzp.ujep.cz/wp-content/uploads/2022/03/SD2_2014.pdf",
+     "naslov": "2/2014 – Doporučené pokyny pro vypracování disertační práce a jejích tezí",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "4fad926a5955320dba80b30532f76bb8267ce097d9ccb03d92bb2f9e3238ba50"
+    },
+    {
+     "url": "https://www.fzp.ujep.cz/wp-content/uploads/2021/11/Smernice_PS_02_2021_POKYNY-PRO-VYPRACOV%C3%81N%C3%8D-BAKAL%C3%81%C5%98SK%C3%89-A-DIPLOMOV%C3%89-PR%C3%81CE-NA-F%C5%BDP-UJEP.pdf",
+     "naslov": "2/2021 – Pokyny pro vypracování bakalářské a diplomové práce na FŽP UJEP",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "a94b45c05ad008df69417e635784a26e4b0dfcae14708697568bdc4b3eb0d8c0"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "cz-univerzita-jana-evangelisty-purkyne-v-usti-nad-labem-fzs",
+   "naziv": "Faculty of Health Studies",
+   "web": "https://fzs.ujep.cz/",
+   "stranica": 158,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://fzs.ujep.cz/wp-content/uploads/pokyny-pro-zaverecne-prace-2024-11.pdf",
+     "naslov": "Nové pokyny pro zpracování kvalifikačních prací Nové pokyny pro zpracování kvalifikačních prací",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "ef529a63b29cd657d851ee3821527e935705a1d3a8ee3567e5b541ce169271fc"
+    },
+    {
+     "url": "https://fzs.ujep.cz/wp-content/uploads/smernice-dekana-c-11-2024-podpora-tvurci-cinnosti-ap-a-stimulace-kvalifikacniho-rustu.pdf",
+     "naslov": "Směrnice-děkana-č-11-2024_Podpora tvůrčí činnosti AP a stimulace kvalifikačního růstu",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "365f0f2986d6b5cfd0271f9483beb6ebfee37a41581578169bacf7c6e30288c7",
+     "sken": true
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "cz-univerzita-jana-evangelisty-purkyne-v-usti-nad-labem-pf",
+   "naziv": "Faculty of Education",
+   "web": "https://www.pf.ujep.cz/",
+   "stranica": 114,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-univerzita-jana-evangelisty-purkyne-v-usti-nad-labem-prf",
+   "naziv": "Faculty of Science",
+   "web": "https://prf.ujep.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-evropsky-polytechnicky-institut-sve",
+   "naziv": "Evropský Polytechnický Institut",
+   "web": "http://www.edukomplex.cz/",
+   "stranica": 2,
+   "zapreka": "certifikat",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "cz-karel-englis-college-sve",
+   "naziv": "Karel Englis College",
+   "web": "http://www.vske.cz/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "cz-mendelova-univerzita-v-brne-sve",
+   "naziv": "Mendelova univerzita v Brně",
+   "web": "https://mendelu.cz/",
+   "stranica": 200,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-mendelova-univerzita-v-brne-af",
+   "naziv": "Agronomická fakulta",
+   "web": "https://af.mendelu.cz/",
+   "stranica": 136,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://af.mendelu.cz/wp-content/uploads/2026/12/Template-of-the-thesis_2026-27.docx",
+     "naslov": "Template of the bachelor/master thesis",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [
+      2026
+     ],
+     "sha256": "cd168580130e90ee6ae595f884aca0be65bb2549b8308f7b6abd706cdbbe91c7"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "cz-mendelova-univerzita-v-brne-frrms",
+   "naziv": "Fakulta regionálního rozvoje a mezinárodních studií",
+   "web": "https://frrms.mendelu.cz/",
+   "stranica": 116,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-mendelova-univerzita-v-brne-ldf",
+   "naziv": "Lesnická a dřevařská fakulta",
+   "web": "https://ldf.mendelu.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-mendelova-univerzita-v-brne-pef",
+   "naziv": "Provozně ekonomická fakulta",
+   "web": "https://pef.mendelu.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-mendelova-univerzita-v-brne-zf",
+   "naziv": "Zahradnická fakulta",
+   "web": "https://zf.mendelu.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://zf.mendelu.cz/wp-content/uploads/2026/10/Metodicke-pokyny-k-psani-a-uprave-zaverecnych-praci-na-Zahradnicke-fakulte-Mendelovy-univerzity.pdf",
+     "naslov": "Metodické pokyny k psaní a úpravě závěrečných prací na Zahradnické fakultě Mendelovy univerzity.pdf",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "981da96ed526eb0ff2eaa6c1fb8808a2e770aed59fb9b01d4593635854211881"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "cz-vysoka-skola-aplikovaneho-prava-sve",
+   "naziv": "Vysoká Skola Aplikovaného Práva",
+   "web": "http://www.vsap.cz/",
+   "stranica": 3,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-institute-of-technology-and-business-sve",
+   "naziv": "Institute of Technology and Business",
+   "web": "http://www.vstecb.cz/",
+   "stranica": 97,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-vysoka-skola-polytechnicka-jihlava-sve",
+   "naziv": "Vysoká škola polytechnická Jihlava",
+   "web": "https://www.vspj.cz/",
+   "stranica": 200,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://kcr.vspj.cz/cs/soubor/stahnout/b9e7c558-9270-4842-b13a-79274952bbf0",
+     "naslov": "Šablona závěrečné práce (Word)",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "47dc51929921dd3a7ddb3ff79f5674971dc6b1404acb9f0eba758b4840310712"
+    },
+    {
+     "url": "https://kes.vspj.cz/cs/soubor/stahnout/3742cb878f18bea25667e756ed75434c",
+     "naslov": "Jak psát práce na VŠPJ: Typografická pravidla pro studenty VŠPJ",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "bbb71976d1f3b87dfbef2d763efeabd6c8d39b021f3455923da188e1f61c6823"
+    },
+    {
+     "url": "https://kcr.vspj.cz/cs/soubor/stahnout/2958415823a94b453be343ef9b8d279b",
+     "naslov": "Jak psát práce na VŠPJ (typografická pravidla)",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "f44298e1836d12452aea6c5b0be36135c8186e7517a6ee480ede71f801cda998"
+    },
+    {
+     "url": "https://ksp.vspj.cz/cs/soubor/stahnout/5beccb4d2d4071da4f7787dd741f6913",
+     "naslov": "Pokyn vedoucí KSP pro psaní odborného textu",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "0cda1c32c5d7c48e89f706da6340b9e7dd87694584b5f8fe1004a83cd8102c7c"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "cz-vskk-sve",
+   "naziv": "VSKK",
+   "web": "https://www.vskk.cz/",
+   "stranica": 11,
+   "zapreka": "ime ne postoji",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "cz-vysoka-skola-chemicko-technologicka-sve",
+   "naziv": "Vysoká škola chemicko-technologická",
+   "web": "https://www.vscht.cz/",
+   "stranica": 200,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-vysoka-skola-chemicko-technologicka-business",
+   "naziv": "School of Business",
+   "web": "https://business.vscht.cz/",
+   "stranica": 38,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-vysoka-skola-chemicko-technologicka-fchi",
+   "naziv": "Fakulta chemicko-inženýrská",
+   "web": "https://fchi.vscht.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-vysoka-skola-chemicko-technologicka-fcht",
+   "naziv": "Fakulta chemické technologie",
+   "web": "https://fcht.vscht.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-vysoka-skola-chemicko-technologicka-fpbt",
+   "naziv": "Fakulta potravinářské a biochemické technologie",
+   "web": "https://fpbt.vscht.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-vysoka-skola-chemicko-technologicka-ftop",
+   "naziv": "Fakulta technologie ochrany prostředí",
+   "web": "https://ftop.vscht.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-obchodni-akademie-sve",
+   "naziv": "Obchodní Akademie",
+   "web": "https://soavoshk.cz/",
+   "stranica": 102,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-vysoka-skola-zdravotnicka-sve",
+   "naziv": "Vysoká škola zdravotnická",
+   "web": "https://www.vszdrav.cz/",
+   "stranica": 112,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-univerzita-hradec-kralove-sve",
+   "naziv": "Univerzita Hradec Králové",
+   "web": "https://www.uhk.cz/",
+   "stranica": 200,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-univerzita-hradec-kralove-edu",
+   "naziv": "Fakulta informatiky a managementu",
+   "web": "https://edu.uhk.cz/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "cz-univerzita-hradec-kralove-hades",
+   "naziv": "Pedagogická fakulta",
+   "web": "https://hades.uhk.cz/",
+   "stranica": 13,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-univerzita-hradec-kralove-oliva",
+   "naziv": "FF∙News∙04/09 New Department of Psychology Launched at the Philosophical Faculty of UHK",
+   "web": "https://oliva.uhk.cz/",
+   "stranica": 2,
+   "zapreka": "certifikat",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "cz-univerzita-hradec-kralove-posta",
+   "naziv": "Filozofická fakulta",
+   "web": "https://posta.uhk.cz/",
+   "stranica": 7,
+   "zapreka": "trazi preglednik",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "cz-akademie-muzickych-umeni-v-pra-sve",
+   "naziv": "Akademie múzických umění v Pra",
+   "web": "https://www.amu.cz/",
+   "stranica": 102,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.amu.cz/sharepoint-file/download/L2thdGVkcmEtdGFuY2UtaGFtdS9XRUIvd2VieSBIQU1VL1bFoEtQIC0gdsO9bm9zIHJla3Rvcmt5IMSNLjIgMjAyMy9Ww71ub3MgMDJfMjAyMywgcHJhdmlkbGEgcHJvIHR2b3JidSBhIGplZG5vdG5vdSDDunByYXZ1IFbFoEtQLnBkZg==",
+     "naslov": "Výnosu rektorky č. 2/2023, kterým se upravují pravidla pro tvorbu a jednotnou úpravu písemných částí bakalářských, diplomových a disertačních prací na Akademii ",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine"
+     ],
+     "godine": [],
+     "sha256": "3c1343ff0902a392cbb9fbac4c84fcd7400eadb5b2b7fdfb0490439f3f929989"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "cz-akademie-muzickych-umeni-v-pra-damu",
+   "naziv": "Divadelní fakulta",
+   "web": "https://www.damu.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.damu.cz/cs/katedry-programy/katedra-vychovne-dramatiky/pro-studenty/zaverecne-prace/",
+     "naslov": "Závěrečné práce DAMU",
+     "format": "html",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "e79226babbec55e5931e3e65f82cabfc2f3a76d6f11cb7f9447328df99a94f7d"
+    },
+    {
+     "url": "https://www.damu.cz/cs/katedry-programy/katedra-teorie-a-kritiky/pro-studenty/statni-zaverecna-zkouska/",
+     "naslov": "Státní závěrečná zkouška DAMU",
+     "format": "html",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "a1b57295cf2a89f509f386916cedc13ba8d35b3f221e9b00efb1be4af7da5e78"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "cz-akademie-muzickych-umeni-v-pra-famu",
+   "naziv": "Filmová a televizní fakulta",
+   "web": "https://www.famu.cz/",
+   "stranica": 156,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.famu.cz/cs/studuji/studijni-oddeleni/vskp/",
+     "naslov": "Vysokoškolské kvalifikační práce (VŠKP) FAMU",
+     "format": "html",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "e442062f28200f54d9f64d3094524455f8a900c69c70892a116673055be67fe0"
+    },
+    {
+     "url": "https://www.famu.cz/en/students/registrar-s-office-regulations-and-forms/final-theses/?",
+     "naslov": "Final Theses FAMU",
+     "format": "html",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "9ec93bb8455e00f038a314742015c5b7d628f3eff36983e5d0ac630b20d8e36a"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "cz-akademie-muzickych-umeni-v-pra-hamu",
+   "naziv": "Hudební a taneční fakulta",
+   "web": "https://www.hamu.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-university-college-prague-sve",
+   "naziv": "University College Prague",
+   "web": "https://ucp.cz/",
+   "stranica": 23,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-vysoka-skola-banska-technicka-univerzita-ostrava-sve",
+   "naziv": "Vysoká škola báňská - Technická univerzita Ostrava",
+   "web": "https://www.vsb.cz/",
+   "stranica": 200,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-vysoka-skola-banska-technicka-univerzita-ostrava-ekf",
+   "naziv": "Ekonomická fakulta",
+   "web": "https://www.ekf.vsb.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-vysoka-skola-banska-technicka-univerzita-ostrava-fast",
+   "naziv": "Fakulta stavební",
+   "web": "https://www.fast.vsb.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-vysoka-skola-banska-technicka-univerzita-ostrava-fbi",
+   "naziv": "Fakulta bezpečnostního inženýrství",
+   "web": "https://www.fbi.vsb.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-vysoka-skola-banska-technicka-univerzita-ostrava-fei",
+   "naziv": "Fakulta elektrotechniky a informatiky",
+   "web": "https://www.fei.vsb.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.fei.vsb.cz/export/sites/fei/en/student/files/guidelines_for_writing_theses.pdf",
+     "naslov": "Binding Guidelines for Writing Bachelor’s/Master’s/PhD Theses",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "6740a1e55f534f3eec6dbd51695dd60fddaf22a93264fad581092b4b43ce3f42"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "cz-vysoka-skola-banska-technicka-univerzita-ostrava-fmt",
+   "naziv": "Fakulta materiálově-technologická",
+   "web": "https://www.fmt.vsb.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.fmt.vsb.cz/export/sites/fmt/cs/student/formulare/Doc/AR-2026_2027/Template_Master_Thesis.docx",
+     "naslov": "Template master thesis",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [
+      2026
+     ],
+     "sha256": "677f426964f8a50e70b36bcf0c5623175e60ea3d933dbd3c9cd7117c59df902e"
+    },
+    {
+     "url": "https://www.fmt.vsb.cz/export/sites/fmt/cs/student/formulare/Doc/AR-2026_2027/Template_Bachelor_Thesis.docx",
+     "naslov": "Template bachelor thesis",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [
+      2026
+     ],
+     "sha256": "e7712f894b8dc14877c869472c623903d23df69184927fbd56d082a8c652183f"
+    },
+    {
+     "url": "https://www.fmt.vsb.cz/export/sites/fmt/cs/student/formulare/Doc/AR-2026_2027/Sablona_Teze_disertacni-prace.docx",
+     "naslov": "Teze disertační práce",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [
+      2026
+     ],
+     "sha256": "74ed93fe08c1f8b2d3a91f3dde0ddaa7e602b1569a3ddafaf6baab5019544626"
+    },
+    {
+     "url": "https://www.fmt.vsb.cz/export/sites/fmt/cs/student/formulare/Doc/AR-2026_2027/Sablona_Rozprava_k_tematu_disertacni-prace.docx",
+     "naslov": "Rozprava k tématu disertační práce",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [
+      2026
+     ],
+     "sha256": "ac6aa4c00e555f8c8e726f3d0fd95ad987fbf31e9cf583350232ce14c6f9659b"
+    },
+    {
+     "url": "https://www.fmt.vsb.cz/export/sites/fmt/cs/student/formulare/Doc/AR-2026_2027/Sablona_Disertacni-prace.docx",
+     "naslov": "Disertační práce",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [
+      2026
+     ],
+     "sha256": "e87970fa22d7f14ac2df24c3baef63f9432f40de5826dbfdf151e9a87b8774cd"
+    },
+    {
+     "url": "https://www.fmt.vsb.cz/export/sites/fmt/cs/student/formulare/Doc/AR-2026_2027/Sablona_Diplomova-prace.docx",
+     "naslov": "Šablona k diplomové práci",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [
+      2026
+     ],
+     "sha256": "bde84e6ada81b669a196e8a2ab9e9429fdc4590348f68d96fffb5ed446e49ac3"
+    },
+    {
+     "url": "https://www.fmt.vsb.cz/export/sites/fmt/cs/student/formulare/Doc/AR-2022_2023/Guide_for_the_elaboration_of_masters_theses_2022_2023.pdf",
+     "naslov": "Guide for the Elaboration of Master’s Theses",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [
+      2022
+     ],
+     "sha256": "430090cdf1a83002039da4b49f95f7517f1aabf7b2a64b261782bae177199b21"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "cz-vysoka-skola-banska-technicka-univerzita-ostrava-fs",
+   "naziv": "Fakulta strojní",
+   "web": "https://www.fs.vsb.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-vysoka-skola-banska-technicka-univerzita-ostrava-hgf",
+   "naziv": "Hornicko-geologická fakulta",
+   "web": "https://www.hgf.vsb.cz/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "cz-vysoka-skola-banska-technicka-univerzita-ostrava-profily",
+   "naziv": "Kolegium rektora",
+   "web": "https://profily.vsb.cz/",
+   "stranica": 4,
+   "zapreka": "robots.txt ne dopusta",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  }
+ ]
+}

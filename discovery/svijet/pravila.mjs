@@ -17,9 +17,19 @@ import { izvuciPravila } from './izvuci.mjs';
 const MAPA = dirname(fileURLToPath(import.meta.url));
 /** Povecaj kad se promijeni nacin izvlacenja: tada se i nepromijenjeni dokumenti citaju ponovno. */
 export const INACICA = 3;
-const RJECNIK = { hr: 'hrv', bs: 'bos', sr: 'srp+srp_latn', cnr: 'srp_latn+srp', sl: 'slv', mk: 'mkd', en: 'eng' };
+const RJECNIK = { hr: 'hrv', bs: 'bos', sr: 'srp+srp_latn', cnr: 'srp_latn+srp', sl: 'slv', mk: 'mkd', cs: 'ces', tr: 'tur', pt: 'por', pl: 'pol', en: 'eng' };
 const STRANICA_SKENA = 40;
 const RADNIKA = 12;
+
+/**
+ * Zastita od robota uz odgovor 200 salje stranicu "One moment, please..." umjesto dokumenta. To nije dokument
+ * bez pravila nego nedostupan dokument; bez ove provjere novi bi krug izbrisao vec poznate vrijednosti.
+ */
+export function stranicaUmjestoDokumenta({ url, contentType, bytes }) {
+  if (!/html/i.test(contentType ?? '')) return false;
+  if (/\.(?:pdf|docx?|odt|rtf)$/i.test(new URL(url).pathname)) return true;
+  return /<title>\s*(?:one moment|just a moment|attention required|checking your browser)/i.test(Buffer.from(bytes.subarray(0, 20_000)).toString('latin1'));
+}
 
 /** Jedan dokument: { pravila, sporno } uz oznaku kako je procitan, ili zapreka. */
 export async function procitajDokument(got, jezik, { reader, citacSkena }) {
@@ -64,6 +74,7 @@ async function main() {
       // Privremeno nedostupan dokument zadrzava ono sto je o njemu vec poznato.
       if (got.kind === 'nestalo') { novo.set(kljuc(d), { ...(staro.get(kljuc(d)) ?? { ...d, sha256: null }), nestalo: true }); continue; }
       if (got.kind !== 'dohvaceno') { if (!staro.has(kljuc(d))) novo.set(kljuc(d), { ...d, sha256: null, zapreka: got.reason ?? got.kind }); continue; }
+      if (stranicaUmjestoDokumenta({ ...got, url: d.url })) { if (!staro.has(kljuc(d))) novo.set(kljuc(d), { ...d, sha256: null, zapreka: 'poslužitelj šalje stranicu za provjeru posjetitelja' }); continue; }
       const otisak = sha256(got.bytes); const isti = staro.get(kljuc(d));
       if (isti?.sha256 === otisak && prije.inacica === INACICA && !isti.zapreka && !isti.nestalo) continue;
       novo.set(kljuc(d), { ...d, sha256: otisak, ...await procitajDokument(got, jezici.get(d.id), { reader, citacSkena }).catch((e) => ({ zapreka: String(e.message).slice(0, 120) })) });

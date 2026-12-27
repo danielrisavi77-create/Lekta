@@ -1,0 +1,35 @@
+/** Ustanove visokog obrazovanja jedne drzave iz registra ROR (https://ror.org, CC0, bez kljuca). */
+/** Registar pod "obrazovanje" vodi i vrtice, srednje skole i domove; ustanova visokog obrazovanja vidi se po nazivu. */
+export const VISOKO = /universi|univerz|uniwersy|sveučili|veleučili|visoka|visoko|vysok|hochschule|akadem|academ|politechni|polytechni|politecnic|politekni|politécnic|institut|sekolah tinggi|fakult|facult|főiskola|egyetem|teológi|višja|business school|college|école|escuela superior|faculdade|centro universit|üniversite|університет|інститут|академі|大学|学院|wyższ|uczelni|yüksekokul|enstitü|escola superior|seminári|higher education|graduate school/i;
+const NIZE = /high school|lisesi|liceum|gymn[aá]zi|mateřsk|základní|střední|\bMŠ |hospital|dětsk|diagnostický|szkoł[ay] podstawow|przedszkol|colégio|ensino médio|directorate|anadolu lisesi/i;
+/** Ustanova upisana samo kraticom (SGH, FGV, CEFET-MG) ostaje: ispada tek ono sto se samo predstavlja kao niza skola. */
+export const mozeBitiVisoko = (o) => o.names.some((n) => VISOKO.test(n.value)) || !o.names.some((n) => NIZE.test(n.value));
+// Listanje ROR-a ponavlja i preskace zapise (HR: 54 od 61), pa se svaka drzava dijeli po pocetku oznake dok odgovor ne stane na jednu stranicu.
+const ZNAKOVI = [...'0123456789abcdefghjkmnpqrstvwxyz'];
+
+async function upit(drzava, pocetak) {
+  const uvjet = encodeURIComponent(`id:https\\:\\/\\/ror.org\\/${pocetak}*`);
+  const adresa = `https://api.ror.org/v2/organizations?filter=types:education,status:active,country.country_code:${drzava}&query.advanced=${uvjet}`;
+  for (let pokusaj = 0; ; pokusaj += 1) {
+    const r = await fetch(adresa).catch(() => null);
+    if (r?.ok) return r.json();
+    if (pokusaj === 9) throw new Error(`ROR ${drzava} ${pocetak}: ${r?.status ?? 'mreza'}`);
+    await new Promise((ok) => setTimeout(ok, Math.min(60_000, 2000 * 2 ** pokusaj)));
+  }
+}
+
+export async function ustanove(drzava) {
+  const nadjeno = new Map();
+  const red = ['0'];
+  let ukupno = 0;
+  while (red.length) {
+    await Promise.all(red.splice(0, 6).map(async (pocetak) => {
+      const o = await upit(drzava, pocetak);
+      if (pocetak === '0') ukupno = o.number_of_results;
+      if (o.number_of_results > o.items.length) red.push(...ZNAKOVI.map((z) => pocetak + z));
+      else for (const x of o.items) nadjeno.set(x.id, x);
+    }));
+  }
+  if (nadjeno.size !== ukupno) throw new Error(`ROR ${drzava}: ${nadjeno.size} od ${ukupno} ustanova`);
+  return [...nadjeno.values()];
+}

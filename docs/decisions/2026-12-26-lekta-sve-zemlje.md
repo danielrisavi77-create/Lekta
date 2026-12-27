@@ -24,6 +24,23 @@ Iste sastavnice, prije povezivanja. "S pravilima" je broj sastavnica za koje cra
 
 Na neovisnom mjerilu (`discovery/svijet-provjera`) isti dokument nadje sporiji 8 od 18 u BiH i 0 od 10 u Sloveniji, a brzi 7 i 2. Nijedan nije dovoljan sam, a zajedno pokrivaju znatno vise; zato rade nad istim popisom i istim rjecnikom.
 
+## Ceska, Poljska, Brazil i Turska, 27. 12. 2026.
+
+Prve zemlje obradene samo brzim putem: popis, brzi krug, spajanje, izvlacenje.
+
+| | Ustanove | Sastavnice | S pravilima | Dokumenti | Barem jedna vrijednost | Barem tri | Nedostupno |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Ceska | 79 | 233 | 40 | 82 | 34 | 20 | 20 |
+| Poljska | 314 | 1002 | 102 | 183 | 96 | 62 | 260 |
+| Brazil | 602 | 1170 | 136 | 289 | 118 | 87 | 403 |
+| Turska | 235 | 1933 | 156 | 368 | 145 | 106 | 331 |
+
+Uz sastavnice stoji i sama ustanova, jer pravila cesto izda sveuciliste ili zajednicki doktorski ured. "Nedostupno" je najcesce posluzitelj koji ne odgovara iz inozemstva; takva se sastavnica ne vodi kao da nema pravila. Neovisno mjerilo za ove cetiri zemlje jos ne postoji, pa se ne zna koliko pravilnika nedostaje.
+
+Neki posluzitelji pod opterecenjem umjesto PDF-a posalju stranicu za provjeru posjetitelja. Takav se odgovor vodi kao zapreka i ne brise vec poznate vrijednosti.
+
+Upute autorima casopisa i gotovi radovi studenata ne ulaze u nalaze. Osobna imena i e-posta uklanjaju se iz naziva i citata (`discovery/svijet/osobe.mjs`); popis imena nije potpun, pa se nova zemlja prije spajanja i pregleda.
+
 ## Granice
 
 - Nalaz je kandidat. Nista se iz njega ne boduje dok vlasnik ne potvrdi pravilo s izvorom, stranicom i citatom.

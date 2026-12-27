@@ -1,10 +1,12 @@
 import { describe, expect, it } from 'vitest';
 // @ts-expect-error alat je obican .mjs bez tipova
+import { mozeBitiVisoko } from '../scripts/svijet-crawler/registar.mjs';
+// @ts-expect-error alat je obican .mjs bez tipova
 import { bezPonavljanja, imaPravila, oblikovanje, pretraziSastavnicu } from '../discovery/svijet/pretrazi.mjs';
 // @ts-expect-error alat je obican .mjs bez tipova
 import { jePravilo, sastaviPojmove, svedi, vrijednost } from '../discovery/svijet/pojmovi.mjs';
 // @ts-expect-error alat je obican .mjs bez tipova
-import { urediJedinice } from '../discovery/svijet/jedinice.mjs';
+import { jedanPoNazivu, urediJedinice } from '../discovery/svijet/jedinice.mjs';
 
 const pojmovi = sastaviPojmove(['bs', 'sr', 'sl', 'en']);
 const html = (naslov: string, tijelo: string) => ({ contentType: 'text/html', bytes: new TextEncoder().encode(`<title>${naslov}</title>${tijelo}`) });
@@ -88,6 +90,20 @@ describe('pretrazivac pravila za bilo koju zemlju', () => {
 
 describe('popis jedinica', () => {
   const s = (id: string, web: string, ostalo = {}) => ({ id, naziv: id, web, ...ostalo });
+  it('isti fakultet na pomocnoj adresi broji se jednom, a naziv je bez HTML zapisa', () => {
+    const [u] = jedanPoNazivu([{ id: 'xx-a', sastavnice: [
+      { id: 'xx-a-sve', naziv: 'A', web: 'https://a.xx/' },
+      { id: 'xx-a-diplomky', naziv: 'Fakulta umění', web: 'https://diplomky.fu.a.xx/' },
+      { id: 'xx-a-fu', naziv: 'Fakulta um&#283;n&iacute;', web: 'https://fu.a.xx/' },
+      { id: 'xx-a-lf', naziv: '2. l&eacute;ka&#345;sk&aacute; fakulta', web: 'https://lf.a.xx/' },
+    ] }]);
+    expect(u.sastavnice.map((s: { id: string; naziv: string }) => [s.id, s.naziv])).toEqual([['xx-a-sve', 'A'], ['xx-a-fu', 'Fakulta umění'], ['xx-a-lf', '2. lékařská fakulta']]);
+  });
+  it('vrtic i srednja skola iz registra nisu ustanove visokog obrazovanja, a kratica ostaje', () => {
+    const smije = (...n: string[]) => mozeBitiVisoko({ names: n.map((value) => ({ value })) });
+    expect([smije('Univerzita Karlova'), smije('SGH', 'SGH Warsaw School of Economics'), smije('CEFET-MG'), smije('Akademie a Mateřská škola')]).toEqual([true, true, true, true]);
+    expect([smije('MŠ Na Smetance'), smije('Gymnázium Žamberk'), smije('Eskişehir Anadolu Lisesi')]).toEqual([false, false, false]);
+  });
   it('fakultet drugog sveucilista ide svojoj ustanovi, a svaka oznaka je jedinstvena', () => {
     const uredeno = urediJedinice([
       { id: 'xx-a', sastavnice: [s('xx-a-sve', 'https://www.a.xx/'), s('xx-a-fk', 'https://www.fk.a.xx/'), s('xx-a-fk', 'https://fk.b.xx/'), s('xx-a-fs', 'https://fs.b.xx/'), s('xx-a-fk', 'https://fk.edu.xx/')] },
