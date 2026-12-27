@@ -2744,7 +2744,8 @@ export function syncHeadingSizes(documentXml:string,stylesXml:string,sizes:Reado
   const cover=coverOf(rows);
   for(const p of rows.reverse()) {
     const level=p.headingLevel;
-    if(!level || p.inTextBox || p.bidi || !p.text || cover.has(p.index) || isFrontMatterHeading(p.text)) continue;
+    if(!level || p.inTextBox || p.bidi || !p.text || cover.has(p.index)) continue;
+    if(isFrontMatterHeading(p.text)) continue;
     const size=sizes.get(level);
     if(!size || !Number.isInteger(size) || size<2 || size>1638) continue;
     const old=documentXml.slice(p.start,p.end);

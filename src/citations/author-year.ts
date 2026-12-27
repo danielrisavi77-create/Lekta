@@ -187,7 +187,7 @@ export function referenceOrderBreaks(entries: readonly {author?:string;p:number}
   const group = between.some(p => p.text.length < 65 && !/[?!@/]/.test(p.text) && bibliographySubheading(sectionName(p.text)));
   // Izričito označena zasebna skupina, ne napomena unutar pojedinog zapisa.
   const optional=between.some(p=>/^Opcijski \(za dio o [\p{L} -]{3,80}\)$/u.test(p.text.trim()));
-  if (!group && !optional && previous && previous.localeCompare(name, 'hr') > 0) breaks.push(entry.p);
+  if (!group && previous && !optional && previous.localeCompare(name, 'hr') > 0) breaks.push(entry.p);
   previous = name;
   from = entry.p;
  }
