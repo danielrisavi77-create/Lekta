@@ -52,13 +52,19 @@ export function vrstaDokumenta(b: Uint8Array): Vrsta | null {
 
 const WordExtractor = createRequire(import.meta.url)('word-extractor') as new () => { extract(b: Buffer): Promise<{ getBody(): string }> };
 
+/** Uputa cesto stoji u harmonici koja je do klika sakrivena, a neki sustavi znakove kodiraju dvaput ("&amp;ntilde;"). */
+const otvoreno = (html: string): string => html.replace(/&amp;(?=[a-z]{2,8};|#\d{2,5};)/gi, '&')
+  .replace(/<details\b(?![^>]*\bopen\b)/gi, '<details open')
+  .replace(/(<(?:div|section|article|ul|ol|li|p|dd|table|tbody|tr)\b[^>]*?)\s(?:hidden(?:="[^"]*")?|aria-hidden="true")(?=[\s>])/gi, '$1')
+  .replace(/\b(?:display\s*:\s*none|visibility\s*:\s*hidden)/gi, 'color:inherit');
+
 /** Tekst po cjelinama: stranice PDF-a, odnosno neprazni odlomci Worda (brojeni od 1). */
 export async function cjeline(bytes: Uint8Array, vrsta: Vrsta): Promise<string[]> {
   if (vrsta === 'pdf') {
     const { text } = await extractText(await getDocumentProxy(new Uint8Array(bytes), { cMapUrl: TABLICE_ZNAKOVA }), { mergePages: false });
     return text;
   }
-  if (vrsta === 'html') return htmlText(new TextDecoder().decode(bytes)).split(/\n+/).map((r) => r.trim()).filter(Boolean);
+  if (vrsta === 'html') return htmlText(otvoreno(new TextDecoder().decode(bytes))).split(/\n+/).map((r) => r.trim()).filter(Boolean);
   if (vrsta === 'doc') {
     return (await new WordExtractor().extract(Buffer.from(bytes))).getBody().split(/\r?\n/).filter((r) => r.trim());
   }
@@ -182,6 +188,24 @@ const NJEMACKI: Record<string, RegExp> = {
   'doktorski': /dissertation|doktor|promotion|\bph\.? ?d\b|doctoral/g,
 };
 const PO_ZEMLJI: Record<string, Record<string, RegExp>> = {
+  fr: {
+    'seminarski': /travaux? (?:de séminaire|universitaire|écrit)|documents? universitaire|mini-mémoire|term paper/g,
+    'završni': /licence|bachelor|mémoire|documents? universitaire/g,
+    'magistarski': /master|maîtrise|mémoire|\bthèses?\b|diplôme d.état|capstone|documents? universitaire/g,
+    'doktorski': /doctora|\bthèses?\b|\bph\.? ?d\b/g,
+  },
+  es: {
+    'seminarski': /trabajos? de curso|trabajo académico|treball de curs/g,
+    'završni': /fin(?:al)? de (?:grado|carrera|grao|estudios)|\bgrados?\b|\btrabajos? fin\b|\btfg\b|treballs? (?:de )?fi(?:nal)? de grau|traballos? (?:de )?fin de grao|bachelor/g,
+    'magistarski': /m[áàa]ster|\btfm\b|mestrado|m[áa]xister/g,
+    'doktorski': /tesis|tesi doctoral|doctora|doutora/g,
+  },
+  it: {
+    'seminarski': /tesin[ae]|elaborat[io] scritt|relazion[ei] scritt|\bscritt[oi]\b/g,
+    'završni': /prov[ae] final|elaborat[oi]|\bscritt[oi]\b|triennal|\btesi\b|laurea|bachelor/g,
+    'magistarski': /magistral|\bscritt[oi]\b|specialistic|specializzazione|\btesi\b|laurea|licenza|\bmaster\b/g,
+    'doktorski': /dottorat|\btesi\b|ph\.? ?d\b/g,
+  },
   de: NJEMACKI,
   at: NJEMACKI,
   ch: {
@@ -189,6 +213,14 @@ const PO_ZEMLJI: Record<string, Record<string, RegExp>> = {
     'završni': /bachelor|(?:abschluss|qualifikations|diplom)-?arbeit|(?:wissenschaftlich|schriftlich)[a-z]* arbeit|thes[ie]s\b|travaux? de (?:bachelor|dipl[oô]me)|mémoire|lavoro di (?:bachelor|diploma)/g,
     'magistarski': /master|maîtrise|(?:abschluss|qualifikations|diplom)-?arbeit|(?:wissenschaftlich|schriftlich)[a-z]* arbeit|thes[ie]s\b|mémoire|lavoro di master/g,
     'doktorski': /dissertation|doktor|promotion|doctorat|\bthèses?\b|dottorat|\bph\.? ?d\b|doctoral/g,
+  },
+  hu: {
+    'seminarski': /szemin[aá]riumi|[eé]vfolyamdolgozat|h[aá]zi ?dolgozat|term paper|seminar paper/g,
+    // "Szakdolgozat" je zavrsni rad prvostupnickog studija, a na nedijeljenom studiju i magistarskog.
+    'završni': /szakdolgozat|z[aá]r[oó]dolgozat|alapk[eé]pz|bachelor|\bba\b|\bbsc\b|\bthes[ie]s\b/g,
+    'diplomski': /diploma(?:munk|terv|dolgozat)|mesterk[eé]pz|szakdolgozat|master|\bma\b|\bmsc\b|\bthes[ie]s\b/g,
+    'specijalistički': /szakir[aá]ny[uú]|szakdolgozat/g,
+    'doktorski': /doktori|doctoral|disszert[aá]ci|[eé]rtekez[eé]s|\bph\.? ?d\b|dissertation/g,
   },
   in: {
     'seminarski': /seminar|term paper/g,
@@ -218,6 +250,8 @@ const SKUPNI: [RegExp, (v: string) => boolean][] = [
 ];
 /** "Zavrsni rad na (osnovnim i) master studijama": dokument o zavrsnom radu ureduje i master. */
 const ZAVRSNI_NA_MASTERU = /(?:завршн|zavr[šs]n)\p{L}* (?:рад|rad)\p{L}* (?:на|na) (?:\p{L}+ (?:и|i) )?(?:мастер|master|магист|magist)/u;
+/** "Szakdolgozat/diplomamunka", "szakdolgozat (vagy) diplomaterv": madarski propis koji oba rada navodi zajedno ureduje i zavrsni i diplomski. */
+const ZAJEDNO_HU = /szakdolgozat\p{L}*(?:\s*[/,]\s*|\s+(?:\(?vagy\)?|és)\s+)diploma(?:munk|terv|dolgozat)/u;
 /** Toliko spomena u tekstu znaci da dokument vrstu rada ureduje, a ne da je samo spominje. */
 const UREDJUJE = 10;
 
@@ -231,7 +265,8 @@ export function pokrivaVrstu(vrsta: string, url: string, dijelovi: readonly stri
   const spomeni = Object.entries(PO_ZEMLJI[zemlja] ?? KORIJENI).map(([v, re]) => ({ v, uImenu: (ime.match(re) ?? []).length > 0 || Boolean(KRATICE[v]?.test(ime)), n: (tekst.match(re) ?? []).length }));
   const skupno = (v: string): boolean => SKUPNI.some(([re, vrijedi]) => re.test(ime) && vrijedi(v));
   const uredjuje = spomeni.filter((s) => s.uImenu || s.n >= UREDJUJE || (s.n > 0 && skupno(s.v))
-    || (s.v === 'magistarski' && ZAVRSNI_NA_MASTERU.test(tekst)));
+    || (s.v === 'magistarski' && ZAVRSNI_NA_MASTERU.test(tekst))
+    || (zemlja === 'hu' && (s.v === 'završni' || s.v === 'diplomski') && ZAJEDNO_HU.test(tekst)));
   // Kratka uputa bez vrste u imenu odnosi se na onu koju jedinu ili najcesce spominje.
   const najvise = Math.max(...spomeni.map((s) => s.n));
   // Uputa koja ne imenuje nijednu vrstu ("Uputstvo za pisanje rada") vrijedi za sve radove.

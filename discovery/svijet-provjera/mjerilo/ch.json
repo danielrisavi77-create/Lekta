@@ -1,0 +1,298 @@
+{
+ "zemlja": "CH",
+ "fakulteti": [
+  {
+   "id": "ch-lu-wf",
+   "naziv": "Wirtschaftswissenschaftliche Fakultät",
+   "sveuciliste": "Universität Luzern",
+   "web": "https://www.unilu.ch/fakultaeten/wf/uebersicht/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Predlošci za disertacije razlikuju naslovnice monografije i zbirke članaka te određuju uvez primjeraka.",
+   "upute": [
+    {
+     "url": "https://www.unilu.ch/fileadmin/fakultaeten/wf/Dekanat/Dok/Reglemente_Merkblaetter/VL_Titelblaetter_Dissertation_V2_neuesCD.docx",
+     "sha": "b81ffd519873f46dacb5c1e8",
+     "vrsta": "doktorski",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.unilu.ch/studium/studienangebot/doktorat/wirtschaftswissenschaftliche-fakultaet/organisatorisches/"
+    }
+   ]
+  },
+  {
+   "id": "ch-lu-tf",
+   "naziv": "Theologische Fakultät",
+   "sveuciliste": "Universität Luzern",
+   "web": "https://www.unilu.ch/fakultaeten/tf/uebersicht/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Opseg disertacije procjenjuje se po stranicama i znakovima. To je jedna vrsta zahtjeva.",
+   "upute": [
+    {
+     "url": "https://www.unilu.ch/fileadmin/fakultaeten/tf/Dekanat/dok/Reglemente_Merkblaetter_Formulare/TF_Wegleitung-zur-Promotionsordnung_16-10-2007.pdf",
+     "sha": "e9d68d69e79c64e1307d0690",
+     "vrsta": "doktorski",
+     "oblikovanje": false,
+     "nacin": "web",
+     "nadjenoNa": "https://www.unilu.ch/studium/studienangebot/doktorat/theologische-fakultaet/"
+    }
+   ]
+  },
+  {
+   "id": "ch-fr-eduform",
+   "naziv": "Fakultät für Erziehungs- und Bildungswissenschaften",
+   "sveuciliste": "Université de Fribourg / Universität Freiburg",
+   "web": "https://www.unifr.ch/eduform/de/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Doktorat i diplomski rad imaju obveznu naslovnicu i numeraciju stranica. Za diplomski se u pravilu traži obostrani ispis.",
+   "upute": [
+    {
+     "url": "https://www.unifr.ch/eduform/assets/public/files/Doctorat/Lignes%20directrices%20D%C3%A9p%C3%B4t%20Publication%20th%C3%A8se%2020250903.pdf",
+     "sha": "1fbda4f327a6f3086eec4f06",
+     "vrsta": "doktorski",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.unifr.ch/eduform/de/studium/doctorat.html"
+    },
+    {
+     "url": "https://www.unifr.ch/eduform/assets/public/files/Master/Lignes%20directrices%20D%C3%A9p%C3%B4t%20m%C3%A9moire%20Master_19.03.2026.pdf",
+     "sha": "6bb3fb008ac9585c1c121ead",
+     "vrsta": "diplomski",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.unifr.ch/eduform/de/studium/mein-studium/bachelor-und-masterarbeit.html"
+    }
+   ]
+  },
+  {
+   "id": "ch-unil-hec",
+   "naziv": "Faculté des hautes études commerciales",
+   "sveuciliste": "Université de Lausanne",
+   "web": "https://www.unil.ch/hec/fr/home.html",
+   "ishod": "nema",
+   "provjereno": "2026-12-27",
+   "biljeska": "Na pregledanim stranicama o studiju i ispitima nisu nađene upute za izradu rada.",
+   "upute": [],
+   "pregledano": [
+    "https://www.unil.ch/hec/fr/home/menuinst/recherche/ecole-doctorale.html",
+    "https://www.unil.ch/hec/fr/home/ressources/intranet/espace-etudiant/enseignement-bachelor/plans-et-reglements-d-etudes.html",
+    "https://www.unil.ch/hec/fr/home/menuinst/faculte/reglements-et-directives.html"
+   ]
+  },
+  {
+   "id": "ch-unil-ftsr",
+   "naziv": "Faculté de théologie et de sciences des religions",
+   "sveuciliste": "Université de Lausanne",
+   "web": "https://www.unil.ch/ftsr/fr/home.html",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Pravilnik doktorskog studija uređuje postupak. Nisu potvrđene dvije stavke oblikovanja.",
+   "upute": [
+    {
+     "url": "https://www.unil.ch/files/live/sites/ftsr/files/ftsr/01-faculte/documents-officiels/reglements/R_Doctorat_2025_Revision.pdf",
+     "sha": "149b93eaebdfe87ea5b6a773",
+     "vrsta": "doktorski",
+     "oblikovanje": false,
+     "nacin": "web",
+     "nadjenoNa": "https://www.unil.ch/ftsr/fr/home/menuinst/formation/doctorat.html"
+    }
+   ]
+  },
+  {
+   "id": "ch-unil-fgse",
+   "naziv": "Faculté des géosciences et de l'environnement",
+   "sveuciliste": "Université de Lausanne",
+   "web": "https://www.unil.ch/fgse/fr/home.html",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Doktorski vodič uređuje naslovnicu prema stečenom zvanju i traži imprimatur u konačnom primjerku.",
+   "upute": [
+    {
+     "url": "https://www.unil.ch/fgse/fr/home/ressources/espaces/espace-doctorant-e/vademecum.html",
+     "sha": "5ba16258d3cac7b7985b374f",
+     "vrsta": "doktorski",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.unil.ch/fgse/fr/home/ressources/espaces/espace-doctorant-e.html"
+    }
+   ]
+  },
+  {
+   "id": "ch-fr-ius",
+   "naziv": "Rechtswissenschaftliche Fakultät",
+   "sveuciliste": "Université de Fribourg / Universität Freiburg",
+   "web": "https://www.unifr.ch/ius",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Predaja disertacije traži numeraciju stranica i zadanu naslovnicu. Za tisak vrijede i pravila o formatu 16 × 24 cm i koricama.",
+   "upute": [
+    {
+     "url": "https://www.unifr.ch/ius/fr/assets/public/documents/doctorat/3_ACT_FFF-Directives-redaction-depot-these.pdf",
+     "sha": "18a1f8ecacb8520c12badbec",
+     "vrsta": "doktorski",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.unifr.ch/ius/fr/etudes/doctorat/formalitesdoc.html"
+    },
+    {
+     "url": "https://www.unifr.ch/ius/fr/assets/public/documents/doctorat/5_NEU_FFF-impression-depot-these.pdf",
+     "sha": "1e0ccaa2059819368561dd8b",
+     "vrsta": "doktorski",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.unifr.ch/ius/fr/etudes/doctorat/formalitesdoc.html"
+    }
+   ]
+  },
+  {
+   "id": "ch-lu-rf",
+   "naziv": "Rechtswissenschaftliche Fakultät",
+   "sveuciliste": "Universität Luzern",
+   "web": "https://www.unilu.ch/fakultaeten/rf/uebersicht/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Upute doktorandima o postupku bez dvije potvrđene stavke oblikovanja.",
+   "upute": [
+    {
+     "url": "https://www.unilu.ch/fileadmin/fakultaeten/rf/0_Dekanat_RF/Dok/reglemente/Merkblatt_Doktorierende.pdf",
+     "sha": "b3eabcfab2e6f4390ada4797",
+     "vrsta": "doktorski",
+     "oblikovanje": false,
+     "nacin": "web",
+     "nadjenoNa": "https://www.unilu.ch/studium/studienangebot/doktorat/rechtswissenschaftliche-fakultaet/"
+    }
+   ]
+  },
+  {
+   "id": "ch-unil-lettres",
+   "naziv": "Faculté des lettres",
+   "sveuciliste": "Université de Lausanne",
+   "web": "https://www.unil.ch/lettres/fr/home.html",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Za disertaciju je potvrđen predložak naslovnice.",
+   "upute": [
+    {
+     "url": "https://www.unil.ch/files/live/sites/lettres/files/08-doctorants/modele-page-titre-doctorat.docx",
+     "sha": "e017f4de788242ffd0ae1060",
+     "vrsta": "doktorski",
+     "oblikovanje": false,
+     "nacin": "web",
+     "nadjenoNa": "https://www.unil.ch/lettres/fr/home/ressources/espaces/espace-doctorant-e/memento-de-la-soutenance-de.html"
+    }
+   ]
+  },
+  {
+   "id": "ch-unil-fdca",
+   "naziv": "Faculté de droit, des sciences criminelles et d'administration publique",
+   "sveuciliste": "Université de Lausanne",
+   "web": "https://www.unil.ch/fdca/fr/home.html",
+   "ishod": "nema",
+   "provjereno": "2026-12-27",
+   "biljeska": "Na portalu doktorata iz prava nisu nađene posebne upute za pisanje rada.",
+   "upute": [],
+   "pregledano": [
+    "https://www.unil.ch/fdca/fr/home/menuinst/formation/doctorats.html",
+    "https://www.unil.ch/ecolededroit/fr/home/menuinst/formation/doctorat-droit.html"
+   ]
+  },
+  {
+   "id": "ch-fr-ses",
+   "naziv": "Wirtschafts- und Sozialwissenschaftliche Fakultät",
+   "sveuciliste": "Université de Fribourg / Universität Freiburg",
+   "web": "https://www.unifr.ch/ses",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Završni i diplomski rad imaju A4, uvez i propisanu naslovnicu. Disertacije imaju manji format i pravila naslovnice.",
+   "upute": [
+    {
+     "url": "https://www.unifr.ch/ses/fr/etudes/infos.html",
+     "sha": "ebcba903231490f1af2c4cd6",
+     "vrsta": "vise",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.unifr.ch/ses/fr/"
+    },
+    {
+     "url": "https://commonweb.unifr.ch/EcoDean/Pub/telecharg/reg/Reglement_directives-FR-doctorat.pdf",
+     "sha": "e499587479615d7edc553f20",
+     "vrsta": "doktorski",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.unifr.ch/ses/fr/etudes/doctorat/d%C3%A9p%C3%B4t-de-la-th%C3%A8se.html"
+    }
+   ]
+  },
+  {
+   "id": "ch-unil-ssp",
+   "naziv": "Faculté des sciences sociales, politiques, du sport et de psychologie",
+   "sveuciliste": "Université de Lausanne",
+   "web": "https://www.unil.ch/ssp/fr/home.html",
+   "ishod": "nema",
+   "provjereno": "2026-12-27",
+   "biljeska": "Pregledani su doktorski studij i direktive. Upute za pisanje rada nisu nađene.",
+   "upute": [],
+   "pregledano": [
+    "https://www.unil.ch/ssp/fr/home/menuinst/formations/doctorat.html",
+    "https://www.unil.ch/ssp/fr/home/menuinst/faculte/reglementsdirectives.html",
+    "https://www.unil.ch/ssp/fr/home/menuinst/faculte/reglementsdirectives/directives.html"
+   ]
+  },
+  {
+   "id": "ch-fr-lettres",
+   "naziv": "Philosophische Fakultät",
+   "sveuciliste": "Université de Fribourg / Universität Freiburg",
+   "web": "https://www.unifr.ch/lettres",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Treći odjeljak uputa za diplomski rad propisuje sadržaj naslovnice i dopušta jednostrani i obostrani ispis.",
+   "upute": [
+    {
+     "url": "https://www.unifr.ch/lettres/fr/assets/public/files/pdf/formation_calendrieracademique/Merkblatt_Abgabe_Masterarbeit_FR.pdf",
+     "sha": "2dda7bf54912b7d66159ae9e",
+     "vrsta": "diplomski",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.unifr.ch/lettres/fr/etudes/cours-et-examens/travail-de-master/"
+    }
+   ]
+  },
+  {
+   "id": "ch-unil-fbm",
+   "naziv": "Faculté de biologie et de médecine",
+   "sveuciliste": "Université de Lausanne",
+   "web": "https://www.unil.ch/fbm/fr/home.html",
+   "ishod": "nema",
+   "provjereno": "2026-12-27",
+   "biljeska": "Nađeni su uvjeti za priznavanje inozemnog doktorata. Upute za pisanje rada nisu potvrđene.",
+   "upute": [],
+   "pregledano": [
+    "https://www.unil.ch/fbm/fr/home/menuinst/formation/doctorat.html",
+    "https://www.unil.ch/files/live/sites/fbm/files/02-formation/05-doctorats/01-life-science/23-getting-your-thesis-off-to-a-good-start.pdf",
+    "https://www.unil.ch/files/live/sites/fbm/files/faculte/organisation/ecoles/doctorale/reglements/md/Directive_Acceptation_doctorat_MD_etranger-2025.pdf",
+    "https://www.unil.ch/fbm/fr/home/menuinst/faculte/organisation/ed.html"
+   ]
+  },
+  {
+   "id": "ch-lu-ksf",
+   "naziv": "Kultur- und Sozialwissenschaftliche Fakultät",
+   "sveuciliste": "Universität Luzern",
+   "web": "https://www.unilu.ch/fakultaeten/ksf/uebersicht/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Upute za uvez disertacije i različite predloške naslovnice prema vrsti rada.",
+   "upute": [
+    {
+     "url": "https://www.unilu.ch/fileadmin/fakultaeten/ksf/institute/gsl/dok/Doktoratsstudium/3_Merkblatt_Einreichen_Dissertation_und_Pflichtexemplar_2.pdf",
+     "sha": "24907c4dbfe7bcd54171a1e7",
+     "vrsta": "doktorski",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.unilu.ch/studium/lehrveranstaltungen-pruefungen-reglemente/ksf/reglemente/"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+FACULTAD DE CIENCIAS Y ARTES
+REQUISITOS DE ESTRUCTURA Y FORMATO
+QUE DEBEN CUMPLIR LOS TRABAJOS FIN DE MÁSTER
+MÁSTER UNIVERSITARIO EN INGENIERÍA AGRONÓMICA
+Página 1 de 2
+El no cumplimiento de estas normas llevará asociada la reducción de la nota final asignada al TFM.
+CRITERIOS ESTRUCTURALES
+1. Portada del TFM
+La portada Incluirá los siguientes elementos:
+- Título del TFM
+- Nombre y apellidos del autor
+- Nombre y apellidos del/los Director/es
+- Convocatoria
+- Curso Académico
+2. Resumen del contenido del TFM
+El TFM incluirá un resumen cuya extensión será de máximo 1.000 palabras. Tras el resumen, se
+indicarán de 3 a 5 palabras clave sobre el contenido del TFM.
+3. Índice
+El TFM debe tener un índice que enumere los diferentes apartados en los que está dividido el
+trabajo, así como el número de la página dónde comienza cada apartado. Opcionalmente, las
+figuras, tablas y mapas pueden tener un índice específico.
+4. Cuerpo del TFM:
+Los requerimientos estructurales variarán según el tipo de TFM a desarrollar por el alumno:
+4.1. Estructura de TFM cómo Proyecto de Ingeniería:
+- Índice paginado
+- Resumen del proyecto de ingeniería
+- Documento I: Memoria y Anexos
+- Documento II: Planos
+- Documento III: Presupuesto
+- Documento IV: Pliego de Condiciones
+- Documento V: Estudio de Seguridad y Salud
+4.2. Estructura de TFM cómo Trabajo de Investigación:
+- Índice paginado
+- Índice de tablas y figuras (si las hubiere)
+- Lista de abreviaturas (si las hubiere)
+- Resumen del trabajo
+- Introducción
+- Objetivos
+- Metodología (material y métodos)
+- Resultados y discusión
+- Conclusiones
+- Bibliografía
+- Anexos (si los hubiere)
+
+FACULTAD DE CIENCIAS Y ARTES
+REQUISITOS DE ESTRUCTURA Y FORMATO
+QUE DEBEN CUMPLIR LOS TRABAJOS FIN DE MÁSTER
+MÁSTER UNIVERSITARIO EN INGENIERÍA AGRONÓMICA
+Página 2 de 2
+4.3. TFM cómo Estudio Técnico
+- Índice paginado
+- Índice de tablas y figuras (si las hubiere)
+- Lista de abreviaturas (si las hubiere)
+- Resumen del trabajo
+- Introducción
+- Objetivos
+- Metodología (material y métodos)
+- Resultados y discusión
+- Conclusiones
+- Bibliografía
+- Anexos (si los hubiere)
+5. Sistema de citación o estilos bibliográficos
+Si el TFM consiste en un proyecto de ingeniería, el apartado de bibliografía es recomendable pero
+no obligatorio. Por el contrario, la bibliografía sí es obligatoria en estudios técnicos y trabajos
+experimentales. Todas las citas bibliográficas incluidas en el cuerpo del TFM serán listadas al final
+del mismo, en una sección denominada Bibliografía.
+CRITERIOS FORMALES
+1. La extensión total del cuerpo del TFM, incluida la sección de Referencias bibliográficas, no deberá
+ser inferior a las 50 páginas ni superior a las 1000 páginas.
+2. La fuente del texto principal será: Arial y su tamaño será de 11 puntos.
+3. El espaciado e interlineado serán los siguientes:
+4. Las figuras, fotografías, tablas y mapas del trabajo deben incluirse insertadas en el texto del cuerpo
+del TFM.

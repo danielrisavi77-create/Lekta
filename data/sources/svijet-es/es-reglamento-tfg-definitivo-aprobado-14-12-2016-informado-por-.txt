@@ -1,0 +1,586 @@
+1
+REGLAMENTO SOBRE EL DESARROLLO DE LA MATERIA “TRABAJO DE FIN
+DE GRADO” DEL TÍTULO DE GRADO EN ARQUITECTURA NO HABILITANTE
+(Aprobado en Junta de Centro el 14 de diciembre de 2016)
+(Informado en Comisión de Títulos de Grado de la UGR el 15 de Febrero de 2017)
+El Real Decreto 1393/2007, de 29 de octubre, por el que se establece la ordenación de las enseñanzas
+universitarias oficiales, indica en su artículo 12 que estas enseñanzas concluirán con la elaboración y
+defensa de un Trabajo de Fin de Grado (TFG), de entre 6 y 30 créditos, que deberá realizarse en la fase
+final del plan de estudios y estar orientado a la evaluación de competencias asociadas al título. Asimismo,
+en el punto 8 del anexo I del citado Real Decreto se habla de un procedimiento general de la Universidad
+para valorar el progreso y los resultados de aprendizaje de los estudiantes, entre los que se alude a los
+TFG. Este procedimiento se ve matizado en el Real Decreto 861/2010, de 2 de julio, por el que se
+modifica el Real Decreto 1393/2007, que habla del progreso y los resultados de aprendizaje de los
+estudiantes en términos de las competencias expresadas en el apartado 3 de la memoria de verificación
+del título (competencias generales y específicas que los estudiantes debe adquirir durante sus estudios,
+y que sean exigibles para otorgar el título).
+Desarrollado el mapa de titulaciones de Grado de la Universidad de Granada y su implantación completa
+en todos sus cursos, basándose en las Directrices que la Universidad de Granada desarrolló en 2013
+(aprobadas en Consejo de Gobierno el 4 de marzo), así como su modificación parcial de 2014 (aprobada
+en Consejo de Gobierno el 30 de octubre), y en concreto la Normativa para la creación, modificación,
+suspensión temporal o definitiva y gestión de títulos de Grado en la Universidad de Granada, NCG96/1
+(aprobada en Consejo de Gobierno de 25 de mayo de 2015) el presente Reglamento regula teniendo en
+cuenta las particularidades del Grado en Arquitectura (no habilitante), los aspectos normativos
+relacionados con la implantación y desarrollo de dicha materia.
+DEFINICIONES GENERALES
+o Conforme al Plan de Estudios vigente del Grado en Arquitectura (no habilitante) de la
+Universidad de Granada, el Trabajo Fin de Grado, en adelante TFG, constituye una materia
+obligatoria, de 6 créditos, impartida en 5º curso, segundo cuatrimestre, a la que están
+vinculadas todas las áreas/ámbitos de conocimiento que imparten docencia en la Titulación.
+o El Tipo de TFG es un ámbito amplio donde puede ubicarse cada Línea de TFG, que abarca las
+distintas competencias adquiridas en el Grado y que viene reflejado en el presente
+Reglamento. Una Línea de TFG puede pertenecer a varios tipos de TFG y al menos a uno de
+ellos.
+o La Línea de TFG es un campo concreto y amplio de trabajo propuesto por los departamentos
+a instancias de los tutores y recogidos por la Comisión de TFG, donde se ubican los distintos
+trabajos. Cada Línea debe posibilitar distintos TFG y debe poder ofertarse en varios cursos
+académicos.
+o El TFG es un trabajo único y personal, propuesto por los tutores y enmarcado dentro de una
+Línea, que debe reflejar las competencias adquiridas por el estudiante.
+o La Comisión de TFG es la encargada de velar por el cumplimiento del presente Reglamento,
+así como de modificarlo cuando fuera necesario, presentarlo a Junta de Centro para su
+aprobación, atender las cuestiones derivadas y otorgar las Matrículas de Honor, todo ello según
+el presente Reglamento.
+o La tutorización de TFG es una función personal necesaria para velar por la idoneidad del TFG,
+su calidad y poder así elevar el trabajo al dictamen de la Comisión de Evaluación, según lo
+establecido en el presente Reglamento. La tutorización valora, pero no califica.
+o La Comisión de Evaluación de TFG es el único órgano encargado de calificar los trabajos,
+salvo en los casos de Matrícula de Honor en los que actuará también la Comisión de TFG.
+
+2
+1. ÁMBITO DE APLICACIÓN
+El presente Reglamento es de aplicación al TFG del título de Grado en Arquitectura (no habilitante) de
+la Universidad de Granada y regula los aspectos referentes a organización, características y tipos,
+tutorización y procedimientos de matriculación, gestión y evaluación.
+En relación a la movilidad de los estudiantes en los programas de intercambio, el TFG nunca podrá
+incluirse en los acuerdos de estudios de movilidad que no estén previamente acordados por las dos
+instituciones. El estudiante de intercambio del último curso, podrá matricularse del TFG cuando reúna
+los requisitos establecidos para ello y tendrá la opción de incorporar un co-tutor en la universidad de
+destino siempre en coordinación con el tutor de la ETSAG, con el objeto de desarrollar una temática de
+interés conjunta y con la premisa de entrega, así como de exposición y defensa (si procede), en la
+ETSAG.
+2. CARACTERÍSTICAS Y TIPOS DE TFG
+2.1. El TFG deberá servir para verificar el grado de formación adquirida en relación con los
+requisitos obligatorios que constituyen los Objetivos del plan de estudios de Grado en
+Arquitectura (no habilitante) de la Universidad de Granada, es decir, para verificar
+expresamente alguna o varias de las competencias específicas que proporciona la Titulación.
+2.2. El TFG, cuyo carácter abierto y no exclusivo en relación con los posibles temas a desarrollar
+viene recogido en las recomendaciones contenidas en el plan de estudios aprobado, deberá
+ajustarse a alguno de los siguientes tipos:
+ Estudio de casos, teóricos o prácticos, relacionados con la temática de grado, pudiendo
+desarrollarse a partir de material ya disponible en los Centros.
+ Trabajos que desarrollen el conocimiento de las bellas artes como factor determinante en la
+calidad de la concepción arquitectónica.
+ Trabajos que desarrollen el conocimiento de la historia y de las teorías de la arquitectura así
+como de las artes, tecnología y ciencias humanas relacionadas.
+ Trabajos que desarrollen el conocimiento adecuado de los problemas matemáticos, físicos y
+de las diferentes tecnologías para su aplicación concretada hacia una propuesta en el ámbito
+de la arquitectura.
+ Resolución de problemas no profesionales en el ámbito de las ingenierías y la arquitectura.
+ Trabajos que desarrollen y complementen estudios de documentación aplicados a la
+sostenibilidad, la protección del medio ambiente, del paisaje urbano y de los espacios públicos.
+ Trabajos relacionados con la innovación en la creación arquitectónica en sus aspectos
+conceptuales, funcionales, tecnológicos y/o compositivos.
+ Trabajos bibliográficos sobre el estado actual de una temática relacionada con el Grado.
+Además de los anteriormente recogidos, el TFG podrá ajustarse a alguno de los siguientes once tipos,
+siempre que no comporten trabajos profesionales del arquitecto:
+ Trabajos que complementen la capacidad para comprender las relaciones entre las personas
+y los edificios y, entre éstos y su entorno en función de las necesidades y la escala humana.
+ Trabajos que implementen el conocimiento adecuado de las organizaciones, procedimientos y
+aspectos normativos, en el ámbito del proyecto arquitectónico.
+ Trabajos que complementen, desarrollen o profundicen en los procesos de ideación,
+concepción y concreción de propuestas arquitectónicas.
+ Trabajos de creación artística, en relación con la arquitectura.
+ Trabajos que desarrollen el conocimiento adecuado de la Cultura y las técnicas de
+conservación y restauración del Patrimonio Arquitectónico y la recuperación urbana de los
+centros históricos.
+
+3
+ Trabajos que desarrollen y complementen los estudios del Grado en aspectos de edificación,
+urbanismo y conservación del Patrimonio Arquitectónico y Urbanístico.
+ Trabajos que complementen o desarrollen el conocimiento adecuado del urbanismo, la
+ordenación del territorio y las técnicas aplicadas en los procesos de planificación.
+ Trabajos que desarrollen la comprensión de los procesos de concepción, diseño, realización y
+reparación de los sistemas constructivos y de las instalaciones en el ámbito del proyecto
+arquitectónico, así como todo lo relativo a cuestiones de eficiencia energética
+ Trabajos que complementen o desarrollen la comprensión de la concepción, diseño, cálculo,
+construcción o reparación de las estructuras de edificación.
+ Trabajos que desarrollen y complementen los estudios del Grado en aspectos de
+comportamiento de la edificación frente a las acciones sísmicas.
+ Trabajos experimentales, de toma de datos de campo, de laboratorio, etc.
+En todo caso, el TFG podrá referirse asimismo a cualquier otra modalidad que esté recogida en la
+memoria de verificación del Título.
+3. OFERTA DE LÍNEAS DE TFG
+En el comienzo de cada curso académico, el Centro hará pública una resolución sobre los TFG
+ofertados ubicados dentro de las distintas líneas de TFG. Dado que el TFG se entiende como una
+asignatura reglada en el segundo cuatrimestre y que habrá líneas que puedan configurarse a partir
+de una idea del estudiante, la petición de líneas a los departamentos se hará en septiembre, dando
+un plazo de un mes para que éstas sean recibidas. En octubre se publicará dicha Oferta.
+3.1. El TFG se desarrollará de forma individual y se enmarcará dentro de una Línea de TFG. Cada
+Línea es un campo amplio de trabajo/investigación que debe posibilitar distintos TFG. Cada
+Línea debe buscar poder ofertarse en varios cursos académicos.
+3.2. La oferta de TFG debe incluir al menos un 10% más de trabajos que de estudiantes previstos
+para su matrícula, lo que debe tenerse en cuenta a la hora de solicitar a los departamentos que
+provean ofertas de líneas de TFG.
+3.3. La proporción de TFG ofertados deberá estar proporcionada en sus mínimos con la proporción
+de docencia en el Centro. De este modo, el Centro pedirá a los departamentos que provean
+líneas para que haya al menos un 10% más de trabajos que estudiantes, en proporción a su
+carga docente. El Centro enviará a los departamentos un cuadro donde quedará fijado el
+mínimo de TFG para cada área, en función de la previsión de matrículas de TFG y la carga
+docente.
+3.4. Cada Línea de TFG debe tener en cuenta que el contenido como el tiempo de realización de
+los trabajos debe ser coherente con el Reglamento de TFG y con la asignación de créditos que
+aparece en el plan de estudios, 6 créditos ECTS.
+3.5. La propuesta de líneas de TFG la hacen los departamentos a instancias de los tutores. Las
+líneas de TFG ofertadas deberán realizarse según ficha normalizada dada por el Centro y en
+ella se hará constar al menos, la descripción de la Línea, el Tutor responsable, así como el
+número máximo de TFG que podrán incluirse dentro de dicha Línea.
+3.6. Los estudiantes podrán proponer TFG a sus tutores, en cuyo caso dichos tutores deberán
+realizar las observaciones, modificaciones o añadidos que correspondan para que esa idea de
+trabajo acabe configurando una Línea de TFG más amplia en la que pudieran ubicarse otros
+trabajos distintos y/o complementarios. Las líneas propuestas por los tutores que surgen de
+una idea propuesta del estudiante deben seguir el mismo cauce, en forma y plazos.
+3.7. Cada Tutor/a podrá ofertar una o varias líneas de TFG, según ficha normalizada ofrecida por
+el Centro. En cada Línea, su Tutor/a especificará el número máximo de trabajos que podrá
+tutorizar. Cada Línea propuesta tendrá que ofertar un mínimo de dos TFG. y un máximo de 10
+TFG por tutor/a. Se recomienda que se diseñen para tener continuidad en distintos cursos
+académicos.
+3.8. Como norma general, la tutorización de un TFG evaluado en la UGR de 6 créditos ECTS se
+reconocerá como un encargo docente de 0.3 créditos para el profesorado que realice dicha
+tarea. Cada Tutor/a podrá tutorizar, con reconocimiento de encargo docente, un máximo de 10
+trabajos por año académico, 3 créditos máximo en total, sumando los distintos trabajos posibles
+dentro de cada Línea abierta bajo su tutela.
+
+4
+3.9. En el caso de haber más solicitudes de TFG que las ofertadas dentro de una Línea, será
+decisión del Tutor/a elegir si se asigna por orden de solicitud o por expediente académico. Este
+requisito quedará fijado en la ficha normalizada de oferta de Línea de TFG.
+3.10. A principios del mes septiembre se comunicará a los departamentos que a través de los tutores
+responsables, establezcan, mantengan, modifiquen o eliminen, las líneas de TFG para el curso
+siguiente. Todas ellas tendrán que ser enviadas por los tutores a los departamentos, quienes
+velarán porque se cumplan los mínimos de proporción según su carga docente.
+3.11. Una vez los departamentos hayan recibido la oferta de líneas de TFG por parte de los tutores,
+deberán comunicarla a la Dirección del Centro, quien establecerá y hará públicas, las líneas
+abiertas y los tutores responsables. Todas las líneas propuestas, también las que se
+mantengan de cursos anteriores, deben ser enviadas. La Comisión de TFG será informada de
+la oferta y se dará un plazo de 3 días hábiles para recibir comentarios o subsanar deficiencias
+que puedan aparecer. Las líneas serán publicadas en web ordenadas por áreas y
+departamentos.
+3.12. Se podrán plantear líneas de TFG avanzado, (UGR-emprendedora: emprende tu TFG) de
+acuerdo con lo establecido por el Vicerrectorado de Estudiantes y Empleabilidad.
+3.13. El TFG es un desarrollo concreto o parcial de lo establecido en la Línea a la que pertenece. El
+título del TFG debe ser distinto y más específico que el título de la Línea.
+Reserva de TFG dentro de cada Línea
+3.14. La reserva de TFG realizada a principios de curso académico está abierta para todos los
+estudiantes que quieran cursar la asignatura, también para quienes aún no se hayan
+matriculado y tengan pensado hacerlo en el segundo cuatrimestre. La matrícula de TFG es un
+acto administrativo independiente a la reserva de TFG dentro de una Línea. La reserva de TFG
+se realizará en función de las plazas disponibles, durante el curso académico y como muy tarde
+en marzo. El Centro concretará cada curso académico la fecha tope dentro del mes de marzo.
+3.15. La reserva de TFG dentro de cada Línea ofertada, se realizará con el visto bueno del Tutor/a
+responsable según ficha de vinculación (Estudiante-Tutor/a-Línea-TFG) establecida para ese
+fin.
+3.16. En octubre debe estar realizada la oferta pública de líneas y debe abrirse la vinculación de
+Línea, Estudiante y Tutor, con la correspondiente definición de TFG.
+4. COORDINACIÓN ACADÉMICA, ÓRGANOS, COMPOSICIÓN Y COMPETENCIAS
+4.1. La organización, coordinación y seguimiento del TFG es competencia de la Dirección de la
+Escuela Técnica Superior de Arquitectura de la Universidad de Granada, en adelante ETSAG,
+apoyada por la Comisión del TFG y la Subdirección de la ETSAG, o en su caso, Coordinación
+de la Titulación.
+4.2. La Subdirección de Titulación de Grado o en su caso la Coordinación, así como la persona
+responsable, será la quien coordina los aspectos académicos y procedimentales relacionados
+con el Trabajo Fin de Grado.
+4.3. Son también órganos competentes en el TFG, los tribunales de evaluación.
+4.4. La Comisión del TFG estará integrada por los siguientes miembros:
+I. El/la Director/a de la ETSAG o persona en quien delegue y miembro del Equipo de
+Dirección.
+II. El/la Subdirector/a de Ordenación Académica de la ETSAG.
+III. El/la Secretario/a de la ETSAG.
+IV. Un miembro del PAS.
+V. Cuatro profesores con docencia en el Grado, pertenecientes, al menos, a tres Áreas de
+Conocimiento diferentes, elegidos en Junta de Centro, uno de los cuáles, al menos,
+deberá ostentar la titulación de arquitecto.
+VI. Tres estudiantes, de los dos últimos cursos del Grado, elegidos en Junta de Centro.
+4.4.1. Los miembros del sector estudiantes participarán en la Comisión, de forma especial,
+velando por la transparencia del proceso de adjudicación de trabajos y tutores, así como
+en los debates sobre interpretación del Reglamento o las propuestas para su aplicación.
+
+5
+4.4.2. La Comisión del TFG quedará constituida con la mayoría simple de sus miembros y
+siempre que esté presente el Director de la Escuela o persona en quien delegue.
+4.4.3. La Comisión del TFG se renovará cada dos cursos académicos.
+4.5. Las funciones asignadas a la Comisión del TFG son las siguientes:
+4.5.1. En relación al presente Reglamento:
+o Velar por el cumplimiento de las características y tipos a los que han de someterse los
+TFG.
+o Velar por que el número, características y calidad de las líneas de TFG ofertadas sea
+óptimo, así como actuar rápidamente para impedir que la oferta de líneas no se ajuste
+a la necesidad. Aceptar o rechazar las líneas de TFG, si fuera necesario.
+o Establecer las fichas normalizadas tanto de la oferta de Líneas, de vinculación
+(Estudiante-Tutor/a-Línea-TFG), como de los informes de los tutores, de presentación
+de trabajos, de evaluación por parte de los tribunales, así como de actas de la Comisión.
+o Velar para que los criterios de evaluación de los trabajos se cumplan de acuerdo con el
+presente Reglamento.
+o En general velar por el cumplimiento del presente Reglamento.
+o Resolver las reclamaciones planteadas.
+4.5.2. Modificar el Reglamento de TFG cuando proceda y proponerlo a su aprobación en Junta
+de Centro.
+4.5.3. Proponer los tribunales de TFG.
+4.5.4. Someter el Reglamento de TFG a su aprobación, si procede, por parte de la Junta de
+Centro.
+4.5.5. Asignar la calificación de Matrícula de Honor a trabajos propuestos por los tribunales
+correspondientes.
+4.5.6. Asistir a la Dirección de la ETSAG en todos los asuntos relacionados con los TFG.
+4.5.7. Emitir cuantos informes le sean solicitados por la Junta de Centro o la Comisión de
+Gobierno. Presentar anualmente un informe sobre el desarrollo de TFG del curso
+académico anterior
+4.5.8. Vigilar que tanto el contenido como el tiempo de realización de los trabajos sean
+coherentes con el Reglamente de TFG y con la asignación de créditos que aparece en
+el plan de estudios, 6 créditos ECTS.
+4.6. La Comisión de Evaluación: los tribunales TFG
+4.6.1. Los miembros de los tribunales deben tener docencia en la Titulación de Grado en
+Arquitectura de la ETSAG
+4.6.2. La propuesta de tribunales de TFG corresponde a la Comisión de TFG y en ella se hará
+partícipe a los departamentos. Se hará pública máximo en el mes de febrero.
+4.6.3. Los tribunales tienen una vigencia de dos cursos comprendiendo las convocatorias
+ordinarias y extraordinarias. La convocatoria de diciembre mantiene en cuanto a líneas
+y TFG, lo establecido en el curso anterior, cuestión que deben tener en cuenta los
+tribunales.
+4.6.4. Cada departamento deberá tener al menos un Tribunal titular y dos miembros suplentes.
+Cada tribunal estará constituido por tres miembros, Presidente, Secretario y Vocal. Los
+miembros suplentes podrán actuar en cualquiera de las funciones del Tribunal titular
+4.6.5. En el caso de prever más de 14 trabajos a evaluar, se habilitará un Tribunal 2 y se
+establecerán tres miembros suplentes que podrán actuar en cualquiera de las funciones
+de ambos tribunales. Como máximo y sea cual sea el número de trabajos entregados
+por convocatoria, sólo habrá posibilidad establecer dos tribunales titulares por
+departamento. En cualquier caso se propondrá una distribución equitativa de los
+miembros en función de las áreas participantes y los trabajos previstos.
+4.6.6. En el caso de los departamentos con pocos TFG previstos, la Comisión podrá proponer
+Tribunal conjunto para dos departamentos afines, teniendo en cuenta la composición
+proporcionada de sus miembros.
+
+6
+4.6.7. En el caso de no existir esa previsión de segundo tribunal en el mes de febrero y darse
+la necesidad de su constitución, la Comisión podrá proponer un segundo tribunal y los
+miembros suplentes que correspondan.
+4.6.8. El Tutor no podrá formar parte del Tribunal que evalúa al estudiante que ha tutorizado.
+Para ello será sustituido por un miembro suplente.
+4.6.9. La no aceptación de participación en dichos tribunales, salvo casos justificados, se hará
+constar por parte de la Comisión de TFG y se podrá comunicar a los departamentos.
+5. PROCEDIMIENTO DE MATRICULACIÓN Y GESTIÓN ACADÉMICA
+5.1. Para poder matricular la materia TFG, el estudiante deberá tener superados, al menos, el 60%
+de los créditos de la titulación, entre los que se deberán incluir todas las materias de primer
+curso y las materias básicas. Además, el estudiante debe estar matriculado del resto de las
+asignaturas que le queden por cursar. En el caso de adaptaciones de un plan de estudios
+anterior al plan de estudios vigente, se podrán contemplar, de forma justificada, situaciones
+excepcionales diferentes a las antes establecidas.
+5.2. En el momento de matricular el TFG, el estudiante deberá matricular el total de los créditos que
+le falten para finalizar el Grado.
+5.3. La calificación del TFG no se podrá incorporar al expediente académico del estudiante hasta
+que no haya aprobado el resto de los créditos de la titulación.
+5.4. La matrícula de TFG que se realice en el segundo cuatrimestre podrá haber realizado la reserva
+de TFG y Línea, en el momento de su publicación web, a principios del primer cuatrimestre. La
+matrícula es un acto administrativo independiente de la reserva de TFG dentro de una Línea.
+5.5. La presentación del TFG para su evaluación se establecerá dentro de los tres primeros días
+hábiles del mes que da nombre a la convocatoria. La Comisión de TFG establecerá los plazos
+para la evaluación dentro del marco de fechas establecido en el presente Reglamento.
+5.6. La Secretaría del Centro debe velar para que el proceso de matriculación cumpla lo establecido
+en el presente Reglamento.
+5.7. Con carácter excepcional, puede ampliarse el periodo de evaluación para esta materia, previa
+autorización del Vicerrectorado competente. Pero en cualquier caso y si no se hace constar
+dicha autorización, se atenderá al calendario previsto y aprobado.
+6. TUTORÍA DE LOS TRABAJOS
+6.1. Cada Tutor/a ofertará una o varias líneas de TFG teniendo en cuenta que el número máximo
+de TFG a tutorizar con reconocimiento de encargo docente es de 10 trabajos, lo que supone
+un máximo de 3 créditos.
+6.2. Cada estudiante tendrá asignado su tutor/a, cuya misión consistirá en asesorarle sobre el
+enfoque del trabajo, la metodología y recursos a utilizar, supervisión de la investigación (si la
+hubiere) y redacción. Antes de proceder a su exposición y defensa, el Tutor debe emitir un
+informe dirigido al tribunal, según ficha normalizada.
+6.3. Los tutores tienen la obligación de atender al estudiante para la revisión de su trabajo en horario
+de tutorías.
+6.4. Cada Tutor deberá ser un profesor o investigador con plena responsabilidad docente según lo
+establecido en el Plan de Ordenación Docente en cada curso académico, adscrito a un ámbito
+de conocimiento que imparta docencia en el Grado en cuestión. Podrá haber uno o varios
+cotutores del TFG pertenecientes, bien de la propia ETSA, bien de otros centros de la UGR u
+otras Universidades. En cualquier caso el reconocimiento de créditos (0.3c/TFG) pertenecerá
+exclusivamente a los tutores que imparten docencia en el Grado. Pueden ser cotutores también
+los miembros de instituciones con las que la Universidad haya firmado convenio para tal fin.
+6.5. Los tutores deben velar para que el TFG esté libre de plagio. Para ello se recomienda la
+utilización de software de revisión de originalidad del texto.
+6.6. El cómputo de la dedicación de los tutores se reflejará en la dedicación docente del profesorado
+según los criterios que establezca el Plan de Ordenación Docente. Ante la imposibilidad de
+conocer el número de estudiantes que presentarán TFG, la dedicación del profesorado se
+computa como carga docente en el curso siguiente.
+6.7. Los departamentos realizan la organización docente para el cuso siguiente antes de las fechas
+establecidas para la entrega de TFG. Es por ello que los tutores deben informar a sus
+
+7
+departamentos del número de TFG que previsiblemente se entregarán bajo su tutela, de cara
+a una correcta previsión de carga docente imputable al curso siguiente.
+7. ASIGNACIÓN DE TFG
+7.1. El Centro hará pública una resolución incluyendo al menos:
+a) El presente Reglamento
+b) La oferta de TFG según fichas normalizadas de líneas y listado completo de la Oferta, que
+debe estar publicada en web desde octubre. En ella se incluirá toda la información
+necesaria reflejada en el punto 4 del presente Reglamento.
+c) Vinculación Estudiante-Tutor/a-Línea-TFG. La lista de asignación se hará pública en abril.
+La entrega de la ficha de vinculación por parte del estudiante en secretaría y firmada por
+su tutor/a, es la única vía de reserva de TFG dentro de una Línea. Su publicación tiene un
+valor informativo y público de los trabajos libres dentro de cada Línea. Según las
+necesidades de cada curso académico podrán realizarse otras publicaciones actualizadas.
+d) Fechas de presentación y evaluación de los TFG de acuerdo con el marco establecido en
+el presente Reglamento.
+e) Las plantillas y fichas de evaluación a utilizar por los tutores, tribunales y Comisión de TFG.
+f) La composición de los tribunales, cuando proceda.
+g) Los requisitos específicos para matriculación de TFG, si procede, según lo indicado en el
+punto 5
+h) Otras notas y comentarios que afecten a lo establecido en el Reglamento, si procede.
+7.2. La resolución debe ser accesible tanto a través de la web del Grado en
+http://grados.ugr.es/arquitectura como a través de la web del Centro: http://etsag.ugr.es/.
+8. PROCEDIMIENTO DE EVALUACIÓN
+8.1. El Tutor de cada TFG emitirá un informe dirigido al Tribunal TFG que constará de una breve
+referencia al objeto y contenido del trabajo, una exposición de sus características reseñables
+y una propuesta de calificación sin valoración numérica. Todo ello según ficha normalizada
+establecida para ese fin. Dicha valoración será confidencial y el estudiante no podrá tener
+acceso a ella.
+8.2. En dicho informe se establecerá una valoración confidencial por parte del Tutor y para el
+Tribunal que consistirá en un texto libre breve de máximo 150 palabras y en una propuesta de
+calificación de “apto” o “no apto. No se podrán dar notas numéricas por parte del Tutor y en
+cualquier caso la valoración no obliga a la calificación del Tribunal.
+8.3. En caso de que un TFG sea convocado a exposición y defensa pública, los tribunales deberán
+evaluar los TFG previamente a la misma, de modo que dicho acto suponga una visión
+complementaria de evaluación sobre el trabajo realizado.
+8.4. Una vez evaluados cada uno de los trabajos, el día que establezca el Tribunal se convocará a
+todos los estudiantes y se les comunicará individualmente su calificación provisional. A
+continuación se llamará a exposición y defensa pública a aquellos TFG que estime oportuno el
+Tribunal o cuya exposición y defensa haya sido solicitada por su autor/a. En el caso de no
+comparecer, por causa justificada (enfermedad, circunstancias personales), se procurará
+informar previamente al Tribunal, quien en cualquier caso, valorará la posibilidad de mantener
+la calificación provisional, pasando a ser definitiva o bien la posibilidad de proponer una fecha
+alternativa de exposición y defensa.
+8.5. Los TFG convocados a exposición y defensa pública dispondrán durante el acto de la misma
+de un tiempo máximo de 10 minutos, que podrá estar seguido por un período de preguntas.
+Dicho turno de cuestiones se realizará una vez hayan concluido todas las exposiciones o
+fracción de ellas cuando el número de trabajos así lo demande. El tribunal debe velar por el
+cumplimiento del tiempo máximo permitido y debe advertir al estudiante en consecuencia. Así,
+la exposición y defensa de 6 trabajos debe estimarse en un tiempo neto de una hora más el
+tiempo de preguntas.
+8.6. Tras el acto de exposición y defensa, el Tribunal procederá a la calificación definitiva del
+trabajo, teniendo presente la documentación aportada, el acto público y el informe emitido por
+el tutor.
+
+8
+8.7. La calificación emitida por el Tribunal será de carácter numérico y se obtendrá ponderando la
+calificación emitida por cada uno de sus miembros. La votación individual de cada miembro del
+tribunal será secreta y sólo se comunicará en acta a Secretaría la nota media de dichas
+calificaciones. Si el Tribunal estima que el Trabajo merece Matrícula de Honor, debe
+consignarlo, especificando dentro de la calificación de sobresaliente dicha mención:
+Sobresaliente MH. Las calificaciones definitivas quedarán reflejadas en el acta única de la
+Comisión, las calificaciones parciales no se harán públicas.
+8.8. En el caso de TFG suspenso, el Tutor y el Tribunal deberán realizar un informe conjunto donde
+comuniquen al estudiante las cuestiones que debe corregir, para aprobar dicho trabajo en la
+siguiente convocatoria.
+8.9. Como criterios de evaluación por parte del Tribunal, se deberá tener presente, al menos, la
+adquisición de competencias que se citan en el punto 3.2 del anexo I del RD 861/2010, así
+como lo establecido en lo referente al TFG en la memoria de verificación del título.
+8.10. En el caso de reclamaciones sobre la evaluación del TFG, éstas se elevarán a la Comisión de
+TFG, quien actuará conforme a lo establecido en las Directrices de la Universidad de Granada
+y si llegara el caso lo someterá al Tribunal de Reclamaciones.
+8.11. El Tribunal de Reclamaciones estará formado por miembros distintos a los que realizaron la
+primera evaluación, todo ello según lo establecido en la Normativa para la creación,
+modificación, suspensión temporal o definitiva y gestión de títulos de Grado en la Universidad
+de Granada, Art. 27.6 (aprobada en Consejo de Gobierno de 25 de mayo de 2015).
+Matrículas de Honor
+8.12. La Matrícula de Honor la otorga la Comisión TFG en función de las propuestas y calificaciones
+otorgadas por los distintos tribunales. El criterio de adjudicación de Matrículas por parte de la
+Comisión TFG es por orden de nota máxima.
+8.13. Para obtener Matrícula de Honor, el Tutor deberá haber calificado el trabajo como “apto”, que
+la nota final obtenida por el Tribunal sea Sobresaliente MH y que no haya notas numéricas
+superiores que opten a MH en función del número máximo de matrículas que se puedan
+otorgar.
+8.14. El número de Matrículas dependerá del número de estudiantes matriculados según lo
+establecido en las Disposiciones de la Universidad de Granada. En este sentido se recomienda
+a los tutores que, ante la posibilidad de un número de propuestas de MH por parte de los
+tribunales que agote las permitidas, informen a sus estudiantes que tendrán prioridad aquellos
+trabajos que se presenten en convocatoria ordinaria.
+8.15. El número máximo de Matrículas de Honor que se pueden adjudicar, según las Disposiciones
+de la UGR es del 5 % sobre el número de estudiantes matriculados. Con objeto de
+homogeneizar las propuestas a MH por parte de los tribunales, se les recomienda tener en
+cuenta que la razón es de 1 MH propuesta por cada 20 TFG (o fracción menor) presentados y
+defendidos. En el caso de superar esa ratio, cuestión para la que cada Tribunal es soberano,
+la Comisión tendrá que aceptar éstas como propuestas a Matrícula. Pero hay que recordar
+que, entonces, se reducirán o desaparecerán las posibilidades de MH en convocatorias
+posteriores.
+8.16. Las Matrículas de Honor podrán quedar desiertas cuando no se cumplan las condiciones
+anteriores.
+8.17. En el caso de existir empate para la adjudicación de alguna Matrícula de Honor, la Comisión
+de TFG deberá velar por la homogeneización del reparto de calificaciones según los distintos
+tribunales, departamentos y áreas.
+9. AUTORÍA Y ORIGINALIDAD DEL TRABAJO FIN DE GRADO
+9.1. Los TFG estarán sometidos a los correspondientes derechos de autor así como de la propiedad
+intelectual o industrial que dictamine la legislación vigente, tanto de los estudiantes y de los
+tutores, como de las empresas u organismos que pudieran estar involucrados en su
+elaboración. La posible publicación de parte o la totalidad de dichos trabajos no podrá
+realizarse sin el consentimiento de alguna de las partes integrantes del trabajo, estudiante,
+Tutor o Cotutor.
+9.2. El plagio, entendido como la presentación de un trabajo u obra hecho por otra persona como
+propio o la copia de textos sin citar su procedencia, dándolos como de elaboración propia,
+
+9
+conllevará automáticamente la calificación numérica de cero. Esta consecuencia debe
+entenderse sin prejuicio de las demás responsabilidades en las que pudieran incurrir los
+estudiantes que plagien. Se recomienda a los tribunales que sometan los textos a análisis de
+posible plagio mediante software homologado para ese fin. Para ello podrán disponer de los
+documentos en pdf, según figura en las normas de presentación del presente Reglamento.
+9.3. Los TFG entregados por parte de los estudiantes tendrán que ir firmados sobre una declaración
+responsable explícita en la que se asume la originalidad de trabajo, entendida en el sentido de
+no haber utilizado fuentes sin citarlas debidamente.
+10. FECHAS DE PRESENTACIÓN Y VALORACIÓN DE TFG
+10.1. Las fichas de vinculación (Estudiante-Tutor/a-Línea-TFG) se pueden presentar durante el
+primer cuatrimestre y principios del segundo, siendo la fecha tope, la establecida por el Centro
+para cada curso académico y dentro del mes de marzo.
+10.2. Los TFG se presentarán dentro de los tres primeros días hábiles del mes de la Convocatoria.
+10.3. Las calificaciones definitivas de los Tribunales deben estar entregadas a la Secretaría del
+Centro al menos cuatro días hábiles antes de la fecha tope de cierre de actas
+10.4. La Comisión de TFG se reunirá, al menos, dos días hábiles antes de la fecha tope de cierre de
+actas
+10.5. Será la Dirección del Centro quien establezca cada año las fechas concretas dentro de estos
+plazos dentro de su Calendario de Ordenación Docente.
+11. CALENDARIO MARCO TFG
+La Dirección del Centro concretará cada curso académico las fechas relevantes en cuanto a entrega
+de TFG, plazos por parte de los tribunales y entrega de actas, ubicándolas dentro de este calendario
+marco
+Septiembre Petición de Líneas de TFG a los departamentos
+Octubre Publicación de ofertas de líneas de TFG y apertura de vinculación
+(Estudiante-Tutor-Línea-TFG)
+Diciembre Convocatoria extraordinaria 2 *
+Marzo Fecha tope de Entrega de fichas de Vinculación
+(Estudiante-Tutor/a-Línea-TFG)
+Abril Publicación informativa de Vinculación
+(Estudiante-Tutor/a-Línea-TFG)
+Junio Convocatoria ordinaria *
+Julio/Septiembre Convocatoria extraordinaria 1 *
+*Convocatoria
+Dentro de los primeros 3 días hábiles del mes de
+la convocatoria
+Entrega de TFG`s
+Al menos 4 días hábiles antes de la fecha tope de
+cierre de actas
+Entrega de calificaciones definitivas del
+Tribunal a la Secretaría del Centro
+Al menos 2 días hábiles antes de la fecha tope de
+cierre de actas
+Reunión de Comisión de TFG
+Aclaraciones:
+ La matriculación se realizará en los períodos establecidos por el calendario de la UGR
+ La convocatoria extraordinaria de diciembre se regirá según las líneas ofertadas en el curso
+académico anterior. Esto compete a todos los TFG que se presenten (en cuanto a la
+
+10
+pertenencia a las líneas ofertadas en el curso anterior), así como a la composición de los
+tribunales.
+ La convocatoria extraordinaria de Julio se hará según lo previsto para el curso 2017-2018 (y
+siguientes) en sustitución de la de septiembre, para una asignatura reglada en el segundo
+cuatrimestre. Si las disposiciones de la UGR no consolidaran esta previsión, lógicamente se
+mantiene en septiembre o en la fecha que sea establecida en el nuevo calendario
+académico.
+ Las publicaciones de vinculación de cada estudiante dentro de una Línea (Estudiante-
+Tutor/a-Línea-TFG), tienen un valor informativo de cara a saber los trabajos que quedan
+disponibles y se realizará en abril. El acto administrativo que realiza la vinculación (véase
+3.14 – 3.16 y 7.1.c) es la entrega en Secretaría de la ficha firmada por el estudiante y tutor/a.
+La matrícula de TFG es un acto administrativo independiente a la reserva de TFG dentro de
+una Línea.
+12. NORMAS DE PRESENTACIÓN
+12.1. Los TFG se presentarán en formato papel (una copia) y en soporte informático (cuatro copias).
+12.2. Una de las copias en soporte informático debe pasar a estar archivada en la Biblioteca de la
+Escuela, previa autorización por parte del estudiante y su tutor/a establecida en la ficha de
+vinculación. La documentación en formato papel será devuelta al estudiante en un plazo de
+dos meses o pasará a custodia y disposición libre del departamento al que pertenezca el TFG.
+12.3. El soporte informático será un disco adjunto, CD o DVD, en un número de 4 ejemplares, siendo
+su contenido un archivo único en pdf nombrado de la siguiente forma “Apellidos, Nombre” (ej:
+López García, Rodrigo.pdf). En él debe compilarse toda la información que se adjunta en
+formato papel y con el mismo orden de presentación. Los distintos formatos y documentos
+deben también aparecer compilados en el mismo pdf (textos, planos, anexos). Para ello se
+recomienda la utilización de marcadores. El pdf debe ser editable y no estar bloqueado.
+12.4. Los trabajos calificados con Sobresaliente y Sobresaliente Matrícula de Honor, deben pasar a
+estar disponibles en el repositorio digital de la Universidad de Granada, Digibug
+(http://digibug.ugr.es/) previa autorización por parte del estudiante y su tutor/a establecida en
+la ficha de vinculación.
+12.5. Tanto el archivo de la copia digital (todos los trabajos) como el archivo digital en Red
+(Sobresaliente y MH) debe estar autorizado tanto por el estudiante como por las personas que
+han tutorizado el trabajo. Para ello se deberá firmar la ficha de vinculación de Línea, Trabajo y
+Tutor, en sus casillas habilitadas al respecto. En el caso de no hacerlo no podrá procederse a
+su publicación y/o archivo.
+12.6. En cualquier caso los TFG tendrán en cuanto a contenido estas características:
+12.6.1. El TFG se podrá presentar en A3, A4, (21x21) y A5, pero en un solo documento. En el
+caso de utilizar dos tamaños se recomienda compilar la información en el formato mayor.
+Por ejemplo para un texto en A4 con planos en A3, se recomienda la presentación en
+un solo documento con la memoria a dos columnas dentro del formato A3.
+12.6.2. En el caso de querer utilizar un formato distinto a los establecidos, el estudiante y tutor/a
+deberán hacer la solicitud a la Subdirección de Titulación, quien contando con el criterio
+de la Comisión de TFG y en casos muy justificados, podrá dar el visto bueno a dicho
+formato. La extensión máxima será establecida en esa misma contestación de acuerdo
+con el formato.
+12.6.3. En casos justificados podrá presentarse un Anexo adjunto al TFG. Dicho documento
+tendrá la misión de ilustrar o justificar resultados, pero la totalidad del trabajo deberá
+poder entenderse y evaluarse sin dicho documento. En casos muy excepcionales como
+investigación sobre materiales de construcción, dicho anexo podrá estar conformado en
+otro formato distinto del papel y por lo tanto no tendrá cabida en la documentación digital,
+salvo su representación.
+12.6.4. El TFG tendrá al menos los siguientes apartados: Índice, Introducción, Justificación y
+Estado de la Cuestión (o Estado de la Técnica), Objetivos, Metodología, Contenido y
+Desarrollo del Trabajo, Conclusiones y Bibliografía
+12.6.5. Extensión máxima del documento:
+o Texto: 200 A5, o, 150 (21x21), o, 100 A4, o, 50 A3. A una sola cara, ilustraciones y
+esquemas incluidos.
+
+11
+o Planos: 60 A4, o, 30 (21x21), o, 30 A3, o, 15 A2. En el caso de utilizar formatos tipo
+A2 deberán ir doblados en alguno de los formatos anteriores.
+o Anexo: 50 A4, o, 25 A3. En casos excepcionales y justificados (investigación sobre
+materiales de construcción) podrá ser un anexo material.
+o En el caso de utilizar el formato A5 la extensión máxima del documento incluye
+también planos, ilustraciones, gráficos y esquemas. Todo salvo el anexo.
+o En el caso de querer utilizar un formato distinto a lo establecido y sólo ante el previo
+visto bueno de la Comisión, se establecerá una extensión máxima en función de lo
+dicho anteriormente para el resto de formatos.
+12.6.6. Diseño de página y fuentes (recomendaciones):
+o Los márgenes serán preferiblemente de 3 cm derecho e izquierdo y 2.5 cm para el
+superior e inferior. En cualquier caso los márgenes serán los idóneos para posibilitar
+la lectura y la comprensión del documento según su formato de presentación.
+o Se recomienda utilizar cualquiera de las siguientes fuentes de letra: Arial, Arial
+Narrow, Calibri, CenturyGothic, o, Times New Roman. En cualquier caso se prohíbe
+utilizar fuentes de letra que confunda, mayúsculas y minúsculas, cursivas o negrita.
+o Se recomienda utilizar los siguientes tamaños de letra: Cuerpo principal 12, Notas a
+pie de página 10, Bibliografía 10. Pueden utilizarse tamaños mayores en títulos o
+encabezados de apartados. Interlineado: Sencillo
+12.6.7. Citas y bibliografía
+o Tanto las citas textuales que irán entrecomilladas como las referencias a otras obras
+de estudio, se marcarán con nota a pie de página donde se indicará la referencia
+bibliográfica exacta. En la bibliografía situada al final del texto, se nombrarán sólo los
+documentos citados.
+o El formato de citación será (recomendaciones):
+ libro: Guido Zucconi, La grande Venezia. Una città incompiuta tra Otto e
+Novecento, Venecia, Marsilio, 2002
+ libro con más de dos autores: Concepción Camarero et al., El levantamiento
+del plano geométrico de la ciudad de Granada (siglo XIX): una historia
+interminable, Granada, Universidad de Granada y Centro de Estudios
+Históricos de Granada y su Reino, 2012
+ capítulo en libro colectivo: Juan Jiménez, “Contribución a la historia de Cuenca
+en el siglo XVIII”, en José Domínguez y Federico Sánchez (eds.), Las ciudades
+españolas en el siglo XVIII, Madrid, Ediciones. del Barco, 2005, pp. 3542
+ artículo en revista: Jacques Rancière, El territorio de la utopía, Minerva, 14,
+2010, pp. 45-52
+ fuente electrónica: https://laculturaylaciudad.wordpress.com/
+o En el caso de utilizar otro formato de citación, deberá ser coherente y riguroso.
+12.7. Se insta a los tutores de TFG que tengan en cuenta estas normas de presentación a la hora
+de revisar sus propuestas.
+13. DISPOSICIÓN ADICIONAL
+13.1. Todas las denominaciones de órganos unipersonales, contenidas en estas Directrices, se
+utilizarán indistintamente en género masculino o femenino, según el sexo del titular que los
+desempeñe.
+13.2. Se revisará este Reglamento tras su aplicación cada curso académico completo.
+13.3. Anualmente, la Dirección elevará a la Junta de Centro el informe previsto en el art. 4.5.7 sobre
+el desarrollo y resultados del TFG, con las sugerencias y propuestas que procedieran para su
+aplicación o, en su caso, revisión.

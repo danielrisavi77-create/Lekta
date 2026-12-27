@@ -1,0 +1,2951 @@
+{
+ "zemlja": "hu",
+ "provjereno": "2026-12-27",
+ "provjerio": "agent, po izricitom nalogu vlasnika",
+ "nacin": "svaki citat skripta je nasla u tekstu sluzbenog dokumenta; nesigurna razina, jedinica ili preporuka nije unesena",
+ "zapisi": [
+  {
+   "id": "hu-bme-gtk",
+   "unos": "hu-bme-gtk-67",
+   "ustanova": "Budapesti Műszaki és Gazdaságtudományi Egyetem",
+   "jedinica": "Gazdaság- és Társadalomtudományi Kar",
+   "vrste": [
+    "završni",
+    "diplomski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "with a font size of 12, line spacing of 1.5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "with a font size of 12, line spacing of 1.5"
+    }
+   },
+   "dokumenti": [
+    "https://www.gtk.bme.hu/en/wp-content/uploads/sites/2/2021/05/Regulations-of-the-BME-GTK-on-the-preparation-of-bachelor-and-master-theses.pdf"
+   ]
+  },
+  {
+   "id": "hu-bme-kjk",
+   "unos": "hu-bme-kjk-86",
+   "ustanova": "Budapesti Műszaki és Gazdaságtudományi Egyetem",
+   "jedinica": "Közlekedésmérnöki és Járműmérnöki Kar",
+   "vrste": [
+    "završni",
+    "diplomski"
+   ],
+   "opseg": {
+    "odsjek": "Közlekedéstechnológiai és Közlekedésgazdasági Tanszék"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "A dolgozat szövegtörzse Normál stílusú, 12-es méretű"
+    }
+   },
+   "dokumenti": [
+    "https://ktkg.bme.hu/wp-content/uploads/2022/02/KTKG_szakd_diplt_szerkesztesi_utmutato.docx"
+   ]
+  },
+  {
+   "id": "hu-bme-ttk",
+   "unos": "hu-bme-ttk-147",
+   "ustanova": "Budapesti Műszaki és Gazdaságtudományi Egyetem",
+   "jedinica": "Természettudományi Kar",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "fizikus-mérnök alapképzés"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "using 12 pt font and 1.5 line spacing"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "using 12 pt font and 1.5 line spacing"
+    }
+   },
+   "dokumenti": [
+    "https://ttk.bme.hu/sites/default/files/dokumentumok/kepzes/alapkepzes/fizikus-mernok/BSc_thesis_submission_guidance_for_approval_20261208.docx"
+   ]
+  },
+  {
+   "id": "hu-corvinus-sve",
+   "unos": "hu-corvinus-sve-152",
+   "ustanova": "Budapesti Corvinus Egyetem",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Politikatudományok BA"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "12 pontos betűtípussal, 1,5 soros sorközzel"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "12 pontos betűtípussal, 1,5 soros sorközzel"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "felső, alsó, és oldalmargók 2,5 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.uni-corvinus.hu/contents/uploads/2022/11/Szakdolgozati-kovetelmenyek-BA_2022.11.02.86c.pdf"
+   ]
+  },
+  {
+   "id": "hu-corvinus-sve",
+   "unos": "hu-corvinus-sve-153",
+   "ustanova": "Budapesti Corvinus Egyetem",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "diplomski"
+   ],
+   "opseg": {
+    "odsjek": "Politikatudomány MA"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "A szakdolgozatot talpas (“serif”), 12 pontos betűtípussal, 1,5 soros sorközzel"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "A szakdolgozatot talpas (“serif”), 12 pontos betűtípussal, 1,5 soros sorközzel"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "felső, alsó, és oldalmargók 2,5 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.uni-corvinus.hu/contents/uploads/2022/11/Szakdolgozati-kovetelmenyek-MA_2022.11.02.c8a.pdf"
+   ]
+  },
+  {
+   "id": "hu-corvinus-sve",
+   "unos": "hu-corvinus-sve-154",
+   "ustanova": "Budapesti Corvinus Egyetem",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Szociológia alapszak"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Betűtípus: Times New Roman."
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "A dolgozat főszövege, ábrák és táblázatok címe: 12-es betűméret"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "másfeles sortávolság (de táblázatokban és a mellékletben 1-es sortávolság"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "felső, alsó és jobboldali margó: 2,5 cm; baloldali margó: 3,5 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.uni-corvinus.hu/contents/uploads/2023/10/SZOC_BA_szakdolgozati_utmutato%202023-24%20(2).178.pdf"
+   ]
+  },
+  {
+   "id": "hu-corvinus-sve",
+   "unos": "hu-corvinus-sve-155",
+   "ustanova": "Budapesti Corvinus Egyetem",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "specijalistički"
+   ],
+   "opseg": {
+    "odsjek": "Politikai marketing és kommunikációs tanácsadó képzés"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "A szakdolgozatot talpas (“serif”), 12 pontos betűtípussal, 1,5 soros sorközzel"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "A szakdolgozatot talpas (“serif”), 12 pontos betűtípussal, 1,5 soros sorközzel"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "felső, alsó, és oldalmargók 2,5 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.uni-corvinus.hu/contents/uploads/2024/04/Szakdolgozati%20ko%CC%88vetelme%CC%81nyek_Pol_mark_szakir_2023_2024%20tane%CC%81v_20231013-1.556.pdf"
+   ]
+  },
+  {
+   "id": "hu-corvinus-sve",
+   "unos": "hu-corvinus-sve-156",
+   "ustanova": "Budapesti Corvinus Egyetem",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "gazdálkodási és menedzsment alapszak"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "12 pontos betűtípussal, 1,5 soros"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "12 pontos betűtípussal, 1,5 soros"
+    }
+   },
+   "dokumenti": [
+    "https://www.uni-corvinus.hu/downloads/4gkc.pge3pa/hallgatoi-utmutato-szakdolgozatirashoz-gm-2021-09-28-v.0e8.pdf"
+   ]
+  },
+  {
+   "id": "hu-corvinus-sve",
+   "unos": "hu-corvinus-sve-157",
+   "ustanova": "Budapesti Corvinus Egyetem",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "diplomski"
+   ],
+   "opseg": {
+    "odsjek": "Regionális és környezeti gazdaságtan mesterszak"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Az elvárt betűméret Times New Roman\n12 pontnak megfelelő."
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "A diplomamunka másfeles sortávolsággal készül"
+    }
+   },
+   "dokumenti": [
+    "https://www.uni-corvinus.hu/downloads/5vvu.1j1p9ya/reko-diplomamunka-es-szakszem-kovetelmenyek-2022-23.8f4.pdf"
+   ]
+  },
+  {
+   "id": "hu-corvinus-sve",
+   "unos": "hu-corvinus-sve-161",
+   "ustanova": "Budapesti Corvinus Egyetem",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "BA in International Relations"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Use Times New Roman, font size 12 pt, with 1.5 line spacing"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Use Times New Roman, font size 12 pt"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "font size 12 pt, with 1.5 line spacing"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "adequate margins (2.5 cm on\nall sides)"
+    }
+   },
+   "dokumenti": [
+    "https://www.uni-corvinus.hu/downloads/dh8b.10doxfd/ir-ba-thesis-guidelines-2026-2027.pdf"
+   ]
+  },
+  {
+   "id": "hu-corvinus-sve",
+   "unos": "hu-corvinus-sve-162",
+   "ustanova": "Budapesti Corvinus Egyetem",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "diplomski"
+   ],
+   "opseg": {
+    "odsjek": "MA in International Relations"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Use Times New Roman, font size 12 pt, with 1.5 line spacing"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Use Times New Roman, font size 12 pt, with 1.5 line spacing"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Use Times New Roman, font size 12 pt, with 1.5 line spacing"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "with adequate margins (2.5 cm on\nall sides)"
+    }
+   },
+   "dokumenti": [
+    "https://www.uni-corvinus.hu/downloads/dkyp.3k1q3k/ir-ma-thesis-guidelines-2026-2027-1.pdf"
+   ]
+  },
+  {
+   "id": "hu-de-ajk",
+   "unos": "hu-de-ajk-77",
+   "ustanova": "Debreceni Egyetem",
+   "jedinica": "Állam- és Jogtudományi Kar",
+   "vrste": [
+    "završni",
+    "diplomski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Times New Roman 12 font size (font size 10 for the footnotes), line spacing 1,5"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Times New Roman 12 font size (font size 10 for the footnotes), line spacing 1,5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Times New Roman 12 font size (font size 10 for the footnotes), line spacing 1,5"
+    }
+   },
+   "dokumenti": [
+    "https://jog.unideb.hu/en/thesis"
+   ]
+  },
+  {
+   "id": "hu-de-btk",
+   "unos": "hu-de-btk-106",
+   "ustanova": "Debreceni Egyetem",
+   "jedinica": "Bölcsészettudományi Kar",
+   "vrste": [
+    "završni",
+    "diplomski",
+    "specijalistički"
+   ],
+   "opseg": {
+    "odsjek": "Nevelés- és Művelődéstudományi Intézet"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Használatos betűtípus Times New Roman CE"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "ew Roman CE, betűméret 12 pont,"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "másfeles sorközzel. A margók bal oldalon 3,5cm"
+    }
+   },
+   "dokumenti": [
+    "https://ni.unideb.hu/sites/default/files/upload_documents/szakdolgozat_informaciok_es_biralati_lap.pdf"
+   ]
+  },
+  {
+   "id": "hu-de-fok",
+   "unos": "hu-de-fok-41",
+   "ustanova": "Debreceni Egyetem",
+   "jedinica": "Fogorvostudományi Kar",
+   "vrste": [
+    "diplomski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "characters 12 point Times New Roman."
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "characters 12 point Times New Roman."
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "line spacing should be 1.5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "upper and\nlower margins should be 2.5 cm, and left and right 3 cm"
+    }
+   },
+   "dokumenti": [
+    "https://dental.unideb.hu/sites/default/files/upload_documents/2015-16_tok_dipl_c.pdf"
+   ]
+  },
+  {
+   "id": "hu-de-mk",
+   "unos": "hu-de-mk-53",
+   "ustanova": "Debreceni Egyetem",
+   "jedinica": "Műszaki Kar",
+   "vrste": [
+    "završni",
+    "diplomski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Font: Times New Roman"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Text: 12-point font size, 1.5 line spacing, justified"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Text: 12-point font size, 1.5 line spacing, justified"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "Margins: 3 cm on the left, 2.5 cm on the top, bottom, right"
+    }
+   },
+   "dokumenti": [
+    "https://eng.unideb.hu/sites/default/files/de-mk_thesis_formatting_requirements_0.docx"
+   ]
+  },
+  {
+   "id": "hu-de-sve",
+   "unos": "hu-de-sve-63",
+   "ustanova": "Debreceni Egyetem",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Szabad Bölcsészet, Filozófia és Esztétika (záródolgozat)"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "12-es betűméret, Times New Roman"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "12-es betűméret, Times New Roman"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Times New Roman\n1.5 sortáv"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Margó: bal 2,5 cm, jobb 2,5 cm, alul-fölül: 2,5 cm"
+    }
+   },
+   "dokumenti": [
+    "https://filozofia.unideb.hu/sites/default/files/upload_documents/tajekoztato_szabad_bolcsesz_zarodolg_zarovizsga_2018.doc"
+   ]
+  },
+  {
+   "id": "hu-de-sve",
+   "unos": "hu-de-sve-74",
+   "ustanova": "Debreceni Egyetem",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Institute of English and American Studies"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The thesis should be computer printed on white A4 paper, single-sided, in Times New Roman 12pt."
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The thesis should be computer printed on white A4 paper, single-sided, in Times New Roman 12pt."
+    },
+    "prored": {
+     "vrijednost": 2,
+     "citat": "Double-spacing should be used in the text of the thesis."
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Margins should be one inch or 2.5 cm on all sides"
+    }
+   },
+   "dokumenti": [
+    "https://ieas.unideb.hu/sites/default/files/upload_documents/thesis_guidelines.doc"
+   ]
+  },
+  {
+   "id": "hu-de-sve",
+   "unos": "hu-de-sve-75",
+   "ustanova": "Debreceni Egyetem",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "diplomski"
+   ],
+   "opseg": {
+    "odsjek": "Institute of English and American Studies"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The thesis should be computer printed on white A4 paper, single-sided, in Times New Roman 12pt."
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The thesis should be computer printed on white A4 paper, single-sided, in Times New Roman 12pt."
+    },
+    "prored": {
+     "vrijednost": 2,
+     "citat": "Double-spacing should be used in the text of the thesis."
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Margins should be one inch or 2.5 cm on all sides"
+    }
+   },
+   "dokumenti": [
+    "https://ieas.unideb.hu/sites/default/files/upload_documents/thesis_guidelines_ma.doc"
+   ]
+  },
+  {
+   "id": "hu-de-sve",
+   "unos": "hu-de-sve-137",
+   "ustanova": "Debreceni Egyetem",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Szociológia BA szak"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "1,5 sortáv, Times New Roman betűtípus."
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "1,5 sortáv, Times New Roman betűtípus."
+    }
+   },
+   "dokumenti": [
+    "https://szociologia.unideb.hu/sites/default/files/inline-files/szociologia_ba_szak_szakdolgozati_kovetelmenyek.pdf"
+   ]
+  },
+  {
+   "id": "hu-de-sve",
+   "unos": "hu-de-sve-143",
+   "ustanova": "Debreceni Egyetem",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "opseg": {
+    "odsjek": "Történelmi és Néprajzi Doktori Iskola"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "normák szerint kell szerkeszteni: - 12-es betűméret"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "12-es betűméret\n- 1,5 sortáv"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 3,
+      "desno": 2
+     },
+     "citat": "margók: 2 cm, kivéve a bal oldalon, ahol 3 cm a kötés miatt"
+    }
+   },
+   "dokumenti": [
+    "https://tndi.unideb.hu/doktori-ertekezes-formai-kovetelmenyei"
+   ]
+  },
+  {
+   "id": "hu-de-sve",
+   "unos": "hu-de-sve-145",
+   "ustanova": "Debreceni Egyetem",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "diplomski",
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Történelmi Intézet"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Betűtípus: Times New Roman."
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Betűméret: 12-es betűméret a szövegben"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Sortáv: 1,5-es sortáv a szövegben"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Margó: A margóbeállítás minden oldalon (bal – jobb, alsó – felső) 2,5."
+    }
+   },
+   "dokumenti": [
+    "https://tortenelem.unideb.hu/iranytu-tortenelem-szakos-hallgatoknak"
+   ]
+  },
+  {
+   "id": "hu-edutus-sve",
+   "unos": "hu-edutus-sve-51",
+   "ustanova": "Edutus Egyetem",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "diplomski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Betűtípus: Times New Roman"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Betűnagyság: 12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Sortávolság: 1,5"
+    }
+   },
+   "dokumenti": [
+    "https://www.edutus.hu/wp-content/uploads/2023/11/ttmutatE-szakdolgozat-kasz%C2%B0tashez2022csz.pdf"
+   ]
+  },
+  {
+   "id": "hu-edutus-sve",
+   "unos": "hu-edutus-sve-52",
+   "ustanova": "Edutus Egyetem",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "diplomski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Betűtípus: Times New Roman"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Betűnagyság: 12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Sortávolság: 1,5"
+    }
+   },
+   "dokumenti": [
+    "https://www.edutus.hu/wp-content/uploads/2023/11/ttmutatE-szakdolgozat-kasz%C2%B0tashez2023tavasz.pdf"
+   ]
+  },
+  {
+   "id": "hu-ehe-sve",
+   "unos": "hu-ehe-sve-169",
+   "ustanova": "Evangélikus Hittudományi Egyetem",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "diplomski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Főszöveg: Times New Roman betűtípus, 12-es betűméret, 1,0 sortávolság."
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Főszöveg: Times New Roman betűtípus, 12-es betűméret, 1,0 sortávolság."
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "Főszöveg: Times New Roman betűtípus, 12-es betűméret, 1,0 sortávolság."
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "A margók minden (felső, alsó, jobb és bal) oldalon 3 cm-esek."
+    }
+   },
+   "dokumenti": [
+    "https://uni.lutheran.hu/wp-content/uploads/2026/09/Diplomamunka-hataridok-temabejelentes-2026-27.pdf"
+   ]
+  },
+  {
+   "id": "hu-ekke-sve",
+   "unos": "hu-ekke-sve-163",
+   "ustanova": "Eszterházy Károly Katolikus Egyetem",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "diplomski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Betűtípus: Times New Roman betűtípus."
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Betűméret: a szöveg 12-es"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Sortávolság: másfeles sortávolság."
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "Margó: baloldalon 3 cm-es margó, a többi 2,5 cm"
+    }
+   },
+   "dokumenti": [
+    "https://uni-eszterhazy.hu/api/media/file/eb82f738a9b367202f80eedd39c5ed0442f0f786"
+   ]
+  },
+  {
+   "id": "hu-ekke-ttk",
+   "unos": "hu-ekke-ttk-164",
+   "ustanova": "Eszterházy Károly Katolikus Egyetem",
+   "jedinica": "Természettudományi Kar",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Földrajz és Környezettudományi Intézet"
+   },
+   "pravila": {
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "A dolgozatot A/4-es méretben, másfeles sortávolsággal"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "bal oldalán 3 cm-es, jobb oldalon 2,5 cm-es margóval, alsó és felső 2,5 cm-es margóval"
+    }
+   },
+   "dokumenti": [
+    "https://uni-eszterhazy.hu/api/media/file/dc8f6a45fa86d3e4e457e618e7ab6739da1e8434"
+   ]
+  },
+  {
+   "id": "hu-ekke-ttk",
+   "unos": "hu-ekke-ttk-165",
+   "ustanova": "Eszterházy Károly Katolikus Egyetem",
+   "jedinica": "Természettudományi Kar",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "környezettan BSc"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Betűtípus: Times New Roman betűtípus."
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Betűméret: a szöveg 12-es, a jegyzet 10-es betűméretű."
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Sortávolság: másfeles sortávolság."
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "Margó: baloldalon 3 cm-es margó, a többi 2,5 cm."
+    }
+   },
+   "dokumenti": [
+    "https://uni-eszterhazy.hu/api/media/file/e9de5777bd0fe3d946b45695f376299c1dc68bf2"
+   ]
+  },
+  {
+   "id": "hu-elte-ppk",
+   "unos": "hu-elte-ppk-117",
+   "ustanova": "Eötvös Loránd Tudományegyetem",
+   "jedinica": "Pedagógiai és Pszichológiai Kar",
+   "vrste": [
+    "specijalistički"
+   ],
+   "opseg": {
+    "odsjek": "szakirányú pedagógus-továbbképzések"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Egy oldal formai adatai:\n12-es betűnagyság"
+    }
+   },
+   "dokumenti": [
+    "https://ppk.elte.hu/file/ped_kepzesek_20170927.pdf"
+   ]
+  },
+  {
+   "id": "hu-elte-sve",
+   "unos": "hu-elte-sve-142",
+   "ustanova": "Eötvös Loránd Tudományegyetem",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "diplomski"
+   ],
+   "opseg": {
+    "odsjek": "Orosz nyelv és kultúra tanára (osztatlan tanárképzés)"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "a folyószöveg betűmérete: 12\n• sortáv: 1,5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "a folyószöveg betűmérete: 12\n• sortáv: 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "alsó, felső, jobb és bal oldali margó: 2,5 cm"
+    }
+   },
+   "dokumenti": [
+    "https://tkk.elte.hu/dstore/document/342321/OROSZ_osztatlan_tanarkepzes_szakdolgozat_2026_jav.pdf"
+   ]
+  },
+  {
+   "id": "hu-kre-ajk",
+   "unos": "hu-kre-ajk-5",
+   "ustanova": "Károli Gáspár Református Egyetem",
+   "jedinica": "Állam- és Jogtudományi Kar",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Times New Roman betűtípus, 12 pontos betűméret,\nmásfeles sorköz, 2,5 cm-es, a bal oldalon 3 cm-es margó"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Times New Roman betűtípus, 12 pontos betűméret,\nmásfeles sorköz, 2,5 cm-es, a bal oldalon 3 cm-es margó"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Times New Roman betűtípus, 12 pontos betűméret,\nmásfeles sorköz, 2,5 cm-es, a bal oldalon 3 cm-es margó"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "Times New Roman betűtípus, 12 pontos betűméret,\nmásfeles sorköz, 2,5 cm-es, a bal oldalon 3 cm-es margó"
+    }
+   },
+   "dokumenti": [
+    "https://ajk.kre.hu/images/doc2021/doktori/AJDI_Mukodesi_Szabalyzata_2021_06_28_2019_09_01.pdf"
+   ]
+  },
+  {
+   "id": "hu-kre-btk",
+   "unos": "hu-kre-btk-22",
+   "ustanova": "Károli Gáspár Református Egyetem",
+   "jedinica": "Bölcsészet- és Társadalomtudományi Kar",
+   "vrste": [
+    "doktorski"
+   ],
+   "opseg": {
+    "odsjek": "Pszichológiai Doktori Iskola"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Irányadó formai paraméterek: Times New Roman betűtípus, 12 pontos betűméret, másfeles\nsorköz"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Irányadó formai paraméterek: Times New Roman betűtípus, 12 pontos betűméret, másfeles\nsorköz"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Irányadó formai paraméterek: Times New Roman betűtípus, 12 pontos betűméret, másfeles\nsorköz"
+    }
+   },
+   "dokumenti": [
+    "https://btk.kre.hu/images/pdi/Pszichol%C3%B3giai_Doktori_Iskola_Mukodesi_Szabalyzat%2020250619_FT.pdf"
+   ]
+  },
+  {
+   "id": "hu-me-ajk",
+   "unos": "hu-me-ajk-78",
+   "ustanova": "Miskolci Egyetem",
+   "jedinica": "Állam- és Jogtudományi Kar",
+   "vrste": [
+    "završni"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "using font Times New Roman, font size 12, line spacing 1.5"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "using font Times New Roman, font size 12, line spacing 1.5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "using font Times New Roman, font size 12, line spacing 1.5"
+    }
+   },
+   "dokumenti": [
+    "https://jogikar.uni-miskolc.hu/files/4621/REGULATIONS%20FOR%20PREPARING%20THE%20THESIS.pdf"
+   ]
+  },
+  {
+   "id": "hu-me-btk",
+   "unos": "hu-me-btk-146",
+   "ustanova": "Miskolci Egyetem",
+   "jedinica": "Bölcsészet- és Társadalomtudományi Kar",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Történettudományi Intézet"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "főszöveg: TNR betűtípus, 12-es betűméret, 1,5-es sortávolság"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "főszöveg: TNR betűtípus, 12-es betűméret, 1,5-es sortávolság"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "főszöveg: TNR betűtípus, 12-es betűméret, 1,5-es sortávolság"
+    }
+   },
+   "dokumenti": [
+    "https://tti.uni-miskolc.hu/files/34013/BTK_TTI_Szakdolgozat-keszi%CC%81tesi_szabalyzat.docx"
+   ]
+  },
+  {
+   "id": "hu-mte-sve",
+   "unos": "hu-mte-sve-102",
+   "ustanova": "Magyar Táncművészeti Egyetem",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "diplomski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Times New Roman font"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Size of letters: 12"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "all margins: 2,5 cm, with the exception of the left-side: 3,5 cm (for binding)"
+    }
+   },
+   "dokumenti": [
+    "https://mte.eu/en/study-matters/"
+   ]
+  },
+  {
+   "id": "hu-nke-sve",
+   "unos": "hu-nke-sve-168",
+   "ustanova": "Nemzeti Közszolgálati Egyetem",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Times New Roman\nbetűtípussal, 12 pontos betűnagysággal, számozott oldalakkal, 1,5-es sortávolsággal"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Times New Roman\nbetűtípussal, 12 pontos betűnagysággal, számozott oldalakkal, 1,5-es sortávolsággal"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Times New Roman\nbetűtípussal, 12 pontos betűnagysággal, számozott oldalakkal, 1,5-es sortávolsággal"
+    }
+   },
+   "dokumenti": [
+    "https://www.uni-nke.hu/document/uni-nke-hu/Doktori-Szabalyzat-hataly-2019-II-01.pdf"
+   ]
+  },
+  {
+   "id": "hu-nye-sve",
+   "unos": "hu-nye-sve-108",
+   "ustanova": "Nyíregyházi Egyetem",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "csecsemő- és kisgyermeknevelő alapszak"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "12-es betűmérettel, TNR betűtípussal, másfeles sortávolság"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "12-es betűmérettel, TNR betűtípussal, másfeles sortávolság"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "12-es betűmérettel, TNR betűtípussal, másfeles sortávolság"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 2
+     },
+     "citat": "3 cm-es felső, 3 cm-es alsó, baloldalon 3 cm-es, jobboldalon 2 cm-es margó"
+    }
+   },
+   "dokumenti": [
+    "https://oldahi.nye.hu/appi/sites/www.nyf.hu.appi/files/tanarkepzo_anyagok/pszichologia/SzakdolgozatiUtmutatoCsecsemo2014.pdf"
+   ]
+  },
+  {
+   "id": "hu-nye-sve",
+   "unos": "hu-nye-sve-109",
+   "ustanova": "Nyíregyházi Egyetem",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "tanári szakdolgozat (földrajz)"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "12-es betűnagyság, másfeles sorköz, 80-90 karakter/sor"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "12-es betűnagyság, másfeles sorköz, 80-90 karakter/sor"
+    }
+   },
+   "dokumenti": [
+    "https://oldfoldrajz.nye.hu/foldrajz/sites/www.nye.hu.foldrajz/files/szakd/szakdolgozat_tanari.doc"
+   ]
+  },
+  {
+   "id": "hu-nye-sve",
+   "unos": "hu-nye-sve-173",
+   "ustanova": "Nyíregyházi Egyetem",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Vizuális Kultúra Intézet"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Betűnagyság: 12, betűtípus: Times New Roman, 1,5-ös sortávolsággal"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Betűnagyság: 12, betűtípus: Times New Roman, 1,5-ös sortávolsággal"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Betűnagyság: 12, betűtípus: Times New Roman, 1,5-ös sortávolsággal"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 2.5,
+      "desno": 2
+     },
+     "citat": "bal szélén 2,5 cm, jobb szélén 2 cm, felül és alul 2–2 cm margóval"
+    }
+   },
+   "dokumenti": [
+    "https://vizkult.nye.hu/node/329"
+   ]
+  },
+  {
+   "id": "hu-oe-amk",
+   "unos": "hu-oe-amk-6",
+   "ustanova": "Óbudai Egyetem",
+   "jedinica": "Alba Regia Kar",
+   "vrste": [
+    "završni",
+    "diplomski"
+   ],
+   "pravila": {
+    "margine": {
+     "vrijednost": {
+      "gore": 4,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "margóbeállításokkal: felül - 40 mm, alul és jobb oldalt - 25 mm, bal oldalt (kötés helye) - 35 mm"
+    }
+   },
+   "dokumenti": [
+    "https://amk.uni-obuda.hu/wp-content/uploads/2025/03/Ellenorzo_lista_szakdolgozat_leadasa_elott_2025.docx"
+   ]
+  },
+  {
+   "id": "hu-oe-amk",
+   "unos": "hu-oe-amk-7",
+   "ustanova": "Óbudai Egyetem",
+   "jedinica": "Alba Regia Kar",
+   "vrste": [
+    "završni",
+    "diplomski"
+   ],
+   "pravila": {
+    "margine": {
+     "vrijednost": {
+      "gore": 4,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "margóbeállításokkal: felül - 40 mm, alul és jobb oldalt - 25 mm, bal oldalt (kötés helye) - 35 mm"
+    }
+   },
+   "dokumenti": [
+    "https://amk.uni-obuda.hu/wp-content/uploads/2025/10/Ellenorzo_lista_szakdolgozat_leadasa_elott_2025_v2.docx"
+   ]
+  },
+  {
+   "id": "hu-oe-amk",
+   "unos": "hu-oe-amk-8",
+   "ustanova": "Óbudai Egyetem",
+   "jedinica": "Alba Regia Kar",
+   "vrste": [
+    "završni",
+    "diplomski"
+   ],
+   "pravila": {
+    "margine": {
+     "vrijednost": {
+      "gore": 4,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "margóbeállításokkal: felül - 40 mm, alul és jobb oldalt - 25 mm, bal oldalt (kötés helye) - 35 mm"
+    }
+   },
+   "dokumenti": [
+    "https://amk.uni-obuda.hu/wp-content/uploads/2024/09/Ellenorzo_lista_szakdolgozat_leadasa_elott_2024.docx"
+   ]
+  },
+  {
+   "id": "hu-oe-bgk",
+   "unos": "hu-oe-bgk-21",
+   "ustanova": "Óbudai Egyetem",
+   "jedinica": "Bánki Donát Gépész és Biztonságtechnikai Mérnöki Kar",
+   "vrste": [
+    "završni",
+    "diplomski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "A Szakdolgozat/Diplomamunka általános karaktertípusa Times New Roman, (továbbiakban TNR)."
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Az általános folyószöveg típusa TNR, mérete 12 pont, 1,5-es sorköz"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Az általános folyószöveg típusa TNR, mérete 12 pont, 1,5-es sorköz"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 4,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "felülről 40 mm, alul 25 mm, jobb oldalt (külső szél) 25 mm, a bekötés oldalán (bal oldalt) a kötés miatt 35 mm"
+    }
+   },
+   "dokumenti": [
+    "https://bgk.uni-obuda.hu/wp-content/uploads/2026/06/V6_Szakdolgozat-Diplomamunka-formai-kovetelmeny.docx"
+   ]
+  },
+  {
+   "id": "hu-oe-kvk",
+   "unos": "hu-oe-kvk-87",
+   "ustanova": "Óbudai Egyetem",
+   "jedinica": "Kandó Kálmán Villamosmérnöki Kar",
+   "vrste": [
+    "završni",
+    "diplomski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "A folyószöveg betűtípusa: Times New Roman."
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "A folyószöveg betűmérete: 12 pt."
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Sorköz: 1,5 sor."
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 4,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "Felső margó: 40 mm.\nAlsó és külső margó: 25 mm.\nKötésoldali margó: 35 mm."
+    }
+   },
+   "dokumenti": [
+    "https://kvk.uni-obuda.hu/szakdolgozat-diplomamunka/"
+   ]
+  },
+  {
+   "id": "hu-oe-kvk",
+   "unos": "hu-oe-kvk-88",
+   "ustanova": "Óbudai Egyetem",
+   "jedinica": "Kandó Kálmán Villamosmérnöki Kar",
+   "vrste": [
+    "završni",
+    "diplomski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Font type: a serious looking and readable font, size 12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Line spacing: 1,5 line"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 4,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "page margins: 40 mm (top), 25 mm (bottom and outer sides), 35 mm (on binding side – that’s usually the left side of the document)"
+    }
+   },
+   "dokumenti": [
+    "https://kvk.uni-obuda.hu/en/degree-thesis/"
+   ]
+  },
+  {
+   "id": "hu-orzse-sve",
+   "unos": "hu-orzse-sve-110",
+   "ustanova": "Országos Rabbiképző - Zsidó Egyetem",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "12 pontos\nbetűnagysággal, számozott oldalakkal, 1,5 sortávolsággal"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "12 pontos\nbetűnagysággal, számozott oldalakkal, 1,5 sortávolsággal"
+    }
+   },
+   "dokumenti": [
+    "https://or-zse.hu/wp-content/uploads/2026/11/DSZ_2026.pdf"
+   ]
+  },
+  {
+   "id": "hu-orzse-sve",
+   "unos": "hu-orzse-sve-111",
+   "ustanova": "Országos Rabbiképző - Zsidó Egyetem",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "12 pontos\nbetűnagysággal, számozott oldalakkal"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "számozott oldalakkal, 1,5 sortávolsággal"
+    }
+   },
+   "dokumenti": [
+    "https://or-zse.hu/wp-content/uploads/2024/05/Doktori-Szabalyzat.pdf"
+   ]
+  },
+  {
+   "id": "hu-orzse-sve",
+   "unos": "hu-orzse-sve-112",
+   "ustanova": "Országos Rabbiképző - Zsidó Egyetem",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Times New Roman\nbetűtípussal, 12 pontos betűnagysággal, számozott oldalakkal, 1,5 sortávolsággal"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Times New Roman\nbetűtípussal, 12 pontos betűnagysággal, számozott oldalakkal, 1,5 sortávolsággal"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Times New Roman\nbetűtípussal, 12 pontos betűnagysággal, számozott oldalakkal, 1,5 sortávolsággal"
+    }
+   },
+   "dokumenti": [
+    "https://or-zse.hu/wp-content/uploads/2024/05/Doktori-es-Habilitacios-Szabalyzat-2014.pdf"
+   ]
+  },
+  {
+   "id": "hu-pe-htk",
+   "unos": "hu-pe-htk-0",
+   "ustanova": "Pannon Egyetem",
+   "jedinica": "Humántudományi Kar",
+   "vrste": [
+    "završni",
+    "diplomski"
+   ],
+   "opseg": {
+    "odsjek": "Angol-Amerikai Intézet"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Font: Times New Roman; font size: 12; spacing: 1.5; margins: left 3.5 cm (to allow for binding), all other margins 2.5 cm."
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Font: Times New Roman; font size: 12; spacing: 1.5; margins: left 3.5 cm (to allow for binding), all other margins 2.5 cm."
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Font: Times New Roman; font size: 12; spacing: 1.5; margins: left 3.5 cm (to allow for binding), all other margins 2.5 cm."
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "Font: Times New Roman; font size: 12; spacing: 1.5; margins: left 3.5 cm (to allow for binding), all other margins 2.5 cm."
+    }
+   },
+   "dokumenti": [
+    "https://aai.htk.uni-pannon.hu/oktatas/szakdolgozat"
+   ]
+  },
+  {
+   "id": "hu-pe-htk",
+   "unos": "hu-pe-htk-1",
+   "ustanova": "Pannon Egyetem",
+   "jedinica": "Humántudományi Kar",
+   "vrste": [
+    "diplomski"
+   ],
+   "opseg": {
+    "odsjek": "Angol nyelvoktató mesterszak"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Length: 35-40 pages, (Times New Roman 12 pt, 1.5 spacing"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "(Times New Roman 12 pt, 1.5 spacing"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Times New Roman 12 pt, 1.5 spacing, 1 inch margins"
+    }
+   },
+   "dokumenti": [
+    "https://aai.htk.uni-pannon.hu/images/docman-files/files/insturctor_of_EFL_thesis_work.pdf"
+   ]
+  },
+  {
+   "id": "hu-pe-htk",
+   "unos": "hu-pe-htk-2",
+   "ustanova": "Pannon Egyetem",
+   "jedinica": "Humántudományi Kar",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Angol-Amerikai Intézet"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Font: Times New Roman; font size: 12; spacing: 1.5; margins: left 3.5 cm (to allow for binding), all other margins 2.5 cm."
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Font: Times New Roman; font size: 12; spacing: 1.5; margins: left 3.5 cm (to allow for binding), all other margins 2.5 cm."
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Font: Times New Roman; font size: 12; spacing: 1.5; margins: left 3.5 cm (to allow for binding), all other margins 2.5 cm."
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "Font: Times New Roman; font size: 12; spacing: 1.5; margins: left 3.5 cm (to allow for binding), all other margins 2.5 cm."
+    }
+   },
+   "dokumenti": [
+    "https://aai.htk.uni-pannon.hu/oktatas/25-szakdolgozat"
+   ]
+  },
+  {
+   "id": "hu-pe-htk",
+   "unos": "hu-pe-htk-92",
+   "ustanova": "Pannon Egyetem",
+   "jedinica": "Humántudományi Kar",
+   "vrste": [
+    "završni",
+    "diplomski"
+   ],
+   "opseg": {
+    "odsjek": "Magyar és Alkalmazott Nyelvtudományi Intézet"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Times New Roman betűtípus használata."
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "12-es betűméret és másfeles sortávolság."
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "12-es betűméret és másfeles sortávolság."
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "A margótávolság felül, alul és jobb oldalon 2,5 cm, a bal oldali kötésmargó 3,5 cm."
+    }
+   },
+   "dokumenti": [
+    "https://manyi.htk.uni-pannon.hu/images/pdf/Szakdolgozat.pdf"
+   ]
+  },
+  {
+   "id": "hu-pe-htk",
+   "unos": "hu-pe-htk-107",
+   "ustanova": "Pannon Egyetem",
+   "jedinica": "Humántudományi Kar",
+   "vrste": [
+    "završni",
+    "diplomski"
+   ],
+   "opseg": {
+    "odsjek": "Neveléstudományi Intézet"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "1,5-ös sorközzel, 12-es betűmérettel és Times New\nRoman betűtípussal"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "1,5-ös sorközzel, 12-es betűmérettel és Times New\nRoman betűtípussal"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "1,5-ös sorközzel, 12-es betűmérettel és Times New\nRoman betűtípussal"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Margók: minden oldalon 2,5 cm"
+    }
+   },
+   "dokumenti": [
+    "https://nti.htk.uni-pannon.hu/images/Hallgatoknak/Diplomadolgozati_szakdolgozati_biralati%20szempontok_HTK_Nevelestudomanyi%20Intezet.pdf"
+   ]
+  },
+  {
+   "id": "hu-ppke-btk",
+   "unos": "hu-ppke-btk-23",
+   "ustanova": "Pázmány Péter Katolikus Egyetem",
+   "jedinica": "Bölcsészet- és Társadalomtudományi Kar",
+   "vrste": [
+    "završni"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "A dolgozat terjedelme Times New\nRoman 12-es betűtípussal, másfeles\nsorközzel"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "A dolgozat terjedelme Times New\nRoman 12-es betűtípussal, másfeles\nsorközzel"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "A dolgozat terjedelme Times New\nRoman 12-es betűtípussal, másfeles\nsorközzel"
+    }
+   },
+   "dokumenti": [
+    "https://btk.ppke.hu/storage/tinymce/uploads/Amit-a--BA--s-szakdolgozatirashoz-idejekoran-tudni-kell.pdf?u=1d99iZ"
+   ]
+  },
+  {
+   "id": "hu-ppke-btk",
+   "unos": "hu-ppke-btk-25",
+   "ustanova": "Pázmány Péter Katolikus Egyetem",
+   "jedinica": "Bölcsészet- és Társadalomtudományi Kar",
+   "vrste": [
+    "završni"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "a sortávolság (Microsoft Word szövegszerkesztőn írva) másfeles, a betűnagyság 12 legyen, betűtípus: Times New Roman;"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "a sortávolság (Microsoft Word szövegszerkesztőn írva) másfeles, a betűnagyság 12 legyen, betűtípus: Times New Roman;"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "a sortávolság (Microsoft Word szövegszerkesztőn írva) másfeles, a betűnagyság 12 legyen, betűtípus: Times New Roman;"
+    }
+   },
+   "dokumenti": [
+    "https://btk.ppke.hu/szakdolgozat-11"
+   ]
+  },
+  {
+   "id": "hu-pte-btk",
+   "unos": "hu-pte-btk-27",
+   "ustanova": "Pécsi Tudományegyetem",
+   "jedinica": "Bölcsészet- és Társadalomtudományi Kar",
+   "vrste": [
+    "doktorski"
+   ],
+   "opseg": {
+    "odsjek": "Irodalom- és Kultúratudományi Doktori Iskola"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Times New Roman betűtípus, 12 pontos betűméret, másfeles sorköz, 2,5 cm-es, a bal oldalon 3 cm-es"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Times New Roman betűtípus, 12 pontos betűméret, másfeles sorköz, 2,5 cm-es, a bal oldalon 3 cm-es"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Times New Roman betűtípus, 12 pontos betűméret, másfeles sorköz, 2,5 cm-es, a bal oldalon 3 cm-es"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "2,5 cm-es, a bal oldalon 3 cm-es\nmargó (2,5 cm + 0,5 cm kötésmargó)"
+    }
+   },
+   "dokumenti": [
+    "https://btk.pte.hu/sites/btk.pte.hu/files/irodalom-es-kulturatudomanyi-doktori-iskola/Szab%C3%A1lyzatok/BTDT_IKDI_szabalyzat_20250912_alairt.pdf"
+   ]
+  },
+  {
+   "id": "hu-pte-btk",
+   "unos": "hu-pte-btk-31",
+   "ustanova": "Pécsi Tudományegyetem",
+   "jedinica": "Bölcsészet- és Társadalomtudományi Kar",
+   "vrste": [
+    "diplomski"
+   ],
+   "opseg": {
+    "odsjek": "Kommunikáció- és médiatudományi tanszék, MA"
+   },
+   "pravila": {
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "A/4; 1,5-es sorköz; margók:"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "margók: bal oldalon 3,5 cm, alul, felül, jobb oldalon egyaránt 2,5 cm."
+    }
+   },
+   "dokumenti": [
+    "https://btk.pte.hu/sites/btk.pte.hu/files/hallgatok/Kommunikacio-%20es%20mediatudomanyi%20tanszek_MA_szakdolg_szabaly_2024.pdf"
+   ]
+  },
+  {
+   "id": "hu-pte-btk",
+   "unos": "hu-pte-btk-35",
+   "ustanova": "Pécsi Tudományegyetem",
+   "jedinica": "Bölcsészet- és Társadalomtudományi Kar",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Anglisztika BA"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Betűtípus: Times New Roman, 12-es betűméret."
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Betűtípus: Times New Roman, 12-es betűméret."
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Előírt formátum: A/4; 1,5-es sorköz"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "margók: alul, felül, jobb és bal oldalon egyaránt 2,5 cm."
+    }
+   },
+   "dokumenti": [
+    "https://btk.pte.hu/sites/btk.pte.hu/files/vicelab/Anglisztika%20BA_szakdolgozati_k%C3%B6vetelm%C3%A9ny.docx"
+   ]
+  },
+  {
+   "id": "hu-pte-btk",
+   "unos": "hu-pte-btk-37",
+   "ustanova": "Pécsi Tudományegyetem",
+   "jedinica": "Bölcsészet- és Társadalomtudományi Kar",
+   "vrste": [
+    "diplomski"
+   ],
+   "opseg": {
+    "odsjek": "Master in Sociology"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "TypefaceTimes New Roman, 12 pt"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "TypefaceTimes New Roman, 12 pt"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Line spacing1.5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Margins2.5 cm on all sides"
+    }
+   },
+   "dokumenti": [
+    "https://btk.pte.hu/hu/szociologia/master-in-sociology-student-information"
+   ]
+  },
+  {
+   "id": "hu-pte-btk",
+   "unos": "hu-pte-btk-38",
+   "ustanova": "Pécsi Tudományegyetem",
+   "jedinica": "Bölcsészet- és Társadalomtudományi Kar",
+   "vrste": [
+    "diplomski"
+   ],
+   "opseg": {
+    "odsjek": "Sociology MA"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "• Typeface: Times New Roman."
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "• Font size: 12 pt."
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "• Line spacing: 1.5 lines."
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Margins: 2.5 cm on all four sides."
+    }
+   },
+   "dokumenti": [
+    "https://btk.pte.hu/sites/btk.pte.hu/files/szociologia/ENGMA/01_MA_Thesis_Requirements_EN.pdf"
+   ]
+  },
+  {
+   "id": "hu-pte-kpvk",
+   "unos": "hu-pte-kpvk-81",
+   "ustanova": "Pécsi Tudományegyetem",
+   "jedinica": "Kultúratudományi, Pedagógusképző és Vidékfejlesztési Kar",
+   "vrste": [
+    "završni"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "magyar ékezetes (Times New Roman CE), 12 pontos"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "(Times New Roman CE), 12 pontos"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "1,5-es sortávolsággal, sorkizárt igazítással"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "Margók: alsó, felső és a jobb oldali: 2,5 cm baloldali: 3,5 cm (kötés miatt)"
+    }
+   },
+   "dokumenti": [
+    "https://kpvk.pte.hu/sites/kpvk.pte.hu/files/szakdolgozat_keszitesi_utmutato_kt_hatarozattal.pdf"
+   ]
+  },
+  {
+   "id": "hu-pte-kpvk",
+   "unos": "hu-pte-kpvk-82",
+   "ustanova": "Pécsi Tudományegyetem",
+   "jedinica": "Kultúratudományi, Pedagógusképző és Vidékfejlesztési Kar",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Illyés Gyula Pedagógusképző Intézet, Tanító BA szak"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "(Times New Roman CE), 12 pontos\nbetűnagysággal, 1,5-es sortávolsággal"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "(Times New Roman CE), 12 pontos\nbetűnagysággal, 1,5-es sortávolsággal"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "(Times New Roman CE), 12 pontos\nbetűnagysággal, 1,5-es sortávolsággal"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "Margók: alsó, felső és a jobb oldali: 2,5 cm baloldali: 3,5 cm (kötés miatt)"
+    }
+   },
+   "dokumenti": [
+    "https://kpvk.pte.hu/sites/kpvk.pte.hu/files/szakdolgozati_temajegyzek/szakdolgozati_utmutato_kt_hatarozattal.pdf"
+   ]
+  },
+  {
+   "id": "hu-pte-ktk",
+   "unos": "hu-pte-ktk-84",
+   "ustanova": "Pécsi Tudományegyetem",
+   "jedinica": "Közgazdaságtudományi Kar",
+   "vrste": [
+    "doktorski"
+   ],
+   "opseg": {
+    "odsjek": "Gazdálkodástani Doktori Iskola"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Szöveg: A4-es papírra, 1,5-es sorközzel, 12 pontos Times New Roman fekete betűkkel."
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Szöveg: A4-es papírra, 1,5-es sorközzel, 12 pontos Times New Roman fekete betűkkel."
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Szöveg: A4-es papírra, 1,5-es sorközzel, 12 pontos Times New Roman fekete betűkkel."
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "Margó: a bal oldalon (kötésnél) 3,5 cm, jobb oldalon, illetve alul és felül 2,5 cm."
+    }
+   },
+   "dokumenti": [
+    "https://ktk.pte.hu/sites/ktk.pte.hu/files/images/kepzes/phd/gphd_disszertacios_kovetelmenyek.pdf"
+   ]
+  },
+  {
+   "id": "hu-se-aok",
+   "unos": "hu-se-aok-125",
+   "ustanova": "Semmelweis Egyetem",
+   "jedinica": "Általános Orvostudományi Kar",
+   "vrste": [
+    "diplomski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The required font is Times New Roman, size 12."
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The required font is Times New Roman, size 12."
+    }
+   },
+   "dokumenti": [
+    "https://semmelweis.hu/registrar/files/2025/10/thesis_requirements_MED.pdf"
+   ]
+  },
+  {
+   "id": "hu-se-etk",
+   "unos": "hu-se-etk-129",
+   "ustanova": "Semmelweis Egyetem",
+   "jedinica": "Egészségtudományi Kar",
+   "vrste": [
+    "završni",
+    "diplomski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Letter type: Times New Roman"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Letter size: Body text 12 point"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Format: 1.5-spaced, full justification"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "top margin: 2.5 cm\nbottom margin: 2.5 cm\nright margin: 2.5 cm\nleft margin: 3 cm"
+    }
+   },
+   "dokumenti": [
+    "https://semmelweis.hu/etk/files/2026/07/Guidelines_thesis_2023.pdf"
+   ]
+  },
+  {
+   "id": "hu-se-gytk",
+   "unos": "hu-se-gytk-124",
+   "ustanova": "Semmelweis Egyetem",
+   "jedinica": "Gyógyszerésztudományi Kar",
+   "vrste": [
+    "diplomski"
+   ],
+   "opseg": {
+    "odsjek": "Farmakognóziai Intézet"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Betűtípus: Times New Roman, 12-es betűméret"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Betűtípus: Times New Roman, 12-es betűméret"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Sortávolság: 1,5\nMargó:"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "Margó: minden irányban 3 cm"
+    }
+   },
+   "dokumenti": [
+    "https://semmelweis.hu/farmakognozia/oktatas/diplomamunka/"
+   ]
+  },
+  {
+   "id": "hu-se-gytk",
+   "unos": "hu-se-gytk-130",
+   "ustanova": "Semmelweis Egyetem",
+   "jedinica": "Gyógyszerésztudományi Kar",
+   "vrste": [
+    "diplomski"
+   ],
+   "opseg": {
+    "odsjek": "Department of Pharmacognosy"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Font: Times New Roman, font size 12"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Font: Times New Roman, font size 12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Line spacing: 1.5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "Margin: 3 cm in all directions"
+    }
+   },
+   "dokumenti": [
+    "https://semmelweis.hu/farmakognozia/en/education/thesis/"
+   ]
+  },
+  {
+   "id": "hu-se-sve",
+   "unos": "hu-se-sve-126",
+   "ustanova": "Semmelweis Egyetem",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Orálbiológiai Tanszék"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Betűtípus: Times New Roman, 12, sorköz: 1,5."
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Betűtípus: Times New Roman, 12, sorköz: 1,5."
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Betűtípus: Times New Roman, 12, sorköz: 1,5."
+    }
+   },
+   "dokumenti": [
+    "https://semmelweis.hu/oralbiologia/oktatas/szakdolgozat-temak/"
+   ]
+  },
+  {
+   "id": "hu-se-sve",
+   "unos": "hu-se-sve-127",
+   "ustanova": "Semmelweis Egyetem",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Magatartástudományi Intézet"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Betűtípus: Times New Roman, 12, sorköz: 1,5."
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Betűtípus: Times New Roman, 12, sorköz: 1,5."
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Betűtípus: Times New Roman, 12, sorköz: 1,5."
+    }
+   },
+   "dokumenti": [
+    "https://semmelweis.hu/magtud/oktatas/szakdolgozat-2/"
+   ]
+  },
+  {
+   "id": "hu-se-sve",
+   "unos": "hu-se-sve-131",
+   "ustanova": "Semmelweis Egyetem",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Font/Character type: Times New Roman, Font size 12"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Font/Character type: Times New Roman, Font size 12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "1.5 spacing between the lines"
+    }
+   },
+   "dokumenti": [
+    "https://semmelweis.hu/phd/files/2022/03/ANG_KH_Uj-Doktori-Szabalyzat-Mellekletei-2021aprilisszenatusrahonlapra-1.docx"
+   ]
+  },
+  {
+   "id": "hu-se-sve",
+   "unos": "hu-se-sve-132",
+   "ustanova": "Semmelweis Egyetem",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Times New Roman, font size 12"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Times New Roman, font size 12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "1.5 line spacing"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "Margin in all directions 3 cm"
+    }
+   },
+   "dokumenti": [
+    "https://semmelweis.hu/phd/files/2023/09/ORGANIZATIONAL-AND-OPERATIONAL-RULES-after-1-september-2020.docx"
+   ]
+  },
+  {
+   "id": "hu-sze-ahjk",
+   "unos": "hu-sze-ahjk-3",
+   "ustanova": "Széchenyi István Egyetem",
+   "jedinica": "Audi Hungaria Járműmérnöki Kar",
+   "vrste": [
+    "završni",
+    "diplomski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Tahoma"
+     ],
+     "citat": "Tahoma szövegstílus, 12 pt méretben, sorkizárt, 1,5 sorköz"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Tahoma szövegstílus, 12 pt méretben, sorkizárt, 1,5 sorköz"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Tahoma szövegstílus, 12 pt méretben, sorkizárt, 1,5 sorköz"
+    }
+   },
+   "dokumenti": [
+    "https://ahjk.sze.hu/wp-content/uploads/2026/11/AHJK-Szakdolgozat-es-Diplomamunka-ellenorzo-lista.pdf"
+   ]
+  },
+  {
+   "id": "hu-sze-dfk",
+   "unos": "hu-sze-dfk-42",
+   "ustanova": "Széchenyi István Egyetem",
+   "jedinica": "Deák Ferenc Állam- és Jogtudományi Kar",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Igazságügyi igazgatási alapképzési szak"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Calibri"
+     ],
+     "citat": "Times New Roman, 12 pont nagyságú, másfeles sorközzel. Használható az újabb MS Word alapbeállított Calibri típusa is"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "12 pont nagyságú, másfeles sorközzel"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Margók: bal- és jobboldalon 2,5 cm, fent és lent 2,5 cm."
+    }
+   },
+   "dokumenti": [
+    "https://dfk.sze.hu/downloadmanager/download/nohtml/1/id/32499/m/4082"
+   ]
+  },
+  {
+   "id": "hu-szfe-sve",
+   "unos": "hu-szfe-sve-136",
+   "ustanova": "Színház- és Filmművészeti Egyetem",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "diplomski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "12-es betűméret, Times New Roman betűtípus."
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "12-es betűméret, Times New Roman betűtípus."
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "A/4-es oldal, másfeles sorköz"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "A margók mérete\nminden oldalon egységesen 2,5 cm."
+    }
+   },
+   "dokumenti": [
+    "https://szfe.hu/wp-content/uploads/2023/10/SzFE-Szakdolgozat-fomai-kov.-rendszere-2023.04.05_.pdf"
+   ]
+  },
+  {
+   "id": "hu-szte-ajk",
+   "unos": "hu-szte-ajk-80",
+   "ustanova": "Szegedi Tudományegyetem",
+   "jedinica": "Állam- és Jogtudományi Kar",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Nemzetközi tanulmányok (angol nyelven)"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "A szakdolgozatot Times New Roman betűtípussal, 1,5-ös sorközzel kell írni."
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "A szakdolgozatban 12-es\nbetűméretet kell használni"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "A szakdolgozatot Times New Roman betűtípussal, 1,5-ös sorközzel kell írni."
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "Az oldalak bal oldalán 3 cm-es margót kell hagyni, míg az összes többi oldalon 2,5 cm-es margót\nkell hagyni."
+    }
+   },
+   "dokumenti": [
+    "https://www.juris.u-szeged.hu/download.php?docID=181330"
+   ]
+  },
+  {
+   "id": "hu-szte-bbmk",
+   "unos": "hu-szte-bbmk-104",
+   "ustanova": "Szegedi Tudományegyetem",
+   "jedinica": "Bartók Béla Művészeti Kar",
+   "vrste": [
+    "diplomski"
+   ],
+   "opseg": {
+    "odsjek": "osztatlan tanárképzés (közismereti, kétszakos)"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Betűméret: 12-es\nSortávolság: 1,5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Sortávolság: 1,5\nMargók:"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "Margók: jobb, fent, lent: 2,5 cm; bal: 2,5 cm + 1 cm (kötés) = 3,5 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.music.u-szeged.hu/download.php?docID=177343"
+   ]
+  },
+  {
+   "id": "hu-szte-bbmk",
+   "unos": "hu-szte-bbmk-105",
+   "ustanova": "Szegedi Tudományegyetem",
+   "jedinica": "Bartók Béla Művészeti Kar",
+   "vrste": [
+    "diplomski"
+   ],
+   "opseg": {
+    "odsjek": "osztott részidős tanári mesterképzés"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Betűméret: 12-es\nSortávolság: 1,5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Betűméret: 12-es\nSortávolság: 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "Margók: jobb, fent, lent: 2,5 cm; bal: 2,5 cm + 1 cm (kötés) = 3,5 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.music.u-szeged.hu/download.php?docID=177345"
+   ]
+  },
+  {
+   "id": "hu-szte-btk",
+   "unos": "hu-szte-btk-10",
+   "ustanova": "Szegedi Tudományegyetem",
+   "jedinica": "Bölcsészet- és Társadalomtudományi Kar",
+   "vrste": [
+    "diplomski"
+   ],
+   "opseg": {
+    "odsjek": "Olasz Tanszék, osztatlan tanárképzés"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Betűméret: 12-es Sortávolság: 1,5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Betűméret: 12-es Sortávolság: 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "Margók: jobb, fent, lent: 2,5 cm; bal: 2,5 cm + 1 cm (kötés) = 3,5 cm"
+    }
+   },
+   "dokumenti": [
+    "https://arts.u-szeged.hu/olasztanszek/szakdolgozatok/szakdolgozat-tanari"
+   ]
+  },
+  {
+   "id": "hu-szte-btk",
+   "unos": "hu-szte-btk-12",
+   "ustanova": "Szegedi Tudományegyetem",
+   "jedinica": "Bölcsészet- és Társadalomtudományi Kar",
+   "vrste": [
+    "diplomski"
+   ],
+   "opseg": {
+    "odsjek": "osztatlan tanárképzés"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Betűméret: 12-es\nSortávolság: 1,5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Betűméret: 12-es\nSortávolság: 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "Margók: jobb, fent, lent: 2,5 cm; bal: 2,5 cm + 1 cm (kötés) = 3,5 cm"
+    }
+   },
+   "dokumenti": [
+    "https://arts.u-szeged.hu/download.php?docID=140405"
+   ]
+  },
+  {
+   "id": "hu-szte-btk",
+   "unos": "hu-szte-btk-14",
+   "ustanova": "Szegedi Tudományegyetem",
+   "jedinica": "Bölcsészet- és Társadalomtudományi Kar",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Vallástudományi Tanszék"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Times New Roman betűtípus\n12 pontos betűméret"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "12 pontos betűméret\n1,5-es sorköz"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "1,5-es sorköz\nsorkizárt"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 2
+     },
+     "citat": "margók: alsó és felső 2,5 cm, bal oldali 3 cm, jobb oldali 2 cm"
+    }
+   },
+   "dokumenti": [
+    "https://arts.u-szeged.hu/download.php?docID=183761"
+   ]
+  },
+  {
+   "id": "hu-szte-btk",
+   "unos": "hu-szte-btk-16",
+   "ustanova": "Szegedi Tudományegyetem",
+   "jedinica": "Bölcsészet- és Társadalomtudományi Kar",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Filozófia Tanszék, Művészettörténet specializáció"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "12-es pontméretben, 1,5-es sorközzel"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "12-es pontméretben, 1,5-es sorközzel"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "A standard margó mindenütt 2,5 cm."
+    }
+   },
+   "dokumenti": [
+    "https://arts.u-szeged.hu/philo/szakdolgozat-zarovizsga/szabadbolcseszet-ba"
+   ]
+  },
+  {
+   "id": "hu-szte-etszk",
+   "unos": "hu-szte-etszk-59",
+   "ustanova": "Szegedi Tudományegyetem",
+   "jedinica": "Egészségtudományi és Szociális Képzési Kar",
+   "vrste": [
+    "završni",
+    "diplomski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "a teljes dolgozatban Times New Roman (talpas), általában 12-es betűméret"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Sortávolság: a teljes dolgozatban másfeles."
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Margók: alsó, felső, jobb, bal: 2,5 cm."
+    }
+   },
+   "dokumenti": [
+    "https://etszk.u-szeged.hu/download.php?docID=151914"
+   ]
+  },
+  {
+   "id": "hu-szte-fok",
+   "unos": "hu-szte-fok-133",
+   "ustanova": "Szegedi Tudományegyetem",
+   "jedinica": "Fogorvostudományi Kar",
+   "vrste": [
+    "diplomski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "font: Times New Roman (normal)"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "font size: 12 points"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "left margin: 3.5 cm (due to binding), other margins (right, top, bottom): 2.5 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.stoma.u-szeged.hu/download.php?docID=158714"
+   ]
+  },
+  {
+   "id": "hu-szte-gtk",
+   "unos": "hu-szte-gtk-47",
+   "ustanova": "Szegedi Tudományegyetem",
+   "jedinica": "Gazdaságtudományi Kar",
+   "vrste": [
+    "doktorski"
+   ],
+   "opseg": {
+    "odsjek": "Közgazdaságtani Doktori Iskola"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "betűméret (12-es), betűtípus (Times New Roman),\nsorköz (1,5-es)"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "betűméret (12-es), betűtípus (Times New Roman),\nsorköz (1,5-es)"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "betűméret (12-es), betűtípus (Times New Roman),\nsorköz (1,5-es)"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "oldalszámozás alul, 2.5 cm-es margók."
+    }
+   },
+   "dokumenti": [
+    "https://eco.u-szeged.hu/download.php?docID=62803"
+   ]
+  },
+  {
+   "id": "hu-szte-mgk",
+   "unos": "hu-szte-mgk-99",
+   "ustanova": "Szegedi Tudományegyetem",
+   "jedinica": "Mezőgazdasági Kar",
+   "vrste": [
+    "završni",
+    "diplomski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "with 1.5 line spacing, Times New Roman font, size 12"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "with 1.5 line spacing, Times New Roman font, size 12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "with 1.5 line spacing, Times New Roman font, size 12"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Margins: - left 2,5 cm,\n- right 2,5 cm,\n- top 2,5 cm,\n- bottom 2,5 cm."
+    }
+   },
+   "dokumenti": [
+    "https://mgk.u-szeged.hu/download.php?docID=191553"
+   ]
+  },
+  {
+   "id": "hu-szte-ttik",
+   "unos": "hu-szte-ttik-123",
+   "ustanova": "Szegedi Tudományegyetem",
+   "jedinica": "Természettudományi és Informatikai Kar",
+   "vrste": [
+    "završni",
+    "diplomski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Szöveg: Betűméret 12 pont, másfeles sorköz."
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Szöveg: Betűméret 12 pont, másfeles sorköz."
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "Margók: bal 3 cm, jobb 2,5 cm, felső 2,5 cm, alsó 2,5 cm"
+    }
+   },
+   "dokumenti": [
+    "https://sci.u-szeged.hu/download.php?docID=50365"
+   ]
+  },
+  {
+   "id": "hu-vef-sve",
+   "unos": "hu-vef-sve-57",
+   "ustanova": "Veszprémi Érseki Főiskola",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "specijalistički"
+   ],
+   "opseg": {
+    "odsjek": "Iskolai szociális munka és alkalmazott szociális gerontológia szakirányú továbbképzés"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "12-es betűméret; Times New Roman betűtípus,\n- 1,5-es sortávolság"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "12-es betűméret; Times New Roman betűtípus,\n- 1,5-es sortávolság"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "12-es betűméret; Times New Roman betűtípus,\n- 1,5-es sortávolság"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 4,
+      "dolje": 3.5,
+      "lijevo": 3.5,
+      "desno": 2
+     },
+     "citat": "balról 3,5 cm, (2,5 cm laptáv + 1 cm-es bal oldali kötésmargóval), jobbról 2 cm, a lap\ntetején 4 cm, a lap alján 3,5 cm margóval"
+    }
+   },
+   "dokumenti": [
+    "https://ersekifoiskola.hu/wp-content/uploads/2025/10/szakdolgozat_utemezese_2025_szt.pdf"
+   ]
+  },
+  {
+   "id": "hu-vef-sve",
+   "unos": "hu-vef-sve-58",
+   "ustanova": "Veszprémi Érseki Főiskola",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Szociális munka alapképzés (BA)"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "- 12-es betűméret; Times New Roman betűtípus,"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "- 12-es betűméret; Times New Roman betűtípus,"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Roman betűtípus,\n- 1,5-es sortávolság"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 4,
+      "dolje": 3.5,
+      "lijevo": 3.5,
+      "desno": 2
+     },
+     "citat": "balról 3,5 cm, (2,5 cm laptáv + 1 cm-es bal oldali kötésmargóval), jobbról 2 cm, a\nlap tetején 4 cm, a lap alján 3,5 cm margóval"
+    }
+   },
+   "dokumenti": [
+    "https://ersekifoiskola.hu/wp-content/uploads/2025/09/szakdolgozat_utemezese_2025_szocmba.pdf"
+   ]
+  }
+ ]
+}

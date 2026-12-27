@@ -26,7 +26,7 @@ const bezDodatka = (n) => (JAPANSKI.test(n) ? n.replace(DODATAK, '').trim() || n
 const OPCENITO = /^(?:大学|各|全)?(?:学部|研究科|大学院|学科|専攻|コース)(?:[・･\/ ]*(?:学部|研究科|大学院|学科|専攻|コース))*$/;
 
 /** Rijec koja imenuje sastavnicu na jezicima izvan hrvatskog kruga; u naslovu weba razdvaja naziv od slogana i izbornika. */
-const SASTAVNICA = /college|school|facult|institut|academy|department|universit|faculdade|escola|departamento|fakult|fachbereich|hochschule|[eé]cole|d[eé]partement|dipartiment|facolt[aà]|facultad|escuela|学部|研究科|研究院|学府|学群|学環|学院/i;
+const SASTAVNICA = /\bufr\b|facultat|college|school|facult|institut|academy|department|universit|faculdade|escola|departamento|fakult|fachbereich|hochschule|[eé]cole|d[eé]partement|dipartiment|facolt[aà]|facultad|escuela|学部|研究科|研究院|学府|学群|学環|学院/i;
 const UVOD = /^(?:[├└|:\s]+|(?:website|webseite|homepage|startseite) (?:der|des|von) |startseite *[-–:]? *(?=\p{Lu})|(?:visit |official )?web ?(?:site|サイト)(?: [–-])? |(?:home(?:page)?|welcome to) *[-–:]? *(?=\p{Lu}))+/iu;
 /** Naslov stranice koja pripada fakultetu, ali ga ne predstavlja: upisi, natjecaji, prijava, laboratorij, centar. */
 const NIJE_SASTAVNICA = /https?:|\b(?:admissions? (?:open|announce|brochure)|online admission|apply |applications? invited|e-tender|login\b|log in|anmeldeseite|moodle|studip|e-learning|lernplattform|jobs|karriere|bewerbung|wiki\b|intranet|bibliothek\b|biblioth[eè]que|beratungstermin|professur|sch[uü]lerschaft|hochschulranking|paym?ent|blog|repository|recruit|positions at|catalogue|examinations?\b|nodal officer|placement|scholarship|iqac|activity report|journal\b|robotics club|registration for|entrance exam|executive education|idea lab|office|regulations|educational experiences|master's (?:course|program)|graduating cohort)|\((?:master|doctorate)[,)]|^(?:centro|n[uú]cleo|membro|plataforma|servi[cç]o|associa[cç]|[A-Z+]{3,}(?: [-–] | )?centro|inforestudante|instituto de (?:investiga|engenharia de sistemas|telecom))|école professionnelle|escuela profesional|^école$/i;
@@ -43,7 +43,14 @@ export function nazivIzNaslova(n) {
   const prvi = dijelovi.find((d) => SASTAVNICA.test(d) && !/^(?:best|top|leading)\b/i.test(d));
   return uredanFakultet(prvi ?? '');
 }
+/** Isto za romanske jezike: "Actividades de la Facultad", "Sito del Dipartimento" i "Escuelas de Verano" nisu fakulteti. */
+const ROMANSKI = /\bufr\b|facultad|facultat|facultade|escuela|escola |dipartiment|facolt[aà]|scuola/iu;
+const FAKULTET_ROMANSKI = /^(?:[A-Z][\p{L}]{1,8}[.:]? [-–]? ?)?(?:UFR|facultad|facultat|facultade|escuela|escola|dipartimento|facolt[aà]|scuola|struttura di raccordo) (?!y |e |virtual|de verano|estiva|della funzione|professional|infantil)[\p{L}\d"“'].{2,90}$/iu;
 function uredanFakultet(n) {
+  if (ROMANSKI.test(n)) {
+    const naziv = n.replace(/ ?(?:&lt;|<)br ?\/?(?:&gt;|>) ?/gi, " ").replace(/ ?\((?:s'obre|se abre|abre en|apre in)[^)]*\)?/i, '').trim();
+    return FAKULTET_ROMANSKI.test(naziv) ? naziv : '';
+  }
   if (!DE_FR.test(n)) return n;
   // "Website der Rechtswissenschaftlichen Fakultät": bez uvoda naziv je u prvom padezu.
   const naziv = n.replace(/^Zur (?=Fakultät)/, '').replace(/ Zur Webseite .*$/, '').replace(/^(.{8,}?) [-–] \1.*$/u, '$1').replace(/^((?:[\p{L}-]+ (?:und )?){0,3}[\p{L}-]+(?:isch|lich))en (?=Fakultät)/u, '$1e ');

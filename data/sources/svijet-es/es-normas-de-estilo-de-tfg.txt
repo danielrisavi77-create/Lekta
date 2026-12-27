@@ -1,0 +1,84 @@
+TÍTULO: MODELO PARA A MEMORIA DO TFG
+(centrado, todo maiúsculas, Times New Roman 14 a 18 e letra grosa)
+NOME
+(centrado, todo maiúsculas, Times New Roman 12 a 14)
+Curso Académico 202_/202_
+Convocatoria de:
+(centrado, Times New Roman 14)
+Titor/a ou Titores/as: Times New Roman 14, aliñado á esquerda.
+
+
+
+ÍNDICE (Times New Roman 14, todo maiúsculas, aliñado á esquerda, letra grosa)
+Resumen .......................................................................................................................................... 5
+Resumo ............................................................................................................................................ 5
+Epígrafe 1 (12 Times New Roman, aliñado á esquerda)................................................................. 5
+Epígrafe 2 ............................................................................................ (Tabulado, aliñado á dereita)
+Apartado 1 ................................................................................................................................ 7
+Apartado 2 .............................................................................................................. nº de páxina
+Apartado 3 .............................................................................................................. nº de páxina
+Epígrafe 3 ...................................................................................................................... nº de páxina
+Epígrafe N ..................................................................................................................... nº de páxina
+Referencias ou Bibliografía ........................................................................................... nº de páxina
+Anexos (opcional, máximo 5 páxinas) .......................................................................... nº de páxina
+Todos as marxe de 2,5 cm en todo o documento.
+As páxinas de portada, índice, bibliografía e anexos non contabilizan para as 30 páxinas de
+extensión da memoria.
+
+- 5 -
+RESUMO (Times New Roman 12, todo en maiúsculas, letra grosa, aliñado á esquerda.)
+O informe deberá conter un resumo en galego, castelán ou inglés, cunha extensión máxima
+dunha páxina. Opcionalmente, tamén se pode incluír un segundo resumo nun idioma distinto ao
+primeiro. O resumo ou resumos contan para as 30 páxinas de extensión.
+EPÍGRAFE 1
+O título dos epígrafes en Times New Roman 12, todo en maiúsculas, letra grosa, aliñado á
+esquerda.
+Todas as marxes de 2,5 cm en todo o documento.
+O texto principal, en Times New Roman 12, aliñado a marxe esquerdo e dereito
+(xustificado); entreliñado 1,15 liñas, con sangría na primeira liña de 1,25 cm. Despois de cada
+parágrafo, separación de 6 puntos (sen duplo espazo de parágrafo, excepto entre epígrafes).
+As figuras deben ir numeradas correlativamente con números arábigos, seguindo a orde de
+aparición. Irán acompañadas dun pé de figura, no que aparecerá o número da figura e un texto
+explicativo escrito en Times New Roman, 10, cursiva, xustificado e cun entreliñado de 1 punto.
+Por exemplo:
+Fig. 1: Localización xeográfica da zona de estudo.
+As táboas tamén irán numeradas correlativamente con números romanos. As cabeceiras ou
+pés de táboa escribiranse co mesmo estilo que os pés de figuras.
+EPÍGRAFE 2
+Apartado 1 (Times New Roman 12, letra grosa, aliñado á esquerda)
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt
+ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
+laboris nisi ut aliquip ex ea commodo consequat.
+Apartado 2 (Times New Roman 12, letra grosa, aliñado á esquerda)
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
+pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit
+anim id est laborum.
+REFERENCIAS
+A forma de citar as referencias axustarase ás normas de Thalassas (premer no enlace para
+acceder). A lista de referencias non contabiliza para as 30 páxinas de extensión e deberase escribir
+
+- 6 -
+en Times New Roman 10, aliñado a marxes esquerdo e dereito (xustificado); entreliñado 1 liña,
+con sangría francesa de 1,25 cm
+Apórtanse algúns exemplos de orientación:
+Artigo de revista:
+Gamelin FX, Baquet G, Berthoin S, Thevenet D, Nourry C, Nottin S, Bosquet L (2009) Effect of high intensity
+intermittent training on heart rate variability in prepubescent children. Eur J Appl Physiol 105:731-738.
+https://doi.org/10.1007/s00421-008-0955-8
+Artigo de revista empregando o DOI:
+Slifka MK, Whitton JL (2000) Clinical implications of dysregulated cytokine production. J Mol Med.
+https://doi.org/10.1007/s001090000086
+Libro completo:
+South J, Blass B (2001) The future of modern genomics. Blackwell, London.
+Capítulo de libro:
+Brown B, Aaron M (2001) The politics of nature. In: Smith J (ed) The rise of modern genomics, 3rd edn. Wiley, New
+York, pp 230-257
+Documento en liña:
+Cartwright J (2007) Big stars have weather too. IOP Publishing PhysicsWeb.
+http://physicsweb.org/articles/news/11/6/16/1. Acceso el 26 June 2007
+Teses Doutorais e semellantes:
+Trent JW (1975) Experimental acute renal failure. Tesis Doctoral, University of California
+As abreviaturas correctas do nome das revistas están recollidas en ISSN List of Title Word
+Abbreviations (ISSN LTWA). No caso de dúbida, recoméndase utilizar o nome completo.
+Springer facilita aos usuarios de EndNote un estilo de saída acorde con Thalassas:
+EndNote style (Download zip, 3 kB)

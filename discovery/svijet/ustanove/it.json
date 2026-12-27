@@ -1,0 +1,5964 @@
+{
+ "zemlja": "IT",
+ "izvor": "ROR (CC0) i stranice ustanova",
+ "ustanove": [
+  {
+   "id": "it-universita-degli-studi-di-macerata",
+   "naziv": "Università degli Studi di Macerata",
+   "ror": "https://ror.org/0001fmy77",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-di-macerata-sve",
+     "naziv": "Università degli Studi di Macerata",
+     "web": "https://www.unimc.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-macerata-economiaediritto",
+     "naziv": "Dipartimento di Economia e diritto",
+     "web": "https://economiaediritto.unimc.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-macerata-giurisprudenza",
+     "naziv": "Dipartimento di Giurisprudenza",
+     "web": "https://giurisprudenza.unimc.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-macerata-iniziaqui",
+     "naziv": "Area Scuola di Dottorato e Scuola G.Leopardi",
+     "web": "https://iniziaqui.unimc.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-macerata-scuolabenistoriciartistici",
+     "naziv": "Scuola di specializzazione in beni storico artistici",
+     "web": "https://scuolabenistoriciartistici.unimc.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-macerata-scuolastudisuperiori",
+     "naziv": "SCUOLA DI STUDI SUPERIORI Giacomo Leopardi",
+     "web": "https://scuolastudisuperiori.unimc.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-macerata-sfbct",
+     "naziv": "Dipartimento di Scienze della formazione, dei beni culturali e del turismo",
+     "web": "https://sfbct.unimc.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-macerata-spocri",
+     "naziv": "Dipartimento di Scienze politiche, della comunicazione e delle relazioni internazionali",
+     "web": "https://spocri.unimc.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-macerata-studiumanistici",
+     "naziv": "Dipartimento di Studi umanistici - lingue, mediazione, storia, lettere, filosofia",
+     "web": "https://studiumanistici.unimc.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-accademia-di-belle-arti-di-carrara",
+   "naziv": "Accademia di Belle Arti di Carrara",
+   "ror": "https://ror.org/000367g23",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-accademia-di-belle-arti-di-carrara-sve",
+     "naziv": "Accademia di Belle Arti di Carrara",
+     "web": "https://www.accademiacarrara.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-di-camerino",
+   "naziv": "Università di Camerino",
+   "ror": "https://ror.org/0005w8d69",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-di-camerino-sve",
+     "naziv": "Università di Camerino",
+     "web": "https://www.unicam.it/"
+    },
+    {
+     "id": "it-universita-di-camerino-farmaco",
+     "naziv": "Scuola di Scienze del Farmaco e dei Prodotti della Salute",
+     "web": "https://farmaco.unicam.it/"
+    },
+    {
+     "id": "it-universita-di-camerino-isas",
+     "naziv": "International School of Advanced Studies",
+     "web": "https://isas.unicam.it/"
+    },
+    {
+     "id": "it-universita-di-camerino-juris",
+     "naziv": "Scuola di Giurisprudenza",
+     "web": "https://juris.unicam.it/"
+    },
+    {
+     "id": "it-universita-di-camerino-saad",
+     "naziv": "Scuola di Architettura e Design \"E. Vittoria\"",
+     "web": "https://saad.unicam.it/"
+    },
+    {
+     "id": "it-universita-di-camerino-sbmv",
+     "naziv": "Scuola di Bioscienze e Medicina Veterinaria",
+     "web": "https://sbmv.unicam.it/"
+    },
+    {
+     "id": "it-universita-di-camerino-scuolastudisuperiori",
+     "naziv": "Scuola di Studi Superiori \"Carlo Urbani\"",
+     "web": "https://scuolastudisuperiori.unicam.it/"
+    },
+    {
+     "id": "it-universita-di-camerino-sst",
+     "naziv": "Scuola di Scienze e Tecnologie",
+     "web": "https://sst.unicam.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-conservatorio-di-musica-g-nicolini-di-piacenza",
+   "naziv": "Conservatorio di Musica “G. Nicolini” di Piacenza",
+   "ror": "https://ror.org/0012bxd45",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-conservatorio-di-musica-g-nicolini-di-piacenza-sve",
+     "naziv": "Conservatorio di Musica “G. Nicolini” di Piacenza",
+     "web": "https://www.conservatorionicolini.com/"
+    }
+   ]
+  },
+  {
+   "id": "it-venerable-english-college",
+   "naziv": "Venerable English College",
+   "ror": "https://ror.org/001hjc616",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-venerable-english-college-sve",
+     "naziv": "Venerable English College",
+     "web": "https://www.vecrome.org/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-padova",
+   "naziv": "Università degli Studi di Padova",
+   "ror": "https://ror.org/00240q980",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-di-padova-sve",
+     "naziv": "Università degli Studi di Padova",
+     "web": "https://www.unipd.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-padova-bca",
+     "naziv": "Dipartimento di Biomedicina comparata e Alimentazione - BCA",
+     "web": "https://www.bca.unipd.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-padova-beniculturali",
+     "naziv": "Dipartimento dei Beni culturali: Archeologia, Storia dell'Arte, del Cinema e della Musica - DBC",
+     "web": "https://www.beniculturali.unipd.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-padova-biologia",
+     "naziv": "Dipartimento di Biologia - DiBio",
+     "web": "https://www.biologia.unipd.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-padova-biomed",
+     "naziv": "Dipartimento di Scienze biomediche - DSB",
+     "web": "https://www.biomed.unipd.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-padova-chimica",
+     "naziv": "Dipartimento di Scienze chimiche - DiSC",
+     "web": "https://www.chimica.unipd.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-padova-dafnae",
+     "naziv": "Dipartimento di Agronomia, Animali, Alimenti, Risorse naturali e Ambiente - DAFNAE",
+     "web": "https://www.dafnae.unipd.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-padova-dctv",
+     "naziv": "Dipartimento di Scienze cardio-toraco-vascolari e Sanità pubblica - DCTVSP",
+     "web": "https://www.dctv.unipd.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-padova-dei",
+     "naziv": "Dipartimento di Ingegneria dell'Informazione - DEI",
+     "web": "https://www.dei.unipd.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-padova-dfa",
+     "naziv": "Dipartimento di Fisica e Astronomia \"Galileo Galilei\" - DFA",
+     "web": "https://www.dfa.unipd.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-padova-dicea",
+     "naziv": "Dipartimento di Ingegneria civile, edile e ambientale - ICEA",
+     "web": "https://www.dicea.unipd.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-padova-dii",
+     "naziv": "Dipartimento di Ingegneria industriale - DII",
+     "web": "https://www.dii.unipd.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-padova-dirprivatocritica",
+     "naziv": "Dipartimento di Diritto privato e Critica del Diritto - DPCD",
+     "web": "https://www.dirprivatocritica.unipd.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-padova-dirpubblico",
+     "naziv": "Dipartimento di Diritto pubblico, internazionale e comunitario - DiPIC",
+     "web": "https://www.dirpubblico.unipd.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-padova-discog",
+     "naziv": "Dipartimento di Scienze chirurgiche oncologiche e gastroenterologiche - DiSCOG",
+     "web": "https://www.discog.unipd.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-padova-disll",
+     "naziv": "Dipartimento di Studi linguistici e letterari - DiSLL",
+     "web": "https://www.disll.unipd.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-padova-dissgea",
+     "naziv": "Dipartimento di Scienze storiche, geografiche e dell'Antichità - DiSSGeA",
+     "web": "https://www.dissgea.unipd.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-padova-dpg",
+     "naziv": "Dipartimento di Psicologia generale - DPG",
+     "web": "https://www.dpg.unipd.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-padova-dpss",
+     "naziv": "Dipartimento di Psicologia dello Sviluppo e della Socializzazione - DPSS",
+     "web": "https://www.dpss.unipd.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-padova-dsfarm",
+     "naziv": "Dipartimento di Scienze del Farmaco - DSF",
+     "web": "https://www.dsfarm.unipd.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-padova-economia",
+     "naziv": "Dipartimento di Scienze economiche e aziendali \"Marco Fanno\" - DSEA",
+     "web": "https://www.economia.unipd.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-padova-fisppa",
+     "naziv": "Dipartimento di Filosofia, Sociologia, Pedagogia e Psicologia applicata - FISPPA",
+     "web": "https://www.fisppa.unipd.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-padova-geoscienze",
+     "naziv": "Dipartimento di Geoscienze",
+     "web": "https://www.geoscienze.unipd.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-padova-gest",
+     "naziv": "Dipartimento di Tecnica e Gestione dei Sistemi industriali - DTG",
+     "web": "https://www.gest.unipd.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-padova-maps",
+     "naziv": "Dipartimento di Medicina Animale, Produzioni e Salute - MAPS",
+     "web": "https://www.maps.unipd.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-padova-math",
+     "naziv": "Dipartimento di Matematica \"Tullio Levi-Civita\" - DM",
+     "web": "https://www.math.unipd.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-padova-medicinadimed",
+     "naziv": "Dipartimento di Medicina - DIMED",
+     "web": "https://www.medicinadimed.unipd.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-padova-medicinamolecolare",
+     "naziv": "Dipartimento di Medicina Molecolare - DMM",
+     "web": "https://www.medicinamolecolare.unipd.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-padova-neuroscienze",
+     "naziv": "Dipartimento di Neuroscienze - DNS",
+     "web": "https://www.neuroscienze.unipd.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-padova-sdb",
+     "naziv": "Dipartimento di Salute della Donna e del Bambino - SDB",
+     "web": "https://www.sdb.unipd.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-padova-spgi",
+     "naziv": "Dipartimento di Scienze politiche, giuridiche e Studi internazionali - SPGI",
+     "web": "https://www.spgi.unipd.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-padova-stat",
+     "naziv": "Dipartimento di Scienze statistiche",
+     "web": "https://www.stat.unipd.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-padova-tesaf",
+     "naziv": "Dipartimento di Territorio e Sistemi agro-forestali - TESAF",
+     "web": "https://www.tesaf.unipd.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-cagliari",
+   "naziv": "Università degli Studi di Cagliari",
+   "ror": "https://ror.org/003109y17",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-di-cagliari-sve",
+     "naziv": "Università degli Studi di Cagliari",
+     "web": "https://www.unica.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-cagliari-web",
+     "naziv": "Dipartimento di Fisica",
+     "web": "https://web.unica.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-cagliari-dipartimento-di-scienze-politiche-e-soci",
+     "naziv": "Dipartimento di Scienze Politiche e Sociali",
+     "web": "https://www.unica.it/",
+     "izDokumenta": true
+    }
+   ]
+  },
+  {
+   "id": "it-istituto-universitario-europeo",
+   "naziv": "Istituto Universitario Europeo",
+   "ror": "https://ror.org/0031wrj91",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-istituto-universitario-europeo-sve",
+     "naziv": "Istituto Universitario Europeo",
+     "web": "https://www.eui.eu/"
+    },
+    {
+     "id": "it-istituto-universitario-europeo-sites",
+     "naziv": "School of Transnational Governance",
+     "web": "https://sites.eui.eu/"
+    }
+   ]
+  },
+  {
+   "id": "it-scuola-internazionale-superiore-di-studi-avanzati",
+   "naziv": "Scuola Internazionale Superiore di Studi Avanzati",
+   "ror": "https://ror.org/004fze387",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-scuola-internazionale-superiore-di-studi-avanzati-sve",
+     "naziv": "Scuola Internazionale Superiore di Studi Avanzati",
+     "web": "https://www.sissa.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-scuola-internazionale-di-trieste",
+   "naziv": "Scuola Internazionale di Trieste",
+   "ror": "https://ror.org/006ffhv52",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-scuola-internazionale-di-trieste-sve",
+     "naziv": "Scuola Internazionale di Trieste",
+     "web": "https://www.istrieste.org/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-ecampus",
+   "naziv": "Università degli Studi eCampus",
+   "ror": "https://ror.org/006maft66",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-ecampus-sve",
+     "naziv": "Università degli Studi eCampus",
+     "web": "https://www.uniecampus.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-international-school-of-europe",
+   "naziv": "International School of Europe",
+   "ror": "https://ror.org/006n22802",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-international-school-of-europe-sve",
+     "naziv": "International School of Europe",
+     "web": "https://www.internationalschoolofeurope.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-conservatorio-di-musica-arrigo-boito",
+   "naziv": "Conservatorio di Musica Arrigo Boito",
+   "ror": "https://ror.org/007hhp583",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-conservatorio-di-musica-arrigo-boito-sve",
+     "naziv": "Conservatorio di Musica Arrigo Boito",
+     "web": "https://www.conservatorio.pr.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-conservatorio-statale-di-musica-gioachino-rossini",
+   "naziv": "Conservatorio Statale di Musica Gioachino Rossini",
+   "ror": "https://ror.org/0096pt020",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-conservatorio-statale-di-musica-gioachino-rossini-sve",
+     "naziv": "Conservatorio Statale di Musica Gioachino Rossini",
+     "web": "https://www.conservatoriorossini.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-sfu-milano",
+   "naziv": "SFU Milano",
+   "ror": "https://ror.org/00990e921",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-sfu-milano-sve",
+     "naziv": "SFU Milano",
+     "web": "https://www.milano-sfu.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-politecnico-di-torino",
+   "naziv": "Politecnico di Torino",
+   "ror": "https://ror.org/00bgk9508",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-politecnico-di-torino-sve",
+     "naziv": "Politecnico di Torino",
+     "web": "https://www.polito.it/"
+    },
+    {
+     "id": "it-politecnico-di-torino-dad",
+     "naziv": "DAD Dipartimento di Architettura e Design",
+     "web": "https://www.dad.polito.it/"
+    },
+    {
+     "id": "it-politecnico-di-torino-dauin",
+     "naziv": "DAUIN Dipartimento di Automatica e Informatica",
+     "web": "https://dauin.polito.it/"
+    },
+    {
+     "id": "it-politecnico-di-torino-denerg",
+     "naziv": "DENERG Dipartimento Energia",
+     "web": "https://www.denerg.polito.it/"
+    },
+    {
+     "id": "it-politecnico-di-torino-det",
+     "naziv": "DET Dipartimento di Elettronica e Telecomunicazioni",
+     "web": "https://det.polito.it/"
+    },
+    {
+     "id": "it-politecnico-di-torino-diati",
+     "naziv": "DIATI Dipartimento di Ingegneria dell'Ambiente, del Territorio e delle Infrastrutture",
+     "web": "https://www.diati.polito.it/"
+    },
+    {
+     "id": "it-politecnico-di-torino-digep",
+     "naziv": "DIGEP Dipartimento di Ingegneria Gestionale e della Produzione",
+     "web": "https://www.digep.polito.it/"
+    },
+    {
+     "id": "it-politecnico-di-torino-dimeas",
+     "naziv": "DIMEAS Dipartimento di Ingegneria Meccanica e Aerospaziale",
+     "web": "https://www.dimeas.polito.it/"
+    },
+    {
+     "id": "it-politecnico-di-torino-disat",
+     "naziv": "DISAT Dipartimento Scienza Applicata e Tecnologia",
+     "web": "https://disat.polito.it/"
+    },
+    {
+     "id": "it-politecnico-di-torino-diseg",
+     "naziv": "DISEG Dipartimento di Ingegneria Strutturale, Edile e Geotecnica",
+     "web": "https://www.diseg.polito.it/"
+    },
+    {
+     "id": "it-politecnico-di-torino-disma",
+     "naziv": "DISMA Dipartimento di Scienze Matematiche \"G. L. Lagrange\"",
+     "web": "https://www.disma.polito.it/"
+    },
+    {
+     "id": "it-politecnico-di-torino-dist",
+     "naziv": "DIST Dipartimento Interateneo di Scienze, Progetto e Politiche del Territorio",
+     "web": "https://dist.politounito.it/"
+    },
+    {
+     "id": "it-politecnico-di-torino-dist-2",
+     "naziv": "Scuola di Specializzazione in Beni Architettonici e del Paesaggio",
+     "web": "https://www.dist.polito.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-conservatorio-di-musica-a-vivaldi",
+   "naziv": "Conservatorio Di Musica A. Vivaldi",
+   "ror": "https://ror.org/00ermve21",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-conservatorio-di-musica-a-vivaldi-sve",
+     "naziv": "Conservatorio Di Musica A. Vivaldi",
+     "web": "https://www.conservatoriovivaldi.it/"
+    },
+    {
+     "id": "it-conservatorio-di-musica-a-vivaldi-didattica",
+     "naziv": "SCUOLA di DIDATTICA DELLA MUSICA e MUSICOTERAPIA",
+     "web": "https://didattica.conservatoriovivaldi.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-scuola-internazionale-europea-statale-altiero-spinelli",
+   "naziv": "Scuola Internazionale Europea Statale \"Altiero Spinelli\"",
+   "ror": "https://ror.org/00evec309",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-scuola-internazionale-europea-statale-altiero-spinelli-sve",
+     "naziv": "Scuola Internazionale Europea Statale \"Altiero Spinelli\"",
+     "web": "https://scuolaspinelli.edu.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-istituto-avventista-villa-aurora",
+   "naziv": "Istituto Avventista Villa Aurora",
+   "ror": "https://ror.org/00fac2s97",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-istituto-avventista-villa-aurora-sve",
+     "naziv": "Istituto Avventista Villa Aurora",
+     "web": "https://villaaurora.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-pontificio-istituto-biblico",
+   "naziv": "Pontificio Istituto Biblico",
+   "ror": "https://ror.org/00j0emq76",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-pontificio-istituto-biblico-sve",
+     "naziv": "Pontificio Istituto Biblico",
+     "web": "https://www.biblico.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-guglielmo-marconi",
+   "naziv": "Università degli Studi Guglielmo Marconi",
+   "ror": "https://ror.org/00j0rk173",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-guglielmo-marconi-sve",
+     "naziv": "Università degli Studi Guglielmo Marconi",
+     "web": "https://www.unimarconi.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-guglielmo-marconi-sspl",
+     "naziv": "Scuola di Specializzazione per le Professioni Legali",
+     "web": "https://sspl.unimarconi.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-istituto-di-istruzione-secondaria-superiore-v-lilla-francavi",
+   "naziv": "Istituto di Istruzione Secondaria Superiore \"V. Lilla\" Francavilla Fontana - Oria",
+   "ror": "https://ror.org/00mm8xk76",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "it-istituto-di-istruzione-secondaria-superiore-v-lilla-francavi-sve",
+     "naziv": "Istituto di Istruzione Secondaria Superiore \"V. Lilla\" Francavilla Fontana - Oria",
+     "web": "https://www.liceolilla.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-siena-school-for-liberal-arts",
+   "naziv": "Siena School for Liberal Arts",
+   "ror": "https://ror.org/00nx8qv29",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-siena-school-for-liberal-arts-sve",
+     "naziv": "Siena School for Liberal Arts",
+     "web": "https://www.sienaschool.com/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-g-d-annunzio-chieti-pescara",
+   "naziv": "Università degli Studi \"G. d'Annunzio\" Chieti-Pescara",
+   "ror": "https://ror.org/00qjgza05",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-g-d-annunzio-chieti-pescara-sve",
+     "naziv": "Università degli Studi \"G. d'Annunzio\" Chieti-Pescara",
+     "web": "https://www.unich.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-g-d-annunzio-chieti-pescara-scuolasuperiore",
+     "naziv": "Scuola Superiore di Dottorato",
+     "web": "https://www.scuolasuperiore.unich.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-pontificia-salesiana",
+   "naziv": "Università Pontificia Salesiana",
+   "ror": "https://ror.org/00qpbmv96",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-pontificia-salesiana-sve",
+     "naziv": "Università Pontificia Salesiana",
+     "web": "https://www.unisal.it/"
+    },
+    {
+     "id": "it-universita-pontificia-salesiana-filosofia",
+     "naziv": "Facoltà di Filosofia",
+     "web": "https://filosofia.unisal.it/"
+    },
+    {
+     "id": "it-universita-pontificia-salesiana-fsc",
+     "naziv": "Facoltà di Scienze della Comunicazione sociale",
+     "web": "https://fsc.unisal.it/"
+    },
+    {
+     "id": "it-universita-pontificia-salesiana-fse",
+     "naziv": "Facoltà di Scienze dell'Educazione",
+     "web": "https://fse.unisal.it/"
+    },
+    {
+     "id": "it-universita-pontificia-salesiana-latinitas",
+     "naziv": "Facoltà di Lettere Cristiane e Classiche",
+     "web": "https://latinitas.unisal.it/"
+    },
+    {
+     "id": "it-universita-pontificia-salesiana-teologia",
+     "naziv": "Facoltà di Teologia",
+     "web": "https://teologia.unisal.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-saint-camillus-international-university-of-health-and-medica",
+   "naziv": "Saint Camillus International University of Health and Medical Sciences",
+   "ror": "https://ror.org/00qvkm315",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-saint-camillus-international-university-of-health-and-medica-sve",
+     "naziv": "Saint Camillus International University of Health and Medical Sciences",
+     "web": "https://unicamillus.org/"
+    }
+   ]
+  },
+  {
+   "id": "it-conservatorio-torrefranca-vibo-valentia",
+   "naziv": "Conservatorio Torrefranca Vibo Valentia",
+   "ror": "https://ror.org/00r1gaq76",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "it-conservatorio-torrefranca-vibo-valentia-sve",
+     "naziv": "Conservatorio Torrefranca Vibo Valentia",
+     "web": "https://www.conservatoriovibovalentia.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-conservatorio-di-musica-carlo-gesualdo-da-venosa-potenza",
+   "naziv": "Conservatorio di Musica Carlo Gesualdo da Venosa Potenza",
+   "ror": "https://ror.org/00r8emz85",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-conservatorio-di-musica-carlo-gesualdo-da-venosa-potenza-sve",
+     "naziv": "Conservatorio di Musica Carlo Gesualdo da Venosa Potenza",
+     "web": "https://www.conservatoriopotenza.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-accademia-di-belle-arti-di-brera",
+   "naziv": "Accademia di Belle Arti di Brera",
+   "ror": "https://ror.org/00rfy7667",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-accademia-di-belle-arti-di-brera-sve",
+     "naziv": "Accademia di Belle Arti di Brera",
+     "web": "https://www.accademiadibrera.milano.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-dell-insubria",
+   "naziv": "Università degli Studi dell'Insubria",
+   "ror": "https://ror.org/00s409261",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-dell-insubria-sve",
+     "naziv": "Università degli Studi dell'Insubria",
+     "web": "https://www.uninsubria.eu/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-pavia",
+   "naziv": "Università degli Studi di Pavia",
+   "ror": "https://ror.org/00s6t1f81",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-di-pavia-sve",
+     "naziv": "Università degli Studi di Pavia",
+     "web": "https://portale.unipv.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-accademia-albertina-delle-belle-arti",
+   "naziv": "Accademia Albertina delle Belle Arti",
+   "ror": "https://ror.org/00se00q44",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-accademia-albertina-delle-belle-arti-sve",
+     "naziv": "Accademia Albertina delle Belle Arti",
+     "web": "https://albertina-academy.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-di-ragusa",
+   "naziv": "Università di Ragusa",
+   "ror": "https://ror.org/00sxtta05",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-di-ragusa-sve",
+     "naziv": "Università di Ragusa",
+     "web": "https://www.unirg.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-a-vicenza",
+   "naziv": "Università a Vicenza",
+   "ror": "https://ror.org/00t2vyc14",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-a-vicenza-sve",
+     "naziv": "Università a Vicenza",
+     "web": "https://www.univi.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-accademia-di-belle-arti-di-macerata",
+   "naziv": "Accademia di Belle Arti di Macerata",
+   "ror": "https://ror.org/00vxar649",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-accademia-di-belle-arti-di-macerata-sve",
+     "naziv": "Accademia di Belle Arti di Macerata",
+     "web": "https://www.abamc.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-milano",
+   "naziv": "Università degli Studi di Milano",
+   "ror": "https://ror.org/00wjc7c48",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-di-milano-sve",
+     "naziv": "Università degli Studi di Milano",
+     "web": "https://www.unimi.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-milano-bac",
+     "naziv": "Dipartimento di Beni Culturali e Ambientali",
+     "web": "https://bac.unimi.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-milano-beccaria",
+     "naziv": "Dipartimento di Scienze giuridiche “Cesare Beccaria”",
+     "web": "https://beccaria.unimi.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-milano-biometra",
+     "naziv": "Dipartimento di Biotecnologie mediche e Medicina traslazionale",
+     "web": "https://biometra.unimi.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-milano-chimica",
+     "naziv": "Dipartimento di Chimica",
+     "web": "https://chimica.unimi.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-milano-dbs",
+     "naziv": "Dipartimento di Bioscienze",
+     "web": "https://dbs.unimi.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-milano-defens",
+     "naziv": "Dipartimento di Scienze per gli Alimenti, la Nutrizione e l'Ambiente",
+     "web": "https://defens.unimi.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-milano-demm",
+     "naziv": "Dipartimento di Economia, management e metodi quantitativi",
+     "web": "https://demm.unimi.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-milano-dept",
+     "naziv": "Dipartimento di Fisiopatologia medico chirurgica e dei trapianti",
+     "web": "https://dept.unimi.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-milano-dipafilo",
+     "naziv": "Dipartimento di Filosofia \"Piero Martinetti\"",
+     "web": "https://dipafilo.unimi.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-milano-dipo",
+     "naziv": "Dipartimento di Oncologia ed Emato-Oncologia",
+     "web": "https://dipo.unimi.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-milano-dipterra",
+     "naziv": "Dipartimento di Scienze della Terra \"Ardito Desio\"",
+     "web": "https://distad.unimi.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-milano-disaa",
+     "naziv": "Dipartimento di Scienze Agrarie e Ambientali - Produzione, Territorio, Agroenergia",
+     "web": "https://disaa.unimi.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-milano-disbioc",
+     "naziv": "Dipartimento di Scienze Biomediche, Chirurgiche ed Odontoiatriche",
+     "web": "https://disbioc.unimi.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-milano-discco",
+     "naziv": "Dipartimento di Scienze cliniche e di comunità",
+     "web": "https://discco.unimi.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-milano-disfarm",
+     "naziv": "Dipartimento di Scienze Farmaceutiche",
+     "web": "https://disfarm.unimi.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-milano-disfeb",
+     "naziv": "Dipartimento di Scienze farmacologiche e biomolecolari",
+     "web": "https://disfeb.unimi.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-milano-esp",
+     "naziv": "Dipartimento di Scienze e Politiche ambientali",
+     "web": "https://esp.unimi.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-milano-fisica",
+     "naziv": "Dipartimento di Fisica \"Aldo Pontremoli\"",
+     "web": "https://fisica.unimi.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-milano-intgiurpol",
+     "naziv": "Dipartimento di Studi Internazionali, Giuridici e Storico-Politici",
+     "web": "https://intgiurpol.unimi.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-milano-lin",
+     "naziv": "School of Language Mediation and Intercultural Communication",
+     "web": "https://lin.cdl.unimi.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-milano-matematica",
+     "naziv": "Dipartimento di Matematica “Federigo Enriques”",
+     "web": "https://matematica.unimi.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-milano-scibis",
+     "naziv": "Dipartimento di Scienze Biomediche per la Salute",
+     "web": "https://scibis.unimi.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-milano-sps",
+     "naziv": "Dipartimento di Scienze sociali e politiche",
+     "web": "https://sps.unimi.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-milano-studistorici",
+     "naziv": "Dipartimento di Studi Storici",
+     "web": "https://studistorici.unimi.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-milano-vtatm",
+     "naziv": "Scuola di Scienze e Politiche per i Territori Montani",
+     "web": "https://vtatm.cdl.unimi.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-perugia",
+   "naziv": "Università degli Studi di Perugia",
+   "ror": "https://ror.org/00x27da85",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-di-perugia-sve",
+     "naziv": "Università degli Studi di Perugia",
+     "web": "https://www.unipg.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-perugia-dimec",
+     "naziv": "Dipartimento di Medicina e Chirurgia",
+     "web": "https://dimec.unipg.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-perugia-dmi",
+     "naziv": "Dipartimento di Matematica e Informatica",
+     "web": "https://dmi.unipg.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-perugia-dsa3",
+     "naziv": "Dipartimento di Scienze Agrarie, Alimentari e Ambientali",
+     "web": "https://dsa3.unipg.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-perugia-dsf",
+     "naziv": "Dipartimento di Scienze Farmaceutiche",
+     "web": "https://dsf.unipg.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-perugia-econ",
+     "naziv": "Dipartimento di Economia",
+     "web": "https://econ.unipg.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-perugia-fisgeo",
+     "naziv": "Dipartimento di Fisica e Geologia",
+     "web": "https://fisgeo.unipg.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-perugia-fissuf",
+     "naziv": "Dipartimento di Filosofia, Scienze Sociali, Umane e della Formazione",
+     "web": "https://fissuf.unipg.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-perugia-giurisprudenza",
+     "naziv": "Dipartimento di Giurisprudenza",
+     "web": "https://giurisprudenza.unipg.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-perugia-ing",
+     "naziv": "Dipartimento di Ingegneria",
+     "web": "https://ing.unipg.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-perugia-ing1",
+     "naziv": "Dipartimento di Ingegneria Civile ed Ambientale",
+     "web": "https://ing1.unipg.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-perugia-lettere",
+     "naziv": "Dipartimento di Lettere - Lingue, Letterature e Civiltà Antiche e Moderne",
+     "web": "https://lettere.unipg.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-perugia-medvet",
+     "naziv": "Dipartimento di Medicina Veterinaria",
+     "web": "https://medvet.unipg.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-perugia-scipol",
+     "naziv": "Dipartimento di Scienze Politiche",
+     "web": "https://scipol.unipg.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-politecnica-delle-marche",
+   "naziv": "Università Politecnica delle Marche",
+   "ror": "https://ror.org/00x69rs40",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "it-universita-politecnica-delle-marche-sve",
+     "naziv": "Università Politecnica delle Marche",
+     "web": "https://univpm.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-conservatorio-di-musica-g-f-ghedini",
+   "naziv": "Conservatorio di Musica G.F. Ghedini",
+   "ror": "https://ror.org/00ym2nt63",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-conservatorio-di-musica-g-f-ghedini-sve",
+     "naziv": "Conservatorio di Musica G.F. Ghedini",
+     "web": "https://www.conservatoriocuneo.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-genova",
+   "naziv": "Università degli Studi di Genova",
+   "ror": "https://ror.org/0107c5v14",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-di-genova-sve",
+     "naziv": "Università degli Studi di Genova",
+     "web": "https://unige.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-genova-difi",
+     "naziv": "Dipartimento di Fisica (DIFI)",
+     "web": "https://www.difi.unige.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-genova-dima",
+     "naziv": "Dipartimento di Matematica (DIMA)",
+     "web": "https://dima.unige.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-genova-ianua",
+     "naziv": "Scuola superiore IANUA",
+     "web": "https://ianua.unige.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-di-bologna",
+   "naziv": "Università di Bologna",
+   "ror": "https://ror.org/01111rn36",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-di-bologna-sve",
+     "naziv": "Università di Bologna",
+     "web": "https://www.unibo.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-european-university-of-rome",
+   "naziv": "European University of Rome",
+   "ror": "https://ror.org/011at3t25",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "it-european-university-of-rome-sve",
+     "naziv": "European University of Rome",
+     "web": "https://www.universitaeuropeadiroma.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-libera-universita-di-bolzano",
+   "naziv": "Libera Università di Bolzano",
+   "ror": "https://ror.org/012ajp527",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-libera-universita-di-bolzano-sve",
+     "naziv": "Libera Università di Bolzano",
+     "web": "https://www.unibz.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-conservatorio-statale-di-musica-a-buzzolla",
+   "naziv": "Conservatorio Statale di Musica A. Buzzolla",
+   "ror": "https://ror.org/0149fbq67",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "it-conservatorio-statale-di-musica-a-buzzolla-sve",
+     "naziv": "Conservatorio Statale di Musica A. Buzzolla",
+     "web": "https://www.conservatoriobuzzolla.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-istituto-marangoni",
+   "naziv": "Istituto Marangoni",
+   "ror": "https://ror.org/018c4gh22",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-istituto-marangoni-sve",
+     "naziv": "Istituto Marangoni",
+     "web": "https://www.istitutomarangoni.com/"
+    }
+   ]
+  },
+  {
+   "id": "it-accademia-nazionale-di-danza",
+   "naziv": "Accademia Nazionale di Danza",
+   "ror": "https://ror.org/018g0vw88",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-accademia-nazionale-di-danza-sve",
+     "naziv": "Accademia Nazionale di Danza",
+     "web": "https://www.accademianazionaledanza.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-accademia-di-belle-arti-di-urbino",
+   "naziv": "Accademia di Belle Arti di Urbino",
+   "ror": "https://ror.org/018jcmk18",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "it-accademia-di-belle-arti-di-urbino-sve",
+     "naziv": "Accademia di Belle Arti di Urbino",
+     "web": "https://www.accademiadiurbino.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-salerno",
+   "naziv": "Università degli Studi di Salerno",
+   "ror": "https://ror.org/0192m2k53",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-di-salerno-sve",
+     "naziv": "Università degli Studi di Salerno",
+     "web": "https://web.unisa.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-milano-up",
+   "naziv": "Milano UP",
+   "ror": "https://ror.org/0198xy071",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-milano-up-sve",
+     "naziv": "Milano UP",
+     "web": "https://milanoup.unimi.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-conservatorio-di-musica-nino-rota",
+   "naziv": "Conservatorio di Musica Nino Rota",
+   "ror": "https://ror.org/019yfxm71",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-conservatorio-di-musica-nino-rota-sve",
+     "naziv": "Conservatorio di Musica Nino Rota",
+     "web": "https://www.conservatoriodimonopoli.org/"
+    }
+   ]
+  },
+  {
+   "id": "it-gelato-university",
+   "naziv": "Gelato University",
+   "ror": "https://ror.org/01bjw7k75",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-gelato-university-sve",
+     "naziv": "Gelato University",
+     "web": "https://www.gelatouniversity.com/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-sassari",
+   "naziv": "Università degli Studi di Sassari",
+   "ror": "https://ror.org/01bnjbv91",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-di-sassari-sve",
+     "naziv": "Università degli Studi di Sassari",
+     "web": "https://www.uniss.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-sassari-agrariaweb",
+     "naziv": "Dipartimento di Agraria",
+     "web": "https://agrariaweb.uniss.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-sassari-architettura",
+     "naziv": "Dipartimento di Architettura, design e urbanistica",
+     "web": "https://www.architettura.uniss.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-sassari-dcf",
+     "naziv": "Dipartimento di Scienze chimiche, fisiche, matematiche e naturali",
+     "web": "https://dcf.uniss.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-sassari-disea",
+     "naziv": "Dipartimento di Scienze economiche e aziendali",
+     "web": "https://www.disea.uniss.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-sassari-dissuf",
+     "naziv": "Dipartimento di Storia, scienze dell'uomo e della formazione",
+     "web": "https://www.dissuf.uniss.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-sassari-dumas",
+     "naziv": "Dipartimento di Scienze umanistiche e sociali",
+     "web": "https://dumas.uniss.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-sassari-giuriss",
+     "naziv": "Dipartimento di Giurisprudenza",
+     "web": "https://giuriss.uniss.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-sassari-ingegneria",
+     "naziv": "Dipartimento di Ingegneria",
+     "web": "https://ingegneria.uniss.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-sassari-mcf",
+     "naziv": "Dipartimento di Medicina, Chirurgia e Farmacia",
+     "web": "https://mcf.uniss.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-sassari-scienzebiomediche",
+     "naziv": "Dipartimento di Scienze Biomediche",
+     "web": "https://scienzebiomediche.uniss.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-sassari-veterinaria",
+     "naziv": "Dipartimento di Medicina veterinaria",
+     "web": "https://veterinaria.uniss.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-istituto-superiore-per-le-industrie-artistiche",
+   "naziv": "Istituto Superiore per le Industrie Artistiche",
+   "ror": "https://ror.org/01bx57d48",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-istituto-superiore-per-le-industrie-artistiche-sve",
+     "naziv": "Istituto Superiore per le Industrie Artistiche",
+     "web": "https://www.isiafaenza.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-istituto-superiore-per-le-industrie-artistiche-2",
+   "naziv": "Istituto Superiore per le Industrie Artistiche",
+   "ror": "https://ror.org/01cb0p019",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-istituto-superiore-per-le-industrie-artistiche-2-sve",
+     "naziv": "Istituto Superiore per le Industrie Artistiche",
+     "web": "https://www.isiadesign.fi.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-accademia-di-belle-arti-di-venezia",
+   "naziv": "Accademia di Belle Arti di Venezia",
+   "ror": "https://ror.org/01cf8y887",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-accademia-di-belle-arti-di-venezia-sve",
+     "naziv": "Accademia di Belle Arti di Venezia",
+     "web": "https://www.accademiavenezia.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-iuav-di-venezia",
+   "naziv": "Università Iuav di Venezia",
+   "ror": "https://ror.org/01e6ksd91",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-iuav-di-venezia-sve",
+     "naziv": "Università Iuav di Venezia",
+     "web": "https://www.iuav.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-conservatorio-di-musica-luigi-canepa",
+   "naziv": "Conservatorio di Musica Luigi Canepa",
+   "ror": "https://ror.org/01etzjr60",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-conservatorio-di-musica-luigi-canepa-sve",
+     "naziv": "Conservatorio di Musica Luigi Canepa",
+     "web": "https://www.conservatorio.sassari.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-pontificia-facolta-teologica-san-bonaventura",
+   "naziv": "Pontificia Facoltà Teologica San Bonaventura",
+   "ror": "https://ror.org/01fazjm63",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-pontificia-facolta-teologica-san-bonaventura-sve",
+     "naziv": "Pontificia Facoltà Teologica San Bonaventura",
+     "web": "https://www.seraphicum.org/"
+    },
+    {
+     "id": "it-pontificia-facolta-teologica-san-bonaventura-scuoladigrafologiaseraphicum",
+     "naziv": "Scuola di Grafologia",
+     "web": "https://www.scuoladigrafologiaseraphicum.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-john-cabot-university",
+   "naziv": "John Cabot University",
+   "ror": "https://ror.org/01fjdq469",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-john-cabot-university-sve",
+     "naziv": "John Cabot University",
+     "web": "https://www.johncabot.edu/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-vita-salute-san-raffaele",
+   "naziv": "Università Vita-Salute San Raffaele",
+   "ror": "https://ror.org/01gmqr298",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-vita-salute-san-raffaele-sve",
+     "naziv": "Università Vita-Salute San Raffaele",
+     "web": "https://www.unisr.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-accademia-di-belle-arti-pietro-vannucci-di-perugia",
+   "naziv": "Accademia di Belle Arti \"Pietro Vannucci\" di Perugia",
+   "ror": "https://ror.org/01grq3k48",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-accademia-di-belle-arti-pietro-vannucci-di-perugia-sve",
+     "naziv": "Accademia di Belle Arti \"Pietro Vannucci\" di Perugia",
+     "web": "https://www.abaperugia.com/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-per-stranieri-dante-alighieri",
+   "naziv": "Università per Stranieri Dante Alighieri",
+   "ror": "https://ror.org/01gz5zx42",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "it-universita-per-stranieri-dante-alighieri-sve",
+     "naziv": "Università per Stranieri Dante Alighieri",
+     "web": "https://www.unistrada.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-conservatorio-di-musica-g-martucci",
+   "naziv": "Conservatorio di Musica G. Martucci",
+   "ror": "https://ror.org/01h0gdq60",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "it-conservatorio-di-musica-g-martucci-sve",
+     "naziv": "Conservatorio di Musica G. Martucci",
+     "web": "https://www.consalerno.com/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-dell-aquila",
+   "naziv": "Università degli Studi dell'Aquila",
+   "ror": "https://ror.org/01j9p1r26",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-dell-aquila-sve",
+     "naziv": "Università degli Studi dell'Aquila",
+     "web": "https://www.univaq.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-conservatorio-di-musica-cesare-pollini",
+   "naziv": "Conservatorio di Musica Cesare Pollini",
+   "ror": "https://ror.org/01ktrdf59",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-conservatorio-di-musica-cesare-pollini-sve",
+     "naziv": "Conservatorio di Musica Cesare Pollini",
+     "web": "https://www.conservatoriopollini.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-scuola-di-psicanalisi-freudiana",
+   "naziv": "Scuola di Psicanalisi Freudiana",
+   "ror": "https://ror.org/01n5r7t14",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-scuola-di-psicanalisi-freudiana-sve",
+     "naziv": "Scuola di Psicanalisi Freudiana",
+     "web": "https://www.scuoladipsicanalisifreudiana.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-politecnico-di-milano",
+   "naziv": "Politecnico di Milano",
+   "ror": "https://ror.org/01nffqt88",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-politecnico-di-milano-sve",
+     "naziv": "Politecnico di Milano",
+     "web": "https://polimi.it/"
+    },
+    {
+     "id": "it-politecnico-di-milano-dastu",
+     "naziv": "Dipartimento di Architettura e Studi Urbani",
+     "web": "https://www.dastu.polimi.it/"
+    },
+    {
+     "id": "it-politecnico-di-milano-deib",
+     "naziv": "Dipartimento di Elettronica, Informazione e Bioingegneria - Politecnico di Milano - Pagina iniziale",
+     "web": "https://www.deib.polimi.it/"
+    },
+    {
+     "id": "it-politecnico-di-milano-dica",
+     "naziv": "Dipartimento di Ingegneria Civile e Ambientale",
+     "web": "https://www.dica.polimi.it/"
+    },
+    {
+     "id": "it-politecnico-di-milano-dig",
+     "naziv": "Dipartimento di Ingegneria Gestionale",
+     "web": "https://www.dig.polimi.it/"
+    },
+    {
+     "id": "it-politecnico-di-milano-energia",
+     "naziv": "Dipartimento di Energia",
+     "web": "https://www.energia.polimi.it/"
+    },
+    {
+     "id": "it-politecnico-di-milano-mate",
+     "naziv": "Dipartimento di Matematica - Politecnico di Milano",
+     "web": "https://www.mate.polimi.it/"
+    },
+    {
+     "id": "it-politecnico-di-milano-som",
+     "naziv": "Front Page - Politecnico di Milano – School of Management",
+     "web": "https://www.som.polimi.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-conservatorio-statale-di-musica-domenico-cimarosa-di-avellin",
+   "naziv": "Conservatorio Statale di Musica Domenico Cimarosa di Avellino",
+   "ror": "https://ror.org/01p7e9s80",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-conservatorio-statale-di-musica-domenico-cimarosa-di-avellin-sve",
+     "naziv": "Conservatorio Statale di Musica Domenico Cimarosa di Avellino",
+     "web": "https://www.conservatoriocimarosa.org/"
+    }
+   ]
+  },
+  {
+   "id": "it-conservatorio-di-musica-luisa-d-annunzio",
+   "naziv": "Conservatorio di Musica \"Luisa D'Annunzio\"",
+   "ror": "https://ror.org/01pdwm065",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "it-conservatorio-di-musica-luisa-d-annunzio-sve",
+     "naziv": "Conservatorio di Musica \"Luisa D'Annunzio\"",
+     "web": "https://www.conservatoriopescara.gov.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-siotema",
+   "naziv": "SIOTEMA",
+   "ror": "https://ror.org/01pyynr06",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-siotema-sve",
+     "naziv": "SIOTEMA",
+     "web": "https://www.siotema.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-libera-universita-internazionale-degli-studi-sociali-guido-c",
+   "naziv": "Libera Università Internazionale degli Studi Sociali Guido Carli",
+   "ror": "https://ror.org/01q8b6q23",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-libera-universita-internazionale-degli-studi-sociali-guido-c-sve",
+     "naziv": "Libera Università Internazionale degli Studi Sociali Guido Carli",
+     "web": "https://www.luiss.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-napoli-l-orientale",
+   "naziv": "Università degli Studi di Napoli L'Orientale",
+   "ror": "https://ror.org/01q9h8k89",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-di-napoli-l-orientale-sve",
+     "naziv": "Università degli Studi di Napoli L'Orientale",
+     "web": "https://www.unior.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-pontificio-ateneo-regina-apostolorum",
+   "naziv": "Pontificio Ateneo Regina Apostolorum",
+   "ror": "https://ror.org/01qv7e222",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-pontificio-ateneo-regina-apostolorum-sve",
+     "naziv": "Pontificio Ateneo Regina Apostolorum",
+     "web": "https://www.upra.org/"
+    }
+   ]
+  },
+  {
+   "id": "it-conservatorio-di-musica-santa-cecilia",
+   "naziv": "Conservatorio di Musica Santa Cecilia",
+   "ror": "https://ror.org/01t7gbg04",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-conservatorio-di-musica-santa-cecilia-sve",
+     "naziv": "Conservatorio di Musica Santa Cecilia",
+     "web": "https://conservatoriosantacecilia.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-siena",
+   "naziv": "Università degli Studi di Siena",
+   "ror": "https://ror.org/01tevnk56",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-di-siena-sve",
+     "naziv": "Università degli Studi di Siena",
+     "web": "https://www.unisi.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-siena-dbm",
+     "naziv": "Dipartimento Biotecnologie mediche",
+     "web": "https://www.dbm.unisi.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-siena-deps",
+     "naziv": "Dipartimento di Economia Politica e statistica",
+     "web": "https://www.deps.unisi.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-siena-dgiur",
+     "naziv": "Dipartimento di Giurisprudenza",
+     "web": "https://www.dgiur.unisi.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-siena-diism",
+     "naziv": "Dipartimento Ingegneria dell’informazione e scienze matematiche",
+     "web": "https://www.diism.unisi.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-siena-disag",
+     "naziv": "Dipartimento di Studi aziendali e giuridici",
+     "web": "https://www.disag.unisi.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-siena-dispi",
+     "naziv": "Dipartimento di Scienze politiche e internazionali",
+     "web": "https://www.dispi.unisi.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-siena-dispoc",
+     "naziv": "Dipartimento di Scienze sociali, politiche e cognitive",
+     "web": "https://www.dispoc.unisi.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-siena-dmms",
+     "naziv": "Dipartimento Medicina molecolare e dello sviluppo",
+     "web": "https://www.dmms.unisi.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-siena-dsfuci",
+     "naziv": "Dipartimento Scienze della formazione, scienze umane e della comunicazione interculturale",
+     "web": "https://www.dsfuci.unisi.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-siena-dsmcn",
+     "naziv": "Dipartimento Scienze mediche, chirurgiche e neuroscienze",
+     "web": "https://www.dsmcn.unisi.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-siena-dsv",
+     "naziv": "Dipartimento Scienze della vita",
+     "web": "https://www.dsv.unisi.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-siena-medicina",
+     "naziv": "Scuola di Medicina e Scienze della Salute",
+     "web": "https://medicina.unisi.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-siena-sba",
+     "naziv": "Dipartimento Biotecnologie, chimica e farmacia",
+     "web": "https://www.sba.unisi.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-siena-tact",
+     "naziv": "Dipartimento Scienze fisiche, della Terra e dell’ambiente",
+     "web": "https://tact.unisi.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-siena-www3",
+     "naziv": "Dipartimento Filologia e critica delle letterature antiche e moderne",
+     "web": "https://www3.unisi.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-siena-dipartimento-di-scienze-della-formazione",
+     "naziv": "Dipartimento di Scienze della formazione, scienze umane e della comunicazione interculturale",
+     "web": "https://www.unisi.it/",
+     "izDokumenta": true
+    }
+   ]
+  },
+  {
+   "id": "it-accademia-di-belle-arti-di-napoli",
+   "naziv": "Accademia di Belle Arti di Napoli",
+   "ror": "https://ror.org/01xk4y863",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-accademia-di-belle-arti-di-napoli-sve",
+     "naziv": "Accademia di Belle Arti di Napoli",
+     "web": "https://www.accademiadinapoli.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-conservatorio-di-musica-umberto-giordano",
+   "naziv": "Conservatorio di Musica Umberto Giordano",
+   "ror": "https://ror.org/01xtfrw48",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-conservatorio-di-musica-umberto-giordano-sve",
+     "naziv": "Conservatorio di Musica Umberto Giordano",
+     "web": "https://www.conservatoriofoggia.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-foggia",
+   "naziv": "Università degli Studi di Foggia",
+   "ror": "https://ror.org/01xtv3204",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-di-foggia-sve",
+     "naziv": "Università degli Studi di Foggia",
+     "web": "https://www.unifg.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-foggia-dipartimento-di-studi-umanistici",
+     "naziv": "Dipartimento di Studi Umanistici",
+     "web": "https://www.unifg.it/",
+     "izDokumenta": true
+    },
+    {
+     "id": "it-universita-degli-studi-di-foggia-dipartimento-di-giurisprudenza",
+     "naziv": "Dipartimento di Giurisprudenza",
+     "web": "https://www.unifg.it/",
+     "izDokumenta": true
+    }
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-teramo",
+   "naziv": "Università degli Studi di Teramo",
+   "ror": "https://ror.org/01yetye73",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-di-teramo-sve",
+     "naziv": "Università degli Studi di Teramo",
+     "web": "https://www.unite.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-pontificia-universita-urbaniana",
+   "naziv": "Pontificia Università Urbaniana",
+   "ror": "https://ror.org/01yjpt684",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-pontificia-universita-urbaniana-sve",
+     "naziv": "Pontificia Università Urbaniana",
+     "web": "https://www.urbaniana.edu/"
+    }
+   ]
+  },
+  {
+   "id": "it-accademia-di-belle-arti-di-firenze",
+   "naziv": "Accademia di Belle Arti di Firenze",
+   "ror": "https://ror.org/01ym43775",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-accademia-di-belle-arti-di-firenze-sve",
+     "naziv": "Accademia di Belle Arti di Firenze",
+     "web": "https://www.accademia.firenze.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-milano-bicocca",
+   "naziv": "Università degli Studi di Milano-Bicocca",
+   "ror": "https://ror.org/01ynf4891",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-di-milano-bicocca-sve",
+     "naziv": "Università degli Studi di Milano-Bicocca",
+     "web": "https://www.unimib.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-milano-bicocca-btbs",
+     "naziv": "Dipartimento di Biotecnologie e bioscienze",
+     "web": "https://www.btbs.unimib.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-milano-bicocca-dems",
+     "naziv": "Dipartimento di Economia, metodi quantitativi e strategie di impresa",
+     "web": "https://dems.unimib.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-milano-bicocca-disat",
+     "naziv": "Dipartimento di Scienze dell'ambiente e della Terra",
+     "web": "https://www.disat.unimib.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-milano-bicocca-disco",
+     "naziv": "Dipartimento di Informatica, sistemistica e comunicazione",
+     "web": "https://www.disco.unimib.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-milano-bicocca-diseade",
+     "naziv": "Dipartimento di Scienze Economico-aziendali e diritto per l'economia",
+     "web": "https://www.diseade.unimib.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-milano-bicocca-dismeq",
+     "naziv": "Dipartimento di Statistica e metodi quantitativi",
+     "web": "https://www.dismeq.unimib.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-milano-bicocca-fisica",
+     "naziv": "Dipartimento di Fisica \"Giuseppe Occhialini\"",
+     "web": "https://www.fisica.unimib.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-milano-bicocca-formazione",
+     "naziv": "Dipartimento di Scienze umane per la formazione \"Riccardo Massa\"",
+     "web": "https://www.formazione.unimib.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-milano-bicocca-giurisprudenza",
+     "naziv": "Dipartimento di Giurisprudenza (School of Law)",
+     "web": "https://giurisprudenza.unimib.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-milano-bicocca-matapp",
+     "naziv": "Dipartimento di Matematica e applicazioni",
+     "web": "https://www.matapp.unimib.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-milano-bicocca-mater",
+     "naziv": "Dipartimento di Scienza dei materiali",
+     "web": "https://www.mater.unimib.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-milano-bicocca-medicina",
+     "naziv": "Dipartimento di Medicina e chirurgia (School of Medicine and Surgery)",
+     "web": "https://www.medicina.unimib.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-milano-bicocca-psicologia",
+     "naziv": "Dipartimento di Psicologia",
+     "web": "https://psicologia.unimib.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-milano-bicocca-scienze",
+     "naziv": "Scuola di Scienze",
+     "web": "https://www.scienze.unimib.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-milano-bicocca-sociologia",
+     "naziv": "Dipartimento di Sociologia e ricerca Sociale",
+     "web": "https://www.sociologia.unimib.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-humanitas",
+   "naziv": "Università Humanitas",
+   "ror": "https://ror.org/020dggs04",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-humanitas-sve",
+     "naziv": "Università Humanitas",
+     "web": "https://www.hunimed.eu/"
+    }
+   ]
+  },
+  {
+   "id": "it-conservatorio-di-musica-di-vicenza",
+   "naziv": "Conservatorio Di Musica di Vicenza",
+   "ror": "https://ror.org/020s1wt84",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-conservatorio-di-musica-di-vicenza-sve",
+     "naziv": "Conservatorio Di Musica di Vicenza",
+     "web": "https://www.consvi.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-facolta-teologica-dell-italia-centrale",
+   "naziv": "Facoltà Teologica dell'Italia Centrale",
+   "ror": "https://ror.org/021b8xh47",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-facolta-teologica-dell-italia-centrale-sve",
+     "naziv": "Facoltà Teologica dell'Italia Centrale",
+     "web": "https://www.ftic.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-suor-orsola-benincasa",
+   "naziv": "Università degli Studi Suor Orsola Benincasa",
+   "ror": "https://ror.org/021k2cy37",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-suor-orsola-benincasa-sve",
+     "naziv": "Università degli Studi Suor Orsola Benincasa",
+     "web": "https://www.unisob.na.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-suor-orsola-benincasa-areaoperativa",
+     "naziv": "Scuola di specializzazione in Beni archeologici",
+     "web": "https://areaoperativa.unisob.na.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-global-campus-of-human-rights",
+   "naziv": "Global Campus of Human Rights",
+   "ror": "https://ror.org/022x94962",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-global-campus-of-human-rights-sve",
+     "naziv": "Global Campus of Human Rights",
+     "web": "https://www.gchumanrights.org/"
+    }
+   ]
+  },
+  {
+   "id": "it-american-university-of-rome",
+   "naziv": "American University of Rome",
+   "ror": "https://ror.org/023czz272",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-american-university-of-rome-sve",
+     "naziv": "American University of Rome",
+     "web": "https://aur.edu/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-ambrosiana",
+   "naziv": "Università Ambrosiana",
+   "ror": "https://ror.org/023deh932",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-ambrosiana-sve",
+     "naziv": "Università Ambrosiana",
+     "web": "https://www.unambro.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-scuola-nazionale-dell-amministrazione",
+   "naziv": "Scuola Nazionale dell'Amministrazione",
+   "ror": "https://ror.org/024b0tx86",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-scuola-nazionale-dell-amministrazione-sve",
+     "naziv": "Scuola Nazionale dell'Amministrazione",
+     "web": "https://sna.gov.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-scuola-superiore-sant-anna",
+   "naziv": "Scuola Superiore Sant'Anna",
+   "ror": "https://ror.org/025602r80",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "it-scuola-superiore-sant-anna-sve",
+     "naziv": "Scuola Superiore Sant'Anna",
+     "web": "https://www.santannapisa.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-conservatorio-di-musica-francesco-venezze-di-rovigo",
+   "naziv": "Conservatorio di Musica 'Francesco Venezze' di Rovigo",
+   "ror": "https://ror.org/026hvzx79",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-conservatorio-di-musica-francesco-venezze-di-rovigo-sve",
+     "naziv": "Conservatorio di Musica 'Francesco Venezze' di Rovigo",
+     "web": "https://www.conservatoriorovigo.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-bari-aldo-moro",
+   "naziv": "Università degli Studi di Bari Aldo Moro",
+   "ror": "https://ror.org/027ynra39",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-di-bari-aldo-moro-sve",
+     "naziv": "Università degli Studi di Bari Aldo Moro",
+     "web": "https://www.uniba.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-accademia-di-belle-arti-di-reggio-calabria",
+   "naziv": "Accademia di Belle Arti di Reggio Calabria",
+   "ror": "https://ror.org/0282ezj14",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "it-accademia-di-belle-arti-di-reggio-calabria-sve",
+     "naziv": "Accademia di Belle Arti di Reggio Calabria",
+     "web": "https://www.accademiabelleartirc.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-conservatorio-di-musica-san-pietro-a-majella",
+   "naziv": "Conservatorio di Musica San Pietro a Majella",
+   "ror": "https://ror.org/0286fq017",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-conservatorio-di-musica-san-pietro-a-majella-sve",
+     "naziv": "Conservatorio di Musica San Pietro a Majella",
+     "web": "https://www.sanpietroamajella.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-istituto-universitario-di-studi-superiori-di-pavia",
+   "naziv": "Istituto Universitario di Studi Superiori di Pavia",
+   "ror": "https://ror.org/0290wsh42",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "it-istituto-universitario-di-studi-superiori-di-pavia-sve",
+     "naziv": "Istituto Universitario di Studi Superiori di Pavia",
+     "web": "https://www.iusspavia.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-accademia-di-belle-arti-di-sassari",
+   "naziv": "Accademia di Belle Arti di Sassari",
+   "ror": "https://ror.org/029q6vx61",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-accademia-di-belle-arti-di-sassari-sve",
+     "naziv": "Accademia di Belle Arti di Sassari",
+     "web": "https://www.accademiasironi.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-sapienza-universita-di-roma",
+   "naziv": "Sapienza – Università di Roma",
+   "ror": "https://ror.org/02be6w209",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-sapienza-universita-di-roma-sve",
+     "naziv": "Sapienza – Università di Roma",
+     "web": "https://www.uniroma1.it/"
+    },
+    {
+     "id": "it-sapienza-universita-di-roma-bessa",
+     "naziv": "Dipartimento interdisciplinare di Benessere, Salute e Sostenibilità Ambientale (BeSSA)",
+     "web": "https://bessa.web.uniroma1.it/"
+    },
+    {
+     "id": "it-sapienza-universita-di-roma-chimica",
+     "naziv": "Dipartimento di Chimica",
+     "web": "https://chimica.web.uniroma1.it/"
+    },
+    {
+     "id": "it-sapienza-universita-di-roma-chirurgia",
+     "naziv": "Dipartimento di Chirurgia",
+     "web": "https://chirurgia.web.uniroma1.it/"
+    },
+    {
+     "id": "it-sapienza-universita-di-roma-coris",
+     "naziv": "Dipartimento di Comunicazione e Ricerca Sociale",
+     "web": "https://coris.web.uniroma1.it/"
+    },
+    {
+     "id": "it-sapienza-universita-di-roma-dba",
+     "naziv": "Dipartimento di Biologia Ambientale",
+     "web": "https://dba.web.uniroma1.it/"
+    },
+    {
+     "id": "it-sapienza-universita-di-roma-dcgs",
+     "naziv": "Dipartimento di Chirurgia generale, specialistica e anestesiologia",
+     "web": "https://dcgs.web.uniroma1.it/"
+    },
+    {
+     "id": "it-sapienza-universita-di-roma-dctf",
+     "naziv": "Dipartimento di Chimica e Tecnologie del Farmaco",
+     "web": "https://dctf.web.uniroma1.it/"
+    },
+    {
+     "id": "it-sapienza-universita-di-roma-dei",
+     "naziv": "Dipartimento di Diritto ed Economia dell'Impresa",
+     "web": "https://dei.web.uniroma1.it/"
+    },
+    {
+     "id": "it-sapienza-universita-di-roma-dff",
+     "naziv": "Dipartimento di Fisiologia e Farmacologia \"Vittorio Erspamer\"",
+     "web": "https://dff.web.uniroma1.it/"
+    },
+    {
+     "id": "it-sapienza-universita-di-roma-diaee",
+     "naziv": "Dipartimento di Ingegneria Elettrica ed Energetica",
+     "web": "https://diaee.web.uniroma1.it/"
+    },
+    {
+     "id": "it-sapienza-universita-di-roma-diap",
+     "naziv": "Dipartimento di Architettura e Progetto",
+     "web": "https://diap.web.uniroma1.it/"
+    },
+    {
+     "id": "it-sapienza-universita-di-roma-dicea",
+     "naziv": "Dipartimento Ingegneria civile, edile e ambientale",
+     "web": "https://dicea.web.uniroma1.it/"
+    },
+    {
+     "id": "it-sapienza-universita-di-roma-dicma",
+     "naziv": "Dipartimento Ingegneria chimica materiali ambiente",
+     "web": "https://dicma.web.uniroma1.it/"
+    },
+    {
+     "id": "it-sapienza-universita-di-roma-diet",
+     "naziv": "Dipartimento di Ingegneria dell'Informazione, Elettronica e Telecomunicazioni",
+     "web": "https://diet.web.uniroma1.it/"
+    },
+    {
+     "id": "it-sapienza-universita-di-roma-dipantichita",
+     "naziv": "Dipartimento di Scienze dell’antichità",
+     "web": "https://dipantichita.web.uniroma1.it/"
+    },
+    {
+     "id": "it-sapienza-universita-di-roma-dipfilosofia",
+     "naziv": "Dipartimento di Filosofia",
+     "web": "https://dipfilosofia.web.uniroma1.it/"
+    },
+    {
+     "id": "it-sapienza-universita-di-roma-dippsi",
+     "naziv": "Dipartimento di Psicologia",
+     "web": "https://dippsi.web.uniroma1.it/"
+    },
+    {
+     "id": "it-sapienza-universita-di-roma-disg",
+     "naziv": "Dipartimento di Ingegneria Strutturale e Geotecnica",
+     "web": "https://disg.web.uniroma1.it/"
+    },
+    {
+     "id": "it-sapienza-universita-di-roma-disp",
+     "naziv": "Dipartimento di Scienze Politiche",
+     "web": "https://disp.web.uniroma1.it/"
+    },
+    {
+     "id": "it-sapienza-universita-di-roma-disse",
+     "naziv": "Dipartimento di Scienze Sociali ed Economiche",
+     "web": "https://disse.web.uniroma1.it/"
+    },
+    {
+     "id": "it-sapienza-universita-di-roma-dmcm",
+     "naziv": "Dipartimento di Medicina Clinica e Molecolare",
+     "web": "https://dmcm.web.uniroma1.it/"
+    },
+    {
+     "id": "it-sapienza-universita-di-roma-dmm",
+     "naziv": "Dipartimento di Medicina Molecolare",
+     "web": "https://dmm.web.uniroma1.it/"
+    },
+    {
+     "id": "it-sapienza-universita-di-roma-dmsp",
+     "naziv": "Dipartimento di Medicina Sperimentale",
+     "web": "https://dmsp.web.uniroma1.it/"
+    },
+    {
+     "id": "it-sapienza-universita-di-roma-dmtp",
+     "naziv": "Dipartimento di Medicina Traslazionale e di Precisione",
+     "web": "https://dmtp.web.uniroma1.it/"
+    },
+    {
+     "id": "it-sapienza-universita-di-roma-dpdcs",
+     "naziv": "Dipartimento di Psicologia Dinamica, Clinica e Salute",
+     "web": "https://dpdcs.web.uniroma1.it/"
+    },
+    {
+     "id": "it-sapienza-universita-di-roma-dppss",
+     "naziv": "Dipartimento di Psicologia dei Processi di Sviluppo e Socializzazione",
+     "web": "https://dppss.web.uniroma1.it/"
+    },
+    {
+     "id": "it-sapienza-universita-di-roma-droap",
+     "naziv": "Dipartimento di Scienze Radiologiche, Oncologiche e Anatomo Patologiche",
+     "web": "https://droap.web.uniroma1.it/"
+    },
+    {
+     "id": "it-sapienza-universita-di-roma-dsb",
+     "naziv": "Dipartimento di Scienze Biochimiche",
+     "web": "https://dsb.uniroma1.it/"
+    },
+    {
+     "id": "it-sapienza-universita-di-roma-dsbmc",
+     "naziv": "Dipartimento di Scienze e Biotecnologie Medico-Chirurgiche",
+     "web": "https://dsbmc.web.uniroma1.it/"
+    },
+    {
+     "id": "it-sapienza-universita-di-roma-dsdra",
+     "naziv": "Dipartimento di Storia, Disegno e Restauro dell'Architettura",
+     "web": "https://dsdra.web.uniroma1.it/"
+    },
+    {
+     "id": "it-sapienza-universita-di-roma-dsg",
+     "naziv": "Dipartimento di scienze giuridiche",
+     "web": "https://dsg.web.uniroma1.it/"
+    },
+    {
+     "id": "it-sapienza-universita-di-roma-dsge",
+     "naziv": "Dipartimento di Studi Giuridici ed Economici",
+     "web": "https://www.dsge.uniroma1.it/"
+    },
+    {
+     "id": "it-sapienza-universita-di-roma-dspmi",
+     "naziv": "Dipartimento di Sanità Pubblica e Malattie Infettive",
+     "web": "https://dspmi.web.uniroma1.it/"
+    },
+    {
+     "id": "it-sapienza-universita-di-roma-dss",
+     "naziv": "Dipartimento di Scienze Statistiche",
+     "web": "https://www.dss.uniroma1.it/"
+    },
+    {
+     "id": "it-sapienza-universita-di-roma-dst",
+     "naziv": "Dipartimento di Scienze della Terra",
+     "web": "https://dst.web.uniroma1.it/"
+    },
+    {
+     "id": "it-sapienza-universita-di-roma-ecodir",
+     "naziv": "Dipartimento di Economia e Diritto",
+     "web": "https://ecodir.web.uniroma1.it/"
+    },
+    {
+     "id": "it-sapienza-universita-di-roma-iso",
+     "naziv": "Dipartimento Istituto Italiano di Studi Orientali - ISO",
+     "web": "https://iso.web.uniroma1.it/"
+    },
+    {
+     "id": "it-sapienza-universita-di-roma-lcm",
+     "naziv": "Dipartimento di Lettere e Culture moderne",
+     "web": "https://lcm.web.uniroma1.it/"
+    },
+    {
+     "id": "it-sapienza-universita-di-roma-management",
+     "naziv": "Dipartimento di Management",
+     "web": "https://management.web.uniroma1.it/"
+    },
+    {
+     "id": "it-sapienza-universita-di-roma-mat",
+     "naziv": "Dipartimento di Matematica Guido Castelnuovo",
+     "web": "https://www.mat.uniroma1.it/"
+    },
+    {
+     "id": "it-sapienza-universita-di-roma-memotef",
+     "naziv": "Dipartimento di Metodi e Modelli per l'Economia, il Territorio e la Finanza – MEMOTEF",
+     "web": "https://memotef.web.uniroma1.it/"
+    },
+    {
+     "id": "it-sapienza-universita-di-roma-misu",
+     "naziv": "Dipartimento Materno Infantile e Scienze Urologiche",
+     "web": "https://misu.web.uniroma1.it/"
+    },
+    {
+     "id": "it-sapienza-universita-di-roma-nesmos",
+     "naziv": "Dipartimento di Neuroscienze, Salute Mentale e Organi di Senso - NESMOS",
+     "web": "https://nesmos.web.uniroma1.it/"
+    },
+    {
+     "id": "it-sapienza-universita-di-roma-neuma",
+     "naziv": "Dipartimento di Neuroscienze Umane",
+     "web": "https://neuma.web.uniroma1.it/"
+    },
+    {
+     "id": "it-sapienza-universita-di-roma-organidisenso",
+     "naziv": "Dipartimento di Organi di Senso",
+     "web": "https://organidisenso.uniroma1.it/"
+    },
+    {
+     "id": "it-sapienza-universita-di-roma-pdta",
+     "naziv": "Dipartimento di Pianificazione, Design, Tecnologia dell'Architettura",
+     "web": "https://pdta.web.uniroma1.it/"
+    },
+    {
+     "id": "it-sapienza-universita-di-roma-saimlal",
+     "naziv": "Dipartimento di Scienze Anatomiche, Istologiche, Medico-legali e dell'Apparato Locomotore",
+     "web": "https://saimlal.web.uniroma1.it/"
+    },
+    {
+     "id": "it-sapienza-universita-di-roma-saras",
+     "naziv": "Dipartimento di Storia, antropologia, religioni, arte, spettacolo - SARAS",
+     "web": "https://saras.web.uniroma1.it/"
+    },
+    {
+     "id": "it-sapienza-universita-di-roma-sbai",
+     "naziv": "Dipartimento di scienze di base e applicate per l'Ingegneria",
+     "web": "https://sbai.web.uniroma1.it/"
+    },
+    {
+     "id": "it-sapienza-universita-di-roma-sciac",
+     "naziv": "Dipartimento di Scienze mediche e cardiovascolari",
+     "web": "https://sciac.web.uniroma1.it/"
+    },
+    {
+     "id": "it-sapienza-universita-di-roma-seai",
+     "naziv": "Dipartimento di Studi Europei Americani e Interculturali – SEAI",
+     "web": "https://seai.web.uniroma1.it/"
+    },
+    {
+     "id": "it-sapienza-universita-di-roma-sia",
+     "naziv": "Scuola di Ingegneria aerospaziale",
+     "web": "https://sia.web.uniroma1.it/"
+    },
+    {
+     "id": "it-sapienza-universita-di-roma-smcmt",
+     "naziv": "Dipartimento di Scienze Medico-Chirurgiche e Medicina Traslazionale",
+     "web": "https://smcmt.web.uniroma1.it/"
+    },
+    {
+     "id": "it-sapienza-universita-di-roma-somaf",
+     "naziv": "Dipartimento di Scienze Odontostomatologiche e Maxillo Facciali",
+     "web": "https://somaf.web.uniroma1.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-conservatorio-di-musica-fa-bonporti-trento",
+   "naziv": "Conservatorio di Musica FA Bonporti Trento",
+   "ror": "https://ror.org/02bxn5a88",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-conservatorio-di-musica-fa-bonporti-trento-sve",
+     "naziv": "Conservatorio di Musica FA Bonporti Trento",
+     "web": "https://www.conservatorio.tn.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-modena-e-reggio-emilia",
+   "naziv": "Università degli Studi di Modena e Reggio Emilia",
+   "ror": "https://ror.org/02d4c4y02",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-sve",
+     "naziv": "Università degli Studi di Modena e Reggio Emilia",
+     "web": "https://www.unimore.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-bmn",
+     "naziv": "Dipartimento di Scienze Biomediche, Metaboliche e Neuroscienze",
+     "web": "https://www.bmn.unimore.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-chimomo",
+     "naziv": "Dipartimento Chirurgico, Medico, Odontoiatrico e di Scienze Morfologiche",
+     "web": "https://www.chimomo.unimore.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-dce",
+     "naziv": "Dipartimento di Comunicazione ed Economia",
+     "web": "https://www.dce.unimore.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-desu",
+     "naziv": "Dipartimento di Educazione e Scienze Umane",
+     "web": "https://www.desu.unimore.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-dismi",
+     "naziv": "Dipartimento di Scienze e Metodi dell'Ingegneria",
+     "web": "https://www.dismi.unimore.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-dscg",
+     "naziv": "Dipartimento di Scienze Chimiche e Geologiche",
+     "web": "https://www.dscg.unimore.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-dslc",
+     "naziv": "Dipartimento di Studi Linguistici e Culturali",
+     "web": "https://www.dslc.unimore.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-dsv",
+     "naziv": "Dipartimento di Scienze della Vita",
+     "web": "https://www.dsv.unimore.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-economia",
+     "naziv": "Dipartimento di Economia Marco Biagi",
+     "web": "https://www.economia.unimore.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-fim",
+     "naziv": "Dipartimento di Scienze Fisiche, Informatiche e Matematiche",
+     "web": "https://www.fim.unimore.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-giurisprudenza",
+     "naziv": "Dipartimento di Giurisprudenza",
+     "web": "https://www.giurisprudenza.unimore.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-ingmo",
+     "naziv": "Dipartimento di Ingegneria \"Enzo Ferrari\"",
+     "web": "https://www.ingmo.unimore.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-medicina",
+     "naziv": "Facoltà di Medicina e Chirurgia",
+     "web": "https://www.medicina.unimore.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-sist",
+     "naziv": "Scuola di Ingegneria",
+     "web": "https://sist.unimore.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-smechimai",
+     "naziv": "Dipartimento di Scienze Mediche e Chirurgiche Materno-Infantili e dell'Adulto",
+     "web": "https://www.smechimai.unimore.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-libera-universita-maria-ss-assunta",
+   "naziv": "Libera Università Maria SS. Assunta",
+   "ror": "https://ror.org/02d8v0v24",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-libera-universita-maria-ss-assunta-sve",
+     "naziv": "Libera Università Maria SS. Assunta",
+     "web": "https://lumsa.it/"
+    },
+    {
+     "id": "it-libera-universita-maria-ss-assunta-dipartimento-di-scienze-umane",
+     "naziv": "Dipartimento di Scienze umane",
+     "web": "https://lumsa.it/",
+     "izDokumenta": true
+    }
+   ]
+  },
+  {
+   "id": "it-conservatorio-di-musica-licinio-refice",
+   "naziv": "Conservatorio di Musica Licinio Refice",
+   "ror": "https://ror.org/02exn6h14",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-conservatorio-di-musica-licinio-refice-sve",
+     "naziv": "Conservatorio di Musica Licinio Refice",
+     "web": "https://www.conservatorio-frosinone.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-conservatorio-di-musica-g-b-martini",
+   "naziv": "Conservatorio di Musica \"G.B. Martini\"",
+   "ror": "https://ror.org/02fnn6t22",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-conservatorio-di-musica-g-b-martini-sve",
+     "naziv": "Conservatorio di Musica \"G.B. Martini\"",
+     "web": "https://www.consbo.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-pontificia-universita-della-santa-croce",
+   "naziv": "Pontificia Università della Santa Croce",
+   "ror": "https://ror.org/02g30pd64",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-pontificia-universita-della-santa-croce-sve",
+     "naziv": "Pontificia Università della Santa Croce",
+     "web": "https://www.pusc.it/"
+    },
+    {
+     "id": "it-pontificia-universita-della-santa-croce-en",
+     "naziv": "Facoltà di Diritto Canonico",
+     "web": "https://en.pusc.it/"
+    },
+    {
+     "id": "it-pontificia-universita-della-santa-croce-facolta-di-teologia",
+     "naziv": "Facoltà di Teologia",
+     "web": "https://www.pusc.it/",
+     "izDokumenta": true
+    },
+    {
+     "id": "it-pontificia-universita-della-santa-croce-facolta-di-filosofia",
+     "naziv": "Facoltà di Filosofia",
+     "web": "https://www.pusc.it/",
+     "izDokumenta": true
+    }
+   ]
+  },
+  {
+   "id": "it-istituto-superiore-per-le-industrie-artistiche-3",
+   "naziv": "Istituto Superiore per le Industrie Artistiche",
+   "ror": "https://ror.org/02ggy9z10",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-istituto-superiore-per-le-industrie-artistiche-3-sve",
+     "naziv": "Istituto Superiore per le Industrie Artistiche",
+     "web": "https://isiaurbino.net/"
+    }
+   ]
+  },
+  {
+   "id": "it-centro-universitario-internazionale",
+   "naziv": "Centro Universitario Internazionale",
+   "ror": "https://ror.org/02jcvm930",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-centro-universitario-internazionale-sve",
+     "naziv": "Centro Universitario Internazionale",
+     "web": "https://www.cui.org/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-parma",
+   "naziv": "Università degli Studi di Parma",
+   "ror": "https://ror.org/02k7wn190",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-di-parma-sve",
+     "naziv": "Università degli Studi di Parma",
+     "web": "https://www.unipr.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-parma-advancedstudies",
+     "naziv": "Scuola di studi superiori in Alimenti e nutrizione",
+     "web": "https://www.advancedstudies.unipr.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-parma-dia",
+     "naziv": "Dipartimento di Ingegneria e Architettura",
+     "web": "https://dia.unipr.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-parma-disti",
+     "naziv": "Dipartimento di Ingegneria dei Sistemi e delle Tecnologie Industriali",
+     "web": "https://disti.unipr.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-parma-dusic",
+     "naziv": "Dipartimento di Discipline Umanistiche, Sociali e delle Imprese Culturali",
+     "web": "https://dusic.unipr.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-parma-gspi",
+     "naziv": "Dipartimento di Giurisprudenza, Studî Politici e Internazionali",
+     "web": "https://gspi.unipr.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-parma-mc",
+     "naziv": "Dipartimento di Medicina e Chirurgia",
+     "web": "https://mc.unipr.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-parma-saf",
+     "naziv": "Dipartimento di Scienze degli Alimenti e del Farmaco",
+     "web": "https://saf.unipr.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-parma-scvsa",
+     "naziv": "Dipartimento di Scienze Chimiche, della Vita e della Sostenibilità Ambientale",
+     "web": "https://scvsa.unipr.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-parma-sea",
+     "naziv": "Dipartimento di Scienze Economiche e Aziendali",
+     "web": "https://sea.unipr.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-parma-smfi",
+     "naziv": "Dipartimento di Scienze Matematiche, Fisiche e Informatiche",
+     "web": "https://smfi.unipr.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-parma-smv",
+     "naziv": "Dipartimento di Scienze Medico-Veterinarie",
+     "web": "https://smv.unipr.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-della-campania-luigi-vanvitelli",
+   "naziv": "Università degli Studi della Campania \"Luigi Vanvitelli\"",
+   "ror": "https://ror.org/02kqnpp86",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-della-campania-luigi-vanvitelli-sve",
+     "naziv": "Università degli Studi della Campania \"Luigi Vanvitelli\"",
+     "web": "https://www.unicampania.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-della-campania-luigi-vanvitelli-architettura",
+     "naziv": "Dipartimento di Architettura e Disegno Industriale",
+     "web": "https://www.architettura.unicampania.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-della-campania-luigi-vanvitelli-damss",
+     "naziv": "Dipartimento di Scienze Mediche e Chirurgiche Avanzate",
+     "web": "https://www.damss.unicampania.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-della-campania-luigi-vanvitelli-dipdbc",
+     "naziv": "Dipartimento della Donna, del Bambino e di Chirurgia Generale e Specialistica",
+     "web": "https://www.dipdbc.unicampania.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-della-campania-luigi-vanvitelli-dipmdsmco",
+     "naziv": "Dipartimento Multidisciplinare di Specialità Medico – Chirurgiche e Odontoiatriche",
+     "web": "https://www.dipmdsmco.unicampania.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-della-campania-luigi-vanvitelli-distabif",
+     "naziv": "Dipartimento di Scienze e Tecnologie Ambientali Biologiche e Farmaceutiche",
+     "web": "https://www.distabif.unicampania.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-della-campania-luigi-vanvitelli-economia",
+     "naziv": "Dipartimento di Economia",
+     "web": "https://www.economia.unicampania.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-della-campania-luigi-vanvitelli-giurisprudenza",
+     "naziv": "Scuola di Specializzazione per le Professioni Legali",
+     "web": "https://www.giurisprudenza.unicampania.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-della-campania-luigi-vanvitelli-ingegneria",
+     "naziv": "Dipartimento di Ingegneria",
+     "web": "https://www.ingegneria.unicampania.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-della-campania-luigi-vanvitelli-letterebeniculturali",
+     "naziv": "Dipartimento di Lettere e Beni Culturali",
+     "web": "https://www.letterebeniculturali.unicampania.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-della-campania-luigi-vanvitelli-matfis",
+     "naziv": "Dipartimento di Matematica e Fisica",
+     "web": "https://www.matfis.unicampania.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-della-campania-luigi-vanvitelli-medicinadiprecisione",
+     "naziv": "Dipartimento di Medicina di Precisione",
+     "web": "https://www.medicinadiprecisione.unicampania.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-della-campania-luigi-vanvitelli-medicinaechirurgia",
+     "naziv": "Scuola di Medicina e Chirurgia",
+     "web": "https://www.medicinaechirurgia.unicampania.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-della-campania-luigi-vanvitelli-medicinasperimentale",
+     "naziv": "Dipartimento di Medicina Sperimentale",
+     "web": "https://www.medicinasperimentale.unicampania.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-della-campania-luigi-vanvitelli-psicologia",
+     "naziv": "Dipartimento di Psicologia",
+     "web": "https://www.psicologia.unicampania.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-della-campania-luigi-vanvitelli-salutementaleefisica",
+     "naziv": "Dipartimento di Salute Mentale e Fisica e Medicina Preventiva",
+     "web": "https://www.salutementaleefisica.unicampania.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-della-campania-luigi-vanvitelli-scienzemedichetraslazionali",
+     "naziv": "Dipartimento di Scienze Mediche Traslazionali",
+     "web": "https://www.scienzemedichetraslazionali.unicampania.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-della-campania-luigi-vanvitelli-scienzepolitiche",
+     "naziv": "Dipartimento di Scienze Politiche",
+     "web": "https://www.scienzepolitiche.unicampania.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-bergamo",
+   "naziv": "Università degli Studi di Bergamo",
+   "ror": "https://ror.org/02mbd5571",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-di-bergamo-sve",
+     "naziv": "Università degli Studi di Bergamo",
+     "web": "https://www.unibg.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-bergamo-sdm",
+     "naziv": "SdM: Scuola di Alta Formazione – UniBg",
+     "web": "https://sdm.unibg.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-bergamo-dipartimento-di-scienze-umane-e-sociali",
+     "naziv": "Dipartimento di Scienze umane e sociali",
+     "web": "https://www.unibg.it/",
+     "izDokumenta": true
+    },
+    {
+     "id": "it-universita-degli-studi-di-bergamo-dipartimento-di-scienze-aziendali",
+     "naziv": "Dipartimento di Scienze Aziendali",
+     "web": "https://www.unibg.it/",
+     "izDokumenta": true
+    },
+    {
+     "id": "it-universita-degli-studi-di-bergamo-dipartimento-di-scienze-economiche",
+     "naziv": "Dipartimento di Scienze Economiche",
+     "web": "https://www.unibg.it/",
+     "izDokumenta": true
+    },
+    {
+     "id": "it-universita-degli-studi-di-bergamo-dipartimento-di-scienze-economiche-laure",
+     "naziv": "Dipartimento di Scienze Economiche, lauree triennali",
+     "web": "https://www.unibg.it/",
+     "izDokumenta": true
+    },
+    {
+     "id": "it-universita-degli-studi-di-bergamo-dipartimento-di-scienze-aziendali-lauree",
+     "naziv": "Dipartimento di Scienze Aziendali, lauree triennali",
+     "web": "https://www.unibg.it/",
+     "izDokumenta": true
+    }
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-trieste",
+   "naziv": "Università degli Studi di Trieste",
+   "ror": "https://ror.org/02n742c10",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-di-trieste-sve",
+     "naziv": "Università degli Studi di Trieste",
+     "web": "https://units.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-johns-hopkins-university-sais-bologna-center",
+   "naziv": "Johns Hopkins University SAIS Bologna Center",
+   "ror": "https://ror.org/02nckqd02",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "it-johns-hopkins-university-sais-bologna-center-sve",
+     "naziv": "Johns Hopkins University SAIS Bologna Center",
+     "web": "https://www.sais-jhu.edu/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-roma-tor-vergata",
+   "naziv": "Università degli Studi di Roma Tor Vergata",
+   "ror": "https://ror.org/02p77k626",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-di-roma-tor-vergata-sve",
+     "naziv": "Università degli Studi di Roma Tor Vergata",
+     "web": "https://web.uniroma2.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-roma-tor-vergata-dottorati",
+     "naziv": "Scuola di Dottorato",
+     "web": "http://dottorati.uniroma2.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-pontificio-ateneo-sant-anselmo",
+   "naziv": "Pontificio Ateneo Sant'Anselmo",
+   "ror": "https://ror.org/02pn9ep17",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-pontificio-ateneo-sant-anselmo-sve",
+     "naziv": "Pontificio Ateneo Sant'Anselmo",
+     "web": "https://www.anselmianum.com/"
+    },
+    {
+     "id": "it-pontificio-ateneo-sant-anselmo-ateneo",
+     "naziv": "Faculty of Theology",
+     "web": "https://ateneo.anselmianum.com/"
+    }
+   ]
+  },
+  {
+   "id": "it-new-york-university-florence",
+   "naziv": "New York University Florence",
+   "ror": "https://ror.org/02pthyn77",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-new-york-university-florence-sve",
+     "naziv": "New York University Florence",
+     "web": "https://www.nyu.edu/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-brescia",
+   "naziv": "Università degli Studi di Brescia",
+   "ror": "https://ror.org/02q2d2610",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-di-brescia-sve",
+     "naziv": "Università degli Studi di Brescia",
+     "web": "https://www.unibs.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-brescia-collegiounibs",
+     "naziv": "University College of Merit Luigi Lucchini",
+     "web": "https://collegiounibs.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-brescia-corsi",
+     "naziv": "Scuola di Specializzazione Professioni Legali",
+     "web": "https://corsi.unibs.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-brescia-expertise",
+     "naziv": "Facoltà di Medicina e Chirurgia",
+     "web": "https://expertise.unibs.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-brescia-servicedesk",
+     "naziv": "Scuola di Specializzazione per le Professioni Legali",
+     "web": "https://servicedesk.unibs.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-pontificio-istituto-orientale",
+   "naziv": "Pontificio Istituto Orientale",
+   "ror": "https://ror.org/02qapk571",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-pontificio-istituto-orientale-sve",
+     "naziv": "Pontificio Istituto Orientale",
+     "web": "https://orientale.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-della-calabria",
+   "naziv": "Università della Calabria",
+   "ror": "https://ror.org/02rc97e94",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-della-calabria-sve",
+     "naziv": "Università della Calabria",
+     "web": "https://www.unical.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-telematica-san-raffaele",
+   "naziv": "Università telematica San Raffaele",
+   "ror": "https://ror.org/02rwycx38",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-telematica-san-raffaele-sve",
+     "naziv": "Università telematica San Raffaele",
+     "web": "https://www.uniroma5.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-pontificia-universita-gregoriana",
+   "naziv": "Pontificia Università Gregoriana",
+   "ror": "https://ror.org/02th47404",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "it-pontificia-universita-gregoriana-sve",
+     "naziv": "Pontificia Università Gregoriana",
+     "web": "https://www.unigre.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-telematica",
+   "naziv": "Università telematica",
+   "ror": "https://ror.org/02wgnr390",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "it-universita-telematica-sve",
+     "naziv": "Università telematica",
+     "web": "https://www.iuline.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-escp-business-school",
+   "naziv": "ESCP Business School",
+   "ror": "https://ror.org/02yf8f651",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-escp-business-school-sve",
+     "naziv": "ESCP Business School",
+     "web": "https://escp.eu/"
+    }
+   ]
+  },
+  {
+   "id": "it-conservatorio-di-musica-girolamo-frescobaldi",
+   "naziv": "Conservatorio di Musica Girolamo Frescobaldi",
+   "ror": "https://ror.org/02zcvj403",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-conservatorio-di-musica-girolamo-frescobaldi-sve",
+     "naziv": "Conservatorio di Musica Girolamo Frescobaldi",
+     "web": "https://www.conservatorioferrara.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-della-valle-d-aosta",
+   "naziv": "Università della Valle d'Aosta",
+   "ror": "https://ror.org/03126ng80",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-della-valle-d-aosta-sve",
+     "naziv": "Università della Valle d'Aosta",
+     "web": "https://www.univda.it/"
+    },
+    {
+     "id": "it-universita-della-valle-d-aosta-dipartimento-di-scienze-economiche-e-pol",
+     "naziv": "Dipartimento di Scienze Economiche e Politiche",
+     "web": "https://www.univda.it/",
+     "izDokumenta": true
+    }
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-niccolo-cusano",
+   "naziv": "Università degli Studi Niccolò Cusano",
+   "ror": "https://ror.org/032c3ae16",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-niccolo-cusano-sve",
+     "naziv": "Università degli Studi Niccolò Cusano",
+     "web": "https://www.unicusano.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-conservatorio-di-musica-niccolo-paganini",
+   "naziv": "Conservatorio di Musica Niccolò Paganini",
+   "ror": "https://ror.org/033n2z030",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "it-conservatorio-di-musica-niccolo-paganini-sve",
+     "naziv": "Conservatorio di Musica Niccolò Paganini",
+     "web": "https://www.conservatoriopaganini.org/"
+    }
+   ]
+  },
+  {
+   "id": "it-scuola-imt-alti-studi-lucca",
+   "naziv": "Scuola IMT Alti Studi Lucca",
+   "ror": "https://ror.org/035gh3a49",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-scuola-imt-alti-studi-lucca-sve",
+     "naziv": "Scuola IMT Alti Studi Lucca",
+     "web": "https://www.imtlucca.it/"
+    },
+    {
+     "id": "it-scuola-imt-alti-studi-lucca-openlab",
+     "naziv": "Dipartimento di eccellenza",
+     "web": "https://openlab.imtlucca.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-l-universita-internazionale-a-roma",
+   "naziv": "L'Università Internazionale a Roma",
+   "ror": "https://ror.org/035mh1293",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-l-universita-internazionale-a-roma-sve",
+     "naziv": "L'Università Internazionale a Roma",
+     "web": "https://www.unilink.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-internazionali-di-roma",
+   "naziv": "Università degli Studi Internazionali di Roma",
+   "ror": "https://ror.org/037263487",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-internazionali-di-roma-sve",
+     "naziv": "Università degli Studi Internazionali di Roma",
+     "web": "https://www.unint.eu/"
+    }
+   ]
+  },
+  {
+   "id": "it-accademia-di-belle-arti-dell-aquila",
+   "naziv": "Accademia di Belle Arti dell'Aquila",
+   "ror": "https://ror.org/0374drm04",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-accademia-di-belle-arti-dell-aquila-sve",
+     "naziv": "Accademia di Belle Arti dell'Aquila",
+     "web": "https://www.abaq.it/"
+    },
+    {
+     "id": "it-accademia-di-belle-arti-dell-aquila-fotografia",
+     "naziv": "Scuola di Fotografia – Accademia di Belle Arti L'Aquila",
+     "web": "https://fotografia.abaq.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-collegio-carlo-alberto",
+   "naziv": "Collegio Carlo Alberto",
+   "ror": "https://ror.org/0397knh37",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-collegio-carlo-alberto-sve",
+     "naziv": "Collegio Carlo Alberto",
+     "web": "https://www.carloalberto.org/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-verona",
+   "naziv": "Università degli Studi di Verona",
+   "ror": "https://ror.org/039bp8j42",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-di-verona-sve",
+     "naziv": "Università degli Studi di Verona",
+     "web": "https://www.univr.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-verona-corsi",
+     "naziv": "Scuola di dottorato",
+     "web": "https://www.corsi.univr.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-istituto-universitario-di-studi-europei",
+   "naziv": "Istituto Universitario di Studi Europei",
+   "ror": "https://ror.org/039xw7n32",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-istituto-universitario-di-studi-europei-sve",
+     "naziv": "Istituto Universitario di Studi Europei",
+     "web": "https://iuse.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-catania",
+   "naziv": "Università degli Studi di Catania",
+   "ror": "https://ror.org/03a64bh57",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-di-catania-sve",
+     "naziv": "Università degli Studi di Catania",
+     "web": "https://www.unict.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-catania-biometec",
+     "naziv": "Dipartimento di Scienze Biomediche e Biotecnologiche",
+     "web": "https://www.biometec.unict.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-catania-chirmed",
+     "naziv": "Dipartimento di Chirurgia generale e specialità medico-chirurgiche",
+     "web": "https://www.chirmed.unict.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-catania-dei",
+     "naziv": "Dipartimento di Economia e Impresa",
+     "web": "https://www.dei.unict.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-catania-dfa",
+     "naziv": "Dipartimento di Fisica e Astronomia \"Ettore Majorana\"",
+     "web": "https://www.dfa.unict.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-catania-di3a",
+     "naziv": "Dipartimento di Agricoltura, Alimentazione e Ambiente",
+     "web": "https://www.di3a.unict.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-catania-dicar",
+     "naziv": "Dipartimento di Ingegneria Civile-Industriale e Architettura",
+     "web": "https://www.dicar.unict.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-catania-dieei",
+     "naziv": "Dipartimento di Ingegneria Industriale Elettrica Elettronica e Informatica",
+     "web": "https://www.dieei.unict.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-catania-disfor",
+     "naziv": "Dipartimento di Scienze della Formazione",
+     "web": "https://www.disfor.unict.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-catania-disum",
+     "naziv": "Dipartimento di Scienze umanistiche",
+     "web": "https://www.disum.unict.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-catania-dmi",
+     "naziv": "Dipartimento di Matematica e Informatica",
+     "web": "https://www.dmi.unict.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-catania-dsbga",
+     "naziv": "Dipartimento di Scienze Biologiche, Geologiche e Ambientali",
+     "web": "https://www.dsbga.unict.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-catania-dsc",
+     "naziv": "Dipartimento di Scienze Chimiche",
+     "web": "https://www.dsc.unict.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-catania-dsf",
+     "naziv": "Dipartimento di Scienze del Farmaco e della Salute",
+     "web": "https://www.dsf.unict.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-catania-dsps",
+     "naziv": "Dipartimento di Scienze politiche e sociali",
+     "web": "https://www.dsps.unict.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-catania-gfingrassia",
+     "naziv": "Dipartimento di Scienze mediche, chirurgiche e tecnologie avanzate",
+     "web": "https://www.gfingrassia.unict.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-catania-italstra",
+     "naziv": "SCUOLA DI LINGUA E CULTURA ITALIANA PER STRANIERI",
+     "web": "https://www.italstra.unict.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-catania-medclin",
+     "naziv": "Dipartimento di Medicina Clinica e Sperimentale",
+     "web": "https://www.medclin.unict.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-catania-medicina",
+     "naziv": "SCUOLA DI MEDICINA",
+     "web": "https://www.medicina.unict.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-catania-ssc",
+     "naziv": "SCUOLA SUPERIORE DI CATANIA",
+     "web": "https://www.ssc.unict.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-di-pisa",
+   "naziv": "Università di Pisa",
+   "ror": "https://ror.org/03ad39j10",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-di-pisa-sve",
+     "naziv": "Università di Pisa",
+     "web": "https://www.unipi.it/"
+    },
+    {
+     "id": "it-universita-di-pisa-agr",
+     "naziv": "Dipartimento di Scienze Agrarie, Alimentari e Agro-ambientali",
+     "web": "https://www.agr.unipi.it/"
+    },
+    {
+     "id": "it-universita-di-pisa-arpi",
+     "naziv": "Archaeological Field School of Etruscology",
+     "web": "https://arpi.unipi.it/"
+    },
+    {
+     "id": "it-universita-di-pisa-biologia",
+     "naziv": "Dipartimento di Biologia",
+     "web": "https://www.biologia.unipi.it/"
+    },
+    {
+     "id": "it-universita-di-pisa-cfs",
+     "naziv": "Dipartimento di Civilta' e Forme del Sapere",
+     "web": "https://www.cfs.unipi.it/"
+    },
+    {
+     "id": "it-universita-di-pisa-dcci",
+     "naziv": "Dipartimento di Chimica e Chimica Industriale",
+     "web": "https://www.dcci.unipi.it/"
+    },
+    {
+     "id": "it-universita-di-pisa-destec",
+     "naziv": "Dipartimento di Ingegneria dell'Energia, dei Sistemi, del Territorio e delle Costruzioni",
+     "web": "https://www.destec.unipi.it/"
+    },
+    {
+     "id": "it-universita-di-pisa-df",
+     "naziv": "Dipartimento di Fisica",
+     "web": "https://www.df.unipi.it/"
+    },
+    {
+     "id": "it-universita-di-pisa-di",
+     "naziv": "Dipartimento di Informatica",
+     "web": "https://www.di.unipi.it/"
+    },
+    {
+     "id": "it-universita-di-pisa-dici",
+     "naziv": "Dipartimento di Ingegneria Civile e Industriale",
+     "web": "https://www.dici.unipi.it/"
+    },
+    {
+     "id": "it-universita-di-pisa-dii",
+     "naziv": "Dipartimento di Ingegneria dell'Informazione",
+     "web": "https://www.dii.unipi.it/"
+    },
+    {
+     "id": "it-universita-di-pisa-dm",
+     "naziv": "Dipartimento di Matematica",
+     "web": "https://www.dm.unipi.it/"
+    },
+    {
+     "id": "it-universita-di-pisa-dst",
+     "naziv": "Dipartimento di Scienze della Terra",
+     "web": "https://www.dst.unipi.it/"
+    },
+    {
+     "id": "it-universita-di-pisa-ec",
+     "naziv": "Dipartimento di Economia e Management",
+     "web": "https://www.ec.unipi.it/"
+    },
+    {
+     "id": "it-universita-di-pisa-farm",
+     "naziv": "Dipartimento di Farmacia",
+     "web": "https://www.farm.unipi.it/"
+    },
+    {
+     "id": "it-universita-di-pisa-fileli",
+     "naziv": "Dipartimento di Filologia, Letteratura e Linguistica",
+     "web": "https://www.fileli.unipi.it/"
+    },
+    {
+     "id": "it-universita-di-pisa-jus",
+     "naziv": "Dipartimento di Giurisprudenza",
+     "web": "https://www.jus.unipi.it/"
+    },
+    {
+     "id": "it-universita-di-pisa-medmcs",
+     "naziv": "Dipartimento di Medicina Clinica e Sperimentale",
+     "web": "https://www.medmcs.unipi.it/"
+    },
+    {
+     "id": "it-universita-di-pisa-medpat",
+     "naziv": "Dipartimento di Patologia Chirurgica, Medica, Molecolare e dell'Area Critica",
+     "web": "https://www.medpat.unipi.it/"
+    },
+    {
+     "id": "it-universita-di-pisa-medtrasl",
+     "naziv": "Dipartimento di Ricerca Traslazionale e delle Nuove Tecnologie in Medicina e Chirurgia",
+     "web": "https://www.medtrasl.unipi.it/"
+    },
+    {
+     "id": "it-universita-di-pisa-sp",
+     "naziv": "Dipartimento di Scienze Politiche",
+     "web": "https://www.sp.unipi.it/"
+    },
+    {
+     "id": "it-universita-di-pisa-vet",
+     "naziv": "Dipartimento di Scienze Veterinarie",
+     "web": "https://www.vet.unipi.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-conservatorio-di-verona-evaristo-felice-dall-abaco",
+   "naziv": "Conservatorio di Verona Evaristo Felice Dall Abaco",
+   "ror": "https://ror.org/03af57g89",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-conservatorio-di-verona-evaristo-felice-dall-abaco-sve",
+     "naziv": "Conservatorio di Verona Evaristo Felice Dall Abaco",
+     "web": "https://www.conservatorioverona.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-tecres-italy",
+   "naziv": "Tecres (Italy)",
+   "ror": "https://ror.org/03awqec28",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-tecres-italy-sve",
+     "naziv": "Tecres (Italy)",
+     "web": "https://www.tecres.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-conservatorio-di-musica-lucio-campiani",
+   "naziv": "Conservatorio di Musica \"Lucio Campiani\"",
+   "ror": "https://ror.org/03ax4bc53",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-conservatorio-di-musica-lucio-campiani-sve",
+     "naziv": "Conservatorio di Musica \"Lucio Campiani\"",
+     "web": "https://www.conservatoriomantova.com/"
+    }
+   ]
+  },
+  {
+   "id": "it-scuola-normale-superiore",
+   "naziv": "Scuola Normale Superiore",
+   "ror": "https://ror.org/03aydme10",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-scuola-normale-superiore-sve",
+     "naziv": "Scuola Normale Superiore",
+     "web": "https://www.sns.it/"
+    },
+    {
+     "id": "it-scuola-normale-superiore-planning",
+     "naziv": "Faculty of Humanities",
+     "web": "https://planning.sns.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-politecnico-di-bari",
+   "naziv": "Politecnico di Bari",
+   "ror": "https://ror.org/03c44v465",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-politecnico-di-bari-sve",
+     "naziv": "Politecnico di Bari",
+     "web": "https://www.poliba.it/"
+    },
+    {
+     "id": "it-politecnico-di-bari-darcod",
+     "naziv": "Dipartimento di Architettura Costruzione e Design (ArCoD)",
+     "web": "https://darcod.poliba.it/"
+    },
+    {
+     "id": "it-politecnico-di-bari-dei",
+     "naziv": "Dipartimento di Ingegneria Elettrica e dell'Informazione",
+     "web": "https://dei.poliba.it/"
+    },
+    {
+     "id": "it-politecnico-di-bari-dicatech",
+     "naziv": "Dipartimento di Ingegneria Civile, Ambientale, del Territorio, Edile e di Chimica",
+     "web": "https://dicatech.poliba.it/"
+    },
+    {
+     "id": "it-politecnico-di-bari-dmmm",
+     "naziv": "Dipartimento di Meccanica, Matematica e Management",
+     "web": "https://dmmm.poliba.it/"
+    },
+    {
+     "id": "it-politecnico-di-bari-specializzazionepoliba",
+     "naziv": "Scuola di Specializzazione",
+     "web": "https://www.specializzazionepoliba.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-pegaso",
+   "naziv": "Università degli Studi Pegaso",
+   "ror": "https://ror.org/03cxwg632",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-pegaso-sve",
+     "naziv": "Università degli Studi Pegaso",
+     "web": "https://www.unipegaso.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-pegaso-digiuris",
+     "naziv": "Dipartimento di Giurisprudenza",
+     "web": "https://digiuris.unipegaso.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-pegaso-dilet",
+     "naziv": "Dipartimento di Studi Letterari, Linguistici e Filosofici (DLETT)",
+     "web": "https://dilet.unipegaso.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-pegaso-dimanec",
+     "naziv": "Dipartimento di Management ed Economia (DMAN)",
+     "web": "https://dimanec.unipegaso.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-pegaso-ding",
+     "naziv": "Dipartimento di Ingegneria (DENG)",
+     "web": "https://ding.unipegaso.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-pegaso-dipss",
+     "naziv": "Dipartimento di Psicologia e Scienze della Salute (PSS)",
+     "web": "https://dipss.unipegaso.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-pegaso-dises",
+     "naziv": "Dipartimento di Scienze dell'Educazione e dello Sport (DISES)",
+     "web": "https://dises.unipegaso.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-pegaso-disti",
+     "naziv": "Dipartimento Di Scienze E Tecnologie Dell’informazione (DINF)",
+     "web": "https://disti.unipegaso.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-pontifical-north-american-college",
+   "naziv": "Pontifical North American College",
+   "ror": "https://ror.org/03df66d75",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-pontifical-north-american-college-sve",
+     "naziv": "Pontifical North American College",
+     "web": "https://www.pnac.org/"
+    }
+   ]
+  },
+  {
+   "id": "it-accademia-di-belle-arti-di-frosinone",
+   "naziv": "Accademia di Belle Arti di Frosinone",
+   "ror": "https://ror.org/03ekjqb98",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-accademia-di-belle-arti-di-frosinone-sve",
+     "naziv": "Accademia di Belle Arti di Frosinone",
+     "web": "https://www.accademiabellearti.fr.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-accademia-di-belle-arti-di-palermo",
+   "naziv": "Accademia di Belle Arti di Palermo",
+   "ror": "https://ror.org/03en4zh39",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-accademia-di-belle-arti-di-palermo-sve",
+     "naziv": "Accademia di Belle Arti di Palermo",
+     "web": "https://www.accademiadipalermo.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-lecce",
+   "naziv": "Università degli Studi di Lecce",
+   "ror": "https://ror.org/03fc1k060",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-di-lecce-sve",
+     "naziv": "Università degli Studi di Lecce",
+     "web": "https://unisalento.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-lecce-bbcc",
+     "naziv": "Dipartimento di Beni Culturali - Università del Salento",
+     "web": "https://www.bbcc.unisalento.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-lecce-dii",
+     "naziv": "Dipartimento di Ingegneria dell'Innovazione - Università del Salento",
+     "web": "https://www.dii.unisalento.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-lecce-dii-labs",
+     "naziv": "Dipartimento di Ingegneria dell'Innovazione",
+     "web": "https://dii-labs.unisalento.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-lecce-disteba",
+     "naziv": "Dipartimento di Scienze e Tecnologie Biologiche ed Ambientali (DiSTeBA) - Università del Salento",
+     "web": "https://www.disteba.unisalento.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-lecce-dottorato",
+     "naziv": "Scuola di dottorato",
+     "web": "https://dottorato.unisalento.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-lecce-dse",
+     "naziv": "Dipartimento di Scienze dell'Economia - Università del Salento",
+     "web": "https://www.dse.unisalento.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-lecce-matfis",
+     "naziv": "Dipartimento di Matematica e Fisica - Università del Salento",
+     "web": "https://www.matfis.unisalento.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-lecce-medicinasperimentale",
+     "naziv": "Dipartimento di Medicina Sperimentale - Università del Salento",
+     "web": "https://medicinasperimentale.unisalento.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-lecce-scienzegiuridiche",
+     "naziv": "Dipartimento di Scienze Giuridiche - Università del Salento",
+     "web": "https://www.scienzegiuridiche.unisalento.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-lecce-scienzeumanesociali",
+     "naziv": "Dipartimento di Scienze Umane e Sociali - Università del Salento",
+     "web": "https://www.scienzeumanesociali.unisalento.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-lecce-studiumanistici",
+     "naziv": "Dipartimento di Studi Umanistici - Università del Salento",
+     "web": "https://www.studiumanistici.unisalento.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-seminario-arcivescovile-di-milano",
+   "naziv": "Seminario Arcivescovile di Milano",
+   "ror": "https://ror.org/03gdzfa52",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-seminario-arcivescovile-di-milano-sve",
+     "naziv": "Seminario Arcivescovile di Milano",
+     "web": "https://www.seminario.milano.it/"
+    },
+    {
+     "id": "it-seminario-arcivescovile-di-milano-teologiamilano",
+     "naziv": "Facoltà Teologica",
+     "web": "http://www.teologiamilano.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-lum-giuseppe-degennaro",
+   "naziv": "Università LUM Giuseppe Degennaro",
+   "ror": "https://ror.org/03gskda23",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-lum-giuseppe-degennaro-sve",
+     "naziv": "Università LUM Giuseppe Degennaro",
+     "web": "https://www.lum.it/"
+    },
+    {
+     "id": "it-universita-lum-giuseppe-degennaro-management",
+     "naziv": "Lum School of Management",
+     "web": "https://management.lum.it/"
+    },
+    {
+     "id": "it-universita-lum-giuseppe-degennaro-dipartimento-di-scienze-giuridiche-e-del",
+     "naziv": "Dipartimento di Scienze Giuridiche e dell’Impresa",
+     "web": "https://www.lum.it/",
+     "izDokumenta": true
+    }
+   ]
+  },
+  {
+   "id": "it-universita-cattolica-del-sacro-cuore",
+   "naziv": "Università Cattolica del Sacro Cuore",
+   "ror": "https://ror.org/03h7r5v07",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-cattolica-del-sacro-cuore-sve",
+     "naziv": "Università Cattolica del Sacro Cuore",
+     "web": "https://www.unicatt.eu/"
+    },
+    {
+     "id": "it-universita-cattolica-del-sacro-cuore-altems",
+     "naziv": "Università Cattolica",
+     "web": "https://altems.unicatt.it/"
+    },
+    {
+     "id": "it-universita-cattolica-del-sacro-cuore-altis",
+     "naziv": "Graduate School of Sustainable Management",
+     "web": "https://altis.unicatt.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-roma-foro-italico",
+   "naziv": "Università degli Studi di Roma Foro italico",
+   "ror": "https://ror.org/03j4zvd18",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-di-roma-foro-italico-sve",
+     "naziv": "Università degli Studi di Roma Foro italico",
+     "web": "https://www.uniroma4.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-consorzio-interuniversitario-per-le-biotecnologie",
+   "naziv": "Consorzio Interuniversitario per le Biotecnologie",
+   "ror": "https://ror.org/03ka4h071",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-consorzio-interuniversitario-per-le-biotecnologie-sve",
+     "naziv": "Consorzio Interuniversitario per le Biotecnologie",
+     "web": "https://www.cibiotech.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-european-research-institute-on-cooperative-and-social-enterp",
+   "naziv": "European Research Institute on Cooperative and Social Enterprise",
+   "ror": "https://ror.org/03kg1jt28",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-european-research-institute-on-cooperative-and-social-enterp-sve",
+     "naziv": "European Research Institute on Cooperative and Social Enterprise",
+     "web": "https://www.euricse.eu/"
+    }
+   ]
+  },
+  {
+   "id": "it-conservatorio-di-musica-giuseppe-tartini",
+   "naziv": "Conservatorio di Musica Giuseppe Tartini",
+   "ror": "https://ror.org/03kzgzp82",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-conservatorio-di-musica-giuseppe-tartini-sve",
+     "naziv": "Conservatorio di Musica Giuseppe Tartini",
+     "web": "https://www.conservatorio.trieste.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-accademia-di-belle-arti-di-catania",
+   "naziv": "Accademia di Belle Arti di Catania",
+   "ror": "https://ror.org/03m99bx66",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-accademia-di-belle-arti-di-catania-sve",
+     "naziv": "Accademia di Belle Arti di Catania",
+     "web": "https://www.abacatania.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-conservatorio-di-musica-giuseppe-verdi",
+   "naziv": "Conservatorio di Musica \"Giuseppe Verdi\"",
+   "ror": "https://ror.org/03pbxrn39",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-conservatorio-di-musica-giuseppe-verdi-sve",
+     "naziv": "Conservatorio di Musica \"Giuseppe Verdi\"",
+     "web": "https://www.conservatoriocomo.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-community-of-mediterranean-universities",
+   "naziv": "Community of Mediterranean Universities",
+   "ror": "https://ror.org/03prr3914",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "it-community-of-mediterranean-universities-sve",
+     "naziv": "Community of Mediterranean Universities",
+     "web": "https://www.cmungo.org/"
+    }
+   ]
+  },
+  {
+   "id": "it-conservatorio-state-di-musica-giuseppe-verdi",
+   "naziv": "Conservatorio State Di Musica Giuseppe Verdi",
+   "ror": "https://ror.org/03pwnpf38",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "it-conservatorio-state-di-musica-giuseppe-verdi-sve",
+     "naziv": "Conservatorio State Di Musica Giuseppe Verdi",
+     "web": "https://www.conservatoriotorino.gov.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-accademia-nazionale-di-arte-drammatica-silvio-damico",
+   "naziv": "Accademia Nazionale di Arte Drammatica Silvio DAmico",
+   "ror": "https://ror.org/03q8zdw85",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-accademia-nazionale-di-arte-drammatica-silvio-damico-sve",
+     "naziv": "Accademia Nazionale di Arte Drammatica Silvio DAmico",
+     "web": "https://www.accademiasilviodamico.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-istituto-freudiano-per-la-clinica-la-terapia-e-la-scienza",
+   "naziv": "Istituto freudiano per la clinica, la terapia e la scienza",
+   "ror": "https://ror.org/03rw6ps74",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-istituto-freudiano-per-la-clinica-la-terapia-e-la-scienza-sve",
+     "naziv": "Istituto freudiano per la clinica, la terapia e la scienza",
+     "web": "https://www.istitutofreudiano.com/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-della-tuscia",
+   "naziv": "Università degli Studi della Tuscia",
+   "ror": "https://ror.org/03svwq685",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-della-tuscia-sve",
+     "naziv": "Università degli Studi della Tuscia",
+     "web": "https://www.unitus.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-della-tuscia-dipartimento-di-scienze-giuridiche-socia",
+     "naziv": "Dipartimento di Scienze Giuridiche, Sociali e Pedagogiche",
+     "web": "https://www.unitus.it/",
+     "izDokumenta": true
+    },
+    {
+     "id": "it-universita-degli-studi-della-tuscia-dipartimento-di-studi-linguistico-letter",
+     "naziv": "Dipartimento di Studi Linguistico-Letterari, Storico-Filosofici e Giuridici",
+     "web": "https://www.unitus.it/",
+     "izDokumenta": true
+    }
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-della-basilicata",
+   "naziv": "Università degli Studi della Basilicata",
+   "ror": "https://ror.org/03tc05689",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-della-basilicata-sve",
+     "naziv": "Università degli Studi della Basilicata",
+     "web": "https://portale.unibas.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-della-basilicata-dafe",
+     "naziv": "Dipartimento di Scienze Agrarie, Forestali, Alimentari e Ambientali (DAFE)",
+     "web": "https://dafe.unibas.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-della-basilicata-diing",
+     "naziv": "Dipartimento di Ingegneria (DiING)",
+     "web": "https://diing.unibas.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-della-basilicata-disba",
+     "naziv": "Dipartimento di Scienze di Base e Applicate (DiSBA)",
+     "web": "https://disba.unibas.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-della-basilicata-diss",
+     "naziv": "Dipartimento di Scienze della Salute (DiSS)",
+     "web": "https://diss.unibas.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-della-basilicata-diuss",
+     "naziv": "Dipartimento per l'Innovazione Umanistica, Scientifica e Sociale (DiUSS)",
+     "web": "https://diuss.unibas.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-della-basilicata-www2",
+     "naziv": "Visit the Postgraduate School of Archaeology's website",
+     "web": "http://www2.unibas.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-pontificia-universita-san-tommaso-d-aquino",
+   "naziv": "Pontificia Università San Tommaso d'Aquino",
+   "ror": "https://ror.org/03wbwwy70",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-pontificia-universita-san-tommaso-d-aquino-sve",
+     "naziv": "Pontificia Università San Tommaso d'Aquino",
+     "web": "https://angelicum.it/"
+    },
+    {
+     "id": "it-pontificia-universita-san-tommaso-d-aquino-facolta-di-diritto-canonico",
+     "naziv": "Facoltà di Diritto Canonico",
+     "web": "https://angelicum.it/",
+     "izDokumenta": true
+    }
+   ]
+  },
+  {
+   "id": "it-conservatorio-di-musica-pierluigi-da-palestrina",
+   "naziv": "Conservatorio di Musica Pierluigi da Palestrina",
+   "ror": "https://ror.org/03ywbpv23",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-conservatorio-di-musica-pierluigi-da-palestrina-sve",
+     "naziv": "Conservatorio di Musica Pierluigi da Palestrina",
+     "web": "https://www.conservatoriocagliari.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-telematica-universitas-mercatorum",
+   "naziv": "Università Telematica Universitas Mercatorum",
+   "ror": "https://ror.org/03znjxt55",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-telematica-universitas-mercatorum-sve",
+     "naziv": "Università Telematica Universitas Mercatorum",
+     "web": "https://www.unimercatorum.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-accademia-di-belle-arti-di-foggia",
+   "naziv": "Accademia di Belle Arti di Foggia",
+   "ror": "https://ror.org/03zsz9v82",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-accademia-di-belle-arti-di-foggia-sve",
+     "naziv": "Accademia di Belle Arti di Foggia",
+     "web": "https://www.abafg.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-american-school-of-milan",
+   "naziv": "American School of Milan",
+   "ror": "https://ror.org/0403nm782",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-american-school-of-milan-sve",
+     "naziv": "American School of Milan",
+     "web": "https://www.asmilan.org/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-mediterranea-di-reggio-calabria",
+   "naziv": "Università degli Studi Mediterranea di Reggio Calabria",
+   "ror": "https://ror.org/041sz8d87",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-mediterranea-di-reggio-calabria-sve",
+     "naziv": "Università degli Studi Mediterranea di Reggio Calabria",
+     "web": "https://www.unirc.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-ferrara",
+   "naziv": "Università degli Studi di Ferrara",
+   "ror": "https://ror.org/041zkgm14",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-di-ferrara-sve",
+     "naziv": "Università degli Studi di Ferrara",
+     "web": "https://www.unife.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-ferrara-mfp",
+     "naziv": "Facoltà di Medicina, Farmacia e Prevenzione",
+     "web": "https://mfp.unife.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-del-piemonte-orientale-amedeo-avogadr",
+   "naziv": "Università degli Studi del Piemonte Orientale “Amedeo Avogadro”",
+   "ror": "https://ror.org/04387x656",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-del-piemonte-orientale-amedeo-avogadr-sve",
+     "naziv": "Università degli Studi del Piemonte Orientale “Amedeo Avogadro”",
+     "web": "https://www.uniupo.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-del-piemonte-orientale-amedeo-avogadr-scuolamed",
+     "naziv": "Scuola di Medicina",
+     "web": "https://www.scuolamed.uniupo.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-gran-sasso-science-institute",
+   "naziv": "Gran Sasso Science Institute",
+   "ror": "https://ror.org/043qcb444",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-gran-sasso-science-institute-sve",
+     "naziv": "Gran Sasso Science Institute",
+     "web": "https://www.gssi.it/"
+    },
+    {
+     "id": "it-gran-sasso-science-institute-pariopportunita",
+     "naziv": "Dipartimento pari opportunità della Presidenza del Consiglio dei Ministri",
+     "web": "http://www.pariopportunita.gov.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-palermo",
+   "naziv": "Università degli Studi di Palermo",
+   "ror": "https://ror.org/044k9ta02",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-di-palermo-sve",
+     "naziv": "Università degli Studi di Palermo",
+     "web": "https://www.unipa.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-scienze-gastronomiche",
+   "naziv": "Università degli Studi di Scienze Gastronomiche",
+   "ror": "https://ror.org/044npx850",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-di-scienze-gastronomiche-sve",
+     "naziv": "Università degli Studi di Scienze Gastronomiche",
+     "web": "https://www.unisg.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-conservatorio-di-musica-francesco-cilea",
+   "naziv": "Conservatorio di Musica Francesco Cilea",
+   "ror": "https://ror.org/045975y75",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "it-conservatorio-di-musica-francesco-cilea-sve",
+     "naziv": "Conservatorio di Musica Francesco Cilea",
+     "web": "https://www.conservatoriocilea.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-accademia-di-belle-arti-di-catanzaro",
+   "naziv": "Accademia di Belle Arti di Catanzaro",
+   "ror": "https://ror.org/0459rb715",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-accademia-di-belle-arti-di-catanzaro-sve",
+     "naziv": "Accademia di Belle Arti di Catanzaro",
+     "web": "https://www.abacatanzaro.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-conservatorio-di-musica-b-maderna-g-lettimi",
+   "naziv": "Conservatorio di Musica “B. Maderna – G. Lettimi”",
+   "ror": "https://ror.org/045egc827",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-conservatorio-di-musica-b-maderna-g-lettimi-sve",
+     "naziv": "Conservatorio di Musica “B. Maderna – G. Lettimi”",
+     "web": "https://madernalettimi.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-libera-universita-carlo-cattaneo",
+   "naziv": "Libera Università Carlo Cattaneo",
+   "ror": "https://ror.org/045x2ah69",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-libera-universita-carlo-cattaneo-sve",
+     "naziv": "Libera Università Carlo Cattaneo",
+     "web": "https://www.liuc.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-per-stranieri-di-perugia",
+   "naziv": "Università per stranieri di Perugia",
+   "ror": "https://ror.org/047302w76",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "it-universita-per-stranieri-di-perugia-sve",
+     "naziv": "Università per stranieri di Perugia",
+     "web": "https://www.unistrapg.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-torino",
+   "naziv": "Università degli Studi di Torino",
+   "ror": "https://ror.org/048tbm396",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-di-torino-sve",
+     "naziv": "Università degli Studi di Torino",
+     "web": "https://www.unito.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-torino-chimica",
+     "naziv": "Dipartimento di Chimica",
+     "web": "https://www.chimica.unito.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-torino-dbmss",
+     "naziv": "Dipartimento di Biotecnologie Molecolari e Scienze per la Salute",
+     "web": "https://www.dbmss.unito.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-torino-dg",
+     "naziv": "Dipartimento di Giurisprudenza",
+     "web": "https://www.dg.unito.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-torino-dipstudistorici",
+     "naziv": "Dipartimento di Studi Storici",
+     "web": "https://www.dipstudistorici.unito.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-torino-dottorato",
+     "naziv": "Sito Scuola di Dottorato",
+     "web": "https://www.dottorato.unito.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-torino-dscb",
+     "naziv": "Dipartimento di Scienze Cliniche e Biologiche",
+     "web": "https://www.dscb.unito.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-torino-esomas",
+     "naziv": "Dipartimento di Scienze economico-sociali e matematico-statistiche",
+     "web": "https://www.esomas.unito.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-torino-medicina",
+     "naziv": "Scuola di Medicina",
+     "web": "https://www.medicina.unito.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-torino-neuroscienze",
+     "naziv": "Dipartimento di Neuroscienze",
+     "web": "https://www.neuroscienze.unito.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-torino-oncology",
+     "naziv": "Dipartimento di Oncologia",
+     "web": "https://www.oncology.unito.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-torino-samev",
+     "naziv": "Scuola di Agraria e Medicina Veterinaria",
+     "web": "https://www.samev.unito.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-torino-scienzedellanatura",
+     "naziv": "Scuola di Scienze della Natura",
+     "web": "https://www.scienzedellanatura.unito.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-torino-scienzeumanistiche",
+     "naziv": "Scuola di Scienze Umanistiche",
+     "web": "https://www.scienzeumanistiche.unito.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-torino-scuolacle",
+     "naziv": "Scuola di Scienze Giuridiche, Politiche ed Economico-Sociali",
+     "web": "https://www.scuolacle.unito.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-torino-sme",
+     "naziv": "Scuola di Management ed Economia",
+     "web": "https://www.sme.unito.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-accademia-di-belle-arti-di-roma",
+   "naziv": "Accademia di Belle Arti di Roma",
+   "ror": "https://ror.org/04a1nmz13",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "it-accademia-di-belle-arti-di-roma-sve",
+     "naziv": "Accademia di Belle Arti di Roma",
+     "web": "https://www.accademiabelleartiroma.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-istituto-teologico-leoniano-di-anagni",
+   "naziv": "Istituto Teologico Leoniano di Anagni",
+   "ror": "https://ror.org/04cba8149",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-istituto-teologico-leoniano-di-anagni-sve",
+     "naziv": "Istituto Teologico Leoniano di Anagni",
+     "web": "https://www.itleoniano.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-conservatorio-di-musica-antonio-scontrino-trapani",
+   "naziv": "Conservatorio di Musica Antonio Scontrino Trapani",
+   "ror": "https://ror.org/04ce52x58",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-conservatorio-di-musica-antonio-scontrino-trapani-sve",
+     "naziv": "Conservatorio di Musica Antonio Scontrino Trapani",
+     "web": "https://www.conservatorioscontrino.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-british-school-at-rome",
+   "naziv": "British School at Rome",
+   "ror": "https://ror.org/04danph04",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-british-school-at-rome-sve",
+     "naziv": "British School at Rome",
+     "web": "https://www.bsr.ac.uk/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-telematica-unitelma-sapienza",
+   "naziv": "Università telematica UNITELMA Sapienza",
+   "ror": "https://ror.org/04dfrdm61",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-telematica-unitelma-sapienza-sve",
+     "naziv": "Università telematica UNITELMA Sapienza",
+     "web": "https://www.unitelmasapienza.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-unione-delle-universita-del-mediterraneo",
+   "naziv": "Unione delle Università del Mediterraneo",
+   "ror": "https://ror.org/04eg5s337",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-unione-delle-universita-del-mediterraneo-sve",
+     "naziv": "Unione delle Università del Mediterraneo",
+     "web": "https://www.uni-med.net/"
+    }
+   ]
+  },
+  {
+   "id": "it-conservatorio-di-musica-egidio-r-duni",
+   "naziv": "Conservatorio di Musica Egidio R. Duni",
+   "ror": "https://ror.org/04er5hw95",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-conservatorio-di-musica-egidio-r-duni-sve",
+     "naziv": "Conservatorio di Musica Egidio R. Duni",
+     "web": "https://www.conservatoriomatera.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-polo-universitario-citta-di-prato",
+   "naziv": "Polo Universitario Città di Prato",
+   "ror": "https://ror.org/04f4syj68",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-polo-universitario-citta-di-prato-sve",
+     "naziv": "Polo Universitario Città di Prato",
+     "web": "https://www.poloprato.unifi.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-istituto-universitario-olandese-di-storia-dell-arte",
+   "naziv": "Istituto Universitario Olandese di Storia dell’Arte",
+   "ror": "https://ror.org/04fkrbf60",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-istituto-universitario-olandese-di-storia-dell-arte-sve",
+     "naziv": "Istituto Universitario Olandese di Storia dell’Arte",
+     "web": "https://www.niki-florence.org/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-campus-bio-medico",
+   "naziv": "Università Campus Bio-Medico",
+   "ror": "https://ror.org/04gqx4x78",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-campus-bio-medico-sve",
+     "naziv": "Università Campus Bio-Medico",
+     "web": "https://www.unicampus.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-firenze",
+   "naziv": "Università degli Studi di Firenze",
+   "ror": "https://ror.org/04jr1s763",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-di-firenze-sve",
+     "naziv": "Università degli Studi di Firenze",
+     "web": "https://www.unifi.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-conservatorio-di-musica-benedetto-marcello-di-venezia",
+   "naziv": "Conservatorio di Musica Benedetto Marcello di Venezia",
+   "ror": "https://ror.org/04k70g465",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-conservatorio-di-musica-benedetto-marcello-di-venezia-sve",
+     "naziv": "Conservatorio di Musica Benedetto Marcello di Venezia",
+     "web": "https://www.conservatoriovenezia.net/"
+    }
+   ]
+  },
+  {
+   "id": "it-consorzio-interuniversitario-nazionale-per-la-scienza-e-tecn",
+   "naziv": "Consorzio Interuniversitario Nazionale per la Scienza e Tecnologia dei Materiali",
+   "ror": "https://ror.org/04k80k910",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-consorzio-interuniversitario-nazionale-per-la-scienza-e-tecn-sve",
+     "naziv": "Consorzio Interuniversitario Nazionale per la Scienza e Tecnologia dei Materiali",
+     "web": "https://www.instm.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-domus-academy",
+   "naziv": "Domus Academy",
+   "ror": "https://ror.org/04kn99c11",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-domus-academy-sve",
+     "naziv": "Domus Academy",
+     "web": "https://www.domusacademy.com/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-cassino-e-del-lazio-meridionale",
+   "naziv": "Università degli studi di Cassino e del Lazio Meridionale",
+   "ror": "https://ror.org/04nxkaq16",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-di-cassino-e-del-lazio-meridionale-sve",
+     "naziv": "Università degli studi di Cassino e del Lazio Meridionale",
+     "web": "https://www.unicas.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-cassino-e-del-lazio-meridionale-iris",
+     "naziv": "Dipartimento di Scienze Umane, Sociali e della Salute",
+     "web": "https://iris.unicas.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-libera-universita-di-lingue-e-comunicazione-iulm",
+   "naziv": "Libera Università di Lingue e Comunicazione IULM",
+   "ror": "https://ror.org/04pp4xq32",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-libera-universita-di-lingue-e-comunicazione-iulm-sve",
+     "naziv": "Libera Università di Lingue e Comunicazione IULM",
+     "web": "https://www.iulm.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-telematica-internazionale-uninettuno",
+   "naziv": "Università Telematica Internazionale Uninettuno",
+   "ror": "https://ror.org/04q0nep37",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "it-universita-telematica-internazionale-uninettuno-sve",
+     "naziv": "Università Telematica Internazionale Uninettuno",
+     "web": "https://www.uninettunouniversity.net/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-urbino-carlo-bo",
+   "naziv": "Università degli Studi di Urbino Carlo Bo",
+   "ror": "https://ror.org/04q4kt073",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-di-urbino-carlo-bo-sve",
+     "naziv": "Università degli Studi di Urbino Carlo Bo",
+     "web": "https://www.uniurb.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-conservatorio-di-musica-ottorino-respighi",
+   "naziv": "Conservatorio di Musica Ottorino Respighi",
+   "ror": "https://ror.org/04rkgm763",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-conservatorio-di-musica-ottorino-respighi-sve",
+     "naziv": "Conservatorio di Musica Ottorino Respighi",
+     "web": "https://www.conslatina.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-accademia-di-belle-arti-di-bologna",
+   "naziv": "Accademia di Belle Arti di Bologna",
+   "ror": "https://ror.org/04rqr4m92",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-accademia-di-belle-arti-di-bologna-sve",
+     "naziv": "Accademia di Belle Arti di Bologna",
+     "web": "https://www.ababo.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-scuola-superiore-meridionale",
+   "naziv": "Scuola Superiore Meridionale",
+   "ror": "https://ror.org/04swxte59",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-scuola-superiore-meridionale-sve",
+     "naziv": "Scuola Superiore Meridionale",
+     "web": "https://www.ssmeridionale.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-consorzio-interuniversitario-risonanze-magnetiche-di-metallo",
+   "naziv": "Consorzio Interuniversitario Risonanze Magnetiche di Metallo Proteine",
+   "ror": "https://ror.org/04v403p80",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-consorzio-interuniversitario-risonanze-magnetiche-di-metallo-sve",
+     "naziv": "Consorzio Interuniversitario Risonanze Magnetiche di Metallo Proteine",
+     "web": "https://www.cerm.unifi.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-pontificia-facolta-teologica-di-sicilia",
+   "naziv": "Pontificia Facoltà Teologica di Sicilia",
+   "ror": "https://ror.org/04v70vg90",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-pontificia-facolta-teologica-di-sicilia-sve",
+     "naziv": "Pontificia Facoltà Teologica di Sicilia",
+     "web": "https://www.fatesi.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-del-sannio",
+   "naziv": "Università degli Studi del Sannio",
+   "ror": "https://ror.org/04vc81p87",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-del-sannio-sve",
+     "naziv": "Università degli Studi del Sannio",
+     "web": "https://unisannio.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-del-sannio-demm",
+     "naziv": "Dipartimento DEMM",
+     "web": "https://www.demm.unisannio.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-del-sannio-ding",
+     "naziv": "Dipartimento di Ingegneria (DING)",
+     "web": "https://www.ding.unisannio.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-del-sannio-dst",
+     "naziv": "Dipartimento di Scienze e Tecnologie (DST)",
+     "web": "https://www.dst.unisannio.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-enna-kore",
+   "naziv": "Università degli Studi di Enna Kore",
+   "ror": "https://ror.org/04vd28p53",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-di-enna-kore-sve",
+     "naziv": "Università degli Studi di Enna Kore",
+     "web": "https://unikore.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-accademia-di-belle-arti-di-bari",
+   "naziv": "Accademia di Belle Arti di Bari",
+   "ror": "https://ror.org/04vh8f825",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-accademia-di-belle-arti-di-bari-sve",
+     "naziv": "Accademia di Belle Arti di Bari",
+     "web": "https://www.accademiabelleartiba.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-conservatorio-statale-di-musica-jacopo-tomadini-udine",
+   "naziv": "Conservatorio Statale di Musica Jacopo Tomadini Udine",
+   "ror": "https://ror.org/04yddv436",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-conservatorio-statale-di-musica-jacopo-tomadini-udine-sve",
+     "naziv": "Conservatorio Statale di Musica Jacopo Tomadini Udine",
+     "web": "https://www.conservatorio.udine.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-institute-for-geometry-and-physics",
+   "naziv": "Institute for Geometry and Physics",
+   "ror": "https://ror.org/04ys00n93",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-institute-for-geometry-and-physics-sve",
+     "naziv": "Institute for Geometry and Physics",
+     "web": "https://www.igap-ts.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-ca-foscari-venezia",
+   "naziv": "Università Ca' Foscari Venezia",
+   "ror": "https://ror.org/04yzxz566",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-ca-foscari-venezia-sve",
+     "naziv": "Università Ca' Foscari Venezia",
+     "web": "https://www.unive.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-del-molise",
+   "naziv": "Università degli Studi del Molise",
+   "ror": "https://ror.org/04z08z627",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-del-molise-sve",
+     "naziv": "Università degli Studi del Molise",
+     "web": "https://www.unimol.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-facolta-teologica-pugliese",
+   "naziv": "Facoltà Teologica Pugliese",
+   "ror": "https://ror.org/050prtv89",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-facolta-teologica-pugliese-sve",
+     "naziv": "Facoltà Teologica Pugliese",
+     "web": "https://www.facoltateologica.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-istituto-superiore-per-le-industrie-artistiche-4",
+   "naziv": "Istituto Superiore per le Industrie Artistiche",
+   "ror": "https://ror.org/051x4k077",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-istituto-superiore-per-le-industrie-artistiche-4-sve",
+     "naziv": "Istituto Superiore per le Industrie Artistiche",
+     "web": "https://www.isiaroma.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-conservatorio-di-palermo",
+   "naziv": "Conservatorio di Palermo",
+   "ror": "https://ror.org/0522bga53",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-conservatorio-di-palermo-sve",
+     "naziv": "Conservatorio di Palermo",
+     "web": "https://conservatoriopalermo.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-napoli-federico-ii",
+   "naziv": "Università degli Studi di Napoli Federico II",
+   "ror": "https://ror.org/05290cv24",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-di-napoli-federico-ii-sve",
+     "naziv": "Università degli Studi di Napoli Federico II",
+     "web": "https://www.unina.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-napoli-federico-ii-dipartimento-di-scienze-della-terra-dell",
+     "naziv": "Dipartimento di Scienze della Terra, dell'Ambiente e delle Risorse",
+     "web": "https://www.unina.it/",
+     "izDokumenta": true
+    }
+   ]
+  },
+  {
+   "id": "it-istruzione-tecnica-superiore",
+   "naziv": "Istruzione Tecnica Superiore",
+   "ror": "https://ror.org/052q0wb68",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "it-istruzione-tecnica-superiore-sve",
+     "naziv": "Istruzione Tecnica Superiore",
+     "web": "https://www.indire.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-magna-gr-cia-di-catanzaro",
+   "naziv": "Università degli studi Magna Græcia di Catanzaro",
+   "ror": "https://ror.org/0530bdk91",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-magna-gr-cia-di-catanzaro-sve",
+     "naziv": "Università degli studi Magna Græcia di Catanzaro",
+     "web": "https://web.unicz.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-magna-gr-cia-di-catanzaro-diges",
+     "naziv": "Dipartimento di Giurisprudenza, Economia e Sociologia",
+     "web": "http://www.diges.unicz.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-magna-gr-cia-di-catanzaro-dmsc",
+     "naziv": "Dipartimento di Medicina Sperimentale e Clinica",
+     "web": "http://dmsc.unicz.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-magna-gr-cia-di-catanzaro-dsmc",
+     "naziv": "Dipartimento di Scienze Mediche e Chirurgiche",
+     "web": "http://dsmc.unicz.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-magna-gr-cia-di-catanzaro-dss",
+     "naziv": "Dipartimento di Scienze della Salute",
+     "web": "http://dss.unicz.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-giustino-fortunato",
+   "naziv": "Università degli Studi Giustino Fortunato",
+   "ror": "https://ror.org/0592q0v50",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-giustino-fortunato-sve",
+     "naziv": "Università degli Studi Giustino Fortunato",
+     "web": "https://www.unifortunato.eu/"
+    }
+   ]
+  },
+  {
+   "id": "it-conservatorio-di-musica-n-piccinni",
+   "naziv": "Conservatorio di Musica N. Piccinni",
+   "ror": "https://ror.org/059gb4y29",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "it-conservatorio-di-musica-n-piccinni-sve",
+     "naziv": "Conservatorio di Musica N. Piccinni",
+     "web": "https://nuke.conservatoriopiccinni.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-pontificia-universita-antonianum",
+   "naziv": "Pontificia Università Antonianum",
+   "ror": "https://ror.org/059xffm27",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-pontificia-universita-antonianum-sve",
+     "naziv": "Pontificia Università Antonianum",
+     "web": "https://www.antonianum.eu/"
+    }
+   ]
+  },
+  {
+   "id": "it-florence-university-of-the-arts",
+   "naziv": "Florence University of the Arts",
+   "ror": "https://ror.org/05bqn7008",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-florence-university-of-the-arts-sve",
+     "naziv": "Florence University of the Arts",
+     "web": "https://www.fua.it/"
+    },
+    {
+     "id": "it-florence-university-of-the-arts-catalog",
+     "naziv": "International School of Hospitality",
+     "web": "https://catalog.fua.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-rome-international-school",
+   "naziv": "Rome International School",
+   "ror": "https://ror.org/05bxwd659",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-rome-international-school-sve",
+     "naziv": "Rome International School",
+     "web": "https://romeinternationalschool.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-commerciale-luigi-bocconi",
+   "naziv": "Università Commerciale Luigi Bocconi",
+   "ror": "https://ror.org/05crjpb27",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-commerciale-luigi-bocconi-sve",
+     "naziv": "Università Commerciale Luigi Bocconi",
+     "web": "https://www.unibocconi.it/"
+    },
+    {
+     "id": "it-universita-commerciale-luigi-bocconi-faculty",
+     "naziv": "Faculty of the Program",
+     "web": "https://faculty.unibocconi.it/"
+    },
+    {
+     "id": "it-universita-commerciale-luigi-bocconi-sdabocconi",
+     "naziv": "SDA Bocconi School of Management",
+     "web": "https://www.sdabocconi.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-conservatorio-di-musica-vecchi-tonelli",
+   "naziv": "Conservatorio di musica \"Vecchi Tonelli\"",
+   "ror": "https://ror.org/05cs9th70",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-conservatorio-di-musica-vecchi-tonelli-sve",
+     "naziv": "Conservatorio di musica \"Vecchi Tonelli\"",
+     "web": "https://www.vecchitonelli.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-messina",
+   "naziv": "Università degli Studi di Messina",
+   "ror": "https://ror.org/05ctdxz19",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-di-messina-sve",
+     "naziv": "Università degli Studi di Messina",
+     "web": "https://www.unime.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-messina-biomorf",
+     "naziv": "Dipartimento di Scienze Biomediche, Odontoiatriche e delle Immagini Morfologiche e Funzionali",
+     "web": "https://biomorf.unime.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-messina-chibiofaram",
+     "naziv": "Dipartimento di Scienze Chimiche, Biologiche, Farmaceutiche ed Ambientali",
+     "web": "https://chibiofaram.unime.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-messina-cospecs",
+     "naziv": "Dipartimento di Scienze Cognitive, Psicologiche, Pedagogiche e Studi Culturali",
+     "web": "https://cospecs.unime.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-messina-dicam",
+     "naziv": "Dipartimento di Civiltà Antiche e Moderne",
+     "web": "https://dicam.unime.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-messina-dimed",
+     "naziv": "Dipartimento di Medicina Clinica e Sperimentale",
+     "web": "https://dimed.unime.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-messina-economia",
+     "naziv": "Dipartimento di Economia",
+     "web": "https://economia.unime.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-messina-giurisprudenza",
+     "naziv": "Dipartimento di Giurisprudenza \"Salvatore Pugliatti\"",
+     "web": "https://giurisprudenza.unime.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-messina-ingegneria",
+     "naziv": "Dipartimento di Ingegneria",
+     "web": "https://ingegneria.unime.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-messina-mift",
+     "naziv": "Dipartimento di Scienze Matematiche e Informatiche, Scienze Fisiche e Scienze della Terra",
+     "web": "https://mift.unime.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-messina-patologiaumanadetev",
+     "naziv": "Dipartimento di Patologia Umana dell'Adulto e dell'Età Evolutiva \"Gaetano Barresi\"",
+     "web": "https://patologiaumanadetev.unime.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-messina-scipog",
+     "naziv": "Dipartimento di Scienze Politiche e Giuridiche",
+     "web": "https://scipog.unime.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-messina-vet",
+     "naziv": "Dipartimento di Scienze Veterinarie",
+     "web": "https://vet.unime.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-accademia-di-belle-arti-di-verona",
+   "naziv": "Accademia di Belle Arti di Verona",
+   "ror": "https://ror.org/05f1tbc40",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-accademia-di-belle-arti-di-verona-sve",
+     "naziv": "Accademia di Belle Arti di Verona",
+     "web": "https://accademiabelleartiverona.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-accademia-di-belle-arti-di-lecce",
+   "naziv": "Accademia di Belle Arti di Lecce",
+   "ror": "https://ror.org/05fp0vp37",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "it-accademia-di-belle-arti-di-lecce-sve",
+     "naziv": "Accademia di Belle Arti di Lecce",
+     "web": "https://www.accademialecce.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-conservatorio-guido-cantelli-di-novara",
+   "naziv": "Conservatorio Guido Cantelli di Novara",
+   "ror": "https://ror.org/05hfa9864",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-conservatorio-guido-cantelli-di-novara-sve",
+     "naziv": "Conservatorio Guido Cantelli di Novara",
+     "web": "https://consno.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-udine",
+   "naziv": "Università degli Studi di Udine",
+   "ror": "https://ror.org/05ht0mh31",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-di-udine-sve",
+     "naziv": "Università degli Studi di Udine",
+     "web": "https://www.uniud.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-udine-dill",
+     "naziv": "DILL - Dipartimento di Lingue e letterature, comunicazione, formazione e società",
+     "web": "https://dill.uniud.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-udine-disg",
+     "naziv": "DISG - Dipartimento di Scienze Giuridiche",
+     "web": "https://disg.uniud.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-udine-dmed",
+     "naziv": "DMED - Dipartimento di Medicina",
+     "web": "https://dmed.uniud.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-udine-superiore",
+     "naziv": "Scuola Superiore",
+     "web": "https://superiore.uniud.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-per-stranieri-di-siena",
+   "naziv": "Università per stranieri di Siena",
+   "ror": "https://ror.org/05p2kf948",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-per-stranieri-di-siena-sve",
+     "naziv": "Università per stranieri di Siena",
+     "web": "https://www.unistrasi.it/"
+    },
+    {
+     "id": "it-universita-per-stranieri-di-siena-dipartimento-di-studi-umanistici",
+     "naziv": "Dipartimento di Studi Umanistici",
+     "web": "https://www.unistrasi.it/",
+     "izDokumenta": true
+    }
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-napoli-parthenope",
+   "naziv": "Università degli Studi di Napoli Parthenope",
+   "ror": "https://ror.org/05pcv4v03",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-di-napoli-parthenope-sve",
+     "naziv": "Università degli Studi di Napoli Parthenope",
+     "web": "https://www.uniparthenope.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-international-university-college-of-turin",
+   "naziv": "International University College of Turin",
+   "ror": "https://ror.org/05ptzph62",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "it-international-university-college-of-turin-sve",
+     "naziv": "International University College of Turin",
+     "web": "https://www.iuctorino.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-pontificia-universita-lateranense",
+   "naziv": "Pontificia Università Lateranense",
+   "ror": "https://ror.org/05sd29c29",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "it-pontificia-universita-lateranense-sve",
+     "naziv": "Pontificia Università Lateranense",
+     "web": "https://www.pul.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-istituto-euro-mediterraneo-di-scienza-e-tecnologia",
+   "naziv": "Istituto Euro Mediterraneo di Scienza e Tecnologia",
+   "ror": "https://ror.org/05sfcd303",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-istituto-euro-mediterraneo-di-scienza-e-tecnologia-sve",
+     "naziv": "Istituto Euro Mediterraneo di Scienza e Tecnologia",
+     "web": "https://www.iemest.eu/"
+    }
+   ]
+  },
+  {
+   "id": "it-conservatorio-di-musica-di-perugia",
+   "naziv": "Conservatorio di Musica di Perugia",
+   "ror": "https://ror.org/05sxd9d78",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-conservatorio-di-musica-di-perugia-sve",
+     "naziv": "Conservatorio di Musica di Perugia",
+     "web": "https://www.conservatorioperugia.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-united-world-college-of-the-adriatic",
+   "naziv": "United World College of the Adriatic",
+   "ror": "https://ror.org/05sy8b013",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-united-world-college-of-the-adriatic-sve",
+     "naziv": "United World College of the Adriatic",
+     "web": "https://www.uwcad.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-trento",
+   "naziv": "Università degli Studi di Trento",
+   "ror": "https://ror.org/05trd4x28",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-di-trento-sve",
+     "naziv": "Università degli Studi di Trento",
+     "web": "https://unitn.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-trento-cibio",
+     "naziv": "Dipartimento di Biologia Cellulare, Computazionale e Integrata - CIBIO",
+     "web": "https://www.cibio.unitn.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-trento-cogsci",
+     "naziv": "Dipartimento di Psicologia e Scienze Cognitive",
+     "web": "https://www.cogsci.unitn.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-trento-corsi",
+     "naziv": "Instituto Superior Técnico de Lisboa-IST",
+     "web": "https://corsi.unitn.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-trento-dicam",
+     "naziv": "Dipartimento di Ingegneria Civile, Ambientale e Meccanica",
+     "web": "https://www.dicam.unitn.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-trento-dii",
+     "naziv": "Dipartimento di Ingegneria Industriale",
+     "web": "https://www.dii.unitn.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-trento-dismed",
+     "naziv": "Dipartimento di Medicina e Scienze della Salute",
+     "web": "https://www.dismed.unitn.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-trento-economia",
+     "naziv": "Dipartimento di Economia e Management",
+     "web": "https://www.economia.unitn.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-trento-giurisprudenza",
+     "naziv": "Dipartimento Facoltà di Giurisprudenza",
+     "web": "https://www.giurisprudenza.unitn.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-trento-lettere",
+     "naziv": "Dipartimento di Lettere e Filosofia",
+     "web": "https://www.lettere.unitn.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-di-trento-sociologia",
+     "naziv": "Dipartimento di Sociologia e Ricerca Sociale",
+     "web": "https://www.sociologia.unitn.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-roma-tre",
+   "naziv": "Università degli Studi Roma Tre",
+   "ror": "https://ror.org/05vf0dg29",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-universita-degli-studi-roma-tre-sve",
+     "naziv": "Università degli Studi Roma Tre",
+     "web": "https://www.uniroma3.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-roma-tre-architettura",
+     "naziv": "Dipartimento di Architettura",
+     "web": "https://architettura.uniroma3.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-roma-tre-economia",
+     "naziv": "Dipartimento di Economia",
+     "web": "https://economia.uniroma3.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-roma-tre-economiaziendale",
+     "naziv": "Dipartimento di Economia Aziendale",
+     "web": "https://economiaziendale.uniroma3.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-roma-tre-filosofiacomunicazionespettacolo",
+     "naziv": "Dipartimento di Filosofia, Comunicazione e Spettacolo",
+     "web": "https://filosofiacomunicazionespettacolo.uniroma3.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-roma-tre-giurisprudenza",
+     "naziv": "Dipartimento Giurisprudenza",
+     "web": "https://giurisprudenza.uniroma3.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-roma-tre-ingegneriacivileinformaticatecnologieaeronautiche",
+     "naziv": "Dipartimento di Ingegneria Civile, Informatica e delle Tecnologie Aeronautiche",
+     "web": "https://ingegneriacivileinformaticatecnologieaeronautiche.uniroma3.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-roma-tre-ingegneriaindustrialeelettronicameccanica",
+     "naziv": "Dipartimento di Ingegneria Industriale, Elettronica e Meccanica",
+     "web": "https://ingegneriaindustrialeelettronicameccanica.uniroma3.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-roma-tre-lingueletteratureculturestraniere",
+     "naziv": "Dipartimento di Lingue, Letterature e Culture Straniere",
+     "web": "https://lingueletteratureculturestraniere.uniroma3.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-roma-tre-matematicafisica",
+     "naziv": "Dipartimento di Matematica e Fisica",
+     "web": "https://matematicafisica.uniroma3.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-roma-tre-scienze",
+     "naziv": "Dipartimento di Scienze",
+     "web": "https://scienze.uniroma3.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-roma-tre-scienzeformazione",
+     "naziv": "Dipartimento di Scienze della Formazione",
+     "web": "https://scienzeformazione.uniroma3.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-roma-tre-scienzepolitiche",
+     "naziv": "Dipartimento di Scienze Politiche",
+     "web": "https://scienzepolitiche.uniroma3.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-roma-tre-scuolaeconomiastudiaziendali",
+     "naziv": "Scuola di Economia e Studi Aziendali",
+     "web": "https://scuolaeconomiastudiaziendali.uniroma3.it/"
+    },
+    {
+     "id": "it-universita-degli-studi-roma-tre-studiumanistici",
+     "naziv": "Dipartimento di Studi Umanistici",
+     "web": "https://studiumanistici.uniroma3.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-neuromed-mediterranean-university-of-sciences-and-technologi",
+   "naziv": "Neuromed Mediterranean University of Sciences and Technologies",
+   "ror": "https://ror.org/05x50gd47",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-neuromed-mediterranean-university-of-sciences-and-technologi-sve",
+     "naziv": "Neuromed Mediterranean University of Sciences and Technologies",
+     "web": "https://unineuromed.it/"
+    }
+   ]
+  },
+  {
+   "id": "it-venice-international-university",
+   "naziv": "Venice International University",
+   "ror": "https://ror.org/05xtnfk88",
+   "jezici": [
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "it-venice-international-university-sve",
+     "naziv": "Venice International University",
+     "web": "https://univiu.org/"
+    }
+   ]
+  }
+ ]
+}

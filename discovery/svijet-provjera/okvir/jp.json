@@ -1,0 +1,499 @@
+{
+ "izvori": [
+  "https://www.janu.jp/eng/about_janu/members/"
+ ],
+ "fakulteti": [
+  {
+   "id": "jp-hokudai",
+   "naziv": "Hokkaido University",
+   "sveuciliste": "Hokkaido University",
+   "web": "https://www.global.hokudai.ac.jp/"
+  },
+  {
+   "id": "jp-hokkyodai",
+   "naziv": "Hokkaido University of Education",
+   "sveuciliste": "Hokkaido University of Education",
+   "web": "https://www.hokkyodai.ac.jp/eng/"
+  },
+  {
+   "id": "jp-muroran-it",
+   "naziv": "Muroran Institute of Technology",
+   "sveuciliste": "Muroran Institute of Technology",
+   "web": "https://muroran-it.ac.jp/en/"
+  },
+  {
+   "id": "jp-otaru-uc",
+   "naziv": "Otaru University of Commerce",
+   "sveuciliste": "Otaru University of Commerce",
+   "web": "https://english.otaru-uc.ac.jp/"
+  },
+  {
+   "id": "jp-obihiro",
+   "naziv": "Obihiro University of Agriculture and Veterinary Medicine",
+   "sveuciliste": "Obihiro University of Agriculture and Veterinary Medicine",
+   "web": "https://www.obihiro.ac.jp/en"
+  },
+  {
+   "id": "jp-kitami-it",
+   "naziv": "Kitami Institute of Technology",
+   "sveuciliste": "Kitami Institute of Technology",
+   "web": "https://www.kitami-it.ac.jp/en/"
+  },
+  {
+   "id": "jp-asahikawa-med",
+   "naziv": "Asahikawa Medical University",
+   "sveuciliste": "Asahikawa Medical University",
+   "web": "https://www.asahikawa-med.ac.jp/english/"
+  },
+  {
+   "id": "jp-hirosaki-u",
+   "naziv": "Hirosaki University",
+   "sveuciliste": "Hirosaki University",
+   "web": "https://www.hirosaki-u.ac.jp/en/"
+  },
+  {
+   "id": "jp-iwate-u",
+   "naziv": "Iwate University",
+   "sveuciliste": "Iwate University",
+   "web": "https://www.iwate-u.ac.jp/english/index.html"
+  },
+  {
+   "id": "jp-tohoku",
+   "naziv": "Tohoku University",
+   "sveuciliste": "Tohoku University",
+   "web": "https://www.tohoku.ac.jp/en/"
+  },
+  {
+   "id": "jp-miyakyo-u",
+   "naziv": "Miyagi University of Education",
+   "sveuciliste": "Miyagi University of Education",
+   "web": "https://www.miyakyo-u.ac.jp/en/index.html"
+  },
+  {
+   "id": "jp-akita-u",
+   "naziv": "Akita University",
+   "sveuciliste": "Akita University",
+   "web": "https://www.akita-u.ac.jp/eng/index.html"
+  },
+  {
+   "id": "jp-yamagata-u",
+   "naziv": "Yamagata University",
+   "sveuciliste": "Yamagata University",
+   "web": "https://www.yamagata-u.ac.jp/en/"
+  },
+  {
+   "id": "jp-fukushima-u",
+   "naziv": "Fukushima University",
+   "sveuciliste": "Fukushima University",
+   "web": "https://english.adb.fukushima-u.ac.jp/"
+  },
+  {
+   "id": "jp-ibaraki",
+   "naziv": "Ibaraki University",
+   "sveuciliste": "Ibaraki University",
+   "web": "https://www.ibaraki.ac.jp/en/"
+  },
+  {
+   "id": "jp-tsukuba",
+   "naziv": "University of Tsukuba",
+   "sveuciliste": "University of Tsukuba",
+   "web": "https://www.tsukuba.ac.jp/en/"
+  },
+  {
+   "id": "jp-tsukuba-tech",
+   "naziv": "Tsukuba University of Technology",
+   "sveuciliste": "Tsukuba University of Technology",
+   "web": "https://www.tsukuba-tech.ac.jp/english/index.html"
+  },
+  {
+   "id": "jp-utsunomiya-u",
+   "naziv": "Utsunomiya University",
+   "sveuciliste": "Utsunomiya University",
+   "web": "https://www.utsunomiya-u.ac.jp/en/"
+  },
+  {
+   "id": "jp-gunma-u",
+   "naziv": "Gunma University",
+   "sveuciliste": "Gunma University",
+   "web": "https://www.gunma-u.ac.jp/#"
+  },
+  {
+   "id": "jp-saitama-u",
+   "naziv": "Saitama University",
+   "sveuciliste": "Saitama University",
+   "web": "https://en.saitama-u.ac.jp/"
+  },
+  {
+   "id": "jp-chiba-u",
+   "naziv": "Chiba University",
+   "sveuciliste": "Chiba University",
+   "web": "https://www.chiba-u.ac.jp/e/index.html"
+  },
+  {
+   "id": "jp-ynu",
+   "naziv": "Yokohama National University",
+   "sveuciliste": "Yokohama National University",
+   "web": "https://www.ynu.ac.jp/english/"
+  },
+  {
+   "id": "jp-soken",
+   "naziv": "The Graduate University for Advanced Studies, SOKENDAI",
+   "sveuciliste": "The Graduate University for Advanced Studies, SOKENDAI",
+   "web": "https://www.soken.ac.jp/en/"
+  },
+  {
+   "id": "jp-niigata-u",
+   "naziv": "Niigata University",
+   "sveuciliste": "Niigata University",
+   "web": "https://www.niigata-u.ac.jp/en/"
+  },
+  {
+   "id": "jp-nagaokaut",
+   "naziv": "Nagaoka University of Technology",
+   "sveuciliste": "Nagaoka University of Technology",
+   "web": "https://www.nagaokaut.ac.jp/e/"
+  },
+  {
+   "id": "jp-juen",
+   "naziv": "Joetsu University of Education",
+   "sveuciliste": "Joetsu University of Education",
+   "web": "https://www.juen.ac.jp/contents-e/index.html"
+  },
+  {
+   "id": "jp-yamanashi",
+   "naziv": "University of Yamanashi",
+   "sveuciliste": "University of Yamanashi",
+   "web": "https://www.yamanashi.ac.jp/en/"
+  },
+  {
+   "id": "jp-shinshu-u",
+   "naziv": "Shinshu University",
+   "sveuciliste": "Shinshu University",
+   "web": "https://www.shinshu-u.ac.jp/english/"
+  },
+  {
+   "id": "jp-u-tokyo",
+   "naziv": "The University of Tokyo",
+   "sveuciliste": "The University of Tokyo",
+   "web": "https://www.u-tokyo.ac.jp/en/index.html"
+  },
+  {
+   "id": "jp-tufs",
+   "naziv": "Tokyo University of Foreign Studies",
+   "sveuciliste": "Tokyo University of Foreign Studies",
+   "web": "https://www.tufs.ac.jp/english/"
+  },
+  {
+   "id": "jp-isct",
+   "naziv": "Institute of Science Tokyo",
+   "sveuciliste": "Institute of Science Tokyo",
+   "web": "https://www.isct.ac.jp/en"
+  },
+  {
+   "id": "jp-u-gakugei",
+   "naziv": "Tokyo Gakugei University",
+   "sveuciliste": "Tokyo Gakugei University",
+   "web": "https://www.u-gakugei.ac.jp/english/"
+  },
+  {
+   "id": "jp-tuat",
+   "naziv": "Tokyo University of Agriculture and Technology",
+   "sveuciliste": "Tokyo University of Agriculture and Technology",
+   "web": "https://www.tuat.ac.jp/en/"
+  },
+  {
+   "id": "jp-geidai",
+   "naziv": "Tokyo University of the Arts",
+   "sveuciliste": "Tokyo University of the Arts",
+   "web": "https://www.geidai.ac.jp/english/"
+  },
+  {
+   "id": "jp-kaiyodai",
+   "naziv": "Tokyo University of Marine Science and Technology",
+   "sveuciliste": "Tokyo University of Marine Science and Technology",
+   "web": "https://www.kaiyodai.ac.jp/en/"
+  },
+  {
+   "id": "jp-ocha",
+   "naziv": "Ochanomizu University",
+   "sveuciliste": "Ochanomizu University",
+   "web": "https://www.ocha.ac.jp/en/index.html"
+  },
+  {
+   "id": "jp-uec",
+   "naziv": "The University of Electro-Communications",
+   "sveuciliste": "The University of Electro-Communications",
+   "web": "https://www.uec.ac.jp/eng/"
+  },
+  {
+   "id": "jp-hit-u",
+   "naziv": "Hitotsubashi University",
+   "sveuciliste": "Hitotsubashi University",
+   "web": "https://www.hit-u.ac.jp/eng/"
+  },
+  {
+   "id": "jp-grips",
+   "naziv": "National Graduate Institute for Policy Studies (GRIPS)",
+   "sveuciliste": "National Graduate Institute for Policy Studies (GRIPS)",
+   "web": "https://www.grips.ac.jp/en/"
+  },
+  {
+   "id": "jp-u-toyama",
+   "naziv": "University of Toyama",
+   "sveuciliste": "University of Toyama",
+   "web": "https://www.u-toyama.ac.jp/en/"
+  },
+  {
+   "id": "jp-kanazawa-u",
+   "naziv": "Kanazawa University",
+   "sveuciliste": "Kanazawa University",
+   "web": "https://www.kanazawa-u.ac.jp/en/"
+  },
+  {
+   "id": "jp-jaist",
+   "naziv": "Japan Advanced Institute of Science and Technology",
+   "sveuciliste": "Japan Advanced Institute of Science and Technology",
+   "web": "https://www.jaist.ac.jp/english/"
+  },
+  {
+   "id": "jp-u-fukui",
+   "naziv": "University of Fukui",
+   "sveuciliste": "University of Fukui",
+   "web": "https://www.u-fukui.ac.jp/eng/"
+  },
+  {
+   "id": "jp-shizuoka",
+   "naziv": "Shizuoka University",
+   "sveuciliste": "Shizuoka University",
+   "web": "https://www.shizuoka.ac.jp/english/"
+  },
+  {
+   "id": "jp-hama-med",
+   "naziv": "Hamamatsu University School of Medicine",
+   "sveuciliste": "Hamamatsu University School of Medicine",
+   "web": "https://www.hama-med.ac.jp/uni-e/index.html"
+  },
+  {
+   "id": "jp-gifu-u",
+   "naziv": "Gifu University",
+   "sveuciliste": "Gifu University",
+   "web": "https://www.gifu-u.ac.jp/en/"
+  },
+  {
+   "id": "jp-nagoya-u",
+   "naziv": "Nagoya University",
+   "sveuciliste": "Nagoya University",
+   "web": "https://en.nagoya-u.ac.jp/"
+  },
+  {
+   "id": "jp-aichi-edu",
+   "naziv": "Aichi University of Education",
+   "sveuciliste": "Aichi University of Education",
+   "web": "https://www.aichi-edu.ac.jp/otherlang/"
+  },
+  {
+   "id": "jp-nitech",
+   "naziv": "Nagoya Institute of Technology",
+   "sveuciliste": "Nagoya Institute of Technology",
+   "web": "https://www.nitech.ac.jp/eng/index.html"
+  },
+  {
+   "id": "jp-tut",
+   "naziv": "Toyohashi University of Technology",
+   "sveuciliste": "Toyohashi University of Technology",
+   "web": "https://www.tut.ac.jp/english/"
+  },
+  {
+   "id": "jp-mie-u",
+   "naziv": "Mie University",
+   "sveuciliste": "Mie University",
+   "web": "https://www.mie-u.ac.jp/en/index.html"
+  },
+  {
+   "id": "jp-shiga-u",
+   "naziv": "Shiga University",
+   "sveuciliste": "Shiga University",
+   "web": "https://www.shiga-u.ac.jp/"
+  },
+  {
+   "id": "jp-kyoto-u",
+   "naziv": "Kyoto University",
+   "sveuciliste": "Kyoto University",
+   "web": "https://www.kyoto-u.ac.jp/en"
+  },
+  {
+   "id": "jp-kit",
+   "naziv": "Kyoto Institute of Technology",
+   "sveuciliste": "Kyoto Institute of Technology",
+   "web": "https://www.kit.ac.jp/en/"
+  },
+  {
+   "id": "jp-osaka-u",
+   "naziv": "The University of Osaka",
+   "sveuciliste": "The University of Osaka",
+   "web": "https://www.osaka-u.ac.jp/en"
+  },
+  {
+   "id": "jp-osaka-kyoiku",
+   "naziv": "Osaka Kyoiku University",
+   "sveuciliste": "Osaka Kyoiku University",
+   "web": "https://osaka-kyoiku.ac.jp/en/"
+  },
+  {
+   "id": "jp-hyogo-u",
+   "naziv": "Hyogo University of Teacher Education",
+   "sveuciliste": "Hyogo University of Teacher Education",
+   "web": "https://www.hyogo-u.ac.jp/english/"
+  },
+  {
+   "id": "jp-kobe-u",
+   "naziv": "Kobe University",
+   "sveuciliste": "Kobe University",
+   "web": "https://www.kobe-u.ac.jp/en/index.html"
+  },
+  {
+   "id": "jp-nara-edu",
+   "naziv": "Nara University of Education",
+   "sveuciliste": "Nara University of Education",
+   "web": "https://www.nara-edu.ac.jp/english/"
+  },
+  {
+   "id": "jp-nara-wu",
+   "naziv": "Nara Women’s University",
+   "sveuciliste": "Nara Women’s University",
+   "web": "http://www.nara-wu.ac.jp/nwu/en/"
+  },
+  {
+   "id": "jp-naist",
+   "naziv": "Nara Institute of Science and Technology",
+   "sveuciliste": "Nara Institute of Science and Technology",
+   "web": "https://www.naist.jp/en/"
+  },
+  {
+   "id": "jp-wakayama-u",
+   "naziv": "Wakayama University",
+   "sveuciliste": "Wakayama University",
+   "web": "https://www.wakayama-u.ac.jp/en/"
+  },
+  {
+   "id": "jp-tottori-u",
+   "naziv": "Tottori University",
+   "sveuciliste": "Tottori University",
+   "web": "https://www.tottori-u.ac.jp/en/"
+  },
+  {
+   "id": "jp-shimane-u",
+   "naziv": "Shimane University",
+   "sveuciliste": "Shimane University",
+   "web": "https://www.shimane-u.ac.jp/en/"
+  },
+  {
+   "id": "jp-okayama-u",
+   "naziv": "Okayama University",
+   "sveuciliste": "Okayama University",
+   "web": "https://www.okayama-u.ac.jp/index_e.html"
+  },
+  {
+   "id": "jp-hiroshima-u",
+   "naziv": "Hiroshima University",
+   "sveuciliste": "Hiroshima University",
+   "web": "https://www.hiroshima-u.ac.jp/en/explore_hu"
+  },
+  {
+   "id": "jp-yamaguchi-u",
+   "naziv": "Yamaguchi University",
+   "sveuciliste": "Yamaguchi University",
+   "web": "https://www.yamaguchi-u.ac.jp/english/"
+  },
+  {
+   "id": "jp-tokushima-u",
+   "naziv": "Tokushima University",
+   "sveuciliste": "Tokushima University",
+   "web": "https://www.tokushima-u.ac.jp/english/"
+  },
+  {
+   "id": "jp-naruto-u",
+   "naziv": "Naruto University of Education",
+   "sveuciliste": "Naruto University of Education",
+   "web": "https://www.naruto-u.ac.jp/english/"
+  },
+  {
+   "id": "jp-kagawa-u",
+   "naziv": "Kagawa University",
+   "sveuciliste": "Kagawa University",
+   "web": "https://www.kagawa-u.ac.jp/en/"
+  },
+  {
+   "id": "jp-ehime-u",
+   "naziv": "Ehime University",
+   "sveuciliste": "Ehime University",
+   "web": "https://www.ehime-u.ac.jp/en/"
+  },
+  {
+   "id": "jp-kochi-u",
+   "naziv": "Kochi University",
+   "sveuciliste": "Kochi University",
+   "web": "http://www.kochi-u.ac.jp/english/index.html"
+  },
+  {
+   "id": "jp-fukuoka-edu",
+   "naziv": "University of Teacher Education Fukuoka",
+   "sveuciliste": "University of Teacher Education Fukuoka",
+   "web": "https://www.fukuoka-edu.ac.jp/english/"
+  },
+  {
+   "id": "jp-kyushu-u",
+   "naziv": "Kyushu University",
+   "sveuciliste": "Kyushu University",
+   "web": "https://www.kyushu-u.ac.jp/en/"
+  },
+  {
+   "id": "jp-kyutech",
+   "naziv": "Kyushu Institute of Technology",
+   "sveuciliste": "Kyushu Institute of Technology",
+   "web": "https://www.kyutech.ac.jp/english/"
+  },
+  {
+   "id": "jp-saga-u",
+   "naziv": "Saga University",
+   "sveuciliste": "Saga University",
+   "web": "https://www.saga-u.ac.jp/en/"
+  },
+  {
+   "id": "jp-nagasaki-u",
+   "naziv": "Nagasaki University",
+   "sveuciliste": "Nagasaki University",
+   "web": "https://www.nagasaki-u.ac.jp/en/"
+  },
+  {
+   "id": "jp-kumamoto-u",
+   "naziv": "Kumamoto University",
+   "sveuciliste": "Kumamoto University",
+   "web": "https://ewww.kumamoto-u.ac.jp/en/"
+  },
+  {
+   "id": "jp-oita-u",
+   "naziv": "Oita University",
+   "sveuciliste": "Oita University",
+   "web": "https://www.oita-u.ac.jp/lang/en/"
+  },
+  {
+   "id": "jp-miyazaki-u",
+   "naziv": "University of Miyazaki",
+   "sveuciliste": "University of Miyazaki",
+   "web": "https://www.miyazaki-u.ac.jp/english/"
+  },
+  {
+   "id": "jp-kagoshima-u",
+   "naziv": "Kagoshima University",
+   "sveuciliste": "Kagoshima University",
+   "web": "https://www.kagoshima-u.ac.jp/en/"
+  },
+  {
+   "id": "jp-u-ryukyu",
+   "naziv": "University of the Ryukyus",
+   "sveuciliste": "University of the Ryukyus",
+   "web": "https://www.u-ryukyu.ac.jp/en/"
+  }
+ ]
+}

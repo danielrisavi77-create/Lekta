@@ -172,6 +172,10 @@ describe('naslovnice na njemackom i francuskom', () => {
   const popis = [
     ustanova('u-wien', 'AT', 'Universität Wien', 'Fakultät für Informatik'),
     ustanova('h-hagen', 'DE', 'Hochschule Hagen'),
+    ustanova('u-lyon', 'FR', 'Université Lumière Lyon 2', 'UFR LESLA'),
+    ustanova('u-leon', 'ES', 'Universidad de León', 'Facultad de Derecho'),
+    ustanova('u-vigo', 'ES', 'Universidade de Vigo', 'Facultade de Bioloxía'),
+    ustanova('u-foggia', 'IT', 'Università degli Studi di Foggia', 'Dipartimento di Giurisprudenza'),
     ustanova('u-geneve', 'CH', 'Université de Genève', 'Faculté de droit'),
   ];
 
@@ -179,11 +183,36 @@ describe('naslovnice na njemackom i francuskom', () => {
     ['Universität Wien\nFakultät für Informatik\nMasterarbeit\nEin Beispiel', 'u-wien', 'u-wien-f', 'graduate'],
     ['Bachelorarbeit\nEin Beispiel\nHochschule Hagen', 'h-hagen', 'h-hagen-sve', 'final'],
     ['Inaugural-Dissertation\nzur Erlangung des Doktorgrades\nHochschule Hagen', 'h-hagen', 'h-hagen-sve', 'doctoral'],
+    ['Université Lumière Lyon 2\nUFR LESLA\nMémoire de master\nUn exemple', 'u-lyon', 'u-lyon-f', 'graduate'],
+    ['Universidad de León\nFacultad de Derecho\nTrabajo de Fin de Grado\nUn ejemplo', 'u-leon', 'u-leon-f', 'final'],
+    ['Universidad de León\nFacultad de Derecho\nTrabajo Fin de Máster', 'u-leon', 'u-leon-f', 'graduate'],
+    ['Universidade de Vigo\nFacultade de Bioloxía\nTraballo de Fin de Grao', 'u-vigo', 'u-vigo-f', 'final'],
+    ['Università degli Studi di Foggia\nDipartimento di Giurisprudenza\nTesi di laurea magistrale', 'u-foggia', 'u-foggia-f', 'graduate'],
+    ['Università degli Studi di Foggia\nDipartimento di Giurisprudenza\nTesi di laurea', 'u-foggia', 'u-foggia-f', 'final'],
     ['Université de Genève\nFaculté de droit\nMémoire de master', 'u-geneve', 'u-geneve-f', 'graduate'],
   ])('%j', (tekst, institutionId, unitId, workType) => {
     const nadeno = detectWorldCover(popis, tekst, () => null);
     expect(nadeno?.institutionId).toBe(institutionId);
     expect(nadeno?.workType).toBe(workType);
     expect(nadeno?.unitId).toBe(unitId);
+  });
+});
+
+describe('naslovnice na madarskom', () => {
+  const popis = [{
+    id: 'hu-pecs', country: 'HU', countryName: 'HU', name: 'Pécsi Tudományegyetem',
+    units: [{ id: 'hu-pecs-sve', name: 'Cijela ustanova' }, { id: 'hu-pecs-btk', name: 'Bölcsészettudományi Kar' }],
+  }] as unknown as WorldInstitution[];
+  const read = (tekst: string) => detectWorldCover(popis, `Pécsi Tudományegyetem\nBölcsészettudományi Kar\n${tekst}`, () => null);
+
+  it.each([
+    ['Szakdolgozat\nEgy példa', 'final'],
+    ['Diplomamunka\nEgy példa', 'graduate'],
+    ['Doktori (PhD) értekezés\nEgy példa', 'doctoral'],
+    // Rijec iza sadrzaja nije na naslovnici, pa ne odlucuje o vrsti rada.
+    ['Egy példa\nTartalomjegyzék\nSzakdolgozat', null],
+  ])('%j', (tekst, workType) => {
+    expect(read(tekst)?.unitId).toBe('hu-pecs-btk');
+    expect(read(tekst)?.workType ?? null).toBe(workType);
   });
 });

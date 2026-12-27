@@ -1,0 +1,266 @@
+{
+ "zemlja": "PT",
+ "fakulteti": [
+  {
+   "id": "pt-iscte-iul",
+   "naziv": "ISCTE – Instituto Universitário de Lisboa",
+   "sveuciliste": "ISCTE – Instituto Universitário de Lisboa",
+   "web": "https://www.iscte-iul.pt/",
+   "ishod": "nema",
+   "provjereno": "2026-12-27",
+   "biljeska": "U engleskom prikazu Academic Information i Library nisu nađene upute za rad.",
+   "pregledano": [
+    "https://www.iscte-iul.pt/study-8020/academic-information",
+    "https://www.iscte-iul.pt/estudar/biblioteca"
+   ],
+   "upute": []
+  },
+  {
+   "id": "pt-ualg",
+   "naziv": "Universidade do Algarve",
+   "sveuciliste": "Universidade do Algarve",
+   "web": "https://www.ualg.pt/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Dodatak I pravilnika integriranih studija propisuje korice, hrbat i naslovnicu te navodi A4 i Times New Roman ili ekvivalent od 12 pt.",
+   "upute": [
+    {
+     "url": "https://www.ualg.pt/sites/ualg.pt/files/seccoes/sacad/regulamento-mestrados-integrados.pdf",
+     "sha": "54267d2a98588bee78193f16",
+     "vrsta": "diplomski",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.ualg.pt/regulamentos"
+    }
+   ]
+  },
+  {
+   "id": "pt-ulisboa",
+   "naziv": "Universidade de Lisboa",
+   "sveuciliste": "Universidade de Lisboa",
+   "web": "https://www.ulisboa.pt/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Samo za međunarodno dvojno mentorstvo. Pravilnik određuje sadržaj korica i najmanje 1200 riječi portugalskog sažetka kad je disertacija na drugom jeziku.",
+   "upute": [
+    {
+     "url": "https://www.ulisboa.pt/sites/default/files/documents/page/2023/regulamento-elaboracao-tese-doutoramento-regime-cotutela-internacional-ulisboa.pdf",
+     "sha": "5e2b38597de91ab7f9ab5329",
+     "vrsta": "doktorski",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.ulisboa.pt/info/tese-de-doutoramento-em-regime-de-cotutela-internacional"
+    }
+   ]
+  },
+  {
+   "id": "pt-uma",
+   "naziv": "Universidade da Madeira",
+   "sveuciliste": "Universidade da Madeira",
+   "web": "https://www.uma.pt/",
+   "ishod": "nema",
+   "provjereno": "2026-12-27",
+   "biljeska": "Na stranicama pravilnika i u obavijesti 85/UAA/26 o roku predaje nije pronađen vodič za izradu rada.",
+   "pregledano": [
+    "https://www.uma.pt/regulamentos/",
+    "https://www.uma.pt/sobre/servicos-administrativos/unidade-de-assuntos-academicos-uaa/avisos/285984"
+   ],
+   "upute": []
+  },
+  {
+   "id": "pt-uc",
+   "naziv": "Universidade de Coimbra",
+   "sveuciliste": "Universidade de Coimbra",
+   "web": "https://www.uc.pt/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Akademski pravilnik, članci 41. i 54. o završnom radu te 66. i 67. o upisu i registraciji disertacije.",
+   "upute": [
+    {
+     "url": "https://www.uc.pt/site/assets/files/1865898/regul__945_2025_e_despacho_10347_2026_rauc_com_indice_pt_vf.pdf",
+     "sha": "78c8116191df620a3938e698",
+     "vrsta": "vise",
+     "oblikovanje": false,
+     "nacin": "web",
+     "nadjenoNa": "https://www.uc.pt/sga-academicos/reg-prazos/regulamentos/"
+    }
+   ]
+  },
+  {
+   "id": "pt-uminho",
+   "naziv": "Universidade do Minho",
+   "sveuciliste": "Universidade do Minho",
+   "web": "https://www.uminho.pt/",
+   "ishod": "nema",
+   "provjereno": "2026-12-27",
+   "biljeska": "U pregledima knjižnica i doktorskih studija upute nisu nađene. Dohvat portala SDUM zaustavljen je zbog HTTP 503 za robots.txt.",
+   "pregledano": [
+    "https://www.uminho.pt/PT/ensino/apoioaosestudantes/Bibliotecas/",
+    "https://www.uminho.pt/PT/ensino/oferta-educativa/Cursos-Conferentes-a-Grau/Paginas/Doutoramentos.aspx"
+   ],
+   "upute": []
+  },
+  {
+   "id": "pt-uab",
+   "naziv": "Universidade Aberta",
+   "sveuciliste": "Universidade Aberta",
+   "web": "https://portal.uab.pt/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Normas para Apresentação de Dissertações e Teses propisuju bijele korice A4 te margine, poravnanje i razmake.",
+   "upute": [
+    {
+     "url": "https://portal.uab.pt/dsd/wp-content/uploads/sites/19/2022/02/Normas-Teses-Dissertacoes_2022.pdf",
+     "sha": "f1796636dc3c8f2af5f37dab",
+     "vrsta": "vise",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://portal.uab.pt/mestrados-e-doutoramentos/"
+    }
+   ]
+  },
+  {
+   "id": "pt-utad",
+   "naziv": "Universidade de Trás-os-Montes e Alto Douro",
+   "sveuciliste": "Universidade de Trás-os-Montes e Alto Douro",
+   "web": "https://www.utad.pt/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Pravilnik 954/2021 o dvojnom mentorstvu određuje podatke na koricama i najmanje 1200 riječi portugalskog sažetka kad je rad na drugom jeziku. Pravilnik za magisterij upućuje na zasebnu odluku o formatu.",
+   "upute": [
+    {
+     "url": "https://www.utad.pt/sa/wp-content/uploads/sites/23/2022/04/Regulamento-n.o-9542021-grau-de-doutor-em-regime-de-cotutela.pdf",
+     "sha": "08fecaad51a5ecd8fe3832bb",
+     "vrsta": "doktorski",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.utad.pt/sa/inicio/normas-regulamentares/"
+    },
+    {
+     "url": "https://www.utad.pt/sa/wp-content/uploads/sites/23/normas/Reg_658_2016_Grau_de_Mestre.pdf",
+     "sha": "499be36e00892706d404e6d0",
+     "vrsta": "diplomski",
+     "oblikovanje": false,
+     "nacin": "web",
+     "nadjenoNa": "https://www.utad.pt/sa/inicio/normas-regulamentares/"
+    }
+   ]
+  },
+  {
+   "id": "pt-uac",
+   "naziv": "Universidade dos Açores",
+   "sveuciliste": "Universidade dos Açores",
+   "web": "https://www.uac.pt/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Opći pravilnik za magisterije upućuje na grafički priručnik. On propisuje sadržaj poleđine korica i okomit naslov na hrptu, skraćen ako prelazi 70 znakova. Digitalnom radu hrbat nije potreban.",
+   "upute": [
+    {
+     "url": "https://novoportal.uac.pt/sites/default/files/regulamentogeraldosmestrados.pdf",
+     "sha": "10847d4884ef674e22caa6b2",
+     "vrsta": "diplomski",
+     "oblikovanje": false,
+     "nacin": "web",
+     "nadjenoNa": "https://uac.pt/regulamentos"
+    },
+    {
+     "url": "https://uac.pt/sites/default/files/manual_normas_graficas_uac.pdf",
+     "sha": "2f031b2798e42276e8d48cf1",
+     "vrsta": "vise",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://uac.pt/legislacao-e-regulamentos"
+    }
+   ]
+  },
+  {
+   "id": "pt-up",
+   "naziv": "Universidade do Porto",
+   "sveuciliste": "Universidade do Porto",
+   "web": "https://www.up.pt/",
+   "ishod": "nedostupno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Početna stranica preusmjerava na /portal/en/ koji vraća HTTP 403. Provjera je tu zaustavljena.",
+   "upute": []
+  },
+  {
+   "id": "pt-ium",
+   "naziv": "Instituto Universitário Militar",
+   "sveuciliste": "Instituto Universitário Militar",
+   "web": "https://www.ium.pt/",
+   "ishod": "nema",
+   "provjereno": "2026-12-27",
+   "biljeska": "U odjeljcima Alunos i Documentos Estratégicos nije nađen vodič za pisanje rada.",
+   "pregledano": [
+    "https://www.ium.pt/container/3",
+    "https://www.ium.pt/container/26"
+   ],
+   "upute": []
+  },
+  {
+   "id": "pt-uevora",
+   "naziv": "Universidade de Évora",
+   "sveuciliste": "Universidade de Évora",
+   "web": "https://www.uevora.pt/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Stranice za diplomske i doktorske radove propisuju korice i naslovnicu iz SIIUE te portugalski i engleski sažetak do 150 odnosno 300 riječi po jeziku.",
+   "upute": [
+    {
+     "url": "https://www.uevora.pt/estudar/estudantes-ue/servicos-e-procedimentos-academicos/dissertacoes-trabprojeto-estagios",
+     "sha": "c7200cdcd007cf073b9695e4",
+     "vrsta": "diplomski",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.uevora.pt/estudar/estudantes-ue/servicos-e-procedimentos-academicos"
+    },
+    {
+     "url": "https://www.uevora.pt/estudar/estudantes-ue/servicos-e-procedimentos-academicos/Tese-de-Doutoramento",
+     "sha": "5b01b9133dd23193df17a80e",
+     "vrsta": "doktorski",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.uevora.pt/estudar/estudantes-ue/servicos-e-procedimentos-academicos"
+    }
+   ]
+  },
+  {
+   "id": "pt-unl",
+   "naziv": "Universidade Nova de Lisboa",
+   "sveuciliste": "Universidade Nova de Lisboa",
+   "web": "https://www.unl.pt/",
+   "ishod": "nedostupno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Dohvat početne stranice zaustavljen je jer robots.txt vraća HTTP 503.",
+   "upute": []
+  },
+  {
+   "id": "pt-ua",
+   "naziv": "Universidade de Aveiro",
+   "sveuciliste": "Universidade de Aveiro",
+   "web": "https://www.ua.pt/",
+   "ishod": "nedostupno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Početna stranica i sitemap.xml u statičkom prikazu ne daju čitljive poveznice do uputa.",
+   "pregledano": [
+    "https://www.ua.pt/sitemap.xml"
+   ],
+   "upute": []
+  },
+  {
+   "id": "pt-ubi",
+   "naziv": "Universidade da Beira Interior",
+   "sveuciliste": "Universidade da Beira Interior",
+   "web": "https://www.ubi.pt/",
+   "ishod": "nema",
+   "provjereno": "2026-12-27",
+   "biljeska": "U pregledanim odjeljcima akademskih službi i knjižnice nisu nađene upute za izradu rada.",
+   "pregledano": [
+    "https://www.ubi.pt/Entidade/SA-DPG",
+    "https://www.ubi.pt/Sites/academicos/pt/Pagina/informacao",
+    "https://www.ubi.pt/Entidade/Biblioteca"
+   ],
+   "upute": []
+  }
+ ]
+}
