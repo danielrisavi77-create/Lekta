@@ -108,6 +108,18 @@ describe('više ručnih oznaka u istom odlomku', () => {
     expect(legalFootnoteRepairFixer(result.parts, params)).toMatchObject({ applied: false, reason: 'already-ok', parts: result.parts });
   });
 
+  it('bez ciljne fusnote ne upisuje ni jednu referencu i ne mijenja tekst drugih fusnota', () => {
+    const missing = { ...input, footnotesXml: input.footnotesXml.replace('w:id="12"', 'w:id="120"') };
+    const operation = {
+      id: 'op-1', footnoteId: 1, kind: 'fix-ibid' as const, confirmed: true as const, reason: 'profil',
+      anchorFingerprint: legalFootnoteAnchorFingerprint(1, 'ibid., str. 5.'), start: 0, end: 5, replacementText: 'Ibid.',
+    };
+    for (const operations of [[], [operation]]) {
+      const result = legalFootnoteRepairFixer(missing, { ...params, operations });
+      expect(result).toMatchObject({ applied: false, reason: 'no-target', parts: missing });
+    }
+  });
+
   it('zastarjelo sidro poništava i ostale izmjene odlomka', () => {
     const stale = [{ ...markers[0], anchorFingerprint: 'staro' }, markers[1]];
     expect(legalFootnoteRepairFixer(input, { ...params, markers: stale })).toMatchObject({ applied: false, reason: 'invalid-params', parts: input });
