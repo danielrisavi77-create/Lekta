@@ -1,0 +1,511 @@
+[
+  {
+    "raw": "Horvat, I.: Primjer naslova o ustroju grada, Naklada Primjer, Zagreb, 2015.",
+    "type": "knjiga",
+    "fields": {
+      "year": "2015",
+      "authors": "Horvat, I.: Primjer naslova o ustroju grada, Naklada Primjer, Zagreb, 2015"
+    },
+    "lowConfidence": true
+  },
+  {
+    "raw": "Horvat, I.; Kovač, A.: Primjer naslova, Naklada Primjer, Zagreb, 2015.",
+    "type": "knjiga",
+    "fields": {
+      "year": "2015",
+      "authors": "Horvat, I.; Kovač, A.: Primjer naslova, Naklada Primjer, Zagreb, 2015"
+    },
+    "lowConfidence": true
+  },
+  {
+    "raw": "Horvat, I., Kovač, A.: Primjer naslova, Zagreb, 2015.",
+    "type": "knjiga",
+    "fields": {
+      "year": "2015",
+      "authors": "Horvat, I., Kovač, A.: Primjer naslova, Zagreb, 2015"
+    },
+    "lowConfidence": true
+  },
+  {
+    "raw": "Horvat I.: Primjer naslova, Naklada Primjer, Zagreb, 2015.",
+    "type": "knjiga",
+    "fields": {
+      "year": "2015",
+      "authors": "Horvat I.: Primjer naslova, Naklada Primjer, Zagreb, 2015"
+    },
+    "lowConfidence": true
+  },
+  {
+    "raw": "Horvat I., Kovač A.: Primjer naslova. Naklada Primjer, Zagreb, 2015.",
+    "type": "knjiga",
+    "fields": {
+      "year": "2015",
+      "authors": "Horvat I., Kovač A.: Primjer naslova",
+      "title": "Naklada Primjer, Zagreb, 2015"
+    },
+    "lowConfidence": false
+  },
+  {
+    "raw": "Horvat, Ivan: Primjer naslova, Zagreb, 2015.",
+    "type": "knjiga",
+    "fields": {
+      "year": "2015",
+      "authors": "Horvat, Ivan: Primjer naslova, Zagreb, 2015"
+    },
+    "lowConfidence": true
+  },
+  {
+    "raw": "Ivan Horvat: Primjer naslova, Zagreb, 2015.",
+    "type": "knjiga",
+    "fields": {
+      "year": "2015",
+      "authors": "Ivan Horvat: Primjer naslova, Zagreb, 2015"
+    },
+    "lowConfidence": true
+  },
+  {
+    "raw": "Horvat, I.: Primjer 1990. godine, Naklada Primjer, Zagreb, 2015.",
+    "type": "knjiga",
+    "fields": {
+      "year": "2015",
+      "authors": "Horvat, I.: Primjer 1990",
+      "title": "godine, Naklada Primjer, Zagreb, 2015"
+    },
+    "lowConfidence": false
+  },
+  {
+    "raw": "Horvat, I.: Primjer naslova: podnaslov, uvod u temu, Naklada Primjer, Zagreb, 2015.",
+    "type": "knjiga",
+    "fields": {
+      "year": "2015",
+      "authors": "Horvat, I.: Primjer naslova: podnaslov, uvod u temu, Naklada Primjer, Zagreb, 2015"
+    },
+    "lowConfidence": true
+  },
+  {
+    "raw": "Horvat, I. (ur.): Primjer zbornika, Naklada Primjer, Zagreb, 2015.",
+    "type": "knjiga",
+    "fields": {
+      "year": "2015",
+      "authors": "Horvat, I",
+      "title": "(ur.): Primjer zbornika, Naklada Primjer, Zagreb, 2015"
+    },
+    "lowConfidence": false
+  },
+  {
+    "raw": "Horvat, I.: „Primjer naslova\", Časopis Primjer, vol. 3, br. 2, 2015., str. 10-20.",
+    "type": "clanak",
+    "fields": {
+      "year": "2015",
+      "authors": "Horvat, I.: „Primjer naslova\", Časopis Primjer, vol. 3, br. 2",
+      "title": ", str",
+      "pages": "10-20"
+    },
+    "lowConfidence": false
+  },
+  {
+    "raw": "Horvat I.: Primjer naslova. Časopis Primjer. 2015;3(2):10-20.",
+    "type": "clanak",
+    "fields": {
+      "authors": "Horvat I.: Primjer naslova",
+      "year": "2015",
+      "volume": "3",
+      "issue": "2",
+      "pages": "10-20",
+      "title": "Časopis Primjer"
+    },
+    "lowConfidence": false
+  },
+  {
+    "raw": "Horvat, I.: Primjer naslova. Zagreb: Naklada Primjer, 2015.",
+    "type": "knjiga",
+    "fields": {
+      "year": "2015",
+      "authors": "Horvat, I.: Primjer naslova",
+      "title": "Zagreb: Naklada Primjer, 2015"
+    },
+    "lowConfidence": false
+  },
+  {
+    "raw": "Horvat, I.: Rat, Mir, Pravo, 2015.",
+    "type": "knjiga",
+    "fields": {
+      "year": "2015",
+      "authors": "Horvat, I.: Rat, Mir, Pravo, 2015"
+    },
+    "lowConfidence": true
+  },
+  {
+    "raw": "Državni zavod za primjere, Primjer naslova o ustroju grada, https://example.org/a (10.5.2020.)",
+    "type": "mrezni",
+    "fields": {
+      "url": "https://example.org/a",
+      "year": "2020",
+      "authors": "Državni zavod za primjere, Primjer naslova o ustroju grada, https://example.org/a (10.5.2020.)"
+    },
+    "lowConfidence": false
+  },
+  {
+    "raw": "Horvat I. Primjer naslova [Internet]. 2015 [pristupljeno 10.5.2020.]. Dostupno na: https://example.org/a",
+    "type": "mrezni",
+    "fields": {
+      "url": "https://example.org/a",
+      "year": "2015",
+      "authors": "Horvat I. Primjer naslova [Internet].",
+      "title": "[pristupljeno 10.5.2020.]",
+      "publisher": ":"
+    },
+    "lowConfidence": false
+  },
+  {
+    "raw": "Zavod za primjere: Primjer naslova (2019). Zavod za primjere [online]. Dostupno na: https://example.org/a [1.2.2020.]",
+    "type": "mrezni",
+    "fields": {
+      "url": "https://example.org/a",
+      "year": "2019",
+      "authors": "Zavod za primjere: Primjer naslova",
+      "title": "Zavod za primjere [online]"
+    },
+    "lowConfidence": false
+  },
+  {
+    "raw": "Primjer Portal: Primjer naslova (2019). Primjer Portal [online]. Dostupno na: https://example.org/a [1.2.2020.]",
+    "type": "mrezni",
+    "fields": {
+      "url": "https://example.org/a",
+      "year": "2019",
+      "authors": "Primjer Portal: Primjer naslova",
+      "title": "Primjer Portal [online]"
+    },
+    "lowConfidence": false
+  },
+  {
+    "raw": "Primjer Portal: Primjer naslova (2019). Dostupno na: https://example.org/a [1.2.2020.]",
+    "type": "mrezni",
+    "fields": {
+      "url": "https://example.org/a",
+      "year": "2019",
+      "authors": "Primjer Portal: Primjer naslova",
+      "title": "Dostupno na:"
+    },
+    "lowConfidence": false
+  },
+  {
+    "raw": "Primjer naslova o gradu, https://example.org/a (1.2.2020.)",
+    "type": "mrezni",
+    "fields": {
+      "url": "https://example.org/a",
+      "year": "2020",
+      "authors": "Primjer naslova o gradu, https://example.org/a (1.2",
+      "title": ")"
+    },
+    "lowConfidence": false
+  },
+  {
+    "raw": "Horvat, I., „Primjer naslova“, 12.3.2019. [online]. https://example.org/a",
+    "type": "mrezni",
+    "fields": {
+      "url": "https://example.org/a",
+      "year": "2019",
+      "authors": "Horvat, I., „Primjer naslova“, 12.3.",
+      "title": "[online]"
+    },
+    "lowConfidence": false
+  },
+  {
+    "raw": "Horvat, I., Primjer naslova, Primjer Portal, 12.3.2019., https://example.org/a (pristupljeno 1. veljače 2020.)",
+    "type": "mrezni",
+    "fields": {
+      "url": "https://example.org/a",
+      "year": "2019",
+      "authors": "Horvat, I., Primjer naslova, Primjer Portal, 12.3.",
+      "title": ""
+    },
+    "lowConfidence": false
+  },
+  {
+    "raw": "https://example.org/a",
+    "type": "mrezni",
+    "fields": {
+      "url": "https://example.org/a",
+      "authors": "https://example.org/a"
+    },
+    "lowConfidence": true
+  },
+  {
+    "raw": "https://example.org/2018/a (1.2.2020.)",
+    "type": "mrezni",
+    "fields": {
+      "url": "https://example.org/2018/a",
+      "year": "2018",
+      "authors": "https://example.org/",
+      "title": "/a (1.2.2020.)"
+    },
+    "lowConfidence": false
+  },
+  {
+    "raw": "Primjer naslova stranice, https://example.org/a, pristupljeno 10. svibnja 2020.",
+    "type": "mrezni",
+    "fields": {
+      "url": "https://example.org/a",
+      "year": "2020",
+      "authors": "Primjer naslova stranice, https://example.org/a, pristupljeno 10. svibnja"
+    },
+    "lowConfidence": false
+  },
+  {
+    "raw": "Primjer naslova stranice. Dostupno na: https://example.org/a (Pristupljeno: 10.05.2020.)",
+    "type": "mrezni",
+    "fields": {
+      "url": "https://example.org/a",
+      "year": "2020",
+      "authors": "Primjer naslova stranice",
+      "title": "Dostupno na:"
+    },
+    "lowConfidence": false
+  },
+  {
+    "raw": "Primjer Portal, Primjer naslova, https://example.org/a, 10.5.2020.",
+    "type": "mrezni",
+    "fields": {
+      "url": "https://example.org/a",
+      "year": "2020",
+      "authors": "Primjer Portal, Primjer naslova, https://example.org/a, 10.5"
+    },
+    "lowConfidence": false
+  },
+  {
+    "raw": "Zavod za primjere (b.d.). Primjer naslova. https://example.org/a (10.5.2020.)",
+    "type": "mrezni",
+    "fields": {
+      "url": "https://example.org/a",
+      "year": "2020",
+      "authors": "Zavod za primjere (b.d.). Primjer naslova. https://example.org/a (10.5",
+      "title": ")"
+    },
+    "lowConfidence": false
+  },
+  {
+    "raw": "Zavod za primjere. Primjer naslova. Retrieved May 10, 2020, from https://example.org/a",
+    "type": "mrezni",
+    "fields": {
+      "url": "https://example.org/a",
+      "year": "2020",
+      "authors": "Zavod za primjere. Primjer naslova. Retrieved May 10",
+      "title": "from"
+    },
+    "lowConfidence": false
+  },
+  {
+    "raw": "Preuzeto s https://example.org/a dana 5. 11. 2020.",
+    "type": "mrezni",
+    "fields": {
+      "url": "https://example.org/a",
+      "year": "2020",
+      "authors": "Preuzeto s https://example.org/a dana 5. 11"
+    },
+    "lowConfidence": false
+  },
+  {
+    "raw": "Zavod za primjere, https://example.org/a (10.5.2020.)",
+    "type": "mrezni",
+    "fields": {
+      "url": "https://example.org/a",
+      "year": "2020",
+      "authors": "Zavod za primjere, https://example.org/a (10.5",
+      "title": ")"
+    },
+    "lowConfidence": false
+  },
+  {
+    "raw": "Horvat, I. (2019). Primjer naslova: podnaslov rada. Zagreb: Naklada Primjer.",
+    "type": "knjiga",
+    "fields": {
+      "year": "2019",
+      "authors": "Horvat, I.",
+      "title": "Primjer naslova: podnaslov rada",
+      "place": "Zagreb",
+      "publisher": "Naklada Primjer"
+    },
+    "lowConfidence": false
+  },
+  {
+    "raw": "Horvat, I. (2019). Primjer naslova. https://example.org/a",
+    "type": "mrezni",
+    "fields": {
+      "url": "https://example.org/a",
+      "year": "2019",
+      "authors": "Horvat, I.",
+      "title": "Primjer naslova"
+    },
+    "lowConfidence": false
+  },
+  {
+    "raw": "Horvat, I. (2019). Primjer naslova. https://example.org/a (10.5.2020.)",
+    "type": "mrezni",
+    "fields": {
+      "url": "https://example.org/a",
+      "year": "2019",
+      "authors": "Horvat, I.",
+      "title": "Primjer naslova"
+    },
+    "lowConfidence": false
+  },
+  {
+    "raw": "Državni zavod za primjere (2021). Primjer popisa. https://example.org/popis",
+    "type": "mrezni",
+    "fields": {
+      "url": "https://example.org/popis",
+      "year": "2021",
+      "authors": "Državni zavod za primjere",
+      "title": "Primjer popisa"
+    },
+    "lowConfidence": false
+  },
+  {
+    "raw": "Hrvatska akademija primjera i umjetnosti (2015). Primjer rječnika. Zagreb: Naklada Primjer.",
+    "type": "knjiga",
+    "fields": {
+      "year": "2015",
+      "authors": "Hrvatska akademija primjera i umjetnosti",
+      "title": "Primjer rječnika",
+      "place": "Zagreb",
+      "publisher": "Naklada Primjer"
+    },
+    "lowConfidence": false
+  },
+  {
+    "raw": "Horvat A, Kovač I. Primjer naslova. Lijec Prim. 2019;141(3):45-52.",
+    "type": "clanak",
+    "fields": {
+      "authors": "Horvat, A.; Kovač, I.",
+      "year": "2019",
+      "volume": "141",
+      "issue": "3",
+      "pages": "45-52",
+      "title": "Primjer naslova",
+      "container": "Lijec Prim"
+    },
+    "lowConfidence": false
+  },
+  {
+    "raw": "Horvat I. Primjer naslova. Zagreb: Naklada; 2015.",
+    "type": "knjiga",
+    "fields": {
+      "authors": "Horvat, I.",
+      "year": "2015",
+      "title": "Primjer naslova",
+      "place": "Zagreb",
+      "publisher": "Naklada"
+    },
+    "lowConfidence": false
+  },
+  {
+    "raw": "A. Horvat and I. Kovač, \"Primjer naslova,\" IEEE Trans. Test, vol. 5, no. 2, pp. 10-20, 2019.",
+    "type": "clanak",
+    "fields": {
+      "title": "Primjer naslova",
+      "authors": "Horvat, A.; Kovač, I.",
+      "year": "2019",
+      "volume": "5",
+      "issue": "2",
+      "pages": "10-20",
+      "container": "IEEE Trans. Test"
+    },
+    "lowConfidence": false
+  },
+  {
+    "raw": "Horvat, Ana. \"Primjer naslova.\" Časopis Primjer 12, no. 3 (2019): 45-67.",
+    "type": "clanak",
+    "fields": {
+      "year": "2019",
+      "title": "Primjer naslova",
+      "authors": "Horvat, Ana",
+      "container": "Časopis Primjer",
+      "volume": "12",
+      "issue": "3",
+      "pages": "45-67"
+    },
+    "lowConfidence": false
+  },
+  {
+    "raw": "Horvat, Ana. Primjer naslova: podnaslov. Zagreb: Naklada Primjer, 2015.",
+    "type": "knjiga",
+    "fields": {
+      "year": "2015",
+      "authors": "Horvat, Ana",
+      "title": "Primjer naslova: podnaslov",
+      "place": "Zagreb",
+      "publisher": "Naklada Primjer"
+    },
+    "lowConfidence": false
+  },
+  {
+    "raw": "Ana Horvat, Primjer naslova (Zagreb: Naklada Primjer, 2015), 33.",
+    "type": "knjiga",
+    "fields": {
+      "authors": "Horvat, Ana",
+      "title": "Primjer naslova",
+      "place": "Zagreb",
+      "publisher": "Naklada Primjer",
+      "year": "2015",
+      "pages": "33"
+    },
+    "lowConfidence": false
+  },
+  {
+    "raw": "Zakon o primjeru, Narodne novine, 10/15, 20/18, https://example.org/zakon (10.5.2020.)",
+    "type": "propis",
+    "fields": {
+      "url": "https://example.org/zakon",
+      "year": "2020",
+      "title": "Zakon o primjeru",
+      "container": "Narodne novine",
+      "issue": "10/15"
+    },
+    "lowConfidence": false
+  },
+  {
+    "raw": "Zakon o primjeru. Narodne novine, 93/14.",
+    "type": "propis",
+    "fields": {
+      "title": "Zakon o primjeru",
+      "container": "Narodne novine",
+      "issue": "93/14"
+    },
+    "lowConfidence": false
+  },
+  {
+    "raw": "Primjer naslova: podnaslov, Zagreb, 2015.",
+    "type": "knjiga",
+    "fields": {
+      "year": "2015",
+      "authors": "Primjer naslova: podnaslov, Zagreb, 2015"
+    },
+    "lowConfidence": true
+  },
+  {
+    "raw": "Zagreb: primjer grada, Naklada Primjer, 2015.",
+    "type": "knjiga",
+    "fields": {
+      "year": "2015",
+      "authors": "Zagreb: primjer grada, Naklada Primjer, 2015"
+    },
+    "lowConfidence": true
+  },
+  {
+    "raw": "Horvat, I. (2019). Primjer naslova. Časopis Primjer, 28(3), 45-67. https://doi.org/10.1234/abc",
+    "type": "clanak",
+    "fields": {
+      "doi": "10.1234/abc",
+      "year": "2019",
+      "authors": "Horvat, I.",
+      "title": "Primjer naslova",
+      "container": "Časopis Primjer",
+      "volume": "28",
+      "issue": "3",
+      "pages": "45-67"
+    },
+    "lowConfidence": false
+  }
+]
