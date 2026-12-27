@@ -123,8 +123,12 @@ pub fn vijest(url: &Url) -> bool {
 pub fn odjeljak(url: &Url) -> String {
     // Stariji sustavi drze cijeli web na jednoj putanji: ondje je dio weba u upitu (`/?studenti&pravilnici`).
     if let Some(q) = url.query().filter(|_| url.path() == "/" || url.path().contains(".php") || url.path().contains(".asp")) { return format!("{}{}?{}", url.host_str().unwrap_or(""), url.path(), q.rsplit_once('&').map_or("", |x| x.0)) }
-    let put = url.path().trim_end_matches('/');
-    format!("{}{}", url.host_str().unwrap_or(""), put.rsplit_once('/').map_or("", |x| x.0))
+    let put = url.path().trim_end_matches('/').rsplit_once('/').map_or("", |x| x.0);
+    // Niz brojeva (`/predmet/9/1/1/2004/`) isti je popis kolegija, a ne novi dio weba za svaki smjer i godinu.
+    let broj = |d: Option<&&str>| d.is_some_and(|d| !d.is_empty() && d.bytes().all(|b| b.is_ascii_digit()));
+    let dijelovi: Vec<&str> = put.split('/').collect();
+    let niz = (1..dijelovi.len()).find(|&i| broj(dijelovi.get(i)) && broj(dijelovi.get(i + 1)));
+    format!("{}{}", url.host_str().unwrap_or(""), niz.map_or(put.to_string(), |i| dijelovi[..=i - 1].join("/")))
 }
 
 #[cfg(test)]
@@ -143,6 +147,8 @@ mod tests {
         let s = |u: &str, j| sporedna(&Url::parse(u).unwrap(), j);
         assert!(s("https://a.hr/en/library", "hr") && !s("https://a.hr/en/library", "en") && s("https://a.hr/mk/akti", "hr") && !s("https://a.hr/hr/akti", "hr") && !s("https://a.ba/hr/akti", "bs") && s("https://a.ba/en/akti", "bs") && s("https://a.hr/x?page=2", "hr") && !s("https://a.hr/entomologija?page=o-nama", "hr"));
         assert!(preskoci_datoteku(&Url::parse("https://digit.a.hr/mod/book/view.php?id=2").unwrap()) && !preskoci_datoteku(&Url::parse("https://a.hr/studij/view.php").unwrap()));
+        let o = |u: &str| odjeljak(&Url::parse(u).unwrap());
+        assert!(o("https://a.me/predmet/9/1/1/2004/21-zavrsni-rad") == "a.me/predmet" && o("https://a.me/predmet/5/2/1/2012/7-rad") == "a.me/predmet" && o("https://a.me/objava/blog/3/objava/20-x") == "a.me/objava/blog/3/objava");
         assert_ne!(odjeljak(&Url::parse("https://a.hr/?studenti&x").unwrap()), odjeljak(&Url::parse("https://a.hr/?znanost&x").unwrap()));
         assert!(preseljena("foi.unizg.hr", "dokumenti.foi.hr") && !preseljena("foi.unizg.hr", "www.unizg.hr") && !preseljena("foi.unizg.hr", "foi.com") && !preseljena("foi.unizg.hr", "login.foi.hr") && !preseljena("fer.unizg.hr", "dokumenti.foi.hr"));
         for ip in ["10.1.1.1", "169.254.169.254", "::ffff:127.0.0.1", "fd00::1", "100.64.0.1"] { assert!(privatna(ip.parse().unwrap()), "{ip}") }

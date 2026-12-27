@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { izdvoji, nejasni, prijedlozi } from '../scripts/svijet-crawler/nejasno.mjs';
+import { imenujeOsobu, izdvoji, jeProvjera, nejasni, odlomci, prijedlozi } from '../scripts/svijet-crawler/nejasno.mjs';
 
 const RAD = 'Završni rad piše se fontom Times New Roman veličine 12 uz prored 1,5.';
 
@@ -16,6 +16,19 @@ describe('nejasni nalazi za pregled', () => {
     const van = izdvoji(`Upute za pisanje.\nStudentica Ana Izmišljena, font Arial 12.\n${RAD}`, 'fakultet.hr').join(' ');
     expect(van).not.toContain('Izmišljena');
     expect(van).toContain('Times New Roman');
+  });
+
+  it('slovenski "ali" i glagol "ima" nisu osobe, ime i prezime jest', () => {
+    const cisto = 'Delo ima obseg najmanj 30 strani ali 60.000 znakov, pisava je Arial.';
+    expect(odlomci(cisto, 'fakulteta.si')).toEqual([cisto]);
+    for (const t of ['Mentorica je Ana Izmišljena.', 'ANA IZMIŠLJENA, 2020', 'doc. dr. Xyz Qwert', 'Piši na referada@fakultet.hr']) expect(imenujeOsobu(t), t).toBe(true);
+  });
+
+  it('dugi dokument ostaje u granici, a provjera posjetitelja nije dokument', () => {
+    const dug = Array.from({ length: 900 }, (_, i) => `Pravilo ${i}: obseg dela je ${i} strani. Članek o postopku in roku prijave.`).join('\n');
+    expect(izdvoji(dug, 'fakulteta.si').join('').length).toBeLessThanOrEqual(8000);
+    expect(jeProvjera('Please wait while your request is being verified...')).toBe(true);
+    expect(jeProvjera(RAD)).toBe(false);
   });
 
   it('isti sadrzaj pregledava se jednom, jasni nalazi nikad', () => {
