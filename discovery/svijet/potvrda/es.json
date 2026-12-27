@@ -7562,6 +7562,94 @@
    "dokumenti": [
     "https://assets.usc.gal/sites/default/files/paragraphs/moreinfo/2020-09/caracteristicas-de-tfm-criterios-de-avaliacion.pdf"
    ]
+  },
+  {
+   "id": "es-universidad-de-vigo-teleco",
+   "unos": "es-universidad-de-vigo-teleco-3",
+   "ustanova": "Universidad de Vigo",
+   "jedinica": "Escola de Enxeñaría de Telecomunicación",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Escola de Enxeñaría de Telecomunicación, Grao en Enxeñaría de Tecnoloxías de Telecomunicación"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Baskerville"
+     ],
+     "citat": "Recoméndase utilizar os tipos Times New Roman ou Baskerville",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 10,
+     "citat": "cun tamaño non inferior a 10 puntos",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "de texto terán interlineado sinxelo, con renglón libre"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "marxes dereita, esquerda, superior e inferior non serán inferiores a 25mm",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://teleco.uvigo.es/documentos/normativa/gett-2/gett_realizacion_do_tfg/"
+   ]
+  },
+  {
+   "id": "es-universidad-de-vigo-teleco",
+   "unos": "es-universidad-de-vigo-teleco-4",
+   "ustanova": "Universidad de Vigo",
+   "jedinica": "Escola de Enxeñaría de Telecomunicación",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Escola de Enxeñaría de Telecomunicación, Mestrado en Enxeñaría de Telecomunicación"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Baskerville"
+     ],
+     "citat": "Recoméndase utilizar os tipos Times New Roman ou Baskerville",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "cun tamaño non inferior a 12 puntos",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "de texto terán entreliñado sinxelo, con renglón libre"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "marxes dereita, esquerda, superior e inferior non serán inferiores a 25 mm",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://teleco.uvigo.es/en/documentos/organizacion-academica-en/estudosmet-tfmnormativa/"
+   ]
   }
  ]
 }

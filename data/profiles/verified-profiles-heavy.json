@@ -119702,6 +119702,66 @@
     "ruleAuthority": "official-sources-only",
     "fieldValidation": null
   },
+  "de-ruprecht-karls-universitat-heidelberg-theologie-seminarski": {
+    "id": "de-ruprecht-karls-universitat-heidelberg-theologie-seminarski",
+    "unitId": "de-ruprecht-karls-universitat-heidelberg-theologie",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial",
+    "profileLabel": "Liberal Arts Faculty of Theology (DE), Ruprecht-Karls-Universität Heidelberg · seminarski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": false,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "size": [
+        11,
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Veličina slova: 11 ili 12 pt (preporuka)",
+      "Prored: 1,5 (preporuka)",
+      "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za seminarski rad. Izvor navodi samo preporuke, pa se ništa ne boduje. Samo preporuka izvora, bez bodova: veličina slova, prored, margine. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [],
+    "advisoryScope": [
+      "veličina slova (izvor navodi kao preporuku)",
+      "prored (izvor navodi kao preporuku)",
+      "margine (izvor navodi kao preporuku)",
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Liberal Arts Faculty of Theology (DE), Ruprecht-Karls-Universität Heidelberg: Službene upute",
+        "url": "https://backend.theologie.uni-heidelberg.de/de/dokumente/schluesselkompetenzen/download"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
   "de-eberhard-karls-universitat-tubingen-medizin-doktorski": {
     "id": "de-eberhard-karls-universitat-tubingen-medizin-doktorski",
     "unitId": "de-eberhard-karls-universitat-tubingen-medizin",
@@ -134313,6 +134373,136 @@
       {
         "title": "Dipartimento di Scienze sociali, politiche e cognitive, Università degli Studi di Siena: Guida alla stesura della tesi 2023",
         "url": "https://www.dispoc.unisi.it/sites/st10/files/allegatiparagrafo/24-03-2023/guida-alla-stesura-della-tesi-2023.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  "it-conservatorio-di-musica-umberto-giordano-sve-zavrsni": {
+    "id": "it-conservatorio-di-musica-umberto-giordano-sve-zavrsni",
+    "unitId": "it-conservatorio-di-musica-umberto-giordano-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Conservatorio di Musica Umberto Giordano · završni rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 3,
+        "right": 3,
+        "bottom": 3,
+        "left": 3.5
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman (preporuka)",
+      "Veličina slova: 12 pt (preporuka)",
+      "Prored: 1,5 (preporuka)",
+      "Margine: gore 3, dolje 3, lijevo 3,5, desno 3 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za završni rad. Boduje se: margine. Samo preporuka izvora, bez bodova: font, veličina slova, prored. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "margine"
+    ],
+    "advisoryScope": [
+      "font (izvor navodi kao preporuku)",
+      "veličina slova (izvor navodi kao preporuku)",
+      "prored (izvor navodi kao preporuku)",
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Conservatorio di Musica Umberto Giordano: Norme redazionali tesi e frontrespizio",
+        "url": "https://www.conservatoriofoggia.it/wp-content/uploads/2019/04/Norme-redazionali-tesi-e-frontrespizio.pdf"
+      }
+    ],
+    "ruleAuthority": "official-sources-only",
+    "fieldValidation": null
+  },
+  "it-conservatorio-di-musica-umberto-giordano-sve-diplomski": {
+    "id": "it-conservatorio-di-musica-umberto-giordano-sve-diplomski",
+    "unitId": "it-conservatorio-di-musica-umberto-giordano-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Conservatorio di Musica Umberto Giordano · magistarski rad",
+    "verifiedAt": "2026-12-27",
+    "rules": {
+      "checkFont": true,
+      "checkSize": true,
+      "checkSpacing": true,
+      "checkMargins": true,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 3,
+        "right": 3,
+        "bottom": 3,
+        "left": 3.5
+      },
+      "requireToc": false,
+      "requirePageNumbers": false,
+      "requiredSections": [],
+      "requireElementSources": false,
+      "requireListsWhenElements": false,
+      "scoreStructure": false,
+      "scoreElements": false,
+      "checkSectionShares": false,
+      "checkTitlePage": false
+    },
+    "facts": [
+      "Font: Times New Roman (preporuka)",
+      "Veličina slova: 12 pt (preporuka)",
+      "Prored: 1,5 (preporuka)",
+      "Margine: gore 3, dolje 3, lijevo 3,5, desno 3 cm"
+    ],
+    "note": "Lekta Pravilnik: pravila vrijede za magistarski rad. Boduje se: margine. Samo preporuka izvora, bez bodova: font, veličina slova, prored. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "normativeScope": [
+      "margine"
+    ],
+    "advisoryScope": [
+      "font (izvor navodi kao preporuku)",
+      "veličina slova (izvor navodi kao preporuku)",
+      "prored (izvor navodi kao preporuku)",
+      "citiranje, struktura i opseg ovise o uputi fakulteta i mentora"
+    ],
+    "sources": [
+      {
+        "title": "Conservatorio di Musica Umberto Giordano: Norme redazionali tesi e frontrespizio",
+        "url": "https://www.conservatoriofoggia.it/wp-content/uploads/2019/04/Norme-redazionali-tesi-e-frontrespizio.pdf"
       }
     ],
     "ruleAuthority": "official-sources-only",

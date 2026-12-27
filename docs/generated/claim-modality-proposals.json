@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "rules": 10325,
-  "units": 6671,
+  "rules": 10376,
+  "units": 6721,
   "proposals": [
     {
       "sourceId": "adu-montaza-diplomski",
@@ -6312,6 +6312,131 @@
       "reasons": []
     },
     {
+      "sourceId": "at-die-masterarbeit",
+      "checkId": "font",
+      "sourcePage": "odlomak 122",
+      "value": [
+        "Times New Roman"
+      ],
+      "quote": "Schriftart: Times New Roman",
+      "ruleCount": 1,
+      "profileIds": [
+        "at-universitat-innsbruck-sve-institut-fur-sprachwissenschaft-master-sprachwissenschaft"
+      ],
+      "ruleIds": [
+        "at-universitat-innsbruck-sve-institut-fur-sprachwissenschaft-master-sprachwissenschaft--font"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "at-die-masterarbeit",
+      "checkId": "font-size",
+      "sourcePage": "odlomak 123",
+      "value": [
+        12
+      ],
+      "quote": "Schriftgröße:12 pt",
+      "ruleCount": 1,
+      "profileIds": [
+        "at-universitat-innsbruck-sve-institut-fur-sprachwissenschaft-master-sprachwissenschaft"
+      ],
+      "ruleIds": [
+        "at-universitat-innsbruck-sve-institut-fur-sprachwissenschaft-master-sprachwissenschaft--font-size"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "at-die-masterarbeit",
+      "checkId": "line-spacing",
+      "sourcePage": "odlomak 121",
+      "value": 1.5,
+      "quote": "Zeilenabstand: 1,5",
+      "ruleCount": 1,
+      "profileIds": [
+        "at-universitat-innsbruck-sve-institut-fur-sprachwissenschaft-master-sprachwissenschaft"
+      ],
+      "ruleIds": [
+        "at-universitat-innsbruck-sve-institut-fur-sprachwissenschaft-master-sprachwissenschaft--line-spacing"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "at-die-masterarbeit",
+      "checkId": "margins",
+      "sourcePage": "odlomak 124",
+      "value": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2,
+        "left": 2.5
+      },
+      "quote": "2,5 cm oben, 2 cm unten, 2,5 cm links und rechts",
+      "ruleCount": 1,
+      "profileIds": [
+        "at-universitat-innsbruck-sve-institut-fur-sprachwissenschaft-master-sprachwissenschaft"
+      ],
+      "ruleIds": [
+        "at-universitat-innsbruck-sve-institut-fur-sprachwissenschaft-master-sprachwissenschaft--margins"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
       "sourceId": "at-final-thesis-submission-checklist-08-2025",
       "checkId": "font",
       "sourcePage": "str. 4",
@@ -9210,6 +9335,131 @@
       "reasons": []
     },
     {
+      "sourceId": "at-studienabschluss-im-master-inclusive-education",
+      "checkId": "font",
+      "sourcePage": "odlomak 89",
+      "value": [
+        "Times New Roman"
+      ],
+      "quote": "Schrift: Times New Roman",
+      "ruleCount": 1,
+      "profileIds": [
+        "at-karl-franzens-universitat-graz-sve-institut-fur-bildungsforschung-und-padagoginnenbildung-master-inclusive-education"
+      ],
+      "ruleIds": [
+        "at-karl-franzens-universitat-graz-sve-institut-fur-bildungsforschung-und-padagoginnenbildung-master-inclusive-education--font"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "at-studienabschluss-im-master-inclusive-education",
+      "checkId": "font-size",
+      "sourcePage": "odlomak 90",
+      "value": [
+        12
+      ],
+      "quote": "Schriftgröße: 12 Pkt.",
+      "ruleCount": 1,
+      "profileIds": [
+        "at-karl-franzens-universitat-graz-sve-institut-fur-bildungsforschung-und-padagoginnenbildung-master-inclusive-education"
+      ],
+      "ruleIds": [
+        "at-karl-franzens-universitat-graz-sve-institut-fur-bildungsforschung-und-padagoginnenbildung-master-inclusive-education--font-size"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "at-studienabschluss-im-master-inclusive-education",
+      "checkId": "line-spacing",
+      "sourcePage": "odlomak 91",
+      "value": 1.5,
+      "quote": "Zeilenabstand: 1 1⁄2-zeilig",
+      "ruleCount": 1,
+      "profileIds": [
+        "at-karl-franzens-universitat-graz-sve-institut-fur-bildungsforschung-und-padagoginnenbildung-master-inclusive-education"
+      ],
+      "ruleIds": [
+        "at-karl-franzens-universitat-graz-sve-institut-fur-bildungsforschung-und-padagoginnenbildung-master-inclusive-education--line-spacing"
+      ],
+      "proposedModality": null,
+      "proposedScope": "body",
+      "modalityMarks": [],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata"
+      ]
+    },
+    {
+      "sourceId": "at-studienabschluss-im-master-inclusive-education",
+      "checkId": "margins",
+      "sourcePage": "odlomak 92",
+      "value": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3
+      },
+      "quote": "links 3 cm Einzug, oben, unten und rechts je 2,5 cm Abstand vom Seitenrand",
+      "ruleCount": 1,
+      "profileIds": [
+        "at-karl-franzens-universitat-graz-sve-institut-fur-bildungsforschung-und-padagoginnenbildung-master-inclusive-education"
+      ],
+      "ruleIds": [
+        "at-karl-franzens-universitat-graz-sve-institut-fur-bildungsforschung-und-padagoginnenbildung-master-inclusive-education--margins"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
       "sourceId": "at-thesis-style-guide-bizcomm",
       "checkId": "font",
       "sourcePage": "str. 5",
@@ -9323,6 +9573,97 @@
       ],
       "proposedModality": "directive",
       "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "at-wissenschaftliches-arbeiten",
+      "checkId": "font",
+      "sourcePage": "odlomak 118",
+      "value": [
+        "Times New Roman"
+      ],
+      "quote": "Schriftart: Times New Roman",
+      "ruleCount": 1,
+      "profileIds": [
+        "at-universitat-innsbruck-sve-institut-fur-sprachwissenschaft"
+      ],
+      "ruleIds": [
+        "at-universitat-innsbruck-sve-institut-fur-sprachwissenschaft--font"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "at-wissenschaftliches-arbeiten",
+      "checkId": "font-size",
+      "sourcePage": "odlomak 119",
+      "value": [
+        12
+      ],
+      "quote": "Schriftgrad: 12 pt",
+      "ruleCount": 1,
+      "profileIds": [
+        "at-universitat-innsbruck-sve-institut-fur-sprachwissenschaft"
+      ],
+      "ruleIds": [
+        "at-universitat-innsbruck-sve-institut-fur-sprachwissenschaft--font-size"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "at-wissenschaftliches-arbeiten",
+      "checkId": "line-spacing",
+      "sourcePage": "odlomak 117",
+      "value": 1.5,
+      "quote": "Zeilenabstand: 1,5",
+      "ruleCount": 1,
+      "profileIds": [
+        "at-universitat-innsbruck-sve-institut-fur-sprachwissenschaft"
+      ],
+      "ruleIds": [
+        "at-universitat-innsbruck-sve-institut-fur-sprachwissenschaft--line-spacing"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
       "modalityMarks": [
         "bare-indicative"
       ],
@@ -25661,6 +26002,132 @@
       ]
     },
     {
+      "sourceId": "de-abschlussarbeiten-5a489f",
+      "checkId": "font",
+      "sourcePage": "odlomak 79",
+      "value": [
+        "Arial",
+        "Times New Roman"
+      ],
+      "quote": "Arial oder Times New Roman, 12pt",
+      "ruleCount": 1,
+      "profileIds": [
+        "de-julius-maximilians-universitat-wurzburg-sve-institut-fur-padagogik-lehrstuhl-fur-empirische-bildungsforschung"
+      ],
+      "ruleIds": [
+        "de-julius-maximilians-universitat-wurzburg-sve-institut-fur-padagogik-lehrstuhl-fur-empirische-bildungsforschung--font"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "de-abschlussarbeiten-5a489f",
+      "checkId": "font-size",
+      "sourcePage": "odlomak 79",
+      "value": [
+        12
+      ],
+      "quote": "Arial oder Times New Roman, 12pt",
+      "ruleCount": 1,
+      "profileIds": [
+        "de-julius-maximilians-universitat-wurzburg-sve-institut-fur-padagogik-lehrstuhl-fur-empirische-bildungsforschung"
+      ],
+      "ruleIds": [
+        "de-julius-maximilians-universitat-wurzburg-sve-institut-fur-padagogik-lehrstuhl-fur-empirische-bildungsforschung--font-size"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "de-abschlussarbeiten-5a489f",
+      "checkId": "line-spacing",
+      "sourcePage": "odlomak 79",
+      "value": 1.5,
+      "quote": "12pt, 1,5 Zeilenabstand",
+      "ruleCount": 1,
+      "profileIds": [
+        "de-julius-maximilians-universitat-wurzburg-sve-institut-fur-padagogik-lehrstuhl-fur-empirische-bildungsforschung"
+      ],
+      "ruleIds": [
+        "de-julius-maximilians-universitat-wurzburg-sve-institut-fur-padagogik-lehrstuhl-fur-empirische-bildungsforschung--line-spacing"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "de-abschlussarbeiten-5a489f",
+      "checkId": "margins",
+      "sourcePage": "odlomak 78",
+      "value": {
+        "top": 3,
+        "right": 4,
+        "bottom": 3,
+        "left": 3
+      },
+      "quote": "Links: 3 cm; rechts: 4 cm; oben: 3 cm; unten: 3 cm",
+      "ruleCount": 1,
+      "profileIds": [
+        "de-julius-maximilians-universitat-wurzburg-sve-institut-fur-padagogik-lehrstuhl-fur-empirische-bildungsforschung"
+      ],
+      "ruleIds": [
+        "de-julius-maximilians-universitat-wurzburg-sve-institut-fur-padagogik-lehrstuhl-fur-empirische-bildungsforschung--margins"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
       "sourceId": "de-abschlussarbeiten-formales",
       "checkId": "font",
       "sourcePage": "str. 2",
@@ -27428,6 +27895,224 @@
       "reasons": []
     },
     {
+      "sourceId": "de-download-069985",
+      "checkId": "font",
+      "sourcePage": "str. 2",
+      "value": [
+        "Times New Roman",
+        "Arial"
+      ],
+      "quote": "Font: Times New Roman or Arial, size 12",
+      "ruleCount": 1,
+      "profileIds": [
+        "de-ruprecht-karls-universitat-heidelberg-sve-ba-classical-archaeology-and-byzantine-archaeology-and-art-history"
+      ],
+      "ruleIds": [
+        "de-ruprecht-karls-universitat-heidelberg-sve-ba-classical-archaeology-and-byzantine-archaeology-and-art-history--font"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "de-download-069985",
+      "checkId": "font-size",
+      "sourcePage": "str. 2",
+      "value": [
+        12
+      ],
+      "quote": "Font: Times New Roman or Arial, size 12",
+      "ruleCount": 1,
+      "profileIds": [
+        "de-ruprecht-karls-universitat-heidelberg-sve-ba-classical-archaeology-and-byzantine-archaeology-and-art-history"
+      ],
+      "ruleIds": [
+        "de-ruprecht-karls-universitat-heidelberg-sve-ba-classical-archaeology-and-byzantine-archaeology-and-art-history--font-size"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "de-download-069985",
+      "checkId": "line-spacing",
+      "sourcePage": "str. 2",
+      "value": 1.5,
+      "quote": "size 12, line spacing 1.5",
+      "ruleCount": 1,
+      "profileIds": [
+        "de-ruprecht-karls-universitat-heidelberg-sve-ba-classical-archaeology-and-byzantine-archaeology-and-art-history"
+      ],
+      "ruleIds": [
+        "de-ruprecht-karls-universitat-heidelberg-sve-ba-classical-archaeology-and-byzantine-archaeology-and-art-history--line-spacing"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "de-download-08bab0",
+      "checkId": "font",
+      "sourcePage": "str. 1",
+      "value": [
+        "Arial",
+        "Times Roman"
+      ],
+      "quote": "Schriftart: Arial oder Times Roman",
+      "ruleCount": 1,
+      "profileIds": [
+        "de-ruprecht-karls-universitat-heidelberg-sve-institut-fur-pharmazie-und-molekulare-biotechnologie-ipmb"
+      ],
+      "ruleIds": [
+        "de-ruprecht-karls-universitat-heidelberg-sve-institut-fur-pharmazie-und-molekulare-biotechnologie-ipmb--font"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "de-download-08bab0",
+      "checkId": "font-size",
+      "sourcePage": "str. 1",
+      "value": [
+        12
+      ],
+      "quote": "Schriftgröße 12pt.",
+      "ruleCount": 1,
+      "profileIds": [
+        "de-ruprecht-karls-universitat-heidelberg-sve-institut-fur-pharmazie-und-molekulare-biotechnologie-ipmb"
+      ],
+      "ruleIds": [
+        "de-ruprecht-karls-universitat-heidelberg-sve-institut-fur-pharmazie-und-molekulare-biotechnologie-ipmb--font-size"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "de-download-08bab0",
+      "checkId": "line-spacing",
+      "sourcePage": "str. 1",
+      "value": 1.5,
+      "quote": "Zeilenabstand 1,5 Zeilen",
+      "ruleCount": 1,
+      "profileIds": [
+        "de-ruprecht-karls-universitat-heidelberg-sve-institut-fur-pharmazie-und-molekulare-biotechnologie-ipmb"
+      ],
+      "ruleIds": [
+        "de-ruprecht-karls-universitat-heidelberg-sve-institut-fur-pharmazie-und-molekulare-biotechnologie-ipmb--line-spacing"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "de-download-08bab0",
+      "checkId": "margins",
+      "sourcePage": "str. 1",
+      "value": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "quote": "Seitenränder (oben, unten, rechts und links) 2,5 cm",
+      "ruleCount": 1,
+      "profileIds": [
+        "de-ruprecht-karls-universitat-heidelberg-sve-institut-fur-pharmazie-und-molekulare-biotechnologie-ipmb"
+      ],
+      "ruleIds": [
+        "de-ruprecht-karls-universitat-heidelberg-sve-institut-fur-pharmazie-und-molekulare-biotechnologie-ipmb--margins"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
       "sourceId": "de-download-74821a",
       "checkId": "font-size",
       "sourcePage": "str. 31",
@@ -27507,6 +28192,129 @@
       ],
       "proposedModality": "directive",
       "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "de-download-787fa1",
+      "checkId": "font-size",
+      "sourcePage": "str. 3",
+      "value": [
+        12
+      ],
+      "quote": "Schriftgröße: Haupttext: 12 Pkt.",
+      "ruleCount": 1,
+      "profileIds": [
+        "de-ruprecht-karls-universitat-heidelberg-theologie-systematische-theologie"
+      ],
+      "ruleIds": [
+        "de-ruprecht-karls-universitat-heidelberg-theologie-systematische-theologie--font-size"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "de-download-787fa1",
+      "checkId": "line-spacing",
+      "sourcePage": "str. 3",
+      "value": 1.5,
+      "quote": "Zeilenabstand: Haupttext: 1 1⁄2;",
+      "ruleCount": 1,
+      "profileIds": [
+        "de-ruprecht-karls-universitat-heidelberg-theologie-systematische-theologie"
+      ],
+      "ruleIds": [
+        "de-ruprecht-karls-universitat-heidelberg-theologie-systematische-theologie--line-spacing"
+      ],
+      "proposedModality": null,
+      "proposedScope": "body",
+      "modalityMarks": [],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata"
+      ]
+    },
+    {
+      "sourceId": "de-download-82fbd0",
+      "checkId": "font",
+      "sourcePage": "str. 7",
+      "value": [
+        "Arial",
+        "Times New Roman"
+      ],
+      "quote": "leicht lesbaren Schrift (Arial, Times New Roman)",
+      "ruleCount": 1,
+      "profileIds": [
+        "de-ruprecht-karls-universitat-heidelberg-sve-agyptologisches-institut"
+      ],
+      "ruleIds": [
+        "de-ruprecht-karls-universitat-heidelberg-sve-agyptologisches-institut--font"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "de-download-82fbd0",
+      "checkId": "font-size",
+      "sourcePage": "str. 7",
+      "value": [
+        12
+      ],
+      "quote": "(Arial, Times New Roman) in Schriftgröße 12 Pkt.",
+      "ruleCount": 1,
+      "profileIds": [
+        "de-ruprecht-karls-universitat-heidelberg-sve-agyptologisches-institut"
+      ],
+      "ruleIds": [
+        "de-ruprecht-karls-universitat-heidelberg-sve-agyptologisches-institut--font-size"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
       "modalityMarks": [
         "bare-indicative"
       ],
@@ -27648,6 +28456,71 @@
       "reasons": []
     },
     {
+      "sourceId": "de-download-a4ec29",
+      "checkId": "font-size",
+      "sourcePage": "str. 3",
+      "value": [
+        12
+      ],
+      "quote": "Font Size: 12 pt",
+      "ruleCount": 1,
+      "profileIds": [
+        "de-ruprecht-karls-universitat-heidelberg-sve-alfred-weber-institut-fur-wirtschaftswissenschaften-chair-of-international-and-development-politics"
+      ],
+      "ruleIds": [
+        "de-ruprecht-karls-universitat-heidelberg-sve-alfred-weber-institut-fur-wirtschaftswissenschaften-chair-of-international-and-development-politics--font-size"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "de-download-a4ec29",
+      "checkId": "margins",
+      "sourcePage": "str. 3",
+      "value": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "quote": "Margin (right, left, upper and lower margin, each): 2.5 cm",
+      "ruleCount": 1,
+      "profileIds": [
+        "de-ruprecht-karls-universitat-heidelberg-sve-alfred-weber-institut-fur-wirtschaftswissenschaften-chair-of-international-and-development-politics"
+      ],
+      "ruleIds": [
+        "de-ruprecht-karls-universitat-heidelberg-sve-alfred-weber-institut-fur-wirtschaftswissenschaften-chair-of-international-and-development-politics--margins"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
       "sourceId": "de-download-c51591",
       "checkId": "font-size",
       "sourcePage": "str. 31",
@@ -27724,6 +28597,133 @@
       ],
       "ruleIds": [
         "de-ruprecht-karls-universitat-heidelberg-gs-germanistisches-seminar-master-germanistik-literatur-wissen-sprache--margins"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "de-download-e463a2",
+      "checkId": "font",
+      "sourcePage": "str. 3",
+      "value": [
+        "Times New Roman",
+        "Arial"
+      ],
+      "quote": "Schrift: Times New Roman (12 pt) oder Arial (11 pt)",
+      "ruleCount": 1,
+      "profileIds": [
+        "de-ruprecht-karls-universitat-heidelberg-ibw-institut-fur-bildungswissenschaft-abteilung-personale-kompetenzen-im-schulischen-kontext"
+      ],
+      "ruleIds": [
+        "de-ruprecht-karls-universitat-heidelberg-ibw-institut-fur-bildungswissenschaft-abteilung-personale-kompetenzen-im-schulischen-kontext--font"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "de-download-e463a2",
+      "checkId": "font-size",
+      "sourcePage": "str. 3",
+      "value": [
+        12,
+        11
+      ],
+      "quote": "Schrift: Times New Roman (12 pt) oder Arial (11 pt)",
+      "ruleCount": 1,
+      "profileIds": [
+        "de-ruprecht-karls-universitat-heidelberg-ibw-institut-fur-bildungswissenschaft-abteilung-personale-kompetenzen-im-schulischen-kontext"
+      ],
+      "ruleIds": [
+        "de-ruprecht-karls-universitat-heidelberg-ibw-institut-fur-bildungswissenschaft-abteilung-personale-kompetenzen-im-schulischen-kontext--font-size"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "de-download-e463a2",
+      "checkId": "line-spacing",
+      "sourcePage": "str. 3",
+      "value": 1.5,
+      "quote": "Zeilenabstand: 1,5",
+      "ruleCount": 1,
+      "profileIds": [
+        "de-ruprecht-karls-universitat-heidelberg-ibw-institut-fur-bildungswissenschaft-abteilung-personale-kompetenzen-im-schulischen-kontext"
+      ],
+      "ruleIds": [
+        "de-ruprecht-karls-universitat-heidelberg-ibw-institut-fur-bildungswissenschaft-abteilung-personale-kompetenzen-im-schulischen-kontext--line-spacing"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "de-download-e463a2",
+      "checkId": "margins",
+      "sourcePage": "str. 3",
+      "value": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "quote": "Seitenränder: 2,5 cm (oben, unten, rechts, links)",
+      "ruleCount": 1,
+      "profileIds": [
+        "de-ruprecht-karls-universitat-heidelberg-ibw-institut-fur-bildungswissenschaft-abteilung-personale-kompetenzen-im-schulischen-kontext"
+      ],
+      "ruleIds": [
+        "de-ruprecht-karls-universitat-heidelberg-ibw-institut-fur-bildungswissenschaft-abteilung-personale-kompetenzen-im-schulischen-kontext--margins"
       ],
       "proposedModality": "directive",
       "proposedScope": "whole",
@@ -28017,6 +29017,131 @@
       ],
       "proposedModality": "directive",
       "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "de-file-870a10",
+      "checkId": "font",
+      "sourcePage": "str. 2",
+      "value": [
+        "Open Sans"
+      ],
+      "quote": "Standardschriftart: Open Sans",
+      "ruleCount": 1,
+      "profileIds": [
+        "de-universitat-koblenz-sve-institut-fur-musikwissenschaft-und-musikpadagogik-musikwissenschaft"
+      ],
+      "ruleIds": [
+        "de-universitat-koblenz-sve-institut-fur-musikwissenschaft-und-musikpadagogik-musikwissenschaft--font"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "de-file-870a10",
+      "checkId": "font-size",
+      "sourcePage": "str. 2",
+      "value": [
+        10
+      ],
+      "quote": "Standardschriftart: Open Sans; Schriftgröße 10",
+      "ruleCount": 1,
+      "profileIds": [
+        "de-universitat-koblenz-sve-institut-fur-musikwissenschaft-und-musikpadagogik-musikwissenschaft"
+      ],
+      "ruleIds": [
+        "de-universitat-koblenz-sve-institut-fur-musikwissenschaft-und-musikpadagogik-musikwissenschaft--font-size"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "de-file-870a10",
+      "checkId": "line-spacing",
+      "sourcePage": "str. 2",
+      "value": 1.5,
+      "quote": "Schriftgröße 10; Zeilenabstand 1,5",
+      "ruleCount": 1,
+      "profileIds": [
+        "de-universitat-koblenz-sve-institut-fur-musikwissenschaft-und-musikpadagogik-musikwissenschaft"
+      ],
+      "ruleIds": [
+        "de-universitat-koblenz-sve-institut-fur-musikwissenschaft-und-musikpadagogik-musikwissenschaft--line-spacing"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "de-file-870a10",
+      "checkId": "margins",
+      "sourcePage": "str. 2",
+      "value": {
+        "top": 2.5,
+        "right": 3.5,
+        "bottom": 2,
+        "left": 3.5
+      },
+      "quote": "Seitenränder links 3,5 cm, rechts 3,5 cm, oben 2,5 cm, unten 2 cm",
+      "ruleCount": 1,
+      "profileIds": [
+        "de-universitat-koblenz-sve-institut-fur-musikwissenschaft-und-musikpadagogik-musikwissenschaft"
+      ],
+      "ruleIds": [
+        "de-universitat-koblenz-sve-institut-fur-musikwissenschaft-und-musikpadagogik-musikwissenschaft--margins"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
       "modalityMarks": [
         "bare-indicative"
       ],
@@ -39105,6 +40230,66 @@
       "reasons": []
     },
     {
+      "sourceId": "de-module-information",
+      "checkId": "font-size",
+      "sourcePage": "odlomak 304",
+      "value": [
+        12
+      ],
+      "quote": "font size 12, line spacing 1.5",
+      "ruleCount": 1,
+      "profileIds": [
+        "de-universitat-zu-koln-sve-mathematisch-naturwissenschaftliche-fakultat-m-sc-biochemistry-and-molecular-medicine"
+      ],
+      "ruleIds": [
+        "de-universitat-zu-koln-sve-mathematisch-naturwissenschaftliche-fakultat-m-sc-biochemistry-and-molecular-medicine--font-size"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "de-module-information",
+      "checkId": "line-spacing",
+      "sourcePage": "odlomak 304",
+      "value": 1.5,
+      "quote": "font size 12, line spacing 1.5",
+      "ruleCount": 1,
+      "profileIds": [
+        "de-universitat-zu-koln-sve-mathematisch-naturwissenschaftliche-fakultat-m-sc-biochemistry-and-molecular-medicine"
+      ],
+      "ruleIds": [
+        "de-universitat-zu-koln-sve-mathematisch-naturwissenschaftliche-fakultat-m-sc-biochemistry-and-molecular-medicine--line-spacing"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
       "sourceId": "de-mrcaa",
       "checkId": "font",
       "sourcePage": "str. 2",
@@ -43089,6 +44274,97 @@
       "reasons": []
     },
     {
+      "sourceId": "de-stilblatt",
+      "checkId": "font",
+      "sourcePage": "odlomak 88",
+      "value": [
+        "Times New Roman"
+      ],
+      "quote": "Schrift: Times New Roman, 12 pt",
+      "ruleCount": 1,
+      "profileIds": [
+        "de-julius-maximilians-universitat-wurzburg-sve-institut-fur-deutsche-philologie-lehrstuhl-fur-deutsche-sprachwissenschaft"
+      ],
+      "ruleIds": [
+        "de-julius-maximilians-universitat-wurzburg-sve-institut-fur-deutsche-philologie-lehrstuhl-fur-deutsche-sprachwissenschaft--font"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "de-stilblatt",
+      "checkId": "font-size",
+      "sourcePage": "odlomak 88",
+      "value": [
+        12
+      ],
+      "quote": "Schrift: Times New Roman, 12 pt",
+      "ruleCount": 1,
+      "profileIds": [
+        "de-julius-maximilians-universitat-wurzburg-sve-institut-fur-deutsche-philologie-lehrstuhl-fur-deutsche-sprachwissenschaft"
+      ],
+      "ruleIds": [
+        "de-julius-maximilians-universitat-wurzburg-sve-institut-fur-deutsche-philologie-lehrstuhl-fur-deutsche-sprachwissenschaft--font-size"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "de-stilblatt",
+      "checkId": "line-spacing",
+      "sourcePage": "odlomak 89",
+      "value": 1.5,
+      "quote": "Zeilenabstand: 11⁄2 Zeilen Ausrichtung",
+      "ruleCount": 1,
+      "profileIds": [
+        "de-julius-maximilians-universitat-wurzburg-sve-institut-fur-deutsche-philologie-lehrstuhl-fur-deutsche-sprachwissenschaft"
+      ],
+      "ruleIds": [
+        "de-julius-maximilians-universitat-wurzburg-sve-institut-fur-deutsche-philologie-lehrstuhl-fur-deutsche-sprachwissenschaft--line-spacing"
+      ],
+      "proposedModality": null,
+      "proposedScope": "body",
+      "modalityMarks": [],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata"
+      ]
+    },
+    {
       "sourceId": "de-studium-downloads",
       "checkId": "font",
       "sourcePage": "str. 1",
@@ -44143,6 +45419,100 @@
       ],
       "ruleIds": [
         "de-ludwig-maximilians-universitat-munchen-en-institut-fur-theaterwissenschaft--margins"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "de-verfassen-wissenschaftlicher-arbeiten",
+      "checkId": "font-size",
+      "sourcePage": "odlomak 92",
+      "value": [
+        12
+      ],
+      "quote": "Schrift: 12-Punkt-Schrift (Time New Roman, Arial oder ähnlich)",
+      "ruleCount": 1,
+      "profileIds": [
+        "de-universitat-zu-koln-phil-fak-musikwissenschaftliches-institut"
+      ],
+      "ruleIds": [
+        "de-universitat-zu-koln-phil-fak-musikwissenschaftliches-institut--font-size"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "de-verfassen-wissenschaftlicher-arbeiten",
+      "checkId": "line-spacing",
+      "sourcePage": "odlomak 91",
+      "value": 1.5,
+      "quote": "Zeilenabstand: 1,5-zeiliger Zeilenabstand",
+      "ruleCount": 1,
+      "profileIds": [
+        "de-universitat-zu-koln-phil-fak-musikwissenschaftliches-institut"
+      ],
+      "ruleIds": [
+        "de-universitat-zu-koln-phil-fak-musikwissenschaftliches-institut--line-spacing"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "de-verfassen-wissenschaftlicher-arbeiten",
+      "checkId": "margins",
+      "sourcePage": "odlomak 94",
+      "value": {
+        "top": 3,
+        "right": 4,
+        "bottom": 3,
+        "left": 2
+      },
+      "quote": "Seitenrand: oben und unten jeweils 3 cm, 2 cm links und 4 cm rechts",
+      "ruleCount": 1,
+      "profileIds": [
+        "de-universitat-zu-koln-phil-fak-musikwissenschaftliches-institut"
+      ],
+      "ruleIds": [
+        "de-universitat-zu-koln-phil-fak-musikwissenschaftliches-institut--margins"
       ],
       "proposedModality": "directive",
       "proposedScope": "whole",
@@ -56341,6 +57711,35 @@
       ]
     },
     {
+      "sourceId": "es-estudosmet-tfmnormativa-92cc6b",
+      "checkId": "line-spacing",
+      "sourcePage": "str. 12",
+      "value": 1,
+      "quote": "de texto terán entreliñado sinxelo, con renglón libre",
+      "ruleCount": 1,
+      "profileIds": [
+        "es-universidad-de-vigo-teleco-escola-de-enxenaria-de-telecomunicacion-mestrado-en-enxenaria-de-telecomunicacion"
+      ],
+      "ruleIds": [
+        "es-universidad-de-vigo-teleco-escola-de-enxenaria-de-telecomunicacion-mestrado-en-enxenaria-de-telecomunicacion--line-spacing"
+      ],
+      "proposedModality": null,
+      "proposedScope": "body",
+      "modalityMarks": [],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata"
+      ]
+    },
+    {
       "sourceId": "es-fccee-normas-de-estilo-tfg-es",
       "checkId": "font",
       "sourcePage": "str. 1",
@@ -57033,6 +58432,35 @@
       "resolved": true,
       "needsHuman": false,
       "reasons": []
+    },
+    {
+      "sourceId": "es-gett-realizacion-do-tfg",
+      "checkId": "line-spacing",
+      "sourcePage": "str. 11",
+      "value": 1,
+      "quote": "de texto terán interlineado sinxelo, con renglón libre",
+      "ruleCount": 1,
+      "profileIds": [
+        "es-universidad-de-vigo-teleco-escola-de-enxenaria-de-telecomunicacion-grao-en-enxenaria-de-tecnoloxias-de-telecomunicacion"
+      ],
+      "ruleIds": [
+        "es-universidad-de-vigo-teleco-escola-de-enxenaria-de-telecomunicacion-grao-en-enxenaria-de-tecnoloxias-de-telecomunicacion--line-spacing"
+      ],
+      "proposedModality": null,
+      "proposedScope": "body",
+      "modalityMarks": [],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata"
+      ]
     },
     {
       "sourceId": "es-guia-breve-del-tfg-22-23",
@@ -96561,6 +97989,97 @@
       "reasons": []
     },
     {
+      "sourceId": "fr-odf-cours-ljr6lfst-16592-ljr3jc03",
+      "checkId": "font",
+      "sourcePage": "odlomak 93",
+      "value": [
+        "Times New Roman"
+      ],
+      "quote": "interligne 1,5, Times New Roman 12 pts",
+      "ruleCount": 1,
+      "profileIds": [
+        "fr-universite-de-strasbourg-sve-faculte-des-langues-master-llcer-parcours-etudes-moyen-orientales-et-mediterraneennes"
+      ],
+      "ruleIds": [
+        "fr-universite-de-strasbourg-sve-faculte-des-langues-master-llcer-parcours-etudes-moyen-orientales-et-mediterraneennes--font"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "fr-odf-cours-ljr6lfst-16592-ljr3jc03",
+      "checkId": "font-size",
+      "sourcePage": "odlomak 93",
+      "value": [
+        12
+      ],
+      "quote": "Times New Roman 12 pts",
+      "ruleCount": 1,
+      "profileIds": [
+        "fr-universite-de-strasbourg-sve-faculte-des-langues-master-llcer-parcours-etudes-moyen-orientales-et-mediterraneennes"
+      ],
+      "ruleIds": [
+        "fr-universite-de-strasbourg-sve-faculte-des-langues-master-llcer-parcours-etudes-moyen-orientales-et-mediterraneennes--font-size"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "fr-odf-cours-ljr6lfst-16592-ljr3jc03",
+      "checkId": "line-spacing",
+      "sourcePage": "odlomak 93",
+      "value": 1.5,
+      "quote": "interligne 1,5",
+      "ruleCount": 1,
+      "profileIds": [
+        "fr-universite-de-strasbourg-sve-faculte-des-langues-master-llcer-parcours-etudes-moyen-orientales-et-mediterraneennes"
+      ],
+      "ruleIds": [
+        "fr-universite-de-strasbourg-sve-faculte-des-langues-master-llcer-parcours-etudes-moyen-orientales-et-mediterraneennes--line-spacing"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
       "sourceId": "fr-presentation-de-la-these",
       "checkId": "margins",
       "sourcePage": "odlomak 101",
@@ -128752,6 +130271,42 @@
       "ruleIds": [
         "it-conservatorio-di-musica-carlo-gesualdo-da-venosa-diplomski--margins",
         "it-conservatorio-di-musica-carlo-gesualdo-da-venosa-zavrsni--margins"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "it-norme-redazionali-tesi-e-frontrespizio",
+      "checkId": "margins",
+      "sourcePage": "str. 2",
+      "value": {
+        "top": 3,
+        "right": 3,
+        "bottom": 3,
+        "left": 3.5
+      },
+      "quote": "Margini: Superiore 3 cm Inferiore 3 cm Sinistro 3,5 cm Destro 3,0 cm",
+      "ruleCount": 2,
+      "profileIds": [
+        "it-conservatorio-di-musica-umberto-giordano-sve-diplomski",
+        "it-conservatorio-di-musica-umberto-giordano-sve-zavrsni"
+      ],
+      "ruleIds": [
+        "it-conservatorio-di-musica-umberto-giordano-sve-diplomski--margins",
+        "it-conservatorio-di-musica-umberto-giordano-sve-zavrsni--margins"
       ],
       "proposedModality": "directive",
       "proposedScope": "whole",

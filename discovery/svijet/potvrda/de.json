@@ -10924,6 +10924,674 @@
    "dokumenti": [
     "https://musikwissenschaft.phil-fak.uni-koeln.de/studium/studium-uebersicht/verfassen-wissenschaftlicher-arbeiten"
    ]
+  },
+  {
+   "id": "de-fachhochschule-potsdam-sve",
+   "unos": "de-fachhochschule-potsdam-sve-3",
+   "ustanova": "Fachhochschule Potsdam",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Fachbereich Sozial- und Bildungswissenschaften, B.A. Bildung und Erziehung in der Kindheit"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": [
+      12,
+      11
+     ],
+     "citat": "Times New Roman (Schriftgröße 12) oder o Arial (Schriftgröße 11) oder o Calibri (Schriftgröße 12)",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand: 1,5 • Absatzabstand Vor: 0 Pt.",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 3
+     },
+     "citat": "Rand links: 2,5 cm (bitte nicht mit dem Einzug verwechseln!) • Rand rechts: 3,0 cm (bitte nicht mit dem Einzug verwechseln!) • Rand oben und unten: 2,5 cm",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.fh-potsdam.de/en/media/1484/download?inline"
+   ]
+  },
+  {
+   "id": "de-julius-maximilians-universitat-wurzburg-sve",
+   "unos": "de-julius-maximilians-universitat-wurzburg-sve-1",
+   "ustanova": "Julius-Maximilians-Universität Würzburg",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Institut für Geographie und Geologie, B.Sc. Geographie"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": [
+      11,
+      12
+     ],
+     "citat": "Schriftgröße 11 oder 12",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand: 1,5-fach",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.geographie.uni-wuerzburg.de/studium/studienende-gegen-ende-des-studiums/"
+   ]
+  },
+  {
+   "id": "de-julius-maximilians-universitat-wurzburg-sve",
+   "unos": "de-julius-maximilians-universitat-wurzburg-sve-2",
+   "ustanova": "Julius-Maximilians-Universität Würzburg",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "opseg": {
+    "odsjek": "Medizinische Fakultät"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Schriftgrad: 12",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand: 1,5-fach",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "Randbreite: 3 cm zu allen Seiten",
+     "preporuka": true
+    }
+   },
+   "napomena": "Stranica Fachschaft Medizin, ne službeni Merkblatt",
+   "dokumenti": [
+    "https://www.med.uni-wuerzburg.de/fachschaft/studium-klinik/promotion/"
+   ]
+  },
+  {
+   "id": "de-julius-maximilians-universitat-wurzburg-sve",
+   "unos": "de-julius-maximilians-universitat-wurzburg-sve-3",
+   "ustanova": "Julius-Maximilians-Universität Würzburg",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Institut für Pädagogik, Lehrstuhl für Empirische Bildungsforschung"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Times New Roman"
+     ],
+     "citat": "Arial oder Times New Roman, 12pt"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Arial oder Times New Roman, 12pt"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "12pt, 1,5 Zeilenabstand"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 4
+     },
+     "citat": "Links: 3 cm; rechts: 4 cm; oben: 3 cm; unten: 3 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.paedagogik.uni-wuerzburg.de/bildungsforschung/studium-und-lehre/abschlussarbeiten/"
+   ]
+  },
+  {
+   "id": "de-julius-maximilians-universitat-wurzburg-sve",
+   "unos": "de-julius-maximilians-universitat-wurzburg-sve-4",
+   "ustanova": "Julius-Maximilians-Universität Würzburg",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Institut für deutsche Philologie, Lehrstuhl für deutsche Sprachwissenschaft"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Schrift: Times New Roman, 12 pt"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Schrift: Times New Roman, 12 pt"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand: 11⁄2 Zeilen Ausrichtung"
+    }
+   },
+   "napomena": "Desna margina 3 do 4 cm, zato margine izostavljene",
+   "dokumenti": [
+    "https://www.germanistik.uni-wuerzburg.de/sprawi/studium-und-lehre/pruefungen/stilblatt/"
+   ]
+  },
+  {
+   "id": "de-ruprecht-karls-universitat-heidelberg-ibw",
+   "unos": "de-ruprecht-karls-universitat-heidelberg-ibw-1",
+   "ustanova": "Ruprecht-Karls-Universität Heidelberg",
+   "jedinica": "Faculty of Behavioural and Cultural Studies Education Studies",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Institut für Bildungswissenschaft, Abteilung Personale Kompetenzen im schulischen Kontext"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Arial"
+     ],
+     "citat": "Schrift: Times New Roman (12 pt) oder Arial (11 pt)"
+    },
+    "velicina": {
+     "vrijednost": [
+      12,
+      11
+     ],
+     "citat": "Schrift: Times New Roman (12 pt) oder Arial (11 pt)"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand: 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Seitenränder: 2,5 cm (oben, unten, rechts, links)"
+    }
+   },
+   "dokumenti": [
+    "https://backend.ibw.uni-heidelberg.de/de/dokumente/leitfaden-abschlussarbeiten/download"
+   ]
+  },
+  {
+   "id": "de-ruprecht-karls-universitat-heidelberg-sve",
+   "unos": "de-ruprecht-karls-universitat-heidelberg-sve-1",
+   "ustanova": "Ruprecht-Karls-Universität Heidelberg",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Alfred-Weber-Institut für Wirtschaftswissenschaften, Chair of International and Development Politics"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Font Size: 12 pt"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Margin (right, left, upper and lower margin, each): 2.5 cm"
+    }
+   },
+   "napomena": "Prored \"1.5 pt\" naveden u točkama, izostavljen",
+   "dokumenti": [
+    "https://backend.awi.uni-heidelberg.de/de/dokumente/informationen-zu-bachelorarbeiten/download"
+   ]
+  },
+  {
+   "id": "de-ruprecht-karls-universitat-heidelberg-sve",
+   "unos": "de-ruprecht-karls-universitat-heidelberg-sve-2",
+   "ustanova": "Ruprecht-Karls-Universität Heidelberg",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Institut für Geowissenschaften"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "Allgemeiner Text (Inhaltsverzeichnis, Überschriften und Fließtext): Arial 11",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Allgemeiner Text (Inhaltsverzeichnis, Überschriften und Fließtext): Arial 11",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Allgemeiner Text (Inhaltsverzeichnis, Überschriften und Fließtext): Arial 11 und Zeilenab- stand 1,5",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://backend.geow.uni-heidelberg.de/de/dokumente/leitfaden-zur-anfertigung-von-msc-arbeiten/download"
+   ]
+  },
+  {
+   "id": "de-ruprecht-karls-universitat-heidelberg-sve",
+   "unos": "de-ruprecht-karls-universitat-heidelberg-sve-3",
+   "ustanova": "Ruprecht-Karls-Universität Heidelberg",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Institut für Geowissenschaften"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "Allgemeiner Text (Inhaltsverzeichnis, Überschriften und Fließtext): Arial 11",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Allgemeiner Text (Inhaltsverzeichnis, Überschriften und Fließtext): Arial 11",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Allgemeiner Text (Inhaltsverzeichnis, Überschriften und Fließtext): Arial 11 und Zeilenab- stand 1,5",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://backend.geow.uni-heidelberg.de/de/dokumente/leitfaden-zur-anfertigung-von-bsc-arbeiten/download"
+   ]
+  },
+  {
+   "id": "de-ruprecht-karls-universitat-heidelberg-sve",
+   "unos": "de-ruprecht-karls-universitat-heidelberg-sve-4",
+   "ustanova": "Ruprecht-Karls-Universität Heidelberg",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Institut für Pharmazie und Molekulare Biotechnologie (IPMB)"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Times Roman"
+     ],
+     "citat": "Schriftart: Arial oder Times Roman"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Schriftgröße 12pt."
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand 1,5 Zeilen"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Seitenränder (oben, unten, rechts und links) 2,5 cm"
+    }
+   },
+   "dokumenti": [
+    "https://backend.ingwiss.uni-heidelberg.de/de/dokumente/leitfadenbachelor-masterarbeit/download"
+   ]
+  },
+  {
+   "id": "de-ruprecht-karls-universitat-heidelberg-sve",
+   "unos": "de-ruprecht-karls-universitat-heidelberg-sve-5",
+   "ustanova": "Ruprecht-Karls-Universität Heidelberg",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Ägyptologisches Institut"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Times New Roman"
+     ],
+     "citat": "leicht lesbaren Schrift (Arial, Times New Roman)"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "(Arial, Times New Roman) in Schriftgröße 12 Pkt."
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "empfiehlt sich ein Zeilenabstand von 1,5",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Die Seitenränder sollten auf allen Seiten 2,5 cm weder unterschreiten noch wesentlich überschreiten",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://backend.aegy.uni-heidelberg.de/de/dokumente/leitfaden-fuer-hausarbeiten/download"
+   ]
+  },
+  {
+   "id": "de-ruprecht-karls-universitat-heidelberg-sve",
+   "unos": "de-ruprecht-karls-universitat-heidelberg-sve-6",
+   "ustanova": "Ruprecht-Karls-Universität Heidelberg",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "BA Classical Archaeology and Byzantine Archaeology and Art History"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Arial"
+     ],
+     "citat": "Font: Times New Roman or Arial, size 12"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Font: Times New Roman or Arial, size 12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "size 12, line spacing 1.5"
+    }
+   },
+   "dokumenti": [
+    "https://backend.arch.uni-heidelberg.de/en/documents/guidelines-ba-thesis-classical-and-byzantine-archaeology/download"
+   ]
+  },
+  {
+   "id": "de-ruprecht-karls-universitat-heidelberg-theologie",
+   "unos": "de-ruprecht-karls-universitat-heidelberg-theologie-1",
+   "ustanova": "Ruprecht-Karls-Universität Heidelberg",
+   "jedinica": "Liberal Arts Faculty of Theology (DE)",
+   "vrste": [
+    "seminarski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": [
+      11,
+      12
+     ],
+     "citat": "Größe im Fließtext 11-12",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Fließtext 11-12, Zeilenabstand 1,5",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "die Seitenränder betragen überall 2,5 cm",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://backend.theologie.uni-heidelberg.de/de/dokumente/schluesselkompetenzen/download"
+   ]
+  },
+  {
+   "id": "de-ruprecht-karls-universitat-heidelberg-theologie",
+   "unos": "de-ruprecht-karls-universitat-heidelberg-theologie-2",
+   "ustanova": "Ruprecht-Karls-Universität Heidelberg",
+   "jedinica": "Liberal Arts Faculty of Theology (DE)",
+   "vrste": [
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Systematische Theologie"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Schriftgröße: Haupttext: 12 Pkt."
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand: Haupttext: 1 1⁄2;"
+    }
+   },
+   "dokumenti": [
+    "https://backend.theologie.uni-heidelberg.de/de/dokumente/pruefungsanforderungen-in-systematischer-theologie-oktober-2026/download"
+   ]
+  },
+  {
+   "id": "de-universitat-bielefeld-sve",
+   "unos": "de-universitat-bielefeld-sve-1",
+   "ustanova": "Universität Bielefeld",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Fakultät für Psychologie und Sportwissenschaft, Psychologie"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "An easily readable font in 12pt"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Line spacing of 1.5 lines"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Top, left, and right margins = 2.5 cm; bottom margin = 2 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.uni-bielefeld.de/fakultaeten/psychologie/studium/abschlussarbeiten/"
+   ]
+  },
+  {
+   "id": "de-universitat-greifswald-sve",
+   "unos": "de-universitat-greifswald-sve-12",
+   "ustanova": "Universität Greifswald",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Historisches Institut"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Schriftart: Times New Roman",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Schriftgröße 12",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand 1,5",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://geschichte.uni-greifswald.de/institut/mitarbeitende/fachschaftsrat/fsr-tipps/tipps-zum-schreiben-von-hausarbeiten/"
+   ]
+  },
+  {
+   "id": "de-universitat-koblenz-sve",
+   "unos": "de-universitat-koblenz-sve-4",
+   "ustanova": "Universität Koblenz",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Institut für Musikwissenschaft und Musikpädagogik, Musikwissenschaft"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Open Sans"
+     ],
+     "citat": "Standardschriftart: Open Sans"
+    },
+    "velicina": {
+     "vrijednost": 10,
+     "citat": "Standardschriftart: Open Sans; Schriftgröße 10"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Schriftgröße 10; Zeilenabstand 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2,
+      "lijevo": 3.5,
+      "desno": 3.5
+     },
+     "citat": "Seitenränder links 3,5 cm, rechts 3,5 cm, oben 2,5 cm, unten 2 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.uni-koblenz.de/de/philologie-kulturwissenschaften/musik/studium/informationen-fuer-studierende/leitfaden_muwi_2026.pdf/@@download/file"
+   ]
+  },
+  {
+   "id": "de-universitat-mannheim-sve",
+   "unos": "de-universitat-mannheim-sve-3",
+   "ustanova": "Universität Mannheim",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Mannheim Institute for Sustainable Energy Studies (MISES)"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "in 12 Punkt mit 1,5 Zeilenabstand",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "in 12 Punkt mit 1,5 Zeilenabstand",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.uni-mannheim.de/mises/lehre/thesis-betreuung/"
+   ]
+  },
+  {
+   "id": "de-universitat-zu-koln-sve",
+   "unos": "de-universitat-zu-koln-sve-3",
+   "ustanova": "Universität zu Köln",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Mathematisch-Naturwissenschaftliche Fakultät, M.Sc. Biochemistry and Molecular Medicine"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "font size 12, line spacing 1.5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "font size 12, line spacing 1.5"
+    }
+   },
+   "dokumenti": [
+    "https://chemie.uni-koeln.de/studium-lehre/biochemistry-and-molecular-medicine-master-of-science/module-information"
+   ]
   }
  ]
 }

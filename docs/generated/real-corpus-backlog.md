@@ -2,7 +2,7 @@
 
 > Profili bez ijednog stvarnog DOCX uzorka za real-corpus testiranje, rangirani silazno po broju ponudjenih repair opcija (offeredOptionCount) - gdje bi sljedeci stvarni uzorak najvise vrijedio. Izvor: docs/generated/faculty-matrix.json (`npm run repair-faculty-matrix`).
 
-Ukupno profila bez uzorka: **2186/2191**.
+Ukupno profila bez uzorka: **2189/2194**.
 
 ## Akademija dramske umjetnosti (adu)
 
@@ -1735,6 +1735,10 @@ Ukupno profila bez uzorka: **2186/2191**.
 - **de-rheinisch-westfalische-technische-hochschule-aac-28190a-seminarski** — 0 ponudjenih opcija
 - **de-rheinisch-westfalische-technische-hochschule-aac-28190a-zavrsni** — 0 ponudjenih opcija
 
+## de-ruprecht-karls-universitat-heidelberg-theologie (de-ruprecht-karls-universitat-heidelberg-theologie)
+
+- **de-ruprecht-karls-universitat-heidelberg-theologie-seminarski** — 0 ponudjenih opcija
+
 ## de-technische-hochschule-brandenburg-informatik (de-technische-hochschule-brandenburg-informatik)
 
 - **de-technische-hochschule-brandenburg-informatik-diplomski** — 0 ponudjenih opcija
@@ -3151,6 +3155,11 @@ Ukupno profila bez uzorka: **2186/2191**.
 
 - **it-conservatorio-di-musica-nino-rota-sve-diplomski** — 0 ponudjenih opcija
 - **it-conservatorio-di-musica-nino-rota-sve-zavrsni** — 0 ponudjenih opcija
+
+## it-conservatorio-di-musica-umberto-giordano-sve (it-conservatorio-di-musica-umberto-giordano-sve)
+
+- **it-conservatorio-di-musica-umberto-giordano-sve-diplomski** — 0 ponudjenih opcija
+- **it-conservatorio-di-musica-umberto-giordano-sve-zavrsni** — 0 ponudjenih opcija
 
 ## it-conservatorio-di-musica-vecchi-tonelli-sve (it-conservatorio-di-musica-vecchi-tonelli-sve)
 

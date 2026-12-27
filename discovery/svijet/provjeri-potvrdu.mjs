@@ -9,6 +9,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { createFetcher } from '../../scripts/source-watch/fetcher.mjs';
+import { jezikZemlje } from './jezik.mjs';
 import { createReader } from '../../scripts/source-watch/reader.mjs';
 import './lanac.mjs';
 import { stranicaUmjestoDokumenta } from './pravila.mjs';
@@ -50,8 +51,10 @@ async function main() {
   const jedinice = new Set(JSON.parse(readFileSync(staza('ustanove'), 'utf8')).ustanove.flatMap((u) => u.sastavnice.map((s) => s.id)));
   const greske = greskeOblika(zapisi, jedinice);
   const proxy = process.env.HTTPS_PROXY && process.env.NODE_USE_ENV_PROXY === '1';
-  const fetcher = createFetcher({ delayMs: 300, timeoutMs: 25_000, globalLimit: 24, ...(proxy && { resolveHost: async () => [] }) });
+  // Dvojezicna stranica vraca inacicu po jeziku zahtjeva, pa se HTML cita i na jeziku zemlje i na engleskom.
+  const [fetcher, engleski] = [jezikZemlje(kod), 'en'].map((jezik) => createFetcher({ jezik, delayMs: 300, timeoutMs: 25_000, globalLimit: 24, ...(proxy && { resolveHost: async () => [] }) }));
   const tekst = new Map(); const adrese = [...new Set(zapisi.filter((z) => !z.sken).flatMap((z) => z.dokumenti))]; let i = 0;
+  const citati = new Map(adrese.map((u) => [u, zapisi.filter((z) => z.dokumenti.includes(u)).flatMap((z) => Object.values(z.pravila).map((r) => svediCitat(r.citat)))]));
   await Promise.all(Array.from({ length: 12 }, async () => {
     const reader = createReader();
     while (i < adrese.length) {
@@ -61,7 +64,13 @@ async function main() {
         const got = await fetcher.get(url);
         if (got.kind !== 'dohvaceno' || stranicaUmjestoDokumenta({ ...got, url })) continue;
         const { value: d } = await reader.read({ input: got, blokovi: true });
-        if (d) tekst.set(url, svediCitat(d.blocks ? d.blocks.map((b) => b.text).join(' ') : d.text));
+        const cijeli = (x) => svediCitat(x.blocks ? x.blocks.map((b) => b.text).join(' ') : x.text);
+        if (!d) continue;
+        tekst.set(url, cijeli(d));
+        if (!/html/i.test(got.contentType ?? '') || !citati.get(url).some((c) => !tekst.get(url).includes(c))) continue;
+        const drugi = await engleski.get(url);
+        const e = drugi.kind === 'dohvaceno' && !stranicaUmjestoDokumenta({ ...drugi, url }) ? (await reader.read({ input: drugi, blokovi: true })).value : null;
+        if (e) tekst.set(url, `${tekst.get(url)}\n${cijeli(e)}`);
       }
     }
     reader.close();

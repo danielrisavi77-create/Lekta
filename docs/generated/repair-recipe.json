@@ -15281,6 +15281,38 @@
     ]
   },
   {
+    "id": "de-ruprecht-karls-universitat-heidelberg-theologie-seminarski",
+    "label": "Liberal Arts Faculty of Theology (DE), Ruprecht-Karls-Universität Heidelberg · seminarski rad",
+    "unitId": "de-ruprecht-karls-universitat-heidelberg-theologie",
+    "status": "partial",
+    "workTypes": [
+      "seminar"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
     "id": "de-technische-hochschule-brandenburg-informatik-diplomski",
     "label": "Fachbereich Informatik und Medien, Technische Hochschule Brandenburg · magistarski rad",
     "unitId": "de-technische-hochschule-brandenburg-informatik",
@@ -52693,6 +52725,70 @@
     "id": "it-conservatorio-di-musica-nino-rota-sve-zavrsni",
     "label": "Conservatorio di Musica Nino Rota · završni rad",
     "unitId": "it-conservatorio-di-musica-nino-rota-sve",
+    "status": "partial",
+    "workTypes": [
+      "final"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "it-conservatorio-di-musica-umberto-giordano-sve-diplomski",
+    "label": "Conservatorio di Musica Umberto Giordano · magistarski rad",
+    "unitId": "it-conservatorio-di-musica-umberto-giordano-sve",
+    "status": "partial",
+    "workTypes": [
+      "graduate"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "it-conservatorio-di-musica-umberto-giordano-sve-zavrsni",
+    "label": "Conservatorio di Musica Umberto Giordano · završni rad",
+    "unitId": "it-conservatorio-di-musica-umberto-giordano-sve",
     "status": "partial",
     "workTypes": [
       "final"
