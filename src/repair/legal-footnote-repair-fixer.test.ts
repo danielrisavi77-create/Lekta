@@ -79,3 +79,37 @@ describe('potvrđeni broj op. cit. u zasebnom Word runu', () => {
     expect(run(xml.replace('bookmarkEnd w:id="6"','bookmarkEnd w:id="8"')).applied).toBe(false);
   });
 });
+
+describe('više ručnih oznaka u istom odlomku', () => {
+  const text = 'Tekst 1 i 12.';
+  const input = {
+    ...parts,
+    documentXml: parts.documentXml.replace('<w:t>.</w:t>', '<w:t xml:space="preserve"> i </w:t></w:r><w:r><w:t>12</w:t></w:r><w:r><w:t>.</w:t>'),
+    footnotesXml: parts.footnotesXml.replace('</w:footnotes>', '<w:footnote w:id="12"><w:p><w:r><w:t>Drugi izvor</w:t></w:r></w:p></w:footnote></w:footnotes>'),
+  };
+  const markers = [1, 12].map((footnoteId, index) => {
+    const start = index ? 10 : 6;
+    const end = start + String(footnoteId).length;
+    return { paragraphIndex: 1, start, end, footnoteId, anchorFingerprint: legalMarkerAnchorFingerprint(1, start, end, text), confirmed: true as const };
+  });
+  const params: LegalFootnoteRepairParams = { version: 1, markers, operations: [], bibliographyLinks: [] };
+
+  it('čuva obje oznake, razmake i redoslijed neovisno o redoslijedu potvrda', () => {
+    const result = legalFootnoteRepairFixer(input, params);
+    expect(result.applied).toBe(true);
+    expect(result.parts.documentXml.match(/<w:footnoteReference [^>]+>/g)).toEqual([
+      '<w:footnoteReference w:id="1"/>', '<w:footnoteReference w:id="12"/>',
+    ]);
+    expect(result.parts.documentXml).toContain('<w:t xml:space="preserve"> i </w:t>');
+    const visible = result.parts.documentXml.replace(/<w:footnoteReference w:id="(\d+)"\/>/g, '$1').replace(/<[^>]+>/g, '');
+    expect(visible).toBe(text);
+    expect(result.parts.footnotesXml).toBe(input.footnotesXml);
+    expect(legalFootnoteRepairFixer(input, { ...params, markers: [...markers].reverse() })).toEqual(result);
+    expect(legalFootnoteRepairFixer(result.parts, params)).toMatchObject({ applied: false, reason: 'already-ok', parts: result.parts });
+  });
+
+  it('zastarjelo sidro poništava i ostale izmjene odlomka', () => {
+    const stale = [{ ...markers[0], anchorFingerprint: 'staro' }, markers[1]];
+    expect(legalFootnoteRepairFixer(input, { ...params, markers: stale })).toMatchObject({ applied: false, reason: 'invalid-params', parts: input });
+  });
+});
