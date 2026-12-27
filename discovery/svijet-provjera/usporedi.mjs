@@ -38,7 +38,7 @@ function imenjak(url) {
   return /\.(pdf|docx?|odt|zip)$/i.test(ime) && ime.length >= 20 ? `ime:${gazdina(url)}/${ime.toLowerCase()}` : null;
 }
 
-const RAZLOZI = ['nadjeno', 'krivo presudjeno', 'vidjeno, nije procitano', 'poveznica nije vidjena', 'sken, nije ocitan', 'necitljivo', 'nije procitano', 'web nedostupan', 'fakultet nije u popisu', 'nije poznato'];
+const RAZLOZI = ['nadjeno', 'izostavljeno iz nalaza', 'krivo presudjeno', 'vidjeno, nije procitano', 'poveznica nije vidjena', 'sken, nije ocitan', 'necitljivo', 'nije procitano', 'web nedostupan', 'fakultet nije u popisu', 'nije poznato'];
 
 function indeks({ upute, webovi, stranice, sjeme, pregledano = [] }) {
   const nalazi = new Map(upute.flatMap((x) => [[kljuc(x.url), x], [`sha:${x.sha}`, x], [imenjak(x.url), x]]).filter(([k]) => k));
@@ -54,10 +54,11 @@ function presudi(uputa, fakultet, i) {
   const k = kljuc(uputa.url);
   const s = uputa.sha ? `sha:${uputa.sha}` : null;
   if (i.nalazi.has(k) || i.nalazi.has(imenjak(uputa.url)) || (s && i.nalazi.has(s))) return 'nadjeno';
-  if (i.procitano.has(k) || (s && i.procitano.has(s))) return 'krivo presudjeno';
-  // pregledano.jsonl: sto je crawler procitao i kako je presudio.
-  const z = i.pregled.get(otisak(uputa.url));
-  if (z) return { upute: 'nadjeno', mozda: 'nadjeno', ne: 'krivo presudjeno', sken: 'sken, nije ocitan', necitljivo: 'necitljivo' }[z.presuda] ?? 'vidjeno, nije procitano';
+  // stranice i pregledano nastaju prije zavrsnog filtra sredi(). Samo upute.jsonl dokazuje pogodak.
+  const stranica = i.procitano.get(k) ?? (s ? i.procitano.get(s) : undefined);
+  const z = i.pregled.get(otisak(uputa.url)) ?? stranica;
+  if (z?.presuda === 'upute' || z?.presuda === 'mozda') return 'izostavljeno iz nalaza';
+  if (z) return { ne: 'krivo presudjeno', sken: 'sken, nije ocitan', necitljivo: 'necitljivo' }[z.presuda] ?? (stranica ? 'krivo presudjeno' : 'vidjeno, nije procitano');
   if (i.vidjeno.has(k) || i.propusteno.has(k)) return 'vidjeno, nije procitano';
   // Fakultet je obidjen ako ga sjeme ima izravno ili preko zajednicke domene sveucilista.
   const adrese = [fakultet.web, uputa.url].filter(Boolean);

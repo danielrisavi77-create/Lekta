@@ -70,3 +70,16 @@ test('isti dokument na drugoj adresi istog weba je nadjen, a kratko ime ili drug
   assert.equal(ishod('fa.uni.hr/stari/Upute.pdf', 'https://fa.uni.hr/novi/Upute.pdf'), 0);
   assert.equal(ishod('fa.uni.hr/stari/Pravila_izrade_rada.pdf', 'https://fb.uni.hr/novi/Pravila_izrade_rada.pdf'), 0);
 });
+
+test('pocetna pozitivna presuda koju zavrsni filtar izostavi nije pogodak', () => {
+  const [prva, druga, treca] = mjerilo[0].fakulteti[0].upute;
+  const pregledano = [{ ...prva, presuda: 'upute' }, { ...druga, presuda: 'mozda' }, { ...treca, presuda: 'upute' }];
+  const [r] = usporedi(mjerilo, { ...podaci, stranice: [], pregledano });
+  assert.deepEqual(r.redovi.slice(0, 3).map((x) => x.razlog), ['nadjeno', 'izostavljeno iz nalaza', 'izostavljeno iz nalaza']);
+  assert.equal(r.po.nadjeno, 2); // prva po adresi, peta po otisku sadrzaja
+  assert.equal(r.po['izostavljeno iz nalaza'], 2);
+  const [bezNalaza] = usporedi(mjerilo, { ...podaci, upute: [], stranice: pregledano });
+  assert.equal(bezNalaza.po.nadjeno, 0);
+  assert.equal(bezNalaza.po['izostavljeno iz nalaza'], 3);
+  assert.equal(bezNalaza.fakultetaPogodjeno, 0);
+});
