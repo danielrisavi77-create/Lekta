@@ -2,6 +2,7 @@ pub mod adrese;
 pub mod citaj;
 pub mod dohvat;
 pub mod iskustvo;
+pub mod jedinice;
 pub mod nalazi;
 pub mod obilazak;
 pub mod preglednik;

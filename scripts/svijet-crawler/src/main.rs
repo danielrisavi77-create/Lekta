@@ -5,7 +5,7 @@ use std::io::{BufRead, BufReader, BufWriter, Write};
 use std::path::Path;
 use std::sync::{atomic::Ordering::Relaxed, Arc};
 use std::time::{Duration, Instant};
-use svijet::{dohvat::Mreza, nalazi::{razlicitih, sredi, Nalaz}, obilazak::*, preglednik::Preglednik, raspored::Odmor, rjecnik::{Presuda, Rjecnik}};
+use svijet::{dohvat::Mreza, jedinice::{jedinica, preuzmi, udruzi, vlasnici}, nalazi::{razlicitih, sredi, Nalaz}, obilazak::*, preglednik::Preglednik, raspored::Odmor, rjecnik::{Presuda, Rjecnik}};
 
 fn citaj<T: serde::de::DeserializeOwned>(p: &Path) -> Vec<T> {
     std::fs::File::open(p).map(|f| BufReader::new(f).lines().map_while(Result::ok).filter_map(|l| serde_json::from_str(&l).ok()).collect()).unwrap_or_default()
@@ -19,26 +19,27 @@ async fn main() -> std::io::Result<()> {
     let izlaz = opcija("--izlaz").expect("--izlaz");
     let izlaz = Path::new(&izlaz);
     std::fs::create_dir_all(izlaz)?;
-    let mut ustanove: Vec<Ustanova> = citaj(Path::new(&opcija("--sjeme").expect("--sjeme")));
+    let mut ustanove = udruzi(citaj(Path::new(&opcija("--sjeme").expect("--sjeme"))));
     let (mut staro, mut krug) = (HashMap::<String, Vec<Zapis>>::new(), 1);
-    if let Some(s) = opcija("--stanje") { for z in citaj::<Zapis>(&Path::new(&s).join("stranice.jsonl")) { krug = krug.max(z.krug + 1); staro.entry(z.ustanova.clone()).or_default().push(z) } }
+    if let Some(s) = opcija("--stanje") { let z = citaj::<Zapis>(&Path::new(&s).join("stranice.jsonl")); krug = z.iter().map(|z| z.krug + 1).max().unwrap_or(1); staro = preuzmi(z, &ustanove); }
     // Webovi koji odmaraju ne dobivaju nijedan zahtjev; `--odmah` preskace odmor procitanih, ali ne i onih koji su robota odbili.
     let (sada, odmah) = (std::time::SystemTime::now().duration_since(std::time::UNIX_EPOCH).map_or(0, |d| d.as_secs()), a.iter().any(|x| x == "--odmah"));
     let odmori: Arc<HashMap<String, Odmor>> = Arc::new(opcija("--stanje").map(|s| citaj::<Odmor>(&Path::new(&s).join("odmor.jsonl"))).unwrap_or_default().into_iter().map(|o| (o.id.clone(), o)).collect());
     if let Some(s) = opcija("--stanje") {
         let mut kandidati = HashMap::<String, Vec<String>>::new();
         for k in citaj::<Kandidat>(&Path::new(&s).join("rezerva.jsonl")).into_iter().filter(|k| !k.rucno && k.ocjena >= 8) { kandidati.entry(k.ustanova).or_default().push(k.url) }
-        for u in &mut ustanove { u.kandidati = kandidati.remove(&u.id).unwrap_or_default() }
+        for u in &mut ustanove { u.kandidati = std::iter::once(&u.id).chain(u.jos.iter().map(|j| &j.0)).filter_map(|id| kandidati.remove(id)).flatten().collect() }
     }
     let istodobno = broj("--istodobno", 1000);
     let postavke = Postavke { ukupno: broj("--ukupno", 1500), zahtjeva: broj("--zahtjeva", 60), po_hostu: broj("--po-hostu", 30), hostova: broj("--hostova", 8), rok: Duration::from_secs(broj("--rok", 240) as u64), razmak: Duration::from_secs(1), proba: false, krug };
     let jezgri = std::thread::available_parallelism().map_or(4, |n| n.get());
     let preglednik = opcija("--preglednik").and_then(|p| Preglednik::pokreni("node", &[&p, "6"], 6).map_err(|e| eprintln!("bez preglednika: {e}")).ok());
     let o = Arc::new(Okolina { mreza: Mreza::nova(istodobno, Duration::from_millis(1000), Duration::from_secs(30), false), rjecnik: Rjecnik::novi(), citaca: tokio::sync::Semaphore::new(jezgri * 3), postavke, preglednik });
-    let (t, n) = (Instant::now(), ustanove.len());
-    let redom: Vec<(String, Vec<String>)> = ustanove.iter().map(|u| (u.id.clone(), u.uz.clone())).collect();
+    let (t, n) = (Instant::now(), ustanove.iter().map(|u| 1 + u.jos.len()).sum::<usize>());
+    let jos: HashMap<String, Vec<(String, String)>> = ustanove.iter().map(|u| (u.id.clone(), u.jos.clone())).collect();
+    let redom: Vec<(String, Vec<String>)> = ustanove.iter().flat_map(|u| std::iter::once((u.id.clone(), u.uz.clone())).chain(u.jos.iter().map(|j| (j.0.clone(), vec![])))).collect();
     let pocetne: HashMap<String, String> = ustanove.iter().map(|u| (u.id.clone(), u.url.clone())).collect();
-    let jezici: HashMap<String, String> = ustanove.iter().map(|u| (u.id.clone(), u.jezik.clone())).collect();
+    let jezici: HashMap<String, String> = ustanove.iter().flat_map(|u| std::iter::once(&u.id).chain(u.jos.iter().map(|j| &j.0)).map(|id| (id.clone(), u.jezik.clone()))).collect();
     let mut stranice = BufWriter::new(std::fs::File::create(izlaz.join("stranice.jsonl"))?);
     let mut webovi = BufWriter::new(std::fs::File::create(izlaz.join("webovi.jsonl"))?);
     let mut upute = BufWriter::new(std::fs::File::create(izlaz.join("upute.jsonl"))?);
@@ -53,13 +54,16 @@ async fn main() -> std::io::Result<()> {
             _ = sat.tick() => { let z = o.mreza.broj.zahtjeva.load(Relaxed); krivulja.push((t.elapsed().as_secs(), z)); eprintln!("{:>4} s  {gotovo}/{n}  zahtjeva {z}  u letu {}", t.elapsed().as_secs(), o.mreza.broj.u_letu.load(Relaxed)) }
             r = tok.next() => {
                 let Some(r) = r else { break };
-                gotovo += 1;
                 let Ok(mut r) = r else { eprintln!("ustanova je pala"); continue };
                 let prije = odmori.get(&r.id);
                 if let Some(x) = if r.odmara { prije.cloned() } else { Odmor::nakon(prije, &r, &pocetne[&r.id], sada) } { writeln!(odmor, "{}", serde_json::to_string(&x)?)? }
-                for z in std::mem::take(&mut r.zapisi) {
+                gotovo += 1 + jos[&r.id].len();
+                for (id, url) in &jos[&r.id] { ishodi.insert(id.clone(), jedinica(&r, id, url)); }
+                let zapisi = std::mem::take(&mut r.zapisi);
+                let cije = vlasnici(&zapisi, &jos[&r.id]);
+                for (z, cija) in zapisi.into_iter().zip(cije) {
                     writeln!(stranice, "{}", serde_json::to_string(&z)?)?;
-                    if let Some(presuda @ (Presuda::Upute | Presuda::Mozda | Presuda::Sken | Presuda::Vanjsko)) = z.presuda { nalazi.push(Nalaz { ustanova: r.id.clone(), drzava: r.drzava.clone(), url: z.url, naziv: z.naziv, vrsta: z.vrsta, presuda, sha: z.sha }) }
+                    if let Some(presuda @ (Presuda::Upute | Presuda::Mozda | Presuda::Sken | Presuda::Vanjsko)) = z.presuda { nalazi.push(Nalaz { ustanova: cija.unwrap_or_else(|| r.id.clone()), drzava: r.drzava.clone(), url: z.url, naziv: z.naziv, vrsta: z.vrsta, presuda, sha: z.sha }) }
                 }
                 ishodi.insert(r.id.clone(), r);
             }

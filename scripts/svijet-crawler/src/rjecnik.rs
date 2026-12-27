@@ -235,6 +235,15 @@ mod tests {
         let predlozak = "ZAVRŠNI RAD Ime Prezime Zagreb. ZAVRŠNI RAD Mentor Student. Izjavljujem da sam ovaj rad izradio samostalno koristeći znanja stečena tijekom studija i navedenu literaturu. SADRŽAJ POPIS SLIKA POPIS TABLICA SAŽETAK SUMMARY UVOD Podnaslov uvoda NASLOV POGLAVLJA ZAKLJUČAK LITERATURA PRILOZI ";
         assert_eq!((r.za("hr").presudi(predlozak, 10), r.za("hr").presudi(&format!("{predlozak} font  prored  margin "), 10)), (Presuda::Ne, Presuda::Upute));
     }
+    /// Objave ocjena ima na tisuce, a "zavrsni ispit" i "predlog ocjena" zvuce kao predlozak zavrsnog rada.
+    #[test]
+    fn rezultati_ispita_nisu_upute() {
+        let r = Rjecnik::novi();
+        for (j, n) in [("cnr", "rezultati-zavrsnog-ispita-i-predlog-ocjena"), ("cnr", "bodovno-stanje-sa-predlogom-ocjena-nakon-zavrsnog-ispita"), ("sr", "Резултати завршног испита и предлог оцена"), ("hr", "Rezultati popravnog završnog ispita"), ("sl", "Rezultati izpita iz predmeta Diplomsko delo"), ("hu", "Záróvizsga eredmények szabályzat")] {
+            assert_eq!((r.za(j).stranica(n, ""), r.za(j).dokument(n, "", false)), (0, 0), "{n}");
+        }
+        for (j, n) in [("cnr", "uputstvo-za-izradu-zavrsnog-ispita"), ("cnr", "smjernice-za-pisanje-master-rada"), ("hr", "Predložak završnog rada")] { assert_eq!(r.za(j).stranica(n, ""), 10, "{n}") }
+    }
     #[test]
     fn srodni_jezici() {
         let r = Rjecnik::novi();

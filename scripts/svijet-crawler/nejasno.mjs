@@ -11,13 +11,30 @@ import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { imaIme } from '../../discovery/svijet/osobe.mjs';
+import { svedi } from '../../discovery/svijet/pojmovi.mjs';
 import { oblikovanje } from '../../discovery/svijet/pretrazi.mjs';
 import { createFetcher } from '../source-watch/fetcher.mjs';
 import { looksPersonal } from '../source-watch/extract.mjs';
 import { createReader } from '../source-watch/reader.mjs';
 
 const ODLOMAK = 280;
-const ODLOMAKA = 4;
+const ODLOMAKA = 24;
+const NAJVISE = 8000;
+
+/** Provjera posjetitelja koju je crawler procitao kao tekst; nema se sto presuditi. */
+const PROVJERA = /request is being verified|just a moment|checking your browser|verify you are human/i;
+export const jeProvjera = (tekst) => tekst.length < 3000 && PROVJERA.test(tekst);
+
+const KONTAKT = /@|\b(?:tel|oib|jmbag|emšo|jmbg)\b/i;
+const TITULA = /(?<!\p{L})(?:[Pp]rof|[Dd]oc|[Dd]r|[Mm]r|[Mm]ag)\.\s*(?:\p{Ll}+\.\s*)*\p{Lu}\p{L}+\s+\p{Lu}/u;
+const NIZ_VELIKIH = /\p{Lu}\p{L}+(?:[\s,]+\p{Lu}\p{L}+)+/gu;
+/** Osoba je ime i prezime velikim slovom: slovensko "ali" (ili) i glagol "ima" nisu imena, pa ne ruse odlomak. */
+export const imenujeOsobu = (t, host = '') => KONTAKT.test(t) || TITULA.test(t)
+  || (t.match(NIZ_VELIKIH) ?? []).some((n) => looksPersonal(n) || imaIme(n, host));
+
+/** Sto `oblikovanje` ne broji jer sam ne dokazuje pravilo, a pregledavatelju ga pokazuje: opseg, jedinice, citiranje, prilozi. */
+const TRAG = /terjedel|\boldal|hivatkoz|leutes|karakter|obseg|velikost|pisav|navajanj|navodenj|citat|naslovnic|naslovn[aeiou]* stran|koric|formata? a4|\d+ ?(?:cm|mm|pt|stran|str\b|kartic|znak)/;
+const trag = (t) => oblikovanje(t).length + (TRAG.test(svedi(t)) ? 1 : 0);
 
 /** Odlomci do ODLOMAK znakova, rezani na kraju recenice ili retka; odlomak s imenom osobe ispada cijeli. */
 export function odlomci(tekst, host = '') {
@@ -25,19 +42,24 @@ export function odlomci(tekst, host = '') {
   for (const dio of tekst.split(/(?<=[.;:!?])\s+|\n+/).map((d) => d.replace(/\s+/g, ' ').trim()).filter(Boolean)) {
     for (let i = 0; i < dio.length; i += ODLOMAK) {
       const komad = dio.slice(i, i + ODLOMAK);
-      if (looksPersonal(komad) || imaIme(komad, host)) { van.push(null); continue; }
+      if (imenujeOsobu(komad, host)) { van.push(null); continue; }
       if (van.at(-1) && van.at(-1).length + komad.length < ODLOMAK) van.push(`${van.pop()} ${komad}`); else van.push(komad);
     }
   }
   return van.filter(Boolean);
 }
 
-/** Pocetak dokumenta i najvise ODLOMAKA odlomaka koji spominju najvise oznaka izgleda, redom kojim stoje. */
+/** Pocetak i odlomci s najvise tragova izgleda, svaki sa susjedima, redom kojim stoje i najvise NAJVISE znakova. */
 export function izdvoji(tekst, host) {
-  const [pocetak, ...ostali] = odlomci(tekst, host);
-  const najbolji = ostali.map((t, i) => ({ t, i, n: oblikovanje(t).length })).filter((x) => x.n)
-    .sort((a, b) => b.n - a.n || a.i - b.i).slice(0, ODLOMAKA).sort((a, b) => a.i - b.i);
-  return [pocetak, ...najbolji.map((x) => x.t)].filter(Boolean);
+  const svi = odlomci(tekst, host);
+  const najbolji = svi.map((t, i) => ({ i, n: trag(t) })).filter((x) => x.n).sort((a, b) => b.n - a.n || a.i - b.i).slice(0, ODLOMAKA);
+  const uzeti = new Set([0]);
+  let znakova = svi[0]?.length ?? 0;
+  for (const i of najbolji.flatMap((x) => [x.i, x.i + 1, x.i - 1])) {
+    if (!svi[i] || uzeti.has(i) || znakova + svi[i].length > NAJVISE) continue;
+    uzeti.add(i); znakova += svi[i].length;
+  }
+  return [...uzeti].sort((a, b) => a - b).map((i) => svi[i]).filter(Boolean);
 }
 
 /** Isti sadrzaj na vise adresa pregledava se jednom. */
@@ -68,7 +90,7 @@ async function dohvatiSve(mapa, izlaz, rokMs) {
   const fetcher = createFetcher({ budgetMs: rokMs, ...(proxy && { resolveHost: async () => [] }) });
   const reader = createReader();
   const van = [];
-  const zbroj = { nejasnih: red.length, procitano: 0, nedostupno: 0, sken: 0 };
+  const zbroj = { nejasnih: red.length, procitano: 0, nedostupno: 0, provjera: 0, sken: 0 };
   let i = 0;
   const radnik = async () => {
     while (i < red.length) {
@@ -76,6 +98,7 @@ async function dohvatiSve(mapa, izlaz, rokMs) {
       if (z.sken) { zbroj.sken += 1; continue; }
       const got = await fetcher.get(z.url).catch(() => ({ kind: 'greska' }));
       const doc = got.kind === 'dohvaceno' ? (await reader.read({ input: got }).catch(() => ({}))).value : null;
+      if (doc && jeProvjera(doc.text)) { zbroj.provjera += 1; continue; }
       const dijelovi = doc ? izdvoji(doc.text, new URL(z.url).hostname) : [];
       if (!dijelovi.length) { zbroj.nedostupno += 1; continue; }
       zbroj.procitano += 1;
