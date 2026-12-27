@@ -31,9 +31,20 @@ impl Odmor {
     }
 }
 
+/// Web koji se nije javio zbog mreze, a ne zato sto odbija robota: kasnije zna raditi kao i inace.
+pub fn prolazno(i: &Ishod) -> bool {
+    !i.odmara && ["isteklo vrijeme", "prazan odgovor", "HTTP 5", "Connection re", "connection closed"].iter().any(|x| i.stanje.starts_with(x))
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
+    #[test]
+    fn ponavlja_se_samo_kvar_mreze() {
+        for s in ["isteklo vrijeme", "HTTP 503", "Connection reset by peer (os error 104)", "prazan odgovor"] { assert!(prolazno(&ishod(s, false)), "{s}") }
+        for s in ["u redu", ZASTITA, "HTTP 403", "HTTP 429", "robots.txt ne dopusta", "certifikat", "ime ne postoji"] { assert!(!prolazno(&ishod(s, false)), "{s}") }
+        assert!(!prolazno(&Ishod { odmara: true, ..ishod("HTTP 503", false) }));
+    }
     fn ishod(stanje: &str, dovrseno: bool) -> Ishod { Ishod { id: "u".into(), stanje: stanje.into(), dovrseno, ..Default::default() } }
 
     #[test]

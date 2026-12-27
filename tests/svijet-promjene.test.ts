@@ -38,6 +38,31 @@ describe('dojava samo kad se pravilnik promijeni', () => {
     expect(t).not.toMatch(/@netko|<img|zlo\.example/);
   });
 
+  it('oznacava preporuku, nejasan opseg i nesklad vrste rada bez potvrde pravila', () => {
+    const font = { ...v(['Arial']), citat: 'Preporučeni font za tekst završnog rada je Arial', nejasno: true };
+    const t = izvjestaj(razlika([], [dok({ naslov: 'Upute za pisanje magistarskog rada', pravila: { font } })]));
+    expect(t).toContain('preporuka');
+    expect(t).toContain('nejasan opseg');
+    expect(t).toContain('provjeri vrstu rada');
+    const obveza = { ...v(12), citat: 'Tekst diplomskog rada mora biti veličine 12' };
+    const isto = izvjestaj(razlika([], [dok({ naslov: 'Upute za diplomski rad', pravila: { velicina: obveza } })]));
+    expect(isto).not.toMatch(/preporuka|nejasan opseg|provjeri vrstu rada/);
+  });
+
+  it('nepročitana vrijednost ne dokazuje da je fakultet ukinuo pravilo', () => {
+    const t = izvjestaj(razlika([dok()], [dok({ sha256: '2', pravila: {} })]));
+    expect(t).toContain('1,5 → nije pronađeno, provjeri izvor');
+    expect(t).not.toContain('nije navedeno');
+    expect(razlika([dok()], [dok({ sha256: '2', zapreka: 'timeout', pravila: {} })])).toEqual([]);
+  });
+
+  it('stariji dokument oznacava i kad noviji nije promijenjen, samo za isti fakultet', () => {
+    const verzija = (godina: number) => dok({ naslov: 'Upute za izradu diplomskog rada ' + godina, url: 'https://a.example/upute-diplomski-' + godina + '.pdf', sha256: String(godina) });
+    const noviji = verzija(2026);
+    expect(izvjestaj(razlika([noviji], [noviji, verzija(2024)]))).toContain('postoji novija inačica');
+    expect(izvjestaj(razlika([], [noviji, { ...verzija(2024), id: 'xx-b' }]))).not.toContain('postoji novija inačica');
+  });
+
   it('dokument koji pretraga ovaj put nije nasla ostaje na popisu', () => {
     const d = (url: string, sha256 = url) => ({ url, sha256 });
     const spoj = zadrziPoznato({ dokumenti: [d('https://a.example/1.pdf'), d('https://a.example/2.pdf')] }, { zapreka: 'timeout', dokumenti: [d('https://a.example/1.pdf')] });

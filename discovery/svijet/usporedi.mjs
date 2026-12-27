@@ -12,6 +12,8 @@ import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync } from '
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { githubApi, publish } from '../../scripts/source-watch/objavi.mjs';
+import { inacice } from '../../scripts/svijet-crawler/inacice.mjs';
+import { svedi } from './pojmovi.mjs';
 
 const MAPA = dirname(fileURLToPath(import.meta.url));
 const GRANA = 'svijet/pregled';
@@ -19,10 +21,22 @@ const NASLOV = 'Promjene pravilnika fakulteta';
 const NAZIVI = { font: 'font', velicina: 'veličina slova', prored: 'prored', margine: 'margine' };
 const NAJVISE = 60_000;
 
-const tekst = (polje, v) => (v === undefined ? 'nije navedeno' : polje === 'margine' ? `gore ${v.gore}, dolje ${v.dolje}, lijevo ${v.lijevo}, desno ${v.desno} cm` : [v].flat().join(' ili ')).replace(/(\d)\.(\d)/g, '$1,$2');
+const tekst = (polje, v) => (v === undefined ? 'nije pronađeno' : polje === 'margine' ? `gore ${v.gore}, dolje ${v.dolje}, lijevo ${v.lijevo}, desno ${v.desno} cm` : [v].flat().join(' ili ')).replace(/(\d)\.(\d)/g, '$1,$2');
 /** Naziv i citat dolaze s tudje stranice: u opisu PR-a ne smiju postati poveznica, spomen osobe ni HTML. */
 const cisto = (s) => String(s ?? '').replace(/[<>`|[\]\\*_#]/g, ' ').replace(/@/g, '(at)').replace(/https?:\/\/\S+/g, '').replace(/\s+/g, ' ').trim().slice(0, 200);
 const adresa = (u) => (/^https?:\/\/[^\s<>]+$/.test(u) ? `<${u}>` : '');
+
+// Oznake sluze citatelju dojave. Izostanak oznake nije dokaz da je uvjet obvezan ili da dokument vrijedi.
+const VRSTE = [/\b(?:doktors|disertacij|doctoral|phd)/, /\b(?:master|magistars|diplomsk)/, /\b(?:zavrsn|bachelor|final paper)/, /\bseminar/];
+function oprez(naslov, pravilo) {
+  const citat = svedi(pravilo.citat);
+  const vrste = VRSTE.filter((v) => v.test(svedi(naslov)));
+  const oznake = [];
+  if (/\b(?:preporuc|priporoc|recommend|suggested)/.test(citat) || pravilo.preporuka) oznake.push('moguća preporuka');
+  if (pravilo.nejasno) oznake.push('nejasan opseg');
+  if (vrste.length && VRSTE.some((v) => v.test(citat) && !vrste.includes(v))) oznake.push('provjeri vrstu rada');
+  return oznake.length ? ` [${oznake.join(', ')}]` : '';
+}
 
 export function promjene(staro, novo) {
   const prije = new Map((staro?.dokumenti ?? []).map((d) => [`${d.id} ${d.url}`, d]));
@@ -31,10 +45,21 @@ export function promjene(staro, novo) {
   for (const d of novo.dokumenti) {
     const p = prije.get(`${d.id} ${d.url}`); const ima = Object.keys(d.pravila ?? {});
     if (d.nestalo) { if (p && !p.nestalo && Object.keys(p.pravila ?? {}).length) ishod.push({ vrsta: 'nestalo', d, polja: [] }); continue; }
+    if (d.zapreka) continue;
     if (!p) { if (ima.length && !(d.sha256 && poznato.has(`${d.id} ${d.sha256}`))) ishod.push({ vrsta: 'novo', d, polja: ima.map((polje) => ({ polje, sada: d.pravila[polje] })) }); continue; }
     if (!d.sha256 || !p.sha256 || p.sha256 === d.sha256) continue;
     const polja = Object.keys(NAZIVI).filter((k) => JSON.stringify(p.pravila?.[k]?.vrijednost) !== JSON.stringify(d.pravila?.[k]?.vrijednost)).map((polje) => ({ polje, prije: p.pravila?.[polje], sada: d.pravila?.[polje] }));
     if (polja.length) ishod.push({ vrsta: 'vrijednost', d, polja }); else if (ima.length) ishod.push({ vrsta: 'tekst', d, polja });
+  }
+  if (ishod.length) {
+    // Neizmijenjena verzija moze biti novija od tek otkrivene. Usporedi sve dostupne dokumente ustanove.
+    const nalazi = novo.dokumenti.filter((d) => !d.nestalo && d.sha256 && !d.zapreka && URL.canParse(d.url))
+      .map((d) => ({ vrsta: 'dokument', ustanova: d.id, naziv: d.naslov ?? '', url: d.url, sha: d.sha256 }));
+    const stariji = new Set();
+    for (const r of inacice(nalazi).redci) for (const d of r.starije) {
+      for (const url of d.oblici ?? [d.url]) stariji.add(`${r.ustanova} ${url}`);
+    }
+    for (const x of ishod) if (stariji.has(`${x.d.id} ${x.d.url}`)) x.stariji = true;
   }
   return ishod;
 }
@@ -45,9 +70,9 @@ export function izvjestaj(popis) {
   for (const [vrsta, naslov] of ODJELJCI) {
     const dio = popis.filter((x) => x.vrsta === vrsta);
     if (dio.length) redci.push('', `## ${naslov} (${dio.length})`, '');
-    for (const { d, polja } of dio) {
-      redci.push(`- **${cisto(d.naziv)}**, ${cisto(d.naslov) || 'dokument'} ${adresa(d.url)}${d.sken ? ' (sken, provjeri znamenke)' : ''}`);
-      for (const { polje, prije, sada } of polja) redci.push(`  - ${NAZIVI[polje]}: ${vrsta === 'vrijednost' ? `${tekst(polje, prije?.vrijednost)} → ` : ''}${tekst(polje, sada?.vrijednost)}${sada ? ` („${cisto(sada.citat)}”, ${cisto(sada.mjesto)})` : ''}`);
+    for (const { d, polja, stariji } of dio) {
+      redci.push(`- **${cisto(d.naziv)}**, ${cisto(d.naslov) || 'dokument'} ${adresa(d.url)}${stariji ? ' (postoji novija inačica, provjeri važenje)' : ''}${d.sken ? ' (sken, provjeri znamenke)' : ''}`);
+      for (const { polje, prije, sada } of polja) redci.push(`  - ${NAZIVI[polje]}: ${vrsta === 'vrijednost' ? `${tekst(polje, prije?.vrijednost)} → ` : ''}${tekst(polje, sada?.vrijednost)}${sada ? ` („${cisto(sada.citat)}”, ${cisto(sada.mjesto)})${oprez(d.naslov, sada)}` : ', provjeri izvor'}`);
     }
   }
   const sve = redci.join('\n').trim();
