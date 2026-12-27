@@ -1,0 +1,231 @@
+{
+ "izvori": [
+  "https://www.univie.ac.at/ueber-uns/organisationsstruktur",
+  "https://www.uibk.ac.at/de/fakultaeten/",
+  "https://www.uni-graz.at/de/universitaet/fakultaeten/"
+ ],
+ "fakulteti": [
+  {
+   "id": "at-vie-ktf",
+   "naziv": "Katholisch-Theologische Fakultät",
+   "sveuciliste": "Universität Wien",
+   "web": "https://ktf.univie.ac.at/"
+  },
+  {
+   "id": "at-vie-etf",
+   "naziv": "Evangelisch-Theologische Fakultät",
+   "sveuciliste": "Universität Wien",
+   "web": "https://etf.univie.ac.at/"
+  },
+  {
+   "id": "at-vie-juridicum",
+   "naziv": "Rechtswissenschaftliche Fakultät",
+   "sveuciliste": "Universität Wien",
+   "web": "https://juridicum.univie.ac.at/"
+  },
+  {
+   "id": "at-vie-wiwi",
+   "naziv": "Fakultät für Wirtschaftswissenschaften",
+   "sveuciliste": "Universität Wien",
+   "web": "https://wirtschaftswissenschaften.univie.ac.at/"
+  },
+  {
+   "id": "at-vie-inf",
+   "naziv": "Fakultät für Informatik",
+   "sveuciliste": "Universität Wien",
+   "web": "https://informatik.univie.ac.at/"
+  },
+  {
+   "id": "at-vie-hist",
+   "naziv": "Historisch-Kulturwissenschaftliche Fakultät",
+   "sveuciliste": "Universität Wien",
+   "web": "https://hist-kult.univie.ac.at/"
+  },
+  {
+   "id": "at-vie-philkul",
+   "naziv": "Philologisch-Kulturwissenschaftliche Fakultät",
+   "sveuciliste": "Universität Wien",
+   "web": "https://philkult.univie.ac.at/"
+  },
+  {
+   "id": "at-vie-philbild",
+   "naziv": "Fakultät für Philosophie und Bildungswissenschaft",
+   "sveuciliste": "Universität Wien",
+   "web": "https://philbild.univie.ac.at/"
+  },
+  {
+   "id": "at-vie-psy",
+   "naziv": "Fakultät für Psychologie",
+   "sveuciliste": "Universität Wien",
+   "web": "https://psychologie.univie.ac.at/"
+  },
+  {
+   "id": "at-vie-sowi",
+   "naziv": "Fakultät für Sozialwissenschaften",
+   "sveuciliste": "Universität Wien",
+   "web": "https://sowi.univie.ac.at/"
+  },
+  {
+   "id": "at-vie-math",
+   "naziv": "Fakultät für Mathematik",
+   "sveuciliste": "Universität Wien",
+   "web": "https://mathematik.univie.ac.at/"
+  },
+  {
+   "id": "at-vie-phys",
+   "naziv": "Fakultät für Physik",
+   "sveuciliste": "Universität Wien",
+   "web": "https://physik.univie.ac.at/"
+  },
+  {
+   "id": "at-vie-chem",
+   "naziv": "Fakultät für Chemie",
+   "sveuciliste": "Universität Wien",
+   "web": "https://chemie.univie.ac.at/"
+  },
+  {
+   "id": "at-vie-fgga",
+   "naziv": "Fakultät für Geowissenschaften, Geographie und Astronomie",
+   "sveuciliste": "Universität Wien",
+   "web": "https://fgga.univie.ac.at/"
+  },
+  {
+   "id": "at-vie-life",
+   "naziv": "Fakultät für Lebenswissenschaften",
+   "sveuciliste": "Universität Wien",
+   "web": "https://lifesciences.univie.ac.at/"
+  },
+  {
+   "id": "at-uibk-arch",
+   "naziv": "Fakultät für Architektur",
+   "sveuciliste": "Universität Innsbruck",
+   "web": "https://www.uibk.ac.at/de/architektur/"
+  },
+  {
+   "id": "at-uibk-bwl",
+   "naziv": "Fakultät für Betriebswirtschaft",
+   "sveuciliste": "Universität Innsbruck",
+   "web": "https://www.uibk.ac.at/de/betriebswirtschaft/"
+  },
+  {
+   "id": "at-uibk-bild",
+   "naziv": "Fakultät für Bildungswissenschaften",
+   "sveuciliste": "Universität Innsbruck",
+   "web": "https://www.uibk.ac.at/de/bildungswissenschaften/"
+  },
+  {
+   "id": "at-uibk-bio",
+   "naziv": "Fakultät für Biologie",
+   "sveuciliste": "Universität Innsbruck",
+   "web": "https://www.uibk.ac.at/de/biologie/"
+  },
+  {
+   "id": "at-uibk-chem",
+   "naziv": "Fakultät für Chemie und Pharmazie",
+   "sveuciliste": "Universität Innsbruck",
+   "web": "https://www.uibk.ac.at/de/chem-pharm/"
+  },
+  {
+   "id": "at-uibk-geo",
+   "naziv": "Fakultät für Geo- und Atmosphärenwissenschaften",
+   "sveuciliste": "Universität Innsbruck",
+   "web": "https://www.uibk.ac.at/de/geowissenschaften/"
+  },
+  {
+   "id": "at-uibk-lehr",
+   "naziv": "Fakultät für LehrerInnenbildung",
+   "sveuciliste": "Universität Innsbruck",
+   "web": "https://www.uibk.ac.at/de/lehrerinnenbildung/"
+  },
+  {
+   "id": "at-uibk-mip",
+   "naziv": "Fakultät für Mathematik, Informatik und Physik",
+   "sveuciliste": "Universität Innsbruck",
+   "web": "https://www.uibk.ac.at/de/mip/"
+  },
+  {
+   "id": "at-uibk-psy",
+   "naziv": "Fakultät für Psychologie und Sportwissenschaft",
+   "sveuciliste": "Universität Innsbruck",
+   "web": "https://www.uibk.ac.at/fakultaeten/psychologie_und_sportwissenschaft/"
+  },
+  {
+   "id": "at-uibk-sowi",
+   "naziv": "Fakultät für Soziale und Politische Wissenschaften",
+   "sveuciliste": "Universität Innsbruck",
+   "web": "https://www.uibk.ac.at/de/social-and-political-sciences/"
+  },
+  {
+   "id": "at-uibk-tech",
+   "naziv": "Fakultät für Technische Wissenschaften",
+   "sveuciliste": "Universität Innsbruck",
+   "web": "https://www.uibk.ac.at/de/techwiss/"
+  },
+  {
+   "id": "at-uibk-econ",
+   "naziv": "Fakultät für Volkswirtschaft und Statistik",
+   "sveuciliste": "Universität Innsbruck",
+   "web": "https://www.uibk.ac.at/de/econstat/"
+  },
+  {
+   "id": "at-uibk-theol",
+   "naziv": "Katholisch-Theologische Fakultät",
+   "sveuciliste": "Universität Innsbruck",
+   "web": "https://www.uibk.ac.at/theol/"
+  },
+  {
+   "id": "at-uibk-philkul",
+   "naziv": "Philologisch-Kulturwissenschaftliche Fakultät",
+   "sveuciliste": "Universität Innsbruck",
+   "web": "https://www.uibk.ac.at/fakultaeten/philologisch_kulturwissenschaftliche/"
+  },
+  {
+   "id": "at-uibk-philhist",
+   "naziv": "Philosophisch-Historische Fakultät",
+   "sveuciliste": "Universität Innsbruck",
+   "web": "https://www.uibk.ac.at/de/phil-hist/"
+  },
+  {
+   "id": "at-uibk-rewi",
+   "naziv": "Rechtswissenschaftliche Fakultät",
+   "sveuciliste": "Universität Innsbruck",
+   "web": "https://www.uibk.ac.at/rewi/"
+  },
+  {
+   "id": "at-graz-gewi",
+   "naziv": "Geisteswissenschaften",
+   "sveuciliste": "Universität Graz",
+   "web": "https://gewi.uni-graz.at/de/"
+  },
+  {
+   "id": "at-graz-theol",
+   "naziv": "Katholische Theologie",
+   "sveuciliste": "Universität Graz",
+   "web": "https://theol.uni-graz.at/de/"
+  },
+  {
+   "id": "at-graz-nawi",
+   "naziv": "Naturwissenschaften",
+   "sveuciliste": "Universität Graz",
+   "web": "https://nawi.uni-graz.at/de/"
+  },
+  {
+   "id": "at-graz-rewi",
+   "naziv": "Rechtswissenschaften",
+   "sveuciliste": "Universität Graz",
+   "web": "https://rewi.uni-graz.at/de/"
+  },
+  {
+   "id": "at-graz-sowi",
+   "naziv": "Sozial- und Wirtschaftswissenschaften",
+   "sveuciliste": "Universität Graz",
+   "web": "https://sowi.uni-graz.at/de/"
+  },
+  {
+   "id": "at-graz-urbi",
+   "naziv": "Umwelt- Regional- und Bildungswissenschaften",
+   "sveuciliste": "Universität Graz",
+   "web": "https://urbi.uni-graz.at/de/"
+  }
+ ]
+}

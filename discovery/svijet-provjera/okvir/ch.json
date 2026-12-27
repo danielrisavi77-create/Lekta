@@ -1,0 +1,123 @@
+{
+ "izvori": [
+  "https://www.unilu.ch/",
+  "https://www.unifr.ch/home/de/",
+  "https://www.unil.ch/unil/fr/home.html"
+ ],
+ "fakulteti": [
+  {
+   "id": "ch-lu-tf",
+   "naziv": "Theologische Fakultät",
+   "sveuciliste": "Universität Luzern",
+   "web": "https://www.unilu.ch/fakultaeten/tf/uebersicht/"
+  },
+  {
+   "id": "ch-lu-ksf",
+   "naziv": "Kultur- und Sozialwissenschaftliche Fakultät",
+   "sveuciliste": "Universität Luzern",
+   "web": "https://www.unilu.ch/fakultaeten/ksf/uebersicht/"
+  },
+  {
+   "id": "ch-lu-rf",
+   "naziv": "Rechtswissenschaftliche Fakultät",
+   "sveuciliste": "Universität Luzern",
+   "web": "https://www.unilu.ch/fakultaeten/rf/uebersicht/"
+  },
+  {
+   "id": "ch-lu-wf",
+   "naziv": "Wirtschaftswissenschaftliche Fakultät",
+   "sveuciliste": "Universität Luzern",
+   "web": "https://www.unilu.ch/fakultaeten/wf/uebersicht/"
+  },
+  {
+   "id": "ch-lu-gmf",
+   "naziv": "Fakultät für Gesundheitswissenschaften und Medizin",
+   "sveuciliste": "Universität Luzern",
+   "web": "https://www.unilu.ch/fakultaeten/gmf/uebersicht/"
+  },
+  {
+   "id": "ch-lu-vpf",
+   "naziv": "Fakultät für Verhaltenswissenschaften und Psychologie",
+   "sveuciliste": "Universität Luzern",
+   "web": "https://www.unilu.ch/fakultaeten/vpf/uebersicht/"
+  },
+  {
+   "id": "ch-fr-theo",
+   "naziv": "Theologische Fakultät",
+   "sveuciliste": "Université de Fribourg / Universität Freiburg",
+   "web": "https://www.unifr.ch/theo"
+  },
+  {
+   "id": "ch-fr-ius",
+   "naziv": "Rechtswissenschaftliche Fakultät",
+   "sveuciliste": "Université de Fribourg / Universität Freiburg",
+   "web": "https://www.unifr.ch/ius"
+  },
+  {
+   "id": "ch-fr-ses",
+   "naziv": "Wirtschafts- und Sozialwissenschaftliche Fakultät",
+   "sveuciliste": "Université de Fribourg / Universität Freiburg",
+   "web": "https://www.unifr.ch/ses"
+  },
+  {
+   "id": "ch-fr-lettres",
+   "naziv": "Philosophische Fakultät",
+   "sveuciliste": "Université de Fribourg / Universität Freiburg",
+   "web": "https://www.unifr.ch/lettres"
+  },
+  {
+   "id": "ch-fr-eduform",
+   "naziv": "Fakultät für Erziehungs- und Bildungswissenschaften",
+   "sveuciliste": "Université de Fribourg / Universität Freiburg",
+   "web": "https://www.unifr.ch/eduform/de/"
+  },
+  {
+   "id": "ch-fr-scimed",
+   "naziv": "Mathematisch- Naturwissenschaftliche und Medizinische Fakultät",
+   "sveuciliste": "Université de Fribourg / Universität Freiburg",
+   "web": "https://www.unifr.ch/scimed/"
+  },
+  {
+   "id": "ch-unil-ftsr",
+   "naziv": "Faculté de théologie et de sciences des religions",
+   "sveuciliste": "Université de Lausanne",
+   "web": "https://www.unil.ch/ftsr/fr/home.html"
+  },
+  {
+   "id": "ch-unil-fdca",
+   "naziv": "Faculté de droit, des sciences criminelles et d'administration publique",
+   "sveuciliste": "Université de Lausanne",
+   "web": "https://www.unil.ch/fdca/fr/home.html"
+  },
+  {
+   "id": "ch-unil-lettres",
+   "naziv": "Faculté des lettres",
+   "sveuciliste": "Université de Lausanne",
+   "web": "https://www.unil.ch/lettres/fr/home.html"
+  },
+  {
+   "id": "ch-unil-ssp",
+   "naziv": "Faculté des sciences sociales, politiques, du sport et de psychologie",
+   "sveuciliste": "Université de Lausanne",
+   "web": "https://www.unil.ch/ssp/fr/home.html"
+  },
+  {
+   "id": "ch-unil-hec",
+   "naziv": "Faculté des hautes études commerciales",
+   "sveuciliste": "Université de Lausanne",
+   "web": "https://www.unil.ch/hec/fr/home.html"
+  },
+  {
+   "id": "ch-unil-fgse",
+   "naziv": "Faculté des géosciences et de l'environnement",
+   "sveuciliste": "Université de Lausanne",
+   "web": "https://www.unil.ch/fgse/fr/home.html"
+  },
+  {
+   "id": "ch-unil-fbm",
+   "naziv": "Faculté de biologie et de médecine",
+   "sveuciliste": "Université de Lausanne",
+   "web": "https://www.unil.ch/fbm/fr/home.html"
+  }
+ ]
+}
