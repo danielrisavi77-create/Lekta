@@ -29,7 +29,7 @@ describe('generator: proizvodi ciljanu klasu ulaza', () => {
   it('svaka klasa ulaza cini znacajan udio uzorka, ali ne cijeli uzorak', () => {
     const sample = fc.sample(docModelArb, { numRuns: 400, seed: 7 });
     const share = (k: keyof ModelClasses) => sample.filter((m) => classify(m)[k]).length / sample.length;
-    const klase = ['field', 'emptyRun', 'multiSection', 'footnote', 'nbsp', 'tab', 'br', 'noBreakHyphen', 'lineOverride', 'emptyPair'] as const;
+    const klase = ['field', 'emptyRun', 'multiSection', 'footnote', 'nbsp', 'tab', 'br', 'noBreakHyphen', 'lineOverride', 'emptyPair', 'cover', 'table', 'bibliography'] as const;
     for (const k of klase) {
       expect(share(k), `udio klase ${k}`).toBeGreaterThanOrEqual(0.15);
       expect(share(k), `klasa ${k} ne smije biti svugdje`).toBeLessThan(1);
