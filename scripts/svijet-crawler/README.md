@@ -64,6 +64,14 @@ Raspored (`src/raspored.rs`, `odmor.jsonl`): web procitan do kraja opet je na re
 (403, 429, provjera posjetitelja) nakon 3, pa 6, 12 i 24 dana. Dok odmara ne dobiva nijedan zahtjev, a prijasnji nalazi
 ostaju. `--odmah` (u workflowu `odmah`) preskace odmor procitanih webova, nikad onih koji su odbili.
 
+Poslije kruga:
+
+- `inacice.mjs <izlaz>`: `inacice.jsonl` povezuje godisnje inacice istog dokumenta i kaze koja je najnovija. Nista ne
+  brise, a kad nije sigurno pise `nejasno`.
+- `rezerva.mjs <izlaz> <sjeme> <izlaz/rezerva.jsonl>`: za ustanove bez ijedne upute trazi adrese u javnom popisu Common
+  Crawla. Uzima samo adrese; crawler ih iduci krug (iz `--stanje`) cita s pravog weba po istim pravilima. Adrese weba
+  koji se brani od robota (`rucno`) ne dohvaca nitko osim covjeka.
+
 Ustanova na poddomeni (`grf.unizg.hr`) dobiva samo nalaze sa svog weba, a sveuciliste (`unizg.hr`) sa svih svojih poddomena.
 Isti dokument zato moze stajati i uz fakultet i uz njegovo sveuciliste. Odsjeci koji dijele isti host ne razlikuju se.
 

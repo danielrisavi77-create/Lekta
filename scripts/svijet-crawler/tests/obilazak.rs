@@ -75,7 +75,7 @@ fn s_granicama(krug: u32, ukupno: usize, zahtjeva: usize) -> Arc<Okolina> {
 #[tokio::test]
 async fn pristojan_obilazak_i_drugi_krug() {
     let (url, dnevnik) = posluzitelj(true).await;
-    let u = Ustanova { id: "u".into(), drzava: "HR".into(), jezik: "en".into(), url, uz: vec![] };
+    let u = Ustanova { id: "u".into(), drzava: "HR".into(), jezik: "en".into(), url, uz: vec![], kandidati: vec![] };
     let prvi = obidi(u.clone(), vec![], okolina(1)).await;
     assert_eq!((prvi.stanje.as_str(), prvi.upute), ("u redu", 1), "{prvi:?}");
     assert!(prvi.zapisi.iter().any(|z| z.url.ends_with("/thesis") && z.presuda == Some(Presuda::Upute)));
@@ -105,7 +105,7 @@ async fn pristojan_obilazak_i_drugi_krug() {
 async fn granica_po_hostu_i_za_ustanovu() {
     for (ukupno, po_hostu, najvise) in [(20, 2, 3), (2, 20, 2)] {
         let (url, dnevnik) = posluzitelj(true).await;
-        let u = Ustanova { id: "u".into(), drzava: "HR".into(), jezik: "en".into(), url, uz: vec![] };
+        let u = Ustanova { id: "u".into(), drzava: "HR".into(), jezik: "en".into(), url, uz: vec![], kandidati: vec![] };
         obidi(u, vec![], s_granicama(1, ukupno, po_hostu)).await;
         // `robots.txt` se broji ustanovi, ali ne hostu.
         assert_eq!(dnevnik.lock().unwrap().len(), najvise, "ukupno {ukupno}, po hostu {po_hostu}");
@@ -115,7 +115,7 @@ async fn granica_po_hostu_i_za_ustanovu() {
 #[tokio::test]
 async fn spora_pretraga_ne_odbacuje_web() {
     let (url, dnevnik) = posluzitelj(false).await;
-    let u = Ustanova { id: "u".into(), drzava: "HR".into(), jezik: "en".into(), url, uz: vec![] };
+    let u = Ustanova { id: "u".into(), drzava: "HR".into(), jezik: "en".into(), url, uz: vec![], kandidati: vec![] };
     obidi(u, vec![], okolina(1)).await;
     let d = dnevnik.lock().unwrap();
     assert!(d.iter().any(|x| x.1 == "/info"), "obicne stranice citaju se i kad pretraga ne odgovara: {d:?}");
@@ -123,7 +123,7 @@ async fn spora_pretraga_ne_odbacuje_web() {
 
 async fn obilazak_puta(put: &str) -> Vec<String> {
     let (url, dnevnik) = posluzitelj(true).await;
-    let u = Ustanova { id: "u".into(), drzava: "HR".into(), jezik: "en".into(), url: format!("{}{put}/", url), uz: vec![] };
+    let u = Ustanova { id: "u".into(), drzava: "HR".into(), jezik: "en".into(), url: format!("{}{put}/", url), uz: vec![], kandidati: vec![] };
     obidi(u, vec![], s_granicama(1, 60, 60)).await;
     let d = dnevnik.lock().unwrap();
     d.iter().map(|x| x.1.clone()).collect()
@@ -154,7 +154,7 @@ async fn obidi_s_preglednikom(put: &str, preglednik: Option<Preglednik>) -> (Ish
     let mut o = Arc::into_inner(s_granicama(1, 20, 20)).unwrap();
     o.preglednik = preglednik;
     let o = Arc::new(o);
-    let i = obidi(Ustanova { id: "u".into(), drzava: "HR".into(), jezik: "en".into(), url: format!("{url}{put}/"), uz: vec![] }, vec![], o.clone()).await;
+    let i = obidi(Ustanova { id: "u".into(), drzava: "HR".into(), jezik: "en".into(), url: format!("{url}{put}/"), uz: vec![], kandidati: vec![] }, vec![], o.clone()).await;
     let d = dnevnik.lock().unwrap().iter().map(|x| x.1.clone()).collect();
     if put == "provjera" { assert_eq!(o.preglednik.as_ref().unwrap().iscrtano.load(std::sync::atomic::Ordering::Relaxed), 0, "provjera posjetitelja ne otvara se u pregledniku") }
     (i, d)
@@ -195,7 +195,7 @@ async fn web_koji_odbije_robota_ostavlja_se_na_miru() {
 async fn jalov_odjeljak_cita_se_uzorkom_a_uputa_iz_njega_uvijek() {
     let (url, dnevnik) = posluzitelj(true).await;
     let vijest = |i: usize| Zapis { ustanova: "u".into(), url: format!("{url}odjel/{i}"), vrsta: Vrsta::Stranica, sha: i.to_string(), etag: None, izmjena: None, krug: 1, mirno: 0, presuda: Some(Presuda::Ne), naziv: String::new(), veze: vec![] };
-    let u = Ustanova { id: "u".into(), drzava: "HR".into(), jezik: "en".into(), url: format!("{url}arhiva/"), uz: vec![] };
+    let u = Ustanova { id: "u".into(), drzava: "HR".into(), jezik: "en".into(), url: format!("{url}arhiva/"), uz: vec![], kandidati: vec![] };
     for (poznato, procitano) in [(0, 10), (12, 3)] {
         dnevnik.lock().unwrap().clear();
         let s = obidi(u.clone(), (0..poznato).map(vijest).collect(), s_granicama(2, 40, 40)).await;
@@ -203,4 +203,13 @@ async fn jalov_odjeljak_cita_se_uzorkom_a_uputa_iz_njega_uvijek() {
         assert_eq!(d.iter().filter(|x| x.starts_with("/odjel/2")).count(), procitano, "{d:?}");
         assert!(d.contains(&"/odjel/thesis-guidelines".to_string()) && s.dovrseno, "{s:?}");
     }
+}
+
+#[tokio::test]
+async fn adresa_iz_javnog_popisa_cita_se_uz_ista_pravila() {
+    let (url, dnevnik) = posluzitelj(true).await;
+    let kandidati = vec![format!("{url}thesis"), format!("{url}tajno/thesis-guidelines"), "http://tudje.example/thesis-guidelines".into()];
+    let s = obidi(Ustanova { id: "u".into(), drzava: "HR".into(), jezik: "en".into(), url: format!("{url}static/s2"), uz: vec![], kandidati }, vec![], okolina(1)).await;
+    let d: Vec<String> = dnevnik.lock().unwrap().iter().map(|x| x.1.clone()).collect();
+    assert!(s.upute == 1 && d.contains(&"/thesis".to_string()) && !d.iter().any(|x| x.starts_with("/tajno")), "{s:?} {d:?}");
 }

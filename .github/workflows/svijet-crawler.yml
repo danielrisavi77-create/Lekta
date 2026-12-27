@@ -101,6 +101,16 @@ jobs:
           # Za mjerenje propusta: sto je procitano, bez naziva i popisa poveznica.
           jq -c '{ustanova, url, vrsta, presuda}' "$RAD/izlaz/stranice.jsonl" > "$RAD/izlaz/pregledano.jsonl"
           { echo '```json'; jq 'del(.krivulja)' "$RAD/izlaz/sazetak.json"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      # Koja je inacica najnovija i gdje traziti uputu koju web vise ne nudi. Pad ovih koraka ne odnosi krug.
+      - name: Inacice i rezerva
+        continue-on-error: true
+        env:
+          RAD: ${{ runner.temp }}
+        run: |
+          node scripts/svijet-crawler/inacice.mjs "$RAD/izlaz"
+          # Javni popis Common Crawla daje samo adrese; crawler ih iduci krug cita s pravog weba.
+          node scripts/svijet-crawler/rezerva.mjs "$RAD/izlaz" "$RAD/sjeme.jsonl" "$RAD/izlaz/rezerva.jsonl" --rok 600
+          cp "$RAD/izlaz/rezerva.jsonl" "$RAD/stanje/"
       # Samo adrese i presude; tekst dokumenata alat ne sprema.
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
@@ -109,6 +119,8 @@ jobs:
             ${{ runner.temp }}/sjeme.jsonl
             ${{ runner.temp }}/izlaz/upute.jsonl
             ${{ runner.temp }}/izlaz/webovi.jsonl
+            ${{ runner.temp }}/izlaz/inacice.jsonl
+            ${{ runner.temp }}/izlaz/rezerva.jsonl
             ${{ runner.temp }}/izlaz/pregledano.jsonl
             ${{ runner.temp }}/izlaz/sazetak.json
           retention-days: 30
