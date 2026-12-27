@@ -40,7 +40,8 @@ u `webovi.jsonl`, `uz` u sjemenu). `uputa` i `mozda` u sazetku broje razlicite d
 ## Pravila ponasanja
 
 - robots.txt po RFC 9309: najdulje pravilo pobjeduje, 4xx znaci bez ogranicenja, 5xx ili mrezni kvar potpunu zabranu.
-- Jedan zahtjev odjednom po domacinu, najmanje sekunda razmaka; `Crawl-delay` i `Retry-After` se postuju.
+- Jedan zahtjev odjednom po domacinu, najmanje sekunda razmaka; `Crawl-delay` i `Retry-After` se postuju. Vrijedi za cijeli
+  crawler, i kad isti host cita vise ustanova (do 27. 12. 2026. vrijedilo je samo unutar jedne).
 - Prijava, zastita od robota i zabrana (401, 403) biljeze se i **ne zaobilaze**. Privatne adrese se odbijaju.
 - Predstavlja se kao `uputnik/0.1`. Prije stalnog rada treba mu javna stranica s kontaktom.
 - Brzina dolazi od mnogo ustanova odjednom, nikad od pritiska na jednu.
@@ -59,6 +60,18 @@ Crawler pamti gdje su upute bile (`src/iskustvo.rs`): dijelovi weba koji su ih v
 kojima ni nakon 12 stranica (24 za cijelu granu, npr. arhivu vijesti) nije bilo nicega samo uzorkom. Poveznica koja se
 sama zove uputom ili pravilnikom cita se uvijek. Na prijasnjim krugovima u takvim je dijelovima bilo 25 % (HR) i 16 %
 (HU) novih citanja i nijedna od 75 novih uputa.
+
+Velik web ne stane u jedan krug, pa svaki nastavlja gdje je prosli stao: poznata stranica odmah daje svoje poveznice, a
+promjena na njoj trazi se tek kad je sve novo procitano, najkasnije svaki cetvrti krug. Upute i popisi dokumenata
+provjeravaju se svaki krug.
+
+Objava rezultata ispita ("rezultati zavrsnog ispita i predlog ocjena") nije uputa ni na jednom jeziku: na `ucg.ac.me` takvih je
+bilo 387 od 456 najbolje ocijenjenih stranica, pa prave upute nisu dosle na red.
+
+Fakulteti na istom hostu (`ucg.ac.me/ff`, `ucg.ac.me/ef`; `src/jedinice.rs`) citaju se jednim obilaskom s vise vremena i
+zahtjeva. Uputa pripada fakultetu pod cijom putanjom stoji ili s cijih stranica poveznica vodi, a zajednicka ostaje
+sveucilistu. Poddomenu koja ima svoj redak u sjemenu sveuciliste ne cita ponovno. Kad ustanova u sjemenu promijeni
+oznaku, pamcenje prelazi onome na cijem je webu.
 
 Raspored (`src/raspored.rs`, `odmor.jsonl`): web procitan do kraja opet je na redu za 6 dana, a onaj koji robota odbije
 (403, 429, provjera posjetitelja) nakon 3, pa 6, 12 i 24 dana. Dok odmara ne dobiva nijedan zahtjev, a prijasnji nalazi

@@ -16,8 +16,9 @@ use std::sync::Arc;
 use std::time::{Duration, Instant};
 use tokio::sync::Semaphore;
 
-#[derive(Deserialize, Clone, Debug)]
-pub struct Ustanova { pub id: String, pub drzava: String, pub jezik: String, pub url: String, #[serde(default)] pub uz: Vec<String>, #[serde(skip)] pub kandidati: Vec<String> }
+/// `jos`: druge jedinice istog weba (oznaka, adresa); `tudji`: poddomene koje cita njihova vlastita ustanova (`jedinice.rs`).
+#[derive(Deserialize, Clone, Debug, Default)]
+pub struct Ustanova { pub id: String, pub drzava: String, pub jezik: String, pub url: String, #[serde(default)] pub uz: Vec<String>, #[serde(skip)] pub kandidati: Vec<String>, #[serde(skip)] pub jos: Vec<(String, String)>, #[serde(skip)] pub tudji: HashSet<String> }
 
 /// Adresa iz javnog popisa (`rezerva.mjs`). `rucno`: web se brani od robota, pa je samo za covjeka.
 #[derive(Deserialize)]
@@ -75,7 +76,10 @@ enum Obrada {
 pub struct Okolina { pub mreza: Mreza, pub rjecnik: Rjecnik, pub citaca: Semaphore, pub postavke: Postavke, pub preglednik: Option<Preglednik> }
 
 pub async fn obidi(u: Ustanova, staro: Vec<Zapis>, o: Arc<Okolina>) -> Ishod {
-    let (pocetak, p) = (Instant::now(), &o.postavke);
+    // Web koji dijeli vise fakulteta ima i vise stranica: dobiva razmjerno vise vremena i zahtjeva, ali isti ritam.
+    let puta = (1 + u.jos.len()).min(4);
+    let p = &Postavke { zahtjeva: o.postavke.zahtjeva * puta, po_hostu: o.postavke.po_hostu * puta, rok: o.postavke.rok * puta as u32, ..o.postavke.clone() };
+    let pocetak = Instant::now();
     let mut ishod = Ishod { id: u.id.clone(), drzava: u.drzava.clone(), stanje: "nedostupno".into(), ..Default::default() };
     let Ok(mut polazna) = Url::parse(&u.url) else { ishod.stanje = "losa adresa".into(); return ishod };
     if !p.proba && polazna.scheme() == "http" { let _ = polazna.set_scheme("https"); }
@@ -83,6 +87,9 @@ pub async fn obidi(u: Ustanova, staro: Vec<Zapis>, o: Arc<Okolina>) -> Ishod {
 
     let znano = Arc::new(ETagCache::new());
     let mut staro: HashMap<String, Zapis> = staro.into_iter().filter_map(|z| Some((kljuc(&Url::parse(&z.url).ok()?), z))).collect();
+    // Rjecnik se izmedju krugova popravlja, pa ni zapamcena poveznica koju bi sada odbio ne trosi zahtjev.
+    let r = o.rjecnik.za(&u.jezik);
+    for z in staro.values_mut() { z.veze.retain(|v| Url::parse(&v.url).is_ok_and(|x| !ponovljena(&x) && !r.odbijeno(&naziv_i_mjesto(&v.naziv, &x).0))) }
     let iskustvo = Iskustvo::iz(staro.values());
     for z in staro.values() { znano.store(&z.url, z.etag.as_deref(), z.izmjena.as_deref()) }
 
@@ -94,6 +101,9 @@ pub async fn obidi(u: Ustanova, staro: Vec<Zapis>, o: Arc<Okolina>) -> Ishod {
     let (mut mapa, mut trazeno, mut http, mut u_letu) = (0, HashSet::<String>::new(), false, FuturesUnordered::new());
     vidjeno.insert(kljuc(&polazna));
     red.push(Zadatak { ocjena: 100, plitko: 9, veza: Veza { ocjena: 100, vrsta: Vrsta::Pocetna, url: polazna.to_string(), naziv: String::new() }, skokova: 0, ponovno: false, zadnje: false });
+    for x in u.jos.iter().filter_map(|j| Url::parse(&j.1).ok()).filter(|x| pripada(x, &domene, p.proba)) {
+        if vidjeno.insert(kljuc(&x)) { red.push(Zadatak { ocjena: 10, plitko: 9, veza: Veza { ocjena: 9, vrsta: Vrsta::Stranica, url: x.into(), naziv: String::new() }, skokova: 0, ponovno: false, zadnje: false }) }
+    }
     // Dokument na koji web vise nigdje ne vodi: adresa je iz javnog popisa, a cita se kao i svaka druga.
     dodaj_veze(&u.kandidati.iter().filter_map(|k| Url::parse(k).ok()).filter(|k| pripada(k, &domene, p.proba)).map(|k| Veza { ocjena: 9, vrsta: if dokument(&k) { Vrsta::Dokument } else { Vrsta::Stranica }, url: k.into(), naziv: String::new() }).collect::<Vec<_>>(), 6, &iskustvo, &mut red, &mut vidjeno);
 
@@ -111,6 +121,7 @@ pub async fn obidi(u: Ustanova, staro: Vec<Zapis>, o: Arc<Okolina>) -> Ishod {
                 continue;
             }
             let ime = url.host_str().unwrap_or("").to_string();
+            if z.veza.ocjena < 10 && z.veza.vrsta != Vrsta::Pocetna && u.tudji.iter().any(|t| na_webu(svoj(&ime), t)) { continue }
             let h = hostovi.entry(ime.clone()).or_insert_with(|| Host { slobodan: sada, zauzet: false, robots: None, kvarova: 0, radio: false, broj: 0 });
             if h.odustao() || h.broj >= p.zahtjeva || (h.broj >= p.po_hostu && z.veza.ocjena < 7) { skraceno |= h.radio; continue }
             let (plodan, jalov) = (iskustvo.plodan(&url), iskustvo.jalov(&url));
@@ -132,6 +143,16 @@ pub async fn obidi(u: Ustanova, staro: Vec<Zapis>, o: Arc<Okolina>) -> Ishod {
                     continue
                 },
                 None => {}
+            }
+            // Prvo ono sto jos nikad nije procitano: poznata stranica daje svoje poveznice odmah, a promjenu na njoj trazi
+            // ono sto na kraju ostane od broja zahtjeva. Zato veliki web svaki krug dalje napreduje umjesto da vrti isti pocetak.
+            if h.robots.is_some() && !z.zadnje && matches!(z.veza.vrsta, Vrsta::Stranica | Vrsta::Dokument) {
+                if let Some(s) = staro.get(&kljuc(&url)).filter(|s| p.krug.saturating_sub(s.krug) < 4 && (z.veza.ocjena < 9 || s.vrsta == Vrsta::Dokument) && matches!(s.presuda, None | Some(Presuda::Ne | Presuda::Necitljivo))) {
+                    dodaj_veze(&s.veze, z.plitko, &iskustvo, &mut red, &mut vidjeno);
+                    (z.ocjena, z.zadnje) = (0, true);
+                    red.push(z);
+                    continue
+                }
             }
             // Prvi 403 ili 404 kaze da pretrage nema; ostali upiti bi samo trosili zahtjeve.
             if z.veza.vrsta == Vrsta::Wordpress && bez_pretrage.contains(&ime) { continue }
@@ -176,6 +197,7 @@ pub async fn obidi(u: Ustanova, staro: Vec<Zapis>, o: Arc<Okolina>) -> Ishod {
                     if mape.is_empty() && hostovi.len() == 1 { mape.push(format!("{}/sitemap.xml", polazna.origin().ascii_serialization())) }
                     for m in mape { if mapa < 6 && Url::parse(&m).is_ok_and(|x| pripada(&x, &domene, p.proba)) && vidjeno.insert(m.clone()) { mapa += 1; red.push(mapa_od(&m, 9)) } }
                 }
+                if let Ok(r) = r.as_ref().map(|r| r.razmak) { if !r.is_zero() { o.mreza.uspori(&ime, r).await } }
                 hostovi.get_mut(&ime).expect("host").robots = Some(r);
             }
             (Obrada::Skok(cilj), Some(mut z)) => {
@@ -352,7 +374,7 @@ async fn obradi(o: &Arc<Okolina>, z: &Zadatak, url: &Url, host: &str, u: &Ustano
         let (r, ovdje) = (o.rjecnik.za(&u.jezik), url.host_str().map(str::to_string));
         // Poveznica bez poznate rijeci na istom webu dolazi na red zadnja: trosi samo zahtjeve koje bolje nisu potrosile.
         let veza = |url: &Url, naziv: &str, o_radu: bool, pocetna: bool| -> Option<Veza> {
-            if preskoci_datoteku(url) || prijava(url) || url.as_str().len() > 600 { return None }
+            if preskoci_datoteku(url) || prijava(url) || ponovljena(url) || url.as_str().len() > 600 { return None }
             let (c, mjesto) = naziv_i_mjesto(naziv, url);
             let (vrsta, ocjena) = if paket(url) { (Vrsta::Dokument, if r.dokument(&c, &mjesto, o_radu) == 10 { 10 } else { 0 }) } else if dokument(url) { (Vrsta::Dokument, r.dokument(&c, &mjesto, o_radu)) } else {
                 let b = r.stranica(&c, &mjesto);
