@@ -258,12 +258,16 @@ export function legalFootnoteRepairFixer(parts: DocxXmlParts, params: LegalFootn
     if (replacement !== found.block) footnoteChanges.push({ start: found.start, end: found.end, replacement });
   }
 
+  // Sidra provjeravamo na izvorniku. Zamjene zdesna nalijevo ne mijenjaju
+  // položaj ranijih oznaka jer Wordova referenca više nije dio teksta.
+  markerBlocks.sort((a, b) => b.marker.start - a.marker.start);
   for (const { marker, range, block } of markerBlocks) {
     if (!range || !block || unsupported(block)) return noOp(parts, 'unsupported-structure');
     if (new RegExp(`<w:footnoteReference\\b[^>]*\\bw:id=["']${marker.footnoteId}["']`, 'i').test(block)) { alreadyApplied += 1; continue; }
     const text = paragraphText(block);
     if (legalMarkerAnchorFingerprint(marker.paragraphIndex, marker.start, marker.end, text) !== marker.anchorFingerprint) return noOp(parts, 'invalid-params');
-    const replacement = replaceManualMarkerRun(block, marker);
+    const current = bodyChanges.get(marker.paragraphIndex)?.block ?? block;
+    const replacement = replaceManualMarkerRun(current, marker);
     if (replacement === null) return noOp(parts, 'unsupported-structure');
     bodyChanges.set(marker.paragraphIndex, { range, block: replacement });
   }
