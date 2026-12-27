@@ -54,12 +54,12 @@ impl Mreza {
     }
 
     /// Mjesto se drzi samo dok zahtjev traje, nikad za vrijeme pristojnog cekanja.
-    pub async fn dohvati(&self, url: &str, host: &str, znano: &ETagCache, granica: usize) -> Odgovor {
+    pub async fn dohvati(&self, url: &str, host: &str, jezik: &str, znano: &ETagCache, granica: usize) -> Odgovor {
         let _mjesto = self.mjesta.acquire().await.expect("semafor");
         self.broj.zahtjeva.fetch_add(1, Relaxed);
         self.broj.najvise.fetch_max(self.broj.u_letu.fetch_add(1, Relaxed) + 1, Relaxed);
         let t = Instant::now();
-        let mut z = self.klijent.get(url).header("accept-language", "en;q=0.8,*;q=0.5");
+        let mut z = self.klijent.get(url).header("accept-language", if jezik.is_empty() { "*".into() } else { format!("{jezik},en;q=0.5,*;q=0.3") });
         for (k, v) in znano.conditional_headers(url) { z = z.header(k, v.as_str()) }
         let o = match z.send().await { Ok(r) => { self.razmak.record_latency(host, t.elapsed()); self.tijelo(r, granica).await } Err(e) => Odgovor::Kvar(0, None, razlog(&e)) };
         self.broj.u_letu.fetch_sub(1, Relaxed);

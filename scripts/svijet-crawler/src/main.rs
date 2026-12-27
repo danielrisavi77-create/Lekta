@@ -46,7 +46,7 @@ async fn main() -> std::io::Result<()> {
                 writeln!(webovi, "{}", serde_json::to_string(&r)?)?;
                 for z in &r.zapisi {
                     writeln!(stranice, "{}", serde_json::to_string(z)?)?;
-                    if matches!(z.presuda, Some(Presuda::Upute | Presuda::Mozda)) { writeln!(upute, "{}", serde_json::json!({ "ustanova": r.id, "drzava": r.drzava, "url": z.url, "naziv": z.naziv, "vrsta": z.vrsta, "presuda": z.presuda, "sha": z.sha }))? }
+                    if matches!(z.presuda, Some(Presuda::Upute | Presuda::Mozda | Presuda::Sken)) { writeln!(upute, "{}", serde_json::json!({ "ustanova": r.id, "drzava": r.drzava, "url": z.url, "naziv": z.naziv, "vrsta": z.vrsta, "presuda": z.presuda, "sha": z.sha }))? }
                 }
             }
         }
