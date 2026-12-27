@@ -61,7 +61,7 @@ struct Jezik { uputa: Vec<String>, rad: Vec<String>, put: Vec<String>, #[serde(d
 
 #[derive(Debug, PartialEq, Clone, Copy, serde::Serialize, serde::Deserialize)]
 #[serde(rename_all = "lowercase")]
-pub enum Presuda { Upute, Mozda, Ne, Sken, Necitljivo }
+pub enum Presuda { Upute, Mozda, Ne, Sken, Necitljivo, Vanjsko }
 
 impl Default for Rjecnik { fn default() -> Self { Self::novi() } }
 
@@ -157,6 +157,10 @@ mod tests {
         assert_eq!(h.dokument("Pravilnik o završnom radu", "", false), 10);
         assert_eq!(h.dokument("Upute za izradu i obranu diplomskog rada", "", false), 10);
         assert_eq!((h.dokument("Upute autorima", "/diplomski-rad", true), h.stranica("Obrana diplomskog rada", "")), (0, 0));
+        assert_eq!((h.dokument("Obavijest o javnoj obrani teme doktorskog rada", "", true), h.stranica("Obavijest o javnoj obrani doktorske disertacije", "")), (0, 0));
+        assert_eq!(h.dokument("Priručnik za izradu i obranu završnih radova", "", false), 10);
+        let s = svi.za("sr");
+        assert_eq!((s.dokument("Обавештење о одбрани мастер рада", "", true), s.dokument("Izveštaj Komisije za ocenu master rada", "", true), s.dokument("Правилник о изради и одбрани завршног рада", "", false)), (0, 0, 10));
         assert_eq!((h.dokument("Obrazac za prijavu završnog rada", "", true), h.dokument("Upute za prijavu i izradu završnog rada", "", true)), (0, 10));
         assert!(h.stranica("Studenti", "") > h.stranica("Studiji", "") && h.stranica("Studiji", "") > 0);
         assert!(h.stranica("Dokumenti", "") > h.stranica("Studenti", ""), "na sporom webu popis akata ide prije opcih stranica");
