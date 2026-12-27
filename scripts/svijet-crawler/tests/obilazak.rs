@@ -24,13 +24,17 @@ async fn posluzitelj(pretraga_radi: bool) -> (String, Dnevnik) {
                     if !b[..n].ends_with(b"\r\n\r\n") { continue }
                     let z = String::from_utf8_lossy(&b[..n]).to_lowercase();
                     n = 0;
+                    let adresa = z.split("host: ").nth(1).and_then(|x| x.split("\r\n").next()).unwrap_or("").to_string();
                     let put = z.split(' ').nth(1).unwrap_or("").to_string();
                     let uvjetno = z.contains("if-none-match: \"a\"");
                     let prvi_put = { let mut d = d.lock().unwrap(); d.push((Instant::now(), put.clone(), uvjetno)); d.iter().filter(|x| x.1 == put).count() == 1 };
                     if put.starts_with("/wp-json") && !pretraga_radi { return }
                     let (kod, t) = match put.as_str() {
-                        "/robots.txt" => ("200 OK", "User-agent: *\nDisallow: /tajno".to_string()),
+                        "/robots.txt" => ("200 OK", format!("User-agent: *\nDisallow: /tajno\nSitemap: http://{adresa}/mapa.xml")),
                         "/" => ("200 OK", "<a href='/thesis'>Thesis guidelines</a><a href='/tajno/thesis-guidelines'>Thesis guidelines</a><a href='http://tudje.example/thesis-guidelines'>Thesis guidelines</a><a href='/document'>Thesis guidelines template</a><a href='/info'>Thesis</a><a href='/news'>News</a><img src='/wp-content/x.png'>".to_string()),
+                        "/mapa.xml" => ("200 OK", format!("<sitemapindex><sitemap><loc>http://{adresa}/mapa-pages.xml</loc></sitemap></sitemapindex>")),
+                        "/mapa-pages.xml" => ("200 OK", format!("<urlset><url><loc>http://{adresa}/guidelines-for-thesis</loc></url></urlset>")),
+                        "/guidelines-for-thesis" => ("200 OK", "<title>Thesis</title><embed src='/mapped.pdf'>".to_string()),
                         // Prvi dohvat upute pada: crawler je mora pokusati jos jednom.
                         "/thesis" if prvi_put => ("500 Internal Server Error", String::new()),
                         "/thesis" => ("200 OK", format!("<title>Thesis guidelines</title><p>{UPUTA}</p>")),
@@ -65,6 +69,7 @@ async fn pristojan_obilazak_i_drugi_krug() {
     assert_eq!(putovi[0], "/robots.txt");
     assert!(putovi.contains(&"/thesis") && !putovi.iter().any(|p| p.contains("tajno") || p.contains("news")), "{putovi:?}");
     assert!(["/shown.pdf", "/document/download/7"].iter().all(|p| putovi.contains(p)), "umetnuti dokument i gumb za preuzimanje: {putovi:?}");
+    assert!(putovi.contains(&"/mapped.pdf"), "stranica iz karte unutar karte i dokument na njoj: {putovi:?}");
     assert_eq!(putovi.iter().filter(|p| p.starts_with("/wp-json")).count(), 1, "nakon prvog 404 pretraga staje: {putovi:?}");
     assert!(d.windows(2).all(|w| w[1].0 - w[0].0 >= Duration::from_millis(55)), "razmak");
 

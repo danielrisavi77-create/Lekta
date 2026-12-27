@@ -136,7 +136,7 @@ pub async fn obidi(u: Ustanova, staro: Vec<Zapis>, o: Arc<Okolina>) -> Ishod {
         h.zauzet = false;
         let trazeni = match &h.robots { Some(Ok(r)) => r.razmak, _ => Duration::ZERO };
         h.slobodan = Instant::now() + o.mreza.razmak.delay_for(&ime).max(trazeni).max(p.razmak);
-        let mapa_od = |url: &str, ocjena| Zadatak { ocjena, plitko: 5, veza: Veza { ocjena, vrsta: Vrsta::Mapa, url: url.into(), naziv: String::new() }, skokova: 0, ponovno: false };
+        let mapa_od = |url: &str, ocjena| Zadatak { ocjena, plitko: 6, veza: Veza { ocjena, vrsta: Vrsta::Mapa, url: url.into(), naziv: String::new() }, skokova: 0, ponovno: false };
         match (obrada, zadatak) {
             (Obrada::Robots(r), _) => {
                 if let Ok(r) = &r {
@@ -230,9 +230,10 @@ fn pripada(u: &Url, domene: &HashSet<String>, proba: bool) -> bool {
     javna(u, proba) && u.host_str().is_some_and(|h| domene.iter().any(|d| na_webu(h, d)) && !preskoci_host(h))
 }
 
+/// Karta unutar karte ne trosi dubinu: inace bi stranice iz nje ostale neprocitane.
 fn dodaj_veze(veze: &[Veza], plitko: u32, red: &mut BinaryHeap<Zadatak>, vidjeno: &mut HashSet<String>) {
     if plitko <= 4 { return }
-    for v in veze { if Url::parse(&v.url).is_ok_and(|x| vidjeno.insert(kljuc(&x))) { let nov = v.ocjena == 8 && Url::parse(&v.url).is_ok_and(|x| naslovnica(&x)); red.push(Zadatak { ocjena: v.ocjena, plitko: if nov { 8 } else { plitko - 1 }, veza: v.clone(), skokova: 0, ponovno: false }) } }
+    for v in veze { if Url::parse(&v.url).is_ok_and(|x| vidjeno.insert(kljuc(&x))) { let nov = v.ocjena == 8 && Url::parse(&v.url).is_ok_and(|x| naslovnica(&x)); red.push(Zadatak { ocjena: v.ocjena, plitko: if nov { 8 } else if v.vrsta == Vrsta::Mapa { plitko } else { plitko - 1 }, veza: v.clone(), skokova: 0, ponovno: false }) } }
 }
 
 async fn robots(o: &Okolina, url: &str, host: &str, znano: &ETagCache) -> Obrada {
