@@ -65,6 +65,9 @@ Velik web ne stane u jedan krug, pa svaki nastavlja gdje je prosli stao: poznata
 promjena na njoj trazi se tek kad je sve novo procitano, najkasnije svaki cetvrti krug. Upute i popisi dokumenata
 provjeravaju se svaki krug.
 
+Objava rezultata ispita ("rezultati zavrsnog ispita i predlog ocjena") nije uputa ni na jednom jeziku: na `ucg.ac.me` takvih je
+bilo 387 od 456 najbolje ocijenjenih stranica, pa prave upute nisu dosle na red.
+
 Fakulteti na istom hostu (`ucg.ac.me/ff`, `ucg.ac.me/ef`; `src/jedinice.rs`) citaju se jednim obilaskom s vise vremena i
 zahtjeva. Uputa pripada fakultetu pod cijom putanjom stoji ili s cijih stranica poveznica vodi, a zajednicka ostaje
 sveucilistu. Poddomenu koja ima svoj redak u sjemenu sveuciliste ne cita ponovno. Kad ustanova u sjemenu promijeni

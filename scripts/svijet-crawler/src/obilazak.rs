@@ -87,6 +87,9 @@ pub async fn obidi(u: Ustanova, staro: Vec<Zapis>, o: Arc<Okolina>) -> Ishod {
 
     let znano = Arc::new(ETagCache::new());
     let mut staro: HashMap<String, Zapis> = staro.into_iter().filter_map(|z| Some((kljuc(&Url::parse(&z.url).ok()?), z))).collect();
+    // Rjecnik se izmedju krugova popravlja, pa ni zapamcena poveznica koju bi sada odbio ne trosi zahtjev.
+    let r = o.rjecnik.za(&u.jezik);
+    for z in staro.values_mut() { z.veze.retain(|v| Url::parse(&v.url).is_ok_and(|x| !ponovljena(&x) && !r.odbijeno(&naziv_i_mjesto(&v.naziv, &x).0))) }
     let iskustvo = Iskustvo::iz(staro.values());
     for z in staro.values() { znano.store(&z.url, z.etag.as_deref(), z.izmjena.as_deref()) }
 
@@ -371,7 +374,7 @@ async fn obradi(o: &Arc<Okolina>, z: &Zadatak, url: &Url, host: &str, u: &Ustano
         let (r, ovdje) = (o.rjecnik.za(&u.jezik), url.host_str().map(str::to_string));
         // Poveznica bez poznate rijeci na istom webu dolazi na red zadnja: trosi samo zahtjeve koje bolje nisu potrosile.
         let veza = |url: &Url, naziv: &str, o_radu: bool, pocetna: bool| -> Option<Veza> {
-            if preskoci_datoteku(url) || prijava(url) || url.as_str().len() > 600 { return None }
+            if preskoci_datoteku(url) || prijava(url) || ponovljena(url) || url.as_str().len() > 600 { return None }
             let (c, mjesto) = naziv_i_mjesto(naziv, url);
             let (vrsta, ocjena) = if paket(url) { (Vrsta::Dokument, if r.dokument(&c, &mjesto, o_radu) == 10 { 10 } else { 0 }) } else if dokument(url) { (Vrsta::Dokument, r.dokument(&c, &mjesto, o_radu)) } else {
                 let b = r.stranica(&c, &mjesto);
