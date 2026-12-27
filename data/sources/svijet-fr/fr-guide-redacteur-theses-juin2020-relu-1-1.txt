@@ -1,0 +1,291 @@
+      GUIDE DU REDACTEUR DE THESE D'EXERCICE
+
+Vous vous préparez à soutenir une thèse d'exercice conduisant au diplôme d'Etat de docteur en médecine. 
+
+A tous égards, la valorisation de ce travail est indispensable. 
+
+Votre thèse doit être aisément repérable, c'est-à-dire être signalée de manière rigoureuse dans les instruments documentaires disponibles. Toutes les thèses de santé sont signalées dans le SUDOC (Service Universitaire de DOCumentation) depuis 1983. 
+
+Votre thèse doit être accessible, c'est-à-dire qu'elle doit pouvoir être consultée. 
+
+A cet effet et sous réserve de l'autorisation de diffusion, l'Université de Montpellier dépose les thèses dans DUMAS (Dépôt Universitaire de Mémoires Après Soutenance), portail d'archives ouvertes de travaux universitaires, hébergé par HAL.
+
+Vous êtes tenu à certaines obligations de caractère réglementaire. Votre participation active aux opérations de dépôt et de signalement est le meilleur gage d'une valorisation efficace de votre travail. 
+
+Le Bureau des Thèses et la bibliothèque sont en mesure de vous renseigner sur les modalités de dépôt.  
+
+Pour connaître tous les aspects liés à l'organisation de la soutenance et les modalités de dépôt :
+
+• Consulter la page dédiée sur le site de la Faculté de médecine 
+
+• Contacter le bureau des thèses d'exercice de la Faculté de médecine
+
+ medecine-theses@umontpellier.fr
+
+04-34-43-35-41
+
+FACULTÉ DE MÉDECINE
+
+Adresse physique : 
+
+641, Av. du Doyen G. Giraud
+
+34093 MONTPELLIER
+
+Adresse courrier :
+
+2 rue École de médecine - CS 59001
+
+34060 Montpellier Cedex 2
+
+www.facmedecine.umontpellier.fr
+
+L'objectif de ce guide est de vous accompagner dans l'élaboration de votre thèse en vous informant des prescriptions obligatoires, en vous recommandant un modèle de présentation à suivre lors de sa rédaction, puis de vous aider, lors de son dépôt, à remplir le bordereau d'enregistrement.
+
+TABLE DES MATIÈRES
+
+AU COMMENCEMENT DE LA THESE	3
+
+1. - Les outils de recherche documentaire	3
+
+2. -  Appui à la recherche documentaire	3
+
+AVANT LA SOUTENANCE : que faire ?	4
+
+1. - Présenter le document selon les règles	4
+
+2. - Rédiger sa thèse	4
+
+2.1 - Synthèse de l'ordonnancement	4
+
+2.2 - Couverture et page de titre	5
+
+2.3 - Avant-propos et remerciements	6
+
+2.4 - Sommaire	6
+
+2.5 - Le corps de la thèse	6
+
+2.6 - Abréviations, glossaire	6
+
+2.7 - Notes	6
+
+2.8 - Annexes	7
+
+2.9 - Bibliographie	7
+
+2.10 - La quatrième de couverture	7
+
+3 - Réglementation / Droits à respecter	8
+
+3.1 - Droits d'auteur	8
+
+3.2 - Plagiat	8
+
+3.3 - Données relatives aux personnes	8
+
+4 - Conditions de diffusion de la thèse d'exercice	9
+
+AU COMMENCEMENT DE LA THESE
+
+Identifier les mots-clés, outils et ressources documentaires utiles à sa recherche 
+
+     (Catalogue des BU de l'UM, SUDOC, PubMed/MeSH, EM-Premium etc.)
+
+Se former à une recherche documentaire efficace (opérateurs booléens, filtres, …) 
+
+Apprendre à utiliser un logiciel de gestion de données bibliographiques comme Zotero. 
+
+Connaître les impératifs de la citation et du droit d'auteur dans les travaux académiques.
+
+Ouvrage de référence : Maisonneuve, Hervé. Guide pratique du thésard. Paris : Éd. scientifiques L & C  Sanofi Aventis, 2010. Version consultable en ligne 
+
+1. - Les outils de recherche documentaire
+
+Le Catalogue des BU de l'UM
+
+Connectez-vous à l'ENT > Cliquez sur la tuile "Bibliothèques" => un nouvel onglet s'ouvre sur la page d'accueil du catalogue, et vous êtes bien identifié : vos nom et prénom apparaissent en haut à droite de l'écran.  Dans le cadre de saisie, entrez les mots-clés pour visualiser les références. En utilisant les "facettes" sur la gauche de l'écran, vous pouvez limiter les résultats. (Voir tutoriel). Vous pouvez également mener votre recherche dans une revue en ligne dont vous connaissez le lien direct avec votre sujet (bouton "Revues en ligne A-Z" dans le bandeau supérieur) ou exploiter les bases de données ou bouquets (bouton "Bases de données A-Z"), via la liste alphabétique ou thématique en sélectionnant notamment le thème "Médecine". Les bases de données proposent des formulaires de recherche avancée qui vous permettront d'explorer plus finement leurs contenus que la recherche dans notre catalogue. 
+
+Le SUDOC référence tous les documents possédés par les bibliothèques universitaires et l'intégralité des thèses d'exercice en Santé. Vous pouvez faire venir des documents d'une autre bibliothèque en France ou à l'étranger en sollicitant le service du Prêt entre bibliothèques (PEB). Pour ne faire porter votre recherche que sur les thèses d'exercice (imprimées et électroniques), dans un des catalogues : choisissez la "recherche avancée", puis sélectionner le critère "note de thèse" dans le menu déroulant du premier champ de saisie. En tapant "exercice médecine", par exemple, vous filtrerez sur les thèses d'exercice soutenues en médecine (vous pouvez ajouter aussi la ville de soutenance). Puis combiner ce critère avec des mots-clés sujets avec l'opérateur ET.
+
+2. -  Appui à la recherche documentaire
+
+Vous pouvez compter sur les services des BU du Pôle Santé-STAPS pour obtenir une aide à la recherche documentaire et des conseils sur la rédaction bibliographique : 
+
+Posez vos questions, sur place à l'accueil des BU ou à distance : un bibliothécaire vous répond sous 72h.
+
+Des formations aux différentes bases de données et au logiciel de gestion bibliographique Zotero sont proposées durant l'année universitaire. Inscrivez-vous aux formations auprès du Syndicat des Internes du Languedoc-Roussillon : contact@silr.fr  
+
+-   Nous proposons également un service d'aide personnalisée : vous pouvez demander un RV avec un.e bibliothécaire, en utilisant ce formulaire et en nous précisant le sujet de vos recherches et vos disponibilités.
+
+AVANT LA SOUTENANCE : que faire ?
+
+1. - Présenter le document selon les règles 
+
+Les recommandations qui suivent ont pour but de spécifier et compléter les directives de la norme AFNOR Z 41006 pour la présentation des thèses en vue de faciliter leur lisibilité, leur identification et leur diffusion. 
+
+Le texte doit être saisi sur traitement de texte. Le format imposé pour le texte et recommandé pour les illustrations est le format portrait A4 (210 x 297 mm). 
+
+Il est recommandé que :  
+
+Le texte soit en mode « justifié », avec un interligne simple qui peut être agrandi, et laisser une marge suffisante pour permettre une bonne reliure et une bonne reprographie (2,5 cm à gauche / 2cm à droite, 2 cm minimum en haut, 2 cm minimum en bas).
+
+Les caractères aient une bonne lisibilité, d'une taille suffisante : 12 ou 13 points.
+
+Chaque thèse comporte en outre la liste des professeurs de la Faculté de Médecine (à inclure après les dédicaces). La demander à télécharger sur le site ou demander au Bureau des thèses. 
+
+ La pagination doit être continue et commencer dès la page de titre. 
+
+2. - Rédiger sa thèse
+
+2.1 - Synthèse de l'ordonnancement 
+
+Première de couverture  
+
+Page de garde (copie page de couverture)  
+
+Liste du corps enseignant   
+
+Remerciements  
+
+Sommaire  
+
+Corps de texte  
+
+Bibliographie  
+
+Annexes et entretiens 
+
+Serment  (à télécharger sur le site) 
+
+Dos 4e de couverture : résumé (env. 250 mots) et mots clefs (8)  
+
+2.2 - Couverture et page de titre 
+
+Voici le modèle à respecter strictement pour votre page de couverture : 
+
+La page de titre doit être strictement identique à la couverture. 
+
+Nom de l'auteur 
+
+C'est le nom sous lequel sera signalée la thèse ; il ne doit pas varier car il est une clé d'd'accès dans les catalogues. Pour les femmes mariées, la règle administrative veut que soit utilisé d'abord le nom de naissance, suivi éventuellement du nom de femme mariée. Les mentions " épouse " ou " née " ne doivent pas être utilisées. 
+
+Vérifier également qu'il n'y a pas de confusion possible entre les nom et prénom de l'auteur, en particulier dans le cas de noms étrangers. Le prénom sera tapé en minuscules. 
+
+Titre de la thèse 
+
+Une thèse est d'autant mieux diffusée qu'elle est aisément repérable. Il est important que le titre apporte une information précise et pertinente. Chaque mot significatif du titre est indexé et interrogeable dans les catalogues. 
+
+2.3 - Avant-propos et remerciements 
+
+Ils sont disposés sur la page suivant celle du titre. 
+
+2.4 - Sommaire  
+
+Le sommaire est la liste des titres de chapitres (divisions et subdivisions avec leur numéro), accompagnés de leurs numéros de page. La liste des documents placés en annexe à la thèse doit être donnée à la fin du sommaire. 
+
+2.5 - Le corps de la thèse 
+
+La thèse doit être rédigée de façon structurée, par exemple : introduction, matériel et méthode, résultats, discussion, conclusion. 
+
+Le corps de la thèse est divisé en ensembles hiérarchisés : parties subdivisées en chapitres, chapitres composés de sous-chapitres, eux-mêmes composés de paragraphes. Le plan est susceptible de varier en fonction du sujet de la thèse selon qu'il s'agit d'un travail expérimental ou d'une revue de littérature. 
+
+2.6 - Abréviations, glossaire 
+
+Le cas échéant, la table des matières peut être suivie d'une liste des abréviations et/ou d'un glossaire. 
+
+Dans la liste des abréviations, il convient d'utiliser les abréviations officielles. Quand une abréviation apparaît une première fois dans le texte, elle est écrite en entier, suivie du terme abrégé placé entre parenthèses 
+
+2.7 - Notes 
+
+Les notes explicatives sont données en bas de page concernée. 
+
+Les citations, les publications citées et les notes sont identifiées par un numéro placé en indice au-dessus de la ligne, ou placé sur la ligne entre parenthèses après le nom, mot ou phrase qu'il concerne. Ce numéro renvoie à la "Bibliographie" placée après le corps du texte. 
+
+Des outils comme Zotero vous permettront d'exploiter et de mettre en page au mieux vos notes : voir chap. Bibliographie.
+
+2.8 - Annexes 
+
+Des documents utilisés pour la rédaction peuvent être proposés en annexe, par exemple une édition de texte, un protocole d'enquête, un résumé d'expérience … En faire une liste en sommaire. 
+
+2.9 - Bibliographie 
+
+Les documents cités dans le corps du texte ou donnés comme information bibliographique supplémentaire sont énumérés et numérotés dans une liste dite " Bibliographie". La description de la bibliographie doit permettre au lecteur de retrouver le document signalé. 
+
+Cette bibliographie est placée après le texte principal et avant les annexes. Elle est rédigée selon des indications précises. Le site de l'INSA de Lyon présente les différents types de documents et la mise en forme ainsi que les éléments à faire figurer. 
+
+L'utilisation d'un outil de gestion de références bibliographiques, comme Zotero (ou Endnote ou Mendeley) vous permettra d'enregistrer vos références bibliographiques à mesure de vos recherches et de les intégrer automatiquement dans votre document pour générer votre bibliographie. Pour plus d'information sur l'outil Zotero, vous pouvez consulter cette aide en ligne. 
+
+Les normes de citation des références bibliographiques en médecine répondent au style dit « Vancouver » recommandé dans les revues biomédicales. Pour plus de detail sur les normes Vancouver, vous pouvez vous reporter à cette aide en ligne.
+
+2.10 - La quatrième de couverture 
+
+La disposition ci-dessous est recommandée : 
+
+RESUME en français 
+
+TITRE et RESUME en anglais 
+
+SPECIALITE
+
+MOTS-CLES 
+
+Le dos ou quatrième de couverture doit reproduire : 
+
+•	Le résumé en français qui est obligatoire : doit comporter au maximum 2 000 caractères, espaces compris, soit 200 à 250 mots. Il doit être précis, significatif. Il doit permettre à celui qui le lit de voir comment la thèse est construite, comment le sujet est abordé. Le résumé en français doit permettre de repérer la thèse à partir du vocabulaire de l'auteur, en complément des mots-clés.
+
+•	Le titre en anglais et le résumé en anglais très recommandés pour le signalement de la thèse dans des bases de données internationales.
+
+•	Les mots clés : l'étudiant en accord avec son directeur choisit les mots clés en fonction de leur pertinence ou de la terminologie en vigueur dans la discipline (se conformer au langage FMeSH). Ils aideront les bibliothèques à indexer la thèse d'après les répertoires de mots clés en usage dans les catalogues collectifs.
+
+•	La spécialité.
+
+3 - Réglementation / Droits à respecter 
+
+3.1 - Droits d'auteur 
+
+En rédigeant une thèse d'exercice, le candidat devient l'auteur d'une œuvre qui sera à la fois soumise au droit d'auteur et protégée par celui-ci. Aussi, si vous avez utilisé dans votre travail des œuvres ou extraits d'œuvres d'autres auteurs, vous devez veiller au respect du droit d'auteur et citer vos sources.
+
+Vous avez le droit, pour étayer votre argumentation, de citer de courts extraits d'une œuvre soumise au droit d'auteur, en utilisant des guillemets ou une police différente et en mentionnant clairement l'auteur et les références de l'œuvre citée.
+
+Vous pouvez aussi utiliser des images (dessin, graphique, tableau, schéma) qui sont libres de droits. Si ce n'est pas le cas, vous devez demander à l'auteur l'autorisation de reproduction et de diffusion en ligne de ces images. Vous pouvez utiliser des photographies de patients si et seulement si la photo utilisée est anonyme, ou si vous possédez l'autorisation de la personne représentée.
+
+Si vous n'avez pas obtenu les autorisations pour diffuser en ligne certaines images ou photographies de patients, mais que vous souhaitez diffuser en ligne votre thèse, le mieux est de les retirer de la version de diffusion. Vous devez signaler les éléments manquants avec l'indication « document non libre de droits, non reproduit par respect du droit d'auteur ».
+
+3.2 - Plagiat
+
+Dans le respect du droit d'auteur et de la propriété intellectuelle, les travaux sont soumis au contrôle anti-plagiat.
+
+Une déclaration sur l'honneur dans le cadre de la soutenance de thèse de docteur en médecine est à télécharger sur notre site et à joindre à votre dossier de soutenance.
+
+Retrouvez toutes les informations sur notre site, avec votre connexion ENT : anti-plagiat Compilatio. 
+
+3.3 - Données relatives aux personnes 
+
+Dans le respect du secret médical, il est indispensable que les données relatives aux personnes soient protégées et qu'on ne puisse pas identifier les patients dans les rapports de cas. Le recueil des données liées à des questionnaires ou à des entretiens doit garantir l'anonymat complet des patients.
+
+4 - Conditions de diffusion de la thèse d'exercice
+
+Un bordereau d'enregistrement de la thèse doit être téléchargé sur le site de l'Université. Ce bordereau doit être rempli avec le plus grand soin, en observant les conseils ci-dessous, Il vous permet d'indiquer :
+
+Les éléments d'appui au signalement de la thèse dans les catalogues
+
+Les conditions de diffusion de la thèse auxquelles vous souscrivez 
+
+Votre engagement sur l'honneur vis-à-vis du plagiat.
+
+Après le dépôt électronique de votre thèse (format PDF), celle-ci sera diffusée sur internet via la plateforme d'archives ouvertes DUMAS (Dépôt Universitaire de Mémoire Après Soutenance) (sous la licence CC-BY-NC-SA), afin d'assurer une très bonne visibilité à votre travail, notamment par un référencement efficace par les moteurs de recherche. Votre thèse sera également signalée dans le Sudoc et dans le catalogue des BU de l'Université de Montpellier.
+
+Vous avez toutefois la possibilité de différer sa diffusion pendant 5 ans maximum, ou de refuser sa diffusion. La référence de votre thèse apparaîtra alors dans le Sudoc et dans le catalogue des BU de l'Université de Montpellier, mais le texte intégral ne sera accessible à personne, soit pour une durée déterminée, soit de façon définitive.
+
+Votre jury de soutenance exprimera également son choix de diffusion. Lui seul peut décider d'une confidentialité, qui doit être limitée dans le temps : à l'issue de cette éventuelle période de confidentialité, votre thèse sera visible par tous.
+
+Lorsque les choix de diffusion de l'auteur et du jury ne sont pas identiques, c'est le plus limitatif qui est retenu. Ainsi, si vous optez pour le refus de la diffusion sur internet, votre thèse ne sera pas visible. En revanche si vous optez pour une diffusion sur internet mais que le jury la refuse, alors votre thèse ne sera pas visible.
+
+Quelques définitions :
+
+- Licence CC-BY-NC-SA : autorisation d'exploitation de l'œuvre sous réserve d'attribution (citation), à des fins non commerciales, ainsi que la création d'œuvres dérivées, à condition qu'elles soient distribuées sous la même licence, et que la paternité de l'auteur soit accordée. Pour en savoir plus.
+
+- Embargo : suspension décidée par l'auteur de la diffusion de la thèse, pour une durée déterminée (l'Université de Montpellier opte pour 5 ans maximum). Cette option est à retenir pour, par exemple, donner le temps de la publication d'un article, d'une intervention dans un colloque, etc. L'auteur donne la date de levée de l'embargo. A cette date, la thèse devient consultable par tous, dans son intégralité, sur internet.
+
+- Confidentialité : non diffusion de la thèse pour une période déterminée, afin de préserver son contenu scientifique (exemple : calendrier de dépôt d'un brevet).  

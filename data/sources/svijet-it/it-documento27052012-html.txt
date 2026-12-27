@@ -1,0 +1,156 @@
+1
+Università degli Studi della Basilicata
+Dipartimento di Scienze della Salute
+CORSO DI LAUREA MAGISTRALE
+A CICLO UNICO IN MEDICINA E CHIRURGIA (LM-41)
+________________________________
+LINEE GUIDA PER LA STESURA DELLA TESI DI LAUREA
+La redazione della tesi di laurea rappresenta una parte fondamentale del percorso accademico, in
+quanto consente allo studente di applicare le conoscenze e le competenze acquisite durante il corso di
+studi. La sua preparazione richiede un'attenta pianificazione e la capacità di condurre una ricerca
+bibliografica, biomedica o clinica in modo rigoroso. Di seguito sono fornite indicazioni per la stesura
+della tesi in Medicina e Chirurgia, inclusi gli aspetti relativi alla struttura, alla formattazione e
+all'organizzazione del lavoro, tenendo presente che le tipologie di tesi previste sono di seguito riportate
+così come indicato nell’apposito regolamento:
+1. Tesi Compilativa,
+2. Tesi Sperimentale;
+3. Tesi Clinico-pratica;
+4. Tesi Sperimentale-clinica integrata.
+1. Scelta dell'argomento
+L'argomento della tesi deve essere pertinente alle discipline del Corso di Laurea Magistrale a ciclo
+unico in Medicina e Chirurgia e coerente con gli obiettivi formativi del corso.
+È importante che il tema sia scientificamente rilevante e affrontato con metodo critico, privilegiando,
+ove possibile, ricadute cliniche, diagnostiche, terapeutiche, preventive, riabilitative o di sanità
+pubblica.
+Prima di avviare il lavoro, lo studente deve confrontarsi con il relatore, che guiderà l'elaborazione
+della tesi e fornirà le indicazioni necessarie sulla fattibilità, sulla rilevanza scientifica e sugli eventuali
+adempimenti etici e organizzativi.
+2. Struttura della tesi
+La tesi deve seguire una struttura chiara e ben definita. In genere, una tesi in Medicina e Chirurgia si
+articola nelle seguenti sezioni:
+a) Indice
+La definizione dell'indice rappresenta l'inizio, e non la conclusione, del processo di stesura. Esso
+delimita l'ambito di ricerca e chiarisce le tappe fondamentali del lavoro. L'indice è uno strumento
+dinamico e può essere modificato durante l'elaborazione, in accordo con il relatore.
+b) Introduzione
+Presentazione del tema e delle motivazioni alla base della scelta. Inquadramento clinico e scientifico,
+stato dell'arte, obiettivi della ricerca ed eventuali ipotesi di lavoro.
+
+2
+c) Corpo del testo
+Il corpo del testo rappresenta la sezione centrale della tesi, nella quale viene sviluppato l'argomento o
+descritto il lavoro di ricerca.
+Nel caso di una tesi compilativa, devono essere analizzate criticamente le principali pubblicazioni
+scientifiche pertinenti, privilegiando fonti autorevoli e aggiornate. La strategia di ricerca bibliografica
+e i criteri di selezione delle fonti devono essere esplicitati quando rilevanti. È richiesta una sintesi
+originale delle evidenze disponibili, con valutazione dei limiti e delle possibili direzioni future della
+ricerca.
+Nel caso di una tesi sperimentale, clinico-pratica, sperimentale-clinica integrata, il lavoro si
+articola, di norma, secondo il seguente schema:
+ Introduzione (stato dell'arte e razionale dello studio);
+ Obiettivi e ipotesi di ricerca;
+ Materiali e metodi: disegno dello studio, popolazione o campione, criteri di inclusione ed
+esclusione, variabili e outcome, procedure, strumenti, metodi statistici e autorizzazioni etiche
+pertinenti;
+ Risultati: presentazione chiara e oggettiva dei dati mediante testo, tabelle, grafici e figure, senza
+anticipare in modo esteso l'interpretazione;
+ Discussione: interpretazione dei risultati in relazione alla letteratura e agli obiettivi iniziali;
+rilevanza clinica; punti di forza e limiti;
+ Conclusioni: sintesi dei principali risultati e del loro significato scientifico, clinico o di sanità
+pubblica; implicazioni e prospettive future;
+ Bibliografia
+d) Bibliografia
+Elenco delle fonti consultate, comprese pubblicazioni scientifiche, libri, linee guida e risorse
+istituzionali. Utilizzare uno stile di citazione coerente (ad esempio Vancouver, particolarmente diffuso
+in ambito biomedico, oppure altro stile concordato con il relatore) e mantenerlo uniforme in tutta la
+tesi. È consigliato l'uso di un software di gestione bibliografica, ad esempio:
+ Mendeley (https://www.mendeley.com) - gratuito
+ Zotero (https://www.zotero.org) - gratuito
+ EndNote (https://endnote.com/) - versione di prova/licenza
+e) Aspetti etici, autorizzativi e di riservatezza
+Per tesi che utilizzano dati clinici, campioni biologici, immagini diagnostiche, questionari o
+informazioni riferibili a persone, lo studente deve attenersi alle indicazioni del relatore e della struttura
+presso cui si svolge il lavoro. Devono essere rispettati i provvedimenti del Comitato Etico competente,
+le procedure autorizzative applicabili, il consenso informato quando richiesto e la normativa sulla
+protezione dei dati personali. I dati devono essere trattati in forma anonima o pseudonimizzata e non
+devono comparire informazioni che consentano l'identificazione dei pazienti.
+3. Stile e linguaggio
+La tesi deve essere scritta in modo chiaro, preciso e formale, utilizzando una terminologia medica e
+scientifica appropriata. Abbreviazioni e acronimi devono essere definiti al primo utilizzo;
+nomenclature, unità di misura e nomi dei farmaci devono essere riportati in modo coerente.
+Grammatica, ortografia e punteggiatura devono essere accuratamente revisionate.
+In accordo con il relatore, la tesi può essere redatta in lingua inglese nei casi previsti dal Corso di
+Studio, inclusi i lavori svolti all'estero o in collaborazione con strutture di ricerca internazionali. Alla
+tesi in lingua inglese deve essere allegato un riassunto (abstract) in lingua italiana.
+E’ consigliato comunque redigere un riassunto (abstract) da inserire subito dopo l’indice al fine di
+anticipare il contenuto del lavoro di tesi.
+
+3
+4. Formattazione
+a) Formato del documento
+Dimensione carta: A4
+Orientamento: verticale, salvo tabelle o figure che richiedano eccezionalmente l'orientamento
+orizzontale
+Margini: 2,5 cm su tutti i lati
+b) Font e dimensioni
+Carattere: Times New Roman o equivalente
+Dimensione del testo: 12 punti
+Interlinea: 1,5 per il corpo del testo
+Spaziatura: nessuno spazio extra tra i paragrafi, salvo esigenze di leggibilità
+Allineamento: giustificato
+Titoli e sottotitoli: dimensione maggiore per i titoli principali (ad esempio 14-16 punti) e stile grassetto
+c) Numerazione delle pagine
+Le pagine devono essere numerate progressivamente a partire dalla prima sezione testuale (di norma
+l'Introduzione). La numerazione deve essere centrata o allineata a destra nel piè di pagina. Le pagine
+preliminari, quali frontespizio, indice ed eventuale prefazione, possono utilizzare numeri romani.
+d) Capitoli, paragrafi e sottoparagrafi
+I titoli dei capitoli devono essere numerati (ad esempio Capitolo 1: Introduzione; Capitolo 2: Materiali
+e metodi). I paragrafi e i sottoparagrafi devono seguire una numerazione progressiva e coerente (ad
+esempio 1.1; 2.1; 2.1.1).
+e) Tabelle, grafici e figure
+Ogni tabella, grafico e figura deve essere numerato e accompagnato da una didascalia chiara. Tutti gli
+elementi devono essere richiamati nel testo. Le fonti di immagini o dati non originali devono essere
+indicate, verificando le condizioni di riutilizzo. Immagini cliniche e dati riferiti a pazienti devono
+essere completamente anonimizzati. Tabelle e figure devono risultare leggibili e coerenti con il testo.
+f) Frontespizio e riassunto
+Il frontespizio deve riportare le informazioni richieste dall'Ateneo e dal Corso di Studio. È consigliata
+la presenza di un riassunto strutturato o non strutturato, secondo le indicazioni del relatore, con
+obiettivi, metodi, risultati principali e conclusioni, accompagnato da parole chiave.
+5. Verifica e revisione
+È fondamentale revisionare più volte il testo per correggere errori di contenuto, grammatica e
+formattazione e per verificare la corrispondenza tra citazioni nel testo e bibliografia. Il relatore deve
+essere coinvolto nella revisione, secondo tempi concordati. Prima della consegna è opportuno
+controllare anche originalità del testo, qualità delle immagini, accuratezza dei dati e assenza di
+informazioni identificative dei pazienti.
+6. Presentazione finale
+La tesi deve essere caricata in formato elettronico PDF sulla piattaforma ESSE3, secondo le procedure
+e le scadenze vigenti. Lo studente può stamparne copie per uso personale o da consegnare al relatore.
+È necessario informarsi per tempo presso la Segreteria Studenti e consultare gli avvisi del Corso di
+Studio per tutti gli adempimenti amministrativi.
+
+4
+Durante la discussione, lo studente deve presentare sinteticamente gli obiettivi, il metodo e i principali
+risultati del lavoro, rispondendo alle domande della Commissione e motivando le proprie scelte
+metodologiche e interpretative.
+Le caratteristiche essenziali della presentazione sono sintesi e chiarezza. Si consiglia, salvo diverse
+indicazioni del Corso di Studio, di non superare 10-12 diapositive, utilizzando frasi brevi, grafici e
+immagini leggibili. Per ogni contenuto clinico deve essere garantita l'anonimizzazione dei pazienti.
+Lo studente dovrebbe concentrarsi sugli aspetti specifici e innovativi del proprio studio, evitando
+lunghe premesse generali e valorizzando la rilevanza clinica e scientifica dei risultati.
+Una presentazione efficace dovrebbe comprendere:
+ gli obiettivi e il razionale della ricerca;
+ la metodologia e, se pertinente, il disegno dello studio e la popolazione esaminata;
+ i risultati principali;
+ la discussione essenziale, i limiti e le conclusioni, accompagnate eventualmente da prospettive
+future associate al lavoro svolto.
+
+7. Tempistiche
+È importante pianificare la redazione con largo anticipo, suddividendo il lavoro in fasi e rispettando le
+scadenze stabilite dal Corso di Studio. I tempi di raccolta o accesso ai dati, delle autorizzazioni,
+dell'analisi statistica, della scrittura e della revisione devono essere concordati con il relatore.
+Qualora il Corso di Studio preveda l'attribuzione di un correlatore o controrelatore, lo studente deve
+informarsi tempestivamente sul docente assegnato e prendere contatto con lui/lei per concordare le
+modalità di verifica del lavoro.
+Seguendo queste linee guida e le indicazioni del relatore e del Corso di Studio, lo studente potrà
+redigere una tesi conforme agli standard accademici, scientifici, etici e professionali previsti per
+il Corso di Laurea Magistrale a ciclo unico in Medicina e Chirurgia.

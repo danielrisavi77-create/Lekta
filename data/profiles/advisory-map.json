@@ -5931,6 +5931,1753 @@
     "justify",
     "toc"
   ],
+  "es-bsm-universitat-pompeu-fabra-alumni-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-bsm-universitat-pompeu-fabra-esecretaria-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-bsm-universitat-pompeu-fabra-sve-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-centro-universitario-de-la-defensa-en-la-escuela-naval-master-universitario-en-direccion-tic-para-la-defensa": [
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-conservatori-superior-de-musica-de-castello-sve-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-conservatorio-superior-de-musica-de-cordoba-sve-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-escuela-universitaria-de-magisterio-fray-luis-de-leon-grado-en-educacion-primaria": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-escuela-universitaria-de-magisterio-fray-luis-de-leon-grado-en-maestro-en-educacion-infantil": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-facultad-padre-osso-sve-facultad-padre-osso-grado-en-educacion-social": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-facultad-padre-osso-sve-facultad-padre-osso-grado-en-maestro-en-educacion-primaria-y-grado-en-maestro-de-educacion-infantil": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-facultad-padre-osso-sve-facultad-padre-osso-grado-en-terapia-ocupacional": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-la-universidad-de-nuevas-tecnologias-deporte-y-salud-diplomski": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-la-universidad-de-nuevas-tecnologias-deporte-y-salud-zavrsni": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-a-distancia-de-madrid-sve-grado-en-administracion-y-direccion-de-empresas": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-autonoma-de-barcelona-cita-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-autonoma-de-barcelona-contrasenya-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-autonoma-de-barcelona-faculty-of-economics-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-autonoma-de-barcelona-faculty-of-economics-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-autonoma-de-barcelona-serveis-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-autonoma-de-barcelona-sve-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-autonoma-de-barcelona-webs-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-autonoma-de-madrid-facultad-de-psicologia-grado-en-psicologia": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-catolica-de-avila-facultad-de-ciencias-de-master-universitario-en-terapia-manual-del-sistema-musculoesqueletico": [
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-catolica-de-avila-facultad-de-ciencias-y-master-en-biotecnologia-agroalimentaria": [
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-catolica-de-avila-facultad-de-ciencias-y-master-universitario-en-calidad-sostenibilidad-y-prevencion-de-riesgos-laborales": [
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-catolica-de-avila-facultad-de-ciencias-y-master-universitario-en-ingenieria-agronomica": [
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-catolica-de-avila-facultad-de-ciencias-y-master-universitario-en-ingenieria-de-montes": [
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-catolica-de-murcia-escuelaidiomas-diplomski": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-catolica-de-murcia-escuelaidiomas-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-catolica-de-murcia-iradio-diplomski": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-catolica-de-murcia-iradio-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-catolica-de-murcia-sve-diplomski": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-catolica-de-murcia-sve-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-catolica-de-valencia-san-vicente-mar-62f9a3-doktorski": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-catolica-de-valencia-san-vicente-mar-62f9a3-instituto-superior-de-ciencias-religiosas-licenciatura-en-ciencias-religiosas": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-catolica-de-valencia-san-vicente-mar-62f9a3-licenciatura-master-en-teologia": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-alcala-ciencias-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-alcala-derecho-zavrsni": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-alcala-educacion-zavrsni": [
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-alcala-farmacia-zavrsni": [
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-alcala-sve-master-universitario-en-ciencias-y-tecnologias-analiticas-y-bioanaliticas": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-alcala-sve-master-universitario-en-formacion-de-profesores-de-espanol": [
+    "font",
+    "font-size",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-alcala-sve-master-universitario-en-formacion-del-profesorado-de-eso-bachillerato-fp-y-ensenanzas-de-idiomas": [
+    "font",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-alicante-facultad-de-derecho-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-cadiz-ccmaryambientales-zavrsni": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-cadiz-ccsociales-diplomski": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-cadiz-ccsociales-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-cadiz-cctrabajo-grado-en-relaciones-laborales-y-recursos-humanos-y-grado-en-trabajo-social": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-cadiz-cctrabajo-grado-en-trabajo-social": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-cadiz-cctrabajo-master-en-mediacion": [
+    "font",
+    "font-size",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-cadiz-ciencias-doble-grado-ingenieria-quimica-biotecnologia-y-dobles-itinerarios": [
+    "font",
+    "font-size",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-cadiz-ciencias-grado-en-ingenieria-quimica": [
+    "font",
+    "font-size",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-cadiz-ciencias-grados-en-biotecnologia-enologia-matematicas-y-quimica": [
+    "font",
+    "font-size",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-cadiz-ciencias-master-en-agroalimentacion": [
+    "font",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-cadiz-ciencias-master-interuniversitario-en-ingenieria-quimica": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-cadiz-ciencias-master-interuniversitario-en-quimica": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-cadiz-derecho-master-en-proteccion-juridico-social-de-personas-y-colectivos-vulnerables": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-cadiz-derecho-zavrsni": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-cadiz-economicas-tfm-de-master-de-emprendimiento": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-cadiz-economicas-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-cadiz-educacion-grado-en-educacion-infantil-y-grado-en-educacion-primaria": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-cadiz-educacion-grado-en-psicologia": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-cadiz-educacion-grados-en-educacion-infantil-y-primaria": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-cadiz-enfalgeciras-grado-en-enfermeria": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-cadiz-enfalgeciras-master-universitario-en-humanizacion-y-etica-de-la-salud": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-cadiz-filosofia-diplomski": [
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-cadiz-filosofia-grado-en-estudios-franceses": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-cadiz-filosofia-grado-en-filologia-clasica": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-cadiz-filosofia-grado-en-filologia-hispanica": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-cadiz-filosofia-grado-en-humanidades": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-cadiz-filosofia-master-en-ciencias-del-lenguaje-y-sus-aplicaciones": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-cadiz-filosofia-master-en-comunicacion-internacional": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-cadiz-filosofia-master-en-estudios-hispanicos": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-cadiz-filosofia-master-en-patrimonio-arqueologia-e-historia-maritima": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-cadiz-filosofia-master-interuniversitario-en-analisis-historico-del-mundo-actual": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-cadiz-nauticas-diplomski": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-cadiz-nauticas-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-granada-cienciasdelasalud-grado-en-terapia-ocupacional": [
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-granada-educacion-zavrsni": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-granada-etsag-grado-en-arquitectura-no-habilitante": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-granada-etsag-grado-en-estudios-de-arquitectura": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-granada-faciso-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-granada-facultad-de-psicologia-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-granada-faedumel-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-granada-fcd-grado-en-comunicacion-audiovisual": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-granada-feetce-grado-en-educacion-social": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-granada-laborales-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-granada-sve-grado-en-fisioterapia": [
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-granada-sve-grado-en-optica-y-optometria": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-granada-sve-grado-en-terapia-ocupacional": [
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-granada-trabajosocial-zavrsni": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-jaen-facultad-de-ciencias-experimentales-zavrsni": [
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-jaen-facultad-de-ciencias-sociales-y-zavrsni": [
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-jaen-facultad-de-humanidades-y-ciencias-zavrsni": [
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-las-illes-balears-sve-facultat-d-economia-i-empresa": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-las-illes-balears-sve-facultat-d-educacio": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-leon-facultad-de-ciencias-del-trabajo-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-leon-facultad-de-ciencias-economicas-y-master-universitario-en-ciencias-actuariales-y-financieras": [
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-leon-facultad-de-ciencias-economicas-y-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-leon-facultad-de-derecho-master-en-derecho-de-la-ciberseguridad-y-entorno-digital": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-leon-facultad-de-educacion-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-leon-facultad-de-filosofia-y-letras-grado-en-geografia-y-ordenacion-del-territorio": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-leon-facultad-de-filosofia-y-letras-grado-en-historia": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-leon-facultad-de-filosofia-y-letras-grado-en-informacion-y-documentacion": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-leon-facultad-de-filosofia-y-letras-grado-en-lengua-espanola-y-su-literatura": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-leon-sve-departamento-de-filologia-moderna-grado-en-filologia-moderna-ingles": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-leon-sve-master-universitario-en-envejecimiento-saludable-y-calidad-de-vida": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-leon-sve-master-universitario-en-innovacion-en-ciencias-biomedicas-y-de-la-salud": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-malaga-facultad-de-ciencias-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-malaga-facultad-de-estudios-sociales-y-diplomski": [
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-malaga-facultad-de-estudios-sociales-y-zavrsni": [
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-malaga-sve-e-t-s-i-informatica": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-navarra-facultad-de-ciencias-grado-en-quimica": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-navarra-facultad-de-educacion-y-grado-en-infantil": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-navarra-facultad-de-educacion-y-grado-en-pedagogia": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-navarra-facultad-de-educacion-y-grado-en-primaria": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-navarra-sve-facultades-eclesiasticas": [
+    "font",
+    "font-size",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-navarra-sve-grado-en-biologia": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-navarra-sve-grado-en-ciencias-ambientales": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-oviedo-biologia-grado-en-biologia": [
+    "font",
+    "font-size",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-oviedo-biologia-grado-en-biotecnologia": [
+    "font",
+    "font-size",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-oviedo-biologia-master-en-biotecnologia-aplicada-a-la-conservacion-y-gestion-sostenible-de-recursos-vegetales": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-oviedo-directo-grado-en-fisica": [
+    "font",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-oviedo-directo-grado-en-matematicas": [
+    "font",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-oviedo-geologia-master-en-recursos-geologicos-e-ingenieria-geologica": [
+    "font",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-oviedo-marina-escuela-superior-de-la-marina-civil-master-universitario-en-nautica-y-gestion-del-transporte-maritimo": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-salamanca-adventia-zavrsni": [
+    "font",
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-salamanca-doctorado-programa-de-doctorado-en-educacion": [
+    "font",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-salamanca-facultad-de-biologia-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-salamanca-facultad-de-ciencias-quimicas-grado-en-ingenieria-quimica": [
+    "font",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-salamanca-facultad-de-ciencias-quimicas-grado-en-quimica": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-salamanca-facultad-de-economia-y-empresa-grado-en-administracion-y-direccion-de-empresas-y-grado-en-gestion-de-pymes": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-salamanca-facultad-de-educacion-zavrsni": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-valladolid-facultad-de-cc-sociales-juridicas-y-de-la-comunicacion": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-valladolid-facultad-de-comercio-y-zavrsni": [
+    "font",
+    "font-size",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-valladolid-facultad-de-medicina-grado-en-nutricion-humana-y-dietetica": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-valladolid-sve-grado-en-biomedicina-y-terapias-avanzadas": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-valladolid-sve-grado-en-logopedia": [
+    "font",
+    "font-size",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-vigo-aero-diplomski": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-vigo-aero-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-vigo-belasartes-grao-en-belas-artes": [
+    "font",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-vigo-bioloxia-zavrsni": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-vigo-dereito-mestrado-universitario-en-avogacia": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-vigo-fcced-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-vigo-fccee-fccee": [
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-vigo-fccee-zavrsni": [
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-vigo-fccxxt-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-vigo-fcou-zavrsni": [
+    "font",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-vigo-fets-mestrado-universitario-en-intervencion-multidisciplinar-na-diversidade-en-contextos-educativos": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-vigo-fets-zavrsni": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-vigo-fisioterapia-master-universitario-en-exercicio-terapeutico-en-fisioterapia": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-vigo-mar-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-vigo-teleco-mestrado-en-enxenaria-de-telecomunicacion": [
+    "font",
+    "font-size",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-vigo-teleco-zavrsni": [
+    "font",
+    "font-size",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-vigo-webfdxp-master-universitario-en-direccion-publica-y-liderazgo-institucional": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-zaragoza-derecho-grado-en-derecho": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-zaragoza-derecho-master-universitario-en-gestion-administrativa": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-zaragoza-educacion-master-en-aprendizaje-a-lo-largo-de-la-vida": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-zaragoza-fccsyd-grado-en-ciencias-de-la-actividad-fisica-y-del-deporte": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-zaragoza-fccsyd-grado-en-nutricion-humana-y-dietetica": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-zaragoza-fccsyd-grado-en-odontologia": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-zaragoza-fccsyd-master-en-evaluacion-y-entrenamiento-fisico-para-la-salud": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-zaragoza-fccsyd-master-universitario-en-evaluacion-y-entrenamiento-fisico-para-la-salud": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-zaragoza-fcs-grado-en-enfermeria": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-zaragoza-fcs-grado-en-fisioterapia": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-zaragoza-fcs-grado-en-terapia-ocupacional": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-zaragoza-fcs-master-universitario-en-gerontologia-social": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-zaragoza-fcsh-grado-en-administracion-y-direccion-de-empresas": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-zaragoza-fcsh-grado-en-bellas-artes": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-zaragoza-fcsh-master-universitario-en-psicologia-general-sanitaria": [
+    "font",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-zaragoza-fecem-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-zaragoza-magister-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-zaragoza-medicina-master-universitario-en-inmunologia-tumoral-e-inmunoterapia-del-cancer": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-zaragoza-medicina-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-zaragoza-sociales-grado-en-relaciones-laborales-y-recursos-humanos": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-zaragoza-sociales-grado-en-trabajo-social": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-zaragoza-sociales-master-en-gestion-estrategica-de-recursos-humanos": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-zaragoza-sociales-master-en-relaciones-de-genero": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-zaragoza-veterinaria-grado-en-ciencia-y-tecnologia-de-los-alimentos": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-zaragoza-veterinaria-grado-en-veterinaria": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-zaragoza-veterinaria-master-universitario-en-calidad-seguridad-y-tecnologia-de-los-alimentos": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-zaragoza-veterinaria-master-universitario-en-salud-global": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-de-zaragoza-veterinaria-masteres": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-del-atlantico-medio-sve-area-de-comunicacion": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-del-atlantico-medio-sve-grado-en-cine": [
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-europea-miguel-de-cervantes-facultad-c04152-diplomski": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-europea-miguel-de-cervantes-facultad-c04152-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-europea-miguel-de-cervantes-facultad-f96dcf-master-modalidad-hibrida-y-virtual": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-europea-miguel-de-cervantes-facultad-f96dcf-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-internacional-menendez-pelayo-sve-doktorski": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-internacional-valenciana-sve-grado-en-derecho": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-internacional-valenciana-sve-grado-en-logopedia": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-loyola-andalucia-sve-master-en-formacion-del-profesorado": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-nacional-de-educacion-a-distancia-escuela-zavrsni": [
+    "font",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-nacional-de-educacion-a-distancia-sve-grado-en-ciencias-juridicas-de-las-administraciones-publicas": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-nacional-de-educacion-a-distancia-sve-grado-en-criminologia": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-nacional-de-educacion-a-distancia-sve-grado-en-derecho": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-nacional-de-educacion-a-distancia-sve-grado-en-psicologia": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-nacional-de-educacion-a-distancia-sve-grado-en-trabajo-social": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-pablo-de-olavide-facultad-de-ciencias-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-politecnica-de-cataluna-epseb-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-politecnica-de-cataluna-epseb-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-politecnica-de-cataluna-epseb-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-politecnica-de-cataluna-epsem-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-politecnica-de-cataluna-epsevg-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-politecnica-de-cataluna-eseiaat-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-politecnica-de-cataluna-eseiaat-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-politecnica-de-cataluna-eseiaat-eseiaat": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-politecnica-de-cataluna-eseiaat-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-politecnica-de-cataluna-fib-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-politecnica-de-cataluna-fme-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-politecnica-de-cataluna-fnb-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-politecnica-de-cataluna-foot-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-politecnica-de-cataluna-marq-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-politecnica-de-cataluna-sve-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-politecnica-de-cataluna-talent-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-politecnica-de-madrid-edificacion-grado-en-administracion-y-direccion-de-empresas": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-politecnica-de-valencia-culturabbaa-grados-en-bellas-artes-conservacion-y-restauracion-de-bienes-culturales-y-diseno-y-tecnologias-creativas": [
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-politecnica-de-valencia-escuela-tecnica-etsii": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-politecnica-de-valencia-facultad-de-master-mugeps": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-politecnica-de-valencia-ideas-diplomski": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-politecnica-de-valencia-ideas-zavrsni": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-pompeu-fabra-giving-doktorski": [
+    "font",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-pompeu-fabra-sve-doktorski": [
+    "font",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-rovira-i-virgili-fee-facultad-de-economia-y-empresa": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidad-rovira-i-virgili-fee-facultad-de-economia-y-empresa-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidade-de-santiago-de-compostela-facultade-3103c7-master-en-xestion-e-direccion-laboral": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidade-de-santiago-de-compostela-facultade-cf7527-grao-en-medicina-e-grao-en-odontoloxia": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidade-de-santiago-de-compostela-sve-master-en-gestion-del-patrimonio-artistico-y-arquitectonico-museos-y-mercado-del-arte": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidade-de-santiago-de-compostela-sve-master-en-psicologia-del-trabajo-y-las-organizaciones-y-psicologia-juridica-forense": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidade-de-santiago-de-compostela-sve-master-en-psicoxerontoloxia": [
+    "font",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidade-de-santiago-de-compostela-sve-master-interuniversitario-en-genomica-y-genetica": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidade-de-santiago-de-compostela-usc-facultade-de-xeografia-e-historia": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidade-de-santiago-de-compostela-usc-grao-en-mestre-a-de-educacion-infantil": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidade-de-santiago-de-compostela-usc-grao-en-mestre-a-de-educacion-primaria": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidade-de-santiago-de-compostela-usc-master-de-atencion-sanitaria-xestion-e-coidados": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "es-universidade-de-santiago-de-compostela-usc-master-en-gerontologia-social": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
   "evtos-diplomski": [
     "justify",
     "toc"
@@ -6533,6 +8280,675 @@
     "toc",
     "page-numbers",
     "required-sections"
+  ],
+  "fr-american-university-of-paris-sve-diplomski": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-american-university-of-paris-sve-graduate-applied-capstone-project-msim": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-institut-national-des-sciences-appliquees-de-toulouse-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-nantes-universite-sve-bu-sante-these-d-exercice-et-memoire": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-nantes-universite-sve-inspe-memoire": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-nantes-universite-ufr-d-odontologie-these-d-exercice": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-nantes-universite-ufr-lettres-et-langages-master-sciences-de-l-education": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-nantes-universite-ufr-lettres-et-langages-master-sef": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-nimes-universite-sve-college-doctoral-lr": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-sfu-paris-etablissement-prive-d-enseignement-superieur-diplomski": [
+    "font",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-sfu-paris-etablissement-prive-d-enseignement-superieur-zavrsni": [
+    "font",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-catholique-de-l-ouest-sve-diplomski": [
+    "font",
+    "font-size",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-catholique-de-l-ouest-sve-doctorat-de-psychanalyse": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-catholique-de-l-ouest-sve-doctorat-en-education-carrierologie-et-ethique": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-catholique-de-lyon-faculte-de-philosophie-doktorski": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-catholique-de-lyon-faculte-de-theologie-doktorski": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-clermont-auvergne-lcc-ufr-langues-cultures-et-communication-master-information-communication": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-clermont-auvergne-medecine-ufr-de-medecine-these-d-exercice": [
+    "font",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-clermont-auvergne-pharmacie-these-d-exercice": [
+    "font",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-cote-d-azur-ifmk-diplomski": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-d-artois-droit-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-d-artois-egass-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-d-artois-eia-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-d-artois-fsa-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-d-artois-hgp-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-d-artois-langues-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-d-artois-lettres-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-d-artois-lettres-ufr-de-lettres-arts-master-arts-lettres-langues": [
+    "font",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-d-artois-sciences-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-d-artois-staps-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-d-artois-sve-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-de-caen-normandie-ufr-des-lve-master-llcer-pec": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-de-caen-normandie-ufr-hss-master-sciences-du-langage": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-de-caen-normandie-ufr-sante-faculte-des-sciences-pharmaceutiques-these-d-exercice": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-de-lille-ecole-doctorale-sciences-de-l-homme-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-de-lille-ufr3s-departement-de-pharmacie-these-d-exercice": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-de-lille-ufr3s-ufr3s-these-d-exercice-de-medecine": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-de-lorraine-sve-master-sciences-du-langage-linguistique-et-didactique-des-discours-en-sante-liddis": [
+    "font",
+    "font-size",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-de-lorraine-ufr-arts-lettres-et-langues-metz-departement-arts-master-arts": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-de-lorraine-ufr-arts-lettres-et-langues-nancy-master-langues-et-societes-parcours-mondes-anglophones": [
+    "font",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-de-montpellier-facmedecine-these-d-exercice": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-de-montpellier-sve-master-soin-humanites-societe": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-de-pau-et-des-pays-de-l-adour-ecole-ed-211": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-de-picardie-jules-verne-pharmacie-these-d-exercice": [
+    "font",
+    "font-size",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-de-reims-champagne-ardenne-candidatures-diplomski": [
+    "font",
+    "font-size",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-de-reims-champagne-ardenne-ent-diplomski": [
+    "font",
+    "font-size",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-de-reims-champagne-ardenne-mediacenter-diplomski": [
+    "font",
+    "font-size",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-de-reims-champagne-ardenne-sve-diplomski": [
+    "font",
+    "font-size",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-de-reims-champagne-ardenne-ufr-d-odontologie-diplomski": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-de-reims-champagne-ardenne-ufr-de-medecine-diplomski": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-de-reims-champagne-ardenne-ufr-de-pharmacie-diplomski": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-de-rennes-medecine-these-d-exercice": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-de-strasbourg-faculte-de-chirurgie-dentaire-these-d-exercice": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-de-strasbourg-faculte-des-langues-licence-llcer-etudes-hebraiques-et-juives": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-de-strasbourg-faculte-des-sciences-sociales-institut-de-sociologie-master-inedite": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-de-strasbourg-sve-master-urbanisme-et-amenagement-parcours-audt": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-de-toulon-seatech-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-de-toulon-sve-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-de-toulouse-sante-chirurgie-dentaire-these-d-exercice": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-de-toulouse-sante-des-de-medecine-generale": [
+    "font",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-de-toulouse-sve-sante-theses-d-exercice": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-de-tours-med-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-de-tours-pharma-ufr-de-pharmacie": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-de-tours-ufr-lettres-et-langues-departement-de-lea-master-2-lci": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-de-versailles-saint-quentin-en-yvelin-09cded-these-d-exercice-de-medecine": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-du-littoral-cote-d-opale-sve-departement-economie-gestion-master-management-et-commerce-international-m1-international-trade-b2b-marketing": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-du-littoral-cote-d-opale-sve-departement-economie-gestion-master-management-et-commerce-international-m2-international-trade-b2b-marketing": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-gustave-eiffel-sve-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-lumiere-lyon-2-ufr-lesla-departement-arts-de-la-scene-de-l-image-et-de-l-ecran-master-cinema-et-audiovisuel": [
+    "font",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-lumiere-lyon-2-ufr-lesla-departement-des-arts-de-la-scene-de-l-image-et-de-l-ecran-master-arts-de-la-scene-et-du-spectacle-vivant": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-marie-et-louis-pasteur-sve-bu-sante-memoires-de-sante": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-paris-1-pantheon-sorbonne-ecole-doctorale-de-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-paris-est-creteil-faculte-de-sciences-licence-3-economie-et-management-de-la-sante": [
+    "font",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-paris-nanterre-sve-doktorski": [
+    "font",
+    "font-size",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-sorbonne-nouvelle-nation-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-sorbonne-nouvelle-planning-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-sorbonne-nouvelle-sve-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-toulouse-jean-jaures-sve-departement-lettres-modernes-cinema-et-occitan-master": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "fr-universite-toulouse-jean-jaures-ufr-lettres-philosophie-musique-arts-du-spectacle-et-communication-departement-de-philosophie-master": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
   ],
   "fsb-diplomski": [
     "margins",
@@ -8413,6 +10829,3214 @@
     "line-spacing",
     "margins",
     "justify",
+    "toc",
+    "page-numbers"
+  ],
+  "it-accademia-albertina-delle-belle-arti-sve-corso-di-diploma-in-conservazione-e-valorizzazione-del-patrimonio-artistico-contemporaneo": [
+    "font",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-accademia-di-belle-arti-di-sassari-sve-diplomski": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-accademia-di-belle-arti-di-sassari-sve-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-conservatorio-di-musica-a-vivaldi-didattica-diplomski": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-conservatorio-di-musica-a-vivaldi-didattica-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-conservatorio-di-musica-a-vivaldi-sve-diplomski": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-conservatorio-di-musica-a-vivaldi-sve-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-conservatorio-di-musica-b-maderna-g-lettimi-sve-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-conservatorio-di-musica-carlo-gesualdo-da-venosa-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-conservatorio-di-musica-carlo-gesualdo-da-venosa-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-conservatorio-di-musica-di-perugia-sve-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-conservatorio-di-musica-di-perugia-sve-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-conservatorio-di-musica-g-b-martini-sve-diplomski": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-conservatorio-di-musica-g-b-martini-sve-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-conservatorio-di-musica-g-f-ghedini-sve-zavrsni": [
+    "font",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-conservatorio-di-musica-girolamo-frescobaldi-sve-diplomski": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-conservatorio-di-musica-girolamo-frescobaldi-sve-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-conservatorio-di-musica-giuseppe-verdi-sve-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-conservatorio-di-musica-giuseppe-verdi-sve-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-conservatorio-di-musica-lucio-campiani-sve-diplomski": [
+    "font",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-conservatorio-di-musica-lucio-campiani-sve-zavrsni": [
+    "font",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-conservatorio-di-musica-nino-rota-sve-diplomski": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-conservatorio-di-musica-nino-rota-sve-zavrsni": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-conservatorio-di-musica-vecchi-tonelli-sve-diplomski": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-conservatorio-di-musica-vecchi-tonelli-sve-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-libera-universita-carlo-cattaneo-sve-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-libera-universita-carlo-cattaneo-sve-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-libera-universita-internazionale-degli-studi-sociali-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-libera-universita-internazionale-degli-studi-sociali-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-libera-universita-maria-ss-assunta-dipartimento-di-corso-di-laurea-magistrale-in-pedagogia-e-progettazione-socio-educativa-lm-85": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-libera-universita-maria-ss-assunta-sve-corso-di-laurea-in-scienze-del-servizio-sociale-e-del-non-profit-l-39": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-libera-universita-maria-ss-assunta-sve-corso-di-laurea-magistrale-lm-87": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-pontificia-facolta-teologica-di-sicilia-sve-diplomski": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-pontificia-universita-della-santa-croce-facolta-388ccb-diplomski": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-pontificia-universita-della-santa-croce-facolta-388ccb-doktorski": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-pontificia-universita-della-santa-croce-facolta-80e336-diplomski": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-pontificia-universita-della-santa-croce-sve-istituto-superiore-di-scienze-religiose": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-pontificia-universita-san-tommaso-d-aquino-facolta-di-diplomski": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-pontificia-universita-san-tommaso-d-aquino-facolta-di-doktorski": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-bessa-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-bessa-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-bessa-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-chimica-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-chimica-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-chimica-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-chirurgia-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-chirurgia-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-chirurgia-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-coris-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-coris-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-coris-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dba-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dba-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dba-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dcgs-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dcgs-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dcgs-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dctf-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dctf-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dctf-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dei-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dei-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dei-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dff-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dff-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dff-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-diaee-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-diaee-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-diaee-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-diap-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-diap-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-diap-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dicea-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dicea-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dicea-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dicma-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dicma-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dicma-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-diet-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-diet-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-diet-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dipantichita-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dipantichita-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dipantichita-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dipfilosofia-diplomski": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dipfilosofia-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dipfilosofia-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dippsi-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dippsi-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dippsi-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-disg-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-disg-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-disg-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-disp-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-disp-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-disp-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-disse-corso-di-laurea-triennale-in-relazioni-economiche-internazionali": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-disse-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-disse-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-disse-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dmcm-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dmcm-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dmcm-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dmm-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dmm-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dmm-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dmsp-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dmsp-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dmsp-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dmtp-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dmtp-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dmtp-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dpdcs-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dpdcs-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dpdcs-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dppss-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dppss-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dppss-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-droap-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-droap-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-droap-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dsb-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dsb-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dsb-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dsbmc-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dsbmc-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dsbmc-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dsdra-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dsdra-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dsdra-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dsg-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dsg-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dsg-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dsge-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dsge-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dsge-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dspmi-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dspmi-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dspmi-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dss-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dss-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dss-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dst-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dst-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-dst-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-ecodir-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-ecodir-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-ecodir-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-iso-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-iso-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-iso-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-lcm-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-lcm-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-lcm-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-management-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-management-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-management-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-mat-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-mat-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-mat-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-memotef-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-memotef-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-memotef-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-misu-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-misu-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-misu-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-nesmos-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-nesmos-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-nesmos-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-neuma-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-neuma-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-neuma-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-organidisenso-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-organidisenso-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-organidisenso-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-pdta-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-pdta-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-pdta-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-saimlal-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-saimlal-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-saimlal-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-saras-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-saras-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-saras-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-sbai-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-sbai-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-sbai-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-sciac-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-sciac-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-sciac-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-seai-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-seai-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-seai-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-sia-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-sia-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-sia-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-smcmt-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-smcmt-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-smcmt-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-somaf-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-somaf-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-somaf-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-sve-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-sve-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-sapienza-universita-di-roma-sve-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-scuola-superiore-meridionale-sve-phd-in-global-history-and-governance": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-seminario-arcivescovile-di-milano-teologiamilano-diplomski": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-della-basilicata-diing-diplomski": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-della-basilicata-diing-zavrsni": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-della-basilicata-diss-corso-di-laurea-magistrale-a-ciclo-unico-in-farmacia": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-della-basilicata-diss-corso-di-laurea-magistrale-a-ciclo-unico-in-medicina-e-chirurgia": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-della-basilicata-diuss-corso-di-laurea-magistrale-in-scienze-antropologiche-e-geografiche-per-i-patrimoni-culturali-e-la-valorizzazione-dei-territori": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-della-campania-luigi-vanv-d41562-diplomski": [
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-della-tuscia-dipartimento-27d392-corso-di-laurea-magistrale-in-informazione-digitale-lm-91": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-della-tuscia-dipartimento-27d392-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-della-tuscia-dipartimento-9086a0-corsi-di-laurea-in-lingue": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-della-tuscia-dipartimento-9086a0-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-della-tuscia-dipartimento-9086a0-modello-dike": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-della-tuscia-sve-corso-di-laurea-magistrale-a-ciclo-unico-lmr-02": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-della-tuscia-sve-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-bergamo-dipartimento-d-1571b3-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-bergamo-dipartimento-d-1571b3-zavrsni": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-bergamo-dipartimento-d-599801-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-bergamo-dipartimento-d-599801-dse": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-bergamo-dipartimento-d-599801-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-bergamo-dipartimento-d-7ce403-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-bergamo-dipartimento-d-7ce403-dipsa": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-bergamo-dipartimento-d-7ce403-laurea-magistrale-ls-eadap": [
+    "font",
+    "font-size",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-bergamo-dipartimento-d-7ce403-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-bergamo-dipartimento-d-c1e7a3-corso-di-laurea-magistrale-in-psicologia-clinica": [
+    "font-size",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-bergamo-dipartimento-d-c1e7a3-corso-di-laurea-triennale-in-scienze-psicologiche": [
+    "font",
+    "font-size",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-bergamo-dipartimento-d-c1e7a3-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-bergamo-dipartimento-d-c1e7a3-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-bergamo-dipartimento-d-e5482d-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-bergamo-dipartimento-d-e5482d-zavrsni": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-bergamo-sdm-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-bergamo-sdm-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-bergamo-sve-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-bergamo-sve-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-brescia-corsi-corso-di-studio-in-dietistica": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-brescia-corsi-dipartimento-di-scienze-cliniche-e-sperimentali-corso-di-laurea-in-scienze-motorie": [
+    "font",
+    "font-size",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-brescia-corsi-dipartimento-di-scienze-cliniche-e-sperimentali-corso-di-studio-in-fisioterapia": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-cagliari-dipartimento-di-dottorato-di-ricerca-in-ricerca-e-innovazione-sociali": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-catania-dei-zavrsni": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-foggia-dipartimento-di-studi-diplomski": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-foggia-dipartimento-di-studi-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-foggia-dipartimento-di-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-foggia-sve-corso-di-laurea-in-scienze-delle-attivita-motorie-e-sportive-l-22-coorte-2020-2021-e-precedenti": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-foggia-sve-corso-di-laurea-magistrale-a-ciclo-unico-in-scienze-della-formazione-primaria": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-lecce-matfis-zavrsni": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-lecce-scienzegiuridiche-diplomski": [
+    "font",
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-lecce-scienzegiuridiche-zavrsni": [
+    "font",
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-lecce-scienzeumanesociali-dipartimento-di-storia-societa-e-studi-sull-uomo-corso-di-laurea-magistrale-a-ciclo-unico-in-scienze-della-formazione-primaria": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-lecce-scienzeumanesociali-diplomski": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-lecce-scienzeumanesociali-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-macerata-giurisprudenza-corso-di-laurea-magistrale-in-giurisprudenza": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-macerata-spocri-diplomski": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-macerata-spocri-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-messina-scipog-diplomski": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-messina-scipog-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-messina-vet-scuola-di-specializzazione-in-fisiopatologia-della-riproduzione-degli-animali-domestici": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-milano-lin-diplomski": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-milano-lin-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-milano-sve-corso-di-laurea-triennale-map-maps": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-modena-e-reggio-emilia-96c15a-corso-di-laurea-in-digital-education": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-modena-e-reggio-emilia-96c15a-corso-di-laurea-in-fisioterapia": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-modena-e-reggio-emilia-96c15a-corso-di-laurea-magistrale-in-salute-e-sport": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-modena-e-reggio-emilia-a2a7cd-diplomski": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-modena-e-reggio-emilia-a2a7cd-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-modena-e-reggio-emilia-dce-corso-di-laurea-in-digital-marketing": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-modena-e-reggio-emilia-dce-corso-di-laurea-magistrale-in-economia-e-diritto-per-la-sostenibilita-delle-organizzazioni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-modena-e-reggio-emilia-dce-corso-di-laurea-magistrale-in-management-e-comunicazione-d-impresa": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-modena-e-reggio-emilia-dce-corso-di-laurea-triennale-in-analisi-dei-dati-per-l-impresa-e-la-finanza": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-modena-e-reggio-emilia-dce-corso-di-laurea-triennale-in-marketing-e-organizzazione-d-impresa": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-modena-e-reggio-emilia-dce-corso-di-laurea-triennale-in-scienze-della-comunicazione": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-modena-e-reggio-emilia-dce-lm-pubblicita-comunicazione-digitale-e-creativita-d-impresa": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-modena-e-reggio-emilia-dismi-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-modena-e-reggio-emilia-dismi-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-modena-e-reggio-emilia-dscg-corso-di-laurea-in-scienze-geologiche": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-modena-e-reggio-emilia-dscg-corso-di-laurea-magistrale-in-geoscienze-georischi-e-georisorse": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-modena-e-reggio-emilia-dscg-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-modena-e-reggio-emilia-dscg-laurea-triennale-in-scienze-naturali-e-magistrale-in-didattica-e-comunicazione-delle-scienze": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-modena-e-reggio-emilia-dscg-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-modena-e-reggio-emilia-dslc-diplomski": [
+    "font",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-modena-e-reggio-emilia-dslc-zavrsni": [
+    "font",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-modena-e-reggio-emilia-dsv-corso-di-laurea-triennale-in-scienze-e-tecnologie-agrarie-e-degli-alimenti": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-modena-e-reggio-emilia-fim-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-modena-e-reggio-emilia-fim-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-napoli-federico-ii-laurea-triennale-in-scienze-geologiche": [
+    "font",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-napoli-federico-ii-sve-corsi-di-studi-in-ingegneria-biomedica": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-napoli-federico-ii-sve-corso-di-laurea-magistrale-in-biotecnologie-molecolari-e-industriali": [
+    "font",
+    "font-size",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-napoli-federico-ii-sve-phd-in-biotechnology": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-padova-biomed-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-padova-economia-dipartimento-di-scienze-economiche-e-aziendali-corso-di-laurea-magistrale-in-accounting-finance-masfi": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-padova-economia-dipartimento-di-scienze-economiche-e-aziendali-corso-di-laurea-magistrale-in-business-administration": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-padova-economia-dipartimento-di-scienze-economiche-e-aziendali-corso-di-laurea-magistrale-in-economia-e-diritto": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-padova-economia-dipartimento-di-scienze-economiche-e-aziendali-corso-di-laurea-magistrale-in-economics-and-finance": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-padova-economia-dipartimento-di-scienze-economiche-e-aziendali-corso-di-laurea-magistrale-in-entrepreneurship-and-innovation": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-padova-geoscienze-diplomski": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-padova-medicinadimed-corso-di-laurea-magistrale-in-scienze-e-tecniche-dell-attivita-motoria-preventiva-e-adattata": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-padova-sdb-dipartimento-di-salute-della-donna-e-del-bambino-corso-di-laurea-in-ostetricia": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-padova-spgi-corso-di-laurea-in-scienze-politiche": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-padova-spgi-corso-di-laurea-in-scienze-politiche-relazioni-internazionali-diritti-umani": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-parma-gspi-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-parma-gspi-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-parma-saf-corso-di-laurea-magistrale-in-scienze-e-tecnologie-alimentari": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-parma-sve-corso-di-laurea-magistrale-trade-e-consumer-marketing": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-perugia-dimec-corso-di-laurea-in-infermieristica-sede-di-foligno": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-perugia-dimec-corso-di-laurea-in-tecniche-di-laboratorio-biomedico": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-perugia-ing-corso-di-laurea-in-ingegneria-meccanica": [
+    "font",
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-perugia-lettere-diplomski": [
+    "font-size",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-perugia-lettere-zavrsni": [
+    "font-size",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-perugia-medvet-corso-di-laurea-interfacolta-in-produzioni-animali": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-roma-foro-italico-sve-diplomski": [
+    "font",
+    "font-size",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-roma-tor-vergata-sve-dottorato-di-ricerca-in-studi-comparati": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-sassari-dissuf-corso-di-laurea-in-scienze-dell-educazione-l-19": [
+    "font",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-sassari-ingegneria-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-sassari-ingegneria-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-sassari-sve-corso-di-laurea-magistrale-in-farmacia": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-siena-dipartimento-di-scienze-arezzo": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-siena-dispoc-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-siena-dispoc-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-siena-sve-corso-di-laurea-in-agribusiness-l-25": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-siena-sve-corso-di-laurea-in-infermieristica": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-siena-sve-corso-di-laurea-in-ostetricia": [
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-siena-sve-corso-di-laurea-in-scienze-ambientali-e-naturali": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-siena-sve-corso-di-laurea-in-scienze-biologiche-l-13": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-siena-sve-corso-di-laurea-in-scienze-politiche-l36": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-siena-sve-corso-di-laurea-magistrale-in-scienze-delle-amministrazioni-lm-63": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-siena-sve-corso-di-studi-magistrale-ecotossicologia-e-sostenibilita-ambientale-lm-75": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-siena-sve-corso-di-studi-magistrale-sostenibilita-sociale-e-management-del-welfare-lm-87": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-trento-corsi-corso-di-laurea-in-viticoltura-ed-enologia": [
+    "font",
+    "font-size",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-trento-corsi-corso-di-laurea-magistrale-a-ciclo-unico-in-medicina-e-chirurgia": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-trento-corsi-dipartimento-di-ingegneria-e-scienza-dell-informazione": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-trento-corsi-dipartimento-di-ingegneria-e-scienza-dell-informazione-diplomski": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-trento-corsi-master-s-degree-in-cellular-and-molecular-biotechnology": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-trento-sociologia-diplomski": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-trento-sociologia-zavrsni": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-udine-sve-corso-di-laurea-allevamento-e-salute-animale": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-di-udine-sve-corso-di-laurea-in-scienze-e-tecnologie-multimediali": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-g-d-annunzio-chieti-pescara-sve-corso-di-laurea-in-sociologia-e-criminologia-disfipes": [
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-g-d-annunzio-chieti-pescara-sve-corso-di-studio-rspsc-disfipes": [
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-guglielmo-marconi-sspl-diplomski": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-guglielmo-marconi-sspl-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-guglielmo-marconi-sve-diplomski": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-guglielmo-marconi-sve-master-in-servizi-e-politiche-attive-del-lavoro": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-guglielmo-marconi-sve-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-roma-tre-economia-doktorski": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-roma-tre-scienze-corso-di-dottorato-di-ricerca-in-biologia-molecolare-cellulare-e-ambientale": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-roma-tre-scienze-corso-di-laurea-in-scienze-biologiche": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-degli-studi-roma-tre-scienze-corso-di-laurea-in-scienze-e-culture-enogastronomiche": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-della-calabria-sve-cdl-triennale-in-mediazione-linguistica": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-della-calabria-sve-corso-di-laurea-magistrale-in-lingue-per-la-comunicazione-internazionale": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-della-valle-d-aosta-dipartimento-di-scienze-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-della-valle-d-aosta-dipartimento-di-scienze-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-della-valle-d-aosta-sve-corso-di-laurea-triennale-in-psicologia": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-di-camerino-sve-giurisprudenza": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-di-pisa-cfs-corso-di-laurea-magistrale-in-storia-dell-arte": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-di-pisa-cfs-corso-di-laurea-triennale-in-storia": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-di-pisa-di-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-di-pisa-dst-corso-di-laurea-in-scienze-e-tecnologie-geologiche": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-di-pisa-jus-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-lum-giuseppe-degennaro-dipartimento-di-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-lum-giuseppe-degennaro-dipartimento-di-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-lum-giuseppe-degennaro-sve-corso-di-laurea-in-infermieristica": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-lum-giuseppe-degennaro-sve-corso-di-laurea-magistrale-a-ciclo-unico-in-medicina-e-chirurgia": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-per-stranieri-di-siena-dipartimento-di-studi-diplomski": [
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-per-stranieri-di-siena-dipartimento-di-studi-zavrsni": [
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-telematica-unitelma-sapienza-sve-diplomski": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "it-universita-telematica-unitelma-sapienza-sve-zavrsni": [
+    "justify",
+    "paper-size",
     "toc",
     "page-numbers"
   ],

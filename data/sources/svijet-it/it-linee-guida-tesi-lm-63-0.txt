@@ -1,0 +1,457 @@
+1
+Linee Guida per la stesura della tesi di
+Laurea Magistrale in Scienze delle Amministrazioni (LM-63) - UniSi
+SOMMARIO
+1. Scelta della materia, del tema e dei tempi ................................................................................................. 1
+2. Ricerca: fonti accreditate e loro reperimento ........................................................................................... 2
+3. Struttura: frontespizio, indice, introduzione, capitoli, paragrafi, conclusioni e bibliografia................ 3
+4. Scrittura: autenticità dell’elaborato, correttezza linguistica e aspetti stilistici ...................................... 5
+5. Criteri editoriali per le citazioni: in nota a piè di pagina e in bibliografia ............................................. 8
+6. Grafica: indice, margini, interlinea, caratteri, titoli, numerazione, allineamento ............................... 10
+7. Criteri di valutazione ............................................................................................................................... 11
+1. Scelta della materia, del tema e dei tempi
+Scelta della materia e del tema .
+La scelta in questione è una sorta di porticato tra università e professione: se operata in modo
+coerente con le attitudini acquisite durante il biennio, essa consente di coronare degnamente gli
+studi magistrali, agevolando il raggiungimento del massimo dei voti e segnando il percorso verso un
+determinato sbocco professionale. In altre parole, la tesi farà curriculum perché rappresenta un buon
+biglietto da visita per il mondo del lavoro o della ricerca.
+Pertanto, occorre innanzitutto assecondare le propensioni personali, ossia, privilegiare le materie
+nelle quali sono stati ottenuti i migliori risultati e, al loro interno, gli argomenti che hanno
+suscitato maggior interesse, tanto da influenzare i propri progetti. Dopodiché, la supervisione
+del docente interpellato per il ruolo di relatore/relatrice è fondamentale anche in questa fase:
+affinché il tema e lo stesso titolo della tesi possano dirsi frutto di una scelta autonoma del
+discente, quest’ultima deve essere informata e consapevole. Inoltre, occorre evitare temi ad
+amplissimo raggio - il più delle volte forieri di componimenti superficiali - e concentrarsi invece su
+un determinato quesito di ricerca: la trattazione di un profilo specifico nell’ambito di un dato
+argomento consentirà l’approfondimento e lo spessore richiesti ad una trattazione a carattere
+specialistico.
+Scelta dei tempi.
+Una buona tesi richiede svariati mesi di lavoro assiduo e organizzato, la cui quantificazione dipende
+dalle peculiari esigenze e aspettative di ciascuno, da valutare con l’aiuto del relatore/relatrice.
+Conoscendo gli standard minimi di accettabilità di un elaborato per la Commissione di Laurea, sarà
+il relatore/relatrice ad indicare il momento in cui la tesi è pronta per la discussione. È necessario
+pensare tempestivamente al programma di lavoro, ai tempi richiesti per la ricerca e la stesura, ma
+anche a quelli necessari per il processo di revisione e correzione. In linea generale, dunque, è
+sempre bene cominciare a chiedere la tesi quando restano da sostenere 4/5 esami, e comunque 10/12
+mesi prima della data programmata per la discussione. Per le pratiche necessarie alla richiesta della
+tesi, prima di contattare la Segreteria Studenti, è bene consultare la seguente pagina Web:
+https://scienze-amministrazioni.unisi.it/it/studiare/come-laurearsi
+
+2
+2. Ricerca: fonti accreditate e loro reperimento
+Fonti accreditate
+Sarà il relatore/relatrice a impartire istruzioni specifiche sulle fonti accreditate nei rispettivi ambiti
+disciplinari. Tuttavia, è possibile fornire qualche indicazione di massima.
+Data la natura della tesi, deve trattarsi di testi a carattere scientifico/accademico o derivare da
+prestigiose istituzioni. Tra le fonti avvalorate rientrano:
+- manuali in uso nelle università
+- trattati
+- commentari
+- enciclopedie specialistiche
+- riviste specialistiche sottoposte a revisione scientifica, anche digitali
+- volumi collettanei a carattere accademico
+- monografie specialistiche
+- pubblicazioni, ricerche o rapporti curati da prestigiose istituzioni nazionali, internazionali e
+sovranazionali (Camera dei Deputati, Banca d’Italia, ISTAT, Consiglio Economico e Sociale delle
+Nazioni Unite, Organizzazione per la Cooperazione e lo Sviluppo Economico, Parlamento Europeo,
+etc.), reperibili anche online nei relativi siti istituzionali.
+Inoltre, se e nella misura in cui il relatore/relatrice lo ritenga utile, è possibile riferirsi a working
+paper a carattere scientifico: sono articoli scritti da accademici che non hanno ancora trovato
+collocazione nelle riviste specialistiche di cui sopra. A volte sono resi disponibili on line, ad es. su:
+http://www.ssrn.com
+Per l’ambito delle scienze economico-statistiche, ferma restando la necessità di consultare il
+relatore/relatrice, tra le fonti attendibili si segnalano gli articoli reperibili su Web of Science, Scopus,
+Econlit, nonché le pubblicazioni derivanti da fonti governative o non governative riconosciute e
+comunque oggetto di revisione accademica.
+In definitiva, i testi presenti su internet possono essere utilizzati solo se contenuti in pubblicazioni di
+carattere scientifico/accademico e su siti istituzionali. Se il relatore/relatrice lo ritiene opportuno, a
+determinati fini e per la trattazione di alcune questioni, è anche possibile menzionare articoli apparsi
+su testate giornalistiche on line, purché dotati di autore/autrice, titolo e data di pubblicazione.
+Non sono attendibili fonti quali: Wikipedia, Social Network, Siti di Studi Professionali, etc.
+Inoltre, non sono fonti di ricerca i contenuti prodotti da programmi di Intelligenza Artificiale.
+Reperimento delle fonti
+Il primo passo è chiedere consiglio al relatore/relatrice, che generalmente suggerirà due o tre titoli
+significativi e/o qualche indicazione su come reperirli, affinché l’interessato sviluppi
+autonomamente tali spunti.
+In genere, si comincia consultando manuali universitari, nell’edizione più recente. Oltre a
+recare un solido inquadramento teorico e la sintesi delle conoscenze acquisite fino a quel momento,
+essi forniscono preziose indicazioni per individuare altre fonti. Alla fine di ogni capitolo o in
+appendice, infatti, si troverà una bibliografia aggiornata. Lo stesso discorso vale per trattati,
+commentari, enciclopedie, volumi, monografie.
+In generale quando si deve iniziare una ricerca da zero, è utile procedere a ritroso: nelle fonti
+più recenti, infatti, si possono trovare riferimenti a quelle più antiche ma non viceversa. Ciò vale
+anche per i contributi nelle riviste specialistiche: in quelle cartacee si sfogliano gli indici delle
+riviste a ritroso, partendo appunto dalle annualità più recenti. All’inizio è utile ricorrere anche
+
+3
+alle banche dati che offrono lo spoglio elettronico di riviste cartacee e digitali, inserendo come
+termine di ricerca i lemmi o le locuzioni più pertinenti al tema della tesi. Sarà il
+relatore/relatrice ad indicare le banche dati di riferimento per la materia.
+Per utilizzare le banche dati, le risorse digitali e il catalogo bibliotecario (quest’ultimo per reperire
+le collocazioni delle fonti cartacee) è sufficiente accedere con le proprie credenziali al servizio
+OneSearch del Sistema Bibliotecario di Ateneo: http://www.sba.unisi.it/home/onesearch
+Se si sta operando fuori sede, occorre attivare il VPN.
+Il relatore/relatrice potrà inoltre indicare quali riviste accademiche sono rese disponibili
+gratuitamente on line. Qualora una rivista o un’opera non fosse presente nel Sistema Bibliotecario
+di Ateneo, si consulta il Catalogo del Servizio Bibliotecario Nazionale:
+https://opac.sbn.it/web/opacsbn
+Sono disponibili anche cataloghi internazionali, come:
+WorldCat: https://search.worldcat.org/it
+The European Library: https://www.theeuropeanlibrary.org/
+Library of Congress: https://catalog.loc.gov/
+Gallica: https://gallica.bnf.fr/
+Bibliothèque Nationale de France: https://www.bnf.fr/fr
+Karlsruher Virtueller Katalog: https://kvk.bibliothek.kit.edu/
+In questo modo, si potrà individuare il soggetto che possiede il testo e chiedere alla Biblioteca di
+Area Giuridico Politologica "Circolo Giuridico" di attivare, quando possibile, il c.d. prestito inter-
+bibliotecario. Per questa e ogni altra esigenza è disponibile il prezioso servizio di assistenza alla
+ricerca e consulenza “Chiedi in biblioteca”, prestato dalla suddetta biblioteca:
+http://www.sba.unisi.it/home/chiedi-in-biblioteca
+3. Struttura: frontespizio, indice, introduzione, capitoli, paragrafi, conclusioni e bibliografia
+Il c.d. “corpo della tesi” è costituito da: introduzione; testo in senso stretto (capitoli e paragrafi);
+conclusioni.
+Nel complesso però l’elaborato si compone di: frontespizio; indice; introduzione; capitoli e
+paragrafi; conclusioni; bibliografia. Se richiesto dal relatore/relatrice, si possono aggiungere
+sitografia e appendice (contenente documenti).
+Frontespizio
+Si scarica da questo link:
+https://scienze-amministrazioni.unisi.it/it/studiare/come-laurearsi:
+Indice
+Dopo aver selezionato una prima serie di contributi e opere rilevanti e, al loro interno, i passaggi
+salienti, occorre prendersi un po’ di tempo per pensare.
+Il che significa, a seconda delle propensioni di ciascuno: rileggere e mettere in relazione alcuni
+brani; scrivere scalette o componimenti sulle questioni che si è già in grado di ricostruire
+criticamente; oppure, semplicemente riflettere. Quando si ritiene di aver chiaro il quadro d’insieme,
+è ora di abbozzare un indice.
+Anche se si tratterà di un indice provvisorio, l’atto in sé di stilarlo ha una valenza fondamentale:
+imporre una prima organizzazione del pensiero sul tema prescelto. Per quanto l’originaria
+versione dell’indice sia destinata ad essere integrata, modificata e persino stravolta, questa
+operazione costringe a ordinare le idee secondo un percorso logico-argomentativo, che in nuce reca
+una determinata chiave di lettura.
+
+4
+In una fase più avanzata di stesura, l’indice fornirà la ripartizione del testo in capitoli, paragrafi ed
+eventualmente sotto-paragrafi. Dando conto dello spessore dei contenuti e del percorso
+argomentativo dell’elaborato, l’indice definitivo (al quale deve esattamente corrispondere la
+suddivisione effettiva del testo) va composto con molta attenzione: esso mostra in modo immediato
+il valore di una tesi ed è la prima cosa che attrae l’attenzione del lettore.
+Capitoli e paragrafi
+La prima cosa da fare dopo l’indice provvisorio è articolare il ragionamento attraverso capitoli e
+paragrafi che rappresentano il testo in senso stretto, ossia, la parte centrale del “corpo della tesi”.
+È fondamentale il confronto con il relatore/relatrice, perché la trattazione deve essere condotta
+secondo argomenti coerenti con le categorie scientifiche della materia. Si tratterà quindi di costruire
+e decostruire le parti tematiche della tesi (capitoli) e le specifiche porzioni incluse in ciascuna di
+esse (paragrafi, ed eventualmente, sotto-paragrafi), apportando modifiche, tagli e integrazioni. Ciò
+significa che in realtà anche il lavoro di ricerca non può dirsi terminato una volta per tutte:
+fino all’ultimo potrebbe essere necessario reperire e comprendere nuovi testi. Lo si scopre solo
+scrivendo.
+Introduzione e conclusioni
+Per i lettori dovrà emergere la consequenzialità logica tra introduzione, svolgimento e conclusioni.
+Per chi scrive, invece, è solo attraverso il ragionamento svolto nel testo in senso stretto (capitoli e
+paragrafi) che si prenderà coscienza dei presupposti teorici e delle conclusioni del lavoro.
+Ecco perché l’introduzione e le conclusioni andrebbero scritte per ultime. Esse rappresentano
+l’essenza della tesi: perciò saranno oggetto di maggior attenzione da parte di chi legge.
+Per lo stesso motivo, la sottoposizione del lavoro al relatore/relatrice deve essere operata
+gradualmente, capitolo per capitolo – o, per i capitoli più complessi, paragrafo per paragrafo –
+per evitare di vedersi respinta la tesi in blocco. Non ha senso sprecare tempo ed energie per
+portare a termine un lavoro connotato da gravi carenze e, soprattutto, costruito su presupposti
+sbagliati. Occorre dare la possibilità al relatore/relatrice di indicare per tempo le necessarie
+correzioni di rotta.
+Bibliografia
+Dando conto della vastità e accuratezza del lavoro di ricerca, la bibliografia è un segnale cruciale
+del valore di una tesi.
+Pertanto, la qualità e completezza della bibliografia è uno dei principali criteri di giudizio a
+disposizione della Commissione. È consigliabile cominciare a redigerla sin dall’inizio del
+lavoro, inserendo le indicazioni bibliografiche di tutte le fonti rilevanti (articoli, monografie
+etc.) via via che esse vengono individuate. In realtà, non tutte le fonti reperite serviranno davvero
+per la tesi e nella bibliografia dovranno restare solo quelle effettivamente citate nelle note a piè di
+pagina. Tuttavia, è più semplice apportare modifiche ad una bibliografia già esistente piuttosto
+che redigerla tutta insieme, magari all’ultimo momento quando sta scadendo il termine per
+consegnare l’elaborato.
+È possibile utilizzare software per la gestione automatizzata dei riferimenti bibliografici, come
+Mendeley, Citavi e Zotero. Tuttavia, occorre fare molta attenzione: a causa delle abbreviazioni
+dovute alle citazioni multiple, a causa dei titoli a doppio nome e, soprattutto, delle correzioni via via
+apportate alle note a piè di pagina, senza il controllo umano questi programmi potrebbero generare
+bibliografie connotate da lacune, ripetizioni, nonché citazioni monche o non più presenti nel testo.
+
+5
+4. Scrittura: autenticità dell’elaborato, correttezza linguistica e aspetti stilistici
+Autenticità dell’elaborato
+L’autenticità dell’elaborato è la conditio sine qua non per la discussione. Significa che la tesi deve
+esser il risultato del lavoro di chi la presenta. In caso contrario, ci si macchia del reato di cui all’art.
+1 della legge 19 aprile 1925, n. 475, a prescindere dall’effettivo conseguimento del titolo di laurea:
+è vietata la «mera trasposizione grafica di altro elaborato di diverso autore senza alcun contenuto
+frutto di personale elaborazione o, comunque, di valutazione critica» (Cass. pen. Sez. III, 12 maggio
+2011, n. 18826). Lo scopo della norma è garantire la genuinità degli elaborati e l’accertamento
+dell’effettivo possesso di specifiche capacità da parte del candidato, evitando che costui presenti
+qualità «diverse da quelle reali» (Cass.pen. sez. III, 12 gennaio 2023 n. 713; Cass. pen. sez. V, 11
+novembre 2021 n. 41014). Inoltre, la violazione del canone dell’autenticità integra anche un illecito
+disciplinare come si evince dal rinvio che l’art. 2 comma 1 lett. f) del “Regolamento di disciplina
+per le iscritte e gli iscritti” opera ai comportamenti vietati dal “Codice Etico dell’Università degli
+Studi di Siena”, compreso il c.d. plagio di cui all’art. 25 del Codice stesso.
+Di conseguenza, la tesi deve essere frutto del proprio intelletto e non di quello di
+un’altra persona o del funzionamento di una Intelligenza Artificiale. A prescindere dai profili
+di responsabilità penale e disciplinare di cui sopra, il c.d. plagio– una volta verificato - integrerebbe
+una rottura del rapporto fiduciario con il docente e la conseguente rinuncia al ruolo di
+relatore/relatrice.
+Accertare una violazione del genere è possibile grazie alle versioni più aggiornate di Turnitin (la
+piattaforma antiplagio di UniSi) e alla supervisione umana operata con appositi strumenti di ricerca.
+Per gli stessi motivi non si può spacciare come propria una frase o un’idea tratta da una determinata
+fonte. Le frasi altrui, se riportate testualmente, vanno messe tra virgolette inserendo un’apposita
+nota a piè di pagina. Nella nota dovranno figurare gli estremi della pubblicazione – v. §. 5. -
+compreso il numero di pagina da cui è tratta la frase citata. Quanto alle idee espresse da altri ma
+riportate nella tesi mediante parafrasi (con parole proprie), le virgolette non si usano ma
+occorre comunque citare la relativa pubblicazione con una nota a piè di pagina. Fermo restando
+il necessario confronto con il relatore/relatrice, di norma si riportano testualmente alcune parole o
+frasi quando è strettamente necessario rifarsi alla formulazione originale di un concetto onde evitare
+di alterarne od occultarne parte del significato. Negli altri casi è sempre meglio fornire una sintesi
+mirata del pensiero altrui, menzionando in nota la relativa indicazione bibliografica.
+In effetti, un altro aspetto dell’autenticità è l’atteggiamento critico rispetto alle fonti: la tesi deve
+esprimere lo sforzo di ripensamento di problematiche altrui che si richiede per saggiare le qualità
+espositive di un candidato. In sostanza, la tesi non è il riassunto di lavori precedenti, né un
+collage di frasi o idee altrui riportate in chiave meramente descrittiva. Al contrario, si tratta di
+mettere a sistema testi e documenti, collegandoli tra loro secondo una data chiave di lettura che farà
+emergere una prospettiva propria: dai testi citati si può cogliere la complessiva visione recata dai
+loro autori ed il contesto culturale in cui essi operano. Mostrare di saper condurre questa operazione
+è la miglior garanzia per il successo della tesi. Oltre al modo unico e irripetibile con cui ognuno
+rielabora testi e documenti, anche le conclusioni della ricerca possono dar luogo ad una
+posizione inedita o comunque diversa dalla teoria maggioritaria. Ciò non è indispensabile: la tesi
+serve a mostrare capacità metodologiche di ricerca, di analisi e di esposizione. Ma non è neanche
+vietato: si può sostenere qualsiasi posizione, purché essa si basi su presupposti e argomenti coerenti
+con le categorie scientifiche della materia. L’unica regola certa è che scrivere comporta fatica e
+che questo è il prezzo di un buon lavoro.
+Per le scienze quantitative - fatte salve tutte le ulteriori indicazioni fornite dal relatore/relatrice - si
+raccomanda una rigorosa e ben documentata analisi dei dati, anche nel caso in cui si utilizzino le
+funzioni base di Excel. È necessario che il relatore/relatrice sia in grado di ripercorrere rapidamente
+
+6
+le analisi empiriche. Se si usano software come R o Stata occorre compilare un file di script con
+tutte le principali analisi che hanno prodotto i risultati della tesi.
+Le linee guida per la procedura antiplagio sono reperibili su:
+https://scienze-amministrazioni.unisi.it/it/studiare/come-laurearsi
+Correttezza linguistica
+Scrivere significa innanzitutto osservare l’ortografia e le regole dell’analisi grammaticale, logica
+e del periodo. In altri termini, è essenziale rispettare la lingua italiana o le lingue straniere se e
+nella misura in cui ne sia richiesto l’uso.
+Pertanto, occorre sempre controllare: le concordanze di numero (singolare/plurale) e di genere
+(maschile/femminile); la coniugazione dei verbi; il corretto uso delle preposizioni; la concordanza
+tra soggetto, verbo e complemento; la concordanza delle frasi e dei tempi all’interno di un periodo.
+In caso di dubbi sul significato, l’uso e la forma di base di una parola o di una locuzione, occorre
+consultare un dizionario: ciò agevolerà il rispetto dell’ortografia, delle regole grammaticali e
+sintattiche, nonché la selezione del termine più adatto all’accezione che si vuole veicolare o del
+sinonimo necessario ad evitare ripetizioni.
+Gli errori nell’uso della lingua saltano agli occhi e sono in grado di svalutare tutto il lavoro.
+Per quanto pregevole possa esserne la sostanza, la tesi è destinata a comunicare un contenuto in
+forma scritta. Al fine di contenere il numero di errori, è sempre bene:
+-formulare frasi chiare e concise;
+-articolare periodi semplici (principale, coordinata, subordinata), senza esagerare con le
+subordinate di grado superiore al primo;
+- rileggere più volte prima di consegnare capitoli o paragrafi al relatore/relatrice.
+Gli studenti/studentesse con DSA possono avvalersi dell’apposito servizio di Ateneo:
+https://www.unisi.it/ateneo/lavorare-unisi/disabilit%C3%A0-e-dsa/dsa-disturbi-specifici-
+dell%E2%80%99apprendimento
+Esistono programmi per correggere ortografia e grammatica: oltre a quelli inclusi nei sistemi
+operativi di ciascun dispositivo, ce ne sono molti open source, reperibili gratuitamente on line. Se
+utilizzati con un’accorta supervisione umana, tali strumenti possono servire alla correzione dei
+refusi in fase di revisione finale della tesi. Altrimenti, i software di correzione automatizzata
+possono stravolgere il senso di quanto si è scritto o dar luogo a gravi inesattezze, specialmente sul
+fronte della sintassi. Tra l’altro, i dizionari inclusi in questi programmi si basano essenzialmente sul
+linguaggio comune e non sul registro specialistico attinente ai nostri settori scientifico-disciplinari,
+come quello economico, giuridico, politologico e storico.
+Per le scienze quantitative, ferma restando la necessità di rivolgersi ai titolari dei relativi
+insegnamenti, uno dei programmi di revisione suggeriti è RStudio:
+https://posit.co/blog/exploring-rstudio-visual-markdown-editor/
+In definitiva, è vero che anche la stesura della tesi – ai limitati fini della revisione linguistica – è una
+occasione per scoprire e acquisire nuove abilità nell’uso dei software, compresi quelli di
+Intelligenza Artificiale. Tuttavia, l’ormai fulminea obsolescenza di ciascuno di essi impone una
+formazione continua anche dopo la laurea. Al contrario, la tesi rappresenta forse l’ultima
+occasione per attuare potenzialità cognitive e intellettive a tutto campo, che si riveleranno
+indispensabili nelle successive fasi dell’esistenza. È questa la funzione precipua della prova finale.
+Per cogliere tale opportunità, è fondamentale massimizzare gli sforzi anche sul terreno linguistico,
+
+7
+imparando a scrivere correttamente in autonomia. In un colloquio, in una prova scritta o orale e
+in una qualsiasi attività a diretto contatto con esseri umani, nessun software potrà aiutare come quel
+che si è appreso nel redigere la tesi.
+Aspetti stilistici
+La tesi non è un romanzo, un poema, un’inchiesta giornalistica o un manifesto politico, ma un testo
+a carattere scientifico: la prova finale insegna ad ordinare dati e opinioni secondo un percorso
+logico in grado di fornire una tra le possibili chiavi di lettura di un determinato fenomeno. La
+soggettività è dunque limitata alla elaborazione di un punto di vista ragionato e documentato, ossia,
+basato su presupposti e argomenti oggettivamente dimostrabili. Il contatto con la realtà e con il
+contesto della trattazione esclude espressioni aprioristiche, suggestive o irrazionali finalizzate
+alla cattura emotiva del lettore.
+Pertanto, è fuori luogo lo stile discorsivo o giornalistico, così come le espressioni idiomatiche,
+retoriche o enfatiche: “Chi ben comincia è a metà dell’opera”; “Fin dalla notte dei tempi”; “Ecco a
+cosa serve!”
+Per gli stessi motivi, è meglio evitare di scrivere in prima persona o comunque di sottolineare
+la propria posizione con espressioni quali “secondo me”, “a mio avviso”, etc. È attraverso il
+processo di sistemazione e analisi oggettiva delle fonti che deve emergere sempre, e in modo
+chiaro, la differenza tra le osservazioni altrui (da citare con apposita nota a piè di pagina) e le
+riflessioni di chi scrive.
+Infine, di seguito qualche suggerimento sull’uso di alcuni caratteri e di stili tipografici.
+Virgolette caporali « ». Generalmente si usano per le citazioni testuali, quelle con cui si riportano
+frasi o periodi tratti da uno scritto altrui o da un documento. Ad esempio, fornendo in una nota a piè
+di pagina gli estremi della pubblicazione di X da cui è tratto questo brano, nel testo del paragrafo
+comparirà: «La libertà è come l'aria: ci si accorge di quanto vale quando comincia a mancare».
+Virgolette apicali “ ”. Di norma si usano per:
+A) evidenziare all’interno di una frase formulata da un dato autore/autrice la citazione che egli/ella
+fa di un altro autore/autrice. Ad esempio, in una sua pubblicazione X scrive: «non a caso Y
+osservava al riguardo: “Si tratta di porre gli amministrati nel governo di sé medesimi”»;
+B) riportare lemmi o espressioni metaforiche tipiche della materia, non riconducibili ad un
+determinato soggetto. Ad esempio: “Dove la legge ha voluto ha detto, dove non ha voluto ha
+taciuto”; si è registrata una notevole “sofferenza” bancaria.
+C) sottolineare il peso o la peculiare accezione che si vuol conferire in un dato contesto ad una
+parola o a un’espressione. Ad esempio: carattere “scientifico” della trattazione.
+D) utilizzare una locuzione inesatta sul piano tecnico ma convenzionalmente usata in campo
+scientifico. Ad esempio: la c.d. “legge sul federalismo fiscale”.
+Corsivo. Può sostituire le virgolette apicali nei casi C) e D).
+Inoltre, esso può essere usato per conferire immediata visibilità a certe frasi o lemmi - anche
+all’interno dei brani citati tra virgolette caporali - che si ritengono decisive o comunque interessanti.
+Il corsivo va sempre usato per le parole in lingua latina e, a meno che non siano entrate da
+tempo nell’uso comune, per quelle straniere.
+Sottolineatura. Non si usa, salvo possa servire nella illustrazione di grafici, tabelle o altri strumenti
+di analisi quantitativa.
+Grassetto. Di norma non si usa, salvo, eventualmente, per i titoli dei capitoli e dei paragrafi.
+
+8
+Tabelle. In basso a destra di ciascuna di esse dovrà comparire una didascalia con il titolo
+esplicativo e il numero progressivo. Fermo restando che sarà il relatore/relatrice a fornire
+indicazioni al riguardo, un modo semplice per rendere immediatamente chiaro il contesto di una
+tabella consiste nell’indicare un numero progressivo calcolato a partire dal capitolo in cui essa è
+inserita. Ad esempio, se una tabella è la prima a comparire nel capitolo III, la tabella sarà nominata:
+III.1 e così via.
+La regola stilistica più importante tuttavia è l’omogeneità: una volta operata, la scelta relativa a
+caratteri e stili dovrà esser sempre la stessa, in ogni parte del testo. Lo stesso vale per il modo di
+riportare numeri, date, estremi di documenti, etc.
+5. Criteri editoriali per le citazioni: in nota a piè di pagina e in bibliografia
+Note a piè di pagina
+Le note a piè di pagina si usano sia per le citazioni, sia per formulare brevissime osservazioni
+integrative rispetto ad una data questione, che si ritiene tuttavia possano restar fuori dal testo.
+Su word è pre-impostato il sistema di inserzione progressiva in numeri arabi (1,2,3 etc.) delle note a
+piè di pagina.
+Il carattere deve essere lo stesso usato nel testo, ma con dimensione 10.
+Citazioni di contenuti on line Salvo quanto si vedrà a proposito delle riviste digitali, per le fonti
+accreditate reperibili sul web occorre indicare: autore/autrice; titolo; data (secondo l’ordine in uso
+nella lingua del documento); numero di pagina se presente; url. Se la data non c’è, dopo l’url si
+indica quella dell’ultimo accesso effettuato.
+Ripetizione di una indicazione bibliografica: abbreviazioni dopo la prima citazione. La prima
+volta che una data pubblicazione compare nell’elaborato, essa dovrà essere citata per esteso. Es.:
+G. FALZITTA, Corso istituzionale di diritto tributario, Cedam, Padova 2022, 25
+Dopo la prima volta, volendo riferirsi ad una pagina diversa di quel lavoro, si procede nel modo
+seguente se non ci sono altre pubblicazioni dello stesso autore/autrice, o se è agevole risalire al
+titolo senza andar troppo a ritroso: nome dell’autore/autrice, op.cit., numero di pag. Es.:
+G. FALZITTA, op.cit., 59.
+Se è eguale anche il numero di pagina: G. FALZITTA, loc.ult.cit.
+Quando invece c’è rischio di confusione, dopo l’autore/autrice si abbrevia il titolo della
+pubblicazione e si aggiunge cit.: G. FALZITTA, Corso istituzionale, cit. 59.
+Per la citazione da pagina a pagina: 59-63.
+Per citare le pagine a partire da una certa pagina: 25 ss.
+
+9
+Abbreviazioni dei nomi di riviste, enciclopedie, trattati e commentari. Esistono appositi elenchi
+reperibili sul web con le rispettive abbreviazioni. È sempre bene – salvo diversa indicazione del
+relatore/relatrice – prediligere quella che desti meno ambiguità.
+Sistema di citazione dei riferimenti bibliografici
+Salvo contraria indicazione del relatore, è preferibile optare tra uno dei sistemi di seguito descritti.
+I) Sistema tradizionale
+I.a). Monografie
+N. COGNOME, Titolo del libro, Casa editrice, Luogo e anno di edizione, numero della pagina da cui
+è tratta l’idea o la frase.
+F. CAFFÈ, Lezioni di politica economica, Bollati Boringhieri, Torino 1978, 15.
+I.b). Contributi in pubblicazioni periodiche (c.d. riviste)
+N. COGNOME, Titolo del contributo, in Nome della rivista (abbreviato) fasc. (se c’è) anno, numero
+della pagina da cui inizia il contributo, numero di pagina da cui è tratta l’idea o la frase.
+N. BOBBIO, Democrazia ed Elites, in Mon. cred. fasc. 59/1962, 319 ss., 320.
+Idem per le riviste on line o digitali.
+I.c). Contributi in trattati, commentari e in genere volumi collettanei
+Con uno o più curatori:
+N. COGNOME, Titolo del contributo, in N.COGNOME, N. COGNOME (a cura di), Titolo del volume
+Casa editrice, Luogo e anno di edizione, numero della pagina da cui inizia il contributo, numero di
+pagina da cui è tratta l’idea o la frase.
+L. MANNORI, Le istituzioni politiche dell’antico regime, in M. MERIGGI, L. TEDOLDI (a cura di)
+Storia delle istituzioni politiche, Carocci, Roma 2014, 15 ss., 35.
+Nota bene: Se risulta più di un autore/autrice, o curatore/curatrice, tra gli uni e gli altri va la virgola
+e non il trattino.
+Se non c’è nessun curatore:
+N. COGNOME, Titolo del contributo, in AA.VV., Titolo del volume, Casa editrice, Luogo e anno di
+edizione, numero della pagina da cui inizia il contributo, numero di pagina da cui è tratta l’idea o la
+frase.
+G. LIBERATI, La legge comunale e provinciale, in AA.VV., Problemi istituzionali e riforme nell’età
+crispina, Istituto per la Storia del Risorgimento Italiano, Roma 1992, 139 ss., 143-145.
+I. d). Contributi in Enciclopedie
+N. COGNOME, Titolo della voce, in Titolo abbreviato dell’enciclopedia, vol. e suo numero, Casa
+editrice, Luogo e anno di edizione, numero della pagina da cui inizia la voce, numero di pagina da
+cui è tratta l’idea o la frase.
+E. CANNADA BARTOLI, Interesse (dir.amm.), in Enc. dir., vol. XXII, Giuffrè, Milano 1972, 1 ss. 19.
+
+10
+II. Sistema c.d. americano (APA)
+II.a). Monografie
+Cognome, N. (anno). Titolo del libro. Luogo di edizione: Casa editrice, numero di pagina da cui è
+tratta l’idea o la frase.
+Caffè, F. (1978). Lezioni di politica economica. Torino: Bollati Boringhieri, 15
+II.b). Contributi in pubblicazioni periodiche (c.d. riviste).
+Cognome, N. (anno). Titolo dell’articolo. Nome della rivista, numero del volume, numero del
+fascicolo se presente (tra parentesi): numeri di pagina di inizio e di fine dell’articolo, numero di
+pagina da cui è tratta l’idea o la frase.
+Nichols, T. (2017). How America lost faith in expertise: and why that's a giant problem. Foreign
+Affairs, 96 (2): 60-73, 61
+II.c). Contributi in volumi (con o senza curatori), enciclopedie, trattati, commentari.
+Cognome, N. (anno). Titolo del contributo. In Cognome N., Cognome N. (eds.) Titolo del volume.
+Luogo di edizione: Casa editrice, pp., numeri di pagina di inizio e di fine dell’articolo, numero di
+pagina da cui è tratta l’idea o la frase.
+Mannori, L. (2014). Le istituzioni politiche dell’antico regime. In Meriggi M., Tedoldi L. (eds.)
+Storia delle istituzioni politiche. Roma: Carocci, pp. 15-39, 35.
+In mancanza di curatori, dopo “In” inserire “Aa.Vv.”
+Bibliografia
+La bibliografia deve essere chiara e omogena nello stile. Il criterio utilizzato sarà lo stesso scelto per
+le note a piè di pagina, ma con due avvertenze:
+1) inserire prima il cognome e poi l’iniziale puntata del nome;
+2) se una stessa pubblicazione compare più volte nel testo, il riferimento bibliografico è uno solo,
+ossia, quello completo. Si omette il numero della pagina da cui era tratta l’idea o la frase citata.
+6. Grafica: indice, margini, interlinea, caratteri, titoli, numerazione, allineamento
+Indice
+È una sorta di cartina al tornasole dello spessore di una tesi, in termini di contenuti e snodi
+argomentativi. Pertanto, esso deve avere una buona veste grafica, affinché i primi e i secondi siano
+immediatamente percepibili. Di seguito, solo un esempio tra i tanti possibili stili:
+
+11
+Margini: 3 cm a sinistra, perché occorre assicurare uno spazio sufficiente per la rilegatura;
+2,5 cm a destra, in alto e in basso.
+Interlinea: la scelta più adatta è quella di impostare un’interlinea di 1,5 righe.
+Carattere: normalmente le tesi si redigono con uno dei tipi di carattere “ufficiale”, quali il Times
+New Roman, il Garamond o l’Arial. Nel testo la dimensione del carattere è preferibilmente il 12 o,
+se il relatore/relatrice lo ritiene, al massimo il 14.
+Titoli dei capitoli: salvo che il relatore/relatrice non disponga diversamente, è preferibile il
+maiuscoletto al maiuscolo, con l’eventuale aggiunta del grassetto. Si usa lo stesso tipo carattere (che
+sia il Times New Roman, il Garamond o l’Arial) e la stessa dimensione (12, massimo 14) scelti per
+il testo.
+Titoli dei paragrafi: salvo che il relatore/relatrice non disponga diversamente, è consigliabile il
+corsivo. Si usa lo stesso tipo carattere (che sia il Times New Roman, il Garamond o l’Arial) e la
+stessa dimensione (12, massimo il 14) scelti per il resto del testo.
+Numerazione dei capitoli (mai in corsivo): salvo che il relatore/relatrice non disponga
+diversamente, è preferibile la numerazione romana (I, II, etc.) per distinguere chiaramente i capitoli
+dai paragrafi e sotto-paragrafi.
+Numerazione dei paragrafi (mai in corsivo): si usa la numerazione araba (1,2, etc.). Salvo che il
+relatore/relatrice non disponga diversamente, è preferibile anteporre il numero romano del
+corrispondente capitolo, affinché sia sempre chiaro il contesto del paragrafo che si sta leggendo. Ad
+esempio, per il secondo paragrafo del primo capitolo: I.2.
+Numerazione dei sotto-paragrafi (mai in corsivo): si usa la numerazione araba (1,2, etc.),
+anteponendo il numero arabo del corrispondente paragrafo. Salvo che il relatore/relatrice non
+disponga diversamente, è preferibile anteporre anche il numero romano del corrispondente capitolo,
+affinché sia sempre chiaro il contesto. Ad esempio, per il secondo sotto-paragrafo del primo
+paragrafo del capitolo terzo: III.1.2.
+Numerazione delle pagine (mai in corsivo): in numeri arabi, posti in basso a destra
+Allineamento: si usa il “giustificato” sia per il corpo del testo sia per le note
+7. Criteri di valutazione
+La Commissione di Laurea, sulla base dell'elaborato e dell'esito della discussione, sentiti i pareri del
+relatore/relatrice e del correlatore/correlatrice, può attribuire fino ad un massimo di 6 punti di
+aumento rispetto alla media di partenza. Aumenti superiori, fino ad un massimo di 8 punti, sono
+riservati a tesi su argomenti particolarmente complessi, sviluppati con impegno e originalità:
+attributi che debbono essere attestati per iscritto dal relatore/relatrice. Tale attestazione, unitamente
+a una copia dell'elaborato, deve essere trasmessa al Direttore di Dipartimento almeno una settimana
+prima della discussione, per dare tempo ai membri della Commissione di prenderne visione. Sarà
+cura del Direttore comunicare al Presidente della Commissione la richiesta di aumento del
+punteggio, che deve essere deliberata dalla Commissione stessa all'unanimità.

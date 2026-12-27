@@ -1,0 +1,171 @@
+Biblioteca i Informàtica
+
+Guies BibTIC
+
+Tesis doctorales
+
+Formato de la tesis
+
+Cercar en aquesta guia
+
+Cercar
+
+Tesis doctorales: Formato de la tesis
+
+Descripción
+
+Redacción y formato de la tesis
+
+Formato de la tesis
+
+Partes y contenido
+
+Herramientas para encontrar y gestionar información
+
+Impresión de la tesis (si procede)
+
+Depósito de la tesis
+
+Tesis Doctorals en  Xarxa (TDX)
+
+Como completar el apartado TDX/Teseo del Depósito online
+
+Recursos para encontrar tesis
+
+Tesis leídas en la UPF
+
+Aquest enllaç s'obre en una finestra nova
+
+Pregúntanos
+
+ca | es | en
+
+Los criterios de edición  y formato que se detallan a continuación, salvo que se explicite lo contrario, son de obligado cumplimiento.
+
+Editores de texto recomendados
+
+Tipos de formato y plantillas
+
+Cuerpo y tipo de letra
+
+Márgenes y párrafos
+
+Idioma
+
+Editores de texto recomendados
+
+Microsoft Word
+
+Writer de Open Office
+
+LaTeX
+
+Tipos de formato
+
+Los tipos de formato que se admiten son dos:
+
+Formato cuarto o B5 (ISO  176 mm x 250 mm) [Recomendado]
+
+Formato DIN A4
+
+Las plantillas que se detallan a continuación son un ejemplo de ello. Los requisitos obligatorios son los que se explican en este procedimiento.
+
+B5: plantilla Word
+
+B5: plantilla Open Office
+
+B5: plantilla Latex
+
+A4: plantilla Word
+
+A4: plantilla Open Office
+
+A4: plantilla Latex
+
+Cuerpo y tipo de letra
+
+Tipos de letra recomendados:
+
+Times New Roman
+
+Arial (preferiblemente en caja alta)
+
+Garamond
+
+Medidas:
+
+Epígrafes, títulos de capítulo o secciones: 14 puntos
+
+Letra del cuerpo de la tesis:
+
+11 o 12 puntos
+
+interlineado sencillo o de 1,5
+
+Notas al pie de página y de gráficos: 10 puntos
+
+Para las divisiones del texto, consulta el Libro de estilo de la UPF.
+
+Márgenes y párrafos
+
+Los márgenes no se pueden utilizar para escribir notas al pie.
+
+Los párrafos deben comenzar sin sangrado. No obstante, en algunos casos, como por ejemplo las citaciones, pueden utilizarse sangrados.
+
+Es necesario dejar una línea en blanco entre un párrafo y el siguiente.
+
+En caso de que quieras separar las notas al pie, puedes hacerlo en Word > Formato > Párrafo > Sangría y espacio > Posterior > 5 pto.
+
+B5
+
+Es necesario configurar la página seleccionando el tipo de papel: sobre B5 (176 X 250 mm) y los siguientes márgenes:
+
+Márgenes superior e inferior: 2,5 cm
+
+Márgenes laterales (izquierdo y derecho): 3 cm
+
+DIN A4
+
+Tanto los márgenes superior e inferior como los laterales deben de ser de 3 cm.
+
+Idioma
+
+La normativa académica de los estudios de doctorado indica:
+
+Artículo 13. Idioma de redacción y defensa de la tesis doctoral
+
+“La tesis se puede desarrollar y defender en cualquiera de las lenguas habituales de comunicación científica en el campo del conocimiento correspondiente. En el caso que la lengua de redacción y defensa de la tesis no sea el catalán, el castellano o el inglés, será necesario que el doctorando lo ponga previamente en conocimiento de la comisión académica del programa de doctorado.”
+
+En la cubierta y en la portada deberán aparecer en catalán los enunciados “TESI DOCTORAL UPF/ año” y “Directors de la tesi”.
+
+Normativa acadèmica dels ensenyaments de doctorat
+
+<< Anterior: Redacción y formato de la tesis
+
+Següent: Partes y contenido >>
+
+Darrera actualització: Jun 18, 2026 1:44 PM
+
+URL: https://guiesbibtic.upf.edu/tesis/esp
+
+Imprimir
+
+Accés a LibApps.
+
+Matèries:
+
+Recerca
+
+Etiquetes:
+
+derechos de autor
+
+investigación
+
+publicación científica
+
+tesis
+
+Llicència:
+
+Accessibilitat
