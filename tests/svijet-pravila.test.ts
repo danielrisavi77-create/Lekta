@@ -134,9 +134,19 @@ describe('vrijednosti pravila iz teksta pravilnika', () => {
   });
 
   it.each([
+    'the doctoral thesis dissertations, then to as source states: "processing author, year" (Times New Roman, 12 pt)',
+    'кратак опис рада и кључне речи на српском, а затим на енглеском језику, писан фонтом Times New Roman Italic 10',
+    'Primjer oblikovanja teksta: Arial, 12 pt, prored 1,5.',
+    'Text in footnotes uses Arial, 12 pt.',
     'ПОСЛОВНА ТАЈНА Члан 11', 'Услови за упис у наредну школску годину Члан 11', 'Мотивационо писмо (фонт Times, pt 12).',
     'Naslov: samo velike črke, velikost 12, razmik vrstic: enojni.', 'Enačba naj bo v pisavi Cambria Math, velikost 12.',
   ])('nije pravilo za tekst rada: %s', (tekst) => { expect(iz(tekst).pravila).toEqual({}); });
+
+  it('iznimka za biljeske ne zamjenjuje citat preporuke za glavni tekst', () => {
+    const { font, velicina } = iz('The recommended font for the main text is Times New Roman 12 pts, except for footnotes, which are written in Times New Roman 10 pts.').pravila;
+    expect(font.citat).toBe('The recommended font for the main text is Times New Roman');
+    expect(velicina.vrijednost).toBe(12);
+  });
 
   it('rijeci iza vrijednosti govore na sto se odnosi', () => {
     expect(iz('Font Arial, veličina 12 za tekst, veličina 10 za fusnote.').pravila.velicina).toMatchObject({ vrijednost: 12 });
