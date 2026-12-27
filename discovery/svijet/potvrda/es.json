@@ -7059,15 +7059,15 @@
      "vrijednost": [
       "Times New Roman"
      ],
-     "citat": "se redactará o con una letra Times New Roman de 12 puntos y un interlineado de 1.5."
+     "citat": "se redactará con una letra Times New Roman de 12 puntos y un interlineado de 1.5"
     },
     "velicina": {
      "vrijednost": 12,
-     "citat": "se redactará o con una letra Times New Roman de 12 puntos y un interlineado de 1.5."
+     "citat": "se redactará con una letra Times New Roman de 12 puntos y un interlineado de 1.5"
     },
     "prored": {
      "vrijednost": 1.5,
-     "citat": "se redactará o con una letra Times New Roman de 12 puntos y un interlineado de 1.5."
+     "citat": "se redactará con una letra Times New Roman de 12 puntos y un interlineado de 1.5"
     }
    },
    "napomena": "Tekst iz OCR-a",
