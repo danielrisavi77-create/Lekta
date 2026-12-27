@@ -255,6 +255,8 @@ mod tests {
         assert_eq!(r.presudi(&uputa, 0), Presuda::Upute);
         assert_eq!(r.presudi(&"This thesis studies rivers. The abstract and the list of references follow the title page. ".repeat(4), 10), Presuda::Ne);
         assert_eq!(r.presudi("  ", 0), Presuda::Sken);
+        let oblika = |t: &str| { let mut z = 0; r.r.oblik.broji(&pojednostavi(t), u32::MAX, |k| z |= 1 << k); z & 1 };
+        assert_eq!(["Fontos tudnivalók a fontosabb lépésekről", "Fontana", "Font: Arial", "pisati fontom", "Betűtípus"].map(oblika), [0, 0, 1, 1, 1]);
         let predan = "Sveučilište, doktorski rad. Sažetak. Doktorski rad pisan je fontom Times New Roman, prored 1,5, margine 2,5 cm. Literatura i citati navedeni su na kraju. Naslovnica doktorskog rada, ključne riječi i sadržaj. Doktorski rad. ".repeat(200);
         assert_eq!((Rjecnik::novi().za("hr").presudi(&predan, 4), Rjecnik::novi().za("hr").presudi(&predan, 10)), (Presuda::Ne, Presuda::Upute));
         let pravilnik = "Ovim Pravilnikom uređuje se završni rad: prijava teme i mentor. Pravilnik propisuje da završni rad ima sažetak i popis literature. Završni rad ocjenjuje povjerenstvo prema ovom Pravilniku, a završni rad se pohranjuje. ";

@@ -13,7 +13,7 @@ const MAX_PAGES = 8;
 const PARALLEL = 4;
 
 /** Vraca funkciju bytes => { pages, cut }, ili null kad se sken ne moze procitati. Jedan dokument odjednom. */
-export function createOcr({ exec = run, maxPages = MAX_PAGES, timeoutMs = 60_000, lang = 'hrv' } = {}) {
+export function createOcr({ exec = run, maxPages = MAX_PAGES, timeoutMs = 60_000, lang = 'hrv', dpi = 300, side = 3508 } = {}) {
   let chain = Promise.resolve();
   const read = async (bytes) => {
     const dir = await mkdtemp(join(tmpdir(), 'source-watch-ocr-'));
@@ -22,7 +22,7 @@ export function createOcr({ exec = run, maxPages = MAX_PAGES, timeoutMs = 60_000
     try {
       await writeFile(join(dir, 'a.pdf'), bytes);
       // Jedna stranica vise od granice: tako se vidi da je dokument duzi, umjesto da se ostatak presuti.
-      await exec('pdftoppm', ['-r', '300', '-scale-to', '3508', '-gray', '-l', String(maxPages + 1), 'a.pdf', 'p'], options);
+      await exec('pdftoppm', ['-r', String(dpi), '-scale-to', String(side), '-gray', '-l', String(maxPages + 1), 'a.pdf', 'p'], options);
       const images = (await readdir(dir)).filter((f) => f.endsWith('.pgm')).sort();
       const pages = [];
       for (let i = 0; i < Math.min(images.length, maxPages); i += PARALLEL) {

@@ -19,12 +19,17 @@ async fn main() -> std::io::Result<()> {
     let izlaz = opcija("--izlaz").expect("--izlaz");
     let izlaz = Path::new(&izlaz);
     std::fs::create_dir_all(izlaz)?;
-    let ustanove: Vec<Ustanova> = citaj(Path::new(&opcija("--sjeme").expect("--sjeme")));
+    let mut ustanove: Vec<Ustanova> = citaj(Path::new(&opcija("--sjeme").expect("--sjeme")));
     let (mut staro, mut krug) = (HashMap::<String, Vec<Zapis>>::new(), 1);
     if let Some(s) = opcija("--stanje") { for z in citaj::<Zapis>(&Path::new(&s).join("stranice.jsonl")) { krug = krug.max(z.krug + 1); staro.entry(z.ustanova.clone()).or_default().push(z) } }
     // Webovi koji odmaraju ne dobivaju nijedan zahtjev; `--odmah` preskace odmor procitanih, ali ne i onih koji su robota odbili.
     let (sada, odmah) = (std::time::SystemTime::now().duration_since(std::time::UNIX_EPOCH).map_or(0, |d| d.as_secs()), a.iter().any(|x| x == "--odmah"));
     let odmori: Arc<HashMap<String, Odmor>> = Arc::new(opcija("--stanje").map(|s| citaj::<Odmor>(&Path::new(&s).join("odmor.jsonl"))).unwrap_or_default().into_iter().map(|o| (o.id.clone(), o)).collect());
+    if let Some(s) = opcija("--stanje") {
+        let mut kandidati = HashMap::<String, Vec<String>>::new();
+        for k in citaj::<Kandidat>(&Path::new(&s).join("rezerva.jsonl")).into_iter().filter(|k| !k.rucno && k.ocjena >= 8) { kandidati.entry(k.ustanova).or_default().push(k.url) }
+        for u in &mut ustanove { u.kandidati = kandidati.remove(&u.id).unwrap_or_default() }
+    }
     let istodobno = broj("--istodobno", 1000);
     let postavke = Postavke { ukupno: broj("--ukupno", 1500), zahtjeva: broj("--zahtjeva", 60), po_hostu: broj("--po-hostu", 30), hostova: broj("--hostova", 8), rok: Duration::from_secs(broj("--rok", 240) as u64), razmak: Duration::from_secs(1), proba: false, krug };
     let jezgri = std::thread::available_parallelism().map_or(4, |n| n.get());

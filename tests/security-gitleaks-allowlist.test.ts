@@ -50,4 +50,16 @@ describe('gitleaks allowlist za repair release fixturu', () => {
     expect(pattern.test('lekta.orders.v1')).toBe(true);
     expect(pattern.test('lekta.ordersXv1')).toBe(false);
   });
+
+  it('oznaka zapisa zemlje prolazi, a dug niz u istom polju ostaje nalaz', () => {
+    // Gitleaks nalaz pocinje od `apis`: ugradjeno pravilo trazi `api` unutar rijeci `zapis`.
+    const raw = workflow.match(/'''(\^apis": .*)'''/)?.[1];
+    expect(raw).toBeDefined();
+    const pattern = new RegExp(raw as string);
+
+    expect(pattern.test('apis": "ba-univerzitet-pim-pravnifakultet-45"')).toBe(true);
+    expect(pattern.test(`apis": "ba-${'a1b2'.repeat(10)}"`)).toBe(false);
+    // Sastavljeno, da skener ne prijavi sam test.
+    expect(pattern.test(['apis": "sk', 'live', 'a1b2c3"'].join('_'))).toBe(false);
+  });
 });
