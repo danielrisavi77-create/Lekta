@@ -1,4 +1,6 @@
 //! Citanje preuzetog: poveznice i tekst HTML-a, mape stranica, tekst PDF-a i DOCX-a. Sve radi nad tudjim podacima.
+use crate::adrese::put_iza_ljestve;
+use crate::preglednik::Slozena;
 use scraper::{Html, Node, Selector};
 use sha2::{Digest, Sha256};
 use spider::url::Url;
@@ -7,7 +9,7 @@ use std::process::Stdio;
 use std::time::Duration;
 use tokio::io::AsyncWriteExt;
 
-pub struct Stranica { pub naslov: String, pub tekst: String, pub veze: Vec<(Url, String)>, pub umetnuto: Vec<Url>, pub wordpress: bool }
+pub struct Stranica { pub naslov: String, pub tekst: String, pub veze: Vec<(Url, String)>, pub umetnuto: Vec<Url>, pub wordpress: bool, /** Adresa na koju stranica sama odmah vodi (`meta refresh`). */ pub dalje: Option<Url> }
 
 pub fn sazmi(b: &[u8]) -> String { Sha256::digest(b).iter().take(12).map(|x| format!("{x:02x}")).collect() }
 
@@ -36,6 +38,13 @@ pub fn stranica(html: &str, osnova: &Url) -> Stranica {
     veze.extend(dodatne);
     // Dokument prikazan u samoj stranici nema poveznicu ni naziv.
     let umetnuto = d.select(&s("embed[src], iframe[src], object[data]")).filter_map(|e| osnova.join(e.value().attr("src").or(e.value().attr("data"))?.trim()).ok()).filter(|u| matches!(u.scheme(), "http" | "https")).take(3).collect();
+    let dalje = d.select(&s("meta[http-equiv][content]")).filter(|m| m.value().attr("http-equiv").is_some_and(|x| x.trim().eq_ignore_ascii_case("refresh"))).find_map(|m| {
+        let (ceka, cilj) = m.value().attr("content")?.split_once([';', ','])?;
+        if ceka.trim().parse::<f32>().ok()? > 10.0 { return None }
+        let cilj = cilj.trim();
+        let cilj = if cilj.get(..3)?.eq_ignore_ascii_case("url") { cilj[3..].trim_start().strip_prefix('=')? } else { cilj };
+        osnova.join(cilj.trim().trim_matches(['"', '\''])).ok()
+    });
     let mut tekst = String::new();
     for n in d.tree.nodes() {
         if let Node::Text(t) = n.value() {
@@ -44,7 +53,21 @@ pub fn stranica(html: &str, osnova: &Url) -> Stranica {
             if tekst.len() > 400_000 { break }
         }
     }
-    Stranica { naslov: naslov.trim().chars().take(200).collect(), tekst, veze, umetnuto, wordpress: html.contains("wp-content/") }
+    Stranica { naslov: naslov.trim().chars().take(200).collect(), tekst, veze, umetnuto, wordpress: html.contains("wp-content/"), dalje }
+}
+
+/// Stranica kako je slaze preglednik. Nazivi i poveznice idu istim putem kao iz obicnog HTML-a.
+pub fn slozena(s: Slozena) -> Stranica {
+    let adresa = |a: &str| Url::parse(a).ok().filter(|u| matches!(u.scheme(), "http" | "https"));
+    let veze = s.links.iter().filter_map(|l| { let mut u = adresa(&l.href)?; if !u.fragment().is_some_and(put_iza_ljestve) { u.set_fragment(None) } Some((u, l.text.chars().take(200).collect())) }).collect();
+    Stranica { naslov: s.title.trim().chars().take(200).collect(), tekst: s.text, veze, umetnuto: s.embeds.iter().filter_map(|a| adresa(a)).take(3).collect(), wordpress: false, dalje: None }
+}
+
+/// Provjera posjetitelja umjesto stranice. Zove se samo za stranicu gotovo bez poveznica i nikad se ne rjesava.
+pub fn provjera_posjetitelja(naslov: &str, html: &str) -> bool {
+    let n = naslov.to_lowercase();
+    ["just a moment", "one moment, please", "attention required", "checking your browser", "security check", "verify you are human", "varnostno preverjanje", "ddos-guard", "are you a robot"].iter().any(|x| n.contains(x))
+        || ["challenges.cloudflare.com", "/cdn-cgi/challenge-platform", "captcha-form", "sgcaptcha", "_Incapsula_Resource"].iter().any(|x| html.contains(x))
 }
 
 /// Adrese iz mape stranica i je li to popis drugih mapa.

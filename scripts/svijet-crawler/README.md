@@ -68,6 +68,12 @@ Web slozen u pregledniku (Vue i slicno) nema sve poveznice u HTML-u: izbornik se
 `slug`), ali samo u obliku adrese koji ista stranica vec koristi. ZIP se otvara samo kad mu naziv jasno kaze da je
 uputa za rad, i cita se najvise 12 dokumenata iz njega.
 
+Stranicu koja bez JavaScripta nema poveznica otvara pravi preglednik (`--preglednik scripts/svijet-crawler/preglednik.mjs`,
+Chromium iz Playwrighta, ili putanja iz `PREGLEDNIK_PUT`), a poveznice dalje idu istim redom i ritmom. Preglednik samo cita: `robots.txt` vrijedi i za
+podatke koje stranica sama ucita, a slike, obrasci i tudja mjerenja se ne salju. Provjera posjetitelja ("Just a moment")
+prepozna se prije otvaranja i biljezi kao `zastita od robota`. Bez opcije takva ustanova ostaje `trazi preglednik`.
+Stranica koja samo upucuje dalje (`meta refresh`) ne treba preglednik.
+
 Predlozak rada u Wordu oblik propisuje postavkama, a ne recenicama. Kad naziv kaze da je predlozak (`predlozak` u
 `rjecnik.json`, svih 18 jezika) i dokument ima sadrzaj (`TOC`), font, prored i margine citaju se iz njegovih stilova.
 Prazan odgovor s kodom 200 biljezi se kao `prazan odgovor`: ustanova je vjerojatno na novoj adresi. Stranice koje se

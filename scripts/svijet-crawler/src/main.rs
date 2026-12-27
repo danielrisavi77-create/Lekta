@@ -1,11 +1,11 @@
-//! svijet --sjeme sjeme.jsonl --izlaz mapa [--stanje prethodni-izlaz] [--istodobno 1000] [--zahtjeva 60] [--ukupno 1500] [--rok 240] [--polazak 25]
+//! svijet --sjeme sjeme.jsonl --izlaz mapa [--stanje prethodni-izlaz] [--istodobno 1000] [--zahtjeva 60] [--ukupno 1500] [--rok 240] [--polazak 25] [--preglednik preglednik.mjs]
 use futures::StreamExt;
 use std::collections::HashMap;
 use std::io::{BufRead, BufReader, BufWriter, Write};
 use std::path::Path;
 use std::sync::{atomic::Ordering::Relaxed, Arc};
 use std::time::{Duration, Instant};
-use svijet::{dohvat::Mreza, nalazi::{razlicitih, sredi, Nalaz}, obilazak::*, rjecnik::{Presuda, Rjecnik}};
+use svijet::{dohvat::Mreza, nalazi::{razlicitih, sredi, Nalaz}, obilazak::*, preglednik::Preglednik, rjecnik::{Presuda, Rjecnik}};
 
 fn citaj<T: serde::de::DeserializeOwned>(p: &Path) -> Vec<T> {
     std::fs::File::open(p).map(|f| BufReader::new(f).lines().map_while(Result::ok).filter_map(|l| serde_json::from_str(&l).ok()).collect()).unwrap_or_default()
@@ -25,7 +25,8 @@ async fn main() -> std::io::Result<()> {
     let istodobno = broj("--istodobno", 1000);
     let postavke = Postavke { ukupno: broj("--ukupno", 1500), zahtjeva: broj("--zahtjeva", 60), po_hostu: broj("--po-hostu", 30), hostova: broj("--hostova", 8), rok: Duration::from_secs(broj("--rok", 240) as u64), razmak: Duration::from_secs(1), proba: false, krug };
     let jezgri = std::thread::available_parallelism().map_or(4, |n| n.get());
-    let o = Arc::new(Okolina { mreza: Mreza::nova(istodobno, Duration::from_millis(1000), Duration::from_secs(30), false), rjecnik: Rjecnik::novi(), citaca: tokio::sync::Semaphore::new(jezgri * 3), postavke });
+    let preglednik = opcija("--preglednik").and_then(|p| Preglednik::pokreni("node", &[&p, "6"], 6).map_err(|e| eprintln!("bez preglednika: {e}")).ok());
+    let o = Arc::new(Okolina { mreza: Mreza::nova(istodobno, Duration::from_millis(1000), Duration::from_secs(30), false), rjecnik: Rjecnik::novi(), citaca: tokio::sync::Semaphore::new(jezgri * 3), postavke, preglednik });
     let (t, n) = (Instant::now(), ustanove.len());
     let redom: Vec<(String, Vec<String>)> = ustanove.iter().map(|u| (u.id.clone(), u.uz.clone())).collect();
     let jezici: HashMap<String, String> = ustanove.iter().map(|u| (u.id.clone(), u.jezik.clone())).collect();
@@ -66,7 +67,7 @@ async fn main() -> std::io::Result<()> {
     let (nadjeno, mozda) = (razlicitih(&nalazi, Presuda::Upute), razlicitih(&nalazi, Presuda::Mozda));
     let (b, s) = (&o.mreza.broj, t.elapsed().as_secs_f64());
     let z = b.zahtjeva.load(Relaxed);
-    let sazetak = serde_json::json!({ "krug": krug, "ustanova": n, "spojeno": spojeno, "dostupno": dostupno, "sUputama": s_uputama, "uputa": nadjeno, "mozda": mozda, "sekundi": s, "zahtjeva": z, "zahtjevaUSekundi": z as f64 / s, "najviseOdjednom": b.najvise.load(Relaxed), "megabajta": b.bajtova.load(Relaxed) / 1_000_000, "nepromijenjeno": b.nepromijenjeno.load(Relaxed), "kvarova": b.gresaka.load(Relaxed), "krivulja": krivulja });
+    let sazetak = serde_json::json!({ "krug": krug, "ustanova": n, "spojeno": spojeno, "dostupno": dostupno, "sUputama": s_uputama, "uputa": nadjeno, "mozda": mozda, "sekundi": s, "zahtjeva": z, "zahtjevaUSekundi": z as f64 / s, "najviseOdjednom": b.najvise.load(Relaxed), "megabajta": b.bajtova.load(Relaxed) / 1_000_000, "iscrtano": o.preglednik.as_ref().map_or(0, |p| p.iscrtano.load(Relaxed)), "nepromijenjeno": b.nepromijenjeno.load(Relaxed), "kvarova": b.gresaka.load(Relaxed), "krivulja": krivulja });
     std::fs::write(izlaz.join("sazetak.json"), serde_json::to_string_pretty(&sazetak)?)?;
     stranice.flush()?; webovi.flush()?; upute.flush()?;
     println!("{sazetak}");

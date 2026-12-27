@@ -1,7 +1,7 @@
 //! Cijeli obilazak nad malim lokalnim posluziteljem: robots.txt, razmak, tudja domena, prolazni kvar i drugi krug.
 use std::sync::{Arc, Mutex};
 use std::time::{Duration, Instant};
-use svijet::{dohvat::Mreza, obilazak::*, rjecnik::{Presuda, Rjecnik}};
+use svijet::{dohvat::Mreza, obilazak::*, preglednik::Preglednik, rjecnik::{Presuda, Rjecnik}};
 use tokio::io::{AsyncReadExt, AsyncWriteExt};
 
 const UPUTA: &str = "The thesis must use Times New Roman 12, double spacing and margins of 2.5 cm. Every thesis has a title page, an abstract and a list of references. This applies to each thesis submitted to the faculty.";
@@ -41,6 +41,10 @@ async fn posluzitelj(pretraga_radi: bool) -> (String, Dnevnik) {
                         "/document" => ("200 OK", "<title>Documents</title><embed src='/shown.pdf'><a href='/document/download/7'>Download</a>".to_string()),
                         // Cijeli web u jednoj mapi: uputa je iza vise stranica nego sto odjeljak daje odmah.
                         "/mapa/" => ("200 OK", (1..=9).map(|i| format!("<a href='/static/s{i}'>Department {i}</a>")).collect()),
+                        // Pocetna samo upucuje dalje, a cilj ima poveznice tek kad ga slozi preglednik.
+                        "/kostur/" => ("200 OK", "<meta http-equiv='Refresh' content='0; URL=/app'>".to_string()),
+                        "/app" => ("200 OK", "<title>App</title><script src='/app.js'></script>".to_string()),
+                        "/provjera/" => ("200 OK", "<title>Just a moment...</title><script src='/x.js'></script>".to_string()),
                         "/static/s1" => ("200 OK", "<title>Department</title><a href='/thesis'>Thesis guidelines</a>".to_string()),
                         // Posluzitelj koji nakratko zapne usred obilaska.
                         "/zastoj/" => ("200 OK", (1..=5).map(|i| format!("<a href='/spor/{i}'>Thesis {i}</a>")).collect()),
@@ -61,7 +65,7 @@ fn okolina(krug: u32) -> Arc<Okolina> { s_granicama(krug, 20, 20) }
 
 fn s_granicama(krug: u32, ukupno: usize, zahtjeva: usize) -> Arc<Okolina> {
     let razmak = Duration::from_millis(60);
-    Arc::new(Okolina { mreza: Mreza::nova(10, razmak, Duration::from_secs(5), true), rjecnik: Rjecnik::novi(), citaca: tokio::sync::Semaphore::new(2), postavke: Postavke { ukupno, zahtjeva, po_hostu: 20, hostova: 4, rok: Duration::from_secs(10), razmak, proba: true, krug } })
+    Arc::new(Okolina { mreza: Mreza::nova(10, razmak, Duration::from_secs(5), true), rjecnik: Rjecnik::novi(), citaca: tokio::sync::Semaphore::new(2), postavke: Postavke { ukupno, zahtjeva, po_hostu: 20, hostova: 4, rok: Duration::from_secs(10), razmak, proba: true, krug }, preglednik: None })
 }
 
 #[tokio::test]
@@ -133,4 +137,41 @@ async fn web_u_jednoj_mapi_cita_se_do_kraja() {
 async fn kratki_zastoj_ne_prekida_obilazak() {
     let d = obilazak_puta("zastoj").await;
     assert!((1..=5).all(|i| d.iter().any(|x| *x == format!("/spor/{i}"))), "{d:?}");
+}
+
+/// Lazni preglednik: na svaku adresu vraca istu slozenu stranicu, a `ugasi` se gasi pri prvoj.
+fn lazni_preglednik(ugasi: bool) -> Preglednik {
+    let kod = format!("const r=require('readline').createInterface({{input:process.stdin}});r.on('line',l=>{{if({ugasi})process.exit(0);const {{id,url}}=JSON.parse(l);const t=new URL('/thesis',url).href;console.log(JSON.stringify({{id,stranica:{{url,title:'App',text:'',links:[{{href:t,text:'Thesis guidelines'}},{{href:url+'#/thesis-guidelines',text:'Thesis'}},{{href:'javascript:x',text:'Thesis'}}]}}}}))}})");
+    Preglednik::pokreni("node", &["-e", &kod], 2).unwrap()
+}
+
+async fn obidi_s_preglednikom(put: &str, preglednik: Option<Preglednik>) -> (Ishod, Vec<String>) {
+    let (url, dnevnik) = posluzitelj(true).await;
+    let mut o = Arc::into_inner(s_granicama(1, 20, 20)).unwrap();
+    o.preglednik = preglednik;
+    let o = Arc::new(o);
+    let i = obidi(Ustanova { id: "u".into(), drzava: "HR".into(), jezik: "en".into(), url: format!("{url}{put}/"), uz: vec![] }, vec![], o.clone()).await;
+    let d = dnevnik.lock().unwrap().iter().map(|x| x.1.clone()).collect();
+    if put == "provjera" { assert_eq!(o.preglednik.as_ref().unwrap().iscrtano.load(std::sync::atomic::Ordering::Relaxed), 0, "provjera posjetitelja ne otvara se u pregledniku") }
+    (i, d)
+}
+
+#[tokio::test]
+async fn stranicu_bez_poveznica_slaze_preglednik() {
+    let (bez, _) = obidi_s_preglednikom("kostur", None).await;
+    assert_eq!((bez.stanje.as_str(), bez.upute), ("trazi preglednik", 0), "{bez:?}");
+    let (s, putovi) = obidi_s_preglednikom("kostur", Some(lazni_preglednik(false))).await;
+    assert_eq!((s.stanje.as_str(), s.upute), ("u redu", 1), "{s:?}");
+    assert!(s.web.ends_with("/app") && putovi.contains(&"/thesis".to_string()), "{putovi:?}");
+    let pocetna = s.zapisi.iter().find(|z| z.vrsta == Vrsta::Pocetna).unwrap();
+    assert!(pocetna.etag.is_none(), "kostur se iduci krug mora ponovno sloziti");
+    assert!(s.zapisi.iter().any(|z| z.url.ends_with("#/thesis-guidelines")), "stranica iza `#/` je zasebna: {s:?}");
+    let (pao, _) = obidi_s_preglednikom("kostur", Some(lazni_preglednik(true))).await;
+    assert_eq!(pao.stanje, "trazi preglednik", "pad preglednika ne rusi obilazak");
+}
+
+#[tokio::test]
+async fn provjera_posjetitelja_se_ne_zaobilazi() {
+    let (s, _) = obidi_s_preglednikom("provjera", Some(lazni_preglednik(false))).await;
+    assert_eq!((s.stanje.as_str(), s.upute), ("zastita od robota", 0), "{s:?}");
 }
