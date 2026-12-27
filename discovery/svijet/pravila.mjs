@@ -18,7 +18,7 @@ import { izPredloska } from './predlozak.mjs';
 
 const MAPA = dirname(fileURLToPath(import.meta.url));
 /** Povecaj kad se promijeni nacin izvlacenja: tada se i nepromijenjeni dokumenti citaju ponovno. */
-export const INACICA = 4;
+export const INACICA = 5;
 const RJECNIK = { hr: 'hrv', bs: 'bos', sr: 'srp+srp_latn', cnr: 'srp_latn+srp', sl: 'slv', mk: 'mkd', sq: 'sqi', ja: 'jpn', cs: 'ces', tr: 'tur', pt: 'por', pl: 'pol', en: 'eng' };
 const STRANICA_SKENA = 40;
 const RADNIKA = 12;
