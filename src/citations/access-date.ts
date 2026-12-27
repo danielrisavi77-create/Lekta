@@ -36,7 +36,8 @@ function startsWithDate(value: string): boolean {
   }
 
   // 4. kolovoza 2025., 2025 Aug 4 (Vancouver), August 4th, 2025.
-  const dayOrYear = /^(\d{1,4})(?:st|nd|rd|th)?\.?[\s-]+([a-z]+)\.?,?[\s-]+(\d{1,4})(?![\da-z])/.exec(value);
+  const written=value.replace(/^(\d{1,2})\s*\.\s*(?=[a-z])/,'$1. ');
+  const dayOrYear = /^(\d{1,4})(?:st|nd|rd|th)?\.?[\s-]+([a-z]+)\.?,?[\s-]+(\d{1,4})(?![\da-z])/.exec(written);
   if (dayOrYear) {
     const [, first, name, last] = dayOrYear;
     const month = months.get(name) ?? 0;
@@ -57,6 +58,15 @@ export function hasAccessDate(entry: string, profileId?: string | null): boolean
   const text = entry.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').replace(/\s+/g, ' ')
     // Sačuvaj razdjelnik nakon poveznice. Završna točka prekida rečenicu.
     .replace(ADDRESS, url => url.endsWith('.') ? '\0.' : url.endsWith(',') ? '\0,' : '\0');
+  // Dvostruko početno slovo može biti tipfeler uz URL. Provjeravamo prisutnost
+  // datuma, njegovu kalendarsku ispravnost i položaj, ne mijenjamo pravopis.
+  const repeatedLetter=/\0[,]?\s+ppristupljeno\s+(.+)$/u.exec(text);
+  if(repeatedLetter && startsWithDate(repeatedLetter[1])) return true;
+  // FERIT Pravilnik 2024. Na kraju mrežnog zapisa slijedi URL [datum zadnje posjete].
+  if(profileId==='ferit-diplomski' || profileId==='ferit-zavrsni'){
+    const visit=/\bdostupno na:\s*\0\s+\[(\d{1,2}\.\s*\d{1,2}\.\s*\d{4}\.?)\]\.?\s*$/.exec(text);
+    if(visit && startsWithDate(visit[1])) return true;
+  }
   const firstUrl = text.indexOf('\0');
   for (const match of text.matchAll(MARKER)) {
     const end = match.index + match[0].length;

@@ -33,3 +33,10 @@ export function drugiAutor(text: unknown): string {
   const autori = /^([^()]{2,200})\(\s?(?:18|19|20)\d{2}/.exec(String(text || ''))?.[1] ?? '';
   return /(?:\s(?:i|and|&)|;)\s+(\p{Lu}[\p{L}'’-]+)/u.exec(autori)?.[1].toLowerCase() ?? '';
 }
+
+/** Uredbe s vlastitim potpunim brojem ne razlikuju se sufiksom na godini autora. */
+export function referenceIdentity(text: string): string {
+  const act=/^(Uredba|Direktiva) \(EU\) ((?:19|20)\d{2}\/[1-9]\d{0,5}) Europskog parlamenta i Vijeća\b/u.exec(text);
+  if(act && text.includes('Službeni list EU, L, '+act[2]+'.')) return act[1]+' '+act[2];
+  return drugiAutor(text);
+}

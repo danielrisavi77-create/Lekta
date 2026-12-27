@@ -62,3 +62,50 @@ test('kartice na početku prijave i upitnika nemaju rezultate',()=>{
  expect(context.tableContext(table(title,rows([...proposal,'Rezultati'])))).toBeUndefined();
  expect(context.tableContext(table(start,rows(proposal)))).toBeUndefined();
 });
+
+test('raspored traži pripremu prezentacije, opis, slajdove i trajanje', async()=>{
+ const body=['Govornik|Slajdovi|Trajanje|Fokus','A|1, 2|1:00|Uvod','B|3, 4|2:30|Podaci']
+   .map(row=>'<w:tr>'+row.split('|').map(cell).join('')+'</w:tr>').join('');
+ const observe=(m:typeof context)=>[
+   m.workingGrid(table(p('Raspodjela'),body),'presentation'),
+   m.workingGrid(table(p('Raspodjela'),body),'graduate'),
+   m.workingGrid(table(p('Raspodjela'),body.replace('2:30','90%')),'presentation'),
+   m.workingGrid(table(p('Raspodjela'),body,p('Tablica 1. Raspored')),'presentation'),
+   m.workingGrid(table(p('Rezultati'),body),'presentation')
+ ];
+ expect(observe(context)).toEqual(['raspored izlaganja',undefined,undefined,undefined,undefined]);
+ const run=(mutate:(s:string)=>string)=>withMutants([{relative:'src/analysis/table-context.ts',mutate}],observe);
+ expect(await run(s=>s)).toEqual(observe(context));
+ expect(await run(s=>once(s,'if(TABLE_CAPTION.test(title) || (after && TABLE_CAPTION.test(clean(after)))) return;', ''))).not.toEqual(observe(context));
+});
+
+test('radne mreže moraju imati provjerljive oznake, ne podatke istraživanja',()=>{
+ const probe=(kind:string,title:string,list:string[])=>{
+   const body=list.map(row=>'<w:tr>'+row.split('|').map(cell).join('')+'</w:tr>').join('');
+   return context.workingGrid(table(p(title),body),kind);
+ };
+ const quiz=['Koncept|Varijabla|Pitanja|Mjera','A|a|Q1|Ljestvica','B|b|Q2–Q5|Izbor'];
+ expect(probe('questionnaire','Mapiranje varijabli',quiz)).toBeTruthy();
+ expect(probe('questionnaire','Mapiranje varijabli',[...quiz,'C|c|22%|Izbor'])).toBeUndefined();
+ const guide=['Pitanje|Na što paziti','Kako?|Opis','Zašto?|Obrazloženje'];
+ expect(probe('preparation','Pitanja',guide)).toBeTruthy();
+ expect(probe('preparation','Pitanja',['Pitanje|Udio odgovora',...guide.slice(1)])).toBeUndefined();
+ const bib=['#|Izvor|Pogl. 1|Pogl. 2','1|A|✓|—','2|B|—|✓'];
+ expect(probe('bibliography','Kazalo izvora',bib)).toBeTruthy();
+ expect(probe('bibliography','Kazalo izvora',[...bib,'3|C|3|5'])).toBeUndefined();
+ const checks=['Zahtjev|Specifikacija|Status','Rub|3 cm|✓','Font|12 pt|☐'];
+ expect(probe('instructions','Za provjeru ispunjavanja',checks)).toBeTruthy();
+ expect(probe('instructions','Za provjeru ispunjavanja',[...checks,'Rezultat|A|20'])).toBeUndefined();
+});
+
+test('šifrarnik i brojač ne smiju sadržavati retke rezultata',()=>{
+ const make=(rows:string[])=>rows.map(r=>'<w:tr>'+r.split('|').map(cell).join('')+'</w:tr>').join('');
+ const code=['Varijabla|Pitanje|Skala|Kodiranje|Uloga','a|Q1 dob|Omjer|Godine|Opis','b|Q2 mjesto|Kategorija|Ime|Opis'];
+ const book=p('Codebook')+p('Raspored varijabli');
+ expect(context.workingGrid(table(book,make(code)),'questionnaire')).toBe('šifrarnik upitnika');
+ expect(context.workingGrid(table(book,make([...code,'c|Prosjek|Iznos|20|Uzorak'])),'questionnaire')).toBeUndefined();
+ const stats=['Metrika|Vrijednost','Ukupno stranica|10','Broj riječi|2000','Broj poglavlja|3','Broj tablica|1'];
+ const title=p('Statistika rada');
+ expect(context.workingGrid(table(title,make(stats)),'instructions')).toBe('brojač elemenata rada');
+ expect(context.workingGrid(table(title,make([...stats,'Rezultat|3'])),'instructions')).toBeUndefined();
+});

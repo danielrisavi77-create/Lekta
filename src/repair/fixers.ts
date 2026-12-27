@@ -36,6 +36,7 @@ import {
   findParagraphEndAfterMatch,
   patchHeadingFormat,
   clearDirectHeadingAlignment,
+  syncHeadingSizes,
   headingStyleAlignment,
   protectedHeadingParagraphs,
   patchHeadingParagraphs,
@@ -678,19 +679,25 @@ export function headingFormatFixer(parts: DocxXmlParts, targets: HeadingLevelTar
   const frozenXml = freezeFixedBoxParagraphs(parts.documentXml, parts.stylesXml, stylesXml, guarded).xml;
   const direct = clearDirectHeadingAlignment(frozenXml, stylesXml, targets.filter((t) => t.alignLeft).map((t) => t.level));
 
+  const sizes=new Map<number,number>();
+  for(const {t} of patched) {
+    if(t.sizeHalfPoints) sizes.set(t.level,t.sizeHalfPoints);
+  }
+  const sized=syncHeadingSizes(direct.xml,stylesXml,sizes);
   for (const { t, res } of patched) {
     const cleared = direct.byLevel.get(t.level) ?? 0;
-    if (!res.applied && !cleared) continue;
+    if (!res.applied && !cleared && !sized.changed.has(t.level)) continue;
     doneLevels.push(String(t.level));
     const desc: string[] = [];
-    if (res.after['velicina']) desc.push(`${Number(res.after['velicina']) / 2} pt`);
+    if (sized.changed.has(t.level)) desc.push(String(Number(t.sizeHalfPoints)/2)+' pt');
+    else if (res.after['velicina']) desc.push(`${Number(res.after['velicina']) / 2} pt`);
     if (res.after['podebljano']) desc.push('podebljano');
     if (res.after['kurziv']) desc.push('kurziv');
     if (res.after['poravnanje'] || cleared) desc.push('slijeva');
     if (desc.length) afterBits.push(`razina ${t.level}: ${desc.join(', ')}`);
     const wasSize = res.before['velicina'];
     // Bez promjene velicine i isticanja jedini je opis prijasnjeg stanja poravnanje.
-    const onlyAlign = !res.after['velicina'] && !res.after['podebljano'] && !res.after['kurziv'];
+    const onlyAlign = !sized.changed.has(t.level) && !res.after['velicina'] && !res.after['podebljano'] && !res.after['kurziv'];
     const was = wasSize ? `${Number(wasSize) / 2} pt`
       : onlyAlign && (cleared || res.before['poravnanje']) ? `poravnanje ${cleared ? 'izravno na naslovu' : ALIGNMENT_LABELS[res.before['poravnanje']] ?? res.before['poravnanje']}`
         : UNSET_LABEL;
@@ -699,7 +706,7 @@ export function headingFormatFixer(parts: DocxXmlParts, targets: HeadingLevelTar
 
   if (!doneLevels.length) return NO_OP(parts, sawFound ? 'already-ok' : 'no-target');
   return {
-    parts: { ...parts, stylesXml, documentXml: direct.xml },
+    parts: { ...parts, stylesXml, documentXml: sized.xml },
     applied: true,
     beforeLabel: `Naslovi (${beforeBits.join('; ')})`,
     afterLabel: `Naslovi (${afterBits.join('; ')})`,
