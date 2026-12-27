@@ -64,9 +64,24 @@ describe('slaganje potvrde', () => {
 });
 
 describe('zemlja prije objave', () => {
-  it('odziv imenuje poznate dokumente koje pretrazivac nije nasao, a selidbu domene ne broji kao propust', () => {
-    expect(odziv([{ url: 'https://a.example/x/Upute%20za%20rad.pdf' }, { url: 'https://a.example/y.pdf' }], ['https://novi.example/upute za rad.pdf']))
-      .toEqual({ nadeno: 1, propusteno: ['https://a.example/y.pdf'] });
+  it('selidbu domene priznaje po otisku sadrzaja, a ne samo po istom imenu', () => {
+    const sha = '0123456789abcdef01234567';
+    const url = 'https://a.example/x/Upute%20za%20zavrsni%20rad.pdf';
+    const novi = 'https://novi.example/upute za zavrsni rad.pdf';
+    expect(odziv([{ url, sha }], [{ url: novi, sha }])).toEqual({ nadeno: 1, propusteno: [] });
+    expect(odziv([{ url, sha }], [{ url: novi, sha: 'fedcba9876543210fedcba98' }])).toEqual({ nadeno: 0, propusteno: [url] });
+  });
+  it('genericke adrese i kratka imena moraju odgovarati domacinom, putanjom i upitom', () => {
+    const propusteno = ['https://a.example/download', 'https://b.example/2/download', 'https://b.example/x/upute.pdf',
+      'https://b.example/download?id=1', 'https://b.example/Upute_za_zavrsne_radove.pdf?id=1'];
+    const nalazi = ['https://b.example/download', 'https://b.example/1/download', 'https://b.example/y/upute.pdf',
+      'https://b.example/download?id=2', 'https://b.example/Upute_za_zavrsne_radove.pdf?id=2'];
+    expect(odziv(propusteno.map((url) => ({ url, sha: '' })), nalazi)).toEqual({ nadeno: 0, propusteno });
+  });
+  it('ista adresa bez fragmenta i prepoznatljivo ime u novoj mapi istog weba su pogoci', () => {
+    const ogledni = [{ url: 'https://a.example/download?id=7#vrh' }, { url: 'https://a.example/x/Upute%20za%20zavrsni%20rad.pdf' }];
+    expect(odziv(ogledni, ['http://www.a.example/download/?id=7', 'https://a.example/y/upute za zavrsni rad.pdf']))
+      .toEqual({ nadeno: 2, propusteno: [] });
   });
   it('svaka zemlja u katalogu ima sve postavke na jednom mjestu', () => {
     const zemlje = JSON.parse(readFileSync('discovery/svijet/zemlje.json', 'utf8')) as { kod: string; adresa?: string; ocr?: string[] }[];
