@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "rules": 10325,
-  "units": 6671,
+  "rules": 10318,
+  "units": 6669,
   "proposals": [
     {
       "sourceId": "adu-montaza-diplomski",
@@ -45027,24 +45027,88 @@
       "reasons": []
     },
     {
-      "sourceId": "effectus-pravilnik-2023",
+      "sourceId": "effectus-pravilnik-2026",
+      "checkId": "page-count",
+      "sourcePage": "čl. 5. st. 3 (str. 3)",
+      "value": {
+        "min": 45
+      },
+      "quote": "Pisani diplomski rad na stručnom diplomskom studiju preporučenog je opsega od najmanje 45 stranica",
+      "ruleCount": 1,
+      "profileIds": [
+        "effectus-diplomski"
+      ],
+      "ruleIds": [
+        "effectus-diplomski--page-count"
+      ],
+      "proposedModality": "recommendation",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "recommendation"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "ublazavanje u citatu (recommendation): pripisivanje osi je citanje, ne uzorak"
+      ]
+    },
+    {
+      "sourceId": "effectus-pravilnik-2026",
+      "checkId": "page-count",
+      "sourcePage": "čl. 5. st. 2 (str. 3)",
+      "value": {
+        "min": 30
+      },
+      "quote": "Pisani završni rad na stručnom prijediplomskom studiju preporučenog je opsega od najmanje 30 stranica",
+      "ruleCount": 1,
+      "profileIds": [
+        "effectus-zavrsni"
+      ],
+      "ruleIds": [
+        "effectus-zavrsni--page-count"
+      ],
+      "proposedModality": "recommendation",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "recommendation"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "ublazavanje u citatu (recommendation): pripisivanje osi je citanje, ne uzorak"
+      ]
+    },
+    {
+      "sourceId": "effectus-upute-2024",
       "checkId": "abstract-length",
-      "sourcePage": "Upute (Prilog 1), tč. 5.5. Sažetak / Abstract",
+      "sourcePage": "tč. 6.5 Sažetak (str. 7)",
       "value": {
         "hrMax": 400,
         "enMax": 400,
         "bilingual": true
       },
       "quote": "Sažetak ne smije biti dulji od 400 riječi.",
-      "ruleCount": 3,
+      "ruleCount": 2,
       "profileIds": [
         "effectus-diplomski",
-        "effectus-seminarski",
         "effectus-zavrsni"
       ],
       "ruleIds": [
         "effectus-diplomski--abstract-length",
-        "effectus-seminarski--abstract-length",
         "effectus-zavrsni--abstract-length"
       ],
       "proposedModality": "prohibition",
@@ -45054,7 +45118,7 @@
       ],
       "namedScopes": [],
       "writtenModality": {
-        "count": 3,
+        "count": 2,
         "sources": [
           "human"
         ]
@@ -45064,82 +45128,9 @@
       "reasons": []
     },
     {
-      "sourceId": "effectus-pravilnik-2023",
-      "checkId": "access-date",
-      "sourcePage": "Upute (Prilog 1), tč. 5.8.1. Citiranje literature, točka (6)",
-      "value": true,
-      "quote": "Internet izvori: Autor, naslov rada, godina, točan link, datum pristupa web stranici.",
-      "ruleCount": 3,
-      "profileIds": [
-        "effectus-diplomski",
-        "effectus-seminarski",
-        "effectus-zavrsni"
-      ],
-      "ruleIds": [
-        "effectus-diplomski--access-date",
-        "effectus-seminarski--access-date",
-        "effectus-zavrsni--access-date"
-      ],
-      "proposedModality": "directive",
-      "proposedScope": "heading",
-      "modalityMarks": [
-        "bare-indicative"
-      ],
-      "namedScopes": [
-        "heading"
-      ],
-      "writtenModality": {
-        "count": 3,
-        "sources": [
-          "human"
-        ]
-      },
-      "resolved": true,
-      "needsHuman": true,
-      "reasons": [
-        "recenica imenuje 'heading', a os po naravi mjeri 'whole'"
-      ]
-    },
-    {
-      "sourceId": "effectus-pravilnik-2023",
-      "checkId": "citation-style",
-      "sourcePage": "Upute (Prilog 1), tč. 5.8.1 Citiranje literature (str. 9-10)",
-      "value": "chicago-notes",
-      "quote": "Korišteni izvori podataka, tj. citati se pišu u „fusnoti“, odnosno u dnu stranice. U MS Word dokumentu to se radi na način da se u izborniku odabere segment „References“, zatim „Insert Footnote“, nakon čega se upisuju informacije o citatu. U tekstu rada “fusnote“ se označavaju brojčanim redoslijedom.",
-      "ruleCount": 3,
-      "profileIds": [
-        "effectus-diplomski",
-        "effectus-seminarski",
-        "effectus-zavrsni"
-      ],
-      "ruleIds": [
-        "effectus-diplomski--citation-style",
-        "effectus-seminarski--citation-style",
-        "effectus-zavrsni--citation-style"
-      ],
-      "proposedModality": null,
-      "proposedScope": "footnote",
-      "modalityMarks": [],
-      "namedScopes": [
-        "footnote"
-      ],
-      "writtenModality": {
-        "count": 3,
-        "sources": [
-          "agent-read"
-        ]
-      },
-      "resolved": true,
-      "needsHuman": true,
-      "reasons": [
-        "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata",
-        "recenica imenuje 'footnote', a os po naravi mjeri 'whole'"
-      ]
-    },
-    {
-      "sourceId": "effectus-pravilnik-2023",
+      "sourceId": "effectus-upute-2024",
       "checkId": "element-caption-rules",
-      "sourcePage": "Upute (Prilog 1), tč. 5.8.2. Izvori slika, shema i tablica",
+      "sourcePage": "tč. 6.8.2 Izvori slika, shema i tablica (str. 13)",
       "value": {
         "captionPosition": {
           "table": "above",
@@ -45179,46 +45170,9 @@
       ]
     },
     {
-      "sourceId": "effectus-pravilnik-2023",
-      "checkId": "element-sources",
-      "sourcePage": "Upute (Prilog 1), tč. 5.8.2. Izvori slika, shema i tablica",
-      "value": true,
-      "quote": "Izvor iz kojeg je preuzeta navodi se ispod slike/sheme/tablice.",
-      "ruleCount": 3,
-      "profileIds": [
-        "effectus-diplomski",
-        "effectus-seminarski",
-        "effectus-zavrsni"
-      ],
-      "ruleIds": [
-        "effectus-diplomski--element-sources",
-        "effectus-seminarski--element-sources",
-        "effectus-zavrsni--element-sources"
-      ],
-      "proposedModality": "directive",
-      "proposedScope": "table",
-      "modalityMarks": [
-        "bare-indicative"
-      ],
-      "namedScopes": [
-        "table"
-      ],
-      "writtenModality": {
-        "count": 3,
-        "sources": [
-          "human"
-        ]
-      },
-      "resolved": true,
-      "needsHuman": true,
-      "reasons": [
-        "recenica imenuje 'table', a os po naravi mjeri 'whole'"
-      ]
-    },
-    {
-      "sourceId": "effectus-pravilnik-2023",
+      "sourceId": "effectus-upute-2024",
       "checkId": "font",
-      "sourcePage": "Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4)",
+      "sourcePage": "tč. 4 Tehnički detalji (str. 4)",
       "value": [
         "Times New Roman"
       ],
@@ -45251,9 +45205,9 @@
       "reasons": []
     },
     {
-      "sourceId": "effectus-pravilnik-2023",
+      "sourceId": "effectus-upute-2024",
       "checkId": "font-size",
-      "sourcePage": "Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4)",
+      "sourcePage": "tč. 4 Tehnički detalji (str. 4)",
       "value": 12,
       "quote": "Službeni Font EFFECTUS-a koji se mora koristiti je Times New Roman veličine slova 12pt.",
       "ruleCount": 3,
@@ -45284,9 +45238,9 @@
       "reasons": []
     },
     {
-      "sourceId": "effectus-pravilnik-2023",
+      "sourceId": "effectus-upute-2024",
       "checkId": "justify",
-      "sourcePage": "Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4)",
+      "sourcePage": "tč. 4 Tehnički detalji (str. 4)",
       "value": true,
       "quote": "Tekst je potrebno poravnati s obje strane (General Alignement – Justify), razmak između redaka treba biti 1,15, a razmak iza svakog odlomka 6pt. Početak odlomka nije uvučen.",
       "ruleCount": 3,
@@ -45317,9 +45271,9 @@
       "reasons": []
     },
     {
-      "sourceId": "effectus-pravilnik-2023",
+      "sourceId": "effectus-upute-2024",
       "checkId": "line-spacing",
-      "sourcePage": "Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4)",
+      "sourcePage": "tč. 4 Tehnički detalji (str. 4)",
       "value": 1.15,
       "quote": "Tekst je potrebno poravnati s obje strane (General Alignement – Justify), razmak između redaka treba biti 1,15, a razmak iza svakog odlomka 6pt. Početak odlomka nije uvučen.",
       "ruleCount": 3,
@@ -45350,9 +45304,9 @@
       "reasons": []
     },
     {
-      "sourceId": "effectus-pravilnik-2023",
+      "sourceId": "effectus-upute-2024",
       "checkId": "margins",
-      "sourcePage": "Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4)",
+      "sourcePage": "tč. 4 Tehnički detalji (str. 4)",
       "value": {
         "top": 2.5,
         "right": 2.5,
@@ -45388,41 +45342,9 @@
       "reasons": []
     },
     {
-      "sourceId": "effectus-pravilnik-2023",
+      "sourceId": "effectus-upute-2024",
       "checkId": "page-count",
-      "sourcePage": "Upute (Prilog 1), tč. 3 (str. 5)",
-      "value": {
-        "min": 50,
-        "max": 80
-      },
-      "quote": "Opseg diplomskog rada mora iznositi 50-80 stranica (od uvoda do zaključka; u ovaj opseg ne uračunava se naslovna stranica, sadržaj i popis literature).",
-      "ruleCount": 1,
-      "profileIds": [
-        "effectus-diplomski"
-      ],
-      "ruleIds": [
-        "effectus-diplomski--page-count"
-      ],
-      "proposedModality": "obligation",
-      "proposedScope": "whole",
-      "modalityMarks": [
-        "obligation"
-      ],
-      "namedScopes": [],
-      "writtenModality": {
-        "count": 1,
-        "sources": [
-          "mechanical"
-        ]
-      },
-      "resolved": true,
-      "needsHuman": false,
-      "reasons": []
-    },
-    {
-      "sourceId": "effectus-pravilnik-2023",
-      "checkId": "page-count",
-      "sourcePage": "Upute (Prilog 1), tč. 3 (str. 4)",
+      "sourcePage": "tč. 4 Tehnički detalji (str. 4)",
       "value": {
         "min": 10,
         "max": 20
@@ -45452,41 +45374,9 @@
       "reasons": []
     },
     {
-      "sourceId": "effectus-pravilnik-2023",
-      "checkId": "page-count",
-      "sourcePage": "Upute (Prilog 1), tč. 3 (str. 4-5)",
-      "value": {
-        "min": 35,
-        "max": 50
-      },
-      "quote": "Opseg završnog rada mora iznositi 35-50 stranica (od uvoda do zaključka; u ovaj opseg ne uračunava se naslovna stranica, sadržaj i popis literature).",
-      "ruleCount": 1,
-      "profileIds": [
-        "effectus-zavrsni"
-      ],
-      "ruleIds": [
-        "effectus-zavrsni--page-count"
-      ],
-      "proposedModality": "obligation",
-      "proposedScope": "whole",
-      "modalityMarks": [
-        "obligation"
-      ],
-      "namedScopes": [],
-      "writtenModality": {
-        "count": 1,
-        "sources": [
-          "mechanical"
-        ]
-      },
-      "resolved": true,
-      "needsHuman": false,
-      "reasons": []
-    },
-    {
-      "sourceId": "effectus-pravilnik-2023",
+      "sourceId": "effectus-upute-2024",
       "checkId": "paper-size",
-      "sourcePage": "Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4)",
+      "sourcePage": "tč. 4 Tehnički detalji (str. 4)",
       "value": "A4",
       "quote": "Rad se piše na formatu papira A4 (210x297 mm) s marginama 2,5 cm sa svake strane.",
       "ruleCount": 3,
@@ -45517,11 +45407,11 @@
       "reasons": []
     },
     {
-      "sourceId": "effectus-pravilnik-2023",
+      "sourceId": "effectus-upute-2024",
       "checkId": "quote-locator",
-      "sourcePage": "Upute (Prilog 1), tč. 5.8.1. Citiranje literature",
+      "sourcePage": "tč. 6.8.1 Citiranje literature (str. 9)",
       "value": true,
-      "quote": "U citiranju je obavezno potrebno navesti broj stranice na kojoj se nalazi citat",
+      "quote": "citiranja u tekstu potrebno potkrijepiti podatcima o autoru, godini nastanka djela i stranicama s kojih se preuzima određena autorova ideja",
       "ruleCount": 3,
       "profileIds": [
         "effectus-diplomski",
@@ -45533,16 +45423,16 @@
         "effectus-seminarski--quote-locator",
         "effectus-zavrsni--quote-locator"
       ],
-      "proposedModality": "obligation",
+      "proposedModality": "directive",
       "proposedScope": "whole",
       "modalityMarks": [
-        "obligation"
+        "bare-indicative"
       ],
       "namedScopes": [],
       "writtenModality": {
         "count": 3,
         "sources": [
-          "human"
+          "agent-read"
         ]
       },
       "resolved": true,
@@ -45550,9 +45440,9 @@
       "reasons": []
     },
     {
-      "sourceId": "effectus-pravilnik-2023",
+      "sourceId": "effectus-upute-2024",
       "checkId": "reference-count",
-      "sourcePage": "Upute (Prilog 1), tč. 2.2 (str. 4)",
+      "sourcePage": "tč. 3.2 (str. 4)",
       "value": 5,
       "quote": "Za pisanje seminarskog rada potrebno je koristiti minimalno pet izvora, od toga najmanje dvije knjige.",
       "ruleCount": 1,
@@ -45579,9 +45469,9 @@
       "reasons": []
     },
     {
-      "sourceId": "effectus-pravilnik-2023",
+      "sourceId": "effectus-upute-2024",
       "checkId": "required-sections",
-      "sourcePage": "Upute (Prilog 1), tč. 5 Tablica 1 (str. 6)",
+      "sourcePage": "tč. 6 Tablica 1 (str. 6)",
       "value": [
         {
           "key": "sadrzaj",
@@ -45644,9 +45534,9 @@
       ]
     },
     {
-      "sourceId": "effectus-pravilnik-2023",
+      "sourceId": "effectus-upute-2024",
       "checkId": "required-sections",
-      "sourcePage": "Upute (Prilog 1), tč. 5 Tablica 1 (str. 6)",
+      "sourcePage": "tč. 6 Tablica 1 (str. 6)",
       "value": [
         {
           "key": "sazetak",
@@ -98156,9 +98046,9 @@
       "reasons": []
     },
     {
-      "sourceId": "ftrr-pravilnik-zavrsni-diplomski",
+      "sourceId": "ftrr-upute-2026",
       "checkId": "abstract-length",
-      "sourcePage": "čl. 12. st. 2.",
+      "sourcePage": "tč. 4, Sažetak (str. 2)",
       "value": {
         "hrMax": 300,
         "enMax": 300,
@@ -98183,7 +98073,7 @@
       "writtenModality": {
         "count": 2,
         "sources": [
-          "human"
+          "agent-read"
         ]
       },
       "resolved": true,
@@ -98191,9 +98081,44 @@
       "reasons": []
     },
     {
-      "sourceId": "ftrr-pravilnik-zavrsni-diplomski",
+      "sourceId": "ftrr-upute-2026",
+      "checkId": "access-date",
+      "sourcePage": "Sažete upute za citiranje, tč. 4 (str. 6)",
+      "value": true,
+      "quote": "U popisu literature obavezno navesti URL ili bazu podataka i datum pristupa",
+      "ruleCount": 2,
+      "profileIds": [
+        "ftrr-diplomski",
+        "ftrr-zavrsni"
+      ],
+      "ruleIds": [
+        "ftrr-diplomski--access-date",
+        "ftrr-zavrsni--access-date"
+      ],
+      "proposedModality": "obligation",
+      "proposedScope": "bibliography",
+      "modalityMarks": [
+        "obligation"
+      ],
+      "namedScopes": [
+        "bibliography"
+      ],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "recenica imenuje 'bibliography', a os po naravi mjeri 'whole'"
+      ]
+    },
+    {
+      "sourceId": "ftrr-upute-2026",
       "checkId": "citation-style",
-      "sourcePage": "čl. 23. st. 1.",
+      "sourcePage": "tč. 4, Literatura (str. 3)",
       "value": "harvard",
       "quote": "Student u tekstu završnog/diplomskog rada obvezno navodi izvor korištene literature harvardskim načinom citiranja",
       "ruleCount": 2,
@@ -98216,7 +98141,7 @@
       "writtenModality": {
         "count": 2,
         "sources": [
-          "human"
+          "agent-read"
         ]
       },
       "resolved": true,
@@ -98226,9 +98151,9 @@
       ]
     },
     {
-      "sourceId": "ftrr-pravilnik-zavrsni-diplomski",
+      "sourceId": "ftrr-upute-2026",
       "checkId": "element-caption-rules",
-      "sourcePage": "čl. 24. st. 5.",
+      "sourcePage": "tč. 4, Popis tablica (str. 4)",
       "value": {
         "captionPosition": {
           "table": "above",
@@ -98255,7 +98180,7 @@
       "writtenModality": {
         "count": 2,
         "sources": [
-          "human"
+          "agent-read"
         ]
       },
       "resolved": true,
@@ -98266,9 +98191,9 @@
       ]
     },
     {
-      "sourceId": "ftrr-pravilnik-zavrsni-diplomski",
+      "sourceId": "ftrr-upute-2026",
       "checkId": "element-sources",
-      "sourcePage": "čl. 23. st. 2.",
+      "sourcePage": "tč. 4, Popis tablica (str. 4)",
       "value": true,
       "quote": "Kada je student autor tablica, slika, shema, grafikona, formula i priloga, kao izvor navodi se",
       "ruleCount": 2,
@@ -98291,7 +98216,7 @@
       "writtenModality": {
         "count": 2,
         "sources": [
-          "human"
+          "agent-read"
         ]
       },
       "resolved": true,
@@ -98301,13 +98226,13 @@
       ]
     },
     {
-      "sourceId": "ftrr-pravilnik-zavrsni-diplomski",
+      "sourceId": "ftrr-upute-2026",
       "checkId": "font",
-      "sourcePage": "Clanak 29., stavak 2",
+      "sourcePage": "tč. 2 (str. 1)",
       "value": [
         "Times New Roman"
       ],
-      "quote": "Za pisanje rada je potrebno: - odabrati velicinu slova Times New Roman 12 pt i prored 1.5, - koristiti standardne margine (gore, dolje, lijevo, desno po 25 mm)",
+      "quote": "odabrati veličinu slova Times New Roman 12 pt i prored 1.5,",
       "ruleCount": 2,
       "profileIds": [
         "ftrr-diplomski",
@@ -98334,13 +98259,13 @@
       "reasons": []
     },
     {
-      "sourceId": "ftrr-pravilnik-zavrsni-diplomski",
+      "sourceId": "ftrr-upute-2026",
       "checkId": "font-size",
-      "sourcePage": "Clanak 29., stavak 2",
+      "sourcePage": "tč. 2 (str. 1)",
       "value": [
         12
       ],
-      "quote": "Za pisanje rada je potrebno: - odabrati velicinu slova Times New Roman 12 pt i prored 1.5, - koristiti standardne margine (gore, dolje, lijevo, desno po 25 mm)",
+      "quote": "odabrati veličinu slova Times New Roman 12 pt i prored 1.5,",
       "ruleCount": 2,
       "profileIds": [
         "ftrr-diplomski",
@@ -98367,9 +98292,9 @@
       "reasons": []
     },
     {
-      "sourceId": "ftrr-pravilnik-zavrsni-diplomski",
+      "sourceId": "ftrr-upute-2026",
       "checkId": "heading-rules",
-      "sourcePage": "čl. 18. st. 2.",
+      "sourcePage": "tč. 4, Sadržaj (str. 2)",
       "value": {
         "maxLevel": 3
       },
@@ -98390,7 +98315,7 @@
       "writtenModality": {
         "count": 2,
         "sources": [
-          "human"
+          "agent-read"
         ]
       },
       "resolved": true,
@@ -98400,9 +98325,9 @@
       ]
     },
     {
-      "sourceId": "ftrr-pravilnik-zavrsni-diplomski",
+      "sourceId": "ftrr-upute-2026",
       "checkId": "keyword-languages",
-      "sourcePage": "Članak 12. st. 2., PDF str. 7",
+      "sourcePage": "tč. 4, Sažetak (str. 2)",
       "value": "hr+foreign",
       "quote": "sažetka (od 100 do 300 riječi) i ključnih riječi (od 3 do 5 ključnih riječi) na hrvatskom i engleskom ili njemačkom jeziku",
       "ruleCount": 2,
@@ -98431,9 +98356,9 @@
       ]
     },
     {
-      "sourceId": "ftrr-pravilnik-zavrsni-diplomski",
+      "sourceId": "ftrr-upute-2026",
       "checkId": "keywords",
-      "sourcePage": "čl. 12. st. 2.",
+      "sourcePage": "tč. 4, Sažetak (str. 2)",
       "value": {
         "min": 3,
         "max": 5
@@ -98457,7 +98382,7 @@
       "writtenModality": {
         "count": 2,
         "sources": [
-          "human"
+          "agent-read"
         ]
       },
       "resolved": true,
@@ -98465,11 +98390,11 @@
       "reasons": []
     },
     {
-      "sourceId": "ftrr-pravilnik-zavrsni-diplomski",
+      "sourceId": "ftrr-upute-2026",
       "checkId": "line-spacing",
-      "sourcePage": "Clanak 29., stavak 2",
+      "sourcePage": "tč. 2 (str. 1)",
       "value": 1.5,
-      "quote": "Za pisanje rada je potrebno: - odabrati velicinu slova Times New Roman 12 pt i prored 1.5, - koristiti standardne margine (gore, dolje, lijevo, desno po 25 mm)",
+      "quote": "odabrati veličinu slova Times New Roman 12 pt i prored 1.5,",
       "ruleCount": 2,
       "profileIds": [
         "ftrr-diplomski",
@@ -98496,16 +98421,16 @@
       "reasons": []
     },
     {
-      "sourceId": "ftrr-pravilnik-zavrsni-diplomski",
+      "sourceId": "ftrr-upute-2026",
       "checkId": "margins",
-      "sourcePage": "Clanak 29., stavak 2",
+      "sourcePage": "tč. 2 (str. 1)",
       "value": {
         "top": 2.5,
         "right": 2.5,
         "bottom": 2.5,
         "left": 2.5
       },
-      "quote": "Za pisanje rada je potrebno: - odabrati velicinu slova Times New Roman 12 pt i prored 1.5, - koristiti standardne margine (gore, dolje, lijevo, desno po 25 mm)",
+      "quote": "koristiti standardne margine (gore, dolje, lijevo, desno po 25 mm)",
       "ruleCount": 2,
       "profileIds": [
         "ftrr-diplomski",
@@ -98532,9 +98457,9 @@
       ]
     },
     {
-      "sourceId": "ftrr-pravilnik-zavrsni-diplomski",
+      "sourceId": "ftrr-upute-2026",
       "checkId": "page-count",
-      "sourcePage": "čl. 12. st. 3",
+      "sourcePage": "tč. 5 (str. 5)",
       "value": {
         "min": 40,
         "max": 50
@@ -98558,7 +98483,7 @@
       "writtenModality": {
         "count": 2,
         "sources": [
-          "human"
+          "agent-read"
         ]
       },
       "resolved": true,
@@ -98566,11 +98491,11 @@
       "reasons": []
     },
     {
-      "sourceId": "ftrr-pravilnik-zavrsni-diplomski",
+      "sourceId": "ftrr-upute-2026",
       "checkId": "paper-size",
-      "sourcePage": "Clanak 12., stavak 1",
+      "sourcePage": "tč. 3 (str. 1)",
       "value": true,
-      "quote": "Zavrsni/diplomski rad se pise na racunalu na papiru formata A4.",
+      "quote": "Završni/diplomski rad se piše na računalu na papiru formata A4",
       "ruleCount": 2,
       "profileIds": [
         "ftrr-diplomski",
@@ -98590,6 +98515,37 @@
         "count": 2,
         "sources": [
           "mechanical"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "ftrr-upute-2026",
+      "checkId": "toc",
+      "sourcePage": "tč. 4, Sadržaj (str. 2)",
+      "value": true,
+      "quote": "SADRŽAJA koji je obvezatan i predstavlja brojčano-tekstualni pregled dijelova",
+      "ruleCount": 2,
+      "profileIds": [
+        "ftrr-diplomski",
+        "ftrr-zavrsni"
+      ],
+      "ruleIds": [
+        "ftrr-diplomski--toc",
+        "ftrr-zavrsni--toc"
+      ],
+      "proposedModality": "obligation",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "obligation"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "agent-read"
         ]
       },
       "resolved": true,
@@ -146566,35 +146522,6 @@
       "resolved": true,
       "needsHuman": false,
       "reasons": []
-    },
-    {
-      "sourceId": "mef-pravilnik-diplomski-2023",
-      "checkId": "citation-style",
-      "sourcePage": "Prilog: Upute za pisanje i tehnicko opremanje diplomskog rada, odjeljak Citiranje literature u tekstu i nacin pisanja u popisu literature",
-      "value": "harvard",
-      "quote": "Publikacije se u tekstu citiraju tako da se navede autor-godina (za rad jednog autora) ili autor-autor-godina (za rad dva autora) ili autor et al.-godina (za rad tri i vise autora).",
-      "ruleCount": 1,
-      "profileIds": [
-        "mef-diplomski"
-      ],
-      "ruleIds": [
-        "mef-diplomski--citation-style"
-      ],
-      "proposedModality": null,
-      "proposedScope": "whole",
-      "modalityMarks": [],
-      "namedScopes": [],
-      "writtenModality": {
-        "count": 1,
-        "sources": [
-          "agent-read"
-        ]
-      },
-      "resolved": true,
-      "needsHuman": true,
-      "reasons": [
-        "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata"
-      ]
     },
     {
       "sourceId": "mef-pravilnik-diplomski-2023",

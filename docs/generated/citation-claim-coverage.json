@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "napomena": "GENERIRANO (npm run citation-claim-coverage). Ne uredjuj rucno. Mjeri je li citatni token profila potkrijepljen tvrdnjom; NE mijenja bodovanje.",
   "counts": {
-    "advisory": 46,
-    "verified": 127,
+    "advisory": 50,
+    "verified": 123,
     "none": 75
   },
   "contradictedCount": 0,
@@ -32,28 +32,28 @@
     {
       "profileId": "effectus-diplomski",
       "token": "chicago-notes",
-      "claim": "verified",
+      "claim": "advisory",
       "claimedValue": "chicago-notes",
       "authority": "program-page",
-      "sourceId": "effectus-pravilnik-2023",
+      "sourceId": "effectus-upute-2024",
       "quoteNamesStyle": false
     },
     {
       "profileId": "effectus-seminarski",
       "token": "chicago-notes",
-      "claim": "verified",
+      "claim": "advisory",
       "claimedValue": "chicago-notes",
       "authority": "program-page",
-      "sourceId": "effectus-pravilnik-2023",
+      "sourceId": "effectus-upute-2024",
       "quoteNamesStyle": false
     },
     {
       "profileId": "effectus-zavrsni",
       "token": "chicago-notes",
-      "claim": "verified",
+      "claim": "advisory",
       "claimedValue": "chicago-notes",
       "authority": "program-page",
-      "sourceId": "effectus-pravilnik-2023",
+      "sourceId": "effectus-upute-2024",
       "quoteNamesStyle": false
     },
     {
@@ -194,7 +194,7 @@
     {
       "profileId": "mef-diplomski",
       "token": "harvard",
-      "claim": "verified",
+      "claim": "advisory",
       "claimedValue": "harvard",
       "authority": "program-page",
       "sourceId": "mef-pravilnik-diplomski-2023",
@@ -407,28 +407,28 @@
     {
       "profileId": "effectus-diplomski",
       "token": "chicago-notes",
-      "claim": "verified",
+      "claim": "advisory",
       "claimedValue": "chicago-notes",
       "authority": "program-page",
-      "sourceId": "effectus-pravilnik-2023",
+      "sourceId": "effectus-upute-2024",
       "quoteNamesStyle": false
     },
     {
       "profileId": "effectus-seminarski",
       "token": "chicago-notes",
-      "claim": "verified",
+      "claim": "advisory",
       "claimedValue": "chicago-notes",
       "authority": "program-page",
-      "sourceId": "effectus-pravilnik-2023",
+      "sourceId": "effectus-upute-2024",
       "quoteNamesStyle": false
     },
     {
       "profileId": "effectus-zavrsni",
       "token": "chicago-notes",
-      "claim": "verified",
+      "claim": "advisory",
       "claimedValue": "chicago-notes",
       "authority": "program-page",
-      "sourceId": "effectus-pravilnik-2023",
+      "sourceId": "effectus-upute-2024",
       "quoteNamesStyle": false
     },
     {
@@ -1166,7 +1166,7 @@
       "claim": "verified",
       "claimedValue": "harvard",
       "authority": "binding",
-      "sourceId": "ftrr-pravilnik-zavrsni-diplomski",
+      "sourceId": "ftrr-upute-2026",
       "quoteNamesStyle": true
     },
     {
@@ -1184,7 +1184,7 @@
       "claim": "verified",
       "claimedValue": "harvard",
       "authority": "binding",
-      "sourceId": "ftrr-pravilnik-zavrsni-diplomski",
+      "sourceId": "ftrr-upute-2026",
       "quoteNamesStyle": true
     },
     {
@@ -1424,7 +1424,7 @@
     {
       "profileId": "mef-diplomski",
       "token": "harvard",
-      "claim": "verified",
+      "claim": "advisory",
       "claimedValue": "harvard",
       "authority": "program-page",
       "sourceId": "mef-pravilnik-diplomski-2023",
@@ -2529,7 +2529,7 @@
       "quoteNamesStyle": true
     }
   ],
-  "generatedAt": "2026-12-25T04:48:44.072Z",
-  "generatedFromCommit": "60e1e6654c5a40decd5294d10888709eb4f51f45",
+  "generatedAt": "2026-12-27T18:02:10.002Z",
+  "generatedFromCommit": "77c1f52f143a30e274db9a1aa22747605d99c02c",
   "generator": "npm run citation-claim-coverage"
 }

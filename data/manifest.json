@@ -72,12 +72,12 @@
   {
     "name": "SOURCE_REGISTRY",
     "file": "data/sources/source-registry.json",
-    "entries": 1884
+    "entries": 1887
   },
   {
     "name": "VERIFICATION_LEDGER",
     "file": "data/verification/ledger.json",
-    "entries": 12633
+    "entries": 12707
   },
   {
     "name": "LAW_DRAFTS",
@@ -92,7 +92,7 @@
   {
     "name": "TITLE_PAGE_TEMPLATES",
     "file": "data/title-pages/templates.json",
-    "entries": 203
+    "entries": 204
   },
   {
     "name": "DECLARATION_TEMPLATES",

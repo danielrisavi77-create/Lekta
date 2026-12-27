@@ -1774,8 +1774,8 @@
       "status": "verified",
       "fixerId": "paper-size-fixer",
       "autoFixable": true,
-      "sourcePage": "Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4)",
-      "lastVerified": "2026-07-02"
+      "sourcePage": "tč. 4 Tehnički detalji (str. 4)",
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "effectus-diplomski--margins",
@@ -1784,8 +1784,8 @@
       "status": "verified",
       "fixerId": "margins-fixer",
       "autoFixable": true,
-      "sourcePage": "Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4)",
-      "lastVerified": "2026-07-02"
+      "sourcePage": "tč. 4 Tehnički detalji (str. 4)",
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "effectus-diplomski--font",
@@ -1794,8 +1794,8 @@
       "status": "verified",
       "fixerId": "font-fixer",
       "autoFixable": true,
-      "sourcePage": "Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4)",
-      "lastVerified": "2026-07-02"
+      "sourcePage": "tč. 4 Tehnički detalji (str. 4)",
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "effectus-diplomski--font-size",
@@ -1804,8 +1804,8 @@
       "status": "verified",
       "fixerId": "font-fixer",
       "autoFixable": true,
-      "sourcePage": "Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4)",
-      "lastVerified": "2026-07-02"
+      "sourcePage": "tč. 4 Tehnički detalji (str. 4)",
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "effectus-diplomski--justify",
@@ -1814,8 +1814,8 @@
       "status": "verified",
       "fixerId": "alignment-fixer",
       "autoFixable": true,
-      "sourcePage": "Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4)",
-      "lastVerified": "2026-07-02"
+      "sourcePage": "tč. 4 Tehnički detalji (str. 4)",
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "effectus-diplomski--line-spacing",
@@ -1824,15 +1824,15 @@
       "status": "verified",
       "fixerId": "line-spacing-fixer",
       "autoFixable": true,
-      "sourcePage": "Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4)",
-      "lastVerified": "2026-07-02"
+      "sourcePage": "tč. 4 Tehnički detalji (str. 4)",
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "effectus-diplomski--element-caption-rules",
       "checkId": "element-caption-rules",
       "status": "verified",
-      "sourceId": "effectus-pravilnik-2023",
-      "sourcePage": "Upute (Prilog 1), tč. 5.8.2. Izvori slika, shema i tablica",
+      "sourceId": "effectus-upute-2024",
+      "sourcePage": "tč. 6.8.2 Izvori slika, shema i tablica (str. 13)",
       "quote": "Iznad slike/sheme/tablice navodi se broj slike/sheme/tablice i njezin naslov.",
       "value": {
         "captionPosition": {
@@ -1850,7 +1850,7 @@
       "status": "verified",
       "fixerId": "paper-size-fixer",
       "autoFixable": true,
-      "sourcePage": "Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4)",
+      "sourcePage": "tč. 4 Tehnički detalji (str. 4)",
       "lastVerified": "2026-12-27"
     },
     {
@@ -1860,7 +1860,7 @@
       "status": "verified",
       "fixerId": "margins-fixer",
       "autoFixable": true,
-      "sourcePage": "Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4)",
+      "sourcePage": "tč. 4 Tehnički detalji (str. 4)",
       "lastVerified": "2026-12-27"
     },
     {
@@ -1870,7 +1870,7 @@
       "status": "verified",
       "fixerId": "font-fixer",
       "autoFixable": true,
-      "sourcePage": "Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4)",
+      "sourcePage": "tč. 4 Tehnički detalji (str. 4)",
       "lastVerified": "2026-12-27"
     },
     {
@@ -1880,7 +1880,7 @@
       "status": "verified",
       "fixerId": "font-fixer",
       "autoFixable": true,
-      "sourcePage": "Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4)",
+      "sourcePage": "tč. 4 Tehnički detalji (str. 4)",
       "lastVerified": "2026-12-27"
     },
     {
@@ -1890,7 +1890,7 @@
       "status": "verified",
       "fixerId": "alignment-fixer",
       "autoFixable": true,
-      "sourcePage": "Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4)",
+      "sourcePage": "tč. 4 Tehnički detalji (str. 4)",
       "lastVerified": "2026-12-27"
     },
     {
@@ -1900,15 +1900,15 @@
       "status": "verified",
       "fixerId": "line-spacing-fixer",
       "autoFixable": true,
-      "sourcePage": "Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4)",
+      "sourcePage": "tč. 4 Tehnički detalji (str. 4)",
       "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "effectus-seminarski--element-caption-rules",
       "checkId": "element-caption-rules",
       "status": "verified",
-      "sourceId": "effectus-pravilnik-2023",
-      "sourcePage": "Upute (Prilog 1), tč. 5.8.2. Izvori slika, shema i tablica",
+      "sourceId": "effectus-upute-2024",
+      "sourcePage": "tč. 6.8.2 Izvori slika, shema i tablica (str. 13)",
       "quote": "Iznad slike/sheme/tablice navodi se broj slike/sheme/tablice i njezin naslov.",
       "value": {
         "captionPosition": {
@@ -1926,8 +1926,8 @@
       "status": "verified",
       "fixerId": "paper-size-fixer",
       "autoFixable": true,
-      "sourcePage": "Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4)",
-      "lastVerified": "2026-07-02"
+      "sourcePage": "tč. 4 Tehnički detalji (str. 4)",
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "effectus-zavrsni--margins",
@@ -1936,8 +1936,8 @@
       "status": "verified",
       "fixerId": "margins-fixer",
       "autoFixable": true,
-      "sourcePage": "Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4)",
-      "lastVerified": "2026-07-02"
+      "sourcePage": "tč. 4 Tehnički detalji (str. 4)",
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "effectus-zavrsni--font",
@@ -1946,8 +1946,8 @@
       "status": "verified",
       "fixerId": "font-fixer",
       "autoFixable": true,
-      "sourcePage": "Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4)",
-      "lastVerified": "2026-07-02"
+      "sourcePage": "tč. 4 Tehnički detalji (str. 4)",
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "effectus-zavrsni--font-size",
@@ -1956,8 +1956,8 @@
       "status": "verified",
       "fixerId": "font-fixer",
       "autoFixable": true,
-      "sourcePage": "Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4)",
-      "lastVerified": "2026-07-02"
+      "sourcePage": "tč. 4 Tehnički detalji (str. 4)",
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "effectus-zavrsni--justify",
@@ -1966,8 +1966,8 @@
       "status": "verified",
       "fixerId": "alignment-fixer",
       "autoFixable": true,
-      "sourcePage": "Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4)",
-      "lastVerified": "2026-07-02"
+      "sourcePage": "tč. 4 Tehnički detalji (str. 4)",
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "effectus-zavrsni--line-spacing",
@@ -1976,15 +1976,15 @@
       "status": "verified",
       "fixerId": "line-spacing-fixer",
       "autoFixable": true,
-      "sourcePage": "Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4)",
-      "lastVerified": "2026-07-02"
+      "sourcePage": "tč. 4 Tehnički detalji (str. 4)",
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "effectus-zavrsni--element-caption-rules",
       "checkId": "element-caption-rules",
       "status": "verified",
-      "sourceId": "effectus-pravilnik-2023",
-      "sourcePage": "Upute (Prilog 1), tč. 5.8.2. Izvori slika, shema i tablica",
+      "sourceId": "effectus-upute-2024",
+      "sourcePage": "tč. 6.8.2 Izvori slika, shema i tablica (str. 13)",
       "quote": "Iznad slike/sheme/tablice navodi se broj slike/sheme/tablice i njezin naslov.",
       "value": {
         "captionPosition": {
@@ -11345,8 +11345,8 @@
       "status": "verified",
       "fixerId": "font-fixer",
       "autoFixable": true,
-      "sourcePage": "Clanak 29., stavak 2",
-      "lastVerified": "2026-07-27"
+      "sourcePage": "tč. 2 (str. 1)",
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "ftrr-diplomski--font-size",
@@ -11355,8 +11355,8 @@
       "status": "verified",
       "fixerId": "font-fixer",
       "autoFixable": true,
-      "sourcePage": "Clanak 29., stavak 2",
-      "lastVerified": "2026-07-27"
+      "sourcePage": "tč. 2 (str. 1)",
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "ftrr-diplomski--line-spacing",
@@ -11365,8 +11365,8 @@
       "status": "verified",
       "fixerId": "line-spacing-fixer",
       "autoFixable": true,
-      "sourcePage": "Clanak 29., stavak 2",
-      "lastVerified": "2026-07-27"
+      "sourcePage": "tč. 2 (str. 1)",
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "ftrr-diplomski--margins",
@@ -11375,8 +11375,8 @@
       "status": "verified",
       "fixerId": "margins-fixer",
       "autoFixable": true,
-      "sourcePage": "Clanak 29., stavak 2",
-      "lastVerified": "2026-07-27"
+      "sourcePage": "tč. 2 (str. 1)",
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "ftrr-diplomski--paper-size",
@@ -11385,15 +11385,15 @@
       "status": "verified",
       "fixerId": "paper-size-fixer",
       "autoFixable": true,
-      "sourcePage": "Clanak 12., stavak 1",
-      "lastVerified": "2026-07-27"
+      "sourcePage": "tč. 3 (str. 1)",
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "ftrr-diplomski--element-caption-rules",
       "checkId": "element-caption-rules",
       "status": "verified",
-      "sourceId": "ftrr-pravilnik-zavrsni-diplomski",
-      "sourcePage": "čl. 24. st. 5.",
+      "sourceId": "ftrr-upute-2026",
+      "sourcePage": "tč. 4, Popis tablica (str. 4)",
       "quote": "Naslov tablice, slike, sheme, grafikona i formule se piše iznad same tablice, izvor ispod.",
       "value": {
         "captionPosition": {
@@ -11463,8 +11463,8 @@
       "status": "verified",
       "fixerId": "font-fixer",
       "autoFixable": true,
-      "sourcePage": "Clanak 29., stavak 2",
-      "lastVerified": "2026-07-27"
+      "sourcePage": "tč. 2 (str. 1)",
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "ftrr-zavrsni--font-size",
@@ -11473,8 +11473,8 @@
       "status": "verified",
       "fixerId": "font-fixer",
       "autoFixable": true,
-      "sourcePage": "Clanak 29., stavak 2",
-      "lastVerified": "2026-07-27"
+      "sourcePage": "tč. 2 (str. 1)",
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "ftrr-zavrsni--line-spacing",
@@ -11483,8 +11483,8 @@
       "status": "verified",
       "fixerId": "line-spacing-fixer",
       "autoFixable": true,
-      "sourcePage": "Clanak 29., stavak 2",
-      "lastVerified": "2026-07-27"
+      "sourcePage": "tč. 2 (str. 1)",
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "ftrr-zavrsni--margins",
@@ -11493,8 +11493,8 @@
       "status": "verified",
       "fixerId": "margins-fixer",
       "autoFixable": true,
-      "sourcePage": "Clanak 29., stavak 2",
-      "lastVerified": "2026-07-27"
+      "sourcePage": "tč. 2 (str. 1)",
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "ftrr-zavrsni--paper-size",
@@ -11503,15 +11503,15 @@
       "status": "verified",
       "fixerId": "paper-size-fixer",
       "autoFixable": true,
-      "sourcePage": "Clanak 12., stavak 1",
-      "lastVerified": "2026-07-27"
+      "sourcePage": "tč. 3 (str. 1)",
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "ftrr-zavrsni--element-caption-rules",
       "checkId": "element-caption-rules",
       "status": "verified",
-      "sourceId": "ftrr-pravilnik-zavrsni-diplomski",
-      "sourcePage": "čl. 24. st. 5.",
+      "sourceId": "ftrr-upute-2026",
+      "sourcePage": "tč. 4, Popis tablica (str. 4)",
       "quote": "Naslov tablice, slike, sheme, grafikona i formule se piše iznad same tablice, izvor ispod.",
       "value": {
         "captionPosition": {

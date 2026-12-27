@@ -28,7 +28,7 @@ pravilo nije vezano uz potvrdjen izvor - ne nagadja se.
 - profila: **2191**
 - s popravkom po UPUTI FAKULTETA: **464**
 - samo univerzalna higijena (prazni odlomci), bez potvrdjenih tehnickih pravila: **1727**
-- ukupno stavki recepta: **6798**
+- ukupno stavki recepta: **6800**
 
 Sto se NE popravlja automatski: sadrzaj, argument, citati i literatura (osim provjere
 postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
@@ -554,12 +554,12 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
-| Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Pravilnik o izradi i obrani završnog i diplomskog rada s Uputama (Effectus, 2023)](https://effectus.com.hr/wp-content/uploads/2023/03/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada_2023.pdf) | Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4) |
-| Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Pravilnik o izradi i obrani završnog i diplomskog rada s Uputama (Effectus, 2023)](https://effectus.com.hr/wp-content/uploads/2023/03/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada_2023.pdf) | Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4) |
-| Vrsta slova | `font-fixer` | Times New Roman | [Pravilnik o izradi i obrani završnog i diplomskog rada s Uputama (Effectus, 2023)](https://effectus.com.hr/wp-content/uploads/2023/03/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada_2023.pdf) | Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4) |
-| Velicina slova | `font-fixer` | 12 pt | [Pravilnik o izradi i obrani završnog i diplomskog rada s Uputama (Effectus, 2023)](https://effectus.com.hr/wp-content/uploads/2023/03/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada_2023.pdf) | Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4) |
-| Obostrano poravnanje | `alignment-fixer` | obostrano | [Pravilnik o izradi i obrani završnog i diplomskog rada s Uputama (Effectus, 2023)](https://effectus.com.hr/wp-content/uploads/2023/03/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada_2023.pdf) | Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4) |
-| Prored | `line-spacing-fixer` | prored 1,15 | [Pravilnik o izradi i obrani završnog i diplomskog rada s Uputama (Effectus, 2023)](https://effectus.com.hr/wp-content/uploads/2023/03/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada_2023.pdf) | Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4) |
+| Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Upute za pisanje stručnih seminarskih, završnih i diplomskih radova (Effectus, studeni 2024)](https://effectus.com.hr/wp-content/uploads/2025/03/Upute-za-pisanje-strucnih-seminarskih-zavrsnih-i-diplomskih-radova.pdf) | tč. 4 Tehnički detalji (str. 4) |
+| Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za pisanje stručnih seminarskih, završnih i diplomskih radova (Effectus, studeni 2024)](https://effectus.com.hr/wp-content/uploads/2025/03/Upute-za-pisanje-strucnih-seminarskih-zavrsnih-i-diplomskih-radova.pdf) | tč. 4 Tehnički detalji (str. 4) |
+| Vrsta slova | `font-fixer` | Times New Roman | [Upute za pisanje stručnih seminarskih, završnih i diplomskih radova (Effectus, studeni 2024)](https://effectus.com.hr/wp-content/uploads/2025/03/Upute-za-pisanje-strucnih-seminarskih-zavrsnih-i-diplomskih-radova.pdf) | tč. 4 Tehnički detalji (str. 4) |
+| Velicina slova | `font-fixer` | 12 pt | [Upute za pisanje stručnih seminarskih, završnih i diplomskih radova (Effectus, studeni 2024)](https://effectus.com.hr/wp-content/uploads/2025/03/Upute-za-pisanje-strucnih-seminarskih-zavrsnih-i-diplomskih-radova.pdf) | tč. 4 Tehnički detalji (str. 4) |
+| Obostrano poravnanje | `alignment-fixer` | obostrano | [Upute za pisanje stručnih seminarskih, završnih i diplomskih radova (Effectus, studeni 2024)](https://effectus.com.hr/wp-content/uploads/2025/03/Upute-za-pisanje-strucnih-seminarskih-zavrsnih-i-diplomskih-radova.pdf) | tč. 4 Tehnički detalji (str. 4) |
+| Prored | `line-spacing-fixer` | prored 1,15 | [Upute za pisanje stručnih seminarskih, završnih i diplomskih radova (Effectus, studeni 2024)](https://effectus.com.hr/wp-content/uploads/2025/03/Upute-za-pisanje-strucnih-seminarskih-zavrsnih-i-diplomskih-radova.pdf) | tč. 4 Tehnički detalji (str. 4) |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
@@ -569,12 +569,12 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
-| Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Pravilnik o izradi i obrani završnog i diplomskog rada s Uputama (Effectus, 2023)](https://effectus.com.hr/wp-content/uploads/2023/03/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada_2023.pdf) | Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4) |
-| Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Pravilnik o izradi i obrani završnog i diplomskog rada s Uputama (Effectus, 2023)](https://effectus.com.hr/wp-content/uploads/2023/03/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada_2023.pdf) | Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4) |
-| Vrsta slova | `font-fixer` | Times New Roman | [Pravilnik o izradi i obrani završnog i diplomskog rada s Uputama (Effectus, 2023)](https://effectus.com.hr/wp-content/uploads/2023/03/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada_2023.pdf) | Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4) |
-| Velicina slova | `font-fixer` | 12 pt | [Pravilnik o izradi i obrani završnog i diplomskog rada s Uputama (Effectus, 2023)](https://effectus.com.hr/wp-content/uploads/2023/03/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada_2023.pdf) | Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4) |
-| Obostrano poravnanje | `alignment-fixer` | obostrano | [Pravilnik o izradi i obrani završnog i diplomskog rada s Uputama (Effectus, 2023)](https://effectus.com.hr/wp-content/uploads/2023/03/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada_2023.pdf) | Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4) |
-| Prored | `line-spacing-fixer` | prored 1,15 | [Pravilnik o izradi i obrani završnog i diplomskog rada s Uputama (Effectus, 2023)](https://effectus.com.hr/wp-content/uploads/2023/03/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada_2023.pdf) | Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4) |
+| Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Upute za pisanje stručnih seminarskih, završnih i diplomskih radova (Effectus, studeni 2024)](https://effectus.com.hr/wp-content/uploads/2025/03/Upute-za-pisanje-strucnih-seminarskih-zavrsnih-i-diplomskih-radova.pdf) | tč. 4 Tehnički detalji (str. 4) |
+| Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za pisanje stručnih seminarskih, završnih i diplomskih radova (Effectus, studeni 2024)](https://effectus.com.hr/wp-content/uploads/2025/03/Upute-za-pisanje-strucnih-seminarskih-zavrsnih-i-diplomskih-radova.pdf) | tč. 4 Tehnički detalji (str. 4) |
+| Vrsta slova | `font-fixer` | Times New Roman | [Upute za pisanje stručnih seminarskih, završnih i diplomskih radova (Effectus, studeni 2024)](https://effectus.com.hr/wp-content/uploads/2025/03/Upute-za-pisanje-strucnih-seminarskih-zavrsnih-i-diplomskih-radova.pdf) | tč. 4 Tehnički detalji (str. 4) |
+| Velicina slova | `font-fixer` | 12 pt | [Upute za pisanje stručnih seminarskih, završnih i diplomskih radova (Effectus, studeni 2024)](https://effectus.com.hr/wp-content/uploads/2025/03/Upute-za-pisanje-strucnih-seminarskih-zavrsnih-i-diplomskih-radova.pdf) | tč. 4 Tehnički detalji (str. 4) |
+| Obostrano poravnanje | `alignment-fixer` | obostrano | [Upute za pisanje stručnih seminarskih, završnih i diplomskih radova (Effectus, studeni 2024)](https://effectus.com.hr/wp-content/uploads/2025/03/Upute-za-pisanje-strucnih-seminarskih-zavrsnih-i-diplomskih-radova.pdf) | tč. 4 Tehnički detalji (str. 4) |
+| Prored | `line-spacing-fixer` | prored 1,15 | [Upute za pisanje stručnih seminarskih, završnih i diplomskih radova (Effectus, studeni 2024)](https://effectus.com.hr/wp-content/uploads/2025/03/Upute-za-pisanje-strucnih-seminarskih-zavrsnih-i-diplomskih-radova.pdf) | tč. 4 Tehnički detalji (str. 4) |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
@@ -584,12 +584,12 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
-| Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Pravilnik o izradi i obrani završnog i diplomskog rada s Uputama (Effectus, 2023)](https://effectus.com.hr/wp-content/uploads/2023/03/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada_2023.pdf) | Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4) |
-| Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Pravilnik o izradi i obrani završnog i diplomskog rada s Uputama (Effectus, 2023)](https://effectus.com.hr/wp-content/uploads/2023/03/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada_2023.pdf) | Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4) |
-| Vrsta slova | `font-fixer` | Times New Roman | [Pravilnik o izradi i obrani završnog i diplomskog rada s Uputama (Effectus, 2023)](https://effectus.com.hr/wp-content/uploads/2023/03/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada_2023.pdf) | Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4) |
-| Velicina slova | `font-fixer` | 12 pt | [Pravilnik o izradi i obrani završnog i diplomskog rada s Uputama (Effectus, 2023)](https://effectus.com.hr/wp-content/uploads/2023/03/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada_2023.pdf) | Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4) |
-| Obostrano poravnanje | `alignment-fixer` | obostrano | [Pravilnik o izradi i obrani završnog i diplomskog rada s Uputama (Effectus, 2023)](https://effectus.com.hr/wp-content/uploads/2023/03/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada_2023.pdf) | Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4) |
-| Prored | `line-spacing-fixer` | prored 1,15 | [Pravilnik o izradi i obrani završnog i diplomskog rada s Uputama (Effectus, 2023)](https://effectus.com.hr/wp-content/uploads/2023/03/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada_2023.pdf) | Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4) |
+| Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Upute za pisanje stručnih seminarskih, završnih i diplomskih radova (Effectus, studeni 2024)](https://effectus.com.hr/wp-content/uploads/2025/03/Upute-za-pisanje-strucnih-seminarskih-zavrsnih-i-diplomskih-radova.pdf) | tč. 4 Tehnički detalji (str. 4) |
+| Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za pisanje stručnih seminarskih, završnih i diplomskih radova (Effectus, studeni 2024)](https://effectus.com.hr/wp-content/uploads/2025/03/Upute-za-pisanje-strucnih-seminarskih-zavrsnih-i-diplomskih-radova.pdf) | tč. 4 Tehnički detalji (str. 4) |
+| Vrsta slova | `font-fixer` | Times New Roman | [Upute za pisanje stručnih seminarskih, završnih i diplomskih radova (Effectus, studeni 2024)](https://effectus.com.hr/wp-content/uploads/2025/03/Upute-za-pisanje-strucnih-seminarskih-zavrsnih-i-diplomskih-radova.pdf) | tč. 4 Tehnički detalji (str. 4) |
+| Velicina slova | `font-fixer` | 12 pt | [Upute za pisanje stručnih seminarskih, završnih i diplomskih radova (Effectus, studeni 2024)](https://effectus.com.hr/wp-content/uploads/2025/03/Upute-za-pisanje-strucnih-seminarskih-zavrsnih-i-diplomskih-radova.pdf) | tč. 4 Tehnički detalji (str. 4) |
+| Obostrano poravnanje | `alignment-fixer` | obostrano | [Upute za pisanje stručnih seminarskih, završnih i diplomskih radova (Effectus, studeni 2024)](https://effectus.com.hr/wp-content/uploads/2025/03/Upute-za-pisanje-strucnih-seminarskih-zavrsnih-i-diplomskih-radova.pdf) | tč. 4 Tehnički detalji (str. 4) |
+| Prored | `line-spacing-fixer` | prored 1,15 | [Upute za pisanje stručnih seminarskih, završnih i diplomskih radova (Effectus, studeni 2024)](https://effectus.com.hr/wp-content/uploads/2025/03/Upute-za-pisanje-strucnih-seminarskih-zavrsnih-i-diplomskih-radova.pdf) | tč. 4 Tehnički detalji (str. 4) |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
@@ -2755,12 +2755,13 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
-| Font | `font-fixer` | Times New Roman | [Pravilnik o završnom i diplomskom radu, pročišćen tekst 2024 (FTRR Požega)](https://ftrr.hr/images/Dokumenti/propisi/2024/08-01/pravilnik-o-zavrnom-diplomskom-radu.pdf) | Clanak 29., stavak 2 |
-| Velicina slova | `font-fixer` | 12 pt | [Pravilnik o završnom i diplomskom radu, pročišćen tekst 2024 (FTRR Požega)](https://ftrr.hr/images/Dokumenti/propisi/2024/08-01/pravilnik-o-zavrnom-diplomskom-radu.pdf) | Clanak 29., stavak 2 |
-| Prored | `line-spacing-fixer` | prored 1,5 | [Pravilnik o završnom i diplomskom radu, pročišćen tekst 2024 (FTRR Požega)](https://ftrr.hr/images/Dokumenti/propisi/2024/08-01/pravilnik-o-zavrnom-diplomskom-radu.pdf) | Clanak 29., stavak 2 |
-| Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Pravilnik o završnom i diplomskom radu, pročišćen tekst 2024 (FTRR Požega)](https://ftrr.hr/images/Dokumenti/propisi/2024/08-01/pravilnik-o-zavrnom-diplomskom-radu.pdf) | Clanak 29., stavak 2 |
-| Format papira A4 | `paper-size-fixer` | 21 x 29,7 cm | [Pravilnik o završnom i diplomskom radu, pročišćen tekst 2024 (FTRR Požega)](https://ftrr.hr/images/Dokumenti/propisi/2024/08-01/pravilnik-o-zavrnom-diplomskom-radu.pdf) | Clanak 12., stavak 1 |
+| Font | `font-fixer` | Times New Roman | [Upute za izradu završnog/diplomskog rada (Prilog 1 Pravilnika, FTRR Požega, studeni 2026)](https://www.ftrr.hr/images/Dokumenti/propisi/2026/20-11/prilog-1--upute-za-izradu-zavrsnogdiplomskog-rada.pdf) | tč. 2 (str. 1) |
+| Velicina slova | `font-fixer` | 12 pt | [Upute za izradu završnog/diplomskog rada (Prilog 1 Pravilnika, FTRR Požega, studeni 2026)](https://www.ftrr.hr/images/Dokumenti/propisi/2026/20-11/prilog-1--upute-za-izradu-zavrsnogdiplomskog-rada.pdf) | tč. 2 (str. 1) |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Upute za izradu završnog/diplomskog rada (Prilog 1 Pravilnika, FTRR Požega, studeni 2026)](https://www.ftrr.hr/images/Dokumenti/propisi/2026/20-11/prilog-1--upute-za-izradu-zavrsnogdiplomskog-rada.pdf) | tč. 2 (str. 1) |
+| Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za izradu završnog/diplomskog rada (Prilog 1 Pravilnika, FTRR Požega, studeni 2026)](https://www.ftrr.hr/images/Dokumenti/propisi/2026/20-11/prilog-1--upute-za-izradu-zavrsnogdiplomskog-rada.pdf) | tč. 2 (str. 1) |
+| Format papira A4 | `paper-size-fixer` | 21 x 29,7 cm | [Upute za izradu završnog/diplomskog rada (Prilog 1 Pravilnika, FTRR Požega, studeni 2026)](https://www.ftrr.hr/images/Dokumenti/propisi/2026/20-11/prilog-1--upute-za-izradu-zavrsnogdiplomskog-rada.pdf) | tč. 3 (str. 1) |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
+| Sadrzaj kao zivo TOC polje | `toc-field-fixer` | Word sam azurira sadrzaj<br><sub>Dokument ima naslov Sadrzaj, a jos nema zivo TOC polje. Nedestruktivno: rucne stavke se ne brisu.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
 #### FTRR Pozega, seminarski rad
@@ -2784,12 +2785,13 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
-| Font | `font-fixer` | Times New Roman | [Pravilnik o završnom i diplomskom radu, pročišćen tekst 2024 (FTRR Požega)](https://ftrr.hr/images/Dokumenti/propisi/2024/08-01/pravilnik-o-zavrnom-diplomskom-radu.pdf) | Clanak 29., stavak 2 |
-| Velicina slova | `font-fixer` | 12 pt | [Pravilnik o završnom i diplomskom radu, pročišćen tekst 2024 (FTRR Požega)](https://ftrr.hr/images/Dokumenti/propisi/2024/08-01/pravilnik-o-zavrnom-diplomskom-radu.pdf) | Clanak 29., stavak 2 |
-| Prored | `line-spacing-fixer` | prored 1,5 | [Pravilnik o završnom i diplomskom radu, pročišćen tekst 2024 (FTRR Požega)](https://ftrr.hr/images/Dokumenti/propisi/2024/08-01/pravilnik-o-zavrnom-diplomskom-radu.pdf) | Clanak 29., stavak 2 |
-| Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Pravilnik o završnom i diplomskom radu, pročišćen tekst 2024 (FTRR Požega)](https://ftrr.hr/images/Dokumenti/propisi/2024/08-01/pravilnik-o-zavrnom-diplomskom-radu.pdf) | Clanak 29., stavak 2 |
-| Format papira A4 | `paper-size-fixer` | 21 x 29,7 cm | [Pravilnik o završnom i diplomskom radu, pročišćen tekst 2024 (FTRR Požega)](https://ftrr.hr/images/Dokumenti/propisi/2024/08-01/pravilnik-o-zavrnom-diplomskom-radu.pdf) | Clanak 12., stavak 1 |
+| Font | `font-fixer` | Times New Roman | [Upute za izradu završnog/diplomskog rada (Prilog 1 Pravilnika, FTRR Požega, studeni 2026)](https://www.ftrr.hr/images/Dokumenti/propisi/2026/20-11/prilog-1--upute-za-izradu-zavrsnogdiplomskog-rada.pdf) | tč. 2 (str. 1) |
+| Velicina slova | `font-fixer` | 12 pt | [Upute za izradu završnog/diplomskog rada (Prilog 1 Pravilnika, FTRR Požega, studeni 2026)](https://www.ftrr.hr/images/Dokumenti/propisi/2026/20-11/prilog-1--upute-za-izradu-zavrsnogdiplomskog-rada.pdf) | tč. 2 (str. 1) |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Upute za izradu završnog/diplomskog rada (Prilog 1 Pravilnika, FTRR Požega, studeni 2026)](https://www.ftrr.hr/images/Dokumenti/propisi/2026/20-11/prilog-1--upute-za-izradu-zavrsnogdiplomskog-rada.pdf) | tč. 2 (str. 1) |
+| Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za izradu završnog/diplomskog rada (Prilog 1 Pravilnika, FTRR Požega, studeni 2026)](https://www.ftrr.hr/images/Dokumenti/propisi/2026/20-11/prilog-1--upute-za-izradu-zavrsnogdiplomskog-rada.pdf) | tč. 2 (str. 1) |
+| Format papira A4 | `paper-size-fixer` | 21 x 29,7 cm | [Upute za izradu završnog/diplomskog rada (Prilog 1 Pravilnika, FTRR Požega, studeni 2026)](https://www.ftrr.hr/images/Dokumenti/propisi/2026/20-11/prilog-1--upute-za-izradu-zavrsnogdiplomskog-rada.pdf) | tč. 3 (str. 1) |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
+| Sadrzaj kao zivo TOC polje | `toc-field-fixer` | Word sam azurira sadrzaj<br><sub>Dokument ima naslov Sadrzaj, a jos nema zivo TOC polje. Nedestruktivno: rucne stavke se ne brisu.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
 ### fzsri

@@ -69,10 +69,15 @@ const art = artifact as unknown as {
  * 2026-12-25: zapisi sa statusom `draft` i `retired` vise se ne broje kao tvrdnja, a artefakt je
  * ponovno izmjeren (zadnji put 2026-12-09). Verificirano 120, savjetodavno 46, bez tvrdnje 78; svi
  * pragovi su time strozi.
+ *
+ * 2026-12-27: `advisory` 46 -> 50 (agent, po nalogu vlasnika da upute potvrdjuje agent). Cetiri
+ * profila presla su iz `verified` jer izvor ne propisuje jedan stil: effectus-{zavrsni,diplomski,
+ * seminarski} (novi Pravilnik daje izbor izmedju dva sustava) i mef-diplomski (Pravilnik i
+ * prirucnik knjiznice traze razlicit stil). `verified` i `none` se istodobno strozu na izmjereno.
  */
-const MIN_VERIFIED = 120;
-const MAX_ADVISORY = 46;
-const MAX_NONE = 78;
+const MIN_VERIFIED = 123;
+const MAX_ADVISORY = 50;
+const MAX_NONE = 75;
 const MAX_CONTRADICTED = 0;
 
 /**

@@ -1198,13 +1198,13 @@
     "provenance": {
       "status": "official",
       "sourceIds": [
-        "effectus-pravilnik-2023"
+        "effectus-upute-2024"
       ],
-      "sourceUrl": "https://effectus.com.hr/wp-content/uploads/2023/03/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada_2023.pdf",
-      "sourceNote": "Primjer 3 Uputa uz Pravilnik (2023) propisuje vanjsku naslovnicu zavrsnog rada; oznaka ZAVRŠNI RAD dolazi prije naslova (teme).",
+      "sourceUrl": "https://effectus.com.hr/wp-content/uploads/2025/03/Upute-za-pisanje-strucnih-seminarskih-zavrsnih-i-diplomskih-radova.pdf",
+      "sourceNote": "Primjer 3 Uputa iz 2024. (Prilog 1 Pravilnika iz 2026.) propisuje vanjsku naslovnicu zavrsnog rada; oznaka ZAVRŠNI RAD dolazi prije naslova (teme).",
       "quote": "Primjer 3: Vanjska stranica naslovnice završnog rada ... ZAVRŠNI RAD (Times New Roman 18 Pt Bold- Center)",
-      "sourcePage": 28,
-      "verifiedAt": "2026-07-10"
+      "sourcePage": 19,
+      "verifiedAt": "2026-12-27"
     },
     "status": "verified",
     "elements": [
@@ -1267,7 +1267,7 @@
         "align": "center"
       }
     ],
-    "notes": "Vanjska naslovnica po Primjeru 3; oznaka vrste rada stoji iznad naslova (teme). Korice su obavezne po Tablici 1 (str. 18). Unutarnja stranica (Primjer 4, str. 29) sadrzi Predmet, Kandidat, Tema, Mentor, Znanstveno podrucje i Tematsko polje uz uvlaku 2,5 cm; nije podrzana u generatoru v1. Format papira A4 (napomena uz Primjer 4)."
+    "notes": "Vanjska naslovnica po Primjeru 3; oznaka vrste rada stoji iznad naslova (teme). Korice su obavezne po Tablici 1 (str. 6). Unutarnja stranica (Primjer 4, str. 20) sadrzi Predmet, Kandidat, Tema, Mentor, Znanstveno podrucje i Tematsko polje uz uvlaku 2,5 cm; nije podrzana u generatoru v1. Format papira A4 (napomena uz Primjer 4)."
   },
   {
     "id": "effectus-graduate",
@@ -1277,13 +1277,13 @@
     "provenance": {
       "status": "official",
       "sourceIds": [
-        "effectus-pravilnik-2023"
+        "effectus-upute-2024"
       ],
-      "sourceUrl": "https://effectus.com.hr/wp-content/uploads/2023/03/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada_2023.pdf",
-      "sourceNote": "Primjer 5 Uputa uz Pravilnik (2023) propisuje vanjsku naslovnicu diplomskog rada; oznaka DIPLOMSKI RAD dolazi prije naslova (teme).",
+      "sourceUrl": "https://effectus.com.hr/wp-content/uploads/2025/03/Upute-za-pisanje-strucnih-seminarskih-zavrsnih-i-diplomskih-radova.pdf",
+      "sourceNote": "Primjer 5 Uputa iz 2024. (Prilog 1 Pravilnika iz 2026.) propisuje vanjsku naslovnicu diplomskog rada; oznaka DIPLOMSKI RAD dolazi prije naslova (teme).",
       "quote": "Primjer 5: Vanjska stranica naslovnice specijalističkog diplomskog rada ... DIPLOMSKI RAD (Times New Roman 18 Pt Bold- Center)",
-      "sourcePage": 30,
-      "verifiedAt": "2026-07-10"
+      "sourcePage": 21,
+      "verifiedAt": "2026-12-27"
     },
     "status": "verified",
     "elements": [
@@ -1346,7 +1346,7 @@
         "align": "center"
       }
     ],
-    "notes": "Vanjska naslovnica po Primjeru 5 (specijalisticki diplomski strucni studij, oznaka na naslovnici je DIPLOMSKI RAD). Korice su obavezne po Tablici 1 (str. 18). Unutarnja stranica (Primjer 6, str. 31) sadrzi Predmet, Kandidat, Tema, Mentor, Znanstveno podrucje i Tematsko polje uz uvlaku 2,5 cm; nije podrzana u generatoru v1. Format papira A4 (napomena uz Primjer 6)."
+    "notes": "Vanjska naslovnica po Primjeru 5 (specijalisticki diplomski strucni studij, oznaka na naslovnici je DIPLOMSKI RAD). Korice su obavezne po Tablici 1 (str. 6). Unutarnja stranica (Primjer 6, str. 22) sadrzi Predmet, Kandidat, Tema, Mentor, Znanstveno podrucje i Tematsko polje uz uvlaku 2,5 cm; nije podrzana u generatoru v1. Format papira A4 (napomena uz Primjer 6)."
   },
   {
     "id": "effectus-seminar",
@@ -1356,13 +1356,13 @@
     "provenance": {
       "status": "official",
       "sourceIds": [
-        "effectus-pravilnik-2023"
+        "effectus-upute-2024"
       ],
-      "sourceUrl": "https://effectus.com.hr/wp-content/uploads/2023/03/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada_2023.pdf",
-      "sourceNote": "Primjer 1 Uputa uz Pravilnik (2023) propisuje vanjsku naslovnicu seminarskog rada; sve u Times New Roman bold centrirano.",
+      "sourceUrl": "https://effectus.com.hr/wp-content/uploads/2025/03/Upute-za-pisanje-strucnih-seminarskih-zavrsnih-i-diplomskih-radova.pdf",
+      "sourceNote": "Primjer 1 Uputa iz 2024. (Prilog 1 Pravilnika iz 2026.) propisuje vanjsku naslovnicu seminarskog rada; sve u Times New Roman bold centrirano.",
       "quote": "Primjer 1: Naslovna (vanjska) stranica seminarskog rada ... EFFECTUS veleučilište (Times New Roman 14 Pt Bold- Center)",
-      "sourcePage": 26,
-      "verifiedAt": "2026-07-10"
+      "sourcePage": 17,
+      "verifiedAt": "2026-12-27"
     },
     "status": "verified",
     "elements": [
@@ -1425,7 +1425,7 @@
         "align": "center"
       }
     ],
-    "notes": "Vanjska (naslovna) stranica po Primjeru 1. Unutarnja stranica (Primjer 2, str. 27) dodatno sadrzi Predmet, Mentor, Student, Maticni broj studenta i mjesec u datumu; nije podrzana u generatoru v1."
+    "notes": "Vanjska (naslovna) stranica po Primjeru 1. Unutarnja stranica (Primjer 2, str. 18) dodatno sadrzi Predmet, Mentor, Student, Maticni broj studenta i mjesec u datumu; nije podrzana u generatoru v1."
   },
   {
     "id": "efos-doctoral",
@@ -7704,71 +7704,185 @@
     "level": "final",
     "name": "Fakultet turizma i ruralnog razvoja u Požegi: završni rad",
     "provenance": {
-      "status": "derived",
-      "sourceNote": "Raspored izveden konsenzusom 3 javnih radova; nije sluzbeni predlozak.",
-      "evidencePids": [
-        "ftrr:15",
-        "ftrr:38",
-        "ftrr:6"
+      "status": "official",
+      "sourceIds": [
+        "ftrr-upute-2026"
       ],
-      "verifiedAt": "2026-07-10"
+      "sourceUrl": "https://www.ftrr.hr/images/Dokumenti/propisi/2026/20-11/prilog-1--upute-za-izradu-zavrsnogdiplomskog-rada.pdf",
+      "sourceNote": "Izgled vanjske stranice u Uputama iz 2026.; velicine slova ocitane iz predloska.",
+      "quote": "Izgled vanjske stranice završnog rada",
+      "sourcePage": 8,
+      "verifiedAt": "2026-12-27"
     },
     "status": "verified",
     "elements": [
       {
-        "role": "faculty",
-        "required": false,
-        "elementProvenance": "thesis-consensus",
+        "role": "university",
+        "required": true,
+        "elementProvenance": "official-template",
         "group": 0,
-        "confidence": 1,
+        "fixedText": "SVEUČILIŠTE JOSIPA JURJA STROSSMAYERA U OSIJEKU",
         "font": "Times New Roman",
-        "sizePt": 18,
+        "sizePt": 14,
         "bold": true,
         "uppercase": true,
-        "align": "right"
+        "align": "center"
+      },
+      {
+        "role": "faculty",
+        "required": true,
+        "elementProvenance": "official-template",
+        "group": 0,
+        "fixedText": "FAKULTET TURIZMA I RURALNOG RAZVOJA U POŽEGI",
+        "font": "Times New Roman",
+        "sizePt": 14,
+        "bold": true,
+        "uppercase": true,
+        "align": "center"
       },
       {
         "role": "author",
-        "required": false,
-        "elementProvenance": "thesis-consensus",
-        "group": 1
+        "required": true,
+        "elementProvenance": "official-template",
+        "group": 1,
+        "label": "Ime i prezime studenta, JMBAG",
+        "font": "Times New Roman",
+        "sizePt": 14,
+        "bold": true,
+        "uppercase": true,
+        "align": "center"
       },
       {
         "role": "title",
-        "required": false,
-        "elementProvenance": "thesis-consensus",
-        "group": 1,
-        "confidence": 1,
-        "font": "Times New Roman",
-        "sizePt": 18,
-        "bold": true,
-        "uppercase": true
-      },
-      {
-        "role": "worktype",
-        "required": false,
-        "elementProvenance": "thesis-consensus",
+        "required": true,
+        "elementProvenance": "official-template",
         "group": 2,
-        "confidence": 1,
+        "label": "Naziv teme",
         "font": "Times New Roman",
         "sizePt": 20,
         "bold": true,
-        "uppercase": true
+        "uppercase": true,
+        "align": "center"
+      },
+      {
+        "role": "worktype",
+        "required": true,
+        "elementProvenance": "official-template",
+        "group": 3,
+        "fixedText": "ZAVRŠNI RAD",
+        "font": "Times New Roman",
+        "sizePt": 20,
+        "bold": true,
+        "uppercase": true,
+        "align": "center"
       },
       {
         "role": "placeyear",
-        "required": false,
-        "elementProvenance": "thesis-consensus",
-        "group": 3,
-        "confidence": 1,
+        "required": true,
+        "elementProvenance": "official-template",
+        "group": 4,
+        "label": "Požega, godina",
         "font": "Times New Roman",
-        "sizePt": 14
+        "sizePt": 14,
+        "bold": true,
+        "uppercase": false,
+        "align": "center"
       }
     ],
-    "derivation": {
-      "samples": 3,
-      "conflicts": []
-    }
+    "notes": "Vanjska stranica (korica); izmedu fakulteta i imena stoji logotip Fakulteta, koji student dodaje sam. Unutarnja naslovnica (str. 10) dodatno trazi vrstu i naziv studija, kolegij i mentora; nije podrzana u generatoru v1."
+  },
+  {
+    "id": "ftrr-graduate",
+    "unitId": "ftrr",
+    "level": "graduate",
+    "name": "Fakultet turizma i ruralnog razvoja u Požegi: diplomski rad",
+    "provenance": {
+      "status": "official",
+      "sourceIds": [
+        "ftrr-upute-2026"
+      ],
+      "sourceUrl": "https://www.ftrr.hr/images/Dokumenti/propisi/2026/20-11/prilog-1--upute-za-izradu-zavrsnogdiplomskog-rada.pdf",
+      "sourceNote": "Izgled vanjske stranice u Uputama iz 2026.; velicine slova ocitane iz predloska.",
+      "quote": "Izgled vanjske stranice diplomskog rada",
+      "sourcePage": 9,
+      "verifiedAt": "2026-12-27"
+    },
+    "status": "verified",
+    "elements": [
+      {
+        "role": "university",
+        "required": true,
+        "elementProvenance": "official-template",
+        "group": 0,
+        "fixedText": "SVEUČILIŠTE JOSIPA JURJA STROSSMAYERA U OSIJEKU",
+        "font": "Times New Roman",
+        "sizePt": 14,
+        "bold": true,
+        "uppercase": true,
+        "align": "center"
+      },
+      {
+        "role": "faculty",
+        "required": true,
+        "elementProvenance": "official-template",
+        "group": 0,
+        "fixedText": "FAKULTET TURIZMA I RURALNOG RAZVOJA U POŽEGI",
+        "font": "Times New Roman",
+        "sizePt": 14,
+        "bold": true,
+        "uppercase": true,
+        "align": "center"
+      },
+      {
+        "role": "author",
+        "required": true,
+        "elementProvenance": "official-template",
+        "group": 1,
+        "label": "Ime i prezime studenta, JMBAG",
+        "font": "Times New Roman",
+        "sizePt": 14,
+        "bold": true,
+        "uppercase": true,
+        "align": "center"
+      },
+      {
+        "role": "title",
+        "required": true,
+        "elementProvenance": "official-template",
+        "group": 2,
+        "label": "Naziv teme",
+        "font": "Times New Roman",
+        "sizePt": 20,
+        "bold": true,
+        "uppercase": true,
+        "align": "center"
+      },
+      {
+        "role": "worktype",
+        "required": true,
+        "elementProvenance": "official-template",
+        "group": 3,
+        "fixedText": "DIPLOMSKI RAD",
+        "font": "Times New Roman",
+        "sizePt": 20,
+        "bold": true,
+        "uppercase": true,
+        "align": "center"
+      },
+      {
+        "role": "placeyear",
+        "required": true,
+        "elementProvenance": "official-template",
+        "group": 4,
+        "label": "Požega, godina",
+        "font": "Times New Roman",
+        "sizePt": 14,
+        "bold": true,
+        "uppercase": false,
+        "align": "center"
+      }
+    ],
+    "notes": "Vanjska stranica (korica); izmedu fakulteta i imena stoji logotip Fakulteta, koji student dodaje sam. Unutarnja naslovnica (str. 11) dodatno trazi vrstu i naziv studija, kolegij i mentora; nije podrzana u generatoru v1."
   },
   {
     "id": "fzsri-final",
