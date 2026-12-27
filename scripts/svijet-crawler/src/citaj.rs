@@ -24,7 +24,7 @@ pub fn stranica(html: &str, osnova: &Url) -> Stranica {
     let s = |x: &str| Selector::parse(x).expect("izbornik");
     let osnova = d.select(&s("base[href]")).next().and_then(|b| osnova.join(b.value().attr("href")?).ok()).unwrap_or_else(|| osnova.clone());
     let naslov = d.select(&s("title")).next().map(|t| t.text().collect::<String>()).unwrap_or_default();
-    let veze = d.select(&s("a[href]")).take(4000).filter_map(|a| {
+    let mut veze: Vec<(Url, String)> = d.select(&s("a[href]")).take(4000).filter_map(|a| {
         let mut u = osnova.join(a.value().attr("href")?.trim()).ok()?;
         if !matches!(u.scheme(), "http" | "https") { return None }
         u.set_fragment(None);
@@ -32,6 +32,8 @@ pub fn stranica(html: &str, osnova: &Url) -> Stranica {
         for k in ["title", "aria-label"] { if let Some(v) = a.value().attr(k) { t.push(' '); t.push_str(v) } }
         Some((u, t.split_whitespace().collect::<Vec<_>>().join(" ").chars().take(200).collect()))
     }).collect();
+    let dodatne = iz_podataka(html, &osnova, &veze);
+    veze.extend(dodatne);
     // Dokument prikazan u samoj stranici nema poveznicu ni naziv.
     let umetnuto = d.select(&s("embed[src], iframe[src], object[data]")).filter_map(|e| osnova.join(e.value().attr("src").or(e.value().attr("data"))?.trim()).ok()).filter(|u| matches!(u.scheme(), "http" | "https")).take(3).collect();
     let mut tekst = String::new();
@@ -52,6 +54,35 @@ pub fn mapa(b: &[u8]) -> (bool, Vec<String>) {
     let t = String::from_utf8_lossy(b);
     let adrese = t.split("<loc>").skip(1).take(50_000).filter_map(|x| x.split("</loc>").next()).map(|x| x.trim().trim_start_matches("<![CDATA[").trim_end_matches("]]>").replace("&amp;", "&")).collect();
     (t.contains("<sitemapindex"), adrese)
+}
+
+/// Stranice kojih u HTML-u nema kao poveznica: web slozen u pregledniku nosi cijeli izbornik (`id`, `slug`) u podacima
+/// stranice. Vrijedi samo oblik adrese koji ista stranica vec koristi u nekoj poveznici (`/slug/id` ili `/slug`).
+fn iz_podataka(html: &str, osnova: &Url, veze: &[(Url, String)]) -> Vec<(Url, String)> {
+    let mut stavke = Vec::<(String, String, String)>::new();
+    for dio in html.split("\"id\":").skip(1).take(5000) {
+        let dio = dio.split("\"id\":").next().unwrap_or("").split(['{', '}']).next().unwrap_or("");
+        let id: String = dio.trim_start_matches(['"', ' ']).chars().take_while(char::is_ascii_alphanumeric).collect();
+        let polje = |ime: &str| dio.split(&format!("\"{ime}\":\"")).nth(1).and_then(|x| x.split('"').next()).map(|x| x.replace("\\u002F", "/"));
+        let Some(slug) = polje("slug").filter(|s| !id.is_empty() && !s.is_empty() && s.chars().all(|c| c.is_alphanumeric() || c == '-' || c == '_')) else { continue };
+        stavke.push((slug, id, polje("title").or_else(|| polje("name")).unwrap_or_default()));
+    }
+    let na_webu = |put: &str| veze.iter().any(|(u, _)| u.host_str() == osnova.host_str() && u.path().trim_end_matches('/') == put);
+    let Some(s_brojem) = stavke.iter().find_map(|(s, id, _)| if na_webu(&format!("/{s}/{id}")) { Some(true) } else if na_webu(&format!("/{s}")) { Some(false) } else { None }) else { return vec![] };
+    stavke.into_iter().take(1000).filter_map(|(s, id, naziv)| Some((osnova.join(&if s_brojem { format!("/{s}/{id}") } else { format!("/{s}") }).ok()?, naziv.chars().take(200).collect()))).collect()
+}
+
+/// Dokumenti u ZIP-u: najvise 12 datoteka, svaka do 20 MB.
+pub fn paket(b: &[u8]) -> Vec<Vec<u8>> {
+    let Ok(mut a) = zip::ZipArchive::new(std::io::Cursor::new(b)) else { return vec![] };
+    let imena: Vec<String> = a.file_names().filter(|n| { let n = n.to_ascii_lowercase(); !n.starts_with("__macosx") && [".pdf", ".docx", ".dotx", ".doc", ".odt"].iter().any(|k| n.ends_with(k)) }).take(12).map(String::from).collect();
+    imena.iter().filter_map(|n| { let mut x = vec![]; a.by_name(n).ok()?.take(20 << 20).read_to_end(&mut x).ok()?; Some(x) }).collect()
+}
+
+/// Tekst dokumenta prema sadrzaju, ne prema nastavku.
+pub async fn dokument(b: Vec<u8>) -> Option<String> {
+    if b.starts_with(b"%PDF") { return pdf(b).await }
+    tokio::task::spawn_blocking(move || if b.starts_with(b"PK") { docx(&b) } else { Some(doc(&b)) }).await.ok().flatten()
 }
 
 pub fn docx(b: &[u8]) -> Option<String> {
@@ -109,6 +140,24 @@ mod tests {
         assert_eq!(doc(&b).trim(), "Upute za diplomski rad Times New Roman 12 tocaka");
         let kineski: Vec<u8> = "学位论文封面使用宋体".encode_utf16().flat_map(u16::to_le_bytes).chain([0, 0]).collect();
         assert!(doc(&kineski).contains("学位论文封面使用宋体"));
+    }
+    #[test]
+    fn izbornik_iz_podataka_stranice() {
+        let u = Url::parse("https://a.hr/").unwrap();
+        let podaci = r#"<script>window.S={"nav":[{"id":"136","title":"Studiji","slug":"studiji","subPages":[{"id":"727","title":"Završni i diplomski radovi","slug":"zavrsni-i-diplomski-radovi"}]}]}</script>"#;
+        let veze = |poveznica: &str| stranica(&format!("<a href='{poveznica}'>Studiji</a>{podaci}"), &u).veze.iter().map(|(u, _)| u.path().to_string()).collect::<Vec<_>>();
+        assert_eq!(veze("/studiji/136"), ["/studiji/136", "/studiji/136", "/zavrsni-i-diplomski-radovi/727"]);
+        assert_eq!(veze("/studiji").last().unwrap(), "/zavrsni-i-diplomski-radovi");
+        // Bez poveznice koja potvrdi oblik adrese nista se ne nagadja.
+        assert_eq!(veze("/o-nama"), ["/o-nama"]);
+    }
+    #[test]
+    fn dokumenti_u_zipu() {
+        use std::io::Write;
+        let mut z = zip::ZipWriter::new(std::io::Cursor::new(vec![]));
+        for (ime, sadrzaj) in [("Upute/upute.pdf", "%PDF-1"), ("slika.png", "x"), ("__MACOSX/upute.pdf", "y")] { z.start_file(ime, zip::write::SimpleFileOptions::default()).unwrap(); z.write_all(sadrzaj.as_bytes()).unwrap(); }
+        assert_eq!(paket(&z.finish().unwrap().into_inner()), [b"%PDF-1".to_vec()]);
+        assert!(paket(b"PK\x03\x04 pokvareno").is_empty());
     }
     #[test]
     fn html_mapa_i_kodna_stranica() {

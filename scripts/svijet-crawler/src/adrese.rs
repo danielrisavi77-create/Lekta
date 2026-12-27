@@ -44,7 +44,7 @@ pub fn preskoci_host(host: &str) -> bool {
     host.split('.').any(|d| matches!(d, "repository" | "repositorio" | "repozitorij" | "repository2" | "eprints" | "dspace" | "etd" | "etheses" | "theses" | "opac" | "catalog" | "catalogue" | "katalog" | "mail" | "webmail" | "moodle" | "login" | "sso" | "auth" | "idp" | "journals" | "journal" | "ojs" | "digilib" | "archive" | "jobs" | "news" | "events" | "shop"))
 }
 
-const PRESKOCI: [&str; 26] = ["jpg", "jpeg", "png", "gif", "svg", "webp", "ico", "css", "js", "mp3", "mp4", "avi", "mov", "zip", "rar", "7z", "exe", "xls", "xlsx", "ppt", "pptx", "csv", "ics", "rss", "xml", "json"];
+const PRESKOCI: [&str; 25] = ["jpg", "jpeg", "png", "gif", "svg", "webp", "ico", "css", "js", "mp3", "mp4", "avi", "mov", "rar", "7z", "exe", "xls", "xlsx", "ppt", "pptx", "csv", "ics", "rss", "xml", "json"];
 
 pub fn nastavak(url: &Url) -> String {
     let ime = url.path().rsplit('/').next().unwrap_or("");
@@ -53,6 +53,8 @@ pub fn nastavak(url: &Url) -> String {
 pub fn dokument(url: &Url) -> bool {
     matches!(nastavak(url).as_str(), "pdf" | "doc" | "docx" | "dotx" | "dot" | "odt" | "rtf")
 }
+/// Upute i predlozak ponekad su zajedno u ZIP-u; cita se samo onaj ciji naziv vec kaze da je uputa za rad.
+pub fn paket(url: &Url) -> bool { nastavak(url) == "zip" }
 /// Gumb za preuzimanje bez nastavka datoteke (`/document/download/226`).
 pub fn preuzimanje(url: &Url) -> bool { url.path_segments().is_some_and(|mut p| p.any(|x| matches!(x, "download" | "preuzmi" | "preuzimanje"))) }
 /// Prijava i dijeljenje vode na istu stranicu pod beskonacno mnogo adresa.

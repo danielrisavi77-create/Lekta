@@ -241,7 +241,7 @@ fn pripada(u: &Url, domene: &HashSet<String>, proba: bool) -> bool {
 fn uputa_izvana(v: &mut Veza, x: &Url, svoja: bool, domene: &HashSet<String>) -> bool {
     let Some(h) = x.host_str().filter(|_| v.ocjena == 10 && javna(x, false)) else { return false };
     if oblak(h) { v.vrsta = Vrsta::Vanjsko; return true }
-    (svoja || v.vrsta == Vrsta::Dokument) && !preskoci_host(h) && domene.iter().any(|d| domena(d).is_some() && domena(d) == domena(h))
+    (svoja || v.vrsta == Vrsta::Dokument) && !preskoci_host(h) && domene.iter().any(|d| domena(d).is_some() && domena(d) == domena(h) || svoja && preseljena(d, h))
 }
 
 /// Karta unutar karte ne trosi dubinu: inace bi stranice iz nje ostale neprocitane.
@@ -277,7 +277,12 @@ async fn obradi(o: &Arc<Okolina>, z: &Zadatak, url: &Url, host: &str, u: &Ustano
     let _mjesto = o.citaca.acquire().await.expect("semafor");
     if matches!(z.veza.vrsta, Vrsta::Stranica | Vrsta::Dokument | Vrsta::Pocetna) && (bajtovi.starts_with(b"%PDF") || bajtovi.starts_with(b"PK\x03\x04") || bajtovi.starts_with(&[0xd0, 0xcf, 0x11, 0xe0])) {
         s.vrsta = Vrsta::Dokument;
-        let tekst = if bajtovi.starts_with(b"%PDF") { citaj::pdf(bajtovi).await } else { tokio::task::spawn_blocking(move || if bajtovi.starts_with(b"PK") { citaj::docx(&bajtovi) } else { Some(citaj::doc(&bajtovi)) }).await.ok().flatten() };
+        let mut tekst = citaj::dokument(bajtovi.clone()).await;
+        if tekst.is_none() && bajtovi.starts_with(b"PK") {
+            let mut dijelovi = vec![];
+            for d in citaj::paket(&bajtovi) { dijelovi.extend(citaj::dokument(d).await) }
+            if !dijelovi.is_empty() { tekst = Some(dijelovi.join(" ")) }
+        }
         // Sken s nazivom upute je nalaz koji treba procitati covjek; ostali skenovi nisu.
         s.presuda = Some(match tekst.map_or(Presuda::Necitljivo, |t| o.rjecnik.za(&u.jezik).presudi(&t, z.veza.ocjena)) { Presuda::Sken if z.veza.ocjena < 10 => Presuda::Necitljivo, p => p });
         return Obrada::Gotovo(Box::new(s), false);
@@ -291,7 +296,7 @@ async fn obradi(o: &Arc<Okolina>, z: &Zadatak, url: &Url, host: &str, u: &Ustano
         let veza = |url: &Url, naziv: &str, o_radu: bool, pocetna: bool| -> Option<Veza> {
             if preskoci_datoteku(url) || prijava(url) || url.as_str().len() > 600 { return None }
             let (c, mjesto) = naziv_i_mjesto(naziv, url);
-            let (vrsta, ocjena) = if dokument(url) { (Vrsta::Dokument, r.dokument(&c, &mjesto, o_radu)) } else {
+            let (vrsta, ocjena) = if paket(url) { (Vrsta::Dokument, if r.dokument(&c, &mjesto, o_radu) == 10 { 10 } else { 0 }) } else if dokument(url) { (Vrsta::Dokument, r.dokument(&c, &mjesto, o_radu)) } else {
                 let b = r.stranica(&c, &mjesto);
                 // S pocetne se obilaze i poddomene bez poznate rijeci: ondje su fakulteti.
                 (Vrsta::Stranica, if b == 0 && o_radu { r.dokument(&c, &mjesto, true) } else if b == 0 && !r.odbijeno(&c) && (pocetna && url.path().len() <= 1 || url.host_str() == ovdje.as_deref()) { 1 } else if (3..8).contains(&b) && naslovnica(url) && url.host_str() != ovdje.as_deref() { 8 } else { b })
@@ -351,6 +356,10 @@ mod tests {
         assert!(!proba(stranica, 9, Vrsta::Stranica, true).0 && !proba("https://www.ffzg.hr/upute", 10, Vrsta::Stranica, true).0);
         // S tudje stranice iste domene dalje vode samo dokumenti: ondje mogu biti i upute drugih fakulteta.
         assert!(!proba(stranica, 10, Vrsta::Stranica, false).0 && proba(dokument, 10, Vrsta::Dokument, false).0);
+        let ttf = HashSet::from(["ttf.unizg.hr".to_string()]);
+        let mut v = Veza { ocjena: 10, vrsta: Vrsta::Dokument, url: String::new(), naziv: String::new() };
+        // Dokumenti istog fakulteta na drugoj domeni (`api.ttf.hr`), ali ne tudji.
+        assert!(uputa_izvana(&mut v, &Url::parse("https://api.ttf.hr/documents/a/upute.pdf").unwrap(), true, &ttf) && !uputa_izvana(&mut v, &Url::parse("https://www.ffzg.hr/upute.pdf").unwrap(), true, &ttf));
         assert_eq!(proba("https://unisbhr.sharepoint.com/:b:/s/W/E1?e=a", 10, Vrsta::Stranica, false), (true, Vrsta::Vanjsko));
     }
 }

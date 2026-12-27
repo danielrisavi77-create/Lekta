@@ -59,6 +59,10 @@ Zbirka dokumenata na drugoj domeni istog imena (`foi.unizg.hr` prema `dokumenti.
 `--po-hostu` vrijede za svaki host, a `--ukupno` za cijelu ustanovu, pa fakulteti na poddomenama ne dijele jedan broj;
 njihove naslovnice idu rano na red.
 
+Web slozen u pregledniku (Vue i slicno) nema sve poveznice u HTML-u: izbornik se tada cita iz podataka stranice (`id`,
+`slug`), ali samo u obliku adrese koji ista stranica vec koristi. ZIP se otvara samo kad mu naziv jasno kaze da je
+uputa za rad, i cita se najvise 12 dokumenata iz njega.
+
 Kad poveznica na uputu vodi na stranicu, cita se i dokument umetnut u nju te gumb za preuzimanje bez nastavka datoteke.
 
 ## Proba 26. 12. 2026.
