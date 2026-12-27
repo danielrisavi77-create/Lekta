@@ -1,0 +1,313 @@
+{
+ "izvor": "discovery/svijet/nalazi/de.json",
+ "commit": "46c5da8f87b1b65bb382d3876ddc77e77cb2651b",
+ "sjeme": "svijet-provjera-1",
+ "provjereno": "2026-12-27",
+ "nacin": "Izvedeni nalazi iz repozitorija, bez izvornih presuda crawlera. Iz svakog nalazi[].dokumenti uzeta je adresa uz oznaku ustanove, zatim uzorak(..., x => x.url, 40). SHA-256 je otisak izvornih bajtova. Model je pregledao sadržaj i odabrane ulomke nakon podudaranja cijelog otiska, za skenove i OCR ili prikaz stranice. Točno znači upute za izradu završnog, diplomskog ili doktorskog rada s barem dvije stavke oblikovanja. Nepotvrđeni sadržaj ostaje bez ocjene. Zbroj se odnosi samo na ocijenjene nalaze.",
+ "zbroj": {
+  "uzorak": 40,
+  "tocno": 32,
+  "netocno": 5,
+  "nijeProvjereno": 3,
+  "sve": "32/37"
+ },
+ "nalazi": [
+  {
+   "n": 1,
+   "ustanova": "de-georg-august-universitat-gottingen-psych",
+   "sha256": "7a39bf42327862e62a8fc9e8e4e3c5e81d84f104a794a36d4001284f5157f989",
+   "url": "https://www.psych.uni-goettingen.de/de/education/abschlussarbeiten/leitfaden_abschlussarbeiten_2019-04-09_as.pdf",
+   "tocno": true
+  },
+  {
+   "n": 2,
+   "ustanova": "de-friedrich-schiller-universitat-jena-sve",
+   "sha256": "ad220a3f812f69e60bf370ec98016f38ecb49cfaddd8a28aa6045cccf4dbc2b7",
+   "url": "https://www.physik.uni-jena.de/pafmedia/215468/merkblatt-zur-dissertation-neu.pdf",
+   "tocno": true
+  },
+  {
+   "n": 3,
+   "ustanova": "de-universitat-leipzig-sve",
+   "sha256": "b3a7b109fd810a4fbc592dd48a580003e4a48cdc38b4ca3b5847cd665409c689",
+   "url": "https://www.chemie.uni-leipzig.de/fileadmin/Fakult%C3%A4t_Chemie/Forschung/Promotion/V08-2026-Hinweise_Einreichung_Dissertation_engl.pdf",
+   "tocno": true,
+   "razlog": "Upute za doktorski sažetak određuju veličinu pisma i prored."
+  },
+  {
+   "n": 4,
+   "ustanova": "de-universitat-duisburg-essen-sve",
+   "sha256": "3c39104a80fba7053569829e8243ba4168e24ec3d7e35e7c026f339350984699",
+   "url": "https://www.uni-due.de/imperia/md/images/smt/20261116_leitfaden_abschlussarbeiten_smt.pdf",
+   "tocno": true
+  },
+  {
+   "n": 5,
+   "ustanova": "de-brandenburgische-technische-universitat-cottbus-senftenberg-sve",
+   "sha256": "981012d37e38c07705de5f69a977e6443e2fb6c5720c625d281fff99271a988a",
+   "url": "https://www-docs.b-tu.de/youngacademics/public/Handreichung_Zitieren_Dissertationen_032025.pdf",
+   "tocno": false,
+   "razlog": "Citiranje i plagiranje u doktoratu bez dviju potvrđenih stavki oblikovanja rada.",
+   "sken": true
+  },
+  {
+   "n": 6,
+   "ustanova": "de-technische-universitat-clausthal-sve",
+   "sha256": "1a17a919ea8e6f307971258912d964c6ec5295f1def11105cd307d4df4c5e58e",
+   "url": "https://www.imel.tu-clausthal.de/fileadmin/Sites/IMEL/Documents/Allgemeine_Dokumente/TUC_WIWI_wissenschaftliche_Arbeiten_Vorlage_062018.docx",
+   "tocno": true
+  },
+  {
+   "n": 7,
+   "ustanova": "de-universitat-zu-koln-phil-fak",
+   "sha256": "70e8032b58695d7c94a4c341ac049b54fc1f17adaf0f7e87537c4260f61662ee",
+   "url": "https://slavistik.phil-fak.uni-koeln.de/en/studium/hausarbeiten",
+   "tocno": true
+  },
+  {
+   "n": 8,
+   "ustanova": "de-otto-friedrich-universitat-bamberg-sve",
+   "sha256": "60f66f90afaa4d6a4dfffa3de1597f8775854355b3ef341c979a2f6650b17e82",
+   "url": "https://www.uni-bamberg.de/fileadmin/vwl-macrofinance/Dokumente/Leitfaden_Hausarbeiten_en.pdf",
+   "tocno": true
+  },
+  {
+   "n": 9,
+   "ustanova": "de-hochschule-rheinmain-sve",
+   "sha256": "5bb88557b101d4f3951356ec3226062b3fe14bf300652b5c359f4a7cec56f0b3",
+   "url": "https://www.hs-rm.de/fileadmin/HSRM/EXTERN/Fachbereich/Wiesbaden_Business_School/Ueber_uns/Studienorganisation/Wissenschaftliches_Arbeiten/BIM_MIM_Hinweise_zur_Gestaltung_von_Haus-_und_Abschlussarbeiten_20250806_EN.pdf",
+   "tocno": true
+  },
+  {
+   "n": 10,
+   "ustanova": "de-hochschule-fur-musik-und-theater-felix-mendelssohn-bartholdy-sve",
+   "sha256": "355b5a2644cf2781bff8a5e45f28d050a19bae11481951d0074a6352a9d4ccaf",
+   "url": "https://www.hmt-leipzig.de/hochschule/fachrichtungen-institute/musikwissenschaft/studieninformationen/praktische-hinweise",
+   "tocno": true
+  },
+  {
+   "n": 11,
+   "ustanova": "de-hochschule-rheinmain-sve",
+   "sha256": "9069f34ef3eb0b64d634123e1358d11bd20999dd17fd368f1dc68b70ee40fd76",
+   "url": "https://www.hs-rm.de/fileadmin/HSRM/EXTERN/Fachbereich/Wiesbaden_Business_School/Ueber_uns/Studienorganisation/Wissenschaftliches_Arbeiten/BIM_MIM_Hinweise_zur_Gestaltung_von_Haus-_und_Abschlussarbeiten_20250806_DE.pdf",
+   "tocno": true
+  },
+  {
+   "n": 12,
+   "ustanova": "de-friedrich-alexander-universitat-erlangen-nurnberg-phil",
+   "sha256": "afea86cedbe2d846aef34e483db7d9d5681fbe891116bc7e1cb48d4c201957ab",
+   "url": "https://www.paedagogik.phil.fau.de/glossary/masterarbeit-formale-gestaltung/",
+   "tocno": null,
+   "razlog": "Ponovni dohvat daje drugi otisak sadržaja."
+  },
+  {
+   "n": 13,
+   "ustanova": "de-hochschule-darmstadt-sve",
+   "sha256": "8a5018c1982b4ef0d965cf413c97da671e54c532cbb009e13fa42348f57e3c05",
+   "url": "https://sozarb.h-da.de/fileadmin/documents/Fachbereiche/Soziale_Arbeit/Unsortiert/FB_S_2024_-_Hinweise_schriftliche_wissenschaftliche_Arbeiten_Stand2024.pdf",
+   "tocno": true
+  },
+  {
+   "n": 14,
+   "ustanova": "de-humboldt-universitat-zu-berlin-sve",
+   "sha256": "23bb0b82e572ab4834ff294e23af8830c2c3f05461178eba2e25b24b8af8afc8",
+   "url": "https://www.biologie.hu-berlin.de/de/studenten/leitfaden-fuer-abschlussarbeiten/leitfaden-bachelorarbeit-2021.pdf/@@download/file/Leitfaden%20Bachelorarbeit-2021.pdf",
+   "tocno": null,
+   "razlog": "HTTP 429"
+  },
+  {
+   "n": 15,
+   "ustanova": "de-duale-hochschule-sachsen-sve",
+   "sha256": "22a359c01542ca98687fcb2d08663ea6dc95de39e68a62ad4cc78c8dbf06f3d2",
+   "url": "https://www.dhsn.de/fileadmin/mediamanager/005_glauchau/dokumente/Praxispartner/Hinweise_Wissenschaftliches_Arbeiten_V5-1-4-3__6_.pdf",
+   "tocno": true
+  },
+  {
+   "n": 16,
+   "ustanova": "de-technische-universitat-braunschweig-sve",
+   "sha256": "b23bc54eb6943fe8c82b01cf1bbb94976d6a37cd2645d6ad566e0563c877e936",
+   "url": "https://www.tu-braunschweig.de/index.php?eID=dumpFile&t=f&f=204416&token=fa9bf89e41b73e2198678b9e6eb03f8b1add7d5b",
+   "tocno": true,
+   "razlog": "Uvez i položaj sažetka u kumulativnoj disertaciji.",
+   "sken": true
+  },
+  {
+   "n": 17,
+   "ustanova": "de-universitat-osnabruck-sve",
+   "sha256": "02b07ef92fdeccb8d10a7fc18a232f287979c23fc7c8c82287e1806850e817e3",
+   "url": "https://www.uni-osnabrueck.de/fileadmin/fb3/kath_theologie/12_Datei_zum_Wissenschaftlichen_Arbeiten/Leitfaden_wissenschaftliches_Arbeiten_-_2025-02-17.pdf",
+   "tocno": true
+  },
+  {
+   "n": 18,
+   "ustanova": "de-hochschule-schmalkalden-sve",
+   "sha256": "89ccf77c66caab67a6efe92f3f44bef130e1e819394a474250c240fa854c624d",
+   "url": "https://www.hs-schmalkalden.de/fileadmin/portal/Dokumente/Fakult%C3%A4t_WI/Downloads/Gestaltung_wiss._Arbeiten/Hinweise_zur_Gestaltung_wissenschaftlicher_Arbeiten.pdf",
+   "tocno": true
+  },
+  {
+   "n": 19,
+   "ustanova": "de-hochschule-dusseldorf-sve",
+   "sha256": "89358e592d00952afbc0f3cb7b7533af83a12fcd32f55050e38df907e33a4693",
+   "url": "https://wiwi.hs-duesseldorf.de/studium/pruefungen/Documents/Thesis-Richtlinien-Wirtschaftswissenschaften.pdf",
+   "tocno": true
+  },
+  {
+   "n": 20,
+   "ustanova": "de-universitat-augsburg-assets",
+   "sha256": "f06c8c5607b04be31107a0a2e3561a4dfe7a2ad2336b5f429c60c1620700f45e",
+   "url": "https://assets.uni-augsburg.de/media/filer_public/78/f0/78f03768-314c-44a5-962a-a7fc0df5459a/en-leitfaden_promotion_dr_rer_nat_01_07_2026pdf.pdf",
+   "tocno": true
+  },
+  {
+   "n": 21,
+   "ustanova": "de-otto-von-guericke-universitat-magdeburg-sve",
+   "sha256": "9387ec9737a32a4cf34a7d65ebef3e6e063e450f61426a50ec578bb90c94a913",
+   "url": "https://www.cult-eng.ovgu.de/Abschlussarbeiten/Hinweise+zum+wissenschaftlichen+Arbeiten.html",
+   "tocno": true
+  },
+  {
+   "n": 22,
+   "ustanova": "de-leibniz-universitat-hannover-lso",
+   "sha256": "a50a77931c65bbdb9430e6e94f84c348ae087ea62a62a2017fdbc1f5055439b0",
+   "url": "https://www.lso.uni-hannover.de/fileadmin/lso/Promotion/Dr.rer.nat/2-Abgabe-und-Eroeffnung/Vorlage_erste_Seite_vorgelegte_Dissertation_Drrernat.pdf",
+   "tocno": false,
+   "razlog": "Samo ogledna prva stranica predane disertacije.",
+   "sken": true
+  },
+  {
+   "n": 23,
+   "ustanova": "de-universitat-duisburg-essen-sve",
+   "sha256": "695974fa14daaff38fb88f9db2cc94891938a7ab4f1be01faeeba3ae5dc78cad",
+   "url": "https://www.uni-due.de/imperia/md/content/tul/leitfaden_abschlussarbeiten_20200301.pdf",
+   "tocno": true
+  },
+  {
+   "n": 24,
+   "ustanova": "de-hochschule-harz-sve",
+   "sha256": "37d50784d5b0ac1dba84d9dc85f54fd0876c6d80b3a7c5de4290deca96da2ddf",
+   "url": "https://www.hs-harz.de/user-mounts/127_m2363/Vorlage_Gestaltung-Bachelorarbeit.pdf",
+   "tocno": true
+  },
+  {
+   "n": 25,
+   "ustanova": "de-fachhochschule-stralsund-sve",
+   "sha256": "0b27ca36be7911592630a07186c1c1fe15a25fe99bc52da543050e6589bdd1c9",
+   "url": "https://www.hochschule-stralsund.de/storages/hs-stralsund/FAK_WS/TDS/Dateien/HOST_TDS_Master_Thesis_Fact_sheet_exam_regulation_2017.pdf",
+   "tocno": false,
+   "razlog": "Prijava, rokovi i ocjena rada. Za oblikovanje upućuje na drugi dokument.",
+   "sken": true
+  },
+  {
+   "n": 26,
+   "ustanova": "de-universitat-passau-sobi",
+   "sha256": "f3869d43749b5ba0845b0db1b3ddcab738e0b7006cf319bb4eebc0c0fdf92b09",
+   "url": "https://www.sobi.uni-passau.de/techniksoziologie/studium-und-lehre/leitfaden-pruefungsleistungen",
+   "tocno": true
+  },
+  {
+   "n": 27,
+   "ustanova": "de-evangelische-hochschule-nurnberg-sve",
+   "sha256": "01c3e8cf45e3f4b375503552fce2e66a1b774c5909c1b5adfafb78e58c66fb3f",
+   "url": "https://www.evhn.de/People/downloads/schellberg-klaus/schellberg-Hinweise%20zur%20Anfertigung%20von%20Abschlussarbeiten_1.pdf",
+   "tocno": true
+  },
+  {
+   "n": 28,
+   "ustanova": "de-universitat-zu-lubeck-sve",
+   "sha256": "e06b9439b14e44482f58da80381dcde7ea4f72161da9806572271612b32a9a5b",
+   "url": "https://www2.uni-luebeck.de/fileadmin/media/uzl_ssc/pdf/Richtlinie-Deckblatt-MINT-Abschlussarbeit-2012-10-18.pdf",
+   "tocno": true,
+   "razlog": "Sadržaj naslovnice i preporuke za prored."
+  },
+  {
+   "n": 29,
+   "ustanova": "de-technische-universitat-clausthal-sve",
+   "sha256": "ba71b407d2f74069c3e71866ec25286b13ff20ca01762b527da89f0b0cd09931",
+   "url": "https://www.imel.tu-clausthal.de/fileadmin/Sites/IMEL/Images/Volkswirtschaftslehre/TUC_VWL_Paetzel_Hinweise_f%C3%BCr_die_Anfertigung_wissenschaftlicher_Arbeiten.pdf",
+   "tocno": true
+  },
+  {
+   "n": 30,
+   "ustanova": "de-julius-maximilians-universitat-wurzburg-jura",
+   "sha256": "7a9540040be70c1ced9b652e80fce4fc507f963b8638f66bddf4c3545782e342",
+   "url": "https://www.jura.uni-wuerzburg.de/fileadmin/02160031/Sonstiges/Leitfaden/Leitfaden_Hausarbeit_mit_KI-Erklaerung_aktualisiert_2026.pdf",
+   "tocno": false,
+   "razlog": "Upute za seminarski rad (Hausarbeit)."
+  },
+  {
+   "n": 31,
+   "ustanova": "de-hochschule-darmstadt-sve",
+   "sha256": "ca768b7ebe804bbc40aff7e6d7a63079e5f8ea156d44708c03ae88f0ae97fc02",
+   "url": "https://sozarb.h-da.de/fileadmin/documents/Fachbereiche/Soziale_Arbeit/Downloads/Bachelorarbeit/Hinweise_zur_Abfassung_der_Bachelorarbeit_Empfehlungen_der_Lehrenden_post_01.pdf",
+   "tocno": true
+  },
+  {
+   "n": 32,
+   "ustanova": "de-friedrich-schiller-universitat-jena-sve",
+   "sha256": "ac52883ebcf8d938d1ba56e906cda65bc115989d70fb1f6923082b7920e11436",
+   "url": "https://www.wiwi.uni-jena.de/wiwimedia/84183/richtlinien-zur-formalen-gestaltung-wissenschaftlicher-arbeiten-stand-august-2026.pdf",
+   "tocno": true
+  },
+  {
+   "n": 33,
+   "ustanova": "de-julius-maximilians-universitat-wurzburg-jura",
+   "sha256": "86011505b6a25837a67ac8a34f0d07f9959a46556ff457c29b779eb5bca0e243",
+   "url": "https://www.jura.uni-wuerzburg.de/fileadmin/02120100/Allg._Hinweise/Formale_Anforderungen_an_Dissertationen_01.pdf",
+   "tocno": true
+  },
+  {
+   "n": 34,
+   "ustanova": "de-universitat-zu-koln-phil-fak",
+   "sha256": "24c846d5ea81ceded4447030ca3d273d52c54ba3d14dc0b5edb250e07c39bfec",
+   "url": "https://slavistik.phil-fak.uni-koeln.de/studium/hausarbeiten",
+   "tocno": true
+  },
+  {
+   "n": 35,
+   "ustanova": "de-technische-universitat-munchen-mgt",
+   "sha256": "60418b8ec2c3992f30b208df56212cd44e86f3403a5b3489b372a6853f46b3c2",
+   "url": "https://www.fa.mgt.tum.de/fileadmin/w00chf/fm/docs/Thesis_Template_FinancialManagement_202502.docx",
+   "tocno": true,
+   "razlog": "Ogledni rad s izričitim uputama za margine, prored i pismo."
+  },
+  {
+   "n": 36,
+   "ustanova": "de-humboldt-universitat-zu-berlin-sve",
+   "sha256": "da470f76e691dadcbab39c62b98d32c8621bf5654446127f79ffa01e2336e1be",
+   "url": "https://www.biologie.hu-berlin.de/de/studenten/leitfaden-fuer-abschlussarbeiten/leitfaden-masterarbeit-2021.pdf/@@download/file/Leitfaden%20Masterarbeit-2021.pdf",
+   "tocno": null,
+   "razlog": "HTTP 429"
+  },
+  {
+   "n": 37,
+   "ustanova": "de-ludwig-maximilians-universitat-munchen-sve",
+   "sha256": "061cd261f92ab8e4aa1b632bb0d54d0f0713fcd461b5dc5b6cb63a1d4ff05c09",
+   "url": "https://cms-cdn.lmu.de/media/02-evtheol/religionswissenschaft/20251103_hinweise_zur_anfertigung_von_hausarbeiten.pdf",
+   "tocno": true
+  },
+  {
+   "n": 38,
+   "ustanova": "de-universitat-leipzig-sve",
+   "sha256": "1a9419c7a6f5892bb282dcbf4099081184f7cfcb943daba8a98891a42d931adb",
+   "url": "https://www.wifa.uni-leipzig.de/fileadmin/Fakult%C3%A4t_Wifa/Institut_f%C3%BCr_Wirtschaftsp%C3%A4dagogik/Dokumente/Abschlussarbeiten/Formale_Richtlinien_zur_Erstellung_wissenschaftlicher_Arbeiten_Februar_2024.pdf",
+   "tocno": true
+  },
+  {
+   "n": 39,
+   "ustanova": "de-leibniz-universitat-hannover-lso",
+   "sha256": "de1aea921fc4cbce25ab91552b34c56d6ac294f9e630285eee9ad31af43b2050",
+   "url": "https://www.lso.uni-hannover.de/fileadmin/lso/Promotion/Dr.rer.nat/6-Veroeffentlichung/Vorlage_erste_Seite_genehmigte_Dissertation_Drrernat.pdf",
+   "tocno": false,
+   "razlog": "Samo ogledna prva stranica odobrene disertacije.",
+   "sken": true
+  },
+  {
+   "n": 40,
+   "ustanova": "de-leibniz-universitat-hannover-sve",
+   "sha256": "98d6ca4fe10579a8a0fd2efa2ee38d6091caab50e3d7897a3bfb32843753af02",
+   "url": "https://www.ipw.uni-hannover.de/fileadmin/ipw/AB3_Dateien/2026_11_Handreichung_Abschlussarbeiten_Hausarbeiten.pdf",
+   "tocno": true
+  }
+ ]
+}
