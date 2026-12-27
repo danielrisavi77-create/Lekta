@@ -2,7 +2,7 @@
 
 > Profili bez ijednog stvarnog DOCX uzorka za real-corpus testiranje, rangirani silazno po broju ponudjenih repair opcija (offeredOptionCount) - gdje bi sljedeci stvarni uzorak najvise vrijedio. Izvor: docs/generated/faculty-matrix.json (`npm run repair-faculty-matrix`).
 
-Ukupno profila bez uzorka: **2124/2129**.
+Ukupno profila bez uzorka: **2189/2194**.
 
 ## Akademija dramske umjetnosti (adu)
 
@@ -1735,6 +1735,10 @@ Ukupno profila bez uzorka: **2124/2129**.
 - **de-rheinisch-westfalische-technische-hochschule-aac-28190a-seminarski** — 0 ponudjenih opcija
 - **de-rheinisch-westfalische-technische-hochschule-aac-28190a-zavrsni** — 0 ponudjenih opcija
 
+## de-ruprecht-karls-universitat-heidelberg-theologie (de-ruprecht-karls-universitat-heidelberg-theologie)
+
+- **de-ruprecht-karls-universitat-heidelberg-theologie-seminarski** — 0 ponudjenih opcija
+
 ## de-technische-hochschule-brandenburg-informatik (de-technische-hochschule-brandenburg-informatik)
 
 - **de-technische-hochschule-brandenburg-informatik-diplomski** — 0 ponudjenih opcija
@@ -2323,6 +2327,193 @@ Ukupno profila bez uzorka: **2124/2129**.
 ## Samostalni sveučilišni studij Hotelijerstvo i gastronomija (hig)
 
 - **hig-zavrsni** — 0 ponudjenih opcija
+
+## hu-bme-gtk (hu-bme-gtk)
+
+- **hu-bme-gtk-diplomski** — 0 ponudjenih opcija
+- **hu-bme-gtk-zavrsni** — 0 ponudjenih opcija
+
+## hu-de-ajk (hu-de-ajk)
+
+- **hu-de-ajk-diplomski** — 0 ponudjenih opcija
+- **hu-de-ajk-zavrsni** — 0 ponudjenih opcija
+
+## hu-de-fok (hu-de-fok)
+
+- **hu-de-fok-diplomski** — 0 ponudjenih opcija
+
+## hu-de-mk (hu-de-mk)
+
+- **hu-de-mk-diplomski** — 0 ponudjenih opcija
+- **hu-de-mk-zavrsni** — 0 ponudjenih opcija
+
+## hu-edutus-sve (hu-edutus-sve)
+
+- **hu-edutus-sve-diplomski** — 0 ponudjenih opcija
+- **hu-edutus-sve-zavrsni** — 0 ponudjenih opcija
+
+## hu-ehe-sve (hu-ehe-sve)
+
+- **hu-ehe-sve-diplomski** — 0 ponudjenih opcija
+
+## hu-ekke-bmk (hu-ekke-bmk)
+
+- **hu-ekke-bmk-diplomski** — 0 ponudjenih opcija
+- **hu-ekke-bmk-zavrsni** — 0 ponudjenih opcija
+
+## hu-ekke-gtk (hu-ekke-gtk)
+
+- **hu-ekke-gtk-diplomski** — 0 ponudjenih opcija
+- **hu-ekke-gtk-zavrsni** — 0 ponudjenih opcija
+
+## hu-ekke-ik (hu-ekke-ik)
+
+- **hu-ekke-ik-diplomski** — 0 ponudjenih opcija
+- **hu-ekke-ik-zavrsni** — 0 ponudjenih opcija
+
+## hu-ekke-mk (hu-ekke-mk)
+
+- **hu-ekke-mk-diplomski** — 0 ponudjenih opcija
+- **hu-ekke-mk-zavrsni** — 0 ponudjenih opcija
+
+## hu-ekke-pk (hu-ekke-pk)
+
+- **hu-ekke-pk-diplomski** — 0 ponudjenih opcija
+- **hu-ekke-pk-zavrsni** — 0 ponudjenih opcija
+
+## hu-ekke-sve (hu-ekke-sve)
+
+- **hu-ekke-sve-diplomski** — 0 ponudjenih opcija
+- **hu-ekke-sve-zavrsni** — 0 ponudjenih opcija
+
+## hu-ekke-ttk (hu-ekke-ttk)
+
+- **hu-ekke-ttk-diplomski** — 0 ponudjenih opcija
+- **hu-ekke-ttk-zavrsni** — 0 ponudjenih opcija
+
+## hu-kre-ajk (hu-kre-ajk)
+
+- **hu-kre-ajk-doktorski** — 0 ponudjenih opcija
+
+## hu-me-ajk (hu-me-ajk)
+
+- **hu-me-ajk-zavrsni** — 0 ponudjenih opcija
+
+## hu-mte-sve (hu-mte-sve)
+
+- **hu-mte-sve-diplomski** — 0 ponudjenih opcija
+- **hu-mte-sve-zavrsni** — 0 ponudjenih opcija
+
+## hu-nke-antk (hu-nke-antk)
+
+- **hu-nke-antk-doktorski** — 0 ponudjenih opcija
+
+## hu-nke-hhk (hu-nke-hhk)
+
+- **hu-nke-hhk-doktorski** — 0 ponudjenih opcija
+
+## hu-nke-nitk (hu-nke-nitk)
+
+- **hu-nke-nitk-doktorski** — 0 ponudjenih opcija
+
+## hu-nke-rtk (hu-nke-rtk)
+
+- **hu-nke-rtk-doktorski** — 0 ponudjenih opcija
+
+## hu-nke-sve (hu-nke-sve)
+
+- **hu-nke-sve-doktorski** — 0 ponudjenih opcija
+
+## hu-nke-vtk (hu-nke-vtk)
+
+- **hu-nke-vtk-doktorski** — 0 ponudjenih opcija
+
+## hu-oe-amk (hu-oe-amk)
+
+- **hu-oe-amk-diplomski** — 0 ponudjenih opcija
+- **hu-oe-amk-zavrsni** — 0 ponudjenih opcija
+
+## hu-oe-bgk (hu-oe-bgk)
+
+- **hu-oe-bgk-diplomski** — 0 ponudjenih opcija
+- **hu-oe-bgk-zavrsni** — 0 ponudjenih opcija
+
+## hu-oe-kvk (hu-oe-kvk)
+
+- **hu-oe-kvk-diplomski** — 0 ponudjenih opcija
+- **hu-oe-kvk-zavrsni** — 0 ponudjenih opcija
+
+## hu-orzse-sve (hu-orzse-sve)
+
+- **hu-orzse-sve-doktorski** — 0 ponudjenih opcija
+
+## hu-ppke-btk (hu-ppke-btk)
+
+- **hu-ppke-btk-zavrsni** — 0 ponudjenih opcija
+
+## hu-pte-kpvk (hu-pte-kpvk)
+
+- **hu-pte-kpvk-zavrsni** — 0 ponudjenih opcija
+
+## hu-se-aok (hu-se-aok)
+
+- **hu-se-aok-diplomski** — 0 ponudjenih opcija
+- **hu-se-aok-doktorski** — 0 ponudjenih opcija
+
+## hu-se-ekk (hu-se-ekk)
+
+- **hu-se-ekk-doktorski** — 0 ponudjenih opcija
+
+## hu-se-etk (hu-se-etk)
+
+- **hu-se-etk-diplomski** — 0 ponudjenih opcija
+- **hu-se-etk-doktorski** — 0 ponudjenih opcija
+- **hu-se-etk-zavrsni** — 0 ponudjenih opcija
+
+## hu-se-fok (hu-se-fok)
+
+- **hu-se-fok-doktorski** — 0 ponudjenih opcija
+
+## hu-se-gytk (hu-se-gytk)
+
+- **hu-se-gytk-doktorski** — 0 ponudjenih opcija
+
+## hu-se-pak (hu-se-pak)
+
+- **hu-se-pak-doktorski** — 0 ponudjenih opcija
+
+## hu-se-sve (hu-se-sve)
+
+- **hu-se-sve-doktorski** — 0 ponudjenih opcija
+
+## hu-sze-ahjk (hu-sze-ahjk)
+
+- **hu-sze-ahjk-diplomski** — 0 ponudjenih opcija
+- **hu-sze-ahjk-zavrsni** — 0 ponudjenih opcija
+
+## hu-szfe-sve (hu-szfe-sve)
+
+- **hu-szfe-sve-diplomski** — 0 ponudjenih opcija
+- **hu-szfe-sve-zavrsni** — 0 ponudjenih opcija
+
+## hu-szte-etszk (hu-szte-etszk)
+
+- **hu-szte-etszk-diplomski** — 0 ponudjenih opcija
+- **hu-szte-etszk-zavrsni** — 0 ponudjenih opcija
+
+## hu-szte-fok (hu-szte-fok)
+
+- **hu-szte-fok-diplomski** — 0 ponudjenih opcija
+
+## hu-szte-mgk (hu-szte-mgk)
+
+- **hu-szte-mgk-diplomski** — 0 ponudjenih opcija
+- **hu-szte-mgk-zavrsni** — 0 ponudjenih opcija
+
+## hu-szte-ttik (hu-szte-ttik)
+
+- **hu-szte-ttik-diplomski** — 0 ponudjenih opcija
+- **hu-szte-ttik-zavrsni** — 0 ponudjenih opcija
 
 ## in-alliance-university-sve (in-alliance-university-sve)
 

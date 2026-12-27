@@ -1,0 +1,1415 @@
+ÚTMUTATÓ
+A SZAKDOLGOZAT/DIPLOMAMUNKA
+ELKÉSZÍTÉSÉHEZ
+Alapképzésben, mesterképzésben és
+felsőoktatási szakképzésben
+részt vevő hallgatók számára
+EDUTUS EGYETEM
+2022/2023. tanév tavaszi félév
+
+2
+Tartalom
+Előszó ......................................................................................................................................... 4
+1. A szakdolgozat készítés kezdete és befejezése ...................................................................... 5
+1.1. Témaválasztás ................................................................................................................. 5
+1.2. Téma- és konzulens jóváhagyása .................................................................................... 6
+1.3. Jelentkezés szakdolgozati szakszemináriumra ................................................................ 6
+1.4. A konzulens feladatai ...................................................................................................... 7
+1.5. A cím, a témavázlat és a tervezett források jegyzéke...................................................... 7
+1.6. A szakdolgozat megírása ................................................................................................. 7
+1.6.1. A hallgató feladata ................................................................................................... 7
+1.6.2. Konzultáció .............................................................................................................. 8
+1.7. A szakdolgozat benyújtása .............................................................................................. 9
+1.8. Titkosítási kérelem .......................................................................................................... 9
+1.9. A szakdolgozat bírálata ................................................................................................... 9
+1.10. A szakdolgozat védése ................................................................................................ 10
+1.11. Szakdolgozat írásának folytatása, ill. javítási lehetősége ............................................ 11
+2. A szakdolgozat összeállítása, szerkezete.............................................................................. 12
+2.1. A dolgozat összeállítása ................................................................................................ 12
+2.2. A dolgozat szerkezete.................................................................................................... 12
+3. A szakdolgozat tartalmi követelményei ............................................................................... 13
+3.1. A szakdolgozat nyelve................................................................................................... 13
+3.2. Általános követelmények .............................................................................................. 13
+3.3. A szakdolgozat tartalmi elemei ..................................................................................... 13
+3.4. A szakdolgozat szakirodalmi háttere ............................................................................. 14
+3.4.1. Szakirodalmi hivatkozás ............................................................................................ 15
+3.4.1.1. Szó szerinti idézés ................................................................................................... 15
+3.4.1.2. Tartalmi idézés ........................................................................................................ 15
+3.4.1.3. Idézet idegen nyelven .............................................................................................. 16
+3.4.1.4. Idézet másodkézből ................................................................................................. 16
+3.4.1.5. Táblázatok, ábrák .................................................................................................... 16
+3.4.2. Irodalomjegyzék/ Felhasznált irodalom ..................................................................... 16
+3.4.2.1. Irodalom, források ................................................................................................... 16
+3.4.2.2. Irodalomjegyzék ...................................................................................................... 17
+3.5. Lábjegyzet ..................................................................................................................... 19
+4. A szakdolgozat formai követelményei ................................................................................. 20
+4.1. A dolgozat formai elemei .............................................................................................. 20
+4.2. A dolgozat borítója és gerince ....................................................................................... 20
+4.3. A dolgozat belső címoldala ........................................................................................... 20
+4.4. Az elektronikusan feltöltött példány ............................................................................. 20
+5. A szakdolgozat leadása és eljárási kérelmek ........................................................................ 21
+5.1. A szakdolgozat leadása ................................................................................................. 21
+5.2. Szakdolgozati eljárással kapcsolatos kérelmek és lehetőségek ..................................... 21
+6. Módszertani ajánlás .............................................................................................................. 21
+7. Mellékletek ........................................................................................................................... 23
+1. sz. A szakdolgozat készítéssel kapcsolatos fontosabb határidők ................................ 23
+2. sz. Nyilatkozat az önálló munkáról............................................................................. 27
+3. sz. Bírálati szempontok ............................................................................................... 28
+4. sz. Külső címoldal ...................................................................................................... 34
+5. sz. Belső címoldal ....................................................................................................... 35
+6. sz. Titoktartási nyilatkozat .......................................................................................... 36
+
+3
+7. sz. Beadandó dokumentumok listája .......................................................................... 37
+8. sz. Mintatanterv alapján a szakdolgozat-készítés tantárgyai ............................................ 38
+9. sz. Témavázlat .................................................................................................................. 39
+
+4
+Előszó
+A szakdolgozat – mesterképzés esetén diplomamunka1 – elkészítése az egyetemi tanulmányok
+befejezésének része, az oklevél megszerzésének egyik lényeges követelménye. A szakdolgozat
+célja, hogy a hallgató számot adjon elméleti és szakmai felkészültségéről, valamint bizonyítsa,
+hogy képes önállóan kutatómunkát végezni. A dolgozat megírása és az ehhez kapcsolódó
+követelmények is eltérnek a tanulmányok végére már rutinná vált feladatoktól.
+Az Útmutató célja, hogy áttekintést adjon az Edutus Egyetem alapképzésben,
+mesterképzésben és felsőoktatási szakképzésben2 részt vevő hallgatói számára a szakdolgozat
+megírásának folyamatáról, annak főbb szakaszairól, feladatairól és követelményeiről. Az
+Útmutató csak eligazít és felhívja a figyelmet a legfontosabb tartalmi és formai
+követelményekre. Az Útmutatónak nem lehet célja, hogy a tartalmi követelményeket
+részletesen bemutassa, módszertani ajánlást adjon a dolgozat elkészítéséhez. A hallgatók
+tanulmányaik során már elsajátíthatták azokat az ismereteket és módszereket, amelyek
+szükségesek egy tudományos jellegű dolgozat megírásához. Emellett a szakdolgozat
+megírása során támaszkodhatnak olyan könyvekre, jegyzetekre, amelyek a szakszerű dolgozat
+elkészítését segítik. Az Útmutatóban megjelölünk több forrást is, de közülük itt is kiemelnénk
+munkatársunk, dr. Voit Pál „A szakdolgozat-készítés módszertana” c. könyvét, ami a szakmai
+igényesség mellett nagymértékben épített a hallgatók szakdolgozataival kapcsolatos
+tapasztalatokra.
+A szakdolgozat a hallgató tudásának szintézise és képességeinek tükre, olyan
+maradandó alkotás, munka, amit valószínű, hogy a hallgatók az oklevéllel együtt életük során
+megőriznek. A hallgatók szakdolgozatait Könyvtárunk megőrzi, így forrás lehet majd más
+hallgatók, szakemberek számára. A hallgatói szakdolgozatok nemcsak az egyén teljesítményét
+minősítik, hanem az Egyetemét is. A szakdolgozatok tartalmi színvonala, formai
+megjelenítése magukba foglalják azokat a követelményeket, amelyeket az Egyetem elvár
+hallgatóitól annak érdekében, hogy saját maguk és az intézmény is büszke lehessen
+teljesítményére.
+A tanulmányok utolsó vagy utolsó két félévében (szaktól függően) a szakdolgozat
+megírásához már kellő elméleti és módszertani felkészültség, és még megfelelő idő áll
+rendelkezésre. A hallgató önálló munkát végez, amit konzulense szakmailag irányít. A
+szakdolgozat elkészítése a hallgatók és oktatók között sajátos munkakapcsolatot, partnerséget
+hoz létre. Reméljük, hogy ezzel a partnerséggel a hallgatók jól élnek és sikeres munkák
+születnek! Az Útmutató és mellékletei a Neptun Meet Street felületén is megtalálhatók. A
+szakdolgozatírással kapcsolatos határidőket általánosan határozzuk meg, melyeket az 1. sz.
+melléklet tartalmazza.
+Sikeres dolgozat elkészítéséhez tanulmányozza az Útmutatót és a szakdolgozat
+megírását segítő módszertani forrásokat is!
+Jóváhagyta:
+Tatabánya, 2022. december 19.
+Némethné Dr. Gál Andrea
+rektor
+oktatási rektorhelyettes
+1 A jelen útmutatóban a továbbiakban egységesen a „szakdolgozat” megnevezést alkalmazzuk.
+2 A szakirányú továbbképzésekre külön útmutató áll rendelkezésre.
+
+5
+1. A szakdolgozat készítés kezdete és befejezése
+1.1. Témaválasztás
+Az egyetem tanszékei/intézetei az oktatott tantárgy-csoportokhoz kapcsolódóan, a konzulens
+tanárok feltüntetésével, szakdolgozati témaköröket hirdetnek meg. A meghirdetett témák
+átfogó jellegűek (tehát nem dolgozatcímek!), melyekhez a hallgató saját konkrét kutatását
+illeszteni tudja.
+A szakdolgozat megírását és a szakszemináriumra vagy a szakszeminárium 1. tárgyra való
+jelentkezést azon hallgatók számára javasoljuk, akik elvégzett tanulmányaik alapján a
+témaválasztástól számított 2 féléven belül szeretnének záróvizsgát tenni, dolgozatukat
+megvédeni. A szakdolgozat és a szakszeminárium(ok) helyét a mintatanterv tartalmazza,
+valamint megadja a hozzá tartozó előfeltételeket, kreditpontokat, követelményeket. (8. sz.
+melléklet)
+Ha a hallgató kiválasztotta a témát, akkor fel kell keresnie az oktatót és egyeztetnie kell a téma
+kidolgozásával kapcsolatban.
+A szakdolgozat témáját a hallgató saját szakmai érdeklődésének, gyakorlati helyének,
+jelenlegi vagy leendő munkaterületének figyelembevételével határozza meg. A hallgató a téma
+meghatározásával kapcsolatban is fordulhat segítségért: az egyetem oktatóihoz, a
+tanszékvezetőkhöz, a specializáció- vagy szakirány-felelősökhöz.
+A hallgatónak nem kötelező a specializációjának/szakirányának megfelelő témát
+választania. A választott témának azonban az egyetem képzési profiljának megfelelően a
+hallgató szakjához kapcsolódónak kell lennie.
+Javasoljuk, hogy a nappali tagozatos hallgatók a szakdolgozat témáját lehetőség szerint
+kapcsolják össze a vállalati gyakorlattal. Így a választott téma gyakorlati megvalósulását
+megismerhetik és a téma konkrét elemzéséhez a vállalatnál vagy más intézménynél adatokat,
+anyagokat gyűjthetnek.
+Az levelező tagozatos hallgatók esetében a szakdolgozat témaválasztását és kidolgozását
+megkönnyíti, ha a választott témát a hallgató jelenlegi munkáltatója is jónak, a cég, intézmény,
+hivatal stb. szempontjából hasznosnak tartja és biztosítja a szükséges adatokat, információkat.
+A vizsgált témának nem kell feltétlenül a gazdaság mikro-egységeihez (vállalat, intézmény,
+háztartás) kapcsolódnia. A dolgozat kiterjedhet a nemzetgazdaságra és a nemzetközi
+gazdaságra is.
+A tudományos diákköri dolgozat (TDK) is továbbfejleszthető szakdolgozattá.
+A témajavaslatok meghirdetése a Neptunban, elektronikus úton történik az 1. sz.
+mellékletben megadott ütemezés szerint. Az Egyetem egy tanévben két alkalommal szervez
+záróvizsgát, így a szakdolgozat megírását segítő szakdolgozati szakszemináriumot is egy
+tanévben két alkalommal hirdetjük meg.
+
+6
+1.2. Téma- és konzulens jóváhagyása
+A jóváhagyás folyamata
+A szakdolgozati témák meghirdetése eltér az adott félév más tárgyainak meghirdetésétől.
+Korábban közzétesszük azokat, hogy a hallgatónak legyen ideje saját témájának
+meghatározására és megalapozására. A kutatómunkát már ekkor el kell kezdeni a döntés
+megalapozásához és a vázlat elkészítéséhez.
+A szakdolgozat készítését konzulens segíti. Az egyetem biztosítja, hogy minden egyes
+hallgatónak legyen szakmai témavezetője (konzulense), aki az egyetem főállású
+oktatója/tanára, vagy hosszabb ideje vendégoktatója.
+A hallgató a megadott határidőig jelentkezik az általa választott témára és konzulenshez a
+Neptunban a Neptun/Tanulmányi rendszer/Ügyintézés/Szakdolgozat témára jelentkezés
+menüpontban.
+A tanszék feladata, hogy megadott határidőig a hallgató számára a témának megfelelően
+biztosítsa a konzulenst, amit a Neptunban teszünk közzé. A szakdolgozati témajavaslat
+alapján a tanszékvezető bízza meg a konzulenst a hallgató munkájának segítésére. A hallgató
+által megjelölt konzulens személyét nem minden esetben tudja a tanszék biztosítani.
+Előfordulhat, hogy a választott téma felvételére nincs lehetőség, ha az azt egyedül meghirdető
+témavezetőnél betelt a létszám.
+A szakdolgozati témaválasztási (pót témaválasztási) időszakban választott és jóváhagyott téma
+és konzulens, a témavázlat leadási határidejét megelőző hét végéig módosítható a Neptunban
+leadott kérvényen.
+Az új konzulens személyére a hallgató javaslatot tehet, konzultálva az új szaktanárral.
+Szeretnénk felhívni a hallgatók figyelmét, hogy a konzulens személyét is érintő változás nem
+egyszerű, mivel az egyetem oktatói konzulensi feladatokat bizonyos létszámkorlát mellett és
+meghatározott témakörben tudnak érdemben ellátni.
+1.3. Jelentkezés szakdolgozati szakszemináriumra
+A jelentkezés a szakszemináriumra vagy szakszeminárium 1. és 2. tárgyakra egybeesik az adott
+félév más tantárgyainak felvételével.
+Felsőoktatási szakképzésen és mesterképzésen hallgatónak két tárgyat kell felvennie minden
+esetben.
+1. Szakdolgozat
+2. Szakszeminárium
+Alapképzésen a szakdolgozatírás első félévében:
+1. Szakszeminárium 1.
+Alapképzésen a szakdolgozatírás második félévében:
+1. Szakszeminárium 2.
+2. Szakdolgozat
+Azon szakokon, ahol a szakdolgozatnak vagy a szakszemináriumnak kreditpontja van, a
+kreditpont abban a félévben számít bele az összes kreditmennyiségbe, amelyik félévben a
+hallgató teljesítette a felvett tantárgyat.
+
+7
+A szakdolgozat írásának folytatására van lehetőség a következő félévben, ha az adott félévben
+nem sikerült azt beadnia a hallgatónak. Viszont a szakdolgozat folytatása nem automatikus,
+azzal kapcsolatban a hallgatónak számos határidőhöz kötött teendője van, amit az Útmutató
+1.11. pontja részletez.
+1.4. A konzulens feladatai
+A hallgató szakdolgozatát a számára kijelölt konzulens szakmai irányítása mellett írja meg.
+A konzultáció a konzulens és a hallgató közötti munkakapcsolat, ami a dolgozat megírása során
+rugalmasan alakul ki.
+A konzulens meghatározott konzultációs időpontokban, továbbá online konzultáció formájában
+e-mailen keresztül is a hallgatók rendelkezésére áll. A konzulens igazolja a szakdolgozat
+készítésének előrehaladását, fázisait. A konzulens a kész dolgozat bekötése előtt leadott kézirat
+elolvasása után dönt arról, hogy a dolgozatot beadásra javasolja-e. A konzulens fő felelőssége
+abban áll, hogy csak szakmailag megalapozott, formailag helyes, önálló hallgatói munka
+eredményeként létrejött dolgozat beadását engedélyezze. A konzulensnek törekednie kell arra,
+hogy a nem önálló hallgatói munkán alapuló dolgozatokat, illetve a plagizált szövegrészeket
+tartalmazó munkákat kiszűrje.
+A szakdolgozat beadásáról és bírálatra bocsáthatóságáról szóló végleges döntést a tudományos
+rektorhelyettes hozza meg. Ennek megfelelően a konzulens az általa elfogadott szakdolgozatot
+megküldi a tudományos rektorhelyettesnek. Figyelem, a jóváhagyás napokig is eltarthat, és
+esetleges további módosítási feladatok elvégzését vonhatja maga után. A 3.3. pontban foglaltak
+alapján, a jóváhagyáshoz az estlegesen felhasznált adatbázist (a kérdőív feldolgozás Excelben
+levő adatait) is továbbítani kell, ezért a hallgatók ezt is küldjék meg a konzulensüknek.
+1.5. A cím, a témavázlat és a tervezett források jegyzéke
+A cím meghatározása és a témavázlat elkészítése a dolgozat megírásának első, nagyon fontos
+mérföldköve, amit igen komoly munkának, széleskörű és alapos szakirodalom-kutatásnak kell
+megelőznie. A témavázlat logikai sorrendben tartalmazza a dolgozat témájának főbb pontjait,
+1-2 oldal terjedelemben. A témavázlat a dolgozatírás vezérfonalául szolgál, segít logikai
+egységben tartani a gondolatmenetet, ezért fontos, hogy jól átgondolt és kimunkált, stabil vázlat
+készüljön. Természetesen indokolt esetben (a munka során felmerülő újabb ötlet, gondolat
+nyomán) a témavázlat módosítható.
+Témavázlat (9. sz. melléklet)
+A hallgatónak meg kell határoznia a dolgozat tervezett címét és össze kell állítania a legfőbb
+vázlatpontokat, amit később lehet még bővíteni, részletezni. A cél az, hogy látható legyen a fő
+tartalmi váz, a gondolatmenet.
+A témavázlatot az 1. sz. mellékletben megadott határidőig kell eljutattni a konzulensnek
+elektronikusan.
+Jóváhagyott, leadott témavázlat hiányában a hallgató nem kezdheti meg (vagy ha
+megkezdte, nem folytathatja) a szakdolgozatírást.
+1.6. A szakdolgozat megírása
+1.6.1. A hallgató feladata
+
+8
+A dolgozatot a hallgató önállóan és saját felelőssége mellett készíti el. Ez a felelősség kiterjed
+ a dolgozat tartalmára és annak színvonalára,
+ a források felhasználásának szakmai, jogi és etikai szabályainak betartására,
+ a határidők betartására.
+Külön ki kell emelni a felhasznált forrásokkal kapcsolatos követelmények, szabályok
+betartását, amelyek jól megismerhetők a javasolt módszertani könyvekből.
+Figyelem!
+Ha a hallgató a felhasznált forrásokat nem jelöli szakszerűen, akkor súlyosan vét. Helytelen
+munkamódszer az is, ha a hallgató megjelöli ugyan a forráshelyet, de egy az egyben (vagy
+kisebb változtatásokkal) átveszi a számára szükséges szövegrészeket. Szó szerinti
+szövegátvétel kizárólag idézőjeles hivatkozással és csak indokolt esetben, korlátozott
+terjedelemben lehetséges. Egy szakdolgozat ugyanis nem lehet idézetgyűjtemény. Kizárólag
+olyan szakdolgozat fogadható el, amelynek szövegét a hallgató önállóan fogalmazta meg
+(néhány indokolt idézőjeles, hivatkozott idézet kivételével). Ez úgy érhető el, ha a
+szakdolgozatíró a forrásokat elolvassa, majd a mondanivalóját saját szavaival fogalmazza
+meg.
+A szöveglopás (plágium) következményeként a dolgozatra kizárólag elégtelen osztályzat
+adható. E követelmények fegyelmezett betartását segíti az a „Nyilatkozat” is, amelyben a
+hallgató kijelenti, hogy munkája mind etikai, mind a szerzői jogokra vonatkozó szabályoknak
+megfelel, az önálló tudományos munka eredménye (2. sz. melléklet).
+1.6.2. Konzultáció
+A szakdolgozó hallgatónak – képzéstől és félévtől függően – a
+Szakszeminárium/Szakszeminárium 1./Szakszeminárium 2. kurzust kell felvennie a
+Neptunban. A későbbiekben ennek keretében lesznek a szakdolgozati konzultációk megtartva,
+és ennek a Neptunban történő aláírásával igazolja az oktató, hogy a hallgató járt konzultációra
+és a dolgozata beadható.
+A hallgatónak a konzultációt a KTVSZ 42.§ (15) szerint kötelező igénybe vennie:
+ a munka megkezdésekor,
+ a dolgozat írása során és
+ a kézirat bekötése előtt, a beadást megelőzően legalább egy hónappal korábban.
+A konzulenst háromnál több alkalommal is fel lehet keresni, nemcsak személyesen, hanem a
+dolgozat megírása során kialakult kapcsolattartásnak megfelelően, pl. e-mailen, telefonon.
+A hallgatónak a kéziratot bekötés előtt – a megadott határidőig - elektronikus (Word)
+formátumban kell eljuttatni a konzulenséhez, illetve a konzulens kérésére nyomtatva is.
+A szakszeminárium(ok) és a szakdolgozat teljesítését, a hallgatók munkájának fejlődését,
+illetve a védésre bocsátást a konzulens a Neptun tanulmányi rendszerben:
+a Szakszeminárium vagy a Szakszeminárium 2. tárgy aláírásával igazolja (nem
+teljesítés esetén az aláírást megtagadja),
+A szakszeminárium(ok) teljesítése az alábbiakat igazolja:
+a) a kötelező konzultációk igénybevételét,
+b) az elvégzett hallgatói munkát,
+c) végül a konzulens és a tanszékvezető döntését, hogy a szakdolgozatot védésre
+javasolják.
+
+9
+Amennyiben a belső konzulens a szakdolgozat teljesítését igazoló aláírást megtagadja, a
+hallgatónak egy újabb félév során a Szakdolgozat és a Szakszeminárium 2. tantárgyakat újra
+fel kell vennie.
+Alapképzésen tanuló hallgatók esetén:
+A Szakszeminárium 1. tárgy teljesítésének feltételei:
+a) a dolgozat címének és vázlatának elkészítése,
+b) legalább egy, kb. 7-10 oldalas részfejezet megírása a dolgozatból,
+és ezek konzulens általi elfogadása.
+(A vonatkozó határidőket az 1. sz. melléklet tartalmazza.)
+Ha alapképzésen a Szakszeminárium 1. aláírását a konzulens megtagadja, a tárgyat újra fel kell
+venni. Amíg a Szakszeminárium 1. tárgy aláírással nem teljesül, addig a hallgató nem veheti
+fel a Szakszeminárium 2. és Szakdolgozat tárgyakat.
+A hallgató dolgozatának megírását a gyakorlati helyen is segítheti szakember, aki ott a hallgató
+munkáját irányítja. Az egyetem a dolgozat megírását segítendő a gyakorlati hely szakemberével
+szemben követelményt nem támaszthat. Tapasztalataink alapján azonban a hallgatók
+többségének munkáját ezen a téren is készséggel segítik a vállalati szakemberek.
+1.7. A szakdolgozat benyújtása
+Az elkészített szakdolgozat elektronikus változatát a hallgatónak a megadott határidőig a Neptun
+rendszerbe kell feltölteni. A Tanszék munkatársai megvizsgálják az elektronikus és a nyomtatott
+változat egyezőségét, ugyanekkor, de ellenőrzés után veszik át a szakdolgozatot két példányban
+(kötött), amennyiben a meghatározott formai követelményeknek megfelel. A határidő túllépése
+megadott újabb határidőn belül (maximum 5 munkanap) külön-eljárási díjért lehetséges. A
+póthatáridő nem módosítható.
+A szakdolgozat beadását több dokumentum is kíséri. A 7. sz. mellékletben található a
+beadandó dokumentumok ellenőrzését segítő lista.
+Amennyiben a hallgató sikeresen megvédi szakdolgozatát, úgy a dolgozat egyik kötött
+példányát záróvizsga után visszakapja.
+1.8. Titkosítási kérelem
+Abban az esetben, ha a dolgozat a vállalatot/intézményt érintő bizalmas információkat
+tartalmaz, a vállalat/szervezet írásban kérheti a szakdolgozat titkosítását.
+Az ilyen dolgozatok esetében a dolgozat címoldala elé be kell kötni a 6. sz. mellékletben
+található „Titoktartási nyilatkozatot”. A titkosítási kérelmet a szakdolgozat leadásakor a
+Tanszéken jelezni kell!
+A titkosítási kérelmeket az Egyetem tiszteletben tartja, amelynek nyomán a dolgozatot 5 évig
+zárt anyagként kezeli.
+1.9. A szakdolgozat bírálata
+A szakdolgozatot két bíráló (opponens) értékeli – kivéve felsőoktatási szakképzés -:
+ Az egyik bíráló azonos a dolgozat konzulensével,
+
+10
+ A másik bíráló külső szakember, aki a témát jól ismeri, egyetemi végzettséggel
+rendelkezik, szakdolgozatok, tanulmányok értékelésében tapasztalattal
+rendelkezik.
+A külső bíráló személyére a dolgozat belső konzulense tesz javaslatot, amit a tanszékvezető
+hagy jóvá.
+A szakdolgozatok értékelése egységes szempontrendszer szerint történik, amit a hallgató is
+megismerhet az Útmutatóból (3. sz. melléklet).
+A szakdolgozat bírálati lapját a megadott bírálati szempontokkal, valamint a szakdolgozatot a
+Rektor felkérő levelével együtt a Tanszék küldi ki az opponenseknek. A bírálatot és a bírálók
+által javasolt érdemjegyet - megadott határidőre - a Tanszék részére kell visszaküldeni.
+A bírálók értékelésének két osztályzatbeli különbsége esetén a Tanszékvezető felkérhet egy
+harmadik bírálót a dolgozat minősítésére. A bírálók három osztályzatbeli különbsége esetén,
+valamint ha az egyik bírálat elégtelen, akkor a Tanszékvezetőnek fel kell kérnie egy
+harmadik bírálót is, aki lehet külső és belső bíráló is.
+A védésre javasolt szakdolgozat végleges értékeléséről a Záróvizsga Bizottság dönt. A
+szakdolgozat végleges jegye a záróvizsga minősítésébe, míg a külső és a belső bírálat
+eredménye az oklevél minősítésébe számít be (részletek a KTVSZ 57.§ (16) és 2. sz
+mellékletében).
+A bírálatokat a szakdolgozat védése előtt nyolc nappal a Tanszék eljuttatja a hallgatóhoz.
+Ezt a határidőt a Tanszék túllépheti, ha a külső konzulens elfogadható akadályok miatt késik,
+vagy ha a hallgató pótidőszakban adta le a dolgozatát.
+1.10. A szakdolgozat védése
+A hallgatónak a szakdolgozatát a Záróvizsga Bizottság előtt a komplex záróvizsga részeként
+meg kell védenie. Komplex záróvizsgára – egyéb feltételek teljesítése mellett - csak akkor
+bocsátható a jelölt, ha a szakdolgozatát mindkét bíráló, belső és külső, elfogadásra
+javasolja.
+A hallgatónak a beadott és két bíráló által elfogadásra javasolt dolgozatát a beadás határidejét
+követő záróvizsga időszak végéhez viszonyítva 2 éven belül záróvizsgán meg kell védenie. Ha
+a védésre egy évnél később kerül sor, a hallgató a Neptunban beadott kérvényén a belső
+konzulens/gyakorlatvezetője igazolja, hogy dolgozata változatlan formában nem vesztette el
+aktualitását. Amennyiben a dolgozat átdolgozása indokolt, azt újra kell bíráltatni. Ha a hallgató
+a fenti időtartamon belül szervezett záróvizsgán nem védi meg dolgozatát, akkor újra kell
+szakdolgozat-konzultációra jelentkeznie, és dolgozatát újra kell írnia.
+A védés három részből áll, a hallgató
+a) ismerteti munkájának lényegét tíz percben:
+ a dolgozat témáját
+ célját
+ a kutatás módszereit
+ a kutatás eredményeit és
+ a hallgató önálló következtetéseit.
+b) kitér a bírálatokra:
+ elfogadja vagy
+
+11
+ nem ért egyet a bírálatban felhozott kritikus pontokkal, amelyeket a kutatás
+érveivel meggyőzően alátámaszt.
+c) válaszol a Záróvizsga Bizottság tagjai által a szakdolgozattal kapcsolatban
+feltett kérdésekre.
+A hallgatóknak a szakdolgozat védésekor alkalmazniuk kell a tanulmányaik során elsajátított
+prezentációs technikákat, ppt-ben kell elkészíteniük a védés anyagát, melynek bemutatására
+tíz perc áll rendelkezésükre. Ennek alkalmazása minden hallgató esetében követelmény a
+záróvizsgán minden védés alkalmával. A ppt-ben elkészített anyagot a hallgatónak kell
+magával hoznia, annak bemutatását szolgáló technikai eszközökről az egyetem gondoskodik.
+A tízperces ppt-ben szerkesztett prezentációt gondosan elő kell készíteni, mivel az idő
+betartása a védés értékelésének része.
+A dolgozat megvédését a Záróvizsga Bizottság érdemjeggyel minősíti, ami a komplex
+záróvizsga eredményének része.
+1.11. Szakdolgozat írásának folytatása, ill. javítási lehetősége
+Szakdolgozat írásának folytatására a következő félévben az alábbi esetekben kerülhet sor:
+a) A hallgató a megadott határidőig nem tudja megírni a dolgozatát,
+b) A konzulens nem engedélyezi a dolgozat beadását,
+A szakdolgozat írásának folytatására a következő félévekben az alábbi esetben is sor kerülhet:
+c) A leadott és védésre bocsátható dolgozatát két éven belül nem védte meg a hallgató.
+Amennyiben a hallgató a szakdolgozatát nem fejezi be az első felvétel félévében, abban az
+esetben, vagy új témát választ a következő témaválasztási időszakban, vagy hallgatói
+jogviszony megszűnését követően kérvényezi a téma folytatását a Neptunban leadott
+kérvénnyel, hogy a már korábban kijelölt konzulensnél folytathassa a dolgozatírást. Az adott
+félévben ismételten fel kell vennie a szakdolgozatíráshoz kapcsolódó technikai tárgyakat
+(Szakszeminárium(ok), Szakdolgozat).
+
+12
+2. A szakdolgozat összeállítása, szerkezete
+2.1. A dolgozat összeállítása
+Ebben a pontban a dolgozat összeállítását segítendő mindazon elemeket felsoroljuk, amelyek egy
+szakdolgozatban szerepelhetnek, illetve szerepelniük kell. A sorrend követése érdekében tartalmi
+és formai elemek is találhatók az alábbi felsorolásban, amelyek majd a 3. és a 4. pontban kerülnek
+részletes bemutatásra.
+ Külső címoldal (kötelező a borítón)
+ Belső címoldal (kötelező)
+ Tartalomjegyzék (kötelező)
+A szakdolgozatban írhat a hallgató előszót is. Itt kerülhet sor a témaválasztás és a dolgozat
+megírásával kapcsolatos személyes hangvételű megnyilvánulásra, valamint a
+köszönetnyilvánításra. Köszönetnyilvánítás csak akkor indokolt, ha az nem üres formalitás. A
+köszönetnyilvánítás egyébként kerülhet külön lapra is, ha indokolt és nincs előszó. Az előszó, a
+köszönetnyilvánítás, illetve ezek elmaradása nem befolyásolják a bírálat eredményét!
+A Köszönetnyilvánítás gyakran nevetséges, ezért meg kell gondolni, hogy tényleg szükség van-e
+rá!
+ Bevezetés (kötelező)
+ A téma kifejtése (kötelező)
+ Összegzés (kötelező)
+ Irodalomjegyzék / Felhasznált irodalom (kötelező)
+ Mellékletek/Függelék (szükség szerint kell elkészíteni)
+Mellékletbe kerülnek például egész oldalas táblázatok, ábrák, térképek, nyomtatványok, stb.. A
+mellékletek a dolgozat olyan elemei, amelyek kapcsolódnak a témához, ennek bizonyítékául pedig
+a dolgozat szövegében a mellékletetekre tett utalások, hivatkozások szolgálnak.
+A mellékleteket sorszámozni kell, ami lehet arab és római szám is. A melléklet sorszáma biztosítja,
+hogy a szöveges értékeléskor, illetve hivatkozáskor az olvasó a forrást azonosítani tudja. Az
+alkalmazott mellékletek nagy száma esetén, az áttekinthetőség biztosítása miatt, célszerű azokról
+egy listát készíteni és a mellékletek elé szerkeszteni.
+2.2. A dolgozat szerkezete
+A tartalomjegyzék mutatja a dolgozat szerkezetét, logikai felépítését, és segíti a keresett részek
+megtalálását az oldalszámok feltüntetésével. A tartalomjegyzékben szerepelnie kell a dolgozat
+minden elemének, de nem minden elem kap azonosító számot, például. a Bevezetés és az Összegzés
+sem! (Lásd lentebb!) A dolgozat kifejtése fejezetekből, alfejezetekből és további egységekből áll.
+Célszerű a fejezeteket decimális tagolást alkalmazni. Mivel a dolgozatok általában nem haladják
+meg a 70 oldalt, ezért nem reális háromosztatú fejezeteket (például 2.1.4.) használni. Ügyelni kell
+arra, hogy az (akár) alfejezetek hossza érje el a 3 oldalt.
+A tartalomjegyzéknél kezdődik a dolgozat oldalszámozása. Példa a dolgozat elemeinek
+sorrendje a tartalomjegyzékben:
+Bevezetés 2. oldal
+1. A téma elméleti háttere (például) 5. oldal
+1.1. 8. oldal
+1.2. 11. oldal
+2. A vállalat bemutatása (például) 14. oldal
+
+13
+2.1. 19. oldal
+2.2. 26. oldal
+2.3. 34. oldal
+3. A téma elemzése a vállalatnál (például) 37. oldal
+3.1. 41. oldal
+3.2. 46.oldal
+………
+Összegzés 59. oldal
+Irodalomjegyzék 63. oldal
+Mellékletek /függelék (az oldalszámozás lehet folyamatos)
+A tartalomjegyzékben az oldalszámokat is fel kell tüntetni, ami szövegszerkesztővel hibátlanul
+elkészíthető.
+3. A szakdolgozat tartalmi követelményei
+A szakdolgozat tartalmi követelményei sokfélék, egy-két oldalon nem lehet összefoglalni azokat.
+A tartalmi és formai követelmények teljesítésére a hallgatók tanulmányaik során felkészülhetnek
+több tárgy, több önálló feladat keretében is. A javasolt módszertani könyvek is jó alapot adnak a
+dolgozat szakszerű elkészítéséhez. Ebben a pontban csak néhány igen lényeges követelményre
+szeretnénk felhívni a jelöltek figyelmét.
+3.1. A szakdolgozat nyelve
+Teljes mértékben önálló, magyar nyelven írt munka fogadható el szakdolgozatnak. Előzetes rektori
+engedély alapján a dolgozat idegen nyelven is benyújtható. Ez azt jelenti, hogy a magyar szövegben
+nem szerepelhetnek angol vagy más nyelvű ábrák, táblázatok sem. Nincs szükség arra sem, hogy a
+szövegben a magyar kifejezések mögé azok angol megfelelőjét írják a szakdolgozók zárójelbe. A
+szakmák alapját jelentő kifejezéseket sem szabad kiírni, megmagyarázni. Például GDP, Kg.
+3.2. Általános követelmények
+A szakdolgozat tartalmából ki kell tűnnie, hogy a hallgató
+ a dolgozat megírásához szükséges szakmai, módszertani ismereteket a tanulmányai során
+elsajátította,
+ önálló kutatásra képes, tudja alkalmazni a primer és szekunder kutatás módszereit és képes az
+összegyűjtött információkat elemezni, következtetéseket levonni,
+ a választott témához kapcsolódó szakirodalomban jártas és azok adaptálására képes,
+ megfelelő képességekkel rendelkezik ahhoz, hogy a témájával összefüggő problémát elméleti
+és gyakorlati megközelítésben kifejtsen, önálló véleményt alkosson és megoldási javaslatot
+tegyen,
+ a szakdolgozata a stilisztikai követelményeknek megfelel,
+ szakszerűen összeállított irodalomjegyzéket készít,
+ a szakirodalmi hivatkozásai helyesek,
+ képes a vizsgált állapotokat, tendenciákat, elemzésének eredményeit, következtetéseit
+igényesen kivitelezett táblázatok, ábrák segítségével szemléltetni, és ezek sorszáma, címe,
+valamint forrása rendben fel van tüntetve.
+3.3. A szakdolgozat tartalmi elemei
+A dolgozat fő szerkezetének tartalmi szempontból a hagyományos hármas tagozódást kell követnie:
+a) Bevezető rész (Bevezetés)
+
+14
+ Tartalmazza a témaválasztás indoklását, a téma szakmai fontosságának hangsúlyozását,
+személyes motiváció megfogalmazását;
+ Határozza meg a dolgozat fő céljait, és azokat a kérdéseket, amelyekre a kutatása során a
+hallgató választ keres;
+ Foglalja össze a megoldásra váró feladatokat;
+ Vázolja fel a kutatás, a szakdolgozat készítésének körülményeit;
+ Mutassa be és indokolja a kutatási módszereit.
+Semmi esetre se tartalmazzon H1, H2, H3 stb. felsorolásként elképzeléseket. Sokkal inkább a
+szöveg mondatokkal utaljon a szakdolgozó feltevéseire, a bizonyítandó felvetésekre.
+A Bevezetés nem egyezik meg az annotációval, így ne tartalmazza azt, hogy az egyes fejezetek
+miről fognak szólni.
+b) A téma kifejtése (a dolgozat törzse)
+ Mutassa be a szakdolgozat témájának elméleti vonatkozásait,
+ Ismertesse a megoldandó feladat gazdasági/műszaki környezetét, a vizsgált
+szervezetet/egységet és a gazdasági/műszaki problémát,
+ Részletezze a megoldásra váró feladatot,
+ Tartalmazza a megoldandó feladathoz szükséges elemzéseket és módszereket (statisztikai
+elemzések, mérések, stb.),
+ Mutassa be a kutatás konkrét eredményeit.
+Figyelem: Egyetemünkön elvárt, hogy a szakdolgozat tartalmazzon statisztikai adatokat,
+táblázatokat, grafikonokat és azok elemzését is! Kérdőíves kutatás esetén minimum 200
+lekérdezés szükséges!
+c) Befejező rész (Összegzés)
+ Foglalja össze a vizsgálódás legfőbb eredményeit,
+ Összegezze saját következtetéseit,
+ Tegyen javaslatot a felvetett problémák megoldására.
+Általában a korábbi tartalmi rész 10%-át tegye ki, semmi esetre se ismételje meg a korábban
+leírtakat, hanem az azokból levont következtetéseket írja le.
+Alapképzésben és mesterképzésben:
+A szakdolgozat javasolt arányai: 40-50% elméleti, szakirodalmi feldolgozás, 50-60% az adott
+konkrét feladat, gyakorlati probléma elemzése, illetve egyéni kutatás.
+Felsőoktatási szakképzésben:
+A szakdolgozat javasolt arányai: 30-40% elméleti, szakirodalmi feldolgozás, 60-70% az adott
+konkrét feladat, gyakorlati probléma elemzése, ill. egyéni kutatás, a téma kifejtése.
+3.4. A szakdolgozat szakirodalmi háttere
+A szakdolgozat tudományos jellegű munka, amelynek tükröznie kell a vizsgált kérdés elméleti
+hátterét, mérvadó képviselőinek véleményét, a vitatott álláspontokat és a téma feldolgozott
+szakirodalmi forrásait. A vizsgált kérdés elméleti hátterének bemutatását e tájékoztató füzet nem
+tartalmazhatja, a módszertani források erre is jó útmutatást adnak. E tájékoztatóban csak azokat a
+pontokat emeljük ki, amelyek ráirányítják a hallgatók figyelmét arra, hogy az alábbi elemek nélkül
+a dolgozat nem tekinthető szakszerű munkának.
+
+15
+3.4.1. Szakirodalmi hivatkozás
+A szakdolgozat-készítés egyik alapvető követelménye, hogy a hallgató tanulmányozza a választott
+témához kapcsolódó elméleti és aktuális szakirodalmat, és az ott olvasottakat adekvát módon
+alkalmazza a témafeldolgozás során
+Figyelem!
+A szakirodalmi hivatkozások elengedhetetlen részei a dolgozatnak, amelyeket a szó szerinti
+és a tartalmi idézeteknél, valamint az adatközléseknél, ábráknál, táblázatoknál, képeknél is
+fel kell tüntetni. A hivatkozásoknak a forrás oldalszámát is tartalmazniuk kell.
+A forráshivatkozás dokumentálásának módja: a szövegben az idézet után csak a szerző
+vezetéknevét, a könyv/cikk megjelenésének évszámát, valamint az oldalszámot közöljük, vagy
+internetes forrásnál a dokumentum szerzőjét (legyen az személy, vagy szervezet) és az oldalszámot.
+Ha adatokat (táblázatból) vettünk át, akkor adjuk meg a kibocsátó intézményt és az adat nevét
+(például KSH, Gazdaságilag aktívak, bruttó átlagkereset, reálkereset), majd az Irodalomjegyzékben
+a pontos forrást.
+A dolgozat fejezeteiben elegendő ilyen rövid hivatkozással élni, ami alapján beazonosítható az
+irodalomjegyzékben (pontosan, minden fontos paraméterével együtt) feltüntetett szakirodalom.
+Az irodalomjegyzékben minden forrásnál szerepeljen: a szerző(k) neve, kiadás éve, cím, kiadó.
+Folyóirat esetén meg kell adni az évfolyamot, a folyóirat sorszámát és a felhasznált cikk
+oldalszámát (-tól-ig) is.
+Internetes forrás esetében a pontos hivatkozás a teljes URL címet jelenti, de ügyelve arra, hogy
+ne legyenek a karakterek kékek és aláhúzottak. Ebben az esetben is fel kell azonban tüntetni a
+szerzőt (ha a név nem ismert, akkor az anyagot közzé tevő szervezet, portál nevét), a felhasznált
+anyag címét, valamint a letöltés dátumát. (például KSH, Gazdaságilag aktívak, bruttó átlagkereset,
+reálkereset, http://www.ksh.hu/docs/hun/xstadat/xstadat_hosszu/h_qli001.html, 2019. szeptember
+15.)
+Az idézés főbb lehetőségei a következők:
+ Szó szerinti idézés
+ Tartalmi idézés
+ Idézet idegen nyelven
+ Idézet másodkézből
+ Táblázatok, diagramok, ábrák, képek forrásmegjelölése.
+Fontos, hogy az idézés korrekt és pontosan ellenőrizhető legyen.
+3.4.1.1. Szó szerinti idézés
+Rövidebb, szó szerinti idézéseket idézőjellel illesztünk be a dolgozat szövegébe. A forrást ebben
+az esetben a szövegben kell megadni a szerző nevének, a kiadás évszámának, valamint az
+oldalszámának megjelölésével, például így :
+„Tekintet nélkül a forrásra, az esettanulmány tartalmazhat kvalitatív, illetve kvantitatív
+adatokat…Kvalitatív adatoknak tekintjük a nem számszerű adatokat, kategorikus információkat,
+melyeket szisztematikusan gyűjthetünk és előadhatunk; a kvantitatív adatok pedig számszerűek,
+például információk, amelyek sorrendi, időrendi, vagy arány szerinti méréseken alapulnak.”
+(Robert Yin 2008, 8. oldal)
+A szövegközti szó szerinti idézés csak néhány mondat lehet. Ha az idézett szövegből kihagyunk,
+azt három ponttal jelölni kell. A kihagyás nem változtathatja meg az idézett szöveg jelentését.
+A szó szerinti idézetek mennyisége nem haladhatja meg a szakdolgozat terjedelmének a 1/9-
+ét! Az oldalak maximum egyharmadán lehet szó szerinti idézet.
+3.4.1.2. Tartalmi idézés
+
+16
+Ebben az esetben egy szerzőt nem szó szerint, hanem összefoglalva idézünk. A forrásra való
+hivatkozást itt is szövegen belül kell jelölni, zárójelben a szerző nevének, a kiadás évének és az
+oldalszámnak vagy intervallumnak feltüntetésével. Például: (Tomcsányi Géza 2011, 34-42. oldal)
+3.4.1.3. Idézet idegen nyelven
+Előfordulhat, hogy a dolgozatban eredeti idegen nyelven idézünk egy fontos szakaszt. Ilyenkor
+lábjegyzetben adjuk meg a magyar fordítást is. De csak a konzulenssel való egyeztetés után
+használjunk idegen nyelvű idézetet.
+3.4.1.4. Idézet másodkézből
+Ha egy szövegrészt nem az eredeti forrásból veszünk át, s nem sikerül azt felkutatnunk, láb-
+jegyzetben meg kell adni, hogy kitől, milyen munkából vettük át az idézetet.
+3.4.1.5. Táblázatok, ábrák
+A táblázatok, ábrák/grafikonok mind a gazdasági, mind a műszaki témájú szakdolgozat lényeges
+részeit alkotják, nélkülük dolgozat nem készülhet.
+A táblázatok és az ábrák külön-külön sorszámot és címet kapnak, amit célszerű a táblázat és ábra
+fölé szerkeszteni. Mind a szövegben, mind a mellékletben szereplő táblázatoknak és ábráknak meg
+kell adni a forráshelyét. Ilyenkor a forráshivatkozás általában a táblázat, grafikon alatt szerepeljen
+(Forrás: a szerző vezetékneve, év, oldalszám). A hivatkozott forrást – minden korábban tárgyalt
+paraméterével együtt – fel kell tüntetni az irodalomjegyzékben.
+A táblázatok, ábrák, grafikonok általában alátámasztják, színesítik a dolgozat tartalmi
+mondanivalóját. Fontos, hogy amennyiben ezeket a szövegben helyezzük el, akkor a tartalom és az
+illusztráció lehetőleg szerves egységet alkosson, és utaljunk a szövegben a táblázat, grafikon,
+stb. adataira. Az elemzés során a táblázat és az ábra sorszáma teszi egyértelművé hivatkozásunkat.
+Ha a táblázat és az ábra nagyobb méretű, vagy a kapcsolat ezekkel a forrásokkal kevésbé közvetlen,
+akkor azokat a Mellékletben célszerű szerepeltetni, de ezekre is minden esetben utalni kell a
+szövegben.
+Táblázatok és ábrák nemcsak a hivatkozott forrásokból szerepelhetnek a dolgozatban, hanem a
+hallgató saját maga is szerkeszthet. Ilyenkor forrásként feltüntethetjük, hogy saját kutatás, 2021 (a
+kutatási év) (saját primer kutatás eredményeinek szemléltetésekor) vagy azt a forrást, ahol az
+adatokat vissza lehet keresni, ha nem saját primer kutatásból vettük azokat.
+3.4.2. Irodalomjegyzék/ Felhasznált irodalom
+3.4.2.1. Irodalom, források
+A dolgozat megírása során a jelölt sokféle forrásra támaszkodhat, melyeket az irodalomjegyzékben
+fel kell tüntetni.
+A források lehetnek például:
+ Szakkönyv
+ Főiskolai, egyetemi tankönyv
+ Szakmai folyóirat tanulmánya
+ Napilap cikke
+ A vizsgálatban érintett szervezet (vállalat, pénzügyi intézmény, hivatal stb.) anyagai
+ Internetes anyagok
+ Stb.
+A nyomtatott irodalmaknak nemcsak tartalmi, hanem kibocsátásának évszáma kapcsán is
+relevánsnak kell lennie. A múlt században megjelent könyvek, különösen 1990 előtt nem
+tartalmaznak releváns információkat a marketingről, vagy a menedzsmentről. A mikrovezetők
+tulajdonságai sem azonosak ma az 1980-as évekbeliekével.
+
+17
+Szeretnénk a hallgatók figyelmét felhívni arra, hogy a dolgozat nem állhat csak a
+tanulmányaik során használt kötelező irodalomból és internetes forrásokból. Utóbbiak
+aránya nehezen határozható meg, nagyban függ a feldolgozott témától. De ügyeljünk arra,
+hogy ezek NE népszerűsítő, chat, vélemény, vagy nyitott enciklopédiák legyenek, hanem
+tudományos elemzések, elismert szakemberek tanulmányai, vagy hivatalos adatforrások.
+Internetes források
+A hallgató törekedjen arra, hogy az internetes forrást is elsősorban a papíralapúnál megismert
+paraméterekkel adja meg (az információs anyag vagy a weboldal konkrét címe, a szerző személy
+vagy szervezet neve). Nem elegendő tehát csak az URL (webcím) feltüntetése.
+Az internetes forrás felhasználása és hivatkozása is oly módon történhet, hogy azt az olvasó vissza
+tudja keresni. Az irodalomjegyzékben az internetes forrást részletesen, a pontos találati hely címét
+feltüntetve kell megadni, a letöltés idejének perc-pontos megjelölésével. Ha ismert a feltöltés ideje,
+akkor azt is szerepeltetni kell, mert ez utal az információ keletkezési idejére (és aktualitására).
+Az internetes forrásoknál mindenképp el kell dönteni, hogy azok hitelesek-e? Megbízhatatlan,
+ismeretlen, sehol másol hol hasonló tartalommal nem rendelkező forrásokat ne használjunk fel.
+3.4.2.2. Irodalomjegyzék
+A felhasznált forrásokat szakszerűen rendezni kell, ami a dolgozat irodalomjegyzéke lesz. Az
+irodalomjegyzék a szakdolgozat nélkülözhetetlen része, amelynek összeállítása tükrözi, hogy a
+dolgozat szerzője mennyire ismeri és gyűjtötte össze a téma alapvető és aktuális irodalmát. Az
+irodalomjegyzék és a hivatkozások kapcsolata pedig bizonyítja, hogy a jelölt mennyire tárta fel
+az irodalmat, mennyire ismeri a téma elméleti, általános hátterét, és mennyire képes hitelesen
+támaszkodni a felhasznált forrásokra, beleértve a vállalati, intézményi anyagokat is.
+Az irodalomjegyzék és a hivatkozások szoros kapcsolata abban is megnyilvánul, hogy minden
+hivatkozott forrás szerepeltetendő az irodalomjegyzékben. Az irodalomjegyzék az a hely, ahol egy
+forrás összes fontos paramétere szerepel, tehát a hivatkozásoknál nem kell újra- és újra egy forrás
+számos adatát feltüntetni, hanem elegendő a (dolgozatban a 3.4.1. alatt említett) rövid formában
+hivatkozni.
+Az irodalomjegyzék szakszerű összeállítása a dolgozat kötelező része, tartalmi és formai jegyeket
+tükröz. Irodalomjegyzék és hivatkozások nélkül a dolgozat nem adható be.
+Az irodalomjegyzék összeállítása során a szerzők nevének alfabetikus sorrendbe állításával fel
+kell sorolni mindazokat a könyveket, tanulmányokat, cikkeket, internetes forrásokat és vállalati,
+intézményi stb. anyagokat, amelyeket a jelölt a dolgozat megírásakor felhasznált. Ha az adott
+forrásnak nincs szerzője vagy szerkesztője, akkor a cím első betűje (névelő nélkül) határozza meg
+a forrás helyét a listában! A kizárólag interneten elérhető forrásokat, valamint a felhasznált
+jogszabályokat elkülönítve (külön címszó alatt) soroljuk fel.
+Az irodalomjegyzék szakszerű formában többféle módon is készülhet. Ezek szabatos leírását
+tartalmazzák a szakdolgozatok írását segítő kiadványok. A hallgató választhat e lehetőségek közül,
+de nagyon fontos, hogy dolgozatában következetesen egyféle eljárást alkalmazzon! Az Útmutató
+7. pontjában néhány módszertani forrást jelölünk meg, amelyek pontosan bemutatják az
+irodalomjegyzék elkészítésének módjait is.
+Az irodalomjegyzék szakszerű elkészítése a szakdolgozat alapvető követelménye, amely a
+hivatkozások szakszerű használatával együtt a bírálat során nagy figyelmet kap!
+
+18
+Példa irodalomjegyzék készítésre
+Irodalomjegyzék
+Szakkönyvek:
+Balázs Péter (2002): Az Európai Unió külpolitikája és a magyar-EU kapcsolatok fejlődése. KJK-
+KERSZÖV Jogi és Üzleti Kiadó Kft, Budapest.
+Blahó A. (szerk.) (2007): Európai integrációs alapismeretek. Aula Kiadó. Budapest.
+Borsos B. et al. (1998): Ötletek a fenntartható vidékfejlesztési programok tervezéséhez. CEEWEB,
+Miskolc
+Gundel I. és Harmath J. (1982): A vendéglátás emlékei. 2. kiadás, Közgazdasági és Jogi
+Könyvkiadó, Budapest.
+Hartley, E. (2007): Sokszínű Európa. 50 meglepő tény Európáról és az Európai Unióról. HVK
+Kiadó Zrt., Budapest.
+Könyvrészletek:
+Beszteri Sára (2006): Vámunió, vámügyek. In: Marján Attila (szerk.): Az Európai Unió gaz-dasága.
+2. átd. bőv. kiad. HVG Kiadó Rt., Budapest. 225-244. o.
+Folyóirat-cikkek:
+Horváth Gy. (2005): Magyarország térszerkezete és a régiók intézménye. Területi Statisztika. 4.
+sz. 309-323. o.
+Vállalati irodalom:
+A következő adatokat kell megadni: a vállalat neve, a kiadmány címe és kiadási éve, a vállalat címe,
+az előbbiekben megadott formával egyezően. Például:
+ACCOR Hotels Magyarország (2005): Tájékoztató füzet. Szállodaipar. 1075 Budapest, Kéthly
+Anna tér 1.
+Danubius Szállodaüzemeltető és Szolgáltató Zrt. (2008): Éves beszámoló. 1051 Budapest, Szent
+István tér 11.
+Interjúk:
+Az interjúalany neve, munkahelye, munkaköre, és az interjú készítésének helye és időpontja.
+Például:
+Erdei János elnök, Magyar Szállodaszövetség, Budapest, 2009.09.20.
+Jogszabályok:
+A jogszabály pontos száma, az azt kiadó szerv megjelölése, a közzététel dátuma
+Például:
+74/1999. (XII. 25.) EüM rendelet a természetes gyógytényezőkről
+URL-hivatkozások:
+The European Central Bank, the Eurosystem, the European system of Central Banks. (2006)
+<www.ecb.int/pub/html/indexen.html> (2007. 04.19. 3.30) 20
+További tudnivalók:
+ A fejezetek hossza (még ha alfejezet is) érje el a három oldalt.
+ A fejezetek számai mindig pontra végződnek: 1. vagy 2.4. vagy 3.5.
+ Ne legyen olyan fejezeti szint, ahol csak egyetlen előfordulás van: pl. ha van 2.1.
+alfejezet, akkor legalább 2.2.-nek is lennie kell.
+ A Bevezetés-t és az Összegzés-t nem lehet alfejezetekre bontani.
+ A dolgozatban legyen oldalszám.
+ A dolgozat legyen sorkizárt.
+ Az egyes fejezetek ne tartalmazzanak belső összefoglalást, és ne írják le az elkövetkező
+fejezetek tartalmát.
+ A dolgozat nem felsorolások gyűjteménye, hanem egész mondatok sora. Ezért a
+felsorolt tényezők száma maximum 10 lehet. A szövegen belül természetesen lehet
+vesszővel elválasztott felsorolás, de kettőspont után enterrel elválasztott csak 10.
+ Az így indított felsorolások előtt csak egyfajta karaktert használjunk az egész műben
+(bármit: °• ☺♣♪→)
+
+19
+ Ne használjunk a munkában köznapi rövidítéseket. Írjuk ki, hogy például, illetve,
+körülbelül, milliárd, ezer, stb. Ez utóbbi az egyetlen, ami rövidítésként használható.
+Semmi esetre se használjuk az „úgynevezett” kifejezést, vagy ennek rövidítését.
+ Ne használjunk nem létező szavakat például: meur. Az angol nyelvben a „billion”
+magyarul milliárdot jelent. Erre figyeljünk az adatoknál.
+ Kerüljük el a szóismétléseket, erre szolgál a word F7-es billentyűje.
+ Ügyeljünk arra, hogy a mondatoknak legyen értelme. A ragozás legyen megfelelő, és
+ne legyenek 8 soros mondatok.
+ Az elemzések (SWOT, 4/7P, makro tényezők, stb.) ne felsorolások legyenek, hanem az
+adott tényezőhöz kötődés indokát is tartalmazzák. Így ezek hossza érje el a 10 oldalt.
+Olyan elemzésre, melyek post jellegűek, ne vállalkozzunk a jövő adatainak ismerete
+nélkül, tehát ne készítsünk BCG mátrixot.
+ Ne használjuk a wikipediat.
+ A dolgozat minden betűje fekete legyen.
+ Ne használjuk az aláhúzást kiemelésre.
+ A dolgozatba a képleteket egyenletszerkesztővel készítsük.
+ Ne használjunk SHIFT+ENTER billentyű kombinációt a szakaszok (mondatok) végén.
+ Ne rakjunk fényképeket a dolgozatba, csak ha a témához az elengedhetetlen (például
+hibásan gyártott alkatrész, amit a vizsgált szoftver hibája okozott).
+ Ne használjuk vállalatok, intézmények, vagy az Egyetem logóját a dolgozat oldalain
+(kivéve, ha a tanulmány a logókat elemzi).
+3.5. Lábjegyzet
+A lábjegyzet célja, hogy a szövegben szereplő fogalmakat, rövidítéseket leírja a szerző. Itt kell
+megmagyarázni olyan gondolatokat is, melyek nem kapcsolódnak szorosan a dolgozat tartalmi
+részéhez, de megvilágítják az adott fejezet, vagy mondat hátterét.
+Ezen felül, bármilyen egyéb magyarázat, vagy pontosítás is a lábjegyzetbe kerül.
+
+20
+4. A szakdolgozat formai követelményei
+Ebben a pontban olyan formai követelményekről szólunk, amelyeket a megadott mértékek
+figyelembe vétele mellett rugalmasan lehet alkalmazni, és a dolgozat igényes megjelenítését
+szolgálja.
+4.1. A dolgozat formai elemei
+ Formátum: A/4 fehér papír
+ Terjedelem:
+o Alapképzésben minimum 80 ezer, mesterképzésben minimum 120 ezer, felsőoktatási
+szakképzésben minimum 60 ezer karakter szóköz nélkül (tartalomjegyzék és mellékletek
+nélkül).
+o Maximális terjedelem: alapképzésben és felsőoktatási szakképzésben 120 ezer, mesterképzésben
+140 ezer karakter szóköz nélkül (tartalomjegyzék mellékletek nélkül).
+o Egy oldalon minimum 32 sor és 60 leütés (1800 karakter szóköz nélkül)
+Sortávolság: 1,5
+Betűnagyság: 12
+ Betűtípus: Times New Roman
+ Margó: balról 3,5 - 4 cm, jobbról 2,0 –2,5
+ Nyomtatás: a papír egyik oldalára (kétoldalasra nyomtatott dolgozat nem adható be)
+ Oldalszámozás: a lap alján középen vagy jobb oldalt arab számokkal. Az oldalszámozás a
+tartalomjegyzéktől indul.
+ Kötés: 2 példányban lehetőleg sötét színű vászon- vagy műbőr kötésben
+4.2. A dolgozat borítója és gerince
+A dolgozat külső borítóján arany betűkkel a 4. sz. mellékletben megadott információkat és
+formátumot kell alkalmazni.
+Köttetéskor a szakdolgozat gerincén fel kell tüntetni a hallgató nevét és a dolgozat beadásának
+évét. (Alulra rendezve legyen a név és felülre rendezve az évszám.)
+4.3. A dolgozat belső címoldala
+A dolgozat belső címoldalának formai követelményeit lásd az 5. sz. mellékletben.
+A belső címoldal jobb felső sarkában kell feltüntetni a „Bizalmas” megjelölést, ha a
+vállalat/intézmény a dolgozat titkosítását kérte. (6. sz. melléklet)
+Felhívjuk a figyelmet, hogy az éves beszámoló adatai nem titkosak, azt a cégnyilvántartás
+tartalmazza, ezért a titkosítás csak valóban indokolt esetekben kérhető.
+A konzulens titulusa – a konzulenssel egyeztetve – pontosan kerüljön feltüntetésre.
+4.4. Az elektronikusan feltöltött példány
+A dolgozatot fel kell tölteni a Neptun rendszerbe az alábbi paraméter figyelembe vételével:
+Alkalmazható program: PDF
+
+21
+5. A szakdolgozat leadása és eljárási kérelmek
+5.1. A szakdolgozat leadása
+A szakdolgozat leadásának menete:
+1. A dolgozatot a Neptun rendszerbe fel kell tölteni, a rektor-helyettes jóváhagyása után
+2. A Tanszéken kell leadni a kinyomtatott szakdolgozatot két példányban
+3. A nyomtatott és elektronikus anyag tartalmának teljesen megegyezőnek kell lennie, ezt
+az átvételkor ellenőrzik és eltérés esetén a Tanszék a dolgozatot nem fogadja el!
+4. A határidő túllépése megadott újabb határidőn belül (max. 5 munkanap) különeljárási
+díjért lehetséges a Tanszéken keresztül. A póthatáridő nem módosítható.
+5.2. Szakdolgozati eljárással kapcsolatos kérelmek és lehetőségek
+A szakdolgozat megírásával kapcsolatban és annak írása során is felmerülhetnek különböző
+kérdések, problémák és gondok. Kérdéseikkel a hallgatók az adott probléma jellegének
+megfelelően fordulhatnak:
+a) a konzulenshez
+b) a szak-, szakirány-, specializáció-felelőshöz
+c) a tanszékvezetőhöz
+d) Oktatásszervezési Osztály vezetőjéhez
+e) az oktatási rektorhelyetteshez, valamint
+f) a rektorhoz.
+A felmerülő problémákat azon a szinten célszerű rendezni, ahol azok felmerülnek.
+Természetesen a hallgatók személyesen, bizalommal fordulhatnak a fentiekben felsorolt, a
+szakdolgozat írásával és beadásával érintett munkatársainkhoz a szigorú hivatali sorrend
+betartása nélkül is.
+A szakdolgozattal kapcsolatos kérelmet a Neptunon keresztül az oktatási rektorhelyetteshez
+címezve kell beadni.
+6. Módszertani ajánlás
+A szakdolgozat szakszerű elkészítését és a záróvizsgán való megvédését az alábbi források is
+segítik:
+BABBIE, E. (2003): A társadalomtudományi kutatás gyakorlata. 6. átd. kiad. Balassi Kiadó,
+Budapest
+ECO, U.(1996): Hogyan írjunk szakdolgozatot? Kairosz Kiadó, Budapest
+HOGYAN KELL…(2011): Hogyan kell prezentációt tartani? Letöltve Prezent:
+http://www.hogyankell.hu/Prezent%C3%A1ci%C3%B3t_tartani (2013. október 15. 23:05)
+KOZA A. (2010): Szakdolgozat hat lépésben. Könyvműhely, Budapest
+REYNOLDS, G. (2009): PreZENtáció. HVG könyvek, Budapest Letöltve:
+http://www.sakkom.hu/blog/2010/08/24/hat-prezentacios-fogas-konyvajanlo/ (2011. november 2.
+21:10)
+MAJOROS P. (2004): A kutatásmódszertan alapjai. Tanácsok, tippek, trükkök (nem csak
+dolgozatíróknak). Perfekt Rt., Budapest
+SZABÓ K. (2001): Kommunikáció felsőfokon. 2. átd. bőv. kiad. Kossuth Kiadó, Budapest
+THE PRESENTATION…(2011): The Presentation Secrets of Steve Jobs.
+Letöltve: http://www.youtube.com/watch?v=k-zMRPZpvcw&feature=player_embedded (2011.
+november 12. 21:20)
+
+22
+TOMCSÁNYI P. (2011): A kutatás és más szellemi munka segítése módszeres kreativitással.
+Polgári Szemle, 2011. (7. évf.) 3. szám, 6-29. old. Letöltve:
+http://www.polgariszemle.hu/app/interface.php?view=v_article&ID=444 (2011. október 30.
+10:25)
+VOIT P. (2004): A szakdolgozat-készítés módszertana. Praktikum. TRI-MESTER, Tatabánya
+YIN, R. K. (2003): Case Study Research. Thousand Oaks, CA: Sage Letöltve: Harward Educational
+Review homepage - http://www.hepg.org/her/booknote/96 (2011. szeptember 15. 22:10)
+YIN, R.K. (2008): Esettanulmány készítési módszerek. Fordította: R. Fedor Anita. Letöltve:
+Debreceni Egyetem NTDI http://cherd.unideb.hu/fedor_esettanulmany.pdf (2011. november 12.
+21:55)
+Fenti források az egyetemi Könyvtárban, az elektronikus adatbázisban elérhetők.
+
+23
+7. Mellékletek
+1. sz. A szakdolgozat készítéssel kapcsolatos fontosabb határidők
+Szakdolgozat/diplomadolgozat – Záróvizsga határidők
+2022/2023. tanév tavaszi félévben az alapképzés szakdolgozói számára
+Érintettek Tevékenységek
+2022/23. tanév
+tavaszi félév
+2023. június 12-23.
+záróvizsga esetén
+Hallgatók Kapcsolatfelvétele a konzulenssel a témaválasztás
+egyeztetése. Szakdolgozatra jelentkezés a Neptunban
+téma és konzulens szerint. Egyeztetés az oktatókkal a
+témaválasztásról.
+Az előző félévben a
+Szakszeminárium 1.
+tárgy keretében már
+megtörtént.
+Tanszék Hallgatók tájékoztatása a téma elfogadásáról és a
+konzulens kijelöléséről: a témaválasztás elfogadása esetén
+a Neptunban (Tanulmányok/Hallgató szakdolgozatai
+menüpontban rögzítésre kerül a szakdolgozat témája,
+címe és a konzulens neve); a témaválasztás elutasítása
+esetén a hallgatót a tanszék értesíti ki e-mailen.
+Hallgatók Kapcsolatfelvétele a konzulenssel a témaválasztás
+egyeztetése (személyesen, a konzulenssel egyeztetve).
+Szakdolgozatra pótjelentkezés a Neptunban téma és
+konzulens szerint. Azon hallgatók számára, akik a normál
+határidőben nem választottak, vagy témaválasztásukat
+első körben elutasították.
+Tanszék Hallgatók tájékoztatása a pót téma elfogadásáról és a
+konzulens kijelöléséről.
+Hallgatók A témavázlat elkészítése és benyújtása (a konzulenssel
+egyeztetve). A Szakdolgozati kisérőlap-on a
+szakdolgozati cím, rövid vázlat elkészítése, leadása.
+Hallgatók Részdolgozat leadása a konzulens számára
+elektronikusan vagy kinyomtatva (a konzulens kérése
+szerint).
+Hallgatók Konzultáció (a konzulenssel egyeztetve).
+Igény szerint, de
+három alkalommal
+kötelező!
+Hallgatók A teljes kéziratot konzulenshez elektronikusan vagy
+kinyomtatva (nem kötve) eljuttatni (a konzulens döntése
+szerint).
+2023. április 24.
+Hallgatók Szakdolgozat beadása (szükséges mellékletekkel)
+Beadandó: Szakdolgozat 2 példányban (kötve a
+Tanszéken); nyilatkozat(ok);
+2023. május 2-től
+2023. május 6. 12:00-
+ig
+Hallgatók Szakdolgozat beadása határidőn túl, térítési díj
+ellenében (5.500,- Ft). A tételt a hallgatónak kell kiírnia a
+Neptunban, a szakdolgozat a díj teljesített státusza esetén
+adható be a Tanszéken
+2023. május 8-tól
+2023. május 13.
+12:00-ig
+Hallgatók Záróvizsgára jelentkezés a Neptunban. 2023. május 2-től
+2023. május 13-ig
+
+24
+Hallgatók Szakmai gyakorlatos prezentációk határideje
+záróvizsgázók részére 2023. június 3.
+Hallgatók Záróvizsgázó hallgató vizsgaidőszakának vége 2023. június 5.
+Hallgatók,
+Tanszék,
+Oktatásszervi
+Osztály
+Záróvizsgák lebonyolítása 2023. június 12-23.
+Oktatásszervezési
+Osztály Oklevelek kiállítása 2023. június 26.
+Mindenki Oklevélátadó ünnepség 2023. június 30.
+(péntek)
+Záróvizsgára az a hallgató kerül beosztásra, aki:
+• Jelentkezett záróvizsgára 2023. május 13-ig.
+• Teljesítette a záróvizsgára bocsátás tantervi követelményeit, a végbizonyítványt 2023. június 5-ig
+megszerezte.
+• Pénzügyi tartozása nincs, tartozásait a végbizonyítvány megszerzéséig rendezte.
+Ha a záróvizsgára jelentkezett hallgató a fenti feltételek valamelyikét határidőig nem teljesíti, akkor
+automatikusan töröljük a záróvizsgázók névsorából.
+Hallgatói jogviszony vége: 2023. június 30.
+Szakdolgozat/diplomadolgozat – Záróvizsga határidők
+2022/2023. tanév tavaszi félévében FOKSZ és mesterképzés szakdolgozói számára
+Érintettek Tevékenységek
+2022/23. tanév tavaszi
+félév
+2023. június 12-23.
+záróvizsga esetén
+Hallgatók Kapcsolatfelvétele a konzulenssel a témaválasztás
+egyeztetése. Szakdolgozatra jelentkezés a
+Neptunban téma és konzulens szerint. Egyeztetés az
+oktatókkal a témaválasztásról.
+2023. január 16-29.
+Tanszék Hallgatók tájékoztatása a téma elfogadásáról és a
+konzulens kijelöléséről: a témaválasztás elfogadása
+esetén a Neptunban (Tanulmányok/Hallgató
+szakdolgozatai menüpontban rögzítésre kerül a
+szakdolgozat témája, címe és a konzulens neve); a
+témaválasztás elutasítása esetén a hallgatót a tanszék
+értesíti ki e-mailen.
+2023. február 3.
+Hallgatók Kapcsolatfelvétele a konzulenssel a témaválasztás
+egyeztetése (személyesen, a konzulenssel egyeztetve).
+Szakdolgozatra pótjelentkezés a Neptunban téma és
+konzulens szerint. Azon hallgatók számára, akik a
+2023. február 6-12.
+
+25
+normál határidőben nem választottak, vagy
+témaválasztásukat első körben elutasították.
+Tanszék Hallgatók tájékoztatása a pót téma elfogadásáról és a
+konzulens kijelöléséről. 2023. február 17.
+Hallgatók A témavázlat elkészítése és benyújtása (a konzulenssel
+egyeztetve). A Szakdolgozati kisérőlap-on a
+szakdolgozati cím, rövid vázlat elkészítése, leadása.
+2023. március 19.
+Hallgatók Konzultáció (a konzulenssel egyeztetve). Igény szerint, de három
+alkalommal kötelező!
+Hallgatók A teljes kéziratot konzulenshez elektronikusan vagy
+kinyomtatva (nem kötve) eljuttatni (a konzulens
+döntése szerint).
+2023. április 24.
+Hallgatók Szakdolgozat beadása (szükséges mellékletekkel)
+Beadandó: Szakdolgozat 2 példányban (kötve a
+Tanszéken); nyilatkozat(ok).
+2023. május 2-től
+2023. május 6. 12:00-ig
+Hallgatók Szakdolgozat beadása határidőn túl, térítési díj
+ellenében (5.500,- Ft). A tételt a hallgatónak kell
+kiírnia a Neptunban, a szakdolgozat a díj teljesített
+státusza esetén adható be a Tanszéken
+2023. május 8-tól
+2023. május 13. 12:00-
+ig
+Hallgatók Záróvizsgára jelentkezés a Neptunban. (Az elő-
+záróvizsgánál a jelentkezéshez csatolni kell a
+mesterképzésre történő jelentkezés hitelesítő
+adatlapját.)
+2023. május 2-től
+2023. május 13-ig
+Hallgatók Szakmai gyakorlatos prezentációk határideje
+záróvizsgázók részére 2023. június 3.
+Hallgatók Záróvizsgázó hallgató vizsgaidőszakának vége 2023. június 5.
+Hallgatók,
+Tanszék,
+Oktatásszervezési
+Osztály
+Záróvizsgák lebonyolítása 2023. június 12-23
+Hallgatók
+Oklevél kiállításához szükséges nyelvvizsga
+bemutatása az Oktatásszervezési Osztályon: Az
+eredeti bizonyítvány bemutatása kötelező. Az oklevél
+átvételére csak azok jogosultak, akik a határidőt
+betartják. CSAK MESTERKÉPZÉSBEN!
+2023. június 23.
+Oktatásszervezési
+Osztály Oklevelek kiállítása 2023. június 26.
+Mindenki Oklevélátadó ünnepség 2023. június 30.
+(péntek)
+Záróvizsgára az a hallgató kerül beosztásra, aki:
+• Jelentkezett záróvizsgára 2023. május 13-ig.
+• Teljesítette a záróvizsgára bocsátás tantervi követelményeit, a végbizonyítványt 2023. június 5-ig
+megszerezte.
+• Pénzügyi tartozása nincs, tartozásait a végbizonyítvány megszerzéséig rendezte.
+
+26
+Ha a záróvizsgára jelentkezett hallgató a fenti feltételek valamelyikét határidőig nem teljesíti, akkor
+automatikusan töröljük a záróvizsgázók névsorából.
+Hallgatói jogviszony vége: 2023. június 30.
+Szakszeminárium 1. határidők
+2022/2023. tanév tavaszi félévében
+Érintettek Tevékenységek
+2022/23. tanév tavaszi
+félév
+2024. januári
+záróvizsga esetén
+Hallgatók Kapcsolatfelvétele a konzulenssel a témaválasztás
+egyeztetése. Szakdolgozatra jelentkezés a Neptunban téma
+és konzulens szerint. Egyeztetés az oktatókkal a
+témaválasztásról.
+2023. január 16-29.
+Tanszék Hallgatók tájékoztatása a téma elfogadásáról és a konzulens
+kijelöléséről: a témaválasztás elfogadása esetén a Neptunban
+(Tanulmányok/Hallgató szakdolgozatai menüpontban rögzítésre
+kerül a szakdolgozat témája, címe és a konzulens neve); a
+témaválasztás elutasítása esetén a hallgatót a tanszék értesíti ki
+e-mailen.
+2023. február 3.
+Hallgatók Kapcsolatfelvétele a konzulenssel a témaválasztás
+egyeztetése (személyesen, a konzulenssel egyeztetve).
+Szakdolgozatra pótjelentkezés a Neptunban téma és
+konzulens szerint. Azon hallgatók számára, akik a normál
+határidőben nem választottak, vagy témaválasztásukat első
+körben elutasították.
+2023. február 6-12.
+Tanszék Hallgatók tájékoztatása a pót téma elfogadásáról és a konzulens
+kijelöléséről. 2023. február 17.
+Hallgatók A témavázlat elkészítése és benyújtása (a konzulenssel
+egyeztetve). A Szakdolgozati kisérőlap-on a szakdolgozati cím,
+rövid vázlat elkészítése, leadása.
+2023. március 19.
+Hallgatók
+Konzultáció (a konzulenssel egyeztetve).
+Igény szerint, de
+három alkalommal
+kötelező!
+Hallgatók Részdolgozat leadása a konzulens részére elektronikusan vagy
+kinyomtatva (a konzulens kérése szerint). 2023. június 24.
+
+27
+2. sz. Nyilatkozat az önálló munkáról
+Nyilatkozat
+Alulírott ………………………………………………………. az Edutus Egyetem
+hallgatójaként ezennel büntetőjogi felelősségem tudatában nyilatkozom és aláírásommal
+igazolom, hogy a benyújtott szakdolgozatom saját, önálló munkám. Az abban hivatkozott
+nyomtatott és elektronikus szakirodalom felhasználása a szerzői jogok szabályainak
+megfelelően készült.
+Tudomásul veszem, hogy szakdolgozat esetén plágiumnak számít:
+• szószerinti, vagy attól kismértékben eltérő idézet közlése idézőjel és hivatkozás megjelölése
+nélkül;
+• tartalmi idézet hivatkozás megjelölése nélkül;
+• más publikált gondolatainak (cikkének, dolgozatának) sajátomként való feltüntetése.
+Alulírott kijelentem, hogy a plágium fogalmát megismertem, és tudomásul veszem, hogy
+plágium esetén szakdolgozatom visszautasításra kerül.
+Tatabánya/Budapest, .........év ……….. hó … nap
+………………………………………
+Hallgató aláírása
+
+28
+3. sz. Bírálati szempontok
+ALAPKÉPZÉS
+SZAKDOLGOZAT BÍRÁLATA
+A szakdolgozat készítőjének adatai:
+név:……………………………………………………………….. Neptun kód:……………………………..
+szak:…………………………………………………………………………………………………………………….
+specializáció:……………………………...………………………………………………………..………………
+A dolgozat címe:
+........................................................................................................................................…................
+Belső konzulens neve: ……………………………………………….………………………………………..
+(géppel vagy nyomtatott betűvel kérjük kitölteni)
+AZ ÉRTÉKELÉS KRITÉRIUMAI Maximálisan
+adható pontszám Pontszám
+1. A témaválasztás szakmai fontosságának
+megítélése, célja, vezérfonala, aktualitása 10
+2. A dolgozat szerkezeti egysége, logikai felépítése 10
+3. A témakör feldolgozásának elméleti
+megalapozottsága, a felhasznált hazai és külföldi
+szakirodalom relevanciája, korszerűsége
+15
+4. A kutatási módszerek kapcsolódása a választott
+témához 10
+5. A dolgozat eredményei, a hallgató
+következtetéseinek megalapozottsága, a jelölt által
+produkált hozzáadott érték, a feldolgozott téma
+gyakorlati hatása
+30
+6. A dolgozat stílusa, nyelvezete, külalakja 15
+7. Az irodalomjegyzék szakszerű összeállítása, a
+szakirodalmi hivatkozások formai és tartalmi
+követelményeinek érvényesítése, táblázatok,
+grafikonok szabatos alkalmazása
+10
+Összpontszám 100
+Kérjük, hogy a Bíráló a dolgozatot szövegesen is értékelje kb. egy oldal terjedelemben a fenti
+szempontok szerint (lehet e lap hátoldalán is). Kérjük, hogy bírálatában térjen ki a dolgozatra
+jellemző sajátosságokra és vegye figyelembe, hogy a terjedelmi követelmény min. 80 ezer
+karakter (szóköz nélkül). Kérjük a Bírálót, hogy a szöveges értékelést szövegszerkesztővel
+2 példányban készítse el és a szakdolgozattal együtt küldje el a megadott címre.
+A dolgozat minősítése: 0-59 pontig: elégtelen (1), 60-69 pontig: elégséges (2), 70-79 pontig:
+közepes (3), 80-89 pontig: jó (4), 90 ponttól: jeles (5)
+Érdemjegy (betűvel és számmal): ………………………………………… (…..…. )
+Dátum: ……………………………….……………
+……………………..…………………. ……………………………………………………………………
+A bíráló aláírása (a bíráló munkahelye, munkahely címe)
+
+29
+A dolgozat szöveges értékelése
+Hallgató neve:
+…………………………………………………………………………..…………………………………….
+A dolgozat címe:
+……………………………….……………………………………………………………………………….
+Dátum: ……………………………….……………
+……………………..………………….
+A bíráló aláírása
+
+30
+FELSŐOKTATÁSI SZAKKÉPZÉS
+SZAKDOLGOZAT BÍRÁLATA
+A szakdolgozat készítőjének adatai:
+név:……………………………………………………………….. Neptun kód:……………………………..
+szak:…………………………………………………………………………………………………………………….
+specializáció:……………………………...………………………………………………………………………
+A dolgozat címe:
+........................................................................................................................................…................
+Belső konzulens neve: ………………………………………………………………………………………..
+(géppel vagy nyomtatott betűvel kérjük kitölteni)
+AZ ÉRTÉKELÉS KRITÉRIUMAI Maximálisan
+adható pontszám Pontszám
+1. A témaválasztás szakmai fontosságának
+megítélése, célja, vezérfonala, aktualitása 10
+2. A dolgozat szerkezeti egysége, logikai felépítése 10
+3. A témakör feldolgozásának elméleti
+megalapozottsága, a felhasznált hazai és külföldi
+szakirodalom relevanciája, korszerűsége
+10
+4. A kutatási módszerek kapcsolódása a választott
+témához 10
+5. A dolgozat eredményei, a hallgató
+következtetéseinek megalapozottsága, a jelölt által
+produkált hozzáadott érték, a feldolgozott téma
+gyakorlati hatása
+35
+6. A dolgozat stílusa, nyelvezete, külalakja 15
+7. Az irodalomjegyzék szakszerű összeállítása, a
+szakirodalmi hivatkozások formai és tartalmi
+követelményeinek érvényesítése, táblázatok,
+grafikonok szabatos alkalmazása
+10
+Összpontszám 100
+Kérjük, hogy a Bíráló a dolgozatot szövegesen is értékelje kb. egy oldal terjedelemben a fenti
+szempontok szerint (lehet e lap hátoldalán is). Bírálatában térjen ki a dolgozatra jellemző
+sajátosságokra, melynek során kérjük figyelembe venni, hogy a felsőoktatási szakképzés
+szakdolgozati követelményei között az alapképzéshez képest kisebb súllyal szerepel az
+elméleti megalapozás és nagyobb súllyal a gyakorlati eredmények bemutatása, valamint a
+terjedelmi követelmény is alacsonyabb (min. 60 ezer karakter szóköz nélkül). Kérjük a
+Bírálót, hogy szöveges értékelést szövegszerkesztővel 2 példányban készítse el, és a
+szakdolgozattal együtt küldje el a megadott címre.
+A dolgozat minősítése: 0-59 pontig: elégtelen (1), 60-69 pontig: elégséges (2), 70-79 pontig:
+közepes (3), 80-89 pontig: jó (4), 90 ponttól: jeles (5)
+Érdemjegy (betűvel és számmal): ………………………………………… (…..…. )
+Dátum: ……………………………….……………
+……………………..…………………. ……………………………………………………………………
+A bíráló aláírása (a bíráló munkahelye, munkahely címe)
+
+31
+A dolgozat szöveges értékelése
+Hallgató neve:
+…………………………………………………………………………..…………………………………….
+A dolgozat címe:
+……………………………….……………………………………………………………………………….
+Dátum: ……………………………….……………
+……………………..………………….
+A bíráló aláírása
+
+32
+Mesterképzés
+DIPLOMAMUNKA BÍRÁLATA
+A SZAKDOLGOZAT BÍRÁLATÁNAK SZEMPONTJAI
+A jelölt neve: ……………………………………………………………….…………………………………………..
+A hallgató szakja: …….……………………...………………………………………………………….
+A dolgozat címe: ……..……………………………..……………………………………………………………………..
+A bíráló neve és titulusa: ……………..………………………………………………………………………………...
+(géppel vagy nyomtatott betűvel kérjük kitölteni)
+1. Az értékelés módja és menete
+A szakdolgozatot/diplomamunkát a bíráló a záróvizsgát megelőzően a bírálati lap felhasználásával
+írásban értékeli. A bíráló szöveges és pontozásos értékelést is készít, és javaslatot tesz az
+érdemjegyre.
+2. Szöveges értékelés
+Az értékelésnek tartalmaznia kell: a bíráló véleményét a témáról, a szakdolgozat/diplomamunka
+szembetűnő eredményeit, a főbb hiányosságokat és hibákat. Minden szöveges értékelésben
+célszerű megfogalmazni a dolgozattal kapcsolatban legalább két kérdést, amelyre a hallgató a
+záróvizsga-bizottság előtt válaszol. Kérjük, hogy a Bíráló a dolgozatot szövegesen is értékelje kb.
+egy oldal terjedelemben a fenti szempontok szerint (lehet e lap hátoldalán is). Kérjük, hogy
+bírálatában térjen ki a dolgozatra jellemző sajátosságokra!
+3. Pontozásos értékelés
+3.1. A feldolgozás színvonala (0-20 pont):…………………………..pont
+a) Kevés önálló munkavégzés, esetleg helytelen (vitatható) következtetésekkel. (0-6 pont)
+b) A vizsgálati vagy az irodalmi adatok kevés kritikai értékeléssel kerültek bemutatásra. (8-12 pont)
+c) Az eredmények önállóan, megfelelő kritikai értékeléssel kerültek bemutatásra. (14-18 pont)
+d) Kiemelkedő feldolgozó, szintetizáló, illetve kutató készség bizonyítása, önálló eredményekkel.
+(20 pont)
+3.2. Az irodalom ismerete és felhasználása (0-20 pont): ………………………..pont
+a) A témához tartozó legfontosabb hazai szakkönyvek vonatkozó fejezeteit használja fel, vagy
+hivatkozásai formálisak. (0-8 pont)
+b) Felhasználja a témához tartozó hazai és fontosabb külföldi irodalmat tudományos dolgozatok,
+folyóiratok alapján. (10-16 pont)
+c) A témáról a hazai és külföldi szakirodalomra támaszkodva, történeti elemző kritikai áttekintést
+nyújt. (18-20 pont)
+3.3. A módszerek és eredmények értékelése (0-30 pont): ………………………..pont
+
+33
+a) A választott anyag és módszer helytelen vagy nincs összhangban egymással vagy a témával. (0-
+4 pont)
+b) Az anyag és módszer megválasztása jó, a kivitelezés azonban erősen kritizáható. (6-10 pont)
+c) Az anyag és módszer megválasztása helyes, a kivitelezés megfelelő. (12-18 pont)
+d) Az eredmények elfogadhatók, de értelmezésük és a következtetések nem helytállóak. (20-26
+pont)
+e) Az eredmények, értelmezésük és a következtetések helyesek, meggyőzőek. (28-30 pont)
+3.4. Szerkezeti felépítés (0-10 pont): ………………………..pont
+a) A dolgozat felépítése, tagolása, arányai több vonatkozásban kifogásolhatók. (0-4 pont)
+b) A dolgozat felépítése, tagolása és arányai kis részben kifogásolhatók. (6-8 pont)
+c) A dolgozat a követelményeknek megfelel. (10 pont)
+3.5. Nyelvezet, stílus (0-10 pont): ………………………..pont
+a) Nyelvezet, stílus számos hibával. (0-4 pont)
+b) Nyelvezet, stílus kevés hibával. (6-8 pont)
+c) Nyelvezet, stílus hibátlan, dicséretes. (10 pont)
+3.6. Igényesség, gondosság, kivitelezés (0-10 pont): ………………………..pont
+(Ábrák, grafikonok, táblázatok összeállítása, tetszetős kivitelezése, gépelési hibák kijavítása stb.):
+a) A dolgozatban értelemzavaró gépelési hibák maradtak, a kiállítás több vonatkozásban
+kifogásolható. (0-4 pont)
+b) Gondos munka, kevés kifogással. (6-8 pont)
+c) Szép kiállítású, gondos, kifogástalan munka. (10 pont)
+Összpontszám: ………………………..pont
+A dolgozat minősítése: 0-59 pontig: elégtelen (1), 60-69 pontig: elégséges (2), 70-79 pontig:
+közepes (3), 80-89 pontig: jó (4), 90 ponttól: jeles (5)
+Érdemjegy (betűvel és számmal): ………………………………………… (…..…. )
+Kérjük a Bírálót, hogy szöveges értékelést szövegszerkesztővel 2 példányban készítse el és a
+szakdolgozattal együtt küldje el a megadott címre.
+Dátum: ……………………………….……………
+……………………..…………………. ……………………………………………………………………
+A bíráló aláírása (a bíráló munkahelye, munkahely címe)
+
+34
+4. sz. Külső címoldal
+(A lap felső szélétől 5 cm-re, Times New Roman 16-os méret, nagybetűvel)
+EDUTUS EGYETEM
+(Középen Times New Roman 32-36-os betűméret)
+SZAKDOLGOZAT
+vagy mesterképzés estén:
+DIPLOMAMUNKA
+(Alsó szélétől 5 cm-re Times New Roman 16-os méret, nagybetűkkel)
+HALLGATÓ NEVE
+beadás éve
+
+35
+5. sz. Belső címoldal
+(A lap felső szélétől 2,5 cm-re, Times New Roman 16-os méret, nagybetűvel)
+EDUTUS EGYETEM
+(Középen Times New Roman 16-os méret, nagybetűvel)
+CÍM
+Konzulens: Készítette:
+Témavezető neve Hallgató neve
+titulusa Tagozat
+Szak
+Specializáció (BSc)
+Szakirány (FOKSZ)
+(A lap alsó szélétől 2,5 cm-re, Times New Roman 14-es méret)
+év
+
+36
+6. sz. Titoktartási nyilatkozat
+TITOKTARTÁSI NYILATKOZAT
+A szakdolgozat elkészítése során a hallgató titokban tart minden olyan információt, amelyet
+írásban, szóban vagy más módon kapott, szerzett, azt a titokgazda előzetes írásbeli engedélye
+nélkül nem hozhatja nyilvánosságra, vagy külső harmadik személynek nem szolgáltathatja ki
+és nem teheti hozzáférhetővé.
+A titokvédelem leghosszabb időtartama a beadástól számított öt év.
+A szakdolgozat kizárólag a bírálóknak és a záróvizsga-bizottságnak adható ki titokvédelmi
+nyilatkozatuk megtételével egyidejűleg.
+A szakdolgozat egy példánya a titokvédelmi időszak alatt a Könyvtár páncélszekrényében
+elkülönítve tartandó.
+TITOKGAZDA
+Neve: ………………………………………………..……………………………………….
+Székhelye: ………………………………………………..………………………………….
+Kapcsolattartó neve, beosztása, elérhetősége: ……………………………………………….
+……………..…………………………………..………………………………………………
+Dátum: ………………………………………………..………………………………………
+HALLGATÓ
+Hallgató neve: .………………………………………………..………………………………
+Hallgató képzése: ………………………………………………..…………………………..
+Hallgató lakcíme: …………………………………………………………………………….
+Hallgató személyazonosító igazolvány száma: ………………………………………………
+Dátum: ………………………………………………..………………………………………
+TÉMAVEZETŐ:
+Név: …………………..…………………………………………..…………………………..
+Elérhetősége: ………………………………………………………………………………….
+Dátum: ……………………………………………………………...………………………
+
+37
+7. sz. Beadandó dokumentumok listája
+Dokumentum Forma Példány
+1. Szakdolgozat Neptunba feltöltve 1
+2. Szakdolgozat vászon/műbőrkötés 2
+3. Nyilatkozat nyomtatva 1
+4. Nyilatkozat Neptun - külön file 1
+5. Titoktartási nyilatkozat (ha van) dolgozatba bekötve 1
+6. Titoktartási nyilatkozat (ha van) Neptun - külön file 1
+
+38
+8. sz. Mintatanterv alapján a szakdolgozat-készítés tantárgyai
+Felsőoktatási szakképzés
+szak előfeltétel
+gazdálkodási és
+menedzsment
+75 kredit Szakdolgozati
+szakszeminárium
+Szakdolgozat
+kereskedelem és
+marketing
+turizmus-vendéglátás
+műszaki
+Alapképzés
+szak félév előfeltétel 2023. júniusi
+záróvizsga esetén
+gazdasági
+alapképzés
+22/23
+tavasz
+Szakszeminárium 1.
+Szakmai szigorlat
+Szakszeminárium 2.
+Szakdolgozat
+műszaki
+alapképzés
+22/23
+tavasz
+Szakszeminárium 1.
+Szakmai szigorlat*
+Szakszeminárium 2.
+Szakdolgozat
+szak félév előfeltétel 2024. januári
+záróvizsga esetén
+gazdasági
+alapképzés
+22/23
+tavasz
+gazdálkodási és menedzsment, kereskedelem
+és marketing, nemzetközi gazdálkodás
+alapképzésben: a C modul kreditpontjaiból
+legalább 38 kreditpont megszerzése
+turizmus–vendéglátás alapképzésben: nappali
+tagozaton C modul kreditpontjaiból 38 teljesített
+kredit, levelezőn C modul kreditpontjaiból 30
+teljesített kredit
+turizmus-vendéglátás alapképzésben (a 2020.
+és az utáni mintatanterven lévő hallgatóknak
+első alkalommal): a C modul kreditpontjaiból
+legalább 60 kreditpont és a szakmai szigorlat
+teljesítése
+Szakszeminárium 1.
+műszaki
+alapképzés
+22/23
+tavasz legalább 120 kreditpont megszerzése Szakszeminárium 1.
+* 2017 szeptemberében vagy azt követően iratkozott hallgatók esetén
+Mesterképzés
+szak előfeltétel 2023. júniusi
+záróvizsga esetén
+marketing 75 kredit
+Diplomamunka
+Mester-szeminárium
+Szakdolgozati
+szakszeminárium
+műszaki menedzser 75 kredit
+Szakdolgozat
+Szakdolgozati
+konzultáció
+
+39
+9. sz. Témavázlat
+EDUTUS EGYETEM
+KÉRELEM A SZAKDOLGOZAT CÍMÉNEK
+ÉS RÖVID VÁZLATÁNAK JÓVÁHAGYÁSÁHOZ
+e l e k t r o n i k u s a n b e n y ú j t a n d ó a k o n z u l e n s r é s z é r e
+B e a d á s i h a t á r i d ő :
+2 0 2 3 . j ú n i u s i Z V e s e t é n F O K S Z é s m e s t e r k é p z é s : 2 0 2 3 .
+m á r c i u s 1 9 .
+2 0 2 4 . j a n u á r i Z V e s e t é n a l a p k é p z é s : 2 0 2 3 . m á r c i u s 1 9 .
+A szakdolgozat készítőjének adatai:
+név:……………………………………………………………….. Neptun kód:…………………
+szak:…………………………………………………………………………………………………
+specializáció:……………………………...………………………………………………………..
+A felkért belső konzulens neve a vele történt egyeztetés alapján:…………………………….......
+A konzulens által elfogadott témakör:
+............................................................................................................................................................
+A dolgozat címe:
+........................................................................................................................................…...............
+A dolgozat fő vázlatpontjai:
+A dolgozat teljes kéziratának beadási határideje a belső konzulens részére:
+2023. júniusi ZV esetén: 2023. április 24.
+2024. januári ZV esetén: 2023. november 27.
+Budapest/Tatabánya, 20 ..... év ........................ hó ............nap
+.......................................................
+hallgató aláírása

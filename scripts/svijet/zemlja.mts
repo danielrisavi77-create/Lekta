@@ -51,7 +51,12 @@ interface Dokument extends Nalaz { datoteka: string; odlomci: string[]; sken?: b
 const opis = json<Opis[]>('discovery/svijet/zemlje.json')!.find((z) => z.kod === kod.toUpperCase());
 const popis = json<Popis>(`discovery/svijet/ustanove/${kod}.json`);
 const potvrdaPut = `discovery/svijet/potvrda/${kod}.json`;
-const ogledni = json<{ dokumenti: { id: string; url: string }[] }>(`discovery/svijet/mjerilo/${kod}.json`)?.dokumenti ?? [];
+/** Ogledni dokumenti: vlastiti popis i neovisno mjerilo druge provjere, ako ga zemlja ima. */
+const neovisno = json<{ fakulteti: { id: string; upute?: { url: string }[] }[] }>(`discovery/svijet-provjera/mjerilo/${kod}.json`)?.fakulteti ?? [];
+const ogledni = [
+  ...(json<{ dokumenti: { id: string; url: string }[] }>(`discovery/svijet/mjerilo/${kod}.json`)?.dokumenti ?? []),
+  ...neovisno.flatMap((f) => (f.upute ?? []).map((u) => ({ id: f.id, url: u.url }))),
+].filter((d, i, svi) => svi.findIndex((x) => x.url === d.url) === i);
 
 /** Sve sto zemlja mora imati; `prije` je potrebno vec za citanje, ostalo za objavu. */
 function uvjeti(): { ime: string; ima: boolean; prije?: boolean }[] {
@@ -62,7 +67,7 @@ function uvjeti(): { ime: string; ima: boolean; prije?: boolean }[] {
     { ime: 'adresa javne stranice (zemlje.json: adresa)', ima: Boolean(opis?.adresa), prije: true },
     { ime: 'rijeci za vrste rada (izvori.mts: PO_ZEMLJI)', ima: imaVrste(kod), prije: true },
     { ime: `popis ustanova (ustanove/${kod}.json)`, ima: Boolean(popis?.ustanove.length), prije: true },
-    { ime: `ogledni popis od barem ${OGLEDNIH} dokumenata (mjerilo/${kod}.json)`, ima: ogledni.length >= OGLEDNIH, prije: true },
+    { ime: `ogledni popis od barem ${OGLEDNIH} dokumenata (mjerilo/${kod}.json ili svijet-provjera)`, ima: ogledni.length >= OGLEDNIH, prije: true },
     { ime: `potvrdena pravila (${potvrdaPut})`, ima: Boolean(json<Potvrda>(potvrdaPut)?.zapisi.length) },
     { ime: 'profili', ima: Object.keys(profili).some((id) => id.startsWith(`${kod}-`)) || readFileSync(put('data/catalog/svijet-catalog.json'), 'utf8').includes(`"id": "${kod}-`) },
   ];
@@ -155,6 +160,7 @@ function pokreni(naredba: string, argumenti: string[]): string {
   const r = spawnSync(naredba, argumenti, { cwd: ROOT, encoding: 'utf8', maxBuffer: 1 << 28 });
   const ispis = `${r.stdout}${r.stderr}`;
   console.log(ispis.trimEnd().split('\n').slice(-4).join('\n'));
+  if (r.status !== 0) for (const l of ispis.split('\n').filter((x) => x.includes('GRESKA'))) console.log(l);
   if (r.status !== 0) throw new Error(`pao korak: ${naredba} ${argumenti.join(' ')}`);
   return ispis;
 }

@@ -1,0 +1,209 @@
+BSc Thesis: Final Preparation and Submission
+
+Dear Students, 
+
+This letter clarifies the existing BSc thesis requirements in response to questions raised by students and does not introduce any new requirements. If you have already completed your thesis, you do not need to make any changes. Please only check that the signature requirements described below have been fulfilled. If your thesis has already been bound, the required signed declarations may be enclosed as separate sheets. There is no need to revise, reprint or rebind your thesis.
+
+Submission of the BSc Thesis
+
+The BSc thesis must be submitted in one bound printed copy and in electronic format (PDF) by the submission deadline, as specified below.
+
+Submission deadlines
+
+Electronic submission (PDF): Friday, 11 December 2026.
+
+Submission of one bound printed copy: Monday, 14 December 2026, by 12:00 noon.
+
+Nanotechnology and Quantum Applications specialisation and Scientific Data Processing specialisation
+
+Printed copy: Submit the bound thesis to Júlia Berhidi at the Library of the Institute of Physics. If the library is closed, submit it to the Secretariat of the Institute of Physics.
+
+Electronic copy: Send the PDF version of the thesis by email to Titusz Fehér.
+
+Nuclear Technologies and Sustainable Energetic specialisation
+
+Printed copy: Submit the bound thesis to Vera Szabó.
+
+Electronic copy: Send the PDF version of the thesis by email to Vera Szabó.
+
+Mandatory Neptun submission for all students
+
+In addition to the submission requirements listed above, all students must upload the PDF version of their thesis to Neptun by the submission deadline.
+
+For administrative matters, including problems with uploading your thesis to Neptun, please contact Júlia Berhidi or Vera Szabó.
+
+Before printing and submitting your thesis, please follow the signature instructions in Section 2.1 below.
+
+Content and Formal Requirements for the BSc Thesis
+
+1. Content Requirements
+
+The BSc thesis is a written report presenting the research or research and development results achieved by the Physics BSc student under the supervision of the supervisor, or an independent and critical review of the literature relating to a topic or group of topics agreed upon with the supervisor.
+
+The thesis must constitute independent work based on the knowledge acquired during the Physics BSc programme.
+
+Your own contribution should be clearly identifiable and distinguished from published results and work carried out by other members of the research group. The thesis should demonstrate your understanding of the underlying physics and the methods used, as well as your ability to interpret the results. A new scientific discovery is not required.
+
+2. Structure of the Thesis
+
+2.1. Order and Formal Requirements
+
+The thesis must contain the following elements, in the order given:
+
+•  title page (see Appendix);
+
+•  BSc thesis assignment (see Appendix or Attachment);
+
+•  Declaration of Originality (see Appendix or Attachment);
+
+•  declaration stating that the digital and printed versions of the thesis are identical in content (see Appendix or Attachment);
+
+•  table of contents and, if applicable, a separate list of appendices;
+
+•  main text, containing a detailed and clearly structured discussion;
+
+•  at the end of the main text, a summary of the main conclusions and results, together with expected future developments where relevant;
+
+•  list of figures and tables, if applicable;
+
+•  references;
+
+•  any digital appendices, if applicable submitted electronically;
+
+•  the length of the thesis must be 25–40 pages, printed double-sided, using 12 pt font and 1.5 line spacing;
+
+•  the completed thesis must be submitted with a cover, bound, spiral-bound or otherwise securely fastened.
+
+Signatures and declarations
+
+•  Thesis assignment: include the official BSc thesis assignment in both the PDF and the printed thesis without signatures.
+
+•  Electronic (PDF) version: the Declaration of Originality and the declaration of identical content may be electronically signed. Alternatively, you may include scans of the hand-signed declarations.
+
+•  Printed version: both declarations must be signed by hand, scanned, inserted into the thesis and printed as part of the bound copy.
+
+•  The content of the two versions must be identical; the permitted difference in the form of the signatures does not affect this requirement.
+
+Use the official thesis assignment and declaration forms. The sample title page is provided in the Appendix/Attachment. If you do not have the required forms, please contact Júlia Berhidi or Vera Szabó for administrative assistance.
+
+Additional formatting guidance
+
+Submit any supplementary digital materials (e.g. source code, measurement data or simulation files) electronically, using the submission method specified by your home department. 
+
+2.2. Organisation
+
+The thesis must contain a clear and concise overview of the field under investigation.
+
+The chapters should follow the main issues specified in the assigned thesis task. They may, of course, be subdivided further according to the author’s judgement into sections and subsections with simple and clear headings.
+
+The following is a recommended structure for the main text. It may be adapted to the nature of the project in agreement with your supervisor. You do not need to reorganise a completed thesis solely to match these suggested headings.
+
+•  Introduction and Objectives: Scientific or engineering motivation and the aims of the thesis.
+
+•  Theoretical Background and Literature Review: Relevant physical principles and previous work.
+
+•  Methods: Experimental, theoretical, computational or engineering methods, described in sufficient detail.
+
+•  Results and Discussion: Presentation and interpretation of the results, including uncertainties, limitations and comparison with previous work where relevant.
+
+•  Conclusions and Outlook: Main findings, achievement of the objectives and possible future work.
+
+Results and Discussion may also be separate chapters. For a literature-based thesis, organise the chapters around the research questions and critically compare the sources rather than simply summarising them.
+
+2.3. Text and Style
+
+The thesis must be written in clear, precise scientific English. Use established terminology in the relevant scientific or engineering field. Define abbreviations, acronyms and unfamiliar or ambiguous terms when first introduced.
+
+The symbols and units of measurement used must conform to the conventions generally accepted in the relevant field.
+
+Use SI units wherever appropriate. Define physical quantities and mathematical symbols when first introduced. Avoid vague statements such as “the results were good”; describe the observed trend, the agreement with the model or the quantitative uncertainty instead.
+
+2.4. Tables, Figures and Equations
+
+Figures and tables included in the thesis should be prepared using appropriate document-processing or graphics software. Where necessary, high-quality photographs are also acceptable.
+
+The notation used in equations, and more generally in figures, tables and throughout the entire thesis, must be consistent and should conform to conventions commonly used in science and engineering.
+
+Make sure graph axes are labelled with the physical quantities and units, and that symbols, legends and labels remain readable in the printed version. Include and discuss measurement uncertainties or error bars where relevant. Explain the meaning of your results in the text rather than merely presenting figures.
+
+2.5. Numbering and Cross-References
+
+Since tables and figures cannot always be placed exactly at the point where they are first discussed in the text, they must be numbered and referred to by number.
+
+It is advisable to provide every table and figure with a short, informative title or caption.
+
+Equation numbers must appear in parentheses at the right-hand margin on the same line as the equation, without a full stop.
+
+References to items in the bibliography must use the same numbers in square brackets as those assigned to the corresponding entries in the bibliography. This system eliminates the need for any additional form of reference.
+
+Check that every figure and table is referred to in the text and has an informative caption or title. Cite the source of reproduced or adapted figures, tables and equations. Equations should be integrated into the text and the notation explained.
+
+2.6. References
+
+The bibliography must consist of entries numbered in square brackets. Each entry must contain the relevant bibliographical details of the sources used in preparing the thesis, including:
+
+•  the name(s) of the author(s);
+
+•  the exact title of the work;
+
+•  the place and year of publication, volume number, and ISBN or ISSN, where applicable;
+
+•  the title of the series, where applicable.
+
+Only works whose use or citation can be clearly identified in the text should be included in the bibliography; that is, every item listed in the bibliography must be referred to in the text by its corresponding number in square brackets.
+
+Where appropriate, a URL may also be provided as a reference.
+
+For journal articles, identify the authors, article title, journal, volume, year and page range or article number, and include the DOI where available. For works with many authors, use the author list or a consistent accepted abbreviation (e.g. et al.); do not substitute the editor for the authors of an article. For edited books and handbooks, identify the editor where appropriate.
+
+Cite external ideas, methods, data and figures, including paraphrased or adapted material. Use a consistent numbered reference style. The following are illustrative formats, not mandatory punctuation or layout:
+
+Journal article: [1] A. Author and B. Author, “Article title,” Journal Name, vol. 25, pp. 120–128, 2025, DOI.
+
+Book: [2] A. Author, Book Title, Publisher, place of publication, year.
+
+Website: [3] Author or organisation, “Webpage title,” URL (accessed: date).
+
+Software or dataset: [4] Author or developer, Software or Dataset Title, version, year, DOI or URL.
+
+Final checklist before submission
+
+•  The thesis assignment is included without signatures in both copies.
+
+•  Both declarations are signed and included in the correct form for each version.
+
+•  The title page, table of contents, main text, conclusions and references are complete.
+
+•  Your own contribution is clear, and figures, equations and references have been checked.
+
+•  The PDF and printed thesis have identical content, apart from the permitted signature format.
+
+•  The final PDF is ready for upload to Neptun by the submission deadline, and one double-sided, securely bound printed copy is ready for submission. Any supplementary digital files are ready for electronic submission as instructed by your home department; no CD is required.
+
+Please check your PDF carefully before uploading it to Neptun and printing, especially the page order, signatures, figures and page numbering. Contact your supervisor for academic questions and Júlia Berhidi/Vera Szabó for administrative matters.
+
+Appendices
+
+Sample Title Page
+
+Replace the example positions and affiliations below with the actual details of your supervisor and, if applicable, internal consultant. An internal consultant is required if the supervisor is not employed by the Institute of Physics or the Institute of Nuclear Techniques of the BME Faculty of Natural Sciences. Use the actual year of submission.
+
+BSc THESIS
+
+Title
+
+(maximum two lines)
+
+Author’s name
+
+Supervisor: ....................................
+
+Associate ProfessorBME Faculty of Natural Sciences, Institute of PhysicsDepartment of Atomic Physics
+
+Internal Consultant: .................................... (if applicable)
+
+Associate ProfessorBME Faculty of Natural Sciences, Institute of PhysicsDepartment of Atomic Physics
+
+BME
+
+2026

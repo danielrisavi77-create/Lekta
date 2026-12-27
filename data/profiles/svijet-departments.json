@@ -3936,6 +3936,164 @@
     ]
   },
   {
+    "id": "de-julius-maximilians-universitat-wurzburg-sve-institut-fur-geographie-und-geologie-b-sc-geographie",
+    "unitId": "de-julius-maximilians-universitat-wurzburg-sve",
+    "name": "Institut für Geographie und Geologie, B.Sc. Geographie",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Institut für Geographie und Geologie, B.Sc. Geographie"
+    ],
+    "rules": {},
+    "facts": [
+      "Veličina slova: 11 ili 12 pt (preporuka)",
+      "Prored: 1,5 (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [
+      "Preporuka izvora, veličina slova: 11 ili 12 pt.",
+      "Preporuka izvora, prored: 1,5."
+    ],
+    "sources": [
+      {
+        "title": "Julius-Maximilians-Universität Würzburg: Studienende gegen ende des studiums",
+        "url": "https://www.geographie.uni-wuerzburg.de/studium/studienende-gegen-ende-des-studiums/"
+      }
+    ]
+  },
+  {
+    "id": "de-julius-maximilians-universitat-wurzburg-sve-medizinische-fakultat",
+    "unitId": "de-julius-maximilians-universitat-wurzburg-sve",
+    "name": "Medizinische Fakultät",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Medizinische Fakultät"
+    ],
+    "rules": {},
+    "facts": [
+      "Veličina slova: 12 pt (preporuka)",
+      "Prored: 1,5 (preporuka)",
+      "Margine: gore 3, dolje 3, lijevo 3, desno 3 cm (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [
+      "Preporuka izvora, veličina slova: 12 pt.",
+      "Preporuka izvora, prored: 1,5.",
+      "Preporuka izvora, margine: gore 3, dolje 3, lijevo 3, desno 3 cm."
+    ],
+    "sources": [
+      {
+        "title": "Julius-Maximilians-Universität Würzburg: Promotion",
+        "url": "https://www.med.uni-wuerzburg.de/fachschaft/studium-klinik/promotion/"
+      }
+    ]
+  },
+  {
+    "id": "de-julius-maximilians-universitat-wurzburg-sve-institut-fur-padagogik-lehrstuhl-fur-empirische-bildungsforschung",
+    "unitId": "de-julius-maximilians-universitat-wurzburg-sve",
+    "name": "Institut für Pädagogik, Lehrstuhl für Empirische Bildungsforschung",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final",
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Institut für Pädagogik, Lehrstuhl für Empirische Bildungsforschung"
+    ],
+    "rules": {
+      "font": [
+        "Arial",
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 3,
+        "right": 4,
+        "bottom": 3,
+        "left": 3
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Arial ili Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 3, dolje 3, lijevo 3, desno 4 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Julius-Maximilians-Universität Würzburg: Abschlussarbeiten",
+        "url": "https://www.paedagogik.uni-wuerzburg.de/bildungsforschung/studium-und-lehre/abschlussarbeiten/"
+      }
+    ]
+  },
+  {
+    "id": "de-julius-maximilians-universitat-wurzburg-sve-institut-fur-deutsche-philologie-lehrstuhl-fur-deutsche-sprachwissenschaft",
+    "unitId": "de-julius-maximilians-universitat-wurzburg-sve",
+    "name": "Institut für deutsche Philologie, Lehrstuhl für deutsche Sprachwissenschaft",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Institut für deutsche Philologie, Lehrstuhl für deutsche Sprachwissenschaft"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Julius-Maximilians-Universität Würzburg: Stilblatt",
+        "url": "https://www.germanistik.uni-wuerzburg.de/sprawi/studium-und-lehre/pruefungen/stilblatt/"
+      }
+    ]
+  },
+  {
     "id": "de-julius-maximilians-universitat-wurzburg-biologie-fachgruppe-didaktik-biologie",
     "unitId": "de-julius-maximilians-universitat-wurzburg-biologie",
     "name": "Fachgruppe Didaktik Biologie",
@@ -5421,6 +5579,40 @@
     ]
   },
   {
+    "id": "de-universitat-greifswald-sve-historisches-institut-seminarski",
+    "unitId": "de-universitat-greifswald-sve",
+    "name": "Historisches Institut",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Historisches Institut"
+    ],
+    "rules": {},
+    "facts": [
+      "Font: Times New Roman (preporuka)",
+      "Veličina slova: 12 pt (preporuka)",
+      "Prored: 1,5 (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [
+      "Preporuka izvora, font: Times New Roman.",
+      "Preporuka izvora, veličina slova: 12 pt.",
+      "Preporuka izvora, prored: 1,5."
+    ],
+    "sources": [
+      {
+        "title": "Universität Greifswald: Tipps zum schreiben von hausarbeiten",
+        "url": "https://geschichte.uni-greifswald.de/institut/mitarbeitende/fachschaftsrat/fsr-tipps/tipps-zum-schreiben-von-hausarbeiten/"
+      }
+    ]
+  },
+  {
     "id": "de-universitat-zu-koln-sve-institut-fur-wirtschaftspolitik",
     "unitId": "de-universitat-zu-koln-sve",
     "name": "Institut für Wirtschaftspolitik",
@@ -5519,6 +5711,42 @@
       {
         "title": "Universität zu Köln: Pruefungsamt lp verbuchung",
         "url": "https://mathedidaktik.uni-koeln.de/lehre/pruefungsamt-lp-verbuchung"
+      }
+    ]
+  },
+  {
+    "id": "de-universitat-zu-koln-sve-mathematisch-naturwissenschaftliche-fakultat-m-sc-biochemistry-and-molecular-medicine",
+    "unitId": "de-universitat-zu-koln-sve",
+    "name": "Mathematisch-Naturwissenschaftliche Fakultät, M.Sc. Biochemistry and Molecular Medicine",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Mathematisch-Naturwissenschaftliche Fakultät, M.Sc. Biochemistry and Molecular Medicine"
+    ],
+    "rules": {
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true
+    },
+    "facts": [
+      "Veličina slova: 12 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Universität zu Köln: Module information",
+        "url": "https://chemie.uni-koeln.de/studium-lehre/biochemistry-and-molecular-medicine-master-of-science/module-information"
       }
     ]
   },
@@ -5874,6 +6102,52 @@
       {
         "title": "Philosophische Fakultät, Universität zu Köln: 2025 10 20 Richtlinien",
         "url": "https://evtheol.phil-fak.uni-koeln.de/sites/evtheol/user_upload/2025-10-20_Richtlinien.pdf"
+      }
+    ]
+  },
+  {
+    "id": "de-universitat-zu-koln-phil-fak-musikwissenschaftliches-institut",
+    "unitId": "de-universitat-zu-koln-phil-fak",
+    "name": "Musikwissenschaftliches Institut",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar",
+      "final",
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Musikwissenschaftliches Institut"
+    ],
+    "rules": {
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 3,
+        "right": 4,
+        "bottom": 3,
+        "left": 2
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 3, dolje 3, lijevo 2, desno 4 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Philosophische Fakultät, Universität zu Köln: Verfassen wissenschaftlicher arbeiten",
+        "url": "https://musikwissenschaft.phil-fak.uni-koeln.de/studium/studium-uebersicht/verfassen-wissenschaftlicher-arbeiten"
       }
     ]
   },
@@ -6270,6 +6544,41 @@
       {
         "title": "Fachhochschule Potsdam: Službene upute",
         "url": "https://www.fh-potsdam.de/medien/dokument/leitfaden-hausarbeiten-emw/download?inline"
+      }
+    ]
+  },
+  {
+    "id": "de-fachhochschule-potsdam-sve-fachbereich-sozial-und-bildungswissenschaften-b-a-bildung-und-erziehung-in-der-kindheit",
+    "unitId": "de-fachhochschule-potsdam-sve",
+    "name": "Fachbereich Sozial- und Bildungswissenschaften, B.A. Bildung und Erziehung in der Kindheit",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar",
+      "final"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Fachbereich Sozial- und Bildungswissenschaften, B.A. Bildung und Erziehung in der Kindheit"
+    ],
+    "rules": {},
+    "facts": [
+      "Veličina slova: 12 ili 11 pt (preporuka)",
+      "Prored: 1,5 (preporuka)",
+      "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 3 cm (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [
+      "Preporuka izvora, veličina slova: 12 ili 11 pt.",
+      "Preporuka izvora, prored: 1,5.",
+      "Preporuka izvora, margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 3 cm."
+    ],
+    "sources": [
+      {
+        "title": "Fachhochschule Potsdam: Službene upute",
+        "url": "https://www.fh-potsdam.de/en/media/1484/download?inline"
       }
     ]
   },
@@ -8720,6 +9029,39 @@
     ]
   },
   {
+    "id": "de-universitat-mannheim-sve-mannheim-institute-for-sustainable-energy-studies-mises",
+    "unitId": "de-universitat-mannheim-sve",
+    "name": "Mannheim Institute for Sustainable Energy Studies (MISES)",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final",
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Mannheim Institute for Sustainable Energy Studies (MISES)"
+    ],
+    "rules": {},
+    "facts": [
+      "Veličina slova: 12 pt (preporuka)",
+      "Prored: 1,5 (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [
+      "Preporuka izvora, veličina slova: 12 pt.",
+      "Preporuka izvora, prored: 1,5."
+    ],
+    "sources": [
+      {
+        "title": "Universität Mannheim: Thesis betreuung",
+        "url": "https://www.uni-mannheim.de/mises/lehre/thesis-betreuung/"
+      }
+    ]
+  },
+  {
     "id": "de-universitat-mannheim-bwl-chair-of-sme-research-and-entrepreneurship",
     "unitId": "de-universitat-mannheim-bwl",
     "name": "Chair of SME Research and Entrepreneurship",
@@ -9580,6 +9922,252 @@
     ]
   },
   {
+    "id": "de-ruprecht-karls-universitat-heidelberg-sve-alfred-weber-institut-fur-wirtschaftswissenschaften-chair-of-international-and-development-politics",
+    "unitId": "de-ruprecht-karls-universitat-heidelberg-sve",
+    "name": "Alfred-Weber-Institut für Wirtschaftswissenschaften, Chair of International and Development Politics",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Alfred-Weber-Institut für Wirtschaftswissenschaften, Chair of International and Development Politics"
+    ],
+    "rules": {
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Veličina slova: 12 pt",
+      "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Ruprecht-Karls-Universität Heidelberg: Službene upute",
+        "url": "https://backend.awi.uni-heidelberg.de/de/dokumente/informationen-zu-bachelorarbeiten/download"
+      }
+    ]
+  },
+  {
+    "id": "de-ruprecht-karls-universitat-heidelberg-sve-institut-fur-geowissenschaften",
+    "unitId": "de-ruprecht-karls-universitat-heidelberg-sve",
+    "name": "Institut für Geowissenschaften",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Institut für Geowissenschaften"
+    ],
+    "rules": {},
+    "facts": [
+      "Font: Arial (preporuka)",
+      "Veličina slova: 11 pt (preporuka)",
+      "Prored: 1,5 (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [
+      "Preporuka izvora, font: Arial.",
+      "Preporuka izvora, veličina slova: 11 pt.",
+      "Preporuka izvora, prored: 1,5."
+    ],
+    "sources": [
+      {
+        "title": "Ruprecht-Karls-Universität Heidelberg: Službene upute",
+        "url": "https://backend.geow.uni-heidelberg.de/de/dokumente/leitfaden-zur-anfertigung-von-msc-arbeiten/download"
+      }
+    ]
+  },
+  {
+    "id": "de-ruprecht-karls-universitat-heidelberg-sve-institut-fur-geowissenschaften-zavrsni",
+    "unitId": "de-ruprecht-karls-universitat-heidelberg-sve",
+    "name": "Institut für Geowissenschaften",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Institut für Geowissenschaften"
+    ],
+    "rules": {},
+    "facts": [
+      "Font: Arial (preporuka)",
+      "Veličina slova: 11 pt (preporuka)",
+      "Prored: 1,5 (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [
+      "Preporuka izvora, font: Arial.",
+      "Preporuka izvora, veličina slova: 11 pt.",
+      "Preporuka izvora, prored: 1,5."
+    ],
+    "sources": [
+      {
+        "title": "Ruprecht-Karls-Universität Heidelberg: Službene upute",
+        "url": "https://backend.geow.uni-heidelberg.de/de/dokumente/leitfaden-zur-anfertigung-von-bsc-arbeiten/download"
+      }
+    ]
+  },
+  {
+    "id": "de-ruprecht-karls-universitat-heidelberg-sve-institut-fur-pharmazie-und-molekulare-biotechnologie-ipmb",
+    "unitId": "de-ruprecht-karls-universitat-heidelberg-sve",
+    "name": "Institut für Pharmazie und Molekulare Biotechnologie (IPMB)",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final",
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Institut für Pharmazie und Molekulare Biotechnologie (IPMB)"
+    ],
+    "rules": {
+      "font": [
+        "Arial",
+        "Times Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Arial ili Times Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Ruprecht-Karls-Universität Heidelberg: Službene upute",
+        "url": "https://backend.ingwiss.uni-heidelberg.de/de/dokumente/leitfadenbachelor-masterarbeit/download"
+      }
+    ]
+  },
+  {
+    "id": "de-ruprecht-karls-universitat-heidelberg-sve-agyptologisches-institut",
+    "unitId": "de-ruprecht-karls-universitat-heidelberg-sve",
+    "name": "Ägyptologisches Institut",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Ägyptologisches Institut"
+    ],
+    "rules": {
+      "font": [
+        "Arial",
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true
+    },
+    "facts": [
+      "Font: Arial ili Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5 (preporuka)",
+      "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [
+      "Preporuka izvora, prored: 1,5.",
+      "Preporuka izvora, margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm."
+    ],
+    "sources": [
+      {
+        "title": "Ruprecht-Karls-Universität Heidelberg: Službene upute",
+        "url": "https://backend.aegy.uni-heidelberg.de/de/dokumente/leitfaden-fuer-hausarbeiten/download"
+      }
+    ]
+  },
+  {
+    "id": "de-ruprecht-karls-universitat-heidelberg-sve-ba-classical-archaeology-and-byzantine-archaeology-and-art-history",
+    "unitId": "de-ruprecht-karls-universitat-heidelberg-sve",
+    "name": "BA Classical Archaeology and Byzantine Archaeology and Art History",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "BA Classical Archaeology and Byzantine Archaeology and Art History"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman",
+        "Arial"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true
+    },
+    "facts": [
+      "Font: Times New Roman ili Arial",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Ruprecht-Karls-Universität Heidelberg: Službene upute",
+        "url": "https://backend.arch.uni-heidelberg.de/en/documents/guidelines-ba-thesis-classical-and-byzantine-archaeology/download"
+      }
+    ]
+  },
+  {
     "id": "de-ruprecht-karls-universitat-heidelberg-eth-institut-fur-ethnologie",
     "unitId": "de-ruprecht-karls-universitat-heidelberg-eth",
     "name": "Institut für Ethnologie",
@@ -9718,6 +10306,58 @@
     ]
   },
   {
+    "id": "de-ruprecht-karls-universitat-heidelberg-ibw-institut-fur-bildungswissenschaft-abteilung-personale-kompetenzen-im-schulischen-kontext",
+    "unitId": "de-ruprecht-karls-universitat-heidelberg-ibw",
+    "name": "Institut für Bildungswissenschaft, Abteilung Personale Kompetenzen im schulischen Kontext",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final",
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Institut für Bildungswissenschaft, Abteilung Personale Kompetenzen im schulischen Kontext"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman",
+        "Arial"
+      ],
+      "checkFont": true,
+      "size": [
+        12,
+        11
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Times New Roman ili Arial",
+      "Veličina slova: 12 ili 11 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Faculty of Behavioural and Cultural Studies Education Studies, Ruprecht-Karls-Universität Heidelberg: Službene upute",
+        "url": "https://backend.ibw.uni-heidelberg.de/de/dokumente/leitfaden-abschlussarbeiten/download"
+      }
+    ]
+  },
+  {
     "id": "de-ruprecht-karls-universitat-heidelberg-ingwiss-studiengang-molekulare-biotechnologie",
     "unitId": "de-ruprecht-karls-universitat-heidelberg-ingwiss",
     "name": "Studiengang Molekulare Biotechnologie",
@@ -9801,6 +10441,42 @@
       {
         "title": "Faculty of Philosophy Religious Studies, Ruprecht-Karls-Universität Heidelberg: Službene upute",
         "url": "https://backend.irw.uni-heidelberg.de/de/dokumente/leitfaden-zum-recherchieren-und-schreiben-wissenschaftlicher-arbeiten/download"
+      }
+    ]
+  },
+  {
+    "id": "de-ruprecht-karls-universitat-heidelberg-theologie-systematische-theologie",
+    "unitId": "de-ruprecht-karls-universitat-heidelberg-theologie",
+    "name": "Systematische Theologie",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Systematische Theologie"
+    ],
+    "rules": {
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true
+    },
+    "facts": [
+      "Veličina slova: 12 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Liberal Arts Faculty of Theology (DE), Ruprecht-Karls-Universität Heidelberg: Službene upute",
+        "url": "https://backend.theologie.uni-heidelberg.de/de/dokumente/pruefungsanforderungen-in-systematischer-theologie-oktober-2026/download"
       }
     ]
   },
@@ -10549,6 +11225,55 @@
       {
         "title": "Universität Koblenz: Hausarbeit seminararbeit",
         "url": "https://www.uni-koblenz.de/de/bildungswissenschaften/institut-fuer-grundschulpaedagogik/studium/hausarbeit-seminararbeit"
+      }
+    ]
+  },
+  {
+    "id": "de-universitat-koblenz-sve-institut-fur-musikwissenschaft-und-musikpadagogik-musikwissenschaft",
+    "unitId": "de-universitat-koblenz-sve",
+    "name": "Institut für Musikwissenschaft und Musikpädagogik, Musikwissenschaft",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Institut für Musikwissenschaft und Musikpädagogik, Musikwissenschaft"
+    ],
+    "rules": {
+      "font": [
+        "Open Sans"
+      ],
+      "checkFont": true,
+      "size": [
+        10
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.5,
+        "right": 3.5,
+        "bottom": 2,
+        "left": 3.5
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Open Sans",
+      "Veličina slova: 10 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2, lijevo 3,5, desno 3,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Universität Koblenz: Službene upute",
+        "url": "https://www.uni-koblenz.de/de/philologie-kulturwissenschaften/musik/studium/informationen-fuer-studierende/leitfaden_muwi_2026.pdf/@@download/file"
       }
     ]
   },
@@ -29176,6 +29901,2392 @@
       {
         "title": "Dipartimento di Scienze, Università degli Studi Roma Tre: Službene upute",
         "url": "https://apps.uniroma3.it/public/dottorati/pdf/88ad0ba2-0fe1-42c5-b6b8-b43bedb22469.pdf"
+      }
+    ]
+  },
+  {
+    "id": "hu-elte-sve-orosz-nyelv-es-kultura-tanara-osztatlan-tanarkepzes",
+    "unitId": "hu-elte-sve",
+    "name": "Orosz nyelv és kultúra tanára (osztatlan tanárképzés)",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Orosz nyelv és kultúra tanára (osztatlan tanárképzés)"
+    ],
+    "rules": {
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Eötvös Loránd Tudományegyetem: OROSZ osztatlan tanarkepzes szakdolgozat 2026 jav",
+        "url": "https://tkk.elte.hu/dstore/document/342321/OROSZ_osztatlan_tanarkepzes_szakdolgozat_2026_jav.pdf"
+      }
+    ]
+  },
+  {
+    "id": "hu-elte-ppk-szakiranyu-pedagogus-tovabbkepzesek",
+    "unitId": "hu-elte-ppk",
+    "name": "szakirányú pedagógus-továbbképzések",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "specialist"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "szakirányú pedagógus-továbbképzések"
+    ],
+    "rules": {
+      "size": [
+        12
+      ],
+      "checkSize": true
+    },
+    "facts": [
+      "Veličina slova: 12 pt"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Pedagógiai és Pszichológiai Kar, Eötvös Loránd Tudományegyetem: Ped kepzesek",
+        "url": "https://ppk.elte.hu/file/ped_kepzesek_20170927.pdf"
+      }
+    ]
+  },
+  {
+    "id": "hu-corvinus-sve-politikatudomanyok-ba",
+    "unitId": "hu-corvinus-sve",
+    "name": "Politikatudományok BA",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Politikatudományok BA"
+    ],
+    "rules": {
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Budapesti Corvinus Egyetem: Szakdolgozati kovetelmenyek BA 2022 11 02 86c",
+        "url": "https://www.uni-corvinus.hu/contents/uploads/2022/11/Szakdolgozati-kovetelmenyek-BA_2022.11.02.86c.pdf"
+      }
+    ]
+  },
+  {
+    "id": "hu-corvinus-sve-politikatudomany-ma",
+    "unitId": "hu-corvinus-sve",
+    "name": "Politikatudomány MA",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Politikatudomány MA"
+    ],
+    "rules": {
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Budapesti Corvinus Egyetem: Szakdolgozati kovetelmenyek MA 2022 11 02 c8a",
+        "url": "https://www.uni-corvinus.hu/contents/uploads/2022/11/Szakdolgozati-kovetelmenyek-MA_2022.11.02.c8a.pdf"
+      }
+    ]
+  },
+  {
+    "id": "hu-corvinus-sve-szociologia-alapszak",
+    "unitId": "hu-corvinus-sve",
+    "name": "Szociológia alapszak",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Szociológia alapszak"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3.5
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Budapesti Corvinus Egyetem: SZOC BA szakdolgozati utmutato 2023 24 (2) 178",
+        "url": "https://www.uni-corvinus.hu/contents/uploads/2023/10/SZOC_BA_szakdolgozati_utmutato%202023-24%20(2).178.pdf"
+      }
+    ]
+  },
+  {
+    "id": "hu-corvinus-sve-politikai-marketing-es-kommunikacios-tanacsado-kepzes",
+    "unitId": "hu-corvinus-sve",
+    "name": "Politikai marketing és kommunikációs tanácsadó képzés",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "specialist"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Politikai marketing és kommunikációs tanácsadó képzés"
+    ],
+    "rules": {
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Budapesti Corvinus Egyetem: Službene upute",
+        "url": "https://www.uni-corvinus.hu/contents/uploads/2024/04/Szakdolgozati%20ko%CC%88vetelme%CC%81nyek_Pol_mark_szakir_2023_2024%20tane%CC%81v_20231013-1.556.pdf"
+      }
+    ]
+  },
+  {
+    "id": "hu-corvinus-sve-gazdalkodasi-es-menedzsment-alapszak",
+    "unitId": "hu-corvinus-sve",
+    "name": "gazdálkodási és menedzsment alapszak",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "gazdálkodási és menedzsment alapszak"
+    ],
+    "rules": {
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true
+    },
+    "facts": [
+      "Veličina slova: 12 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Budapesti Corvinus Egyetem: Hallgatoi utmutato szakdolgozatirashoz gm 2021 09 28 v 0e8",
+        "url": "https://www.uni-corvinus.hu/downloads/4gkc.pge3pa/hallgatoi-utmutato-szakdolgozatirashoz-gm-2021-09-28-v.0e8.pdf"
+      }
+    ]
+  },
+  {
+    "id": "hu-corvinus-sve-regionalis-es-kornyezeti-gazdasagtan-mesterszak",
+    "unitId": "hu-corvinus-sve",
+    "name": "Regionális és környezeti gazdaságtan mesterszak",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Regionális és környezeti gazdaságtan mesterszak"
+    ],
+    "rules": {
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true
+    },
+    "facts": [
+      "Veličina slova: 12 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Budapesti Corvinus Egyetem: Reko diplomamunka es szakszem kovetelmenyek 2022 23 8f4",
+        "url": "https://www.uni-corvinus.hu/downloads/5vvu.1j1p9ya/reko-diplomamunka-es-szakszem-kovetelmenyek-2022-23.8f4.pdf"
+      }
+    ]
+  },
+  {
+    "id": "hu-corvinus-sve-ba-in-international-relations",
+    "unitId": "hu-corvinus-sve",
+    "name": "BA in International Relations",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "BA in International Relations"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Budapesti Corvinus Egyetem: Službene upute",
+        "url": "https://www.uni-corvinus.hu/downloads/dh8b.10doxfd/ir-ba-thesis-guidelines-2026-2027.pdf"
+      }
+    ]
+  },
+  {
+    "id": "hu-corvinus-sve-ma-in-international-relations",
+    "unitId": "hu-corvinus-sve",
+    "name": "MA in International Relations",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "MA in International Relations"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Budapesti Corvinus Egyetem: Službene upute",
+        "url": "https://www.uni-corvinus.hu/downloads/dkyp.3k1q3k/ir-ma-thesis-guidelines-2026-2027-1.pdf"
+      }
+    ]
+  },
+  {
+    "id": "hu-bme-kjk-kozlekedestechnologiai-es-kozlekedesgazdasagi-tanszek",
+    "unitId": "hu-bme-kjk",
+    "name": "Közlekedéstechnológiai és Közlekedésgazdasági Tanszék",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final",
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Közlekedéstechnológiai és Közlekedésgazdasági Tanszék"
+    ],
+    "rules": {
+      "size": [
+        12
+      ],
+      "checkSize": true
+    },
+    "facts": [
+      "Veličina slova: 12 pt"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Közlekedésmérnöki és Járműmérnöki Kar, Budapesti Műszaki és Gazdaságtudományi Egyetem: KTKG szakd diplt szerkesztesi utmutato",
+        "url": "https://ktkg.bme.hu/wp-content/uploads/2022/02/KTKG_szakd_diplt_szerkesztesi_utmutato.docx"
+      }
+    ]
+  },
+  {
+    "id": "hu-bme-ttk-fizikus-mernok-alapkepzes",
+    "unitId": "hu-bme-ttk",
+    "name": "fizikus-mérnök alapképzés",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "fizikus-mérnök alapképzés"
+    ],
+    "rules": {
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true
+    },
+    "facts": [
+      "Veličina slova: 12 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Természettudományi Kar, Budapesti Műszaki és Gazdaságtudományi Egyetem: BSc thesis submission guidance for approval",
+        "url": "https://ttk.bme.hu/sites/default/files/dokumentumok/kepzes/alapkepzes/fizikus-mernok/BSc_thesis_submission_guidance_for_approval_20261208.docx"
+      }
+    ]
+  },
+  {
+    "id": "hu-de-sve-szabad-bolcseszet-filozofia-es-esztetika-zarodolgozat",
+    "unitId": "hu-de-sve",
+    "name": "Szabad Bölcsészet, Filozófia és Esztétika (záródolgozat)",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Szabad Bölcsészet, Filozófia és Esztétika (záródolgozat)"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Debreceni Egyetem: Tajekoztato szabad bolcsesz zarodolg zarovizsga 2018",
+        "url": "https://filozofia.unideb.hu/sites/default/files/upload_documents/tajekoztato_szabad_bolcsesz_zarodolg_zarovizsga_2018.doc"
+      }
+    ]
+  },
+  {
+    "id": "hu-de-sve-institute-of-english-and-american-studies",
+    "unitId": "hu-de-sve",
+    "name": "Institute of English and American Studies",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Institute of English and American Studies"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 2,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 2",
+      "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Debreceni Egyetem: Thesis guidelines",
+        "url": "https://ieas.unideb.hu/sites/default/files/upload_documents/thesis_guidelines.doc"
+      }
+    ]
+  },
+  {
+    "id": "hu-de-sve-institute-of-english-and-american-studies-diplomski",
+    "unitId": "hu-de-sve",
+    "name": "Institute of English and American Studies",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Institute of English and American Studies"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 2,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 2",
+      "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Debreceni Egyetem: Thesis guidelines ma",
+        "url": "https://ieas.unideb.hu/sites/default/files/upload_documents/thesis_guidelines_ma.doc"
+      }
+    ]
+  },
+  {
+    "id": "hu-de-sve-szociologia-ba-szak",
+    "unitId": "hu-de-sve",
+    "name": "Szociológia BA szak",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Szociológia BA szak"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "spacing": 1.5,
+      "checkSpacing": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Debreceni Egyetem: Szociologia ba szak szakdolgozati kovetelmenyek",
+        "url": "https://szociologia.unideb.hu/sites/default/files/inline-files/szociologia_ba_szak_szakdolgozati_kovetelmenyek.pdf"
+      }
+    ]
+  },
+  {
+    "id": "hu-de-sve-tortenelmi-es-neprajzi-doktori-iskola",
+    "unitId": "hu-de-sve",
+    "name": "Történelmi és Néprajzi Doktori Iskola",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Történelmi és Néprajzi Doktori Iskola"
+    ],
+    "rules": {
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2,
+        "right": 2,
+        "bottom": 2,
+        "left": 3
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2, dolje 2, lijevo 3, desno 2 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Debreceni Egyetem: Doktori ertekezes formai kovetelmenyei",
+        "url": "https://tndi.unideb.hu/doktori-ertekezes-formai-kovetelmenyei"
+      }
+    ]
+  },
+  {
+    "id": "hu-de-sve-tortenelmi-intezet",
+    "unitId": "hu-de-sve",
+    "name": "Történelmi Intézet",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar",
+      "final",
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Történelmi Intézet"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Debreceni Egyetem: Iranytu tortenelem szakos hallgatoknak",
+        "url": "https://tortenelem.unideb.hu/iranytu-tortenelem-szakos-hallgatoknak"
+      }
+    ]
+  },
+  {
+    "id": "hu-de-btk-neveles-es-muvelodestudomanyi-intezet",
+    "unitId": "hu-de-btk",
+    "name": "Nevelés- és Művelődéstudományi Intézet",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final",
+      "graduate",
+      "specialist"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Nevelés- és Művelődéstudományi Intézet"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Bölcsészettudományi Kar, Debreceni Egyetem: Szakdolgozat informaciok es biralati lap",
+        "url": "https://ni.unideb.hu/sites/default/files/upload_documents/szakdolgozat_informaciok_es_biralati_lap.pdf"
+      }
+    ]
+  },
+  {
+    "id": "hu-ekke-ttk-foldrajz-es-kornyezettudomanyi-intezet",
+    "unitId": "hu-ekke-ttk",
+    "name": "Földrajz és Környezettudományi Intézet",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Földrajz és Környezettudományi Intézet"
+    ],
+    "rules": {
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Természettudományi Kar, Eszterházy Károly Katolikus Egyetem: Službene upute",
+        "url": "https://uni-eszterhazy.hu/api/media/file/dc8f6a45fa86d3e4e457e618e7ab6739da1e8434"
+      }
+    ]
+  },
+  {
+    "id": "hu-ekke-ttk-kornyezettan-bsc",
+    "unitId": "hu-ekke-ttk",
+    "name": "környezettan BSc",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "környezettan BSc"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Természettudományi Kar, Eszterházy Károly Katolikus Egyetem: Službene upute",
+        "url": "https://uni-eszterhazy.hu/api/media/file/e9de5777bd0fe3d946b45695f376299c1dc68bf2"
+      }
+    ]
+  },
+  {
+    "id": "hu-kre-btk-pszichologiai-doktori-iskola",
+    "unitId": "hu-kre-btk",
+    "name": "Pszichológiai Doktori Iskola",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Pszichológiai Doktori Iskola"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Bölcsészet- és Társadalomtudományi Kar, Károli Gáspár Református Egyetem: Pszichológiai Doktori Iskola Mukodesi Szabalyzat FT",
+        "url": "https://btk.kre.hu/images/pdi/Pszichol%C3%B3giai_Doktori_Iskola_Mukodesi_Szabalyzat%2020250619_FT.pdf"
+      }
+    ]
+  },
+  {
+    "id": "hu-me-btk-tortenettudomanyi-intezet",
+    "unitId": "hu-me-btk",
+    "name": "Történettudományi Intézet",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Történettudományi Intézet"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Bölcsészet- és Társadalomtudományi Kar, Miskolci Egyetem: BTK TTI Szakdolgozat keszítesi szabalyzat",
+        "url": "https://tti.uni-miskolc.hu/files/34013/BTK_TTI_Szakdolgozat-keszi%CC%81tesi_szabalyzat.docx"
+      }
+    ]
+  },
+  {
+    "id": "hu-pe-htk-angol-amerikai-intezet",
+    "unitId": "hu-pe-htk",
+    "name": "Angol-Amerikai Intézet",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final",
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Angol-Amerikai Intézet"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3.5
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Humántudományi Kar, Pannon Egyetem: Szakdolgozat",
+        "url": "https://aai.htk.uni-pannon.hu/oktatas/szakdolgozat"
+      }
+    ]
+  },
+  {
+    "id": "hu-pe-htk-angol-nyelvoktato-mesterszak",
+    "unitId": "hu-pe-htk",
+    "name": "Angol nyelvoktató mesterszak",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Angol nyelvoktató mesterszak"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Humántudományi Kar, Pannon Egyetem: Insturctor of EFL thesis work",
+        "url": "https://aai.htk.uni-pannon.hu/images/docman-files/files/insturctor_of_EFL_thesis_work.pdf"
+      }
+    ]
+  },
+  {
+    "id": "hu-pe-htk-angol-amerikai-intezet-zavrsni",
+    "unitId": "hu-pe-htk",
+    "name": "Angol-Amerikai Intézet",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Angol-Amerikai Intézet"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3.5
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Humántudományi Kar, Pannon Egyetem: 25 szakdolgozat",
+        "url": "https://aai.htk.uni-pannon.hu/oktatas/25-szakdolgozat"
+      }
+    ]
+  },
+  {
+    "id": "hu-pe-htk-magyar-es-alkalmazott-nyelvtudomanyi-intezet",
+    "unitId": "hu-pe-htk",
+    "name": "Magyar és Alkalmazott Nyelvtudományi Intézet",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final",
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Magyar és Alkalmazott Nyelvtudományi Intézet"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3.5
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Humántudományi Kar, Pannon Egyetem: Szakdolgozat",
+        "url": "https://manyi.htk.uni-pannon.hu/images/pdf/Szakdolgozat.pdf"
+      }
+    ]
+  },
+  {
+    "id": "hu-pe-htk-nevelestudomanyi-intezet",
+    "unitId": "hu-pe-htk",
+    "name": "Neveléstudományi Intézet",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final",
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Neveléstudományi Intézet"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Humántudományi Kar, Pannon Egyetem: Diplomadolgozati szakdolgozati biralati szempontok HTK Nevelestudomanyi Intezet",
+        "url": "https://nti.htk.uni-pannon.hu/images/Hallgatoknak/Diplomadolgozati_szakdolgozati_biralati%20szempontok_HTK_Nevelestudomanyi%20Intezet.pdf"
+      }
+    ]
+  },
+  {
+    "id": "hu-pte-btk-irodalom-es-kulturatudomanyi-doktori-iskola",
+    "unitId": "hu-pte-btk",
+    "name": "Irodalom- és Kultúratudományi Doktori Iskola",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Irodalom- és Kultúratudományi Doktori Iskola"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Bölcsészet- és Társadalomtudományi Kar, Pécsi Tudományegyetem: BTDT IKDI szabalyzat alairt",
+        "url": "https://btk.pte.hu/sites/btk.pte.hu/files/irodalom-es-kulturatudomanyi-doktori-iskola/Szab%C3%A1lyzatok/BTDT_IKDI_szabalyzat_20250912_alairt.pdf"
+      }
+    ]
+  },
+  {
+    "id": "hu-pte-btk-kommunikacio-es-mediatudomanyi-tanszek-ma",
+    "unitId": "hu-pte-btk",
+    "name": "Kommunikáció- és médiatudományi tanszék, MA",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Kommunikáció- és médiatudományi tanszék, MA"
+    ],
+    "rules": {
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3.5
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Bölcsészet- és Társadalomtudományi Kar, Pécsi Tudományegyetem: Kommunikacio es mediatudomanyi tanszek MA szakdolg szabaly 2024",
+        "url": "https://btk.pte.hu/sites/btk.pte.hu/files/hallgatok/Kommunikacio-%20es%20mediatudomanyi%20tanszek_MA_szakdolg_szabaly_2024.pdf"
+      }
+    ]
+  },
+  {
+    "id": "hu-pte-btk-anglisztika-ba",
+    "unitId": "hu-pte-btk",
+    "name": "Anglisztika BA",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Anglisztika BA"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Bölcsészet- és Társadalomtudományi Kar, Pécsi Tudományegyetem: Anglisztika BA szakdolgozati követelmény",
+        "url": "https://btk.pte.hu/sites/btk.pte.hu/files/vicelab/Anglisztika%20BA_szakdolgozati_k%C3%B6vetelm%C3%A9ny.docx"
+      }
+    ]
+  },
+  {
+    "id": "hu-pte-btk-master-in-sociology",
+    "unitId": "hu-pte-btk",
+    "name": "Master in Sociology",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Master in Sociology"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Bölcsészet- és Társadalomtudományi Kar, Pécsi Tudományegyetem: Master in sociology student information",
+        "url": "https://btk.pte.hu/hu/szociologia/master-in-sociology-student-information"
+      }
+    ]
+  },
+  {
+    "id": "hu-pte-btk-sociology-ma",
+    "unitId": "hu-pte-btk",
+    "name": "Sociology MA",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Sociology MA"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Bölcsészet- és Társadalomtudományi Kar, Pécsi Tudományegyetem: 01 MA Thesis Requirements EN",
+        "url": "https://btk.pte.hu/sites/btk.pte.hu/files/szociologia/ENGMA/01_MA_Thesis_Requirements_EN.pdf"
+      }
+    ]
+  },
+  {
+    "id": "hu-pte-ktk-gazdalkodastani-doktori-iskola",
+    "unitId": "hu-pte-ktk",
+    "name": "Gazdálkodástani Doktori Iskola",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Gazdálkodástani Doktori Iskola"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3.5
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Közgazdaságtudományi Kar, Pécsi Tudományegyetem: Gphd disszertacios kovetelmenyek",
+        "url": "https://ktk.pte.hu/sites/ktk.pte.hu/files/images/kepzes/phd/gphd_disszertacios_kovetelmenyek.pdf"
+      }
+    ]
+  },
+  {
+    "id": "hu-pte-kpvk-illyes-gyula-pedagoguskepzo-intezet-tanito-ba-szak",
+    "unitId": "hu-pte-kpvk",
+    "name": "Illyés Gyula Pedagógusképző Intézet, Tanító BA szak",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Illyés Gyula Pedagógusképző Intézet, Tanító BA szak"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3.5
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Kultúratudományi, Pedagógusképző és Vidékfejlesztési Kar, Pécsi Tudományegyetem: Szakdolgozati utmutato kt hatarozattal",
+        "url": "https://kpvk.pte.hu/sites/kpvk.pte.hu/files/szakdolgozati_temajegyzek/szakdolgozati_utmutato_kt_hatarozattal.pdf"
+      }
+    ]
+  },
+  {
+    "id": "hu-se-sve-oralbiologiai-tanszek",
+    "unitId": "hu-se-sve",
+    "name": "Orálbiológiai Tanszék",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Orálbiológiai Tanszék"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Semmelweis Egyetem: Szakdolgozat temak",
+        "url": "https://semmelweis.hu/oralbiologia/oktatas/szakdolgozat-temak/"
+      }
+    ]
+  },
+  {
+    "id": "hu-se-sve-magatartastudomanyi-intezet",
+    "unitId": "hu-se-sve",
+    "name": "Magatartástudományi Intézet",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Magatartástudományi Intézet"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Semmelweis Egyetem: Szakdolgozat 2",
+        "url": "https://semmelweis.hu/magtud/oktatas/szakdolgozat-2/"
+      }
+    ]
+  },
+  {
+    "id": "hu-se-gytk-farmakognoziai-intezet",
+    "unitId": "hu-se-gytk",
+    "name": "Farmakognóziai Intézet",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Farmakognóziai Intézet"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 3,
+        "right": 3,
+        "bottom": 3,
+        "left": 3
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 3, dolje 3, lijevo 3, desno 3 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Gyógyszerésztudományi Kar, Semmelweis Egyetem: Diplomamunka",
+        "url": "https://semmelweis.hu/farmakognozia/oktatas/diplomamunka/"
+      }
+    ]
+  },
+  {
+    "id": "hu-se-gytk-department-of-pharmacognosy",
+    "unitId": "hu-se-gytk",
+    "name": "Department of Pharmacognosy",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Department of Pharmacognosy"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 3,
+        "right": 3,
+        "bottom": 3,
+        "left": 3
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 3, dolje 3, lijevo 3, desno 3 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Gyógyszerésztudományi Kar, Semmelweis Egyetem: Thesis",
+        "url": "https://semmelweis.hu/farmakognozia/en/education/thesis/"
+      }
+    ]
+  },
+  {
+    "id": "hu-sze-dfk-igazsagugyi-igazgatasi-alapkepzesi-szak",
+    "unitId": "hu-sze-dfk",
+    "name": "Igazságügyi igazgatási alapképzési szak",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Igazságügyi igazgatási alapképzési szak"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman",
+        "Calibri"
+      ],
+      "checkFont": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Times New Roman ili Calibri",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Deák Ferenc Állam- és Jogtudományi Kar, Széchenyi István Egyetem: Nohtml",
+        "url": "https://dfk.sze.hu/downloadmanager/download/nohtml/1/id/32499/m/4082"
+      }
+    ]
+  },
+  {
+    "id": "hu-szte-ajk-nemzetkozi-tanulmanyok-angol-nyelven",
+    "unitId": "hu-szte-ajk",
+    "name": "Nemzetközi tanulmányok (angol nyelven)",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Nemzetközi tanulmányok (angol nyelven)"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Állam- és Jogtudományi Kar, Szegedi Tudományegyetem: Download php",
+        "url": "https://www.juris.u-szeged.hu/download.php?docID=181330"
+      }
+    ]
+  },
+  {
+    "id": "hu-szte-bbmk-osztatlan-tanarkepzes-kozismereti-ketszakos",
+    "unitId": "hu-szte-bbmk",
+    "name": "osztatlan tanárképzés (közismereti, kétszakos)",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "osztatlan tanárképzés (közismereti, kétszakos)"
+    ],
+    "rules": {
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3.5
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Bartók Béla Művészeti Kar, Szegedi Tudományegyetem: Download php",
+        "url": "https://www.music.u-szeged.hu/download.php?docID=177343"
+      }
+    ]
+  },
+  {
+    "id": "hu-szte-bbmk-osztott-reszidos-tanari-mesterkepzes",
+    "unitId": "hu-szte-bbmk",
+    "name": "osztott részidős tanári mesterképzés",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "osztott részidős tanári mesterképzés"
+    ],
+    "rules": {
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3.5
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Bartók Béla Művészeti Kar, Szegedi Tudományegyetem: Download php",
+        "url": "https://www.music.u-szeged.hu/download.php?docID=177345"
+      }
+    ]
+  },
+  {
+    "id": "hu-szte-btk-olasz-tanszek-osztatlan-tanarkepzes",
+    "unitId": "hu-szte-btk",
+    "name": "Olasz Tanszék, osztatlan tanárképzés",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Olasz Tanszék, osztatlan tanárképzés"
+    ],
+    "rules": {
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3.5
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Bölcsészet- és Társadalomtudományi Kar, Szegedi Tudományegyetem: Szakdolgozat tanari",
+        "url": "https://arts.u-szeged.hu/olasztanszek/szakdolgozatok/szakdolgozat-tanari"
+      }
+    ]
+  },
+  {
+    "id": "hu-szte-btk-osztatlan-tanarkepzes",
+    "unitId": "hu-szte-btk",
+    "name": "osztatlan tanárképzés",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "osztatlan tanárképzés"
+    ],
+    "rules": {
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3.5
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Bölcsészet- és Társadalomtudományi Kar, Szegedi Tudományegyetem: Download php",
+        "url": "https://arts.u-szeged.hu/download.php?docID=140405"
+      }
+    ]
+  },
+  {
+    "id": "hu-szte-btk-vallastudomanyi-tanszek",
+    "unitId": "hu-szte-btk",
+    "name": "Vallástudományi Tanszék",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Vallástudományi Tanszék"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2,
+        "bottom": 2.5,
+        "left": 3
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Bölcsészet- és Társadalomtudományi Kar, Szegedi Tudományegyetem: Download php",
+        "url": "https://arts.u-szeged.hu/download.php?docID=183761"
+      }
+    ]
+  },
+  {
+    "id": "hu-szte-btk-filozofia-tanszek-muveszettortenet-specializacio",
+    "unitId": "hu-szte-btk",
+    "name": "Filozófia Tanszék, Művészettörténet specializáció",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Filozófia Tanszék, Művészettörténet specializáció"
+    ],
+    "rules": {
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Bölcsészet- és Társadalomtudományi Kar, Szegedi Tudományegyetem: Szabadbolcseszet ba",
+        "url": "https://arts.u-szeged.hu/philo/szakdolgozat-zarovizsga/szabadbolcseszet-ba"
+      }
+    ]
+  },
+  {
+    "id": "hu-szte-gtk-kozgazdasagtani-doktori-iskola",
+    "unitId": "hu-szte-gtk",
+    "name": "Közgazdaságtani Doktori Iskola",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Közgazdaságtani Doktori Iskola"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Gazdaságtudományi Kar, Szegedi Tudományegyetem: Download php",
+        "url": "https://eco.u-szeged.hu/download.php?docID=62803"
+      }
+    ]
+  },
+  {
+    "id": "hu-nye-sve-csecsemo-es-kisgyermeknevelo-alapszak",
+    "unitId": "hu-nye-sve",
+    "name": "csecsemő- és kisgyermeknevelő alapszak",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "csecsemő- és kisgyermeknevelő alapszak"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 3,
+        "right": 2,
+        "bottom": 3,
+        "left": 3
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 3, dolje 3, lijevo 3, desno 2 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Nyíregyházi Egyetem: Szakdolgozati Utmutato Csecsemo2014",
+        "url": "https://oldahi.nye.hu/appi/sites/www.nyf.hu.appi/files/tanarkepzo_anyagok/pszichologia/SzakdolgozatiUtmutatoCsecsemo2014.pdf"
+      }
+    ]
+  },
+  {
+    "id": "hu-nye-sve-tanari-szakdolgozat-foldrajz",
+    "unitId": "hu-nye-sve",
+    "name": "tanári szakdolgozat (földrajz)",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "tanári szakdolgozat (földrajz)"
+    ],
+    "rules": {
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true
+    },
+    "facts": [
+      "Veličina slova: 12 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Nyíregyházi Egyetem: Szakdolgozat tanari",
+        "url": "https://oldfoldrajz.nye.hu/foldrajz/sites/www.nye.hu.foldrajz/files/szakd/szakdolgozat_tanari.doc"
+      }
+    ]
+  },
+  {
+    "id": "hu-nye-sve-vizualis-kultura-intezet",
+    "unitId": "hu-nye-sve",
+    "name": "Vizuális Kultúra Intézet",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Vizuális Kultúra Intézet"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2,
+        "right": 2,
+        "bottom": 2,
+        "left": 2.5
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2, dolje 2, lijevo 2,5, desno 2 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Nyíregyházi Egyetem: Node",
+        "url": "https://vizkult.nye.hu/node/329"
+      }
+    ]
+  },
+  {
+    "id": "hu-vef-sve-iskolai-szocialis-munka-es-alkalmazott-szocialis-gerontologia-szakiranyu-tovabbkepzes",
+    "unitId": "hu-vef-sve",
+    "name": "Iskolai szociális munka és alkalmazott szociális gerontológia szakirányú továbbképzés",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "specialist"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Iskolai szociális munka és alkalmazott szociális gerontológia szakirányú továbbképzés"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 4,
+        "right": 2,
+        "bottom": 3.5,
+        "left": 3.5
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 4, dolje 3,5, lijevo 3,5, desno 2 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Veszprémi Érseki Főiskola: Szakdolgozat utemezese 2025 szt",
+        "url": "https://ersekifoiskola.hu/wp-content/uploads/2025/10/szakdolgozat_utemezese_2025_szt.pdf"
+      }
+    ]
+  },
+  {
+    "id": "hu-vef-sve-szocialis-munka-alapkepzes-ba",
+    "unitId": "hu-vef-sve",
+    "name": "Szociális munka alapképzés (BA)",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Szociális munka alapképzés (BA)"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 4,
+        "right": 2,
+        "bottom": 3.5,
+        "left": 3.5
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 4, dolje 3,5, lijevo 3,5, desno 2 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Veszprémi Érseki Főiskola: Szakdolgozat utemezese 2025 szocmba",
+        "url": "https://ersekifoiskola.hu/wp-content/uploads/2025/09/szakdolgozat_utemezese_2025_szocmba.pdf"
       }
     ]
   }

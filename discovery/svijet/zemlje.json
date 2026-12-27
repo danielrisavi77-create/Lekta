@@ -241,5 +241,21 @@
   "ocr": [
    "ita+eng"
   ]
+ },
+ {
+  "kod": "HU",
+  "naziv": "Mađarska",
+  "jezici": [
+   "hu",
+   "en"
+  ],
+  "pisma": [
+   "latinica"
+  ],
+  "ustanove": "discovery/svijet/ustanove/hu.json",
+  "adresa": "madarska",
+  "ocr": [
+   "hun"
+  ]
  }
 ]

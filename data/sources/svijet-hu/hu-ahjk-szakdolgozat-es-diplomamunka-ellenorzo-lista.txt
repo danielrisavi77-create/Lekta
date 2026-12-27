@@ -1,0 +1,53 @@
+2025/2026/2 (visszavonásig)
+Első sor 0,75 cm behúzás
+Tahoma szövegstílus, 12 pt méretben, sorkizárt, 1,5 sorköz
+Nem tartalmazhat a dolgozat szövegközi kiemelést.
+Tartalomjegyzék max. 2 oldalas lehet.
+Érvényesség
+4. szintű alfejezet számozás nélkül engedélyezett (tartalomjegyzékben nem szerepelhet!)
+Az oldalak minden esetben a oldal végéig tartanak, ez alól kivétel, ha a következő oldalon főfejezet kezdődik.
+Minden olyan egyenletet kell csak hivatkozni, mely az adott dolgozat szakterületének általános műveltségi részének nem része
+Az egyenleteki irodalmi hivatkozását a írott szövegben és nem a képletnél kell megtenni
+Az ábra lehet távolabb a szövegben, szövegközi hivatkozással is el kell látni, de még a saját fejezetében vagy alfejezetében meg kell történnie
+A hivatkozások indokolatlan tömbösítése kerülendő, az ajánlott bekezdésenkét maximum három hivatkozás
+Min. 25 db szakirodalmi hivatkozás - MSc
+Források legalább 60%-a ne legyen 10 évnél régebbi (számítása: az internetes hivatkozások ebben az esetben nem számítanak be a 100%-ba
+azaz, az internetes hivatkozásokon kívüli összes hivatkozás minimum 60%-a 10 évnél fiatalbb legyen) - MSc
+Ábrák és táblázatok felirata a magyat nyelvű dolgozatban magyar nyelvűre angol nyelvűben angol nyelvre fordítva szerepelnek
+Max. 8 cm ábramagasság, szöveggel egy sorban, külön bekezdésben, középre igazítva behúzás nélkül
+Felsorolások helyes formázása (pontok, vesszők, kettőspontok használata, sablonnak megfelelően)
+AHJK - Szakdolgozat/Diplomamunka ellenőrző lista
+Név:
+Neptun kód:
+Egyoldalas nyomtatás
+Tahoma/Arial/TimesNewRoman - aranyozott vagy ezüst szín
+Fekete vagy kék borító
+Kötészeti előírások (azaz csak a borítóra vonatkoznak):
+A doi vagy ISBN számmal nem rendelkező egyetemi jegyzetek (azaz tipikusan a szelearningen elérhető ppt-k) maximális száma 1db lehet
+Tartalmi terjedelem 40-55 oldal BSc
+Irodalmi áttekintés 30-50% BSc
+Tartalmi követelmények:
+Eredeti aláírások (belső k., külső k., tanszékvezető, nyilatkozat saját részről)
+Felesleges üres sorok törlése, feltöltése szöveggel (árva- és fattyú sorok engedélyezettek)
+Növekvő sorrendben lévő szám szerinti hivatkozások ( a teljes szakdolgozatban és a bekezdések végén is)
+Internetes hivatkozások hiperhivatkozása eltávolítva az irodalomjegyzékből és a dolgozatból
+Források legalább 50%-a ne legyen 10 évnél régebbi (számítása: az internetes hivatkozások ebben az esetben nem számítanak be a 100%-ba
+azaz, az internetes hivatkozásokon kívüli összes hivatkozás minimum 50%-a 10 évnél fiatalbb legyen) - BSc
+Max. 1 db céges belső hivatkozás (nem leellenőrizhető)
+Az összes hivatkozás maximum 30%-a lehet internetes hivatkozás
+Min. 15 db szakirodalmi hivatkozás - BSc
+Hivatkozások követelményei:
+Egyenleteket számozni kell, a szövegközi hivatkozása a szabályzat szerint
+Nem saját ábrák és táblázatok szövegközi és irodalmi hivatkozása kötelező
+Ábrák és táblázatok aláírása a megadott stílusnak megfelelően formázva
+Oldalak sorrendje: feladatkiíró lap; titkosítási kérelem; hallgatói nyilatkozat; kivonat; abstract; tartalomjegyzék
+Fejezetek stílusának alkalmazása (Címsor 1,2,3)
+Alfejezet létrehozásakor min. 2 szükséges
+Csak a főfejezetek kezdődnek új oldalon, az alfejezetek a szövegben folytatólagosak
+Max. 10 főfejezet, max. 5-5 alfejezet, max. 3 szintű alfejezet (1.1.1.1. már nem!)
+Formai követelmények:
+Tartalmi terjedelem 55-70 oldal MSc
+Csak rövidítés vagy szimbólumjegyzék engedélyezett (nem kötelező elem), helye a tartalomjegyzék előtt van, nem számít be az oldalszámba
+A fejezetek hossza minimum 1 oldal (minden számozott fejezet, az alfejezetek is)
+Fejezetek és alfejeztek között mindig legyen legalább egy bekezdésnyi szöveg
+Irodalmi áttekintés 30-40% MSc

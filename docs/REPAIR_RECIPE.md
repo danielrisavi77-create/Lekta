@@ -16,7 +16,7 @@ svoju, pecenu vrijednost iz ovog istog recepta (`data/generated/repair-params-by
 vidi `src/repair/param-authority.ts`) i klijentovu ignorira. Klijentov `params` vrijedi jos
 samo tamo gdje fakultetskog pravila nema (univerzalna higijena), i to se biljezi u odgovoru
 (`paramSources`). Zato je recept po fakultetu izrazen kao PODACI, ne kao tekst:
-jedna masina, `2129` skupova vrijednosti.
+jedna masina, `2194` skupova vrijednosti.
 
 Vrijednosti dolaze iz onoga sto zivi engine stvarno cita (`rules` profila; ciljane
 vrijednosti racuna `paramsForCheck` u `src/ui/repair-items.ts`), a provenijencija
@@ -25,10 +25,10 @@ pravilo nije vezano uz potvrdjen izvor - ne nagadja se.
 
 ## Opseg
 
-- profila: **2129**
+- profila: **2194**
 - s popravkom po UPUTI FAKULTETA: **464**
-- samo univerzalna higijena (prazni odlomci), bez potvrdjenih tehnickih pravila: **1665**
-- ukupno stavki recepta: **6674**
+- samo univerzalna higijena (prazni odlomci), bez potvrdjenih tehnickih pravila: **1730**
+- ukupno stavki recepta: **6804**
 
 Sto se NE popravlja automatski: sadrzaj, argument, citati i literatura (osim provjere
 postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
@@ -7250,6 +7250,7 @@ nametali vrijednost koju fakultet nije propisao.
 - `de-rheinisch-westfalische-technische-hochschule-aac-28190a-diplomski` (Faculty of Civil Engineering, Rheinisch-Westfälische Technische Hochschule Aachen · magistarski rad)
 - `de-rheinisch-westfalische-technische-hochschule-aac-28190a-seminarski` (Faculty of Civil Engineering, Rheinisch-Westfälische Technische Hochschule Aachen · seminarski rad)
 - `de-rheinisch-westfalische-technische-hochschule-aac-28190a-zavrsni` (Faculty of Civil Engineering, Rheinisch-Westfälische Technische Hochschule Aachen · završni rad)
+- `de-ruprecht-karls-universitat-heidelberg-theologie-seminarski` (Liberal Arts Faculty of Theology (DE), Ruprecht-Karls-Universität Heidelberg · seminarski rad)
 - `de-technische-hochschule-brandenburg-informatik-diplomski` (Fachbereich Informatik und Medien, Technische Hochschule Brandenburg · magistarski rad)
 - `de-technische-hochschule-brandenburg-informatik-zavrsni` (Fachbereich Informatik und Medien, Technische Hochschule Brandenburg · završni rad)
 - `de-technische-hochschule-brandenburg-wirtschaft-diplomski` (Fachbereich Wirtschaft, Technische Hochschule Brandenburg · magistarski rad)
@@ -7432,6 +7433,70 @@ nametali vrijednost koju fakultet nije propisao.
 - `fr-universite-sorbonne-nouvelle-sve-doktorski` (Université Sorbonne Nouvelle · doktorski rad)
 - `geof-opci-akademski-rad` (GEOF · opći akademski rad (seminar/projekt))
 - `hig-zavrsni` (Hotelijerstvo i gastronomija, završni rad)
+- `hu-bme-gtk-diplomski` (Gazdaság- és Társadalomtudományi Kar, Budapesti Műszaki és Gazdaságtudományi Egyetem · diplomski rad)
+- `hu-bme-gtk-zavrsni` (Gazdaság- és Társadalomtudományi Kar, Budapesti Műszaki és Gazdaságtudományi Egyetem · završni rad)
+- `hu-de-ajk-diplomski` (Állam- és Jogtudományi Kar, Debreceni Egyetem · diplomski rad)
+- `hu-de-ajk-zavrsni` (Állam- és Jogtudományi Kar, Debreceni Egyetem · završni rad)
+- `hu-de-fok-diplomski` (Fogorvostudományi Kar, Debreceni Egyetem · diplomski rad)
+- `hu-de-mk-diplomski` (Műszaki Kar, Debreceni Egyetem · diplomski rad)
+- `hu-de-mk-zavrsni` (Műszaki Kar, Debreceni Egyetem · završni rad)
+- `hu-edutus-sve-diplomski` (Edutus Egyetem · diplomski rad)
+- `hu-edutus-sve-zavrsni` (Edutus Egyetem · završni rad)
+- `hu-ehe-sve-diplomski` (Evangélikus Hittudományi Egyetem · diplomski rad)
+- `hu-ekke-bmk-diplomski` (Bölcsészettudományi Kar, Eszterházy Károly Katolikus Egyetem · diplomski rad)
+- `hu-ekke-bmk-zavrsni` (Bölcsészettudományi Kar, Eszterházy Károly Katolikus Egyetem · završni rad)
+- `hu-ekke-gtk-diplomski` (Gazdaság- és Társadalomtudományi Kar, Eszterházy Károly Katolikus Egyetem · diplomski rad)
+- `hu-ekke-gtk-zavrsni` (Gazdaság- és Társadalomtudományi Kar, Eszterházy Károly Katolikus Egyetem · završni rad)
+- `hu-ekke-ik-diplomski` (Informatikai Kar, Eszterházy Károly Katolikus Egyetem · diplomski rad)
+- `hu-ekke-ik-zavrsni` (Informatikai Kar, Eszterházy Károly Katolikus Egyetem · završni rad)
+- `hu-ekke-mk-diplomski` (Művészeti Kar, Eszterházy Károly Katolikus Egyetem · diplomski rad)
+- `hu-ekke-mk-zavrsni` (Művészeti Kar, Eszterházy Károly Katolikus Egyetem · završni rad)
+- `hu-ekke-pk-diplomski` (Pedagógiai Kar, Eszterházy Károly Katolikus Egyetem · diplomski rad)
+- `hu-ekke-pk-zavrsni` (Pedagógiai Kar, Eszterházy Károly Katolikus Egyetem · završni rad)
+- `hu-ekke-sve-diplomski` (Eszterházy Károly Katolikus Egyetem · diplomski rad)
+- `hu-ekke-sve-zavrsni` (Eszterházy Károly Katolikus Egyetem · završni rad)
+- `hu-ekke-ttk-diplomski` (Természettudományi Kar, Eszterházy Károly Katolikus Egyetem · diplomski rad)
+- `hu-ekke-ttk-zavrsni` (Természettudományi Kar, Eszterházy Károly Katolikus Egyetem · završni rad)
+- `hu-kre-ajk-doktorski` (Állam- és Jogtudományi Kar, Károli Gáspár Református Egyetem · doktorski rad)
+- `hu-me-ajk-zavrsni` (Állam- és Jogtudományi Kar, Miskolci Egyetem · završni rad)
+- `hu-mte-sve-diplomski` (Magyar Táncművészeti Egyetem · diplomski rad)
+- `hu-mte-sve-zavrsni` (Magyar Táncművészeti Egyetem · završni rad)
+- `hu-nke-antk-doktorski` (Államtudományi és Nemzetközi Tanulmányok Kar, Nemzeti Közszolgálati Egyetem · doktorski rad)
+- `hu-nke-hhk-doktorski` (Hadtudományi és Honvédtisztképző Kar, Nemzeti Közszolgálati Egyetem · doktorski rad)
+- `hu-nke-nitk-doktorski` (Nemeskürty István Tanárképző Kar, Nemzeti Közszolgálati Egyetem · doktorski rad)
+- `hu-nke-rtk-doktorski` (Rendészettudományi Kar, Nemzeti Közszolgálati Egyetem · doktorski rad)
+- `hu-nke-sve-doktorski` (Nemzeti Közszolgálati Egyetem · doktorski rad)
+- `hu-nke-vtk-doktorski` (Víztudományi Kar, Nemzeti Közszolgálati Egyetem · doktorski rad)
+- `hu-oe-amk-diplomski` (Alba Regia Kar, Óbudai Egyetem · diplomski rad)
+- `hu-oe-amk-zavrsni` (Alba Regia Kar, Óbudai Egyetem · završni rad)
+- `hu-oe-bgk-diplomski` (Bánki Donát Gépész és Biztonságtechnikai Mérnöki Kar, Óbudai Egyetem · diplomski rad)
+- `hu-oe-bgk-zavrsni` (Bánki Donát Gépész és Biztonságtechnikai Mérnöki Kar, Óbudai Egyetem · završni rad)
+- `hu-oe-kvk-diplomski` (Kandó Kálmán Villamosmérnöki Kar, Óbudai Egyetem · diplomski rad)
+- `hu-oe-kvk-zavrsni` (Kandó Kálmán Villamosmérnöki Kar, Óbudai Egyetem · završni rad)
+- `hu-orzse-sve-doktorski` (Országos Rabbiképző - Zsidó Egyetem · doktorski rad)
+- `hu-ppke-btk-zavrsni` (Bölcsészet- és Társadalomtudományi Kar, Pázmány Péter Katolikus Egyetem · završni rad)
+- `hu-pte-kpvk-zavrsni` (Kultúratudományi, Pedagógusképző és Vidékfejlesztési Kar, Pécsi Tudományegyetem · završni rad)
+- `hu-se-aok-diplomski` (Általános Orvostudományi Kar, Semmelweis Egyetem · diplomski rad)
+- `hu-se-aok-doktorski` (Általános Orvostudományi Kar, Semmelweis Egyetem · doktorski rad)
+- `hu-se-ekk-doktorski` (Egészségügyi Közszolgálati Kar, Semmelweis Egyetem · doktorski rad)
+- `hu-se-etk-diplomski` (Egészségtudományi Kar, Semmelweis Egyetem · diplomski rad)
+- `hu-se-etk-doktorski` (Egészségtudományi Kar, Semmelweis Egyetem · doktorski rad)
+- `hu-se-etk-zavrsni` (Egészségtudományi Kar, Semmelweis Egyetem · završni rad)
+- `hu-se-fok-doktorski` (Fogorvostudományi Kar, Semmelweis Egyetem · doktorski rad)
+- `hu-se-gytk-doktorski` (Gyógyszerésztudományi Kar, Semmelweis Egyetem · doktorski rad)
+- `hu-se-pak-doktorski` (Pető András Kar, Semmelweis Egyetem · doktorski rad)
+- `hu-se-sve-doktorski` (Semmelweis Egyetem · doktorski rad)
+- `hu-sze-ahjk-diplomski` (Audi Hungaria Járműmérnöki Kar, Széchenyi István Egyetem · diplomski rad)
+- `hu-sze-ahjk-zavrsni` (Audi Hungaria Járműmérnöki Kar, Széchenyi István Egyetem · završni rad)
+- `hu-szfe-sve-diplomski` (Színház- és Filmművészeti Egyetem · diplomski rad)
+- `hu-szfe-sve-zavrsni` (Színház- és Filmművészeti Egyetem · završni rad)
+- `hu-szte-etszk-diplomski` (Egészségtudományi és Szociális Képzési Kar, Szegedi Tudományegyetem · diplomski rad)
+- `hu-szte-etszk-zavrsni` (Egészségtudományi és Szociális Képzési Kar, Szegedi Tudományegyetem · završni rad)
+- `hu-szte-fok-diplomski` (Fogorvostudományi Kar, Szegedi Tudományegyetem · diplomski rad)
+- `hu-szte-mgk-diplomski` (Mezőgazdasági Kar, Szegedi Tudományegyetem · diplomski rad)
+- `hu-szte-mgk-zavrsni` (Mezőgazdasági Kar, Szegedi Tudományegyetem · završni rad)
+- `hu-szte-ttik-diplomski` (Természettudományi és Informatikai Kar, Szegedi Tudományegyetem · diplomski rad)
+- `hu-szte-ttik-zavrsni` (Természettudományi és Informatikai Kar, Szegedi Tudományegyetem · završni rad)
 - `in-alliance-university-sve-doktorski` (Alliance University · doktorski rad)
 - `in-bharatiya-vidya-bhavan-s-sardar-patel-college-of-diplomski` (Bharatiya Vidya Bhavan's Sardar Patel College of Engineering · magistarski rad)
 - `in-bharatiya-vidya-bhavan-s-sardar-patel-college-of-doktorski` (Bharatiya Vidya Bhavan's Sardar Patel College of Engineering · doktorski rad)

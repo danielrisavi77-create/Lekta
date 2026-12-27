@@ -1556,13 +1556,13 @@
      "vrijednost": [
       "Times New Roman"
      ],
-     "citat": "Трећи ниво (Times New Roman",
-     "mjesto": "stranica 18"
+     "citat": "Times New Roman, 12 pt, ћирилица",
+     "mjesto": "stranica 8"
     },
     "velicina": {
      "vrijednost": 12,
-     "citat": "посебним страницама следи: – Изјава (Прилог 1) – Назив Установе, у којој је рад израђен (Times New Roman 12",
-     "mjesto": "stranica 9"
+     "citat": "Times New Roman, 12 pt, ћирилица",
+     "mjesto": "stranica 8"
     },
     "prored": {
      "vrijednost": 1.5,

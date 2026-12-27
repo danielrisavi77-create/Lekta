@@ -186,7 +186,7 @@
     "uniqueIssueTitles": 77,
     "intakeRejectCodes": 6,
     "compiledCheckIds": 39,
-    "profiles": 2129,
+    "profiles": 2194,
     "checksWithoutSource": 25,
     "checksWithStableId": 0
   },
@@ -35341,6 +35341,26 @@
       }
     },
     {
+      "profileId": "de-ruprecht-karls-universitat-heidelberg-theologie-seminarski",
+      "unitId": "de-ruprecht-karls-universitat-heidelberg-theologie",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
       "profileId": "de-eberhard-karls-universitat-tubingen-medizin-doktorski",
       "unitId": "de-eberhard-karls-universitat-tubingen-medizin",
       "status": "partial",
@@ -45150,6 +45170,1286 @@
         "size": 1,
         "spacing": 1,
         "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-nke-sve-doktorski",
+      "unitId": "hu-nke-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-nke-antk-doktorski",
+      "unitId": "hu-nke-antk",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-nke-hhk-doktorski",
+      "unitId": "hu-nke-hhk",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-nke-rtk-doktorski",
+      "unitId": "hu-nke-rtk",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-nke-vtk-doktorski",
+      "unitId": "hu-nke-vtk",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-nke-nitk-doktorski",
+      "unitId": "hu-nke-nitk",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-bme-gtk-zavrsni",
+      "unitId": "hu-bme-gtk",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-bme-gtk-diplomski",
+      "unitId": "hu-bme-gtk",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-de-ajk-zavrsni",
+      "unitId": "hu-de-ajk",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-de-ajk-diplomski",
+      "unitId": "hu-de-ajk",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-de-fok-diplomski",
+      "unitId": "hu-de-fok",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-de-mk-zavrsni",
+      "unitId": "hu-de-mk",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-de-mk-diplomski",
+      "unitId": "hu-de-mk",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-ekke-sve-zavrsni",
+      "unitId": "hu-ekke-sve",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-ekke-sve-diplomski",
+      "unitId": "hu-ekke-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-ekke-bmk-zavrsni",
+      "unitId": "hu-ekke-bmk",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-ekke-bmk-diplomski",
+      "unitId": "hu-ekke-bmk",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-ekke-gtk-zavrsni",
+      "unitId": "hu-ekke-gtk",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-ekke-gtk-diplomski",
+      "unitId": "hu-ekke-gtk",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-ekke-mk-zavrsni",
+      "unitId": "hu-ekke-mk",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-ekke-mk-diplomski",
+      "unitId": "hu-ekke-mk",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-ekke-ik-zavrsni",
+      "unitId": "hu-ekke-ik",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-ekke-ik-diplomski",
+      "unitId": "hu-ekke-ik",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-ekke-pk-zavrsni",
+      "unitId": "hu-ekke-pk",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-ekke-pk-diplomski",
+      "unitId": "hu-ekke-pk",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-ekke-ttk-zavrsni",
+      "unitId": "hu-ekke-ttk",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-ekke-ttk-diplomski",
+      "unitId": "hu-ekke-ttk",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-ehe-sve-diplomski",
+      "unitId": "hu-ehe-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-kre-ajk-doktorski",
+      "unitId": "hu-kre-ajk",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-mte-sve-zavrsni",
+      "unitId": "hu-mte-sve",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-mte-sve-diplomski",
+      "unitId": "hu-mte-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-me-ajk-zavrsni",
+      "unitId": "hu-me-ajk",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-oe-amk-zavrsni",
+      "unitId": "hu-oe-amk",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 0,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-oe-amk-diplomski",
+      "unitId": "hu-oe-amk",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 0,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-oe-bgk-zavrsni",
+      "unitId": "hu-oe-bgk",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-oe-bgk-diplomski",
+      "unitId": "hu-oe-bgk",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-oe-kvk-zavrsni",
+      "unitId": "hu-oe-kvk",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-oe-kvk-diplomski",
+      "unitId": "hu-oe-kvk",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-orzse-sve-doktorski",
+      "unitId": "hu-orzse-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-ppke-btk-zavrsni",
+      "unitId": "hu-ppke-btk",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-pte-kpvk-zavrsni",
+      "unitId": "hu-pte-kpvk",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-se-sve-doktorski",
+      "unitId": "hu-se-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-se-aok-diplomski",
+      "unitId": "hu-se-aok",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-se-aok-doktorski",
+      "unitId": "hu-se-aok",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-se-gytk-doktorski",
+      "unitId": "hu-se-gytk",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-se-fok-doktorski",
+      "unitId": "hu-se-fok",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-se-etk-zavrsni",
+      "unitId": "hu-se-etk",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-se-etk-diplomski",
+      "unitId": "hu-se-etk",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-se-etk-doktorski",
+      "unitId": "hu-se-etk",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-se-ekk-doktorski",
+      "unitId": "hu-se-ekk",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-se-pak-doktorski",
+      "unitId": "hu-se-pak",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-sze-ahjk-zavrsni",
+      "unitId": "hu-sze-ahjk",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-sze-ahjk-diplomski",
+      "unitId": "hu-sze-ahjk",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-szte-etszk-zavrsni",
+      "unitId": "hu-szte-etszk",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-szte-etszk-diplomski",
+      "unitId": "hu-szte-etszk",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-szte-fok-diplomski",
+      "unitId": "hu-szte-fok",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-szte-mgk-zavrsni",
+      "unitId": "hu-szte-mgk",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-szte-mgk-diplomski",
+      "unitId": "hu-szte-mgk",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-szte-ttik-zavrsni",
+      "unitId": "hu-szte-ttik",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-szte-ttik-diplomski",
+      "unitId": "hu-szte-ttik",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-szfe-sve-zavrsni",
+      "unitId": "hu-szfe-sve",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-szfe-sve-diplomski",
+      "unitId": "hu-szfe-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-edutus-sve-zavrsni",
+      "unitId": "hu-edutus-sve",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hu-edutus-sve-diplomski",
+      "unitId": "hu-edutus-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
         "paper": 0,
         "justify": 0,
         "toc": 0,
