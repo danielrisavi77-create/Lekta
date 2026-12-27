@@ -74,7 +74,7 @@ jobs:
         with:
           node-version: '24'
       - name: Citac PDF-a
-        run: sudo apt-get update -q && sudo apt-get install -y -q --no-install-recommends poppler-utils
+        run: sudo apt-get update -q && sudo apt-get install -y -q --no-install-recommends poppler-utils tesseract-ocr tesseract-ocr-{hrv,slv,srp,srp-latn,bos,hun,mkd,sqi,deu,eng,fra,spa,por,ita,pol,ces,tur,ukr,ind,jpn,chi-sim}
       - run: cargo build --locked --release
         working-directory: scripts/svijet-crawler
       # Stanje proslog kruga: nepromijenjene stranice pitaju se uvjetno i ne citaju ponovno.
@@ -101,6 +101,14 @@ jobs:
           # Za mjerenje propusta: sto je procitano, bez naziva i popisa poveznica.
           jq -c '{ustanova, url, vrsta, presuda}' "$RAD/izlaz/stranice.jsonl" > "$RAD/izlaz/pregledano.jsonl"
           { echo '```json'; jq 'del(.krivulja)' "$RAD/izlaz/sazetak.json"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      # Skenovi bez teksta: strojno procitana uputa ostaje prijedlog za ljudsku potvrdu.
+      - name: Skenovi
+        continue-on-error: true
+        env:
+          RAD: ${{ runner.temp }}
+        run: |
+          node scripts/svijet-crawler/ocr.mjs "$RAD/izlaz" "$RAD/sjeme.jsonl" --zapamceno "$RAD/stanje/ocr.jsonl" --rok 1500
+          cp "$RAD/izlaz/ocr.jsonl" "$RAD/stanje/"
       # Koja je inacica najnovija i gdje traziti uputu koju web vise ne nudi. Pad ovih koraka ne odnosi krug.
       - name: Inacice i rezerva
         continue-on-error: true
@@ -120,6 +128,7 @@ jobs:
             ${{ runner.temp }}/izlaz/upute.jsonl
             ${{ runner.temp }}/izlaz/webovi.jsonl
             ${{ runner.temp }}/izlaz/inacice.jsonl
+            ${{ runner.temp }}/izlaz/ocr.jsonl
             ${{ runner.temp }}/izlaz/rezerva.jsonl
             ${{ runner.temp }}/izlaz/pregledano.jsonl
             ${{ runner.temp }}/izlaz/sazetak.json

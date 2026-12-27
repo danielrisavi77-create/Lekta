@@ -66,6 +66,8 @@ ostaju. `--odmah` (u workflowu `odmah`) preskace odmor procitanih webova, nikad 
 
 Poslije kruga:
 
+- `ocr.mjs <izlaz> <sjeme> [--zapamceno <ocr.jsonl>]`: skenove bez teksta cita `tesseract`. U `ocr.jsonl` ide samo adresa,
+  otisak i presuda, nikad tekst; isti sadrzaj cita se jednom. Presuda `upute` trazi ljudsku potvrdu.
 - `inacice.mjs <izlaz>`: `inacice.jsonl` povezuje godisnje inacice istog dokumenta i kaze koja je najnovija. Nista ne
   brise, a kad nije sigurno pise `nejasno`.
 - `rezerva.mjs <izlaz> <sjeme> <izlaz/rezerva.jsonl>`: za ustanove bez ijedne upute trazi adrese u javnom popisu Common
