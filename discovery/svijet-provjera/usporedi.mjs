@@ -28,15 +28,15 @@ function kljuc(url) {
   } catch { return url; }
 }
 
-const RAZLOZI = ['nadjeno', 'krivo presudjeno', 'vidjeno, nije procitano', 'poveznica nije vidjena', 'web nedostupan', 'fakultet nije u popisu', 'nije poznato'];
+const RAZLOZI = ['nadjeno', 'krivo presudjeno', 'vidjeno, nije procitano', 'poveznica nije vidjena', 'sken, nije ocitan', 'necitljivo', 'nije procitano', 'web nedostupan', 'fakultet nije u popisu', 'nije poznato'];
 
-function indeks({ upute, webovi, stranice, sjeme }) {
+function indeks({ upute, webovi, stranice, sjeme, pregledano = [] }) {
   const nalazi = new Map(upute.flatMap((x) => [[kljuc(x.url), x], [`sha:${x.sha}`, x]]));
   const procitano = new Map(stranice.flatMap((z) => [[kljuc(z.url), z], [`sha:${z.sha}`, z]]));
   const vidjeno = new Set(stranice.flatMap((z) => (z.veze ?? []).map((v) => kljuc(v.url))));
   const propusteno = new Set(webovi.flatMap((w) => (w.propusteno ?? []).map(([url]) => kljuc(url))));
   const stanje = new Map(webovi.map((w) => [w.id, w.stanje]));
-  return { nalazi, procitano, vidjeno, propusteno, stanje, sjeme, saStranicama: stranice.length > 0 };
+  return { nalazi, procitano, vidjeno, propusteno, stanje, sjeme, saStranicama: stranice.length > 0, pregled: new Map(pregledano.map((z) => [kljuc(z.url), z])) };
 }
 
 /** Ishod jedne poznate upute. `sha` hvata isti dokument na drugoj adresi. */
@@ -45,6 +45,9 @@ function presudi(uputa, fakultet, i) {
   const s = uputa.sha ? `sha:${uputa.sha}` : null;
   if (i.nalazi.has(k) || (s && i.nalazi.has(s))) return 'nadjeno';
   if (i.procitano.has(k) || (s && i.procitano.has(s))) return 'krivo presudjeno';
+  // pregledano.jsonl: sto je crawler procitao i kako je presudio.
+  const z = i.pregled.get(k);
+  if (z) return { upute: 'nadjeno', mozda: 'nadjeno', ne: 'krivo presudjeno', sken: 'sken, nije ocitan', necitljivo: 'necitljivo' }[z.presuda] ?? 'vidjeno, nije procitano';
   if (i.vidjeno.has(k) || i.propusteno.has(k)) return 'vidjeno, nije procitano';
   // Fakultet je obidjen ako ga sjeme ima izravno ili preko zajednicke domene sveucilista.
   const adrese = [fakultet.web, uputa.url].filter(Boolean);
@@ -54,7 +57,8 @@ function presudi(uputa, fakultet, i) {
   if (!ustanove.length) return 'fakultet nije u popisu';
   if (!ustanove.some((u) => i.stanje.get(u.id) === 'u redu')) return 'web nedostupan';
   // Bez stranice.jsonl ne zna se je li poveznica vidjena ni je li dokument procitan.
-  return i.saStranicama ? 'poveznica nije vidjena' : 'nije poznato';
+  if (i.saStranicama) return 'poveznica nije vidjena';
+  return i.pregled.size ? 'nije procitano' : 'nije poznato';
 }
 
 export function usporedi(mjerila, podaci) {
@@ -101,6 +105,6 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
     if (!existsSync(put)) throw new Error(`nema ${put}`);
     return jsonl(put);
   };
-  const podaci = { upute: ulaz('upute.jsonl'), webovi: ulaz('webovi.jsonl'), stranice: existsSync(join(krug, 'stranice.jsonl')) ? ulaz('stranice.jsonl') : [], sjeme: jsonl(sjeme) };
+  const podaci = { upute: ulaz('upute.jsonl'), webovi: ulaz('webovi.jsonl'), stranice: existsSync(join(krug, 'stranice.jsonl')) ? ulaz('stranice.jsonl') : [], sjeme: jsonl(sjeme), pregledano: existsSync(join(krug, 'pregledano.jsonl')) ? ulaz('pregledano.jsonl') : [] };
   console.log(ispisi(usporedi([...mjerila(), ...dodatnoBa()], podaci), opcija === '--propusti'));
 }

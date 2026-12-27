@@ -47,6 +47,8 @@ const UPUTA: u8 = 1;
 const RAD: u8 = 2;
 const PUT: u8 = 4;
 const NE: u8 = 8;
+const SLABO: u8 = 16;
+const OBJAVA: u8 = 32;
 
 pub struct Rjecnik { nazivi: Popis, oblik: Popis, rad: Popis, trazi: HashMap<String, String>, jezici: HashMap<String, u32> }
 
@@ -54,7 +56,7 @@ pub struct Rjecnik { nazivi: Popis, oblik: Popis, rad: Popis, trazi: HashMap<Str
 pub struct Citac<'a> { r: &'a Rjecnik, jezici: u32 }
 
 #[derive(serde::Deserialize)]
-struct Jezik { uputa: Vec<String>, rad: Vec<String>, put: Vec<String>, ne: Vec<String>, trazi: String }
+struct Jezik { uputa: Vec<String>, rad: Vec<String>, put: Vec<String>, #[serde(default)] slabo: Vec<String>, #[serde(default)] objava: Vec<String>, ne: Vec<String>, trazi: String }
 
 #[derive(Debug, PartialEq, Clone, Copy, serde::Serialize, serde::Deserialize)]
 #[serde(rename_all = "lowercase")]
@@ -71,7 +73,7 @@ impl Rjecnik {
             let bit = 1u32 << i;
             jezici.insert(kod.clone(), bit);
             rad.extend(x.rad.iter().map(|w| (w.clone(), (RAD, bit))));
-            for (w, k) in [(x.uputa, UPUTA), (x.rad, RAD), (x.put, PUT), (x.ne, NE)] { n.extend(w.into_iter().map(|w| (w, (k, bit)))) }
+            for (w, k) in [(x.uputa, UPUTA), (x.rad, RAD), (x.put, PUT), (x.slabo, SLABO), (x.objava, OBJAVA), (x.ne, NE)] { n.extend(w.into_iter().map(|w| (w, (k, bit)))) }
             trazi.insert(kod, x.trazi);
         }
         // Slova A do H su vrste oblika; prve tri (font, prored, margine) nose najvise.
@@ -80,7 +82,7 @@ impl Rjecnik {
         Rjecnik { nazivi: Popis::novi(n), oblik: Popis::novi(oblik), rad: Popis::novi(rad), trazi, jezici }
     }
 
-    /// `jezik` smije biti popis (`bs,hr`); vrijedi prvi poznati.
+    /// Rijeci za pretragu WordPressa, odvojene s `|`. `jezik` smije biti popis (`bs,hr`); vrijedi prvi poznati.
     pub fn trazi(&self, jezik: &str) -> Option<&str> { jezik.split(',').flat_map(srodni).find_map(|j| self.trazi.get(*j)).map(String::as_str) }
 
     /// Nepoznat jezik znaci sve rijeci.
@@ -93,32 +95,43 @@ impl Citac<'_> {
     /// Govori li naziv ili adresa o studentskom radu (stranica o radovima daje kontekst svojim poveznicama).
     pub fn o_radu(&self, naziv: &str) -> bool { self.oznake(naziv) & RAD != 0 }
 
+    /// "Obrana diplomskog rada" je objava, a "Upute za izradu i obranu diplomskog rada" uputa: uputa o radu nadjacava odbijanje.
+    fn odbij(z: u8) -> bool { z & NE != 0 || z & OBJAVA != 0 && z & (UPUTA | RAD) != UPUTA | RAD }
+
+    pub fn odbijeno(&self, naziv: &str) -> bool { Self::odbij(self.oznake(naziv)) }
+
     /// `naziv` je tekst poveznice i zadnji dio adrese, `mjesto` ostatak adrese. Odbijaju samo rijeci iz naziva.
     pub fn dokument(&self, naziv: &str, mjesto: &str, na_stranici_o_radu: bool) -> u32 {
         let z = self.oznake(naziv);
-        if z & NE != 0 { return 0 }
+        if Self::odbij(z) { return 0 }
         let blizu = na_stranici_o_radu || self.o_radu(mjesto);
         match (z & UPUTA != 0, z & RAD != 0, blizu) { (true, true, _) => 10, (true, _, true) => 7, (_, true, true) => 4, _ => 0 }
     }
 
     pub fn stranica(&self, naziv: &str, mjesto: &str) -> u32 {
         let z = self.oznake(naziv);
-        if z & NE != 0 { return 0 }
+        if Self::odbij(z) { return 0 }
         let blizu = self.o_radu(mjesto);
-        match (z & UPUTA != 0, z & RAD != 0, z & PUT != 0) { (true, true, _) => 10, (true, ..) if blizu => 9, (_, true, true) => 7, (_, true, _) => 6, (_, _, true) => 5, (true, ..) => 4, _ if blizu => 3, _ => 0 }
+        match (z & UPUTA != 0, z & RAD != 0, z & PUT != 0) { (true, true, _) => 10, (true, ..) if blizu => 9, (_, true, true) => 7, (_, true, _) => 6, (_, _, true) => 5, (true, ..) => 4, _ if blizu || z & SLABO != 0 => 3, _ => 0 }
     }
 
+    /// Koliko puta tekst govori kao uputa ili pravilnik; sam studentski rad to ne cini.
+    fn pravila(&self, t: &str) -> usize { let mut n = 0; self.r.nazivi.broji(t, self.jezici, |k| n += (k == UPUTA) as usize); n }
+
     /// Uputa mora govoriti o radu i o vise vrsta oblikovanja, od kojih barem jedna nije tek dio rada.
-    /// Kad vec naziv kaze da je rijec o uputi za rad (ocjena 10), dovoljna je jedna jaka vrsta.
+    /// Kad vec naziv kaze da je rijec o uputi za rad (ocjena 10), dovoljna je jedna jaka vrsta, a pravilnik o radu bez
+    /// oblikovanja ostaje mozda.
     pub fn presudi(&self, tekst: &str, ocjena: u32) -> Presuda {
         let t = pojednostavi(tekst);
         if t.chars().take(200).count() < 200 { return Presuda::Sken }
+        // Predani studentski rad ima sve dijelove rada, ali je dug i na pocetku se ne predstavlja kao uputa.
+        if ocjena < 7 && t.len() > 40_000 && self.pravila(&t.chars().take(4000).collect::<String>()) == 0 { return Presuda::Ne }
         let (mut radova, mut vrste) = (0, 0u8);
         self.r.rad.broji(&t, self.jezici, |_| radova += 1);
         self.r.oblik.broji(&t, self.jezici, |k| vrste |= 1 << k);
         let sigurno = ocjena == 10;
         let (sve, jake) = (vrste.count_ones(), (vrste & 0b111).count_ones());
-        if radova >= 2 && (jake >= 2 && sve >= 4 || sigurno && jake >= 1 && sve >= 4) { Presuda::Upute } else if radova >= 2 && jake >= 1 && sve >= 3 { Presuda::Mozda } else { Presuda::Ne }
+        if radova >= 2 && (jake >= 2 && sve >= 4 || sigurno && jake >= 1 && sve >= 4) { Presuda::Upute } else if radova >= 2 && jake >= 1 && sve >= 3 || sigurno && radova >= 4 && sve >= 2 && self.pravila(&t) >= 3 { Presuda::Mozda } else { Presuda::Ne }
     }
 }
 
@@ -139,6 +152,12 @@ mod tests {
         assert!(r.stranica("Umweltethik", "/abschlussarbeiten") < r.stranica("Abschlussarbeiten", "/forschung"));
         let svi = Rjecnik::novi();
         assert!(!svi.za("en").o_radu("Promotion of health") && svi.za("de").o_radu("Promotion"));
+        let h = svi.za("hr");
+        assert_eq!(h.dokument("Pravilnik o završnom radu", "", false), 10);
+        assert_eq!(h.dokument("Upute za izradu i obranu diplomskog rada", "", false), 10);
+        assert_eq!((h.dokument("Upute autorima", "/diplomski-rad", true), h.stranica("Obrana diplomskog rada", "")), (0, 0));
+        assert_eq!((h.dokument("Obrazac za prijavu završnog rada", "", true), h.dokument("Upute za prijavu i izradu završnog rada", "", true)), (0, 10));
+        assert!(h.stranica("Studenti", "") > h.stranica("Studiji", "") && h.stranica("Studiji", "") > 0);
         // Pocetak rijeci: "hypothesis" nije "thesis".
         assert!(!r.o_radu("hypothesis") && r.o_radu("bachelor-thesis"));
     }
@@ -162,5 +181,10 @@ mod tests {
         assert_eq!(r.presudi(&uputa, 0), Presuda::Upute);
         assert_eq!(r.presudi(&"This thesis studies rivers. The abstract and the list of references follow the title page. ".repeat(4), 10), Presuda::Ne);
         assert_eq!(r.presudi("  ", 0), Presuda::Sken);
+        let predan = "Sveučilište, doktorski rad. Sažetak. Doktorski rad pisan je fontom Times New Roman, prored 1,5, margine 2,5 cm. Literatura i citati navedeni su na kraju. Naslovnica doktorskog rada, ključne riječi i sadržaj. Doktorski rad. ".repeat(200);
+        assert_eq!((Rjecnik::novi().za("hr").presudi(&predan, 4), Rjecnik::novi().za("hr").presudi(&predan, 10)), (Presuda::Ne, Presuda::Upute));
+        let pravilnik = "Ovim Pravilnikom uređuje se završni rad: prijava teme i mentor. Pravilnik propisuje da završni rad ima sažetak i popis literature. Završni rad ocjenjuje povjerenstvo prema ovom Pravilniku, a završni rad se pohranjuje. ";
+        let hr = Rjecnik::novi();
+        assert_eq!((hr.za("hr").presudi(pravilnik, 10), hr.za("hr").presudi(pravilnik, 7)), (Presuda::Mozda, Presuda::Ne));
     }
 }

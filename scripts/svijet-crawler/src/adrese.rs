@@ -50,13 +50,21 @@ pub fn nastavak(url: &Url) -> String {
 pub fn dokument(url: &Url) -> bool {
     matches!(nastavak(url).as_str(), "pdf" | "doc" | "docx" | "dotx" | "dot" | "odt" | "rtf")
 }
-pub fn preskoci_datoteku(url: &Url) -> bool { PRESKOCI.contains(&nastavak(url).as_str()) }
+/// Prijava i dijeljenje vode na istu stranicu pod beskonacno mnogo adresa.
+pub fn prijava(url: &Url) -> bool { url.query().is_some_and(|q| { let q = q.to_ascii_lowercase(); ["returnurl=", "redirect", "frompage=", "replytocom=", "add-to-cart", "share="].iter().any(|x| q.contains(x)) }) }
+/// Moodle pod drugim imenom (`digit.tvz.hr/mod/book/view.php`) ima tisuce stranica predmeta, a upute drzi iza prijave.
+pub fn preskoci_datoteku(url: &Url) -> bool { PRESKOCI.contains(&nastavak(url).as_str()) || (url.path().contains("/mod/") || url.path().contains("/course/")) && url.path().ends_with("/view.php") }
+/// Engleska inacica i daljnje stranice popisa ponavljaju ono sto vec stoji na jeziku ustanove.
+pub fn sporedna(url: &Url, jezik: &str) -> bool {
+    !jezik.is_empty() && !jezik.starts_with("en") && url.path_segments().and_then(|mut p| p.next()).is_some_and(|x| matches!(x, "en" | "eng" | "english"))
+        || url.query_pairs().any(|(k, v)| matches!(&*k, "page" | "paged" | "stranica") && v.parse::<u32>().is_ok())
+}
 
 pub fn kljuc(url: &Url) -> String {
     let host = url.host_str().unwrap_or("").trim_start_matches("www.");
     let mut k = format!("{host}{}", url.path().trim_end_matches('/'));
     if let Some(p) = url.port() { k = format!("{p}:{k}") }
-    if let Some(q) = url.query() { let q: Vec<&str> = q.split('&').filter(|x| !x.starts_with("utm_") && !x.is_empty()).collect(); if !q.is_empty() { k.push('?'); k.push_str(&q.join("&")) } }
+    if let Some(q) = url.query() { let q: Vec<&str> = q.split('&').filter(|x| !x.is_empty() && !x.starts_with("utm_") && !x.starts_with("@=") && !x.starts_with("amp=") && !x.starts_with("noamp=") && (!x.starts_with("lang=") || *x == "lang=en")).collect(); if !q.is_empty() { k.push('?'); k.push_str(&q.join("&")) } }
     k
 }
 
@@ -78,6 +86,8 @@ pub fn vijest(url: &Url) -> bool {
 
 /// Dio weba kojem adresa pripada, da jedan popis radova ne pojede cijeli proracun ustanove.
 pub fn odjeljak(url: &Url) -> String {
+    // Stariji sustavi drze cijeli web na jednoj putanji: ondje je dio weba u upitu (`/?studenti&pravilnici`).
+    if let Some(q) = url.query().filter(|_| url.path() == "/" || url.path().contains(".php") || url.path().contains(".asp")) { return format!("{}{}?{}", url.host_str().unwrap_or(""), url.path(), q.rsplit_once('&').map_or("", |x| x.0)) }
     let put = url.path().trim_end_matches('/');
     format!("{}{}", url.host_str().unwrap_or(""), put.rsplit_once('/').map_or("", |x| x.0))
 }
@@ -90,6 +100,13 @@ mod tests {
         for (u, da) in [("https://www.fpzg.unizg.hr/a", true), ("http://127.0.0.1/", false), ("http://localhost/", false), ("http://a.internal/", false), ("https://a.hr:8443/", false), ("https://x:y@a.hr/", false), ("http://[::1]/", false), ("ftp://a.hr/", false), ("http://metadata/", false)] {
             assert_eq!(javna(&Url::parse(u).unwrap(), false), da, "{u}");
         }
+        let k = |u: &str| kljuc(&Url::parse(u).unwrap());
+        assert!(k("https://a.hr/x?@=2x") == k("https://a.hr/x") && k("https://a.hr/?a&lang=hr") == k("https://a.hr/?a") && k("https://a.hr/?a&lang=en") != k("https://a.hr/?a"));
+        assert!(prijava(&Url::parse("https://a.hr/prijava?returnurl=/x").unwrap()) && !prijava(&Url::parse("https://a.hr/?prijava").unwrap()));
+        let s = |u: &str, j| sporedna(&Url::parse(u).unwrap(), j);
+        assert!(s("https://a.hr/en/library", "hr") && !s("https://a.hr/en/library", "en") && s("https://a.hr/x?page=2", "hr") && !s("https://a.hr/entomologija?page=o-nama", "hr"));
+        assert!(preskoci_datoteku(&Url::parse("https://digit.a.hr/mod/book/view.php?id=2").unwrap()) && !preskoci_datoteku(&Url::parse("https://a.hr/studij/view.php").unwrap()));
+        assert_ne!(odjeljak(&Url::parse("https://a.hr/?studenti&x").unwrap()), odjeljak(&Url::parse("https://a.hr/?znanost&x").unwrap()));
         for ip in ["10.1.1.1", "169.254.169.254", "::ffff:127.0.0.1", "fd00::1", "100.64.0.1"] { assert!(privatna(ip.parse().unwrap()), "{ip}") }
         assert!(!privatna("161.53.72.1".parse().unwrap()));
         assert_eq!(domena("law.ox.ac.uk"), Some("ox.ac.uk"));
