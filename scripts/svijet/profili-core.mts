@@ -10,7 +10,7 @@
  */
 import type { Izvor, Potvrda, Pravilo, Zapis } from './izvori.mts';
 
-export interface Sastavnica { id: string; naziv: string; web?: string }
+interface Sastavnica { id: string; naziv: string; web?: string }
 export interface Ustanova { id: string; naziv: string; sastavnice: Sastavnica[]; bezStranice?: string[] }
 export interface Zemlja { kod: string; naziv: string }
 export interface Dokaz { izvor: Izvor; mjesto: string }
@@ -42,7 +42,7 @@ interface Dimenzija {
 }
 const broj = (n: number): string => String(n).replace('.', ',');
 const niz = <T,>(v: T | T[]): T[] => (Array.isArray(v) ? v : [v]);
-export const DIMENZIJE: Record<string, Dimenzija> = {
+const DIMENZIJE: Record<string, Dimenzija> = {
   font: { checkId: 'font', polje: 'font', zastavica: 'checkFont', label: 'Font', scope: 'body', vrijednost: (v) => niz(v), opis: (v) => niz(v).join(' ili ') },
   velicina: { checkId: 'font-size', polje: 'size', zastavica: 'checkSize', label: 'Veličina slova', scope: 'body', vrijednost: (v) => niz(v), opis: (v) => `${niz<number>(v).map(broj).join(' ili ')} pt` },
   prored: { checkId: 'line-spacing', polje: 'spacing', zastavica: 'checkSpacing', label: 'Prored', scope: 'body', vrijednost: (v) => v, opis: (v) => broj(v) },
@@ -61,7 +61,7 @@ const RAZINE = [
 ] as const;
 const VRSTE: ReadonlySet<string> = new Set(RAZINE.flatMap((r) => [...r.vrste]));
 
-export const slug = (s: string): string => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/gi, 'd')
+const slug = (s: string): string => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/gi, 'd')
   .toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const zaCijelu = (id: string): boolean => id.endsWith('-sve');
 const kljuc = (z: Zapis): string => z.zapis ?? z.id;
@@ -69,6 +69,10 @@ const kljuc = (z: Zapis): string => z.zapis ?? z.id;
 /** Preglednik ustanove je s nekih stranica pokupio i tekst poveznice; ime fakulteta je ispred njega. */
 const imeJedinice = (naziv: string): string => naziv.replace(/\s*(saznaj više|opširnije|→).*$/i, '').replace(/\s+/g, ' ').trim();
 const nijeJedinica = (naziv: string): boolean => /prijava u sustav|e-nastava|moodle/i.test(naziv);
+
+/** Id profila (jedinica, vrsta rada, inacica) smije imati 80 znakova, inace ga analitika odbacuje. */
+const NAJDULJI_ID = 60;
+const kratkiId = (id: string): string => (id.length <= NAJDULJI_ID ? id : id.slice(0, NAJDULJI_ID + 1).replace(/-[^-]*$/, ''));
 
 interface Jedinica { id: string; name: string; ids: string[] }
 
@@ -85,7 +89,9 @@ function jedinice(u: Ustanova, ime: string, sPravilima: ReadonlySet<string>): Je
   for (const s of u.sastavnice) dodaj(s.id, s.naziv);
   for (const naziv of u.bezStranice ?? []) dodaj(`${u.id}-${slug(naziv)}`, naziv);
   if (!out.size) dodaj(`${u.id}-sve`, ime);
-  return [...out.values()];
+  const sve = [...out.values()].map((j) => ({ ...j, id: kratkiId(j.id) }));
+  if (new Set(sve.map((j) => j.id)).size !== sve.length) throw new Error(`${u.id}: dvije jedinice istog skracenog id-a`);
+  return sve;
 }
 
 interface Izbor { z: Zapis; dim: string; p: Pravilo; citat: string; dokaz: Dokaz | null }

@@ -6910,8 +6910,8 @@
       "pdfClaimLabel": null
     },
     {
-      "profileId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-gastronomije-diplomski",
-      "unitId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-gastronomije",
+      "profileId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-diplomski",
+      "unitId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i",
       "workType": "graduate",
       "programIds": [],
       "program": "missing",
@@ -6943,8 +6943,8 @@
       "pdfClaimLabel": null
     },
     {
-      "profileId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-gastronomije-zavrsni",
-      "unitId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-gastronomije",
+      "profileId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-zavrsni",
+      "unitId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i",
       "workType": "final",
       "programIds": [],
       "program": "missing",
@@ -8796,8 +8796,8 @@
       "pdfClaimLabel": null
     },
     {
-      "profileId": "ba-victoria-international-university-fakultet-ekonomskih-studija-doktorski",
-      "unitId": "ba-victoria-international-university-fakultet-ekonomskih-studija",
+      "profileId": "ba-victoria-international-university-fakultet-ekonomskih-doktorski",
+      "unitId": "ba-victoria-international-university-fakultet-ekonomskih",
       "workType": "doctoral",
       "programIds": [],
       "program": "missing",
@@ -8830,8 +8830,8 @@
       "pdfClaimLabel": null
     },
     {
-      "profileId": "ba-victoria-international-university-fakultet-ekonomskih-studija-zavrsni",
-      "unitId": "ba-victoria-international-university-fakultet-ekonomskih-studija",
+      "profileId": "ba-victoria-international-university-fakultet-ekonomskih-zavrsni",
+      "unitId": "ba-victoria-international-university-fakultet-ekonomskih",
       "workType": "final",
       "programIds": [],
       "program": "missing",
@@ -8864,8 +8864,8 @@
       "pdfClaimLabel": null
     },
     {
-      "profileId": "ba-victoria-international-university-fakultet-prava-i-sigurnosnih-studija-doktorski",
-      "unitId": "ba-victoria-international-university-fakultet-prava-i-sigurnosnih-studija",
+      "profileId": "ba-victoria-international-university-fakultet-prava-i-doktorski",
+      "unitId": "ba-victoria-international-university-fakultet-prava-i",
       "workType": "doctoral",
       "programIds": [],
       "program": "missing",
@@ -8898,8 +8898,8 @@
       "pdfClaimLabel": null
     },
     {
-      "profileId": "ba-victoria-international-university-fakultet-prava-i-sigurnosnih-studija-zavrsni",
-      "unitId": "ba-victoria-international-university-fakultet-prava-i-sigurnosnih-studija",
+      "profileId": "ba-victoria-international-university-fakultet-prava-i-zavrsni",
+      "unitId": "ba-victoria-international-university-fakultet-prava-i",
       "workType": "final",
       "programIds": [],
       "program": "missing",
@@ -8932,8 +8932,8 @@
       "pdfClaimLabel": null
     },
     {
-      "profileId": "ba-victoria-international-university-fakultet-prometnih-studija-doktorski",
-      "unitId": "ba-victoria-international-university-fakultet-prometnih-studija",
+      "profileId": "ba-victoria-international-university-fakultet-prometnih-doktorski",
+      "unitId": "ba-victoria-international-university-fakultet-prometnih",
       "workType": "doctoral",
       "programIds": [],
       "program": "missing",
@@ -8966,8 +8966,8 @@
       "pdfClaimLabel": null
     },
     {
-      "profileId": "ba-victoria-international-university-fakultet-prometnih-studija-zavrsni",
-      "unitId": "ba-victoria-international-university-fakultet-prometnih-studija",
+      "profileId": "ba-victoria-international-university-fakultet-prometnih-zavrsni",
+      "unitId": "ba-victoria-international-university-fakultet-prometnih",
       "workType": "final",
       "programIds": [],
       "program": "missing",
@@ -9000,8 +9000,8 @@
       "pdfClaimLabel": null
     },
     {
-      "profileId": "ba-victoria-international-university-fakultet-zdravstvenih-studija-doktorski",
-      "unitId": "ba-victoria-international-university-fakultet-zdravstvenih-studija",
+      "profileId": "ba-victoria-international-university-fakultet-zdravstvenih-doktorski",
+      "unitId": "ba-victoria-international-university-fakultet-zdravstvenih",
       "workType": "doctoral",
       "programIds": [],
       "program": "missing",
@@ -9034,8 +9034,8 @@
       "pdfClaimLabel": null
     },
     {
-      "profileId": "ba-victoria-international-university-fakultet-zdravstvenih-studija-zavrsni",
-      "unitId": "ba-victoria-international-university-fakultet-zdravstvenih-studija",
+      "profileId": "ba-victoria-international-university-fakultet-zdravstvenih-zavrsni",
+      "unitId": "ba-victoria-international-university-fakultet-zdravstvenih",
       "workType": "final",
       "programIds": [],
       "program": "missing",

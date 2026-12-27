@@ -14,6 +14,7 @@ import {
   VERIFIED_PROFILES_WITH_DRAFTS,
   LEGAL_DEPARTMENTS_WITH_DRAFTS,
 } from '../src/profiles/drafts-runtime';
+import { WORLD_CATALOG, unitsOf } from '../src/catalog/svijet-catalog';
 import { SOURCE_REGISTRY } from '../src/verification/verification-registry';
 import { computePublishedRules } from '../src/verification/published-rules';
 import { buildRepairGapReport, type RepairGapInput } from '../src/programs/repair-gap';
@@ -33,8 +34,12 @@ const profiles = [
   ...LEGAL_DEPARTMENTS_WITH_DRAFTS,
 ] as unknown as ThesisProfile[];
 
+// Popravak je za druge zemlje namjerno iskljucen (pravila je provjerio agent), pa to nije rupa ni posao.
+const svijet = new Set(unitsOf(WORLD_CATALOG).map((u) => u.id));
+const izvanHrvatske = profiles.filter((p) => svijet.has((p as { unitId?: string }).unitId ?? '')).length;
+
 const inputs: RepairGapInput[] = profiles
-  .filter((p) => zeroOption.has(p.id))
+  .filter((p) => zeroOption.has(p.id) && !svijet.has((p as { unitId?: string }).unitId ?? ''))
   .map((profile) => {
     const { scored } = computePublishedRules(profile, SOURCE_REGISTRY as SourceEntry[]);
     return {
@@ -61,7 +66,7 @@ const LABEL: Record<string, string> = {
 };
 
 console.log('=== Zasto profil nema profilnu repair opciju ===');
-console.log(`profila s nula opcija: ${report.summary.total}`);
+console.log(`profila s nula opcija: ${report.summary.total} (izuzeto profila drugih zemalja: ${izvanHrvatske})`);
 for (const [kind, label] of Object.entries(LABEL)) {
   const n = report.summary[kind as keyof typeof report.summary];
   console.log(`  ${String(n).padStart(3)}  ${kind}: ${label}`);

@@ -71,7 +71,11 @@ pisi('data/verification/ledger.json', dopuniDnevnik(citaj('data/verification/led
 
 // `data/manifest.json` nosi broj zapisa registara; test usporeduje oboje.
 const duljine: Record<string, string> = { VERIFIED_PROFILE_REGISTRY: 'data/profiles/verified-profiles.json', SOURCE_REGISTRY: 'data/sources/source-registry.json', VERIFICATION_LEDGER: 'data/verification/ledger.json' };
-pisi('data/manifest.json', citaj<{ name: string; entries: number }[]>('data/manifest.json').map((m) => (duljine[m.name] ? { ...m, entries: citaj<unknown[]>(duljine[m.name]).length } : m)));
+const broj = (rel: string): number => citaj<unknown[]>(rel).length;
+// Celija pokrivenosti ima svaki profil, katedra i odsjek; sam artefakt pece tek regen-all.
+const celija = broj('data/profiles/verified-profiles.json') + broj('data/profiles/legal-departments.json') + broj('data/profiles/svijet-departments.json');
+pisi('data/manifest.json', citaj<{ name: string; entries: number }[]>('data/manifest.json')
+  .map((m) => (duljine[m.name] ? { ...m, entries: broj(duljine[m.name]) } : m.name === 'SCORED_COVERAGE' ? { ...m, entries: celija } : m)));
 
 const unosi = Object.values(out.nacrti).flat();
 const koliko = (s: string): number => unosi.filter((e) => e.status === s).length;

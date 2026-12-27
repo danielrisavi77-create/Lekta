@@ -12561,8 +12561,8 @@
     "status": "partial"
   },
   {
-    "id": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-gastronomije-zavrsni",
-    "unitId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-gastronomije",
+    "id": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-zavrsni",
+    "unitId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i",
     "programs": [
       "Opći profil fakulteta"
     ],
@@ -12572,8 +12572,8 @@
     "status": "partial"
   },
   {
-    "id": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-gastronomije-diplomski",
-    "unitId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-gastronomije",
+    "id": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-diplomski",
+    "unitId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i",
     "programs": [
       "Opći profil fakulteta"
     ],
@@ -12616,8 +12616,8 @@
     "status": "partial"
   },
   {
-    "id": "ba-victoria-international-university-fakultet-ekonomskih-studija-zavrsni",
-    "unitId": "ba-victoria-international-university-fakultet-ekonomskih-studija",
+    "id": "ba-victoria-international-university-fakultet-ekonomskih-zavrsni",
+    "unitId": "ba-victoria-international-university-fakultet-ekonomskih",
     "programs": [
       "Opći profil fakulteta"
     ],
@@ -12627,8 +12627,8 @@
     "status": "partial"
   },
   {
-    "id": "ba-victoria-international-university-fakultet-ekonomskih-studija-doktorski",
-    "unitId": "ba-victoria-international-university-fakultet-ekonomskih-studija",
+    "id": "ba-victoria-international-university-fakultet-ekonomskih-doktorski",
+    "unitId": "ba-victoria-international-university-fakultet-ekonomskih",
     "programs": [
       "Opći profil fakulteta"
     ],
@@ -12638,8 +12638,8 @@
     "status": "partial"
   },
   {
-    "id": "ba-victoria-international-university-fakultet-prava-i-sigurnosnih-studija-zavrsni",
-    "unitId": "ba-victoria-international-university-fakultet-prava-i-sigurnosnih-studija",
+    "id": "ba-victoria-international-university-fakultet-prava-i-zavrsni",
+    "unitId": "ba-victoria-international-university-fakultet-prava-i",
     "programs": [
       "Opći profil fakulteta"
     ],
@@ -12649,8 +12649,8 @@
     "status": "partial"
   },
   {
-    "id": "ba-victoria-international-university-fakultet-prava-i-sigurnosnih-studija-doktorski",
-    "unitId": "ba-victoria-international-university-fakultet-prava-i-sigurnosnih-studija",
+    "id": "ba-victoria-international-university-fakultet-prava-i-doktorski",
+    "unitId": "ba-victoria-international-university-fakultet-prava-i",
     "programs": [
       "Opći profil fakulteta"
     ],
@@ -12660,8 +12660,8 @@
     "status": "partial"
   },
   {
-    "id": "ba-victoria-international-university-fakultet-prometnih-studija-zavrsni",
-    "unitId": "ba-victoria-international-university-fakultet-prometnih-studija",
+    "id": "ba-victoria-international-university-fakultet-prometnih-zavrsni",
+    "unitId": "ba-victoria-international-university-fakultet-prometnih",
     "programs": [
       "Opći profil fakulteta"
     ],
@@ -12671,8 +12671,8 @@
     "status": "partial"
   },
   {
-    "id": "ba-victoria-international-university-fakultet-prometnih-studija-doktorski",
-    "unitId": "ba-victoria-international-university-fakultet-prometnih-studija",
+    "id": "ba-victoria-international-university-fakultet-prometnih-doktorski",
+    "unitId": "ba-victoria-international-university-fakultet-prometnih",
     "programs": [
       "Opći profil fakulteta"
     ],
@@ -12682,8 +12682,8 @@
     "status": "partial"
   },
   {
-    "id": "ba-victoria-international-university-fakultet-zdravstvenih-studija-zavrsni",
-    "unitId": "ba-victoria-international-university-fakultet-zdravstvenih-studija",
+    "id": "ba-victoria-international-university-fakultet-zdravstvenih-zavrsni",
+    "unitId": "ba-victoria-international-university-fakultet-zdravstvenih",
     "programs": [
       "Opći profil fakulteta"
     ],
@@ -12693,8 +12693,8 @@
     "status": "partial"
   },
   {
-    "id": "ba-victoria-international-university-fakultet-zdravstvenih-studija-doktorski",
-    "unitId": "ba-victoria-international-university-fakultet-zdravstvenih-studija",
+    "id": "ba-victoria-international-university-fakultet-zdravstvenih-doktorski",
+    "unitId": "ba-victoria-international-university-fakultet-zdravstvenih",
     "programs": [
       "Opći profil fakulteta"
     ],

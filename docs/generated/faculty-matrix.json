@@ -13502,13 +13502,13 @@
       ]
     },
     {
-      "unitId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-gastronomije",
-      "facultyLabel": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-gastronomije",
+      "unitId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i",
+      "facultyLabel": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i",
       "catalogStatus": null,
       "profileCount": 2,
       "profileIds": [
-        "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-gastronomije-zavrsni",
-        "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-gastronomije-diplomski"
+        "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-zavrsni",
+        "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-diplomski"
       ],
       "offeredOptionCount": 0,
       "mappedOptionCount": 0,
@@ -13516,8 +13516,8 @@
       "fixerIds": [],
       "realDocxSampleCount": 0,
       "profilesWithoutRealDocx": [
-        "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-gastronomije-zavrsni",
-        "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-gastronomije-diplomski"
+        "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-zavrsni",
+        "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-diplomski"
       ],
       "automaticTestSummary": {
         "profileCoveragePassCount": 2,
@@ -13548,7 +13548,7 @@
       ],
       "profiles": [
         {
-          "profileId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-gastronomije-zavrsni",
+          "profileId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-zavrsni",
           "programs": [
             "Opći profil fakulteta"
           ],
@@ -13588,7 +13588,7 @@
           ]
         },
         {
-          "profileId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-gastronomije-diplomski",
+          "profileId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-diplomski",
           "programs": [
             "Opći profil fakulteta"
           ],
@@ -17002,13 +17002,13 @@
       ]
     },
     {
-      "unitId": "ba-victoria-international-university-fakultet-ekonomskih-studija",
-      "facultyLabel": "ba-victoria-international-university-fakultet-ekonomskih-studija",
+      "unitId": "ba-victoria-international-university-fakultet-ekonomskih",
+      "facultyLabel": "ba-victoria-international-university-fakultet-ekonomskih",
       "catalogStatus": null,
       "profileCount": 2,
       "profileIds": [
-        "ba-victoria-international-university-fakultet-ekonomskih-studija-zavrsni",
-        "ba-victoria-international-university-fakultet-ekonomskih-studija-doktorski"
+        "ba-victoria-international-university-fakultet-ekonomskih-zavrsni",
+        "ba-victoria-international-university-fakultet-ekonomskih-doktorski"
       ],
       "offeredOptionCount": 0,
       "mappedOptionCount": 0,
@@ -17016,8 +17016,8 @@
       "fixerIds": [],
       "realDocxSampleCount": 0,
       "profilesWithoutRealDocx": [
-        "ba-victoria-international-university-fakultet-ekonomskih-studija-zavrsni",
-        "ba-victoria-international-university-fakultet-ekonomskih-studija-doktorski"
+        "ba-victoria-international-university-fakultet-ekonomskih-zavrsni",
+        "ba-victoria-international-university-fakultet-ekonomskih-doktorski"
       ],
       "automaticTestSummary": {
         "profileCoveragePassCount": 2,
@@ -17048,7 +17048,7 @@
       ],
       "profiles": [
         {
-          "profileId": "ba-victoria-international-university-fakultet-ekonomskih-studija-zavrsni",
+          "profileId": "ba-victoria-international-university-fakultet-ekonomskih-zavrsni",
           "programs": [
             "Opći profil fakulteta"
           ],
@@ -17088,7 +17088,7 @@
           ]
         },
         {
-          "profileId": "ba-victoria-international-university-fakultet-ekonomskih-studija-doktorski",
+          "profileId": "ba-victoria-international-university-fakultet-ekonomskih-doktorski",
           "programs": [
             "Opći profil fakulteta"
           ],
@@ -17130,13 +17130,13 @@
       ]
     },
     {
-      "unitId": "ba-victoria-international-university-fakultet-prava-i-sigurnosnih-studija",
-      "facultyLabel": "ba-victoria-international-university-fakultet-prava-i-sigurnosnih-studija",
+      "unitId": "ba-victoria-international-university-fakultet-prava-i",
+      "facultyLabel": "ba-victoria-international-university-fakultet-prava-i",
       "catalogStatus": null,
       "profileCount": 2,
       "profileIds": [
-        "ba-victoria-international-university-fakultet-prava-i-sigurnosnih-studija-zavrsni",
-        "ba-victoria-international-university-fakultet-prava-i-sigurnosnih-studija-doktorski"
+        "ba-victoria-international-university-fakultet-prava-i-zavrsni",
+        "ba-victoria-international-university-fakultet-prava-i-doktorski"
       ],
       "offeredOptionCount": 0,
       "mappedOptionCount": 0,
@@ -17144,8 +17144,8 @@
       "fixerIds": [],
       "realDocxSampleCount": 0,
       "profilesWithoutRealDocx": [
-        "ba-victoria-international-university-fakultet-prava-i-sigurnosnih-studija-zavrsni",
-        "ba-victoria-international-university-fakultet-prava-i-sigurnosnih-studija-doktorski"
+        "ba-victoria-international-university-fakultet-prava-i-zavrsni",
+        "ba-victoria-international-university-fakultet-prava-i-doktorski"
       ],
       "automaticTestSummary": {
         "profileCoveragePassCount": 2,
@@ -17176,7 +17176,7 @@
       ],
       "profiles": [
         {
-          "profileId": "ba-victoria-international-university-fakultet-prava-i-sigurnosnih-studija-zavrsni",
+          "profileId": "ba-victoria-international-university-fakultet-prava-i-zavrsni",
           "programs": [
             "Opći profil fakulteta"
           ],
@@ -17216,7 +17216,7 @@
           ]
         },
         {
-          "profileId": "ba-victoria-international-university-fakultet-prava-i-sigurnosnih-studija-doktorski",
+          "profileId": "ba-victoria-international-university-fakultet-prava-i-doktorski",
           "programs": [
             "Opći profil fakulteta"
           ],
@@ -17258,13 +17258,13 @@
       ]
     },
     {
-      "unitId": "ba-victoria-international-university-fakultet-prometnih-studija",
-      "facultyLabel": "ba-victoria-international-university-fakultet-prometnih-studija",
+      "unitId": "ba-victoria-international-university-fakultet-prometnih",
+      "facultyLabel": "ba-victoria-international-university-fakultet-prometnih",
       "catalogStatus": null,
       "profileCount": 2,
       "profileIds": [
-        "ba-victoria-international-university-fakultet-prometnih-studija-zavrsni",
-        "ba-victoria-international-university-fakultet-prometnih-studija-doktorski"
+        "ba-victoria-international-university-fakultet-prometnih-zavrsni",
+        "ba-victoria-international-university-fakultet-prometnih-doktorski"
       ],
       "offeredOptionCount": 0,
       "mappedOptionCount": 0,
@@ -17272,8 +17272,8 @@
       "fixerIds": [],
       "realDocxSampleCount": 0,
       "profilesWithoutRealDocx": [
-        "ba-victoria-international-university-fakultet-prometnih-studija-zavrsni",
-        "ba-victoria-international-university-fakultet-prometnih-studija-doktorski"
+        "ba-victoria-international-university-fakultet-prometnih-zavrsni",
+        "ba-victoria-international-university-fakultet-prometnih-doktorski"
       ],
       "automaticTestSummary": {
         "profileCoveragePassCount": 2,
@@ -17304,7 +17304,7 @@
       ],
       "profiles": [
         {
-          "profileId": "ba-victoria-international-university-fakultet-prometnih-studija-zavrsni",
+          "profileId": "ba-victoria-international-university-fakultet-prometnih-zavrsni",
           "programs": [
             "Opći profil fakulteta"
           ],
@@ -17344,7 +17344,7 @@
           ]
         },
         {
-          "profileId": "ba-victoria-international-university-fakultet-prometnih-studija-doktorski",
+          "profileId": "ba-victoria-international-university-fakultet-prometnih-doktorski",
           "programs": [
             "Opći profil fakulteta"
           ],
@@ -17386,13 +17386,13 @@
       ]
     },
     {
-      "unitId": "ba-victoria-international-university-fakultet-zdravstvenih-studija",
-      "facultyLabel": "ba-victoria-international-university-fakultet-zdravstvenih-studija",
+      "unitId": "ba-victoria-international-university-fakultet-zdravstvenih",
+      "facultyLabel": "ba-victoria-international-university-fakultet-zdravstvenih",
       "catalogStatus": null,
       "profileCount": 2,
       "profileIds": [
-        "ba-victoria-international-university-fakultet-zdravstvenih-studija-zavrsni",
-        "ba-victoria-international-university-fakultet-zdravstvenih-studija-doktorski"
+        "ba-victoria-international-university-fakultet-zdravstvenih-zavrsni",
+        "ba-victoria-international-university-fakultet-zdravstvenih-doktorski"
       ],
       "offeredOptionCount": 0,
       "mappedOptionCount": 0,
@@ -17400,8 +17400,8 @@
       "fixerIds": [],
       "realDocxSampleCount": 0,
       "profilesWithoutRealDocx": [
-        "ba-victoria-international-university-fakultet-zdravstvenih-studija-zavrsni",
-        "ba-victoria-international-university-fakultet-zdravstvenih-studija-doktorski"
+        "ba-victoria-international-university-fakultet-zdravstvenih-zavrsni",
+        "ba-victoria-international-university-fakultet-zdravstvenih-doktorski"
       ],
       "automaticTestSummary": {
         "profileCoveragePassCount": 2,
@@ -17432,7 +17432,7 @@
       ],
       "profiles": [
         {
-          "profileId": "ba-victoria-international-university-fakultet-zdravstvenih-studija-zavrsni",
+          "profileId": "ba-victoria-international-university-fakultet-zdravstvenih-zavrsni",
           "programs": [
             "Opći profil fakulteta"
           ],
@@ -17472,7 +17472,7 @@
           ]
         },
         {
-          "profileId": "ba-victoria-international-university-fakultet-zdravstvenih-studija-doktorski",
+          "profileId": "ba-victoria-international-university-fakultet-zdravstvenih-doktorski",
           "programs": [
             "Opći profil fakulteta"
           ],

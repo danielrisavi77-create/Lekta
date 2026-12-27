@@ -20157,9 +20157,9 @@
         "verifiedHash": "549006a49d8bc6c1570bd13ecf6bb8e368ea4c29a3f6b7be0005926a2b748dcb"
       }
     ],
-    "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-gastronomije-zavrsni": [
+    "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-zavrsni": [
       {
-        "ruleId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-gastronomije-zavrsni--font",
+        "ruleId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-zavrsni--font",
         "checkId": "font",
         "value": [
           "Times New Roman"
@@ -20185,7 +20185,7 @@
         "verifiedHash": "a1eca1c730b23fac528e1521075cbf60162aaa21550567219fc18790c54780af"
       },
       {
-        "ruleId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-gastronomije-zavrsni--font-size",
+        "ruleId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-zavrsni--font-size",
         "checkId": "font-size",
         "value": [
           12
@@ -20211,7 +20211,7 @@
         "verifiedHash": "a1eca1c730b23fac528e1521075cbf60162aaa21550567219fc18790c54780af"
       },
       {
-        "ruleId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-gastronomije-zavrsni--line-spacing",
+        "ruleId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-zavrsni--line-spacing",
         "checkId": "line-spacing",
         "value": 1.5,
         "category": "format",
@@ -20235,7 +20235,7 @@
         "verifiedHash": "a1eca1c730b23fac528e1521075cbf60162aaa21550567219fc18790c54780af"
       },
       {
-        "ruleId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-gastronomije-zavrsni--margins",
+        "ruleId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-zavrsni--margins",
         "checkId": "margins",
         "value": {
           "top": 2.5,
@@ -20264,9 +20264,9 @@
         "verifiedHash": "a1eca1c730b23fac528e1521075cbf60162aaa21550567219fc18790c54780af"
       }
     ],
-    "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-gastronomije-diplomski": [
+    "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-diplomski": [
       {
-        "ruleId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-gastronomije-diplomski--font",
+        "ruleId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-diplomski--font",
         "checkId": "font",
         "value": [
           "Times New Roman"
@@ -20292,7 +20292,7 @@
         "verifiedHash": "549006a49d8bc6c1570bd13ecf6bb8e368ea4c29a3f6b7be0005926a2b748dcb"
       },
       {
-        "ruleId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-gastronomije-diplomski--font-size",
+        "ruleId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-diplomski--font-size",
         "checkId": "font-size",
         "value": [
           12
@@ -20318,7 +20318,7 @@
         "verifiedHash": "549006a49d8bc6c1570bd13ecf6bb8e368ea4c29a3f6b7be0005926a2b748dcb"
       },
       {
-        "ruleId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-gastronomije-diplomski--line-spacing",
+        "ruleId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-diplomski--line-spacing",
         "checkId": "line-spacing",
         "value": 1,
         "category": "format",
@@ -20342,7 +20342,7 @@
         "verifiedHash": "549006a49d8bc6c1570bd13ecf6bb8e368ea4c29a3f6b7be0005926a2b748dcb"
       },
       {
-        "ruleId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-gastronomije-diplomski--margins",
+        "ruleId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-diplomski--margins",
         "checkId": "margins",
         "value": {
           "top": 2.5,
@@ -20692,9 +20692,9 @@
         "verifiedHash": "a6950521584673cef6cd919ec8e1a38631f01a6b955211dcb40b3032d9e6749e"
       }
     ],
-    "ba-victoria-international-university-fakultet-ekonomskih-studija-zavrsni": [
+    "ba-victoria-international-university-fakultet-ekonomskih-zavrsni": [
       {
-        "ruleId": "ba-victoria-international-university-fakultet-ekonomskih-studija-zavrsni--font",
+        "ruleId": "ba-victoria-international-university-fakultet-ekonomskih-zavrsni--font",
         "checkId": "font",
         "value": [
           "Times New Roman"
@@ -20720,7 +20720,7 @@
         "verifiedHash": "18aad209c3d3a414d5429863ca27c043d71f34ec1c87e14a99295c5b292204df"
       },
       {
-        "ruleId": "ba-victoria-international-university-fakultet-ekonomskih-studija-zavrsni--font-size",
+        "ruleId": "ba-victoria-international-university-fakultet-ekonomskih-zavrsni--font-size",
         "checkId": "font-size",
         "value": [
           12
@@ -20746,7 +20746,7 @@
         "verifiedHash": "18aad209c3d3a414d5429863ca27c043d71f34ec1c87e14a99295c5b292204df"
       },
       {
-        "ruleId": "ba-victoria-international-university-fakultet-ekonomskih-studija-zavrsni--line-spacing",
+        "ruleId": "ba-victoria-international-university-fakultet-ekonomskih-zavrsni--line-spacing",
         "checkId": "line-spacing",
         "value": 1.5,
         "category": "format",
@@ -20770,7 +20770,7 @@
         "verifiedHash": "18aad209c3d3a414d5429863ca27c043d71f34ec1c87e14a99295c5b292204df"
       },
       {
-        "ruleId": "ba-victoria-international-university-fakultet-ekonomskih-studija-zavrsni--margins",
+        "ruleId": "ba-victoria-international-university-fakultet-ekonomskih-zavrsni--margins",
         "checkId": "margins",
         "value": {
           "top": 2.5,
@@ -20799,9 +20799,9 @@
         "verifiedHash": "18aad209c3d3a414d5429863ca27c043d71f34ec1c87e14a99295c5b292204df"
       }
     ],
-    "ba-victoria-international-university-fakultet-ekonomskih-studija-doktorski": [
+    "ba-victoria-international-university-fakultet-ekonomskih-doktorski": [
       {
-        "ruleId": "ba-victoria-international-university-fakultet-ekonomskih-studija-doktorski--font",
+        "ruleId": "ba-victoria-international-university-fakultet-ekonomskih-doktorski--font",
         "checkId": "font",
         "value": [
           "Times New Roman"
@@ -20827,7 +20827,7 @@
         "verifiedHash": "a6950521584673cef6cd919ec8e1a38631f01a6b955211dcb40b3032d9e6749e"
       },
       {
-        "ruleId": "ba-victoria-international-university-fakultet-ekonomskih-studija-doktorski--font-size",
+        "ruleId": "ba-victoria-international-university-fakultet-ekonomskih-doktorski--font-size",
         "checkId": "font-size",
         "value": [
           12
@@ -20853,7 +20853,7 @@
         "verifiedHash": "a6950521584673cef6cd919ec8e1a38631f01a6b955211dcb40b3032d9e6749e"
       },
       {
-        "ruleId": "ba-victoria-international-university-fakultet-ekonomskih-studija-doktorski--line-spacing",
+        "ruleId": "ba-victoria-international-university-fakultet-ekonomskih-doktorski--line-spacing",
         "checkId": "line-spacing",
         "value": 1.5,
         "category": "format",
@@ -20877,7 +20877,7 @@
         "verifiedHash": "a6950521584673cef6cd919ec8e1a38631f01a6b955211dcb40b3032d9e6749e"
       },
       {
-        "ruleId": "ba-victoria-international-university-fakultet-ekonomskih-studija-doktorski--margins",
+        "ruleId": "ba-victoria-international-university-fakultet-ekonomskih-doktorski--margins",
         "checkId": "margins",
         "value": {
           "top": 2.5,
@@ -20906,9 +20906,9 @@
         "verifiedHash": "a6950521584673cef6cd919ec8e1a38631f01a6b955211dcb40b3032d9e6749e"
       }
     ],
-    "ba-victoria-international-university-fakultet-prava-i-sigurnosnih-studija-zavrsni": [
+    "ba-victoria-international-university-fakultet-prava-i-zavrsni": [
       {
-        "ruleId": "ba-victoria-international-university-fakultet-prava-i-sigurnosnih-studija-zavrsni--font",
+        "ruleId": "ba-victoria-international-university-fakultet-prava-i-zavrsni--font",
         "checkId": "font",
         "value": [
           "Times New Roman"
@@ -20934,7 +20934,7 @@
         "verifiedHash": "18aad209c3d3a414d5429863ca27c043d71f34ec1c87e14a99295c5b292204df"
       },
       {
-        "ruleId": "ba-victoria-international-university-fakultet-prava-i-sigurnosnih-studija-zavrsni--font-size",
+        "ruleId": "ba-victoria-international-university-fakultet-prava-i-zavrsni--font-size",
         "checkId": "font-size",
         "value": [
           12
@@ -20960,7 +20960,7 @@
         "verifiedHash": "18aad209c3d3a414d5429863ca27c043d71f34ec1c87e14a99295c5b292204df"
       },
       {
-        "ruleId": "ba-victoria-international-university-fakultet-prava-i-sigurnosnih-studija-zavrsni--line-spacing",
+        "ruleId": "ba-victoria-international-university-fakultet-prava-i-zavrsni--line-spacing",
         "checkId": "line-spacing",
         "value": 1.5,
         "category": "format",
@@ -20984,7 +20984,7 @@
         "verifiedHash": "18aad209c3d3a414d5429863ca27c043d71f34ec1c87e14a99295c5b292204df"
       },
       {
-        "ruleId": "ba-victoria-international-university-fakultet-prava-i-sigurnosnih-studija-zavrsni--margins",
+        "ruleId": "ba-victoria-international-university-fakultet-prava-i-zavrsni--margins",
         "checkId": "margins",
         "value": {
           "top": 2.5,
@@ -21013,9 +21013,9 @@
         "verifiedHash": "18aad209c3d3a414d5429863ca27c043d71f34ec1c87e14a99295c5b292204df"
       }
     ],
-    "ba-victoria-international-university-fakultet-prava-i-sigurnosnih-studija-doktorski": [
+    "ba-victoria-international-university-fakultet-prava-i-doktorski": [
       {
-        "ruleId": "ba-victoria-international-university-fakultet-prava-i-sigurnosnih-studija-doktorski--font",
+        "ruleId": "ba-victoria-international-university-fakultet-prava-i-doktorski--font",
         "checkId": "font",
         "value": [
           "Times New Roman"
@@ -21041,7 +21041,7 @@
         "verifiedHash": "a6950521584673cef6cd919ec8e1a38631f01a6b955211dcb40b3032d9e6749e"
       },
       {
-        "ruleId": "ba-victoria-international-university-fakultet-prava-i-sigurnosnih-studija-doktorski--font-size",
+        "ruleId": "ba-victoria-international-university-fakultet-prava-i-doktorski--font-size",
         "checkId": "font-size",
         "value": [
           12
@@ -21067,7 +21067,7 @@
         "verifiedHash": "a6950521584673cef6cd919ec8e1a38631f01a6b955211dcb40b3032d9e6749e"
       },
       {
-        "ruleId": "ba-victoria-international-university-fakultet-prava-i-sigurnosnih-studija-doktorski--line-spacing",
+        "ruleId": "ba-victoria-international-university-fakultet-prava-i-doktorski--line-spacing",
         "checkId": "line-spacing",
         "value": 1.5,
         "category": "format",
@@ -21091,7 +21091,7 @@
         "verifiedHash": "a6950521584673cef6cd919ec8e1a38631f01a6b955211dcb40b3032d9e6749e"
       },
       {
-        "ruleId": "ba-victoria-international-university-fakultet-prava-i-sigurnosnih-studija-doktorski--margins",
+        "ruleId": "ba-victoria-international-university-fakultet-prava-i-doktorski--margins",
         "checkId": "margins",
         "value": {
           "top": 2.5,
@@ -21120,9 +21120,9 @@
         "verifiedHash": "a6950521584673cef6cd919ec8e1a38631f01a6b955211dcb40b3032d9e6749e"
       }
     ],
-    "ba-victoria-international-university-fakultet-prometnih-studija-zavrsni": [
+    "ba-victoria-international-university-fakultet-prometnih-zavrsni": [
       {
-        "ruleId": "ba-victoria-international-university-fakultet-prometnih-studija-zavrsni--font",
+        "ruleId": "ba-victoria-international-university-fakultet-prometnih-zavrsni--font",
         "checkId": "font",
         "value": [
           "Times New Roman"
@@ -21148,7 +21148,7 @@
         "verifiedHash": "18aad209c3d3a414d5429863ca27c043d71f34ec1c87e14a99295c5b292204df"
       },
       {
-        "ruleId": "ba-victoria-international-university-fakultet-prometnih-studija-zavrsni--font-size",
+        "ruleId": "ba-victoria-international-university-fakultet-prometnih-zavrsni--font-size",
         "checkId": "font-size",
         "value": [
           12
@@ -21174,7 +21174,7 @@
         "verifiedHash": "18aad209c3d3a414d5429863ca27c043d71f34ec1c87e14a99295c5b292204df"
       },
       {
-        "ruleId": "ba-victoria-international-university-fakultet-prometnih-studija-zavrsni--line-spacing",
+        "ruleId": "ba-victoria-international-university-fakultet-prometnih-zavrsni--line-spacing",
         "checkId": "line-spacing",
         "value": 1.5,
         "category": "format",
@@ -21198,7 +21198,7 @@
         "verifiedHash": "18aad209c3d3a414d5429863ca27c043d71f34ec1c87e14a99295c5b292204df"
       },
       {
-        "ruleId": "ba-victoria-international-university-fakultet-prometnih-studija-zavrsni--margins",
+        "ruleId": "ba-victoria-international-university-fakultet-prometnih-zavrsni--margins",
         "checkId": "margins",
         "value": {
           "top": 2.5,
@@ -21227,9 +21227,9 @@
         "verifiedHash": "18aad209c3d3a414d5429863ca27c043d71f34ec1c87e14a99295c5b292204df"
       }
     ],
-    "ba-victoria-international-university-fakultet-prometnih-studija-doktorski": [
+    "ba-victoria-international-university-fakultet-prometnih-doktorski": [
       {
-        "ruleId": "ba-victoria-international-university-fakultet-prometnih-studija-doktorski--font",
+        "ruleId": "ba-victoria-international-university-fakultet-prometnih-doktorski--font",
         "checkId": "font",
         "value": [
           "Times New Roman"
@@ -21255,7 +21255,7 @@
         "verifiedHash": "a6950521584673cef6cd919ec8e1a38631f01a6b955211dcb40b3032d9e6749e"
       },
       {
-        "ruleId": "ba-victoria-international-university-fakultet-prometnih-studija-doktorski--font-size",
+        "ruleId": "ba-victoria-international-university-fakultet-prometnih-doktorski--font-size",
         "checkId": "font-size",
         "value": [
           12
@@ -21281,7 +21281,7 @@
         "verifiedHash": "a6950521584673cef6cd919ec8e1a38631f01a6b955211dcb40b3032d9e6749e"
       },
       {
-        "ruleId": "ba-victoria-international-university-fakultet-prometnih-studija-doktorski--line-spacing",
+        "ruleId": "ba-victoria-international-university-fakultet-prometnih-doktorski--line-spacing",
         "checkId": "line-spacing",
         "value": 1.5,
         "category": "format",
@@ -21305,7 +21305,7 @@
         "verifiedHash": "a6950521584673cef6cd919ec8e1a38631f01a6b955211dcb40b3032d9e6749e"
       },
       {
-        "ruleId": "ba-victoria-international-university-fakultet-prometnih-studija-doktorski--margins",
+        "ruleId": "ba-victoria-international-university-fakultet-prometnih-doktorski--margins",
         "checkId": "margins",
         "value": {
           "top": 2.5,
@@ -21334,9 +21334,9 @@
         "verifiedHash": "a6950521584673cef6cd919ec8e1a38631f01a6b955211dcb40b3032d9e6749e"
       }
     ],
-    "ba-victoria-international-university-fakultet-zdravstvenih-studija-zavrsni": [
+    "ba-victoria-international-university-fakultet-zdravstvenih-zavrsni": [
       {
-        "ruleId": "ba-victoria-international-university-fakultet-zdravstvenih-studija-zavrsni--font",
+        "ruleId": "ba-victoria-international-university-fakultet-zdravstvenih-zavrsni--font",
         "checkId": "font",
         "value": [
           "Times New Roman"
@@ -21362,7 +21362,7 @@
         "verifiedHash": "18aad209c3d3a414d5429863ca27c043d71f34ec1c87e14a99295c5b292204df"
       },
       {
-        "ruleId": "ba-victoria-international-university-fakultet-zdravstvenih-studija-zavrsni--font-size",
+        "ruleId": "ba-victoria-international-university-fakultet-zdravstvenih-zavrsni--font-size",
         "checkId": "font-size",
         "value": [
           12
@@ -21388,7 +21388,7 @@
         "verifiedHash": "18aad209c3d3a414d5429863ca27c043d71f34ec1c87e14a99295c5b292204df"
       },
       {
-        "ruleId": "ba-victoria-international-university-fakultet-zdravstvenih-studija-zavrsni--line-spacing",
+        "ruleId": "ba-victoria-international-university-fakultet-zdravstvenih-zavrsni--line-spacing",
         "checkId": "line-spacing",
         "value": 1.5,
         "category": "format",
@@ -21412,7 +21412,7 @@
         "verifiedHash": "18aad209c3d3a414d5429863ca27c043d71f34ec1c87e14a99295c5b292204df"
       },
       {
-        "ruleId": "ba-victoria-international-university-fakultet-zdravstvenih-studija-zavrsni--margins",
+        "ruleId": "ba-victoria-international-university-fakultet-zdravstvenih-zavrsni--margins",
         "checkId": "margins",
         "value": {
           "top": 2.5,
@@ -21441,9 +21441,9 @@
         "verifiedHash": "18aad209c3d3a414d5429863ca27c043d71f34ec1c87e14a99295c5b292204df"
       }
     ],
-    "ba-victoria-international-university-fakultet-zdravstvenih-studija-doktorski": [
+    "ba-victoria-international-university-fakultet-zdravstvenih-doktorski": [
       {
-        "ruleId": "ba-victoria-international-university-fakultet-zdravstvenih-studija-doktorski--font",
+        "ruleId": "ba-victoria-international-university-fakultet-zdravstvenih-doktorski--font",
         "checkId": "font",
         "value": [
           "Times New Roman"
@@ -21469,7 +21469,7 @@
         "verifiedHash": "a6950521584673cef6cd919ec8e1a38631f01a6b955211dcb40b3032d9e6749e"
       },
       {
-        "ruleId": "ba-victoria-international-university-fakultet-zdravstvenih-studija-doktorski--font-size",
+        "ruleId": "ba-victoria-international-university-fakultet-zdravstvenih-doktorski--font-size",
         "checkId": "font-size",
         "value": [
           12
@@ -21495,7 +21495,7 @@
         "verifiedHash": "a6950521584673cef6cd919ec8e1a38631f01a6b955211dcb40b3032d9e6749e"
       },
       {
-        "ruleId": "ba-victoria-international-university-fakultet-zdravstvenih-studija-doktorski--line-spacing",
+        "ruleId": "ba-victoria-international-university-fakultet-zdravstvenih-doktorski--line-spacing",
         "checkId": "line-spacing",
         "value": 1.5,
         "category": "format",
@@ -21519,7 +21519,7 @@
         "verifiedHash": "a6950521584673cef6cd919ec8e1a38631f01a6b955211dcb40b3032d9e6749e"
       },
       {
-        "ruleId": "ba-victoria-international-university-fakultet-zdravstvenih-studija-doktorski--margins",
+        "ruleId": "ba-victoria-international-university-fakultet-zdravstvenih-doktorski--margins",
         "checkId": "margins",
         "value": {
           "top": 2.5,

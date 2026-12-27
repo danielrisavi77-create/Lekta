@@ -30,6 +30,18 @@ const datoteka = (url: string): string => {
   return zadnji.replace(/\.(pdf|docx?|dotx?)$/i, '').replace(/[-_+\s]+/g, ' ').trim();
 };
 
+/** Imena datoteka nemaju dijakritiku, a naslov vidi student. Samo korijeni bez dvosmislenosti. */
+const DIJAKRITIKA: Readonly<Record<string, string>> = {
+  sadrzajuizgledu: 'sadržaju, izgledu', sadrzaj: 'sadržaj', sadraj: 'sadržaj', zavrsn: 'završn', zavrn: 'završn', tehnick: 'tehničk',
+  strucn: 'stručn', precisceni: 'prečišćeni', nacinu: 'načinu', skole: 'škole', skoli: 'školi', cetverogodisnj: 'četverogodišnj', uredjivanje: 'uređivanje',
+};
+const sDijakritikom = (tekst: string): string => tekst.normalize('NFC')
+  .replace(/\bzavrs$/i, '').trim()
+  .replace(new RegExp(`\\b(${Object.keys(DIJAKRITIKA).join('|')})`, 'gi'), (m) => {
+    const novo = DIJAKRITIKA[m.toLowerCase()];
+    return m[0] === m[0].toLowerCase() ? novo : novo[0].toUpperCase() + novo.slice(1);
+  });
+
 /** Citljiv naslov iz imena datoteke; ime bez rijeci (GUID, sam broj) ne imenuje dokument. */
 function naslov(z: Zapis, ime: string): string {
   const rijeci = ime.replace(/\.docx?$/i, '').replace(/\./g, ' ').split(/\s+/).filter((r) => r && !/^\d{5,}$/.test(r));
@@ -37,7 +49,7 @@ function naslov(z: Zapis, ime: string): string {
   let tekst = guid || !rijeci.length ? 'službene upute' : rijeci.join(' ');
   if (tekst === tekst.toUpperCase()) tekst = tekst.toLowerCase();
   const tko = z.id.endsWith('-sve') ? z.ustanova : `${z.jedinica}, ${z.ustanova}`;
-  return `${tko}: ${tekst[0].toUpperCase()}${tekst.slice(1)}`;
+  return sDijakritikom(`${tko}: ${tekst[0].toUpperCase()}${tekst.slice(1)}`);
 }
 
 /** curl jer postuje proxy i sustavne certifikate okoline; Nodeov fetch ne. */
@@ -107,6 +119,11 @@ for (const z of potvrda.zapisi) {
   }
   for (const k of trazi.keys()) bezDokaza.push(`${z.zapis ?? z.id}: citat za ${k} nije nadjen ni u jednom dokumentu`);
 }
-if (dodano) writeFileSync(registarPut, `${JSON.stringify(registar, null, 2)}\n`);
+let preimenovano = 0;
+for (const s of registar.filter((x) => x.id.startsWith(`${zemlja}-`))) {
+  const title = sDijakritikom(s.title);
+  if (title !== s.title) { s.title = title; preimenovano += 1; }
+}
+if (dodano || preimenovano) writeFileSync(registarPut, `${JSON.stringify(registar, null, 2)}\n`);
 console.log(`snimke ${zemlja}: dodano ${dodano}, bez dokaza ${bezDokaza.length}`);
 for (const r of bezDokaza) console.log(`  - ${r}`);

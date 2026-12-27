@@ -1318,10 +1318,10 @@ Ukupno profila bez uzorka: **749/754**.
 - **ba-univerzitet-finra-tuzla-fakultet-tehnickih-nauka-diplomski** — 0 ponudjenih opcija
 - **ba-univerzitet-finra-tuzla-fakultet-tehnickih-nauka-zavrsni** — 0 ponudjenih opcija
 
-## ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-gastronomije (ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-gastronomije)
+## ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i (ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i)
 
-- **ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-gastronomije-diplomski** — 0 ponudjenih opcija
-- **ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-gastronomije-zavrsni** — 0 ponudjenih opcija
+- **ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-diplomski** — 0 ponudjenih opcija
+- **ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-zavrsni** — 0 ponudjenih opcija
 
 ## ba-univerzitet-finra-tuzla-sve (ba-univerzitet-finra-tuzla-sve)
 
@@ -1456,25 +1456,25 @@ Ukupno profila bez uzorka: **749/754**.
 - **ba-ups-sve-doktorski** — 0 ponudjenih opcija
 - **ba-ups-sve-seminarski** — 0 ponudjenih opcija
 
-## ba-victoria-international-university-fakultet-ekonomskih-studija (ba-victoria-international-university-fakultet-ekonomskih-studija)
+## ba-victoria-international-university-fakultet-ekonomskih (ba-victoria-international-university-fakultet-ekonomskih)
 
-- **ba-victoria-international-university-fakultet-ekonomskih-studija-doktorski** — 0 ponudjenih opcija
-- **ba-victoria-international-university-fakultet-ekonomskih-studija-zavrsni** — 0 ponudjenih opcija
+- **ba-victoria-international-university-fakultet-ekonomskih-doktorski** — 0 ponudjenih opcija
+- **ba-victoria-international-university-fakultet-ekonomskih-zavrsni** — 0 ponudjenih opcija
 
-## ba-victoria-international-university-fakultet-prava-i-sigurnosnih-studija (ba-victoria-international-university-fakultet-prava-i-sigurnosnih-studija)
+## ba-victoria-international-university-fakultet-prava-i (ba-victoria-international-university-fakultet-prava-i)
 
-- **ba-victoria-international-university-fakultet-prava-i-sigurnosnih-studija-doktorski** — 0 ponudjenih opcija
-- **ba-victoria-international-university-fakultet-prava-i-sigurnosnih-studija-zavrsni** — 0 ponudjenih opcija
+- **ba-victoria-international-university-fakultet-prava-i-doktorski** — 0 ponudjenih opcija
+- **ba-victoria-international-university-fakultet-prava-i-zavrsni** — 0 ponudjenih opcija
 
-## ba-victoria-international-university-fakultet-prometnih-studija (ba-victoria-international-university-fakultet-prometnih-studija)
+## ba-victoria-international-university-fakultet-prometnih (ba-victoria-international-university-fakultet-prometnih)
 
-- **ba-victoria-international-university-fakultet-prometnih-studija-doktorski** — 0 ponudjenih opcija
-- **ba-victoria-international-university-fakultet-prometnih-studija-zavrsni** — 0 ponudjenih opcija
+- **ba-victoria-international-university-fakultet-prometnih-doktorski** — 0 ponudjenih opcija
+- **ba-victoria-international-university-fakultet-prometnih-zavrsni** — 0 ponudjenih opcija
 
-## ba-victoria-international-university-fakultet-zdravstvenih-studija (ba-victoria-international-university-fakultet-zdravstvenih-studija)
+## ba-victoria-international-university-fakultet-zdravstvenih (ba-victoria-international-university-fakultet-zdravstvenih)
 
-- **ba-victoria-international-university-fakultet-zdravstvenih-studija-doktorski** — 0 ponudjenih opcija
-- **ba-victoria-international-university-fakultet-zdravstvenih-studija-zavrsni** — 0 ponudjenih opcija
+- **ba-victoria-international-university-fakultet-zdravstvenih-doktorski** — 0 ponudjenih opcija
+- **ba-victoria-international-university-fakultet-zdravstvenih-zavrsni** — 0 ponudjenih opcija
 
 ## ba-victoria-international-university-sve (ba-victoria-international-university-sve)
 

@@ -8940,9 +8940,9 @@
     ]
   },
   {
-    "id": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-gastronomije-diplomski",
+    "id": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-diplomski",
     "label": "Fakultet turizma, ugostiteljstva i gastronomije, Univerzitet FINRA Tuzla · magistarski rad",
-    "unitId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-gastronomije",
+    "unitId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i",
     "status": "partial",
     "workTypes": [
       "graduate"
@@ -8972,9 +8972,9 @@
     ]
   },
   {
-    "id": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-gastronomije-zavrsni",
+    "id": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-zavrsni",
     "label": "Fakultet turizma, ugostiteljstva i gastronomije, Univerzitet FINRA Tuzla · završni rad",
-    "unitId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-gastronomije",
+    "unitId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i",
     "status": "partial",
     "workTypes": [
       "final"
@@ -10668,9 +10668,9 @@
     ]
   },
   {
-    "id": "ba-victoria-international-university-fakultet-ekonomskih-studija-doktorski",
+    "id": "ba-victoria-international-university-fakultet-ekonomskih-doktorski",
     "label": "Fakultet ekonomskih studija, Victoria International University · doktorski rad",
-    "unitId": "ba-victoria-international-university-fakultet-ekonomskih-studija",
+    "unitId": "ba-victoria-international-university-fakultet-ekonomskih",
     "status": "partial",
     "workTypes": [
       "doctoral"
@@ -10700,9 +10700,9 @@
     ]
   },
   {
-    "id": "ba-victoria-international-university-fakultet-ekonomskih-studija-zavrsni",
+    "id": "ba-victoria-international-university-fakultet-ekonomskih-zavrsni",
     "label": "Fakultet ekonomskih studija, Victoria International University · završni rad",
-    "unitId": "ba-victoria-international-university-fakultet-ekonomskih-studija",
+    "unitId": "ba-victoria-international-university-fakultet-ekonomskih",
     "status": "partial",
     "workTypes": [
       "final"
@@ -10732,9 +10732,9 @@
     ]
   },
   {
-    "id": "ba-victoria-international-university-fakultet-prava-i-sigurnosnih-studija-doktorski",
+    "id": "ba-victoria-international-university-fakultet-prava-i-doktorski",
     "label": "Fakultet prava i sigurnosnih studija, Victoria International University · doktorski rad",
-    "unitId": "ba-victoria-international-university-fakultet-prava-i-sigurnosnih-studija",
+    "unitId": "ba-victoria-international-university-fakultet-prava-i",
     "status": "partial",
     "workTypes": [
       "doctoral"
@@ -10764,9 +10764,9 @@
     ]
   },
   {
-    "id": "ba-victoria-international-university-fakultet-prava-i-sigurnosnih-studija-zavrsni",
+    "id": "ba-victoria-international-university-fakultet-prava-i-zavrsni",
     "label": "Fakultet prava i sigurnosnih studija, Victoria International University · završni rad",
-    "unitId": "ba-victoria-international-university-fakultet-prava-i-sigurnosnih-studija",
+    "unitId": "ba-victoria-international-university-fakultet-prava-i",
     "status": "partial",
     "workTypes": [
       "final"
@@ -10796,9 +10796,9 @@
     ]
   },
   {
-    "id": "ba-victoria-international-university-fakultet-prometnih-studija-doktorski",
+    "id": "ba-victoria-international-university-fakultet-prometnih-doktorski",
     "label": "Fakultet prometnih studija, Victoria International University · doktorski rad",
-    "unitId": "ba-victoria-international-university-fakultet-prometnih-studija",
+    "unitId": "ba-victoria-international-university-fakultet-prometnih",
     "status": "partial",
     "workTypes": [
       "doctoral"
@@ -10828,9 +10828,9 @@
     ]
   },
   {
-    "id": "ba-victoria-international-university-fakultet-prometnih-studija-zavrsni",
+    "id": "ba-victoria-international-university-fakultet-prometnih-zavrsni",
     "label": "Fakultet prometnih studija, Victoria International University · završni rad",
-    "unitId": "ba-victoria-international-university-fakultet-prometnih-studija",
+    "unitId": "ba-victoria-international-university-fakultet-prometnih",
     "status": "partial",
     "workTypes": [
       "final"
@@ -10860,9 +10860,9 @@
     ]
   },
   {
-    "id": "ba-victoria-international-university-fakultet-zdravstvenih-studija-doktorski",
+    "id": "ba-victoria-international-university-fakultet-zdravstvenih-doktorski",
     "label": "Fakultet zdravstvenih studija, Victoria International University · doktorski rad",
-    "unitId": "ba-victoria-international-university-fakultet-zdravstvenih-studija",
+    "unitId": "ba-victoria-international-university-fakultet-zdravstvenih",
     "status": "partial",
     "workTypes": [
       "doctoral"
@@ -10892,9 +10892,9 @@
     ]
   },
   {
-    "id": "ba-victoria-international-university-fakultet-zdravstvenih-studija-zavrsni",
+    "id": "ba-victoria-international-university-fakultet-zdravstvenih-zavrsni",
     "label": "Fakultet zdravstvenih studija, Victoria International University · završni rad",
-    "unitId": "ba-victoria-international-university-fakultet-zdravstvenih-studija",
+    "unitId": "ba-victoria-international-university-fakultet-zdravstvenih",
     "status": "partial",
     "workTypes": [
       "final"

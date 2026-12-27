@@ -59,7 +59,7 @@ export async function cjeline(bytes: Uint8Array, vrsta: Vrsta): Promise<string[]
 }
 
 /** Razmaci i vrsta navodnika ovise o citacu PDF-a; slova, brojke i zarezi se usporeduju doslovno. */
-export function zaUsporedbu(s: string): string {
+function zaUsporedbu(s: string): string {
   return s.normalize('NFKC').replace(/\u00ad/gu, '').replace(/[\u2010-\u2015]/gu, '-')
     .replace(/[\u2018\u2019\u201a\u201b\u02bc]/gu, "'").replace(/[\u201c-\u201f\u00ab\u00bb]/gu, '"')
     .replace(/\s+/gu, '').toLocaleLowerCase('hr');

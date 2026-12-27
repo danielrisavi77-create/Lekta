@@ -119,6 +119,10 @@ describe('zapisani podaci za Bosnu i Hercegovinu', () => {
     expect(savjeti.filter((e) => !map[e.profil]?.includes(e.checkId)).map((e) => `${e.profil}/${e.checkId}`)).toEqual([]);
   });
 
+  it('id profila stane u granicu koju propusta analitika', () => {
+    expect(unosi.map((e) => e.profil).filter((id) => id.length > 80)).toEqual([]);
+  });
+
   it('odsjek pripada stvarnoj jedinici i nosi svoj unitId', () => {
     const ids = new Set((catalog as Obj[]).flatMap((i) => i.units.map((u: Obj) => u.id)));
     expect((departments as Obj[]).filter((d) => !ids.has(d.unitId))).toEqual([]);
