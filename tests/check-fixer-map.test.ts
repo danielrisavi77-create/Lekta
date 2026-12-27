@@ -190,7 +190,8 @@ describe('repair-items: matchKeys moraju biti naslovi koje analiza stvarno emiti
    * stvoriti. Zato ratchet, a ne nula.
    */
   it('broj stavki BEZ ijednog `matchKeys` ne smije rasti', () => {
-    const BEZ_KLJUCEVA = 1; // `field-integrity-assisted`, obrazlozeno u `repair-items.ts`
+    // Zadržavanje natpisa uz tablicu ne može nadomjestiti naslov koji nedostaje.
+    const expected = ['field-integrity-assisted', 'table-caption-layout'];
     const cist = SRC.replace(/\/\*[\s\S]*?\*\//g, '').replace(/(?<!\S)\/\/[^\n]*/g, '');
     const pocetci = [...cist.matchAll(/ruleId:\s*'/g)].map((m) => m.index ?? 0);
     const stavke: string[] = [];
@@ -206,7 +207,7 @@ describe('repair-items: matchKeys moraju biti naslovi koje analiza stvarno emiti
     });
     // SENTINEL: prazna populacija bi dala nula bez kljuceva i savrseno zeleno.
     expect(stavke.length, 'citac nije nasao stavke popravka').toBeGreaterThan(20);
-    expect(bez.length, `stavke bez ijednog matchKeya: ${bez.join(', ')}`).toBeLessThanOrEqual(BEZ_KLJUCEVA);
+    expect(bez.length, `stavke bez ijednog matchKeya: ${bez.join(', ')}`).toEqual(expected);
   });
 
   /** Poimenicni popis neregistriranih kljuceva; svaki novi mora biti svjesna odluka. */

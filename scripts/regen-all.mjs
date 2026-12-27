@@ -108,6 +108,17 @@ function main() {
         for (const step of steps) runStep(step, cwd);
       },
     });
+    const net = 'docs/generated/repair-net.json';
+    if (opts.check && result.changed.includes(net)) {
+      const readNet = dir => JSON.parse(fs.readFileSync(path.join(dir, net), 'utf8'));
+      const prev = readNet(ROOT);
+      const next = readNet(cwd);
+      for (const key of ['fixers', 'documents']) {
+        next[key].forEach((row, i) => {
+          if (JSON.stringify(row) !== JSON.stringify(prev[key][i])) console.log(key, i, JSON.stringify(row));
+        });
+      }
+    }
     if (!opts.check) {
       const restored = restoreCosmetic(ROOT, result.initial, result.final);
       if (restored.length) console.log(`  vraceno ${restored.length} datoteka koje su se razlikovale samo u provenijenciji/EOL-u`);
