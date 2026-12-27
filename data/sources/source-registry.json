@@ -1014,7 +1014,7 @@
     "snapshotHash": "35004a1560f003ac1ea7699fe81b3e70ab3091a694e4ceb6b5a311917e1b57c9",
     "validityClass": "stable",
     "lastChecked": "2026-07-02",
-    "note": "Sluzbene fakultetske Upute za izradu diplomskog rada PBF-a (36 str., odjeljak 5. Pisanje diplomskog rada). Snapshot dohvacen preko Wayback Machine (web.archive.org, capture 2018-10-24) jer je live PBF CMS migriran pa originalna /content/download ruta vraca 404, a dokumenti se sada ucitavaju preko potpisanog jsxr AJAX poziva. Tehnicko oblikovanje (Times New Roman 12, prored 1,5, A4), opseg 40-80 str., numeracija stranica od Uvoda te obvezna struktura formulirani su imperativno (treba biti napisan, mora sadrzavati) -> scored. Stil citiranja je izbor (harvardski ILI numericki) -> advisory. Margine i obostrano poravnanje NISU u izvoru (spominje se samo tiskan obostrano = dvostrani tisak, ne poravnanje teksta) pa nisu preuzeti. Za ljudski pregled: aktualni 2021 Prilog 2 nije bio dostupan; potvrditi vrijednosti prije objave.",
+    "note": "Sluzbene fakultetske Upute za izradu diplomskog rada PBF-a (36 str., odjeljak 5. Pisanje diplomskog rada). Snapshot dohvacen preko Wayback Machine (web.archive.org, capture 2018-10-24) jer je live PBF CMS migriran pa originalna /content/download ruta vraca 404, a dokumenti se sada ucitavaju preko potpisanog jsxr AJAX poziva. Tehnicko oblikovanje (Times New Roman 12, prored 1,5, A4), opseg 40-80 str., numeracija stranica od Uvoda te obvezna struktura formulirani su imperativno (treba biti napisan, mora sadrzavati) -> scored. Stil citiranja je izbor (harvardski ILI numericki) -> advisory. Margine i obostrano poravnanje NISU u izvoru (spominje se samo tiskan obostrano = dvostrani tisak, ne poravnanje teksta) pa nisu preuzeti. Za ljudski pregled: aktualni 2021 Prilog 2 nije bio dostupan; potvrditi vrijednosti prije objave. Na adresi iz polja url dokumenta vise nema (provjereno 2026-12-27) i na stranici fakulteta nije naden drugdje. Kopija u web-arhivi od 2018-10-24 nije usporedena s otiskom.",
     "original": {
       "type": "pdf",
       "hash": "86cfde9d825c1f68330a1a24c213b74e24f408e3d2d845329ef7433582510860"
@@ -1195,13 +1195,13 @@
     "id": "alu-pravilnik-diplomski-2014",
     "kind": "regulation",
     "title": "Pravilnik o diplomskom radu i diplomskom ispitu (Akademija likovnih umjetnosti, 2014)",
-    "url": "https://www.alu.unizg.hr//alu/cms/upload/dokumenti/PRAVILNIK_O_DIPLOMSKOM_RADU_I_DIPLOMSKOM_ISPITU_lipanj_2014.pdf",
+    "url": "https://www.alu.unizg.hr/akademija/dokumenti/193/PRAVILNIK_O_DIPLOMSKOM_RADU_I_DIPLOMSKOM_ISPITU_lipanj_2014.pdf",
     "publisher": "Akademija likovnih umjetnosti Sveucilista u Zagrebu",
     "fetchedAt": "2026-07-02",
     "snapshotPath": "data/sources/alu/alu-pravilnik-diplomski-2014.txt",
     "snapshotHash": "c929a850c398a9cb3cb0774703d93ae00dd4110f1e6982470f4458606757a382",
     "validityClass": "stable",
-    "lastChecked": "2026-07-02",
+    "lastChecked": "2026-12-27",
     "note": "Faculty-wide obvezujuci Pravilnik ALU (Akademijsko vijece, 23.5.2014). Opce odredbe reguliraju postupak (prijava, obrana, povjerenstvo, ocjena, pohrana) i faculty-wide propisuju samo da se diplomski rad sastoji od likovnog dijela i pisanog obrazlozenja (Cl. 3). Tehnicko oblikovanje pisanog obrazlozenja (velicina slova 12 tocaka, klasicni prored, format A4, opseg u karticama) propisano je iskljucivo u Posebnim odredbama pojedinih odsjeka i vrijednosti se razlikuju medju odsjecima, pa nema faculty-wide imperativnog formatnog pravila. Svi citati verbatim provjereni grepom nad alu-pravilnik-diplomski-2014.txt. Pravilnik o studiranju ALU dohvacen je zasebno, ali ne sadrzi nijedno formatno pravilo (samo ECTS/postupak) pa nije ukljucen kao izvor.",
     "original": {
       "type": "pdf",
@@ -1597,13 +1597,13 @@
     "id": "alu-vodic-doktorski-2026",
     "kind": "guidelines",
     "title": "Vodič kroz doktorski studij likovne umjetnosti (Akademija likovnih umjetnosti, 2026)",
-    "url": "https://www.alu.unizg.hr/alu/cms/upload/dokumenti/pds/programi/vodic_kroz_doktorski_studij_likovne_umjetnosti_08052026.pdf",
+    "url": "https://www.alu.unizg.hr/akademija/dokumenti/1064/vodic_kroz_doktorski_studij_likovne_umjetnosti_08052026.pdf",
     "publisher": "Akademija likovnih umjetnosti Sveucilista u Zagrebu",
     "fetchedAt": "2026-07-02",
     "snapshotPath": "data/sources/alu/alu-vodic-doktorski-2026.txt",
     "snapshotHash": "dc067ece1151498360ea5363b0b56f87485b30a35d6a2fb231b9a9ce284215d9",
     "validityClass": "stable",
-    "lastChecked": "2026-07-02",
+    "lastChecked": "2026-12-27",
     "note": "Faculty-wide vodic jedinog doktorskog (poslijediplomskog) studija likovne umjetnosti ALU. Poglavlje 5 (Doktorski rad) propisuje dva modela: A) praksa - teorijski rad (disertacija) minimalno 30 kartica; B) praksa i teorija - disertacija minimalno 90 kartica (1 kartica = 1800 slovnih mjesta). Univerzalni faculty-wide minimum za bilo koji model je 30 kartica pa je to jedina scored dimenzija (page-count, minimum). Stroziji minimum od 90 kartica vrijedi samo za model B i drzi se kao advisory napomena. Font, velicina slova, prored, margine, format papira, numeracija i sadrzaj nisu propisani ovim izvorom. Svi citati verbatim grep-provjereni nad alu-vodic-doktorski-2026.txt.",
     "original": {
       "type": "pdf",
@@ -1614,13 +1614,13 @@
     "id": "alu-pravila-smjernice-doktorandi",
     "kind": "guidelines",
     "title": "Pravila i smjernice za mentore i doktorande na Akademiji likovnih umjetnosti Sveučilišta u Zagrebu",
-    "url": "https://www.alu.unizg.hr/alu/cms/upload/dokumenti/pds/pravilnici/PRAVILA_I_SMJERNICE_za_mentore_i_doktorande_na_ALU_u_Zagrebu.pdf",
+    "url": "https://www.alu.unizg.hr/akademija/dokumenti/1136/PRAVILA_I_SMJERNICE_za_mentore_i_doktorande_na_ALU_u_Zagrebu.pdf",
     "publisher": "Akademija likovnih umjetnosti Sveucilista u Zagrebu",
     "fetchedAt": "2026-07-02",
     "snapshotPath": "data/sources/alu/alu-pravila-smjernice-doktorandi.txt",
     "snapshotHash": "ddf30c229a7e6bc7aa2b08988831813637a59fc5a465eb35357fae1bb1679957",
     "validityClass": "stable",
-    "lastChecked": "2026-07-02",
+    "lastChecked": "2026-12-27",
     "note": "Pravila i smjernice za mentore i doktorande. Odjeljak 'Smjernice - disertacija' izrijekom DELEGIRA oblikovanje na sveuciliste: 'Format, maksimalna duljina i drugi atributi teze trebaju biti specificirani sveucilisnim smjernicama'. Ne daje nijednu konkretnu format-vrijednost pa ne proizvodi nijedno scored pravilo; sluzi kao advisory izvor za citiranje (korektna upotreba citata) i za hijerarhiju autoriteta. Tekst ekstrahiran pdftotext -layout; scored citata nema.",
     "original": {
       "type": "pdf",
@@ -1631,13 +1631,13 @@
     "id": "alu-pravilnik-doktorski-2025",
     "kind": "regulation",
     "title": "Pravilnik o doktorskom studiju na Akademiji likovnih umjetnosti Sveučilišta u Zagrebu (2025)",
-    "url": "https://www.alu.unizg.hr/alu/cms/upload/dokumenti/pds/pravilnici/pravilnik_o_doktorskom_studiju_alu_2025.pdf",
+    "url": "https://www.alu.unizg.hr/akademija/dokumenti/1122/Pravilnik_o_doktorskom_studiju.pdf",
     "publisher": "Akademija likovnih umjetnosti Sveucilista u Zagrebu",
     "fetchedAt": "2026-07-02",
     "snapshotPath": "data/sources/alu/alu-pravilnik-doktorski-2025.txt",
     "snapshotHash": "a3905df08a1461a7deebf475a7e123e37d1778c831e646b53e7dfaead74de7ac",
     "validityClass": "stable",
-    "lastChecked": "2026-07-02",
+    "lastChecked": "2026-12-27",
     "note": "Faculty-wide obvezujuci Pravilnik o doktorskom studiju ALU (svibanj 2025). Skenirani PDF (pdftotext vraca prazan tekst) pa se ne moze grep-verificirati i ne daje nijedno pravilo. Snapshot cuvan iskljucivo radi hijerarhije autoriteta; format se ionako delegira na sveucilisne smjernice.",
     "original": {
       "type": "pdf",
@@ -2303,7 +2303,7 @@
     "snapshotHash": "1f83b3601a095a86be01af490cdb0fdf1c5484421b7d87e914fe83068a0620bf",
     "validityClass": "stable",
     "lastChecked": "2026-07-02",
-    "note": "ZAMIJENJENO Uputama uz Pravilnik iz 2024. (ferit-pravilnik-zavrsni-diplomski-2024). Tekstualni PDF; pogl. 2 Obrada teksta.",
+    "note": "ZAMIJENJENO Uputama uz Pravilnik iz 2024. (ferit-pravilnik-zavrsni-diplomski-2024). Tekstualni PDF; pogl. 2 Obrada teksta. Na adresi iz polja url dokumenta vise nema (provjereno 2026-12-27) i na stranici fakulteta nije naden drugdje.",
     "original": {
       "type": "pdf",
       "hash": "e0d591463e3e452f77ddec8d9f66c25a834acc573f7b4ca72fb2bb397390e9ca"
@@ -2320,7 +2320,7 @@
     "snapshotHash": "a9ffb5bf7a7f0ea1bd79325e61905641a7444581213c22e6272ad4640df141e6",
     "validityClass": "stable",
     "lastChecked": "2026-07-02",
-    "note": "ZAMIJENJENO Uputama uz Pravilnik iz 2024. (ferit-pravilnik-zavrsni-diplomski-2024). Tekstualni PDF; pogl. 2 Obrada teksta. Ista pravila kao zavrsni.",
+    "note": "ZAMIJENJENO Uputama uz Pravilnik iz 2024. (ferit-pravilnik-zavrsni-diplomski-2024). Tekstualni PDF; pogl. 2 Obrada teksta. Ista pravila kao zavrsni. Na adresi iz polja url dokumenta vise nema (provjereno 2026-12-27) i na stranici fakulteta nije naden drugdje. Kopija u web-arhivi od 2024-07-05 nije usporedena s otiskom.",
     "original": {
       "type": "pdf",
       "hash": "d596eb1f8605be080f3e722738852da5c059a780f2eaa1632242521894202dfb"
@@ -3849,14 +3849,14 @@
     "id": "vus-pravilnik-zavrsni-diplomski-2023",
     "kind": "regulation",
     "title": "Pravilnik o završnom i diplomskom radu (Veleučilište u Šibeniku, 2023)",
-    "url": "https://www.vus.hr/_download/repository/Pravilnik%20o%20zavr%C5%A1nom%20i%20diplomskom%20radu%5B3%5D.pdf",
+    "url": "https://www.vus.hr/_download/repository/Pravilnik%20o%20zavr%C5%A1nom%20i%20diplomskom%20radu%5B2%5D.pdf",
     "publisher": "Veleuciliste u Sibeniku",
     "fetchedAt": "2026-07-27",
     "snapshotPath": "data/sources/vus/vus-pravilnik-zavrsni-diplomski-2023.txt",
     "snapshotHash": "57d5885e7997e4843ad29a547e2b552e81b93680688f7ea6e39cd55f1287cd8f",
     "validityClass": "stable",
-    "lastChecked": "2026-07-27",
-    "note": "Lokalna kopija je usvojena verzija 2023-09-20 (na snazi od 2023-10-01); institucija je od tad objavila revidirano izdanje na istoj URL putanji (nije bajt-identicno, provjereno 2026-07-27). Font TNR 12pt, poravnanje obostrano (justify), prored 1,5 (moguc prored prije/poslije 0), min. 30/40 str. A4.",
+    "lastChecked": "2026-12-27",
+    "note": "Izdanje s cijelim Prilogom I (font, prored, poravnanje, naslov tablice), usvojeno 2023-09-20, na snazi od 2023-10-01; bajt-identicno na adresi iz polja url (provjereno 2026-12-27). Na zavrsetku [3] objavljena je i kraca inacica istog Pravilnika (sken iz 2026-02) u kojoj Prilog I za oblikovanje upucuje na predlozak u e-ucenju.",
     "original": {
       "type": "pdf",
       "hash": "4c7c9268c917b41f32be6043babf3bd82c142e3f5112083156e4063fd2d720e2",
@@ -4093,7 +4093,7 @@
     "snapshotHash": "0194c2eaab8c4311e9b98a043d1cb90253d31f82958d870cf181fef3da2e7191",
     "validityClass": "stable",
     "lastChecked": "2026-07-27",
-    "note": "Obvezujuce preko Pravilnika o diplomskim ispitima Clanak 7(1) (\"treba biti napisan u obliku propisanom u Opcim uputama...\"). Format A4, prored 1,5, velicina 12pt TNR, margine 2,5cm sve strane. Poravnanje NIJE eksplicitno \"obostrano\" u tekstu (dvosmisleno, ne bodujem justify). Postoji ODVOJENI, NEreferenciran \"Upute_za_pisanje_diplomskog_rada.pdf\" s eksplicitno \"Preporuca se\" jezikom i drugacijom desnom marginom (2cm) - namjerno NIJE koristen jer Pravilnik imenuje bas \"Opce upute\", ne taj drugi dokument.",
+    "note": "Obvezujuce preko Pravilnika o diplomskim ispitima Clanak 7(1) (\"treba biti napisan u obliku propisanom u Opcim uputama...\"). Format A4, prored 1,5, velicina 12pt TNR, margine 2,5cm sve strane. Poravnanje NIJE eksplicitno \"obostrano\" u tekstu (dvosmisleno, ne bodujem justify). Postoji ODVOJENI, NEreferenciran \"Upute_za_pisanje_diplomskog_rada.pdf\" s eksplicitno \"Preporuca se\" jezikom i drugacijom desnom marginom (2cm) - namjerno NIJE koristen jer Pravilnik imenuje bas \"Opce upute\", ne taj drugi dokument. Na adresi iz polja url dokumenta vise nema (provjereno 2026-12-27) i na stranici fakulteta nije naden drugdje. Kopija u web-arhivi od 2023-06-25 nije usporedena s otiskom.",
     "original": {
       "type": "pdf",
       "hash": "d28861ec52fa0f83c4ba6e9716b07e0ff614aa37659cbb328aaa8c78378f424f",
@@ -4206,7 +4206,7 @@
     "snapshotHash": "69e5fc0d03dd55749ac00bd8575763f26f00930f4a2b8ce25f4eaaedf58e4e70",
     "validityClass": "stable",
     "lastChecked": "2026-07-28",
-    "note": "Formalni odsjecki akt (KLASA 602-04/15-19/1), izravno implementira Clanak 92. Pravilnika o diplomskom radu i diplomskom ispitu ALU (taj clanak sam po sebi prazan, samo definira strukturu rada). \"Diplomski rad se pise u formatu A-4 (sve 4 margine MORAJU biti 2,5 cm)... vrsta fonta: Times New Roman; velicina fonta: 12; razmak: 1,5... Tekst MORA biti uoblicen opcijom Justified\". Fusnote: velicina 10, jednostruki prored. Potvrdjeno josš vazecim preko pratece \"Upute za izradu seminarskog rada\" (izmjena kolovoz 2025, ista pravila). SAMO za OKIRU (konzerviranje/restauriranje), NE propagirati na ostale ALU odsjeke (slikarstvo/kiparstvo/grafika/novi mediji/nastavnicki) koji nemaju ekvivalentan izvor.",
+    "note": "Formalni odsjecki akt (KLASA 602-04/15-19/1), izravno implementira Clanak 92. Pravilnika o diplomskom radu i diplomskom ispitu ALU (taj clanak sam po sebi prazan, samo definira strukturu rada). \"Diplomski rad se pise u formatu A-4 (sve 4 margine MORAJU biti 2,5 cm)... vrsta fonta: Times New Roman; velicina fonta: 12; razmak: 1,5... Tekst MORA biti uoblicen opcijom Justified\". Fusnote: velicina 10, jednostruki prored. Potvrdjeno josš vazecim preko pratece \"Upute za izradu seminarskog rada\" (izmjena kolovoz 2025, ista pravila). SAMO za OKIRU (konzerviranje/restauriranje), NE propagirati na ostale ALU odsjeke (slikarstvo/kiparstvo/grafika/novi mediji/nastavnicki) koji nemaju ekvivalentan izvor. Na adresi iz polja url dokumenta vise nema (provjereno 2026-12-27) i na stranici fakulteta nije naden drugdje. Kopija u web-arhivi od 2025-11-19 nije usporedena s otiskom.",
     "original": {
       "type": "pdf",
       "hash": "14a33841c9b5799a374ed235e973485928a58b9c832b21f464625044c5e872ac"
@@ -5282,7 +5282,7 @@
     "snapshotHash": "6485bcf372a84a8acf5bcd272e065d4035efac66a3e258cfd83372a6ee74d56f",
     "validityClass": "stable",
     "lastChecked": "2026-08-01",
-    "note": "Senat, 24. sjednica, 22.4.2025 (KLASA: 025-03/25-02/01), na snazi od cca 6.5.2025. Izmijenjen 27.11.2025 (Odluka, na snazi 5.12.2025) ALI izmjena dira samo komentorstvo/Povjerenstvo (Cl.7/8), NE format - opseg pravilo Cl.10(3) i inkorporacija Uputa (Cl.15(1)) ostaju vazeci nepromijenjeni. Pokriva prijediplomski/diplomski/integrirani; NE spominje poslijediplomski specijalisticki (Domovinska sigurnost) - taj studij namjerno NIJE draftan (zajednicki sa Sveucilistem u Zagrebu, drugaciji status, nema potvrdjen izvor).",
+    "note": "Senat, 24. sjednica, 22.4.2025 (KLASA: 025-03/25-02/01), na snazi od cca 6.5.2025. Izmijenjen 27.11.2025 (Odluka, na snazi 5.12.2025) ALI izmjena dira samo komentorstvo/Povjerenstvo (Cl.7/8), NE format - opseg pravilo Cl.10(3) i inkorporacija Uputa (Cl.15(1)) ostaju vazeci nepromijenjeni. Pokriva prijediplomski/diplomski/integrirani; NE spominje poslijediplomski specijalisticki (Domovinska sigurnost) - taj studij namjerno NIJE draftan (zajednicki sa Sveucilistem u Zagrebu, drugaciji status, nema potvrdjen izvor). Na adresi iz polja url dokumenta vise nema (provjereno 2026-12-27) i na stranici fakulteta nije naden drugdje.",
     "original": {
       "type": "pdf",
       "hash": "04f0516d78c27cd15f2952e85bff8add691bcc3213ccec2b756f414b34a8da24"
@@ -7205,7 +7205,7 @@
     "snapshotHash": "88c4b96fd685ccc1b709fdab7a09f724f6c4dfb96ede16bd18b002225b04d535",
     "validityClass": "stable",
     "lastChecked": "2026-12-09",
-    "note": "Tekstni PDF, 7 str. Dokaz delegacije oblikovanja: \"Doktorski rad se oblikuje prema uputama propisanim u obrascu DR.08, a kod izrade doktorskoga rada prema skandinavskom modelu i prema Uputama za izradu doktorskoga rada po skandinavskom modelu\". Sama oblikovna pravila ne sadrzi; vrijednosti dolaze iz unizg-drsc08-doktorski.",
+    "note": "Tekstni PDF, 7 str. Dokaz delegacije oblikovanja: \"Doktorski rad se oblikuje prema uputama propisanim u obrascu DR.08, a kod izrade doktorskoga rada prema skandinavskom modelu i prema Uputama za izradu doktorskoga rada po skandinavskom modelu\". Sama oblikovna pravila ne sadrzi; vrijednosti dolaze iz unizg-drsc08-doktorski. Na adresi iz polja url dokumenta vise nema (provjereno 2026-12-27); fakultet je objavio drukcije izdanje, https://www.gfv.unizg.hr/upload/document/30/Hodogram%202026%20I.pdf.",
     "original": {
       "type": "pdf",
       "hash": "6005beaf1c554366c65e3c546b93920f01b92165c6472f90b64eb8c6ac1eb47f"
