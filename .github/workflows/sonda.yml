@@ -1,0 +1,21 @@
+name: sonda
+on:
+  push:
+    branches: [claude/ux-firefox-space]
+permissions:
+  contents: read
+jobs:
+  sonda:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: ./.github/actions/setup-deps
+        with:
+          node-version: 24
+      - run: npx playwright install --with-deps firefox
+      - run: npx playwright test -c sonda.config.ts | tee sonda.log | grep -a "SONDA .* PAD" || true
+      - run: |
+          grep -ao "SONDA [a-z-]* [A-Z]*" sonda.log | sort | uniq -c
+          grep -a "SONDA .* OK .*:" sonda.log
+          tail -5 sonda.log
