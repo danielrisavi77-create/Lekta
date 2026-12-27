@@ -8,8 +8,8 @@ TUMACENJU - preporuka citana kao obveza, opis predloska kao propis, raspon kao j
 Opovrgavajuci prolaz je zatim nasao da 12 od 20 tvrdnji ima krivo pripisan OPSEG. Ni modalitet ni
 opseg dosad nisu bili zapisani nigdje, pa se ta dva kvara nisu mogla ni prijaviti ni sprijeciti.
 
-SKRIPT NE ODLUCUJE. Predlaze i oznacava dvojbeno; upisuje covjek. Isti ugovor kao
-`extract_rule_candidates.py` i `approve-profile.mjs`.
+SKRIPT NE ODLUCUJE. Predlaze i oznacava dvojbeno; upisuje agent nakon citanja. Isti ugovor kao
+`extract_rule_candidates.py` i `potvrdi_masovna_pravila.py`.
 
 Jedinica rada je (izvor, citat, os), ne pravilo: ista recenica citira se za vise osi i vise profila,
 pa se 1934 bodovana pravila svode na oko 1310 jedinica. Modalitet i opseg su svojstvo OSI unutar
@@ -423,7 +423,7 @@ def main() -> None:
     print("")
     print(f"zapisano: {os.path.relpath(out_path, ROOT)}")
     print(f"radni popis: {os.path.relpath(worklist, ROOT)}")
-    print("SKRIPT NE ODLUCUJE: prijedlog se upisuje u ruleEntry tek nakon ljudske potvrde.")
+    print("SKRIPT NE ODLUCUJE: prijedlog se upisuje u ruleEntry tek nakon potvrde agenta uz citat.")
 
 
 if __name__ == "__main__":

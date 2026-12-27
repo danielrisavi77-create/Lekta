@@ -207,16 +207,16 @@
         "authority": "program-page",
         "sourceId": "kif-upute-oblikovanje-diplomski",
         "sourcePage": "Prilog 1. Upute za oblikovanje diplomskog rada, Openito - oblikovanje",
-        "quote": "poravnanje – obostrano",
+        "quote": "Poravnano obostrano",
         "status": "verified",
         "scored": true,
         "autoFixable": true,
         "fixerId": "alignment-fixer",
-        "lastVerified": "2026-08-01",
-        "verifiedBy": "owner-bulk-approval",
+        "lastVerified": "2026-12-27",
+        "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
         "reviewedBy": null,
         "verifiedHash": "12d97e98cfdf78455d0b67d48f272f8d74c108e8c4d444498fa948eb3e84e583",
-        "confirmedVia": "owner-bulk-approval"
+        "confirmedVia": "agent-owner-order"
       },
       {
         "ruleId": "kif-diplomski--reference-count",
@@ -234,11 +234,11 @@
         "quote": "minimalno 20 referenci",
         "status": "verified",
         "scored": true,
-        "lastVerified": "2026-08-01",
-        "verifiedBy": "owner-bulk-approval",
+        "lastVerified": "2026-12-27",
+        "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
         "reviewedBy": null,
         "verifiedHash": "aa87190f7f1f28ff1aabcff1e92858edbe044e9bc2298f5cf7c90bf2c0383982",
-        "confirmedVia": "owner-bulk-approval"
+        "confirmedVia": "agent-owner-order"
       },
       {
         "ruleId": "kif-diplomski--required-sections",

@@ -1851,7 +1851,7 @@
       "fixerId": "paper-size-fixer",
       "autoFixable": true,
       "sourcePage": "Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4)",
-      "lastVerified": "2026-08-01"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "effectus-seminarski--margins",
@@ -1861,7 +1861,7 @@
       "fixerId": "margins-fixer",
       "autoFixable": true,
       "sourcePage": "Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4)",
-      "lastVerified": "2026-08-01"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "effectus-seminarski--font",
@@ -1871,7 +1871,7 @@
       "fixerId": "font-fixer",
       "autoFixable": true,
       "sourcePage": "Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4)",
-      "lastVerified": "2026-08-01"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "effectus-seminarski--font-size",
@@ -1881,7 +1881,7 @@
       "fixerId": "font-fixer",
       "autoFixable": true,
       "sourcePage": "Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4)",
-      "lastVerified": "2026-08-01"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "effectus-seminarski--justify",
@@ -1891,7 +1891,7 @@
       "fixerId": "alignment-fixer",
       "autoFixable": true,
       "sourcePage": "Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4)",
-      "lastVerified": "2026-08-01"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "effectus-seminarski--line-spacing",
@@ -1901,7 +1901,7 @@
       "fixerId": "line-spacing-fixer",
       "autoFixable": true,
       "sourcePage": "Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4)",
-      "lastVerified": "2026-08-01"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "effectus-seminarski--element-caption-rules",
@@ -2069,7 +2069,7 @@
       "fixerId": "paper-size-fixer",
       "autoFixable": true,
       "sourcePage": "Opce upute za oblikovanje rada",
-      "lastVerified": "2026-08-01"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "efos-doktorski--margins",
@@ -2079,7 +2079,7 @@
       "fixerId": "margins-fixer",
       "autoFixable": true,
       "sourcePage": "Opce upute za oblikovanje rada",
-      "lastVerified": "2026-08-01"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "efos-doktorski--font",
@@ -2089,7 +2089,7 @@
       "fixerId": "font-fixer",
       "autoFixable": true,
       "sourcePage": "Opce upute za oblikovanje rada",
-      "lastVerified": "2026-08-01"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "efos-doktorski--font-size",
@@ -2099,7 +2099,7 @@
       "fixerId": "font-fixer",
       "autoFixable": true,
       "sourcePage": "Opce upute za oblikovanje rada",
-      "lastVerified": "2026-08-01"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "efos-doktorski--line-spacing",
@@ -2109,7 +2109,7 @@
       "fixerId": "line-spacing-fixer",
       "autoFixable": true,
       "sourcePage": "Opce upute za oblikovanje rada",
-      "lastVerified": "2026-08-01"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "efos-doktorski--element-caption-rules",
@@ -2267,7 +2267,7 @@
       "fixerId": "paper-size-fixer",
       "autoFixable": true,
       "sourcePage": "Opce upute za oblikovanje rada",
-      "lastVerified": "2026-08-01"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "efos-specijalisticki--margins",
@@ -2277,7 +2277,7 @@
       "fixerId": "margins-fixer",
       "autoFixable": true,
       "sourcePage": "Opce upute za oblikovanje rada",
-      "lastVerified": "2026-08-01"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "efos-specijalisticki--font",
@@ -2287,7 +2287,7 @@
       "fixerId": "font-fixer",
       "autoFixable": true,
       "sourcePage": "Opce upute za oblikovanje rada",
-      "lastVerified": "2026-08-01"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "efos-specijalisticki--font-size",
@@ -2297,7 +2297,7 @@
       "fixerId": "font-fixer",
       "autoFixable": true,
       "sourcePage": "Opce upute za oblikovanje rada",
-      "lastVerified": "2026-08-01"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "efos-specijalisticki--line-spacing",
@@ -2307,7 +2307,7 @@
       "fixerId": "line-spacing-fixer",
       "autoFixable": true,
       "sourcePage": "Opce upute za oblikovanje rada",
-      "lastVerified": "2026-08-01"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "efos-specijalisticki--element-caption-rules",
@@ -4232,7 +4232,7 @@
       "fixerId": "paper-size-fixer",
       "autoFixable": true,
       "sourcePage": "Upute za izradu diplomskog rada, t. 2.1., PDF str. 43",
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "ferit-diplomski--line-spacing",
@@ -4242,7 +4242,7 @@
       "fixerId": "line-spacing-fixer",
       "autoFixable": true,
       "sourcePage": "Upute za izradu diplomskog rada, t. 2.4., PDF str. 43",
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "ferit-diplomski--font",
@@ -4252,7 +4252,7 @@
       "fixerId": "font-fixer",
       "autoFixable": true,
       "sourcePage": "Upute za izradu diplomskog rada, t. 2.4., PDF str. 43",
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "ferit-diplomski--font-size",
@@ -4262,7 +4262,7 @@
       "fixerId": "font-fixer",
       "autoFixable": true,
       "sourcePage": "Upute za izradu diplomskog rada, t. 2.4., PDF str. 43",
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "ferit-diplomski--margins",
@@ -4272,7 +4272,7 @@
       "fixerId": "margins-fixer",
       "autoFixable": true,
       "sourcePage": "Upute za izradu diplomskog rada, t. 2.4., PDF str. 43",
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "ferit-diplomski--element-caption-rules",
@@ -4344,7 +4344,7 @@
       "fixerId": "paper-size-fixer",
       "autoFixable": true,
       "sourcePage": "Upute za izradu završnog rada, t. 2.1., PDF str. 33",
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "ferit-zavrsni--line-spacing",
@@ -4354,7 +4354,7 @@
       "fixerId": "line-spacing-fixer",
       "autoFixable": true,
       "sourcePage": "Upute za izradu završnog rada, t. 2.4., PDF str. 33",
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "ferit-zavrsni--font",
@@ -4364,7 +4364,7 @@
       "fixerId": "font-fixer",
       "autoFixable": true,
       "sourcePage": "Upute za izradu završnog rada, t. 2.4., PDF str. 33",
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "ferit-zavrsni--font-size",
@@ -4374,7 +4374,7 @@
       "fixerId": "font-fixer",
       "autoFixable": true,
       "sourcePage": "Upute za izradu završnog rada, t. 2.4., PDF str. 33",
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "ferit-zavrsni--margins",
@@ -4384,7 +4384,7 @@
       "fixerId": "margins-fixer",
       "autoFixable": true,
       "sourcePage": "Upute za izradu završnog rada, t. 2.4., PDF str. 33",
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "ferit-zavrsni--element-caption-rules",
@@ -6150,7 +6150,7 @@
       "fixerId": "font-fixer",
       "autoFixable": true,
       "sourcePage": "str. 4, odjeljak 3. Diplomski rad",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "ffri-kulturalni-diplomski--font-size",
@@ -6160,7 +6160,7 @@
       "fixerId": "font-fixer",
       "autoFixable": true,
       "sourcePage": "str. 4, odjeljak 3. Diplomski rad",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "ffri-kulturalni-diplomski--line-spacing",
@@ -6170,7 +6170,7 @@
       "fixerId": "line-spacing-fixer",
       "autoFixable": true,
       "sourcePage": "str. 4, odjeljak 3. Diplomski rad",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "ffri-kulturalni-diplomski--margins",
@@ -6180,7 +6180,7 @@
       "fixerId": "margins-fixer",
       "autoFixable": true,
       "sourcePage": "str. 4, odjeljak 3. Diplomski rad",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "ffri-kulturalni-diplomski--paper-size",
@@ -6190,7 +6190,7 @@
       "fixerId": "paper-size-fixer",
       "autoFixable": true,
       "sourcePage": "str. 4, odjeljak 3. Diplomski rad",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "ffri-kulturalni-diplomski--justify",
@@ -6200,7 +6200,7 @@
       "fixerId": "alignment-fixer",
       "autoFixable": true,
       "sourcePage": "str. 4, odjeljak 3. Diplomski rad",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "ffri-kulturalni-diplomski--required-section-rules",
@@ -8193,7 +8193,7 @@
       "fixerId": "paper-size-fixer",
       "autoFixable": true,
       "sourcePage": "uvodni odlomak",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "fizos-diplomski--margins-2024",
@@ -8203,7 +8203,7 @@
       "fixerId": "margins-fixer",
       "autoFixable": true,
       "sourcePage": "uvodni odlomak",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "fizos-diplomski--font-2024",
@@ -8213,7 +8213,7 @@
       "fixerId": "font-fixer",
       "autoFixable": true,
       "sourcePage": "uvodni odlomak",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "fizos-diplomski--font-size-2024",
@@ -8223,7 +8223,7 @@
       "fixerId": "font-fixer",
       "autoFixable": true,
       "sourcePage": "uvodni odlomak",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "fizos-diplomski--line-spacing-2024",
@@ -8233,7 +8233,7 @@
       "fixerId": "line-spacing-fixer",
       "autoFixable": true,
       "sourcePage": "uvodni odlomak",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "fizos-diplomski--element-caption-rules-figure-2024",
@@ -8271,7 +8271,7 @@
       "fixerId": "paper-size-fixer",
       "autoFixable": true,
       "sourcePage": "uvodni odlomak",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "fizos-zavrsni--margins",
@@ -8281,7 +8281,7 @@
       "fixerId": "margins-fixer",
       "autoFixable": true,
       "sourcePage": "uvodni odlomak",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "fizos-zavrsni--font",
@@ -8291,7 +8291,7 @@
       "fixerId": "font-fixer",
       "autoFixable": true,
       "sourcePage": "uvodni odlomak",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "fizos-zavrsni--font-size",
@@ -8301,7 +8301,7 @@
       "fixerId": "font-fixer",
       "autoFixable": true,
       "sourcePage": "uvodni odlomak",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "fizos-zavrsni--line-spacing",
@@ -8311,7 +8311,7 @@
       "fixerId": "line-spacing-fixer",
       "autoFixable": true,
       "sourcePage": "uvodni odlomak",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "fizos-zavrsni--element-caption-rules-figure",
@@ -8759,7 +8759,7 @@
       "fixerId": "font-fixer",
       "autoFixable": true,
       "sourcePage": "Predložak, 4.1. Upute za oblikovanje izgleda rada",
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "foi-diplomski--font-size",
@@ -8769,7 +8769,7 @@
       "fixerId": "font-fixer",
       "autoFixable": true,
       "sourcePage": "Predložak, 4.1. Upute za oblikovanje izgleda rada",
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "foi-diplomski--paper-size",
@@ -8779,7 +8779,7 @@
       "fixerId": "paper-size-fixer",
       "autoFixable": true,
       "sourcePage": "Predložak, 4.1. Upute za oblikovanje izgleda rada",
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "foi-diplomski--margins",
@@ -8804,7 +8804,7 @@
       "fixerId": "line-spacing-fixer",
       "autoFixable": true,
       "sourcePage": "Predložak, 4.1. Upute za oblikovanje izgleda rada",
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "foi-diplomski--justify",
@@ -8852,7 +8852,7 @@
       "fixerId": "font-fixer",
       "autoFixable": true,
       "sourcePage": "Predložak, 4.1. Upute za oblikovanje izgleda rada",
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "foi-zavrsni--font-size",
@@ -8862,7 +8862,7 @@
       "fixerId": "font-fixer",
       "autoFixable": true,
       "sourcePage": "Predložak, 4.1. Upute za oblikovanje izgleda rada",
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "foi-zavrsni--paper-size",
@@ -8872,7 +8872,7 @@
       "fixerId": "paper-size-fixer",
       "autoFixable": true,
       "sourcePage": "Predložak, 4.1. Upute za oblikovanje izgleda rada",
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "foi-zavrsni--margins",
@@ -8897,7 +8897,7 @@
       "fixerId": "line-spacing-fixer",
       "autoFixable": true,
       "sourcePage": "Predložak, 4.1. Upute za oblikovanje izgleda rada",
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "foi-zavrsni--justify",
@@ -9175,7 +9175,7 @@
       "fixerId": "paper-size-fixer",
       "autoFixable": true,
       "sourcePage": "PDF str. 9",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "foozos-zavrsni--element-caption-rules-table",
@@ -13076,7 +13076,7 @@
       "fixerId": "alignment-fixer",
       "autoFixable": true,
       "sourcePage": "pogl. 3, tablica",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     }
   ],
   "kbfst-doktorski": [
@@ -13120,7 +13120,7 @@
       "fixerId": "font-fixer",
       "autoFixable": true,
       "sourcePage": "pogl. 3, tablica",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "kbfst-zavrsni--font-size",
@@ -13130,7 +13130,7 @@
       "fixerId": "font-fixer",
       "autoFixable": true,
       "sourcePage": "pogl. 3, tablica",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "kbfst-zavrsni--line-spacing",
@@ -13140,7 +13140,7 @@
       "fixerId": "line-spacing-fixer",
       "autoFixable": true,
       "sourcePage": "pogl. 3, tablica",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "kbfst-zavrsni--justify",
@@ -13150,7 +13150,7 @@
       "fixerId": "alignment-fixer",
       "autoFixable": true,
       "sourcePage": "pogl. 3, tablica",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     }
   ],
   "kemos-diplomski": [
@@ -13334,7 +13334,7 @@
       "fixerId": "alignment-fixer",
       "autoFixable": true,
       "sourcePage": "Prilog 1. Upute za oblikovanje diplomskog rada, Openito - oblikovanje",
-      "lastVerified": "2026-08-01"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "kif-diplomski--element-caption-rules",
@@ -13428,7 +13428,7 @@
       "fixerId": "font-fixer",
       "autoFixable": true,
       "sourcePage": "str. 8, opce - oblikovanje",
-      "lastVerified": "2026-08-01"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "kif-specijalisticki--font-size",
@@ -13438,7 +13438,7 @@
       "fixerId": "font-fixer",
       "autoFixable": true,
       "sourcePage": "str. 8, opce - oblikovanje",
-      "lastVerified": "2026-08-01"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "kif-specijalisticki--line-spacing",
@@ -13448,7 +13448,7 @@
       "fixerId": "line-spacing-fixer",
       "autoFixable": true,
       "sourcePage": "str. 8, opce - oblikovanje",
-      "lastVerified": "2026-08-01"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "kif-specijalisticki--margins",
@@ -13458,7 +13458,7 @@
       "fixerId": "margins-fixer",
       "autoFixable": true,
       "sourcePage": "str. 8, opce - oblikovanje",
-      "lastVerified": "2026-08-01"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "kif-specijalisticki--justify",
@@ -13468,7 +13468,7 @@
       "fixerId": "alignment-fixer",
       "autoFixable": true,
       "sourcePage": "str. 8, opce - oblikovanje",
-      "lastVerified": "2026-08-01"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "kif-specijalisticki--element-caption-rules",
@@ -13625,7 +13625,7 @@
       "fixerId": "font-fixer",
       "autoFixable": true,
       "sourcePage": "Izgled završnog/diplomskog rada",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "kifst-diplomski--font-size-2026",
@@ -13635,7 +13635,7 @@
       "fixerId": "font-fixer",
       "autoFixable": true,
       "sourcePage": "Izgled završnog/diplomskog rada",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "kifst-diplomski--line-spacing-2026",
@@ -13645,7 +13645,7 @@
       "fixerId": "line-spacing-fixer",
       "autoFixable": true,
       "sourcePage": "Izgled završnog/diplomskog rada",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "kifst-diplomski--justify-2026",
@@ -13655,7 +13655,7 @@
       "fixerId": "alignment-fixer",
       "autoFixable": true,
       "sourcePage": "Izgled završnog/diplomskog rada",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "kifst-diplomski--margins-2026",
@@ -13665,7 +13665,7 @@
       "fixerId": "margins-fixer",
       "autoFixable": true,
       "sourcePage": "Izgled završnog/diplomskog rada",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "kifst-diplomski--element-caption-rules-2026",
@@ -13747,7 +13747,7 @@
       "fixerId": "font-fixer",
       "autoFixable": true,
       "sourcePage": "Izgled završnog/diplomskog rada",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "kifst-zavrsni--font-size",
@@ -13757,7 +13757,7 @@
       "fixerId": "font-fixer",
       "autoFixable": true,
       "sourcePage": "Izgled završnog/diplomskog rada",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "kifst-zavrsni--line-spacing",
@@ -13767,7 +13767,7 @@
       "fixerId": "line-spacing-fixer",
       "autoFixable": true,
       "sourcePage": "Izgled završnog/diplomskog rada",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "kifst-zavrsni--justify",
@@ -13777,7 +13777,7 @@
       "fixerId": "alignment-fixer",
       "autoFixable": true,
       "sourcePage": "Izgled završnog/diplomskog rada",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "kifst-zavrsni--margins",
@@ -13787,7 +13787,7 @@
       "fixerId": "margins-fixer",
       "autoFixable": true,
       "sourcePage": "Izgled završnog/diplomskog rada",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "kifst-zavrsni--element-caption-rules",
@@ -14855,7 +14855,7 @@
       "fixerId": "paper-size-fixer",
       "autoFixable": true,
       "sourcePage": "uvodni odlomak",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "medri-mld-zavrsni--margins",
@@ -14865,7 +14865,7 @@
       "fixerId": "margins-fixer",
       "autoFixable": true,
       "sourcePage": "uvodni odlomak",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "medri-mld-zavrsni--line-spacing",
@@ -14875,7 +14875,7 @@
       "fixerId": "line-spacing-fixer",
       "autoFixable": true,
       "sourcePage": "uvodni odlomak",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "medri-mld-zavrsni--font",
@@ -14885,7 +14885,7 @@
       "fixerId": "font-fixer",
       "autoFixable": true,
       "sourcePage": "uvodni odlomak",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "medri-mld-zavrsni--font-size",
@@ -14895,7 +14895,7 @@
       "fixerId": "font-fixer",
       "autoFixable": true,
       "sourcePage": "uvodni odlomak",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "medri-mld-zavrsni--element-caption-rules",
@@ -16357,7 +16357,7 @@
       "fixerId": "font-fixer",
       "autoFixable": true,
       "sourcePage": "odjeljak 2.1. Jezik",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "pbf-diplomski--font-size-2026",
@@ -16367,7 +16367,7 @@
       "fixerId": "font-fixer",
       "autoFixable": true,
       "sourcePage": "odjeljak 2.1. Jezik",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "pbf-diplomski--line-spacing-2026",
@@ -16377,7 +16377,7 @@
       "fixerId": "line-spacing-fixer",
       "autoFixable": true,
       "sourcePage": "odjeljak 2.1. Jezik",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "pbf-diplomski--paper-size-2026",
@@ -16387,7 +16387,7 @@
       "fixerId": "paper-size-fixer",
       "autoFixable": true,
       "sourcePage": "odjeljak 2.1. Jezik",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "pbf-diplomski--element-caption-rules-2026",
@@ -16455,7 +16455,7 @@
       "fixerId": "font-fixer",
       "autoFixable": true,
       "sourcePage": "odjeljak 2.1. Numeracija stranica i označavanje poglavlja",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "pbf-zavrsni--font-size",
@@ -16465,7 +16465,7 @@
       "fixerId": "font-fixer",
       "autoFixable": true,
       "sourcePage": "odjeljak 2.1. Numeracija stranica i označavanje poglavlja",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "pbf-zavrsni--line-spacing",
@@ -16475,7 +16475,7 @@
       "fixerId": "line-spacing-fixer",
       "autoFixable": true,
       "sourcePage": "odjeljak 2.1. Numeracija stranica i označavanje poglavlja",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "pbf-zavrsni--paper-size",
@@ -16485,7 +16485,7 @@
       "fixerId": "paper-size-fixer",
       "autoFixable": true,
       "sourcePage": "odjeljak 2.1. Numeracija stranica i označavanje poglavlja",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "pbf-zavrsni--element-caption-rules",
@@ -18437,7 +18437,7 @@
       "fixerId": "paper-size-fixer",
       "autoFixable": true,
       "sourcePage": "poglavlje 2.1 Normativ stranice (str. 7)",
-      "lastVerified": "2026-08-01"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "pravri-specijalisticki--margins",
@@ -18447,7 +18447,7 @@
       "fixerId": "margins-fixer",
       "autoFixable": true,
       "sourcePage": "poglavlje 2.1 Normativ stranice (str. 7)",
-      "lastVerified": "2026-08-01"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "pravri-specijalisticki--line-spacing",
@@ -18457,7 +18457,7 @@
       "fixerId": "line-spacing-fixer",
       "autoFixable": true,
       "sourcePage": "poglavlje 2.1 Normativ stranice (str. 7)",
-      "lastVerified": "2026-08-01"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "pravri-specijalisticki--font",
@@ -18467,7 +18467,7 @@
       "fixerId": "font-fixer",
       "autoFixable": true,
       "sourcePage": "poglavlje 2.1 Normativ stranice (str. 7)",
-      "lastVerified": "2026-08-01"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "pravri-specijalisticki--font-size",
@@ -18477,7 +18477,7 @@
       "fixerId": "font-fixer",
       "autoFixable": true,
       "sourcePage": "poglavlje 2.1 Normativ stranice (str. 7)",
-      "lastVerified": "2026-08-01"
+      "lastVerified": "2026-12-27"
     }
   ],
   "pravri-zavrsni": [
@@ -18541,7 +18541,7 @@
       "fixerId": "paper-size-fixer",
       "autoFixable": true,
       "sourcePage": "pogl. B, Izgled rada",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "ptfos-diplomski--margins-2024",
@@ -18551,7 +18551,7 @@
       "fixerId": "margins-fixer",
       "autoFixable": true,
       "sourcePage": "pogl. B, Izgled rada",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "ptfos-diplomski--font-2024",
@@ -18561,7 +18561,7 @@
       "fixerId": "font-fixer",
       "autoFixable": true,
       "sourcePage": "pogl. B, Izgled teksta",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "ptfos-diplomski--font-size-2024",
@@ -18571,7 +18571,7 @@
       "fixerId": "font-fixer",
       "autoFixable": true,
       "sourcePage": "pogl. B, Izgled teksta",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "ptfos-diplomski--line-spacing-2024",
@@ -18581,7 +18581,7 @@
       "fixerId": "line-spacing-fixer",
       "autoFixable": true,
       "sourcePage": "pogl. B, Izgled teksta",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "ptfos-diplomski--justify-2024",
@@ -18591,7 +18591,7 @@
       "fixerId": "alignment-fixer",
       "autoFixable": true,
       "sourcePage": "pogl. B, Izgled teksta",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "ptfos-diplomski--element-caption-rules-2024",
@@ -18617,7 +18617,7 @@
       "fixerId": "paper-size-fixer",
       "autoFixable": true,
       "sourcePage": "pogl. B, Izgled rada",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "ptfos-zavrsni--margins",
@@ -18627,7 +18627,7 @@
       "fixerId": "margins-fixer",
       "autoFixable": true,
       "sourcePage": "pogl. B, Izgled rada",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "ptfos-zavrsni--font",
@@ -18637,7 +18637,7 @@
       "fixerId": "font-fixer",
       "autoFixable": true,
       "sourcePage": "pogl. B, Izgled teksta",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "ptfos-zavrsni--font-size",
@@ -18647,7 +18647,7 @@
       "fixerId": "font-fixer",
       "autoFixable": true,
       "sourcePage": "pogl. B, Izgled teksta",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "ptfos-zavrsni--line-spacing",
@@ -18657,7 +18657,7 @@
       "fixerId": "line-spacing-fixer",
       "autoFixable": true,
       "sourcePage": "pogl. B, Izgled teksta",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "ptfos-zavrsni--justify",
@@ -18667,7 +18667,7 @@
       "fixerId": "alignment-fixer",
       "autoFixable": true,
       "sourcePage": "pogl. B, Izgled teksta",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-27"
     },
     {
       "ruleId": "ptfos-zavrsni--element-caption-rules",

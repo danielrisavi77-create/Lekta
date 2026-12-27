@@ -1,8 +1,8 @@
 # Verifikacijski dosje: unisb-sfsb-diplomski
 
-Covjek potvrdjuje, AI ne proglasava verified. Otvori PDF snapshot na lokatoru (sourcePage), provjeri VRIJEDNOST protiv DOSLOVNOG citata, pa postavi verifiedBy=svoje ime (i po zelji reviewedBy).
+Potvrdjuje agent (odluka vlasnika 27. 12. 2026.). Citat mora DOSLOVNO stajati u snapshotu, a VRIJEDNOST slijediti iz njega; verifiedBy istinito kaze tko je provjerio.
 
-Scored ukupno: 2. Vec ljudski potvrdjeno: 2. Za audit (bulk): 0. Needs-recheck: 1.
+Scored ukupno: 2. Potvrdio covjek: 2. Za audit (bulk): 0. Needs-recheck: 1.
 
 ## Needs-recheck (1)
 

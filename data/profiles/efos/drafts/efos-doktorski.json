@@ -20,10 +20,10 @@
       "autoFixable": true,
       "fixerId": "paper-size-fixer",
       "verifiedHash": "1f107aa41b7ada99964f2163c486a0e455d15c3059ce4fbeb6b8392a5b2f4493",
-      "lastVerified": "2026-08-01",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
-      "confirmedVia": "owner-bulk-approval"
+      "confirmedVia": "agent-owner-order"
     },
     {
       "ruleId": "efos-doktorski--margins",
@@ -49,10 +49,10 @@
       "autoFixable": true,
       "fixerId": "margins-fixer",
       "verifiedHash": "1f107aa41b7ada99964f2163c486a0e455d15c3059ce4fbeb6b8392a5b2f4493",
-      "lastVerified": "2026-08-01",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
-      "confirmedVia": "owner-bulk-approval"
+      "confirmedVia": "agent-owner-order"
     },
     {
       "ruleId": "efos-doktorski--font",
@@ -75,10 +75,10 @@
       "autoFixable": true,
       "fixerId": "font-fixer",
       "verifiedHash": "1f107aa41b7ada99964f2163c486a0e455d15c3059ce4fbeb6b8392a5b2f4493",
-      "lastVerified": "2026-08-01",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
-      "confirmedVia": "owner-bulk-approval"
+      "confirmedVia": "agent-owner-order"
     },
     {
       "ruleId": "efos-doktorski--font-size",
@@ -99,10 +99,10 @@
       "autoFixable": true,
       "fixerId": "font-fixer",
       "verifiedHash": "1f107aa41b7ada99964f2163c486a0e455d15c3059ce4fbeb6b8392a5b2f4493",
-      "lastVerified": "2026-08-01",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
-      "confirmedVia": "owner-bulk-approval"
+      "confirmedVia": "agent-owner-order"
     },
     {
       "ruleId": "efos-doktorski--line-spacing",
@@ -123,10 +123,10 @@
       "autoFixable": true,
       "fixerId": "line-spacing-fixer",
       "verifiedHash": "1f107aa41b7ada99964f2163c486a0e455d15c3059ce4fbeb6b8392a5b2f4493",
-      "lastVerified": "2026-08-01",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
-      "confirmedVia": "owner-bulk-approval"
+      "confirmedVia": "agent-owner-order"
     },
     {
       "ruleId": "efos-doktorski--page-count",

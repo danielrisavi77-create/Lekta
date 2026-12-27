@@ -22,11 +22,11 @@
       "scored": true,
       "autoFixable": true,
       "fixerId": "paper-size-fixer",
-      "lastVerified": "2026-12-25",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
       "verifiedHash": "e3b71218b4508c630df6066191f46d3dcd039351bc49391e7dad74603368cbbf",
-      "confirmedVia": "ai-1pass-batch",
+      "confirmedVia": "agent-owner-order",
       "note": "Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"); vlasnik izvor nije pojedinačno čitao."
     },
     {
@@ -52,11 +52,11 @@
       "scored": true,
       "autoFixable": true,
       "fixerId": "margins-fixer",
-      "lastVerified": "2026-12-25",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
       "verifiedHash": "e3b71218b4508c630df6066191f46d3dcd039351bc49391e7dad74603368cbbf",
-      "confirmedVia": "ai-1pass-batch",
+      "confirmedVia": "agent-owner-order",
       "note": "Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"); vlasnik izvor nije pojedinačno čitao."
     },
     {
@@ -77,11 +77,11 @@
       "scored": true,
       "autoFixable": true,
       "fixerId": "line-spacing-fixer",
-      "lastVerified": "2026-12-25",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
       "verifiedHash": "e3b71218b4508c630df6066191f46d3dcd039351bc49391e7dad74603368cbbf",
-      "confirmedVia": "ai-1pass-batch",
+      "confirmedVia": "agent-owner-order",
       "note": "Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"); vlasnik izvor nije pojedinačno čitao."
     },
     {
@@ -104,11 +104,11 @@
       "scored": true,
       "autoFixable": true,
       "fixerId": "font-fixer",
-      "lastVerified": "2026-12-25",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
       "verifiedHash": "e3b71218b4508c630df6066191f46d3dcd039351bc49391e7dad74603368cbbf",
-      "confirmedVia": "ai-1pass-batch",
+      "confirmedVia": "agent-owner-order",
       "note": "Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"); vlasnik izvor nije pojedinačno čitao."
     },
     {
@@ -131,11 +131,11 @@
       "scored": true,
       "autoFixable": true,
       "fixerId": "font-fixer",
-      "lastVerified": "2026-12-25",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
       "verifiedHash": "e3b71218b4508c630df6066191f46d3dcd039351bc49391e7dad74603368cbbf",
-      "confirmedVia": "ai-1pass-batch",
+      "confirmedVia": "agent-owner-order",
       "note": "Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"); vlasnik izvor nije pojedinačno čitao."
     },
     {
@@ -154,11 +154,11 @@
       "quote": "Sve stranice moraju biti numerirane, tj. označene brojevima (donji desno kut).",
       "status": "verified",
       "scored": true,
-      "lastVerified": "2026-12-25",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
       "verifiedHash": "e3b71218b4508c630df6066191f46d3dcd039351bc49391e7dad74603368cbbf",
-      "confirmedVia": "ai-1pass-batch",
+      "confirmedVia": "agent-owner-order",
       "note": "Pogl. 4. isti broj stavlja u sredinu dna stranice; položaj se ne boduje. Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"); vlasnik izvor nije pojedinačno čitao."
     },
     {
@@ -177,11 +177,11 @@
       "quote": "Prva stranica Uvoda i pregleda područja istraživanja prva je stranica numerirana arapskim brojevima, koji slijede do kraja rada",
       "status": "verified",
       "scored": true,
-      "lastVerified": "2026-12-25",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
       "verifiedHash": "e3b71218b4508c630df6066191f46d3dcd039351bc49391e7dad74603368cbbf",
-      "confirmedVia": "ai-1pass-batch",
+      "confirmedVia": "agent-owner-order",
       "note": "Početne stranice nose rimske brojeve. Opseg se ipak broji od sažetka (uvodni odlomak). Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"); vlasnik izvor nije pojedinačno čitao."
     },
     {
@@ -203,11 +203,11 @@
       "quote": "Završni rad ne može sadržavati manje od 35 niti više od 60 stranica.",
       "status": "verified",
       "scored": true,
-      "lastVerified": "2026-12-25",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
       "verifiedHash": "e3b71218b4508c630df6066191f46d3dcd039351bc49391e7dad74603368cbbf",
-      "confirmedVia": "ai-1pass-batch",
+      "confirmedVia": "agent-owner-order",
       "note": "Broje se sve stranice počevši od sažetka. Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"); vlasnik izvor nije pojedinačno čitao."
     },
     {
@@ -226,11 +226,11 @@
       "quote": "Sadržaj završnog rada navodi poglavlja i brojeve stranica na kojima poglavlja započinju.",
       "status": "verified",
       "scored": true,
-      "lastVerified": "2026-12-25",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
       "verifiedHash": "e3b71218b4508c630df6066191f46d3dcd039351bc49391e7dad74603368cbbf",
-      "confirmedVia": "ai-1pass-batch",
+      "confirmedVia": "agent-owner-order",
       "note": "Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"); vlasnik izvor nije pojedinačno čitao."
     },
     {
@@ -258,11 +258,11 @@
       "quote": "Svaki od navedenih dijelova rada treba započeti na novoj stranici.",
       "status": "verified",
       "scored": true,
-      "lastVerified": "2026-12-25",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
       "verifiedHash": "e3b71218b4508c630df6066191f46d3dcd039351bc49391e7dad74603368cbbf",
-      "confirmedVia": "ai-1pass-batch",
+      "confirmedVia": "agent-owner-order",
       "note": "Popis u pogl. 5: Uvod i pregled područja, Cilj rada, Ispitanici i postupci (Materijali i postupci), Rezultati, Rasprava, Zaključak ili Zaključci, Literatura, Životopis; prije njih Sažetak i Summary. Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"); vlasnik izvor nije pojedinačno čitao."
     },
     {
@@ -283,11 +283,11 @@
       "quote": "Summary se nalazi iza hrvatskog sažetka, a prijevod je sažetka na engleski jezik.",
       "status": "verified",
       "scored": true,
-      "lastVerified": "2026-12-25",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
       "verifiedHash": "e3b71218b4508c630df6066191f46d3dcd039351bc49391e7dad74603368cbbf",
-      "confirmedVia": "ai-1pass-batch",
+      "confirmedVia": "agent-owner-order",
       "note": "Duljina je opisana kao uobičajena, od 200 do 250 riječi, pa se ne boduje. Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"); vlasnik izvor nije pojedinačno čitao."
     },
     {
@@ -308,11 +308,11 @@
       "quote": "Ispod sažetka navode se ključne riječi (ne više od 6).",
       "status": "verified",
       "scored": true,
-      "lastVerified": "2026-12-25",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
       "verifiedHash": "e3b71218b4508c630df6066191f46d3dcd039351bc49391e7dad74603368cbbf",
-      "confirmedVia": "ai-1pass-batch",
+      "confirmedVia": "agent-owner-order",
       "note": "Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"); vlasnik izvor nije pojedinačno čitao."
     },
     {
@@ -336,11 +336,11 @@
       "quote": "Naslovi slika nalaze se uvijek ispod tijela slika, a naslovi tablica nalaze se uvijek iznad tijela tablica.",
       "status": "verified",
       "scored": true,
-      "lastVerified": "2026-12-25",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
       "verifiedHash": "e3b71218b4508c630df6066191f46d3dcd039351bc49391e7dad74603368cbbf",
-      "confirmedVia": "ai-1pass-batch",
+      "confirmedVia": "agent-owner-order",
       "note": "Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"); vlasnik izvor nije pojedinačno čitao."
     },
     {
@@ -382,11 +382,11 @@
       "quote": "U području biomedicine i zdravstva najčešći je Vancouverski stil koji se koristi i na našem fakultetu.",
       "status": "verified",
       "scored": false,
-      "lastVerified": "2026-12-25",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
       "verifiedHash": "e3b71218b4508c630df6066191f46d3dcd039351bc49391e7dad74603368cbbf",
-      "confirmedVia": "ai-1pass-batch",
+      "confirmedVia": "agent-owner-order",
       "note": "Savjet bez bodova: izvor stil opisuje kao najčešći, ne kao obvezan; isto je uređeno na profilu medri-medicina-diplomski. Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"); vlasnik izvor nije pojedinačno čitao."
     }
   ]

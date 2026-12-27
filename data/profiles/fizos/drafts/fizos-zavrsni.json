@@ -19,11 +19,11 @@
       "scored": true,
       "autoFixable": true,
       "fixerId": "paper-size-fixer",
-      "lastVerified": "2026-12-25",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
       "verifiedHash": "b60f7265a7e959ab049cff4e37b40f02a19b29a32e3469c68d26b65633ba5288",
-      "confirmedVia": "ai-1pass-batch",
+      "confirmedVia": "agent-owner-order",
       "note": "Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"); vlasnik izvor nije pojedinačno čitao."
     },
     {
@@ -49,11 +49,11 @@
       "scored": true,
       "autoFixable": true,
       "fixerId": "margins-fixer",
-      "lastVerified": "2026-12-25",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
       "verifiedHash": "b60f7265a7e959ab049cff4e37b40f02a19b29a32e3469c68d26b65633ba5288",
-      "confirmedVia": "ai-1pass-batch",
+      "confirmedVia": "agent-owner-order",
       "note": "Izraz „poravnanje teksta s marginama” čita se kao širina margina; obostrano poravnanje se zato ne boduje. Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"); vlasnik izvor nije pojedinačno čitao."
     },
     {
@@ -76,11 +76,11 @@
       "scored": true,
       "autoFixable": true,
       "fixerId": "font-fixer",
-      "lastVerified": "2026-12-25",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
       "verifiedHash": "b60f7265a7e959ab049cff4e37b40f02a19b29a32e3469c68d26b65633ba5288",
-      "confirmedVia": "ai-1pass-batch",
+      "confirmedVia": "agent-owner-order",
       "note": "Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"); vlasnik izvor nije pojedinačno čitao."
     },
     {
@@ -103,11 +103,11 @@
       "scored": true,
       "autoFixable": true,
       "fixerId": "font-fixer",
-      "lastVerified": "2026-12-25",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
       "verifiedHash": "b60f7265a7e959ab049cff4e37b40f02a19b29a32e3469c68d26b65633ba5288",
-      "confirmedVia": "ai-1pass-batch",
+      "confirmedVia": "agent-owner-order",
       "note": "Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"); vlasnik izvor nije pojedinačno čitao."
     },
     {
@@ -128,11 +128,11 @@
       "scored": true,
       "autoFixable": true,
       "fixerId": "line-spacing-fixer",
-      "lastVerified": "2026-12-25",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
       "verifiedHash": "b60f7265a7e959ab049cff4e37b40f02a19b29a32e3469c68d26b65633ba5288",
-      "confirmedVia": "ai-1pass-batch",
+      "confirmedVia": "agent-owner-order",
       "note": "Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"); vlasnik izvor nije pojedinačno čitao."
     },
     {
@@ -161,11 +161,11 @@
       "quote": "Nazive poglavlja pisati velikim podebljanim (bold) slovima, a nazive potpoglavlja malim slovima.",
       "status": "verified",
       "scored": true,
-      "lastVerified": "2026-12-25",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
       "verifiedHash": "b60f7265a7e959ab049cff4e37b40f02a19b29a32e3469c68d26b65633ba5288",
-      "confirmedVia": "ai-1pass-batch",
+      "confirmedVia": "agent-owner-order",
       "note": "Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"); vlasnik izvor nije pojedinačno čitao."
     },
     {
@@ -184,11 +184,11 @@
       "quote": "a stranice trebaju biti numerirane u donjem desnom kutu.",
       "status": "verified",
       "scored": true,
-      "lastVerified": "2026-12-25",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
       "verifiedHash": "b60f7265a7e959ab049cff4e37b40f02a19b29a32e3469c68d26b65633ba5288",
-      "confirmedVia": "ai-1pass-batch",
+      "confirmedVia": "agent-owner-order",
       "note": "Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"); vlasnik izvor nije pojedinačno čitao."
     },
     {
@@ -207,11 +207,11 @@
       "quote": "Stranice od UVODA se numeriraju arapskim brojkama u donjem desnom kutu",
       "status": "verified",
       "scored": true,
-      "lastVerified": "2026-12-25",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
       "verifiedHash": "b60f7265a7e959ab049cff4e37b40f02a19b29a32e3469c68d26b65633ba5288",
-      "confirmedVia": "ai-1pass-batch",
+      "confirmedVia": "agent-owner-order",
       "note": "Prvih pet stranica nosi rimske brojeve ili nema broja. Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"); vlasnik izvor nije pojedinačno čitao."
     },
     {
@@ -230,11 +230,11 @@
       "quote": "SADRŽAJ je kazalo pojedinih naslova (poglavlja) s navođenjem stranica.",
       "status": "verified",
       "scored": true,
-      "lastVerified": "2026-12-25",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
       "verifiedHash": "b60f7265a7e959ab049cff4e37b40f02a19b29a32e3469c68d26b65633ba5288",
-      "confirmedVia": "ai-1pass-batch",
+      "confirmedVia": "agent-owner-order",
       "note": "Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"); vlasnik izvor nije pojedinačno čitao."
     },
     {
@@ -255,11 +255,11 @@
       "quote": "SAŽETAK NA ENGLESKOM JEZIKU",
       "status": "verified",
       "scored": true,
-      "lastVerified": "2026-12-25",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
       "verifiedHash": "b60f7265a7e959ab049cff4e37b40f02a19b29a32e3469c68d26b65633ba5288",
-      "confirmedVia": "ai-1pass-batch",
+      "confirmedVia": "agent-owner-order",
       "note": "Točka 5. je SAŽETAK NA HRVATSKOM JEZIKU. Broj riječi nije propisan. Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"); vlasnik izvor nije pojedinačno čitao."
     },
     {
@@ -283,11 +283,11 @@
       "quote": "Poglavlje LITERATURA sadrži popis svih izvornika",
       "status": "verified",
       "scored": true,
-      "lastVerified": "2026-12-25",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
       "verifiedHash": "b60f7265a7e959ab049cff4e37b40f02a19b29a32e3469c68d26b65633ba5288",
-      "confirmedVia": "ai-1pass-batch",
+      "confirmedVia": "agent-owner-order",
       "note": "Upute zasebno nabrajaju i 9. UVOD, 11. RAZRADA TEME, 13. ZAKLJUČAK i 17. ŽIVOTOPIS. Naslov razrade ovisi o temi pa se ne traži. Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"); vlasnik izvor nije pojedinačno čitao."
     },
     {
@@ -310,11 +310,11 @@
       "quote": "Broj slike i opis slike idu ispod slike",
       "status": "verified",
       "scored": true,
-      "lastVerified": "2026-12-25",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
       "verifiedHash": "b60f7265a7e959ab049cff4e37b40f02a19b29a32e3469c68d26b65633ba5288",
-      "confirmedVia": "ai-1pass-batch",
+      "confirmedVia": "agent-owner-order",
       "note": "Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"); vlasnik izvor nije pojedinačno čitao."
     },
     {
@@ -337,11 +337,11 @@
       "quote": "Broj tablice i opis tablice uvijek idu iznad tablice.",
       "status": "verified",
       "scored": true,
-      "lastVerified": "2026-12-25",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
       "verifiedHash": "b60f7265a7e959ab049cff4e37b40f02a19b29a32e3469c68d26b65633ba5288",
-      "confirmedVia": "ai-1pass-batch",
+      "confirmedVia": "agent-owner-order",
       "note": "Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"); vlasnik izvor nije pojedinačno čitao."
     },
     {

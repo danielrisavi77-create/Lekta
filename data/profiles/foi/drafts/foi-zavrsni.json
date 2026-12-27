@@ -29,10 +29,11 @@
         }
       ],
       "verifiedHash": "a016a04193a3d14b5d32490ab509abf675ffef4601799f352fead7bfa547531c",
-      "lastVerified": "2026-12-24",
-      "verifiedBy": "owner-bulk-approval",
-      "confirmedVia": "ai-1pass-batch",
-      "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Prijašnja vrijednost Times New Roman bila je pročitana iz stila Normal u word/styles.xml, koji se u tijelu predloška ne koristi: uputa u tekstu i svih 17 odlomaka tijela traže Arial 11 (isto je i u izdanju iz 2017.)."
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
+      "confirmedVia": "agent-owner-order",
+      "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Prijašnja vrijednost Times New Roman bila je pročitana iz stila Normal u word/styles.xml, koji se u tijelu predloška ne koristi: uputa u tekstu i svih 17 odlomaka tijela traže Arial 11 (isto je i u izdanju iz 2017.).",
+      "reviewedBy": null
     },
     {
       "ruleId": "foi-zavrsni--font-size",
@@ -62,10 +63,11 @@
         }
       ],
       "verifiedHash": "a016a04193a3d14b5d32490ab509abf675ffef4601799f352fead7bfa547531c",
-      "lastVerified": "2026-12-24",
-      "verifiedBy": "owner-bulk-approval",
-      "confirmedVia": "ai-1pass-batch",
-      "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Prijašnja vrijednost 12 pt bila je pročitana iz stila Normal u word/styles.xml, koji se u tijelu predloška ne koristi: uputa u tekstu i svih 17 odlomaka tijela traže Arial 11 (isto je i u izdanju iz 2017.)."
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
+      "confirmedVia": "agent-owner-order",
+      "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Prijašnja vrijednost 12 pt bila je pročitana iz stila Normal u word/styles.xml, koji se u tijelu predloška ne koristi: uputa u tekstu i svih 17 odlomaka tijela traže Arial 11 (isto je i u izdanju iz 2017.).",
+      "reviewedBy": null
     },
     {
       "ruleId": "foi-zavrsni--paper-size",
@@ -93,10 +95,11 @@
         }
       ],
       "verifiedHash": "a016a04193a3d14b5d32490ab509abf675ffef4601799f352fead7bfa547531c",
-      "lastVerified": "2026-12-24",
-      "verifiedBy": "owner-bulk-approval",
-      "confirmedVia": "ai-1pass-batch",
-      "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument."
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
+      "confirmedVia": "agent-owner-order",
+      "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument.",
+      "reviewedBy": null
     },
     {
       "ruleId": "foi-zavrsni--page-numbers",
@@ -122,10 +125,11 @@
         }
       ],
       "verifiedHash": "a016a04193a3d14b5d32490ab509abf675ffef4601799f352fead7bfa547531c",
-      "lastVerified": "2026-12-24",
-      "verifiedBy": "owner-bulk-approval",
-      "confirmedVia": "ai-1pass-batch",
-      "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument."
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
+      "confirmedVia": "agent-owner-order",
+      "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument.",
+      "reviewedBy": null
     },
     {
       "ruleId": "foi-zavrsni--required-sections",
@@ -258,14 +262,15 @@
       "quote": "Opsega od 100 do 300 riječi.",
       "status": "verified",
       "scored": true,
-      "verifiedBy": "owner-bulk-approval",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Izvor navodi i donju granicu (100 riječi), koju shema ne nosi. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik). Vlasnikova ranija potvrda odnosi se na izdanje iz 2017. Citat ponovno potvrđen u izdanju predloška iz studenoga 2026. (2026-12-24), vrijednost ista.",
       "modality": "directive",
       "modalitySource": "human",
       "scope": "whole",
       "verifiedHash": "a016a04193a3d14b5d32490ab509abf675ffef4601799f352fead7bfa547531c",
-      "lastVerified": "2026-12-24",
-      "confirmedVia": "ai-1pass-batch"
+      "lastVerified": "2026-12-27",
+      "confirmedVia": "agent-owner-order",
+      "reviewedBy": null
     },
     {
       "ruleId": "foi-zavrsni--keywords",
@@ -283,14 +288,15 @@
       "quote": "Obuhvaća 7+/-2 ključna pojma koji su glavni predmet rasprave u radu.",
       "status": "verified",
       "scored": false,
-      "verifiedBy": "owner-bulk-approval",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "note": "nacrt pravila za pisanje, val 3, 2026-12-20. TUMACENJE: izvor kaže \"7+/-2 ključna pojma\", upisano kao 5 do 9. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava. Vlasnikova ranija potvrda odnosi se na izdanje iz 2017. Citat ponovno potvrđen u izdanju predloška iz studenoga 2026. (2026-12-24), vrijednost ista.",
       "modality": "recommendation",
       "modalitySource": "human",
       "scope": "whole",
       "verifiedHash": "a016a04193a3d14b5d32490ab509abf675ffef4601799f352fead7bfa547531c",
-      "lastVerified": "2026-12-24",
-      "confirmedVia": "ai-1pass-batch"
+      "lastVerified": "2026-12-27",
+      "confirmedVia": "agent-owner-order",
+      "reviewedBy": null
     },
     {
       "ruleId": "foi-zavrsni--element-caption-rules-figure",
@@ -309,14 +315,15 @@
       "quote": "naziv slike navedite ispod slike uz numeraciju",
       "status": "verified",
       "scored": true,
-      "verifiedBy": "owner-bulk-approval",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik). Vlasnikova ranija potvrda odnosi se na izdanje iz 2017. Citat ponovno potvrđen u izdanju predloška iz studenoga 2026. (2026-12-24), vrijednost ista.",
       "modality": "directive",
       "modalitySource": "human",
       "scope": "caption",
       "verifiedHash": "a016a04193a3d14b5d32490ab509abf675ffef4601799f352fead7bfa547531c",
-      "lastVerified": "2026-12-24",
-      "confirmedVia": "ai-1pass-batch"
+      "lastVerified": "2026-12-27",
+      "confirmedVia": "agent-owner-order",
+      "reviewedBy": null
     },
     {
       "ruleId": "foi-zavrsni--element-caption-rules-table",
@@ -335,14 +342,15 @@
       "quote": "naziv tablice navedite iznad slike",
       "status": "verified",
       "scored": false,
-      "verifiedBy": "owner-bulk-approval",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "note": "nacrt pravila za pisanje, val 3, 2026-12-20. TUMACENJE: izvor doslovno kaže \"iznad slike\" u točki o tablicama (vjerojatno previd za \"iznad tablice\"); primjer tablice u predlošku ima naslov iznad tablice. Potreban pregled čovjeka. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava. Vlasnikova ranija potvrda odnosi se na izdanje iz 2017. Citat ponovno potvrđen u izdanju predloška iz studenoga 2026. (2026-12-24), vrijednost ista.",
       "modality": "recommendation",
       "modalitySource": "human",
       "scope": "caption",
       "verifiedHash": "a016a04193a3d14b5d32490ab509abf675ffef4601799f352fead7bfa547531c",
-      "lastVerified": "2026-12-24",
-      "confirmedVia": "ai-1pass-batch"
+      "lastVerified": "2026-12-27",
+      "confirmedVia": "agent-owner-order",
+      "reviewedBy": null
     },
     {
       "ruleId": "foi-zavrsni--element-sources",
@@ -357,14 +365,15 @@
       "quote": "ako je slika preuzeta iz drugog izvora, nakon navođenja naziva slike u zagradi navedite izvor",
       "status": "verified",
       "scored": true,
-      "verifiedBy": "owner-bulk-approval",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Za tablice: \"ako je tablica preuzeta iz drugog izvora, nakon navođenja naziva tablice potrebno je navesti izvor\". Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik). Vlasnikova ranija potvrda odnosi se na izdanje iz 2017. Citat ponovno potvrđen u izdanju predloška iz studenoga 2026. (2026-12-24), vrijednost ista.",
       "modality": "directive",
       "modalitySource": "human",
       "scope": "caption",
       "verifiedHash": "a016a04193a3d14b5d32490ab509abf675ffef4601799f352fead7bfa547531c",
-      "lastVerified": "2026-12-24",
-      "confirmedVia": "ai-1pass-batch"
+      "lastVerified": "2026-12-27",
+      "confirmedVia": "agent-owner-order",
+      "reviewedBy": null
     },
     {
       "ruleId": "foi-zavrsni--access-date",
@@ -436,10 +445,11 @@
         }
       ],
       "verifiedHash": "a016a04193a3d14b5d32490ab509abf675ffef4601799f352fead7bfa547531c",
-      "lastVerified": "2026-12-24",
-      "verifiedBy": "owner-bulk-approval",
-      "confirmedVia": "ai-1pass-batch",
-      "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument."
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
+      "confirmedVia": "agent-owner-order",
+      "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument.",
+      "reviewedBy": null
     },
     {
       "ruleId": "foi-zavrsni--justify",
@@ -482,10 +492,11 @@
         }
       ],
       "verifiedHash": "a016a04193a3d14b5d32490ab509abf675ffef4601799f352fead7bfa547531c",
-      "lastVerified": "2026-12-24",
-      "verifiedBy": "owner-bulk-approval",
-      "confirmedVia": "ai-1pass-batch",
-      "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Početak od broja 1 zadaje sekcija glavnog dijela predloška (word/document.xml, zadnji sectPr: pgNumType start 1); predtekst ima rimske brojeve."
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
+      "confirmedVia": "agent-owner-order",
+      "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Početak od broja 1 zadaje sekcija glavnog dijela predloška (word/document.xml, zadnji sectPr: pgNumType start 1); predtekst ima rimske brojeve.",
+      "reviewedBy": null
     },
     {
       "ruleId": "foi-zavrsni--page-number-title-suppression",
@@ -511,10 +522,11 @@
         }
       ],
       "verifiedHash": "a016a04193a3d14b5d32490ab509abf675ffef4601799f352fead7bfa547531c",
-      "lastVerified": "2026-12-24",
-      "verifiedBy": "owner-bulk-approval",
-      "confirmedVia": "ai-1pass-batch",
-      "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument."
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
+      "confirmedVia": "agent-owner-order",
+      "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument.",
+      "reviewedBy": null
     },
     {
       "ruleId": "foi-zavrsni--heading-rules",
@@ -574,10 +586,11 @@
         }
       ],
       "verifiedHash": "a016a04193a3d14b5d32490ab509abf675ffef4601799f352fead7bfa547531c",
-      "lastVerified": "2026-12-24",
-      "verifiedBy": "owner-bulk-approval",
-      "confirmedVia": "ai-1pass-batch",
-      "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Font naslova, razmaci i nova stranica za prvu razinu nisu u strojnoj provjeri."
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
+      "confirmedVia": "agent-owner-order",
+      "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Font naslova, razmaci i nova stranica za prvu razinu nisu u strojnoj provjeri.",
+      "reviewedBy": null
     }
   ],
   "generatedAt": "2026-07-16"
