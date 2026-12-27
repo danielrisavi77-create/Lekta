@@ -3,6 +3,8 @@
 // Golden biljezi cijeli izlaz parsera za svaki oblik; prvi commit te datoteke je stanje PRIJE popravka.
 import { describe, it, expect } from 'vitest';
 import { parseReference } from '../src/citations/parse-reference';
+import { analyzeBibliographyStructure } from '../src/analysis/bibliography-structure';
+import { repairReferencesFrom } from '../src/ui/server-repair-request';
 
 const DVOTOCKA = [
   'Horvat, I.: Primjer naslova o ustroju grada, Naklada Primjer, Zagreb, 2015.',
@@ -63,5 +65,42 @@ describe('parseReference: dvotocka iza autora i mrezni izvori', () => {
   it('golden cijelog izlaza po oblicima', async () => {
     const out = [...DVOTOCKA, ...WEB, ...NETAKNUTO].map((raw) => ({ raw, ...parseReference(raw) }));
     await expect(JSON.stringify(out, null, 2) + '\n').toMatchFileSnapshot('./fixtures/parse-reference-dvotocka-web.json');
+  });
+});
+
+describe('pozivatelji parsera: godina pristupa nije godina izdanja', () => {
+  const zapisi = [
+    'Horvat I.: Primjer naslova, Zagreb, 2015.',
+    'Kovač, M. (2018). Primjer rasprave. Zagreb: Naklada Primjer.',
+    'Zavod za primjere, Prvi primjer naslova, https://example.org/a (10.5.2020.)',
+    'Zavod za primjere, Drugi primjer naslova, https://example.org/b (10.5.2020.)',
+  ];
+  const tekst = ['Uvod.', 'Tvrdnja (Horvat, 2015).', 'Literatura', ...zapisi];
+  const s = analyzeBibliographyStructure(tekst.map((text, i) => ({ index: i + 1, text })));
+
+  it('analiza literature: citat se veze uz zapis s dvotockom, a mrezni zapisi nemaju kljuc autor-godina', () => {
+    expect(s.entries.map((e) => [e.rawText, e.authorYearKey, e.cited])).toEqual([
+      [zapisi[0], 'horvat|2015', true],
+      [zapisi[1], 'kovac|2018', false],
+      [zapisi[2], undefined, false],
+      [zapisi[3], undefined, false],
+    ]);
+    expect(s.authorYearGroups).toEqual([]);
+    // Datum pristupa bez datuma objave je potpun mrezni zapis, ne nepotpun.
+    expect(s.incompleteEntryIds).toEqual([]);
+    expect(s.missingFromBibliography).toEqual([]);
+  });
+
+  it('redoslijed popravka ne ovisi o poljima parsera: kljuc je autor iz bodovane provjere', () => {
+    expect(s.entries.map((e) => e.sortKey)).toEqual(['horvat i.: primjer naslova', 'kovač', 'zavod za primjere', 'zavod za primjere']);
+    expect(s.alphabetical.expected).toBe(true);
+  });
+
+  it('provjera izvora na serveru: godina pristupa iz analize ne ide u zahtjev', async () => {
+    const refs = await repairReferencesFrom({ details: { references: [{ raw: zapisi[2], year: '2020' }, { raw: zapisi[0], year: '2015' }] } });
+    expect(refs).toEqual([
+      { title: 'Prvi primjer naslova', year: null, raw: zapisi[2] },
+      { title: 'Primjer naslova', year: 2015, raw: zapisi[0] },
+    ]);
   });
 });

@@ -24,7 +24,45 @@ export function bezPristupaIAdresa(text: string): string {
   return bezAdresa(text).replace(PRISTUP, razmaci).replace(/\0/g, ' ');
 }
 
+/** Datum bez oznake pristupa, ali odmah iza adrese ("<adresa> (10.5.2020.)", "<adresa>, 10.5.2020."). */
+const DATUM_IZA_ADRESE = new RegExp(`(\\0>?[\\s.,;]{0,4}[(\\[]?\\s?)${DATUM}`, 'giu');
+/** Datum bez oznake u uglatoj zagradi ("[1.2.2020.]"); vrijedi samo u zapisu s adresom. */
+const DATUM_U_UGLATOJ = new RegExp(`(\\[\\s?)${DATUM}(?=\\.?\\s?\\])`, 'giu');
+const oznaci = (s: string) => '\u0001'.repeat(s.length);
+
+/**
+ * Zapis bez datuma pristupa, i neoznacenog uz adresu, ali s adresom i ostalim tekstom netaknutim.
+ * Vraca isti niz kad datuma pristupa nema.
+ */
+export function bezDatumaPristupa(text: string): string {
+  const maska = bezAdresa(text);
+  const uz = (m: string, prije: string) => prije + oznaci(m.slice(prije.length));
+  // Oznaka i adresa mogu biti u istom pogotku ("Preuzeto s <adresa> dana 5. 11. 2025."): adresa ostaje.
+  let oznaceno = maska.replace(PRISTUP, (m) => m.replace(/[^\0]/g, '\u0001'));
+  if (maska.includes('\0')) oznaceno = oznaceno.replace(DATUM_IZA_ADRESE, uz).replace(DATUM_U_UGLATOJ, uz);
+  if (!oznaceno.includes('\u0001')) return text;
+  // Repovi datuma: "2020. godine" i engleski "Retrieved May 3, 2020, from <adresa>".
+  oznaceno = oznaceno.replace(/\u0001\.?\s?(?:godine|god\.|g\.)(?!\p{L})/giu, oznaci).replace(/\u0001[\s,.]{0,3}(?:from|na|sa?)\s?:?(?=\s?<?\0)/giu, oznaci);
+  return [...oznaceno].map((c, i) => (c === '\u0001' ? c : text[i])).join('')
+    .replace(/[(\[][\s.,:;]*\u0001+[\s.,:;]*[)\]]/g, ' ').replace(/\u0001+\.?/g, ' ')
+    .replace(/\s+([.,;])/g, '$1').replace(/([.,;])(?:\s?[.,;])+/g, '$1').replace(/\s+/g, ' ').trim();
+}
+
+/** Isti tekst iste duljine, bez adresa; godina iz adrese ("/2018/") nije godina izdanja. */
+export const maskaAdresa = (text: string): string => bezAdresa(text).replace(/\0/g, ' ');
+
 export const imaDatumPristupa = (text: string): boolean => bezAdresa(text).search(PRISTUP) >= 0;
+
+/**
+ * Rezervna godina (iz autor-godina analize) samo kad u zapisu stoji i izvan datuma pristupa i adrese;
+ * inace prazno. Parser tada godinu izdanja namjerno nema, pa je ni rezerva ne smije vratiti.
+ */
+export const godinaIzvanPristupa = (zapis: string, godina: unknown): string => {
+  const g = String(godina ?? '').trim();
+  return g && maskaAdresa(bezDatumaPristupa(zapis)).toLowerCase().includes(g.toLowerCase()) ? g : '';
+};
+/** Zapis ima datum pristupa, oznacen ili neoznacen uz adresu. */
+export const nosiDatumPristupa = (zapis: string): boolean => bezDatumaPristupa(zapis) !== zapis;
 
 const DATUM_ODLOMAK = new RegExp(`^(?:\\d{1,2}\\.\\s?\\d{1,2}\\.\\s?|(?:\\d{1,2}\\.\\s?)?${MJESEC}\\s)${GODINA}\\.?(?:$|\\s(?=autor|dostupno|pristup|preuzeto|http|www))`, 'iu');
 /** Odlomak koji je ostatak datuma ("07. ožujka 2018.") ili prelomljenog URL-a ("%20rad.pdf") nastavlja zapis. */
