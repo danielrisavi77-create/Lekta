@@ -1,4 +1,4 @@
-# Pregled službenih izvora, 26. 12. 2026.
+# Pregled službenih izvora, 28. 12. 2026.
 
 Izradio ga je alat bez modela (`npm run source-watch`). Prijedlozi nisu u aplikaciji dok ih ne potvrdiš.
 Upute: [docs/GODISNJI_PREGLED.md](../../docs/GODISNJI_PREGLED.md).
@@ -7,12 +7,12 @@ Akademska godina: 2026/2027.
 
 | Izvori iz registra | Broj |
 | --- | --- |
-| isto | 371 |
-| promijenjeno | 20 |
-| nestalo | 11 |
-| nedostupno | 43 |
+| isto | 1488 |
+| promijenjeno | 56 |
+| nestalo | 4 |
+| nedostupno | 365 |
 
-Prijedlozi rokova: 0. Dokumenti za novu godinu: 81. Za ručni pregled: 130.
+Prijedlozi rokova: 0. Dokumenti za novu godinu: 76. Za ručni pregled: 277.
 
 ## 1. Prijedlozi rokova predaje (čekaju tvoju potvrdu)
 
@@ -22,43 +22,10 @@ Nema prijedloga koje je alat mogao pročitati bez pogađanja.
 
 Pravila se ne mijenjaju sama. Dokument treba pročitati i po potrebi ispraviti pravilo i registar.
 
-- **Pravni fakultet**, `pravo-studij-integrirani-pravo`: promijenjeno, novo od zadnjeg pregleda
-  - <https://www.pravo.unizg.hr/studiji/sveucilisni-integrirani-prijediplomski-i-diplomski-studij-pravo/>
-  - profil `pravo-integrirani-diplomski`: 1 pravila; citat i dalje stoji: 0; citat nije pronađen: 0; nije strojno provjerljivo: 1
-- **Pravni fakultet**, `pravo-studij-javna-uprava-prijediplomski`: promijenjeno, novo od zadnjeg pregleda
-  - <https://www.pravo.unizg.hr/studiji/prijediplomski-studiji/strucni-prijediplomski-studij-javna-uprava/>
-  - profil `pravo-javna-uprava-prijediplomski`: 1 pravila; citat i dalje stoji: 0; citat nije pronađen: 0; nije strojno provjerljivo: 1
-- **Pravni fakultet**, `pravo-studij-javna-uprava-diplomski`: promijenjeno, novo od zadnjeg pregleda
-  - <https://www.pravo.unizg.hr/studiji/diplomski-studiji/strucni-diplomski-studij-javna-uprava/>
-  - profil `pravo-javna-uprava-diplomski`: 1 pravila; citat i dalje stoji: 0; citat nije pronađen: 0; nije strojno provjerljivo: 1
-- **Pravni fakultet**, `pravo-studij-porezni-prijediplomski`: promijenjeno, novo od zadnjeg pregleda
-  - <https://www.pravo.unizg.hr/studiji/prijediplomski-studiji/strucni-prijediplomski-porezni-studij/>
-  - profil `pravo-porezni-prijediplomski`: 1 pravila; citat i dalje stoji: 0; citat nije pronađen: 0; nije strojno provjerljivo: 1
-- **Pravni fakultet**, `pravo-katedra-sociologija-upute`: promijenjeno
-  - <https://www.pravo.unizg.hr/katedre/katedra-za-sociologiju/dodatne-informacije/>
-  - profil `sociologija`: 6 pravila; citat i dalje stoji: 4; citat nije pronađen: 0; nije strojno provjerljivo: 2
-- **Akademija likovnih umjetnosti**, `alu-pravilnik-diplomski-2014`: nestalo
-  - <https://www.alu.unizg.hr//alu/cms/upload/dokumenti/PRAVILNIK_O_DIPLOMSKOM_RADU_I_DIPLOMSKOM_ISPITU_lipanj_2014.pdf>
-  - profil `alu-grafika-diplomski`: 1 pravila; citat i dalje stoji: 0; citat nije pronađen: 0; nije strojno provjerljivo: 1
-  - profil `alu-kiparstvo-diplomski`: 3 pravila; citat i dalje stoji: 0; citat nije pronađen: 0; nije strojno provjerljivo: 3
-  - profil `alu-novi-mediji-diplomski`: 1 pravila; citat i dalje stoji: 0; citat nije pronađen: 0; nije strojno provjerljivo: 1
-  - profil `alu-slikarstvo-diplomski`: 2 pravila; citat i dalje stoji: 0; citat nije pronađen: 0; nije strojno provjerljivo: 2
-- **Filozofski fakultet**, `ffzg-kroatistika-diplomski-2026`: promijenjeno
-  - <https://kroat.ffzg.unizg.hr/index.php/studij/diplomski-rad/153-opce-upute-za-sastavljanje-diplomskoga-rada>
-  - profil `ffzg-kroatistika-graduate`: 7 pravila; citat i dalje stoji: 7; citat nije pronađen: 0; nije strojno provjerljivo: 0
-- **Akademija likovnih umjetnosti**, `alu-vodic-doktorski-2026`: nestalo
-  - <https://www.alu.unizg.hr/alu/cms/upload/dokumenti/pds/programi/vodic_kroz_doktorski_studij_likovne_umjetnosti_08052026.pdf>
-  - profil `alu-doktorski`: 1 pravila; citat i dalje stoji: 0; citat nije pronađen: 0; nije strojno provjerljivo: 1
 - **Veleučilište u Šibeniku**, `vus-pravilnik-zavrsni-diplomski-2023`: promijenjeno
   - <https://www.vus.hr/_download/repository/Pravilnik%20o%20zavr%C5%A1nom%20i%20diplomskom%20radu%5B3%5D.pdf>
   - profil `vus-diplomski`: 9 pravila; citat i dalje stoji: 3; citat nije pronađen: 0; nije strojno provjerljivo: 6
   - profil `vus-zavrsni`: 9 pravila; citat i dalje stoji: 3; citat nije pronađen: 0; nije strojno provjerljivo: 6
-- **Akademija likovnih umjetnosti**, `alu-okiru-upute-2015`: nestalo
-  - <https://www.alu.unizg.hr/alu/cms/upload/orku/dipl/Upute_za_izradu_pisanog_dijela_diplomskog_rada_OKIRU_2015.pdf>
-  - profil `alu-konzerviranje-diplomski`: 8 pravila; citat i dalje stoji: 0; citat nije pronađen: 0; nije strojno provjerljivo: 8
-- **Filozofski fakultet Osijek**, `ffos-informatologija-upute`: promijenjeno
-  - <https://www.ffos.unios.hr/odsjek-za-informacijske-znanosti/studenti/upute-za-pisanje-seminarskih-radova/>
-  - profil `ffos-informatologija-seminarski`: 7 pravila; citat i dalje stoji: 7; citat nije pronađen: 0; nije strojno provjerljivo: 0
 - **Sveučilište obrane i sigurnosti "Dr. Franjo Tuđman"**, `sois-ft-pravilnik-zavrsni-diplomski-2025`: nestalo
   - <https://www.sois-ft.hr/_download/repository/Pravilnik_o%20zavrsnom%20i%20diplomskom%20radu%20za%20studijske%20programe%20koji%20se%20izvode%20na%20SOIS%20FT.pdf>
   - profil `sois-ft-vojno-inzenjerstvo-diplomski`: 4 pravila; citat i dalje stoji: 0; citat nije pronađen: 0; nije strojno provjerljivo: 4
@@ -66,32 +33,173 @@ Pravila se ne mijenjaju sama. Dokument treba pročitati i po potrebi ispraviti p
   - profil `sois-ft-vojno-pomorstvo-diplomski`: 4 pravila; citat i dalje stoji: 0; citat nije pronađen: 0; nije strojno provjerljivo: 4
   - profil `sois-ft-vojno-vodjenje-diplomski`: 4 pravila; citat i dalje stoji: 0; citat nije pronađen: 0; nije strojno provjerljivo: 4
   - profil `sois-ft-vojno-vodjenje-zavrsni`: 4 pravila; citat i dalje stoji: 0; citat nije pronađen: 0; nije strojno provjerljivo: 4
-- **Fakultet građevinarstva, arhitekture i geodezije u Splitu**, `fgag-obrazac1-tehnicka-obrada-doktorski-2016`: promijenjeno
-  - <https://gradst.unist.hr/LinkClick.aspx?fileticket=QWnMWNdOx4E%3d&tabid=736&portalid=9&mid=6642>
-  - profil `fgag-doktorski`: 3 pravila; citat i dalje stoji: 0; citat nije pronađen: 0; nije strojno provjerljivo: 3
+- **svijet-rs**, `rs-uputstvo-za-pisanje-zavrsnog-rada`: promijenjeno
+  - <https://vpsblace.edu.rs/uputstvo-za-pisanje-zavrsnog-rada/>
+  - profil `rs-toplicka-akademija-strukovnih-studija-odsek-za-poslovne-zavrsni`: 4 pravila; citat i dalje stoji: 4; citat nije pronađen: 0; nije strojno provjerljivo: 0
+- **svijet-rs**, `rs-procedura-prijave-i-odbrane-diplomskog-rada`: promijenjeno
+  - <https://uninp.edu.rs/procedura-prijave-i-odbrane-diplomskog-rada/>
+  - profil `rs-univerzitet-u-novom-pazaru-sve-diplomski`: 4 pravila; citat i dalje stoji: 4; citat nije pronađen: 0; nije strojno provjerljivo: 0
+- **svijet-rs**, `rs-studiranje-mas`: promijenjeno
+  - <https://pravnifakultet.edu.rs/studiranje/studiranje-mas/>
+  - profil `rs-univerzitet-union-pravni-fakultet-diplomski`: 4 pravila; citat i dalje stoji: 4; citat nije pronađen: 0; nije strojno provjerljivo: 0
+- **svijet-rs**, `rs-studiranje-das`: promijenjeno
+  - <https://pravnifakultet.edu.rs/studiranje/studiranje-das/>
+  - profil `rs-univerzitet-union-pravni-fakultet-doktorski`: 4 pravila; citat i dalje stoji: 4; citat nije pronađen: 0; nije strojno provjerljivo: 0
+- **svijet-in**, `in-shs-ma-programme`: promijenjeno
+  - <https://nalandauniv.edu.in/programmes/shs-ma-programme/>
+  - profil `in-nalanda-international-university-sve-shs-ma-programme`: 2 pravila; citat i dalje stoji: 2; citat nije pronađen: 0; nije strojno provjerljivo: 0
+- **svijet-in**, `in-ph-d-regulations`: promijenjeno
+  - <https://svuniversity.edu.in/ph-d-regulations/>
+  - profil `in-s-v-university-sve-doktorski`: 4 pravila; citat i dalje stoji: 3; citat nije pronađen: 0; nije strojno provjerljivo: 1
+- **svijet-in**, `in-frmpdf-aspx`: promijenjeno (datoteka je nova, a tekst je jednak)
+  - <https://www.skuastkashmir.ac.in/frmPDF.aspx?FN=SKUASTK%20Thesis%20Format%202026.pdf>
+  - profil `in-sher-e-kashmir-university-of-agricultural-sciences-and-diplomski`: 4 pravila; citat i dalje stoji: 4; citat nije pronađen: 0; nije strojno provjerljivo: 0
+  - profil `in-sher-e-kashmir-university-of-agricultural-sciences-and-doktorski`: 4 pravila; citat i dalje stoji: 4; citat nije pronađen: 0; nije strojno provjerljivo: 0
+- **svijet-in**, `in-submission-of-thesis-904f4c`: promijenjeno
+  - <https://jaipur.uem.edu.in/department-phd/submission-of-thesis/>
+  - profil `in-uem-jaipur-sve-doktorski`: 3 pravila; citat i dalje stoji: 3; citat nije pronađen: 0; nije strojno provjerljivo: 0
+- **svijet-in**, `in-ordinance-related-to-research`: nestalo
+  - <https://uok.ac.in/Ordinance-Related-to-Research>
+  - profil `in-university-of-kota-sve-doktorski`: 4 pravila; citat i dalje stoji: 0; citat nije pronađen: 0; nije strojno provjerljivo: 4
+- **svijet-in**, `in-showpdf-aspx`: promijenjeno
+  - <http://old.vidyasagar.ac.in/Downloads/ShowPdf.aspx?file=/policies_regulations/phd_regulation_2022.pdf>
+  - profil `in-vidyasagar-university-sve-doktorski`: 3 pravila; citat i dalje stoji: 3; citat nije pronađen: 0; nije strojno provjerljivo: 0
+- **svijet-jp**, `jp-gs-policies`: promijenjeno
+  - <https://www.oist.jp/education/policies-regulations/gs-policies>
+  - profil `jp-okinawa-institute-of-science-and-technology-graduate-doktorski`: 2 pravila; citat i dalje stoji: 2; citat nije pronađen: 0; nije strojno provjerljivo: 0
+- **svijet-pt**, `pt-formatacao-do-trabalho-academico`: promijenjeno
+  - <https://sdi.fba.up.pt/biblioteca/investigacao-apoio/estrutura/formatacao-do-trabalho-academico/>
+  - profil `pt-u-porto-fba-diplomski`: 2 pravila; citat i dalje stoji: 2; citat nije pronađen: 0; nije strojno provjerljivo: 0
+- **svijet-in**, `in-student-project-guidelines`: promijenjeno
+  - <https://pim.ac.in/research/student-project-guidelines/>
+  - profil `in-poornaprajna-institute-of-management-sve-diplomski`: 3 pravila; citat i dalje stoji: 3; citat nije pronađen: 0; nije strojno provjerljivo: 0
+- **svijet-pt**, `pt-normas-teses`: promijenjeno
+  - <https://www.ipmaia.pt/pt/viver/estudante-instituicao/normas-teses>
+  - profil `pt-instituto-politecnico-da-maia-sve-diplomski`: 4 pravila; citat i dalje stoji: 4; citat nije pronađen: 0; nije strojno provjerljivo: 0
+- **svijet-de**, `de-masterarbeit`: promijenjeno
+  - <https://www.gzn.nat.fau.de/studium/master-am-gzn/masterarbeit/>
+  - profil `de-friedrich-alexander-universitat-erlangen-nurnberg-nat-geozentrum-nordbayern`: 2 pravila; citat i dalje stoji: 2; citat nije pronađen: 0; nije strojno provjerljivo: 0
+- **svijet-de**, `de-bachelorarbeit-formale-gestaltung`: promijenjeno
+  - <https://www.paedagogik.phil.fau.de/glossary/bachelorarbeit-formale-gestaltung/>
+  - profil `de-friedrich-alexander-universitat-erlangen-nurnberg-phil-institut-fur-padagogik`: 4 pravila; citat i dalje stoji: 4; citat nije pronađen: 0; nije strojno provjerljivo: 0
+- **svijet-de**, `de-hausarbeiten-formale-aspekte`: promijenjeno
+  - <https://www.paedagogik.phil.fau.de/glossary/hausarbeiten-formale-aspekte/>
+  - profil `de-friedrich-alexander-universitat-erlangen-nurnberg-phil-institut-fur-padagogik-seminarski`: 4 pravila; citat i dalje stoji: 4; citat nije pronađen: 0; nije strojno provjerljivo: 0
+- **svijet-de**, `de-masterarbeit-839923`: promijenjeno
+  - <https://www.dhss.phil.fau.de/education/ma-studiengang/masterarbeit/>
+  - profil `de-friedrich-alexander-universitat-erlangen-nurnberg-phil-department-fur-digital-humanities-and-social-studies`: 3 pravila; citat i dalje stoji: 3; citat nije pronađen: 0; nije strojno provjerljivo: 0
+- **svijet-de**, `de-bachelorarbeit-in-digitale-geistes-und-sozialwissenschaften`: promijenjeno
+  - <https://www.dhss.phil.fau.de/education/ba-studiengang/bachelorarbeit-in-digitale-geistes-und-sozialwissenschaften/>
+  - profil `de-friedrich-alexander-universitat-erlangen-nurnberg-phil-department-fur-digital-humanities-and-social-studies-zavrsni`: 4 pravila; citat i dalje stoji: 4; citat nije pronađen: 0; nije strojno provjerljivo: 0
+- **svijet-de**, `de-dekanat-und-pruefungsamt-friedensau`: promijenjeno
+  - <https://www.thh-friedensau.de/uebersicht-der-studiengaenge/dekanat-und-pruefungsamt-friedensau/>
+  - profil `de-theologische-hochschule-friedensau-sve-zavrsni`: 3 pravila; citat i dalje stoji: 3; citat nije pronađen: 0; nije strojno provjerljivo: 0
+  - profil `de-theologische-hochschule-friedensau-sve-diplomski`: 3 pravila; citat i dalje stoji: 3; citat nije pronađen: 0; nije strojno provjerljivo: 0
+- **svijet-de**, `de-abschlussarbeiten-html`: promijenjeno
+  - <https://www.kulturwissenschaften.uni-hamburg.de/vfg/studium/abschlussarbeiten.html>
+  - profil `de-universitat-hamburg-fbkultur-institut-fur-vor-und-fruhgeschichtliche-archaologie`: 4 pravila; citat i dalje stoji: 4; citat nije pronađen: 0; nije strojno provjerljivo: 0
+- **svijet-de**, `de-scientific-work`: promijenjeno
+  - <https://www.jura.uni-leipzig.de/institut-fuer-auslaendisches-und-europaeisches-privat-und-verfahrensrecht/studium/scientific-work>
+  - profil `de-universitat-leipzig-sve-juristenfakultat-institut-fur-auslandisches-und-europaisches-privat-und-verfahrensrecht`: 4 pravila; citat i dalje stoji: 4; citat nije pronađen: 0; nije strojno provjerljivo: 0
+- **svijet-de**, `de-pruefungen-und-masterarbeit`: promijenjeno
+  - <https://www.sozphil.uni-leipzig.de/institut-fuer-kommunikations-und-medienwissenschaft/studium/master-of-arts-communication-management/pruefungen-und-masterarbeit>
+  - profil `de-universitat-leipzig-sve-institut-fur-kommunikations-und-medienwissenschaft-m-a-communication-management`: 1 pravila; citat i dalje stoji: 1; citat nije pronađen: 0; nije strojno provjerljivo: 0
+- **svijet-at**, `at-how-to-complete-your-masters-programme`: promijenjeno
+  - <https://demography.univie.ac.at/master-programme-global-demography/how-to-complete-your-masters-programme>
+  - profil `at-universitat-wien-sve-master-s-programme-global-demography`: 1 pravila; citat i dalje stoji: 1; citat nije pronađen: 0; nije strojno provjerljivo: 0
+- **svijet-at**, `at-studienabschluss`: promijenjeno
+  - <https://studium-pflegewissenschaft.univie.ac.at/master-pflegewissenschaft/studienabschluss>
+  - profil `at-universitat-wien-sve-masterstudium-pflegewissenschaft`: 1 pravila; citat i dalje stoji: 1; citat nije pronađen: 0; nije strojno provjerljivo: 0
+- **svijet-de**, `de-abschluss-und-hausarbeiten`: promijenjeno
+  - <https://www.uni-bremen.de/guenther/lehre/abschluss-und-hausarbeiten>
+  - profil `de-universitat-bremen-sve-professur-fur-volkswirtschaftslehre-insbes-innovations-und-strukturokonomik`: 4 pravila; citat i dalje stoji: 3; citat nije pronađen: 0; nije strojno provjerljivo: 1
+- **svijet-at**, `at-masterstudien`: promijenjeno
+  - <https://erziehungs-bildungswissenschaft.uni-graz.at/de/studienservice/masterstudien/>
+  - profil `at-karl-franzens-universitat-graz-sve-institut-fur-erziehungs-und-bildungswissenschaft-masterstudien`: 1 pravila; citat i dalje stoji: 1; citat nije pronađen: 0; nije strojno provjerljivo: 0
+- **svijet-es**, `es-guia-docente-3d58fe`: promijenjeno
+  - <https://trabajosocial.ugr.es/docencia/grados/grado-trabajo-social/trabajo-fin-grado/11/guia-docente>
+  - profil `es-universidad-de-granada-trabajosocial-zavrsni`: 3 pravila; citat i dalje stoji: 3; citat nije pronađen: 0; nije strojno provjerljivo: 0
+- **svijet-es**, `es-pdfguiapublica`: promijenjeno (datoteka je nova, a tekst je jednak)
+  - <https://www.uned.es/universidad/pdf/GuiasAsignaturasGrados/PDFGuiaPublica?codigoAsignatura=66034041&curso=2027&codigoTitulacion=6603&language=es&esMaster=false>
+  - profil `es-universidad-nacional-de-educacion-a-distancia-sve-grado-en-trabajo-social`: 3 pravila; citat i dalje stoji: 3; citat nije pronađen: 0; nije strojno provjerljivo: 0
+- **svijet-es**, `es-pdfguiapublica-5815f1`: promijenjeno (datoteka je nova, a tekst je jednak)
+  - <https://www.uned.es/universidad/pdf/GuiasAsignaturasGrados/PDFGuiaPublica?codigoAsignatura=62014260&curso=2027&codigoTitulacion=6201&language=es&esMaster=false>
+  - profil `es-universidad-nacional-de-educacion-a-distancia-sve-grado-en-psicologia`: 3 pravila; citat i dalje stoji: 3; citat nije pronađen: 0; nije strojno provjerljivo: 0
+- **svijet-es**, `es-elaborar-articles-cientifics-tesis-doctorals`: promijenjeno
+  - <https://bibliotecnica.upc.edu/es/investigadors/elaborar-articles-cientifics-tesis-doctorals>
+  - profil `es-universidad-politecnica-de-cataluna-sve-doktorski`: 1 pravila; citat i dalje stoji: 1; citat nije pronađen: 0; nije strojno provjerljivo: 0
+  - profil `es-universidad-politecnica-de-cataluna-epseb-doktorski`: 1 pravila; citat i dalje stoji: 1; citat nije pronađen: 0; nije strojno provjerljivo: 0
+  - profil `es-universidad-politecnica-de-cataluna-epsem-doktorski`: 1 pravila; citat i dalje stoji: 1; citat nije pronađen: 0; nije strojno provjerljivo: 0
+  - profil `es-universidad-politecnica-de-cataluna-epsevg-doktorski`: 1 pravila; citat i dalje stoji: 1; citat nije pronađen: 0; nije strojno provjerljivo: 0
+  - profil `es-universidad-politecnica-de-cataluna-eseiaat-doktorski`: 1 pravila; citat i dalje stoji: 1; citat nije pronađen: 0; nije strojno provjerljivo: 0
+  - profil `es-universidad-politecnica-de-cataluna-fib-doktorski`: 1 pravila; citat i dalje stoji: 1; citat nije pronađen: 0; nije strojno provjerljivo: 0
+  - profil `es-universidad-politecnica-de-cataluna-fme-doktorski`: 1 pravila; citat i dalje stoji: 1; citat nije pronađen: 0; nije strojno provjerljivo: 0
+  - profil `es-universidad-politecnica-de-cataluna-fnb-doktorski`: 1 pravila; citat i dalje stoji: 1; citat nije pronađen: 0; nije strojno provjerljivo: 0
+  - profil `es-universidad-politecnica-de-cataluna-foot-doktorski`: 1 pravila; citat i dalje stoji: 1; citat nije pronađen: 0; nije strojno provjerljivo: 0
+  - profil `es-universidad-politecnica-de-cataluna-marq-doktorski`: 1 pravila; citat i dalje stoji: 1; citat nije pronađen: 0; nije strojno provjerljivo: 0
+  - profil `es-universidad-politecnica-de-cataluna-talent-doktorski`: 1 pravila; citat i dalje stoji: 1; citat nije pronađen: 0; nije strojno provjerljivo: 0
+- **svijet-es**, `es-licenciatura-master-en-teologia`: promijenjeno
+  - <https://www.teologiavalencia.es/licenciatura-master-en-teologia/>
+  - profil `es-universidad-catolica-de-valencia-san-vicente-mar-62f9a3-licenciatura-master-en-teologia`: 4 pravila; citat i dalje stoji: 4; citat nije pronađen: 0; nije strojno provjerljivo: 0
+- **svijet-es**, `es-planes-de-estudio`: promijenjeno
+  - <https://www.teologiavalencia.es/instituto-superior-de-ciencias-religiosas/planes-de-estudio/>
+  - profil `es-universidad-catolica-de-valencia-san-vicente-mar-62f9a3-instituto-superior-de-ciencias-religiosas-licenciatura-en-ciencias-religiosas`: 4 pravila; citat i dalje stoji: 4; citat nije pronađen: 0; nije strojno provjerljivo: 0
+- **svijet-es**, `es-estudiantes`: promijenjeno
+  - <https://facultadeconomiayempresa.usal.es/estudiantes/>
+  - profil `es-universidad-de-salamanca-facultad-de-economia-y-empresa-grado-en-administracion-y-direccion-de-empresas-y-grado-en-gestion-de-pymes`: 4 pravila; citat i dalje stoji: 4; citat nije pronađen: 0; nije strojno provjerljivo: 0
+- **svijet-it**, `it-per-laurearsi`: promijenjeno
+  - <https://www.distar.unina.it/it/per-laurearsi>
+  - profil `it-universita-degli-studi-di-napoli-federico-ii-laurea-triennale-in-scienze-geologiche`: 2 pravila; citat i dalje stoji: 2; citat nije pronađen: 0; nije strojno provjerljivo: 0
+- **svijet-it**, `it-indicazioni-per-la-prova-finale`: promijenjeno
+  - <https://www.unimarconi.it/indicazioni-per-la-prova-finale/>
+  - profil `it-universita-degli-studi-guglielmo-marconi-sve-zavrsni`: 4 pravila; citat i dalje stoji: 4; citat nije pronađen: 0; nije strojno provjerljivo: 0
+  - profil `it-universita-degli-studi-guglielmo-marconi-sve-diplomski`: 4 pravila; citat i dalje stoji: 4; citat nije pronađen: 0; nije strojno provjerljivo: 0
+  - profil `it-universita-degli-studi-guglielmo-marconi-sspl-zavrsni`: 4 pravila; citat i dalje stoji: 4; citat nije pronađen: 0; nije strojno provjerljivo: 0
+  - profil `it-universita-degli-studi-guglielmo-marconi-sspl-diplomski`: 4 pravila; citat i dalje stoji: 4; citat nije pronađen: 0; nije strojno provjerljivo: 0
+- **svijet-it**, `it-regolamento-esame-di-laurea-scienze-biologiche`: promijenjeno
+  - <https://scienze.uniroma3.it/didattica/sedute-di-laurea/regolamento-esame-di-laurea-scienze-biologiche/>
+  - profil `it-universita-degli-studi-roma-tre-scienze-corso-di-laurea-in-scienze-biologiche`: 3 pravila; citat i dalje stoji: 3; citat nije pronađen: 0; nije strojno provjerljivo: 0
+- **svijet-it**, `it-istruzioni-per-lesame-di-laurea-scienze-e-culture-enogastron`: promijenjeno
+  - <https://scienze.uniroma3.it/didattica/sedute-di-laurea/istruzioni-per-lesame-di-laurea-scienze-e-culture-enogastronomiche/>
+  - profil `it-universita-degli-studi-roma-tre-scienze-corso-di-laurea-in-scienze-e-culture-enogastronomiche`: 4 pravila; citat i dalje stoji: 4; citat nije pronađen: 0; nije strojno provjerljivo: 0
+- **svijet-at**, `at-studienabschluss-im-master-inclusive-education`: promijenjeno
+  - <https://bildungsforschung.uni-graz.at/de/studienservice/studienabschluss-im-master-inclusive-education/>
+  - profil `at-karl-franzens-universitat-graz-sve-institut-fur-bildungsforschung-und-padagoginnenbildung-master-inclusive-education`: 4 pravila; citat i dalje stoji: 3; citat nije pronađen: 0; nije strojno provjerljivo: 1
+- **svijet-hu**, `hu-node`: promijenjeno
+  - <https://vizkult.nye.hu/node/329>
+  - profil `hu-nye-sve-vizualis-kultura-intezet`: 4 pravila; citat i dalje stoji: 4; citat nije pronađen: 0; nije strojno provjerljivo: 0
+- **svijet-hu**, `hu-szakdolgozat-diplomamunka`: promijenjeno
+  - <https://kvk.uni-obuda.hu/szakdolgozat-diplomamunka/>
+  - profil `hu-oe-kvk-zavrsni`: 4 pravila; citat i dalje stoji: 4; citat nije pronađen: 0; nije strojno provjerljivo: 0
+  - profil `hu-oe-kvk-diplomski`: 4 pravila; citat i dalje stoji: 4; citat nije pronađen: 0; nije strojno provjerljivo: 0
+- **svijet-hu**, `hu-master-in-sociology-student-information`: promijenjeno
+  - <https://btk.pte.hu/hu/szociologia/master-in-sociology-student-information>
+  - profil `hu-pte-btk-master-in-sociology`: 4 pravila; citat i dalje stoji: 4; citat nije pronađen: 0; nije strojno provjerljivo: 0
+- **svijet-hu**, `hu-szakdolgozat-tanari-71ce29`: promijenjeno
+  - <https://arts.u-szeged.hu/olasztanszek/szakdolgozatok/szakdolgozat-tanari>
+  - profil `hu-szte-btk-olasz-tanszek-osztatlan-tanarkepzes`: 3 pravila; citat i dalje stoji: 3; citat nije pronađen: 0; nije strojno provjerljivo: 0
+- **svijet-hu**, `hu-szabadbolcseszet-ba`: promijenjeno
+  - <https://arts.u-szeged.hu/philo/szakdolgozat-zarovizsga/szabadbolcseszet-ba>
+  - profil `hu-szte-btk-filozofia-tanszek-muveszettortenet-specializacio`: 3 pravila; citat i dalje stoji: 3; citat nije pronađen: 0; nije strojno provjerljivo: 0
 
-## 3. Ostali promijenjeni ili uklonjeni izvori (18)
+## 3. Ostali promijenjeni ili uklonjeni izvori (14)
 
-- Pravni fakultet, `pravo-zavrsni-diplomski-postupak`: promijenjeno, <https://www.pravo.unizg.hr/studenti/zavrsni-diplomski-rad/>
-- Edukacijsko-rehabilitacijski fakultet, `erf-hrri-upute-autorima`: promijenjeno, <https://hrri.erf.unizg.hr/?page_id=17>
-- Prehrambeno-biotehnološki fakultet, `pbf-upute-diplomski-2018`: nestalo, <http://www.pbf.unizg.hr/content/download/793/9738/file/Upute%20za%20izradu%20diplomskog%20rada.pdf>
-- Akademija likovnih umjetnosti, `alu-pravila-smjernice-doktorandi`: nestalo, <https://www.alu.unizg.hr/alu/cms/upload/dokumenti/pds/pravilnici/PRAVILA_I_SMJERNICE_za_mentore_i_doktorande_na_ALU_u_Zagrebu.pdf>
-- Akademija likovnih umjetnosti, `alu-pravilnik-doktorski-2025`: nestalo, <https://www.alu.unizg.hr/alu/cms/upload/dokumenti/pds/pravilnici/pravilnik_o_doktorskom_studiju_alu_2025.pdf>
-- Fakultet elektrotehnike, računarstva i informacijskih tehnologija Osijek, `ferit-upute-zavrsni-2010`: nestalo, <https://www.ferit.unios.hr/preuzmi/1350/upute_za_izradu_zavr%C5%A1nog_rada_26-01-2010.pdf>
-- Fakultet elektrotehnike, računarstva i informacijskih tehnologija Osijek, `ferit-upute-diplomski`: nestalo, <https://www.ferit.unios.hr/dokumenti/dodiplomski/upute_za_izradu_diplomskog_rada.pdf>
-- Fakultet organizacije i informatike, `foi-predlozak-zavrsni-diplomski`: promijenjeno, <https://radovi.foi.hr/build/files/Predlozak_za_pisanje_zavsnog-diplomskog_rada.docx>
 - Sveučilište Algebra Bernays, `algebra-pravilnik-radovi-2026-en`: promijenjeno, <https://www.algebra.hr/sveuciliste/wp-content/uploads/2024/04/Book-of-Regulations-on-the-Final-Graduation-or-Specialist-Thesis-and-the-Final-Exam_20.02.2026.pdf>
 - Odjel za fiziku, Sveučilište u Osijeku, `fizos-opce-upute-diplomski`: nestalo, <https://www.fizika.unios.hr/wp-content/uploads/2023/06/Opce_Upute_za_pisanje_diplomskog_rada.pdf>
 - Sveučilište u Zadru, `unizd-talijanistika-stranica`: promijenjeno, <https://talijanistika.unizd.hr/studij/diplomski-rad>
-- Fakultet elektrotehnike i računarstva, `upisnik-fer-b8648013`: promijenjeno, <https://www.fer.unizg.hr/studiji/diplomski_studiji>
-- Fakultet elektrotehnike i računarstva, `upisnik-fer-a1040779`: promijenjeno, <https://www.fer.unizg.hr/studiji/prijediplomski_studij>
-- Fakultet elektrotehnike i računarstva, `fer-seminar-upute`: promijenjeno, <https://www.fer.unizg.hr/predmet/seminar/upute>
-- Katolički bogoslovni fakultet u Splitu, `kbfst-trz-diplomski-2026`: promijenjeno, <https://www.kbf.unist.hr/hr/studiji/diplomski-trz>
-- Katolički bogoslovni fakultet u Splitu, `kbfst-fts-integrirani-2026`: promijenjeno, <https://www.kbf.unist.hr/hr/studiji/integrirani-fts>
 - Fakultet za odgojne i obrazovne znanosti Osijek, `foozos-studijski-programi-2026`: promijenjeno, <https://www.foozos.hr/hr/studijski-programi-i-ishodi-ucenja/>
 - Geotehnički fakultet, `geoteh-hodogram-doktorski-2026`: nestalo, <https://www.gfv.unizg.hr/upload/document/30/Hodogram%202026.pdf>
+- svijet-de, `de-modulpruefungen-und-abschlussarbeiten`: promijenjeno, <https://www.sozphil.uni-leipzig.de/institut-fuer-politikwissenschaft/studium/modulpruefungen-und-abschlussarbeiten>
+- svijet-at, `at-doctoral-thesis-submission`: promijenjeno, <https://www.meduniwien.ac.at/web/studierende/mein-studium/doctoral-programme-of-applied-medical-science-un-790-202/doctoral-thesis/doctoral-thesis-submission/>
+- svijet-de, `de-bama-arbeit`: promijenjeno, <https://www.uni-siegen.de/lehrkraeftebildung/pruefungsamt/bama-arbeit>
+- svijet-es, `es-faqs-tfg`: promijenjeno, <https://medicina.unizar.es/faqs-tfg>
+- svijet-it, `it-regolamento-di-tesi-e-dellesame-finale-di-laurea-new-in-vigo`: promijenjeno, <https://www.uniud.it/it/didattica/corsi/area-scientifica/scienze-matematiche-informatiche-multimediali-fisiche/laurea/scienze-tecnologie-multimediali/laurearsi/regolamento-esame-laurea/regolamento-di-tesi-e-dellesame-finale-di-laurea-new-in-vigore-da-luglio-2022-ideg-sessione-2021-22>
+- svijet-it, `it-linee-guida-per-il-tesista-html`: promijenjeno, <https://ingegneria-biomedica.dieti.unina.it/index.php/it/didattica/linee-guida-per-il-tesista.html>
+- svijet-it, `it-esame-di-laurea`: promijenjeno, <https://www.jus.unipi.it/didattica/corsi-di-laurea/giurisprudenza-laurea-specialistica/esame-di-laurea/>
+- svijet-hu, `hu-degree-thesis`: promijenjeno, <https://kvk.uni-obuda.hu/en/degree-thesis/>
+- svijet-hu, `hu-szakdolgozat-11`: promijenjeno, <https://btk.ppke.hu/szakdolgozat-11>
 
-## 4. Dokumenti za novu akademsku godinu (81)
+## 4. Dokumenti za novu akademsku godinu (76)
 
 - Akademija likovnih umjetnosti, kalendar, nosi novu akademsku godinu: <https://www.alu.unizg.hr/akademija/dokumenti/685/Kalendarij_2026_2027.pdf>
 - Veleučilište Baltazar Zaprešić, kalendar, u nazivu ima godinu koja može pripadati novoj akademskoj godini: <https://www.bak.hr/wp-content/uploads/2026/10/kalendar_datumioutline_2027.pdf>
@@ -103,7 +211,6 @@ Pravila se ne mijenjaju sama. Dokument treba pročitati i po potrebi ispraviti p
 - Fakultet dentalne medicine Rijeka, kalendar, nosi novu akademsku godinu: <https://fdmri.uniri.hr/wp-content/uploads/2026/08/Akademski-kalendar-FDMRI-2026-2027-3.pdf>
 - Fakultet elektrotehnike, strojarstva i brodogradnje (FESB), kalendar, nosi novu akademsku godinu: <https://data.fesb.unist.hr/public/documents/eLearning/kalendar_nastave_fesb_2026_2027.pdf>
 - Filozofski fakultet u Rijeci, kalendar, nosi novu akademsku godinu: <https://ffri.uniri.hr/wp-content/uploads/Kalendar_nastave-2026_2027.pdf>
-- Filozofski fakultet u Splitu, upute, nova poveznica od zadnjeg pregleda: <https://www.ffst.unist.hr/_download/repository/Obrazac%20Izjava%20o%20akademskoj%20cestitosti.docx>
 - Filozofski fakultet, kalendar, nosi novu akademsku godinu: <https://www.ffzg.unizg.hr/api/downloads/2a50a5cf-8bf9-4ca5-a569-3ed4216181b1?filename=FF_kalendar_2026-2027.pdf>
 - Filozofski fakultet, kalendar, nosi novu akademsku godinu: <https://www.ffzg.unizg.hr/api/downloads/69eb6ec1-2d0d-40ce-a202-6aeefe936a7d?filename=odluka%20-%20akademski%20kalendar%202026-27.pdf>
 - Fakultet građevinarstva, arhitekture i geodezije u Splitu, kalendar, nosi novu akademsku godinu: <https://gradst.unist.hr/Portals/9/docs/Referada/Ispitni_rokovi/Kalendar%20nastavne%20djelatnosti_%202026-2027-FGAG-Kolegij-novo.pdf?ver=dfzetdSklI6iVuVJcWMuJA%3d%3d>
@@ -132,10 +239,8 @@ Pravila se ne mijenjaju sama. Dokument treba pročitati i po potrebi ispraviti p
 - Fakultet informatike i digitalnih tehnologija, Rijeka, rokovi, u nazivu ima godinu koja može pripadati novoj akademskoj godini: <https://www.inf.uniri.hr/images/nastava/zavrsni_diplomski/DR_2027_-_uputa_o_rokovima.pdf>
 - Istarsko veleučilište (Universita Istriana), Pula, kalendar, nosi novu akademsku godinu: <https://www.iv.hr/wp-content/uploads/2026/09/Akademski-kalendar-2026-2027.pdf>
 - Katolički bogoslovni fakultet, kalendar, nosi novu akademsku godinu: <https://www.kbf.unizg.hr/wp-content/uploads/2026/08/Kalendar-nastave-i-ispita_2026-2027_jednolist.pdf>
-- Katolički bogoslovni fakultet, upute, nova poveznica od zadnjeg pregleda: <https://www.kbf.unizg.hr/wp-content/uploads/2026/12/Obrazac-TRZ3-5-Zapisnik-zavrsnoga-ispita-2.pdf>
 - Odjel za kemiju, Sveučilište u Osijeku, kalendar, nosi novu akademsku godinu: <https://www.kemija.unios.hr/wp-content/uploads/2026/07/nastavni-kalendar-20262027.pdf>
 - Kineziološki fakultet Osijek, kalendar, nosi novu akademsku godinu: <https://www.kifos.hr/wp-content/uploads/2026/09/Akademski-kalendar-2026-2027.pdf>
-- Kineziološki fakultet Osijek, upute, nova poveznica od zadnjeg pregleda: <https://www.kifos.hr/wp-content/uploads/2025/03/Upute-za-prijavu-obrane-diplomskog-rada.docx>
 - Fakultet za logopediju Rijeka, kalendar, nosi novu akademsku godinu: <https://logri.uniri.hr/wp-content/uploads/2026/09/Kalendar-nastave-i-ispitnih-rokova-2026_2027.pdf>
 - Fakultet za matematiku u Rijeci, kalendar, nosi novu akademsku godinu: <https://math.uniri.hr/wp-content/uploads/2026/05/Kalendar-nastave-2026_2027_FMRI.pdf>
 - Fakultet za matematiku u Rijeci, upute, nosi novu akademsku godinu: <https://math.uniri.hr/wp-content/uploads/2026/09/Seminar-zavrsnog-rada_izvedbeni_2026_2027.pdf>
@@ -156,7 +261,6 @@ Pravila se ne mijenjaju sama. Dokument treba pročitati i po potrebi ispraviti p
 - Stomatološki fakultet, upute, nosi novu akademsku godinu: <https://www.sfzg.unizg.hr/_download/repository/Naputak%20za%20oblikovanje%20diplomskog%202025.pdf>
 - Stomatološki fakultet, upute, nosi novu akademsku godinu: <https://www.sfzg.unizg.hr/_download/repository/Hodogram%20izrade%20diplomskog%20rada%202025-26.pdf>
 - Stomatološki fakultet, kalendar, nosi novu akademsku godinu: <https://www.sfzg.unizg.hr/_images/50340341/Akademski%20kalendar%202026-2027%20SFZG.pdf>
-- Metalurški fakultet, kalendar, nosi novu akademsku godinu: <https://www.simet.unizg.hr/sites/default/files/Dokumenti/Kalendar%20nastave%20i%20ispita%202026-2027.pdf>
 - Fakultet šumarstva i drvne tehnologije, kalendar, nosi novu akademsku godinu: <https://www.sumfak.unizg.hr/site/assets/files/3749/akademski_kalendar_2026_2027.pdf>
 - Fakultet šumarstva i drvne tehnologije, kalendar, nosi novu akademsku godinu: <https://www.sumfak.unizg.hr/site/assets/files/3749/akademski_kalendar_2026_2027-1.pdf>
 - Akademija za umjetnost i kulturu u Osijeku, kalendar, nosi novu akademsku godinu: <https://www.uaos.unios.hr/wp-content/uploads/2026/07/Odluka-o-nastavnom-kalendaru-2026_2027.pdf>
@@ -166,7 +270,6 @@ Pravila se ne mijenjaju sama. Dokument treba pročitati i po potrebi ispraviti p
 - Sveučilište u Zadru, kalendar, nosi novu akademsku godinu: <https://www.unizd.hr/Portals/0/docs/akkalendari/2026_27_Kalendar_nastavnih_aktivnosti_20260529.pdf?ver=F1sQrL0NkqyFCRgUUSjbbg%3d%3d>
 - Veleučilište u Rijeci, rokovi, praćen od ranijeg pregleda: <https://www.veleri.hr/sites/default/files/2025-11/2.Odluka-o-Terminskom-planu-zavrsnih-i-diplomskih-radova-i-Terminski-plan-zavrsnih-i-diplomskih-radova.pdf>
 - Sveučilište VERN', rokovi, nosi novu akademsku godinu: <https://vern.hr/wp-content/uploads/2026/10/TERMINI-OBRANA-ZAVRSNIH-RADOVA-U-AKADEMSKOJ-GODINI-2026_27.pdf>
-- Veleučilište Hrvatsko zagorje Krapina, kalendar, nosi novu akademsku godinu: <https://www.vhzk.hr/Uploads/Akademski_kalendar_2026-2027.pdf>
 - Veleučilište u Bjelovaru, kalendar, nosi novu akademsku godinu: <https://vub.hr/wp-content/uploads/2026/04/7._Akademski-kalendar-2026._2027._signed.pdf>
 - Veleučilište u Karlovcu, kalendar, nosi novu akademsku godinu: <https://www.vuka.hr/_download/repository/Akademski%20kalendar%202026%20-%202027.pdf>
 - Veleučilište u Karlovcu, kalendar, nosi novu akademsku godinu: <https://www.vuka.hr/_download/repository/Radni_kalendar_2026-2027.pdf>
@@ -175,120 +278,251 @@ Pravila se ne mijenjaju sama. Dokument treba pročitati i po potrebi ispraviti p
 - Veleučilište u Virovitici, kalendar, nosi novu akademsku godinu: <https://vuv.hr/wp-content/uploads/2026/07/Kalendar-nastave-2026-2027.pdf>
 - Veleučilište Velika Gorica, kalendar, nosi novu akademsku godinu: <https://vvg.hr/app/uploads/2026/06/AKADEMSKI-KALENDAR-NASTAVE-2026-2027.pdf>
 
-## 5. Za ručni pregled (130)
+## 5. Za ručni pregled (277)
 
 Alat ovdje nije ništa pretpostavio.
 
-- Agronomski fakultet: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 10; pogledaj stranicu fakulteta.
-- Sveučilište Algebra Bernays: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 1; pogledaj stranicu fakulteta.
-- Akademija likovnih umjetnosti: stranica o rokovima bez jednoznačnog datuma predaje rada. <https://www.alu.unizg.hr/aktualnosti/rokovi-za-prijavu-diplomskog-rada-te-pristup-ocjeni-i-obrani-diplomskog-rada-u-akademskoj-godini-2026-2027>
-- Akademija primijenjenih umjetnosti u Rijeci: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 5; pogledaj stranicu fakulteta.
+- Agronomski fakultet: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.agr.unizg.hr/hr/group/129/Zavr%C5%A1ni+rad+-+Hodogram+aktivnosti>
+- Agronomski fakultet: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.agr.unizg.hr/hr/group/135/Diplomski+rad+-+Hodogram+aktivnosti>
+- Agronomski fakultet: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.agr.unizg.hr/>
+- Sveučilište Algebra Bernays: stranica je nedostupna (HTTP 403). <https://www.algebra.hr/sveuciliste/zavrsni-i-diplomski-rad/>
+- Sveučilište Algebra Bernays: početna stranica nije dostupna (HTTP 403). <https://www.algebra.hr/>
+- Akademija likovnih umjetnosti: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.alu.unizg.hr/aktualnosti/rokovi-za-prijavu-diplomskog-rada-te-pristup-ocjeni-i-obrani-diplomskog-rada-u-akademskoj-godini-2026-2027>
+- Akademija likovnih umjetnosti: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.alu.unizg.hr/studenti/nastava>
+- Akademija likovnih umjetnosti: dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.alu.unizg.hr/akademija/dokumenti/685/Kalendarij_2026_2027.pdf>
+- Akademija primijenjenih umjetnosti u Rijeci: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://apuri.uniri.hr/>
+- Veleučilište Aspira: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.aspira.hr/>
 - Odjel za biologiju, Sveučilište u Osijeku: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 8; pogledaj stranicu fakulteta.
-- Fakultet biotehnologije i razvoja lijekova, Rijeka: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 11; pogledaj stranicu fakulteta.
+- Fakultet biotehnologije i razvoja lijekova, Rijeka: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://biotech.uniri.hr/>
 - Europska poslovna škola Zagreb: početna stranica nije dostupna (HTTP 500). <http://ebus.hr/>
-- Ekonomski fakultet u Osijeku: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 3; pogledaj stranicu fakulteta.
-- Ekonomski fakultet: početna stranica nije dostupna (robots.txt vraća HTTP 503). <https://www.efzg.unizg.hr/>
-- Edukacijsko-rehabilitacijski fakultet: stranica o rokovima bez jednoznačnog datuma predaje rada. <https://www.erf.unizg.hr/studiranje/akademski_zivot/nastava/diplomski_rad>
+- EFFECTUS veleučilište: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://effectus.com.hr/akademski-kalendar/>
+- EFFECTUS veleučilište: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://effectus.com.hr/>
+- EFFECTUS veleučilište: dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT). <https://effectus.com.hr/wp-content/uploads/2026/07/Akademski-kalendar_Eff_2026_2027_FINAL.pdf>
+- EFFECTUS veleučilište: dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT). <https://effectus.com.hr/wp-content/uploads/2026/07/Akademski-kalendar_RAZLIKOVNI_2026_2027_FINAL.pdf>
+- Ekonomski fakultet u Osijeku: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.efos.unios.hr/>
+- Ekonomski fakultet: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.efzg.unizg.hr/>
+- Edukacijsko-rehabilitacijski fakultet: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.erf.unizg.hr/studiranje/akademski_zivot/nastava/diplomski_rad>
+- Edukacijsko-rehabilitacijski fakultet: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.erf.unizg.hr/studiranje/akademski_zivot/nastava/akademski_kalendar>
+- Edukacijsko-rehabilitacijski fakultet: dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.erf.unizg.hr/_download/repository/erfunizg_akademski_kalendar_2026-27.pdf>
 - Edukacijsko-rehabilitacijski fakultet: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 2; pogledaj stranicu fakulteta.
-- Farmaceutsko-biokemijski fakultet: početna stranica nije dostupna (prazan odgovor). <https://fbf.pharma.hr/>
+- Evanđeosko teološko veleučilište (Osijek): stranica je nedostupna (HTTP 403). <https://www.etvos.hr/nastavni-kalendar/>
+- Evanđeosko teološko veleučilište (Osijek): početna stranica nije dostupna (HTTP 403). <https://www.etvos.hr/>
+- Fakultet agrobiotehničkih znanosti Osijek: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.fazos.unios.hr/kalendar-nastave-i-ispita>
+- Fakultet agrobiotehničkih znanosti Osijek: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.fazos.unios.hr/studij/diplomski-radovi>
+- Fakultet agrobiotehničkih znanosti Osijek: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.fazos.unios.hr/upute-za-izradu-zavrsnog-i-diplomskog-rada>
+- Fakultet agrobiotehničkih znanosti Osijek: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.fazos.unios.hr/>
+- Farmaceutsko-biokemijski fakultet: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.pharma.unizg.hr/>
 - Fakultet dentalne medicine Rijeka: stranica o rokovima bez jednoznačnog datuma predaje rada. <https://fdmri.uniri.hr/studiji/diplomski-rad-i-zavrsni-rad/>
 - Fakultet dentalne medicine Rijeka: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 3; pogledaj stranicu fakulteta.
-- Fakultet elektrotehnike, računarstva i informacijskih tehnologija Osijek: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 1; pogledaj stranicu fakulteta.
+- Fakultet elektrotehnike i računarstva: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.fer.unizg.hr/studiji/informacije_i_usluge_za_studente/akademski_kalendar>
+- Fakultet elektrotehnike i računarstva: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.fer.unizg.hr/>
+- Fakultet elektrotehnike, računarstva i informacijskih tehnologija Osijek: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.ferit.unios.hr/studenti/diplomski-zavrsni-radovi>
+- Fakultet elektrotehnike, računarstva i informacijskih tehnologija Osijek: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.ferit.unios.hr/>
 - Fakultet elektrotehnike, strojarstva i brodogradnje (FESB): izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 2; pogledaj stranicu fakulteta.
-- Fakultet ekonomije i turizma Dr. Mijo Mirković, Pula: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 4; pogledaj stranicu fakulteta.
+- Fakultet ekonomije i turizma Dr. Mijo Mirković, Pula: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://fet.unipu.hr/>
+- Filozofski fakultet Osijek: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.ffos.unios.hr/studiji-i-nastava/nastavni-kalendar/>
+- Filozofski fakultet Osijek: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.ffos.unios.hr/>
 - Filozofski fakultet Osijek: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 1; pogledaj stranicu fakulteta.
-- Filozofski fakultet u Rijeci: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 2; pogledaj stranicu fakulteta.
-- Fakultet filozofije i religijskih znanosti: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 5; pogledaj stranicu fakulteta.
+- Filozofski fakultet u Rijeci: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://ffri.uniri.hr/studiranje/postojeci-studenti/nastava/>
+- Filozofski fakultet u Rijeci: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://ffri.uniri.hr/>
+- Filozofski fakultet u Rijeci: dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT). <https://ffri.uniri.hr/wp-content/uploads/Kalendar_nastave-2026_2027.pdf>
+- Fakultet filozofije i religijskih znanosti: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.ffrz.unizg.hr/>
 - Filozofski fakultet u Splitu: stranica o rokovima bez jednoznačnog datuma predaje rada. <https://www.ffst.unist.hr/za_studente/studentska_sluzba>
 - Filozofski fakultet u Splitu: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 2; pogledaj stranicu fakulteta.
-- Filozofski fakultet: dokument nije dohvaćen (robots.txt ne dopušta). <https://www.ffzg.unizg.hr/api/downloads/2a50a5cf-8bf9-4ca5-a569-3ed4216181b1?filename=FF_kalendar_2026-2027.pdf>
-- Filozofski fakultet: dokument nije dohvaćen (robots.txt ne dopušta). <https://www.ffzg.unizg.hr/api/downloads/69eb6ec1-2d0d-40ce-a202-6aeefe936a7d?filename=odluka%20-%20akademski%20kalendar%202026-27.pdf>
-- Filozofski fakultet: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 11; pogledaj stranicu fakulteta.
-- Fakultet građevinarstva, arhitekture i geodezije u Splitu: stranica o rokovima bez jednoznačnog datuma predaje rada. <https://gradst.unist.hr/ustroj-fakulteta/referada>
+- Filozofski fakultet: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.ffzg.unizg.hr/hr/akademski-kalendar>
+- Filozofski fakultet: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.ffzg.unizg.hr/>
+- Filozofski fakultet: dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.ffzg.unizg.hr/api/downloads/2a50a5cf-8bf9-4ca5-a569-3ed4216181b1?filename=FF_kalendar_2026-2027.pdf>
+- Filozofski fakultet: dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.ffzg.unizg.hr/api/downloads/69eb6ec1-2d0d-40ce-a202-6aeefe936a7d?filename=odluka%20-%20akademski%20kalendar%202026-27.pdf>
+- Fakultet građevinarstva, arhitekture i geodezije u Splitu: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://gradst.unist.hr/ustroj-fakulteta/referada>
+- Fakultet građevinarstva, arhitekture i geodezije u Splitu: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://gradst.unist.hr/ustroj-fakulteta/referada/kalendar-nastavne-djelatnosti>
+- Fakultet građevinarstva, arhitekture i geodezije u Splitu: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://gradst.unist.hr/ustroj-fakulteta/referada/zavrsni-i-diplomski-rad>
+- Fakultet građevinarstva, arhitekture i geodezije u Splitu: dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT). <https://gradst.unist.hr/Portals/9/docs/Referada/Ispitni_rokovi/Kalendar%20nastavne%20djelatnosti_%202026-2027-FGAG-Kolegij-novo.pdf?ver=dfzetdSklI6iVuVJcWMuJA%3d%3d>
 - Fakultet građevinarstva, arhitekture i geodezije u Splitu: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 6; pogledaj stranicu fakulteta.
 - Fakultet hrvatskih studija: skenirani dokument bez jednoznačno očitanog datuma predaje rada. <https://www.fhs.unizg.hr/_news/45662/5.3.%20odluka_prijave%20diplomskih%20radova.pdf>
 - Fakultet hrvatskih studija: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 6; pogledaj stranicu fakulteta.
 - Odjel za fiziku, Sveučilište u Osijeku: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 4; pogledaj stranicu fakulteta.
-- Fakultet za fiziku u Rijeci: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 14; pogledaj stranicu fakulteta.
-- Fakultet kemijskog inženjerstva i tehnologije: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 6; pogledaj stranicu fakulteta.
+- Fakultet za fiziku u Rijeci: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://phy.uniri.hr/nastava/kalendar-nastave/>
+- Fakultet za fiziku u Rijeci: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://phy.uniri.hr/nastava/raspored-sati/>
+- Fakultet za fiziku u Rijeci: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://phy.uniri.hr/nastava/zavrsni-i-diplomski-radovi/>
+- Fakultet za fiziku u Rijeci: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://phy.uniri.hr/>
+- Fakultet za fiziku u Rijeci: dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT). <https://phy.uniri.hr/wp-content/uploads/2026/09/Kalendar-nastave-2026_2027.pdf>
+- Fakultet za fiziku u Rijeci: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 4; pogledaj stranicu fakulteta.
+- Fakultet kemijskog inženjerstva i tehnologije: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.fkit.unizg.hr/studenti>
+- Fakultet kemijskog inženjerstva i tehnologije: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.fkit.unizg.hr/>
+- Fakultet kemijskog inženjerstva i tehnologije: dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.fkit.unizg.hr/_download/repository/Kalendar_nastave_2026-2027[1].pdf>
+- Fakultet za menadžment u turizmu i ugostiteljstvu, Opatija: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://fthm.uniri.hr/studenti/sveucilisni-prijediplomski-studij/kalendar-nastave/>
+- Fakultet za menadžment u turizmu i ugostiteljstvu, Opatija: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://fthm.uniri.hr/studenti/sveucilisni-diplomski-studij/kalendar-nastave/>
+- Fakultet za menadžment u turizmu i ugostiteljstvu, Opatija: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://fthm.uniri.hr/>
+- Fakultet za menadžment u turizmu i ugostiteljstvu, Opatija: dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT). <https://fthm.uniri.hr/wp-content/uploads/2026/04/Kalendar-nastave-26_27.pdf>
 - Fakultet za odgojne i obrazovne znanosti Osijek: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 7; pogledaj stranicu fakulteta.
-- Fakultet za odgojne i obrazovne znanosti, Pula: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 4; pogledaj stranicu fakulteta.
-- Fakultet za forenzičke znanosti: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 2; pogledaj stranicu fakulteta.
+- Fakultet za odgojne i obrazovne znanosti, Pula: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://fooz.unipu.hr/>
+- Fakultet za forenzičke znanosti: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://forenzika.unist.hr/studenti/upute-za-obranu-diplomskih-radova/>
+- Fakultet za forenzičke znanosti: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://forenzika.unist.hr/>
+- Fakultet za forenzičke znanosti: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 1; pogledaj stranicu fakulteta.
 - Fakultet prometnih znanosti: stranica o rokovima bez jednoznačnog datuma predaje rada. <https://www.fpz.unizg.hr/hr/studiranje-na-fpz/zavrsni-rad/>
 - Fakultet prometnih znanosti: stranica o rokovima bez jednoznačnog datuma predaje rada. <https://www.fpz.unizg.hr/hr/studiranje-na-fpz/diplomski-rad/>
 - Fakultet prometnih znanosti: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 1; pogledaj stranicu fakulteta.
-- Fakultet političkih znanosti: stranica o rokovima bez jednoznačnog datuma predaje rada. <https://www.fpzg.unizg.hr/studenti/obrane_diplomskih_radova>
-- Fakultet političkih znanosti: skenirani dokument bez jednoznačno očitanog datuma predaje rada. <https://www.fpzg.unizg.hr/_download/repository/Odluka_rokovi%20prijave%20i%20obrane%20zavr%C5%A1nih%20radova%202026-27.pdf>
-- Fakultet političkih znanosti: odlomak možda sadrži osobne podatke. <https://www.fpzg.unizg.hr/_download/repository/Odluka_rokovi%20prijave%20i%20obrane%20diplomskih%20radova%202026-27.pdf>
-- Fakultet strojarstva i brodogradnje: dokument o rokovima bez jednoznačnog datuma predaje rada. <https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/2026/4_-_odl._FV_-_plan_obrane_zavrsnih_radova_prijediplomskih_studija_ak.god._2026.2027..pdf>
-- Fakultet strojarstva i brodogradnje: dokument o rokovima bez jednoznačnog datuma predaje rada. <https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/2026/5_-_odl._FV_-_plan_obrane_diplomskih_radova.pdf>
+- Fakultet političkih znanosti: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.fpzg.unizg.hr/studenti/obrane_diplomskih_radova>
+- Fakultet političkih znanosti: dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.fpzg.unizg.hr/_download/repository/Odluka_rokovi%20prijave%20i%20obrane%20zavr%C5%A1nih%20radova%202026-27.pdf>
+- Fakultet političkih znanosti: dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.fpzg.unizg.hr/_download/repository/Odluka_rokovi%20prijave%20i%20obrane%20diplomskih%20radova%202026-27.pdf>
+- Fakultet strojarstva i brodogradnje: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.fsb.unizg.hr/index.php?alias=diplomski_ispiti>
+- Fakultet strojarstva i brodogradnje: dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/2026/4_-_odl._FV_-_plan_obrane_zavrsnih_radova_prijediplomskih_studija_ak.god._2026.2027..pdf>
+- Fakultet strojarstva i brodogradnje: dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/2026/5_-_odl._FV_-_plan_obrane_diplomskih_radova.pdf>
 - Fakultet turizma i ruralnog razvoja u Požegi: dokument o rokovima bez jednoznačnog datuma predaje rada. <https://www.ftrr.hr/images/Dokumenti/2026/15-10/Odluka_o_prihva%C4%87anju_rokova_za_prijavu_i_obranu_zavr%C5%A1nih_radova_za_26-27.pdf>
 - Fakultet turizma i ruralnog razvoja u Požegi: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 36; pogledaj stranicu fakulteta.
-- Fakultet zdravstvenih studija u Rijeci: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 2; pogledaj stranicu fakulteta.
-- Geodetski fakultet: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 2; pogledaj stranicu fakulteta.
+- Fakultet zdravstvenih studija u Rijeci: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.fzsri.uniri.hr/>
+- Geodetski fakultet: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.geof.unizg.hr/diplomski-radovi/>
+- Geodetski fakultet: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.geof.unizg.hr/>
 - Geotehnički fakultet: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 10; pogledaj stranicu fakulteta.
+- Građevinski fakultet: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.grad.unizg.hr/>
 - Građevinski fakultet u Rijeci: odlomak možda sadrži osobne podatke. <https://gradri.uniri.hr/student-info/zavrsni-diplomski-radovi/>
 - Građevinski fakultet u Rijeci: odlomak možda sadrži osobne podatke; stupac uz predaju rada spominje i drugi korak (prijava, obrana, zahtjev). <https://gradri.uniri.hr/student-info/kalendar-nastave/>
-- Građevinski i arhitektonski fakultet Osijek: stranica o rokovima bez jednoznačnog datuma predaje rada. <https://www.gfos.unios.hr/diplomski-radovi>
-- Građevinski i arhitektonski fakultet Osijek: dokument o rokovima bez jednoznačnog datuma predaje rada. <https://www.gfos.unios.hr/download/termini-obrana-rujan.pdf>
+- Građevinski i arhitektonski fakultet Osijek: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.gfos.unios.hr/diplomski-radovi>
+- Građevinski i arhitektonski fakultet Osijek: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.gfos.unios.hr/zavrsni-radovi>
+- Građevinski i arhitektonski fakultet Osijek: dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.gfos.unios.hr/download/termini-obrana-rujan.pdf>
 - Građevinski i arhitektonski fakultet Osijek: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 3; pogledaj stranicu fakulteta.
-- Grafički fakultet: stranica o rokovima bez jednoznačnog datuma predaje rada. <https://www.grf.unizg.hr/category/referada/>
-- Hrvatsko katoličko sveučilište: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 13; pogledaj stranicu fakulteta.
-- Fakultet informatike i digitalnih tehnologija, Rijeka: odlomak možda sadrži osobne podatke. <https://www.inf.uniri.hr/images/nastava/zavrsni_diplomski/ZR_2027_-_uputa_o_rokovima.pdf>
-- Fakultet informatike i digitalnih tehnologija, Rijeka: odlomak možda sadrži osobne podatke. <https://www.inf.uniri.hr/images/nastava/zavrsni_diplomski/DR_2027_-_uputa_o_rokovima.pdf>
+- Grafički fakultet: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.grf.unizg.hr/category/referada/>
+- Grafički fakultet: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.grf.unizg.hr/akademski-kalendar/>
+- Grafički fakultet: dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.grf.unizg.hr/wp-content/uploads/2026/07/Akademski-kalendar-2026_27.pdf>
+- Hrvatsko katoličko sveučilište: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.unicath.hr/aktivnosti-profesora>
+- Hrvatsko katoličko sveučilište: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.unicath.hr/o-sveucilistu/dokumenti/strateski-dokumenti-sveucilista>
+- Hrvatsko katoličko sveučilište: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.unicath.hr/>
+- Hrvatsko katoličko sveučilište: dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.unicath.hr/sites/default/files/2026-09/Akademski%20kalendar%202026-2027_web.pdf>
+- Fakultet informatike i digitalnih tehnologija, Rijeka: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.inf.uniri.hr/nastava/kalendar-nastave>
+- Fakultet informatike i digitalnih tehnologija, Rijeka: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.inf.uniri.hr/nastava/zavrsni-i-diplomski-radovi>
+- Fakultet informatike i digitalnih tehnologija, Rijeka: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.inf.uniri.hr/studiji/doktorski-studij/pravilnik-i-program>
+- Fakultet informatike i digitalnih tehnologija, Rijeka: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.inf.uniri.hr/>
+- Fakultet informatike i digitalnih tehnologija, Rijeka: dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.inf.uniri.hr/images/nastava/kalendar/Kalendar_nastave_2026_2027.pdf>
+- Fakultet informatike i digitalnih tehnologija, Rijeka: dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.inf.uniri.hr/images/nastava/zavrsni_diplomski/ZR_2027_-_uputa_o_rokovima.pdf>
+- Fakultet informatike i digitalnih tehnologija, Rijeka: dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.inf.uniri.hr/images/nastava/zavrsni_diplomski/DR_2027_-_uputa_o_rokovima.pdf>
 - Istarsko veleučilište (Universita Istriana), Pula: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 10; pogledaj stranicu fakulteta.
-- Katolički bogoslovni fakultet: stranica o rokovima bez jednoznačnog datuma predaje rada. <https://www.kbf.unizg.hr/studenti-i-studiranje/prijediplomski-i-diplomski-studij/ispiti/>
-- Katolički bogoslovni fakultet: stranica o rokovima bez jednoznačnog datuma predaje rada. <https://www.kbf.unizg.hr/studenti-i-studiranje/prijediplomski-i-diplomski-studij/icg-zavrsni-rad-i-zavrsni-ispit/>
+- Katolički bogoslovni fakultet: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.kbf.unizg.hr/studenti-i-studiranje/prijediplomski-i-diplomski-studij/ispiti/>
+- Katolički bogoslovni fakultet: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.kbf.unizg.hr/studenti-i-studiranje/prijediplomski-i-diplomski-studij/icg-zavrsni-rad-i-zavrsni-ispit/>
+- Katolički bogoslovni fakultet: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.kbf.unizg.hr/studenti-i-studiranje/prijediplomski-i-diplomski-studij/kalendar-nastave-ispita/>
+- Katolički bogoslovni fakultet: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.kbf.unizg.hr/studenti-i-studiranje/prijediplomski-i-diplomski-studij/fts-diplomski-rad-i-diplomski-ispit/>
+- Katolički bogoslovni fakultet: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.kbf.unizg.hr/studenti-i-studiranje/prijediplomski-i-diplomski-studij/rpk3-zavrsni-rad-2/>
+- Katolički bogoslovni fakultet: dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.kbf.unizg.hr/wp-content/uploads/2026/08/Kalendar-nastave-i-ispita_2026-2027_jednolist.pdf>
 - Katolički bogoslovni fakultet: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 14; pogledaj stranicu fakulteta.
-- Odjel za kemiju, Sveučilište u Osijeku: stupac uz predaju rada spominje i drugi korak (prijava, obrana, zahtjev). <https://www.kemija.unios.hr/zavrsetak-studija/>
-- Kineziološki fakultet: stranica o rokovima bez jednoznačnog datuma predaje rada. <https://www.kif.unizg.hr/studiji/sveucilisni_studiji/diplomski_rad>
+- Katolički bogoslovni fakultet u Splitu: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.kbf.unist.hr/>
+- Odjel za kemiju, Sveučilište u Osijeku: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.kemija.unios.hr/zavrsetak-studija/>
+- Odjel za kemiju, Sveučilište u Osijeku: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.kemija.unios.hr/odbor-za-zavrsne-i-diplomske-ispite/>
+- Odjel za kemiju, Sveučilište u Osijeku: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.kemija.unios.hr/sveucilisni-diplomski-studij-kemija-smjer-nastavnicki/>
+- Odjel za kemiju, Sveučilište u Osijeku: dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.kemija.unios.hr/wp-content/uploads/2026/07/nastavni-kalendar-20262027.pdf>
+- Kineziološki fakultet: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.kif.unizg.hr/studiji/sveucilisni_studiji/diplomski_rad>
+- Kineziološki fakultet: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.kif.unizg.hr/scit/studiji/preddiplomski_studij/izvanredni_preddiplomski_strucni_studij/zavrsni_ispit>
+- Kineziološki fakultet: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.kif.unizg.hr/scit/studiji/preddiplomski_studij/redoviti_preddiplomski_strucni_studij/zavrsni_ispit>
 - Kineziološki fakultet: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 1; pogledaj stranicu fakulteta.
 - Kineziološki fakultet Osijek: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 3; pogledaj stranicu fakulteta.
-- Kemijsko-tehnološki fakultet u Splitu: stranica o rokovima bez jednoznačnog datuma predaje rada. <https://www.ktf.unist.hr/za-studente/referada_menu/datumi-obrana-zavr%C5%A1nih-i-diplomskih-radova>
-- Kemijsko-tehnološki fakultet u Splitu: stranica o rokovima bez jednoznačnog datuma predaje rada. <https://www.ktf.unist.hr/za-studente/referada_menu/datumi-obrana-zavr%C5%A1nih-i-diplomskih-radova/9506-vizija-kemijsko-tehnolo%C5%A1kog-fakulteta>
+- Kineziološki fakultet u Splitu: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://web.kifst.unist.hr/studenti/kalendar-nastave/>
+- Kineziološki fakultet u Splitu: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://web.kifst.unist.hr/>
+- Kemijsko-tehnološki fakultet u Splitu: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.ktf.unist.hr/za-studente/referada_menu/datumi-obrana-zavr%C5%A1nih-i-diplomskih-radova>
+- Kemijsko-tehnološki fakultet u Splitu: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.ktf.unist.hr/za-studente/referada_menu/datumi-obrana-zavr%C5%A1nih-i-diplomskih-radova/9506-vizija-kemijsko-tehnolo%C5%A1kog-fakulteta>
+- Sveučilište Libertas: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.libertas.hr/>
 - Fakultet za matematiku u Rijeci: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 9; pogledaj stranicu fakulteta.
-- Medicinski fakultet Osijek: stranica o rokovima bez jednoznačnog datuma predaje rada. <https://www.mefos.unios.hr/index.php/hr/studenti/zavrsetak-studija>
-- Medicinski fakultet Osijek: dokument o rokovima bez jednoznačnog datuma predaje rada. <https://www.mefos.unios.hr/images/studenti/zavrsetak-studija/05102026/datum-predaje-materijala-na-ozzid-2026-27.pdf>
+- Fakultet primijenjene matematike i informatike (Osijek): početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.mathos.unios.hr/>
+- Medicinski fakultet u Rijeci: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://medri.uniri.hr/>
+- Medicinski fakultet: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://mef.unizg.hr/>
+- Medicinski fakultet Osijek: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.mefos.unios.hr/index.php/hr/studenti/zavrsetak-studija>
+- Medicinski fakultet Osijek: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.mefos.unios.hr/index.php/hr/studijski-programi/akademski-kalendar>
+- Medicinski fakultet Osijek: dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.mefos.unios.hr/images/studenti/zavrsetak-studija/05102026/datum-predaje-materijala-na-ozzid-2026-27.pdf>
+- Medicinski fakultet Osijek: dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.mefos.unios.hr/images/studijski_programi/Akademski_kalendari/2026_2027_nastavni_kalendar.pdf>
 - Medicinski fakultet Osijek: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 2; pogledaj stranicu fakulteta.
-- Medicinski fakultet u Splitu: početna stranica nije dostupna (prazan odgovor). <https://neuron.mefst.hr/>
-- Međimursko veleučilište u Čakovcu: stranica o rokovima bez jednoznačnog datuma predaje rada. <https://www.mev.hr/studenti/zavrsni-rad/>
-- Muzička akademija: početna stranica nije dostupna (HTTP 503). <https://www.muza.unizg.hr/>
+- Medicinski fakultet u Splitu: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://neuron.mefst.hr/>
+- Međimursko veleučilište u Čakovcu: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.mev.hr/studenti/zavrsni-rad/>
+- Međimursko veleučilište u Čakovcu: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.mev.hr/studenti/kalendar-nastave/>
+- Muzička akademija: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.muza.unizg.hr/>
 - Teološki fakultet Matija Vlačić Ilirik: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 3; pogledaj stranicu fakulteta.
-- Fakultet zdravstvenih znanosti (Split): stranica o rokovima bez jednoznačnog datuma predaje rada. <https://fzz.unist.hr/studiji-i-studenti/zavrsni-i-diplomski-rad/odluka-o-terminima-ispitnih-rokova-za-pristup-obrani-zavrsnih-i-diplomskih-radova-u-akademskoj-godini-2026-2027>
-- Fakultet zdravstvenih znanosti (Split): stranica o rokovima bez jednoznačnog datuma predaje rada. <https://fzz.unist.hr/studiji-i-studenti/zavrsni-i-diplomski-rad>
-- Fakultet zdravstvenih znanosti (Split): skenirani dokument bez jednoznačno očitanog datuma predaje rada. <https://fzz.unist.hr/Portals/0/adam/Documents/82aXxsd2R0qLvnHzJ4Yohg/Files/Odluka%20o%20ispitnim%20rokovima%20za%20zavr%C5%A1ne%20i%20diplomske%20radove%202026_2027.pdf>
+- Sveučilišni odjel za stručne studije (Split): stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.oss.unist.hr/odjel/kalendar-nastavne-aktivnosti>
+- Sveučilišni odjel za stručne studije (Split): stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.oss.unist.hr/studenti/dokumenti/pravilnici-za-zavrsne-diplomske-radove-i-praksu>
+- Sveučilišni odjel za stručne studije (Split): početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.oss.unist.hr/>
+- Sveučilišni odjel za stručne studije (Split): dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.oss.unist.hr/Portals/0/adam/Contents/tS3-waylXkKf1zcUs4e_pg/Text/SOSS_Kalendar%20nastave%20u%20ak%20god%202026_2027.pdf>
+- Fakultet zdravstvenih znanosti (Split): stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://fzz.unist.hr/studiji-i-studenti/zavrsni-i-diplomski-rad/odluka-o-terminima-ispitnih-rokova-za-pristup-obrani-zavrsnih-i-diplomskih-radova-u-akademskoj-godini-2026-2027>
+- Fakultet zdravstvenih znanosti (Split): stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://fzz.unist.hr/studiji-i-studenti/zavrsni-i-diplomski-rad>
+- Fakultet zdravstvenih znanosti (Split): stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://fzz.unist.hr/nastavnici-i-nastava/organizacija-nastave/kalendar-nastave>
+- Fakultet zdravstvenih znanosti (Split): stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://fzz.unist.hr/nastavnici-i-nastava/organizacija-nastave/kalendar-nastave/kalendar-nastavne-djelatnosti>
+- Fakultet zdravstvenih znanosti (Split): dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT). <https://fzz.unist.hr/Portals/0/adam/Documents/82aXxsd2R0qLvnHzJ4Yohg/Files/Odluka%20o%20ispitnim%20rokovima%20za%20zavr%C5%A1ne%20i%20diplomske%20radove%202026_2027.pdf>
+- Fakultet zdravstvenih znanosti (Split): dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT). <https://fzz.unist.hr/Portals/0/adam/ContentBlocks/Ti2AIXLOqUWZfzW_DjJxVQ/Body/Nastava%20kalendarske%20godine%202026-2027.pdf>
 - Veleučilište PAR: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 4; pogledaj stranicu fakulteta.
 - Prehrambeno-biotehnološki fakultet: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 1; pogledaj stranicu fakulteta.
-- Prirodoslovno-matematički fakultet u Splitu: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 8; pogledaj stranicu fakulteta.
-- Pravni fakultet: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 4; pogledaj stranicu fakulteta.
-- Pravni fakultet u Rijeci: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 1; pogledaj stranicu fakulteta.
-- Prehrambeno-tehnološki fakultet Osijek: stranica o rokovima bez jednoznačnog datuma predaje rada. <https://www.ptfos.unios.hr/index.php/studenti/pravilnici-i-upute>
+- Pomorski fakultet u Rijeci: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.pfri.uniri.hr/>
+- Pomorski fakultet u Splitu: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.pfst.unist.hr/>
+- Prirodoslovno-matematički fakultet: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.pmf.unizg.hr/>
+- Prirodoslovno-matematički fakultet u Splitu: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.pmfst.unist.hr/kalendar/>
+- Prirodoslovno-matematički fakultet u Splitu: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.pmfst.unist.hr/obrane-diplomskih-i-zavrsnih-radova/>
+- Prirodoslovno-matematički fakultet u Splitu: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.pmfst.unist.hr/>
+- Prirodoslovno-matematički fakultet u Splitu: dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.pmfst.unist.hr/wp-content/uploads/2026/07/kalendar-nastave-2026-2027-standardni-nastavni-model.pdf>
+- Prirodoslovno-matematički fakultet u Splitu: dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.pmfst.unist.hr/wp-content/uploads/2026/09/kalendar-nastave-2026-2027-model-integrirane-nastave-i-kon.-vrjednovanja-studenata.pdf>
+- Pravni fakultet: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.pravo.unizg.hr/fakultet/akademski-kalendar/>
+- Pravni fakultet: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.pravo.unizg.hr/studenti/zavrsni-diplomski-rad/>
+- Pravni fakultet: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.pravo.unizg.hr/>
+- Pravni fakultet: dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.pravo.unizg.hr/wp-content/uploads/2026/07/Akademski-kalendar-2026-27.pdf>
+- Pravni fakultet: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 3; pogledaj stranicu fakulteta.
+- Pravni fakultet Osijek: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.pravos.unios.hr/>
+- Pravni fakultet u Rijeci: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://pravri.uniri.hr/studiji/>
+- Pravni fakultet u Rijeci: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://pravri.uniri.hr/studiji/knjiznica/repozitorij-diplomskih-i-zavrsnih-radova/>
+- Pravni fakultet u Rijeci: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://pravri.uniri.hr/>
+- Pravni fakultet u Rijeci: dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT). <https://pravri.uniri.hr/wp-content/uploads/2026/06/Akalendar26.pdf>
+- Prehrambeno-tehnološki fakultet Osijek: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.ptfos.unios.hr/index.php/studenti/pravilnici-i-upute>
+- Prehrambeno-tehnološki fakultet Osijek: dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.ptfos.unios.hr/images/dokumenti/studenti/Odluke-pravilnici-upute/Odluke/odluka-o-nastavnom-kalendaru-za-ak-g--2026-2027.pdf>
 - Prehrambeno-tehnološki fakultet Osijek: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 2; pogledaj stranicu fakulteta.
-- Poslovno veleučilište Zagreb: stranica o rokovima bez jednoznačnog datuma predaje rada. <https://pvzg.hr/za-studente/raspored-i-nastavni-plan/>
+- Poslovno veleučilište Zagreb: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://pvzg.hr/za-studente/raspored-i-nastavni-plan/>
+- Poslovno veleučilište Zagreb: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://pvzg.hr/za-studente/zavrsni-rad-diplomski-rad/>
 - Poslovno veleučilište Zagreb: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 2; pogledaj stranicu fakulteta.
-- Rudarsko-geološko-naftni fakultet: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 2; pogledaj stranicu fakulteta.
-- Tehnički fakultet u Rijeci: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 5; pogledaj stranicu fakulteta.
-- Veleučilište RRiF: stranica je nedostupna (robots.txt vraća HTTP 503). <https://rvs.hr/hr/studij/prijediplomski-studij/kalendar-nastave/>
-- Veleučilište RRiF: stranica je nedostupna (robots.txt vraća HTTP 503). <https://rvs.hr/hr/studij/diplomski-studij/kalendar-nastave/>
-- Veleučilište RRiF: stranica je nedostupna (robots.txt vraća HTTP 503). <https://rvs.hr/hr/studij/prijediplomski-studij/zavrsni-rad/>
-- Veleučilište RRiF: stranica je nedostupna (robots.txt vraća HTTP 503). <https://rvs.hr/hr/studij/diplomski-studij/diplomski-rad/>
-- Veleučilište RRiF: početna stranica nije dostupna (robots.txt vraća HTTP 503). <https://rvs.hr/>
-- Stomatološki fakultet: stranica o rokovima bez jednoznačnog datuma predaje rada. <https://www.sfzg.unizg.hr/studiji/sveucilisni_integrirani_studij/diplomski_rad>
-- Stomatološki fakultet: stranica o rokovima bez jednoznačnog datuma predaje rada. <https://www.sfzg.unizg.hr/studenti/referada/diplomski_rad>
+- Rudarsko-geološko-naftni fakultet: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.rgn.unizg.hr/hr/naslovnica/rgnf/kalendar-akademski-kalendar>
+- Rudarsko-geološko-naftni fakultet: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.rgn.unizg.hr/hr/studiji/preddiplomski-studij/zavrsni-radovi/upute-i-predlosci>
+- Rudarsko-geološko-naftni fakultet: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.rgn.unizg.hr/hr/studiji/studenti-i-nastavnici/studentska-referada/upute-pravilnici-i-odluke>
+- Rudarsko-geološko-naftni fakultet: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.rgn.unizg.hr/>
+- Rudarsko-geološko-naftni fakultet: dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.rgn.unizg.hr/images/akademski_kalendar/26-27/Akademski_kalendar_RGNf_2026-2027.pdf>
+- Rudarsko-geološko-naftni fakultet: dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.rgn.unizg.hr/images/akademski_kalendar/26-27/Sveu%C4%8Dili%C5%A1ni_Akademski_kalendar_2026_2027.pdf>
+- Rudarsko-geološko-naftni fakultet: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 1; pogledaj stranicu fakulteta.
+- Tehnički fakultet u Rijeci: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://riteh.uniri.hr/>
+- Veleučilište RRiF: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://rvs.hr/hr/studij/prijediplomski-studij/kalendar-nastave/>
+- Veleučilište RRiF: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://rvs.hr/hr/studij/diplomski-studij/kalendar-nastave/>
+- Veleučilište RRiF: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://rvs.hr/hr/studij/prijediplomski-studij/zavrsni-rad/>
+- Veleučilište RRiF: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://rvs.hr/hr/studij/diplomski-studij/diplomski-rad/>
+- Veleučilište RRiF: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://rvs.hr/>
+- Stomatološki fakultet: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.sfzg.unizg.hr/studiji/sveucilisni_integrirani_studij/diplomski_rad>
+- Stomatološki fakultet: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.sfzg.unizg.hr/studenti/referada/diplomski_rad>
+- Stomatološki fakultet: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.sfzg.unizg.hr/studenti/akademski_kalendar>
+- Stomatološki fakultet: dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.sfzg.unizg.hr/_images/50340341/Akademski%20kalendar%202026-2027%20SFZG.pdf>
 - Stomatološki fakultet: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 2; pogledaj stranicu fakulteta.
-- Tehnički fakultet u Puli: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 3; pogledaj stranicu fakulteta.
+- Fakultet šumarstva i drvne tehnologije: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.sumfak.unizg.hr/hr/studiji/studij-sumarstva/preddiplomski/akademski-kalendar/>
+- Fakultet šumarstva i drvne tehnologije: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.sumfak.unizg.hr/hr/studiji/studij-sumarstva/diplomski-smjer-uzgajanje-i-uredjivanje-suma-s-lovnim-gospodarenjem/akademski-kalendar/>
+- Fakultet šumarstva i drvne tehnologije: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.sumfak.unizg.hr/>
+- Fakultet šumarstva i drvne tehnologije: dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.sumfak.unizg.hr/site/assets/files/3749/akademski_kalendar_2026_2027.pdf>
+- Fakultet šumarstva i drvne tehnologije: dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.sumfak.unizg.hr/site/assets/files/3749/akademski_kalendar_2026_2027-1.pdf>
+- Tehnički fakultet u Puli: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://tfpu.unipu.hr/>
+- Tehničko veleučilište u Zagrebu: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.tvz.hr/akademski-kalendar/>
+- Tehničko veleučilište u Zagrebu: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.tvz.hr/bs/akademski-kalendar-bs/>
+- Tehničko veleučilište u Zagrebu: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.tvz.hr/>
 - Akademija za umjetnost i kulturu u Osijeku: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 1; pogledaj stranicu fakulteta.
 - Učiteljski fakultet u Rijeci: stranica o rokovima bez jednoznačnog datuma predaje rada. <https://ufri.uniri.hr/studiranje/studenti/>
 - Učiteljski fakultet u Rijeci: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 2; pogledaj stranicu fakulteta.
-- Učiteljski fakultet: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 3; pogledaj stranicu fakulteta.
+- Učiteljski fakultet: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.ufzg.unizg.hr/savjetovaliste-za-studente/>
+- Učiteljski fakultet: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.ufzg.unizg.hr/studenti-s-invaliditetom/>
+- Učiteljski fakultet: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.ufzg.unizg.hr/nadolazece-obrane-zavrsnih-i-diplomskih-radova/>
+- Učiteljski fakultet: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.ufzg.unizg.hr/>
+- Učiteljski fakultet: dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.ufzg.unizg.hr/wp-content/uploads/2026/09/Akademski-kalendar_-UF_2026_2027.pdf>
 - Umjetnička akademija u Splitu: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 2; pogledaj stranicu fakulteta.
-- Sveučilište u Dubrovniku: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 4; pogledaj stranicu fakulteta.
-- Sveučilište Sjever: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 10; pogledaj stranicu fakulteta.
-- Veterinarski fakultet: stranica o rokovima bez jednoznačnog datuma predaje rada. <https://www.vef.unizg.hr/studiranje/integrirani-preddiplomski-i-diplomski-sveucilisni-studij/diplomski-rad/>
-- Veterinarski fakultet: stranica o rokovima bez jednoznačnog datuma predaje rada. <https://www.vef.unizg.hr/referada/ispitni-rokovi/rokovi-zavrsnog-ispita-u-zimskom-semestru-akademske-godine-2026-2027-za-sveucilisni-integrirani-prijediplomski-i-diplomski-studij-veterinarska-medicina/>
+- Sveučilište u Dubrovniku: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.unidu.hr/>
+- Sveučilište Sjever: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.unin.hr/kalendar-nastave/>
+- Sveučilište Sjever: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.unin.hr/kalendar-nastave-diplomski-studiji/>
+- Sveučilište Sjever: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.unin.hr/2020/06/diplomski-rad/>
+- Sveučilište Sjever: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.unin.hr/category/diplomski-rad/>
+- Sveučilište Sjever: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.unin.hr/>
+- Sveučilište Sjever: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 1; pogledaj stranicu fakulteta.
+- Sveučilište u Zadru: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.unizd.hr/studiji-i-studenti/akademski-kalendar>
+- Sveučilište u Zadru: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.unizd.hr/studiji-i-studenti/akademski-kalendar/kalendar-nastavnih-aktivnosti>
+- Sveučilište u Zadru: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.unizd.hr/>
+- Sveučilište u Zadru: dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.unizd.hr/Portals/0/docs/akkalendari/2026_27_Kalendar_nastavnih_aktivnosti_20260529.pdf?ver=F1sQrL0NkqyFCRgUUSjbbg%3d%3d>
+- Veterinarski fakultet: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.vef.unizg.hr/studiranje/integrirani-preddiplomski-i-diplomski-sveucilisni-studij/diplomski-rad/>
+- Veterinarski fakultet: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.vef.unizg.hr/referada/ispitni-rokovi/rokovi-zavrsnog-ispita-u-zimskom-semestru-akademske-godine-2026-2027-za-sveucilisni-integrirani-prijediplomski-i-diplomski-studij-veterinarska-medicina/>
+- Veterinarski fakultet: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.vef.unizg.hr/studiranje/integrirani-preddiplomski-i-diplomski-sveucilisni-studij/kalendar-nastave/>
 - Veterinarski fakultet: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 1; pogledaj stranicu fakulteta.
-- Veleučilište Marko Marulić u Kninu: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 1; pogledaj stranicu fakulteta.
-- Veleučilište u Rijeci: dokument o rokovima bez jednoznačnog datuma predaje rada. <https://www.veleri.hr/sites/default/files/2025-11/2.Odluka-o-Terminskom-planu-zavrsnih-i-diplomskih-radova-i-Terminski-plan-zavrsnih-i-diplomskih-radova.pdf>
+- Veleučilište Marko Marulić u Kninu: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.veleknin.hr/>
+- Veleučilište u Rijeci: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.veleri.hr/hr/zavrsni-diplomski-rad>
+- Veleučilište u Rijeci: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.veleri.hr/>
+- Veleučilište u Rijeci: dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.veleri.hr/sites/default/files/2025-11/2.Odluka-o-Terminskom-planu-zavrsnih-i-diplomskih-radova-i-Terminski-plan-zavrsnih-i-diplomskih-radova.pdf>
 - Veleučilište u Rijeci: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 2; pogledaj stranicu fakulteta.
 - Sveučilište VERN': stranica o rokovima bez jednoznačnog datuma predaje rada. <https://vern.hr/prijediplomski/odnosi-s-javnoscu-i-studij-medija/>
 - Sveučilište VERN': dokument o rokovima bez jednoznačnog datuma predaje rada. <https://vern.hr/wp-content/uploads/2026/10/TERMINI-OBRANA-ZAVRSNIH-RADOVA-U-AKADEMSKOJ-GODINI-2026_27.pdf>
@@ -296,42 +530,156 @@ Alat ovdje nije ništa pretpostavio.
 - Veleučilište Lavoslav Ružička u Vukovaru: stranica o rokovima bez jednoznačnog datuma predaje rada. <https://www.vevu.hr/studij-trgovine/zavrsni-rad/>
 - Veleučilište u Križevcima: stranica o rokovima bez jednoznačnog datuma predaje rada. <https://www.vguk.hr/hr/1919/Zavr%C5%A1ni+rad+-+ispitni+rokovi>
 - Veleučilište u Križevcima: stranica o rokovima bez jednoznačnog datuma predaje rada. <https://www.vguk.hr/hr/1921/Diplomski+rad+-+ispitni+rokovi>
-- Veleučilište Hrvatsko zagorje Krapina: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 1; pogledaj stranicu fakulteta.
+- Veleučilište Hrvatsko zagorje Krapina: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.vhzk.hr/Static.aspx?categoryId=76&staticId=82>
+- Veleučilište Hrvatsko zagorje Krapina: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.vhzk.hr/>
+- Veleučilište kriminalistike i javne sigurnosti: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://policijska-akademija.gov.hr/>
 - Veleučilište Nikola Tesla u Gospiću: stranica o rokovima bez jednoznačnog datuma predaje rada. <https://velegs-nikolatesla.hr/obrane-zavrsnih-radova-u-rujnu-poslovni-odjel-poduzetnistvo-u-turizmu/>
 - Veleučilište Nikola Tesla u Gospiću: stranica o rokovima bez jednoznačnog datuma predaje rada. <https://velegs-nikolatesla.hr/obrane-zavrsnih-radova-u-rujnu-upravni-odjel-4/>
 - Veleučilište Ivanić-Grad: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 4; pogledaj stranicu fakulteta.
-- Veleučilište suvremenih informacijskih tehnologija: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 1; pogledaj stranicu fakulteta.
+- Veleučilište suvremenih informacijskih tehnologija: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.vsite.hr/>
 - Veleučilište studija sigurnosti: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 1; pogledaj stranicu fakulteta.
-- Veleučilište u Bjelovaru: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 6; pogledaj stranicu fakulteta.
+- Veleučilište u Bjelovaru: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://vub.hr/akademski-kalendar/>
+- Veleučilište u Bjelovaru: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://vub.hr/mehatronika-zavrsni-rad/>
+- Veleučilište u Bjelovaru: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://vub.hr/sestrinstvo-zavrsni-rad/>
+- Veleučilište u Bjelovaru: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://vub.hr/>
+- Veleučilište u Bjelovaru: dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT). <https://vub.hr/wp-content/uploads/2026/04/7._Akademski-kalendar-2026._2027._signed.pdf>
+- Veleučilište u Bjelovaru: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 4; pogledaj stranicu fakulteta.
 - Veleučilište u Karlovcu: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 3; pogledaj stranicu fakulteta.
-- Veleučilište u Virovitici: stranica o rokovima bez jednoznačnog datuma predaje rada. <https://vuv.hr/nastava/zavrsni-rad/rokovi-za-zavrsne-radove/>
-- Veleučilište u Virovitici: odlomak možda sadrži osobne podatke; više datuma, raspon ili datum bez godine; nije jasno na koju se vrstu rada rok odnosi. <https://vuv.hr/smjernice-za-zavrsne-i-diplomske-radove-u-izvanrednim-situacijama/>
+- Veleučilište u Virovitici: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://vuv.hr/nastava/zavrsni-rad/rokovi-za-zavrsne-radove/>
+- Veleučilište u Virovitici: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://vuv.hr/smjernice-za-zavrsne-i-diplomske-radove-u-izvanrednim-situacijama/>
+- Veleučilište u Virovitici: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://vuv.hr/nastava/kalendar-nastave/>
+- Veleučilište u Virovitici: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://vuv.hr/nastava/zavrsni-rad/upute-i-pravilnik-o-zavrsnom-radu/>
+- Veleučilište u Virovitici: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://vuv.hr/nastava/zavrsni-rad/mentori-na-zavrsnom-radu/>
+- Veleučilište u Virovitici: dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT). <https://vuv.hr/wp-content/uploads/2026/10/RokoviZaZavrsneRadove_2026-2027.pdf>
+- Veleučilište u Virovitici: dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT). <https://vuv.hr/wp-content/uploads/2026/07/Kalendar-nastave-2026-2027.pdf>
 - Veleučilište u Virovitici: izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 1; pogledaj stranicu fakulteta.
-- Zagrebačka škola ekonomije i managementa: stranica o rokovima bez jednoznačnog datuma predaje rada. <https://zsem.hr/katedre/termini-obrana-zavrsnih-i-diplomskih-radova/>
-- Zdravstveno veleučilište: početna stranica nije dostupna (prazan odgovor). <https://www.zvu.hr/>
+- Veleučilište Velika Gorica: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://vvg.hr/studenti/>
+- Veleučilište Velika Gorica: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://vvg.hr/savjetovaliste-za-studente/>
+- Veleučilište Velika Gorica: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://vvg.hr/>
+- Veleučilište Velika Gorica: dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT). <https://vvg.hr/app/uploads/2026/06/AKADEMSKI-KALENDAR-NASTAVE-2026-2027.pdf>
+- Zagrebačka škola ekonomije i managementa: stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://zsem.hr/katedre/termini-obrana-zavrsnih-i-diplomskih-radova/>
+- Zdravstveno veleučilište: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.zvu.hr/>
 
-## 6. Nedostupno pri ovom pregledu (43)
+## 6. Nedostupno pri ovom pregledu (365)
 
 Nije dokaz da se išta promijenilo; alat će pokušati ponovno.
 
-- Akademija dramske umjetnosti: HTTP 403 (1)
+- Agromediteranski fakultet: mreža: UND_ERR_CONNECT_TIMEOUT (1)
+- Agronomski fakultet: mreža: UND_ERR_CONNECT_TIMEOUT (5)
+- Akademija dramske umjetnosti: mreža: CERT_HAS_EXPIRED (1)
+- Akademija dramske umjetnosti: mreža: UND_ERR_CONNECT_TIMEOUT (1)
 - Akademija dramske umjetnosti: robots.txt ne dopušta (9)
-- Akademija dramske umjetnosti: robots.txt vraća HTTP 503 (1)
-- Ekonomski fakultet: robots.txt vraća HTTP 503 (7)
+- Akademija likovnih umjetnosti: mreža: UND_ERR_CONNECT_TIMEOUT (5)
+- Akademija primijenjenih umjetnosti u Rijeci: mreža: UND_ERR_CONNECT_TIMEOUT (2)
+- Arhitektonski fakultet: mreža: UND_ERR_CONNECT_TIMEOUT (2)
+- Centar za poslijediplomske studije: mreža: UND_ERR_CONNECT_TIMEOUT (1)
+- EFFECTUS veleučilište: mreža: UND_ERR_CONNECT_TIMEOUT (1)
+- Edukacijsko-rehabilitacijski fakultet: mreža: UND_ERR_CONNECT_TIMEOUT (3)
+- Ekonomski fakultet u Osijeku: mreža: UND_ERR_CONNECT_TIMEOUT (1)
+- Ekonomski fakultet u Rijeci: mreža: UND_ERR_CONNECT_TIMEOUT (3)
+- Ekonomski fakultet u Splitu: mreža: UND_ERR_CONNECT_TIMEOUT (1)
+- Ekonomski fakultet: mreža: UND_ERR_CONNECT_TIMEOUT (7)
+- Fakultet agrobiotehničkih znanosti Osijek: mreža: UND_ERR_CONNECT_TIMEOUT (4)
+- Fakultet biotehnologije i razvoja lijekova, Rijeka: mreža: UND_ERR_CONNECT_TIMEOUT (1)
 - Fakultet dentalne medicine Rijeka: umjesto dokumenta vraćena je mrežna stranica (2)
-- Fakultet hrvatskih studija: HTTP 403 (1)
-- Fakultet primijenjene matematike i informatike (Osijek): robots.txt ne dopušta (6)
+- Fakultet ekonomije i turizma Dr. Mijo Mirković, Pula: mreža: UND_ERR_CONNECT_TIMEOUT (2)
+- Fakultet elektrotehnike i računarstva: mreža: UND_ERR_CONNECT_TIMEOUT (7)
+- Fakultet elektrotehnike, računarstva i informacijskih tehnologija Osijek: mreža: UND_ERR_CONNECT_TIMEOUT (4)
+- Fakultet filozofije i religijskih znanosti: mreža: UND_ERR_CONNECT_TIMEOUT (3)
+- Fakultet građevinarstva, arhitekture i geodezije u Splitu: mreža: UND_ERR_CONNECT_TIMEOUT (4)
+- Fakultet hrvatskih studija: mreža: UND_ERR_CONNECT_TIMEOUT (2)
+- Fakultet informatike i digitalnih tehnologija, Rijeka: mreža: UND_ERR_CONNECT_TIMEOUT (2)
+- Fakultet kemijskog inženjerstva i tehnologije: mreža: UND_ERR_CONNECT_TIMEOUT (2)
+- Fakultet organizacije i informatike: mreža: UND_ERR_CONNECT_TIMEOUT (5)
+- Fakultet političkih znanosti: mreža: UND_ERR_CONNECT_TIMEOUT (9)
+- Fakultet primijenjene matematike i informatike (Osijek): mreža: UND_ERR_CONNECT_TIMEOUT (6)
+- Fakultet prometnih znanosti: mreža: UND_ERR_CONNECT_TIMEOUT (1)
+- Fakultet strojarstva i brodogradnje: mreža: UND_ERR_CONNECT_TIMEOUT (8)
+- Fakultet za fiziku u Rijeci: mreža: UND_ERR_CONNECT_TIMEOUT (1)
+- Fakultet za forenzičke znanosti: mreža: UND_ERR_CONNECT_TIMEOUT (1)
 - Fakultet za logopediju Rijeka: umjesto dokumenta vraćena je mrežna stranica (1)
-- Filozofski fakultet: umjesto dokumenta vraćena je mrežna stranica (1)
-- Pravni fakultet Osijek: HTTP 500 (1)
-- Rudarsko-geološko-naftni fakultet: umjesto dokumenta vraćena je mrežna stranica (1)
-- Sveučilište Algebra Bernays: HTTP 403 (1)
-- Sveučilište u Dubrovniku: umjesto dokumenta vraćena je mrežna stranica (2)
-- Umjetnička akademija u Splitu: robots.txt vraća HTTP 503 (1)
-- Veleučilište RRiF: robots.txt vraća HTTP 503 (4)
-- Veleučilište u Bjelovaru: umjesto dokumenta vraćena je mrežna stranica (1)
+- Fakultet za menadžment u turizmu i ugostiteljstvu, Opatija: mreža: UND_ERR_CONNECT_TIMEOUT (2)
+- Fakultet za odgojne i obrazovne znanosti, Pula: mreža: UND_ERR_CONNECT_TIMEOUT (2)
+- Fakultet zdravstvenih studija u Rijeci: mreža: UND_ERR_CONNECT_TIMEOUT (1)
+- Fakultet zdravstvenih znanosti (Split): mreža: UND_ERR_CONNECT_TIMEOUT (3)
+- Fakultet znanosti o moru: mreža: UND_ERR_CONNECT_TIMEOUT (1)
+- Fakultet šumarstva i drvne tehnologije: mreža: UND_ERR_CONNECT_TIMEOUT (4)
+- Farmaceutsko-biokemijski fakultet: mreža: UND_ERR_CONNECT_TIMEOUT (1)
+- Filozofski fakultet Osijek: mreža: UND_ERR_CONNECT_TIMEOUT (11)
+- Filozofski fakultet u Rijeci: mreža: UND_ERR_CONNECT_TIMEOUT (8)
+- Filozofski fakultet: mreža: UND_ERR_CONNECT_TIMEOUT (11)
+- Geodetski fakultet: mreža: UND_ERR_CONNECT_TIMEOUT (2)
+- Grafički fakultet: mreža: UND_ERR_CONNECT_TIMEOUT (4)
+- Građevinski fakultet: mreža: UND_ERR_CONNECT_TIMEOUT (4)
+- Građevinski i arhitektonski fakultet Osijek: mreža: UND_ERR_CONNECT_TIMEOUT (2)
+- Hrvatsko katoličko sveučilište: mreža: UND_ERR_CONNECT_TIMEOUT (2)
+- Katolički bogoslovni fakultet u Splitu: mreža: UND_ERR_CONNECT_TIMEOUT (6)
+- Katolički bogoslovni fakultet: mreža: UND_ERR_CONNECT_TIMEOUT (1)
+- Kemijsko-tehnološki fakultet u Splitu: mreža: UND_ERR_CONNECT_TIMEOUT (3)
+- Kineziološki fakultet u Splitu: mreža: UND_ERR_CONNECT_TIMEOUT (3)
+- Kineziološki fakultet: mreža: UND_ERR_CONNECT_TIMEOUT (5)
+- Medicinski fakultet Osijek: mreža: UND_ERR_CONNECT_TIMEOUT (1)
+- Medicinski fakultet u Rijeci: mreža: UND_ERR_CONNECT_TIMEOUT (7)
+- Medicinski fakultet u Splitu: mreža: UND_ERR_CONNECT_TIMEOUT (3)
+- Medicinski fakultet: mreža: UND_ERR_CONNECT_TIMEOUT (3)
+- Metalurški fakultet: mreža: UND_ERR_CONNECT_TIMEOUT (1)
+- Međimursko veleučilište u Čakovcu: mreža: UND_ERR_CONNECT_TIMEOUT (2)
+- Muzička akademija: mreža: UND_ERR_CONNECT_TIMEOUT (2)
+- Odjel za biologiju, Sveučilište u Osijeku: HTTP 500 (2)
+- Odjel za kemiju, Sveučilište u Osijeku: mreža: UND_ERR_CONNECT_TIMEOUT (1)
+- Pomorski fakultet u Rijeci: mreža: UND_ERR_CONNECT_TIMEOUT (3)
+- Pomorski fakultet u Splitu: mreža: UND_ERR_CONNECT_TIMEOUT (1)
+- Poslovno veleučilište Zagreb: mreža: UND_ERR_CONNECT_TIMEOUT (1)
+- Pravni fakultet Osijek: mreža: UND_ERR_CONNECT_TIMEOUT (3)
+- Pravni fakultet u Rijeci: mreža: UND_ERR_CONNECT_TIMEOUT (1)
+- Pravni fakultet: mreža: UND_ERR_CONNECT_TIMEOUT (13)
+- Prehrambeno-biotehnološki fakultet: mreža: UND_ERR_CONNECT_TIMEOUT (1)
+- Prehrambeno-tehnološki fakultet Osijek: mreža: UND_ERR_CONNECT_TIMEOUT (5)
+- Prirodoslovno-matematički fakultet u Splitu: mreža: UND_ERR_CONNECT_TIMEOUT (2)
+- Prirodoslovno-matematički fakultet: mreža: UND_ERR_CONNECT_TIMEOUT (14)
+- Rudarsko-geološko-naftni fakultet: mreža: UND_ERR_CONNECT_TIMEOUT (2)
+- Stomatološki fakultet: mreža: UND_ERR_CONNECT_TIMEOUT (1)
+- Sveučilišni odjel za stručne studije (Split): mreža: UND_ERR_CONNECT_TIMEOUT (2)
+- Sveučilište Algebra Bernays: mreža: UND_ERR_CONNECT_TIMEOUT (1)
+- Sveučilište Libertas: mreža: UND_ERR_CONNECT_TIMEOUT (3)
+- Sveučilište Sjever: mreža: UND_ERR_CONNECT_TIMEOUT (2)
+- Sveučilište u Dubrovniku: mreža: UND_ERR_CONNECT_TIMEOUT (10)
+- Sveučilište u Zadru: mreža: UND_ERR_CONNECT_TIMEOUT (10)
+- Tehnički fakultet u Puli: mreža: UND_ERR_CONNECT_TIMEOUT (1)
+- Tehnički fakultet u Rijeci: mreža: UND_ERR_CONNECT_TIMEOUT (4)
+- Tehničko veleučilište u Zagrebu: mreža: UND_ERR_CONNECT_TIMEOUT (2)
+- Tekstilno-tehnološki fakultet: mreža: UND_ERR_CONNECT_TIMEOUT (1)
+- Umjetnička akademija u Splitu: mreža: UND_ERR_CONNECT_TIMEOUT (1)
+- Učiteljski fakultet u Rijeci: mreža: UND_ERR_CONNECT_TIMEOUT (2)
+- Učiteljski fakultet: mreža: UND_ERR_CONNECT_TIMEOUT (1)
+- Veleučilište Aspira: mreža: UND_ERR_CONNECT_TIMEOUT (1)
+- Veleučilište Hrvatsko zagorje Krapina: mreža: UND_ERR_CONNECT_TIMEOUT (1)
+- Veleučilište Lavoslav Ružička u Vukovaru: mreža: UND_ERR_CONNECT_TIMEOUT (1)
+- Veleučilište Marko Marulić u Kninu: mreža: UND_ERR_CONNECT_TIMEOUT (1)
+- Veleučilište RRiF: mreža: UND_ERR_CONNECT_TIMEOUT (4)
+- Veleučilište Velika Gorica: mreža: UND_ERR_CONNECT_TIMEOUT (1)
+- Veleučilište kriminalistike i javne sigurnosti: mreža: UND_ERR_CONNECT_TIMEOUT (2)
+- Veleučilište suvremenih informacijskih tehnologija: mreža: UND_ERR_CONNECT_TIMEOUT (2)
+- Veleučilište u Bjelovaru: mreža: UND_ERR_CONNECT_TIMEOUT (5)
+- Veleučilište u Rijeci: mreža: UND_ERR_CONNECT_TIMEOUT (1)
+- Veleučilište u Virovitici: mreža: UND_ERR_CONNECT_TIMEOUT (2)
+- Veterinarski fakultet: mreža: UND_ERR_CONNECT_TIMEOUT (2)
+- Zagrebačka škola ekonomije i managementa: mreža: UND_ERR_CONNECT_TIMEOUT (2)
+- Zdravstveno veleučilište: mreža: UND_ERR_CONNECT_TIMEOUT (2)
+- svijet-at: mreža: TimeoutError (1)
+- svijet-de: mreža: UND_ERR_CONNECT_TIMEOUT (3)
+- svijet-es: mreža: UND_ERR_CONNECT_TIMEOUT (20)
+- svijet-in: HTTP 403 (1)
+- svijet-in: mreža: ECONNRESET (1)
+- svijet-in: mreža: TimeoutError (1)
+- svijet-it: mreža: ECONNRESET (2)
+- svijet-it: mreža: UND_ERR_SOCKET (1)
+- svijet-pt: mreža: ECONNRESET (1)
+- svijet-rs: domaćin pokazuje na privatnu adresu (2)
+- svijet-rs: mreža: ECONNREFUSED (1)
+- svijet-rs: mreža: UND_ERR_CONNECT_TIMEOUT (6)
 - unisb: robots.txt ne dopušta (1)
-- unizg: umjesto dokumenta vraćena je mrežna stranica (2)
+- unizg: mreža: UND_ERR_CONNECT_TIMEOUT (4)
 
 ## 7. Pokrivenost fakulteta
 
@@ -467,3 +815,44 @@ Ništa: Biotehnički odjel (UNISB) (`btho`); Filozofski fakultet u Puli (`ffpu`)
 - Veleučilište Velika Gorica, kalendar: <https://vvg.hr/studenti/>
 - Veleučilište Velika Gorica, kalendar: <https://vvg.hr/savjetovaliste-za-studente/>
 - Zagrebačka škola ekonomije i managementa, rokovi: <https://zsem.hr/katedre/termini-obrana-zavrsnih-i-diplomskih-radova/>
+
+## 8. Upute i predlošci koji nisu u registru izvora (32)
+
+Nađeno na službenim stranicama; tekst govori o oblikovanju rada. Pravilo iz njih nastaje tek kad ih netko pročita.
+
+- Veleučilište Arca (Split), upute: <https://api.velarca.hr/wp-content/uploads/2024/07/Upute-za-izradu-zavrsnog-rada-2023.docx>
+- Veleučilište Baltazar Zaprešić, predložak: <https://www.bak.hr/wp-content/uploads/2026/09/PREDLOZ%CC%8CAK-i-NASLOVNE-STRANICE_Zavrs%CC%8Cni-i-diplomski-radovi-2026.docx>
+- Veleučilište Baltazar Zaprešić, predložak: <https://www.bak.hr/wp-content/uploads/2023/07/Predlozak-diplomskog-rada-strucni-diplomski-studij.doc>
+- Veleučilište Baltazar Zaprešić, predložak: <https://www.bak.hr/wp-content/uploads/2023/07/Predlozak-zavrsnog-rada-strucni-prijediplomski-studij.doc>
+- Veleučilište Baltazar Zaprešić, predložak: <https://www.bak.hr/wp-content/uploads/2023/10/Predlozak-diplomskog-rada-strucni-diplomski-studij.doc>
+- Fakultet dentalne medicine Rijeka, upute: <https://fdmri.uniri.hr/wp-content/uploads/2023/11/Naputak-o-oblikovanju-diplomskog-rada-2023-24-NAJNOVIJE-2.pdf>
+- Fakultet dentalne medicine Rijeka, upute: <https://fdmri.uniri.hr/wp-content/uploads/2023/02/Naputak-o-oblikovanju-diplomskog-rada-2022-23-.pdf>
+- Fakultet dentalne medicine Rijeka, upute: <https://fdmri.uniri.hr/wp-content/uploads/2023/02/Naputak-o-oblikovanju-zavrsnog-rada-2022-23.pdf>
+- Fakultet dentalne medicine Rijeka, upute: <https://fdmri.uniri.hr/wp-content/uploads/2021/10/Naputak-o-oblikovanju-diplomskog-rada.pdf>
+- Fakultet dentalne medicine Rijeka, upute: <https://fdmri.uniri.hr/wp-content/uploads/2026/07/Naputak-o-oblikovanju-diplomskog-rada-25-26-1.pdf>
+- Fakultet hrvatskih studija, upute: <https://www.fhs.unizg.hr/images/50043974/Upute%20za%20izradu%20i%20obranu%20diplomskoga%20rada%202026-2027.pdf>
+- Fakultet za odgojne i obrazovne znanosti Osijek, upute: <https://www.foozos.hr/wp-content/uploads/2023/08/Upute-za-pisanje-specijalistickoga-rada.pdf>
+- Fakultet turizma i ruralnog razvoja u Požegi, upute: <https://www.ftrr.hr/images/Dokumenti/propisi/2026/20-11/prilog-1--upute-za-izradu-zavrsnogdiplomskog-rada.pdf>
+- Fakultet zdravstvenih studija u Rijeci, upute: <https://fzsri.uniri.hr/wp-content/uploads/2025/11/Upute-za-izradu-zavrsnog-ili-diplomskog-rada.pdf>
+- Istarsko veleučilište (Universita Istriana), Pula, upute: <https://www.iv.hr/wp-content/uploads/2022/02/upute_za_prijavu_izradu_i_obranu_rada_iv-1.pdf>
+- Katolički bogoslovni fakultet u Đakovu, upute: <https://www.djkbf.unios.hr/wp-content/uploads/2025/07/Nacrt-prijedloga-Pravilnik-o-diplomskom-radu-i-diplomskom-ispitu.pdf>
+- Katolički bogoslovni fakultet u Đakovu, upute: <https://www.djkbf.unios.hr/wp-content/uploads/2025/07/Pravilnik-o-diplomskom-radu-i-diplomskom-ispitu-1.pdf>
+- Fakultet za logopediju Rijeka, upute: <https://logri.uniri.hr/wp-content/uploads/2025/12/Upute-za-izradu-diplomskog-rada-25-26-1.docx>
+- Fakultet za logopediju Rijeka, upute: <https://logri.uniri.hr/wp-content/uploads/2025/12/Upute-za-izradu-diplomskog-rada-25-26.docx>
+- Fakultet za logopediju Rijeka, upute: <https://logri.uniri.hr/wp-content/uploads/2025/12/Upute-za-izradu-diplomskog-rada-25-26.pdf>
+- Prehrambeno-biotehnološki fakultet, predložak: <https://www.pbf.unizg.hr/_download/repository/Predlozak%20za%20pisanje%20diplomskog%20rada%20(eng).docx>
+- Veleučilište menadžmenta i sigurnosti Securus (Pula), upute: <https://www.vs-securus.hr/wp-content/uploads/2018/06/Pravilnik-o-zavr%C5%A1nim-i-diplomskim-radovima.pdf>
+- Veleučilište menadžmenta i sigurnosti Securus (Pula), upute: <https://www.vs-securus.hr/wp-content/uploads/2019/08/Pravilnik-o-zavr%C5%A1nim-i-diplomskim-radovima.pdf>
+- Akademija za umjetnost i kulturu u Osijeku, upute: <https://www.uaos.unios.hr/wp-content/uploads/2020/06/Zavr%C5%A1ni-rad_-Odsjek-upute.docx>
+- Akademija za umjetnost i kulturu u Osijeku, upute: <https://www.uaos.unios.hr/wp-content/uploads/2024/02/11.-Pravilnik-o-zavrs%CC%8Cnim-i-diplomskim-radovima-i-ispitima-2024.pdf>
+- Akademija za umjetnost i kulturu u Osijeku, upute: <https://www.uaos.unios.hr/wp-content/uploads/2024/04/Pravilnik-o-zavrs%CC%8Cnim-i-diplomskim-radovima-i-ispitima-2024.pdf>
+- Akademija za umjetnost i kulturu u Osijeku, upute: <https://www.uaos.unios.hr/wp-content/uploads/2024/06/Pravilnik-o-zavrsnim-i-diplomskim-radovima-i-ispitima-pro%C4%8Di%C5%A1%C4%87eni-tekst-lipanj-2024.pdf>
+- Akademija za umjetnost i kulturu u Osijeku, upute: <https://www.uaos.unios.hr/wp-content/uploads/2022/04/11.-Pravilnik-o-zavr%C5%A1nim-i-diplomskim-radovima-i-ispitima-pro%C4%8Di%C5%A1%C4%87eni-tekst-o%C5%BEujak-2022..docx>
+- Učiteljski fakultet u Rijeci, upute: <http://www.ufri.uniri.hr/files/fakultet/statut_i_opci_akti/upute_za_izradu_zavrsnog_rada.pdf>
+- Sveučilište u Zadru, upute: <https://talijanistika.unizd.hr/Portals/14/Diplomski%20rad/Upute%20diplomski%20KNJIZEVNOST.pdf>
+- Sveučilište u Zadru, upute: <https://talijanistika.unizd.hr/Portals/14/Diplomski%20rad/Upute%20diplomski%20PREVODJENJE.pdf>
+- Veleučilište u Karlovcu, predložak: <https://www.vuka.hr/_download/repository/template%20PT%20zavrsni%20rad%202025.docx>
+
+Još nepročitanih kandidata: 43; čitaju se u sljedećim krugovima.
+
+Izostavljeno jer naziv možda sadrži ime osobe (pogledaj na stranici fakulteta): Veleučilište Arca (Split) 1; Veleučilište Baltazar Zaprešić 14; Odjel za biologiju, Sveučilište u Osijeku 5; Biotehnički odjel (UNISB) 1; Ekonomski fakultet u Rijeci 9; Fakultet dentalne medicine Rijeka 3; Fakultet za dentalnu medicinu i zdravstvo Osijek 1; Fakultet elektrotehnike, strojarstva i brodogradnje (FESB) 11; Filozofski fakultet u Splitu 2; Odjel za fiziku, Sveučilište u Osijeku 6; Fakultet za odgojne i obrazovne znanosti Osijek 15; Fakultet prirodnih znanosti u Puli 2; Fakultet turizma i ruralnog razvoja u Požegi 2; Fakultet zdravstvenih studija u Rijeci 2; Katolički bogoslovni fakultet u Đakovu 9; Kineziološki fakultet Osijek 4; Fakultet za matematiku u Rijeci 4; Medicinski fakultet u Puli 1; Teološki fakultet Matija Vlačić Ilirik 1; Odjel društveno-humanističkih znanosti (UNISB) 1; Prehrambeno-biotehnološki fakultet 4; Veleučilište menadžmenta i sigurnosti Securus (Pula) 2; Tehnički odjel (UNISB) 1; Akademija za umjetnost i kulturu u Osijeku 8; Učiteljski fakultet u Rijeci 1; Veleučilište Marko Marulić u Kninu 1; Sveučilište VERN' 4; Veleučilište Lavoslav Ružička u Vukovaru 25; Veleučilište u Karlovcu 1.

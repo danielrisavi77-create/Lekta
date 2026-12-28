@@ -1,34 +1,76 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-26",
+  "checkedAt": "2026-12-28",
   "proposals": [],
   "manual": [
     {
       "facultyId": "agr",
-      "url": null,
+      "url": "https://www.agr.unizg.hr/hr/group/129/Zavr%C5%A1ni+rad+-+Hodogram+aktivnosti",
       "reasons": [
-        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 10; pogledaj stranicu fakulteta"
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "agr",
+      "url": "https://www.agr.unizg.hr/hr/group/135/Diplomski+rad+-+Hodogram+aktivnosti",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "agr",
+      "url": "https://www.agr.unizg.hr/",
+      "reasons": [
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
       "facultyId": "algebra",
-      "url": null,
+      "url": "https://www.algebra.hr/sveuciliste/zavrsni-i-diplomski-rad/",
       "reasons": [
-        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 1; pogledaj stranicu fakulteta"
+        "stranica je nedostupna (HTTP 403)"
+      ]
+    },
+    {
+      "facultyId": "algebra",
+      "url": "https://www.algebra.hr/",
+      "reasons": [
+        "početna stranica nije dostupna (HTTP 403)"
       ]
     },
     {
       "facultyId": "alu",
       "url": "https://www.alu.unizg.hr/aktualnosti/rokovi-za-prijavu-diplomskog-rada-te-pristup-ocjeni-i-obrani-diplomskog-rada-u-akademskoj-godini-2026-2027",
       "reasons": [
-        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "alu",
+      "url": "https://www.alu.unizg.hr/studenti/nastava",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "alu",
+      "url": "https://www.alu.unizg.hr/akademija/dokumenti/685/Kalendarij_2026_2027.pdf",
+      "reasons": [
+        "dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
       "facultyId": "apuri",
-      "url": null,
+      "url": "https://apuri.uniri.hr/",
       "reasons": [
-        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 5; pogledaj stranicu fakulteta"
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "aspira",
+      "url": "https://www.aspira.hr/",
+      "reasons": [
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
@@ -40,9 +82,9 @@
     },
     {
       "facultyId": "biotech",
-      "url": null,
+      "url": "https://biotech.uniri.hr/",
       "reasons": [
-        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 11; pogledaj stranicu fakulteta"
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
@@ -53,24 +95,66 @@
       ]
     },
     {
-      "facultyId": "efos",
-      "url": null,
+      "facultyId": "effectus",
+      "url": "https://effectus.com.hr/akademski-kalendar/",
       "reasons": [
-        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 3; pogledaj stranicu fakulteta"
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "effectus",
+      "url": "https://effectus.com.hr/",
+      "reasons": [
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "effectus",
+      "url": "https://effectus.com.hr/wp-content/uploads/2026/07/Akademski-kalendar_Eff_2026_2027_FINAL.pdf",
+      "reasons": [
+        "dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "effectus",
+      "url": "https://effectus.com.hr/wp-content/uploads/2026/07/Akademski-kalendar_RAZLIKOVNI_2026_2027_FINAL.pdf",
+      "reasons": [
+        "dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "efos",
+      "url": "https://www.efos.unios.hr/",
+      "reasons": [
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
       "facultyId": "efzg",
       "url": "https://www.efzg.unizg.hr/",
       "reasons": [
-        "početna stranica nije dostupna (robots.txt vraća HTTP 503)"
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
       "facultyId": "erf",
       "url": "https://www.erf.unizg.hr/studiranje/akademski_zivot/nastava/diplomski_rad",
       "reasons": [
-        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "erf",
+      "url": "https://www.erf.unizg.hr/studiranje/akademski_zivot/nastava/akademski_kalendar",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "erf",
+      "url": "https://www.erf.unizg.hr/_download/repository/erfunizg_akademski_kalendar_2026-27.pdf",
+      "reasons": [
+        "dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
@@ -81,10 +165,52 @@
       ]
     },
     {
-      "facultyId": "fbf",
-      "url": "https://fbf.pharma.hr/",
+      "facultyId": "evtos",
+      "url": "https://www.etvos.hr/nastavni-kalendar/",
       "reasons": [
-        "početna stranica nije dostupna (prazan odgovor)"
+        "stranica je nedostupna (HTTP 403)"
+      ]
+    },
+    {
+      "facultyId": "evtos",
+      "url": "https://www.etvos.hr/",
+      "reasons": [
+        "početna stranica nije dostupna (HTTP 403)"
+      ]
+    },
+    {
+      "facultyId": "fazos",
+      "url": "https://www.fazos.unios.hr/kalendar-nastave-i-ispita",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "fazos",
+      "url": "https://www.fazos.unios.hr/studij/diplomski-radovi",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "fazos",
+      "url": "https://www.fazos.unios.hr/upute-za-izradu-zavrsnog-i-diplomskog-rada",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "fazos",
+      "url": "https://www.fazos.unios.hr/",
+      "reasons": [
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "fbf",
+      "url": "https://www.pharma.unizg.hr/",
+      "reasons": [
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
@@ -102,10 +228,31 @@
       ]
     },
     {
-      "facultyId": "ferit",
-      "url": null,
+      "facultyId": "fer",
+      "url": "https://www.fer.unizg.hr/studiji/informacije_i_usluge_za_studente/akademski_kalendar",
       "reasons": [
-        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 1; pogledaj stranicu fakulteta"
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "fer",
+      "url": "https://www.fer.unizg.hr/",
+      "reasons": [
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "ferit",
+      "url": "https://www.ferit.unios.hr/studenti/diplomski-zavrsni-radovi",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "ferit",
+      "url": "https://www.ferit.unios.hr/",
+      "reasons": [
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
@@ -117,9 +264,23 @@
     },
     {
       "facultyId": "fetpu",
-      "url": null,
+      "url": "https://fet.unipu.hr/",
       "reasons": [
-        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 4; pogledaj stranicu fakulteta"
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "ffos",
+      "url": "https://www.ffos.unios.hr/studiji-i-nastava/nastavni-kalendar/",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "ffos",
+      "url": "https://www.ffos.unios.hr/",
+      "reasons": [
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
@@ -131,16 +292,30 @@
     },
     {
       "facultyId": "ffri",
-      "url": null,
+      "url": "https://ffri.uniri.hr/studiranje/postojeci-studenti/nastava/",
       "reasons": [
-        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 2; pogledaj stranicu fakulteta"
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "ffri",
+      "url": "https://ffri.uniri.hr/",
+      "reasons": [
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "ffri",
+      "url": "https://ffri.uniri.hr/wp-content/uploads/Kalendar_nastave-2026_2027.pdf",
+      "reasons": [
+        "dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
       "facultyId": "ffrz",
-      "url": null,
+      "url": "https://www.ffrz.unizg.hr/",
       "reasons": [
-        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 5; pogledaj stranicu fakulteta"
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
@@ -159,30 +334,58 @@
     },
     {
       "facultyId": "ffzg",
+      "url": "https://www.ffzg.unizg.hr/hr/akademski-kalendar",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "ffzg",
+      "url": "https://www.ffzg.unizg.hr/",
+      "reasons": [
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "ffzg",
       "url": "https://www.ffzg.unizg.hr/api/downloads/2a50a5cf-8bf9-4ca5-a569-3ed4216181b1?filename=FF_kalendar_2026-2027.pdf",
       "reasons": [
-        "dokument nije dohvaćen (robots.txt ne dopušta)"
+        "dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
       "facultyId": "ffzg",
       "url": "https://www.ffzg.unizg.hr/api/downloads/69eb6ec1-2d0d-40ce-a202-6aeefe936a7d?filename=odluka%20-%20akademski%20kalendar%202026-27.pdf",
       "reasons": [
-        "dokument nije dohvaćen (robots.txt ne dopušta)"
-      ]
-    },
-    {
-      "facultyId": "ffzg",
-      "url": null,
-      "reasons": [
-        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 11; pogledaj stranicu fakulteta"
+        "dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
       "facultyId": "fgag",
       "url": "https://gradst.unist.hr/ustroj-fakulteta/referada",
       "reasons": [
-        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "fgag",
+      "url": "https://gradst.unist.hr/ustroj-fakulteta/referada/kalendar-nastavne-djelatnosti",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "fgag",
+      "url": "https://gradst.unist.hr/ustroj-fakulteta/referada/zavrsni-i-diplomski-rad",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "fgag",
+      "url": "https://gradst.unist.hr/Portals/9/docs/Referada/Ispitni_rokovi/Kalendar%20nastavne%20djelatnosti_%202026-2027-FGAG-Kolegij-novo.pdf?ver=dfzetdSklI6iVuVJcWMuJA%3d%3d",
+      "reasons": [
+        "dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
@@ -215,16 +418,93 @@
     },
     {
       "facultyId": "fizri",
+      "url": "https://phy.uniri.hr/nastava/kalendar-nastave/",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "fizri",
+      "url": "https://phy.uniri.hr/nastava/raspored-sati/",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "fizri",
+      "url": "https://phy.uniri.hr/nastava/zavrsni-i-diplomski-radovi/",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "fizri",
+      "url": "https://phy.uniri.hr/",
+      "reasons": [
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "fizri",
+      "url": "https://phy.uniri.hr/wp-content/uploads/2026/09/Kalendar-nastave-2026_2027.pdf",
+      "reasons": [
+        "dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "fizri",
       "url": null,
       "reasons": [
-        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 14; pogledaj stranicu fakulteta"
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 4; pogledaj stranicu fakulteta"
       ]
     },
     {
       "facultyId": "fkit",
-      "url": null,
+      "url": "https://www.fkit.unizg.hr/studenti",
       "reasons": [
-        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 6; pogledaj stranicu fakulteta"
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "fkit",
+      "url": "https://www.fkit.unizg.hr/",
+      "reasons": [
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "fkit",
+      "url": "https://www.fkit.unizg.hr/_download/repository/Kalendar_nastave_2026-2027[1].pdf",
+      "reasons": [
+        "dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "fmtu",
+      "url": "https://fthm.uniri.hr/studenti/sveucilisni-prijediplomski-studij/kalendar-nastave/",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "fmtu",
+      "url": "https://fthm.uniri.hr/studenti/sveucilisni-diplomski-studij/kalendar-nastave/",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "fmtu",
+      "url": "https://fthm.uniri.hr/",
+      "reasons": [
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "fmtu",
+      "url": "https://fthm.uniri.hr/wp-content/uploads/2026/04/Kalendar-nastave-26_27.pdf",
+      "reasons": [
+        "dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
@@ -236,16 +516,30 @@
     },
     {
       "facultyId": "foozpu",
-      "url": null,
+      "url": "https://fooz.unipu.hr/",
       "reasons": [
-        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 4; pogledaj stranicu fakulteta"
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "forenzika",
+      "url": "https://forenzika.unist.hr/studenti/upute-za-obranu-diplomskih-radova/",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "forenzika",
+      "url": "https://forenzika.unist.hr/",
+      "reasons": [
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
       "facultyId": "forenzika",
       "url": null,
       "reasons": [
-        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 2; pogledaj stranicu fakulteta"
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 1; pogledaj stranicu fakulteta"
       ]
     },
     {
@@ -273,35 +567,42 @@
       "facultyId": "fpzg",
       "url": "https://www.fpzg.unizg.hr/studenti/obrane_diplomskih_radova",
       "reasons": [
-        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
       "facultyId": "fpzg",
       "url": "https://www.fpzg.unizg.hr/_download/repository/Odluka_rokovi%20prijave%20i%20obrane%20zavr%C5%A1nih%20radova%202026-27.pdf",
       "reasons": [
-        "skenirani dokument bez jednoznačno očitanog datuma predaje rada"
+        "dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
       "facultyId": "fpzg",
       "url": "https://www.fpzg.unizg.hr/_download/repository/Odluka_rokovi%20prijave%20i%20obrane%20diplomskih%20radova%202026-27.pdf",
       "reasons": [
-        "odlomak možda sadrži osobne podatke"
+        "dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "fsb",
+      "url": "https://www.fsb.unizg.hr/index.php?alias=diplomski_ispiti",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
       "facultyId": "fsb",
       "url": "https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/2026/4_-_odl._FV_-_plan_obrane_zavrsnih_radova_prijediplomskih_studija_ak.god._2026.2027..pdf",
       "reasons": [
-        "dokument o rokovima bez jednoznačnog datuma predaje rada"
+        "dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
       "facultyId": "fsb",
       "url": "https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/2026/5_-_odl._FV_-_plan_obrane_diplomskih_radova.pdf",
       "reasons": [
-        "dokument o rokovima bez jednoznačnog datuma predaje rada"
+        "dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
@@ -320,16 +621,23 @@
     },
     {
       "facultyId": "fzsri",
-      "url": null,
+      "url": "https://www.fzsri.uniri.hr/",
       "reasons": [
-        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 2; pogledaj stranicu fakulteta"
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
       "facultyId": "geof",
-      "url": null,
+      "url": "https://www.geof.unizg.hr/diplomski-radovi/",
       "reasons": [
-        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 2; pogledaj stranicu fakulteta"
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "geof",
+      "url": "https://www.geof.unizg.hr/",
+      "reasons": [
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
@@ -337,6 +645,13 @@
       "url": null,
       "reasons": [
         "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 10; pogledaj stranicu fakulteta"
+      ]
+    },
+    {
+      "facultyId": "grad",
+      "url": "https://www.grad.unizg.hr/",
+      "reasons": [
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
@@ -358,14 +673,21 @@
       "facultyId": "grafos",
       "url": "https://www.gfos.unios.hr/diplomski-radovi",
       "reasons": [
-        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "grafos",
+      "url": "https://www.gfos.unios.hr/zavrsni-radovi",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
       "facultyId": "grafos",
       "url": "https://www.gfos.unios.hr/download/termini-obrana-rujan.pdf",
       "reasons": [
-        "dokument o rokovima bez jednoznačnog datuma predaje rada"
+        "dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
@@ -379,28 +701,98 @@
       "facultyId": "grf",
       "url": "https://www.grf.unizg.hr/category/referada/",
       "reasons": [
-        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "grf",
+      "url": "https://www.grf.unizg.hr/akademski-kalendar/",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "grf",
+      "url": "https://www.grf.unizg.hr/wp-content/uploads/2026/07/Akademski-kalendar-2026_27.pdf",
+      "reasons": [
+        "dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
       "facultyId": "hks",
-      "url": null,
+      "url": "https://www.unicath.hr/aktivnosti-profesora",
       "reasons": [
-        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 13; pogledaj stranicu fakulteta"
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "hks",
+      "url": "https://www.unicath.hr/o-sveucilistu/dokumenti/strateski-dokumenti-sveucilista",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "hks",
+      "url": "https://www.unicath.hr/",
+      "reasons": [
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "hks",
+      "url": "https://www.unicath.hr/sites/default/files/2026-09/Akademski%20kalendar%202026-2027_web.pdf",
+      "reasons": [
+        "dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "inf",
+      "url": "https://www.inf.uniri.hr/nastava/kalendar-nastave",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "inf",
+      "url": "https://www.inf.uniri.hr/nastava/zavrsni-i-diplomski-radovi",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "inf",
+      "url": "https://www.inf.uniri.hr/studiji/doktorski-studij/pravilnik-i-program",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "inf",
+      "url": "https://www.inf.uniri.hr/",
+      "reasons": [
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "inf",
+      "url": "https://www.inf.uniri.hr/images/nastava/kalendar/Kalendar_nastave_2026_2027.pdf",
+      "reasons": [
+        "dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
       "facultyId": "inf",
       "url": "https://www.inf.uniri.hr/images/nastava/zavrsni_diplomski/ZR_2027_-_uputa_o_rokovima.pdf",
       "reasons": [
-        "odlomak možda sadrži osobne podatke"
+        "dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
       "facultyId": "inf",
       "url": "https://www.inf.uniri.hr/images/nastava/zavrsni_diplomski/DR_2027_-_uputa_o_rokovima.pdf",
       "reasons": [
-        "odlomak možda sadrži osobne podatke"
+        "dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
@@ -414,14 +806,42 @@
       "facultyId": "kbf",
       "url": "https://www.kbf.unizg.hr/studenti-i-studiranje/prijediplomski-i-diplomski-studij/ispiti/",
       "reasons": [
-        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
       "facultyId": "kbf",
       "url": "https://www.kbf.unizg.hr/studenti-i-studiranje/prijediplomski-i-diplomski-studij/icg-zavrsni-rad-i-zavrsni-ispit/",
       "reasons": [
-        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "kbf",
+      "url": "https://www.kbf.unizg.hr/studenti-i-studiranje/prijediplomski-i-diplomski-studij/kalendar-nastave-ispita/",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "kbf",
+      "url": "https://www.kbf.unizg.hr/studenti-i-studiranje/prijediplomski-i-diplomski-studij/fts-diplomski-rad-i-diplomski-ispit/",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "kbf",
+      "url": "https://www.kbf.unizg.hr/studenti-i-studiranje/prijediplomski-i-diplomski-studij/rpk3-zavrsni-rad-2/",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "kbf",
+      "url": "https://www.kbf.unizg.hr/wp-content/uploads/2026/08/Kalendar-nastave-i-ispita_2026-2027_jednolist.pdf",
+      "reasons": [
+        "dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
@@ -432,17 +852,59 @@
       ]
     },
     {
+      "facultyId": "kbfst",
+      "url": "https://www.kbf.unist.hr/",
+      "reasons": [
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
       "facultyId": "kemos",
       "url": "https://www.kemija.unios.hr/zavrsetak-studija/",
       "reasons": [
-        "stupac uz predaju rada spominje i drugi korak (prijava, obrana, zahtjev)"
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "kemos",
+      "url": "https://www.kemija.unios.hr/odbor-za-zavrsne-i-diplomske-ispite/",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "kemos",
+      "url": "https://www.kemija.unios.hr/sveucilisni-diplomski-studij-kemija-smjer-nastavnicki/",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "kemos",
+      "url": "https://www.kemija.unios.hr/wp-content/uploads/2026/07/nastavni-kalendar-20262027.pdf",
+      "reasons": [
+        "dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
       "facultyId": "kif",
       "url": "https://www.kif.unizg.hr/studiji/sveucilisni_studiji/diplomski_rad",
       "reasons": [
-        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "kif",
+      "url": "https://www.kif.unizg.hr/scit/studiji/preddiplomski_studij/izvanredni_preddiplomski_strucni_studij/zavrsni_ispit",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "kif",
+      "url": "https://www.kif.unizg.hr/scit/studiji/preddiplomski_studij/redoviti_preddiplomski_strucni_studij/zavrsni_ispit",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
@@ -460,17 +922,38 @@
       ]
     },
     {
+      "facultyId": "kifst",
+      "url": "https://web.kifst.unist.hr/studenti/kalendar-nastave/",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "kifst",
+      "url": "https://web.kifst.unist.hr/",
+      "reasons": [
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
       "facultyId": "ktfst",
       "url": "https://www.ktf.unist.hr/za-studente/referada_menu/datumi-obrana-zavr%C5%A1nih-i-diplomskih-radova",
       "reasons": [
-        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
       "facultyId": "ktfst",
       "url": "https://www.ktf.unist.hr/za-studente/referada_menu/datumi-obrana-zavr%C5%A1nih-i-diplomskih-radova/9506-vizija-kemijsko-tehnolo%C5%A1kog-fakulteta",
       "reasons": [
-        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "libertas",
+      "url": "https://www.libertas.hr/",
+      "reasons": [
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
@@ -481,17 +964,52 @@
       ]
     },
     {
+      "facultyId": "mathos",
+      "url": "https://www.mathos.unios.hr/",
+      "reasons": [
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "medri",
+      "url": "https://medri.uniri.hr/",
+      "reasons": [
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "mef",
+      "url": "https://mef.unizg.hr/",
+      "reasons": [
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
       "facultyId": "mefos",
       "url": "https://www.mefos.unios.hr/index.php/hr/studenti/zavrsetak-studija",
       "reasons": [
-        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "mefos",
+      "url": "https://www.mefos.unios.hr/index.php/hr/studijski-programi/akademski-kalendar",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
       "facultyId": "mefos",
       "url": "https://www.mefos.unios.hr/images/studenti/zavrsetak-studija/05102026/datum-predaje-materijala-na-ozzid-2026-27.pdf",
       "reasons": [
-        "dokument o rokovima bez jednoznačnog datuma predaje rada"
+        "dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "mefos",
+      "url": "https://www.mefos.unios.hr/images/studijski_programi/Akademski_kalendari/2026_2027_nastavni_kalendar.pdf",
+      "reasons": [
+        "dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
@@ -505,21 +1023,28 @@
       "facultyId": "mefst",
       "url": "https://neuron.mefst.hr/",
       "reasons": [
-        "početna stranica nije dostupna (prazan odgovor)"
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
       "facultyId": "mev",
       "url": "https://www.mev.hr/studenti/zavrsni-rad/",
       "reasons": [
-        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "mev",
+      "url": "https://www.mev.hr/studenti/kalendar-nastave/",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
       "facultyId": "muza",
       "url": "https://www.muza.unizg.hr/",
       "reasons": [
-        "početna stranica nije dostupna (HTTP 503)"
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
@@ -530,24 +1055,73 @@
       ]
     },
     {
+      "facultyId": "oss",
+      "url": "https://www.oss.unist.hr/odjel/kalendar-nastavne-aktivnosti",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "oss",
+      "url": "https://www.oss.unist.hr/studenti/dokumenti/pravilnici-za-zavrsne-diplomske-radove-i-praksu",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "oss",
+      "url": "https://www.oss.unist.hr/",
+      "reasons": [
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "oss",
+      "url": "https://www.oss.unist.hr/Portals/0/adam/Contents/tS3-waylXkKf1zcUs4e_pg/Text/SOSS_Kalendar%20nastave%20u%20ak%20god%202026_2027.pdf",
+      "reasons": [
+        "dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
       "facultyId": "ozs",
       "url": "https://fzz.unist.hr/studiji-i-studenti/zavrsni-i-diplomski-rad/odluka-o-terminima-ispitnih-rokova-za-pristup-obrani-zavrsnih-i-diplomskih-radova-u-akademskoj-godini-2026-2027",
       "reasons": [
-        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
       "facultyId": "ozs",
       "url": "https://fzz.unist.hr/studiji-i-studenti/zavrsni-i-diplomski-rad",
       "reasons": [
-        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "ozs",
+      "url": "https://fzz.unist.hr/nastavnici-i-nastava/organizacija-nastave/kalendar-nastave",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "ozs",
+      "url": "https://fzz.unist.hr/nastavnici-i-nastava/organizacija-nastave/kalendar-nastave/kalendar-nastavne-djelatnosti",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
       "facultyId": "ozs",
       "url": "https://fzz.unist.hr/Portals/0/adam/Documents/82aXxsd2R0qLvnHzJ4Yohg/Files/Odluka%20o%20ispitnim%20rokovima%20za%20zavr%C5%A1ne%20i%20diplomske%20radove%202026_2027.pdf",
       "reasons": [
-        "skenirani dokument bez jednoznačno očitanog datuma predaje rada"
+        "dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "ozs",
+      "url": "https://fzz.unist.hr/Portals/0/adam/ContentBlocks/Ti2AIXLOqUWZfzW_DjJxVQ/Body/Nastava%20kalendarske%20godine%202026-2027.pdf",
+      "reasons": [
+        "dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
@@ -565,31 +1139,143 @@
       ]
     },
     {
-      "facultyId": "pmfst",
-      "url": null,
+      "facultyId": "pfri",
+      "url": "https://www.pfri.uniri.hr/",
       "reasons": [
-        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 8; pogledaj stranicu fakulteta"
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "pfst",
+      "url": "https://www.pfst.unist.hr/",
+      "reasons": [
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "pmf",
+      "url": "https://www.pmf.unizg.hr/",
+      "reasons": [
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "pmfst",
+      "url": "https://www.pmfst.unist.hr/kalendar/",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "pmfst",
+      "url": "https://www.pmfst.unist.hr/obrane-diplomskih-i-zavrsnih-radova/",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "pmfst",
+      "url": "https://www.pmfst.unist.hr/",
+      "reasons": [
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "pmfst",
+      "url": "https://www.pmfst.unist.hr/wp-content/uploads/2026/07/kalendar-nastave-2026-2027-standardni-nastavni-model.pdf",
+      "reasons": [
+        "dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "pmfst",
+      "url": "https://www.pmfst.unist.hr/wp-content/uploads/2026/09/kalendar-nastave-2026-2027-model-integrirane-nastave-i-kon.-vrjednovanja-studenata.pdf",
+      "reasons": [
+        "dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "pravo",
+      "url": "https://www.pravo.unizg.hr/fakultet/akademski-kalendar/",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "pravo",
+      "url": "https://www.pravo.unizg.hr/studenti/zavrsni-diplomski-rad/",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "pravo",
+      "url": "https://www.pravo.unizg.hr/",
+      "reasons": [
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "pravo",
+      "url": "https://www.pravo.unizg.hr/wp-content/uploads/2026/07/Akademski-kalendar-2026-27.pdf",
+      "reasons": [
+        "dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
       "facultyId": "pravo",
       "url": null,
       "reasons": [
-        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 4; pogledaj stranicu fakulteta"
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 3; pogledaj stranicu fakulteta"
+      ]
+    },
+    {
+      "facultyId": "pravos",
+      "url": "https://www.pravos.unios.hr/",
+      "reasons": [
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
       "facultyId": "pravri",
-      "url": null,
+      "url": "https://pravri.uniri.hr/studiji/",
       "reasons": [
-        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 1; pogledaj stranicu fakulteta"
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "pravri",
+      "url": "https://pravri.uniri.hr/studiji/knjiznica/repozitorij-diplomskih-i-zavrsnih-radova/",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "pravri",
+      "url": "https://pravri.uniri.hr/",
+      "reasons": [
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "pravri",
+      "url": "https://pravri.uniri.hr/wp-content/uploads/2026/06/Akalendar26.pdf",
+      "reasons": [
+        "dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
       "facultyId": "ptfos",
       "url": "https://www.ptfos.unios.hr/index.php/studenti/pravilnici-i-upute",
       "reasons": [
-        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "ptfos",
+      "url": "https://www.ptfos.unios.hr/images/dokumenti/studenti/Odluke-pravilnici-upute/Odluke/odluka-o-nastavnom-kalendaru-za-ak-g--2026-2027.pdf",
+      "reasons": [
+        "dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
@@ -603,7 +1289,14 @@
       "facultyId": "pvzg",
       "url": "https://pvzg.hr/za-studente/raspored-i-nastavni-plan/",
       "reasons": [
-        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "pvzg",
+      "url": "https://pvzg.hr/za-studente/zavrsni-rad-diplomski-rad/",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
@@ -615,65 +1308,121 @@
     },
     {
       "facultyId": "rgnf",
+      "url": "https://www.rgn.unizg.hr/hr/naslovnica/rgnf/kalendar-akademski-kalendar",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "rgnf",
+      "url": "https://www.rgn.unizg.hr/hr/studiji/preddiplomski-studij/zavrsni-radovi/upute-i-predlosci",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "rgnf",
+      "url": "https://www.rgn.unizg.hr/hr/studiji/studenti-i-nastavnici/studentska-referada/upute-pravilnici-i-odluke",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "rgnf",
+      "url": "https://www.rgn.unizg.hr/",
+      "reasons": [
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "rgnf",
+      "url": "https://www.rgn.unizg.hr/images/akademski_kalendar/26-27/Akademski_kalendar_RGNf_2026-2027.pdf",
+      "reasons": [
+        "dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "rgnf",
+      "url": "https://www.rgn.unizg.hr/images/akademski_kalendar/26-27/Sveu%C4%8Dili%C5%A1ni_Akademski_kalendar_2026_2027.pdf",
+      "reasons": [
+        "dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "rgnf",
       "url": null,
       "reasons": [
-        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 2; pogledaj stranicu fakulteta"
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 1; pogledaj stranicu fakulteta"
       ]
     },
     {
       "facultyId": "riteh",
-      "url": null,
+      "url": "https://riteh.uniri.hr/",
       "reasons": [
-        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 5; pogledaj stranicu fakulteta"
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
       "facultyId": "rrif",
       "url": "https://rvs.hr/hr/studij/prijediplomski-studij/kalendar-nastave/",
       "reasons": [
-        "stranica je nedostupna (robots.txt vraća HTTP 503)"
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
       "facultyId": "rrif",
       "url": "https://rvs.hr/hr/studij/diplomski-studij/kalendar-nastave/",
       "reasons": [
-        "stranica je nedostupna (robots.txt vraća HTTP 503)"
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
       "facultyId": "rrif",
       "url": "https://rvs.hr/hr/studij/prijediplomski-studij/zavrsni-rad/",
       "reasons": [
-        "stranica je nedostupna (robots.txt vraća HTTP 503)"
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
       "facultyId": "rrif",
       "url": "https://rvs.hr/hr/studij/diplomski-studij/diplomski-rad/",
       "reasons": [
-        "stranica je nedostupna (robots.txt vraća HTTP 503)"
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
       "facultyId": "rrif",
       "url": "https://rvs.hr/",
       "reasons": [
-        "početna stranica nije dostupna (robots.txt vraća HTTP 503)"
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
       "facultyId": "sfzg",
       "url": "https://www.sfzg.unizg.hr/studiji/sveucilisni_integrirani_studij/diplomski_rad",
       "reasons": [
-        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
       "facultyId": "sfzg",
       "url": "https://www.sfzg.unizg.hr/studenti/referada/diplomski_rad",
       "reasons": [
-        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "sfzg",
+      "url": "https://www.sfzg.unizg.hr/studenti/akademski_kalendar",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "sfzg",
+      "url": "https://www.sfzg.unizg.hr/_images/50340341/Akademski%20kalendar%202026-2027%20SFZG.pdf",
+      "reasons": [
+        "dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
@@ -684,10 +1433,66 @@
       ]
     },
     {
-      "facultyId": "tfpu",
-      "url": null,
+      "facultyId": "sumfak",
+      "url": "https://www.sumfak.unizg.hr/hr/studiji/studij-sumarstva/preddiplomski/akademski-kalendar/",
       "reasons": [
-        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 3; pogledaj stranicu fakulteta"
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "sumfak",
+      "url": "https://www.sumfak.unizg.hr/hr/studiji/studij-sumarstva/diplomski-smjer-uzgajanje-i-uredjivanje-suma-s-lovnim-gospodarenjem/akademski-kalendar/",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "sumfak",
+      "url": "https://www.sumfak.unizg.hr/",
+      "reasons": [
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "sumfak",
+      "url": "https://www.sumfak.unizg.hr/site/assets/files/3749/akademski_kalendar_2026_2027.pdf",
+      "reasons": [
+        "dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "sumfak",
+      "url": "https://www.sumfak.unizg.hr/site/assets/files/3749/akademski_kalendar_2026_2027-1.pdf",
+      "reasons": [
+        "dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "tfpu",
+      "url": "https://tfpu.unipu.hr/",
+      "reasons": [
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "tvz",
+      "url": "https://www.tvz.hr/akademski-kalendar/",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "tvz",
+      "url": "https://www.tvz.hr/bs/akademski-kalendar-bs/",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "tvz",
+      "url": "https://www.tvz.hr/",
+      "reasons": [
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
@@ -713,9 +1518,37 @@
     },
     {
       "facultyId": "ufzg",
-      "url": null,
+      "url": "https://www.ufzg.unizg.hr/savjetovaliste-za-studente/",
       "reasons": [
-        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 3; pogledaj stranicu fakulteta"
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "ufzg",
+      "url": "https://www.ufzg.unizg.hr/studenti-s-invaliditetom/",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "ufzg",
+      "url": "https://www.ufzg.unizg.hr/nadolazece-obrane-zavrsnih-i-diplomskih-radova/",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "ufzg",
+      "url": "https://www.ufzg.unizg.hr/",
+      "reasons": [
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "ufzg",
+      "url": "https://www.ufzg.unizg.hr/wp-content/uploads/2026/09/Akademski-kalendar_-UF_2026_2027.pdf",
+      "reasons": [
+        "dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
@@ -727,30 +1560,100 @@
     },
     {
       "facultyId": "unidu",
-      "url": null,
+      "url": "https://www.unidu.hr/",
       "reasons": [
-        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 4; pogledaj stranicu fakulteta"
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "unin",
+      "url": "https://www.unin.hr/kalendar-nastave/",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "unin",
+      "url": "https://www.unin.hr/kalendar-nastave-diplomski-studiji/",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "unin",
+      "url": "https://www.unin.hr/2020/06/diplomski-rad/",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "unin",
+      "url": "https://www.unin.hr/category/diplomski-rad/",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "unin",
+      "url": "https://www.unin.hr/",
+      "reasons": [
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
       "facultyId": "unin",
       "url": null,
       "reasons": [
-        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 10; pogledaj stranicu fakulteta"
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 1; pogledaj stranicu fakulteta"
+      ]
+    },
+    {
+      "facultyId": "unizd",
+      "url": "https://www.unizd.hr/studiji-i-studenti/akademski-kalendar",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "unizd",
+      "url": "https://www.unizd.hr/studiji-i-studenti/akademski-kalendar/kalendar-nastavnih-aktivnosti",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "unizd",
+      "url": "https://www.unizd.hr/",
+      "reasons": [
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "unizd",
+      "url": "https://www.unizd.hr/Portals/0/docs/akkalendari/2026_27_Kalendar_nastavnih_aktivnosti_20260529.pdf?ver=F1sQrL0NkqyFCRgUUSjbbg%3d%3d",
+      "reasons": [
+        "dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
       "facultyId": "vef",
       "url": "https://www.vef.unizg.hr/studiranje/integrirani-preddiplomski-i-diplomski-sveucilisni-studij/diplomski-rad/",
       "reasons": [
-        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
       "facultyId": "vef",
       "url": "https://www.vef.unizg.hr/referada/ispitni-rokovi/rokovi-zavrsnog-ispita-u-zimskom-semestru-akademske-godine-2026-2027-za-sveucilisni-integrirani-prijediplomski-i-diplomski-studij-veterinarska-medicina/",
       "reasons": [
-        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "vef",
+      "url": "https://www.vef.unizg.hr/studiranje/integrirani-preddiplomski-i-diplomski-sveucilisni-studij/kalendar-nastave/",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
@@ -762,16 +1665,30 @@
     },
     {
       "facultyId": "veleknin",
-      "url": null,
+      "url": "https://www.veleknin.hr/",
       "reasons": [
-        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 1; pogledaj stranicu fakulteta"
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "veleri",
+      "url": "https://www.veleri.hr/hr/zavrsni-diplomski-rad",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "veleri",
+      "url": "https://www.veleri.hr/",
+      "reasons": [
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
       "facultyId": "veleri",
       "url": "https://www.veleri.hr/sites/default/files/2025-11/2.Odluka-o-Terminskom-planu-zavrsnih-i-diplomskih-radova-i-Terminski-plan-zavrsnih-i-diplomskih-radova.pdf",
       "reasons": [
-        "dokument o rokovima bez jednoznačnog datuma predaje rada"
+        "dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
@@ -825,9 +1742,23 @@
     },
     {
       "facultyId": "vhzk",
-      "url": null,
+      "url": "https://www.vhzk.hr/Static.aspx?categoryId=76&staticId=82",
       "reasons": [
-        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 1; pogledaj stranicu fakulteta"
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "vhzk",
+      "url": "https://www.vhzk.hr/",
+      "reasons": [
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "vkjs",
+      "url": "https://policijska-akademija.gov.hr/",
+      "reasons": [
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
@@ -853,9 +1784,9 @@
     },
     {
       "facultyId": "vsite",
-      "url": null,
+      "url": "https://www.vsite.hr/",
       "reasons": [
-        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 1; pogledaj stranicu fakulteta"
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
@@ -867,9 +1798,44 @@
     },
     {
       "facultyId": "vub",
+      "url": "https://vub.hr/akademski-kalendar/",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "vub",
+      "url": "https://vub.hr/mehatronika-zavrsni-rad/",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "vub",
+      "url": "https://vub.hr/sestrinstvo-zavrsni-rad/",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "vub",
+      "url": "https://vub.hr/",
+      "reasons": [
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "vub",
+      "url": "https://vub.hr/wp-content/uploads/2026/04/7._Akademski-kalendar-2026._2027._signed.pdf",
+      "reasons": [
+        "dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "vub",
       "url": null,
       "reasons": [
-        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 6; pogledaj stranicu fakulteta"
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 4; pogledaj stranicu fakulteta"
       ]
     },
     {
@@ -883,16 +1849,49 @@
       "facultyId": "vuv",
       "url": "https://vuv.hr/nastava/zavrsni-rad/rokovi-za-zavrsne-radove/",
       "reasons": [
-        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
       "facultyId": "vuv",
       "url": "https://vuv.hr/smjernice-za-zavrsne-i-diplomske-radove-u-izvanrednim-situacijama/",
       "reasons": [
-        "odlomak možda sadrži osobne podatke",
-        "više datuma, raspon ili datum bez godine",
-        "nije jasno na koju se vrstu rada rok odnosi"
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "vuv",
+      "url": "https://vuv.hr/nastava/kalendar-nastave/",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "vuv",
+      "url": "https://vuv.hr/nastava/zavrsni-rad/upute-i-pravilnik-o-zavrsnom-radu/",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "vuv",
+      "url": "https://vuv.hr/nastava/zavrsni-rad/mentori-na-zavrsnom-radu/",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "vuv",
+      "url": "https://vuv.hr/wp-content/uploads/2026/10/RokoviZaZavrsneRadove_2026-2027.pdf",
+      "reasons": [
+        "dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "vuv",
+      "url": "https://vuv.hr/wp-content/uploads/2026/07/Kalendar-nastave-2026-2027.pdf",
+      "reasons": [
+        "dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
@@ -903,17 +1902,45 @@
       ]
     },
     {
+      "facultyId": "vvg",
+      "url": "https://vvg.hr/studenti/",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "vvg",
+      "url": "https://vvg.hr/savjetovaliste-za-studente/",
+      "reasons": [
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "vvg",
+      "url": "https://vvg.hr/",
+      "reasons": [
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "vvg",
+      "url": "https://vvg.hr/app/uploads/2026/06/AKADEMSKI-KALENDAR-NASTAVE-2026-2027.pdf",
+      "reasons": [
+        "dokument nije dohvaćen (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
       "facultyId": "zsem",
       "url": "https://zsem.hr/katedre/termini-obrana-zavrsnih-i-diplomskih-radova/",
       "reasons": [
-        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+        "stranica je nedostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     },
     {
       "facultyId": "zvu",
       "url": "https://www.zvu.hr/",
       "reasons": [
-        "početna stranica nije dostupna (prazan odgovor)"
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
       ]
     }
   ],
