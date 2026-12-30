@@ -1,6 +1,6 @@
 {
  "zemlja": "SI",
- "inacica": 4,
+ "inacica": 5,
  "dokumenti": [
   {
    "id": "si-univerza-v-novi-gorici-fakulteta-za-humanistiko",
@@ -1192,7 +1192,7 @@
    "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
    "url": "https://www.fdv.uni-lj.si/raziskovanje/institut-za-druzbene-vede/raziskovalni-projekti",
    "naslov": "Raziskovalni projekti",
-   "sha256": "3af4787371906557a1e90c98f522f9cce14a62447f101cd3f8d3f1d58c70051c",
+   "sha256": "5df582be033d78dc64e053a6b247d31b5268d819987b677b97956c63fae54033",
    "pravila": {},
    "sporno": {
     "font": [
@@ -1225,13 +1225,13 @@
      {
       "vrijednost": 11,
       "citat": "KG, Nemčija Partner 10 Univerza v Ljubljani, Slovenija Partner 11",
-      "mjesto": "odlomak 1618",
+      "mjesto": "odlomak 1623",
       "nejasno": true
      },
      {
       "vrijednost": 12,
       "citat": "KG, Nemčija Partner 10 Univerza v Ljubljani, Slovenija Partner 11 RRA Zeleni Kras, Slovenija Partner 12",
-      "mjesto": "odlomak 1618",
+      "mjesto": "odlomak 1623",
       "nejasno": true
      }
     ]
@@ -1430,7 +1430,7 @@
   },
   {
    "id": "si-univerza-v-ljubljani-fkkt",
-   "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
+   "naziv": "Fakulteta za kemijo in kemijsko tehnologijo",
    "url": "https://fkkt.uni-lj.si/fileadmin/user_upload/habilitacije/PRAVILNIK_O_DIPLOMSKEM_DELU_PRVOSTOPENJSKIH_STUDIJSKIH_PROGRAMOV_FAKULTETE_ZA_KEMIJO_IN_KEMIJSKO_TEHNOLOGIJO_UNIVERZE_V_LJUBLJANI.pdf",
    "naslov": "Pravilnik o diplomskem delu prvostopenjskih študijskih programov UL FKKT - prečiščeno besedilo (25.09.2026)",
    "sha256": "ae9b9dc1784e162ec49538b2fca418e72e948a792bea969d258eef8b2d2fd8cc",
@@ -1439,7 +1439,7 @@
   },
   {
    "id": "si-univerza-v-ljubljani-fkkt",
-   "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
+   "naziv": "Fakulteta za kemijo in kemijsko tehnologijo",
    "url": "https://fkkt.uni-lj.si/fileadmin/user_upload/o_fakulteti/Pravilnik_o_spremembah_Pravilnika_o_diplomskem_delu_prvostopenjskih_studijskih_programov_Fakultete_za_kemijo_in_kemijsko_tehnologijo_Univerze_v_Ljubl.pdf",
    "naslov": "Pravilnik o spremembah Pravilnika o diplomskem delu prvostopenjskih študijskih programov (z dnem 25.09.2026)",
    "sha256": "3f0101df449fc982e84d26ff55c355a1300cace06a096d8b2ef444ca87e18298",
@@ -1448,7 +1448,7 @@
   },
   {
    "id": "si-univerza-v-ljubljani-fkkt",
-   "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
+   "naziv": "Fakulteta za kemijo in kemijsko tehnologijo",
    "url": "https://fkkt.uni-lj.si/fileadmin/user_upload/Studentski_referat/Pravilniki_studij/Pravilnik_o_diplomskem_delu_1_stopnja_CISTOPIS_sept24.pdf",
    "naslov": "Pravilnik o diplomskem delu 1. stopnje",
    "sha256": "6e6fb6861b3202cb6d665110e480ee020ad4489c31a37d5d6cc0714980d2ab5b",
@@ -1457,7 +1457,7 @@
   },
   {
    "id": "si-univerza-v-ljubljani-fkkt",
-   "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
+   "naziv": "Fakulteta za kemijo in kemijsko tehnologijo",
    "url": "https://fkkt.uni-lj.si/fileadmin/user_upload/Pravilniki_UP/Pravilnik_o_dodiplomskem_studiju/03_Pravilnik_o_diplomskem_delu_19.3.2021.pdf",
    "naslov": "Pravilnik o diplomskem delu prvostopenjskih študijskih programov Fakultete za kemijo in kemijsko tehnologijo Univerze v Ljubljani",
    "sha256": "eccb5b679dbcbcbf8aec8cbf41a02cb8b367b12266b26561515f640ccf7b22d1",
@@ -1467,7 +1467,7 @@
   },
   {
    "id": "si-univerza-v-ljubljani-fkkt",
-   "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
+   "naziv": "Fakulteta za kemijo in kemijsko tehnologijo",
    "url": "https://fkkt.uni-lj.si/fileadmin/user_upload/Pravilniki_UP/Pravilnik_o_raziskovalnem_in_magistrskem_delu_na_2._st/06_PRAVILNIK_O_RAZISKOVALNEM_IN_MAGISTRSKEM_DELU_NA_DRUGOSTOPENJSKIH_25.9.2024.pdf",
    "naslov": "Pravilnik o raziskovalnem in magistrskem delu na drugostopenjskih študijskih programih Fakultete za kemijo in kemijsko tehnologijo Univerze v Ljubljani",
    "sha256": "cdf59f626f38ff3fc106389962678c33ea54a3f29d6ece2418629aaaab426bb5",
@@ -1476,7 +1476,7 @@
   },
   {
    "id": "si-univerza-v-ljubljani-fkkt",
-   "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
+   "naziv": "Fakulteta za kemijo in kemijsko tehnologijo",
    "url": "https://fkkt.uni-lj.si/fileadmin/user_upload/Pravilniki_UP/Dr._studij_od_1.10.2021/02_Pravilnik_o_dopolnitvah_Pravilnika_o_doktorskem_studiju_na_Fakulteti_za_kemijo.pdf",
    "naslov": "Pravilnik o dopolnitvah Pravilnika o doktorskem študiju na Fakulteti za kemijo in kemijsko tehnologijo Univerze v Ljubljani",
    "sha256": "6219d83627db9381f73559f5bb754a9a6bfe94d004360b4f3bdab1a6282bf093",
@@ -1485,7 +1485,7 @@
   },
   {
    "id": "si-univerza-v-ljubljani-fkkt",
-   "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
+   "naziv": "Fakulteta za kemijo in kemijsko tehnologijo",
    "url": "https://fkkt.uni-lj.si/fileadmin/user_upload/Pravilniki_UP/Dr._studij_od_1.10.2021/01_A_Pravilnik_o_doktorskem_studiju_na_FKKT.pdf",
    "naslov": "Pravilnik o doktorskem študiju na Fakulteti za kemijo in kemijsko tehnologijo",
    "sha256": "29f3a85caff970f535013fe3d83e2f5d479bb4f6a4db8d5f5415942752567a5b",
@@ -1495,7 +1495,7 @@
   },
   {
    "id": "si-univerza-v-ljubljani-fkkt",
-   "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
+   "naziv": "Fakulteta za kemijo in kemijsko tehnologijo",
    "url": "https://fkkt.uni-lj.si/fileadmin/user_upload/Pravilniki_UP/Dr._studij_od_1.10.2018/01_Pravilnik_o_doktorskem_studiju_ULFKKT.pdf1_23.2.2018.pdf",
    "naslov": "Pravilnik o doktorskem študiju na Fakulteti za kemijo in kemijsko tehnologijo",
    "sha256": "8de5ec349885b2dfb061f47e2d44d316edf9065837dc50fd2e8d63c56e94df9a",
@@ -1505,7 +1505,7 @@
   },
   {
    "id": "si-univerza-v-ljubljani-fkkt",
-   "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
+   "naziv": "Fakulteta za kemijo in kemijsko tehnologijo",
    "url": "https://fkkt.uni-lj.si/fileadmin/user_upload/Studij/navodila_obrazci/2017_2018_naprej/2-Prijava_teme_doktorske_disertacije_2018-19.docx",
    "naslov": "Pravilniki in obrazci: FKKT",
    "sha256": "ad9834c381c17af4bb25dbddf74252a277f5dde71fe4beff7d88f1f5a24eaef7",
@@ -1515,7 +1515,7 @@
   },
   {
    "id": "si-univerza-v-ljubljani-fkkt",
-   "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
+   "naziv": "Fakulteta za kemijo in kemijsko tehnologijo",
    "url": "https://fkkt.uni-lj.si/fileadmin/user_upload/Studij/navodila_obrazci/2017_2018_naprej/4-Predloga_za_platnico_in_naslovno_stran_doktorske_disertacije.docx",
    "naslov": "Pravilniki in obrazci: FKKT",
    "sha256": "bde10f6ad88feeb8e56c3e35ffe989bb5301b22c1d5ce5f46d23fdbcf26f78f0",
@@ -1525,7 +1525,7 @@
   },
   {
    "id": "si-univerza-v-ljubljani-fkkt",
-   "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
+   "naziv": "Fakulteta za kemijo in kemijsko tehnologijo",
    "url": "https://fkkt.uni-lj.si/fileadmin/user_upload/Studij/navodila_obrazci/priloge_dr_nove_2021/7-2021novo-Izjava-mentorja.docx",
    "naslov": "Izjava mentorja, da je disertacija končana",
    "sha256": "e95f66d5c7e3e96ce16a0411b8bf81f15f0388efe583d38a8434bdb78f9f6e9d",
@@ -1535,7 +1535,7 @@
   },
   {
    "id": "si-univerza-v-ljubljani-fkkt",
-   "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
+   "naziv": "Fakulteta za kemijo in kemijsko tehnologijo",
    "url": "https://fkkt.uni-lj.si/fileadmin/user_upload/Studij/navodila_obrazci/priloge_dr_nove_2021/9-2021novo-naslovnica.docx",
    "naslov": "Predloga za naslovno stran doktorske disertacije",
    "sha256": "f6ef8229df9dc65c5f46034313d59f9031be504561ee2e93ada8b1938e1d9dbc",
@@ -1544,8 +1544,63 @@
    "izPredloska": null
   },
   {
+   "id": "si-univerza-v-ljubljani-fkkt",
+   "naziv": "Fakulteta za kemijo in kemijsko tehnologijo",
+   "url": "https://fkkt.uni-lj.si/fileadmin/user_upload/Studij/navodila_obrazci/pravilnik_dr._2024/Priloga_7-2024-izjava-mentorja.docx",
+   "naslov": "Izjava mentorja, da je disertacija končana",
+   "sha256": "a8ff67f80c415fc45a28e0fde903011f1addae8b5b7306c1122bea8a2c0e621e",
+   "pravila": {},
+   "sporno": {},
+   "izPredloska": null
+  },
+  {
+   "id": "si-univerza-v-ljubljani-fkkt",
+   "naziv": "Fakulteta za kemijo in kemijsko tehnologijo",
+   "url": "https://fkkt.uni-lj.si/fileadmin/user_upload/habilitacije/PRAVILNIK_O_RAZISKOVALNEM_IN_MAGISTRSKEM_DELU_NA_DRUGOSTOPENJSKIH_STUDIJSKIH_PROGRAMIH_FAKULTETE_ZA_KEMIJO_IN_KEMIJSKO_TEHNOLOGIJO_UNIVERZE_V_LJUBLJ.pdf",
+   "naslov": "Pravilniki in obrazci: FKKT",
+   "sha256": "3881a7a90baa9403e3a4ae38f51c059be283ea5a05bd130acba265a795a18466",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "si-univerza-v-ljubljani-fkkt",
+   "naziv": "Fakulteta za kemijo in kemijsko tehnologijo",
+   "url": "https://fkkt.uni-lj.si/fileadmin/user_upload/habilitacije/Pravilnik_o_spremembah_Pravilnika_o_raziskovalnem_in_magistrskem_delu_na_drugostopenjskih_studijskih_programih_Fakultete_za_kemijo_in_kemijsko_tehnol.pdf",
+   "naslov": "Pravilniki in obrazci: FKKT",
+   "sha256": "252f6d88bdf440a3975a02bb1088be2a130c78d8b84d6df835c3f39c22389b02",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "si-univerza-v-ljubljani-fkkt",
+   "naziv": "Fakulteta za kemijo in kemijsko tehnologijo",
+   "url": "https://fkkt.uni-lj.si/fileadmin/user_upload/Studentski_referat/Pravilniki_studij/Pravilnik_o_spremembah_Pravilnika_o_raziskovalnem_in_magistrskem_delu_na_drugostopenjskih_studijskih_programih_FKKT.pdf",
+   "naslov": "Pravilniki in obrazci: FKKT",
+   "sha256": "6d16f57459bf3fac295c6e6de491e023943af914bc75b1724c892c65d770446c",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "si-univerza-v-ljubljani-fkkt",
+   "naziv": "Fakulteta za kemijo in kemijsko tehnologijo",
+   "url": "https://fkkt.uni-lj.si/fileadmin/user_upload/Studij/navodila_obrazci/2017_2018_naprej/Pravilnik_o_doktorskem_studiju_Univerze_v_Ljubljani.pdf",
+   "naslov": "Pravilniki in obrazci: FKKT",
+   "sha256": "806a1534e8c81c452926312fe22d61d81672a88cab09c2ba9d2a4d27bf85c5eb",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "si-univerza-v-ljubljani-fkkt",
+   "naziv": "Fakulteta za kemijo in kemijsko tehnologijo",
+   "url": "https://fkkt.uni-lj.si/fileadmin/user_upload/Studij/navodila_obrazci/pravilnik_dr._2024/Pravilnik_o_DS_FKKT_2024.pdf",
+   "naslov": "Pravilnik o doktorskem študiju UL FKKT (velja z dnem 1. 10. 2024)",
+   "sha256": "56a47db16d308734faaf8298936b8330b02901636f86e576aa19cbd5a27fd637",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
    "id": "si-univerza-v-ljubljani-fmf",
-   "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
+   "naziv": "Fakulteta za matematiko in fiziko",
    "url": "https://www.fmf.uni-lj.si/documents/962/Pravilnik_o_zakljucnih_delih_UL_FMF__cistopis_-_za_objavo_in_PODPIS9.pdf",
    "naslov": "Navodila za pripravo zaključne naloge • FMF",
    "sha256": "98f9e21ac590fcf2161fb8fa0ceb73936d84da537b357d847203cc28790a857c",
@@ -1554,7 +1609,7 @@
   },
   {
    "id": "si-univerza-v-ljubljani-fmf",
-   "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
+   "naziv": "Fakulteta za matematiko in fiziko",
    "url": "https://www.fmf.uni-lj.si/documents/726/Pravilnik.OF.o.zakljucnem.delu.na.studijskih.programih.fizika-cistopis.202258.pdf",
    "naslov": "Navodila za pripravo zaključne naloge • FMF",
    "sha256": "ef3e2c969ce068479121230ca20c906d1ed20d2a6b73e78b6d2ec1da48755333",
@@ -1563,7 +1618,7 @@
   },
   {
    "id": "si-univerza-v-ljubljani-fmf",
-   "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
+   "naziv": "Fakulteta za matematiko in fiziko",
    "url": "https://www.fmf.uni-lj.si/documents/1848/Pravilnik_o_zakljucnih_delih_-_1-_stopnja_OM_-_sprememba_z_dne_16-_9-_2026_wauhx2u.pdf",
    "naslov": "Pravilnik o zaključnih delih na univerzitetnih študijskih programih OM",
    "sha256": "ef9141ff086999378d97720c0dd63f0e9c3fb6d2de30c71ae4fc93e803071dcc",
@@ -1572,7 +1627,7 @@
   },
   {
    "id": "si-univerza-v-ljubljani-fmf",
-   "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
+   "naziv": "Fakulteta za matematiko in fiziko",
    "url": "https://www.fmf.uni-lj.si/documents/1849/Pravilnik_o_zakljucnih_delih_-_2-_stopnja_OM_-_sprememba_z_dne_16-_9-_2026_SPWCBLD.pdf",
    "naslov": "Pravilnik o zaključnih delih na magistrskih študijskih programih OM",
    "sha256": "0e304285c8a7a2b79c449fa0f45c41e8b614861e5035bf823d7722dd69d6b2d7",
@@ -1581,7 +1636,17 @@
   },
   {
    "id": "si-univerza-v-ljubljani-fmf",
-   "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
+   "naziv": "Fakulteta za matematiko in fiziko",
+   "url": "https://www.fmf.uni-lj.si/documents/150/Naslovnica-diplomski-seminar.pdf",
+   "naslov": "Navodila za pripravo dela diplomskega seminarja • FMF",
+   "sha256": "31d0cb1ccfadaef07fd354fcd648ca0a7967b90c07d2cb093e39ad133e49a2c0",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "si-univerza-v-ljubljani-fmf",
+   "naziv": "Fakulteta za matematiko in fiziko",
    "url": "https://www.fmf.uni-lj.si/documents/73/Pravilnik_o_zakljucnih_delih.pdf",
    "naslov": "Pravilnik o zaključnih delih UL FMF",
    "sha256": "d67897f153acc6e80d0df53b62f06aafbb25568174e95a186c9aa632bb27e4c0",
@@ -1619,7 +1684,7 @@
   },
   {
    "id": "si-univerza-v-ljubljani-fri",
-   "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
+   "naziv": "Fakulteta za računalništvo in informatiko",
    "url": "https://www.fri.uni-lj.si/upload/Pravilniki/Navodila_za_diplomsko_delo_Senat.pdf",
    "naslov": "Navodila za pripravo, izdelavo in zagovor diplomskega dela na prvostopenjskih študijskih programih",
    "sha256": "6400995044c5b9f54774fc6ddd71d52ef13611a0643916fcac8c8743be64441e",
@@ -1628,7 +1693,7 @@
   },
   {
    "id": "si-univerza-v-ljubljani-fri",
-   "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
+   "naziv": "Fakulteta za računalništvo in informatiko",
    "url": "https://www.fri.uni-lj.si/upload/Pravilniki,%20prosnje,%20ceniki%20(NEW)/Pravilniki/spremembe_Pravilnik_za_magistrsko_delo_2025.pdf",
    "naslov": "Pravilnik o spremembah Pravilnika o magistrskem delu drugostopenjskih študijev FRI",
    "sha256": "908b3f603a09e090511f573b822af234ebe44f17936631556d7dd0167920db4a",
@@ -1637,7 +1702,7 @@
   },
   {
    "id": "si-univerza-v-ljubljani-fri",
-   "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
+   "naziv": "Fakulteta za računalništvo in informatiko",
    "url": "https://www.fri.uni-lj.si/upload/Pravilniki/Navodila_za_magistrsko_delo_Sena.pdf",
    "naslov": "Navodila za pripravo, izdelavo in zagovor magistrskega dela na drugostopenjskih študijskih programih",
    "sha256": "2da027aca11846ddcd664a5e972b7bb4037847f98722650fc4ad8ac78b13f6e2",
@@ -1646,7 +1711,15 @@
   },
   {
    "id": "si-univerza-v-ljubljani-fri",
-   "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
+   "naziv": "Fakulteta za računalništvo in informatiko",
+   "url": "https://git.fri.uni-lj.si/UL-FRI/bachelor-thesis-book/src/branch/master/diploma-predloga.pdf",
+   "naslov": "diploma-predloga.pdf",
+   "sha256": null,
+   "zapreka": "robots.txt ne dopušta"
+  },
+  {
+   "id": "si-univerza-v-ljubljani-fri",
+   "naziv": "Fakulteta za računalništvo in informatiko",
    "url": "https://www.fri.uni-lj.si/upload/Pravilniki,%20prosnje,%20ceniki%20(NEW)/Pravilniki/slovenska/2025_jul_Pravilnik_o_diplomskem_.pdf",
    "naslov": "Pravilnik o diplomskem delu prvostopenjskih študijev FRI (neuradno prečiščeno besedilo)",
    "sha256": "569be525ea9ea34d3f1a1da76c1926b07a055db188d4630717f1cda6735dff21",
@@ -1655,7 +1728,7 @@
   },
   {
    "id": "si-univerza-v-ljubljani-fri",
-   "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
+   "naziv": "Fakulteta za računalništvo in informatiko",
    "url": "https://www.fri.uni-lj.si/upload/Pravilniki,%20prosnje,%20ceniki%20(NEW)/Pravilniki/spremembe_Pravilnik_o_diplomskem_delu_2025.pdf",
    "naslov": "Pravilnik o spremembah Pravilnika o diplomskem delu prvostopenjskih študijev FRI",
    "sha256": "77e340cabaf514f06a85ea9d74b96418ad12b3113b2b85ad63d860809384ade8",
@@ -1664,7 +1737,7 @@
   },
   {
    "id": "si-univerza-v-ljubljani-fri",
-   "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
+   "naziv": "Fakulteta za računalništvo in informatiko",
    "url": "https://www.fri.uni-lj.si/upload/Pravilniki,%20prosnje,%20ceniki%20(NEW)/Pravilniki/slovenska/2025_jun_Pravilnik_za_magistrsko.pdf",
    "naslov": "Pravilnik o magistrskem delu drugostopenjskih študijev FRI (neuradno prečiščeno besedilo)",
    "sha256": "0f13403c5b2aae033f0a79de52d70bbf70259f2e27a30297bbb2773c58bcab23",
@@ -1673,7 +1746,7 @@
   },
   {
    "id": "si-univerza-v-ljubljani-fri",
-   "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
+   "naziv": "Fakulteta za računalništvo in informatiko",
    "url": "https://www.fri.uni-lj.si/upload/Pravilniki,%20vloge,%20ceniki/Navodila_za_doktorski_studij_FRI_2025.pdf",
    "naslov": "Navodila za doktorski študij Računalništvo in informatika",
    "sha256": "85ec1046efddb23050fc786e9107a9e4b2f3fcc116d6a88fb3eed9c3bec768e2",
@@ -2106,16 +2179,7 @@
   },
   {
    "id": "si-univerza-v-ljubljani-mf",
-   "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
-   "url": "https://www.mf.uni-lj.si/download_file/view/24679/476",
-   "naslov": "Instructions for the registration of the doctoral dissertation proposal and summary of the doctoral dissertation submission procedure",
-   "sha256": "31b5627dd61e9190a1268591f10555dac3a38593213faba0e350ee524baf2750",
-   "pravila": {},
-   "sporno": {}
-  },
-  {
-   "id": "si-univerza-v-ljubljani-mf",
-   "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
+   "naziv": "Medicinska fakulteta",
    "url": "https://www.mf.uni-lj.si/download_file/view/14732/476",
    "naslov": "Navodila za pripravo dispozicije doktorske disertacije",
    "sha256": "98f33d7cf872a4d85a50ba030bc96b1fb3618693c827e59a118793d4eaf3a389",
@@ -2124,7 +2188,16 @@
   },
   {
    "id": "si-univerza-v-ljubljani-mf",
-   "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
+   "naziv": "Medicinska fakulteta",
+   "url": "https://www.mf.uni-lj.si/download_file/view/11678/206",
+   "naslov": "Pravilnik o doktorskem študiju UL",
+   "sha256": "806a1534e8c81c452926312fe22d61d81672a88cab09c2ba9d2a4d27bf85c5eb",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "si-univerza-v-ljubljani-mf",
+   "naziv": "Medicinska fakulteta",
    "url": "https://www.mf.uni-lj.si/download_file/view/25018/476",
    "naslov": "Navodila za prijavo dispozicije doktorske disertacije in povzetek postopka oddaje doktorske disertacije",
    "sha256": "17f6ac544fa5ea953bef748c1508c88be890bbdbbeacc1ba44edae2d2b7d4537",
@@ -2133,7 +2206,16 @@
   },
   {
    "id": "si-univerza-v-ljubljani-mf",
-   "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
+   "naziv": "Medicinska fakulteta",
+   "url": "https://www.mf.uni-lj.si/download_file/view/24679/476",
+   "naslov": "Instructions for the registration of the doctoral dissertation proposal and summary of the doctoral dissertation submission procedure",
+   "sha256": "31b5627dd61e9190a1268591f10555dac3a38593213faba0e350ee524baf2750",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "si-univerza-v-ljubljani-mf",
+   "naziv": "Medicinska fakulteta",
    "url": "https://www.mf.uni-lj.si/application/files/2315/1073/0477/Navodila_za_prijavo_doktorske_teme_in_postopek_v_zvezi_z_doktorskim_studijem.pdf",
    "naslov": "Navodila za prijavo doktorske teme in postopek v zvezi z doktorskim študijem",
    "sha256": "61a6a7794c22c5a973b894650876b2751c7cf5ca18522580d7ff30b87cdc3b9a",
@@ -2318,15 +2400,18 @@
    "pravila": {
     "font": {
      "vrijednost": [
-      "Arial"
+      "Arial",
+      "Times New Roman"
      ],
-     "citat": "in v enaki velikosti (primer: če je besedilo poglavij in podpoglavij zapisano v pisavi Arial",
-     "mjesto": "odlomak 90"
+     "citat": "Za zapis diplomskega ali magistrskega dela izberemo med dvema priporočenima pisavama - Arial ali Times New Roman",
+     "mjesto": "odlomak 178",
+     "nejasno": true
     },
     "velicina": {
      "vrijednost": 11,
-     "citat": "in v enaki velikosti (primer: če je besedilo poglavij in podpoglavij zapisano v pisavi Arial, velikosti 11",
-     "mjesto": "odlomak 90"
+     "citat": "diplomskega ali magistrskega dela izberemo med dvema priporočenima pisavama - Arial ali Times New Roman, njuna velikost pa naj bo 11",
+     "mjesto": "odlomak 178",
+     "nejasno": true
     }
    },
    "sporno": {},
@@ -2343,7 +2428,7 @@
    "naziv": "Faculty of Natural Sciences and Engineering",
    "url": "https://www.ntf.uni-lj.si/toi/en/study/doctoral-degree/doctoral-thesis/",
    "naslov": "– Doctoral thesis",
-   "sha256": "a898250e6a6bf38dc3316530326d4873bf64d52687fdc86b125b1a105f458b76",
+   "sha256": "6c417286be68e191a97e892785126685c0d0757164402e1dfb2f817983f40555",
    "pravila": {},
    "sporno": {
     "font": [
@@ -2532,6 +2617,12 @@
      "mjesto": "stranica 1",
      "nejasno": true
     },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Formatting Font: Times New Roman, size 12",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    },
     "prored": {
      "vrijednost": 1.5,
      "citat": "Line spacing: 1,5",
@@ -2539,46 +2630,11 @@
      "nejasno": true
     }
    },
-   "sporno": {
-    "velicina": [
-     {
-      "vrijednost": 12,
-      "citat": "Formatting Font: Times New Roman, size 12",
-      "mjesto": "stranica 1",
-      "nejasno": true
-     },
-     {
-      "vrijednost": 11,
-      "citat": "references may be size 11",
-      "mjesto": "stranica 1",
-      "nejasno": true
-     }
-    ]
-   }
-  },
-  {
-   "id": "si-univerza-v-ljubljani-pf",
-   "naziv": "Faculty of Law",
-   "url": "https://www.pf.uni-lj.si/assets/Dokumenti/Pravilnik-o-prehodih.pdf",
-   "naslov": "Pravilnik o prehodih iz prvostopenjskega univerzitetnega študijskega programa pravo na enovit magistrski študijski program pravo",
-   "sha256": "123fc4fb10c7f030d3ebd0b082ded18b054ac037a5abfe17a0943ce824d00679",
-   "sken": true,
-   "pravila": {},
    "sporno": {}
   },
   {
    "id": "si-univerza-v-ljubljani-pf",
-   "naziv": "Faculty of Law",
-   "url": "https://www.pf.uni-lj.si/assets/Dokumenti/2-stopnja/Pravilnik-o-zakljucku-studija-in-magistrskem-delu-14.pdf",
-   "naslov": "Pravilnik o zaključku študija in magistrskem diplomskem delu",
-   "sha256": "f192027a6b7776495543e73eff73037a386e1b1fa62c720da1130672269103d0",
-   "sken": true,
-   "pravila": {},
-   "sporno": {}
-  },
-  {
-   "id": "si-univerza-v-ljubljani-pf",
-   "naziv": "Faculty of Law",
+   "naziv": "Pravna fakulteta",
    "url": "https://www.pf.uni-lj.si/assets/Dokumenti/pravilnik.o.prehodih.na.enovitem.magistrskem.studijskem.programu.pravo.pdf",
    "naslov": "Pravilnik o prehodih na enovitem magistrskem študijskem programu Pravo pdf 384 KB Prenesi",
    "sha256": "8576179bc417db39a59ee08661b8ba4d4bd5a735c816a6ebe35b44886501ab3d",
@@ -2588,10 +2644,30 @@
   },
   {
    "id": "si-univerza-v-ljubljani-pf",
-   "naziv": "Faculty of Law",
+   "naziv": "Pravna fakulteta",
+   "url": "https://www.pf.uni-lj.si/assets/Dokumenti/Pravilnik-o-zakljucku-studija-in-magistrskem-delu.pdf",
+   "naslov": "Pravilnik o zaključku študija in magistrskem delu pdf 389 KB Prenesi",
+   "sha256": "f192027a6b7776495543e73eff73037a386e1b1fa62c720da1130672269103d0",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "si-univerza-v-ljubljani-pf",
+   "naziv": "Pravna fakulteta",
    "url": "https://www.pf.uni-lj.si/assets/Dokumenti/pravilnik-v2.o.prehodih.na.enovitem.magistrskem.studijskem.programu.pravo.pdf",
    "naslov": "Pravilnik o prehodih",
    "sha256": "717efef015099b7141c8f6348d08cb21f5cdacf9ab9518267d71514f6311b297",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "si-univerza-v-ljubljani-pf",
+   "naziv": "Pravna fakulteta",
+   "url": "https://www.pf.uni-lj.si/assets/Dokumenti/Pravilnik-o-prehodih.pdf",
+   "naslov": "Pravilnik o prehodih iz prvostopenjskega univerzitetnega študijskega programa pravo na enovit magistrski študijski program pravo",
+   "sha256": "123fc4fb10c7f030d3ebd0b082ded18b054ac037a5abfe17a0943ce824d00679",
    "sken": true,
    "pravila": {},
    "sporno": {}
@@ -2905,7 +2981,7 @@
    "naziv": "Fakulteta za elektrotehniko, računalništvo in informatiko",
    "url": "https://feri.um.si/studij/programi/tretja-stopnja/info/pravilniki-in-dokumenti/",
    "naslov": "Pravilniki in dokumenti za prijavo teme in izdelavo doktorske disertacije - FERI",
-   "sha256": "7a7bdcf9cc353354eac097433a52f942e378275265a13490e9b5e512074d4397",
+   "sha256": "ba113f8d333987d2f7ee43a785b88dff30a1d724399fbb8972f4d105694228ce",
    "pravila": {},
    "sporno": {}
   },
@@ -3192,7 +3268,14 @@
      "mjesto": "odlomak 182"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Calibri"
+    ],
+    "velicina": 12,
+    "prored": 1.15
+   }
   },
   {
    "id": "si-univerza-v-mariboru-fgpa",
@@ -3230,7 +3313,14 @@
      "mjesto": "odlomak 182"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Calibri"
+    ],
+    "velicina": 12,
+    "prored": 1.15
+   }
   },
   {
    "id": "si-univerza-v-mariboru-fgpa",
@@ -3268,7 +3358,14 @@
      "mjesto": "odlomak 182"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Calibri"
+    ],
+    "velicina": 12,
+    "prored": 1.15
+   }
   },
   {
    "id": "si-univerza-v-mariboru-fgpa",
@@ -3306,7 +3403,14 @@
      "mjesto": "odlomak 182"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Calibri"
+    ],
+    "velicina": 12,
+    "prored": 1.15
+   }
   },
   {
    "id": "si-univerza-v-mariboru-fgpa",
@@ -3344,15 +3448,24 @@
      "mjesto": "odlomak 182"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Calibri"
+    ],
+    "velicina": 12,
+    "prored": 1.15
+   }
   },
   {
    "id": "si-univerza-v-mariboru-fgpa",
    "naziv": "Fakulteta za gradbeništvo, prometno inženirstvo in arhitekturo",
    "url": "https://www.fgpa.um.si/wp-content/uploads/2025/03/Arhitektura_Navodila-za-prijavo-tem-magistrskih-nalog-v-studijskem-letu-2024-25.pdf",
    "naslov": "Arhitektura_Navodila za prijavo tem magistrskih nalog v študijskem letu 2024-25",
-   "sha256": null,
-   "zapreka": "poslužitelj šalje stranicu za provjeru posjetitelja"
+   "sha256": "6b0255ef9bddb4be2e4653feff77ac2b92d140a71da7cec194262b6d925d3597",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
   },
   {
    "id": "si-univerza-v-mariboru-fkkt",
@@ -3533,13 +3646,6 @@
    "naslov": "Navodila za izdelavo diplomskega dela",
    "sha256": "66da505df47ba080ddb507499c5d136d15f31ec406badc48cdda49bdc8cf13d7",
    "pravila": {
-    "font": {
-     "vrijednost": [
-      "Times New Roman"
-     ],
-     "citat": "Primer prikazuje pravilno pisanje simbolov veličin (poševno in Times New Roman",
-     "mjesto": "stranica 35"
-    },
     "velicina": {
      "vrijednost": 11,
      "citat": "Velikost pisave za tekst naj bo enajst pik (11",
@@ -3551,7 +3657,27 @@
      "mjesto": "stranica 30"
     }
    },
-   "sporno": {}
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Arial",
+       "Helvetica"
+      ],
+      "citat": "6.1 Oblika in velikost pisave Uporabite U pokončnoU obliko pisave Arial ali Helvetica",
+      "mjesto": "stranica 30",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "Simbole za veličine in spremenljivke pišemo poševno, v naboru Times New Roman",
+      "mjesto": "stranica 35",
+      "nejasno": true
+     }
+    ]
+   }
   },
   {
    "id": "si-univerza-v-mariboru-fl",
@@ -4517,23 +4643,76 @@
    "naslov": "Prijava teme doktorske disertacije",
    "sha256": "bb713bbdd54793dbc077b99daeef59ea74c76680b4c8dd6247a13c1493d68ee3",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "si-univerza-v-mariboru-ff",
    "naziv": "Filozofska fakulteta",
    "url": "https://ff.um.si/wp-content/uploads/Predloga_dispozicije_teme_doktorske_disertacije_UM_final_ANG_od_1_6_2026.docx",
    "naslov": "link to document",
-   "sha256": null,
-   "zapreka": "poslužitelj šalje stranicu za provjeru posjetitelja"
+   "sha256": "3f72cc286237b7b1e25209ab0c96305ec52f26f805e8ee9d98f4a2ccb954979b",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Technical specifications: font size 11",
+     "mjesto": "odlomak 62",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Technical specifications: font size 11 pt, single spacing, margins of 2.5 cm on all",
+     "mjesto": "odlomak 62"
+    }
+   },
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Calibri"
+    ],
+    "velicina": 11,
+    "prored": 1,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 2.5,
+     "desno": 2.5
+    }
+   }
   },
   {
    "id": "si-univerza-v-mariboru-ff",
    "naziv": "Filozofska fakulteta",
    "url": "https://ff.um.si/wp-content/uploads/Predloga_dispozicije_teme_doktorske_disertacije_UM_final_SLO_od_1_6_2026.docx",
    "naslov": "povezava do dokumenta",
-   "sha256": null,
-   "zapreka": "poslužitelj šalje stranicu za provjeru posjetitelja"
+   "sha256": "007052a483b4665d45756b35d627386cfce5337ec80b74b88a0cd59180b9c76c",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Tehnične specifikacije: velikost pisave 11",
+     "mjesto": "odlomak 62",
+     "nejasno": true
+    }
+   },
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Calibri"
+    ],
+    "velicina": 12,
+    "prored": 1,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 2.5,
+     "desno": 2.5
+    }
+   }
   },
   {
    "id": "si-univerza-v-mariboru-mf",
@@ -4565,7 +4744,7 @@
    "naziv": "Medicinska fakulteta",
    "url": "https://mf.um.si/podiplomski-studijski-program/navodila-in-informacije/",
    "naslov": "Navodila in informacije - Medicinska Fakulteta Maribor",
-   "sha256": "e227aedeb5d19b38a4971260b9ff3c86138596fc27e9cc36e4fe8012376e1244",
+   "sha256": "a7ab174576365c7ad0259a1cb9c8f3e297e0779623ae81665bf0e58157ed7228",
    "pravila": {},
    "sporno": {}
   },
@@ -4574,7 +4753,7 @@
    "naziv": "Medicinska fakulteta",
    "url": "https://mf.um.si/biomedicinska-tehnologija/",
    "naslov": "Biomedicinska tehnologija - Medicinska Fakulteta Maribor",
-   "sha256": "84c5d959ce0b65d17a60266ebb9bb967a92b04912821937054d62fd4696f1745",
+   "sha256": "86ca49f24d40968ba97ec0e3f6e3c7bc6b5bc0e83a0789a3c42f0f6990681fa4",
    "pravila": {},
    "sporno": {}
   },
@@ -4699,7 +4878,7 @@
    "naziv": "Pedagoška fakulteta",
    "url": "https://pef.um.si/studij/studij/zakljucno-delo/",
    "naslov": "Navodila za pripravo zaključnih del (od 1. 6. 2026 naprej) - Pedagoška Fakulteta UM",
-   "sha256": "9cc388bdfe0a7a5c8754d178b7f5e9b3147bffcf8e2091e5f93b83fcaca05108",
+   "sha256": "6497bdeefe8f00232d7f6cf5d02ffd7bdcf2fe90d1363a2fa88ceface25bfa1e",
    "pravila": {},
    "sporno": {}
   },
@@ -4965,6 +5144,15 @@
    "url": "https://moja.um.si/student/SiteAssets/Strani/Pravilniki-in-predpisi/Pravilnik%20o%20doktorskem%20%C5%A1tudiju%20na%20Univerzi%20v%20Mariboru%20(UPB%201).pdf",
    "naslov": "Pravilnik o doktorskem študiju na Univerzi v Mariboru 012/2018/1",
    "sha256": "a91040fe1841f8bc5cc3893ae0b1ee0d2229717e27db453376fbdfb60b215f8a",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "si-erudio-visokosolsko-sredisce",
+   "naziv": "ERUDIO Visokošolsko središče",
+   "url": "https://www.erudio.si/images/vis/obrazci/evs_-_pravilnik_o_napredovanju_po_studijskem_programu_in_dokoncanju_studija.docx.pdf",
+   "naslov": "Pravilnik o napredovanju po študijskem programu in dokončanju študija",
+   "sha256": "29793c755a949d27cebdceb37f490700a70deb6f84645c0f89d0f59850b502c2",
    "pravila": {},
    "sporno": {}
   },
@@ -5339,7 +5527,7 @@
      "vrijednost": [
       "Arial"
      ],
-     "citat": "Font and font size in footnotes: Arial",
+     "citat": "Font and font size: Arial",
      "mjesto": "stranica 7",
      "nejasno": true
     },
@@ -5487,104 +5675,436 @@
    "naziv": "Nova univerza",
    "url": "https://www.nova-uni.si/wp-content/uploads/2026/09/Pravilnik-o-izdelavi-zakljucnih-del-v-tujem-jeziku-na-Novi-univerzi-cistopis.pdf",
    "naslov": "Pravilnik o izdelavi zaključnih del v tujem jeziku na Novi univerzi &#8211; čistopis",
-   "sha256": null,
-   "zapreka": "poslužitelj šalje stranicu za provjeru posjetitelja"
+   "sha256": "b3277952469137d93b4b85d483174f5db98045fdf92ce98864c5bc969980e006",
+   "pravila": {},
+   "sporno": {}
   },
   {
    "id": "si-nova-univerza",
    "naziv": "Nova univerza",
    "url": "https://www.nova-uni.si/wp-content/uploads/2022/06/PRAVILNIK-O-IZDELAVI-ZAKLJUCNIH-DEL-V-TUJEM-JEZIKU-NA-NOVI-UNIVERZI-.pdf",
    "naslov": "PRAVILNIK-O-IZDELAVI-ZAKLJUCNIH-DEL-V-TUJEM-JEZIKU-NA-NOVI-UNIVERZI-",
-   "sha256": null,
-   "zapreka": "poslužitelj šalje stranicu za provjeru posjetitelja"
+   "sha256": "0feb7d45e0724d8b7c8dac1b3965dac35624316d01b525bbabc92f99b65ed2d1",
+   "pravila": {},
+   "sporno": {}
   },
   {
    "id": "si-nova-univerza",
    "naziv": "Nova univerza",
    "url": "https://www.nova-uni.si/wp-content/uploads/2026/09/TEHNICNA-NAVODILA-2026C_koncna.doc",
    "naslov": "TEHNIČNA NAVODILA 2026C_končna",
-   "sha256": null,
-   "zapreka": "poslužitelj šalje stranicu za provjeru posjetitelja"
+   "sha256": "a977413008528042ac6a583f9aa530f088b519bee30e6ed12e781353b8e40cdc",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "Oblika in velikost pisave besedila: Arial",
+     "mjesto": "odlomak 88"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Oblika in velikost pisave besedila: Arial, 12",
+     "mjesto": "odlomak 88"
+    },
+    "prored": {
+     "vrijednost": 1.15,
+     "citat": "Razmik med vrsticami: 1,15",
+     "mjesto": "odlomak 91",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Robovi: robovi so zgoraj, spodaj, desno in levo poravnani od roba 2,50 cm",
+     "mjesto": "odlomak 87"
+    }
+   },
+   "sporno": {}
   },
   {
    "id": "si-nova-univerza",
    "naziv": "Nova univerza",
    "url": "https://www.nova-uni.si/wp-content/uploads/2026/09/TEHNICNA-NAVODILA-2026C_koncna-1.pdf",
    "naslov": "TEHNIČNA NAVODILA 2026C_končna",
-   "sha256": null,
-   "zapreka": "poslužitelj šalje stranicu za provjeru posjetitelja"
+   "sha256": "c71b12cf1a47a0db8e5751b6efd0e7961000c472b82bdbe8073eddcfcfa03ca0",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "Oblika in velikost pisave besedila: Arial",
+     "mjesto": "stranica 7"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Oblika in velikost pisave besedila: Arial, 12",
+     "mjesto": "stranica 7"
+    },
+    "prored": {
+     "vrijednost": 1.15,
+     "citat": "Razmik med vrsticami: 1,15",
+     "mjesto": "stranica 7",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Robovi: robovi so zgoraj, spodaj, desno in levo poravnani od roba 2,50 cm",
+     "mjesto": "stranica 7"
+    }
+   },
+   "sporno": {}
   },
   {
    "id": "si-nova-univerza",
    "naziv": "Nova univerza",
    "url": "https://www.nova-uni.si/wp-content/uploads/2026/09/TEHNICNA-NAVODILA-2026C_koncna.pdf",
    "naslov": "TEHNIČNA NAVODILA 2026C_končna",
-   "sha256": null,
-   "zapreka": "poslužitelj šalje stranicu za provjeru posjetitelja"
+   "sha256": "c71b12cf1a47a0db8e5751b6efd0e7961000c472b82bdbe8073eddcfcfa03ca0",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "Oblika in velikost pisave besedila: Arial",
+     "mjesto": "stranica 7"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Oblika in velikost pisave besedila: Arial, 12",
+     "mjesto": "stranica 7"
+    },
+    "prored": {
+     "vrijednost": 1.15,
+     "citat": "Razmik med vrsticami: 1,15",
+     "mjesto": "stranica 7",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Robovi: robovi so zgoraj, spodaj, desno in levo poravnani od roba 2,50 cm",
+     "mjesto": "stranica 7"
+    }
+   },
+   "sporno": {}
   },
   {
    "id": "si-nova-univerza",
    "naziv": "Nova univerza",
    "url": "https://www.nova-uni.si/wp-content/uploads/2026/06/TEHNICNA-NAVODILA-2025.pdf",
    "naslov": "TEHNIČNA NAVODILA 2025",
-   "sha256": null,
-   "zapreka": "poslužitelj šalje stranicu za provjeru posjetitelja"
+   "sha256": "4dad9f9f7939dda2c3a74ccc41eb6ab7e42aa1c85cd162be44ca92ce6f4c84ea",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "Oblika in velikost pisave besedila: Arial",
+     "mjesto": "stranica 7"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Oblika in velikost pisave besedila: Arial, 12",
+     "mjesto": "stranica 7"
+    },
+    "prored": {
+     "vrijednost": 1.15,
+     "citat": "Razmik med vrsticami: 1,15",
+     "mjesto": "stranica 7",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Robovi: robovi so zgoraj, spodaj, desno in levo poravnani od roba 2,50 cm",
+     "mjesto": "stranica 7"
+    }
+   },
+   "sporno": {}
   },
   {
    "id": "si-nova-univerza",
    "naziv": "Nova univerza",
    "url": "https://www.nova-uni.si/wp-content/uploads/2026/05/TEHNICNA-NAVODILA-2025b.pdf",
    "naslov": "TEHNIČNA NAVODILA 2025b",
-   "sha256": null,
-   "zapreka": "poslužitelj šalje stranicu za provjeru posjetitelja"
+   "sha256": "4c86bcc0cc9162d91cd1627b9fd05836ef198ffcb4248131edaa9ff2db4b942e",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "Oblika in velikost pisave besedila: Arial",
+     "mjesto": "stranica 7"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Oblika in velikost pisave besedila: Arial, 12",
+     "mjesto": "stranica 7"
+    },
+    "prored": {
+     "vrijednost": 1.15,
+     "citat": "Razmik med vrsticami: 1,15",
+     "mjesto": "stranica 7",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Robovi: robovi so zgoraj, spodaj, desno in levo poravnani od roba 2,50 cm",
+     "mjesto": "stranica 7"
+    }
+   },
+   "sporno": {}
   },
   {
    "id": "si-nova-univerza",
    "naziv": "Nova univerza",
    "url": "https://www.nova-uni.si/wp-content/uploads/2025/10/TEHNICNA-NAVODILA-2025.pdf",
    "naslov": "TEHNIČNA NAVODILA 2025",
-   "sha256": null,
-   "zapreka": "poslužitelj šalje stranicu za provjeru posjetitelja"
+   "sha256": "4d20e148281f28b95d2f59cab6ef965380fe92eac1705f028b42e659124325fa",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "Oblika in velikost pisave besedila: Arial",
+     "mjesto": "stranica 7"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Oblika in velikost pisave besedila: Arial, 12",
+     "mjesto": "stranica 7"
+    },
+    "prored": {
+     "vrijednost": 1.15,
+     "citat": "Razmik med vrsticami: 1,15",
+     "mjesto": "stranica 7",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Robovi: robovi so zgoraj, spodaj, desno in levo poravnani od roba 2,50 cm",
+     "mjesto": "stranica 7"
+    }
+   },
+   "sporno": {}
   },
   {
    "id": "si-nova-univerza",
    "naziv": "Nova univerza",
    "url": "https://www.nova-uni.si/wp-content/uploads/2024/09/Tehnicna-navodila-za-izdelavo-zakljucnih-del-2024-k-3.pdf",
    "naslov": "Tehnična navodila za izdelavo zaključnih del 2024 k",
-   "sha256": null,
-   "zapreka": "poslužitelj šalje stranicu za provjeru posjetitelja"
+   "sha256": "23c4c788d68de8d33768c17f0effd7cc12fbf42853cd6fd6c7720f4f593d43b7",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "Oblika in velikost pisave besedila: Arial",
+     "mjesto": "stranica 7"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Oblika in velikost pisave besedila: Arial, 12",
+     "mjesto": "stranica 7"
+    },
+    "prored": {
+     "vrijednost": 1.15,
+     "citat": "Razmik med vrsticami: 1,15",
+     "mjesto": "stranica 7",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Robovi: robovi so zgoraj, spodaj, desno in levo poravnani od roba 2,50 cm",
+     "mjesto": "stranica 7"
+    }
+   },
+   "sporno": {}
   },
   {
    "id": "si-nova-univerza",
    "naziv": "Nova univerza",
    "url": "https://www.nova-uni.si/wp-content/uploads/2024/09/Tehnicna-navodila-za-izdelavo-zakljucnih-del-2024-k-2.pdf",
    "naslov": "Tehnična navodila za izdelavo zaključnih del 2024 k",
-   "sha256": null,
-   "zapreka": "poslužitelj šalje stranicu za provjeru posjetitelja"
+   "sha256": "23c4c788d68de8d33768c17f0effd7cc12fbf42853cd6fd6c7720f4f593d43b7",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "Oblika in velikost pisave besedila: Arial",
+     "mjesto": "stranica 7"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Oblika in velikost pisave besedila: Arial, 12",
+     "mjesto": "stranica 7"
+    },
+    "prored": {
+     "vrijednost": 1.15,
+     "citat": "Razmik med vrsticami: 1,15",
+     "mjesto": "stranica 7",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Robovi: robovi so zgoraj, spodaj, desno in levo poravnani od roba 2,50 cm",
+     "mjesto": "stranica 7"
+    }
+   },
+   "sporno": {}
   },
   {
    "id": "si-nova-univerza",
    "naziv": "Nova univerza",
    "url": "https://www.nova-uni.si/wp-content/uploads/2024/09/Tehnicna-navodila-za-izdelavo-zakljucnih-del-2024-k-1.pdf",
    "naslov": "Tehnična navodila za izdelavo zaključnih del 2024 k",
-   "sha256": null,
-   "zapreka": "poslužitelj šalje stranicu za provjeru posjetitelja"
+   "sha256": "23c4c788d68de8d33768c17f0effd7cc12fbf42853cd6fd6c7720f4f593d43b7",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "Oblika in velikost pisave besedila: Arial",
+     "mjesto": "stranica 7"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Oblika in velikost pisave besedila: Arial, 12",
+     "mjesto": "stranica 7"
+    },
+    "prored": {
+     "vrijednost": 1.15,
+     "citat": "Razmik med vrsticami: 1,15",
+     "mjesto": "stranica 7",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Robovi: robovi so zgoraj, spodaj, desno in levo poravnani od roba 2,50 cm",
+     "mjesto": "stranica 7"
+    }
+   },
+   "sporno": {}
   },
   {
    "id": "si-nova-univerza",
    "naziv": "Nova univerza",
    "url": "https://www.nova-uni.si/wp-content/uploads/2024/09/Tehnicna-navodila-za-izdelavo-zakljucnih-del-2024-k.pdf",
    "naslov": "Tehnična navodila za izdelavo zaključnih del 2024 k",
-   "sha256": null,
-   "zapreka": "poslužitelj šalje stranicu za provjeru posjetitelja"
+   "sha256": "23c4c788d68de8d33768c17f0effd7cc12fbf42853cd6fd6c7720f4f593d43b7",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "Oblika in velikost pisave besedila: Arial",
+     "mjesto": "stranica 7"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Oblika in velikost pisave besedila: Arial, 12",
+     "mjesto": "stranica 7"
+    },
+    "prored": {
+     "vrijednost": 1.15,
+     "citat": "Razmik med vrsticami: 1,15",
+     "mjesto": "stranica 7",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Robovi: robovi so zgoraj, spodaj, desno in levo poravnani od roba 2,50 cm",
+     "mjesto": "stranica 7"
+    }
+   },
+   "sporno": {}
   },
   {
    "id": "si-nova-univerza",
    "naziv": "Nova univerza",
    "url": "https://www.nova-uni.si/wp-content/uploads/2024/08/Tehnicna-navodila-za-izdelavo-zakljucnih-del-2024.pdf",
    "naslov": "Tehnična navodila za izdelavo zaključnih del 2024",
-   "sha256": null,
-   "zapreka": "poslužitelj šalje stranicu za provjeru posjetitelja"
+   "sha256": "5757fa790d65c7995eb51963195a0a9368dbccf2eb730832f6a80722c31c4a72",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "Oblika in velikost pisave besedila: Arial",
+     "mjesto": "stranica 7"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Oblika in velikost pisave besedila: Arial, 12",
+     "mjesto": "stranica 7"
+    },
+    "prored": {
+     "vrijednost": 1.15,
+     "citat": "Razmik med vrsticami: 1,15",
+     "mjesto": "stranica 7",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Robovi: robovi so zgoraj, spodaj, desno in levo poravnani od roba 2,50 cm",
+     "mjesto": "stranica 7"
+    }
+   },
+   "sporno": {}
   },
   {
    "id": "si-fakulteta-za-dizajn-sve",
@@ -5704,7 +6224,7 @@
   },
   {
    "id": "si-unm-fini-sve",
-   "naziv": "UNM FINI",
+   "naziv": "Fakulteta za industrijski inženiring Novo mesto",
    "url": "https://www.fini-unm.si/wp-content/uploads/2024/12/Pravilnik-o-doktorskem-studiju_sprejeto.pdf",
    "naslov": "Pravilnik",
    "sha256": "464950da7b31d48541225f61adc104d9b85263c3706606e2533d2c406e5f49c5",
@@ -5723,7 +6243,7 @@
   },
   {
    "id": "si-unm-fini-sve",
-   "naziv": "UNM FINI",
+   "naziv": "Fakulteta za industrijski inženiring Novo mesto",
    "url": "https://www.fini-unm.si/wp-content/uploads/2023/06/Pravilnik-o-doktorskem-študiju__čistopis_sprejeto.pdf",
    "naslov": "Pravilnik o doktorskem študiju__čistopis_sprejeto",
    "sha256": "f9681392ed64c747297d385dbd4b6206b9a2a131befd66c9ec83066bbfef5f20",
@@ -5837,8 +6357,29 @@
    "naziv": "Fakulteta za informacijske študije",
    "url": "https://www.fis.unm.si/media/PRAVILNIK-O-DIPLOMSKI-IN-MAGISTRSKI-NALOGI.pdf",
    "naslov": "PRAVILNIK O DIPLOMSKI IN MAGISTRSKI NALOGI",
-   "sha256": null,
-   "zapreka": "poslužitelj šalje stranicu za provjeru posjetitelja"
+   "sha256": "cafca32b51999bdfebc38c2d8122c20b51e2f8b51c7080659c25254e7d6a07a8",
+   "sken": true,
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "strani brez prilog, magistrska naloga pa obsega praviloma 60-80 strani brez prilog (font TImes New Roman",
+     "mjesto": "stranica 12",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "40-60 strani brez prilog, magistrska naloga pa obsega praviloma 60-80 strani brez prilog (font TImes New Roman, velikost črt v tekstu 12",
+     "mjesto": "stranica 12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "praviloma 60-80 strani brez prilog (font TImes New Roman, velikost črt v tekstu 12, razmik med vrstnicami 1.5",
+     "mjesto": "stranica 12"
+    }
+   },
+   "sporno": {}
   },
   {
    "id": "si-unm-fpuv",
@@ -6451,6 +6992,54 @@
    "zapreka": "robots.txt ne dopušta"
   },
   {
+   "id": "si-fakulteta-za-tehnologijo-polimerov-sve",
+   "naziv": "Fakulteta za tehnologijo polimerov",
+   "url": "https://www.ftpo.eu/Portals/0/06_1_1a_Priloga1a-DD-Prijava_predloga_teme_diplomskega_dela%28predlagatelj_student%29_1.docx",
+   "naslov": "Priloga 1a: Prijava predloga teme diplomskega dela (predlagatelj študent)",
+   "sha256": null,
+   "zapreka": "robots.txt ne dopušta"
+  },
+  {
+   "id": "si-fakulteta-za-tehnologijo-polimerov-sve",
+   "naziv": "Fakulteta za tehnologijo polimerov",
+   "url": "https://www.ftpo.eu/Portals/0/06_1_1b_Priloga1b-DD-Prijava_predloga_teme_diplomskega_dela%28predlagatelj_partner_iz_industrije_ali_raziskovalne_sfere%29_1.docx",
+   "naslov": "Priloga 1b: Prijava predloga teme diplomskega dela (predlagatelj partner iz industrije ali raziskovalne sfere)",
+   "sha256": null,
+   "zapreka": "robots.txt ne dopušta"
+  },
+  {
+   "id": "si-fakulteta-za-tehnologijo-polimerov-sve",
+   "naziv": "Fakulteta za tehnologijo polimerov",
+   "url": "https://www.ftpo.eu/Portals/0/06_1_1c_Priloga1c-DD-Prijava_predloga_teme_diplomskega_dela%20%28predlagatelj_visokosolski_ucitelj_ali_sodelovec%29_1.docx",
+   "naslov": "Priloga 1c: Prijava predloga teme diplomskega dela (predlagatelj visokošolsku učitelj ali sodelavec)",
+   "sha256": null,
+   "zapreka": "robots.txt ne dopušta"
+  },
+  {
+   "id": "si-fakulteta-za-tehnologijo-polimerov-sve",
+   "naziv": "Fakulteta za tehnologijo polimerov",
+   "url": "https://www.ftpo.eu/Portals/0/06_2_1a_Priloga1a-MD-Prijava_predloga_teme_magistrskega_dela%28predlagatelj_student%29_1.docx",
+   "naslov": "Priloga 1a: Prijava predloga teme magistrskega dela (predlagatelj študent)",
+   "sha256": null,
+   "zapreka": "robots.txt ne dopušta"
+  },
+  {
+   "id": "si-fakulteta-za-tehnologijo-polimerov-sve",
+   "naziv": "Fakulteta za tehnologijo polimerov",
+   "url": "https://www.ftpo.eu/Portals/0/06_2_1b_Priloga1b-MD-Prijava_predloga_teme_magistrskega_dela%28predlagatelj_partner_iz_industrije_ali_raziskovalne_sfere%29_1.docx",
+   "naslov": "Priloga 1b: Prijava predloga teme magistrskega dela (predlagatelj partner iz industrije ali raziskovalne sfere)",
+   "sha256": null,
+   "zapreka": "robots.txt ne dopušta"
+  },
+  {
+   "id": "si-fakulteta-za-tehnologijo-polimerov-sve",
+   "naziv": "Fakulteta za tehnologijo polimerov",
+   "url": "https://www.ftpo.eu/Portals/0/06_2_1c_Priloga1c-MD-Prijava_predloga_teme_magistrskega_dela%20%28predlagatelj_visokosolski_ucitelj_ali_sodelovec%29_1.docx",
+   "naslov": "Priloga 1c: Prijava predloga teme magistrskega dela (predlagatelj visokošolski učitelj ali sodelavec)",
+   "sha256": null,
+   "zapreka": "robots.txt ne dopušta"
+  },
+  {
    "id": "si-univerza-na-primorskem-fvz",
    "naziv": "UP Fakulteta za vede o zdravju",
    "url": "https://fvz.upr.si/wp-content/uploads/2025/10/3_Pravilnik_o_pripravi_in_zagovoru_zakljucnega_dela_2.st_23.10.2025_pdf.pdf",
@@ -6779,7 +7368,7 @@
       "lijevo": 2.5,
       "desno": 2.5
      },
-     "citat": "Z: s — poza \" rj va em | bne komaj — sela arr IH Slika 1: Shranjevanje v format PDF-A 3.2 Robovi Zgornji in spodnji rob besedila sta od roba strani oddaljena 28 mm, desni in levi rob pa 25 mm",
+     "citat": "Možnosti za PDF: ISO 19005-1 skladen (PDF/A) IH Slika 1: Shranjevanje v format PDF-A 3.2 Robovi Zgornji in spodnji rob besedila sta od roba strani oddaljena 28 mm, desni in levi rob pa 25 mm",
      "mjesto": "stranica 3"
     }
    },
@@ -6831,7 +7420,7 @@
       "lijevo": 2.5,
       "desno": 2.5
      },
-     "citat": "Shrani kot z3 S mem — — JJ nana NA Slika 1: Shranjevanje v format PDF-A 3.2 Robovi Zgornji in spodnji rob besedila sta od roba strani oddaljena 28 mm, desni in levi rob pa 25 mm",
+     "citat": "Shrani kot UN Slika 1: Shranjevanje v format PDF-A 3.2 Robovi Zgornji in spodnji rob besedila sta od roba strani oddaljena 28 mm, desni in levi rob pa 25 mm",
      "mjesto": "stranica 4"
     }
    },
@@ -7082,7 +7671,7 @@
   },
   {
    "id": "si-fakultete-za-komercialne-in-poslovne-vede-sve",
-   "naziv": "Fakultete za Komercialne in Poslovne Vede",
+   "naziv": "Fakulteta za komercialne in poslovne vede",
    "url": "https://www.fkpv.si/wp-content/uploads/2016/09/pravilnik-o-mn-24-3-2022-st-18-1.pdf",
    "naslov": "Pravilnik o magistrski nalogi",
    "sha256": "1b92afa39a5732519943c7268825bc1d4e788f15d85cf3ae988463700b2c8140",
@@ -7112,9 +7701,9 @@
   },
   {
    "id": "si-fakultete-za-komercialne-in-poslovne-vede-sve",
-   "naziv": "Fakultete za Komercialne in Poslovne Vede",
+   "naziv": "Fakulteta za komercialne in poslovne vede",
    "url": "https://www.fkpv.si/wp-content/uploads/2016/09/pravilnik-o-izvajanju-doktorskega-studija-14-5-2025-st-30.pdf",
-   "naslov": "Pravilnik o izvajanju doktorskega študija",
+   "naslov": "Pravilnik o izvajanju doktorskega študija-14.5.2025-št.30",
    "sha256": "c74f199448604e691c2a0e5501c1d5522aa31da34b7dee713fddcff35abbd5cb",
    "pravila": {},
    "sporno": {}
@@ -7276,7 +7865,7 @@
    "naziv": "Fakulteta za varstvo okolja",
    "url": "https://fvo.si/studij/dodiplomski-studij/diplomsko-delo/",
    "naslov": "Diplomsko delo - FVO",
-   "sha256": "bfbc138ba94b2a8f2b1cce90070225017e410c690980b7c8c6fbd4929d3633b0",
+   "sha256": "de81bcfde624ddd676040d2a144a6b01552305aa0acbc0fba60a12b143e4626a",
    "pravila": {},
    "sporno": {}
   },
@@ -7298,7 +7887,7 @@
   },
   {
    "id": "si-mednarodna-fakulteta-za-druzbene-in-poslovne-studije-sve",
-   "naziv": "Mednarodna Fakulteta za Družbene in Poslovne Študije",
+   "naziv": "Mednarodna fakulteta za družbene in poslovne študije Celje",
    "url": "https://mfdps.si/wp-content/uploads/2026/11/34-2026_Pravilnik-o-doktorskem-studiju.pdf",
    "naslov": "34-2026_Pravilnik o doktorskem študiju",
    "sha256": "5fe167ff3c2468a671e45db0f149f3a0d6c449ba0bc24fc8e8e56e63af409233",
@@ -7307,7 +7896,7 @@
   },
   {
    "id": "si-mednarodna-fakulteta-za-druzbene-in-poslovne-studije-sve",
-   "naziv": "Mednarodna Fakulteta za Družbene in Poslovne Študije",
+   "naziv": "Mednarodna fakulteta za družbene in poslovne študije Celje",
    "url": "https://mfdps.si/wp-content/uploads/2026/08/8-2026_Pravilnik-o-doktorskem-studiju-_Senat-25.2.2026_Zadnja-2.pdf",
    "naslov": "8-2026_Pravilnik o doktorskem študiju _Senat 25.2.2026_Zadnja",
    "sha256": "4538fe29e5395784080a25c39b3257cfac8d08422d41b4a82db3c3598cac7f16",
@@ -7316,7 +7905,7 @@
   },
   {
    "id": "si-mednarodna-fakulteta-za-druzbene-in-poslovne-studije-sve",
-   "naziv": "Mednarodna Fakulteta za Družbene in Poslovne Študije",
+   "naziv": "Mednarodna fakulteta za družbene in poslovne študije Celje",
    "url": "https://mfdps.si/wp-content/uploads/2026/08/8-2026_Pravilnik-o-doktorskem-studiju-_Senat-25.2.2026_Zadnja-1.pdf",
    "naslov": "8-2026_Pravilnik o doktorskem študiju _Senat 25.2.2026_Zadnja",
    "sha256": "d4d700260b84c5447ad38d60737d51a3f67185c5658d5e84ce167fb00457a62e",
@@ -7325,7 +7914,7 @@
   },
   {
    "id": "si-mednarodna-fakulteta-za-druzbene-in-poslovne-studije-sve",
-   "naziv": "Mednarodna Fakulteta za Družbene in Poslovne Študije",
+   "naziv": "Mednarodna fakulteta za družbene in poslovne študije Celje",
    "url": "https://mfdps.si/wp-content/uploads/2026/08/8-2026_Pravilnik-o-doktorskem-studiju-_Senat-25.2.2026_Zadnja.pdf",
    "naslov": "8-2026_Pravilnik o doktorskem študiju _Senat 25.2.2026_Zadnja",
    "sha256": "68ce0825140904eccc939484f56474e48af6e7c85ff08ef4f145200cc126e3ad",
@@ -7334,7 +7923,7 @@
   },
   {
    "id": "si-mednarodna-fakulteta-za-druzbene-in-poslovne-studije-sve",
-   "naziv": "Mednarodna Fakulteta za Družbene in Poslovne Študije",
+   "naziv": "Mednarodna fakulteta za družbene in poslovne študije Celje",
    "url": "https://mfdps.si/wp-content/uploads/2026/04/8-2026_Pravilnik-o-doktorskem-studiju_25.2.2026-1.pdf",
    "naslov": "8-2026_Pravilnik o doktorskem študiju_25.2.2026",
    "sha256": "424cbe30f2b135f125059396192fa459b09967208a8e2a6aca7ff8e78e23a8b9",
@@ -7343,7 +7932,25 @@
   },
   {
    "id": "si-mednarodna-fakulteta-za-druzbene-in-poslovne-studije-sve",
-   "naziv": "Mednarodna Fakulteta za Družbene in Poslovne Študije",
+   "naziv": "Mednarodna fakulteta za družbene in poslovne študije Celje",
+   "url": "https://mfdps.si/wp-content/uploads/2026/02/22_2025-Pravilnik-o-zakljucku-studija-I.stopnja.pdf",
+   "naslov": "22_2025- Pravilnik o zaključku studija-I.stopnja",
+   "sha256": "bd31aea0b284b025060f99565d42958f7ef71caf584aa52d81dd27b3e14db912",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "si-mednarodna-fakulteta-za-druzbene-in-poslovne-studije-sve",
+   "naziv": "Mednarodna fakulteta za družbene in poslovne študije Celje",
+   "url": "https://mfdps.si/wp-content/uploads/2026/02/23_2025-Pravilnik-o-zakljucku-studija-II.stopnja.pdf",
+   "naslov": "23_2025 Pravilnik o zaključku studija-II.stopnja",
+   "sha256": "22ad8e9d0c29798af8ed9af58909376a5288be0e18578349d200587aa5aa90fe",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "si-mednarodna-fakulteta-za-druzbene-in-poslovne-studije-sve",
+   "naziv": "Mednarodna fakulteta za družbene in poslovne študije Celje",
    "url": "https://mfdps.si/wp-content/uploads/2025/12/27-2025_Pravilnik-o-doktorskem-studiju-v26.11.2025-1.pdf",
    "naslov": "27-2025_Pravilnik o doktorskem študiju v26.11.2025",
    "sha256": "67992ffdecea665744e3c767138567fdb18dae547293f93cfad2ad2d1f22545e",
@@ -7352,7 +7959,7 @@
   },
   {
    "id": "si-mednarodna-fakulteta-za-druzbene-in-poslovne-studije-sve",
-   "naziv": "Mednarodna Fakulteta za Družbene in Poslovne Študije",
+   "naziv": "Mednarodna fakulteta za družbene in poslovne študije Celje",
    "url": "https://mfdps.si/wp-content/uploads/2025/12/27-2025_Pravilnik-o-doktorskem-studiju-v26.11.2025.pdf",
    "naslov": "27-2025_Pravilnik o doktorskem študiju v26.11.2025",
    "sha256": "132ba8659ddeb6684e94a2e13f14c771f5452a2eb1c203a8c96be7249bf58cb9",
@@ -7361,7 +7968,25 @@
   },
   {
    "id": "si-mednarodna-fakulteta-za-druzbene-in-poslovne-studije-sve",
-   "naziv": "Mednarodna Fakulteta za Družbene in Poslovne Študije",
+   "naziv": "Mednarodna fakulteta za družbene in poslovne študije Celje",
+   "url": "https://mfdps.si/wp-content/uploads/2025/10/22_2025-Pravilnik-o-zakljucku-studija-I.stopnja-3.pdf",
+   "naslov": "22_2025- Pravilnik o zaključku studija-I.stopnja",
+   "sha256": "e122b269a2fce2b026c13416b0d0d7384849bbeebefc9cbb07fc720636acb297",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "si-mednarodna-fakulteta-za-druzbene-in-poslovne-studije-sve",
+   "naziv": "Mednarodna fakulteta za družbene in poslovne študije Celje",
+   "url": "https://mfdps.si/wp-content/uploads/2025/10/23_2025-Pravilnik-o-zakljucku-studija-II.stopnja-3.pdf",
+   "naslov": "23_2025 Pravilnik o zaključku studija-II.stopnja",
+   "sha256": "d1234959454523278cb46b54ac7cc9af27e31c27b7ca6629de2a1e1a50123dd9",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "si-mednarodna-fakulteta-za-druzbene-in-poslovne-studije-sve",
+   "naziv": "Mednarodna fakulteta za družbene in poslovne študije Celje",
    "url": "https://mfdps.si/wp-content/uploads/2024/11/27-2023_Pravilnik-o-doktorskem-studiju.pdf",
    "naslov": "27-2023_Pravilnik o doktorskem studiju",
    "sha256": "da8e9272f11dc29e45e2e70193ded77f7cdb3a4ad64addd4a7866dfa56d61722",
@@ -7370,7 +7995,34 @@
   },
   {
    "id": "si-mednarodna-fakulteta-za-druzbene-in-poslovne-studije-sve",
-   "naziv": "Mednarodna Fakulteta za Družbene in Poslovne Študije",
+   "naziv": "Mednarodna fakulteta za družbene in poslovne študije Celje",
+   "url": "https://mfdps.si/wp-content/uploads/2025/10/22_2025-Pravilnik-o-zakljucku-studija-I.stopnja-2.pdf",
+   "naslov": "",
+   "sha256": "663904f72b43a8a280f98afa316d4ba3400da499c22a03f267874c1cc219714b",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "si-mednarodna-fakulteta-za-druzbene-in-poslovne-studije-sve",
+   "naziv": "Mednarodna fakulteta za družbene in poslovne študije Celje",
+   "url": "https://mfdps.si/wp-content/uploads/2022/09/Pravilnik-o-zakljucku-studija-na-prvi-stopnji.pdf",
+   "naslov": "Pravilnik o zaključku študija na prvi stopnji",
+   "sha256": "c0739277451c13f884c73c9b15b591572528f8f37e0752b0c672b5a06e2c9098",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "si-mednarodna-fakulteta-za-druzbene-in-poslovne-studije-sve",
+   "naziv": "Mednarodna fakulteta za družbene in poslovne študije Celje",
+   "url": "https://mfdps.si/wp-content/uploads/2022/09/Pravilnik-o-zakljucku-studija-na-drugi-stopnji.pdf",
+   "naslov": "Pravilnik o zaključku študija na drugi stopnji",
+   "sha256": "2698766ff432513ac5d4492f3464f904ea2c990581cda76ca3cfa0bd02af780c",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "si-mednarodna-fakulteta-za-druzbene-in-poslovne-studije-sve",
+   "naziv": "Mednarodna fakulteta za družbene in poslovne študije Celje",
    "url": "https://mfdps.si/wp-content/uploads/2023/01/24-2022_Pravilnik-o-doktorskem-studiju.pdf",
    "naslov": "Pravilnik o doktorskem študiju",
    "sha256": "947237aa15d4ac87891498e7b4b7b175d04b2b2eba29f900189b4031d32f2bcb",
@@ -7379,7 +8031,7 @@
   },
   {
    "id": "si-mednarodna-fakulteta-za-druzbene-in-poslovne-studije-sve",
-   "naziv": "Mednarodna Fakulteta za Družbene in Poslovne Študije",
+   "naziv": "Mednarodna fakulteta za družbene in poslovne študije Celje",
    "url": "https://mfdps.si/wp-content/uploads/2022/03/25_2021-Pravilnik-o-doktorskem-%C5%A1tudiju.pdf",
    "naslov": "Pravilnik o doktorskem študiju",
    "sha256": "c3dbe2c75ed29bbc74e88c2de74e0d9b2e0ae3502efd184d73593514517e9665",
@@ -7388,7 +8040,7 @@
   },
   {
    "id": "si-mednarodna-fakulteta-za-druzbene-in-poslovne-studije-sve",
-   "naziv": "Mednarodna Fakulteta za Družbene in Poslovne Študije",
+   "naziv": "Mednarodna fakulteta za družbene in poslovne študije Celje",
    "url": "https://mfdps.si/wp-content/uploads/2021/04/Pravilnik-o-doktorskem-%C5%A1tudiju.pdf",
    "naslov": "Pravilnik o doktorskem študiju",
    "sha256": "396e0d92ceee5d4eb284b40148df0a9ae62d4bb7b707c18e063225dc7be0f5cb",
@@ -7400,7 +8052,7 @@
    "naziv": "Znanstvenoraziskovalni center Slovenske akademije znanosti in umetnosti (ZR SAZU)",
    "url": "https://isjfr.zrc-sazu.si/sl/terminologisce/slovarji/umetnost",
    "naslov": "Terminološki slovar uporabne umetnosti | ZRC SAZU",
-   "sha256": "97ca4e965b74d2cd1918b4891c2901fd82f2254550a71235aab855d4e8fa7d95",
+   "sha256": "4528a44dba13b26fa2b0038428940be971fb55491e4243dc4d9ad3d8c97c6001",
    "pravila": {},
    "sporno": {}
   },
@@ -7409,7 +8061,7 @@
    "naziv": "Znanstvenoraziskovalni center Slovenske akademije znanosti in umetnosti (ZR SAZU)",
    "url": "https://isjfr.zrc-sazu.si/en/terminologisce/slovarji/umetnost",
    "naslov": "Terminološki slovar uporabne umetnosti | ZRC SAZU",
-   "sha256": "b9988ccddd16c02f76ce22a81a3a9be0ad8f1a966de2a86c8209f69527029850",
+   "sha256": "e4df39859ac87eb916ef9ff5308ce47bf254e6ace58529434042fd1b189c6c00",
    "pravila": {},
    "sporno": {}
   },
@@ -7418,8 +8070,10 @@
    "naziv": "Visoka šola na Ptuju",
    "url": "https://vsptuj.si/wp-content/uploads/2023/03/21-Pravilnik-o-postopku-priprave-in-zagovora-zakljucnega-dela-VSP-3.9.2013-podpisano.pdf",
    "naslov": "Pravilnik o postopku priprave in zagovora zaključnega dela VŠP",
-   "sha256": null,
-   "zapreka": "poslužitelj šalje stranicu za provjeru posjetitelja"
+   "sha256": "0af1efe55f95d8ac9c549e558b8f563e29e7dece9d1c8d7465a6292b814b6b28",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
   },
   {
    "id": "si-visoka-sola-za-gradbeno-inzenirstvo-kran",
@@ -7858,6 +8512,11 @@
      "citat": "brez nepotrebnih polpraznih strani in naj bo obojestransko poravnano, napisano s pisavo Times New Roman",
      "mjesto": "stranica 31"
     },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "brez nepotrebnih polpraznih strani in naj bo obojestransko poravnano, napisano s pisavo Times New Roman, velikost 12",
+     "mjesto": "stranica 31"
+    },
     "prored": {
      "vrijednost": 1.5,
      "citat": "Besedilo naloge pišemo z navadnim slogom, ki mu določimo pisavo Times New Roman, 12 pt, razmik med vrsticami naj bo 1,5",
@@ -7874,20 +8533,7 @@
      "mjesto": "stranica 30"
     }
    },
-   "sporno": {
-    "velicina": [
-     {
-      "vrijednost": 12,
-      "citat": "brez nepotrebnih polpraznih strani in naj bo obojestransko poravnano, napisano s pisavo Times New Roman, velikost 12",
-      "mjesto": "stranica 31"
-     },
-     {
-      "vrijednost": 10,
-      "citat": "nadpisana arabska številka v besedilu, zaporedno oštevilčena, pod črto pa številka v velikosti 10",
-      "mjesto": "stranica 30"
-     }
-    ]
-   }
+   "sporno": {}
   },
   {
    "id": "si-biotehniski-center-naklo-sve",
@@ -7903,6 +8549,11 @@
      "citat": "brez nepotrebnih polpraznih strani in naj bo obojestransko poravnano, napisano s pisavo Times New Roman",
      "mjesto": "stranica 31"
     },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "brez nepotrebnih polpraznih strani in naj bo obojestransko poravnano, napisano s pisavo Times New Roman, velikost 12",
+     "mjesto": "stranica 31"
+    },
     "prored": {
      "vrijednost": 1.5,
      "citat": "Besedilo naloge pišemo z navadnim slogom, ki mu določimo pisavo Times New Roman, 12 pt, razmik med vrsticami naj bo 1,5",
@@ -7919,20 +8570,7 @@
      "mjesto": "stranica 30"
     }
    },
-   "sporno": {
-    "velicina": [
-     {
-      "vrijednost": 12,
-      "citat": "brez nepotrebnih polpraznih strani in naj bo obojestransko poravnano, napisano s pisavo Times New Roman, velikost 12",
-      "mjesto": "stranica 31"
-     },
-     {
-      "vrijednost": 10,
-      "citat": "nadpisana arabska številka v besedilu, zaporedno oštevilčena, pod črto pa številka v velikosti 10",
-      "mjesto": "stranica 30"
-     }
-    ]
-   }
+   "sporno": {}
   },
   {
    "id": "si-biotehniski-center-naklo-sve",
@@ -7948,6 +8586,11 @@
      "citat": "brez nepotrebnih polpraznih strani in naj bo obojestransko poravnano, napisano s pisavo Times New Roman",
      "mjesto": "stranica 31"
     },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "brez nepotrebnih polpraznih strani in naj bo obojestransko poravnano, napisano s pisavo Times New Roman, velikost 12",
+     "mjesto": "stranica 31"
+    },
     "prored": {
      "vrijednost": 1.5,
      "citat": "Besedilo naloge pišemo z navadnim slogom, ki mu določimo pisavo Times New Roman, 12 pt, razmik med vrsticami naj bo 1,5",
@@ -7964,20 +8607,7 @@
      "mjesto": "stranica 30"
     }
    },
-   "sporno": {
-    "velicina": [
-     {
-      "vrijednost": 12,
-      "citat": "brez nepotrebnih polpraznih strani in naj bo obojestransko poravnano, napisano s pisavo Times New Roman, velikost 12",
-      "mjesto": "stranica 31"
-     },
-     {
-      "vrijednost": 10,
-      "citat": "nadpisana arabska številka v besedilu, zaporedno oštevilčena, pod črto pa številka v velikosti 10",
-      "mjesto": "stranica 30"
-     }
-    ]
-   }
+   "sporno": {}
   },
   {
    "id": "si-biotehniski-center-naklo-sve",
@@ -7993,6 +8623,11 @@
      "citat": "brez nepotrebnih polpraznih strani in naj bo obojestransko poravnano, napisano s pisavo Times New Roman",
      "mjesto": "stranica 31"
     },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "brez nepotrebnih polpraznih strani in naj bo obojestransko poravnano, napisano s pisavo Times New Roman, velikost 12",
+     "mjesto": "stranica 31"
+    },
     "prored": {
      "vrijednost": 1.5,
      "citat": "Besedilo naloge pišemo z navadnim slogom, ki mu določimo pisavo Times New Roman, 12 pt, razmik med vrsticami naj bo 1,5",
@@ -8009,20 +8644,7 @@
      "mjesto": "stranica 30"
     }
    },
-   "sporno": {
-    "velicina": [
-     {
-      "vrijednost": 12,
-      "citat": "brez nepotrebnih polpraznih strani in naj bo obojestransko poravnano, napisano s pisavo Times New Roman, velikost 12",
-      "mjesto": "stranica 31"
-     },
-     {
-      "vrijednost": 10,
-      "citat": "nadpisana arabska številka v besedilu, zaporedno oštevilčena, pod črto pa številka v velikosti 10",
-      "mjesto": "stranica 30"
-     }
-    ]
-   }
+   "sporno": {}
   },
   {
    "id": "si-biotehniski-center-naklo-sve",
@@ -8038,49 +8660,9 @@
      "citat": "brez nepotrebnih polpraznih strani in naj bo obojestransko poravnano, napisano s pisavo Times New Roman",
      "mjesto": "stranica 31"
     },
-    "prored": {
-     "vrijednost": 1.5,
-     "citat": "Besedilo naloge pišemo z navadnim slogom, ki mu določimo pisavo Times New Roman, 12 pt, razmik med vrsticami naj bo 1,5",
-     "mjesto": "stranica 6"
-    },
-    "margine": {
-     "vrijednost": {
-      "gore": 3,
-      "dolje": 3,
-      "lijevo": 3,
-      "desno": 2.5
-     },
-     "citat": "Robovi: zgoraj, spodaj, levo: 3 cm, desno: 2,5 cm",
-     "mjesto": "stranica 30"
-    }
-   },
-   "sporno": {
-    "velicina": [
-     {
-      "vrijednost": 12,
-      "citat": "brez nepotrebnih polpraznih strani in naj bo obojestransko poravnano, napisano s pisavo Times New Roman, velikost 12",
-      "mjesto": "stranica 31"
-     },
-     {
-      "vrijednost": 10,
-      "citat": "nadpisana arabska številka v besedilu, zaporedno oštevilčena, pod črto pa številka v velikosti 10",
-      "mjesto": "stranica 30"
-     }
-    ]
-   }
-  },
-  {
-   "id": "si-biotehniski-center-naklo-sve",
-   "naziv": "Biotehniški Center Naklo",
-   "url": "https://bc-naklo.si/wp-content/uploads/2025/03/Tehnicna-navodila-za-pisanje-diplomskega-dela-verzija-6-10.-3.-2025.pdf",
-   "naslov": "Tehnična navodila za pisanje diplomskega dela (verzija 6 &#8211; 10. 3. 2025)",
-   "sha256": "877097c5bd4460a6a0e2901d9347695786db9ec4add117ec4f7ffed6ba447c95",
-   "pravila": {
-    "font": {
-     "vrijednost": [
-      "Times New Roman"
-     ],
-     "citat": "brez nepotrebnih polpraznih strani in naj bo obojestransko poravnano, napisano s pisavo Times New Roman",
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "brez nepotrebnih polpraznih strani in naj bo obojestransko poravnano, napisano s pisavo Times New Roman, velikost 12",
      "mjesto": "stranica 31"
     },
     "prored": {
@@ -8099,20 +8681,44 @@
      "mjesto": "stranica 30"
     }
    },
-   "sporno": {
-    "velicina": [
-     {
-      "vrijednost": 12,
-      "citat": "brez nepotrebnih polpraznih strani in naj bo obojestransko poravnano, napisano s pisavo Times New Roman, velikost 12",
-      "mjesto": "stranica 31"
+   "sporno": {}
+  },
+  {
+   "id": "si-biotehniski-center-naklo-sve",
+   "naziv": "Biotehniški Center Naklo",
+   "url": "https://bc-naklo.si/wp-content/uploads/2025/03/Tehnicna-navodila-za-pisanje-diplomskega-dela-verzija-6-10.-3.-2025.pdf",
+   "naslov": "Tehnična navodila za pisanje diplomskega dela (verzija 6 &#8211; 10. 3. 2025)",
+   "sha256": "877097c5bd4460a6a0e2901d9347695786db9ec4add117ec4f7ffed6ba447c95",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "brez nepotrebnih polpraznih strani in naj bo obojestransko poravnano, napisano s pisavo Times New Roman",
+     "mjesto": "stranica 31"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "brez nepotrebnih polpraznih strani in naj bo obojestransko poravnano, napisano s pisavo Times New Roman, velikost 12",
+     "mjesto": "stranica 31"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Besedilo naloge pišemo z navadnim slogom, ki mu določimo pisavo Times New Roman, 12 pt, razmik med vrsticami naj bo 1,5",
+     "mjesto": "stranica 6"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 2.5
      },
-     {
-      "vrijednost": 10,
-      "citat": "nadpisana arabska številka v besedilu, zaporedno oštevilčena, pod črto pa številka v velikosti 10",
-      "mjesto": "stranica 30"
-     }
-    ]
-   }
+     "citat": "Robovi: zgoraj, spodaj, levo: 3 cm, desno: 2,5 cm",
+     "mjesto": "stranica 30"
+    }
+   },
+   "sporno": {}
   },
   {
    "id": "si-biotehniski-center-naklo-sve",
@@ -8147,49 +8753,9 @@
      "citat": "brez nepotrebnih polpraznih strani in naj bo obojestransko poravnano, napisano s pisavo Times New Roman",
      "mjesto": "stranica 31"
     },
-    "prored": {
-     "vrijednost": 1.5,
-     "citat": "Besedilo naloge pišemo z navadnim slogom, ki mu določimo pisavo Times New Roman, 12 pt, razmik med vrsticami naj bo 1,5",
-     "mjesto": "stranica 6"
-    },
-    "margine": {
-     "vrijednost": {
-      "gore": 3,
-      "dolje": 3,
-      "lijevo": 3,
-      "desno": 2.5
-     },
-     "citat": "Robovi: zgoraj, spodaj, levo: 3 cm, desno: 2,5 cm",
-     "mjesto": "stranica 30"
-    }
-   },
-   "sporno": {
-    "velicina": [
-     {
-      "vrijednost": 12,
-      "citat": "brez nepotrebnih polpraznih strani in naj bo obojestransko poravnano, napisano s pisavo Times New Roman, velikost 12",
-      "mjesto": "stranica 31"
-     },
-     {
-      "vrijednost": 10,
-      "citat": "nadpisana arabska številka v besedilu, zaporedno oštevilčena, pod črto pa številka v velikosti 10",
-      "mjesto": "stranica 30"
-     }
-    ]
-   }
-  },
-  {
-   "id": "si-biotehniski-center-naklo-sve",
-   "naziv": "Biotehniški Center Naklo",
-   "url": "https://bc-naklo.si/wp-content/uploads/2024/10/6-Tehnicna-navodila-verzija-6-1.-10.-2023.pdf",
-   "naslov": "6-Tehnična navodila ( verzija 6 &#8211; 1. 10. 2023)",
-   "sha256": "fda2877acfd6e465513b155a031c3ba5422beaca1cee4c04a3cdab669520b421",
-   "pravila": {
-    "font": {
-     "vrijednost": [
-      "Times New Roman"
-     ],
-     "citat": "brez nepotrebnih polpraznih strani in naj bo obojestransko poravnano, napisano s pisavo Times New Roman",
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "brez nepotrebnih polpraznih strani in naj bo obojestransko poravnano, napisano s pisavo Times New Roman, velikost 12",
      "mjesto": "stranica 31"
     },
     "prored": {
@@ -8208,20 +8774,44 @@
      "mjesto": "stranica 30"
     }
    },
-   "sporno": {
-    "velicina": [
-     {
-      "vrijednost": 12,
-      "citat": "brez nepotrebnih polpraznih strani in naj bo obojestransko poravnano, napisano s pisavo Times New Roman, velikost 12",
-      "mjesto": "stranica 31"
+   "sporno": {}
+  },
+  {
+   "id": "si-biotehniski-center-naklo-sve",
+   "naziv": "Biotehniški Center Naklo",
+   "url": "https://bc-naklo.si/wp-content/uploads/2024/10/6-Tehnicna-navodila-verzija-6-1.-10.-2023.pdf",
+   "naslov": "6-Tehnična navodila ( verzija 6 &#8211; 1. 10. 2023)",
+   "sha256": "fda2877acfd6e465513b155a031c3ba5422beaca1cee4c04a3cdab669520b421",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "brez nepotrebnih polpraznih strani in naj bo obojestransko poravnano, napisano s pisavo Times New Roman",
+     "mjesto": "stranica 31"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "brez nepotrebnih polpraznih strani in naj bo obojestransko poravnano, napisano s pisavo Times New Roman, velikost 12",
+     "mjesto": "stranica 31"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Besedilo naloge pišemo z navadnim slogom, ki mu določimo pisavo Times New Roman, 12 pt, razmik med vrsticami naj bo 1,5",
+     "mjesto": "stranica 6"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 2.5
      },
-     {
-      "vrijednost": 10,
-      "citat": "nadpisana arabska številka v besedilu, zaporedno oštevilčena, pod črto pa številka v velikosti 10",
-      "mjesto": "stranica 30"
-     }
-    ]
-   }
+     "citat": "Robovi: zgoraj, spodaj, levo: 3 cm, desno: 2,5 cm",
+     "mjesto": "stranica 30"
+    }
+   },
+   "sporno": {}
   },
   {
    "id": "si-biotehniski-center-naklo-sve",
@@ -8421,16 +9011,40 @@
    "naziv": "Višja Strokovna Šola za Gostinstvo in Turizem Bled",
    "url": "https://www.vgs-bled.si/wp-content/uploads/2025/03/predloga_diplomsko-delo_VSS.docx",
    "naslov": "Predloga za diplomsko delo",
-   "sha256": null,
-   "zapreka": "poslužitelj šalje stranicu za provjeru posjetitelja"
+   "sha256": "f5c995fbd61d5953cf43f95c6703c2fb13713025bcbf4eaf0bf694e0dd0be4c9",
+   "pravila": {},
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "si-visja-strokovna-sola-za-gostinstvo-in-turizem-bled-sve",
    "naziv": "Višja Strokovna Šola za Gostinstvo in Turizem Bled",
    "url": "https://www.vgs-bled.si/wp-content/uploads/2019/09/Tehnicna-navodila-za-oblikovanje-diplomskih-del-VSS-Bled_jun-18.pdf",
    "naslov": "Tehnična navodila za oblikovanje diplomskih del VSS Bled",
-   "sha256": null,
-   "zapreka": "poslužitelj šalje stranicu za provjeru posjetitelja"
+   "sha256": "768eab7855f22538c123f30f8d46eade44d91f6f528feb9d8efc34c175798f44",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": " zunanji rob: 2,5 cm  zgornji rob: 2,5 cm  spodnji rob: 2,5 cm 2.2 PISAVA Tip pisave: Times New Roman",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "vezave)  zunanji rob: 2,5 cm  zgornji rob: 2,5 cm  spodnji rob: 2,5 cm 2.2 PISAVA Tip pisave: Times New Roman Velikost znakov: 12",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "3 2.3 RAZMIKI Razmik med vrsticami: 1,5",
+     "mjesto": "stranica 5",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
   },
   {
    "id": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-sve",
@@ -8514,22 +9128,14 @@
      ],
      "citat": "številčenja poglavij tu ni 11 Pisava in oblika besedila Velikost črk: 12 pt Pisava: Arial ali Times New Roman",
      "mjesto": "stranica 21"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "številčenja poglavij tu ni 11 Pisava in oblika besedila Velikost črk: 12",
+     "mjesto": "stranica 21"
     }
    },
-   "sporno": {
-    "velicina": [
-     {
-      "vrijednost": 10,
-      "citat": "Velikost besedila je 8–10 pt",
-      "mjesto": "stranica 7"
-     },
-     {
-      "vrijednost": 12,
-      "citat": "številčenja poglavij tu ni 11 Pisava in oblika besedila Velikost črk: 12",
-      "mjesto": "stranica 21"
-     }
-    ]
-   }
+   "sporno": {}
   },
   {
    "id": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-sve",
@@ -8851,8 +9457,31 @@
    "naziv": "Šolski Center Velenje",
    "url": "https://www.scv.si/wp-content/uploads/2026/09/Navodila-za-diplomsko-nalogo_maj-17.doc",
    "naslov": "Navodila za diplomsko nalogo_maj 17",
-   "sha256": "8d35f391ca75f0efa06c31e7fa716ad4486675a24f47d82c5e1ec66833e1c313",
-   "pravila": {},
+   "sha256": "e00c5a1b4ae476a2d832b49b351ca413c8a7a06f9b441f3dbc380e2b20f10fc3",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Besedilo naj bo pisano s pisavo Times New Roman",
+     "mjesto": "odlomak 67"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Besedilo naj bo pisano s pisavo Times New Roman CE, velikost črk 12",
+     "mjesto": "odlomak 67"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "Širina robov: levi 3 cm, desni 2,5 cm, zgornji 3 cm, spodnji 3 cm",
+     "mjesto": "odlomak 68"
+    }
+   },
    "sporno": {}
   },
   {
@@ -8870,6 +9499,25 @@
    "url": "https://www.tscmb.si/images/visja_strokovna_sola/Diplomska_dela/183.pdf",
    "naslov": "Analiza loma zvara v kondenzatorju s predlogi ukrepov v podjetju Alchrom Thies d.o.o.",
    "sha256": "fcfe8ec2a2e0d95619786b15aef1a14b26e42829983cb96c2acc4fe1cb6f2e4a",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "si-tehniski-solski-center-maribor-sve",
+   "naziv": "Tehniški Solski Center Maribor",
+   "url": "https://tscmb.si/images/visja_strokovna_sola/Ostali_obrazci/predloga%20SN.docx",
+   "naslov": "Predloga seminarska naloga",
+   "sha256": "f596097ac00be411f043719654b75c10d9fa66d785059704bd951c147b79c95d",
+   "pravila": {},
+   "sporno": {},
+   "izPredloska": null
+  },
+  {
+   "id": "si-tehniski-solski-center-maribor-sve",
+   "naziv": "Tehniški Solski Center Maribor",
+   "url": "https://tscmb.si/images/visja_strokovna_sola/Obrazci_za_PRI/PRI10%20-%20navodila%20za%20pripravo%20seminarske%20naloge%20iz%20PRI.pdf",
+   "naslov": "PRI10 – navodila za pripravo seminarske naloge iz PRI",
+   "sha256": "aaac3e578c0abadbbbab99c97a4f2604be8b238812b8587182336fd89374aab5",
    "pravila": {},
    "sporno": {}
   }

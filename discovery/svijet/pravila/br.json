@@ -1,13 +1,13 @@
 {
  "zemlja": "BR",
- "inacica": 3,
+ "inacica": 5,
  "dokumenti": [
   {
    "id": "br-universidade-federal-de-goias-quimica",
    "naziv": "Instituto de Química",
    "url": "https://quimica.ufg.br/p/39700-resolucao-de-trabalho-de-conclusao-de-curso-engenharia-quimica",
    "naslov": "Resolução de Trabalho de Conclusão de Curso - Engenharia Química | Quimica",
-   "sha256": "e1a3d7d8c9dfcbf440478f2dd07965adb33809c1e7de0970f9595546e7eb2b01",
+   "sha256": "c45ad07ee96fa427dd3d6614aafd1cc4c497a3de6c70a2b2e54e30370b9ed723",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -256,7 +256,8 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "br-instituto-federal-de-educacao-ciencia-e-tecnologia-de-rondon-sve",
@@ -303,7 +304,7 @@
    "naziv": "Universidade Anhembi Morumbi",
    "url": "https://portal.anhembi.br/mestrado-doutorado/programa-de-pos-graduacao-em-hospitalidade-mestrado-e-doutorado/",
    "naslov": "Programa de Pós-Graduação em Hospitalidade – Mestrado e Doutorado",
-   "sha256": "a31c27e378b6d41fc21bbe71d522b4f6540858b3037bef12dd4617671294a66b",
+   "sha256": "6b7ba7681bbc10b1c151635ef7684c825cd4a2ea9f69cba2e52e068e56cbae4d",
    "pravila": {},
    "sporno": {}
   },
@@ -312,7 +313,7 @@
    "naziv": "Universidade Anhembi Morumbi",
    "url": "https://portal.anhembi.br/mestrado-doutorado/programa-de-pos-graduacao-em-comunicacao/",
    "naslov": "Saiba tudo sobre o nosso Programa de Pós-Graduação em Comunicação",
-   "sha256": "4bbbc6ad623b3312c3655e48610430d1b9a68e44b03848e119c26cdfd880a91d",
+   "sha256": "757e22a1ca525f11007d257769f528961f33def31d1fd5a67f682d65cb90fe83",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -361,14 +362,15 @@
      "mjesto": "odlomak 215"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "br-universidade-federal-de-jatai-sve",
    "naziv": "Universidade Federal de Jataí",
    "url": "https://prpg.ufj.edu.br/normas-de-publicacao/",
    "naslov": "NORMAS DE PUBLICAÇÃO – Pró-Reitoria de Pós-Graduação",
-   "sha256": "ae0a10c5099e29c0205d43cd75aa9e69b08660fc3b2fca5c246852a2d650d83a",
+   "sha256": "b0994b9138bb514efd99f04b6b0d32b8bb58c7c0f642866711d6adbac0af088a",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -646,7 +648,14 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 2
+   }
   },
   {
    "id": "br-faculdade-instituto-ivoti-sve",
@@ -814,11 +823,6 @@
      "citat": "(até 3 linhas) devem ser feitas entre aspas duplas (“ ”) e seguir a formatação do texto (fonte Times New Roman, tamanho 12",
      "mjesto": "stranica 20"
     },
-    "prored": {
-     "vrijednost": 1,
-     "citat": "Alinhamento: O alinhamento deve ser à esquerda e o texto pode ser apresentado em espaço simples",
-     "mjesto": "stranica 36"
-    },
     "margine": {
      "vrijednost": {
       "gore": 3,
@@ -847,6 +851,18 @@
       "citat": "3 linhas) devem ser feitas entre aspas duplas (“ ”) e seguir a formatação do texto (fonte Times New Roman",
       "mjesto": "stranica 20"
      }
+    ],
+    "prored": [
+     {
+      "vrijednost": 1.5,
+      "citat": "aspas duplas (“ ”) e seguir a formatação do texto (fonte Times New Roman, tamanho 12, espaçamento de 1 ½",
+      "mjesto": "stranica 20"
+     },
+     {
+      "vrijednost": 1,
+      "citat": "Alinhamento: O alinhamento deve ser à esquerda e o texto pode ser apresentado em espaço simples",
+      "mjesto": "stranica 36"
+     }
     ]
    }
   },
@@ -855,7 +871,7 @@
    "naziv": "Faculdade de Medicina de Marília",
    "url": "https://www.famema.br/pos-graduacao-stricto-sensu/mestrado-academico/simposio-de-pos-graduacao/",
    "naslov": "Simpósio de Pós-Graduação – FAMEMA",
-   "sha256": "4ea0caad257c83eea16b2f8516ee0957d1a1edd2acec579a04a597abeb77244a",
+   "sha256": "a07eb65fe1b9ca0f2c8beced8b370995666370a19c4d7c6ae2156236e0956a19",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -925,7 +941,8 @@
      "mjesto": "odlomak 96"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "br-campus-ita-fz-sve",
@@ -1002,7 +1019,8 @@
      "mjesto": "odlomak 20"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "br-centro-universitario-satc-sve",
@@ -1041,7 +1059,8 @@
      "mjesto": "odlomak 20"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "br-universidade-vale-do-rio-verde-sve",
@@ -1079,7 +1098,20 @@
      "mjesto": "odlomak 118"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5,
+    "margine": {
+     "gore": 3,
+     "dolje": 2,
+     "lijevo": 3,
+     "desno": 2
+    }
+   }
   },
   {
    "id": "br-universidade-vale-do-rio-verde-sve",
@@ -1117,7 +1149,20 @@
      "mjesto": "odlomak 118"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5,
+    "margine": {
+     "gore": 3,
+     "dolje": 2,
+     "lijevo": 3,
+     "desno": 2
+    }
+   }
   },
   {
    "id": "br-universidade-vale-do-rio-verde-sve",
@@ -1145,7 +1190,8 @@
      "mjesto": "odlomak 122"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "br-universidade-vale-do-rio-verde-sve",
@@ -1173,7 +1219,8 @@
      "mjesto": "odlomak 122"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "br-universidade-vale-do-rio-verde-sve",
@@ -1372,7 +1419,8 @@
       "nejasno": true
      }
     ]
-   }
+   },
+   "izPredloska": null
   },
   {
    "id": "br-centro-universitario-campos-de-andrade-sve",
@@ -1438,7 +1486,8 @@
       "nejasno": true
      }
     ]
-   }
+   },
+   "izPredloska": null
   },
   {
    "id": "br-centro-universitario-campos-de-andrade-sve",
@@ -1509,7 +1558,8 @@
    "naslov": "Uso da proteína de esmalte na regeneração tecidual guiada: revisão de literatura",
    "sha256": "9714d5b91727368c5676737e7b00ee811cdb5b402e9b56b97c072c3bce0675fd",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "br-centro-universitario-de-minas-gerais-sve",
@@ -1634,7 +1684,8 @@
    "naslov": "Modelo - Monografia TCC",
    "sha256": "8d2a0a888a0ac32af75f784a277320fe03aa59a994b9f2b6fa54be685369ca4b",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "br-centro-universitario-de-telemaco-borba-sve",
@@ -1656,7 +1707,8 @@
      "mjesto": "odlomak 49"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "br-fpp-sve",
@@ -1712,7 +1764,7 @@
    "naziv": "FPP",
    "url": "https://fpp.edu.br/paginas-especiais/enepe/",
    "naslov": "XXIII ENEPE – ENCONTRO DE ENSINO, PESQUISA E EXTENSÃO - Faculdades Pequeno Príncipe",
-   "sha256": "cbaec60f841c754fd1d9530043170c91a4aabb575bf8d9004ec6ce07959a3713",
+   "sha256": "f899b1ff18893f053640251569f37036de7032875849274b1db324377c3038d5",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -2170,7 +2222,7 @@
    "naziv": "Instituto de Geociências (IGC)",
    "url": "https://igc.ufmg.br/trem/teses-e-dissertacoes-trem/",
    "naslov": "Teses e Dissertações – Instituto Geociências UFMG",
-   "sha256": "825f5c9098b4a3b6fd281314c105f6c2d07de922249bef862db09789964e5e72",
+   "sha256": "8c589b0cd8ccca92261386e5e9a16db00b18e46e81c5b6b8b656c942af192fb8",
    "pravila": {},
    "sporno": {}
   },
@@ -2204,7 +2256,7 @@
    "naziv": "Centro Universitário do Norte",
    "url": "https://blog.uninorte.com.br/veja-o-que-sao-as-normas-abnt/",
    "naslov": "O que são as normas ABNT? A fórmula do sucesso nos trabalhos acadêmicos",
-   "sha256": "4c85202525afbc2452cb26a2ccb2a0a5f67d13d75c6261228dc9af07d2fff315",
+   "sha256": "3760e26fc90a3688e8eee3db2d9bd45f7982ae4f7e52bca69342622ec1e9c5ba",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -2235,7 +2287,7 @@
    "naziv": "Centro Universitário do Norte",
    "url": "https://blog.uninorte.com.br/o-que-sao-normas-apa/",
    "naslov": "Normas APA: o que são e como fazer referência",
-   "sha256": "937dbb81f9840c0aae8814b0e04bfdc57d893d7d2f3f45a3311f55d9e789242b",
+   "sha256": "1d594c285355aa74a1e90f5edb594366f4ab7134c572d600eb8eddecb520db84",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -2280,7 +2332,8 @@
      "mjesto": "odlomak 48"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "br-universidade-do-estado-do-rio-de-janeiro-sve",
@@ -2301,7 +2354,8 @@
      "mjesto": "odlomak 51"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "br-universidade-do-estado-do-rio-de-janeiro-sve",
@@ -2322,7 +2376,8 @@
      "mjesto": "odlomak 51"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "br-universidade-do-estado-do-rio-de-janeiro-sve",
@@ -2343,7 +2398,8 @@
      "mjesto": "odlomak 51"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "br-universidade-do-estado-do-rio-de-janeiro-sve",
@@ -2364,7 +2420,8 @@
      "mjesto": "odlomak 48"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "br-universidade-do-estado-do-rio-de-janeiro-sve",
@@ -2373,7 +2430,8 @@
    "naslov": "Modelo de Teses e Dissertações para Química e Engenharia Química (word)",
    "sha256": "8de8f32632d3cbc50dea40930ed95a4bcc1f49303ab2f9a4950a3d7b363646ba",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "br-universidade-do-estado-do-rio-de-janeiro-sve",
@@ -2429,7 +2487,8 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "br-universidade-do-estado-do-rio-de-janeiro-sve",
@@ -2463,7 +2522,8 @@
    "naslov": "Modelo de TCC_Engenharia Mecânica",
    "sha256": "80943183039b48980dbb46bdb032375f718af922735681b1a0ca00cd720d25b5",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "br-universidade-do-estado-do-rio-de-janeiro-sve",
@@ -2472,7 +2532,8 @@
    "naslov": "Modelo de TCC_Engenharia de Computação",
    "sha256": "31529433675746b75f2308f23f6a37af0c2161729f9760566c518dc224e5a4d8",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "br-universidade-do-estado-do-rio-de-janeiro-fcbs",
@@ -2493,7 +2554,8 @@
      "mjesto": "odlomak 51"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "br-universidade-do-estado-do-rio-de-janeiro-fcbs",
@@ -2582,7 +2644,8 @@
      "mjesto": "odlomak 51"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "br-universidade-do-estado-do-rio-de-janeiro-nutricao",
@@ -3211,7 +3274,8 @@
      "mjesto": "odlomak 202"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "br-fatec-rl-sve",
@@ -3319,7 +3383,20 @@
    "naslov": "Template para Trabalhos Acadêmicos",
    "sha256": "280afdf6dd507e61e1ca74355358c50adf00ef560cdc31ea5327817f1f13b0aa",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Arial"
+    ],
+    "velicina": 12,
+    "prored": 1.5,
+    "margine": {
+     "gore": 3,
+     "dolje": 2,
+     "lijevo": 3,
+     "desno": 2
+    }
+   }
   },
   {
    "id": "br-faculdade-de-direito-de-vitoria-sve",
@@ -3328,7 +3405,20 @@
    "naslov": "Template para Teses e Dissertações",
    "sha256": "7b83e9cdbafeb86881197ed193b2bfe88bf9c53d6e155fb7e767fc29319de4c0",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Arial"
+    ],
+    "velicina": 12,
+    "prored": 1.5,
+    "margine": {
+     "gore": 3,
+     "dolje": 2,
+     "lijevo": 3,
+     "desno": 2
+    }
+   }
   },
   {
    "id": "br-centro-universitario-de-lavras-sve",
@@ -3800,7 +3890,7 @@
    "naziv": "FAHOR",
    "url": "https://www.fahor.com.br/qualificacao/3210-design-de-apresentacoes",
    "naslov": "Design de Apresentações e Formatação de Trabalhos Acadêmicos - FAHOR - Faculdade Horizontina",
-   "sha256": "819a65d218d16c299c7b4af78a11055d6a1abb7b55d9ff5792e7fbfb98146586",
+   "sha256": "f5215b0a04466ff03651b2b6de309ccd31b4a6f93b7d9e3b2db4d70b69085975",
    "pravila": {},
    "sporno": {}
   },
@@ -4080,7 +4170,8 @@
    "naslov": "Modelo para Teses e Dissertações",
    "sha256": "bab292d551d6b7bcc71702e64cf3ba2ae2749730a2a4e98fbb1472d4f2c5762f",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "br-facop-sve",
@@ -4126,7 +4217,7 @@
    "naziv": "Universidade Estadual do Piauí",
    "url": "https://uespi.br/observatorio_normas/",
    "naslov": "Uespi",
-   "sha256": "a628457c9d0facde49ae908460fd491512f7787936f9d2cd3c4dd0cc4361aa9c",
+   "sha256": "40d55b35c90dab66ee978f7574d4f0edf45f6e9718d053e144dd476ffc4e17c2",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -4279,7 +4370,7 @@
    "naziv": "Centro Universitário Fundação Santo André",
    "url": "https://www.fsa.br/manual-de-trabalhos-academicos/projeto-de-pesquisa-extensao/",
    "naslov": "PROJETO DE PESQUISA E/OU DE EXTENSÃO - FSA - Centro Universitário Fundação Santo André",
-   "sha256": "8bfddb992529b7e27ece32cf898878eea08ec7e651854d1e80c5470a6576b2eb",
+   "sha256": "6467036535f9bedc3b4d57a493f3c53f03cb9328affc83ffba962dd5649722db",
    "pravila": {},
    "sporno": {}
   },
@@ -4288,7 +4379,7 @@
    "naziv": "Centro Universitário Fundação Santo André",
    "url": "https://www.fsa.br/manual-de-trabalhos-academicos/lembrete-importante/",
    "naslov": "Lembretes Importantes - FSA - Centro Universitário Fundação Santo André",
-   "sha256": "1ef73b24cc8a09e4dbe6c428aa2eb372bc84421253881c38f9caaef5d96757fb",
+   "sha256": "7d5ba2cc7cef8dee242354e88a7597662801fac3b88fb5a59ea2bcd84c9d22eb",
    "pravila": {},
    "sporno": {}
   },
@@ -4297,7 +4388,7 @@
    "naziv": "Centro Universitário Fundação Santo André",
    "url": "https://www.fsa.br/manual-de-trabalhos-academicos/formatacao/",
    "naslov": "Formatação - FSA - Centro Universitário Fundação Santo André",
-   "sha256": "e5b56b111ad04bfed4a1adcf2bd93eb4321c976d5ab80aabebabeaabcd6a7429",
+   "sha256": "acf91f1bab886c34fdda33d210033c3ab95578dcaccdf17d2e99d9dfa62e7487",
    "pravila": {
     "velicina": {
      "vrijednost": 12,
@@ -4336,7 +4427,7 @@
    "naziv": "Centro Universitário Fundação Santo André",
    "url": "https://www.fsa.br/manual-de-trabalhos-academicos/estrutura/",
    "naslov": "Estrutura - FSA - Centro Universitário Fundação Santo André",
-   "sha256": "265df2974a88b818adec9f1a523890c2aa942e36f213b47642dae7105cc9e99f",
+   "sha256": "1ba1d119a839198b10773210f6825f74218c6ab11e740ed039ab53ca5b46342c",
    "pravila": {},
    "sporno": {}
   },
@@ -4345,7 +4436,7 @@
    "naziv": "Centro Universitário Fundação Santo André",
    "url": "https://www.fsa.br/manual-de-trabalhos-academicos/definicao/",
    "naslov": "Definicao - FSA - Centro Universitário Fundação Santo André",
-   "sha256": "81364f6dcb7cf0ffe0ede6807b57edf0f112ff47519a714c77f3f96a56b5f754",
+   "sha256": "5b27e45933d96d4c34a7e9e429675e98ba15e74139b8cb5d8b8f65eb5c9c14ce",
    "pravila": {},
    "sporno": {}
   },
@@ -4354,7 +4445,7 @@
    "naziv": "Centro Universitário Fundação Santo André",
    "url": "https://www.fsa.br/manual-de-trabalhos-academicos/citacao-e-referencia/",
    "naslov": "Citação e Referência - FSA - Centro Universitário Fundação Santo André",
-   "sha256": "3743103bdab76947ad5c95ed643c6242999b09dff7d3e8d88d56c690a0730501",
+   "sha256": "1e9d6fe94f3480c21847e2fbbc96e0dd854a7ee4b74c192ede3709b143e7fad5",
    "pravila": {},
    "sporno": {}
   },
@@ -4363,7 +4454,7 @@
    "naziv": "Universidade Federal Fluminense",
    "url": "https://eduff.uff.br/342-2/",
    "naslov": "Manual do Autor | Eduff - Editora da Universidade Federal Fluminense",
-   "sha256": "f687cbad1fa0aa79de8ba830e7effca14ec5d37b3f2d2aecf5704cf9ac8111f9",
+   "sha256": "c5ee26ba2db322dc7b4043df1aacefbe651f086bda492554c621b0fdcb8337c5",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -4425,7 +4516,14 @@
      "mjesto": "odlomak 23"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5
+   }
   },
   {
    "id": "br-centro-universitario-dr-leao-sampaio-unileao-sve",
@@ -4522,7 +4620,14 @@
      "mjesto": "odlomak 23"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5
+   }
   },
   {
    "id": "br-universidade-de-brasilia-fci",
@@ -4531,14 +4636,27 @@
    "naslov": "Baixar template Word (.docx) Baixar template da monografia em formato Word",
    "sha256": "82089021a01903658ea7ea02910f873e145072c1863c66ffc42f922eb3c89cf8",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5,
+    "margine": {
+     "gore": 3,
+     "dolje": 2,
+     "lijevo": 3,
+     "desno": 2
+    }
+   }
   },
   {
    "id": "br-universidade-de-brasilia-fe",
    "naziv": "Faculdade de Educação",
    "url": "https://ppgemp.fe.unb.br/ementas-de-disciplinas/",
    "naslov": "Ementas de Disciplinas – PPGEMPFE",
-   "sha256": "590ba8d0ab347282496430b2f4a863301f30905f2851540d79d1d22c01e653ea",
+   "sha256": "e343cca4562b9e55b1785f753359f7423751713b4a9c245218359e2cc5d999c0",
    "pravila": {},
    "sporno": {}
   },
@@ -5044,7 +5162,7 @@
    "naziv": "Escola de Educação Física e Esporte (EEFE)",
    "url": "https://internacional.eefe.usp.br/es/node/594",
    "naslov": "Doctoral Program | Escuela de Educación Física y Deporte",
-   "sha256": "02d5d0383bc9827c01e032d8389244311a3c275446942d14ba5723548abe7d6c",
+   "sha256": "e47316d071ed22f4607957b55fc1f51909fe1a4df049b35ae20cf5e9c3375dfa",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -5074,7 +5192,7 @@
    "naziv": "Escola de Educação Física e Esporte (EEFE)",
    "url": "https://internacional.eefe.usp.br/en/education/graduate/doctoral-program",
    "naslov": "Doctoral Program | School of Physical Education and Sport",
-   "sha256": "b6d58b942dae8ed3f77d67d87fbb3303fe4e816f02e6b9ee306ac6efc131e52c",
+   "sha256": "4487ee2cd1fd2a02b320b107e54a3df47ee1782d66921594a2e35d2469be5c72",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -5281,7 +5399,7 @@
    "naziv": "Faculdade de Filosofia, Letras e Ciências Humanas (FFLCH)",
    "url": "https://pos.fflch.usp.br/procedimentos-para-deposito-de-dissertacoes-e-tese",
    "naslov": "Procedimentos para Depósito de Dissertações e Tese | PÓS-GRADUAÇÃO",
-   "sha256": "228b106e441979c2fe99a24b865ff427afcf8081c02a13b6ef6cb5d6e6610efa",
+   "sha256": "2357b1aa428469a9eab7ca6103cd34e7784e34c5df094de9aaeaa7c47eeeeecb",
    "pravila": {},
    "sporno": {
     "font": [
@@ -5527,7 +5645,20 @@
      "mjesto": "odlomak 110"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Arial"
+    ],
+    "velicina": 12,
+    "prored": 1.5,
+    "margine": {
+     "gore": 3,
+     "dolje": 2,
+     "lijevo": 3,
+     "desno": 2
+    }
+   }
   },
   {
    "id": "br-universidade-do-oeste-de-santa-catarina-sve",
@@ -5564,7 +5695,8 @@
      "mjesto": "odlomak 190"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "br-universidade-do-oeste-de-santa-catarina-sve",
@@ -5601,7 +5733,8 @@
      "mjesto": "odlomak 192"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "br-universidade-da-regiao-da-campanha-sve",
@@ -6110,7 +6243,14 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Arial"
+    ],
+    "velicina": 12,
+    "prored": 1.5
+   }
   },
   {
    "id": "br-universidade-brasil-sve",
@@ -6134,7 +6274,15 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "margine": {
+     "gore": 3,
+     "dolje": 2,
+     "lijevo": 3,
+     "desno": 2
+    }
+   }
   },
   {
    "id": "br-universidade-brasil-sve",
@@ -6158,7 +6306,15 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "margine": {
+     "gore": 3,
+     "dolje": 2,
+     "lijevo": 3,
+     "desno": 2
+    }
+   }
   },
   {
    "id": "br-universidade-brasil-sve",
@@ -6182,7 +6338,15 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "margine": {
+     "gore": 3,
+     "dolje": 2,
+     "lijevo": 3,
+     "desno": 2
+    }
+   }
   },
   {
    "id": "br-universidade-brasil-sve",
@@ -6785,7 +6949,7 @@
    "naziv": "Faculdade de Ciências Farmacêuticas – FCF",
    "url": "https://www.fcf.unicamp.br/ppgcf/qualificacao/",
    "naslov": "Exame de Qualificação - Programa de Pós-Graduação em Ciências Farmacêuticas - Faculdade de Ciências Farmacêuticas - FCF",
-   "sha256": "889bda306e0b9294a9d93d06cd7c6457b0a98e8001dd0611d2ca1a09c47a073e",
+   "sha256": "a51e4e489d46be98f236fa414ab5fec5f1ce4787afc2e232500d024651308ef2",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -6805,7 +6969,7 @@
    "naziv": "Faculdade de Educação – FE",
    "url": "https://portal.fe.unicamp.br/biblioteca/como-elaborar-um-tcc/",
    "naslov": "Como elaborar um TCC - Biblioteca - Faculdade de Educação",
-   "sha256": "b15e6a00a4a56f3f5271fd3d03e5ae554da91d4327927fca400413507b8ee9a9",
+   "sha256": "829617fffcddce55b3b01103c82efe7d85a974d409b85a7f7fcb9aab710992cc",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -6834,7 +6998,7 @@
    "naziv": "Faculdade de Educação – FE",
    "url": "https://portal.fe.unicamp.br/fe-publica/orientacoes-para-blogueirs-do-fe-publica/",
    "naslov": "Orientações para blogueir@s do FE PUBLICA - FE Publica - Faculdade de Educação",
-   "sha256": "d76ad874c16a4e9db4d97b9e0676cb6a0aebcda342be837cb0dc810da31cb6d8",
+   "sha256": "d9d88f79b731f39a28c26f9231c872afc6b8f149751d18bf1f82053ed9e92cdc",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -6932,7 +7096,7 @@
    "naziv": "Faculdade de Educação Física – FEF",
    "url": "https://www.fef.unicamp.br/ccd2011/trabalhos/",
    "naslov": "Normas e Orientações para Envio de Trabalhos - IV Congresso de Ciência do Desporto e III Simpósio Internacional de Ciência do Desporto - Faculdade de Educação F",
-   "sha256": "7b0f72293dc71b1d6a17816d587a7bef74c2c89d59b23ce781608334882a7df1",
+   "sha256": "6a9ea9a5a967600e1d4a7bca5d876a04c8aae677590c91246a12d4627cb91968",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -6972,7 +7136,7 @@
    "naziv": "Instituto de Biologia – IB",
    "url": "https://posgbm.ib.unicamp.br/regulamento-e-instrucoes-normativas-do-ppg-gbm/",
    "naslov": "Regulamento e Instruções Normativas do PPG-GBM – Programa de Pós-graduação em Genética e Biologia Molecular",
-   "sha256": "4d9771b86368f88e9fd339af1eda7a66b3781f51203c248c7655b7df6d6341cc",
+   "sha256": "0b686472db29f22d03671b4a6f3c05768f75ddd594ac26874dfc985847e575f8",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -7153,7 +7317,8 @@
      "mjesto": "odlomak 91"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "br-universidade-federal-do-rio-grande-do-norte-escoladesaude",
@@ -7273,14 +7438,15 @@
    "naslov": "Modelo de Dissertação - Artigo",
    "sha256": "518710ed2f4de4684208fc7e38d1d5c3031964c9d07d34741e5c76b039c817b0",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "br-universidade-de-santa-cruz-do-sul-sve",
    "naziv": "Universidade de Santa Cruz do Sul",
    "url": "https://www.unisc.br/pt/cursos/todos-os-cursos/mestrado-doutorado/mestrado/mestrado-e-doutorado-em-tecnologia-ambiental/dissertacoes-defendidas",
    "naslov": "Curso Mestrado e Doutorado em Tecnologia Ambiental",
-   "sha256": "835d037bb1e4f5a58c34d03b72062bbe7874293cee56a6113cdd804eaf1fb54e",
+   "sha256": "de5460b4e81fbd41c13788f5faf92f6b3215e2099fd00023e914362994cccbfd",
    "pravila": {},
    "sporno": {}
   },
@@ -7438,7 +7604,7 @@
    "naziv": "Faculdades Integradas Teresa D'Ávila",
    "url": "https://seer.unifatea.edu.br/index.php/saudebiociencias/information/authors",
    "naslov": "Informação para Autores | Revista Saúde e Biociências",
-   "sha256": "1bc15e34b45769146fd952c5a7a5e47a4571f2c038b483114a2dabdb8c86cb18",
+   "sha256": "a68fbcbcf687a00e57c2e47c442227189371f0225a2fd800157364584a9e9c79",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -7679,7 +7845,7 @@
    "naziv": "C.U. Integrado",
    "url": "https://blog.grupointegrado.br/como-fazer-um-tcc/",
    "naslov": "Como fazer um TCC: 5 passos para fazer o seu!",
-   "sha256": "3aedd1dcd64a83faa31671fd5a14106263b4a5bac002920b3ba6dd452a592577",
+   "sha256": "1735721f01f54c857cb3beb1bd7321ddb88ffe06db00f89b41824fe998b84271",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -7879,7 +8045,15 @@
      "mjesto": "odlomak 94"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "margine": {
+     "gore": 3,
+     "dolje": 2,
+     "lijevo": 3,
+     "desno": 2
+    }
+   }
   },
   {
    "id": "br-faculdades-est-even3",
@@ -8049,7 +8223,8 @@
      "mjesto": "odlomak 21"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "br-universidade-federal-de-pelotas-wp",
@@ -8105,7 +8280,8 @@
    "naslov": "Modelo de Artigo",
    "sha256": "068ee3d4d5070d56890f1819b9887d34944103201320f5c71446bebc45e61763",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "br-centro-universitario-univel-sve",
@@ -8365,7 +8541,7 @@
    "naziv": "Universidade de Itaúna",
    "url": "https://uit.br/mestrado-doutorado/formato-e-normas/",
    "naslov": "Formato e normas - Mestrado e Doutorado em Proteção dos Direitos Fundamentais",
-   "sha256": "a945fa76b4b4190e94879d0e14e117089eb161a05eb9c85b8c035f2ac6612b12",
+   "sha256": "fc41b78a97c2b7845bc9bc78a7c40e10c5bd3cd528e5c6ca0c946cc14f652bd5",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -8485,7 +8661,8 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "br-universidade-federal-rural-do-semi-arido-sve",
@@ -8522,7 +8699,7 @@
    "naziv": "Universidade Federal Rural do Semi-Árido",
    "url": "https://sigaa.ufersa.edu.br/sigaa/public/programa/defesas.jsf?lc=pt_BR&id=729",
    "naslov": "Portal de Programas de Pós-Graduação (UFERSA)",
-   "sha256": "3e03b552693c74a4e5b9193715f8383f45d2f52d2db92ea42ef9e06a3df6633c",
+   "sha256": "f30c08a82d49fc2f84c6b495fe80c7ed15d92e706d59835d17ea01d65d9f0a32",
    "pravila": {},
    "sporno": {}
   },
@@ -8562,14 +8739,27 @@
      "mjesto": "odlomak 125"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5,
+    "margine": {
+     "gore": 3,
+     "dolje": 2,
+     "lijevo": 3,
+     "desno": 2
+    }
+   }
   },
   {
    "id": "br-universidade-federal-rural-do-semi-arido-sve",
    "naziv": "Universidade Federal Rural do Semi-Árido",
    "url": "https://sigaa.ufersa.edu.br/sigaa/public/programa/defesas.jsf?lc=pt_BR&id=687",
    "naslov": "Portal de Programas de Pós-Graduação (UFERSA)",
-   "sha256": "a85edbcd691c53dd6aa61eebb7f87fdd0bac5e65e385b09e10c00e3179f5afa0",
+   "sha256": "af83a14acb787dca505703dee8261f35b7ab7a593cfd5e1a42f250045306f71e",
    "pravila": {},
    "sporno": {}
   },

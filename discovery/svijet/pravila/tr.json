@@ -1,6 +1,6 @@
 {
  "zemlja": "TR",
- "inacica": 3,
+ "inacica": 5,
  "dokumenti": [
   {
    "id": "tr-maltepe-universitesi-sve",
@@ -16,7 +16,8 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-maltepe-universitesi-sve",
@@ -53,7 +54,8 @@
       "nejasno": true
      }
     ]
-   }
+   },
+   "izPredloska": null
   },
   {
    "id": "tr-galata-sarayi-sve",
@@ -77,7 +79,8 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-galata-sarayi-sve",
@@ -254,7 +257,8 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-dokuz-eylul-universitesi-fbe",
@@ -270,7 +274,8 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-dokuz-eylul-universitesi-ibg",
@@ -300,7 +305,8 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-dokuz-eylul-universitesi-ibg",
@@ -329,7 +335,8 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-dokuz-eylul-universitesi-tip",
@@ -438,7 +445,20 @@
      "mjesto": "odlomak 224"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5,
+    "margine": {
+     "gore": 3,
+     "dolje": 2.5,
+     "lijevo": 4,
+     "desno": 3
+    }
+   }
   },
   {
    "id": "tr-kirklareli-universitesi-fbe",
@@ -447,7 +467,8 @@
    "naslov": "Tez Yazım Şablonu",
    "sha256": "2aef72bd3e18986c265d08e1a67ca61f5c00afdcf848291a1c92919210349f72",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-kirklareli-universitesi-fbe",
@@ -513,7 +534,8 @@
      "mjesto": "odlomak 250"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-kirklareli-universitesi-fef",
@@ -570,7 +592,8 @@
    "naslov": "Tez Yazım Şablonu",
    "sha256": "cf3c1ff93e5faeb5beb7b5430a2e715cef16589e31e4289aaad29ad4a8cc5d67",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-kirklareli-universitesi-sabe",
@@ -597,7 +620,20 @@
      "mjesto": "odlomak 224"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5,
+    "margine": {
+     "gore": 3,
+     "dolje": 2.5,
+     "lijevo": 4,
+     "desno": 3
+    }
+   }
   },
   {
    "id": "tr-kirklareli-universitesi-sabe",
@@ -624,7 +660,20 @@
      "mjesto": "odlomak 224"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5,
+    "margine": {
+     "gore": 3,
+     "dolje": 2.5,
+     "lijevo": 4,
+     "desno": 3
+    }
+   }
   },
   {
    "id": "tr-kirklareli-universitesi-sabe",
@@ -633,7 +682,8 @@
    "naslov": "Tez Yazım Şablonu",
    "sha256": "26139d301e4e58ce64b4f34c8ff0ce55804b54606998a26b974942215ef8b9c6",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-kirklareli-universitesi-sbe",
@@ -660,7 +710,20 @@
      "mjesto": "odlomak 224"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5,
+    "margine": {
+     "gore": 3,
+     "dolje": 2.5,
+     "lijevo": 4,
+     "desno": 3
+    }
+   }
   },
   {
    "id": "tr-kirklareli-universitesi-sbe",
@@ -669,7 +732,8 @@
    "naslov": "Tez Yazım Şablonu",
    "sha256": "2aef72bd3e18986c265d08e1a67ca61f5c00afdcf848291a1c92919210349f72",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-kirklareli-universitesi-sbe",
@@ -840,7 +904,8 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-istanbul-sabahattin-zaim-universitesi-sve",
@@ -942,7 +1007,8 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-antalya-bilim-universitesi-sve",
@@ -951,7 +1017,14 @@
    "naslov": "ABU Tez Yazım ŞABLON (WORD)",
    "sha256": "1ce5c0a388ede75912e5a7e9565735e335cf5a302783b0496f77bb953d099bde",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1
+   }
   },
   {
    "id": "tr-antalya-bilim-universitesi-sve",
@@ -969,7 +1042,20 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1,
+    "margine": {
+     "gore": 3,
+     "dolje": 3,
+     "lijevo": 4,
+     "desno": 2
+    }
+   }
   },
   {
    "id": "tr-antalya-bilim-universitesi-sve",
@@ -993,7 +1079,14 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1
+   }
   },
   {
    "id": "tr-bahcesehir-universitesi-cdn",
@@ -1022,7 +1115,8 @@
      "mjesto": "odlomak 20"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-cankiri-karatekin-universitesi-sve",
@@ -1031,7 +1125,14 @@
    "naslov": "İndir",
    "sha256": "09c45492964d3adcd779825fe6b9ce954fece8f491481e3c4a54d28db881c864",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5
+   }
   },
   {
    "id": "tr-altinbas-universitesi-enstitu",
@@ -1060,7 +1161,8 @@
      "mjesto": "odlomak 101"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-altinbas-universitesi-enstitu",
@@ -1089,7 +1191,14 @@
      "mjesto": "odlomak 100"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5
+   }
   },
   {
    "id": "tr-istanbul-29-mayis-university-sve",
@@ -1240,7 +1349,8 @@
       "nejasno": true
      }
     ]
-   }
+   },
+   "izPredloska": null
   },
   {
    "id": "tr-orta-dogu-teknik-universitesi-sbe",
@@ -1451,7 +1561,8 @@
       "mjesto": "odlomak 232"
      }
     ]
-   }
+   },
+   "izPredloska": null
   },
   {
    "id": "tr-pamukkale-universitesi-d",
@@ -1478,7 +1589,20 @@
      "mjesto": "odlomak 149"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 3.5,
+     "desno": 2
+    }
+   }
   },
   {
    "id": "tr-pamukkale-universitesi-d",
@@ -1498,7 +1622,8 @@
      "mjesto": "odlomak 134"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-pamukkale-universitesi-d",
@@ -1521,13 +1646,8 @@
      "vrijednost": [
       "Times New Roman"
      ],
-     "citat": "ile (ii, iii, iv, v,…), Amaç bölümü ile başlayan ana metin ise 1, 2, 3, 4, 5,… şeklinde “Times New Roman",
-     "mjesto": "stranica 7"
-    },
-    "velicina": {
-     "vrijednost": 11,
-     "citat": "ile (ii, iii, iv, v,…), Amaç bölümü ile başlayan ana metin ise 1, 2, 3, 4, 5,… şeklinde “Times New Roman” fontu ile 11",
-     "mjesto": "stranica 7"
+     "citat": "Yazı Tipi ve Büyüklüğü Ana metin içinde kullanılacak yazı tipi (font) için, “Times New Roman",
+     "mjesto": "stranica 6"
     },
     "prored": {
      "vrijednost": 1.5,
@@ -1535,7 +1655,22 @@
      "mjesto": "stranica 6"
     }
    },
-   "sporno": {}
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 11,
+      "citat": "şeklinde “Times New Roman” fontu ile 11",
+      "mjesto": "stranica 7",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 12,
+      "citat": "adı ve anabilim dalı, bitirme tezinin sunulacağı yıl yer almalıdır ve yazı tipi olarak 12 punto",
+      "mjesto": "stranica 10",
+      "nejasno": true
+     }
+    ]
+   }
   },
   {
    "id": "tr-biruni-universitesi-sve",
@@ -1653,7 +1788,14 @@
      "mjesto": "odlomak 108"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5
+   }
   },
   {
    "id": "tr-acibadem-universitesi-sve",
@@ -1706,7 +1848,8 @@
    "naslov": "İngilizce Doktora Tez Şablonu",
    "sha256": "9c7de3494e2174cdbcb885f0cd77f3540d944cba4aa656dbb88c6f28b18a8d36",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-acibadem-universitesi-sve",
@@ -1715,7 +1858,14 @@
    "naslov": "İngilizce Tezli Yüksek Lisans Tez Şablonu",
    "sha256": "e63883f73dba54632e4aba49dad6374bead6c316283b3bc8d322e6ffb216e599",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 10,
+    "prored": 1.5
+   }
   },
   {
    "id": "tr-malatya-turgut-ozal-universitesi-lisansustu",
@@ -1767,14 +1917,21 @@
      "mjesto": "odlomak 190"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5
+   }
   },
   {
    "id": "tr-beykoz-lojistik-meslek-yuksekokulu-sve",
    "naziv": "Beykoz Lojistik Meslek Yüksekokulu",
    "url": "https://beykozakademi.beykoz.edu.tr/yazim-kurallari/",
    "naslov": "Yazım Kuralları – BeykozAkademi Dergisi",
-   "sha256": "c34b1cd2f5434831198340b68a2118176a49c7bf2692c60ca9ada4c89c8dd87a",
+   "sha256": "0b5337c5070cd59644d0d4acc43ff35d02f923630df60af2f841484763e3e05d",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -2004,7 +2161,8 @@
      "mjesto": "odlomak 278"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-abant-izzet-baysal-universitesi-lisansustu",
@@ -2031,7 +2189,8 @@
      "mjesto": "odlomak 641"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-abant-izzet-baysal-universitesi-lisansustu",
@@ -2047,26 +2206,19 @@
      "citat": "in the text, while the corresponding notes appear at the bottom of the page in 10-point Times New Roman",
      "mjesto": "odlomak 242"
     },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The thesis text must be written in black, Times New Roman font, 12",
+     "mjesto": "odlomak 224"
+    },
     "prored": {
      "vrijednost": 1.5,
      "citat": "The thesis text must be written in black, Times New Roman font, 12-point size, with 1.5 line spac",
      "mjesto": "odlomak 224"
     }
    },
-   "sporno": {
-    "velicina": [
-     {
-      "vrijednost": 12,
-      "citat": "The thesis text must be written in black, Times New Roman font, 12",
-      "mjesto": "odlomak 224"
-     },
-     {
-      "vrijednost": 10,
-      "citat": "Footnote text must be written in Times New Roman, 10",
-      "mjesto": "odlomak 237"
-     }
-    ]
-   }
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-abant-izzet-baysal-universitesi-lisansustu",
@@ -2185,7 +2337,8 @@
       "nejasno": true
      }
     ]
-   }
+   },
+   "izPredloska": null
   },
   {
    "id": "tr-hitit-universitesi-cdn",
@@ -2214,7 +2367,20 @@
      "mjesto": "odlomak 66"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5,
+    "margine": {
+     "gore": 3,
+     "dolje": 3,
+     "lijevo": 3,
+     "desno": 2.5
+    }
+   }
   },
   {
    "id": "tr-alanya-alaaddin-keykubat-universitesi-sve",
@@ -2270,7 +2436,20 @@
      "mjesto": "odlomak 132"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 3.5,
+     "desno": 2.5
+    }
+   }
   },
   {
    "id": "tr-antalya-akev-universitesi-sve",
@@ -2352,7 +2531,15 @@
      "mjesto": "odlomak 129"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 2.5,
+     "desno": 2.5
+    }
+   }
   },
   {
    "id": "tr-ankara-sosyal-bilimler-universitesi-bce",
@@ -2361,7 +2548,15 @@
    "naslov": "Tez Yazım Şablonu (ING) (Açıklamalı)",
    "sha256": "1158c9f9ce8810ce2fb24ef51fae5941c6aa3f9ea748373425dc9f9cbce48d23",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 2.5,
+     "desno": 2.5
+    }
+   }
   },
   {
    "id": "tr-ankara-sosyal-bilimler-universitesi-bce",
@@ -2463,7 +2658,14 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5
+   }
   },
   {
    "id": "tr-aksaray-universitesi-fbe",
@@ -2487,7 +2689,8 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-aksaray-universitesi-fbe",
@@ -2511,7 +2714,14 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5
+   }
   },
   {
    "id": "tr-aksaray-universitesi-saglikbe",
@@ -2597,6 +2807,13 @@
       "nejasno": true
      }
     ]
+   },
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5
    }
   },
   {
@@ -2606,7 +2823,14 @@
    "naslov": "Tez ve Tez Öneri Yazım Şablonu.docx",
    "sha256": "9a5d0f6a42731f73bdfe7f85fdf0748ebd976419afab99ecdc75f6766fbbc43e",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5
+   }
   },
   {
    "id": "tr-aksaray-universitesi-sbe",
@@ -2635,7 +2859,14 @@
      "mjesto": "odlomak 147"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5
+   }
   },
   {
    "id": "tr-aksaray-universitesi-sbe",
@@ -2653,7 +2884,8 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-dogus-universitesi-sve",
@@ -2740,7 +2972,8 @@
      "mjesto": "odlomak 17"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-ted-universitesi-sve",
@@ -2900,14 +3133,15 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-ondokuz-mayis-universitesi-tip",
    "naziv": "Tıp Fakültesi",
    "url": "https://tip.omu.edu.tr/tr/ogrenci/mezuniyet-sonrasi/tez-yazim-kilavuzu/tezin-kapagi-ve-oezel-sayfalar",
    "naslov": "Tıp Fakültesi",
-   "sha256": "d983551d0c51dc5ae99ee44bb2318701c1468dbfc1c94b788568192db0d11aa8",
+   "sha256": "7650d56e2e215e548b29c69b95f6e1801586957dbda570aaeb4d2067759756cd",
    "pravila": {},
    "sporno": {}
   },
@@ -2916,7 +3150,7 @@
    "naziv": "Tıp Fakültesi",
    "url": "https://tip.omu.edu.tr/ar/ogrenci/mezuniyet-sonrasi/tez-yazim-kilavuzu/tezin-kapagi-ve-oezel-sayfalar",
    "naslov": "كلية الطب",
-   "sha256": "bdc8f7ffb929b352abc85603f5c2fb730960189c370c2d00f188f9bc4ad1edb9",
+   "sha256": "b90a729e60f5b12626b36498451d71aca50628e34ff6ed685cf0b489d803b5d7",
    "pravila": {},
    "sporno": {}
   },
@@ -2925,7 +3159,7 @@
    "naziv": "Tıp Fakültesi",
    "url": "https://tip.omu.edu.tr/tr/ogrenci/mezuniyet-sonrasi/tez-yazim-kilavuzu/genel-yazim-oezellikleri",
    "naslov": "Tıp Fakültesi",
-   "sha256": "e3009bbb94e50426d2e0987ff838f3298844d6d13641cdcd9fc817b4f9c137c6",
+   "sha256": "a2e4e2726147052185884c33d87dafb24db907ae5998113208c68f993caf8e18",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -2949,7 +3183,7 @@
    "naziv": "Tıp Fakültesi",
    "url": "https://tip.omu.edu.tr/tr/ogrenci/mezuniyet-sonrasi/tez-yazim-kilavuzu/dizinler",
    "naslov": "Tıp Fakültesi",
-   "sha256": "301db25ab555bd54c025b1be70274e32219871bc3a5fe74bfe8022bdc223d9d8",
+   "sha256": "bea79b80b9f0c6501e7afae9e009c66f12c064a0cee0fd7c292b54d42615fa28",
    "pravila": {
     "velicina": {
      "vrijednost": 12,
@@ -2965,7 +3199,7 @@
    "naziv": "Tıp Fakültesi",
    "url": "https://tip.omu.edu.tr/ar/ogrenci/mezuniyet-sonrasi/tez-yazim-kilavuzu/genel-yazim-oezellikleri",
    "naslov": "كلية الطب",
-   "sha256": "c9734837812d5383cded22e4dd57c30a9a52b23804efa0c1709dd6ff6d18a411",
+   "sha256": "1aba928e48af883149039eba62974ef05b2aef272621fbecd2a4a79cc87ac666",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -2989,7 +3223,7 @@
    "naziv": "Tıp Fakültesi",
    "url": "https://tip.omu.edu.tr/ar/ogrenci/mezuniyet-sonrasi/tez-yazim-kilavuzu/dizinler",
    "naslov": "كلية الطب",
-   "sha256": "cac9aa724c4f0d7d51961b204ec60844ebae83d53b6386fa795e33af299415f4",
+   "sha256": "a13336ad03d6ff93b2ddbbdfc8f6c938d0ae94542e9fe57db44c7124af07b5c1",
    "pravila": {
     "velicina": {
      "vrijednost": 12,
@@ -3005,7 +3239,7 @@
    "naziv": "Tıp Fakültesi",
    "url": "https://tip.omu.edu.tr/en/ogrenci/mezuniyet-sonrasi/tez-yazim-kilavuzu/tezin-kapagi-ve-oezel-sayfalar",
    "naslov": "Faculty of Medicine",
-   "sha256": "10fabaadc6c2ca8b3c9558ec11f5459b71059256b3e437ffe16cecf76389ec8c",
+   "sha256": "0a0e837f64f1230d0fbc305f0456ae1d3154701c7f749ae9dfbb34a323433eda",
    "pravila": {},
    "sporno": {}
   },
@@ -3300,7 +3534,7 @@
    "naziv": "Erzincan Binali Yıldırım Üniversitesi",
    "url": "https://sempozyum2024.ebyu.edu.tr/yazim-kurallari/",
    "naslov": "Yazım Kuralları - Lisansüstü Öğrenci Sempozyumu 2024",
-   "sha256": "12062710e2087f98b71cd6d4a8e09b2ceadaae18da4525a2567ab8f64769467e",
+   "sha256": "8ae257e79430b2207885e5929e6dee98f350a421bb6af9bb015e05d00f036a7b",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -3735,7 +3969,14 @@
      "mjesto": "odlomak 36"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5
+   }
   },
   {
    "id": "tr-bandirma-onyedi-eylul-universitesi-mdbf",
@@ -3763,7 +4004,14 @@
      "mjesto": "odlomak 241"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5
+   }
   },
   {
    "id": "tr-bandirma-onyedi-eylul-universitesi-mdbf",
@@ -3791,7 +4039,14 @@
      "mjesto": "odlomak 241"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5
+   }
   },
   {
    "id": "tr-bandirma-onyedi-eylul-universitesi-mdbf",
@@ -3819,7 +4074,14 @@
      "mjesto": "odlomak 241"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5
+   }
   },
   {
    "id": "tr-adiyaman-universitesi-sve",
@@ -3848,7 +4110,15 @@
      "mjesto": "odlomak 110"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 3.5,
+     "desno": 2.5
+    }
+   }
   },
   {
    "id": "tr-adiyaman-universitesi-sve",
@@ -3915,7 +4185,20 @@
      "mjesto": "odlomak 58"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Cambria"
+    ],
+    "velicina": 12,
+    "prored": 1.5,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 4,
+     "desno": 2.5
+    }
+   }
   },
   {
    "id": "tr-balikesir-universitesi-sve",
@@ -3953,7 +4236,20 @@
      "mjesto": "odlomak 57"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 4,
+     "desno": 2.5
+    }
+   }
   },
   {
    "id": "tr-balikesir-universitesi-sve",
@@ -3990,7 +4286,20 @@
      "mjesto": "odlomak 58"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 4,
+     "desno": 2.5
+    }
+   }
   },
   {
    "id": "tr-balikesir-universitesi-sve",
@@ -4018,7 +4327,8 @@
      "mjesto": "odlomak 400"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-balikesir-universitesi-sve",
@@ -4054,7 +4364,7 @@
    "naziv": "Fen Bilimleri Enstitüsü",
    "url": "https://fbe.balikesir.edu.tr/tez-yazim-kilavuzu",
    "naslov": "Tez Yazım Kılavuzu | FEN BİLİMLERİ ENSTİTÜSÜ | Balıkesir Üniversitesi",
-   "sha256": "ce4282fc4a191cb602925046c2a00382f863c2d2e7bb1c8a7a3092afe4362309",
+   "sha256": "fd03f0460a441200f966149391a1425f95f26155daef9498f6f684566f6b1df8",
    "pravila": {},
    "sporno": {}
   },
@@ -4166,7 +4476,20 @@
      "mjesto": "odlomak 324"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 4,
+     "desno": 2.5
+    }
+   }
   },
   {
    "id": "tr-ibn-haldun-universitesi-sve",
@@ -4193,7 +4516,20 @@
      "mjesto": "odlomak 322"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 4,
+     "desno": 2.5
+    }
+   }
   },
   {
    "id": "tr-konya-gida-ve-tarim-universitesi-sve",
@@ -4209,7 +4545,8 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-konya-gida-ve-tarim-universitesi-sve",
@@ -4225,7 +4562,8 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-konya-gida-ve-tarim-universitesi-sve",
@@ -4245,7 +4583,14 @@
      "mjesto": "odlomak 84"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5
+   }
   },
   {
    "id": "tr-konya-gida-ve-tarim-universitesi-sve",
@@ -4267,7 +4612,14 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5
+   }
   },
   {
    "id": "tr-istinye-universitesi-sve",
@@ -4362,7 +4714,20 @@
      "mjesto": "odlomak 113"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 4,
+     "desno": 2.5
+    }
+   }
   },
   {
    "id": "tr-ankara-muzik-ve-guzel-sanatlar-universitesi-sve",
@@ -4390,7 +4755,8 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-istanbul-medipol-universitesi-sve",
@@ -4506,7 +4872,8 @@
      "mjesto": "odlomak 352"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-karamanoglu-mehmetbey-universitesi-dosya",
@@ -4533,7 +4900,8 @@
      "mjesto": "odlomak 269"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-karamanoglu-mehmetbey-universitesi-dosya",
@@ -4548,7 +4916,14 @@
      "mjesto": "odlomak 21"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5
+   }
   },
   {
    "id": "tr-erzurum-teknik-universitesi-sve",
@@ -4718,7 +5093,8 @@
       "nejasno": true
      }
     ]
-   }
+   },
+   "izPredloska": null
   },
   {
    "id": "tr-istanbul-universitesi-sve",
@@ -4760,7 +5136,8 @@
       "nejasno": true
      }
     ]
-   }
+   },
+   "izPredloska": null
   },
   {
    "id": "tr-istanbul-universitesi-sve",
@@ -4887,7 +5264,15 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 3,
+     "desno": 2.5
+    }
+   }
   },
   {
    "id": "tr-kahramanmaras-sutcu-imam-universitesi-lee",
@@ -4924,7 +5309,8 @@
      "mjesto": "odlomak 55"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-osmaniye-korkut-ata-universitesi-sve",
@@ -4946,7 +5332,20 @@
      "mjesto": "odlomak 188"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 3,
+     "lijevo": 4,
+     "desno": 2.5
+    }
+   }
   },
   {
    "id": "tr-osmaniye-korkut-ata-universitesi-sve",
@@ -4968,7 +5367,8 @@
      "mjesto": "odlomak 136"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "nestalo": true
   },
   {
    "id": "tr-istanbul-arel-universitesi-sve",
@@ -4997,7 +5397,8 @@
      "mjesto": "odlomak 301"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-istanbul-arel-universitesi-sve",
@@ -5027,7 +5428,8 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-istanbul-arel-universitesi-sve",
@@ -5056,7 +5458,8 @@
      "mjesto": "odlomak 303"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-istanbul-esenyurt-universitesi-sve",
@@ -5116,7 +5519,20 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 2.5,
+     "desno": 2.5
+    }
+   }
   },
   {
    "id": "tr-bursa-teknik-universitesi-sve",
@@ -5208,6 +5624,19 @@
       "mjesto": "odlomak 102"
      }
     ]
+   },
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 4,
+     "desno": 2.5
+    }
    }
   },
   {
@@ -5285,7 +5714,20 @@
      "mjesto": "odlomak 345"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 3.5,
+     "desno": 2.5
+    }
+   }
   },
   {
    "id": "tr-izmir-yuksek-teknoloji-enstitusu-lee",
@@ -5308,7 +5750,20 @@
      "mjesto": "odlomak 345"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 3.5,
+     "desno": 2.5
+    }
+   }
   },
   {
    "id": "tr-izmir-yuksek-teknoloji-enstitusu-lee",
@@ -5336,7 +5791,8 @@
      "mjesto": "odlomak 5"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-izmir-yuksek-teknoloji-enstitusu-lee",
@@ -5477,7 +5933,7 @@
    "naziv": "Karadeniz Teknik Üniversitesi",
    "url": "https://www.ktu.edu.tr/sbe/yukseklisanstezleri",
    "naslov": "yüksek lisans tezleri | Sosyal Bilimler Enstitüsü",
-   "sha256": "16140680afedfef96e435d6d17fb3901c8bda79a86625f4ee10e483fcb784a03",
+   "sha256": "77f4b348aeb4e2cf3492e6944f3486d0a32d7c8c5c57e7ffb244437d58785dff",
    "pravila": {},
    "sporno": {}
   },
@@ -5486,7 +5942,7 @@
    "naziv": "Karadeniz Teknik Üniversitesi",
    "url": "https://ktu.edu.tr/ormanmuhendisligi/duyuru/ormancilik-proje-tasarimi-dersini-alan-ogrencilerin-dikkatine-proje-ara-raporu-uf",
    "naslov": "Ormancılık Proje Tasarımı Dersini Alan Öğrencilerin Dikkatine (Proje Ara Raporu) | Orman Mühendisliği",
-   "sha256": "3b1c41c3a6672ff95d3788ae0cee670217f80d66e692b7d8e5ed18fddc2541e4",
+   "sha256": "d4833305d3968a8c19bd93fb89c1a0cbee36856001121397c1cd2ddd86da790e",
    "pravila": {},
    "sporno": {}
   },
@@ -5504,7 +5960,7 @@
    "naziv": "Karadeniz Teknik Üniversitesi",
    "url": "https://www.ktu.edu.tr/sbe/tez-yazim-kilavuzu-sablonu-ve-onay-sayfasi",
    "naslov": "tez yazım kılavuzu, şablonu ve onay sayfası | Sosyal Bilimler Enstitüsü",
-   "sha256": "b9f6698673c7137e6ae4f3fd4fccdac434b0d136bf58b5524729ce9c32aee06f",
+   "sha256": "f00f0b4403c87df310c90bc1b3b5176ba21a7244c26a5fef200669e06ae69beb",
    "pravila": {},
    "sporno": {}
   },
@@ -5513,7 +5969,7 @@
    "naziv": "Karadeniz Teknik Üniversitesi",
    "url": "https://www.ktu.edu.tr/sabe/tezhazirlamaveyazimkilavuzu",
    "naslov": "tez hazırlama ve yazım kılavuzu | Sağlık Bilimleri Enstitüsü",
-   "sha256": "e34b7efcd4b010cbf348603fda7937bfc24d6b44c689bce650fa146cafa3ec87",
+   "sha256": "4ee4abb274c2665d3f8c92299c7a7fd52eac80f9ca04c35c6dc45ba181d23e6d",
    "pravila": {},
    "sporno": {}
   },
@@ -5586,7 +6042,8 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-bogazici-universitesi-sve",
@@ -5610,14 +6067,15 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-kadir-has-universitesi-hfd",
    "naziv": "Hukuk Fakültesi",
    "url": "https://hfd.khas.edu.tr/",
    "naslov": "Hukuk Fakültesi Dergisi",
-   "sha256": "2440e2e2a01f1d3cbdd5a1d7442d069638b799816d1a44b832d4d6effd8f2057",
+   "sha256": "7bac9ff102ea46233de44a5e9872be75c6a08d88a03ea9ca4d902f5cd33a5504",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -5645,7 +6103,7 @@
    "naziv": "Lisansüstü Eğitim Enstitüsü",
    "url": "https://sgs.khas.edu.tr/basvuru-kosullari/",
    "naslov": "Başvuru Koşulları - SGS",
-   "sha256": "be93e4aa8a0800d3fe958421e6ab53dd68a6a5d550695310d327bd1d1b1216c7",
+   "sha256": "0668f5dd970ef10e9709eb07043c0f32223f3928241e7bbefa1d9dffe7620663",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -5675,7 +6133,7 @@
    "naziv": "Lisansüstü Eğitim Enstitüsü",
    "url": "https://sgs.khas.edu.tr/psikoloji-doktora/",
    "naslov": "Psikoloji (Dr) (İngilizce) - SGS",
-   "sha256": "9cc105e0c309dc6031e593d01462312eeaf0b1a6bc33ca99532b4092f26eac5b",
+   "sha256": "5db0b58c10af21e5e343ec64219bc7ced76d931d60110208fdfd09ca37ba84f4",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -5754,7 +6212,20 @@
      "mjesto": "odlomak 271"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5,
+    "margine": {
+     "gore": 3,
+     "dolje": 3,
+     "lijevo": 4,
+     "desno": 2
+    }
+   }
   },
   {
    "id": "tr-ardahan-universitesi-lee",
@@ -5781,7 +6252,20 @@
      "mjesto": "odlomak 156"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5,
+    "margine": {
+     "gore": 3,
+     "dolje": 3,
+     "lijevo": 4,
+     "desno": 2
+    }
+   }
   },
   {
    "id": "tr-ardahan-universitesi-lee",
@@ -5809,7 +6293,20 @@
      "mjesto": "odlomak 142"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5,
+    "margine": {
+     "gore": 3,
+     "dolje": 3,
+     "lijevo": 4,
+     "desno": 2
+    }
+   }
   },
   {
    "id": "tr-ardahan-universitesi-tioy",
@@ -5837,7 +6334,20 @@
      "mjesto": "odlomak 144"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5,
+    "margine": {
+     "gore": 3,
+     "dolje": 3,
+     "lijevo": 4,
+     "desno": 2
+    }
+   }
   },
   {
    "id": "tr-kilis-7-aralik-universitesi-sve",
@@ -5901,7 +6411,14 @@
      "mjesto": "odlomak 188"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5
+   }
   },
   {
    "id": "tr-sabanci-universitesi-fens",
@@ -6055,7 +6572,14 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5
+   }
   },
   {
    "id": "tr-suleyman-demirel-universitesi-insantoplum",
@@ -6106,7 +6630,8 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-suleyman-demirel-universitesi-insantoplum",
@@ -6136,7 +6661,8 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-suleyman-demirel-universitesi-insantoplum",
@@ -6245,15 +6771,17 @@
    "naziv": "Trabzon Üniversitesi",
    "url": "https://trabzon.edu.tr/Share/BE453136B5B50FCE0959B5039763FD0F",
    "naslov": "Trabzon Üniversitesi Lisansüstü Eğitim Enstitüsü İsteğe Bağlı Yabancı Dil Hazırlık Sınıfı Yönergesi",
-   "sha256": null,
-   "zapreka": "mreža: TimeoutError"
+   "sha256": "b83a6dbcee90770e24f6af3072115d12d16b1831666fc0c486ccbb9d6db04378",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
   },
   {
    "id": "tr-trabzon-universitesi-konservatuvar",
    "naziv": "Devlet Konservatuvarı",
    "url": "https://konservatuvar.trabzon.edu.tr/S/3295/bitirme-calismasi-klavuzu",
    "naslov": "Devlet Konservatuvarı | Sayfa | Bitirme Çalışması Klavuzu",
-   "sha256": "3da47fcfa048dc798a7c599adabca1082f37b4dd7c9aaca658aff7b2a249c85a",
+   "sha256": "e9423eea96f592d1561512694f01d0f8118b7ded9e12ed11907b4a63d2a847b4",
    "pravila": {},
    "sporno": {}
   },
@@ -6314,7 +6842,8 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-trabzon-universitesi-tipfakultesi",
@@ -6350,7 +6879,8 @@
       "mjesto": "odlomak 88"
      }
     ]
-   }
+   },
+   "izPredloska": null
   },
   {
    "id": "tr-trabzon-universitesi-tipfakultesi",
@@ -6444,7 +6974,8 @@
      "mjesto": "odlomak 73"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-atilim-universitesi-sve",
@@ -6611,7 +7142,8 @@
      "mjesto": "odlomak 90"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-istanbul-nisantasi-universitesi-lee",
@@ -6648,7 +7180,8 @@
      "mjesto": "odlomak 81"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-istanbul-nisantasi-universitesi-lee",
@@ -6685,7 +7218,8 @@
      "mjesto": "odlomak 90"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-istanbul-nisantasi-universitesi-lee",
@@ -6717,14 +7251,15 @@
      "mjesto": "odlomak 94"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-jandarma-ve-sahil-guvenlik-akademisi-sve",
    "naziv": "Jandarma ve Sahil Guvenlik Akademisi",
    "url": "https://www.jsga.edu.tr/jsga-kutuphane/ekual-veri-tabanlari",
    "naslov": "Jandarma ve Sahil Güvenlik Akademisi - Ekual Veri Tabanları",
-   "sha256": "a04c339dbfcaccaefc49bc6301f8a31f30a8e6d36089d1251fab81f584cd3f86",
+   "sha256": "7f4644a6e3035402178274264f114707aad3834746bb35b7fd4891cf09c41ca9",
    "pravila": {},
    "sporno": {}
   },
@@ -6733,7 +7268,7 @@
    "naziv": "Jandarma ve Sahil Guvenlik Akademisi",
    "url": "https://www.jsga.edu.tr/guvben/tez-yazim-kilavuzu",
    "naslov": "Jandarma ve Sahil Güvenlik Akademisi - Tez Yazım Kılavuzu",
-   "sha256": "05d1f9b2afe40a875745ef8c5ed7e0247b333155696c939d7146a53124ca5c98",
+   "sha256": "25abf28fc8ca9cc2d6bc63cec33a7b60c6d02db059826a05cac32fe372013e94",
    "pravila": {},
    "sporno": {}
   },
@@ -6742,7 +7277,7 @@
    "naziv": "Jandarma ve Sahil Guvenlik Akademisi",
    "url": "https://www.jsga.edu.tr/abe/tez-yazim-kilavuzu",
    "naslov": "Jandarma ve Sahil Güvenlik Akademisi - Tez Yazım Kılavuzu",
-   "sha256": "eba05763f0f6c05e11eebadc7f22b1f3d120269369bce211afc97e1d2b033563",
+   "sha256": "b89429152bdad98fba4fef4f48284cf55bc6486906d0466072bef30f4be70b69",
    "pravila": {},
    "sporno": {}
   },
@@ -6851,7 +7386,8 @@
    "naslov": "TEZ HAZIRLAMA ŞABLONU ( ENG )",
    "sha256": "03eb3d026a4be274c2826a516476034c2b1a7303388736d55bc31d78bae59c6c",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-sakarya-universitesi-fbe",
@@ -6860,7 +7396,8 @@
    "naslov": "TEZ HAZIRLAMA ŞABLONU ( TR )",
    "sha256": "7971593bacf6b9d4967ac8b4f4968b37277dece7047bb882202858e8dbf6f845",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-sakarya-universitesi-fbe",
@@ -6911,7 +7448,15 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "margine": {
+     "gore": 3,
+     "dolje": 2,
+     "lijevo": 4,
+     "desno": 2
+    }
+   }
   },
   {
    "id": "tr-sakarya-universitesi-ortadogu",
@@ -7010,7 +7555,8 @@
    "naslov": "Yüksek Lisans Tez Şablonu (Türkçe)",
    "sha256": "27f31961b41ec099913317df735a87f6c131a97a0a9cdb625dfb92be70d5fd11",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-sakarya-universitesi-sbe",
@@ -7054,7 +7600,8 @@
       "nejasno": true
      }
     ]
-   }
+   },
+   "izPredloska": null
   },
   {
    "id": "tr-sakarya-universitesi-sbe",
@@ -7063,7 +7610,8 @@
    "naslov": "Doktora Tez Şablonu (Türkçe)",
    "sha256": "f4e216051c401e43d065e94b36430be9920307ac2973976bdefd25dca4dbb86d",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-sakarya-universitesi-sbe",
@@ -7107,7 +7655,8 @@
       "nejasno": true
      }
     ]
-   }
+   },
+   "izPredloska": null
   },
   {
    "id": "tr-sakarya-universitesi-tip",
@@ -7135,7 +7684,8 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-lokman-hekim-universitesi-sve",
@@ -7193,7 +7743,8 @@
      "mjesto": "odlomak 240"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-karabuk-universitesi-lisansustu",
@@ -7214,7 +7765,8 @@
      "mjesto": "odlomak 166"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-karabuk-universitesi-lisansustu",
@@ -7230,7 +7782,14 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5
+   }
   },
   {
    "id": "tr-karabuk-universitesi-lisansustu",
@@ -7252,7 +7811,8 @@
       "mjesto": "odlomak 121"
      }
     ]
-   }
+   },
+   "izPredloska": null
   },
   {
    "id": "tr-karabuk-universitesi-lisansustu",
@@ -7292,6 +7852,13 @@
       "nejasno": true
      }
     ]
+   },
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5
    }
   },
   {
@@ -7319,7 +7886,8 @@
      "mjesto": "odlomak 8"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-karabuk-universitesi-lisansustu",
@@ -7346,7 +7914,8 @@
      "mjesto": "odlomak 14"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-karabuk-universitesi-lisansustu",
@@ -7385,7 +7954,8 @@
      "mjesto": "odlomak 446"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-bezmialem-vakif-universitesi-sve",
@@ -7412,7 +7982,20 @@
      "mjesto": "odlomak 54"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 4,
+     "desno": 2.5
+    }
+   }
   },
   {
    "id": "tr-bezmialem-vakif-universitesi-sve",
@@ -7421,7 +8004,14 @@
    "naslov": "buradan",
    "sha256": "ca329976069fb16b7df689a6e07f8237b220d7c511e4a3b624d3af02bec6d0bd",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5
+   }
   },
   {
    "id": "tr-bezmialem-vakif-universitesi-sve",
@@ -7474,7 +8064,20 @@
    "naslov": "Bitirme Projesi Şablonu-TR",
    "sha256": "dce7f902b3cff47b38e435c461322fa222094621d52d4b84a8d539fdab2d1c70",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 2.5,
+     "desno": 2.5
+    }
+   }
   },
   {
    "id": "tr-bezmialem-vakif-universitesi-sve",
@@ -7483,7 +8086,20 @@
    "naslov": "Bitirme Projesi Şablonu-EN",
    "sha256": "53dc6d5e0974ae5f378ae32535aec0e1e5a8447ac66aca7ff348828c0fe539d3",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 4,
+     "desno": 2.5
+    }
+   }
   },
   {
    "id": "tr-batman-universitesi-sve",
@@ -7552,7 +8168,8 @@
       "nejasno": true
      }
     ]
-   }
+   },
+   "izPredloska": null
   },
   {
    "id": "tr-iskenderun-teknik-universitesi-sve",
@@ -7621,7 +8238,8 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-kto-karatay-universitesi-sve",
@@ -7705,6 +8323,13 @@
       "mjesto": "odlomak 148"
      }
     ]
+   },
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5
    }
   },
   {
@@ -7751,6 +8376,13 @@
       "mjesto": "odlomak 236"
      }
     ]
+   },
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5
    }
   },
   {
@@ -7796,6 +8428,13 @@
       "mjesto": "odlomak 158"
      }
     ]
+   },
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5
    }
   },
   {
@@ -7842,6 +8481,13 @@
       "mjesto": "odlomak 219"
      }
     ]
+   },
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5
    }
   },
   {
@@ -8079,7 +8725,7 @@
    "naziv": "Çankaya Üniversitesi",
    "url": "https://sbu.cankaya.edu.tr/lisansustu-egitim-programi/",
    "naslov": "Çankaya Üniversitesi",
-   "sha256": "7cb60810f2684ab9f92bc9362e54e07747fc74164a8d3f549706c12091317863",
+   "sha256": "7d907ec7b231e62c5653656df2155a57dc0ea26e4bbc586a8f78318994257048",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -8149,11 +8795,18 @@
      },
      {
       "vrijednost": 1.5,
-      "citat": "Each reference is written with 1.5 line spac",
-      "mjesto": "odlomak 469",
+      "citat": "1.5 line spac",
+      "mjesto": "odlomak 357",
       "nejasno": true
      }
     ]
+   },
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5
    }
   },
   {
@@ -8170,7 +8823,8 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-cankaya-universitesi-lee",
@@ -8186,7 +8840,8 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-cankaya-universitesi-lee",
@@ -8202,7 +8857,8 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-cankaya-universitesi-lee",
@@ -8246,6 +8902,13 @@
       "mjesto": "odlomak 195"
      }
     ]
+   },
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5
    }
   },
   {
@@ -8262,7 +8925,8 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-istanbul-teknik-universitesi-eedmi",
@@ -8358,6 +9022,19 @@
       "nejasno": true
      }
     ]
+   },
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 4,
+     "desno": 2.5
+    }
    }
   },
   {
@@ -8382,7 +9059,8 @@
    "naslov": "itu-lisansustu-tez-sablonu-docx(1)",
    "sha256": "358f27d0a214a489b7ea674a09f7a5cd5adf3419382454b14da02a899f5ece76",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-istanbul-teknik-universitesi-eedmi",
@@ -8470,6 +9148,13 @@
       "mjesto": "odlomak 92"
      }
     ]
+   },
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5
    }
   },
   {
@@ -8494,7 +9179,8 @@
    "naslov": "itu-graduate-thesis-dissertation-template-docx(1)",
    "sha256": "38149fdaa9048a3cb32e8f0f9cd711a49bd877a508a6ff60ea2c6a80c481ed2b",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-istanbul-teknik-universitesi-eedmi",
@@ -8503,7 +9189,8 @@
    "naslov": "AFY Programme (non-thesis) Project Work Template AFY Programme (non-thesis) Project Work Template",
    "sha256": "0ce42bf25f7e006fcd7c10505db5256905268d30d12af9af8142d1c455c980fe",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-istanbul-teknik-universitesi-eies",
@@ -8551,6 +9238,19 @@
       "nejasno": true
      }
     ]
+   },
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 4,
+     "desno": 2.5
+    }
    }
   },
   {
@@ -8595,7 +9295,8 @@
    "naslov": "Download",
    "sha256": "7840462dc2908e4925869a02235c37a8f2ffbd9944f3c90cdb5bd6bb8cb119ac",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-istanbul-teknik-universitesi-gidb",
@@ -8630,6 +9331,19 @@
       "nejasno": true
      }
     ]
+   },
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 4,
+     "desno": 2.5
+    }
    }
   },
   {
@@ -8651,7 +9365,8 @@
      "mjesto": "odlomak 10"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-istanbul-medeniyet-universitesi-bilimtarihienstitu",
@@ -8689,7 +9404,20 @@
      "mjesto": "odlomak 128"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Book Antiqua"
+    ],
+    "velicina": 12,
+    "prored": 1.5,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 2.5,
+     "desno": 2.5
+    }
+   }
   },
   {
    "id": "tr-istanbul-medeniyet-universitesi-bilimtarihienstitu",
@@ -8718,14 +9446,15 @@
      "mjesto": "odlomak 51"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-istanbul-medeniyet-universitesi-enstitu",
    "naziv": "Lisansüstü Eğitim Enstitüsü",
    "url": "https://enstitu.medeniyet.edu.tr/tr/yonetmelik-ve-yonergeler/tez-yazim-kurallari",
    "naslov": "Tez Yazım Kuralları",
-   "sha256": "663865e7ab84cfce75e79186bd220f4fe15b081d1ed7fd1c8f504711fd3e85a3",
+   "sha256": "7b9b272608ea7a36a83cb0cae65a7c2c39fa54a40913d2357a1a2146e580d102",
    "pravila": {},
    "sporno": {}
   },
@@ -8786,7 +9515,14 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5
+   }
   },
   {
    "id": "tr-mef-universitesi-sve",
@@ -8857,6 +9593,19 @@
       "nejasno": true
      }
     ]
+   },
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 4,
+     "desno": 2.5
+    }
    }
   },
   {
@@ -8906,6 +9655,19 @@
       "nejasno": true
      }
     ]
+   },
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 4,
+     "desno": 2.5
+    }
    }
   },
   {
@@ -8928,7 +9690,20 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 4,
+     "desno": 2.5
+    }
+   }
   },
   {
    "id": "tr-mudanya-universitesi-best",
@@ -8950,7 +9725,20 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 4,
+     "desno": 2.5
+    }
+   }
   },
   {
    "id": "tr-mugla-sitki-kocman-universitesi-fenbilimleri",
@@ -8968,7 +9756,14 @@
    "naslov": ".doc",
    "sha256": "058a05561086f1da9aaab3ee1565b60efb97bcdea92250adc661416bc3adce2d",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5
+   }
   },
   {
    "id": "tr-mugla-sitki-kocman-universitesi-fenbilimleri",
@@ -8977,14 +9772,6 @@
    "naslov": ".pdf",
    "sha256": "3eb46ffbecd9cdec98e344187dde345d2aa0797aed3dde5516a56198103df48d",
    "pravila": {
-    "font": {
-     "vrijednost": [
-      "Times New Roman"
-     ],
-     "citat": "as a special style, and the references should be written justified, using 12-point Times New Roman",
-     "mjesto": "stranica 18",
-     "nejasno": true
-    },
     "prored": {
      "vrijednost": 1.5,
      "citat": "Again, except for the cases given above, 1.5 spac",
@@ -9001,14 +9788,6 @@
    "naslov": ".doc",
    "sha256": "0199633f52af893c803b7ee5428a03c5192ab2478670178709d3c8b47625117d",
    "pravila": {
-    "font": {
-     "vrijednost": [
-      "Times New Roman"
-     ],
-     "citat": "as a special style, and the references should be written justified, using 12-point Times New Roman",
-     "mjesto": "odlomak 185",
-     "nejasno": true
-    },
     "prored": {
      "vrijednost": 1.5,
      "citat": "Again, except for the cases given above, 1.5 spac",
@@ -9016,7 +9795,8 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-mugla-sitki-kocman-universitesi-sosyalbilimler",
@@ -9040,7 +9820,20 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 4,
+     "desno": 2.5
+    }
+   }
   },
   {
    "id": "tr-mugla-sitki-kocman-universitesi-tip",
@@ -9182,7 +9975,14 @@
      "mjesto": "odlomak 120"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5
+   }
   },
   {
    "id": "tr-yildirim-beyazit-universitesi-sve",
@@ -9243,12 +10043,12 @@
    "naziv": "Yildirim Beyazit Universitesi",
    "url": "https://www.aybu.edu.tr/hse/tr/sayfa/7305",
    "naslov": "Ankara Yıldırım Beyazıt Üniversitesi Halk Sağlığı Enstitüsü",
-   "sha256": "18864330fb7fbad80db2a5c2f47515311f41ea305118d1b8c5095d5a3d77ab96",
+   "sha256": "e60f44a8fc4236efcb9686e19de24a49a1bba911ab53dae79102a333e18c2a2e",
    "pravila": {
     "prored": {
      "vrijednost": 1.5,
      "citat": "Satır Aralığı 1.5",
-     "mjesto": "odlomak 142",
+     "mjesto": "odlomak 138",
      "nejasno": true
     }
    },
@@ -9454,7 +10254,8 @@
       "nejasno": true
      }
     ]
-   }
+   },
+   "izPredloska": null
   },
   {
    "id": "tr-sivas-bilim-ve-teknoloji-universitesi-muhendislik",
@@ -9506,6 +10307,13 @@
       "mjesto": "odlomak 102"
      }
     ]
+   },
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5
    }
   },
   {
@@ -9698,7 +10506,8 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-giresun-universitesi-sbe",
@@ -9824,6 +10633,19 @@
       "nejasno": true
      }
     ]
+   },
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 11,
+    "prored": 1.5,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 3.5,
+     "desno": 2
+    }
    }
   },
   {
@@ -9840,7 +10662,20 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 11,
+    "prored": 1.5,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 3.5,
+     "desno": 2
+    }
+   }
   },
   {
    "id": "tr-cukurova-universitesi-fbe-2",
@@ -9856,7 +10691,20 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 11,
+    "prored": 1.5,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 3.5,
+     "desno": 2
+    }
+   }
   },
   {
    "id": "tr-cukurova-universitesi-fbe-2",
@@ -9878,7 +10726,20 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 11,
+    "prored": 1.5,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 3.5,
+     "desno": 2
+    }
+   }
   },
   {
    "id": "tr-cukurova-universitesi-fbe-2",
@@ -9900,7 +10761,20 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 11,
+    "prored": 1.5,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 3.5,
+     "desno": 2
+    }
+   }
   },
   {
    "id": "tr-cukurova-universitesi-fbe-2",
@@ -9967,6 +10841,19 @@
       "nejasno": true
      }
     ]
+   },
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 11,
+    "prored": 1.5,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 3.5,
+     "desno": 2
+    }
    }
   },
   {
@@ -10047,7 +10934,8 @@
      "mjesto": "odlomak 15"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-cukurova-universitesi-sosyalbilimler-2",
@@ -10080,7 +10968,8 @@
      "mjesto": "odlomak 16"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "tr-cukurova-universitesi-sosyalbilimler-2",
@@ -10096,7 +10985,8 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   }
  ]
 }

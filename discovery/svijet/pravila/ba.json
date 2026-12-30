@@ -1,6 +1,6 @@
 {
  "zemlja": "BA",
- "inacica": 4,
+ "inacica": 5,
  "dokumenti": [
   {
    "id": "ba-unsa-alu",
@@ -67,7 +67,8 @@
    "naslov": "Obrazac-ZR3-AF_2023–-Zahtjev-za-ocjenu-i-odbranu-zavrsnog-rada-II-ciklusa",
    "sha256": "cdb94d12f3c09d62815ed48c9fb1abae87e4f009a2ff7240e6fd41ebc099e557",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-unsa-af",
@@ -76,7 +77,8 @@
    "naslov": "Obrazac ZR3-AF_2023– Zahtjev za ocjenu i odbranu završnog rada II ciklusa",
    "sha256": "3f8b8137e565a190a1dd59a56fc04524e13e828dbc7c63eb9cb8e5cbf1c8839f",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-unsa-af",
@@ -85,7 +87,8 @@
    "naslov": "Obrazac ZR3.1-AF_2023- Izjava o autentičnosti završnog rada II ciklusa",
    "sha256": "64ee4704ebf75c679be1797d7d8b7f7bda3bf381121b7394c861cd3ad1d7f4d4",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-unsa-efsa",
@@ -112,7 +115,8 @@
    "naslov": "Procedura prijave, predaje i odbrane diplomskog rada na prvom ciklusu studija | Ekonomski fakultet u Sarajevu",
    "sha256": "fc27c1e2d2be79517f6891a8353440f2b5cb7293d6ff192fd6aa6af210db11f1",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-unsa-efsa",
@@ -121,7 +125,8 @@
    "naslov": "Procedura prijave, predaje i odbrane diplomskog rada na prvom ciklusu studija | Ekonomski fakultet u Sarajevu",
    "sha256": "c63043ec1bd479a5f02b0817b8f64b20080368a13676c9e5a5e08ed30b0f55ee",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-unsa-efsa",
@@ -148,7 +153,8 @@
    "naslov": "Procedure prijave, predaje i odbrane završnog rada na drugom ciklusu studija | Ekonomski fakultet u Sarajevu",
    "sha256": "0bddc1e0ae1e615a7ce2898729fa02909a7af1614e8d3ea3de782312fd4e5a8c",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-unsa-efsa",
@@ -157,7 +163,8 @@
    "naslov": "Procedure prijave, predaje i odbrane završnog rada na drugom ciklusu studija | Ekonomski fakultet u Sarajevu",
    "sha256": "283c343d044078f2a26cf5edd06abe3ae99666fc82d5e1e3555af373f429da6e",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-unsa-fin",
@@ -203,7 +210,8 @@
    "naslov": "Obrazac ZR3_Zahtjev za ocjenu i odbranu završnog rada",
    "sha256": "01d637ceec27f7ed8f17df189e5339e615ccbce0ee554875254d99dc728b273f",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-unsa-fin",
@@ -212,7 +220,8 @@
    "naslov": "Hodogram aktivnosti II ciklus prijava i predaja završnog rada web",
    "sha256": "9d0231dca16ce9215738ed43fca5ce5d4279efbb47d2a99842f1ef31c5dc9f6d",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-unsa-fpn",
@@ -229,7 +238,8 @@
    "naslov": "Obrazac ZR1 završnog rada",
    "sha256": "aefea2d224978abf20a857e6a83c25847034ba91bd919b443ce8a53783481e92",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-unsa-fasto",
@@ -281,7 +291,8 @@
    "naslov": "OBRAZAC DS 1 – PRIJAVA TEME DOKTORSKE DISERTACIJE",
    "sha256": "0e21c2b24a9b64ad78ae1c6926041c9af0f692355f1ccd6d5c2f69ec0fdf0eb7",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-unsa-fsk",
@@ -290,7 +301,8 @@
    "naslov": "OBRAZAC DS 2 – PRIJAVA PROJEKTA DOKTORSKE DISERTACIJE_",
    "sha256": "5d7d926fd38e3f2a93c73790a10e5c24baedcd7f647b8d437f67e4de3075aa64",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-unsa-fsk",
@@ -299,7 +311,8 @@
    "naslov": "OBRAZAC DS 7 – PRIJAVA RADNE VERZIJE DOKTORSKE DISERTACIJE_",
    "sha256": "68ccda84769fa27686f4f17378dd3d35dd91eca1690e2aa5df239c14df25a9c3",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-unsa-fu",
@@ -355,7 +368,8 @@
    "naslov": "Obrazac ZR3 -FU Zahtjev za ocjenu i odbranu završnog rada",
    "sha256": "29a9ae56f6852f43661d36710a7f116e14c19dfa3305ed3b2e7aa7c0b77e297e",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-unsa-fu",
@@ -364,7 +378,8 @@
    "naslov": "Obrazac DS1 – Prijava teme doktorske disertacije",
    "sha256": "8471e19a175b52257936e02643a65a85a1e1cc99785d5025bc843a9479de8579",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-unsa-fu",
@@ -373,7 +388,8 @@
    "naslov": "Obrazac DS2 – Prijava projekta doktorske disertacije",
    "sha256": "92658c866ce85745820da3289a58efc9660ce5b160d9d5fbb0980f6b9a5b9459",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-unsa-fu",
@@ -382,7 +398,8 @@
    "naslov": "Obrazac DS7 – Prijava radne verzije doktorske disertacije",
    "sha256": "38255cede4b74161b40c156e0ee6afb99ad5201b793ffd865d1ebbc0abd362f1",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-unsa-fzs",
@@ -422,7 +439,8 @@
      "mjesto": "odlomak 47"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-unsa-fzs",
@@ -457,7 +475,8 @@
    "naslov": "Obrazac DS1 – Prijava teme doktorske disertacije Preuzmi obrazac",
    "sha256": "e4be166a7cd6732d75a83dbf24042e5eb2cc53a028675c881c0d74a79cba6dbf",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-unsa-fzs",
@@ -466,7 +485,8 @@
    "naslov": "Obrazac DS7 – Prijava radne verzije doktorske disertacije Preuzmi obrazac",
    "sha256": "68ccda84769fa27686f4f17378dd3d35dd91eca1690e2aa5df239c14df25a9c3",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-unsa-fzs",
@@ -475,7 +495,8 @@
    "naslov": "Obrazac DS1 – Prijava teme doktorske disertacije Preuzmi obrazac",
    "sha256": "0e21c2b24a9b64ad78ae1c6926041c9af0f692355f1ccd6d5c2f69ec0fdf0eb7",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-unsa-ffsa",
@@ -484,7 +505,8 @@
    "naslov": "Obrazac ZR 7",
    "sha256": "65b731a3d7b38e7ad6ffc5ca876cd01218742423072a7287b825085f655e1d9e",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-unsa-ffsa",
@@ -493,7 +515,8 @@
    "naslov": "Obrazac ZR 6",
    "sha256": "97efa9abe5eaa6aaa1cd8098d69e9bab3a0ed9a76f83ce39fe70d59d26bc9f35",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-unsa-ffsa",
@@ -502,7 +525,8 @@
    "naslov": "Obrazac ZR 5",
    "sha256": "0c3e0e6a117f2c8d48ca44fff3325104545f10e577df1ad6687f5d402e5e36ef",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-unsa-ffsa",
@@ -511,7 +535,8 @@
    "naslov": "Obrazac ZR 4",
    "sha256": "c81191c51767e7181fb36cccc099316212628867bd01b8bdaaaeabc6fe489473",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-unsa-ffsa",
@@ -520,7 +545,8 @@
    "naslov": "Obrazac ZR 3",
    "sha256": "a3a039cd0d0befcef0c76d33ed7a20af3d7950868bc7d8a799ec29d4308dd9c0",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-unsa-ffsa",
@@ -529,7 +555,8 @@
    "naslov": "Obrazac ZR 2",
    "sha256": "475f328a18c881f90746528a59142195deaa4da4ad5d2a67784151aa03146259",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-unsa-ffsa",
@@ -538,7 +565,8 @@
    "naslov": "Obrazac ZR 1",
    "sha256": "321ebe5408253aa2d5d8673ceb1d60663bd03490eb4ba3a7653b5d1dee26e66c",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-unsa-ff",
@@ -547,7 +575,8 @@
    "naslov": "0574828dca24-Obrazac-ZR3-Zahtjev-za-ocjenu-i-odbranu-zavrsnog-rada-Prvi-ciklus",
    "sha256": "da1ea4dcd94c63fb02763ebb0bac4109aa85b05ece5d94811148f5d1e836f9fd",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-unsa-ff",
@@ -631,7 +660,20 @@
      "mjesto": "odlomak 150"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Arial"
+    ],
+    "velicina": 11,
+    "prored": 1.2,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 2.5,
+     "desno": 2.5
+    }
+   }
   },
   {
    "id": "ba-unsa-kbf",
@@ -732,7 +774,8 @@
    "naslov": "– preuzmi WORD",
    "sha256": "5cd122ce1341e3a4154a4459c7f3d10da64eb8f540e4cc6d9a4fdfbf4a73120a",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-unsa-kbf",
@@ -741,7 +784,8 @@
    "naslov": "– preuzmi WORD",
    "sha256": "e59a70462b497d4b212c86052bc584d8a0ae2344d25c0344e7245dd3b1a519c7",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-unsa-kbf",
@@ -750,7 +794,8 @@
    "naslov": "– preuzmi WORD",
    "sha256": "9d919c66e8ab89fb6de5d8ef038c535d7df17a0d19606e802fa41c0cd9ffffb1",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-unsa-mf",
@@ -802,7 +847,8 @@
    "naslov": "Zahtjev za ocjenu i odbranu završnog rada Preuzmi",
    "sha256": "d150d1a5e9fbc5a593bff699eaca97fdaa039522e3ed9ef21ac6c2bf7a467bfe",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-unsa-mas",
@@ -811,7 +857,8 @@
    "naslov": "OBRAZAC DP1 - ZAHTJEV ZA PROVJERU DOKTORSKE DISERTACIJE primjenom softvera za detekciju potencijalnog plagijarizma",
    "sha256": "aa33b98aa123dab2d4c657ee42618d0751adcde1852c2044e73c086c00d8680e",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-unsa-pf",
@@ -901,7 +948,8 @@
    "naslov": "Obrazac DS1",
    "sha256": "0e21c2b24a9b64ad78ae1c6926041c9af0f692355f1ccd6d5c2f69ec0fdf0eb7",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-unsa-pf",
@@ -910,7 +958,8 @@
    "naslov": "Obrazac DS2",
    "sha256": "5d7d926fd38e3f2a93c73790a10e5c24baedcd7f647b8d437f67e4de3075aa64",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-unsa-pf",
@@ -919,7 +968,8 @@
    "naslov": "Obrazac DS7",
    "sha256": "68ccda84769fa27686f4f17378dd3d35dd91eca1690e2aa5df239c14df25a9c3",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-unsa-ppf",
@@ -1220,7 +1270,8 @@
    "naslov": "OBRAZAC DS 1 – PRIJAVA TEME DOKTORSKE DISERTACIJE",
    "sha256": "0e21c2b24a9b64ad78ae1c6926041c9af0f692355f1ccd6d5c2f69ec0fdf0eb7",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-unsa-vfs",
@@ -1229,7 +1280,8 @@
    "naslov": "OBRAZAC DS 2 – PRIJAVA PROJEKTA DOKTORSKE DISERTACIJE",
    "sha256": "5d7d926fd38e3f2a93c73790a10e5c24baedcd7f647b8d437f67e4de3075aa64",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-unsa-vfs",
@@ -1238,7 +1290,8 @@
    "naslov": "OBRAZAC DS 7 – PRIJAVA RADNE VERZIJE DOKTORSKE DISERTACIJE",
    "sha256": "68ccda84769fa27686f4f17378dd3d35dd91eca1690e2aa5df239c14df25a9c3",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-sum-alu",
@@ -1369,7 +1422,8 @@
    "naslov": "PREUZMI OBRAZAC",
    "sha256": "4bbf4b9bfe68bc80251dc962982c42f0338dafe4c18d589798ac5e8196f240f9",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-sum-aptf",
@@ -1514,7 +1568,8 @@
    "naslov": "Protokol obrane diplomskog rada",
    "sha256": "94c54aae189eb8c21c56e5776b4fe7ecdfdc86e9877df1b222aa6f7886be8e04",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-sum-ef",
@@ -1601,7 +1656,20 @@
    "naslov": "1. Predložak diplomskog rada – studij FARMACIJA",
    "sha256": "f1eaf89ce295cf318a8a82856fcfc1630944f7a1377d5388edf8962f64599575",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 2.5,
+     "desno": 2.5
+    }
+   }
   },
   {
    "id": "ba-sum-farf",
@@ -1610,7 +1678,20 @@
    "naslov": "2. Predložak završnog rada – studij KOZMETOLOGIJA",
    "sha256": "78a995d3b05a8e7dd8003e0c6607816a2ec4d23a7b03790bbdbc85a5c73c6b88",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 2.5,
+     "desno": 2.5
+    }
+   }
   },
   {
    "id": "ba-sum-farf",
@@ -1619,7 +1700,20 @@
    "naslov": "3. Predložak završnog rada – studij LABORATORIJSKA BIOMEDICINIA",
    "sha256": "140eec9b4f052cb52a47b28dadb70ac5ed378cbbb399104abab091628b7ecbf1",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 2.5,
+     "desno": 2.5
+    }
+   }
   },
   {
    "id": "ba-sum-farf",
@@ -1656,7 +1750,8 @@
      "mjesto": "odlomak 71"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-sum-farf",
@@ -1675,7 +1770,8 @@
    "naslov": "5. Prilog 2. Obrazac za prijavu teme diplomskog rada",
    "sha256": "3d71ca04ec18f8a59aa70853188b3f6802d7a60f25df6b407febe2f6fd6fd5cd",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-sum-farf",
@@ -1684,7 +1780,8 @@
    "naslov": "6. Prilog 3. Obrazac za promjenu teme i mentora završnog ili diplomskog rada",
    "sha256": "b59deb6d4c3e970d1cb1947c8f38f29ad31305b5c0ffba890d0a939b060be781",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-sum-ff",
@@ -1932,15 +2029,15 @@
     ],
     "prored": [
      {
-      "vrijednost": 1,
-      "citat": "pismo (font) veličine 10, prored jednostruk",
-      "mjesto": "stranica 12",
-      "nejasno": true
-     },
-     {
       "vrijednost": 1.5,
       "citat": "C, veličina fonta 12 - gornja i lijeva margina 3,5cm, donja i desna margina 2,5 cm - prored 1,5",
       "mjesto": "stranica 11",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 1,
+      "citat": "pismo (font) veličine 10, prored jednostruk",
+      "mjesto": "stranica 12",
       "nejasno": true
      }
     ]
@@ -1962,7 +2059,8 @@
    "naslov": "FGAG SUM - Fakultet građevinarstva, arhitekture i geodezije Sveučilišta u Mostaru / Faculty of Civil Engineering, Architecture and Geodesy University of Mostar ",
    "sha256": "287820851af043e6a931f8405139f8cc5e608c1f9ca2042b3a283974130ba579",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-sum-fgag",
@@ -1971,7 +2069,8 @@
    "naslov": "FGAG SUM - Fakultet građevinarstva, arhitekture i geodezije Sveučilišta u Mostaru / Faculty of Civil Engineering, Architecture and Geodesy University of Mostar ",
    "sha256": "33f5af2e51e1c963647437a8d0d900352ec26395324186846009eb270a8f999a",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-sum-fgag",
@@ -1980,7 +2079,8 @@
    "naslov": "FGAG SUM - Fakultet građevinarstva, arhitekture i geodezije Sveučilišta u Mostaru / Faculty of Civil Engineering, Architecture and Geodesy University of Mostar ",
    "sha256": "6c60128a9f69a4107375cf19904c458bf43d3ac040a994fc403feb005c2bbf47",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-sum-fgag",
@@ -1989,7 +2089,8 @@
    "naslov": "FGAG SUM - Fakultet građevinarstva, arhitekture i geodezije Sveučilišta u Mostaru / Faculty of Civil Engineering, Architecture and Geodesy University of Mostar ",
    "sha256": "1bc223a41f0371d8a5c9da0176c89eacca07a3a672f90c1235925ed585776cdf",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-sum-fgag",
@@ -1998,7 +2099,8 @@
    "naslov": "FGAG SUM - Fakultet građevinarstva, arhitekture i geodezije Sveučilišta u Mostaru / Faculty of Civil Engineering, Architecture and Geodesy University of Mostar ",
    "sha256": "cb59ef949c1e99ba567a462fae28358a35372c3d3a5e7e9a66f7f66f9fd87e56",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-sum-fgag",
@@ -2016,7 +2118,8 @@
    "naslov": "FGAG SUM - Fakultet građevinarstva, arhitekture i geodezije Sveučilišta u Mostaru / Faculty of Civil Engineering, Architecture and Geodesy University of Mostar ",
    "sha256": "0072e36814be87085f848d4b3b4595f06601b5c6ce33ea26de52a5498fc70f14",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-sum-fpmoz",
@@ -2532,7 +2635,8 @@
      "mjesto": "odlomak 7"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-unibl-fbn",
@@ -2653,7 +2757,8 @@
      "mjesto": "odlomak 52"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-unibl-med",
@@ -2713,7 +2818,8 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-unibl-pmf",
@@ -2862,20 +2968,20 @@
    "naziv": "Tehnološki fakultet",
    "url": "https://glasnik.tf.unibl.org/page/author-guidelines",
    "naslov": "Author Guidelines - Journal of Chemists, Technologists and Environmentalists",
-   "sha256": "5d7deb99772829ee06b2a07f6e631351fa76b7c370726676b700d71ff2f67ebe",
+   "sha256": "2284c48e6be208386f8156f5798879a5a7e3028eae84c542b3e40538cdfcd48f",
    "pravila": {
     "font": {
      "vrijednost": [
       "Times New Roman"
      ],
      "citat": "Symbols of physical quantities should be written in italics (Times New Roman",
-     "mjesto": "odlomak 30",
+     "mjesto": "odlomak 27",
      "nejasno": true
     },
     "velicina": {
      "vrijednost": 12,
      "citat": "Symbols of physical quantities should be written in italics (Times New Roman, 12",
-     "mjesto": "odlomak 30",
+     "mjesto": "odlomak 27",
      "nejasno": true
     }
    },
@@ -2992,7 +3098,8 @@
    "naslov": "Obrazac prijave zavrsnog rada prvi ciklus",
    "sha256": "cdd128faf179378083b21f63d48419f743e5a5726d8f5045b49c5c02bf5c89fc",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-ues-efb",
@@ -3001,7 +3108,8 @@
    "naslov": "ТЕОРИЈА И АНАЛИЗА БИЛАНСА - образац за семинарски рад",
    "sha256": "561e54a2ac3d271069ca91f682b2bf386a266c70046f6b378cc4eed28870d494",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-ues-efb",
@@ -3010,7 +3118,8 @@
    "naslov": "ТЕОРИЈА И АНАЛИЗА БИЛАНСА - образац за семинарски рад",
    "sha256": "a392ef53717ef36b1ec371cf0b2bac44a37ef250058c26751297f48cc5d58b5c",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-ues-ekofis",
@@ -3077,7 +3186,8 @@
      "mjesto": "odlomak 4"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-ues-ekofis",
@@ -3086,7 +3196,8 @@
    "naslov": "Изглед насловне стране по Правилнику члан 13. став 2.",
    "sha256": "fde94080277b2bc6b434b9303211324d43ce804c959e37f70b9b9a9644e6f82d",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-ues-ff",
@@ -3310,7 +3421,8 @@
    "naslov": "II - 1.1 ОБРАЗАЦ ЗА ОДОБРЕЊЕ ТЕМЕ - Мастер завршни рад",
    "sha256": "92538d02e243c4178ea5038f57e4916fd140679f5880384f2feab693755a935a",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-ues-maf",
@@ -3319,7 +3431,8 @@
    "naslov": "II - 1.2 ОБРАЗАЦ ЗА ПРИЈАВУ ЗАВРШНОГ РАДА - Мастер завршни рад",
    "sha256": "1491381efbc3757b68903929482af063de5e47366c4bbe36829ca95f7bb91855",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-ues-maf",
@@ -3328,7 +3441,8 @@
    "naslov": "II - 3. ОБРАЗАЦ ЗА ТЕРМИН ОДБРАНЕ - Мастер рад",
    "sha256": "4281e79f694468bcd094b8216a77f8f6593353dba1c986f8c37b53799dbd536f",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-ues-mak",
@@ -3337,7 +3451,8 @@
    "naslov": "obrazac-zavrsni-rad | Muzička Akademija Univerziteta u Istočnom Sarajevu",
    "sha256": "2dc846d0340ff392b474a7d3b05e4ce76e7790f9521241325d9322eb35b7858e",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-ues-mef",
@@ -3399,7 +3514,8 @@
      "mjesto": "odlomak 4"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-ues-mef",
@@ -3417,7 +3533,8 @@
    "naslov": "Uputstvo1_specijalistički ispit",
    "sha256": "f1425da7fa189bb9c9797547cf89a9a95d16e40cda8e53043dc640df23d46945",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-ues-mef",
@@ -3444,7 +3561,8 @@
    "naslov": "Uputstvo2_specijalistički staž",
    "sha256": "0266d17d8ef92d4e11649954d23c90d461ec20c8a22fb98864b1f712197a02df",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-ues-pfb",
@@ -3589,7 +3707,8 @@
      "mjesto": "odlomak 4"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-ues-tfzv",
@@ -4056,7 +4175,8 @@
      "mjesto": "odlomak 6"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-unmo-gf",
@@ -4164,7 +4284,8 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "ba-unmo-mf",
@@ -5004,7 +5125,8 @@
       "mjesto": "odlomak 101"
      }
     ]
-   }
+   },
+   "izPredloska": null
   },
   {
    "id": "ba-ius-sve",
@@ -5051,7 +5173,8 @@
       "mjesto": "odlomak 102"
      }
     ]
-   }
+   },
+   "izPredloska": null
   },
   {
    "id": "ba-ius-sve",
@@ -5098,7 +5221,8 @@
       "mjesto": "odlomak 90"
      }
     ]
-   }
+   },
+   "izPredloska": null
   },
   {
    "id": "ba-ius-sve",
@@ -5145,7 +5269,8 @@
       "mjesto": "odlomak 90"
      }
     ]
-   }
+   },
+   "izPredloska": null
   },
   {
    "id": "ba-ius-sve",
@@ -5192,7 +5317,8 @@
       "mjesto": "odlomak 105"
      }
     ]
-   }
+   },
+   "izPredloska": null
   },
   {
    "id": "ba-ius-sve",
@@ -5239,7 +5365,8 @@
       "mjesto": "odlomak 93"
      }
     ]
-   }
+   },
+   "izPredloska": null
   },
   {
    "id": "ba-ius-sve",
@@ -5286,7 +5413,8 @@
       "mjesto": "odlomak 89"
      }
     ]
-   }
+   },
+   "izPredloska": null
   },
   {
    "id": "ba-ius-sve",
@@ -5333,7 +5461,8 @@
       "mjesto": "odlomak 109"
      }
     ]
-   }
+   },
+   "izPredloska": null
   },
   {
    "id": "ba-ius-sve",
@@ -5380,7 +5509,8 @@
       "mjesto": "odlomak 97"
      }
     ]
-   }
+   },
+   "izPredloska": null
   },
   {
    "id": "ba-ius-sve",
@@ -5427,6 +5557,13 @@
       "mjesto": "odlomak 80"
      }
     ]
+   },
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5
    }
   },
   {
@@ -5438,11 +5575,19 @@
    "pravila": {
     "velicina": {
      "vrijednost": 12,
-     "citat": "Below the summary text, the phrase \"Keywords\" should be written in 12pt",
-     "mjesto": "odlomak 90"
+     "citat": "The page number should be \"vii,\" written in 12pt",
+     "mjesto": "odlomak 91",
+     "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5
+   }
   },
   {
    "id": "ba-ius-sve",
@@ -5453,11 +5598,19 @@
    "pravila": {
     "velicina": {
      "vrijednost": 12,
-     "citat": "Below the summary text, the phrase \"Keywords\" should be written in 12pt",
-     "mjesto": "odlomak 78"
+     "citat": "The page number should be \"vii,\" written in 12pt",
+     "mjesto": "odlomak 79",
+     "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5
+   }
   },
   {
    "id": "ba-internacionalni-univerzitet-u-sarajevu-dmed",
@@ -5640,7 +5793,8 @@
       "mjesto": "odlomak 86"
      }
     ]
-   }
+   },
+   "izPredloska": null
   },
   {
    "id": "ba-internacionalni-univerzitet-u-sarajevu-mac",
@@ -6250,12 +6404,12 @@
      "vrijednost": [
       "Times New Roman"
      ],
-     "citat": "(obostrano poravnanje teksta), kurziv-ukoso-italic Ključne riječi / Key Words (naziv) Times New Roman",
+     "citat": "Opći tekst Times New Roman",
      "mjesto": "stranica 10"
     },
     "velicina": {
      "vrijednost": 12,
-     "citat": "(obostrano poravnanje teksta), kurziv-ukoso-italic Ključne riječi / Key Words (naziv) Times New Roman 12",
+     "citat": "Opći tekst Times New Roman 12",
      "mjesto": "stranica 10"
     },
     "prored": {
@@ -6532,13 +6686,15 @@
      "vrijednost": [
       "Times New Roman"
      ],
-     "citat": "(obostrano poravnanje teksta), kurziv-ukoso-italic Ključne riječi / Key Words (naziv) Times New Roman",
-     "mjesto": "stranica 10"
+     "citat": "1,5 prored, Justify Izdvajanje Times New Roman",
+     "mjesto": "stranica 11",
+     "nejasno": true
     },
     "velicina": {
      "vrijednost": 12,
-     "citat": "(obostrano poravnanje teksta), kurziv-ukoso-italic Ključne riječi / Key Words (naziv) Times New Roman 12",
-     "mjesto": "stranica 10"
+     "citat": "1,5 prored, Justify Izdvajanje Times New Roman 12",
+     "mjesto": "stranica 11",
+     "nejasno": true
     },
     "prored": {
      "vrijednost": 1.5,
@@ -6703,7 +6859,7 @@
      "vrijednost": [
       "Times New Roman"
      ],
-     "citat": "the doctoral thesis dissertations, then to as source states: \"processing author, year\" (Times New Roman",
+     "citat": "- Name) (Times New Roman",
      "mjesto": "stranica 11",
      "nejasno": true
     },

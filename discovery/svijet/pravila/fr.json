@@ -1,6 +1,6 @@
 {
  "zemlja": "FR",
- "inacica": 4,
+ "inacica": 5,
  "dokumenti": [
   {
    "id": "fr-universite-paris-1-pantheon-sorbonne-sve",
@@ -175,7 +175,8 @@
    "url": "https://www.cnam.fr/medias/fichier/passeportdocteur-andes-2020_1789050120379?ID_FICHE=2405459&INLINE=FALSE",
    "naslov": "Passeport docteur : le guide pratique pour l'après doctorat de l'Andès; l'Association nationale des docteur.e.s Passeport docteur : le guide pratique pour l'apr",
    "sha256": "70ed5503490fe73b4716afa49008871960c57d51bbaf38c2d53ddf4a2eb6467e",
-   "zapreka": "dokument se ne može obraditi u zadanom vremenu ili memoriji"
+   "pravila": {},
+   "sporno": {}
   },
   {
    "id": "fr-universite-clermont-auvergne-sve",
@@ -325,7 +326,7 @@
    "naziv": "Université de Pau et des Pays de l'Adour",
    "url": "https://ed-sea.univ-pau.fr/en/during-the-thesis/writing-your-thesis.html",
    "naslov": "Writing your thesis - Doctoral School Exact Sciences and their Applications - ED 211 - Université de Pau et des Pays de l'Adour (UPPA)",
-   "sha256": "44779492df9387b82708c408e396d0c1916a37214eeff74b0afa977104480d53",
+   "sha256": "b600118854ec53393a8c1915649a398b123cbbee0b934f0e31f348ab253db6f2",
    "pravila": {
     "velicina": {
      "vrijednost": 12,
@@ -397,7 +398,7 @@
    "naziv": "UFR des sciences de santé et du sport UFR3S",
    "url": "https://ufr3s.univ-lille.fr/pharmacie/formation-initiale/etudes-pharmaceutiques/theses-et-memoires-dinternat/presentation-de-la-these",
    "naslov": "Présentation de la Thèse - Département de Pharmacie",
-   "sha256": "1eb4ab4a22accbd6204307f1522067613814e7a16a1d33addf135fc4025ccb8d",
+   "sha256": "16864f3a87e86403bc8f0a9f58530bfa56fbbc8d8d4947bff8b8965cd6fe5234",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -550,7 +551,7 @@
    "naziv": "Université de Bretagne Occidentale",
    "url": "https://formations.univ-brest.fr/plugins/childcoursepdf/odf/_content/generate-childpdf/course-redaction-et-presentation-d-un-memoire-fr-fr.pdf?contentId=courseContent://d7a6d32c-e3fb-495d-839b-6b0d36995863",
    "naslov": "course-redaction-et-presentation-d-un-memoire-fr-fr.pdf",
-   "sha256": "0db7d6a918036966a023b86e66fb342576198764ff142597b28364485f59172c",
+   "sha256": "dd5e51d647672b4e35c4ab3abc29bd93ac86ff26ed062580611cee383523c43c",
    "sken": true,
    "pravila": {},
    "sporno": {}
@@ -560,7 +561,7 @@
    "naziv": "Université de Bretagne Occidentale",
    "url": "https://formations.univ-brest.fr/plugins/childcoursepdf/odf/_content/generate-childpdf/course-presentation-d-un-memoire-fr-fr.pdf?contentId=courseContent://e38c00a9-c821-4451-9cd9-d2c8123b0e27",
    "naslov": "course-presentation-d-un-memoire-fr-fr.pdf",
-   "sha256": "1b6028835edc0856e10f89a73ae28694432f51f61beb8702df7d4ab29f4cf29c",
+   "sha256": "6dec4e4ce72f05fedf1a871eb725a61e933cd121a4f6c87df31ccfe0e69c0dec",
    "sken": true,
    "pravila": {},
    "sporno": {}
@@ -570,7 +571,7 @@
    "naziv": "Université de Bretagne Occidentale",
    "url": "https://formations.univ-brest.fr/plugins/childcoursepdf/odf/_content/generate-childpdf/course-presentation-d-un-memoire-2-fr-fr.pdf?contentId=courseContent://de0483e8-7191-4009-9953-cb762cb141e8",
    "naslov": "course-presentation-d-un-memoire-2-fr-fr.pdf",
-   "sha256": "5a8b42fee148dfe370841d9013eac7029bb07c0c6a46140ebecb9761daf19258",
+   "sha256": "7d5283dda8ef122ed42e5bfa7b50240a3d027d50026ac58dae97a1621e1a7953",
    "sken": true,
    "pravila": {},
    "sporno": {}
@@ -811,7 +812,7 @@
    "naziv": "École Supérieure des Sciences Commerciales d’Angers",
    "url": "https://fr.library.essca.fr/rediger-un-travail?qt-guide=3",
    "naslov": "Rédiger un travail | Médiathèque en ligne",
-   "sha256": "980b45ed7cd0beee78e5d215f9cd76df509fc207bd2c83c00d9d9dff5a87d501",
+   "sha256": "ae2f586ce64163f1a0afe683e67702705e352754bdf16a0c38fa58d54d9d3f64",
    "pravila": {},
    "sporno": {}
   },

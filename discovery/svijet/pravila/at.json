@@ -1,6 +1,6 @@
 {
  "zemlja": "AT",
- "inacica": 4,
+ "inacica": 5,
  "dokumenti": [
   {
    "id": "at-padagogische-hochschule-tirol-sve",
@@ -770,7 +770,7 @@
    "naziv": "Universität Wien",
    "url": "https://demography.univie.ac.at/master-programme-global-demography/how-to-complete-your-masters-programme",
    "naslov": "How to complete your master's programme",
-   "sha256": "c30f2e1fda1c68a301bc25de5458e02907e879242467b5d9cc161be28b1d2a8b",
+   "sha256": "9e8513cff40709e5fed8300f2f30ae643e364d2a2fabf5ec1bfefb34b91fba1b",
    "pravila": {
     "font": {
      "vrijednost": [

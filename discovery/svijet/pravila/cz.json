@@ -1,6 +1,6 @@
 {
  "zemlja": "CZ",
- "inacica": 3,
+ "inacica": 5,
  "dokumenti": [
   {
    "id": "cz-moravska-vysoka-skola-olomouc-sve",
@@ -16,7 +16,7 @@
    "naziv": "UPCE",
    "url": "https://www.upce.cz/vazba-zaverecnych-praci",
    "naslov": "Vazba závěrečných prací | Univerzita Pardubice",
-   "sha256": "fd0efd80e055cc86e45f230adfe7b13dce8b761101f4c4d2ad580d4324faa540",
+   "sha256": "6284660ba394cced7e18f49407602f7eed4dca62cd6e64d508d311b059608db1",
    "pravila": {},
    "sporno": {}
   },
@@ -25,7 +25,7 @@
    "naziv": "Fakulta filozofická",
    "url": "https://ff.upce.cz/uhv/Kvalifika%C4%8Dn%C3%AD%20pr%C3%A1ce",
    "naslov": "Kvalifikační práce | Univerzita Pardubice",
-   "sha256": "d9135af398e27b32b7876514a812e0a94726176f4a2a407b4a39d19e4f899c52",
+   "sha256": "7c2c4dca0cb0212d84e64c0f91d15f7080766cff5841f01096d4eaba7983bb1e",
    "pravila": {},
    "sporno": {}
   },
@@ -74,7 +74,7 @@
    "naziv": "Filozofická fakulta",
    "url": "https://www.ff.cuni.cz/studium/bakalarske-a-magisterske-studium/uspesne-dokonceni-studia/zaverecne-prace/metodicke-pokyny-doporucena-formalni-uprava-zaverecne-kvalifikacni-prace/",
    "naslov": "Metodické pokyny – doporučená formální úprava závěrečné kvalifikační práce | Filozofická fakulta Univerzity Karlovy",
-   "sha256": "9f60a62eddeb76aad5083a446211350de3dd01954860b44153f8e11bbd91f923",
+   "sha256": "ebb1dbc90fb66b8cf8401c98340679d578533973255a79dd4b24df76e4feb4f8",
    "pravila": {
     "margine": {
      "vrijednost": {
@@ -94,7 +94,7 @@
    "naziv": "Filozofická fakulta",
    "url": "https://www.ff.cuni.cz/studium/bakalarske-a-magisterske-studium/uspesne-dokonceni-studia/zaverecne-prace/metodicke-pokyny-doporucena-formalni-uprava-zaverecne-kvalifikacni-prace/?view=full",
    "naslov": "Metodické pokyny – doporučená formální úprava závěrečné kvalifikační práce | Filozofická fakulta Univerzity Karlovy",
-   "sha256": "72a056621d41d17c093b01f00b7d6ce9bda4b8ed57b3b4a37e04d1f1bc4d2fd1",
+   "sha256": "d8cd51de5d4b40c267c0c12a0b4d1e1fe765418641004f261ad21e26228e3e9d",
    "pravila": {
     "margine": {
      "vrijednost": {
@@ -114,7 +114,7 @@
    "naziv": "Filozofická fakulta",
    "url": "https://www.ff.cuni.cz/studium/bakalarske-a-magisterske-studium/uspesne-dokonceni-studia/zaverecne-prace/metodicke-pokyny-doporucena-formalni-uprava-zaverecne-kvalifikacni-prace/?print=pdf",
    "naslov": "Metodické pokyny – doporučená formální úprava závěrečné kvalifikační práce | Filozofická fakulta Univerzity Karlovy",
-   "sha256": "3b4fdc46831e67982de0b9b08780aae38f68f69abd8932d9e32b2539b5b01895",
+   "sha256": "6a651c4481c5623d97976c78a2dbec6a13d297d9853df92d4d31f847703e6b52",
    "pravila": {
     "margine": {
      "vrijednost": {
@@ -134,7 +134,7 @@
    "naziv": "Filozofická fakulta",
    "url": "https://www.ff.cuni.cz/studium/bakalarske-a-magisterske-studium/uspesne-dokonceni-studia/zaverecne-prace/metodicke-pokyny-doporucena-formalni-uprava-zaverecne-kvalifikacni-prace/?view=mobile",
    "naslov": "Metodické pokyny – doporučená formální úprava závěrečné kvalifikační práce | Filozofická fakulta Univerzity Karlovy",
-   "sha256": "0322af6509f8c38668d1b4275cbebc4fd670b857659d1cb869b6b8bab05d6251",
+   "sha256": "f596cd3400bc65d24b651da3c7f9cabdaaad3af7ba88663865ebbf44a9ffc557",
    "pravila": {
     "margine": {
      "vrijednost": {
@@ -154,7 +154,7 @@
    "naziv": "Filozofická fakulta",
    "url": "https://www.ff.cuni.cz/studium/bakalarske-a-magisterske-studium/uspesne-dokonceni-studia/zaverecne-prace/metodicke-pokyny-doporucena-formalni-uprava-zaverecne-kvalifikacni-prace/?print=pdf&view=full",
    "naslov": "Metodické pokyny – doporučená formální úprava závěrečné kvalifikační práce | Filozofická fakulta Univerzity Karlovy",
-   "sha256": "f44644980ed49b89da5a624d6786a91243f976c8a4ac72b11013b47774faf63b",
+   "sha256": "fdbdb3d26084090e6104630185da1de1acdca3b7e6d5fe4b9017ff0647ba13d5",
    "pravila": {
     "margine": {
      "vrijednost": {
@@ -174,7 +174,7 @@
    "naziv": "Fakulta tělesné výchovy a sportu",
    "url": "https://www.ftvs.cuni.cz/en/students/international-students/administration-regulations-and-rules/bachelors-and-masters-thesis-process-requirements-and-submission",
    "naslov": "Bachelor’s and Master’s Thesis: Process, Requirements, and Submission | FTVS UK",
-   "sha256": "386c5c5f1453d091b7c0dec63c4b67825970ea7366ee0a7982e49f556b745824",
+   "sha256": "8bfcb69e7bbc2907fb86e7f6b66f504aaa02a52dd8eb251ec3d03842556d62f4",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -188,12 +188,6 @@
      "vrijednost": 12,
      "citat": "Font: Times New Roman, 12",
      "mjesto": "odlomak 162",
-     "nejasno": true
-    },
-    "prored": {
-     "vrijednost": 1.5,
-     "citat": "Line spacing: 1.5",
-     "mjesto": "odlomak 163",
      "nejasno": true
     }
    },
@@ -263,7 +257,8 @@
       "nejasno": true
      }
     ]
-   }
+   },
+   "izPredloska": null
   },
   {
    "id": "cz-univerzita-karlova-v-praze-pedf",
@@ -302,7 +297,8 @@
       "nejasno": true
      }
     ]
-   }
+   },
+   "izPredloska": null
   },
   {
    "id": "cz-univerzita-karlova-v-praze-pedf",
@@ -332,7 +328,8 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "cz-univerzita-karlova-v-praze-pedf",
@@ -366,7 +363,20 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 3,
+     "desno": 2
+    }
+   }
   },
   {
    "id": "cz-univerzita-karlova-v-praze-prf",
@@ -414,7 +424,8 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "cz-univerzita-karlova-v-praze-prf",
@@ -432,7 +443,20 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 3,
+     "desno": 2
+    }
+   }
   },
   {
    "id": "cz-vysoka-skola-ekonomicka-v-praze-sve",
@@ -624,7 +648,7 @@
    "naziv": "Fakulta informatiky",
    "url": "https://www.fi.muni.cz/studies/bachelor-diploma-theses/instructions.html",
    "naslov": "Guidelines for writing bachelor’s and master’s theses | FI MU",
-   "sha256": "3d27d36c2881e46b959f2fc760a1b0c040ed982b6148b6f85c9d44c80b34fb76",
+   "sha256": "d136bb9c9399cd7f0bdb12a9605e2a242cf0cceb72622cc8a4021d4d43a81f67",
    "pravila": {
     "velicina": {
      "vrijednost": 12,
@@ -639,7 +663,7 @@
    "naziv": "Fakulta informatiky",
    "url": "https://www.fi.muni.cz/studies/bachelor-diploma-theses/instructions.html.cs",
    "naslov": "Pokyny k vypracování bakalářských a diplomových prací | FI MU",
-   "sha256": "9bf1d92d9131272d2b217f591c54a7bab2146d2bddbc536eab403f9aa8b4e71e",
+   "sha256": "12be539587140c395cea9cf97ee1d69a7e1f031618cfb65bd40519ddb618c8bb",
    "pravila": {
     "velicina": {
      "vrijednost": 12,
@@ -654,7 +678,7 @@
    "naziv": "Farmaceutická fakulta",
    "url": "https://www.pharm.muni.cz/phd/phd-studenti/statni-zaverecna-zkouska/sablona-disertacni-prace",
    "naslov": "Šablona disertační práce | Farmaceutická fakulta MU | MUNI PHARM",
-   "sha256": "9240918a848c448b144c43feb6f82f78becb5361ab3c284eb6b69907811df212",
+   "sha256": "c87890dacb77b22a1e78717cb4d832db220f4c92a7917f1063a07e64762cfc51",
    "pravila": {
     "prored": {
      "vrijednost": 1.5,
@@ -669,7 +693,7 @@
    "naziv": "Ekonomická fakulta",
    "url": "https://www.ef.tul.cz/zpracovani-zaverecnych-praci",
    "naslov": "Vše o zpracování závěrečných pracích - Ekonomická fakulta TUL",
-   "sha256": "059f573333c31331679a88a08e7d8e63bc2abd65443e1f9ab7761da2d0f4ca2e",
+   "sha256": "50214ff428a32a2c24aa60104641f056423f0a42857230d98cf8f03498b3884c",
    "pravila": {
     "velicina": {
      "vrijednost": 11,
@@ -691,7 +715,7 @@
    "naziv": "Ekonomická fakulta",
    "url": "https://www.ef.tul.cz/en/zpracovani-zaverecnych-praci",
    "naslov": "- Faculty of Economics TUL",
-   "sha256": "748dd8a4e2989e7da0e2c145fdb47fb21a04909ee07ac940437fac42042812a2",
+   "sha256": "cf2bec0a3213a22126a39be8abba89b1380476f2e53091a6810dce3e9df5de6f",
    "pravila": {
     "velicina": {
      "vrijednost": 11,
@@ -713,7 +737,7 @@
    "naziv": "Přírodovědecká fakulta",
    "url": "https://www.prf.jcu.cz/cz/fakulta/dokumenty/opatreni-prodekanu/p11",
    "naslov": "P11 - o předkládání bakalářských, diplomových prací a rigorózních na Přírodovědecké fakultě JU - Přírodovědecká fakulta JU",
-   "sha256": "4d8945853188933f90d4cb638ae6aae643260977630d96a27e78960bc4f2ea6f",
+   "sha256": "ec432bc1984cbcbd73846755ad8826a4c86a3c88a9b5355f8dd5ab07f376d04f",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -740,7 +764,7 @@
    "naziv": "Teologická fakulta",
    "url": "https://wiki.tf.jcu.cz/index.php/Form%C3%A1ln%C3%AD_po%C5%BEadavky_na_kvalifika%C4%8Dn%C3%AD_pr%C3%A1ci",
    "naslov": "Formální požadavky na kvalifikační práci – TF WIKI",
-   "sha256": "c464099e4240012854f07da73fbb43fbb76048aa7d5cfa12b05ebdb6460348a1",
+   "sha256": "f6382ff0f875b7aacca2ee96c75c86c45d5c5d2f64d5303a152a0171684102b1",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -855,7 +879,7 @@
    "naziv": "Fakulta informačních technologií",
    "url": "https://www.fit.vut.cz/study/theses/theses-advice/",
    "naslov": "Užitečné rady pro psaní práce",
-   "sha256": "a6e65d9394619f176944cf750ebc0c79e3d3e39ae3b3a0587e27e71d85cd42f9",
+   "sha256": "e5a31512a2629d6a997acf6240f684bb34529edc7e08e8e8f694d7e592339b6e",
    "pravila": {
     "velicina": {
      "vrijednost": 11,
@@ -877,7 +901,7 @@
    "naziv": "Fakulta informačních technologií",
    "url": "https://www.fit.vut.cz/study/theses/theses-advice/.en",
    "naslov": "Useful advice for writing a thesis",
-   "sha256": "d613b8cfcf7f20d9b67cc3a0de8e5cd1f8b1abb63f204b2453767e6e5bea290b",
+   "sha256": "843899a6539ca7792a4cf8faed35157dd51b3b81d7402a958df9dd66475c620c",
    "pravila": {
     "velicina": {
      "vrijednost": 11,
@@ -899,7 +923,7 @@
    "naziv": "Fakulta informačních technologií",
    "url": "https://www.fit.vut.cz/study/theses/theses-advice/.cs",
    "naslov": "Užitečné rady pro psaní práce",
-   "sha256": "47f179bbb5aafb47df29d1e2a6f587f0e4210ed2030d94412a0bfc4023815a18",
+   "sha256": "e92b1b5e0ec1a046db9708e5fe007efccbcd14845f6fc9502f602effe2acc4e8",
    "pravila": {
     "velicina": {
      "vrijednost": 11,
@@ -929,7 +953,7 @@
    "naziv": "Fakulta biomedicínského inženýrství (FBMI)",
    "url": "https://www.fbmi.cvut.cz/cs/student/bakalarske-diplomove-prace-informace",
    "naslov": "Bakalářské a diplomové práce | Fakulta biomedicínského inženýrství ČVUT v Praze",
-   "sha256": "687afb76bfe0b6ba040b5de4516b98c0c2acff18d8cfd264c8e191088ddf3212",
+   "sha256": "4be951ecde3adff40789da13bf648f0545a404d4a58ae8a74fb4a5e2d2ae8721",
    "pravila": {
     "margine": {
      "vrijednost": {
@@ -949,7 +973,7 @@
    "naziv": "Fakulta biomedicínského inženýrství (FBMI)",
    "url": "https://www.fbmi.cvut.cz/index.php/cs/student/bakalarske-diplomove-prace",
    "naslov": "BAKALÁŘSKÉ/DIPLOMOVÉ (ZÁVĚREČNÉ) PRÁCE v akademickém roce 2026/2027 | Fakulta biomedicínského inženýrství ČVUT v Praze",
-   "sha256": "be5a3fe3dd27821bcb00e7f9596486fa5b43488158f54fc083d1f61266a4313e",
+   "sha256": "a9c38d859a3c6a78a59cd997b30d6accb7db225c935e81d5fbb395a28e5328e6",
    "pravila": {},
    "sporno": {}
   },
@@ -1040,7 +1064,8 @@
      "mjesto": "odlomak 57"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "cz-zapadoceska-univerzita-v-plzni-fek",
@@ -1087,7 +1112,7 @@
    "naziv": "Fakulta právnická",
    "url": "https://www.fpr.zcu.cz/cs/Research/law.html",
    "naslov": "Časopis Právnické listy",
-   "sha256": "bc5b80aa9937f6961cf278b15db9443d768e5bc3d80b98b8c1a225fdd775feb7",
+   "sha256": "9fb4a1548be9908a5ef5d2ef5718957092191c9210436a0ce408cedf39e4d57f",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -1114,7 +1139,7 @@
    "naziv": "Fakulta právnická",
    "url": "https://www.fpr.zcu.cz/en/Research/law.html",
    "naslov": "Journal Právnické listy",
-   "sha256": "27ccaa0cfe55354c3ef0848592a945bdec26ba61b849218e2d98a6720770d686",
+   "sha256": "be3c234b5973b658b5917c2a1bc30337a91c1003503e330ac6d20f4465e1ba44",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -1492,7 +1517,14 @@
      "mjesto": "odlomak 62"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5
+   }
   },
   {
    "id": "cz-univerzita-jana-evangelisty-purkyne-v-usti-nad-labem-fzp",
@@ -1687,6 +1719,19 @@
       "nejasno": true
      }
     ]
+   },
+   "izPredloska": {
+    "font": [
+     "Calibri"
+    ],
+    "velicina": 12,
+    "prored": 1.5,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 2.5,
+     "desno": 2.5
+    }
    }
   },
   {
@@ -2066,7 +2111,8 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "cz-vysoka-skola-banska-technicka-univerzita-ostrava-fmt",
@@ -2082,7 +2128,8 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "cz-vysoka-skola-banska-technicka-univerzita-ostrava-fmt",
@@ -2106,7 +2153,8 @@
       "nejasno": true
      }
     ]
-   }
+   },
+   "izPredloska": null
   },
   {
    "id": "cz-vysoka-skola-banska-technicka-univerzita-ostrava-fmt",
@@ -2130,7 +2178,8 @@
       "nejasno": true
      }
     ]
-   }
+   },
+   "izPredloska": null
   },
   {
    "id": "cz-vysoka-skola-banska-technicka-univerzita-ostrava-fmt",
@@ -2154,7 +2203,8 @@
       "nejasno": true
      }
     ]
-   }
+   },
+   "izPredloska": null
   },
   {
    "id": "cz-vysoka-skola-banska-technicka-univerzita-ostrava-fmt",
@@ -2178,7 +2228,8 @@
       "nejasno": true
      }
     ]
-   }
+   },
+   "izPredloska": null
   },
   {
    "id": "cz-vysoka-skola-banska-technicka-univerzita-ostrava-fmt",

@@ -1,6 +1,6 @@
 {
  "zemlja": "PL",
- "inacica": 3,
+ "inacica": 5,
  "dokumenti": [
   {
    "id": "pl-akademia-wsb-nlu-sve",
@@ -121,7 +121,8 @@
    "naslov": "Pobierz wytyczne redakcji pracy dyplomowej",
    "sha256": "34340171be4baf771f9c4e881d803b0958333b0e722cd0aba86729187a69ea3b",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "pl-politechnika-wroclawska-wmat",
@@ -182,7 +183,7 @@
    "naziv": "Wydział Podstawowych Problemów Techniki",
    "url": "https://wppt.pwr.edu.pl/studenci/dyplomanci/zalecenia-edytorskie",
    "naslov": "Zalecenia edytorskie / Wydział Podstawowych Problemów Techniki",
-   "sha256": "8f89ed72205942a22c4ac0e0c7c9742bf92f7c877197c8dcaae0ec56146674cd",
+   "sha256": "3e5232ccb663cb90cf6a7eee74d7180cbd6d39297986f7b2a93ef1e30138d123",
    "pravila": {
     "velicina": {
      "vrijednost": 12,
@@ -205,7 +206,20 @@
    "naslov": "Szablon pracy dyplomowej",
    "sha256": "20abea7fbc0c63f3ccca83a09132c51de57e40121e70d6b08a60e6c9023536d1",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 2.5,
+     "desno": 2.5
+    }
+   }
   },
   {
    "id": "pl-politechnika-wroclawska-wz",
@@ -214,7 +228,20 @@
    "naslov": "Thesis template",
    "sha256": "2d1a5a29afaf9a7f5842c8e9ec646e4ca0125ec4582942d2a15b424740d96123",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 2.5,
+     "desno": 2.5
+    }
+   }
   },
   {
    "id": "pl-politechnika-wroclawska-wz",
@@ -232,7 +259,8 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "pl-politechnika-wroclawska-wz",
@@ -241,7 +269,20 @@
    "naslov": "Thesis template",
    "sha256": "ae65588f9bbd678e2ce87ba5faa0ddfccf3be08f8cc74c6954ca7993f5331073",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 2.5,
+     "desno": 2.5
+    }
+   }
   },
   {
    "id": "pl-politechnika-wroclawska-wz",
@@ -259,7 +300,8 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "pl-politechnika-wroclawska-wz",
@@ -268,7 +310,20 @@
    "naslov": "załącznik docx",
    "sha256": "1422352b2577ee5f90934337f671aa952f6c801aa402ef9818ecc0a3e7220445",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 2.5,
+     "desno": 2.5
+    }
+   }
   },
   {
    "id": "pl-akademia-gorniczo-hutnicza-im-stanislawa-staszica-spacetech",
@@ -497,7 +552,19 @@
      "mjesto": "odlomak 99"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 11,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 2.5,
+     "desno": 2.5
+    }
+   }
   },
   {
    "id": "pl-politechnika-poznanska-wilit",
@@ -510,8 +577,8 @@
      "vrijednost": [
       "Times New Roman"
      ],
-     "citat": "content of the thesis is followed by a bibliography - list of references (10-point font, Times New Roman",
-     "mjesto": "odlomak 84",
+     "citat": "The thesis should be written in 11-point font, Times New Roman",
+     "mjesto": "odlomak 29",
      "nejasno": true
     }
    },
@@ -530,6 +597,18 @@
       "nejasno": true
      }
     ]
+   },
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 11,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 2.5,
+     "desno": 2.5
+    }
    }
   },
   {
@@ -570,7 +649,20 @@
      "mjesto": "odlomak 36"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.25,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 3.5,
+     "desno": 2.5
+    }
+   }
   },
   {
    "id": "pl-politechnika-krakowska-im-tadeusza-kosciuszki-sve",
@@ -618,7 +710,8 @@
       "mjesto": "odlomak 86"
      }
     ]
-   }
+   },
+   "izPredloska": null
   },
   {
    "id": "pl-politechnika-krakowska-im-tadeusza-kosciuszki-sve",
@@ -802,7 +895,8 @@
      "mjesto": "odlomak 21"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "pl-politechnika-lodzka-i24",
@@ -831,7 +925,8 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "pl-politechnika-lodzka-ie",
@@ -858,7 +953,8 @@
      "mjesto": "odlomak 21"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "pl-politechnika-lodzka-ie",
@@ -887,7 +983,8 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "pl-politechnika-lodzka-ie",
@@ -925,7 +1022,8 @@
       "nejasno": true
      }
     ]
-   }
+   },
+   "izPredloska": null
   },
   {
    "id": "pl-politechnika-lodzka-ife",
@@ -1290,7 +1388,7 @@
    "naziv": "Oficjalna strona internetowa Wydziału Samochodów i Maszyn Roboczych Politechniki Warszawskiej | Politechnika Warszawska",
    "url": "https://www.simr.pw.edu.pl/strona/studenci/993-prace-dyplomowe",
    "naslov": "Praca dyplomowa | Politechnika Warszawska Wydział Samochodów i Maszyn Roboczych",
-   "sha256": "321e05a33d6957eec72644656128a289f87cb9ba02b2f5bb002c483ac9cdebaa",
+   "sha256": "f3ba42d2c6908acf43fec20f128c2f075bd4a674a9763e8cc34653d4e5a04c6d",
    "pravila": {},
    "sporno": {}
   },
@@ -1354,7 +1452,7 @@
    "naziv": "Strona główna | Wydział Oceanografii i Geografii Uniwersytetu Gdańskiego",
    "url": "https://oig.ug.edu.pl/studenci/zasady-skladania-prac-dyplomowych",
    "naslov": "Zasady składania prac dyplomowych | Wydział Oceanografii i Geografii Uniwersytetu Gdańskiego",
-   "sha256": "896a9ccae98a0569574d87f400ed3d969c847477c3b9b449754a64e6645c7cab",
+   "sha256": "853e957437299c5d35fc469146f70ca36e45d991ae2a1993dba3072be955983f",
    "pravila": {
     "velicina": {
      "vrijednost": 12,
@@ -1411,7 +1509,7 @@
    "naziv": "Wydział Prawa i Administracji",
    "url": "https://prawo.ug.edu.pl/dzialalnosc-naukowa/wsparcie-badan-naukowych",
    "naslov": "Wsparcie badań naukowych | Wydział Prawa i Administracji Uniwersytetu Gdańskiego",
-   "sha256": "5319556323b6c2b960428085ee7b69d2ee82b365c78e300846210f2300ac5aaa",
+   "sha256": "a11c7cfc5ca685a9fdeee4c734bccd9103795ea39a091f737b844379ed02ae72",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -1516,7 +1614,8 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "pl-uniwersytet-rolniczy-im-hugona-kollataja-w-krakowie-whibz",
@@ -1746,7 +1845,7 @@
    "naziv": "Wydział Nauk Geograficznych",
    "url": "https://geografia.ukw.edu.pl/jednostka/wydzial-nauk-geograficznych/szczegolowe-zasady-procesu-dyp/60150/rewitalizacja-drog-wodnych",
    "naslov": "Rewitalizacja Dróg Wodnych - szczegółowe zasady procesu dyplomowania - Wydział Nauk Geograficznych - geografia.ukw.edu.pl - Uniwersytet Kazimierza Wielkiego w B",
-   "sha256": "940d3875ab00b365908165d1496854fe414d247e357baf0fd3aef8434a380474",
+   "sha256": "46c45ac55cfedba5171b38baf3bf126458281e7660c129679eae720bf2278a9d",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -1804,7 +1903,8 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "pl-miedzynarodowa-wyzsza-szkola-logistyki-i-transportu-we-wrocl-sve",
@@ -1984,7 +2084,8 @@
       "nejasno": true
      }
     ]
-   }
+   },
+   "izPredloska": null
   },
   {
    "id": "pl-politechnika-swietokrzyska-wbia",
@@ -2143,7 +2244,20 @@
    "naslov": "WE – PRACA DYPLOMOWA – WZÓRDOCX 175 KB",
    "sha256": "c1bef71cffc3566c07559a797bb6f6ca1b2772f095f4e83bb0223fbe1350f529",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 3.5,
+     "desno": 2.5
+    }
+   }
   },
   {
    "id": "pl-politechnika-bialostocka-sve",
@@ -2243,7 +2357,20 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 11,
+    "prored": 1.5,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 2.5,
+     "desno": 2.5
+    }
+   }
   },
   {
    "id": "pl-akademia-morska-w-szczecinie-sve",
@@ -2273,7 +2400,20 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5,
+    "margine": {
+     "gore": 2.54,
+     "dolje": 2.54,
+     "lijevo": 3.18,
+     "desno": 2.54
+    }
+   }
   },
   {
    "id": "pl-akademia-morska-w-szczecinie-sve",
@@ -2303,7 +2443,20 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 11,
+    "prored": 1.5,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 2.5,
+     "desno": 2.5
+    }
+   }
   },
   {
    "id": "pl-akademia-morska-w-szczecinie-sve",
@@ -2333,7 +2486,20 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5,
+    "margine": {
+     "gore": 2.54,
+     "dolje": 2.54,
+     "lijevo": 3.18,
+     "desno": 2.54
+    }
+   }
   },
   {
    "id": "pl-uniwersytet-medyczny-w-lodzi-farmacja",
@@ -2365,7 +2531,8 @@
      "mjesto": "odlomak 87"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "pl-uniwersytet-morski-w-gdyni-wi",
@@ -2405,7 +2572,8 @@
      "mjesto": "odlomak 45"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "pl-uniwersytet-morski-w-gdyni-wm",
@@ -2451,7 +2619,7 @@
    "naziv": "strona internetowa Instytutu Nauk o Informacji",
    "url": "https://inoi.uken.krakow.pl/studenci/prace-dyplomowe/zalecenia-porady/",
    "naslov": "Zalecenia - Instytut Nauk o Informacji",
-   "sha256": "b2cc2f3775415811207d2ab17fa5ef7f8811f6813d48c7933070ae6557e1c8ff",
+   "sha256": "166ed4fc69416c1e610488d26b6c282338171f393fea649bfcf2a36bf3133766",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -2478,7 +2646,7 @@
    "naziv": "strona internetowa Instytutu Zarządzania i Spraw Społecznych",
    "url": "https://izss.uken.krakow.pl/prace-dyplomowe/",
    "naslov": "Instytut Zarządzania i Spraw Społecznych | Prace dyplomowe",
-   "sha256": "2e8664e7e2656c569bf84661d81575819827e2fada2a66dee09695d6ad9d83c4",
+   "sha256": "d34d0fa3069f79399a85d0042bf001941cdafe446c3bdf073d1b0cf19b6551f7",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -3062,7 +3230,8 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "pl-politechnika-czestochowska-wz",
@@ -3109,7 +3278,8 @@
       "nejasno": true
      }
     ]
-   }
+   },
+   "izPredloska": null
   },
   {
    "id": "pl-politechnika-czestochowska-wz",
@@ -3143,7 +3313,8 @@
      "mjesto": "odlomak 20"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "pl-akademia-wsb-sve",
@@ -3167,7 +3338,20 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 3.5,
+     "desno": 2.5
+    }
+   }
   },
   {
    "id": "pl-akademia-wsb-sve",
@@ -3212,7 +3396,8 @@
       "mjesto": "odlomak 407"
      }
     ]
-   }
+   },
+   "izPredloska": null
   },
   {
    "id": "pl-akademia-wsb-sve",
@@ -3236,7 +3421,20 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 3.5,
+     "desno": 2.5
+    }
+   }
   },
   {
    "id": "pl-akademia-wsb-sve",
@@ -3281,7 +3479,8 @@
       "mjesto": "odlomak 407"
      }
     ]
-   }
+   },
+   "izPredloska": null
   },
   {
    "id": "pl-akademia-wsb-sve",
@@ -3326,7 +3525,8 @@
       "mjesto": "odlomak 409"
      }
     ]
-   }
+   },
+   "izPredloska": null
   },
   {
    "id": "pl-akademia-wsb-sve",
@@ -3350,7 +3550,20 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 3.5,
+     "desno": 2.5
+    }
+   }
   },
   {
    "id": "pl-akademia-wsb-sve",
@@ -3374,7 +3587,20 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 3.5,
+     "desno": 2.5
+    }
+   }
   },
   {
    "id": "pl-akademia-wsb-sve",
@@ -3502,7 +3728,8 @@
      "mjesto": "odlomak 99"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "pl-uniwersytet-zielonogorski-inzj",
@@ -3543,7 +3770,7 @@
    "naziv": "Instytut Socjologii",
    "url": "https://is.uz.zgora.pl/studenci/dyplomowanie",
    "naslov": "Dyplomowanie / Instytut Socjologii",
-   "sha256": "711ea9589e5e182a61fe537e1049e6fdb6aab0d18c03ecd5468c9f5b04dc4b72",
+   "sha256": "1554f7696643fde0658e5c937cccb48820e71867cdaeae3b173d0a7e6710f617",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -3787,7 +4014,7 @@
    "naziv": "Wydział Nauk o Polityce i Komunikacji Społecznej",
    "url": "https://wnopiks.uni.opole.pl/graduation-process",
    "naslov": "Graduation process – Wydział Nauk o Polityce i Komunikacji Społecznej",
-   "sha256": "1600f5164bd781dca2a8a5ae0dd4c88e607ded8d17051610b9737c1535e1a0dc",
+   "sha256": "360bdd6aa43e4aeff04bcd59522d885360b11d781450986787cfd0ffe352781c",
    "pravila": {
     "velicina": {
      "vrijednost": 12,
@@ -4129,14 +4356,15 @@
      "mjesto": "odlomak 41"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "pl-pomorska-szkola-wyzsza-sve",
    "naziv": "Pomorska Szkoła Wyższa",
    "url": "https://twojestudia.pl/wydawnictwo-psw/",
    "naslov": "Wydawnictwo Pomorskiej Szkoły Wyższej - Pomorska Szkoła Wyższa",
-   "sha256": "bac3c8e8b6bb9a7f8ac6e4b4a2675260ec9adffcc02968619c3fbd55bea6014a",
+   "sha256": "16d8e688c93430e1413fcb7ce6dc8652e8d0a5c4f46218e321e04c4a39256bb4",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -4208,7 +4436,7 @@
    "naziv": "Wydział Chemiczny",
    "url": "https://wch.prz.edu.pl/studenci/prace-dyplomowe/procedura-zlozenia-pracy-dyplomowej-od-roku-akad-2026-2027",
    "naslov": "Procedura złożenia pracy dyplomowej od roku akad. 2026/2027 / Wydział Chemiczny",
-   "sha256": "e739e66070e5a53e83f72c33e7581ce6028a2faaf6722fa40338033e54a43b09",
+   "sha256": "ca2ec60c1a76aa99eba3bd049fb5e8461a62681f97b912447c6589b8ef2ad575",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -4278,7 +4506,8 @@
       "nejasno": true
      }
     ]
-   }
+   },
+   "izPredloska": null
   },
   {
    "id": "pl-politechnika-rzeszowska-im-ignacego-lukasiewicza-wz-2",
@@ -4306,7 +4535,8 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "pl-politechnika-rzeszowska-im-ignacego-lukasiewicza-wz-2",
@@ -4335,7 +4565,8 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "pl-uniwersytet-papieski-jana-pawla-ii-w-krakowie-whidk",
@@ -4400,7 +4631,7 @@
      "vrijednost": {
       "gore": 2.2,
       "dolje": 3,
-      "lijevo": 1.5,
+      "lijevo": 2,
       "desno": 1.5
      },
      "citat": "Zalecane marginesy: lewy 20 mm1, prawy 15 mm, górny 22 mm, dolny 30 mm",
@@ -4445,7 +4676,7 @@
    "naziv": "Wydział Technologii i Inżynierii Chemicznej",
    "url": "https://wtiich.zut.edu.pl/strona-pracownikow/start/edukacja/prace-dyplomowe.html",
    "naslov": "Prace dyplomowe - Wydział Technologii i Inżynierii Chemicznej ZUT",
-   "sha256": "58509dd9c1908c93e26cfe36d627c92fb4999f9915e72abd0110bd5b080b9b6d",
+   "sha256": "556deeb0058b951ddd7517c9493ab4d96a5b29448cecde919c5c2d66aefb19f9",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -4489,7 +4720,7 @@
    "naziv": "Wydział Technologii i Inżynierii Chemicznej",
    "url": "https://wtiich.zut.edu.pl/strona-studenta/dyplomowanie/prace-dyplomowe.html",
    "naslov": "Prace dyplomowe - Wydział Technologii i Inżynierii Chemicznej ZUT",
-   "sha256": "a0a005c2aef05ece668b0994197b5461c584ffef9c5480242442cdc64e80f4d0",
+   "sha256": "0902973e55d439919b267c149175b917a31947922fc1a298a7bfdadb48b3f5bd",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -4514,7 +4745,7 @@
    "naziv": "Dolnośląska Szkoła Wyższa",
    "url": "https://www.ideis.pl/poradniki/praca-doktorska-ile-stron-standardy-rozprawy-doktorskiej",
    "naslov": "Praca doktorska — ile stron? Standardy rozprawy doktorskiej | Uniwersytet DSW Ideis",
-   "sha256": "2c913919df4121cd2d3a0ed39cf15a00fd2f47dd426239cee25b7f72b0799a6e",
+   "sha256": "bcd9eef1d8b90144bf68ff09a279e5e6f043092a000a2bdf5577138fd886260c",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -4670,7 +4901,8 @@
       "nejasno": true
      }
     ]
-   }
+   },
+   "izPredloska": null
   },
   {
    "id": "pl-uniwersytet-lodzki-wpia",
@@ -4721,7 +4953,8 @@
      "mjesto": "odlomak 56"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "pl-wyzsza-szkola-ekonomiczno-humanistyczna-sve",
@@ -4833,9 +5066,10 @@
      "nejasno": true
     },
     "velicina": {
-     "vrijednost": 10,
-     "citat": "text aligned to the left margin, spacing before and after paragraphs: 0 pt, 6) footnotes: 10 pt",
-     "mjesto": "stranica 2"
+     "vrijednost": 12,
+     "citat": "page size: A4, portrait orientation, 3) margins: top, bottom, left and right – 2.5 cm, 4) font: Calibri, 12",
+     "mjesto": "stranica 2",
+     "nejasno": true
     },
     "prored": {
      "vrijednost": 1.5,
@@ -4908,7 +5142,14 @@
      "nejasno": true
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5
+   }
   },
   {
    "id": "pl-centrum-medycyny-translacyjnej-wneis",

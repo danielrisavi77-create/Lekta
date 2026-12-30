@@ -1,6 +1,6 @@
 {
  "zemlja": "ME",
- "inacica": 4,
+ "inacica": 5,
  "dokumenti": [
   {
    "id": "me-fakultet-za-mediteranske-poslovne-studije-sve",
@@ -159,12 +159,6 @@
    "sha256": "867dcfe8992b467a43631cd0dc39bceb9a4c21e1b3d0de29beac6a442c2d8a3c",
    "sken": true,
    "pravila": {
-    "velicina": {
-     "vrijednost": 12,
-     "citat": "Диу (Times New Roman Воја 16) NAZIV PREDMETA | i >>MASTER RAD<< (Times New Roman 12) + (Times New Roman 12",
-     "mjesto": "stranica 6",
-     "nejasno": true
-    },
     "prored": {
      "vrijednost": 1.5,
      "citat": "ili ćiriličnim pismom u MS Word-u Format papira: A4 (210x297mm) Orientacija: Portrait Prored: 1.5",
@@ -206,12 +200,34 @@
    }
   },
   {
+   "id": "me-fakultet-za-mediteranske-poslovne-studije-pfbar",
+   "naziv": "Поморски факултет Бар",
+   "url": "https://pfbar.me/wp-content/uploads/2024/11/Arca-Upute-za-pisanje-rada.pdf",
+   "naslov": "ovdje.",
+   "sha256": "901b681661329ce6cacd0d87a27109ce4caba72c333aab836bf64931836608c4",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
    "id": "me-mediterranean-university-sve",
    "naziv": "Mediterranean University",
    "url": "https://unimediteran.net/wp-content/uploads/2024/01/UPUTSTVO_O_BLIZIM_PRAVILIMA_ZA_PISANJE_MASTER_RADA.pdf",
    "naslov": "preuzmi",
-   "sha256": "8234ad376c85d99388d26dbe546fd3bf07e2a93bcfcccacebb4faa9bf57313e4",
-   "pravila": {},
+   "sha256": "b441254868b02380afb9fc3b222796c84c301bc2f16c075cd4a0f6b51ad7e52f",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "veličine 12",
+     "mjesto": "stranica 5",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "Listing koda treba da bude dat posebnim fontom Courier New, veličine 10 pt, prored Single",
+     "mjesto": "stranica 18",
+     "nejasno": true
+    }
+   },
    "sporno": {}
   },
   {
@@ -219,7 +235,8 @@
    "naziv": "Mediterranean University",
    "url": "https://unimediteran.net/wp-content/uploads/2014/01/Bliza-Pravila-o-upisu-i-prepisu-na-master-studije-Fakultet-z.pdf",
    "naslov": "Bliza-Pravila-o-upisu-i-prepisu-na-master-studije-Fakultet-z",
-   "sha256": "815b2627c726afc3867d429729e1a2de4f2d69e1fdc6e971e9c98871118ee877",
+   "sha256": "36a844712c62c957b9f4fdf190cf48ab95e6b32a1415051577dc223ff824a3c1",
+   "sken": true,
    "pravila": {},
    "sporno": {}
   },
@@ -228,7 +245,8 @@
    "naziv": "Mediterranean University",
    "url": "https://unimediteran.net/wp-content/uploads/2014/01/Izmjene-i-dopune-Pravila-master-studije.pdf",
    "naslov": "Izmjene-i-dopune-Pravila-master-studije",
-   "sha256": "c11d305d6abe464e1cdcc42b916c11a2fcf8b117897fdb33ed9ad53fc8a02623",
+   "sha256": "a533ceb87b72f7e86767aea38a622ee420aae8e2a9e884a0074400c7cacf5ec8",
+   "sken": true,
    "pravila": {},
    "sporno": {}
   },
@@ -237,7 +255,7 @@
    "naziv": "Mediterranean University",
    "url": "https://unimediteran.net/wp-content/uploads/2014/01/Pravilnik-o-blizim-uslovima-i-kriterijumima-upisa-i-prepisa-na-master-studije-FIT.pdf",
    "naslov": "Pravilnik-o-blizim-uslovima-i-kriterijumima-upisa-i-prepisa-na-master-studije-FIT",
-   "sha256": "361b1f2bc20261014211a4c377226a65a983676f8b31c2fd01dc7bc1434e9d6a",
+   "sha256": "a8c7ec10da52bec2bb6815ed273a55b099f5f3df8de13af2f6cbe10cf5aa34f0",
    "pravila": {},
    "sporno": {}
   },
@@ -246,7 +264,8 @@
    "naziv": "Mediterranean University",
    "url": "https://unimediteran.net/wp-content/uploads/2014/01/Pravila-o-upisu-i-prepisu-na-master-studije-FEB.pdf",
    "naslov": "Pravila-o-upisu-i-prepisu-na-master-studije-FEB",
-   "sha256": "ebdd90cee6faab37332672c0ea961ef462770f394da26b508bc704f9af38c4e3",
+   "sha256": "e8b3d590fa033266fdd98b559bcd9562ace2f6944275eb43ac645a024d99c7c7",
+   "sken": true,
    "pravila": {},
    "sporno": {}
   },
@@ -255,7 +274,8 @@
    "naziv": "Mediterranean University",
    "url": "https://unimediteran.net/wp-content/uploads/2014/01/Pravila-o-upisu-i-prepisu-na-master-primjenjenje-MBA-studije-FE.pdf",
    "naslov": "Pravila-o-upisu-i-prepisu-na-master-primjenjenje-MBA-studije-FE",
-   "sha256": "2302ad994632cb3f50f08f354911507c7172c76e3ae9fcaa71ef940b9f8dfd9e",
+   "sha256": "44ae30aafc076d035642554cb36abbf14f40b30aaca0cd80e08ea756e92070f2",
+   "sken": true,
    "pravila": {},
    "sporno": {}
   },
@@ -264,7 +284,7 @@
    "naziv": "Mediterranean University",
    "url": "https://unimediteran.net/wp-content/uploads/2022/12/Pravila_o_upisu_studiranju_na_master_studijama.pdf",
    "naslov": "preuzmi",
-   "sha256": "863587478307dc6905a5558065d2d7c117093843292da8a8fb9f04b19daa414e",
+   "sha256": "7bf5aab6f3c6893d5fd12ddbb1e57ce6f95b89b7927629a59cb559c8d9f525a8",
    "pravila": {},
    "sporno": {}
   },
@@ -273,7 +293,7 @@
    "naziv": "Mediterranean University",
    "url": "https://unimediteran.net/wp-content/uploads/2026/05/PRAVILA_DOKTORSKIH_STUDIJA_maj2026.pdf",
    "naslov": "preuzmi",
-   "sha256": "ec02d65c47abdf6d47050abe9b0f289370351a5c3296957d7bd3ee96bf22dd63",
+   "sha256": "c00ec9bdf02bf9d9ab42a484e20b957a6d5ca66cb87dd70eef3ad84bf43bf1da",
    "pravila": {},
    "sporno": {}
   },
@@ -282,8 +302,26 @@
    "naziv": "Mediterranean University",
    "url": "https://unimediteran.net/wp-content/uploads/2026/08/Obrazac_prijave_master_rada_UM26.pdf",
    "naslov": "preuzmi",
-   "sha256": "ca58ce737c6f8ac7a47eb2a90403aafe62c0015dec0d8b21e35ae161a89221f5",
-   "pravila": {},
+   "sha256": "c08eb5311a90fff58a1ba2920d5b6ba709e6a037b6d949cb467a3e2b9a842354",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Tekst se piše Times New Roman",
+     "mjesto": "stranica 3"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Tekst se piše Times New Roman fontom veličine 12",
+     "mjesto": "stranica 3"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Tekst se piše Times New Roman fontom veličine 12 pt i proredom 1.5",
+     "mjesto": "stranica 3"
+    }
+   },
    "sporno": {}
   },
   {
@@ -311,7 +349,8 @@
      "mjesto": "odlomak 24"
     }
    },
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "me-university-of-montenegro-sve",
@@ -385,6 +424,70 @@
    "sporno": {}
   },
   {
+   "id": "me-university-of-montenegro-ef",
+   "naziv": "Економски факултет",
+   "url": "https://www.ucg.ac.me/skladiste/blog_10769/objava_53550/fajlovi/Uputstvo%20za%20pisanje%20seminarskog%20rada.pdf",
+   "naslov": "Uputstvo za pisanje seminarskog rada.pdf Preuzmi",
+   "sha256": null,
+   "zapreka": "mreža: ECONNRESET"
+  },
+  {
+   "id": "me-university-of-montenegro-ef",
+   "naziv": "Економски факултет",
+   "url": "https://www.ucg.ac.me/skladiste/blog_12659/objava_27120/fajlovi/08_GR_OTG%20Ukupno%20osvojeni%20bodovi%20i%20predlog%20ocjene%20nakon%20zavrsnog%20ispita.pdf",
+   "naslov": "08_GR_OTG Ukupno osvojeni bodovi i predlog ocjene nakon zavrsnog ispita.pdf Preuzmi",
+   "sha256": null,
+   "zapreka": "mreža: ECONNRESET"
+  },
+  {
+   "id": "me-university-of-montenegro-ef",
+   "naziv": "Економски факултет",
+   "url": "https://www.ucg.ac.me/skladiste/blog_21958/objava_41060/fajlovi/ME%20pisanje%20i%20prezentovanje%20_%20smjernice.pdf",
+   "naslov": "ME pisanje i prezentovanje _ smjernice.pdf Preuzmi",
+   "sha256": null,
+   "zapreka": "mreža: ECONNRESET"
+  },
+  {
+   "id": "me-university-of-montenegro-af",
+   "naziv": "Архитектонски факултет",
+   "url": "https://www.ucg.ac.me/skladiste/blog_10769/objava_53550/fajlovi/Uputstvo%20za%20pisanje%20seminarskog%20rada.pdf",
+   "naslov": "Uputstvo za pisanje seminarskog rada.pdf Preuzmi",
+   "sha256": null,
+   "zapreka": "mreža: ECONNRESET"
+  },
+  {
+   "id": "me-university-of-montenegro-af",
+   "naziv": "Архитектонски факултет",
+   "url": "https://www.ucg.ac.me/skladiste/blog_12659/objava_27120/fajlovi/08_GR_OTG%20Ukupno%20osvojeni%20bodovi%20i%20predlog%20ocjene%20nakon%20zavrsnog%20ispita.pdf",
+   "naslov": "08_GR_OTG Ukupno osvojeni bodovi i predlog ocjene nakon zavrsnog ispita.pdf Preuzmi",
+   "sha256": null,
+   "zapreka": "mreža: ECONNRESET"
+  },
+  {
+   "id": "me-university-of-montenegro-af",
+   "naziv": "Архитектонски факултет",
+   "url": "https://www.ucg.ac.me/skladiste/blog_21958/objava_41060/fajlovi/ME%20pisanje%20i%20prezentovanje%20_%20smjernice.pdf",
+   "naslov": "ME pisanje i prezentovanje _ smjernice.pdf Preuzmi",
+   "sha256": null,
+   "zapreka": "mreža: ECONNRESET"
+  },
+  {
+   "id": "me-university-of-montenegro-btf",
+   "naziv": "Биотехнички факултет",
+   "url": "https://www.ucg.ac.me/skladiste/blog_10769/objava_53550/fajlovi/Uputstvo%20za%20pisanje%20seminarskog%20rada.pdf",
+   "naslov": "Uputstvo za pisanje seminarskog rada.pdf Preuzmi",
+   "sha256": null,
+   "zapreka": "mreža: ECONNRESET"
+  },
+  {
+   "id": "me-university-of-montenegro-btf",
+   "naziv": "Биотехнички факултет",
+   "url": "https://www.ucg.ac.me/skladiste/blog_12659/objava_27120/fajlovi/08_GR_OTG%20Ukupno%20osvojeni%20bodovi%20i%20predlog%20ocjene%20nakon%20zavrsnog%20ispita.pdf",
+   "naslov": "08_GR_OTG Ukupno osvojeni bodovi i predlog ocjene nakon zavrsnog ispita.pdf Preuzmi",
+   "sha256": null,
+   "zapreka": "mreža: ECONNRESET"
+  },
+  {
    "id": "me-university-of-montenegro-jee",
    "naziv": "Elektrotehnički fakultet",
    "url": "https://jee.ucg.ac.me/index.php/files/libraryFiles/downloadPublic/1",
@@ -401,6 +504,142 @@
     }
    },
    "sporno": {}
+  },
+  {
+   "id": "me-university-of-montenegro-fdu",
+   "naziv": "Факултет драмских умјетности",
+   "url": "https://www.ucg.ac.me/skladiste/blog_10769/objava_53550/fajlovi/Uputstvo%20za%20pisanje%20seminarskog%20rada.pdf",
+   "naslov": "Uputstvo za pisanje seminarskog rada.pdf Preuzmi",
+   "sha256": null,
+   "zapreka": "mreža: ECONNRESET"
+  },
+  {
+   "id": "me-university-of-montenegro-fdu",
+   "naziv": "Факултет драмских умјетности",
+   "url": "https://www.ucg.ac.me/skladiste/blog_12659/objava_27120/fajlovi/08_GR_OTG%20Ukupno%20osvojeni%20bodovi%20i%20predlog%20ocjene%20nakon%20zavrsnog%20ispita.pdf",
+   "naslov": "08_GR_OTG Ukupno osvojeni bodovi i predlog ocjene nakon zavrsnog ispita.pdf Preuzmi",
+   "sha256": null,
+   "zapreka": "mreža: ECONNRESET"
+  },
+  {
+   "id": "me-university-of-montenegro-fdu",
+   "naziv": "Факултет драмских умјетности",
+   "url": "https://www.ucg.ac.me/skladiste/blog_1255/objava_217518/fajlovi/Izvod%20iz%20Pravila%20studiranja%20na%20master%20studijama%20PO%20FAZAMA%20%20-%20procedura%20od%20prijave%20do%20odbrane%20MA%20rada.doc",
+   "naslov": "Izvod iz Pravila studiranja na master studijama PO FAZAMA - procedura od prijave do odbrane MA rada.doc Preuzmi",
+   "sha256": null,
+   "zapreka": "mreža: ECONNRESET"
+  },
+  {
+   "id": "me-university-of-montenegro-flu",
+   "naziv": "Факултет ликовних умјетности",
+   "url": "https://www.ucg.ac.me/skladiste/blog_10769/objava_53550/fajlovi/Uputstvo%20za%20pisanje%20seminarskog%20rada.pdf",
+   "naslov": "Uputstvo za pisanje seminarskog rada.pdf Preuzmi",
+   "sha256": null,
+   "zapreka": "mreža: ECONNRESET"
+  },
+  {
+   "id": "me-university-of-montenegro-flu",
+   "naziv": "Факултет ликовних умјетности",
+   "url": "https://www.ucg.ac.me/skladiste/blog_12659/objava_27120/fajlovi/08_GR_OTG%20Ukupno%20osvojeni%20bodovi%20i%20predlog%20ocjene%20nakon%20zavrsnog%20ispita.pdf",
+   "naslov": "08_GR_OTG Ukupno osvojeni bodovi i predlog ocjene nakon zavrsnog ispita.pdf Preuzmi",
+   "sha256": null,
+   "zapreka": "mreža: ECONNRESET"
+  },
+  {
+   "id": "me-university-of-montenegro-flu",
+   "naziv": "Факултет ликовних умјетности",
+   "url": "https://www.ucg.ac.me/skladiste/blog_21958/objava_41060/fajlovi/ME%20pisanje%20i%20prezentovanje%20_%20smjernice.pdf",
+   "naslov": "ME pisanje i prezentovanje _ smjernice.pdf Preuzmi",
+   "sha256": null,
+   "zapreka": "mreža: ECONNRESET"
+  },
+  {
+   "id": "me-university-of-montenegro-fpn",
+   "naziv": "Факултет политичких наука",
+   "url": "https://www.ucg.ac.me/skladiste/blog_10769/objava_53550/fajlovi/Uputstvo%20za%20pisanje%20seminarskog%20rada.pdf",
+   "naslov": "Uputstvo za pisanje seminarskog rada.pdf Preuzmi",
+   "sha256": null,
+   "zapreka": "mreža: ECONNRESET"
+  },
+  {
+   "id": "me-university-of-montenegro-fpn",
+   "naziv": "Факултет политичких наука",
+   "url": "https://www.ucg.ac.me/skladiste/blog_12659/objava_27120/fajlovi/08_GR_OTG%20Ukupno%20osvojeni%20bodovi%20i%20predlog%20ocjene%20nakon%20zavrsnog%20ispita.pdf",
+   "naslov": "08_GR_OTG Ukupno osvojeni bodovi i predlog ocjene nakon zavrsnog ispita.pdf Preuzmi",
+   "sha256": null,
+   "zapreka": "mreža: ECONNRESET"
+  },
+  {
+   "id": "me-university-of-montenegro-fpn",
+   "naziv": "Факултет политичких наука",
+   "url": "https://www.ucg.ac.me/skladiste/blog_21958/objava_41060/fajlovi/ME%20pisanje%20i%20prezentovanje%20_%20smjernice.pdf",
+   "naslov": "ME pisanje i prezentovanje _ smjernice.pdf Preuzmi",
+   "sha256": null,
+   "zapreka": "mreža: ECONNRESET"
+  },
+  {
+   "id": "me-university-of-montenegro-fth",
+   "naziv": "Факултет за туризам и хотелијерство",
+   "url": "https://www.ucg.ac.me/skladiste/blog_10769/objava_53550/fajlovi/Uputstvo%20za%20pisanje%20seminarskog%20rada.pdf",
+   "naslov": "Uputstvo za pisanje seminarskog rada.pdf Preuzmi",
+   "sha256": null,
+   "zapreka": "mreža: ECONNRESET"
+  },
+  {
+   "id": "me-university-of-montenegro-fth",
+   "naziv": "Факултет за туризам и хотелијерство",
+   "url": "https://www.ucg.ac.me/skladiste/blog_12659/objava_27120/fajlovi/08_GR_OTG%20Ukupno%20osvojeni%20bodovi%20i%20predlog%20ocjene%20nakon%20zavrsnog%20ispita.pdf",
+   "naslov": "08_GR_OTG Ukupno osvojeni bodovi i predlog ocjene nakon zavrsnog ispita.pdf Preuzmi",
+   "sha256": null,
+   "zapreka": "mreža: ECONNRESET"
+  },
+  {
+   "id": "me-university-of-montenegro-fth",
+   "naziv": "Факултет за туризам и хотелијерство",
+   "url": "https://www.ucg.ac.me/skladiste/blog_21958/objava_41060/fajlovi/ME%20pisanje%20i%20prezentovanje%20_%20smjernice.pdf",
+   "naslov": "ME pisanje i prezentovanje _ smjernice.pdf Preuzmi",
+   "sha256": null,
+   "zapreka": "mreža: ECONNRESET"
+  },
+  {
+   "id": "me-university-of-montenegro-mf",
+   "naziv": "Машински факултет",
+   "url": "https://www.ucg.ac.me/skladiste/blog_10769/objava_53550/fajlovi/Uputstvo%20za%20pisanje%20seminarskog%20rada.pdf",
+   "naslov": "Uputstvo za pisanje seminarskog rada.pdf Preuzmi",
+   "sha256": null,
+   "zapreka": "mreža: ECONNRESET"
+  },
+  {
+   "id": "me-university-of-montenegro-mf",
+   "naziv": "Машински факултет",
+   "url": "https://www.ucg.ac.me/skladiste/blog_12659/objava_27120/fajlovi/08_GR_OTG%20Ukupno%20osvojeni%20bodovi%20i%20predlog%20ocjene%20nakon%20zavrsnog%20ispita.pdf",
+   "naslov": "08_GR_OTG Ukupno osvojeni bodovi i predlog ocjene nakon zavrsnog ispita.pdf Preuzmi",
+   "sha256": null,
+   "zapreka": "mreža: ECONNRESET"
+  },
+  {
+   "id": "me-university-of-montenegro-mf",
+   "naziv": "Машински факултет",
+   "url": "https://www.ucg.ac.me/skladiste/blog_21958/objava_41060/fajlovi/ME%20pisanje%20i%20prezentovanje%20_%20smjernice.pdf",
+   "naslov": "ME pisanje i prezentovanje _ smjernice.pdf Preuzmi",
+   "sha256": null,
+   "zapreka": "mreža: ECONNRESET"
+  },
+  {
+   "id": "me-university-of-montenegro-mtf",
+   "naziv": "Металуршко-технолошки факултет",
+   "url": "https://www.ucg.ac.me/skladiste/blog_10769/objava_53550/fajlovi/Uputstvo%20za%20pisanje%20seminarskog%20rada.pdf",
+   "naslov": "Uputstvo za pisanje seminarskog rada.pdf Preuzmi",
+   "sha256": null,
+   "zapreka": "mreža: ECONNRESET"
+  },
+  {
+   "id": "me-university-of-montenegro-mtf",
+   "naziv": "Металуршко-технолошки факултет",
+   "url": "https://www.ucg.ac.me/skladiste/blog_12659/objava_27120/fajlovi/08_GR_OTG%20Ukupno%20osvojeni%20bodovi%20i%20predlog%20ocjene%20nakon%20zavrsnog%20ispita.pdf",
+   "naslov": "08_GR_OTG Ukupno osvojeni bodovi i predlog ocjene nakon zavrsnog ispita.pdf Preuzmi",
+   "sha256": null,
+   "zapreka": "mreža: ECONNRESET"
   },
   {
    "id": "me-univerzitet-crne-gore-muzicka-akademija",
@@ -502,22 +741,13 @@
   {
    "id": "me-fakultet-za-crnogorski-jezik-i-knjizevno",
    "naziv": "Факултет за црногорски језик и књижевност",
-   "url": "https://fcjk.ac.me/wp-content/uploads/2024/03/Pravilnik-o-radu-komsije-za-master-studije-FCJK.pdf",
-   "naslov": "Pravilnik o radu komsije za master studije FCJK",
-   "sha256": "ab119c799e6670a3388d015699d1916f2b0b1c0be8e06786ce19249636975f08",
-   "sken": true,
-   "pravila": {},
-   "sporno": {}
-  },
-  {
-   "id": "me-fakultet-za-crnogorski-jezik-i-knjizevno",
-   "naziv": "Факултет за црногорски језик и књижевност",
    "url": "https://fcjk.ac.me/wp-content/uploads/2024/03/Pravila-studiranja-na-master-studijama-120-ECTS.pdf",
    "naslov": "Pravila studiranja na master studijama FCJK 120 ECTS",
    "sha256": "a39584b54337d8883e4ea3192a1dc58b591a20365655c61a6ff9cdd8aca8733e",
    "sken": true,
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "nestalo": true
   },
   {
    "id": "me-fakultet-za-crnogorski-jezik-i-knjizevno",
@@ -525,6 +755,17 @@
    "url": "https://fcjk.ac.me/wp-content/uploads/2024/03/Izmjene-i-dopune-Pravila-o-studiranju-na-master-studijama-FCJK-120-ECTS.pdf",
    "naslov": "Izmjene i dopune Pravila o studiranju na master studijama FCJK 120 ECTS",
    "sha256": "d06361b7470dd9f1bd57e0ccf879ee871df9d39e1f09f2c0aba962a6727af5c6",
+   "sken": true,
+   "pravila": {},
+   "sporno": {},
+   "nestalo": true
+  },
+  {
+   "id": "me-fakultet-za-crnogorski-jezik-i-knjizevno",
+   "naziv": "Факултет за црногорски језик и књижевност",
+   "url": "https://fcjk.ac.me/wp-content/uploads/2024/03/Pravilnik-o-radu-komsije-za-master-studije-FCJK.pdf",
+   "naslov": "Pravilnik o radu komsije za master studije FCJK",
+   "sha256": "ab119c799e6670a3388d015699d1916f2b0b1c0be8e06786ce19249636975f08",
    "sken": true,
    "pravila": {},
    "sporno": {}
@@ -683,6 +924,255 @@
    "sha256": "34429d11f4cc2d152531a93257d2ab585196647e5befe67221f6a6c0e48baff9",
    "pravila": {},
    "sporno": {}
+  },
+  {
+   "id": "me-fakultet-za-poslovni-menadzment-u-baru-sve",
+   "naziv": "Факултет за пословни менаџмент Бар",
+   "url": "https://www.fpm.me/home/attachments/2629_Smjernice%20za%20izradu%20seminarskih%20radova%20PE.doc",
+   "naslov": "",
+   "sha256": "d4a1c0e14bff27ae9b07021f1507deee39b13ee3f9452c337d24e8e4a3c9211a",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "me-fakultet-za-poslovni-menadzment-u-baru-sve",
+   "naziv": "Факултет за пословни менаџмент Бар",
+   "url": "https://www.fpm.me/home/attachments/539_PRAVILNIK%20O%20DIPLOMSKOM%20RADU.pdf",
+   "naslov": "",
+   "sha256": "791a95e84924d51860409e816f3563cb37d2cc672cb272eb80ec7052467d17f9",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "(25-45 strana) Format teksta: A4 (210 x297 mm), margine sve po 2,5 cm, prored 1, font Times New Roman",
+     "mjesto": "stranica 7"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "(25-45 strana) Format teksta: A4 (210 x297 mm), margine sve po 2,5 cm, prored 1, font Times New Roman 12",
+     "mjesto": "stranica 7"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "naslovnu stranu, sadržaj i literaturu (25-45 strana) Format teksta: A4 (210 x297 mm), margine sve po 2,5 cm",
+     "mjesto": "stranica 7"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "me-fakultet-za-poslovni-menadzment-u-baru-sve",
+   "naziv": "Факултет за пословни менаџмент Бар",
+   "url": "https://www.fpm.me/home/attachments/539_PRAVILNIK%20O%20MASTER%20RADU.pdf",
+   "naslov": "",
+   "sha256": "fc78df0f29912e97ec95fe38815c074f2ec2fc593e63bd801ae26603be4bb9da",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Calibri",
+      "Tahoma",
+      "Times New Roman"
+     ],
+     "citat": "Font: Times New Roman, Tahoma, Calibri ili Arial",
+     "mjesto": "stranica 14",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Veličina slova: 12",
+     "mjesto": "stranica 14",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "b/Prored je 1.5",
+     "mjesto": "stranica 14",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "me-fakultet-za-poslovni-menadzment-u-baru-sve",
+   "naziv": "Факултет за пословни менаџмент Бар",
+   "url": "https://www.fpm.me/home/attachments/539_PRAVILNIK%20O%20SPECIJALISTICKOM%20RADU.pdf",
+   "naslov": "",
+   "sha256": "fbb9391da27c19619b6211187ee6ad4377c509ac0e8158fa93781386d012fd77",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "osnovnog teksta je A4 (21 Ox297 mm), margine sve po 2,50 em, prored 1, ili 1,5, font Times New Roman",
+     "mjesto": "stranica 9"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "24 Format osnovnog teksta je A4 (21 Ox297 mm), margine sve po 2,50 em, prored 1, ili 1,5, font Times New Roman 12",
+     "mjesto": "stranica 9"
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "ČIan 24 Format osnovnog teksta je A4 (21 Ox297 mm), margine sve po 2,50 em, prored 1",
+     "mjesto": "stranica 9"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "me-fakultet-za-poslovni-menadzment-u-baru-sve",
+   "naziv": "Факултет за пословни менаџмент Бар",
+   "url": "https://www.fpm.me/home/attachments/3039_Uputstvo%20za%20izradu%20sem.%20rada.doc",
+   "naslov": "",
+   "sha256": "d02159872608bbc9cbddb977f1982ce9cb8ae29989907fb13bdccefca52b02d2",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "рада: обим рада је 7-12 страница А4 формата, маргине по 2,5 цм, проред 1, фонт Times New Roman",
+     "mjesto": "odlomak 25",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "семинарског рада: обим рада је 7-12 страница А4 формата, маргине по 2,5 цм, проред 1, фонт Times New Roman 12",
+     "mjesto": "odlomak 25",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "Форма семинарског рада: обим рада је 7-12 страница А4 формата, маргине по 2,5 цм, проред 1",
+     "mjesto": "odlomak 25",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "me-fakultet-za-poslovni-menadzment-u-baru-sve",
+   "naziv": "Факултет за пословни менаџмент Бар",
+   "url": "https://www.fpm.me/home/attachments/2807_2575_2357_Uputstvo%20za%20izradu%20sem.%20rada%20(4)%20(1).doc",
+   "naslov": "",
+   "sha256": "d14cafa74ac8b892a838b9f8175a6ac9bdbe2b3cebdd47bd0a188359e5b20653",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "рада: обим рада је 7-12 страница А4 формата, маргине по 2,5 цм, проред 1, фонт Times New Roman",
+     "mjesto": "odlomak 25",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "семинарског рада: обим рада је 7-12 страница А4 формата, маргине по 2,5 цм, проред 1, фонт Times New Roman 12",
+     "mjesto": "odlomak 25",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "Форма семинарског рада: обим рада је 7-12 страница А4 формата, маргине по 2,5 цм, проред 1",
+     "mjesto": "odlomak 25",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "me-fakultet-za-poslovni-menadzment-u-baru-sve",
+   "naziv": "Факултет за пословни менаџмент Бар",
+   "url": "https://www.fpm.me/home/attachments/2575_2357_Uputstvo%20za%20izradu%20sem.%20rada%20(4).doc",
+   "naslov": "",
+   "sha256": "5d6b11753a4a19879daeca4228502619f099438d000a37040fdcabb725979702",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "рада: обим рада је 7-12 страница А4 формата, маргине по 2,5 цм, проред 1, фонт Times New Roman",
+     "mjesto": "odlomak 25",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "семинарског рада: обим рада је 7-12 страница А4 формата, маргине по 2,5 цм, проред 1, фонт Times New Roman 12",
+     "mjesto": "odlomak 25",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "Форма семинарског рада: обим рада је 7-12 страница А4 формата, маргине по 2,5 цм, проред 1",
+     "mjesto": "odlomak 25",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "me-fakultet-za-poslovni-menadzment-u-baru-sve",
+   "naziv": "Факултет за пословни менаџмент Бар",
+   "url": "https://www.fpm.me/home/attachments/2357_Uputstvo%20za%20izradu%20sem.%20rada.doc",
+   "naslov": "",
+   "sha256": "645549061ff996a2349103173bf4b851ae671ad9296320466e73278f5f073ab8",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "рада: обим рада је 7-12 страница А4 формата, маргине по 2,5 цм, проред 1, фонт Times New Roman",
+     "mjesto": "odlomak 25",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "семинарског рада: обим рада је 7-12 страница А4 формата, маргине по 2,5 цм, проред 1, фонт Times New Roman 12",
+     "mjesto": "odlomak 25",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "Форма семинарског рада: обим рада је 7-12 страница А4 формата, маргине по 2,5 цм, проред 1",
+     "mjesto": "odlomak 25",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "me-fakultet-za-poslovni-menadzment-u-baru-sve",
+   "naziv": "Факултет за пословни менаџмент Бар",
+   "url": "https://www.fpm.me/home/attachments/2172_Smjernice%20za%20izradu%20seminarskih%20radovaUIKuMSP%20(1).doc",
+   "naslov": "",
+   "sha256": "e2b3a04ebc6bdd0f7ebe4f9fce885c3c51c1fb3bbd557e9f134b1436c02f0056",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "me-fakultet-za-poslovni-menadzment-u-baru-sve",
+   "naziv": "Факултет за пословни менаџмент Бар",
+   "url": "https://www.fpm.me/home/attachments/2172_Smjernice%20za%20izradu%20seminarskih%20radovaUMSP%20(1).doc",
+   "naslov": "",
+   "sha256": "b2fbcf7402aae00ad9e099648c65715a0ba26f9db4a15bc56523407cfd9338b3",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "me-fakultet-za-poslovni-menadzment-u-baru-sve",
+   "naziv": "Факултет за пословни менаџмент Бар",
+   "url": "https://www.fpm.me/home/attachments/539_PRIJAVA%20TEME%20MASTER%20RADA-OBRAZAC%20BR.10.docx",
+   "naslov": "",
+   "sha256": "37412a694f7fbf5e5e2742bd7c8548f7dbffd24459ca8fcf7d13c0c896b4fa34",
+   "pravila": {},
+   "sporno": {},
+   "izPredloska": null
   }
  ]
 }

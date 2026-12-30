@@ -1,6 +1,6 @@
 {
  "zemlja": "IT",
- "inacica": 4,
+ "inacica": 5,
  "dokumenti": [
   {
    "id": "it-universita-degli-studi-di-padova-biomed",
@@ -177,8 +177,9 @@
    "naziv": "Pontificio Istituto Biblico",
    "url": "https://www.biblico.it/tesi/de_dissert_doct.html",
    "naslov": "Norme dissertazione dottorali",
-   "sha256": null,
-   "zapreka": "poslužitelj šalje stranicu za provjeru posjetitelja"
+   "sha256": "5c24b60081922cfa070aecb1d9b8d28681c2ce1bed1dd37ab6db8f39e60af822",
+   "pravila": {},
+   "sporno": {}
   },
   {
    "id": "it-universita-degli-studi-guglielmo-marconi-sve",
@@ -632,7 +633,7 @@
    "naziv": "Libera Università Internazionale degli Studi Sociali Guido Carli",
    "url": "https://www.luiss.it/en/university/esg/projects-and-areas-focus/guidelines-sustainable-printing-theses-and-documents",
    "naslov": "Guidelines for sustainable printing of theses and documents - Luiss",
-   "sha256": "f35ee6c5574c9baae41b39bbbcbf0bc55d1c2ccb0cf0d78a299cff40c70e774a",
+   "sha256": "8e1bd5af0012f5c4aee689d021959f1e94dd3c46f1964627f85bd761b5a6649e",
    "pravila": {
     "velicina": {
      "vrijednost": 12,
@@ -1178,7 +1179,7 @@
    "naziv": "Dipartimento di Studi Linguistici e Culturali",
    "url": "https://www.dslc.unimore.it/en/education/graduation/thesis-writing-masters-degree",
    "naslov": "Thesis - master's degree | Department of Studies on Language and Culture",
-   "sha256": "bfedb624b32b94fc332f7ec511c6f14d21ab2b3b98cb94c90e57d1587bed1d0f",
+   "sha256": "3b2f6bad289ac95131f39eed7b57088d5108578af0e84a0ac9ddb59016c807c9",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -1208,7 +1209,7 @@
    "naziv": "Dipartimento di Scienze Fisiche, Informatiche e Matematiche",
    "url": "https://www.fim.unimore.it/en/education/teaching-activities/graduation/thesis-writing",
    "naslov": "Thesis writing | Department of Physics, Informatics and Mathematics",
-   "sha256": "1ba43f9252ed2230960fbc8597fc69b0f209a05cb106b2e4da19a1d09eb99019",
+   "sha256": "11048fe60417504c5016d45fb530a77a8f0d788a4fab5affb28d56a8af18fee6",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -1289,7 +1290,7 @@
    "naziv": "Dipartimento di Giurisprudenza, Studî Politici e Internazionali",
    "url": "https://gspi.unipr.it/en/didattica/esami-di-laurea/tesi",
    "naslov": "Thesis (Guidelines and Template) | Department of Law, Politics and International Studies",
-   "sha256": "c23b98c9a903f2ea526c29074562051c50be3bd3e8b7c3b257d77659e126a56f",
+   "sha256": "fabba4c3ad67435225e713c6645549048567e9820e46c54879c861f63d086d76",
    "pravila": {
     "velicina": {
      "vrijednost": 11,
@@ -2575,7 +2576,7 @@
    "naziv": "Pontificia Facoltà Teologica di Sicilia",
    "url": "https://www.fatesi.it/norme-grafiche-della-facolta/",
    "naslov": "Norme per la stesura degli Scritti – Pontificia Facoltà Teologia Sicilia",
-   "sha256": "e95f50fe4b245b4cee8afd3362238739979ea9037128a3947e290d8bf592f644",
+   "sha256": "9d2a2bafe96fff476bf9e1787a101301a9281998312b3a5782d8bd1a7bbc8a6c",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -2681,7 +2682,7 @@
    "naziv": "Università degli Studi di Udine",
    "url": "https://www.uniud.it/it/didattica/corsi/area-scientifica/scienze-matematiche-informatiche-multimediali-fisiche/laurea/scienze-tecnologie-multimediali/laurearsi/regolamento-esame-laurea/regolamento-di-tesi-e-dellesame-finale-di-laurea-new-in-vigore-da-luglio-2022-ideg-sessione-2021-22",
    "naslov": "Regolamento di tesi e dell'esame finale di laurea - New! In vigore da luglio 2022 (I° sessione 2021/22) — UNIUD - Università degli Studi di Udine",
-   "sha256": "1576322164efe25e5c949934f5b759329fbe21c81c68be6788cf6ec8dd274f19",
+   "sha256": "f45681ec6b8174a1ab6ec3308346e935719337769ad7475d847be339bb9b627a",
    "pravila": {},
    "sporno": {}
   },
@@ -2922,7 +2923,7 @@
    "naziv": "Dipartimento di Scienze",
    "url": "https://scienze.uniroma3.it/didattica/sedute-di-laurea/regolamento-esame-di-laurea-scienze-biologiche/",
    "naslov": "Istruzioni - Scienze Biologiche - Dipartimento di Scienze",
-   "sha256": "b465e94ed9884c02ff562145b7c6146ba8647908a219e8a44d6000044f5237e3",
+   "sha256": "e8d622a3a91c0e21eb4bbf1e1c93d4b030d23426d2bf557c3b960bab7ed2b207",
    "pravila": {},
    "sporno": {}
   },
@@ -2931,7 +2932,7 @@
    "naziv": "Dipartimento di Scienze",
    "url": "https://scienze.uniroma3.it/didattica/sedute-di-laurea/istruzioni-per-lesame-di-laurea-scienze-e-culture-enogastronomiche/",
    "naslov": "Istruzioni per l'esame di laurea - Scienze e culture enogastronomiche - Dipartimento di Scienze",
-   "sha256": "0e1c3810248a42f1288b4e35e1a37bd3b8aac867df7e45e2143734dcf093d7e6",
+   "sha256": "f38d02631e09b245958f0036abf1b161d492c7d71806c906a9ce4360c454f153",
    "pravila": {
     "font": {
      "vrijednost": [

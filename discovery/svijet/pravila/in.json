@@ -1,6 +1,6 @@
 {
  "zemlja": "IN",
- "inacica": 4,
+ "inacica": 5,
  "dokumenti": [
   {
    "id": "in-indira-gandhi-institute-of-technology-sve",
@@ -186,12 +186,6 @@
      ],
      "citat": "(d) Binding: Hard bound, Color Mehroon (e) Cover printing should be in Gold (f) Font: Times New Roman",
      "mjesto": "stranica 1",
-     "nejasno": true
-    },
-    "velicina": {
-     "vrijednost": 12,
-     "citat": "For reference font size 12",
-     "mjesto": "stranica 2",
      "nejasno": true
     },
     "prored": {
@@ -521,20 +515,20 @@
    "naziv": "Sher-e-Kashmir University of Agricultural Sciences and Technology of Kashmir",
    "url": "https://www.skuastkashmir.ac.in/frmPDF.aspx?FN=SKUASTK%20Thesis%20Format%202026.pdf",
    "naslov": "Explore",
-   "sha256": "4fd30974a80c4b4b3c395da223fcc6b4e503aacfa1af7ebc2a21fad86928ed65",
+   "sha256": "5808d7830d4ef65ab49a24bce04c28dea3ac28759eb4546d59f6fb961525d333",
    "pravila": {
     "font": {
      "vrijednost": [
       "Times New Roman"
      ],
-     "citat": "Hanging Drop Layout for References (Font Size –12) Times New Roman",
-     "mjesto": "stranica 80",
+     "citat": "(Font Size –12) Times New Roman",
+     "mjesto": "stranica 76",
      "nejasno": true
     },
     "velicina": {
      "vrijednost": 12,
-     "citat": "Hanging Drop Layout for References (Font Size –12",
-     "mjesto": "stranica 80",
+     "citat": "(Font Size –12",
+     "mjesto": "stranica 76",
      "nejasno": true
     },
     "prored": {
@@ -646,7 +640,7 @@
    "naziv": "Rajagiri College of Social Sciences (Autonomous)",
    "url": "https://rajagiri.edu/research-workshops-and-conferences",
    "naslov": "Research",
-   "sha256": "a7a12409120a3aa0b2a8f2647ad702f0b74ab495bc9e3784e4319169f701f82f",
+   "sha256": "0e9dbbbe6b005923c0fc37ce1fc1e123990147df0cd32ddf5901489b28a6ae3a",
    "pravila": {},
    "sporno": {}
   },
@@ -1066,9 +1060,10 @@
      "mjesto": "stranica 1"
     },
     "velicina": {
-     "vrijednost": 11,
-     "citat": "entries (references) should be in single spacing (6 lines per inch), with text size in 11",
-     "mjesto": "stranica 2"
+     "vrijednost": 12,
+     "citat": "In further subdivisions, the character size of 3.5 and 3 (13 and 12 pt",
+     "mjesto": "stranica 3",
+     "nejasno": true
     },
     "margine": {
      "vrijednost": {
@@ -1240,7 +1235,7 @@
       "vrijednost": [
        "Arial"
       ],
-      "citat": "B) are es] By Name of Candidate Enrollment Number Under the Guidance of <Arial",
+      "citat": "B) By Name of Candidate Enrollment Number Under the Guidance of <Arial",
       "mjesto": "stranica 10",
       "nejasno": true
      }
@@ -1322,7 +1317,7 @@
    "naziv": "Indian Institute of Management Bodh Gaya",
    "url": "https://iimbg.ac.in/conferences/pratibodh-2027/",
    "naslov": "Pratibodh 2027 | Indian Institute of Management Bodh Gaya",
-   "sha256": "fff138ac5b6528ff04a89aeee87dc7101041b5f01bbe611a25828dcd3b7d9f5b",
+   "sha256": "bde33dfb7bcb5a6b24c3047410e1295b0867a8faa0036bdaa4f22bac7ee3147a",
    "pravila": {},
    "sporno": {}
   },
@@ -1470,13 +1465,6 @@
    "naslov": "PhD Thesis printing Guidelines - APA - Updated 22 July 2025.pdf",
    "sha256": "46b9a9dd023a70657342b1425ebf69950c2036888f5dbfd05d740eab6a5745d1",
    "pravila": {
-    "font": {
-     "vrijednost": [
-      "Times New Roman"
-     ],
-     "citat": "spacing The font used in the main text and references as well as typed appendices will be Times New Roman",
-     "mjesto": "stranica 5"
-    },
     "prored": {
      "vrijednost": 1.5,
      "citat": "The default paragraph setting for main text is 1.5 spac",
@@ -1560,7 +1548,7 @@
    "naziv": "Alphonsa College",
    "url": "https://alphonsacollege.in/alfomine/",
    "naslov": "Alphonsa College, Pala",
-   "sha256": "56f12eb5a6a94f2532b9759fbd6f719fced8aeb22931411cf56c61b446481419",
+   "sha256": "4fbe45d6be658b42edbce4b505b681093f368eacdeda2205954bc57f8a490b0e",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -1582,7 +1570,7 @@
    "naziv": "Vidyasagar University",
    "url": "http://old.vidyasagar.ac.in/Downloads/ShowPdf.aspx?file=/policies_regulations/phd_regulation_2022.pdf",
    "naslov": "Ph.D Regulations, 2022",
-   "sha256": "eac35c5b60951f3107799afb3ceaed7d1bbd9be1eda2a258d0a121561e281cdb",
+   "sha256": "9957fa23e3f7fb2b970400a374902dadb4da6294aeacf6291517ee6b29d68122",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -1597,12 +1585,6 @@
      "citat": "thesis should be printed in the prescribed format given below: Page Size - A4, Font size - 12",
      "mjesto": "stranica 19",
      "nejasno": true
-    },
-    "prored": {
-     "vrijednost": 1.5,
-     "citat": "prescribed format given below: Page Size - A4, Font size - 12, Font - Times New Roman, Line spacing - 1.5",
-     "mjesto": "stranica 19",
-     "nejasno": true
     }
    },
    "sporno": {}
@@ -1612,7 +1594,7 @@
    "naziv": "Vidyasagar University",
    "url": "http://old.vidyasagar.ac.in/Downloads/ShowPdf.aspx?file=/policies_regulations/phd_regulation_2016.pdf",
    "naslov": "Ph.D Regulations, 2016",
-   "sha256": "1d541b648d22bc4a2fd6a4613de379d40b9ad8b5ff8e2425d881e107959728ac",
+   "sha256": "35d65df031d4192249f9085d7c449eb10e5b8d46aa519cee8b71b822675132a8",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -1642,8 +1624,13 @@
      "vrijednost": [
       "Times New Roman"
      ],
-     "citat": "Footnotes should have a smaller font size than the text (Times New Roman",
-     "mjesto": "stranica 9"
+     "citat": "4, and sub-subsection 1) in Times New Roman font size 12, regular (viii) Text Font: Times New Roman",
+     "mjesto": "stranica 8"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "subsection 4, and sub-subsection 1) in Times New Roman font size 12, regular (viii) Text Font: Times New Roman font size 12",
+     "mjesto": "stranica 8"
     },
     "margine": {
      "vrijednost": {
@@ -1656,20 +1643,7 @@
      "mjesto": "stranica 8"
     }
    },
-   "sporno": {
-    "velicina": [
-     {
-      "vrijednost": 12,
-      "citat": "subsection 4, and sub-subsection 1) in Times New Roman font size 12, regular (viii) Text Font: Times New Roman font size 12",
-      "mjesto": "stranica 8"
-     },
-     {
-      "vrijednost": 10,
-      "citat": "Footnotes should have a smaller font size than the text (Times New Roman font size 10",
-      "mjesto": "stranica 9"
-     }
-    ]
-   }
+   "sporno": {}
   },
   {
    "id": "in-sri-balaji-vidyapeeth-university-sve",
@@ -1695,7 +1669,7 @@
    "naziv": "Xavier University Patna",
    "url": "https://xup.ac.in/examination-policy/",
    "naslov": "Examination Policy - Xavier University",
-   "sha256": "a23c709896164dc905d089edbd7532842430bccfe1b9e7d8dc3269b4188d21e9",
+   "sha256": "8dde5a02575fa4a6d973249d2f3802a479d951257a54450b206a07b31ee93562",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -1769,7 +1743,7 @@
    "naziv": "University of Agricultural Sciences, Dharwad",
    "url": "https://uasd.edu/en/guidelines-for-theses-submission/",
    "naslov": "Guidelines for Theses Submission – University of Agricultural Sciences, Dharwad",
-   "sha256": "eee4ce7c065c7dc0e3ad2d0fcfd20b1290b18156642e2220127cb475ee3fbf13",
+   "sha256": "0e96ecf9a350c7cbc74deb8a13f96784c1d5f30e1ca8b581c3c1c78fa1d93e31",
    "pravila": {},
    "sporno": {}
   },
@@ -2008,7 +1982,7 @@
    "naziv": "Shobhit University",
    "url": "https://njb.shobhituniversity.ac.in/guidelines.php",
    "naslov": "Guidelines | NICE Journal of Business",
-   "sha256": "a1aa7696450bfeac21c458837d5e43242352658a9def515aa644ebcddcb08f9b",
+   "sha256": "1874b15b3ff615efdf79f25d41e5c9096b1732ea0ace0c5237f3a71753b181d0",
    "pravila": {
     "velicina": {
      "vrijednost": 12,
@@ -2351,7 +2325,7 @@
      "vrijednost": [
       "Times New Roman"
      ],
-     "citat": "WAR Saas HH effets at soft Copy wd Weal Times New Roman",
+     "citat": "WAR Saas HH effets at soft Copy wd Gel Times New Roman",
      "mjesto": "stranica 1",
      "nejasno": true
     }
@@ -2653,13 +2627,6 @@
    "sha256": "2046a7d8a29474ce35fe93a52b9e018177533179336431be6c27d6d4df1af5b9",
    "sken": true,
    "pravila": {
-    "font": {
-     "vrijednost": [
-      "Times New Roman"
-     ],
-     "citat": "Spacing The general text and references in the Thesis will have 12 font sizes with New Times New Roman",
-     "mjesto": "stranica 3"
-    },
     "prored": {
      "vrijednost": 1.5,
      "citat": "in the Thesis will have 12 font sizes with New Times New Roman type letters and 1.5 spac",
@@ -2704,7 +2671,7 @@
    "naziv": "Maharshi Dayanand University",
    "url": "http://dms.mdu.ac.in/StuDefault.aspx",
    "naslov": "Home Home Page",
-   "sha256": "f85b0d090312c8fc03b26ecf6fb95f9e8768216922ef9165b082ce927691beaf",
+   "sha256": "c41daa61e3f6f8ce9f892b447fbbc44cea4e8eed93c8a56425522b7971dd74b8",
    "pravila": {},
    "sporno": {}
   },
@@ -2991,7 +2958,7 @@
    "naziv": "Nalanda University",
    "url": "https://nalandauniv.edu.in/programmes/shs-ma-programme/",
    "naslov": "Nalanda University | SHS MA Programme - Nalanda University",
-   "sha256": "78c869ddb925dbfccc842036bfc2c2322a7147bc5bc1f7723e64567a5f5e7854",
+   "sha256": "99d40b24a7156ca3bfdb7f817a1b8bb69dae1706e28668bc50b9a888544c2879",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -3221,7 +3188,7 @@
    "naziv": "IILM Institute for Higher Education",
    "url": "https://iilm.edu/lodhi-road/transformational-management-review/",
    "naslov": "Transformational Management Review | IILM Lodhi Road",
-   "sha256": "1aacba0880bf5d78c6b944d1c6b099e49a8f8e63dd66287f0e509ff9d1fab29e",
+   "sha256": "d8be9d2cc2096266d62ce34d64de4a522d13016b4c203e8f37c98b4e0b388244",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -3739,7 +3706,7 @@
    "naziv": "Debapriya Mukhopadhyay Vision Research Institute & Foundation",
    "url": "https://www.dmvri.in/library/dmvrif-insights-publications/the-explorers/content-guidelines",
    "naslov": "DMVRIF - Content Guidelines",
-   "sha256": "a51262703b454f1baa6fc002ef41578cce060f69166f4e2375c839fb44f48a4a",
+   "sha256": "35cb21658b6225b5bf7081b5d339c5b5504efd82e17ddc0c3cb182654ab1450d",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -3822,11 +3789,6 @@
      "citat": "if necessary) using a laser printer or letter quality printer in standard typeface (Times New Roman",
      "mjesto": "stranica 4",
      "nejasno": true
-    },
-    "velicina": {
-     "vrijednost": 11,
-     "citat": "entries and references should be in single spacing (6 lines per inch ), with text size in 11",
-     "mjesto": "stranica 7"
     },
     "prored": {
      "vrijednost": 1.5,
@@ -4130,7 +4092,7 @@
    "naziv": "Indian Institute of Management Lucknow",
    "url": "https://www.iiml.ac.in/doctoral-workshop",
    "naslov": "Doctoral Workshop | Official Website of Indian Institute of Management,Lucknow",
-   "sha256": "fa8759a76707af975a1a98c01ab1343f0d95423dd6d630a4f1044746d5c71f14",
+   "sha256": "8819d4be8bc2502fe0a1fd36b3dc65211ebb9cd7285b07da7b8f3eac6fd82ebc",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -4160,7 +4122,7 @@
    "naziv": "Indian Institute of Management Lucknow",
    "url": "https://www.iiml.ac.in/index.php/doctoral-workshop",
    "naslov": "Doctoral Workshop | Official Website of Indian Institute of Management,Lucknow",
-   "sha256": "03a3b2518e0b1283fa0e5d3fceddc3c69bb843c7db616ceb3aa22d1edf482712",
+   "sha256": "1efdba1e32fad8cec91ec2960274d483b3f0f586455a5e38ec6ce6ba431e0a78",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -4220,7 +4182,7 @@
    "naziv": "University of Engineering & Management, Jaipur",
    "url": "https://jaipur.uem.edu.in/department-phd/submission-of-thesis/",
    "naslov": "Guidelines for the Submission of Thesis - UEM Jaipur",
-   "sha256": "972f92e8d0088bd81621cf0919051dd6ffc6acd5ae67d427f42be35e04772797",
+   "sha256": "1a1bb51af1585b7a19e40c68f97a5499e3541edd4a06dbd1c964860ffc174d23",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -4246,11 +4208,6 @@
    "naslov": "Guidelines for Thesis Preparation",
    "sha256": "1c576e006deef1b57868a6cda525f197f0bd2d235141495fb1ac892c6e82fca2",
    "pravila": {
-    "velicina": {
-     "vrijednost": 11,
-     "citat": "entries (references) should be in single spacing (6 lines per inch), with text size in 11",
-     "mjesto": "stranica 4"
-    },
     "margine": {
      "vrijednost": {
       "gore": 2.5,
@@ -4494,6 +4451,11 @@
      "citat": "e Body Text: 12 pt",
      "mjesto": "stranica 6"
     },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "e Body Text: 12 pt d) Line Spacing: e Main text: 1.5",
+     "mjesto": "stranica 6"
+    },
     "margine": {
      "vrijednost": {
       "gore": 2.54,
@@ -4505,27 +4467,14 @@
      "mjesto": "stranica 5"
     }
    },
-   "sporno": {
-    "prored": [
-     {
-      "vrijednost": 1.5,
-      "citat": "e Body Text: 12 pt d) Line Spacing: e Main text: 1.5",
-      "mjesto": "stranica 6"
-     },
-     {
-      "vrijednost": 1,
-      "citat": "e Body Text: 12 pt d) Line Spacing: e Main text: 1.5 line spacing ¢ Quotations and footnotes: Single",
-      "mjesto": "stranica 6"
-     }
-    ]
-   }
+   "sporno": {}
   },
   {
    "id": "in-s-v-university-sve",
    "naziv": "Sri Venkateswara University",
    "url": "https://svuniversity.edu.in/ph-d-regulations/",
    "naslov": "Ph.D. Regulations – Sri Venkateswara University, Tirupati",
-   "sha256": "d0f0f9f05198d692e25afd7850ee0e6a3a6e1411fe08c6dd79f267eb37e97508",
+   "sha256": "c8fd876adefd826c6c6146dc5e1a1d9e4f2cfbd20931082538fe5a4c7e35997e",
    "pravila": {
     "font": {
      "vrijednost": [

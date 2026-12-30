@@ -1,6 +1,6 @@
 {
  "zemlja": "JP",
- "inacica": 4,
+ "inacica": 5,
  "dokumenti": [
   {
    "id": "jp-aoyama-gakuin-university-sve",
@@ -1283,7 +1283,7 @@
    "naziv": "明星大学",
    "url": "https://library.meisei-u.ac.jp/category/staff/recommend/star-books/",
    "naslov": "教職員（star books) ｜ 明星大学図書館",
-   "sha256": "d4bb2687a428636f21a0b305a0e864b7f48b9eb7c43023628d9a6c33db5cdb98",
+   "sha256": "a2d10e443ad8592184ae1b6ee97764e4eea32f36a492cf86ad8d4f2ab1ea6ba5",
    "pravila": {},
    "sporno": {}
   },
@@ -1292,8 +1292,9 @@
    "naziv": "神戸芸術工科大学",
    "url": "https://www.mlib.kobe-du.ac.jp/bulletin/bulletin_QA.html",
    "naslov": "神戸芸術工科大学紀要「芸術工学」投稿Q&A",
-   "sha256": null,
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT"
+   "sha256": "c8ea55a31adacdc6dbbd6c166cc4945c1c07dcedea18d6a7549d3d587e29c93a",
+   "pravila": {},
+   "sporno": {}
   },
   {
    "id": "jp-the-polytechnic-university-of-japan-sve",
@@ -1602,7 +1603,7 @@
    "naziv": "沖縄科学技術大学院大学",
    "url": "https://www.oist.jp/education/policies-regulations/gs-policies",
    "naslov": "Graduate School Policies | Okinawa Institute of Science and Technology OIST",
-   "sha256": "c2291c82111706647f82b3727f2fb3fd0b6c94f329aeb4e0e09c74c04b7b7969",
+   "sha256": "d3030af548a9854ceda2d648a979f08fd1112986ab4a667ee6713abde88e70dd",
    "pravila": {
     "velicina": {
      "vrijednost": 12,
@@ -1655,7 +1656,7 @@
    "naziv": "沖縄科学技術大学院大学",
    "url": "https://www.oist.jp/ja/education/policies-regulations/gs-policies",
    "naslov": "Graduate School Policies | 沖縄科学技術大学院大学（OIST）",
-   "sha256": "d96c81d988d03f72bbaebc88dcd6b7be6736a887842190ea2fdcd31a45220b8f",
+   "sha256": "06c1fce4fb043b4c81a5d7ea1a7279dce5618e351e2430e0703bff8f2f948e63",
    "pravila": {
     "velicina": {
      "vrijednost": 12,
@@ -2476,8 +2477,71 @@
    "naziv": "岩手医科大学",
    "url": "https://www.iwate-med.ac.jp/wp/wp-content/uploads/2026/09/dd6360cdd84b20ead7372d672a8680e2.pdf",
    "naslov": "学位申請の手引き【博士課程（甲）】",
-   "sha256": null,
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT"
+   "sha256": "35acf027495ad9e8ca1809f05c9ac4e7cf31ca4774b532532b8b1f7f8ac04b2b",
+   "pravila": {},
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Times New Roman",
+       "明朝"
+      ],
+      "citat": "4） 申請書類等は、A4 判縦置きを原則とすること。 5） 申請書類等は、PC 等の電子機器を使用し作成すること。 6） 字体については、原則として日本語は「明朝体」、英字は「Times New Roman",
+      "mjesto": "stranica 6",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "明朝"
+      ],
+      "citat": "2) 1 ページあたりの行数は、原則として 43 行、文字数を 1 行あたり 44 文字とする。 3) 作成は、MS-Word 等ワープロソフトで行うこと。手書きは認めない。 4) 「明朝体",
+      "mjesto": "stranica 11",
+      "nejasno": true
+     }
+    ],
+    "velicina": [
+     {
+      "vrijednost": 10.5,
+      "citat": "5) 矢巾キャンパス事務室の券売機にて審査手数料（５５,０００円）の証紙を購入し貼付すること。 ② 論文目録（学位規程様式４） 提出対象：全員 記載例に従って、 1) 「明朝体」、10.5",
+      "mjesto": "stranica 7",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 12,
+      "citat": "社等からの論文掲載の決定通知（メールを印刷したもの）等 ⑫ 学位論文提出者概要 提出対象：全員 記載例に従って、 1) 「明朝体」、9 ポイントで記載すること。 2) 行間は原則 12",
+      "mjesto": "stranica 10",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 11,
+      "citat": "ページあたりの行数は、原則として 43 行、文字数を 1 行あたり 44 文字とする。 3) 作成は、MS-Word 等ワープロソフトで行うこと。手書きは認めない。 4) 「明朝体」、11",
+      "mjesto": "stranica 11",
+      "nejasno": true
+     }
+    ],
+    "margine": [
+     {
+      "vrijednost": {
+       "gore": 3,
+       "dolje": 2.5,
+       "lijevo": 3,
+       "desno": 3
+      },
+      "citat": "11 ポイントを基本として記載するこ と（フォントにより表記できない文字や記号がある等、事情がある場合はこの限りでない）。 2) 学位論文は A4 判縦置き（余白：上 30mm、下 25mm、左右 30mm",
+      "mjesto": "stranica 8"
+     },
+     {
+      "vrijednost": {
+       "gore": 4,
+       "dolje": 4,
+       "lijevo": 3,
+       "desno": 3
+      },
+      "citat": "11 / 17 ⑬ 論文内容の要旨 提出対象：全員 記載例に従って、 1) 原稿は、A4 判白紙（無地）を縦置きし、余白は「上下 4cm、左右 3cm",
+      "mjesto": "stranica 11"
+     }
+    ]
+   }
   },
   {
    "id": "jp-graduate-school-of-health-care-sciences-jikei-institute-sve",

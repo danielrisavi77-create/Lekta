@@ -1,6 +1,6 @@
 {
  "zemlja": "PT",
- "inacica": 4,
+ "inacica": 5,
  "dokumenti": [
   {
    "id": "pt-atlantico-business-school-sve",
@@ -45,7 +45,7 @@
    "naziv": "Instituto Politécnico da Maia",
    "url": "https://www.ipmaia.pt/pt/viver/estudante-instituicao/normas-teses",
    "naslov": "Normas Gerais de Formatação das Teses",
-   "sha256": "0fd65fa9dabe4497d7331f612e0d14937cebbf68cb45b299e105ba4310a542ed",
+   "sha256": "af0cdcd051e53f9d22fb33f641f8e7d5215d62483f4b602f72cc28b80296cac3",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -592,7 +592,7 @@
    "naziv": "Faculty of Fine Arts",
    "url": "https://sdi.fba.up.pt/biblioteca/investigacao-apoio/estrutura/formatacao-do-trabalho-academico/",
    "naslov": "formatação do trabalho académico – Serviço de Documentação e Informação",
-   "sha256": "873b5fbed046a53e8a04bf6489850d0c11e121f4256b5a32fca316640ebf5db0",
+   "sha256": "1c81a126a9b8e7fdf2bf93b389a9a17f30140408c5c1c36b545094c56ac2d1d3",
    "pravila": {
     "velicina": {
      "vrijednost": 12,
@@ -665,7 +665,7 @@
   },
   {
    "id": "pt-universidade-catolica-portuguesa-fd",
-   "naziv": "Católica | Lisbon School of Law",
+   "naziv": "Lisbon School of Law",
    "url": "https://fd.lisboa.ucp.pt/pt-pt/asset/10656/file",
    "naslov": "Regulamento do Master of Transnational Law",
    "sha256": "9cecc81e85f237b22fa618b4db3bcd79db821366fe789d3c2cfa7dbf548d1caf",
@@ -787,7 +787,7 @@
    "naziv": "Escola Superior de Comunicação Social",
    "url": "https://www.escs.upl.pt/en/investigation/public-communication/submission-guidelines",
    "naslov": "Submission Guidelines | Escola Superior de Comunicação Social",
-   "sha256": "fdc5fec194e59b92fb0520d3ae7d375c32481314e93fc1728448086de32f3f70",
+   "sha256": "0486065f6597fc8a1024595ad105c487ce8a0e36c4d5032c227eb3abeaeadd38",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -953,7 +953,7 @@
      "vrijednost": [
       "Helvetica"
      ],
-     "citat": "for footnotes, the recommended font is Helvetica",
+     "citat": "Font type, colour, and size The recommended font is Helvetica",
      "mjesto": "stranica 8",
      "nejasno": true
     },

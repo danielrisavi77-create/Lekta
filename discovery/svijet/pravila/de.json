@@ -1,6 +1,6 @@
 {
  "zemlja": "DE",
- "inacica": 4,
+ "inacica": 5,
  "dokumenti": [
   {
    "id": "de-hochschule-fur-musik-franz-liszt-weimar-sve",
@@ -95,7 +95,7 @@
    "naziv": "Ludwig-Maximilians-Universität München",
    "url": "https://www.sprachlit.lmu.de/avl/de/studium/hinweise-zum-lesen-und-schreiben/",
    "naslov": "Hinweise zum Lesen und Schreiben - Institut für Allgemeine und Vergleichende Literaturwissenschaft - LMU München",
-   "sha256": "1dcc6b672cfad528698f3dc01d1396b4982baca952bf9023c27d4c366c59b0b9",
+   "sha256": "a2fa465f49196c91829b6bcf2ca613d55f282298a2eccf160cb20dbf041351b9",
    "pravila": {
     "velicina": {
      "vrijednost": 12,
@@ -134,7 +134,7 @@
    "naziv": "Faculty of Catholic Theology",
    "url": "https://www.kaththeol.lmu.de/de/ueber-uns/lehrstuehle-und-professuren/professur-fuer-bayerische-kirchengeschichte/hinweise-zur-form-wissenschaftlicher-arbeiten/",
    "naslov": "Hinweise zur Form wissenschaftlicher Arbeiten - Katholisch-Theologische Fakultät - LMU München",
-   "sha256": "a00829d4e27dd87277686ce1c3cfc651b63107bbf05a6d91bf2c301e264c37d5",
+   "sha256": "bee7ad0358e5d5331c09fa4a921f10133a7c1daced76a77267c27cdff5413644",
    "pravila": {},
    "sporno": {
     "font": [
@@ -312,23 +312,8 @@
    "naziv": "Philosophische Fakultät und Fachbereich Theologie",
    "url": "https://www.paedagogik.phil.fau.de/glossary/masterarbeit-formale-gestaltung/",
    "naslov": "Masterarbeit - formale Gestaltung - Institut für Pädagogik",
-   "sha256": "1a6756aaca1380ee29e829bdc84e389fabaee86271fed9a95feb9d9e12bffa0c",
-   "pravila": {
-    "font": {
-     "vrijednost": [
-      "Arial"
-     ],
-     "citat": "Achtung: Schriftart/-größe grundsätzlich Arial",
-     "mjesto": "odlomak 33",
-     "nejasno": true
-    },
-    "velicina": {
-     "vrijednost": 12,
-     "citat": "Achtung: Schriftart/-größe grundsätzlich Arial 12",
-     "mjesto": "odlomak 33",
-     "nejasno": true
-    }
-   },
+   "sha256": "6967147c74bfe0c3b05bf277d9666f17542565a6c1b438004dcebef53b6b9012",
+   "pravila": {},
    "sporno": {}
   },
   {
@@ -336,23 +321,8 @@
    "naziv": "Philosophische Fakultät und Fachbereich Theologie",
    "url": "https://www.paedagogik.phil.fau.de/glossary/hausarbeiten-formale-aspekte/",
    "naslov": "Hausarbeiten - formale Aspekte - Institut für Pädagogik",
-   "sha256": "d9fc64bc80a69c4174b6cff66146bcec5f216c3df6f370e6988d27bdef144d09",
-   "pravila": {
-    "font": {
-     "vrijednost": [
-      "Arial"
-     ],
-     "citat": "Times oder Arial",
-     "mjesto": "odlomak 26",
-     "nejasno": true
-    },
-    "velicina": {
-     "vrijednost": 12,
-     "citat": "Schriftgröße 12 Punkt",
-     "mjesto": "odlomak 26",
-     "nejasno": true
-    }
-   },
+   "sha256": "4d086c2ebc5c6c31abf16cf320ccede651315018327de94c7c6ec9964fd75f87",
+   "pravila": {},
    "sporno": {}
   },
   {
@@ -360,23 +330,8 @@
    "naziv": "Philosophische Fakultät und Fachbereich Theologie",
    "url": "https://www.paedagogik.phil.fau.de/glossary/bachelorarbeit-formale-gestaltung/",
    "naslov": "Bachelorarbeit - formale Gestaltung - Institut für Pädagogik",
-   "sha256": "6f400dbcca7574aa173e9d31162637f9bdc8d55cb95641f01ef3ef846b74a9dc",
-   "pravila": {
-    "font": {
-     "vrijednost": [
-      "Arial"
-     ],
-     "citat": "Achtung: Schriftart/-größe grundsätzlich Arial",
-     "mjesto": "odlomak 33",
-     "nejasno": true
-    },
-    "velicina": {
-     "vrijednost": 12,
-     "citat": "Achtung: Schriftart/-größe grundsätzlich Arial 12",
-     "mjesto": "odlomak 33",
-     "nejasno": true
-    }
-   },
+   "sha256": "42ff378d95c716dd964ca1a2baf720a9435c391741beccc7ff8e44aeb6c18c10",
+   "pravila": {},
    "sporno": {}
   },
   {
@@ -979,7 +934,7 @@
    "naziv": "Otto-von-Guericke-Universität Magdeburg",
    "url": "https://www.cult-eng.ovgu.de/Abschlussarbeiten/Hinweise+zum+wissenschaftlichen+Arbeiten.html",
    "naslov": "Cultural Engineering - Hinweise zum wissenschaftlichen Arbeiten",
-   "sha256": "9387ec9737a32a4cf34a7d65ebef3e6e063e450f61426a50ec578bb90c94a913",
+   "sha256": "19d6019294bb1821834f29791b3935bc1801d373c4428c6b44a8afa4563af903",
    "pravila": {},
    "sporno": {}
   },
@@ -1249,7 +1204,7 @@
    "naziv": "Philosophische Fakultät",
    "url": "https://slavistik.phil-fak.uni-koeln.de/studium/hausarbeiten",
    "naslov": "Handreichung zum Erstellen von Seminar- und Abschlussarbeiten",
-   "sha256": "24c846d5ea81ceded4447030ca3d273d52c54ba3d14dc0b5edb250e07c39bfec",
+   "sha256": "34481747056f56d589b46dba07e30dda52a0867fa2277d1c3d41e2bc12a86a58",
    "pravila": {},
    "sporno": {
     "font": [
@@ -1290,7 +1245,7 @@
    "naziv": "Philosophische Fakultät",
    "url": "https://slavistik.phil-fak.uni-koeln.de/en/studium/hausarbeiten",
    "naslov": "Handreichung zum Erstellen von Seminar- und Abschlussarbeiten",
-   "sha256": "70e8032b58695d7c94a4c341ac049b54fc1f17adaf0f7e87537c4260f61662ee",
+   "sha256": "429d19a4b609c8199decd188cf181229607d46baf7008e82886ef4f6520a67d7",
    "pravila": {},
    "sporno": {
     "font": [
@@ -2543,6 +2498,12 @@
      "mjesto": "stranica 7",
      "nejasno": true
     },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "bottom: 2 cm ▪ Font: Times New Roman ▪ Font size: 12 pt (headline font size may differ) ▪ Line spacing: 1.5",
+     "mjesto": "stranica 7",
+     "nejasno": true
+    },
     "margine": {
      "vrijednost": {
       "gore": 2,
@@ -2554,22 +2515,7 @@
      "mjesto": "stranica 7"
     }
    },
-   "sporno": {
-    "prored": [
-     {
-      "vrijednost": 1.5,
-      "citat": "bottom: 2 cm ▪ Font: Times New Roman ▪ Font size: 12 pt (headline font size may differ) ▪ Line spacing: 1.5",
-      "mjesto": "stranica 7",
-      "nejasno": true
-     },
-     {
-      "vrijednost": 1,
-      "citat": "bibliography and appendix - consecutive Arabic numerals ▪ Footnotes: – Font size: 10 pt – Line spacing: 1",
-      "mjesto": "stranica 7",
-      "nejasno": true
-     }
-    ]
-   }
+   "sporno": {}
   },
   {
    "id": "de-technische-universitat-munchen-mgt",
@@ -2770,25 +2716,18 @@
      "nejasno": true
     },
     "velicina": {
-     "vrijednost": 10,
-     "citat": "Font Times New Roman, 12 pt  Line spacing and text alignment 1.5, justified  Footnotes Font size: 10",
+     "vrijednost": 12,
+     "citat": "Technische Universität München Formatting  Margins 2.5 cm  Font Times New Roman, 12",
+     "mjesto": "stranica 13",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Universität München Formatting  Margins 2.5 cm  Font Times New Roman, 12 pt  Line spacing and text alignment 1.5",
      "mjesto": "stranica 13"
     }
    },
-   "sporno": {
-    "prored": [
-     {
-      "vrijednost": 1.5,
-      "citat": "Universität München Formatting  Margins 2.5 cm  Font Times New Roman, 12 pt  Line spacing and text alignment 1.5",
-      "mjesto": "stranica 13"
-     },
-     {
-      "vrijednost": 1,
-      "citat": "12 pt  Line spacing and text alignment 1.5, justified  Footnotes Font size: 10 pt Line spacing: 1.0",
-      "mjesto": "stranica 13"
-     }
-    ]
-   }
+   "sporno": {}
   },
   {
    "id": "de-technische-hochschule-deggendorf-sve",
@@ -3505,16 +3444,7 @@
    "url": "https://www.bwl.uni-mannheim.de/media/Lehrstuehle/bwl/Ruenzi/Lehre/Thesis_Guidelines/Thesis_Guidelines_20260601.pdf",
    "naslov": "Leitfaden (PDF, 343 kB)",
    "sha256": "52da9213f7921d64bfc8b609e09df444fc3f3398e9649882eb2f1341e192c3aa",
-   "pravila": {
-    "font": {
-     "vrijednost": [
-      "Arial"
-     ],
-     "citat": "- Font: Arial",
-     "mjesto": "stranica 1",
-     "nejasno": true
-    }
-   },
+   "pravila": {},
    "sporno": {}
   },
   {
@@ -3630,11 +3560,11 @@
    "pravila": {
     "font": {
      "vrijednost": [
-      "Garamond",
-      "Times New Roman"
+      "Arial"
      ],
-     "citat": "examiners)  Font sizes: text 12-point / footnotes (and longer quotations) 10-point for Times New Roman or Garamond",
-     "mjesto": "stranica 2"
+     "citat": "(and longer quotations) 10-point for Times New Roman or Garamond (sans serif fonts like Arial",
+     "mjesto": "stranica 2",
+     "nejasno": true
     },
     "velicina": {
      "vrijednost": 12,
@@ -3701,7 +3631,7 @@
    "naziv": "Justus-Liebig-Universität Gießen",
    "url": "https://www.uni-giessen.de/de/fbz/fb05/germanistik/institut/ord_studienhandbuch/tabulatore/tab_thesis_und_praktikumsinformationen_ba_ma/inh_leitfaden_zur_ma_thesis",
    "naslov": "Leitfaden zur MA-Thesis — Institut für Germanistik",
-   "sha256": "b41e2fa6471ea8de0d8450f1320944ac850b82a520f191fb2e67ea95316b2905",
+   "sha256": "3e858be632c54fffb04d1166b256566d97b7e6979442596e1c5cac14d190b413",
    "pravila": {},
    "sporno": {}
   },
@@ -3710,7 +3640,7 @@
    "naziv": "Justus-Liebig-Universität Gießen",
    "url": "https://www.uni-giessen.de/de/fbz/fb05/germanistik/institut/ord_studienhandbuch/tabulatore/tab_thesis_und_praktikumsinformationen_ba_ma/inh_leitfaden_zur_ma_thesis/tab_leitfaden",
    "naslov": "Leitfaden — Institut für Germanistik",
-   "sha256": "5b0bb81c7ef2b05c5953ed9db8026e5e4f55b1f0401c5383b65b756be887f8fd",
+   "sha256": "10c5cffd54c777dd34e77e40b5088e708c209642817e6d60ed9c950db0addea6",
    "pravila": {},
    "sporno": {}
   },
@@ -5973,7 +5903,7 @@
    "naziv": "Rheinisch-Westfälische Technische Hochschule Aachen",
    "url": "https://www.kt.rwth-aachen.de/cms/kt/studium/~nzcom/Richtlinien-fuer-Abschlussarbeiten/",
    "naslov": "Richtlinien für Abschlussarbeiten | Institut für Katholische Theologie | RWTH Aachen University | DE",
-   "sha256": "52fc9414d268802c9a138266bea67ea2a9c21f7389854914d1c120fe9ce0c669",
+   "sha256": "602b92845bed76358879ae779513534233d8b7ed889af901b8bffee9637bc9c0",
    "pravila": {},
    "sporno": {}
   },
@@ -5982,7 +5912,7 @@
    "naziv": "Rheinisch-Westfälische Technische Hochschule Aachen",
    "url": "https://www.kt.rwth-aachen.de/cms/kt/studium/~nzcom/richtlinien-fuer-abschlussarbeiten/",
    "naslov": "Richtlinien für Abschlussarbeiten | Institut für Katholische Theologie | RWTH Aachen University | DE",
-   "sha256": "330d5ce5d021b6b6306adf402a57a802b7e7d69d9577f9bc77585ae0ed7170f2",
+   "sha256": "6b0028eb44a9efb61aa7a3a8e1aae54606bf96a9babab5284af5d5fb67f16a2e",
    "pravila": {},
    "sporno": {}
   },
@@ -6088,6 +6018,11 @@
      "mjesto": "stranica 4",
      "nejasno": true
     },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Font size: running text: 12",
+     "mjesto": "stranica 4"
+    },
     "margine": {
      "vrijednost": {
       "gore": 2,
@@ -6099,20 +6034,7 @@
      "mjesto": "stranica 4"
     }
    },
-   "sporno": {
-    "velicina": [
-     {
-      "vrijednost": 12,
-      "citat": "Font size: running text: 12",
-      "mjesto": "stranica 4"
-     },
-     {
-      "vrijednost": 10,
-      "citat": "Font size: running text: 12 pt Footnotes: 10 pt",
-      "mjesto": "stranica 4"
-     }
-    ]
-   }
+   "sporno": {}
   },
   {
    "id": "de-hochschule-fur-angewandte-wissenschaften-landshut-sve",

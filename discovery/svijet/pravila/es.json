@@ -1,6 +1,6 @@
 {
  "zemlja": "ES",
- "inacica": 4,
+ "inacica": 5,
  "dokumenti": [
   {
    "id": "es-universidad-de-oviedo-biologia",
@@ -1116,7 +1116,7 @@
    "naziv": "Universidad Nacional de Educación a Distancia",
    "url": "https://www.uned.es/universidad/pdf/GuiasAsignaturasGrados/PDFGuiaPublica?codigoAsignatura=66034041&curso=2027&codigoTitulacion=6603&language=es&esMaster=false",
    "naslov": "Abrir pdf guía de TRABAJO FIN DE GRADO (TRABAJO SOCIAL) (Ventana nueva)",
-   "sha256": "c9fa0d417e01fc11fa19991fc925b7abecebee73be6c3df34d7351f31ddee023",
+   "sha256": "b63e54e8bc7bf897c49c8b75aec78d14e95815a252df63f22ace5daf0253545b",
    "pravila": {},
    "sporno": {}
   },
@@ -1125,7 +1125,7 @@
    "naziv": "Universidad Nacional de Educación a Distancia",
    "url": "https://www.uned.es/universidad/pdf/GuiasAsignaturasGrados/PDFGuiaPublica?codigoAsignatura=62014260&curso=2027&codigoTitulacion=6201&language=es&esMaster=false",
    "naslov": "Abrir pdf guía de TRABAJO FIN DE GRADO (PSICOLOGÍA) (Ventana nueva)",
-   "sha256": "8c5cd46d6527fdd9738226fe85a53626b2e4931cc0553076aff2e95efc426a5f",
+   "sha256": "ad2d86d5f42e101eddb62c7defdf6443a3ef780dcf177445593a4044e5fbbaf7",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -1149,7 +1149,7 @@
    "naziv": "Universidad Nacional de Educación a Distancia",
    "url": "https://www.uned.es/universidad/pdf/GuiasAsignaturasGrados/PDFGuiaPublica?codigoAsignatura=62014260&curso=2025&codigoTitulacion=6201&language=es&esMaster=false",
    "naslov": "Abrir pdf guía de TRABAJO FIN DE GRADO (PSICOLOGÍA) (Ventana nueva)",
-   "sha256": "c2716f83a8fa9eb7109392b1f85def646624f8884409b6bbddf9ffa663223824",
+   "sha256": "1bcaccf8f6ac5857caeb6745b634d1ac87f25ed8ab0d500f263d4d479c98a96e",
    "pravila": {
     "font": {
      "vrijednost": [
@@ -1881,23 +1881,7 @@
    "url": "https://eseiaat.upc.edu/en/current-course/final-thesis/annexes/eng-annex-vi-master-thesis-report-template.docx",
    "naslov": "eng-annex-vi-master-thesis-report-template.docx",
    "sha256": "672bd796faadc637abb6e12d5d0a5ac191990c6dd936cc66e1660e18c5444475",
-   "pravila": {
-    "font": {
-     "vrijednost": [
-      "Arial",
-      "Times New Roman"
-     ],
-     "citat": "it includes (budget, appendices, terms of reference and/or technical sheets) should be in Times New Roman or Arial",
-     "mjesto": "odlomak 35",
-     "nejasno": true
-    },
-    "velicina": {
-     "vrijednost": 11,
-     "citat": "it includes (budget, appendices, terms of reference and/or technical sheets) should be in Times New Roman or Arial, 11",
-     "mjesto": "odlomak 35",
-     "nejasno": true
-    }
-   },
+   "pravila": {},
    "sporno": {},
    "izPredloska": {
     "font": [
@@ -1912,23 +1896,7 @@
    "url": "https://eseiaat.upc.edu/en/current-course/final-thesis/annexes/eng-annex-vi-bachelor-thesis-report-template.docx",
    "naslov": "eng-annex-vi-bachelor-thesis-report-template.docx",
    "sha256": "d724a5903f6891a459c74ce40bdf6ae79ede012d6673a4b9a88a29063b196af4",
-   "pravila": {
-    "font": {
-     "vrijednost": [
-      "Arial",
-      "Times New Roman"
-     ],
-     "citat": "it includes (budget, appendices, terms of reference and/or technical sheets) should be in Times New Roman or Arial",
-     "mjesto": "odlomak 53",
-     "nejasno": true
-    },
-    "velicina": {
-     "vrijednost": 11,
-     "citat": "it includes (budget, appendices, terms of reference and/or technical sheets) should be in Times New Roman or Arial, 11",
-     "mjesto": "odlomak 53",
-     "nejasno": true
-    }
-   },
+   "pravila": {},
    "sporno": {},
    "izPredloska": {
     "font": [
@@ -1942,15 +1910,16 @@
    "naziv": "Universidad Politécnica de Madrid",
    "url": "https://www.upm.es/Estudiantes/Estudios_Titulaciones/Estudios_Doctorado/Tesis/NormasRedaccionTesis",
    "naslov": "Universidad Politécnica de Madrid",
-   "sha256": null,
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT"
+   "sha256": "f0d1eee69f8a69844ec30cf9aadff89ca75637b78d2af25639a3397758764f0e",
+   "pravila": {},
+   "sporno": {}
   },
   {
    "id": "es-universidad-de-cadiz-sve",
    "naziv": "Universidad de Cádiz",
    "url": "https://biblioguias.uca.es/subjects/guide.php?subject=TFG",
    "naslov": "Guía Trabajo Fin de Grado / Fin de Máster - Biblioteca UCA",
-   "sha256": "e32edaf1ddfc7da2c8d28c4711b898b72a8fa291d4a1ae86e1393511fd2d8d60",
+   "sha256": "aa2f0f1c80d084f7bc70ee8e0f366d6602ff72b590b586d66ba2636dc7ad93d2",
    "pravila": {},
    "sporno": {}
   },
@@ -1959,7 +1928,7 @@
    "naziv": "Universidad de Cádiz",
    "url": "https://biblioguias.uca.es/subjects/guide.php?subject=formatos",
    "naslov": "Guía de Formatos y Gestores Bibliográficos - Biblioteca UCA",
-   "sha256": "5701359b03a0befa466656a71056fdcc984b0f540c9f17883fb87ffcd4103936",
+   "sha256": "515e387a800d6a0c5cdccc6a605ce3b1bdcd5aa9a2d0e45ce1377f900f230827",
    "pravila": {},
    "sporno": {}
   },
@@ -2751,7 +2720,7 @@
    "naziv": "Universidad de Granada",
    "url": "https://grados.ugr.es/ramas/ciencias-salud/grado-terapia-ocupacional/trabajo-fin-grado/guia-docente",
    "naslov": "Guía docente de Trabajo Fin de Grado (2431199) | Grados UGR",
-   "sha256": "74885f9221aa7f5260e59d4595ca6fe87157d77e2bc217d13820f273bd577e29",
+   "sha256": "4ef6d4234e505fe1e9d6cf17f504c2f276910415fdae194b26b0383d142e907a",
    "pravila": {
     "velicina": {
      "vrijednost": 12,
@@ -2786,7 +2755,7 @@
    "naziv": "Universidad de Granada",
    "url": "https://grados.ugr.es/ramas/ciencias-salud/grado-fisioterapia/trabajo-fin-grado/guia-docente",
    "naslov": "Guía docente de Trabajo Fin de Grado (2411199) | Grados UGR",
-   "sha256": "c600ec01e9ff3c5001d7b8063b25afb2aca7ff7246dd89d7614512db1a871f19",
+   "sha256": "02921ced656146bde04c7caf2c2e9cf013518ad47edd22e8cf79d94ac79c340d",
    "pravila": {
     "velicina": {
      "vrijednost": 12,
@@ -2844,7 +2813,7 @@
    "naziv": "Facultad de Ciencias de la Salud",
    "url": "https://cienciasdelasalud.ugr.es/docencia/grados/grado-terapia-ocupacional/trabajo-fin-grado/11/guia-docente",
    "naslov": "Guía docente de Trabajo Fin de Grado (2431199) | Facultad de Ciencias de la Salud",
-   "sha256": "bbaa7ab44d9bdad7afb19f5bfdd1b54951e38940dde3e68a79d3c0a8ab418a8e",
+   "sha256": "37d622ae66be64fe65592d9c809a2d4e1ef1f5cd5d0c165c9f5a987c47dc256a",
    "pravila": {
     "velicina": {
      "vrijednost": 12,
@@ -3111,7 +3080,7 @@
    "naziv": "Facultad de Trabajo Social",
    "url": "https://trabajosocial.ugr.es/docencia/grados/grado-trabajo-social/trabajo-fin-grado/11/guia-docente",
    "naslov": "Guía docente de Trabajo Fin de Grado (2491199) | Facultad de Trabajo Social",
-   "sha256": "ce1437b04f9d248d7ab974a893fe06587e0095a0bc4db8f4022efd9b02183559",
+   "sha256": "84c3142eae74778259741c9af96c2cd3229250d13c413c4bd2945bb697d961f5",
    "pravila": {},
    "sporno": {
     "font": [
@@ -3433,8 +3402,42 @@
    "naziv": "Universidad de La Rioja",
    "url": "https://dialnet.unirioja.es/descarga/libro/1021976.pdf",
    "naslov": "Texto Completo Libro ( pdf ) Descargar el libro \"El Trabajo de Fin de Grado. Guía práctica y de apoyo para estudiantes y tutores/as: Facultad de Letras y de la ",
-   "sha256": null,
-   "zapreka": "mreža: ECONNRESET"
+   "sha256": "b90aab05d61ae921e1e83f178e1f6c5e3a26cc14edf6d015a838bfc8d8640229",
+   "pravila": {},
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "formato estándar:  Tipo y tamaño de fuente: el documento se presentará con tipo de letra Arial",
+      "mjesto": "stranica 36",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": " Tipo y tamaño de fuente: el documento se presentará con tipo de letra Arial 11 puntos o Times New Roman",
+      "mjesto": "stranica 36",
+      "nejasno": true
+     }
+    ],
+    "velicina": [
+     {
+      "vrijednost": 11,
+      "citat": "formato estándar:  Tipo y tamaño de fuente: el documento se presentará con tipo de letra Arial 11",
+      "mjesto": "stranica 36",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 12,
+      "citat": " Tipo y tamaño de fuente: el documento se presentará con tipo de letra Arial 11 puntos o Times New Roman 12",
+      "mjesto": "stranica 36",
+      "nejasno": true
+     }
+    ]
+   }
   },
   {
    "id": "es-facultad-padre-osso-sve",
