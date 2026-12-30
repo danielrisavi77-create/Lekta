@@ -1,3 +1,5 @@
+import { localBibliographyOrder } from '../repair/bibliography-order.ts';
+import {recoverChapters} from '../analysis/chapter-recovery';
 // src/ui/repair-items.ts
 //
 // Cista izvedba RepairableItem[] iz rezultata analize + profila (Opcija A: nudi popravak
@@ -5,6 +7,7 @@
 // ISKLJUCIVO iz PROFILA (currentProfile().p), nikad hardkodirano. Bez DOM-a i bez globalnog
 // stanja -> testabilno; app.ts ga samo poziva i mountira rezultat (uz paywall gating).
 
+import { chapterTargets } from '../analysis/chapter-sequence';
 import { TOC_FIELD_LIVE, tocFieldAnchor } from './toc-offer';
 import type { RepairableItem } from './repair-panel';
 import { fontParams, sizeParams, withAnalysisAccepted } from './repair-accepted-values';
@@ -726,12 +729,28 @@ export function headingStructureRepairableItem(result: any, profile: any): Repai
     candidates?: HeadingCandidate[];
     warnings?: HeadingStructureWarning[];
   } | undefined;
-  const candidates = Array.isArray(structure?.candidates) ? structure.candidates : [];
+  let candidates = Array.isArray(structure?.candidates) ? structure.candidates : [];
   const numberingPlan = result?.details?.headingNumberingPlan as HeadingNumberingPlan | null | undefined;
-  if (!candidates.length && !numberingPlan?.mappings?.length) return [];
+
   const rules = profile?.headingRules || {};
   const sizeSpecified = Number.isFinite(Number(rules.size));
   const alignSpecified = String(rules.align || '') === 'left';
+  const reported = result?.issues?.find((i:{title:string})=>i.title==='Neki naslovi možda nisu označeni Word stilom')?.paragraphs;
+  const rows = result?.preview?.paragraphs;
+  const scoped = !numberingPlan && Array.isArray(reported) && reported.length && Array.isArray(rows)
+    ? chapterTargets(rows,candidates,reported,rules.maxLevel || 3) : undefined;
+  if (scoped) candidates = scoped.selected;
+  const jumps=result?.issues?.find((i:{title:string})=>i.title==='Naslovi preskaču razinu hijerarhije')?.paragraphs;
+  const badNumbers=result?.issues?.find((i:{title:string})=>i.title==='Numeriranje naslova nije dosljedno')?.paragraphs;
+  const recovery=!numberingPlan && !result.preview?.truncated && Array.isArray(rows) &&
+    (badNumbers?.length || jumps?.length || (scoped && !candidates.length))
+    ? recoverChapters(rows,reported??[],jumps??[],rules.maxLevel || profile?.maxDecimalLevels || 3,badNumbers??[]) : [];
+  if (recovery.length || (jumps?.length || badNumbers?.length) && !numberingPlan) {
+    candidates = [...new Map([...(scoped?.selected??[]),...recovery].map(c=>[c.paragraphIndex,c])).values()];
+  }
+  if (!candidates.length && !numberingPlan?.mappings?.length) return [];
+  const automatic = !recovery.length && profile?.statusKey === 'generic' && !profile?.definitionId && !rules.numbering &&
+    !result.preview?.truncated && !result.details?.academicContext?.documentKind?.limited ? scoped?.numbering : undefined;
   const targets = numberingPlan
     ? numberingPlan.mappings.filter((mapping) => mapping.selectedByDefault).map((mapping) => ({
         paragraphIndex: mapping.paragraphIndex,
@@ -749,7 +768,8 @@ export function headingStructureRepairableItem(result: any, profile: any): Repai
         paragraphIndex: candidate.paragraphIndex,
         anchorText: candidate.text,
         level: candidate.proposedLevel,
-        numbered: candidate.numbered,
+        numbered: scoped ? !!automatic : candidate.numbered,
+        ...(automatic ? {removeManualNumbering:true} : {}),
         clearDirectFont: sizeSpecified,
         clearDirectSize: sizeSpecified,
         clearDirectAlignment: alignSpecified,
@@ -759,12 +779,12 @@ export function headingStructureRepairableItem(result: any, profile: any): Repai
     ? pageBreak.map(Number).filter((level: number) => Number.isInteger(level) && level >= 1 && level <= 9)
     : pageBreak === true ? [1] : [];
   const numberingRule = headingNumberingRules(rules.numbering);
-  const numbering = numberingRule ?? undefined;
+  const numbering = recovery.length ? undefined : numberingRule ?? automatic;
   const assistedNumbering = numberingPlan != null && numbering != null;
   return [{
     ruleId: 'heading-structure-universal',
     fixerId: 'heading-style-fixer',
-    label: 'Ručno oblikovani naslovi: primijeni Heading stilove',
+    label: recovery.length ? 'Uskladi razine naslova uz postojeće brojeve' : automatic ? 'Primijeni stilove i pretvori postojeći niz u Wordovo numeriranje' : 'Ručno oblikovani naslovi: primijeni Heading stilove',
     params: { targets, options: { pageBreakLevels, ...(numbering ? { numbering } : {}) } },
     // Prazan `targets` je slao zahtjev bez mete (`invalid-params`); tests/repair-net.test.ts.
     violated: targets.length > 0,
@@ -774,7 +794,9 @@ export function headingStructureRepairableItem(result: any, profile: any): Repai
     headingWarnings: Array.isArray(structure?.warnings) ? structure.warnings : [],
     // Uklanjanje rucnog broja iz naslova mijenja vidljivi tekst: uvijek trazi potvrdu, i kad je svaki kandidat 'high'.
     requiresConfirmation: assistedNumbering || targets.some((target) => 'removeManualNumbering' in target && target.removeManualNumbering === true) || candidates.some((candidate) => candidate.confidence !== 'high'),
-    confirmationText: assistedNumbering
+    confirmationText: automatic
+      ? 'Potvrdi pretvorbu svih ručnih brojeva u Wordovo numeriranje istog slijeda. Promjena izbora zadržava izvorne brojeve u tekstu.'
+      : assistedNumbering
       ? `Potvrdi plan numeriranja: ${numberingPlan.summary.numbered} numeriranih i ${numberingPlan.summary.unnumbered} nenumeriranih naslova, ${numberingPlan.summary.removeManualPrefixes} ručnih prefiksa bit će uklonjeno iz teksta naslova. Word će generirati brojeve kroz numbering.xml.`
       : 'Odabrani odlomci dobit će Word Heading stilove. Tekst se ne mijenja, ali se mogu ukloniti direktni font, veličina ili poravnanje koji nadjačavaju stil.',
   }];
@@ -1495,7 +1517,7 @@ export function bibliographyRepairableItem(result: any, profile: any): Repairabl
     const order = rules.sort === 'alphabetical'
       // Kljuc MORA biti isti kao u bodovanoj provjeri "Abecedni poredak literature" (`sortKey`, prvi
       // autor); `fields.authors || rawText` je fixeru davao redoslijed koji je provjera odmah obarala.
-      ? entries.slice().filter((entry: any) => selectedIds.has(String(entry.id))).sort((a: any, b: any) => String(a.sortKey || a.fields?.authors || a.rawText).localeCompare(String(b.sortKey || b.fields?.authors || b.rawText), 'hr')).map((entry: any) => String(entry.id))
+      ? localBibliographyOrder(entries.filter((entry: any) => selectedIds.has(String(entry.id))))
       : undefined;
     return {
       version: 1,
@@ -1673,6 +1695,7 @@ export function introSectionItem(result: any, profile: any): RepairableItem[] {
   const sections = result?.details?.sections;
   if (!Array.isArray(sections) || !sections.length) return [];
   // Isti izracun kao fixer: sto on ne moze izvesti bez gubitka autorova teksta, ne nudi se.
+  const existing = result?.details?.sectionStructure?.numberingMode === 'existing-intro';
   const stanje = result?.details?.sectionStructure?.introNumbering;
   if (stanje === 'blocked' || stanje === 'done') return [];
   const bezBrojeva = (result?.checks ?? []).some((check: AnalyzedCheck) => check.title === 'Brojevi stranica' && check.status === 'fail');
@@ -1693,7 +1716,7 @@ export function introSectionItem(result: any, profile: any): RepairableItem[] {
     {
       ruleId: 'section-insert-intro',
       fixerId: 'section-insert-fixer',
-      label: 'Numeriranje od Uvoda: umetni prijelom sekcije (rimski/arapski, naslovnica bez broja)',
+      label: existing ? 'Numeriranje od Uvoda u postojećoj sekciji' : 'Numeriranje od Uvoda: umetni prijelom sekcije (rimski/arapski, naslovnica bez broja)',
       params: { target: { introParagraphIndex: introIdx, align } },
       violated,
       // Isti checkId kao pageNumberingRepairableItem (K4): ovo je ALTERNATIVNI put za isti nalaz
@@ -1701,7 +1724,7 @@ export function introSectionItem(result: any, profile: any): RepairableItem[] {
       // nema upotrebljiv split sekcija. Bar jedan od dva (nikad oba) zavrsi u items[].
       matchKeys: [CHECK_TITLE['page-number-start'], CHECK_TITLE['page-number-scheme'], ...(shema ? ['Brojevi stranica'] : [])],
       requiresConfirmation: true,
-      confirmationText:
+      confirmationText: existing ? 'Dodaj broj na prvu i ostale stranice sekcije Uvoda. Prednje sekcije i prijelomi ostaju kakvi jesu.' :
         (profile.checkPageNumberScheme === true ? '' : 'Rimski brojevi dodatna su mogućnost. Profil propisuje samo početak numeriranja od Uvoda. ') +
         `Umetnut ćemo prijelom sekcije neposredno prije ${introIdx}. odlomka (Uvod). ` +
         'Prednji listovi (naslovnica, sažetak, sadržaj) dobivaju rimske brojeve, glavni tekst od Uvoda arapske od 1, ' +
@@ -1720,16 +1743,21 @@ export function pageNumberInsertItem(result: any, profile: any): RepairableItem[
   if (!missing || result?.details?.sectionStructure?.pageNumberInsert !== 'ready') return [];
   if (introSectionRepairableItem(result, profile).length) return [];
   const align = resolvePageNumberAlign(profile);
+  const placeholder = result.details.sectionStructure.numberingMode === 'placeholder';
+  const showFirst = result.details.sectionStructure.canShowFirst && result.stats?.sections === 1 && result.stats?.words <= 300 &&
+    result.stats?.headings === 0 && result.details.titlePageIndices?.length === 0 && !result.details.introParagraphIndex;
   const gdje = { left: 'lijevo', center: 'u sredinu', right: 'desno' }[align];
   return [{
     ruleId: 'page-number-insert',
     fixerId: 'section-insert-fixer',
     label: 'Dodaj brojeve stranica',
-    params: { target: { introParagraphIndex: 0, align, continuous: true } },
+    params: { target: { introParagraphIndex: 0, align, continuous: true, ...(showFirst ? {showFirst:true} : {}) } },
     violated: true,
     matchKeys: ['Brojevi stranica'],
     requiresConfirmation: true,
-    confirmationText: `Broj stranice dodajemo u podnožje, ${gdje}. Naslovnica ostaje bez broja, a postojeći tekst zaglavlja i podnožja se ne mijenja.`,
+    confirmationText: placeholder ? 'Zamijeni završnu oznaku 0 uz broj stranice poljem PAGE. Postojeći tekst ostaje na mjestu.' :
+      showFirst ? 'Potvrdi da rad nema zasebnu naslovnicu i da broj treba prikazati već na prvoj stranici.' :
+      `Broj stranice dodajemo u podnožje, ${gdje}. Naslovnica ostaje bez broja, a postojeći tekst zaglavlja i podnožja se ne mijenja.`,
   }];
 }
 
@@ -1835,4 +1863,12 @@ export function pickTargetItem(
 ): RepairableItem | undefined {
   if (!matchKeys?.length) return undefined;
   return items.find((item) => item.matchKeys?.some((key) => matchKeys.includes(key)));
+}
+
+export function tableLayoutRepairableItem(result:any):RepairableItem[] {
+  const targets=result?.details?.tableLayoutTargets;
+  if(!Array.isArray(targets) || !targets.length) return [];
+  return [{ruleId:'table-caption-layout',fixerId:'paragraph-spacing-fixer',
+    label:'Zadrži postojeće naslove uz tablice pri prijelomu stranice',
+    params:{tableLayoutTargets:targets},violated:false,recommended:true}];
 }

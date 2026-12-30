@@ -1,0 +1,135 @@
+Master [1ou 2] en Sciences de l’éducation Parcours [nom du parcours]Master [1ou 2] en Sciences de l’éducation Parcours [nom du parcours]
+
+Master [1ou 2] en Sciences de l’éducation 
+
+Parcours [nom du parcours]
+
+Master [1ou 2] en Sciences de l’éducation 
+
+Parcours [nom du parcours]
+
+[Ici titre du mémoire][Ici sous-titre éventuel du mémoire][Ici titre du mémoire][Ici sous-titre éventuel du mémoire]
+
+[Ici titre du mémoire]
+
+[Ici sous-titre éventuel du mémoire]
+
+[Ici titre du mémoire]
+
+[Ici sous-titre éventuel du mémoire]
+
+soutenu par[Prénom et Nom]N° étudiantle [date jj mois aaaa]soutenu par[Prénom et Nom]N° étudiantle [date jj mois aaaa]
+
+soutenu par
+
+[Prénom et Nom]
+
+N° étudiant
+
+le [date jj mois aaaa]
+
+soutenu par
+
+[Prénom et Nom]
+
+N° étudiant
+
+le [date jj mois aaaa]
+
+en présence du jury de soutenance composée de : [Taper prénom +nom], directeur/directrice de mémoire[Taper prénom +nom], membre du jury[Taper prénom +nom], membre du jury en présence du jury de soutenance composée de : [Taper prénom +nom], directeur/directrice de mémoire[Taper prénom +nom], membre du jury[Taper prénom +nom], membre du jury 
+
+en présence du jury de soutenance composée de :
+
+ [Taper prénom +nom], directeur/directrice de mémoire
+
+[Taper prénom +nom], membre du jury
+
+[Taper prénom +nom], membre du jury 
+
+en présence du jury de soutenance composée de :
+
+ [Taper prénom +nom], directeur/directrice de mémoire
+
+[Taper prénom +nom], membre du jury
+
+[Taper prénom +nom], membre du jury 
+
+ENGAGEMENT DE NON-PLAGIAT
+
+Je soussigné(e) XXXXXX, étudiant(e) en Master de sciences de l’éducation [1e ou 2], parcours XXXXXXXXX de Nantes université, 
+
+- déclare avoir pris connaissance de la charte anti-plagiat de Nantes université,- déclare être pleinement conscient(e) que le plagiat de documents ou d’une partie d’un document publiés sur toutes formes de support, y compris l’internet, constitue une violation des droits d’auteur ainsi qu’une fraude caractérisée.
+
+En conséquence, je m’engage à citer toutes les sources que j’ai utilisées pour rédiger ce mémoire.
+
+Nantes, le XXXXXXXX
+
+ Signature
+
+POUR UN USAGE TRANSPARENT, RESPONSABLE ET INCLUSIF D’UNE IA GENERATIVE
+
+Je soussigné(e) XXXXXX, étudiant(e) en Master de sciences de l’éducation [1e ou 2], parcours XXXXXXXXX de Nantes université, 
+
+- déclare avoir pris connaissances des recommandations de mon encarant(e) de mémoire quant à l’usage d’une IA générative ; 
+
+-déclare m’être renseigné(e) sur la politique de Nantes université en la matière : https://www.univ-nantes.fr/universite/vision-strategie-et-grands-projets/nantes-universite-sengage-pour-une-utilisation-responsable-et-inclusive-des-iagen
+
+- déclare avoir conscience que l’IA générative ne peut pas être utilisée dans le cadre d’un mémoire de master pour produire des idées, générer des textes.
+
+En conséquence, je m’engage pour un usage transparent, responsable et inclusif de l’IA générative à l’aide des logos issus du site mentionné ci-après, en les précisant :
+
+https://mpeters.uqo.ca/utilisation-transparente-de-lintelligence-artificielle/
+
+Nantes, le XXXXXXXX
+
+ Signature
+
+SOMMAIRE
+
+[Insérer un sommaire (en utilisant la fonction correspondante)]
+
+[Texte de votre mémoire à partir d’ici : Texte en mode normal : arial 12 pt, justifié, interligne 1,5 ligne, espace après paragraphe 12 pt.]
+
+Titre 1
+
+Titre 2
+
+Titre 3
+
+Notes de bas de page 
+
+Les figures : les tableaux, schémas, photos, etc. sont numérotés en fonction de leur ordre d’apparition dans le mémoire (voir exemple, ci-après), comporte un titre et éventuellement une légende (les figures doivent être compréhensibles en elles-mêmes indépendamment du texte qui les accompagne). Par ailleurs, toutes figures doivent être commentées. Le commentaire rend compte de ce qu’il faut retenir de la figure selon l’auteur du mémoire.
+
+Figure 1 : Fresque participative, Campus Tertre
+
+Les citations d’auteurs sont à référencer soit en note de bas de page en suivant la norme APA (voir partie bibliographie), soit en indiquant entre parenthèse le nom de l’auteur, l’année de sa publication et le cas échéant, la page. 
+
+Quand ceux-ci excédent 3 lignes, il faut aller à la ligne, mettre le texte en italique, 11 pt, justifié, interligne simple, avec une marge suffisante à droite et à gauche.
+
+Un paragraphe doit comporter plusieurs phrases.
+
+BIBLIOGRAPHIE
+
+Mettre en forme la bibliographie par ordre alphabétique, selon les normes APA : 
+
+http://www.bibl.ulaval.ca/fichiers_site/portails/education-physique/normes-apa.pdf
+
+Annexes
+
+SOMMAIRE
+
+[Insérer le sommaire des annexes]
+
+[Le texte des annexes commence ici]
+
+[4ème de couverture]
+
+Mots-clés (5 mots-clés) : 
+
+Résumé en Français (10-20 lignes) :
+
+Keywords (5 keywords):
+
+Abstract (résumé en anglais, 10-20 lignes) : 
+
+::

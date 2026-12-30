@@ -1,0 +1,97 @@
+VISOKA POSLOVNA ŠKOLA STUKOVNIH STUDIJA
+
+NOVI SAD
+
+NASLOV RADA 
+
+(VELIKIM SLOVIMA, TIMES NEW ROMAN 16pt)
+
+(Seminarski rad iz predmeta Međunarodna trgovina)
+
+Mentor:
+
+Prof.dr Đorđe Ćuzović
+
+Asistent:
+
+dr Jelena Obradović	Student:
+
+Ime i prezime, broj indeksa	
+
+Novi Sad 2021.
+
+- Sadržaj
+
+- Uvod
+
+- Glave (numerisane - 1., 1.1., 1.2., 2., 2.1., 2.2., 3. i sl.)
+
+- Zaključak (numerisan)
+
+- Prilozi (ako ih ima)
+
+- Literatura
+
+Dužina rada: MINIMALNO 6 strana u Wordu. (bez naslovne strane, sadržaja, priloga i literature). 
+
+Naslovi i podnaslovi u radu (Times New Roman 12pt Bold)
+
+Format A4. 
+
+Font  Тimes New Roman 12, naslovi masnim slovima (bold)
+
+Formiranje pasusa: prvi red uvučen bez razmaka između pasusa
+
+Margine : standardene (top, bottom: 2,57 cm, left, right: 3,17 cm)
+
+Numerisanje strana od uvoda arapskim brojevima
+
+Hijerarhija naslova: do dva  nivoa (glava, poglavlje)
+
+Formule ako ih ima dati u zasebnom redu sa numeracijom u zagradi
+
+Tabele i slike numerisati i dodati naslov
+
+Fusnote za izvore i komentare dati na istoj strani fontom 10
+
+Spisak literature na kraju knjige po abecedi.
+
+.
+
+Primeri   za označavanje tabela, slika, formula i izvora
+
+Tabele označavati rednim brojevima (iznad tabele) i nakon njega dodati naslov tabele. Veličina slova sa kojima se označava tabela 11pt. Izvor preuzimanja tabele ili podataka staviti ispod tabele 
+
+Tabela 1. (Naziv tabele, 11pt)
+
+Zaglavlje (bold)				
+
+tekst i podaci (10pt)					
+
+Izvor: Izvor podataka u u tabeli navesti ispod tabele (veličina slova 10pt)
+
+Slike i grafikone označavati rednim brojevima. 
+
+Slika 1. Pripadajući tekst uneti ispod slike
+
+Za nabrajanja koristiti Bullets and Numbering 
+
+tekst početi na udaljenosti od 0,5cm.
+
+Formule unositi pomoću Equation Editora, centrirano
+
+.
+
+Fusnote (veličina fonta 9pt) označiti brojevima iznad teksta. Fusnote navesti na sledeći način:
+
+Prezime, I., (god. izdanja) Naziv knjige, Mesto, Izdavač, str.br. x
+
+Literatura
+
+Na kraju rada navesti korišćenu literaturu, abecednim redom, prema prezimenima autora (knjige, članci iz časopisa, i na kraju nazivi korišćenih internet izvora)
+
+Prezime, I., (god. izdanja) Naziv knjige, Mesto, Izdavač
+
+Prezime, I., (god. izdanja) „Naziv članka", Naziv casopisa, Mesto, Izdavač 
+
+www.nacionalnekonomija.com  

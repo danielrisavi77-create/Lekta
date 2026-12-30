@@ -499,13 +499,8 @@
     },
     {
      "id": "ba-untz-rektorat",
-     "naziv": "Pravilnici Univerziteta",
+     "naziv": "Univerzitet u Tuzli",
      "web": "https://untz.ba/"
-    },
-    {
-     "id": "ba-univerzitet-u-tuzli-rggf",
-     "naziv": "Faculty of Mining, Geology and Civil Engineering",
-     "web": "https://rggf.ba/"
     }
    ]
   },
@@ -560,7 +555,7 @@
     },
     {
      "id": "ba-unze-rektorat",
-     "naziv": "Pravilnici Univerziteta",
+     "naziv": "Univerzitet u Zenici",
      "web": "https://unze.ba/"
     }
    ]
@@ -664,6 +659,11 @@
      "id": "ba-unbi-prf",
      "naziv": "Pravni fakultet",
      "web": "https://unbi.ba/"
+    },
+    {
+     "id": "ba-univerzitet-u-bihacu-prf",
+     "naziv": "Pravni fakultet",
+     "web": "https://prf.unbi.ba/"
     }
    ]
   },
@@ -681,8 +681,33 @@
      "id": "ba-unvi-sve",
      "naziv": "Sveučilište/Univerzitet \"Vitez\"",
      "web": "https://unvi.edu.ba/"
+    },
+    {
+     "id": "ba-unvi-fakultet-informacionih-tehnologija",
+     "naziv": "Fakultet informacijskih tehnologija",
+     "web": "https://sveuciliste.unvi.edu.ba/fakultet-informacionih-tehnologija/",
+     "podstranica": true
+    },
+    {
+     "id": "ba-unvi-fakultet-poslovne-ekonomije",
+     "naziv": "Fakultet poslovne ekonomije",
+     "web": "https://sveuciliste.unvi.edu.ba/fakultet-poslovne-ekonomije/",
+     "podstranica": true
+    },
+    {
+     "id": "ba-unvi-fakultet-zdravstvenih-studija",
+     "naziv": "Fakultet zdravstvenih studija",
+     "web": "https://sveuciliste.unvi.edu.ba/fakultet-zdravstvenih-studija/",
+     "podstranica": true
+    },
+    {
+     "id": "ba-unvi-pravni-fakultet",
+     "naziv": "Pravni fakultet",
+     "web": "https://sveuciliste.unvi.edu.ba/pravni-fakultet/",
+     "podstranica": true
     }
-   ]
+   ],
+   "ror": "https://ror.org/018f17m70"
   },
   {
    "id": "ba-herc",
@@ -698,6 +723,10 @@
      "naziv": "Sveučilište Hercegovina",
      "web": "https://hercegovina.edu.ba/"
     }
+   ],
+   "bezStranice": [
+    "Fakultet društvenih znanosti dr. Milenka Brkića",
+    "Fakultet međunarodnih odnosa i diplomacije"
    ]
   },
   {
@@ -713,11 +742,6 @@
      "id": "ba-sinergija-sve",
      "naziv": "Univerzitet Sinergija",
      "web": "https://sinergija.edu.ba/"
-    },
-    {
-     "id": "ba-univerzitetska-sinergija-mikrotik",
-     "naziv": "Mikrotik akademija Univerziteta Sinergija",
-     "web": "https://mikrotik.sinergija.edu.ba/"
     }
    ]
   },
@@ -805,149 +829,34 @@
      "web": "https://www.ius.edu.ba/en"
     },
     {
-     "id": "ba-internacionalni-univerzitet-u-sarajevu-aide",
-     "naziv": "Fakulteti i programi",
-     "web": "https://aide.ius.edu.ba/"
-    },
-    {
-     "id": "ba-internacionalni-univerzitet-u-sarajevu-arch",
-     "naziv": "Fakulteti i programi",
-     "web": "https://arch.ius.edu.ba/"
-    },
-    {
-     "id": "ba-internacionalni-univerzitet-u-sarajevu-ceit",
-     "naziv": "Fakulteti i programi",
-     "web": "https://ceit.ius.edu.ba/"
-    },
-    {
-     "id": "ba-internacionalni-univerzitet-u-sarajevu-cse",
-     "naziv": "Fakulteti i programi",
-     "web": "https://cse.ius.edu.ba/"
-    },
-    {
-     "id": "ba-internacionalni-univerzitet-u-sarajevu-cult",
-     "naziv": "Fakulteti i programi",
-     "web": "https://cult.ius.edu.ba/"
-    },
-    {
-     "id": "ba-internacionalni-univerzitet-u-sarajevu-dmed",
-     "naziv": "Fakulteti i programi",
-     "web": "https://dmed.ius.edu.ba/"
-    },
-    {
-     "id": "ba-internacionalni-univerzitet-u-sarajevu-econ",
-     "naziv": "Fakulteti i programi",
-     "web": "https://econ.ius.edu.ba/"
-    },
-    {
-     "id": "ba-internacionalni-univerzitet-u-sarajevu-ee",
-     "naziv": "Fakulteti i programi",
-     "web": "https://ee.ius.edu.ba/"
-    },
-    {
-     "id": "ba-internacionalni-univerzitet-u-sarajevu-elit",
-     "naziv": "Fakulteti i programi",
-     "web": "https://elit.ius.edu.ba/"
-    },
-    {
-     "id": "ba-internacionalni-univerzitet-u-sarajevu-elt",
-     "naziv": "Fakulteti i programi",
-     "web": "https://elt.ius.edu.ba/"
-    },
-    {
      "id": "ba-internacionalni-univerzitet-u-sarajevu-fass",
-     "naziv": "Fakulteti i programi",
+     "naziv": "Faculty of Arts and Social Sciences",
      "web": "https://fass.ius.edu.ba/"
     },
     {
      "id": "ba-internacionalni-univerzitet-u-sarajevu-fba",
-     "naziv": "Fakulteti i programi",
+     "naziv": "Faculty of Business and Administration",
      "web": "https://fba.ius.edu.ba/"
     },
     {
      "id": "ba-internacionalni-univerzitet-u-sarajevu-fedu",
-     "naziv": "Fakulteti i programi",
+     "naziv": "Faculty of Education",
      "web": "https://fedu.ius.edu.ba/"
     },
     {
      "id": "ba-internacionalni-univerzitet-u-sarajevu-fens",
-     "naziv": "Fakulteti i programi",
+     "naziv": "Faculty of Engineering and Natural Sciences",
      "web": "https://fens.ius.edu.ba/"
     },
     {
      "id": "ba-internacionalni-univerzitet-u-sarajevu-flw",
-     "naziv": "Fakulteti i programi",
+     "naziv": "Faculty of Law",
      "web": "https://flw.ius.edu.ba/"
     },
     {
      "id": "ba-internacionalni-univerzitet-u-sarajevu-fms",
-     "naziv": "Fakulteti i programi",
+     "naziv": "Faculty of Medical Sciences",
      "web": "https://fms.ius.edu.ba/"
-    },
-    {
-     "id": "ba-internacionalni-univerzitet-u-sarajevu-gbe",
-     "naziv": "Fakulteti i programi",
-     "web": "https://gbe.ius.edu.ba/"
-    },
-    {
-     "id": "ba-internacionalni-univerzitet-u-sarajevu-htm",
-     "naziv": "Fakulteti i programi",
-     "web": "https://htm.ius.edu.ba/"
-    },
-    {
-     "id": "ba-internacionalni-univerzitet-u-sarajevu-ibf",
-     "naziv": "Fakulteti i programi",
-     "web": "https://ibf.ius.edu.ba/"
-    },
-    {
-     "id": "ba-internacionalni-univerzitet-u-sarajevu-ie",
-     "naziv": "Fakulteti i programi",
-     "web": "https://ie.ius.edu.ba/"
-    },
-    {
-     "id": "ba-internacionalni-univerzitet-u-sarajevu-mac",
-     "naziv": "Fakulteti i programi",
-     "web": "https://mac.ius.edu.ba/"
-    },
-    {
-     "id": "ba-internacionalni-univerzitet-u-sarajevu-man",
-     "naziv": "Fakulteti i programi",
-     "web": "https://man.ius.edu.ba/"
-    },
-    {
-     "id": "ba-internacionalni-univerzitet-u-sarajevu-me",
-     "naziv": "Fakulteti i programi",
-     "web": "https://me.ius.edu.ba/"
-    },
-    {
-     "id": "ba-internacionalni-univerzitet-u-sarajevu-med",
-     "naziv": "Fakulteti i programi",
-     "web": "https://med.ius.edu.ba/"
-    },
-    {
-     "id": "ba-internacionalni-univerzitet-u-sarajevu-psir",
-     "naziv": "Fakulteti i programi",
-     "web": "https://psir.ius.edu.ba/"
-    },
-    {
-     "id": "ba-internacionalni-univerzitet-u-sarajevu-psy",
-     "naziv": "Fakulteti i programi",
-     "web": "https://psy.ius.edu.ba/"
-    },
-    {
-     "id": "ba-internacionalni-univerzitet-u-sarajevu-se",
-     "naziv": "Fakulteti i programi",
-     "web": "https://se.ius.edu.ba/"
-    },
-    {
-     "id": "ba-internacionalni-univerzitet-u-sarajevu-tlt",
-     "naziv": "Fakulteti i programi",
-     "web": "https://tlt.ius.edu.ba/"
-    },
-    {
-     "id": "ba-internacionalni-univerzitet-u-sarajevu-vacd",
-     "naziv": "Fakulteti i programi",
-     "web": "https://vacd.ius.edu.ba/"
     }
    ]
   },
@@ -1032,12 +941,52 @@
      "id": "ba-slobomir-p-univerzitet-sve",
      "naziv": "Slobomir P Univerzitet",
      "web": "http://spu.ba/"
+    },
+    {
+     "id": "ba-slobomir-p-univerzitet-au",
+     "naziv": "Akademija umjetnosti",
+     "web": "https://au.spu.ba/"
+    },
+    {
+     "id": "ba-slobomir-p-univerzitet-fbz",
+     "naziv": "Fakultet za bezbjednost i zaštitu",
+     "web": "https://fbz.spu.ba/"
+    },
+    {
+     "id": "ba-slobomir-p-univerzitet-fem",
+     "naziv": "Fakultet ekonomije i menadžmenta",
+     "web": "https://fem.spu.ba/"
+    },
+    {
+     "id": "ba-slobomir-p-univerzitet-ff",
+     "naziv": "Filološki fakultet",
+     "web": "https://ff.spu.ba/"
+    },
+    {
+     "id": "ba-slobomir-p-univerzitet-fit",
+     "naziv": "Fakultet za informacione tehnologije",
+     "web": "https://fit.spu.ba/"
+    },
+    {
+     "id": "ba-slobomir-p-univerzitet-pa",
+     "naziv": "Poreska akademija",
+     "web": "https://pa.spu.ba/"
+    },
+    {
+     "id": "ba-slobomir-p-univerzitet-pf",
+     "naziv": "Pravni fakultet",
+     "web": "https://pf.spu.ba/"
+    },
+    {
+     "id": "ba-slobomir-p-univerzitet-pfspu",
+     "naziv": "Pravni fakultet",
+     "web": "https://pfspu.ba/"
     }
    ]
   },
   {
    "id": "ba-university-of-travnik",
-   "naziv": "University of Travnik",
+   "naziv": "Univerzitet u Travniku",
    "ror": "https://ror.org/01z4e5797",
    "jezici": [
     "bs",
@@ -1046,7 +995,7 @@
    "sastavnice": [
     {
      "id": "ba-university-of-travnik-sve",
-     "naziv": "University of Travnik",
+     "naziv": "Univerzitet u Travniku",
      "web": "http://www.unt.ba/"
     }
    ]
@@ -1070,7 +1019,7 @@
   },
   {
    "id": "ba-eubd",
-   "naziv": "EUBD",
+   "naziv": "Evropski univerzitet Brčko distrikta",
    "ror": "https://ror.org/02bw9cj21",
    "jezici": [
     "bs",
@@ -1079,7 +1028,7 @@
    "sastavnice": [
     {
      "id": "ba-eubd-sve",
-     "naziv": "EUBD",
+     "naziv": "Evropski univerzitet Brčko distrikta",
      "web": "https://eubd.edu.ba/"
     },
     {
@@ -1090,7 +1039,7 @@
     },
     {
      "id": "ba-eubd-fakultet-politickih-nauka",
-     "naziv": "Fakultet politickih nauka",
+     "naziv": "Fakultet političkih nauka",
      "web": "https://eubd.edu.ba/fakultet-politickih-nauka/",
      "podstranica": true
     },
@@ -1102,7 +1051,7 @@
     },
     {
      "id": "ba-eubd-pedagoski-fakultet",
-     "naziv": "Pedagoski fakultet",
+     "naziv": "Pedagoški fakultet",
      "web": "https://eubd.edu.ba/pedagoski-fakultet/",
      "podstranica": true
     },
@@ -1173,7 +1122,7 @@
   },
   {
    "id": "ba-independent-university-banja-luka",
-   "naziv": "Independent University Banja Luka",
+   "naziv": "Nezavisni univerzitet Banja Luka",
    "ror": "https://ror.org/04tegn361",
    "jezici": [
     "bs",
@@ -1183,48 +1132,8 @@
    "sastavnice": [
     {
      "id": "ba-independent-university-banja-luka-sve",
-     "naziv": "Independent University Banja Luka",
+     "naziv": "Nezavisni univerzitet Banja Luka",
      "web": "https://nubl.org/"
-    }
-   ]
-  },
-  {
-   "id": "ba-sveuciliste-vitez",
-   "naziv": "Sveučilište Vitez",
-   "ror": "https://ror.org/018f17m70",
-   "jezici": [
-    "bs",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "ba-sveuciliste-vitez-sve",
-     "naziv": "Sveučilište Vitez",
-     "web": "https://sveuciliste.unvi.edu.ba/"
-    },
-    {
-     "id": "ba-sveuciliste-vitez-fakultet-informacionih-tehnologija",
-     "naziv": "Fakultet informacijskih tehnologija",
-     "web": "https://sveuciliste.unvi.edu.ba/fakultet-informacionih-tehnologija/",
-     "podstranica": true
-    },
-    {
-     "id": "ba-sveuciliste-vitez-fakultet-poslovne-ekonomije",
-     "naziv": "Fakultet poslovne ekonomije",
-     "web": "https://sveuciliste.unvi.edu.ba/fakultet-poslovne-ekonomije/",
-     "podstranica": true
-    },
-    {
-     "id": "ba-sveuciliste-vitez-fakultet-zdravstvenih-studija",
-     "naziv": "Fakultet zdravstvenih studija",
-     "web": "https://sveuciliste.unvi.edu.ba/fakultet-zdravstvenih-studija/",
-     "podstranica": true
-    },
-    {
-     "id": "ba-sveuciliste-vitez-pravni-fakultet",
-     "naziv": "Pravni fakultet",
-     "web": "https://sveuciliste.unvi.edu.ba/pravni-fakultet/",
-     "podstranica": true
     }
    ]
   },
@@ -1262,7 +1171,7 @@
   },
   {
    "id": "ba-vstim",
-   "naziv": "VSTIM",
+   "naziv": "Visoka škola za turizam i menadžment Konjic",
    "ror": "https://ror.org/04mehn307",
    "jezici": [
     "bs",
@@ -1271,13 +1180,8 @@
    "sastavnice": [
     {
      "id": "ba-vstim-sve",
-     "naziv": "VSTIM",
-     "web": "https://vstim.ba/"
-    },
-    {
-     "id": "ba-vstim-vstim-konjic",
      "naziv": "Visoka škola za turizam i menadžment Konjic",
-     "web": "http://vstim-konjic.ba/"
+     "web": "https://vstim.ba/"
     }
    ]
   },
@@ -1294,6 +1198,308 @@
      "id": "ba-visoka-skola-logos-centar-mostaru-sve",
      "naziv": "Visoka škola \"Logos centar\" Mostaru",
      "web": "https://www.logos-centar.com/"
+    }
+   ]
+  },
+  {
+   "id": "ba-banja-luka-college",
+   "naziv": "Banja Luka College",
+   "ror": "dopuna:blc.edu.ba",
+   "jezici": [
+    "bs",
+    "hr",
+    "sr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ba-banja-luka-college-sve",
+     "naziv": "Banja Luka College",
+     "web": "https://blc.edu.ba/"
+    }
+   ]
+  },
+  {
+   "id": "ba-ceps-centar-za-poslovne-studije",
+   "naziv": "CEPS - Centar za poslovne studije",
+   "ror": "dopuna:ceps.edu.ba",
+   "jezici": [
+    "bs",
+    "hr",
+    "sr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "ba-ceps-centar-za-poslovne-studije-sve",
+     "naziv": "CEPS - Centar za poslovne studije",
+     "web": "https://www.ceps.edu.ba/"
+    }
+   ]
+  },
+  {
+   "id": "ba-visoka-skola-racunarstva-i-informatike-empiricom",
+   "naziv": "Visoka škola računarstva i informatike eMPIRICOM",
+   "ror": "dopuna:empiricom.ba",
+   "jezici": [
+    "bs",
+    "hr",
+    "sr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ba-visoka-skola-racunarstva-i-informatike-empiricom-sve",
+     "naziv": "Visoka škola računarstva i informatike eMPIRICOM",
+     "web": "https://empiricom.ba/"
+    }
+   ]
+  },
+  {
+   "id": "ba-evropski-univerzitet-kallos-tuzla",
+   "naziv": "Evropski univerzitet Kallos Tuzla",
+   "ror": "dopuna:eukallos.edu.ba",
+   "jezici": [
+    "bs",
+    "hr",
+    "sr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ba-evropski-univerzitet-kallos-tuzla-sve",
+     "naziv": "Evropski univerzitet Kallos Tuzla",
+     "web": "https://eukallos.edu.ba/"
+    },
+    {
+     "id": "ba-evropski-univerzitet-kallos-tuzla-ef",
+     "naziv": "Ekonomski fakultet",
+     "web": "https://ef.eukallos.edu.ba/"
+    },
+    {
+     "id": "ba-evropski-univerzitet-kallos-tuzla-fpn",
+     "naziv": "Fakultet političkih nauka",
+     "web": "https://fpn.eukallos.edu.ba/"
+    },
+    {
+     "id": "ba-evropski-univerzitet-kallos-tuzla-fzn",
+     "naziv": "Fakultet zdravstvenih nauka",
+     "web": "https://fzn.eukallos.edu.ba/"
+    },
+    {
+     "id": "ba-evropski-univerzitet-kallos-tuzla-mf",
+     "naziv": "Medicinski fakultet",
+     "web": "https://mf.eukallos.edu.ba/"
+    },
+    {
+     "id": "ba-evropski-univerzitet-kallos-tuzla-pdf",
+     "naziv": "Pedagoški fakultet",
+     "web": "https://pdf.eukallos.edu.ba/"
+    },
+    {
+     "id": "ba-evropski-univerzitet-kallos-tuzla-pf",
+     "naziv": "Pravni fakultet",
+     "web": "https://pf.eukallos.edu.ba/"
+    },
+    {
+     "id": "ba-evropski-univerzitet-kallos-tuzla-tf",
+     "naziv": "Tehnički fakultet",
+     "web": "https://tf.eukallos.edu.ba/"
+    }
+   ]
+  },
+  {
+   "id": "ba-univerzitet-finra-tuzla",
+   "naziv": "Univerzitet FINRA Tuzla",
+   "ror": "dopuna:finra.edu.ba",
+   "jezici": [
+    "bs",
+    "hr",
+    "sr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ba-univerzitet-finra-tuzla-sve",
+     "naziv": "Univerzitet FINRA Tuzla",
+     "web": "https://finra.edu.ba/"
+    }
+   ],
+   "bezStranice": [
+    "Biotehnički fakultet",
+    "Ekonomski fakultet",
+    "Fakultet tehničkih nauka",
+    "Fakultet turizma, ugostiteljstva i gastronomije"
+   ]
+  },
+  {
+   "id": "ba-internacionalni-univerzitet-u-gorazdu",
+   "naziv": "Internacionalni univerzitet u Goraždu",
+   "ror": "dopuna:iug.ba",
+   "jezici": [
+    "bs",
+    "hr",
+    "sr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "ba-internacionalni-univerzitet-u-gorazdu-sve",
+     "naziv": "Internacionalni univerzitet u Goraždu",
+     "web": "https://iug.ba/"
+    }
+   ]
+  },
+  {
+   "id": "ba-komunikoloski-koledz-u-banjaluci",
+   "naziv": "Komunikološki koledž u Banjaluci",
+   "ror": "dopuna:kfbl.edu.ba",
+   "jezici": [
+    "bs",
+    "hr",
+    "sr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ba-komunikoloski-koledz-u-banjaluci-sve",
+     "naziv": "Komunikološki koledž u Banjaluci",
+     "web": "https://kfbl.edu.ba/"
+    }
+   ]
+  },
+  {
+   "id": "ba-visoka-skola-za-primijenjene-i-pravne-nauke-prometej",
+   "naziv": "Visoka škola za primijenjene i pravne nauke Prometej",
+   "ror": "dopuna:prometejbl.edu.ba",
+   "jezici": [
+    "bs",
+    "hr",
+    "sr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "ba-visoka-skola-za-primijenjene-i-pravne-nauke-prometej-sve",
+     "naziv": "Visoka škola za primijenjene i pravne nauke Prometej",
+     "web": "https://prometejbl.edu.ba/"
+    }
+   ]
+  },
+  {
+   "id": "ba-visoka-skola-za-turizam-i-hotelijerstvo-trebinje",
+   "naziv": "Visoka škola za turizam i hotelijerstvo Trebinje",
+   "ror": "dopuna:thtrebinje.com",
+   "jezici": [
+    "bs",
+    "hr",
+    "sr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ba-visoka-skola-za-turizam-i-hotelijerstvo-trebinje-sve",
+     "naziv": "Visoka škola za turizam i hotelijerstvo Trebinje",
+     "web": "https://thtrebinje.com/"
+    }
+   ]
+  },
+  {
+   "id": "ba-victoria-international-university",
+   "naziv": "Victoria International University",
+   "ror": "dopuna:viu.ba",
+   "jezici": [
+    "bs",
+    "hr",
+    "sr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ba-victoria-international-university-sve",
+     "naziv": "Victoria International University",
+     "web": "https://viu.ba/"
+    }
+   ],
+   "bezStranice": [
+    "Fakultet ekonomskih studija",
+    "Fakultet prava i sigurnosnih studija",
+    "Fakultet prometnih studija",
+    "Fakultet zdravstvenih studija"
+   ]
+  },
+  {
+   "id": "ba-visoka-medicinska-skola-prijedor",
+   "naziv": "Visoka medicinska škola Prijedor",
+   "ror": "dopuna:vmspd.org",
+   "jezici": [
+    "bs",
+    "hr",
+    "sr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ba-visoka-medicinska-skola-prijedor-sve",
+     "naziv": "Visoka medicinska škola Prijedor",
+     "web": "https://vmspd.org/"
+    }
+   ]
+  },
+  {
+   "id": "ba-visoka-poslovno-tehnicka-skola-doboj",
+   "naziv": "Visoka poslovno-tehnička škola Doboj",
+   "ror": "dopuna:vpts-doboj.info",
+   "jezici": [
+    "bs",
+    "hr",
+    "sr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ba-visoka-poslovno-tehnicka-skola-doboj-sve",
+     "naziv": "Visoka poslovno-tehnička škola Doboj",
+     "web": "https://www.vpts-doboj.info/"
+    }
+   ]
+  },
+  {
+   "id": "ba-visoka-skola-za-ekonomiju-i-informatiku-prijedor",
+   "naziv": "Visoka škola za ekonomiju i informatiku Prijedor",
+   "ror": "dopuna:vseip.com",
+   "jezici": [
+    "bs",
+    "hr",
+    "sr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ba-visoka-skola-za-ekonomiju-i-informatiku-prijedor-sve",
+     "naziv": "Visoka škola za ekonomiju i informatiku Prijedor",
+     "web": "https://vseip.com/"
+    }
+   ]
+  },
+  {
+   "id": "ba-visoka-skola-za-usluzni-biznis",
+   "naziv": "Visoka škola za uslužni biznis",
+   "ror": "dopuna:vub.edu.ba",
+   "jezici": [
+    "bs",
+    "hr",
+    "sr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ba-visoka-skola-za-usluzni-biznis-sve",
+     "naziv": "Visoka škola za uslužni biznis",
+     "web": "https://vub.edu.ba/"
     }
    ]
   }

@@ -1,0 +1,6592 @@
+{
+ "zemlja": "ES",
+ "pregledano": "2026-12-27",
+ "nalazi": [
+  {
+   "id": "es-universidad-laboral-de-cordoba-sve",
+   "naziv": "Universidad Laboral de Córdoba",
+   "web": "https://www.laboraldecordoba.es/",
+   "stranica": 22,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-sur-escuela-de-artes-y-profesiones-artisticas-sve",
+   "naziv": "SUR Escuela de Artes y Profesiones Artísticas",
+   "web": "https://surescuela.com/",
+   "stranica": 86,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-del-pais-vasco-sve",
+   "naziv": "Universidad del País Vasco",
+   "web": "https://www.ehu.eus/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-de-almeria-sve",
+   "naziv": "Universidad de Almería",
+   "web": "https://www.ual.es/",
+   "stranica": 2,
+   "zapreka": "certifikat",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-escuela-nacional-de-sanidad-sve",
+   "naziv": "Escuela Nacional de Sanidad",
+   "web": "https://www.isciii.es/",
+   "stranica": 1,
+   "zapreka": "HTTP 500",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-vasca-de-verano-sve",
+   "naziv": "Universidad Vasca de Verano",
+   "web": "https://www.ueu.eus/",
+   "stranica": 136,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-oviedo-sve",
+   "naziv": "Universidad de Oviedo",
+   "web": "https://www.uniovi.es/",
+   "stranica": 607,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-oviedo-biologia",
+   "naziv": "Facultad de Biología",
+   "web": "https://biologia.uniovi.es/",
+   "stranica": 86,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://biologia.uniovi.es/documents/48524/5058406/Guia+docente+TFG+BIOTEC+25-26.pdf/473735a7-a8b2-0fc8-6f49-0b4d64fce99d?t=1763036249644",
+     "naslov": "Guía docente TFG Biotecnología 2025-2026",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [
+      2025
+     ],
+     "sha256": "9fcccace713a70fe034dc25281af2584196380b136b114da6c13f5435912e5fb"
+    },
+    {
+     "url": "https://biologia.uniovi.es/documents/48524/5058200/GuiaDocente+TFG+BIOLOGIA++2025-26.pdf/4fa52f84-36fc-bc45-90c1-4c7616ed948e?t=1763021634426",
+     "naslov": "Guía docente TFG Biología 2025-2026",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [
+      2025
+     ],
+     "sha256": "55807119bb11b6c2cb4f5a4015d5f52f24331d5d907f671b509fb562004a1df4"
+    },
+    {
+     "url": "https://biologia.uniovi.es/documents/48524/5058187/Oferta_de_TFGs_2025-2026_GrBiol.pdf/6cfc8b80-0fed-5d46-e3fe-7b804752fa5d?t=1762251764965",
+     "naslov": "Propuestas temas TFG Grado en Biología",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "margine",
+      "opseg"
+     ],
+     "godine": [
+      2025
+     ],
+     "sha256": "0bc3321aa0094265eca16ba67230d4828d3f0eab4fa5988042f6019d721ccce1"
+    },
+    {
+     "url": "https://biologia.uniovi.es/documents/48524/4004572/Normas+TFM+y+criterios+calificaci%C3%B3n+%281%29.pdf/a56fd42f-7eac-efe8-24ca-da0e4e11ca4f?t=1740482770119",
+     "naslov": "Normativa TFM y criterios de calificación",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored"
+     ],
+     "godine": [],
+     "sha256": "2fe6e8bbe2dd2e534aa5938c9300c82060113ddf4262fabd1fa5555eef5c902b"
+    },
+    {
+     "url": "https://biologia.uniovi.es/documents/48524/12995603/Guia+docente+TFG+Grado+Biolog%C3%ADa+2026-2027.pdf/69445237-a973-4e07-ee1d-023389e2fce8?t=1791459322515",
+     "naslov": "Guía docente TFG Grado Biología 2026-2027",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [
+      2026
+     ],
+     "sha256": "8ea65080ae791b41805d521f5f52585a18c6f16d15706fa19731e1742a561af8",
+     "sken": true
+    },
+    {
+     "url": "https://biologia.uniovi.es/documents/48524/12995603/Guia+Docente+TFG+Biotecnolog%C3%ADa+2026-2027.pdf/985adee6-1243-1d82-73bc-49ef914dd84b?t=1791458986622",
+     "naslov": "Guía docente TFG Grado Biotecnología 2026-2027",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [
+      2026
+     ],
+     "sha256": "ba3b26afd8546f13d072894b1193674e1db6daf215cc0f19fe2dcfb8d656d360",
+     "sken": true
+    },
+    {
+     "url": "https://biologia.uniovi.es/documents/48524/4003971/Gu%C3%ADa+docente+TFG+Biotecnologia+24-25.pdf/0b669fa7-e543-239c-b27f-0741a54e50d3?t=1740477725731",
+     "naslov": "Guía Docente TFG Grado Biotecnología 2024-2025",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [
+      2024
+     ],
+     "sha256": "23074fc9f3087c95a27307bc06e17d8a9bad8a33d0aebbb6a9adc31e3c012bc6",
+     "sken": true
+    },
+    {
+     "url": "https://biologia.uniovi.es/documents/48524/4003971/Gu%C3%ADa+Docente+TFG++Biolog%C3%ADa+2024-2025.pdf/384dfe66-8902-5b6b-d0be-311fc3173efc?t=1740477726058",
+     "naslov": "Guía Docente TFG Grado Biología 2024-2025",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [
+      2024
+     ],
+     "sha256": "a5b56b30d1a0444c73c50f301a962be57bb3e7e0904ef5d893f5c96555c02b52",
+     "sken": true
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-de-oviedo-derecho",
+   "naziv": "Facultad de Derecho",
+   "web": "https://derecho.uniovi.es/",
+   "stranica": 88,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-oviedo-directo",
+   "naziv": "Facultad de Ciencias",
+   "web": "https://directo.uniovi.es/",
+   "stranica": 41,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-oviedo-econo",
+   "naziv": "Facultad de Economía y Empresa",
+   "web": "https://econo.uniovi.es/",
+   "stranica": 87,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-oviedo-emoles",
+   "naziv": "IQOEM – Instituto de Química Organometálica Enrique Moles",
+   "web": "https://emoles.uniovi.es/",
+   "stranica": 87,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-oviedo-epigijon",
+   "naziv": "Escuela Politécnica de Ingeniería de Gijón",
+   "web": "https://epigijon.uniovi.es/",
+   "stranica": 97,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-oviedo-epm",
+   "naziv": "Escuela Politécnica de Mieres",
+   "web": "https://epm.uniovi.es/",
+   "stranica": 91,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-oviedo-fpe",
+   "naziv": "Facultad de Formación del Profesorado y Educación",
+   "web": "https://fpe.uniovi.es/",
+   "stranica": 96,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-oviedo-fyl",
+   "naziv": "Facultad de Filosofía y Letras",
+   "web": "https://fyl.uniovi.es/",
+   "stranica": 90,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-oviedo-geologia",
+   "naziv": "Facultad de Geología",
+   "web": "https://geologia.uniovi.es/",
+   "stranica": 93,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://geologia.uniovi.es/documents/55416/3969090/FORMALIDADES+DEL+TFM-25-26.pdf/641b06e4-34ed-ea23-5d9b-94c036659697?t=1759228516563",
+     "naslov": "Formalidades de los TFM Curso 2025-2026",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine"
+     ],
+     "godine": [
+      2025
+     ],
+     "sha256": "7239185b3b1169cbd705def390c1801f8f5984cf6c68e1f675feb3c3b4ed8ad2"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-de-oviedo-ictea",
+   "naziv": "Inicio - Instituto de Ciencias y Tecnologías Espaciales de Asturias - portalesweb.uniovi.es",
+   "web": "https://ictea.uniovi.es/",
+   "stranica": 39,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-oviedo-ifid",
+   "naziv": "Instituto de Formación e Innovación Docente (IFID​​​​​​​)",
+   "web": "https://ifid.uniovi.es/",
+   "stranica": 40,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-oviedo-indurot",
+   "naziv": "Instituto de Recursos Naturales y Ordenación del Territorio (INDUROT)",
+   "web": "https://www.indurot.uniovi.es/",
+   "stranica": 97,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-oviedo-ineuropa",
+   "naziv": "Inicio - Instituto de Neurociencias del Principado de Asturias - portalesweb.uniovi.es",
+   "web": "https://ineuropa.uniovi.es/",
+   "stranica": 85,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-oviedo-ingenieriainformatica",
+   "naziv": "Escuela de Ingeniería Informática",
+   "web": "https://ingenieriainformatica.uniovi.es/",
+   "stranica": 95,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-oviedo-jovellanos",
+   "naziv": "Facultad de Comercio, Turismo y Ciencias Sociales Jovellanos",
+   "web": "https://jovellanos.uniovi.es/",
+   "stranica": 96,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-oviedo-marina",
+   "naziv": "Escuela Superior de la Marina Civil",
+   "web": "https://marina.uniovi.es/",
+   "stranica": 90,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-oviedo-psicologia",
+   "naziv": "Facultad de Psicología",
+   "web": "https://psicologia.uniovi.es/",
+   "stranica": 90,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-oviedo-quimica",
+   "naziv": "Facultad de Química",
+   "web": "https://quimica.uniovi.es/",
+   "stranica": 92,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-editorial-de-la-universidad-de-cantabria-sve",
+   "naziv": "Editorial de la Universidad de Cantabria",
+   "web": "https://www.editorial.unican.es/",
+   "stranica": 84,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-vic-universidad-central-de-catalunya-sve",
+   "naziv": "Universidad de Vic - Universidad Central de Catalunya",
+   "web": "https://uvic-ucc.cat/",
+   "stranica": 2,
+   "zapreka": "isteklo vrijeme",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-loyola-andalucia-sve",
+   "naziv": "Universidad Loyola Andalucía",
+   "web": "https://www.uloyola.es/",
+   "stranica": 111,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.uloyola.es/ftp/landing/posgrado/formacion-profesorado/guia-orientativa-para-tfm.pdf",
+     "naslov": "Trabajo Final",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "acc4be08b8f648640570bf86ca2d7ceb15e54b03f99e0953c7599dc6f78fa8d0"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-loyola-andalucia-archivoteologicogranadino",
+   "naziv": "Instituto de Ética Aplicada",
+   "web": "https://archivoteologicogranadino.uloyola.es/",
+   "stranica": 2,
+   "zapreka": "tunnel error: unsuccessful",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-la-salle-centro-universitario-sve",
+   "naziv": "La Salle Centro Universitario",
+   "web": "https://www.lasallecentrouniversitario.es/",
+   "stranica": 102,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-consorcio-de-servicios-universitarios-de-cataluna-sve",
+   "naziv": "Consorcio de Servicios Universitarios de Cataluña",
+   "web": "https://www.csuc.cat/",
+   "stranica": 75,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-escuela-universitaria-de-magisterio-begonako-andra-mari-sve",
+   "naziv": "Escuela Universitaria de Magisterio Begoñako Andra Mari",
+   "web": "https://www.bam.eus/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-fernando-pessoa-canarias-sve",
+   "naziv": "Universidad Fernando Pessoa Canarias",
+   "web": "https://www.ufpcanarias.es/",
+   "stranica": 3,
+   "zapreka": "HTTP 403",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-conservatori-superior-de-musica-de-castello-sve",
+   "naziv": "Conservatori Superior de Música de Castelló",
+   "web": "https://www.conservatorisuperiorcastello.com/",
+   "stranica": 73,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.conservatorisuperiorcastello.com/wp-content/uploads/2026/09/NORMAS-Y-ORIENTACIONES-TFG-investigador-profesional.pdf",
+     "naslov": "Normes i orientacions TFG investigador-professional",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "a3c6f8102da445c6621aceff9ede84aac09652219e9099357facef6ba099e560"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-barcelona-graduate-school-of-mathematics-sve",
+   "naziv": "Barcelona Graduate School of Mathematics",
+   "web": "https://bgsmath.cat/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-fundacion-universidad-empresa-de-la-region-de-murcia-sve",
+   "naziv": "Fundación Universidad Empresa de la Región de Murcia",
+   "web": "https://www.fuem.es/",
+   "stranica": 95,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-rovira-i-virgili-sve",
+   "naziv": "Universidad Rovira i Virgili",
+   "web": "https://www.urv.cat/",
+   "stranica": 513,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-rovira-i-virgili-doctor",
+   "naziv": "Escola de Doctorat",
+   "web": "https://www.doctor.urv.cat/",
+   "stranica": 112,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-rovira-i-virgili-etsa",
+   "naziv": "School of Architecture",
+   "web": "https://www.etsa.urv.cat/",
+   "stranica": 110,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-rovira-i-virgili-etse",
+   "naziv": "School of Engineering",
+   "web": "https://www.etse.urv.cat/",
+   "stranica": 107,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-rovira-i-virgili-etseq",
+   "naziv": "School of Chemical Engineering",
+   "web": "https://www.etseq.urv.cat/",
+   "stranica": 66,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-rovira-i-virgili-fcep",
+   "naziv": "Faculty of Education Sciences and Psychology",
+   "web": "https://www.fcep.urv.cat/",
+   "stranica": 107,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-rovira-i-virgili-fcj",
+   "naziv": "Faculty of Legal Sciences",
+   "web": "https://www.fcj.urv.cat/",
+   "stranica": 92,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-rovira-i-virgili-fe",
+   "naziv": "Faculty of Oenology",
+   "web": "https://www.fe.urv.cat/",
+   "stranica": 81,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-rovira-i-virgili-fee",
+   "naziv": "Faculty of Business and Economics",
+   "web": "https://www.fee.urv.cat/",
+   "stranica": 167,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-rovira-i-virgili-fll",
+   "naziv": "Faculty of Arts",
+   "web": "https://www.fll.urv.cat/",
+   "stranica": 67,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-rovira-i-virgili-fmcs",
+   "naziv": "Faculty of Medicine and Health Sciences",
+   "web": "https://www.fmcs.urv.cat/",
+   "stranica": 113,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-rovira-i-virgili-fq",
+   "naziv": "Faculty of Chemistry",
+   "web": "https://www.fq.urv.cat/",
+   "stranica": 93,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-rovira-i-virgili-ftg",
+   "naziv": "Faculty of Tourism and Geography",
+   "web": "https://www.ftg.urv.cat/",
+   "stranica": 115,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-rovira-i-virgili-infermeria",
+   "naziv": "Faculty of Nursing",
+   "web": "https://www.infermeria.urv.cat/",
+   "stranica": 80,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-internacional-valenciana-sve",
+   "naziv": "Universidad Internacional Valenciana",
+   "web": "https://www.universidadviu.com/",
+   "stranica": 102,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/Gu%C3%ADa%20de%20asignatura_48GLOG_Trabajo%20Final%20de%20Grado%20%28WEB%29.pdf",
+     "naslov": "Trabajo Fin de Grado Trabajo Fin de Grado - Grado en Logopedia",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "c656bf56ad30b1430332b3bb0d5e8ac984bed09190949fcffc26efbe3ece03ce"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-internacional-valenciana-gestoreditorial",
+   "naziv": "Facultad de Artes, Humanidades y Comunicación",
+   "web": "https://gestoreditorial.universidadviu.com/",
+   "stranica": 57,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-instituto-universitario-de-integracion-en-la-comunidad-sve",
+   "naziv": "Instituto Universitario de Integración en la Comunidad",
+   "web": "https://inico.usal.es/",
+   "stranica": 50,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-deusto-sve",
+   "naziv": "Universidad de Deusto",
+   "web": "https://www.deusto.es/",
+   "stranica": 3,
+   "zapreka": "HTTP 403",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-de-deusto-repositorio",
+   "naziv": "Escuela de Doctorado - DIRS",
+   "web": "https://repositorio.deusto.es/",
+   "stranica": 1,
+   "zapreka": "robots.txt ne dopusta",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-centro-universitario-de-la-defensa-en-san-javier-sve",
+   "naziv": "Centro Universitario de la Defensa en San Javier",
+   "web": "https://www.cud.upct.es/",
+   "stranica": 176,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-conservatorio-superior-de-musica-de-cordoba-sve",
+   "naziv": "Conservatorio Superior de Música de Córdoba",
+   "web": "https://csmcordoba.com/",
+   "stranica": 64,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://csmcordoba.com/wp-content/uploads/2025/10/GUIA-TFG-25_26-.pdf",
+     "naslov": "Guía docente TFG",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "8c0477991eabd799c6f1555aecfd77f0588a2a96073998a1e7da97f5fae67855"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-centro-universitario-san-isidoro-sve",
+   "naziv": "Centro Universitario San Isidoro",
+   "web": "https://www.centrosanisidoro.es/",
+   "stranica": 169,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-bircham-international-university-sve",
+   "naziv": "Bircham International University",
+   "web": "https://www.bircham.edu/",
+   "stranica": 3,
+   "zapreka": "HTTP 403",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-conservatorio-superior-de-musica-de-malaga-sve",
+   "naziv": "Conservatorio Superior de Música de Málaga",
+   "web": "https://conservatoriosuperiormalaga.com/",
+   "stranica": 86,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-asociacion-universitaria-iberoamericana-de-postgrado-sve",
+   "naziv": "Asociación Universitaria Iberoamericana de Postgrado",
+   "web": "https://www.auip.org/",
+   "stranica": 2,
+   "zapreka": "certifikat",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-centro-universitario-de-la-defensa-zaragoza-sve",
+   "naziv": "Centro Universitario de la Defensa Zaragoza",
+   "web": "https://cud-agm.es/",
+   "stranica": 92,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://cud-agm.es/assets/recursos-cud/68d2bc2ae73ee_FC-0706-02%20Plantilla%20Trabajo%20Fin%20de%20M%C3%A1ster.docx",
+     "naslov": "FC-0706-02 Plantilla",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "ccd958a486c3443ed034321c01da387a985ae0f63bf8b12533400bfaa7929034"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-internacional-de-cataluna-sve",
+   "naziv": "Universidad Internacional de Cataluña",
+   "web": "https://www.uic.es/",
+   "stranica": 90,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-fundacion-rego-sve",
+   "naziv": "Fundación Rego",
+   "web": "https://www.cesda.com/",
+   "stranica": 272,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-san-pablo-ceu-sve",
+   "naziv": "Universidad San Pablo CEU",
+   "web": "https://www.uspceu.com/",
+   "stranica": 271,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-san-pablo-ceu-idee",
+   "naziv": "Real Instituto de Estudios Europeos",
+   "web": "https://www.idee.ceu.es/",
+   "stranica": 86,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-san-pablo-ceu-iea",
+   "naziv": "Instituto de Estudios de las Adicciones IEA-CEU",
+   "web": "https://iea.ceu.es/",
+   "stranica": 53,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-san-pablo-ceu-institutodemocracia",
+   "naziv": "Instituto de Estudio de la Democracia CEU",
+   "web": "https://institutodemocracia.ceu.es/",
+   "stranica": 47,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-san-pablo-ceu-institutofamilia",
+   "naziv": "Instituto de la Familia CEU",
+   "web": "https://institutofamilia.ceu.es/",
+   "stranica": 83,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-san-pablo-ceu-visitavirtual",
+   "naziv": "Facultad de Ciencias Económicas y Empresariales",
+   "web": "https://visitavirtual.uspceu.com/",
+   "stranica": 6,
+   "zapreka": "HTTP 404",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-iese-business-school-universidad-de-navarra-sve",
+   "naziv": "IESE Business School, Universidad de Navarra",
+   "web": "https://www.iese.edu/",
+   "stranica": 182,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-abat-oliba-ceu-sve",
+   "naziv": "Universidad Abat Oliba CEU",
+   "web": "https://www.uaoceu.es/",
+   "stranica": 37,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-abat-oliba-ceu-escuelavitae",
+   "naziv": "Vitae Escola de l'Esport i la Salut",
+   "web": "https://www.escuelavitae.com/",
+   "stranica": 76,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-abat-oliba-ceu-investigacion",
+   "naziv": "Facultad de Derecho y Empresa",
+   "web": "https://investigacion.uaoceu.es/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-del-atlantico-medio-sve",
+   "naziv": "Universidad del Atlántico Medio",
+   "web": "https://www.universidadatlanticomedio.es/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.universidadatlanticomedio.es/PlanEstudios/DescargarDocumentoWeb?IdPrograma=170&Tipo=Plan&URL=tfg",
+     "naslov": "Guía Práctica de Elaboración de TFG",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "ee67962a2425d1934dca8d28dcef8e708f443c72b1e0adf6f5af851ae8091678"
+    },
+    {
+     "url": "https://www.universidadatlanticomedio.es/PlanEstudios/DescargarDocumentoWeb?IdPrograma=135&Tipo=Plan&URL=Gu%C3%ADa_elaboraci%C3%B3n_TFG_2026-2027",
+     "naslov": "Guía elaboración TFG 2026-2027",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [
+      2026
+     ],
+     "sha256": "cad6729e447878a1ed5a40d7113a61485bd12756331075dbebae42fd8b733d0d"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-de-mondragon-sve",
+   "naziv": "Universidad de Mondragón",
+   "web": "https://www.mondragon.edu/",
+   "stranica": 265,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-mondragon-lanki",
+   "naziv": "Humanitate eta Hezkuntza Zientzien Fakultatea",
+   "web": "https://lanki.mondragon.edu/",
+   "stranica": 27,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-mondragon-vr",
+   "naziv": "Escuela Politécnica Superior",
+   "web": "https://vr.mondragon.edu/",
+   "stranica": 3,
+   "zapreka": "HTTP 403",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-unie-universidad-sve",
+   "naziv": "UNIE Universidad",
+   "web": "https://www.universidadunie.com/",
+   "stranica": 105,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-jaen-sve",
+   "naziv": "Universidad de Jaén",
+   "web": "https://www.ujaen.es/",
+   "stranica": 719,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://facexp.ujaen.es/sites/centro_facexp/files/uploads/Trabajo%20Fin%20de%20Grado/Normas%20de%20estilo%20de%20los%20TFG_V_2021_11_24.pdf",
+     "naslov": "Normas de estilo (Versión 2021)",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine"
+     ],
+     "godine": [],
+     "sha256": "441b21aeb6418c2f242c12bb61b76c073148128a9fa60cd8cb6b5323fb77db0d"
+    },
+    {
+     "url": "https://facsoc.ujaen.es/sites/centro_facsoc/files/uploads/Trabajo%20fin%20de%20grado/2025-26/Normas%20de%20estilo%20y%20defensa%20TFG_25-26.pdf",
+     "naslov": "Normas de estilo para la redacción de la memoria del TFG y para su defensa oral",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje"
+     ],
+     "godine": [
+      2025
+     ],
+     "sha256": "7535679e8950ca28648780976403be1fa7f719ebd43a7c9a8692da2dc8a0620a"
+    },
+    {
+     "url": "https://fachum.ujaen.es/sites/centro_fachum/files/uploads/26-27/26-27-CALENDARIO%20DE%20EXAMENES/extraordinaria%20I/Normas%20de%20estilo_TFG%2026_27.pdf",
+     "naslov": "Normas Generales de Estilo, entrega y defensa de la Memoria del Trabajo Fin de Grado .",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje"
+     ],
+     "godine": [],
+     "sha256": "a3e1834a8e2c85428ac756fff46ea9b82a32eb4146210a0f1598a6baab549830"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-de-zaragoza-sve",
+   "naziv": "Universidad de Zaragoza",
+   "web": "https://www.unizar.es/",
+   "stranica": 712,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://sia.unizar.es/documentos/doa/guiadocente/2026/28445_es.pdf",
+     "naslov": "Guía docente de la asignatura (Indicaciones para realización memoria TFG) Guía Docente Trabajo fin de Grado CTA",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "383af2466a1d14f89a5fd9a2e7ef700820eeafc040efc8fa954de2afb3bf4ccb"
+    },
+    {
+     "url": "https://sia.unizar.es/documentos/doa/guiadocente/2025/68773_es.pdf",
+     "naslov": "Guía docente de la asignatura (Indicaciones para realización memoria TFM)",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored"
+     ],
+     "godine": [],
+     "sha256": "0cd6e70b75dff2087f4f271b2c92a1ba1024ceaf6df4a70705be9048e18e2f4b"
+    },
+    {
+     "url": "https://sia.unizar.es/documentos/doa/guiadocente/2025/28445_es.pdf",
+     "naslov": "Guía docente de la asignatura (Indicaciones para realización memoria TFG) Guía Docente Trabajo fin de Grado Veterinaria",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "05e1a7b670dcf87e0cd25b22f73b891db33a651990fca5870c75a895cd20d6a2"
+    },
+    {
+     "url": "https://sia.unizar.es/documentos/doa/guiadocente/2023/28445_es.pdf",
+     "naslov": "Guía docente de la asignatura (Indicaciones para realización memoria TFG) Guía Docente Trabajo fin de Grado Veterinaria",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje"
+     ],
+     "godine": [],
+     "sha256": "f33f8b7d888b4207b08df1c4c272bdb1ed48a3dfcc897f88abd6de7e3d64faae"
+    },
+    {
+     "url": "https://sia.unizar.es/documentos/doa/guiadocente/2025/66864_es.pdf",
+     "naslov": "Guía docente de la asignatura (Indicaciones para realización memoria TFM) Guía Docente Trabajo fin de Máster CTA",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "e9c6a18aafdd1dbbf87750e4379c92c07e3ef03f99f4b3ad59a718ceb414e5e2"
+    },
+    {
+     "url": "https://sia.unizar.es/documentos/doa/guiadocente/2026/30842_es.pdf",
+     "naslov": "Guía docente de la asignatura (Indicaciones para realización memoria TFG) Guía Docente Trabajo fin de Grado CTA",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "1d991dc917f3ca04cebd63cfd1d57db776a6b3452e154903190f4e3ba1c4b875"
+    },
+    {
+     "url": "https://sia.unizar.es/documentos/doa/guiadocente/2025/30842_es.pdf",
+     "naslov": "Guía docente de la asignatura (Indicaciones para realización memoria TFG) Guía Docente Trabajo fin de Grado CTA",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje"
+     ],
+     "godine": [],
+     "sha256": "a867f0f259ebe25f2d98e86d631c02d9dfa1a6cce46960cf6af3d7edb27b2f08"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-de-zaragoza-ciencias",
+   "naziv": "Facultad de Ciencias",
+   "web": "https://ciencias.unizar.es/",
+   "stranica": 89,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-zaragoza-derecho",
+   "naziv": "Facultad de Derecho",
+   "web": "https://derecho.unizar.es/",
+   "stranica": 99,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://derecho.unizar.es/sites/derecho/files/archivos/TFG/estructura_y_normas_de_estilo_del_tfg_en_derecho.pdf",
+     "naslov": "Estructura y Normas de Estilo del TFG en Derecho",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "ff94fc5fc2d89d2d8eb3703947d278f22ff9352d5f88611bb53f24b3f4405c71"
+    },
+    {
+     "url": "https://derecho.unizar.es/sites/derecho/files/archivos/MUGA/2026-27/orientaciones_sobre_estructura_y_normas_de_estilo_tfm_muga.pdf",
+     "naslov": "Orientaciones generales sobre estructura y normas de estilo del TFM",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "margine"
+     ],
+     "godine": [
+      2026
+     ],
+     "sha256": "1e595d2565bffe61fdd81be43c9e1362131d2218329325cf620d6c1ac5a143eb"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-de-zaragoza-educacion",
+   "naziv": "Facultad de Educación",
+   "web": "https://educacion.unizar.es/",
+   "stranica": 100,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-zaragoza-eina",
+   "naziv": "Escuela de Ingeniería y Arquitectura",
+   "web": "https://eina.unizar.es/",
+   "stranica": 82,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-zaragoza-enfermeriahuesca",
+   "naziv": "Escuela Universitaria de Enfermería Hospital General San Jorge",
+   "web": "https://enfermeriahuesca.unizar.es/",
+   "stranica": 16,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-zaragoza-enfermeriateruel",
+   "naziv": "Escuela Universitaria de Enfermería Hospital General Obispo Polanco",
+   "web": "https://enfermeriateruel.unizar.es/",
+   "stranica": 52,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-zaragoza-eps",
+   "naziv": "Escuela Politécnica Superior",
+   "web": "https://eps.unizar.es/",
+   "stranica": 86,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-zaragoza-escueladoctorado",
+   "naziv": "Escuela de Doctorado",
+   "web": "https://escueladoctorado.unizar.es/",
+   "stranica": 108,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-zaragoza-estudios",
+   "naziv": "Estudios Escuela de Doctorado",
+   "web": "https://estudios.unizar.es/",
+   "stranica": 89,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-zaragoza-eupla",
+   "naziv": "Escuela Universitaria Politécnica de La Almunia",
+   "web": "https://eupla.unizar.es/",
+   "stranica": 90,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-zaragoza-eupt",
+   "naziv": "Escuela Universitaria Politécnica",
+   "web": "https://eupt.unizar.es/",
+   "stranica": 85,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-zaragoza-fccsyd",
+   "naziv": "Facultad de Ciencias de la Salud y del Deporte",
+   "web": "https://fccsyd.unizar.es/",
+   "stranica": 95,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://fccsyd.unizar.es/sites/fccsyd/files/archivos/NORMATIVA/normativa_trabajo_fin_de_grado_ccafd.pdf",
+     "naslov": "Normativa TFG G. Ciencias de la Actividad Física y del Deporte",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "4ba15f11d1004efbb3c4a7143a05ba6dd723dc02a09801b85c9b3da8890eed77"
+    },
+    {
+     "url": "https://fccsyd.unizar.es/sites/fccsyd/files/archivos/NORMATIVA/normativa_tfg_grado_odontologia_v2.pdf",
+     "naslov": "Normativa TFG G. Odontología",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "103e20f7413e903c0309f8e21dd1b11a3cd166fe9ee326476afaa3c9c8a7965b"
+    },
+    {
+     "url": "https://fccsyd.unizar.es/sites/fccsyd/files/archivos/NORMATIVA/normativa_complementaria_tfg_nhd_2026_v2.pdf",
+     "naslov": "Normativa TFG G. Nutrición Humana y Dietética",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "8fd66653e036d3cb1efee41ee0a5e53cdd6712f85029d8484f03c861398f34a9"
+    },
+    {
+     "url": "https://fccsyd.unizar.es/sites/fccsyd/files/archivos/NORMATIVA/normativa_tfg_tfm_fccsd_2026_v2.pdf",
+     "naslov": "Normativa para la elaboración de Trabajos Fin de Grado y Fin de Máster en la Facultad de Ciencias de la Salud y del Deporte",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "f03d118b1365dc6a93f652d7c6f49256c1976051659b6b7952c64e43a812e08d"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-de-zaragoza-fcs",
+   "naziv": "Facultad de Ciencias de la Salud",
+   "web": "https://fcs.unizar.es/",
+   "stranica": 85,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://fcs.unizar.es/sites/fcs/files/archivos/Curso%202026-27/TFG_TFM/0307_manual_tfg_to_26-27.pdf",
+     "naslov": "Trabajo Fin de Grado 2026-27",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [
+      2026
+     ],
+     "sha256": "4c451824df9c28d8ad8fd683c98579d8f70f9697419e6d9d9b156f3f2b7dd57c"
+    },
+    {
+     "url": "https://fcs.unizar.es/sites/fcs/files/archivos/Curso%202026-27/TFG_TFM/manual_tfg_fisioterapia_26-27_aprobado_por_cgc_grado_fisioterapia.pdf",
+     "naslov": "Trabajo Fin de Grado 2026-27",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [
+      2026
+     ],
+     "sha256": "2f416154021ddf2f525193e1161327d2b7eb40c4f81bcb435c5d2e357dc37bb8"
+    },
+    {
+     "url": "https://fcs.unizar.es/sites/fcs/files/archivos/Curso%202026-27/TFG_TFM/manual_tfg_enfermeria_26-27.pdf",
+     "naslov": "Trabajo Fin de Grado 2026-27",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [
+      2026
+     ],
+     "sha256": "506550a1daa06828aa6d158b7e812ed6d137b2c1553652355da753132fe1c7dc"
+    },
+    {
+     "url": "https://fcs.unizar.es/sites/fcs/files/archivos/Curso%202026-27/TFG_TFM/manual_tfm_gs_2026_27_def.pdf",
+     "naslov": "Trabajo Fin de Máster 2026-27",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [
+      2026
+     ],
+     "sha256": "74605051dd2ca2514220a1963c9913411c01c5fd54383510a7e924c502820240"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-de-zaragoza-fcsh",
+   "naziv": "Facultad de Ciencias Sociales y Humanas",
+   "web": "https://fcsh.unizar.es/",
+   "stranica": 92,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://fcsh.unizar.es/sites/fcsh/files/archivos/TFG/ManualEstilo_TFG_BBAA.pdf",
+     "naslov": "BBAA - Manual Estilo →",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "e0dd5cc838bfcef595032efcbbaf1f6d702a99398be2efdd4b5116f23885e860"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-de-zaragoza-fecem",
+   "naziv": "Facultad de Economía y Empresa",
+   "web": "https://fecem.unizar.es/",
+   "stranica": 87,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-zaragoza-fegp",
+   "naziv": "Facultad de Empresa y Gestión Pública",
+   "web": "https://fegp.unizar.es/",
+   "stranica": 74,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-zaragoza-fyl",
+   "naziv": "Facultad de Filosofía y Letras",
+   "web": "https://fyl.unizar.es/",
+   "stranica": 87,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-zaragoza-magister",
+   "naziv": "Facultad de Ciencias Humanas y de la Educación",
+   "web": "https://magister.unizar.es/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-zaragoza-medicina",
+   "naziv": "Facultad de Medicina",
+   "web": "https://medicina.unizar.es/",
+   "stranica": 77,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-zaragoza-sociales",
+   "naziv": "Facultad de Ciencias Sociales y del Trabajo",
+   "web": "https://sociales.unizar.es/",
+   "stranica": 83,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-zaragoza-veterinaria",
+   "naziv": "Facultad de Veterinaria",
+   "web": "https://veterinaria.unizar.es/",
+   "stranica": 99,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-eu-business-school-barcelona-sve",
+   "naziv": "EU Business School, Barcelona",
+   "web": "https://www.euruni.edu/",
+   "stranica": 162,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-politecnica-de-valencia-sve",
+   "naziv": "Universidad Politécnica de Valencia",
+   "web": "https://www.upv.es/",
+   "stranica": 469,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.upv.es/entidades/bbaa/download/19393",
+     "naslov": "Guía y manual de estilo TFG Grados BBAA, CRBBCC y DTC",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "027e9be09fba2589533342b13fa65255598c8d83abf7597c951c828378b0a667"
+    },
+    {
+     "url": "https://www.upv.es/entidades/ade/download/26878",
+     "naslov": "Plantilla TFM MUGEPS",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "0f113725d36c37d7b5a08c02619dcb6342e7e66fd8ed49d3bba226333395806f"
+    },
+    {
+     "url": "https://www.upv.es/entidades/edoctorado/download/35776",
+     "naslov": "Guía de buenas prácticas para supervisión de tesis Guía de buenas prácticas para supervisión de tesis",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "996cf462edab0fb765fbaa9a7e3bbf2618740e7372bfdca5034519e3690cf49b"
+    },
+    {
+     "url": "https://www.upv.es/entidades/epsg/download/20045",
+     "naslov": "Normativa, plazos y documentos TFG",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored"
+     ],
+     "godine": [],
+     "sha256": "49b8cff54605b0eff8dab06a5718b27d49581d1076a6e28150361b0f80b38542"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-politecnica-de-valencia-60etsa",
+   "naziv": "Escuela Técnica Superior de Arquitectura",
+   "web": "https://60etsa.blogs.upv.es/",
+   "stranica": 2,
+   "zapreka": "prevelik ili krive vrste",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-politecnica-de-valencia-culturabbaa",
+   "naziv": "Facultat de Belles Arts",
+   "web": "https://culturabbaa.webs.upv.es/",
+   "stranica": 46,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-politecnica-de-valencia-grem",
+   "naziv": "Instituto de Ciencias de la Educación - (ICE)",
+   "web": "https://grem.upv.es/",
+   "stranica": 31,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-politecnica-de-valencia-iccp",
+   "naziv": "Escuela Técnica Superior de Ingeniería de Caminos, Canales y Puertos",
+   "web": "https://www.iccp.upv.es/",
+   "stranica": 124,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-politecnica-de-valencia-ideas",
+   "naziv": "Escuela Politécnica Superior de Gandia",
+   "web": "https://www.ideas.upv.es/",
+   "stranica": 205,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-politecnica-de-valencia-mba",
+   "naziv": "Escuela Politécnica Superior de Alcoy",
+   "web": "https://mba.upv.es/",
+   "stranica": 2,
+   "zapreka": "tunnel error: unsuccessful",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-politecnica-de-valencia-museo",
+   "naziv": "Escuela Técnica Superior de Ingeniería Informática",
+   "web": "https://museo.inf.upv.es/",
+   "stranica": 61,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-politecnica-de-valencia-piae",
+   "naziv": "Escuela Técnica Superior de Ingeniería Geodésica, Cartográfica y Topográfica",
+   "web": "https://piae.blogs.upv.es/",
+   "stranica": 2,
+   "zapreka": "tunnel error: unsuccessful",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-politecnica-de-valencia-poliformat",
+   "naziv": "Escuela Técnica Superior de Ingeniería Agronómica y del Medio Natural",
+   "web": "https://poliformat.upv.es/",
+   "stranica": 31,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-politecnica-de-valencia-polilabs",
+   "naziv": "Escuela Técnica Superior de Ingeniería de Edificación",
+   "web": "https://polilabs.upv.es/",
+   "stranica": 3,
+   "zapreka": "HTTP 403",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-escuela-oficial-de-idiomas-de-granada-sve",
+   "naziv": "Escuela Oficial de Idiomas de Granada",
+   "web": "https://www.eoidegranada.org/",
+   "stranica": 62,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-publica-de-navarra-upna-sve",
+   "naziv": "Universidad Pública de Navarra (UPNA)",
+   "web": "https://www.unavarra.es/",
+   "stranica": 149,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-publica-de-navarra-upna-miaulario",
+   "naziv": "Faculty of Economics and Business Administration",
+   "web": "https://miaulario.unavarra.es/",
+   "stranica": 1,
+   "zapreka": "robots.txt ne dopusta",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-de-extremadura-sve",
+   "naziv": "Universidad de Extremadura",
+   "web": "https://www.unex.es/",
+   "stranica": 3,
+   "zapreka": "HTTP 403",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-pontificia-comillas-sve",
+   "naziv": "Universidad Pontificia Comillas",
+   "web": "https://www.comillas.edu/",
+   "stranica": 487,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-pontificia-comillas-web",
+   "naziv": "ICAI Escuela Técnica Superior de Ingeniería Ver más",
+   "web": "https://web.comillas.edu/",
+   "stranica": 0,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-escp-business-school-sve",
+   "naziv": "ESCP Business School",
+   "web": "https://escp.eu/",
+   "stranica": 106,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-miguel-hernandez-de-elche-sve",
+   "naziv": "Universidad Miguel Hernández de Elche",
+   "web": "https://www.umh.es/",
+   "stranica": 168,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-autonoma-de-madrid-sve",
+   "naziv": "Universidad Autónoma de Madrid",
+   "web": "https://www.uam.es/",
+   "stranica": 716,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-autonoma-de-madrid-cial",
+   "naziv": "CIAL Instituto de Investigación en Ciencias de la Alimentación",
+   "web": "https://www.cial.uam-csic.es/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-autonoma-de-madrid-fjd",
+   "naziv": "IIS-FJD Instituto de Investigación Sanitaria de la Fundación Jiménez Díaz",
+   "web": "https://www.fjd.es/",
+   "stranica": 3,
+   "zapreka": "HTTP 403",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-autonoma-de-madrid-iadchem",
+   "naziv": "IADCHEM Instituto de Investigación Avanzada en Ciencias Químicas",
+   "web": "https://iadchem.uam.es/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-autonoma-de-madrid-icfs-uam",
+   "naziv": "ICFS Instituto de Ciencias Forenses y de la Seguridad",
+   "web": "https://www.icfs-uam.es/",
+   "stranica": 86,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-autonoma-de-madrid-icmat",
+   "naziv": "ICMAT Instituto de Ciencias Matemáticas",
+   "web": "https://www.icmat.es/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-autonoma-de-madrid-icmm",
+   "naziv": "ICMM Instituto de Ciencia de Materiales de Madrid",
+   "web": "https://www.icmm.csic.es/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-autonoma-de-madrid-icp",
+   "naziv": "ICP Instituto de Catálisis y Petroleoquímica",
+   "web": "https://icp.csic.es/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-autonoma-de-madrid-icv",
+   "naziv": "ICV Instituto de Cerámica y Vidrio",
+   "web": "https://www.icv.csic.es/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-autonoma-de-madrid-idipaz",
+   "naziv": "IdiPAZ Instituto de Investigación Sanitaria del Hospital Universitario La Paz",
+   "web": "https://idipaz.es/",
+   "stranica": 84,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-autonoma-de-madrid-ift",
+   "naziv": "IFT Instituto de Física Teórica",
+   "web": "https://www.ift.uam-csic.es/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-autonoma-de-madrid-iib",
+   "naziv": "IIBM Instituto de Investigaciones Biomédicas Alberto Sols",
+   "web": "https://www.iib.uam.es/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-autonoma-de-madrid-imas12",
+   "naziv": "i+12 Instituto de Investigación Sanitaria Hospital 12 de Octubre",
+   "web": "https://imas12.es/",
+   "stranica": 85,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-autonoma-de-madrid-imn",
+   "naziv": "IMN Instituto de Micro y Nanotecnología",
+   "web": "http://www.imn.cnm.csic.es/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-autonoma-de-madrid-iundia",
+   "naziv": "IUNDIA Instituto de Necesidades y Derechos de la Infancia y Adolescencia",
+   "web": "http://www.iundia.es/",
+   "stranica": 14,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-autonoma-de-madrid-portal",
+   "naziv": "Escuela de Doctorado UAM",
+   "web": "https://portal.uam.es/",
+   "stranica": 0,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-escuela-de-estudios-superiores-esic-sacerdotes-del-sagrado-c-sve",
+   "naziv": "Escuela de Estudios Superiores ESIC Sacerdotes del Sagrado Corazón de Jesús",
+   "web": "https://www.esic.edu/",
+   "stranica": 73,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-abierta-de-cataluna-sve",
+   "naziv": "Universidad Abierta de Cataluña",
+   "web": "https://www.uoc.edu/",
+   "stranica": 98,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-abierta-de-cataluna-blogs",
+   "naziv": "Faculty of Information and Communication Sciences",
+   "web": "https://blogs.uoc.edu/",
+   "stranica": 3,
+   "zapreka": "HTTP 403",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-abierta-de-cataluna-idp",
+   "naziv": "Faculty of Law and Political Science",
+   "web": "https://idp.uoc.edu/",
+   "stranica": 4,
+   "zapreka": "zastita od robota",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-abierta-de-cataluna-lletra",
+   "naziv": "Faculty of Arts and Humanities",
+   "web": "https://lletra.uoc.edu/",
+   "stranica": 13,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-abierta-de-cataluna-mosaic",
+   "naziv": "Faculty of Computer Science, Multimedia and Telecommunications",
+   "web": "https://mosaic.uoc.edu/",
+   "stranica": 75,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-abierta-de-cataluna-oikonomics",
+   "naziv": "Faculty of Economics and Business",
+   "web": "https://oikonomics.uoc.edu/",
+   "stranica": 94,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-elisava-facultat-de-disseny-i-enginyeria-de-barcelona-sve",
+   "naziv": "Elisava, Facultat de Disseny i Enginyeria de Barcelona",
+   "web": "https://www.elisava.net/",
+   "stranica": 92,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-valladolid-sve",
+   "naziv": "Universidad de Valladolid",
+   "web": "https://www.uva.es/",
+   "stranica": 680,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://facultaddecomerciorrll.uva.es/wp-content/uploads/2026/01/5-Reglamento-Interno-TFG-logo-nuevo-y-para-cualquier-grado-.pdf",
+     "naslov": "Facultad de Comercio y Relaciones Laborales (TFG)",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "4c22207a509fa1498fbfd8ae1acc1f33dec7d2793f6e949fd2a355ca09c2e700"
+    },
+    {
+     "url": "https://med.uva.es/download/545/tfg/140572/guia-proyecto-docente-tfg-2025-2026.pdf",
+     "naslov": "Guia-Proyecto-Docente-TFG-2025-2026 Guia-Proyecto-Docente-TFG-2025-2026",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [
+      2025
+     ],
+     "sha256": "27fd8e0cefa3f1f21e4b456276499c7a9d2ea9ed7757c971358c93d7e1c7e57c"
+    },
+    {
+     "url": "https://med.uva.es/wp-content/uploads/2026/07/45923-GUIA-DOCENTE-TFG-4o-26-27.pdf",
+     "naslov": "Guia Docente TFG - 26/27 Guia Docente TFG - 26/27",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "780b9f75ed36463c65fe3abd254a8fe64caff9879d9ca216502455231512629b"
+    },
+    {
+     "url": "https://secretariageneral.uva.es/_documentos/VII-Bis.22.-Normativa-TFG-Facultad-de-Comercio.pdf",
+     "naslov": "Facultad de Comercio (TFG)",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "0286fbde815adf99ce4efa2ac6ff1aa49ef033be6bfb710607cdb2819f775a1d"
+    },
+    {
+     "url": "https://med.uva.es/storage/2025/01/Guia-docente-del-grado-BMyTA-para-TFGb2024_25.pdf",
+     "naslov": "Guía docente del grado BMyTA para TFG_2024_25",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "citiranje"
+     ],
+     "godine": [
+      2024
+     ],
+     "sha256": "e23ea33099269fc03c6909187ec3ddfbd3678ba0488e64b71492790d8ae7f009"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-university-school-of-nursing-and-occupational-therapy-of-ter-sve",
+   "naziv": "University School of Nursing and Occupational Therapy of Terrassa",
+   "web": "https://euit.fdsll.cat/",
+   "stranica": 85,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidade-da-coruna-sve",
+   "naziv": "Universidade da Coruña",
+   "web": "https://www.udc.gal/",
+   "stranica": 237,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-a-distancia-de-madrid-sve",
+   "naziv": "Universidad a Distancia de Madrid",
+   "web": "https://www.udima.es/",
+   "stranica": 93,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.udima.es/sites/udima.es/files/Instrucciones-TFG-ADE.pdf",
+     "naslov": "instrucciones",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "349372848cb7458f774550376c638d9862fad1580d5add896fec4523d4536156"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-de-la-laguna-sve",
+   "naziv": "Universidad de La Laguna",
+   "web": "https://www.ull.es/",
+   "stranica": 356,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-escuela-de-negocios-ieside-sve",
+   "naziv": "Escuela de Negocios IESIDE",
+   "web": "https://www.afundacion.org/",
+   "stranica": 83,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-escuela-superior-de-diseno-de-aragon-sve",
+   "naziv": "Escuela Superior de Diseño de Aragón",
+   "web": "https://www.esda.es/",
+   "stranica": 145,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-las-palmas-de-gran-canaria-sve",
+   "naziv": "Universidad de Las Palmas de Gran Canaria",
+   "web": "https://www.ulpgc.es/",
+   "stranica": 3,
+   "zapreka": "HTTP 403",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-cardenal-herrera-ceu-sve",
+   "naziv": "Universidad Cardenal Herrera CEU",
+   "web": "https://www.uchceu.es/",
+   "stranica": 251,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-cardenal-herrera-ceu-angelayala",
+   "naziv": "Instituto de Humanidades Ángel Ayala",
+   "web": "https://www.angelayala.ceu.es/",
+   "stranica": 70,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-cardenal-herrera-ceu-gestionacademicavirtual",
+   "naziv": "Director de Instituto de Diseño, Innovación y Tecnología",
+   "web": "https://gestionacademicavirtual.uchceu.es/",
+   "stranica": 1,
+   "zapreka": "robots.txt ne dopusta",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-rey-juan-carlos-sve",
+   "naziv": "Universidad Rey Juan Carlos",
+   "web": "https://www.urjc.es/",
+   "stranica": 43,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-rey-juan-carlos-info",
+   "naziv": "Escuela Internacional de Doctorado",
+   "web": "https://info.urjc.es/",
+   "stranica": 2,
+   "zapreka": "prevelik ili krive vrste",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-ateneo-universitario-sant-pacia-sve",
+   "naziv": "Ateneo Universitario Sant Pacià",
+   "web": "https://edusantpacia.cat/",
+   "stranica": 85,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-san-jorge-sve",
+   "naziv": "Universidad San Jorge",
+   "web": "https://www.usj.es/",
+   "stranica": 203,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-gerona-sve",
+   "naziv": "Universidad de Gerona",
+   "web": "https://www.udg.edu/",
+   "stranica": 41,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-gerona-eps",
+   "naziv": "Escola Politècnica Superior",
+   "web": "https://eps.udg.edu/",
+   "stranica": 57,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-institut-de-biomedicina-de-la-ub-sve",
+   "naziv": "Institut de Biomedicina de la UB",
+   "web": "https://www.ub.edu/",
+   "stranica": 4,
+   "zapreka": "nedostupno",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-de-barcelona-sve",
+   "naziv": "Universidad de Barcelona",
+   "web": "https://web.ub.edu/",
+   "stranica": 0,
+   "zapreka": "nedostupno",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-fundacion-privada-escuelas-universitarias-gimbernat-sve",
+   "naziv": "Fundación Privada Escuelas Universitarias Gimbernat",
+   "web": "https://www.eug.es/",
+   "stranica": 6,
+   "zapreka": "certifikat",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-madrid-institute-for-advanced-studies-sve",
+   "naziv": "Madrid Institute for Advanced Studies",
+   "web": "https://www.imdea.org/",
+   "stranica": 147,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-facultad-de-teologia-san-isidoro-de-sevilla-sve",
+   "naziv": "Facultad de Teología San Isidoro de Sevilla",
+   "web": "https://www.sanisidoro.net/",
+   "stranica": 3,
+   "zapreka": "HTTP 403",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-internacional-de-la-rioja-sve",
+   "naziv": "Universidad Internacional de La Rioja",
+   "web": "https://www.unir.net/",
+   "stranica": 3,
+   "zapreka": "HTTP 403",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-internacional-de-la-rioja-creas",
+   "naziv": "Facultad de Artes y Ciencias Sociales",
+   "web": "https://creas.unir.net/",
+   "stranica": 91,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-internacional-de-la-rioja-escueladehumanidades",
+   "naziv": "Escuela de Humanidades",
+   "web": "https://escueladehumanidades.unir.net/",
+   "stranica": 3,
+   "zapreka": "HTTP 403",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-internacional-de-la-rioja-static",
+   "naziv": "Escuela de Doctorado",
+   "web": "https://static.unir.net/",
+   "stranica": 3,
+   "zapreka": "HTTP 403",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-consorcio-de-bibliotecas-universitarias-de-andalucia-cbua-sve",
+   "naziv": "Consorcio de Bibliotecas Universitarias de Andalucía (CBUA)",
+   "web": "https://www.cbua.es/",
+   "stranica": 90,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-escuela-superior-de-administracion-y-direccion-de-empresas-sve",
+   "naziv": "Escuela Superior de Administración y Dirección de Empresas",
+   "web": "https://www.esade.edu/",
+   "stranica": 48,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-tecnologica-atlantico-mediterraneo-utamed-sve",
+   "naziv": "Universidad Tecnológica Atlántico Mediterráneo – UTAMED",
+   "web": "https://www.utamed.es/",
+   "stranica": 85,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-salamanca-sve",
+   "naziv": "Universidad de Salamanca",
+   "web": "https://www.usal.es/",
+   "stranica": 205,
+   "zapreka": "HTTP 403",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-de-salamanca-adventia",
+   "naziv": "E. Aeronáutica Adventia, European College of Aeronautics",
+   "web": "https://adventia.usal.es/",
+   "stranica": 22,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://adventia.usal.es/wp-content/uploads/2024/10/Reglamento-especifico-TFG-Adventia-2024-2025-08-10-2024.pdf",
+     "naslov": "Reglamento específico TFG Adventia 2024-2025 (08-10-2024)",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [
+      2024
+     ],
+     "sha256": "18960f7eb43560475ec85d764f50af702dd5509ef9edf5b69847f413d77f2e2a"
+    },
+    {
+     "url": "https://adventia.usal.es/wp-content/uploads/2022/02/Reglamento-especifico-TFG-Adventia2021-2022-08-11-2021.pdf",
+     "naslov": "Reglamento específico TFG Adventia2021-2022 (08-11-2021)",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [
+      2021
+     ],
+     "sha256": "4670f7521e73c05b1f95fa17dc9479f38c7143a5b8ce2d19972d491f0d5b04e0"
+    },
+    {
+     "url": "https://adventia.usal.es/wp-content/uploads/2021/02/Reglamento-espec%C3%ADfico-TFG-Adventia.pdf",
+     "naslov": "Reglamento específico TFG Adventia",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "c68d374ce4b21e5a636a7fcaef06bfae71388f912c686e6c3cd0037608935f6c"
+    },
+    {
+     "url": "https://adventia.usal.es/wp-content/uploads/2018/10/18-10-09-Reglamento-espec%C3%ADfico-TFG-Adventia.pdf",
+     "naslov": "18-10-09-Reglamento-específico-TFG-Adventia.pdf",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "912b9ed66980d8df1447e9277958be6de7cdb509ae50c8e94be5660bd5ea2033"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-de-salamanca-doctorado",
+   "naziv": "Escuela de Doctorado",
+   "web": "https://doctorado.usal.es/",
+   "stranica": 45,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-salamanca-escueladesalamanca",
+   "naziv": "Escuela de Salamanca",
+   "web": "https://escueladesalamanca.usal.es/",
+   "stranica": 22,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-salamanca-iemyrhd",
+   "naziv": "Instituto de Estudios Medievales y Renacentistas y de Humanidades Digitales (IEMYRhd)",
+   "web": "https://iemyrhd.usal.es/",
+   "stranica": 89,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-villanueva-sve",
+   "naziv": "Universidad Villanueva",
+   "web": "https://www.villanueva.edu/",
+   "stranica": 3,
+   "zapreka": "HTTP 403",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-de-diseno-innovacion-y-tecnologia-sve",
+   "naziv": "Universidad de Diseño, Innovación y Tecnología",
+   "web": "https://www.udit.es/",
+   "stranica": 126,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-diseno-innovacion-y-tecnologia-sciencevalue",
+   "naziv": "Escuela de doctorado",
+   "web": "https://sciencevalue.udit.es/",
+   "stranica": 103,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-pontificia-de-salamanca-sve",
+   "naziv": "Universidad Pontificia de Salamanca",
+   "web": "https://www.upsa.es/",
+   "stranica": 263,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-ie-universidad-sve",
+   "naziv": "IE Universidad",
+   "web": "https://www.ie.edu/",
+   "stranica": 238,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-ie-universidad-docs",
+   "naziv": "IE School of Politics, Economics & Global Affairs",
+   "web": "https://docs.ie.edu/",
+   "stranica": 3,
+   "zapreka": "HTTP 404",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-ie-universidad-ieulabs",
+   "naziv": "IE School of Architecture & Design",
+   "web": "https://ieulabs.ie.edu/",
+   "stranica": 3,
+   "zapreka": "HTTP 403",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-ie-universidad-static",
+   "naziv": "IE School of Arts & Humanities",
+   "web": "https://static.ie.edu/",
+   "stranica": 3,
+   "zapreka": "HTTP 404",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-escuela-de-economia-de-barcelona-sve",
+   "naziv": "Escuela de Economía de Barcelona",
+   "web": "https://bse.eu/",
+   "stranica": 94,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-escuela-de-economia-de-barcelona-events",
+   "naziv": "Barcelona School of Economics",
+   "web": "https://events.bse.eu/",
+   "stranica": 2,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-politecnica-de-cartagena-sve",
+   "naziv": "Universidad Politécnica de Cartagena",
+   "web": "https://www.upct.es/",
+   "stranica": 528,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-politecnica-de-cartagena-agronomos",
+   "naziv": "Escuela Técnica Superior de Ingeniería Agronómica",
+   "web": "https://agronomos.upct.es/",
+   "stranica": 62,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-politecnica-de-cartagena-doctorado",
+   "naziv": "Escuela Internacional de Doctorado",
+   "web": "https://doctorado.upct.es/",
+   "stranica": 82,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://doctorado.upct.es/downloadFile/v8Oql50bA2",
+     "naslov": "Estructura de un documento de Tesis convencional",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "46ac89e90b997ada628b9e7a0c68bd1c4a45a62d0ed329e6c293059a871a532c"
+    },
+    {
+     "url": "https://doctorado.upct.es/downloadFile/mZb3g2rbza",
+     "naslov": "Modelo Portada Documento Tesis",
+     "format": "word",
+     "oblik": [
+      "font",
+      "prored"
+     ],
+     "godine": [],
+     "sha256": "80b26b6d7dc499e52b36a34e13c2c646c5ecdc8a69f0f0af1a8f63faae94e112"
+    },
+    {
+     "url": "https://doctorado.upct.es/downloadFile/JlbxPmBb5X",
+     "naslov": "Modelo Portada Documento Tesis (English)",
+     "format": "word",
+     "oblik": [
+      "font",
+      "prored"
+     ],
+     "godine": [],
+     "sha256": "4b2d4784d4f59c82a9355da114f238e0938ab3074649a80b88bf404f0046d832"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-politecnica-de-cartagena-etsae",
+   "naziv": "Escuela Técnica Superior de Arquitectura y Edificación",
+   "web": "https://etsae.upct.es/",
+   "stranica": 88,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-politecnica-de-cartagena-fce",
+   "naziv": "Facultad de Ciencias de la Empresa",
+   "web": "https://fce.upct.es/",
+   "stranica": 77,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-politecnica-de-cartagena-formacioncontinua",
+   "naziv": "Escuela de Formación Continua",
+   "web": "https://formacioncontinua.upct.es/",
+   "stranica": 27,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-politecnica-de-cartagena-navales",
+   "naziv": "Escuela Técnica Superior de Ingeniería Naval y Oceánica",
+   "web": "https://navales.upct.es/",
+   "stranica": 76,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-politecnica-de-cartagena-teleco",
+   "naziv": "Escuela Técnica Superior de Ingeniería de Telecomunicación",
+   "web": "https://teleco.upct.es/",
+   "stranica": 79,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-nacional-de-educacion-a-distancia-sve",
+   "naziv": "Universidad Nacional de Educación a Distancia",
+   "web": "https://www.uned.es/",
+   "stranica": 1443,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.uned.es/universidad/pdf/GuiasAsignaturasGrados/PDFGuiaPublica?codigoAsignatura=66034041&curso=2027&codigoTitulacion=6603&language=es&esMaster=false",
+     "naslov": "Abrir pdf guía de TRABAJO FIN DE GRADO (TRABAJO SOCIAL) (Ventana nueva)",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "a052a009c3c4ff00cbb8797c27678962c05b8fdb24d4e6cc6852d65d7461a9e8"
+    },
+    {
+     "url": "https://www.uned.es/universidad/pdf/GuiasAsignaturasGrados/PDFGuiaPublica?codigoAsignatura=62014260&curso=2027&codigoTitulacion=6201&language=es&esMaster=false",
+     "naslov": "Abrir pdf guía de TRABAJO FIN DE GRADO (PSICOLOGÍA) (Ventana nueva)",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "80c63b090b351b9ebb595ecb785a31432048d34b032b61ba03c9ae772bfebfc6"
+    },
+    {
+     "url": "https://www.uned.es/universidad/pdf/GuiasAsignaturasGrados/PDFGuiaPublica?codigoAsignatura=62014260&curso=2025&codigoTitulacion=6201&language=es&esMaster=false",
+     "naslov": "Abrir pdf guía de TRABAJO FIN DE GRADO (PSICOLOGÍA) (Ventana nueva)",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "b8802795ff7ec869e89fde676c6a67a8ef83f7003a89f39d276e4a35ca3eb178"
+    },
+    {
+     "url": "https://www.uned.es/universidad/dam/inicio/institucional/secretaria-general/normativa/25_NORMATIVA_TFG_ETSIINFORMATICA.PDF",
+     "naslov": "Normativa de los trabajos de fin de grado de la ETSI Informática (PDF, 277 KB) Normativa de los trabajos de fin de grado de la ETSI Informática (PDF, 277 KB)",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "2386923cd31c7a3736edcfc6ea7aa86ae5261be798b30051f129a08dcbfd82d1"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-nacional-de-educacion-a-distancia-bici",
+   "naziv": "FACULTAD DE CIENCIAS POLÍTICAS Y SOCIOLOGÍA",
+   "web": "https://bici.uned.es/",
+   "stranica": 69,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-nacional-de-educacion-a-distancia-ccar",
+   "naziv": "FACULTAD DE CIENCIAS",
+   "web": "https://ccar.uned.es/",
+   "stranica": 50,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-nacional-de-educacion-a-distancia-linhd",
+   "naziv": "FACULTAD DE FILOLOGÍA",
+   "web": "https://linhd.uned.es/",
+   "stranica": 2,
+   "zapreka": "isteklo vrijeme",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-nacional-de-educacion-a-distancia-multiweb",
+   "naziv": "FACULTAD DE PSICOLOGÍA",
+   "web": "https://multiweb.uned.es/",
+   "stranica": 18,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-nacional-de-educacion-a-distancia-www2",
+   "naziv": "FACULTAD DE EDUCACIÓN",
+   "web": "https://www2.uned.es/",
+   "stranica": 0,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-complutense-de-madrid-sve",
+   "naziv": "Universidad Complutense de Madrid",
+   "web": "https://www.ucm.es/",
+   "stranica": 5,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-europea-miguel-de-cervantes-sve",
+   "naziv": "Universidad Europea Miguel de Cervantes",
+   "web": "https://www.uemc.es/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.uemc.es/wp-content/uploads/2026/11/reglamento_tfg-tfm_5-2024.pdf",
+     "naslov": "Reglamento de Trabajo de Fin de Máster",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "528b4bb47407f4119bcf1d1f0126da162679fb048bd809e277e04e716be4b541"
+    },
+    {
+     "url": "https://www.uemc.es/wp-content/uploads/2026/11/normativa_realizaci_n_tfg_fcsoc.pdf",
+     "naslov": "Directrices para la realización del Trabajo Fin de Grado",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "2e8a515c376bd311a257df69df357e51d97f696cd8ba9cfa54b700f5aaa9db2b"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-liceu-conservatory-of-music-sve",
+   "naziv": "Liceu Conservatory of Music",
+   "web": "https://www.conservatoriliceu.es/",
+   "stranica": 70,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-navarra-sve",
+   "naziv": "Universidad de Navarra",
+   "web": "https://www.unav.edu/",
+   "stranica": 210,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-navarra-portalcientifico",
+   "naziv": "Escuela Técnica Superior de Arquitectura",
+   "web": "https://portalcientifico.unav.edu/",
+   "stranica": 15,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-navarra-tecnun",
+   "naziv": "Tecnun. Escuela de Ingeniería",
+   "web": "https://tecnun.unav.edu/",
+   "stranica": 95,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-school-of-advanced-education-research-and-accreditation-sve",
+   "naziv": "School of Advanced Education, Research and Accreditation",
+   "web": "https://saera.eu/",
+   "stranica": 120,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-leon-sve",
+   "naziv": "Universidad de León",
+   "web": "https://www.unileon.es/",
+   "stranica": 765,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://centros.unileon.es/educacion/files/2026/11/REGLAMENTO-TFG-Facultad-de-Educacion.pdf",
+     "naslov": "REGLAMENTO TFG Facultad de Educación",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "8e49a11080d006aee9d975bcab0ad15591c7f8da1436414f1eef300a58b0af3d"
+    },
+    {
+     "url": "https://filosofiayletras.unileon.es/files/2026/10/Normativa-TFG-Informacion-y-Documentacion-2026.pdf",
+     "naslov": "Normativa específica",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "citiranje"
+     ],
+     "godine": [],
+     "sha256": "a7943a5dcef6b2fa9b93fb38659d39d434735bf47ea3d90014d9e6eb6fe03795"
+    },
+    {
+     "url": "https://filosofiayletras.unileon.es/files/2026/10/Normativa-TFG-Historia_2026-2027.pdf",
+     "naslov": "Normativa específica",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje"
+     ],
+     "godine": [
+      2026
+     ],
+     "sha256": "c0a9decd652352597810cc8bf0d0e21ed49b89345020da0edf969dc540156ffa"
+    },
+    {
+     "url": "https://filosofiayletras.unileon.es/files/2026/03/Reglamento_TFG_Geografia_OT_25_26_enviado.pdf",
+     "naslov": "Normativa específica",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "6446436ef3a645009fb979d06baa9c296918b619b6a56455a4a5c13d47064cda"
+    },
+    {
+     "url": "https://economicas.unileon.es/files/2022/12/NUEVO-Reglamento-TFG-5dic2022.pdf",
+     "naslov": "Reglamento TFG",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "981fb042f3e7e65b79d01418da77b2d2b5384665897c643d407b9147aa3f40dc"
+    },
+    {
+     "url": "https://centros.unileon.es/derecho/files/2020/05/Reglamento-TFM-en-Ciberseguridad-Aprobado-23_01_2020_PRO.pdf",
+     "naslov": "Reglamento TFM en Derecho de la Ciberseguridad y Entorno Digital (Aprobado 23/01/2020)",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "6dd4b3323f9288ee5b4c818dbf1e15847d79bddc9127ce25a4f2de95b658550f"
+    },
+    {
+     "url": "https://filosofiayletras.unileon.es/files/2024/11/Reglamento-TFG-Lengua-y-Literatura-2024-25.pdf",
+     "naslov": "Normativa específica",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [
+      2024
+     ],
+     "sha256": "bbb9c334ead1d4d9330084c79b658b6ef61b30f850fc3aa02ef4f0b9a17a75d1"
+    },
+    {
+     "url": "https://filosofiayletras.unileon.es/files/2024/10/reglamento-y-criterios-TFG-Filologia-Moderna-2024.pdf",
+     "naslov": "Normativa específica",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "9e3235d7d427e1adf816a93316d7684e2e517f4884efd7f22f09a33c4504cacd"
+    },
+    {
+     "url": "https://economicas.unileon.es/files/2024/09/Reglamento-TFGs-Fac.-de-Ciencias-Economicas-y-Empresariales.pdf",
+     "naslov": ": Reglamento TFG Facultad de Ciencias Económicas y Empresariales (mayo 2024)",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "a425fcd15067adce24f0ebf1df76e664efaca852129dce7d0a4c44f18f47c969"
+    },
+    {
+     "url": "https://centros.unileon.es/cienciasdeltrabajo/files/2021/12/Reglamento-TFG-Facultad-Ciencias-del-Trabajo.pdf",
+     "naslov": "Reglamento TFG Facultad Ciencias del Trabajo.",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "a1fe6a15da122136370c10a2afe42ff1f3e7152261f43c84798ed94c363c6b7e"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-de-leon-cursosdeveranoonline",
+   "naziv": "Escuela de Innovación Educativa",
+   "web": "https://cursosdeveranoonline.unileon.es/",
+   "stranica": 47,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-leon-esdule",
+   "naziv": "Escuela de Doctorado",
+   "web": "https://esdule.unileon.es/",
+   "stranica": 89,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-leon-institutos",
+   "naziv": "Instituto de Biología Molecular, Genómica y Proteómica (INBIOMIC) de la Universidad de León",
+   "web": "https://institutos.unileon.es/",
+   "stranica": 95,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-leon-riasc",
+   "naziv": "Instituto de Ciencias Aplicadas a la Ciberseguridad (RIASC)",
+   "web": "https://riasc.unileon.es/",
+   "stranica": 43,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-leon-servicios",
+   "naziv": "Escuela de Formación",
+   "web": "https://servicios.unileon.es/",
+   "stranica": 92,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-real-conservatorio-superior-de-musica-de-madrid-sve",
+   "naziv": "Real Conservatorio Superior de Música de Madrid",
+   "web": "https://rcsmm.eu/",
+   "stranica": 3,
+   "zapreka": "HTTP 403",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-cunef-universidad-sve",
+   "naziv": "CUNEF Universidad",
+   "web": "https://www.cunef.edu/",
+   "stranica": 246,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-jaime-i-sve",
+   "naziv": "Universidad Jaime I",
+   "web": "https://www.uji.es/",
+   "stranica": 343,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-ihcantabria-instituto-de-hidraulica-ambiental-de-la-universi-sve",
+   "naziv": "IHCantabria - Instituto de Hidráulica Ambiental de la Universidad de Cantabria",
+   "web": "https://ihcantabria.com/",
+   "stranica": 108,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-pablo-de-olavide-sve",
+   "naziv": "Universidad Pablo de Olavide",
+   "web": "https://www.upo.es/",
+   "stranica": 271,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://upo.es/cms2/export/sites/facultades/facultad-ciencias-empresariales/es/estudiantes/descargas/TFG/TFG-normas-estilos/Normas-de-estilo-de-elaboracion-y-presentacion-de-los-TFG-FCE-UPO.pdf",
+     "naslov": "Normas de estilo de elaboración y presentación de los TFG FCE UPO Normas de estilo de elaboración y presentación de los TFG FCE UPO",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "07c4d22344235f76c429bcfadd301622de33c09c295e27a9342acdaa18f1c03e"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-pablo-de-olavide-ciges",
+   "naziv": "Escuela de Doctorado",
+   "web": "https://ciges.upo.es/",
+   "stranica": 9,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-internacional-menendez-pelayo-sve",
+   "naziv": "Universidad Internacional Menéndez Pelayo",
+   "web": "https://uimp.es/",
+   "stranica": 163,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.uimp.es/images/pdf/postgrado/doctorado/Instrucciones_formato_tesis.pdf",
+     "naslov": "Instrucciones sobre el formato, encuadernación, redacción e idioma de las tesis doctorales",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine"
+     ],
+     "godine": [],
+     "sha256": "cc5f63af64aa75ab8957657ac02aa84ef1e5675164c847abc03796461d7ef0a7"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-euncet-business-school-sve",
+   "naziv": "EUNCET Business School",
+   "web": "https://www.euncet.com/",
+   "stranica": 97,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidade-de-santiago-de-compostela-sve",
+   "naziv": "Universidade de Santiago de Compostela",
+   "web": "https://www.usc.gal/",
+   "stranica": 213,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://assets.usc.gal/sites/default/files/paragraphs/links/2020-10/normativa-de-trabajo-fin-de-master_final.pdf",
+     "naslov": "Regulamento TFM en Xenómica e Xenética",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "9eee7d3bbfd69f27d68287f9b7dce87afd945d2c8ba30d93c2f184fb46168c66"
+    },
+    {
+     "url": "https://assets.usc.gal/sites/default/files/paragraphs/links/2022-07/Gu%C3%ADa%20de%20TFM%20%20M%C3%A1ster%20en%20PTOPXF.pdf",
+     "naslov": "Guía elaboración e presentación do TFM",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "citiranje"
+     ],
+     "godine": [],
+     "sha256": "95420779cc9fb99fb884c2974d2426c908acfaf8d464ae17435df8eb45aec79c"
+    },
+    {
+     "url": "https://assets.usc.gal/sites/default/files/paragraphs/links/2022-06/Gu%C3%ADa%20TFM-MXDL-%209-06-2022.pdf",
+     "naslov": "Guía para a presentación do TFM",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "citiranje"
+     ],
+     "godine": [],
+     "sha256": "92624d2bf8bc94d2c58e23e2d1b123906fc9ce42ddccfaa96186cb3996dd2035"
+    },
+    {
+     "url": "https://assets.usc.gal/sites/default/files/paragraphs/links/2020-10/guia-docente-tfm-psicoxerontoloxia-2019_20.pdf",
+     "naslov": "Regulamento",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "citiranje"
+     ],
+     "godine": [
+      2019
+     ],
+     "sha256": "9030be5233960087bc259112eacae2bc61aa89184632da21531dffca2fa5223c"
+    },
+    {
+     "url": "https://assets.usc.gal/sites/default/files/paragraphs/moreinfo/2023-11/Gu%C3%ADa%20do%20TFG%20do%20Grao%20en%20Medicina%20e%20do%20Grao%20en%20Odontolox%C3%ADa.pdf_asinado.pdf_.pdf",
+     "naslov": "Guía do TFG do Grao en Medicina e do Grao en Odontoloxía Guía do TFG do Grao en Medicina e do Grao en Odontoloxía.pdf_asinado.pdf_.pdf",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "e423282b699fa8cdc85da7603b41fb955be7c292174f8408bfdc37119507c0d1"
+    },
+    {
+     "url": "https://assets.usc.gal/sites/default/files/paragraphs/moreinfo/2021-05/Normativa%20de%20matr%C3%ADcula%2C%20elaboraci%C3%B3n%20e%20defensa%20dos%20TFG%20en%20Filosof%C3%ADa.pdf",
+     "naslov": "Normativa de matrícula, elaboración e defensa dos TFG en Filosofía Normativa de matrícula, elaboración e defensa dos TFG en Filosofía.pdf",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "ba5bb422412fcf1716760235af24cfa0d470dfaf6b320985d0ce73afca9aee8e",
+     "sken": true
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidade-de-santiago-de-compostela-eaem",
+   "naziv": "Escola de Altos Estudos Musicais de Galicia",
+   "web": "https://eaem.es/",
+   "stranica": 88,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidade-de-santiago-de-compostela-idega",
+   "naziv": "Instituto de Estudos e Desenvolvemento de Galicia",
+   "web": "https://idega.gal/",
+   "stranica": 53,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidade-de-santiago-de-compostela-imatus",
+   "naziv": "Instituto de Materiais (iMATUS)",
+   "web": "https://imatus.usc.es/",
+   "stranica": 60,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidade-de-santiago-de-compostela-investigacion",
+   "naziv": "Instituto de Dereito Industrial GI-1142",
+   "web": "https://investigacion.usc.gal/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidade-de-santiago-de-compostela-libros",
+   "naziv": "Instituto de Ciencias da Educación (ICE)",
+   "web": "https://libros.usc.gal/",
+   "stranica": 4,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidade-de-santiago-de-compostela-revistas",
+   "naziv": "Facultade de Ciencias Económicas e Empresariais",
+   "web": "https://revistas.usc.gal/",
+   "stranica": 124,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidade-de-santiago-de-compostela-usc",
+   "naziv": "Escola de Práctica Xurídica",
+   "web": "http://www.usc.es/",
+   "stranica": 254,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-instituto-universitario-general-gutierrez-mellado-sve",
+   "naziv": "Instituto Universitario General Gutiérrez Mellado",
+   "web": "https://iugm.es/",
+   "stranica": 430,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-escola-superior-de-comerc-internacional-sve",
+   "naziv": "Escola Superior de Comerç Internacional",
+   "web": "https://www.esci.upf.edu/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-escuela-de-alta-direccion-y-administracion-sve",
+   "naziv": "Escuela de Alta Dirección y Administración",
+   "web": "https://www.eada.edu/",
+   "stranica": 96,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-instituto-universitario-de-matematicas-y-aplicaciones-sve",
+   "naziv": "Instituto Universitario de Matemáticas y Aplicaciones",
+   "web": "https://iuma.unizar.es/",
+   "stranica": 94,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-eclesiastica-san-damaso-sve",
+   "naziv": "Universidad Eclesiástica San Dámaso",
+   "web": "https://www.sandamaso.es/",
+   "stranica": 11,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-centro-universitario-sagrada-familia-sve",
+   "naziv": "Centro Universitario Sagrada Familia",
+   "web": "https://magisterio.safa.edu/",
+   "stranica": 2,
+   "zapreka": "certifikat",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-de-malaga-sve",
+   "naziv": "Universidad de Málaga",
+   "web": "https://www.uma.es/",
+   "stranica": 757,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.uma.es/facultad-de-ciencias/navegador_de_ficheros/archivos_ciencias/descargar/docencia%20ciencias/TFG/Documentos/Formato_TFG_F-Ciencias.pdf",
+     "naslov": "Formato para los TFG de la Facultad de Ciencias.",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine"
+     ],
+     "godine": [],
+     "sha256": "828eba66bc420ca3d8af96f3f5e5ad7ab76a23e5a300ad63127460a43e3cf0cc"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-de-malaga-u",
+   "naziv": "Escuela de Doctorado de la Universidad de Málaga",
+   "web": "https://u.uma.es/",
+   "stranica": 1,
+   "zapreka": "robots.txt ne dopusta",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-fundacion-blanquerna-sve",
+   "naziv": "Fundación Blanquerna",
+   "web": "https://www.blanquerna.edu/",
+   "stranica": 92,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-bist-dolors-aleu-graduate-centre-sve",
+   "naziv": "BIST Dolors Aleu Graduate Centre",
+   "web": "https://mmres.bist.eu/",
+   "stranica": 301,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-huelva-sve",
+   "naziv": "Universidad de Huelva",
+   "web": "https://www.uhu.es/",
+   "stranica": 2,
+   "zapreka": "certifikat",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-escuela-naval-militar-sve",
+   "naziv": "Escuela Naval Militar",
+   "web": "https://armada.defensa.gob.es/",
+   "stranica": 62,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-basque-center-for-applied-mathematics-sve",
+   "naziv": "Basque Center for Applied Mathematics",
+   "web": "https://www.bcamath.org/",
+   "stranica": 188,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-catolica-de-valencia-san-vicente-martir-sve",
+   "naziv": "Universidad Católica de Valencia San Vicente Mártir",
+   "web": "https://www.ucv.es/",
+   "stranica": 100,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-catolica-de-valencia-san-vicente-martir-institutodelenguas",
+   "naziv": "Instituto de Lenguas",
+   "web": "https://institutodelenguas.es/",
+   "stranica": 8,
+   "zapreka": "nedostupno",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-catolica-de-valencia-san-vicente-martir-teologiavalencia",
+   "naziv": "Facultad de Teología",
+   "web": "https://www.teologiavalencia.es/",
+   "stranica": 67,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-las-illes-balears-sve",
+   "naziv": "Universidad de las Illes Balears",
+   "web": "https://www.uib.cat/",
+   "stranica": 853,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://fee.uib.cat/documents/d/fee/norm_tfgs-fee-2025_07_14-pdf",
+     "naslov": "Normativa sobre el Treball de Fi de Grau",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje"
+     ],
+     "godine": [],
+     "sha256": "7b9e96a084c81c985a066a103f11e36b221025f78b4d2de2000f8ddb5596307f"
+    },
+    {
+     "url": "https://feducacio.uib.cat/documents/d/feducacio/6-manual_tfg_fe_v2",
+     "naslov": "Podeu accedir a la normativa vigent fent click en aquest enllaç.",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "c5bf9f40b8cb82753e4bf5e4b8a7c44061bb9c1752a12758850358b6cbbd92f5"
+    },
+    {
+     "url": "https://fee.uib.cat/documents/d/fee/normativa-normativa-practiques-en-empreses-ca",
+     "naslov": "Normativa de pràctiques en empreses de la Facultat d'Economia i Empresa",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine"
+     ],
+     "godine": [],
+     "sha256": "ed210affca36e4ee25c9ecccdddcda51f39d2921d26643edb53008a1e5295a28"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-de-las-illes-balears-edoctorat",
+   "naziv": "Escola de Doctorat",
+   "web": "https://edoctorat.uib.cat/",
+   "stranica": 77,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-cedeu-centro-de-estudios-universitarios-sve",
+   "naziv": "CEDEU - Centro de Estudios Universitarios",
+   "web": "https://www.cedeu.es/",
+   "stranica": 154,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-camilo-jose-cela-sve",
+   "naziv": "Universidad Camilo José Cela",
+   "web": "https://www.ucjc.edu/",
+   "stranica": 3,
+   "zapreka": "HTTP 403",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-saint-louis-university-sve",
+   "naziv": "Saint Louis University",
+   "web": "https://www.slu.edu/",
+   "stranica": 117,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-saint-louis-university-gatewaytolaw",
+   "naziv": "School of Law",
+   "web": "https://gatewaytolaw.slu.edu/",
+   "stranica": 1,
+   "zapreka": "HTTP 502",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-basque-culinary-center-sve",
+   "naziv": "Basque Culinary Center",
+   "web": "https://www.bculinary.com/",
+   "stranica": 268,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-suffolk-madrid-sve",
+   "naziv": "Universidad Suffolk Madrid",
+   "web": "https://www.suffolk.edu/",
+   "stranica": 182,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-suffolk-madrid-sites",
+   "naziv": "College of Arts & Sciences",
+   "web": "https://sites.suffolk.edu/",
+   "stranica": 15,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-francisco-de-vitoria-sve",
+   "naziv": "Universidad Francisco de Vitoria",
+   "web": "https://www.ufv.es/",
+   "stranica": 84,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-francisco-de-vitoria-aplfv",
+   "naziv": "Escuela Internacional de Doctorado",
+   "web": "https://aplfv.ufv.es/",
+   "stranica": 4,
+   "zapreka": "isteklo vrijeme",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-francisco-de-vitoria-cdn-omnicanal-prod",
+   "naziv": "Facultad de Medicina",
+   "web": "https://cdn-omnicanal-prod.ufv.es/",
+   "stranica": 3,
+   "zapreka": "HTTP 403",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-francisco-de-vitoria-ddfv",
+   "naziv": "Instituto del Perdón",
+   "web": "https://ddfv.ufv.es/",
+   "stranica": 32,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-instituto-barcelona-de-ciencia-y-tecnologia-sve",
+   "naziv": "Instituto Barcelona de Ciencia y Tecnología",
+   "web": "https://bist.eu/",
+   "stranica": 132,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-rmit-europe-sve",
+   "naziv": "RMIT Europe",
+   "web": "https://www.rmit.eu/",
+   "stranica": 78,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-politecnica-de-cataluna-sve",
+   "naziv": "Universidad Politécnica de Cataluña",
+   "web": "https://www.upc.edu/",
+   "stranica": 420,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://eetac.upc.edu/ca/lescola/legislacio-i-normatives/docs/normativa_tfe",
+     "naslov": "Treball Final de Màster",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "margine"
+     ],
+     "godine": [],
+     "sha256": "30db631c5d9439023f2c5dfa13125c346be7dcd10aa31c9568cb49e41232eaf8"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-politecnica-de-cataluna-epseb",
+   "naziv": "Escola Politècnica Superior d’Edificació de Barcelona. EPSEB",
+   "web": "https://epseb.upc.edu/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://epseb.upc.edu/es/informacion-academica/tfe/ficheros/formato_tfg-tfm.pdf",
+     "naslov": "formato_tfg-tfm.pdf",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "c7f18a7eba0dfc76264a9f4614026f82d7507aa4416aeddfcdb223e4c9eb3ccd"
+    },
+    {
+     "url": "https://epseb.upc.edu/es/calidad/datos/evidencias-indicadores/historico/tfg-tfm/ficheros/formato_tfg-tfm.pdf",
+     "naslov": "formato_tfg-tfm.pdf",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "02e3e0a15078260efa1354a3efa1903e5264eccafd06b375f504acdc572c36bf"
+    },
+    {
+     "url": "https://epseb.upc.edu/es/informacion-academica/tfe/ficheros/manual_tutor_tutora_upc.pdf/",
+     "naslov": "guidelines for thesis tutors)",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "0cf5fc63649a65b5608b0598f5b8bcf2f1a7c24295ab74f785672f86643eb84c",
+     "sken": true
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-politecnica-de-cataluna-epsem",
+   "naziv": "Escola Politècnica Superior d’Enginyeria de Manresa. EPSEM",
+   "web": "https://epsem.upc.edu/",
+   "stranica": 154,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-politecnica-de-cataluna-epsevg",
+   "naziv": "Escola Politècnica Superior d’Enginyeria de Vilanova i la Geltrú. EPSEVG",
+   "web": "https://epsevg.upc.edu/",
+   "stranica": 90,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-politecnica-de-cataluna-eseiaat",
+   "naziv": "Escola Superior d’Enginyeries Industrial, Aeroespacial i Audiovisual de Terrassa. ESEIAAT",
+   "web": "https://eseiaat.upc.edu/",
+   "stranica": 71,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://eseiaat.upc.edu/en/current-course/final-thesis/annexes/eng-annex-vi-master-thesis-report-template.docx",
+     "naslov": "eng-annex-vi-master-thesis-report-template.docx",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "672bd796faadc637abb6e12d5d0a5ac191990c6dd936cc66e1660e18c5444475"
+    },
+    {
+     "url": "https://eseiaat.upc.edu/en/current-course/final-thesis/annexes/eng-annex-vi-bachelor-thesis-report-template.docx",
+     "naslov": "eng-annex-vi-bachelor-thesis-report-template.docx",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "d724a5903f6891a459c74ce40bdf6ae79ede012d6673a4b9a88a29063b196af4"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-politecnica-de-cataluna-fib",
+   "naziv": "Facultat d’Informàtica de Barcelona. FIB",
+   "web": "https://www.fib.upc.edu/",
+   "stranica": 93,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-politecnica-de-cataluna-fme",
+   "naziv": "Facultat de Matemàtiques i Estadística. FME",
+   "web": "https://fme.upc.edu/",
+   "stranica": 85,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-politecnica-de-cataluna-fnb",
+   "naziv": "Facultat de Nàutica de Barcelona. FNB",
+   "web": "https://www.fnb.upc.edu/",
+   "stranica": 136,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-politecnica-de-cataluna-foot",
+   "naziv": "Facultat d’Òptica i Optometria de Terrassa. FOOT",
+   "web": "https://foot.upc.edu/",
+   "stranica": 89,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-politecnica-de-cataluna-marq",
+   "naziv": "ETSAV Escuela Técnica Superior de Arquitectura del Vallès",
+   "web": "https://marq.etsav.masters.upc.edu/",
+   "stranica": 100,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-politecnica-de-cataluna-talent",
+   "naziv": "Màsters i postgraus. UPC School of Professional and Executive Development",
+   "web": "https://www.talent.upc.edu/",
+   "stranica": 79,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-politecnica-de-madrid-sve",
+   "naziv": "Universidad Politécnica de Madrid",
+   "web": "https://www.upm.es/",
+   "stranica": 99,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.upm.es/Estudiantes/Estudios_Titulaciones/Estudios_Doctorado/Tesis/NormasRedaccionTesis",
+     "naslov": "Universidad Politécnica de Madrid",
+     "format": "html",
+     "oblik": [
+      "font",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "f0d1eee69f8a69844ec30cf9aadff89ca75637b78d2af25639a3397758764f0e"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-politecnica-de-madrid-aq",
+   "naziv": "Escuela Técnica Superior de Arquitectura",
+   "web": "https://www.aq.upm.es/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-politecnica-de-madrid-blogs",
+   "naziv": "Escuela Técnica Superior de Ingeniería de Montes, Forestal y del Medio Natural",
+   "web": "https://blogs.upm.es/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-politecnica-de-madrid-denim",
+   "naziv": "Instituto de Fusión Nuclear \"Guillermo Velarde\" (IFN-GV)",
+   "web": "https://www.denim.upm.es/",
+   "stranica": 2,
+   "zapreka": "tunnel error: unsuccessful",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-politecnica-de-madrid-dia",
+   "naziv": "Escuela Técnica Superior de Ingeniería de Sistemas Informáticos",
+   "web": "https://www.dia.fi.upm.es/",
+   "stranica": 4,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-politecnica-de-madrid-diac",
+   "naziv": "Escuela Técnica Superior de Ingeniería y Sistemas de Telecomunicación",
+   "web": "https://www.diac.upm.es/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-politecnica-de-madrid-die",
+   "naziv": "Escuela Técnica Superior de Ingenieros de Telecomunicación",
+   "web": "https://www.die.upm.es/",
+   "stranica": 93,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-politecnica-de-madrid-digym",
+   "naziv": "Escuela Técnica Superior de Ingenieros de Minas y Energía",
+   "web": "https://www.digym.upm.es/",
+   "stranica": 5,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-politecnica-de-madrid-edificacion",
+   "naziv": "Escuela Técnica Superior de Edificación",
+   "web": "https://www.edificacion.upm.es/",
+   "stranica": 76,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-politecnica-de-madrid-epes",
+   "naziv": "Escuela Politécnica de Enseñanza Superior (EPES)",
+   "web": "https://www.epes.upm.es/",
+   "stranica": 33,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-politecnica-de-madrid-etsidi",
+   "naziv": "Escuela Técnica Superior de Ingeniería y Diseño Industrial",
+   "web": "https://www.etsidi.upm.es/",
+   "stranica": 2,
+   "zapreka": "isteklo vrijeme",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-politecnica-de-madrid-etsii",
+   "naziv": "Escuela Técnica Superior de Ingenieros Industriales",
+   "web": "https://www.etsii.upm.es/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-politecnica-de-madrid-etsiinf",
+   "naziv": "Escuela Técnica Superior de Ingenieros Informáticos",
+   "web": "https://www.etsiinf.upm.es/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-politecnica-de-madrid-etsin",
+   "naziv": "Escuela Técnica Superior de Ingenieros Navales",
+   "web": "https://www.etsin.upm.es/",
+   "stranica": 2,
+   "zapreka": "tunnel error: unsuccessful",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-politecnica-de-madrid-geo",
+   "naziv": "Escuela Técnica Superior de Ingenieros en Topografía, Geodesia y Cartografía",
+   "web": "https://www.geo.upm.es/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-politecnica-de-madrid-ice",
+   "naziv": "Instituto de Ciencias de la Educación ICE",
+   "web": "https://www.ice.upm.es/",
+   "stranica": 5,
+   "zapreka": "tunnel error: unsuccessful",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-politecnica-de-madrid-ies",
+   "naziv": "Instituto de Energía Solar (IES)",
+   "web": "https://www.ies.upm.es/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-politecnica-de-madrid-industriales",
+   "naziv": "Escuela Técnica Superior Ingenieros Industriales – Página web de la ETSII UPM",
+   "web": "https://www.industriales.upm.es/",
+   "stranica": 65,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-politecnica-de-madrid-inef",
+   "naziv": "Facultad de Ciencias de la Actividad Física y del Deporte (INEF)",
+   "web": "https://www.inef.upm.es/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-politecnica-de-madrid-mater",
+   "naziv": "Escuela Técnica Superior de Ingenieros de Caminos, Canales y Puertos",
+   "web": "https://www.mater.upm.es/",
+   "stranica": 2,
+   "zapreka": "tunnel error: unsuccessful",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-de-murcia-sve",
+   "naziv": "Universidad de Murcia",
+   "web": "https://www.um.es/",
+   "stranica": 1,
+   "zapreka": "HTTP 502",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-grupos-de-investigacion-para-america-y-africa-latinas-sve",
+   "naziv": "Grupos de Investigación para América y África Latinas",
+   "web": "https://graal.uab.cat/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-marbella-design-academy-sve",
+   "naziv": "Marbella Design Academy",
+   "web": "https://www.designschool.com/",
+   "stranica": 79,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-centro-universitario-de-tecnologia-y-arte-digital-sve",
+   "naziv": "Centro Universitario de Tecnología y Arte Digital",
+   "web": "https://u-tad.com/",
+   "stranica": 82,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-escuela-de-administracion-de-empresas-sve",
+   "naziv": "Escuela de Administración de Empresas",
+   "web": "https://www.eae.es/",
+   "stranica": 177,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-tecnologica-de-las-islas-canarias-sve",
+   "naziv": "Universidad Tecnológica de las Islas Canarias",
+   "web": "https://www.techtitute.com/",
+   "stranica": 3,
+   "zapreka": "zastita od robota",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-carlos-iii-de-madrid-sve",
+   "naziv": "Universidad Carlos III de Madrid",
+   "web": "https://www.uc3m.es/",
+   "stranica": 293,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-nebrija-sve",
+   "naziv": "Universidad Nebrija",
+   "web": "https://www.nebrija.com/",
+   "stranica": 84,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-la-universidad-de-nuevas-tecnologias-deporte-y-salud-sve",
+   "naziv": "La Universidad de Nuevas Tecnologías, Deporte y Salud",
+   "web": "https://www.euneiz.com/",
+   "stranica": 59,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-sevilla-sve",
+   "naziv": "Universidad de Sevilla",
+   "web": "https://www.us.es/",
+   "stranica": 1,
+   "zapreka": "robots.txt ne dopusta",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-ceu-fernando-iii-sve",
+   "naziv": "Universidad CEU Fernando III",
+   "web": "https://uf3ceu.es/",
+   "stranica": 87,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-almunecar-international-school-sve",
+   "naziv": "Almuñecar International School",
+   "web": "https://www.almunecarinternationalschool.org/",
+   "stranica": 128,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-valencia-sve",
+   "naziv": "Universidad de Valencia",
+   "web": "https://www.uv.es/",
+   "stranica": 85,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-valencia-ir",
+   "naziv": "Fòrums Facultat d'Economia",
+   "web": "https://ir.uv.es/",
+   "stranica": 20,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-valencia-tiqueting",
+   "naziv": "ORI Facultat d'Economia",
+   "web": "https://tiqueting.uv.es/",
+   "stranica": 5,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-valencia-webific",
+   "naziv": "Instituto de Física Corpuscular",
+   "web": "https://webific.ific.uv.es/",
+   "stranica": 86,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-institute-of-cosmos-sciences-sve",
+   "naziv": "Institute of Cosmos Sciences",
+   "web": "https://icc.ub.edu/",
+   "stranica": 86,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-cantabria-sve",
+   "naziv": "Universidad de Cantabria",
+   "web": "https://web.unican.es/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-europea-del-atlantico-sve",
+   "naziv": "Universidad Europea del Atlántico",
+   "web": "https://www.uneatlantico.es/",
+   "stranica": 234,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-burgos-sve",
+   "naziv": "Universidad de Burgos",
+   "web": "https://www.ubu.es/",
+   "stranica": 81,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-mer-consortium-sve",
+   "naziv": "MER Consortium",
+   "web": "https://merconsortium.eu/",
+   "stranica": 82,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-europea-de-andalucia-sve",
+   "naziv": "Universidad Europea de Andalucía",
+   "web": "https://universidadeuropea.com/",
+   "stranica": 74,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-europea-de-andalucia-alumni",
+   "naziv": "Escuela Universitaria Real Madrid",
+   "web": "https://alumni.universidadeuropea.com/",
+   "stranica": 37,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-europea-de-andalucia-biblioteca",
+   "naziv": "Escuela de Sostenibilidad",
+   "web": "https://biblioteca.universidadeuropea.com/",
+   "stranica": 179,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-europea-de-andalucia-creativecampus",
+   "naziv": "Facultad de Diseño y Tecnologías Creativas",
+   "web": "https://creativecampus.universidadeuropea.com/",
+   "stranica": 86,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-europea-de-andalucia-portalcientifico",
+   "naziv": "Escuela de Doctorado e Investigación",
+   "web": "https://portalcientifico.universidadeuropea.com/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-europea-de-andalucia-web-uec",
+   "naziv": "Escuela de Arquitectura",
+   "web": "https://web-uec.bibliocrai.universidadeuropea.com/",
+   "stranica": 2,
+   "zapreka": "tunnel error: unsuccessful",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-centre-for-omic-sciences-sve",
+   "naziv": "Centre for Omic Sciences",
+   "web": "https://omicscentre.com/",
+   "stranica": 31,
+   "zapreka": "trazi preglednik",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-escuela-de-administracion-publica-de-cataluna-sve",
+   "naziv": "Escuela de Administración Pública de Cataluña",
+   "web": "https://eapc.gencat.cat/",
+   "stranica": 1,
+   "zapreka": "robots.txt ne dopusta",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-esimar-sve",
+   "naziv": "ESIMar",
+   "web": "https://www.esimar.edu.es/",
+   "stranica": 90,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-instituto-superior-de-estudios-psicologicos-sve",
+   "naziv": "Instituto Superior de Estudios Psicológicos",
+   "web": "https://www.isep.es/",
+   "stranica": 83,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-bsm-universitat-pompeu-fabra-sve",
+   "naziv": "BSM-Universitat Pompeu Fabra",
+   "web": "https://www.bsm.upf.edu/",
+   "stranica": 77,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-bsm-universitat-pompeu-fabra-alumni",
+   "naziv": "Alumni UPF Barcelona School of Management",
+   "web": "https://www.alumni.bsm.upf.edu/",
+   "stranica": 30,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-bsm-universitat-pompeu-fabra-esecretaria",
+   "naziv": "UPF Barcelona School Of Management",
+   "web": "https://esecretaria.bsm.upf.edu/",
+   "stranica": 10,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-cadiz-sve",
+   "naziv": "Universidad de Cádiz",
+   "web": "https://www.uca.es/",
+   "stranica": 963,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://biblioguias.uca.es/subjects/guide.php?subject=TFG",
+     "naslov": "Guía Trabajo Fin de Grado / Fin de Máster - Biblioteca UCA",
+     "format": "html",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "3e1792b3bd22cce4a15a95ba8c701e4acfaebe04138755c837a2efe92bf7967d"
+    },
+    {
+     "url": "https://biblioguias.uca.es/subjects/guide.php?subject=formatos",
+     "naslov": "Guía de Formatos y Gestores Bibliográficos - Biblioteca UCA",
+     "format": "html",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "724feedcd605f1a364bb6b6ec5c429bfc817a8b7b78a0b33690e2e5029ca74e5"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-de-cadiz-ccmaryambientales",
+   "naziv": "Facultad de Ciencias del Mar y Ambientales",
+   "web": "https://ccmaryambientales.uca.es/",
+   "stranica": 113,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-cadiz-ccsociales",
+   "naziv": "Facultad de Ciencias Sociales y de la Comunicación",
+   "web": "https://ccsociales.uca.es/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://ccsociales.uca.es/wp-content/uploads/manual-realizacion-y-asignacion-tfg.pdf?u",
+     "naslov": "Manual para la realización y asignación de los Trabajos Fin de Grado FCSC",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "d797642b031524430f6a0c4e94d20cf8bc56d823f54ffa19fcd4365a2eecc912"
+    },
+    {
+     "url": "https://ccsociales.uca.es/wp-content/uploads/Manual-para-la-realizaci%C3%B3n-y-adjudicaci%C3%B3n-de-TFM.pdf?u",
+     "naslov": "Manual para la realización y asignación de los Trabajos Fin de Máster FCSC",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "487b52db93b5bc634f3ba140e479e69e62a657a68359e1f4e14aaacc5827fe74"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-de-cadiz-cctrabajo",
+   "naziv": "Facultad de Ciencias del Trabajo",
+   "web": "https://cctrabajo.uca.es/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://cctrabajo.uca.es/wp-content/uploads/2022/05/REGLAMENTO_TFG_RR.LL_Y_RR.HH_Y_TS_V.A._FEBRERO_2022_ESTE_ES_EL_VALIDO.pdf?u",
+     "naslov": "Reglamento de los TFG del Grado en Trabajo Social",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "47a38c86167d04fddf4fa45cacf295371734f2102fa7a6b7a077cdc10c2d0ed7"
+    },
+    {
+     "url": "https://cctrabajo.uca.es/wp-content/uploads/2021/03/Plantilla-y-recomendaciones-TFG-Trabajo-Social.-Facultad-Ciencias-del-Trabajo.docx?u",
+     "naslov": "Plantilla y Recomendaciones TFG Trabajo Social",
+     "format": "word",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "340654a9b50bf675e5b665cd8407f0369a895ecf70c529fa6d65921932b9a067"
+    },
+    {
+     "url": "https://cctrabajo.uca.es/wp-content/uploads/2022/09/REGLAMENTO_TFG_RR.LL_Y_RR.HH_Y_TS_V.A._FEBRERO_2022_ESTE_ES_EL_VALIDO-1.pdf?u",
+     "naslov": "Reglamento TFG del Grado en Relaciones Laborales y Recursos Humanos y del Grado en Trabajo Social",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "958d336030c8ae0576f07dde9a1d4957a02bfc8ef25b2eea30ed2b23ca5c7e20"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-de-cadiz-ciencias",
+   "naziv": "Facultad de Ciencias",
+   "web": "https://ciencias.uca.es/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://ciencias.uca.es/wp-content/uploads/2020/09/Guia-TFG-GQUI-V2.0.pdf?u",
+     "naslov": "Normas buenas prácticas del grado en Química",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "2fff78a4863f8f900c44a167943dc086cd65229755ce93b8e4828d34338ae1b4"
+    },
+    {
+     "url": "https://ciencias.uca.es/wp-content/uploads/2020/09/Guia-TFG-DG-QUIMICA-ENOLOGIA.pdf?u",
+     "naslov": "Normas buenas prácticas del doble grado Química-Enología",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine"
+     ],
+     "godine": [],
+     "sha256": "e49b6d02e2809c8ff8ab699525b9de0acfa41e240c1631b8d08c84258867486c"
+    },
+    {
+     "url": "https://ciencias.uca.es/wp-content/uploads/2020/09/Guia-TFG-Bibliografico-GQUI-V2.0.pdf?u",
+     "naslov": "Normas buenas prácticas del TFG bibliográfico del grado en Química",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine"
+     ],
+     "godine": [],
+     "sha256": "261bc4445774622e68bfc0a147f8f10af1114f876774166c0cc9414ff00559c5"
+    },
+    {
+     "url": "https://ciencias.uca.es/wp-content/uploads/2017/03/normas_tfg_tfm_fcc.pdf?u",
+     "naslov": "Normas de la Facultad de Ciencias para la Organización, Realización y Evaluación de Trabajos de Fin de Grado (TFG)/Máster(TFM) relativas al Reglamento Marco UCA",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine"
+     ],
+     "godine": [],
+     "sha256": "9d19feef0823267482be9c6c1c34d5bec6c7cf0f4a362edce15705b3e295535a"
+    },
+    {
+     "url": "https://ciencias.uca.es/wp-content/uploads/2019/03/Normas-TFG-y-TFM.pdf?u",
+     "naslov": "Normas de la Facultad de Ciencias para la organización, realización y evaluación de Trabajos de Fin de Grado/Máster",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "b135f7fed0b49d7e1df6307e2c786b959cfc7d5f824d4e50aa37b8621ffabd8d"
+    },
+    {
+     "url": "https://ciencias.uca.es/wp-content/uploads/2022/12/GUIA-TFG-2022-23.pdf?u",
+     "naslov": "Criterios de evaluación para la defensa del TFG",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [
+      2022
+     ],
+     "sha256": "16d75a13bf8c156b842afa08e299c81657580b5b92bd3f31bb6bab24d3bcb04b"
+    },
+    {
+     "url": "https://ciencias.uca.es/wp-content/uploads/2022/03/GUIA-TFG-2021-22.pdf?u",
+     "naslov": "Criterios de evaluación para la defensa del TFG",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [
+      2021
+     ],
+     "sha256": "357cad7337220017592d78cc2949fb4c08bfab0810164969f5c59c3290cbc10f"
+    },
+    {
+     "url": "https://ciencias.uca.es/wp-content/uploads/2020/04/Guia-TFG_BT_version3.0-_20enero2020_.pdf?u",
+     "naslov": "Criterios de evaluación para la defensa del TFG version 2.0.",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "3498afb6560155351a81d08761e5c74984196370f6d99c31c06ea14b2bcab9f4"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-de-cadiz-derecho",
+   "naziv": "Facultad de Derecho",
+   "web": "https://derecho.uca.es/",
+   "stranica": 102,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://derecho.uca.es/wp-content/uploads/2018/02/Guia-Trabajo-Fin-de-Grado-2018.pdf?u",
+     "naslov": "Guía para la elaboración de los TFG",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje"
+     ],
+     "godine": [],
+     "sha256": "9790f35443e62654d048e8b0ea8e0cd3ae9e7a4c9286231e2a42c892d3c19c62"
+    },
+    {
+     "url": "https://derecho.uca.es/wp-content/uploads/2026/10/REGLAMENTO-TFG_15octubre26.pdf?u",
+     "naslov": "Reglamento Interno de Trabajos de Fin de Grado de la Facultad de Derecho",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "100b66eae94d983e365eddb2b5b7f1090788f5bb26eeeafbb38460aabb00610a"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-de-cadiz-economicas",
+   "naziv": "Facultad de Ciencias Económicas y Empresariales",
+   "web": "https://economicas.uca.es/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-cadiz-educacion",
+   "naziv": "Facultad de Ciencias de la Educación",
+   "web": "https://educacion.uca.es/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://educacion.uca.es/wp-content/uploads/2025/09/GUIA-TFG-INFANTIL-Y-PRIMARIA.-2024-25-CON-ANEXOS.pdf?u",
+     "naslov": "Guía de Buenas Prácticas TFG. GRADO EN EDUCACIÓN INFANTIL Y EDUCACIÓN PRIMARIA",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [
+      2024
+     ],
+     "sha256": "215b8689ea91d9b4a134209ea674f0087ba9d5528b8c20b6350a02d9fb35a2bc"
+    },
+    {
+     "url": "https://educacion.uca.es/wp-content/uploads/2025/09/GUIA-BUENAS-PRA%CC%81CTICA-TFG-_19.11.2024-CON-ANEXOS.pdf?u",
+     "naslov": "Guía de Buenas Prácticas TFG. PSICOLOGÍA",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "7f69358fb8ab28ae9f0edb2552427cad38cd068df904e59f8aea65a1d6d1a575"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-de-cadiz-eidemar",
+   "naziv": "Escuela Internacional de Doctorado en Estudios del Mar",
+   "web": "https://eidemar.uca.es/",
+   "stranica": 98,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-cadiz-enfalgeciras",
+   "naziv": "Facultad de Enfermería",
+   "web": "https://enfalgeciras.uca.es/",
+   "stranica": 95,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://enfalgeciras.uca.es/wp-content/uploads/2025/12/Reglamento-TFG.-Curso-25-26.pdf?u",
+     "naslov": "Reglamento TFG de la Facultad de Enfermería",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "ab69cfe5165fa4d70a43522ab1c7f860fea9b781f8402923314e729a074c8ac3"
+    },
+    {
+     "url": "https://enfalgeciras.uca.es/wp-content/uploads/2025/09/Reglamento-TFM.pdf?u",
+     "naslov": "Reglamento de TFM",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "f063135484b13647fa06c83cbe4de49abed479c401265e55d5988feec9343897"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-de-cadiz-enfermeriayfisioterapia",
+   "naziv": "Facultad de Enfermería y Fisioterapia",
+   "web": "https://enfermeriayfisioterapia.uca.es/",
+   "stranica": 125,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-cadiz-escueladoctoral",
+   "naziv": "Escuela de Doctorado de la Universidad de Cádiz",
+   "web": "https://escueladoctoral.uca.es/",
+   "stranica": 87,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-cadiz-esingenieria",
+   "naziv": "Escuela Superior de Ingeniería",
+   "web": "https://esingenieria.uca.es/",
+   "stranica": 95,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-cadiz-etsingenieria",
+   "naziv": "Escuela Técnica Superior de Ingeniería de Algeciras",
+   "web": "https://etsingenieria.uca.es/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-cadiz-filosofia",
+   "naziv": "Facultad de Filosofía y Letras",
+   "web": "https://filosofia.uca.es/",
+   "stranica": 93,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://filosofia.uca.es/wp-content/uploads/2026/11/GUIA_TFG_EEFF.pdf?u",
+     "naslov": "📘 Guía del Grado en Estudios Franceses 20517",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "0cef1edeabfe82d1cb29a20608f8fb4dbc7b42155f8fa5b7eff4b17f3bc809b4"
+    },
+    {
+     "url": "https://filosofia.uca.es/wp-content/uploads/2026/06/Guia_buenas_practicas_TFM_Ciencias_del_lenguaje_2025-2026.pdf?u",
+     "naslov": "Guía para la elaboración del Trabajo Fin de Máster",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [
+      2025
+     ],
+     "sha256": "e70958fa5a765c569b751233ba14d5d4f08d03ddedcaca6a177f6370c27b4bbc"
+    },
+    {
+     "url": "https://filosofia.uca.es/wp-content/uploads/2026/01/TFM-GUIA-MEHS-25-26.pdf?u",
+     "naslov": "Guía para la elaboración del Trabajo Fin de Máster",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "795e11292dfeeb35ea24228021f546235a0a6d302c362555a3533a17b735b830"
+    },
+    {
+     "url": "https://filosofia.uca.es/wp-content/uploads/2026/06/GUIA-ACADEMICA-ELABORACION-TFM-2025-2026.pdf?u",
+     "naslov": "Guía para la elaboración del Trabajo Fin de Máster",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [
+      2025
+     ],
+     "sha256": "8c9b562e50ce6a5a96825bbc3c73ef6ea58b8b60b8d1cbd31f17fbe9f7457b68"
+    },
+    {
+     "url": "https://filosofia.uca.es/wp-content/uploads/2026/06/821514620_3122014133959.pdf?u",
+     "naslov": "Guía para la elaboración del Trabajo Fin de Máster",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "ec9336a44a4d92a0bf9b8f400c8ea40dbc5ef309eca320c935b9cbe492776ada"
+    },
+    {
+     "url": "https://filosofia.uca.es/wp-content/uploads/2017/04/1737256106_1422014114343.pdf?u",
+     "naslov": "Guía del Grado en Historia Se abre en ventana nueva",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "c3fc74e391ab59e2295129655f9d5c303f61ca87572656ae3434c2d34e986390"
+    },
+    {
+     "url": "https://filosofia.uca.es/wp-content/uploads/2017/04/1357325564_142201411423.pdf?u",
+     "naslov": "Guía del Grado en Filología Clásica Se abre en ventana nueva",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "ccb3f208a5eae475dd2fb2f563a108df2cde334ba7051e771da39d38e1ee7fb7"
+    },
+    {
+     "url": "https://filosofia.uca.es/wp-content/uploads/2017/04/1245345550_142201411416.pdf?u",
+     "naslov": "Guía del Grado en Estudios Franceses",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "0363616eb0b78ae93a75e8f9c5ed74ea87153bc89905371ba69a9f4cddb64747"
+    },
+    {
+     "url": "https://filosofia.uca.es/wp-content/uploads/2017/04/1103254533_1422014114534.pdf?u",
+     "naslov": "Guía del Grado en Humanidades Se abre en ventana nueva",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "8ab421c5547f0bfbaa1f797514728c046a45d905ee81d3487e4976f14d2598c8"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-de-cadiz-medicina",
+   "naziv": "Facultad de Medicina",
+   "web": "https://medicina.uca.es/",
+   "stranica": 96,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-cadiz-nauticas",
+   "naziv": "Escuela de Ingenierías Marina, Náutica y Radioelectrónica",
+   "web": "https://nauticas.uca.es/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://nauticas.uca.es/wp-content/uploads/2026/01/Guia-Elaboracion-TFG-TFM.pdf?u",
+     "naslov": "Guia Elaboración TFG TFM",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje"
+     ],
+     "godine": [],
+     "sha256": "ff19229847a427436c2bf87da8f64367c13e5fc0459accf94b433dd33e74f753"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-de-cadiz-navales",
+   "naziv": "Escuela de Ingeniería Naval y Oceánica",
+   "web": "https://navales.uca.es/",
+   "stranica": 121,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-pompeu-fabra-sve",
+   "naziv": "Universidad Pompeu Fabra",
+   "web": "https://www.upf.edu/",
+   "stranica": 220,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-pompeu-fabra-giving",
+   "naziv": "Facultat de Traducció i Ciències del Llenguatge",
+   "web": "https://giving.upf.edu/",
+   "stranica": 54,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-granada-sve",
+   "naziv": "Universidad de Granada",
+   "web": "https://www.ugr.es/",
+   "stranica": 658,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://grados.ugr.es/ramas/ciencias-salud/grado-terapia-ocupacional/trabajo-fin-grado/guia-docente",
+     "naslov": "Guía docente de Trabajo Fin de Grado (2431199) | Grados UGR",
+     "format": "html",
+     "oblik": [
+      "font",
+      "prored",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "74885f9221aa7f5260e59d4595ca6fe87157d77e2bc217d13820f273bd577e29"
+    },
+    {
+     "url": "https://grados.ugr.es/ramas/ciencias-salud/grado-fisioterapia/trabajo-fin-grado/guia-docente",
+     "naslov": "Guía docente de Trabajo Fin de Grado (2411199) | Grados UGR",
+     "format": "html",
+     "oblik": [
+      "font",
+      "prored",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "c600ec01e9ff3c5001d7b8063b25afb2aca7ff7246dd89d7614512db1a871f19"
+    },
+    {
+     "url": "https://grados.ugr.es/optica/sites/grados/optica/public/inline-files/TFG_GOO_PlantillaMemoria%2026-27.docx",
+     "naslov": "Plantilla para la elaboración de la Memoria del TFG.",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje"
+     ],
+     "godine": [],
+     "sha256": "fbf575b583f86a3121b6708a50641ee0cac58b96a12e21d998847e7380839ad9"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-de-granada-bellasartes",
+   "naziv": "Facultad de Bellas Artes",
+   "web": "https://bellasartes.ugr.es/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-granada-cienciasdelasalud",
+   "naziv": "Facultad de Ciencias de la Salud",
+   "web": "https://cienciasdelasalud.ugr.es/",
+   "stranica": 81,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://cienciasdelasalud.ugr.es/docencia/grados/grado-terapia-ocupacional/trabajo-fin-grado/11/guia-docente",
+     "naslov": "Guía docente de Trabajo Fin de Grado (2431199) | Facultad de Ciencias de la Salud",
+     "format": "html",
+     "oblik": [
+      "font",
+      "prored",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "bbaa7ab44d9bdad7afb19f5bfdd1b54951e38940dde3e68a79d3c0a8ab418a8e"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-de-granada-cienciassaludceuta",
+   "naziv": "Facultad de Ciencias de la Salud de Ceuta",
+   "web": "https://cienciassaludceuta.ugr.es/",
+   "stranica": 91,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://cienciassaludceuta.ugr.es/sites/centros/ccsaludc/public/inline-files/Normativa%20TFG%202026.pdf",
+     "naslov": "clic aquí",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "9e5811a9838e2792c663d4431c0fa7ccaf4bf20179e352c9f5b70e821ac03111"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-de-granada-cienciassaludmelilla",
+   "naziv": "Facultad de Ciencias de la Salud de Melilla",
+   "web": "https://cienciassaludmelilla.ugr.es/",
+   "stranica": 2,
+   "zapreka": "isteklo vrijeme",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-de-granada-deporte",
+   "naziv": "Facultad de Ciencias del Deporte",
+   "web": "https://deporte.ugr.es/",
+   "stranica": 85,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-granada-derecho",
+   "naziv": "Facultad de Derecho",
+   "web": "https://derecho.ugr.es/",
+   "stranica": 94,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-granada-educacion",
+   "naziv": "Facultad de Ciencias de la Educación",
+   "web": "https://educacion.ugr.es/",
+   "stranica": 95,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-granada-escuelaposgrado",
+   "naziv": "Escuela Internacional de Posgrado",
+   "web": "https://escuelaposgrado.ugr.es/",
+   "stranica": 78,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-granada-etsag",
+   "naziv": "School of Architecture",
+   "web": "https://etsag.ugr.es/",
+   "stranica": 69,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://etsag.ugr.es/sites/centros/etsag/public/inline-files/Reglamento_desarrollo_TFG_Grado_Estudios_Arquitectura.pdf",
+     "naslov": "Reglamento sobre el desarrollo de la materia \"Trabajo Fin de Grado\" del Título de Graduado/a en Estudios de Arquitectura",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "ae2f62e8ee3f31e057c089f92bcbf280d92a4d635ba80b2f43c7dce50930fc45"
+    },
+    {
+     "url": "https://etsag.ugr.es/sites/centros/etsag/public/inline-files/Reglamento%20TFG%20definitivo-aprobado_14_12_2016_Informado_por_comisiontitulos.pdf",
+     "naslov": "Reglamento TFG definitivo-aprobado_14_12_2016_Informado_por_comisiontitulos.pdf",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "67945dc41992f44aaa2876e50e01772888d1075f1502d6047f4349259eff2659"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-de-granada-etsiccp",
+   "naziv": "School of Civil Engineering",
+   "web": "https://etsiccp.ugr.es/",
+   "stranica": 88,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-granada-etsie",
+   "naziv": "School of Building Engineering",
+   "web": "https://etsie.ugr.es/",
+   "stranica": 105,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-granada-etsiit",
+   "naziv": "School of Computer and Telecommunication Engineering",
+   "web": "https://etsiit.ugr.es/",
+   "stranica": 2,
+   "zapreka": "isteklo vrijeme",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-de-granada-faciso",
+   "naziv": "Facultad de Ciencias Sociales y Tecnologías Digitales de Melilla",
+   "web": "https://faciso.ugr.es/",
+   "stranica": 79,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://faciso.ugr.es/sites/centros/faciso/public/ficheros/TFG/Gui%CC%81a%20dida%CC%81ctica%20TFG.pdf",
+     "naslov": "Guía TFG (pdf)",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "39143c9dac6a6686872edcbc194e7f804fb7a3758e4abde127c378c76dbf66c1"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-de-granada-faedumel",
+   "naziv": "Facultad de Ciencias de la Educación y del Deporte de Melilla",
+   "web": "https://faedumel.ugr.es/",
+   "stranica": 70,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://faedumel.ugr.es/sites/centros_files/centros_faedumel/public/inline-files/Guia-breve-del-TFG.pdf",
+     "naslov": "Guía breve para la elaboración del TFG (pdf)",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje"
+     ],
+     "godine": [],
+     "sha256": "68e19a838c5d4660efcd5e90511fc03156fba2d38266dba8e214f144ef0722ca"
+    },
+    {
+     "url": "https://faedumel.ugr.es/sites/centros_files/centros_faedumel/public/inline-files/Gu%C3%ADa%20breve%20del%20TFG%2022-23.pdf",
+     "naslov": "Guía breve para la elaboración del TFG",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje"
+     ],
+     "godine": [],
+     "sha256": "c07d296921225c1477a851900083ef278300509eaca96b0b149709666b0b216b"
+    },
+    {
+     "url": "https://faedumel.ugr.es/sites/centros_files/centros_faedumel/public/inline-files/Seminario-1-Normativa-TFG.pdf",
+     "naslov": "Presentación del Seminario 1 sobre la normativa del TFG (pdf)",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "ac7e7d4c25ce51ab087de9d01fde7ff476937bb4db17b074fef1ad50fd9ecefe"
+    },
+    {
+     "url": "https://faedumel.ugr.es/sites/centros_files/centros_faedumel/public/inline-files/Presentacion-Seminario-2-TFG-(normas-APA).pdf",
+     "naslov": "en el siguiente enlace.",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "adb6a17ab98c5be0c324bba1983bc6301b8cdb4f2ec13c50aad9dcc15d83707d"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-de-granada-farmacia",
+   "naziv": "Facultad de Farmacia",
+   "web": "https://farmacia.ugr.es/",
+   "stranica": 1,
+   "zapreka": "HTTP 500",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-de-granada-fccee",
+   "naziv": "Facultad de Ciencias Económicas y Empresariales",
+   "web": "https://fccee.ugr.es/",
+   "stranica": 68,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-granada-fcd",
+   "naziv": "Facultad de Comunicación y Documentación",
+   "web": "https://fcd.ugr.es/",
+   "stranica": 70,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-granada-fciencias",
+   "naziv": "Facultad de Ciencias",
+   "web": "https://fciencias.ugr.es/",
+   "stranica": 27,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-granada-feetce",
+   "naziv": "Facultad de Educación, Economía y Tecnología de Ceuta",
+   "web": "https://feetce.ugr.es/",
+   "stranica": 90,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-granada-filosofiayletras",
+   "naziv": "Facultad de Filosofía y Letras",
+   "web": "https://filosofiayletras.ugr.es/",
+   "stranica": 74,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-granada-fti",
+   "naziv": "Facultad de Traducción e Interpretación",
+   "web": "https://fti.ugr.es/",
+   "stranica": 83,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-granada-ibersures",
+   "naziv": "Instituto de Estudios Iberoamericanos y Culturas del Sur (IBERSURES)",
+   "web": "https://ibersures.es/",
+   "stranica": 27,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-granada-idr",
+   "naziv": "Instituto Desarrollo Regional",
+   "web": "https://idr.ugr.es/",
+   "stranica": 80,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-granada-ineurociencias",
+   "naziv": "Instituto de Neurociencias Federico Olóriz",
+   "web": "https://ineurociencias.ugr.es/",
+   "stranica": 72,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-granada-insbiot",
+   "naziv": "Instituto de Biotecnología",
+   "web": "https://insbiot.ugr.es/",
+   "stranica": 64,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-granada-inyta",
+   "naziv": "Instituto de Nutrición y Tecnología de los Alimentos “José Mataix Verdú”",
+   "web": "https://inyta.ugr.es/",
+   "stranica": 62,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-granada-laborales",
+   "naziv": "Facultad de Relaciones Laborales y Recursos Humanos",
+   "web": "https://laborales.ugr.es/",
+   "stranica": 93,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://laborales.ugr.es/sites/centros/rlaborales/public/ficheros/OA%20y%20TFG/TFG/Plantilla_tfg_portafolio.doc",
+     "naslov": "Plantilla Memoria Portafolio (doc)",
+     "format": "word",
+     "oblik": [
+      "font",
+      "prored",
+      "margine"
+     ],
+     "godine": [],
+     "sha256": "6ec1d9f03350db94617729b36b9ffee72385756edbcc1caf5c344d3d4ce50ef5"
+    },
+    {
+     "url": "https://laborales.ugr.es/sites/centros/rlaborales/public/ficheros/OA%20y%20TFG/TFG/Plantilla_tfg_estandar.doc",
+     "naslov": "Plantilla Memoria (doc)",
+     "format": "word",
+     "oblik": [
+      "font",
+      "prored",
+      "margine"
+     ],
+     "godine": [],
+     "sha256": "a92a36dbc513c785ad22505d107fecb043a6898b7f0af3ba7ce5ed325dd67fed"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-de-granada-medicina",
+   "naziv": "Facultad de Medicina",
+   "web": "https://medicina.ugr.es/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-de-granada-migraciones",
+   "naziv": "Instituto de Migraciones",
+   "web": "https://migraciones.ugr.es/",
+   "stranica": 74,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-granada-odontologia",
+   "naziv": "Facultad de Odontología",
+   "web": "https://odontologia.ugr.es/",
+   "stranica": 106,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-granada-trabajosocial",
+   "naziv": "Facultad de Trabajo Social",
+   "web": "https://trabajosocial.ugr.es/",
+   "stranica": 105,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://trabajosocial.ugr.es/docencia/grados/grado-trabajo-social/trabajo-fin-grado/11/guia-docente",
+     "naslov": "Guía docente de Trabajo Fin de Grado (2491199) | Facultad de Trabajo Social",
+     "format": "html",
+     "oblik": [
+      "font",
+      "prored",
+      "citiranje"
+     ],
+     "godine": [],
+     "sha256": "ce1437b04f9d248d7ab974a893fe06587e0095a0bc4db8f4022efd9b02183559"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-ramon-llull-sve",
+   "naziv": "Universidad Ramon Llull",
+   "web": "https://www.url.edu/",
+   "stranica": 185,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-alcala-sve",
+   "naziv": "Universidad de Alcalá",
+   "web": "https://uah.es/",
+   "stranica": 146,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-alcala-antigua",
+   "naziv": "Escuela de Doctorado",
+   "web": "https://antigua.uah.es/",
+   "stranica": 16,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-alcala-arquitectura",
+   "naziv": "Escuela de Arquitectura",
+   "web": "https://arquitectura.uah.es/",
+   "stranica": 12,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-alcala-ciencias",
+   "naziv": "Facultad de Ciencias",
+   "web": "https://ciencias.uah.es/",
+   "stranica": 10,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://ciencias.uah.es/export/sites/ciencias/es/.galleries/estudiantes/Normativa_TFG_Facultad_Ciencias.pdf",
+     "naslov": "Normativa Reglamento de Prácticas Externas para el estudio de Grado de la UAH",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "a458a8993a2749194d02d816d5758b988d21fa97595d0a6ddb081f42b61f935c"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-de-alcala-derecho",
+   "naziv": "Facultad de Derecho",
+   "web": "https://derecho.uah.es/",
+   "stranica": 12,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://derecho.uah.es/export/sites/derecho/es/.galleries/estudiantes/Instrucciones_TFG_2025_2026.pdf",
+     "naslov": "Instrucciones de adaptación a la Normativa de los TFG de la Facultad de Derecho Instrucciones de adaptación a la Normativa de los TFG de la Facultad de Derecho",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine"
+     ],
+     "godine": [
+      2025
+     ],
+     "sha256": "ec3274a10f5f7a316e5a0ef569781bfb3874dd3471cc01674c3dcf284cd07fe2"
+    },
+    {
+     "url": "https://derecho.uah.es/export/sites/derecho/es/.galleries/estudiantes/Instrucciones-de-adaptacion-a-la-Normativa-de-los-TFG.pdf",
+     "naslov": "Instrucciones de adaptación a la Normativa de los TFG de la Facultad de Derecho nstrucciones de adaptación a la Normativa de los TFG de la Facultad de Derecho",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine"
+     ],
+     "godine": [],
+     "sha256": "b39e84c6c655cffa1bdd2693aa42acfb4908ce0ba03635d053c366a61675a391"
+    },
+    {
+     "url": "https://derecho.uah.es/export/sites/derecho/es/.galleries/estudiantes/Instrucciones-de-adaptacion-TFG.pdf",
+     "naslov": "Instrucciones de adaptación a la Normativa de los TFGs de la Facultad de Derecho Instrucciones de adaptación a la Normativa de los TFGs de la Facultad de Derech",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine"
+     ],
+     "godine": [],
+     "sha256": "ef71ee22fc96b2e514211ad7b1bee2e8f26ec44afe116b485184ac7be4f5894c"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-de-alcala-economicasempresarialesyturismo",
+   "naziv": "Facultad de Ciencias Económicas, Empresariales y Turismo",
+   "web": "https://economicasempresarialesyturismo.uah.es/",
+   "stranica": 10,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-alcala-educacion",
+   "naziv": "Facultad de Educación",
+   "web": "https://educacion.uah.es/",
+   "stranica": 10,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://educacion.uah.es/export/sites/educacion/es/.galleries/estudiantes/normativa-especifica-TFG-2526.pdf",
+     "naslov": "Normativa específica para el desarrollo del Trabajo Fin de Grado en las titulaciones de Grado de la Facultad de Educación",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "0e26129e8a50df9441d37ce18c2363431374633a78a9b1ca10a9ba4d7fb22c73"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-de-alcala-escuela-doctorado",
+   "naziv": "Escuela de Doctorado - UAH",
+   "web": "https://escuela-doctorado.uah.es/",
+   "stranica": 10,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-alcala-escuelapolitecnica",
+   "naziv": "Escuela Politécnica Superior",
+   "web": "https://escuelapolitecnica.uah.es/",
+   "stranica": 10,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://escuelapolitecnica.uah.es/export/shared/es/conoce-la-uah/organizacion-y-gobierno/.galleries/Galeria-Secretaria-General/REGLAMENTO-DE-TRABAJO-DE-FIN-DE-MASTER-UNIVERSITARIO-DE-LA-UAH-CG.pdf",
+     "naslov": "Normativa general de Trabajos de Fin de Máster de la Universidad de Alcalá Normativa general de Trabajos de Fin de Master de la Universidad de Acalá",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "98243d866bef4439f8629a9a47ebfacb001386fb65479105dd135bd5b80d6385"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-de-alcala-farmacia",
+   "naziv": "Facultad de Farmacia",
+   "web": "https://farmacia.uah.es/",
+   "stranica": 10,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://farmacia.uah.es/export/sites/farmacia/es/.galleries/estudiantes/Normativa-Trabajo-Fin-de-Grado-Facultad-de-Farmacia.pdf",
+     "naslov": "Normativa Trabajo Fin de Grado Facultad de Farmacia Normativa Trabajo Fin de Grado Facultad de Farmacia | pdf",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "7181b5b126733903cc998b90ac685174ca5e67f8668ff2cbc7282b6261574f3a"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-de-alcala-posgrado",
+   "naziv": "Escuela de Posgrado - UAH",
+   "web": "https://posgrado.uah.es/",
+   "stranica": 10,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-alcala-tocms-01",
+   "naziv": "Escuela de Emprendimiento",
+   "web": "https://tocms-01.uah.es/",
+   "stranica": 2,
+   "zapreka": "tunnel error: unsuccessful",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-fundacion-universidad-empresa-de-las-islas-baleares-sve",
+   "naziv": "Fundación Universidad-Empresa de las Islas Baleares",
+   "web": "https://fueib.org/",
+   "stranica": 93,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-university-of-valencia-science-park-sve",
+   "naziv": "University of Valencia Science Park",
+   "web": "https://www.pcuv.es/",
+   "stranica": 91,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-centro-universitario-de-educacion-escuni-sve",
+   "naziv": "Centro Universitario de Educación ESCUNI",
+   "web": "https://www.escuni.es/",
+   "stranica": 78,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-escuela-universitaria-de-fisioterapia-de-la-once-sve",
+   "naziv": "Escuela Universitaria de Fisioterapia de la ONCE",
+   "web": "https://euf.once.es/",
+   "stranica": 80,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-lea-artibai-ikastetxea-sve",
+   "naziv": "LEA ARTIBAI Ikastetxea",
+   "web": "https://www.leartik.eus/",
+   "stranica": 89,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-institut-metropoli-sve",
+   "naziv": "Institut Metròpoli",
+   "web": "https://www.institutmetropoli.cat/",
+   "stranica": 169,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-instituto-nacional-de-educacion-fisica-de-cataluna-sve",
+   "naziv": "Instituto Nacional de Educación Física de Cataluña",
+   "web": "https://inefc.gencat.cat/",
+   "stranica": 1,
+   "zapreka": "robots.txt ne dopusta",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-instituto-quimico-de-sarria-sve",
+   "naziv": "Instituto Quimico de Sarrià",
+   "web": "https://www.iqs.edu/",
+   "stranica": 2,
+   "zapreka": "certifikat",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-santander-financial-institute-sve",
+   "naziv": "Santander Financial Institute",
+   "web": "https://sanfi.es/",
+   "stranica": 78,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-fundacion-privada-joan-bosch-escuela-universitaria-de-las-ar-sve",
+   "naziv": "Fundación Privada Joan Bosch-Escuela Universitaria de las Artes ERAM",
+   "web": "https://www.eram.cat/",
+   "stranica": 191,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-lerida-sve",
+   "naziv": "Universidad de Lérida",
+   "web": "https://udl.cat/",
+   "stranica": 411,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-red-de-fundaciones-universidad-empresa-sve",
+   "naziv": "Red de Fundaciones Universidad Empresa",
+   "web": "https://redfue.es/",
+   "stranica": 64,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-instituto-universitario-de-investigacion-ortega-maranon-sve",
+   "naziv": "Instituto Universitario de Investigación Ortega-Marañón",
+   "web": "https://ortegaygasset.edu/",
+   "stranica": 60,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-tecnocampus-sve",
+   "naziv": "TecnoCampus",
+   "web": "https://www.tecnocampus.cat/",
+   "stranica": 342,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-autonoma-de-barcelona-sve",
+   "naziv": "Universidad Autónoma de Barcelona",
+   "web": "https://www.uab.cat/",
+   "stranica": 134,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.uab.cat/doc/regulations-tfg-feie-revised-en",
+     "naslov": "Bachelor's Degree Final Project (TFG) Regulations",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "b8c36c43b5a64e259809bf98b8d74e7c0986b5f9e9f8f037a912aad85e3cb7c9"
+    },
+    {
+     "url": "https://www.uab.cat/doc/regulations-tfg-feie",
+     "naslov": "Bachelor's Degree Final Project (TFG) Regulations",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "7ebc4cc4e3cd1093bb89df0a598a4b3cd7d4a5839f6605b08327b04f4db9a3e2"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-autonoma-de-barcelona-cita",
+   "naziv": "Facultat de Biociències",
+   "web": "https://cita.uab.cat/",
+   "stranica": 1,
+   "zapreka": "robots.txt ne dopusta",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-autonoma-de-barcelona-contrasenya",
+   "naziv": "Facultat de Medicina",
+   "web": "https://contrasenya.uab.cat/",
+   "stranica": 19,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-autonoma-de-barcelona-serveis",
+   "naziv": "Facultat de Psicologia i de Logopèdia",
+   "web": "https://serveis.uab.cat/",
+   "stranica": 108,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-autonoma-de-barcelona-webs",
+   "naziv": "Facultat d'Economia i Empresa",
+   "web": "https://webs.uab.cat/",
+   "stranica": 106,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-escuela-superior-de-musica-de-cataluna-sve",
+   "naziv": "Escuela Superior de Música de Cataluña",
+   "web": "https://www.esmuc.cat/",
+   "stranica": 71,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-alfonso-x-el-sabio-sve",
+   "naziv": "Universidad Alfonso X el Sabio",
+   "web": "https://www.uax.com/",
+   "stranica": 87,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-basque-center-for-integrative-environmental-and-human-health-sve",
+   "naziv": "Basque Center for Integrative Environmental and Human Health",
+   "web": "https://ehu-ibio.org/",
+   "stranica": 32,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-la-rioja-sve",
+   "naziv": "Universidad de La Rioja",
+   "web": "https://www.unirioja.es/",
+   "stranica": 151,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://dialnet.unirioja.es/descarga/libro/1021976.pdf",
+     "naslov": "Texto Completo Libro ( pdf ) Descargar el libro \"El Trabajo de Fin de Grado. Guía práctica y de apoyo para estudiantes y tutores/as: Facultad de Letras y de la ",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "b90aab05d61ae921e1e83f178e1f6c5e3a26cc14edf6d015a838bfc8d8640229"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-de-la-rioja-icvv",
+   "naziv": "Instituto de Ciencias de la Vid y el Vino (ICVV)",
+   "web": "https://www.icvv.es/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-escuela-universitaria-de-magisterio-fray-luis-de-leon-sve",
+   "naziv": "Escuela Universitaria de Magisterio Fray Luis de León",
+   "web": "https://frayluis.com/",
+   "stranica": 68,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-isabel-i-sve",
+   "naziv": "Universidad Isabel I",
+   "web": "https://www.ui1.es/",
+   "stranica": 96,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-internacional-de-andalucia-sve",
+   "naziv": "Universidad Internacional de Andalucía",
+   "web": "https://www.unia.es/",
+   "stranica": 285,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-centro-universitario-de-la-defensa-en-la-escuela-naval-milit-sve",
+   "naziv": "Centro Universitario de la Defensa en la Escuela Naval Militar",
+   "web": "https://cud.uvigo.es/",
+   "stranica": 70,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-instituto-superior-de-derecho-y-economia-sve",
+   "naziv": "Instituto Superior de Derecho y Economía",
+   "web": "https://isde.es/",
+   "stranica": 51,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-catolica-de-murcia-sve",
+   "naziv": "Universidad Católica de Murcia",
+   "web": "https://www.ucam.edu/",
+   "stranica": 290,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-catolica-de-murcia-escuelaidiomas",
+   "naziv": "Escuela Superior de Idiomas",
+   "web": "https://escuelaidiomas.ucam.edu/",
+   "stranica": 289,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-catolica-de-murcia-iradio",
+   "naziv": "Facultad de CC Sociales y de la Comunicación",
+   "web": "https://iradio.ucam.edu/",
+   "stranica": 84,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-intercontinental-de-la-empresa-sve",
+   "naziv": "Universidad Intercontinental de la Empresa",
+   "web": "https://www.uie.edu/",
+   "stranica": 84,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-facultad-padre-osso-sve",
+   "naziv": "Facultad Padre Ossó",
+   "web": "https://www.facultadpadreosso.es/",
+   "stranica": 78,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.facultadpadreosso.es/wp-content/uploads/2023/11/GUIA-ELABORACION-TFG-2324.pdf",
+     "naslov": "Guía para la organización y elaboración de TFG",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "9d39d06b5e5a3ebad7a8aa685b93f863e9b96cc71011c8f37888567869a03085"
+    },
+    {
+     "url": "https://www.facultadpadreosso.es/wp-content/uploads/2026/11/GUIA-ORGANIZACION-Y-ELABORACION-TFG-2026-27.pdf",
+     "naslov": "Guía para la organización y elaboración de la memoria de la asignatura Trabajo Fin de Grado",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [
+      2026
+     ],
+     "sha256": "6f82ccd51dec51e1925219129693f3abd253a1c8c2746fcba11327f7bf4f647f"
+    },
+    {
+     "url": "https://www.facultadpadreosso.es/wp-content/uploads/2026/09/Guia-organizacion-y-elaboracion-TFG-2026-27_GES.pdf",
+     "naslov": "Guía para la organización y elaboración de TFG",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [
+      2026
+     ],
+     "sha256": "a00028ea4778147e4d7710c458e7174c68e72b2fd30bbe4e6b62dab476e6f348"
+    },
+    {
+     "url": "https://www.facultadpadreosso.es/wp-content/uploads/2026/03/Guia-organizacion-y-elaboracion-TFG-2025-26_GES-1.pdf",
+     "naslov": "Guía para la organización y elaboración de TFG",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [
+      2025
+     ],
+     "sha256": "1a13413a3f4bcf362aaa09686af550ca51af59633820120ae4f3210f2f3c476e"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-facultad-padre-osso-tienda",
+   "naziv": "Tienda Facultad Padre Ossó",
+   "web": "https://tienda.facultadpadreosso.es/",
+   "stranica": 30,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-schiller-international-university-sve",
+   "naziv": "Schiller International University",
+   "web": "https://madrid.schiller.edu/",
+   "stranica": 2,
+   "zapreka": "tunnel error: unsuccessful",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-centro-de-ensenanza-superior-alberta-gimenez-sve",
+   "naziv": "Centro de Enseñanza Superior Alberta Giménez",
+   "web": "https://www.cesag.org/",
+   "stranica": 2,
+   "zapreka": "zastita od robota",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-les-roches-marbella-international-school-of-hotel-management-sve",
+   "naziv": "Les Roches Marbella International School of Hotel Management",
+   "web": "https://www.lesroches.edu/",
+   "stranica": 103,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-castilla-la-mancha-sve",
+   "naziv": "Universidad de Castilla-La Mancha",
+   "web": "https://www.uclm.es/",
+   "stranica": 5,
+   "zapreka": "isteklo vrijeme",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-de-vigo-sve",
+   "naziv": "Universidad de Vigo",
+   "web": "https://www.uvigo.gal/",
+   "stranica": 132,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://met.uvigo.gal/docs/docencia/tfm/Normativa_elaboracion_TFM_MUETF_gl.pdf",
+     "naslov": "Regulamento de elaboración e avaliación do TFM",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "0e2403a4e27fb7080c8ce89d2760bbbe4bab2cdd1b5b046920cf5f236aa014da"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-de-vigo-aero",
+   "naziv": "Escola de Enxeñaría Aeronáutica e do Espazo",
+   "web": "https://aero.uvigo.es/",
+   "stranica": 89,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-vigo-belasartes",
+   "naziv": "Facultade de Belas Artes",
+   "web": "https://belasartes.uvigo.es/",
+   "stranica": 90,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-vigo-bioloxia",
+   "naziv": "Facultade de Bioloxía",
+   "web": "https://bioloxia.uvigo.es/",
+   "stranica": 92,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://bioloxia.uvigo.es/docs/docencia/grado/tfg/Normas_elaboracion_memoria_TFG_2023-24.pdf",
+     "naslov": "Normas de elaboración de la memoria",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine"
+     ],
+     "godine": [
+      2023
+     ],
+     "sha256": "78f0b16c6019a1f8447086a0af7aaa1c972fc995fd84a7e3e88a248c85840037"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-de-vigo-dereito",
+   "naziv": "Facultade de Dereito",
+   "web": "https://dereito.uvigo.es/",
+   "stranica": 66,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://dereito.uvigo.es/wp-content/uploads/2026/05/normativa_TFM_fdo.pdf",
+     "naslov": "Normativa para la elaboración del Trabajo Fin de Máster",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "557ca48a19b8cf3ff7f78a9c3aec45c70b5994f193aae75f1bea9429758716b5"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-de-vigo-deseno",
+   "naziv": "Facultade de Deseño",
+   "web": "https://deseno.uvigo.gal/",
+   "stranica": 68,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-vigo-eei",
+   "naziv": "Escola de Enxeñería Industrial",
+   "web": "https://eei.uvigo.es/",
+   "stranica": 72,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-vigo-esei",
+   "naziv": "Escola Superior de Enxeñaría Informática",
+   "web": "https://esei.uvigo.es/",
+   "stranica": 80,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-vigo-fcced",
+   "naziv": "Facultade de Ciencias da Educación e do Deporte",
+   "web": "https://fcced.uvigo.es/",
+   "stranica": 83,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-vigo-fccee",
+   "naziv": "Facultade de Ciencias Económicas e Empresariais",
+   "web": "http://fccee.uvigo.es/",
+   "stranica": 92,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://fccee.uvigo.es/docs/docencia/tfg/FCCEE_Normas_de_estilo_TFG_es.pdf",
+     "naslov": "Normas de estilo del TFG",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje"
+     ],
+     "godine": [],
+     "sha256": "aa93d1e57e4e09441ca3653517d857740ca2ab82bc80bf1d01342a559f4f05cf"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-de-vigo-fccxxt",
+   "naziv": "Facultade de Ciencias Xurídicas e do Traballo",
+   "web": "https://fccxxt.webs.uvigo.es/",
+   "stranica": 95,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://fccxxt.webs.uvigo.es/docs/facultade/normativa/tfg/Normativa_TFG.pdf",
+     "naslov": "Normativa para a elaboración do Traballo Fin de Grao",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "7735655109a7387479843333f3f4b2ce7b8433adbd20bb5c10bb5793e089273f"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-de-vigo-fcetou",
+   "naziv": "Facultade de Ciencias Empresariais e Turismo",
+   "web": "https://fcetou.uvigo.es/",
+   "stranica": 88,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-vigo-fcom",
+   "naziv": "Facultade de Comunicación",
+   "web": "https://fcom.uvigo.gal/",
+   "stranica": 92,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-vigo-fcomercio",
+   "naziv": "Facultade de Comercio",
+   "web": "https://fcomercio.uvigo.es/",
+   "stranica": 85,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-vigo-fcou",
+   "naziv": "Facultade de Ciencias",
+   "web": "https://fcou.uvigo.es/",
+   "stranica": 81,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://fcou.uvigo.es/wp-content/uploads/2026/05/Normas_Estilo_TFG_FCOu_2026.pdf",
+     "naslov": "Normas de estilo del TFG",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "citiranje"
+     ],
+     "godine": [],
+     "sha256": "ceabac6b59121a10a7fda60d54519adc208d7e6967c8a9f06af9e0fc0ca9954e"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-de-vigo-fets",
+   "naziv": "Facultade de Educación e Traballo Social",
+   "web": "https://fets.uvigo.gal/",
+   "stranica": 96,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://fets.uvigo.gal/docs/facultade/normativa/FETS_Guia_TFM.pdf",
+     "naslov": "Guía didáctica do TFM",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "citiranje"
+     ],
+     "godine": [],
+     "sha256": "c45f63bb547789c99a46534c0344b0c6e4006aedc8d5d3acaf438feb48fa4dc0"
+    },
+    {
+     "url": "https://fets.uvigo.gal/docs/docencia/tfg/FETS_Guia_didactica_TFG.pdf",
+     "naslov": "Guía didáctica del TFG",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "citiranje"
+     ],
+     "godine": [],
+     "sha256": "873c50a2b19d7b5ea7e29deb556ef389a3bd7dbd2d2b0c1e2f8fa152268c162a"
+    },
+    {
+     "url": "https://fets.uvigo.gal/docs/docencia/tfg/Guia_didactica_TFG_FCCE_anexo_1.docx",
+     "naslov": "Anexo I",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina"
+     ],
+     "godine": [],
+     "sha256": "02d13d8fb77679713e9da9232fd45719f190942e5015dc648e9169a9bd8318a2"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-de-vigo-fft",
+   "naziv": "Facultade de Filoloxía e Tradución",
+   "web": "https://fft.uvigo.es/",
+   "stranica": 98,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-vigo-fisioterapia",
+   "naziv": "Facultade de Fisioterapia",
+   "web": "https://fisioterapia.uvigo.es/",
+   "stranica": 93,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-vigo-forestales",
+   "naziv": "Escola de Enxeñaría Forestal",
+   "web": "https://forestales.uvigo.es/",
+   "stranica": 77,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-vigo-frrii",
+   "naziv": "Facultade de Relacións Internacionais",
+   "web": "https://frrii.uvigo.es/",
+   "stranica": 93,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-vigo-historia",
+   "naziv": "Facultade de Historia",
+   "web": "https://historia.uvigo.es/",
+   "stranica": 80,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-vigo-mar",
+   "naziv": "Facultade de Ciencias do Mar",
+   "web": "https://mar.uvigo.es/",
+   "stranica": 68,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://mar.uvigo.es/wp-content/uploads/2025/05/Normas-de-estilo-de-TFG.pdf",
+     "naslov": "Normas de estilo de la memoria de Trabajo de Fin de Grado",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina"
+     ],
+     "godine": [],
+     "sha256": "8fa3cc0e2441f9a035abe01096599b265b8c26bed7356dfab2d147b3fbd06324"
+    },
+    {
+     "url": "http://mar.uvigo.es/wp-content/uploads/2019/03/normativa_uvigo_tfg.pdf",
+     "naslov": "Normativa TFG UVigo",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "eb76d7b2eb4daec07879a237ee32a6dfff0be5e9a4c42dd5d60d4a541d49ea09",
+     "sken": true
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-de-vigo-minaseenerxia",
+   "naziv": "Escola de Enxeñaría de Minas e Enerxía",
+   "web": "https://minaseenerxia.uvigo.es/",
+   "stranica": 1,
+   "zapreka": "HTTP 500",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-de-vigo-quimica",
+   "naziv": "Facultade de Química",
+   "web": "https://quimica.uvigo.es/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-universidad-de-vigo-teleco",
+   "naziv": "Escola de Enxeñaría de Telecomunicación",
+   "web": "https://teleco.uvigo.es/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://teleco.uvigo.es/documentos/organizacion-academica/estudosgett-tfg-normativa/",
+     "naslov": "Normativa da EET para a realización do TFG",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "9e122b8fb3008c4c39bcd3424c4e3c582a6d551a733037c833f7a4a10215d25d"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-de-vigo-webfdxp",
+   "naziv": "Facultade de Dirección e Xestión Pública",
+   "web": "https://webfdxp.webs.uvigo.es/",
+   "stranica": 96,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://masterdireccionyliderazgo.webs.uvigo.es/wp-content/uploads/2020/04/Reglamento-TFM_M%C3%A1ster-Universitario-en-Direcci%C3%B3n-P%C3%BAblica-y-Liderazgo-Institucional_2021_DEF.pdf",
+     "naslov": "Reglamento de TFM",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "cf2c8548b4f52dec3c56480d1817fe14a49af52c2bfa54767bac9eade6bd5682"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-instituto-barcelona-de-estudios-internacionales-sve",
+   "naziv": "Instituto Barcelona de Estudios Internacionales",
+   "web": "https://www.ibei.org/",
+   "stranica": 2,
+   "zapreka": "zastita od robota",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "es-editorial-universidad-de-sevilla-sve",
+   "naziv": "Editorial Universidad de Sevilla",
+   "web": "https://editorial.us.es/",
+   "stranica": 39,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-alicante-sve",
+   "naziv": "Universidad de Alicante",
+   "web": "https://www.ua.es/",
+   "stranica": 716,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-alicante-eidua",
+   "naziv": "Escuela Internacional de Doctorado (EiDUA)",
+   "web": "https://eidua.ua.es/",
+   "stranica": 74,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://eidua.ua.es/es/documentos/4-estudiantes-y-tesis/guia-para-la-presentacion-de-la-tesis-doctoral.pdf",
+     "naslov": "Formato de encuadernación guía para la presentación de la tesis doctoral",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "margine"
+     ],
+     "godine": [],
+     "sha256": "1e9b880f8bbe33e026f9f806b5faf913748079401d9ecec5337c14d85f31c4a6"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-universidad-catolica-de-avila-sve",
+   "naziv": "Universidad Católica de Ávila",
+   "web": "https://www.ucavila.es/",
+   "stranica": 95,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.ucavila.es/images/files/GuiaAcademica/2021/master/TFM/20.21.ESTRUCTURA.FORMATO.TFM_master%20calidad.pdf",
+     "naslov": "Estructura TFM",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored"
+     ],
+     "godine": [],
+     "sha256": "7b29546f21008a071e6cbb607499a8afa239f91606b46ceb6a54d022ed349ef5"
+    },
+    {
+     "url": "https://www.ucavila.es/images/files/GuiaAcademica/2021/master/TFM/20.21.ESTRUCTURA.FORMATO.TFM.ING.MONTES.pdf",
+     "naslov": "Estructura de TFM",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "citiranje"
+     ],
+     "godine": [],
+     "sha256": "5c0aca1c7e4a31a375d496aa7421ad3eb3b5b09ef62fee164429984cfae20aee"
+    },
+    {
+     "url": "https://www.ucavila.es/images/files/GuiaAcademica/2021/master/TFM/20.21.ESTRUCTURA.FORMATO.TFM.ING.AGRONOMICA.pdf",
+     "naslov": "Estructura de TFM",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored"
+     ],
+     "godine": [],
+     "sha256": "9d3a6baff7522f67e1669b2b5f79d672e2d1505a3c8347af05b804254d91cd9d"
+    },
+    {
+     "url": "https://www.ucavila.es/images/files/GuiaAcademica/2021/master/TFM/20.21.ESTRUCTURA.FORMATO.TFM.BIOTECNOLOGIA.pdf",
+     "naslov": "Estructura TFM",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "citiranje"
+     ],
+     "godine": [],
+     "sha256": "a39c3618200b83c82d3b54cc41d0f7f673af9d59803c3f373bed278b24e5cf83"
+    },
+    {
+     "url": "https://www.ucavila.es/images/files/GuiaAcademica/2021/master/TFM/20.21.ESTRUCTURA.FORMATO.TFM.TERAPIA.MANUAL.pdf",
+     "naslov": "Estructura TFM",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "citiranje"
+     ],
+     "godine": [],
+     "sha256": "5ec5931feb0b2d4e7f20633be65450983e6dc864946f6700e6cffa7138fd3c91"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "es-escuela-andaluza-de-salud-publica-sve",
+   "naziv": "Escuela Andaluza de Salud Pública",
+   "web": "https://www.easp.es/",
+   "stranica": 59,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-cmi-higher-education-sve",
+   "naziv": "CMI Higher Education",
+   "web": "https://cmi.es/",
+   "stranica": 73,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "es-universidad-de-cordoba-sve",
+   "naziv": "Universidad de Córdoba",
+   "web": "https://www.uco.es/",
+   "stranica": 1,
+   "zapreka": "robots.txt ne dopusta",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  }
+ ]
+}

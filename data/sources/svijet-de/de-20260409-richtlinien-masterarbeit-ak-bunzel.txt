@@ -1,0 +1,57 @@
+Institut für Angewandte Biowissenschaften
+Abteilung für Lebensmittelchemie und Phytochemie
+Stand 09.04.2026
+Richtlinien für Masterarbeiten im AK Bunzel
+ergänzend zu den Allgemeinen Richtlinien für Masterarbeiten
+Aufbau der schriftlichen Arbeit
+Titelblatt, Erklärung (siehe Homepage)
+Inhaltsverzeichnis
+Abkürzungsverzeichnis
+1. Einleitung (1 Seite)
+1.1 – 1.x Grundlagen, Literaturübersicht (max. 12 Seiten)
+2. Zielsetzung (1 Seite)
+3. Material und Methoden (max. 10 Seiten)
+ Kurze Vorstellung geeigneter Methoden aus der Literatur
+ Einordnung der verwendeten Methode/n (warum diese, Vor- und Nachteile im
+Vergleich zu den anderen Methoden)
+ Prinzip der verwendeten Methode/n, nicht die genaue Durchführung
+4. Ergebnisse und Diskussion (max. 25 Seiten)
+4.x (letzter Unterpunkt) Schlussfolgerung
+5. Zusammenfassung (1 Seite)
+ Keine Literatur und Abkürzungen verwenden
+6. Literatur
+7. Chemikalien und Instrumente
+7.1 Chemikalien (Reinheit, Firma, H- und P-Sätze ausschreiben)
+7.2 Hergestellte Lösungen und Reagenzien (z. B. Puffer, wie hergestellt)
+7.3 Instrumente (Firma): Nur Instrumente/Geräte, die Einfluss auf Ergebnis haben
+8. Arbeitsvorschriften
+ In Stichworten, aber detailliert beschreiben
+ Kein extra Unterpunkt mit Gradientenprogrammen, diese bei der jeweiligen Arbeits-
+vorschrift aufführen
+9. Ausgewählte Abbildungen und Tabellen
+
+Stand 09.04.2026
+Formale Aspekte
+ Zeilenabstand 1,2 - 1,5
+ Schriftart/Schriftgröße Arial/11 oder Times (New Roman)/12
+ Abbildungen und Tabellen müssen für sich verständlich sein, d.h. keine Abkürzungen
+in der Beschreibung verwenden. Wenn Abkürzungen direkt in Abbildung oder Tabelle
+verwendet werden, dann in Unter- bzw. Überschriften erklären.
+ Bei der Dokumentation im Laborjournal ist darauf zu achten, dass alle Datenfiles
+(Rohdaten) zuzuordnen sind, d.h. Ablage, Bezeichnungen etc. müssen aus dem
+Laborjournal nachvollziehbar hervorgehen. Hierfür alle Messdaten (z.B. HPLC-, GC-
+Files) immer mit dem Messdatum und individueller Bezeichnung speichern. Die Ablage
+der Messdaten erfolgt auf dem jeweiligen Rechner in einem mit Vor- und Nachnamen
+bezeichneten Ordner.
+ Es besteht die Möglichkeit einer Erstdurchsicht der schriftlichen Arbeit in Absprache
+mit der betreuenden Person (rechtzeitig abklären). Die betreuende Person gibt hierbei
+ausschließlich hinweisende Ratschläge.
+Abgabe der Arbeit, des Laborjournals und der ausgewerteten Daten
+Siehe Allgemeine Richtlinien für Masterarbeiten unter https://lmclehre.iab.kit.edu/224.php
+Poster und Vortrag
+Siehe Allgemeine Richtlinien für Masterarbeiten unter https://lmclehre.iab.kit.edu/224.php
+ Das Poster und die Vortragsfolien Vortrag können ebenfalls zur Durchsicht bei der
+betreuenden Person abgeben werden. Die betreuende Person gibt ausschließlich
+allgemeine Hinweise.
+ Zusätzlich zum Poster und Abschlussvortrag ist nach ca. der Hälfte der praktischen
+Arbeit ein Vortrag im Rahmen einer Arbeitskreisbesprechung zu halten.

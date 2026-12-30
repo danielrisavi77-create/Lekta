@@ -2,10 +2,10 @@
 
 Stil: **Vancouver numeričko (službene upute Odjela za biotehnologiju)** (token `biotech`)
 Izvor: Upute za pisanje završnog i diplomskog rada (Odjel za biotehnologiju) (`biotech-upute-radovi`)
-Snapshot: `data/sources/biotech/biotech.pdf` (hash `e5182e75a4ad...`)
+Snapshot: `data/sources/biotech/biotech.txt` (hash `7bfa9a79f45d...`)
 
 ## clanak  [str. 12] (worked-example)
-Otvori PDF: `data/sources/biotech/biotech.pdf#page=12`
+Otvori PDF: `data/sources/biotech/biotech.txt#page=12`
 ```
 TEMPLATE: {authors}. {title}. {container} {year}; {volume}: {pages}.
 QUOTE   : Silva-Vargas V, Maldonado-Soto AR, Mizrak D, Codega P, Doetsch F.   [grep: OK]
@@ -16,7 +16,7 @@ NAPOMENA: Jedini formatirani primjer u Uputama (str. 12). Puni redak (prelomljen
 ```
 
 ## knjiga  [str. 12] (derived)
-Otvori PDF: `data/sources/biotech/biotech.pdf#page=12`
+Otvori PDF: `data/sources/biotech/biotech.txt#page=12`
 ```
 TEMPLATE: {authors}. {title}. {place}: {publisher}; {year}.
 QUOTE   : Rad se citira na sljedeći način: svi autori, naslov rada, časopis, godina   [grep: OK]
@@ -25,7 +25,7 @@ NAPOMENA: Upute formatirani primjer daju ISKLJUCIVO za clanak u casopisu; oblik 
 ```
 
 ## poglavlje  [str. 12] (derived)
-Otvori PDF: `data/sources/biotech/biotech.pdf#page=12`
+Otvori PDF: `data/sources/biotech/biotech.txt#page=12`
 ```
 TEMPLATE: {authors}. {title}. U: {editor}, ur. {container}. {place}: {publisher}; {year}[[. str. {pages}]].
 QUOTE   : Rad se citira na sljedeći način: svi autori, naslov rada, časopis, godina   [grep: OK]
@@ -34,7 +34,7 @@ NAPOMENA: Nema primjera za poglavlje u zborniku; oblik je izveden iz NPG-Vancouv
 ```
 
 ## mrezni  [str. 12] (derived)
-Otvori PDF: `data/sources/biotech/biotech.pdf#page=12`
+Otvori PDF: `data/sources/biotech/biotech.txt#page=12`
 ```
 TEMPLATE: {authors}. {title}.[[ {container}.]] Dostupno na: {url} (pristupljeno {accessed}).
 QUOTE   : Rad se citira na sljedeći način: svi autori, naslov rada, časopis, godina   [grep: OK]
@@ -43,7 +43,7 @@ NAPOMENA: Upute ne obraduju mrezne izvore; oblik i datum pristupa su izvedeni iz
 ```
 
 ## zavrsni  [str. 12] (derived)
-Otvori PDF: `data/sources/biotech/biotech.pdf#page=12`
+Otvori PDF: `data/sources/biotech/biotech.txt#page=12`
 ```
 TEMPLATE: {authors}. {title} (diplomski rad). {place}: {institution}; {year}.
 QUOTE   : Rad se citira na sljedeći način: svi autori, naslov rada, časopis, godina   [grep: OK]
@@ -52,7 +52,7 @@ NAPOMENA: Upute opsirno opisuju izradu zavrsnog i diplomskog rada, ali NE obradu
 ```
 
 ## propis  [str. 12] (derived)
-Otvori PDF: `data/sources/biotech/biotech.pdf#page=12`
+Otvori PDF: `data/sources/biotech/biotech.txt#page=12`
 ```
 TEMPLATE: {title}. {container}[[ {issue}]].
 QUOTE   : Rad se citira na sljedeći način: svi autori, naslov rada, časopis, godina   [grep: OK]

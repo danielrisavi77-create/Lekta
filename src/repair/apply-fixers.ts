@@ -4,6 +4,7 @@
 // patch) u jedan tijek: ucitaj docx, primijeni odabrane popravke na ciljane XML partove,
 // vrati novi docx gdje su svi ostali zip entryji (slike, headeri, footeri, theme) neizmijenjeni.
 
+import { tableLayoutFixer } from './table-layout.ts';
 import { readZip, writeZip, type ZipEntry } from './zip-codec.ts';
 import { anchorTextOfXml, normalizeAnchorText } from './anchor-text.ts';
 import { enumerateAnalysisParagraphs } from './paragraph-enumeration.ts';
@@ -416,7 +417,7 @@ function runFixer(fixerId: FixerId, parts: DocxXmlParts, rawParams: Record<strin
         : { parts, applied: false, beforeLabel: '', afterLabel: '', reason: 'invalid-params' as const };
     }
     case 'font-fixer': {
-      const p = params as { fontName?: unknown; fontSizePt?: unknown; fontNameAllowed?: unknown; fontSizeAllowedPt?: unknown; deep?: boolean };
+      const p = params as { fontName?: unknown; fontSizePt?: unknown; fontNameAllowed?: unknown; fontSizeAllowedPt?: unknown; bodyOnly?: boolean; deep?: boolean };
       const fontName = typeof p.fontName === 'string' && p.fontName.trim() !== '' ? p.fontName : undefined;
       const fontSizePt = isFiniteNumber(p.fontSizePt) ? p.fontSizePt : undefined;
       const fontNameAllowed = allowedFontNames(p.fontNameAllowed);
@@ -427,23 +428,24 @@ function runFixer(fixerId: FixerId, parts: DocxXmlParts, rawParams: Record<strin
             fontSizePt,
             ...(fontNameAllowed ? { fontNameAllowed } : {}),
             ...(fontSizeAllowedPt ? { fontSizeAllowedPt } : {}),
-            deep: p.deep === true,
+            deep: p.deep === true, bodyOnly: p.bodyOnly === true,
           })
         : { parts, applied: false, beforeLabel: '', afterLabel: '', reason: 'invalid-params' as const };
     }
     case 'line-spacing-fixer': {
-      const p = params as { multiplier?: unknown; deep?: boolean };
+      const p = params as { multiplier?: unknown; bodyOnly?: boolean; deep?: boolean };
       return isFiniteNumber(p.multiplier)
-        ? lineSpacingFixer(parts, p.multiplier, p.deep === true)
+        ? lineSpacingFixer(parts, p.multiplier, p.deep === true, p.bodyOnly === true)
         : { parts, applied: false, beforeLabel: '', afterLabel: '', reason: 'invalid-params' as const };
     }
     case 'alignment-fixer': {
-      const p = params as { val?: unknown; deep?: boolean };
+      const p = params as { val?: unknown; bodyOnly?: boolean; deep?: boolean };
       return typeof p.val === 'string' && ALIGNMENT_VAL_VALUES.has(p.val)
-        ? alignmentFixer(parts, p.val as 'left' | 'right' | 'center' | 'both', p.deep === true)
+        ? alignmentFixer(parts, p.val as 'left' | 'right' | 'center' | 'both', p.deep === true, p.bodyOnly === true)
         : { parts, applied: false, beforeLabel: '', afterLabel: '', reason: 'invalid-params' as const };
     }
     case 'paragraph-spacing-fixer': {
+      if ('tableLayoutTargets' in params) return tableLayoutFixer(parts, params.tableLayoutTargets);
       const p = params as { deep?: unknown; styleRules?: unknown; targets?: unknown };
       const safeTwips = (value: unknown): number | undefined =>
         isFiniteNumber(value) && Number.isInteger(value) && value >= -14400 && value <= 14400 ? value : undefined;
@@ -646,6 +648,12 @@ function runFixer(fixerId: FixerId, parts: DocxXmlParts, rawParams: Record<strin
          */
         return { parts, applied: false, beforeLabel: '', afterLabel: '', reason: ambiguous ? 'unsupported-structure' as const : 'invalid-params' as const };
       }
+      if (numbering && ambiguous && targets.some(t => t.removeManualNumbering))
+        return {parts, applied:false,beforeLabel:'',afterLabel:'',reason:'unsupported-structure' as const};
+      // Ne skidati dio broja iz praćene izmjene, polja ili tekstualnog okvira.
+      if (freshTargets.some(t => t.removeManualNumbering &&
+          /<w:(?:ins|del|moveFrom|moveTo|fldChar|fldSimple|instrText|txbxContent|sdt|pPrChange|rPrChange)\b/.test(paragraphs[t.paragraphIndex-1].ownXml)))
+        return {parts, applied:false,beforeLabel:'',afterLabel:'',reason:'unsupported-structure' as const};
       const applied = headingStyleFixer(parts, applicable, { pageBreakLevels, numbering });
       /**
        * DJELOMICNA primjena ostavlja TRAG, i to je bila zadnja rupa ovog razreda.

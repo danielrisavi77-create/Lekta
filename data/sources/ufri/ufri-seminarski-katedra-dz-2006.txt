@@ -1,0 +1,116 @@
+Sveučilište u Rijeci
+Učiteljski fakultet u Rijeci
+Katedra društvenih znanost
+ak. god. 2006/7.
+UPUTE ZA IZRADU SEMINARSKOG RADA1
+1. CILJ I ZADACI SEMINARSKOG RADA
+- Razumijevanje i kritičko propitivanje činjenica, pojmova, ideja i teorija i
+njihovih međuodnosa vezanih uz temu
+- Postaviti originalnu tezu i argumentirati je s barem dva dokaza
+- Razmotriti najvažnije protuargumente tezi
+- Kritički koristiti relevantnu literaturu
+2. DIJELOVI SEMINARSKOG RADA
+I. Uvod
+- Jasna i precizna odredba teme
+- Način na koji će se tema obrađivati (pr. teorijski pristup, metode …)
+- Razlozi odabira teme
+II. Razrada (diskusija)
+- Formulacija teze, argumentiranje teze i protuargumenti
+III. Zaključak
+- Kritička (pro-)ocjena rada
+IV. Literatura
+-primjer u nastavku teksta
+3. NUMERIRANJE I POSTAVA STRANICA
+- na naslovni stranicu rada (vidi primjer) ne stavlja se broj
+- svako poglavlje počinje na novoj stranici
+- postavu stranice vidi u prilogu
+4. PRILOZI
+1 Odnosi se na kolegije Katedre: Pedagogija, Teorije odgoja, Predškolska pedagogija,
+Obiteljska pedagogija, Razvojna psihologija, Edukacijska psihologija, Didaktika, Odgoj djece
+s posebnim potrebama, Sociologija, Sociologija odgoja, Kineziologija.2
+Prilozi (tablice, slike, grafikoni) mogu biti uklopljeni u tekst ili dodani u privitku
+rada, a numeriraju se arapskim brojevima. Svi prilozi moraju imati naslove iznad
+priloga, a izvor (ukoliko je prilog preuzet) ispod priloga (vidi primjere).
+5. NAVOĐENJE LITERATURE
+5.1. Navođenje literature na kraju teksta (bibliografija):
+a) KNJIGE
+1. prezime autora, inicijali imena.(godina izdanja.) naslov. mjesto izdanja:
+izdavač.
+• Raunić, R. (2005). Pretpostavke liberalnog razumijevanja čovjeka. Zagreb:
+Hrvatsko filozofsko društvo.
+• Matijević, M., Mužić, V. , Jokić, M. (2003). Istraživati i objaviti - elementi
+metodološke pismenosti u pedagogiji. Zagreb: HPKZ.
+• Kohut, H. (1971). The analysis of the self: A systematic approach to the
+psychoanalytic treatment of narcissistic personality disorders. New York:
+International Universities Press.
+2. grupa autora. (godina izdanja.) naslov . mjesto izdanja: izdavač.
+• American Psychiatric Association. (1990). Diagnostic and statistical manual
+of mental disorders (3rd ed.). Washington DC: Wiley.
+3. Izdanje sa urednikom: prezime autora, inicijali imena.(Ur.).(godina izdanja.)
+naslov . mjesto izdanja: izdavač.
+• Friedman, H. S. (Ed.). (1990). Personality and disease. New York: Random
+House.
+4. Poglavlje u knjizi: prezime autora, inicijali imena.(godina izdanja.) naslov
+poglavlja .U: ime autora knjige, naslov knjige (volumen, str.) mjesto izdanja:
+izdavač.
+• Stephan, W. G. (1985). Intergroup relations. In: G. Lindzey & E. Aronson
+(Eds.), The handbook of social psychology (3rd ed., Vol. 2, pp. 599–658).
+New York: Random House.3
+B. ČLANCI
+1. članci u časopisima
+prezime autora, inicijali imena.(godina izdanja.) naslov članka. ime časopisa,
+godište (volumen) časopisa, broj unutar godine,str.
+• Sekulić, D. (2004). Ideologijska transformacija znanosti. Revija za
+sociologiju, 35(3-4), 159-186.
+2. članci u zbornicima
+prezime autora, inicijali imena.(godina izdanja.) naslov članka, u: prezime urednika.
+inicijali imena urednika. (ur.), naziv zbornika. mjesto izdanja: izdavač. godište
+(volumen) zbornika, broj, stranice.
+• Čaldarović, O. (1990). Suvremena sociologija i moderno društvo, U: Kalanj,
+R. (ur.), Modernost i modernizacija. Zagreb: Sociološko društvo Hrvatske.
+str. 83-93.
+3. mrežno dostupni radovi
+prezime autora, inicijali imena. (godina izdanja). naslov rada . ime časopisa,
+volumen, broj. datum ispisa članka, internet adresa
+• Težak, Đ., (2002). Pretraživanje informacija na Internetu. 17.09.2004.
+http://www.chem.pmf.hr/preinin
+• Kortepeter, M. G., & Parker, G. W. (1999). Potential biological weapons
+threats. Emerging Infectious Diseases,5(4). Retrieved January 20, 2003, from
+http://www.cdc.gov/ncidod/EID/vol5no4/kortepeter.htm
+C. NAVOĐENJE LITERATURE U TEKSTU
+Navođenje tuđih sintagmi, ideja, podataka i sl. označuje se u tekstu, a ne u
+bilješkama. Izvor se stavlja u zagrade a sadrži prezime autora i godinu izdanja
+(Katunarić, 2004). U slučaju citiranja navodi se i redni broj stranice (Haralambos,
+2003:br. str.).4
+POSTAVA STRANICE
+Page setup - Paper size:
+Top: 3,5
+Bottom: 3
+Left: 3
+Right: 3
+Gutter: 0,5
+Header: 2
+Footer: 2
+Prored: 1,5 cm
+Slova u tekstu: Times new roman 12, justify (obostrano poravnato)
+1. Naslovi: Times new roman 14 bold, center
+1.1. Podnaslovi: Times new roman 12, bold, align left
+1.1.1. Podnaslovi: Times new roman 12, bold, italic, align left
+Naslovi tablica, slika, grafikona ....: Times new roman 10 bold
+Izvor tablica slika, grafikona ...: Times new roman 10 bold5
+PRIMJER NASLOVNICE
+SVEUČILIŠTE U RIJECI
+UČITELJSKI FAKULTET U RIJECI
+(Times New Roman 14 bold tiskano)
+DJECA I MEDIJI
+(NASLOV SEMINARSKOG RADA)
+(Times New Roman 14 bold tiskano)
+Seminarski rad iz kolegija Sociologija odgoja
+((Times New Roman 12 bold)
+IME I PREZIME STUDENTA,
+STUDIJSKI PROGRAM/ SEMESTAR
+(Times New Roman 14 bold tiskano)
+IME I PREZIME NASTAVNIKA
+(Times New Roman 14 bold tiskano)
+Rijeka, mjesec, godina.
+(Times New Roman 12 bold)

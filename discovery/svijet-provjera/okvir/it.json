@@ -1,0 +1,387 @@
+{
+ "izvori": [
+  "https://www.uniroma1.it/it/pagina/facolta",
+  "https://www.unipd.it/dipartimenti",
+  "https://www.uniba.it/it/ricerca/dipartimenti"
+ ],
+ "fakulteti": [
+  {
+   "id": "it-rm-architettura",
+   "naziv": "Architettura",
+   "sveuciliste": "Sapienza Università di Roma",
+   "web": "https://www.architettura.uniroma1.it/"
+  },
+  {
+   "id": "it-rm-economia",
+   "naziv": "Economia",
+   "sveuciliste": "Sapienza Università di Roma",
+   "web": "https://economia.web.uniroma1.it/"
+  },
+  {
+   "id": "it-rm-farmed",
+   "naziv": "Farmacia e medicina",
+   "sveuciliste": "Sapienza Università di Roma",
+   "web": "https://farmed.web.uniroma1.it/"
+  },
+  {
+   "id": "it-rm-giurisprudenza",
+   "naziv": "Giurisprudenza",
+   "sveuciliste": "Sapienza Università di Roma",
+   "web": "https://giurisprudenza.web.uniroma1.it"
+  },
+  {
+   "id": "it-rm-ing",
+   "naziv": "Ingegneria civile e industriale",
+   "sveuciliste": "Sapienza Università di Roma",
+   "web": "https://www.ing.uniroma1.it/"
+  },
+  {
+   "id": "it-rm-i3s",
+   "naziv": "Ingegneria dell'informazione, informatica e statistica",
+   "sveuciliste": "Sapienza Università di Roma",
+   "web": "https://i3s.web.uniroma1.it/"
+  },
+  {
+   "id": "it-rm-lettere",
+   "naziv": "Lettere e filosofia",
+   "sveuciliste": "Sapienza Università di Roma",
+   "web": "https://lettere.web.uniroma1.it/"
+  },
+  {
+   "id": "it-rm-medodo",
+   "naziv": "Medicina e odontoiatria",
+   "sveuciliste": "Sapienza Università di Roma",
+   "web": "https://medodo.web.uniroma1.it"
+  },
+  {
+   "id": "it-rm-medpsi",
+   "naziv": "Medicina e psicologia",
+   "sveuciliste": "Sapienza Università di Roma",
+   "web": "https://medpsi.web.uniroma1.it/"
+  },
+  {
+   "id": "it-rm-smfn",
+   "naziv": "Scienze matematiche, fisiche e naturali",
+   "sveuciliste": "Sapienza Università di Roma",
+   "web": "https://smfn.web.uniroma1.it/"
+  },
+  {
+   "id": "it-rm-spsc",
+   "naziv": "Scienze politiche sociologia comunicazione",
+   "sveuciliste": "Sapienza Università di Roma",
+   "web": "https://spsc.web.uniroma1.it/"
+  },
+  {
+   "id": "it-rm-sia",
+   "naziv": "Scuola di Ingegneria aerospaziale",
+   "sveuciliste": "Sapienza Università di Roma",
+   "web": "https://sia.web.uniroma1.it/"
+  },
+  {
+   "id": "it-pd-dafnae",
+   "naziv": "Dipartimento di Agronomia, Animali, Alimenti, Risorse naturali e Ambiente - DAFNAE",
+   "sveuciliste": "Università degli Studi di Padova",
+   "web": "https://www.unipd.it/dafnae"
+  },
+  {
+   "id": "it-pd-dbc",
+   "naziv": "Dipartimento dei Beni culturali: Archeologia, Storia dell'Arte, del Cinema e della Musica - DBC",
+   "sveuciliste": "Università degli Studi di Padova",
+   "web": "https://www.unipd.it/dbc"
+  },
+  {
+   "id": "it-pd-dibio",
+   "naziv": "Dipartimento di Biologia - DiBio",
+   "sveuciliste": "Università degli Studi di Padova",
+   "web": "https://www.unipd.it/dibio"
+  },
+  {
+   "id": "it-pd-bca",
+   "naziv": "Dipartimento di Biomedicina comparata e Alimentazione - BCA",
+   "sveuciliste": "Università degli Studi di Padova",
+   "web": "https://www.unipd.it/bca"
+  },
+  {
+   "id": "it-pd-dpcd",
+   "naziv": "Dipartimento di Diritto privato e Critica del Diritto - DPCD",
+   "sveuciliste": "Università degli Studi di Padova",
+   "web": "https://www.unipd.it/dpcd"
+  },
+  {
+   "id": "it-pd-dipic",
+   "naziv": "Dipartimento di Diritto pubblico, internazionale e comunitario - DiPIC",
+   "sveuciliste": "Università degli Studi di Padova",
+   "web": "https://www.unipd.it/dipic"
+  },
+  {
+   "id": "it-pd-fisppa",
+   "naziv": "Dipartimento di Filosofia, Sociologia, Pedagogia e Psicologia applicata - FISPPA",
+   "sveuciliste": "Università degli Studi di Padova",
+   "web": "https://www.unipd.it/fisppa"
+  },
+  {
+   "id": "it-pd-dfa",
+   "naziv": "Dipartimento di Fisica e Astronomia \"Galileo Galilei\" - DFA",
+   "sveuciliste": "Università degli Studi di Padova",
+   "web": "https://www.unipd.it/dfa"
+  },
+  {
+   "id": "it-pd-geoscienze",
+   "naziv": "Dipartimento di Geoscienze",
+   "sveuciliste": "Università degli Studi di Padova",
+   "web": "https://www.unipd.it/geoscienze"
+  },
+  {
+   "id": "it-pd-icea",
+   "naziv": "Dipartimento di Ingegneria civile, edile e ambientale - ICEA",
+   "sveuciliste": "Università degli Studi di Padova",
+   "web": "https://www.unipd.it/icea"
+  },
+  {
+   "id": "it-pd-dei",
+   "naziv": "Dipartimento di Ingegneria dell'Informazione - DEI",
+   "sveuciliste": "Università degli Studi di Padova",
+   "web": "https://www.unipd.it/dei"
+  },
+  {
+   "id": "it-pd-dii",
+   "naziv": "Dipartimento di Ingegneria industriale - DII",
+   "sveuciliste": "Università degli Studi di Padova",
+   "web": "https://www.unipd.it/dii"
+  },
+  {
+   "id": "it-pd-dm",
+   "naziv": "Dipartimento di Matematica \"Tullio Levi-Civita\" - DM",
+   "sveuciliste": "Università degli Studi di Padova",
+   "web": "https://www.unipd.it/dm"
+  },
+  {
+   "id": "it-pd-dimed",
+   "naziv": "Dipartimento di Medicina - DIMED",
+   "sveuciliste": "Università degli Studi di Padova",
+   "web": "https://www.unipd.it/dimed"
+  },
+  {
+   "id": "it-pd-maps",
+   "naziv": "Dipartimento di Medicina Animale, Produzioni e Salute - MAPS",
+   "sveuciliste": "Università degli Studi di Padova",
+   "web": "https://www.unipd.it/maps"
+  },
+  {
+   "id": "it-pd-dmm",
+   "naziv": "Dipartimento di Medicina Molecolare - DMM",
+   "sveuciliste": "Università degli Studi di Padova",
+   "web": "https://www.unipd.it/dmm"
+  },
+  {
+   "id": "it-pd-dns",
+   "naziv": "Dipartimento di Neuroscienze - DNS",
+   "sveuciliste": "Università degli Studi di Padova",
+   "web": "https://www.unipd.it/dns"
+  },
+  {
+   "id": "it-pd-dpss",
+   "naziv": "Dipartimento di Psicologia dello Sviluppo e della Socializzazione - DPSS",
+   "sveuciliste": "Università degli Studi di Padova",
+   "web": "https://www.unipd.it/dpss"
+  },
+  {
+   "id": "it-pd-dpg",
+   "naziv": "Dipartimento di Psicologia generale - DPG",
+   "sveuciliste": "Università degli Studi di Padova",
+   "web": "https://www.unipd.it/dpg"
+  },
+  {
+   "id": "it-pd-sdb",
+   "naziv": "Dipartimento di Salute della Donna e del Bambino - SDB",
+   "sveuciliste": "Università degli Studi di Padova",
+   "web": "https://www.unipd.it/sdb"
+  },
+  {
+   "id": "it-pd-dsb",
+   "naziv": "Dipartimento di Scienze biomediche - DSB",
+   "sveuciliste": "Università degli Studi di Padova",
+   "web": "https://www.unipd.it/dsb"
+  },
+  {
+   "id": "it-pd-dctv",
+   "naziv": "Dipartimento di Scienze cardio-toraco-vascolari e Sanità pubblica - DCTVSP",
+   "sveuciliste": "Università degli Studi di Padova",
+   "web": "https://www.unipd.it/dctv"
+  },
+  {
+   "id": "it-pd-disc",
+   "naziv": "Dipartimento di Scienze chimiche - DiSC",
+   "sveuciliste": "Università degli Studi di Padova",
+   "web": "https://www.unipd.it/disc"
+  },
+  {
+   "id": "it-pd-discog",
+   "naziv": "Dipartimento di Scienze chirurgiche oncologiche e gastroenterologiche - DiSCOG",
+   "sveuciliste": "Università degli Studi di Padova",
+   "web": "https://www.unipd.it/discog"
+  },
+  {
+   "id": "it-pd-dsf",
+   "naziv": "Dipartimento di Scienze del Farmaco - DSF",
+   "sveuciliste": "Università degli Studi di Padova",
+   "web": "https://www.unipd.it/dsf"
+  },
+  {
+   "id": "it-pd-dsea",
+   "naziv": "Dipartimento di Scienze economiche e aziendali \"Marco Fanno\" - DSEA",
+   "sveuciliste": "Università degli Studi di Padova",
+   "web": "https://www.unipd.it/dsea"
+  },
+  {
+   "id": "it-pd-spgi",
+   "naziv": "Dipartimento di Scienze politiche, giuridiche e Studi internazionali - SPGI",
+   "sveuciliste": "Università degli Studi di Padova",
+   "web": "https://www.unipd.it/spgi"
+  },
+  {
+   "id": "it-pd-stat",
+   "naziv": "Dipartimento di Scienze statistiche",
+   "sveuciliste": "Università degli Studi di Padova",
+   "web": "https://www.unipd.it/stat"
+  },
+  {
+   "id": "it-pd-dissgea",
+   "naziv": "Dipartimento di Scienze storiche, geografiche e dell'Antichità - DiSSGeA",
+   "sveuciliste": "Università degli Studi di Padova",
+   "web": "https://www.unipd.it/dissgea"
+  },
+  {
+   "id": "it-pd-disll",
+   "naziv": "Dipartimento di Studi linguistici e letterari - DiSLL",
+   "sveuciliste": "Università degli Studi di Padova",
+   "web": "https://www.unipd.it/disll"
+  },
+  {
+   "id": "it-pd-dtg",
+   "naziv": "Dipartimento di Tecnica e Gestione dei Sistemi industriali - DTG",
+   "sveuciliste": "Università degli Studi di Padova",
+   "web": "https://www.unipd.it/dtg"
+  },
+  {
+   "id": "it-pd-tesaf",
+   "naziv": "Dipartimento di Territorio e Sistemi agro-forestali - TESAF",
+   "sveuciliste": "Università degli Studi di Padova",
+   "web": "https://www.unipd.it/tesaf"
+  },
+  {
+   "id": "it-ba-dibrain",
+   "naziv": "Biomedicina Traslazionale e Neuroscienze (DiBraiN)",
+   "sveuciliste": "Università degli Studi di Bari Aldo Moro",
+   "web": "https://www.uniba.it/it/ricerca/dipartimenti/dibrain"
+  },
+  {
+   "id": "it-ba-dbba",
+   "naziv": "Bioscienze, Biotecnologie e Ambiente (DBBA)",
+   "sveuciliste": "Università degli Studi di Bari Aldo Moro",
+   "web": "https://www.uniba.it/it/ricerca/dipartimenti/dbba"
+  },
+  {
+   "id": "it-ba-chimica",
+   "naziv": "Chimica",
+   "sveuciliste": "Università degli Studi di Bari Aldo Moro",
+   "web": "https://www.uniba.it/it/ricerca/dipartimenti/chimica"
+  },
+  {
+   "id": "it-ba-dse",
+   "naziv": "Economia e Finanza",
+   "sveuciliste": "Università degli Studi di Bari Aldo Moro",
+   "web": "https://www.uniba.it/it/ricerca/dipartimenti/dse"
+  },
+  {
+   "id": "it-ba-demdi",
+   "naziv": "Economia, Management e Diritto dell'Impresa",
+   "sveuciliste": "Università degli Studi di Bari Aldo Moro",
+   "web": "https://www.uniba.it/it/ricerca/dipartimenti/demdi"
+  },
+  {
+   "id": "it-ba-farmacia",
+   "naziv": "Farmacia - Scienze del Farmaco",
+   "sveuciliste": "Università degli Studi di Bari Aldo Moro",
+   "web": "https://www.uniba.it/it/ricerca/dipartimenti/farmacia"
+  },
+  {
+   "id": "it-ba-fisica",
+   "naziv": "Fisica (Interuniversitario)",
+   "sveuciliste": "Università degli Studi di Bari Aldo Moro",
+   "web": "https://www.uniba.it/it/ricerca/dipartimenti/fisica"
+  },
+  {
+   "id": "it-ba-lex",
+   "naziv": "Giurisprudenza",
+   "sveuciliste": "Università degli Studi di Bari Aldo Moro",
+   "web": "https://www.uniba.it/it/ricerca/dipartimenti/lex"
+  },
+  {
+   "id": "it-ba-informatica",
+   "naziv": "Informatica",
+   "sveuciliste": "Università degli Studi di Bari Aldo Moro",
+   "web": "https://www.uniba.it/it/ricerca/dipartimenti/informatica"
+  },
+  {
+   "id": "it-ba-dim",
+   "naziv": "Interdisciplinare di Medicina (DIM)",
+   "sveuciliste": "Università degli Studi di Bari Aldo Moro",
+   "web": "https://www.uniba.it/it/ricerca/dipartimenti/dim"
+  },
+  {
+   "id": "it-ba-sistemi-giuridici-ed-economici",
+   "naziv": "Jonico in \"Sistemi Giuridici ed Economici del Mediterraneo: società, ambiente, culture\"",
+   "sveuciliste": "Università degli Studi di Bari Aldo Moro",
+   "web": "https://www.uniba.it/it/ricerca/dipartimenti/sistemi-giuridici-ed-economici"
+  },
+  {
+   "id": "it-ba-matematica",
+   "naziv": "Matematica",
+   "sveuciliste": "Università degli Studi di Bari Aldo Moro",
+   "web": "https://www.uniba.it/it/ricerca/dipartimenti/matematica"
+  },
+  {
+   "id": "it-ba-dimepre-j",
+   "naziv": "Medicina di Precisione e Rigenerativa e Area Jonica - (DiMePRe-J)",
+   "sveuciliste": "Università degli Studi di Bari Aldo Moro",
+   "web": "https://www.uniba.it/it/ricerca/dipartimenti/dimepre-j"
+  },
+  {
+   "id": "it-ba-dipmedveterinaria",
+   "naziv": "Medicina Veterinaria",
+   "sveuciliste": "Università degli Studi di Bari Aldo Moro",
+   "web": "https://www.uniba.it/it/ricerca/dipartimenti/dipmedveterinaria"
+  },
+  {
+   "id": "it-ba-dirium",
+   "naziv": "Ricerca e Innovazione Umanistica",
+   "sveuciliste": "Università degli Studi di Bari Aldo Moro",
+   "web": "https://www.uniba.it/it/ricerca/dipartimenti/dirium"
+  },
+  {
+   "id": "it-ba-disspa",
+   "naziv": "Scienze del Suolo, della Pianta e degli Alimenti (Di.S.S.P.A.)",
+   "sveuciliste": "Università degli Studi di Bari Aldo Moro",
+   "web": "https://www.uniba.it/it/ricerca/dipartimenti/disspa"
+  },
+  {
+   "id": "it-ba-forpsicom",
+   "naziv": "Scienze della Formazione, Psicologia, Comunicazione (For.Psi.Com.)",
+   "sveuciliste": "Università degli Studi di Bari Aldo Moro",
+   "web": "https://www.uniba.it/it/ricerca/dipartimenti/forpsicom"
+  },
+  {
+   "id": "it-ba-geo",
+   "naziv": "Scienze della Terra e Geoambientali",
+   "sveuciliste": "Università degli Studi di Bari Aldo Moro",
+   "web": "https://www.uniba.it/it/ricerca/dipartimenti/geo"
+  },
+  {
+   "id": "it-ba-scienze-politiche",
+   "naziv": "Scienze Politiche",
+   "sveuciliste": "Università degli Studi di Bari Aldo Moro",
+   "web": "https://www.uniba.it/it/ricerca/dipartimenti/scienze-politiche"
+  }
+ ]
+}

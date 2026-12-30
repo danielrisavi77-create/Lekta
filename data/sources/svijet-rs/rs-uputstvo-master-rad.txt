@@ -1,0 +1,211 @@
+Akademija tehničko-umetničkih strukovnih studija u Beogradu
+
+Odsek Visoka škola strukovnih studija za
+
+informacione i komunikacione tehnologije
+
+Naslov master rada
+
+- Master rad -
+
+Mentor:	Student:
+
+dr Milojko Milojković	Panta Pantić, 2097/17
+
+Beograd, 2018. godine
+
+Akademija tehničko-umetničkih strukovnih studija u Beogradu
+
+Odsek Visoka škola strukovnih studija za
+
+informacione i komunikacione tehnologije
+
+Mrežno i softversko inženjerstvo
+
+Predmet: Naziv predmeta
+
+Tema: Naslov master rada
+
+Mentor:	Student:
+
+dr Milojko Milojković	Panta Pantić, 2097/17
+
+Beograd, 2020. godine
+
+Sadržaj
+
+Spisak skraćenica	iv
+
+Spisak slika	v
+
+Spisak tabela	vi
+
+1.	Uvod	1
+
+2.	Srednji deo	3
+
+3.	Format strane	4
+
+3.1.	Veličina strane i margine	4
+
+3.2.	Font	4
+
+3.2.1.	Naslov poglavlja	4
+
+3.2.2.	Naslov potpoglavlja	5
+
+3.2.3.	Tekst	5
+
+4.	Upotreba jednačina, slika i tabela	6
+
+4.1.	Pisanje jednačina	6
+
+4.2.	Upotreba slika	7
+
+4.3.	Tabele	8
+
+5.	Zaključak	9
+
+Prilog A	10
+
+Literatura	11
+
+Spisak skraćenica
+
+Skraćenica	Puni naziv	Objašnjenje	
+
+MPG	Motion Picture Expert Group	Grupa eksperata za pokretnu sliku	
+
+QAM	Quadrature Amplitude Modulation	Kvadraturna amplitudska modulacija	
+
+WDM	Wavelength Division Multiplexing	Multipleksiranje podelom talasne dužine	
+
+Spisak slika
+
+Slika 1. Radarski poprečni presek metalne sfere, itd.	7
+
+Slika 2. Računarska mreža, preuzeto iz [2]	7
+
+Spisak tabela
+
+Tabela 1. Unutrašnji rezonantni modovi metalne sfere	8
+
+Uvod
+
+Master rad predstavlja rezultat istraživačkog i stručnog rada studenta i kao takav se smatra originalnim delom. Ukoliko je neophodno koristiti rezultate, tekst, slike, tabele i slično, koje su već objavljene (odnosno koje je neko drugi osmislio), obavezno je navesti izvor, kao u sledećem pasusu. Nije dozvoljeno korišćenje većeg dela teksta, pošto to, osim što krši zakon o autorskim pravima, predstavlja plagijat, pogotovo ukoliko korišćeni materijal nije pravilno referenciran.
+
+Miodrag Popović u svojoj knjizi [1] kaže: „ako je sekvenca koja se transformiše nekauzalna, ona se takođe može periodično produžiti pod istim uslovima kao i kauzalna sekvenca". Ukoliko se nešto prafrazira, nije potrebno koristiti znakove navoda, ali se poreklo mora navesti, kao u sledećoj rečenici. Kao što je poznato, nekauzalne sekvence se mogu periodično produžiti, uzimajući u obzir iste uslove kao i za kauzalne sekvence [1].
+
+Krenimo sada sa pisanjem rada. Šta je potrebno navesti u uvodu? Uvod upoznaje na jasan i koncizan način čitaoca sa temom rada i razlozima zbog koji je rad značajan. Dužina uvoda bi trebalo da iznosi 5% do 10% ukupnog obima rada.
+
+Uobičajeno je da se na kraju uvoda opiše kako je rad organizovan. Dobar primer predstavlja naredni pasus.
+
+Ovaj rad je organizovan u pet poglavlja. U uvodnom poglavlju su navedene činjenice o tome šta predstavlja master rad i kako treba pisati uvodno poglavlje. Drugo poglavlje predstavlja način na koji bi trebalo pisati središnji deo rada. U trećem poglavlju su dati opšti parametri formatiranja teksta. Četvrto poglavlje se bavi formatiranjem jednačina, slika i tabela. U završnom poglavlju je dat osvrt na način referenciranja literature.
+
+Srednji deo
+
+Srednji deo rada (između uvoda i zaključka) predstavlja njegov glavni deo. On se sastoji od nekoliko poglavlja i potpoglavlja koja na logičan način predstavljaju teoriju, upotrebljene metode za rešavanje problema, kao i dobijene rezultate.
+
+Ovde se navode problemi na koje je student naišao tokom istraživanja vezanog za izradu master rada i posvećuje se pažnja načinima na koje su ti problemi rešeni.
+
+Format strane
+
+Master rad, osim što sadrži značajne stručne sadržaje, treba lepo i da izgleda. 
+
+Na početku rada nalaze se naslovna i druga strane rada koje su slične (ne zaboravite da promenite naziv rada, ime mentora i Vaše ime na obe strane). 
+
+Veličina strane i margine
+
+Rad se piše na A4 formatu. Osim prve dve strane, tekst ne treba biti uokviren. Margine su 2,5cm (~1 inč) gore, dole, levo i desno
+
+Font
+
+Veličina fonta varira u zavisnosti od primene, ali tip fonta ne bi trebalo varirati bez neke potrebe. U ovom uputstvu se koristi Times New Roman font.
+
+Naslov poglavlja
+
+Naslov poglavlja ima stil Heading 1. Koristi se font od 14pt, bold, small-caps.
+
+Naslov potpoglavlja
+
+Za prvi nivo potpoglavlja koristi se stil Heading 2, odnosno font od 12pt, bold. Za drugi nivo koristimo Heading 3, odnosno font od 12pt, italic.
+
+Tekst
+
+Za opšte pisanje, koristi se stil Text, odnosno font od 12pt, sa proredom od tačno 30pt i razmakom pre i posle paragrafa od 6pt.
+
+Upotreba jednačina, slika i tabela
+
+Jednačine, slike i tabele su veoma važne za kvalitet i razumljivost rada.
+
+Pisanje jednačina
+
+Jednačine su deo teksta, odnosno rečenice, tako da treba obratiti pažnju na pravilnu interpunkciju, kao što je moguće videti na sledećem primeru:
+
+,	(1)
+
+,	(2)
+
+,	(3)
+
+.	(4)
+
+Jednačine se numerišu ili po redu u čitavom dokumentu, ili u skladu sa brojem poglavlja (navedene jednačine bi bile numerisane 3-1 do 3-4 u tom slučaju). 
+
+Jednačine u ovom dokumentu se automatski numerišu. Ukoliko dodajete vaše jednačine, koristite stil equation, ili možete iskopirati neku od prethodnih jednačina (čitavu liniju), promenite samu jednačinu, a zatim desno kliknite na broj jednačine i odaberite „update field", kao što je urađeno u jednačini (5)
+
+.	(5)
+
+Upotreba slika
+
+Slike moraju biti originalne, a ukoliko su preuzete, obavezno je navesti u naslovu koji je originalni izvor. 
+
+Radarski poprečni presek metalne sfere, itd.
+
+Računarska mreža, preuzeto iz [2]
+
+Tabele
+
+Unutrašnji rezonantni modovi metalne sfere
+
+mod	TM011	TM021	TE011	TM031	TE021	TM041	TM012	TE031	
+
+a/	0.437	0.616	0.715	0.791	0.917	0.965	0.974	1.112	
+
+mod	TM051	TM022	TE012	TE041	TM061	TM032	TE022	TM071	
+
+a/	1.136	1.185	1.229	1.302	1.307	1.388	1.448	1.476	
+
+mod	TM013	TE051	TM042	TM081	TE032	TE061	TM023	TE013	
+
+a/	1.483	1.489	1.586	1.645	1.658	1.673	1.705	1.735	
+
+mod	TM052	TE071	TE042	TM033	TE023	TM062	TM014		
+
+a/	1.781	1.855	1.863	1.920	1.961	1.972	1.987		
+
+Zaključak
+
+Obim zaključka bi trebalo da bude oko 5% rada.
+
+Umesto zaključka, mi ćemo se pozabaviti načinom referenciranja literature. Ukoliko je moguće, student bi trebalo da se uzdrži od citiranja wikipedije (pogledati http://wp.me/pNAh3-1qx)
+
+U ovom dokumentu je korišćen Vankuverski sistem citiranja, odnosno reference su navedene na kraju rada po redosledu pojavljivanja u tekstu a referenciraju se navođenjem rednog broja reference. U poglavlju „Literatura" trebalo bi navesti samo reference koje su korišćene u tekstu (u ovom dokumentu su navedene četiri reference, ali samo dve su iskorišćene, dakle dve bi trebalo izbaciti da je ovo pravi rad).
+
+Alternativno literaturu možete navoditi i po abecednom redu, a referencirati kao što je objašnjeno u Uputstvu za izradu specijalističkog rada: „Prema oznaci od prva tri ili četiri slova u prezimenu prvog autora, iza kojih slede poslednje dve cifre godine izdavanja časopisa ili knjige (PET04 za Petrović A,..., 2004.). Ako se navodi više radova istog autora, objavljenih u istoj godini, tada se dodaju slova a,b,c,... (PET04a, PET04b,...)"
+
+Prilog A
+
+Prilozi sadrže dodatni materijal koji je potreban za razumevanje teksta, a koji bi umetanjem u tekst odvukao pažnju čitaoca. To mogu biti detaljni proračuni, velike slike (naprimer električne sheme, tehnički crteži, mape), računarski programi koje je student napisao tokom izrade rada i uz pomoć kojih je generisao rezultate u radu, izvorni kod web stranice, spisak komandi za podešavanje uređaja i slično.
+
+Prilozi se uobičajeno numerišu latiničnim slovima.
+
+Literatura
+
+M. Popović, Digitalna obrada signala, Nauka, Beograd, 1994. 
+
+Todd Lammle, CCNA: Cisco Certified Network Associate Study Guide: Exam 640-802, John Wiley & Sons, 2008.
+
+M. Abramowitz and C.A. Stegun (Eds.), Handbook of Mathematical Formulas, Graphs and Mathematical Tables, Ch.22 "Orthogonal Polynomials," New York-Dover, 1972, pp.771-802
+
+S. Y. Chen, W. C. Chew, J. M. Song, and J. S. Zhao, "Analysis of Low Frequency Scattering from Penetrable Scatterers," IEEE Transactions on Geoscience and Remote Sensing, Vol. 39, No. 4, pp. 726-735, April 2001.

@@ -1,0 +1,194 @@
+Guidelines for Submission of Ph D Final Thesis
+1. Before submitting the dissertation/thesis, the Ph.D. scholar shall make a presentation
+before the Research Advisory Committee, which shall also be open to all faculty
+members and other research scholars/students. The feedback and comments obtained
+from them may be suitably incorporated into the draft dissertation/thesis in consultation
+with the Research Advisory Committee.
+2. Candidate shall submit the final thesis within 3 months of completion of Pre
+Ph.D presentation.
+3. A Ph.D. scholar shall submit the thesis for evaluation along with (a) an undertaking from
+the Ph.D. scholar that there is no plagiarism and (b) a certificate from the Research
+Supervisor attesting to the originality of the thesis and that the thesis has not been
+submitted for the award of any other degree/diploma to any other Higher Educational
+Institution.
+4. The candidate shall submit two hard copies of the abstract of the thesis (not more than
+2000 words), duly signed by the candidate and forwarded by the supervisor through the
+proper channel to the Director of Research.
+5. The candidate shall submit four hard copies of the thesis, duly certified by the research
+supervisor and the Head of the Research Centre, to the Director of Research.
+6. The thesis shall be printed on A4 size with double-sided printing. Running matter shall
+be inTimes New Roman font with 12 point and 1.5 line spacing. The total number of
+words used in the thesis shall not exceed 80000 (Eighty thousand), excluding
+certificates, bibliography and cover pages.
+7. The abstract and the thesis (as a single PDF file and as separate chapter-wise PDF
+files) shall also be uploaded to rdcrepository@kannuruniv.ac.in. For uploading the
+thesis to Shodhganga, submission of split files is mandatory. The format for
+preparing the split files is enclosed herewith for reference.
+8. The soft copy of the thesis shall be emailed to plagiarism@kannuruniv.ac.in as a
+single file in PDF or Word format, containing the title page and chapters from
+Introduction to Conclusion only, excluding auxiliary pages such as the Declaration,
+Certificate, Acknowledgement, Table of Contents, Appendices, References at the
+end of chapters, Bibliography, and other supplementary materials.
+9. For the submission of the thesis, the Certificate of Originality and the Undertaking to
+Preserve the Thesis as part of the backup are mandatory. The Certificate of
+Originality is to be issued after completing the plagiarism check using Turnitin software.
+The formats of the Certificate and the Undertaking are enclosed herewith for your
+reference.
+10. While submitting the thesis, the duly filled checklist corresponding to the respective
+regulation and all supporting documents are compulsory.
+Sd/-
+DIRECTOR (Research and Development Cell)
+
+ssoouceNce-splitting files naming conventions
+Name
+1. 01_title.pdf
+2. 02_prelim pages.pdf (Deci.riatiolr, Dedicalion, certtfrcate, Ackrrowleclgcrllaill, LrjI
+ot Tables, and GraPhs)
+3. 03_content.pdf
+4. 04_abstract.pdf
+5.O5-chapter 1.pdf
+6. 06_chapter 2.pdf
+7. 07_chapler 3.pdf
+B. o8_chapter 4.pdf
+9. 09_chapter 5.pdf
+10. l0_annexures. pd l (irilrlr,rlr,tplrr. rclrlrnrrs.rlLrestiottttrirc',tt'ti.tps,prrlllictrlions tLl)
+11. B0-Recommendation.pdf ('f lic recomt.nendation should contain title pa'1e
+dncl lhaptef lvhich conl'll::''
+i{L.Lotrllerr{jatrorr/Conclusion/Summary/FUture findings. Recomnlendation
+,iir-- :ilti:rr-il(1 frr rra letl aS ' 80 Recommenclatioll'and shOuld be in pdf format WithoLIL
+at:;, irrtage:)
+12. 90_Plagiarism_Report.pdf (one-page plaqliarism/summaIy rcrroIt, enstrtirr9
+the Iile is rranred '90 Plagiarlsm-Report'ancl saved in PDF lcrnrat )
+13. ORCID ID
+14. Subject Heading and proper keywords (word format)
+
+KANNUR UNIVERSITY
+WORKING POLICY ON PLAGIARISM CHECKING
+Every research scholar shall submit an undertaking to the University, duly certified by
+the supervisor, at the time of submission of thesis indicating that the document has
+been prepared by him/her and that the document is his,/her original work and free of
+any plagiarism.
+Every research scholar shall submit an undertaking to the University at the time of
+submission of thesis granting the permission to the University and INFLIBNET, the
+non exclusive license to host the thesis, on University repository/Shodhganga
+platform under the CC BY-NC licence and to preserve as pa( ofthe backup.
+Every research scholar shall ensure that the thesis contains one page plagiarism
+checking certificate issued by the Central Library.
+Plagiarism checking service is available from 10.30a.m. to 4.30 p.m.at the Central
+Library.
+For plagiarism checking, submit the application to the Central Library in the
+prescribed format available on the website duly signed by the research scholar and
+recommended by the supervisor and Head ofthe Research centre.
+Submit the fee receipt for plagiarism checking along with the application.
+Download the format lor plagiarism checking certificate from the website of Central
+Library, fill the necessary columns and submit the printout along with the application
+for checking plagiarism.
+The soft copy of the Ph.D thesis should be mailed to plagiarism@kannuruniv.ac.in as
+a single file in PDF or word format with title page and chapters from introduction to
+conclusion only, excluding auxiliary pages like declaration, certificate,
+acknowledgement, table of contents, appendices, references at the end of chapters,
+bibliography etc.
+In the case of theses in regional languages, the soft copy should be submitted in
+Unicode lormat only.
+The soft copy of thesis should be submitted to the library for checking plagiarism, at
+least 7 working days before the due date of submission ofthesis to the University.
+
+. Summary of the report of the plagiarism check will be send to the e-mail of research
+scholar.
+. Regarding self plagiarism, the UGC public notice no. F 1-l/2020 (SECY) dtd.
+2010412020 will be applicable.
+. The supervisor is the authority to exclude the similarities if identified by the
+plagiarism checking software in the following contexts:
+. All quoted work reproduced with all necessary permission and/or attribution
+. All references, bibliography, table ofcontent, preface and acknowledgements
+. All generic terms, laws, standard symbols and standard equations and
+. Standard terminology, standard procedure/ protocol/common knowledgei commonly
+used expressions, properly cited information, researcher's own publication if cited
+properly in the thesis.
+. The permissible limit of plagiarism is I 0%.
+. In the case of plagiarism checking for other purposes like guideship, paper
+publication, project proposal submission and promotions, document submission
+should be made through the link for plagiarism checking provided in the website of
+Central Library with payment ofnecessary fee. Plagiarism checking certificate will be
+issued in the case ofguideship and promotions. In all other cases, plagiarism checking
+report will be e-mailed to the applicants.
+. Plagiarism checking service is available exclusively to the current research scholars
+and faculty members of Kannur University as well as to the teachers of the colleges
+afll liated to Kannur University.
+Dr' PRIYA' T' K .
+DePutY- L-lLI : la : I l',!'r,u'"'y
+* nffiffi ;l:l'",.,,v, rtunnu'
+R/
+
+Application No
+DT. HERMANN GUNDERT CENTRAL LIBRARY
+KANNUR UNIVERSITY
+APPLICAI'ION F'ORM FOR PLAGIARISM CHECK
+To, Date:
+The University Librarian
+Dr. Hermann Gundert Central Library
+Kannur University
+Subject: Request for plagiarism check report of Ph.D. thesis.
+Sir / Madam,
+I am submitting herewith a softcopy ofmy Ph.D. thesis. You are kindly requested to check
+plagiarism & issue me a report to that effect.
+Name ofthe Research Scholar
+Faculty & Subject
+Designation & Address
+Title of the Ph. D. thesis
+No. of Pages (without preliminary, appendices & reference) :
+Format ofThesis : PDF/ DOC (Other formats not accepted)
+Payment details (Challan no. & Date) :
+I declare that, I am aware ofanti plagiarism policy ofKannur University. I further declare that
+the soft copy being submifted for plagiarism check is the same as print copy ofthe thesis and is free
+fiom AI generated content.
+l. Signature ofthe Research Scholar :
+Date of Registration :
+Phone No: E-mail ID :
+2. Signature ofthe Supervisor :
+Designation & Address :
+PhoneNo: E-mail ID:
+3. Forwarded by the Head ofthe Research Centre :
+&
+
+m
+KANNUR UNIVERSITY
+CERTIFICATE OF PLAGIARISM CHECK
+Certified that the document has been prepared by me and that the document is my
+original work lree of any plagiarism.
+Signature of the Supervisor
+(Seal)
+Signature of the Research Scholar
+Head ofthe Research Centre
+(Seal)
+University Librarian
+(Seal)
+Name of the Research Scholar
+2 Title of the Thesis
+3 Name of the Supervisor
+4 Subject
+Department
+Research Centre
+5 % of similarity of content identified
+6 Acceptable maximum limit t0%
+7 Software used Tumitin
+8 Date ofverification
+
+UNDERTAKING
+I, --------------------[Narne of the Research Scholar] pursuing Ph. D in
+ISubject. Department, University]' do hereby agrees to
+grant to the University & INFLIBNET the non exclusive license to host rny thesis '----
+----' [f itle of the thesis], on University's Repository/Shodhganga
+platlbnn under the CC BY - NC license and to preserve as part of the backup.
+I do hereby confinn that the thesis is rny original creation and that I posses the
+copyright to the thesis unless stated otherwise.
+I understand that the thesis rnay be viewed, downloaded and printed by individuals
+visiting the University's Repository/ Shodhganga.
+Signature
+Name of the Research Scholar
+Place:
+Datc
+Note: CC BY - NC: "This license enables reusers to distribute, remix, adapt, and build upon the material in any
+medium or format for NoflCommercial purposes only, and only so long as attribution is given to the creator.
+CC BY-NC (hnps://creativecontrnons.org/licenses,6y-nc/4.0/) includes the following elements:
+By means credit must be given to the creator, NC means Only non-commercial uses ofthe work are permitted",

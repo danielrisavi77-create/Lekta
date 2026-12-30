@@ -438,7 +438,7 @@
     "rule-shape-unusable": 9,
     "total": 57
   },
-  "generatedAt": "2026-12-26T20:59:04.204Z",
-  "generatedFromCommit": "4931ad6a50b1fc46be7efa530d9906ee66122580",
+  "generatedAt": "2026-12-27T03:41:22.990Z",
+  "generatedFromCommit": "ea15296d1f8f26f9704458a50302f220c732dceb",
   "generator": "npm run repair-gap"
 }

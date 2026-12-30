@@ -1,0 +1,84 @@
+{
+ "krug": "52024324403",
+ "sjeme": "svijet-provjera-1",
+ "provjereno": "2026-12-26",
+ "nacin": "jedna osoba-model, naslov i pocetak teksta; sporni ponovno otvoreni i pretrazeni",
+ "zbroj": {
+  "upute": "4/4",
+  "mozda": "0/3",
+  "sve": "4/7",
+  "nijeOtvoreno": 1,
+  "razlicitihTocnihDokumenata": 3,
+  "razlicitihProvjerenihDokumenata": 6
+ },
+ "nalazi": [
+  {
+   "n": 1,
+   "ustanova": "03tsjvt68",
+   "sha": "4b7a323dc31281684ed1f11f",
+   "url": "http://unimediteran.net/wp-content/uploads/2014/01/Pravila_studiranja_na_osn_studijama.pdf",
+   "crawler": "mozda",
+   "tocno": false,
+   "razlog": "opci pravilnik studiranja"
+  },
+  {
+   "n": 2,
+   "ustanova": "01jq1mc68",
+   "sha": "160ccc07edb9efde768a74ae",
+   "url": "https://fm-hn.com/wp-content/uploads/2018/10/UPUTSTVA-ZA-PISANJE-ZAVRSNOG-SPECIJALISTICKOG-I-MAGISTARSKOG-RADA-1.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 3,
+   "ustanova": "03tsjvt68",
+   "sha": "f44bfcf972ec3b39c9473dad",
+   "url": "https://fps.unimediteran.net/fajlovi/razno/Upu_za_pis_zav_rad.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 4,
+   "ustanova": "03tsjvt68",
+   "sha": "c08eb5311a90fff58a1ba292",
+   "url": "https://unimediteran.net/wp-content/uploads/2026/08/Obrazac_prijave_master_rada_UM26.pdf",
+   "crawler": "mozda",
+   "tocno": null,
+   "razlog": "zastita od robota, nije otvoreno"
+  },
+  {
+   "n": 5,
+   "ustanova": "01jq1mc68",
+   "sha": "160ccc07edb9efde768a74ae",
+   "url": "https://fm-hn.com/wp-content/uploads/2018/10/UPUTSTVA-ZA-PISANJE-ZAVRSNOG-SPECIJALISTICKOG-I-MAGISTARSKOG-RADA.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 6,
+   "ustanova": "03tsjvt68",
+   "sha": "43f440391be7c1d048c0d14a",
+   "url": "https://unimediteran.net/wp-content/uploads/2022/12/PRECISCENO_Pravila_studiranja_na_osnovnim_studijama.pdf",
+   "crawler": "mozda",
+   "tocno": false,
+   "razlog": "opci pravilnik studiranja"
+  },
+  {
+   "n": 7,
+   "ustanova": "03tsjvt68",
+   "sha": "47a50741be5e467599e1a577",
+   "url": "http://ftht.unimediteran.net/wp-content/uploads/2026/10/OBRAZAC%20PRIJAVE%20MASTER%20RADA%20(1).docx",
+   "crawler": "mozda",
+   "tocno": false,
+   "razlog": "obrazac prijave"
+  },
+  {
+   "n": 8,
+   "ustanova": "03tsjvt68",
+   "sha": "b441254868b02380afb9fc3b",
+   "url": "https://unimediteran.net/wp-content/uploads/2024/01/UPUTSTVO_O_BLIZIM_PRAVILIMA_ZA_PISANJE_MASTER_RADA.pdf",
+   "crawler": "upute",
+   "tocno": true
+  }
+ ]
+}

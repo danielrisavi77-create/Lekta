@@ -105,3 +105,8 @@ visual-system-v2/
 .tmp-seo.mjs
 output/
 srcids.json
+
+# Sluzbeni dokumenti stranih ustanova: u repo ide samo njihov tekst (npm run svijet:tekst), original ostaje na webu.
+data/sources/svijet-*/*
+!data/sources/svijet-*/*.txt
+data/sources/svijet-*/*.snapshot-ocr.txt

@@ -1,0 +1,301 @@
+{
+ "zemlja": "IT",
+ "fakulteti": [
+  {
+   "id": "it-pd-dfa",
+   "naziv": "Dipartimento di Fisica e Astronomia \"Galileo Galilei\" - DFA",
+   "sveuciliste": "Università degli Studi di Padova",
+   "web": "https://www.unipd.it/dfa",
+   "ishod": "nedostupno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Imenik je dostupan, ali robots.txt odjela i škole prirodnih znanosti vraća HTTP 503. Sveučilišni FAQ upućuje na tajništvo studija.",
+   "upute": [],
+   "pregledano": [
+    "https://www.unipd.it/dfa",
+    "https://www.dfa.unipd.it/",
+    "https://www.scienze.unipd.it/",
+    "https://wwwassets.unipd.it/sites/default/files/2026-05/FAQ_conseguimento_titolo_ITA.pdf"
+   ]
+  },
+  {
+   "id": "it-pd-dsea",
+   "naziv": "Dipartimento di Scienze economiche e aziendali \"Marco Fanno\" - DSEA",
+   "sveuciliste": "Università degli Studi di Padova",
+   "web": "https://www.unipd.it/dsea",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "TrEC traži Times New Roman 12, gornju i donju marginu 2 cm, bočne 3 cm i naslovnicu A.",
+   "upute": [
+    {
+     "url": "https://www.economia.unipd.it/Per-laurearsi-trec/Home-Per-laurearsi-TrEC/Prova-finale-trec",
+     "sha": "f2ccd15376b916e49a1e5a5d",
+     "vrsta": "zavrsni",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.economia.unipd.it/node/9172/"
+    }
+   ]
+  },
+  {
+   "id": "it-pd-bca",
+   "naziv": "Dipartimento di Biomedicina comparata e Alimentazione - BCA",
+   "sveuciliste": "Università degli Studi di Padova",
+   "web": "https://www.unipd.it/bca",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Za studije u sklopu Scuola di Agraria e Medicina Veterinaria. Zajedničke upute i vodič (§ 3.9) određuju A4 i obostrani ispis. Opće upute propisuju i prored 1,5.",
+   "upute": [
+    {
+     "url": "https://www.agrariamedicinaveterinaria.unipd.it/sites/agrariamedicinaveterinaria.unipd.it/files/elementi%20generali_TESI_0.pdf",
+     "sha": "0885345e72b7b9e7fa86cc4c",
+     "vrsta": "vise",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.agrariamedicinaveterinaria.unipd.it/come-redigere-lelaborato-finale"
+    },
+    {
+     "url": "https://www.agrariamedicinaveterinaria.unipd.it/sites/agrariamedicinaveterinaria.unipd.it/files/Guida_alla_compilazione_della_tesi.pdf",
+     "sha": "0766239251a4ff43898e9492",
+     "vrsta": "vise",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.agrariamedicinaveterinaria.unipd.it/come-redigere-lelaborato-finale"
+    }
+   ]
+  },
+  {
+   "id": "it-rm-medodo",
+   "naziv": "Medicina e odontoiatria",
+   "sveuciliste": "Sapienza Università di Roma",
+   "web": "https://medodo.web.uniroma1.it",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Zajedničke upute Sapienze za radove tesi di laurea. Format A4 ili A5, propisani elementi naslovnice i položaj logotipa ako se koristi.",
+   "upute": [
+    {
+     "url": "https://www.uniroma1.it/it/pagina/impaginazione-della-tesi-e-logo",
+     "sha": "afa6088bf9a15e105a531dba",
+     "vrsta": "vise",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.uniroma1.it/it/pagina/laurearsi"
+    }
+   ]
+  },
+  {
+   "id": "it-ba-demdi",
+   "naziv": "Economia, Management e Diritto dell'Impresa",
+   "sveuciliste": "Università degli Studi di Bari Aldo Moro",
+   "web": "https://www.uniba.it/it/ricerca/dipartimenti/demdi",
+   "ishod": "nema",
+   "provjereno": "2026-12-27",
+   "biljeska": "Nađeni su obrasci za prijavu. Poveznica na obavijest o završnom ispitu vraća 404. Upute za pisanje nisu potvrđene.",
+   "upute": [],
+   "pregledano": [
+    "https://www.uniba.it/it/ricerca/dipartimenti/demdi",
+    "https://www.uniba.it/it/ricerca/dipartimenti/demdi/didattica/studente/modulistica-studenti",
+    "https://www.uniba.it/it/ricerca/dipartimenti/demdi/didattica/esame-di-laurea",
+    "https://www.uniba.it/it/ricerca/dipartimenti/demdi/bacheca/prova-finale-lauree-triennali-e-magistrali-modalita-e-punteggi"
+   ]
+  },
+  {
+   "id": "it-rm-architettura",
+   "naziv": "Architettura",
+   "sveuciliste": "Sapienza Università di Roma",
+   "web": "https://www.architettura.uniroma1.it/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Zajedničke upute Sapienze za radove tesi di laurea. Format A4 ili A5, propisani elementi naslovnice i položaj logotipa ako se koristi.",
+   "upute": [
+    {
+     "url": "https://www.uniroma1.it/it/pagina/impaginazione-della-tesi-e-logo",
+     "sha": "afa6088bf9a15e105a531dba",
+     "vrsta": "vise",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.uniroma1.it/it/pagina/laurearsi"
+    }
+   ]
+  },
+  {
+   "id": "it-ba-disspa",
+   "naziv": "Scienze del Suolo, della Pianta e degli Alimenti (Di.S.S.P.A.)",
+   "sveuciliste": "Università degli Studi di Bari Aldo Moro",
+   "web": "https://www.uniba.it/it/ricerca/dipartimenti/disspa",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Predložak završnog rada određuje 40 do 60 stranica, margine 3 cm i obostrano poravnanje teksta. Pravilnik BQSA uređuje predaju diplomskog rada.",
+   "upute": [
+    {
+     "url": "https://www.uniba.it/it/ricerca/dipartimenti/disspa/attivita-didattica/tirocinio-tesi/tirocinio-e-tesi/regolamenti/Format%20Tesi%20di%20Laurea.docx",
+     "sha": "3b25f1d7b4e2062b87e9b2f4",
+     "vrsta": "zavrsni",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.uniba.it/it/ricerca/dipartimenti/disspa/attivita-didattica/tirocinio-tesi/tirocinio-e-tesi"
+    },
+    {
+     "url": "https://www.uniba.it/it/ricerca/dipartimenti/disspa/attivita-didattica/tirocinio-tesi/tirocinio-e-tesi/regolamenti/regolamento-assegnazione-tesi-magistrale-e-svolgimento-esame-finale-per-clm-bqsa-ordinam-2023.pdf",
+     "sha": "285d29349891e4c65d194122",
+     "vrsta": "diplomski",
+     "oblikovanje": false,
+     "nacin": "web",
+     "nadjenoNa": "https://www.uniba.it/it/ricerca/dipartimenti/disspa/attivita-didattica/tirocinio-tesi/tirocinio-e-tesi"
+    }
+   ]
+  },
+  {
+   "id": "it-pd-maps",
+   "naziv": "Dipartimento di Medicina Animale, Produzioni e Salute - MAPS",
+   "sveuciliste": "Università degli Studi di Padova",
+   "web": "https://www.unipd.it/maps",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Za studije u sklopu Scuola di Agraria e Medicina Veterinaria. Zajedničke upute i vodič (§ 3.9) određuju A4 i obostrani ispis. Opće upute propisuju i prored 1,5.",
+   "upute": [
+    {
+     "url": "https://www.agrariamedicinaveterinaria.unipd.it/sites/agrariamedicinaveterinaria.unipd.it/files/elementi%20generali_TESI_0.pdf",
+     "sha": "0885345e72b7b9e7fa86cc4c",
+     "vrsta": "vise",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.agrariamedicinaveterinaria.unipd.it/come-redigere-lelaborato-finale"
+    },
+    {
+     "url": "https://www.agrariamedicinaveterinaria.unipd.it/sites/agrariamedicinaveterinaria.unipd.it/files/Guida_alla_compilazione_della_tesi.pdf",
+     "sha": "0766239251a4ff43898e9492",
+     "vrsta": "vise",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.agrariamedicinaveterinaria.unipd.it/come-redigere-lelaborato-finale"
+    }
+   ]
+  },
+  {
+   "id": "it-ba-dse",
+   "naziv": "Economia e Finanza",
+   "sveuciliste": "Università degli Studi di Bari Aldo Moro",
+   "web": "https://www.uniba.it/it/ricerca/dipartimenti/dse",
+   "ishod": "nema",
+   "provjereno": "2026-12-27",
+   "biljeska": "Nađeni su obrasci za dodjelu teme i rad, bez potvrđenih uputa za pisanje.",
+   "upute": [],
+   "pregledano": [
+    "https://www.uniba.it/it/ricerca/dipartimenti/dse",
+    "https://www.uniba.it/it/ricerca/dipartimenti/dse/didattica",
+    "https://www.uniba.it/it/ricerca/dipartimenti/dse/didattica/modulistica-studenti-1/modulistica-studenti"
+   ]
+  },
+  {
+   "id": "it-pd-dmm",
+   "naziv": "Dipartimento di Medicina Molecolare - DMM",
+   "sveuciliste": "Università degli Studi di Padova",
+   "web": "https://www.unipd.it/dmm",
+   "ishod": "nema",
+   "provjereno": "2026-12-27",
+   "biljeska": "Raspored obrana sadrži termine. Upute za pisanje nisu nađene.",
+   "upute": [],
+   "pregledano": [
+    "https://www.unipd.it/dmm",
+    "https://www.medicinamolecolare.unipd.it/",
+    "https://www.medicinamolecolare.unipd.it/calendario-e-lezioni/calendario-sessioni-della-prova-finale-1"
+   ]
+  },
+  {
+   "id": "it-ba-chimica",
+   "naziv": "Chimica",
+   "sveuciliste": "Università degli Studi di Bari Aldo Moro",
+   "web": "https://www.uniba.it/it/ricerca/dipartimenti/chimica",
+   "ishod": "nema",
+   "provjereno": "2026-12-27",
+   "biljeska": "U nastavnom i studentskom odjeljku nisu nađene upute za pisanje.",
+   "upute": [],
+   "pregledano": [
+    "https://www.uniba.it/it/ricerca/dipartimenti/chimica",
+    "https://www.uniba.it/it/ricerca/dipartimenti/chimica/didattica",
+    "https://www.uniba.it/it/ricerca/dipartimenti/chimica/didattica/area-studenti"
+   ]
+  },
+  {
+   "id": "it-pd-tesaf",
+   "naziv": "Dipartimento di Territorio e Sistemi agro-forestali - TESAF",
+   "sveuciliste": "Università degli Studi di Padova",
+   "web": "https://www.unipd.it/tesaf",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Za studije u sklopu Scuola di Agraria e Medicina Veterinaria. Zajedničke upute i vodič (§ 3.9) određuju A4 i obostrani ispis. Opće upute propisuju i prored 1,5.",
+   "upute": [
+    {
+     "url": "https://www.agrariamedicinaveterinaria.unipd.it/sites/agrariamedicinaveterinaria.unipd.it/files/elementi%20generali_TESI_0.pdf",
+     "sha": "0885345e72b7b9e7fa86cc4c",
+     "vrsta": "vise",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.agrariamedicinaveterinaria.unipd.it/come-redigere-lelaborato-finale"
+    },
+    {
+     "url": "https://www.agrariamedicinaveterinaria.unipd.it/sites/agrariamedicinaveterinaria.unipd.it/files/Guida_alla_compilazione_della_tesi.pdf",
+     "sha": "0766239251a4ff43898e9492",
+     "vrsta": "vise",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.agrariamedicinaveterinaria.unipd.it/come-redigere-lelaborato-finale"
+    }
+   ]
+  },
+  {
+   "id": "it-rm-ing",
+   "naziv": "Ingegneria civile e industriale",
+   "sveuciliste": "Sapienza Università di Roma",
+   "web": "https://www.ing.uniroma1.it/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Zajedničke upute Sapienze za radove tesi di laurea. Format A4 ili A5, propisani elementi naslovnice i položaj logotipa ako se koristi.",
+   "upute": [
+    {
+     "url": "https://www.uniroma1.it/it/pagina/impaginazione-della-tesi-e-logo",
+     "sha": "afa6088bf9a15e105a531dba",
+     "vrsta": "vise",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.uniroma1.it/it/pagina/laurearsi"
+    }
+   ]
+  },
+  {
+   "id": "it-rm-sia",
+   "naziv": "Scuola di Ingegneria aerospaziale",
+   "sveuciliste": "Sapienza Università di Roma",
+   "web": "https://sia.web.uniroma1.it/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Zajedničke upute Sapienze za radove tesi di laurea. Format A4 ili A5, propisani elementi naslovnice i položaj logotipa ako se koristi.",
+   "upute": [
+    {
+     "url": "https://www.uniroma1.it/it/pagina/impaginazione-della-tesi-e-logo",
+     "sha": "afa6088bf9a15e105a531dba",
+     "vrsta": "vise",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.uniroma1.it/it/pagina/laurearsi"
+    }
+   ]
+  },
+  {
+   "id": "it-pd-dpg",
+   "naziv": "Dipartimento di Psicologia generale - DPG",
+   "sveuciliste": "Università degli Studi di Padova",
+   "web": "https://www.unipd.it/dpg",
+   "ishod": "nema",
+   "provjereno": "2026-12-27",
+   "biljeska": "Na pregledanim stranicama odjela i škole psihologije nisu nađene upute za pisanje. Sveučilišni FAQ upućuje na tajništvo studija.",
+   "upute": [],
+   "pregledano": [
+    "https://www.unipd.it/dpg",
+    "https://www.dpg.unipd.it/",
+    "https://www.psicologia.unipd.it/",
+    "https://wwwassets.unipd.it/sites/default/files/2026-05/FAQ_conseguimento_titolo_ITA.pdf"
+   ]
+  }
+ ]
+}

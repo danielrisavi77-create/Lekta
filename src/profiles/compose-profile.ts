@@ -126,6 +126,7 @@ export function composeAnalysisProfile(input: ComposeProfileInput): Record<strin
 
   const protectedIds = demotionProtectedBy(overlay);
   if (override) {
+    base.explicitLayout = true;
     base.font = [override.font.trim() || 'Times New Roman'];
     base.size = [Number(override.sizePt) || 12];
     base.spacing = Number(override.spacing) || 1.5;
@@ -161,5 +162,9 @@ export function composeAnalysisProfile(input: ComposeProfileInput): Record<strin
   // Analiza trci u workeru bez repair unosa, pa joj samo ovo kaze nudi li se umetanje dijelova i gdje ide.
   if (definition) Object.assign(base, sectionInsertRules(definition.id));
 
+  if (unitId === 'bak' && workType === 'seminar' && !definition && !department && !override) {
+    Object.assign(base, { bakSeminarGuide: true, checkFont: false, checkSize: false,
+      checkSpacing: false, checkMargins: false, checkJustify: false });
+  }
   return base;
 }

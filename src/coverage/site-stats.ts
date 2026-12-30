@@ -174,8 +174,18 @@ function unitIndex(): Record<string, SiteStatsUnit> {
   return out;
 }
 
+/**
+ * Javne brojke govore o hrvatskim ucilistima ("43 ustanove"); profili drugih zemalja se u njih ne
+ * zbrajaju dok vlasnik ne odluci drukcije.
+ */
+function homeProfiles(): typeof VERIFIED_PROFILE_REGISTRY {
+  const home = new Set(allUnits().map((u) => u.id));
+  return VERIFIED_PROFILE_REGISTRY.filter((p) => home.has(p.unitId));
+}
+
 export function computeSiteStats(): SiteStats {
-  const profiles = VERIFIED_PROFILE_REGISTRY;
+  const profiles = homeProfiles();
+  const homeIds = new Set(profiles.map((p) => p.id));
   const units = new Set(profiles.map((p) => (p as { unitId?: string }).unitId));
   const institutions = (ZAGREB_CATALOG as Array<{ units?: Array<{ id: string }> }>)
     .filter((group) => (group.units || []).some((u) => units.has(u.id))).length;
@@ -186,7 +196,7 @@ export function computeSiteStats(): SiteStats {
     units: unitIndex(),
     workTypes: { ...RAZINA_KRATICA } as Record<string, string>,
     rulesVersion: rulesVersionFromDisk(),
-    sourcesCheckedAt: latestSourceCheck((SCORED_COVERAGE as { cells: Array<{ lastVerified?: string | null }> }).cells),
+    sourcesCheckedAt: latestSourceCheck((SCORED_COVERAGE as { cells: Array<{ profileId: string; lastVerified?: string | null }> }).cells.filter((c) => homeIds.has(c.profileId))),
   };
 }
 
@@ -211,7 +221,7 @@ export interface PlateIndex {
  * gen-site-stats` pece OBA artefakta iz JEDNOG izracuna i ne mogu se raziciti.
  */
 export function computePlateIndex(): PlateIndex {
-  const profiles = VERIFIED_PROFILE_REGISTRY;
+  const profiles = homeProfiles();
   const units: PlateUnitIndex = {};
   for (const [id, unit] of Object.entries(unitIndex())) units[id] = unit.kratica;
   return {

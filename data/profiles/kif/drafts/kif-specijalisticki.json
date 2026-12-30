@@ -22,10 +22,10 @@
       "autoFixable": true,
       "fixerId": "font-fixer",
       "verifiedHash": "aa87190f7f1f28ff1aabcff1e92858edbe044e9bc2298f5cf7c90bf2c0383982",
-      "lastVerified": "2026-08-01",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
-      "confirmedVia": "owner-bulk-approval"
+      "confirmedVia": "agent-owner-order"
     },
     {
       "ruleId": "kif-specijalisticki--font-size",
@@ -46,10 +46,10 @@
       "autoFixable": true,
       "fixerId": "font-fixer",
       "verifiedHash": "aa87190f7f1f28ff1aabcff1e92858edbe044e9bc2298f5cf7c90bf2c0383982",
-      "lastVerified": "2026-08-01",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
-      "confirmedVia": "owner-bulk-approval"
+      "confirmedVia": "agent-owner-order"
     },
     {
       "ruleId": "kif-specijalisticki--line-spacing",
@@ -70,10 +70,10 @@
       "autoFixable": true,
       "fixerId": "line-spacing-fixer",
       "verifiedHash": "aa87190f7f1f28ff1aabcff1e92858edbe044e9bc2298f5cf7c90bf2c0383982",
-      "lastVerified": "2026-08-01",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
-      "confirmedVia": "owner-bulk-approval"
+      "confirmedVia": "agent-owner-order"
     },
     {
       "ruleId": "kif-specijalisticki--margins",
@@ -99,10 +99,10 @@
       "autoFixable": true,
       "fixerId": "margins-fixer",
       "verifiedHash": "aa87190f7f1f28ff1aabcff1e92858edbe044e9bc2298f5cf7c90bf2c0383982",
-      "lastVerified": "2026-08-01",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
-      "confirmedVia": "owner-bulk-approval"
+      "confirmedVia": "agent-owner-order"
     },
     {
       "ruleId": "kif-specijalisticki--justify",
@@ -123,10 +123,10 @@
       "autoFixable": true,
       "fixerId": "alignment-fixer",
       "verifiedHash": "aa87190f7f1f28ff1aabcff1e92858edbe044e9bc2298f5cf7c90bf2c0383982",
-      "lastVerified": "2026-08-01",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
-      "confirmedVia": "owner-bulk-approval"
+      "confirmedVia": "agent-owner-order"
     },
     {
       "ruleId": "kif-specijalisticki--page-numbers",
@@ -145,10 +145,10 @@
       "status": "verified",
       "scored": true,
       "verifiedHash": "aa87190f7f1f28ff1aabcff1e92858edbe044e9bc2298f5cf7c90bf2c0383982",
-      "lastVerified": "2026-08-01",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
-      "confirmedVia": "owner-bulk-approval"
+      "confirmedVia": "agent-owner-order"
     },
     {
       "ruleId": "kif-specijalisticki--citation-style",
@@ -167,10 +167,10 @@
       "status": "verified",
       "scored": true,
       "verifiedHash": "aa87190f7f1f28ff1aabcff1e92858edbe044e9bc2298f5cf7c90bf2c0383982",
-      "lastVerified": "2026-08-01",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
-      "confirmedVia": "owner-bulk-approval"
+      "confirmedVia": "agent-owner-order"
     },
     {
       "ruleId": "kif-specijalisticki--word-count",
@@ -191,10 +191,10 @@
       "status": "verified",
       "scored": true,
       "verifiedHash": "aa87190f7f1f28ff1aabcff1e92858edbe044e9bc2298f5cf7c90bf2c0383982",
-      "lastVerified": "2026-08-01",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
-      "confirmedVia": "owner-bulk-approval"
+      "confirmedVia": "agent-owner-order"
     },
     {
       "ruleId": "kif-specijalisticki--reference-count",
@@ -213,10 +213,10 @@
       "status": "verified",
       "scored": true,
       "verifiedHash": "aa87190f7f1f28ff1aabcff1e92858edbe044e9bc2298f5cf7c90bf2c0383982",
-      "lastVerified": "2026-08-01",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
-      "confirmedVia": "owner-bulk-approval"
+      "confirmedVia": "agent-owner-order"
     },
     {
       "ruleId": "kif-specijalisticki--required-sections",

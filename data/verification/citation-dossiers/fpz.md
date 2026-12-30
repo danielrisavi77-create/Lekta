@@ -2,10 +2,10 @@
 
 Stil: **Vancouver, inačica FPZ (službene upute FPZ)** (token `vancouver`)
 Izvor: Upute za izradu završnog i diplomskog rada, Fakultet prometnih znanosti (2018) (`fpz-upute-zavrsni-diplomski-2018`)
-Snapshot: `data/sources/fpz/fpz-upute-zavrsni-diplomski-2018.pdf` (hash `b5040734e60a...`)
+Snapshot: `data/sources/fpz/fpz-upute-zavrsni-diplomski-2018.txt` (hash `25581925f194...`)
 
 ## STYLE-PIN dokaz  [str. 3] (rule-text)
-Otvori PDF: `data/sources/fpz/fpz-upute-zavrsni-diplomski-2018.pdf#page=3`
+Otvori PDF: `data/sources/fpz/fpz-upute-zavrsni-diplomski-2018.txt#page=3`
 ```
 PIN     : izvor propisuje stil "vancouver" -> format ostaje obiteljski motor
 QUOTE   : Prilog 18. a) Primjer popisa upotrijebljene literature, inačica vankuverskog stila; kada se   [grep: OK]

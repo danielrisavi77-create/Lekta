@@ -1,0 +1,289 @@
+Writing your thesis
+
+Go to: ContentSearchMenu
+
+The University
+
+Study
+
+Research
+
+International
+
+Careers and employability
+
+Events
+
+Refine your search
+
+Training and diplomas
+
+Contacts
+
+Staff directory
+
+Researchers
+
+Other
+
+Doctoral School Exact Sciences and their Applications - ED 211
+
+Home
+
+Sous-menu
+
+Cafés Infos PhD students 2026/27Ma Thèse en 180 secondesGraduation ceremony for doctorsCelebrating Our PhD Student
+
+Before the thesis
+
+Sous-menu
+
+Find out more about the doctoratePreparing your applicationFind out about funding possibilitiesApply for a UPPA thesis offerConduct your thesis under joint supervision
+
+During the thesis
+
+Sous-menu
+
+Registering for doctoral studiesTrainingThesis travelEuropean doctorate labelWriting your thesisDefending your thesisServices for doctoral studentsThe networksWhat to do if
+
+After the thesis
+
+Sous-menu
+
+Disseminate your thesisWithdrawing your diplomaView job offersApplying for an academic positionApplying for a postdoc positionHub Apec Doctors
+
+International programs
+
+Sous-menu
+
+Programme doctoral CHORALGraduate School GREENThe EDENE Doctoral Program
+
+Intranet
+
+Sous-menu
+
+Tools for doctoral studentsTools for PhD supervisorsED SEA council
+
+During the thesis
+
+Registering for doctoral studies
+
+Training
+
+Thesis travel
+
+European doctorate label
+
+Writing your thesis
+
+Defending your thesis
+
+Services for doctoral students
+
+The networks
+
+What to do if
+
+Nouvel article
+
+Published on 2/23/24
+
+| Modified on 12/4/24
+
+E-mail : soutenances.ed @ univ-pau.fr
+
+Phone : 05 59 40 76 06
+
+Université de Pau et des Pays de l'Adour
+
+Bâtiment DEG
+
+Avenue du Doyen Poplawski
+
+BP 1633
+
+64016 PAU CEDEX
+
+You are here:
+
+Doctoral School Exact Sciences and their Applications - ED 211
+
+During the thesis
+
+Writing your thesis
+
+Writing your thesis
+
+Published on 1/30/24
+
+| Modified on 12/2/26
+
+Plagiarism Prevention and Artificial Intelligence
+
+Upon each annual registration with UPPA, doctoral students make a sworn commitment by signing the Ethical Commitment Form and must comply with the Charter of Ethics and the Charter of Conduct for the Use of Generative Artificial Intelligence in effect at UPPA.
+
+♦ Ethical Commitment Form:
+
+Affidavit of Non-Plagiarism and the Supervised Use of Generative Artificial Intelligence
+
+Template
+
+♦ Charter on Ethics, Professional Conduct, and Scientific Integrity
+
+Download Ethics Charter
+
+♦ Charter on the Use of Generative Artificial Intelligence (IAg) for Education
+
+Download IAg Usage Charter
+
+♦ Compilatio Anti-Plagiarism Software
+
+As part of its efforts to raise awareness about plagiarism, UPPA has adopted the Compilatio Magister+ anti-plagiarism software, which combines detection of similarities, advanced rephrasing, translated content, AI-generated content, and other features.
+
+To learn more about the definition of plagiarism and disciplinary and/or criminal penalties
+
+RGPD and Image Rights
+
+♦ General Data Protection Regulation (RGPD) and Open Science
+
+Personal data may not be disclosed or reused unless consent has been obtained from the individuals concerned, or unless the data has been anonymized or its reuse authorized by law or regulation.
+
+Download the CNRS RGPD Guide  for research in the humanities and social sciences
+
+The Passport to Open Science is a guide designed to support doctoral students at every stage of their thesis, regardless of their disciplinary field. It offers best practices and tools that can be put to use immediately.
+
+♦ Images Rights
+
+Presses Universitaires de Strasbourg and Maison Interuniversitaire des Sciences Sociales et  Humanités d’Alsace have made a Practical Guide to Image Rights available on HAL: https://hal.science/hal-05560499v1
+
+The educational and research exception to copyright applies to the online distribution of the thesis (see the Memorandum of Understanding on the Use and Reproduction of Books, Published Musical Works, Periodicals, and Visual Artworks for the Purpose of Illustrating Teaching and Research Activities) within the limits set forth below.
+
+In addition to publicly available images, it is thus possible to use up to 20 protected images without the author’s permission under the following conditions:
+
+•    they must be properly cited and cannot be extracted as such from the document
+
+•    their dimensions must be limited to 800 x 800 pixels and the resolution to 72 DPI.
+
+•    the thesis is not subject to a publishing contract.
+
+The author’s permission must be obtained starting with the 21st image used.
+
+Structuring, presenting and writing your thesis
+
+Consult: Guide du doctorant de l'ABES
+
+Mandatory elements
+
+In addition to the main text, your thesis must include at least the following:
+
+♦ a title page
+
+containing:
+
+the administrative name of the institution where the defence will take place (possibly supplemented by the common name) and, where applicable, the name of the international co-supervising institution;
+
+the name of the doctoral school;
+
+the type of degree (doctoral thesis);
+
+the disciplinary field in which the thesis is defended;
+
+the surname(s) [in capital letters] and first name(s) [in lowercase letters] at birth (possibly supplemented by the usual names and first names) of the author of the thesis. Accents and diacritical marks must be included.
+
+the title of the thesis;
+
+the surnames [in capital letters] and first names [in lower case] of the thesis supervisor(s). Accents and diacritical marks must be included.
+
+the date of the defence;
+
+the surnames [in capital letters] and first names [in lower case] of the members of the jury, as well as their roles (chair of the jury, rapporteurs, examiners). Accents and diacritical marks must be included.
+
+the name of the laboratory and/or research unit where the thesis was prepared.
+
+♦ one or more pages placed after the title page, or at the end of the thesis, containing at least:
+
+an abstract in English (maximum 4,000 characters) and an abstract in French (maximum 4,000 characters);
+
+keywords in English and French;
+
+a title in English.
+
+♦ a summary  and a table of contents
+
+The summary (at the beginning of the thesis) and the table of contents (at the end of the thesis) must be generated and updated automatically.
+
+♦ a list of primary sources
+
+that you have studied or to which you refer
+
+♦ a bibliography
+
+listing the secondary sources that you cite, refer to, or have used in your research
+
+♦ and, as applicable:
+
+if the thesis is written in a language other than French, it must include a substantial summary in French (several pages), in addition to the traditional summary (maximum 4,000 characters).
+
+If the thesis includes appendices, these must be listed at the end of the table of contents.
+
+Footnotes must be generated automatically.
+
+Finally, the thesis may include a general index and/or thematic indexes, which must also be generated automatically.
+
+A few presentation tips
+
+To ensure that your thesis is easy to read, we recommend that you:
+
+justify your text;
+
+choose a legible font size 12;
+
+use single line spacing to allow the jury to take notes;
+
+leave a margin of 2.5 cm on the left and right, 1.5 cm at the top and 2 cm at the bottom;
+
+number the pages of your thesis.
+
+Language of writing
+
+The language used in French teaching and research establishments for theses and dissertations is French, as stated in article L 121-3 of the Education Code. However, exceptions may be justified, in particular when the doctoral student or the proposed rapporteurs and/or members of the defence jury are not French-speaking. If you wish to write and/or defend your thesis in a language other than French, you must submit a request to the Director of the Doctoral School.
+
+Download the request form for writing the thesis in a language other than French ("Intranet - Doctoral students' tools").
+
+Collection of articles
+
+Theses can be written in the 'thesis by articles' format, which allows the inclusion of articles published or ready for publication in refereed journals recognised in the subject area of the thesis. However, this format must comply with certain criteria and be structured in a specific way.
+
+Download the document listing the guidelines for writing a thesis on articles ("Intranet - Doctoral student tools").
+
+Université de Pau et des Pays de l'Adour (UPPA)
+
+Avenue de l'Université
+
+BP 576 - 64012 Pau Cedex
+
++33 5 59 40 70 00
+
+Deaf and hard of hearing
+
+Campus Maps
+
+Anglet Campus
+
+Bayonne Campus
+
+Mont-de-Marsan Campus
+
+Pau Campus
+
+Tarbes Campus
+
+Emergency measures
+
+Emergency services
+
+Website terms use
+
+Accessibility : not compliant
+
+Personal data

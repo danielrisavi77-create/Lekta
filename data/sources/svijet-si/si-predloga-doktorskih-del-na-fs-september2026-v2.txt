@@ -1,0 +1,1011 @@
+UNIVERZA V LJUBLJANI
+
+Fakulteta za strojništvo
+
+Naslov dela
+
+Doktorsko delo
+
+Predložil Fakulteti za strojništvo Univerze v Ljubljani za pridobitev znanstvenega naslova doktor znanosti
+
+Ime Priimek avtorja
+
+Ljubljana, mesec leto zagovora
+
+UNIVERZA V LJUBLJANI
+
+Fakulteta za strojništvo
+
+Naslov dela
+
+Doktorsko delo
+
+Predložil Fakulteti za strojništvo Univerze v Ljubljani za pridobitev znanstvenega naslova doktor znanosti
+
+Ime Priimek avtorja
+
+Mentor: akad. naziv Ime Priimek, izobrazba
+
+Somentor: akad. naziv Ime Priimek, izobrazba
+
+Ljubljana, mesec leto zagovora
+
+Prostor za odločbo o potrjeni temi doktorskega dela s strani UL. Najbolj priporočljivo je, da to stran zamenjate s PDF dokumentom podpisane teme, zatem, ko dokument shranite v PDF obliki.
+
+Zahvala
+
+Pisanje zahvale ali posvetila je neobvezno. Pri zahvali napišite zahvalo tistim, ki so pomagali pri nastanku dela in brez katerih delo ne bi nastalo v takšni obliki, kot je. Navadno se je potrebno zahvaliti v prvi vrsti mentorju, somentorju in inštituciji, ki je morda finančno ali kako drugače podprla izvedbo doktorskega dela. Nato sledijo asistenti, ostali sodelavci in vaši kolegi, ki so pomagali pri teoretičnem in eksperimentalnem delu. Na koncu se po navadi zahvalimo še družini.
+
+Izvleček
+
+UDK XXX.XX:XXX.(XXX.X)
+
+Tek. štev.: DR III/XX
+
+Naslov dela
+
+Ime Priimek avtorja
+
+Ključne besede:ključna beseda 1 (vse ključne besede pišemo z malo začetnico)
+
+ključna beseda 2 (zahtevanih je 5–8 ključnih besed)
+
+ključna beseda 3
+
+ključna beseda 4
+
+ključna beseda 5
+
+ključna beseda 6
+
+V začetku izvlečka je jedrnat opis obravnavanega problema. Sledi opis izbrane metodologije in nato opis najpomembnejših rezultatov oz. ugotovitev brez dodatnih pojasnjevanj. Obseg izvlečka je praviloma omejen na 150 do 300 besed oziroma naj ne presega polovice strani. Študent pridobi UDK številko v knjižnici FS, za katero mora zaprositi vsaj 3 delovne dni pred oddajo spiralne vezave. To lahko naredi na podlagi navedenih ključnih besed in povzetka, ki jih mora študent poslati v knjižnico na naslov knjiznica@fs.uni-lj.si. Kandidat mora vnesti tudi tekočo številko doktorskega dela, naslov dela, svoje ime in priimek ter ključne besede. Za pisanje vsebine izvlečka, navedbo UDK številke in tekoče številke doktorskega dela uporabite stil 'Navaden'. Za navedbo naslova dela uporabite stil '_Naslov naloge v izvlečku'. Za navedbo imena in priimka avtorja uporabite stil 'Avtor v izvlečku', za navedbo ključnih besed uporabite stil 'Ključne besede'. Na tej strani so ustrezni stili že izbrani. Med posamezne dele izvlečka ne vrivajte praznih vrstic.
+
+Abstract
+
+UDC XXX.XX:XXX.(XXX.X)
+
+No.: DR III/XX
+
+Thesis title
+
+Name Surname of author
+
+Keywords: keyword 1 (written in lowercase)
+
+keyword 2 (provide 5–8 keywords)
+
+keyword 3
+
+keyword 4
+
+keyword 5
+
+keyword 6
+
+At the beginning of the abstract, a concise description of the addressed problem must be provided. This is followed by a description of the chosen methodology and then by a presentation of the most important results or findings, without additional explanations. The abstract should generally be limited to 150 to 300 words and should not exceed half a page. Obtain the UDC number from the FS library by emailing the keywords and abstract to knjiznica@fs.uni-lj.si at least three working days before submitting the spiral-bound copy. The candidate must also enter the serial number of the thesis, the title of the work, their name and surname, and the keywords. Keywords are generally written in the plural. For writing the content of the abstract, and for entering the UDC number and the thesis serial number, use the style ‘Normal’. For entering the thesis title, use the style '_Naslov naloge v izvlečku'. For entering the author’s name and surname, use the style 'Avtor v izvlečku'. For entering the keywords, use the style 'Ključne besede'. On this page the appropriate styles have already been selected. Do not insert empty lines between the individual parts of the abstract.
+
+Kazalo
+
+Seznam uporabljenih simbolovxiii
+
+Seznam uporabljenih okrajšavxv
+
+1Uvod1
+
+1.1Struktura doktorskega dela1
+
+2Pregled stanja razvoja3
+
+2.1Podpoglavja in slogi3
+
+2.1.1Podpoglavje na 3. ravni3
+
+2.2Odstavki in naštevanje3
+
+2.3Preglednice4
+
+2.4Slike6
+
+2.5Enačbe8
+
+2.5.1Oznake veličin9
+
+2.6Citiranje in navajanje virov9
+
+3Raziskovalne hipoteze / cilji11
+
+3.1Publikacije11
+
+4Metodologija raziskav13
+
+5Rezultati15
+
+6Diskusija17
+
+7Zaključki19
+
+7.1Predlogi za nadaljnje delo19
+
+Literatura21
+
+Načrt ravnanja z raziskovalnimi podatki (NRRP)23
+
+Priloga A – Podrobna navodila za oblikovni izgled doktorskih del na FS25
+
+Življenjepis33
+
+Seznam uporabljenih simbolov
+
+Oznaka
+
+Enota
+
+Pomen
+
+A
+
+m2
+
+površina
+
+C
+
+/
+
+koncentracija
+
+D
+
+m2 s-1
+
+difuzijski koeficient
+
+d
+
+mm
+
+premer
+
+P
+
+Pa, bar
+
+tlak
+
+V
+
+m3
+
+volumen
+
+v
+
+m s-1
+
+hitrost
+
+γ
+
+m2 l-1
+
+stopnja povečevanja mašenja
+
+ε
+
+/
+
+učinkovitost
+
+η
+
+Pa s
+
+dinamična viskoznost
+
+Indeksi
+
+cel
+
+celotni 
+
+f
+
+filtracija
+
+k
+
+koncentrat
+
+p
+
+permeat
+
+z
+
+začetni
+
+Seznam uporabljenih okrajšav
+
+Okrajšava
+
+Pomen
+
+ACH
+
+aluminijev klorhidrat, vrsta koagulanta
+
+CODMn
+
+ekvivalent kisika, potrebnega za oksidacijo organske vsebine vzorca z uporabo trivalentnega mangana (angl. Chemical Oxygen Demand)
+
+GAC
+
+aktivno oglje v granulah (angl. Granular Activated Carbon)
+
+MF
+
+Mikrofiltracija
+
+NF
+
+nanofiltracija
+
+PAC
+
+aktivno oglje v prahu (angl. Powder Activated Carbon)
+
+RO
+
+reverzna osmoza
+
+SCADA
+
+sistem za nadzor in zajemanje podatkov (angl. Supervisory Control And Data Acquisition)
+
+TOC
+
+skupna količina vseh organskih spojin v vzorcu (angl. Total Organic Carbon)
+
+TSS
+
+količina vseh suspendiranih trdnih delcev v vzorcu (angl. Total Suspended Solids)
+
+UF
+
+ultrafiltracija
+
+Uvod
+
+Uvodno poglavje naj vsebuje splošni opis oziroma razlago obravnavane tematike. Predstavite izhodišča doktorskega dela, problematiko in njegov pomen. V uvodu ne predstavljajte rezultatov in sklepov. Doktorsko delo pišemo v prvi osebi množine.
+
+V tej predlogi je v nevsebinskem delu (do strani xvi) potrebno izpolniti vse informacije, da bodo ustrezale podatkom kandidata oz. kandidatke in doktorskega dela. Kazalo vsebine je po zaključku pisanja potrebno le osvežiti. Pri tem upoštevajte navodila glede uporabe ustreznih slogov, ki so navedena v prilogi A.
+
+V tej predlogi so v vsebinskem delu navodila in primeri za oblikovanje doktorskega dela, tehnične podrobnosti pa so dodatno opisane v prilogi A. Celotno besedilo je potrebno nadomestiti z besedilom, ki vsebinsko ustreza doktorskemu delu.
+
+V primeru, da je obravnavana tematika tesno povezana s širšim znanstvenim področjem oz. poznavanjem določenih pojavov, procesov, postopkov, preračunov itn., ki jih doktorsko delo sicer ne obravnava neposredno, so pa pomembni za njegovo razumevanje, se lahko v tem poglavju predstavi omenjeno širšo tematiko.
+
+Struktura doktorskega dela
+
+V tem delu se osredotočite na to, kako je delo strukturirano (po poglavjih), torej npr. kje je predstavljen nek vsebinski sklop in kako so posamezni vsebinski sklopi med seboj povezani.
+
+Pregled stanja razvoja
+
+Ne glede na to, ali je delo teoretično ali eksperimentalno usmerjeno, je potrebno najprej obdelati osnove obravnavane tematike. 
+
+Podpoglavja in slogi
+
+To je primer teksta, ki sledi naslovu podpoglavja na 2. ravni. Posamezne dele vsebine smiselno razdelite v podpoglavja, ki naj bodo ustrezno naslovljena in zaporedno oštevilčena (številčenje poglavij naj bo samodejno.). Slog naslovov podpoglavij naj ustreza prednastavljenim stilom, ki so prikazani v tej predlogi in podrobno opisani v prilogi A. Do slogov dostopate v seznamu Slogi v zavihku Osnovno (angl. Home → Styles).
+
+Podpoglavje na 3. ravni
+
+To je primer teksta, ki sledi naslovu podpoglavja na 3. ravni. Poglavja na 1., 2. in 3. ravni so številčena in se pojavijo tudi v kazalu, kar je v predlogi že nastavljeno. Uporabite lahko največ 4 ravni naslovov, pri čemer četrta raven ni oštevilčena in se ne pojavi v kazalu.
+
+Podpoglavje na 4. ravni
+
+To je primer teksta, ki sledi naslovu podpoglavja na 4. ravni. Podpoglavje na 4. ravni je neoštevilčeno in se ne pojavi v kazalu, kar je v predlogi že nastavljeno. Za vse dodatne razmejitve besedila s posameznimi podnaslovi uporabite stil 'Naslov 4 neoštevilčen'.
+
+Odstavki in naštevanje
+
+Prve vrstice odstavkov naj ne bodo zamaknjene. Med odstavke ne vrivajte dodatnih praznih vrstic. Za stil pisanja vsebine izberite 'Navaden' oz. 'Normal'. Uporaba krepkega tiska v besedilu je smiselna (ni pa nujna):
+
+kadar v besedilu prvič omenimo in opredelimo zelo pomemben pojem za razumevanje dela,
+
+kadar želimo posebej poudariti kakšen del ali misel,
+
+kadar želimo pri naštevanju vidno ločiti posamezne dele besedila.
+
+Kadar v besedilu uporabljamo besede iz tujih jezikov, uporabljamo poševni tisk (angl. italic). Podčrtanega besedila praviloma ne uporabljamo.
+
+Ravni naštevanja
+
+Ne glede na to, koliko hierarhičnih ravni alinej je v besedilu uporabljenih za naštevanje (običajno ne več kot 2), v celotnem besedilu vedno uporabljamo enako kombinacijo ter način označevanja posameznih ravni alinej. S tem dosežemo poenoten videz besedila. Slog za posamezen nivo alinej je že nastavljen. Do slogov dostopate v seznamu Slogi v zavihku Osnovno (angl. Home → Styles).
+
+Podrobnosti sloga za 1. in 2. raven naštevanja so opisane v prilogi A.
+
+primer 1. ravni naštevanja:
+
+primer 2. ravni naštevanja,
+
+primer 2. ravni naštevanja,
+
+Med alineje in pred novim odstavkom besedila za zadnjo alinejo ne vstavljajte praznih vrstic.
+
+Preglednice
+
+Preglednice naj imajo vstavljene napise z izbranim ustreznim stilom, naj bodo zaporedno oštevilčene in oblikovane, kot to opredeljujejo navodila v prilogi A. Preglednice in njihovi napisi naj bodo levo poravnani. Med besedilom pred preglednico, napisom preglednice in preglednico ne vstavljajte dodatnih praznih vrstic.
+
+Napis preglednice naj se začne z veliko začetnico in konča s končnim ločilom, kot je to prikazano na primeru preglednice 2.1. Napis naj bo dovolj poveden, da je vsebino preglednice možno razumeti kot samostojen element.
+
+Preglednica naj bo smiselno umeščena v besedilo. Običajno preglednico umestimo pod odstavek, v katerem preglednico prvič omenimo. Če preglednico zaradi bolj tekočega oblikovanja besedila umestimo drugače, naj bo umeščena v bližini prve omembe v besedilu, vendar za prvo omembo. Pri sklicevanju na preglednice in druge dele besedila sledite navodilom, ki so opisana v prilogi A.
+
+Preglednica 2.1: Učinkovitost procesov odstranjevanja različnih onesnaževalcev vode.
+
+Proces
+
+Odstranitev mikroorganizmov
+
+Odstranitev suspendiranih snovi
+
+Odstranitev raztopljenih anorganskih snovi
+
+Odstranitev raztopljenih organskih snovi
+
+Biološki
+
+  Aktivno blato
+
++
+
++
+
+-
+
++
+
+  Anaerobna obdelava
+
+-
+
++
+
+-
+
++
+
+  Biofiltri
+
+-
+
+-
+
+-
+
++
+
+Fizikalni
+
+  Adsorpcija na aktiv. oglju: 
+
+v granulah
+
+-
+
++
+
+-
+
++
+
+v prahu
+
++
+
++
+
+-
+
++
+
+  Konvencionalna filtracija
+
+-
+
++
+
+-
+
+-
+
+  Flokulacija + sediment.
+
++
+
++
+
+-
+
+-
+
+  Membranski procesi
+
+MF
+
++
+
++
+
+-
+
+-
+
+Legenda: + odstranjevanje poteka učinkovito, ο odstranjevanje delno poteka, - odstranjevanje ne poteka
+
+Če je preglednica ali del preglednice povzet iz drugega vira, ga je potrebno citirati, kot je to prikazano na primeru preglednice 2.2. Če je povzeta celotna preglednica, se številko reference napiše k napisu preglednice. Če so povzete le določene vrednosti ali besedilo znotraj celic, se to lahko citira v posameznih celicah ali na koncu posamezne vrstice.
+
+Preglednica 2.2: Kumulativne vrednosti porabe vode na vseh filtracijskih enotah za leto 2012 [1].
+
+Mesec
+
+Vf
+
+[m3]
+
+Vsp + Vkč,sp
+
+[m3]
+
+Vv
+
+[m3]
+
+Vp,cel
+
+[m3]
+
+Vpov + Vkč,pov
+
+[m3]
+
+Vp
+
+[m3]
+
+εUF
+
+[%]
+
+Januar
+
+34785
+
+2315
+
+37100
+
+34785
+
+9192
+
+25593
+
+69,0
+
+Februar
+
+28575
+
+1574
+
+30149
+
+28575
+
+8743
+
+19832
+
+65,8
+
+Marec
+
+34002
+
+1517
+
+35519
+
+34002
+
+8963
+
+25039
+
+70,5
+
+April
+
+32118
+
+882
+
+33081
+
+32118
+
+7516
+
+24602
+
+74,4
+
+Maj
+
+33949
+
+548
+
+34497
+
+33949
+
+7457
+
+26492
+
+76,8
+
+Junij
+
+37004
+
+137
+
+37141
+
+37004
+
+7175
+
+29966
+
+80,7
+
+Julij
+
+34276
+
+455
+
+34731
+
+34276
+
+7145
+
+27131
+
+78,1
+
+Avgust
+
+15621
+
+834
+
+16455
+
+15621
+
+3200
+
+12421
+
+75,5
+
+September
+
+29969
+
+595
+
+30564
+
+29969
+
+7937
+
+22032
+
+72,1
+
+Oktober
+
+31468
+
+764
+
+32232
+
+31468
+
+8242
+
+23226
+
+72,1
+
+November
+
+29033
+
+1143
+
+30176
+
+29033
+
+8065
+
+20968
+
+69,5
+
+December
+
+31874
+
+1260
+
+33134
+
+31874
+
+7463
+
+24411
+
+73,7
+
+Slike
+
+Slike morajo imeti vstavljene napise pod sliko z izbranim ustreznim stilom 'Napis'. Slike morajo biti zaporedno oštevilčene in oblikovane, kot to opredeljujejo navodila v prilogi A. Slike in njihovi napisi naj bodo sredinsko poravnani, kot to prikazuje primer slike 2.1. Praznih vrstic med odstavkom pred sliko, napisom slike in odstavkom za sliko ne vstavljajte.
+
+Napis slike naj se začne z veliko začetnico in konča s končnim ločilom. Napis naj bo dovolj poveden, da je vsebino slike možno razumeti kot samostojen element. Slike morajo biti dobre kakovosti in v slovenskem jeziku.
+
+Slika 2.1: Lasersko teksturiran in kemično jedkan aluminijev vzorec, posnet z vrstičnim elektronskim mikroskopom [1].
+
+Vsaka slika (npr. slika 2.2 in slika 2.3) naj bo pred pojavitvijo omenjena v besedilu in tudi širše pojasnjena. Običajno sliko umestimo pod odstavek, v katerem jo prvič omenimo. Če sliko zaradi bolj tekočega oblikovanja besedila umestimo drugače, naj bo umeščena v bližini prve omembe v besedilu, vendar za prvo omembo. Pri sklicevanju na slike in druge dele besedila sledite navodilom, ki so opisana v prilogi A.
+
+Slika 2.2: Shematski prikaz postopka polimerizacije s primerom prevoda tujih izrazov na izvirni sliki v slovenščino [2, 3].
+
+Če je slika ali del slike povzet iz drugega vira, ga je potrebno citirati, kot je to prikazano na primeru slik 2.1 in 2.2. Če je na sliki diagram, morajo biti veličine in enote vseh osi jasno in dosledno označene. Pri razmejevanju naslova osi in enot uporabite enoten stil v celotnem delu (tako na slikah, v enačbah in v besedilu dela). Imenu osi na diagramih naj sledi oznaka veličine in enote, ki jih zapišite v oglatem ali okroglem oklepaju (vseskozi uporabljajte zgolj en način). Primer prikazuje slika 2.3.
+
+Slika 2.3: (a) Odvisnost deleža zgrešenih strelov na tekmovanju v odvisnosti od časa treninga pred njim. (b) Deformacija v odvisnosti od časa obremenjevanja za dva različna vzorca.
+
+Na mikroskopskih posnetkih mora biti ustrezno označena dolžinska skala, kot to prikazuje slika 2.1. Pri zaporedju časovno razmejenih slik naj bodo označeni relativni časi, kot to prikazuje slika 2.4.
+
+Slika 2.4: Časovno sosledje padca projektila v vodo z višine (a) 2,1 m; in (b) 4,1 m [4].
+
+Kot je prikazano na slikah 2.3 in 2.4, lahko več povezanih delov slike združite v eno sliko, pri čemer jih jasno ločite na podsklope, tj. (a), (b),… Pri tem pazite na preglednost. Posamezni podsklopi morajo biti obrazloženi v napisu slike. Pri sklicevanju na posamezen podsklop slike v besedilu dela to storite z navedbo črke v oklepaju takoj za številko slike, npr. slika 2.4(b).
+
+Enačbe
+
+Za vnos enačbe se postavite v novo vrstico in izberite Vstavljanje (angl. Insert) → Enačba (angl. Equation) → Oštevilčena enačba. To bo samodejno vstavilo novo 2-stolpčno preglednico s samodejnim oštevilčenjem enačbe v okroglem oklepaju.
+
+Enačbo nato prilagodite in po potrebi posodobite zaporedno številko enačbe v poglavju. Podrobna navodila glede vstavljanja in oblikovnega izgleda enačb so navedena v prilogi A.
+
+V nadaljevanju so prikazani primeri enačb. Številčenje se začne s številko prve ravni poglavja, v katerem se enačba nahaja, sledi zaporedna številka enačbe v tem poglavju. Pojasnilo enačbe in veličin, ki se v enačbi pojavijo prvič, mora biti v besedilu. 
+
+To je primer matematičnega zapisa drugega Newtonovega zakona
+
+(2.1)
+
+kjer so F sila, m masa telesa in a pospešek telesa. Enačba, ki je vstavljena v poved, se konča z ločilom, če je to potrebno. Enačba, ki stoji samostojno, ločila ne potrebuje. Dve zanimivi enačbi sta:
+
+(2.2)
+
+in
+
+(2.3)
+
+Pri tem je e energija delca, c je svetlobna hitrost in ecel je energija celotnega sistema.
+
+V besedilu, če je to potrebno, se sklicuje na ustrezno številko enačbe s celo besedo, npr. na enačbo (2.1). Navodila za dodajanje sklicev na določena dela besedil ali elementov so opisana v prilogi A.
+
+Oznake veličin
+
+Za oznake veličin in druge simbole običajno uporabljamo črke latinske in grške abecede, včasih z dodatki indeksov in drugih znakov. Kot je prikazano v enačbah (2.1)–(2.3), morajo biti simboli, torej oznake skalarnih veličin, npr. e ali m, pisane v poševnem tisku, vektorske in tenzorske (matrične) veličine, npr. sila , pa morajo biti pisane v poševnem in krepkem tisku. Pri tem oblikovanju sledite pravilom standarda ISO 80000. 
+
+Indekse običajno uporabimo, kadar imata dve veličini enak simbol, ali pa če želimo veličino dodatno opredeliti (npr. dop kot dopustni, cel kot celoten, z kot začetni itn.). Če so ti indeksi opisni, se pišejo pokonci.
+
+Indekse, ki označujejo fizikalne veličine, pišemo v poševnem tisku, npr. cp, ki predstavlja specifično toploto pri konstantnem tlaku.
+
+Indeksi, ki opisujejo mesta v zaporedju, v matriki itn., se pišejo poševno. Tak primer je Fi, kjer to pomeni i-to silo ali Aij, kjer to pomeni element i-te vrstice in j-tega stolpca v matriki A.
+
+Citiranje in navajanje virov
+
+Pri citiranju upoštevajte pravila citiranja, ki ne veljajo le za zaključna dela, temveč tudi v splošnem za vsako predstavitev, v kateri sta uporabljeni intelektualna ali materialna lastnina drugih avtorjev. Kot vire v čim večji meri uporabljajte novejšo relevantno mednarodno strokovno literaturo. Spletni viri lahko predstavljajo največ 25 % vseh virov, uporabljenih v doktorskem delu.
+
+Vso uporabljeno literaturo v besedilu morate navajati sproti po zaporednih številkah v oglatem oklepaju, zato naj bo tudi popis bibliografije oštevilčen v skladu z zaporedjem pojavljanja citatov v dokumentu. Različni primeri ustreznega navajanja literature so prikazani v naslednjem odstavku.
+
+V delu Zhang et al. [5] je podan pregled vplivov površinske obdelave na delovanje zobniške dvojice. V prispevku [5] je podan pregled vplivov površinske obdelave na delovanje zobniške dvojice.
+
+V kolikor se trditev ali informacija, ki jo navajate, nanaša na več virov, je potrebno te navesti znotraj enega oglatega oklepaja. Na primer [1,2], [1-4] ali [1,3, 5–14].
+
+Zaporedna številka vira, na katerega se sklicujemo v oglatem oklepaju, se ponovi v popisu literature. Vzorci popisa literature so navedeni v prilogi A. Pri kasnejšem ponovnem sklicevanju na isto referenco uporabimo enako številko kot pri prvem sklicu.
+
+Raziskovalne hipoteze / cilji
+
+Na tem mestu na podlagi predstavljenega Pregleda stanja razvoja povzemite dosedanje ključne izsledke in ugotovitve. Na podlagi tega navedite odprta vprašanja in problematiko, ki do tega trenutka še niso bili razrešeni.
+
+V tem poglavju definirajte raziskovalne hipoteze, ki ste jih postavili ob Pregledu stanja razvoja in so vam služile kot izhodišče za zasnovo doktorskega dela. 
+
+Namesto raziskovalnih hipotez lahko opredelite raziskovalne cilje. Skladno s tem ustrezno izberite naslov tega poglavja.
+
+Publikacije
+
+V primeru, da so bili rezultati doktorskega dela objavljeni ali pripravljeni kot celovite znanstvene publikacije, lahko v tem podpoglavju navedete seznam objavljenih publikacij. Predstavitev publikacij (seznam) je prostovoljna rubrika.
+
+Metodologija raziskav
+
+V tem poglavju glede na tip doktorskega dela (npr. teoretični ali eksperimentalni) sistematično predstavite, razložite in utemeljite uporabljene metode oz. postopke (npr. meritev, izračunov, modelirnih postopkov, predpostavk itn.). Metodologija mora biti opisana dovolj natančno, da je delo ponovljivo.
+
+Rezultati
+
+V tem poglavju študent predstavi rezultate meritev, analiz, preračunov in drugih obdelav podatkov, pridobljenih v okviru raziskave. Rezultati naj bodo predstavljeni objektivno. 
+
+Običajno je delo obsežnejše in sestavljeno iz več ločenih sklopov, zato najpogosteje rezultate iz posameznega sklopa predstavljate v ločenih (pod)poglavjih. Končna oblika mora biti takšna, da je karseda pregledna, jasna in razumljiva.
+
+Poglavji 5 in 6 lahko združite v enotno poglavje 5 Rezultati in diskusija, v kolikor je za izboljšanje jasnosti in utemeljevanja raziskovalnih hipotez/ciljev to bolj primerno.
+
+Diskusija
+
+V tem delu predstavite vaše razumevanje rezultatov, njihovo interpretacijo in morebitne komentarje. Diskusija naj se vseskozi karseda neposredno navezuje na poglavja, ki predstavljajo odprta vprašanja in obravnavano problematiko identificirana v poglavju 2 in predstavljene hipoteze/cilje v poglavju 3.
+
+Poglavji 5 in 6 lahko združite v enotno poglavje 5 Rezultati in diskusija, v kolikor je za izboljšanje jasnosti in utemeljevanja raziskovalnih hipotez/ciljev to bolj primerno.
+
+Zaključki
+
+V tem poglavju najprej koncizno opišite vsebino narejenega dela v okviru raziskav. Zatem po odstavkih ali alinejah napišite bistvene doprinose k znanosti in se jasno opredelite glede dokaza hipotez oz. izpolnitve zastavljenih ciljev.
+
+Predlogi za nadaljnje delo
+
+V posebnem podpoglavju napišite svoje predloge za nadaljnje delo in ostala odprta vprašanja na obravnavanem področju ali morebitnem novo odkritem področju.
+
+Literatura
+
+K. H. Grote, H. Hefazi (ur.): Springer Handbook of Mechanical Engineering. Springer, Cham, 2021. DOI: 10.1007/978-3-030-47035-7.
+
+A. F. Bower: Applied Mechanics of Solids. 2. izdaja. CRC Press, Boca Raton, 2025. DOI: 10.1201/9781003617280.
+
+P. Stephan, F. Dammel, J. M. Ochterbeck: Thermodynamics. V: K.H. Grote, H. Hefazi (ur.): Springer Handbook of Mechanical Engineering. Springer, Cham, 2021, str. 61–128. DOI: 10.1007/978-3-030-47035-7_3.
+
+Y. H. Tsao, D. F. Evans et al.: Long-Range Attractive Force Between Hydrophobic Surfaces Observed by Atomic Force Microscopy. Science 262 (1993). DOI: 10.1126/science.8211182.
+
+Y. Zhang, C. Duan et al.: Differential Tooth Surface Modification Method for Reducing Vibration in Spiral Bevel and Hypoid Gears. Strojniški vestnik – Journal of Mechanical Engineering 71 (2025). DOI: 10.5545/sv-jme.2024.1249.
+
+K. Žibert, G. Turk et al.: Eksperimentalna študija tokovnih razmer v modelu človeškega srca s pomožno srčno črpalko. V: B. Harl, N. Gubeljak (ur.): Kuhljevi dnevi 2025. Ankaran, 2025, str. 142–151.
+
+M. C. Niculuţǎ, C. Veje: Analysis of the thermal behavior of a LiFePO4 battery cell. V: D. Petit, C. L. Nilliot (ur.): 6th European Thermal Sciences Conference (Eurotherm 2012). Poitiers, 2012. DOI: 10.1088/1742-6596/395/1/012013.
+
+Gyroid. URL: https://mathworld.wolfram.com/Gyroid.html, ogled: 23. 12. 2025.
+
+P. Dawkins: Conjugate and Modulus. URL: https://tutorial.math.lamar.edu/Extras/ComplexPrimer/ConjugateModulus.aspx, ogled: 23. 12. 2025.
+
+A. Žnidaršič: Izdelava avtomatiziranega stroja za lupljenje krompirja. Doktorska disertacija. Fakulteta za strojništvo, Ljubljana, 2025.
+
+Letno poročilo podjetja Merkur d.d. Kranj. Merkur d.d., Kranj, 2005.
+
+Statistični letopis Republike Slovenije 2009. Statistični urad Republike Slovenije, Ljubljana, 2009.
+
+Zakon o gospodarskih družbah (ZGD-1). Uradni list RS št. 65/09.
+
+ISO 690:2021. Information and documentation — Guidelines for bibliographic references and citations to information resources. International Organization for Standardization, 2021.
+
+Načrt ravnanja z raziskovalnimi podatki (NRRP)
+
+Ta priloga je obvezna in jo mora kandidat izpolniti ob predstavitvi rezultatov raziskovalnega dela oziroma ob oddaji doktorske disertacije (ta stavek pred oddajo izbrišite).
+
+Ime in priimek doktoranda/doktorandke:Doktorski program in področje:
+
+Naslov doktorske disertacije: 
+
+Tip podatkov in metode njihovega zbiranja in/ali ustvarjanja
+
+Katere podatke ste zbirali oziroma pridobivali in/ali ustvarjali? 
+
+Na kakšen način ste zbirali oziroma pridobivali in/ali ustvarjali nove podatke in kako ste uporabljali že obstoječe za potrebe vaše doktorske disertacije?
+
+Ali ste delali z občutljivimi podatki? Če da, kako ste poskrbeli za etično pridobivanje in/ali ustvarjanje podatkov?
+
+Način hranjenja in zaščita podatkov med raziskovalnim delom za doktorsko disertacijo
+
+Na kakšen način ste hranili podatke? 
+
+Če ste delali z občutljivimi podatki, kako ste skrbeli za njihovo varovanje in zaščito? 
+
+(v nasprotnem primeru to vprašanje preskočite)
+
+Dolgotrajna dostopnost in hranjenje podatkov
+
+Kje oziroma v katerem podatkovnem repozitoriju boste hranili podatke na dolgi rok po zaključku raziskovalnega dela in omogočili njihovo dostopnost v skladu z zahtevo 50. člena Pravilnika o doktorskem študiju UL?
+
+Ali načrtujete za določen čas omejiti dostop do podatkov? Če da, pojasnite razloge (npr. zaradi zaščite intelektualne lastnine ali patenta, ali navedite drug razlog).
+
+Priloga A – Podrobna navodila za oblikovni izgled doktorskih del na FS
+
+Priloga ali priloge so lahko dodane le izjemoma. Vsebujejo naj informacije, ki so sicer potrebne za prikaz celovitosti, bi pa motile osnovno poročilo, ker bi bralcu odvračale pozornost od osnovne teme. Sem spadajo npr. daljša izvajanja enačb, numerični izračuni, ponavljajoči se diagrami, iztiski programov in drugo. Ta dokument vsebuje prilogo, v kateri so predstavljene podrobnosti glede ustrezne uporabe predloge za doktorska dela in navodil za oblikovanje dokumenta, ki se jih je potrebno držati pri izdelavi doktorskega dela.
+
+Kot je razvidno iz te predloge, tako naslov poglavja Literatura kot tudi naslovi morebitnih prilog (npr. Priloga A) ne smejo biti oštevilčeni, morajo pa biti vključeni v kazalo. Morebitni naslovi na nižjih neoštevilčenih nivojih (npr. podnaslovi v prilogah) ne smejo biti vključeni v kazalo.
+
+Na koncu dokumenta sta vstavljeni dve popolnoma prazni in neoštevilčeni strani, kar predstavlja prazen vstavljen list, podobno kot na začetku naloge takoj za glavno naslovnico. Gre za list, ki ga vstavijo v tiskarni in je namenjen ustrezni vezavi naloge.
+
+Uporaba prednastavljenih slogov v predlogi
+
+Za pisanje doktorskega dela uporabljajte to predlogo, v kateri so že prednastavljeni slogi za poenotenje končne oblike doktorskih del na FS. Kot je razvidno v seznamu Slogi v zavihku Osnovno (angl. Home → Styles) se izbere sledeče:
+
+'Navaden' oz. 'Normal' za glavnino besedila. Pisava Times New Roman, 12 pt pokončno, enojni razmik med vrsticami, brez zamika prve vrstice, odmik odstavka 8 pt zgoraj in spodaj, obojestranska poravnava. Med posamezne odstavke v besedilu ne vrivajte dodatnih praznih vrstic.
+
+'_Naslov naloge' za vstavljanje naslova dela na prvi in ponovljeni prvi strani. Pisava Times New Roman, 20 pt pokončno krepko, razmik med vrsticami 1,15, brez zamika prve vrstice, odmik odstavka 0 pt zgoraj in spodaj, sredinska poravnava.
+
+'_Podnaslov' za vstavljanje vrste naloge in študijskega programa pod naslovom dela, kraja in meseca zagovora dela na dnu obeh naslovnih strani ter navedbo mentorja in morebitnih somentorjev na ponovljeni naslovni strani. Pisava Times New Roman, 14 pt pokončno, razmik med vrsticami 1,15, odmik odstavka 0 pt zgoraj in spodaj, sredinska poravnava.
+
+'Avtor' za vstavljanje imena avtorja na prvi in ponovljeni prvi strani. Pisava Times New Roman, 16 pt pokončno krepko, razmik med vrsticami 1,15, odmik odstavka 0 pt zgoraj in spodaj, sredinska poravnava.
+
+'_Naslov naloge v izvlečku' za vstavljanje naslova dela v poglavju Izvleček oz. Abstract. Pisava Times New Roman, 14 pt pokončno krepko, razmik med vrsticami 1,15, brez zamika prve vrstice, odmik odstavka 24 pt zgoraj in spodaj, leva poravnava.
+
+'Avtor v izvlečku' za vstavljanje avtorja dela v poglavju Izvleček oz. Abstract. Pisava Times New Roman, 12 pt pokončno, razmik med vrsticami 1,15, brez zamika prve vrstice, odmik odstavka 24 pt zgoraj in spodaj, leva poravnava.
+
+'Ključne besede' za vnos ključnih besed v poglavju Izvleček oz. Abstract. Pisava Times New Roman, 12 pt pokončno, razmik med vrsticami 1,15, brez zamika prve vrstice, odmik odstavka 0 pt zgoraj in 24 pt spodaj, obojestranska poravnava, tabulatorsko mesto 3,5 cm od levega roba.
+
+'_Predpoglavje izven kazala' za vstavljanje naslovov poglavij v nevsebinskem delu (Zahvala, Izvleček, Abstract, Kazalo), ki se ne pojavijo v kazalu. Pisava Times New Roman, 18 pt pokončno krepko, razmik med vrsticami 1,15, brez zamika prve vrstice, odmik odstavka 10 pt zgoraj in 24 pt spodaj, leva poravnava, spodnja obroba.
+
+'_Poglavje v kazalu' za vstavljanje naslovov poglavij Seznam uporabljenih simbolov in Seznam uporabljenih okrajšav, ki se pojavijo v kazalu. Pisava Times New Roman, 18 pt pokončno krepko, razmik med vrsticami 1,15, brez zamika prve vrstice, odmik odstavka 10 pt zgoraj in 24 pt spodaj, leva poravnava, spodnja obroba.
+
+'Naslov 1' oz. 'Heading 1' za oštevilčene naslove poglavij na 1. nivoju (npr. 1 Uvod). Pisava Times New Roman, 24 pt pokončno krepko, razmik med vrsticami 1,15, brez zamika prve vrstice, odmik odstavka 144 pt zgoraj in 42 pt spodaj, leva poravnava, oštevilčeno na 1. nivoju (npr. 1, 2, 3).
+
+'Naslov 2' oz. 'Heading 2' za oštevilčene naslove poglavij na 2. nivoju (npr. 1.1 Cilji naloge). Pisava Times New Roman, 18 pt pokončno krepko, razmik med vrsticami 1,15, brez zamika prve vrstice, odmik odstavka 24 pt zgoraj in 12 pt spodaj, leva poravnava, oštevilčeno na 2. nivoju (npr. 1.1, 1.2, 1.3).
+
+'Naslov 3' oz. 'Heading 3'  za oštevilčene naslove poglavij na 3. nivoju. Pisava Times New Roman, 14 pt pokončno krepko, razmik med vrsticami 1,15, brez zamika prve vrstice, odmik odstavka 18 pt zgoraj in 6 pt spodaj, leva poravnava, oštevilčeno na 3. nivoju (npr. 2.1.1, 2.1.2, 2.1.3).
+
+'Naslov 1 neoštevilčen' za neoštevilčene naslove na 1. nivoju, ki se uporabljajo za poglavja, na primer Literatura ali Seznam uporabljenih simbolov in se pojavijo v kazalu. Pisava Times New Roman, 24 pt pokončno krepko, razmik med vrsticami 1,15, brez zamika prve vrstice, odmik odstavka 144 pt zgoraj in 42 pt spodaj, leva poravnava.
+
+'Naslov 2 neoštevilčen' za neoštevilčene naslove na 2. nivoju, ki se uporabljajo v neoštevilčenih poglavjih, na primer v poglavju Priloge. Pisava Times New Roman, 18 pt pokončno krepko, razmik med vrsticami 1,15, brez zamika prve vrstice, odmik odstavka 24 pt zgoraj in 12 pt spodaj, leva poravnava.
+
+'Naslov 3 neoštevilčen' za neoštevilčene naslove na 3. nivoju, ki se uporabljajo v neoštevilčenih poglavjih, npr. Priloge. Pisava Times New Roman, 14 pt pokončno krepko, razmik med vrsticami 1,15, brez zamika prve vrstice, odmik odstavka 18 pt zgoraj in 6 pt spodaj, leva poravnava.
+
+'Naslov 4 neoštevilčen' za neoštevilčene naslove poglavij na 4. nivoju. Naslovi teh poglavij se v kazalu ne pojavijo in se jih lahko uporablja znotraj oštevilčenih poglavij v vsebinskem delu naloge kot tudi znotraj neoštevilčenih poglavij naloge, na primer v poglavju Priloge. Pisava Times New Roman, 12 pt pokončno krepko, razmik med vrsticami 1,15, brez zamika prve vrstice, odmik odstavka 12 pt zgoraj in 3 pt spodaj, leva poravnava.
+
+'Odstavek seznama raven 1' za navajanje alinej na 1. nivoju. Pisava Times New Roman, 12 pt pokončno, enojni razmik med vrsticami, viseči odstavek zamik 0,75 cm, odmik odstavka 2 pt zgoraj in spodaj, obojestranska poravnava, priporočena označba alineje ●. Med posamezne alineje v besedilu ne vrivajte dodatnih praznih vrstic.
+
+'Odstavek seznama raven 2' za navajanje alinej na 2. nivoju. Pisava Times New Roman, 12 pt pokončno, enojni razmik med vrsticami, odmik odstavka levo 0,75 cm, viseči odstavek zamik 0,75 cm, odmik odstavka 8 pt zgoraj in spodaj, obojestranska poravnava, priporočena označba alineje ○.
+
+'Reference' za navedbo referenc. Pisava Times New Roman, 12 pt pokončno, enojni razmik med vrsticami, viseči odstavek zamik 1,05 cm, odmik odstavka 8 pt zgoraj in 6 pt spodaj, obojestranska poravnava, oštevilčevanje referenc [1], [2],… Za citiranje uporabite enega od priporočenih programov: Mendeley, EndNote, Zotero,…
+
+'Seznam simbolov in okrajšav' za vsebino seznamov na koncu naloge. Pisava Times New Roman, 12 pt pokončno, enojni razmik med vrsticami, brez zamika prve vrstice, odmik odstavka 2 pt zgoraj in spodaj, leva poravnava. Pravila glede stila pisanja simbolov so v naslednjem poglavju.
+
+'Napis slika' za napise slik. Pisava Times New Roman, 11 pt pokončno, razmik med vrsticami 1,15, brez zamika prve vrstice, odmik odstavka 4 pt zgoraj in 12 pt spodaj, sredinska poravnava.
+
+'Napis preglednica' za napise preglednic. Pisava Times New Roman, 11 pt pokončno, razmik med vrsticami 1,15, brez zamika prve vrstice, odmik odstavka 12 pt zgoraj in 4 pt spodaj, leva poravnava.
+
+Navodila za vstavljanje in oblikovni izgled preglednic
+
+Za vstavljanje napisov ter številčenje preglednic izberite preglednico, desno kliknite na izbor ter izberite opcijo Vstavi napis oz. Insert caption.
+
+Za preglednice v pojavnem oknu izberite Oznaka → Preglednica (angl. Label → Preglednica) in Položaj → Nad izbranim elementom (angl. Position → Above selected item).
+
+Vstavite napis preglednice v polje Napis (angl. Caption). Nato izberite gumb Oštevilčevanje (angl. Numbering) ter nato Oblika → 1, 2, 3, … (angl. Format → 1, 2, 3, …), obkljukajte opcijo Vključi številko poglavja (angl. Include chapter number), nato izberite Poglavje se začne s slogom → Naslov 1 (angl. Chapter starts with style → Heading 1) in Uporabi → ločilo . (pika) (angl. Use separator → . (period)).
+
+Preglednice morajo biti berljive (priporočljivo je uporabiti velikost pisave Times New Roman vsaj 10 pt), jasne in pregledne. Pod preglednico ali sliko se lahko z manjšo velikostjo pisave (10 pt ali 8 pt) zapišejo morebitne opombe ali npr. legenda, kot je prikazano v preglednici 2.1. Na preglednice in slike se sklicujemo v normalnem tisku in z malo začetnico, tako kot v prejšnji povedi. Vse preglednice in slike morajo biti pred njihovo pojavitvijo v nalogi omenjene v besedilu in tudi širše pojasnjene.
+
+Širina preglednice naj ne presega dovoljene širine besedila na strani. V primeru vstavljanja preglednic, ki presegajo širino 15,5 cm, je potrebno preglednico vstaviti na samostojno stran z ležečo orientacijo. V ta namen na predhodno stran (na konec zadnje strani pred preglednico) in za preglednico (na isti strani kot stoji preglednica) vstavite prelom odseka po sledečih korakih: Postavitev (angl. Layout) → Prelomi (angl. Breaks) → Prelom odseka naslednja stran (angl. Section break next page) in nato na strani s preglednico izberite ležečo usmerjenost strani (Postavitev (angl. Layout) → Usmerjenost (angl. Orientation) → Ležeče (angl. Landscape).
+
+Posamezno preglednico (ali sliko), če je le mogoče, prikažemo na eni strani. Če se zaradi velikosti preglednice ni mogoče izogniti njeni delitvi na več strani, na koncu vsake strani (če se preglednica nadaljuje na naslednji strani) desno spodaj napišemo 'se nadaljuje', na naslednjo stran (kjer se preglednica nadaljuje) levo zgoraj pa 'nadaljevanje'. Na vsaki strani obvezno ponovno natisnemo celotno glavo preglednice, stolpce pa po potrebi oštevilčimo.
+
+Preglednice morajo nujno vsebovati vodoravno obrobo na vrhu in na dnu. Navpične stranske obrobe in notranje obrobe izbrišite, če s tem ni zmanjšana preglednost. Preglednice naj bodo poenotenega videza v celotni nalogi in naj ne bodo vstavljene kot slike.
+
+Navodila za vstavljanje in oblikovni izgled slik
+
+Za vstavljanje napisov ter številčenje slik izberite sliko, desno kliknite na izbor ter izberite opcijo Vstavi napis oz. Insert caption.
+
+Za slike v pojavnem oknu izberite Oznaka → Slika (angl. Label → Slika) in Položaj → Pod izbranim elementom (angl. Position → Below selected item).
+
+Vstavite napis slike v polje Napis (angl. Caption). Nato izberite gumb Oštevilčevanje (angl. Numbering) ter nato Oblika → 1, 2, 3, … (angl. Format → 1, 2, 3, …), obkljukajte opcijo Vključi številko poglavja (angl. Include chapter number), nato izberite Poglavje se začne s slogom → Naslov 1 (angl. Chapter starts with style → Heading 1) in Uporabi → ločilo . (pika) (angl. Use separator → . (period)).
+
+Slike morajo biti berljive, jasne in pregledne. Slike, ki so preslikane z optičnimi bralniki, naj bodo v čim boljši ločljivosti. Slike, ki jih ustvarjate sami s programi, kot so Inkscape, CorelDraw, Photoshop, PowerPoint idr., naj bodo izvožene z ločljivostjo 600 dpi ali shranjene v formatu *.emf (angl. Enhanced Metafile) oz. *.eps (angl. Encapsulated PostScript). Na ta način bodo pri pretvarjanju dokumenta v *.pdf obliko ohranjene vse podrobnosti, pri tiskanju pa bo zagotovljena najvišja možna ločljivost. Pri velikosti slik bodite pozorni na količino informacij, ki jo sama slika nosi, in v skladu s tem prilagodite velikost slike (za preproste diagrame ni potrebno, da so razširjeni na polovico strani). 
+
+Navodila za vstavljanje in oblikovni izgled enačb
+
+Za vnos enačbe se postavite v novo vrstico in izberite Vstavljanje (angl. Insert) → Enačba (angl. Equation) → Oštevilčena enačba. To bo samodejno vstavilo novo 2-stolpčno preglednico s samodejnim oštevilčenjem enačbe v okroglem oklepaju. Nov slog enačb lahko ustvarite tudi sami. Najprej v tej predlogi označite celotno vrstico enačbe, npr. (2.1), ter v zavihku Vstavljanje izberite možnost Enačba (angl. Insert → Equation) ter nato izberite možnost Shrani izbor v galerijo enačb (angl. Save Selection to Equation Gallery). V pogovornem oknu, ki se odpre, v polju Ime: (angl. Name:), vnesite želeno ime (npr. Enačba z oštevilčenjem), v polju Galerija izberite Enačbe (angl. Gallery → Equations), v polju Kategorija izberite Splošno (angl. Category → General), ostala polja pa pustite nespremenjena. Vnos novega sloga enačbe še potrdite.
+
+Enačbe naj bodo poravnane 0,5 cm od levega roba besedila, kar je v prednastavljenem slogu 'Oštevilčena enačba' že urejeno.
+
+Po vstavljanju enačbe le-to nato prilagodite in po potrebi posodobite številko enačbe. Številke enačb se pišejo v okroglem oklepaju na koncu zadnje vrstice, v kateri se enačba nahaja. Številčenje enačbe  se začne s številko 1. ravni poglavja, v katerem se enačba nahaja. V kolikor sledite navodilom za vstavljanje enačb, ki so navedena v zgornjem odstavku, je to številčenje samodejno. Druga številka pri številčenju enačb predstavlja zaporedno številko enačbe v tem poglavju. V kolikor vstavljate novo enačbo pred obstoječe enačbe, se ta številka ne bo samodejno posodobila. Za posodobitev izberite zaporedno številko enačbe, katero želite posodobiti, izberite desni klik in nato opcijo Posodobi polje (angl. Update field).
+
+Sklicevanje na dele besedila
+
+Ker program Word ne omogoča sklanjanja besed pri sklicevanju neposredno na sliko ali preglednico, priporočamo naslednji način sklicevanja na slike oz. preglednice (lahko pa tudi na druge dele besedila). Ko vstavite naslov slike (npr. 'Slika 2.1: Primer slike…'), v naslovu slike označite številko slike (v tem primeru 2.1) in v zavihku Vstavljanje izberite možnost Zaznamek (angl. Insert → Bookmark). Nato v polju Ime zaznamka (angl. Bookmark name) vpišite ime, po katerem boste ta zaznamek prepoznali. Nato na želenem mestu v besedilu, kjer želite vstaviti sklic na sliko 2.1, v zavihku Sklici izberite možnost Navzkrižno sklicevanje (angl. References → Cross-reference), nato v polju Vrsta sklicevanja (angl. Bookmark type) izberite možnost Zaznamek (angl. Bookmark), v polju Vstavi sklicevanje na (angl. Insert reference to) izberite Besedilo zaznamka (angl. Bookmark text) ter nato v meniju izberite ustrezni zaznamek. Na ta način se bodo sklici ohranjali tudi, če boste npr. v besedilo vrinili nove slike, preglednice ipd.
+
+Podobno se lahko sklicujete npr. tudi na naslove poglavij (oštevilčene dele besedila, enačbe ali druge sklope besedila) z uporabo možnosti Sklici → Navzkrižno sklicevanje (angl. References → Cross-reference), pri čemer v polju Vrsta sklicevanja (angl. Bookmark type) izberite možnost Heading, izberite želeno možnost v polju Vstavi sklicevanje na (angl. Insert reference to) ter nato izberite še želeni naslov, na katerega se sklicujete.
+
+Popis literature
+
+Popis uporabljene literature mora biti levo poravnan ter oblikovan v skladu s primeri, ki so navedeni v nadaljevanju. Popis literature mora v splošnem obsegati:
+
+za knjigo ali monografijo:
+
+Avtor ali urednik: Naslov knjige. Izdaja (če obstaja). Založba, kraj, letnica izdaje. DOI (če obstaja).
+
+za poglavje v knjigi:
+
+Avtor: Naslov poglavja. V: Urednik: Naslov knjige. Izdaja (če obstaja).  Založba, kraj in letnica izdaje, številka začetne in zadnje strani poglavja. DOI (če obstaja).
+
+članek v reviji:
+
+Avtor: Naslov članka. Ime revije številka revije (letnica izdaje). DOI (če obstaja).
+
+prispevek na konferenci:
+
+Avtor: Naslov prispevka. V: Urednik: Naslov zbornika. Kraj, letnica konference, številka začetne in zadnje strani prispevka (če obstaja). DOI (če obstaja).
+
+spletne strani:
+
+Avtor (če je naveden): Naslov prispevka. URL: spletna povezava, ogled: datum dostopa.
+
+zaključna dela in doktorske disertacije:
+
+Avtor: Naslov dela. Tip dela. Institucija, kraj, leto objave.
+
+Pri navedbi literature, ki ima več kot dva avtorja ali več kot dva urednika, navedite prva dva avtorja oz. urednika in zaključite seznam s frazo et al.
+
+Za navajanje virov, kjer oblika ni jasno opredeljena v prejšnjem odstavku, glejte primere vzorcev popisa literature v naslednjem poglavju. Pri tem upoštevajte priporočila standarda SIST ISO 690:2021.
+
+Vzorci popisa literature
+
+Za knjige:
+
+K. H. Grote, H. Hefazi (ur.): Springer Handbook of Mechanical Engineering. Springer, Cham, 2021. DOI: 10.1007/978-3-030-47035-7.
+
+A. F. Bower: Applied Mechanics of Solids. 2. izdaja. CRC Press, Boca Raton, 2025. DOI: 10.1201/9781003617280.
+
+Za poglavja v knjigi:
+
+P. Stephan, F. Dammel, J. M. Ochterbeck: Thermodynamics. V: K.H. Grote, H. Hefazi (ur.): Springer Handbook of Mechanical Engineering. Springer, Cham, 2021, str. 61–128. DOI: 10.1007/978-3-030-47035-7_3.
+
+Za članke v revijah:
+
+Y. H. Tsao, D. F. Evans et al.: Long-Range Attractive Force Between Hydrophobic Surfaces Observed by Atomic Force Microscopy. Science 262 (1993). DOI: 10.1126/science.8211182.
+
+Y. Zhang, C. Duan et al.: Differential Tooth Surface Modification Method for Reducing Vibration in Spiral Bevel and Hypoid Gears. Strojniški vestnik – Journal of Mechanical Engineering 71 (2025). DOI: 10.5545/sv-jme.2024.1249.
+
+Za konferenčne prispevke:
+
+K. Žibert, G. Turk et al.: Eksperimentalna študija tokovnih razmer v modelu človeškega srca s pomožno srčno črpalko. V: B. Harl, N. Gubeljak (ur.): Kuhljevi dnevi 2025. Ankaran, 2025, str. 142–151.
+
+M. C. Niculuţǎ, C. Veje: Analysis of the thermal behavior of a LiFePO4 battery cell. V: D. Petit, C. L. Nilliot (ur.): 6th European Thermal Sciences Conference (Eurotherm 2012). Poitiers, 2012. DOI: 10.1088/1742-6596/395/1/012013.
+
+Za spletne vire:
+
+Gyroid. URL: https://mathworld.wolfram.com/Gyroid.html, ogled: 23. 12. 2025.
+
+P. Dawkins: Conjugate and Modulus. URL: https://tutorial.math.lamar.edu/Extras/ComplexPrimer/ConjugateModulus.aspx, ogled: 23. 12. 2025.
+
+Za doktorske disertacije in druga zaključna dela:.
+
+A. Žnidaršič: Izdelava avtomatiziranega stroja za lupljenje krompirja. Doktorska disertacija. Fakulteta za strojništvo, Ljubljana, 2025.
+
+Za publikacije organizacij:
+
+Letno poročilo podjetja Merkur d.d. Kranj. Merkur d.d., Kranj, 2005.
+
+Statistični letopis Republike Slovenije 2009. Statistični urad Republike Slovenije, Ljubljana, 2009.
+
+Za zakonodajne predpise in standarde:
+
+Zakon o gospodarskih družbah (ZGD-1). Uradni list RS št. 65/09.
+
+ISO 690:2021. Information and documentation — Guidelines for bibliographic references and citations to information resources. International Organization for Standardization, 2021.
+
+Življenjepis
+
+Tukaj na kratko predstavite svoj življenjepis do zaključka doktorskega dela.

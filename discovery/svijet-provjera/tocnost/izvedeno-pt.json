@@ -1,0 +1,276 @@
+{
+ "izvor": "discovery/svijet/nalazi/pt.json",
+ "commit": "46c5da8f87b1b65bb382d3876ddc77e77cb2651b",
+ "sjeme": "svijet-provjera-1",
+ "provjereno": "2026-12-27",
+ "nacin": "Izvedeni nalazi iz repozitorija, bez izvornih presuda crawlera. Iz svakog nalazi[].dokumenti uzeta je adresa uz oznaku ustanove, zatim uzorak(..., x => x.url, 40). SHA-256 je otisak izvornih bajtova. Model je pregledao sadržaj i odabrane ulomke nakon podudaranja cijelog otiska, za skenove i OCR ili prikaz stranice. Točno znači upute za izradu završnog, diplomskog ili doktorskog rada s barem dvije stavke oblikovanja. Nepotvrđeni sadržaj ostaje bez ocjene. Zbroj se odnosi samo na ocijenjene nalaze.",
+ "zbroj": {
+  "uzorak": 35,
+  "tocno": 24,
+  "netocno": 4,
+  "nijeProvjereno": 7,
+  "sve": "24/28"
+ },
+ "nalazi": [
+  {
+   "n": 1,
+   "ustanova": "pt-u-porto-fba",
+   "sha256": "ab64d6006ac57f6cd857203c80618fba8b90adba1630cd7b1cef2f6531581abc",
+   "url": "https://sdi.fba.up.pt/biblioteca/investigacao-apoio/estrutura/formatacao-do-trabalho-academico/",
+   "tocno": null,
+   "razlog": "Ponovni dohvat daje drugi otisak sadržaja."
+  },
+  {
+   "n": 2,
+   "ustanova": "pt-instituto-politecnico-de-lisboa-iscal",
+   "sha256": "20ce2ad603573be7a164a1823d8197be222317602368134d9e22effefdb49f98",
+   "url": "https://www.iscal.upl.pt/images/documentos/manual_dissertacoes_trabalhos_academicos.pdf",
+   "tocno": true
+  },
+  {
+   "n": 3,
+   "ustanova": "pt-instituto-superior-de-administracao-e-gestao-sve",
+   "sha256": "9638ccd5986e6bbfb3cea4580addedd2c9271c15e77c422386be8fb1d0264500",
+   "url": "https://www.isag.pt/storage/files/normas-para-a-elaboracao-de-trabalhos-academicos-e-cientificos.pdf",
+   "tocno": true
+  },
+  {
+   "n": 4,
+   "ustanova": "pt-instituto-superior-tecnico-sve",
+   "sha256": "3b14c1ba1f1e1c558ed31540e7d11531c6cc4497ab4e614196340aac79587209",
+   "url": "https://posgraduacao.tecnico.ulisboa.pt/files/sites/29/normas-para-apresentacao-da-tese-rules-for-phd-thesis-1.pdf",
+   "tocno": true
+  },
+  {
+   "n": 5,
+   "ustanova": "pt-instituto-politecnico-da-maia-sve",
+   "sha256": "c547818c7b996d5ed33eaf1b94cd91a79581c502664ad9f76dae8c96247425fe",
+   "url": "https://www.ipmaia.pt/pt/viver/estudante-instituicao/normas-teses",
+   "tocno": null,
+   "razlog": "Ponovni dohvat daje drugi otisak sadržaja."
+  },
+  {
+   "n": 6,
+   "ustanova": "pt-universidade-portucalense-sve",
+   "sha256": "acdbbb374e269df38d9f03e773f9e8ea4673728c9be9ee4a041f13a10b3d2cd1",
+   "url": "https://www.upt.pt/wp-content/uploads/2022/03/NORMAS_UPT_formatacao_dissertacoes_teses-011.3_AssDig.pdf",
+   "tocno": true
+  },
+  {
+   "n": 7,
+   "ustanova": "pt-universidade-do-algarve-fmcb",
+   "sha256": "15cc16a43b50dfef16e81566d69373c9c5e164bc2964e4c5eccddb15b249bfa0",
+   "url": "https://fmcb.ualg.pt/sites/default/files/inline-files/0010600114.pdf",
+   "tocno": true
+  },
+  {
+   "n": 8,
+   "ustanova": "pt-universidade-lusofona-sve",
+   "sha256": "4367698ccbb245a0c2d27f60852b9e3dc7a68f9f40f54d761e9fd66149507e54",
+   "url": "https://informatica.ulusofona.pt/wp-content/uploads/sites/57/2018/05/30_2014_homolocao_normas_elaboracao_teses_dissertacoes.pdf",
+   "tocno": true
+  },
+  {
+   "n": 9,
+   "ustanova": "pt-universidade-de-lisboa-sve",
+   "sha256": "b1b895ae5c81e4e85ee6a02ad484126f8eda27492782936e696a04e4bc8998f6",
+   "url": "https://biblioteca.fmv.ulisboa.pt/documentos/outros-documentos/4-normas-de-formata%C3%A7%C3%A3o-e-de-reda%C3%A7%C3%A3o-de-teses-de-doutoramento-e-de-disserta%C3%A7%C3%B5es-de-mestrado-da-fmv-ulisboa/file",
+   "tocno": true
+  },
+  {
+   "n": 10,
+   "ustanova": "pt-u-porto-sve",
+   "sha256": "5fa11851228cc4accf07d032679f321955f688b3d1e218956d9a61cdff26dba5",
+   "url": "https://www.up.pt/fpceup/documents/321/Orientacoes-Dissertacao-MTP.pdf",
+   "tocno": null,
+   "razlog": "HTTP 403"
+  },
+  {
+   "n": 11,
+   "ustanova": "pt-u-porto-sve",
+   "sha256": "5c06607ca8fc76ebf056f65c69de0afb8e5ef76afb499f3552efcc59858e7db3",
+   "url": "https://www.up.pt/fpceup/documents/323/Orientacoes-Tese-PDCE.pdf",
+   "tocno": null,
+   "razlog": "HTTP 403"
+  },
+  {
+   "n": 12,
+   "ustanova": "pt-universidade-portucalense-sve",
+   "sha256": "c3e56e75d2131788592b34cf3bea1658418e23518228f32e478807b81a14bc88",
+   "url": "https://www.upt.pt/wp-content/uploads/2026/01/RE.GE_.011.4-Normas-para-a-Formatacao-de-Trabalhos-de-Projeto-Relatorios-e-Dissertacoes-de-Mestrado-e-de-Teses-de-Doutoramento-en.pdf",
+   "tocno": true
+  },
+  {
+   "n": 13,
+   "ustanova": "pt-universidade-aberta-sve",
+   "sha256": "47ca25c69511aed4251f0f5702e787ad1fa4561c38b16eafd10d9bfc2396cf30",
+   "url": "https://portal.uab.pt/wp-content/uploads/2018/02/Normas_TesesDissertacoes.pdf",
+   "tocno": true
+  },
+  {
+   "n": 14,
+   "ustanova": "pt-u-porto-sve",
+   "sha256": "dcc708ccbbd0d35dccbbf62100c48a66047165ec665fde9c549faf363c33883f",
+   "url": "https://www.up.pt/fpceup/documents/472/Normas_de_funcionamento_da_Dissertacao_do_MPSIC_v2026-04-08.pdf",
+   "tocno": null,
+   "razlog": "HTTP 403"
+  },
+  {
+   "n": 15,
+   "ustanova": "pt-universidade-dos-acores-sve",
+   "sha256": "15c61fd9141a8adaa959b9ada82c6b1d82fefdee71d86aace8d37b1f2e315890",
+   "url": "https://uac.pt/sites/default/files/despacho_n.o_26-2025-_regulamento_competicao_academica_tres_minutos_de_tese_compressed.pdf",
+   "tocno": false,
+   "razlog": "Pravilnik natjecanja Tri minute za tezu.",
+   "sken": true
+  },
+  {
+   "n": 16,
+   "ustanova": "pt-isla-sve",
+   "sha256": "5b891d881f7391e25f159f58000c8c6d641ed271a07fbc95efba6d89f9ee0541",
+   "url": "https://www.islasantarem.pt/ficheiros/desp20_2026_REGULAMENTO%20DE%20RELATORIOS%20DISSERTACAO%20PROJETO%20E%20ESTAGIO_atualizado1_signed.pdf",
+   "tocno": true
+  },
+  {
+   "n": 17,
+   "ustanova": "pt-universidade-do-minho-sve",
+   "sha256": "b6eb23e71e5b0945c885060a308602a151156d6fdcaf2cdadd693b1963bb88ce",
+   "url": "https://www.dps.uminho.pt/wp-content/uploads/2026/04/ProjetPhD_Thesis-TemplateWord_eng.docx",
+   "tocno": false,
+   "razlog": "Predložak prijedloga teme doktorata, bez uputa za samu disertaciju."
+  },
+  {
+   "n": 18,
+   "ustanova": "pt-u-porto-sve",
+   "sha256": "d26f9b6dd183b24b0b85aae3f7b1026dc98f543641526191e6e91b5aeaad1f59",
+   "url": "https://www.up.pt/fpceup/documents/325/Orientacoes-Tese-PDPSI.pdf",
+   "tocno": null,
+   "razlog": "HTTP 403"
+  },
+  {
+   "n": 19,
+   "ustanova": "pt-instituto-politecnico-de-lisboa-escs",
+   "sha256": "fdc5fec194e59b92fb0520d3ae7d375c32481314e93fc1728448086de32f3f70",
+   "url": "https://www.escs.upl.pt/en/investigation/public-communication/submission-guidelines",
+   "tocno": false,
+   "razlog": "Upute autorima članaka u časopisu Comunicação Pública."
+  },
+  {
+   "n": 20,
+   "ustanova": "pt-u-porto-sve",
+   "sha256": "f14b1eeb6828e42790c3c0d88bca7a0e859aba5aba49c86b813ff84f4b0ee64d",
+   "url": "https://www.up.pt/fpceup/documents/302/Orientacoes_para_a_elaboracao_da_Dissertacao_16abril2021.pdf",
+   "tocno": null,
+   "razlog": "HTTP 403"
+  },
+  {
+   "n": 21,
+   "ustanova": "pt-escola-superior-de-enfermagem-s-francisco-das-misericordias-sve",
+   "sha256": "cc85b3d11d16fc37692660195a198cec44918cb7ded8dfb164328ffcef217fea",
+   "url": "https://esesfm.pt/wp-content/uploads/2026/10/normas_elaboracao_trabalhos_academicos_ESESFM.pdf",
+   "tocno": true
+  },
+  {
+   "n": 22,
+   "ustanova": "pt-instituto-politecnico-da-maia-sve",
+   "sha256": "67d68b582ed77afdf9812a89ad25a59dfb97233fd163a677f8f2b607b66ad5c7",
+   "url": "https://www.ipmaia.pt/pt/sobreoipmaia_/Documents/Regulamentos/Curso-Mestrado/CFDE/Regulamento%20da%20Disserta%C3%A7%C3%A3o%20do%20Curso%202%C2%BA%20ciclo%20Condi%C3%A7%C3%A3o%20F%C3%ADica%20no%20Desporto%20e%20Exercicio.pdf",
+   "tocno": true,
+   "razlog": "Upute o formatu A4, pismu i marginama u prilogu pravilnika.",
+   "sken": true
+  },
+  {
+   "n": 23,
+   "ustanova": "pt-universidade-catolica-portuguesa-fd",
+   "sha256": "9cecc81e85f237b22fa618b4db3bcd79db821366fe789d3c2cfa7dbf548d1caf",
+   "url": "https://fd.lisboa.ucp.pt/pt-pt/asset/10656/file",
+   "tocno": true
+  },
+  {
+   "n": 24,
+   "ustanova": "pt-instituto-politecnico-de-lisboa-estc",
+   "sha256": "9c845083a6362fd4ec93354749ca63500c39a39907a80c728823b3787aeecb0c",
+   "url": "https://www.estc.upl.pt/sites/default/files/2021-05/guia_trabalho_academico_ESTC_2021.pdf",
+   "tocno": true
+  },
+  {
+   "n": 25,
+   "ustanova": "pt-escola-universitaria-vasco-da-gama-sve",
+   "sha256": "a87b577d376648ae70973a96e6b50c7b9367e22c87135b362083e514ba875174",
+   "url": "https://www.euvg.pt/wp-content/uploads/2026/01/Modelo-31C_P01_R2-25-Despacho-ACVG-EUVG_6-25-Extensao-prazo-entrega-dissertacao-MMIAC2_signed_signed.pdf",
+   "tocno": false,
+   "razlog": "Produljenje roka predaje diplomskog rada.",
+   "sken": true
+  },
+  {
+   "n": 26,
+   "ustanova": "pt-universidade-lusofona-sve",
+   "sha256": "9d9364c06228b57149aaa3535e6a23a4b0706751d22fa7007a7c4ac18a3efc28",
+   "url": "https://informatica.ulusofona.pt/wp-content/uploads/sites/57/2024/03/ULusofona_template_Tese.docx",
+   "tocno": true
+  },
+  {
+   "n": 27,
+   "ustanova": "pt-isla-instituto-politecnico-de-gestao-e-tecnologia-sve",
+   "sha256": "6b3bab3637bcfcd7904c510acea7e90b0fab17ab66a5d060cf20364eed03a93a",
+   "url": "https://www.islagaia.pt/ficheiros/documentacao-institucional/Diversos/Template%20para%20os%20trabalhos%20finais%20dos%20Mestrados%20Dissertacoes%20ou%20Projetos%20Aplicados%20ou%20Relatorios%20de%20Estagio.docx",
+   "tocno": true
+  },
+  {
+   "n": 28,
+   "ustanova": "pt-universidade-lusofona-sve",
+   "sha256": "edb3394ceaaa4af37280089a155ebe2fdafbd926c4553c30854a2aee4a6b0ddf",
+   "url": "https://www.ulusofona.pt/media/normas-para-elaboracao-e-apresentacao-de-dissertacoes-e-teses.pdf",
+   "tocno": true
+  },
+  {
+   "n": 29,
+   "ustanova": "pt-escola-superior-de-enfermagem-de-sao-jose-de-cluny-sve",
+   "sha256": "e5e2a4bdacecce6211df531bd64d03cab0a6c64e3ac901895d1bd45630792161",
+   "url": "http://qualidade.esesjcluny.pt/alfresco/d/d/workspace/SpacesStore/745ea6db-5851-4cfd-b881-a979509a4c6c/Elabora%c3%a7%c3%a3o%20de%20Trabalhos%20Acad%c3%a9micos%20-%20s%c3%adntese%20de%20orienta%c3%a7%c3%b5es.pdf%20Vers%c3%a3o%201.2",
+   "tocno": true
+  },
+  {
+   "n": 30,
+   "ustanova": "pt-universidade-aberta-sve",
+   "sha256": "f1796636dc3c8f2af5f37dab44f61ef8a27c499c8c6975d9bbfb3eb690d7bae2",
+   "url": "https://portal.uab.pt/dsd/wp-content/uploads/sites/19/2022/02/Normas-Teses-Dissertacoes_2022.pdf",
+   "tocno": true
+  },
+  {
+   "n": 31,
+   "ustanova": "pt-universidade-do-minho-sve",
+   "sha256": "f9367ddaa15299261e227a1e94c02317373f17cc6984c599f1929193eac01fc0",
+   "url": "https://www.dps.uminho.pt/wp-content/uploads/2026/04/Template_Dissertacao_update-2026.docx",
+   "tocno": true
+  },
+  {
+   "n": 32,
+   "ustanova": "pt-universidade-do-minho-sve",
+   "sha256": "fbb98ebe20a6c8a4cf0c43eaf8decf6e46bb53cfafc4ab1bf9fa4c36d21d5b77",
+   "url": "https://www.dps.uminho.pt/wp-content/uploads/2026/07/Template_Dissertacao_update-2026-_versao-2.docx",
+   "tocno": true
+  },
+  {
+   "n": 33,
+   "ustanova": "pt-instituto-superior-tecnico-sve",
+   "sha256": "4b054eb70d92ab6d5d69ab595e32e4fbdf8c4746ec10f6aaa4894228c44be516",
+   "url": "http://graduacao.tecnico.ulisboa.pt/files/sites/54/guia-preparacao-dissertacao-13_14_2.pdf",
+   "tocno": true
+  },
+  {
+   "n": 34,
+   "ustanova": "pt-atlantico-business-school-sve",
+   "sha256": "7e6d742e2593fe8c16fbb73986024c02e71f884e9ff906f3cb954408fe5544ea",
+   "url": "https://www.abs.pt/normas-e-formatacao-trabalhos-academicos/",
+   "tocno": true
+  },
+  {
+   "n": 35,
+   "ustanova": "pt-instituto-politecnico-de-coimbra-estesc",
+   "sha256": "4b7e23be40c3f91a6a8abd04f750bc9ebb4bdd6cfc1f8c78d4e98a2820dd43a1",
+   "url": "https://www.estesc.ipc.pt/wp-content/uploads/2026/08/dissertacoes_relatorios_estagio_orientacoes.pdf",
+   "tocno": true
+  }
+ ]
+}

@@ -1,0 +1,2954 @@
+{
+ "zemlja": "IT",
+ "inacica": 4,
+ "dokumenti": [
+  {
+   "id": "it-universita-degli-studi-di-padova-biomed",
+   "naziv": "Dipartimento di Scienze biomediche - DSB",
+   "url": "https://www.biomed.unipd.it/sites/biomed.unipd.it/files/Thesis%20guidelines_0.pdf",
+   "naslov": "LINEE GUIDA TESI",
+   "sha256": "6f99ffe4cb0726211e554bdd3a7ea8b656473e28b34b94c534265e5ce230e6c1",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Times New Roman"
+     ],
+     "citat": "● Allowed fonts: Times New Roman or Arial",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "● Font size: 12",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "● Line spacing: 1.5",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 2,
+      "desno": 2
+     },
+     "citat": "● Margins: - top and bottom: 3 cm - right and left: 2 cm",
+     "mjesto": "stranica 1"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-di-padova-medicinadimed",
+   "naziv": "Dipartimento di Medicina - DIMED",
+   "url": "https://www.medicinadimed.unipd.it/sites/medicinadimed.unipd.it/files/REGOLAMENTO%20TESI.pdf",
+   "naslov": "Regolamento tesi Download Regolamento tesi",
+   "sha256": "cffc8a212d15b94ac310eb2a8180e9fce32b36f5c330c34ac0dda8a5470e1cbb",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "- risultati - conclusioni e) Testo Il testo dovrà essere redatto utilizzando il font Times New Roman",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "e metodi - risultati - conclusioni e) Testo Il testo dovrà essere redatto utilizzando il font Times New Roman, corpo 12",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-di-padova-spgi",
+   "naziv": "Dipartimento di Scienze politiche, giuridiche e Studi internazionali - SPGI",
+   "url": "https://www.spgi.unipd.it/sites/spgi.unipd.it/files/LINEE%20GUIDA%20PER%20TESI%20SRD_def.pdf",
+   "naslov": "Linee Guida",
+   "sha256": "7f8582bb5358bfa4b67b1b66136c0d1b2022b6304d0c2e9733ec222cc7512145",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "del foglio: A4, con orientamento verticale  colore del carattere: nero  font: Times New Roman",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": " dimensione del foglio: A4, con orientamento verticale  colore del carattere: nero  font: Times New Roman dimensione 12",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-di-padova-spgi",
+   "naziv": "Dipartimento di Scienze politiche, giuridiche e Studi internazionali - SPGI",
+   "url": "https://www.spgi.unipd.it/sites/spgi.unipd.it/files/LINEE%20GUIDA%20PER%20TESI%20SP_approvate.pdf",
+   "naslov": "Linee Guida",
+   "sha256": "1a9ef1ee8906f3cb2023cbe1a8d003d3b3ccc5bcfc22dd1b9aa7d15b328cfff7",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "del foglio: A4, con orientamento verticale - colore del carattere: nero - font: Times New Roman",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "- dimensione del foglio: A4, con orientamento verticale - colore del carattere: nero - font: Times New Roman dimensione 12",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-di-cagliari-web",
+   "naziv": "Dipartimento di Fisica",
+   "url": "https://web.unica.it/unica/protected/530462/0/def/ref/GNE418259/",
+   "naslov": "Linee guida stesura tesi Apri il file: Linee guida stesura tesi",
+   "sha256": "cc0a04b40c49281bbbb894590a568a400c15ae6c942eb7bfd3fe8b560708e81e",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Le note a piè di pagina hanno funzione esclusivamente esplicativa: Times New Roman",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": "Carattere: Times New Roman 12",
+      "mjesto": "stranica 1",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 11,
+      "citat": "Citazioni superiori a cinque righe: Times New Roman 11",
+      "mjesto": "stranica 1",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "it-conservatorio-di-musica-a-vivaldi-sve",
+   "naziv": "Conservatorio Di Musica A. Vivaldi",
+   "url": "https://www.conservatoriovivaldi.it/WIP/wp-content/uploads/Norme-Prova-finale_Tesi.pdf",
+   "naslov": "Norme per la Redazione della Prova finale / Tesi Norme per la Redazione della Prova finale / Tesi",
+   "sha256": "6720599cb234719cfd4147b3d0cafcf61f4b90fc4312d6992e16e0813b85453a",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Non va usato il fronteretro Carattere Times New Roman",
+     "mjesto": "stranica 6",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Non va usato il fronteretro Carattere Times New Roman Dimensioni Testo 12",
+     "mjesto": "stranica 6",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-pontificio-istituto-biblico-sve",
+   "naziv": "Pontificio Istituto Biblico",
+   "url": "https://www.biblico.it/tesi/de_dissert_doct.html",
+   "naslov": "Norme dissertazione dottorali",
+   "sha256": null,
+   "zapreka": "poslužitelj šalje stranicu za provjeru posjetitelja"
+  },
+  {
+   "id": "it-universita-degli-studi-guglielmo-marconi-sve",
+   "naziv": "Università degli Studi Guglielmo Marconi",
+   "url": "https://www.unimarconi.it/wp-content/uploads/Vademecum_tesi_Master_in_Servizi_e_Politiche_Attive_del_Lavoro.pdf",
+   "naslov": "Vademecum_tesi_Master_in_Servizi_e_Politiche_Attive_del_Lavoro",
+   "sha256": "75ef9be7e331385f648699fb7bab43d1a4b610414d560e618a3606bb1949bc99",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": ") ● Carattere da utilizzare: Times New Roman",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": ") ● Carattere da utilizzare: Times New Roman ● Grandezza del carattere: 12",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-conservatorio-di-musica-carlo-gesualdo-da-venosa-potenza-sve",
+   "naziv": "Conservatorio di Musica Carlo Gesualdo da Venosa Potenza",
+   "url": "https://www.conservatoriopotenza.it/wp-content/uploads/2025/08/Norme-redazionali-tesi-di-laurea-Allegato-C.pdf",
+   "naslov": "Norme redazionali tesi di laurea - Allegato C",
+   "sha256": "90d228e5a7533d458dcb5034a540a44405ee620cfcd3a10af0f07343fcbb5fed",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "IMPOSTAZIONE GRAFICA Si consiglia di usare il font Times New Roman",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "IMPOSTAZIONE GRAFICA Si consiglia di usare il font Times New Roman in corpo 12",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-accademia-albertina-delle-belle-arti-sve",
+   "naziv": "Accademia Albertina delle Belle Arti",
+   "url": "https://albertina-academy.it/wp-content/uploads/2024/06/regolamento_tesi.pdf",
+   "naslov": "regolamento_tesi",
+   "sha256": "ede80245eb1f93d154ef3b80891004ed843237ca93ef0d55cfce8e466bfa0c83",
+   "pravila": {},
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Arial",
+       "Calibri"
+      ],
+      "citat": "va giustificato e redatto con un carattere da scegliere preferibilmente tra i seguenti: Arial, Calibri",
+      "mjesto": "stranica 14",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Cambria"
+      ],
+      "citat": "da scegliere preferibilmente tra i seguenti: Arial, Calibri (il font qui utilizzato), Cambria",
+      "mjesto": "stranica 14",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "tra i seguenti: Arial, Calibri (il font qui utilizzato), Cambria, Courier, Times, Times New Roman",
+      "mjesto": "stranica 14",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "it-accademia-di-belle-arti-di-macerata-sve",
+   "naziv": "Accademia di Belle Arti di Macerata",
+   "url": "https://www.abamc.it/images/PDF/regolamenti_tesi/Regolamento_tesi_e_linee_guida_agg_03-02-23.pdf",
+   "naslov": "Regolamento Tesi e linee guida - Agg. 03/02/2023",
+   "sha256": "6ec8edce2607d11b3bab53c9619dad442d4472089b83b6ad003b10a67ff4acc5",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Dimensione: 12 pt",
+     "mjesto": "stranica 13",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "Carattere: Times New Roman",
+      "mjesto": "stranica 13",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Georgia"
+      ],
+      "citat": "Carattere: Times New Roman, Times, Georgia",
+      "mjesto": "stranica 13",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "it-accademia-di-belle-arti-di-macerata-sve",
+   "naziv": "Accademia di Belle Arti di Macerata",
+   "url": "https://www.abamc.it/images/PDF/modulistica_segreteria/tesi/Regolamento%20tesi_signed.pdf",
+   "naslov": "REGOLAMENTO TESI",
+   "sha256": "5d1a9e1b6b78fe0d8b8a79abf0c8a5221a119c8285e66cea5fd8ac45b4ac2269",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Dimensione: 12 pt",
+     "mjesto": "stranica 13",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "Carattere: Times New Roman",
+      "mjesto": "stranica 13",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Georgia"
+      ],
+      "citat": "Carattere: Times New Roman, Times, Georgia",
+      "mjesto": "stranica 13",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "it-accademia-di-belle-arti-di-macerata-sve",
+   "naziv": "Accademia di Belle Arti di Macerata",
+   "url": "https://www.abamc.it/images/PDF/IRM/modulistica_tesi/regolamento%20tesi%20restauro.pdf",
+   "naslov": "Regolamento tesi restauro",
+   "sha256": "2b5bddf5c01fae89c49bf8993ce88a7f9c311b7446c873952b1e5c1b20c1d807",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "it-accademia-di-belle-arti-di-macerata-sve",
+   "naziv": "Accademia di Belle Arti di Macerata",
+   "url": "https://www.abamc.it/images/PDF/cinese/%E8%AE%BA%E6%96%87%E6%8C%87%E5%AF%BC_Guida%20alla%20Tesi.pdf",
+   "naslov": "论文指导_",
+   "sha256": "55e545f93f91da0dbaed1f912cbaf583d66d6ca961760cc6c2b7db056b55530d",
+   "sken": true,
+   "pravila": {},
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "* MAS (RSE: Times New Roman",
+      "mjesto": "stranica 5",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial",
+       "Calibri",
+       "Cambria"
+      ],
+      "citat": "* MAS (RSE: Times New Roman, Garamonga, Arial, Calibri, Cambria",
+      "mjesto": "stranica 5",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "it-universita-degli-studi-di-perugia-dimec",
+   "naziv": "Dipartimento di Medicina e Chirurgia",
+   "url": "https://dimec.unipg.it/files/docs/sezioni/sezione-cdl-tecniche-di-laboratorio-biomedico/guida-tesi-di-laurea-tlb-web.pdf",
+   "naslov": "Guida tesi di laurea",
+   "sha256": "b145056b9779c3ae2193d7c620feb614f8abd70a5cc0ee958f8be639edbe5df2",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "- corpo punti 12",
+     "mjesto": "stranica 19",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "Forma Il testo può essere composto nel seguente modo: - carattere Times New Roman",
+      "mjesto": "stranica 19",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "Forma Il testo può essere composto nel seguente modo: - carattere Times New Roman o Arial",
+      "mjesto": "stranica 19",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial",
+       "Calibri"
+      ],
+      "citat": "❖ Carattere: Scegliere caratteri immediati da leggere come Arial, Calibri",
+      "mjesto": "stranica 23",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Tahoma"
+      ],
+      "citat": "❖ Carattere: Scegliere caratteri immediati da leggere come Arial, Calibri o Tahoma",
+      "mjesto": "stranica 23",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "it-universita-degli-studi-di-perugia-dimec",
+   "naziv": "Dipartimento di Medicina e Chirurgia",
+   "url": "https://dimec.unipg.it/files/docs/sezioni/sezione-cdl-infermieristica-foligno/documenti/guida_elaborazione_tesi_cli_foligno_2024.pdf",
+   "naslov": "BREVE GUIDA ALLA TESI DI LAUREA IN INFERMIERISTICA CLICCA E SCARICA",
+   "sha256": "47558de03f0cf56e4816e121ae4d6e247b6d2753a8a6bf2ddfd7b5f0965140a5",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "✓ Corpo del Testo – 12",
+     "mjesto": "stranica 34",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "sono posti in sequenza continuativa nella stessa pagina ▪ TIPO DI CARATTERE ✓ Arial",
+      "mjesto": "stranica 33",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Calibri"
+      ],
+      "citat": "sono posti in sequenza continuativa nella stessa pagina ▪ TIPO DI CARATTERE ✓ Arial ✓ Calibri",
+      "mjesto": "stranica 33",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Palatino Linotype"
+      ],
+      "citat": "nella stessa pagina ▪ TIPO DI CARATTERE ✓ Arial ✓ Calibri ✓ Franklin Gothic Book ✓ Palatino Linotype",
+      "mjesto": "stranica 33",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "pagina ▪ TIPO DI CARATTERE ✓ Arial ✓ Calibri ✓ Franklin Gothic Book ✓ Palatino Linotype ✓ Times New Roman",
+      "mjesto": "stranica 33",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "it-universita-degli-studi-di-perugia-ing",
+   "naziv": "Dipartimento di Ingegneria",
+   "url": "https://ing.unipg.it/files/docs/sezioni/ingegneria-meccanica/tesi/template_tesi_meccanica_word.docx",
+   "naslov": "Word",
+   "sha256": "8183f9f70c8c08376a7502a7735c50ca2d14106dbf5bd04ba2fd8cbfc24321f2",
+   "pravila": {},
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "Arial invece di Times New Roman",
+      "mjesto": "odlomak 96",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Verdana"
+      ],
+      "citat": "puramente elettronico è probabilmente consigliabile fin dal primo momento l'uso del font Verdana",
+      "mjesto": "odlomak 58",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "Arial",
+      "mjesto": "odlomak 96",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial",
+       "Verdana"
+      ],
+      "citat": "Si richiede infatti di utilizzare font sans serif come Verdana, Arial",
+      "mjesto": "odlomak 49",
+      "nejasno": true
+     }
+    ],
+    "velicina": [
+     {
+      "vrijednost": 11,
+      "citat": "Pieno 11 pt",
+      "mjesto": "odlomak 132",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 12,
+      "citat": "Ad esempio, se state scrivendo contemporaneamente la Tesi con carattere 12 pt",
+      "mjesto": "odlomak 142",
+      "nejasno": true
+     }
+    ]
+   },
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 11,
+    "prored": 1.5,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2,
+     "lijevo": 2,
+     "desno": 2
+    }
+   }
+  },
+  {
+   "id": "it-conservatorio-di-musica-nino-rota-sve",
+   "naziv": "Conservatorio di Musica Nino Rota",
+   "url": "https://conservatoriodimonopoli.org/wp-content/uploads/2023/07/Regolamento_Tesi.pdf",
+   "naslov": "Regolamento_Tesi",
+   "sha256": "0e6740e2d6afb64e6a6f6f0b4a7801efff450baaa4dc1025ad003e9ffd6e359c",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Formati del contenuto: - Il testo va redatto con un editor di testo, con carattere “Times New Roman",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Formati del contenuto: - Il testo va redatto con un editor di testo, con carattere “Times New Roman”, corpo 12",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-di-sassari-sve",
+   "naziv": "Università degli Studi di Sassari",
+   "url": "https://sdr.medicinachirurgia.uniss.it/sites/st03/files/2025-08/_linee_guida_tesi_aggiornate_verbale_7_marzo_2022_frontespizio_2023.docx_0.pdf",
+   "naslov": "Linee Guida _linee_guida_tesi_aggiornate_verbale_7_marzo_2022_frontespizio_2023.docx_0.pdf",
+   "sha256": "e58881491c9fbd2f31044a20ae2832b2b83d6b5b76a949922a283a51a315f984",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "- carattere e interlinea: “Times New Roman",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-di-sassari-ingegneria",
+   "naziv": "Dipartimento di Ingegneria",
+   "url": "https://ingegneria.uniss.it/sites/st12/files/2026-01/template_tesi_uniss.docx",
+   "naslov": "Template per stesura tesi in formato Word template_tesi_uniss.docx",
+   "sha256": "ef94353724d1afef06de1b087faa6cf831b2fb31277f9ec4ca4b10057d25d7dc",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Palatino Linotype"
+     ],
+     "citat": "Per l'intestazione si suggerisce di utilizzare il font Palatino Linotype",
+     "mjesto": "odlomak 85",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 11,
+      "citat": "Per l'intestazione si suggerisce di utilizzare il font Palatino Linotype, 11",
+      "mjesto": "odlomak 85",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 12,
+      "citat": "Sotto Sottosezione: Palatino Linotype, 12 pt",
+      "mjesto": "odlomak 63",
+      "nejasno": true
+     }
+    ]
+   },
+   "izPredloska": null
+  },
+  {
+   "id": "it-libera-universita-internazionale-degli-studi-sociali-guido-c-sve",
+   "naziv": "Libera Università Internazionale degli Studi Sociali Guido Carli",
+   "url": "https://www.luiss.it/en/university/esg/projects-and-areas-focus/guidelines-sustainable-printing-theses-and-documents",
+   "naslov": "Guidelines for sustainable printing of theses and documents - Luiss",
+   "sha256": "f35ee6c5574c9baae41b39bbbcbf0bc55d1c2ccb0cf0d78a299cff40c70e774a",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "without compromising the reading experience (One-sided printing - Format: 29x21 cm (A4) - Font: Century Gothic or Times New Roman - Size: 12",
+     "mjesto": "odlomak 29",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "printing - Format: 29x21 cm (A4) - Font: Century Gothic or Times New Roman - Size: 12 - Line spacing: 1.5",
+     "mjesto": "odlomak 29",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "reading experience (One-sided printing - Format: 29x21 cm (A4) - Font: Century Gothic or Times New Roman",
+      "mjesto": "odlomak 29",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Garamond",
+       "Times New Roman"
+      ],
+      "citat": "Use ink-friendly fonts (such as Century Gothic, Garamond, Times New Roman",
+      "mjesto": "odlomak 31",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "it-universita-degli-studi-di-siena-sve",
+   "naziv": "Università degli Studi di Siena",
+   "url": "https://lingue-comunicazione.unisi.it/sites/cl12/files/mediaroot/allegati/vademecum_prova_finale_5_giugno_2025.pdf",
+   "naslov": "Scarica il Vademecum per la prova finale (ultimo aggiornamento 5 giugno 2025) Vademecum_per_elaborato_finale_LCII (659.95kb) - The file will open in a new windo",
+   "sha256": "625cb647f853e645a36477d36f22e1500ef5e407c3fbe2417dce8512b56e6ba0",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-di-siena-sve",
+   "naziv": "Università degli Studi di Siena",
+   "url": "https://lingue-impresa-sviluppo.unisi.it/sites/cl85/files/mediaroot/allegati/vademecum_elaborato_finale_per_studenti_lims.pdf",
+   "naslov": "Vademecum elaborato finale per studenti LIMS vademecum_elaborato_finale_per_studenti_lims.pdf (216.31kb) - The file will open in a new window",
+   "sha256": "2dc8b11c5907aa901260e5282b5a1d22305b8c1c970650fe930a5e9c609f74ab",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-di-siena-sve",
+   "naziv": "Università degli Studi di Siena",
+   "url": "https://www.unisi.it/sites/default/files/allegati/vademecum_per_elaborato_finale_lcii.pdf",
+   "naslov": "Vademecum elaborato finale per studenti LCII vademecum_per_elaborato_finale_lcii.pdf",
+   "sha256": "bc0e22bbaba412eddfddcbebfe103af34245d7d035fcd1d0144481a88dc3ef03",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-di-siena-sve",
+   "naziv": "Università degli Studi di Siena",
+   "url": "https://www.unisi.it/sites/default/files/allegati/Linee%20guida%20per%20la%20redazione%2C%20la%20valutazione%20e%20la%20discussione%20della%20prova%20finale_sito_CdS%20vecchio%20ordinamento%20quadriennale_D.M.%20509.99.pdf",
+   "naslov": "Linee guida per la redazione, valutazione e la discussione della prova finale per corsi di studio non più attivi Linee guida per la redazione, la valutazione e ",
+   "sha256": "cd2358cbe4c0645b5ccdca25131682f2c9627de65ed6a365ab9e4a33504e3816",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Allegato B 9 Testo Il testo deve avere: - carattere: Times New Roman",
+     "mjesto": "stranica 21",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": "bianco - virgoletta d'apertura < - dato internet con carattere normale, colore nero e corpo 12",
+      "mjesto": "stranica 44",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 11,
+      "citat": "e visualizzate a piè di pagina, l'inizio di ciascuna con rientro prima riga di 0,5, corpo 11",
+      "mjesto": "stranica 28",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "it-universita-degli-studi-di-siena-sve",
+   "naziv": "Università degli Studi di Siena",
+   "url": "https://www.unisi.it/sites/default/files/allegati/Regolamento%20della%20prova%20finale%20dei%20corsi%20di%20laurea%20magistrale.pdf",
+   "naslov": "Regolamento della prova finale dei corsi di laurea magistrale Regolamento della prova finale dei corsi di laurea magistrale.pdf",
+   "sha256": "639ffb36cee5e81232c32584f8fbd89c7e65ccf55840eede1d5780ffe1bb4610",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-di-siena-sve",
+   "naziv": "Università degli Studi di Siena",
+   "url": "https://www.unisi.it/sites/default/files/Regolamento_prova_finale_corsi_laurea_16072018.pdf",
+   "naslov": "Regolamento della prova finale dei corsi di laurea Regolamento_prova_finale_corsi_laurea_16072018.pdf",
+   "sha256": "be47afce6ddb9debcabec2c4720a8a978f7bfe88037e13d8ce73c2441e35b828",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-di-siena-sve",
+   "naziv": "Università degli Studi di Siena",
+   "url": "https://www.dssbc.unisi.it/sites/st03/files/allegatiparagrafo/30-10-2020/regolamento_2020_web-prova_finale_lauree_magistrali.pdf",
+   "naslov": "Regolamento della prova finale dei corsi di laurea magistrale regolamento_2020_web-prova_finale_lauree_magistrali.pdf",
+   "sha256": "150f1ccbeeff0e55adab707d9cae1d457c47eb76ba5dc191a939727a6a1a4f40",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-di-foggia-sve",
+   "naziv": "Università degli Studi di Foggia",
+   "url": "https://www.studiumanistici.unifg.it/sites/st06/files/2022-11/regolamento-prova-finale-corsi-magistrali.pdf",
+   "naslov": "Regolamento regolamento-prova-finale-corsi-magistrali.pdf",
+   "sha256": "174f066b97a8885e0a9bcdb52895e7408355a1ce746eaee9b238cb852b6a4592",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Georgia"
+     ],
+     "citat": "Note: carattere “Georgia",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Testo: carattere “Georgia”, corpo di testo 12",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-di-foggia-sve",
+   "naziv": "Università degli Studi di Foggia",
+   "url": "https://www.studiumanistici.unifg.it/sites/st06/files/2022-02/regolamento-prova-finale-corsi-triennali.pdf",
+   "naslov": "Regolamento regolamento-prova-finale-corsi-triennali.pdf",
+   "sha256": "6e159652850d932d424426da39fef7b08be22588878cf5386ed8d326df9a22f7",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Georgia"
+     ],
+     "citat": "Note: carattere “Georgia",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Testo: carattere “Georgia”, corpo di testo 12",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-di-foggia-sve",
+   "naziv": "Università degli Studi di Foggia",
+   "url": "https://www.giurisprudenza.unifg.it/sites/st02/files/2025-03/regolamento-prova-finale-corsi-triennali_0.pdf",
+   "naslov": "Regolamento regolamento-prova-finale-corsi-triennali_0.pdf",
+   "sha256": "58b1c1169385e434628677f78035fe5117894853be583078b9814e19cd137eec",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Georgia"
+     ],
+     "citat": "Note: carattere “Georgia",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Testo: carattere “Georgia”, corpo di testo 12",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-sapienza-universita-di-roma-coris",
+   "naziv": "Dipartimento di Comunicazione e Ricerca Sociale",
+   "url": "https://coris.web.uniroma1.it/sites/default/files/allegati/LINEE_GUIDA_TESI_MAGISTRALE_1.pdf",
+   "naslov": "Linee guida tesi magistrale Go to: Linee guida tesi magistrale Linee guida tesi magistrale - External link - New window",
+   "sha256": "15ebcb6642503d81ddb3650472ecb26d5535baf533e6f82d2068dce62cd0ccda",
+   "pravila": {},
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "˗ la scelta di un comune carattere tipografico lineare (Times New Roman",
+      "mjesto": "stranica 7",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "˗ la scelta di un comune carattere tipografico lineare (Times New Roman 12 o Arial",
+      "mjesto": "stranica 7",
+      "nejasno": true
+     }
+    ],
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": "˗ la scelta di un comune carattere tipografico lineare (Times New Roman 12",
+      "mjesto": "stranica 7",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 11,
+      "citat": "˗ la scelta di un comune carattere tipografico lineare (Times New Roman 12 o Arial 11",
+      "mjesto": "stranica 7",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "it-sapienza-universita-di-roma-dipfilosofia",
+   "naziv": "Dipartimento di Filosofia",
+   "url": "https://dipfilosofia.web.uniroma1.it/sites/default/files/news/allegati/2026-10/_Norme-redazionali-tesi-versione-11-dicembre.pdf",
+   "naslov": "link al pdf",
+   "sha256": "5a65f9640ba2eba82a4a7c11f059f67968d1aa33f34edf33853a5890e48dca43",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "STESURA DELLA TESI DI LAUREA (L e LM) Il documento va inviato in formato .docx – font: Times New Roman",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "12 pt",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-sapienza-universita-di-roma-disse",
+   "naziv": "Dipartimento di Scienze Sociali ed Economiche",
+   "url": "https://disse.web.uniroma1.it/sites/default/files/Template_tesi_word_2021.doc",
+   "naslov": "testo Word",
+   "sha256": "f1b09b67de93b64c38356b55587b76d6929d14133378c78d17eafb4181e386bb",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Inserire qui il testo in Times New Roman",
+     "mjesto": "odlomak 25",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Inserire qui il testo in Times New Roman 12",
+     "mjesto": "odlomak 25",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-dce",
+   "naziv": "Dipartimento di Comunicazione ed Economia",
+   "url": "https://www.dce.unimore.it/sites/dip03/files/2025-11/Linee%20guida%20per%20stesura%20tesi%20MCI.pdf",
+   "naslov": "Linee guida per stesura tesi MCI Linee guida per stesura tesi MCI.pdf",
+   "sha256": "0cb550d8c960e6191381f4761d10151b4691a0cc8f202c3a0a8527691d0c376f",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Editing Utilizzare le seguenti impostazioni: - Carattere: Times New Roman",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Editing Utilizzare le seguenti impostazioni: - Carattere: Times New Roman 12",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-dce",
+   "naziv": "Dipartimento di Comunicazione ed Economia",
+   "url": "https://www.dce.unimore.it/sites/dip03/files/2025-11/Linee%20guida%20per%20stesura%20tesi%20EDISO.pdf",
+   "naslov": "Linee guida per stesura tesi EDISO Linee guida per stesura tesi EDISO.pdf",
+   "sha256": "f2eced17c09fb95845c2347209d14a0f869e302961ce918235a05930b6ea2355",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Editing Utilizzare le seguenti impostazioni: - Carattere: Times New Roman",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Editing Utilizzare le seguenti impostazioni: - Carattere: Times New Roman 12",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-dce",
+   "naziv": "Dipartimento di Comunicazione ed Economia",
+   "url": "https://www.dce.unimore.it/sites/dip03/files/2025-07/Linee%20guida%20per%20stesura%20tesi%20Analisi%20dei%20Dati%20per%20l%27Impresa%20e%20la%20Finanza.pdf",
+   "naslov": "Linee guida per stesura tesi Analisi dei Dati per l'Impresa e la Finanza Linee guida per stesura tesi Analisi dei Dati per l'Impresa e la Finanza.pdf",
+   "sha256": "d3a173258d5cf5d47a8c99386468b3e3d8b77b391300c99b3a711f6eb7ee22f5",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Editing Utilizzare:  carattere: Times New Roman",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Editing Utilizzare:  carattere: Times New Roman 12",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-dce",
+   "naziv": "Dipartimento di Comunicazione ed Economia",
+   "url": "https://www.dce.unimore.it/sites/dip03/files/2025-02/Linee%20guida%20per%20stesura%20tesi%20PICI.pdf",
+   "naslov": "Linee guida per stesura tesi PICI Linee guida per stesura tesi PICI.pdf",
+   "sha256": "d9288b536635b89b74ef1141f3172f238b4324ebc7baa7ab4c088cd527dfdff8",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Formato del documento o Carattere suggerito: Times New Roman o Arial, dimensione 12",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "Formato del documento o Carattere suggerito: Times New Roman",
+      "mjesto": "stranica 1",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "Formato del documento o Carattere suggerito: Times New Roman o Arial",
+      "mjesto": "stranica 1",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-dce",
+   "naziv": "Dipartimento di Comunicazione ed Economia",
+   "url": "https://www.dce.unimore.it/sites/dip03/files/2024-03/Linee%20guida%20per%20stesura%20tesi%20Scienze%20della%20Comunicazione.pdf",
+   "naslov": "Linee guida per stesura tesi Scienze della Comunicazione Linee guida per stesura tesi Scienze della Comunicazione.pdf",
+   "sha256": "129228a68dc914beb3787f702fd14f1954bd9c7711c5a5ecf09c905a9b3d681c",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "collegato con quello che spiegate nel terzo capitolo) Editing Utilizzare:  carattere: Times New Roman",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "collegato con quello che spiegate nel terzo capitolo) Editing Utilizzare:  carattere: Times New Roman 12",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-dce",
+   "naziv": "Dipartimento di Comunicazione ed Economia",
+   "url": "https://www.dce.unimore.it/sites/dip03/files/2024-03/Linee%20guida%20per%20stesura%20tesi%20Marketing%20e%20Organizzazione%20d%27Impresa.pdf",
+   "naslov": "Linee guida per stesura tesi Marketing e Organizzazione d'Impresa Linee guida per stesura tesi Marketing e Organizzazione d'Impresa.pdf",
+   "sha256": "93a9531939453663b01f0b922975e939bd3a7143af2c89380bf5c6ca1eb14b6b",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Editing Utilizzare:  carattere: Times New Roman",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Editing Utilizzare:  carattere: Times New Roman 12",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-dismi",
+   "naziv": "Dipartimento di Scienze e Metodi dell'Ingegneria",
+   "url": "https://www.dismi.unimore.it/sites/dip09/files/2024-01/Esame%20di%20Laurea%20-%20Norme%20e%20Suggerimenti.pdf",
+   "naslov": "Norme e Suggerimenti per la tesi di laurea Esame di Laurea - Norme e Suggerimenti.pdf",
+   "sha256": "88e2dbf3221cb6fb0b964d028aa48c0e99f6943cf632ae17b42fe08f032bd8dc",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Per il tipo di carattere va bene Times New Roman",
+     "mjesto": "stranica 10",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Per il tipo di carattere va bene Times New Roman con dimensione 12",
+     "mjesto": "stranica 10",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-dscg",
+   "naziv": "Dipartimento di Scienze Chimiche e Geologiche",
+   "url": "https://www.dscg.unimore.it/sites/dip06/files/2026-03/GUIDA%20PER%20LA%20TESI%20DI%20LAUREA%20TRIENNALE%20.pdf",
+   "naslov": "GUIDA PER LA TESI DI LAUREA TRIENNALE GUIDA PER LA TESI DI LAUREA TRIENNALE .pdf",
+   "sha256": "e4814a7958c8de4e9799aacdd8c260c03e600fb99bea07c3a7d0aa759665363c",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Font: Times New Roman",
+     "mjesto": "stranica 5",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Corpo testo: TNR 12",
+     "mjesto": "stranica 5",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-dscg",
+   "naziv": "Dipartimento di Scienze Chimiche e Geologiche",
+   "url": "https://www.dscg.unimore.it/sites/dip06/files/2026-03/GUIDA%20PER%20LA%20TESI%20DI%20LAUREA%20MAGISTRALE%20.pdf",
+   "naslov": "GUIDA PER LA TESI DI LAUREA MAGISTRALE GUIDA PER LA TESI DI LAUREA MAGISTRALE .pdf",
+   "sha256": "009846414a1ed8629db600095817ab72b2cfd21e8c8e703c1b28887ba048b27d",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Font: Times New Roman",
+     "mjesto": "stranica 6",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Corpo testo: TNR 12",
+     "mjesto": "stranica 6",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-dscg",
+   "naziv": "Dipartimento di Scienze Chimiche e Geologiche",
+   "url": "https://www.dscg.unimore.it/sites/dip06/files/2024-02/GUIDA-PER-LA-TESI-DI-LAUREA-pubblicato.pdf",
+   "naslov": "GUIDA-PER-LA-TESI-DI-LAUREA Scienze Nat GUIDA-PER-LA-TESI-DI-LAUREA-pubblicato.pdf",
+   "sha256": "db83d833d9fde0849522b786d99cb1fce97032819c121a7a992d3810c1dc99ec",
+   "pravila": {},
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "Utilizzi un carattere ben leggibile (Arial",
+      "mjesto": "stranica 3",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Cambria"
+      ],
+      "citat": "Utilizzi un carattere ben leggibile (Arial, Times, Cambria",
+      "mjesto": "stranica 3",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-dslc",
+   "naziv": "Dipartimento di Studi Linguistici e Culturali",
+   "url": "https://www.dslc.unimore.it/en/education/graduation/thesis-writing-masters-degree",
+   "naslov": "Thesis - master's degree | Department of Studies on Language and Culture",
+   "sha256": "bfedb624b32b94fc332f7ec511c6f14d21ab2b3b98cb94c90e57d1587bed1d0f",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Times New Roman",
+     "mjesto": "odlomak 99",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "font size: 12",
+     "mjesto": "odlomak 100",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "line spacing no greater than 1.5",
+     "mjesto": "odlomak 101",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-fim",
+   "naziv": "Dipartimento di Scienze Fisiche, Informatiche e Matematiche",
+   "url": "https://www.fim.unimore.it/en/education/teaching-activities/graduation/thesis-writing",
+   "naslov": "Thesis writing | Department of Physics, Informatics and Mathematics",
+   "sha256": "1ba43f9252ed2230960fbc8597fc69b0f209a05cb106b2e4da19a1d09eb99019",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Times New Roman",
+     "mjesto": "odlomak 111",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "font size 12",
+     "mjesto": "odlomak 112",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-giurisprudenza",
+   "naziv": "Dipartimento di Giurisprudenza",
+   "url": "https://www.giurisprudenza.unimore.it/sites/dip10/files/2026-07/LINEE%20GUIDA%20PER%20LA%20TESI%20DI%20LAUREA_def.pdf",
+   "naslov": "LINEE GUIDA PER LA TESI DI LAUREA LINEE GUIDA PER LA TESI DI LAUREA_def.pdf",
+   "sha256": "414ffa36a24a3d30d0435c155a848aa93d251d18293b6c34ca5570c7e12c3141",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "o titolo del capitolo: Times New Roman",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "essere formattato secondo i seguenti criteri: o carattere Times New Roman, dimensione 12",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-pontificia-universita-della-santa-croce-sve",
+   "naziv": "Pontificia Università della Santa Croce",
+   "url": "https://unisantacroce.it/sites/default/files/segreteria/moduli/Norme%20Tesi%20Licenza%20e%20Dottorato%20PUSC-1.pdf",
+   "naslov": "Norme Tesi Licenza e Dottorato",
+   "sha256": "a791f11b1265539ffc6635f36412002f8d51339d979bfc687033e77862b13b1c",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Corpo del testo Font: Times New Roman",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": "Corpo 12",
+      "mjesto": "stranica 2",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 11,
+      "citat": "Le citazioni lunghe (solitamente più di tre righe) vanno dis�nte dal corpo del testo nel modo seguente: corpo 11",
+      "mjesto": "stranica 2",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "it-universita-degli-studi-di-parma-gspi",
+   "naziv": "Dipartimento di Giurisprudenza, Studî Politici e Internazionali",
+   "url": "https://gspi.unipr.it/en/didattica/esami-di-laurea/tesi",
+   "naslov": "Thesis (Guidelines and Template) | Department of Law, Politics and International Studies",
+   "sha256": "c23b98c9a903f2ea526c29074562051c50be3bd3e8b7c3b257d77659e126a56f",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Font size should be 11",
+     "mjesto": "odlomak 79"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-di-parma-saf",
+   "naziv": "Dipartimento di Scienze degli Alimenti e del Farmaco",
+   "url": "https://saf.unipr.it/sites/saf/files/2025-08/allegato_1_-_linee_guida_per_la_scrittura_della_tesi_sta_lm_-_2025-2026_e_successivi_0.pdf",
+   "naslov": "PDF ALLEGATO 1 - LINEE GUIDA PER SCRITTURA DELLA TESI STA-LM 2025-2026 E SUCCESSIVI File PDF",
+   "sha256": "2e90c1cae26ce6d204144fc401d6ac51cae8c057f31d4932a54f8d2431922c13",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-della-campania-luigi-vanvitelli-letterebeniculturali",
+   "naziv": "Dipartimento di Lettere e Beni Culturali",
+   "url": "https://www.letterebeniculturali.unicampania.it/images/vademecum_dottorato_ita.pdf",
+   "naslov": "Vademecum per dottorande/i",
+   "sha256": "98faa9fa8db1f261a210c01817c0f4bae3bb9b31608150d53a7a690b722dd66e",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-della-campania-luigi-vanvitelli-psicologia",
+   "naziv": "Dipartimento di Psicologia",
+   "url": "https://www.psicologia.unicampania.it/images/didattica/sedute_laurea/Norme_generali_stesura_tesi_di_laurea.pdf",
+   "naslov": "NORME GENERALI PER LA STESURA DELLA TESI DI LAUREA",
+   "sha256": "d8306c265a7c0e05726100429cd201d259cf85effbcf171c65289fb816e04ded",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "utilizzare il carattere Times New Roman",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-di-bergamo-sve",
+   "naziv": "Università degli Studi di Bergamo",
+   "url": "https://dsus.unibg.it/sites/dip07/files/media/documents/2026-04-01/linee_guida_tesi_triennale_in_scienze_psicologiche_riv.pdf",
+   "naslov": "Linee guida tesi triennale in Scienze psicologiche linee_guida_tesi_triennale_in_scienze_psicologiche_riv.pdf",
+   "sha256": "129c948ec1bb03cf8d97f9fcac3a4d630c251871a515ac3126ef6b72914464ba",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Carattere: Times New Roman",
+     "mjesto": "stranica 7",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Carattere: Times New Roman o Courier o analogo • Dimensione del testo: 12",
+     "mjesto": "stranica 7",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-di-bergamo-sve",
+   "naziv": "Università degli Studi di Bergamo",
+   "url": "https://dsus.unibg.it/sites/dip07/files/media/documents/2026-04-01/linee_guida_tesi_magistrale_in_psicologia_clinica_riv%20%281%29.pdf",
+   "naslov": "Linee guida tesi magistrale in Psicologia clinica linee_guida_tesi_magistrale_in_psicologia_clinica_riv (1).pdf",
+   "sha256": "b298cea858d2694f2209613371abe3deaf7deaec814b583ee6131d4fc2844571",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Regole tipografiche e impaginazione Interlinea: 1,5 righe Carattere: Times New Roman",
+     "mjesto": "stranica 17",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Regole tipografiche e impaginazione Interlinea: 1,5 righe Carattere: Times New Roman Dimensione del testo: 12",
+     "mjesto": "stranica 17",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-di-bergamo-sve",
+   "naziv": "Università degli Studi di Bergamo",
+   "url": "https://ls-eadap.unibg.it/sites/cl29/files/guidelines_for_master_thesis_003.pdf",
+   "naslov": "Comprehensive writing guide for a master thesis.pdf",
+   "sha256": "2ef8c5beab22ee5abb42d32023b1f86aacbf3e9f0d94c9190c4eebd94c5535d5",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Formatting - Format: A4 - Recommended font: Times, Times New Roman",
+     "mjesto": "stranica 28",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Preferably use justified texts - Margins: 3 cm above, below and on the sides - Line spacing 1.5",
+     "mjesto": "stranica 28"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-di-bergamo-sve",
+   "naziv": "Università degli Studi di Bergamo",
+   "url": "https://www.unibg.it/sites/default/files/media/documents/2023-02-28/Linee%20guida%20tesi%20laurea%20triennale%20e%20magistrale%20DSE_versione%20del%2013.12.22.pdf",
+   "naslov": "Linee guida stesura tesi rev dic 22 Linee guida tesi laurea triennale e magistrale DSE_versione del 13.12.22.pdf",
+   "sha256": "73a964c7ad110621c079c7412112d94cc1cf7e268fe89f99f7696bc896859376",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Europea, 2013 4.4 Indicazioni tipografiche Formato: A4 Carattere consigliato: Times, Times New Roman",
+     "mjesto": "stranica 12",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "e ricorrere a corsivo, grassetto o sottolineato solo dove è strettamente necessario Corpo: 12",
+     "mjesto": "stranica 12",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-di-bergamo-sve",
+   "naziv": "Università degli Studi di Bergamo",
+   "url": "https://www.unibg.it/sites/default/files/media/documents/2023-02-28/Linee%20guida%20tesi%20laurea%20triennale%20e%20magistrale%20DipSA_versione%20del%2012.12.22_vc_cv%20-%20def.pdf",
+   "naslov": "Linee guida stesura tesi rev dic 22 Linee guida tesi laurea triennale e magistrale DipSA_versione del 12.12.22_vc_cv - def.pdf",
+   "sha256": "7168bc1bd4e38c3ecbfcbb866fc4fb9d9ae09ade89d43e6576ca20d0cb0b823c",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Europea, 2013 4.4 Indicazioni tipografiche Formato: A4 Carattere consigliato: Times, Times New Roman",
+     "mjesto": "stranica 12",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "e ricorrere a corsivo, grassetto o sottolineato solo dove è strettamente necessario Corpo: 12",
+     "mjesto": "stranica 12",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-di-bergamo-sve",
+   "naziv": "Università degli Studi di Bergamo",
+   "url": "https://dse.unibg.it/sites/dip08/files/media/documents/2026-04-01/linee_guida_tesi_laurea_triennale_e_magistrale_dse_versione_del_20.6.2023.pdf",
+   "naslov": "Linee guida stesura tesi rev giu 23 linee_guida_tesi_laurea_triennale_e_magistrale_dse_versione_del_20.6.2023.pdf",
+   "sha256": "9ff8cddbab555b743e9fb922501ec6ea19b31c8b1325186c0f9aba6181c13ccb",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Europea, 2013 4.4 Indicazioni tipografiche Formato: A4 Carattere consigliato: Times, Times New Roman",
+     "mjesto": "stranica 12",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "e ricorrere a corsivo, grassetto o sottolineato solo dove è strettamente necessario Corpo: 12",
+     "mjesto": "stranica 12",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-di-roma-tor-vergata-sve",
+   "naziv": "Università degli Studi di Roma Tor Vergata",
+   "url": "https://www-2020.dottoratostudicomparati.uniroma2.it/wp-content/uploads/2014/07/NORME-PER-LA-STESURA-DEL-PROGETTO-DI-RICERCA-E-DELLA-TESI-DI-DOTTORATO.pdf",
+   "naslov": "Norme per la compilazione dei testi",
+   "sha256": "741045faba638f719eacfe5bf0c1bfbd0db5f474caf8b6083fc2b000999e9fb7",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "prima riga» disattivato, spazio prima 5 pt, spazio dopo 10 pt, interlinea singolo, font Times New Roman",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "prima riga» disattivato, spazio prima 5 pt, spazio dopo 10 pt, interlinea singolo, font Times New Roman, corpo 12",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-di-roma-tor-vergata-sve",
+   "naziv": "Università degli Studi di Roma Tor Vergata",
+   "url": "https://www-2020.dottoratostudicomparati.uniroma2.it/wp-content/uploads/2014/07/NORME-PER-LA-STESURA-DEL-PROGETTO-DI-RICERCA-E-DELLA-TESI-DI-DOTTORATO-2014.pdf",
+   "naslov": "norme per la compilazione dei testi",
+   "sha256": "b3c917b730fe932ab33b1e06ff2a7c4fcd71236989cd2a8aef51007d19ef9cf2",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "prima riga» disattivato, spazio prima 5 pt, spazio dopo 10 pt, interlinea singolo, font Times New Roman",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "prima riga» disattivato, spazio prima 5 pt, spazio dopo 10 pt, interlinea singolo, font Times New Roman, corpo 12",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-new-york-university-florence-sve",
+   "naziv": "New York University Florence",
+   "url": "https://steinhardt.nyu.edu/current-students/doctoral-studies/proposal-and-dissertation-policies-and-guidelines",
+   "naslov": "Proposal and Dissertation Policies and Guidelines | NYU Steinhardt",
+   "sha256": "ce649c977e9f9137dd2bab45ae5a3570bbf57451cf6e151ba5e190ba0c9553ec",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-di-brescia-corsi",
+   "naziv": "Scuola di Specializzazione Professioni Legali",
+   "url": "https://corsi.unibs.it/sites/cdl/files/2023-02/Linee%20guida_redazione%20tesi_Scienze%20Motorie.pdf",
+   "naslov": "Linee guida per la preparazione della tesi di laurea in Scienze Motorie",
+   "sha256": "6689dd44a0b39bdfe605b915a8ce33f7e681a45fc260174573047f77b909d216",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "righe (interlinea 1.5), utilizzando un carattere usuale (ad es Times New Roman corpo 12, Arial corpo 12",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "pagine, ciascuna di 23-25 righe (interlinea 1.5), utilizzando un carattere usuale (ad es Times New Roman",
+      "mjesto": "stranica 1",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "righe (interlinea 1.5), utilizzando un carattere usuale (ad es Times New Roman corpo 12, Arial",
+      "mjesto": "stranica 1",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "it-universita-della-calabria-sve",
+   "naziv": "Università della Calabria",
+   "url": "https://www.unical.it/media/publications_attachments/22388/Linee_Guida_relative_alla_stesura_della_tesi_di_laurea_LM38.pdf",
+   "naslov": "Linee Guida per la stesura della Tesi di Laurea Magistrale in Lingue per la Comunicazione Internazionale",
+   "sha256": "c5b02e9ad0acc486e3bdec1391478d94166f3d96d8116e70acda1cf5fb839f41",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Times New Roman",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "- utilizzare Times New Roman 12",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-della-calabria-sve",
+   "naziv": "Università della Calabria",
+   "url": "https://www.unical.it/media/publications_attachments/14160/Norme_redazionali_elaborato_finale_CdS_Mediazione_Linguistica_1.pdf",
+   "naslov": "Norme redazionali elaborato finale CdS Mediazione Linguistica",
+   "sha256": "ff249836bb5505e6837499e569597ec578b471f7fbe08eaec9f3f9476aeb9df0",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Times New Roman",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "- utilizzare Times New Roman 12",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-conservatorio-di-musica-girolamo-frescobaldi-sve",
+   "naziv": "Conservatorio di Musica Girolamo Frescobaldi",
+   "url": "https://www.conservatorioferrara.it/index.php/features/info-gen/modulistica/132-modulistica-corsi-accademici/136-modulistica-laureandi?download=1128:indicazioni-prova-finale-e-tesi-accademici",
+   "naslov": "Indicazioni prova finale e tesi accademici",
+   "sha256": "e4c91692f8d00c5fdef579a6ce0392e86f1deab73fb843bb2d0ad7403ab41490",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Per quelle più lunghe si utilizzerà il carattere Times New Roman",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Caratteri: Times New Roman corpo 12",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-della-valle-d-aosta-sve",
+   "naziv": "Università della Valle d'Aosta",
+   "url": "https://www.univda.it/wp-content/uploads/2026/07/Linee-guida-stesura-tesi-504-KB.pdf",
+   "naslov": "Linee guida stesura tesi (504 KB)",
+   "sha256": "4041a730d20b4c49ce8e49aad8aff136a6b461cb8f0bf76fbda450ef7da23054",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "devono essere numerate in basso al centro, anche per esse è previsto l’uso del font Times New Roman",
+     "mjesto": "stranica 5",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Le pagine devono essere numerate in basso al centro, anche per esse è previsto l’uso del font Times New Roman 12",
+     "mjesto": "stranica 5",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-di-catania-dei",
+   "naziv": "Dipartimento di Economia e Impresa",
+   "url": "https://www.dei.unict.it/sites/default/files/files/Linee%20guida%20prova%20finale%20L_allegato%201.pdf",
+   "naslov": "Allegato 1 - Indicazioni per lo svolgimento dell'elaborato",
+   "sha256": "9953212cfb77403aa75e0fcb591647057ccdd75ec7974ce251e5463d78dc554c",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "carattere 12pt",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-di-catania-disfor",
+   "naziv": "Dipartimento di Scienze della Formazione",
+   "url": "https://www.disfor.unict.it/sites/default/files/files/TESI_%20istruzioni%20per%20l'uso(1)%20(1)(1).doc",
+   "naslov": "Tesi: istruzioni per l'uso. Note del prof. S. Di Nuovo (file scaricabile)",
+   "sha256": "e2a2e4793cf21d34bc1b9e7c6eb9b0ef03d64d7e08d8abd661bd1c47c4c2ea05",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Personalmente consiglio un carattere non troppo grande (Times New Roman",
+     "mjesto": "odlomak 30",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Personalmente consiglio un carattere non troppo grande (Times New Roman corpo 12",
+     "mjesto": "odlomak 30",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-di-catania-dsps",
+   "naziv": "Dipartimento di Scienze politiche e sociali",
+   "url": "https://www.dsps.unict.it/sites/default/files/files/Regolamento%20per%20gli%20studi%20di%20dottorato%20di%20ricerca%20emanato%20con%20DR%202788-2013%20e%20modificato%20con%20DR%2083-2016%20(valido%20a%20partire%20dal%20XXIX%20ciclo).pdf",
+   "naslov": "Regolamento dottorati - D.R.2788 - 2013 e modificato con D.R.83 del 14 gennaio 2016",
+   "sha256": "236886c2ef0cb280607458ac4cc0fe044528bb387476d3e84a11c70830c56f8e",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-di-pisa-cfs",
+   "naziv": "Dipartimento di Civilta' e Forme del Sapere",
+   "url": "https://www.cfs.unipi.it/wp-content/uploads/2022/01/Guida-La-tesi-di-laurea-triennale-in-storia.pdf",
+   "naslov": "Guida – La tesi di laurea triennale in storia",
+   "sha256": "de69728acddf1599118baed942379c20c486676170cbf59d394e3cb0b02bf616",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Garamond",
+      "Times New Roman"
+     ],
+     "citat": "Il consiglio è comunque quello di optare per un carattere chiaro (Times New Roman, Garamond, Arial",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Il consiglio è comunque quello di optare per un carattere chiaro (Times New Roman, Garamond, Arial), con dimensioni di 12",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-di-pisa-cfs",
+   "naziv": "Dipartimento di Civilta' e Forme del Sapere",
+   "url": "https://www.cfs.unipi.it/wp-content/uploads/2018/05/CDS-FIL-Norme-Redazione-Tesi.pdf",
+   "naslov": "Norme redazionali",
+   "sha256": "fb5bedfde8623ba54ec5ad00d2fc83ed6b880c431643f6b2f06d55b4c46f32a6",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-di-pisa-cfs",
+   "naziv": "Dipartimento di Civilta' e Forme del Sapere",
+   "url": "https://www.cfs.unipi.it/wp-content/uploads/2026/11/Regolamento-prova-finale-StArt_13-11-2026_def.pdf",
+   "naslov": "Regolamento del corso di studi per la tesi magistrale",
+   "sha256": "10e2be185b3b21e63718f43bcf0273009140ecfade5e5dd90b9bcfacfcd5822e",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Carattere: il font preferibile è il Times New Roman",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-di-pisa-dst",
+   "naziv": "Dipartimento di Scienze della Terra",
+   "url": "https://www.dst.unipi.it/esami-wge-lm/item/download/3708_004b64c8c1d824c7db528eaef5eec165.html",
+   "naslov": "linee guida per la scrittura della Tesi",
+   "sha256": "3e15b41ba5dee2a867ccbb1e0af41212f493ced62e5fc1709645b6f667efbcce",
+   "pravila": {},
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Calibri"
+      ],
+      "citat": "Caratteri tipografici consigliati: Calibri",
+      "mjesto": "stranica 1",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "Caratteri tipografici consigliati: Calibri (ben leggibile), Times New Roman",
+      "mjesto": "stranica 1",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "it-universita-di-pisa-dst",
+   "naziv": "Dipartimento di Scienze della Terra",
+   "url": "https://www.dst.unipi.it/esami-wge-lm/item/download/3609_fc7751baa6571317960982badfb228e2.html",
+   "naslov": "linee guida per la presentazione orale della Tesi",
+   "sha256": "6cb4efbffe0a2cf53229ac2422c6571c59f00a21c34dabd38b0810cdb0a6dcc9",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Aptos",
+      "Calibri",
+      "Helvetica"
+     ],
+     "citat": "tipografici: il tipo è a scelta, ma sono consigliati caratteri senza grazie come Helvetica, Aptos, Calibri",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-conservatorio-di-verona-evaristo-felice-dall-abaco-sve",
+   "naziv": "Conservatorio di Verona Evaristo Felice Dall Abaco",
+   "url": "https://www.conservatorioverona.it/_upload/_allegato/1680115142.7_78.Guida-stesura-tesi-musicoterapia.pdf",
+   "naslov": "Guida alla stesura della tesi per Musicoterapia",
+   "sha256": "629c321b9dc2883fb34b3457be40cf7311960dfcee999d5460219d00a3a3d328",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Vedi FAC SIMILE al termine della dispensa Carattere: Times New Roman",
+     "mjesto": "stranica 7",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "con Iniziali Maiuscole Qui scrivete I vostri contenuti con carattere TIME NEW ROMAN 12 pt",
+     "mjesto": "stranica 24",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-conservatorio-di-musica-lucio-campiani-sve",
+   "naziv": "Conservatorio di Musica \"Lucio Campiani\"",
+   "url": "https://www.conservatoriomantova.com/media/file/pagine/84/linee_guida_per_la_redazione_della_tesi.pdf",
+   "naslov": "Linee guida redazione Tesi.pdf",
+   "sha256": "f1b709fee704ee7e3ad26696227ed0a7416160dd223bf3fe85076404f299c50b",
+   "pravila": {},
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "consigliati per una migliore leggibilità del testo: Arial, Calibri, Courier, Times New Roman",
+      "mjesto": "stranica 2",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial",
+       "Calibri"
+      ],
+      "citat": "alcuni font sono particolarmente consigliati per una migliore leggibilità del testo: Arial, Calibri",
+      "mjesto": "stranica 2",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Garamond"
+      ],
+      "citat": "o per la loro eleganza (Garamond",
+      "mjesto": "stranica 2",
+      "nejasno": true
+     }
+    ],
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": "di pagina progressiva per l’intero elaborato, a piè di pagina, al centro ed in corpo 12",
+      "mjesto": "stranica 2",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 11,
+      "citat": "speciale (nessuno), menù carattere: dimensione 11 pt",
+      "mjesto": "stranica 3",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "it-universita-degli-studi-di-lecce-matfis",
+   "naziv": "Dipartimento di Matematica e Fisica - Università del Salento",
+   "url": "https://www.matfis.unisalento.it/documents/3563214/0/Istruzioni+format+tesi.pdf/ffdd0644-8c46-a60b-1c79-2fa5ee4bc6a0",
+   "naslov": "format tesi - istruzioni",
+   "sha256": "b4e57eaddd58f1e8dde9b9f19448097067ca943d994003998184aefe174ea707",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-di-lecce-scienzeumanesociali",
+   "naziv": "Dipartimento di Scienze Umane e Sociali - Università del Salento",
+   "url": "https://www.scienzeumanesociali.unisalento.it/documents/1356337/3220344/RegolamentoProvaFinale_2022+%281%29.pdf/fd9fe1ce-c01a-87ae-2c4b-ffec2585a662",
+   "naslov": "Regolamento generale per la prova finale Regolamento generale per la prova finale Risorsa correlata Regolamento generale per la prova finale",
+   "sha256": "9b5e812310964667203b90add13bf89638e79d4e73f5378c5e7c44b99ee2d479",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "- Formato note a piè di pagina Times New Roman",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "- Formato carattere: Times New Roman 12",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-di-lecce-scienzeumanesociali",
+   "naziv": "Dipartimento di Scienze Umane e Sociali - Università del Salento",
+   "url": "https://www.scienzeumanesociali.unisalento.it/documents/1356337/18269165/Regolamento_tesi_SFP_giugno_2023.pdf/e2464652-f3eb-35f2-1b21-e00d6fa710f2",
+   "naslov": "Regolamento generale per la prova finale Regolamento generale per la prova finale Documento allegato Regolamento generale per la prova finale",
+   "sha256": "75d13421c87a969d75b03de171fa280a23ffc8f8ca41839a971253261b17998f",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Indicazioni sul formato: Times New Roman",
+     "mjesto": "stranica 5",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Indicazioni sul formato: Times New Roman carattere 12",
+     "mjesto": "stranica 5",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-lum-giuseppe-degennaro-sve",
+   "naziv": "Università LUM Giuseppe Degennaro",
+   "url": "https://www.lum.it/wp-content/uploads/2025/12/Linee_Guida_Tesi_Medicina_LUM.docx-Linee_Guida_Tesi_Medicina_LUM.docx-1.pdf",
+   "naslov": "Linee_Guida_Tesi_Medicina_LUM.docx – Linee_Guida_Tesi_Medicina_LUM.docx-1",
+   "sha256": "2a312d44e186cf6a8f897f1af5b2fce849ca1114df59080d4ea352acdf2e0eb4",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Times New Roman"
+     ],
+     "citat": "Requisiti di formattazione - Pagina formato A4, carattere Times New Roman/Arial",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Requisiti di formattazione - Pagina formato A4, carattere Times New Roman/Arial o equivalenti, 11",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-lum-giuseppe-degennaro-sve",
+   "naziv": "Università LUM Giuseppe Degennaro",
+   "url": "https://www.lum.it/wp-content/uploads/2024/10/Norme-editoriali-per-tesi_-def.pdf",
+   "naslov": "Norme editoriali per tesi_ def",
+   "sha256": "6e609f395330ee5accd950d1204583971cef9867f781816d3c478b377e5354ab",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Corpo della tesi (Times New Roman",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Corpo della tesi (Times New Roman, pt 12",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-lum-giuseppe-degennaro-sve",
+   "naziv": "Università LUM Giuseppe Degennaro",
+   "url": "https://www.lum.it/wp-content/uploads/2024/04/Linee-guida-compilazione-tesi-di-laurea-14-aprile-2024-1.pdf",
+   "naslov": "Linee guida compilazione tesi di laurea 14 aprile 2024 (1)",
+   "sha256": "cbe30ca29e56a225f6485d81026facdc83fdf553f339bad7947bc8905314b6ac",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "La tesi deve essere necessariamente corredata di note a piè di pagina: - Carattere: times new roman",
+     "mjesto": "stranica 6",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-di-roma-foro-italico-sve",
+   "naziv": "Università degli Studi di Roma Foro italico",
+   "url": "https://www.uniroma4.it/wp-content/uploads/2025/03/Linee-Guida-per-la-stesura-della-tesi-di-laurea-di-II-livello-edizione-2025.pdf",
+   "naslov": "Linee guida per la stesura della tesi di laurea",
+   "sha256": "d99be197bb4d883aff2297889f2dae7dd064e1ab39dad5bde914f69d5c8eb8f2",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "I caratteri suggeriti sono Arial e Times New Roman, corpo 12",
+     "mjesto": "stranica 9",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "I caratteri suggeriti sono Arial",
+      "mjesto": "stranica 9",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "I caratteri suggeriti sono Arial e Times New Roman",
+      "mjesto": "stranica 9",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "it-universita-degli-studi-della-tuscia-sve",
+   "naziv": "Università degli Studi della Tuscia",
+   "url": "https://www.unitus.it/wp-content/uploads/2026/02/Linee_guida_la-tesi_laurea_LM-91-.pdf",
+   "naslov": "Linee_guida_la tesi_laurea_LM-91",
+   "sha256": "4c8b0bb33b3d00961e3fc923b93c0ff3cba44c4690380acdcbfb8b27e4658d6c",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "studentessa in modo standardizzato: - dimensioni: tra 80 e 200 pagine - caratteri di tipo Times New Roman",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "studentessa in modo standardizzato: - dimensioni: tra 80 e 200 pagine - caratteri di tipo Times New Roman, corpo del testo 12",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-della-tuscia-sve",
+   "naziv": "Università degli Studi della Tuscia",
+   "url": "https://www.unitus.it/wp-content/uploads/2025/12/Formato-tesi-e-norme-redazionali.pdf",
+   "naslov": "Formato-tesi-e-norme-redazionali",
+   "sha256": "3e29c23ada088f7dbb69ea4c6700562625384a2ee3c6102e8502101d3138446e",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "carattere: Times New Roman",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-della-tuscia-sve",
+   "naziv": "Università degli Studi della Tuscia",
+   "url": "https://www.unitus.it/wp-content/uploads/2025/12/Formato-tesi-e-norme-redazionali-1.pdf",
+   "naslov": "Formato-tesi-e-norme-redazionali",
+   "sha256": "22edd39c9525f4914046812af34b66200fe634bd52bf9d7a69781fa671b93d72",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "carattere: Times New Roman",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-della-tuscia-sve",
+   "naziv": "Università degli Studi della Tuscia",
+   "url": "https://www.unitus.it/wp-content/uploads/2025/12/THESIS-FORMAT-AND-EDITORIAL-GUIDELINES.pdf",
+   "naslov": "Thesis format and editorial giudelines",
+   "sha256": "0e1880a74440109aaca3634f037b879f7a5900737eb75cc31c7f3d8f9ff8eb98",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Font: Times New Roman",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Line spacing: 1.5",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-della-tuscia-sve",
+   "naziv": "Università degli Studi della Tuscia",
+   "url": "https://www.unitus.it/wp-content/uploads/2023/12/Tesi-Lingue-Modello-modificabile.doc",
+   "naslov": "Modello tesi (modificabile)",
+   "sha256": "f98245fcc396d8db4214f81b36923507fcdcf067a33be4b59e46e8815466a405",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Garamond"
+     ],
+     "citat": "Per la formattazione delle note a piè di pagina si deve usare Garamond",
+     "mjesto": "odlomak 62",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Per la formattazione delle note a piè di pagina si deve usare Garamond 12",
+     "mjesto": "odlomak 62",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-della-tuscia-sve",
+   "naziv": "Università degli Studi della Tuscia",
+   "url": "https://www.unitus.it/wp-content/uploads/2025/11/MODELLO-PER-LA-STESURA-TESI-DIKE.pdf",
+   "naslov": "Modello",
+   "sha256": "28e934a94e944bda62ce7991cc4f2fc430fe0c6ee32930c42d0f7d8eaf84c35d",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "per le note a piè di pagina si può usare Garamond corpo 12",
+     "mjesto": "stranica 7",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Garamond"
+      ],
+      "citat": "in generale, visto che per il testo si usa un font con “grazie” (Garamond",
+      "mjesto": "stranica 9",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "Arial",
+      "mjesto": "stranica 9",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "it-universita-degli-studi-della-tuscia-sve",
+   "naziv": "Università degli Studi della Tuscia",
+   "url": "https://www.unitus.it/wp-content/uploads/2025/11/MODELLO-PER-LA-STESURA-TESI-DIKE.doc",
+   "naslov": "Modello stesura tesi",
+   "sha256": "7e3a5499147dd6c4beb88e36dc96d79d238612acaa41b8fd61fed8ba1a5f7aeb",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "per le note a piè di pagina si può usare Garamond corpo 12",
+     "mjesto": "odlomak 53",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Garamond"
+      ],
+      "citat": "in generale, visto che per il testo si usa un font con \"grazie\" (Garamond",
+      "mjesto": "odlomak 62",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "Arial",
+      "mjesto": "odlomak 62",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "it-universita-degli-studi-della-tuscia-sve",
+   "naziv": "Università degli Studi della Tuscia",
+   "url": "https://www.unitus.it/wp-content/uploads/2023/09/Modello-riferimento-tesi-LMR-02.pdf",
+   "naslov": "Norme e indicazioni per la stesura della tesi di laurea LMR/02",
+   "sha256": "35a689dfb5e1d10cee9265b233371efabc07837b50b2f44d4988e04920e17b21",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "1 Per le note usare il carattere Garamond corpo 12",
+     "mjesto": "stranica 16",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Garamond"
+      ],
+      "citat": "1 Per le note usare il carattere Garamond",
+      "mjesto": "stranica 16",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "si usa un font con grazie (Garamond), per i titoli puoi utilizzare un font bastoni (come Arial",
+      "mjesto": "stranica 8",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Verdana"
+      ],
+      "citat": "un font con grazie (Garamond), per i titoli puoi utilizzare un font bastoni (come Arial o Verdana",
+      "mjesto": "stranica 8",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "it-universita-degli-studi-della-basilicata-diing",
+   "naziv": "Dipartimento di Ingegneria (DiING)",
+   "url": "https://diing.unibas.it/site/home/info/modulistica-per-studenti/documento26039386.html",
+   "naslov": "Informativa sulle norme regolamentari per le prove finali di Laurea, Laurea Magistrale e Specialistica, Laurea v.o.",
+   "sha256": "9307af1766f05e58740f550e3d0c4547c1ef4a84e236ccf9b5fbd05276117d71",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Garamond"
+     ],
+     "citat": "11, interlinea singola) Titolo della Tesi (Garamond",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "degli elaborati di tesi (1) - Numero pagine: 30 – 40 pagine - Dimensione carattere: 12 pt",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-della-basilicata-diss",
+   "naziv": "Dipartimento di Scienze della Salute (DiSS)",
+   "url": "https://diss.unibas.it/site/home/didattica/modulistica-per-studenti/documento27052012.html",
+   "naslov": "redazione della Tesi",
+   "sha256": "a394b43db5a0a770272f66a96e0da05f8f085e7c609dd72147fbde760140a184",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "orizzontale Margini: 2,5 cm su tutti i lati b) Font e dimensioni Carattere: Times New Roman",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "orizzontale Margini: 2,5 cm su tutti i lati b) Font e dimensioni Carattere: Times New Roman o equivalente Dimensione del testo: 12",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-della-basilicata-diss",
+   "naziv": "Dipartimento di Scienze della Salute (DiSS)",
+   "url": "https://diss.unibas.it/site/home/didattica/modulistica-per-studenti/documento27047094.html",
+   "naslov": "redazione della Tesi",
+   "sha256": "9653f42a9bfd88cc98098606f2f465b44652268702b6c9cc4d2747316af74063",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "su tutti i lati (superiore, inferiore, destro, sinistro) b) Font e dimensioni Carattere: Times New Roman",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "su tutti i lati (superiore, inferiore, destro, sinistro) b) Font e dimensioni Carattere: Times New Roman o equivalente Dimensione del testo: 12",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-della-basilicata-diuss",
+   "naziv": "Dipartimento per l'Innovazione Umanistica, Scientifica e Sociale (DiUSS)",
+   "url": "https://diuss.unibas.it/site/home/offerta-formativa/offerta-didattica/documento31047052.html",
+   "naslov": "Linee guida per l'elaborato finale Scarica Linee guida per l'elaborato finale",
+   "sha256": "dc61c366877fb7c8b26d2e12fd69eab2e3d7f19a196044b5698944313c2f6765",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Calibri"
+     ],
+     "citat": "interlinea 1,5 note a piè di pagina: formato Calibri",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-della-basilicata-diuss",
+   "naziv": "Dipartimento per l'Innovazione Umanistica, Scientifica e Sociale (DiUSS)",
+   "url": "https://diuss.unibas.it/site/home/offerta-formativa/offerta-didattica/documento31047005.html",
+   "naslov": "Guida studentesca",
+   "sha256": "d6a5b528075c240f105c9829a9aa3e0cafe0759821a38e8b10bdba43817d8f1d",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Calibri"
+     ],
+     "citat": "interlinea 1,5 note a piè di pagina: formato Calibri",
+     "mjesto": "stranica 18",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-della-basilicata-diuss",
+   "naziv": "Dipartimento per l'Innovazione Umanistica, Scientifica e Sociale (DiUSS)",
+   "url": "https://diuss.unibas.it/site/home/offerta-formativa/offerta-didattica/documento31048159.html",
+   "naslov": "Regolamento didattico a. a. 2025/2026",
+   "sha256": "530347285e2757206211cd80eecb73364dd4c4eb494546fe5c59944604b80943",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Calibri"
+     ],
+     "citat": "interlinea 1,5 note a piè di pagina: formato Calibri",
+     "mjesto": "stranica 21",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-pontificia-universita-san-tommaso-d-aquino-sve",
+   "naziv": "Pontificia Università San Tommaso d'Aquino",
+   "url": "https://angelicum.it/wp-content/uploads/sites/3/2026/11/STD-Dissertation-Proposal-Guidelines-English_20261106.pdf",
+   "naslov": "Linee guida per la proposta di S.T.D. – Inglese",
+   "sha256": "0b1141b5d0bf5d0b983b739bb1ccbe2307dd40901b17bd6ad8b436f1d9ae638f",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Guidelines The written proposal should be approximately 7–10 pages long (12-point Times New Roman",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-pontificia-universita-san-tommaso-d-aquino-sve",
+   "naziv": "Pontificia Università San Tommaso d'Aquino",
+   "url": "https://angelicum.it/wp-content/uploads/sites/3/2026/11/STD-Dissertation-Proposal-Guidelines-Italian_20261106.pdf",
+   "naslov": "Linee guida per la proposta di S.T.D. – Italiano",
+   "sha256": "31f1ecf6fb06817c4408072b0ef1cddeddaf0d6d2d2a3b3d9d4e1c5286c0eb64",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "proposte STD La proposta scritta deve avere una lunghezza di circa 7–10 pagine (carattere Times New Roman",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "proposte STD La proposta scritta deve avere una lunghezza di circa 7–10 pagine (carattere Times New Roman 12",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-di-palermo-sve",
+   "naziv": "Università degli Studi di Palermo",
+   "url": "https://www.unipa.it/didattica/dottorati/.content/documenti/Dottorato33ciclo/00_Linee_guida_Accreditamento_32/Linee_Guida_Accreditamento_Corsi_Di_Dottorato_33.pdf",
+   "naslov": "Linee guida per l'accreditamento dei corsi di dottorato del 33° ciclo",
+   "sha256": "47e7f4c8a07c31c544ee818207da35a5946300b22cc9edebc44f262211c0e3df",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-di-palermo-sve",
+   "naziv": "Università degli Studi di Palermo",
+   "url": "https://www.unipa.it/didattica/dottorati/.content/documenti/dottorato/ciclo_XXXII/Regolamento_dottorato_32_DR4238.pdf",
+   "naslov": "Regolamento di dottorato XXXII ciclo e successivi",
+   "sha256": "bc6fdd2b779167dcb3266c8807d7e0cfda0b3355bf9dcdbc1bdb38ea45266056",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "it-accademia-di-belle-arti-di-catanzaro-sve",
+   "naziv": "Accademia di Belle Arti di Catanzaro",
+   "url": "https://www.abacatanzaro.it/wp-content/uploads/2026/07/Regolamento-Tesi-25-26.pdf",
+   "naslov": "Regolamento-Tesi-25-26",
+   "sha256": "d2865e1d9378ccb93a8f3564b776b2337ad5d279c8ed6914b0f6ee3b3688a403",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Didascalie Le didascalie (Times New Roman",
+     "mjesto": "stranica 7",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-libera-universita-carlo-cattaneo-sve",
+   "naziv": "Libera Università Carlo Cattaneo",
+   "url": "https://www.liuc.it/wp-content/uploads/Istruzioni-Tesi-e-Paper-15-GIUGNO-2026.pdf?220626",
+   "naslov": "Linee guida per la redazione dell’elaborato e del riassunto",
+   "sha256": "bc3634529c60b599fc1f7300d53826ac9234347366b1fdfbec1c183d02a203e8",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "Note a piè pagina: font consigliato Arial",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": "consigliato Arial, 14 punti, grassetto, allineato a sinistra, spaziatura: 18pt prima e 12pt",
+      "mjesto": "stranica 1",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 11,
+      "citat": "Testo: font consigliato Arial 11",
+      "mjesto": "stranica 1",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "it-libera-universita-carlo-cattaneo-sve",
+   "naziv": "Libera Università Carlo Cattaneo",
+   "url": "https://my.liuc.it/gs/Pagina.asp?ID=1402",
+   "naslov": "My LIUC - l'Intranet dell'Università Carlo Cattaneo - Guide dello studente",
+   "sha256": "1debbc6ae4c7db33ecd9bf524076f4586566f770b61c858bcbc0801c6a94f5b3",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "it-libera-universita-carlo-cattaneo-sve",
+   "naziv": "Libera Università Carlo Cattaneo",
+   "url": "https://my.liuc.it/gs/pagina.asp?id=1286",
+   "naslov": "My LIUC - l'Intranet dell'Università Carlo Cattaneo - Guide dello studente",
+   "sha256": "a6642f802b143a1ad0013ccfcc31be77e7b06978cdf169652ad1191b22b552b5",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "it-libera-universita-carlo-cattaneo-sve",
+   "naziv": "Libera Università Carlo Cattaneo",
+   "url": "https://www.liuc.it/wp-content/uploads/Istruzioni-Tesi-e-Paper-02-febbraio-42021.pdf",
+   "naslov": "https://www.liuc.it/wp-content/uploads/Istruzioni-Tesi-e-Paper-02-febbraio-42021.pdf",
+   "sha256": "f9464c4cca48b0a1a79c97042bff7560c1089055e1496593b5c343ff16d87274",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "Note a piè pagina: font consigliato Arial",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Testo: font consigliato Arial 11",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-telematica-unitelma-sapienza-sve",
+   "naziv": "Università telematica UNITELMA Sapienza",
+   "url": "https://www.unitelmasapienza.it/wp-content/uploads/2022/06/vademecum_tesi.pdf",
+   "naslov": "vademecum_tesi",
+   "sha256": "476c2bd5f38a066aa95d9f2e0b6ce0de9d3419da7c39421ceb37e62d2d602258",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "rientri sinistra: 0 cm destra: 0 cm speciale: (nessuno) spaziatura: prima 11 pt dopo 11 pt",
+     "mjesto": "stranica 9",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-pontificia-facolta-teologica-di-sicilia-sve",
+   "naziv": "Pontificia Facoltà Teologica di Sicilia",
+   "url": "https://www.fatesi.it/norme-grafiche-della-facolta/",
+   "naslov": "Norme per la stesura degli Scritti – Pontificia Facoltà Teologia Sicilia",
+   "sha256": "e95f50fe4b245b4cee8afd3362238739979ea9037128a3947e290d8bf592f644",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Carattere: Times New Roman",
+     "mjesto": "odlomak 326",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Il presente da decifrare (tondo corpo 12",
+     "mjesto": "odlomak 131",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-conservatorio-di-palermo-sve",
+   "naziv": "Conservatorio di Palermo",
+   "url": "https://conservatoriopalermo.it/wp-content/uploads/2025/06/D.P.-n.-49-REGOLAMENTO-DEI-CORSI-DI-DOTTORATO-DI-RICERCA.pdf",
+   "naslov": "D.P. n. 49 - Regolamento dei corsi di dottorato di ricerca",
+   "sha256": "54492884885832a6dc765d6270fa4ff02000fcb8d3fedbb8435542abe9a8cebb",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "it-conservatorio-di-palermo-sve",
+   "naziv": "Conservatorio di Palermo",
+   "url": "https://conservatoriopalermo.it/wp-content/uploads/2025/05/DEL.-N.-10-DEL-04.04.2025-REGOLAMENTO-PER-I-CORSI-DI-DOTTORATO-DI-RICERCA.pdf",
+   "naslov": "DEL. N. 10 DEL 04.04.2025 - REGOLAMENTO PER I CORSI DI DOTTORATO DI RICERCA",
+   "sha256": "cf03d964a25ae982c0cbf2b4a05e0bc945b342af13c62d3ad8440de0fa931124",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-di-napoli-federico-ii-sve",
+   "naziv": "Università degli Studi di Napoli Federico II",
+   "url": "https://itee.dieti.unina.it/images/documenti_dottorato/REGOLAMENTO-DOTTORATO_1364_2024.pdf",
+   "naslov": "REGOLAMENTO-DOTTORATO_1364_2024.pdf",
+   "sha256": "ef7705ce7938e3244e47e0ae7867ebdf13c6dd1b8fe2f682e5f486cdd881f94d",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-commerciale-luigi-bocconi-sve",
+   "naziv": "Università Commerciale Luigi Bocconi",
+   "url": "https://didattica.unibocconi.it/tsg/testo.php?idr=28028&comando=Apri&edizione=2027&volume=R5&idAnt=28028&strperc=",
+   "naslov": "Guide all'universita' - Universita' Bocconi",
+   "sha256": "c067e282798dcf7f5a4d1febfb7ce78f896dddcb51ff99877cb9ad01d349a216",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-di-messina-scipog",
+   "naziv": "Dipartimento di Scienze Politiche e Giuridiche",
+   "url": "https://scipog.unime.it/sites/dip09/files/2025-12/Vademecum%20Tesi%20Unime%20Scipog.docx",
+   "naslov": "Vademecum Tesi Vademecum Tesi Unime Scipog.docx",
+   "sha256": "0bc9ee91f2837d4d87b6ac39c950ac162d4e9c73b37c72fc708646a4920b147d",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "carattere: Times New Roman",
+     "mjesto": "odlomak 51",
+     "nejasno": true
+    }
+   },
+   "sporno": {},
+   "izPredloska": null
+  },
+  {
+   "id": "it-universita-degli-studi-di-messina-vet",
+   "naziv": "Dipartimento di Scienze Veterinarie",
+   "url": "https://vet.unime.it/sites/dip01/files/2023-02/3%29%20Template%20e%20procedura%20stesura%20tesi.pdf",
+   "naslov": "3) Template e procedura stesura tesi 3) Template e procedura stesura tesi.pdf",
+   "sha256": "66dfd6b8b640ae06269fab1f92383facde24e596aa88f18b857c3ce4ed87fcde",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Times New Roman",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Times New Roman 12",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-di-udine-sve",
+   "naziv": "Università degli Studi di Udine",
+   "url": "https://www.uniud.it/it/didattica/corsi/area-scientifica/scienze-matematiche-informatiche-multimediali-fisiche/laurea/scienze-tecnologie-multimediali/laurearsi/regolamento-esame-laurea/regolamento-di-tesi-e-dellesame-finale-di-laurea-new-in-vigore-da-luglio-2022-ideg-sessione-2021-22",
+   "naslov": "Regolamento di tesi e dell'esame finale di laurea - New! In vigore da luglio 2022 (I° sessione 2021/22) — UNIUD - Università degli Studi di Udine",
+   "sha256": "1576322164efe25e5c949934f5b759329fbe21c81c68be6788cf6ec8dd274f19",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-di-udine-sve",
+   "naziv": "Università degli Studi di Udine",
+   "url": "https://www.uniud.it/it/didattica/corsi/area-scientifica/agraria/laurea/allevamento-e-salute-animale/laurearsi/regolamento-esame-laurea/linee-guida-stesura-tesi-laurea/linee-guida-preparazione-tesi-di-laurea-asa-e-criteri-attribuzione-voto.pdf/download",
+   "naslov": "download",
+   "sha256": "80a6d575f80040a76b86394ea99297315b72fb1f3780bdf6bcfd95fab6d8af37",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "deve seguire, per quanto possibile, le seguenti impostazioni principali: carattere: Times New Roman",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "corpo del testo: 12",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-per-stranieri-di-siena-sve",
+   "naziv": "Università per stranieri di Siena",
+   "url": "https://www.unistrasi.it/public/articoli/3771/Norme%20redazione%20tesi%20triennale_DISU.pdf",
+   "naslov": "Norme redazione tesi triennale",
+   "sha256": "fa7062dc2443ef8db137636725343a22901f4c86a0bf1e94169760d8e3059f90",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Il testo delle note a piè di pagina deve essere in carattere Times New Roman",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": "di videoscrittura, che sono le stesse adottate nel presente normario: ● carattere di base Times New Roman, corpo 12",
+      "mjesto": "stranica 1",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 11,
+      "citat": "Tale citazione sarà in ca- rattere Times New Roman, corpo 11",
+      "mjesto": "stranica 7",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "it-universita-per-stranieri-di-siena-sve",
+   "naziv": "Università per stranieri di Siena",
+   "url": "https://www.unistrasi.it/public/articoli/3771/Norme%20redazione%20tesi%20magistrale_DISU.pdf",
+   "naslov": "Norme redazione tesi magistrale",
+   "sha256": "bb84686b560834afa077dc8d027f5c416ba9fcb92903ffce5b6125225f5a4225",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Il testo delle note a piè di pagina deve essere in carattere Times New Roman",
+     "mjesto": "stranica 7",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": "videoscrittura, che so- no le stesse adottate nel presente normario: ● carattere di base Times New Roman, corpo 12",
+      "mjesto": "stranica 1",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 11,
+      "citat": "Tale citazione sarà in ca- rattere Times New Roman, corpo 11",
+      "mjesto": "stranica 6",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "it-universita-degli-studi-di-trento-corsi",
+   "naziv": "Instituto Superior Técnico de Lisboa-IST",
+   "url": "https://corsi.unitn.it/sites/cds/files/2024-11/linee-guida-redazione-elaborato-tesi-dsrs.pdf",
+   "naslov": "Linee guida redazione della tesi o elaborato scritto Dipartimento di Sociologia e Ricerca Sociale ( PDF | 252.99 KB ) Apre il link in una nuova finestra",
+   "sha256": "209d21ecbb52b05ad31b129e5538f0c6ed9bcba68cbc45f3a0fcaeb9059395ea",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "corpo del testo 12",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "essere lungo all’incirca 420.000 caratteri spazi inclusi (circa 60.000 parole), stile Arial",
+      "mjesto": "stranica 3",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Helvetica"
+      ],
+      "citat": "lungo all’incirca 420.000 caratteri spazi inclusi (circa 60.000 parole), stile Arial o Helvetica",
+      "mjesto": "stranica 3",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "it-universita-degli-studi-di-trento-corsi",
+   "naziv": "Instituto Superior Técnico de Lisboa-IST",
+   "url": "https://corsi.unitn.it/sites/cds/files/2026-02/linee-guida-redazione-tesi-lmcu-medicina-chirurgia.pdf",
+   "naslov": "Linee guida redazione tesi laurea magistrale a ciclo unico in Medicina e Chirurgia ( PDF | 320.11 KB ) Apre il link in una nuova finestra",
+   "sha256": "6a9d796b520ef6ba5a1f582f73443c6a4690d692cc61b0014705bb96fed2f2f4",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Formato La tesi deve essere redatta nel formato A4, carattere Times New Roman o Arial, corpo del testo 12",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "Formato La tesi deve essere redatta nel formato A4, carattere Times New Roman",
+      "mjesto": "stranica 1",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "Formato La tesi deve essere redatta nel formato A4, carattere Times New Roman o Arial",
+      "mjesto": "stranica 1",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "it-universita-degli-studi-di-trento-corsi",
+   "naziv": "Instituto Superior Técnico de Lisboa-IST",
+   "url": "https://corsi.unitn.it/sites/cds/files/2025-12/linee-guida-prova-finale-lauree-disi-2025_0.pdf",
+   "naslov": "Linee guida esame finale lauree Dipartimento di Ingegneria e Scienza dell'Informazione 2025 ( PDF | 156.95 KB ) Apre il link in una nuova finestra",
+   "sha256": "5422df0e75d3971bbbe295d76d24b0c162306177ddf9237c04b84d21e1760fdf",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Font testo principale: Times New Roman",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Font testo principale: Times New Roman, 11",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-di-trento-corsi",
+   "naziv": "Instituto Superior Técnico de Lisboa-IST",
+   "url": "https://corsi.unitn.it/sites/cds/files/2025-12/linee-guida-prova-finale-lm-disi-2025_0.pdf",
+   "naslov": "Linee guida esame finale lauree magistrali Dipartimento di Ingegneria e Scienza dell'Informazione 2025 ( PDF | 99.73 KB ) Apre il link in una nuova finestra",
+   "sha256": "8546cb2313f23f5c48e98979baf83b74cce588958156a6a6dceda3c337131203",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Font testo principale: Times New Roman",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Font testo principale: Times New Roman, 11",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-roma-tre-economia",
+   "naziv": "Dipartimento di Economia",
+   "url": "https://economia.uniroma3.it/wp-content/uploads/sites/5/file_locked/2019/09/Linee-guida-per-lediting-della-tesi-di-dottorato.pdf",
+   "naslov": "Linee guida per l’editing della tesi di dottorato",
+   "sha256": "a6169a90c5f750a1b50abe61bbaf561659347909c9cd1adecbdfa94890dd3065",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "1.5 righe - testo giustificato - font Times New Roman 12 - note a pie di pagina Times New Roman",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "25mm, superiore 30mm, inferiore 25 mm - interlinea 1.5 righe - testo giustificato - font Times New Roman 12",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-roma-tre-scienze",
+   "naziv": "Dipartimento di Scienze",
+   "url": "https://scienze.uniroma3.it/didattica/sedute-di-laurea/regolamento-esame-di-laurea-scienze-biologiche/",
+   "naslov": "Istruzioni - Scienze Biologiche - Dipartimento di Scienze",
+   "sha256": "b465e94ed9884c02ff562145b7c6146ba8647908a219e8a44d6000044f5237e3",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "it-universita-degli-studi-roma-tre-scienze",
+   "naziv": "Dipartimento di Scienze",
+   "url": "https://scienze.uniroma3.it/didattica/sedute-di-laurea/istruzioni-per-lesame-di-laurea-scienze-e-culture-enogastronomiche/",
+   "naslov": "Istruzioni per l'esame di laurea - Scienze e culture enogastronomiche - Dipartimento di Scienze",
+   "sha256": "0e1c3810248a42f1288b4e35e1a37bd3b8aac867df7e45e2143734dcf093d7e6",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Calibri"
+     ],
+     "citat": "carattere: calibri",
+     "mjesto": "odlomak 102",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "carattere: calibri 12",
+     "mjesto": "odlomak 102",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  }
+ ]
+}

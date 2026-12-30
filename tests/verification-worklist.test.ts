@@ -83,11 +83,14 @@ describe('verifikacijski worklist je u koraku s pravilima', () => {
     );
   });
 
-  it('bulk i human su disjunktni podskupovi bodovanih pravila', () => {
+  it('bulk, human i agent su disjunktni podskupovi bodovanih pravila', () => {
     for (const row of fresh.rows) {
-      expect(row.bulk + row.human).toBeLessThanOrEqual(row.scored);
+      expect(row.bulk + row.human + row.agent).toBeLessThanOrEqual(row.scored);
     }
-    expect(fresh.totals.bulk + fresh.totals.human).toBe(fresh.totals.scoredTotal);
+    expect(fresh.totals.bulk + fresh.totals.human + fresh.totals.agent).toBe(fresh.totals.scoredTotal);
     expect(BULK_APPROVAL).toBe('owner-bulk-approval');
+    // Provjera agenta po nalogu vlasnika nikad ne ulazi u ljudske potvrde.
+    expect(fresh.rows.filter((r) => r.profileId.startsWith('ba-') && r.human > 0)).toEqual([]);
+    expect(fresh.totals.agent).toBeGreaterThan(0);
   });
 });

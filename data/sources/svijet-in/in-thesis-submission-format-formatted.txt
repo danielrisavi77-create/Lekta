@@ -1,0 +1,719 @@
+Annexure-VII
+
+GUIDELINES FOR PREPARATION OF THESIS
+
+<Title of the thesis – all caps - Times New Roman 15 font size>
+
+A THESIS
+
+submitted by
+
+<Name of the student – Times New Roman – 15 font size>
+
+for the award of the degree
+
+of
+
+DOCTOR OF PHILOSOPHY
+
+Under the guidance of
+
+<Name of the Guide – Times New Roman – 15 font size>
+
+<Name of the School – TNR – 12 Font size – All caps – Bold>
+
+<Name of the Department – All Caps – Times New Roman – 12 Font size>
+
+VIGNAN'S FOUNDATION FOR SCIENCE, TECHNOLOGY AND RESEARCH (Deemed to be
+
+University), VADLAMUDI
+
+GUNTUR – 522 213 ANDHRA PRADESH, INDIA
+
+<Month Year – Times New Roam – 15 Font Size>
+
+DEDICATED TO
+
+<CANDIDATE'S CHOICE!>
+
+DECLARATION
+
+I certify that
+
+The work contained in the thesis is original and has been done by myself under the general supervision of my supervisor.
+
+I have followed the guidelines provided by the Institute in writing the thesis.
+
+I have conformed to the norms and guidelines given in the Ethical Code of Conduct of the Institute.
+
+Whenever I have used materials (data, theoretical analysis, and text) from other sources, I have given due credit to them by citing them in the text of the thesis and giving their details in the references.
+
+Whenever I have quoted written materials from other sources, I have put them under quotation marks and given due credit to the sources by citing them and giving required details in the references.
+
+The thesis has been subjected to plagiarism check using a professional software and found to be within the limits specified by the University.
+
+The work has not been submitted to any other Institute for any degree or diploma.
+
+(<Name of the scholar>)
+
+CERTIFICATE
+
+This is to certify that the thesis entitled <Title of the thesis – Times New Roman – 12 Font size – all caps> submitted by <Name of the students - Times New Roman – 12 Font size – all caps> to the Vignan's Foundation for Science, Technology and Research (Deemed to be University), Vadlamudi. Guntur for the award of the degree of Doctor of Philosophy is a bonafide record of the research work done by him under my supervision. The contents of this thesis, in full or in parts, have not been submitted to any other Institute or University for the award of any degree or diploma.
+
+ACKNOWLEDGEMENT
+
+I would like to acknowledge my deep sense of gratitude to my supervisor ____________________, Department of ____________________, Vignan's Foundation for Science, Technology and Research (Deemed to be University), Vadlamudi, Guntur, for his constant valuable guidance and encouragement. He gladly accepted all the pains in going through my work again and again and gave me opportunity to learn essential research skills. This thesis would not have been possible without his insightful and critical suggestions, his active participation in constructing right models and a very supportive attitude. I will always remain grateful to him for giving direction to my life.
+
+I express my sincere thanks to ____________________, Vice Chancellor, ____________________, Head of the Department of ____________________ for providing the necessary facilities for carrying out the research work. I would like to thank the doctoral committee panel, ____________________, ____________________, ____________________ for providing me with their suggestions.
+
+I would like to express my heartiest thanks to my colleague ____________________ for valuable comments, suggestions and discussions. I am grateful to ____________________ for his uncountable help during the hardware implementation in cadence Lab despite of his numerous duties and busy schedule.
+
+I would like to acknowledge the support of my parents and my sisters for their continuing support and encouragement.
+
+<Name of the candidate>
+
+(This is just a sample only. The candidate is free to include his acknowledgement)
+
+ABSTRACT
+
+<TITLE OF THE THESIS – TIMES NEW ROMAN – 14 FONT SIZE – ALL CAPS>
+
+<Brief description of the work – Times New Roman – 12 Font Size> Not to be more than 1.5 pages. A sample is given below:
+
+Surface topography of cylinder liner surface plays a major role in determining friction, wear, lubrication and sealing tightness of the piston assembly which in turn affects the running performance, emissions and longevity of the automotive engines. The cylinder liner surfaces can be considered as engineered surfaces as the 'run-in' engine surface behaviour is generated during the manufacturing stage itself using a three-stage honing process. Plateau honing process is used to generate different layers of surface geometric structure with deep valleys which are meant for oil retention and relatively smooth surface geometry on the top that serves as the bearing contact for the piston ring sliding. The cross hatched honing angle generated on the surface as a consequence of the honing process mechanics is also a tribologically significant parameter. The resultant surfaces are currently characterized using multiple surface topographical parameters such as Abbott-Firestone curve parameters namely reduced peak height (Rpk), core roughness depth (Rk), reduced valley depth (Rvk), material ratio at the peak zone (Mr1) and material ratio at the valley zone (Mr2) and honing angle.
+
+KEYWORDS: <Times New Roman – 12 Font Size – minimum 4 key words>
+
+CONTENTS
+
+Page Numbers
+
+TITLE PAGE
+
+i
+
+DEDICATION
+
+iii
+
+DECLARATION
+
+v
+
+CERTIFICATE
+
+vii
+
+ACKNOWLEDGEMENTS
+
+ix
+
+ABSTRACT
+
+xiii
+
+CONTENTS
+
+xvii
+
+LIST OF TABLES
+
+xxiii
+
+LIST OF FIGURES
+
+xxvii
+
+LIST OF SYMBOLS AND ABBREVIATIONS
+
+xxxi
+
+CHAPTER I: <HEADING – TNR – 12 FONT SIZE – ALL CAPS>
+
+11
+
+1
+
+Introduction
+
+1
+
+1.1
+
+<Sub Heading – TNR – 12 Font Size – Capitalize each word>
+
+1
+
+1.2
+
+<Sub Heading – TNR – 12 Font Size – Capitalize each word>
+
+2
+
+1.3
+
+<Sub Heading – TNR – 12 Font Size – Capitalize each word>
+
+2
+
+1.4
+
+<Sub Heading – TNR – 12 Font Size – Capitalize each word>
+
+3
+
+1.5
+
+Summary
+
+4
+
+CHAPTER II: <HEADING – TNR – 12 FONT SIZE – ALL CAPS>
+
+2
+
+Introduction
+
+7
+
+2.1
+
+<Sub Heading – TNR – 12 Font Size – Capitalize each word>
+
+7
+
+2.1
+
+<Sub Heading – TNR – 12 Font Size – Capitalize each word>
+
+8
+
+2.2.1 <Sub-sub Heading – TNR – 12 Font Size – Sentence case>
+
+8
+
+2.2.2 <Sub-sub Heading – TNR – 12 Font Size – Sentence case>
+
+9
+
+2.2.3 <Sub-sub Heading – TNR – 12 Font Size – Sentence case>
+
+10
+
+2.2.4 <Sub-sub Heading – TNR – 12 Font Size – Sentence case>
+
+12
+
+2.3
+
+<Sub Heading – TNR – 12 Font Size – Capitalize each word>
+
+14
+
+2.4
+
+Summary
+
+15
+
+CHAPTER III: <HEADING – TNR – 12 FONT SIZE – ALL CAPS>
+
+3
+
+Introduction
+
+17
+
+3.1
+
+<Sub Heading – TNR – 12 Font Size – Capitalize each word>
+
+17
+
+3.2
+
+<Sub Heading – TNR – 12 Font Size – Capitalize each word>
+
+20
+
+3.2.1 <Sub-sub Heading – TNR – 12 Font Size – Sentence case>
+
+20
+
+3.2.2 <Sub-sub Heading – TNR – 12 Font Size – Sentence case>
+
+22
+
+3.3
+
+<Sub Heading – TNR – 12 Font Size – Capitalize each word>
+
+25
+
+3.3.1 <Sub-sub Heading – TNR – 12 Font Size – Sentence case>
+
+25
+
+3.3.2 <Sub-sub Heading – TNR – 12 Font Size – Sentence case>
+
+29
+
+3.3.3 <Sub-sub Heading – TNR – 12 Font Size – Sentence case>
+
+31
+
+3.4
+
+Summary
+
+32
+
+CHAPTER X: <HEADING – TNR – 12 FONT SIZE – ALL CAPS>
+
+X
+
+Introduction
+
+101
+
+X.1
+
+<Sub Heading – TNR – 12 Font Size – Capitalize each word>
+
+101
+
+X.2
+
+<Sub Heading – TNR – 12 Font Size – Capitalize each word>
+
+105
+
+X.2.1 <Sub-sub Heading – TNR – 12 Font Size – Sentence case>
+
+109
+
+X.2.2 <Sub-sub Heading – TNR – 12 Font Size – Sentence case>
+
+110
+
+X.3
+
+<Sub Heading – TNR – 12 Font Size – Capitalize each word>
+
+115
+
+X.3.1 <Sub-sub Heading – TNR – 12 Font Size – Sentence case>
+
+115
+
+X.3.2 <Sub-sub Heading – TNR – 12 Font Size – Sentence case>
+
+118
+
+X.4
+
+Summary
+
+120
+
+CHAPTER XXX: CONCLUSIONS AND SCOPE FOR FUTURE WORK
+
+REFERENCES / BIBLIOGRAPHY
+
+187
+
+APPENDICES
+
+A
+
+<Title of the Appendix – TNR – 12 Font Size-Sentence case>
+
+110
+
+B
+
+<Title of the Appendix – TNR – 12 Font Size-Sentence case>
+
+115
+
+C
+
+<Title of the Appendix – TNR – 12 Font Size-Sentence case>
+
+115
+
+PUBLICATIONS FROM THE THESIS
+
+LIST OF TABLES
+
+Table No
+
+Title
+
+Page No
+
+2.1
+
+<Table Name – TNR – 12 Font Size>
+
+15
+
+3.1
+
+<Table Name – TNR – 12 Font Size>
+
+25
+
+4.1
+
+<Table Name – TNR – 12 Font Size>
+
+45
+
+4.2
+
+<Table Name – TNR – 12 Font Size>
+
+54
+
+4.3
+
+<Table Name – TNR – 12 Font Size>
+
+69
+
+LIST OF FIGURES
+
+Table No
+
+Title
+
+Page No
+
+2.1
+
+<Title of the figure – TNR – 12 Font size>
+
+15
+
+2.2
+
+<Title of the figure – TNR – 12 Font size>
+
+25
+
+3.1
+
+<Title of the figure – TNR – 12 Font size>
+
+45
+
+3.2
+
+<Title of the figure – TNR – 12 Font size>
+
+55
+
+4.1
+
+<Title of the figure – TNR – 12 Font size>
+
+78
+
+4.2
+
+<Title of the figure – TNR – 12 Font size>
+
+85
+
+4.3
+
+<Title of the figure – TNR – 12 Font size>
+
+98
+
+LIST OF SYMBOLS AND ABBREVIATIONS
+
+Table No
+
+Title
+
+°
+
+Degree
+
+ω
+
+Angular Velocity, rad/s
+
+S
+
+Second
+
+σ
+
+Horizontal Stress, N/m2
+
+CC
+
+Current Conveyor
+
+CC-CDBA
+
+Current controlled Current Differencing Buffered Amplifier
+
+CCCDTA
+
+Current controlled Current Differencing Transconductance Amplifier
+
+CCII
+
+Second-Generation Current Conveyor
+
+CDBA
+
+Current Differencing Buffered Amplifier
+
+CDTA
+
+Current Differencing Transconductance Amplifier
+
+(This is sample only)
+
+CHAPTER I
+
+INTRODUCTION
+
+1.1<Sub heading – Times New Roman – 12 Font Size – each word capitalized -bold>
+
+<text matter in times new roman font – 12 size>
+
+1.1.1<Sub-sub heading – Times New Roman – 12 Font Size – Sentence case-bold>
+
+<text matter in times new roman font – 12 size>
+
+1.2<Sub heading – Times New Roman – 12 Font Size – each word capitalized -bold>
+
+<text matter in times new roman font – 12 size>
+
+1.XThesis Objectives
+
+<text matter in times new roman font – 12 size>
+
+1.XXOrganization of Thesis
+
+<text matter in times new roman font – 12 size>
+
+CHAPTER II
+
+<Name of the chapter – TNR-16 Font size-all caps-bold>
+
+2.1<Sub heading – Times New Roman – 12 Font Size – each word capitalized -bold>
+
+<text matter in times new roman font – 12 size>
+
+2.1.1<Sub-sub heading – Times New Roman – 12 Font Size – Sentence case-bold>
+
+<text matter in times new roman font – 12 size>
+
+2.2<Sub heading – Times New Roman – 14 Font Size – each word capitalized -bold>
+
+<text matter in times new roman font – 12 size>
+
+CHAPTER XX
+
+CONCLUSIONS AND SCOPE FOR FUTURE WORK
+
+XX.1<Sub heading – Times New Roman – 12 Font Size – each word capitalized -bold>
+
+<text matter in times new roman font – 12 size>
+
+XX.1.1<Sub-sub heading – Times New Roman – 12 Font Size – Sentence case-bold>
+
+<text matter in times new roman font – 12 size>
+
+XX.2<Sub heading – Times New Roman – 14 Font Size – each word capitalized-bold>
+
+<text matter in times new roman font – 12 size>
+
+REFERENCES
+
+<All references to be formatted as shown below examples.
+
+All references need to be mentioned in the text.>
+
+Nevin, A. (1990). The changing of teacher education special education. Teacher Education and Special Education: The Journal of the Teacher Education Division of the Council for Exceptional Children, 13(3-4), 147-148.
+
+Priya, P and Ramamoorthy, B. (2006), Roughness Estimation of Inclined Surfaces Using Artificial Intelligence, 18th IMEKO World Congress, Metrology for Sustainable Development, Rio de Jeneiro, Brazil.
+
+Priya, P and Ramamoorthy, B. (2006), Surface Roughness Assessment of Inclined Components Using Machine Vision and Adaptive Neuro Fuzzy Inference System, 22nd AIMTDR Conference, IIT Roorkee, INDIA, pp 163-168.
+
+Priya, P and Ramamoorthy, B. (2006). Surface Roughness Analysis of Inclined Components Using Machine Vision, International Conference on Global Manufacturing and Innovation (GMI-2006), CIT Coimbatore, INDIA.
+
+BIBLIOGRAPHY
+
+<All bibliography to be formatted as shown below examples.
+
+They need not be mentioned in the text. It should be arranged alphabetically.>
+
+Baek, W.H., Hong, M. H., Lee, S and Chung, D. T. (1995). A Study on the Shear Localization Behavior of Tungsten Heavy Alloy, Tungsten and Refractory Metals, A. Bose and R.J. Dowding (eds.), Metal Powder Industries Federation, Princeton, NJ, USA, 463-471.
+
+German, R. M. (1994). Powder Injection Moulding, Metal Powder Industries Federation, Princeton, NJ, USA, 1990.
+
+Spriggs, G. E. (1970). The Importance of Atmosphere Control in Hard Metal Production, Powder Metallurgy, 13 (26), 369-393.
+
+Zukas, E. G., Rogers, P. G. Z and Rogers, R. S. (1972). Experimental Evidence for Spheroid Growth Mechanisms in the Liquid Phase Sintered Tungsten Based Composites.
+
+APPENDIX - A
+
+<Table/data in TNR Font – 12 size>
+
+SPECIFICATIONS OF TRACTOR AND IMPLEMENTS
+
+A1. MAJOR SPECIFICATIONS OF THE SELECTED TRACTOR
+
+Parameter
+
+Specification
+
+Model
+
+E 3.342, Water cooled
+
+Operation cycle
+
+Three cylinder, 4 stroke
+
+Rated power, hp
+
+47 (35 kW)
+
+Speed at rated power, rpm
+
+2200
+
+Maximum torque at engine, kg-m
+
+18 at 1400-1600 rpm
+
+Bore and stroke, mm
+
+110 x 120
+
+Displacement, cc
+
+3420
+
+Steering type
+
+Bevel pinion with sector gears
+
+No of forward speeds
+
+Ten
+
+No of reverse speeds
+
+Two
+
+Mass of tractor without ballast, kg
+
+1890
+
+Seat
+
+Adjustable, parallelogram suspension
+
+A2. MAJOR SPECIFICATIONS OF THE SELECTED IMPLEMENTS
+
+Parameter
+
+Specification
+
+MB Plough
+
+Type of Implement
+
+Mounted type
+
+No. of plough bottom
+
+2
+
+Width of cut, mm
+
+400
+
+Depth of operation, mm
+
+180
+
+Weight of implement, kg
+
+215
+
+Disk harrow
+
+Type of Implement
+
+Mounted type
+
+No. of gang
+
+02
+
+No. of disk per gang
+
+07
+
+Width of cut, mm
+
+240
+
+Diameter of disc, mm
+
+510
+
+Depth of operation, mm
+
+90
+
+Weight of implement, kg
+
+285
+
+Rotavator
+
+Type of Implement
+
+Mounted type
+
+No. of Tynes
+
+30
+
+Type of rotary Blade
+
+L shape
+
+Width of cut, m
+
+1.3
+
+Weight of implement, kg
+
+260
+
+PUBLICATIONS BASED ON THIS RESEARCH WORK
+
+Refereed International Journal:
+
+Priya, P and Ramamoorthy, B. (2007). The Influence of Component Inclination on Surface Finish Evaluation Using Digital Image Processing, International Journal of Machine Tools and Manufacture, 47, 570-579.
+
+International Conference:
+
+Priya, P and Ramamoorthy, B. (2006), Surface Roughness Analysis of Inclined Components Using Machine Vision, International Conference on Global Manufacturing and Innovation (GMI-2006), CIT Coimbatore, INDIA.
+
+Priya, P and Ramamoorthy, B. (2006), Roughness Estimation of Inclined Surfaces Using Artificial Intelligence, 18th IMEKO World Congress, Metrology for Sustainable Development, Rio de Jeneiro, Brazil.
+
+(Published / accepted papers only should be mentioned here)

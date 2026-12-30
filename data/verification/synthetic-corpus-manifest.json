@@ -34531,7 +34531,7 @@
       }
     }
   ],
-  "generatedAt": "2026-12-26T20:59:27.881Z",
-  "generatedFromCommit": "4931ad6a50b1fc46be7efa530d9906ee66122580",
+  "generatedAt": "2026-12-27T03:41:31.600Z",
+  "generatedFromCommit": "ea15296d1f8f26f9704458a50302f220c732dceb",
   "generator": "npx vite-node scripts/corpus-gen/plan-rows.mts -- --write"
 }

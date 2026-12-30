@@ -1,0 +1,213 @@
+{
+ "izvori": [
+  "https://www.uni-heidelberg.de/de/einrichtungen/fakultaeten",
+  "https://www.uni-hamburg.de/",
+  "https://www.uni-goettingen.de/de/fakult%c3%a4ten/2925.html"
+ ],
+ "fakulteti": [
+  {
+   "id": "de-hd-bio",
+   "naziv": "Fakultät für Biowissenschaften",
+   "sveuciliste": "Universität Heidelberg",
+   "web": "https://www.bio.uni-heidelberg.de/de"
+  },
+  {
+   "id": "de-hd-chemgeo",
+   "naziv": "Fakultät für Chemie und Geowissenschaften",
+   "sveuciliste": "Universität Heidelberg",
+   "web": "https://www.chemgeo.uni-heidelberg.de/de"
+  },
+  {
+   "id": "de-hd-ing",
+   "naziv": "Fakultät für Ingenieurwissenschaften",
+   "sveuciliste": "Universität Heidelberg",
+   "web": "https://www.ingwiss.uni-heidelberg.de/de"
+  },
+  {
+   "id": "de-hd-mathinf",
+   "naziv": "Fakultät für Mathematik und Informatik",
+   "sveuciliste": "Universität Heidelberg",
+   "web": "https://www.mathinf.uni-heidelberg.de/"
+  },
+  {
+   "id": "de-hd-phys",
+   "naziv": "Fakultät für Physik und Astronomie",
+   "sveuciliste": "Universität Heidelberg",
+   "web": "https://www.physik.uni-heidelberg.de/"
+  },
+  {
+   "id": "de-hd-phil",
+   "naziv": "Philosophische Fakultät",
+   "sveuciliste": "Universität Heidelberg",
+   "web": "https://www.phil.uni-heidelberg.de/de"
+  },
+  {
+   "id": "de-hd-neuphil",
+   "naziv": "Neuphilologische Fakultät",
+   "sveuciliste": "Universität Heidelberg",
+   "web": "https://www.neuphil.uni-heidelberg.de/de"
+  },
+  {
+   "id": "de-hd-theol",
+   "naziv": "Theologische Fakultät",
+   "sveuciliste": "Universität Heidelberg",
+   "web": "https://www.theologie.uni-heidelberg.de/"
+  },
+  {
+   "id": "de-hd-jura",
+   "naziv": "Juristische Fakultät",
+   "sveuciliste": "Universität Heidelberg",
+   "web": "https://www.jura.uni-heidelberg.de/"
+  },
+  {
+   "id": "de-hd-verkult",
+   "naziv": "Fakultät für Verhaltens- und Empirische Kulturwissenschaften",
+   "sveuciliste": "Universität Heidelberg",
+   "web": "https://verkult.uni-heidelberg.de/"
+  },
+  {
+   "id": "de-hd-wiso",
+   "naziv": "Fakultät für Wirtschafts- und Sozialwissenschaften",
+   "sveuciliste": "Universität Heidelberg",
+   "web": "https://www.wiso.uni-heidelberg.de/de"
+  },
+  {
+   "id": "de-hd-medhd",
+   "naziv": "Medizinische Fakultät Heidelberg",
+   "sveuciliste": "Universität Heidelberg",
+   "web": "https://www.medizinische-fakultaet-hd.uni-heidelberg.de/"
+  },
+  {
+   "id": "de-hd-medma",
+   "naziv": "Medizinische Fakultät Mannheim",
+   "sveuciliste": "Universität Heidelberg",
+   "web": "https://www.umm.uni-heidelberg.de/"
+  },
+  {
+   "id": "de-uhh-jura",
+   "naziv": "Fakultät für Rechtswissenschaft",
+   "sveuciliste": "Universität Hamburg",
+   "web": "https://www.jura.uni-hamburg.de/"
+  },
+  {
+   "id": "de-uhh-wiso",
+   "naziv": "Fakultät für Wirtschafts- und Sozialwissenschaften",
+   "sveuciliste": "Universität Hamburg",
+   "web": "https://www.wiso.uni-hamburg.de/"
+  },
+  {
+   "id": "de-uhh-med",
+   "naziv": "Medizinische Fakultät",
+   "sveuciliste": "Universität Hamburg",
+   "web": "https://www.uke.de/organisationsstruktur/medizinische-fakult%C3%A4t/index.html"
+  },
+  {
+   "id": "de-uhh-ew",
+   "naziv": "Fakultät für Erziehungswissenschaft",
+   "sveuciliste": "Universität Hamburg",
+   "web": "https://www.ew.uni-hamburg.de/"
+  },
+  {
+   "id": "de-uhh-gw",
+   "naziv": "Fakultät für Geisteswissenschaften",
+   "sveuciliste": "Universität Hamburg",
+   "web": "https://www.gw.uni-hamburg.de/"
+  },
+  {
+   "id": "de-uhh-min",
+   "naziv": "Fakultät für Mathematik, Informatik und Naturwissenschaften",
+   "sveuciliste": "Universität Hamburg",
+   "web": "https://www.min.uni-hamburg.de/"
+  },
+  {
+   "id": "de-uhh-pb",
+   "naziv": "Fakultät für Psychologie und Bewegungswissenschaft",
+   "sveuciliste": "Universität Hamburg",
+   "web": "https://www.pb.uni-hamburg.de/"
+  },
+  {
+   "id": "de-uhh-bwl",
+   "naziv": "University of Hamburg Business School",
+   "sveuciliste": "Universität Hamburg",
+   "web": "https://www.bwl.uni-hamburg.de/"
+  },
+  {
+   "id": "de-goe-agrar",
+   "naziv": "Fakultät für Agrarwissenschaften",
+   "sveuciliste": "Georg-August-Universität Göttingen",
+   "web": "https://www.uni-goettingen.de/de/fakult%c3%a4t+f%c3%bcr+agrarwissenschaften/5855.html"
+  },
+  {
+   "id": "de-goe-biop",
+   "naziv": "Fakultät für Biologie und Psychologie",
+   "sveuciliste": "Georg-August-Universität Göttingen",
+   "web": "https://www.uni-goettingen.de/de/fakult%c3%a4t+f%c3%bcr+biologie+und+psychologie/16918.html"
+  },
+  {
+   "id": "de-goe-chem",
+   "naziv": "Fakultät für Chemie",
+   "sveuciliste": "Georg-August-Universität Göttingen",
+   "web": "https://www.uni-goettingen.de/de/fakult%c3%a4t+f%c3%bcr+chemie/18772.html"
+  },
+  {
+   "id": "de-goe-forst",
+   "naziv": "Fakultät für Forstwissenschaften und Waldökologie",
+   "sveuciliste": "Georg-August-Universität Göttingen",
+   "web": "https://www.uni-goettingen.de/de/fakult%c3%a4t+f%c3%bcr+forstwissenschaften+und+wald%c3%b6kologie/19852.html"
+  },
+  {
+   "id": "de-goe-geo",
+   "naziv": "Fakultät für Geowissenschaften und Geographie",
+   "sveuciliste": "Georg-August-Universität Göttingen",
+   "web": "https://www.uni-goettingen.de/de/fakult%c3%a4t+f%c3%bcr+geowissenschaften+und+geographie/18521.html"
+  },
+  {
+   "id": "de-goe-math",
+   "naziv": "Fakultät für Mathematik und Informatik",
+   "sveuciliste": "Georg-August-Universität Göttingen",
+   "web": "https://www.uni-goettingen.de/de/fakult%c3%a4t+f%c3%bcr+mathematik+und+informatik/20491.html"
+  },
+  {
+   "id": "de-goe-phys",
+   "naziv": "Fakultät für Physik",
+   "sveuciliste": "Georg-August-Universität Göttingen",
+   "web": "https://www.uni-goettingen.de/de/fakult%c3%a4t+f%c3%bcr+physik/20493.html"
+  },
+  {
+   "id": "de-goe-jura",
+   "naziv": "Juristische Fakultät",
+   "sveuciliste": "Georg-August-Universität Göttingen",
+   "web": "https://www.uni-goettingen.de/de/juristische+fakult%c3%a4t/2955.html"
+  },
+  {
+   "id": "de-goe-soz",
+   "naziv": "Sozialwissenschaftliche Fakultät",
+   "sveuciliste": "Georg-August-Universität Göttingen",
+   "web": "https://www.uni-goettingen.de/de/sozialwissenschaftliche+fakult%c3%a4t/20495.html"
+  },
+  {
+   "id": "de-goe-wiwi",
+   "naziv": "Wirtschaftswissenschaftliche Fakultät",
+   "sveuciliste": "Georg-August-Universität Göttingen",
+   "web": "https://www.uni-goettingen.de/de/wirtschaftswissenschaftliche+fakult%c3%a4t/2165.html"
+  },
+  {
+   "id": "de-goe-phil",
+   "naziv": "Philosophische Fakultät",
+   "sveuciliste": "Georg-August-Universität Göttingen",
+   "web": "https://www.uni-goettingen.de/de/philosophische+fakult%c3%a4t/16540.html"
+  },
+  {
+   "id": "de-goe-theol",
+   "naziv": "Theologische Fakultät",
+   "sveuciliste": "Georg-August-Universität Göttingen",
+   "web": "https://www.uni-goettingen.de/de/theologische+fakult%c3%a4t/19855.html"
+  },
+  {
+   "id": "de-goe-med",
+   "naziv": "Universitätsmedizin",
+   "sveuciliste": "Georg-August-Universität Göttingen",
+   "web": "https://www.umg.eu/"
+  }
+ ]
+}

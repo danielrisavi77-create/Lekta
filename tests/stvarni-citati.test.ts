@@ -179,3 +179,15 @@ it('dugi nizovi ne usporavaju prepoznavanje', () => {
   }
   expect(performance.now() - t0).toBeLessThan(4000);
 });
+
+import { confirmedShortDative } from '../src/citations/author-year';
+it('short dative requires a preposition, an independent citation and a unique same-year entry',()=>{
+  const c={kind:'narrative',author:'Sovi',raw:'Sovi (2012)',year:'2012'};
+  const ref={author:'Sova',year:'2012'};
+  const t='Prema Sovi (2012) ...';
+  expect(confirmedShortDative(c,t,[ref],[ref])).toBe(true);
+  expect(confirmedShortDative(c,t,[],[ref])).toBe(false);
+  expect(confirmedShortDative(c,t,[ref],[ref,ref])).toBe(false);
+  expect(confirmedShortDative(c,t,[ref],[{...ref,year:'2011'}])).toBe(false);
+  expect(confirmedShortDative(c,c.raw,[ref],[ref])).toBe(false);
+});

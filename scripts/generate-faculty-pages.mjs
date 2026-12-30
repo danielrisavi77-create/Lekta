@@ -24,6 +24,8 @@
 // Stranica bez dovoljno stvarnog sadrzaja (nema izvora/cinjenica/uputa) se NE generira -
 // isti nacin razmisljanja kao noindex gate u generate-citation-tools.mjs za genericke stranice.
 
+import { homeProfiles } from './world-units.mjs';
+import { COUNTRY_SLUGS, buildWorldUnitPage } from './lib/world-rule-pages.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
@@ -36,6 +38,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
 
 const CATALOG_PATH = path.join(ROOT, 'data/catalog/zagreb-catalog.json');
+const WORLD_CATALOG_PATH = path.join(ROOT, 'data/catalog/svijet-catalog.json');
 const PROFILES_HEAVY_PATH = path.join(ROOT, 'data/profiles/verified-profiles-heavy.json');
 const STATUS_META_PATH = path.join(ROOT, 'data/profiles/profile-status.json');
 const DEADLINES_PATH = path.join(ROOT, 'data/submission/academic-deadlines.json');
@@ -45,7 +48,7 @@ const OUT_DIR = path.join(ROOT, 'dist');
 
 const TARGET_WORK_TYPES = ['final', 'graduate', 'seminar', 'specialist', 'doctoral'];
 
-const WORK_TYPE_META = {
+export const WORK_TYPE_META = {
   seminar: { slug: 'seminarski-rad', label: 'seminarski rad', labelCap: 'Seminarski rad' },
   final: { slug: 'zavrsni-rad', label: 'završni rad', labelCap: 'Završni rad' },
   graduate: { slug: 'diplomski-rad', label: 'diplomski rad', labelCap: 'Diplomski rad' },
@@ -55,7 +58,7 @@ const WORK_TYPE_META = {
 
 // Prikazni redoslijed nezavisan o TARGET_WORK_TYPES (procesni redoslijed): akademska
 // progresija (seminarski se pise tijekom studija, zavrsni/diplomski su zavrsni koraci).
-const WORK_TYPE_DISPLAY_ORDER = ['seminar', 'final', 'graduate', 'specialist', 'doctoral'];
+export const WORK_TYPE_DISPLAY_ORDER = ['seminar', 'final', 'graduate', 'specialist', 'doctoral'];
 
 // Lagana, proza-samo kopija tokena iz src/citations/citation-meta.ts (izbjegava esbuild
 // bundling punog citatnog enginea za stranice koje nemaju interaktivan alat).
@@ -247,7 +250,7 @@ function programSlug(program) {
 // checkKey: neki profili (cesto STEM-advisory, vidi memoriju batch4-stem-advisory-pattern)
 // imaju npr. checkFont:false - vrijednost je TU, ali NIJE bodovana/obvezna, samo informativna.
 // Bez ovog gate-a bismo takvu vrijednost prikazali kao tvrdu cinjenicu, sto nije posteno.
-const FIELD_SPECS = [
+export const FIELD_SPECS = [
   // Svaka format() funkcija MORA vratiti null (ne stringificirani "undefined") kad polje
   // stvarno ne postoji u profilu (npr. Algebra profili nemaju font/size/spacing/margins u
   // rules uopce) - inace se null-provjera "values.every(v => v == null)" nikad ne okine i
@@ -1051,11 +1054,16 @@ export function unitSearchIndex(inst, unit, profiles) {
   return { name, programs: [...names], byType };
 }
 
-function buildMasterIndexPage(catalog, existence, profiles) {
-  const relPath = '/fakulteti/';
+/** Pregled ustanova jedne zemlje; `world` je popis stranih zemalja (samo na hrvatskom pregledu), `country` je strana zemlja. */
+export function buildMasterIndexPage(catalog, existence, profiles, { world = [], country = null, shell = chromeShell } = {}) {
+  const relPath = country ? `/fakulteti/${COUNTRY_SLUGS[country.country]}/` : '/fakulteti/';
   const canonical = `${SITE_ORIGIN}${relPath}`;
-  const title = 'Provjera rada po fakultetu: pregled svih ustanova | Lekta';
-  const description = 'Provjeri zahtjeve za seminarski, završni, diplomski, specijalistički i doktorski rad po fakultetu i studiju.';
+  const heading = country ? `Pravila po fakultetu: ${country.countryName}` : 'Provjera rada po fakultetu';
+  const title = country ? `${heading} | Lekta` : 'Provjera rada po fakultetu: pregled svih ustanova | Lekta';
+  const description = `Provjeri zahtjeve za seminarski, završni, diplomski, specijalistički i doktorski rad po fakultetu i studiju${country ? ` (${country.countryName})` : ''}.`;
+  const worldHtml = world.length
+    ? `<p>Druge države: ${world.map((c) => `<a href="/fakulteti/${COUNTRY_SLUGS[c.country]}/">${escapeHtml(c.countryName)}</a>`).join(' · ')}</p>`
+    : '';
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
@@ -1118,8 +1126,10 @@ function buildMasterIndexPage(catalog, existence, profiles) {
     .map((inst) => `<option value="${escapeHtml(inst.id)}">${escapeHtml(inst.name)}</option>`)
     .join('');
   const body = `
-<h1>Provjera rada po fakultetu</h1>
-<p class="lekta-lead">Potraži ustanovu ili studij i odaberi vrstu rada. Naziv studija može biti u katalogu i kad za njega nema posebnih pravila. <a href="/pokrivenost.html">Pogledaj što Lekta provjerava po studiju.</a></p>
+${country ? '<p class="lekta-kicker"><a href="/fakulteti/">Fakulteti</a></p>' : ''}
+<h1>${escapeHtml(heading)}</h1>
+<p class="lekta-lead">Potraži ustanovu ili studij i odaberi vrstu rada. Naziv studija može biti u katalogu i kad za njega nema posebnih pravila. ${country ? '' : '<a href="/pokrivenost.html">Pogledaj što Lekta provjerava po studiju.</a>'}</p>
+${worldHtml}
 <div class="fk-search" role="search">
   <label for="fk-q">Pronađi svoj fakultet</label>
   <input type="search" id="fk-q" autocomplete="off" placeholder="Upiši studij, fakultet ili sveučilište">
@@ -1131,7 +1141,7 @@ function buildMasterIndexPage(catalog, existence, profiles) {
   <p id="fk-q-count" class="fk-search-count" aria-live="polite"></p>
 </div>
 <div id="fk-groups">${groupsHtml}</div>
-<p id="fk-empty" class="fk-search-empty" hidden>Nema rezultata. Provjeri je li tvoj fakultet upisan pod drugim imenom, ili pogledaj <a href="/pokrivenost.html">cijeli popis pokrivenosti</a>.</p>
+<p id="fk-empty" class="fk-search-empty" hidden>Nema rezultata. Provjeri je li tvoj fakultet upisan pod drugim imenom${country ? '' : ', ili pogledaj <a href="/pokrivenost.html">cijeli popis pokrivenosti</a>'}.</p>
 <div class="lekta-disclaimer">
   Popis obuhvaća ustanove iz Lektina kataloga. Posebna pravila vrijede za navedene profile. Ako za odabranu vrstu rada nema posebnog profila, dostupna je opća tehnička provjera.
 </div>
@@ -1140,7 +1150,7 @@ function buildMasterIndexPage(catalog, existence, profiles) {
   <a href="/pokrivenost.html">Pokrivenost profila</a>
 </div>`;
   return {
-    html: pageShell({ title, description, canonical, bodyHtml: body, jsonLd, extraScripts: ['/fakulteti-search.js', '/fakulteti-analytics.js'] }),
+    html: pageShell({ shell, title, description, canonical, bodyHtml: body, jsonLd, extraScripts: ['/fakulteti-search.js', '/fakulteti-analytics.js'] }),
     canonical,
     path: relPath,
   };
@@ -1164,7 +1174,7 @@ function main() {
     for (const u of inst.units || []) unitMeta[u.id] = { name: u.name, instId: inst.id, instName: inst.name };
   }
 
-  const profiles = Object.values(heavy);
+  const profiles = homeProfiles(Object.values(heavy));
   const groups = new Map();
   for (const p of profiles) {
     for (const wt of p.workTypes || []) {
@@ -1210,7 +1220,39 @@ function main() {
     groups, splitKeys, slugOverrides, unitMeta, statusMeta, dryRun.existence, true, deadlines, todayIso, citationIndex, templatesIndex,
   );
 
-  const masterIndex = buildMasterIndexPage(catalog, existence, profiles);
+  // Druge zemlje: stranica po fakultetu i pregled po zemlji, u istom sitemapu.
+  const worldCatalog = loadJson(WORLD_CATALOG_PATH);
+  const worldCountries = [...new Map(worldCatalog.map((i) => [i.country, { country: i.country, countryName: i.countryName }])).values()];
+  const byUnit = Map.groupBy(Object.values(heavy), (p) => p.unitId);
+  const writePage = (relPath, html) => {
+    const dir = path.join(OUT_DIR, relPath);
+    fs.mkdirSync(dir, { recursive: true });
+    fs.writeFileSync(path.join(dir, 'index.html'), html, 'utf-8');
+  };
+  let worldWritten = 0;
+  for (const country of worldCountries) {
+    if (!COUNTRY_SLUGS[country.country]) throw new Error(`Nedostaje adresa za zemlju ${country.country} (COUNTRY_SLUGS)`);
+    const institutions = worldCatalog.filter((i) => i.country === country.country);
+    const worldExistence = new Map();
+    for (const inst of institutions) {
+      for (const unit of inst.units) {
+        const page = buildWorldUnitPage({
+          inst, unit, profiles: byUnit.get(unit.id) ?? [], advisory, fieldSpecs: FIELD_SPECS, workTypes: WORK_TYPE_META,
+          order: WORK_TYPE_DISPLAY_ORDER, origin: SITE_ORIGIN, escapeHtml, sourceLinkHtml, entryHref: facultyEntryHref, pageShell,
+        });
+        if (!page) continue;
+        writePage(page.path, page.html);
+        sitemapUrls.push({ loc: page.canonical, lastmod: page.verifiedAt });
+        worldExistence.set(unit.id, page.workTypes);
+        worldWritten++;
+      }
+    }
+    const index = buildMasterIndexPage(institutions, worldExistence, Object.values(heavy), { country });
+    writePage(index.path, index.html);
+    sitemapUrls.push({ loc: index.canonical });
+  }
+
+  const masterIndex = buildMasterIndexPage(catalog, existence, profiles, { world: worldCountries });
   const masterDir = path.join(OUT_DIR, 'fakulteti');
   fs.mkdirSync(masterDir, { recursive: true });
   fs.writeFileSync(path.join(masterDir, 'index.html'), masterIndex.html, 'utf-8');
@@ -1219,7 +1261,7 @@ function main() {
   fs.writeFileSync(path.join(OUT_DIR, 'fakulteti-search.js'), FAKULTETI_SEARCH_JS, 'utf-8');
   fs.writeFileSync(path.join(OUT_DIR, 'fakulteti-analytics.js'), FAKULTETI_ANALYTICS_JS, 'utf-8');
   fs.writeFileSync(path.join(OUT_DIR, 'sitemap-fakulteti.xml'), buildSitemap(sitemapUrls), 'utf-8');
-  console.log(`[generate-faculty-pages] gotovo. ${written} stranica napisano (+ /fakulteti/ pregled), ${skipped} preskočeno (bez sadržaja), sitemap-fakulteti.xml napisan.`);
+  console.log(`[generate-faculty-pages] gotovo. ${written} stranica napisano (+ /fakulteti/ pregled), ${skipped} preskočeno (bez sadržaja), ${worldWritten} stranica fakulteta u ${worldCountries.length} drugih zemalja, sitemap-fakulteti.xml napisan.`);
 }
 
 // Entry-guard (a ne bezuvjetni main() poziv): omogucuje da vitest UVEZE imenovane exporte

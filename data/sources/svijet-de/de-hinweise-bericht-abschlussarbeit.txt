@@ -1,0 +1,709 @@
+Hs Hannover, Fak. II – Abteilung Bioverfahrenstechnik - 1 -
+Hinweise_Bericht-Abschlussarbeit.doc, Abteilung Bioverfahrenstechnikr Stand: 19.07.2018
+Hinweise für die Erstellung von
+Praxissemesterberichten und Abschlussarbeiten
+INHALTSVERZEICHNIS Seite
+Vorbemerkung 2
+Teil A: Textliche Gestaltung
+1 Aufbau des Berichtes bzw. der Abschlussarbeit 2
+1.1 Einleitung 2
+1.2 Kenntnisstand und Grundlagen 2
+1.3 Material und Methoden 3
+1.4 Versuche, Ergebnisse und Diskussion 3
+1.4.1 Versuche 3
+1.4.2 Ergebnisse 3
+1.4.3 Diskussion 3
+1.5 Schlussfolgerungen und weiteres Vorgehen 4
+1.6 Zusammenfassung 4
+1.7 Literatur 4
+1.8 Anhang 4
+2 Titelseite und letzte Seite 5
+3 Nummerierung der Gliederungsabschnitte 5
+4 Beschriftung von Abbildungen, Tabellen und Gleichungen 6
+5 Seiten-, Absatz-, Zeichenformate, einige Hinweise, Diagramme 6
+6 Zitatbeleg im Text und Literaturverzeichnis 7
+6.1 Zitatbeleg im Text 7
+6.2 Ordnung des Literaturverzeichnisses 7
+6.3 Inhalt des Literaturverzeichnisses 8
+Teil B: Praktische Hinweise
+1 Ablauf der Arbeit 8
+2 Auswertung, statistische Größen 9
+2.1 Allgemeines, Begriffsdefinitionen 9
+2.2 Grundgesamtheit, Stichproben und Zufallsfehler 10
+2.3 Beschreibung von Daten mit statistischen Kennwerten 11
+3 Literaturbeschaffung, Literaturrecherche 13
+4 Formblatt zur Bewertung mit Bewertungskriterien 14
+5 Tipps zur Vortragsgestaltung 16
+Diese Anleitung ist nur für den persönlichen Gebrauch bestimmt. Jede auch nur auszugs-
+weise Wiedergabe oder Veröffentlichung ist ohne Genehmigung der Abteilung nicht ge-
+stattet.
+
+Hs Hannover, Fak. II – Abteilung Bioverfahrenstechnik - 2 -
+Vorbemerkung
+Der vorliegende Text soll eine allgemeine Hilfe bei der Erstellung von Berichten und
+Abschlussarbeiten sein. Bitte verstehen Sie die Ausführungen als Hinweise, die sich
+in vielen Fällen bewährt haben, aber nicht als in jedem Fall anzuwendende Vorschrif-
+ten. Je nach Fachgebiet und Thema kann es im Einzelfall erforderlich sein, vom vor-
+geschlagenen Aufbau der Arbeit abzuweichen, einige Punkte evtl. gar nicht zu be-
+handeln oder andere detaillierter auszuführen.
+Teil A: Textliche Gestaltung
+1 Aufbau des Berichtes bzw. der Abschlussarbeit
+ Titelseite
+ Vorwort, Dank, evtl. eine Bemerkung zum Zustandekommen der Arbeit und Hilfe-
+stellungen oder Förderungen
+ Inhaltsverzeichnis, evtl. zusätzlich Tabellen- und Abbildungsverzeichnis
+ Formelzeichen, Abkürzungen, Indices, Konstanten
+1.1 Einleitung
+Die Einleitung sollte die folgenden Punkte enthalten:
+ Allgemeine Einführung des Lesers in den Problemkreis (Worum geht es? Was ist
+der Anlass für das Projekt oder die Abschlussarbeit?)
+ Zielsetzung der Arbeit, Aufgabenstellung
+ Arbeitshypothese: Welche Erwartungen werden mit der Bearbeitung des Projektes
+verbunden? Was soll bzw. kann dabei herauskommen?
+Ein weiteres Ziel der Einleitung ist es, beim Leser Neugier auf die Lektüre des Be-
+richtes oder der Abschlussarbeit zu wecken. Zweckmäßig kann die Einleitung in „Ein-
+führung“ und „Problemstellung und Zielsetzung“ unterteilt werden.
+Sorgen Sie für eine gute Lesbarkeit und Verständlichkeit Ihres Textes, indem Sie
+möglichst kurze und klare Sätze verwenden.
+1.2 Kenntnisstand und Grundlagen
+In diesem Kapitel findet die Auseinandersetzung mit der Literatur hinsichtlich der
+Aufgabenstellung statt. Folgende Fragen können als Leitfaden dienen:
+ Was ist über das Spezialgebiet bekannt? Wurden ähnliche Problemstellungen
+bereits bearbeitet, wenn ja, mit welchem Ergebnis?
+ In welchen Punkten ist das Wissen unzureichend?
+ Wo oder inwiefern gibt es Kontroversen, die aufgeklärt werden müssen?
+Im Grundlagenteil werden die naturwissenschaftlichen, ökonomischen und techni-
+schen Grundlagen erläutert, die zum Verständnis der Arbeit benötigt werden (incl.
+Gleichungen). Es sollen jedoch keineswegs ganze Textpassagen oder Kapitel aus
+Lehrbüchern übernommen werden. Gedanken und Aussagen, die aus anderen
+Quellen wörtlich oder dem Sinne nach übernommen wurden, müssen als Zitate ge-
+kennzeichnet werden (siehe Kap. 6).
+
+Hs Hannover, Fak. II – Abteilung Bioverfahrenstechnik - 3 -
+1.3 Material und Methoden
+In dieses Kapitel gehören Produkt-, Werkstoff-, Analysen-, Prozess-, Anlagenaufbau-
+und Versuchsbeschreibung. Der Leser soll die Ausgangslage und das methodische
+Vorgehen verstehen können, so dass Versuche nachvollzogen und gegebenenfalls
+wiederholt werden können. Standardverfahren (z. B. nach VDLUFA-Methodenbuch,
+DIN-Normen) müssen nur bei Abweichungen von der Vorschrift im Einzelnen erläu-
+tert werden. Unter Umständen kann bei äußerst umfangreichen Beschreibungen
+auch eine Übertragung in den Anhang erfolgen.
+Unplanmäßige Abweichungen vom Versuchsprogramm, problematische Verfahren,
+fehlerhafte Materialien oder sonstige Störungen sind zu erläutern, wenn sie Interpre-
+tation und Wertung der Ergebnisse beeinflussen könnten.
+Falls Messgeräte mit einer speziellen Methode auf das zu untersuchende Produkt
+kalibriert wurden, sollten entsprechende Kalibrierkurven („eichen“ darf nur das Eich-
+amt) und Messfehler für dieses Produkt aufgeführt werden.
+1.4 Ergebnisse und Diskussion
+Eventuell kann dieses Kapitel in drei Unterkapitel unterteilt werden.
+1.4.1 Versuche
+Unter Umständen ist es sinnvoll, zunächst eine Zusammenstellung der durchgeführ-
+ten Versuche, evtl. mit kurzen Erläuterungen, aufzuführen.
+1.4.2 Ergebnisse
+Wichtig ist ein gut nachvollziehbarer, verständlicher Aufbau der darzustellenden Er-
+gebnisse. Weniger die zeitliche Abfolge als der logische Zusammenhang sind für das
+Verständnis von Bedeutung. Die eigenen Befunde werden dargelegt, ohne zunächst
+auf ihren Stellenwert näher einzugehen. Die Deutung und Gewichtung der Ergebnis-
+se bleibt dem Teil "Diskussion" vorbehalten! Der Ergebnisteil enthält keine Interpre-
+tation!
+Zusammengehörende, vergleichbare oder zum Vergleich herausfordernde Ergeb-
+nisse stellt man zweckmäßig in Tabellen zusammen. Für die Veranschaulichung
+funktionaler Zusammenhänge eigenen sich Diagramme, in denen Messpunkte und
+Fehlerbalken eingetragen sind (siehe Hinweise unter Punkt 4).
+1.4.3 Diskussion
+Ziel der Diskussion ist es, die gewonnenen Ergebnisse kritisch zu analysieren und zu
+bewerten, mit Bekanntem anderer Autoren (wenn möglich) zu vergleichen und
+Schlussfolgerungen zu ziehen. Die folgenden Fragen sollen dabei ein Leitfaden sein:
+ Inwieweit sind Ergebnisse durch Unregelmäßigkeiten bei der Versuchsdurch-
+führung belastet? Sind die Ergebnisse vertrauenswürdig?
+ Wurden die Arbeitshypothesen bestätigt oder nicht?
+ Sind Abweichungen von den erwarteten Ergebnissen plausibel?
+ Wurde das angestrebte Ziel erreicht?
+
+Hs Hannover, Fak. II – Abteilung Bioverfahrenstechnik - 4 -
+1.5 Schlussfolgerungen und weiteres Vorgehen
+Die Schlussfolgerungen schließen den Hauptteil der Arbeit ab. Sie sind Überblick
+und Ausblick zugleich und betonen das wertende Element. Enthalten sein sollen:
+ Ein Fazit aus der Diskussion
+ Folgerungen für die Praxis
+ Folgerungen für weitere Arbeiten: Wo könnten weitere Untersuchungen an-
+schließen? Wo weiß man nach wie vor (zu) wenig? Ist das eingesetzte Ver-
+fahren/der Werkstoff/die Methode brauchbar oder nicht?
+1.6 Zusammenfassung
+In der Zusammenfassung wird die Arbeit in knapper Form referiert. Dazu gehören
+Ziel der Untersuchung, angewandte Methodik, wichtigste Ergebnisse (evtl. auch mit
+Zahlenwerten) und Schlussfolgerungen. Folgende Ziele werden verfolgt:
+ Der Leser soll sich ein Bild von der Arbeit machen und deren Bedeutung für das
+entsprechende Arbeitsgebiet beurteilen können. In aller Eile muss er darüber in-
+formiert werden, welches Problem mit welchen Methoden und welchen Ergeb-
+nissen bearbeitet wurde.
+ Die Zusammenfassung soll dem Leser zum besseren Verständnis einen roten
+Faden durch die Arbeit vorgeben.
+Der Umfang der Zusammenfassung soll bei einer Abschlussarbeit zwei Seiten nicht
+überschreiten. Auf die Formulierung sollte besonderen Wert gelegt werden, da die-
+ses Kapitel oft zuerst oder überhaupt als Einziges gelesen wird. Die Zusammen-
+fassung soll einen Eindruck von der gesamten Arbeit vermitteln.
+1.7 Literatur
+Das Literaturverzeichnis enthält die Quellen, z. B. Fachliteratur, Patente, Internet-
+Adressen, auf die sich der Text bezieht. Es entsteht aus der Notwendigkeit, die Leis-
+tungen anderer als solche kenntlich zu machen und zu belegen, wo ein früher erziel-
+tes Ergebnis nachgelesen werden kann. Nachzuweisen sind allerdings nur die für die
+Erstellung des Textes tatsächlich verwendeten Quellen. Zur Form des Literaturver-
+zeichnisses siehe Kap. 6.
+1.8 Anhang
+Im Anhang ist Platz für die tabellarische Darstellung der Messpunkte aus den einzel-
+nen Diagrammen, lange Messreihen, Fließschemata, mathematische Ableitungen,
+Computer-Protokolle, weitere Diagramme und umfangreiche Analysenmethoden.
+Der Anhang darf jedoch keine wichtigen Aussagen enthalten, die nicht auch in einem
+der Hauptteile angesprochen werden. Der Leser soll die Arbeit ohne Lektüre des
+Anhanges verstehen können.
+
+Hs Hannover, Fak. II – Abteilung Bioverfahrenstechnik - 5 -
+2 Titelseite und letzte Seite
+Auf die Titelseite gehören:
+ Art der Arbeit (Projekt-, Praxisphasenbericht oder Abschlussarbeit [Bachelor, Mas-
+ter])
+ Hochschul- und Fakultäts-/Abteilungsname
+ Titel der Arbeit
+ Autor
+ Namen der betreuenden Personen, prüfenden Personen (meistens identisch)
+ Ausgabe- und Abgabedatum bzw. Berichtszeitraum
+Als letzte Seite wird in der Prüfungsordnung eine Erklärung zur Abschlussarbeit ge-
+fordert, dass die Arbeit selbstständig angefertigt wurde. Die Erklärung kann wie folgt
+lauten:
+„Ich versichere hiermit, dass ich die vorliegende Abschlussarbeit selbstständig ver-
+fasst und keine anderen Quellen und Hilfsmittel als die angegebenen benutzt habe.
+Alle Stellen der Arbeit, die dem Wortlaut oder Sinn nach anderen Werken entnom-
+men sind, habe ich unter Angabe der Quelle kenntlich gemacht. Dies gilt auch für
+alle Abbildungen, Diagramme und Tabellen.
+Die Arbeit wurde bisher in gleicher oder ähnlicher Form keiner anderen Prüfungs-
+kommission vorgelegt und auch nicht veröffentlicht.“
+Falls mit dem Unternehmen vereinbart der Zusatz: Die vorliegende Abschlussarbeit
+darf nicht öffentlich zugänglich gemacht werden und ist daher unter Verschluss auf-
+zubewahren.
+Die Erklärung ist mit Ortsangabe und Datum zu unterschreiben.
+3 Nummerierung der Gliederungsabschnitte
+Die Gliederung, die im Inhaltsverzeichnis dokumentiert wird, hat die Aufgabe, die
+Struktur der Arbeit aufzuzeigen und den Leser mit Hilfe von Seitenverweisen an ge-
+suchte Textstellen zu führen. Dafür gibt es einige Spielregeln:
+ Die aufgelisteten Überschriften müssen mit den im Text vorkommenden identisch
+sein. Sie sind hierarchisch einander zugeordnet.
+ Um diese Struktur deutlich zu machen, werden die Gliederungsabschnitte nach
+der Stellengliederung (auch Stellenklassifikation oder Dezimalgliederung genannt)
+nummeriert. Diese beruht auf der Verwendung von Zahlen, die durch Punkte von-
+einander getrennt, aneinandergefügt werden.
+ Die Bildung eines Abschnitts (z.B. 4.1) zieht also das Erscheinen wenigstens ei-
+nes weiteren Abschnitts vom selben Rang (also z.B. 4.2) nach sich.
+Ein Beispiel für die Verwendung der Stellengliederung ist z. B. Kapitel 1 dieser Richt-
+linie. Einige Tipps dazu:
+ Abschnittsnummern (Unterkapitel) mit mehr als 4 Stufen sind unübersichtlich! Am
+Ende einer Abschnittsnummer steht kein Punkt (DIN 1421). Benötigt man weitere
+Unterteilungen, kann man sich durch besondere Formatierung der Überschriften
+(z.B. Unterstreichen, Kursivschrift, Fettdruck, Aufzählungen a, b, c) behelfen.
+
+Hs Hannover, Fak. II – Abteilung Bioverfahrenstechnik - 6 -
+ Faustregel: Lässt sich nach 8 Seiten keine neue Überschrift bilden, ist der Text
+vermutlich zu wenig strukturiert. Überschriften sind in einem Text ein auf-
+lockerndes Element, man sollte daher nicht darauf verzichten.
+4 Beschriftung von Abbildungen, Tabellen und Gleichungen
+Abbildungen und Tabellen werden beschriftet und nummeriert, damit sie selbst-
+erklärend und ohne zusätzlichen Text verständlich sind. Auf jede Abbildung oder Ta-
+belle wird im Text mindestens einmal unter Nennung der Nummer verwiesen (bei
+erstmaliger Nennung evtl. unterstreichen).
+ Die Nummern (Doppelnummern) werden in aufsteigender Folge nach der Erwäh-
+nung im Text vergeben (für Abbildungen und Tabellen getrennt), die erste Num-
+mer ist jeweils die Kapitelnummer.
+ Abbildungen werden unterhalb, Tabellen oberhalb beschriftet (weil Abbildungen
+von der Achse, Tabellen aber vom Kopf aus gelesen werden), z. B: wie folgt:
+Bild 5.6: Ascorbinsäureverluste in indirekt erhitzter (nicht entgaster) UHT-Milch
+während der Lagerung
+Tab. 4.2: Einfluss des Homogenisierdruckes auf den mittleren Fettkugeldurchmes-
+ser in Sahne mit 10% Fett
+Gleichungen werden ebenfalls Kapitelweise nummeriert (Bsp.: <4.6>). Die verwen-
+deten Größen der Gleichung werden entweder im Text oder in kleinerer Schrift
+(Schriftgröße 10) unter oder neben der Gleichung genannt.
+5 Seiten-, Absatz-, Zeichenformate, einige Hinweise, Diagramme
+Übliche Einstellungen für die Formatierung sind:
+Datei, Seite einrichten, Seitenränder bzw. Format und Layout:
+Oben: 2,5 cm Unten: 2 cm
+Links: 3,0 cm Rechts: 2 cm
+Seitenlänge: 29,7 cm Breite: 21 cm
+Kopfzeile von oben: 1,25 cm
+Fußzeile von unten: 1,25 cm
+Format Zeichen:
+Schriftart: Times New Roman oder Arial
+Schriftgrad: 12
+(Variablen in Gleichungen und Mikroorganismen-Namen: kursiv)
+Format Absatz:
+Ausrichtung: Block
+Zeilenabstand: 1,5 Zeilen
+Hinweise zur Rechtschreibung:
+Bitte die neue Rechtschreibung verwenden. Es gelten die Regeln, die im Duden auf
+den ersten Seiten in den Kapiteln "Richtlinien zur Rechtschreibung, Zeichensetzung
+
+Hs Hannover, Fak. II – Abteilung Bioverfahrenstechnik - 7 -
+und Formenlehre in alphabetischen Kapiteln", "Hinweise für das Maschinen-
+schreiben" und "Richtlinien für den Schriftsatz" aufgeführt sind.
+Hinweise zur Gestaltung von Diagrammen
+ Diagramme sollen gut lesbar, übersichtlich, eindeutig und unmissverständlich
+sein. Das ist besonders wichtig für Diagramme in Präsentationen!
+ Bei Verwendung von Microsoft-Excel ist zu beachten: bei den Diagrammtypen
+„Säulen-„ oder „Balkendiagramm“ werden die Balken gleichmäßig entlang der
+x-Achse verteilt, unabhängig davon, wie groß die x-Werte tatsächlich sind. Soll in
+einer linearen oder logarithmischen Skalierung der tatsächliche x-Wert für die
+Darstellung berücksichtigt werden, muss der „Punkt (xy)“ gewählt werden.
+ Wurden Mehrfachbestimmungen durchgeführt, sollte die Schwankung der Ergeb-
+nisse eingetragen werden (z. B. Mittelwert ± Fehlerintervall).
+ Sollen mehrere Diagramme unmittelbar miteinander verglichen werden, ist es
+sinnvoll, die Achsen einheitlich zu skalieren, um den Vergleich zu ermöglichen.
+6 Zitatbeleg im Text und Literaturverzeichnis
+6.1 Zitatbeleg im Text
+Für natur- und ingenieurwissenschaftliche Arbeiten hat es sich durchgesetzt, im Text
+Autor und Erscheinungsjahr einer Arbeit zu nennen, aus der das Zitat entnommen
+wurde (sogenanntes Name-Datum oder Harvard-System). Bei Büchern oder anderen
+umfangreichen Quellen ist es sinnvoll, auch die Seitenzahl anzugeben, von der zitiert
+wird.
+ Genannt wird nur der Nachname des Autors, es sei denn, zwei gleichnamige Au-
+toren haben im gleichen Jahr publiziert.
+ Name und Erscheinungsjahr werden durch Komma getrennt und in runde oder
+eckige Klammern gesetzt.
+ Mehrere, von einem Autor im selben Jahr veröffentlichte Arbeiten werden zur Un-
+terscheidung durch Zusatz von kleinen, lateinischen Buchstaben gekennzeichnet.
+ Bei mehr als zwei Autoren wird nur der erstgenannte Autor erwähnt und durch den
+Zusatz "et al." (lat.: et alii) das Vorhandensein von mehreren Koautoren angedeu-
+tet.
+ In einem Zitatbeleg mit mehreren Autoren werden deren Namen nach dem Er-
+scheinungsjahr ihrer Arbeiten, und nicht alphabetisch, geordnet (älteste Arbeit zu-
+erst).
+ Wörtliche Zitate sind stets in Anführungszeichen zu setzen und unverändert zu
+übernehmen (sollten möglichst nicht verwendet werden!).
+ Vorsicht ist bei Übernahme von inhaltlichen oder wörtlichen Zitaten aus Sekun-
+därliteratur geboten (z.B. wenn die Originalarbeit nicht zu beschaffen ist). Die Se-
+kundärliteratur wird in diesem Fall mit dem Vermerk "zitiert nach...." angeben.
+Bsp.: „Auf diesen Zusammenhang hatte bereits MAXIMOV (zit. nach SCHMIDT,
+1925) hingewiesen“.
+
+Hs Hannover, Fak. II – Abteilung Bioverfahrenstechnik - 8 -
+In diesem Fall wurde das entsprechende Zitat bei „Schmidt“ gelesen, der
+seinerseits “Maximov“ zitiert hat.
+6.2 Ordnung des Literaturverzeichnisses
+Im Literaturverzeichnis werden die Quellenangaben in einer teils alphabetischen,
+teils chronologischen Ordnung aufgeführt.
+ Höchsten Ordnungswert hat der Name des Erstautors.
+ Hat der Autor allein und zusammen mit anderen publiziert, so werden zuerst die
+Arbeiten aufgeführt, die er allein publiziert hat, und zwar in chronologischer Folge:
+die älteste Arbeit zuerst, die jüngste zuletzt. Danach folgen die Arbeiten mit einem
+Zweitautor, u. z. in alphabetischer Reihenfolge des Zweitautors. Ist das Alphabet
+als Ordnungskriterium ausgeschöpft, tritt wieder die chronologische Ordnung ein.
+ Arbeiten mit mehr als einem Koautor (d.h. mit mehr als zwei Autoren) werden nur
+noch chronologisch geordnet. Überall wird die "a, b, c..." Differenzierung bei Jah-
+reszahlen als zusätzliches Ordnungsmittel benutzt.
+6.3 Inhalt des Literaturverzeichnisses
+Die Quellenangabe im Literaturverzeichnis besteht aus einer Anzahl von biblio-
+graphischen Bestandteilen. Wichtigste Forderungen an die Quellenangabe sind Ein-
+deutigkeit, Verständlichkeit und Vollständigkeit. Grundlage für das richtige Zitieren ist
+DIN-Norm 1505.
+Die Quellenangabe besteht für Zeitschriftenartikel aus:
+Zunahme des Autors, Initialen der Vornamen, Erscheinungsjahr, Titel des Aufsatzes,
+Zeitschriftentitel, Jahrgang (Heft-Nr. ist optional), Seitenzahlen (Anfang und Ende)
+Beispiel:
+THOMET, A.; BACHMANN, H.-P.; SCHAFROTH, K. (2004): Raclettekäse mit Molkenprote-
+inen – innovativ und wirtschaftlich. Deutsche Milchwirtschaft. 55: 397-400
+Für Bücher:
+Zunahme des Autors, Initialen der Vornamen, Erscheinungsjahr, Buchtitel, Auflage
+(wenn es mehrere gibt), Erscheinungsort, Verlag, Band Nr. (falls das Buch Bestand-
+teil einer Reihe ist). Die Angabe der zitierten Seiten aus dem Buch ist nach DIN-
+Norm nicht verpflichtend, für die Nachvollziehbarkeit aber notwendig. Die Seitenzah-
+len sollte daher ebenfalls angegeben werden.
+Beispiel:
+EBEL, H.F.; BLIEFERT, C. (1991): Schreiben und Publizieren in den Naturwissen-
+schaften. 2. Aufl. Weinheim: VCH, S. 267-269
+Für Artikel in Büchern:
+Zunahme des Autors, Initialen der Vornamen, Erscheinungsjahr, Titel des Aufsatzes
+oder des Kapitels, Herausgeber des Buches (wenn nicht gleich Autor des Artikels),
+Titel des Buches, Erscheinungsort, Verlag, Auflage, Band Nr., Seitenzahlen
+Beispiel:
+ROSENAU, J.R.; COLON, G.; WANG, T.C. (1986): Lactic Acid Production from Whey via
+Electrodialysis. In: Food Engineering and Process Applications, Vol. 2: 245-250,
+MAGUER, M. LE; JELEN, P. (Hrsg.), London, New York: Elsevier Appl. Sci. Publ.
+
+Hs Hannover, Fak. II – Abteilung Bioverfahrenstechnik - 9 -
+Für Internetquellen:
+Internetquellen sollen grundsätzlich nicht anders behandelt werden als entsprechend
+konventionell gedruckte Dokumente. Wichtig ist die Angabe des Zugriffdatums auf
+die zitierte Seite, da die Inhalte ja veränderlich sind.
+Beispiel:
+LORENZEN, K. F.: Bewertungskriterien für Diplomarbeiten. URL http://www.fh-
+hamburg.de/pers/Lorenzen/tum/diche2.html. - Aktualisierungsdatum: 12.12.1996.-
+Dateigröße: 192 kB – mailto: lorenzenrzbt.fh-hamburg.de. – FH Hamburg
+Teil B: Praktische Hinweise
+1 Ablauf der Arbeit
+Den grundsätzlichen zeitlichen und organisatorischen Ablauf der Arbeit sowie die
+Zuordnung der Kapitel der schriftlichen Ausarbeitung zu den Ablaufphasen gibt das
+Schema auf der folgenden Seite wieder. Bitte beachten Sie, dass der endgültige
+Entwurf der Abschlussarbeit ca. 4 Wochen vor dem geplanten Termin für das Kollo-
+quium vorliegen sollte.
+Hinweise zur Abgabe der Arbeiten
+Praxisphasenberichte und Projektarbeiten werden beim Betreuer in einfacher Aus-
+führung abgeben. Die Form der Abgabe erfolgt in Absprache mit dem Betreuer ent-
+weder in elektronischer Form oder in ausgedruckter Form.
+Die Bachelorarbeit wird in zweifacher Form im Prüfungsamt (Frau Gützkow) abgege-
+ben. Ein Exemplar ist für das Prüfungsamt (Form: elektronisch auf CD, zusätzlich
+Titelblatt und unterschriebene, eidesstattliche Erklärung in Papierform), das zweite
+für den Betreuer /die Betreuerin (Form: gedruckt und gebunden, einschließlich unter-
+schriebener eidesstattlicher Erklärung) bestimmt.
+
+Hs Hannover, Fak. II – Abteilung Bioverfahrenstechnik - 10 -Kap. 2
+Fo rm ulie re n vo n
+Zie ls etz u ng u n d
+Au fg a be n st ellu n g
+Fe s tleg e n de r Z ie l-,
+Ein flu ß - u n d
+St örg rö ß e n
+Au fs te llen d e s
+Ve rs u ch s - u nd
+Ze itp la ne s
+D ur ch fü hr en d e r
+Ve rs u ch e
+Au s w e rte n d e r
+Ve rs u ch e
+Lite ra tu ra us w e rtu n g
+Inte rp re ta tio n,
+Vo rh e rs ag e
+M od e llb ildu n g
+Ü be rp rü fu ng d e s
+M od e lls du rc h
+erg ä n ze n de
+Ve rs u ch e
+Kap. 1
+Kap. 3
+Kap. 4.1
+Kap. 5
+Kap. 7
+Kap. 8
+Kap. 4.2
+Original-
+protokolle
+Anmerkungen:
+Es handelt sich bei dem untersuchten Ge-
+genstand (Lebensmittel, Modellsystem) um
+ein System mit Einfluss- und Zielgrößen,
+zwischen denen zunächst unbekannte kau-
+sale Zusammenhänge bestehen.
+Einflussgrößen lassen sich unterteilen in
+konstant gehaltene Einflussgrößen und vari-
+ierte Einflussgrößen. Unter Umständen sind
+auch Störgrößen zu berücksichtigen (z.B.
+saisonale Schwankungen des Rohstoffes).
+Die ausgewählten Zielgrößen müssen zwei
+Forderungen erfüllen:
+ unter Praxisbedingungen einfach zu
+messende Größen
+ sie müssen zur Beurteilung und Wertung
+des Untersuchungsgegenstandes gut ge-
+eignet sein.
+Ziel der gesamten Arbeit und speziell der
+Versuchsplanung ist es, die Beziehungen
+zwischen Zielgrößen und Einflussfaktoren zu
+ermitteln. Die richtige Auswahl eines (sta-
+tistischen) Versuchsplans führt zu einem
+optimalen Verhältnis zwischen Versuchsauf-
+wand und gewonnenen Informationen.
+2 Auswertung, statistische Größen
+2.1 Allgemeines, Begriffsdefinitionen
+Die durchgeführten Experimente führen zu einer Vielzahl von Messdaten. Um diese
+hinsichtlich ihrer Genauigkeit und Vertrauenswürdigkeit bewerten zu können, werden
+statistische Kenngrößen wie Wiederholbarkeit, Vergleichbarkeit und Fehler benutzt.
+Zudem erlaubt die Auswertung der Daten mit statistischen Verfahren, anhand geeig-
+neter Teilmengen (=Stichproben) allgemeingültige Aussagen über die Grundgesamt-
+heit der Daten zu treffen. Statistische Verfahren sind daher als grundlegendes
+„Werkzeug“ der Tätigkeit eines Ingenieurs zu sehen und sollten jedem angehenden
+Ingenieur zumindest in den Grundzügen bekannt sein.
+
+Hs Hannover, Fak. II - Abteilung Bioverfahrenstechnik - 11 -
+Empfohlene Literatur zu diesem Thema:
+ Kleppmann, W. (1998): Taschenbuch Versuchsplanung. München: Hanser
+ http://www.statsoft.com/textbook/stathome.html
+ Sachs, L. (1992): Angewandte Statistik. 7. Aufl. Berlin: Springer
+Die folgenden Begriffe sind dem VDLUFA-Methodenbuch Band VI entnommen und
+sollten zu den jeweils verwendeten Methoden angegeben werden:
+Ergebnis: „Nach den Methoden dieses Methodenbuches angegebene Ergebnisse
+setzen voraus, dass derselbe Mitarbeiter mit derselben Probe gleichzeitig min-
+destens 2 Bestimmungen durchgeführt hat.
+Unter der Voraussetzung, dass die Bedingungen der Wiederholgrenze erfüllt sind, ist
+aus den erhaltenen Einzelwerten das arithmetische Mittel zu bilden und dieses als
+Ergebnis der Untersuchung im Untersuchungsbericht anzugeben.“
+Wiederholgrenze (r, auch Präzision): „Unter Wiederholgrenze wird die Differenz
+der Ergebnisse zweier Bestimmungen verstanden, die mit demselben Unter-
+suchungsmaterial, von demselben Mitarbeiter unmittelbar hintereinander durch-
+geführt wurden. Wird der bei einer Methode angegebene Wert für die Wieder-
+holgrenze überschritten, ist mindestens eine weitere Bestimmung durchzuführen.“ Im
+Methodenbuch sind für die einzelnen Analysenverfahren Werte für die Wiederhol-
+grenze angegeben.
+Vergleichgrenze (R): Unter Vergleichgrenze ist „die Differenz zweier Prüfergebnisse
+zu verstehen, die an identischem Material, von verschiedenen Mitarbeitern, eventuell
+in verschiedenen Labors erhalten wurden.“
+Nicht im Methodenbuch definiert ist der Begriff der Reproduzierbarkeit (auch Reli-
+abilität). Wir verstehen darunter eine Größe, die angibt, mit welcher Streuung ein
+einmal erhaltenen Versuchsergebnis bei Wiederholung des Versuches und den-
+selben Einstellungen der Einflussgrößen wiederum erhalten wird. Die Reproduzier-
+barkeit beinhaltet somit Streuungen des Ergebnisses durch nicht erfassbare Stör-
+größen, unvermeidbare Schwankungen im Versuchsablauf und der Analysen-
+methode. Leider werden in vielen Quellen die Begriffe Wiederholbarkeit und Repro-
+duzierbarkeit auch synonym gebraucht.
+2.2 Grundgesamtheit, Stichproben und Zufallsfehler
+Die folgenden Aussagen sind dem Buch: SKOOG, LEARY „Instrumentelle Analytik“,
+Springer: Berlin 1996 entnommen. Dort ist auch eine verständliche Beschreibung
+verschiedener Fehlerarten zu finden.
+Bei der statistischen Behandlung von Daten geht man davon aus, dass die geringe
+Zahl von selbst erhaltenen experimentellen Ergebnissen ein Bruchteil einer unend-
+lichen Zahl der Werte ist, die bei unbegrenzt zur Verfügung stehender Zeit und Mate-
+rial erhalten werden könnte. Statistiker nennen eine Handvoll Daten eine Stichpro-
+be, engl. sample und betrachten diese als Teilmenge einer unbegrenzten Grundge-
+samtheit oder Population, engl. population von Daten, die prinzipiell existieren.
+
+Hs Hannover, Fak. II - Abteilung Bioverfahrenstechnik - 12 -
+Immer dann, wenn analytische Messungen für dieselbe Probe wiederholt werden,
+streuen die erhaltenen Daten aufgrund von zufälligen oder unbestimmten Fehlern,
+d.h. die Gegenwart von Zufallsfehlern (engl. random error) wird durch die Ungenau-
+igkeit der Daten reflektiert. Die zufällige Natur unbestimmter Fehler ermöglicht es,
+diese Effekte mit statistischen Methoden zu behandeln.
+Die Gesetze der Statistik treffen strikt nur aus Populationen zu; wendet man sie auf
+eine Stichprobe an, muss vorausgesetzt werden, dass diese auch wirklich repräsen-
+tativ für die Grundgesamtheit ist. Weil es keine Sicherheit dafür gibt, dass diese An-
+nahme zutrifft, können Aussagen über Zufallsfehler nur als Wahrscheinlichkeiten
+formuliert werden.
+2.3 Beschreibung von Daten mit statistischen Kennwerten
+Um einen Datensatz und seine Genauigkeit zu beschreiben, sind die Begriffe Mittel-
+wert, Standardabweichung, Varianz, Standardfehler und Variarionskoeffizient
+allgemein verbreitet und werden im folgenden aufgeführt (auch DIN 53804 Teil 1).
+Der Mittelwert der Stichprobe, engl. mean (x ) ist der Durchschnittswert eines end-
+lichen Datensatzes (im Gegensatz zum Populationsmittel ). Der arithmetische Mit-
+telwert berechnet sich als Summe der Einzelwerte xi der Stichprobe geteilt durch ihre
+Anzahl N.x
+x
+N
+i
+i
+N
+
+
+1
+Alternativ kann der Median (früher Zentralwert), engl. median(x)~ eine Stichprobe
+beschreiben. Der Median einer Stichprobe ist bei einer ungeraden Anzahl von Ein-
+zelwerten der Wert in der Mitte der Rangfolge, so daß jeder Teil 50% der Werte der
+Verteilung enthält:ungeradeN;~ 2/)1(  Nxx
+Bei einer geraden Anzahl N von Einzelwerten wird der Median durch das arithme-
+tische Mittel der beiden Werte in der Mitte der Rangfolge definiert:geradeN;)(
+2
+1~ 12/2/  NN xxx
+Der Median ist zu bevorzugen beim Vorliegen von ordinalskalierten Beobachtungen
+(Rangdaten), nur weniger Messwerte, asymmetrischen Verteilungen und bei Ver-
+dacht auf Ausreißer. Im Gegensatz zum arithmetischen Mittelwert hängt der Median
+von den Extremwerten der Stichprobe nicht ab.
+
+Hs Hannover, Fak. II - Abteilung Bioverfahrenstechnik - 13 -
+Die Standardabweichung, engl. standard deviation (s) einer endlichen Stichprobe
+ist ein Maß für die Abweichung der Einzelmesswerte vom Mittelwert, also für die
+Streuung der Messwerte. Sie ist gegeben durch:1
+/
+1
+)( 1
+2
+1
+2
+1
+2
+
+
+
+
+
+
+
+
+
+
+
+
+   
+N
+Nxx
+N
+xx
+s
+N
+i
+N
+i
+ii
+N
+i
+i
+Im Gegensatz zur Standardabweichung der Grundgesamtheit () erscheint im Nen-
+ner N -1, definiert als die Zahl der Freiheitsgrade, anstelle von N. Vorteil ist, dass für
+die Standardabweichung die gleiche Einheit wie für die Messwerte gilt.
+Die Varianz, engl. variance (s2) ist das Quadrat der Standardabweichung. Vorteil ist
+hier, dass sich Varianzen additiv kombinieren lassen, falls in einem System mehrere
+unabhängige Quellen für Zufallsfehler vorliegen.
+Der Variationskoeffizient, engl. coefficient of variation (CV), auch bezeichnet als
+relative Standardabweichung, engl. relative standard deviation (RSD) ist oft infor-
+mativer als der absolute, wenn die Standardabweichungen von unterschiedlich gro-
+ßen Messwerten verglichen werden sollen. Für den Variationskoeffizienten gilt:CV s
+x
+ 100%
+Die bislang aufgeführten Größen beziehen sich auf den wahrscheinlichen Fehler bei
+der (wiederholten) Messung einer einzigen Probe. Wird eine Reihe von Stichproben,
+jede mit N Werten, willkürlich aus einer Grundgesamtheit von Werten genommen,
+dann zeigt der Mittelwert jedes Datensatzes mit zunehmendem N immer weniger
+Streuung. Die Standardabweichung jedes Mittelwertes wird Standardfehler des Mit-
+telwertes, engl. standard error of the mean (sm odersx ) genannt.
+Der Standardfehler verhält sich umgekehrt proportional zur Quadratwurzel der Zahl
+von Daten, die zur Berechnung des Mittelwertes verwendet wurden. Daher gilt:s s
+N
+x 
+
+Hs Hannover, Fak. II - Abteilung Bioverfahrenstechnik - 14 -
+Bitte beachten:
+ Zur Beurteilung der Güte einer Messung gibt man bei Messwerten, die angenähert
+normalverteilt sind, das Resultat an als Mittelwert mit zugehörigem Standardfehler.
+Dies ist aber nur sinnvoll, wenn auch die Anzahl der dazu verwendeten Werte (N)
+angegeben wird.
+ Werden in einer Abbildung Fehlerbalken eingezeichnet, so ist anzugeben, wel-
+ches Intervall diese Fehlerbalken bezeichnen (z.B. Min/Max-Wert, Standard-
+abweichung, Vertrauensgrenzen, engl. confidence limit).
+3 Literaturbeschaffung, Literaturrecherche
+Literaturbeschaffung: An der Hochschule Hannover ist ein elektronisches Katalog-
+system verfügbar, das den gesamten Bestand an Büchern (Monographien), Zeit-
+schriften und sogenannter grauer Literatur (Tagungsberichte, Dissertationen) enthält.
+Dieser Katalog, auch OPAC genannt (Online Public Access Catalogue), hat die frü-
+her verwendeten Karteikästen und Microfiches abgelöst. Im Gegensatz zu diesen
+herkömmlichen Systemen, die einen getrennten Zugang zur Literatur über Ver-
+fassernamen, Titel oder Schlagworte ermöglicht haben, erlaubt der OPAC die Suche
+mit beliebigen, frei kombinierbaren Suchbegriffen.
+Wichtig: Im OPAC kann nur nach Monographien, Zeitschriftentiteln etc. gesucht wer-
+den, nicht nach einzelnen Zeitschriftenaufsätzen und deren Inhalt.
+Die Homepage der Teilbibliothek der Abt. Bioverfahrenstechnik finden Sie unter:
+http://www.hs-hannover.de/bibl/kontakt/standorte/bv/index.html
+Informationen über das Bibliothekssystem erhalten Sie auch von Herrn Feig und
+Frau Kämmerer sowie den ausliegenden Hinweisblättern „Bibliotheksinfo“.
+Literaturrecherche: Die Literaturdatenbanken bieten gegenüber dem Inhalt des
+OPACs den Vorteil, dass nach einzelnen Zeitschriftenartikeln gesucht werden kann,
+die dann im allg. mit einem Abstract ausgegeben und gedruckt werden können. Es
+ist wiederum die Suche nach beliebigen, auch kombinierten Suchbegriffen möglich.
+Es stehen Datenbanken für verschiedene Fachgebiete zur Verfügung, die für uns
+wichtigste ist die FSTA (Food Science and Technology Abstracts).
+4 Formblatt zur Bewertung mit Bewertungskriterien
+Das Formblatt auf der folgenden Seite enthält die für die Bewertung des Berichtes
+und der Abschlussarbeit relevanten Bewertungskriterien.
+
+Hs Hannover, Fak. II - Abteilung Bioverfahrenstechnik - 15 -
+Praxisphase/Projektarbeit xxxxxxx – Bewertung
+Thema: xxx
+Firma: xxx
+Zeitraum: xx.xx.xxxx – xx.xx.xxxx
+Kriterium Beurteilung Note
+Gliederung
+Aufgabenstellung
+Grundlagen /
+Stand des
+Wissens
+Literaturverzeichnis:
+(Vollständigkeit, kor-
+rekte Zitierweise)
+Vorgehensweise /
+Material und
+Methoden
+Darstellung Ergeb-
+nisse
+Diskussion /
+Schlussfolgerungen
+Zusammenfassung
+Sprache / logische
+Zusammenhänge,
+Wissenschaftl. Stil
+Rechtschreibung /
+Zeichensetzung
+Layout / Umfang
+Gesamtnote
+Gez.: Dozent*in, Datum:
+
+Hs Hannover, Fak. II - Abteilung Bioverfahrenstechnik - 16 -
+5 Tipps zur Vortragsgestaltung
+In diesem Kapitel sollen einige Stichworte und Anregungen zur Vortragsgestaltung
+gegeben werden. Diese sind keineswegs vollständig! Ausführliche, gleichzeitig gut zu
+lesende Anleitungen zum Thema „Vortragen“ geben z. B. folgende Bücher:
+EBEL, H.F., BLIEFERT, C. (1992): Vortragen in Naturwissenschaft, Technik und Medi-
+zin. 2. Aufl., Weinheim, VCH Verlagsgesellschaft.
+KÜRSTEINER, P. (2002): Reden, Vortragen, Begeistern. Weinheim, Beltz.
+W-Fragen und Gedanken zur Vortragskonzeption
+Wer sind meine Zuhörer?
+Was erwarten meine Zuhörer?
+Was möchte ich Ihnen vermitteln?
+Was ist das Ziel?
+Wie möchte ich mein Ziel erreichen?
+Welchen Nutzen hat es für den Zuhörer?
+Welche Information ist damit bedeutsam?
+Welche ist nebensächlich und ev. vernachlässigbar oder zu kürzen?
+Welche Hilfsmittel stehen zur Verfügung?
+Wie ist der Zeitrahmen?
+Wie sind die weiteren Randbedingungen?
+Wie sollte somit der Titel des Vortrags lauten?
+Struktur des Vortrags
+I. Auswahl und Gestaltung der Räumlichkeiten
+Sorgen Sie für eine angenehme Atmosphäre
+Testen der Medien vorher!
+Auswahl der Medien
+II: Geben Sie organisatorische Hinweise
+Zeitrahmen, Pausengestaltung, formale Prozeduren
+möglichst visuell
+iii. Einleitung in den Vortrag/Präsentation (5-10% der Vortragszeit)
+Vorstellen des Themas/Inhaltes (Gliederungsfolie)
+Was ist der Inhalt/Grund, das Ziel?
+Wie wird der Inhalt behandelt (Material/Methoden/Ergebnisse)?
+Warum beschäftigen Sie sich mit dem Inhalt?
+Welcher Nutzen bzw. welche Anwendungen sind abzuleiten?
+
+Hs Hannover, Fak. II - Abteilung Bioverfahrenstechnik - 17 -
+IV. Ausführung der einzelnen Punkte
+Theoretische Basis, Arbeitshypothese (ca. 5-10%)
+Material und Methoden (ca. 10-30%)
+Was braucht der Zuhörer, um die folgenden Schritte zu verstehen?
+Kurz und prägnant das Wesentliche anhand von Anlagenskizzen, Fließbildern,
+wichtigen Analysen, Stoffdaten der verwendeten Produkte, Abläufe erläutern
+(nicht zuviele Details, später ist Fragen erlaubt)
+Ergebnisse und Diskussion (ca. 40 - 50%)
+Grafiken/Tabellen
+zunächst Darstellung erläutern: Achsen/Produkte/Parameter
+Verlauf der Kurven
+Diskussion und Interpretation „weniger ist manchmal mehr“
+Schlussfolgerungen/Ausblick (ca. 10%)
+Ziel/Grund nochmals aufgreifen
+Evtl. einen Vorschlag, eine Hypothese oder ein Modell formulieren
+eine Untersuchung zur Verifikation, Berechnungen/Abschätzungen
+Wo sind noch Lücken, was wurde geklärt?
+Zusammenfassung (ca. 5%, evtl. zusammen mit Schlussfolgerungen)
+Ziel nochmals nennen! Ziel erreicht?
+Was sollte der Zuhörer mitnehmen?
+Wesentliches stichpunktartig zusammenstellen!
+(Am besten mit einem Dank abschließen)
+Auftreten, das „Sich-präsentieren“
+(notwendig für die Übereinstimmung zwischen verbalem und nonverbalem Ausdruck)
+Erscheinungsbild
+(Ihre Mitteilung und nicht Ihre Kleidung sollte im Vordergrund stehen)
+Kleidung angemessen
+nicht zu locker, denn das ist meist ein Widerspruch zum Anlass des Vortrags
+am besten nicht zu bunt
+Körperliches Verhalten
+offen, freundlich und raumnutzend, aufrecht
+nicht in den Overhead oder zur Wand, sondern zum Publikum sprechen
+Gewicht auf beide Beine verteilt
+langsame Bewegungen
+Hände nicht in die Tasche
+Hände unterstützen die Aussagen oder negieren sie
+Stimme/Sprachmuster/verbales Verhalten
+deutlich und bestimmt
+nicht zu leise oder zu laut
+einfache, kurze Sätze
+Pausen nutzen und machen
+zum Herausheben modulieren

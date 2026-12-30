@@ -1,4 +1,4 @@
-import type { ThesisProfile, RuleEntry, SourceEntry } from '../profiles/profile-schema';
+import { verifiedOnSnapshot, type ThesisProfile, type RuleEntry, type SourceEntry } from '../profiles/profile-schema';
 import { collectCompileDiagnostics } from '../profiles/rule-compiler';
 
 /**
@@ -116,7 +116,7 @@ export function runVerificationGate(
         const src = sourceById.get(entry.sourceId)!;
         if (src.snapshotPath == null || src.snapshotHash == null) {
           push(profile.id, entry.ruleId, 'source-no-snapshot', `Izvor "${entry.sourceId}" nema snapshot plus hash.`);
-        } else if (src.validityClass === 'stable' && entry.verifiedHash != null && entry.verifiedHash !== src.snapshotHash) {
+        } else if (src.validityClass === 'stable' && entry.verifiedHash != null && !verifiedOnSnapshot(src, entry.verifiedHash)) {
           // Snapshot STABILNOG izvora promijenjen nakon verifikacije: pravilo je verificirano
           // protiv starog teksta i mora na reverifikaciju (sekcija 6). Volatile izvori (npr.
           // stranice studija) smiju driftati bez rusenja CI, isto kao kod freshness pravila
@@ -147,7 +147,7 @@ export function runVerificationGate(
         const addSrc = sourceById.get(add.sourceId)!;
         if (addSrc.snapshotPath == null || addSrc.snapshotHash == null) {
           push(profile.id, entry.ruleId, 'scored-addsrc-no-snapshot', `Dopunski izvor "${add.sourceId}" nema snapshot plus hash.`);
-        } else if (addSrc.validityClass === 'stable' && add.verifiedHash != null && add.verifiedHash !== addSrc.snapshotHash) {
+        } else if (addSrc.validityClass === 'stable' && add.verifiedHash != null && !verifiedOnSnapshot(addSrc, add.verifiedHash)) {
           push(profile.id, entry.ruleId, 'scored-addsrc-drift', `Dopunski izvor "${add.sourceId}" promijenjen nakon verifikacije.`);
         }
         if (add.sourcePage == null) {

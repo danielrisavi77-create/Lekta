@@ -15,6 +15,7 @@ import * as nodeModule from 'node:module';
 import { resolve } from 'node:path';
 import { transformSync } from 'esbuild';
 import { normalize, sectionName } from '../../src/utils/helpers';
+import { sourceList } from '../../src/analysis/basic-section-variants';
 import * as zapisDatumi from '../../src/citations/zapis-datumi';
 
 type Ref = { text: string; author?: string; year?: string; noDate?: string; p?: number };
@@ -49,7 +50,7 @@ export function loadReferenceParser(mutate: (src: string) => string = (s) => s, 
     .replace(/^import .*$/gm, '')
     .replace(/^export \{([^}]*)\};?\s*$/m, 'return {$1};')
     .replace(/^export /gm, '');
-  const uvoz: Record<string, unknown> = { normalize, sectionName, ...zapisDatumi };
+  const uvoz: Record<string, unknown> = { normalize, sectionName, sourceList, ...zapisDatumi };
   return new Function(...Object.keys(uvoz), js)(...Object.values(uvoz)) as ReferenceParser;
 }
 

@@ -7,17 +7,17 @@
  */
 import type { RepairFixerRequest } from '../report/repair-client';
 import { REPAIR_MAX_REFERENCES } from '../report/repair-contract';
-import { DEEP_CAPABLE } from '../repair/default-selection';
+import { scopedRepairParams } from '../repair/default-selection';
 import type { RepairableItem } from './repair-panel';
 
 export function serverRepairRequest(
-  item: Pick<RepairableItem, 'fixerId' | 'ruleId' | 'params' | 'mentorOverride'>,
+  item: Pick<RepairableItem, 'fixerId' | 'ruleId' | 'params' | 'mentorOverride'> & { violated?: boolean },
   deep: boolean,
 ): RepairFixerRequest {
   return {
     fixerId: item.fixerId,
     ruleId: item.ruleId,
-    params: deep && DEEP_CAPABLE.has(item.fixerId) ? { ...item.params, deep: true } : item.params,
+    params: scopedRepairParams(item, deep),
     ...(item.mentorOverride === true ? { mentorOverride: true as const } : {}),
   };
 }
@@ -29,13 +29,13 @@ export function serverRepairRequest(
 interface RepairReference { title: string; year: number | null; raw: string }
 
 export async function repairReferencesFrom(r: { details?: { references?: Array<{ raw?: unknown; year?: unknown } | null> } }): Promise<RepairReference[]> {
-  const { parseReference } = await import('../citations/parse-reference');
+  const [{ parseReference }, { godinaIzvanPristupa }] = await Promise.all([import('../citations/parse-reference'), import('../citations/zapis-datumi')]);
   return (r.details?.references || [])
     .flatMap((x) => {
       const raw = x?.raw ? String(x.raw) : '';
       if (!x || !raw.trim()) return [];
       const f = parseReference(raw, 'auto').fields;
-      const year = Number(f.year ?? x.year);
+      const year = Number(f.year || godinaIzvanPristupa(raw, x.year) || NaN);
       const title = String(f.title || '').trim();
       return title ? [{ title, year: Number.isFinite(year) ? year : null, raw }] : [];
     })

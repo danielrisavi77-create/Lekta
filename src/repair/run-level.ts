@@ -644,3 +644,36 @@ export function stripDirectFormatting(documentXml: string, opts: RunLevelOptions
   const applied = paragraphsTouched > 0;
   return { xml: applied ? newXml : documentXml, applied, paragraphsTouched, runsTouched };
 }
+
+/** Lokalni popravak tijela ne mijenja zajedničke stilove. Duge stavke popisa mogu
+ * pratiti font teksta. Prored i veličinu nasljeđuju samo u radu koji je sam popis. */
+export function bodyProseRanges(xml: string, defaultId: string, includeListText: boolean): Array<[number, number]> {
+  const ordinary: Array<[number, number]> = [];
+  const lists: Array<[number, number]> = [];
+  const tables = balancedRanges(xml, 'w:tbl');
+  const skip = paragraphSkipper(xml, [defaultId, 'BodyText', 'FirstParagraph', 'Tijeloteksta', 'ListParagraph']);
+  for (const range of balancedRanges(xml, 'w:p')) {
+    const [start, end] = range;
+    const p = xml.slice(start, end);
+    if (insideRanges(start, tables) || skip(p, start) || hasBlockQuoteIndent(p)) continue;
+    if (/<w:(?:sdt|pPrChange|rPrChange|del|ins|moveFrom|moveTo|drawing|pict|object|sectPr|outlineLvl|framePr|fldSimple|instrText|fldChar|tab|pageBreakBefore|keepNext)\b|<m:oMath/.test(p)) continue;
+    if (/<w:jc\b[^>]*w:val="(?:center|right|end)"/.test(p)) continue;
+    const text = [...p.matchAll(/<w:t\b[^>]*?>([^<]*)<\/w:t>/g)].map(m => m[1]).join('').trim();
+    // Izričit stil osnovnog teksta ili numeracija daju dodatni dokaz za kraće retke.
+    const list = /<w:pStyle\b[^>]*w:val="ListParagraph"|<w:numPr\b/.test(p);
+    const bodyStyle = /<w:pStyle\b[^>]*w:val="(?:BodyText|Tijeloteksta)"/.test(p);
+    const minimum = includeListText && (list || bodyStyle) ? 35 : 70;
+    if (text.length < minimum || /^(?:sadržaj\s+1|(?:slika|tablica|grafikon|prilog|figure|table)\s*\d|izvor\s*:|https?:)/i.test(text)) continue;
+    if (text === text.toUpperCase()) continue;
+    if (list) lists.push(range);
+    else ordinary.push(range);
+  }
+  if (lists.length < 3) return ordinary;
+  if (!ordinary.length) return lists;
+  return includeListText ? ordinary.concat(lists).sort((a, b) => a[0] - b[0]) : ordinary;
+}
+
+export function protectedProseRun(run: string): boolean {
+  return !/<w:t\b/.test(run) || /<w:(?:rStyle|vertAlign|sym|vanish|footnoteReference|endnoteReference|rtl|position|fitText)\b/.test(run)
+    || [...run.matchAll(/w:(?:ascii|hAnsi)="([^"]*)"/g)].some(m => SYMBOL_FONTS.has(m[1].toLowerCase()));
+}

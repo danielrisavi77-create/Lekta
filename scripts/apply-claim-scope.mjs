@@ -10,10 +10,11 @@
  * specifikacija u istoj recenici nabroji i tijelo i fusnotu, pa predlagac uzme krivu rijec kao
  * opseg. Bez alata je svaki takav slucaj rucna izmjena JSON-a.
  *
- * GRANICA KOJU OVAJ ALAT NE PRELAZI, i ona je ista koju je iznudio FER pilot:
+ * GRANICE:
  *
- *  1. UBLAZEN MODALITET SE NE UPISUJE. `recommendation`, `permission` i `condition` traze covjeka,
- *     bez obzira tko pokrece alat. FER pilot je oborio 4 od 5 tvrdnji i nijedna nije pala na krivom
+ *  1. UBLAZEN MODALITET TRAZI BILJESKU. `recommendation`, `permission` i `condition` upisuje onaj tko je
+ *     procitao citat, agent ili osoba (odluka vlasnika 2026-12-27), i u `note` kaze na sto se ublazavanje
+ *     odnosi. FER pilot je oborio 4 od 5 tvrdnji i nijedna nije pala na krivom
  *     prijepisu nego na TUMACENJU (preporuka citana kao obveza), a pripisivanje ublazavanja pravoj
  *     osi je citanje, ne uzorak (`ferit`: "Rad se pise na racunalu (preporuca se MS Word) uz prored
  *     od 1,5" - ublazavanje veze PROGRAM, ne prored).
@@ -75,11 +76,11 @@ function validate(decisions, source) {
     seen.add(d.ruleId);
     if (!MODALITIES.has(d.modality)) fail(`${d.ruleId}: modality "${d.modality}" nije iz vokabulara.`);
     if (!SCOPES.has(d.scope)) fail(`${d.ruleId}: scope "${d.scope}" nije iz vokabulara.`);
-    if (SOFT.has(d.modality) && source !== 'human') {
+    if (SOFT.has(d.modality) && source !== 'human' && !String(d.note ?? '').trim()) {
       fail(
-        `${d.ruleId}: modalitet "${d.modality}" je UBLAZEN i trazi covjeka.\n` +
+        `${d.ruleId}: modalitet "${d.modality}" je UBLAZEN i trazi biljesku (note).\n` +
           '  Pripisivanje ublazavanja pravoj osi je citanje, ne uzorak: FER pilot je na tome oborio\n' +
-          '  4 od 5 tvrdnji. Pokreni s --human i potpisom ako si TI to procitao/la u izvoru.',
+          '  4 od 5 tvrdnji. U note napisi na sto se u citatu odnosi ublazavanje.',
       );
     }
   }

@@ -1,0 +1,355 @@
+Trabajo Fin de Grado (Gr.CCAA)
+Guía docente 2026-27
+PRESENTACIÓN
+El Trabajo Fin de Grado (TFG) es un trabajo individual de carácter obligatorio que cada
+estudiante debe realizar bajo la orientación de un tutor. Permite al alumno poner en práctica los
+conocimientos adquiridos en la carrera en un proyecto tutelado por un profesor de la Universidad,
+que deberá llevar a cabo de manera individual y defender públicamente ante un tribunal.
+Titulación: Grado en Ciencias Ambientales
+Módulo/Materia: Módulo VI - Trabajo Fin de Grado
+ECTS: 15 ECTS
+Curso, semestre: 4º y 5º curso, anual
+Carácter: obligatorio
+Profesorado: Dra. Mercedes Valerio Galán (Coordinadora) y los tutores
+responsables de los TFG asignados a los alumnos.
+Idioma: eespañol inglés
+Requisitos: tener superados 162 ECTS en el momento de matricularse en el TFG.
+RESULTADOS DE APRENDIZAJE (Competencias)
+Competencias básicas
+CB1 - Que los estudiantes hayan demostrado poseer y comprender conocimientos en un área de
+estudio que parte de la base de la educación secundaria general, y se suele encontrar a un nivel
+que, si bien se apoya en libros de texto avanzados, incluye también algunos aspectos que
+implican conocimientos procedentes de la vanguardia de su campo de estudio.
+CB2 - Que los estudiantes sepan aplicar sus conocimientos a su trabajo o vocación de una forma
+profesional y posean las competencias que suelen demostrarse por medio de la elaboración y
+defensa de argumentos y la resolución de problemas dentro de su área de estudio.
+CB3 - Que los estudiantes tengan la capacidad de reunir e interpretar datos relevantes
+(normalmente dentro de su área de estudio) para emitir juicios que incluyan una reflexión sobre
+temas relevantes de índole social, científica o ética.
+CB4 - Que los estudiantes puedan transmitir información, ideas, problemas y soluciones a un
+público tanto especializado como no especializado.
+CB5 - Que los estudiantes hayan desarrollado aquellas habilidades de aprendizaje necesarias
+para emprender estudios posteriores con un alto grado de autonomía.
+Competencias generales
+CG1 Gestionar la propia formación.
+CG2 Pensar de forma integrada y abordar los problemas desde diferentes perspectivas.
+CG3 Tener razonamiento crítico.
+CG4 Trabajar en equipo.
+
+1.
+2.
+3.
+1.
+2.
+3.
+4.
+CG5 Tener sentido de responsabilidad hacia el medio ambiente y el ecosistema.
+CG6 Gestionar la información.
+CG7 Comunicar de forma escrita y oral sobre temas medioambientales, con un estilo y lenguaje
+adecuado a la situación y al interlocutor.
+Competencias específicas
+CE4 Utilizar en el laboratorio las técnicas e instrumentos propios de la experimentación científica.
+CE5 Interpretar los resultados experimentales y de campo.
+CE12 Tener en cuenta los aspectos éticos en la profesión.
+CE39 Diseñar muestreos, interpretar datos y resultados estadísticos, utilizar programas
+estadísticos y bases de datos.
+PROGRAMA
+Programa TEÓRICO (común a todos los alumnos)
+Sesión general (1 h): será impartida por la Coordinadora de la asignatura y se explicarán las
+características generales de la misma (descripción, tipos de trabajos y estructura de cada uno de
+ellos, recomendaciones generales, plazos de entrega y criterios de evaluación). Esta sesión se
+impartirá al inicio de curso.
+Sesiones específicas (5 -7 h): serán impartidas por Servicios específicos de la Universidad
+(como la Biblioteca) y aportarán conocimientos básicos para elaborar adecuadamente la
+memoria y para su exposición pública. Se impartirán tanto al inicio de curso como durante el
+segundo semestre, en fechas más próximas a las fases de redacción y defensa.
+Herramientas para la edición de la memoria: preparación del documento (aplicación de
+plantillas), maquetación de gráficas y figuras, gestión de la bibliografía (Mendeley,
+Refworks…), recomendaciones de estilo (1 hora).
+Consejos y herramientas para la elaboración de una presentación, estructura de la
+presentación (1 hora).
+Cómo comunicar correctamente. Recomendaciones a la hora de hablar en público (3
+horas).
+Programa PRÁCTICO
+El TFG es una asignatura eminentemente práctica en la que el alumno tiene que llevar a cabo un
+trabajo ofertado por la Facultad, un trabajo propuesto por él mismo y avalado por un profesor o
+investigador de la Universidad de Navarra, o un trabajo técnico concreto desarrollado en
+empresas u otras instituciones (Anexo I). En cualquier caso, el trabajo a desarrollar debe
+enmarcarse dentro de una de estas cinco categorías:
+Proyecto de : el estudiante realiza un proyecto deinvestigación experimental
+investigación experimental o de desarrollo aplicado en un departamento o laboratorio.
+Proyecto de : en este tipo de proyectos el estudiante puede llevar a cabo lagestión
+puesta en marcha de un proceso, realizar estudios de viabilidad y mercadotecnia, etc.,
+siempre partiendo de un conocimiento de la realidad científica que subyace a todo
+proceso de gestión de ciencia y tecnología.
+Proyecto : el estudiante lleva a cabo el desarrollo de metodología docentedocente
+adecuada para la posible nueva implantación de aspectos novedosos en el avance de la
+ciencia que estudia, la difusión y divulgación, la educación ambiental, etc.
+Proyecto : el proyecto bibliográfico se dirige al comentario crítico de trabajosbibliográfico
+científicos recientes sobre un tema específico de actualidad, o sobre el progreso histórico
+hasta nuestros días, de conceptos básicos y su desarrollo y aplicación en el Grado.
+
+5. Proyecto de Aprendizaje-Servicio (ApS): este tipo de TFG puede surgir a petición del
+estudiante o ser ofertado por el profesorado permitiendo realizar tareas de servicio a la
+sociedad a través del trabajo sobre necesidades reales del entorno.
+La Facultad de Ciencias realizará la asignación de tutores en función de la oferta presentada por
+cada departamento y los criterios estipulados en el Anexo II. Durante el mes de septiembre se
+darán a conocer las asignaciones de los alumnos y éstos deberán ponerse en contacto con sus
+tutores para comenzar el TFG.
+IMPORTANTE:
+Los estudiantes (incluidos cuidado,no pueden manipular ningún animal de experimentación
+intervenciones o sacrificio). Si se utiliza en el TFG material derivado de experimentación de
+animales se debe especificar claramente que este material procede de un proyecto de
+investigación previamente aprobado por el Comité de Ética de Investigación de la Universidad de
+Navarra, y que no se ha aumentado el número de animales de experimentación por el hecho de
+realizar el TFG.
+La autoría del TFG corresponde al alumno. El reconocimiento de la autoría de los TFG y la
+protección intelectual de los mismos se encuentran regulados en el Artículo 27 del Estatuto del
+Estudiante Universitario, BOE 31 de diciembre de 2010: “La publicación o reproducción total o
+parcial de los trabajos o la utilización para cualquier otra finalidad distinta de la estrictamente
+académica, requerirá la autorización expresa del autor o autores, de acuerdo con la legislación
+de propiedad intelectual”. Si se evidenciara copia o plagio, el alumno suspenderá la asignatura.
+DEFENSA PÚBLICA
+El estudiante realizará una exposición y defensa pública del TFG ante un Tribunal nombrado por
+la Junta Directiva de la Facultad de Ciencias. Las fechas de realización de la defensa se
+ajustarán a lo establecido en el calendario académico para las convocatorias ordinaria y
+extraordinaria de esta asignatura (así como las adelantadas).
+ANEXO I: Tutores y propuestas de proyectos
+El TFG tiene que ser realizado bajo la supervisión de un tutor académico (máximo
+dos), que será un de la Universidad de Navarra (elprofesor o investigador
+Personal Investigador en Formación (PIF) no se contempla como tutor). Todo
+profesor de la Facultad de Ciencias y que imparta docencia en una titulación de
+Grado, tendrá la obligación de actuar como tutor de TFG.
+Los tutores en los plazos marcados por la Facultad depropondrán los proyectos
+Ciencias. En las propuestas tendrán en cuenta el número número de horas
+correspondientes a los créditos europeos asignados en el plan de estudios.
+El tutor será responsable de al estudiante durante el desarrollo delasistir y orientar
+TFG, de velar por el cumplimiento de los objetivos fijados, y de emitir un informe de
+valoración. El tutor guiará al alumno en el proceso de aprendizaje, pero la
+responsabilidad final del trabajo corresponde únicamente al estudiante. El tutor
+también será responsable de .emitir el informe final de evaluación
+En el caso de que el TFG se desarrolle en instituciones y organismos distintos de la
+Universidad de Navarra, además del (profesional del centro udirector externo
+organismo), habrá un que deberá pertenecer a la Universidad detutor académico
+Navarra. La función de los tutores académicos internos de proyectos dirigidos en
+instituciones y organismos distintos a la Universidad es velar por el cumplimiento de
+los objetivos fijados, de modo que se respeten los compromisos adquiridos por la
+Universidad con sus estudiantes. Las actividades del TFG son distintas a las del
+Programa de Prácticas en Empresa y, por tanto, el TFG no podrá realizarse en el
+mismo lugar en el que el estudiante ha cursado prácticas externas.
+ANEXO II: Asignación de proyectos
+
+La asignación de proyectos se realiza de forma presencial durante la primera quincena del
+curso académico y por , consultando la disponibilidad de la lista de tutoresorden de expediente
+y títulos de proyectos. Los estudiantes que se encuentren en alguna de estas situaciones podrán
+elegir el proyecto (no se presentarán el día de la asignación presencial):con anterioridad
+Los (habitualmente cursan el trabajoque cursan el Research Training Program
+de fin de grado con el Profesor que sea su tutor en el RTP y sobre el tema que ellos
+ya dispusieron en su momento).
+Los (tienen prioridad para elegir los TFG dentro delalumnos internos
+Departamento).
+Aquellos estudiantes que hayan realizado ,prácticas con un Profesor/investigador
+pueden realizar el TFG bajo su supervisión, independientemente de que se trate o
+no del mismo tema. En este caso el profesor deberá ofertar el proyecto antes del 15
+de Febrero y adjuntar una carta/email en el que conste el trabajo previo del
+estudiante en su grupo.
+ACTIVIDADES FORMATIVAS
+Horas presenciales
+1. (8,0 horas; 0,32 ECTS)Clases teóricas
+Clases magistrales en aula para todos los alumnos en las que se explica la estructura de la
+asignatura, modo de evaluación, características de las distintas modalidades de trabajos, y
+herramientas para la elaboración y exposición de los mismos. También se incluyen sesiones de
+formación para completar la formación en aspectos como el análisis de datos, la consulta y
+citación de fuentes bibliográficas, elaboración de la memoria y presentación de la defensa. Las
+.sesiones son obligatorias
+2. (0,5 horas; 0,02 ECTS)Presentación y defensa del TFG
+Exposición pública del trabajo y defensa ante tribunal. El Tribunal atenderá al alumno durante 10
+minutos de exposición y posteriormente realizará cuantas preguntas estime oportunas.
+3. (10 horas; 0,4 ECTS)Tutorías
+Los tutores del TFG estarán disponibles para la atención personal de las cuestiones de cada
+alumno.
+Horas de trabajo personal
+Dada la distinta naturaleza de las diferentes modalidades de trabajos que se pueden realizar,
+será labor de cada tutor sugerir al alumno la dedicación óptima a cada parte en función del
+trabajo que se va a realizar. Sirva a modo orientativo el siguiente reparto:
+1. (150,0 horas; 6 ECTS)Trabajo práctico
+Realización del procedimiento detallado en el TFG. En esta parte se incluye la búsqueda de
+información y llevar a cabo los protocolos y la toma de datos según esté especificado en el
+procedimiento de trabajo del TFG.
+2. (106,5 horas; 4,26 ECTS)Estudio y análisis de los datos
+Estudio de la materia teórica proporcionada por el tutor necesaria para comprender los
+fundamentos del trabajo que se está realizando. También se incluye el estudio del material
+recogido durante la elaboración del mismo y, en su caso, el análisis de los datos.
+3. (100 horas; 4 ECTS)Realización de la memoria y presentación
+
+Redacción de la memoria del TFG y la presentación para su defensa siguiendo las normas y
+recomendaciones descritas en el punto III del apartado Normas y recomendaciones.
+NORMAS Y RECOMENDACIONES
+Presentación de la memoria escrita
+Se reduce la flexibilidad de formato al mínimo con la intención de centrar al alumno
+principalmente en el contenido del trabajo. Así, se recomienda reducir a la mínima expresión la
+maquetación de los trabajos y evitar la inclusión de figuras, fotografías o gráficas que no aporten
+información relevante al contenido de la memoria.
+Teniendo en cuenta las posibles variaciones debidas a los distintos tipos de trabajos se
+contempla una extensión de incluyendo tablas, cuadros y figuras (equivalente a20-25 páginas
+un máximo de 8.000 palabras) [quedan excluidas la portada y la bibliografía]. Los trabajos no
+experimentales tendrán una extensión superior pero, en cualquier caso, se recomienda no
+superar las 50 páginas. El formato del documento será de un tamaño de letra de ,12 puntos
+fuente , de . En laTimes New Roman interlineado 1,5, justificado y con márgenes de 2,5cm
+página del ADI de la asignatura se dejará una plantilla de MS WORD con los estilos y formatos
+que deberán aplicarse al documento de la memoria.
+La de la memoria estará fijada de antemano y contendrá el título de la asignatura, laportada
+marca de la universidad, año del curso, nombre del alumno y título del trabajo (plantilla disponible
+en la página ADI de la asignatura).
+La estructura de de la memoria impresa deberá ajustarse en la medida de lo posibleapartados
+al tipo de trabajo que se esté realizando:
+Proyecto de investigación experimental de campo o laboratorio: se ajustará
+preferentemente al formato de un artículo de investigación incluyendo los apartados
+usuales (resumen, introducción, objetivos, materiales y métodos, resultados,
+discusión, bibliografía, etc.).
+Proyecto de gestión: se pueden incluir apartados tales como: antecedentes,
+objetivos, metodología, cronograma, presupuesto, etc.
+Proyecto docente (u otros entornos de aplicación como Educación Ambiental -
+diseño de exposiciones, museística, itinerarios de la naturaleza, innovación docente,
+divulgación científica, etc.), puede ser conveniente la utilización de otros formatos,
+siempre a criterio de quien presenta el TFG, y con la asesoría, en su caso, de su
+tutor.
+Proyecto bibliográfico: la memoria debería incluir la discusión crítica de la
+bibliografía, así como el enunciado de hipótesis, posibles líneas de investigación, etc.
+Una de las sesiones teóricas estará dedicada a recomendaciones de estilo a la hora de redactar
+la memoria, incorporación de índices, bibliografía, etc.
+La memoria se entregará en a través del ADI. Será un único archivo en formatoformato digital
+de documento portátil de Adobe (PDF). Todas las memorias se someterán a una evaluación de
+plagio mediante programas al efecto, como Turnitin.
+IMPORTANTE:
+Se deberá incluir en la memoria una , indicandodeclaración sobre el uso de la IA
+cuándo y cómo se utilizaron las herramientas de inteligencia artificial en la
+redacción, la investigación u otros aspectos del TFG.
+La , por lo que se asume que todas lasautoría del TFG corresponde al estudiante
+metodologías presentadas en la memoria han sido realizadas por él. En caso
+contrario, se deberá mencionar expresamente las partes realizadas por otras
+. Por otro lado, según se recoge en el Artículo 27 del Estatuto delpersonas
+Estudiante Universitario (BOE 31 diciembre de 2010): "La publicación o
+
+reproducción total o parcial de los trabajos o la utilización para cualquier otra
+finalidad distinta de la estrictamente académica, requerirá la autorización expresa
+del autor o autores, de acuerdo con la legislación de propiedad intelectual"
+Presentación oral
+El tiempo para la realización de la exposición oral está establecido en unos , seguido10 minutos
+de un turno de preguntas del tribunal. No se define una estructura cerrada para las
+presentaciones más allá de que el formato de archivo sea compatible con las versiones de MS
+Office o Adobe Flash Player vigentes en la universidad. Si se desea realizar la presentación con
+alguna otra plataforma (Prezi, Keynote…) se deberá informar previamente a la Coordinadora de
+la asignatura para que se pueda verificar su correcto funcionamiento en el aula designada para la
+exposición.
+Idioma
+Deberán redactar y defender el TFG en todos aquellos estudiantes que cursen el gradoinglés
+en , quienes estén en el programa y los estudiantes del matriculados en elISP RTP SBP grupo I
+(los matriculados en el grupo A podrán realizar la memoria y la defensa en español). En cualquier
+caso, existe la posibilidad para cualquier alumno, de manera voluntaria, de escribir y/o defender
+su TFG en inglés.
+APRENDIZAJE- SERVICIO
+El TFG, al ser una de las últimas asignaturas que los alumnos tienen que cursar, facilita el que
+aquellos alumnos más sensibilizados o más activos en labores sociales o de voluntariado en la
+universidad, escojan un TFG de tipo Aprendizaje-Servicio con la ilusión de aplicar lo que han
+aprendido en las aulas a situaciones reales, en torno a la alimentación y la nutrición, llegando a
+cubrir de un modo real necesidades reales de individuos o de grupos.
+Esta asignatura ha obtenido desde el curso 24-25.el sello ApS
+Por otro lado, la realización de un TFG del tipo “Aprendizaje- Servicio” mantiene una clara
+con el añadido decoherencia con estos objetivos de la asignatura promover el compromiso
+a través delsocial del alumno y desarrollar las competencias profesionales y sociales
+servicio.
+Además, la realización del TFG, en su vertiente de Aprendizaje- Servicio permite trabajar las
+, necesarias para comprender la realidad social del mundo, ycompetencias y destrezas cívicas
+los problemas actuales, preparándose para la convivencia en una sociedad plural y contribuir a
+su mejora. Esto implica formar a los alumnos para la asunción y práctica de una ciudadanía
+democrática por medio del diálogo, el respeto y la participación social, responsabilizándose de
+las decisiones adoptadas.
+EVALUACIÓN
+La da derecho al estudiante a presentarse exclusivamente a lasmatrícula dos convocatorias
+(ordinaria y extraordinaria) fijadas en cada curso académico de conformidad con looficiales
+previsto en la normativa académica de la Universidad de Navarra.
+La calificación final del TFG es competencia de la profesora coordinadora de la asignatura y se
+otorgará atendiendo a las valoraciones que hayan realizado el tutor y el Tribunal de Evaluación
+sobre el trabajo del alumno. Las puntuaciones quedarán recogidas en el Acta de Evaluación
+(apartado de Normas y recomendaciones, punto IV), que se divide en los siguientes apartados:
+Informe y valoración del tutor: el tutor deberá cumplimentar un Acta basándose en
+el seguimiento realizado al alumno durante el curso académico. El tutor valorará
+adaptación e integración al entorno, capacidad de trabajo en grupo; motivación e
+iniciativa, interés por aprender y aportar ideas propias al proyecto; capacidad de
+resolución de problemas y análisis de los datos del trabajo; capacidad de aplicar sus
+conocimientos previos a la consecución de los objetivos del proyecto; eficacia,
+
+capacidad de trabajo y síntesis de los aspectos más importantes del proyecto;
+comportamiento: puntualidad, seguimiento de las normas de seguridad, orden y
+limpieza. Esta parte supondrá una calificación máxima de .3 puntos
+Memoria: el alumno depositará a través de una tarea abierta en ADI una memoria
+que será valorada por el asignado por la Facultad deTribunal de Evaluación
+Ciencias para la presentación oral del trabajo. Se puntuará considerando, entre
+otros, la adecuada división del trabajo en capítulos y apartados, el tratamiento
+correcto de la bibliografía (citas en el texto, orden, calidad…), la redacción clara,
+concisa y comprensible, sin fallos de sintaxis o faltas de ortografía, la claridad en el
+planteamiento del tema y definición de objetivos, la adecuada descripción de los
+métodos empleados, la adecuación del procedimiento en el análisis y exposición de
+los resultados y el apoyo de la discusión y las conclusiones en los resultados
+aportados. Se calificará con un máximo de .3 puntos
+Exposición oral y defensa pública del TFG: el alumno tendrá que realizar una
+exposición pública de los puntos más destacables de su trabajo en unos 10 minutos,
+y, posteriormente, responder a las cuestiones sobre el mismo que desee formularle
+el . La valoración total del ejercicio tendrá en cuenta, entre otros, el aspectoTribunal
+formal de la presentación (las diapositivas se leen con claridad, complementan la
+exposición …), el lenguaje y postura adecuados, el ritmo apropiado en la exposición
+y el ajuste al tiempo previsto, así como la seguridad y conocimiento en las
+respuestas a las preguntas formuladas por el Tribunal. Este apartado tendrá una
+puntuación máxima de .4 puntos
+Los resultados obtenidos por el alumno se calificarán de acuerdo a la siguiente escala numérica
+de 0 a 10, con expresión de un decimal a la que podrá añadirse su correspondiente calificación
+cualitativa:
+0 – 4,9 Suspenso
+5,0 – 6,9 Aprobado
+7,0 – 8,9 Notable
+9,0 – 10 Sobresaliente
+Los estudiantes podrán recurrir su calificación final del TFG, del mismo modo que se hace en
+otras asignaturas.
+CONVOCATORIA ORDINARIA
+Se procurará que coincida con los últimos días del periodo ordinario de exámenes del mes de
+. La convocatoria de día y hora para la defensa oral del trabajo se hará pública en ADI.mayo
+Adelanto de convocatoria ordinaria
+Aquellos alumnos que tengan pendientes para terminar la carrera en el30 o menos créditos
+momento de formalizar la matrícula podrán solicitar en la Secretaría de la Facultad de Ciencias
+adelantar la convocatoria ordinaria a través de una . Los alumnos que deseeninstancia
+adelantar la defensa del TFG a deben enviar la instancia tras la matrícula en junio.septiembre
+Los que quieran adelantar la defensa a (dentro del periodo de exámenesdiciembre
+correspondiente a la convocatoria ordinaria de las asignaturas del primer semestre) deberán
+solicitarlo antes del 15 de noviembre.
+CONVOCATORIA EXTRAORDINARIA
+La convocatoria extraordinaria tendrá lugar dentro del periodo de exámenes de , junto conjunio
+las convocatorias extraordinarias del resto de asignaturas. El día y la hora de la defensa oral se
+harán públicos a través del ADI, y el alumno deberá presentar la memoria corregida de la misma
+forma que se hizo en la convocatoria ordinaria.
+Alumnos Repetidores
+Los alumnos repetidores deberán cursar de nuevo la asignatura, aunque quedan exentos de la
+parte teórica. Al igual que los alumnos ordinarios entrarán nuevamente en el procedimiento de
+solicitud de TFG.
+
+Alumnos con necesidades especiales
+Los estudiantes con necesidades educativas especiales deberán ponerse previamente en
+contacto con la Coordinación de Estudios de la Facultad para obtener la autorización
+correspondiente a las adaptaciones (por ejemplo, disponer de más tiempo en los exámenes).
+Dicha autorización deberá ser enviada por el alumno al profesor. Se recomienda realizar esta
+gestión al comienzo del cuatrimestre.
+A TENER EN CUENTA
+Se recuerda que cualquier intento de fraude, copia, plagio u otro comportamiento irregular
+supone una infracción grave tal y como está contemplado en el título IV "Normas de disciplina
+académica de los estudiantes" dentro del Sistema de normas sobre la convivencia en la
+Universidad de Navarra". Sistema de normas sobre la convivencia en la Universidad de Navarra
+HORARIOS DE ATENCIÓN
+El horario de atención al alumno se concretará con el tutor una vez se conozca la asignación de
+TFG.
+Para dudas técnicas contactar con Secretaría de Ciencias (coordestudiosciencias@unav.es)
+La coordinadora de la asignatura también estará disponible para la resolución de dudas o
+conflictos de carácter general, solicitando cita previa por correo electrónico:
+Dra. Mercedes Valerio Galán (mvaleriog@unav.es)
+Despacho 3D15
+3ª Planta del Edificio de Ciencias (área de Botánica)
+Departamento de Biología Ambiental

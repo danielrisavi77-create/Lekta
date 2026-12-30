@@ -2,10 +2,10 @@
 
 Stil: **APA (službene upute UFZG)** (token `apa7`)
 Izvor: Upute za izradu završnog odnosno diplomskog rada (Učiteljski fakultet u Zagrebu) (`ufzg-upute-zavrsni-diplomski-2026`)
-Snapshot: `data/sources/ufzg/ufzg-upute-zavrsni-diplomski-2026.pdf` (hash `83f5b025467e...`)
+Snapshot: `data/sources/ufzg/ufzg-upute-zavrsni-diplomski-2026.txt` (hash `4933c1ed60ec...`)
 
 ## STYLE-PIN dokaz  [str. 4] (rule-text)
-Otvori PDF: `data/sources/ufzg/ufzg-upute-zavrsni-diplomski-2026.pdf#page=4`
+Otvori PDF: `data/sources/ufzg/ufzg-upute-zavrsni-diplomski-2026.txt#page=4`
 ```
 PIN     : izvor propisuje stil "apa7" -> format ostaje obiteljski motor
 QUOTE   : usklađeno s APA stilom. Detaljnije upute za citiranje literature i oblikovanje tablica i grafičkih   [grep: OK]

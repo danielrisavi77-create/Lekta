@@ -1,0 +1,513 @@
+{
+ "zemlja": "me",
+ "provjereno": "2026-12-27",
+ "provjerio": "agent, po izricitom nalogu vlasnika",
+ "nacin": "svaki citat usporeden sa svjeze preuzetim dokumentom, skenovi procitani sa slike",
+ "zapisi": [
+  {
+   "id": "me-faculty-for-state-and-european-studies-sve",
+   "unos": "me-faculty-for-state-and-european-studies-sve-10",
+   "ustanova": "Факултет за државне и европске студије",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "diplomski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Calibri"
+     ],
+     "citat": "Diplomski rad je napisan u fontu Calibri ili Times New Roman",
+     "mjesto": "stranica 4"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "napisan u fontu Calibri ili Times New Roman, mora biti u obimu od minimum 30 stranica, uz prored 1.5",
+     "mjesto": "stranica 4"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 1.91,
+      "desno": 1.91
+     },
+     "citat": "marginama 1' na vrhu i dnu stranice, odnosno 0,75' na lijevoj i desnoj strani"
+    }
+   },
+   "dokumenti": [
+    "https://www.fdes.me/wp-content/uploads/2014/06/Pravilnik-o-diplomskom-radu1.pdf"
+   ]
+  },
+  {
+   "id": "me-faculty-for-state-and-european-studies-sve",
+   "unos": "me-faculty-for-state-and-european-studies-sve-13",
+   "ustanova": "Факултет за државне и европске студије",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "seminarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Calibri"
+     ],
+     "citat": "jčešće korišćeni fontovi za osnovni tekst su Times New Roman, Calibri"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "preporuka": true,
+     "citat": "Font i veličina: a) za tekst 12",
+     "mjesto": "stranica 7"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Prored: multiple 1,5",
+     "mjesto": "stranica 7"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 1.91,
+      "desno": 1.91
+     },
+     "citat": "1’’ gore i dolje; 0,75’’ lijevo i desno"
+    }
+   },
+   "dokumenti": [
+    "https://www.fdes.me/wp-content/uploads/2014/06/Uputstvo-za-pisanje-seminarskih-radova.pdf"
+   ]
+  },
+  {
+   "id": "me-faculty-for-state-and-european-studies-sve",
+   "unos": "me-faculty-for-state-and-european-studies-sve-9",
+   "ustanova": "Факултет за државне и европске студије",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Calibri"
+     ],
+     "citat": "Master rad je napisan fontom Calibri ili Times New Roman",
+     "mjesto": "stranica 4"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "fontom Calibri ili Times New Roman, mora biti u obimu od minimum 60-100 stranica, uz prored 1.5",
+     "mjesto": "stranica 4"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 1.91,
+      "desno": 1.91
+     },
+     "citat": "marginama 1' na vrhu i dnu stranice, odnosno 0,75' na lijevoj i desnoj strani"
+    }
+   },
+   "dokumenti": [
+    "https://www.fdes.me/wp-content/uploads/2014/06/Pravilnik-o-magistarskom-radu1.pdf"
+   ]
+  },
+  {
+   "id": "me-fakultet-za-mediteranske-poslovne-studije-sve",
+   "unos": "me-fakultet-za-mediteranske-poslovne-studije-sve-0",
+   "ustanova": "Универзитет Адриатик",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "specijalistički"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Format osnovnog teksta je A4 (210x297 mm), margine sve po 2,50 cm, prored 1, font Times New Roman",
+     "mjesto": "stranica 9"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Format osnovnog teksta je A4 (210x297 mm), margine sve po 2,50 cm, prored 1, font Times New Roman 12",
+     "mjesto": "stranica 9"
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "Format osnovnog teksta je A4 (210x297 mm), margine sve po 2,50 cm, prored 1",
+     "mjesto": "stranica 9"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Format osnovnog teksta je A4 (210x297 mm), margine sve po 2,50 cm",
+     "mjesto": "stranica 9"
+    }
+   },
+   "dokumenti": [
+    "https://fms-tivat.me/download/Pravilnik_specijalisticki_rad.pdf"
+   ]
+  },
+  {
+   "id": "me-fakultet-za-menadzment-herceg-novi-sve",
+   "unos": "me-fakultet-za-menadzment-herceg-novi-sve-1",
+   "ustanova": "Универзитет Адриатик",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "specijalistički"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "više, neobavezno) Na novoj strani 5 Rezime – Times New Roman font size 16, Tekst rezimea Times New Roman",
+     "mjesto": "stranica 4"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "više, neobavezno) Na novoj strani 5 Rezime – Times New Roman font size 16, Tekst rezimea Times New Roman 12",
+     "mjesto": "stranica 4"
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "Prored je uvijek single",
+     "mjesto": "stranica 10"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": " Margine: gornja i donja 2 cm, lijeva 3 cm i desna 2.5 cm",
+     "mjesto": "stranica 2"
+    }
+   },
+   "dokumenti": [
+    "https://fm-hn.com/wp-content/uploads/2018/10/UPUTSTVA-ZA-PISANJE-ZAVRSNOG-SPECIJALISTICKOG-I-MAGISTARSKOG-RADA-1.pdf"
+   ]
+  },
+  {
+   "id": "me-fakultet-za-menadzment-herceg-novi-sve",
+   "unos": "me-fakultet-za-menadzment-herceg-novi-sve-2",
+   "ustanova": "Универзитет Адриатик",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Tahoma",
+      "Arial"
+     ],
+     "citat": "lijeva 3 cm i desna 2.5 cm, Gutter: 0 Font: Times New Roman / Tahoma"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Font: Times New Roman / Tahoma / Arial Font size: 12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "ili ćiriličnim pismom u MS Word-u Format papira: A4 (210x297mm) Orientacija: Portrait Prored: 1.5",
+     "mjesto": "stranica 10"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "pismom u MS Word-u Format papira: A4 (210x297mm) Orientacija: Portrait Prored: 1.5 lines Margine: gornja i donja 2 cm, lijeva 3 cm i desna 2.5 cm",
+     "mjesto": "stranica 10"
+    }
+   },
+   "dokumenti": [
+    "https://fm-hn.com/wp-content/uploads/2023/09/FMHN-38-Pravila-o-organizovanju-i-izvodjenju-master-studijskog-programa-FMHN.pdf"
+   ]
+  },
+  {
+   "id": "me-fakultet-za-poslovni-menadzment-u-baru-sve",
+   "unos": "me-fakultet-za-poslovni-menadzment-u-baru-sve-d791a95e849",
+   "ustanova": "Факултет за пословни менаџмент Бар",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "diplomski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "font Times New Roman 12"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "font Times New Roman 12"
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "prored 1, font"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "margine sve po 2,5 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.fpm.me/home/attachments/539_PRAVILNIK%20O%20DIPLOMSKOM%20RADU.pdf"
+   ]
+  },
+  {
+   "id": "me-fakultet-za-poslovni-menadzment-u-baru-sve",
+   "unos": "me-fakultet-za-poslovni-menadzment-u-baru-sve-dd021598726",
+   "ustanova": "Факултет за пословни менаџмент Бар",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "seminarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "фонт Times New Roman 12"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "фонт Times New Roman 12"
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "проред 1, фонт"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "маргине по 2,5 цм"
+    }
+   },
+   "dokumenti": [
+    "https://www.fpm.me/home/attachments/3039_Uputstvo%20za%20izradu%20sem.%20rada.doc"
+   ]
+  },
+  {
+   "id": "me-fakultet-za-poslovni-menadzment-u-baru-sve",
+   "unos": "me-fakultet-za-poslovni-menadzment-u-baru-sve-dfbb9391da2",
+   "ustanova": "Факултет за пословни менаџмент Бар",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "specijalistički"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "font Times New Roman 12"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "font Times New Roman 12"
+    }
+   },
+   "dokumenti": [
+    "https://www.fpm.me/home/attachments/539_PRAVILNIK%20O%20SPECIJALISTICKOM%20RADU.pdf"
+   ]
+  },
+  {
+   "id": "me-fakultet-za-poslovni-menadzment-u-baru-sve",
+   "unos": "me-fakultet-za-poslovni-menadzment-u-baru-sve-dfc78df0f29",
+   "ustanova": "Факултет за пословни менаџмент Бар",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Tahoma",
+      "Calibri",
+      "Arial"
+     ],
+     "citat": "Font: Times New Roman, Tahoma, Calibri ili Arial"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Veličina slova: 12 pt"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Prored je 1.5 lines za tekst"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 2.5,
+      "desno": 2
+     },
+     "citat": "Margine su 2 cm, sem lijeve koja je 2.5 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.fpm.me/home/attachments/539_PRAVILNIK%20O%20MASTER%20RADU.pdf"
+   ]
+  },
+  {
+   "id": "me-university-of-montenegro-biocan",
+   "unos": "me-university-of-montenegro-biocan-5",
+   "ustanova": "Универзитет Црне Горе",
+   "jedinica": "Медицински факултет",
+   "vrste": [
+    "diplomski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "tekst rada se piše upotrebom fonta Times New Roman",
+     "mjesto": "odlomak 59"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "tekst rada se piše upotrebom fonta Times New Roman, veličine 12",
+     "mjesto": "odlomak 59"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "tekst rada se piše upotrebom fonta Times New Roman, veličine 12 pt sa proredom od 1,5",
+     "mjesto": "odlomak 59"
+    }
+   },
+   "dokumenti": [
+    "https://ucg.ac.me/skladiste/blog_623259/objava_189600/fajlovi/Diplomski%20rad%20%C5%A1ablon.docx"
+   ]
+  },
+  {
+   "id": "me-university-of-montenegro-mf",
+   "unos": "me-university-of-montenegro-mf-6",
+   "ustanova": "Универзитет Црне Горе",
+   "jedinica": "Машински факултет",
+   "vrste": [
+    "seminarski"
+   ],
+   "opseg": {
+    "predmet": "Osnove bezbjednosti saobraćaja"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Cambria"
+     ],
+     "citat": "Rad se piše fontom Cambria",
+     "mjesto": "odlomak 51"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "tekst pisati fontom 12",
+     "mjesto": "odlomak 55"
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "pt, Justified, početak pasusa kucati od početka kolone, Spacing: Before=6 pt, After=0 pt, Line spacing=Single",
+     "mjesto": "odlomak 55"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "Pri pisanju koristiti A4 format strane (210x297mm) i margine 3,5 cm leva i 2,5 cm gornja, donja i desna",
+     "mjesto": "odlomak 50"
+    }
+   },
+   "napomena": "Predložak je za jedan predmet, ne za cijeli fakultet.",
+   "dokumenti": [
+    "https://www.ucg.ac.me/skladiste/blog_22373/objava_41120/fajlovi/Template%20za%20seminarski%20rad.doc"
+   ]
+  },
+  {
+   "id": "me-univerzitet-crne-gore-centar-za-interdisciplinarne-studije",
+   "unos": "me-univerzitet-crne-gore-centar-za-interdisciplinarne-studije-8",
+   "ustanova": "Универзитет Црне Горе",
+   "jedinica": "Центар за интердисциплинарне студије",
+   "vrste": [
+    "seminarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Arial"
+     ],
+     "citat": "i zaključak) 2 Papir je veličine A4 3 Font – Times New Roman 12 ili Ar"
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "2 Papir je veličine A4 3 Font – Times New Roman 12 ili Arial 11 za osnovni tekst 4 Prored - Single",
+     "mjesto": "stranica 2"
+    }
+   },
+   "napomena": "Veličina ovisi o fontu: Times New Roman 12 ili Arial 11.",
+   "dokumenti": [
+    "https://www.ucg.ac.me/skladiste/blog_10769/objava_53550/fajlovi/Uputstvo%20za%20pisanje%20seminarskog%20rada.pdf"
+   ]
+  },
+  {
+   "id": "me-univerzitet-crne-gore-muzicka-akademija",
+   "unos": "me-univerzitet-crne-gore-muzicka-akademija-8",
+   "ustanova": "Универзитет Црне Горе",
+   "jedinica": "Музичка академија",
+   "vrste": [
+    "seminarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Arial"
+     ],
+     "citat": "i zaključak) 2 Papir je veličine A4 3 Font – Times New Roman 12 ili Ar"
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "2 Papir je veličine A4 3 Font – Times New Roman 12 ili Arial 11 za osnovni tekst 4 Prored - Single",
+     "mjesto": "stranica 2"
+    }
+   },
+   "napomena": "Veličina ovisi o fontu: Times New Roman 12 ili Arial 11.",
+   "dokumenti": [
+    "https://www.ucg.ac.me/skladiste/blog_10769/objava_53550/fajlovi/Uputstvo%20za%20pisanje%20seminarskog%20rada.pdf"
+   ]
+  }
+ ]
+}

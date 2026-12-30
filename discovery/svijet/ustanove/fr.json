@@ -1,0 +1,7455 @@
+{
+ "zemlja": "FR",
+ "izvor": "ROR (CC0) i stranice ustanova",
+ "ustanove": [
+  {
+   "id": "fr-ecole-nationale-superieure-des-arts-et-industries-textiles",
+   "naziv": "École Nationale Supérieure des Arts et Industries Textiles",
+   "ror": "https://ror.org/0002cnv45",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-superieure-des-arts-et-industries-textiles-sve",
+     "naziv": "École Nationale Supérieure des Arts et Industries Textiles",
+     "web": "https://www.ensait.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-superieure-d-art-d-avignon",
+   "naziv": "École supérieure d'Art d'Avignon",
+   "ror": "https://ror.org/0002mgt08",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-superieure-d-art-d-avignon-sve",
+     "naziv": "École supérieure d'Art d'Avignon",
+     "web": "https://esaavignon.eu/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-agronomique-mediterraneen-de-montpellier",
+   "naziv": "Institut Agronomique Méditerranéen de Montpellier",
+   "ror": "https://ror.org/0005r2j17",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-institut-agronomique-mediterraneen-de-montpellier-sve",
+     "naziv": "Institut Agronomique Méditerranéen de Montpellier",
+     "web": "https://www.iamm.ciheam.org/"
+    }
+   ]
+  },
+  {
+   "id": "fr-audencia",
+   "naziv": "Audencia",
+   "ror": "https://ror.org/000axn811",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-audencia-sve",
+     "naziv": "Audencia",
+     "web": "https://www.audencia.com/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-superieur-du-commerce-de-paris",
+   "naziv": "Institut supérieur du commerce de Paris",
+   "ror": "https://ror.org/000rf5t55",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-institut-superieur-du-commerce-de-paris-sve",
+     "naziv": "Institut supérieur du commerce de Paris",
+     "web": "https://www.iscparis.com/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-d-architecture-de-marseille",
+   "naziv": "École nationale supérieure d'architecture de Marseille",
+   "ror": "https://ror.org/000vmwg42",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-superieure-d-architecture-de-marseille-sve",
+     "naziv": "École nationale supérieure d'architecture de Marseille",
+     "web": "https://www.marseille.archi.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-y-schools",
+   "naziv": "Y SCHOOLS",
+   "ror": "https://ror.org/0013h7w30",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-y-schools-sve",
+     "naziv": "Y SCHOOLS",
+     "web": "https://www.yschools.fr/"
+    },
+    {
+     "id": "fr-y-schools-ecolededesign",
+     "naziv": "École Supérieure de Design",
+     "web": "http://www.ecolededesign.fr/"
+    },
+    {
+     "id": "fr-y-schools-ecolesuperieuretourisme",
+     "naziv": "École Supérieure de Tourisme",
+     "web": "https://ecolesuperieuretourisme.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-national-polytechnique-clermont-auvergne",
+   "naziv": "Institut national polytechnique Clermont Auvergne",
+   "ror": "https://ror.org/001f39w38",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-institut-national-polytechnique-clermont-auvergne-sve",
+     "naziv": "Institut national polytechnique Clermont Auvergne",
+     "web": "https://www.clermont-auvergne-inp.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-national-des-sciences-appliquees-de-strasbourg",
+   "naziv": "Institut National des Sciences Appliquées de Strasbourg",
+   "ror": "https://ror.org/001nta019",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-institut-national-des-sciences-appliquees-de-strasbourg-sve",
+     "naziv": "Institut National des Sciences Appliquées de Strasbourg",
+     "web": "https://www.insa-strasbourg.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-superieur-des-materiaux-du-mans",
+   "naziv": "Institut Supérieur des Matériaux du Mans",
+   "ror": "https://ror.org/001s4x714",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-institut-superieur-des-materiaux-du-mans-sve",
+     "naziv": "Institut Supérieur des Matériaux du Mans",
+     "web": "https://ismans.cesi.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-paris-1-pantheon-sorbonne",
+   "naziv": "Université Paris 1 Panthéon-Sorbonne",
+   "ror": "https://ror.org/002t25c44",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-paris-1-pantheon-sorbonne-sve",
+     "naziv": "Université Paris 1 Panthéon-Sorbonne",
+     "web": "https://www.pantheonsorbonne.fr/"
+    },
+    {
+     "id": "fr-universite-paris-1-pantheon-sorbonne-langues",
+     "naziv": "Département des Langues (DDL)",
+     "web": "https://langues.pantheonsorbonne.fr/"
+    },
+    {
+     "id": "fr-universite-paris-1-pantheon-sorbonne-philosophie",
+     "naziv": "UFR de Philosophie",
+     "web": "https://philosophie.pantheonsorbonne.fr/"
+    },
+    {
+     "id": "fr-universite-paris-1-pantheon-sorbonne-ecole-doctorale-de-geographie",
+     "naziv": "École doctorale de géographie",
+     "web": "https://www.pantheonsorbonne.fr/",
+     "izDokumenta": true
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-louis-lumiere",
+   "naziv": "École nationale supérieure Louis-Lumière",
+   "ror": "https://ror.org/003hyqr30",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-superieure-louis-lumiere-sve",
+     "naziv": "École nationale supérieure Louis-Lumière",
+     "web": "https://www.ens-louis-lumiere.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-schiller-international-university",
+   "naziv": "Schiller International University",
+   "ror": "https://ror.org/003tmp461",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-schiller-international-university-sve",
+     "naziv": "Schiller International University",
+     "web": "https://www.schiller.edu/"
+    }
+   ]
+  },
+  {
+   "id": "fr-pole-national-superieur-de-danse-rosella-hightower",
+   "naziv": "Pôle National Supérieur de Danse Rosella Hightower",
+   "ror": "https://ror.org/0040tbt15",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-pole-national-superieur-de-danse-rosella-hightower-sve",
+     "naziv": "Pôle National Supérieur de Danse Rosella Hightower",
+     "web": "https://www.pnsd.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-d-art-villa-arson",
+   "naziv": "École nationale supérieure d'art Villa Arson",
+   "ror": "https://ror.org/00604k137",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-superieure-d-art-villa-arson-sve",
+     "naziv": "École nationale supérieure d'art Villa Arson",
+     "web": "https://villa-arson.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-de-psychologues-praticien",
+   "naziv": "École de Psychologues Praticien",
+   "ror": "https://ror.org/006yrbb28",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-de-psychologues-praticien-sve",
+     "naziv": "École de Psychologues Praticien",
+     "web": "https://www.psycho-prat.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-wesford",
+   "naziv": "Wesford",
+   "ror": "https://ror.org/00701pv42",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-wesford-sve",
+     "naziv": "Wesford",
+     "web": "https://www.wes-sup.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-superieure-de-journalisme-de-lille",
+   "naziv": "École supérieure de journalisme de Lille",
+   "ror": "https://ror.org/007wbr017",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-superieure-de-journalisme-de-lille-sve",
+     "naziv": "École supérieure de journalisme de Lille",
+     "web": "https://esj-lille.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-d-architecture-montpellier",
+   "naziv": "École Nationale Supérieure d'Architecture Montpellier",
+   "ror": "https://ror.org/008axfh28",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-superieure-d-architecture-montpellier-sve",
+     "naziv": "École Nationale Supérieure d'Architecture Montpellier",
+     "web": "https://www.montpellier.archi.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-d-ingenieurs-de-purpan",
+   "naziv": "Ecole d'Ingénieurs de PURPAN",
+   "ror": "https://ror.org/008bwpw24",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-d-ingenieurs-de-purpan-sve",
+     "naziv": "Ecole d'Ingénieurs de PURPAN",
+     "web": "https://www.purpan.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-superieure-des-professions-immobilieres",
+   "naziv": "École Supérieure des Professions Immobilières",
+   "ror": "https://ror.org/021r2cx19",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-superieure-des-professions-immobilieres-sve",
+     "naziv": "École Supérieure des Professions Immobilières",
+     "web": "https://groupe-espi.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-superieure-des-technologies-industrielles-avancees",
+   "naziv": "École Supérieure des Technologies Industrielles Avancées",
+   "ror": "https://ror.org/008kvxw43",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-superieure-des-technologies-industrielles-avancees-sve",
+     "naziv": "École Supérieure des Technologies Industrielles Avancées",
+     "web": "https://www.estia.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-de-management-de-lyon",
+   "naziv": "École de management de Lyon",
+   "ror": "https://ror.org/009gmrj52",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-de-management-de-lyon-sve",
+     "naziv": "École de management de Lyon",
+     "web": "https://em-lyon.com/"
+    },
+    {
+     "id": "fr-ecole-de-management-de-lyon-strate",
+     "naziv": "Ecole de design, Strate - Paris et Lyon",
+     "web": "https://www.strate.design/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-d-architecture-de-normandie",
+   "naziv": "École Nationale Supérieure d'Architecture de Normandie",
+   "ror": "https://ror.org/00a5dxw64",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-superieure-d-architecture-de-normandie-sve",
+     "naziv": "École Nationale Supérieure d'Architecture de Normandie",
+     "web": "https://ensa-normandie.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-idrac-business-school",
+   "naziv": "IDRAC Business School",
+   "ror": "https://ror.org/00a89ga42",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-idrac-business-school-sve",
+     "naziv": "IDRAC Business School",
+     "web": "https://www.ecoles-idrac.com/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-speciale-militaire-de-saint-cyr",
+   "naziv": "École Spéciale Militaire de Saint-Cyr",
+   "ror": "https://ror.org/00aac9t94",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-ecole-speciale-militaire-de-saint-cyr-sve",
+     "naziv": "École Spéciale Militaire de Saint-Cyr",
+     "web": "https://www.st-cyr.terre.defense.gouv.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-isart-digital",
+   "naziv": "ISART Digital",
+   "ror": "https://ror.org/00afqrg82",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-isart-digital-sve",
+     "naziv": "ISART Digital",
+     "web": "https://www.isart.com/"
+    }
+   ]
+  },
+  {
+   "id": "fr-sfu-paris-etablissement-prive-d-enseignement-superieur",
+   "naziv": "SFU-Paris Etablissement Privé d’Enseignement Supérieur",
+   "ror": "https://ror.org/00b0abc98",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-sfu-paris-etablissement-prive-d-enseignement-superieur-sve",
+     "naziv": "SFU-Paris Etablissement Privé d’Enseignement Supérieur",
+     "web": "https://www.sfu-paris.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-des-avocats-nord-ouest",
+   "naziv": "École des Avocats Nord-Ouest",
+   "ror": "https://ror.org/00bpw1b12",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-ecole-des-avocats-nord-ouest-sve",
+     "naziv": "École des Avocats Nord-Ouest",
+     "web": "https://www.cfpa-online.com/"
+    }
+   ]
+  },
+  {
+   "id": "fr-imt-mines-albi",
+   "naziv": "IMT Mines Albi",
+   "ror": "https://ror.org/00bq8vv83",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-imt-mines-albi-sve",
+     "naziv": "IMT Mines Albi",
+     "web": "https://www.imt-mines-albi.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-superieure-d-arts-medias-de-caen-cherbourg",
+   "naziv": "École Supérieure d'Arts & Médias de Caen/Cherbourg",
+   "ror": "https://ror.org/00c62es15",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-superieure-d-arts-medias-de-caen-cherbourg-sve",
+     "naziv": "École Supérieure d'Arts & Médias de Caen/Cherbourg",
+     "web": "https://www.esam-c2.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-d-optique-graduate-school",
+   "naziv": "Institut d’Optique Graduate School",
+   "ror": "https://ror.org/00d0rke27",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-institut-d-optique-graduate-school-sve",
+     "naziv": "Institut d’Optique Graduate School",
+     "web": "https://www.institutoptique.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-pole-superieur-d-enseignement-artistique-of-paris-boulogne-b",
+   "naziv": "Pôle Supérieur d'Enseignement Artistique of Paris Boulogne-Billancourt",
+   "ror": "https://ror.org/00drbxw02",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-pole-superieur-d-enseignement-artistique-of-paris-boulogne-b-sve",
+     "naziv": "Pôle Supérieur d'Enseignement Artistique of Paris Boulogne-Billancourt",
+     "web": "https://www.pspbb.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-d-evry-val-d-essonne",
+   "naziv": "Université d'Évry Val-d'Essonne",
+   "ror": "https://ror.org/00e96v939",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-universite-d-evry-val-d-essonne-sve",
+     "naziv": "Université d'Évry Val-d'Essonne",
+     "web": "https://www.univ-evry.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-toulouse-school-of-economics",
+   "naziv": "Toulouse School of Economics",
+   "ror": "https://ror.org/00ff5f522",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-toulouse-school-of-economics-sve",
+     "naziv": "Toulouse School of Economics",
+     "web": "https://www.tse-fr.eu/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-francaise-d-extreme-orient",
+   "naziv": "École Française d'Extrême-Orient",
+   "ror": "https://ror.org/00fmnpw63",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-francaise-d-extreme-orient-sve",
+     "naziv": "École Française d'Extrême-Orient",
+     "web": "https://www.efeo.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-superieure-d-informatique-electronique-automatique",
+   "naziv": "École Supérieure d'Informatique, Électronique, Automatique",
+   "ror": "https://ror.org/00g6cx256",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-superieure-d-informatique-electronique-automatique-sve",
+     "naziv": "École Supérieure d'Informatique, Électronique, Automatique",
+     "web": "https://www.esiea.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-bourgogne-europe",
+   "naziv": "Université Bourgogne Europe",
+   "ror": "https://ror.org/00g700j37",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-bourgogne-europe-sve",
+     "naziv": "Université Bourgogne Europe",
+     "web": "https://www.ube.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-alliance-universite-entreprise-de-grenoble",
+   "naziv": "Alliance Université-Entreprise de Grenoble",
+   "ror": "https://ror.org/00gdq8383",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-alliance-universite-entreprise-de-grenoble-sve",
+     "naziv": "Alliance Université-Entreprise de Grenoble",
+     "web": "https://aueg.org/"
+    }
+   ]
+  },
+  {
+   "id": "fr-insead",
+   "naziv": "INSEAD",
+   "ror": "https://ror.org/00ghzk478",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-insead-sve",
+     "naziv": "INSEAD",
+     "web": "https://www.insead.edu/"
+    }
+   ]
+  },
+  {
+   "id": "fr-centre-informatique-national-de-l-enseignement-superieur",
+   "naziv": "Centre Informatique National de l'Enseignement Supérieur",
+   "ror": "https://ror.org/00gnrwz95",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-centre-informatique-national-de-l-enseignement-superieur-sve",
+     "naziv": "Centre Informatique National de l'Enseignement Supérieur",
+     "web": "https://www.cines.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-des-sciences-agronomiques-de-bord",
+   "naziv": "École Nationale Supérieure des Sciences Agronomiques de Bordeaux-Aquitaine",
+   "ror": "https://ror.org/00har9915",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-superieure-des-sciences-agronomiques-de-bord-sve",
+     "naziv": "École Nationale Supérieure des Sciences Agronomiques de Bordeaux-Aquitaine",
+     "web": "https://www.agro-bordeaux.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-normale-superieure-paris-saclay",
+   "naziv": "École Normale Supérieure Paris-Saclay",
+   "ror": "https://ror.org/00hx6zz33",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-ecole-normale-superieure-paris-saclay-sve",
+     "naziv": "École Normale Supérieure Paris-Saclay",
+     "web": "https://ens-paris-saclay.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-europeen-de-la-qualite-totale",
+   "naziv": "Institut Européen De La Qualité Totale",
+   "ror": "https://ror.org/00j7d4t09",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-institut-europeen-de-la-qualite-totale-sve",
+     "naziv": "Institut Européen De La Qualité Totale",
+     "web": "https://www.ieqt.org/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-catholique-de-l-ouest",
+   "naziv": "Université catholique de l'ouest",
+   "ror": "https://ror.org/00jzv1t04",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-catholique-de-l-ouest-sve",
+     "naziv": "Université catholique de l'ouest",
+     "web": "https://www.uco.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-de-la-statistique-et-de-l-analyse-de-l-infor",
+   "naziv": "École Nationale de la Statistique et de l'Analyse de l'Information",
+   "ror": "https://ror.org/00k206f19",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-de-la-statistique-et-de-l-analyse-de-l-infor-sve",
+     "naziv": "École Nationale de la Statistique et de l'Analyse de l'Information",
+     "web": "https://ensai.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-d-avignon-et-des-pays-de-vaucluse",
+   "naziv": "Université d'Avignon et des Pays de Vaucluse",
+   "ror": "https://ror.org/00mfpxb84",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-d-avignon-et-des-pays-de-vaucluse-sve",
+     "naziv": "Université d'Avignon et des Pays de Vaucluse",
+     "web": "https://univ-avignon.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-de-la-police",
+   "naziv": "École nationale supérieure de la Police",
+   "ror": "https://ror.org/00mnan534",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-superieure-de-la-police-sve",
+     "naziv": "École nationale supérieure de la Police",
+     "web": "https://www.ensp.interieur.gouv.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-esme-ecole-d-ingenieurs-pluridisciplinaires",
+   "naziv": "ESME - École d’ingénieurs pluridisciplinaires",
+   "ror": "https://ror.org/00nf3nv81",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-esme-ecole-d-ingenieurs-pluridisciplinaires-sve",
+     "naziv": "ESME - École d’ingénieurs pluridisciplinaires",
+     "web": "https://www.esme.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-mines-telecom-business-school",
+   "naziv": "Institut Mines-Télécom Business School",
+   "ror": "https://ror.org/00nsf1h45",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-institut-mines-telecom-business-school-sve",
+     "naziv": "Institut Mines-Télécom Business School",
+     "web": "https://imt-bs.eu/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-de-strasbourg",
+   "naziv": "Université de Strasbourg",
+   "ror": "https://ror.org/00pg6eq24",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-de-strasbourg-sve",
+     "naziv": "Université de Strasbourg",
+     "web": "https://www.unistra.fr/"
+    },
+    {
+     "id": "fr-universite-de-strasbourg-faculte-de-chirurgie-dentaire",
+     "naziv": "Faculté de Chirurgie Dentaire",
+     "web": "https://www.unistra.fr/",
+     "izDokumenta": true
+    },
+    {
+     "id": "fr-universite-de-strasbourg-faculte-des-langues",
+     "naziv": "Faculté des langues",
+     "web": "https://www.unistra.fr/",
+     "izDokumenta": true
+    },
+    {
+     "id": "fr-universite-de-strasbourg-faculte-des-sciences-sociales",
+     "naziv": "Faculté des Sciences Sociales",
+     "web": "https://www.unistra.fr/",
+     "izDokumenta": true
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-de-voile-et-des-sports-nautiques",
+   "naziv": "École nationale de voile et des sports nautiques",
+   "ror": "https://ror.org/00qhgj647",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-de-voile-et-des-sports-nautiques-sve",
+     "naziv": "École nationale de voile et des sports nautiques",
+     "web": "https://www.envsn.sports.gouv.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-superieure-d-ingenieurs-des-travaux-de-la-construction",
+   "naziv": "École Supérieure d'Ingénieurs des Travaux de la Construction de Metz",
+   "ror": "https://ror.org/00s13q694",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-superieure-d-ingenieurs-des-travaux-de-la-construction-sve",
+     "naziv": "École Supérieure d'Ingénieurs des Travaux de la Construction de Metz",
+     "web": "https://www.esitc-metz.com/"
+    },
+    {
+     "id": "fr-ecole-superieure-d-ingenieurs-des-travaux-de-la-construction-sigale",
+     "naziv": "Ecole Supérieure d'Ingénieurs des Travaux de la Construction de Metz - Site Officiel",
+     "web": "https://www.sigale.esitc-metz.com/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-catholique-de-toulouse",
+   "naziv": "Institut catholique de toulouse",
+   "ror": "https://ror.org/00s4cve39",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-institut-catholique-de-toulouse-sve",
+     "naziv": "Institut catholique de toulouse",
+     "web": "https://www.ict-toulouse.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-eurecom",
+   "naziv": "EURECOM",
+   "ror": "https://ror.org/00sse7z02",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-eurecom-sve",
+     "naziv": "EURECOM",
+     "web": "https://www.eurecom.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-polytech-tours",
+   "naziv": "Polytech Tours",
+   "ror": "https://ror.org/00szawm58",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-polytech-tours-sve",
+     "naziv": "Polytech Tours",
+     "web": "https://polytech.univ-tours.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-d-informatique-pour-l-industrie-e",
+   "naziv": "École Nationale Supérieure d’Informatique pour l’Industrie et l’Entreprise",
+   "ror": "https://ror.org/00tx98v53",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-superieure-d-informatique-pour-l-industrie-e-sve",
+     "naziv": "École Nationale Supérieure d’Informatique pour l’Industrie et l’Entreprise",
+     "web": "https://www.ensiie.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-d-ingenierie-informatique-de-limoges",
+   "naziv": "Institut d'ingénierie informatique de Limoges",
+   "ror": "https://ror.org/00vw6wf38",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-institut-d-ingenierie-informatique-de-limoges-sve",
+     "naziv": "Institut d'ingénierie informatique de Limoges",
+     "web": "https://www.3il-ingenieurs.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-de-preparation-a-l-administration-et-a-la-gestion",
+   "naziv": "Institut de Préparation à l'Administration et à la Gestion",
+   "ror": "https://ror.org/00w56r274",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-institut-de-preparation-a-l-administration-et-a-la-gestion-sve",
+     "naziv": "Institut de Préparation à l'Administration et à la Gestion",
+     "web": "https://www.ipag.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-kedge-business-school",
+   "naziv": "Kedge Business School",
+   "ror": "https://ror.org/00wk3s644",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-kedge-business-school-sve",
+     "naziv": "Kedge Business School",
+     "web": "https://www.kedge.edu/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-de-reims-champagne-ardenne",
+   "naziv": "Université de Reims Champagne-Ardenne",
+   "ror": "https://ror.org/03hypw319",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-de-reims-champagne-ardenne-sve",
+     "naziv": "Université de Reims Champagne-Ardenne",
+     "web": "https://www.univ-reims.fr/"
+    },
+    {
+     "id": "fr-universite-de-reims-champagne-ardenne-candidatures",
+     "naziv": "Ecole Supérieure d'Ingénieurs de Reims (ESIREIMS)",
+     "web": "https://candidatures.univ-reims.fr/"
+    },
+    {
+     "id": "fr-universite-de-reims-champagne-ardenne-ent",
+     "naziv": "UFR Lettres et Sciences Humaines",
+     "web": "https://ent.univ-reims.fr/"
+    },
+    {
+     "id": "fr-universite-de-reims-champagne-ardenne-mediacenter",
+     "naziv": "UFR Sciences Exactes et Naturelles",
+     "web": "https://mediacenter.univ-reims.fr/"
+    },
+    {
+     "id": "fr-universite-de-reims-champagne-ardenne-ufr-de-pharmacie",
+     "naziv": "UFR de Pharmacie",
+     "web": "https://www.univ-reims.fr/",
+     "izDokumenta": true
+    },
+    {
+     "id": "fr-universite-de-reims-champagne-ardenne-ufr-d-odontologie",
+     "naziv": "UFR d'Odontologie",
+     "web": "https://www.univ-reims.fr/",
+     "izDokumenta": true
+    },
+    {
+     "id": "fr-universite-de-reims-champagne-ardenne-ufr-de-medecine",
+     "naziv": "UFR de Médecine",
+     "web": "https://www.univ-reims.fr/",
+     "izDokumenta": true
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-des-beaux-arts-nantes-saint-nazaire",
+   "naziv": "École des beaux-arts Nantes Saint-Nazaire",
+   "ror": "https://ror.org/00xd6tp42",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-des-beaux-arts-nantes-saint-nazaire-sve",
+     "naziv": "École des beaux-arts Nantes Saint-Nazaire",
+     "web": "https://beauxartsnantes.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-european-nuclear-safety-training-tutoring-institute",
+   "naziv": "European Nuclear Safety Training & Tutoring Institute",
+   "ror": "https://ror.org/00ykfqt39",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-european-nuclear-safety-training-tutoring-institute-sve",
+     "naziv": "European Nuclear Safety Training & Tutoring Institute",
+     "web": "https://enstti.eu/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-superieur-d-electronique-de-paris",
+   "naziv": "Institut Supérieur d'Électronique de Paris",
+   "ror": "https://ror.org/00yw34h52",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-institut-superieur-d-electronique-de-paris-sve",
+     "naziv": "Institut Supérieur d'Électronique de Paris",
+     "web": "https://www.isep.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-superieur-des-arts-de-toulouse",
+   "naziv": "Institut supérieur des arts de Toulouse",
+   "ror": "https://ror.org/00yzbmy59",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-institut-superieur-des-arts-de-toulouse-sve",
+     "naziv": "Institut supérieur des arts de Toulouse",
+     "web": "https://www.isdat.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-brain-tech-laboratory",
+   "naziv": "Brain Tech Laboratory",
+   "ror": "https://ror.org/01027m165",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-brain-tech-laboratory-sve",
+     "naziv": "Brain Tech Laboratory",
+     "web": "https://fonds-clinatec.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-de-techniques-avancees-paris",
+   "naziv": "École Nationale Supérieure de Techniques Avancées Paris",
+   "ror": "https://ror.org/0106ccb15",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-superieure-de-techniques-avancees-paris-sve",
+     "naziv": "École Nationale Supérieure de Techniques Avancées Paris",
+     "web": "https://www.ensta-paris.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-haut-conseil-de-l-evaluation-de-la-recherche-et-de-l-enseign",
+   "naziv": "Haut Conseil de l'évaluation de la recherche et de l'enseignement supérieur",
+   "ror": "https://ror.org/010cna561",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-haut-conseil-de-l-evaluation-de-la-recherche-et-de-l-enseign-sve",
+     "naziv": "Haut Conseil de l'évaluation de la recherche et de l'enseignement supérieur",
+     "web": "https://www.hceres.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-du-petrole-et-des-moteurs",
+   "naziv": "École Nationale Supérieure du Pétrole et des Moteurs",
+   "ror": "https://ror.org/011xg5j78",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-superieure-du-petrole-et-des-moteurs-sve",
+     "naziv": "École Nationale Supérieure du Pétrole et des Moteurs",
+     "web": "https://www.ifp-school.com/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-des-ingenieurs-en-arts-chimiques",
+   "naziv": "École Nationale Supérieure des Ingénieurs en Arts Chimiques et Technologiques",
+   "ror": "https://ror.org/013948m30",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-superieure-des-ingenieurs-en-arts-chimiques-sve",
+     "naziv": "École Nationale Supérieure des Ingénieurs en Arts Chimiques et Technologiques",
+     "web": "https://www.ensiacet.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-paris-nanterre",
+   "naziv": "Université Paris Nanterre",
+   "ror": "https://ror.org/013bkhk48",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-paris-nanterre-sve",
+     "naziv": "Université Paris Nanterre",
+     "web": "https://www.parisnanterre.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-paris-sciences-et-lettres",
+   "naziv": "Université Paris Sciences et Lettres",
+   "ror": "https://ror.org/013cjyk83",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-paris-sciences-et-lettres-sve",
+     "naziv": "Université Paris Sciences et Lettres",
+     "web": "https://psl.eu/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-des-hautes-etudes-pour-l-innovation-et-l-entreprena",
+   "naziv": "Institut des Hautes Études pour l’Innovation et l’Entreprenariat - IHEIE",
+   "ror": "https://ror.org/013pnfx92",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-institut-des-hautes-etudes-pour-l-innovation-et-l-entreprena-sve",
+     "naziv": "Institut des Hautes Études pour l’Innovation et l’Entreprenariat - IHEIE",
+     "web": "https://iheie.minesparis.psl.eu/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-des-chartes",
+   "naziv": "École Nationale des Chartes",
+   "ror": "https://ror.org/013xvg556",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-des-chartes-sve",
+     "naziv": "École Nationale des Chartes",
+     "web": "https://www.enc-sorbonne.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-centre-des-hautes-etudes-de-la-construction",
+   "naziv": "Centre des hautes études de la construction",
+   "ror": "https://ror.org/014e1xw86",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-centre-des-hautes-etudes-de-la-construction-sve",
+     "naziv": "Centre des hautes études de la construction",
+     "web": "https://www.chec.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-d-orleans",
+   "naziv": "Université d'Orléans",
+   "ror": "https://ror.org/014zrew76",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-d-orleans-sve",
+     "naziv": "Université d'Orléans",
+     "web": "https://www.univ-orleans.fr/"
+    },
+    {
+     "id": "fr-universite-d-orleans-ecandidat",
+     "naziv": "École de Droit",
+     "web": "https://ecandidat.univ-orleans.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-de-rennes",
+   "naziv": "Université de Rennes",
+   "ror": "https://ror.org/015m7wh34",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-de-rennes-sve",
+     "naziv": "Université de Rennes",
+     "web": "https://www.univ-rennes.fr/"
+    },
+    {
+     "id": "fr-universite-de-rennes-droit",
+     "naziv": "Faculté de droit et science politique",
+     "web": "https://droit.univ-rennes.fr/"
+    },
+    {
+     "id": "fr-universite-de-rennes-eco",
+     "naziv": "Faculté des sciences économiques",
+     "web": "https://eco.univ-rennes.fr/"
+    },
+    {
+     "id": "fr-universite-de-rennes-fac-sciences",
+     "naziv": "Faculté des sciences",
+     "web": "https://fac-sciences.univ-rennes.fr/"
+    },
+    {
+     "id": "fr-universite-de-rennes-istic",
+     "naziv": "ISTIC - UFR Informatique et électronique",
+     "web": "https://istic.univ-rennes.fr/"
+    },
+    {
+     "id": "fr-universite-de-rennes-medecine",
+     "naziv": "Faculté de médecine et maïeutique",
+     "web": "https://medecine.univ-rennes.fr/"
+    },
+    {
+     "id": "fr-universite-de-rennes-odonto",
+     "naziv": "Faculté d'odontologie",
+     "web": "https://odonto.univ-rennes.fr/"
+    },
+    {
+     "id": "fr-universite-de-rennes-pharma",
+     "naziv": "Faculté des sciences pharmaceutiques et biologiques",
+     "web": "https://pharma.univ-rennes.fr/"
+    },
+    {
+     "id": "fr-universite-de-rennes-philo",
+     "naziv": "UFR de philosophie",
+     "web": "https://philo.univ-rennes.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-des-avocats-du-grand-ouest",
+   "naziv": "École des Avocats du Grand Ouest",
+   "ror": "https://ror.org/0167nty12",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-des-avocats-du-grand-ouest-sve",
+     "naziv": "École des Avocats du Grand Ouest",
+     "web": "https://www.edago.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-conservatoire-national-des-arts-et-metiers",
+   "naziv": "Conservatoire National des Arts et Métiers",
+   "ror": "https://ror.org/0175hh227",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-conservatoire-national-des-arts-et-metiers-sve",
+     "naziv": "Conservatoire National des Arts et Métiers",
+     "web": "https://www.cnam.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-centrale-lyon-enise",
+   "naziv": "Centrale Lyon ENISE",
+   "ror": "https://ror.org/017cfeh02",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-centrale-lyon-enise-sve",
+     "naziv": "Centrale Lyon ENISE",
+     "web": "https://enise.ec-lyon.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-superieur-de-l-electronique-et-du-numerique",
+   "naziv": "Institut Supérieur de l'Électronique et du Numérique",
+   "ror": "https://ror.org/017h2rd72",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-institut-superieur-de-l-electronique-et-du-numerique-sve",
+     "naziv": "Institut Supérieur de l'Électronique et du Numérique",
+     "web": "https://www.isen.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-arts-et-metiers",
+   "naziv": "Arts et Métiers",
+   "ror": "https://ror.org/018pp1107",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-arts-et-metiers-sve",
+     "naziv": "Arts et Métiers",
+     "web": "https://artsetmetiers.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-sorbonne-paris-nord",
+   "naziv": "Université Sorbonne Paris Nord",
+   "ror": "https://ror.org/0199hds37",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-sorbonne-paris-nord-sve",
+     "naziv": "Université Sorbonne Paris Nord",
+     "web": "https://www.univ-spn.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-cote-d-azur",
+   "naziv": "Université Côte d'Azur",
+   "ror": "https://ror.org/019tgvf94",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-cote-d-azur-sve",
+     "naziv": "Université Côte d'Azur",
+     "web": "https://univ-cotedazur.fr/"
+    },
+    {
+     "id": "fr-universite-cote-d-azur-ifmk",
+     "naziv": "Faculté de Médecine",
+     "web": "https://ifmk.univ-cotedazur.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-d-architecture-de-toulouse",
+   "naziv": "École Nationale Supérieure d'Architecture de Toulouse",
+   "ror": "https://ror.org/019xp4858",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-superieure-d-architecture-de-toulouse-sve",
+     "naziv": "École Nationale Supérieure d'Architecture de Toulouse",
+     "web": "https://www.toulouse.archi.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-clermont-auvergne",
+   "naziv": "Université Clermont Auvergne",
+   "ror": "https://ror.org/01a8ajp46",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-clermont-auvergne-sve",
+     "naziv": "Université Clermont Auvergne",
+     "web": "https://www.uca.fr/"
+    },
+    {
+     "id": "fr-universite-clermont-auvergne-biologie",
+     "naziv": "UFR Biologie",
+     "web": "https://biologie.uca.fr/"
+    },
+    {
+     "id": "fr-universite-clermont-auvergne-chimie",
+     "naziv": "UFR Chimie",
+     "web": "https://chimie.uca.fr/"
+    },
+    {
+     "id": "fr-universite-clermont-auvergne-droit",
+     "naziv": "École de Droit",
+     "web": "https://droit.uca.fr/"
+    },
+    {
+     "id": "fr-universite-clermont-auvergne-economie",
+     "naziv": "École d'Économie",
+     "web": "https://economie.uca.fr/"
+    },
+    {
+     "id": "fr-universite-clermont-auvergne-iae",
+     "naziv": "IAE Clermont Auvergne - School of Management",
+     "web": "https://iae.uca.fr/"
+    },
+    {
+     "id": "fr-universite-clermont-auvergne-lcc",
+     "naziv": "UFR Langues, Cultures et Communication",
+     "web": "https://lcc.uca.fr/"
+    },
+    {
+     "id": "fr-universite-clermont-auvergne-lettres",
+     "naziv": "UFR Lettres, Culture, Sciences Humaines",
+     "web": "https://lettres.uca.fr/"
+    },
+    {
+     "id": "fr-universite-clermont-auvergne-maths",
+     "naziv": "UFR Mathématiques",
+     "web": "https://maths.uca.fr/"
+    },
+    {
+     "id": "fr-universite-clermont-auvergne-medecine",
+     "naziv": "UFR de Médecine, maïeutique et métiers de la santé",
+     "web": "https://medecine.uca.fr/"
+    },
+    {
+     "id": "fr-universite-clermont-auvergne-odontologie",
+     "naziv": "UFR d'Odontologie",
+     "web": "https://odontologie.uca.fr/"
+    },
+    {
+     "id": "fr-universite-clermont-auvergne-pharmacie",
+     "naziv": "UFR de Pharmacie",
+     "web": "https://pharmacie.uca.fr/"
+    },
+    {
+     "id": "fr-universite-clermont-auvergne-pssse",
+     "naziv": "UFR Psychologie, Sciences Sociales, Sciences de l’Éducation",
+     "web": "https://pssse.uca.fr/"
+    },
+    {
+     "id": "fr-universite-clermont-auvergne-staps",
+     "naziv": "UFR Sciences et Techniques des Activités Physiques et Sportives",
+     "web": "https://staps.uca.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-du-louvre",
+   "naziv": "École du Louvre",
+   "ror": "https://ror.org/01ada5854",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-du-louvre-sve",
+     "naziv": "École du Louvre",
+     "web": "https://www.ecoledulouvre.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-de-toulouse",
+   "naziv": "Université de Toulouse",
+   "ror": "https://ror.org/01ahyrz84",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-de-toulouse-sve",
+     "naziv": "Université de Toulouse",
+     "web": "https://www.univ-tlse3.fr/"
+    },
+    {
+     "id": "fr-universite-de-toulouse-sante",
+     "naziv": "Faculté de santé",
+     "web": "https://sante.univ-tlse3.fr/"
+    },
+    {
+     "id": "fr-universite-de-toulouse-tess",
+     "naziv": "TESS – Toulouse Graduate School of Earth and Space Science",
+     "web": "https://tess.omp.eu/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-catholique-de-lyon",
+   "naziv": "Université catholique de lyon",
+   "ror": "https://ror.org/01anhj553",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-catholique-de-lyon-sve",
+     "naziv": "Université catholique de lyon",
+     "web": "https://www.ucly.fr/"
+    },
+    {
+     "id": "fr-universite-catholique-de-lyon-faculte-de-theologie",
+     "naziv": "Faculté de Théologie",
+     "web": "https://www.ucly.fr/",
+     "izDokumenta": true
+    },
+    {
+     "id": "fr-universite-catholique-de-lyon-faculte-de-philosophie",
+     "naziv": "Faculté de Philosophie",
+     "web": "https://www.ucly.fr/",
+     "izDokumenta": true
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-superieure-d-ingenieurs-en-genie-electrique",
+   "naziv": "École Supérieure d'Ingénieurs en Génie Électrique",
+   "ror": "https://ror.org/01apwkd48",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-superieure-d-ingenieurs-en-genie-electrique-sve",
+     "naziv": "École Supérieure d'Ingénieurs en Génie Électrique",
+     "web": "https://esigelec.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-campus-adventiste-du-saleve",
+   "naziv": "Campus adventiste du salève",
+   "ror": "https://ror.org/01b0sx541",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-campus-adventiste-du-saleve-sve",
+     "naziv": "Campus adventiste du salève",
+     "web": "https://campusadventiste.edu/"
+    }
+   ]
+  },
+  {
+   "id": "fr-sciences-po-bordeaux",
+   "naziv": "Sciences Po Bordeaux",
+   "ror": "https://ror.org/01b5nw197",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-sciences-po-bordeaux-sve",
+     "naziv": "Sciences Po Bordeaux",
+     "web": "https://www.sciencespobordeaux.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-de-la-meteorologie",
+   "naziv": "École Nationale de la Météorologie",
+   "ror": "https://ror.org/01bn93e28",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-de-la-meteorologie-sve",
+     "naziv": "École Nationale de la Météorologie",
+     "web": "https://enm.meteo.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-superieur-d-informatique-de-modelisation-et-de-leur",
+   "naziv": "Institut Supérieur d’Informatique, de Modélisation et de leurs Applications",
+   "ror": "https://ror.org/01bv2n867",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-institut-superieur-d-informatique-de-modelisation-et-de-leur-sve",
+     "naziv": "Institut Supérieur d’Informatique, de Modélisation et de leurs Applications",
+     "web": "https://www.isima.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-vetagro-sup",
+   "naziv": "VetAgro Sup",
+   "ror": "https://ror.org/01c7wz417",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-vetagro-sup-sve",
+     "naziv": "VetAgro Sup",
+     "web": "https://www.vetagro-sup.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-d-ingenieurs-en-chimie-et-sciences-du-numerique",
+   "naziv": "École d'Ingénieurs en Chimie et Sciences du Numérique",
+   "ror": "https://ror.org/01cbtr271",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-d-ingenieurs-en-chimie-et-sciences-du-numerique-sve",
+     "naziv": "École d'Ingénieurs en Chimie et Sciences du Numérique",
+     "web": "https://www.cpe.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-des-beaux-arts",
+   "naziv": "École Nationale Supérieure des Beaux-Arts",
+   "ror": "https://ror.org/01cdn3r29",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-superieure-des-beaux-arts-sve",
+     "naziv": "École Nationale Supérieure des Beaux-Arts",
+     "web": "https://www.beauxartsparis.com/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-superieure-d-art-et-de-design-des-pyrenees",
+   "naziv": "École supérieure d’art et de design des Pyrénées",
+   "ror": "https://ror.org/01crz4r71",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-superieure-d-art-et-de-design-des-pyrenees-sve",
+     "naziv": "École supérieure d’art et de design des Pyrénées",
+     "web": "https://esad-pyrenees.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-enoes",
+   "naziv": "ENOES",
+   "ror": "https://ror.org/01dbwa206",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-enoes-sve",
+     "naziv": "ENOES",
+     "web": "https://www.enoes.com/"
+    }
+   ]
+  },
+  {
+   "id": "fr-l-institut-agro",
+   "naziv": "L'Institut Agro",
+   "ror": "https://ror.org/01dkyve95",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-l-institut-agro-sve",
+     "naziv": "L'Institut Agro",
+     "web": "https://www.institut-agro.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-europeenne-superieure-de-l-image",
+   "naziv": "École Européenne Supérieure de l'Image",
+   "ror": "https://ror.org/01dn7gg32",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-europeenne-superieure-de-l-image-sve",
+     "naziv": "École Européenne Supérieure de l'Image",
+     "web": "https://www.eesi.eu/"
+    }
+   ]
+  },
+  {
+   "id": "fr-school-of-business-and-management",
+   "naziv": "School of Business and Management",
+   "ror": "https://ror.org/01e2adt21",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-school-of-business-and-management-sve",
+     "naziv": "School of Business and Management",
+     "web": "https://www.escem.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-des-beaux-arts-de-lyon",
+   "naziv": "École Nationale Supérieure des Beaux-Arts de Lyon",
+   "ror": "https://ror.org/01e5ta479",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-superieure-des-beaux-arts-de-lyon-sve",
+     "naziv": "École Nationale Supérieure des Beaux-Arts de Lyon",
+     "web": "https://www.ensba-lyon.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecam-lasalle",
+   "naziv": "ECAM LaSalle",
+   "ror": "https://ror.org/01ehgvm85",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecam-lasalle-sve",
+     "naziv": "ECAM LaSalle",
+     "web": "https://www.ecam.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-d-ingenieurs-du-mans",
+   "naziv": "École Nationale Supérieure d'Ingénieurs du Mans",
+   "ror": "https://ror.org/01em43w09",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-superieure-d-ingenieurs-du-mans-sve",
+     "naziv": "École Nationale Supérieure d'Ingénieurs du Mans",
+     "web": "https://ensim.univ-lemans.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-d-ingenieurs-de-tarbes",
+   "naziv": "École Nationale d'Ingénieurs de Tarbes",
+   "ror": "https://ror.org/01fdvj254",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-d-ingenieurs-de-tarbes-sve",
+     "naziv": "École Nationale d'Ingénieurs de Tarbes",
+     "web": "https://www.enit.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-sciences-po-rennes",
+   "naziv": "Sciences Po Rennes",
+   "ror": "https://ror.org/01fmctt82",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-sciences-po-rennes-sve",
+     "naziv": "Sciences Po Rennes",
+     "web": "https://www.sciencespo-rennes.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-d-ingenieurs-de-caen",
+   "naziv": "École Nationale Supérieure d'Ingénieurs de Caen",
+   "ror": "https://ror.org/01fpqqe90",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-superieure-d-ingenieurs-de-caen-sve",
+     "naziv": "École Nationale Supérieure d'Ingénieurs de Caen",
+     "web": "https://www.ensicaen.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-de-pau-et-des-pays-de-l-adour",
+   "naziv": "Université de Pau et des Pays de l'Adour",
+   "ror": "https://ror.org/01frn9647",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-de-pau-et-des-pays-de-l-adour-sve",
+     "naziv": "Université de Pau et des Pays de l'Adour",
+     "web": "https://www.univ-pau.fr/"
+    },
+    {
+     "id": "fr-universite-de-pau-et-des-pays-de-l-adour-ecole-doctorale-sciences-exactes-et-leur",
+     "naziv": "École doctorale Sciences exactes et leurs applications",
+     "web": "https://www.univ-pau.fr/",
+     "izDokumenta": true
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-superieure-d-art-et-design-de-saint-etienne",
+   "naziv": "École Supérieure d'Art et Design de Saint-Étienne",
+   "ror": "https://ror.org/01fss9e11",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-superieure-d-art-et-design-de-saint-etienne-sve",
+     "naziv": "École Supérieure d'Art et Design de Saint-Étienne",
+     "web": "https://www.esadse.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ensae-paris",
+   "naziv": "ENSAE Paris",
+   "ror": "https://ror.org/01fz7mn40",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ensae-paris-sve",
+     "naziv": "ENSAE Paris",
+     "web": "https://www.ensae.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-neoma-business-school",
+   "naziv": "NEOMA Business School",
+   "ror": "https://ror.org/01g1pe685",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-neoma-business-school-sve",
+     "naziv": "NEOMA Business School",
+     "web": "https://neoma-bs.com/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-de-l-air-et-de-l-espace",
+   "naziv": "École de l'air et de l'espace",
+   "ror": "https://ror.org/01gtsrs29",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-de-l-air-et-de-l-espace-sve",
+     "naziv": "École de l'air et de l'espace",
+     "web": "https://www.ecole-air-espace.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-de-picardie-jules-verne",
+   "naziv": "Université de Picardie Jules Verne",
+   "ror": "https://ror.org/01gyxrk03",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-de-picardie-jules-verne-sve",
+     "naziv": "Université de Picardie Jules Verne",
+     "web": "https://www.u-picardie.fr/"
+    },
+    {
+     "id": "fr-universite-de-picardie-jules-verne-arts",
+     "naziv": "UFR des Arts",
+     "web": "https://arts.u-picardie.fr/"
+    },
+    {
+     "id": "fr-universite-de-picardie-jules-verne-droit-sciencepo",
+     "naziv": "UFR de Droit et de Science Politique",
+     "web": "https://droit-sciencepo.u-picardie.fr/"
+    },
+    {
+     "id": "fr-universite-de-picardie-jules-verne-economie-gestion",
+     "naziv": "UFR d'Économie et de Gestion",
+     "web": "https://economie-gestion.u-picardie.fr/"
+    },
+    {
+     "id": "fr-universite-de-picardie-jules-verne-eijv",
+     "naziv": "École d'Ingénieurs Jules Verne (EIJV)",
+     "web": "https://eijv.u-picardie.fr/"
+    },
+    {
+     "id": "fr-universite-de-picardie-jules-verne-histoire-geographie",
+     "naziv": "UFR d'Histoire et de Géographie",
+     "web": "https://histoire-geographie.u-picardie.fr/"
+    },
+    {
+     "id": "fr-universite-de-picardie-jules-verne-langues",
+     "naziv": "UFR de Langues et Cultures Étrangères",
+     "web": "https://langues.u-picardie.fr/"
+    },
+    {
+     "id": "fr-universite-de-picardie-jules-verne-lettres",
+     "naziv": "UFR des Lettres",
+     "web": "https://lettres.u-picardie.fr/"
+    },
+    {
+     "id": "fr-universite-de-picardie-jules-verne-medecine",
+     "naziv": "UFR de Médecine",
+     "web": "https://medecine.u-picardie.fr/"
+    },
+    {
+     "id": "fr-universite-de-picardie-jules-verne-odontologie",
+     "naziv": "UFR d'Odontologie",
+     "web": "https://odontologie.u-picardie.fr/"
+    },
+    {
+     "id": "fr-universite-de-picardie-jules-verne-pharmacie",
+     "naziv": "UFR de Pharmacie",
+     "web": "https://pharmacie.u-picardie.fr/"
+    },
+    {
+     "id": "fr-universite-de-picardie-jules-verne-sciences",
+     "naziv": "UFR des Sciences",
+     "web": "https://sciences.u-picardie.fr/"
+    },
+    {
+     "id": "fr-universite-de-picardie-jules-verne-shsp",
+     "naziv": "UFR Sciences Humaines, Sociales et Philosophie",
+     "web": "https://shsp.u-picardie.fr/"
+    },
+    {
+     "id": "fr-universite-de-picardie-jules-verne-staps",
+     "naziv": "UFR des Sciences et Techniques des Activités Physiques et Sportives - STAPS",
+     "web": "https://staps.u-picardie.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-regional-du-travail-social-de-champagne-ardenne",
+   "naziv": "Institut Régional du Travail Social de Champagne-Ardenne",
+   "ror": "https://ror.org/01h0ek653",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-institut-regional-du-travail-social-de-champagne-ardenne-sve",
+     "naziv": "Institut Régional du Travail Social de Champagne-Ardenne",
+     "web": "https://irtsca.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-de-chimie-de-rennes",
+   "naziv": "École Nationale Supérieure de Chimie de Rennes",
+   "ror": "https://ror.org/01h0ffh48",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-superieure-de-chimie-de-rennes-sve",
+     "naziv": "École Nationale Supérieure de Chimie de Rennes",
+     "web": "https://www.ensc-rennes.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-grenoble-ecole-de-management",
+   "naziv": "Grenoble Ecole de Management",
+   "ror": "https://ror.org/01h4fxd96",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-grenoble-ecole-de-management-sve",
+     "naziv": "Grenoble Ecole de Management",
+     "web": "https://www.grenoble-em.com/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-d-ingenieur-generaliste-en-informatique-et-technologie",
+   "naziv": "École d'Ingénieur Généraliste en Informatique et Technologies du Numérique",
+   "ror": "https://ror.org/01h7hvj14",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-d-ingenieur-generaliste-en-informatique-et-technologie-sve",
+     "naziv": "École d'Ingénieur Généraliste en Informatique et Technologies du Numérique",
+     "web": "https://www.efrei.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-national-des-sciences-appliquees-de-toulouse",
+   "naziv": "Institut National des Sciences Appliquées de Toulouse",
+   "ror": "https://ror.org/01h8pf755",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-institut-national-des-sciences-appliquees-de-toulouse-sve",
+     "naziv": "Institut National des Sciences Appliquées de Toulouse",
+     "web": "https://www.insa-toulouse.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-d-architecture-de-paris-bellevill",
+   "naziv": "École Nationale Supérieure d'Architecture de Paris-Belleville",
+   "ror": "https://ror.org/01hbq4r90",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-superieure-d-architecture-de-paris-bellevill-sve",
+     "naziv": "École Nationale Supérieure d'Architecture de Paris-Belleville",
+     "web": "https://www.paris-belleville.archi.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-gobelins-paris",
+   "naziv": "GOBELINS Paris",
+   "ror": "https://ror.org/01hjh2443",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-gobelins-paris-sve",
+     "naziv": "GOBELINS Paris",
+     "web": "https://www.gobelins.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-d-architecture-de-nantes",
+   "naziv": "École Nationale Supérieure d'Architecture de Nantes",
+   "ror": "https://ror.org/01jq57122",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-superieure-d-architecture-de-nantes-sve",
+     "naziv": "École Nationale Supérieure d'Architecture de Nantes",
+     "web": "https://www.nantes.archi.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-normandie-universite",
+   "naziv": "Normandie Université",
+   "ror": "https://ror.org/01k40cz91",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-normandie-universite-sve",
+     "naziv": "Normandie Université",
+     "web": "https://www.normandie-univ.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-rennes-2",
+   "naziv": "Université Rennes 2",
+   "ror": "https://ror.org/01m84wm78",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-rennes-2-sve",
+     "naziv": "Université Rennes 2",
+     "web": "https://www.univ-rennes2.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-le-mans-universite",
+   "naziv": "Le Mans Université",
+   "ror": "https://ror.org/01mtcc283",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-le-mans-universite-sve",
+     "naziv": "Le Mans Université",
+     "web": "https://www.univ-lemans.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-telecom-paris",
+   "naziv": "Télécom Paris",
+   "ror": "https://ror.org/01naq7912",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-telecom-paris-sve",
+     "naziv": "Télécom Paris",
+     "web": "https://www.telecom-paris.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ciep",
+   "naziv": "CIEP",
+   "ror": "https://ror.org/01nnh1n81",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-ciep-sve",
+     "naziv": "CIEP",
+     "web": "https://www.ciep.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-des-greffes",
+   "naziv": "École Nationale des Greffes",
+   "ror": "https://ror.org/01pcs0h38",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-des-greffes-sve",
+     "naziv": "École Nationale des Greffes",
+     "web": "https://www.eng.justice.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-de-technologie-de-troyes",
+   "naziv": "Université de Technologie de Troyes",
+   "ror": "https://ror.org/01qhqcj41",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-de-technologie-de-troyes-sve",
+     "naziv": "Université de Technologie de Troyes",
+     "web": "https://www.utt.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-d-economie-de-paris",
+   "naziv": "École d'Économie de Paris",
+   "ror": "https://ror.org/01qtp1053",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-ecole-d-economie-de-paris-sve",
+     "naziv": "École d'Économie de Paris",
+     "web": "https://www.parisschoolofeconomics.eu/"
+    }
+   ]
+  },
+  {
+   "id": "fr-european-school-of-haematology",
+   "naziv": "European School of Haematology",
+   "ror": "https://ror.org/01qv87150",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-european-school-of-haematology-sve",
+     "naziv": "European School of Haematology",
+     "web": "https://www.esh.org/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-de-lyon",
+   "naziv": "Université de Lyon",
+   "ror": "https://ror.org/01rk35k63",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-de-lyon-sve",
+     "naziv": "Université de Lyon",
+     "web": "https://www.universite-lyon.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-des-arts-et-techniques-du-theatre",
+   "naziv": "École nationale supérieure des arts et techniques du théâtre",
+   "ror": "https://ror.org/01rvv0733",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-superieure-des-arts-et-techniques-du-theatre-sve",
+     "naziv": "École nationale supérieure des arts et techniques du théâtre",
+     "web": "https://www.ensatt.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-superieure-d-art-et-design-grenoble-valence",
+   "naziv": "École Supérieure d’Art et Design •Grenoble •Valence",
+   "ror": "https://ror.org/01s147134",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-superieure-d-art-et-design-grenoble-valence-sve",
+     "naziv": "École Supérieure d’Art et Design •Grenoble •Valence",
+     "web": "https://esad-gv.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-agro-rennes-angers",
+   "naziv": "Institut Agro Rennes-Angers",
+   "ror": "https://ror.org/01s3fs709",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-institut-agro-rennes-angers-sve",
+     "naziv": "Institut Agro Rennes-Angers",
+     "web": "https://www.institut-agro-rennes-angers.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-des-hautes-etudes-en-sante-publique",
+   "naziv": "École des Hautes Études en Santé Publique",
+   "ror": "https://ror.org/01sc83v92",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-des-hautes-etudes-en-sante-publique-sve",
+     "naziv": "École des Hautes Études en Santé Publique",
+     "web": "https://www.ehesp.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-catholique-d-arts-et-metiers",
+   "naziv": "Institut Catholique d'Arts et Métiers",
+   "ror": "https://ror.org/01swx2932",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-institut-catholique-d-arts-et-metiers-sve",
+     "naziv": "Institut Catholique d'Arts et Métiers",
+     "web": "https://www.icam.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-iae-paris-sorbonne-business-school",
+   "naziv": "IAE Paris - Sorbonne Business School",
+   "ror": "https://ror.org/01v053v88",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-iae-paris-sorbonne-business-school-sve",
+     "naziv": "IAE Paris - Sorbonne Business School",
+     "web": "https://www.iae-paris.com/"
+    }
+   ]
+  },
+  {
+   "id": "fr-centrale-lille-institut",
+   "naziv": "Centrale Lille Institut",
+   "ror": "https://ror.org/01x441g73",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-centrale-lille-institut-sve",
+     "naziv": "Centrale Lille Institut",
+     "web": "https://centralelille.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-isen-yncrea-ouest",
+   "naziv": "ISEN Yncréa Ouest",
+   "ror": "https://ror.org/01x50wq05",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-isen-yncrea-ouest-sve",
+     "naziv": "ISEN Yncréa Ouest",
+     "web": "https://isen-ouest.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-paris-school-of-business",
+   "naziv": "Paris School of Business",
+   "ror": "https://ror.org/01y414495",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-paris-school-of-business-sve",
+     "naziv": "Paris School of Business",
+     "web": "https://www.psbedu.paris/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-d-architecture-de-grenoble",
+   "naziv": "École Nationale Supérieure d'Architecture de Grenoble",
+   "ror": "https://ror.org/01yxtfe92",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-superieure-d-architecture-de-grenoble-sve",
+     "naziv": "École Nationale Supérieure d'Architecture de Grenoble",
+     "web": "https://www.grenoble.archi.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-superieur-de-l-automobile-et-des-transports",
+   "naziv": "Institut supérieur de l'automobile et des transports",
+   "ror": "https://ror.org/020120f86",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-institut-superieur-de-l-automobile-et-des-transports-sve",
+     "naziv": "Institut supérieur de l'automobile et des transports",
+     "web": "https://www.isat.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-esc-dijon-bourgogne-ecole-superieure-de-commerce-de-dijon-bo",
+   "naziv": "ESC Dijon Bourgogne, École supérieure de commerce de Dijon-Bourgogne",
+   "ror": "https://ror.org/0207fe012",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-esc-dijon-bourgogne-ecole-superieure-de-commerce-de-dijon-bo-sve",
+     "naziv": "ESC Dijon Bourgogne, École supérieure de commerce de Dijon-Bourgogne",
+     "web": "https://www.bsb-education.com/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-national-des-sciences-appliquees-rouen-normandie",
+   "naziv": "Institut National des Sciences Appliquées Rouen Normandie",
+   "ror": "https://ror.org/020ws7586",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-institut-national-des-sciences-appliquees-rouen-normandie-sve",
+     "naziv": "Institut National des Sciences Appliquées Rouen Normandie",
+     "web": "https://www.insa-rouen.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-esc-clermont",
+   "naziv": "ESC Clermont",
+   "ror": "https://ror.org/02141gz69",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-esc-clermont-sve",
+     "naziv": "ESC Clermont",
+     "web": "https://www.clermont-sb.fr/"
+    },
+    {
+     "id": "fr-esc-clermont-myquiz",
+     "naziv": "Clermont School of Business (Ex ESC Clermont BS) - Welcome",
+     "web": "https://www.esc-clermont.fr/"
+    },
+    {
+     "id": "fr-esc-clermont-recrutement",
+     "naziv": "site carrière spécifique à Clermont School of Business",
+     "web": "https://recrutement.clermont-sb.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-d-architecture-de-saint-etienne",
+   "naziv": "École Nationale Supérieure d'Architecture de Saint-Étienne",
+   "ror": "https://ror.org/021kdsb71",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-superieure-d-architecture-de-saint-etienne-sve",
+     "naziv": "École Nationale Supérieure d'Architecture de Saint-Étienne",
+     "web": "https://www.st-etienne.archi.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-de-l-aviation-civile",
+   "naziv": "École Nationale de l’Aviation Civile",
+   "ror": "https://ror.org/022zdgq74",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-de-l-aviation-civile-sve",
+     "naziv": "École Nationale de l’Aviation Civile",
+     "web": "https://www.enac.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-national-des-langues-et-civilisations-orientales",
+   "naziv": "Institut National des Langues et Civilisations Orientales",
+   "ror": "https://ror.org/023zg8w32",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-institut-national-des-langues-et-civilisations-orientales-sve",
+     "naziv": "Institut National des Langues et Civilisations Orientales",
+     "web": "https://inalco.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-de-management-et-de-communication-interculturels",
+   "naziv": "Institut de management et de communication interculturels",
+   "ror": "https://ror.org/0248pfh71",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-institut-de-management-et-de-communication-interculturels-sve",
+     "naziv": "Institut de management et de communication interculturels",
+     "web": "https://www.isit-paris.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-bibliotheque-nationale-et-universitaire-de-strasbourg",
+   "naziv": "Bibliothèque nationale et universitaire de Strasbourg",
+   "ror": "https://ror.org/025nwkd90",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-bibliotheque-nationale-et-universitaire-de-strasbourg-sve",
+     "naziv": "Bibliothèque nationale et universitaire de Strasbourg",
+     "web": "https://www.bnu.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-catholique-de-lille",
+   "naziv": "Université Catholique de Lille",
+   "ror": "https://ror.org/025s1b152",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-catholique-de-lille-sve",
+     "naziv": "Université Catholique de Lille",
+     "web": "https://www.univ-catholille.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-paris-est-sup",
+   "naziv": "Paris-Est Sup",
+   "ror": "https://ror.org/0268ecp52",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-paris-est-sup-sve",
+     "naziv": "Paris-Est Sup",
+     "web": "https://www.paris-est-sup.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-facultes-loyola-paris",
+   "naziv": "Facultés Loyola Paris",
+   "ror": "https://ror.org/0274qx383",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-facultes-loyola-paris-sve",
+     "naziv": "Facultés Loyola Paris",
+     "web": "https://www.loyolaparis.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-toulouse-capitole",
+   "naziv": "Université Toulouse Capitole",
+   "ror": "https://ror.org/027ankh97",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-universite-toulouse-capitole-sve",
+     "naziv": "Université Toulouse Capitole",
+     "web": "https://www.ut-capitole.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-polytechnique-saint-louis",
+   "naziv": "Institut Polytechnique Saint-Louis",
+   "ror": "https://ror.org/027jws131",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-institut-polytechnique-saint-louis-sve",
+     "naziv": "Institut Polytechnique Saint-Louis",
+     "web": "https://www.ipsl-edu.com/"
+    }
+   ]
+  },
+  {
+   "id": "fr-supinfo",
+   "naziv": "SUPINFO",
+   "ror": "https://ror.org/0280tgw51",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-supinfo-sve",
+     "naziv": "SUPINFO",
+     "web": "https://www.supinfo.com/"
+    }
+   ]
+  },
+  {
+   "id": "fr-lyon-1-universite",
+   "naziv": "Lyon 1 Université",
+   "ror": "https://ror.org/029brtt94",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-lyon-1-universite-sve",
+     "naziv": "Lyon 1 Université",
+     "web": "https://www.univ-lyon1.fr/"
+    },
+    {
+     "id": "fr-lyon-1-universite-lyon-est",
+     "naziv": "Faculté de Médecine Lyon Est",
+     "web": "https://lyon-est.univ-lyon1.fr/"
+    },
+    {
+     "id": "fr-lyon-1-universite-lyon-sud",
+     "naziv": "Faculté de Médecine et de Maïeutique Lyon Sud - Charles Mérieux",
+     "web": "https://lyon-sud.univ-lyon1.fr/"
+    },
+    {
+     "id": "fr-lyon-1-universite-odontologie",
+     "naziv": "Faculté d'Odontologie",
+     "web": "https://odontologie.univ-lyon1.fr/"
+    },
+    {
+     "id": "fr-lyon-1-universite-ufr-biosciences",
+     "naziv": "UFR Biosciences (Biologie, Biochimie)",
+     "web": "https://ufr-biosciences.univ-lyon1.fr/"
+    },
+    {
+     "id": "fr-lyon-1-universite-ufr-fs",
+     "naziv": "UFR FS (Chimie, Mathématique, Physique)",
+     "web": "https://ufr-fs.univ-lyon1.fr/"
+    },
+    {
+     "id": "fr-lyon-1-universite-ufr-staps",
+     "naziv": "UFR STAPS (Sciences et Techniques des Activités Physiques et Sportives)",
+     "web": "https://ufr-staps.univ-lyon1.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-de-biologie-industrielle",
+   "naziv": "École de Biologie Industrielle",
+   "ror": "https://ror.org/029rzwj76",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-de-biologie-industrielle-sve",
+     "naziv": "École de Biologie Industrielle",
+     "web": "https://www.ebi-edu.com/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-superieure-des-techniques-aeronautiques-et-de-construc",
+   "naziv": "École Supérieure des Techniques Aéronautiques et de Construction Automobile",
+   "ror": "https://ror.org/02az5b805",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-superieure-des-techniques-aeronautiques-et-de-construc-sve",
+     "naziv": "École Supérieure des Techniques Aéronautiques et de Construction Automobile",
+     "web": "https://www.estaca.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-d-architecture-de-strasbourg",
+   "naziv": "École Nationale Supérieure d'Architecture de Strasbourg",
+   "ror": "https://ror.org/02btqjz37",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-superieure-d-architecture-de-strasbourg-sve",
+     "naziv": "École Nationale Supérieure d'Architecture de Strasbourg",
+     "web": "https://www.strasbourg.archi.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-de-limoges",
+   "naziv": "Université de Limoges",
+   "ror": "https://ror.org/02cp04407",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-universite-de-limoges-sve",
+     "naziv": "Université de Limoges",
+     "web": "https://www.unilim.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ort-france",
+   "naziv": "ORT France",
+   "ror": "https://ror.org/02e10zk80",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-ort-france-sve",
+     "naziv": "ORT France",
+     "web": "https://www.ort.asso.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-sorbonne-universite",
+   "naziv": "Sorbonne Université",
+   "ror": "https://ror.org/02en5vm52",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-sorbonne-universite-sve",
+     "naziv": "Sorbonne Université",
+     "web": "https://www.sorbonne-universite.fr/"
+    },
+    {
+     "id": "fr-sorbonne-universite-hal",
+     "naziv": "UFR de Chimie",
+     "web": "https://hal.sorbonne-universite.fr/"
+    },
+    {
+     "id": "fr-sorbonne-universite-ihn",
+     "naziv": "École d'été Hands 2026",
+     "web": "https://ihn.sorbonne-universite.fr/"
+    },
+    {
+     "id": "fr-sorbonne-universite-institut-ocean",
+     "naziv": "École d’été Bioinspiration : Santé et Cosmétique",
+     "web": "https://institut-ocean.sorbonne-universite.fr/"
+    },
+    {
+     "id": "fr-sorbonne-universite-materiaux",
+     "naziv": "École d’été SIMS 2026",
+     "web": "https://materiaux.sorbonne-universite.fr/"
+    },
+    {
+     "id": "fr-sorbonne-universite-math",
+     "naziv": "UFR de Mathématiques",
+     "web": "https://www.math.sorbonne-universite.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-junia",
+   "naziv": "JUNIA",
+   "ror": "https://ror.org/02evec030",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-junia-sve",
+     "naziv": "JUNIA",
+     "web": "https://www.junia.com/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-polytechnique-hauts-de-france",
+   "naziv": "Université Polytechnique Hauts-de-France",
+   "ror": "https://ror.org/02ezch769",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-polytechnique-hauts-de-france-sve",
+     "naziv": "Université Polytechnique Hauts-de-France",
+     "web": "https://www.uphf.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-superieure-de-commerce-de-rennes",
+   "naziv": "École Supérieure de Commerce de Rennes",
+   "ror": "https://ror.org/02f08fz18",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-superieure-de-commerce-de-rennes-sve",
+     "naziv": "École Supérieure de Commerce de Rennes",
+     "web": "https://www.rennes-sb.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-icn-business-school-nancy-paris-berlin",
+   "naziv": "ICN Business School Nancy-Paris-Berlin",
+   "ror": "https://ror.org/02f3ymk52",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-icn-business-school-nancy-paris-berlin-sve",
+     "naziv": "ICN Business School Nancy-Paris-Berlin",
+     "web": "https://www.icn-artem.com/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-de-design-nantes-atlantique",
+   "naziv": "École de design Nantes Atlantique",
+   "ror": "https://ror.org/02f9eh597",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-de-design-nantes-atlantique-sve",
+     "naziv": "École de design Nantes Atlantique",
+     "web": "https://www.lecolededesign.com/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-du-littoral-cote-d-opale",
+   "naziv": "Université du littoral côte d'opale",
+   "ror": "https://ror.org/02gdcg342",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-du-littoral-cote-d-opale-sve",
+     "naziv": "Université du littoral côte d'opale",
+     "web": "https://www.univ-littoral.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-de-chimie-de-mulhouse",
+   "naziv": "École nationale supérieure de chimie de Mulhouse",
+   "ror": "https://ror.org/02gz3b342",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-superieure-de-chimie-de-mulhouse-sve",
+     "naziv": "École nationale supérieure de chimie de Mulhouse",
+     "web": "https://www.enscmu.uha.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-sciences-po-lyon",
+   "naziv": "Sciences Po Lyon",
+   "ror": "https://ror.org/02h3vcz70",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-sciences-po-lyon-sve",
+     "naziv": "Sciences Po Lyon",
+     "web": "https://www.sciencespo-lyon.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-d-art-et-de-design-de-nancy",
+   "naziv": "École Nationale Supérieure d'Art et de Design de Nancy",
+   "ror": "https://ror.org/02hce4k71",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-superieure-d-art-et-de-design-de-nancy-sve",
+     "naziv": "École Nationale Supérieure d'Art et de Design de Nancy",
+     "web": "https://www.ensa-nancy.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-superieure-de-chimie-organique-et-minerale",
+   "naziv": "École Supérieure de Chimie Organique et Minérale",
+   "ror": "https://ror.org/02j530k95",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-superieure-de-chimie-organique-et-minerale-sve",
+     "naziv": "École Supérieure de Chimie Organique et Minérale",
+     "web": "https://www.escom.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-paul-bocuse",
+   "naziv": "Institut Paul Bocuse",
+   "ror": "https://ror.org/02je6ph26",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-institut-paul-bocuse-sve",
+     "naziv": "Institut Paul Bocuse",
+     "web": "https://www.institutpaulbocuse.com/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-du-genie-de-l-eau-et-de-l-environnement-de-s",
+   "naziv": "Ecole Nationale du Génie de l'Eau et de l'Environnement de Strasbourg (ENGEES)",
+   "ror": "https://ror.org/02jhjzd11",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-du-genie-de-l-eau-et-de-l-environnement-de-s-sve",
+     "naziv": "Ecole Nationale du Génie de l'Eau et de l'Environnement de Strasbourg (ENGEES)",
+     "web": "https://engees.unistra.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-centrale-d-electronique",
+   "naziv": "École Centrale d'Électronique",
+   "ror": "https://ror.org/02k6n4s14",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-centrale-d-electronique-sve",
+     "naziv": "École Centrale d'Électronique",
+     "web": "https://www.ece.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-superieure-d-art-annecy-alpes",
+   "naziv": "École supérieure d'art Annecy Alpes",
+   "ror": "https://ror.org/02k7jpz69",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-superieure-d-art-annecy-alpes-sve",
+     "naziv": "École supérieure d'art Annecy Alpes",
+     "web": "https://www.esaaa.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-superieure-du-soudage-et-de-ses-applications",
+   "naziv": "École supérieure du soudage et de ses applications",
+   "ror": "https://ror.org/02ka93g66",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-ecole-superieure-du-soudage-et-de-ses-applications-sve",
+     "naziv": "École supérieure du soudage et de ses applications",
+     "web": "https://essa-isgroupe.com/"
+    }
+   ]
+  },
+  {
+   "id": "fr-agroparistech",
+   "naziv": "AgroParisTech",
+   "ror": "https://ror.org/02kbmgc12",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-agroparistech-sve",
+     "naziv": "AgroParisTech",
+     "web": "https://www.agroparistech.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-superieure-d-art-et-de-design-d-orleans",
+   "naziv": "École Supérieure d'Art et de Design d'Orléans",
+   "ror": "https://ror.org/02kbwgp44",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-ecole-superieure-d-art-et-de-design-d-orleans-sve",
+     "naziv": "École Supérieure d'Art et de Design d'Orléans",
+     "web": "https://www.esad-orleans.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-d-art",
+   "naziv": "École Nationale Supérieure d'Art",
+   "ror": "https://ror.org/02kgft750",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-superieure-d-art-sve",
+     "naziv": "École Nationale Supérieure d'Art",
+     "web": "https://www.ensa-bourges.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-de-lille",
+   "naziv": "Université de Lille",
+   "ror": "https://ror.org/02kzqn938",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-de-lille-sve",
+     "naziv": "Université de Lille",
+     "web": "https://www.univ-lille.fr/"
+    },
+    {
+     "id": "fr-universite-de-lille-droit",
+     "naziv": "Faculté des sciences juridiques, politiques et sociales FSJPS",
+     "web": "https://droit.univ-lille.fr/"
+    },
+    {
+     "id": "fr-universite-de-lille-fasest",
+     "naziv": "Faculté des sciences économiques, sociales et des territoires FASEST",
+     "web": "https://fasest.univ-lille.fr/"
+    },
+    {
+     "id": "fr-universite-de-lille-humanites",
+     "naziv": "Faculté des humanités FHUMA",
+     "web": "https://humanites.univ-lille.fr/"
+    },
+    {
+     "id": "fr-universite-de-lille-iaelille",
+     "naziv": "IAE Lille University School of Management",
+     "web": "https://iaelille.fr/"
+    },
+    {
+     "id": "fr-universite-de-lille-lcs",
+     "naziv": "Faculté des langues, cultures et sociétés LCS",
+     "web": "https://lcs.univ-lille.fr/"
+    },
+    {
+     "id": "fr-universite-de-lille-psysef",
+     "naziv": "Faculté de psychologie, des sciences de l’éducation et de la formation PSYSEF",
+     "web": "https://psysef.univ-lille.fr/"
+    },
+    {
+     "id": "fr-universite-de-lille-sciences-technologies",
+     "naziv": "Faculté des sciences et technologies FST",
+     "web": "https://sciences-technologies.univ-lille.fr/"
+    },
+    {
+     "id": "fr-universite-de-lille-ufr3s",
+     "naziv": "UFR des sciences de santé et du sport UFR3S",
+     "web": "https://ufr3s.univ-lille.fr/"
+    },
+    {
+     "id": "fr-universite-de-lille-ecole-doctorale-sciences-de-l-homme-et-d",
+     "naziv": "École doctorale Sciences de l'Homme et de la Société",
+     "web": "https://www.univ-lille.fr/",
+     "izDokumenta": true
+    }
+   ]
+  },
+  {
+   "id": "fr-georgia-tech-europe",
+   "naziv": "Georgia Tech-Europe",
+   "ror": "https://ror.org/02m5dy175",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-georgia-tech-europe-sve",
+     "naziv": "Georgia Tech-Europe",
+     "web": "https://europe.gatech.edu/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-de-toulon",
+   "naziv": "Université de Toulon",
+   "ror": "https://ror.org/02m9kbe37",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-de-toulon-sve",
+     "naziv": "Université de Toulon",
+     "web": "https://www.univ-tln.fr/"
+    },
+    {
+     "id": "fr-universite-de-toulon-seatech",
+     "naziv": "École d’ingénieurs SeaTech Toulon",
+     "web": "https://seatech.univ-tln.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-sigma-clermont",
+   "naziv": "Sigma Clermont",
+   "ror": "https://ror.org/02n5evf44",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-sigma-clermont-sve",
+     "naziv": "Sigma Clermont",
+     "web": "https://www.sigma-clermont.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-des-ponts-et-chaussees",
+   "naziv": "École nationale des ponts et chaussées",
+   "ror": "https://ror.org/02nwvxz07",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-des-ponts-et-chaussees-sve",
+     "naziv": "École nationale des ponts et chaussées",
+     "web": "https://ecoledesponts.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-d-architecture-de-versailles",
+   "naziv": "École Nationale Supérieure d'Architecture de Versailles",
+   "ror": "https://ror.org/02ptn8z56",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-superieure-d-architecture-de-versailles-sve",
+     "naziv": "École Nationale Supérieure d'Architecture de Versailles",
+     "web": "https://www.versailles.archi.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-grenoble-alpes",
+   "naziv": "Université Grenoble Alpes",
+   "ror": "https://ror.org/02rx3b187",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-universite-grenoble-alpes-sve",
+     "naziv": "Université Grenoble Alpes",
+     "web": "https://www.univ-grenoble-alpes.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-des-mines-de-nancy",
+   "naziv": "École Nationale Supérieure des Mines de Nancy",
+   "ror": "https://ror.org/02rzzjk74",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-superieure-des-mines-de-nancy-sve",
+     "naziv": "École Nationale Supérieure des Mines de Nancy",
+     "web": "https://www.mines-nancy.univ-lorraine.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-protestant-de-theologie",
+   "naziv": "Institut Protestant de Théologie",
+   "ror": "https://ror.org/02s553c57",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-institut-protestant-de-theologie-sve",
+     "naziv": "Institut Protestant de Théologie",
+     "web": "https://ipt-edu.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-pole-leonard-de-vinci",
+   "naziv": "Pôle Léonard de Vinci",
+   "ror": "https://ror.org/02setav13",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-pole-leonard-de-vinci-sve",
+     "naziv": "Pôle Léonard de Vinci",
+     "web": "https://www.devinci.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-catholique-d-etudes-superieures",
+   "naziv": "Institut catholique d’études supérieures",
+   "ror": "https://ror.org/02tqmhd47",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-institut-catholique-d-etudes-superieures-sve",
+     "naziv": "Institut catholique d’études supérieures",
+     "web": "https://ices.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-superieure-des-agricultures",
+   "naziv": "École supérieure des agricultures",
+   "ror": "https://ror.org/02vb4k656",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-superieure-des-agricultures-sve",
+     "naziv": "École supérieure des agricultures",
+     "web": "https://www.groupe-esa.com/"
+    },
+    {
+     "id": "fr-ecole-superieure-des-agricultures-faq",
+     "naziv": "Ecole Supérieure d'Agricultures",
+     "web": "https://faq.groupe-esa.com/"
+    }
+   ]
+  },
+  {
+   "id": "fr-eklore-ed-school-of-management",
+   "naziv": "éklore-ed School of Management",
+   "ror": "https://ror.org/02vrchf15",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-eklore-ed-school-of-management-sve",
+     "naziv": "éklore-ed School of Management",
+     "web": "https://www.esc-pau.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-brest-business-school",
+   "naziv": "Brest Business School",
+   "ror": "https://ror.org/02wtzn374",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-brest-business-school-sve",
+     "naziv": "Brest Business School",
+     "web": "https://brest-bs.com/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-de-tours",
+   "naziv": "Université de Tours",
+   "ror": "https://ror.org/02wwzvj46",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-de-tours-sve",
+     "naziv": "Université de Tours",
+     "web": "https://www.univ-tours.fr/"
+    },
+    {
+     "id": "fr-universite-de-tours-droit",
+     "naziv": "Faculté de Droit - Bienvenue",
+     "web": "https://droit.univ-tours.fr/"
+    },
+    {
+     "id": "fr-universite-de-tours-med",
+     "naziv": "Faculté de médecine - Bienvenue à la Faculté de Médecine",
+     "web": "https://med.univ-tours.fr/"
+    },
+    {
+     "id": "fr-universite-de-tours-pharma",
+     "naziv": "Faculté de pharmacie - Accueil - Faculté de Pharmacie",
+     "web": "https://pharma.univ-tours.fr/"
+    },
+    {
+     "id": "fr-universite-de-tours-ufr-lettres-et-langues",
+     "naziv": "UFR Lettres et Langues",
+     "web": "https://www.univ-tours.fr/",
+     "izDokumenta": true
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-des-hautes-etudes-economiques-et-commerciales",
+   "naziv": "Institut des Hautes Études Economiques et Commerciales",
+   "ror": "https://ror.org/02xba8z29",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-institut-des-hautes-etudes-economiques-et-commerciales-sve",
+     "naziv": "Institut des Hautes Études Economiques et Commerciales",
+     "web": "https://www.inseec.com/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-d-architecture-et-de-paysage-de-l",
+   "naziv": "École Nationale Supérieure d'Architecture et de Paysage de Lille",
+   "ror": "https://ror.org/02xredb51",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-superieure-d-architecture-et-de-paysage-de-l-sve",
+     "naziv": "École Nationale Supérieure d'Architecture et de Paysage de Lille",
+     "web": "https://www.lille.archi.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-d-ingenieurs-de-brest",
+   "naziv": "École nationale d'ingénieurs de Brest",
+   "ror": "https://ror.org/02ypw0a72",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-d-ingenieurs-de-brest-sve",
+     "naziv": "École nationale d'ingénieurs de Brest",
+     "web": "https://www.enib.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-haute-ecole-des-arts-du-rhin",
+   "naziv": "Haute École des Arts du Rhin",
+   "ror": "https://ror.org/02yqzaa38",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-haute-ecole-des-arts-du-rhin-sve",
+     "naziv": "Haute École des Arts du Rhin",
+     "web": "https://www.hear.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-superieur-des-beaux-arts-de-besancon",
+   "naziv": "Institut Supérieur des Beaux-arts de Besançon",
+   "ror": "https://ror.org/02z87sy46",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-institut-superieur-des-beaux-arts-de-besancon-sve",
+     "naziv": "Institut Supérieur des Beaux-arts de Besançon",
+     "web": "https://www.isba-besancon.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-national-universitaire-jean-francois-champollion",
+   "naziv": "Institut National Universitaire Jean-François Champollion",
+   "ror": "https://ror.org/03078mv10",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-institut-national-universitaire-jean-francois-champollion-sve",
+     "naziv": "Institut National Universitaire Jean-François Champollion",
+     "web": "https://www.univ-jfc.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-de-techniques-avancees",
+   "naziv": "École Nationale Supérieure de Techniques Avancées",
+   "ror": "https://ror.org/0309cs235",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-superieure-de-techniques-avancees-sve",
+     "naziv": "École Nationale Supérieure de Techniques Avancées",
+     "web": "https://www.ensta.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-jean-monnet",
+   "naziv": "Université Jean Monnet",
+   "ror": "https://ror.org/030bahv93",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-jean-monnet-sve",
+     "naziv": "Université Jean Monnet",
+     "web": "https://www.univ-st-etienne.fr/"
+    },
+    {
+     "id": "fr-universite-jean-monnet-se2",
+     "naziv": "Saint-Etienne School of Economics",
+     "web": "https://se2.univ-st-etienne.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-conservatoire-national-superieur-de-musique-et-de-danse-de-p",
+   "naziv": "Conservatoire national supérieur de musique et de danse de Paris",
+   "ror": "https://ror.org/030h5jp79",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-conservatoire-national-superieur-de-musique-et-de-danse-de-p-sve",
+     "naziv": "Conservatoire national supérieur de musique et de danse de Paris",
+     "web": "https://www.conservatoiredeparis.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-imt-atlantique",
+   "naziv": "IMT Atlantique",
+   "ror": "https://ror.org/030hj3061",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-imt-atlantique-sve",
+     "naziv": "IMT Atlantique",
+     "web": "https://www.imt-atlantique.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-observatoire-des-sciences-de-la-terre",
+   "naziv": "École & Observatoire des Sciences de la Terre",
+   "ror": "https://ror.org/030qxve40",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-observatoire-des-sciences-de-la-terre-sve",
+     "naziv": "École & Observatoire des Sciences de la Terre",
+     "web": "https://eost.unistra.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-navale",
+   "naziv": "École Navale",
+   "ror": "https://ror.org/030txnd05",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-navale-sve",
+     "naziv": "École Navale",
+     "web": "https://www.ecole-navale.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-emso-france",
+   "naziv": "EMSO-France",
+   "ror": "https://ror.org/0312sjw67",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-emso-france-sve",
+     "naziv": "EMSO-France",
+     "web": "https://www.emso-fr.org/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-de-formation-professionnelle-des-barreaux-de-la-cour-d",
+   "naziv": "École de Formation Professionnelle des Barreaux de la Cour d'Appel de Paris",
+   "ror": "https://ror.org/031ve8169",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-de-formation-professionnelle-des-barreaux-de-la-cour-d-sve",
+     "naziv": "École de Formation Professionnelle des Barreaux de la Cour d'Appel de Paris",
+     "web": "https://www.efb.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-national-polytechnique-de-toulouse",
+   "naziv": "Institut National Polytechnique de Toulouse",
+   "ror": "https://ror.org/033p9g875",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-institut-national-polytechnique-de-toulouse-sve",
+     "naziv": "Institut National Polytechnique de Toulouse",
+     "web": "https://www.inp-toulouse.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-superieure-de-commerce-de-toulouse",
+   "naziv": "École Supérieure de Commerce de Toulouse",
+   "ror": "https://ror.org/0349y2q65",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-ecole-superieure-de-commerce-de-toulouse-sve",
+     "naziv": "École Supérieure de Commerce de Toulouse",
+     "web": "https://www.tbs-education.com/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-superieur-de-gestion",
+   "naziv": "Institut Superieur de Gestion",
+   "ror": "https://ror.org/035fsmk47",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-institut-superieur-de-gestion-sve",
+     "naziv": "Institut Superieur de Gestion",
+     "web": "https://www.isg.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-aix-marseille-universite",
+   "naziv": "Aix-Marseille Université",
+   "ror": "https://ror.org/035xkbk20",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-aix-marseille-universite-sve",
+     "naziv": "Aix-Marseille Université",
+     "web": "https://www.univ-amu.fr/"
+    },
+    {
+     "id": "fr-aix-marseille-universite-ejcam",
+     "naziv": "Ecole de journalisme et de Communication d'Aix Marseille - AMU",
+     "web": "https://ejcam.univ-amu.fr/"
+    },
+    {
+     "id": "fr-aix-marseille-universite-facdedroit",
+     "naziv": "Faculté de Droit et de Science Politique - Aix Marseille Université",
+     "web": "https://facdedroit.univ-amu.fr/"
+    },
+    {
+     "id": "fr-aix-marseille-universite-sciences",
+     "naziv": "Faculté des Sciences AMU - Aix-Marseille Université",
+     "web": "https://sciences.univ-amu.fr/"
+    },
+    {
+     "id": "fr-aix-marseille-universite-smpm",
+     "naziv": "Faculté des Sciences Médicales et Paramédicales - Aix-Marseille Université",
+     "web": "https://smpm.univ-amu.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-skema-business-school",
+   "naziv": "SKEMA Business School",
+   "ror": "https://ror.org/036h8vg94",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-skema-business-school-sve",
+     "naziv": "SKEMA Business School",
+     "web": "https://www.skema.edu/"
+    },
+    {
+     "id": "fr-skema-business-school-sps",
+     "naziv": "School of Professional Studies",
+     "web": "https://sps.skema.edu/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ensa-dijon",
+   "naziv": "ENSA Dijon",
+   "ror": "https://ror.org/036wqyb22",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ensa-dijon-sve",
+     "naziv": "ENSA Dijon",
+     "web": "https://www.ensad-dijon.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-de-bretagne-occidentale",
+   "naziv": "Université de Bretagne Occidentale",
+   "ror": "https://ror.org/0372th171",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-universite-de-bretagne-occidentale-sve",
+     "naziv": "Université de Bretagne Occidentale",
+     "web": "https://www.univ-brest.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-superieure-d-ingenieurs-des-travaux-de-la-construction-2",
+   "naziv": "École supérieure d'ingénieurs des travaux de la construction de Paris",
+   "ror": "https://ror.org/037mk9523",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-superieure-d-ingenieurs-des-travaux-de-la-construction-2-sve",
+     "naziv": "École supérieure d'ingénieurs des travaux de la construction de Paris",
+     "web": "https://www.esitc-paris.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-superieure-de-commerce-de-montpellier",
+   "naziv": "École Supérieure de Commerce de Montpellier",
+   "ror": "https://ror.org/037tw3m02",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-superieure-de-commerce-de-montpellier-sve",
+     "naziv": "École Supérieure de Commerce de Montpellier",
+     "web": "https://www.mbs-education.com/"
+    }
+   ]
+  },
+  {
+   "id": "fr-rubika",
+   "naziv": "Rubika",
+   "ror": "https://ror.org/0383p5x77",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-rubika-sve",
+     "naziv": "Rubika",
+     "web": "https://rubika-edu.com/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-des-ingenieurs-de-la-ville-de-paris",
+   "naziv": "École des Ingénieurs de la Ville de Paris",
+   "ror": "https://ror.org/038k8pw28",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-des-ingenieurs-de-la-ville-de-paris-sve",
+     "naziv": "École des Ingénieurs de la Ville de Paris",
+     "web": "https://www.eivp-paris.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-pour-l-informatique-et-les-nouvelles-technologies",
+   "naziv": "École pour l'informatique et les nouvelles technologies",
+   "ror": "https://ror.org/039jywa41",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-pour-l-informatique-et-les-nouvelles-technologies-sve",
+     "naziv": "École pour l'informatique et les nouvelles technologies",
+     "web": "https://international.epitech.eu/"
+    }
+   ]
+  },
+  {
+   "id": "fr-centre-technique-du-livre-de-l-enseignement-superieur",
+   "naziv": "Centre technique du livre de l'enseignement supérieur",
+   "ror": "https://ror.org/03a7cv628",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-centre-technique-du-livre-de-l-enseignement-superieur-sve",
+     "naziv": "Centre technique du livre de l'enseignement supérieur",
+     "web": "https://www.ctles.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-de-formation-de-l-enseignement-ag",
+   "naziv": "École Nationale Supérieure de Formation de l’Enseignement Agricole",
+   "ror": "https://ror.org/03ac68784",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-superieure-de-formation-de-l-enseignement-ag-sve",
+     "naziv": "École Nationale Supérieure de Formation de l’Enseignement Agricole",
+     "web": "https://www.ensfea.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-de-la-magistrature",
+   "naziv": "École Nationale de la Magistrature",
+   "ror": "https://ror.org/03affdz79",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-de-la-magistrature-sve",
+     "naziv": "École Nationale de la Magistrature",
+     "web": "https://www.enm.justice.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-de-perpignan",
+   "naziv": "Université de Perpignan",
+   "ror": "https://ror.org/03am2jy38",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-de-perpignan-sve",
+     "naziv": "Université de Perpignan",
+     "web": "https://www.univ-perp.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-d-enseignement-superieur-d-art-de-bordeaux",
+   "naziv": "École d'Enseignement Supérieur d'Art de Bordeaux",
+   "ror": "https://ror.org/03azwf096",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-d-enseignement-superieur-d-art-de-bordeaux-sve",
+     "naziv": "École d'Enseignement Supérieur d'Art de Bordeaux",
+     "web": "https://www.ebabx.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-agronomique-de-toulouse",
+   "naziv": "École Nationale Supérieure Agronomique de Toulouse",
+   "ror": "https://ror.org/03d5w9863",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-superieure-agronomique-de-toulouse-sve",
+     "naziv": "École Nationale Supérieure Agronomique de Toulouse",
+     "web": "https://www.ensat.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-epf-ecole-d-ingenieurs",
+   "naziv": "EPF - École d'ingénieurs",
+   "ror": "https://ror.org/03dg0f179",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-epf-ecole-d-ingenieurs-sve",
+     "naziv": "EPF - École d'ingénieurs",
+     "web": "https://www.epf.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-d-architecture-de-paris-la-villet",
+   "naziv": "École Nationale Supérieure d'Architecture de Paris-La Villette",
+   "ror": "https://ror.org/03e2r1r87",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-superieure-d-architecture-de-paris-la-villet-sve",
+     "naziv": "École Nationale Supérieure d'Architecture de Paris-La Villette",
+     "web": "https://www.paris-lavillette.archi.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-imt-mines-ales",
+   "naziv": "IMT Mines Alès",
+   "ror": "https://ror.org/03e8rf594",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-imt-mines-ales-sve",
+     "naziv": "IMT Mines Alès",
+     "web": "https://www.imt-mines-ales.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-european-international-university",
+   "naziv": "European International University",
+   "ror": "https://ror.org/03ev20p59",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-european-international-university-sve",
+     "naziv": "European International University",
+     "web": "https://eiu.ac/"
+    }
+   ]
+  },
+  {
+   "id": "fr-instituts-universitaires-de-technologie",
+   "naziv": "Instituts Universitaires de Technologie",
+   "ror": "https://ror.org/03f099r71",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-instituts-universitaires-de-technologie-sve",
+     "naziv": "Instituts Universitaires de Technologie",
+     "web": "https://www.iut.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institute-for-advanced-study-in-toulouse",
+   "naziv": "Institute for Advanced Study in Toulouse",
+   "ror": "https://ror.org/03fg2km54",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-institute-for-advanced-study-in-toulouse-sve",
+     "naziv": "Institute for Advanced Study in Toulouse",
+     "web": "https://www.iast.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-de-commerce-et-de-management-a-paris",
+   "naziv": "Ecole de Commerce et de Management à Paris",
+   "ror": "https://ror.org/03ghpfq38",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-de-commerce-et-de-management-a-paris-sve",
+     "naziv": "Ecole de Commerce et de Management à Paris",
+     "web": "https://www.emlv.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-nantes-universite",
+   "naziv": "Nantes Université",
+   "ror": "https://ror.org/03gnr7b55",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-nantes-universite-sve",
+     "naziv": "Nantes Université",
+     "web": "https://www.univ-nantes.fr/"
+    },
+    {
+     "id": "fr-nantes-universite-ufr-d-odontologie",
+     "naziv": "UFR d'Odontologie",
+     "web": "https://www.univ-nantes.fr/",
+     "izDokumenta": true
+    },
+    {
+     "id": "fr-nantes-universite-ufr-lettres-et-langages",
+     "naziv": "UFR Lettres et langages",
+     "web": "https://www.univ-nantes.fr/",
+     "izDokumenta": true
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-superieure-de-commerce-international",
+   "naziv": "École supérieure de commerce international",
+   "ror": "https://ror.org/03h00nx35",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-superieure-de-commerce-international-sve",
+     "naziv": "École supérieure de commerce international",
+     "web": "https://esci-paris.eu/"
+    }
+   ]
+  },
+  {
+   "id": "fr-edc-paris-business-school",
+   "naziv": "EDC Paris Business School",
+   "ror": "https://ror.org/03h2b9f40",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-edc-paris-business-school-sve",
+     "naziv": "EDC Paris Business School",
+     "web": "https://www.edcparis.edu/"
+    }
+   ]
+  },
+  {
+   "id": "fr-college-de-physique-et-de-philosophie",
+   "naziv": "Collège de Physique et de Philosophie",
+   "ror": "https://ror.org/03hgh1k95",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-college-de-physique-et-de-philosophie-sve",
+     "naziv": "Collège de Physique et de Philosophie",
+     "web": "https://www.cphi2.org/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-d-architecture-de-nancy",
+   "naziv": "École Nationale Supérieure d'Architecture de Nancy",
+   "ror": "https://ror.org/03hw5e041",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-superieure-d-architecture-de-nancy-sve",
+     "naziv": "École Nationale Supérieure d'Architecture de Nancy",
+     "web": "https://www.nancy.archi.fr/"
+    },
+    {
+     "id": "fr-ecole-nationale-superieure-d-architecture-de-nancy-eraform",
+     "naziv": "Come and study at the Nancy school of architecture",
+     "web": "https://eraform.nancy.archi.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-d-ingenieurs-en-genie-des-systemes-industriels",
+   "naziv": "Ecole d'ingénieurs en génie des systèmes industriels",
+   "ror": "https://ror.org/03hz42y69",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-d-ingenieurs-en-genie-des-systemes-industriels-sve",
+     "naziv": "Ecole d'ingénieurs en génie des systèmes industriels",
+     "web": "https://www.eigsi.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecam-rennes-louis-de-broglie",
+   "naziv": "ECAM Rennes Louis de Broglie",
+   "ror": "https://ror.org/03j4bgx95",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecam-rennes-louis-de-broglie-sve",
+     "naziv": "ECAM Rennes Louis de Broglie",
+     "web": "https://www.ecam-rennes.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-international-school-of-management",
+   "naziv": "International School of Management",
+   "ror": "https://ror.org/03jab8886",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-international-school-of-management-sve",
+     "naziv": "International School of Management",
+     "web": "https://www.ism.edu/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-universitaire-de-recherche-clinique",
+   "naziv": "Institut Universitaire de Recherche Clinique",
+   "ror": "https://ror.org/03kfkzp90",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-institut-universitaire-de-recherche-clinique-sve",
+     "naziv": "Institut Universitaire de Recherche Clinique",
+     "web": "https://www.iurc.montp.inserm.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-pratique-de-service-social",
+   "naziv": "École pratique de service social",
+   "ror": "https://ror.org/03knr0h73",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-pratique-de-service-social-sve",
+     "naziv": "École pratique de service social",
+     "web": "https://epss.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-veterinaire-de-toulouse",
+   "naziv": "École Nationale Vétérinaire de Toulouse",
+   "ror": "https://ror.org/03m3gzv89",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-veterinaire-de-toulouse-sve",
+     "naziv": "École Nationale Vétérinaire de Toulouse",
+     "web": "https://envt.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-de-versailles-saint-quentin-en-yvelines",
+   "naziv": "Université de Versailles Saint-Quentin-en-Yvelines",
+   "ror": "https://ror.org/03mkjjy25",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-de-versailles-saint-quentin-en-yvelines-sve",
+     "naziv": "Université de Versailles Saint-Quentin-en-Yvelines",
+     "web": "https://www.uvsq.fr/"
+    },
+    {
+     "id": "fr-universite-de-versailles-saint-quentin-en-yvelines-facdroit-sciencepo",
+     "naziv": "Faculté de droit et de science politique (DSP)",
+     "web": "https://www.facdroit-sciencepo.uvsq.fr/"
+    },
+    {
+     "id": "fr-universite-de-versailles-saint-quentin-en-yvelines-ilv",
+     "naziv": "UFR des Sciences",
+     "web": "https://www.ilv.uvsq.fr/"
+    },
+    {
+     "id": "fr-universite-de-versailles-saint-quentin-en-yvelines-sante",
+     "naziv": "UFR Simone Veil - santé",
+     "web": "https://www.sante.uvsq.fr/"
+    },
+    {
+     "id": "fr-universite-de-versailles-saint-quentin-en-yvelines-sciences-sociales",
+     "naziv": "UFR des sciences sociales",
+     "web": "https://www.sciences-sociales.uvsq.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-centrale-de-nantes",
+   "naziv": "École Centrale de Nantes",
+   "ror": "https://ror.org/03nh7d505",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-centrale-de-nantes-sve",
+     "naziv": "École Centrale de Nantes",
+     "web": "https://www.ec-nantes.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-de-rouen-normandie",
+   "naziv": "Université de Rouen Normandie",
+   "ror": "https://ror.org/03nhjew95",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-de-rouen-normandie-sve",
+     "naziv": "Université de Rouen Normandie",
+     "web": "https://www.univ-rouen.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-superieure-d-art-et-design-toulon-provence-mediterrane",
+   "naziv": "Ecole supérieure d'Art et Design Toulon Provence Méditerranée",
+   "ror": "https://ror.org/03nzgkh49",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-superieure-d-art-et-design-toulon-provence-mediterrane-sve",
+     "naziv": "Ecole supérieure d'Art et Design Toulon Provence Méditerranée",
+     "web": "https://www.esadtpm.fr/"
+    },
+    {
+     "id": "fr-ecole-superieure-d-art-et-design-toulon-provence-mediterrane-ecole-art-aix",
+     "naziv": "École Supérieure d’Art d’Aix-en-Provence",
+     "web": "http://www.ecole-art-aix.fr/"
+    },
+    {
+     "id": "fr-ecole-superieure-d-art-et-design-toulon-provence-mediterrane-esaavignon",
+     "naziv": "École Supérieure d’Art d’Avignon",
+     "web": "http://www.esaavignon.fr/"
+    },
+    {
+     "id": "fr-ecole-superieure-d-art-et-design-toulon-provence-mediterrane-esadmm",
+     "naziv": "École Supérieure d’Art et de Design de Marseille Méditerranée",
+     "web": "http://www.esadmm.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-bordeaux-montaigne",
+   "naziv": "Université Bordeaux Montaigne",
+   "ror": "https://ror.org/03pbgwk21",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-bordeaux-montaigne-sve",
+     "naziv": "Université Bordeaux Montaigne",
+     "web": "https://www.u-bordeaux-montaigne.fr/"
+    },
+    {
+     "id": "fr-universite-bordeaux-montaigne-annuaire",
+     "naziv": "UFR Humanités",
+     "web": "https://annuaire.u-bordeaux-montaigne.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-de-l-electronique-et-de-ses-appli",
+   "naziv": "École Nationale Supérieure de l'Électronique et de ses Applications",
+   "ror": "https://ror.org/03qeacd72",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-superieure-de-l-electronique-et-de-ses-appli-sve",
+     "naziv": "École Nationale Supérieure de l'Électronique et de ses Applications",
+     "web": "https://www.ensea.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-des-sciences-geographiques",
+   "naziv": "Ecole Nationale des Sciences Géographiques",
+   "ror": "https://ror.org/03r3n3715",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-des-sciences-geographiques-sve",
+     "naziv": "Ecole Nationale des Sciences Géographiques",
+     "web": "https://ensg.eu/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-agro-montpellier",
+   "naziv": "Institut Agro Montpellier",
+   "ror": "https://ror.org/03rnk6m14",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-institut-agro-montpellier-sve",
+     "naziv": "Institut Agro Montpellier",
+     "web": "https://www.institut-agro-montpellier.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-laboratoire-metis",
+   "naziv": "Laboratoire Métis",
+   "ror": "https://ror.org/03rs37749",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-laboratoire-metis-sve",
+     "naziv": "Laboratoire Métis",
+     "web": "https://www.em-normandie.com/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-lumiere-lyon-2",
+   "naziv": "Université Lumière Lyon 2",
+   "ror": "https://ror.org/03rth4p18",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-lumiere-lyon-2-sve",
+     "naziv": "Université Lumière Lyon 2",
+     "web": "https://www.univ-lyon2.fr/"
+    },
+    {
+     "id": "fr-universite-lumiere-lyon-2-droit",
+     "naziv": "UFR de Sciences Économiques et de Gestion",
+     "web": "https://droit.univ-lyon2.fr/"
+    },
+    {
+     "id": "fr-universite-lumiere-lyon-2-lce",
+     "naziv": "UFR des Langues",
+     "web": "https://lce.univ-lyon2.fr/"
+    },
+    {
+     "id": "fr-universite-lumiere-lyon-2-ufr-lesla",
+     "naziv": "UFR LESLA",
+     "web": "https://www.univ-lyon2.fr/",
+     "izDokumenta": true
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-normale-superieure-de-rennes",
+   "naziv": "École Normale Supérieure de Rennes",
+   "ror": "https://ror.org/03rxtdc22",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-normale-superieure-de-rennes-sve",
+     "naziv": "École Normale Supérieure de Rennes",
+     "web": "https://www.ens-rennes.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-de-chimie-de-montpellier",
+   "naziv": "École Nationale Supérieure de Chimie de Montpellier",
+   "ror": "https://ror.org/03sgyqj04",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-superieure-de-chimie-de-montpellier-sve",
+     "naziv": "École Nationale Supérieure de Chimie de Montpellier",
+     "web": "https://www.enscm.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-conservatoire-national-superieur-de-musique-et-de-danse-de-l",
+   "naziv": "Conservatoire national supérieur de musique et de danse de Lyon",
+   "ror": "https://ror.org/03sjcn752",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-conservatoire-national-superieur-de-musique-et-de-danse-de-l-sve",
+     "naziv": "Conservatoire national supérieur de musique et de danse de Lyon",
+     "web": "https://www.cnsmd-lyon.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-speciale-d-architecture",
+   "naziv": "École spéciale d'architecture",
+   "ror": "https://ror.org/03sq4z970",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-speciale-d-architecture-sve",
+     "naziv": "École spéciale d'architecture",
+     "web": "https://www.esa-paris.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-international-executive-school",
+   "naziv": "International Executive School",
+   "ror": "https://ror.org/03t2k2g27",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-international-executive-school-sve",
+     "naziv": "International Executive School",
+     "web": "https://ies.education/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-superieur-des-sciences-techniques-et-economie-comme",
+   "naziv": "Institut supérieur des sciences, techniques et économie commerciales",
+   "ror": "https://ror.org/03tasdg80",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-institut-superieur-des-sciences-techniques-et-economie-comme-sve",
+     "naziv": "Institut supérieur des sciences, techniques et économie commerciales",
+     "web": "https://istec.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-polytech-nice-sophia",
+   "naziv": "Polytech Nice Sophia",
+   "ror": "https://ror.org/03txy7629",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-polytech-nice-sophia-sve",
+     "naziv": "Polytech Nice Sophia",
+     "web": "https://polytech.univ-cotedazur.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-d-architecture-paris-val-de-seine",
+   "naziv": "École Nationale Supérieure d'Architecture Paris-Val de Seine",
+   "ror": "https://ror.org/03vdjbj89",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-superieure-d-architecture-paris-val-de-seine-sve",
+     "naziv": "École Nationale Supérieure d'Architecture Paris-Val de Seine",
+     "web": "https://www.paris-valdeseine.archi.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-dsti-school-of-engineering",
+   "naziv": "DSTI School of Engineering",
+   "ror": "https://ror.org/03vrqth85",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-dsti-school-of-engineering-sve",
+     "naziv": "DSTI School of Engineering",
+     "web": "https://dsti.school/"
+    }
+   ]
+  },
+  {
+   "id": "fr-iut-henri-poincare-de-longwy",
+   "naziv": "IUT Henri Poincaré de Longwy",
+   "ror": "https://ror.org/03w8vjp84",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-iut-henri-poincare-de-longwy-sve",
+     "naziv": "IUT Henri Poincaré de Longwy",
+     "web": "https://iut-longwy.univ-lorraine.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-gustave-eiffel",
+   "naziv": "Université Gustave Eiffel",
+   "ror": "https://ror.org/03x42jk29",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-gustave-eiffel-sve",
+     "naziv": "Université Gustave Eiffel",
+     "web": "https://www.univ-gustave-eiffel.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-superieure-du-bois",
+   "naziv": "École Supérieure du Bois",
+   "ror": "https://ror.org/03x8h1v05",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-ecole-superieure-du-bois-sve",
+     "naziv": "École Supérieure du Bois",
+     "web": "https://www.ecoledubois.com/"
+    }
+   ]
+  },
+  {
+   "id": "fr-communaute-d-universites-et-etablissements-de-toulouse",
+   "naziv": "Communauté d'universités et établissements de Toulouse",
+   "ror": "https://ror.org/03xabhe73",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-communaute-d-universites-et-etablissements-de-toulouse-sve",
+     "naziv": "Communauté d'universités et établissements de Toulouse",
+     "web": "https://www.univ-toulouse.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-paris-saclay",
+   "naziv": "Université Paris-Saclay",
+   "ror": "https://ror.org/03xjwb503",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-paris-saclay-sve",
+     "naziv": "Université Paris-Saclay",
+     "web": "https://www.universite-paris-saclay.fr/"
+    },
+    {
+     "id": "fr-universite-paris-saclay-faculte-sciences-sport",
+     "naziv": "Faculté des Sciences du Sport",
+     "web": "https://www.faculte-sciences-sport.universite-paris-saclay.fr/"
+    },
+    {
+     "id": "fr-universite-paris-saclay-jm",
+     "naziv": "Faculté de Droit Economie Management",
+     "web": "https://www.jm.universite-paris-saclay.fr/"
+    },
+    {
+     "id": "fr-universite-paris-saclay-medecine",
+     "naziv": "Faculté de Médecine",
+     "web": "https://www.medecine.universite-paris-saclay.fr/"
+    },
+    {
+     "id": "fr-universite-paris-saclay-pharmacie",
+     "naziv": "Faculté de Pharmacie",
+     "web": "https://www.pharmacie.universite-paris-saclay.fr/"
+    },
+    {
+     "id": "fr-universite-paris-saclay-sciences",
+     "naziv": "Faculté des Sciences",
+     "web": "https://www.sciences.universite-paris-saclay.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-superieur-d-agriculture-rhone-alpes",
+   "naziv": "Institut Supérieur d'Agriculture Rhône-Alpes",
+   "ror": "https://ror.org/03xsqa235",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-institut-superieur-d-agriculture-rhone-alpes-sve",
+     "naziv": "Institut Supérieur d'Agriculture Rhône-Alpes",
+     "web": "https://www.isara.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-sorbonne-nouvelle",
+   "naziv": "Université Sorbonne Nouvelle",
+   "ror": "https://ror.org/03z6jp965",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-sorbonne-nouvelle-sve",
+     "naziv": "Université Sorbonne Nouvelle",
+     "web": "https://www.univ-paris3.fr/"
+    },
+    {
+     "id": "fr-universite-sorbonne-nouvelle-nation",
+     "naziv": "UFR Littérature, Linguistique, Didactique",
+     "web": "https://nation.sorbonne-nouvelle.fr/"
+    },
+    {
+     "id": "fr-universite-sorbonne-nouvelle-planning",
+     "naziv": "UFR Arts & Médias",
+     "web": "https://planning.univ-paris3.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-universitaire-de-technologie-de-dijon-auxerre",
+   "naziv": "Institut Universitaire de Technologie de Dijon/Auxerre",
+   "ror": "https://ror.org/03zav0w05",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-institut-universitaire-de-technologie-de-dijon-auxerre-sve",
+     "naziv": "Institut Universitaire de Technologie de Dijon/Auxerre",
+     "web": "https://iutdijon.u-bourgogne.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-espci-paris",
+   "naziv": "ESPCI Paris",
+   "ror": "https://ror.org/03zx86w41",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-espci-paris-sve",
+     "naziv": "ESPCI Paris",
+     "web": "https://www.espci.psl.eu/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-nantes-angers-le-mans",
+   "naziv": "Université Nantes Angers Le Mans",
+   "ror": "https://ror.org/0406t3m57",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-universite-nantes-angers-le-mans-sve",
+     "naziv": "Université Nantes Angers Le Mans",
+     "web": "https://www.lunam.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-centrale-mediterranee",
+   "naziv": "Centrale Méditerranée",
+   "ror": "https://ror.org/040baw385",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-centrale-mediterranee-sve",
+     "naziv": "Centrale Méditerranée",
+     "web": "https://www.centrale-mediterranee.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-superieure-de-commerce-de-paris",
+   "naziv": "École Supérieure de Commerce de Paris",
+   "ror": "https://ror.org/040hhjv66",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-superieure-de-commerce-de-paris-sve",
+     "naziv": "École Supérieure de Commerce de Paris",
+     "web": "https://escp.eu/"
+    }
+   ]
+  },
+  {
+   "id": "fr-insa-hauts-de-france",
+   "naziv": "INSA Hauts-de-France",
+   "ror": "https://ror.org/041rsh762",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-insa-hauts-de-france-sve",
+     "naziv": "INSA Hauts-de-France",
+     "web": "https://www.insa-hautsdefrance.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-de-chimie-de-lille",
+   "naziv": "École Nationale Supérieure de Chimie de Lille",
+   "ror": "https://ror.org/041yg4h55",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-superieure-de-chimie-de-lille-sve",
+     "naziv": "École Nationale Supérieure de Chimie de Lille",
+     "web": "https://www.ensc-lille.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-hec-paris",
+   "naziv": "HEC Paris",
+   "ror": "https://ror.org/0423jsj19",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-hec-paris-sve",
+     "naziv": "HEC Paris",
+     "web": "https://www.hec.edu/"
+    }
+   ]
+  },
+  {
+   "id": "fr-hesam-universite",
+   "naziv": "HESAM Université",
+   "ror": "https://ror.org/042949r55",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-hesam-universite-sve",
+     "naziv": "HESAM Université",
+     "web": "https://www.hesam.eu/"
+    }
+   ]
+  },
+  {
+   "id": "fr-european-business-school-paris",
+   "naziv": "European Business School Paris",
+   "ror": "https://ror.org/042k9q065",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-european-business-school-paris-sve",
+     "naziv": "European Business School Paris",
+     "web": "https://www.ebs-paris.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-imt-nord-europe",
+   "naziv": "IMT Nord Europe",
+   "ror": "https://ror.org/042rh9p26",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-imt-nord-europe-sve",
+     "naziv": "IMT Nord Europe",
+     "web": "https://imt-nord-europe.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-polytechnique-de-paris",
+   "naziv": "Institut Polytechnique de Paris",
+   "ror": "https://ror.org/042tfbd02",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-institut-polytechnique-de-paris-sve",
+     "naziv": "Institut Polytechnique de Paris",
+     "web": "https://www.ip-paris.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-catholique-de-paris",
+   "naziv": "Institut catholique de paris",
+   "ror": "https://ror.org/043a7rc44",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-institut-catholique-de-paris-sve",
+     "naziv": "Institut catholique de paris",
+     "web": "https://www.icp.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-cy-cergy-paris-universite",
+   "naziv": "CY Cergy Paris Université",
+   "ror": "https://ror.org/043htjv09",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-cy-cergy-paris-universite-sve",
+     "naziv": "CY Cergy Paris Université",
+     "web": "https://www.cyu.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-maritime",
+   "naziv": "École Nationale Supérieure Maritime",
+   "ror": "https://ror.org/043qd1272",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-superieure-maritime-sve",
+     "naziv": "École Nationale Supérieure Maritime",
+     "web": "https://www.supmaritime.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-d-arts-de-paris-cergy",
+   "naziv": "École nationale supérieure d'arts de Paris-Cergy",
+   "ror": "https://ror.org/044eye907",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-superieure-d-arts-de-paris-cergy-sve",
+     "naziv": "École nationale supérieure d'arts de Paris-Cergy",
+     "web": "https://www.ensapc.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-summit",
+   "naziv": "SUMMIT",
+   "ror": "https://ror.org/044feat76",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-summit-sve",
+     "naziv": "SUMMIT",
+     "web": "https://summit.sorbonne-universite.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-de-l-universite-de-londres-a-paris",
+   "naziv": "Institut de l'Université de Londres à Paris",
+   "ror": "https://ror.org/045svrn73",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-institut-de-l-universite-de-londres-a-paris-sve",
+     "naziv": "Institut de l'Université de Londres à Paris",
+     "web": "https://ulip.london.ac.uk/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-pratique-des-hautes-etudes",
+   "naziv": "École Pratique des Hautes Études",
+   "ror": "https://ror.org/046b3cj80",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-pratique-des-hautes-etudes-sve",
+     "naziv": "École Pratique des Hautes Études",
+     "web": "https://www.ephe.psl.eu/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-francais-de-la-mode",
+   "naziv": "Institut français de la mode",
+   "ror": "https://ror.org/046p4xg50",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-institut-francais-de-la-mode-sve",
+     "naziv": "Institut français de la mode",
+     "web": "https://www.ifmparis.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-d-administration-penitentiaire",
+   "naziv": "École Nationale d'Administration Pénitentiaire",
+   "ror": "https://ror.org/047e48t34",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-d-administration-penitentiaire-sve",
+     "naziv": "École Nationale d'Administration Pénitentiaire",
+     "web": "https://www.enap.justice.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-superieure-d-art-du-nord-pas-de-calais",
+   "naziv": "École Supérieure d'Art du Nord-Pas-de-Calais",
+   "ror": "https://ror.org/047vv7q25",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-superieure-d-art-du-nord-pas-de-calais-sve",
+     "naziv": "École Supérieure d'Art du Nord-Pas-de-Calais",
+     "web": "https://www.esa-n.info/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ferrandi-paris",
+   "naziv": "FERRANDI Paris",
+   "ror": "https://ror.org/0496zek69",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-ferrandi-paris-sve",
+     "naziv": "FERRANDI Paris",
+     "web": "https://www.ferrandi-paris.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-de-technologie-tarbes-occitanie-pyrenees",
+   "naziv": "Université de Technologie Tarbes Occitanie Pyrénées",
+   "ror": "https://ror.org/049we9z90",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-de-technologie-tarbes-occitanie-pyrenees-sve",
+     "naziv": "Université de Technologie Tarbes Occitanie Pyrénées",
+     "web": "https://www.uttop.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-marie-et-louis-pasteur",
+   "naziv": "Université Marie et Louis Pasteur",
+   "ror": "https://ror.org/04asdee31",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-marie-et-louis-pasteur-sve",
+     "naziv": "Université Marie et Louis Pasteur",
+     "web": "https://www.umlp.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-superieure-d-art-et-de-design-de-reims",
+   "naziv": "École Supérieure d'Art et de Design de Reims",
+   "ror": "https://ror.org/04ch3k260",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-superieure-d-art-et-de-design-de-reims-sve",
+     "naziv": "École Supérieure d'Art et de Design de Reims",
+     "web": "https://esad-reims.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-des-avocats-rhone-alpes",
+   "naziv": "École des Avocats Rhône-Alpes",
+   "ror": "https://ror.org/04d1ryd22",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-des-avocats-rhone-alpes-sve",
+     "naziv": "École des Avocats Rhône-Alpes",
+     "web": "https://www.edara.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-d-architecture-de-clermont-ferran",
+   "naziv": "École Nationale Supérieure d'Architecture de Clermont-Ferrand",
+   "ror": "https://ror.org/04dw8vw47",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-superieure-d-architecture-de-clermont-ferran-sve",
+     "naziv": "École Nationale Supérieure d'Architecture de Clermont-Ferrand",
+     "web": "https://www.clermont-fd.archi.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-superieure-des-geometres-et-topographes",
+   "naziv": "École Supérieure des Géomètres et Topographes",
+   "ror": "https://ror.org/04e71td73",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-superieure-des-geometres-et-topographes-sve",
+     "naziv": "École Supérieure des Géomètres et Topographes",
+     "web": "https://www.esgt.cnam.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-de-bretagne-sud",
+   "naziv": "Université de Bretagne Sud",
+   "ror": "https://ror.org/04ed7fw48",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-de-bretagne-sud-sve",
+     "naziv": "Université de Bretagne Sud",
+     "web": "https://www.univ-ubs.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-libre-d-education-physique-superieur",
+   "naziv": "Institut Libre d'Education Physique Supérieur",
+   "ror": "https://ror.org/04ef94584",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-institut-libre-d-education-physique-superieur-sve",
+     "naziv": "Institut Libre d'Education Physique Supérieur",
+     "web": "https://ileps.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-d-architecture-de-bretagne",
+   "naziv": "École Nationale Supérieure d'Architecture de Bretagne",
+   "ror": "https://ror.org/04eghjs57",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-superieure-d-architecture-de-bretagne-sve",
+     "naziv": "École Nationale Supérieure d'Architecture de Bretagne",
+     "web": "https://www.rennes.archi.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-toulouse-jean-jaures",
+   "naziv": "Université Toulouse - Jean Jaurès",
+   "ror": "https://ror.org/04ezk3x31",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-toulouse-jean-jaures-sve",
+     "naziv": "Université Toulouse - Jean Jaurès",
+     "web": "https://www.univ-tlse2.fr/"
+    },
+    {
+     "id": "fr-universite-toulouse-jean-jaures-ufr-lettres",
+     "naziv": "UFR Lettres",
+     "web": "https://www.univ-tlse2.fr/",
+     "izDokumenta": true
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-savoie-mont-blanc",
+   "naziv": "Université Savoie Mont Blanc",
+   "ror": "https://ror.org/04gqg1a07",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-savoie-mont-blanc-sve",
+     "naziv": "Université Savoie Mont Blanc",
+     "web": "https://www.univ-smb.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-superieur-europeen-de-gestion",
+   "naziv": "Institut supérieur européen de gestion",
+   "ror": "https://ror.org/04gvzsd39",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-institut-superieur-europeen-de-gestion-sve",
+     "naziv": "Institut supérieur européen de gestion",
+     "web": "https://www.iseg.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ingesup",
+   "naziv": "Ingésup",
+   "ror": "https://ror.org/04gwzr713",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ingesup-sve",
+     "naziv": "Ingésup",
+     "web": "https://www.ingesup.com/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-superieur-de-l-aeronautique-et-de-l-espace-isae-sup",
+   "naziv": "Institut Supérieur de l'Aéronautique et de l'Espace (ISAE-SUPAERO)",
+   "ror": "https://ror.org/04gyj6s21",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-institut-superieur-de-l-aeronautique-et-de-l-espace-isae-sup-sve",
+     "naziv": "Institut Supérieur de l'Aéronautique et de l'Espace (ISAE-SUPAERO)",
+     "web": "https://www.isae-supaero.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-d-economie-scientifique-et-de-gestion",
+   "naziv": "Institut d'Economie Scientifique Et de Gestion",
+   "ror": "https://ror.org/04jqeag92",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-institut-d-economie-scientifique-et-de-gestion-sve",
+     "naziv": "Institut d'Economie Scientifique Et de Gestion",
+     "web": "https://www.ieseg.fr/"
+    },
+    {
+     "id": "fr-institut-d-economie-scientifique-et-de-gestion-recruitment",
+     "naziv": "Une carrière unique - IÉSEG School of Management",
+     "web": "https://recruitment.ieseg.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-superieure-d-art-pays-basque",
+   "naziv": "École Supérieure d'Art Pays Basque",
+   "ror": "https://ror.org/04jx0vp64",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-superieure-d-art-pays-basque-sve",
+     "naziv": "École Supérieure d'Art Pays Basque",
+     "web": "https://www.esa-paysbasque.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-veterinaire-d-alfort",
+   "naziv": "École Nationale Vétérinaire d'Alfort",
+   "ror": "https://ror.org/04k031t90",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-veterinaire-d-alfort-sve",
+     "naziv": "École Nationale Vétérinaire d'Alfort",
+     "web": "https://www.vet-alfort.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-de-haute-alsace",
+   "naziv": "Université de Haute-Alsace",
+   "ror": "https://ror.org/04k8k6n84",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-universite-de-haute-alsace-sve",
+     "naziv": "Université de Haute-Alsace",
+     "web": "https://www.uha.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-superieure-des-sciences-commerciales-d-angers",
+   "naziv": "École Supérieure des Sciences Commerciales d’Angers",
+   "ror": "https://ror.org/04kkyet53",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-superieure-des-sciences-commerciales-d-angers-sve",
+     "naziv": "École Supérieure des Sciences Commerciales d’Angers",
+     "web": "https://www.essca.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-superieure-des-metiers-artistiques",
+   "naziv": "École Supérieure des Metiers Artistiques",
+   "ror": "https://ror.org/04m6skt51",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-superieure-des-metiers-artistiques-sve",
+     "naziv": "École Supérieure des Metiers Artistiques",
+     "web": "https://www.esma-artistique.com/"
+    }
+   ]
+  },
+  {
+   "id": "fr-la-rochelle-universite",
+   "naziv": "La Rochelle Université",
+   "ror": "https://ror.org/04mv1z119",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-la-rochelle-universite-sve",
+     "naziv": "La Rochelle Université",
+     "web": "https://www.univ-larochelle.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-esta-ecole-superieure-des-technologies-et-des-affaires",
+   "naziv": "ESTA Ecole Supérieure des Technologies et des Affaires",
+   "ror": "https://ror.org/04n13w407",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-esta-ecole-superieure-des-technologies-et-des-affaires-sve",
+     "naziv": "ESTA Ecole Supérieure des Technologies et des Affaires",
+     "web": "https://www.esta-groupe.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-de-la-photographie",
+   "naziv": "École nationale supérieure de la photographie",
+   "ror": "https://ror.org/04n4xt623",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-superieure-de-la-photographie-sve",
+     "naziv": "École nationale supérieure de la photographie",
+     "web": "https://www.ensp-arles.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-superieure-du-commerce-exterieur",
+   "naziv": "École Supérieure du Commerce Extérieur",
+   "ror": "https://ror.org/04nh80821",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-superieure-du-commerce-exterieur-sve",
+     "naziv": "École Supérieure du Commerce Extérieur",
+     "web": "https://www.esce.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-speciale-des-travaux-publics",
+   "naziv": "École Spéciale des Travaux Publics",
+   "ror": "https://ror.org/04nwg1t42",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-speciale-des-travaux-publics-sve",
+     "naziv": "École Spéciale des Travaux Publics",
+     "web": "https://www.estp.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-superieure-d-electronique-de-l-ouest",
+   "naziv": "École Supérieure d'Électronique de l'Ouest",
+   "ror": "https://ror.org/04nx9ps90",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-superieure-d-electronique-de-l-ouest-sve",
+     "naziv": "École Supérieure d'Électronique de l'Ouest",
+     "web": "https://eseo.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-centre-national-des-uvres-universitaires-et-scolaires",
+   "naziv": "Centre national des œuvres universitaires et scolaires",
+   "ror": "https://ror.org/04p7qf855",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-centre-national-des-uvres-universitaires-et-scolaires-sve",
+     "naziv": "Centre national des œuvres universitaires et scolaires",
+     "web": "https://www.lescrous.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-des-sports-de-montagne",
+   "naziv": "École nationale des sports de montagne",
+   "ror": "https://ror.org/04pfqvy45",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-des-sports-de-montagne-sve",
+     "naziv": "École nationale des sports de montagne",
+     "web": "https://www.ensm.sports.gouv.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-esiee-it",
+   "naziv": "ESIEE-IT",
+   "ror": "https://ror.org/04py2s465",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-esiee-it-sve",
+     "naziv": "ESIEE-IT",
+     "web": "https://www.esiee-it.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-em-strasbourg-business-school",
+   "naziv": "EM Strasbourg Business School",
+   "ror": "https://ror.org/04q0nd296",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-em-strasbourg-business-school-sve",
+     "naziv": "EM Strasbourg Business School",
+     "web": "https://www.em-strasbourg.com/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-paris-pantheon-assas",
+   "naziv": "Université Paris-Panthéon-Assas",
+   "ror": "https://ror.org/04qb2qm38",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-paris-pantheon-assas-sve",
+     "naziv": "Université Paris-Panthéon-Assas",
+     "web": "https://www.assas-universite.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-pour-l-informatique-et-les-techniques-avancees",
+   "naziv": "École Pour l'Informatique et les Techniques Avancées",
+   "ror": "https://ror.org/04r5ddq29",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-pour-l-informatique-et-les-techniques-avancees-sve",
+     "naziv": "École Pour l'Informatique et les Techniques Avancées",
+     "web": "https://www.epita.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-superieure-d-art-et-design-le-havre-rouen",
+   "naziv": "École supérieure d'art et design Le Havre-Rouen",
+   "ror": "https://ror.org/04r66gb92",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-superieure-d-art-et-design-le-havre-rouen-sve",
+     "naziv": "École supérieure d'art et design Le Havre-Rouen",
+     "web": "https://esadhar.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-europeenne-superieure-d-art-de-bretagne",
+   "naziv": "École Européenne Supérieure d'Art de Bretagne",
+   "ror": "https://ror.org/04rw0w260",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-europeenne-superieure-d-art-de-bretagne-sve",
+     "naziv": "École Européenne Supérieure d'Art de Bretagne",
+     "web": "https://www.eesab.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-superieure-d-ingenieurs-leonard-de-vinci",
+   "naziv": "Ecole Supérieure d'Ingénieurs Léonard de Vinci",
+   "ror": "https://ror.org/04sgy3p75",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-superieure-d-ingenieurs-leonard-de-vinci-sve",
+     "naziv": "Ecole Supérieure d'Ingénieurs Léonard de Vinci",
+     "web": "https://www.esilv.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-international-space-university",
+   "naziv": "International Space University",
+   "ror": "https://ror.org/04t6r6d34",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-international-space-university-sve",
+     "naziv": "International Space University",
+     "web": "https://www.isunet.edu/"
+    }
+   ]
+  },
+  {
+   "id": "fr-builders-ecole-d-ingenieurs",
+   "naziv": "Builders École d'ingénieurs",
+   "ror": "https://ror.org/04twen471",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-builders-ecole-d-ingenieurs-sve",
+     "naziv": "Builders École d'ingénieurs",
+     "web": "https://builders-ingenieurs.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-de-lorraine",
+   "naziv": "Université de Lorraine",
+   "ror": "https://ror.org/04vfs2w97",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-de-lorraine-sve",
+     "naziv": "Université de Lorraine",
+     "web": "https://www.univ-lorraine.fr/"
+    },
+    {
+     "id": "fr-universite-de-lorraine-fst",
+     "naziv": "Faculty of Science & Technology",
+     "web": "https://fst.univ-lorraine.fr/"
+    },
+    {
+     "id": "fr-universite-de-lorraine-iae-nancy",
+     "naziv": "IAE Nancy School of Management",
+     "web": "https://iae-nancy.univ-lorraine.fr/"
+    },
+    {
+     "id": "fr-universite-de-lorraine-iaemetz",
+     "naziv": "IAE Metz School of Management",
+     "web": "https://iaemetz.univ-lorraine.fr/"
+    },
+    {
+     "id": "fr-universite-de-lorraine-mim",
+     "naziv": "Accueil - UFR MIM",
+     "web": "https://mim.univ-lorraine.fr/"
+    },
+    {
+     "id": "fr-universite-de-lorraine-ufr-arts",
+     "naziv": "UFR Arts",
+     "web": "https://www.univ-lorraine.fr/",
+     "izDokumenta": true
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-paris-8",
+   "naziv": "Université Paris 8",
+   "ror": "https://ror.org/04wez5e68",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-universite-paris-8-sve",
+     "naziv": "Université Paris 8",
+     "web": "https://www.univ-paris8.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-esiee-paris",
+   "naziv": "ESIEE Paris",
+   "ror": "https://ror.org/04x383a88",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-esiee-paris-sve",
+     "naziv": "ESIEE Paris",
+     "web": "https://www.esiee.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-national-des-sciences-appliquees-de-rennes",
+   "naziv": "Institut National des Sciences Appliquées de Rennes",
+   "ror": "https://ror.org/04xaa4j22",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-institut-national-des-sciences-appliquees-de-rennes-sve",
+     "naziv": "Institut National des Sciences Appliquées de Rennes",
+     "web": "https://www.insa-rennes.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-de-poitiers",
+   "naziv": "Université de Poitiers",
+   "ror": "https://ror.org/04xhy8q59",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-universite-de-poitiers-sve",
+     "naziv": "Université de Poitiers",
+     "web": "https://www.univ-poitiers.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-de-technologie-de-compiegne",
+   "naziv": "Université de Technologie de Compiègne",
+   "ror": "https://ror.org/04y5kwa70",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-de-technologie-de-compiegne-sve",
+     "naziv": "Université de Technologie de Compiègne",
+     "web": "https://www.utc.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-superieur-des-biotechnologies-de-paris",
+   "naziv": "Institut Supérieur des Biotechnologies de Paris",
+   "ror": "https://ror.org/04ypx4p84",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-institut-superieur-des-biotechnologies-de-paris-sve",
+     "naziv": "Institut Supérieur des Biotechnologies de Paris",
+     "web": "https://www.supbiotech.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-d-angers",
+   "naziv": "Université d'Angers",
+   "ror": "https://ror.org/04yrqp957",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-d-angers-sve",
+     "naziv": "Université d'Angers",
+     "web": "https://www.univ-angers.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-normale-superieure-de-lyon",
+   "naziv": "École Normale Supérieure de Lyon",
+   "ror": "https://ror.org/04zmssz18",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-ecole-normale-superieure-de-lyon-sve",
+     "naziv": "École Normale Supérieure de Lyon",
+     "web": "https://www.ens-lyon.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-national-des-sciences-appliquees-de-lyon",
+   "naziv": "Institut National des Sciences Appliquées de Lyon",
+   "ror": "https://ror.org/050jn9y42",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-institut-national-des-sciences-appliquees-de-lyon-sve",
+     "naziv": "Institut National des Sciences Appliquées de Lyon",
+     "web": "https://www.insa-lyon.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-polytechnique-des-sciences-avancees",
+   "naziv": "Institut Polytechnique des Sciences Avancées",
+   "ror": "https://ror.org/050r7zc91",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-institut-polytechnique-des-sciences-avancees-sve",
+     "naziv": "Institut Polytechnique des Sciences Avancées",
+     "web": "https://www.ipsa.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-de-corse-pascal-paoli",
+   "naziv": "Université de Corse Pascal Paoli",
+   "ror": "https://ror.org/050ra0n32",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-de-corse-pascal-paoli-sve",
+     "naziv": "Université de Corse Pascal Paoli",
+     "web": "https://www.universita.corsica/"
+    },
+    {
+     "id": "fr-universite-de-corse-pascal-paoli-droit-sciencepo",
+     "naziv": "Faculté de Droit et de Science Politique",
+     "web": "https://droit-sciencepo.universita.corsica/"
+    },
+    {
+     "id": "fr-universite-de-corse-pascal-paoli-fst",
+     "naziv": "Faculté des Sciences, Techniques et Santé",
+     "web": "https://fst.universita.corsica/"
+    },
+    {
+     "id": "fr-universite-de-corse-pascal-paoli-paolitech",
+     "naziv": "École d’ingénieurs Paoli Tech",
+     "web": "https://paolitech.universita.corsica/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-universitaire-de-technologie-de-rodez",
+   "naziv": "Institut Universitaire de Technologie de Rodez",
+   "ror": "https://ror.org/0511xx539",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-institut-universitaire-de-technologie-de-rodez-sve",
+     "naziv": "Institut Universitaire de Technologie de Rodez",
+     "web": "https://www.iut-rodez.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-de-montpellier",
+   "naziv": "Université de Montpellier",
+   "ror": "https://ror.org/051escj72",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-de-montpellier-sve",
+     "naziv": "Université de Montpellier",
+     "web": "https://umontpellier.fr/"
+    },
+    {
+     "id": "fr-universite-de-montpellier-droit",
+     "naziv": "Faculté de droit et de science politique",
+     "web": "https://droit.edu.umontpellier.fr/"
+    },
+    {
+     "id": "fr-universite-de-montpellier-economie",
+     "naziv": "Faculté d’économie",
+     "web": "https://economie.edu.umontpellier.fr/"
+    },
+    {
+     "id": "fr-universite-de-montpellier-facmedecine",
+     "naziv": "Faculté de médecine",
+     "web": "https://facmedecine.umontpellier.fr/"
+    },
+    {
+     "id": "fr-universite-de-montpellier-fde",
+     "naziv": "Faculté d’éducation",
+     "web": "https://fde.umontpellier.fr/"
+    },
+    {
+     "id": "fr-universite-de-montpellier-mines-ales",
+     "naziv": "École des Mines d’Alès (opens in a new window)",
+     "web": "http://www.mines-ales.fr/"
+    },
+    {
+     "id": "fr-universite-de-montpellier-odontologie",
+     "naziv": "Faculté d’odontologie",
+     "web": "https://odontologie.edu.umontpellier.fr/"
+    },
+    {
+     "id": "fr-universite-de-montpellier-pharmacie",
+     "naziv": "Faculté de pharmacie",
+     "web": "https://pharmacie.edu.umontpellier.fr/"
+    },
+    {
+     "id": "fr-universite-de-montpellier-sciences",
+     "naziv": "Faculté des sciences",
+     "web": "https://sciences.edu.umontpellier.fr/"
+    },
+    {
+     "id": "fr-universite-de-montpellier-staps",
+     "naziv": "Faculté des sciences et techniques des activités physiques et sportives (STAPS)",
+     "web": "https://staps.edu.umontpellier.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-groupe-sup-de-co-la-rochelle",
+   "naziv": "Groupe Sup de Co La Rochelle",
+   "ror": "https://ror.org/051gb6s93",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-groupe-sup-de-co-la-rochelle-sve",
+     "naziv": "Groupe Sup de Co La Rochelle",
+     "web": "https://www.excelia-group.com/"
+    },
+    {
+     "id": "fr-groupe-sup-de-co-la-rochelle-business",
+     "naziv": "Major school of management, ranked as one of the best business schools in the world by the Financial Times.",
+     "web": "https://business.excelia-group.com/"
+    },
+    {
+     "id": "fr-groupe-sup-de-co-la-rochelle-communication",
+     "naziv": "Ecole de communication",
+     "web": "https://communication.excelia-group.com/"
+    },
+    {
+     "id": "fr-groupe-sup-de-co-la-rochelle-es",
+     "naziv": "Ecole de commerce, Ecole de tourisme, Ecole de communication...",
+     "web": "https://es.excelia-group.com/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-de-caen-normandie",
+   "naziv": "Université de Caen Normandie",
+   "ror": "https://ror.org/051kpcy16",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-de-caen-normandie-sve",
+     "naziv": "Université de Caen Normandie",
+     "web": "https://www.unicaen.fr/"
+    },
+    {
+     "id": "fr-universite-de-caen-normandie-droit",
+     "naziv": "UFR Droit, AES et administration publique",
+     "web": "https://droit.unicaen.fr/"
+    },
+    {
+     "id": "fr-universite-de-caen-normandie-esix",
+     "naziv": "École supérieure d’ingénieurs ESIX Normandie",
+     "web": "https://esix.unicaen.fr/"
+    },
+    {
+     "id": "fr-universite-de-caen-normandie-ufr-sante",
+     "naziv": "UFR Santé",
+     "web": "https://www.unicaen.fr/",
+     "izDokumenta": true
+    },
+    {
+     "id": "fr-universite-de-caen-normandie-ufr-hss",
+     "naziv": "UFR HSS",
+     "web": "https://www.unicaen.fr/",
+     "izDokumenta": true
+    },
+    {
+     "id": "fr-universite-de-caen-normandie-ufr-des-lve",
+     "naziv": "UFR des LVE",
+     "web": "https://www.unicaen.fr/",
+     "izDokumenta": true
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-paris-dauphine-psl",
+   "naziv": "Université Paris Dauphine-PSL",
+   "ror": "https://ror.org/052bz7812",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-paris-dauphine-psl-sve",
+     "naziv": "Université Paris Dauphine-PSL",
+     "web": "https://dauphine.psl.eu/"
+    }
+   ]
+  },
+  {
+   "id": "fr-polytech-lille",
+   "naziv": "Polytech Lille",
+   "ror": "https://ror.org/05339ng12",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-polytech-lille-sve",
+     "naziv": "Polytech Lille",
+     "web": "https://www.polytech-lille.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-d-artois",
+   "naziv": "Université d'Artois",
+   "ror": "https://ror.org/053x9s498",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-d-artois-sve",
+     "naziv": "Université d'Artois",
+     "web": "https://www.univ-artois.fr/"
+    },
+    {
+     "id": "fr-universite-d-artois-droit",
+     "naziv": "UFR de Droit",
+     "web": "https://www.droit.univ-artois.fr/"
+    },
+    {
+     "id": "fr-universite-d-artois-egass",
+     "naziv": "UFR EGASS",
+     "web": "https://www.egass.univ-artois.fr/"
+    },
+    {
+     "id": "fr-universite-d-artois-eia",
+     "naziv": "École d'Ingénieurs de l'Artois",
+     "web": "https://www.eia.univ-artois.fr/"
+    },
+    {
+     "id": "fr-universite-d-artois-fsa",
+     "naziv": "Faculté des Sciences Appliquées",
+     "web": "https://www.fsa.univ-artois.fr/"
+    },
+    {
+     "id": "fr-universite-d-artois-hgp",
+     "naziv": "UFR d'Histoire Géographie Patrimoines",
+     "web": "https://www.hgp.univ-artois.fr/"
+    },
+    {
+     "id": "fr-universite-d-artois-langues",
+     "naziv": "UFR de Langues étrangères",
+     "web": "https://www.langues.univ-artois.fr/"
+    },
+    {
+     "id": "fr-universite-d-artois-lettres",
+     "naziv": "UFR Lettres et Arts",
+     "web": "https://www.lettres.univ-artois.fr/"
+    },
+    {
+     "id": "fr-universite-d-artois-sciences",
+     "naziv": "Faculté des sciences",
+     "web": "https://www.sciences.univ-artois.fr/"
+    },
+    {
+     "id": "fr-universite-d-artois-staps",
+     "naziv": "UFR STAPS",
+     "web": "https://www.staps.univ-artois.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-des-hautes-etudes-du-ministere-de-l-interieur",
+   "naziv": "Institut des Hautes Études du Ministère de l'Intérieur",
+   "ror": "https://ror.org/054qp2w77",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-institut-des-hautes-etudes-du-ministere-de-l-interieur-sve",
+     "naziv": "Institut des Hautes Études du Ministère de l'Intérieur",
+     "web": "https://www.ihemi.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-polytechnique-de-bordeaux",
+   "naziv": "Institut Polytechnique de Bordeaux",
+   "ror": "https://ror.org/054qv7y42",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-institut-polytechnique-de-bordeaux-sve",
+     "naziv": "Institut Polytechnique de Bordeaux",
+     "web": "https://www.bordeaux-inp.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-d-architecture-et-de-paysage-de-b",
+   "naziv": "École Nationale Supérieure d'Architecture et de Paysage de Bordeaux",
+   "ror": "https://ror.org/05576mm83",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-superieure-d-architecture-et-de-paysage-de-b-sve",
+     "naziv": "École Nationale Supérieure d'Architecture et de Paysage de Bordeaux",
+     "web": "https://www.bordeaux.archi.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-isipca",
+   "naziv": "ISIPCA",
+   "ror": "https://ror.org/055a50447",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-isipca-sve",
+     "naziv": "ISIPCA",
+     "web": "https://www.isipca.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-universitaire-de-france",
+   "naziv": "Institut Universitaire de France",
+   "ror": "https://ror.org/055khg266",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-institut-universitaire-de-france-sve",
+     "naziv": "Institut Universitaire de France",
+     "web": "https://iuf.amue.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-christian-business-school",
+   "naziv": "Christian Business School",
+   "ror": "https://ror.org/0563zdp54",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-christian-business-school-sve",
+     "naziv": "Christian Business School",
+     "web": "https://cbsead.com/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-de-creation-industrielle",
+   "naziv": "École Nationale Supérieure de Création Industrielle",
+   "ror": "https://ror.org/056atnc19",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-superieure-de-creation-industrielle-sve",
+     "naziv": "École Nationale Supérieure de Création Industrielle",
+     "web": "https://www.ensci.com/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-de-bordeaux",
+   "naziv": "Université de Bordeaux",
+   "ror": "https://ror.org/057qpr032",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-de-bordeaux-sve",
+     "naziv": "Université de Bordeaux",
+     "web": "https://www.u-bordeaux.fr/"
+    },
+    {
+     "id": "fr-universite-de-bordeaux-anthropologie-sociale",
+     "naziv": "Faculté d'anthropologie sociale-ethnologie",
+     "web": "https://anthropologie-sociale.u-bordeaux.fr/"
+    },
+    {
+     "id": "fr-universite-de-bordeaux-chimie",
+     "naziv": "Unité de formation de chimie",
+     "web": "https://chimie.u-bordeaux.fr/"
+    },
+    {
+     "id": "fr-universite-de-bordeaux-doctorat",
+     "naziv": "Doctoral School of Law",
+     "web": "https://doctorat.u-bordeaux.fr/"
+    },
+    {
+     "id": "fr-universite-de-bordeaux-isped",
+     "naziv": "Bordeaux School of Public Health (ISPED)",
+     "web": "https://www.isped.u-bordeaux.fr/"
+    },
+    {
+     "id": "fr-universite-de-bordeaux-langues",
+     "naziv": "College of Law, Political Science, Economics and Management",
+     "web": "https://langues.u-bordeaux.fr/"
+    },
+    {
+     "id": "fr-universite-de-bordeaux-psychologie",
+     "naziv": "Faculté de Psychologie",
+     "web": "https://psychologie.u-bordeaux.fr/"
+    },
+    {
+     "id": "fr-universite-de-bordeaux-sante",
+     "naziv": "UFR de sciences médicales",
+     "web": "https://sante.u-bordeaux.fr/"
+    },
+    {
+     "id": "fr-universite-de-bordeaux-sciences-education",
+     "naziv": "Faculté des sciences de l'éducation",
+     "web": "https://sciences-education.u-bordeaux.fr/"
+    },
+    {
+     "id": "fr-universite-de-bordeaux-sciences-et-technologies",
+     "naziv": "College of Science and Technology",
+     "web": "https://sciences-et-technologies.u-bordeaux.fr/"
+    },
+    {
+     "id": "fr-universite-de-bordeaux-sciences-ingenieur",
+     "naziv": "Unité de formation Sciences de l'ingénieur",
+     "web": "https://sciences-ingenieur.u-bordeaux.fr/"
+    },
+    {
+     "id": "fr-universite-de-bordeaux-sociologie",
+     "naziv": "Faculté de sociologie",
+     "web": "https://sociologie.u-bordeaux.fr/"
+    },
+    {
+     "id": "fr-universite-de-bordeaux-staps",
+     "naziv": "Faculté des STAPS",
+     "web": "https://staps.u-bordeaux.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-de-mecanique-et-des-microtechniqu",
+   "naziv": "École Nationale Supérieure de Mécanique et des Microtechniques",
+   "ror": "https://ror.org/05813w841",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-superieure-de-mecanique-et-des-microtechniqu-sve",
+     "naziv": "École Nationale Supérieure de Mécanique et des Microtechniques",
+     "web": "https://www.supmicrotech.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-superieure-angevine-d-informatique-et-de-productique",
+   "naziv": "École Supérieure Angevine d'Informatique et de Productique",
+   "ror": "https://ror.org/058eyqd35",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-superieure-angevine-d-informatique-et-de-productique-sve",
+     "naziv": "École Supérieure Angevine d'Informatique et de Productique",
+     "web": "https://www.esaip.org/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-de-techniques-avancees-bretagne",
+   "naziv": "École nationale supérieure de techniques avancées Bretagne",
+   "ror": "https://ror.org/059n54003",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-superieure-de-techniques-avancees-bretagne-sve",
+     "naziv": "École nationale supérieure de techniques avancées Bretagne",
+     "web": "https://www.ensta-bretagne.eu/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-des-sciences-de-l-information-et",
+   "naziv": "École nationale supérieure des sciences de l'information et des bibliothèques",
+   "ror": "https://ror.org/059qr5h87",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-superieure-des-sciences-de-l-information-et-sve",
+     "naziv": "École nationale supérieure des sciences de l'information et des bibliothèques",
+     "web": "https://www.enssib.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-mines-saint-etienne",
+   "naziv": "Mines Saint-Étienne",
+   "ror": "https://ror.org/05a1dws80",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-mines-saint-etienne-sve",
+     "naziv": "Mines Saint-Étienne",
+     "web": "https://www.mines-stetienne.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-jean-moulin-lyon-iii",
+   "naziv": "Université Jean Moulin Lyon III",
+   "ror": "https://ror.org/05b5c0584",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-jean-moulin-lyon-iii-sve",
+     "naziv": "Université Jean Moulin Lyon III",
+     "web": "https://www.univ-lyon3.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecam-epmi",
+   "naziv": "ECAM-EPMI",
+   "ror": "https://ror.org/05bdngh08",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecam-epmi-sve",
+     "naziv": "ECAM-EPMI",
+     "web": "https://www.ecam-epmi.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-d-ingenieurs-de-metz",
+   "naziv": "École Nationale d'Ingénieurs de Metz",
+   "ror": "https://ror.org/05bhtvt77",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-d-ingenieurs-de-metz-sve",
+     "naziv": "École Nationale d'Ingénieurs de Metz",
+     "web": "https://www.enim.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-de-technologie-de-belfort-montbeliard",
+   "naziv": "Université de technologie de belfort-montbéliard",
+   "ror": "https://ror.org/05bn3m307",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-de-technologie-de-belfort-montbeliard-sve",
+     "naziv": "Université de technologie de belfort-montbéliard",
+     "web": "https://www.utbm.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-paristech",
+   "naziv": "ParisTech",
+   "ror": "https://ror.org/05c2qg481",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-paristech-sve",
+     "naziv": "ParisTech",
+     "web": "https://paristech.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-superieur-de-plasturgie-d-alencon",
+   "naziv": "Institut Supérieur de Plasturgie d'Alençon",
+   "ror": "https://ror.org/05d34d003",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-institut-superieur-de-plasturgie-d-alencon-sve",
+     "naziv": "Institut Supérieur de Plasturgie d'Alençon",
+     "web": "https://www.ispa.asso.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-de-paysage",
+   "naziv": "École nationale supérieure de paysage",
+   "ror": "https://ror.org/05d3yke23",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-superieure-de-paysage-sve",
+     "naziv": "École nationale supérieure de paysage",
+     "web": "https://www.ecole-paysage.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-de-chimie-de-biologie-et-de-physi",
+   "naziv": "École Nationale Supérieure de Chimie, de Biologie et de Physique",
+   "ror": "https://ror.org/05ddxpg43",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-superieure-de-chimie-de-biologie-et-de-physi-sve",
+     "naziv": "École Nationale Supérieure de Chimie, de Biologie et de Physique",
+     "web": "https://enscbp.bordeaux-inp.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-superieur-du-batiment-et-des-travaux-publics",
+   "naziv": "Institut supérieur du bâtiment et des travaux publics",
+   "ror": "https://ror.org/05dkkgs14",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-institut-superieur-du-batiment-et-des-travaux-publics-sve",
+     "naziv": "Institut supérieur du bâtiment et des travaux publics",
+     "web": "https://www.isba.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-sciences-po-lille",
+   "naziv": "Sciences Po Lille",
+   "ror": "https://ror.org/05dm31p35",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-sciences-po-lille-sve",
+     "naziv": "Sciences Po Lille",
+     "web": "https://www.sciencespo-lille.eu/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-europeenne-des-senteurs-saveur",
+   "naziv": "Université Européenne des Senteurs & Saveur",
+   "ror": "https://ror.org/05dzbpx12",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-europeenne-des-senteurs-saveur-sve",
+     "naziv": "Université Européenne des Senteurs & Saveur",
+     "web": "https://www.uess.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-superieure-de-biotechnologie-de-strasbourg",
+   "naziv": "École Supérieure de Biotechnologie de Strasbourg",
+   "ror": "https://ror.org/05eyymj94",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-superieure-de-biotechnologie-de-strasbourg-sve",
+     "naziv": "École Supérieure de Biotechnologie de Strasbourg",
+     "web": "https://esbs.unistra.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-paris-cite",
+   "naziv": "Université Paris Cité",
+   "ror": "https://ror.org/05f82e368",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-paris-cite-sve",
+     "naziv": "Université Paris Cité",
+     "web": "https://u-paris.fr/"
+    },
+    {
+     "id": "fr-universite-paris-cite-droit",
+     "naziv": "Faculté de Droit, d’Économie et de Gestion",
+     "web": "https://droit.u-paris.fr/"
+    },
+    {
+     "id": "fr-universite-paris-cite-shs",
+     "naziv": "UFR des Sciences Humaines et Sociales",
+     "web": "https://shs.u-paris.fr/"
+    },
+    {
+     "id": "fr-universite-paris-cite-staps",
+     "naziv": "UFR STAPS",
+     "web": "https://staps.u-paris.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-paris-est-creteil",
+   "naziv": "Université Paris-Est Créteil",
+   "ror": "https://ror.org/05ggc9x40",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-paris-est-creteil-sve",
+     "naziv": "Université Paris-Est Créteil",
+     "web": "https://www.u-pec.fr/"
+    },
+    {
+     "id": "fr-universite-paris-est-creteil-faculte-de-sciences-economiques-et-de-ge",
+     "naziv": "Faculté de sciences économiques et de gestion",
+     "web": "https://www.u-pec.fr/",
+     "izDokumenta": true
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-d-architecture-paris-malaquais",
+   "naziv": "École Nationale Supérieure d’Architecture Paris-Malaquais",
+   "ror": "https://ror.org/05hca2307",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-superieure-d-architecture-paris-malaquais-sve",
+     "naziv": "École Nationale Supérieure d’Architecture Paris-Malaquais",
+     "web": "https://paris-malaquais.archi.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-polytechnique",
+   "naziv": "École Polytechnique",
+   "ror": "https://ror.org/05hy3tk52",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-polytechnique-sve",
+     "naziv": "École Polytechnique",
+     "web": "https://www.polytechnique.edu/"
+    }
+   ]
+  },
+  {
+   "id": "fr-nimes-universite",
+   "naziv": "Nîmes Université",
+   "ror": "https://ror.org/05jhv1f87",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-nimes-universite-sve",
+     "naziv": "Nîmes Université",
+     "web": "https://www.unimes.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-les-arts-decoratifs",
+   "naziv": "Les arts décoratifs",
+   "ror": "https://ror.org/05jn03e26",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-les-arts-decoratifs-sve",
+     "naziv": "Les arts décoratifs",
+     "web": "https://www.madparis.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-d-architecture-de-lyon",
+   "naziv": "École Nationale Supérieure d'Architecture de Lyon",
+   "ror": "https://ror.org/05mhx5h16",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-superieure-d-architecture-de-lyon-sve",
+     "naziv": "École Nationale Supérieure d'Architecture de Lyon",
+     "web": "https://www.lyon.archi.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-new-york-university-paris",
+   "naziv": "New York University Paris",
+   "ror": "https://ror.org/05mq03431",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-new-york-university-paris-sve",
+     "naziv": "New York University Paris",
+     "web": "https://www.nyu.edu/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-textile-et-chimique",
+   "naziv": "Institut Textile et Chimique",
+   "ror": "https://ror.org/05mv80p58",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-institut-textile-et-chimique-sve",
+     "naziv": "Institut Textile et Chimique",
+     "web": "https://www.itech.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-catholique-de-rennes",
+   "naziv": "Institut catholique de rennes",
+   "ror": "https://ror.org/05n62pb30",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-institut-catholique-de-rennes-sve",
+     "naziv": "Institut catholique de rennes",
+     "web": "https://www.icrennes.org/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-national-des-sciences-et-techniques-nucleaires",
+   "naziv": "Institut national des sciences et techniques nucléaires",
+   "ror": "https://ror.org/05nddf786",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-institut-national-des-sciences-et-techniques-nucleaires-sve",
+     "naziv": "Institut national des sciences et techniques nucléaires",
+     "web": "https://instn.cea.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-de-montpellier-paul-valery",
+   "naziv": "Université de Montpellier Paul-Valéry",
+   "ror": "https://ror.org/05pbb8783",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-de-montpellier-paul-valery-sve",
+     "naziv": "Université de Montpellier Paul-Valéry",
+     "web": "https://www.univ-montp3.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-oniris",
+   "naziv": "Oniris",
+   "ror": "https://ror.org/05q0ncs32",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-oniris-sve",
+     "naziv": "Oniris",
+     "web": "https://www.oniris-nantes.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-faculte-libre-de-droit",
+   "naziv": "Faculté Libre de Droit",
+   "ror": "https://ror.org/05q4ybv44",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-faculte-libre-de-droit-sve",
+     "naziv": "Faculté Libre de Droit",
+     "web": "https://www.iels.eu/"
+    }
+   ]
+  },
+  {
+   "id": "fr-chimie-paristech-psl",
+   "naziv": "Chimie ParisTech - PSL",
+   "ror": "https://ror.org/05q65zh81",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-chimie-paristech-psl-sve",
+     "naziv": "Chimie ParisTech - PSL",
+     "web": "https://www.chimieparistech.psl.eu/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-des-hautes-etudes-commerciales-du-nord",
+   "naziv": "Ecole des Hautes Etudes Commerciales du Nord",
+   "ror": "https://ror.org/05q7a8a02",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-des-hautes-etudes-commerciales-du-nord-sve",
+     "naziv": "Ecole des Hautes Etudes Commerciales du Nord",
+     "web": "https://www.edhec.edu/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-des-travaux-publics-de-l-etat",
+   "naziv": "École Nationale des Travaux Publics de l'État",
+   "ror": "https://ror.org/05r0ccb59",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-des-travaux-publics-de-l-etat-sve",
+     "naziv": "École Nationale des Travaux Publics de l'État",
+     "web": "https://www.entpe.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-paris-school-of-technology-and-business",
+   "naziv": "Paris School of Technology and Business",
+   "ror": "https://ror.org/05rdkc048",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-paris-school-of-technology-and-business-sve",
+     "naziv": "Paris School of Technology and Business",
+     "web": "https://www.pstb.fr/"
+    },
+    {
+     "id": "fr-paris-school-of-technology-and-business-form",
+     "naziv": "école d'informatique",
+     "web": "https://form.pstb.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ipc-facultes-libres-de-philosophie-et-de-psychologie",
+   "naziv": "IPC – Facultés Libres de Philosophie et de Psychologie",
+   "ror": "https://ror.org/05rf37997",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ipc-facultes-libres-de-philosophie-et-de-psychologie-sve",
+     "naziv": "IPC – Facultés Libres de Philosophie et de Psychologie",
+     "web": "https://ipc-paris.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-conservatoire-national-superieur-d-art-dramatique",
+   "naziv": "Conservatoire national supérieur d'art dramatique",
+   "ror": "https://ror.org/05rrxz787",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-conservatoire-national-superieur-d-art-dramatique-sve",
+     "naziv": "Conservatoire national supérieur d'art dramatique",
+     "web": "https://cnsad.psl.eu/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-centrale-de-lyon",
+   "naziv": "École Centrale de Lyon",
+   "ror": "https://ror.org/05s6rge65",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-centrale-de-lyon-sve",
+     "naziv": "École Centrale de Lyon",
+     "web": "https://www.ec-lyon.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-polytechnique-de-grenoble",
+   "naziv": "Institut polytechnique de Grenoble",
+   "ror": "https://ror.org/05sbt2524",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-institut-polytechnique-de-grenoble-sve",
+     "naziv": "Institut polytechnique de Grenoble",
+     "web": "https://www.grenoble-inp.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-american-university-of-paris",
+   "naziv": "American University of Paris",
+   "ror": "https://ror.org/05t197591",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-american-university-of-paris-sve",
+     "naziv": "American University of Paris",
+     "web": "https://www.aup.edu/"
+    }
+   ]
+  },
+  {
+   "id": "fr-istom-ecole-superieure-d-agro-developpement-international",
+   "naziv": "ISTOM - École supérieure d'agro-développement international",
+   "ror": "https://ror.org/05tegpz81",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-istom-ecole-superieure-d-agro-developpement-international-sve",
+     "naziv": "ISTOM - École supérieure d'agro-développement international",
+     "web": "https://istom.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-universite-le-havre-normandie",
+   "naziv": "Université Le Havre Normandie",
+   "ror": "https://ror.org/05v509s40",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-universite-le-havre-normandie-sve",
+     "naziv": "Université Le Havre Normandie",
+     "web": "https://www.univ-lehavre.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-d-electrotechnique-d-electronique",
+   "naziv": "École Nationale Supérieure d'Électrotechnique, d'Électronique, d'Informatique, d'Hydraulique et des Télécommunications",
+   "ror": "https://ror.org/05wfw4946",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-superieure-d-electrotechnique-d-electronique-sve",
+     "naziv": "École Nationale Supérieure d'Électrotechnique, d'Électronique, d'Informatique, d'Hydraulique et des Télécommunications",
+     "web": "https://www.enseeiht.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-unilasalle",
+   "naziv": "UniLaSalle",
+   "ror": "https://ror.org/05wy89733",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-unilasalle-sve",
+     "naziv": "UniLaSalle",
+     "web": "https://www.unilasalle.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-superieure-d-art-et-de-design-tours-angers-le-mans",
+   "naziv": "École Supérieure d'Art et de Design Tours-Angers-Le Mans",
+   "ror": "https://ror.org/05x346678",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-ecole-superieure-d-art-et-de-design-tours-angers-le-mans-sve",
+     "naziv": "École Supérieure d'Art et de Design Tours-Angers-Le Mans",
+     "web": "https://angers.esba-talm.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-le-fresnoy-studio-national-des-arts-contemporains",
+   "naziv": "Le Fresnoy - Studio National des Arts Contemporains",
+   "ror": "https://ror.org/05xamdp54",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-le-fresnoy-studio-national-des-arts-contemporains-sve",
+     "naziv": "Le Fresnoy - Studio National des Arts Contemporains",
+     "web": "https://www.lefresnoy.net/"
+    }
+   ]
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-des-arts-decoratifs",
+   "naziv": "École Nationale Supérieure des Arts Décoratifs",
+   "ror": "https://ror.org/05xsxn838",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-ecole-nationale-superieure-des-arts-decoratifs-sve",
+     "naziv": "École Nationale Supérieure des Arts Décoratifs",
+     "web": "https://www.ensad.fr/"
+    }
+   ]
+  },
+  {
+   "id": "fr-telecom-sudparis",
+   "naziv": "Télécom SudParis",
+   "ror": "https://ror.org/05xvk4r52",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "fr-telecom-sudparis-sve",
+     "naziv": "Télécom SudParis",
+     "web": "https://www.telecom-sudparis.eu/"
+    }
+   ]
+  },
+  {
+   "id": "fr-institut-superieur-d-ingenierie-et-gestion-de-l-environnemen",
+   "naziv": "Institut Supérieur d'Ingénierie et Gestion de l'Environnement - ISIGE",
+   "ror": "https://ror.org/05yd19040",
+   "jezici": [
+    "fr",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "fr-institut-superieur-d-ingenierie-et-gestion-de-l-environnemen-sve",
+     "naziv": "Institut Supérieur d'Ingénierie et Gestion de l'Environnement - ISIGE",
+     "web": "https://www.isige.minesparis.psl.eu/"
+    }
+   ]
+  }
+ ]
+}

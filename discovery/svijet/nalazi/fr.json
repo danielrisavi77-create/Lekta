@@ -1,0 +1,5723 @@
+{
+ "zemlja": "FR",
+ "pregledano": "2026-12-27",
+ "nalazi": [
+  {
+   "id": "fr-ecole-nationale-superieure-des-arts-et-industries-textiles-sve",
+   "naziv": "École Nationale Supérieure des Arts et Industries Textiles",
+   "web": "https://www.ensait.fr/",
+   "stranica": 86,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-superieure-d-art-d-avignon-sve",
+   "naziv": "École supérieure d'Art d'Avignon",
+   "web": "https://esaavignon.eu/",
+   "stranica": 78,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-institut-agronomique-mediterraneen-de-montpellier-sve",
+   "naziv": "Institut Agronomique Méditerranéen de Montpellier",
+   "web": "https://www.iamm.ciheam.org/",
+   "stranica": 3,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-audencia-sve",
+   "naziv": "Audencia",
+   "web": "https://www.audencia.com/",
+   "stranica": 110,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-institut-superieur-du-commerce-de-paris-sve",
+   "naziv": "Institut supérieur du commerce de Paris",
+   "web": "https://www.iscparis.com/",
+   "stranica": 103,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-d-architecture-de-marseille-sve",
+   "naziv": "École nationale supérieure d'architecture de Marseille",
+   "web": "https://www.marseille.archi.fr/",
+   "stranica": 106,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-y-schools-sve",
+   "naziv": "Y SCHOOLS",
+   "web": "https://www.yschools.fr/",
+   "stranica": 38,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-y-schools-ecolededesign",
+   "naziv": "École Supérieure de Design",
+   "web": "http://www.ecolededesign.fr/",
+   "stranica": 69,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-y-schools-ecolesuperieuretourisme",
+   "naziv": "École Supérieure de Tourisme",
+   "web": "https://ecolesuperieuretourisme.fr/",
+   "stranica": 73,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-institut-national-polytechnique-clermont-auvergne-sve",
+   "naziv": "Institut national polytechnique Clermont Auvergne",
+   "web": "https://www.clermont-auvergne-inp.fr/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-institut-national-des-sciences-appliquees-de-strasbourg-sve",
+   "naziv": "Institut National des Sciences Appliquées de Strasbourg",
+   "web": "https://www.insa-strasbourg.fr/",
+   "stranica": 406,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-institut-superieur-des-materiaux-du-mans-sve",
+   "naziv": "Institut Supérieur des Matériaux du Mans",
+   "web": "https://ismans.cesi.fr/",
+   "stranica": 100,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-paris-1-pantheon-sorbonne-sve",
+   "naziv": "Université Paris 1 Panthéon-Sorbonne",
+   "web": "https://www.pantheonsorbonne.fr/",
+   "stranica": 1258,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://ed-geographie.pantheonsorbonne.fr/sites/default/files/inline-files/guide_redaction_d_une_these-2.pdf",
+     "naslov": "Guide de la rédaction des thèses guide_redaction_d_une_these-2.pdf",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "b1efdaa9571689922c5378d94695fdd4a921f24eaef28eeda90ef0fca08c01fe"
+    },
+    {
+     "url": "https://ed-geographie.pantheonsorbonne.fr/sites/default/files/2022-09/guide_redaction_these_0.pdf",
+     "naslov": "guide_redaction_these.pdf Lien de téléchargement du fichier",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "a61b219775505bf526b4535ace37847c3a87e4b7095f050cb8fc5ab7a436dee1"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "fr-universite-paris-1-pantheon-sorbonne-langues",
+   "naziv": "Département des Langues (DDL)",
+   "web": "https://langues.pantheonsorbonne.fr/",
+   "stranica": 10,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-paris-1-pantheon-sorbonne-philosophie",
+   "naziv": "UFR de Philosophie",
+   "web": "https://philosophie.pantheonsorbonne.fr/",
+   "stranica": 75,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-louis-lumiere-sve",
+   "naziv": "École nationale supérieure Louis-Lumière",
+   "web": "https://www.ens-louis-lumiere.fr/",
+   "stranica": 98,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-schiller-international-university-sve",
+   "naziv": "Schiller International University",
+   "web": "https://www.schiller.edu/",
+   "stranica": 113,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-pole-national-superieur-de-danse-rosella-hightower-sve",
+   "naziv": "Pôle National Supérieur de Danse Rosella Hightower",
+   "web": "https://www.pnsd.fr/",
+   "stranica": 94,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-d-art-villa-arson-sve",
+   "naziv": "École nationale supérieure d'art Villa Arson",
+   "web": "https://villa-arson.fr/",
+   "stranica": 75,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-de-psychologues-praticien-sve",
+   "naziv": "École de Psychologues Praticien",
+   "web": "https://www.psycho-prat.fr/",
+   "stranica": 86,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-wesford-sve",
+   "naziv": "Wesford",
+   "web": "https://www.wes-sup.fr/",
+   "stranica": 41,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-superieure-de-journalisme-de-lille-sve",
+   "naziv": "École supérieure de journalisme de Lille",
+   "web": "https://esj-lille.fr/",
+   "stranica": 93,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-d-architecture-montpellier-sve",
+   "naziv": "École Nationale Supérieure d'Architecture Montpellier",
+   "web": "https://www.montpellier.archi.fr/",
+   "stranica": 111,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-d-ingenieurs-de-purpan-sve",
+   "naziv": "Ecole d'Ingénieurs de PURPAN",
+   "web": "https://www.purpan.fr/",
+   "stranica": 106,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-superieure-des-professions-immobilieres-sve",
+   "naziv": "École Supérieure des Professions Immobilières",
+   "web": "https://groupe-espi.fr/",
+   "stranica": 108,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-superieure-des-technologies-industrielles-avancees-sve",
+   "naziv": "École Supérieure des Technologies Industrielles Avancées",
+   "web": "https://www.estia.fr/",
+   "stranica": 202,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-de-management-de-lyon-sve",
+   "naziv": "École de management de Lyon",
+   "web": "https://em-lyon.com/",
+   "stranica": 317,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-de-management-de-lyon-strate",
+   "naziv": "Ecole de design, Strate - Paris et Lyon",
+   "web": "https://www.strate.design/",
+   "stranica": 62,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-d-architecture-de-normandie-sve",
+   "naziv": "École Nationale Supérieure d'Architecture de Normandie",
+   "web": "https://ensa-normandie.fr/",
+   "stranica": 23,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-idrac-business-school-sve",
+   "naziv": "IDRAC Business School",
+   "web": "https://www.ecoles-idrac.com/",
+   "stranica": 99,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-speciale-militaire-de-saint-cyr-sve",
+   "naziv": "École Spéciale Militaire de Saint-Cyr",
+   "web": "https://www.st-cyr.terre.defense.gouv.fr/",
+   "stranica": 3,
+   "zapreka": "HTTP 403",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-isart-digital-sve",
+   "naziv": "ISART Digital",
+   "web": "https://www.isart.com/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-sfu-paris-etablissement-prive-d-enseignement-superieur-sve",
+   "naziv": "SFU-Paris Etablissement Privé d’Enseignement Supérieur",
+   "web": "https://www.sfu-paris.fr/",
+   "stranica": 102,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-des-avocats-nord-ouest-sve",
+   "naziv": "École des Avocats Nord-Ouest",
+   "web": "https://www.cfpa-online.com/",
+   "stranica": 3,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-imt-mines-albi-sve",
+   "naziv": "IMT Mines Albi",
+   "web": "https://www.imt-mines-albi.fr/",
+   "stranica": 429,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-superieure-d-arts-medias-de-caen-cherbourg-sve",
+   "naziv": "École Supérieure d'Arts & Médias de Caen/Cherbourg",
+   "web": "https://www.esam-c2.fr/",
+   "stranica": 72,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-institut-d-optique-graduate-school-sve",
+   "naziv": "Institut d’Optique Graduate School",
+   "web": "https://www.institutoptique.fr/",
+   "stranica": 1,
+   "zapreka": "HTTP 503",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-pole-superieur-d-enseignement-artistique-of-paris-boulogne-b-sve",
+   "naziv": "Pôle Supérieur d'Enseignement Artistique of Paris Boulogne-Billancourt",
+   "web": "https://www.pspbb.fr/",
+   "stranica": 102,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-d-evry-val-d-essonne-sve",
+   "naziv": "Université d'Évry Val-d'Essonne",
+   "web": "https://www.univ-evry.fr/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-toulouse-school-of-economics-sve",
+   "naziv": "Toulouse School of Economics",
+   "web": "https://www.tse-fr.eu/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-ecole-francaise-d-extreme-orient-sve",
+   "naziv": "École Française d'Extrême-Orient",
+   "web": "https://www.efeo.fr/",
+   "stranica": 88,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-superieure-d-informatique-electronique-automatique-sve",
+   "naziv": "École Supérieure d'Informatique, Électronique, Automatique",
+   "web": "https://www.esiea.fr/",
+   "stranica": 127,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-bourgogne-europe-sve",
+   "naziv": "Université Bourgogne Europe",
+   "web": "https://www.ube.fr/",
+   "stranica": 88,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-alliance-universite-entreprise-de-grenoble-sve",
+   "naziv": "Alliance Université-Entreprise de Grenoble",
+   "web": "https://aueg.org/",
+   "stranica": 133,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-insead-sve",
+   "naziv": "INSEAD",
+   "web": "https://www.insead.edu/",
+   "stranica": 2,
+   "zapreka": "zastita od robota",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-centre-informatique-national-de-l-enseignement-superieur-sve",
+   "naziv": "Centre Informatique National de l'Enseignement Supérieur",
+   "web": "https://www.cines.fr/",
+   "stranica": 94,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-des-sciences-agronomiques-de-bord-sve",
+   "naziv": "École Nationale Supérieure des Sciences Agronomiques de Bordeaux-Aquitaine",
+   "web": "https://www.agro-bordeaux.fr/",
+   "stranica": 164,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-normale-superieure-paris-saclay-sve",
+   "naziv": "École Normale Supérieure Paris-Saclay",
+   "web": "https://ens-paris-saclay.fr/",
+   "stranica": 1,
+   "zapreka": "HTTP 503",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-institut-europeen-de-la-qualite-totale-sve",
+   "naziv": "Institut Européen De La Qualité Totale",
+   "web": "https://www.ieqt.org/",
+   "stranica": 136,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-catholique-de-l-ouest-sve",
+   "naziv": "Université catholique de l'ouest",
+   "web": "https://www.uco.fr/",
+   "stranica": 433,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://angers-bu.uco.fr/sites/default/files/documents/feuille_de_style_doctorat_psychanalyse-2_0.docx",
+     "naslov": "Une thèse de doctorat (Psychanalyse)",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "c2ffd677b3f06f0fb6723541d7336376aa5560465e200d25c80e6668c06163ff"
+    },
+    {
+     "url": "https://angers-bu.uco.fr/sites/default/files/documents/feuille_de_style_doctorat_education_carrierologie_et_ethique.docx",
+     "naslov": "Une thèse de doctorat (Education, carriérologie et éthique)",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "b4e8e9a9b3a20edc96f33f0d67db7ddabbefcdb1124603e31c46e2d24f900af0"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "fr-ecole-nationale-de-la-statistique-et-de-l-analyse-de-l-infor-sve",
+   "naziv": "École Nationale de la Statistique et de l'Analyse de l'Information",
+   "web": "https://ensai.fr/",
+   "stranica": 91,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-d-avignon-et-des-pays-de-vaucluse-sve",
+   "naziv": "Université d'Avignon et des Pays de Vaucluse",
+   "web": "https://univ-avignon.fr/",
+   "stranica": 299,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-de-la-police-sve",
+   "naziv": "École nationale supérieure de la Police",
+   "web": "https://www.ensp.interieur.gouv.fr/",
+   "stranica": 88,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-esme-ecole-d-ingenieurs-pluridisciplinaires-sve",
+   "naziv": "ESME - École d’ingénieurs pluridisciplinaires",
+   "web": "https://www.esme.fr/",
+   "stranica": 97,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-institut-mines-telecom-business-school-sve",
+   "naziv": "Institut Mines-Télécom Business School",
+   "web": "https://imt-bs.eu/",
+   "stranica": 36,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-strasbourg-sve",
+   "naziv": "Université de Strasbourg",
+   "web": "https://www.unistra.fr/",
+   "stranica": 823,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://chirurgie-dentaire.unistra.fr/websites/dentaire/Documents/Theses/Guide_des_theses_2026-2027.pdf",
+     "naslov": "guide des thèses",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [
+      2026
+     ],
+     "sha256": "303d74105dba41fe0570e35e3c6d199e9e03ff2a1dbd97f796c7753b267b3733"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "fr-ecole-nationale-de-voile-et-des-sports-nautiques-sve",
+   "naziv": "École nationale de voile et des sports nautiques",
+   "web": "https://www.envsn.sports.gouv.fr/",
+   "stranica": 61,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-superieure-d-ingenieurs-des-travaux-de-la-construction-sve",
+   "naziv": "École Supérieure d'Ingénieurs des Travaux de la Construction de Metz",
+   "web": "https://www.esitc-metz.com/",
+   "stranica": 35,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-superieure-d-ingenieurs-des-travaux-de-la-construction-sigale",
+   "naziv": "Ecole Supérieure d'Ingénieurs des Travaux de la Construction de Metz - Site Officiel",
+   "web": "https://www.sigale.esitc-metz.com/",
+   "stranica": 4,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-institut-catholique-de-toulouse-sve",
+   "naziv": "Institut catholique de toulouse",
+   "web": "https://www.ict-toulouse.fr/",
+   "stranica": 150,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-eurecom-sve",
+   "naziv": "EURECOM",
+   "web": "https://www.eurecom.fr/",
+   "stranica": 81,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-polytech-tours-sve",
+   "naziv": "Polytech Tours",
+   "web": "https://polytech.univ-tours.fr/",
+   "stranica": 92,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-d-informatique-pour-l-industrie-e-sve",
+   "naziv": "École Nationale Supérieure d’Informatique pour l’Industrie et l’Entreprise",
+   "web": "https://www.ensiie.fr/",
+   "stranica": 138,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-institut-d-ingenierie-informatique-de-limoges-sve",
+   "naziv": "Institut d'ingénierie informatique de Limoges",
+   "web": "https://www.3il-ingenieurs.fr/",
+   "stranica": 102,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-institut-de-preparation-a-l-administration-et-a-la-gestion-sve",
+   "naziv": "Institut de Préparation à l'Administration et à la Gestion",
+   "web": "https://www.ipag.fr/",
+   "stranica": 94,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-kedge-business-school-sve",
+   "naziv": "Kedge Business School",
+   "web": "https://www.kedge.edu/",
+   "stranica": 602,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-reims-champagne-ardenne-sve",
+   "naziv": "Université de Reims Champagne-Ardenne",
+   "web": "https://www.univ-reims.fr/",
+   "stranica": 48,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-reims-champagne-ardenne-candidatures",
+   "naziv": "Ecole Supérieure d'Ingénieurs de Reims (ESIREIMS)",
+   "web": "https://candidatures.univ-reims.fr/",
+   "stranica": 11,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-reims-champagne-ardenne-ent",
+   "naziv": "UFR Lettres et Sciences Humaines",
+   "web": "https://ent.univ-reims.fr/",
+   "stranica": 22,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-reims-champagne-ardenne-mediacenter",
+   "naziv": "UFR Sciences Exactes et Naturelles",
+   "web": "https://mediacenter.univ-reims.fr/",
+   "stranica": 1,
+   "zapreka": "robots.txt ne dopusta",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-ecole-des-beaux-arts-nantes-saint-nazaire-sve",
+   "naziv": "École des beaux-arts Nantes Saint-Nazaire",
+   "web": "https://beauxartsnantes.fr/",
+   "stranica": 46,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-european-nuclear-safety-training-tutoring-institute-sve",
+   "naziv": "European Nuclear Safety Training & Tutoring Institute",
+   "web": "https://enstti.eu/",
+   "stranica": 2,
+   "zapreka": "tunnel error: unsuccessful",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-institut-superieur-d-electronique-de-paris-sve",
+   "naziv": "Institut Supérieur d'Électronique de Paris",
+   "web": "https://www.isep.fr/",
+   "stranica": 98,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-institut-superieur-des-arts-de-toulouse-sve",
+   "naziv": "Institut supérieur des arts de Toulouse",
+   "web": "https://www.isdat.fr/",
+   "stranica": 109,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-brain-tech-laboratory-sve",
+   "naziv": "Brain Tech Laboratory",
+   "web": "https://fonds-clinatec.fr/",
+   "stranica": 98,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-de-techniques-avancees-paris-sve",
+   "naziv": "École Nationale Supérieure de Techniques Avancées Paris",
+   "web": "https://www.ensta-paris.fr/",
+   "stranica": 94,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-haut-conseil-de-l-evaluation-de-la-recherche-et-de-l-enseign-sve",
+   "naziv": "Haut Conseil de l'évaluation de la recherche et de l'enseignement supérieur",
+   "web": "https://www.hceres.fr/",
+   "stranica": 108,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-du-petrole-et-des-moteurs-sve",
+   "naziv": "École Nationale Supérieure du Pétrole et des Moteurs",
+   "web": "https://www.ifp-school.com/",
+   "stranica": 104,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-des-ingenieurs-en-arts-chimiques-sve",
+   "naziv": "École Nationale Supérieure des Ingénieurs en Arts Chimiques et Technologiques",
+   "web": "https://www.ensiacet.fr/",
+   "stranica": 100,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-paris-nanterre-sve",
+   "naziv": "Université Paris Nanterre",
+   "web": "https://www.parisnanterre.fr/",
+   "stranica": 1167,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://bu.parisnanterre.fr/medias/fichier/20171214-guide-redaction-theses-upn_1561038082094-pdf?INLINE=FALSE",
+     "naslov": "Guide pour la rédaction et la présentation des thèses de doctorat à l'Université Paris Nanterre. Guide pour la rédaction et la présentation des thèses - 714 Ko,",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "17b03c7a38af726d1ba8c173dc0ca8b75305f1dc20b77996c727776f1933f162"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "fr-universite-paris-sciences-et-lettres-sve",
+   "naziv": "Université Paris Sciences et Lettres",
+   "web": "https://psl.eu/",
+   "stranica": 769,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.psl.eu/app/uploads/sites/2/2026/11/charte-du-doctorat-psl-juillet-2026-1.pdf",
+     "naslov": "Charte du doctorat PSL",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "2e0f300725d657a6c0799760277b70241f5ea7823272690a77fad6c90b872602",
+     "sken": true
+    }
+   ],
+   "stanje": "sken"
+  },
+  {
+   "id": "fr-institut-des-hautes-etudes-pour-l-innovation-et-l-entreprena-sve",
+   "naziv": "Institut des Hautes Études pour l’Innovation et l’Entreprenariat - IHEIE",
+   "web": "https://iheie.minesparis.psl.eu/",
+   "stranica": 49,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-des-chartes-sve",
+   "naziv": "École Nationale des Chartes",
+   "web": "https://www.enc-sorbonne.fr/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-centre-des-hautes-etudes-de-la-construction-sve",
+   "naziv": "Centre des hautes études de la construction",
+   "web": "https://www.chec.fr/",
+   "stranica": 41,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-d-orleans-sve",
+   "naziv": "Université d'Orléans",
+   "web": "https://www.univ-orleans.fr/",
+   "stranica": 194,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-d-orleans-ecandidat",
+   "naziv": "École de Droit",
+   "web": "https://ecandidat.univ-orleans.fr/",
+   "stranica": 4,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-rennes-sve",
+   "naziv": "Université de Rennes",
+   "web": "https://www.univ-rennes.fr/",
+   "stranica": 194,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-rennes-droit",
+   "naziv": "Faculté de droit et science politique",
+   "web": "https://droit.univ-rennes.fr/",
+   "stranica": 23,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-rennes-eco",
+   "naziv": "Faculté des sciences économiques",
+   "web": "https://eco.univ-rennes.fr/",
+   "stranica": 23,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-rennes-fac-sciences",
+   "naziv": "Faculté des sciences",
+   "web": "https://fac-sciences.univ-rennes.fr/",
+   "stranica": 22,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-rennes-istic",
+   "naziv": "ISTIC - UFR Informatique et électronique",
+   "web": "https://istic.univ-rennes.fr/",
+   "stranica": 6,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-universite-de-rennes-medecine",
+   "naziv": "Faculté de médecine et maïeutique",
+   "web": "https://medecine.univ-rennes.fr/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://medecine.univ-rennes.fr/sites/medecine.univ-rennes.fr/files/medias/files/Notice%20pre%CC%81sentation%20the%CC%80se%20MAJ%2005122023.pdf",
+     "naslov": "Notice de présentation Notice de présentation",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "27f9886065bfb400ce607513c633294bfd1378568dab8d9c7c2fb8d9d95aed56"
+    },
+    {
+     "url": "https://medecine.univ-rennes.fr/sites/medecine.univ-rennes.fr/files/medias/files/Instructions%20the%CC%80se%202024.pdf",
+     "naslov": "instructions thèses 2024 instructions thèses 2024",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "13e1708f7ac410f4c4381750c98b494435af049a83da317db6b04d46d46db1c8"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "fr-universite-de-rennes-odonto",
+   "naziv": "Faculté d'odontologie",
+   "web": "https://odonto.univ-rennes.fr/",
+   "stranica": 23,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-rennes-pharma",
+   "naziv": "Faculté des sciences pharmaceutiques et biologiques",
+   "web": "https://pharma.univ-rennes.fr/",
+   "stranica": 23,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-rennes-philo",
+   "naziv": "UFR de philosophie",
+   "web": "https://philo.univ-rennes.fr/",
+   "stranica": 26,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-des-avocats-du-grand-ouest-sve",
+   "naziv": "École des Avocats du Grand Ouest",
+   "web": "https://www.edago.fr/",
+   "stranica": 66,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-conservatoire-national-des-arts-et-metiers-sve",
+   "naziv": "Conservatoire National des Arts et Métiers",
+   "web": "https://www.cnam.fr/",
+   "stranica": 858,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.cnam.fr/medias/fichier/passeportdocteur-andes-2020_1789050120379?ID_FICHE=2405459&INLINE=FALSE",
+     "naslov": "Passeport docteur : le guide pratique pour l'après doctorat de l'Andès; l'Association nationale des docteur.e.s Passeport docteur : le guide pratique pour l'apr",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "70ed5503490fe73b4716afa49008871960c57d51bbaf38c2d53ddf4a2eb6467e"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "fr-centrale-lyon-enise-sve",
+   "naziv": "Centrale Lyon ENISE",
+   "web": "https://enise.ec-lyon.fr/",
+   "stranica": 96,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-institut-superieur-de-l-electronique-et-du-numerique-sve",
+   "naziv": "Institut Supérieur de l'Électronique et du Numérique",
+   "web": "https://www.isen.fr/",
+   "stranica": 105,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-arts-et-metiers-sve",
+   "naziv": "Arts et Métiers",
+   "web": "https://artsetmetiers.fr/",
+   "stranica": 140,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-sorbonne-paris-nord-sve",
+   "naziv": "Université Sorbonne Paris Nord",
+   "web": "https://www.univ-spn.fr/",
+   "stranica": 104,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-cote-d-azur-sve",
+   "naziv": "Université Côte d'Azur",
+   "web": "https://univ-cotedazur.fr/",
+   "stranica": 196,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-cote-d-azur-ifmk",
+   "naziv": "Faculté de Médecine",
+   "web": "https://ifmk.univ-cotedazur.fr/",
+   "stranica": 34,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-d-architecture-de-toulouse-sve",
+   "naziv": "École Nationale Supérieure d'Architecture de Toulouse",
+   "web": "https://www.toulouse.archi.fr/",
+   "stranica": 134,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-clermont-auvergne-sve",
+   "naziv": "Université Clermont Auvergne",
+   "web": "https://www.uca.fr/",
+   "stranica": 830,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://ed.uca.fr/medias/fichier/sp70-la-vulgarisation-preparation-de-ma-these-en-180-secondes-_1637936610599-pdf?ID_FICHE=1088814&INLINE=FALSE",
+     "naslov": "préparation de \"Ma thèse en 180 secondes\" préparation de",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "84eebb20d3267d35f1bdb55753e2a2703f853d9767235be60086d35be78d378b",
+     "sken": true
+    }
+   ],
+   "stanje": "sken"
+  },
+  {
+   "id": "fr-universite-clermont-auvergne-biologie",
+   "naziv": "UFR Biologie",
+   "web": "https://biologie.uca.fr/",
+   "stranica": 123,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-clermont-auvergne-chimie",
+   "naziv": "UFR Chimie",
+   "web": "https://chimie.uca.fr/",
+   "stranica": 131,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-clermont-auvergne-droit",
+   "naziv": "École de Droit",
+   "web": "https://droit.uca.fr/",
+   "stranica": 102,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-clermont-auvergne-economie",
+   "naziv": "École d'Économie",
+   "web": "https://economie.uca.fr/",
+   "stranica": 112,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-clermont-auvergne-iae",
+   "naziv": "IAE Clermont Auvergne - School of Management",
+   "web": "https://iae.uca.fr/",
+   "stranica": 134,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-clermont-auvergne-lcc",
+   "naziv": "UFR Langues, Cultures et Communication",
+   "web": "https://lcc.uca.fr/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://lcc.uca.fr/medias/fichier/guide-du-memoire-de-recherche-m1-m2-information-communication_1756810904650-pdf?ID_FICHE=111867&INLINE=FALSE",
+     "naslov": "Master Info Com Master Info Com - 590 Ko, PDF",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "6510206658d74b5250ca6bd37370d1094079b21a340a2a330b444e104227f5b9"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "fr-universite-clermont-auvergne-lettres",
+   "naziv": "UFR Lettres, Culture, Sciences Humaines",
+   "web": "https://lettres.uca.fr/",
+   "stranica": 122,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-clermont-auvergne-maths",
+   "naziv": "UFR Mathématiques",
+   "web": "https://maths.uca.fr/",
+   "stranica": 118,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-clermont-auvergne-medecine",
+   "naziv": "UFR de Médecine, maïeutique et métiers de la santé",
+   "web": "https://medecine.uca.fr/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://medecine.uca.fr/medias/fichier/2022-guide-medecine-web_1666689967876-pdf",
+     "naslov": "Guide de présentation de thèse ( pdf , 903 Ko ) Guide de présentation de thèse",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "citiranje"
+     ],
+     "godine": [],
+     "sha256": "54ac7a5f6097a50034261faf03523d4da31930ef3c70d3abeab1d3e0bf08d724"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "fr-universite-clermont-auvergne-odontologie",
+   "naziv": "UFR d'Odontologie",
+   "web": "https://odontologie.uca.fr/",
+   "stranica": 113,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-clermont-auvergne-pharmacie",
+   "naziv": "UFR de Pharmacie",
+   "web": "https://pharmacie.uca.fr/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://pharmacie.uca.fr/medias/fichier/guide-these-pharmacie-2023_1701764076886-pdf",
+     "naslov": "Guide_these_pharmacie_2023.pdf ( pdf , 2 Mo ) Guide_these_pharmacie_2023.pdf",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "99e043e3d3b8b3b0da5aecdef0d771fed3cc61d623a398744881225b52b8994f"
+    },
+    {
+     "url": "https://pharmacie.uca.fr/medias/fichier/1-guide-these-des-court_1795075123512?ID_FICHE=1126798&INLINE=FALSE",
+     "naslov": "Télécharger ( 1-guide-these-des-court_1795075123512?ID_FICHE=1126798&INLINE=FALSE )",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "0e27b49f14ca574fe5904ac5c2f94fc0baf04139c09ea8a82bd6f3ab98fe7bba"
+    },
+    {
+     "url": "https://pharmacie.uca.fr/medias/fichier/guide-these-avant-reforme-des_1795075095696?ID_FICHE=1126799&INLINE=FALSE",
+     "naslov": "Télécharger ( guide-these-avant-reforme-des_1795075095696?ID_FICHE=1126799&INLINE=FALSE )",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "cf06ef4f5838163cfa1478f25c74c3c507983f98311f7b07c35fbb50d7704e4c"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "fr-universite-clermont-auvergne-pssse",
+   "naziv": "UFR Psychologie, Sciences Sociales, Sciences de l’Éducation",
+   "web": "https://pssse.uca.fr/",
+   "stranica": 113,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-clermont-auvergne-staps",
+   "naziv": "UFR Sciences et Techniques des Activités Physiques et Sportives",
+   "web": "https://staps.uca.fr/",
+   "stranica": 121,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-du-louvre-sve",
+   "naziv": "École du Louvre",
+   "web": "https://www.ecoledulouvre.fr/",
+   "stranica": 104,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-toulouse-sve",
+   "naziv": "Université de Toulouse",
+   "web": "https://www.univ-tlse3.fr/",
+   "stranica": 409,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://bibliotheques.utoulouse.fr/medias/fichier/guide-presentation-these-bu-sante_1715004060006-pdf",
+     "naslov": "Thèses exercice : guide de présentation",
+     "format": "pdf",
+     "oblik": [
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "2001ee14c4b454a861b5bd97801852ea117de5767a7f2d98bb9279339b2e3094"
+    },
+    {
+     "url": "https://www.utoulouse.fr/medias/fichier/cfvu-2025-05-20-87-approbation-de-la-co-accreditation-pour-la-delivrance-conjointe-du-diplome-national-de-doctorat-par-l-ut-et-des-modifications-du-reglement-des-etudes-doctorales-doc_1749728765425-pdf",
+     "naslov": "CFVU 2025_05_20_87_Approbation de la co-accréditation pour la délivrance conjointe du diplôme national de Doctorat par l’UT et des modifications du règlement de",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "af76e3c4e59b83ad199d8c9d11a0a54938a4f9e46c5f487ff80b2b0d77ecddc2",
+     "sken": true
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "fr-universite-de-toulouse-sante",
+   "naziv": "Faculté de santé",
+   "web": "https://sante.univ-tlse3.fr/",
+   "stranica": 103,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://sante.utoulouse.fr/medias/fichier/notice-soutenance-these-2026-2027_1791358172062?ID_FICHE=1134012&INLINE=FALSE",
+     "naslov": "Notice explicative Notice explicative - 775 Ko, PDF",
+     "format": "pdf",
+     "oblik": [
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [
+      2026
+     ],
+     "sha256": "45ba096919eb6a7c19f20bc4fcdd367926699f76cbcfaf7d126bf65ad9a60d26"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "fr-universite-de-toulouse-tess",
+   "naziv": "TESS – Toulouse Graduate School of Earth and Space Science",
+   "web": "https://tess.omp.eu/",
+   "stranica": 104,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-catholique-de-lyon-sve",
+   "naziv": "Université catholique de lyon",
+   "web": "https://www.ucly.fr/",
+   "stranica": 228,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-superieure-d-ingenieurs-en-genie-electrique-sve",
+   "naziv": "École Supérieure d'Ingénieurs en Génie Électrique",
+   "web": "https://esigelec.fr/",
+   "stranica": 123,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-campus-adventiste-du-saleve-sve",
+   "naziv": "Campus adventiste du salève",
+   "web": "https://campusadventiste.edu/",
+   "stranica": 86,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-sciences-po-bordeaux-sve",
+   "naziv": "Sciences Po Bordeaux",
+   "web": "https://www.sciencespobordeaux.fr/",
+   "stranica": 93,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-de-la-meteorologie-sve",
+   "naziv": "École Nationale de la Météorologie",
+   "web": "https://enm.meteo.fr/",
+   "stranica": 192,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-institut-superieur-d-informatique-de-modelisation-et-de-leur-sve",
+   "naziv": "Institut Supérieur d’Informatique, de Modélisation et de leurs Applications",
+   "web": "https://www.isima.fr/",
+   "stranica": 134,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-vetagro-sup-sve",
+   "naziv": "VetAgro Sup",
+   "web": "https://www.vetagro-sup.fr/",
+   "stranica": 98,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-d-ingenieurs-en-chimie-et-sciences-du-numerique-sve",
+   "naziv": "École d'Ingénieurs en Chimie et Sciences du Numérique",
+   "web": "https://www.cpe.fr/",
+   "stranica": 300,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-des-beaux-arts-sve",
+   "naziv": "École Nationale Supérieure des Beaux-Arts",
+   "web": "https://www.beauxartsparis.com/",
+   "stranica": 5,
+   "zapreka": "certifikat",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-ecole-superieure-d-art-et-de-design-des-pyrenees-sve",
+   "naziv": "École supérieure d’art et de design des Pyrénées",
+   "web": "https://esad-pyrenees.fr/",
+   "stranica": 90,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-enoes-sve",
+   "naziv": "ENOES",
+   "web": "https://www.enoes.com/",
+   "stranica": 86,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-l-institut-agro-sve",
+   "naziv": "L'Institut Agro",
+   "web": "https://www.institut-agro.fr/",
+   "stranica": 147,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://halieutique.institut-agro.fr/files/fichiers/memoires/242524.pdf",
+     "naslov": "2025 - Roffi Caroline - Evaluation de la transférabilité géographique de modeles de deep learning : cas de la détection de dugong sur des images aériennes",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "598f3e2540a9fa951ea98f0c4f0aabb2373f21a28270b1154b1ef342505a188a"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "fr-ecole-europeenne-superieure-de-l-image-sve",
+   "naziv": "École Européenne Supérieure de l'Image",
+   "web": "https://www.eesi.eu/",
+   "stranica": 164,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-school-of-business-and-management-sve",
+   "naziv": "School of Business and Management",
+   "web": "https://www.escem.fr/",
+   "stranica": 350,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-des-beaux-arts-de-lyon-sve",
+   "naziv": "École Nationale Supérieure des Beaux-Arts de Lyon",
+   "web": "https://www.ensba-lyon.fr/",
+   "stranica": 113,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecam-lasalle-sve",
+   "naziv": "ECAM LaSalle",
+   "web": "https://www.ecam.fr/",
+   "stranica": 191,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-d-ingenieurs-du-mans-sve",
+   "naziv": "École Nationale Supérieure d'Ingénieurs du Mans",
+   "web": "https://ensim.univ-lemans.fr/",
+   "stranica": 103,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-d-ingenieurs-de-tarbes-sve",
+   "naziv": "École Nationale d'Ingénieurs de Tarbes",
+   "web": "https://www.enit.fr/",
+   "stranica": 126,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-sciences-po-rennes-sve",
+   "naziv": "Sciences Po Rennes",
+   "web": "https://www.sciencespo-rennes.fr/",
+   "stranica": 102,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-d-ingenieurs-de-caen-sve",
+   "naziv": "École Nationale Supérieure d'Ingénieurs de Caen",
+   "web": "https://www.ensicaen.fr/",
+   "stranica": 6,
+   "zapreka": "certifikat",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-universite-de-pau-et-des-pays-de-l-adour-sve",
+   "naziv": "Université de Pau et des Pays de l'Adour",
+   "web": "https://www.univ-pau.fr/",
+   "stranica": 962,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://ed-sea.univ-pau.fr/en/during-the-thesis/writing-your-thesis.html",
+     "naslov": "Writing your thesis - Doctoral School Exact Sciences and their Applications - ED 211 - Université de Pau et des Pays de l'Adour (UPPA)",
+     "format": "html",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "44779492df9387b82708c408e396d0c1916a37214eeff74b0afa977104480d53"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "fr-ecole-superieure-d-art-et-design-de-saint-etienne-sve",
+   "naziv": "École Supérieure d'Art et Design de Saint-Étienne",
+   "web": "https://www.esadse.fr/",
+   "stranica": 116,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ensae-paris-sve",
+   "naziv": "ENSAE Paris",
+   "web": "https://www.ensae.fr/",
+   "stranica": 103,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-neoma-business-school-sve",
+   "naziv": "NEOMA Business School",
+   "web": "https://neoma-bs.com/",
+   "stranica": 91,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-de-l-air-et-de-l-espace-sve",
+   "naziv": "École de l'air et de l'espace",
+   "web": "https://www.ecole-air-espace.fr/",
+   "stranica": 245,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-picardie-jules-verne-sve",
+   "naziv": "Université de Picardie Jules Verne",
+   "web": "https://www.u-picardie.fr/",
+   "stranica": 1027,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-picardie-jules-verne-arts",
+   "naziv": "UFR des Arts",
+   "web": "https://arts.u-picardie.fr/",
+   "stranica": 31,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-picardie-jules-verne-droit-sciencepo",
+   "naziv": "UFR de Droit et de Science Politique",
+   "web": "https://droit-sciencepo.u-picardie.fr/",
+   "stranica": 18,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-picardie-jules-verne-economie-gestion",
+   "naziv": "UFR d'Économie et de Gestion",
+   "web": "https://economie-gestion.u-picardie.fr/",
+   "stranica": 15,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-picardie-jules-verne-eijv",
+   "naziv": "École d'Ingénieurs Jules Verne (EIJV)",
+   "web": "https://eijv.u-picardie.fr/",
+   "stranica": 3,
+   "zapreka": "trazi preglednik",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-universite-de-picardie-jules-verne-histoire-geographie",
+   "naziv": "UFR d'Histoire et de Géographie",
+   "web": "https://histoire-geographie.u-picardie.fr/",
+   "stranica": 22,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-picardie-jules-verne-langues",
+   "naziv": "UFR de Langues et Cultures Étrangères",
+   "web": "https://langues.u-picardie.fr/",
+   "stranica": 25,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-picardie-jules-verne-lettres",
+   "naziv": "UFR des Lettres",
+   "web": "https://lettres.u-picardie.fr/",
+   "stranica": 14,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-picardie-jules-verne-medecine",
+   "naziv": "UFR de Médecine",
+   "web": "https://medecine.u-picardie.fr/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-picardie-jules-verne-odontologie",
+   "naziv": "UFR d'Odontologie",
+   "web": "https://odontologie.u-picardie.fr/",
+   "stranica": 12,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-picardie-jules-verne-pharmacie",
+   "naziv": "UFR de Pharmacie",
+   "web": "https://pharmacie.u-picardie.fr/",
+   "stranica": 29,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://pharmacie.u-picardie.fr/sites/default/files/media/2024-06/guide-de-presentation-de-la-these-dexercice.pdf",
+     "naslov": "Guide de présentation de la thèse d'exercice Guide de présentation de la thèse d'exercice - pharmacie",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "495f94a26eb8cc49c80097e2737c093225db98e05c2224f8b5f3826b643560b2"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "fr-universite-de-picardie-jules-verne-sciences",
+   "naziv": "UFR des Sciences",
+   "web": "https://sciences.u-picardie.fr/",
+   "stranica": 32,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-picardie-jules-verne-shsp",
+   "naziv": "UFR Sciences Humaines, Sociales et Philosophie",
+   "web": "https://shsp.u-picardie.fr/",
+   "stranica": 22,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-picardie-jules-verne-staps",
+   "naziv": "UFR des Sciences et Techniques des Activités Physiques et Sportives - STAPS",
+   "web": "https://staps.u-picardie.fr/",
+   "stranica": 13,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-institut-regional-du-travail-social-de-champagne-ardenne-sve",
+   "naziv": "Institut Régional du Travail Social de Champagne-Ardenne",
+   "web": "https://irtsca.fr/",
+   "stranica": 158,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-de-chimie-de-rennes-sve",
+   "naziv": "École Nationale Supérieure de Chimie de Rennes",
+   "web": "https://www.ensc-rennes.fr/",
+   "stranica": 77,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-grenoble-ecole-de-management-sve",
+   "naziv": "Grenoble Ecole de Management",
+   "web": "https://www.grenoble-em.com/",
+   "stranica": 143,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-d-ingenieur-generaliste-en-informatique-et-technologie-sve",
+   "naziv": "École d'Ingénieur Généraliste en Informatique et Technologies du Numérique",
+   "web": "https://www.efrei.fr/",
+   "stranica": 3,
+   "zapreka": "HTTP 403",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-institut-national-des-sciences-appliquees-de-toulouse-sve",
+   "naziv": "Institut National des Sciences Appliquées de Toulouse",
+   "web": "https://www.insa-toulouse.fr/",
+   "stranica": 194,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://inscription.insa-toulouse.fr/_attachment/soutenances-de-theses-article/GUIDE_REDACTION_THESE.pdf?download=true",
+     "naslov": "Guide pour la rédaction et la présentation des thèses",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "36d6b5a9ffbf95fc82e9fc5645e18b98dbbd7048b3951b9544be1db80f71c106"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-d-architecture-de-paris-bellevill-sve",
+   "naziv": "École Nationale Supérieure d'Architecture de Paris-Belleville",
+   "web": "https://www.paris-belleville.archi.fr/",
+   "stranica": 91,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-gobelins-paris-sve",
+   "naziv": "GOBELINS Paris",
+   "web": "https://www.gobelins.fr/",
+   "stranica": 156,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-d-architecture-de-nantes-sve",
+   "naziv": "École Nationale Supérieure d'Architecture de Nantes",
+   "web": "https://www.nantes.archi.fr/",
+   "stranica": 2,
+   "zapreka": "isteklo vrijeme",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-normandie-universite-sve",
+   "naziv": "Normandie Université",
+   "web": "https://www.normandie-univ.fr/",
+   "stranica": 157,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://ed558-nh.normandie-univ.fr/wp-content/uploads/sites/84/2024/11/Guide-du-doctorat-Caen.pdf",
+     "naslov": "Guide du doctorant - Caen Télécharger : Guide du doctorant - Caen",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "6fb55c927192eb4f770746d17988db7b5d95f01aadefbbb7cc63defd11249802"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "fr-universite-rennes-2-sve",
+   "naziv": "Université Rennes 2",
+   "web": "https://www.univ-rennes2.fr/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-le-mans-universite-sve",
+   "naziv": "Le Mans Université",
+   "web": "https://www.univ-lemans.fr/",
+   "stranica": 531,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-telecom-paris-sve",
+   "naziv": "Télécom Paris",
+   "web": "https://www.telecom-paris.fr/",
+   "stranica": 129,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ciep-sve",
+   "naziv": "CIEP",
+   "web": "https://www.ciep.fr/",
+   "stranica": 2,
+   "zapreka": "tunnel error: unsuccessful",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-ecole-nationale-des-greffes-sve",
+   "naziv": "École Nationale des Greffes",
+   "web": "https://www.eng.justice.fr/",
+   "stranica": 50,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-technologie-de-troyes-sve",
+   "naziv": "Université de Technologie de Troyes",
+   "web": "https://www.utt.fr/",
+   "stranica": 321,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-d-economie-de-paris-sve",
+   "naziv": "École d'Économie de Paris",
+   "web": "https://www.parisschoolofeconomics.eu/",
+   "stranica": 3,
+   "zapreka": "HTTP 418",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-european-school-of-haematology-sve",
+   "naziv": "European School of Haematology",
+   "web": "https://www.esh.org/",
+   "stranica": 106,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-lyon-sve",
+   "naziv": "Université de Lyon",
+   "web": "https://www.universite-lyon.fr/",
+   "stranica": 1033,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-des-arts-et-techniques-du-theatre-sve",
+   "naziv": "École nationale supérieure des arts et techniques du théâtre",
+   "web": "https://www.ensatt.fr/",
+   "stranica": 113,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-superieure-d-art-et-design-grenoble-valence-sve",
+   "naziv": "École Supérieure d’Art et Design •Grenoble •Valence",
+   "web": "https://esad-gv.fr/",
+   "stranica": 63,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-institut-agro-rennes-angers-sve",
+   "naziv": "Institut Agro Rennes-Angers",
+   "web": "https://www.institut-agro-rennes-angers.fr/",
+   "stranica": 167,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-des-hautes-etudes-en-sante-publique-sve",
+   "naziv": "École des Hautes Études en Santé Publique",
+   "web": "https://www.ehesp.fr/",
+   "stranica": 107,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-institut-catholique-d-arts-et-metiers-sve",
+   "naziv": "Institut Catholique d'Arts et Métiers",
+   "web": "https://www.icam.fr/",
+   "stranica": 402,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-iae-paris-sorbonne-business-school-sve",
+   "naziv": "IAE Paris - Sorbonne Business School",
+   "web": "https://www.iae-paris.com/",
+   "stranica": 39,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-centrale-lille-institut-sve",
+   "naziv": "Centrale Lille Institut",
+   "web": "https://centralelille.fr/",
+   "stranica": 264,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-isen-yncrea-ouest-sve",
+   "naziv": "ISEN Yncréa Ouest",
+   "web": "https://isen-ouest.fr/",
+   "stranica": 104,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-paris-school-of-business-sve",
+   "naziv": "Paris School of Business",
+   "web": "https://www.psbedu.paris/",
+   "stranica": 95,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-d-architecture-de-grenoble-sve",
+   "naziv": "École Nationale Supérieure d'Architecture de Grenoble",
+   "web": "https://www.grenoble.archi.fr/",
+   "stranica": 86,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-institut-superieur-de-l-automobile-et-des-transports-sve",
+   "naziv": "Institut supérieur de l'automobile et des transports",
+   "web": "https://www.isat.fr/",
+   "stranica": 88,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-esc-dijon-bourgogne-ecole-superieure-de-commerce-de-dijon-bo-sve",
+   "naziv": "ESC Dijon Bourgogne, École supérieure de commerce de Dijon-Bourgogne",
+   "web": "https://www.bsb-education.com/",
+   "stranica": 127,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-institut-national-des-sciences-appliquees-rouen-normandie-sve",
+   "naziv": "Institut National des Sciences Appliquées Rouen Normandie",
+   "web": "https://www.insa-rouen.fr/",
+   "stranica": 104,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-esc-clermont-sve",
+   "naziv": "ESC Clermont",
+   "web": "https://www.clermont-sb.fr/",
+   "stranica": 105,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-esc-clermont-myquiz",
+   "naziv": "Clermont School of Business (Ex ESC Clermont BS) - Welcome",
+   "web": "https://www.esc-clermont.fr/",
+   "stranica": 206,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-esc-clermont-recrutement",
+   "naziv": "site carrière spécifique à Clermont School of Business",
+   "web": "https://recrutement.clermont-sb.fr/",
+   "stranica": 12,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-d-architecture-de-saint-etienne-sve",
+   "naziv": "École Nationale Supérieure d'Architecture de Saint-Étienne",
+   "web": "https://www.st-etienne.archi.fr/",
+   "stranica": 105,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-de-l-aviation-civile-sve",
+   "naziv": "École Nationale de l’Aviation Civile",
+   "web": "https://www.enac.fr/",
+   "stranica": 184,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-institut-national-des-langues-et-civilisations-orientales-sve",
+   "naziv": "Institut National des Langues et Civilisations Orientales",
+   "web": "https://inalco.fr/",
+   "stranica": 273,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-institut-de-management-et-de-communication-interculturels-sve",
+   "naziv": "Institut de management et de communication interculturels",
+   "web": "https://www.isit-paris.fr/",
+   "stranica": 152,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-bibliotheque-nationale-et-universitaire-de-strasbourg-sve",
+   "naziv": "Bibliothèque nationale et universitaire de Strasbourg",
+   "web": "https://www.bnu.fr/",
+   "stranica": 116,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-catholique-de-lille-sve",
+   "naziv": "Université Catholique de Lille",
+   "web": "https://www.univ-catholille.fr/",
+   "stranica": 108,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-paris-est-sup-sve",
+   "naziv": "Paris-Est Sup",
+   "web": "https://www.paris-est-sup.fr/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-facultes-loyola-paris-sve",
+   "naziv": "Facultés Loyola Paris",
+   "web": "https://www.loyolaparis.fr/",
+   "stranica": 81,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-toulouse-capitole-sve",
+   "naziv": "Université Toulouse Capitole",
+   "web": "https://www.ut-capitole.fr/",
+   "stranica": 80,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-institut-polytechnique-saint-louis-sve",
+   "naziv": "Institut Polytechnique Saint-Louis",
+   "web": "https://www.ipsl-edu.com/",
+   "stranica": 2,
+   "zapreka": "certifikat",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-supinfo-sve",
+   "naziv": "SUPINFO",
+   "web": "https://www.supinfo.com/",
+   "stranica": 83,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-lyon-1-universite-sve",
+   "naziv": "Lyon 1 Université",
+   "web": "https://www.univ-lyon1.fr/",
+   "stranica": 977,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://portaildoc.univ-lyon1.fr/medias/fichier/guide-bibliographique-normes-apa-7th-zotero-07-2026_1784901040593",
+     "naslov": "Guide_bibliographique_Normes_APA_7th_Zotero_07_2026.pdf (PDF, 617 Ko )",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "9ef7b3a7ce3cf55d008d6cbc87b36327281fd124d6b4a346c5597949f87acd0a"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "fr-lyon-1-universite-lyon-est",
+   "naziv": "Faculté de Médecine Lyon Est",
+   "web": "https://lyon-est.univ-lyon1.fr/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-lyon-1-universite-lyon-sud",
+   "naziv": "Faculté de Médecine et de Maïeutique Lyon Sud - Charles Mérieux",
+   "web": "https://lyon-sud.univ-lyon1.fr/",
+   "stranica": 99,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-lyon-1-universite-odontologie",
+   "naziv": "Faculté d'Odontologie",
+   "web": "https://odontologie.univ-lyon1.fr/",
+   "stranica": 55,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-lyon-1-universite-ufr-biosciences",
+   "naziv": "UFR Biosciences (Biologie, Biochimie)",
+   "web": "https://ufr-biosciences.univ-lyon1.fr/",
+   "stranica": 62,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-lyon-1-universite-ufr-fs",
+   "naziv": "UFR FS (Chimie, Mathématique, Physique)",
+   "web": "https://ufr-fs.univ-lyon1.fr/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-lyon-1-universite-ufr-staps",
+   "naziv": "UFR STAPS (Sciences et Techniques des Activités Physiques et Sportives)",
+   "web": "https://ufr-staps.univ-lyon1.fr/",
+   "stranica": 97,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-de-biologie-industrielle-sve",
+   "naziv": "École de Biologie Industrielle",
+   "web": "https://www.ebi-edu.com/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-superieure-des-techniques-aeronautiques-et-de-construc-sve",
+   "naziv": "École Supérieure des Techniques Aéronautiques et de Construction Automobile",
+   "web": "https://www.estaca.fr/",
+   "stranica": 137,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-d-architecture-de-strasbourg-sve",
+   "naziv": "École Nationale Supérieure d'Architecture de Strasbourg",
+   "web": "https://www.strasbourg.archi.fr/",
+   "stranica": 164,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-limoges-sve",
+   "naziv": "Université de Limoges",
+   "web": "https://www.unilim.fr/",
+   "stranica": 5,
+   "zapreka": "certifikat",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-ort-france-sve",
+   "naziv": "ORT France",
+   "web": "https://www.ort.asso.fr/",
+   "stranica": 6,
+   "zapreka": "certifikat",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-sorbonne-universite-sve",
+   "naziv": "Sorbonne Université",
+   "web": "https://www.sorbonne-universite.fr/",
+   "stranica": 411,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-sorbonne-universite-hal",
+   "naziv": "UFR de Chimie",
+   "web": "https://hal.sorbonne-universite.fr/",
+   "stranica": 106,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-sorbonne-universite-ihn",
+   "naziv": "École d'été Hands 2026",
+   "web": "https://ihn.sorbonne-universite.fr/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-sorbonne-universite-institut-ocean",
+   "naziv": "École d’été Bioinspiration : Santé et Cosmétique",
+   "web": "https://institut-ocean.sorbonne-universite.fr/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-sorbonne-universite-materiaux",
+   "naziv": "École d’été SIMS 2026",
+   "web": "https://materiaux.sorbonne-universite.fr/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-sorbonne-universite-math",
+   "naziv": "UFR de Mathématiques",
+   "web": "https://www.math.sorbonne-universite.fr/",
+   "stranica": 33,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-junia-sve",
+   "naziv": "JUNIA",
+   "web": "https://www.junia.com/",
+   "stranica": 98,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-polytechnique-hauts-de-france-sve",
+   "naziv": "Université Polytechnique Hauts-de-France",
+   "web": "https://www.uphf.fr/",
+   "stranica": 385,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-superieure-de-commerce-de-rennes-sve",
+   "naziv": "École Supérieure de Commerce de Rennes",
+   "web": "https://www.rennes-sb.fr/",
+   "stranica": 3,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-icn-business-school-nancy-paris-berlin-sve",
+   "naziv": "ICN Business School Nancy-Paris-Berlin",
+   "web": "https://www.icn-artem.com/",
+   "stranica": 32,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-de-design-nantes-atlantique-sve",
+   "naziv": "École de design Nantes Atlantique",
+   "web": "https://www.lecolededesign.com/",
+   "stranica": 167,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-du-littoral-cote-d-opale-sve",
+   "naziv": "Université du littoral côte d'opale",
+   "web": "https://www.univ-littoral.fr/",
+   "stranica": 236,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-de-chimie-de-mulhouse-sve",
+   "naziv": "École nationale supérieure de chimie de Mulhouse",
+   "web": "https://www.enscmu.uha.fr/",
+   "stranica": 67,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-sciences-po-lyon-sve",
+   "naziv": "Sciences Po Lyon",
+   "web": "https://www.sciencespo-lyon.fr/",
+   "stranica": 225,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-d-art-et-de-design-de-nancy-sve",
+   "naziv": "École Nationale Supérieure d'Art et de Design de Nancy",
+   "web": "https://www.ensa-nancy.fr/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-ecole-superieure-de-chimie-organique-et-minerale-sve",
+   "naziv": "École Supérieure de Chimie Organique et Minérale",
+   "web": "https://www.escom.fr/",
+   "stranica": 109,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-institut-paul-bocuse-sve",
+   "naziv": "Institut Paul Bocuse",
+   "web": "https://www.institutpaulbocuse.com/",
+   "stranica": 427,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-du-genie-de-l-eau-et-de-l-environnement-de-s-sve",
+   "naziv": "Ecole Nationale du Génie de l'Eau et de l'Environnement de Strasbourg (ENGEES)",
+   "web": "https://engees.unistra.fr/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-ecole-centrale-d-electronique-sve",
+   "naziv": "École Centrale d'Électronique",
+   "web": "https://www.ece.fr/",
+   "stranica": 95,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-superieure-d-art-annecy-alpes-sve",
+   "naziv": "École supérieure d'art Annecy Alpes",
+   "web": "https://www.esaaa.fr/",
+   "stranica": 100,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-superieure-du-soudage-et-de-ses-applications-sve",
+   "naziv": "École supérieure du soudage et de ses applications",
+   "web": "https://essa-isgroupe.com/",
+   "stranica": 2,
+   "zapreka": "tunnel error: unsuccessful",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-agroparistech-sve",
+   "naziv": "AgroParisTech",
+   "web": "https://www.agroparistech.fr/",
+   "stranica": 294,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-superieure-d-art-et-de-design-d-orleans-sve",
+   "naziv": "École Supérieure d'Art et de Design d'Orléans",
+   "web": "https://www.esad-orleans.fr/",
+   "stranica": 5,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-d-art-sve",
+   "naziv": "École Nationale Supérieure d'Art",
+   "web": "https://www.ensa-bourges.fr/",
+   "stranica": 99,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-lille-sve",
+   "naziv": "Université de Lille",
+   "web": "https://www.univ-lille.fr/",
+   "stranica": 973,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-lille-droit",
+   "naziv": "Faculté des sciences juridiques, politiques et sociales FSJPS",
+   "web": "https://droit.univ-lille.fr/",
+   "stranica": 91,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-lille-fasest",
+   "naziv": "Faculté des sciences économiques, sociales et des territoires FASEST",
+   "web": "https://fasest.univ-lille.fr/",
+   "stranica": 66,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-lille-humanites",
+   "naziv": "Faculté des humanités FHUMA",
+   "web": "https://humanites.univ-lille.fr/",
+   "stranica": 88,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-lille-iaelille",
+   "naziv": "IAE Lille University School of Management",
+   "web": "https://iaelille.fr/",
+   "stranica": 89,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-lille-lcs",
+   "naziv": "Faculté des langues, cultures et sociétés LCS",
+   "web": "https://lcs.univ-lille.fr/",
+   "stranica": 70,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-lille-psysef",
+   "naziv": "Faculté de psychologie, des sciences de l’éducation et de la formation PSYSEF",
+   "web": "https://psysef.univ-lille.fr/",
+   "stranica": 95,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-lille-sciences-technologies",
+   "naziv": "Faculté des sciences et technologies FST",
+   "web": "https://sciences-technologies.univ-lille.fr/",
+   "stranica": 93,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-lille-ufr3s",
+   "naziv": "UFR des sciences de santé et du sport UFR3S",
+   "web": "https://ufr3s.univ-lille.fr/",
+   "stranica": 88,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://ufr3s.univ-lille.fr/pharmacie/formation-initiale/etudes-pharmaceutiques/theses-et-memoires-dinternat/presentation-de-la-these",
+     "naslov": "Présentation de la Thèse - Département de Pharmacie",
+     "format": "html",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "41416038b9462d8ea75487c794f2b0ab9a2fdb080e009c29ca7db61fdabe17c4"
+    },
+    {
+     "url": "https://ufr3s.univ-lille.fr/fileufr3s/user_upload/ufr3s-formations/medecine-scolarite/theses/2025-07-11-instructions-theses-exercice-de-medecine.pdf",
+     "naslov": "Instructions pour les thèses d'exercice de Médecine (pdf, 3.1 mo, 11/07/25) Nouvelle fenêtre",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "d20c7fef1591584c1e8f99e7ad7a1aca460cdb2d50c33e1fbaa9239a73758bc2"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "fr-georgia-tech-europe-sve",
+   "naziv": "Georgia Tech-Europe",
+   "web": "https://europe.gatech.edu/",
+   "stranica": 117,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-toulon-sve",
+   "naziv": "Université de Toulon",
+   "web": "https://www.univ-tln.fr/",
+   "stranica": 560,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://bu.univ-tln.fr/IMG/pdf/guide_redaction_memoires_utln_2015.pdf",
+     "naslov": "PDF - 463.5 kio - Guide de rédaction d'un document universitaire des étudiants",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "3d8ba363113015acbcf58b5f531eef27663346b1cf7f462988ee1efea458cb86"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "fr-universite-de-toulon-seatech",
+   "naziv": "École d’ingénieurs SeaTech Toulon",
+   "web": "https://seatech.univ-tln.fr/",
+   "stranica": 68,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-sigma-clermont-sve",
+   "naziv": "Sigma Clermont",
+   "web": "https://www.sigma-clermont.fr/",
+   "stranica": 86,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-des-ponts-et-chaussees-sve",
+   "naziv": "École nationale des ponts et chaussées",
+   "web": "https://ecoledesponts.fr/",
+   "stranica": 97,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-d-architecture-de-versailles-sve",
+   "naziv": "École Nationale Supérieure d'Architecture de Versailles",
+   "web": "https://www.versailles.archi.fr/",
+   "stranica": 98,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-grenoble-alpes-sve",
+   "naziv": "Université Grenoble Alpes",
+   "web": "https://www.univ-grenoble-alpes.fr/",
+   "stranica": 587,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-des-mines-de-nancy-sve",
+   "naziv": "École Nationale Supérieure des Mines de Nancy",
+   "web": "https://www.mines-nancy.univ-lorraine.fr/",
+   "stranica": 111,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-institut-protestant-de-theologie-sve",
+   "naziv": "Institut Protestant de Théologie",
+   "web": "https://ipt-edu.fr/",
+   "stranica": 2,
+   "zapreka": "certifikat",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-pole-leonard-de-vinci-sve",
+   "naziv": "Pôle Léonard de Vinci",
+   "web": "https://www.devinci.fr/",
+   "stranica": 190,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-institut-catholique-d-etudes-superieures-sve",
+   "naziv": "Institut catholique d’études supérieures",
+   "web": "https://ices.fr/",
+   "stranica": 178,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-superieure-des-agricultures-sve",
+   "naziv": "École supérieure des agricultures",
+   "web": "https://www.groupe-esa.com/",
+   "stranica": 116,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-ecole-superieure-des-agricultures-faq",
+   "naziv": "Ecole Supérieure d'Agricultures",
+   "web": "https://faq.groupe-esa.com/",
+   "stranica": 77,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-eklore-ed-school-of-management-sve",
+   "naziv": "éklore-ed School of Management",
+   "web": "https://www.esc-pau.fr/",
+   "stranica": 2,
+   "zapreka": "tunnel error: unsuccessful",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-brest-business-school-sve",
+   "naziv": "Brest Business School",
+   "web": "https://brest-bs.com/",
+   "stranica": 100,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-tours-sve",
+   "naziv": "Université de Tours",
+   "web": "https://www.univ-tours.fr/",
+   "stranica": 807,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://lettres.univ-tours.fr/medias/fichier/livret-guide-stage-l3-et-m1-20182019_1546518868560-pdf?ID_FICHE=31273&INLINE=FALSE",
+     "naslov": "rapport de stage rapport de stage - 439 Ko, PDF",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "fad0df5b552b73382f94b00a7ed53db9be6bd0672e07a95fc889862cc0ece508"
+    },
+    {
+     "url": "https://lettres.univ-tours.fr/medias/fichier/guide-de-redaction-memoire-de-m2_1546518753042-pdf?ID_FICHE=31273&INLINE=FALSE",
+     "naslov": "mémoire de fin d'études mémoire de fin d'études - 801 Ko, PDF",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "e84a2584e8fe74ac08603d494505a80f58ceaefb57aaf904ef8636c471220e9c"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "fr-universite-de-tours-droit",
+   "naziv": "Faculté de Droit - Bienvenue",
+   "web": "https://droit.univ-tours.fr/",
+   "stranica": 116,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-tours-med",
+   "naziv": "Faculté de médecine - Bienvenue à la Faculté de Médecine",
+   "web": "https://med.univ-tours.fr/",
+   "stranica": 102,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://med.univ-tours.fr/medias/fichier/guide-presentation-these_1654760248095-pdf?INLINE=FALSE",
+     "naslov": "guide-presentation-these_1654760248095-pdf",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "701a4ce3d4e340d5ea67bad3c809ca469044ad41e6e1205b3ddcfcfaf90e7b60"
+    },
+    {
+     "url": "https://med.univ-tours.fr/medias/fichier/guide-pour-la-redaction-et-la-presentation-des-theses-mesri-2007_1780315713100-pdf?ID_FICHE=603044&INLINE=FALSE",
+     "naslov": "Télécharger ici Télécharger ici - 500 Ko, PDF",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "01951a33c46adf39c0c51696758b42c744fb87cdaece808fe653fcd1c608bbc5"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "fr-universite-de-tours-pharma",
+   "naziv": "Faculté de pharmacie - Accueil - Faculté de Pharmacie",
+   "web": "https://pharma.univ-tours.fr/",
+   "stranica": 97,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-institut-des-hautes-etudes-economiques-et-commerciales-sve",
+   "naziv": "Institut des Hautes Études Economiques et Commerciales",
+   "web": "https://www.inseec.com/",
+   "stranica": 89,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-d-architecture-et-de-paysage-de-l-sve",
+   "naziv": "École Nationale Supérieure d'Architecture et de Paysage de Lille",
+   "web": "https://www.lille.archi.fr/",
+   "stranica": 164,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-d-ingenieurs-de-brest-sve",
+   "naziv": "École nationale d'ingénieurs de Brest",
+   "web": "https://www.enib.fr/",
+   "stranica": 87,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-haute-ecole-des-arts-du-rhin-sve",
+   "naziv": "Haute École des Arts du Rhin",
+   "web": "https://www.hear.fr/",
+   "stranica": 86,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-institut-superieur-des-beaux-arts-de-besancon-sve",
+   "naziv": "Institut Supérieur des Beaux-arts de Besançon",
+   "web": "https://www.isba-besancon.fr/",
+   "stranica": 118,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-institut-national-universitaire-jean-francois-champollion-sve",
+   "naziv": "Institut National Universitaire Jean-François Champollion",
+   "web": "https://www.univ-jfc.fr/",
+   "stranica": 266,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-de-techniques-avancees-sve",
+   "naziv": "École Nationale Supérieure de Techniques Avancées",
+   "web": "https://www.ensta.fr/",
+   "stranica": 89,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-jean-monnet-sve",
+   "naziv": "Université Jean Monnet",
+   "web": "https://www.univ-st-etienne.fr/",
+   "stranica": 151,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.univ-st-etienne.fr/_attachment/les-inscriptions-en-doctorat-2015-2016/Charte%20du%20Doctorat%20UJM%20sign%C3%A9e%20pr%C3%A9sident.pdf?download=true",
+     "naslov": "Charte du Doctorat de l’Université de Saint-Etienne",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [
+      2015
+     ],
+     "sha256": "417010846d1412e8c4a3e763a38a71f029ffca44aece8d3eca635d5c885f554b",
+     "sken": true
+    }
+   ],
+   "stanje": "sken"
+  },
+  {
+   "id": "fr-universite-jean-monnet-se2",
+   "naziv": "Saint-Etienne School of Economics",
+   "web": "https://se2.univ-st-etienne.fr/",
+   "stranica": 63,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-conservatoire-national-superieur-de-musique-et-de-danse-de-p-sve",
+   "naziv": "Conservatoire national supérieur de musique et de danse de Paris",
+   "web": "https://www.conservatoiredeparis.fr/",
+   "stranica": 111,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://larevue.conservatoiredeparis.fr/index.php?id=2334",
+     "naslov": "Bossa Nova de Franck Bedrossian, l’électronique comme modèle",
+     "format": "html",
+     "oblik": [
+      "font",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "41b1f749a99597a3d601a390fc1980b006d1c1ebf38726f2f529770d755a68a1"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "fr-imt-atlantique-sve",
+   "naziv": "IMT Atlantique",
+   "web": "https://www.imt-atlantique.fr/",
+   "stranica": 95,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-observatoire-des-sciences-de-la-terre-sve",
+   "naziv": "École & Observatoire des Sciences de la Terre",
+   "web": "https://eost.unistra.fr/",
+   "stranica": 87,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-navale-sve",
+   "naziv": "École Navale",
+   "web": "https://www.ecole-navale.fr/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-emso-france-sve",
+   "naziv": "EMSO-France",
+   "web": "https://www.emso-fr.org/",
+   "stranica": 54,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-de-formation-professionnelle-des-barreaux-de-la-cour-d-sve",
+   "naziv": "École de Formation Professionnelle des Barreaux de la Cour d'Appel de Paris",
+   "web": "https://www.efb.fr/",
+   "stranica": 112,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-institut-national-polytechnique-de-toulouse-sve",
+   "naziv": "Institut National Polytechnique de Toulouse",
+   "web": "https://www.inp-toulouse.fr/",
+   "stranica": 199,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-superieure-de-commerce-de-toulouse-sve",
+   "naziv": "École Supérieure de Commerce de Toulouse",
+   "web": "https://www.tbs-education.com/",
+   "stranica": 96,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-institut-superieur-de-gestion-sve",
+   "naziv": "Institut Superieur de Gestion",
+   "web": "https://www.isg.fr/",
+   "stranica": 75,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-aix-marseille-universite-sve",
+   "naziv": "Aix-Marseille Université",
+   "web": "https://www.univ-amu.fr/",
+   "stranica": 874,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-aix-marseille-universite-ejcam",
+   "naziv": "Ecole de journalisme et de Communication d'Aix Marseille - AMU",
+   "web": "https://ejcam.univ-amu.fr/",
+   "stranica": 98,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-aix-marseille-universite-facdedroit",
+   "naziv": "Faculté de Droit et de Science Politique - Aix Marseille Université",
+   "web": "https://facdedroit.univ-amu.fr/",
+   "stranica": 96,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-aix-marseille-universite-sciences",
+   "naziv": "Faculté des Sciences AMU - Aix-Marseille Université",
+   "web": "https://sciences.univ-amu.fr/",
+   "stranica": 105,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-aix-marseille-universite-smpm",
+   "naziv": "Faculté des Sciences Médicales et Paramédicales - Aix-Marseille Université",
+   "web": "https://smpm.univ-amu.fr/",
+   "stranica": 83,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-skema-business-school-sve",
+   "naziv": "SKEMA Business School",
+   "web": "https://www.skema.edu/",
+   "stranica": 2,
+   "zapreka": "zastita od robota",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-skema-business-school-sps",
+   "naziv": "School of Professional Studies",
+   "web": "https://sps.skema.edu/",
+   "stranica": 2,
+   "zapreka": "zastita od robota",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-ensa-dijon-sve",
+   "naziv": "ENSA Dijon",
+   "web": "https://www.ensad-dijon.fr/",
+   "stranica": 80,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-bretagne-occidentale-sve",
+   "naziv": "Université de Bretagne Occidentale",
+   "web": "https://www.univ-brest.fr/",
+   "stranica": 206,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://formations.univ-brest.fr/plugins/childcoursepdf/odf/_content/generate-childpdf/course-redaction-et-presentation-d-un-memoire-fr-fr.pdf?contentId=courseContent://d7a6d32c-e3fb-495d-839b-6b0d36995863",
+     "naslov": "course-redaction-et-presentation-d-un-memoire-fr-fr.pdf",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "66bf822a6836f183a532753df35222c383e3fbe70fac0b3f540ef5982d3dc895",
+     "sken": true
+    },
+    {
+     "url": "https://formations.univ-brest.fr/plugins/childcoursepdf/odf/_content/generate-childpdf/course-presentation-d-un-memoire-fr-fr.pdf?contentId=courseContent://e38c00a9-c821-4451-9cd9-d2c8123b0e27",
+     "naslov": "course-presentation-d-un-memoire-fr-fr.pdf",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "2513d8d5d1faa85ae661583e7cb09c14beb4ca8ab9759b5917602e31b8a90324",
+     "sken": true
+    },
+    {
+     "url": "https://formations.univ-brest.fr/plugins/childcoursepdf/odf/_content/generate-childpdf/course-presentation-d-un-memoire-2-fr-fr.pdf?contentId=courseContent://de0483e8-7191-4009-9953-cb762cb141e8",
+     "naslov": "course-presentation-d-un-memoire-2-fr-fr.pdf",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "2589aff0b178139edeee0681917669f83451e172bb9cf885ec145c50e28a4e81",
+     "sken": true
+    }
+   ],
+   "stanje": "sken"
+  },
+  {
+   "id": "fr-ecole-superieure-d-ingenieurs-des-travaux-de-la-construction-2-sve",
+   "naziv": "École supérieure d'ingénieurs des travaux de la construction de Paris",
+   "web": "https://www.esitc-paris.fr/",
+   "stranica": 165,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-superieure-de-commerce-de-montpellier-sve",
+   "naziv": "École Supérieure de Commerce de Montpellier",
+   "web": "https://www.mbs-education.com/",
+   "stranica": 53,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-rubika-sve",
+   "naziv": "Rubika",
+   "web": "https://rubika-edu.com/",
+   "stranica": 77,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-des-ingenieurs-de-la-ville-de-paris-sve",
+   "naziv": "École des Ingénieurs de la Ville de Paris",
+   "web": "https://www.eivp-paris.fr/",
+   "stranica": 92,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-pour-l-informatique-et-les-nouvelles-technologies-sve",
+   "naziv": "École pour l'informatique et les nouvelles technologies",
+   "web": "https://international.epitech.eu/",
+   "stranica": 126,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-centre-technique-du-livre-de-l-enseignement-superieur-sve",
+   "naziv": "Centre technique du livre de l'enseignement supérieur",
+   "web": "https://www.ctles.fr/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-de-formation-de-l-enseignement-ag-sve",
+   "naziv": "École Nationale Supérieure de Formation de l’Enseignement Agricole",
+   "web": "https://www.ensfea.fr/",
+   "stranica": 185,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-de-la-magistrature-sve",
+   "naziv": "École Nationale de la Magistrature",
+   "web": "https://www.enm.justice.fr/",
+   "stranica": 49,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-perpignan-sve",
+   "naziv": "Université de Perpignan",
+   "web": "https://www.univ-perp.fr/",
+   "stranica": 401,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-d-enseignement-superieur-d-art-de-bordeaux-sve",
+   "naziv": "École d'Enseignement Supérieur d'Art de Bordeaux",
+   "web": "https://www.ebabx.fr/",
+   "stranica": 34,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-agronomique-de-toulouse-sve",
+   "naziv": "École Nationale Supérieure Agronomique de Toulouse",
+   "web": "https://www.ensat.fr/",
+   "stranica": 92,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-epf-ecole-d-ingenieurs-sve",
+   "naziv": "EPF - École d'ingénieurs",
+   "web": "https://www.epf.fr/",
+   "stranica": 81,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-d-architecture-de-paris-la-villet-sve",
+   "naziv": "École Nationale Supérieure d'Architecture de Paris-La Villette",
+   "web": "https://www.paris-lavillette.archi.fr/",
+   "stranica": 68,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-imt-mines-ales-sve",
+   "naziv": "IMT Mines Alès",
+   "web": "https://www.imt-mines-ales.fr/",
+   "stranica": 109,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-european-international-university-sve",
+   "naziv": "European International University",
+   "web": "https://eiu.ac/",
+   "stranica": 223,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-instituts-universitaires-de-technologie-sve",
+   "naziv": "Instituts Universitaires de Technologie",
+   "web": "https://www.iut.fr/",
+   "stranica": 80,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-institute-for-advanced-study-in-toulouse-sve",
+   "naziv": "Institute for Advanced Study in Toulouse",
+   "web": "https://www.iast.fr/",
+   "stranica": 2,
+   "zapreka": "stream error received: unspecific protocol error detected",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-ecole-de-commerce-et-de-management-a-paris-sve",
+   "naziv": "Ecole de Commerce et de Management à Paris",
+   "web": "https://www.emlv.fr/",
+   "stranica": 66,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-nantes-universite-sve",
+   "naziv": "Nantes Université",
+   "web": "https://www.univ-nantes.fr/",
+   "stranica": 746,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://odontologie.univ-nantes.fr/medias/fichier/presentation-generale-de-la-these-2022_1661850934405-pdf?ID_FICHE=1557540&INLINE=FALSE",
+     "naslov": "1. Présentation générale de la thèse 1. Présentation générale de la thèse - 46 Ko, PDF",
+     "format": "pdf",
+     "oblik": [
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "c4ee56d1acea289ba20f1c65a3a65d0efae3751037317f21d9e6c6c0e499c229"
+    },
+    {
+     "url": "https://odontologie.univ-nantes.fr/medias/fichier/1-these-presentation-bibliographie-sept2022_1674208754122-pdf?ID_FICHE=1557540&INLINE=FALSE",
+     "naslov": "3. Rédaction de la bibliographie 3. Rédaction de la bibliographie - 220 Ko, PDF",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "742eb1072c51cda6ac9345e712539c276a8437df028bf272c43d81ecf5493835"
+    },
+    {
+     "url": "https://inspe.univ-nantes.fr/medias/fichier/feuille-de-style-memoire-2022_1642672398259-docx?ID_FICHE=1496777&INLINE=FALSE",
+     "naslov": "Télécharger une fiche de style de mémoire (.doc) Télécharger une fiche de style de mémoire (.doc) - 89 Ko, DOCX",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "citiranje"
+     ],
+     "godine": [],
+     "sha256": "73dc82a00482c76eb55c95c93ab1134fba729fa4ec172e2d48ddb066d8b52b73"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "fr-ecole-superieure-de-commerce-international-sve",
+   "naziv": "École supérieure de commerce international",
+   "web": "https://esci-paris.eu/",
+   "stranica": 96,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-edc-paris-business-school-sve",
+   "naziv": "EDC Paris Business School",
+   "web": "https://www.edcparis.edu/",
+   "stranica": 95,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-college-de-physique-et-de-philosophie-sve",
+   "naziv": "Collège de Physique et de Philosophie",
+   "web": "https://www.cphi2.org/",
+   "stranica": 23,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-d-architecture-de-nancy-sve",
+   "naziv": "École Nationale Supérieure d'Architecture de Nancy",
+   "web": "https://www.nancy.archi.fr/",
+   "stranica": 31,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-d-architecture-de-nancy-eraform",
+   "naziv": "Come and study at the Nancy school of architecture",
+   "web": "https://eraform.nancy.archi.fr/",
+   "stranica": 6,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-d-ingenieurs-en-genie-des-systemes-industriels-sve",
+   "naziv": "Ecole d'ingénieurs en génie des systèmes industriels",
+   "web": "https://www.eigsi.fr/",
+   "stranica": 64,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecam-rennes-louis-de-broglie-sve",
+   "naziv": "ECAM Rennes Louis de Broglie",
+   "web": "https://www.ecam-rennes.fr/",
+   "stranica": 85,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-international-school-of-management-sve",
+   "naziv": "International School of Management",
+   "web": "https://www.ism.edu/",
+   "stranica": 69,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-institut-universitaire-de-recherche-clinique-sve",
+   "naziv": "Institut Universitaire de Recherche Clinique",
+   "web": "https://www.iurc.montp.inserm.fr/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-ecole-pratique-de-service-social-sve",
+   "naziv": "École pratique de service social",
+   "web": "https://epss.fr/",
+   "stranica": 74,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-veterinaire-de-toulouse-sve",
+   "naziv": "École Nationale Vétérinaire de Toulouse",
+   "web": "https://envt.fr/",
+   "stranica": 104,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-versailles-saint-quentin-en-yvelines-sve",
+   "naziv": "Université de Versailles Saint-Quentin-en-Yvelines",
+   "web": "https://www.uvsq.fr/",
+   "stranica": 388,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-versailles-saint-quentin-en-yvelines-facdroit-sciencepo",
+   "naziv": "Faculté de droit et de science politique (DSP)",
+   "web": "https://www.facdroit-sciencepo.uvsq.fr/",
+   "stranica": 111,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-versailles-saint-quentin-en-yvelines-ilv",
+   "naziv": "UFR des Sciences",
+   "web": "https://www.ilv.uvsq.fr/",
+   "stranica": 95,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-versailles-saint-quentin-en-yvelines-sante",
+   "naziv": "UFR Simone Veil - santé",
+   "web": "https://www.sante.uvsq.fr/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.sante.uvsq.fr/medias/fichier/guide-des-theses-ufr-simone-veil-sante-juillet-2026_1790158563462-pdf?ID_FICHE=288070&INLINE=FALSE",
+     "naslov": "Télécharger ( guide-des-theses-ufr-simone-veil-sante-juillet-2026_1790158563462-pdf?ID_FICHE=288070&INLINE=FALSE )",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "3a1478f9573025786c40829c681c1f52e84ff5a115886dd7d2bad9b4d97633d5"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "fr-universite-de-versailles-saint-quentin-en-yvelines-sciences-sociales",
+   "naziv": "UFR des sciences sociales",
+   "web": "https://www.sciences-sociales.uvsq.fr/",
+   "stranica": 95,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-centrale-de-nantes-sve",
+   "naziv": "École Centrale de Nantes",
+   "web": "https://www.ec-nantes.fr/",
+   "stranica": 192,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-rouen-normandie-sve",
+   "naziv": "Université de Rouen Normandie",
+   "web": "https://www.univ-rouen.fr/",
+   "stranica": 730,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-superieure-d-art-et-design-toulon-provence-mediterrane-sve",
+   "naziv": "Ecole supérieure d'Art et Design Toulon Provence Méditerranée",
+   "web": "https://www.esadtpm.fr/",
+   "stranica": 99,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-superieure-d-art-et-design-toulon-provence-mediterrane-ecole-art-aix",
+   "naziv": "École Supérieure d’Art d’Aix-en-Provence",
+   "web": "http://www.ecole-art-aix.fr/",
+   "stranica": 4,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-ecole-superieure-d-art-et-design-toulon-provence-mediterrane-esaavignon",
+   "naziv": "École Supérieure d’Art d’Avignon",
+   "web": "http://www.esaavignon.fr/",
+   "stranica": 78,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-superieure-d-art-et-design-toulon-provence-mediterrane-esadmm",
+   "naziv": "École Supérieure d’Art et de Design de Marseille Méditerranée",
+   "web": "http://www.esadmm.fr/",
+   "stranica": 67,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-bordeaux-montaigne-sve",
+   "naziv": "Université Bordeaux Montaigne",
+   "web": "https://www.u-bordeaux-montaigne.fr/",
+   "stranica": 338,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-bordeaux-montaigne-annuaire",
+   "naziv": "UFR Humanités",
+   "web": "https://annuaire.u-bordeaux-montaigne.fr/",
+   "stranica": 2,
+   "zapreka": "certifikat",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-de-l-electronique-et-de-ses-appli-sve",
+   "naziv": "École Nationale Supérieure de l'Électronique et de ses Applications",
+   "web": "https://www.ensea.fr/",
+   "stranica": 118,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-des-sciences-geographiques-sve",
+   "naziv": "Ecole Nationale des Sciences Géographiques",
+   "web": "https://ensg.eu/",
+   "stranica": 103,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-institut-agro-montpellier-sve",
+   "naziv": "Institut Agro Montpellier",
+   "web": "https://www.institut-agro-montpellier.fr/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-laboratoire-metis-sve",
+   "naziv": "Laboratoire Métis",
+   "web": "https://www.em-normandie.com/",
+   "stranica": 171,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-lumiere-lyon-2-sve",
+   "naziv": "Université Lumière Lyon 2",
+   "web": "https://www.univ-lyon2.fr/",
+   "stranica": 256,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://lesla.univ-lyon2.fr/medias/fichier/guide-me-thodologique-me-moire-master-scene-2023-2026_1761659625109-pdf",
+     "naslov": "Guide méthodologique mémoire Master SCENE 2023-2026.pdf Fichier PDF , 627 Ko",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "db557d9b9e31703fc669c0cf938235bbed94ffe2b96fac95eeb4a3b5c28d4b1c"
+    },
+    {
+     "url": "https://lesla.univ-lyon2.fr/medias/fichier/guide-du-memoire-de-recherche-en-master-cinema-et-audiovisuel-2022-2026_1779867950801-pdf",
+     "naslov": "Guide du mémoire de recherche en Master cinéma et audiovisuel. 2022-2026.pdf Fichier PDF , 393 Ko",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "67c07de70bcad638502b3f642cd3f8fd1c18077aa192f969d6ff2061f5a47baa"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "fr-universite-lumiere-lyon-2-droit",
+   "naziv": "UFR de Sciences Économiques et de Gestion",
+   "web": "https://droit.univ-lyon2.fr/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-lumiere-lyon-2-lce",
+   "naziv": "UFR des Langues",
+   "web": "https://lce.univ-lyon2.fr/",
+   "stranica": 97,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-normale-superieure-de-rennes-sve",
+   "naziv": "École Normale Supérieure de Rennes",
+   "web": "https://www.ens-rennes.fr/",
+   "stranica": 525,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.ens-rennes.fr/medias/fichier/2025-portfolio-cdsn-web_1787323622280-pdf?INLINE=FALSE",
+     "naslov": "2025-portfolio-cdsn-web_1787323622280-pdf",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "9f2b1db3a29677a7e9fe1968b33ed1168cde90595295d0a3e408a33e370ac07a"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-de-chimie-de-montpellier-sve",
+   "naziv": "École Nationale Supérieure de Chimie de Montpellier",
+   "web": "https://www.enscm.fr/",
+   "stranica": 75,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-conservatoire-national-superieur-de-musique-et-de-danse-de-l-sve",
+   "naziv": "Conservatoire national supérieur de musique et de danse de Lyon",
+   "web": "https://www.cnsmd-lyon.fr/",
+   "stranica": 86,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-speciale-d-architecture-sve",
+   "naziv": "École spéciale d'architecture",
+   "web": "https://www.esa-paris.fr/",
+   "stranica": 118,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-international-executive-school-sve",
+   "naziv": "International Executive School",
+   "web": "https://ies.education/",
+   "stranica": 38,
+   "zapreka": "trazi preglednik",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-institut-superieur-des-sciences-techniques-et-economie-comme-sve",
+   "naziv": "Institut supérieur des sciences, techniques et économie commerciales",
+   "web": "https://istec.fr/",
+   "stranica": 85,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-polytech-nice-sophia-sve",
+   "naziv": "Polytech Nice Sophia",
+   "web": "https://polytech.univ-cotedazur.fr/",
+   "stranica": 88,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-d-architecture-paris-val-de-seine-sve",
+   "naziv": "École Nationale Supérieure d'Architecture Paris-Val de Seine",
+   "web": "https://www.paris-valdeseine.archi.fr/",
+   "stranica": 33,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-dsti-school-of-engineering-sve",
+   "naziv": "DSTI School of Engineering",
+   "web": "https://dsti.school/",
+   "stranica": 129,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-iut-henri-poincare-de-longwy-sve",
+   "naziv": "IUT Henri Poincaré de Longwy",
+   "web": "https://iut-longwy.univ-lorraine.fr/",
+   "stranica": 58,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-gustave-eiffel-sve",
+   "naziv": "Université Gustave Eiffel",
+   "web": "https://www.univ-gustave-eiffel.fr/",
+   "stranica": 358,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.univ-gustave-eiffel.fr/fileadmin/redaction/2_recherche-expertise/2.4_politique-doctorale/ED-VTT/SOUTENANCE/PROCEDURE/UGE_guide-redaction-these-1.pdf",
+     "naslov": "UGE - Guide de rédaction des thèses",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "7f9ea71ced1f5dd1c6a9380506b70be7ee83df44e82e38240b8255a108152b1d"
+    },
+    {
+     "url": "https://www.univ-gustave-eiffel.fr/fileadmin/redaction/2_recherche-expertise/2.4_politique-doctorale/ED-MSTIC/Charte_ontologie_doctorat.pdf",
+     "naslov": "Charte de déontologie",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "margine"
+     ],
+     "godine": [],
+     "sha256": "b0a64d72bb796f9200af55bf0abbad068055cf32a8dff20d15a727842a6c0667"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "fr-ecole-superieure-du-bois-sve",
+   "naziv": "École Supérieure du Bois",
+   "web": "https://www.ecoledubois.com/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-communaute-d-universites-et-etablissements-de-toulouse-sve",
+   "naziv": "Communauté d'universités et établissements de Toulouse",
+   "web": "https://www.univ-toulouse.fr/",
+   "stranica": 610,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-paris-saclay-sve",
+   "naziv": "Université Paris-Saclay",
+   "web": "https://www.universite-paris-saclay.fr/",
+   "stranica": 483,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-paris-saclay-faculte-sciences-sport",
+   "naziv": "Faculté des Sciences du Sport",
+   "web": "https://www.faculte-sciences-sport.universite-paris-saclay.fr/",
+   "stranica": 85,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-paris-saclay-jm",
+   "naziv": "Faculté de Droit Economie Management",
+   "web": "https://www.jm.universite-paris-saclay.fr/",
+   "stranica": 83,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-paris-saclay-medecine",
+   "naziv": "Faculté de Médecine",
+   "web": "https://www.medecine.universite-paris-saclay.fr/",
+   "stranica": 89,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-paris-saclay-pharmacie",
+   "naziv": "Faculté de Pharmacie",
+   "web": "https://www.pharmacie.universite-paris-saclay.fr/",
+   "stranica": 84,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-paris-saclay-sciences",
+   "naziv": "Faculté des Sciences",
+   "web": "https://www.sciences.universite-paris-saclay.fr/",
+   "stranica": 96,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-institut-superieur-d-agriculture-rhone-alpes-sve",
+   "naziv": "Institut Supérieur d'Agriculture Rhône-Alpes",
+   "web": "https://www.isara.fr/",
+   "stranica": 68,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-sorbonne-nouvelle-sve",
+   "naziv": "Université Sorbonne Nouvelle",
+   "web": "https://www.univ-paris3.fr/",
+   "stranica": 393,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.dbu.univ-paris3.fr/images/DBU/Depot_these/modele6.pdf",
+     "naslov": "modèle",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "26fc179ce8816878b965ffb8d278eb46f7162bb0f5dc6d04c1d768cd08b8e7df"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "fr-universite-sorbonne-nouvelle-nation",
+   "naziv": "UFR Littérature, Linguistique, Didactique",
+   "web": "https://nation.sorbonne-nouvelle.fr/",
+   "stranica": 35,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-sorbonne-nouvelle-planning",
+   "naziv": "UFR Arts & Médias",
+   "web": "https://planning.univ-paris3.fr/",
+   "stranica": 5,
+   "zapreka": "certifikat",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-institut-universitaire-de-technologie-de-dijon-auxerre-sve",
+   "naziv": "Institut Universitaire de Technologie de Dijon/Auxerre",
+   "web": "https://iutdijon.u-bourgogne.fr/",
+   "stranica": 110,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-espci-paris-sve",
+   "naziv": "ESPCI Paris",
+   "web": "https://www.espci.psl.eu/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-universite-nantes-angers-le-mans-sve",
+   "naziv": "Université Nantes Angers Le Mans",
+   "web": "https://www.lunam.fr/",
+   "stranica": 2,
+   "zapreka": "tunnel error: unsuccessful",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-centrale-mediterranee-sve",
+   "naziv": "Centrale Méditerranée",
+   "web": "https://www.centrale-mediterranee.fr/",
+   "stranica": 75,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-superieure-de-commerce-de-paris-sve",
+   "naziv": "École Supérieure de Commerce de Paris",
+   "web": "https://escp.eu/",
+   "stranica": 113,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-insa-hauts-de-france-sve",
+   "naziv": "INSA Hauts-de-France",
+   "web": "https://www.insa-hautsdefrance.fr/",
+   "stranica": 92,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-de-chimie-de-lille-sve",
+   "naziv": "École Nationale Supérieure de Chimie de Lille",
+   "web": "https://www.ensc-lille.fr/",
+   "stranica": 79,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-hec-paris-sve",
+   "naziv": "HEC Paris",
+   "web": "https://www.hec.edu/",
+   "stranica": 98,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-hesam-universite-sve",
+   "naziv": "HESAM Université",
+   "web": "https://www.hesam.eu/",
+   "stranica": 2,
+   "zapreka": "tunnel error: unsuccessful",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-european-business-school-paris-sve",
+   "naziv": "European Business School Paris",
+   "web": "https://www.ebs-paris.fr/",
+   "stranica": 3,
+   "zapreka": "HTTP 403",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-imt-nord-europe-sve",
+   "naziv": "IMT Nord Europe",
+   "web": "https://imt-nord-europe.fr/",
+   "stranica": 86,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-institut-polytechnique-de-paris-sve",
+   "naziv": "Institut Polytechnique de Paris",
+   "web": "https://www.ip-paris.fr/",
+   "stranica": 167,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-institut-catholique-de-paris-sve",
+   "naziv": "Institut catholique de paris",
+   "web": "https://www.icp.fr/",
+   "stranica": 121,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-cy-cergy-paris-universite-sve",
+   "naziv": "CY Cergy Paris Université",
+   "web": "https://www.cyu.fr/",
+   "stranica": 581,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://collegedoct.cyu.fr/medias/fichier/cy-re-guide-doctorat-26-27-bis-copie_1793292727000-pdf?ID_FICHE=488&INLINE=FALSE",
+     "naslov": "- 7 Mo, PDF",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "margine"
+     ],
+     "godine": [],
+     "sha256": "980d4a1f39e09dbe12f15b1fa66244ba7e2c04ab007a529f7fad559be362d0a5"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-maritime-sve",
+   "naziv": "École Nationale Supérieure Maritime",
+   "web": "https://www.supmaritime.fr/",
+   "stranica": 86,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-d-arts-de-paris-cergy-sve",
+   "naziv": "École nationale supérieure d'arts de Paris-Cergy",
+   "web": "https://www.ensapc.fr/",
+   "stranica": 77,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-summit-sve",
+   "naziv": "SUMMIT",
+   "web": "https://summit.sorbonne-universite.fr/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-institut-de-l-universite-de-londres-a-paris-sve",
+   "naziv": "Institut de l'Université de Londres à Paris",
+   "web": "https://ulip.london.ac.uk/",
+   "stranica": 15,
+   "zapreka": "connection closed before message completed",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-ecole-pratique-des-hautes-etudes-sve",
+   "naziv": "École Pratique des Hautes Études",
+   "web": "https://www.ephe.psl.eu/",
+   "stranica": 97,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.ephe.psl.eu/sites/default/files/inline-files/presentation_et_format_theses_ephe-psl%281%29.pdf",
+     "naslov": "Présentation et format des thèses EPHE – PSL presentation_et_format_theses_ephe-psl(1).pdf",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "d8740090212fb05ec6ba7f4b10bd39d13a90fb06ed46d43bc18e9a2bd1b78ae8"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "fr-institut-francais-de-la-mode-sve",
+   "naziv": "Institut français de la mode",
+   "web": "https://www.ifmparis.fr/",
+   "stranica": 105,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-d-administration-penitentiaire-sve",
+   "naziv": "École Nationale d'Administration Pénitentiaire",
+   "web": "https://www.enap.justice.fr/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-superieure-d-art-du-nord-pas-de-calais-sve",
+   "naziv": "École Supérieure d'Art du Nord-Pas-de-Calais",
+   "web": "https://www.esa-n.info/",
+   "stranica": 99,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ferrandi-paris-sve",
+   "naziv": "FERRANDI Paris",
+   "web": "https://www.ferrandi-paris.fr/",
+   "stranica": 2,
+   "zapreka": "certifikat",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-universite-de-technologie-tarbes-occitanie-pyrenees-sve",
+   "naziv": "Université de Technologie Tarbes Occitanie Pyrénées",
+   "web": "https://www.uttop.fr/",
+   "stranica": 21,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-marie-et-louis-pasteur-sve",
+   "naziv": "Université Marie et Louis Pasteur",
+   "web": "https://www.umlp.fr/",
+   "stranica": 568,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://bu.umlp.fr/wp-content/uploads/2023/12/Guide-de-redaction-des-memoires.pdf",
+     "naslov": "BU Santé – Guide de rédaction des mémoires",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "c3268c4787e28cd5b5391f1da1009101ca8f9edf0527e179cc85b782c66b6bf5"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "fr-ecole-superieure-d-art-et-de-design-de-reims-sve",
+   "naziv": "École Supérieure d'Art et de Design de Reims",
+   "web": "https://esad-reims.fr/",
+   "stranica": 98,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-des-avocats-rhone-alpes-sve",
+   "naziv": "École des Avocats Rhône-Alpes",
+   "web": "https://www.edara.fr/",
+   "stranica": 85,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-d-architecture-de-clermont-ferran-sve",
+   "naziv": "École Nationale Supérieure d'Architecture de Clermont-Ferrand",
+   "web": "https://www.clermont-fd.archi.fr/",
+   "stranica": 83,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-superieure-des-geometres-et-topographes-sve",
+   "naziv": "École Supérieure des Géomètres et Topographes",
+   "web": "https://www.esgt.cnam.fr/",
+   "stranica": 67,
+   "zapreka": "isteklo vrijeme",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-universite-de-bretagne-sud-sve",
+   "naziv": "Université de Bretagne Sud",
+   "web": "https://www.univ-ubs.fr/",
+   "stranica": 637,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-institut-libre-d-education-physique-superieur-sve",
+   "naziv": "Institut Libre d'Education Physique Supérieur",
+   "web": "https://ileps.fr/",
+   "stranica": 137,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-d-architecture-de-bretagne-sve",
+   "naziv": "École Nationale Supérieure d'Architecture de Bretagne",
+   "web": "https://www.rennes.archi.fr/",
+   "stranica": 71,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-toulouse-jean-jaures-sve",
+   "naziv": "Université Toulouse - Jean Jaurès",
+   "web": "https://www.univ-tlse2.fr/",
+   "stranica": 372,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-savoie-mont-blanc-sve",
+   "naziv": "Université Savoie Mont Blanc",
+   "web": "https://www.univ-smb.fr/",
+   "stranica": 167,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-institut-superieur-europeen-de-gestion-sve",
+   "naziv": "Institut supérieur européen de gestion",
+   "web": "https://www.iseg.fr/",
+   "stranica": 73,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ingesup-sve",
+   "naziv": "Ingésup",
+   "web": "https://www.ingesup.com/",
+   "stranica": 94,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-institut-superieur-de-l-aeronautique-et-de-l-espace-isae-sup-sve",
+   "naziv": "Institut Supérieur de l'Aéronautique et de l'Espace (ISAE-SUPAERO)",
+   "web": "https://www.isae-supaero.fr/",
+   "stranica": 3,
+   "zapreka": "trazi preglednik",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-institut-d-economie-scientifique-et-de-gestion-sve",
+   "naziv": "Institut d'Economie Scientifique Et de Gestion",
+   "web": "https://www.ieseg.fr/",
+   "stranica": 405,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-institut-d-economie-scientifique-et-de-gestion-recruitment",
+   "naziv": "Une carrière unique - IÉSEG School of Management",
+   "web": "https://recruitment.ieseg.fr/",
+   "stranica": 18,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-superieure-d-art-pays-basque-sve",
+   "naziv": "École Supérieure d'Art Pays Basque",
+   "web": "https://www.esa-paysbasque.fr/",
+   "stranica": 5,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-veterinaire-d-alfort-sve",
+   "naziv": "École Nationale Vétérinaire d'Alfort",
+   "web": "https://www.vet-alfort.fr/",
+   "stranica": 103,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-haute-alsace-sve",
+   "naziv": "Université de Haute-Alsace",
+   "web": "https://www.uha.fr/",
+   "stranica": 2,
+   "zapreka": "certifikat",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-ecole-superieure-des-sciences-commerciales-d-angers-sve",
+   "naziv": "École Supérieure des Sciences Commerciales d’Angers",
+   "web": "https://www.essca.fr/",
+   "stranica": 234,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://fr.library.essca.fr/rediger-un-travail?qt-guide=3",
+     "naslov": "Rédiger un travail | Médiathèque en ligne",
+     "format": "html",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "af3bc43659c2e141a40947a8bc57e206b191bf873bff29f4b11088b5752a6867"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "fr-ecole-superieure-des-metiers-artistiques-sve",
+   "naziv": "École Supérieure des Metiers Artistiques",
+   "web": "https://www.esma-artistique.com/",
+   "stranica": 79,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-la-rochelle-universite-sve",
+   "naziv": "La Rochelle Université",
+   "web": "https://www.univ-larochelle.fr/",
+   "stranica": 84,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-esta-ecole-superieure-des-technologies-et-des-affaires-sve",
+   "naziv": "ESTA Ecole Supérieure des Technologies et des Affaires",
+   "web": "https://www.esta-groupe.fr/",
+   "stranica": 112,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-de-la-photographie-sve",
+   "naziv": "École nationale supérieure de la photographie",
+   "web": "https://www.ensp-arles.fr/",
+   "stranica": 91,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-superieure-du-commerce-exterieur-sve",
+   "naziv": "École Supérieure du Commerce Extérieur",
+   "web": "https://www.esce.fr/",
+   "stranica": 93,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-speciale-des-travaux-publics-sve",
+   "naziv": "École Spéciale des Travaux Publics",
+   "web": "https://www.estp.fr/",
+   "stranica": 3,
+   "zapreka": "HTTP 403",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-ecole-superieure-d-electronique-de-l-ouest-sve",
+   "naziv": "École Supérieure d'Électronique de l'Ouest",
+   "web": "https://eseo.fr/",
+   "stranica": 89,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-centre-national-des-uvres-universitaires-et-scolaires-sve",
+   "naziv": "Centre national des œuvres universitaires et scolaires",
+   "web": "https://www.lescrous.fr/",
+   "stranica": 3,
+   "zapreka": "trazi preglednik",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-ecole-nationale-des-sports-de-montagne-sve",
+   "naziv": "École nationale des sports de montagne",
+   "web": "https://www.ensm.sports.gouv.fr/",
+   "stranica": 93,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-esiee-it-sve",
+   "naziv": "ESIEE-IT",
+   "web": "https://www.esiee-it.fr/",
+   "stranica": 89,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-em-strasbourg-business-school-sve",
+   "naziv": "EM Strasbourg Business School",
+   "web": "https://www.em-strasbourg.com/",
+   "stranica": 84,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-paris-pantheon-assas-sve",
+   "naziv": "Université Paris-Panthéon-Assas",
+   "web": "https://www.assas-universite.fr/",
+   "stranica": 285,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-pour-l-informatique-et-les-techniques-avancees-sve",
+   "naziv": "École Pour l'Informatique et les Techniques Avancées",
+   "web": "https://www.epita.fr/",
+   "stranica": 181,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-superieure-d-art-et-design-le-havre-rouen-sve",
+   "naziv": "École supérieure d'art et design Le Havre-Rouen",
+   "web": "https://esadhar.fr/",
+   "stranica": 100,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-europeenne-superieure-d-art-de-bretagne-sve",
+   "naziv": "École Européenne Supérieure d'Art de Bretagne",
+   "web": "https://www.eesab.fr/",
+   "stranica": 3,
+   "zapreka": "trazi preglednik",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-ecole-superieure-d-ingenieurs-leonard-de-vinci-sve",
+   "naziv": "Ecole Supérieure d'Ingénieurs Léonard de Vinci",
+   "web": "https://www.esilv.fr/",
+   "stranica": 94,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-international-space-university-sve",
+   "naziv": "International Space University",
+   "web": "https://www.isunet.edu/",
+   "stranica": 3,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-builders-ecole-d-ingenieurs-sve",
+   "naziv": "Builders École d'ingénieurs",
+   "web": "https://builders-ingenieurs.fr/",
+   "stranica": 162,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-lorraine-sve",
+   "naziv": "Université de Lorraine",
+   "web": "https://www.univ-lorraine.fr/",
+   "stranica": 608,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-lorraine-fst",
+   "naziv": "Faculty of Science & Technology",
+   "web": "https://fst.univ-lorraine.fr/",
+   "stranica": 83,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-lorraine-iae-nancy",
+   "naziv": "IAE Nancy School of Management",
+   "web": "https://iae-nancy.univ-lorraine.fr/",
+   "stranica": 92,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-lorraine-iaemetz",
+   "naziv": "IAE Metz School of Management",
+   "web": "https://iaemetz.univ-lorraine.fr/",
+   "stranica": 55,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-lorraine-mim",
+   "naziv": "Accueil - UFR MIM",
+   "web": "https://mim.univ-lorraine.fr/",
+   "stranica": 60,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-paris-8-sve",
+   "naziv": "Université Paris 8",
+   "web": "https://www.univ-paris8.fr/",
+   "stranica": 2,
+   "zapreka": "isteklo vrijeme",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-esiee-paris-sve",
+   "naziv": "ESIEE Paris",
+   "web": "https://www.esiee.fr/",
+   "stranica": 84,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-institut-national-des-sciences-appliquees-de-rennes-sve",
+   "naziv": "Institut National des Sciences Appliquées de Rennes",
+   "web": "https://www.insa-rennes.fr/",
+   "stranica": 3,
+   "zapreka": "HTTP 403",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-universite-de-poitiers-sve",
+   "naziv": "Université de Poitiers",
+   "web": "https://www.univ-poitiers.fr/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-universite-de-technologie-de-compiegne-sve",
+   "naziv": "Université de Technologie de Compiègne",
+   "web": "https://www.utc.fr/",
+   "stranica": 87,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-institut-superieur-des-biotechnologies-de-paris-sve",
+   "naziv": "Institut Supérieur des Biotechnologies de Paris",
+   "web": "https://www.supbiotech.fr/",
+   "stranica": 98,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-d-angers-sve",
+   "naziv": "Université d'Angers",
+   "web": "https://www.univ-angers.fr/",
+   "stranica": 368,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-normale-superieure-de-lyon-sve",
+   "naziv": "École Normale Supérieure de Lyon",
+   "web": "https://www.ens-lyon.fr/",
+   "stranica": 3,
+   "zapreka": "HTTP 403",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-institut-national-des-sciences-appliquees-de-lyon-sve",
+   "naziv": "Institut National des Sciences Appliquées de Lyon",
+   "web": "https://www.insa-lyon.fr/",
+   "stranica": 1,
+   "zapreka": "HTTP 503",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-institut-polytechnique-des-sciences-avancees-sve",
+   "naziv": "Institut Polytechnique des Sciences Avancées",
+   "web": "https://www.ipsa.fr/",
+   "stranica": 54,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-corse-pascal-paoli-sve",
+   "naziv": "Université de Corse Pascal Paoli",
+   "web": "https://www.universita.corsica/",
+   "stranica": 487,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-corse-pascal-paoli-droit-sciencepo",
+   "naziv": "Faculté de Droit et de Science Politique",
+   "web": "https://droit-sciencepo.universita.corsica/",
+   "stranica": 21,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-corse-pascal-paoli-fst",
+   "naziv": "Faculté des Sciences, Techniques et Santé",
+   "web": "https://fst.universita.corsica/",
+   "stranica": 15,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-corse-pascal-paoli-paolitech",
+   "naziv": "École d’ingénieurs Paoli Tech",
+   "web": "https://paolitech.universita.corsica/",
+   "stranica": 21,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-institut-universitaire-de-technologie-de-rodez-sve",
+   "naziv": "Institut Universitaire de Technologie de Rodez",
+   "web": "https://www.iut-rodez.fr/",
+   "stranica": 87,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-montpellier-sve",
+   "naziv": "Université de Montpellier",
+   "web": "https://umontpellier.fr/",
+   "stranica": 746,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-montpellier-droit",
+   "naziv": "Faculté de droit et de science politique",
+   "web": "https://droit.edu.umontpellier.fr/",
+   "stranica": 88,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-montpellier-economie",
+   "naziv": "Faculté d’économie",
+   "web": "https://economie.edu.umontpellier.fr/",
+   "stranica": 97,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-montpellier-facmedecine",
+   "naziv": "Faculté de médecine",
+   "web": "https://facmedecine.umontpellier.fr/",
+   "stranica": 78,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://facmedecine.umontpellier.fr/wp-content/uploads/2022/07/Guide_redacteur_theses_juin2020_relu-1-1.doc",
+     "naslov": "Le guide du rédacteur de thèse",
+     "format": "word",
+     "oblik": [
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "def7e19d74ce10423b9fccc2141623275b5083a151d7f7af9678660af56ae3ba"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "fr-universite-de-montpellier-fde",
+   "naziv": "Faculté d’éducation",
+   "web": "https://fde.umontpellier.fr/",
+   "stranica": 75,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-montpellier-mines-ales",
+   "naziv": "École des Mines d’Alès (opens in a new window)",
+   "web": "http://www.mines-ales.fr/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-universite-de-montpellier-odontologie",
+   "naziv": "Faculté d’odontologie",
+   "web": "https://odontologie.edu.umontpellier.fr/",
+   "stranica": 82,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-montpellier-pharmacie",
+   "naziv": "Faculté de pharmacie",
+   "web": "https://pharmacie.edu.umontpellier.fr/",
+   "stranica": 94,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-montpellier-sciences",
+   "naziv": "Faculté des sciences",
+   "web": "https://sciences.edu.umontpellier.fr/",
+   "stranica": 86,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-montpellier-staps",
+   "naziv": "Faculté des sciences et techniques des activités physiques et sportives (STAPS)",
+   "web": "https://staps.edu.umontpellier.fr/",
+   "stranica": 85,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-groupe-sup-de-co-la-rochelle-sve",
+   "naziv": "Groupe Sup de Co La Rochelle",
+   "web": "https://www.excelia-group.com/",
+   "stranica": 203,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-groupe-sup-de-co-la-rochelle-business",
+   "naziv": "Major school of management, ranked as one of the best business schools in the world by the Financial Times.",
+   "web": "https://business.excelia-group.com/",
+   "stranica": 89,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-groupe-sup-de-co-la-rochelle-communication",
+   "naziv": "Ecole de communication",
+   "web": "https://communication.excelia-group.com/",
+   "stranica": 66,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-groupe-sup-de-co-la-rochelle-es",
+   "naziv": "Ecole de commerce, Ecole de tourisme, Ecole de communication...",
+   "web": "https://es.excelia-group.com/",
+   "stranica": 19,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-caen-normandie-sve",
+   "naziv": "Université de Caen Normandie",
+   "web": "https://www.unicaen.fr/",
+   "stranica": 770,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://ufr-sante.unicaen.fr/wp-content/uploads/sites/29/2026/03/UNICAEN_UFRSante_Charte_these_pharmacie-MAJ-03-02-26-1.pdf",
+     "naslov": "Télécharger (pdf · 632 Ko)",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "868033b42531df5dc65e413e9fec46dc5fb025f3b80dc017a58d9794e56f1ccb"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "fr-universite-de-caen-normandie-droit",
+   "naziv": "UFR Droit, AES et administration publique",
+   "web": "https://droit.unicaen.fr/",
+   "stranica": 783,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-caen-normandie-esix",
+   "naziv": "École supérieure d’ingénieurs ESIX Normandie",
+   "web": "https://esix.unicaen.fr/",
+   "stranica": 79,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-paris-dauphine-psl-sve",
+   "naziv": "Université Paris Dauphine-PSL",
+   "web": "https://dauphine.psl.eu/",
+   "stranica": 480,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-polytech-lille-sve",
+   "naziv": "Polytech Lille",
+   "web": "https://www.polytech-lille.fr/",
+   "stranica": 109,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-d-artois-sve",
+   "naziv": "Université d'Artois",
+   "web": "https://www.univ-artois.fr/",
+   "stranica": 216,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-d-artois-droit",
+   "naziv": "UFR de Droit",
+   "web": "https://www.droit.univ-artois.fr/",
+   "stranica": 57,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-d-artois-egass",
+   "naziv": "UFR EGASS",
+   "web": "https://www.egass.univ-artois.fr/",
+   "stranica": 52,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-d-artois-eia",
+   "naziv": "École d'Ingénieurs de l'Artois",
+   "web": "https://www.eia.univ-artois.fr/",
+   "stranica": 95,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-d-artois-fsa",
+   "naziv": "Faculté des Sciences Appliquées",
+   "web": "https://www.fsa.univ-artois.fr/",
+   "stranica": 90,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-d-artois-hgp",
+   "naziv": "UFR d'Histoire Géographie Patrimoines",
+   "web": "https://www.hgp.univ-artois.fr/",
+   "stranica": 17,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-d-artois-langues",
+   "naziv": "UFR de Langues étrangères",
+   "web": "https://www.langues.univ-artois.fr/",
+   "stranica": 46,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-d-artois-lettres",
+   "naziv": "UFR Lettres et Arts",
+   "web": "https://www.lettres.univ-artois.fr/",
+   "stranica": 89,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-d-artois-sciences",
+   "naziv": "Faculté des sciences",
+   "web": "https://www.sciences.univ-artois.fr/",
+   "stranica": 102,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-d-artois-staps",
+   "naziv": "UFR STAPS",
+   "web": "https://www.staps.univ-artois.fr/",
+   "stranica": 47,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-institut-des-hautes-etudes-du-ministere-de-l-interieur-sve",
+   "naziv": "Institut des Hautes Études du Ministère de l'Intérieur",
+   "web": "https://www.ihemi.fr/",
+   "stranica": 5,
+   "zapreka": "zastita od robota",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-institut-polytechnique-de-bordeaux-sve",
+   "naziv": "Institut Polytechnique de Bordeaux",
+   "web": "https://www.bordeaux-inp.fr/",
+   "stranica": 822,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-d-architecture-et-de-paysage-de-b-sve",
+   "naziv": "École Nationale Supérieure d'Architecture et de Paysage de Bordeaux",
+   "web": "https://www.bordeaux.archi.fr/",
+   "stranica": 96,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-isipca-sve",
+   "naziv": "ISIPCA",
+   "web": "https://www.isipca.fr/",
+   "stranica": 92,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-institut-universitaire-de-france-sve",
+   "naziv": "Institut Universitaire de France",
+   "web": "https://iuf.amue.fr/",
+   "stranica": 5,
+   "zapreka": "certifikat",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-christian-business-school-sve",
+   "naziv": "Christian Business School",
+   "web": "https://cbsead.com/",
+   "stranica": 41,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-de-creation-industrielle-sve",
+   "naziv": "École Nationale Supérieure de Création Industrielle",
+   "web": "https://www.ensci.com/",
+   "stranica": 53,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-bordeaux-sve",
+   "naziv": "Université de Bordeaux",
+   "web": "https://www.u-bordeaux.fr/",
+   "stranica": 383,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-bordeaux-anthropologie-sociale",
+   "naziv": "Faculté d'anthropologie sociale-ethnologie",
+   "web": "https://anthropologie-sociale.u-bordeaux.fr/",
+   "stranica": 83,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-bordeaux-chimie",
+   "naziv": "Unité de formation de chimie",
+   "web": "https://chimie.u-bordeaux.fr/",
+   "stranica": 66,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-bordeaux-doctorat",
+   "naziv": "Doctoral School of Law",
+   "web": "https://doctorat.u-bordeaux.fr/",
+   "stranica": 95,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-bordeaux-isped",
+   "naziv": "Bordeaux School of Public Health (ISPED)",
+   "web": "https://www.isped.u-bordeaux.fr/",
+   "stranica": 147,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-bordeaux-langues",
+   "naziv": "College of Law, Political Science, Economics and Management",
+   "web": "https://langues.u-bordeaux.fr/",
+   "stranica": 2,
+   "zapreka": "tunnel error: unsuccessful",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-universite-de-bordeaux-psychologie",
+   "naziv": "Faculté de Psychologie",
+   "web": "https://psychologie.u-bordeaux.fr/",
+   "stranica": 48,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-bordeaux-sante",
+   "naziv": "UFR de sciences médicales",
+   "web": "https://sante.u-bordeaux.fr/",
+   "stranica": 97,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-bordeaux-sciences-education",
+   "naziv": "Faculté des sciences de l'éducation",
+   "web": "https://sciences-education.u-bordeaux.fr/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-universite-de-bordeaux-sciences-et-technologies",
+   "naziv": "College of Science and Technology",
+   "web": "https://sciences-et-technologies.u-bordeaux.fr/",
+   "stranica": 103,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-bordeaux-sciences-ingenieur",
+   "naziv": "Unité de formation Sciences de l'ingénieur",
+   "web": "https://sciences-ingenieur.u-bordeaux.fr/",
+   "stranica": 79,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-bordeaux-sociologie",
+   "naziv": "Faculté de sociologie",
+   "web": "https://sociologie.u-bordeaux.fr/",
+   "stranica": 106,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-bordeaux-staps",
+   "naziv": "Faculté des STAPS",
+   "web": "https://staps.u-bordeaux.fr/",
+   "stranica": 89,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-de-mecanique-et-des-microtechniqu-sve",
+   "naziv": "École Nationale Supérieure de Mécanique et des Microtechniques",
+   "web": "https://www.supmicrotech.fr/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-ecole-superieure-angevine-d-informatique-et-de-productique-sve",
+   "naziv": "École Supérieure Angevine d'Informatique et de Productique",
+   "web": "https://www.esaip.org/",
+   "stranica": 156,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-de-techniques-avancees-bretagne-sve",
+   "naziv": "École nationale supérieure de techniques avancées Bretagne",
+   "web": "https://www.ensta-bretagne.eu/",
+   "stranica": 85,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-des-sciences-de-l-information-et-sve",
+   "naziv": "École nationale supérieure des sciences de l'information et des bibliothèques",
+   "web": "https://www.enssib.fr/",
+   "stranica": 262,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-mines-saint-etienne-sve",
+   "naziv": "Mines Saint-Étienne",
+   "web": "https://www.mines-stetienne.fr/",
+   "stranica": 64,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-jean-moulin-lyon-iii-sve",
+   "naziv": "Université Jean Moulin Lyon III",
+   "web": "https://www.univ-lyon3.fr/",
+   "stranica": 267,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://facdeshumanites.univ-lyon3.fr/medias/fichier/2021-bbleue-lyon3_1647957820228-pdf?ID_FICHE=129608&INLINE=FALSE",
+     "naslov": "Littérature de colportage au XVIIIe siècle : les livres de la Bibliothèque bleue de l’imprimeur Pierre Chalopin à Caen Littérature de colportage au XVIIIe siècl",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "040d57e7b52699e3d7e6ec195c06c6475e7b7ce6bfff8f2ac09bb25bed8d986e"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "fr-ecam-epmi-sve",
+   "naziv": "ECAM-EPMI",
+   "web": "https://www.ecam-epmi.fr/",
+   "stranica": 146,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-d-ingenieurs-de-metz-sve",
+   "naziv": "École Nationale d'Ingénieurs de Metz",
+   "web": "https://www.enim.fr/",
+   "stranica": 58,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-technologie-de-belfort-montbeliard-sve",
+   "naziv": "Université de technologie de belfort-montbéliard",
+   "web": "https://www.utbm.fr/",
+   "stranica": 161,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-paristech-sve",
+   "naziv": "ParisTech",
+   "web": "https://paristech.fr/",
+   "stranica": 185,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-institut-superieur-de-plasturgie-d-alencon-sve",
+   "naziv": "Institut Supérieur de Plasturgie d'Alençon",
+   "web": "https://www.ispa.asso.fr/",
+   "stranica": 2,
+   "zapreka": "tunnel error: unsuccessful",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-de-paysage-sve",
+   "naziv": "École nationale supérieure de paysage",
+   "web": "https://www.ecole-paysage.fr/",
+   "stranica": 3,
+   "zapreka": "HTTP 418",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-de-chimie-de-biologie-et-de-physi-sve",
+   "naziv": "École Nationale Supérieure de Chimie, de Biologie et de Physique",
+   "web": "https://enscbp.bordeaux-inp.fr/",
+   "stranica": 111,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-institut-superieur-du-batiment-et-des-travaux-publics-sve",
+   "naziv": "Institut supérieur du bâtiment et des travaux publics",
+   "web": "https://www.isba.fr/",
+   "stranica": 70,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-sciences-po-lille-sve",
+   "naziv": "Sciences Po Lille",
+   "web": "https://www.sciencespo-lille.eu/",
+   "stranica": 124,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-europeenne-des-senteurs-saveur-sve",
+   "naziv": "Université Européenne des Senteurs & Saveur",
+   "web": "https://www.uess.fr/",
+   "stranica": 36,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-superieure-de-biotechnologie-de-strasbourg-sve",
+   "naziv": "École Supérieure de Biotechnologie de Strasbourg",
+   "web": "https://esbs.unistra.fr/",
+   "stranica": 87,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-paris-cite-sve",
+   "naziv": "Université Paris Cité",
+   "web": "https://u-paris.fr/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-universite-paris-cite-droit",
+   "naziv": "Faculté de Droit, d’Économie et de Gestion",
+   "web": "https://droit.u-paris.fr/",
+   "stranica": 87,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-paris-cite-shs",
+   "naziv": "UFR des Sciences Humaines et Sociales",
+   "web": "https://shs.u-paris.fr/",
+   "stranica": 82,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-paris-cite-staps",
+   "naziv": "UFR STAPS",
+   "web": "https://staps.u-paris.fr/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-paris-est-creteil-sve",
+   "naziv": "Université Paris-Est Créteil",
+   "web": "https://www.u-pec.fr/",
+   "stranica": 780,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-d-architecture-paris-malaquais-sve",
+   "naziv": "École Nationale Supérieure d’Architecture Paris-Malaquais",
+   "web": "https://paris-malaquais.archi.fr/",
+   "stranica": 98,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-polytechnique-sve",
+   "naziv": "École Polytechnique",
+   "web": "https://www.polytechnique.edu/",
+   "stranica": 261,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-nimes-universite-sve",
+   "naziv": "Nîmes Université",
+   "web": "https://www.unimes.fr/",
+   "stranica": 158,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-les-arts-decoratifs-sve",
+   "naziv": "Les arts décoratifs",
+   "web": "https://www.madparis.fr/",
+   "stranica": 6,
+   "zapreka": "HTTP 403",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-d-architecture-de-lyon-sve",
+   "naziv": "École Nationale Supérieure d'Architecture de Lyon",
+   "web": "https://www.lyon.archi.fr/",
+   "stranica": 103,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-new-york-university-paris-sve",
+   "naziv": "New York University Paris",
+   "web": "https://www.nyu.edu/",
+   "stranica": 406,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-institut-textile-et-chimique-sve",
+   "naziv": "Institut Textile et Chimique",
+   "web": "https://www.itech.fr/",
+   "stranica": 96,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-institut-catholique-de-rennes-sve",
+   "naziv": "Institut catholique de rennes",
+   "web": "https://www.icrennes.org/",
+   "stranica": 77,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-institut-national-des-sciences-et-techniques-nucleaires-sve",
+   "naziv": "Institut national des sciences et techniques nucléaires",
+   "web": "https://instn.cea.fr/",
+   "stranica": 52,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-de-montpellier-paul-valery-sve",
+   "naziv": "Université de Montpellier Paul-Valéry",
+   "web": "https://www.univ-montp3.fr/",
+   "stranica": 2,
+   "zapreka": "isteklo vrijeme",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-oniris-sve",
+   "naziv": "Oniris",
+   "web": "https://www.oniris-nantes.fr/",
+   "stranica": 231,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-faculte-libre-de-droit-sve",
+   "naziv": "Faculté Libre de Droit",
+   "web": "https://www.iels.eu/",
+   "stranica": 84,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-chimie-paristech-psl-sve",
+   "naziv": "Chimie ParisTech - PSL",
+   "web": "https://www.chimieparistech.psl.eu/",
+   "stranica": 83,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-des-hautes-etudes-commerciales-du-nord-sve",
+   "naziv": "Ecole des Hautes Etudes Commerciales du Nord",
+   "web": "https://www.edhec.edu/",
+   "stranica": 177,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-des-travaux-publics-de-l-etat-sve",
+   "naziv": "École Nationale des Travaux Publics de l'État",
+   "web": "https://www.entpe.fr/",
+   "stranica": 93,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-paris-school-of-technology-and-business-sve",
+   "naziv": "Paris School of Technology and Business",
+   "web": "https://www.pstb.fr/",
+   "stranica": 40,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-paris-school-of-technology-and-business-form",
+   "naziv": "école d'informatique",
+   "web": "https://form.pstb.fr/",
+   "stranica": 2,
+   "zapreka": "certifikat",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "fr-ipc-facultes-libres-de-philosophie-et-de-psychologie-sve",
+   "naziv": "IPC – Facultés Libres de Philosophie et de Psychologie",
+   "web": "https://ipc-paris.fr/",
+   "stranica": 83,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-conservatoire-national-superieur-d-art-dramatique-sve",
+   "naziv": "Conservatoire national supérieur d'art dramatique",
+   "web": "https://cnsad.psl.eu/",
+   "stranica": 75,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-centrale-de-lyon-sve",
+   "naziv": "École Centrale de Lyon",
+   "web": "https://www.ec-lyon.fr/",
+   "stranica": 183,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-institut-polytechnique-de-grenoble-sve",
+   "naziv": "Institut polytechnique de Grenoble",
+   "web": "https://www.grenoble-inp.fr/",
+   "stranica": 200,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-american-university-of-paris-sve",
+   "naziv": "American University of Paris",
+   "web": "https://www.aup.edu/",
+   "stranica": 83,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.aup.edu/sites/default/files/download/Academics/academic-resources/graduate-requirements/Applied%20Capstone%20Project%20Guidelines%20Final%20Draft%20MSIM.pdf",
+     "naslov": "Applied Capstone Project Guidelines",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "4250bdca4ef99b96840cf2417293064e176463edc1881f6d1d27566741673f02"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "fr-istom-ecole-superieure-d-agro-developpement-international-sve",
+   "naziv": "ISTOM - École supérieure d'agro-développement international",
+   "web": "https://istom.fr/",
+   "stranica": 103,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-universite-le-havre-normandie-sve",
+   "naziv": "Université Le Havre Normandie",
+   "web": "https://www.univ-lehavre.fr/",
+   "stranica": 194,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-d-electrotechnique-d-electronique-sve",
+   "naziv": "École Nationale Supérieure d'Électrotechnique, d'Électronique, d'Informatique, d'Hydraulique et des Télécommunications",
+   "web": "https://www.enseeiht.fr/",
+   "stranica": 59,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-unilasalle-sve",
+   "naziv": "UniLaSalle",
+   "web": "https://www.unilasalle.fr/",
+   "stranica": 352,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-superieure-d-art-et-de-design-tours-angers-le-mans-sve",
+   "naziv": "École Supérieure d'Art et de Design Tours-Angers-Le Mans",
+   "web": "https://angers.esba-talm.fr/",
+   "stranica": 40,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-le-fresnoy-studio-national-des-arts-contemporains-sve",
+   "naziv": "Le Fresnoy - Studio National des Arts Contemporains",
+   "web": "https://www.lefresnoy.net/",
+   "stranica": 93,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-ecole-nationale-superieure-des-arts-decoratifs-sve",
+   "naziv": "École Nationale Supérieure des Arts Décoratifs",
+   "web": "https://www.ensad.fr/",
+   "stranica": 104,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-telecom-sudparis-sve",
+   "naziv": "Télécom SudParis",
+   "web": "https://www.telecom-sudparis.eu/",
+   "stranica": 65,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "fr-institut-superieur-d-ingenierie-et-gestion-de-l-environnemen-sve",
+   "naziv": "Institut Supérieur d'Ingénierie et Gestion de l'Environnement - ISIGE",
+   "web": "https://www.isige.minesparis.psl.eu/",
+   "stranica": 1,
+   "zapreka": "HTTP 503",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  }
+ ]
+}

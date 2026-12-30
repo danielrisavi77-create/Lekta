@@ -3,9 +3,9 @@
 /**
  * Trag auto-provjere (AI visestruka provjera kroz 3 razlicite lece:
  * ekstrakcija, adversarijalno osporavanje, unakrsna/sanity provjera).
- * NE zamjenjuje `confirmed` (ljudska potvrda, zlatni standard) nego je
+ * NE zamjenjuje `confirmed` (pojedinacna potvrda uz citat) nego je
  * odvojen i iskreno oznacen: auto-provjeren rok smije ici live, ali UI
- * pokazuje da jos ceka zavrsnu rucnu potvrdu.
+ * upucuje studenta da ga prije predaje provjeri na stranici fakulteta.
  */
 export interface DeadlineVerification {
   autoVerified: boolean;
@@ -23,6 +23,6 @@ export interface AcademicDeadlineEntry {
   deadlineDate: string; // ISO YYYY-MM-DD
   source: string;
   fetchedAt: string; // ISO YYYY-MM-DD
-  confirmed: boolean; // ljudska potvrda protiv sluzbenog izvora (zlatni standard)
+  confirmed: boolean; // potvrda protiv sluzbenog izvora (agent ili osoba)
   verification?: DeadlineVerification | null; // auto-provjera; ide live ali oznaceno
 }

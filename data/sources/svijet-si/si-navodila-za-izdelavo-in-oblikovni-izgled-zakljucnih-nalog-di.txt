@@ -1,0 +1,194 @@
+Sestavni del pravil o diplomiranju
+Navodila za izdelavo in oblikovni izgled zaključnih
+nalog/diplomskih/magistrskih del na FS
+(v nadaljevanju: zaključnih del)
+1. Splošni (formalni) del zaključnega dela
+Vsako zaključno delo mora ne glede na tip in vsebino naloge obsegati formalne sklope, ki so
+vsebinsko in oblikovno opredeljeni v Predlogi zaključnih del na FS in si morajo slediti v sledečem
+zaporedju:
+• naslovna stran,
+• prazen list,
+• ponovljena naslovna stran z navedbo mentorja in somentorja,
+• original podpisane téme zaključnega dela,
+• zahvala ali posvetilo (ni obvezno),
+• izvleček zaključnega dela v slovenščini,
+• izvleček zaključnega dela v angleščini,
+• kazalo vsebine,
+• seznam uporabljenih simbolov in
+• seznam uporabljenih okrajšav.
+Seznam uporabljenih simbolov mora za vsak simbol vsebovati natančno ter jasno pojasnilo in
+navedbo enote. Simboli si vedno sledijo po abecednem vrstnem redu, pri čemer imajo velike tiskane
+črke prednost. Latinski in grški simboli naj bodo navedeni v ločenih skupinah. Na koncu seznama
+morajo biti navedeni tudi indeksi, ki si prav tako sledijo po abecednem vrstnem redu. Merske enote
+je potrebno označevati v skladu z mednarodnim merskim sistemom (SI). Simboli se praviloma pišejo
+v poševnem tisku. V krepkem tisku se praviloma pišejo vektorske in matrične veličine.
+Seznam uporabljenih okrajšav mora biti vstavljen za poglavjem Seznam uporabljenih simbolov,
+z jasno predstavljenim pomenom vsake okrajšave. Okrajšave si vedno sledijo po abecednem vrstnem
+redu, pri čemer imajo velike tiskane črke prednost. Pri izbiri zapisa okrajšave dajte prednost tistemu
+zapisu, ki se ga najpogosteje uporablja v priročnikih, knjigah, znanstvenih ter strokovnih člankih in
+ostali literaturi. Pri okrajšavah, ki predstavljajo začetnice tuje besedne zveze, napišite poleg prevoda
+s poševno pisavo tudi prvotno tujo besedno zvezo.
+V Predlogi zaključnih del na FS so v prilogi A navedena podrobna navodila za oblikovni izgled.
+Vsebujejo informacije o uporabi prednastavljenih slogov ter navodila za vstavljanje, številčenje in
+oblikovanje preglednic, slik in enačb ter druga tehnična navodila, ki jih je potrebno dosledno
+upoštevati.
+Študent pridobi UDK številko v knjižnici FS, za katero mora zaprositi vsaj 3 delovne dni pred oddajo
+naloge. To lahko naredi na podlagi navedenih ključnih besed in povzetka, ki jih mora študent poslati
+v knjižnico na naslov knjiznica@fs.uni-lj.si.
+
+Tekoča številka naloge, ki jo je potrebno navesti na strani izvlečka in na hrbtišču v primeru izdelave
+vezane naloge, je navedena na listu podpisane teme zaključnega dela (npr. MAG II/99 ali VS I/99
+ali UN I/99).
+2. Vsebinski del zaključnega dela
+Ne glede na vrsto dela (raziskovalni ali razvojni tip naloge) naj bo vsebinski del zaključnega dela
+razdeljen na naslednja poglavja:
+1. Uvod: Uvodno poglavje mora vsebovati vsaj en uvodni odstavek o obravnavani tematiki,
+predstavitev izhodišča naloge, njen namen ter cilje ali raziskovalne hipoteze (namesto ciljev).
+2. Teoretične osnove in/ali pregled literature: Ne glede na to ali je naloga teoretično ali
+eksperimentalno usmerjena, je potrebno najprej obdelati osnove obravnavane tematike.
+3. Metodologija raziskave: To poglavje naj vsebuje podrobne in jasne podatke o uporabljenih
+metodah, postopkih in materialih, ki so relevantni za zaključno delo. Poglavje je lahko npr.
+razdeljeno na podpoglavji:
+- Metode in postopki, kjer naj bodo predstavljene uporabljene metode ter opisani in
+utemeljeni postopki meritev, izračunov, modeliranja in drugi postopki, vključno z
+eksperimentalnimi parametri, obremenitvenimi kolektivi itn.,
+- Materiali in vzorci, kjer naj bo predstavljena izbira materialov in vzorcev, uporabljenih v
+zaključnem delu.
+4. Rezultati: V tem poglavju predstavite rezultate vaših meritev, analiz, preračunov ipd.
+5. Diskusija: V tem delu predstavite razlago rezultatov in komentar. Za zagotavljanje jasnosti in
+preglednosti lahko po potrebi združite poglavji Rezultati in Diskusija v eno poglavje (Rezultati
+in diskusija), kjer dobljene rezultate sproti obravnavate in o njih razpravljate. Končna oblika
+mora biti takšna, da je karseda pregledna, jasna in razumljiva.
+6. Zaključki: To je zaključno poglavje, ki v krajših točkah predstavi ključni doprinos naloge. Po
+potrebi se dodajo predlogi za nadaljnje delo. Zaključek ne vsebuje slik, preglednic ali grafov.
+7. Literatura: Popis uporabljene literature. Za navodila v zvezi s citiranjem in navajanjem virov
+glej Predlogo zaključnih del FS.
+8. Izjemoma Priloga (oz. Priloga A, Priloga B …): Ta naj vsebuje takšne informacije, ki so sicer
+potrebne za prikaz celovitosti, bi pa motile osnovno poročilo, ker bi bralcu odvračale pozornost
+od osnovne teme (sem spadajo npr. daljša izvajanja enačb, numerični izračuni, ponavljajoči se
+diagrami, iztiski programov in drugo).
+9. Prazen list.
+10. Po potrebi sestavne in delavniške risbe oz. načrte, ki se priložijo v PDF obliki pri oddaji
+naloge.
+11. Obširnejši izračuni, iztiski iz računalnika, vmesne preglednice itn., ki so potrebni za objektivno
+pregledovanje naloge, so lahko mentorju (in somentorju) predloženi kot posebna priloga k
+nalogi v PDF-obliki ter morajo biti omenjeni v osnovnem poročilu.
+3. Format zaključnega dela – knjižni izvod
+Naloga naj bo pisana z uporabo sloga 'Navaden' oz. 'Normal'. Pisava Times New Roman, 12 pt
+pokončno, razmik med vrsticami 1,15, brez zamika prve vrstice, odmik odstavka 8 pt zgoraj in
+spodaj, obojestranska poravnava. Med posamezne odstavke v besedilu ne vrivajte dodatnih praznih
+vrstic. Format naloge je A4 z vsebino znotraj okvira 3 cm (notranji rob strani), 3 cm (zgoraj), 2,5
+
+cm (zunanji rob strani) in 2,5 cm (spodaj). Za naslove in ostale sestavne elemente naloge uporabite
+sloge, kot je to opisano v Predlogi zaključnih del na FS.
+Zaključno delo je potrebno pisati v prvi osebi množine. V nalogi naj se uporabljajo barve v primerih,
+ko se z njimi bistveno izboljša preglednost spremenljivih veličin (npr. napetostna, deformacijska,
+temperaturna polja...). Glede na tip zaključnega dela naj vsebinski del obsega:
+- za zaključne naloge univerzitetnega študijskega programa I. st. RRP najmanj 30 strani in
+praviloma ne več kot 60 strani,
+- za diplomska dela visokošolskega strokovnega študijskega programa I. st. PAP najmanj 40 strani
+in praviloma ne več kot 80 strani,
+- za magistrska dela magistrskega študijskega programa II. st. najmanj 50 strani in praviloma ne
+več kot 100 strani.
+Končna verzija zaključnega dela mora biti vezana v trde platnice temne barve (črna, temno modra,
+temno zelena, temno rjava, temno siva). Na hrbtišču vezave (da bosta vidni, ko bo zaključno delo
+vloženo na polico – glej prilogo 'Hrbtišče zaključnega dela') morata biti v zgornjem delu zapisani
+koda in zaporedna številka naloge, ki sta podani na odobreni temi zaključnega dela, ki ste jo
+pridobili v Študentskem referatu (npr.: MAG II/99 ali VS I/99 ali UN I/99). Odmik besedila od
+zgornjega roba naloge naj bo 3 cm. Napis naj se začne od spodaj navzgor (glej prilogo). Velikost
+pisave naj bo 12–16 pik. Zaključno delo naj bo tiskano dvostransko, zato mora biti vklopljena
+opcija zrcalnih robov (ang. Mirror Image) tako kot je že prednastavljeno v Predlogi zaključnih del
+na FS. Pri tem se mora vsako poglavje začeti na lihi strani (naslovnica, zahvala, vstavljena tema,
+izvleček, abstract, kazalo vsebine, vsebinska poglavja dela, literatura, seznam uporabljenih
+simbolov, seznam uporabljenih okrajšav, vsaka morebitna priloga).
+Štetje strani vsebinskega dela naloge naj bo številčeno z arabskimi številkami in naj se začne z
+Uvodom (številka strani 1). Formalne (nevsebinske) strani naloge pred uvodom naj bodo številčene
+z rimskimi številkami (male tiskane črke). Štetje nevsebinskih strani se začne s ponovljeno
+naslovnico, številčenje pa naj se začne pri zahvali oz. izvlečku, v kolikor zahvale ni.
+4. Predložitev zaključnega dela
+Zaključno/diplomsko delo je treba oddati v jezikovno in terminološko pravilni slovenščini.
+Diplomska dela VSŠ I.st. PAP in MAG II.st. oddate v pregled komisiji za kakovost diplomskih del
+skupaj z obrazcem o tehnični kontroli diplomske in magistrske naloge. Oddaja poteka v elektronski
+obliki – v formatu PDF (dokumenta pošljete v Študentski referat na e-mail
+studentski.referat@fs.uni-lj.si).
+POZOR: Pred oddajo dela pri mentorju preverite, če se strinja z oddajo vaše naloge in ga
+prosite, da v VIS-u odda svoje soglasje za oddajo zaključnega dela. Naloge, ki bodo v referat
+posredovane brez mentorjevega soglasja, ne bodo obravnavane.
+V VIS-u mentor z oddajo svojega soglasja za oddajo zaključnega dela potrdi, da je pregledal
+oddano delo in se strinja z oddajo. Roki za oddajo zaključnih del v pregled komisiji za kakovost
+so objavljeni v Terminskem planu diplomskih komisij in zagovorov diplom VSŠ I.st. in MAG II.st.
+na spletni strani FS in v VIS-u (Navodila za zaključek študija).
+Po pregledu zaključnih del komisija študentu posreduje komentarje in ugotovitve, ki jih študent
+upošteva in vključi v diplomsko delo. Zadnjo verzijo dela z vključenimi popravki študent naloži v
+VIS za pregled podobnosti vsebine. Študent lahko diplomsko delo zagovarja, ko mentor pregleda in
+potrdi poročilo detektorja vsebine.
+
+Zaključne naloge UNI I.st. RRP pregleda le mentor (ni dodatne komisije). Zaključno nalogo oddate
+le v tehnični pregled skupaj z obrazcem o tehnični kontroli zaključnega dela. Oddaja poteka v
+elektronski obliki – v formatu PDF v Študentski referat (dokumenta pošljete v Študentski referat na
+e-mail studentski.referat@fs.uni-lj.si).
+POZOR: Pred oddajo dela pri mentorju preverite, če se strinja z oddajo vaše naloge in ga
+prosite, da v VIS-u odda svoje soglasje za oddajo zaključnega dela. Naloge, ki bodo v referat
+posredovane brez mentorjevega soglasja, ne bodo obravnavane.
+Po pregledu zaključnega dela referat študentu posreduje komentarje in ugotovitve, ki jih študent
+upošteva in vključi v zaključno delo. Zadnjo verzijo dela z vključenimi popravki študent naloži v
+VIS za pregled podobnosti vsebine. Študent lahko zaključno nalogo zagovarja, ko mentor pregleda
+poročilo detektorja vsebine.
+Najkasneje na dan zagovora študent dostavi zaključno/diplomsko delo v tiskani, tj. knjižni obliki,
+torej vezano v formatu A4 (1 originalni izvod dostavite v Študentski referat, kopijo pa oddate
+mentorju in somentorju po dogovoru).
+V primeru, da delo vsebuje varovane ali zaupne podatke, lahko dekan na prošnjo študenta (lastnika
+podatkov) odobri začasni odlog objave za čas 1 leta od javnega zagovora. Diplomant ob oddaji dela
+v Študentski referat odda tudi Prošnjo za odlog objave zaključnega dela (glej prilogo). V primeru
+odobrene prošnje Študentski referat v VIS-u označi datum odloga objave v repozitoriju, odlog
+objave z žigom označi tudi v knjižnem izvodu ter seznani študenta in mentorja. Po preteku enega
+(1) leta odloga objave lahko študent ponovno odda v Študentski referat prošnjo za odlog objave za
+še dodatno eno leto.
+Zagovori diplomskih del so predvidoma v prvi polovici meseca za študente visokošolskega
+strokovnega študijskega programa I.st. PAP in v drugi polovici meseca za študente magistrskega
+študijskega programa II.st. Razpored zagovorov se določi na seji Diplomske komisije in objavi na
+spletni strani FS najmanj dva dni pred zagovori.
+Datum zagovora zaključne naloge za študente univerzitetnega študijskega programa I.st. RRP
+razpiše mentor, ko pregleda poročilo detektorja podobnosti vsebine.
+5. Spoštovanje intelektualne in materialne lastnine
+Vsak študent ali zaposleni na FS mora spoštovati intelektualno in materialno lastnino, kot je
+določeno v naslednjih točkah.
+5.1 Citiranje primarnih virov
+V vsakem pisnem poročilu (seminarska naloga, diplomska naloga, magistrska naloga, disertacija...)
+je potrebno navesti (citirati) vir vsake povzete razlage, vir vsake povzete slike, preglednice,
+konstrukcijske rešitve, matematičnega izraza itn. Navedba je lahko v posameznem podpoglavju
+ali poglavju enkratna (razen pri slikah), če je celotno podpoglavje ali poglavje povzeto po enem
+samem avtorju. Citirati je potrebno tudi druge diplomske in magistrske naloge, disertacije,
+elaborate, že izdelana poročila in tudi tuje rokopisno gradivo. Tudi pri poročanju o seminarskih
+nalogah ali zaključnih delih pred komisijo je potrebno pokazati, kaj je povzeto in kaj je lastni
+doprinos poročevalca. Pri tem se razume, da niso dopustna zaključna dela, ki bi bila samo povzetek
+tujega.
+
+5.2 Materialne pravice iz naslova intelektualne lastnine pri zaključnih delih
+Idejo za zaključno delo lahko predlaga študent, mentor, UL FS, gospodarska družba, druga
+institucija ali drug zunanji partner. Pisno zaključno delo mora biti rezultat študentovega
+samostojnega dela. Imetništvo ter pravice uporabe rezultatov, nastalih pri izdelavi zaključnega dela,
+se določijo v skladu z veljavno zakonodajo, pravili Univerze v Ljubljani ter morebitnimi pogodbami
+o projektu, financiranju ali sodelovanju. Financiranje ali sodelovanje pri zaključnem delu ne pomeni
+avtomatičnega imetništva rezultatov. Pri sodelovanju s tretjimi osebami se pravice na obstoječem in
+novo ustvarjenem znanju uredijo s pogodbo, pri čemer se ohranijo pravice na predhodnem znanju
+posameznih udeležencev. Izdelava zaključnega dela ali sodelovanje pri raziskavi ne pomeni
+avtomatičnega imetništva ali določenega deleža pravic na teh rezultatih.
+Stvar omike je tudi javna in pisna zahvala naročniku in plačniku posamezne raziskave.
+6. Priloge
+Sestavni del teh navodil je Predloga zaključnih del na FS, ki naj jo študent uporablja za izdelavo
+zaključnega dela. V predlogi so natančno opredeljene oblikovne zahteve za izdelavo zaključnega
+dela, ki jih mora študent v zaključnem delu dosledno upoštevati.
+Priloge navodilom:
+• Hrbtišče zaključnega dela,
+• Prošnja za odlog objave zaključnega dela,
+• Predloga zaključnih del na FS.
+V Ljubljani, 17. 9. 2026
+
+Hrbtišče zaključnega dela
+(stran, ki gleda iz knjižne police)
+Odmik besedila od zgornjega roba naloge naj bo 3 cm. Napis naj se začne od
+spodaj navzgor (glej primer). Velikost pisave naj bo 16 pik ali manjša.
+MAG II/99
+
+

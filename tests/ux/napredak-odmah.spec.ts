@@ -13,6 +13,7 @@ import { potvrdiProfil } from './confirm-profile';
  */
 const FPZG = path.resolve('tests/fixtures/docx/lo-fpzg-zavrsni-neuskladjen.docx');
 const BEZ_STUDIJA = path.resolve('tests/fixtures/docx/mef-doktorski-disertacija.docx');
+const PREPOZNAT = path.resolve('tests/fixtures/docx-authored/fpzg--final--prijediplomski--neuredan.docx');
 const PRAVILA = '**/verified-profiles-heavy.json*';
 const ROK = 100;
 
@@ -71,6 +72,35 @@ for (const [ime, odbij] of [['spor dohvat pravila (5 s)', false], ['odbijen dohv
     else await expect(opca).toHaveCount(0);
   });
 }
+
+test('gumb se ne pomakne kad pravila stignu', async ({ page }) => {
+  await page.route(PRAVILA, async (route) => {
+    await new Promise((r) => setTimeout(r, 3_000));
+    await route.continue();
+  });
+  await otvori(page);
+  // Razmak od vrha kartice do gumba, od prvog kadra u kojem je gumb aktivan do kraja dohvata.
+  // Ne mjeri se polozaj na stranici: ulazna animacija koraka pomice karticu i gumb zajedno.
+  await page.evaluate(() => {
+    const w = window as unknown as { __razmak: number[] };
+    w.__razmak = [];
+    const kadar = (): void => {
+      const b = document.querySelector<HTMLButtonElement>('#analyzeBtn')!;
+      const vrh = document.querySelector('#analyzeProfile')!.getBoundingClientRect().top;
+      const y = Math.round(b.getBoundingClientRect().top - vrh);
+      if (!b.disabled && b.getClientRects().length && w.__razmak.at(-1) !== y) w.__razmak.push(y);
+      requestAnimationFrame(kadar);
+    };
+    requestAnimationFrame(kadar);
+  });
+  await page.locator('#fileInput').setInputFiles(PREPOZNAT);
+  const oznaka = page.locator('#analyzeProfile .profile-status');
+  await expect(oznaka).toContainText('Dohvaćam pravila');
+  await expect(page.locator('#analyzeBtn')).toBeEnabled();
+  await expect(oznaka).not.toContainText('Dohvaćam pravila', { timeout: 30_000 });
+  const razmaci = await page.evaluate(() => (window as unknown as { __razmak: number[] }).__razmak);
+  expect(Math.max(...razmaci) - Math.min(...razmaci), `razmaci: ${razmaci.join(', ')}`).toBeLessThanOrEqual(1);
+});
 
 test('prekid dok se cekaju pravila: analiza ne krene ni kad pravila stignu', async ({ page }) => {
   await page.route(PRAVILA, async (route) => {

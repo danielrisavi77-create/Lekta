@@ -1,0 +1,169 @@
+SZTE BTK Vallástudományi Tanszék
+
+BA szakdolgozat formai és tartalmi követelményei
+
+A szakdolgozatra vonatkozó általános tudnivalókat ld. az SZTE TVSZ 18. pontjában, valamint az SZTE BTK speciális követelményeiben.
+
+A hallgatók kötelesek a témavezetőjükkel egyeztetve szakdolgozati témaválasztó lapot leadni a Vallástudományi tanszék irodájában, a szakdolgozat leadásának tanévében szeptember 30-ig, keresztfélévesek esetében február 28-ig.
+
+Formai követelmények
+
+A szakdolgozat szerkesztése és formázása az alábbi irányelvek szerint történik.
+
+1. Címlap 
+
+Útmutatót lásd az 1. mellékletben. 
+
+2. Tartalomjegyzék 
+
+Fő- és alfejezetek, valamint oldalszámok feltüntetésével.
+
+3. Fő szöveg 
+
+A főszöveg terjedelme: 
+
+BA szakon: minimum 40 000 karakter szóközökkel együtt és függelék nélkül, maximum 80 000 karakter szóközökkel együtt és függelékkel.
+
+MA szakon: minimum 80 000 karakter szóközökkel együtt és függelék nélkül, maximum 160 000 karakter szóközökkel együtt és függelékkel.
+
+Formázása az alábbiak szerint történik: 
+
+Times New Roman betűtípus
+
+12 pontos betűméret
+
+1,5-es sorköz
+
+sorkizárt
+
+margók: alsó és felső 2,5 cm, bal oldali 3 cm, jobb oldali 2 cm
+
+Oldalszámozás folyamatosan, az oldal alján, jobb oldalon.
+
+Formázási mintát lásd a 2. mellékletben
+
+4. Hivatkozások 
+
+Lábjegyzetes vagy szövegközi hivatkozás következetes alkalmazása APA vagy Chicago hivatkozási stílus szerint.
+
+Lábjegyzetek formázása:
+
+Times New Roman betűtípus
+
+10 pontos betűméret
+
+1,0 sorköz
+
+sorkizárt
+
+5. Irodalomjegyzék 
+
+APA vagy Chicago hivatkozási stílus szerint. Az aktuális irányelveket lásd: 
+
+https://apastyle.apa.org/ 
+
+https://www.chicagomanualofstyle.org/home.html 
+
+6. Plágium nyilatkozat
+
+Az SZTE BTK aktuális rendelkezései szerint a hallgatók kötelesek a plágium nyilatkozatot a szakdolgozatba becsatolni. 
+
+Tartalmi követelmények
+
+A szakdolgozatnak tartalmilag meg kell felelnie a tudományos tanulmányírás általános követelményeinek. A dolgozat témája, az alkalmazott elméletek, a felhasznált szakirodalom és a módszerek legyenek vallástudományiak. A dolgozat vallástudományi jellegének konkrétumait a konzulenssel történő konzultációk biztosítják. 
+
+A dolgozat tartalmazzon (a szakdolgozat hosszától függően) egy kb. 2 oldalas bevezetést, amelyben a szakdolgozat írója röviden ismerteti a dolgozat témáját, hipotézisét, fő célkitűzéseit, ezek kifejtésének struktúráját, valamint az alkalmazott kutatási módszereket.
+
+A szakdolgozat tárgyalása tartalmazza a célkitűzések következetes bemutatását kritikai elemzéssel és lehetőség szerint önálló meglátásokkal. A szakdolgozó törekedjen arra, hogy a fejezetek és alfejezetek arányos hosszúságúak legyenek. 
+
+A fő szöveg konklúzióval zárul, amelyben a szakdolgozó, utalva a hipotézisére, összefoglalja a dolgozat fő következtetéseit, eredményeit, valamint, amennyiben releváns, a további kutatások témáját és irányelveit.
+
+Ezen túlmenően, a tartalmi követelményekről, a szakdolgozatok értékelési szempontjai nyújtanak pontos tájékoztatást (ld. 3. melléklet.)
+
+1. Melléklet
+
+SZEGEDI TUDOMÁNYEGYETEM
+
+BÖLCSÉSZET- ÉS TÁRSADALOMTUDOMÁNYI KAR
+
+SZEGED
+
+SZAKDOLGOZAT
+
+Cím
+
+Készítette:	Vezetéknév Keresztnév			       Neptun kód: ...
+
+		Vallástudomány MA
+
+Témavezető: 	Vezetéknév Keresztnév
+
+		Beosztás
+
+2025
+
+2. Melléklet
+
+Fejezet címe
+
+Szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg. Szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg.
+
+Alfejezet címe
+
+Szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg. Szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg. Szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg. Szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg szöveg.
+
+3. Melléklet 
+
+A szakdolgozat értékelési szempontjai
+
+A szakdolgozat szerkezeti felépítése, tartalmi tagolása, alaki megjelenése	0 - 5 pont
+
+A követelményeknek nem felel meg	0 pont
+
+Sok esetben kifogásolható	1 - 2 pont
+
+A követelményeknek általában megfelel	3 - 4 pont
+
+Kifogástalan szerkezet, tartalmi tagolás, szép kivitel 	5 pont
+
+A vizsgált probléma elméleti kifejtése	10 pont
+
+Csak tankönyvek vagy jegyzetek anyagát tartalmazza	1-2 pont
+
+Legfontosabb hazai szakkönyvek és folyóiratok, irodalmi hivatkozással 	3 - 8 pont
+
+Hazai és nemzetközi szakirodalom, korrekt hivatkozással	9 - 10 pont
+
+Az eredmények feldolgozási módja	1 -20 pont
+
+Leíró jellegű állapotfelvétel	1 -3 pont
+
+Kritikai elemzés, a probléma hiányos feldolgozásával	4 - 8 pont
+
+Kritikai elemzés önálló meglátásokkal	9 - 16 pont
+
+Kritikai elemzés önálló meglátásokkal és színvonalas feldolgozással 	17 - 20 pont
+
+A szakdolgozat összefoglalása, következtetései, javaslatai	0 - 5 pont
+
+Zavaró, leíró összefoglalás, tézisek nélkül	0 pont
+
+Leíró jellegű összefoglalás, elnagyolt tézisekkel	1 - 2 pont
+
+Világosan tagolt összefoglalás, korrekt tézisekkel 	3 - 4 pont
+
+Lényegretörő, továbbvezető tézisekkel	5 pont
+
+A szempontokra adott pontszámokat kérjük megjelölni!
+
+A szakdolgozat érdemjegye az összesített pontszámok alapján:	0 - 40 pont
+
+Elégtelen (1)	0 - 20 pont
+
+Elégséges (2)	21 - 25 pont
+
+Közepes (3)	26 - 30 pont
+
+Jó (4)	31- 35 pont
+
+Jeles	36 - 40pont

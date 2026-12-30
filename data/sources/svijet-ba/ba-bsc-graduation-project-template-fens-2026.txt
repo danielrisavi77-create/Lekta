@@ -1,0 +1,335 @@
+[PROJECT TITLE]
+
+[STUDENT’S NAME/S]
+
+INTERNATIONAL UNIVERSITY OF SARAJEVO
+
+[YEAR]
+
+[TITLE]
+
+BY
+
+[STUDENT’S NAME/S] – [PROGRAM NAME]
+
+[STUDENT’S NAME/S] – [PROGRAM NAME]
+
+A graduation project submitted in partial fulfillment of the
+
+requirements for the degree of Bachelor of Science at the
+
+Faculty of Engineering and Natural Sciences
+
+International University of Sarajevo
+
+[Month Year]
+
+APPROVAL PAGE
+
+I certify that I have supervised and read this study and that in my opinion, it conforms to acceptable standards of scholarly presentation and is fully adequate, in scope and quality, as a graduation project for the degree of Bachelor of Science at the Faculty of Engineering and Natural Sciences.
+
+…………………………………………..[Mentor’s academic title and full name]
+
+Mentor
+
+…………………………………………..[Co-Mentor’s title and full name, if applicable]
+
+Co-Mentor
+
+DECLARATION
+
+[I/We] hereby declare that all information in this document has been obtained and presented in accordance with academic rules and ethical conduct. [I/We]  also declare that, as required by these rules and conduct, [I/We]  have fully cited and referenced all material and results that are not original to this work.
+
+ [Please list all names if it is a group work and each member should sign]
+
+[Name Surname]  
+
+Signature ………………….
+
+[Name Surname]  
+
+Signature ………………….
+
+[Name Surname]  
+
+Signature ………………….
+
+[Name Surname]  
+
+Signature ………………….
+
+Date ………………….
+
+INTERNATIONAL UNIVERSITY OF SARAJEVO
+
+DECLARATION OF COPYRIGHT AND AFFIRMATION OF FAIR USE OF UNPUBLISHED WORK
+
+Copyright © [Year] by [Student’s Name/s]. All rights reserved.
+
+[TITLE]
+
+No part of this unpublished work may be reproduced, stored in a retrieval system, or transmitted, in any form or by any means, electronic, mechanical, photocopying, recording or otherwise without prior written permission of the copyright holder and IUS Library.
+
+Affirmed by:
+
+[Name Surname]  
+
+Signature ………………….
+
+[Name Surname]  
+
+Signature ………………….
+
+[Name Surname]  
+
+Signature ………………….
+
+[Name Surname]  
+
+Signature ………………….
+
+Date ……………….….
+
+ACKNOWLEDGEMENTS
+
+[I/We wish to express my indebtedness to all those who offered their assistance during my research.
+
+I/We would like to thank ….]
+
+LIST OF ABBREVIATIONS
+
+AI Artificial Intelligence  
+
+API Application Programming Interface
+
+CSS Cascading Style Sheets
+
+DBMS Database Management System
+
+FTP File Transfer Protocol
+
+GUI Graphical User Interface
+
+HTTP Hypertext Transfer Protocol 
+
+JSON JavaScript Object Notation
+
+OOP Object-Oriented Programming
+
+SSH Secure Shell
+
+TABLE OF CONTENTS
+
+APPROVAL PAGEiii
+
+DECLARATIONiv
+
+DECLARATION OF COPYRIGHT AND AFFIRMATION OF FAIR USE OF UNPUBLISHED WORKv
+
+ACKNOWLEDGEMENTSvi
+
+LIST OF ABBREVIATIONSvii
+
+ABSTRACTx
+
+LIST OF TABLESxi
+
+LIST OF FIGURESxii
+
+1.INTRODUCTION1
+
+1.1.Background of study2
+
+1.2.Problem Statement and Research Aims2
+
+1.3.Research Questions and Objectives2
+
+2.LITERATURE REVIEW3
+
+3.RESEARCH METHODOLOGY4
+
+4.RESULTS AND ANALYSIS5
+
+5.SUSTAINABILITY, INCLUSIVITY, AND SOCIETAL IMPACT7
+
+6.CONCLUSION8
+
+REFERENCES9
+
+APPENDICES11
+
+ABSTRACT
+
+[TITLE OF PROJECT]
+
+The purpose of this section is to provide a brief and comprehensive summary of the study. It is very important because it is all that many people will read. It should include a brief description of the problem being investigated, the methods used, the results, and their implications. The minimum number of words should be 250 while the maximum should be 500. At the end of the Abstract, a student should write at least five keywords.
+
+Keywords: manual, project, research, hypothesis
+
+LIST OF TABLES
+
+Table 1: Effect of the Bottleneck Station Position6
+
+LIST OF FIGURES
+
+Figure 1: Average system cost with respect to production rates5
+
+Figure 2: Adjusted frequency of keywords for each SDG [7]6
+
+INTRODUCTION 
+
+The main purpose of this section is to tell the reader why this study is performed. In other words, students must inform the reader of the research question and indicate why it is important, and how it is unique when compared to previous studies by relating to the references. It starts out broad and becomes more and more specific. For example, the student might begin by defining any relevant terms. Review the relevant research or literature to highlight the need for this specific type of research. Here the student should include hypotheses, rationales, and research objectives.
+
+The Bachelor’s Graduation Project typically ranges between 5,000 and 10,000 words. The report should be formatted with Times New Roman font, using 12pt for the main text and 10pt for captions, figures, tables, footnotes, endnotes, and long quotations. Margins should be set to 4 cm on the left, 3 cm at the bottom, and 2.5 cm at the top and right. Line spacing should be 1.5. Text should be justified on both sides, with consistent use of bullets and numbering throughout. 
+
+Pagination begins with Roman numerals ("iii") on the Approval page, transitioning to Arabic numerals ("1") at the introduction. Paragraphs should have an indented first line, with 12pt spacing between paragraphs. Block quotations should be indented from both margins. Abbreviations and acronyms must be defined upon first use. Tables, figures, and equations should be centrally aligned, properly numbered, and referenced. You can use footnotes for additional explanatory comments, legal or historical references, or citing sources that are not central to the argument but provide supplementary details.
+
+The equations should be numbered as in the example below:
+
+(1)
+
+where  and  such that for ,
+
+(2)
+
+Background of study
+
+Problem Statement and Research Aims
+
+These titles are given as examples and can be modified.
+
+Research Questions and Objectives
+
+These titles are given as examples and can be modified.
+
+LITERATURE REVIEW 
+
+Begin each new chapter on a separate page. 
+
+Review the relevant literature, focusing on studies directly related to your topic. Avoid providing an exhaustive historical overview and clearly highlighting the connection between past research and your current study.
+
+When listing the references, students should ensure they are clear about the type of source they are using. The rules about references differ between journal articles, electronic books, printed books, edited books, book chapters, magazine articles, online sources, conference proceedings, research reports, theses, and dissertations, etc. In IT study programs, we use the IEEE citation format for referencing. Please check How to Cite References: IEEE Documentation Style.
+
+Examples of references in the text are given in this paragraph. The theory was first put forward in 1987 [1]. Cicirello and Smith [2] have argued that … . For example, see [3]. Several recent studies [4], [5], [6] have suggested that…
+
+Using a reference manager is highly recommended for organizing and formatting citations. Tools like Mendeley, Zotero, or EndNote allow you to efficiently prepare your reference list in the required format, such as IEEE. These tools provide options for importing references directly from academic databases and ensure consistency throughout your work.
+
+RESEARCH METHODOLOGY
+
+Begin this chapter on a separate page.
+
+The purpose of this section is to describe in detail how the study was conducted. The methodology should be presented clearly and systematically so that the work can be understood and, where applicable, replicated based on the information provided.
+
+This chapter should describe the overall approach, methods, tools, data, models, or systems used in the project, as well as any assumptions or design choices made during the implementation.
+
+Use of AI Tools (Mandatory)
+
+This subsection must be included at the end of the Methodology chapter. It briefly states whether AI-based tools were used during the project (e.g., for coding assistance, data analysis, simulation, or text editing). If such tools were used, their role and scope must be clearly described. Responsibility for the correctness, originality, and verification of all results remains with the authors.
+
+Example statement:
+
+An AI tool was used to assist with code syntax suggestions and to improve language clarity in the report. All algorithms, implementations, and results were designed, implemented, and validated by the authors.
+
+RESULTS AND ANALYSIS
+
+Begin each new chapter on a separate page. 
+
+Briefly state the main findings in words. First, give a general description, and then go into the details. When presenting the results, try to emphasize the meaning of the statistics. That is, clearly describe what it is you are testing and what significance means for the variables involved.
+
+If you are presenting a lot of material here, you may wish to employ subheadings (as is done in the methods section). These subheadings should have meaning and relevance to the data and should help to organize your presentation of it. In other words, they should not be organized by the type of analysis employed. Since this is not expected by the reader, it is a good idea to precede the subheadings with a paragraph informing the reader of the logical organization of this section. In cases where the reader would expect something to be significant and it is not, you should address the issue.
+
+Figure 1. Average system cost with respect to production rates
+
+Center each figure on the page horizontally. Figures may be inserted wherever the author feels appropriate, but as a general rule, should appear as near as possible to the part of the text which refers to them. If the figure is taken from another source, provide proper citation following the format shown in the example below. 
+
+Figure 2. Adjusted frequency of keywords for each SDG [7]
+
+Number tables consecutively as they appear in your text. Place tables close to where they are first mentioned in your text, but do not split a table across pages. Label each table beginning with the table number followed by a description of the contents. Each row and column must have a heading. Abbreviations and symbols (e.g., "%" or "nos.") may be used.
+
+Do not change the number of decimal places or units of measurement within a column
+
+Use a zero before the decimal point when numbers are less than one. Write "0.23" not ".23" unless the number is a statistic that cannot be larger than one, for example a correlation r = .55, or a probability p < .01.
+
+Add notes to explain the table contents. These may be general notes or footnotes. The latter are labelled "a, b, c, etc.". 
+
+Table 1. Effect of the Bottleneck Station Position
+
+Bottleneck
+
+Cost
+
+Station 1
+
+58.086
+
+1.143
+
+1.023
+
+0.919
+
+0.915
+
+Station 2
+
+61.255
+
+3.120
+
+0.989
+
+0.894
+
+0.849
+
+Station 3
+
+63.174
+
+1.102
+
+2.837
+
+0.866
+
+0.810
+
+SUSTAINABILITY, INCLUSIVITY, AND SOCIETAL IMPACT
+
+Begin each new chapter on a separate page. 
+
+This section provides a brief reflection on the broader implications of the engineering solution beyond its technical performance. The discussion should be concise and may address aspects such as sustainability, inclusivity, ethical considerations, and societal impact, where relevant. A short paragraph is sufficient.
+
+Possible topics include energy and resource efficiency, accessibility and usability, long-term maintainability and cost, data privacy and security, or potential unintended consequences of the solution. Where appropriate, reference may be made to the United Nations Sustainable Development Goals (SDGs) as a general framework (overview available at https://sdgs.un.org/goals). Explicit SDG mapping is not mandatory.
+
+Example section: (for guidance only)
+
+The proposed system was designed with efficiency and long-term sustainability in mind. Resource usage was improved by selecting lightweight algorithms, limiting unnecessary data storage, and avoiding continuous background processing. Computational overhead was reduced by adjusting model complexity and processing frequency to match actual system requirements rather than maximum capacity. Basic accessibility considerations were incorporated through clear layouts, readable text sizes, and consistent navigation. From an ethical perspective, the system was designed to operate without collecting personal or sensitive data, and all processed inputs were anonymized. These design choices support responsible use of resources and reliable system operation, aligning with general principles of innovation and responsible consumption, such as those reflected in SDG 9 and SDG 12.
+
+CONCLUSION
+
+Begin each new chapter on a separate page. 
+
+The conclusion should summarize the key findings, highlights the contributions of the research and potential directions for future work.
+
+REFERENCES
+
+[1]E. Zitzler, E. Technische, and H. Zürich, “Evolutionary Algorithms for Multiobjective Optimization: Methods and Applications,” 1999. Accessed: Jun. 22, 2021. [Online]. Available: http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.433.2828&rep=rep1&type=pdf
+
+[2]V. Cicirello and S. Smith, “Enhancing Stochastic Search Performance by Value-Biased Randomization of Heuristics,” J. Heuristics, vol. 11, pp. 5–34, 2005, doi: 10.1007/s10732-005-6997-8.
+
+[3]Y. Zong, L. Mihet-Popa, D. Kullmann, A. Thavlov, O. Gehrke, and H. W. Bindner, “Model predictive controller for active demand side management with PV self-consumption in an intelligent building,” IEEE PES Innovative Smart Grid Technologies Conference Europe, 2012, doi: 10.1109/ISGTEUROPE.2012.6465618.
+
+[4]J. Rezwana and M. Lou Maher, “Increasing Women’s Participation in CS at Large Public Universities: Issues and Insights,” ACM Inroads, vol. 14, no. 2, pp. 18–25, Jun. 2023, doi: 10.1145/3584181.
+
+[5]L. J. Sax et al., “Anatomy of an Enduring Gender Gap: The Evolution of Women’s Participation in Computer Science,” J Higher Educ, vol. 88, no. 2, pp. 258–293, Mar. 2017, doi: 10.1080/00221546.2016.1257306.
+
+[6]M. Sekmokas and Ž. Vitaitė, “ICT workforce in Europe and its gender challenge after Covid-19. An overview of good practice solutions, with a focus on the Nordic-Baltic region. ,” 2021.
+
+[7]L. Tasakovic and O. Buyukdagli, “Impact assessment methods for teaching activities on sustainable development goals in higher education institutions: A case study from a Bosnian university,” Heritage and Sustainable Development, vol. 6, no. 2, pp. 445–458, 2024, doi: 10.37868/hsd.v6i2.386.
+
+APPENDICES
+
+Appendices (singular: appendix) can include texts, lists, maps, charts, graphs and other materials which are either too long to be inserted into the main text (chapters) of the project, or which are interesting, but not centrally important, to the discussion in the main text.
+
+When deciding where to put some illustrative material, perhaps the following can be used as a guide: If the material takes up less than one page, it can easily be put in the main text. If the material requires about one complete page, a decision must be made based on how useful or important it is to the discussion in the main text. If the material comprises more than one page, it would probably be best as an appendix. Finally, if a long text is being used for an analysis, it might be best to put the whole text together as an appendix, and to put short extracts of the text in the main body of the work as they are being discussed or analyzed. 

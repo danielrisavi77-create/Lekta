@@ -20,10 +20,10 @@
       "autoFixable": true,
       "fixerId": "paper-size-fixer",
       "verifiedHash": "52db197d9244f792219b5e46dc1eb9a35e98d92302a72b74c7d8020dcc3dfd6b",
-      "lastVerified": "2026-08-01",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
-      "confirmedVia": "owner-bulk-approval"
+      "confirmedVia": "agent-owner-order"
     },
     {
       "ruleId": "effectus-seminarski--margins",
@@ -49,10 +49,10 @@
       "autoFixable": true,
       "fixerId": "margins-fixer",
       "verifiedHash": "52db197d9244f792219b5e46dc1eb9a35e98d92302a72b74c7d8020dcc3dfd6b",
-      "lastVerified": "2026-08-01",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
-      "confirmedVia": "owner-bulk-approval"
+      "confirmedVia": "agent-owner-order"
     },
     {
       "ruleId": "effectus-seminarski--font",
@@ -75,10 +75,10 @@
       "autoFixable": true,
       "fixerId": "font-fixer",
       "verifiedHash": "52db197d9244f792219b5e46dc1eb9a35e98d92302a72b74c7d8020dcc3dfd6b",
-      "lastVerified": "2026-08-01",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
-      "confirmedVia": "owner-bulk-approval"
+      "confirmedVia": "agent-owner-order"
     },
     {
       "ruleId": "effectus-seminarski--font-size",
@@ -99,10 +99,10 @@
       "autoFixable": true,
       "fixerId": "font-fixer",
       "verifiedHash": "52db197d9244f792219b5e46dc1eb9a35e98d92302a72b74c7d8020dcc3dfd6b",
-      "lastVerified": "2026-08-01",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
-      "confirmedVia": "owner-bulk-approval"
+      "confirmedVia": "agent-owner-order"
     },
     {
       "ruleId": "effectus-seminarski--justify",
@@ -123,10 +123,10 @@
       "autoFixable": true,
       "fixerId": "alignment-fixer",
       "verifiedHash": "52db197d9244f792219b5e46dc1eb9a35e98d92302a72b74c7d8020dcc3dfd6b",
-      "lastVerified": "2026-08-01",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
-      "confirmedVia": "owner-bulk-approval"
+      "confirmedVia": "agent-owner-order"
     },
     {
       "ruleId": "effectus-seminarski--line-spacing",
@@ -147,10 +147,10 @@
       "autoFixable": true,
       "fixerId": "line-spacing-fixer",
       "verifiedHash": "52db197d9244f792219b5e46dc1eb9a35e98d92302a72b74c7d8020dcc3dfd6b",
-      "lastVerified": "2026-08-01",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
-      "confirmedVia": "owner-bulk-approval"
+      "confirmedVia": "agent-owner-order"
     },
     {
       "ruleId": "effectus-seminarski--page-count",
@@ -172,10 +172,10 @@
       "status": "verified",
       "scored": true,
       "verifiedHash": "52db197d9244f792219b5e46dc1eb9a35e98d92302a72b74c7d8020dcc3dfd6b",
-      "lastVerified": "2026-08-01",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
-      "confirmedVia": "owner-bulk-approval"
+      "confirmedVia": "agent-owner-order"
     },
     {
       "ruleId": "effectus-seminarski--reference-count",
@@ -194,10 +194,10 @@
       "status": "verified",
       "scored": true,
       "verifiedHash": "52db197d9244f792219b5e46dc1eb9a35e98d92302a72b74c7d8020dcc3dfd6b",
-      "lastVerified": "2026-08-01",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
-      "confirmedVia": "owner-bulk-approval"
+      "confirmedVia": "agent-owner-order"
     },
     {
       "ruleId": "effectus-seminarski--required-sections",
@@ -248,10 +248,10 @@
       "status": "verified",
       "scored": true,
       "verifiedHash": "52db197d9244f792219b5e46dc1eb9a35e98d92302a72b74c7d8020dcc3dfd6b",
-      "lastVerified": "2026-08-01",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
-      "confirmedVia": "owner-bulk-approval"
+      "confirmedVia": "agent-owner-order"
     },
     {
       "ruleId": "effectus-seminarski--citation-style",
@@ -270,10 +270,10 @@
       "status": "verified",
       "scored": true,
       "verifiedHash": "52db197d9244f792219b5e46dc1eb9a35e98d92302a72b74c7d8020dcc3dfd6b",
-      "lastVerified": "2026-08-01",
-      "verifiedBy": "owner-bulk-approval",
+      "lastVerified": "2026-12-27",
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
       "reviewedBy": null,
-      "confirmedVia": "owner-bulk-approval"
+      "confirmedVia": "agent-owner-order"
     },
     {
       "ruleId": "effectus-seminarski--abstract-length",

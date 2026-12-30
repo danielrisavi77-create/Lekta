@@ -1,6 +1,8 @@
 /** Tumacenje naziva obveznih dijelova iz profila: upute ih opisuju rijecima koje u radu nisu naslov. */
 import { normalize } from '../utils/helpers.ts';
 
+import { referenceTitles } from './basic-section-variants';
+
 /** Opis stranice ili cjeline ("Naslovna stranica", "Glavni dio"): student ga ne pise kao naslov. */
 const DESCRIPTION = /^(?:(?:druga(?:ili)?|unutarnj[ae]|unutrasnj[ae])*naslovn(?:a|ic[au])|koric[ae]|po[dt]koric[ae]|titelblatt$|(?:glavni|sredisnji)dio(?:rada)?$|tekstrada$|hauptteil$)/;
 const withoutNote = (text: string): string => normalize(text.replace(/\([^)]*\)/g, ' '));
@@ -10,7 +12,7 @@ const isDescription = (text: string): boolean => DESCRIPTION.test(withoutNote(te
 export const isDescriptiveSection = (label: string, terms: readonly string[]): boolean =>
   isDescription(label) || (terms.length > 0 && terms.every(isDescription));
 
-const REFERENCES = ['literatura', 'popisliterature'];
+const REFERENCES = ['literatura', 'popisliterature', ...referenceTitles];
 /** Isti dio pod drugim cijelim naslovom; "Literatura i film" zato nije popis literature. */
 const SAME_SECTION: Readonly<Record<string, readonly string[]>> = {
   literatura: REFERENCES,

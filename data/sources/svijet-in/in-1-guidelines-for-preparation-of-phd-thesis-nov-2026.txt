@@ -1,0 +1,617 @@
+Annexure-11
+THE NORTHCAP UNIVERSITY, GURGAON
+GUIDELINES FOR PREPARATION OF Ph.D. THESIS
+(Prescribed Format and Specifications and Forms)
+1. GENERAL
+The thesis is meant to be a detailed exposition of the Ph.D. dissertation work with
+definition of the problem, state-of-the-art literature in the area, theoretical/experimental procedures
+used, important results obtained, conclusions and suggestions for any future works. The thesis
+should clearly highlight the original contributions by the candidate. It should be characterized by
+discovery of facts, new/fresh approach towards interpretation of facts and theories or significant
+contribution to knowledge of design or development, or analysis or a combination of them. It
+should bring out clear evidence of the candidate’s capacity for analysis and judgment and also
+his/her ability to carry out independent investigation, design or development. The thesis should be
+submitted within nine months of submission of the accepted synopsis.
+2. NUMBER OF COPIES TO BE SUBMITTED
+Three hard copies and one soft copy (pdf file) in a properly labelled flash drive are to be
+submitted to the Chairman of the Board of Doctoral Research (BDR). These will be needed for
+evaluation of the thesis by the thesis examiners.
+3. LANGUAGE
+Language of the thesis will be English unless the subject of the thesis requires the language
+to be other than English fully or in part, for which permission of the Academic Council, through
+the proper process initiated by SRC, is required.
+4. SIZE OF THESIS
+The size of the thesis should typically be of 250 pages long, typed on both sides of good
+quality A4 size white bond paper. It should be remembered that the referees take longer to review
+very long thesis and due care should be taken to be concise so that the length of the thesis is
+reasonable.
+5. LAYOUT OF THESIS
+i. Cover Page & Title Page
+ii. Certificate from the Supervisor(s)
+iii. Certificate from the Candidate
+iv. Dedication (Optional)
+v. Acknowledgement
+vi. Table of Contents
+vii. List of Figures
+viii. List of Tables
+ix. List of Symbols
+x. List of Abbreviations (Optional)
+xi. Abstract
+-1-
+
+xii. Text of the Thesis (For guidance only)
+Introduction (Chapter 1)
+Brief survey of earlier related work
+Theoretical Background
+Research Methodology and Experimental Procedures
+Major Results on Topic 1 and Discussion
+Major Results on Topic 2 and Discussion
+Major Results on Topic 3 and Discussion Summary and Conclusions
+xiii. Appendices (Optional)
+xiv. References (pointed references only in the body)
+xv. List of Publications (from the PhD work of the student)
+xvi. Biographical Sketch of the Scholar
+6. BRIEF DESCRIPTION OF THE CONTENTS OF THE THESIS
+6.1 Cover Page & Title page
+The title of the thesis should be carefully chosen to represent the subject content of the Ph.D.
+Research Proposal as accurately as possible. The title of the thesis should not be more than two lines.
+6.2 Certificate from the Supervisor(s)
+Certification from the Supervisor is required as per the Rules and Regulation for Ph.D. students
+of the University.
+6.3 Certificate from the Candidate
+A certification against plagiarism and other malpractices from the student submitting the Ph.D.
+thesis is required.
+6.4 Dedication from the Candidate
+The candidate may dedicate the thesis to any one he/she likes. This is, however, optional.
+6.5 Acknowledgement
+The student can give his/her acknowledgement to all individuals or organizations, who helped
+him/her during his/her Ph.D. research work leading to the thesis.
+6.6 Table of Contents
+The table of contents should list all material following it (list of figures, list of tables, abstract,
+chapters, headings, sub-headings and sub-subheadings, etc. in the body of the thesis).
+6.7 List of Figures
+The List of Figures should list the figure numbers, corresponding figure captions and page
+where the given figure appears.
+6.8 List of Tables
+-2-
+
+The List of Tables should list the Table numbers, corresponding Table captions and
+page where the given Table appears.
+6.9 Abstract
+The Abstract of the thesis should state the problem under investigation in the thesis
+and should briefly describe the methods and procedures used to obtain and analyse the data. It
+should also give the main results or conclusions of the thesis. The abstract should not be more
+than two pages.
+6.10 Text of the Thesis
+The text of the thesis usually contains Chapters on Introduction, Literature Survey, the
+work done and results obtained and critical discussion of the results and the summary and
+conclusions. Introduction is usually the Chapter 1. The exact formulation of these chapters
+depends on the type of work done and flexibility is available to the student to devise his/her
+design of these chapters giving text of the thesis. Introduction Chapter usually gives the
+general background of the work done, definition of the problem addressed in the thesis and
+main expected conclusion of the research work. Chapter on Literature Survey gives the state-
+of-art in the problem area defined and next chapter gives the research methodologies adopted
+in the thesis. The main chapters of thesis describing the work done by the students and
+consequences of these results must be elaborated so that it becomes clear how the work was
+done and what is its unique outcome. The Chapter on Conclusions must summarise the main
+results, give the conclusions arrived at and suggest future course work in the area of research
+undertaken by the student.
+6.11 Appendices
+Appendices are not normally required in a thesis. Only if it becomes unavoidable, one
+or more appendices can be included.
+6.12 List of Symbols used in the Thesis
+A List of Symbols used in the thesis and their corresponding full forms are given.
+6.13 List of Abbreviations used in the Thesis
+A List of Abbreviations used in the thesis and their corresponding full forms are
+given. However this is optional.
+6.14 References
+A List of References numbered numerically in an increasing order used in the thesis is
+given at the end of all the Chapters. It must be ensured that actual publications referred to in
+the text actually exist.
+6.15 List of Publications
+A List of Publications that came out of the research work carried out in the thesis
+along with the PCN.
+7. TYPING INSTRUCTIONS
+7.1 Margin and Font:
+-3-
+
+The thesis should have the following page margins
+Top edge: 25 to 30 mm
+Bottom edge: 25 to 30 mm
+Left side: 35 to 40 mm
+Right side: 25 to 30 mm
+The Thesis must be prepared using standard word processing software and printed
+using a laser printer. All text and other items must appear on both sides of the paper. The text
+shall be typed in the Font Style “Times New Roman” with Font Size of 12 for the general text.
+Smaller font size of 10 may be appropriate for footnotes or other material outside of the main
+text. Colour of the text should be ordinarily black unless the context requires a different
+colour.
+7.2 Line Spacing
+The line spacing of the text should be 1.5. Line spacing of Figure captions and Table
+captions should also be 1.5.
+7.3 Cover Page & Title Page
+A title page is required for the thesis. The title should be written using all capital
+letters, centred within the left and right margins, and spaced about 35mm from the top of the
+page. A specimen copy of the Cover page & Title page for thesis is given Thesis Format in
+Annexure A.
+7.4 Certificate from the Supervisor(s)
+Please see the Thesis Format in Annexure A.
+7.5 Certificate of the Candidate
+Please see the Thesis Format in Annexure A.
+7.6 Table of Contents
+The formatting of Table of Contents is given in the Thesis Format in Annexure A.
+7.7 List of Figures
+The List of Figures should contain the Figure Nos. and the respective Captions as they
+appear in the text and should follow the same sequence.
+7.8 List of Tables
+The List of Tables should contain the Table Nos. and the respective Captions as they
+appear in the text and should follow the same sequence.
+7.9 Abstract
+An Abstract of the Thesis not exceeding two pages must be given at the start of the
+main text of the Thesis before the Chapter 1.
+7.10 Chapters
+Introduction is usually the first chapter labelled as Chapter 1. All Chapters should be
+numbered using Arabic numerals 1, 2, 3, etc. with a format as given in the Annexure A. Name
+of the Chapter should follow the Chapter number. Chapter number and Chapter Title should
+-4-
+
+be printed using Bold Capital letters of Font Size 18. They should be centre justified.
+7.11 Chapter Section Headings
+7.11.1 Main Sections of Chapter
+All Headings of Main Sections of a Chapter should be numbered as 1.1, 1.2, 2.1, 4.2,
+etc. using bold letters of Font size 14. Such heading of type 1.1 should be flush with the left
+margin as given in the template for the thesis in Annexure A.
+7.11.2 Second Section Heading
+Second section headings should be numbered as 1.1.1, 1.2.2, 2.1.2, 4.2.3, etc. using
+bold letters of Font size 12.Such heading of the type 1.1.1 should be flush with the left
+margin as given in the template for the thesis in Annexure A.
+7.11.3 Third section Heading
+Third section headings should be numbered as 1.1.1.1, 1.2.2.1, 2.1.2.2, 4.2.3.2, etc.
+using bold letters of Font size 12. Such heading of the type 1.1.1.1 should be flush with the
+left margin as given in the template for the thesis in Annexure A.
+7.11.4 Subsequent Section Headings:
+All subsequent subheadings should increase numerically with margin flush with the
+left margin.
+7.11.5 Line Spacing after Sections and Headings
+There should be 1.5 line-spacing between each neighbouring section and next
+sections. All text should start after the heading of a section/second section/third section after
+1.5 line-spacing as given in the template for the thesis in Annexure A.
+7.11.6 First Line Indent
+First line of all paragraphs should be indented by 6mm from the left as given in the
+template for the thesis in Annexure A.
+7.12 Page Numbering
+7.12.1 Numbering of Main Text
+The pages in the main text of the thesis (starting with the first page of the Chapter 1)
+should be numbered using Arabic numerals (1, 2, 3, etc.).
+7.12.2 Numbering of Starting Pages
+The page numbering for all items after the Table of Content and before the main body
+of the text of the thesis should be done using lower case Roman numerals (i, ii, iii, etc.).
+7.12.3 Position of Page Numbers
+Page numbers should be placed at the centre of the bottom of the each page.
+7.13 Referencing
+7.13.1 Numbering the References
+-5-
+
+References are to be listed with their serial numbers as [1], [2],…and so on as they are
+referred to in the body of the thesis with their serial numbers (say [2])
+Only those, which are cited in the thesis, need be given in the list of references.
+Formats for the references are given later on.
+7.13.2 Reference Citation inside Text of the Thesis
+When referring to a reference item of the List of References inside the main body of
+the text of the thesis, the reference number, as in [2] should be used. “Ref. [3]” or “Reference
+[3]” should not be used except at the beginning of a sentence, e.g. “Reference [3] shows
+…”.Multiple references inside the text are to be each numbered and kept inside one square
+bracket (e.g. [2, 3, 4, 6]). References should appear in text sequentially with increasing Arabic
+numerals being used.
+7.13.3 Line Spacing of List of References
+List of References should have line spacing of 1.5.
+7.14 Equations
+7.14.1 Equation Editor
+Equations should be typed using an equation editor with Times New Roman Font of
+readable size within the page margin.
+7.14.2 Equation Numbering
+They should be numbered chapter-wise sequentially using Arabic numeral as 1.1, 1.2,
+2.1, 4.2, etc. inside ( ) brackets. The first number (of say 2.3) is the chapter number and the
+second number is the serial number of the equation in that chapter.
+In the text, any equation should be referred as (for example) “equation 3.2” or “eq.
+4.2”
+7.15 Tables
+7.15.1 Table Positioning and Numbering
+Tables must be placed as close as possible to their first mention in the text. Tables
+should not appear at the end of the thesis. All information in Tables should have font size /
+border width sufficient to become visible. Tables with their captions should be sequentially
+numbered chapter-wise using Arabic numeral as 1.1, 1.2, 2.1, 4.2, etc. (e.g., Table 1.2, Table
+2.3) and typed within the specified margin. The first number (of say Table 2.3) is the chapter
+number and the second number is the serial number of the Table number in that chapter. In the
+text, any Table should be referred as (for example) “Table 3.2” with capital “T”.
+7.15.2 Large Size Tables
+Large size Tables should be folded to A4 size before insertion.
+7.15.3 Table Caption
+Table caption should have the Table number and be displayed centre aligned above the
+Table. Table caption should adequately explain the data in the table without referring to the
+text extensively. Table caption can have line spacing of 1.5.
+-6-
+
+7.15.4 Positioning Table inside Text
+If any Table occupies only half a page or less, it may appear on the same page as the
+Text but separated above and below by triple line spacing. If the Table appears with the text
+in any page, the Table must be centred horizontally within the page.
+7.16 Figures
+7.16.1 Positioning and Numbering of Figures
+Figures must be placed as close as possible to their first mention in the text. All
+information in Figures should have font size / line width sufficient to become visible. All
+photographs included in the Thesis should be glossy. Figures with their captions should be
+numbered chapter-wise using Arabic numeral as 1.1, 1.2, 2.1, 4.2, etc. (e.g., Figure 1.3, Figure
+2.4) and typed within the specified margin. The first number (of say Figure 2.3) is the chapter
+number and the second number is the serial number of the figure in that chapter. Within each
+figure, sub-figures can be given alphanumeric numbering of (a), (b),... In the text, any Figure
+should be referred as (for example) “Figure 3.2” with capital “F”. Please do not use
+abbreviation for Figure (e.g., Fig.).
+7.16.2 Large Size Figure
+Large size figures should be preferably reduced to the appropriate A4 size by
+photography or otherwise before insertion. Else large figures must be folded to A4 size before
+insertion. If large size drawings are to be included, they should be kept at the back of the
+thesis in a separate pocket.
+7.16.3 Drawing Software
+Line Drawings/figures must be drawn using good quality standard software that
+provides vector rather than bit-map graphics. Figures must be scalable.
+7.16.4 CAD Drawing
+In case drawings are made using CAD packages, then a CDROM/DVD containing all
+the files and details of the packages used should be included.
+7.16.5 Images and Photographs
+Images, Photographs, etc. must be presented in resolution exceeding 300dpi with 256
+gray scales for the monochrome images and 24 bit per pixel for the colour images. Image file
+embedded in the Word processed file should be in either „tiff‟ or „jpg‟ format. In graphs, line
+thickness should be size 2 points.
+7.16.6 Figure Caption
+Figure caption should have the figure number and be displayed below the figure.
+Figure caption should adequately explain the data in the figure without referring to the
+text extensively. Figure caption can have line a spacing of 1.5.
+7.16.7 Positioning Figure inside Text
+If any Figure occupies only half a page or less, it may appear on the same page as the
+text but separated above and below by triple line spacing. If the Figure appears with the text
+on any page, the Figure must be centred horizontally within the page.
+8. Units
+-7-
+
+All parameters used should be in SI units unless specifically required otherwise. In
+such special cases, the quantity should also be given in SI units at least at the start of use of
+such non-SI unit.
+9. Footnotes
+9.1 Placement of Footnotes
+Footnotes that provide bibliographic reference, supplementary information, opinions,
+explanations, or suggestions that are not part of the text must appear at the bottom of the page
+as a footnote. Their placement should ensure that they appear as near as possible to the
+referenced passage. Lengthy footnotes may be avoided and, if absolutely required, they may
+be continued on the next page.
+Footnotes should appear below the bottom of the text separated by a line drawn across
+the page.
+9.2 Numbering of Footnotes
+Footnotes should be sequentially numbered chapter-wise using Arabic numeral as 1.1,
+1.2, 2.1, 4.2, etc. (e.g., Table 1.2, Table 2.3) and typed within the specified margin. The first
+number (of say Footnote 2.3) is the chapter number and the second number is the serial
+number of the Footnote in that chapter.
+9.3 Line Spacing of Footnotes
+Each Footnote may be single-spaced within each entry, but there must be double-
+spacing between neighbouring entries.
+10. FORMAT FOR REFERENCING
+Format for referencing will be as follows:
+10.1 Journal Publication
+Author Name, “Name of paper”, Title of Periodical, vol. x, no. x, pp. xxx-xxx, Year.
+Example:
+[1] B.K. Samanta, M. Maity, S. Dalal and A.K. Banthia, “Piezoelectric properties
+of modified epoxy: Effect of chain length”, Journal of Applied Physics, vol.
+135, no.4, pp. 216-223, 2006.
+10.2 Book Chapter / Book
+Author Name, “Title of chapter in the book,” in Title of the Published Book,
+authored. City of Publisher, and Country if not USA: Abbrev. of Publisher, year,
+ch. x, sec. x, pp. xxx–xxx.
+Examples:
+[2] S.N. Tewari, “Fabrication of ultra-thin oxide gate dielectric for VLSI” in A
+Monograph on Device Processing, Dehradun, India, International Book
+Distributors, 1992, pp. 498.
+[3] S. Bedi, Random numbers for dummies, New Delhi, J. Wiley, 1994.
+10.3 Thesis
+-8-
+
+Author Name, “Title of Thesis”, M.Tech./Ph.D. Thesis (unpublished), Department,
+University, City, Country, pp. xxx - xxx, Month, year.
+Example:
+[4] B.K. Das, “Some Aspects of Displacive Phase Transformation in Nb-Ru Equi-
+atomic Alloys”, Ph.D. Thesis (unpublished), University of Illinois, Urbana,
+USA, pp. 110-115, January, 1971.
+10.4 Reports
+Author Name, “Title of report,” Abbrev. Name of Co., City of Co., Abbrev. State,
+Report No.xxxxx, year
+Example:
+[5] B.K. Das and S.N. Singh, “Calibration program for the silicon solar cells”,
+National Physical Laboratory, New Delhi, India, Report no. EM-2001-1202,
+2001.
+10.5 Handbook
+Name of Manual/Handbook, x ed., Abbrev. Name of Co., City of Co., Abbrev. State,
+year, pp. xxx-xxx.
+Example:
+[6] Handbook on Electronics, 3rd ed., ed. R. K. Patel, IETE, New Delhi, India,
+1985, pp. 44–60.
+10.6 Conference Proceedings
+Author Name, “Name of paper”, in Proceedings of Conference Name, City,
+Country, Ed. by Name of Editors, pp. xxx – xxx, Dates, Month, year.
+Example:
+[7] S.D. Naik, S.K. Apte, R.S. Sonawane, B.B. Kale, N. Pavaskar and B.K. Das
+"Nano size Mn3O4 (hausmanite) powder preparation by microwave and its
+characterization", in Proceedings of the Ninth International Conference on
+Ferrites (ICF-9),San Francisco, USA, Ed. by Ronald Soohoo, American
+Ceramic Society, pp.853-858, 2005.
+10.7 Conference Presentation
+Author Name, “Name of paper”, Conference Name, City, Country, Dates,
+Month, year.
+Example:
+[8] R. Kishore, S.N. Singh and B.K. Das, “Growth of silicon nitride by plasma
+enhanced chemical vapour deposition for antireflection coating on silicon solar
+cells”, Second Annual General Meeting of Materials Research Society of India,
+New Delhi, July 1991.
+10.8 Patent
+Author Name, “Title of the Patent”, Patent Office, Patent no. xxxxxxxxx, date, year
+Example:
+[9] G.C. Jain, C.V. Ganapathy, G. Govindswamy, B.K. Das, H.S. Kalsi, T.R.
+Puspangadan, S. Chandra, S.C. Gupta, S.S. Hanspal, T. Podikunju and R.S.
+Khanduja, "Improvement in or relating to manufacture of medium wave
+-9-
+
+cup and drum cores", Indian Patent No. 140966, 1976.
+10.9 Web Page
+Web Page Owner, Accessed: http://xxxx.xxxx.xxxx, date, year
+Example:
+[10] Wikipedia webpage, Accessed:
+http://en.wikipedia.org/wiki/Integrated_circuit, 29 November, 2013.
+10.10 Yet to be Published Work:
+[11] A. K. Nigam, “A note on antenna arrays,” IEEE Trans. Antennas Propag...,
+to be published.*** This style should be used only when the paper has been
+accepted or scheduled for a future publication, i.e., “to appear in.” should not be
+used***
+[12] S. S. Klien, “Effect of gamma function on population distribution analysis,”
+submitted for publication. *** This style is to used only when the paper has not
+yet been accepted or scheduled for publication, i.e., “to appear in.” should not be
+used***
+[13] S. S. Klien, “Effect of gamma function on population distribution
+analysis,” unpublished. *** This style is to used only when the paper has not
+yet been sent for publication, i.e., “to appear in.” should not be used***
+Full names of the Journals and Conferences, not their abbreviations, should be
+given.
+For any other case, please refer to IEEE format for referencing at IEEE Explorer
+website:
+http://www.ieee.org/publications_standards/publications/authors/author_templates.
+html
+The School of Law can use any of the following formats for the references:
+The Blue book, The Indigo Book, The University of Chicago Manual of Legal
+Citation (The Maroonbook), The Oxford Standard for Citation of Legal Authorities,
+APA Publication Manual of the American Psychological Association, Harvard
+Referencing System
+11. USE OF COPYRIGHTED MATERIAL
+While using material copyrighted by others, the student must give full credit to
+the author and publisher of the work used. For materials that are reproduced in the thesis
+as complete unit, e.g., poems letters, short stories, essays, journal articles, complete
+chapters or sections of books, maps, charts, graphs, tables, figures, drawings, or other
+illustrative materials, permission from the copyright owner must be obtained.
+12. BINDING SPECIFICATIONS FOR THESIS FOR
+SUBMISSION
+All six copies required for submission of the thesis for examiners should be
+neatly sewn and spiral bound using flexible soft cover of thick blue colour art paper. The
+cover should be printed in black letters and the text for printing should be identical to
+that prescribed for the title page.
+-10-
+
+13. BINDING SPECIFICATIONS FOR FINAL ACCEPTED
+THESIS
+After viva voce examination and acceptance of the thesis, three copies of the
+hard bound Thesis should be submitted (one copy each for Main Library,
+Departmental/School Library and the UGC Shodhganga collection of INFLIBNET
+Centre). They must be neatly sewn and bound using flexible hard cover of thick blue
+colour art paper. The front hard cover should be printed in golden letters and the text for
+printing should be identical to that prescribed for the title page. The inner title page shall
+be printed in black letters. The front cover should have printing on the side to include the
+author’s name, abbreviated thesis title (optional), degree, department, and the year.
+The hard bound copies of the thesis must contain the following copyright
+notice at the bottom of the back page of the inner title page:
+© NCU University, Gurgaon
+All rights reserved.
+14. SUBMISSION OF THESIS AND FORMS
+The candidate has to submit the Ph.D. Thesis within nine months from the date
+of approval of the Synopsis by the DRC (Dept. Research committee) to be confirmed by
+Chairman SDRC and then Chairman BDR. If the Thesis is not submitted within nine
+months of approval of the Synopsis, a fresh Synopsis must be submitted along with the
+required forms and certificates.
+The scholar shall submit three (3) printed copies of his/her soft-bound thesis along
+with the plagiarism report, No-dues certificate, Form Thesis-01 and a flash-drive of the
+thesis in PDF format to the chairman, BDR through DRC. The soft copy in pdf format of
+submitted thesis also needs to be emailed at phdcell@ncuinda.edu. The DRC shall
+recommend the thesis for acceptance to the Dean (PhD cell) for further processing.
+15. AMENDMENTS
+These rules can be relaxed, in special circumstances, by the Academic Council
+on recommendation of Chairman, BDR for valid written reasons.
+
+ANNEXURE A
+(A typical Template of Ph.D. Thesis, Cover Page and Other Pages; NCU logo should
+be reproduced perfectly in shape color and text)
+<Cover/Title Page> <Font Style Times New Roman>
+<Font Size 14><bold>
+Title of the THESIS
+<Font Size 18><bold><1.5 line spacing>
+STUDIES ON THE DESIGN OF LOW POWER MEMS
+ACTUATOR
+<Font Size 14>
+Thesis submitted
+in partial fulfilment of the requirements for the award of the Degree of
+<Font Size 16><bold>
+DOCTOR OF PHILOSOPHY
+<Font Size 14><Italic>
+by
+<Font Size 16><bold>
+RAVINDER JAIN
+Regn. No.: 13ECD002
+<Font Size 14><Italic>
+to
+<Font Size 16><bold>
+DEPARTMENT OF MECHANICAL ENGINEERING
+SCHOOL OF ENGINEERING AND TECHNOLOGY
+THE NORTHCAP UNIVERSITY
+GURGAON- 122017
+<Font Size 14><bold>
+JULY 2015
+<logo size 38 x 35 mm>
+-12-
+
+<Certificate from Supervisor(s)>
+<Font Size 16><bold><1.5 line spacing>
+Certificate from the Supervisor(s)
+<Font Size 12><bold><1.5 line spacing>
+This is to certify that the thesis entitled “………………………………… (TITLE OF THE
+THESIS)” submitted to NCU, Gurgaon, in partial fulfilment of the requirements for the
+award of degree of Doctor of Philosophy in Department/School of
+……………………………………(name of the Department/School) embodies the original
+research work carried out by Mr./Ms.……….………….. (Name of the candidate) under
+my/our supervision and has not been submitted in part or full for any other degree or
+diploma of NCU, Gurgaon or of any other university/institution anywhere.
+Signature Date:(Name of Supervisor)
+Supervisor Place:
+Designation
+Signature Date:(Name of Supervisor)
+Supervisor Place:
+Designation
+Signature
+(Name of Supervisor) Date:
+Supervisor Place:
+Designation
+-13-
+
+<Certificate from the Student>
+<Font Size 16><bold><1.5 line spacing>
+Certificate from the Student
+<Font Size 12><1.5 line spacing>
+Thesis Title: __________________________________________________________
+_____________________________________________________________________
+Degree for which the thesis is submitted: DOCTOR OF PHILOSOPHY
+I hereby declare that:
+1. The work presented in this thesis is original and has been carried out by me as a
+student of The NorthCap University.
+2. To the best of my knowledge, the work presented in this thesis has not been
+submitted, either in whole or in part, to any other institution/university for the award
+of any degree or diploma.
+3. I have adhered to the guidelines prescribed by The NorthCap University for thesis
+preparation.
+4. I have complied with the provisions of the University’s Honor Code and have
+neither engaged in nor tolerated any form of academic dishonesty, including
+plagiarism, intentional data fabrication, data falsification, data misrepresentation, or
+unauthorized collaboration.
+5. I take full responsibility for all data presented in this thesis and confirm that no data
+has been collected without appropriate permission. Where required, ethical approval
+has been obtained for the research, and all relevant approvals and documentation
+have been included as part of the thesis submission.
+6. All sources of information, including data, ideas, and text, have been duly
+acknowledged and appropriately cited in the thesis.
+7. The use of artificial intelligence (AI) tools (if any), including large language models,
+has been appropriately disclosed. All analysis, interpretations, and conclusions
+presented in this thesis are my own.
+8. I understand that any violation of the above provisions may lead to appropriate
+action as per The NorthCap University rules, including withholding of degree
+approval or revocation of the degree, as applicable under regulations of The
+NorthCap University.
+Date:
+Place: ________________________
+(Signature of the student)
+Name: ______________________
+Regn. No.: ___________________
+-14-
+
+<A typical Specimen of Table of Content>
+<Font size 16><bold>
+Table of Contents
+<FONT SIZE 12>
+Chapter/
+Section
+1
+2
+3
+4
+5
+6
+7
+Appendix – 1
+Appendix – 2
+Title of Chapter/Section
+List of Figures
+List of Tables
+Abstract
+INTRODUCTION
+BRIEF SURVEY OF EARLIER RELATED WORK
+2.1 Design of MEMS cantilever structures
+2.1.1 Materials for MEMS cantilever
+2.2 Design of sensing circuits
+2.2.1 Frequency Response
+RESEARCH METHODOLOGY AND
+EXPERIMENTAL PROCEDURES
+3.2 Software Tools Used
+3.3 Measurement of sensitivity of sensors
+MAJOR RESULTS ON TOPIC 1 AND
+DISCUSSION
+MAJOR RESULTS ON TOPIC 2 AND
+DISCUSSION
+MAJOR RESULTS ON TOPIC 3
+AND DISCUSSION
+Summary and Conclusions
+Calculation of stress using FEM method
+Stress strain behaviour of various cantilevers
+List of Symbols used in the Thesis
+List of Abbreviations used in the Thesis (Optional)
+References
+List of Publications (from the PhD work of the
+student)
+Page
+no.
+i
+ii
+iv
+1
+15
+17
+19
+35
+40
+45
+47
+58
+65
+95
+125
+180
+190
+200
+201
+205
+208
+228
+-15-
+
+<<Sample template only for one Chapter>>
+CHAPTER 1
+INTRODUCTION
+1.1 What is this Template?
+This template helps you to write and produce your Ph.D. thesis according to the
+format prescribed by THE NORTHCAP UNIVERSITY.
+1.2 Organization of this Template
+This MS-Word template is organized into different chapters and each chapter is again
+broken into main sections, second sections and third sections. The format for main sections,
+second sections and third sections are given in the Guidelines for writing Ph.D. thesis.
+You may make deviations, but they should be consistent throughout the thesis and
+approval of Chairman, BDR must be taken for such deviations giving justifiable reasons.
+1.2.1 Tables
+Tables must be placed as close to the text as possible so that the examiner can correlate
+the results and discussions.
+They should be numbered as given in the Guidelines for writing Ph.D. thesis.
+1.2.2 Figures
+Figures should be neatly drawn using appropriate drawing software. The lettering
+should be readable and neat. The data points and lines should be visible and distinct.
+All embedded photographs (soft copies) should be in „tiff‟ or „jpg‟ format with better
+than 300 dpi resolution. Photographs pasted should be of good quality glossy prints and
+durable for long term storage.
+-16-

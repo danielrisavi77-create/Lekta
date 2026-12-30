@@ -39,8 +39,46 @@ jobs:
           echo "popis=$(ls discovery/svijet/nalazi | sed 's/\.json$//' | jq -Rnc '[inputs]')" >> "$GITHUB_OUTPUT"
           if [ "$TRAZENO" = true ] || { [ "$GITHUB_EVENT_NAME" = schedule ] && [ "$(date -u +%-d)" -le 7 ]; }; then echo "pretrazi=da" >> "$GITHUB_OUTPUT"; fi
 
-  pregled:
+  # Brzi crawler obidje sve zemlje u jednom krugu; njegove kandidate `pregled` ponovno cita i provjerava.
+  brzi:
     needs: zemlje
+    if: needs.zemlje.outputs.pretrazi == 'da'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: master
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '24'
+      - name: Citac PDF-a
+        run: sudo apt-get update -q && sudo apt-get install -y -q --no-install-recommends poppler-utils poppler-data
+      - run: cargo build --locked --release
+        working-directory: scripts/svijet-crawler
+      - name: Krug
+        env:
+          POPIS: ${{ needs.zemlje.outputs.popis }}
+          KRUG: ${{ runner.temp }}/krug
+        run: |
+          node scripts/svijet-crawler/sjeme.mjs sve "$RUNNER_TEMP/sjeme.jsonl" "$(jq -r 'join(",") | ascii_upcase' <<< "$POPIS")"
+          scripts/svijet-crawler/target/release/svijet --sjeme "$RUNNER_TEMP/sjeme.jsonl" --izlaz "$KRUG" --zahtjeva 200 --po-hostu 100 --rok 360
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: brzi-krug
+          path: |
+            ${{ runner.temp }}/krug/upute.jsonl
+            ${{ runner.temp }}/krug/webovi.jsonl
+          if-no-files-found: error
+          retention-days: 14
+
+  pregled:
+    needs: [zemlje, brzi]
+    # Pad brzog kruga ne smije zaustaviti provjeru poznatih dokumenata.
+    if: ${{ !cancelled() && needs.zemlje.result == 'success' }}
     strategy:
       fail-fast: false
       matrix:
@@ -67,10 +105,20 @@ jobs:
       - run: npm ci --ignore-scripts
       - name: Citac skenova
         run: |
-          sudo apt-get update -q && sudo apt-get install -y -q --no-install-recommends poppler-utils tesseract-ocr \
-            tesseract-ocr-hrv tesseract-ocr-bos tesseract-ocr-srp tesseract-ocr-srp-latn tesseract-ocr-slv tesseract-ocr-mkd
+          sudo apt-get update -q && sudo apt-get install -y -q --no-install-recommends poppler-utils poppler-data tesseract-ocr \
+            tesseract-ocr-hrv tesseract-ocr-bos tesseract-ocr-srp tesseract-ocr-srp-latn tesseract-ocr-slv tesseract-ocr-mkd \
+            tesseract-ocr-ces tesseract-ocr-tur tesseract-ocr-por tesseract-ocr-pol tesseract-ocr-jpn
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        if: needs.brzi.result == 'success'
+        with:
+          name: brzi-krug
+          path: ${{ runner.temp }}/krug
+      - name: Nalazi brzog kruga
+        if: needs.brzi.result == 'success'
+        run: node discovery/svijet/spoji.mjs "$RUNNER_TEMP/krug" "$ZEMLJA"
+      # Sporija pretraga cita i stranice koje slaze preglednik; ima je samo za zemlje cije rijeci poznaje.
       - name: Pretraga stranica
-        if: needs.zemlje.outputs.pretrazi == 'da'
+        if: needs.zemlje.outputs.pretrazi == 'da' && contains(fromJSON('["ba","si","rs","me","mk"]'), matrix.zemlja)
         run: |
           npx playwright install --with-deps chromium
           node discovery/svijet/pretrazi.mjs "$ZEMLJA"

@@ -1,0 +1,3942 @@
+{
+ "zemlja": "ES",
+ "inacica": 4,
+ "dokumenti": [
+  {
+   "id": "es-universidad-de-oviedo-biologia",
+   "naziv": "Facultad de Biología",
+   "url": "https://biologia.uniovi.es/documents/48524/5058406/Guia+docente+TFG+BIOTEC+25-26.pdf/473735a7-a8b2-0fc8-6f49-0b4d64fce99d?t=1763036249644",
+   "naslov": "Guía docente TFG Biotecnología 2025-2026",
+   "sha256": "9fcccace713a70fe034dc25281af2584196380b136b114da6c13f5435912e5fb",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 10,
+     "citat": "gráficas y los textos de las tablas podrán utilizar tipos de letras diferenciados, de 9 o 10 punto",
+     "mjesto": "stranica 4"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-oviedo-biologia",
+   "naziv": "Facultad de Biología",
+   "url": "https://biologia.uniovi.es/documents/48524/5058200/GuiaDocente+TFG+BIOLOGIA++2025-26.pdf/4fa52f84-36fc-bc45-90c1-4c7616ed948e?t=1763021634426",
+   "naslov": "Guía docente TFG Biología 2025-2026",
+   "sha256": "55807119bb11b6c2cb4f5a4015d5f52f24331d5d907f671b509fb562004a1df4",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 10,
+     "citat": "gráficas y los textos de las tablas podrán utilizar tipos de letras diferenciados, de 9 o 10 punto",
+     "mjesto": "stranica 5"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-oviedo-biologia",
+   "naziv": "Facultad de Biología",
+   "url": "https://biologia.uniovi.es/documents/48524/5058187/Oferta_de_TFGs_2025-2026_GrBiol.pdf/6cfc8b80-0fed-5d46-e3fe-7b804752fa5d?t=1762251764965",
+   "naslov": "Propuestas temas TFG Grado en Biología",
+   "sha256": "0bc3321aa0094265eca16ba67230d4828d3f0eab4fa5988042f6019d721ccce1",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-oviedo-biologia",
+   "naziv": "Facultad de Biología",
+   "url": "https://biologia.uniovi.es/documents/48524/4004572/Normas+TFM+y+criterios+calificaci%C3%B3n+%281%29.pdf/a56fd42f-7eac-efe8-24ca-da0e4e11ca4f?t=1740482770119",
+   "naslov": "Normativa TFM y criterios de calificación",
+   "sha256": "2fe6e8bbe2dd2e534aa5938c9300c82060113ddf4262fabd1fa5555eef5c902b",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "en castellano e inglés, con una extensión máxima de 300 palabras cada uno, en el Fpo Arial",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "El Fpo de letra deberá ser Arial (11",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-oviedo-biologia",
+   "naziv": "Facultad de Biología",
+   "url": "https://biologia.uniovi.es/documents/48524/12995603/Guia+docente+TFG+Grado+Biolog%C3%ADa+2026-2027.pdf/69445237-a973-4e07-ee1d-023389e2fce8?t=1791459322515",
+   "naslov": "Guía docente TFG Grado Biología 2026-2027",
+   "sha256": "8ea65080ae791b41805d521f5f52585a18c6f16d15706fa19731e1742a561af8",
+   "sken": true,
+   "pravila": {
+    "velicina": {
+     "vrijednost": 10,
+     "citat": "graficas y los textos de las tablas podran utilizar tipos de letras diferenciados, de 9 0 10 punto",
+     "mjesto": "stranica 5"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-oviedo-biologia",
+   "naziv": "Facultad de Biología",
+   "url": "https://biologia.uniovi.es/documents/48524/12995603/Guia+Docente+TFG+Biotecnolog%C3%ADa+2026-2027.pdf/985adee6-1243-1d82-73bc-49ef914dd84b?t=1791458986622",
+   "naslov": "Guía docente TFG Grado Biotecnología 2026-2027",
+   "sha256": "ba3b26afd8546f13d072894b1193674e1db6daf215cc0f19fe2dcfb8d656d360",
+   "sken": true,
+   "pravila": {
+    "velicina": {
+     "vrijednost": 10,
+     "citat": "graficas y los textos de las tablas podran utilizar tipos de letras diferenciados, de 9 o 10 punto",
+     "mjesto": "stranica 4"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-oviedo-biologia",
+   "naziv": "Facultad de Biología",
+   "url": "https://biologia.uniovi.es/documents/48524/4003971/Gu%C3%ADa+docente+TFG+Biotecnologia+24-25.pdf/0b669fa7-e543-239c-b27f-0741a54e50d3?t=1740477725731",
+   "naslov": "Guía Docente TFG Grado Biotecnología 2024-2025",
+   "sha256": "23074fc9f3087c95a27307bc06e17d8a9bad8a33d0aebbb6a9adc31e3c012bc6",
+   "sken": true,
+   "pravila": {
+    "velicina": {
+     "vrijednost": 10,
+     "citat": "graficas y los textos de las tablas podran utilizar tipos de letras diferenciados, de 9 o 10 punto",
+     "mjesto": "stranica 4"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-oviedo-biologia",
+   "naziv": "Facultad de Biología",
+   "url": "https://biologia.uniovi.es/documents/48524/4003971/Gu%C3%ADa+Docente+TFG++Biolog%C3%ADa+2024-2025.pdf/384dfe66-8902-5b6b-d0be-311fc3173efc?t=1740477726058",
+   "naslov": "Guía Docente TFG Grado Biología 2024-2025",
+   "sha256": "a5b56b30d1a0444c73c50f301a962be57bb3e7e0904ef5d893f5c96555c02b52",
+   "sken": true,
+   "pravila": {
+    "velicina": {
+     "vrijednost": 10,
+     "citat": "graficas y los textos de las tablas podran utilizar tipos de letras diferenciados, de 9 o 10 punto",
+     "mjesto": "stranica 5"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-oviedo-geologia",
+   "naziv": "Facultad de Geología",
+   "url": "https://geologia.uniovi.es/documents/55416/3969090/FORMALIDADES+DEL+TFM-25-26.pdf/641b06e4-34ed-ea23-5d9b-94c036659697?t=1759228516563",
+   "naslov": "Formalidades de los TFM Curso 2025-2026",
+   "sha256": "7239185b3b1169cbd705def390c1801f8f5984cf6c68e1f675feb3c3b4ed8ad2",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "Fuente Arial",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Fuente Arial, Times o similar a 12",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-loyola-andalucia-sve",
+   "naziv": "Universidad Loyola Andalucía",
+   "url": "https://www.uloyola.es/ftp/landing/posgrado/formacion-profesorado/guia-orientativa-para-tfm.pdf",
+   "naslov": "Trabajo Final",
+   "sha256": "acc4be08b8f648640570bf86ca2d7ceb15e54b03f99e0953c7599dc6f78fa8d0",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Las características formales que debe presentar un TFM son: - Tipo de letra: Times New Roman",
+     "mjesto": "stranica 7",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Las características formales que debe presentar un TFM son: - Tipo de letra: Times New Roman - Tamaño de letra: 12",
+     "mjesto": "stranica 7",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-conservatori-superior-de-musica-de-castello-sve",
+   "naziv": "Conservatori Superior de Música de Castelló",
+   "url": "https://www.conservatorisuperiorcastello.com/wp-content/uploads/2026/09/NORMAS-Y-ORIENTACIONES-TFG-investigador-profesional.pdf",
+   "naslov": "Normes i orientacions TFG investigador-professional",
+   "sha256": "a3c6f8102da445c6621aceff9ede84aac09652219e9099357facef6ba099e560",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-internacional-valenciana-sve",
+   "naziv": "Universidad Internacional Valenciana",
+   "url": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/Gu%C3%ADa%20de%20asignatura_48GLOG_Trabajo%20Final%20de%20Grado%20%28WEB%29.pdf",
+   "naslov": "Trabajo Fin de Grado Trabajo Fin de Grado - Grado en Logopedia",
+   "sha256": "c656bf56ad30b1430332b3bb0d5e8ac984bed09190949fcffc26efbe3ece03ce",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "es-conservatorio-superior-de-musica-de-cordoba-sve",
+   "naziv": "Conservatorio Superior de Música de Córdoba",
+   "url": "https://csmcordoba.com/wp-content/uploads/2025/10/GUIA-TFG-25_26-.pdf",
+   "naslov": "Guía docente TFG",
+   "sha256": "8c0477991eabd799c6f1555aecfd77f0588a2a96073998a1e7da97f5fae67855",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Tipo de letra: Times New Roman",
+     "mjesto": "stranica 7",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Tipo de letra: Times New Roman (tamaño 12",
+     "mjesto": "stranica 7",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-centro-universitario-de-la-defensa-zaragoza-sve",
+   "naziv": "Centro Universitario de la Defensa Zaragoza",
+   "url": "https://cud-agm.es/assets/recursos-cud/68d2bc2ae73ee_FC-0706-02%20Plantilla%20Trabajo%20Fin%20de%20M%C3%A1ster.docx",
+   "naslov": "FC-0706-02 Plantilla",
+   "sha256": "ccd958a486c3443ed034321c01da387a985ae0f63bf8b12533400bfaa7929034",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "debe seguir el formato propuesto según la plantilla, donde el tipo y tamaño de fuente es Arial",
+     "mjesto": "odlomak 54",
+     "nejasno": true
+    }
+   },
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Arial"
+    ],
+    "velicina": 10,
+    "prored": 1.15
+   }
+  },
+  {
+   "id": "es-universidad-del-atlantico-medio-sve",
+   "naziv": "Universidad del Atlántico Medio",
+   "url": "https://www.universidadatlanticomedio.es/PlanEstudios/DescargarDocumentoWeb?IdPrograma=170&Tipo=Plan&URL=tfg",
+   "naslov": "Guía Práctica de Elaboración de TFG",
+   "sha256": "ee67962a2425d1934dca8d28dcef8e708f443c72b1e0adf6f5af851ae8091678",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Calibri",
+      "Times New Roman"
+     ],
+     "citat": "Tipo de letra Se utilizará preferentemente un único tipo de letra (se recomienda Times New Roman, Arial, Calibri",
+     "mjesto": "stranica 15",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-del-atlantico-medio-sve",
+   "naziv": "Universidad del Atlántico Medio",
+   "url": "https://www.universidadatlanticomedio.es/PlanEstudios/DescargarDocumentoWeb?IdPrograma=135&Tipo=Plan&URL=Gu%C3%ADa_elaboraci%C3%B3n_TFG_2026-2027",
+   "naslov": "Guía elaboración TFG 2026-2027",
+   "sha256": "cad6729e447878a1ed5a40d7113a61485bd12756331075dbebae42fd8b733d0d",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Calibri",
+      "Times New Roman"
+     ],
+     "citat": "Tipo de letra: Calibri, Times New Roman, Arial",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Tipo de letra: Calibri, Times New Roman, Arial 12",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-jaen-sve",
+   "naziv": "Universidad de Jaén",
+   "url": "https://facexp.ujaen.es/sites/centro_facexp/files/uploads/Trabajo%20Fin%20de%20Grado/Normas%20de%20estilo%20de%20los%20TFG_V_2021_11_24.pdf",
+   "naslov": "Normas de estilo (Versión 2021)",
+   "sha256": "441b21aeb6418c2f242c12bb61b76c073148128a9fa60cd8cb6b5323fb77db0d",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "renglones), se situarán aparte con sangría a ambos lados y con un tipo y tamaño de fuente Arial",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": "se trate de pasajes cortos (hasta cinco renglones) y se escribirán con un tipo de letra Arial de 12",
+      "mjesto": "stranica 2",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 11,
+      "citat": "renglones), se situarán aparte con sangría a ambos lados y con un tipo y tamaño de fuente Arial de 11",
+      "mjesto": "stranica 2",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "es-universidad-de-jaen-sve",
+   "naziv": "Universidad de Jaén",
+   "url": "https://facsoc.ujaen.es/sites/centro_facsoc/files/uploads/Trabajo%20fin%20de%20grado/2025-26/Normas%20de%20estilo%20y%20defensa%20TFG_25-26.pdf",
+   "naslov": "Normas de estilo para la redacción de la memoria del TFG y para su defensa oral",
+   "sha256": "7535679e8950ca28648780976403be1fa7f719ebd43a7c9a8692da2dc8a0620a",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "texto de la memoria se redactará en atención a los siguientes criterios: ° Tipo de letra Times New Roman",
+     "mjesto": "stranica 1"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "texto de la memoria se redactará en atención a los siguientes criterios: ° Tipo de letra Times New Roman 12",
+     "mjesto": "stranica 1"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-jaen-sve",
+   "naziv": "Universidad de Jaén",
+   "url": "https://fachum.ujaen.es/sites/centro_fachum/files/uploads/26-27/26-27-CALENDARIO%20DE%20EXAMENES/extraordinaria%20I/Normas%20de%20estilo_TFG%2026_27.pdf",
+   "naslov": "Normas Generales de Estilo, entrega y defensa de la Memoria del Trabajo Fin de Grado .",
+   "sha256": "a3e1834a8e2c85428ac756fff46ea9b82a32eb4146210a0f1598a6baab549830",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Tipo de letra: Times New Roman",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Tipo de letra: Times New Roman 12",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-zaragoza-sve",
+   "naziv": "Universidad de Zaragoza",
+   "url": "https://sia.unizar.es/documentos/doa/guiadocente/2026/28445_es.pdf",
+   "naslov": "Guía docente de la asignatura (Indicaciones para realización memoria TFG) Guía Docente Trabajo fin de Grado CTA",
+   "sha256": "383af2466a1d14f89a5fd9a2e7ef700820eeafc040efc8fa954de2afb3bf4ccb",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Calibri"
+     ],
+     "citat": "Se empleará como fuente Calibri",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Se empleará como fuente Calibri 11",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-zaragoza-sve",
+   "naziv": "Universidad de Zaragoza",
+   "url": "https://sia.unizar.es/documentos/doa/guiadocente/2025/68773_es.pdf",
+   "naslov": "Guía docente de la asignatura (Indicaciones para realización memoria TFM)",
+   "sha256": "0cd6e70b75dff2087f4f271b2c92a1ba1024ceaf6df4a70705be9048e18e2f4b",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "de 50 páginas (con exclusión de portada, índice y anexos) y se redactará con una letra Times New Roman",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "de 50 páginas (con exclusión de portada, índice y anexos) y se redactará con una letra Times New Roman de 12",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-zaragoza-sve",
+   "naziv": "Universidad de Zaragoza",
+   "url": "https://sia.unizar.es/documentos/doa/guiadocente/2025/28445_es.pdf",
+   "naslov": "Guía docente de la asignatura (Indicaciones para realización memoria TFG) Guía Docente Trabajo fin de Grado Veterinaria",
+   "sha256": "05e1a7b670dcf87e0cd25b22f73b891db33a651990fca5870c75a895cd20d6a2",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Calibri"
+     ],
+     "citat": "Se empleará como fuente Calibri",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Se empleará como fuente Calibri 11",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-zaragoza-sve",
+   "naziv": "Universidad de Zaragoza",
+   "url": "https://sia.unizar.es/documentos/doa/guiadocente/2023/28445_es.pdf",
+   "naslov": "Guía docente de la asignatura (Indicaciones para realización memoria TFG) Guía Docente Trabajo fin de Grado Veterinaria",
+   "sha256": "f33f8b7d888b4207b08df1c4c272bdb1ed48a3dfcc897f88abd6de7e3d64faae",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Calibri"
+     ],
+     "citat": "Se empleará como fuente Calibri",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Se empleará como fuente Calibri 11",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-zaragoza-sve",
+   "naziv": "Universidad de Zaragoza",
+   "url": "https://sia.unizar.es/documentos/doa/guiadocente/2025/66864_es.pdf",
+   "naslov": "Guía docente de la asignatura (Indicaciones para realización memoria TFM) Guía Docente Trabajo fin de Máster CTA",
+   "sha256": "e9c6a18aafdd1dbbf87750e4379c92c07e3ef03f99f4b3ad59a718ceb414e5e2",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Calibri"
+     ],
+     "citat": "Se empleará como fuente Calibri",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Se empleará como fuente Calibri 11",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-zaragoza-sve",
+   "naziv": "Universidad de Zaragoza",
+   "url": "https://sia.unizar.es/documentos/doa/guiadocente/2026/30842_es.pdf",
+   "naslov": "Guía docente de la asignatura (Indicaciones para realización memoria TFG) Guía Docente Trabajo fin de Grado CTA",
+   "sha256": "1d991dc917f3ca04cebd63cfd1d57db776a6b3452e154903190f4e3ba1c4b875",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Calibri"
+     ],
+     "citat": "escrita: extensión máxima de 35 páginas (excluyendo portada, índice y anexos), letra Calibri",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "escrita: extensión máxima de 35 páginas (excluyendo portada, índice y anexos), letra Calibri 11",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-zaragoza-sve",
+   "naziv": "Universidad de Zaragoza",
+   "url": "https://sia.unizar.es/documentos/doa/guiadocente/2025/30842_es.pdf",
+   "naslov": "Guía docente de la asignatura (Indicaciones para realización memoria TFG) Guía Docente Trabajo fin de Grado CTA",
+   "sha256": "a867f0f259ebe25f2d98e86d631c02d9dfa1a6cce46960cf6af3d7edb27b2f08",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Calibri"
+     ],
+     "citat": "escrita: extensión máxima de 35 páginas (excluyendo portada, índice y anexos), letra Calibri",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "escrita: extensión máxima de 35 páginas (excluyendo portada, índice y anexos), letra Calibri 11",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-zaragoza-derecho",
+   "naziv": "Facultad de Derecho",
+   "url": "https://derecho.unizar.es/sites/derecho/files/archivos/TFG/estructura_y_normas_de_estilo_del_tfg_en_derecho.pdf",
+   "naslov": "Estructura y Normas de Estilo del TFG en Derecho",
+   "sha256": "ff94fc5fc2d89d2d8eb3703947d278f22ff9352d5f88611bb53f24b3f4405c71",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "El texto principal deberá acomodarse al tipo de letra Times New Roman",
+     "mjesto": "stranica 1"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "El texto principal deberá acomodarse al tipo de letra Times New Roman 12",
+     "mjesto": "stranica 1"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-zaragoza-derecho",
+   "naziv": "Facultad de Derecho",
+   "url": "https://derecho.unizar.es/sites/derecho/files/archivos/MUGA/2026-27/orientaciones_sobre_estructura_y_normas_de_estilo_tfm_muga.pdf",
+   "naslov": "Orientaciones generales sobre estructura y normas de estilo del TFM",
+   "sha256": "1e595d2565bffe61fdd81be43c9e1362131d2218329325cf620d6c1ac5a143eb",
+   "pravila": {},
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "El texto principal deberá acomodarse al tipo de letra Times New Roman",
+      "mjesto": "stranica 1"
+     },
+     {
+      "vrijednost": [
+       "Calibri"
+      ],
+      "citat": "El texto principal deberá acomodarse al tipo de letra Times New Roman 12 o Calibri",
+      "mjesto": "stranica 1"
+     }
+    ],
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": "El texto principal deberá acomodarse al tipo de letra Times New Roman 12",
+      "mjesto": "stranica 1"
+     },
+     {
+      "vrijednost": 11,
+      "citat": "El texto principal deberá acomodarse al tipo de letra Times New Roman 12 o Calibri 11",
+      "mjesto": "stranica 1"
+     }
+    ]
+   }
+  },
+  {
+   "id": "es-universidad-de-zaragoza-fccsyd",
+   "naziv": "Facultad de Ciencias de la Salud y del Deporte",
+   "url": "https://fccsyd.unizar.es/sites/fccsyd/files/archivos/NORMATIVA/normativa_trabajo_fin_de_grado_ccafd.pdf",
+   "naslov": "Normativa TFG G. Ciencias de la Actividad Física y del Deporte",
+   "sha256": "4ba15f11d1004efbb3c4a7143a05ba6dd723dc02a09801b85c9b3da8890eed77",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Se deberá presentar en tipo de letra Times New Roman o Arial a tamaño 12",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "Se deberá presentar en tipo de letra Times New Roman",
+      "mjesto": "stranica 2",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "Se deberá presentar en tipo de letra Times New Roman o Arial",
+      "mjesto": "stranica 2",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "es-universidad-de-zaragoza-fccsyd",
+   "naziv": "Facultad de Ciencias de la Salud y del Deporte",
+   "url": "https://fccsyd.unizar.es/sites/fccsyd/files/archivos/NORMATIVA/normativa_tfg_grado_odontologia_v2.pdf",
+   "naslov": "Normativa TFG G. Odontología",
+   "sha256": "103e20f7413e903c0309f8e21dd1b11a3cd166fe9ee326476afaa3c9c8a7965b",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "usuales en ese tipo de trabajo: márgenes de 2´5 cm, interlineado de 1´5, tipo de letra Arial",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "usuales en ese tipo de trabajo: márgenes de 2´5 cm, interlineado de 1´5, tipo de letra Arial 11",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-zaragoza-fccsyd",
+   "naziv": "Facultad de Ciencias de la Salud y del Deporte",
+   "url": "https://fccsyd.unizar.es/sites/fccsyd/files/archivos/NORMATIVA/normativa_complementaria_tfg_nhd_2026_v2.pdf",
+   "naslov": "Normativa TFG G. Nutrición Humana y Dietética",
+   "sha256": "8fd66653e036d3cb1efee41ee0a5e53cdd6712f85029d8484f03c861398f34a9",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-zaragoza-fccsyd",
+   "naziv": "Facultad de Ciencias de la Salud y del Deporte",
+   "url": "https://fccsyd.unizar.es/sites/fccsyd/files/archivos/NORMATIVA/normativa_tfg_tfm_fccsd_2026_v2.pdf",
+   "naslov": "Normativa para la elaboración de Trabajos Fin de Grado y Fin de Máster en la Facultad de Ciencias de la Salud y del Deporte",
+   "sha256": "f03d118b1365dc6a93f652d7c6f49256c1976051659b6b7952c64e43a812e08d",
+   "pravila": {},
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "y diseño de cada página serán: márgenes de 2,5 cm, interlineado de 1,5, tipo de letra Times New Roman",
+      "mjesto": "stranica 41",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "usuales en ese tipo de trabajo: márgenes de 2´5 cm, interlineado de 1´5, tipo de letra Arial",
+      "mjesto": "stranica 31",
+      "nejasno": true
+     }
+    ],
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": "Se deberá presentar en tipo de letra Times New Roman o Arial a tamaño 12",
+      "mjesto": "stranica 13",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 11,
+      "citat": "y diseño de cada página serán: márgenes de 2,5 cm, interlineado de 1,5, tipo de letra Times New Roman 11",
+      "mjesto": "stranica 41",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "es-universidad-de-zaragoza-fcs",
+   "naziv": "Facultad de Ciencias de la Salud",
+   "url": "https://fcs.unizar.es/sites/fcs/files/archivos/Curso%202026-27/TFG_TFM/0307_manual_tfg_to_26-27.pdf",
+   "naslov": "Trabajo Fin de Grado 2026-27",
+   "sha256": "4c451824df9c28d8ad8fd683c98579d8f70f9697419e6d9d9b156f3f2b7dd57c",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Verdana"
+     ],
+     "citat": "Tipo de letra Verdana",
+     "mjesto": "stranica 6",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-zaragoza-fcs",
+   "naziv": "Facultad de Ciencias de la Salud",
+   "url": "https://fcs.unizar.es/sites/fcs/files/archivos/Curso%202026-27/TFG_TFM/manual_tfg_fisioterapia_26-27_aprobado_por_cgc_grado_fisioterapia.pdf",
+   "naslov": "Trabajo Fin de Grado 2026-27",
+   "sha256": "2f416154021ddf2f525193e1161327d2b7eb40c4f81bcb435c5d2e357dc37bb8",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Verdana"
+     ],
+     "citat": "del trabajo desde introducción hasta conclusiones será de 14 páginas, con tipo de letra Verdana",
+     "mjesto": "stranica 6",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "introducción hasta conclusiones será de 14 páginas, con tipo de letra Verdana a tamaño 11 punto",
+     "mjesto": "stranica 6",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-zaragoza-fcs",
+   "naziv": "Facultad de Ciencias de la Salud",
+   "url": "https://fcs.unizar.es/sites/fcs/files/archivos/Curso%202026-27/TFG_TFM/manual_tfg_enfermeria_26-27.pdf",
+   "naslov": "Trabajo Fin de Grado 2026-27",
+   "sha256": "506550a1daa06828aa6d158b7e812ed6d137b2c1553652355da753132fe1c7dc",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Calibri"
+     ],
+     "citat": "18 12 1,15 Texto general Calibri light 12 Normal Justificada 18 12 1,15 Epígrafe Calibri",
+     "mjesto": "stranica 9"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-zaragoza-fcs",
+   "naziv": "Facultad de Ciencias de la Salud",
+   "url": "https://fcs.unizar.es/sites/fcs/files/archivos/Curso%202026-27/TFG_TFM/manual_tfm_gs_2026_27_def.pdf",
+   "naslov": "Trabajo Fin de Máster 2026-27",
+   "sha256": "74605051dd2ca2514220a1963c9913411c01c5fd54383510a7e924c502820240",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Verdana"
+     ],
+     "citat": "II.8.2 Instrucciones de formato Tipo de letra Verdana",
+     "mjesto": "stranica 6",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-zaragoza-fcsh",
+   "naziv": "Facultad de Ciencias Sociales y Humanas",
+   "url": "https://fcsh.unizar.es/sites/fcsh/files/archivos/TFG/ManualEstilo_TFG_BBAA.pdf",
+   "naslov": "BBAA - Manual Estilo →",
+   "sha256": "e0dd5cc838bfcef595032efcbbaf1f6d702a99398be2efdd4b5116f23885e860",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Calibri"
+     ],
+     "citat": "CAPÍTULO (CALIBRI/ARIAL NEGRITA 20 PT.) Texto general en CALIBRI/ARIAL",
+     "mjesto": "stranica 12"
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "CAPÍTULO (CALIBRI/ARIAL NEGRITA 20 PT.) Texto general en CALIBRI/ARIAL 11",
+     "mjesto": "stranica 12"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-politecnica-de-valencia-sve",
+   "naziv": "Universidad Politécnica de Valencia",
+   "url": "https://www.upv.es/entidades/bbaa/download/19393",
+   "naslov": "Guía y manual de estilo TFG Grados BBAA, CRBBCC y DTC",
+   "sha256": "027e9be09fba2589533342b13fa65255598c8d83abf7597c951c828378b0a667",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Calibri"
+     ],
+     "citat": "CAPÍTULO (CALIBRI NEGRITA 20 PT.) Texto general en CALIBRI",
+     "mjesto": "stranica 4"
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "CAPÍTULO (CALIBRI NEGRITA 20 PT.) Texto general en CALIBRI 11",
+     "mjesto": "stranica 4"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-politecnica-de-valencia-sve",
+   "naziv": "Universidad Politécnica de Valencia",
+   "url": "https://www.upv.es/entidades/ade/download/26878",
+   "naslov": "Plantilla TFM MUGEPS",
+   "sha256": "0f113725d36c37d7b5a08c02619dcb6342e7e66fd8ed49d3bba226333395806f",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Calibri"
+     ],
+     "citat": "The standard writing of the TFM will be done in 11-point Calibri",
+     "mjesto": "stranica 5",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.15,
+     "citat": "Line spacing: 1.15",
+     "mjesto": "stranica 5",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-politecnica-de-valencia-sve",
+   "naziv": "Universidad Politécnica de Valencia",
+   "url": "https://www.upv.es/entidades/edoctorado/download/35776",
+   "naslov": "Guía de buenas prácticas para supervisión de tesis Guía de buenas prácticas para supervisión de tesis",
+   "sha256": "996cf462edab0fb765fbaa9a7e3bbf2618740e7372bfdca5034519e3690cf49b",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-politecnica-de-valencia-sve",
+   "naziv": "Universidad Politécnica de Valencia",
+   "url": "https://www.upv.es/entidades/epsg/download/20045",
+   "naslov": "Normativa, plazos y documentos TFG",
+   "sha256": "49b8cff54605b0eff8dab06a5718b27d49581d1076a6e28150361b0f80b38542",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "con tipo de letra Times New Roman",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "con tipo de letra Times New Roman 11",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-valladolid-sve",
+   "naziv": "Universidad de Valladolid",
+   "url": "https://facultaddecomerciorrll.uva.es/wp-content/uploads/2026/01/5-Reglamento-Interno-TFG-logo-nuevo-y-para-cualquier-grado-.pdf",
+   "naslov": "Facultad de Comercio y Relaciones Laborales (TFG)",
+   "sha256": "4c22207a509fa1498fbfd8ae1acc1f33dec7d2793f6e949fd2a355ca09c2e700",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "En el texto es recomendable el uso de la letra Arial",
+     "mjesto": "stranica 10"
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "En el texto es recomendable el uso de la letra Arial 11",
+     "mjesto": "stranica 10"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-valladolid-sve",
+   "naziv": "Universidad de Valladolid",
+   "url": "https://med.uva.es/download/545/tfg/140572/guia-proyecto-docente-tfg-2025-2026.pdf",
+   "naslov": "Guia-Proyecto-Docente-TFG-2025-2026 Guia-Proyecto-Docente-TFG-2025-2026",
+   "sha256": "27fd8e0cefa3f1f21e4b456276499c7a9d2ea9ed7757c971358c93d7e1c7e57c",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-valladolid-sve",
+   "naziv": "Universidad de Valladolid",
+   "url": "https://med.uva.es/wp-content/uploads/2026/07/45923-GUIA-DOCENTE-TFG-4o-26-27.pdf",
+   "naslov": "Guia Docente TFG - 26/27 Guia Docente TFG - 26/27",
+   "sha256": "780b9f75ed36463c65fe3abd254a8fe64caff9879d9ca216502455231512629b",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Tipo de letra recomendada: Arial o Calibri, tamaño 12",
+     "mjesto": "stranica 5",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "Tipo de letra recomendada: Arial",
+      "mjesto": "stranica 5",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Calibri"
+      ],
+      "citat": "Tipo de letra recomendada: Arial o Calibri",
+      "mjesto": "stranica 5",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "es-universidad-de-valladolid-sve",
+   "naziv": "Universidad de Valladolid",
+   "url": "https://secretariageneral.uva.es/_documentos/VII-Bis.22.-Normativa-TFG-Facultad-de-Comercio.pdf",
+   "naslov": "Facultad de Comercio (TFG)",
+   "sha256": "0286fbde815adf99ce4efa2ac6ff1aa49ef033be6bfb710607cdb2819f775a1d",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "En el texto es recomendable el uso de la letra Arial",
+     "mjesto": "stranica 10"
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "En el texto es recomendable el uso de la letra Arial 11",
+     "mjesto": "stranica 10"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-valladolid-sve",
+   "naziv": "Universidad de Valladolid",
+   "url": "https://med.uva.es/storage/2025/01/Guia-docente-del-grado-BMyTA-para-TFGb2024_25.pdf",
+   "naslov": "Guía docente del grado BMyTA para TFG_2024_25",
+   "sha256": "e23ea33099269fc03c6909187ec3ddfbd3678ba0488e64b71492790d8ae7f009",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "Fuente y tamaño de letra: Arial",
+     "mjesto": "stranica 7",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Fuente y tamaño de letra: Arial 11",
+     "mjesto": "stranica 6",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-a-distancia-de-madrid-sve",
+   "naziv": "Universidad a Distancia de Madrid",
+   "url": "https://www.udima.es/sites/udima.es/files/Instrucciones-TFG-ADE.pdf",
+   "naslov": "instrucciones",
+   "sha256": "349372848cb7458f774550376c638d9862fad1580d5add896fec4523d4536156",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "tipo de letra Arial",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "tipo de letra Arial y de tamaño 12",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-salamanca-adventia",
+   "naziv": "E. Aeronáutica Adventia, European College of Aeronautics",
+   "url": "https://adventia.usal.es/wp-content/uploads/2024/10/Reglamento-especifico-TFG-Adventia-2024-2025-08-10-2024.pdf",
+   "naslov": "Reglamento específico TFG Adventia 2024-2025 (08-10-2024)",
+   "sha256": "18960f7eb43560475ec85d764f50af702dd5509ef9edf5b69847f413d77f2e2a",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Fuente Texto: de 10, 11 ó 12 punto",
+     "mjesto": "stranica 6"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-salamanca-adventia",
+   "naziv": "E. Aeronáutica Adventia, European College of Aeronautics",
+   "url": "https://adventia.usal.es/wp-content/uploads/2022/02/Reglamento-especifico-TFG-Adventia2021-2022-08-11-2021.pdf",
+   "naslov": "Reglamento específico TFG Adventia2021-2022 (08-11-2021)",
+   "sha256": "4670f7521e73c05b1f95fa17dc9479f38c7143a5b8ce2d19972d491f0d5b04e0",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "deben estar paginados, utilizando el siguiente estilo:  Fuente Texto: de 10, 11 ó 12 punto",
+     "mjesto": "stranica 6"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-salamanca-adventia",
+   "naziv": "E. Aeronáutica Adventia, European College of Aeronautics",
+   "url": "https://adventia.usal.es/wp-content/uploads/2021/02/Reglamento-espec%C3%ADfico-TFG-Adventia.pdf",
+   "naslov": "Reglamento específico TFG Adventia",
+   "sha256": "c68d374ce4b21e5a636a7fcaef06bfae71388f912c686e6c3cd0037608935f6c",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "deben estar paginados, utilizando el siguiente estilo:  Fuente Texto: de 10, 11 ó 12 punto",
+     "mjesto": "stranica 6"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-salamanca-adventia",
+   "naziv": "E. Aeronáutica Adventia, European College of Aeronautics",
+   "url": "https://adventia.usal.es/wp-content/uploads/2018/10/18-10-09-Reglamento-espec%C3%ADfico-TFG-Adventia.pdf",
+   "naslov": "18-10-09-Reglamento-específico-TFG-Adventia.pdf",
+   "sha256": "912b9ed66980d8df1447e9277958be6de7cdb509ae50c8e94be5660bd5ea2033",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Fuente Texto: de 10, 11 ó 12 punto",
+     "mjesto": "stranica 6"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-politecnica-de-cartagena-doctorado",
+   "naziv": "Escuela Internacional de Doctorado",
+   "url": "https://doctorado.upct.es/downloadFile/v8Oql50bA2",
+   "naslov": "Estructura de un documento de Tesis convencional",
+   "sha256": "46ac89e90b997ada628b9e7a0c68bd1c4a45a62d0ed329e6c293059a871a532c",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-politecnica-de-cartagena-doctorado",
+   "naziv": "Escuela Internacional de Doctorado",
+   "url": "https://doctorado.upct.es/downloadFile/mZb3g2rbza",
+   "naslov": "Modelo Portada Documento Tesis",
+   "sha256": "80b26b6d7dc499e52b36a34e13c2c646c5ecdc8a69f0f0af1a8f63faae94e112",
+   "pravila": {},
+   "sporno": {},
+   "izPredloska": null
+  },
+  {
+   "id": "es-universidad-politecnica-de-cartagena-doctorado",
+   "naziv": "Escuela Internacional de Doctorado",
+   "url": "https://doctorado.upct.es/downloadFile/JlbxPmBb5X",
+   "naslov": "Modelo Portada Documento Tesis (English)",
+   "sha256": "4b2d4784d4f59c82a9355da114f238e0938ab3074649a80b88bf404f0046d832",
+   "pravila": {},
+   "sporno": {},
+   "izPredloska": null
+  },
+  {
+   "id": "es-universidad-nacional-de-educacion-a-distancia-sve",
+   "naziv": "Universidad Nacional de Educación a Distancia",
+   "url": "https://www.uned.es/universidad/pdf/GuiasAsignaturasGrados/PDFGuiaPublica?codigoAsignatura=66034041&curso=2027&codigoTitulacion=6603&language=es&esMaster=false",
+   "naslov": "Abrir pdf guía de TRABAJO FIN DE GRADO (TRABAJO SOCIAL) (Ventana nueva)",
+   "sha256": "c9fa0d417e01fc11fa19991fc925b7abecebee73be6c3df34d7351f31ddee023",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-nacional-de-educacion-a-distancia-sve",
+   "naziv": "Universidad Nacional de Educación a Distancia",
+   "url": "https://www.uned.es/universidad/pdf/GuiasAsignaturasGrados/PDFGuiaPublica?codigoAsignatura=62014260&curso=2027&codigoTitulacion=6201&language=es&esMaster=false",
+   "naslov": "Abrir pdf guía de TRABAJO FIN DE GRADO (PSICOLOGÍA) (Ventana nueva)",
+   "sha256": "8c5cd46d6527fdd9738226fe85a53626b2e4931cc0553076aff2e95efc426a5f",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Fuente Times New Roman",
+     "mjesto": "stranica 30",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Fuente Times New Roman, tamaño 12",
+     "mjesto": "stranica 30",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-nacional-de-educacion-a-distancia-sve",
+   "naziv": "Universidad Nacional de Educación a Distancia",
+   "url": "https://www.uned.es/universidad/pdf/GuiasAsignaturasGrados/PDFGuiaPublica?codigoAsignatura=62014260&curso=2025&codigoTitulacion=6201&language=es&esMaster=false",
+   "naslov": "Abrir pdf guía de TRABAJO FIN DE GRADO (PSICOLOGÍA) (Ventana nueva)",
+   "sha256": "c2716f83a8fa9eb7109392b1f85def646624f8884409b6bbddf9ffa663223824",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Fuente Times New Roman",
+     "mjesto": "stranica 28",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Fuente Times New Roman 12",
+     "mjesto": "stranica 28",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-nacional-de-educacion-a-distancia-sve",
+   "naziv": "Universidad Nacional de Educación a Distancia",
+   "url": "https://www.uned.es/universidad/dam/inicio/institucional/secretaria-general/normativa/25_NORMATIVA_TFG_ETSIINFORMATICA.PDF",
+   "naslov": "Normativa de los trabajos de fin de grado de la ETSI Informática (PDF, 277 KB) Normativa de los trabajos de fin de grado de la ETSI Informática (PDF, 277 KB)",
+   "sha256": "2386923cd31c7a3736edcfc6ea7aa86ae5261be798b30051f129a08dcbfd82d1",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "El texto deberá tener un tamaño de 12 punto",
+     "mjesto": "stranica 9"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-europea-miguel-de-cervantes-sve",
+   "naziv": "Universidad Europea Miguel de Cervantes",
+   "url": "https://www.uemc.es/wp-content/uploads/2026/11/reglamento_tfg-tfm_5-2024.pdf",
+   "naslov": "Reglamento de Trabajo de Fin de Máster",
+   "sha256": "528b4bb47407f4119bcf1d1f0126da162679fb048bd809e277e04e716be4b541",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Verdana"
+     ],
+     "citat": "UNIVERSIDAD EUROPEA MIGUEL DE CERVANTES (Verdana",
+     "mjesto": "stranica 19",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-europea-miguel-de-cervantes-sve",
+   "naziv": "Universidad Europea Miguel de Cervantes",
+   "url": "https://www.uemc.es/wp-content/uploads/2026/11/normativa_realizaci_n_tfg_fcsoc.pdf",
+   "naslov": "Directrices para la realización del Trabajo Fin de Grado",
+   "sha256": "2e8a515c376bd311a257df69df357e51d97f696cd8ba9cfa54b700f5aaa9db2b",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-leon-sve",
+   "naziv": "Universidad de León",
+   "url": "https://centros.unileon.es/educacion/files/2026/11/REGLAMENTO-TFG-Facultad-de-Educacion.pdf",
+   "naslov": "REGLAMENTO TFG Facultad de Educación",
+   "sha256": "8e49a11080d006aee9d975bcab0ad15591c7f8da1436414f1eef300a58b0af3d",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "El TFG deberá estar paginado y escrito en tipo de letra Arial o Times New Roman 11",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "El TFG deberá estar paginado y escrito en tipo de letra Arial",
+      "mjesto": "stranica 3",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "El TFG deberá estar paginado y escrito en tipo de letra Arial o Times New Roman",
+      "mjesto": "stranica 3",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "es-universidad-de-leon-sve",
+   "naziv": "Universidad de León",
+   "url": "https://filosofiayletras.unileon.es/files/2026/10/Normativa-TFG-Informacion-y-Documentacion-2026.pdf",
+   "naslov": "Normativa específica",
+   "sha256": "a7943a5dcef6b2fa9b93fb38659d39d434735bf47ea3d90014d9e6eb6fe03795",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Verdana"
+     ],
+     "citat": "- Tipo y tamaño de fuente: verdana",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-leon-sve",
+   "naziv": "Universidad de León",
+   "url": "https://filosofiayletras.unileon.es/files/2026/10/Normativa-TFG-Historia_2026-2027.pdf",
+   "naslov": "Normativa específica",
+   "sha256": "c0a9decd652352597810cc8bf0d0e21ed49b89345020da0edf969dc540156ffa",
+   "pravila": {},
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "el resumen, el índice y los anexos), con el siguiente formato: Tipo y tamaño de fuente: Times New Roman",
+      "mjesto": "stranica 3",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "los anexos), con el siguiente formato: Tipo y tamaño de fuente: Times New Roman (12pt) o Arial",
+      "mjesto": "stranica 3",
+      "nejasno": true
+     }
+    ],
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": "el resumen, el índice y los anexos), con el siguiente formato: Tipo y tamaño de fuente: Times New Roman (12",
+      "mjesto": "stranica 3",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 11,
+      "citat": "los anexos), con el siguiente formato: Tipo y tamaño de fuente: Times New Roman (12pt) o Arial (11",
+      "mjesto": "stranica 3",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "es-universidad-de-leon-sve",
+   "naziv": "Universidad de León",
+   "url": "https://filosofiayletras.unileon.es/files/2026/03/Reglamento_TFG_Geografia_OT_25_26_enviado.pdf",
+   "naslov": "Normativa específica",
+   "sha256": "6446436ef3a645009fb979d06baa9c296918b619b6a56455a4a5c13d47064cda",
+   "pravila": {},
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "Tipo y tamaño de fuente: Times New Roman",
+      "mjesto": "stranica 7",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "Tipo y tamaño de fuente: Times New Roman (12pt) o Arial",
+      "mjesto": "stranica 7",
+      "nejasno": true
+     }
+    ],
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": "Tipo y tamaño de fuente: Times New Roman (12",
+      "mjesto": "stranica 7",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 11,
+      "citat": "Tipo y tamaño de fuente: Times New Roman (12pt) o Arial (11",
+      "mjesto": "stranica 7",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "es-universidad-de-leon-sve",
+   "naziv": "Universidad de León",
+   "url": "https://economicas.unileon.es/files/2022/12/NUEVO-Reglamento-TFG-5dic2022.pdf",
+   "naslov": "Reglamento TFG",
+   "sha256": "981fb042f3e7e65b79d01418da77b2d2b5384665897c643d407b9147aa3f40dc",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Espacio 1,5 y tamaño de fuente Times New Roman 12 para el cuerpo del texto, y Times New Roman",
+     "mjesto": "stranica 4"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Espacio 1,5 y tamaño de fuente Times New Roman 12",
+     "mjesto": "stranica 4"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-leon-sve",
+   "naziv": "Universidad de León",
+   "url": "https://centros.unileon.es/derecho/files/2020/05/Reglamento-TFM-en-Ciberseguridad-Aprobado-23_01_2020_PRO.pdf",
+   "naslov": "Reglamento TFM en Derecho de la Ciberseguridad y Entorno Digital (Aprobado 23/01/2020)",
+   "sha256": "6dd4b3323f9288ee5b4c818dbf1e15847d79bddc9127ce25a4f2de95b658550f",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "letra: -- Espacio 1,5 y tamaño de fuente Times New Roman 12 para el cuerpo del texto, y Times New Roman",
+     "mjesto": "stranica 3"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Espacio interlineal y tipo de letra: -- Espacio 1,5 y tamaño de fuente Times New Roman 12",
+     "mjesto": "stranica 3"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-leon-sve",
+   "naziv": "Universidad de León",
+   "url": "https://filosofiayletras.unileon.es/files/2024/11/Reglamento-TFG-Lengua-y-Literatura-2024-25.pdf",
+   "naslov": "Normativa específica",
+   "sha256": "bbb9c334ead1d4d9330084c79b658b6ef61b30f850fc3aa02ef4f0b9a17a75d1",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-leon-sve",
+   "naziv": "Universidad de León",
+   "url": "https://filosofiayletras.unileon.es/files/2024/10/reglamento-y-criterios-TFG-Filologia-Moderna-2024.pdf",
+   "naslov": "Normativa específica",
+   "sha256": "9e3235d7d427e1adf816a93316d7684e2e517f4884efd7f22f09a33c4504cacd",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "NORMAS DE ESTILO Tipo y tamaño de fuente: Times New Roman",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "NORMAS DE ESTILO Tipo y tamaño de fuente: Times New Roman (12",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-leon-sve",
+   "naziv": "Universidad de León",
+   "url": "https://economicas.unileon.es/files/2024/09/Reglamento-TFGs-Fac.-de-Ciencias-Economicas-y-Empresariales.pdf",
+   "naslov": ": Reglamento TFG Facultad de Ciencias Económicas y Empresariales (mayo 2024)",
+   "sha256": "a425fcd15067adce24f0ebf1df76e664efaca852129dce7d0a4c44f18f47c969",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Espacio 1,5 y tamaño de fuente Times New Roman 12 para el cuerpo del texto, y Times New Roman",
+     "mjesto": "stranica 4"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Espacio 1,5 y tamaño de fuente Times New Roman 12",
+     "mjesto": "stranica 4"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-leon-sve",
+   "naziv": "Universidad de León",
+   "url": "https://centros.unileon.es/cienciasdeltrabajo/files/2021/12/Reglamento-TFG-Facultad-Ciencias-del-Trabajo.pdf",
+   "naslov": "Reglamento TFG Facultad Ciencias del Trabajo.",
+   "sha256": "a1fe6a15da122136370c10a2afe42ff1f3e7152261f43c84798ed94c363c6b7e",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "interlineal 1,5 y tamaño de fuente Times New Roman 12, para el cuerpo del texto, y Times New Roman",
+     "mjesto": "stranica 4"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Espacio interlineal 1,5 y tamaño de fuente Times New Roman 12",
+     "mjesto": "stranica 4"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-pablo-de-olavide-sve",
+   "naziv": "Universidad Pablo de Olavide",
+   "url": "https://upo.es/cms2/export/sites/facultades/facultad-ciencias-empresariales/es/estudiantes/descargas/TFG/TFG-normas-estilos/Normas-de-estilo-de-elaboracion-y-presentacion-de-los-TFG-FCE-UPO.pdf",
+   "naslov": "Normas de estilo de elaboración y presentación de los TFG FCE UPO Normas de estilo de elaboración y presentación de los TFG FCE UPO",
+   "sha256": "07c4d22344235f76c429bcfadd301622de33c09c295e27a9342acdaa18f1c03e",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "Su formato será: Arial",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "- Fuente y tamaño de letra: Arial 12",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-internacional-menendez-pelayo-sve",
+   "naziv": "Universidad Internacional Menéndez Pelayo",
+   "url": "https://www.uimp.es/images/pdf/postgrado/doctorado/Instrucciones_formato_tesis.pdf",
+   "naslov": "Instrucciones sobre el formato, encuadernación, redacción e idioma de las tesis doctorales",
+   "sha256": "cc5f63af64aa75ab8957657ac02aa84ef1e5675164c847abc03796461d7ef0a7",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Tipo de letra Times New Roman, Calibri, Caimbra, Arial (preferiblemente en caja alta) o Garamond con un cuerpo de 12",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Calibri",
+       "Times New Roman"
+      ],
+      "citat": "Formato DIN-A4 Tipo de letra Times New Roman, Calibri",
+      "mjesto": "stranica 2",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "Formato DIN-A4 Tipo de letra Times New Roman, Calibri, Caimbra, Arial",
+      "mjesto": "stranica 2",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Garamond"
+      ],
+      "citat": "Tipo de letra Times New Roman, Calibri, Caimbra, Arial (preferiblemente en caja alta) o Garamond",
+      "mjesto": "stranica 2",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "es-universidade-de-santiago-de-compostela-sve",
+   "naziv": "Universidade de Santiago de Compostela",
+   "url": "https://assets.usc.gal/sites/default/files/paragraphs/links/2020-10/normativa-de-trabajo-fin-de-master_final.pdf",
+   "naslov": "Regulamento TFM en Xenómica e Xenética",
+   "sha256": "9eee7d3bbfd69f27d68287f9b7dce87afd945d2c8ba30d93c2f184fb46168c66",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Times New Roman"
+     ],
+     "citat": " El resto del documento deberá ir con márgenes de 2,5 cm, tipo de letra Arial, Times New Roman",
+     "mjesto": "stranica 5",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": " El resto del documento deberá ir con márgenes de 2,5 cm, tipo de letra Arial, Times New Roman o similar, de 12",
+     "mjesto": "stranica 5",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidade-de-santiago-de-compostela-sve",
+   "naziv": "Universidade de Santiago de Compostela",
+   "url": "https://assets.usc.gal/sites/default/files/paragraphs/links/2022-07/Gu%C3%ADa%20de%20TFM%20%20M%C3%A1ster%20en%20PTOPXF.pdf",
+   "naslov": "Guía elaboración e presentación do TFM",
+   "sha256": "95420779cc9fb99fb884c2974d2426c908acfaf8d464ae17435df8eb45aec79c",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "presentará bajo los siguientes criterios de formato: ⇒ Interlineado: 1,5 ⇒ Tipo de letra: Times new Roman",
+     "mjesto": "stranica 7",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "presentará bajo los siguientes criterios de formato: ⇒ Interlineado: 1,5 ⇒ Tipo de letra: Times new Roman ⇒ Tamaño: 12",
+     "mjesto": "stranica 7",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidade-de-santiago-de-compostela-sve",
+   "naziv": "Universidade de Santiago de Compostela",
+   "url": "https://assets.usc.gal/sites/default/files/paragraphs/links/2022-06/Gu%C3%ADa%20TFM-MXDL-%209-06-2022.pdf",
+   "naslov": "Guía para a presentación do TFM",
+   "sha256": "92624d2bf8bc94d2c58e23e2d1b123906fc9ce42ddccfaa96186cb3996dd2035",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "Anexo I MÁSTER INTERUNIVERSITARIO EN XESTIÓN E DIRECCIÓN LABORAL (Arial",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "de 1,5 líñas o Espazo anterior Automático e Espazo posterior Automático o Tipo de letra: Arial, de tamaño de 11",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidade-de-santiago-de-compostela-sve",
+   "naziv": "Universidade de Santiago de Compostela",
+   "url": "https://assets.usc.gal/sites/default/files/paragraphs/links/2020-10/guia-docente-tfm-psicoxerontoloxia-2019_20.pdf",
+   "naslov": "Regulamento",
+   "sha256": "9030be5233960087bc259112eacae2bc61aa89184632da21531dffca2fa5223c",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "es-universidade-de-santiago-de-compostela-sve",
+   "naziv": "Universidade de Santiago de Compostela",
+   "url": "https://assets.usc.gal/sites/default/files/paragraphs/moreinfo/2023-11/Gu%C3%ADa%20do%20TFG%20do%20Grao%20en%20Medicina%20e%20do%20Grao%20en%20Odontolox%C3%ADa.pdf_asinado.pdf_.pdf",
+   "naslov": "Guía do TFG do Grao en Medicina e do Grao en Odontoloxía Guía do TFG do Grao en Medicina e do Grao en Odontoloxía.pdf_asinado.pdf_.pdf",
+   "sha256": "e423282b699fa8cdc85da7603b41fb955be7c292174f8408bfdc37119507c0d1",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "- Texto base: Times New Roman",
+     "mjesto": "stranica 3"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "- Texto base: Times New Roman 12",
+     "mjesto": "stranica 3"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidade-de-santiago-de-compostela-sve",
+   "naziv": "Universidade de Santiago de Compostela",
+   "url": "https://assets.usc.gal/sites/default/files/paragraphs/moreinfo/2021-05/Normativa%20de%20matr%C3%ADcula%2C%20elaboraci%C3%B3n%20e%20defensa%20dos%20TFG%20en%20Filosof%C3%ADa.pdf",
+   "naslov": "Normativa de matrícula, elaboración e defensa dos TFG en Filosofía Normativa de matrícula, elaboración e defensa dos TFG en Filosofía.pdf",
+   "sha256": "ba5bb422412fcf1716760235af24cfa0d470dfaf6b320985d0ce73afca9aee8e",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-malaga-sve",
+   "naziv": "Universidad de Málaga",
+   "url": "https://www.uma.es/facultad-de-ciencias/navegador_de_ficheros/archivos_ciencias/descargar/docencia%20ciencias/TFG/Documentos/Formato_TFG_F-Ciencias.pdf",
+   "naslov": "Formato para los TFG de la Facultad de Ciencias.",
+   "sha256": "828eba66bc420ca3d8af96f3f5e5ad7ab76a23e5a300ad63127460a43e3cf0cc",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "Tipografía: Arial",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Tipografía: Arial 12",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-las-illes-balears-sve",
+   "naziv": "Universidad de las Illes Balears",
+   "url": "https://fee.uib.cat/documents/d/fee/norm_tfgs-fee-2025_07_14-pdf",
+   "naslov": "Normativa sobre el Treball de Fi de Grau",
+   "sha256": "7b9e96a084c81c985a066a103f11e36b221025f78b4d2de2000f8ddb5596307f",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "Tipus de lletra: Arial",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Tipus de lletra: Arial, 12",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-las-illes-balears-sve",
+   "naziv": "Universidad de las Illes Balears",
+   "url": "https://feducacio.uib.cat/documents/d/feducacio/6-manual_tfg_fe_v2",
+   "naslov": "Podeu accedir a la normativa vigent fent click en aquest enllaç.",
+   "sha256": "c5bf9f40b8cb82753e4bf5e4b8a7c44061bb9c1752a12758850358b6cbbd92f5",
+   "pravila": {},
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Calibri"
+      ],
+      "citat": " Tipus de lletra (a escollir per l’estudiant): Calibri",
+      "mjesto": "stranica 4",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": " Tipus de lletra (a escollir per l’estudiant): Calibri (11 punts), Arial",
+      "mjesto": "stranica 4",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": " Tipus de lletra (a escollir per l’estudiant): Calibri (11 punts), Arial (11 punts), Times New Roman",
+      "mjesto": "stranica 4",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Georgia"
+      ],
+      "citat": "per l’estudiant): Calibri (11 punts), Arial (11 punts), Times New Roman (12 punts), Georgia",
+      "mjesto": "stranica 4",
+      "nejasno": true
+     }
+    ],
+    "velicina": [
+     {
+      "vrijednost": 11,
+      "citat": " Tipus de lletra (a escollir per l’estudiant): Calibri (11 punts), Arial (11",
+      "mjesto": "stranica 4",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 12,
+      "citat": " Tipus de lletra (a escollir per l’estudiant): Calibri (11 punts), Arial (11 punts), Times New Roman (12",
+      "mjesto": "stranica 4",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "es-universidad-de-las-illes-balears-sve",
+   "naziv": "Universidad de las Illes Balears",
+   "url": "https://fee.uib.cat/documents/d/fee/normativa-normativa-practiques-en-empreses-ca",
+   "naslov": "Normativa de pràctiques en empreses de la Facultat d'Economia i Empresa",
+   "sha256": "ed210affca36e4ee25c9ecccdddcda51f39d2921d26643edb53008a1e5295a28",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "Tipus de lletra: Arial",
+     "mjesto": "stranica 32",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Tipus de lletra: Arial, 12",
+     "mjesto": "stranica 32",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-politecnica-de-cataluna-sve",
+   "naziv": "Universidad Politécnica de Cataluña",
+   "url": "https://eetac.upc.edu/ca/lescola/legislacio-i-normatives/docs/normativa_tfe",
+   "naslov": "Treball Final de Màster",
+   "sha256": "30db631c5d9439023f2c5dfa13125c346be7dcd10aa31c9568cb49e41232eaf8",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-politecnica-de-cataluna-epseb",
+   "naziv": "Escola Politècnica Superior d’Edificació de Barcelona. EPSEB",
+   "url": "https://epseb.upc.edu/es/informacion-academica/tfe/ficheros/formato_tfg-tfm.pdf",
+   "naslov": "formato_tfg-tfm.pdf",
+   "sha256": "c7f18a7eba0dfc76264a9f4614026f82d7507aa4416aeddfcdb223e4c9eb3ccd",
+   "pravila": {},
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "una densidad de información razonable, por ejemplo: la letra del cuerpo del texto tipo Arial",
+      "mjesto": "stranica 1"
+     },
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "razonable, por ejemplo: la letra del cuerpo del texto tipo Arial de 11 puntos o bien tipo Times New Roman",
+      "mjesto": "stranica 1"
+     }
+    ],
+    "velicina": [
+     {
+      "vrijednost": 11,
+      "citat": "una densidad de información razonable, por ejemplo: la letra del cuerpo del texto tipo Arial de 11",
+      "mjesto": "stranica 1"
+     },
+     {
+      "vrijednost": 12,
+      "citat": "de información razonable, por ejemplo: la letra del cuerpo del texto tipo Arial de 11 puntos o bien tipo Times New Roman de 12",
+      "mjesto": "stranica 1"
+     }
+    ]
+   }
+  },
+  {
+   "id": "es-universidad-politecnica-de-cataluna-epseb",
+   "naziv": "Escola Politècnica Superior d’Edificació de Barcelona. EPSEB",
+   "url": "https://epseb.upc.edu/es/calidad/datos/evidencias-indicadores/historico/tfg-tfm/ficheros/formato_tfg-tfm.pdf",
+   "naslov": "formato_tfg-tfm.pdf",
+   "sha256": "02e3e0a15078260efa1354a3efa1903e5264eccafd06b375f504acdc572c36bf",
+   "pravila": {},
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "una densidad de información razonable, por ejemplo: la letra del cuerpo del texto tipo Arial",
+      "mjesto": "stranica 1"
+     },
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "razonable, por ejemplo: la letra del cuerpo del texto tipo Arial de 11 puntos o bien tipo Times New Roman",
+      "mjesto": "stranica 1"
+     }
+    ],
+    "velicina": [
+     {
+      "vrijednost": 11,
+      "citat": "una densidad de información razonable, por ejemplo: la letra del cuerpo del texto tipo Arial de 11",
+      "mjesto": "stranica 1"
+     },
+     {
+      "vrijednost": 12,
+      "citat": "de información razonable, por ejemplo: la letra del cuerpo del texto tipo Arial de 11 puntos o bien tipo Times New Roman de 12",
+      "mjesto": "stranica 1"
+     }
+    ]
+   }
+  },
+  {
+   "id": "es-universidad-politecnica-de-cataluna-epseb",
+   "naziv": "Escola Politècnica Superior d’Edificació de Barcelona. EPSEB",
+   "url": "https://epseb.upc.edu/es/informacion-academica/tfe/ficheros/manual_tutor_tutora_upc.pdf/",
+   "naslov": "guidelines for thesis tutors)",
+   "sha256": "0cf5fc63649a65b5608b0598f5b8bcf2f1a7c24295ab74f785672f86643eb84c",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-politecnica-de-cataluna-eseiaat",
+   "naziv": "Escola Superior d’Enginyeries Industrial, Aeroespacial i Audiovisual de Terrassa. ESEIAAT",
+   "url": "https://eseiaat.upc.edu/en/current-course/final-thesis/annexes/eng-annex-vi-master-thesis-report-template.docx",
+   "naslov": "eng-annex-vi-master-thesis-report-template.docx",
+   "sha256": "672bd796faadc637abb6e12d5d0a5ac191990c6dd936cc66e1660e18c5444475",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Times New Roman"
+     ],
+     "citat": "it includes (budget, appendices, terms of reference and/or technical sheets) should be in Times New Roman or Arial",
+     "mjesto": "odlomak 35",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "it includes (budget, appendices, terms of reference and/or technical sheets) should be in Times New Roman or Arial, 11",
+     "mjesto": "odlomak 35",
+     "nejasno": true
+    }
+   },
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Arial"
+    ],
+    "velicina": 11
+   }
+  },
+  {
+   "id": "es-universidad-politecnica-de-cataluna-eseiaat",
+   "naziv": "Escola Superior d’Enginyeries Industrial, Aeroespacial i Audiovisual de Terrassa. ESEIAAT",
+   "url": "https://eseiaat.upc.edu/en/current-course/final-thesis/annexes/eng-annex-vi-bachelor-thesis-report-template.docx",
+   "naslov": "eng-annex-vi-bachelor-thesis-report-template.docx",
+   "sha256": "d724a5903f6891a459c74ce40bdf6ae79ede012d6673a4b9a88a29063b196af4",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Times New Roman"
+     ],
+     "citat": "it includes (budget, appendices, terms of reference and/or technical sheets) should be in Times New Roman or Arial",
+     "mjesto": "odlomak 53",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "it includes (budget, appendices, terms of reference and/or technical sheets) should be in Times New Roman or Arial, 11",
+     "mjesto": "odlomak 53",
+     "nejasno": true
+    }
+   },
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Arial"
+    ],
+    "velicina": 11
+   }
+  },
+  {
+   "id": "es-universidad-politecnica-de-madrid-sve",
+   "naziv": "Universidad Politécnica de Madrid",
+   "url": "https://www.upm.es/Estudiantes/Estudios_Titulaciones/Estudios_Doctorado/Tesis/NormasRedaccionTesis",
+   "naslov": "Universidad Politécnica de Madrid",
+   "sha256": null,
+   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT"
+  },
+  {
+   "id": "es-universidad-de-cadiz-sve",
+   "naziv": "Universidad de Cádiz",
+   "url": "https://biblioguias.uca.es/subjects/guide.php?subject=TFG",
+   "naslov": "Guía Trabajo Fin de Grado / Fin de Máster - Biblioteca UCA",
+   "sha256": "e32edaf1ddfc7da2c8d28c4711b898b72a8fa291d4a1ae86e1393511fd2d8d60",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-cadiz-sve",
+   "naziv": "Universidad de Cádiz",
+   "url": "https://biblioguias.uca.es/subjects/guide.php?subject=formatos",
+   "naslov": "Guía de Formatos y Gestores Bibliográficos - Biblioteca UCA",
+   "sha256": "5701359b03a0befa466656a71056fdcc984b0f540c9f17883fb87ffcd4103936",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-cadiz-ccsociales",
+   "naziv": "Facultad de Ciencias Sociales y de la Comunicación",
+   "url": "https://ccsociales.uca.es/wp-content/uploads/manual-realizacion-y-asignacion-tfg.pdf?u",
+   "naslov": "Manual para la realización y asignación de los Trabajos Fin de Grado FCSC",
+   "sha256": "d797642b031524430f6a0c4e94d20cf8bc56d823f54ffa19fcd4365a2eecc912",
+   "pravila": {},
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "■ Fuente (tipo y tamaño de letra): Trebuchet MS, 11 pt./Times New Roman",
+      "mjesto": "stranica 11",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "o Arial",
+      "mjesto": "stranica 11",
+      "nejasno": true
+     }
+    ],
+    "velicina": [
+     {
+      "vrijednost": 11,
+      "citat": "o Arial, 11",
+      "mjesto": "stranica 11",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 12,
+      "citat": "■ Fuente (tipo y tamaño de letra): Trebuchet MS, 11 pt./Times New Roman, 12",
+      "mjesto": "stranica 11",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "es-universidad-de-cadiz-ccsociales",
+   "naziv": "Facultad de Ciencias Sociales y de la Comunicación",
+   "url": "https://ccsociales.uca.es/wp-content/uploads/Manual-para-la-realizaci%C3%B3n-y-adjudicaci%C3%B3n-de-TFM.pdf?u",
+   "naslov": "Manual para la realización y asignación de los Trabajos Fin de Máster FCSC",
+   "sha256": "487b52db93b5bc634f3ba140e479e69e62a657a68359e1f4e14aaacc5827fe74",
+   "pravila": {},
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "e inferior, izquierdo y derecho) - Fuente (tipo y tamaño de letra): Trebuchet MS, 11 pt./Times New Roman",
+      "mjesto": "stranica 10",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "o Arial",
+      "mjesto": "stranica 10",
+      "nejasno": true
+     }
+    ],
+    "velicina": [
+     {
+      "vrijednost": 11,
+      "citat": "o Arial, 11",
+      "mjesto": "stranica 10",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 12,
+      "citat": "e inferior, izquierdo y derecho) - Fuente (tipo y tamaño de letra): Trebuchet MS, 11 pt./Times New Roman, 12",
+      "mjesto": "stranica 10",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "es-universidad-de-cadiz-cctrabajo",
+   "naziv": "Facultad de Ciencias del Trabajo",
+   "url": "https://cctrabajo.uca.es/wp-content/uploads/2022/05/REGLAMENTO_TFG_RR.LL_Y_RR.HH_Y_TS_V.A._FEBRERO_2022_ESTE_ES_EL_VALIDO.pdf?u",
+   "naslov": "Reglamento de los TFG del Grado en Trabajo Social",
+   "sha256": "47a38c86167d04fddf4fa45cacf295371734f2102fa7a6b7a077cdc10c2d0ed7",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "El tipo de letra será Times New Roman",
+     "mjesto": "stranica 10",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "El tipo de letra será Times New Roman, tamaño 12",
+     "mjesto": "stranica 10",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-cadiz-cctrabajo",
+   "naziv": "Facultad de Ciencias del Trabajo",
+   "url": "https://cctrabajo.uca.es/wp-content/uploads/2021/03/Plantilla-y-recomendaciones-TFG-Trabajo-Social.-Facultad-Ciencias-del-Trabajo.docx?u",
+   "naslov": "Plantilla y Recomendaciones TFG Trabajo Social",
+   "sha256": "340654a9b50bf675e5b665cd8407f0369a895ecf70c529fa6d65921932b9a067",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "La fuente tipográfica a utilizar será, preferiblemente, Times New Roman",
+     "mjesto": "odlomak 156",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "La fuente tipográfica a utilizar será, preferiblemente, Times New Roman a un tamaño de 12",
+     "mjesto": "odlomak 156",
+     "nejasno": true
+    }
+   },
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5,
+    "margine": {
+     "gore": 3,
+     "dolje": 3,
+     "lijevo": 3,
+     "desno": 3
+    }
+   }
+  },
+  {
+   "id": "es-universidad-de-cadiz-cctrabajo",
+   "naziv": "Facultad de Ciencias del Trabajo",
+   "url": "https://cctrabajo.uca.es/wp-content/uploads/2022/09/REGLAMENTO_TFG_RR.LL_Y_RR.HH_Y_TS_V.A._FEBRERO_2022_ESTE_ES_EL_VALIDO-1.pdf?u",
+   "naslov": "Reglamento TFG del Grado en Relaciones Laborales y Recursos Humanos y del Grado en Trabajo Social",
+   "sha256": "958d336030c8ae0576f07dde9a1d4957a02bfc8ef25b2eea30ed2b23ca5c7e20",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "El tipo de letra será Times New Roman",
+     "mjesto": "stranica 10",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "El tipo de letra será Times New Roman, tamaño 12",
+     "mjesto": "stranica 10",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-cadiz-ciencias",
+   "naziv": "Facultad de Ciencias",
+   "url": "https://ciencias.uca.es/wp-content/uploads/2020/09/Guia-TFG-GQUI-V2.0.pdf?u",
+   "naslov": "Normas buenas prácticas del grado en Química",
+   "sha256": "2fff78a4863f8f900c44a167943dc086cd65229755ce93b8e4828d34338ae1b4",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "escrita en formato DIN-A4 con márgenes de 2,5 cm, tamaño y tipo de letra legible (p.ej., Times New Roman",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "escrita en formato DIN-A4 con márgenes de 2,5 cm, tamaño y tipo de letra legible (p.ej., Times New Roman tamaño 11",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-cadiz-ciencias",
+   "naziv": "Facultad de Ciencias",
+   "url": "https://ciencias.uca.es/wp-content/uploads/2020/09/Guia-TFG-DG-QUIMICA-ENOLOGIA.pdf?u",
+   "naslov": "Normas buenas prácticas del doble grado Química-Enología",
+   "sha256": "e49b6d02e2809c8ff8ab699525b9de0acfa41e240c1631b8d08c84258867486c",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "escrita en formato DIN-A4 con márgenes de 2,5 cm, tamaño y tipo de letra legible (p.ej., Times New Roman",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "escrita en formato DIN-A4 con márgenes de 2,5 cm, tamaño y tipo de letra legible (p.ej., Times New Roman tamaño 11",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-cadiz-ciencias",
+   "naziv": "Facultad de Ciencias",
+   "url": "https://ciencias.uca.es/wp-content/uploads/2020/09/Guia-TFG-Bibliografico-GQUI-V2.0.pdf?u",
+   "naslov": "Normas buenas prácticas del TFG bibliográfico del grado en Química",
+   "sha256": "261bc4445774622e68bfc0a147f8f10af1114f876774166c0cc9414ff00559c5",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "escrita en formato DIN-A4 con márgenes de 2,5 cm, tamaño y tipo de letra legible (p.ej., Times New Roman",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "escrita en formato DIN-A4 con márgenes de 2,5 cm, tamaño y tipo de letra legible (p.ej., Times New Roman tamaño 11",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-cadiz-ciencias",
+   "naziv": "Facultad de Ciencias",
+   "url": "https://ciencias.uca.es/wp-content/uploads/2017/03/normas_tfg_tfm_fcc.pdf?u",
+   "naslov": "Normas de la Facultad de Ciencias para la Organización, Realización y Evaluación de Trabajos de Fin de Grado (TFG)/Máster(TFM) relativas al Reglamento Marco UCA",
+   "sha256": "9d19feef0823267482be9c6c1c34d5bec6c7cf0f4a362edce15705b3e295535a",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Se editará con un tamaño de letra equivalente a Times New Roman",
+     "mjesto": "stranica 9",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 11,
+      "citat": "en formato DIN-A4 con márgenes de 2,5 cm, tamaño y tipo de letra legible (p.ej., Times New Roman tamaño 11",
+      "mjesto": "stranica 6",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 12,
+      "citat": "Se editará con un tamaño de letra equivalente a Times New Roman 12",
+      "mjesto": "stranica 9",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "es-universidad-de-cadiz-ciencias",
+   "naziv": "Facultad de Ciencias",
+   "url": "https://ciencias.uca.es/wp-content/uploads/2019/03/Normas-TFG-y-TFM.pdf?u",
+   "naslov": "Normas de la Facultad de Ciencias para la organización, realización y evaluación de Trabajos de Fin de Grado/Máster",
+   "sha256": "b135f7fed0b49d7e1df6307e2c786b959cfc7d5f824d4e50aa37b8621ffabd8d",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Se editará con un tamaño de letra equivalente a Times New Roman",
+     "mjesto": "stranica 16",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 11,
+      "citat": "El tamaño y tipo de letra será legible (por ejemplo, Times New Roman tamaño 11",
+      "mjesto": "stranica 13",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 12,
+      "citat": "Se editará con un tamaño de letra equivalente a Times New Roman 12",
+      "mjesto": "stranica 16",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "es-universidad-de-cadiz-ciencias",
+   "naziv": "Facultad de Ciencias",
+   "url": "https://ciencias.uca.es/wp-content/uploads/2022/12/GUIA-TFG-2022-23.pdf?u",
+   "naslov": "Criterios de evaluación para la defensa del TFG",
+   "sha256": "16d75a13bf8c156b842afa08e299c81657580b5b92bd3f31bb6bab24d3bcb04b",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "en formato DIN-A4 con márgenes de 2,5 cm, tamaño y tipo de letra legible (p.ej., Times New Roman",
+     "mjesto": "stranica 9",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "en formato DIN-A4 con márgenes de 2,5 cm, tamaño y tipo de letra legible (p.ej., Times New Roman tamaño 11",
+     "mjesto": "stranica 9",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-cadiz-ciencias",
+   "naziv": "Facultad de Ciencias",
+   "url": "https://ciencias.uca.es/wp-content/uploads/2022/03/GUIA-TFG-2021-22.pdf?u",
+   "naslov": "Criterios de evaluación para la defensa del TFG",
+   "sha256": "357cad7337220017592d78cc2949fb4c08bfab0810164969f5c59c3290cbc10f",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "en formato DIN-A4 con márgenes de 2,5 cm, tamaño y tipo de letra legible (p.ej., Times New Roman",
+     "mjesto": "stranica 9",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "en formato DIN-A4 con márgenes de 2,5 cm, tamaño y tipo de letra legible (p.ej., Times New Roman tamaño 11",
+     "mjesto": "stranica 9",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-cadiz-ciencias",
+   "naziv": "Facultad de Ciencias",
+   "url": "https://ciencias.uca.es/wp-content/uploads/2020/04/Guia-TFG_BT_version3.0-_20enero2020_.pdf?u",
+   "naslov": "Criterios de evaluación para la defensa del TFG version 2.0.",
+   "sha256": "3498afb6560155351a81d08761e5c74984196370f6d99c31c06ea14b2bcab9f4",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "escrita en formato DIN-A4 con márgenes de 2,5 cm, tamaño y tipo de letra legible (p.ej., Times New Roman",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "escrita en formato DIN-A4 con márgenes de 2,5 cm, tamaño y tipo de letra legible (p.ej., Times New Roman tamaño 11",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-cadiz-derecho",
+   "naziv": "Facultad de Derecho",
+   "url": "https://derecho.uca.es/wp-content/uploads/2018/02/Guia-Trabajo-Fin-de-Grado-2018.pdf?u",
+   "naslov": "Guía para la elaboración de los TFG",
+   "sha256": "9790f35443e62654d048e8b0ea8e0cd3ae9e7a4c9286231e2a42c892d3c19c62",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "El tipo de letra será Arial",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "El tipo de letra será Arial, de 12",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-cadiz-derecho",
+   "naziv": "Facultad de Derecho",
+   "url": "https://derecho.uca.es/wp-content/uploads/2026/10/REGLAMENTO-TFG_15octubre26.pdf?u",
+   "naslov": "Reglamento Interno de Trabajos de Fin de Grado de la Facultad de Derecho",
+   "sha256": "100b66eae94d983e365eddb2b5b7f1090788f5bb26eeeafbb38460aabb00610a",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-cadiz-educacion",
+   "naziv": "Facultad de Ciencias de la Educación",
+   "url": "https://educacion.uca.es/wp-content/uploads/2025/09/GUIA-TFG-INFANTIL-Y-PRIMARIA.-2024-25-CON-ANEXOS.pdf?u",
+   "naslov": "Guía de Buenas Prácticas TFG. GRADO EN EDUCACIÓN INFANTIL Y EDUCACIÓN PRIMARIA",
+   "sha256": "215b8689ea91d9b4a134209ea674f0087ba9d5528b8c20b6350a02d9fb35a2bc",
+   "pravila": {},
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "ü Uso un tipo de letra único y legible (Times New Roman",
+      "mjesto": "stranica 23",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Calibri"
+      ],
+      "citat": "Calibri",
+      "mjesto": "stranica 23",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "Arial",
+      "mjesto": "stranica 23",
+      "nejasno": true
+     }
+    ],
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": "ü Uso un tipo de letra único y legible (Times New Roman 12",
+      "mjesto": "stranica 23",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 11,
+      "citat": "Arial 11",
+      "mjesto": "stranica 23",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "es-universidad-de-cadiz-educacion",
+   "naziv": "Facultad de Ciencias de la Educación",
+   "url": "https://educacion.uca.es/wp-content/uploads/2025/09/GUIA-BUENAS-PRA%CC%81CTICA-TFG-_19.11.2024-CON-ANEXOS.pdf?u",
+   "naslov": "Guía de Buenas Prácticas TFG. PSICOLOGÍA",
+   "sha256": "7f69358fb8ab28ae9f0edb2552427cad38cd068df904e59f8aea65a1d6d1a575",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Tipo de letra: Times New Roman",
+     "mjesto": "stranica 10",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Tipo de letra: Times New Roman • Tamaño de letra: 12",
+     "mjesto": "stranica 10",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-cadiz-enfalgeciras",
+   "naziv": "Facultad de Enfermería",
+   "url": "https://enfalgeciras.uca.es/wp-content/uploads/2025/12/Reglamento-TFG.-Curso-25-26.pdf?u",
+   "naslov": "Reglamento TFG de la Facultad de Enfermería",
+   "sha256": "ab69cfe5165fa4d70a43522ab1c7f860fea9b781f8402923314e729a074c8ac3",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Tipo y tamaño de letra: Times New Roman",
+     "mjesto": "stranica 9",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Tipo y tamaño de letra: Times New Roman, 12",
+     "mjesto": "stranica 9",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-cadiz-enfalgeciras",
+   "naziv": "Facultad de Enfermería",
+   "url": "https://enfalgeciras.uca.es/wp-content/uploads/2025/09/Reglamento-TFM.pdf?u",
+   "naslov": "Reglamento de TFM",
+   "sha256": "f063135484b13647fa06c83cbe4de49abed479c401265e55d5988feec9343897",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "de acuerdo con los siguientes criterios estilísticos básicos: ● Tipo y tamaño de letra: Times New Roman",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "de acuerdo con los siguientes criterios estilísticos básicos: ● Tipo y tamaño de letra: Times New Roman, 12",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-cadiz-filosofia",
+   "naziv": "Facultad de Filosofía y Letras",
+   "url": "https://filosofia.uca.es/wp-content/uploads/2026/11/GUIA_TFG_EEFF.pdf?u",
+   "naslov": "📘 Guía del Grado en Estudios Franceses 20517",
+   "sha256": "0cef1edeabfe82d1cb29a20608f8fb4dbc7b42155f8fa5b7eff4b17f3bc809b4",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Se recomienda el uso de la fuente Times New Roman",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 10,
+     "citat": "Tamaño de la fuente: 12 pt (cuerpo de texto) y 10 pt",
+     "mjesto": "stranica 3"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-cadiz-filosofia",
+   "naziv": "Facultad de Filosofía y Letras",
+   "url": "https://filosofia.uca.es/wp-content/uploads/2026/06/Guia_buenas_practicas_TFM_Ciencias_del_lenguaje_2025-2026.pdf?u",
+   "naslov": "Guía para la elaboración del Trabajo Fin de Máster",
+   "sha256": "e70958fa5a765c569b751233ba14d5d4f08d03ddedcaca6a177f6370c27b4bbc",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "DEL LENGUAJE Y SUS APLICACIONES | 7 Se recomienda lo siguiente: o Fuente recomendada: Times New Roman",
+     "mjesto": "stranica 9",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "o Tamaño de fuente: 12 pt",
+     "mjesto": "stranica 9",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-cadiz-filosofia",
+   "naziv": "Facultad de Filosofía y Letras",
+   "url": "https://filosofia.uca.es/wp-content/uploads/2026/01/TFM-GUIA-MEHS-25-26.pdf?u",
+   "naslov": "Guía para la elaboración del Trabajo Fin de Máster",
+   "sha256": "795e11292dfeeb35ea24228021f546235a0a6d302c362555a3533a17b735b830",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Calibri",
+      "Garamond",
+      "Times New Roman"
+     ],
+     "citat": "Se recomienda el uso de la fuente Times New Roman, Garamond, Calibrí",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 10,
+     "citat": "Tamaño de la fuente: 12 pt (cuerpo de texto) y 10 pt",
+     "mjesto": "stranica 2"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-cadiz-filosofia",
+   "naziv": "Facultad de Filosofía y Letras",
+   "url": "https://filosofia.uca.es/wp-content/uploads/2026/06/GUIA-ACADEMICA-ELABORACION-TFM-2025-2026.pdf?u",
+   "naslov": "Guía para la elaboración del Trabajo Fin de Máster",
+   "sha256": "8c9b562e50ce6a5a96825bbc3c73ef6ea58b8b60b8d1cbd31f17fbe9f7457b68",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Calibri",
+      "Garamond",
+      "Times New Roman"
+     ],
+     "citat": "Se aconseja, por ejemplo, el uso de tipografías tipo “Times New Roman”, “Garamond”, “Arial”, “Calibri",
+     "mjesto": "stranica 7",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Se aconseja, por ejemplo, el uso de tipografías tipo “Times New Roman”, “Garamond”, “Arial”, “Calibri”, con un tamaño de letra 12",
+     "mjesto": "stranica 7",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-cadiz-filosofia",
+   "naziv": "Facultad de Filosofía y Letras",
+   "url": "https://filosofia.uca.es/wp-content/uploads/2026/06/821514620_3122014133959.pdf?u",
+   "naslov": "Guía para la elaboración del Trabajo Fin de Máster",
+   "sha256": "ec9336a44a4d92a0bf9b8f400c8ea40dbc5ef309eca320c935b9cbe492776ada",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Se recomienda el uso de la fuente Times New Roman",
+     "mjesto": "stranica 7",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 10,
+     "citat": "(cuerpo de texto) y 10 pts",
+     "mjesto": "stranica 7"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-cadiz-filosofia",
+   "naziv": "Facultad de Filosofía y Letras",
+   "url": "https://filosofia.uca.es/wp-content/uploads/2017/04/1737256106_1422014114343.pdf?u",
+   "naslov": "Guía del Grado en Historia Se abre en ventana nueva",
+   "sha256": "c3fc74e391ab59e2295129655f9d5c303f61ca87572656ae3434c2d34e986390",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Se recomienda el uso de la fuente Times New Roman",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 10,
+     "citat": "de los siguientes parámetros:  Tamaño de la fuente: 12 pt (cuerpo de texto) y 10 pt",
+     "mjesto": "stranica 4"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-cadiz-filosofia",
+   "naziv": "Facultad de Filosofía y Letras",
+   "url": "https://filosofia.uca.es/wp-content/uploads/2017/04/1357325564_142201411423.pdf?u",
+   "naslov": "Guía del Grado en Filología Clásica Se abre en ventana nueva",
+   "sha256": "ccb3f208a5eae475dd2fb2f563a108df2cde334ba7051e771da39d38e1ee7fb7",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Se recomienda el uso de la fuente Times New Roman",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 10,
+     "citat": "de los siguientes parámetros:  Tamaño de la fuente: 12 pt (cuerpo de texto) y 10 pt",
+     "mjesto": "stranica 4"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-cadiz-filosofia",
+   "naziv": "Facultad de Filosofía y Letras",
+   "url": "https://filosofia.uca.es/wp-content/uploads/2017/04/1245345550_142201411416.pdf?u",
+   "naslov": "Guía del Grado en Estudios Franceses",
+   "sha256": "0363616eb0b78ae93a75e8f9c5ed74ea87153bc89905371ba69a9f4cddb64747",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Se recomienda el uso de la fuente Times New Roman",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 10,
+     "citat": "de los siguientes parámetros:  Tamaño de la fuente: 12 pt (cuerpo de texto) y 10 pt",
+     "mjesto": "stranica 4"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-cadiz-filosofia",
+   "naziv": "Facultad de Filosofía y Letras",
+   "url": "https://filosofia.uca.es/wp-content/uploads/2017/04/1103254533_1422014114534.pdf?u",
+   "naslov": "Guía del Grado en Humanidades Se abre en ventana nueva",
+   "sha256": "8ab421c5547f0bfbaa1f797514728c046a45d905ee81d3487e4976f14d2598c8",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Se recomienda el uso de la fuente Times New Roman",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 10,
+     "citat": "de los siguientes parámetros:  Tamaño de la fuente: 12 pt (cuerpo de texto) y 10 pt",
+     "mjesto": "stranica 4"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-cadiz-nauticas",
+   "naziv": "Escuela de Ingenierías Marina, Náutica y Radioelectrónica",
+   "url": "https://nauticas.uca.es/wp-content/uploads/2026/01/Guia-Elaboracion-TFG-TFM.pdf?u",
+   "naslov": "Guia Elaboración TFG TFM",
+   "sha256": "ff19229847a427436c2bf87da8f64367c13e5fc0459accf94b433dd33e74f753",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "TFM  Trabajo 30 páginas mínimo y 50 páginas máximo  FUENTE  Times New Roman 12 o Arial 12",
+     "mjesto": "stranica 7",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "páginas máximo  EXTENSIÓN TFM  Trabajo 30 páginas mínimo y 50 páginas máximo  FUENTE  Times New Roman",
+      "mjesto": "stranica 7",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "TFM  Trabajo 30 páginas mínimo y 50 páginas máximo  FUENTE  Times New Roman 12 o Arial",
+      "mjesto": "stranica 7",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "es-universidad-de-granada-sve",
+   "naziv": "Universidad de Granada",
+   "url": "https://grados.ugr.es/ramas/ciencias-salud/grado-terapia-ocupacional/trabajo-fin-grado/guia-docente",
+   "naslov": "Guía docente de Trabajo Fin de Grado (2431199) | Grados UGR",
+   "sha256": "74885f9221aa7f5260e59d4595ca6fe87157d77e2bc217d13820f273bd577e29",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "El tamaño de letra será de 11 o 12 punto",
+     "mjesto": "odlomak 300",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "El tamaño de letra será de 11 o 12 puntos (Arial",
+      "mjesto": "odlomak 300",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "El tamaño de letra será de 11 o 12 puntos (Arial o Times New Roman",
+      "mjesto": "odlomak 300",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "es-universidad-de-granada-sve",
+   "naziv": "Universidad de Granada",
+   "url": "https://grados.ugr.es/ramas/ciencias-salud/grado-fisioterapia/trabajo-fin-grado/guia-docente",
+   "naslov": "Guía docente de Trabajo Fin de Grado (2411199) | Grados UGR",
+   "sha256": "c600ec01e9ff3c5001d7b8063b25afb2aca7ff7246dd89d7614512db1a871f19",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "El tamaño de letra será de 11 ó 12 punto",
+     "mjesto": "odlomak 175",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "El tamaño de letra será de 11 ó 12 puntos (Arial",
+      "mjesto": "odlomak 175",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "El tamaño de letra será de 11 ó 12 puntos (Arial o Times New Roman",
+      "mjesto": "odlomak 175",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "es-universidad-de-granada-sve",
+   "naziv": "Universidad de Granada",
+   "url": "https://grados.ugr.es/optica/sites/grados/optica/public/inline-files/TFG_GOO_PlantillaMemoria%2026-27.docx",
+   "naslov": "Plantilla para la elaboración de la Memoria del TFG.",
+   "sha256": "fbf575b583f86a3121b6708a50641ee0cac58b96a12e21d998847e7380839ad9",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "El texto principal de la presente plantilla usa fuente Times New Roman",
+     "mjesto": "odlomak 41"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "El texto principal de la presente plantilla usa fuente Times New Roman con tamaño 12",
+     "mjesto": "odlomak 41"
+    }
+   },
+   "sporno": {},
+   "izPredloska": null
+  },
+  {
+   "id": "es-universidad-de-granada-cienciasdelasalud",
+   "naziv": "Facultad de Ciencias de la Salud",
+   "url": "https://cienciasdelasalud.ugr.es/docencia/grados/grado-terapia-ocupacional/trabajo-fin-grado/11/guia-docente",
+   "naslov": "Guía docente de Trabajo Fin de Grado (2431199) | Facultad de Ciencias de la Salud",
+   "sha256": "bbaa7ab44d9bdad7afb19f5bfdd1b54951e38940dde3e68a79d3c0a8ab418a8e",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "El tamaño de letra será de 11 o 12 punto",
+     "mjesto": "odlomak 319",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "El tamaño de letra será de 11 o 12 puntos (Arial",
+      "mjesto": "odlomak 319",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "El tamaño de letra será de 11 o 12 puntos (Arial o Times New Roman",
+      "mjesto": "odlomak 319",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "es-universidad-de-granada-cienciassaludceuta",
+   "naziv": "Facultad de Ciencias de la Salud de Ceuta",
+   "url": "https://cienciassaludceuta.ugr.es/sites/centros/ccsaludc/public/inline-files/Normativa%20TFG%202026.pdf",
+   "naslov": "clic aquí",
+   "sha256": "9e5811a9838e2792c663d4431c0fa7ccaf4bf20179e352c9f5b70e821ac03111",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-granada-etsag",
+   "naziv": "School of Architecture",
+   "url": "https://etsag.ugr.es/sites/centros/etsag/public/inline-files/Reglamento_desarrollo_TFG_Grado_Estudios_Arquitectura.pdf",
+   "naslov": "Reglamento sobre el desarrollo de la materia \"Trabajo Fin de Grado\" del Título de Graduado/a en Estudios de Arquitectura",
+   "sha256": "ae2f62e8ee3f31e057c089f92bcbf280d92a4d635ba80b2f43c7dce50930fc45",
+   "pravila": {},
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Arial",
+       "Arial Narrow",
+       "Calibri"
+      ],
+      "citat": "o Se recomienda utilizar cualquiera de las siguientes fuentes de letra: Arial, Arial Narrow, Calibri",
+      "mjesto": "stranica 12",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "de las siguientes fuentes de letra: Arial, Arial Narrow, Calibri, CenturyGothic, o, Times New Roman",
+      "mjesto": "stranica 12",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "es-universidad-de-granada-etsag",
+   "naziv": "School of Architecture",
+   "url": "https://etsag.ugr.es/sites/centros/etsag/public/inline-files/Reglamento%20TFG%20definitivo-aprobado_14_12_2016_Informado_por_comisiontitulos.pdf",
+   "naslov": "Reglamento TFG definitivo-aprobado_14_12_2016_Informado_por_comisiontitulos.pdf",
+   "sha256": "67945dc41992f44aaa2876e50e01772888d1075f1502d6047f4349259eff2659",
+   "pravila": {},
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Arial",
+       "Arial Narrow",
+       "Calibri"
+      ],
+      "citat": "o Se recomienda utilizar cualquiera de las siguientes fuentes de letra: Arial, Arial Narrow, Calibri",
+      "mjesto": "stranica 11",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "de las siguientes fuentes de letra: Arial, Arial Narrow, Calibri, CenturyGothic, o, Times New Roman",
+      "mjesto": "stranica 11",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "es-universidad-de-granada-faciso",
+   "naziv": "Facultad de Ciencias Sociales y Tecnologías Digitales de Melilla",
+   "url": "https://faciso.ugr.es/sites/centros/faciso/public/ficheros/TFG/Gui%CC%81a%20dida%CC%81ctica%20TFG.pdf",
+   "naslov": "Guía TFG (pdf)",
+   "sha256": "39143c9dac6a6686872edcbc194e7f804fb7a3758e4abde127c378c76dbf66c1",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "- Tipo y tamaño de letra: “Times New Roman",
+     "mjesto": "stranica 7",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "- Tipo y tamaño de letra: “Times New Roman”, tamaño 12",
+     "mjesto": "stranica 7"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-granada-faedumel",
+   "naziv": "Facultad de Ciencias de la Educación y del Deporte de Melilla",
+   "url": "https://faedumel.ugr.es/sites/centros_files/centros_faedumel/public/inline-files/Guia-breve-del-TFG.pdf",
+   "naslov": "Guía breve para la elaboración del TFG (pdf)",
+   "sha256": "68e19a838c5d4660efcd5e90511fc03156fba2d38266dba8e214f144ef0722ca",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "El texto irá con fuente Times New Roman",
+     "mjesto": "stranica 3"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "El texto irá con fuente Times New Roman, 12",
+     "mjesto": "stranica 3"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-granada-faedumel",
+   "naziv": "Facultad de Ciencias de la Educación y del Deporte de Melilla",
+   "url": "https://faedumel.ugr.es/sites/centros_files/centros_faedumel/public/inline-files/Gu%C3%ADa%20breve%20del%20TFG%2022-23.pdf",
+   "naslov": "Guía breve para la elaboración del TFG",
+   "sha256": "c07d296921225c1477a851900083ef278300509eaca96b0b149709666b0b216b",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "El texto irá con fuente Times New Roman",
+     "mjesto": "stranica 3"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "El texto irá con fuente Times New Roman, 12",
+     "mjesto": "stranica 3"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-granada-faedumel",
+   "naziv": "Facultad de Ciencias de la Educación y del Deporte de Melilla",
+   "url": "https://faedumel.ugr.es/sites/centros_files/centros_faedumel/public/inline-files/Seminario-1-Normativa-TFG.pdf",
+   "naslov": "Presentación del Seminario 1 sobre la normativa del TFG (pdf)",
+   "sha256": "ac7e7d4c25ce51ab087de9d01fde7ff476937bb4db17b074fef1ad50fd9ecefe",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Formato: ₋ Fuente: Times New Roman",
+     "mjesto": "stranica 16",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Formato: ₋ Fuente: Times New Roman, 12",
+     "mjesto": "stranica 16",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-granada-faedumel",
+   "naziv": "Facultad de Ciencias de la Educación y del Deporte de Melilla",
+   "url": "https://faedumel.ugr.es/sites/centros_files/centros_faedumel/public/inline-files/Presentacion-Seminario-2-TFG-(normas-APA).pdf",
+   "naslov": "en el siguiente enlace.",
+   "sha256": "adb6a17ab98c5be0c324bba1983bc6301b8cdb4f2ec13c50aad9dcc15d83707d",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "LA NORMATIVA APA EN LA ELABORACIÓN DEL TFG TIPO DE LETRA: Times New Roman",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "LA NORMATIVA APA EN LA ELABORACIÓN DEL TFG TIPO DE LETRA: Times New Roman TAMAÑO DE LETRA: 12",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-granada-laborales",
+   "naziv": "Facultad de Relaciones Laborales y Recursos Humanos",
+   "url": "https://laborales.ugr.es/sites/centros/rlaborales/public/ficheros/OA%20y%20TFG/TFG/Plantilla_tfg_portafolio.doc",
+   "naslov": "Plantilla Memoria Portafolio (doc)",
+   "sha256": "6ec1d9f03350db94617729b36b9ffee72385756edbcc1caf5c344d3d4ce50ef5",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Garamond"
+     ],
+     "citat": "La memoria del TFG se sugiere que sea escrita en un documento A4, con letra Garamond",
+     "mjesto": "odlomak 25",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "La memoria del TFG se sugiere que sea escrita en un documento A4, con letra Garamond de 12",
+     "mjesto": "odlomak 25",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-granada-laborales",
+   "naziv": "Facultad de Relaciones Laborales y Recursos Humanos",
+   "url": "https://laborales.ugr.es/sites/centros/rlaborales/public/ficheros/OA%20y%20TFG/TFG/Plantilla_tfg_estandar.doc",
+   "naslov": "Plantilla Memoria (doc)",
+   "sha256": "a92a36dbc513c785ad22505d107fecb043a6898b7f0af3ba7ce5ed325dd67fed",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Garamond"
+     ],
+     "citat": "La memoria del TFG se sugiere que sea escrita en un documento A4, con letra Garamond",
+     "mjesto": "odlomak 22",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "La memoria del TFG se sugiere que sea escrita en un documento A4, con letra Garamond de 12",
+     "mjesto": "odlomak 22",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-granada-trabajosocial",
+   "naziv": "Facultad de Trabajo Social",
+   "url": "https://trabajosocial.ugr.es/docencia/grados/grado-trabajo-social/trabajo-fin-grado/11/guia-docente",
+   "naslov": "Guía docente de Trabajo Fin de Grado (2491199) | Facultad de Trabajo Social",
+   "sha256": "ce1437b04f9d248d7ab974a893fe06587e0095a0bc4db8f4022efd9b02183559",
+   "pravila": {},
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "El tamaño de la letra será 12 Times New Roman",
+      "mjesto": "odlomak 158",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "El tamaño de la letra será 12 Times New Roman o Arial",
+      "mjesto": "odlomak 158",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "es-universidad-de-alcala-ciencias",
+   "naziv": "Facultad de Ciencias",
+   "url": "https://ciencias.uah.es/export/sites/ciencias/es/.galleries/estudiantes/Normativa_TFG_Facultad_Ciencias.pdf",
+   "naslov": "Normativa Reglamento de Prácticas Externas para el estudio de Grado de la UAH",
+   "sha256": "a458a8993a2749194d02d816d5758b988d21fa97595d0a6ddb081f42b61f935c",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "letra Arial",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "letra Arial 12",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-alcala-derecho",
+   "naziv": "Facultad de Derecho",
+   "url": "https://derecho.uah.es/export/sites/derecho/es/.galleries/estudiantes/Instrucciones_TFG_2025_2026.pdf",
+   "naslov": "Instrucciones de adaptación a la Normativa de los TFG de la Facultad de Derecho Instrucciones de adaptación a la Normativa de los TFG de la Facultad de Derecho",
+   "sha256": "ec3274a10f5f7a316e5a0ef569781bfb3874dd3471cc01674c3dcf284cd07fe2",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "estudiante podrá elegir entre los siguientes tipos: -Times New Roman (tamaño 12 ptos.) - Arial (tamaño 12",
+     "mjesto": "stranica 6",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "de letra (fuente tipográfica): el estudiante podrá elegir entre los siguientes tipos: -Times New Roman",
+      "mjesto": "stranica 6",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "para el cuerpo principal del trabajo pero reducido en dos puntos su tamaño: Times y Arial",
+      "mjesto": "stranica 6",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Book Antiqua"
+      ],
+      "citat": "los siguientes tipos: -Times New Roman (tamaño 12 ptos.) - Arial (tamaño 12 ptos.) - Book Antiqua",
+      "mjesto": "stranica 6",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Garamond"
+      ],
+      "citat": "y Garamond",
+      "mjesto": "stranica 6",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "es-universidad-de-alcala-derecho",
+   "naziv": "Facultad de Derecho",
+   "url": "https://derecho.uah.es/export/sites/derecho/es/.galleries/estudiantes/Instrucciones-de-adaptacion-a-la-Normativa-de-los-TFG.pdf",
+   "naslov": "Instrucciones de adaptación a la Normativa de los TFG de la Facultad de Derecho nstrucciones de adaptación a la Normativa de los TFG de la Facultad de Derecho",
+   "sha256": "b39e84c6c655cffa1bdd2693aa42acfb4908ce0ba03635d053c366a61675a391",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "estudiante podrá elegir entre los siguientes tipos: -Times New Roman (tamaño 12 ptos.) - Arial (tamaño 12",
+     "mjesto": "stranica 6",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "de letra (fuente tipográfica): el estudiante podrá elegir entre los siguientes tipos: -Times New Roman",
+      "mjesto": "stranica 6",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "para el cuerpo principal del trabajo pero reducido en dos puntos su tamaño: Times y Arial",
+      "mjesto": "stranica 6",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Book Antiqua"
+      ],
+      "citat": "los siguientes tipos: -Times New Roman (tamaño 12 ptos.) - Arial (tamaño 12 ptos.) - Book Antiqua",
+      "mjesto": "stranica 6",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Garamond"
+      ],
+      "citat": "y Garamond",
+      "mjesto": "stranica 6",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "es-universidad-de-alcala-derecho",
+   "naziv": "Facultad de Derecho",
+   "url": "https://derecho.uah.es/export/sites/derecho/es/.galleries/estudiantes/Instrucciones-de-adaptacion-TFG.pdf",
+   "naslov": "Instrucciones de adaptación a la Normativa de los TFGs de la Facultad de Derecho Instrucciones de adaptación a la Normativa de los TFGs de la Facultad de Derech",
+   "sha256": "ef71ee22fc96b2e514211ad7b1bee2e8f26ec44afe116b485184ac7be4f5894c",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "estudiante podrá elegir entre los siguientes tipos: -Times New Roman (tamaño 12 ptos.) - Arial (tamaño 12",
+     "mjesto": "stranica 6",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "de letra (fuente tipográfica): el estudiante podrá elegir entre los siguientes tipos: -Times New Roman",
+      "mjesto": "stranica 6",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "para el cuerpo principal del trabajo pero reducido en dos puntos su tamaño: Times y Arial",
+      "mjesto": "stranica 6",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Book Antiqua"
+      ],
+      "citat": "los siguientes tipos: -Times New Roman (tamaño 12 ptos.) - Arial (tamaño 12 ptos.) - Book Antiqua",
+      "mjesto": "stranica 6",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Garamond"
+      ],
+      "citat": "y Garamond",
+      "mjesto": "stranica 6",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "es-universidad-de-alcala-educacion",
+   "naziv": "Facultad de Educación",
+   "url": "https://educacion.uah.es/export/sites/educacion/es/.galleries/estudiantes/normativa-especifica-TFG-2526.pdf",
+   "naslov": "Normativa específica para el desarrollo del Trabajo Fin de Grado en las titulaciones de Grado de la Facultad de Educación",
+   "sha256": "0e26129e8a50df9441d37ce18c2363431374633a78a9b1ca10a9ba4d7fb22c73",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "tipo de letra Arial",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "tipo de letra Arial, tamaño 12",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-alcala-escuelapolitecnica",
+   "naziv": "Escuela Politécnica Superior",
+   "url": "https://escuelapolitecnica.uah.es/export/shared/es/conoce-la-uah/organizacion-y-gobierno/.galleries/Galeria-Secretaria-General/REGLAMENTO-DE-TRABAJO-DE-FIN-DE-MASTER-UNIVERSITARIO-DE-LA-UAH-CG.pdf",
+   "naslov": "Normativa general de Trabajos de Fin de Máster de la Universidad de Alcalá Normativa general de Trabajos de Fin de Master de la Universidad de Acalá",
+   "sha256": "98243d866bef4439f8629a9a47ebfacb001386fb65479105dd135bd5b80d6385",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-alcala-farmacia",
+   "naziv": "Facultad de Farmacia",
+   "url": "https://farmacia.uah.es/export/sites/farmacia/es/.galleries/estudiantes/Normativa-Trabajo-Fin-de-Grado-Facultad-de-Farmacia.pdf",
+   "naslov": "Normativa Trabajo Fin de Grado Facultad de Farmacia Normativa Trabajo Fin de Grado Facultad de Farmacia | pdf",
+   "sha256": "7181b5b126733903cc998b90ac685174ca5e67f8668ff2cbc7282b6261574f3a",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "tipo de letra Arial",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "tipo de letra Arial, tamaño 12",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-autonoma-de-barcelona-sve",
+   "naziv": "Universidad Autónoma de Barcelona",
+   "url": "https://www.uab.cat/doc/regulations-tfg-feie-revised-en",
+   "naslov": "Bachelor's Degree Final Project (TFG) Regulations",
+   "sha256": "b8c36c43b5a64e259809bf98b8d74e7c0986b5f9e9f8f037a912aad85e3cb7c9",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Font: Times New Roman",
+     "mjesto": "stranica 9",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Font size: 12",
+     "mjesto": "stranica 9",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Line spacing: 1,5",
+     "mjesto": "stranica 9",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-autonoma-de-barcelona-sve",
+   "naziv": "Universidad Autónoma de Barcelona",
+   "url": "https://www.uab.cat/doc/regulations-tfg-feie",
+   "naslov": "Bachelor's Degree Final Project (TFG) Regulations",
+   "sha256": "7ebc4cc4e3cd1093bb89df0a598a4b3cd7d4a5839f6605b08327b04f4db9a3e2",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Font: Times New Roman",
+     "mjesto": "stranica 9",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Font size: 12",
+     "mjesto": "stranica 9",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Line spacing: 1,5",
+     "mjesto": "stranica 9",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-la-rioja-sve",
+   "naziv": "Universidad de La Rioja",
+   "url": "https://dialnet.unirioja.es/descarga/libro/1021976.pdf",
+   "naslov": "Texto Completo Libro ( pdf ) Descargar el libro \"El Trabajo de Fin de Grado. Guía práctica y de apoyo para estudiantes y tutores/as: Facultad de Letras y de la ",
+   "sha256": null,
+   "zapreka": "mreža: ECONNRESET"
+  },
+  {
+   "id": "es-facultad-padre-osso-sve",
+   "naziv": "Facultad Padre Ossó",
+   "url": "https://www.facultadpadreosso.es/wp-content/uploads/2023/11/GUIA-ELABORACION-TFG-2324.pdf",
+   "naslov": "Guía para la organización y elaboración de TFG",
+   "sha256": "9d39d06b5e5a3ebad7a8aa685b93f863e9b96cc71011c8f37888567869a03085",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "- Texto principal: Times New Roman",
+     "mjesto": "stranica 26"
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "- Texto principal: Times New Roman 11",
+     "mjesto": "stranica 26"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-facultad-padre-osso-sve",
+   "naziv": "Facultad Padre Ossó",
+   "url": "https://www.facultadpadreosso.es/wp-content/uploads/2026/11/GUIA-ORGANIZACION-Y-ELABORACION-TFG-2026-27.pdf",
+   "naslov": "Guía para la organización y elaboración de la memoria de la asignatura Trabajo Fin de Grado",
+   "sha256": "6f82ccd51dec51e1925219129693f3abd253a1c8c2746fcba11327f7bf4f647f",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "El tipo de letra será Arial 11 o Times New Roman 11",
+     "mjesto": "stranica 10",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "El tipo de letra será Arial",
+      "mjesto": "stranica 10",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "El tipo de letra será Arial 11 o Times New Roman",
+      "mjesto": "stranica 10",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "es-facultad-padre-osso-sve",
+   "naziv": "Facultad Padre Ossó",
+   "url": "https://www.facultadpadreosso.es/wp-content/uploads/2026/09/Guia-organizacion-y-elaboracion-TFG-2026-27_GES.pdf",
+   "naslov": "Guía para la organización y elaboración de TFG",
+   "sha256": "a00028ea4778147e4d7710c458e7174c68e72b2fd30bbe4e6b62dab476e6f348",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "El texto debe ir escrito en Arial",
+     "mjesto": "stranica 11"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "El texto debe ir escrito en Arial 12",
+     "mjesto": "stranica 11"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-facultad-padre-osso-sve",
+   "naziv": "Facultad Padre Ossó",
+   "url": "https://www.facultadpadreosso.es/wp-content/uploads/2026/03/Guia-organizacion-y-elaboracion-TFG-2025-26_GES-1.pdf",
+   "naslov": "Guía para la organización y elaboración de TFG",
+   "sha256": "1a13413a3f4bcf362aaa09686af550ca51af59633820120ae4f3210f2f3c476e",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "El texto debe ir escrito en Arial",
+     "mjesto": "stranica 11"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "El texto debe ir escrito en Arial 12",
+     "mjesto": "stranica 11"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-vigo-sve",
+   "naziv": "Universidad de Vigo",
+   "url": "https://met.uvigo.gal/docs/docencia/tfm/Normativa_elaboracion_TFM_MUETF_gl.pdf",
+   "naslov": "Regulamento de elaboración e avaliación do TFM",
+   "sha256": "0e2403a4e27fb7080c8ce89d2760bbbe4bab2cdd1b5b046920cf5f236aa014da",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "Fonte Arial",
+     "mjesto": "stranica 11",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Fonte Arial tamaño 11",
+     "mjesto": "stranica 11",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-vigo-bioloxia",
+   "naziv": "Facultade de Bioloxía",
+   "url": "https://bioloxia.uvigo.es/docs/docencia/grado/tfg/Normas_elaboracion_memoria_TFG_2023-24.pdf",
+   "naslov": "Normas de elaboración de la memoria",
+   "sha256": "78f0b16c6019a1f8447086a0af7aaa1c972fc995fd84a7e3e88a248c85840037",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Cuerpo del texto: Times New Roman",
+     "mjesto": "stranica 1"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Cuerpo del texto: Times New Roman 12",
+     "mjesto": "stranica 1"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-vigo-dereito",
+   "naziv": "Facultade de Dereito",
+   "url": "https://dereito.uvigo.es/wp-content/uploads/2026/05/normativa_TFM_fdo.pdf",
+   "naslov": "Normativa para la elaboración del Trabajo Fin de Máster",
+   "sha256": "557ca48a19b8cf3ff7f78a9c3aec45c70b5994f193aae75f1bea9429758716b5",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Normas de edición: a) Fonte: Times New Roman",
+     "mjesto": "stranica 12",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Normas de edición: a) Fonte: Times New Roman, tamaño 12",
+     "mjesto": "stranica 12",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-vigo-fccee",
+   "naziv": "Facultade de Ciencias Económicas e Empresariais",
+   "url": "https://fccee.uvigo.es/docs/docencia/tfg/FCCEE_Normas_de_estilo_TFG_es.pdf",
+   "naslov": "Normas de estilo del TFG",
+   "sha256": "aa93d1e57e4e09441ca3653517d857740ca2ab82bc80bf1d01342a559f4f05cf",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-vigo-fccxxt",
+   "naziv": "Facultade de Ciencias Xurídicas e do Traballo",
+   "url": "https://fccxxt.webs.uvigo.es/docs/facultade/normativa/tfg/Normativa_TFG.pdf",
+   "naslov": "Normativa para a elaboración do Traballo Fin de Grao",
+   "sha256": "7735655109a7387479843333f3f4b2ce7b8433adbd20bb5c10bb5793e089273f",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Deberán remitirse en letra Times New Roman",
+     "mjesto": "stranica 22",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Deberán remitirse en letra Times New Roman tamaño 12",
+     "mjesto": "stranica 22",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-vigo-fcou",
+   "naziv": "Facultade de Ciencias",
+   "url": "https://fcou.uvigo.es/wp-content/uploads/2026/05/Normas_Estilo_TFG_FCOu_2026.pdf",
+   "naslov": "Normas de estilo del TFG",
+   "sha256": "ceabac6b59121a10a7fda60d54519adc208d7e6967c8a9f06af9e0fc0ca9954e",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "O tamaño de letra para o texto principal será de 12 punto",
+     "mjesto": "stranica 1"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-vigo-fets",
+   "naziv": "Facultade de Educación e Traballo Social",
+   "url": "https://fets.uvigo.gal/docs/facultade/normativa/FETS_Guia_TFM.pdf",
+   "naslov": "Guía didáctica do TFM",
+   "sha256": "c45f63bb547789c99a46534c0344b0c6e4006aedc8d5d3acaf438feb48fa4dc0",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Times New Roman"
+     ],
+     "citat": "fonte 12 (Arial, Times New Roman",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "fonte 12",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-vigo-fets",
+   "naziv": "Facultade de Educación e Traballo Social",
+   "url": "https://fets.uvigo.gal/docs/docencia/tfg/FETS_Guia_didactica_TFG.pdf",
+   "naslov": "Guía didáctica del TFG",
+   "sha256": "873c50a2b19d7b5ea7e29deb556ef389a3bd7dbd2d2b0c1e2f8fa152268c162a",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Times New Roman"
+     ],
+     "citat": "fonte 12 (Arial, Times New Roman",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "fonte 12",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-vigo-fets",
+   "naziv": "Facultade de Educación e Traballo Social",
+   "url": "https://fets.uvigo.gal/docs/docencia/tfg/Guia_didactica_TFG_FCCE_anexo_1.docx",
+   "naslov": "Anexo I",
+   "sha256": "02d13d8fb77679713e9da9232fd45719f190942e5015dc648e9169a9bd8318a2",
+   "pravila": {},
+   "sporno": {},
+   "izPredloska": null
+  },
+  {
+   "id": "es-universidad-de-vigo-mar",
+   "naziv": "Facultade de Ciencias do Mar",
+   "url": "https://mar.uvigo.es/wp-content/uploads/2025/05/Normas-de-estilo-de-TFG.pdf",
+   "naslov": "Normas de estilo de la memoria de Trabajo de Fin de Grado",
+   "sha256": "8fa3cc0e2441f9a035abe01096599b265b8c26bed7356dfab2d147b3fbd06324",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "O texto principal, en Times New Roman",
+     "mjesto": "stranica 4"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "O texto principal, en Times New Roman 12",
+     "mjesto": "stranica 4"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-vigo-mar",
+   "naziv": "Facultade de Ciencias do Mar",
+   "url": "http://mar.uvigo.es/wp-content/uploads/2019/03/normativa_uvigo_tfg.pdf",
+   "naslov": "Normativa TFG UVigo",
+   "sha256": "eb76d7b2eb4daec07879a237ee32a6dfff0be5e9a4c42dd5d60d4a541d49ea09",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-vigo-teleco",
+   "naziv": "Escola de Enxeñaría de Telecomunicación",
+   "url": "https://teleco.uvigo.es/documentos/organizacion-academica/estudosgett-tfg-normativa/",
+   "naslov": "Normativa da EET para a realización do TFG",
+   "sha256": "9e122b8fb3008c4c39bcd3424c4e3c582a6d551a733037c833f7a4a10215d25d",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Recoméndase utilizar os tipos Times New Roman",
+     "mjesto": "stranica 11",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-de-vigo-webfdxp",
+   "naziv": "Facultade de Dirección e Xestión Pública",
+   "url": "https://masterdireccionyliderazgo.webs.uvigo.es/wp-content/uploads/2020/04/Reglamento-TFM_M%C3%A1ster-Universitario-en-Direcci%C3%B3n-P%C3%BAblica-y-Liderazgo-Institucional_2021_DEF.pdf",
+   "naslov": "Reglamento de TFM",
+   "sha256": "cf2c8548b4f52dec3c56480d1817fe14a49af52c2bfa54767bac9eade6bd5682",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "b) Tipografía e interlineado: Arial o Times New Roman, tamaño 12",
+     "mjesto": "stranica 14",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "b) Tipografía e interlineado: Arial",
+      "mjesto": "stranica 14",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "b) Tipografía e interlineado: Arial o Times New Roman",
+      "mjesto": "stranica 14",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "es-universidad-de-alicante-eidua",
+   "naziv": "Escuela Internacional de Doctorado (EiDUA)",
+   "url": "https://eidua.ua.es/es/documentos/4-estudiantes-y-tesis/guia-para-la-presentacion-de-la-tesis-doctoral.pdf",
+   "naslov": "Formato de encuadernación guía para la presentación de la tesis doctoral",
+   "sha256": "1e9b880f8bbe33e026f9f806b5faf913748079401d9ecec5337c14d85f31c4a6",
+   "pravila": {},
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "Atkinson Hyperlegible https://fonts.google.com/specimen/Atkinson+Hyperlegible o Calibri o Arial",
+      "mjesto": "stranica 4",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Calibri"
+      ],
+      "citat": "serif): o Atkinson Hyperlegible https://fonts.google.com/specimen/Atkinson+Hyperlegible o Calibri",
+      "mjesto": "stranica 4",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "es-universidad-catolica-de-avila-sve",
+   "naziv": "Universidad Católica de Ávila",
+   "url": "https://www.ucavila.es/images/files/GuiaAcademica/2021/master/TFM/20.21.ESTRUCTURA.FORMATO.TFM_master%20calidad.pdf",
+   "naslov": "Estructura TFM",
+   "sha256": "7b29546f21008a071e6cbb607499a8afa239f91606b46ceb6a54d022ed349ef5",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "La fuente del texto principal será: Arial",
+     "mjesto": "stranica 2"
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "La fuente del texto principal será: Arial y su tamaño será de 11",
+     "mjesto": "stranica 2"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-catolica-de-avila-sve",
+   "naziv": "Universidad Católica de Ávila",
+   "url": "https://www.ucavila.es/images/files/GuiaAcademica/2021/master/TFM/20.21.ESTRUCTURA.FORMATO.TFM.ING.MONTES.pdf",
+   "naslov": "Estructura de TFM",
+   "sha256": "5c0aca1c7e4a31a375d496aa7421ad3eb3b5b09ef62fee164429984cfae20aee",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "La fuente del texto principal será: Arial",
+     "mjesto": "stranica 2"
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "La fuente del texto principal será: Arial y su tamaño será de 11",
+     "mjesto": "stranica 2"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-catolica-de-avila-sve",
+   "naziv": "Universidad Católica de Ávila",
+   "url": "https://www.ucavila.es/images/files/GuiaAcademica/2021/master/TFM/20.21.ESTRUCTURA.FORMATO.TFM.ING.AGRONOMICA.pdf",
+   "naslov": "Estructura de TFM",
+   "sha256": "9d3a6baff7522f67e1669b2b5f79d672e2d1505a3c8347af05b804254d91cd9d",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "La fuente del texto principal será: Arial",
+     "mjesto": "stranica 2"
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "La fuente del texto principal será: Arial y su tamaño será de 11",
+     "mjesto": "stranica 2"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-catolica-de-avila-sve",
+   "naziv": "Universidad Católica de Ávila",
+   "url": "https://www.ucavila.es/images/files/GuiaAcademica/2021/master/TFM/20.21.ESTRUCTURA.FORMATO.TFM.BIOTECNOLOGIA.pdf",
+   "naslov": "Estructura TFM",
+   "sha256": "a39c3618200b83c82d3b54cc41d0f7f673af9d59803c3f373bed278b24e5cf83",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "La fuente del texto principal será: Arial",
+     "mjesto": "stranica 2"
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "La fuente del texto principal será: Arial y su tamaño será de 11",
+     "mjesto": "stranica 2"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "es-universidad-catolica-de-avila-sve",
+   "naziv": "Universidad Católica de Ávila",
+   "url": "https://www.ucavila.es/images/files/GuiaAcademica/2021/master/TFM/20.21.ESTRUCTURA.FORMATO.TFM.TERAPIA.MANUAL.pdf",
+   "naslov": "Estructura TFM",
+   "sha256": "5ec5931feb0b2d4e7f20633be65450983e6dc864946f6700e6cffa7138fd3c91",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "La fuente del texto principal será: Arial",
+     "mjesto": "stranica 2"
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "La fuente del texto principal será: Arial y su tamaño será de 11",
+     "mjesto": "stranica 2"
+    }
+   },
+   "sporno": {}
+  }
+ ]
+}

@@ -223,8 +223,10 @@ import * as citationSyncModul from '../src/analysis/citation-bibliography-sync';
 import * as paragraphEnumerationModul from '../src/repair/paragraph-enumeration';
 import * as bibliographyStructureModul from '../src/analysis/bibliography-structure';
 import * as brojModul from '../src/scoring/broj';
+import * as referenceContextModul from '../src/citations/reference-context';
 import * as authorYearModul from '../src/citations/author-year';
 import * as parseReferenceModul from '../src/citations/parse-reference';
+import * as zapisDatumiModul from '../src/citations/zapis-datumi';
 import * as helpersModul from '../src/utils/helpers';
 import * as repairOutcomeModul from '../src/repair/repair-outcome';
 import * as checkIdRegistryModul from '../src/scoring/check-id-registry';
@@ -1268,6 +1270,7 @@ function z36FixerSBrojacem(od?: string, u?: string): { fixer: typeof citationBib
 
 /** Fixer s mutiranim uvjetom izvora predloska (`entryTemplateSource` u analizi sinkronizacije). */
 const z36FixerSAnalizom = (od: string, u = '') => z36Fixer(undefined, undefined, z36Izvrsi('src/analysis/citation-bibliography-sync.ts', {
+  '../citations/reference-context.ts': referenceContextModul,
   '../citations/author-year.ts': authorYearModul,
   '../utils/helpers.ts': helpersModul,
 }, od, u));
@@ -1283,6 +1286,7 @@ const z36Autoritet = (od?: string, u?: string) => z36Izvrsi('src/repair/param-au
 const z36Literatura = (od?: string, u?: string) => z36Izvrsi('src/analysis/bibliography-structure.ts', {
   '../citations/author-year.ts': authorYearModul,
   '../citations/parse-reference.ts': parseReferenceModul,
+  '../citations/zapis-datumi.ts': zapisDatumiModul,
   '../utils/helpers.ts': helpersModul,
   '../scoring/broj.ts': brojModul,
 }, od, u).analyzeBibliographyStructure as typeof bibliographyStructureModul.analyzeBibliographyStructure;
@@ -1291,6 +1295,7 @@ const z36Literatura = (od?: string, u?: string) => z36Izvrsi('src/analysis/bibli
 const z36Oznake = (od?: string, u?: string) => z36Izvrsi('src/analysis/bibliography-structure.ts', {
   '../citations/author-year.ts': authorYearModul,
   '../citations/parse-reference.ts': parseReferenceModul,
+  '../citations/zapis-datumi.ts': zapisDatumiModul,
   '../utils/helpers.ts': helpersModul,
   '../scoring/broj.ts': brojModul,
 }, od, u).unfilledTemplateLabels as typeof bibliographyStructureModul.unfilledTemplateLabels;
@@ -12280,6 +12285,14 @@ describe('mutacije: Upisnik dokaz u snimci', () => {
     const mutant = await copyWith((s) => s.replace("if (createHash('sha256').update(bytes).digest('hex') !== source.snapshotHash)", "if (false && createHash('sha256').update(bytes).digest('hex') !== source.snapshotHash)"));
     expect(await mutant.verifyUpisnikEvidenceSnapshots(file, [source], () => wrong, ratchet, baselineRatchet)).toEqual([]);
   });
+  it('uklanjanje oznake strojnog prijepisa propusta tekst skena koji nitko nije potvrdio', async () => {
+    const tekst = encoder.encode(`${fixture} ${'dulji tekst '.repeat(30)}`);
+    const src = { ...source, snapshotPath: path.replace(/\.[a-z]+$/u, '.txt'), snapshotHash: hash(tekst), original: { type: 'pdf', hash: 'a'.repeat(64), ocr: true } };
+    const provjera = (m: typeof import('../src/programs/upisnik-evidence-snapshots')) =>
+      m.verifyUpisnikEvidenceSnapshots(file, [src], (p) => p === src.snapshotPath ? tekst : null, ratchet, baselineRatchet);
+    expect((await provjera(await import('../src/programs/upisnik-evidence-snapshots'))).join(' ')).toMatch(/bez OCR pratitelja/);
+    expect(await provjera(await copyWith((s) => s.replace('!source.original?.ocr && ', '')))).toEqual([]);
+  });
   it('uklanjanje ratchet provjere propusta novu neregistriranu odluku', async () => {
     expect((await baseline(goodBytes, source, undefined, [])).join(' ')).toMatch(/nova obvezujuca odluka/);
     const mutant = await copyWith((s) => s.replace('if (!ratchetKeys.has(key))', 'if (false && !ratchetKeys.has(key))'));
@@ -12356,7 +12369,7 @@ describe('mutacije: Upisnik dokaz u snimci', () => {
     const { pdfSource } = scanned();
     const wrongPdf = companionWith('0'.repeat(64), sha(fixture));
     expect((await scannedRun(wrongPdf, pdfSource)).join(' ')).toMatch(/skenirana snimka bez OCR pratitelja/);
-    expect(await scannedRun(wrongPdf, pdfSource, (s) => s.replace("if (lines[0] !== `# snapshotHash: ${source.snapshotHash}`)", "if (false && lines[0] !== `# snapshotHash: ${source.snapshotHash}`)"))).toEqual([]);
+    expect(await scannedRun(wrongPdf, pdfSource, (s) => s.replace("if (lines[0] !== `# snapshotHash: ${source.original?.hash ?? source.snapshotHash}`)", "if (false && lines[0] !== `# snapshotHash: ${source.original?.hash ?? source.snapshotHash}`)"))).toEqual([]);
   });
   it('uklanjanje provjere hasha tijela propusta pratitelj kojem drugi redak ne odgovara tijelu', async () => {
     const { scan, pdfSource } = scanned();
@@ -13351,9 +13364,10 @@ describe('mutacije: T96 svojstva popravka (fast-check), mutant unutar stvarnog a
     expect(out.failed).toBe(true);
     expect(out.error).toContain('word/document.xml: drugi prolaz nije no-op');
     expect(out.numShrinks).toBeGreaterThan(0);
-    // Smanjen na jedan nositelj teksta: shrinker ostavlja jedan run, a moze ostaviti i prazan odlomak.
+    // Generator može ostaviti samo naslovnicu, tablicu ili literaturu bez runova u tijelu.
     const ce = out.counterexample!;
-    expect(ce.paragraphs.flatMap((p) => p.runs)).toHaveLength(1);
+    const nositelji = [...ce.paragraphs.flatMap((p) => p.runs), ce.cover, ce.table, ce.bibliography];
+    expect(nositelji.filter((x) => x !== null)).toHaveLength(1);
     expect(ce.paragraphs.length).toBeLessThanOrEqual(2);
   }, 120_000);
 

@@ -188,3 +188,9 @@ const ZATECENO = {
   a: { zapisa: 8, samostalniBezAutora: 0, spojeni: 8, nepotpunih: 0 },
   b: { zapisa: 7, nepotpunih: 7, bezAutora: 5 },
 };
+
+it('separates adjacent bare links and bracketed ordinals', () => {
+  expect(refs(['https://example.org/a','https://example.org/b'])).toHaveLength(2);
+  expect(refs(['[1]. Prvi naslov', '[2.] Drugi naslov'])).toHaveLength(2);
+  expect(refs(['Horvat, I. (2022). Naslov članka.', 'https://example.org/tekst'])).toHaveLength(1);
+});

@@ -2,10 +2,10 @@
 
 Stil: **Harvard (službene upute EFST)** (token `harvard`)
 Izvor: Uputa za izradu studentskih radova (Ekonomski fakultet u Splitu, 2013) (`efst-upute-studentski-radovi-2013`)
-Snapshot: `data/sources/efst/efst-upute-studentski-radovi-2013.pdf` (hash `04a74df6eab0...`)
+Snapshot: `data/sources/efst/efst-upute-studentski-radovi-2013.txt` (hash `26ab8aee33ce...`)
 
 ## STYLE-PIN dokaz  [str. 10] (rule-text)
-Otvori PDF: `data/sources/efst/efst-upute-studentski-radovi-2013.pdf#page=10`
+Otvori PDF: `data/sources/efst/efst-upute-studentski-radovi-2013.txt#page=10`
 ```
 PIN     : izvor propisuje stil "harvard" -> format ostaje obiteljski motor
 QUOTE   : izvora u fusnoti2 ili uporabom tzv. Harvardskog stila citiranja. Pravilo o obveznom   [grep: OK]

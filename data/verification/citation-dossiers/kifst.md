@@ -2,10 +2,10 @@
 
 Stil: **APA autor-godina (službene upute KIFST)** (token `kifst`)
 Izvor: Upute za izradu diplomskog rada (Kineziološki fakultet u Splitu) (`kifst-upute-diplomski-2022`)
-Snapshot: `data/sources/kifst/kifst.pdf` (hash `3e8c1c64d65d...`)
+Snapshot: `data/sources/kifst/kifst.txt` (hash `0553b8d8c5ed...`)
 
 ## knjiga  [str. 5] (worked-example)
-Otvori PDF: `data/sources/kifst/kifst.pdf#page=5`
+Otvori PDF: `data/sources/kifst/kifst.txt#page=5`
 ```
 TEMPLATE: {authors} ({year}). {title}. {place}: {publisher}.
 QUOTE   : Pinel, J. (2001). Biološka psihologija. Jastrebarsko: Naklada Slap.   [grep: OK]
@@ -16,7 +16,7 @@ NAPOMENA: Autor-godina s tockom iza zagrade godine, zatim naslov, pa mjesto izda
 ```
 
 ## clanak  [str. 5] (worked-example)
-Otvori PDF: `data/sources/kifst/kifst.pdf#page=5`
+Otvori PDF: `data/sources/kifst/kifst.txt#page=5`
 ```
 TEMPLATE: {authors} ({year}). {title}. {container}, {volume}[[ ({issue})]], {pages}.
 QUOTE   : Paušić, J., Čavala, M., Katić, R. (2006). Relations of the Morphological Characteristic Latent   [grep: OK]
@@ -27,7 +27,7 @@ NAPOMENA: Puni primjer (spojeni prelomljeni retci): 'Pausi, J., Cavala, M., Kati
 ```
 
 ## poglavlje  [str. 14] (derived)
-Otvori PDF: `data/sources/kifst/kifst.pdf#page=14`
+Otvori PDF: `data/sources/kifst/kifst.txt#page=14`
 ```
 TEMPLATE: {authors} ({year}). {title}. U {editor} (ur.), {container}[[ (str. {pages})]].[[ {place}: {publisher}.]]
 QUOTE   : B. Maleš, Đ. Miletić (ur.), Zbornik radova Međunarodno znanstveno-stručnog   [grep: OK]
@@ -36,7 +36,7 @@ NAPOMENA: Primjer rada u zborniku (str. 14, primjer 4: 'Pausi, J., Kosinac, Z., 
 ```
 
 ## mrezni  [str. 14] (derived)
-Otvori PDF: `data/sources/kifst/kifst.pdf#page=14`
+Otvori PDF: `data/sources/kifst/kifst.txt#page=14`
 ```
 TEMPLATE: {authors} ({year}). {title}.[[ {place}: {publisher}.]] Postavljeno {accessed} sa {url}.
 QUOTE   : Postavljeno 3.5.2000 sa http://www.apa.org/webref.html.   [grep: OK]
@@ -45,7 +45,7 @@ NAPOMENA: Jedini mrezni primjer u izvoru je elektronicki dokument BEZ osobnog au
 ```
 
 ## zavrsni  [str. 5] (derived)
-Otvori PDF: `data/sources/kifst/kifst.pdf#page=5`
+Otvori PDF: `data/sources/kifst/kifst.txt#page=5`
 ```
 TEMPLATE: {authors} ({year}). {title} (diplomski rad). {place}: {institution}.
 QUOTE   : Paušić, J. (2007). Konstrukcija i vrednovanje mjernih postupaka za procijenu tjelesnog   [grep: OK]
@@ -54,7 +54,7 @@ NAPOMENA: Izvor ima rubriku '3) Doktorske disertacije, magistarski/diplomski rad
 ```
 
 ## propis  [str. 5] (derived)
-Otvori PDF: `data/sources/kifst/kifst.pdf#page=5`
+Otvori PDF: `data/sources/kifst/kifst.txt#page=5`
 ```
 TEMPLATE: {title} ({year}). {container}[[, {issue}]].[[ {url}]]
 QUOTE   : Redoslijed referenci u popisu korištene literature treba pisati abecednim redom prema   [grep: OK]

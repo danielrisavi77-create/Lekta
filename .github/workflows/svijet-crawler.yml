@@ -7,6 +7,7 @@ on:
   pull_request:
     paths:
       - 'scripts/svijet-crawler/**'
+      - 'discovery/svijet/preglednik.mjs'
       - '.github/workflows/svijet-crawler.yml'
 
   workflow_dispatch:
@@ -15,6 +16,10 @@ on:
         description: 'Oznake drzava odvojene zarezom'
         type: string
         default: 'HR,SI,BA,RS,ME,HU'
+      odmah:
+        description: 'Procitaj i webove koji odmaraju jer su nedavno procitani do kraja (nakon popravka crawlera)'
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -35,55 +40,109 @@ jobs:
       - run: cargo test --locked --release
         working-directory: scripts/svijet-crawler
 
-  krug:
+  # Provjera ide prva da kriv unos ne trosi gradnju.
+  drzave:
     if: github.event_name == 'workflow_dispatch' && github.repository == 'danielrisavi77-create/Lekta' && github.ref == 'refs/heads/master' && github.triggering_actor == github.repository_owner
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 5
+    outputs:
+      popis: ${{ steps.popis.outputs.popis }}
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          persist-credentials: false
-      # Provjera ide prva da kriv unos ne trosi gradnju. Kljuc kesa ne smije imati zarez.
-      - name: Drzave
-        id: drzave
+      - id: popis
         env:
           DRZAVE: ${{ inputs.drzave }}
         run: |
           [[ "$DRZAVE" =~ ^[A-Z]{2}(,[A-Z]{2})*$ ]] || { echo "::error::drzave: ocekujem npr. HR,SI"; exit 1; }
-          echo "kljuc=${DRZAVE//,/-}" >> "$GITHUB_OUTPUT"
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+          echo "popis=$(jq -cn --arg d "$DRZAVE" '$d | split(",") | unique')" >> "$GITHUB_OUTPUT"
+
+  # Svaka drzava ima svoj posao i svoje stanje, pa pamcenje prijasnjih krugova ne ovisi o tome s kim se pokrece.
+  krug:
+    needs: drzave
+    runs-on: ubuntu-latest
+    # Zajednicki web vise fakulteta cita se do 30 min, a za njim idu skenovi (25 min) i rezerva (10 min).
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        drzava: ${{ fromJSON(needs.drzave.outputs.popis) }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      # Playwright iz lockfilea upravlja Chromeom koji je vec na runneru, pa se preglednik ne preuzima.
+      - uses: ./.github/actions/setup-deps
         with:
           node-version: '24'
       - name: Citac PDF-a
-        run: sudo apt-get update -q && sudo apt-get install -y -q --no-install-recommends poppler-utils
+        run: sudo apt-get update -q && sudo apt-get install -y -q --no-install-recommends poppler-utils tesseract-ocr tesseract-ocr-{hrv,slv,srp,srp-latn,bos,hun,mkd,sqi,deu,eng,fra,spa,por,ita,pol,ces,tur,ukr,ind,jpn,chi-sim}
       - run: cargo build --locked --release
         working-directory: scripts/svijet-crawler
       # Stanje proslog kruga: nepromijenjene stranice pitaju se uvjetno i ne citaju ponovno.
       - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: ${{ runner.temp }}/stanje
-          key: svijet-stanje-${{ steps.drzave.outputs.kljuc }}-${{ github.run_id }}-${{ github.run_attempt }}
-          restore-keys: svijet-stanje-${{ steps.drzave.outputs.kljuc }}-
+          key: svijet-drzava-${{ matrix.drzava }}-${{ github.run_id }}-${{ github.run_attempt }}
+          # Drugi redak nasljeduje stare krugove jedne drzave: broj iza oznake iskljucuje mijesane kljuceve (`HR-HU-...`).
+          restore-keys: |
+            svijet-drzava-${{ matrix.drzava }}-
+            svijet-stanje-${{ matrix.drzava }}-5
       - name: Krug
         env:
-          DRZAVE: ${{ inputs.drzave }}
+          DRZAVA: ${{ matrix.drzava }}
+          ODMAH: ${{ inputs.odmah }}
           RAD: ${{ runner.temp }}
+          PREGLEDNIK_PUT: /usr/bin/google-chrome
         run: |
-          node scripts/svijet-crawler/sjeme.mjs sve "$RAD/sjeme.jsonl" "$DRZAVE"
+          node scripts/svijet-crawler/sjeme.mjs sve "$RAD/sjeme.jsonl" "$DRZAVA"
           stanje=(); if [ -f "$RAD/stanje/stranice.jsonl" ]; then stanje=(--stanje "$RAD/stanje"); fi
-          scripts/svijet-crawler/target/release/svijet --sjeme "$RAD/sjeme.jsonl" --izlaz "$RAD/izlaz" "${stanje[@]}" --zahtjeva 200 --po-hostu 100 --rok 360
-          mkdir -p "$RAD/stanje" && cp "$RAD/izlaz/stranice.jsonl" "$RAD/izlaz/sazetak.json" "$RAD/stanje/"
+          if [ "$ODMAH" = true ]; then stanje+=(--odmah); fi
+          # Vise zahtjeva po webu: s 300 umjesto 100 uzorak od 90 webova dao je 48 novih uputa, jednako pristojno (1 zahtjev u sekundi).
+          # Zastoj treba javiti kvar odmah, a ne potrositi cijeli posao.
+          timeout 2400 scripts/svijet-crawler/target/release/svijet --sjeme "$RAD/sjeme.jsonl" --izlaz "$RAD/izlaz" "${stanje[@]}" --preglednik scripts/svijet-crawler/preglednik.mjs --zahtjeva 500 --po-hostu 300 --ukupno 5000 --rok 1500
+          mkdir -p "$RAD/stanje" && cp "$RAD"/izlaz/{stranice,odmor}.jsonl "$RAD/izlaz/sazetak.json" "$RAD/stanje/"
           # Za mjerenje propusta: sto je procitano, bez naziva i popisa poveznica.
           jq -c '{ustanova, url, vrsta, presuda}' "$RAD/izlaz/stranice.jsonl" > "$RAD/izlaz/pregledano.jsonl"
           { echo '```json'; jq 'del(.krivulja)' "$RAD/izlaz/sazetak.json"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      # Skenovi bez teksta: strojno procitana uputa ostaje prijedlog dok je ne potvrdi drugo citanje.
+      - name: Skenovi
+        continue-on-error: true
+        env:
+          RAD: ${{ runner.temp }}
+        run: |
+          node scripts/svijet-crawler/ocr.mjs "$RAD/izlaz" "$RAD/sjeme.jsonl" --zapamceno "$RAD/stanje/ocr.jsonl" --rok 1500
+          cp "$RAD/izlaz/ocr.jsonl" "$RAD/stanje/"
+      # Koja je inacica najnovija i gdje traziti uputu koju web vise ne nudi. Pad ovih koraka ne odnosi krug.
+      - name: Inacice i rezerva
+        continue-on-error: true
+        env:
+          RAD: ${{ runner.temp }}
+        run: |
+          node scripts/svijet-crawler/inacice.mjs "$RAD/izlaz"
+          # Javni popis Common Crawla daje samo adrese; crawler ih iduci krug cita s pravog weba.
+          node scripts/svijet-crawler/rezerva.mjs "$RAD/izlaz" "$RAD/sjeme.jsonl" "$RAD/izlaz/rezerva.jsonl" --rok 600
+          cp "$RAD/izlaz/rezerva.jsonl" "$RAD/stanje/"
+      # Adresa odbijene stranice zna nositi ime studenta, a artefakt je javan: ostaje samo otisak, inace se popis ne objavljuje.
+      - name: Otisci odbijenih adresa
+        if: always()
+        env:
+          RAD: ${{ runner.temp }}
+        run: |
+          f="$RAD/izlaz/pregledano.jsonl"; [ -f "$f" ] || exit 0
+          mv "$f" "$RAD/pregledano-s-adresama.jsonl"
+          node discovery/svijet-provjera/pregledano.mjs < "$RAD/pregledano-s-adresama.jsonl" > "$f"
       # Samo adrese i presude; tekst dokumenata alat ne sprema.
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: svijet-krug
+          name: svijet-krug-${{ matrix.drzava }}
           path: |
             ${{ runner.temp }}/sjeme.jsonl
             ${{ runner.temp }}/izlaz/upute.jsonl
             ${{ runner.temp }}/izlaz/webovi.jsonl
+            ${{ runner.temp }}/izlaz/inacice.jsonl
+            ${{ runner.temp }}/izlaz/vazece.jsonl
+            ${{ runner.temp }}/izlaz/ocr.jsonl
+            ${{ runner.temp }}/izlaz/rezerva.jsonl
             ${{ runner.temp }}/izlaz/pregledano.jsonl
             ${{ runner.temp }}/izlaz/sazetak.json
           retention-days: 30

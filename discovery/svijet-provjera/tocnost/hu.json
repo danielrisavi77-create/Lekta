@@ -1,0 +1,346 @@
+{
+ "krug": "52024324403",
+ "sjeme": "svijet-provjera-1",
+ "provjereno": "2026-12-26",
+ "nacin": "jedna osoba-model, naslov i pocetak teksta; sporni ponovno otvoreni i pretrazeni",
+ "zbroj": {
+  "upute": "20/22",
+  "mozda": "2/18",
+  "sve": "22/40",
+  "nijeOtvoreno": 0,
+  "razlicitihTocnihDokumenata": 22,
+  "razlicitihProvjerenihDokumenata": 40
+ },
+ "nalazi": [
+  {
+   "n": 1,
+   "ustanova": "00r3jwh90",
+   "sha": "4da628518d20e96dabe2b87d",
+   "url": "https://webapi.uni-bge.hu/api/v1/files/display/documents/hallgatoi-dokumentumok/mesterszakos-hallgatok-tanulmanyi-dokumentumai/marketing-es-uzleti-kommunikacios-kar/diplomamunka-utmutato-mukk.pdf?id=72041",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 2,
+   "ustanova": "03zax1057",
+   "sha": "ef47818ebd36188ca26399d4",
+   "url": "https://vizkult.nye.hu/sites/vizkult.nye.hu/files/2026-04/Kor%C3%A1bbi%20mell%C3%A9kletek%20a%20Szakdolgozat%20%C3%BAtmutat%C3%B3%20K%C3%A9pi%20%C3%A1br%C3%A1zol%C3%A1s%20BA-hoz.doc",
+   "crawler": "mozda",
+   "tocno": false,
+   "razlog": "obrazac, granicno"
+  },
+  {
+   "n": 3,
+   "ustanova": "05sex0295",
+   "sha": "a832fdd2f16790a437e078ab",
+   "url": "https://mte.eu/wp-content/uploads/2026/09/Szakdolgozat-sablon_MTE.docx",
+   "crawler": "mozda",
+   "tocno": true
+  },
+  {
+   "n": 4,
+   "ustanova": "002ez5845",
+   "sha": "4e613e7e9d16e9ac512b7e2b",
+   "url": "https://szfe.hu/wp-content/uploads/2023/10/SzFE-Szakdolgozat-fomai-kov.-rendszere-2023.04.05_.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 5,
+   "ustanova": "03zax1057",
+   "sha": "25a6525ed13a6785899a728f",
+   "url": "https://mati.nye.hu/sites/mati.nye.hu/files/Szakdolgozat%20k%C3%A9sz%C3%ADt%C3%A9si%20%C3%BAtmutat%C3%B3%202026_szakm%C3%A9rn%C3%B6ki.doc",
+   "crawler": "upute",
+   "tocno": false,
+   "razlog": "specijalisticki studij"
+  },
+  {
+   "n": 6,
+   "ustanova": "038g7dk46",
+   "sha": "78af32bb79a920add1d09543",
+   "url": "http://ek.uni-miskolc.hu/wp-content/uploads/2025/05/A-Miskolci-Egyetem-Eg%C3%A9szs%C3%A9gtudom%C3%A1nyi-Kar%C3%A1nak-szakdolgozati-%C3%A9s-diplomamunka-k%C3%A9sz%C3%ADt%C3%A9si-szab%C3%A1lyzata.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 7,
+   "ustanova": "05v9kya57",
+   "sha": "35d83e484591e6afb1ca23f0",
+   "crawler": "mozda",
+   "tocno": false,
+   "razlog": "studentski rad"
+  },
+  {
+   "n": 8,
+   "ustanova": "00r3jwh90",
+   "sha": "575fb452435266637822c119",
+   "url": "https://konyvtar-kvik.uni-bge.hu/wp-content/uploads/2023/09/Szakdolgozat-feltoltesi-utmutato-hallgatok-reszere_2023_24_1.pdf",
+   "crawler": "mozda",
+   "tocno": false,
+   "razlog": "upute za ucitavanje rada, granicno"
+  },
+  {
+   "n": 9,
+   "ustanova": "05ama8095",
+   "sha": "3dd8e5dc6c9cb3fab4d4a489",
+   "url": "https://www.prta.hu/web/wp-content/uploads/2020/01/A-szakdolgozat-formai-k%C3%B6vetelm%C3%A9nyei-teol%C3%B3gus-szak.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 10,
+   "ustanova": "03zax1057",
+   "sha": "897cfe74df446b36aa9807c9",
+   "url": "https://ukran.nye.hu/sites/ukran.nye.hu/files/ukran%20tanszek/szakdolgozati_utmutato%20(3).pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 11,
+   "ustanova": "01jgxeb98",
+   "sha": "c5e77668e7424543394c070f",
+   "url": "https://punkosd.ma.ptf.hu/PDF/hallgatok-tanulmanyai/2011-5/sdsd",
+   "crawler": "mozda",
+   "tocno": false,
+   "razlog": "nevezana web stranica"
+  },
+  {
+   "n": 12,
+   "ustanova": "00r3jwh90",
+   "sha": "80bcbd5532be26ff105809b4",
+   "url": "https://webapi.uni-bge.hu/api/v1/files/display/documents/hallgatoi-dokumentumok/tovabbi-kepzesek/felsooktatasi-szakkepzes-dokumentumai/penzugyi-es-szamviteli-kar/tajekoztatok/foszk_zd-tajekoztato_gi_2026_03_0324.pdf?id=73427",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 13,
+   "ustanova": "03zax1057",
+   "sha": "559ba9070d9ad6db24fbcd41",
+   "url": "https://nyiti.nye.hu/hu/node/613",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 14,
+   "ustanova": "02xf66n48",
+   "sha": "022d96ffd1d07ece59448715",
+   "url": "https://econ.unideb.hu/sites/default/files/inline-files/Tartalmi_es_formai_kovetelmenyek_2026.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 15,
+   "ustanova": "05v9kya57",
+   "sha": "fdcb2f73f83e47cc4f9e47b0",
+   "crawler": "mozda",
+   "tocno": false,
+   "razlog": "studentski rad"
+  },
+  {
+   "n": 16,
+   "ustanova": "038g7dk46",
+   "sha": "afd1446e923ba15c712f88b4",
+   "url": "https://avk.uni-miskolc.hu/wp-content/uploads/2025/01/AVK-szakdolgozat-diplomaterv-formai-kovetelmenyek.docx",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 17,
+   "ustanova": "00r3jwh90",
+   "sha": "e90a6090ea8f0694dcd50c60",
+   "url": "https://webapi.uni-bge.hu/api/v1/files/display/documents/hallgatoi-dokumentumok/alapszakos-hallgatok-tanulmanyi-dokumentumai/menedzsment-kar/magyar-nyelvu-kepzeshez-kapcsolodo-dokumentumok/szakdolgozati-temajelentkezes-es-szakdolgozat/szakdolgozat-feltoltesi-utmutato-hallgatok-reszere.pdf?id=71945",
+   "crawler": "mozda",
+   "tocno": false,
+   "razlog": "upute za ucitavanje rada, granicno"
+  },
+  {
+   "n": 18,
+   "ustanova": "01jsq2704",
+   "sha": "c859ed63f7d179a94d534559",
+   "url": "https://tatk.elte.hu/dstore/document/216170/ELTE_TATK_szakdolgozati_kovetelmenyek.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 19,
+   "ustanova": "01jsq2704",
+   "sha": "69f6686a43892cec6c9b56e2",
+   "url": "https://ppkdocs.elte.hu/th/tajekoztatok_urlapok/szakdolg_kovetelmeny_pszichologia_MA_2016_elott.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 20,
+   "ustanova": "00r3jwh90",
+   "sha": "fe1dcc83acfcc0fd28d99a45",
+   "url": "https://webapi.uni-bge.hu/api/v1/files/display/documents/szakdolgozatdiplomamunkazarodolgozat/dolgozatsablon-bge2025.docx?id=73734&withLogin=1",
+   "crawler": "mozda",
+   "tocno": true
+  },
+  {
+   "n": 21,
+   "ustanova": "02xf66n48",
+   "sha": "df4fa25a349dd091f4e7a121",
+   "url": "https://ni.unideb.hu/szakdolgozat",
+   "crawler": "mozda",
+   "tocno": false,
+   "razlog": "stranica o provjeri izvornosti"
+  },
+  {
+   "n": 22,
+   "ustanova": "00ax71d21",
+   "sha": "9595298a09aa8184b81a88c7",
+   "url": "https://kgk.uni-obuda.hu/wp-content/uploads/2026/09/template_MM.docx",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 23,
+   "ustanova": "05v9kya57",
+   "sha": "a604fae18d3e53002dbd3820",
+   "crawler": "mozda",
+   "tocno": false,
+   "razlog": "studentski rad"
+  },
+  {
+   "n": 24,
+   "ustanova": "05v9kya57",
+   "sha": "f25d3ec451562e27419ecf27",
+   "crawler": "mozda",
+   "tocno": false,
+   "razlog": "studentski rad"
+  },
+  {
+   "n": 25,
+   "ustanova": "03n9qzd79",
+   "sha": "c4625d641b3a146663239c57",
+   "url": "https://tdk.nje.hu/hallgatoknak/kerteszeti-es-videkfejlesztesi-kar-informaciok",
+   "crawler": "mozda",
+   "tocno": false,
+   "razlog": "nevezana web stranica"
+  },
+  {
+   "n": 26,
+   "ustanova": "01394d192",
+   "sha": "d7da936ab3f89efbec1a845d",
+   "url": "https://kaposvar-lib.uni-mate.hu/konyvtarhasznalati",
+   "crawler": "mozda",
+   "tocno": false,
+   "razlog": "nevezana web stranica"
+  },
+  {
+   "n": 27,
+   "ustanova": "038g7dk46",
+   "sha": "deb98a826a2daf35e148f2dc",
+   "url": "https://mfk.uni-miskolc.hu/files/17094/Thesis-Guide.doc",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 28,
+   "ustanova": "01jsq2704",
+   "sha": "5437e7462fb6a3f7b6a7cfe8",
+   "url": "https://barczi.elte.hu/dstore/document/209812/ELTE-BGGYK_szakdolgozati_utmutato_2021-12-02%201.docx",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 29,
+   "ustanova": "01zh80k81",
+   "sha": "2f9d307a4e3aa42a537d133b",
+   "url": "https://tf.hu/files/docs/rekreacio-tanszek/Szakdolgozati_t%C3%A1j%C3%A9koztat%C3%B3_I._-_Tartalom.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 30,
+   "ustanova": "00ax71d21",
+   "sha": "ea9f2835f500c0295a4e14c1",
+   "url": "https://amk.uni-obuda.hu/wp-content/uploads/2024/09/Zarodolgozat_sablon_2024.docx",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 31,
+   "ustanova": "002ez5845",
+   "sha": "14c20db92f60700ea5537d66",
+   "url": "https://archiv.szfe.hu/wp-content/uploads/2021/06/szakdolgozati-rend-19_2016.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 32,
+   "ustanova": "05v9kya57",
+   "sha": "2d8c6bbefe17004b3cfffaf6",
+   "crawler": "mozda",
+   "tocno": false,
+   "razlog": "studentski rad"
+  },
+  {
+   "n": 33,
+   "ustanova": "05v9kya57",
+   "sha": "a1c3dca5ed530791c0b438bb",
+   "crawler": "upute",
+   "tocno": false,
+   "razlog": "studentski rad"
+  },
+  {
+   "n": 34,
+   "ustanova": "01jsq2704",
+   "sha": "6116ce33b8b4d149beb194df",
+   "url": "https://ppkdocs.elte.hu/th/tajekoztatok_urlapok/szakdolg_kovetelmeny_andragogia_MA_101005.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 35,
+   "ustanova": "05v9kya57",
+   "sha": "013a68498371914eb1c2f140",
+   "crawler": "mozda",
+   "tocno": false,
+   "razlog": "studentski rad"
+  },
+  {
+   "n": 36,
+   "ustanova": "05v9kya57",
+   "sha": "6a03cb3bb4fb13d00fe25386",
+   "crawler": "mozda",
+   "tocno": false,
+   "razlog": "studentski rad"
+  },
+  {
+   "n": 37,
+   "ustanova": "02xf66n48",
+   "sha": "b89eda16fa43adf809ef6bdb",
+   "url": "https://mad-hatter.it.unideb.hu/portal/displayDocument/Szervezeti%20t%C3%A1rak/Kari%20t%C3%A1rak/MK/Dokumentumt%C3%A1r/Hallgat%C3%B3knak/Szakdolgozat/Szakdolgozat%20/%20Diplomamunka%20formai%20k%C3%B6vetelm%C3%A9nyei/DE-MK_dolgozat_formai-kovetelmeny.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 38,
+   "ustanova": "05x0g9h76",
+   "sha": "2769a2d8bd285c0d7a5d90ab",
+   "url": "https://www.uniduna.hu/ervenyes-szabalyzatok-due/875-02_1_2hkr_2_fej_tanulmanyi_es_vizsgarend-1/file",
+   "crawler": "mozda",
+   "tocno": false,
+   "razlog": "opci studijski pravilnik"
+  },
+  {
+   "n": 39,
+   "ustanova": "01jsq2704",
+   "sha": "d1071ffc9a5b7d951f4adf76",
+   "url": "https://sek.elte.hu/sites/default/files/departments/documents/2025-10/SEK_szakdolgozati_utmutato_T%C3%93K%20%281%29.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 40,
+   "ustanova": "03vayv672",
+   "sha": "c3558b3ba63325819f82cd32",
+   "url": "https://univet.hu/konyvtar/oktatas/kurzusok-kepzesek/",
+   "crawler": "mozda",
+   "tocno": false,
+   "razlog": "nevezana web stranica"
+  }
+ ]
+}

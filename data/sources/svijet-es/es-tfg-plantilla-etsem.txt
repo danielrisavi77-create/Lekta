@@ -1,0 +1,195 @@
+Universidad Politécnica
+
+de Madrid
+
+Escuela Técnica Superior de 
+
+Edificación 
+
+Grado en Administración y Dirección de Empresas
+
+Trabajo Fin de Grado
+
+Título del Trabajo, con Mayúscula en Todas las Palabras que no Sean Conectivas (Artículos, Preposiciones, Conjunciones)
+
+Autor: <<nombre y apellidos>>
+
+Tutor(a): <<nombre y apellidos>>
+
+Madrid, <<mes año>>
+
+Este Trabajo Fin de Grado se ha depositado en la ETS de Edificación de la Universidad Politécnica de Madrid para su defensa. 
+
+Trabajo Fin de Grado
+
+Grado en <<título del grado>>
+
+Título: Título del Trabajo, con Mayúscula en Todas las Palabras que no Sean Conectivas (Artículos, Preposiciones, Conjunciones)
+
+Mes Año
+
+Autor: <<nombre y apellidos>>
+
+Tutor: 
+
+<<nombre y apellidos>>
+
+<<departamento>>
+
+ETS de Edificación
+
+Universidad Politécnica de Madrid
+
+Resumen
+
+<<Aquí va el resumen del TFG. Extensión máxima de 500 palabras.>>
+
+Palabras Clave
+
+<< Lista de palabras clave que reflejen el contenido del trabajo. Debe pensarse que estas palabras clave deberían constituir una posible forma de localizar el TFG mediante búsqueda bibliográfica.>>
+
+Abstract
+
+<<Abstract of the Final Degree Project. Maximum length: 500 words.>>
+
+Tabla de contenidos
+
+1Introducción1
+
+2Desarrollo1
+
+2.1Apartado 1 de capítulo 21
+
+2.1.1Sección 1 de apartado 1 de capítulo 21
+
+2.1.1.1Sub sección 11
+
+2.1.1.2Sub sección 11
+
+2.1.2Sección 2 de apartado 1 de capítulo 21
+
+2.2Apartado 2 de capítulo 21
+
+2.3Apartado 3 de capítulo 21
+
+3Resultados y conclusiones1
+
+4Análisis de Impacto1
+
+5Bibliografía1
+
+6Anexos1
+
+Otros índices (opcional)
+
+Es opcional añadir índices de figuras, de tablas, etc.
+
+Glosario
+
+Se recomienda incluir un listado de las siglas, abreviaturas, acrónimos, etc., utilizados en el documento, junto con sus respectivos significados. Igualmente puede añadirse, conjuntamente o a continuación, un glosario de conceptos que resulten no comunes en la titulación del TFG.
+
+Introducción
+
+La introducción del TFG debe servir para que los profesores que evalúan el Trabajo puedan comprender el contexto en el que se realiza el mismo, y los objetivos que se plantean.
+
+Esta plantilla muestra la estructura básica de la memoria final de TFG, así como algunas instrucciones de formato.
+
+El esquema básico de una memoria final de TFG es el siguiente:
+
+Resumen en español y inglés (máximo 2 páginas cada uno)
+
+Tabla de contenidos
+
+Cuerpo del documento (50 páginas):
+
+Introducción (con los objetivos del TFG)
+
+Desarrollo
+
+Resultados y conclusiones
+
+Bibliografía (publicaciones utilizadas en el estudio y desarrollo del trabajo)
+
+Anexos (opcional)
+
+En cualquier caso, es el tutor del TFG quien indicará a su estudiante la estructura de memoria final que mejor se ajuste al trabajo desarrollado.
+
+Con respecto al formato, se seguirán las siguientes pautas, que se muestran en esta plantilla:
+
+Formato: un único fichero PDF (recomendable que su tamaño no supere los 20 Megas, no pudiendo ser superior a 50 Megas), y opcionalmente un fichero comprimido para presentar código, ficheros de multimedia, etc. (de tamaño inferior a 10 Megas)
+
+Tamaño de papel: DIN A4 a doble cara
+
+Portada: tal y como se recoge en las plantillas.
+
+Tipo de letra para texto. Preferiblemente “Bookman Old Style” 11 puntos o equivalente, en negro.
+
+Márgenes: superior e inferior 3,5 cm, izquierdo y derecho 3 cm.
+
+Superficie del texto: 22,5 cm de alto (aproximadamente 40 líneas) y 15 cm de ancho
+
+Cabecera y pies: fuera de la superficie del texto
+
+Secciones y subsecciones: reseñadas con numeración decimal a continuación del número del capítulo. Ej.: subsecciones 2.3.1.
+
+Números de página: siempre centrado en margen inferior, página 1 comienza en capítulo 1, todas las secciones anteriores al capítulo 1 en número romano en minúscula (i, ii, iii…).
+
+Bibliografía: según las recomendaciones de la UNE, IEEE 
+
+Desarrollo
+
+Capítulo dedicado a describir el desarrollo del Trabajo realizado. De acuerdo con el tutor, este capítulo puede tener distintas estructuras, e incluso pueden existir varios capítulos.
+
+Todos los capítulos deben empezar en una página nueva.
+
+Los apartados dentro de los capítulos se numeran de forma jerárquica, pero siempre deben estar alineados al margen izquierdo. Ejemplo:
+
+Apartado 1 de capítulo 2
+
+Sección 1 de apartado 1 de capítulo 2
+
+Sub sección 1
+
+Sub sección 1
+
+Sección 2 de apartado 1 de capítulo 2
+
+Apartado 2 de capítulo 2
+
+Apartado 3 de capítulo 2
+
+Resultados y conclusiones
+
+Resumen de resultados obtenidos en el TFG. Y conclusiones personales del estudiante sobre el trabajo realizado.
+
+Análisis de Impacto (opcional)
+
+En este capítulo se realizará un análisis del impacto potencial de los resultados obtenidos durante la realización del TFG en diferentes contextos:
+
+personal
+
+empresarial
+
+social
+
+económico
+
+medioambiental
+
+cultural
+
+En dicho análisis se destacarán los beneficios esperados, así como también los posibles efectos perjudiciales.
+
+Se recomienda analizar también el potencial impacto haciendo referencia a los Objetivos de Desarrollo Sostenible (ODS) de la Agenda 2030 que sean relevantes para la solución propuesta (https://www.un.org/sustainabledevelopment/es/objetivos-de-desarrollo-sostenible/).
+
+En este capítulo se destacarán también aquellas decisiones tomadas a lo largo del trabajo que tienen como base la consideración del impacto.
+
+Bibliografía
+
+Publicaciones utilizadas en el estudio y desarrollo del trabajo.
+
+Hay que utilizar un sistema internacional para referencias bibliográficas, de acuerdo con las indicaciones del tutor. Por ejemplo, el sistema de IEEE.
+
+Anexos
+
+Este capítulo es opcional, y se escribirá de acuerdo con las indicaciones del Tutor. 

@@ -22,7 +22,12 @@
    "latinica",
    "ćirilica"
   ],
-  "ustanove": "discovery/svijet/ustanove/ba.json"
+  "ustanove": "discovery/svijet/ustanove/ba.json",
+  "adresa": "bosna-i-hercegovina",
+  "ocr": [
+   "bos+hrv+srp_latn",
+   "srp+eng"
+  ]
  },
  {
   "kod": "RS",
@@ -34,7 +39,12 @@
    "ćirilica",
    "latinica"
   ],
-  "ustanove": null
+  "ustanove": null,
+  "adresa": "srbija",
+  "ocr": [
+   "srp+eng",
+   "srp_latn"
+  ]
  },
  {
   "kod": "ME",
@@ -47,7 +57,12 @@
    "latinica",
    "ćirilica"
   ],
-  "ustanove": null
+  "ustanove": null,
+  "adresa": "crna-gora",
+  "ocr": [
+   "srp_latn",
+   "srp+eng"
+  ]
  },
  {
   "kod": "SI",
@@ -58,7 +73,11 @@
   "pisma": [
    "latinica"
   ],
-  "ustanove": null
+  "ustanove": null,
+  "adresa": "slovenija",
+  "ocr": [
+   "slv"
+  ]
  },
  {
   "kod": "MK",
@@ -69,6 +88,174 @@
   "pisma": [
    "ćirilica"
   ],
-  "ustanove": null
+  "ustanove": null,
+  "adresa": "sjeverna-makedonija",
+  "ocr": [
+   "mkd+eng"
+  ]
+ },
+ {
+  "kod": "IN",
+  "naziv": "Indija",
+  "jezici": [
+   "en",
+   "hi"
+  ],
+  "pisma": [
+   "latinica"
+  ],
+  "ustanove": null,
+  "adresa": "indija",
+  "ocr": [
+   "eng"
+  ]
+ },
+ {
+  "kod": "JP",
+  "naziv": "Japan",
+  "jezici": [
+   "ja",
+   "en"
+  ],
+  "pisma": [
+   "japansko"
+  ],
+  "ustanove": null,
+  "adresa": "japan",
+  "ocr": [
+   "jpn+eng"
+  ]
+ },
+ {
+  "kod": "PT",
+  "naziv": "Portugal",
+  "jezici": [
+   "pt",
+   "en"
+  ],
+  "pisma": [
+   "latinica"
+  ],
+  "ustanove": null,
+  "adresa": "portugal",
+  "ocr": [
+   "por+eng"
+  ]
+ },
+ {
+  "kod": "DE",
+  "naziv": "Njemačka",
+  "jezici": [
+   "de",
+   "en"
+  ],
+  "pisma": [
+   "latinica"
+  ],
+  "ustanove": null,
+  "adresa": "njemacka",
+  "ocr": [
+   "deu+eng"
+  ]
+ },
+ {
+  "kod": "AT",
+  "naziv": "Austrija",
+  "jezici": [
+   "de",
+   "en"
+  ],
+  "pisma": [
+   "latinica"
+  ],
+  "ustanove": null,
+  "adresa": "austrija",
+  "ocr": [
+   "deu+eng"
+  ]
+ },
+ {
+  "kod": "CH",
+  "naziv": "Švicarska",
+  "jezici": [
+   "de",
+   "fr",
+   "it",
+   "en"
+  ],
+  "pisma": [
+   "latinica"
+  ],
+  "ustanove": null,
+  "adresa": "svicarska",
+  "ocr": [
+   "deu+fra+eng",
+   "ita+eng"
+  ]
+ },
+ {
+  "kod": "FR",
+  "naziv": "Francuska",
+  "jezici": [
+   "fr",
+   "en"
+  ],
+  "pisma": [
+   "latinica"
+  ],
+  "ustanove": null,
+  "adresa": "francuska",
+  "ocr": [
+   "fra+eng"
+  ]
+ },
+ {
+  "kod": "ES",
+  "naziv": "Španjolska",
+  "jezici": [
+   "es",
+   "ca",
+   "en"
+  ],
+  "pisma": [
+   "latinica"
+  ],
+  "ustanove": null,
+  "adresa": "spanjolska",
+  "ocr": [
+   "spa+eng"
+  ]
+ },
+ {
+  "kod": "IT",
+  "naziv": "Italija",
+  "jezici": [
+   "it",
+   "en"
+  ],
+  "pisma": [
+   "latinica"
+  ],
+  "ustanove": null,
+  "adresa": "italija",
+  "ocr": [
+   "ita+eng"
+  ]
+ },
+ {
+  "kod": "HU",
+  "naziv": "Mađarska",
+  "jezici": [
+   "hu",
+   "en"
+  ],
+  "pisma": [
+   "latinica"
+  ],
+  "ustanove": "discovery/svijet/ustanove/hu.json",
+  "adresa": "madarska",
+  "ocr": [
+   "hun"
+  ]
  }
 ]

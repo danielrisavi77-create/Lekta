@@ -1,0 +1,363 @@
+Fakultät Wirtschaft
+Studienrichtungen
+BWL – Industrial Business Management (InBM)
+BWL – Digital Business Management (DBM)
+Leitfaden zur Erstellung wissenschaftlicher Arbeiten
+im Rahmen von Prüfungsleistungen
+(Stand: Dezember 2026)
+
+II
+Inhaltsverzeichnis
+1. EINLEITUNG ................................................................................................................... 1
+2. ZIELSETZUNG ................................................................................................................ 1
+3. BEWERTUNGSKRITERIEN............................................................................................ 2
+4. FORMALIA ...................................................................................................................... 2
+4.1 THEMENSCHWERPUNKTE .................................................................................................. 2
+4.2 UMFANG .......................................................................................................................... 3
+4.3 FORMAT........................................................................................................................... 3
+4.4 SEITENRÄNDER ................................................................................................................ 4
+4.5 SCHRIFTART UND -GRÖßE .................................................................................................. 4
+4.6 TEXTFORMATIERUNG ........................................................................................................ 4
+4.7 SEITENNUMMERIERUNG .................................................................................................... 5
+4.8 RECHTSCHREIBUNG, ZEICHENSETZUNG UND GRAMMATIK .................................................... 5
+4.9 AUFBAU ........................................................................................................................... 5
+4.9.1 Titelblatt ................................................................................................................ 6
+4.9.2 Sperrvermerk........................................................................................................ 6
+4.9.3 Vorwort (nicht bei PA I oder PA II) ........................................................................ 7
+4.9.4 Abstract ................................................................................................................ 7
+4.9.5 Inhaltsverzeichnis ................................................................................................. 7
+4.9.6 Abkürzungsverzeichnis ........................................................................................ 7
+4.9.7 Sonstige Verzeichnisse ........................................................................................ 8
+4.9.8 Glossar ................................................................................................................. 8
+4.9.9 Text ...................................................................................................................... 8
+4.9.10 Anhang ............................................................................................................... 8
+4.9.11 Literaturverzeichnis/Quellenverzeichnis ............................................................. 9
+4.9.12 Erklärung ............................................................................................................ 9
+4.9.13 Erklärung zur Verwendung von Künstlicher Intelligenz (KI) ................................ 9
+4.10 BINDUNG ..................................................................................................................... 10
+5 ZITATION ....................................................................................................................... 10
+
+1
+1. Einleitung
+Der vorliegende Leitfaden stellt die formalen Richtlinien zur Erstellung wissenschaftlicher
+Arbeiten im Rahmen von Prüfungsleistungen für die Studienrichtungen BWL-Industrial Bu-
+siness Management (vormals Industrie) und BWL-Digital Business Management an der
+DHBW Mannheim zusammen. In Bezug auf die Thematik und Technik des wissenschaftli-
+chen Arbeitens – insbesondere Zitierweisen – sei an dieser Stelle auf die Lehrinhalte der
+gleichnamigen Veranstaltungen sowie auf die einschlägige Fachliteratur verwiesen. Die fol-
+genden Publikationen stehen hierfür – ohne Anspruch auf Vollständigkeit – exemplarisch (in
+der jeweils aktuellen Auflage): u.a.
+Kornmeier, Martin: Wissenschaftlich schreiben leicht gemacht: Für Bachelor, Master und
+Dissertation, Bern. UTB.
+Kornmeier, Martin: Wissenschaftstheorie und wissenschaftliches Arbeiten: Eine Einführung
+für Wirtschaftswissenschaftler, Heidelberg. Springer Nature.
+Theisen, Manuel René und Theisen, Martin: Wissenschaftliches Arbeiten: Erfolgreich bei
+Bachelor- und Masterarbeit, München. Vahlen.
+Informationen zu organisatorischen Abläufen von Prüfungsleistungen sind den diesbezügli-
+chen Einführungsveranstaltungen sowie den Aushängen und den Veröffentlichungen im
+Downloadbereich der Studienrichtungen zu entnehmen.
+Der vorliegende Leitfaden ersetzt sämtliche vorherigen Versionen dieses Leitfadens.
+2. Zielsetzung
+Wissenschaftliche Arbeiten in Form von Projekt-, Seminar- oder Bachelorarbeiten sind ei-
+genständig zu erstellende Prüfungsleistungen. Studierende sollen demonstrieren, dass sie
+befähigt sind, eine praxisbezogene Problemstellung selbständig unter Zuhilfenahme wis-
+senschaftlicher Erkenntnisse und Methoden innerhalb einer vorgegebenen Frist schriftlich
+zu bearbeiten. Hierzu zählen unter anderem die Erschließung relevanter Quellen, die sinn-
+volle Strukturierung des Themas sowie kritische Stellungnahmen zu (aktuellen) Fachdiskus-
+sionen.
+
+2
+3. Bewertungskriterien
+Die Bewertung der wissenschaftlichen Arbeit im Rahmen einer Prüfungsleistung erfolgt im
+Rahmen der gültigen Prüfungsordnung.
+4. Formalia
+Es gelten grundsätzlich die folgenden Gestaltungsvorgaben. Diese können – abgesehen
+von den prüfungsrechtlich verpflichtenden Vorgaben – durch die wissenschaftlichen Be-
+treuer der Arbeiten ergänzt werden.
+4.1 Themenschwerpunkte
+Der Themenschwerpunkt der Projektarbeit I bezieht sich auf die Inhalte der Praxisphasen
+1 oder 2. (Details können den Modulbeschreibungen für die Praxisphasen entnommen wer-
+den):
+Studienrichtung Industrial Business Management (InBM):
+1. Studienjahr: Material- und Produktionswirtschaft / Logistik oder Marketing und Ver-
+trieb
+Studienrichtung Digital Business Management (DBM)
+1. Studienjahr: IT- und digitalisierungsbezogene Themenfelder der Leistungserstel-
+lung (z.B. im Rahmen entsprechender Geschäftsprozesse).
+Der Themenschwerpunkt der Projektarbeit II bezieht sich auf die Inhalte der Praxisphasen
+3 oder 4.
+Studienrichtung Industrial Business Management (InBM):
+2. Studienjahr: Finanz- und Rechnungswesen/Controlling oder Personalwesen und
+Organisation
+Studienrichtung Digital Business Management (DBM)
+2. Studienjahr: IT- und digitalisierungsbezogene Themenfelder mit Bezug zu Finanz-
+und Rechnungswesen/Controlling, Personalmanagement und/oder Data-Manage-
+ment (z.B. im Rahmen entsprechender Geschäftsprozesse und der digitalen Trans-
+formation).
+Details können den Modulbeschreibungen für die Praxisphasen entnommen werden.
+Das Thema der Bachelorarbeit ist von der zu prüfenden Person im Benehmen mit dem
+Dualen Partner vorzuschlagen. Dabei soll innerhalb einer vorgegebenen Frist eine praxis-
+
+3
+bezogene Problemstellung selbstständig unter Anwendung praxisbezogener sowie wissen-
+schaftlicher Erkenntnisse und Methoden bearbeitet werden. Die Studiengangsleitung be-
+nennt einen wissenschaftlichen Betreuer, der die Bachelorarbeit betreut und bewertet (vgl.
+§ 4 StuPro).
+4.2 Umfang
+Der Umfang einer wissenschaftlichen Arbeit hängt davon ab, ob diese in Form einer Pro-
+jekt-, Seminar- oder Bachelorarbeit zu erbringen ist. Die entsprechenden Vorgaben können
+der aktuell gültigen Prüfungsordnung entnommen werden.
+• Die Projektarbeit soll in der Regel 20 bis 30 Seiten umfassen.
+• Die Seminararbeit soll in der Regel 10 bis 12 Seiten umfassen.
+• Die Bachelorarbeit soll in der Regel einen Umfang von 40 bis 60 Seiten umfassen.
+Abweichungen bedürfen der Zustimmung der Betreuerin oder des Betreuers.
+4.3 Format
+Projektarbeit I und II:
+Die Projektarbeiten I und II werden zum vorgegebenen Termin einfach in gedruckter Aus-
+fertigung und in elektronischer Form (Moodle) an der DHBW eingereicht.
+Die Betreuer erhalten zusätzlich ein gedrucktes und / oder elektronisches Exemplar direkt
+durch die Studierenden. Dies erfolgt in individueller Absprache mit den Betreuern.
+Die ausgefüllten Gutachterformulare werden direkt durch die Gutachter an die DHBW
+übermittelt. (Eine Übermittlung durch die Studierenden ist nicht zulässig!) Dies kann in
+Schriftform oder als Scan per Email an die Funktionsadresse der Studienrichtung erfolgen.
+Die Gutachten müssen in jedem Fall persönlich durch die Betreuer unterschrieben werden.
+Funktionsadresse Studienrichtung Industrial Business Management:
+pa.ind@ma.dhbw.de
+Funktionsadresse Studienrichtung Digital Business Management:
+pa.dbm@ma.dhbw.de
+Postadresse:
+DHBW Mannheim
+z.Hd. [N.N. zuständiges Sekretariat und Studienrichtung]
+Coblitzallee 1-9
+68163 Mannheim
+
+4
+Im Falle prüfungsrechtlich relevanter Sendungen gilt das Datum des (inländischen) Post-
+stempels als Abgabedatum. Beachten Sie bitte, dass der Versender das Risiko des sog.
+zufälligen Untergangs von auf den Postweg gebrachten Sendungen trägt, auch wenn diese
+per Einschreiben aufgegeben wurden. Unzureichend frankierte Sendungen werden nicht
+angenommen.
+Auf Grund der Vielzahl der zu betreuenden Studierenden ist es grundsätzlich nicht möglich,
+Eingangsbestätigungen für an den Studiengang Industrie adressierte Sendungen auszu-
+stellen.
+Bachelorarbeit:
+Für die Abgabe der BA-Arbeiten wird ein elektronisches System bereitgestellt (DiPA).
+Die Arbeiten werden an der DHBW ausschließlich über dieses System eingereicht.
+Dem wissenschaftlichen Betreuer ist auf Verlangen ein ausgedrucktes Exemplar auszuhän-
+digen.
+4.4 Seitenränder
+Die folgenden Angaben gelten für den Textteil. Die Gestaltung der übrigen Teile der Ausar-
+beitung steht dem/der Verfasser/in frei.
+Oben: 2,5 cm Rechts: 4,0 cm (Korrekturrand)
+Links: 3,0 cm Unten: 2,5 cm
+4.5 Schriftart und -größe
+Schriftart: Times New Roman oder Arial. Schriftgröße des Textkörpers: 12 (Schriftgröße der
+Fußnoten: 10); für Kapitelüberschriften kann Schriftgröße 14 verwendet werden.
+4.6 Textformatierung
+1,5-facher Zeilenabstand (ohne vor- oder nachgerückte Abstandseinstellungen), Blocksatz
+mit Silbentrennung. Absätzen folgt generell eine Leerzeile. Die Überschriften sind linksbün-
+dig zu formatieren. Weitere Formatierungen der Überschriften liegen im Ermessen der Stu-
+dierenden und sind ggf. mit dem Betreuer abzusprechen.
+
+5
+4.7 Seitennummerierung
+Titelblatt, Vorwort, Inhaltsverzeichnis, Abkürzungsverzeichnis und sonstige Verzeichnisse
+der Titelei sind mit römischen Ziffern (I, II, III usw.) zu nummerieren. Das Titelblatt zählt als
+römisch I, wobei diese Ziffer nicht ausgewiesen wird. Die Nummerierung beginnt somit sicht-
+bar bei römisch II beim Inhaltsverzeichnis oder Vorwort.
+Die Textseiten sind fortlaufend mit arabischen Zahlen (1, 2, 3 usw.) zu nummerieren. Die
+erste Seite des Textes zählt als arabisch 1. Die Seitennummerierung nach dem Text kann
+entweder fortlaufend arabisch oder römisch erfolgen. Im Falle der römischen Nummerierung
+setzt diese die Ziffernfolge der letzten römisch gezählten Seite, welche vor dem Textteil
+aufgeführt wurde, fort.
+Die Seitenzählung erfolgt in der Fußzeile des Textes. Ein optionaler Sperrvermerk wird nicht
+in die Seitenzählung aufgenommen.
+4.8 Rechtschreibung, Zeichensetzung und Grammatik
+Es gelten die aktuellen amtlichen Vorgaben bezüglich Rechtschreibung, Zeichensetzung
+und Grammatik. Empfohlen wird die Rechtschreibung nach Duden.
+4.9 Aufbau
+Der Aufbau erfolgt nach dem Schema:
+• Titelblatt
+• Sperrvermerk (optional)
+• Vorwort (Bei PAI und PAII nicht üblich, bei BA-Arbeiten nur im Ausnahmefall!)
+• Abstract (nur bei Bachelorarbeiten)
+• Inhaltsverzeichnis
+• Abkürzungsverzeichnis (optional)
+• Sonstige Verzeichnisse (optional), z. B. Abbildungsverzeichnis, Tabellenverzeichnis
+etc..
+• Glossar (unüblich)
+• Textteil
+• Anhang
+• Literaturverzeichnis
+
+6
+• Ehrenwörtliche Erklärung
+• Erklärung: „Hilfsmittelangabe zum Einsatz von KI-basierten Werkzeugen“
+Es sei angemerkt, dass nur die Gliederungspunkte des Textteils nummerisch erfasst wer-
+den.
+4.9.1 Titelblatt
+Die Gestaltung des Titelblatts ist freigestellt. Die folgenden Angaben sind allerdings ver-
+pflichtend:
+• Vorname und Name des Verfassers
+• Matrikel-Nummer
+• Studienjahrgang und Kurs
+• Postanschrift
+• Name der Studieneinrichtung: „Duale Hochschule Baden-Württemberg Mannheim,
+Fakultät Wirtschaft, Studienrichtung BWL-Digital Business Management oder BWL-
+Industrial Business Management“
+• Bezeichnung der Prüfungsleistung (Projektarbeit I/ Projektarbeit II/ Seminararbeit/
+Bachelorarbeit)
+• Titel (und gegebenenfalls Untertitel)
+• Vor- und Zuname der zuständigen Studiengangsleitung inkl. Titel
+• Vor- und Zuname des betrieblichen Betreuers
+• Vor- und Zuname des wissenschaftlichen Betreuers
+• Abgabetermin
+4.9.2 Sperrvermerk
+Sollte der Duale Partner einen Sperrvermerk fordern, ist dieser bei Projekt- oder Bachelor-
+arbeiten wie folgt zu formulieren:
+S p e r r v e r m e r k
+„Der Inhalt dieser Arbeit darf weder als Ganzes noch in Auszügen Personen außerhalb
+des Prüfungsprozesses und des Evaluationsverfahrens zugänglich gemacht werden, so-
+fern keine anderslautende Genehmigung des Dualen Partners vorliegt.“
+
+7
+4.9.3 Vorwort (nicht bei PA I oder PA II)
+Ein Vorwort ist bei BA-Arbeiten nur in absoluten Sonderfällen üblich. Es enthält nur persön-
+liche Bemerkungen wie z. B. Danksagungen. Diese sind auf das notwendige Minimum zu
+beschränken.
+4.9.4 Abstract
+Für die Bachelorarbeit ist ein Abstract anzufertigen und entsprechend einzubinden. Es han-
+delt sich hierbei um die Zusammenfassung der zentralen Inhalte (Problemstellung, Vorge-
+hensweise, Ergebnisse) der Bachelorarbeit auf einer Seite (siehe auch entsprechende
+Abstracts in wissenschaftlichen Publikationen).
+Das Abstract muss folgende Angaben enthalten:
+• Titel (und gegebenenfalls Untertitel) der Bachelorarbeit
+• Vorname und Name des Verfassers
+• Matrikel-Nummer
+• Studienjahrgang und Kurs
+Das Abstract ist auf Moodle hochzuladen (siehe die Hinweise auf Moodle).
+4.9.5 Inhaltsverzeichnis
+Die gewählten Gliederungspunkte/Überschriften sind knapp, präzise und aussagekräftig so-
+wie üblicherweise in substantivierter Form zu formulieren (sogenannte Meta-Überschriften
+sind grundsätzlich zu vermeiden). Diese sind wortwörtlich in den Text zu übernehmen und
+im Inhaltsverzeichnis mit der entsprechenden Seitenzahl zu versehen. Bei Gliederungs-
+punkten/Überschriften werden am Ende grundsätzlich keine Satzzeichen gesetzt. Formulie-
+rungen als Frage finden nur in Ausnahmefällen Verwendung und sollten nach Möglichkeit
+vermieden werden. Auf eine konsequente Gliederungsklassifikation, die Konsistenz der zu
+Grunde gelegten Kriterien sowie die korrekte Zuordnung von Ober- und Unterbegriffen ist
+zu achten.
+4.9.6 Abkürzungsverzeichnis
+Es sind im Kontext der wissenschaftlichen Arbeit grundsätzlich nur gängige Abkürzungen
+(z. B., vgl., usw.) zu verwenden, welche nicht im Abkürzungsverzeichnis aufgeführt werden.
+
+8
+Hingegen finden sämtliche im Rahmen der wissenschaftlichen Arbeit verwendete, im ein-
+schlägigen Fachgebiet übliche oder firmenspezifische Abkürzungen Aufnahme in das Ab-
+kürzungsverzeichnis (z. B. JBE = Journal of Business Economics).
+4.9.7 Sonstige Verzeichnisse
+Sonstige Verzeichnisse sind z.B. Abbildungs- oder Tabellenverzeichnisse, welche die im
+Text verwendeten Titel der Abbildungen oder Tabellen aufführen. Diese sind nummerisch
+zu ordnen und mit den entsprechenden Seitenzahlen zu versehen. Zudem sind Abbildungen
+und Tabellen durch Begriffe wie Abbildung (auch Abb.), Tabelle (auch Tab.) oder Tafel ein-
+deutig zu kennzeichnen.
+4.9.8 Glossar
+Das Glossar dient als Erklärungsverzeichnis für z. B. firmenspezifische Fachausdrücke. Die
+Aufnahme fachwissenschaftlicher Begriffe ist hingegen nicht angezeigt. In den meisten Fäl-
+len ist die Anlage eines Glossars im Kontext von Projekt-, Seminar- oder Bachelorarbeiten
+nicht üblich.
+4.9.9 Text
+Der Text gliedert sich thematisch in Einleitung, Hauptteil und Schluss. Die Einleitung hat die
+Funktion der Hinführung zum Thema. Es sind entsprechende sachliche Bemerkungen zu
+Fragestellung, Abgrenzung und Präzisierung des Themas sowie zum Ziel und zur methodi-
+schen Vorgehensweise vorzunehmen. Der Hauptteil behandelt das Thema der wissen-
+schaftlichen Arbeit unter Beachtung der formalen Gestaltung und der konzeptionellen, in-
+haltlichen, stilistischen, sprachlichen und darstellerischen Kriterien. Der Schluss dient der
+Zusammenführung der im Hauptteil entwickelten Lösungsansätze, Theorien, Erkenntnisse
+usw. Dies geschieht üblicherweise entweder in Form eines Fazits oder einer abschließen-
+den Betrachtung.
+4.9.10 Anhang
+Der Anhang dient der Aufnahme aller themenrelevanten, den Lesefluss hemmenden Infor-
+mationen und Darstellungen wie Abbildungen, Tabellen, Datensammlungen (z. B. aus em-
+pirischen Untersuchungen). Zentrale Informationen oder Erkenntnisse gehören nicht in den
+
+9
+Anhang, sondern in den Textteil der Arbeit! Der Anhang ist kein Sammelbecken zur Auf-
+nahme aller Eventualitäten. Die Lesbarkeit des Anhangs muss gewährleistet werden
+(Schriftgröße und Darstellungen unterliegen den gleichen Anforderungen, die auch für den
+Textteil der Arbeit relevant sind).
+4.9.11 Literaturverzeichnis/Quellenverzeichnis
+Das Literaturverzeichnis (ggf. Quellen- und Literaturverzeichnis) ist entsprechend den im
+Kontext wissenschaftlicher Arbeiten üblichen Gepflogenheiten zu erstellen. Das Verzeichnis
+kann nach Quellenart (z.B. Beiträge in Monographien, Beiträge aus Sammelwerken, Bei-
+träge aus Fachzeitschriften/Journals ...). Aus Gründen der Übersichtlichkeit können die Titel
+des Literaturverzeichnisses eingerückt werden.
+4.9.12 Erklärung
+Die ehrenwörtliche Erklärung ist wie folgt zu formulieren:
+„Ich versichere hiermit, dass ich die vorliegende Arbeit selbstständig verfasst und keine
+anderen als die angegebenen Quellen und Hilfsmittel verwendet habe und diese Arbeit bei
+keiner anderen Prüfung mit gleichem oder vergleichbarem Inhalt vorgelegt habe und diese
+bislang nicht veröffentlicht wurde. Des Weiteren versichere ich, dass die eingereichte
+elektronische Fassung mit der gedruckten Ausfertigung übereinstimmt.“. (Satz 2 der eh-
+renwörtlichen Erklärung entfällt bei Abgabe in nur elektronischer Form).“
+Die ehrenwörtliche Erklärung ist mit Ort, Datum und Unterschrift zu versehen. Sämtliche
+Exemplare der Ausarbeitung sind jeweils eigenhändig zu unterschreiben (kein Scan oder
+Kopie). Für elektronisch eingereichte Arbeiten gilt entsprechendes.
+4.9.13 Erklärung zur Verwendung von Künstlicher Intelligenz (KI)
+Den Umgang mit der Verwendung von Künstlicher Intelligenz (KI bzw. AI) in wissenschaftli-
+chen Arbeiten regelt ein Merkblatt: „Hinweise zum Einsatz von KI-basierten Werkzeugen bei
+der Anfertigung von wissenschaftlichen Arbeiten und die prüfungsrechtlichen Folgen ihres
+Einsatzes“.
+Ergänzend zur ehrenwörtlichen Erklärung ist das Formular „Hilfsmittelangabe zum Einsatz
+von KI-basierten Werkzeugen bei der Anfertigung von wissenschaftlichen Arbeiten“ vollstän-
+dig auszufüllen und im Anschluss an die ehrenwörtliche Erklärung in der Arbeit wiederzuge-
+ben.
+
+10
+Die Erklärung zur Verwendung von Künstlicher Intelligenz (KI) ist mit Ort, Datum und Unter-
+schrift zu versehen. Sämtliche Exemplare der Ausarbeitung sind jeweils eigenhändig zu un-
+terschreiben (kein Scan oder Kopie). Für elektronisch eingereichte Arbeiten gilt entspre-
+chendes.
+Findet im Rahmen der Arbeit kein Einsatz von Künstlicher Intelligenz statt, ist das im Hin-
+weisblatt anzuführen und durch eigenhändige Unterschrift (siehe oben) entsprechend zu
+bestätigen.
+4.10 Bindung
+Die Form der Bindung wird vom wissenschaftlichen Betreuer vorgegeben. Spiralbindungen
+sind unzulässig.
+5 Zitation
+Eine umfassende Darstellung alternativer Techniken des Zitierens kann hier nicht geleistet
+werden. Es wird auf die einschlägige Fachliteratur und die Standards wissenschaftlichen
+Arbeitens verwiesen. Die Zitierweise ist im Vorfeld mit dem Betreuer abzustimmen.
+Eine Grundregel wissenschaftlichen Arbeitens ist die Abgrenzung und Kenntlichmachung
+fremder von eigenen Gedanken. Dabei gilt, dass jede Wiedergabe fremder Gedanken be-
+legt und nachprüfbar sein muss. Es darf sich im Zitat kein dem Original widersprechender
+Sinn ergeben. Jede Quellen-/Literaturangabe muss hinreichend genau sein, um den Leser
+zur entsprechenden Quelle/Literatur zu führen. Es ist jede verwendete Referenz anzuge-
+ben.
+Die Verwendung von Sekundärzitaten ist nur dann zulässig, wenn der entsprechende Ori-
+ginaltext nicht herangezogen werden konnte. In diesem Fall ist in der Referenz des Sekun-
+därzitats auf den Originaltext zu verweisen (die Verwendung von Sekundärzitaten sollte nur
+in Ausnahmefällen erfolgen).
+Als Referenz kann auch fremdsprachliche Literatur herangezogen werden. Zitate aus
+fremdsprachlichen Referenzen (außer englisch) sind generell in oder mit deutscher Über-
+setzung unter Nennung des Übersetzers anzugeben.
+
+11
+Es ist grundsätzlich die aktuelle Auflage der verwendeten Literatur zu verwenden. Ausnah-
+men hiervon bilden für die wissenschaftliche Arbeit relevante Textstellen, die in folgenden
+Auflagen des betreffenden Werkes nicht enthalten sind oder unveränderte Nachdrucke (wo-
+bei letztere entsprechend im Literaturverzeichnis als solche kenntlich zu machen sind).
+Die Einschätzung der Belastbarkeit und Güte des verwendeten Materials obliegt der Ver-
+antwortung des Zitierenden und beeinflusst somit direkt die Qualität der wissenschaftlichen
+Arbeit. Grundsätzlich nicht zitierfähig sind unter anderem Publikumszeitschriften (in Ab-
+grenzung zu den oben genannten wissenschaftlichen Fachzeitschriften), Skripte (z. B. aus
+Vorlesungen oder Fortbildungen). Quellen mit nicht erkennbarer Autorenschaft (z.B. Wikipe-
+dia) sind nicht zitierfähig.
+Erkenntnisse, die mit Hilfe künstlicher Intelligenz gewonnen wurden, bedürfen der besonde-
+ren Überprüfung und Kennzeichnung. In diesem Zusammenhang wird auf die mit der Arbeit
+einzureichende KI-Erklärung verwiesen.
+Die verwendeten (internen) Firmenmaterialien sind im Literaturverzeichnis gesondert aus-
+zuweisen (Rubrik: Interne Firmenquellen / unveröffentlichte Quellen).
+Mannheim, im Dezember 2026
+gez. Studiengangsleitungen
+BWL-Digital Business Management
+BWL-Industrial Business Management

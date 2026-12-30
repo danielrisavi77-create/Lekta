@@ -1,0 +1,168 @@
+Checkliste für die Erstellung einer Dissertation
+Die Dissertation an der FMP kann als Monographie oder kumulativ erstellt werden. Es stehen
+zwei verschiedene ->Vorlagen dafür zur Verfügung. Diese Checkliste fasst die Anforderungen
+zusammen, denen die Dissertationen entsprechen müssen, damit sie angenommen werden
+können.
+1. Inhaltliche Anforderungen
+2. Inhaltliche Strukturierung
+3. Formelle Anforderungen
+Weitere Hinweise erhalten Sie in den Vorlagen.
+1. Inhaltliche Anforderungen laut Promotionsordnung (§8-10)
+Monographie Kumulative Dissertation
+Die Dissertation muss
+a) eine eigenständige
+wissenschaftliche Abhandlung
+darstellen
+b) den Fortschritt der
+wissenschaftlichen Erkenntnisse
+aufgrund selbst ständiger
+Forschung dokumentieren,
+c) die verwendeten Methoden zur
+Lösung der Aufgaben in
+nachvollziehbarer Weise
+beschreiben,
+d) die Resultate klar darstellen und
+diese im Zusammenhang mit
+dem relevanten gegenwärtigen
+Kenntnisstand interpretieren und
+diskutieren und
+e) eine vollständige Dokumentation
+der in der Arbeit verwendeten
+wissenschaftlichen Literatur und
+Hilfsmittel enthalten.
+Die Dissertation muss
+- mindestens drei
+wissenschaftliche Arbeiten
+umfassen,
+- mindestens eine Arbeit mit
+Erstautor*innenschaft und eine
+zweite mit mindestens einer
+Zweitautor*innenschaft
+- in einer Zeitschrift mit Peer
+Review angenommen oder
+erschienen
+- in der Gesamtheit den
+Anforderungen an eine
+Monografie entsprechen
+Inhalt und der innere Zusammenhang
+der Publikationen sind im sog.
+Manteltext darzustellen.
+Min. 50 bis max. 100 Seiten Max. 25 Seiten Manteltext
+in deutscher oder in englischer Sprache in deutscher oder in englischer Sprache
+Originalpublikation, die in einer
+wissenschaftlichen Fachzeitschrift mit
+Peer Review veröffentlicht wurde.
+Für einen Dr. med. oder Dr. med. dent.
+muss erfüllt sein:
+- alleinige oder geteilte
+Erstautor*in bzw. Zweitautor*in
+Für einen Dr. rer. medic. muss erfüllt sein:
+- alleinige oder geteilte
+Erstautor*in
+Bei den drei zugrundeliegenden
+Publikationen muss
+- mindestens eine Arbeit mit
+Erstautor*innenschaft und
+- eine zweite mit mindestens
+einer Zweitautor*innenschaft
+vorliegen.
+Bei nicht-alleiniger Autorenschaft muss
+der Eigenanteil dargelegt werden.
+Bei nicht-alleiniger Autorenschaft muss
+der Eigenanteil dargelegt werden.
+
+Checkliste Stand August 2026 2
+2. Inhaltliche Strukturierung
+Monographie Kumulative Dissertation
+Titelblatt entsprechend der Vorlage Titelblatt entsprechend der Vorlage
+Ggf. Vorwort Ggf. Vorwort
+Inhaltsverzeichnis Inhaltsverzeichnis
+Abkürzungs-, Abbildungs-,
+Tabellenverzeichnisse
+Zusammenfassung Zusammenfassung
+Summary (auf englisch) Summary (auf englisch)
+- Einleitung
+- Material und Methoden
+- Ergebnisse
+- Diskussion
+Mind. 50 und max. 100 Seiten
+Manteltext:
+- Einleitung (5-6 Seiten)
+- Präsentation von drei inhaltlich
+im Zusammenhang stehende
+Originalpublikationen
+- zusammenhängende
+Diskussion (5-6 Seiten)
+- Fazit
+Insgesamt nicht mehr als 25 Seiten.
+Literaturverzeichnis Literaturverzeichnis
+Erklärung zum Eigenanteil bei den
+Publikationen mit Originalunterschrift
+Eidesstattliche Erklärung und Erklärung
+zu KI mit Originalunterschrift
+Eidesstattliche Erklärung und Erklärung
+zu KI mit Originalunterschrift
+Lebenslauf:
+- Persönliche Daten
+- Berufserfahrung
+- Ausbildung
+mit Originalunterschrift
+Lebenslauf:
+- Persönliche Daten
+- Berufserfahrung
+- Ausbildung
+mit Originalunterschrift
+Publikationsliste Publikationsliste
+Danksagung Danksagung
+Ggf. Anhänge
+- nicht mehr als 50 Seiten
+Anhänge
+- Die zugrundeliegenden
+Originalpublikationen
+3. Formelle Anforderungen
+Anhänge Monographie: zusätzliche Informationen im Umfang von nicht
+mehr als 50 Seiten
+Kumulativ: die zugrundeliegenden Originalarbeiten
+Absatz und
+Schriftgröße
+Arial, Schriftgröße 11, Zeilenabstand 1,5, Blocksatz
+Datum Das Datum auf der Titelseite bleibt vorerst frei. Dort wird später
+das Datum der Disputation eingetragen.
+Erst- und
+Zweitbetreuer*innen
+Sollen in der Dissertation zunächst nicht genannt werden.
+
+Checkliste Stand August 2026 3
+sowie Gutachter
+und
+Kommissionsvorsitz
+Seitenumfang Monographie: min. 50 – max. 100 Seiten
+Kumulativ: Manteltext max. 25 Seiten
+Titel Der Titel der Dissertation darf 4 Zeilen nicht überschreiten.
+Das Titelblatt darf keine Seitenzahl tragen.
+Universitätslogo
+oder - siegel
+dürfen NICHT verwendet werden
+Zitationsstil EMBO Journal
+(https://link.springer.com/journal/44318/submission-
+guidelines#cms-Reference-guidelines )
+- Format im Text: (Behringer et al, 2022)
+- Format im Literaturverzeichnis:
+Behringer A, Stoimenovski D, Porsch M, Hoffmann K,
+Behre G, Grosse I, Kalinski T, Haybaeck J & Nass N (2022)
+Relationship of micro-RNA, mRNA and eIF Expression in
+Tamoxifen-Adapted MCF-7 Breast Cancer Cells: Impact
+of miR-1972 on Gene Expression, Proliferation and
+Migration. Biomolecules 12: 916.
+https://doi.org/10.3390/biom12070916
+Oder:
+APA (https://apastyle.apa.org/ )
+- Format im Text: Behringer et al. (2022)
+- Format im Literaturverzeichnis:
+Behringer A., Stoimenovski D., Porsch M., Hoffmann K.,
+Behre G., Grosse I., Kalinski T., Haybaeck J., & Nass N.
+(2022). Relationship of micro-RNA, mRNA and eIF
+Expression in Tamoxifen-Adapted MCF-7 Breast Cancer
+Cells: Impact of miR-1972 on Gene Expression,
+Proliferation and Migration. Biomolecules, 12, Article
+916. https://doi.org/10.3390/biom12070916

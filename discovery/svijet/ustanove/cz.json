@@ -1,0 +1,2194 @@
+{
+ "zemlja": "CZ",
+ "izvor": "ROR (CC0) i stranice ustanova",
+ "ustanove": [
+  {
+   "id": "cz-vysoka-skola-aplikovane-psychologie",
+   "naziv": "Vysoká škola aplikované psychologie",
+   "ror": "https://ror.org/00382bg18",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-vysoka-skola-aplikovane-psychologie-sve",
+     "naziv": "Vysoká škola aplikované psychologie",
+     "web": "http://www.vsaps.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-unicorn-university",
+   "naziv": "Unicorn University",
+   "ror": "https://ror.org/008atfr08",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-unicorn-university-sve",
+     "naziv": "Unicorn University",
+     "web": "https://unicornuniversity.net/"
+    }
+   ]
+  },
+  {
+   "id": "cz-stredoevropsky-technologicky-institut-masarykova-univerzita",
+   "naziv": "Středoevropský technologický institut – Masarykova univerzita",
+   "ror": "https://ror.org/009nz6031",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-stredoevropsky-technologicky-institut-masarykova-univerzita-sve",
+     "naziv": "Středoevropský technologický institut – Masarykova univerzita",
+     "web": "https://muni.ceitec.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-centrum-pro-studium-vysokeho-skolstvi",
+   "naziv": "Centrum pro studium vysokého školství",
+   "ror": "https://ror.org/009wgvk87",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-centrum-pro-studium-vysokeho-skolstvi-sve",
+     "naziv": "Centrum pro studium vysokého školství",
+     "web": "https://www.csvs.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-akademie-sting",
+   "naziv": "Akademie Sting",
+   "ror": "https://ror.org/00cyrce09",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-akademie-sting-sve",
+     "naziv": "Akademie Sting",
+     "web": "https://www.sting.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-univerzita-jana-amose-komenskeho-praha",
+   "naziv": "Univerzita Jana Amose Komenského Praha",
+   "ror": "https://ror.org/00ecy3w15",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-univerzita-jana-amose-komenskeho-praha-sve",
+     "naziv": "Univerzita Jana Amose Komenského Praha",
+     "web": "https://www.ujak.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-evropska-vyzkumna-univerzita",
+   "naziv": "Evropská výzkumná univerzita",
+   "ror": "https://ror.org/00hjhrf26",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-evropska-vyzkumna-univerzita-sve",
+     "naziv": "Evropská výzkumná univerzita",
+     "web": "https://eruni.org/"
+    }
+   ]
+  },
+  {
+   "id": "cz-toulcuv-dvur",
+   "naziv": "Toulcův Dvůr",
+   "ror": "https://ror.org/00jcm9s26",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-toulcuv-dvur-sve",
+     "naziv": "Toulcův Dvůr",
+     "web": "https://www.toulcuvdvur.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-film-academy-of-miroslav-ondricek",
+   "naziv": "Film Academy of Miroslav Ondříček",
+   "ror": "https://ror.org/00jdhb158",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-film-academy-of-miroslav-ondricek-sve",
+     "naziv": "Film Academy of Miroslav Ondříček",
+     "web": "http://www.filmovka.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-moravska-vysoka-skola-olomouc",
+   "naziv": "Moravská Vysoká Skola Olomouc",
+   "ror": "https://ror.org/00mwh6v70",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-moravska-vysoka-skola-olomouc-sve",
+     "naziv": "Moravská Vysoká Skola Olomouc",
+     "web": "https://www.mvso.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-ostravska-univerzita-v-ostrave",
+   "naziv": "Ostravská univerzita v Ostravě",
+   "ror": "https://ror.org/00pyqav47",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-ostravska-univerzita-v-ostrave-sve",
+     "naziv": "Ostravská univerzita v Ostravě",
+     "web": "https://www.osu.cz/"
+    },
+    {
+     "id": "cz-ostravska-univerzita-v-ostrave-ff",
+     "naziv": "Filozofická fakulta",
+     "web": "https://ff.osu.cz/"
+    },
+    {
+     "id": "cz-ostravska-univerzita-v-ostrave-fss",
+     "naziv": "Fakulta sociálních studií",
+     "web": "https://fss.osu.cz/"
+    },
+    {
+     "id": "cz-ostravska-univerzita-v-ostrave-fu",
+     "naziv": "Fakulta umění",
+     "web": "https://fu.osu.cz/"
+    },
+    {
+     "id": "cz-ostravska-univerzita-v-ostrave-lf",
+     "naziv": "Lékařská fakulta se zapojila do důležitého výzkumného projektu",
+     "web": "https://lf.osu.cz/"
+    },
+    {
+     "id": "cz-ostravska-univerzita-v-ostrave-pdf",
+     "naziv": "Pedagogická fakulta",
+     "web": "https://pdf.osu.cz/"
+    },
+    {
+     "id": "cz-ostravska-univerzita-v-ostrave-prf",
+     "naziv": "Přírodovědecká fakulta",
+     "web": "https://prf.osu.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-jazykova-skola-akcent-ih-prague",
+   "naziv": "Jazyková škola AKCENT IH Prague",
+   "ror": "https://ror.org/00qabtj63",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-jazykova-skola-akcent-ih-prague-sve",
+     "naziv": "Jazyková škola AKCENT IH Prague",
+     "web": "https://akcent.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-institut-postgradualniho-vzdelavani-ve-zdravotnictvi",
+   "naziv": "Institut postgraduálního vzdělávání ve zdravotnictví",
+   "ror": "https://ror.org/00rzeqe23",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-institut-postgradualniho-vzdelavani-ve-zdravotnictvi-sve",
+     "naziv": "Institut postgraduálního vzdělávání ve zdravotnictví",
+     "web": "https://www.ipvz.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-zd-krasna-hora-nad-vltavou-czechia",
+   "naziv": "ZD Krásná Hora Nad Vltavou (Czechia)",
+   "ror": "https://ror.org/00t6k4c45",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-zd-krasna-hora-nad-vltavou-czechia-sve",
+     "naziv": "ZD Krásná Hora Nad Vltavou (Czechia)",
+     "web": "https://www.zdkh.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-panevropska-univerzita-a-s",
+   "naziv": "Panevropská univerzita, a.s.",
+   "ror": "https://ror.org/016emmf09",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-panevropska-univerzita-a-s-sve",
+     "naziv": "Panevropská univerzita, a.s.",
+     "web": "https://www.peuni-international.eu/"
+    }
+   ]
+  },
+  {
+   "id": "cz-upce",
+   "naziv": "UPCE",
+   "ror": "https://ror.org/01chzd453",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-upce-sve",
+     "naziv": "UPCE",
+     "web": "https://www.upce.cz/"
+    },
+    {
+     "id": "cz-upce-dfjp",
+     "naziv": "Dopravní fakulta Jana Pernera",
+     "web": "https://dfjp.upce.cz/"
+    },
+    {
+     "id": "cz-upce-fcht",
+     "naziv": "Fakulta chemicko-technologická",
+     "web": "https://fcht.upce.cz/"
+    },
+    {
+     "id": "cz-upce-fei",
+     "naziv": "Fakulta elektrotechniky a informatiky",
+     "web": "https://fei.upce.cz/"
+    },
+    {
+     "id": "cz-upce-fes",
+     "naziv": "Fakulta ekonomicko-správní",
+     "web": "https://fes.upce.cz/"
+    },
+    {
+     "id": "cz-upce-ff",
+     "naziv": "Fakulta filozofická",
+     "web": "https://ff.upce.cz/"
+    },
+    {
+     "id": "cz-upce-fr",
+     "naziv": "Fakulta restaurování",
+     "web": "https://fr.upce.cz/"
+    },
+    {
+     "id": "cz-upce-fzs",
+     "naziv": "Fakulta zdravotnických studií",
+     "web": "https://fzs.upce.cz/"
+    },
+    {
+     "id": "cz-upce-studuj",
+     "naziv": "Fakulta restaurování | Studuj UPCE",
+     "web": "https://studuj.upce.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-vysoka-skola-socialne-spravni",
+   "naziv": "Vysoká Škola Sociálně Správní",
+   "ror": "https://ror.org/01e2z0p13",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-vysoka-skola-socialne-spravni-sve",
+     "naziv": "Vysoká Škola Sociálně Správní",
+     "web": "http://www.vsss.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-ceska-spolecnost-orientalisticka",
+   "naziv": "Česká společnost orientalistická",
+   "ror": "https://ror.org/01kghnd85",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-ceska-spolecnost-orientalisticka-sve",
+     "naziv": "Česká společnost orientalistická",
+     "web": "https://www.cski.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-janackova-akademie-muzickych-umeni-v-brne",
+   "naziv": "Janáčkova Akademie Múzických Umění v Brně",
+   "ror": "https://ror.org/01n7dqn92",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-janackova-akademie-muzickych-umeni-v-brne-sve",
+     "naziv": "Janáčkova Akademie Múzických Umění v Brně",
+     "web": "https://www.jamu.cz/"
+    },
+    {
+     "id": "cz-janackova-akademie-muzickych-umeni-v-brne-df",
+     "naziv": "Divadelní fakulta",
+     "web": "https://df.jamu.cz/"
+    },
+    {
+     "id": "cz-janackova-akademie-muzickych-umeni-v-brne-hf",
+     "naziv": "Hudební fakulta",
+     "web": "https://hf.jamu.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-central-european-institute-of-technology",
+   "naziv": "Central European Institute of Technology",
+   "ror": "https://ror.org/01p7k1986",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-central-european-institute-of-technology-sve",
+     "naziv": "Central European Institute of Technology",
+     "web": "https://www.ceitec.eu/"
+    }
+   ]
+  },
+  {
+   "id": "cz-cevro-institut",
+   "naziv": "CEVRO Institut",
+   "ror": "https://ror.org/01pg7ze09",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-cevro-institut-sve",
+     "naziv": "CEVRO Institut",
+     "web": "https://www.cevro.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-prague-city-university",
+   "naziv": "Prague City University",
+   "ror": "https://ror.org/01x9n3j10",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-prague-city-university-sve",
+     "naziv": "Prague City University",
+     "web": "https://www.praguecityuniversity.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-metropolitni-univerzita-praha",
+   "naziv": "Metropolitní univerzita Praha",
+   "ror": "https://ror.org/01zdaff53",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-metropolitni-univerzita-praha-sve",
+     "naziv": "Metropolitní univerzita Praha",
+     "web": "https://www.mup.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-stredni-prumyslova-skola-a-obchodni-akademie-uhersky-brod",
+   "naziv": "Střední Průmyslová škola a Obchodní Akademie Uherský Brod",
+   "ror": "https://ror.org/01zn7n052",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-stredni-prumyslova-skola-a-obchodni-akademie-uhersky-brod-sve",
+     "naziv": "Střední Průmyslová škola a Obchodní Akademie Uherský Brod",
+     "web": "https://www.spsoa-ub.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-vysoka-skola-financni-a-spravni",
+   "naziv": "Vysoká škola finanční a správní",
+   "ror": "https://ror.org/020ydms54",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-vysoka-skola-financni-a-spravni-sve",
+     "naziv": "Vysoká škola finanční a správní",
+     "web": "https://www.vsfs.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-prazska-podnikatelska-skola",
+   "naziv": "Prazska podnikatelska skola",
+   "ror": "https://ror.org/021qs0d58",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-prazska-podnikatelska-skola-sve",
+     "naziv": "Prazska podnikatelska skola",
+     "web": "https://www.pbs-education.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-univerzita-karlova-v-praze",
+   "naziv": "Univerzita Karlova v Praze",
+   "ror": "https://ror.org/024d6js02",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-univerzita-karlova-v-praze-sve",
+     "naziv": "Univerzita Karlova v Praze",
+     "web": "https://www.cuni.cz/"
+    },
+    {
+     "id": "cz-univerzita-karlova-v-praze-cts",
+     "naziv": "Rozšířené kolegium rektora",
+     "web": "https://www.cts.cuni.cz/"
+    },
+    {
+     "id": "cz-univerzita-karlova-v-praze-faf",
+     "naziv": "Farmaceutická fakulta v Hradci Králové",
+     "web": "https://www.faf.cuni.cz/"
+    },
+    {
+     "id": "cz-univerzita-karlova-v-praze-ff",
+     "naziv": "Filozofická fakulta",
+     "web": "https://www.ff.cuni.cz/"
+    },
+    {
+     "id": "cz-univerzita-karlova-v-praze-fhs",
+     "naziv": "Fakulta humanitních studií",
+     "web": "https://fhs.cuni.cz/"
+    },
+    {
+     "id": "cz-univerzita-karlova-v-praze-fsv",
+     "naziv": "Fakulta sociálních věd",
+     "web": "https://www.fsv.cuni.cz/"
+    },
+    {
+     "id": "cz-univerzita-karlova-v-praze-ftvs",
+     "naziv": "Fakulta tělesné výchovy a sportu",
+     "web": "https://www.ftvs.cuni.cz/"
+    },
+    {
+     "id": "cz-univerzita-karlova-v-praze-htf",
+     "naziv": "Husitská teologická fakulta",
+     "web": "https://htf.cuni.cz/"
+    },
+    {
+     "id": "cz-univerzita-karlova-v-praze-ktf",
+     "naziv": "Katolická teologická fakulta",
+     "web": "https://www.ktf.cuni.cz/"
+    },
+    {
+     "id": "cz-univerzita-karlova-v-praze-lf1",
+     "naziv": "1. lékařská fakulta",
+     "web": "https://www.lf1.cuni.cz/"
+    },
+    {
+     "id": "cz-univerzita-karlova-v-praze-lf2",
+     "naziv": "2. lékařská fakulta",
+     "web": "https://www.lf2.cuni.cz/"
+    },
+    {
+     "id": "cz-univerzita-karlova-v-praze-lf3",
+     "naziv": "3. lékařská fakulta",
+     "web": "https://www.lf3.cuni.cz/"
+    },
+    {
+     "id": "cz-univerzita-karlova-v-praze-lfhk",
+     "naziv": "Lékařská fakulta v Hradci Králové",
+     "web": "https://www.lfhk.cuni.cz/"
+    },
+    {
+     "id": "cz-univerzita-karlova-v-praze-lfp",
+     "naziv": "Lékařská fakulta v Plzni",
+     "web": "https://www.lfp.cuni.cz/"
+    },
+    {
+     "id": "cz-univerzita-karlova-v-praze-mff",
+     "naziv": "Matematicko-fyzikální fakulta",
+     "web": "https://www.mff.cuni.cz/"
+    },
+    {
+     "id": "cz-univerzita-karlova-v-praze-natur",
+     "naziv": "Přírodovědecká fakulta",
+     "web": "https://www.natur.cuni.cz/"
+    },
+    {
+     "id": "cz-univerzita-karlova-v-praze-pedf",
+     "naziv": "Pedagogická fakulta",
+     "web": "https://www.pedf.cuni.cz/"
+    },
+    {
+     "id": "cz-univerzita-karlova-v-praze-prf",
+     "naziv": "Právnická fakulta",
+     "web": "https://www.prf.cuni.cz/"
+    },
+    {
+     "id": "cz-univerzita-karlova-v-praze-web",
+     "naziv": "Evangelická teologická fakulta",
+     "web": "https://web.etf.cuni.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-architectural-institute-in-prague",
+   "naziv": "Architectural Institute in Prague",
+   "ror": "https://ror.org/0286btk29",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-architectural-institute-in-prague-sve",
+     "naziv": "Architectural Institute in Prague",
+     "web": "https://www.archip.eu/"
+    }
+   ]
+  },
+  {
+   "id": "cz-vysoka-skola-ekonomicka-v-praze",
+   "naziv": "Vysoká škola ekonomická v Praze",
+   "ror": "https://ror.org/029ecwj92",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-vysoka-skola-ekonomicka-v-praze-sve",
+     "naziv": "Vysoká škola ekonomická v Praze",
+     "web": "https://www.vse.cz/"
+    },
+    {
+     "id": "cz-vysoka-skola-ekonomicka-v-praze-fba",
+     "naziv": "Faculty of Business Administration",
+     "web": "https://fba.vse.cz/"
+    },
+    {
+     "id": "cz-vysoka-skola-ekonomicka-v-praze-ffu",
+     "naziv": "Fakulta financí a účetnictví",
+     "web": "https://ffu.vse.cz/"
+    },
+    {
+     "id": "cz-vysoka-skola-ekonomicka-v-praze-fir",
+     "naziv": "Faculty of International Relations",
+     "web": "https://fir.vse.cz/"
+    },
+    {
+     "id": "cz-vysoka-skola-ekonomicka-v-praze-fis",
+     "naziv": "Fakulta informatiky a statistiky",
+     "web": "https://fis.vse.cz/"
+    },
+    {
+     "id": "cz-vysoka-skola-ekonomicka-v-praze-fm",
+     "naziv": "Fakulta managementu",
+     "web": "https://www.fm.vse.cz/"
+    },
+    {
+     "id": "cz-vysoka-skola-ekonomicka-v-praze-fmv",
+     "naziv": "Fakulta mezinárodních vztahů",
+     "web": "https://fmv.vse.cz/"
+    },
+    {
+     "id": "cz-vysoka-skola-ekonomicka-v-praze-fph",
+     "naziv": "Fakulta podnikohospodářská",
+     "web": "https://fph.vse.cz/"
+    },
+    {
+     "id": "cz-vysoka-skola-ekonomicka-v-praze-nf",
+     "naziv": "Národohospodářská fakulta",
+     "web": "https://nf.vse.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-vysoka-skola-telesne-vychovy-a-sportu-palestra",
+   "naziv": "Vysoká škola telesné výchovy a sportu Palestra",
+   "ror": "https://ror.org/02a5sx544",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-vysoka-skola-telesne-vychovy-a-sportu-palestra-sve",
+     "naziv": "Vysoká škola telesné výchovy a sportu Palestra",
+     "web": "https://vstvs.palestra.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-vyssi-odborna-skola-informacnich-sluzeb",
+   "naziv": "Vyšší Odborná Škola Informačních Služeb",
+   "ror": "https://ror.org/02bam3g77",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-vyssi-odborna-skola-informacnich-sluzeb-sve",
+     "naziv": "Vyšší Odborná Škola Informačních Služeb",
+     "web": "https://www.vosis.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-archeologicky-ustav-av-cr-brno",
+   "naziv": "Archeologický ústav AV ČR, Brno",
+   "ror": "https://ror.org/02bvcjw39",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-archeologicky-ustav-av-cr-brno-sve",
+     "naziv": "Archeologický ústav AV ČR, Brno",
+     "web": "https://www.arub.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-vysoka-skola-umeleckoprumyslova-v-praze",
+   "naziv": "Vysoká škola uměleckoprůmyslová v Praze",
+   "ror": "https://ror.org/02ea0g317",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-vysoka-skola-umeleckoprumyslova-v-praze-sve",
+     "naziv": "Vysoká škola uměleckoprůmyslová v Praze",
+     "web": "https://www.umprum.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-prague-film-school",
+   "naziv": "Prague Film School",
+   "ror": "https://ror.org/02gfwnc58",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-prague-film-school-sve",
+     "naziv": "Prague Film School",
+     "web": "https://www.filmstudies.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-czech-botanical-society",
+   "naziv": "ČBS",
+   "ror": "https://ror.org/02gndyy51",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-czech-botanical-society-sve",
+     "naziv": "ČBS",
+     "web": "https://botanospol.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-policejni-akademie-ceske-republiky",
+   "naziv": "Policejní Akademie České Republiky",
+   "ror": "https://ror.org/02h92td50",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-policejni-akademie-ceske-republiky-sve",
+     "naziv": "Policejní Akademie České Republiky",
+     "web": "https://www.polac.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-masaryk-university",
+   "naziv": "Masaryk University",
+   "ror": "https://ror.org/02j46qs45",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-masaryk-university-sve",
+     "naziv": "Masaryk University",
+     "web": "https://www.muni.cz/"
+    },
+    {
+     "id": "cz-masaryk-university-econ",
+     "naziv": "Ekonomicko-správní fakulta MU | MUNI ECON",
+     "web": "https://www.econ.muni.cz/"
+    },
+    {
+     "id": "cz-masaryk-university-fi",
+     "naziv": "Fakulta informatiky",
+     "web": "https://www.fi.muni.cz/"
+    },
+    {
+     "id": "cz-masaryk-university-fsps",
+     "naziv": "Fakulta sportovních studií",
+     "web": "https://www.fsps.muni.cz/"
+    },
+    {
+     "id": "cz-masaryk-university-fss",
+     "naziv": "Fakulta sociálních studií",
+     "web": "https://www.fss.muni.cz/"
+    },
+    {
+     "id": "cz-masaryk-university-law",
+     "naziv": "Právnická fakulta",
+     "web": "https://www.law.muni.cz/"
+    },
+    {
+     "id": "cz-masaryk-university-med",
+     "naziv": "Lékařská fakulta",
+     "web": "https://www.med.muni.cz/"
+    },
+    {
+     "id": "cz-masaryk-university-ped",
+     "naziv": "Pedagogická fakulta",
+     "web": "https://www.ped.muni.cz/"
+    },
+    {
+     "id": "cz-masaryk-university-pharm",
+     "naziv": "Farmaceutická fakulta",
+     "web": "https://www.pharm.muni.cz/"
+    },
+    {
+     "id": "cz-masaryk-university-phil",
+     "naziv": "Filozofická fakulta",
+     "web": "https://www.phil.muni.cz/"
+    },
+    {
+     "id": "cz-masaryk-university-sci",
+     "naziv": "Přírodovědecká fakulta",
+     "web": "https://www.sci.muni.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-technicka-univerzita-v-liberci",
+   "naziv": "Technická univerzita v Liberci",
+   "ror": "https://ror.org/02jtk7k02",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-technicka-univerzita-v-liberci-sve",
+     "naziv": "Technická univerzita v Liberci",
+     "web": "https://www.tul.cz/"
+    },
+    {
+     "id": "cz-technicka-univerzita-v-liberci-art",
+     "naziv": "Faculty of Arts and Architecture",
+     "web": "https://art.tul.cz/"
+    },
+    {
+     "id": "cz-technicka-univerzita-v-liberci-doc",
+     "naziv": "Fakulta umění a architektury",
+     "web": "https://doc.tul.cz/"
+    },
+    {
+     "id": "cz-technicka-univerzita-v-liberci-ef",
+     "naziv": "Ekonomická fakulta",
+     "web": "https://www.ef.tul.cz/"
+    },
+    {
+     "id": "cz-technicka-univerzita-v-liberci-en",
+     "naziv": "Faculty of Textile Engineering",
+     "web": "https://en.shop.tul.cz/"
+    },
+    {
+     "id": "cz-technicka-univerzita-v-liberci-fm",
+     "naziv": "Fakulta mechatroniky, informatiky a mezioborových studií",
+     "web": "https://www.fm.tul.cz/"
+    },
+    {
+     "id": "cz-technicka-univerzita-v-liberci-fp",
+     "naziv": "Fakulta přírodovědně-humanitní a pedagogická",
+     "web": "https://www.fp.tul.cz/"
+    },
+    {
+     "id": "cz-technicka-univerzita-v-liberci-fs",
+     "naziv": "Fakulta strojní",
+     "web": "https://www.fs.tul.cz/"
+    },
+    {
+     "id": "cz-technicka-univerzita-v-liberci-ft",
+     "naziv": "Fakulta textilní",
+     "web": "https://www.ft.tul.cz/"
+    },
+    {
+     "id": "cz-technicka-univerzita-v-liberci-fzs",
+     "naziv": "Fakulta zdravotnických studií",
+     "web": "https://www.fzs.tul.cz/"
+    },
+    {
+     "id": "cz-technicka-univerzita-v-liberci-novy",
+     "naziv": "Faculty of Mechanical Engineering",
+     "web": "https://novy.tul.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-vum-s-r-o",
+   "naziv": "VÚM s.r.o.",
+   "ror": "https://ror.org/02mvzme44",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-vum-s-r-o-sve",
+     "naziv": "VÚM s.r.o.",
+     "web": "http://www.vumlekarensky.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-slezska-univerzita-v-opave",
+   "naziv": "Slezská Univerzita v Opavě",
+   "ror": "https://ror.org/02w4f2z17",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-slezska-univerzita-v-opave-sve",
+     "naziv": "Slezská Univerzita v Opavě",
+     "web": "https://www.slu.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-vysoka-skola-logistiky",
+   "naziv": "Vysoká Skola Logistiky",
+   "ror": "https://ror.org/02xjmhc17",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-vysoka-skola-logistiky-sve",
+     "naziv": "Vysoká Skola Logistiky",
+     "web": "https://vslg.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-ambis-vysoka-skola-a-s",
+   "naziv": "AMBIS vysoká škola, a.s.",
+   "ror": "https://ror.org/02z8bdw71",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-ambis-vysoka-skola-a-s-sve",
+     "naziv": "AMBIS vysoká škola, a.s.",
+     "web": "https://www.ambis.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-skoda-auto-vysoka-skola",
+   "naziv": "Škoda Auto Vysoká škola",
+   "ror": "https://ror.org/02zpfcb35",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-skoda-auto-vysoka-skola-sve",
+     "naziv": "Škoda Auto Vysoká škola",
+     "web": "https://www.savs.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-ceska-krestanska-akademie",
+   "naziv": "Česká Křesťanská Akademie",
+   "ror": "https://ror.org/032s01b40",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-ceska-krestanska-akademie-sve",
+     "naziv": "Česká Křesťanská Akademie",
+     "web": "https://www.krestanskaakademie.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-jihoceska-univerzita-v-ceskych-budejovicich",
+   "naziv": "Jihočeská univerzita v Českých Budějovicích",
+   "ror": "https://ror.org/033n3pw66",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-jihoceska-univerzita-v-ceskych-budejovicich-sve",
+     "naziv": "Jihočeská univerzita v Českých Budějovicích",
+     "web": "https://www.jcu.cz/"
+    },
+    {
+     "id": "cz-jihoceska-univerzita-v-ceskych-budejovicich-ef",
+     "naziv": "Ekonomická fakulta",
+     "web": "https://www.ef.jcu.cz/"
+    },
+    {
+     "id": "cz-jihoceska-univerzita-v-ceskych-budejovicich-ff",
+     "naziv": "Filozofická fakulta",
+     "web": "https://www.ff.jcu.cz/"
+    },
+    {
+     "id": "cz-jihoceska-univerzita-v-ceskych-budejovicich-frov",
+     "naziv": "Fakulta rybářství a ochrany vod",
+     "web": "https://www.frov.jcu.cz/"
+    },
+    {
+     "id": "cz-jihoceska-univerzita-v-ceskych-budejovicich-fzt",
+     "naziv": "Fakulta zemědělská a technologická Faculty of Agriculture and Technology",
+     "web": "https://www.fzt.jcu.cz/"
+    },
+    {
+     "id": "cz-jihoceska-univerzita-v-ceskych-budejovicich-pf",
+     "naziv": "Pedagogická fakulta",
+     "web": "https://www.pf.jcu.cz/"
+    },
+    {
+     "id": "cz-jihoceska-univerzita-v-ceskych-budejovicich-prf",
+     "naziv": "Přírodovědecká fakulta",
+     "web": "https://www.prf.jcu.cz/"
+    },
+    {
+     "id": "cz-jihoceska-univerzita-v-ceskych-budejovicich-tf",
+     "naziv": "Teologická fakulta",
+     "web": "https://www.tf.jcu.cz/"
+    },
+    {
+     "id": "cz-jihoceska-univerzita-v-ceskych-budejovicich-zf",
+     "naziv": "Fakulta zemědělská a technologická",
+     "web": "https://www.zf.jcu.cz/"
+    },
+    {
+     "id": "cz-jihoceska-univerzita-v-ceskych-budejovicich-zsf",
+     "naziv": "Zdravotně sociální fakulta",
+     "web": "https://www.zsf.jcu.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-vysoke-uceni-technicke-v-brne",
+   "naziv": "Vysoké Učení Technické v Brně",
+   "ror": "https://ror.org/03613d656",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-vysoke-uceni-technicke-v-brne-sve",
+     "naziv": "Vysoké Učení Technické v Brně",
+     "web": "https://www.vut.cz/"
+    },
+    {
+     "id": "cz-vysoke-uceni-technicke-v-brne-fa",
+     "naziv": "Fakulta architektury",
+     "web": "https://www.fa.vutbr.cz/"
+    },
+    {
+     "id": "cz-vysoke-uceni-technicke-v-brne-favu",
+     "naziv": "Fakulta výtvarných umění",
+     "web": "https://www.favu.vutbr.cz/"
+    },
+    {
+     "id": "cz-vysoke-uceni-technicke-v-brne-fce",
+     "naziv": "Fakulta stavební",
+     "web": "https://www.fce.vutbr.cz/"
+    },
+    {
+     "id": "cz-vysoke-uceni-technicke-v-brne-fch",
+     "naziv": "Fakulta chemická",
+     "web": "https://www.fch.vutbr.cz/"
+    },
+    {
+     "id": "cz-vysoke-uceni-technicke-v-brne-fekt",
+     "naziv": "Fakulta elektrotechniky a komunikačních technologií",
+     "web": "https://www.fekt.vut.cz/"
+    },
+    {
+     "id": "cz-vysoke-uceni-technicke-v-brne-fit",
+     "naziv": "Fakulta informačních technologií",
+     "web": "https://www.fit.vut.cz/"
+    },
+    {
+     "id": "cz-vysoke-uceni-technicke-v-brne-fp",
+     "naziv": "Fakulta podnikatelská",
+     "web": "https://www.fp.vutbr.cz/"
+    },
+    {
+     "id": "cz-vysoke-uceni-technicke-v-brne-fp-2",
+     "naziv": "Fakulta podnikatelská, VUT v Brně",
+     "web": "https://www.fp.vut.cz/"
+    },
+    {
+     "id": "cz-vysoke-uceni-technicke-v-brne-fsi",
+     "naziv": "Fakulta strojního inženýrství",
+     "web": "https://www.fsi.vutbr.cz/"
+    },
+    {
+     "id": "cz-vysoke-uceni-technicke-v-brne-vutbr",
+     "naziv": "Kolegium rektora",
+     "web": "https://www.vutbr.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-center-for-economic-research-and-graduate-education-economic",
+   "naziv": "Center for Economic Research and Graduate Education – Economics Institute",
+   "ror": "https://ror.org/0362ttz08",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-center-for-economic-research-and-graduate-education-economic-sve",
+     "naziv": "Center for Economic Research and Graduate Education – Economics Institute",
+     "web": "http://www.cerge-ei.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-vysoka-skola-ekonomie-a-managementu",
+   "naziv": "Vysoká škola ekonomie a managementu",
+   "ror": "https://ror.org/0397v9r66",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-vysoka-skola-ekonomie-a-managementu-sve",
+     "naziv": "Vysoká škola ekonomie a managementu",
+     "web": "https://www.vsem.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-ustredni-vojenska-nemocnice",
+   "naziv": "Ústřední Vojenská Nemocnice",
+   "ror": "https://ror.org/03a8sgj63",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "cz-ustredni-vojenska-nemocnice-sve",
+     "naziv": "Ústřední Vojenská Nemocnice",
+     "web": "https://www.uvn.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-anglo-americka-vysoka-skola",
+   "naziv": "Anglo-americká vysoká škola",
+   "ror": "https://ror.org/03arvv474",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-anglo-americka-vysoka-skola-sve",
+     "naziv": "Anglo-americká vysoká škola",
+     "web": "https://www.aauni.edu/"
+    }
+   ]
+  },
+  {
+   "id": "cz-pvsps",
+   "naziv": "PVŠPS",
+   "ror": "https://ror.org/03bp0k446",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-pvsps-sve",
+     "naziv": "PVŠPS",
+     "web": "https://www.pvsps.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-narodni-ustav-pro-vzdelavani",
+   "naziv": "Národní Ústav pro Vzdělávání",
+   "ror": "https://ror.org/03enrvz51",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "cz-narodni-ustav-pro-vzdelavani-sve",
+     "naziv": "Národní Ústav pro Vzdělávání",
+     "web": "https://www.nuv.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-ceske-vysoke-uceni-technicke-v-praze",
+   "naziv": "České vysoké učení technické v Praze",
+   "ror": "https://ror.org/03kqpb082",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-ceske-vysoke-uceni-technicke-v-praze-sve",
+     "naziv": "České vysoké učení technické v Praze",
+     "web": "https://www.cvut.cz/"
+    },
+    {
+     "id": "cz-ceske-vysoke-uceni-technicke-v-praze-fa",
+     "naziv": "Fakulta architektury (FA)",
+     "web": "https://www.fa.cvut.cz/"
+    },
+    {
+     "id": "cz-ceske-vysoke-uceni-technicke-v-praze-fbmi",
+     "naziv": "Fakulta biomedicínského inženýrství (FBMI)",
+     "web": "https://www.fbmi.cvut.cz/"
+    },
+    {
+     "id": "cz-ceske-vysoke-uceni-technicke-v-praze-fd",
+     "naziv": "Fakulta dopravní (FD)",
+     "web": "https://www.fd.cvut.cz/"
+    },
+    {
+     "id": "cz-ceske-vysoke-uceni-technicke-v-praze-fel",
+     "naziv": "Fakulta elektrotechnická (FEL)",
+     "web": "https://www.fel.cvut.cz/"
+    },
+    {
+     "id": "cz-ceske-vysoke-uceni-technicke-v-praze-fit",
+     "naziv": "Fakulta informačních technologií (FIT)",
+     "web": "https://fit.cvut.cz/"
+    },
+    {
+     "id": "cz-ceske-vysoke-uceni-technicke-v-praze-fjfi",
+     "naziv": "Fakulta jaderná a fyzikálně inženýrská (FJFI)",
+     "web": "https://www.fjfi.cvut.cz/"
+    },
+    {
+     "id": "cz-ceske-vysoke-uceni-technicke-v-praze-fs",
+     "naziv": "Fakulta strojní (FS)",
+     "web": "https://www.fs.cvut.cz/"
+    },
+    {
+     "id": "cz-ceske-vysoke-uceni-technicke-v-praze-web",
+     "naziv": "Fakulta stavební (FSv)",
+     "web": "https://web.fsv.cvut.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-tiffin-university-prague",
+   "naziv": "Tiffin University Prague",
+   "ror": "https://ror.org/03mf7fw42",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "cz-tiffin-university-prague-sve",
+     "naziv": "Tiffin University Prague",
+     "web": "https://tiffinprague.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-brno-international-business-school",
+   "naziv": "Brno International Business School",
+   "ror": "https://ror.org/03mv3zz84",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-brno-international-business-school-sve",
+     "naziv": "Brno International Business School",
+     "web": "https://www.bibs.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-westmoravian-college-trebic",
+   "naziv": "Westmoravian College Třebíč",
+   "ror": "https://ror.org/03n0qtw28",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "cz-westmoravian-college-trebic-sve",
+     "naziv": "Westmoravian College Třebíč",
+     "web": "https://www.zmvs.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-narodni-pedagogicky-institut-ceske-republiky",
+   "naziv": "Národní pedagogický institut České republiky",
+   "ror": "https://ror.org/03vh6e075",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-narodni-pedagogicky-institut-ceske-republiky-sve",
+     "naziv": "Národní pedagogický institut České republiky",
+     "web": "https://www.npi.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-neisse-university",
+   "naziv": "Neisse University",
+   "ror": "https://ror.org/040p5b123",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "cz-neisse-university-sve",
+     "naziv": "Neisse University",
+     "web": "https://www.neisse-uni.org/"
+    }
+   ]
+  },
+  {
+   "id": "cz-vysoka-skola-evropskych-a-regionalnich-studii",
+   "naziv": "Vysoká škola Evropských a Regionálních Studií",
+   "ror": "https://ror.org/040qrz805",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-vysoka-skola-evropskych-a-regionalnich-studii-sve",
+     "naziv": "Vysoká škola Evropských a Regionálních Studií",
+     "web": "https://vsers.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-zapadoceska-univerzita-v-plzni",
+   "naziv": "Západočeská univerzita v Plzni",
+   "ror": "https://ror.org/040t43x18",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-zapadoceska-univerzita-v-plzni-sve",
+     "naziv": "Západočeská univerzita v Plzni",
+     "web": "https://www.zcu.cz/"
+    },
+    {
+     "id": "cz-zapadoceska-univerzita-v-plzni-fav",
+     "naziv": "Fakulta aplikovaných věd",
+     "web": "https://www.fav.zcu.cz/"
+    },
+    {
+     "id": "cz-zapadoceska-univerzita-v-plzni-fdu",
+     "naziv": "Fakulta designu a umění Ladislava Sutnara",
+     "web": "https://www.fdu.zcu.cz/"
+    },
+    {
+     "id": "cz-zapadoceska-univerzita-v-plzni-fek",
+     "naziv": "Fakulta ekonomická ZČU v Plzni",
+     "web": "https://www.fek.zcu.cz/"
+    },
+    {
+     "id": "cz-zapadoceska-univerzita-v-plzni-fel",
+     "naziv": "Fakulta elektrotechnická",
+     "web": "https://www.fel.zcu.cz/"
+    },
+    {
+     "id": "cz-zapadoceska-univerzita-v-plzni-ff",
+     "naziv": "Fakulta filozofická",
+     "web": "https://www.ff.zcu.cz/"
+    },
+    {
+     "id": "cz-zapadoceska-univerzita-v-plzni-fpe",
+     "naziv": "Fakulta pedagogická ZČU",
+     "web": "https://www.fpe.zcu.cz/"
+    },
+    {
+     "id": "cz-zapadoceska-univerzita-v-plzni-fpr",
+     "naziv": "Fakulta právnická",
+     "web": "https://www.fpr.zcu.cz/"
+    },
+    {
+     "id": "cz-zapadoceska-univerzita-v-plzni-fst",
+     "naziv": "Fakulta strojní",
+     "web": "https://www.fst.zcu.cz/"
+    },
+    {
+     "id": "cz-zapadoceska-univerzita-v-plzni-fzs",
+     "naziv": "Fakulta zdravotnických studií",
+     "web": "https://www.fzs.zcu.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-ceska-zemedelska-univerzita-v-praze",
+   "naziv": "Česká zemědělská univerzita v Praze",
+   "ror": "https://ror.org/0415vcw02",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-ceska-zemedelska-univerzita-v-praze-sve",
+     "naziv": "Česká zemědělská univerzita v Praze",
+     "web": "https://www.czu.cz/"
+    },
+    {
+     "id": "cz-ceska-zemedelska-univerzita-v-praze-af",
+     "naziv": "Fakulta agrobiologie, potravinových a přírodních zdrojů",
+     "web": "https://www.af.czu.cz/"
+    },
+    {
+     "id": "cz-ceska-zemedelska-univerzita-v-praze-fld",
+     "naziv": "Fakulta lesnická a dřevařská",
+     "web": "https://www.fld.czu.cz/"
+    },
+    {
+     "id": "cz-ceska-zemedelska-univerzita-v-praze-ftz",
+     "naziv": "Fakulta tropického zemědělství",
+     "web": "https://www.ftz.czu.cz/"
+    },
+    {
+     "id": "cz-ceska-zemedelska-univerzita-v-praze-fzp",
+     "naziv": "Fakulta životního prostředí",
+     "web": "https://www.fzp.czu.cz/"
+    },
+    {
+     "id": "cz-ceska-zemedelska-univerzita-v-praze-pef",
+     "naziv": "Provozně ekonomická fakulta",
+     "web": "https://www.pef.czu.cz/"
+    },
+    {
+     "id": "cz-ceska-zemedelska-univerzita-v-praze-tf",
+     "naziv": "Technická fakulta",
+     "web": "https://www.tf.czu.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-university-of-new-york-in-prague",
+   "naziv": "University of New York in Prague",
+   "ror": "https://ror.org/042hb4t21",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-university-of-new-york-in-prague-sve",
+     "naziv": "University of New York in Prague",
+     "web": "https://www.unyp.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-vysoka-skola-obchodni-a-hotelova",
+   "naziv": "Vysoká škola obchodní a hotelová",
+   "ror": "https://ror.org/045hatt54",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-vysoka-skola-obchodni-a-hotelova-sve",
+     "naziv": "Vysoká škola obchodní a hotelová",
+     "web": "https://www.hotskolabrno.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-international-prague-university",
+   "naziv": "International Prague University",
+   "ror": "https://ror.org/0474tc765",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-international-prague-university-sve",
+     "naziv": "International Prague University",
+     "web": "http://www.interpragueuniver.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-vysoka-skola-newton",
+   "naziv": "Vysoká škola NEWTON",
+   "ror": "https://ror.org/049ezvq17",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-vysoka-skola-newton-sve",
+     "naziv": "Vysoká škola NEWTON",
+     "web": "https://www.newton.university/"
+    }
+   ]
+  },
+  {
+   "id": "cz-univerzita-obrany",
+   "naziv": "Univerzita Obrany",
+   "ror": "https://ror.org/04arkmn57",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-univerzita-obrany-sve",
+     "naziv": "Univerzita Obrany",
+     "web": "https://www.unob.cz/"
+    },
+    {
+     "id": "cz-univerzita-obrany-fvl",
+     "naziv": "Fakulta vojenského leadershipu",
+     "web": "https://fvl.unob.cz/"
+    },
+    {
+     "id": "cz-univerzita-obrany-fvt",
+     "naziv": "Fakulta vojenských technologií",
+     "web": "https://fvt.unob.cz/"
+    },
+    {
+     "id": "cz-univerzita-obrany-vlf",
+     "naziv": "Vojenská lékařská fakulta",
+     "web": "https://vlf.unob.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-univerzita-tomase-bati-ve-zline",
+   "naziv": "Univerzita Tomáše Bati ve Zlíně",
+   "ror": "https://ror.org/04nayfw11",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-univerzita-tomase-bati-ve-zline-sve",
+     "naziv": "Univerzita Tomáše Bati ve Zlíně",
+     "web": "https://www.utb.cz/"
+    },
+    {
+     "id": "cz-univerzita-tomase-bati-ve-zline-fai",
+     "naziv": "Fakulta aplikované informatiky",
+     "web": "https://fai.utb.cz/"
+    },
+    {
+     "id": "cz-univerzita-tomase-bati-ve-zline-fame",
+     "naziv": "Fakulta managementu a ekonomiky",
+     "web": "https://fame.utb.cz/"
+    },
+    {
+     "id": "cz-univerzita-tomase-bati-ve-zline-fhs",
+     "naziv": "Fakulta humanitních studií",
+     "web": "https://fhs.utb.cz/"
+    },
+    {
+     "id": "cz-univerzita-tomase-bati-ve-zline-flkr",
+     "naziv": "Fakulta logistiky a krizového řízení",
+     "web": "https://flkr.utb.cz/"
+    },
+    {
+     "id": "cz-univerzita-tomase-bati-ve-zline-fmk",
+     "naziv": "Fakulta multimediálních komunikací",
+     "web": "https://fmk.utb.cz/"
+    },
+    {
+     "id": "cz-univerzita-tomase-bati-ve-zline-ft",
+     "naziv": "Fakulta technologická",
+     "web": "https://ft.utb.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-akademie-vytvarnych-umeni-v-praze",
+   "naziv": "Akademie výtvarných umění v Praze",
+   "ror": "https://ror.org/04nvnkt69",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-akademie-vytvarnych-umeni-v-praze-sve",
+     "naziv": "Akademie výtvarných umění v Praze",
+     "web": "https://www.avu.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-univerzita-palackeho-v-olomouci",
+   "naziv": "Univerzita Palackého v Olomouci",
+   "ror": "https://ror.org/04qxnmv42",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-univerzita-palackeho-v-olomouci-sve",
+     "naziv": "Univerzita Palackého v Olomouci",
+     "web": "https://www.upol.cz/"
+    },
+    {
+     "id": "cz-univerzita-palackeho-v-olomouci-cmtf",
+     "naziv": "Cyrilometodějská teologická fakulta",
+     "web": "https://www.cmtf.upol.cz/"
+    },
+    {
+     "id": "cz-univerzita-palackeho-v-olomouci-ff",
+     "naziv": "Filozofická fakulta",
+     "web": "https://www.ff.upol.cz/"
+    },
+    {
+     "id": "cz-univerzita-palackeho-v-olomouci-ftk",
+     "naziv": "Fakulta tělesné kultury",
+     "web": "https://ftk.upol.cz/"
+    },
+    {
+     "id": "cz-univerzita-palackeho-v-olomouci-fzv",
+     "naziv": "Fakulta zdravotnických věd",
+     "web": "https://www.fzv.upol.cz/"
+    },
+    {
+     "id": "cz-univerzita-palackeho-v-olomouci-lf",
+     "naziv": "Lékařská fakulta",
+     "web": "https://www.lf.upol.cz/"
+    },
+    {
+     "id": "cz-univerzita-palackeho-v-olomouci-pdf",
+     "naziv": "Pedagogická fakulta",
+     "web": "https://www.pdf.upol.cz/"
+    },
+    {
+     "id": "cz-univerzita-palackeho-v-olomouci-pf",
+     "naziv": "Právnická fakulta",
+     "web": "https://www.pf.upol.cz/"
+    },
+    {
+     "id": "cz-univerzita-palackeho-v-olomouci-prf",
+     "naziv": "Přírodovědecká fakulta",
+     "web": "https://www.prf.upol.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-soukroma-vysoka-skola-ekonomicka-znojmo",
+   "naziv": "Soukromá Vysoká Skola Ekonomická Znojmo",
+   "ror": "https://ror.org/04r9pgh69",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-soukroma-vysoka-skola-ekonomicka-znojmo-sve",
+     "naziv": "Soukromá Vysoká Skola Ekonomická Znojmo",
+     "web": "http://www.svse.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-vysoka-skola-obchodni-v-praze",
+   "naziv": "Vysoká škola obchodní v Praze",
+   "ror": "https://ror.org/04rgg2p32",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "cz-vysoka-skola-obchodni-v-praze-sve",
+     "naziv": "Vysoká škola obchodní v Praze",
+     "web": "https://www.vso.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-veterinarni-a-farmaceuticka-univerzita-brno",
+   "naziv": "Veterinární a Farmaceutická Univerzita Brno",
+   "ror": "https://ror.org/04rk6w354",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "cz-veterinarni-a-farmaceuticka-univerzita-brno-sve",
+     "naziv": "Veterinární a Farmaceutická Univerzita Brno",
+     "web": "https://www.vetuni.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-univerzita-jana-evangelisty-purkyne-v-usti-nad-labem",
+   "naziv": "Univerzita Jana Evangelisty Purkyně v Ústí nad Labem",
+   "ror": "https://ror.org/04vjwcp92",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-univerzita-jana-evangelisty-purkyne-v-usti-nad-labem-sve",
+     "naziv": "Univerzita Jana Evangelisty Purkyně v Ústí nad Labem",
+     "web": "https://www.ujep.cz/"
+    },
+    {
+     "id": "cz-univerzita-jana-evangelisty-purkyne-v-usti-nad-labem-en",
+     "naziv": "Faculty of Arts",
+     "web": "https://en.ff.ujep.cz/"
+    },
+    {
+     "id": "cz-univerzita-jana-evangelisty-purkyne-v-usti-nad-labem-fse",
+     "naziv": "Faculty of Social and Economic Studies",
+     "web": "https://www.fse.ujep.cz/"
+    },
+    {
+     "id": "cz-univerzita-jana-evangelisty-purkyne-v-usti-nad-labem-fsi",
+     "naziv": "Faculty of Mechanical Engineering",
+     "web": "https://fsi.ujep.cz/"
+    },
+    {
+     "id": "cz-univerzita-jana-evangelisty-purkyne-v-usti-nad-labem-fud",
+     "naziv": "Faculty of Art and Design",
+     "web": "https://fud.ujep.cz/"
+    },
+    {
+     "id": "cz-univerzita-jana-evangelisty-purkyne-v-usti-nad-labem-fzp",
+     "naziv": "Faculty of Environment",
+     "web": "https://www.fzp.ujep.cz/"
+    },
+    {
+     "id": "cz-univerzita-jana-evangelisty-purkyne-v-usti-nad-labem-fzs",
+     "naziv": "Faculty of Health Studies",
+     "web": "https://fzs.ujep.cz/"
+    },
+    {
+     "id": "cz-univerzita-jana-evangelisty-purkyne-v-usti-nad-labem-pf",
+     "naziv": "Faculty of Education",
+     "web": "https://www.pf.ujep.cz/"
+    },
+    {
+     "id": "cz-univerzita-jana-evangelisty-purkyne-v-usti-nad-labem-prf",
+     "naziv": "Faculty of Science",
+     "web": "https://prf.ujep.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-laboratore-behavioralnich-studii",
+   "naziv": "Laboratoře Behaviorálních Studií",
+   "ror": "https://ror.org/04wveea53",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-laboratore-behavioralnich-studii-sve",
+     "naziv": "Laboratoře Behaviorálních Studií",
+     "web": "https://labs.ujep.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-evropsky-polytechnicky-institut",
+   "naziv": "Evropský Polytechnický Institut",
+   "ror": "https://ror.org/053n55597",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "cz-evropsky-polytechnicky-institut-sve",
+     "naziv": "Evropský Polytechnický Institut",
+     "web": "https://www.edukomplex.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-karel-englis-college",
+   "naziv": "Karel Englis College",
+   "ror": "https://ror.org/0546v0856",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "cz-karel-englis-college-sve",
+     "naziv": "Karel Englis College",
+     "web": "https://www.vske.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-mendelova-univerzita-v-brne",
+   "naziv": "Mendelova univerzita v Brně",
+   "ror": "https://ror.org/058aeep47",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-mendelova-univerzita-v-brne-sve",
+     "naziv": "Mendelova univerzita v Brně",
+     "web": "https://mendelu.cz/"
+    },
+    {
+     "id": "cz-mendelova-univerzita-v-brne-af",
+     "naziv": "Agronomická fakulta",
+     "web": "https://af.mendelu.cz/"
+    },
+    {
+     "id": "cz-mendelova-univerzita-v-brne-frrms",
+     "naziv": "Fakulta regionálního rozvoje a mezinárodních studií",
+     "web": "https://frrms.mendelu.cz/"
+    },
+    {
+     "id": "cz-mendelova-univerzita-v-brne-ldf",
+     "naziv": "Lesnická a dřevařská fakulta",
+     "web": "https://ldf.mendelu.cz/"
+    },
+    {
+     "id": "cz-mendelova-univerzita-v-brne-pef",
+     "naziv": "Provozně ekonomická fakulta",
+     "web": "https://pef.mendelu.cz/"
+    },
+    {
+     "id": "cz-mendelova-univerzita-v-brne-zf",
+     "naziv": "Zahradnická fakulta",
+     "web": "https://zf.mendelu.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-vysoka-skola-aplikovaneho-prava",
+   "naziv": "Vysoká Skola Aplikovaného Práva",
+   "ror": "https://ror.org/05973tj24",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-vysoka-skola-aplikovaneho-prava-sve",
+     "naziv": "Vysoká Skola Aplikovaného Práva",
+     "web": "http://www.vsap.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-institute-of-technology-and-business",
+   "naziv": "Institute of Technology and Business",
+   "ror": "https://ror.org/05a70k539",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-institute-of-technology-and-business-sve",
+     "naziv": "Institute of Technology and Business",
+     "web": "http://www.vstecb.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-vysoka-skola-polytechnicka-jihlava",
+   "naziv": "Vysoká škola polytechnická Jihlava",
+   "ror": "https://ror.org/05c4w7j07",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-vysoka-skola-polytechnicka-jihlava-sve",
+     "naziv": "Vysoká škola polytechnická Jihlava",
+     "web": "https://www.vspj.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-vskk",
+   "naziv": "VSKK",
+   "ror": "https://ror.org/05ehyd021",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "cz-vskk-sve",
+     "naziv": "VSKK",
+     "web": "https://www.vskk.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-vysoka-skola-chemicko-technologicka",
+   "naziv": "Vysoká škola chemicko-technologická",
+   "ror": "https://ror.org/05ggn0a85",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-vysoka-skola-chemicko-technologicka-sve",
+     "naziv": "Vysoká škola chemicko-technologická",
+     "web": "https://www.vscht.cz/"
+    },
+    {
+     "id": "cz-vysoka-skola-chemicko-technologicka-business",
+     "naziv": "School of Business",
+     "web": "https://business.vscht.cz/"
+    },
+    {
+     "id": "cz-vysoka-skola-chemicko-technologicka-fchi",
+     "naziv": "Fakulta chemicko-inženýrská",
+     "web": "https://fchi.vscht.cz/"
+    },
+    {
+     "id": "cz-vysoka-skola-chemicko-technologicka-fcht",
+     "naziv": "Fakulta chemické technologie",
+     "web": "https://fcht.vscht.cz/"
+    },
+    {
+     "id": "cz-vysoka-skola-chemicko-technologicka-fpbt",
+     "naziv": "Fakulta potravinářské a biochemické technologie",
+     "web": "https://fpbt.vscht.cz/"
+    },
+    {
+     "id": "cz-vysoka-skola-chemicko-technologicka-ftop",
+     "naziv": "Fakulta technologie ochrany prostředí",
+     "web": "https://ftop.vscht.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-obchodni-akademie",
+   "naziv": "Obchodní Akademie",
+   "ror": "https://ror.org/05h3e9g05",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-obchodni-akademie-sve",
+     "naziv": "Obchodní Akademie",
+     "web": "https://soavoshk.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-vysoka-skola-zdravotnicka",
+   "naziv": "Vysoká škola zdravotnická",
+   "ror": "https://ror.org/05htwnh55",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-vysoka-skola-zdravotnicka-sve",
+     "naziv": "Vysoká škola zdravotnická",
+     "web": "https://www.vszdrav.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-univerzita-hradec-kralove",
+   "naziv": "Univerzita Hradec Králové",
+   "ror": "https://ror.org/05k238v14",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-univerzita-hradec-kralove-sve",
+     "naziv": "Univerzita Hradec Králové",
+     "web": "https://www.uhk.cz/"
+    },
+    {
+     "id": "cz-univerzita-hradec-kralove-edu",
+     "naziv": "Fakulta informatiky a managementu",
+     "web": "https://edu.uhk.cz/"
+    },
+    {
+     "id": "cz-univerzita-hradec-kralove-hades",
+     "naziv": "Pedagogická fakulta",
+     "web": "https://hades.uhk.cz/"
+    },
+    {
+     "id": "cz-univerzita-hradec-kralove-oliva",
+     "naziv": "FF∙News∙04/09 New Department of Psychology Launched at the Philosophical Faculty of UHK",
+     "web": "https://oliva.uhk.cz/"
+    },
+    {
+     "id": "cz-univerzita-hradec-kralove-posta",
+     "naziv": "Filozofická fakulta",
+     "web": "https://posta.uhk.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-akademie-muzickych-umeni-v-pra",
+   "naziv": "Akademie múzických umění v Pra",
+   "ror": "https://ror.org/05mjwh489",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-akademie-muzickych-umeni-v-pra-sve",
+     "naziv": "Akademie múzických umění v Pra",
+     "web": "https://www.amu.cz/"
+    },
+    {
+     "id": "cz-akademie-muzickych-umeni-v-pra-damu",
+     "naziv": "Divadelní fakulta",
+     "web": "https://www.damu.cz/"
+    },
+    {
+     "id": "cz-akademie-muzickych-umeni-v-pra-famu",
+     "naziv": "Filmová a televizní fakulta",
+     "web": "https://www.famu.cz/"
+    },
+    {
+     "id": "cz-akademie-muzickych-umeni-v-pra-hamu",
+     "naziv": "Hudební a taneční fakulta",
+     "web": "https://www.hamu.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-university-college-prague",
+   "naziv": "University College Prague",
+   "ror": "https://ror.org/05p21h471",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-university-college-prague-sve",
+     "naziv": "University College Prague",
+     "web": "https://ucp.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-vysoka-skola-banska-technicka-univerzita-ostrava",
+   "naziv": "Vysoká škola báňská - Technická univerzita Ostrava",
+   "ror": "https://ror.org/05x8mcb75",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-vysoka-skola-banska-technicka-univerzita-ostrava-sve",
+     "naziv": "Vysoká škola báňská - Technická univerzita Ostrava",
+     "web": "https://www.vsb.cz/"
+    },
+    {
+     "id": "cz-vysoka-skola-banska-technicka-univerzita-ostrava-ekf",
+     "naziv": "Ekonomická fakulta",
+     "web": "https://www.ekf.vsb.cz/"
+    },
+    {
+     "id": "cz-vysoka-skola-banska-technicka-univerzita-ostrava-fast",
+     "naziv": "Fakulta stavební",
+     "web": "https://www.fast.vsb.cz/"
+    },
+    {
+     "id": "cz-vysoka-skola-banska-technicka-univerzita-ostrava-fbi",
+     "naziv": "Fakulta bezpečnostního inženýrství",
+     "web": "https://www.fbi.vsb.cz/"
+    },
+    {
+     "id": "cz-vysoka-skola-banska-technicka-univerzita-ostrava-fei",
+     "naziv": "Fakulta elektrotechniky a informatiky",
+     "web": "https://www.fei.vsb.cz/"
+    },
+    {
+     "id": "cz-vysoka-skola-banska-technicka-univerzita-ostrava-fmt",
+     "naziv": "Fakulta materiálově-technologická",
+     "web": "https://www.fmt.vsb.cz/"
+    },
+    {
+     "id": "cz-vysoka-skola-banska-technicka-univerzita-ostrava-fs",
+     "naziv": "Fakulta strojní",
+     "web": "https://www.fs.vsb.cz/"
+    },
+    {
+     "id": "cz-vysoka-skola-banska-technicka-univerzita-ostrava-hgf",
+     "naziv": "Hornicko-geologická fakulta",
+     "web": "https://www.hgf.vsb.cz/"
+    },
+    {
+     "id": "cz-vysoka-skola-banska-technicka-univerzita-ostrava-profily",
+     "naziv": "Kolegium rektora",
+     "web": "https://profily.vsb.cz/"
+    }
+   ]
+  }
+ ]
+}

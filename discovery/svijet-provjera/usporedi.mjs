@@ -3,17 +3,49 @@
  *   node discovery/svijet-provjera/usporedi.mjs <mapa-kruga> <sjeme.jsonl> [--propusti]
  * Mapa kruga: upute.jsonl, webovi.jsonl (izlaz scripts/svijet-crawler); stranice.jsonl je neobvezan.
  */
+import { createHash } from 'node:crypto';
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
+import { inacice, vazece } from '../../scripts/svijet-crawler/inacice.mjs';
 import { jsonl } from './uzorak.mjs';
 
-/** Sveucilisne poddomene dijele registriranu domenu, kao i u crawleru (dovoljno za sest zemalja). */
+// Stari artefakti nemaju vazece.jsonl. Na njih primijeni isti filtar iz crawlera.
+export function izdanja(mapa) {
+  const put = join(mapa, 'vazece.jsonl');
+  const sve = jsonl(join(mapa, 'upute.jsonl'));
+  if (existsSync(put)) return jsonl(put);
+  return vazece(sve, inacice(sve).redci);
+}
+
+// Sken i vanjska poveznica sami ne dokazuju citanje. OCR mora potvrditi isti sadrzaj.
+export function potvrdeniNalazi(upute, ocr) {
+  const pozitivno = (x) => x.presuda === 'upute' || x.presuda === 'mozda';
+  const procitano = ocr.filter(pozitivno);
+  return upute.filter((x) => pozitivno(x) ||
+    (x.presuda === 'sken' && x.sha && procitano.some((z) => z.sha256?.startsWith(x.sha))));
+}
+
+/** Zadrzi i neprocitane skenove za naknadni OCR, ali ih ne broj u odziv. */
+export function izdanjaKruga(mapa, obvezanOcr = true) {
+  const vazeci = izdanja(mapa);
+  const put = join(mapa, 'ocr.jsonl');
+  const potvrdeni = potvrdeniNalazi(vazeci, obvezanOcr || existsSync(put) ? jsonl(put) : []);
+  return { vazeci, potvrdeni };
+}
+
+export function nalaziKruga(mapa, obvezanOcr = true) {
+  return izdanjaKruga(mapa, obvezanOcr).potvrdeni;
+}
+
+/** Sveucilisne poddomene dijele registriranu domenu, kao i u crawleru. */
 export function domena(url) {
   let host;
   try { host = new URL(url).hostname.toLowerCase().replace(/^www\./, ''); } catch { return null; }
   const d = host.split('.');
-  const n = /^(ac|edu|co|org|gov|in)\.(rs|me|ba|hu|si|hr)$/.test(d.slice(-2).join('.')) ? 3 : 2;
+  const nastavak = d.slice(-2).join('.');
+  const n = /^(ac|edu|co|org|gov|in)\.(rs|me|ba|hu|si|hr)$/.test(nastavak) ||
+    /^(ac\.(in|jp|at)|edu\.(in|pt)|res\.in)$/.test(nastavak) ? 3 : 2;
   return d.slice(-n).join('.');
 }
 
@@ -28,23 +60,36 @@ function kljuc(url) {
   } catch { return url; }
 }
 
-const RAZLOZI = ['nadjeno', 'krivo presudjeno', 'vidjeno, nije procitano', 'poveznica nije vidjena', 'web nedostupan', 'fakultet nije u popisu', 'nije poznato'];
+/** Odbijena stranica zna u adresi nositi ime studenta, pa se umjesto adrese cuva samo otisak za usporedbu. */
+export const otisak = (url) => createHash('sha256').update(kljuc(url)).digest('hex').slice(0, 16);
 
-function indeks({ upute, webovi, stranice, sjeme }) {
-  const nalazi = new Map(upute.flatMap((x) => [[kljuc(x.url), x], [`sha:${x.sha}`, x]]));
+/** Isti dokument na istom webu zna biti na vise adresa; kratko ime (`1.pdf`, `Upute.docx`) nije dokaz da je isti. */
+function imenjak(url) {
+  const ime = kljuc(url).split('?')[0].split('/').pop();
+  return /\.(pdf|docx?|odt|zip)$/i.test(ime) && ime.length >= 20 ? `ime:${gazdina(url)}/${ime.toLowerCase()}` : null;
+}
+
+const RAZLOZI = ['nadjeno', 'izostavljeno iz nalaza', 'krivo presudjeno', 'vidjeno, nije procitano', 'poveznica nije vidjena', 'sken, nije ocitan', 'necitljivo', 'nije procitano', 'web nedostupan', 'fakultet nije u popisu', 'nije poznato'];
+
+function indeks({ upute, webovi, stranice, sjeme, pregledano = [] }) {
+  const nalazi = new Map(upute.flatMap((x) => [[kljuc(x.url), x], [`sha:${x.sha}`, x], [imenjak(x.url), x]]).filter(([k]) => k));
   const procitano = new Map(stranice.flatMap((z) => [[kljuc(z.url), z], [`sha:${z.sha}`, z]]));
   const vidjeno = new Set(stranice.flatMap((z) => (z.veze ?? []).map((v) => kljuc(v.url))));
   const propusteno = new Set(webovi.flatMap((w) => (w.propusteno ?? []).map(([url]) => kljuc(url))));
   const stanje = new Map(webovi.map((w) => [w.id, w.stanje]));
-  return { nalazi, procitano, vidjeno, propusteno, stanje, sjeme, saStranicama: stranice.length > 0 };
+  return { nalazi, procitano, vidjeno, propusteno, stanje, sjeme, saStranicama: stranice.length > 0, pregled: new Map(pregledano.map((z) => [z.otisak ?? otisak(z.url), z])) };
 }
 
 /** Ishod jedne poznate upute. `sha` hvata isti dokument na drugoj adresi. */
 function presudi(uputa, fakultet, i) {
   const k = kljuc(uputa.url);
   const s = uputa.sha ? `sha:${uputa.sha}` : null;
-  if (i.nalazi.has(k) || (s && i.nalazi.has(s))) return 'nadjeno';
-  if (i.procitano.has(k) || (s && i.procitano.has(s))) return 'krivo presudjeno';
+  if (i.nalazi.has(k) || i.nalazi.has(imenjak(uputa.url)) || (s && i.nalazi.has(s))) return 'nadjeno';
+  // stranice i pregledano nastaju prije zavrsnog filtra sredi(). Samo zadrzano izdanje dokazuje pogodak.
+  const stranica = i.procitano.get(k) ?? (s ? i.procitano.get(s) : undefined);
+  const z = i.pregled.get(otisak(uputa.url)) ?? stranica;
+  if (z?.presuda === 'upute' || z?.presuda === 'mozda') return 'izostavljeno iz nalaza';
+  if (z) return { ne: 'krivo presudjeno', sken: 'sken, nije ocitan', necitljivo: 'necitljivo' }[z.presuda] ?? (stranica ? 'krivo presudjeno' : 'vidjeno, nije procitano');
   if (i.vidjeno.has(k) || i.propusteno.has(k)) return 'vidjeno, nije procitano';
   // Fakultet je obidjen ako ga sjeme ima izravno ili preko zajednicke domene sveucilista.
   const adrese = [fakultet.web, uputa.url].filter(Boolean);
@@ -54,7 +99,8 @@ function presudi(uputa, fakultet, i) {
   if (!ustanove.length) return 'fakultet nije u popisu';
   if (!ustanove.some((u) => i.stanje.get(u.id) === 'u redu')) return 'web nedostupan';
   // Bez stranice.jsonl ne zna se je li poveznica vidjena ni je li dokument procitan.
-  return i.saStranicama ? 'poveznica nije vidjena' : 'nije poznato';
+  if (i.saStranicama) return 'poveznica nije vidjena';
+  return i.pregled.size ? 'nije procitano' : 'nije poznato';
 }
 
 export function usporedi(mjerila, podaci) {
@@ -81,7 +127,7 @@ function ispisi(rezultati, propusti = false) {
   return redci.join('\n');
 }
 
-function mjerila(mapa = new URL('./mjerilo/', import.meta.url)) {
+export function mjerila(mapa = new URL('./mjerilo/', import.meta.url)) {
   return readdirSync(mapa).filter((f) => f.endsWith('.json')).sort().map((f) => JSON.parse(readFileSync(new URL(f, mapa), 'utf8')));
 }
 
@@ -101,6 +147,6 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
     if (!existsSync(put)) throw new Error(`nema ${put}`);
     return jsonl(put);
   };
-  const podaci = { upute: ulaz('upute.jsonl'), webovi: ulaz('webovi.jsonl'), stranice: existsSync(join(krug, 'stranice.jsonl')) ? ulaz('stranice.jsonl') : [], sjeme: jsonl(sjeme) };
+  const podaci = { upute: nalaziKruga(krug, false), webovi: ulaz('webovi.jsonl'), stranice: existsSync(join(krug, 'stranice.jsonl')) ? ulaz('stranice.jsonl') : [], sjeme: jsonl(sjeme), pregledano: existsSync(join(krug, 'pregledano.jsonl')) ? ulaz('pregledano.jsonl') : [] };
   console.log(ispisi(usporedi([...mjerila(), ...dodatnoBa()], podaci), opcija === '--propusti'));
 }

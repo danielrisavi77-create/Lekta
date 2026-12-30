@@ -22,7 +22,7 @@ def is_skipped(relative_path: Path) -> bool:
     )
 
 
-def discover(roots: list[Path], limit: int, max_documents: int | None = None):
+def discover(roots: list[Path], limit: int, max_documents: int | None = None, docx_only: bool = False):
     discovered = 0
     for root in roots:
         if not root.exists():
@@ -30,6 +30,8 @@ def discover(roots: list[Path], limit: int, max_documents: int | None = None):
         repository = root.name.replace("__", "/")
         for path in sorted(root.rglob("*")):
             if not path.is_file() or path.suffix.lower() not in EXTENSIONS:
+                continue
+            if docx_only and path.suffix.lower() != ".docx":
                 continue
             if is_skipped(path.relative_to(root)):
                 continue
@@ -58,12 +60,13 @@ def main() -> None:
     parser.add_argument("--out", required=True, type=Path)
     parser.add_argument("--max-file-size-mb", type=int, default=50)
     parser.add_argument("--max-documents", type=int)
+    parser.add_argument("--docx-only", action="store_true")
     args = parser.parse_args()
     if args.max_documents is not None and not 1 <= args.max_documents <= 50:
         parser.error("--max-documents must be between 1 and 50")
     count = write_jsonl(
         args.out,
-        discover(args.roots, args.max_file_size_mb * 1024 * 1024, args.max_documents),
+        discover(args.roots, args.max_file_size_mb * 1024 * 1024, args.max_documents, args.docx_only),
     )
     print(f"Discovered {count} documents")
 

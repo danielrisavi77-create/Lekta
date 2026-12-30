@@ -1,0 +1,322 @@
+ŠOLSKI CENTER ZA POŠTO, EKONOMIJO IN TELEKOMUNIKACIJE
+LJUBLJANA
+SREDNJA TEHNIŠKA IN STROKOVNA ŠOLA
+NAVODILA ZA IZDELAVO PISNIH NALOG
+Interno gradivo za srednješolce
+Avtorica: Eva Dobrič, mag. bibl., inf. in zal. štud.
+Ljubljana, oktober 2026
+
+2
+KAZALO VSEBINE
+1 UVOD .............................................................................................................. 3
+2 STRUKTURA PISNIH NALOG .................................................................. 4
+2.1 NASLOVNA STRAN .............................................................................................................. 4
+2.2 ZAHVALA .............................................................................................................................. 5
+2.3 POVZETEK ............................................................................................................................. 5
+2.4 KAZALA ................................................................................................................................. 6
+2.5 SEZNAM UPORABLJENIH KRATIC ................................................................................... 6
+2.6 GLAVNO BESEDILO ............................................................................................................. 6
+2.7 VIRI IN LITERATURA .......................................................................................................... 7
+2.8 PRILOGE ................................................................................................................................. 8
+3 OBLIKOVNO-TEHNIČNA NAVODILA PISNIH NALOG .................... 9
+4 NAVAJANJE VIROV IN LITERATURE NA KONCU ......................... 14
+4.1 ČLANEK V REVIJI............................................................................................................... 14
+4.2 KNJIGA ................................................................................................................................. 14
+4.3 SPLETNA STRAN ALI PDF DOKUMENT Z INTERNETA .............................................. 15
+4.4 NAVAJANJE VIRA OZ. SLIKE BREZ AVTORJA IN LETNICE ........................................... 15
+5 VIRI IN LITERATURA ............................................................................. 16
+PRILOGE............................................................................................................ 17
+
+3
+1 UVOD
+Pred vami je priročnik z navodili za izdelavo pisnih nalog, pravilno citiranje in navajanje virov.
+V prvem delu si boste ogledali, kako mora biti naloga sestavljena, sledijo pa preprosta oblikovna
+in tehnična navodila, ki jih morate upoštevati pri pisanju vaše naloge.
+
+4
+2 STRUKTURA PISNIH NALOG
+Sestavni deli pisne naloge so:
+• naslovna stran (glej Prilogo A);
+• zahvala (ni obvezni del);
+• povzetek in ključne besede
+• kazala;
+• seznam uporabljenih kratic (ni obvezni del);
+• glavno besedilo;
+• viri in literatura;
+• priloge.
+2.1 NASLOVNA STRAN
+Naslovna stran nima vidne številke strani (šteje se kot prva stran, vendar številka na njej ni
+izpisana). Elementi na naslovni strani si sledijo v naslednjem zaporedju od zgoraj navzdol:
+• logotip šole;
+• uradni naziv šole (sredinska poravnava, 14 pt);
+• naslov, podnaslov naloge (sredinska poravnava, velika pisava, 16 pt, krepko);
+• tip dokumenta (sredinska poravnava, 12 pt);
+• podatki o dijaku, izobraževalnem programu in mentorju (leva poravnava, 12 pt);
+• kraj, mesec in leto (sredinska poravnava, 12 pt).
+
+5
+2.2 ZAHVALA
+Zahvala, ki naj bo kratka in jedrnata, sledi naslovni strani, vendar ni obvezna sestavina pisnega
+dela. Napišite jo na spodnji del strani.
+2.3 POVZETEK
+Povzetek v nalogi predstavlja strnjen jedrnat prikaz celotne naloge, ki bralcu takoj pove, o čem
+delo govori in kaj so ključne ugotovitve. Praviloma obsega 150-250 besed. Naredite ga tako, da
+v enem odstavku odgovorite na štiri vprašanja. Najprej v enem stavku opišete namen in cilj
+naloge. Nato na kratko pojasnite, kako ste raziskovali oziroma katere metode ste uporabili. Sledi
+najpomembnejši del, kjer jasno izpostavite svoje glavne rezultate in ugotovitve. Na koncu
+dodate še sklepno misel o pomenu vašega dela, pod celoten odstavek pa zapišete tri do pet
+ključnih besed.
+Primer:
+Povzetek — Ta dokument predstavlja interno gradivo z navodili za izdelavo pisnih nalog za
+dijake smeri tehnik elektronskih komunikacij na Šolskem centru za pošto, ekonomijo in
+telekomunikacije Ljubljana. Namen priročnika je opredeliti strukturo, oblikovno-tehnična
+navodila za urejanje pisnih nalog ter pravilno navajanje in citiranje virov. V gradivu so
+podrobno opisani vsi obvezni deli naloge – od naslovne strani do prilog – ter natančna pravila
+glede tipografije, robov, poravnave besedila in oblikovanja preglednic, slik ter grafov. Poseben
+poudarek je namenjen navajanju virov in sestavljanju končnega seznama virov in literature po
+številčnem sistemu standarda IEEE. Priročnik služi kot praktično navodilo, ki dijakom omogoča
+enotno in tehnično ustrezno pripravo pisnih izdelkov ter uspešno izvedbo poklicne mature.
+Ključne besede — tehnik elektronskih komunikacij, pisne naloge, oblikovno-tehnična navodila,
+navajanje virov, IEEE standard.
+
+6
+2.4 KAZALA
+Lahko imamo več vrst kazal: vsebine, slik, preglednic, grafov, prilog.
+• Kazalo vsebine naj bo strukturirano tako, da bo jasno razvidno, kaj so poglavja in kaj
+podpoglavja. Vključuje naj navedbo številke strani posameznega poglavja oziroma
+podpoglavja.
+• Kazalo slik in/ali kazalo preglednic in/ali grafov naj vključuje naslove vseh v besedilo
+naloge vključenih slik oziroma preglednic, navedenih po njihovih zaporednih številkah.
+Če določena slika oziroma preglednica ni rezultat lastnega dela avtorja naloge, naj bo
+poleg naslova naveden še njen vir. V kazalih naj bodo navedene tudi številke strani, na
+katerih so posamezne slike oziroma preglednice.
+Kazalo vsebine je na svoji strani. Kazala slik, preglednic in grafov so na novi strani (lahko so
+vsi na isti strani, vendar ločeni od kazala vsebine).
+Naslovi kazal so levo poravnani z veliko pisavo in v krepkem tisku (12 pt). Številke strani
+morajo biti poravnane povsem ob desni rob strani. Med naslovom poglavja in številko se uporabi
+vodilne pike.
+Za samodejno izdelavo kazala vsebine na svoji samostojni strani morate med pisanjem vse
+naslove in podnaslove ustrezno označiti s stili (Naslov 1, Naslov 2, itd.), nato pa ga vstaviti
+preko zavihka Sklici.
+2.5 SEZNAM UPORABLJENIH KRATIC
+Če v besedilu uporabljate simbole ali kratice, ki se večkrat pojavljajo, naredite seznam le-teh,
+urejenih po abecednem vrstnem redu.
+2.6 GLAVNO BESEDILO
+Osrednji del pisne naloge je vsebinsko sestavljen iz treh delov:
+• Uvod (Kaj boste raziskovali?) – kjer opredelite področje in opišete problem, ki je
+predmet raziskave, predstavite namen, cilje in osnovne hipoteze, opredelite raziskovalne
+metode.
+
+7
+• Jedro (Kako ste raziskovali in kaj ste ugotovili) – je najobsežnejši in najpomembnejši
+del pisnega izdelka. Besedilo smiselno razdelite na več poglavij in podpoglavij. Prvi del
+je teoretičen, drugi pa raziskovalen oz. empiričen del.
+• Zaključek (Kaj vaše ugotovitve pomenijo?) – kjer ugotovite ali ste dosegli zastavljene
+cilje, potrdite ali ovržete hipoteze in povzamete ključne ugotovitve ter morda podate
+predloge za izboljšave nečesa v praksi.
+Pisna naloga mora (brez naslovnih strani, kazal, virov in prilog) obsegati 15-20 strani. Uvod
+in zaključek zajemata eno stran, ostali del obsega jedro naloge (glavno besedilo). Vsak glavni
+naslov je na svoji strani.
+2.7 VIRI IN LITERATURA
+Vsi viri, citirani in uporabljeni v besedilu, morajo biti vključeni v poglavje »Viri in literatura«,
+Navajanje literature med besedilom izvedete s številčnim sistemom v skladu s slogom IEEE [1]
+To storite v naslednjih korakih:
+1. korak: Izbira sloga IEEE
+Odprite zavihek Sklici v orodni vrstici zgoraj. Poiščite razdelek Citati in bibliografija. Na
+spustnem seznamu izberite način citiranja IEEE
+2. korak: Vstavljanje vira med pisanjem besedila
+Postavite kazalec miške v besedilom kjer želite navesti vir (običajno na konec stavka, tik pred
+piko). Dodajte nov vir. Na zavihku Sklici kliknite gumb Vstavi citat in nato izberite Dodaj nov
+vir. Izpolnite podatke o viru. V oknu najprej izberite Vrsto vira (na primer Knjiga, Članek v
+reviji ali Spletno mesto). Nato izpolnite prazna polja (Avtor, Naslov, Leto, URL) in klikni V
+redu. Preverite zapis v besedilu. Word bo v besedilo samodejno vstavil številko v oglatem
+oklepaju, na primer [1].
+3. korak: Ponovna uporaba istega vira
+Postavite kazalec miške na novo mesto v besedilu, kjer ponovno omenjate isti vir. Izberite
+shranjeni vir. Kliknite Vstavi citat in na seznamu, ki se odpre, preprosto kliknite na že vneseni
+vir. Word bo sam vstavil pravo številko.
+
+8
+4. korak: Izdelava končnega seznama virov (Viri in literatura)
+Pojdite na konec dokumenta - na zadnjo prazno stran svoje naloge. Vstavite seznam. Na zavihku
+Sklici kliknite gumb Bibliografija in izberi prvo ponujeno možnost (običajno piše Bibliografija
+ali Literatura). Posodobite seznam (v primeru sprememb). Če kasneje v besedilo dodate še
+kakšen nov vir, kliknite na končni seznam literature in zgoraj izberite Posodobi citate in
+bibliografijo.
+2.8 PRILOGE
+Priloge sodijo na sam konec naloge, takoj za seznamom virov in literature.
+Če imate v nalogi priloge, najprej ustvarite samostojno krovno stran. Na sredino te strani
+zapišite le besedo PRILOGE (krepko, velika pisava velikost 12 pt, brez številčenja). Takoj za
+tem naslovom pritisnite tipko Ctrl + Enter (Prelom strani), da skočite na naslednjo prazno stran.
+Ta stran služi kot čisti vizualni ločilec med nalogo in dodatki nalogi.
+Vsaka posamezna priloga se mora začeti na svoji novi, samostojni strani. Številčenje strani se
+ne ponastavi na 1, ampak teče neprekinjeno naprej do čisto zadnje strani naloge.
+• Ena priloga: Če imaš samo eno, na vrh strani na sredino napišeš Priloga (krepko).
+• Več prilog: Če je prilog več, jih po vrstnem redu označite z velikimi črkami abecede
+(Priloga A, Priloga B itd.).
+• Naslov priloge: Naslov na vrhu strani priloge zapišite na sredino in v dveh vrsticah (prva
+vrstica je krepka, druga pa ne krepka poševna).
+Primer na vrhu strani za prilogo:
+Priloga A
+Anketni vprašalnik o bralnih navadah dijakov
+
+9
+3 OBLIKOVNO-TEHNIČNA NAVODILA PISNIH NALOG
+• Velikost lista je format A4, bel papir in črne črke.
+• Robovi: Levi rob naj bo širok 3 cm, desni, zgornji in spodnji rob pa 2,5 cm.
+• Vrsta pisave in velikost črk: Times New Roman črne barve in velikosti 12 pt (pik).
+• Razdalja med vrsticami: 1,5.
+• Poravnava besedila: obojestranska.
+• Odstavki: ločeni s prazno vrstico.
+• Številčenje strani: zaporedno z arabskimi številkami na vrhu strani v desnem zgornjem
+kotu. Naslovna stran se šteje, vendar se ne označuje s številko.
+• Številčenje poglavij: Za zagotavljanje visoke preglednosti in sistematičnosti besedila
+vsa poglavja in podpoglavja označujemo dekadno z arabskimi številkami, ki jih med
+seboj ločimo s piko. Na koncu celotne številčne oznake (pred besedilom naslova) ne
+pišemo pike (npr. zapišemo 1.1, ne pa 1.1.). Velikost glavnega naslova je 14 pt, nadaljnji
+podnaslovi imajo velikost 12 pt.
+Besedila naloge ne členite več kot do tretje ravni podpoglavij.
+Zgledujte se po naslednjem prikazu, ki natančno določa stil pisave in velikost za vsako
+raven:
+1 NASLOV POGLAVJA PRVE RAVNI
+1.1 NASLOV PODPOGLAVJA DRUGE RAVNI
+1.1.1 Naslov podpoglavja tretje ravni
+
+10
+Preglednice in slike oz. grafe številčite ločeno, v besedilu naloge pa se morate nanje vedno
+sklicevati (npr. »kot je prikazano na Sliki 5«, »kot je razvidno iz Grafa 3«, »kot prikazuje
+Preglednica 2« itd.). Vedno najprej vstavite prikaz (preglednica, slika, graf), nato pa pod njim
+opis danega prikaza z ustreznim sklicevanjem.
+• Preglednice: imajo levo poravnavo in velikost pisave 12 pt. Naslov preglednice
+napišete nad tabelo krepko, Vir zapišite kot sklic na vir v oglatem oklepaju.
+Primer:
+Preglednica 1: Primerjava lastnosti najpogostejših prenosnih medijev v
+telekomunikacijah [8].
+Prenosni medij Največja hitrost
+prenosa
+Največji
+doseg
+Odpornost proti
+motnjam Glavna uporaba
+Sukana parica (UTP
+Cat 6) 10 Gb/s 100 m Nizka do srednja Lokalna omrežja
+(LAN)
+Koaksialni kabel 1–10 Gb/s 500 m Srednja do visoka Kabelska TV in
+internet
+Optično vlakno 100+ Gb/s Več kot 40
+km Popolna (odporno) Hrbtenična omrežja,
+FTTH
+Brezžični prenos (Wi-
+Fi 6) 9,6 Gb/s 30–50 m Nizka (ovire) Mobilne naprave
+V tabelah vse podatke, prikazane v številski obliki, poravnate na desno stran in z enakim
+številom decimalnih mest. S tako poravnavo so v posameznih stolpcih tabele že na prvi pogled
+vidne razlike v redu velikosti.
+• Slike: imajo sredinsko poravnavo in velikost pisave 12 pt. Naslov slike napišete pod
+sliko. Vir zapišite kot sklic na vir v oglatem oklepaju.
+
+11
+Primer:
+Slika 1: Model kakovostne šolske knjižnice [8].
+
+12
+• Grafi: imajo sredinsko poravnavo in velikost pisave 12 pt. Naslov grafa napišite pod
+grafom v krepki pisavi. Vir zapišite kot sklic na vir v oglatem oklepaju.
+Primer:
+Graf 3: Jasnost navodil za delo po mnenju dijakov (N=26) [2]
+• Alineje: V celotnem besedilu uporabljajte enotne in dosledne oznake (npr. le pike • ali
+le črtice –). Različnih simbolov v istem dokumentu ne mešajte. Pike ali črtice
+uporabljajte za sezname, kjer vrstni red ni pomemben. Številke ali črke (1., 2. ali a), b))
+uporabljajte za razvrščanje. Če znotraj alineje odprete nov podseznam, uporabite
+podrejen simbol.
+• Programske kode: po pravilih IEEE, mora biti koda jasno ločena od ostalega besedila,
+berljiva in pravilno označena. V besedilo jo umestite kot kratek izsek (do 15 vrstic) v
+pisavi Consolas ali Courier New (velikost 9–10 pt, razmik 1,0), nad njo dodate naslov
+(Programska koda 1: Opis oz. ime kode ) in jo prej omenite stavku, daljše programe pa
+prestavite v priloge.
+
+13
+Primer:
+Programska koda 1: Ocena kakovosti Wi-Fi signala (RSSI) v jeziku Python [10].
+rssi = int(input("Vnesi moč signala v dBm (npr. -65): "))
+if rssi >= -50:
+print("Odličen signal (polna hitrost prenosa).")
+elif rssi >= -70:
+print("Dober signal (stabilna povezava).")
+else:
+print("Šibek signal (možne prekinitve povezave).")
+
+14
+4 NAVAJANJE VIROV IN LITERATURE NA KONCU
+Ključna pravila za celoten seznam:
+• Vrstni red: Viri si sledijo strogo po vrstnem redu (od 1 naprej), kot so se prvič
+pojavili v vašem besedilu – ne po abecedi.
+• Ločila: Opazujte postavitev vejic in pik – naslov dela pod narekovaji se vedno
+zaključi z vejico znotraj narekovajev (npr. “Naslov prispevka,”).
+• Zamik: Med številko v oglatem oklepaju in začetkom besedila vstavite en
+tabulatorski preskok (Tab), da bodo vsi viri pod seboj lepo poravnani.
+4.1 ČLANEK V REVIJI
+Struktura: [Številka] Začetnica. Priimek, “Naslov članka,” Ime revije, vol. [letnik], no.
+[številka], str. [od-do], Leto.
+Primer:
+[1] D. Miklavčič, “Objavljanje rezultatov raziskav – pisanje člankov,” Elektrotehniški
+vestnik, vol. 77, no. 1, str. 75–84, 2010.
+4.2 KNJIGA
+Struktura: [Številka] Začetnica. Priimek, Naslov knjige. Kraj izdaje: Založba, Leto. [110]
+Primer:
+[2] S. Južnič, B. Markič in P. Južnič, Diplomska naloga: napotki za izdelavo. Ljubljana:
+Založba Amalietti & Amalietti, 1992. [110]
+
+15
+4.3 SPLETNA STRAN ALI PDF DOKUMENT Z INTERNETA
+Struktura: [Številka] Začetnica. Priimek (ali ime organizacije), “Naslov strani/dokumenta.”
+Dosegljivo: URL. [Dostopano: DD. MM. LLLL].
+Primer:
+[3] B. Murovec, “Napotki za pisanje diplomskih nalog in drugih tehničnih besedil.”
+Dosegljivo: http://uni-lj.si. [Dostopano: 19. 10. 2026].
+4.4 NAVAJANJE VIRA OZ. SLIKE BREZ AVTORJA IN LETNICE
+Struktura: Naslov slike ali spletne strani," Ime portala/spletnega mesta, [Spletna slika].
+Dosegljivo: URL. [Dostopano: DD. MM. LLLL].
+Primer:
+[4] "Omrežje 5G – priložnosti in tveganja," Telekom Slovenije, [Spletna slika]. Dosegljivo:
+https://www.telekom.si/tehnik/tehnologija/omrezje-5g-priloznosti-in-tveganja. [Dostopano: 06.
+11. 2026].
+
+16
+5 VIRI IN LITERATURA
+[1] IEEE, “IEEE Reference Guide,” Institute of Electrical and Electronics Engineers,
+Piscataway, NJ, USA, 2023. Dosegljivo: ieee.org. [Dostopano: 19. 10. 2026].
+[2] E. Dobrič, “Bibliopedagoško delo v šolski knjižnici: Primer knjižnice Šolskega centra
+za pošto, ekonomijo in telekomunikacije Ljubljana,” Pisna naloga za bibliotekarski izpit,
+Digitalna knjižnica Slovenije, 2025. Dosegljivo: dlib.si. [Dostopano: 19. 10. 2026].
+[3] R. Fekonja, “Knjižnično informacijsko znanje. Posodobitve pouka v osnovnošolski
+praksi.” Ljubljana, Slovenija: Zavod RS za šolstvo, 2014.
+[4] Knjižnica UL PEF, “Citiranje in navajanje virov po 7. verziji APA standardov,”
+Univerza v Ljubljani, Pedagoška fakulteta, 2020. Dosegljivo: uni-lj.si. [Dostopano: 19. 10.
+2026].
+[5] Narodna in univerzitetna knjižnica, “Navodila za pripravo, predstavitev in zagovor pisne
+naloge za bibliotekarski izpit za bibliotekarja,” 2025. Dosegljivo: uni-lj.si. [Dostopano: 19. 10.
+2026].
+[6] M. Steinbuch, “Knjižnično informacijsko znanje. Posodobitve pouka v gimnazijski
+praksi.” Ljubljana, Slovenija: Zavod RS za šolstvo, 2010.
+[7] P. Vilar in V. Novak Zabukovec, “Model kakovostne šolske knjižnice: zasnova in
+uresničevanje v praksi,” v Zbornik Pogled na šolo 21. stoletja v duhu kompetenc in pismenosti
+(T. Krapše, J. Bone, A. Polšak in S. Mršnik, ur.), str. 222–253, Ljubljana, Slovenija: Zavod RS
+za šolstvo, 2023. Dosegljivo: zrss.si. [Dostopano: 19. 10. 2026].
+[8] Univerza v Ljubljani, Fakulteta za elektrotehniko, “Wordova predloga za izdelavo
+zaključnih del.” Dosegljivo: https://uni-lj.si. [Dostopano: 19. 10. 2026].
+
+17
+PRILOGE
+
+18
+Priloga A
+Predloga za naslovno stran
+ŠOLSKI CENTER ZA POŠTO, EKONOMIJO IN TELEKOMUNIKACIJE
+LJUBLJANA
+SREDNJA TEHNIŠKA IN STROKOVNA ŠOLA
+NASLOV PISNE NALOGE
+Pisna naloga za 4. predmet poklicne mature
+Avtor: Ime in priimek avtorja pisne naloge
+Izobraževalni program: tehnik elektronskih komunikacij
+Mentor: Ime in priimek mentorja ter strokovni naziv
+Kraj, mesec leto

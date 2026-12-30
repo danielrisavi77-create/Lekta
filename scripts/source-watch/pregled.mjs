@@ -31,10 +31,15 @@ const PAGES_PER_KIND = 2;
 const readJson = (path) => JSON.parse(readFileSync(join(ROOT, path), 'utf8'));
 const EMPTY = { schemaVersion: PROPOSALS_VERSION, proposals: [], manual: [], rejectedIds: [] };
 
+/** Otisak dokumenta kakav je na webu; snimka moze biti samo njegov tekst. */
+const originalHash = (source) => source.original?.hash ?? source.snapshotHash;
+
 /** Snimka s diska istim citacem kao i svjezi dokument, inace bi usporedba mjerila citac. */
 async function readSnapshot(source, ctx) {
   const path = join(ROOT, source.snapshotPath);
   if (!existsSync(path)) return null;
+  // Tekst umjesto datoteke: vrstu dokumenta pamti registar, inace bi mrezna stranica izgledala kao nov oblik.
+  if (source.original) return { format: source.original.type, text: readFileSync(path, 'utf8').replace(/\f/g, '\n') };
   const html = /^\.html?$/.test(extname(path));
   return (await ctx.read({ input: { url: source.url, contentType: html ? 'text/html' : '', bytes: new Uint8Array(readFileSync(path)) } })).value;
 }
@@ -57,7 +62,7 @@ async function checkSource(source, ctx) {
   let format = null;
   if (result.kind === 'dohvaceno') {
     format = documentFormat(result.url, result.contentType, result.bytes);
-    if (sha256(result.bytes) !== source.snapshotHash) {
+    if (sha256(result.bytes) !== originalHash(source)) {
       const { value, reason } = await ctx.read({ input: result });
       if (value) [fresh, snapshot] = [value, await readSnapshot(source, ctx)];
       // Datoteka koja se ne moze obraditi nije dokaz promjene; ide na rucni pregled.
@@ -65,7 +70,7 @@ async function checkSource(source, ctx) {
     }
   }
   const verdict = compareSource({
-    result, snapshotHash: source.snapshotHash, knownSha: known?.sha, format, snapshotFormat: snapshot?.format,
+    result, snapshotHash: originalHash(source), knownSha: known?.sha, format, snapshotFormat: snapshot?.format,
     freshText: fresh?.text, snapshotText: snapshot?.text,
   });
   const status = result.kind === 'isto' && known ? known.status : verdict.status;
@@ -256,7 +261,7 @@ async function checkGuides(id, entry, sourceResults, ctx) {
   const links = Object.entries(ctx.next.pages).filter(([url]) => belongsTo(new URL(url).hostname, hosts)).flatMap(([, p]) => p.documents.filter((d) => d.kind === 'upute').map((d) => d.url));
   const { candidates, withheld } = await findGuides({ homepage: entry.homepage, hosts, get: ctx.get, read: ctx.read, sitemaps: ctx.sitemaps, links, pages: known, sites: own.map((s) => s.url) });
   const lost = sourceResults.filter((r) => r.facultyId === id && r.status === 'nestalo').map((r) => ctx.sourceById.get(r.id));
-  const gone = await Promise.all(lost.map(async (s) => ({ id: s.id, snapshotHash: s.snapshotHash, snapshot: (await readSnapshot(s, ctx))?.text, rules: ctx.rules.get(s.id) ?? [] })));
+  const gone = await Promise.all(lost.map(async (s) => ({ id: s.id, snapshotHash: originalHash(s), snapshot: (await readSnapshot(s, ctx))?.text, rules: ctx.rules.get(s.id) ?? [] })));
   const { state, guides, waiting } = await judgeGuides({ candidates, known: ctx.state.guides ?? {}, accepted: ctx.accepted.guides ?? {}, registered: ctx.sourceKeys, hashes: ctx.sourceHashes, gone, get: ctx.get, read: ctx.read });
   Object.assign(ctx.next.guides, state);
   return { guides: guides.map((g) => ({ facultyId: id, ...g })), withheld: withheld.size, waiting };
@@ -278,7 +283,7 @@ export async function runWatch({ get, today, pages, state, accepted = state, pre
   const ctx = {
     get, read: reader.read, ocr, today, state, accepted, next, previous, rules, facultyOf, explore: forced, years: targetYears(today),
     hostsOf: (id) => [...hosts.get(id)], sourceUrls: new Set(sources.map((s) => s.url)),
-    sitemaps, sourceById: new Map(sources.map((s) => [s.id, s])), sourceKeys: new Set(sources.map((s) => pageKey(s.url))), sourceHashes: new Set(sources.map((s) => s.snapshotHash)),
+    sitemaps, sourceById: new Map(sources.map((s) => [s.id, s])), sourceKeys: new Set(sources.map((s) => pageKey(s.url))), sourceHashes: new Set(sources.map(originalHash)),
   };
   let done = 0;
   const [sourceResults, facultyResults] = await Promise.all([

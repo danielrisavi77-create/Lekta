@@ -1,0 +1,320 @@
+maj : 02/01/2024
+– 2, avenue du Professeur Léon Bernard – CS 34317 –35043 Rennes Cedex
+SOMMAIRE
+REDACTION ET PRESENTATION DE LA THESE D’EXERCICE
+En général ........................................................................................................................................ 2
+Le papier ........................................................................................................................................... 2
+Format et présentation ..................................................................................................................... 2
+Photographies, graphiques, tableaux, diagrammes, cartes............................................................ 2
+Titre de la thèse - Couverture .......................................................................................................... 3
+Engagements ................................................................................................................................... 3
+Remerciements – Dédicaces ........................................................................................................... 3
+Notes................................................................................................................................................. 3
+ Les références bibliographiques ................................................................................................ 4
+• Exemples de présentation de références .......................................................................... 4
+• Livres et autres monographies .......................................................................................... 5
+• Autres documents publiés.................................................................................................. 6
+• Documents non publiés ..................................................................................................... 7
+• Documents électroniques .................................................................................................. 7
+Table des matières ........................................................................................................................... 8
+Numérotation des pages .................................................................................................................. 8
+PRESENTATION DU 1ER EXEMPLAIRE DE THESE à déposer 1 mois et demi avant la date de
+soutenance ....................................................................................................................................... 9
+PRESENTATION DES EXEMPLAIRES DEFINITIFS ..................................................................... 9
+CHRONOLOGIE DE LA MISE EN PAGE DEFINITIVE .................................................................. 9
+D’UNE THESE.................................................................................................................................. 9
+RESERVATION SALLE DE THESE .............................................................................................. 10
+
+2
+REDACTION ET PRESENTATION DE LA THESE d’EXERCICE
+En général
+Votre thèse devra adopter un format « article » (voir instructions générales). Si votre thèse est déjà publiée ou soumise
+pour publication, vous pouvez le présenter dans son format final avant mise en forme par l’éditeur (format qui est
+également celui pour le dépôt sur l’entrepôt HAL). Si votre thèse n’est pas encore publiée, elle doit néanmoins respecter le
+format habituel d’un article publiable dans une revue. Si vous visez une publication dans une revue ayant des normes
+inhabituelles de publication, il faut prévenir votre directeur et votre président de jury et probablement joindre les
+recommandations en annexe à votre thèse.
+Le papier
+Son opacité est primordiale. Utilisez tout papier blanc de bonne qualité et assurez-vous que la frappe sur la page suivante
+n'apparaît pas au travers. Tout gramme inférieur au gramme d'usage courant (80 g) doit être évité.
+Format et présentation
+Le format imposé pour le texte et recommandé pour les illustrations est le format A4 (210 x 297 mm)
+Pour permettre une bonne lecture, il est indispensable :
+Que le texte soit justifié : les lignes seront toutes de la même longueur pour permettre des marges régulières.
+De choisir un caractère de bonne lisibilité d’une taille suffisante : jamais inférieur à 10
+D’utiliser la police Garamond, Colibri, Arial ou Times New Roman classiquement recommandées dans les périodiques
+De taper le texte avec un interligne à 1.5
+De laisser une marge de 2,5 cm à gauche et à droite, 1,5cm minimum en haut, 2cm minimum en bas pour permettre une
+bonne reliure et une bonne reprographie.
+Le fait d’utiliser un recto ou un recto-verso est laissé à l’appréciation du candidat.
+Photographies, graphiques, tableaux, diagrammes, cartes
+La couleur est acceptée
+Les tableaux doivent être lisibles et légendés
+Dans toute la mesure du possible, les documents photographiques devraient être nettement contrastés.
+Les photos, les cartes, tableaux, graphiques, etc surdimensionnés doivent être évités.
+Le surdimensionnement complique considérablement la reprographie. Si vous ne pouvez l'éviter, en procédant
+par exemple à une réduction par photocopie, veuillez à ce que ce type de document soit parfaitement plié.
+Soyez économes dans le nombre de tableaux et figures, la plupart des revues en limitent le nombre pour un
+article original. Respectez autant que possible cette consigne (souvent < 5 tableaux et figures)
+Toutes les abréviations utilisées dans le tableau doivent être explicitées en légende du tableau ou de la figure.
+Les légendes dans le tableau suivent en général une règle d’appels spécifiques selon la revue ciblée
+En l’absence de revue ciblée, numérotée en superscript les références dans le tableau et en légende.
+
+3
+Titre de la thèse - Couverture
+Votre travail sera d'autant mieux diffusé s’il est aisément repéré. Il est donc important que la page de TITRE et le
+titre en particulier apportent une information pertinente et d'accès facile. Indiquez clairement sur la couverture et
+la page de titre le nom de l'Université, celui du département d'UFR où est soutenue la thèse et la spécialité de
+celle-ci. Mentionnez de même les noms des membres du jury et du directeur de thèse ainsi que de la date de
+soutenance.
+Vérifiez également qu'il n'y a pas de confusion possible entre les nom et prénom de l'auteur. Le prénom sera
+tapé TOUJOURS en minuscules et avant le nom de famille qui sera TOUJOURS en majuscule.
+Pour les femmes mariées, merci d’indiquer votre nom de naissance que vous pourrez faire suivre de votre nom
+d’épouse. (Prénom Nom – Nom d’épouse)
+Dans la mesure du possible, efforcez-vous de substituer aux symboles, écritures non latines, leur traduction en
+clair.
+Pour la couverture il faut strictement se conformer au modèle joint (cf page N°8)
+Engagements
+Deux documents sont demandés aux étudiants (voire intructions) :
+Un engagement sur l’honneur de non plagiat à insérer avant les remerciements
+Une déclaration des conflits d’intérêt à insérer à la suite
+Remerciements – Dédicaces
+Ils seront disposés sur la page suivant la page de déclarations des conflits d’intérêt
+Ils suivent un ordre précis : tout d’abord le Président de thèse, puis les assesseurs professeurs puis les
+assesseurs non professeurs et le directeur de thèse. Pour chacun il faut rappeler les titres (docteur, professeur).
+Pour les professeurs des autres universités, il faut préciser leur université de rattachement.
+Note d’information sur les dédicaces personnelles de thèses :
+Il est laissé à l’appréciation de l’étudiant de remercier sa famille, ses amis, ses collègues, les patients etc.…
+Cependant, nous vous conseillons de rester sobre et bref dans vos dédicaces personnelles.
+Ces dédicaces suivent les remerciements aux membres du jury.
+Notes
+Les notes doivent être placées en bas de page ou en fin de chapitre. Vous éviterez surtout de les regrouper en
+fin de volume. Les notes de bas de page ne doivent contenir aucun contenu essentiel à la compréhension du
+propos mais peuvent permettre de clarifier un point. Le lecteur doit avoir le choix de lire ou ne pas lire une note
+de bas de page. Les notes de bas de pages ne doivent pas contenir de citation de bibliographie.
+
+4
+ Les références bibliographiques
+Si la thèse est déjà publiée ou soumise pour expertise (avec trace de la soumission), la norme de référence
+bibliographique de la revue de publication s’applique. Dans tous les autres cas et par défaut, elles doivent être
+conformes aux "Exigences uniformes pour les manuscrits présentés aux revus biomédicales" (style de
+Vancouver).
+Numéroter les références dans l'ordre de mention dans le texte et identifier les dans le texte, les tableaux et les
+légendes des illustrations, en chiffres arabes entre parenthèses.
+Les références qui n'apparaissent que dans les tableaux ou les légendes doivent être numérotées conformément
+à un ordre établi par la première identification, dans le texte, du tableau ou de l'illustration en question.
+Utiliser les formulations des exemples qui suivent, et qui reposent, avec de légères modifications, sur les
+formulations de la NLM dans l'Index Medicus. Les titres des revues doivent être abrégés conformément à l'usage
+de l'Index Medicus. Consulter la List of Journals Indexed in Index Medicus, publiée annuellement en numéro
+spécial par la bibliothèque et reproduite dans le numéro de janvier de l'Index Medicus. On peut aussi l'obtenir sur
+le site web de la bibliothèque http://www.nlm.nih.gov. Les références doivent être vérifiées par les auteurs
+d'après les documents originaux.
+Exemples de présentation de références
+Veuillez noter que tout est important : les espaces ou l’absence d’espace, la répétition ou non des premiers
+chiffres des numéros de pages, la mention ou pas du volume du numéro, l’abréviation sans point du prénom,
+l’absence de majuscule sur le nom après la première lettre, l’absence d’italique etc... Même si vous utiliser un
+logiciel, vous devez vérifier que la mise en page finale est correcte et correspond aux règles attendues.
+Articles dans des revues
+• Article normal
+Six auteurs au plus :
+Vega KJ, Pina I, Krevsky B. Heart transplantation is associated with an increased risk for
+pancreatobiliary disease. Ann Intern Med 1996;124:980-3.
+Plus de six auteurs :
+Parkin DM, Clayton D, Black RJ, Masuyer E, Friedl HP, Ivanov E, et al. Childhood leukaemia in Europe
+after Chernobyl: 5 year follow-up. Br J Cancer 1996;73:1006-12.
+• Organisme en tant qu'auteur
+The Cardiac Society of Australia and New Zealand. Clinical exercise stress testing. Safety and
+performance guidelines. Med J Aust 1996;164:282-4.
+• Auteur anonyme
+Cancer in South Africa [éditorial]. S Afr Med J 1994;84:15.
+• Article dans une autre langue que l'anglais [Note : La NLM traduit le titre en anglais, ajoute la
+traduction entre crochets et un code de langue.]
+Ryder TE, Haukeland EA, Solhaug JH. Bilateral infrapatellar seneruptur hos tidligere frisk kvinne. Tidsskr
+Nor Laegeforen 1996;116:41-2.
+• Volume avec supplément
+
+5
+Shen HM, Zhang QF. Risk assessment of nickel carcinogenicity and occupational lung cancer. Environ
+Health Perspect 1994;102 Suppl 1:275-82.
+• Numéro avec supplément
+Payne DK, Sullivan MD, Massie MJ. Women's psychological reactions to breast cancer. Semin Oncol
+1996;23(1 Suppl 2):89-97.
+• Volume et partie
+Ozben T, Nacitarhan S, Tuncer N. Plasma and urine sialic acid in non-insulin dependent diabetes
+mellitus. Ann Clin Biochem 1995;32(Pt 3):303-6.
+• Numéro et partie
+Poole GH, Mills SM, One hundred consecutive cases of flap lacerations of the leg in ageing patients. N Z
+Med J 1994;107(986 Pt 1):377-8.
+• Numéro sans volume
+Turan, I, Wredmark T, Fellander-Tsai L. Arthroscopic ankle arthrodesis in rheumatoid arthritis. Clin
+Orthop 1995;(320):110-4.
+• Ni numéro ni volume
+Browell DA, Lennard TW. Immunologic status of the cancer patient and the effects of blood transfusion
+on antitumor responses. Curr Opin Gen Surg 1993:325-33.
+• Pagination en chiffres romains
+Fisher GA, Sikic BI. Drug resistance in clinical oncology and hematology. Introduction. Hematol Oncol
+Clin North Am 1995 Apr;9(2):xi-xii.
+• Type d'article indiqué au besoin (le plus souvent ce n’est pas nécessaire)
+Enzensberger W, Fischer PA. Metronome in Parkinson's disease [letter]. Lancet 1996;347:1337.
+• Clement J, De Bock R. Hematological complications of hantavirus nephropathy (HVN) [résumé].
+Kidney Int 1992;42:1285.
+•
+Livres et autres monographies
+• Auteurs à titre personnel
+Ringsven MK, Bond D. Gerontology and leadership skills for nurses. 2e éd. Albany (NY): Delmar
+Publishers; 1996.
+• Rédacteurs ou compilateurs en tant qu'auteurs
+Norman IJ, Redfern SJ, rédacteurs. Mental health care for elderly people. New York: Churchill
+Livingstone; 1996.
+• Organisme en tant qu'auteur et éditeur
+Institute of Medicine (US). Looking at the future of the Medicaid program. Washington: The Institute;
+1992.
+• Chapitre d'un livre
+
+6
+Phillips SJ, Whisnant JP. Hypertension and stroke. Dans : Laragh JH, Brenner BM, rédacteurs.
+Hypertension: pathophysiology, diagnosis, and management. 2e éd. New York: Raven Press; 1995. p.
+465-78.
+• Compte rendu d'une conférence
+Kimura J, Shibasaki H, rédacteurs. Recent advances in clinical neurophysiology. Proceedings of the 10th
+International Congress of EMG and Clinical Neurophysiology; 15 au 19 oct. 1995; Kyoto, Japon.
+Amsterdam: Elsevier; 1996.
+• Communication à une conférence
+Bengtsson S, Solheim BG. Enforcement of data protection, privacy and security in medical informatics.
+Dans : Lun KC, Degoulet P, Piemme TE, Reinhoff O, rédacteurs. MEDINFO 92. Proceedings of the 7th
+World Congress on Medical Informatics; 6 au 12 sept. 1992; Genève, Suisse, Amsterdam: North-
+Holland; 1992. p. 1561-5.
+• Rapport scientifique ou technique
+Publié par un organisme de financement ou de commandite :
+Smith P, Golladay K. Payment for durable medical equipment billed during skilled nursing facility stays.
+Final report. Dallas (TX): Department of Health and Human Services (É.-U.), Office of Evaluation and
+Inspections; oct. 1994. Rapport no : HHSIGOEI69200860.
+Publié par l'organisme d'exécution :
+Field MJ, Tranquada RE, Feasley JC, rédacteurs. Health services research: work force and educational
+issues. Washington: National Academy Press; 1995. Contrat no : AHCPR282942008. Commandité par
+l'Agency for Health Care Policy and Research.
+• Thèse
+Kaplan SJ. Post-hospital home health care: the elderly's access and utilization [thèse]. St. Louis (MO):
+Washington Univ.; 1995.
+• Brevet
+Larsen CE, Trip R, Johnson CR, inventeurs; Novoste Corporation, cessionnaire. Methods for procedures
+related to the electrophysiology of the heart. Brevet É.-U. 5,529,067. 25 juin 1995.
+Autres documents publiés
+• Article de journal
+Lee G. Hospitalizations tied to ozone pollution: study estimates 50,000 admissions annually. The
+Washington Post 21 juin 1996;sect. A:3 (col. 5).
+• Matériel audiovisuel
+HIV+/AIDS: the facts and the future [vidéocassette]. St. Louis (MO) : Mosby-Year Book; 1995.
+• Document juridique
+Droit public
+Preventive Health Ammendments of 1993; Pub. L. No. 103-183, 107 Stat. 2226 (14 déc. 1993).
+Projet de loi non promulgué :
+Medical Records Confidentiality Act of 1995, S. 1360, 104e Cong., 1ère sess. (1995).
+
+7
+Code de règlements fédéraux : Informed Consent, 42 C.F.R. Sect. 441.257 (1995).
+Audience :
+Increased Drug Abuse: The Impact on the Nation's Emergency Rooms; Hearings Before the Subcomm.
+on Human Resources and Intergovernmental Relations of the House Comm. on Government Operations,
+103e Cong., 1ère sess. (26 mai 1993).
+• Carte
+Caroline du Nord. Tuberculosis rates per 100 000 population, 1990 [carte démographique]. Raleigh:
+North Carolina Dept. of Environment, Health, and Natural Resources, Div. of Epidemiology; 1991.
+• Livre de la bible
+La Sainte bible. Version King James. Grand Rapids (MI): Zondervan Publishing House; 1995. Ruth 3:1-
+18.
+• Dictionnaire et ouvrages de référence semblables
+Stedman's medical dictionary. 26e éd. Baltimore: Williams & Wilkins; 1995. Apraxia; p. 119-20.
+• Oeuvres classiques
+The Winter's Tale: acte 5, scène 1, vers. 13-16. The complete works of William Shakespeare. Londres:
+Rex; 1973.
+Documents non publiés (à éviter)
+• Sous presse [Note : La NLM préfère «à venir» parce que ce ne sont pas tous les documents qui sont
+imprimés.]
+Leshner AI. Molecular mechanisms of cocaine addiction. N Engl J Med. Sous presse 1996.
+Documents électroniques
+• Article de journal en format électronique
+Morse SS. Factors in the emergence of infectious diseases. Emerg Infect Dis [série en direct] jan à mars
+1995 [cité le 5 juin 1996];1(1):[24 écrans]. Disponible : URL: http://www.cdc.gov/ncidod/EID/eid.htm
+• Monographie en format électronique
+CDI, clinical dermatology illustrated [monographie sur DOC]. Reeves JRT, Malbach H. CMEA Multimedia
+Group, producteurs. 2e éd. Version 2.0. San Diego: CMEA; 1995.
+• Fichier informatique
+Hemodynamics III: the ups and downs of hemodynamics [programme informatique]. Version 2.2. Orlando (FL): Computerized
+Educational Systems; 1993.
+
+8
+Table des matières
+Elle est constituée par :
+- la liste des titres des chapitres (divisions et subdivisions avec leur numéro), accompagnée de leur pagination ;
+- la liste des documents annexés à la thèse placée à la fin de la table des matières
+- la liste des illustrations avec leur titre et les numéros de page correspondants.
+Numérotation des pages
+Chaque page de votre manuscrit doit être numérotée.
+La pagination est continue ; elle commence en page 1 (page de TITRE) et s'achève en dernière page.
+(pagination du sommaire également). Seul le permis d’imprimer n’est pas à numéroter.
+Les numéros sont placés en bas et au droite de la page.
+
+9
+PRESENTATION DU 1ER EXEMPLAIRE DE THESE à déposer 1 mois et demi avant la date de soutenance
+Le premier exemplaire doit être présenté obligatoirement sous chemise cartonnée relié ou maintenu par
+une baguette ou des spirales et comprendre :
+Le permis d’imprimer ne sera signé que si cet exemplaire est présenté comme suit :
+• Page de garde (obligatoire) cf modèle
+• Couverture recto-verso (complétée - obligatoire)
+• Liste des PU-PH – MCU (obligatoire)
+• Remerciements (conseillé)
+• Table des matières (conseillé)
+• Le corps de la thèse (obligatoire)
+• La conclusion (obligatoire)
+• La bibliographie (conseillé)
+Des modifications pourront être apportées avant l’impression des thèses définitives.
+PRESENTATION DES EXEMPLAIRES DEFINITIFS
+La thèse doit être présentée obligatoirement sous chemise cartonnée couleur crème thermocollée en suivant la
+chronologie indiquée. Vous avez la possibilité de faire appel au service de la reprographie du campus de
+Villejean ( 02.23.23.44.48)
+CHRONOLOGIE DE LA MISE EN PAGE DEFINITIVE
+D’UNE THESE
+- page de couverture cartonnée (thermocollée) (couleur crème)
+- page de TITRE (identique à la couverture, début de la numérotation)
+- liste des professeurs (PU-PH et MCU PH) (liste de l’année en cours, dernière mise à jour)
+- Remerciements- Dédicaces
+- table des matières
+- Liste des documents annexés
+- Liste des illustrations
+- Introduction de contextualisation pour le jury
+- corps du manuscrit sous forme d’un article avec :
+Introduction/objectifs
+Matériels et Méthodes
+Résultats
+Discussion
+Conclusion
+-permis d’imprimer (ne pas numéroter cette page)
+- références bibliographiques (numéroter les références)
+- glossaire (si nécessaire ; explication des abréviations)
+- annexes (si nécessaire)
+
+10
+- cesser la numérotation des pages.
+- Verso de la couverture de thèse cartonné : à compléter
+( résumé en Français - celui en Anglais est facultatif (1000 caractères espaces compris) )
+RESERVATION SALLE DE THESE
+Prendre contact avec la scolarité 3ème cycle
+Isabelle PORCON (MG) – 02.23.23.51.97
+Sabrina JONIN (Spécialités) – 02.23.23.71.50
+Plages horaires de la salle des thèses (durée 90mn)
+horaires (9h30 – 11h)
+(11h-12h30)
+(14h30-16h)
+(16h-17h30)
+(17h30-19h)
+LUNDI x x
+MARDI x x
+MERCREDI x x
+JEUDI x x
+VENDREDI x x
+Calendrier de soutenance
+*Entre le 2 novembre et le 31 octobre de l’année d’inscription (sauf durant les
+vacances de Noël, de Printemps – et les mois de juillet, aout, septembre)
+*(exemple : une personne inscrite administrativement en 2016-2017, peut soutenir sa thèse jusqu’au
+31 octobre 2017).

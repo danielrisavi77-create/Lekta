@@ -1,0 +1,2224 @@
+{
+ "zemlja": "CZ",
+ "inacica": 3,
+ "dokumenti": [
+  {
+   "id": "cz-moravska-vysoka-skola-olomouc-sve",
+   "naziv": "Moravská Vysoká Skola Olomouc",
+   "url": "https://www.mvso.cz/files/smernice-pro-zaverecne-prace-mvso-2024.pdf",
+   "naslov": "smernice-pro-zaverecne-prace-mvso-2024.pdf",
+   "sha256": "ade4ab8d76049c3548b3eb4fdacd9f218c61097a8c85b5fb301d57a4ced2f913",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "cz-upce-sve",
+   "naziv": "UPCE",
+   "url": "https://www.upce.cz/vazba-zaverecnych-praci",
+   "naslov": "Vazba závěrečných prací | Univerzita Pardubice",
+   "sha256": "fd0efd80e055cc86e45f230adfe7b13dce8b761101f4c4d2ad580d4324faa540",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "cz-upce-ff",
+   "naziv": "Fakulta filozofická",
+   "url": "https://ff.upce.cz/uhv/Kvalifika%C4%8Dn%C3%AD%20pr%C3%A1ce",
+   "naslov": "Kvalifikační práce | Univerzita Pardubice",
+   "sha256": "d9135af398e27b32b7876514a812e0a94726176f4a2a407b4a39d19e4f899c52",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "cz-upce-fr",
+   "naziv": "Fakulta restaurování",
+   "url": "https://fr.upce.cz/sites/default/files/global/2026-07/7210/Organizacni%20pokyny%20a%20formalni%20uprava%20bakalarske%20prace%20_2023_136937.pdf",
+   "naslov": "Organizační pokyny a formální úprava bakalářské práce platné od AR 2023/2024 - pdf",
+   "sha256": "3840867aade98df9ca3953bca2b8bd082071c7325d2bf1ffeeeed6e7a19c1c44",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Detailnější formátování textu: Písmo ve stylu \"Normální\" se doporučuje jedenáctibodové (11 pt",
+     "mjesto": "stranica 4"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "\"Normální\" se doporučuje jedenáctibodové (11 pt) se standardní vzdáleností mezi řádky (řádkování 1,5",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "Doporučuje se Times New Roman",
+      "mjesto": "stranica 4",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "Arial",
+      "mjesto": "stranica 4",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "cz-univerzita-karlova-v-praze-ff",
+   "naziv": "Filozofická fakulta",
+   "url": "https://www.ff.cuni.cz/studium/bakalarske-a-magisterske-studium/uspesne-dokonceni-studia/zaverecne-prace/metodicke-pokyny-doporucena-formalni-uprava-zaverecne-kvalifikacni-prace/",
+   "naslov": "Metodické pokyny – doporučená formální úprava závěrečné kvalifikační práce | Filozofická fakulta Univerzity Karlovy",
+   "sha256": "9f60a62eddeb76aad5083a446211350de3dd01954860b44153f8e11bbd91f923",
+   "pravila": {
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2,
+      "lijevo": 3.5,
+      "desno": 1.5
+     },
+     "citat": "Doporučené hodnoty okrajů stránky: nahoře 25 mm, dole 20 mm, vlevo 35 mm, vpravo 15 mm",
+     "mjesto": "odlomak 68"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "cz-univerzita-karlova-v-praze-ff",
+   "naziv": "Filozofická fakulta",
+   "url": "https://www.ff.cuni.cz/studium/bakalarske-a-magisterske-studium/uspesne-dokonceni-studia/zaverecne-prace/metodicke-pokyny-doporucena-formalni-uprava-zaverecne-kvalifikacni-prace/?view=full",
+   "naslov": "Metodické pokyny – doporučená formální úprava závěrečné kvalifikační práce | Filozofická fakulta Univerzity Karlovy",
+   "sha256": "72a056621d41d17c093b01f00b7d6ce9bda4b8ed57b3b4a37e04d1f1bc4d2fd1",
+   "pravila": {
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2,
+      "lijevo": 3.5,
+      "desno": 1.5
+     },
+     "citat": "Doporučené hodnoty okrajů stránky: nahoře 25 mm, dole 20 mm, vlevo 35 mm, vpravo 15 mm",
+     "mjesto": "odlomak 68"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "cz-univerzita-karlova-v-praze-ff",
+   "naziv": "Filozofická fakulta",
+   "url": "https://www.ff.cuni.cz/studium/bakalarske-a-magisterske-studium/uspesne-dokonceni-studia/zaverecne-prace/metodicke-pokyny-doporucena-formalni-uprava-zaverecne-kvalifikacni-prace/?print=pdf",
+   "naslov": "Metodické pokyny – doporučená formální úprava závěrečné kvalifikační práce | Filozofická fakulta Univerzity Karlovy",
+   "sha256": "3b4fdc46831e67982de0b9b08780aae38f68f69abd8932d9e32b2539b5b01895",
+   "pravila": {
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2,
+      "lijevo": 3.5,
+      "desno": 1.5
+     },
+     "citat": "Doporučené hodnoty okrajů stránky: nahoře 25 mm, dole 20 mm, vlevo 35 mm, vpravo 15 mm",
+     "mjesto": "odlomak 68"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "cz-univerzita-karlova-v-praze-ff",
+   "naziv": "Filozofická fakulta",
+   "url": "https://www.ff.cuni.cz/studium/bakalarske-a-magisterske-studium/uspesne-dokonceni-studia/zaverecne-prace/metodicke-pokyny-doporucena-formalni-uprava-zaverecne-kvalifikacni-prace/?view=mobile",
+   "naslov": "Metodické pokyny – doporučená formální úprava závěrečné kvalifikační práce | Filozofická fakulta Univerzity Karlovy",
+   "sha256": "0322af6509f8c38668d1b4275cbebc4fd670b857659d1cb869b6b8bab05d6251",
+   "pravila": {
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2,
+      "lijevo": 3.5,
+      "desno": 1.5
+     },
+     "citat": "Doporučené hodnoty okrajů stránky: nahoře 25 mm, dole 20 mm, vlevo 35 mm, vpravo 15 mm",
+     "mjesto": "odlomak 68"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "cz-univerzita-karlova-v-praze-ff",
+   "naziv": "Filozofická fakulta",
+   "url": "https://www.ff.cuni.cz/studium/bakalarske-a-magisterske-studium/uspesne-dokonceni-studia/zaverecne-prace/metodicke-pokyny-doporucena-formalni-uprava-zaverecne-kvalifikacni-prace/?print=pdf&view=full",
+   "naslov": "Metodické pokyny – doporučená formální úprava závěrečné kvalifikační práce | Filozofická fakulta Univerzity Karlovy",
+   "sha256": "f44644980ed49b89da5a624d6786a91243f976c8a4ac72b11013b47774faf63b",
+   "pravila": {
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2,
+      "lijevo": 3.5,
+      "desno": 1.5
+     },
+     "citat": "Doporučené hodnoty okrajů stránky: nahoře 25 mm, dole 20 mm, vlevo 35 mm, vpravo 15 mm",
+     "mjesto": "odlomak 68"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "cz-univerzita-karlova-v-praze-ftvs",
+   "naziv": "Fakulta tělesné výchovy a sportu",
+   "url": "https://www.ftvs.cuni.cz/en/students/international-students/administration-regulations-and-rules/bachelors-and-masters-thesis-process-requirements-and-submission",
+   "naslov": "Bachelor’s and Master’s Thesis: Process, Requirements, and Submission | FTVS UK",
+   "sha256": "386c5c5f1453d091b7c0dec63c4b67825970ea7366ee0a7982e49f556b745824",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Font: Times New Roman",
+     "mjesto": "odlomak 162",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Font: Times New Roman, 12",
+     "mjesto": "odlomak 162",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Line spacing: 1.5",
+     "mjesto": "odlomak 163",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "cz-univerzita-karlova-v-praze-natur",
+   "naziv": "Přírodovědecká fakulta",
+   "url": "https://natur.cuni.cz/geologie/ustavy-a-pracoviste/upsg/studium/pokyny-k-priprave-bakalarskych-a-diplomovych-praci",
+   "naslov": "Pokyny k přípravě bakalářských a diplomových prací | PřF UK",
+   "sha256": "cc063fc304788bf64769593180ffeb13194b9de95f3e619716b513c08ee976a9",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "cz-univerzita-karlova-v-praze-natur",
+   "naziv": "Přírodovědecká fakulta",
+   "url": "https://natur.cuni.cz/fakulta/organizacni-struktura/organy-fakulty/dekan-a-kolegium/opatreni-dekana/opatreni-dekana-c-13-2023",
+   "naslov": "Opatření děkana č. 13/2023 | PřF UK",
+   "sha256": "475856aa0fe9f331afb24c0d5eeab993ffeffdbd82ebc986800a04b08fde4c89",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Doporučeným fontem je Times New Roman",
+     "mjesto": "odlomak 201",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "cz-univerzita-karlova-v-praze-pedf",
+   "naziv": "Pedagogická fakulta",
+   "url": "https://wwwmod.pedf.cuni.cz/udeska/files/opatreni_dekana/priloha__4_vzor_diplomove_prace_(english_version).docx",
+   "naslov": "Master's thesis",
+   "sha256": "ca31fbde9d16ea0cc4036a560e0ced4c0f8ff1094c3f8e2fa2b973c5202972b6",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "It is Times New Roman",
+     "mjesto": "odlomak 35",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "It is Times New Roman, font size 12",
+     "mjesto": "odlomak 35",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "prored": [
+     {
+      "vrijednost": 1.5,
+      "citat": "line spacing 1.5",
+      "mjesto": "odlomak 35",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 1.3,
+      "citat": "the style \"Note\" was created, based on \"Normal\", but with font size reduced to 10 pt and line spacing reduced to 1.3",
+      "mjesto": "odlomak 36",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "cz-univerzita-karlova-v-praze-pedf",
+   "naziv": "Pedagogická fakulta",
+   "url": "https://wwwmod.pedf.cuni.cz/udeska/files/opatreni_dekana/priloha_3__vzor_bakalarske_prace_(english_version).docx",
+   "naslov": "Bachelor’s thesis",
+   "sha256": "1521edbd68034890d2910528d4e1cfb2158a9949393d9b1d3c94ca4ff6cdf33a",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "It is Times New Roman",
+     "mjesto": "odlomak 35",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "It is Times New Roman, font size 12",
+     "mjesto": "odlomak 35",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "prored": [
+     {
+      "vrijednost": 1.5,
+      "citat": "line spacing 1.5",
+      "mjesto": "odlomak 35",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 1.3,
+      "citat": "the style \"Note\" was created, based on \"Normal\", but with font size reduced to 10 pt and line spacing reduced to 1.3",
+      "mjesto": "odlomak 36",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "cz-univerzita-karlova-v-praze-pedf",
+   "naziv": "Pedagogická fakulta",
+   "url": "https://wwwmod.pedf.cuni.cz/udeska/files/opatreni_dekana/priloha_2_vzor_diplomova_prace.docx",
+   "naslov": "vzor diplomové práce",
+   "sha256": "b22e3565f29328e3560d9b6f3688b2dfd871976afc846d81a7aaf031d91f285b",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Jde o písmo Times New Roman",
+     "mjesto": "odlomak 35",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Jde o písmo Times New Roman, velikost 12",
+     "mjesto": "odlomak 35",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "řádkování 1,5",
+     "mjesto": "odlomak 35",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "cz-univerzita-karlova-v-praze-pedf",
+   "naziv": "Pedagogická fakulta",
+   "url": "https://pedf.cuni.cz/PEDF-337.html",
+   "naslov": "Formální a technické informace k disertační práci - Pedagogická fakulta",
+   "sha256": "684d00bf411102e2f1956c389a2121b2c3cc0b1217e384416156af3d8c482064",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "smo velikosti 12",
+     "mjesto": "odlomak 484",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "cz-univerzita-karlova-v-praze-prf",
+   "naziv": "Právnická fakulta",
+   "url": "https://www.prf.cuni.cz/sites/default/files/uploads/files/%C5%A0ablona%20diserta%C4%8Dn%C3%AD%20pr%C3%A1ce_0.docx",
+   "naslov": "doc Vzor disertační práce",
+   "sha256": "be3bc4e0927d83ed63dbf4c4adf9f0240cf0f29f220069f1165975936651e16f",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Doporučeným písmem práce je Times New Roman",
+     "mjesto": "odlomak 56",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "cz-univerzita-karlova-v-praze-prf",
+   "naziv": "Právnická fakulta",
+   "url": "https://www.prf.cuni.cz/sites/default/files/uploads/files/%C5%A0ablona%20diserta%C4%8Dn%C3%AD%20pr%C3%A1ce.pdf",
+   "naslov": "pdf",
+   "sha256": "0f4cced717993dd4e1e6e349d56701b43bf7a4c499d9413b7980a69f1aa643ce",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Doporučeným písmem práce je Times New Roman",
+     "mjesto": "stranica 6",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "cz-univerzita-karlova-v-praze-prf",
+   "naziv": "Právnická fakulta",
+   "url": "https://knihovna.prf.cuni.cz/sites/default/files/uploads/files/disertacni.docx",
+   "naslov": "DOCX",
+   "sha256": "9bc9f301e834b466de4f6d84fc0869d0b21cc5e5fbba9805d30c5d215ea1d133",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Doporučené písmo práce Times New Roman",
+     "mjesto": "odlomak 44",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Doporučené písmo práce Times New Roman, velikost 12",
+     "mjesto": "odlomak 44",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Používá se řádkování 1,5",
+     "mjesto": "odlomak 44",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "cz-univerzita-karlova-v-praze-prf",
+   "naziv": "Právnická fakulta",
+   "url": "https://www.prf.cuni.cz/sites/default/files/soubory/2026-12/%C5%A0ablona%20diplomov%C3%A9%20pr%C3%A1ce.docx",
+   "naslov": "Šablona diplomové práce.docx Šablona diplomové práce.docx",
+   "sha256": "e96a720a0c8e118dc7fe3d49c258cbe4b5fd86f1869db63af822466fc7482ce3",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Doporučeným písmem práce je Times New Roman",
+     "mjesto": "odlomak 55",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "cz-vysoka-skola-ekonomicka-v-praze-sve",
+   "naziv": "Vysoká škola ekonomická v Praze",
+   "url": "https://kfop.vse.cz/pro-studenty/navazujici-magisterske-studium/diplomove-prace/",
+   "naslov": "Diplomové práce – Katedra financí a oceňování podniku – Vysoká škola ekonomická v Praze",
+   "sha256": "cc50014320f0020f9a28fee0a5c383668769bf038fa7de09b33483b7e535bee8",
+   "pravila": {
+    "prored": {
+     "vrijednost": 2,
+     "citat": "řádkování se doporučuje dvojit",
+     "mjesto": "odlomak 142",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "cz-vysoka-skola-ekonomicka-v-praze-fba",
+   "naziv": "Faculty of Business Administration",
+   "url": "https://fba.vse.cz/students/general-information/diploma-thesis/",
+   "naslov": "Diploma Thesis – Faculty of Business Administration – Prague University of Economics and Business",
+   "sha256": "7445f8f6f9bb5bff5a74e6a3202f8fb483274d267065c0d6405711194e6bf03d",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Recommended line spacing 1.15, using a proportional serif font size 12",
+     "mjesto": "odlomak 206",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.15,
+     "citat": "Recommended line spacing 1.15",
+     "mjesto": "odlomak 206",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "cz-vysoka-skola-ekonomicka-v-praze-fph",
+   "naziv": "Fakulta podnikohospodářská",
+   "url": "https://fph.vse.cz/studenti/doktorske-studium/studenti-pem/studijni-povinnosti-pem/velka-obhajoba-disertacni-prace-pem/",
+   "naslov": "Velká obhajoba disertační práce (PEM a EK) – Fakulta podnikohospodářská – Vysoká škola ekonomická v Praze",
+   "sha256": "e0f87e4b05ae822a31ef397fe9066ac5fa2bad9c9fcf968c39b3e65c67fbb23e",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Georgia",
+      "Palatino Linotype"
+     ],
+     "citat": "Georgia, Palatino Linotype",
+     "mjesto": "odlomak 153",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Doporučuje se řádkování 1,15 s využitím proporcionálního patkového písma 12",
+     "mjesto": "odlomak 153",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.15,
+     "citat": "Doporučuje se řádkování 1,15",
+     "mjesto": "odlomak 153",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "cz-vysoka-skola-ekonomicka-v-praze-nf",
+   "naziv": "Národohospodářská fakulta",
+   "url": "https://nf.vse.cz/wp-content/uploads/page/1069/Metodicke-pokyny-pro-psani-zaverecnych-praci-brezen-2024.pdf",
+   "naslov": "Metodické pokyny pro psaní bakalářských a diplomových prací na NF VŠE v Praze",
+   "sha256": "5a52678abb94e02fc0d66cee0ed8ba293ddea4bc13f860670d023fb409b8edca",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "typ písma: Times New Roman",
+     "mjesto": "stranica 19",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "velikost písma běžný text: 12",
+     "mjesto": "stranica 19"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "řádkování: 1,5",
+     "mjesto": "stranica 19",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "cz-vysoka-skola-ekonomicka-v-praze-nf",
+   "naziv": "Národohospodářská fakulta",
+   "url": "https://nf.vse.cz/wp-content/uploads/2025_10_OD_Metodika-pro-psani-zaverecnych-praci.pdf",
+   "naslov": "Metodické pokyny pro psaní bakalářských a diplomových prací na NF VŠE v Praze",
+   "sha256": "af0c3933e25c9525e29ea210f1464692d1cd240094320e2bbc33cdf43fa883b7",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "typ písma: Times New Roman",
+     "mjesto": "stranica 19",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "velikost písma běžný text: 12",
+     "mjesto": "stranica 19"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "řádkování: 1,5",
+     "mjesto": "stranica 19",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "cz-vysoka-skola-ekonomicka-v-praze-nf",
+   "naziv": "Národohospodářská fakulta",
+   "url": "https://nf.vse.cz/homepage/studenti/doktorske-studium/disertacni-prace-a-statni-doktorska-zkouska/",
+   "naslov": "Disertační práce a státní doktorská zkouška – Národohospodářská fakulta – Vysoká škola ekonomická v Praze",
+   "sha256": "e2e4e8e070a6bd40e1db549e5fa565ec33cf2937ab5dd1422c65f2a6d4e6391f",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Typ písma: Times New Roman",
+     "mjesto": "odlomak 163",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Velikost písma (běžný text): 12",
+     "mjesto": "odlomak 162"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Řádkování: 1,5",
+     "mjesto": "odlomak 161",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "cz-vysoka-skola-ekonomicka-v-praze-nf",
+   "naziv": "Národohospodářská fakulta",
+   "url": "https://nf.vse.cz/wp-content/uploads/page/666/Nalezitosti-disertacni-prace.doc",
+   "naslov": "Náležitosti a formální úprava disertační práce (*.doc)",
+   "sha256": "77a6eebcab70e5641bd5a4a58a5886c2713bc83d9837c4562224ddf7cece520e",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Typ písma: Times New Roman",
+     "mjesto": "odlomak 13",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Velikost písma (běžný text): 12",
+     "mjesto": "odlomak 12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Řádkování: 1,5",
+     "mjesto": "odlomak 11",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "cz-masaryk-university-fi",
+   "naziv": "Fakulta informatiky",
+   "url": "https://www.fi.muni.cz/studies/bachelor-diploma-theses/instructions.html",
+   "naslov": "Guidelines for writing bachelor’s and master’s theses | FI MU",
+   "sha256": "3d27d36c2881e46b959f2fc760a1b0c040ed982b6148b6f85c9d44c80b34fb76",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "For the main text, we recommend a sans-serif font (such as Palatino) at 12",
+     "mjesto": "odlomak 272"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "cz-masaryk-university-fi",
+   "naziv": "Fakulta informatiky",
+   "url": "https://www.fi.muni.cz/studies/bachelor-diploma-theses/instructions.html.cs",
+   "naslov": "Pokyny k vypracování bakalářských a diplomových prací | FI MU",
+   "sha256": "9bf1d92d9131272d2b217f591c54a7bab2146d2bddbc536eab403f9aa8b4e71e",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Pro základní text doporučujeme písmo (antikvu, například Palatino) stupně (velikosti) 12",
+     "mjesto": "odlomak 274"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "cz-masaryk-university-pharm",
+   "naziv": "Farmaceutická fakulta",
+   "url": "https://www.pharm.muni.cz/phd/phd-studenti/statni-zaverecna-zkouska/sablona-disertacni-prace",
+   "naslov": "Šablona disertační práce | Farmaceutická fakulta MU | MUNI PHARM",
+   "sha256": "9240918a848c448b144c43feb6f82f78becb5361ab3c284eb6b69907811df212",
+   "pravila": {
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Řádkování pro základní text musí být 1,5",
+     "mjesto": "odlomak 55"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "cz-technicka-univerzita-v-liberci-ef",
+   "naziv": "Ekonomická fakulta",
+   "url": "https://www.ef.tul.cz/zpracovani-zaverecnych-praci",
+   "naslov": "Vše o zpracování závěrečných pracích - Ekonomická fakulta TUL",
+   "sha256": "059f573333c31331679a88a08e7d8e63bc2abd65443e1f9ab7761da2d0f4ca2e",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "a) velikost písma 11",
+     "mjesto": "odlomak 165",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "c) řádkování 1,5",
+     "mjesto": "odlomak 167",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "cz-technicka-univerzita-v-liberci-ef",
+   "naziv": "Ekonomická fakulta",
+   "url": "https://www.ef.tul.cz/en/zpracovani-zaverecnych-praci",
+   "naslov": "- Faculty of Economics TUL",
+   "sha256": "748dd8a4e2989e7da0e2c145fdb47fb21a04909ee07ac940437fac42042812a2",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "a) font size 11",
+     "mjesto": "odlomak 119",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "c) 1.5-line spac",
+     "mjesto": "odlomak 121",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "cz-jihoceska-univerzita-v-ceskych-budejovicich-prf",
+   "naziv": "Přírodovědecká fakulta",
+   "url": "https://www.prf.jcu.cz/cz/fakulta/dokumenty/opatreni-prodekanu/p11",
+   "naslov": "P11 - o předkládání bakalářských, diplomových prací a rigorózních na Přírodovědecké fakultě JU - Přírodovědecká fakulta JU",
+   "sha256": "4d8945853188933f90d4cb638ae6aae643260977630d96a27e78960bc4f2ea6f",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Práce je psána patkovým písmem (například Times New Roman",
+     "mjesto": "odlomak 157"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Práce je psána patkovým písmem (například Times New Roman) velikosti 12",
+     "mjesto": "odlomak 157"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Práce je psána patkovým písmem (například Times New Roman) velikosti 12, řádkování je 1,5",
+     "mjesto": "odlomak 157"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "cz-jihoceska-univerzita-v-ceskych-budejovicich-tf",
+   "naziv": "Teologická fakulta",
+   "url": "https://wiki.tf.jcu.cz/index.php/Form%C3%A1ln%C3%AD_po%C5%BEadavky_na_kvalifika%C4%8Dn%C3%AD_pr%C3%A1ci",
+   "naslov": "Formální požadavky na kvalifikační práci – TF WIKI",
+   "sha256": "c464099e4240012854f07da73fbb43fbb76048aa7d5cfa12b05ebdb6460348a1",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Základní text: Times New Roman",
+     "mjesto": "odlomak 54"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Základní text: Times New Roman (či jiný patkový font), velikost 12",
+     "mjesto": "odlomak 54"
+    },
+    "prored": {
+     "vrijednost": 1.15,
+     "citat": "Řádkování textu: násobek 1,15",
+     "mjesto": "odlomak 57"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "cz-vysoke-uceni-technicke-v-brne-sve",
+   "naziv": "Vysoké Učení Technické v Brně",
+   "url": "https://www.fch.vut.cz/vav/rizeni/smernice-61-2017-vedecke-spisy-pdf-p234686",
+   "naslov": "Směrnice č. 61/2017: Vědecké spisy",
+   "sha256": "286d0897d18998a66ee6011cea88da0115abd11bac14e1aa559fbc0e64109e09",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "c) Odstavce běžného textu – zarovnávat do bloku, první řádek odsadit o 5 mm, Times New Roman",
+     "mjesto": "stranica 3"
+    },
+    "velicina": {
+     "vrijednost": 14,
+     "citat": "„nejméně“ 16 pt v textovém editoru MS Word) pro velikost písma 14",
+     "mjesto": "stranica 3"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.1,
+      "dolje": 2.8,
+      "lijevo": 2.1,
+      "desno": 2.1
+     },
+     "citat": "Technické detaily: a) Okraje a velikost strany – rozměr stránky: A4 (210x297 mm), okraj nahoře: 2,1 cm, okraj dole: 2,8 cm, okraj vlevo: 2,1 cm, okraj vpravo: 2,1 cm",
+     "mjesto": "stranica 3"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "cz-vysoke-uceni-technicke-v-brne-sve",
+   "naziv": "Vysoké Učení Technické v Brně",
+   "url": "https://www.fch.vut.cz/studenti/studium/ban/typograficka-pravidla-pro-zpracovani-vskp-p171801",
+   "naslov": "typografická pravidla",
+   "sha256": "0ccf3a2bd8d4096be66b3557c23a1844819fc6bb288a77653c12e181e616480d",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "Při psaní textovým editorem pouţívejte buď Times New Roman ve velikosti 11 aţ 12 pt nebo Arial",
+     "mjesto": "stranica 3"
+    },
+    "prored": {
+     "vrijednost": 1.1,
+     "citat": "Řádkování1.1",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "PRACÍ 1.1 Okraje Okraje a velikost strany:  rozměr stránky: A4 (210×297 mm),  okraj nahoře: 2,5 cm,  okraj dole: 2,5 cm,  okraj vlevo: 2,5 cm,  okraj vpravo: 2,5 cm",
+     "mjesto": "stranica 3"
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": " Při psaní textovým editorem pouţívejte buď Times New Roman ve velikosti 11 aţ 12 pt",
+      "mjesto": "stranica 3"
+     },
+     {
+      "vrijednost": 10,
+      "citat": "Při psaní textovým editorem pouţívejte buď Times New Roman ve velikosti 11 aţ 12 pt nebo Arial ve velikosti 10",
+      "mjesto": "stranica 3"
+     },
+     {
+      "vrijednost": 14,
+      "citat": "Při psaní textovým editorem řádkování „nejméně― 16 pt pro velikost písma 12 pt nebo 14 pt",
+      "mjesto": "stranica 3"
+     },
+     {
+      "vrijednost": 11,
+      "citat": "psaní textovým editorem řádkování „nejméně― 16 pt pro velikost písma 12 pt nebo 14 pt pro velikost písma 11",
+      "mjesto": "stranica 3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cz-vysoke-uceni-technicke-v-brne-fit",
+   "naziv": "Fakulta informačních technologií",
+   "url": "https://www.fit.vut.cz/study/theses/theses-advice/",
+   "naslov": "Užitečné rady pro psaní práce",
+   "sha256": "a6e65d9394619f176944cf750ebc0c79e3d3e39ae3b3a0587e27e71d85cd42f9",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "For A4 printing, it is best to use font of the size 11",
+     "mjesto": "odlomak 133",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 2,
+     "citat": "Due to the entry of proof markers, line spacing 2",
+     "mjesto": "odlomak 171",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "cz-vysoke-uceni-technicke-v-brne-fit",
+   "naziv": "Fakulta informačních technologií",
+   "url": "https://www.fit.vut.cz/study/theses/theses-advice/.en",
+   "naslov": "Useful advice for writing a thesis",
+   "sha256": "d613b8cfcf7f20d9b67cc3a0de8e5cd1f8b1abb63f204b2453767e6e5bea290b",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "For A4 printing, it is best to use font of the size 11",
+     "mjesto": "odlomak 133",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 2,
+     "citat": "Due to the entry of proof markers, line spacing 2",
+     "mjesto": "odlomak 171",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "cz-vysoke-uceni-technicke-v-brne-fit",
+   "naziv": "Fakulta informačních technologií",
+   "url": "https://www.fit.vut.cz/study/theses/theses-advice/.cs",
+   "naslov": "Užitečné rady pro psaní práce",
+   "sha256": "47f179bbb5aafb47df29d1e2a6f587f0e4210ed2030d94412a0bfc4023815a18",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Pro sazbu na stránku formátu A4 je vhodné používat pro základní text písmo stupně (velikosti) 11",
+     "mjesto": "odlomak 135"
+    },
+    "prored": {
+     "vrijednost": 2,
+     "citat": "Vzhledem k zápisu korekturních značek se používalo řádkování 2",
+     "mjesto": "odlomak 173",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "cz-ceske-vysoke-uceni-technicke-v-praze-fbmi",
+   "naziv": "Fakulta biomedicínského inženýrství (FBMI)",
+   "url": "https://www.fbmi.cvut.cz/cs/student/bakalarske-diplomove-prace",
+   "naslov": "BAKALÁŘSKÉ/DIPLOMOVÉ (ZÁVĚREČNÉ) PRÁCE v akademickém roce 2026/2027 | Fakulta biomedicínského inženýrství ČVUT v Praze",
+   "sha256": "727e23f28c8ff3c707cb1e0fe22f50ff21291352c27eff354355bd68e7450034",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "cz-ceske-vysoke-uceni-technicke-v-praze-fbmi",
+   "naziv": "Fakulta biomedicínského inženýrství (FBMI)",
+   "url": "https://www.fbmi.cvut.cz/cs/student/bakalarske-diplomove-prace-informace",
+   "naslov": "Bakalářské a diplomové práce | Fakulta biomedicínského inženýrství ČVUT v Praze",
+   "sha256": "687afb76bfe0b6ba040b5de4516b98c0c2acff18d8cfd264c8e191088ddf3212",
+   "pravila": {
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "z hlediska okrajů se budou ve všech pracích používat okraje 25 mm",
+     "mjesto": "odlomak 219"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "cz-ceske-vysoke-uceni-technicke-v-praze-fbmi",
+   "naziv": "Fakulta biomedicínského inženýrství (FBMI)",
+   "url": "https://www.fbmi.cvut.cz/index.php/cs/student/bakalarske-diplomove-prace",
+   "naslov": "BAKALÁŘSKÉ/DIPLOMOVÉ (ZÁVĚREČNÉ) PRÁCE v akademickém roce 2026/2027 | Fakulta biomedicínského inženýrství ČVUT v Praze",
+   "sha256": "be5a3fe3dd27821bcb00e7f9596486fa5b43488158f54fc083d1f61266a4313e",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "cz-zapadoceska-univerzita-v-plzni-fek",
+   "naziv": "Fakulta ekonomická ZČU v Plzni",
+   "url": "https://fek.zcu.cz/blob.php?table=internet_list&type=FileType&file=Data&name=FileName&idname=IDInternet&id=6262",
+   "naslov": "Metodika kvalifikačních prací na FEK",
+   "sha256": "c96aab2639ecacdab91800c7465ebf67ab3d0563593c4b348ab74192d77fe437",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Písmo Typ: Times New Roman",
+     "mjesto": "stranica 11",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Písmo Typ: Times New Roman, velikost: 12",
+     "mjesto": "stranica 11",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 2,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "(zpravidla se využívá textový procesor MS Word, Libre Office apod.).5 Formát stránky (okraje a umístění hřbetu) Nahoře: 3 cm, Dole: 2 cm Vlevo a Vpravo: 2,5 cm",
+     "mjesto": "stranica 11"
+    }
+   },
+   "sporno": {
+    "prored": [
+     {
+      "vrijednost": 1.5,
+      "citat": "Odstavec Řádkování: 1,5",
+      "mjesto": "stranica 11",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 1,
+      "citat": "13 řádkování jednoduch",
+      "mjesto": "stranica 13",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "cz-zapadoceska-univerzita-v-plzni-fek",
+   "naziv": "Fakulta ekonomická ZČU v Plzni",
+   "url": "https://fek.zcu.cz/blob.php?table=internet_list&type=FileType&file=Data&name=FileName&idname=IDInternet&id=5592",
+   "naslov": "Doporučená šablona - diplomová práce (verze 10/2026)",
+   "sha256": "ffa90ddffa0b6ca0d119bf0dfc97296e9aaff3eef4a13da501eba78a79ed4eba",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Formátování: písmo Times New Roman",
+     "mjesto": "odlomak 55",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "úroveň - velikost písma 12 bodů, mezera před odstavcem 12 bodů",
+     "mjesto": "odlomak 56",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Formátování: písmo Times New Roman, 12 b., řádkování 1,5",
+     "mjesto": "odlomak 55",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 2,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Formátování stránky: okraje nahoře 3 cm, dole 2 cm, vlevo i vpravo 2,5 cm",
+     "mjesto": "odlomak 57"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "cz-zapadoceska-univerzita-v-plzni-fek",
+   "naziv": "Fakulta ekonomická ZČU v Plzni",
+   "url": "https://fek.zcu.cz/blob.php?table=internet_list&type=FileType&file=Data&name=FileName&idname=IDInternet&id=6324",
+   "naslov": "Metodická příručka k vypracování bakalářské a diplomové práce - aktuální (verze 11/2026)",
+   "sha256": "9861c4c04b7cd311ed7fc7ed0ec6aa3ba5bfe9226e897143ab96529dc233cb9c",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "17: Základní formální požadavky Požadavek Doporučení Písmo a odstavec Times New Roman",
+     "mjesto": "stranica 39",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "17: Základní formální požadavky Požadavek Doporučení Písmo a odstavec Times New Roman, 12",
+     "mjesto": "stranica 39",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Základní formální požadavky Požadavek Doporučení Písmo a odstavec Times New Roman, 12 b., řádkování 1,5",
+     "mjesto": "stranica 39",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 2,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Okraje a umístění hřbetu Nahoře: 3 cm, Dole: 2 cm Vlevo a Vpravo: 2,5 cm",
+     "mjesto": "stranica 39"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "cz-zapadoceska-univerzita-v-plzni-fpr",
+   "naziv": "Fakulta právnická",
+   "url": "https://www.fpr.zcu.cz/cs/Research/law.html",
+   "naslov": "Časopis Právnické listy",
+   "sha256": "bc5b80aa9937f6961cf278b15db9443d768e5bc3d80b98b8c1a225fdd775feb7",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Rukopis bez formátování textu musí mít velikost písma 12, typ písma Times New Roman",
+     "mjesto": "odlomak 210"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Rukopis bez formátování textu musí mít velikost písma 12",
+     "mjesto": "odlomak 210"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Rukopis bez formátování textu musí mít velikost písma 12, typ písma Times New Roman, řádkování 1,5",
+     "mjesto": "odlomak 210"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "cz-zapadoceska-univerzita-v-plzni-fpr",
+   "naziv": "Fakulta právnická",
+   "url": "https://www.fpr.zcu.cz/en/Research/law.html",
+   "naslov": "Journal Právnické listy",
+   "sha256": "27ccaa0cfe55354c3ef0848592a945bdec26ba61b849218e2d98a6720770d686",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The manuscript without text formatting must have a font size of 12, Times New Roman",
+     "mjesto": "odlomak 203"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The manuscript without text formatting must have a font size of 12",
+     "mjesto": "odlomak 203"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "The manuscript without text formatting must have a font size of 12, Times New Roman font, 1.5 line spac",
+     "mjesto": "odlomak 203"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "cz-ceska-zemedelska-univerzita-v-praze-af",
+   "naziv": "Fakulta agrobiologie, potravinových a přírodních zdrojů",
+   "url": "https://www.af.czu.cz/dl/41206?lang=cs",
+   "naslov": "Pokyny pro psaní diplomových prací na FAPPZ platné od r. 2021",
+   "sha256": "4f0f66eb8718937a66a954db88c214c3a25f3cf9b1a1dc202f266f27d7b5052c",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Calibri",
+      "Times New Roman"
+     ],
+     "citat": "Doporučený typ písma je Times New Roman nebo Calibri",
+     "mjesto": "stranica 5",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Doporučený typ písma je Times New Roman nebo Calibri, velikost 12",
+     "mjesto": "stranica 5",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.15,
+     "citat": "Řádkování je doporučeno nastavit na 1,15",
+     "mjesto": "stranica 5",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 1.5
+     },
+     "citat": "Okraje stránek: horní 2.5 cm, dolní 2.5 cm, levý 3.5 cm a pravý 1.5 cm",
+     "mjesto": "stranica 5"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "cz-ceska-zemedelska-univerzita-v-praze-af",
+   "naziv": "Fakulta agrobiologie, potravinových a přírodních zdrojů",
+   "url": "https://www.af.czu.cz/dl/41205?lang=cs",
+   "naslov": "Pokyny pro psaní bakalářských prací na FAPPZ platné od r. 2021",
+   "sha256": "2922365deb906189ef517958a590c16044edabc04596ccdce1dcfd088c904f29",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Calibri",
+      "Times New Roman"
+     ],
+     "citat": "Doporučený typ písma je Times New Roman nebo Calibri",
+     "mjesto": "stranica 5",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Doporučený typ písma je Times New Roman nebo Calibri, velikost 12",
+     "mjesto": "stranica 5",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.15,
+     "citat": "Řádkování je doporučeno nastavit na 1,15",
+     "mjesto": "stranica 5",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 1.5
+     },
+     "citat": "Okraje stránek: horní 2.5 cm, dolní 2.5 cm, levý 3.5 cm a pravý 1.5 cm",
+     "mjesto": "stranica 5"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "cz-ceska-zemedelska-univerzita-v-praze-fld",
+   "naziv": "Fakulta lesnická a dřevařská",
+   "url": "https://www.fld.czu.cz/dl/147210?lang=cs",
+   "naslov": "Metodické pokyny pro zpracování závěrečné práce (platné od AR 2025/2026)",
+   "sha256": "4134276ad7dfbd15408a8de361701a657db56ee804e6fd0d20961eebb9a19f78",
+   "pravila": {
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Řádkování je doporučeno 1,5",
+     "mjesto": "stranica 9",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "Velikost písma textu se doporučuje Arial",
+      "mjesto": "stranica 9"
+     },
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "Velikost písma textu se doporučuje Arial 11, Times New Roman",
+      "mjesto": "stranica 9"
+     }
+    ],
+    "velicina": [
+     {
+      "vrijednost": 11,
+      "citat": "Velikost písma textu se doporučuje Arial 11",
+      "mjesto": "stranica 9"
+     },
+     {
+      "vrijednost": 12,
+      "citat": "Velikost písma textu se doporučuje Arial 11, Times New Roman 12",
+      "mjesto": "stranica 9"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cz-ceska-zemedelska-univerzita-v-praze-ftz",
+   "naziv": "Fakulta tropického zemědělství",
+   "url": "https://www.ftz.czu.cz/dl/48973?lang=cs",
+   "naslov": "Research proposal (metodika disertační práce)",
+   "sha256": "7ca4ecf66173ccd9b1d59a20889d5bd6e03c83d02f33c5ec9b81ae180ec2e76e",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Text: Times New Roman",
+     "mjesto": "odlomak 28"
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Text: Times New Roman, size 11",
+     "mjesto": "odlomak 28"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "cz-ceska-zemedelska-univerzita-v-praze-ftz",
+   "naziv": "Fakulta tropického zemědělství",
+   "url": "https://www.ftz.czu.cz/dl/126884?lang=cs",
+   "naslov": "PhD thesis guidelines 2024",
+   "sha256": "e02269cd646159727c77ab842a1c082c12d910ac7b29568362a9925730db6ab4",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Text size and line spacing The text should be in 11",
+     "mjesto": "stranica 9"
+    },
+    "prored": {
+     "vrijednost": 1.15,
+     "citat": "Text size and line spacing The text should be in 11-point characters and 1.15 line spac",
+     "mjesto": "stranica 9"
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Arial",
+       "Calibri",
+       "Times New Roman"
+      ],
+      "citat": "preferred fonts are: Calibri, Arial, Times New Roman",
+      "mjesto": "stranica 9",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Cambria"
+      ],
+      "citat": "preferred fonts are: Calibri, Arial, Times New Roman, and Cambria",
+      "mjesto": "stranica 9",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "cz-ceska-zemedelska-univerzita-v-praze-pef",
+   "naziv": "Provozně ekonomická fakulta",
+   "url": "https://www.pef.czu.cz/dl/49535?lang=cs",
+   "naslov": "Požadavky pro předkládání diplomových prací PEF",
+   "sha256": "066428fd5731acf326b7ddd53b727f723418e814e28d7c17884b7fdb73fdc278",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "text 1,5 velikost písma základní text 12 font vektorové patkové proporcionální písmo Times New Roman",
+     "mjesto": "stranica 7"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "okraje horní vnitřní dolní vnější 30 mm 35 mm 25 mm 20 mm řádkování základní text 1,5 velikost písma základní text 12",
+     "mjesto": "stranica 7"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "(možný je i jednostranný tisk) okraje horní vnitřní dolní vnější 30 mm 35 mm 25 mm 20 mm řádkování základní text 1,5",
+     "mjesto": "stranica 7"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "cz-ceska-zemedelska-univerzita-v-praze-pef",
+   "naziv": "Provozně ekonomická fakulta",
+   "url": "https://www.pef.czu.cz/dl/49534?lang=cs",
+   "naslov": "Požadavky pro předkládání bakalářských prací PEF",
+   "sha256": "796e8f8d5d49e544fba316860822474b620937e7a111653dc4cd4ac236aac66c",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "text 1,5 velikost písma základní text 12 font vektorové patkové proporcionální písmo Times New Roman",
+     "mjesto": "stranica 7"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "okraje horní vnitřní dolní vnější 30 mm 35 mm 25 mm 20 mm řádkování základní text 1,5 velikost písma základní text 12",
+     "mjesto": "stranica 7"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "(možný je i jednostranný tisk) okraje horní vnitřní dolní vnější 30 mm 35 mm 25 mm 20 mm řádkování základní text 1,5",
+     "mjesto": "stranica 7"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "cz-ceska-zemedelska-univerzita-v-praze-pef",
+   "naziv": "Provozně ekonomická fakulta",
+   "url": "https://www.pef.czu.cz/dl/62520?lang=en",
+   "naslov": "Instructions for submitting a master thesis",
+   "sha256": "79c50127d5cae222acb48eea616039ea21c783d7578cf0cac8a967b217f1fb37",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The name should be in Times New Roman",
+     "mjesto": "stranica 19",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Margins top inner bottom outer 30 mm 35 mm 25 mm 20 mm Line spacing main text 1.5 Font size main text 12",
+     "mjesto": "stranica 6"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "sided printing is also possible) Margins top inner bottom outer 30 mm 35 mm 25 mm 20 mm Line spacing main text 1.5",
+     "mjesto": "stranica 6"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "cz-ceska-zemedelska-univerzita-v-praze-pef",
+   "naziv": "Provozně ekonomická fakulta",
+   "url": "https://www.pef.czu.cz/dl/62519?lang=en",
+   "naslov": "Instructions for submitting a bachelor thesis",
+   "sha256": "7c863df2bae6a29f83dce005d266ffb56681b5b459604aff2ea77864c6aa39ec",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The name should be in Times New Roman",
+     "mjesto": "stranica 19",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Margins top inner bottom outer 30 mm 35 mm 25 mm 20 mm Line spacing main text 1.5 Font size main text 12",
+     "mjesto": "stranica 6"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "sided printing is also possible) Margins top inner bottom outer 30 mm 35 mm 25 mm 20 mm Line spacing main text 1.5",
+     "mjesto": "stranica 6"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "cz-international-prague-university-sve",
+   "naziv": "International Prague University",
+   "url": "https://praguniver.com/cs/doporuceni-pro-psani-seminarnich-a-diplomovych-praci/",
+   "naslov": "Doporučení pro psaní seminárních a diplomových prací | IEP",
+   "sha256": "ef884d28bb68723e82d0630636dc666e046b978778b4b754e3748a45823716ba",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "<li><b>Objem a formát:</b> Obvykle se požaduje 15-25 stran textu na formátu A4, písmo Times New Roman",
+     "mjesto": "odlomak 60"
+    },
+    "velicina": {
+     "vrijednost": 14,
+     "citat": "<ul> <li><b>Objem a formát:</b> Obvykle se požaduje 15-25 stran textu na formátu A4, písmo Times New Roman, velikost 14",
+     "mjesto": "odlomak 60"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Obvykle se požaduje 15-25 stran textu na formátu A4, písmo Times New Roman, velikost 14, řádkování 1,5",
+     "mjesto": "odlomak 60"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "cz-univerzita-palackeho-v-olomouci-sve",
+   "naziv": "Univerzita Palackého v Olomouci",
+   "url": "https://historie.upol.cz/studijni-zalezitosti/zaverecne-prace/",
+   "naslov": "Závěrečné práce: Katedra historie",
+   "sha256": "f1492260573330e1be5062a46e26928a62c8aa2ce58351450064bb42cc96462f",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "cz-univerzita-jana-evangelisty-purkyne-v-usti-nad-labem-fsi",
+   "naziv": "Faculty of Mechanical Engineering",
+   "url": "https://fsi.ujep.cz/wp-content/uploads/2025/11/SD_2_2025_P%C5%99%C3%ADloha-6-%C5%A0ablona-FSI-pro-z%C3%A1v%C4%9Bre%C4%8Dn%C3%A9-pr%C3%A1ce.docx",
+   "naslov": "Šablona FSI Pro závěrečné práce",
+   "sha256": "9a834010b0da4af2469ccec52bef0e7bf270cb9d13fa19ee2b7453e42e686786",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "velikost písma textu je „12\", vhodný styl (Times New Roman",
+     "mjesto": "odlomak 62"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "velikost písma textu je „12",
+     "mjesto": "odlomak 62"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "cz-univerzita-jana-evangelisty-purkyne-v-usti-nad-labem-fzp",
+   "naziv": "Faculty of Environment",
+   "url": "https://www.fzp.ujep.cz/wp-content/uploads/2022/03/SD2_2014.pdf",
+   "naslov": "2/2014 – Doporučené pokyny pro vypracování disertační práce a jejích tezí",
+   "sha256": "4fad926a5955320dba80b30532f76bb8267ce097d9ccb03d92bb2f9e3238ba50",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "V celém textu bude použito jednoduché řádkování, písmo Times New Roman",
+     "mjesto": "stranica 7"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "V celém textu bude použito jednoduché řádkování, písmo Times New Roman, velikost písma 12",
+     "mjesto": "stranica 7"
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "V celém textu bude použito jednoduché řádk",
+     "mjesto": "stranica 7"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2,
+      "lijevo": 3.5,
+      "desno": 1.5
+     },
+     "citat": "g) Minimální hodnoty okrajů stránky jsou: nahoře 25 mm, dole 20 mm, vlevo 35 mm, vpravo 15 mm",
+     "mjesto": "stranica 6"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "cz-univerzita-jana-evangelisty-purkyne-v-usti-nad-labem-fzp",
+   "naziv": "Faculty of Environment",
+   "url": "https://www.fzp.ujep.cz/wp-content/uploads/2021/11/Smernice_PS_02_2021_POKYNY-PRO-VYPRACOV%C3%81N%C3%8D-BAKAL%C3%81%C5%98SK%C3%89-A-DIPLOMOV%C3%89-PR%C3%81CE-NA-F%C5%BDP-UJEP.pdf",
+   "naslov": "2/2021 – Pokyny pro vypracování bakalářské a diplomové práce na FŽP UJEP",
+   "sha256": "a94b45c05ad008df69417e635784a26e4b0dfcae14708697568bdc4b3eb0d8c0",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Text bakalářské/diplomové práce je psán s řádkováním 1,5 a velikostí písma 12",
+     "mjesto": "stranica 6"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Text bakalářské/diplomové práce je psán s řádkováním 1,5",
+     "mjesto": "stranica 6"
+    }
+   },
+   "sporno": {
+    "margine": [
+     {
+      "vrijednost": {
+       "gore": 3,
+       "dolje": 4,
+       "lijevo": 3.5,
+       "desno": 3
+      },
+      "citat": "Doporučená šířka okrajů stránek je následující: • horní okraj: 3,0 cm • dolní okraj: 4,0 cm • levý okraj: 3,5 cm • pravý okraj: 3,0 cm",
+      "mjesto": "stranica 7"
+     },
+     {
+      "vrijednost": {
+       "gore": 3,
+       "dolje": 3,
+       "lijevo": 3,
+       "desno": 3
+      },
+      "citat": "pravý okraj: 3,0 cm 3.1 Číslování stránek Číslují se všechny",
+      "mjesto": "stranica 7"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cz-univerzita-jana-evangelisty-purkyne-v-usti-nad-labem-fzs",
+   "naziv": "Faculty of Health Studies",
+   "url": "https://fzs.ujep.cz/wp-content/uploads/pokyny-pro-zaverecne-prace-2024-11.pdf",
+   "naslov": "Nové pokyny pro zpracování kvalifikačních prací Nové pokyny pro zpracování kvalifikačních prací",
+   "sha256": "ef529a63b29cd657d851ee3821527e935705a1d3a8ee3567e5b541ce169271fc",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Times New Roman"
+     ],
+     "citat": " typ písma: Times New Roman nebo Arial",
+     "mjesto": "stranica 9",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": " typ písma: Times New Roman nebo Arial  velikost písma 12",
+     "mjesto": "stranica 9",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": " typ písma: Times New Roman nebo Arial  velikost písma 12  řádkování 1,5",
+     "mjesto": "stranica 9",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": " zarovnání textu do bloku  mezera mezi odstavci: 6 b  čísla stránek dole uprostřed  okraje: vlevo 3,5 cm, vpravo 2,5 cm, nahoře 2,5 cm, dole 2,5 cm",
+     "mjesto": "stranica 9"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "cz-univerzita-jana-evangelisty-purkyne-v-usti-nad-labem-fzs",
+   "naziv": "Faculty of Health Studies",
+   "url": "https://fzs.ujep.cz/wp-content/uploads/smernice-dekana-c-11-2024-podpora-tvurci-cinnosti-ap-a-stimulace-kvalifikacniho-rustu.pdf",
+   "naslov": "Směrnice-děkana-č-11-2024_Podpora tvůrčí činnosti AP a stimulace kvalifikačního růstu",
+   "sha256": "365f0f2986d6b5cfd0271f9483beb6ebfee37a41581578169bacf7c6e30288c7",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "cz-mendelova-univerzita-v-brne-af",
+   "naziv": "Agronomická fakulta",
+   "url": "https://af.mendelu.cz/wp-content/uploads/2026/12/Template-of-the-thesis_2026-27.docx",
+   "naslov": "Template of the bachelor/master thesis",
+   "sha256": "cd168580130e90ee6ae595f884aca0be65bb2549b8308f7b6abd706cdbbe91c7",
+   "pravila": {},
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Calibri"
+      ],
+      "citat": "Calibri",
+      "mjesto": "odlomak 84",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "Times New Roman",
+      "mjesto": "odlomak 85",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "Arial",
+      "mjesto": "odlomak 86",
+      "nejasno": true
+     }
+    ],
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": "Times New Roman (size 12",
+      "mjesto": "odlomak 85",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 11,
+      "citat": "Arial (size 11",
+      "mjesto": "odlomak 86",
+      "nejasno": true
+     }
+    ],
+    "prored": [
+     {
+      "vrijednost": 1.5,
+      "citat": "Times New Roman (size 12, 1.5 line spac",
+      "mjesto": "odlomak 85",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 1.3,
+      "citat": "Arial (size 11, 1.3 line spac",
+      "mjesto": "odlomak 86",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "cz-mendelova-univerzita-v-brne-zf",
+   "naziv": "Zahradnická fakulta",
+   "url": "https://zf.mendelu.cz/wp-content/uploads/2026/10/Metodicke-pokyny-k-psani-a-uprave-zaverecnych-praci-na-Zahradnicke-fakulte-Mendelovy-univerzity.pdf",
+   "naslov": "Metodické pokyny k psaní a úpravě závěrečných prací na Zahradnické fakultě Mendelovy univerzity.pdf",
+   "sha256": "981da96ed526eb0ff2eaa6c1fb8808a2e770aed59fb9b01d4593635854211881",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "pro závěrečnou práci s přímou vazbou na velikost písma a velikost řádkování patří: - Times New Roman, velikost 12",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "pro závěrečnou práci s přímou vazbou na velikost písma a velikost řádkování patří: - Times New Roman",
+      "mjesto": "stranica 3",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial",
+       "Tahoma",
+       "Verdana"
+      ],
+      "citat": "Nejčastěji se používají styly písma Times New Roman, které patří mezi písma patková, nebo Arial, Tahoma, Verdana",
+      "mjesto": "stranica 3",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "písma a velikost řádkování patří: - Times New Roman, velikost 12, řádkování 1,5 - Arial",
+      "mjesto": "stranica 3",
+      "nejasno": true
+     }
+    ],
+    "prored": [
+     {
+      "vrijednost": 1.5,
+      "citat": "vazbou na velikost písma a velikost řádkování patří: - Times New Roman, velikost 12, řádkování 1,5",
+      "mjesto": "stranica 3",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 1.3,
+      "citat": "řádkování patří: - Times New Roman, velikost 12, řádkování 1,5 - Arial, velikost 10, řádkování násobky 1,3",
+      "mjesto": "stranica 3",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "cz-vysoka-skola-polytechnicka-jihlava-sve",
+   "naziv": "Vysoká škola polytechnická Jihlava",
+   "url": "https://kcr.vspj.cz/cs/soubor/stahnout/b9e7c558-9270-4842-b13a-79274952bbf0",
+   "naslov": "Šablona závěrečné práce (Word)",
+   "sha256": "47dc51929921dd3a7ddb3ff79f5674971dc6b1404acb9f0eba758b4840310712",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Calibri"
+     ],
+     "citat": "Závěrečná práce je psaná písmem Calibri",
+     "mjesto": "odlomak 68"
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Závěrečná práce je psaná písmem Calibri (Základní text) velikost 11",
+     "mjesto": "odlomak 68"
+    },
+    "prored": {
+     "vrijednost": 1.15,
+     "citat": "Závěrečná práce je psaná písmem Calibri (Základní text) velikost 11 b., řádkování je 1,15",
+     "mjesto": "odlomak 68"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "U závěrečné práce se předpokládá, že tištěná jednostranně a vázaná, proto je velikost okrajů nastavena na 2,5 cm nahoře, dole a vpravo; 3,5 cm vlevo",
+     "mjesto": "odlomak 70"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "cz-vysoka-skola-polytechnicka-jihlava-sve",
+   "naziv": "Vysoká škola polytechnická Jihlava",
+   "url": "https://kes.vspj.cz/cs/soubor/stahnout/3742cb878f18bea25667e756ed75434c",
+   "naslov": "Jak psát práce na VŠPJ: Typografická pravidla pro studenty VŠPJ",
+   "sha256": "bbb71976d1f3b87dfbef2d763efeabd6c8d39b021f3455923da188e1f61c6823",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Calibri"
+     ],
+     "citat": "V šabloně je ve stylu Normální použité písmo Calibri",
+     "mjesto": "stranica 7",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "V šabloně je ve stylu Normální použité písmo Calibri a velikost 11",
+     "mjesto": "stranica 7",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.15,
+     "citat": "Mezera za odstavcem je 6 b., řádkování násobek 1,15",
+     "mjesto": "stranica 7",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "cz-vysoka-skola-polytechnicka-jihlava-sve",
+   "naziv": "Vysoká škola polytechnická Jihlava",
+   "url": "https://kcr.vspj.cz/cs/soubor/stahnout/2958415823a94b453be343ef9b8d279b",
+   "naslov": "Jak psát práce na VŠPJ (typografická pravidla)",
+   "sha256": "f44298e1836d12452aea6c5b0be36135c8186e7517a6ee480ede71f801cda998",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Calibri"
+     ],
+     "citat": "V šabloně je ve stylu Normální použité písmo Calibri",
+     "mjesto": "stranica 7",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "V šabloně je ve stylu Normální použité písmo Calibri a velikost 11",
+     "mjesto": "stranica 7",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.15,
+     "citat": "Mezera za odstavcem je 6 b., řádkování násobek 1,15",
+     "mjesto": "stranica 7",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "cz-vysoka-skola-polytechnicka-jihlava-sve",
+   "naziv": "Vysoká škola polytechnická Jihlava",
+   "url": "https://ksp.vspj.cz/cs/soubor/stahnout/5beccb4d2d4071da4f7787dd741f6913",
+   "naslov": "Pokyn vedoucí KSP pro psaní odborného textu",
+   "sha256": "0cda1c32c5d7c48e89f706da6340b9e7dd87694584b5f8fe1004a83cd8102c7c",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Calibri"
+     ],
+     "citat": "Při psaní odborného textu používejte styl písma Calibri",
+     "mjesto": "stranica 1"
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Při psaní odborného textu používejte styl písma Calibri a velikost 11",
+     "mjesto": "stranica 1"
+    },
+    "prored": {
+     "vrijednost": 1.15,
+     "citat": "Mezera za odstavcem je 6 b., řádkování násobek 1,15",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "cz-akademie-muzickych-umeni-v-pra-sve",
+   "naziv": "Akademie múzických umění v Pra",
+   "url": "https://www.amu.cz/sharepoint-file/download/L2thdGVkcmEtdGFuY2UtaGFtdS9XRUIvd2VieSBIQU1VL1bFoEtQIC0gdsO9bm9zIHJla3Rvcmt5IMSNLjIgMjAyMy9Ww71ub3MgMDJfMjAyMywgcHJhdmlkbGEgcHJvIHR2b3JidSBhIGplZG5vdG5vdSDDunByYXZ1IFbFoEtQLnBkZg==",
+   "naslov": "Výnosu rektorky č. 2/2023, kterým se upravují pravidla pro tvorbu a jednotnou úpravu písemných částí bakalářských, diplomových a disertačních prací na Akademii ",
+   "sha256": "3c1343ff0902a392cbb9fbac4c84fcd7400eadb5b2b7fdfb0490439f3f929989",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "(4) Pro psaní běžného textu se používá písmo Arial",
+     "mjesto": "stranica 4"
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "(4) Pro psaní běžného textu se používá písmo Arial velikost 11 bodů (případně Roboto 11 bodů",
+     "mjesto": "stranica 4"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "psaní běžného textu se používá písmo Arial velikost 11 bodů (případně Roboto 11 bodů), řádkování na hodnotě 1,5",
+     "mjesto": "stranica 4"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 2,
+      "desno": 2
+     },
+     "citat": "Okraje se nastavují na 2 cm dole, nahoře a vpravo, vlevo",
+     "mjesto": "stranica 4"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "cz-akademie-muzickych-umeni-v-pra-damu",
+   "naziv": "Divadelní fakulta",
+   "url": "https://www.damu.cz/cs/katedry-programy/katedra-vychovne-dramatiky/pro-studenty/zaverecne-prace/",
+   "naslov": "Závěrečné práce DAMU",
+   "sha256": "e79226babbec55e5931e3e65f82cabfc2f3a76d6f11cb7f9447328df99a94f7d",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "cz-akademie-muzickych-umeni-v-pra-damu",
+   "naziv": "Divadelní fakulta",
+   "url": "https://www.damu.cz/cs/katedry-programy/katedra-teorie-a-kritiky/pro-studenty/statni-zaverecna-zkouska/",
+   "naslov": "Státní závěrečná zkouška DAMU",
+   "sha256": "a1b57295cf2a89f509f386916cedc13ba8d35b3f221e9b00efb1be4af7da5e78",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "cz-akademie-muzickych-umeni-v-pra-famu",
+   "naziv": "Filmová a televizní fakulta",
+   "url": "https://www.famu.cz/cs/studuji/studijni-oddeleni/vskp/",
+   "naslov": "Vysokoškolské kvalifikační práce (VŠKP) FAMU",
+   "sha256": "e442062f28200f54d9f64d3094524455f8a900c69c70892a116673055be67fe0",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "Pro psaní běžného textu se používá písmo Arial",
+     "mjesto": "odlomak 873"
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Pro psaní běžného textu se používá písmo Arial velikost 11 bodů (případně Roboto 11 bodů",
+     "mjesto": "odlomak 873"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "psaní běžného textu se používá písmo Arial velikost 11 bodů (případně Roboto 11 bodů), řádkování na hodnotě 1,5",
+     "mjesto": "odlomak 873"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 2,
+      "desno": 2
+     },
+     "citat": "Okraje se nastavují na 2 cm dole, nahoře a vpravo, vlevo",
+     "mjesto": "odlomak 873"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "cz-akademie-muzickych-umeni-v-pra-famu",
+   "naziv": "Filmová a televizní fakulta",
+   "url": "https://www.famu.cz/en/students/registrar-s-office-regulations-and-forms/final-theses/?",
+   "naslov": "Final Theses FAMU",
+   "sha256": "9ec93bb8455e00f038a314742015c5b7d628f3eff36983e5d0ac630b20d8e36a",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "For the running text, 11-point Arial",
+     "mjesto": "odlomak 650"
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "For the running text, 11-point Arial font (or 11",
+     "mjesto": "odlomak 650"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "The line spacing shall be set to 1.5",
+     "mjesto": "odlomak 650",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 2,
+      "desno": 2
+     },
+     "citat": "Margins shall be set to 2 cm on the bottom, top and right sides; the left",
+     "mjesto": "odlomak 650"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "cz-vysoka-skola-banska-technicka-univerzita-ostrava-fei",
+   "naziv": "Fakulta elektrotechniky a informatiky",
+   "url": "https://www.fei.vsb.cz/export/sites/fei/en/student/files/guidelines_for_writing_theses.pdf",
+   "naslov": "Binding Guidelines for Writing Bachelor’s/Master’s/PhD Theses",
+   "sha256": "6740a1e55f534f3eec6dbd51695dd60fddaf22a93264fad581092b4b43ce3f42",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "The font size must be 11",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.2,
+     "citat": "Modern or Palatino (for LaTeX) 11 point Page margins Top, Bottom, Left, Right 2,5 cm Line spacing 1.2",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "LibreOffice or OpenOffice) 11 point Latin Modern or Palatino (for LaTeX) 11 point Page margins Top, Bottom, Left, Right 2,5 cm",
+     "mjesto": "stranica 4"
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Calibri"
+      ],
+      "citat": "1 Recommended text format Size Page format A4 Font of the textual body Calibri",
+      "mjesto": "stranica 4"
+     },
+     {
+      "vrijednost": [
+       "Carlito"
+      ],
+      "citat": "text format Size Page format A4 Font of the textual body Calibri (for Microsoft Word) or Carlito",
+      "mjesto": "stranica 4"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cz-vysoka-skola-banska-technicka-univerzita-ostrava-fmt",
+   "naziv": "Fakulta materiálově-technologická",
+   "url": "https://www.fmt.vsb.cz/export/sites/fmt/cs/student/formulare/Doc/AR-2026_2027/Template_Master_Thesis.docx",
+   "naslov": "Template master thesis",
+   "sha256": "677f426964f8a50e70b36bcf0c5623175e60ea3d933dbd3c9cd7117c59df902e",
+   "pravila": {
+    "prored": {
+     "vrijednost": 1.2,
+     "citat": "1.2 line spac",
+     "mjesto": "odlomak 37",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "cz-vysoka-skola-banska-technicka-univerzita-ostrava-fmt",
+   "naziv": "Fakulta materiálově-technologická",
+   "url": "https://www.fmt.vsb.cz/export/sites/fmt/cs/student/formulare/Doc/AR-2026_2027/Template_Bachelor_Thesis.docx",
+   "naslov": "Template bachelor thesis",
+   "sha256": "e7712f894b8dc14877c869472c623903d23df69184927fbd56d082a8c652183f",
+   "pravila": {
+    "prored": {
+     "vrijednost": 1.2,
+     "citat": "1.2 line spac",
+     "mjesto": "odlomak 37",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "cz-vysoka-skola-banska-technicka-univerzita-ostrava-fmt",
+   "naziv": "Fakulta materiálově-technologická",
+   "url": "https://www.fmt.vsb.cz/export/sites/fmt/cs/student/formulare/Doc/AR-2026_2027/Sablona_Teze_disertacni-prace.docx",
+   "naslov": "Teze disertační práce",
+   "sha256": "74ed93fe08c1f8b2d3a91f3dde0ddaa7e602b1569a3ddafaf6baab5019544626",
+   "pravila": {},
+   "sporno": {
+    "prored": [
+     {
+      "vrijednost": 1.2,
+      "citat": "řádkování 1,2",
+      "mjesto": "odlomak 37",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 1,
+      "citat": "řádkování 1,0",
+      "mjesto": "odlomak 39",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "cz-vysoka-skola-banska-technicka-univerzita-ostrava-fmt",
+   "naziv": "Fakulta materiálově-technologická",
+   "url": "https://www.fmt.vsb.cz/export/sites/fmt/cs/student/formulare/Doc/AR-2026_2027/Sablona_Rozprava_k_tematu_disertacni-prace.docx",
+   "naslov": "Rozprava k tématu disertační práce",
+   "sha256": "ac6aa4c00e555f8c8e726f3d0fd95ad987fbf31e9cf583350232ce14c6f9659b",
+   "pravila": {},
+   "sporno": {
+    "prored": [
+     {
+      "vrijednost": 1.2,
+      "citat": "řádkování 1,2",
+      "mjesto": "odlomak 18",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 1,
+      "citat": "řádkování 1,0",
+      "mjesto": "odlomak 20",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "cz-vysoka-skola-banska-technicka-univerzita-ostrava-fmt",
+   "naziv": "Fakulta materiálově-technologická",
+   "url": "https://www.fmt.vsb.cz/export/sites/fmt/cs/student/formulare/Doc/AR-2026_2027/Sablona_Disertacni-prace.docx",
+   "naslov": "Disertační práce",
+   "sha256": "e87970fa22d7f14ac2df24c3baef63f9432f40de5826dbfdf151e9a87b8774cd",
+   "pravila": {},
+   "sporno": {
+    "prored": [
+     {
+      "vrijednost": 1.2,
+      "citat": "řádkování 1,2",
+      "mjesto": "odlomak 49",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 1,
+      "citat": "řádkování 1,0",
+      "mjesto": "odlomak 51",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "cz-vysoka-skola-banska-technicka-univerzita-ostrava-fmt",
+   "naziv": "Fakulta materiálově-technologická",
+   "url": "https://www.fmt.vsb.cz/export/sites/fmt/cs/student/formulare/Doc/AR-2026_2027/Sablona_Diplomova-prace.docx",
+   "naslov": "Šablona k diplomové práci",
+   "sha256": "bde84e6ada81b669a196e8a2ab9e9429fdc4590348f68d96fffb5ed446e49ac3",
+   "pravila": {},
+   "sporno": {
+    "prored": [
+     {
+      "vrijednost": 1.2,
+      "citat": "řádkování 1,2",
+      "mjesto": "odlomak 43",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 1,
+      "citat": "řádkování 1,0",
+      "mjesto": "odlomak 45",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "cz-vysoka-skola-banska-technicka-univerzita-ostrava-fmt",
+   "naziv": "Fakulta materiálově-technologická",
+   "url": "https://www.fmt.vsb.cz/export/sites/fmt/cs/student/formulare/Doc/AR-2022_2023/Guide_for_the_elaboration_of_masters_theses_2022_2023.pdf",
+   "naslov": "Guide for the Elaboration of Master’s Theses",
+   "sha256": "430090cdf1a83002039da4b49f95f7517f1aabf7b2a64b261782bae177199b21",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "processor on one side of A4 white paper, respecting the following recommended layout – Times New Roman",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "processor on one side of A4 white paper, respecting the following recommended layout – Times New Roman 12",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "1.5 line spac",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 2
+     },
+     "citat": "margins: top – 2.5 cm, bottom – 2.5 cm, left – 3 cm, right – 2 cm",
+     "mjesto": "stranica 2"
+    }
+   },
+   "sporno": {}
+  }
+ ]
+}

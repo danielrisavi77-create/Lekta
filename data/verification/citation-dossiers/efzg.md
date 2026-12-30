@@ -2,10 +2,10 @@
 
 Stil: **Harvard stil (službene upute EFZG za završni rad)** (token `harvard`)
 Izvor: Postupak prijave, izrade i obrane završnog rada na preddiplomskom sveučilišnom studiju (EFZG) (`efzg-postupak-zavrsni`)
-Snapshot: `data/sources/efzg/efzg-postupak-zavrsni.pdf` (hash `0807863ff289...`)
+Snapshot: `data/sources/efzg/efzg-postupak-zavrsni.txt` (hash `aadb48f526f7...`)
 
 ## STYLE-PIN dokaz  [str. 2] (rule-text)
-Otvori PDF: `data/sources/efzg/efzg-postupak-zavrsni.pdf#page=2`
+Otvori PDF: `data/sources/efzg/efzg-postupak-zavrsni.txt#page=2`
 ```
 PIN     : izvor propisuje stil "harvard" -> format ostaje obiteljski motor
 QUOTE   : ispravno citirati. Preporučuje se na tuđe radove upućivati harvardskim stilom navođenja literature.   [grep: OK]

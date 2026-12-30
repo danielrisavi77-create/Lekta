@@ -1,0 +1,3625 @@
+{
+ "zemlja": "PT",
+ "izvor": "ROR (CC0) i stranice ustanova",
+ "ustanove": [
+  {
+   "id": "pt-instituto-superior-de-educacao-e-trabalho",
+   "naziv": "Instituto Superior de Educação e Trabalho",
+   "ror": "https://ror.org/002gmks55",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "pt-instituto-superior-de-educacao-e-trabalho-sve",
+     "naziv": "Instituto Superior de Educação e Trabalho",
+     "web": "https://www.iset.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-instituto-superior-de-administracao-e-linguas",
+   "naziv": "Instituto Superior de Administração e Línguas",
+   "ror": "https://ror.org/003mte806",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-instituto-superior-de-administracao-e-linguas-sve",
+     "naziv": "Instituto Superior de Administração e Línguas",
+     "web": "https://isal.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-ipcb",
+   "naziv": "Universidade Politécnica de Castelo Branco",
+   "ror": "https://ror.org/004s18446",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-ipcb-sve",
+     "naziv": "Universidade Politécnica de Castelo Branco",
+     "web": "https://ipcb.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-cambridge-school",
+   "naziv": "Cambridge School",
+   "ror": "https://ror.org/006k1pa70",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-cambridge-school-sve",
+     "naziv": "Cambridge School",
+     "web": "https://www.cambridge.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-ipluso",
+   "naziv": "Instituto Politécnico da Lusofonia",
+   "ror": "https://ror.org/0077saz97",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-ipluso-sve",
+     "naziv": "Instituto Politécnico da Lusofonia",
+     "web": "https://www.ipluso.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-instituto-tecnico-artistico-e-profissional-de-coimbra",
+   "naziv": "Instituto Técnico Artístico e Profissional de Coimbra",
+   "ror": "https://ror.org/0087qvf80",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "pt-instituto-tecnico-artistico-e-profissional-de-coimbra-sve",
+     "naziv": "Instituto Técnico Artístico e Profissional de Coimbra",
+     "web": "https://www.itap-net.org/"
+    }
+   ]
+  },
+  {
+   "id": "pt-universidade-senior-contemporanea",
+   "naziv": "Universidade Sénior Contemporânea",
+   "ror": "https://ror.org/008836v19",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-universidade-senior-contemporanea-sve",
+     "naziv": "Universidade Sénior Contemporânea",
+     "web": "https://www.usc.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-instituto-superior-de-ciencias-educativas",
+   "naziv": "Instituto Superior de Lisboa e Vale do Tejo",
+   "ror": "https://ror.org/008wtrs16",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-instituto-superior-de-ciencias-educativas-sve",
+     "naziv": "Instituto Superior de Lisboa e Vale do Tejo",
+     "web": "https://www.isce.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-unidade-tecnologica-de-radioesterilizacao",
+   "naziv": "Unidade Tecnológica de Radioesterilização",
+   "ror": "https://ror.org/00ap6k638",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "pt-unidade-tecnologica-de-radioesterilizacao-sve",
+     "naziv": "Unidade Tecnológica de Radioesterilização",
+     "web": "https://utr.ctn.tecnico.ulisboa.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-universidade-de-coimbra-unidade-de-investigacao-e-desenvolvi",
+   "naziv": "Universidade de Coimbra Unidade de Investigação e Desenvolvimento Química-Física Molecular",
+   "ror": "https://ror.org/00cs0m088",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-universidade-de-coimbra-unidade-de-investigacao-e-desenvolvi-sve",
+     "naziv": "Universidade de Coimbra Unidade de Investigação e Desenvolvimento Química-Física Molecular",
+     "web": "https://qfm.uc.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-greater-lisbon-christian-academy",
+   "naziv": "Greater Lisbon Christian Academy",
+   "ror": "https://ror.org/00eb63538",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-greater-lisbon-christian-academy-sve",
+     "naziv": "Greater Lisbon Christian Academy",
+     "web": "https://www.glcaramada.org/"
+    }
+   ]
+  },
+  {
+   "id": "pt-instituto-de-etnomusicologia-centro-de-estudos-em-musica-e-d",
+   "naziv": "Instituto de Etnomusicologia - Centro de Estudos em Música e Dança",
+   "ror": "https://ror.org/00fe63682",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-instituto-de-etnomusicologia-centro-de-estudos-em-musica-e-d-sve",
+     "naziv": "Instituto de Etnomusicologia - Centro de Estudos em Música e Dança",
+     "web": "https://www.inetmd.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-cesap",
+   "naziv": "Cooperativa de Ensino Superior Artístico do Porto",
+   "ror": "https://ror.org/00ftahb81",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-cesap-sve",
+     "naziv": "Cooperativa de Ensino Superior Artístico do Porto",
+     "web": "https://cesap.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-teoria-e-historia-do-direito",
+   "naziv": "Teoria e História do Direito",
+   "ror": "https://ror.org/00h4pdn80",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-teoria-e-historia-do-direito-sve",
+     "naziv": "Teoria e História do Direito",
+     "web": "https://www.iuris.edu.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-atlantico-business-school",
+   "naziv": "Atlântico Business School",
+   "ror": "https://ror.org/00h974d79",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-atlantico-business-school-sve",
+     "naziv": "Atlântico Business School",
+     "web": "https://www.abs.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-universidade-catolica-portuguesa-braga",
+   "naziv": "Universidade Católica Portuguesa - Braga",
+   "ror": "https://ror.org/00j09zy03",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-universidade-catolica-portuguesa-braga-sve",
+     "naziv": "Universidade Católica Portuguesa - Braga",
+     "web": "https://braga.ucp.pt/"
+    },
+    {
+     "id": "pt-universidade-catolica-portuguesa-braga-ffcs",
+     "naziv": "Instituto de Computação e Ciência de Dados",
+     "web": "https://ffcs.braga.ucp.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-instituto-politecnico-da-maia",
+   "naziv": "Instituto Politécnico da Maia",
+   "ror": "https://ror.org/00jaxbw05",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-instituto-politecnico-da-maia-sve",
+     "naziv": "Instituto Politécnico da Maia",
+     "web": "https://www.ipmaia.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-instituto-superior-manuel-teixeira-gomes",
+   "naziv": "Instituto Superior Manuel Teixeira Gomes",
+   "ror": "https://ror.org/00jkkm943",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-instituto-superior-manuel-teixeira-gomes-sve",
+     "naziv": "Instituto Superior Manuel Teixeira Gomes",
+     "web": "https://www.ismat.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-universidade-de-coimbra",
+   "naziv": "Universidade de Coimbra",
+   "ror": "https://ror.org/04z8k9a98",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "pt-universidade-de-coimbra-sve",
+     "naziv": "Universidade de Coimbra",
+     "web": "https://www.uc.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-atlantica-instituto-universitario",
+   "naziv": "Atlântica Instituto Universitário",
+   "ror": "https://ror.org/00jrpyg10",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-atlantica-instituto-universitario-sve",
+     "naziv": "Atlântica Instituto Universitário",
+     "web": "https://www.uatlantica.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-universidade-nova-de-lisboa-associacao-para-a-inovacao-e-des",
+   "naziv": "Universidade Nova de Lisboa Associação para a Inovação e Desenvolvimento da FCT",
+   "ror": "https://ror.org/00js76g45",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-universidade-nova-de-lisboa-associacao-para-a-inovacao-e-des-sve",
+     "naziv": "Universidade Nova de Lisboa Associação para a Inovação e Desenvolvimento da FCT",
+     "web": "https://www.fct.unl.pt/"
+    },
+    {
+     "id": "pt-universidade-nova-de-lisboa-associacao-para-a-inovacao-e-des-cf",
+     "naziv": "Conselho de Faculdade",
+     "web": "https://www.cf.fct.unl.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-terra-scenica",
+   "naziv": "Terra Scenica",
+   "ror": "https://ror.org/00jtwxn03",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "pt-terra-scenica-sve",
+     "naziv": "Terra Scenica",
+     "web": "https://www.terra-scenica.com/"
+    }
+   ]
+  },
+  {
+   "id": "pt-escola-de-hotelaria-e-turismo-do-porto",
+   "naziv": "Escola de Hotelaria e Turismo do Porto",
+   "ror": "https://ror.org/00m2ka561",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-escola-de-hotelaria-e-turismo-do-porto-sve",
+     "naziv": "Escola de Hotelaria e Turismo do Porto",
+     "web": "https://escolas.turismodeportugal.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-lisbon-school-of-design",
+   "naziv": "Lisbon School of Design",
+   "ror": "https://ror.org/00n4c8134",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-lisbon-school-of-design-sve",
+     "naziv": "Lisbon School of Design",
+     "web": "https://lsd.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-universidade-de-aveiro",
+   "naziv": "Universidade de Aveiro",
+   "ror": "https://ror.org/00nt41z93",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-universidade-de-aveiro-sve",
+     "naziv": "Universidade de Aveiro",
+     "web": "https://www.ua.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-instituto-superior-de-espinho",
+   "naziv": "Instituto Superior de Espinho",
+   "ror": "https://ror.org/00p2tmy87",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "pt-instituto-superior-de-espinho-sve",
+     "naziv": "Instituto Superior de Espinho",
+     "web": "https://www.isesp.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-universidade-politecnica-de-braganca",
+   "naziv": "Universidade Politécnica de Bragança",
+   "ror": "https://ror.org/00prsav78",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-universidade-politecnica-de-braganca-sve",
+     "naziv": "Universidade Politécnica de Bragança",
+     "web": "https://unipb.pt/"
+    },
+    {
+     "id": "pt-universidade-politecnica-de-braganca-escoladenegocios",
+     "naziv": "business Escola de Negócios",
+     "web": "https://www.escoladenegocios.ipb.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-edcn",
+   "naziv": "Escola Artística de Dança do Conservatório Nacional",
+   "ror": "https://ror.org/00q4rrr38",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-edcn-sve",
+     "naziv": "Escola Artística de Dança do Conservatório Nacional",
+     "web": "https://edcn.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-instituto-superior-bissaya-barreto",
+   "naziv": "Instituto Superior Bissaya Barreto",
+   "ror": "https://ror.org/00s58vq35",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "pt-instituto-superior-bissaya-barreto-sve",
+     "naziv": "Instituto Superior Bissaya Barreto",
+     "web": "https://www.isbb.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-escola-superior-de-educadores-de-infancia-maria-ulrich",
+   "naziv": "Escola Superior de Educadores de Infância Maria Ulrich",
+   "ror": "https://ror.org/00t0h7472",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "pt-escola-superior-de-educadores-de-infancia-maria-ulrich-sve",
+     "naziv": "Escola Superior de Educadores de Infância Maria Ulrich",
+     "web": "https://www.api.edu.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-ipbeja",
+   "naziv": "Universidade Politécnica de Beja",
+   "ror": "https://ror.org/00t9n0h58",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-ipbeja-sve",
+     "naziv": "Universidade Politécnica de Beja",
+     "web": "https://www.ipbeja.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-escola-naval-unidade-organica-de-ensino-politecnico",
+   "naziv": "Escola Naval Unidade Orgânica de Ensino Politécnico",
+   "ror": "https://ror.org/00tdc7x54",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-escola-naval-unidade-organica-de-ensino-politecnico-sve",
+     "naziv": "Escola Naval Unidade Orgânica de Ensino Politécnico",
+     "web": "https://escolanaval.marinha.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-instituto-superior-de-entre-douro-e-vouga",
+   "naziv": "Instituto Superior de Entre Douro e Vouga",
+   "ror": "https://ror.org/00w53b262",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-instituto-superior-de-entre-douro-e-vouga-sve",
+     "naziv": "Instituto Superior de Entre Douro e Vouga",
+     "web": "http://www.isvouga.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-cooperativa-de-ensino-superior-politecnico-e-universitario",
+   "naziv": "Cooperativa de Ensino Superior Politécnico e Universitário",
+   "ror": "https://ror.org/00w7bj245",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-cooperativa-de-ensino-superior-politecnico-e-universitario-sve",
+     "naziv": "Cooperativa de Ensino Superior Politécnico e Universitário",
+     "web": "https://www.cespu.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-instituto-superior-de-linguas-e-administracao",
+   "naziv": "Instituto Superior de Línguas e Administração",
+   "ror": "https://ror.org/00ykktm91",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-instituto-superior-de-linguas-e-administracao-sve",
+     "naziv": "Instituto Superior de Línguas e Administração",
+     "web": "https://www.islaleiria.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-escola-superior-de-educacao-de-torres-novas",
+   "naziv": "Escola Superior de Educação de Torres Novas",
+   "ror": "https://ror.org/00z847107",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-escola-superior-de-educacao-de-torres-novas-sve",
+     "naziv": "Escola Superior de Educação de Torres Novas",
+     "web": "http://www.esetn.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-universidade-lusiada",
+   "naziv": "Universidade Lusíada",
+   "ror": "https://ror.org/00zjprf31",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-universidade-lusiada-sve",
+     "naziv": "Universidade Lusíada",
+     "web": "https://www.lis.ulusiada.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-libphys",
+   "naziv": "LIBPhys-UL",
+   "ror": "https://ror.org/00zxx1774",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-libphys-sve",
+     "naziv": "LIBPhys-UL",
+     "web": "https://libphys.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-universidade-de-leiria-e-oeste",
+   "naziv": "Universidade de Leiria e Oeste",
+   "ror": "https://ror.org/010dvvh94",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-universidade-de-leiria-e-oeste-sve",
+     "naziv": "Universidade de Leiria e Oeste",
+     "web": "https://www.ulo.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-escola-universitaria-vasco-da-gama",
+   "naziv": "Escola Universitária Vasco da Gama",
+   "ror": "https://ror.org/01114f477",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-escola-universitaria-vasco-da-gama-sve",
+     "naziv": "Escola Universitária Vasco da Gama",
+     "web": "https://www.euvg.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-escola-superior-de-saude-da-cruz-vermelha-portuguesa",
+   "naziv": "Escola Superior de Saúde da Cruz Vermelha Portuguesa",
+   "ror": "https://ror.org/0120ae790",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-escola-superior-de-saude-da-cruz-vermelha-portuguesa-sve",
+     "naziv": "Escola Superior de Saúde da Cruz Vermelha Portuguesa",
+     "web": "https://www.esscvp.eu/"
+    }
+   ]
+  },
+  {
+   "id": "pt-comprehensive-health-research-centre",
+   "naziv": "Comprehensive Health Research Centre",
+   "ror": "https://ror.org/012bp0978",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-comprehensive-health-research-centre-sve",
+     "naziv": "Comprehensive Health Research Centre",
+     "web": "https://www.chrc.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-instituto-superior-de-ciencias-do-trabalho-e-da-empresa",
+   "naziv": "Iscte – Instituto Universitário de Lisboa",
+   "ror": "https://ror.org/014837179",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-instituto-superior-de-ciencias-do-trabalho-e-da-empresa-sve",
+     "naziv": "Iscte – Instituto Universitário de Lisboa",
+     "web": "https://www.iscte-iul.pt/"
+    },
+    {
+     "id": "pt-instituto-superior-de-ciencias-do-trabalho-e-da-empresa-ciencia",
+     "naziv": "Diniz Lopes Diretor da Escola de Ciências Sociais e Humanas",
+     "web": "https://ciencia.iscte-iul.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-universidade-do-algarve",
+   "naziv": "Universidade do Algarve",
+   "ror": "https://ror.org/014g34x36",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-universidade-do-algarve-sve",
+     "naziv": "Universidade do Algarve",
+     "web": "https://www.ualg.pt/"
+    },
+    {
+     "id": "pt-universidade-do-algarve-esec",
+     "naziv": "Escola Superior de Educação e Comunicação",
+     "web": "https://esec.ualg.pt/"
+    },
+    {
+     "id": "pt-universidade-do-algarve-esght",
+     "naziv": "Escola Superior de Gestão, Hotelaria e Turismo",
+     "web": "https://esght.ualg.pt/"
+    },
+    {
+     "id": "pt-universidade-do-algarve-ess",
+     "naziv": "Escola Superior de Saúde",
+     "web": "https://ess.ualg.pt/"
+    },
+    {
+     "id": "pt-universidade-do-algarve-fchs",
+     "naziv": "Faculdade de Ciências Humanas e Sociais",
+     "web": "https://fchs.ualg.pt/"
+    },
+    {
+     "id": "pt-universidade-do-algarve-fct",
+     "naziv": "Faculdade de Ciências e Tecnologia",
+     "web": "https://fct.ualg.pt/"
+    },
+    {
+     "id": "pt-universidade-do-algarve-fe",
+     "naziv": "Faculdade de Economia",
+     "web": "https://fe.ualg.pt/"
+    },
+    {
+     "id": "pt-universidade-do-algarve-fmcb",
+     "naziv": "Faculdade de Medicina e Ciências Biomédicas",
+     "web": "https://fmcb.ualg.pt/"
+    },
+    {
+     "id": "pt-universidade-do-algarve-ise",
+     "naziv": "Instituto Superior de Engenharia",
+     "web": "https://ise.ualg.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-universidade-lusiada-de-vila-nova-de-famalicao",
+   "naziv": "Universidade Lusíada de Vila Nova de Famalicão",
+   "ror": "https://ror.org/014q1bn90",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "pt-universidade-lusiada-de-vila-nova-de-famalicao-sve",
+     "naziv": "Universidade Lusíada de Vila Nova de Famalicão",
+     "web": "https://www.fam.ulusiada.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-ess-norte-cvp",
+   "naziv": "Escola Superior de Saúde Norte da Cruz Vermelha Portuguesa",
+   "ror": "https://ror.org/015nkmw43",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-ess-norte-cvp-sve",
+     "naziv": "Escola Superior de Saúde Norte da Cruz Vermelha Portuguesa",
+     "web": "https://essnortecvp.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-escola-superior-de-educacao-de-fafe",
+   "naziv": "Escola Superior de Educação de Fafe",
+   "ror": "https://ror.org/016jxby71",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-escola-superior-de-educacao-de-fafe-sve",
+     "naziv": "Escola Superior de Educação de Fafe",
+     "web": "https://iees.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-escola-superior-de-tecnologia-da-saude-de-coimbra",
+   "naziv": "Escola Superior de Tecnologia da Saúde de Coimbra",
+   "ror": "https://ror.org/018j3hx85",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-escola-superior-de-tecnologia-da-saude-de-coimbra-sve",
+     "naziv": "Escola Superior de Tecnologia da Saúde de Coimbra",
+     "web": "https://www.estescoimbra.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-ispa-instituto-universitario",
+   "naziv": "ISPA - Instituto Universitário",
+   "ror": "https://ror.org/019yg0716",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "pt-ispa-instituto-universitario-sve",
+     "naziv": "ISPA - Instituto Universitário",
+     "web": "https://www.ispa.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-universidade-politecnica-de-setubal",
+   "naziv": "Universidade Politécnica de Setúbal",
+   "ror": "https://ror.org/01bvjz807",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "pt-universidade-politecnica-de-setubal-sve",
+     "naziv": "Universidade Politécnica de Setúbal",
+     "web": "https://www.ips.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-universidade-de-lisboa",
+   "naziv": "Universidade de Lisboa",
+   "ror": "https://ror.org/01c27hj86",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-universidade-de-lisboa-sve",
+     "naziv": "Universidade de Lisboa",
+     "web": "https://www.ulisboa.pt/"
+    },
+    {
+     "id": "pt-universidade-de-lisboa-artis",
+     "naziv": "ARTIS - Institute of Art History, School of Arts and Humanities, University of Lisbon",
+     "web": "https://www.artis.letras.ulisboa.pt/"
+    },
+    {
+     "id": "pt-universidade-de-lisboa-contactos",
+     "naziv": "Museus e Instituto de Investigação Científica Tropical",
+     "web": "https://contactos.ulisboa.pt/"
+    },
+    {
+     "id": "pt-universidade-de-lisboa-epg",
+     "naziv": "Escola de Pós-Graduação",
+     "web": "https://epg.ulisboa.pt/"
+    },
+    {
+     "id": "pt-universidade-de-lisboa-isa",
+     "naziv": "Instituto Superior de Agronomia",
+     "web": "https://www.isa.ulisboa.pt/"
+    },
+    {
+     "id": "pt-universidade-de-lisboa-letras",
+     "naziv": "Faculdade de Letras",
+     "web": "https://www.letras.ulisboa.pt/"
+    },
+    {
+     "id": "pt-universidade-de-lisboa-psicologia",
+     "naziv": "Psicologia ULisboa - Faculdade de Psicologia da Universidade de Lisboa",
+     "web": "https://www.psicologia.ulisboa.pt/"
+    },
+    {
+     "id": "pt-universidade-de-lisboa-enfermagem",
+     "naziv": "ESEUL – Escola Superior de Enfermagem da Universidade de Lisboa",
+     "web": "https://enfermagem.ulisboa.pt/"
+    },
+    {
+     "id": "pt-universidade-de-lisboa-faculdade-de-medicina-veterinaria",
+     "naziv": "Faculdade de Medicina Veterinária",
+     "web": "https://www.ulisboa.pt/",
+     "izDokumenta": true
+    },
+    {
+     "id": "pt-universidade-de-lisboa-faculdade-de-medicina",
+     "naziv": "Faculdade de Medicina",
+     "web": "https://www.ulisboa.pt/",
+     "izDokumenta": true
+    }
+   ]
+  },
+  {
+   "id": "pt-instituto-politecnico-jean-piaget-do-norte",
+   "naziv": "Instituto Politécnico Jean Piaget do Norte",
+   "ror": "https://ror.org/01dm2vg23",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-instituto-politecnico-jean-piaget-do-norte-sve",
+     "naziv": "Instituto Politécnico Jean Piaget do Norte",
+     "web": "https://ipiaget.org/"
+    }
+   ]
+  },
+  {
+   "id": "pt-isla",
+   "naziv": "ISLA Santarém - Instituto Politécnico",
+   "ror": "https://ror.org/01g2xkw11",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-isla-sve",
+     "naziv": "ISLA Santarém - Instituto Politécnico",
+     "web": "https://www.islasantarem.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-instituto-nacional-de-administracao",
+   "naziv": "Instituto Nacional de Administração, I. P.",
+   "ror": "https://ror.org/01h394058",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-instituto-nacional-de-administracao-sve",
+     "naziv": "Instituto Nacional de Administração, I. P.",
+     "web": "https://www.ina.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-instituto-de-artes-visuais-design-e-marketing",
+   "naziv": "Instituto de Artes Visuais, Design e Marketing",
+   "ror": "https://ror.org/01js43d58",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "pt-instituto-de-artes-visuais-design-e-marketing-sve",
+     "naziv": "Instituto de Artes Visuais, Design e Marketing",
+     "web": "https://www.iade.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-escola-superior-de-enfermagem-s-francisco-das-misericordias",
+   "naziv": "Escola Superior de Enfermagem S. Francisco das Misericórdias",
+   "ror": "https://ror.org/01n85qf05",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-escola-superior-de-enfermagem-s-francisco-das-misericordias-sve",
+     "naziv": "Escola Superior de Enfermagem S. Francisco das Misericórdias",
+     "web": "https://esesfm.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-instituto-politecnico-de-coimbra",
+   "naziv": "Universidade Politécnica de Coimbra",
+   "ror": "https://ror.org/01n8x4993",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-instituto-politecnico-de-coimbra-sve",
+     "naziv": "Universidade Politécnica de Coimbra",
+     "web": "https://www.ipc.pt/"
+    },
+    {
+     "id": "pt-instituto-politecnico-de-coimbra-estesc",
+     "naziv": "ESTESC – Escola Superior de Tecnologia da Saúde de Coimbra",
+     "web": "https://www.estesc.ipc.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-ivar",
+   "naziv": "Instituto de Investigação em Vulcanologia e Avaliação de Riscos",
+   "ror": "https://ror.org/01ncf8q17",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "pt-ivar-sve",
+     "naziv": "Instituto de Investigação em Vulcanologia e Avaliação de Riscos",
+     "web": "https://www.cvarg.azores.gov.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-escola-superior-de-saude-egas-moniz",
+   "naziv": "Escola Superior de Saúde Egas Moniz",
+   "ror": "https://ror.org/01prbq409",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-escola-superior-de-saude-egas-moniz-sve",
+     "naziv": "Escola Superior de Saúde Egas Moniz",
+     "web": "https://www.egasmoniz.com.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-isel",
+   "naziv": "Instituto Superior de Engenharia de Lisboa",
+   "ror": "https://ror.org/01r19ms56",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-isel-sve",
+     "naziv": "Instituto Superior de Engenharia de Lisboa",
+     "web": "https://www.isel.pt/"
+    },
+    {
+     "id": "pt-isel-fit",
+     "naziv": "Instituto Superior de Engenharia de Lisboa",
+     "web": "https://fit.isel.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-universidade-autonoma-de-lisboa",
+   "naziv": "Universidade Autónoma de Lisboa",
+   "ror": "https://ror.org/01ryrwk91",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-universidade-autonoma-de-lisboa-sve",
+     "naziv": "Universidade Autónoma de Lisboa",
+     "web": "https://autonoma.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-escola-superior-artistica-do-porto",
+   "naziv": "Escola Superior Artística do Porto",
+   "ror": "https://ror.org/01vgbcw83",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-escola-superior-artistica-do-porto-sve",
+     "naziv": "Escola Superior Artística do Porto",
+     "web": "http://www.esap.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-escola-superior-de-actividades-imobiliarias",
+   "naziv": "Escola Superior de Actividades Imobiliárias",
+   "ror": "https://ror.org/01vsrcf54",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-escola-superior-de-actividades-imobiliarias-sve",
+     "naziv": "Escola Superior de Actividades Imobiliárias",
+     "web": "https://esai.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-eurolinguas",
+   "naziv": "Eurolínguas",
+   "ror": "https://ror.org/01x19ms63",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-eurolinguas-sve",
+     "naziv": "Eurolínguas",
+     "web": "https://eurolinguas.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-escola-superior-nautica-infante-d-henrique",
+   "naziv": "Escola Superior Náutica Infante Dom Henrique",
+   "ror": "https://ror.org/01xdt7541",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-escola-superior-nautica-infante-d-henrique-sve",
+     "naziv": "Escola Superior Náutica Infante Dom Henrique",
+     "web": "https://www.enautica.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-escola-superior-de-saude-atlantica",
+   "naziv": "Escola Superior de Saúde Atlântica",
+   "ror": "https://ror.org/01ykr4004",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-escola-superior-de-saude-atlantica-sve",
+     "naziv": "Escola Superior de Saúde Atlântica",
+     "web": "https://essatla.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-instituto-superior-de-ciencias-da-administracao",
+   "naziv": "Instituto Superior de Ciências da Administração",
+   "ror": "https://ror.org/020nckd56",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "pt-instituto-superior-de-ciencias-da-administracao-sve",
+     "naziv": "Instituto Superior de Ciências da Administração",
+     "web": "https://www.iscad.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-instituto-de-ciencias-sociais",
+   "naziv": "Instituto de Ciências Sociais da Universidade de Lisboa",
+   "ror": "https://ror.org/020rfvw83",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-instituto-de-ciencias-sociais-sve",
+     "naziv": "Instituto de Ciências Sociais da Universidade de Lisboa",
+     "web": "https://www.ics.ulisboa.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-isce-douro",
+   "naziv": "Instituto Superior de Ciências Educativas do Douro",
+   "ror": "https://ror.org/0222yqz05",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-isce-douro-sve",
+     "naziv": "Instituto Superior de Ciências Educativas do Douro",
+     "web": "https://www.iscedouro.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-universidade-politecnica-de-viseu",
+   "naziv": "Universidade Politécnica de Viseu",
+   "ror": "https://ror.org/0235kxk33",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-universidade-politecnica-de-viseu-sve",
+     "naziv": "Universidade Politécnica de Viseu",
+     "web": "https://ipv.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-academia-militar",
+   "naziv": "Academia Militar",
+   "ror": "https://ror.org/0245c5212",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-academia-militar-sve",
+     "naziv": "Academia Militar",
+     "web": "https://academiamilitar.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-universidade-politecnica-da-guarda",
+   "naziv": "Universidade Politécnica da Guarda",
+   "ror": "https://ror.org/02463v873",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-universidade-politecnica-da-guarda-sve",
+     "naziv": "Universidade Politécnica da Guarda",
+     "web": "https://politecnicoguarda.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-esel",
+   "naziv": "Escola Superior de Enfermagem da Universidade de Lisboa",
+   "ror": "https://ror.org/027065c48",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-esel-sve",
+     "naziv": "Escola Superior de Enfermagem da Universidade de Lisboa",
+     "web": "https://esel.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-iscsp",
+   "naziv": "Universidade de Lisboa Instituto do Oriente",
+   "ror": "https://ror.org/028mw1j46",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-iscsp-sve",
+     "naziv": "Universidade de Lisboa Instituto do Oriente",
+     "web": "https://ioriente.iscsp.ulisboa.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-instituto-nacional-de-estatistica",
+   "naziv": "Instituto Nacional de Estatística",
+   "ror": "https://ror.org/0298rr784",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "pt-instituto-nacional-de-estatistica-sve",
+     "naziv": "Instituto Nacional de Estatística",
+     "web": "https://www.ine.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-instituto-universitario-militar",
+   "naziv": "Instituto Universitário Militar",
+   "ror": "https://ror.org/029me2p54",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-instituto-universitario-militar-sve",
+     "naziv": "Instituto Universitário Militar",
+     "web": "https://www.ium.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-isla-instituto-politecnico-de-gestao-e-tecnologia",
+   "naziv": "ISLA - Instituto Politécnico de Gestão e Tecnologia",
+   "ror": "https://ror.org/02ad08x68",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-isla-instituto-politecnico-de-gestao-e-tecnologia-sve",
+     "naziv": "ISLA - Instituto Politécnico de Gestão e Tecnologia",
+     "web": "https://www.islagaia.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-iade-superior-de-marketing-e-publicidade",
+   "naziv": "IADE Superior de Marketing e Publicidade",
+   "ror": "https://ror.org/02aea0q64",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-iade-superior-de-marketing-e-publicidade-sve",
+     "naziv": "IADE Superior de Marketing e Publicidade",
+     "web": "https://www.iade.europeia.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-instituto-superior-de-ciencias-da-informacao-e-da-administra",
+   "naziv": "Instituto Superior de Ciências da Informação e da Administração",
+   "ror": "https://ror.org/02b730m35",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-instituto-superior-de-ciencias-da-informacao-e-da-administra-sve",
+     "naziv": "Instituto Superior de Ciências da Informação e da Administração",
+     "web": "http://www.iscia.edu.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-instituto-politecnico-de-santarem",
+   "naziv": "Universidade Politécnica de Santarém",
+   "ror": "https://ror.org/02bbx2g30",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-instituto-politecnico-de-santarem-sve",
+     "naziv": "Universidade Politécnica de Santarém",
+     "web": "https://www.ipsantarem.pt/"
+    },
+    {
+     "id": "pt-instituto-politecnico-de-santarem-w3",
+     "naziv": "Escola Superior de Educação",
+     "web": "https://w3.ese.unisantarem.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-isoplexis-banco-de-germoplasma",
+   "naziv": "ISOPlexis Banco de Germoplasma",
+   "ror": "https://ror.org/02c4ps936",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-isoplexis-banco-de-germoplasma-sve",
+     "naziv": "ISOPlexis Banco de Germoplasma",
+     "web": "https://isoplexis.uma.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-instituto-superior-miguel-torga",
+   "naziv": "Instituto Superior Miguel Torga",
+   "ror": "https://ror.org/04xkdwy10",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-instituto-superior-miguel-torga-sve",
+     "naziv": "Instituto Superior Miguel Torga",
+     "web": "https://ismt.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-international-house-porto-foz",
+   "naziv": "International House Porto Foz",
+   "ror": "https://ror.org/02d9h1y41",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-international-house-porto-foz-sve",
+     "naziv": "International House Porto Foz",
+     "web": "https://www.ihporto.org/"
+    }
+   ]
+  },
+  {
+   "id": "pt-escola-superior-artistica-do-porto-guimaraes",
+   "naziv": "Escola Superior Artística do Porto - Guimarães",
+   "ror": "https://ror.org/02dqsz009",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-escola-superior-artistica-do-porto-guimaraes-sve",
+     "naziv": "Escola Superior Artística do Porto - Guimarães",
+     "web": "https://www.esap-gmr.com/"
+    }
+   ]
+  },
+  {
+   "id": "pt-universidade-lusiada-centro-universitario-lusiada-norte-camp",
+   "naziv": "Universidade Lusíada - Centro Universitário Lusíada - Norte (campus do Porto)",
+   "ror": "https://ror.org/02e9q2112",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-universidade-lusiada-centro-universitario-lusiada-norte-camp-sve",
+     "naziv": "Universidade Lusíada - Centro Universitário Lusíada - Norte (campus do Porto)",
+     "web": "https://www.por.ulusiada.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-escola-superior-de-enfermagem-de-santa-maria",
+   "naziv": "Escola Superior de Enfermagem de Santa Maria",
+   "ror": "https://ror.org/02evem426",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-escola-superior-de-enfermagem-de-santa-maria-sve",
+     "naziv": "Escola Superior de Enfermagem de Santa Maria",
+     "web": "https://www.santamariasaude.pt/"
+    },
+    {
+     "id": "pt-escola-superior-de-enfermagem-de-santa-maria-moodle",
+     "naziv": "Escola Superior de Saúde de Santa Maria",
+     "web": "https://moodle.santamariasaude.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-universidade-de-evora",
+   "naziv": "Universidade de Évora",
+   "ror": "https://ror.org/02gyps716",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-universidade-de-evora-sve",
+     "naziv": "Universidade de Évora",
+     "web": "https://www.uevora.pt/"
+    },
+    {
+     "id": "pt-universidade-de-evora-gdoc",
+     "naziv": "ICT Instituto de Ciências da Terra",
+     "web": "https://gdoc.uevora.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-institute-for-systems-and-technologies-of-information-contro",
+   "naziv": "Institute for Systems and Technologies of Information, Control and Communication",
+   "ror": "https://ror.org/02hdqvp39",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-institute-for-systems-and-technologies-of-information-contro-sve",
+     "naziv": "Institute for Systems and Technologies of Information, Control and Communication",
+     "web": "https://www.insticc.org/"
+    }
+   ]
+  },
+  {
+   "id": "pt-universidade-do-porto-molecular-microbiology",
+   "naziv": "Universidade do Porto Molecular Microbiology",
+   "ror": "https://ror.org/02ht1tz09",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-universidade-do-porto-molecular-microbiology-sve",
+     "naziv": "Universidade do Porto Molecular Microbiology",
+     "web": "https://www.i3s.up.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-ess-fp",
+   "naziv": "Escola Superior de Saúde da Fundação 'Fernando Pessoa'",
+   "ror": "https://ror.org/02jfe2t95",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-ess-fp-sve",
+     "naziv": "Escola Superior de Saúde da Fundação 'Fernando Pessoa'",
+     "web": "https://ess.fernandopessoa.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-instituto-superior-de-comunicacao-empresarial",
+   "naziv": "Instituto Superior de Comunicação Empresarial",
+   "ror": "https://ror.org/02khzxe16",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "pt-instituto-superior-de-comunicacao-empresarial-sve",
+     "naziv": "Instituto Superior de Comunicação Empresarial",
+     "web": "https://www.iscem.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-instituto-politecnico-de-portalegre-bioenergy-and-business-i",
+   "naziv": "Instituto Politécnico de Portalegre Bioenergy and Business Incubator of Portalegre",
+   "ror": "https://ror.org/02n3mew76",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-instituto-politecnico-de-portalegre-bioenergy-and-business-i-sve",
+     "naziv": "Instituto Politécnico de Portalegre Bioenergy and Business Incubator of Portalegre",
+     "web": "https://www.biobip.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-escola-superior-de-hotelaria-e-turismo-do-estoril",
+   "naziv": "Escola Superior de Hotelaria e Turismo do Estoril",
+   "ror": "https://ror.org/02nr1jd69",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-escola-superior-de-hotelaria-e-turismo-do-estoril-sve",
+     "naziv": "Escola Superior de Hotelaria e Turismo do Estoril",
+     "web": "https://www.eshte.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-universidade-aberta",
+   "naziv": "Universidade Aberta",
+   "ror": "https://ror.org/02rv3w387",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-universidade-aberta-sve",
+     "naziv": "Universidade Aberta",
+     "web": "https://portal.uab.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-ies-social-business-school",
+   "naziv": "IES-Social Business School",
+   "ror": "https://ror.org/02w5kge70",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-ies-social-business-school-sve",
+     "naziv": "IES-Social Business School",
+     "web": "https://www.ies-sbs.org/"
+    }
+   ]
+  },
+  {
+   "id": "pt-instituto-multimedia",
+   "naziv": "Instituto Multimedia",
+   "ror": "https://ror.org/02wrd4h10",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-instituto-multimedia-sve",
+     "naziv": "Instituto Multimedia",
+     "web": "https://www.imultimedia.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-universidade-nova-de-lisboa",
+   "naziv": "Universidade Nova de Lisboa",
+   "ror": "https://ror.org/02xankh89",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "pt-universidade-nova-de-lisboa-sve",
+     "naziv": "Universidade Nova de Lisboa",
+     "web": "https://www.unl.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-labbels",
+   "naziv": "Labbels",
+   "ror": "https://ror.org/02ygkva69",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "pt-labbels-sve",
+     "naziv": "Labbels",
+     "web": "https://www.labbels.uminho.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-consultores-de-linguas",
+   "naziv": "Consultores de Línguas",
+   "ror": "https://ror.org/02yndkk15",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "pt-consultores-de-linguas-sve",
+     "naziv": "Consultores de Línguas",
+     "web": "https://speakwell.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-instituto-superior-de-servico-social-do-porto",
+   "naziv": "Instituto Superior de Serviço Social do Porto",
+   "ror": "https://ror.org/0304t8e63",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-instituto-superior-de-servico-social-do-porto-sve",
+     "naziv": "Instituto Superior de Serviço Social do Porto",
+     "web": "https://isssp.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-instituto-superior-de-ciencias-policiais-e-seguranca-interna",
+   "naziv": "Instituto Superior de Ciências Policiais e Segurança Interna",
+   "ror": "https://ror.org/0307h0f23",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "pt-instituto-superior-de-ciencias-policiais-e-seguranca-interna-sve",
+     "naziv": "Instituto Superior de Ciências Policiais e Segurança Interna",
+     "web": "https://www.iscpsi.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-instituto-superior-de-ciencias-empresariais-e-do-turismo",
+   "naziv": "Instituto Superior de Ciências Empresariais e do Turismo",
+   "ror": "https://ror.org/031vecd37",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-instituto-superior-de-ciencias-empresariais-e-do-turismo-sve",
+     "naziv": "Instituto Superior de Ciências Empresariais e do Turismo",
+     "web": "https://iscet.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-gulbenkian-institute-for-molecular-medicine",
+   "naziv": "Gulbenkian Institute for Molecular Medicine",
+   "ror": "https://ror.org/0346k0491",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-gulbenkian-institute-for-molecular-medicine-sve",
+     "naziv": "Gulbenkian Institute for Molecular Medicine",
+     "web": "https://gimm.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-escola-superior-de-enfermagem-da-universidade-do-porto",
+   "naziv": "Escola Superior de Enfermagem da Universidade do Porto",
+   "ror": "https://ror.org/03562fh87",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "pt-escola-superior-de-enfermagem-da-universidade-do-porto-sve",
+     "naziv": "Escola Superior de Enfermagem da Universidade do Porto",
+     "web": "https://www.esenf.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-iscte-business-school",
+   "naziv": "ISCTE Business School",
+   "ror": "https://ror.org/035zg3a51",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-iscte-business-school-sve",
+     "naziv": "ISCTE Business School",
+     "web": "https://ibs.iscte-iul.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-aese-business-school",
+   "naziv": "AESE Business School",
+   "ror": "https://ror.org/0374j2r33",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-aese-business-school-sve",
+     "naziv": "AESE Business School",
+     "web": "https://www.aese.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-universidade-do-minho",
+   "naziv": "Universidade do Minho",
+   "ror": "https://ror.org/037wpkx04",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-universidade-do-minho-sve",
+     "naziv": "Universidade do Minho",
+     "web": "https://www.uminho.pt/"
+    },
+    {
+     "id": "pt-universidade-do-minho-direito",
+     "naziv": "Escola de Direito",
+     "web": "https://www.direito.uminho.pt/"
+    },
+    {
+     "id": "pt-universidade-do-minho-eaad",
+     "naziv": "Escola de Arquitetura, Arte e Design",
+     "web": "https://www.eaad.uminho.pt/"
+    },
+    {
+     "id": "pt-universidade-do-minho-ecum",
+     "naziv": "Escola de Ciências",
+     "web": "https://www.ecum.uminho.pt/"
+    },
+    {
+     "id": "pt-universidade-do-minho-eeg",
+     "naziv": "Escola de Economia e Gestão",
+     "web": "https://www.eeg.uminho.pt/"
+    },
+    {
+     "id": "pt-universidade-do-minho-elach",
+     "naziv": "Escola de Letras, Artes e Ciências Humanas",
+     "web": "https://www.elach.uminho.pt/"
+    },
+    {
+     "id": "pt-universidade-do-minho-eng",
+     "naziv": "Escola de Engenharia",
+     "web": "https://www.eng.uminho.pt/"
+    },
+    {
+     "id": "pt-universidade-do-minho-ese",
+     "naziv": "Escola Superior de Enfermagem",
+     "web": "https://www.ese.uminho.pt/"
+    },
+    {
+     "id": "pt-universidade-do-minho-ics",
+     "naziv": "Instituto de Ciências Sociais",
+     "web": "https://www.ics.uminho.pt/"
+    },
+    {
+     "id": "pt-universidade-do-minho-ie",
+     "naziv": "Instituto de Educação",
+     "web": "https://www.ie.uminho.pt/"
+    },
+    {
+     "id": "pt-universidade-do-minho-ipc",
+     "naziv": "Instituto de Polímeros e Compósitos (IPC)",
+     "web": "https://www.ipc.uminho.pt/"
+    },
+    {
+     "id": "pt-universidade-do-minho-med",
+     "naziv": "Escola de Medicina",
+     "web": "https://www.med.uminho.pt/"
+    },
+    {
+     "id": "pt-universidade-do-minho-psi",
+     "naziv": "Escola de Psicologia",
+     "web": "https://www.psi.uminho.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-audax-iscte",
+   "naziv": "Audax ISCTE",
+   "ror": "https://ror.org/038586y26",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-audax-iscte-sve",
+     "naziv": "Audax ISCTE",
+     "web": "https://audax.iscte-iul.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-instituto-portugues-de-administracao-de-marketing",
+   "naziv": "Instituto Português de Administração de Marketing",
+   "ror": "https://ror.org/039efr729",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-instituto-portugues-de-administracao-de-marketing-sve",
+     "naziv": "Instituto Português de Administração de Marketing",
+     "web": "https://www.ipam.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-uminho-ceb",
+   "naziv": "Universidade do Minho Centro de Engenharia Biológica",
+   "ror": "https://ror.org/039hb9t88",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-uminho-ceb-sve",
+     "naziv": "Universidade do Minho Centro de Engenharia Biológica",
+     "web": "https://www.ceb.uminho.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-escola-superior-de-educacao-de-paula-frassinetti",
+   "naziv": "Escola Superior de Educação de Paula Frassinetti",
+   "ror": "https://ror.org/03a4d8673",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-escola-superior-de-educacao-de-paula-frassinetti-sve",
+     "naziv": "Escola Superior de Educação de Paula Frassinetti",
+     "web": "http://www.esepf.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-universidade-catolica-portuguesa",
+   "naziv": "Universidade Católica Portuguesa",
+   "ror": "https://ror.org/03b9snr86",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-universidade-catolica-portuguesa-sve",
+     "naziv": "Universidade Católica Portuguesa",
+     "web": "https://www.ucp.pt/"
+    },
+    {
+     "id": "pt-universidade-catolica-portuguesa-fd",
+     "naziv": "Católica | Lisbon School of Law",
+     "web": "https://fd.lisboa.ucp.pt/"
+    },
+    {
+     "id": "pt-universidade-catolica-portuguesa-fmd",
+     "naziv": "Faculdade de Medicina Dentária",
+     "web": "https://fmd.viseu.ucp.pt/"
+    },
+    {
+     "id": "pt-universidade-catolica-portuguesa-ics",
+     "naziv": "Faculdade de Ciências da Saúde e Enfermagem",
+     "web": "https://fcse.lisboa.ucp.pt/"
+    },
+    {
+     "id": "pt-universidade-catolica-portuguesa-iep",
+     "naziv": "Instituto de Estudos Políticos",
+     "web": "https://iep.lisboa.ucp.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-historia-territorios-e-comunidades",
+   "naziv": "História Territórios e Comunidades",
+   "ror": "https://ror.org/03bajzn32",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-historia-territorios-e-comunidades-sve",
+     "naziv": "História Territórios e Comunidades",
+     "web": "https://htc.fcsh.unl.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-igc-cdh",
+   "naziv": "Universidade de Coimbra Ius Gentium Conimbrigae Centro de Direitos Humanos",
+   "ror": "https://ror.org/03bm2y510",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-igc-cdh-sve",
+     "naziv": "Universidade de Coimbra Ius Gentium Conimbrigae Centro de Direitos Humanos",
+     "web": "https://igc.fd.uc.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-iitaa",
+   "naziv": "Instituto de Investigação e Tecnologia da Agronomia e Meio Ambiente",
+   "ror": "https://ror.org/03cet5v54",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-iitaa-sve",
+     "naziv": "Instituto de Investigação e Tecnologia da Agronomia e Meio Ambiente",
+     "web": "https://iitaa.uac.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-escola-superior-de-enfermagem-de-sao-jose-de-cluny",
+   "naziv": "Escola Superior de Enfermagem de São José de Cluny",
+   "ror": "https://ror.org/03d5pp684",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-escola-superior-de-enfermagem-de-sao-jose-de-cluny-sve",
+     "naziv": "Escola Superior de Enfermagem de São José de Cluny",
+     "web": "https://www.esesjcluny.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-instituto-superior-tecnico",
+   "naziv": "Instituto Superior Técnico",
+   "ror": "https://ror.org/03db2by73",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-instituto-superior-tecnico-sve",
+     "naziv": "Instituto Superior Técnico",
+     "web": "https://tecnico.ulisboa.pt/"
+    },
+    {
+     "id": "pt-instituto-superior-tecnico-cqe",
+     "naziv": "Instituto de Ciências Moleculares (IMS)",
+     "web": "http://cqe.ist.utl.pt/"
+    },
+    {
+     "id": "pt-instituto-superior-tecnico-df",
+     "naziv": "Department of Physics - Instituto Superior Técnico - Departamento de Física",
+     "web": "https://fisica.tecnico.ulisboa.pt/"
+    },
+    {
+     "id": "pt-instituto-superior-tecnico-ibb",
+     "naziv": "Instituto de Bioengenharia e Biociências (iBB)",
+     "web": "https://ibb.tecnico.ulisboa.pt/"
+    },
+    {
+     "id": "pt-instituto-superior-tecnico-idmec",
+     "naziv": "Instituto de Engenharia Mecânica (idMEC)",
+     "web": "https://www.idmec.tecnico.ulisboa.pt/"
+    },
+    {
+     "id": "pt-instituto-superior-tecnico-ipfn",
+     "naziv": "Instituto de Plasmas e Fusão Nuclear (IPFN)",
+     "web": "https://www.ipfn.tecnico.ulisboa.pt/"
+    },
+    {
+     "id": "pt-instituto-superior-tecnico-iti",
+     "naziv": "Instituto de Tecnologias Interativas (ITI)",
+     "web": "https://iti.larsys.pt/"
+    },
+    {
+     "id": "pt-instituto-superior-tecnico-maretec",
+     "naziv": "Instituto Superior Técnico",
+     "web": "https://maretec.tecnico.ulisboa.pt/"
+    },
+    {
+     "id": "pt-instituto-superior-tecnico-welcome",
+     "naziv": "Instituto de Sistemas e Robótica (ISR-Lisboa)",
+     "web": "https://welcome.isr.tecnico.ulisboa.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-escola-de-negocios-e-administracao",
+   "naziv": "Escola de Negócios e Administração",
+   "ror": "https://ror.org/03drbv102",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-escola-de-negocios-e-administracao-sve",
+     "naziv": "Escola de Negócios e Administração",
+     "web": "http://www.ena.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-grupo-almedina",
+   "naziv": "Grupo Almedina",
+   "ror": "https://ror.org/03ee15h24",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-grupo-almedina-sve",
+     "naziv": "Grupo Almedina",
+     "web": "https://www.grupoalmedina.net/"
+    }
+   ]
+  },
+  {
+   "id": "pt-universidade-politecnica-de-tomar",
+   "naziv": "Universidade Politécnica de Tomar",
+   "ror": "https://ror.org/03gsfpp62",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-universidade-politecnica-de-tomar-sve",
+     "naziv": "Universidade Politécnica de Tomar",
+     "web": "https://www.ipt.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-international-house-braga",
+   "naziv": "International House Braga",
+   "ror": "https://ror.org/03hjeqb56",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-international-house-braga-sve",
+     "naziv": "International House Braga",
+     "web": "https://ihbraga.com/"
+    }
+   ]
+  },
+  {
+   "id": "pt-uedp",
+   "naziv": "Universidade EDP",
+   "ror": "https://ror.org/03hq50145",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-uedp-sve",
+     "naziv": "Universidade EDP",
+     "web": "https://www.edp.com/"
+    }
+   ]
+  },
+  {
+   "id": "pt-iseg",
+   "naziv": "ISEG - Instituto Superior de Economia e Gestão",
+   "ror": "https://ror.org/03k2k6011",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-iseg-sve",
+     "naziv": "ISEG - Instituto Superior de Economia e Gestão",
+     "web": "https://www.iseg.ulisboa.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-iogp",
+   "naziv": "Instituto de Oftalmologia Dr Gama Pinto",
+   "ror": "https://ror.org/03m8mwm20",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-iogp-sve",
+     "naziv": "Instituto de Oftalmologia Dr Gama Pinto",
+     "web": "https://www.exercito.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-universidade-da-beira-interior",
+   "naziv": "Universidade da Beira Interior",
+   "ror": "https://ror.org/03nf36p02",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-universidade-da-beira-interior-sve",
+     "naziv": "Universidade da Beira Interior",
+     "web": "https://www.ubi.pt/"
+    },
+    {
+     "id": "pt-universidade-da-beira-interior-fcsaude",
+     "naziv": "Faculdade de Ciências da Saúde",
+     "web": "https://www.fcsaude.ubi.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-nova-school-of-business-and-economics",
+   "naziv": "NOVA School of Business and Economics",
+   "ror": "https://ror.org/03nr2fs68",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-nova-school-of-business-and-economics-sve",
+     "naziv": "NOVA School of Business and Economics",
+     "web": "https://www.novasbe.unl.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-universidade-de-tras-os-montes-e-alto-douro",
+   "naziv": "Universidade de Trás-os-Montes e Alto Douro",
+   "ror": "https://ror.org/03qc8vh97",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-universidade-de-tras-os-montes-e-alto-douro-sve",
+     "naziv": "Universidade de Trás-os-Montes e Alto Douro",
+     "web": "https://www.utad.pt/"
+    },
+    {
+     "id": "pt-universidade-de-tras-os-montes-e-alto-douro-bioisi",
+     "naziv": "Instituto de Biossistemas e Ciências Integrativas (BioISI)",
+     "web": "http://bioisi.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-esmae",
+   "naziv": "Escola Superior de Música e das Artes do Espectáculo",
+   "ror": "https://ror.org/03rvzaf62",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-esmae-sve",
+     "naziv": "Escola Superior de Música e das Artes do Espectáculo",
+     "web": "https://www.esmae.ipp.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-eana",
+   "naziv": "Escola de Artes do Norte Alentejano",
+   "ror": "https://ror.org/03tsa2x69",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-eana-sve",
+     "naziv": "Escola de Artes do Norte Alentejano",
+     "web": "https://www.eanap.com.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-escola-de-mar",
+   "naziv": "Escola de Mar",
+   "ror": "https://ror.org/03vr80018",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-escola-de-mar-sve",
+     "naziv": "Escola de Mar",
+     "web": "https://www.escolademar.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-instituto-politecnico-de-viana-do-castelo",
+   "naziv": "Universidade Politécnica de Viana do Castelo",
+   "ror": "https://ror.org/03w6kry90",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "pt-instituto-politecnico-de-viana-do-castelo-sve",
+     "naziv": "Universidade Politécnica de Viana do Castelo",
+     "web": "https://www.ipvc.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-etic",
+   "naziv": "Escola de Tecnologias Inovação e Criação",
+   "ror": "https://ror.org/040gmwg54",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-etic-sve",
+     "naziv": "Escola de Tecnologias Inovação e Criação",
+     "web": "https://www.etic.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-games-interaction-and-learning-technologies",
+   "naziv": "Games Interaction and Learning Technologies",
+   "ror": "https://ror.org/040m5vj74",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-games-interaction-and-learning-technologies-sve",
+     "naziv": "Games Interaction and Learning Technologies",
+     "web": "https://gilt.isep.ipp.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-universidade-dos-acores",
+   "naziv": "Universidade dos Açores",
+   "ror": "https://ror.org/04276xd64",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-universidade-dos-acores-sve",
+     "naziv": "Universidade dos Açores",
+     "web": "https://www.uac.pt/"
+    },
+    {
+     "id": "pt-universidade-dos-acores-ess",
+     "naziv": "ESS Escola Superior de Saúde",
+     "web": "https://ess.uac.pt/"
+    },
+    {
+     "id": "pt-universidade-dos-acores-esta",
+     "naziv": "ESTA Escola Superior de Tecnologias e Administração",
+     "web": "https://esta.uac.pt/"
+    },
+    {
+     "id": "pt-universidade-dos-acores-fcaa",
+     "naziv": "FCAA Faculdade de Ciências Agrárias e do Ambiente",
+     "web": "https://fcaa.uac.pt/"
+    },
+    {
+     "id": "pt-universidade-dos-acores-fcsh",
+     "naziv": "FCSH Faculdade de Ciências Sociais e Humanas",
+     "web": "https://fcsh.uac.pt/"
+    },
+    {
+     "id": "pt-universidade-dos-acores-fct",
+     "naziv": "FCT Faculdade de Ciências e Tecnologia",
+     "web": "https://fct.uac.pt/"
+    },
+    {
+     "id": "pt-universidade-dos-acores-feg",
+     "naziv": "FEG Faculdade de Economia e Gestão",
+     "web": "https://feg.uac.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-instituto-superior-de-educacao-e-ciencias",
+   "naziv": "Instituto Superior de Educação e Ciências",
+   "ror": "https://ror.org/042vq9b25",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-instituto-superior-de-educacao-e-ciencias-sve",
+     "naziv": "Instituto Superior de Educação e Ciências",
+     "web": "https://www.iseclisboa.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-esscvp-alto-tamega",
+   "naziv": "Escola Superior de Saúde Cruz Vermelha Portuguesa - Alto Tâmega",
+   "ror": "https://ror.org/042x68w22",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-esscvp-alto-tamega-sve",
+     "naziv": "Escola Superior de Saúde Cruz Vermelha Portuguesa - Alto Tâmega",
+     "web": "https://www.esscvpaltotamega.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-esad-idea",
+   "naziv": "Escola Superior de Artes e Design Associação para a Promoção da Investigação em Design e Arte",
+   "ror": "https://ror.org/0435w9661",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-esad-idea-sve",
+     "naziv": "Escola Superior de Artes e Design Associação para a Promoção da Investigação em Design e Arte",
+     "web": "https://www.esadidea.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-u-porto",
+   "naziv": "Universidade do Porto",
+   "ror": "https://ror.org/043pwc612",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-u-porto-sve",
+     "naziv": "Universidade do Porto",
+     "web": "https://www.up.pt/"
+    },
+    {
+     "id": "pt-u-porto-arq",
+     "naziv": "Faculty of Architecture",
+     "web": "https://www.arq.up.pt/"
+    },
+    {
+     "id": "pt-u-porto-fade",
+     "naziv": "Faculty of Sport",
+     "web": "https://www.fade.up.pt/"
+    },
+    {
+     "id": "pt-u-porto-fba",
+     "naziv": "Faculty of Fine Arts",
+     "web": "https://www.fba.up.pt/"
+    },
+    {
+     "id": "pt-u-porto-fc",
+     "naziv": "Faculdade de Ciências",
+     "web": "https://www.fc.up.pt/"
+    },
+    {
+     "id": "pt-u-porto-fcna",
+     "naziv": "Faculty of Nutrition and Food Sciences",
+     "web": "https://www.fcna.up.pt/"
+    },
+    {
+     "id": "pt-u-porto-fe",
+     "naziv": "Faculty of Engineering",
+     "web": "https://www.fe.up.pt/"
+    },
+    {
+     "id": "pt-u-porto-ff",
+     "naziv": "Faculty of Pharmacy",
+     "web": "https://www.ff.up.pt/"
+    },
+    {
+     "id": "pt-u-porto-fmd",
+     "naziv": "Faculty of Dental Medicine",
+     "web": "https://www.fmd.up.pt/"
+    },
+    {
+     "id": "pt-u-porto-fpce",
+     "naziv": "Faculty of Psychology and Education Science",
+     "web": "https://www.fpce.up.pt/"
+    },
+    {
+     "id": "pt-u-porto-icbas",
+     "naziv": "School of Medicine and Biomedical Sciences",
+     "web": "https://www.icbas.up.pt/"
+    },
+    {
+     "id": "pt-u-porto-letras",
+     "naziv": "Faculty of Arts and Humanities",
+     "web": "https://www.letras.up.pt/"
+    },
+    {
+     "id": "pt-u-porto-med",
+     "naziv": "Faculty of Medicine",
+     "web": "https://www.med.up.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-universidade-da-madeira",
+   "naziv": "Universidade da Madeira",
+   "ror": "https://ror.org/0442zbe52",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-universidade-da-madeira-sve",
+     "naziv": "Universidade da Madeira",
+     "web": "https://www.uma.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-ipca",
+   "naziv": "Universidade Politécnica do Cávado e do Ave",
+   "ror": "https://ror.org/0448qsq10",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "pt-ipca-sve",
+     "naziv": "Universidade Politécnica do Cávado e do Ave",
+     "web": "https://ipca.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-comprehensive-health-research-centre-escola-nacional-saude-p",
+   "naziv": "Comprehensive Health Research Centre Escola Nacional Saúde Pública",
+   "ror": "https://ror.org/045f3jn20",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "pt-comprehensive-health-research-centre-escola-nacional-saude-p-sve",
+     "naziv": "Comprehensive Health Research Centre Escola Nacional Saúde Pública",
+     "web": "https://novaresearch.unl.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-academia-da-forca-aerea",
+   "naziv": "Academia da Força Aérea",
+   "ror": "https://ror.org/045hg4108",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-academia-da-forca-aerea-sve",
+     "naziv": "Academia da Força Aérea",
+     "web": "http://www.academiafa.edu.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-restart",
+   "naziv": "RESTART",
+   "ror": "https://ror.org/047s1xy56",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "pt-restart-sve",
+     "naziv": "RESTART",
+     "web": "https://restart.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-academia-de-linguas-da-madeira",
+   "naziv": "Academia de Línguas da Madeira",
+   "ror": "https://ror.org/048xj2376",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-academia-de-linguas-da-madeira-sve",
+     "naziv": "Academia de Línguas da Madeira",
+     "web": "https://alm-madeira.com/"
+    }
+   ]
+  },
+  {
+   "id": "pt-universidade-tecnica-do-porto",
+   "naziv": "Universidade Técnica do Porto",
+   "ror": "https://ror.org/04988re48",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "pt-universidade-tecnica-do-porto-sve",
+     "naziv": "Universidade Técnica do Porto",
+     "web": "https://www.utporto.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-academia-das-ciencias-de-lisboa",
+   "naziv": "Academia das Ciências de Lisboa",
+   "ror": "https://ror.org/04a7p1d16",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-academia-das-ciencias-de-lisboa-sve",
+     "naziv": "Academia das Ciências de Lisboa",
+     "web": "https://www.acad-ciencias.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-instituto-superior-d-dinis",
+   "naziv": "Instituto Superior D. Dinis",
+   "ror": "https://ror.org/04anjm411",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-instituto-superior-d-dinis-sve",
+     "naziv": "Instituto Superior D. Dinis",
+     "web": "https://www.isdom.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-faust-lingua-e-cultura",
+   "naziv": "Faust Língua e Cultura",
+   "ror": "https://ror.org/04b8yec33",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-faust-lingua-e-cultura-sve",
+     "naziv": "Faust Língua e Cultura",
+     "web": "https://faust.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-universidade-europeia",
+   "naziv": "Universidade Europeia",
+   "ror": "https://ror.org/04bcdt432",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-universidade-europeia-sve",
+     "naziv": "Universidade Europeia",
+     "web": "https://www.europeia.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-catolica-global-school-of-law",
+   "naziv": "Católica Global School of Law",
+   "ror": "https://ror.org/04dg1fw36",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-catolica-global-school-of-law-sve",
+     "naziv": "Católica Global School of Law",
+     "web": "https://catolicalaw.fd.lisboa.ucp.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-escola-profissional-profitecla",
+   "naziv": "Escola Profissional Profitecla",
+   "ror": "https://ror.org/04dh20q25",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-escola-profissional-profitecla-sve",
+     "naziv": "Escola Profissional Profitecla",
+     "web": "https://www.profitecla.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-instituto-politecnico-de-lisboa",
+   "naziv": "Universidade Politécnica de Lisboa",
+   "ror": "https://ror.org/04ea70f07",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-instituto-politecnico-de-lisboa-sve",
+     "naziv": "Universidade Politécnica de Lisboa",
+     "web": "https://www.ipl.pt/"
+    },
+    {
+     "id": "pt-instituto-politecnico-de-lisboa-escs",
+     "naziv": "Escola Superior de Comunicação Social",
+     "web": "https://www.escs.ipl.pt/"
+    },
+    {
+     "id": "pt-instituto-politecnico-de-lisboa-esd",
+     "naziv": "Escola Superior de Dança",
+     "web": "https://www.esd.ipl.pt/"
+    },
+    {
+     "id": "pt-instituto-politecnico-de-lisboa-eselx",
+     "naziv": "Escola Superior de Educação de Lisboa",
+     "web": "https://www.eselx.ipl.pt/"
+    },
+    {
+     "id": "pt-instituto-politecnico-de-lisboa-esml",
+     "naziv": "Escola Superior de Música de Lisboa",
+     "web": "https://www.esml.ipl.pt/"
+    },
+    {
+     "id": "pt-instituto-politecnico-de-lisboa-essl",
+     "naziv": "Escola Superior de Saúde de Lisboa",
+     "web": "https://www.essl.ipl.pt/"
+    },
+    {
+     "id": "pt-instituto-politecnico-de-lisboa-estc",
+     "naziv": "Escola Superior de Teatro e Cinema",
+     "web": "https://www.estc.ipl.pt/"
+    },
+    {
+     "id": "pt-instituto-politecnico-de-lisboa-iscal",
+     "naziv": "Instituto Superior de Contabilidade e Administração de Lisboa",
+     "web": "https://www.iscal.ipl.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-instituto-superior-de-pacos-de-brandao",
+   "naziv": "Instituto Superior de Paços de Brandão",
+   "ror": "https://ror.org/04evw4v13",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "pt-instituto-superior-de-pacos-de-brandao-sve",
+     "naziv": "Instituto Superior de Paços de Brandão",
+     "web": "https://www.ispab.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-instituto-superior-de-gestao-bancaria",
+   "naziv": "Instituto Superior de Gestão Bancária",
+   "ror": "https://ror.org/04fydbf11",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-instituto-superior-de-gestao-bancaria-sve",
+     "naziv": "Instituto Superior de Gestão Bancária",
+     "web": "https://www.isgb.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-labcomifp",
+   "naziv": "LabComIFP - Comunicação Filosofia e Humanidades",
+   "ror": "https://ror.org/04ggnw234",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-labcomifp-sve",
+     "naziv": "LabComIFP - Comunicação Filosofia e Humanidades",
+     "web": "https://labcom.ubi.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-uc-cineicc",
+   "naziv": "Universidade de Coimbra Centro de Investigação em Neuropsicologia e Intervenção Cognitivo-Comportamental",
+   "ror": "https://ror.org/04gq7sp95",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "pt-uc-cineicc-sve",
+     "naziv": "Universidade de Coimbra Centro de Investigação em Neuropsicologia e Intervenção Cognitivo-Comportamental",
+     "web": "https://cineicc.uc.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-universidade-fernando-pessoa",
+   "naziv": "Universidade Fernando Pessoa",
+   "ror": "https://ror.org/04h8e7606",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-universidade-fernando-pessoa-sve",
+     "naziv": "Universidade Fernando Pessoa",
+     "web": "https://www.ufp.pt/"
+    },
+    {
+     "id": "pt-universidade-fernando-pessoa-faculdade-de-ciencia-e-tecnologia-fct",
+     "naziv": "FACULDADE DE CIÊNCIA E TECNOLOGIA",
+     "web": "https://www.ufp.pt/faculdade-de-ciencia-e-tecnologia-fct/",
+     "podstranica": true
+    },
+    {
+     "id": "pt-universidade-fernando-pessoa-faculdade-de-ciencias-da-saude-fcs",
+     "naziv": "FACULDADE DE CIÊNCIAS DA SAÚDE",
+     "web": "https://www.ufp.pt/faculdade-de-ciencias-da-saude-fcs/",
+     "podstranica": true
+    },
+    {
+     "id": "pt-universidade-fernando-pessoa-faculdade-de-ciencias-humanas-e-sociais-fchs",
+     "naziv": "FACULDADE DE CIÊNCIAS HUMANAS E SOCIAIS",
+     "web": "https://www.ufp.pt/faculdade-de-ciencias-humanas-e-sociais-fchs/",
+     "podstranica": true
+    }
+   ]
+  },
+  {
+   "id": "pt-international-house-viseu",
+   "naziv": "International House Viseu",
+   "ror": "https://ror.org/04hxjdv47",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-international-house-viseu-sve",
+     "naziv": "International House Viseu",
+     "web": "https://ihviseu.com.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-instituto-superior-de-tecnologias-avancadas",
+   "naziv": "Instituto Superior de Tecnologias Avançadas",
+   "ror": "https://ror.org/04hzbg791",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-instituto-superior-de-tecnologias-avancadas-sve",
+     "naziv": "Instituto Superior de Tecnologias Avançadas",
+     "web": "http://www.istec.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-instituto-superior-politecnico-gaya",
+   "naziv": "Instituto Superior Politécnico Gaya",
+   "ror": "https://ror.org/04k26n974",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-instituto-superior-politecnico-gaya-sve",
+     "naziv": "Instituto Superior Politécnico Gaya",
+     "web": "https://ispgaya.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-united-nations-university",
+   "naziv": "United Nations University",
+   "ror": "https://ror.org/04kkx4y96",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-united-nations-university-sve",
+     "naziv": "United Nations University",
+     "web": "https://egov.unu.edu/"
+    }
+   ]
+  },
+  {
+   "id": "pt-cooperativa-de-ensino-universitario-crl",
+   "naziv": "Cooperativa de Ensino Universitário CRL",
+   "ror": "https://ror.org/04m9s0y85",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "pt-cooperativa-de-ensino-universitario-crl-sve",
+     "naziv": "Cooperativa de Ensino Universitário CRL",
+     "web": "https://grupoceu.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-escola-de-moda-do-porto",
+   "naziv": "Escola de Moda do Porto",
+   "ror": "https://ror.org/04mnzd349",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-escola-de-moda-do-porto-sve",
+     "naziv": "Escola de Moda do Porto",
+     "web": "https://emp.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-escola-superior-de-artes-e-design",
+   "naziv": "Escola Superior de Artes e Design",
+   "ror": "https://ror.org/04ptfwx96",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-escola-superior-de-artes-e-design-sve",
+     "naziv": "Escola Superior de Artes e Design",
+     "web": "https://www.esad.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-escola-de-comunicacao-arquitectura-artes-e-tecnologias-da-in",
+   "naziv": "Escola de Comunicação Arquitectura Artes e Tecnologias da Informação",
+   "ror": "https://ror.org/04pyh8443",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-escola-de-comunicacao-arquitectura-artes-e-tecnologias-da-in-sve",
+     "naziv": "Escola de Comunicação Arquitectura Artes e Tecnologias da Informação",
+     "web": "https://ecati.ulusofona.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-instituto-superior-de-tecnologias-avancadas-do-porto",
+   "naziv": "Instituto Superior de Tecnologias Avançadas do Porto",
+   "ror": "https://ror.org/04q8mtd88",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-instituto-superior-de-tecnologias-avancadas-do-porto-sve",
+     "naziv": "Instituto Superior de Tecnologias Avançadas do Porto",
+     "web": "https://istec-porto.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-international-house-coimbra-olivais-santa-clara",
+   "naziv": "International House Coimbra - Olivais | Santa Clara",
+   "ror": "https://ror.org/04r3v4q69",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-international-house-coimbra-olivais-santa-clara-sve",
+     "naziv": "International House Coimbra - Olivais | Santa Clara",
+     "web": "https://www.ihcoimbra-osc.com/"
+    }
+   ]
+  },
+  {
+   "id": "pt-ie-ulisboa",
+   "naziv": "Instituto de Educação da Universidade de Lisboa",
+   "ror": "https://ror.org/04rs3t968",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-ie-ulisboa-sve",
+     "naziv": "Instituto de Educação da Universidade de Lisboa",
+     "web": "https://www.ie.ulisboa.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-escola-de-pos-graduacao-em-saude-e-gestao",
+   "naziv": "Escola de Pós-Graduação em Saúde e Gestão",
+   "ror": "https://ror.org/04xcb6q52",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-escola-de-pos-graduacao-em-saude-e-gestao-sve",
+     "naziv": "Escola de Pós-Graduação em Saúde e Gestão",
+     "web": "https://www.escolasaudegestao.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-ib-s",
+   "naziv": "Instituto de Ciência e Inovação para a Bio-Sustentabilidade",
+   "ror": "https://ror.org/04xhqj302",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "pt-ib-s-sve",
+     "naziv": "Instituto de Ciência e Inovação para a Bio-Sustentabilidade",
+     "web": "https://ib-s.uminho.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-instituto-militar-dos-pupilos-do-exercito",
+   "naziv": "Instituto dos Pupilos do Exército",
+   "ror": "https://ror.org/05368pf49",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "pt-instituto-militar-dos-pupilos-do-exercito-sve",
+     "naziv": "Instituto dos Pupilos do Exército",
+     "web": "https://pupilos.eu/"
+    }
+   ]
+  },
+  {
+   "id": "pt-instituto-superior-de-contabilidade-e-administracao-de-coimb",
+   "naziv": "Instituto Superior de Contabilidade e Administração de Coimbra",
+   "ror": "https://ror.org/0597jba28",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-instituto-superior-de-contabilidade-e-administracao-de-coimb-sve",
+     "naziv": "Instituto Superior de Contabilidade e Administração de Coimbra",
+     "web": "https://www.iscac.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-eacmcgb",
+   "naziv": "Escola Artística do Conservatório de Música Calouste Gulbenkian de Braga",
+   "ror": "https://ror.org/05bd5qd97",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-eacmcgb-sve",
+     "naziv": "Escola Artística do Conservatório de Música Calouste Gulbenkian de Braga",
+     "web": "https://conservatoriodebraga.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-instituto-politecnico-do-porto-biomark-sensor-research",
+   "naziv": "Instituto Politécnico do Porto BioMark Sensor Research",
+   "ror": "https://ror.org/05e6z8230",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "pt-instituto-politecnico-do-porto-biomark-sensor-research-sve",
+     "naziv": "Instituto Politécnico do Porto BioMark Sensor Research",
+     "web": "https://www.biomark.isep.ipp.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-instituto-superior-de-administracao-e-gestao",
+   "naziv": "Instituto Superior de Administração e Gestão",
+   "ror": "https://ror.org/05fb8h434",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-instituto-superior-de-administracao-e-gestao-sve",
+     "naziv": "Instituto Superior de Administração e Gestão",
+     "web": "https://www.isag.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-colaboratorio-para-as-geociencias",
+   "naziv": "Colaboratório para as Geociências",
+   "ror": "https://ror.org/05ft4db12",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-colaboratorio-para-as-geociencias-sve",
+     "naziv": "Colaboratório para as Geociências",
+     "web": "https://www.c4g-pt.eu/"
+    }
+   ]
+  },
+  {
+   "id": "pt-universidade-fernando-pessoa-universidade-virtual",
+   "naziv": "Universidade Fernando Pessoa Universidade Virtual",
+   "ror": "https://ror.org/05gcc7w19",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "pt-universidade-fernando-pessoa-universidade-virtual-sve",
+     "naziv": "Universidade Fernando Pessoa Universidade Virtual",
+     "web": "https://www.ufpuv.com/"
+    }
+   ]
+  },
+  {
+   "id": "pt-escola-superior-de-saude-do-alcoitao",
+   "naziv": "Escola Superior de Saúde do Alcoitão",
+   "ror": "https://ror.org/05gzcpj23",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-escola-superior-de-saude-do-alcoitao-sve",
+     "naziv": "Escola Superior de Saúde do Alcoitão",
+     "web": "https://www.essa.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-international-house-torres-vedras-lisbon",
+   "naziv": "International House Torres Vedras | Lisbon",
+   "ror": "https://ror.org/05hdb5q36",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-international-house-torres-vedras-lisbon-sve",
+     "naziv": "International House Torres Vedras | Lisbon",
+     "web": "https://ihtorresvedras.com/"
+    }
+   ]
+  },
+  {
+   "id": "pt-egas-moniz-cooperativa-de-ensino-superior-crl",
+   "naziv": "Egas Moniz - Cooperativa de Ensino Superior Crl",
+   "ror": "https://ror.org/05j5esv78",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "pt-egas-moniz-cooperativa-de-ensino-superior-crl-sve",
+     "naziv": "Egas Moniz - Cooperativa de Ensino Superior Crl",
+     "web": "https://legacy.egasmoniz.com.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-language-space-school",
+   "naziv": "Language Space School",
+   "ror": "https://ror.org/05kcrey59",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-language-space-school-sve",
+     "naziv": "Language Space School",
+     "web": "https://www.clifts-langs.com/"
+    }
+   ]
+  },
+  {
+   "id": "pt-instituto-superior-de-gestao",
+   "naziv": "Instituto Superior de Gestão",
+   "ror": "https://ror.org/05mnej980",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-instituto-superior-de-gestao-sve",
+     "naziv": "Instituto Superior de Gestão",
+     "web": "https://www.isg.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-estg-p-porto",
+   "naziv": "Escola Superior de Tecnologia e Gestão - Universidade Técnica do Porto",
+   "ror": "https://ror.org/05nx14188",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-estg-p-porto-sve",
+     "naziv": "Escola Superior de Tecnologia e Gestão - Universidade Técnica do Porto",
+     "web": "https://www.estg.ipp.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-royal-school-of-languages",
+   "naziv": "Royal School of Languages",
+   "ror": "https://ror.org/05pm2wj74",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-royal-school-of-languages-sve",
+     "naziv": "Royal School of Languages",
+     "web": "https://www.royalschool.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-instituto-superior-de-saude-do-alto-ave",
+   "naziv": "Instituto Superior de Saúde do Alto Ave",
+   "ror": "https://ror.org/05pv4tx93",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-instituto-superior-de-saude-do-alto-ave-sve",
+     "naziv": "Instituto Superior de Saúde do Alto Ave",
+     "web": "https://www.isave.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-academia-clinica-espregueira",
+   "naziv": "Academia Clínica Espregueira",
+   "ror": "https://ror.org/05qhz9f36",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "pt-academia-clinica-espregueira-sve",
+     "naziv": "Academia Clínica Espregueira",
+     "web": "https://www.academiaclinicadragao.com/"
+    }
+   ]
+  },
+  {
+   "id": "pt-forward-college",
+   "naziv": "Forward College",
+   "ror": "https://ror.org/05rsfvf53",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-forward-college-sve",
+     "naziv": "Forward College",
+     "web": "https://forward-college.eu/"
+    }
+   ]
+  },
+  {
+   "id": "pt-instituto-do-vinho-do-porto",
+   "naziv": "Instituto dos Vinhos do Douro e Porto",
+   "ror": "https://ror.org/05v384f19",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-instituto-do-vinho-do-porto-sve",
+     "naziv": "Instituto dos Vinhos do Douro e Porto",
+     "web": "https://www.ivdp.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-international-house",
+   "naziv": "International House",
+   "ror": "https://ror.org/05v4f3f05",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-international-house-sve",
+     "naziv": "International House",
+     "web": "https://ihportugal.com/"
+    }
+   ]
+  },
+  {
+   "id": "pt-universidade-politecnica-de-portalegre",
+   "naziv": "Universidade Politécnica de Portalegre",
+   "ror": "https://ror.org/05vnksv67",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-universidade-politecnica-de-portalegre-sve",
+     "naziv": "Universidade Politécnica de Portalegre",
+     "web": "https://ipportalegre.pt/"
+    },
+    {
+     "id": "pt-universidade-politecnica-de-portalegre-esbe",
+     "naziv": "Escola Superior de Biociências de Elvas",
+     "web": "https://esbe.ipportalegre.pt/"
+    },
+    {
+     "id": "pt-universidade-politecnica-de-portalegre-esecs",
+     "naziv": "Escola Superior de Educação e Ciências Sociais",
+     "web": "https://esecs.ipportalegre.pt/"
+    },
+    {
+     "id": "pt-universidade-politecnica-de-portalegre-ess",
+     "naziv": "Escola Superior de Saúde",
+     "web": "https://ess.ipportalegre.pt/"
+    },
+    {
+     "id": "pt-universidade-politecnica-de-portalegre-estgd",
+     "naziv": "Escola Superior de Tecnologia, Gestão e Design",
+     "web": "https://estgd.ipportalegre.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-universidade-portucalense",
+   "naziv": "Universidade Portucalense",
+   "ror": "https://ror.org/05wm6p530",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-universidade-portucalense-sve",
+     "naziv": "Universidade Portucalense",
+     "web": "https://www.upt.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-escola-superior-gallaecia",
+   "naziv": "Escola Superior Gallaecia",
+   "ror": "https://ror.org/05x14am29",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-escola-superior-gallaecia-sve",
+     "naziv": "Escola Superior Gallaecia",
+     "web": "https://esg.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-universidade-lusofona",
+   "naziv": "Universidade Lusófona",
+   "ror": "https://ror.org/05xxfer42",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-universidade-lusofona-sve",
+     "naziv": "Universidade Lusófona",
+     "web": "https://www.ulusofona.pt/"
+    },
+    {
+     "id": "pt-universidade-lusofona-cead",
+     "naziv": "Faculdade de Direito e Ciência Política",
+     "web": "https://cead.ulusofona.pt/"
+    },
+    {
+     "id": "pt-universidade-lusofona-dcc",
+     "naziv": "Escola de Comunicação, Arquitetura, Artes e Tecnologias da Informação",
+     "web": "https://dcc.ulusofona.pt/"
+    },
+    {
+     "id": "pt-universidade-lusofona-direito",
+     "naziv": "Faculdade de Direito",
+     "web": "https://direito.ulusofona.pt/"
+    },
+    {
+     "id": "pt-universidade-lusofona-eceo",
+     "naziv": "Escola de Ciências Económicas e das Organizações",
+     "web": "https://eceo.ulusofona.pt/"
+    },
+    {
+     "id": "pt-universidade-lusofona-ects",
+     "naziv": "Escola de Ciências e Tecnologias da Saúde",
+     "web": "https://ects.ulusofona.pt/"
+    },
+    {
+     "id": "pt-universidade-lusofona-epcv",
+     "naziv": "Escola de Psicologia e Ciências da Vida",
+     "web": "https://epcv.ulusofona.pt/"
+    },
+    {
+     "id": "pt-universidade-lusofona-escolaverao",
+     "naziv": "Escola de Verão",
+     "web": "https://escolaverao.ulusofona.pt/"
+    },
+    {
+     "id": "pt-universidade-lusofona-fe",
+     "naziv": "Faculdade de Engenharia",
+     "web": "https://fe.ulusofona.pt/"
+    },
+    {
+     "id": "pt-universidade-lusofona-fefd",
+     "naziv": "Faculdade de Educação Física e Desporto",
+     "web": "https://fefd.ulusofona.pt/"
+    },
+    {
+     "id": "pt-universidade-lusofona-fmv",
+     "naziv": "Faculdade de Medicina Veterinária",
+     "web": "https://fmv.ulusofona.pt/"
+    },
+    {
+     "id": "pt-universidade-lusofona-lusoglobe",
+     "naziv": "Faculdade de Ciências Sociais, Educação e Administração",
+     "web": "https://lusoglobe.ulusofona.pt/"
+    }
+   ]
+  },
+  {
+   "id": "pt-fun-languages",
+   "naziv": "Fun Languages",
+   "ror": "https://ror.org/05y2y7178",
+   "jezici": [
+    "pt",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "pt-fun-languages-sve",
+     "naziv": "Fun Languages",
+     "web": "https://funlanguagesviseu.pt/"
+    }
+   ]
+  }
+ ]
+}

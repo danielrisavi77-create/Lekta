@@ -1,0 +1,28 @@
+Upustvo za pisanje rada
+• Stranica je A4 formata sa marginama 2,5 cm na svakoj strani.
+• Koristiti font Times New Roman ili Arial.
+• Broj stranice podesiti desno na dnu stranice, veličina fonta 9.
+• Tekst rada pisati veličinom fonta 12 sa proredom 1,15 i razmakom 6 pt prije i poslije pasusa.
+• Poglavlja pisati boldovano veličina 18 (razmak 0 pt prije i 18 pt poslije), a podpoglavlja
+veličina 16 (razmak 12 pt prije i 16 pt poslije), veličina 14 (razmak 6 pt prije i 12 pt poslije) i
+veličina 12 (razmak 6 pt prije i 12 pt poslije).
+• Slike u radu, naziv i numeraciju, navoditi ispod slike. Veličinafonta11 italic, a naziv slike
+postaviti u centralni položaj. Prije i poslije slike podesiti prored 6 pt. Slike numerisati redom
+pojavljivanja u tekstu (broj poglavlja i broj slike u poglavlju npr Slika 1. 4. Slika u prvom
+poglavlju četvrta po redu)
+• Tabele u radu, naziv i numeraciju navoditi iznad tabele. Veličinafonta 11 italic, a naziv
+tabele postaviti u lijevi položaj. Prije i poslije tabele podesiti prored 6 pt. Tabele numerisati
+redom pojavljivanja u tekstu (broj poglavlja i broj tabele u poglavlju npr Tabela 1. 1. Tabela u
+prvom poglavlju prva po redu)
+• Za unos formula koristiti editor za formule.
+• Za navođenje i popis literature u radu se može koristiti jedan od dva ponuđena stila – APA ili
+IEEE stil. Primjeri:
+• Prezime, I. (godina). Naslov rada. Naziv časopisa, 1 (3), 123-234.;
+• Prezime, I. (godina). Naslov rada. Prezime, inicijal(i) urednika, Naslov
+zbornikakonferencije, Mjesto izdavanja, str. 123-234.;
+• Prezime, I. (godina). Naslov knjige. Mjesto izdavanja: izdavač.;
+• Prezime, I. (godina). Naslov poglavlja. U I. Prezime (Ur.) Naslov knjige (str. 123-
+345). Mjesto izdavanja: Izdavač);
+• Naslov strance. Potpuna URL adresa (datum pristupa stranici);
+• Literaturu u tekstu referencirati uglastom zagradom sa brojem literarne reference
+(npr. [12]).

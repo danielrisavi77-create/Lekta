@@ -1,0 +1,292 @@
+{
+ "zemlja": "DE",
+ "fakulteti": [
+  {
+   "id": "de-hd-chemgeo",
+   "naziv": "Fakultät für Chemie und Geowissenschaften",
+   "sveuciliste": "Universität Heidelberg",
+   "web": "https://www.chemgeo.uni-heidelberg.de/de",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Prije teksta disertacije idu njemački i engleski sažetak. Dane su i ogledne prve dvije stranice.",
+   "upute": [
+    {
+     "url": "https://www.chemgeo.uni-heidelberg.de/de/promotion/vor-der-anmeldung-zur-pruefung",
+     "sha": "d79640f1d59a3e0d0dbd732d",
+     "vrsta": "doktorski",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.chemgeo.uni-heidelberg.de/de/promotion/promotionspruefungsverfahren"
+    }
+   ]
+  },
+  {
+   "id": "de-goe-phys",
+   "naziv": "Fakultät für Physik",
+   "sveuciliste": "Georg-August-Universität Göttingen",
+   "web": "https://www.uni-goettingen.de/de/fakult%c3%a4t+f%c3%bcr+physik/20493.html",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Prijava obrane doktorata. Nisu potvrđena dva zahtjeva oblikovanja.",
+   "upute": [
+    {
+     "url": "https://www.uni-goettingen.de/de/abschluss+%28anmeldung+zur+disputation%29/501109.html",
+     "sha": "ff1dd0e29028c0fb1282ccdc",
+     "vrsta": "doktorski",
+     "oblikovanje": false,
+     "nacin": "web",
+     "nadjenoNa": "https://www.uni-goettingen.de/de/promotion+%28physik%29/488933.html"
+    }
+   ]
+  },
+  {
+   "id": "de-goe-forst",
+   "naziv": "Fakultät für Forstwissenschaften und Waldökologie",
+   "sveuciliste": "Georg-August-Universität Göttingen",
+   "web": "https://www.uni-goettingen.de/de/fakult%c3%a4t+f%c3%bcr+forstwissenschaften+und+wald%c3%b6kologie/19852.html",
+   "ishod": "nema",
+   "provjereno": "2026-12-27",
+   "biljeska": "Pregledani su obrasci za teme radova. Nisu nađene upute za oblikovanje.",
+   "upute": [],
+   "pregledano": [
+    "https://www.uni-goettingen.de/de/studium/626644.html",
+    "https://www.uni-goettingen.de/de/626534.html",
+    "https://www.uni-goettingen.de/de/dokumente+-+downloadbereich/639488.html",
+    "https://www.uni-goettingen.de/de/664452.html"
+   ]
+  },
+  {
+   "id": "de-hd-mathinf",
+   "naziv": "Fakultät für Mathematik und Informatik",
+   "sveuciliste": "Universität Heidelberg",
+   "web": "https://www.mathinf.uni-heidelberg.de/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Upute o objavi disertacije i uvezu. Drugi zahtjev nije potvrđen.",
+   "upute": [
+    {
+     "url": "https://backend.mathinf.uni-heidelberg.de/en/documents/proof-of-thesis-deposition/download",
+     "sha": "bc04fbaa8292090189d2420e",
+     "vrsta": "doktorski",
+     "oblikovanje": false,
+     "nacin": "web",
+     "nadjenoNa": "https://www.mathinf.uni-heidelberg.de/en/download-center/forms-doctorate"
+    }
+   ]
+  },
+  {
+   "id": "de-goe-math",
+   "naziv": "Fakultät für Mathematik und Informatik",
+   "sveuciliste": "Georg-August-Universität Göttingen",
+   "web": "https://www.uni-goettingen.de/de/fakult%c3%a4t+f%c3%bcr+mathematik+und+informatik/20491.html",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Predaja završnog i diplomskog rada u FlexNow i izjava o samostalnosti.",
+   "upute": [
+    {
+     "url": "https://www.uni-goettingen.de/de/document/download/6fbbe53a0be36366f92dd3eab95c04ba.pdf/Informationen_zu_Abschlussarbeiten.pdf",
+     "sha": "46d210ac95fbd3e96c8846d0",
+     "vrsta": "vise",
+     "oblikovanje": false,
+     "nacin": "web",
+     "nadjenoNa": "https://www.uni-goettingen.de/de/626775.html"
+    }
+   ]
+  },
+  {
+   "id": "de-hd-medhd",
+   "naziv": "Medizinische Fakultät Heidelberg",
+   "sveuciliste": "Universität Heidelberg",
+   "web": "https://www.medizinische-fakultaet-hd.uni-heidelberg.de/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Upute za Dr. sc. hum., izdanje 2.5. A4 na papiru za arhiviranje, lijepljeni uvez i zadana naslovnica.",
+   "upute": [
+    {
+     "url": "https://www.medizinische-fakultaet-hd.uni-heidelberg.de/fileadmin/medizinische_fakultaet/Dekanat/Promotion/Dr_sc_hum/2026_10_02_Abfassungsrichtlinien_Version_2_5.pdf",
+     "sha": "19aa15b50a1fa33e307cc586",
+     "vrsta": "doktorski",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.medizinische-fakultaet-hd.uni-heidelberg.de/fakultaet/akademische-laufbahn/promotion/promotionsbuero/"
+    }
+   ]
+  },
+  {
+   "id": "de-hd-phys",
+   "naziv": "Fakultät für Physik und Astronomie",
+   "sveuciliste": "Universität Heidelberg",
+   "web": "https://www.physik.uni-heidelberg.de/",
+   "ishod": "nema",
+   "provjereno": "2026-12-27",
+   "biljeska": "Pregledani su česta pitanja i obrazac prijave iz fizike. Upute za izradu rada nisu nađene.",
+   "upute": [],
+   "pregledano": [
+    "https://www.physik.uni-heidelberg.de/forschung/promotion",
+    "https://www.physik.uni-heidelberg.de/studium/",
+    "https://www.physik.uni-heidelberg.de/studium/bsc/faqs-pav",
+    "https://www.ita.uni-heidelberg.de/~dullemond/infopa/PrueAusForms/MSc_Thesis_Registration_Form.pdf"
+   ]
+  },
+  {
+   "id": "de-hd-verkult",
+   "naziv": "Fakultät für Verhaltens- und Empirische Kulturwissenschaften",
+   "sveuciliste": "Universität Heidelberg",
+   "web": "https://verkult.uni-heidelberg.de/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Predložak naslovnice disertacije traži zadržavanje zadanog proreda i pisma. To se ne odnosi na tijelo rada.",
+   "upute": [
+    {
+     "url": "https://www.verkult.uni-heidelberg.de/en/doctorate/submission-of-the-dissertation-and-examination-procedure",
+     "sha": "30e26d2e03ed9474e2970562",
+     "vrsta": "doktorski",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.verkult.uni-heidelberg.de/en/doctorate"
+    }
+   ]
+  },
+  {
+   "id": "de-hd-ing",
+   "naziv": "Fakultät für Ingenieurwissenschaften",
+   "sveuciliste": "Universität Heidelberg",
+   "web": "https://www.ingwiss.uni-heidelberg.de/de",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Predaja disertacije traži A4 i uvez. Zasebne upute za kumulativni rad određuju naslovnicu i sažetke na dva jezika do 200 riječi.",
+   "upute": [
+    {
+     "url": "https://www.ingwiss.uni-heidelberg.de/de/promotion/verfahrensablauf",
+     "sha": "baf709a7e6c9d0929d5bd995",
+     "vrsta": "doktorski",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.ingwiss.uni-heidelberg.de/de"
+    },
+    {
+     "url": "https://backend.ingwiss.uni-heidelberg.de/de/dokumente/richtlinien-bezueglich-kumulativer-dissertationen-deutsch-stand-10072025/download",
+     "sha": "45445420c2686f945fe59836",
+     "vrsta": "doktorski",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.ingwiss.uni-heidelberg.de/de/promotion/formulare-downloads"
+    }
+   ]
+  },
+  {
+   "id": "de-uhh-bwl",
+   "naziv": "University of Hamburg Business School",
+   "sveuciliste": "Universität Hamburg",
+   "web": "https://www.bwl.uni-hamburg.de/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Za objavu disertacije propisuju se trajan uvez bez prstena i pravila za umetanje naslovnice.",
+   "upute": [
+    {
+     "url": "https://www.bwl.uni-hamburg.de/forschung/promotion/veroeffentlichung-diss--publication-thesis-30jan2026.pdf",
+     "sha": "af64bd189ca9648168f1e2f5",
+     "vrsta": "doktorski",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.bwl.uni-hamburg.de/forschung/promotion.html"
+    }
+   ]
+  },
+  {
+   "id": "de-goe-geo",
+   "naziv": "Fakultät für Geowissenschaften und Geographie",
+   "sveuciliste": "Georg-August-Universität Göttingen",
+   "web": "https://www.uni-goettingen.de/de/fakult%c3%a4t+f%c3%bcr+geowissenschaften+und+geographie/18521.html",
+   "ishod": "nema",
+   "provjereno": "2026-12-27",
+   "biljeska": "Pregledan je postupak promocije. Upute za izradu rada nisu nađene.",
+   "upute": [],
+   "pregledano": [
+    "https://www.uni-goettingen.de/de/18523.html",
+    "https://www.uni-goettingen.de/de/57509.html",
+    "https://www.uni-goettingen.de/de/47955.html",
+    "https://www.uni-goettingen.de/de/563915.html"
+   ]
+  },
+  {
+   "id": "de-hd-theol",
+   "naziv": "Theologische Fakultät",
+   "sveuciliste": "Universität Heidelberg",
+   "web": "https://www.theologie.uni-heidelberg.de/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Pravilnik o doktoratu iz teologije. Opseg prijedloga teme nije zahtjev za disertaciju.",
+   "upute": [
+    {
+     "url": "https://backend.theologie.uni-heidelberg.de/de/dokumente/promotionsordnung-2022-dr-theol/download",
+     "sha": "348b3cd80f8b378de32c8d80",
+     "vrsta": "doktorski",
+     "oblikovanje": false,
+     "nacin": "web",
+     "nadjenoNa": "https://www.theologie.uni-heidelberg.de/en/node/597"
+    }
+   ]
+  },
+  {
+   "id": "de-goe-chem",
+   "naziv": "Fakultät für Chemie",
+   "sveuciliste": "Georg-August-Universität Göttingen",
+   "web": "https://www.uni-goettingen.de/de/fakult%c3%a4t+f%c3%bcr+chemie/18772.html",
+   "ishod": "nema",
+   "provjereno": "2026-12-27",
+   "biljeska": "Na pregledanim stranicama studija kemije nisu nađene upute za pisanje rada.",
+   "upute": [],
+   "pregledano": [
+    "https://www.uni-goettingen.de/de/studium/56959.html",
+    "https://www.uni-goettingen.de/de/themen+im+studium/515122.html"
+   ]
+  },
+  {
+   "id": "de-hd-neuphil",
+   "naziv": "Neuphilologische Fakultät",
+   "sveuciliste": "Universität Heidelberg",
+   "web": "https://www.neuphil.uni-heidelberg.de/de",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Uvez bez spirale i uvjeti za kumulativni doktorat. Minimalan broj priloga nije zahtjev za prijelom.",
+   "upute": [
+    {
+     "url": "https://www.neuphil.uni-heidelberg.de/de/promotion/promotionsverfahren",
+     "sha": "ac182571de303ee6aca2dd62",
+     "vrsta": "doktorski",
+     "oblikovanje": false,
+     "nacin": "web",
+     "nadjenoNa": "https://www.neuphil.uni-heidelberg.de/de"
+    },
+    {
+     "url": "https://backend.neuphil.uni-heidelberg.de/de/dokumente/vorgaben-kumulative-dissertation/download",
+     "sha": "ff4dcdaa2f06c3afe3a96c3a",
+     "vrsta": "doktorski",
+     "oblikovanje": false,
+     "nacin": "web",
+     "nadjenoNa": "https://www.neuphil.uni-heidelberg.de/de/promotion/promotionsverfahren"
+    }
+   ]
+  },
+  {
+   "id": "de-hd-bio",
+   "naziv": "Fakultät für Biowissenschaften",
+   "sveuciliste": "Universität Heidelberg",
+   "web": "https://www.bio.uni-heidelberg.de/de",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Postupak predaje disertacije nudi prve dvije stranice. Zaseban sažetak za ured nije uračunat u oblikovanje rada.",
+   "upute": [
+    {
+     "url": "https://www.bio.uni-heidelberg.de/de/node/268",
+     "sha": "ca2f2444aa49402f860d3bca",
+     "vrsta": "doktorski",
+     "oblikovanje": false,
+     "nacin": "web",
+     "nadjenoNa": "https://www.bio.uni-heidelberg.de/de/node/108"
+    }
+   ]
+  }
+ ]
+}

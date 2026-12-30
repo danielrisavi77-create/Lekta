@@ -2,10 +2,10 @@
 
 Stil: **Autor-godina (službene upute UFRI, diplomski rad)** (token `ufri`)
 Izvor: Upute za izradu diplomskog rada (Učiteljski fakultet u Rijeci) (`ufri-upute-diplomski-2024`)
-Snapshot: `data/sources/ufri/ufri.pdf` (hash `197d276efb3a...`)
+Snapshot: `data/sources/ufri/ufri.txt` (hash `f9c02c707560...`)
 
 ## knjiga  [str. 3] (worked-example)
-Otvori PDF: `data/sources/ufri/ufri.pdf#page=3`
+Otvori PDF: `data/sources/ufri/ufri.txt#page=3`
 ```
 TEMPLATE: {authors} ({year}). {title}. {place}: {publisher}.
 QUOTE   : Raunić, R. (2005). Pretpostavke liberalnog razumijevanja čovjeka. Zagreb: Hrvatsko   [grep: OK]
@@ -16,7 +16,7 @@ NAPOMENA: Shema 1 autor: 'Prezime, I. (godina). Naslov: podnaslov. Mjesto izdava
 ```
 
 ## poglavlje  [str. 4] (worked-example)
-Otvori PDF: `data/sources/ufri/ufri.pdf#page=4`
+Otvori PDF: `data/sources/ufri/ufri.txt#page=4`
 ```
 TEMPLATE: {authors} ({year}). {title}. U {editor} (ur.), {container}[[ (str. {pages})]]. {place}: {publisher}.
 QUOTE   : Dweck, C.S. (1989). Motivacijski procesi kao determinante učenja. U M. Kovačević i N.N.   [grep: OK]
@@ -27,7 +27,7 @@ NAPOMENA: Shema (str. 4): 'Prezimeautora, I. (godina). Naslov poglavlja: podnasl
 ```
 
 ## clanak  [str. 5] (worked-example)
-Otvori PDF: `data/sources/ufri/ufri.pdf#page=5`
+Otvori PDF: `data/sources/ufri/ufri.txt#page=5`
 ```
 TEMPLATE: {authors} ({year}). {title}. {container}.[[ Pribavljeno {accessed}, sa {url}]]
 QUOTE   : Lončarić, D. (2006). Suočavanje učenika s akademskim i interpersonalnim stresnim   [grep: OK]
@@ -38,7 +38,7 @@ NAPOMENA: Jedini primjer clanka u ekstrakciji je online clanak s Hrcka; shema (s
 ```
 
 ## mrezni  [str. 5] (worked-example)
-Otvori PDF: `data/sources/ufri/ufri.pdf#page=5`
+Otvori PDF: `data/sources/ufri/ufri.txt#page=5`
 ```
 TEMPLATE: [[{authors} ({year}). ]]{title}. Pribavljeno {accessed}, sa {url}
 QUOTE   : Teorija izbora u školi. Pribavljeno 01.09.2008., sa   [grep: OK]
@@ -49,7 +49,7 @@ NAPOMENA: Shema bez autora/datuma (str. 5): 'Naslov: podnaslov. Pribavljeno DATU
 ```
 
 ## zavrsni  [str. 3] (derived)
-Otvori PDF: `data/sources/ufri/ufri.pdf#page=3`
+Otvori PDF: `data/sources/ufri/ufri.txt#page=3`
 ```
 TEMPLATE: {authors} ({year}). {title}. {place}: {institution}.
 QUOTE   : Prezime, I. (godina). Naslov: podnaslov. Mjesto izdavača: Izdavač.   [grep: OK]
@@ -58,7 +58,7 @@ NAPOMENA: Izvor (ekstrakcija) NE obraduje citiranje diplomskih/zavrsnih radova k
 ```
 
 ## propis  [str. 3] (derived)
-Otvori PDF: `data/sources/ufri/ufri.pdf#page=3`
+Otvori PDF: `data/sources/ufri/ufri.txt#page=3`
 ```
 TEMPLATE: {title} ({year}). {container}[[, {issue}]].
 QUOTE   : Prezime, I. (godina). Naslov: podnaslov. Mjesto izdavača: Izdavač.   [grep: OK]

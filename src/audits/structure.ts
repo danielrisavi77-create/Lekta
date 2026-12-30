@@ -45,7 +45,8 @@ export function auditHeadingRules(headings: any, rules: any, coverIndices: Reado
 function headingState(h: any, rules: any): { meta: any; expected: any; formatOk: boolean; numberOk: boolean; alignOk: boolean } {
  const expected=(rules.levels||{})[String(h.headingLevel)]||{},
   meta=runMetrics(h.runs),num=headingNumberInfo(h.text),autoNumber=!!h.pProps.num;const _wantSize=expected.size??rules.size,sizeOk=!_wantSize||!meta.size||near(meta.size,_wantSize,.15),upperOk=!expected.uppercase||isUppercaseText(h.text),boldOk=!expected.bold||meta.boldShare>=.65,italicOk=!expected.italic||meta.italicShare>=.65;
- const numberExists=!rules.numberRequired||!!num||autoNumber,depthOk=!num||num.depth===h.headingLevel||(num.roman&&h.headingLevel===1&&rules.romanLevelOneAllowed),romanOk=!num||!num.roman||h.headingLevel===1&&rules.romanLevelOneAllowed,dotOk=!rules.trailingDot||!num||num.trailingDot;
+ const auxiliary=(!String(h.text??"").trim() && !autoNumber) || /^popis oznaka i kratica$/iu.test(String(h.text).trim());
+ const numberExists=auxiliary||!rules.numberRequired||!!num||autoNumber,depthOk=!num||num.depth===h.headingLevel||(num.roman&&h.headingLevel===1&&rules.romanLevelOneAllowed),romanOk=!num||!num.roman||h.headingLevel===1&&rules.romanLevelOneAllowed,dotOk=!rules.trailingDot||!num||num.trailingDot;
  const a=h.pProps.align;
  return { meta, expected, formatOk: sizeOk && upperOk && boldOk && italicOk, numberOk: !!(numberExists && depthOk && romanOk && dotOk), alignOk: !a || ['left','start'].includes(a) };
 }

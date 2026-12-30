@@ -32,13 +32,13 @@ const repairMap = JSON.parse(
 // Iz registra izlaze SAMO title i url; `snapshotHash` je kanarinac i ostaje ovdje.
 const registry = JSON.parse(
   readFileSync(resolve(ROOT, 'data', 'sources', 'source-registry.json'), 'utf8'),
-) as Array<{ id?: unknown; title?: unknown; url?: unknown; snapshotHash?: unknown; snapshotPath?: unknown }>;
+) as Array<{ id?: unknown; title?: unknown; url?: unknown; snapshotHash?: unknown; snapshotPath?: unknown; original?: { hash: string } }>;
 const sourceIndex: SourceIndex = {};
-const snapshotHashes = new Map<string, string>();
+const snapshotHashes = new Map<string, string[]>();
 for (const row of registry) {
   if (typeof row?.id !== 'string' || typeof row.title !== 'string' || typeof row.url !== 'string') continue;
   sourceIndex[row.id] = { title: row.title, url: row.url };
-  if (row.snapshotPath && typeof row.snapshotHash === 'string') snapshotHashes.set(row.id, row.snapshotHash);
+  if (row.snapshotPath && typeof row.snapshotHash === 'string') snapshotHashes.set(row.id, [row.snapshotHash, ...(row.original ? [row.original.hash] : [])]);
 }
 
 // DOKAZI iz autorskih draftova. Ucitavaju se ovdje, a projiciraju u `evidence-projection.ts`,

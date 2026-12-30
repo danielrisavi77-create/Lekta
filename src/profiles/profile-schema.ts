@@ -74,7 +74,7 @@ export interface RuleEntry {
    * 3-prolazna provjera, covjek batch odobrio). Honesty trag: nikad ne tvrdimo cisto
    * ljudsku verifikaciju ako je AI radio citanje. Ne utjece na bodovanje (boduje status verified).
    */
-  confirmedVia?: 'human' | 'human-audit' | 'ai-3pass-batch' | 'ai-1pass-batch' | null;
+  confirmedVia?: 'human' | 'human-audit' | 'ai-3pass-batch' | 'ai-1pass-batch' | 'agent-owner-order' | null;
   /**
    * MODALITET izvora: koliko jako izvor obvezuje. Sest razina, jedna vise nego sto se obicno trazi,
    * i to iz izmjerenog razloga: FER dokument ima TRI razine (`mora`/`ne smije` : `treba` :
@@ -91,10 +91,10 @@ export interface RuleEntry {
   scope?: 'whole' | 'body' | 'heading' | 'caption' | 'table' | 'footnote' | 'bibliography' | 'code' | 'title-page';
   /**
    * Tko je upisao `modality`/`scope`. `mechanical` znaci deterministicki izvod iz citata
-   * (`scripts/propose_claim_modality.py`), koji NIKAD ne upisuje ublazen modalitet: svaka pojava
-   * ublazavanja ide covjeku, jer je pripisivanje ublazavanja pravoj osi citanje, ne uzorak.
+   * (`scripts/propose_claim_modality.py`), koji NIKAD ne upisuje ublazen modalitet: ublazavanje
+   * upisuje onaj tko je citat procitao (`agent-read` ili `human`), jer je pripisivanje ublazavanja pravoj osi citanje, ne uzorak.
    */
-  modalitySource?: 'mechanical' | 'human';
+  modalitySource?: 'mechanical' | 'human' | 'agent-read';
   /**
    * Slobodna biljeska uz pravilo. Koristi se kad se pravilo OZNACI za reverifikaciju: bez zapisa
    * zasto, sljedeca sesija vidi samo `needs-recheck` i mora ponoviti cijelo mjerenje.
@@ -190,9 +190,21 @@ export interface SourceEntry {
   fetchedAt: string | null;
   snapshotPath: string | null;
   snapshotHash: string | null;
+  /**
+   * Kad je snimka samo tekst dokumenta: vrsta i sha256 originala na `url`. `scannedPages`: original ima
+   * stranice koje su slika. `ocr`: tekst je strojni prijepis skena, a ne sloj teksta.
+   */
+  original?: { type: string; hash: string; scannedPages?: boolean; ocr?: boolean };
   validityClass: SourceValidityClass;
   lastChecked: string | null;
 }
+
+/**
+ * Je li pravilo potvrdeno na ovoj snimci. Snimka koja je samo tekst dokumenta vrijedi i za pravilo
+ * potvrdeno na originalu, jer je tekst izvucen bas iz njega (`original.hash`).
+ */
+export const verifiedOnSnapshot = (source: Pick<SourceEntry, 'snapshotHash' | 'original'>, verifiedHash: string): boolean =>
+  verifiedHash === source.snapshotHash || verifiedHash === source.original?.hash;
 
 /** Radnja u verifikacijskom ledgeru (VERIFICATION_PIPELINE.md sekcija 8). */
 export type LedgerAction =
@@ -499,7 +511,11 @@ export interface VerifiedProfile {
 /** Jedan zapis iz LEGAL_DEPARTMENT_REGISTRY (data/profiles/legal-departments.json). */
 export interface LegalDepartment {
   id: string;
+  /** Jedinica kojoj pripada; naslijedjene katedre Pravnog fakulteta u Zagrebu ga nemaju. */
+  unitId?: string;
   name: string;
+  /** Nazivi i oznake koje doslovno na naslovnici znace bas ovaj odsjek ili predmet. */
+  prepoznaj?: string[];
   status: ProfileStatusKey;
   programs: string[];
   workTypes: WorkType[];

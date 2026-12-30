@@ -3,29 +3,44 @@
  *
  * Svaki dokument iz nalazi/<kod>.json dohvati se ponovno, sken se procita lokalnim citacem (tesseract), a
  * `izvuciPravila` izvuce vrijednosti s doslovnim citatom. Ishod je pravila/<kod>.json: prijedlozi koje potvrduje
- * covjek. Nista se ne boduje i nista ne ide u profile. Dokument s istim otiskom kao prosli put ne cita se ponovno.
+ * agent uz isti citat. Dok nisu potvrdeni, ne boduju se i ne idu u profile. Dokument s istim otiskom kao prosli put ne cita se ponovno.
  */
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { sha256 } from '../../scripts/source-watch/extract.mjs';
 import { createFetcher } from '../../scripts/source-watch/fetcher.mjs';
+import { jezikZemlje } from './jezik.mjs';
 import { createOcr } from '../../scripts/source-watch/ocr.mjs';
 import { createReader } from '../../scripts/source-watch/reader.mjs';
 import { izvuciPravila } from './izvuci.mjs';
+import './lanac.mjs';
+import { izPredloska } from './predlozak.mjs';
 
 const MAPA = dirname(fileURLToPath(import.meta.url));
 /** Povecaj kad se promijeni nacin izvlacenja: tada se i nepromijenjeni dokumenti citaju ponovno. */
-export const INACICA = 3;
-const RJECNIK = { hr: 'hrv', bs: 'bos', sr: 'srp+srp_latn', cnr: 'srp_latn+srp', sl: 'slv', mk: 'mkd', en: 'eng' };
+export const INACICA = 5;
+const RJECNIK = { hr: 'hrv', bs: 'bos', sr: 'srp+srp_latn', cnr: 'srp_latn+srp', sl: 'slv', mk: 'mkd', sq: 'sqi', ja: 'jpn', cs: 'ces', tr: 'tur', pt: 'por', pl: 'pol', en: 'eng' };
 const STRANICA_SKENA = 40;
 const RADNIKA = 12;
+
+/**
+ * Zastita od robota uz odgovor 200 salje stranicu "One moment, please..." umjesto dokumenta. To nije dokument
+ * bez pravila nego nedostupan dokument; bez ove provjere novi bi krug izbrisao vec poznate vrijednosti.
+ */
+export function stranicaUmjestoDokumenta({ url, contentType, bytes }) {
+  if (!/html/i.test(contentType ?? '')) return false;
+  if (/\.(?:pdf|docx?|odt|rtf)$/i.test(new URL(url).pathname)) return true;
+  return /<title>\s*(?:one moment|just a moment|attention required|checking your browser)/i.test(Buffer.from(bytes.subarray(0, 20_000)).toString('latin1'));
+}
+
+const jeZip = (b) => b[0] === 0x50 && b[1] === 0x4b;
 
 /** Jedan dokument: { pravila, sporno } uz oznaku kako je procitan, ili zapreka. */
 export async function procitajDokument(got, jezik, { reader, citacSkena }) {
   const { value: doc, reason } = await reader.read({ input: got, blokovi: true });
   if (!doc) return { zapreka: reason ?? 'nečitljivo' };
-  if (!doc.scanned) return izvuciPravila(doc.blocks);
+  if (!doc.scanned) return { ...izvuciPravila(doc.blocks), ...(jeZip(got.bytes) && { izPredloska: izPredloska(got.bytes) }) };
   const sken = await citacSkena(jezik)(got.bytes);
   if (!sken) return { sken: true, zapreka: 'sken se ne može pročitati' };
   return { sken: true, ...(sken.cut && { procitano: `prvih ${sken.pages.length} stranica` }), ...izvuciPravila(sken.pages.map((text, i) => ({ text, locator: `stranica ${i + 1}` }))) };
@@ -42,7 +57,7 @@ async function main() {
   const kljuc = (d) => `${d.id} ${d.url}`;
   const staro = new Map(prije.dokumenti.map((d) => [kljuc(d), d]));
   const proxy = process.env.HTTPS_PROXY && process.env.NODE_USE_ENV_PROXY === '1';
-  const fetcher = createFetcher({ delayMs: 600, timeoutMs: 20_000, globalLimit: RADNIKA, budgetMs: 3_600_000, ...(proxy && { resolveHost: async () => [] }) });
+  const fetcher = createFetcher({ jezik: jezikZemlje(kod), delayMs: 600, timeoutMs: 20_000, globalLimit: RADNIKA, budgetMs: 3_600_000, ...(proxy && { resolveHost: async () => [] }) });
   const skenovi = new Map();
   const citacSkena = (jezik) => skenovi.get(jezik) ?? skenovi.set(jezik, createOcr({ lang: RJECNIK[jezik] ?? 'eng', maxPages: STRANICA_SKENA, timeoutMs: 120_000 })).get(jezik);
 
@@ -64,8 +79,9 @@ async function main() {
       // Privremeno nedostupan dokument zadrzava ono sto je o njemu vec poznato.
       if (got.kind === 'nestalo') { novo.set(kljuc(d), { ...(staro.get(kljuc(d)) ?? { ...d, sha256: null }), nestalo: true }); continue; }
       if (got.kind !== 'dohvaceno') { if (!staro.has(kljuc(d))) novo.set(kljuc(d), { ...d, sha256: null, zapreka: got.reason ?? got.kind }); continue; }
+      if (stranicaUmjestoDokumenta({ ...got, url: d.url })) { if (!staro.has(kljuc(d))) novo.set(kljuc(d), { ...d, sha256: null, zapreka: 'poslužitelj šalje stranicu za provjeru posjetitelja' }); continue; }
       const otisak = sha256(got.bytes); const isti = staro.get(kljuc(d));
-      if (isti?.sha256 === otisak && prije.inacica === INACICA && !isti.zapreka && !isti.nestalo) continue;
+      if (isti?.sha256 === otisak && prije.inacica === INACICA && !isti.zapreka && !isti.nestalo && (!jeZip(got.bytes) || isti.izPredloska !== undefined)) continue;
       novo.set(kljuc(d), { ...d, sha256: otisak, ...await procitajDokument(got, jezici.get(d.id), { reader, citacSkena }).catch((e) => ({ zapreka: String(e.message).slice(0, 120) })) });
       spremi();
     }

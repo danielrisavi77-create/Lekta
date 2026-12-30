@@ -2,10 +2,10 @@
 
 Stil: **Chicago fusnotni stil (službene upute FET Pula)** (token `chicago-notes`)
 Izvor: Naputak za izradu završnih i diplomskih radova (Fakultet ekonomije i turizma, Sveučilište Jurja Dobrile u Puli) (`fet-naputak-radovi`)
-Snapshot: `data/sources/unipu/fet-naputak-radovi.pdf` (hash `68059a4cab8c...`)
+Snapshot: `data/sources/unipu/fet-naputak-radovi.txt` (hash `898c005be3f3...`)
 
 ## knjiga  [str. 6] (worked-example)
-Otvori PDF: `data/sources/unipu/fet-naputak-radovi.pdf#page=6`
+Otvori PDF: `data/sources/unipu/fet-naputak-radovi.txt#page=6`
 ```
 TEMPLATE: {authors}, {title}[[, {volume}. izdanje.]], {place}, {publisher}, {year}.
 QUOTE   : Ratnagar, S., Trading Encounters: From the Euphrates to the Indus in the Bronze   [grep: NEMA EKSTRAKCIJE]
@@ -16,7 +16,7 @@ NAPOMENA: Popis literature (referenca u literaturi) invertira prvi autor: 'Prezi
 ```
 
 ## poglavlje  [str. 20] (worked-example)
-Otvori PDF: `data/sources/unipu/fet-naputak-radovi.pdf#page=20`
+Otvori PDF: `data/sources/unipu/fet-naputak-radovi.txt#page=20`
 ```
 TEMPLATE: {authors}, {title}, {place}, {publisher}, {year}.
 QUOTE   : Blackledge, A. i A. Creese, Multilingualism: a Critical   [grep: NEMA EKSTRAKCIJE]
@@ -27,7 +27,7 @@ NAPOMENA: Primjer iz tablice Chicago stila (redak 'Poglavlje u knjizi'): 'Blackl
 ```
 
 ## clanak  [str. 6] (derived)
-Otvori PDF: `data/sources/unipu/fet-naputak-radovi.pdf#page=6`
+Otvori PDF: `data/sources/unipu/fet-naputak-radovi.txt#page=6`
 ```
 TEMPLATE: {authors}, {title}, {container}[[, {volume}]][[ ({issue})]], {year}[[, str. {pages}]].
 QUOTE   : Prezime, Inicijal imena., Naslov knjige italic slovima. Izdanje knjige ako postoji, Mjesto   [grep: NEMA EKSTRAKCIJE]
@@ -36,7 +36,7 @@ NAPOMENA: Naputak za Chicago daje primjere samo za knjigu i poglavlje; casopisni
 ```
 
 ## mrezni  [str. 8] (derived)
-Otvori PDF: `data/sources/unipu/fet-naputak-radovi.pdf#page=8`
+Otvori PDF: `data/sources/unipu/fet-naputak-radovi.txt#page=8`
 ```
 TEMPLATE: {authors}, {title}, {year}, {url}, (pristupljeno {accessed}).
 QUOTE   : 2009, http://www.rosetta.bham.ac.uk, (pristupljeno 10. rujan 2010.).   [grep: NEMA EKSTRAKCIJE]
@@ -45,7 +45,7 @@ NAPOMENA: U ekstrakciji je samo REP mreznog Chicago primjera (godina, URL, (pris
 ```
 
 ## zavrsni  [str. 6] (derived)
-Otvori PDF: `data/sources/unipu/fet-naputak-radovi.pdf#page=6`
+Otvori PDF: `data/sources/unipu/fet-naputak-radovi.txt#page=6`
 ```
 TEMPLATE: {authors}, {title}, {institution}, {place}, {year}.
 QUOTE   : Prezime, Inicijal imena., Naslov knjige italic slovima. Izdanje knjige ako postoji, Mjesto   [grep: NEMA EKSTRAKCIJE]
@@ -54,7 +54,7 @@ NAPOMENA: Naputak ne obraduje citiranje zavrsnih/diplomskih radova u Chicago sti
 ```
 
 ## propis  [str. 3] (derived)
-Otvori PDF: `data/sources/unipu/fet-naputak-radovi.pdf#page=3`
+Otvori PDF: `data/sources/unipu/fet-naputak-radovi.txt#page=3`
 ```
 TEMPLATE: {title}, {container}[[, br. {issue}]], {year}.
 QUOTE   : Za popis korištene literature (način citiranja) student može koristiti Chicago ili   [grep: NEMA EKSTRAKCIJE]

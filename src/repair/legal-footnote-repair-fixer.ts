@@ -72,6 +72,13 @@ function unsupported(block: string): boolean {
   return /<w:(?:fldSimple|fldChar|instrText|sdt|ins|del|moveFrom|moveTo|drawing|pict|object|bookmarkStart|bookmarkEnd|commentRangeStart|commentRangeEnd)\b|<w:hyperlink\b|<w:(?:tab|br|cr)\b|<w:tbl\b|<w:txbxContent\b/i.test(block);
 }
 
+// Wordov skriveni _Hlk ne smije se premjestiti ni ukloniti. Dopušten je
+// samo jedan zatvoren par i samo zamjena znamenaka unutar jednog w:t.
+function numberingBlock(block: string): boolean {
+  const clean = block.replace(/<w:bookmarkStart\b[^>]*w:id="(\d+)"[^>]*w:name="_Hlk\d+"[^>]*\/>((?:(?!<w:bookmark)[\s\S])*?)<w:bookmarkEnd\b[^>]*w:id="\1"[^>]*\/>/, '$2');
+  return !unsupported(clean);
+}
+
 function replaceTextRange(block: string, start: number, end: number, replacement: string): string | null {
   if (start < 0 || end <= start || unsupported(block)) return null;
   const nodes = textNodes(block);
@@ -197,6 +204,11 @@ export function legalFootnoteRepairFixer(parts: DocxXmlParts, params: LegalFootn
     const found = footnoteBlock(parts.footnotesXml, link.footnoteId);
     if (!found || unsupported(found.block)) return noOp(parts, found ? 'unsupported-structure' : 'no-target');
   }
+  // I sama pretvorba ručne oznake zahtijeva postojeću fusnotu,
+  // čak i kad korisnik nije tražio izmjenu njezina teksta.
+  for (const marker of params.markers) {
+    if (!footnoteBlock(parts.footnotesXml, marker.footnoteId)) return noOp(parts, 'no-target');
+  }
   const markerBlocks = params.markers.map((marker) => ({ marker, range: bodyRanges[marker.paragraphIndex - 1], block: bodyBlocks.get(marker.paragraphIndex) }));
   const operations: Operation[] = [];
   const bodyChanges = new Map<number, { range: Range; block: string }>();
@@ -211,18 +223,37 @@ export function legalFootnoteRepairFixer(parts: DocxXmlParts, params: LegalFootn
 
   for (const [footnoteId, noteOperations] of footnoteOperations) {
     const found = footnoteBlocks.get(footnoteId)!;
-    if (unsupported(found.block) || (found.block.match(/<w:p\b/gi) || []).length !== 1) return noOp(parts, 'unsupported-structure');
+    const renumber = noteOperations.length === 1 && noteOperations[0].kind === 'replace-op-cit' &&
+      noteOperations[0].id.startsWith(`legal-op-${footnoteId}-renumber-`);
+    if ((renumber ? !numberingBlock(found.block) : unsupported(found.block)) || (found.block.match(/<w:p\b/gi) || []).length !== 1) return noOp(parts, 'unsupported-structure');
     const current = paragraphText(found.block);
     const textOperations = noteOperations.filter((operation) => operation.kind !== 'link-bibliography' && operation.kind !== 'move-marker');
     if (!textOperations.length) continue;
     if (textOperations.some((operation) => legalFootnoteAnchorFingerprint(footnoteId, current) !== operation.anchorFingerprint)) {
-      const allAlreadyApplied = textOperations.every((operation) => operation.replacementText !== undefined && current === operation.replacementText);
+      const allAlreadyApplied = textOperations.every((operation) => operation.replacementText !== undefined && (renumber ? current.trim() === operation.replacementText.trim() : current === operation.replacementText));
       if (allAlreadyApplied) { alreadyApplied += textOperations.length; continue; }
       return noOp(parts, 'invalid-params');
     }
     let replacement = found.block;
     for (const operation of [...textOperations].sort((a, b) => (b.start ?? 0) - (a.start ?? 0))) {
       const currentText = paragraphText(replacement);
+      if (renumber) {
+        const proposed = operation.replacementText?.trim() ?? '';
+        if (proposed === currentText.trim()) continue;
+        const pattern = /op\.\s*cit\.\s*u\s*bilj\.\s*(\d+)/i;
+        const from = pattern.exec(currentText), to = pattern.exec(proposed);
+        if (!from || !to || Number(to[1]) < 1 || Number(to[1]) >= footnoteId ||
+            !footnoteBlock(parts.footnotesXml, Number(to[1]))) return noOp(parts, 'invalid-params');
+        const end = from.index + from[0].length;
+        const start = end - from[1].length;
+        if ((currentText.slice(0,start) + to[1] + currentText.slice(end)).trim() !== proposed) return noOp(parts, 'invalid-params');
+        const token = textNodes(replacement).find(node => node.start <= start && node.end >= end);
+        if (!token || /[&<]/.test(token.text)) return noOp(parts, 'unsupported-structure');
+        const at = token.xmlStart + replacement.slice(token.xmlStart, token.xmlEnd).indexOf('>') + 1 + start - token.start;
+        if (replacement.slice(at, at + from[1].length) !== from[1]) return noOp(parts, 'unsupported-structure');
+        replacement = replacement.slice(0, at) + to[1] + replacement.slice(at + from[1].length);
+        continue;
+      }
       const start = operation.start ?? 0;
       const end = operation.end ?? currentText.length;
       const next = replaceTextRange(replacement, start, end, operation.replacementText || '');
@@ -232,12 +263,16 @@ export function legalFootnoteRepairFixer(parts: DocxXmlParts, params: LegalFootn
     if (replacement !== found.block) footnoteChanges.push({ start: found.start, end: found.end, replacement });
   }
 
+  // Sidra provjeravamo na izvorniku. Zamjene zdesna nalijevo ne mijenjaju
+  // položaj ranijih oznaka jer Wordova referenca više nije dio teksta.
+  markerBlocks.sort((a, b) => b.marker.start - a.marker.start);
   for (const { marker, range, block } of markerBlocks) {
     if (!range || !block || unsupported(block)) return noOp(parts, 'unsupported-structure');
     if (new RegExp(`<w:footnoteReference\\b[^>]*\\bw:id=["']${marker.footnoteId}["']`, 'i').test(block)) { alreadyApplied += 1; continue; }
     const text = paragraphText(block);
     if (legalMarkerAnchorFingerprint(marker.paragraphIndex, marker.start, marker.end, text) !== marker.anchorFingerprint) return noOp(parts, 'invalid-params');
-    const replacement = replaceManualMarkerRun(block, marker);
+    const current = bodyChanges.get(marker.paragraphIndex)?.block ?? block;
+    const replacement = replaceManualMarkerRun(current, marker);
     if (replacement === null) return noOp(parts, 'unsupported-structure');
     bodyChanges.set(marker.paragraphIndex, { range, block: replacement });
   }

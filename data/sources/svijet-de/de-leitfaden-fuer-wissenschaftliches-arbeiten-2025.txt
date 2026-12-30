@@ -1,0 +1,722 @@
+Fakultät für Kulturwissenschaften
+Institut für Medienwissenschaften
+Leitfaden für wissenschaftliches Arbeiten
+
+Inhalt
+Vorwort ........................................................................................................................................................................... 3
+Schritt 1: Themenfindung ........................................................................................................................................... 3
+Schritt 2: Literaturrecherche ...................................................................................................................................... 4
+Schritt 3: Konzipieren der Arbeit ............................................................................................................................... 5
+Schritt 4: Schreiben ...................................................................................................................................................... 6
+a) Einleitung ......................................................................................................................................................... 6
+b) Hauptteil .......................................................................................................................................................... 6
+c) Fazit/Zusammenfassung .............................................................................................................................. 8
+d) Literaturverzeichnis ....................................................................................................................................... 8
+Schritt 5: Kontrolle ........................................................................................................................................................ 8
+Schritt 6: Nach der Fertigstellung der Arbeit ......................................................................................................... 9
+Hinweise zum Sprachstil in Hausarbeiten ............................................................................................................... 9
+Gender- und differenzsensible Sprache........................................................................................................... 11
+Formatierung .............................................................................................................................................................. 12
+Deckblatt ...................................................................................................................................................................... 13
+Inhaltsverzeichnis ...................................................................................................................................................... 13
+Seitenzahlen ................................................................................................................................................................ 14
+Quellenangaben ......................................................................................................................................................... 14
+a) direktes, wörtliches Zitieren .................................................................................................................... 15
+b) indirektes Zitieren ....................................................................................................................................... 16
+Zitatkonventionen ..................................................................................................................................................... 17
+Zusammenfassung: Zitieren mit Fußnoten ..................................................................................................... 18
+a) Monographien ........................................................................................................................................ 18
+b) Einzeltexte in Werkausgaben ............................................................................................................. 18
+c) Einzeltext in Aufsatzsammlung von einem Autor .......................................................................... 19
+d) Beiträge in Sammelbänden ................................................................................................................. 19
+e) Beiträge in Zeitschriften ....................................................................................................................... 19
+f) Texte aus dem Internet ........................................................................................................................ 19
+g) Fernseh- und Hörfunkbeiträge ........................................................................................................... 20
+h) Online-Videos ......................................................................................................................................... 20
+i) Filme ......................................................................................................................................................... 20
+j) Tweets/Mastodon-Toots ..................................................................................................................... 20
+k) Instagram-Posts...................................................................................................................................... 21
+l) Videospiele/Games ............................................................................................................................... 21
+m) Besonderheiten ...................................................................................................................................... 22
+n) Wiederholtes Zitieren ........................................................................................................................... 23
+Zusammenfassung: In-Line-Zitationsweise ..................................................................................................... 23
+
+Leitfaden für wissenschaftliches Arbeiten (2025) 3
+Vorwort
+Eine Hausarbeit ist ein wissenschaftlicher Text zu einem spezifischen und abgegrenzten Thema. Der
+wissenschaftliche Text unterliegt bestimmten formalen Anforderungen. Dieser Leitfaden soll Ihnen
+einen Überblick über die Konventionen des wissenschaftlichen Arbeitens bieten. Darüber hinaus
+dient der Leitfaden der Beantwortung einer Vielzahl von Fragen, die im Rahmen der Erstellung einer
+schriftlichen Haus- oder Abschlussarbeit auftauchen. Im Rahmen einer Arbeit wird in Form einer Ar-
+gumentation eine Frage zu einem bestimmten Gegenstand oder einem bestimmten Thema bearbei-
+tet oder eine entsprechende These verfolgt. Der erste Schritt der Arbeit ist daher die Themenfin-
+dung.
+Schritt 1: Themenfindung
+Jede Hausarbeit beginnt mit der Themenfindung. Bei der Themenfindung sollten zwei Aspekte beach-
+tet werden: Zum einen muss ein Seminarbezug gegeben sein und zum anderen sollte das Thema
+sinnvoll im Hinblick auf die Modulzuordnung sein.
+Das Thema für die Hausarbeit zu finden, ist Teil der Aufgabe; in den Kulturwissenschaften werden
+Themen nur selten vorgegeben. Als Ausgangspunkt kann Ihnen bspw. eine Diskussion im Seminar
+dienen. So können Sie z.B. eine Frage aufgreifen, die Sie interessiert hat, die im Seminar aber nicht
+ausführlich behandelt werden konnte. Oder es hat sich eine Verbindung zu einem anderen Seminar
+ergeben, das Sie belegt haben. Auch die im Seminar verwendete Literatur bietet einen guten Anhalts-
+punkt für die Themenfindung.
+Wählen Sie ein Thema, das Sie wirklich interessiert und über das Sie mehr wissen wollen (aber füllen
+Sie nicht ‚Herzblut in den Füller‘, also wählen Sie kein Thema, das Sie persönlich oder psychisch belas-
+tet). Und wählen Sie das Thema so, dass man es in einer Hausarbeit (d.h. auf 12-15 Seiten und in zwei
+Wochen Arbeit) pragmatisch auch bewältigen kann. Setzen Sie daher Schwerpunkte, grenzen Sie Ihr
+Thema ein oder wählen Sie einen begrenzten Fokus.
+Überlegen Sie, was Ihre Motivation ist, das Thema zu wählen (eine solche Motivation ist ein guter
+Motor); schreiben Sie sie für sich auf, damit Sie beim Lesen und Schreiben nicht ihre Spur verlieren.
+Diese Notizen dienen Ihnen als Hilfspapier, d.h. als wichtige schriftliche Unterstützung im Prozess der
+Erstellung der Arbeit (dieses 1. Hilfspapier ist aber nicht Teil der Arbeit, wie Sie sie zum Schluss abge-
+ben).
+
+Leitfaden für wissenschaftliches Arbeiten (2025) 4
+Wählen Sie ein Thema, das ein Problem enthält, das Sie klären wollen; das ist immer interessanter als
+irgendeinen Sachverhalt einfach zu schildern. Ein Gegenstand reicht nicht aus; es bedarf auch einer
+Fragestellung dazu.
+Sprechen Sie Ihr Thema immer und unbedingt mit Ihrer*Ihrem Betreuer*in ab. Oft hat sie*er gute
+Tipps zur Eingrenzung oder Ausgestaltung des Themas; und erst wenn sie*er grünes Licht gibt, sollten
+Sie mit dem Schreiben beginnen. In der Sprechstunde sollten Sie auch fragen, ob die*der Betreuer*in
+die Erstellung einer eigenen empirischen Studie verlangt. Bei einigen Themen ist dies angebracht; bei
+anderen wiederum ist dies eher überflüssig. Wenn Sie schon eine Gliederung entworfen haben (s.u.),
+bringen Sie diese zur Sprechstunde mit; wenn möglich, ebenso eine vorläufige Literaturliste. Wenn
+Sie Schwierigkeiten mit der Themenwahl oder der Konzeption haben, können Sie auch zu einem
+früheren Zeitpunkt in die Sprechstunde gehen und sich grundständiger helfen lassen.
+Auf Grundlage Ihrer ersten Überlegungen und parallel zur eigentlichen Themenfindung sollten Sie
+mit der Literaturrecherche beginnen. Spätestens, wenn Sie ein Thema bzw. eine Fragestellung gefun-
+den haben, sollte eine fokussierte Literaturrecherche erfolgen, um die es im Folgenden gehen soll.
+Schritt 2: Literaturrecherche
+Ein wesentlicher Bestandteil einer Hausarbeit ist das Sammeln und Aufarbeiten wissenschaftlicher
+Äußerungen. Gehen Sie daher frühzeitig in die Bibliothek und schauen Sie, welches Material Sie zu
+Ihrem Thema finden. Die Literaturrecherche ist, wie gesagt, ein zentraler Teil Ihrer Aufgabe. Schrei-
+ben Sie daher Hausarbeiten niemals ausschließlich auf der Grundlage von Readern oder Websites.
+Recherchieren Sie unbedingt auch Aufsätze und Beiträge in wissenschaftlichen Zeitschriften und
+Sammelbänden (und nicht nur Monografien).
+In der Bibliothek gibt es vielfältige Angebote, die das kompetente Recherchieren vermitteln. Diese
+sind sehr hilfreich, weil man z.B. die Nutzung von bibliographischen Datenbanken erlernt. Sie sollten
+diese Angebote daher unbedingt nutzen!
+Es gibt viele unterschiedliche Arten von Quellen und Materialien, die sie in einer wissenschaftlichen
+Haus- und Abschlussarbeit heranziehen können und die zudem unterschiedliche Funktionen erfüllen
+können. In medienwissenschaftlichen Arbeiten dienen Filme, Serien, Social Media Daten, Computer-
+spiele, Zeitungsartikel, Archivmaterialien und mitunter sogar Publikationen aus anderen wissen-
+schaftlichen Disziplinen oftmals als Analysegegenstände. Hiervon zu unterscheiden ist medienwissen-
+schaftliche Forschungsliteratur im engeren Sinn, die zumeist in Monografien, Sammelbänden und
+Fachzeitschriften veröffentlicht wird. Seltener finden sich diese Forschungsbeiträge in Blogs,
+
+Leitfaden für wissenschaftliches Arbeiten (2025) 5
+Feuilletons, Podcasts, YouTube-Videos o.ä. Da mittlerweile viele Fachzeitschriften und selbst wissen-
+schaftliche Bücher ausschließlich online veröffentlicht werden, ist es wichtig zu lernen, diese von den
+vielfältigen anderen, wissenschaftlich weniger relevanten Quellen zu unterscheiden, die ebenso im
+Internet zugänglich sind.
+Wie lassen sich Quellen bewerten? Achten Sie genau auf die Herkunft der Seite und überlegen Sie, ob
+deren Verwendung im Kontext einer wissenschaftlichen Argumentation sinnvoll ist. So sollte man z.B.
+bedenken, dass Webseiten von Unternehmen dazu dienen, ein positives Firmenimage zu vermitteln,
+und nicht der wissenschaftlichen Wahrheitsfindung. Fragen Sie sich also: ist die Quelle vertrauens-
+würdig? Um was für einen Text handelt es sich? Handelt es sich um einen forschungsorientierten
+oder eher populärwissenschaftlichen Text? Oder haben Sie es eher mit einem journalistischen Bei-
+trag oder gar mit PR-Material zu tun? Vertritt die*der Autor*in oder die Institution möglicherweise
+bestimmte Interessen? Oder handelt es sich um Ratgeberliteratur, die bspw. eine Anleitung zur Er-
+stellung einer gelungenen PR-Initiative geben soll?
+Bedenken Sie auch, dass die Literaturrecherche zeitintensiv sein kann. So sind Titel ggf. in der Biblio-
+thek ausgeliehen und Sie müssen warten, bis Sie sie einsehen können (z.B. bei Vormerkungen). Oder
+Sie müssen eine Fernleihe durchführen, was ebenfalls dauert. Beginnen Sie daher frühzeitig mit der
+Literaturrecherche.
+Seien Sie bei der Literaturrecherche kreativ. Das meint: Suchen Sie nach Synonymen und ähnlichen
+Begriffen. Recherchieren Sie auch mit fremdsprachlichen Begriffen; ggf. ist es auch sinnvoll, ältere
+Begriffe bei der Suche mit einzubeziehen (z.B. ‚Lichtspiel‘ für Film/Kino). Suchen Sie auch angren-
+zende Felder, z.B. um Differenzen zu Ihrem Gegenstand benennen zu können. Vielleicht finden Sie
+auch in Nachbarfächern Anregungen. Wenn Sie bspw. eine Arbeit zum Thema E-Mail verfassen wol-
+len, finden Sie vielleicht auch Hinweise in literaturwissenschaftlichen Texten zum Brief. Achten Sie
+auch darauf, welche Begriffe sich in der Literatur finden. Diese dienen als Hinweise für die weitere
+Suche nach Literatur. Zudem hilft es auch zu schauen, was wissenschaftliche Texte zu ihrem Thema
+selbst zitieren und ob Sie darüber weitere wichtige Grundlagenliteratur identifizieren können, die Sie
+selbst auch nochmal als Primärquelle beschaffen und lesen sollten.
+Schritt 3: Konzipieren der Arbeit
+Bevor Sie mit dem Schreiben beginnen, sollten Sie sich die einzelnen Bestandteile einer Arbeit klar
+machen und Ihre bisherigen Erkenntnisse ordnen. Stellen Sie zudem Thesen zu ihrem Thema auf (2.
+Hilfspapier). Diese Thesen sind sehr wichtig, damit Sie, während Sie lesen, Ihr eigenes Erkenntnisinte-
+resse nicht aus dem Auge verlieren.
+
+Leitfaden für wissenschaftliches Arbeiten (2025) 6
+Isolieren Sie Unterprobleme, die Sie einzeln behandeln wollen. Hier können Sie z.B. eine größere
+Zeichnung machen, wie die Unterprobleme möglicherweise zusammenhängen (Mindmap, 3. Hilfspa-
+pier). Wenn es zu viele Unterprobleme werden, entscheiden Sie mutig, nur über die 3-4 Wichtigsten
+zu schreiben; auf die anderen können Sie in der Einleitung kurz hinweisen oder wenn Ihr Text das Un-
+terthema berührt. Schneiden Sie weniger Wichtiges rigoros ab, jede*r hat Verständnis dafür, dass Sie
+nicht über alles schreiben können. Aus den Unterproblemen ergeben sich meist die Punkte der Glie-
+derung; überlegen Sie sich eine sinnvolle Reihenfolge für Ihre Argumentation. Planen Sie auch vor-
+weg, wie viele Seiten welcher Gliederungspunkt bekommen soll. Das ist wichtig, damit das Schreiben
+nicht aus dem Ruder läuft oder sich unter der Hand die Gewichtung verschiebt.
+Ordnen Sie die gefundene Literatur den Unterpunkten der Gliederung zu: Wann wollen Sie welche*n
+Autor*in vorstellen? Und halten Sie die Gliederung ein: D.h., schreiben Sie über das jeweilige Unter-
+problem nur oder vor allem dann, wenn es dran ist. Die Schwierigkeit ist ja: alles hängt mit allem zu-
+sammen. Die Gliederung aber dient dazu, das Feld aufzuräumen.
+Schritt 4: Schreiben
+a) Einleitung
+In der Einleitung sollten Sie beschreiben, was Sie in Ihrer Arbeit tatsächlich machen wollen, d.h. er-
+läutern Sie Ihr Thema bzw. Ihre Problemstellung und wie Sie das Thema bearbeiten wollen (Aufbau
+der Arbeit). Ebenso sollten Sie versuchen, in der Einleitung ein wenig das Umfeld zu klären: In wel-
+chen Kontext gehört Ihr Thema? Gibt es eine Zeitstelle, behandeln Sie eine bestimmte geschichtliche
+Phase? Was sind angrenzende Felder oder Debatten? Was schließen Sie aus? Wenn Sie bestimmte
+Aspekte ausschließen, sollten Sie aber unbedingt versuchen, die Ausschlussmechanismen und -krite-
+rien transparent zu machen und sie zu begründen.
+In der Einleitung sollte auch das Ergebnis vorweg genommen werden, denn eine Hausarbeit ist keine
+Detektivgeschichte, in der die Lösung als Pointe am Schluss erscheint. Vielmehr sollten die Leser*in-
+nen jederzeit wissen, ‚wohin die Reise geht‘. Dadurch können sie die verschiedenen in der Arbeit prä-
+sentierten Argumentationsschritte immer gut einordnen. Manchmal ist es sinnvoll, die Einleitung
+nicht gleich am Anfang, sondern am Schluss zu schreiben. In diesem Fall sollten Sie sich während des
+Schreibens die Punkte notieren, die in die Einleitung hinein sollen.
+b) Hauptteil
+Der Hauptteil besteht aus einer Argumentation, d.h. man präsentiert die zur Beantwortung der ge-
+stellten Frage relevanten Aspekte in systematischer und nachvollziehbarer Form. Hier bearbeitet
+man also die Fragestellung und zeigt, wie man Schritt für Schritt zu Erkenntnissen kommt, indem man
+
+Leitfaden für wissenschaftliches Arbeiten (2025) 7
+sich mit der Literatur und dem Material auseinandersetzt, es analysiert und interpretiert. Aussagen
+müssen mit Argumenten begründet und mit Forschungsliteratur belegt werden. Im Zentrum steht
+dabei die Analyse. Die hauptsächliche Leistung Ihrer Arbeit ist also, die Dinge so weit auseinanderzu-
+legen, dass das Zusammenspiel der verschiedenen Momente deutlich werden kann.
+Das gilt auch für die verschiedenen Menschen, Rollen und Institutionen, die im fraglichen Feld zu be-
+obachten sind. Bei fast allen Medienthemen ist die Überlegung sinnvoll, welche ‚Player*innen‘ in
+welchen Rollen und mit welchen Machtbefugnissen vorkommen. Wenn man über Blogs schreibt, gibt
+es z.B. nicht einfach ‚Nutzer*innen‘; Nutzer*innen können in der Rolle reiner Leser*innen auftreten
+(1. Rolle), sie können die Kommentarfunktion nutzen (2. Rolle) oder von ihrem eigenen Blog aus ver-
+linken (3. Rolle). In jedem Fall können sie viel weniger tun als die Betreiber*innen des fraglichen
+Blogs, die Beiträge z.B. auch löschen können. Ebenso wichtig ist es zu fragen, wie groß die jeweiligen
+Gruppen mutmaßlich sind.
+Aufbau und Struktur des Hauptteils hängen von der Art der Bearbeitung und vom Gegenstand ab und
+können sich je nach Thema unterscheiden. Bei historischen Themen gilt: Chronologie ersetzt keine
+Argumentation. Überlegen Sie sich bei historischen Themen also, welche systematischen Punkte Sie
+herausarbeiten möchten, statt das Thema in seiner chronologischen Reihenfolge zu schildern.
+Halten Sie alle ‚Pflichtteile‘ möglichst klein: Wenn Sie Ihren Gegenstand (z.B. den Buchdruck) ge-
+schichtlich einordnen wollen, müssen Sie nicht die ganze Geschichte der Schrift aufarbeiten. Stellen
+Sie das in den Mittelpunkt, was Sie wirklich interessiert; und werfen Sie von dort aus Blicke auf den
+Kontext.
+Weiter ist wichtig: Was können Sie voraussetzen, was nicht? Zentrale Begriffe (und nur die!) sollten
+Sie kurz definieren. Wenn Definitionen nötig sind, sollten Sie diese aber nicht als abgeschlossene (Un-
+ter-)Kapitel aufführen, sondern in den Hauptteil integrieren, damit die direkte Verbindung von Be-
+griffen und Definitionen sowie Ihren Gegenständen deutlich wird. Außerdem sollten Sie Begriffe,
+wenn Sie sie definiert haben, auch immer entsprechend verwenden, da Ihr Text ansonsten inkonsis-
+tent wird. Die zentralen Begriffe resultieren dabei aus der recherchierten Literatur und dem theoreti-
+schen Rahmen, den Sie Ihrer Arbeit geben; Sie verlinken also über die Begriffe die bestehende For-
+schung mit Ihren eigenen Ergebnissen, die Sie in der Analyse erarbeiten. Achten Sie daher auch da-
+rauf, dass Sie nicht einfach einen „Theorieteil“ und einen „Analyseteil“ schreiben, die am Ende nichts
+miteinander zu tun haben, sondern verwenden Sie Begriffe, die Sie in der theoretischen Grundlegung
+referieren und definieren Sie eben auch in der Analyse (wenn Sie nicht ohnehin Theorie- und Analy-
+seteil direkt zusammen schreiben).
+
+Leitfaden für wissenschaftliches Arbeiten (2025) 8
+Des Weiteren werden Sie ggf. in der Literatur auf Widersprüche treffen, d.h. unterschiedliche Texte
+machen unterschiedliche Aussagen zu identischen Sachverhalten. Ignorieren Sie diese Unterschiede
+nicht, sondern diskutieren Sie sie in Ihrer Arbeit. Dies zeichnet einen kompetenten Umgang mit der
+Forschungsliteratur aus. Bei der Auseinandersetzung mit der Forschungsliteratur ist es wichtig, dem
+Projekt der zitierten Autor*innen gerecht zu werden. Das kann man sicherstellen, indem man das Ge-
+samtprojekt kurz vorstellt und einordnet (also bspw. beantwortet, was die übergeordnete Fragestel-
+lung und Vorgehensweise des Projektes ist), ehe oder nachdem man das Material präsentiert.
+c) Fazit/Zusammenfassung
+Im Fazit werden die Ergebnisse und Erkenntnisse der Arbeit zusammengefasst, die im Hinblick auf die
+eingangs gestellte Frage erarbeitet wurden. Es werden keine neuen Aspekte, in der Regel auch keine
+Belege mehr angeführt. Man kann Grenzen der Arbeit benennen und einen Ausblick geben, was
+künftig untersucht werden könnte.
+d) Literaturverzeichnis
+Das Literaturverzeichnis enthält die in der Hausarbeit verwendete Literatur in alphabetischer Reihen-
+folge der Autor*innen – und zwar vollständig. Eine Unterteilung nach Textsorten, nach Quellen und
+Sekundärliteratur oder nach Internet- und Printquellen etc. ist nicht notwendig. Es kann aber z.B. ein
+separates Medienverzeichnis (je nachdem Mediografie, Filmografie, Gamografie) eingefügt werden,
+das nicht-literarische Quellen umfasst. Sollten Sie unglücklicherweise auf Texte zurückgreifen müs-
+sen, die keine Angabe zur*zum Autor*in haben, so können Sie diese unter ‚Anonymus‘ führen. Soll-
+ten Sie Abbildungen im Text verwenden, so können Sie das dazugehörige Verzeichnis bzw. die dazu-
+gehörigen Quellenangaben im Anschluss an das Literaturverzeichnis aufführen. Sie können die Abbil-
+dung auch als Anhang nach dem Literaturverzeichnis einfügen.
+Schritt 5: Kontrolle
+Wenn die Arbeit fertig ist, geben Sie sie bspw. Ihren Kommiliton*innen, Freund*innen oder Familien-
+mitgliedern zum Testlesen. Ihr*e Betreuer*in sollte nie die erste lesende Person sein. Die Testle-
+ser*innen sollten besonders auf vier Dinge achten: 1) Sind Sprache, Rechtschreibung und Zeichenset-
+zung in Ordnung? 2) Werden die Zitatkonventionen eingehalten? 3) Ist die Argumentation schlüssig?
+4) Ist das, was Sie sagen wollen, in der Arbeit tatsächlich angekommen? Zur Kontrolle gehört auch die
+abschließende Durchsicht der Fußnoten und des Literaturverzeichnisses. Gerade wenn Sie ungeübt
+im Anfertigen von Literaturangaben sind, verbirgt sich hier immer eine Vielzahl an Fehlern. Planen Sie
+für die Kontrolle unbedingt genügend Zeit ein, damit Sie am Ende der Schreibphase nicht in Zeitdruck
+kommen!
+
+Leitfaden für wissenschaftliches Arbeiten (2025) 9
+Schritt 6: Nach der Fertigstellung der Arbeit
+Wenn die Arbeit fertiggestellt ist und in Papierform abgegeben werden soll, kann sie i.d.R. im Ge-
+schäftszimmer des Instituts für Medienwissenschaften abgegeben oder in das entsprechende Post-
+fach eingeworfen werden. Zudem ist es auch möglich, sie per Post an das Institut zu schicken. Alter-
+nativ oder ergänzend besteht außerdem die Möglichkeit, die Arbeit in elektronischer Form direkt bei
+der*dem Betreuer*in abzugeben (z.B. Versenden per E-Mail oder Hochladen bei PANDA). Achten Sie
+hierbei bitte unbedingt auf die Vorgaben im jeweiligen Seminar bzw. auf die Vorgaben der*des Be-
+treuer*in; dies betrifft auch das geforderte Format der Abgabe (z.B. als .pdf- oder .docx-Datei).
+Wenn Ihre Arbeit durch die*den Dozent*in korrigiert wurde, ist es auf jeden Fall sinnvoll, ein Feed-
+back einzuholen und mit ihr*ihm zu besprechen; beachten Sie hier bitte die Vorgaben der*des Do-
+zent*in. Fehler und Defizite, die u.a. zur Bewertung geführt haben, können im Rahmen des Ge-
+sprächs erörtert und so hoffentlich in Zukunft vermieden werden. Genauso werden ggf. aber auch
+Stärken der Arbeit deutlich, was ebenso hilfreich für die Anfertigung kommender Haus- und Ab-
+schlussarbeiten sein kann. Schließlich dienen Hausarbeiten nicht allein der Erbringung von Studienle-
+istungen, sondern sind ebenso als Übung zu verstehen.
+Hinweise zum Sprachstil in Hausarbeiten
+• Integrieren Sie wissenschaftliche Fachbegriffen der jeweiligen (in diesem Fall medienwissen-
+schaftlichen) Disziplin in Ihre Arbeit.
+• Vermeiden Sie die unpräzise Verwendung von Begriffen! Vorsicht gilt gerade bei Begriffen, die
+alltagsnah sind. Überlegen Sie bspw. bei der Verwendung des Wortes „Massenmedien“, was da-
+mit genau gemeint ist.
+• Vermeiden Sie allzu umgangssprachliche Ausdrücke, aber schrauben Sie den Stil nicht ins künst-
+lich-akademische hoch. Viele Studierende schreiben im Nominalstil (Substantive), weil sie das für
+akademisch halten. Das ist keineswegs richtig: Nutzen Sie, wo immer es geht, Verbal-Konstruktio-
+nen, weil sich diese ungleich besser und flüssiger lesen. Nebensätze sind wunderbar, weil man
+sich überlegen muss, wie die logische Verbindung nun wirklich aussieht; achten Sie hier aber
+bitte unbedingt auf die korrekte Verwendung von Konjunktionen (z.B. ‚denn’, ‚obwohl‘, ‚weil‘,
+‚aber‘). Ebenso unglücklich beliebt sind Partizipialkonstruktionen; viel besser aber sind Relativ-
+sätze.
+
+Leitfaden für wissenschaftliches Arbeiten (2025) 10
+• Im Rahmen der Beschreibung von historischen Sachverhalten kommt es häufig zu Tempus-Prob-
+lemen: Das Präteritum ist zulässig, führt aber manchmal zu einem narrativen Stil. Daher ist es
+vorzuziehen, ein historisches Geschehen im Präsenz zu schildern.
+• Auch wenn Sie beispielorientiert in Ihrer Arbeit vorgehen, formulieren Sie Ihre Ergebnisse zusätz-
+lich abstrakt.
+• Beim Referieren auf Positionen von Dritten sollte dies immer auf Anhieb zu erkennen sein; dies
+kann z.B. durch eine entsprechende Einleitung (z.B. „gemäß xy...“, „laut xy…“ oder „nach xy…“)
+oder durch die (korrekte!) Verwendung des Konjunktivs geschehen. Beide Varianten zeigen an,
+dass es sich um die Position einer anderen Person handelt – und nicht um Ihre eigene. Die beiden
+Varianten sollten nicht in Kombination verwendet werden, sondern immer getrennt voneinan-
+der. Wenn Sie den Konjunktiv verwenden möchten, achten Sie bitte auf die korrekte grammati-
+kalische Form; recherchieren Sie diese im Zweifel (z.B. im Duden).
+• Vermeiden Sie bei der Hinführung zum Thema im Rahmen der Einleitung unbelegte Allgemein-
+plätze oder Floskeln, wie bspw. „Medien werden in unserer Gesellschaft immer wichtiger“, „Der
+Mensch ist ein Routinewesen“, „Schon immer hatten die Menschen das Bedürfnis nach Informa-
+tionen“ oder „Die Welt hat sich gewandelt“. Vermutlich soll dem gewählten Thema damit Be-
+deutsamkeit gegeben werden; das ist aber nicht eigens notwendig und funktioniert meistens
+nicht.
+• Und ein Sonderproblem: Viele Studierende wechseln im Verlauf ihrer Argumentation, manchmal
+ohne es zu merken, vom ‚Ist‘ einer wissenschaftlichen Deskription hin zum ‚Soll‘ – so, als schlüpf-
+ten sie in die Rolle einer*eines Expert*in oder einer*eines Berater*in. Dahinter steht wahr-
+scheinlich der Wunsch, dass die eigenen Erkenntnisse in praktische Verbesserungen münden soll-
+ten. Wissenschaft aber will ihre Gegenstände zunächst möglichst neutral analysieren. Wenn sie
+normativ argumentieren, also ins ‚Soll‘ wechseln, müssen Sie deutlich machen, aus welcher Per-
+spektive und entlang welcher Werte sie dies tun.
+• Eine wissenschaftliche Argumentation verträgt sich nicht mit pathetischen Appellen, emphati-
+schen Zuspruch oder dessen Gegenteil. Seien Sie auch zurückhaltend mit kulturkritischen und
+zeitdiagnostischen Äußerungen, wie man sie sonst im Feuilleton findet.
+• Vermeiden Sie Evidenzverstärker, wie „natürlich“, „es muss kaum betont werden“ etc. Wenn Sie
+eine solche Formulierung verwenden, fragen Sie sich, ob Sie nicht ggf. versuchen, eine notwen-
+dige Erläuterung zu umgehen.
+• Das gleiche gilt bei der Formulierung von „an sich“ oder „als solche“, wie sie gerne im Zusam-
+menhang mit Einzelmedien verwendet werden – also z.B. „das Fernsehen an sich“. Deren Ver-
+wendung zeigt in der Regel an, dass die Abgrenzung und Bestimmung des genannten Gegenstan-
+des problematisch ist, die Klärung des Problems aber umgangen wird.
+
+Leitfaden für wissenschaftliches Arbeiten (2025) 11
+• Gliedern Sie Ihre Kapitel durch Absätze, aber vermeiden Sie auch Absätze, die lediglich aus einem
+Satz bestehen. Das unterbricht den Lesefluss und schließlich sind Absätze Sinneinheiten. Wenn
+solche Sinneinheiten aber aus nur einem Satz bestehen, vermittelt das den Eindruck, Sie hätten
+nicht mehr dazu zu sagen.
+• Grundsätzlich gilt: Denken Sie beim Schreiben auch an Ihre Leser*innen. Diese können nämlich
+während der Lektüre keine Rückfragen stellen. Versuchen Sie daher so zu schreiben, dass das
+auch nicht nötig ist. Bemühen Sie sich also um Verständlichkeit.
+• Selbstverständlich dürfen und sollen Sie in Ihrer Arbeit Ihre eigene Meinung artikulieren. Voraus-
+setzung ist allerdings, dass Sie sich mit einigen der in der Literatur vorhandenen Positionen ausei-
+nandergesetzt haben; dies stellt sicher, dass Ihr Urteil nicht ein Bauch-Urteil ist.
+• Sie dürfen und sollen Ihre Quellen auch kritisieren. Gerade über Medien ist durchaus auch Unfug
+geschrieben worden. Kritik insgesamt ist eine wichtige Fähigkeit und Ressource. Zeigen Sie aber
+in der Arbeit, dass Ihre Kritik auf fundierten Kenntnissen zum Thema basiert.
+Gender- und differenzsensible Sprache
+Um exkludierenden Repräsentationsverhältnissen entgegenzuwirken sowie auch sprachlich dem ak-
+tuellen Forschungsstand unseres Faches Rechnung zu tragen, verwenden Sie bitte gender- und diffe-
+renzsensible Sprache. Das generische Maskulinum oder eine Fußnote zu Beginn des Textes, die da-
+rauf verweist, dass „Frauen im Folgenden mitgemeint sind“, sind dafür nicht ausreichend.
+Es gibt unterschiedliche Herangehensweisen, gendersensible Sprache umzusetzen. Um die Vielfalt
+geschlechtlicher Identitäten sprachlich abzubilden, können beispielsweise der Gender-Gap (Zu-
+schauer_innen usw.), das Gender-Sternchen (Zuschauer*innen usw.) oder der Gender-Doppelpunkt
+(Zuschauer:innen usw.) verwendet werden. Bei allen drei Formen handelt es sich um sprachliche Re-
+präsentationen jenseits des binären Geschlechtersystems. Dies betrifft auch die entsprechend zu ver-
+wendenden Schreibweisen bei Artikeln und Pronomen:
+• der_die, des:der, den*die; ebenso wie beispielsweise ein:e, eine_r, eines*einer
+• er_sie / jede_r, jeder_jedes, jeder_jedem (alternativ, zur Vereinfachung: „alle“) / vom_von /
+seine_ihre / zum_zur...
+Eine weitere Möglichkeit stellt die Verwendung genderneutraler Formulierungen mit substantivier-
+ten Partizipien dar (Zuschauende, Studierende usw.). Mögliche Konstruktionen wären: Gespräche mit
+Mitarbeitenden (statt: Mitarbeiter_innengespräche), die Zuschauenden (statt: die Zuschauer*innen).
+Die Verwendung des Plurals kann, sofern inhaltlich sinnvoll, Sätze vereinfachen, z.B. „die anderen
+Nutzer_innen“ (statt: „die_den andere_n Nutzer_in“).
+
+Leitfaden für wissenschaftliches Arbeiten (2025) 12
+Vermeiden Sie darüber hinaus den Gebrauch diskriminierender Wörter und kolonialistischer Kli-
+schees, indem Sie beispielsweise politische Selbstbezeichnungen, wie etwa People of Color (kurz:
+PoC, Singular: Person of Color) verwenden. Sie können z.B. den Begriff ‚Schwarz‘ groß und den Begriff
+‚weiß‘ klein und kursiv schreiben, um zu verdeutlichen, dass es sich hier weder um tatsächliche Haut-
+farben noch um essentialistische ‚biologische‘ Eigenschaften handelt, sondern um differenzlogische
+Zuschreibungen bzw. um gesellschaftspolitische Zugehörigkeiten. Zudem sollten Sie Zitate kommen-
+tieren und kritisch einordnen, die kolonial-rassistische Diskurse und Begriffe reproduzieren. Ähnli-
+ches gilt für ableistische Sprache, die Abwertungen von Menschen mit Behinderung reproduziert. Be-
+schreiben Sie Sachverhalte differenziert und ziehen Sie keine Schlüsse auf eine ganze Gruppe.
+Zu möglichen schriftlichen Formen der gendergerechten Sprache verweist die Universität Paderborn
+auf die Broschüre „Geschlechtergerecht in Sprache und Bild“ der Universität Linz, in der Sie Möglich-
+keiten für den angemessenen sprachlichen Ausdruck finden:
+https://kw.uni-paderborn.de/fileadmin/gender-studien/PDFs/GeschlechtergerechtinSpracheund-
+Bild.pdf (14.03.2023)
+Zudem bietet die Bundeszentrale für politische Bildung einen kompakten Überblick zur geschlechter-
+gerechten Sprache:
+https://www.bpb.de/kurz-knapp/lexika/lexikon-in-einfacher-sprache/331122/geschlechtergerechte-
+sprache/ (14.03.2023)
+Welche Form der gender- und differenzsensiblen Sprache Sie verwenden, bleibt Ihnen überlassen.
+Achten Sie aber auch hier auf Einheitlichkeit in Ihrer Arbeit und scheuen Sie sich nicht, bei Unsicher-
+heiten nachzufragen.
+Formatierung
+Die folgenden Angaben sind nicht verbindlich, sondern dienen als Orientierung und richten sich nach
+den Empfehlungen von leserlich.info.
+Schriftart: Schlichte und klare Schriftarten wie z.B. Calibri, Garamond, Lucida, Verdana oder Noto.
+Schriftgröße: 12 Punkte
+Zeilenabstand: 1 1/2-fach (Ausnahme Zitate und Anmerkungen)
+Seitenränder: Oben/unten 3 cm, links 2 und rechts 4-5 cm. Lassen Sie auf jeden Fall ausreichend
+Platz für Korrekturen und Anmerkungen.
+
+Leitfaden für wissenschaftliches Arbeiten (2025) 13
+Textausrichtung: linksbündiger Flattersatz (gilt als leserlicher) oder Blocksatz
+Silbentrennung: Aktivieren Sie die Silbentrennung, um zu vermeiden, dass die Zeilenlängen zu sehr
+voneinander abweichen. Achten Sie darauf, dass die automatische Silbentrennung nicht immer opti-
+mal funktioniert – manchmal werden falsche Trennungen vorgenommen und manchmal sinnvolle
+Trennungen unterlassen. Deshalb empfiehlt es sich vor Abgabe dies nochmals zu prüfen. Sie können
+mit sogenannten „bedingten Trennstrichen“ optionale Trennungen manuell einfügen, die nur bei Be-
+darf verwendet werden.
+Rechtschreibprüfung und Korrektur: Die Rechtschreibprüfung in Textverarbeitungsprogrammen ist
+eine unerlässliche Hilfe aber auch fehleranfällig. Deshalb sollten sie die automatische Rechtschreib-
+korrektur deaktivieren, denn diese ‚korrigiert‘ auch Zitate und verfälscht sie so ggf.; dies gilt im Be-
+sonderen bei Zitaten in der alten Rechtschreibung (z.B. bei ‚daß‘ oder ‚Photographie‘). Darüber hin-
+aus macht die digitale Rechtschreibprüfung das Korrekturlesen durch eine andere Person nicht über-
+flüssig! Am besten helfen Sie sich mit Ihren Kommiliton*innen und lesen gegenseitig Korrektur. Es ist
+aber nicht nötig, dass Sie ein professionelles (und teures) Lektorat in Anspruch nehmen.
+Deckblatt
+Notwendige und allgemeine Angaben bei allen Formen wissenschaftlicher Arbeiten:
+• Institut, Semester, Seminar, Dozent*in
+• Arbeitstyp (z.B. Hausarbeit), Titel, evtl. Untertitel
+• Name, Studiengang, Fachsemesterzahl, Modulzuordnung
+• sowie E-Mail-Adresse
+Inhaltsverzeichnis
+Das Inhaltsverzeichnis ist eine einzelne, noch nicht gezählte Seite, die zu allen Kapiteln (ggf. Unterti-
+teln) die Nummer, die Überschrift und die Seitenzahl aufführt.
+Hinweise zur Gliederung:
+• Ein Satz ist kein Absatz!
+• Ein Absatz ist kein Gliederungspunkt.
+• Die Gliederungsebenen sollen dem Umfang der Arbeit angemessen sein, d.h. bei Hausarbeiten
+nicht zu fein gliedern.
+• Gibt es den Punkt 2.1, muss es auch 2.2 geben.
+
+Leitfaden für wissenschaftliches Arbeiten (2025) 14
+Seitenzahlen
+Eine Hausarbeit sollte unbedingt mit Seitenzahlen versehen werden, damit schnell und unkompliziert
+auf die Inhalte des Textes zugegriffen werden kann. Die Seitenzahlen sollten am rechten Seitenrand
+oder am Seitenende stehen; nutzen Sie in Ihrem Textverarbeitungsprogramm die automatische Funk-
+tion zur Erstellung von Seitenzahlen.
+Deckblatt und Inhaltsverzeichnis sollten mitgezählt werden, aber keine eigenen sichtbaren Seitenzah-
+len haben; in der Regel beginnt die Seitenzählung also mit der dritten Seite (schauen Sie sich bspw.
+dieses Dokument an).
+Sie können die Seitenzahl ab Seite 3 in MS-Word problemlos einstellen1, hier eine Anleitung in vier
+Schritten:
+Quellenangaben
+Wichtiger Bestandteil einer Hausarbeit ist die Auseinandersetzung mit Forschungsliteratur. Die darin
+genannten Positionen werden in die eigene Arbeit übernommen, um entweder die eigenen Ausfüh-
+rungen argumentativ zu stützen oder um sich – im Idealfall auf der Basis weiterer Forschungsliteratur
+– kritisch damit auseinanderzusetzen. Bei der Übernahme von fremdem Gedankengut muss dies be-
+legt werden, indem die Quelle genannt wird. Die Quellenangabe macht kenntlich, dass es sich bei ei-
+ner Textpassage um fremdes Gedankengut handelt und gibt den Ursprungstext an, so dass den Le-
+ser*innen die Möglichkeit zur Überprüfung gegeben wird. Hier gilt es auch die Nutzung von
+1 Siehe auch https://studyflix.de/informatik/word-seitenzahl-ab-seite-3-5956 (31.08.2023).
+Schritt 1
+• Umbruch setzen: Gehen Sie ans Ende der zweiten Seite. Wählen Sie die Registerkarte
+LAYOUT an, klicken Sie auf UMBRÜCHE, dann auf NÄCHSTE SEITE.
+Schritt 2
+• Verknüpfung lösen: Gehen Sie ans Ende der dritten Seite und klicken Sie doppelt in den
+Fußzeilenbereich, das Menü KOPF- UND FUßZEILENTOOLS öffnet sich. Deaktivieren Sie die
+Option MIT VORHERIGER VERKNÜPFEN.
+Schritt 3
+• Seitenzahlen einfügen: Klicken Sie auf der dritten Seite in den Fußzeilenbereich. Klicken Sie
+im Menü SEITENZAHL an und wählen Sie die gewünschte Position und das Design aus. Die
+Zahlen starten auf der dritten Seite mit 3.
+Schritt 4
+• Zählung bei 1 beginnen: Klicken Sie mit rechts auf die 3 und wählen Sie SEITENZAHLEN
+FORMATIEREN. Tragen Sie bei SEITENZAHLNUMMERIERUNG / BEGINNEN BEI 1 ein und
+bestätigen Sie die Änderung.
+
+Leitfaden für wissenschaftliches Arbeiten (2025) 15
+generativer KI, wie ChatGPT kenntlich zu machen, sofern deren Nutzung von Ihren Dozent*innen frei-
+gegeben wurde. Es gelten folgende Richtlinien der Universität Paderborn: https://www.uni-pader-
+born.de/fileadmin/lehre/Digitale_Lehre_2023/Leitlinie_Einsatz_texterstellender_KI-Werk-
+zeuge_2024-02.pdf
+Fremdes Gedankengut kann in zwei Formen übernommen werden:
+a) direktes, wörtliches Zitieren
+Dabei wird der Quellentext wortwörtlich übernommen. Dies wird kenntlich gemacht, indem die ent-
+sprechende Textpassage in doppelte Anführungszeichen gesetzt wird. Achten Sie darauf, dass Sie die
+deutschen typografischen Anführungszeichen verwenden, also „Beispiel“, nicht englische (“Exa-
+mple”) oder französische («exemple»).
+Dabei sind einige Regeln unbedingt zu beachten:
+• Der zitierte Textabschnitt muss mit dem Wortlaut der Quelle absolut und völlig übereinstimmen
+(Schreibweise, Zeichensetzung etc.).
+• Dies gilt auch, wenn die Quelle fehlerhaft ist. Der Fehler wird übernommen und als solcher durch
+‚[sic]‘ gekennzeichnet, damit nicht der Eindruck entsteht, man habe falsch zitiert.
+Also z.B.: „Es ist daher ireführend [sic!] ....“
+Seien Sie aber vorsichtig mit Texten, die in alter Rechtschreibung verfasst sind. Sofern sie in der alten
+Rechtschreibung korrekt sind, benötigen sie keine Kenntlichmachung. Wenn Sie z.B. Theodor W. A-
+dorno zitieren, ist es nicht nötig, dass Sie die alte Rechtschreibung der Konjunktion ‚daß‘ als Fehler
+durch ‚[sic!]‘ markieren.
+• Kurze Zitate von bis zu drei Zeilen werden mit Anführungszeichen in den Fließtext integriert. Zi-
+tate, die länger sind, werden vom Fließtext abgesetzt, indem sie als eigener Absatz mit eigener
+Formatierung erscheinen: Die Schriftgröße und der Zeilenabstand werden verkleinert und der
+Textblock links 1 cm eingerückt. In dem Fall sind keine Anführungszeichen nötig.
+• Es besteht die Möglichkeit innerhalb eines Zitates Textabschnitte auszusparen, aber dies muss
+kenntlich gemacht werden, und zwar durch ‚[...]‘.
+Also z.B.: „Man liebt [...] das Unausweichliche und zuinnerst Verhasste um so fanatischer.“2
+Die Auslassung kann auch am Ende des Zitats erscheinen, nämlich dann, wenn man am Zitatende
+den letzten Teil eines Satzes vor dem Punkt kürzt.
+Also z.B. „Man liebt [...] das Unausweichliche [...].“
+2 Adorno, Theodor W.: Prolog zum Fernsehen. In: Ders.: Eingriffe Neun kritische Modelle. Frankfurt a.M., S. 69-81, S. 72.
+
+Leitfaden für wissenschaftliches Arbeiten (2025) 16
+• Ebenso besteht die Möglichkeit, Zitate durch eigene Einfügungen zu ergänzen. Dies ist ange-
+bracht, wenn das Zitat andernfalls schwer verständlich wäre, weil es aus seinem Kontext gerissen
+wurde. Dies gilt im Besonderen, wenn im Zitat Possessivpronomen (z.B. sein, ihr), Demonstrativ-
+pronomen (z.B. dieser, diese) oder Relativpronomen (z.B. welcher, welche) verwendet werden.
+Dann sind Erläuterungen angebracht, die folgendermaßen eingefügt werden:
+„Er [der Protagonist, Anmerkung Verf.] betrat die Bühne von links.“ oder „[Der Protagonist] be-
+trat die Bühne von links.“
+• Möglich ist ggf. auch eine grammatische Anpassung, um ein Zitat in den Text zu integrieren.
+Diese hat dann folgende Form: In der Quelle steht z.B. „Die grauen Brückenpfeiler, die...“ Um den
+Satz in den eigenen Text einzufügen wird z.B. folgende Veränderung vorgenommen: So spricht
+der Autor von „[den] grauen Brückenpfeiler[n], die...“ Solche Anpassungen sind möglich, sollten
+aber eher vermieden werden.
+• Denn grundsätzlich gilt, dass die Auswahl und die Präsentation des Zitats niemals sinnentstellend
+sein dürfen!
+• Möchte man die Leser*innen auf einen bestimmten Aspekt des Zitats besonders aufmerksam
+machen, kann man dies durch eine Hervorhebung tun. In der Regel wird der zu betonende Be-
+standteil kursiv gesetzt. Da die Kursivierung im Quellentext noch nicht gegeben war, muss die
+Veränderung durch ‚[Herv. Verf.]‘ gekennzeichnet werden.
+Auch dazu ein Beispiel: „betrat die Bühne von links [Herv. Verf.].“ Sollten Kursivierungen im Origi-
+nal-Zitat vorhanden sein, werden diese ebenfalls übernommen und gekennzeichnet mit [Herv.
+i.O.] (= Hervorhebung im Original).
+• Und zu guter Letzt: Immer wieder kommt es vor, dass man einen Textabschnitt zitieren will, in
+dem Anführungszeichen stehen, z.B. weil der Abschnitt selbst ein Zitat enthält. Anführungszei-
+chen – gleich, ob doppelte oder einfache – werden mit einfachen Anführungszeichen im Zitat
+wieder gegeben.
+Also z.B.: „Es ist daher irreführend, wenn Neißer zu dem Schluss kommt: ,Ein Satz ist mehr als die
+Summe seiner Teile‘.“
+b) indirektes Zitieren
+Dabei wird der Quellentext in eigenen Worten wiederholt und daher auch nicht in doppelte Anfüh-
+rungszeichen gesetzt. Da die Anführungszeichen als Hinweis für die Übernahme fremden Gedanken-
+guts fehlen, ist es wichtig, dass den Leser*innen deutlich wird, dass hier auf fremdes Gedankengut
+zurückgegriffen wird. Dies kann man bereits im Fließtext kenntlich machen, indem man entspre-
+chend einführt, und zwar durch Formulierungen wie „laut xy“, „wie xy behauptet“, „gemäß xy“ oder
+„xy schreibt“ etc. Weiterhin wird die Übernahme fremden Gedankenguts durch die Verwendung des
+Konjunktivs deutlich (s.o.).
+
+Leitfaden für wissenschaftliches Arbeiten (2025) 17
+Darüber hinaus muss auch beim indirekten Zitieren eine Quellenangabe erfolgen, so dass auch dar-
+über kenntlich wird, dass man sich auf fremdes Gedankengut bezieht. Bei der Quellenangabe wird
+beim indirekten Zitieren ‚vgl.‘ voran gestellt (bzw. ‚Vgl.‘ zu Beginn der Fußnote).
+Zitatkonventionen
+Im Folgenden werden zwei Formen der Quellenangabe vorgestellt. Die erste Form trifft man vor al-
+lem in den Geistes- und Kulturwissenschaften an. Dabei werden die Angaben in Fußnoten genannt,
+so dass Leser*innen die vollständigen bibliographischen Informationen zur Quelle direkt beim Lesen
+erhalten und es somit leichter möglich ist, den zitierten Text historisch einzuordnen. Verschiedene
+Ausgaben oder Übersetzungen eines Textes können leichter verglichen werden etc. Die zweite Form
+verwendet im Fließtext Kurzverweise auf die zitierte Literatur (sogenannte „in-line citation“). Dabei
+werden zumeist die Autor*innen sowie das Publikationsjahr und ggf. die zitierten Seiten genannt.
+Diese Form der Quellenangabe ist in den Sozialwissenschaften gebräuchlicher, findet aber vor allem
+in der internationalen Forschung breite Anwendung – das macht ihren großen Vorteil aus.
+Es ist absolut sinnvoll, sich vorab mit Ihrer*Ihrem Betreuer*in darüber zu verständigen, welche Form
+Sie in Ihrer Arbeit verwenden. Jedoch gleichgültig, welche Form Sie wählen, die Angaben müssen ein-
+heitlich sein und Sie können nicht innerhalb einer Arbeit mehrere Formen im Wechsel verwenden. Es
+besteht also nicht die Möglichkeit, beide Formen willkürlich zu mischen. Bei beiden Formen benöti-
+gen Sie zum Schluss ein Literaturverzeichnis, das die gesamte in der Arbeit verwendete Literatur ent-
+hält (s.o.). Das Literaturverzeichnis unterscheidet sich – wenn auch nur geringfügig, aber signifikant –
+bei den beiden Formen. Achten Sie also darauf, dass es nicht zu Verwechslungen kommt.
+Literaturverwaltungsprogramme wie Zotero, Citavi, Endnote etc. vereinfachen die Erstellung von
+Quellenangaben und Literaturverzeichnissen in Haus- und Abschlussarbeiten. Statt Quellen händisch
+zu dokumentieren, müssen Sie diese nur einmal in die Literaturverwaltungssoftware einpflegen und
+können dann beim Schreiben in Word Quellenverweise per Knopfdruck einfügen und auch automa-
+tisch das Literaturverzeichnis erstellen. Ein weiterer Vorteil ist, dass Sie zwischen Zitationskonventio-
+nen hin und herwechseln können. Alle Literaturverwaltungsprogramme verfügen über ein breites
+Spektrum an Zitationsstilen, wie z.B. dem Chicago Manual of Style Full Note, der der kulturwissen-
+schaftlichen Zitierweise ähnlich ist, oder dem sozialwissenschaftlichen Zitationsstil der APA. Aller-
+dings: Auch diese Programme machen es notwendig, dass man das Literaturverzeichnis am Ende Kor-
+rektur liest, denn auch hier können sich Fehler einschleichen – z.B. wenn man die Datensätze zu den
+Einträgen nicht korrekt angelegt hat oder (beim automatischen Daten-„Grabbing“ mit entsprechen-
+den Tools über den Browser) Datensätze anderweitig falsch hinterlegt sind.
+
+Leitfaden für wissenschaftliches Arbeiten (2025) 18
+Weiterhin: Fußnoten dienen nicht ausschließlich der Quellenangabe. Ebenso können sie eine Kom-
+mentarfunktion haben, d.h. sie können weiterführende Hinweise enthalten. Diese Funktion kommt
+ihnen gleichermaßen in der sozial- wie kulturwissenschaftlichen Zitierweise zu.
+Zusammenfassung: Zitieren mit Fußnoten
+In den Geistes- und Kulturwissenschaften werden die Quellenangaben in Fußnoten angegeben (sel-
+ten im Anmerkungsapparat bzw. als Endnote am Schluss der Arbeit; dies ist eher in Journal-Artikeln
+gängig). Bei Erstnennung einer Quelle erfolgt eine ausführliche Literaturangabe. Bei folgenden Zitati-
+onen derselben Quelle wird eine Kurzform verwendet (siehe „Wiederholtes Zitieren“ weiter unten).
+Die Angaben enden immer auf einen Punkt. Grundsätzlich ist auf eine einheitliche Verwendung der
+Satzzeichen zu achten.
+In der Quellenangabe wird i.d.R. zum Schluss die Seitenzahl der verwendeten Textstelle genannt.
+Sollte es sich dabei um mehr als eine Seite handeln, so wird dies bei zwei aufeinander folgenden Sei-
+ten durch f. (=folgende) kenntlich gemacht – also z.B. ‚S. 80f.‘ Bei mehr als zwei Seiten nennt man die
+verwendeten Seiten – also z.B. ‚S. 80-83.‘ Alternativ kann man auch ‚ff.‘ (=fortfolgende) verwenden –
+also z.B. ‚S. 80ff.‘
+Setzen Sie im Fließtext niemals zwei Fußnoten direkt hintereinander, also z.B. „...werden.7 8“. Falls Sie
+mehrere Quellen angeben oder einen Kommentar hinzufügen wollen, können Sie dies in einer Fuß-
+note machen.
+Das Literaturverzeichnis wird alphabetisch geordnet nach Nachnamen der Autor*innen (ohne Auf-
+zählungszeichen). Die Erstnennungen in den Fußnoten werden fast unverändert aufgeführt. Jedoch
+wird im Literaturverzeichnis anders als in den Fußnoten nicht die verwendete Seitenzahl genannt.
+a) Monographien
+Nachname Autor*in, Vorname Autor*in: Titel. [ggf. Auflage.] Erscheinungsort Erscheinungsjahr, S.
+verwendete Seite.
+Bsp.: Hugendubel, Alfred: Wissenschaftliches Arbeiten. Ein Kompendium für Studenten und Interes-
+sierte. Stuttgart 1972, S. 235.
+b) Einzeltexte in Werkausgaben
+Nachname Autor*in, Vorname Autor*in: Titel des Aufsatzes (Erscheinungsjahr des Textes). In:
+Dies./Ders.: Titel der Werkausgabe, Bd. Bandnummer, Hrsg. v. Vor- und Nachname Herausgeber*in.
+Erscheinungsort Erscheinungsjahr des Bandes, S. Seitenzahlen des Aufsatzes, S. verwendete Seite.
+
+Leitfaden für wissenschaftliches Arbeiten (2025) 19
+Bsp.: Adorno, Theodor W.: Resümé zur Kulturindustrie (1963). In: Ders.: Kulturkritik und Gesellschaft
+I. Prismen, Ohne Leitbilder. Gesammelte Schriften, Bd.10,2. Hrsg. v. Rolf Tiedemann. Frankfurt a.M.
+1997, S. 337-345, S. 340.
+c) Einzeltext in Aufsatzsammlung von einem Autor
+Nachname Autor*in, Vorname Autor*in: Titel des Aufsatzes (Erscheinungsjahr des Aufsatzes). In:
+Dies./Ders.: Titel des Bandes. Ggf. Hrsg. v. Vor- und Nachname Herausgeber*in. Erscheinungsort des
+Bandes Erscheinungsjahr des Bandes, S. Seitenzahl des Aufsatzes, S. verwendete Seite.
+Bsp.: Luhmann, Niklas: Die Unwahrscheinlichkeit der Kommunikation (1981). In: Ders.: Aufsätze und
+Reden. Hrsg. v. Oliver Jahraus. Stuttgart 2001, S. 76-93, S. 80.
+d) Beiträge in Sammelbänden
+Nachname Autor*in, Vorname Autor*in: Titel des Aufsatzes. In: Vor- und Nachname Herausgeber*in
+(Hg.): Titel des Bandes. Erscheinungsort Erscheinungsjahr, S. Seitenzahl des Aufsatzes, S. verwendete
+Seite.
+Bsp.: Hagen, Wolfgang: Globale Gegenwartsvergessenheit. Annäherungen an Harold A. Innis und
+seine Theorie einer Medien-Raumzeit. In: Rudolf Maresch/Niels Werber (Hg.): Raum – Wissen –
+Macht. Frankfurt a.M. 2002, S. 193-213, S. 195.
+e) Beiträge in Zeitschriften
+Nachname Autor*in, Vorname Autor*in: Titel des Beitrags. In: Titel der Zeitschrift H. Nummer der
+Zeitschrift/Jahrgang der Zeitschrift. Jg. (Erscheinungsjahr), S. Seitenzahl des Beitrags, S. verwendete
+Seite.
+Bsp.: Schneider, Irmela: „Errettung der Seele“ und Vermessung des Konsumenten: Mediendiskurse in
+den frühen 50er Jahren. In: Medien & Kommunikationswissenschaft H. 2/48. Jg. (2000), S. 226-246, S.
+241.
+f) Texte aus dem Internet
+Nachname Autor*in, Vorname Autor*in: Titel des Textes. URL, letzte Aktualisierung, Datum der Ab-
+frage.
+
+Leitfaden für wissenschaftliches Arbeiten (2025) 20
+Bsp.: Peschl, Mareike: Die Bereitschaft sich führen zu lassen. Selbst- und Fremdführungstechniken in
+der Self-Tracking-Praxis. URL: http://www.zfmedienwissenschaft.de/online/die-bereitschaft-sich-füh-
+ren-zu-lassen, letzte Aktualisierung am 21.09.2016, abgefragt am 19.12.2016.
+g) Fernseh- und Hörfunkbeiträge
+Titel (Jahr). Sendeanstalt/Kanal, Datum der Erstausstrahlung, ggf. Sendereihe. (Wenn bekannt:
+Name/n der Redakteur*innen/Gestalter*innen).
+Bsp.: Quer (2009). ARD/Bayerischer Rundfunk, 16.04.2009, 17:10 Uhr bis 17:15 (Redakteur: Christian
+Süß).
+h) Online-Videos
+Nachname Autor*in, Vorname Autor*in (oder ggf. Name d. Channels oder d. Nutzer*in): Titel des Vi-
+deos, Plattform, URL, Upload-Datum, Datum der Abfrage.
+Bsp.: WatchMojo.com: Top 10 Most Frustrating Bosses In Video Games, YouTube,
+https://www.youtube.com/watch?v=C889MstNTlI&ab_channel=WatchMojo.com, 18.08.2023,
+abgefragt am 21.08.2023.
+i) Filme
+Titel (Jahr). ggf. Autor*innen oder Regisseur*innen, Form (z.B. DVD, VHS Video), Spieldauer, Produk-
+tionsort/-land: Vertrieb
+Bsp.: Annie Hall (1977). Allen, Woody (Regie und Drehbuch). DVD, 93 Min., USA: United Artists.
+Innerhalb filmwissenschaftlicher Publikationen ist es auch gängig FILMTITEL IN KAPITÄLCHEN zu setzen –
+sowohl im Fließtext als auch in den Quellenangaben.
+j) Tweets/Mastodon-Toots
+Nachname, Vorname d. Verfasser*in (@Benutzername): „Text“, Plattform, Datum und Uhrzeit des
+Tweets/Toots, URL des Tweets/Toots.
+Bsp: Smith, John (@johnsmith): „Excited to start my summer adventures! ☀🌴 #SummerFun“, Twit-
+ter, 20. Juni 2023, 10:45 Uhr, https://www.twitter.com/johnsmith/status/123456789.
+• Wenn es auf die visuelle Qualität des Tweets ankommt, können Sie auch einen Screenshot davon
+machen und diesen wie ein gewöhnliches Bild in Ihre Arbeit integrieren; achten Sie hierbei bitte
+
+Leitfaden für wissenschaftliches Arbeiten (2025) 21
+unbedingt darauf, die Abbildung zu nummerieren und zu benennen. Zudem müssen Sie den
+Tweet in den Fußnoten und im Literaturverzeichnis korrekt angeben (s.o.).
+k) Instagram-Posts
+Nachname, Vorname d. Verfasser*in (@Benutzername): „Titel des Posts“ [Instagram-Post], Insta-
+gram, Tag Monat Jahr des Posts, URL des Posts.
+Bsp: Doe, John: „Wunderschöner Sonnenuntergang am Strand“ [Instagram-Post], Instagram, 22. Au-
+gust 2023, https://www.instagram.com/p/Beispiel123456/.
+• Wenn es auf die visuelle Qualität des Instagram-Posts ankommt, können Sie auch einen Screens-
+hot davon machen und diesen wie ein gewöhnliches Bild in Ihre Arbeit integrieren; achten Sie
+hierbei bitte unbedingt darauf, die Abbildung zu nummerieren und zu benennen. Zudem müssen
+Sie den Instagram-Post in den Fußnoten und im Literaturverzeichnis korrekt angeben (s.o.).
+l) Videospiele/Games
+Titel (Jahr). Entwickler/Publisher, Plattform.
+Bsp.: Baldur’s Gate (1998). Bioware/Black Isle Studios, PC.
+• Wenn Sie eine bestimmte Stelle aus einem Videospiel/Game als Beleg anführen wollen, gibt es
+zwei Möglichkeiten:
+o Sie können einen Screenshot in Ihrem Spieldurchlauf machen und diesen wie ein ge-
+wöhnliches Bild in Ihre Arbeit integrieren; achten Sie hierbei bitte unbedingt darauf, die
+Abbildung zu nummerieren und zu benennen. Zudem müssen Sie das Videospiel/Game in
+den Fußnoten und im Literaturverzeichnis korrekt angeben.
+o Sie können online ein Let’s Play-Video zu dem Videospiel/Game suchen, in dem die fragli-
+che Stelle vorkommt, und dieses Video als Beleg anführen. Achten Sie unbedingt darauf,
+dass Sie den korrekten Zeitstempel für die fragliche Stelle angeben; außerdem müssen
+Sie es wie ein gewöhnliches Video in den Fußnoten und im Literaturverzeichnis korrekt
+angeben (s.o.).
+
+Leitfaden für wissenschaftliches Arbeiten (2025) 22
+m) Besonderheiten
+• Wie bereits unter c) zu sehen war, wird die Nennung des gleichen Namens durch ‚Ders.‘ (=der-
+selbe) gekennzeichnet. Dies gilt aber nur bei männlichen Autoren und Herausgebern; die weibli-
+che Form lautet ‚Dies.‘ (=dieselbe).
+• Sollte ein Text mehrere Autor*innen oder ein Sammelband mehrere Herausgeber*innen haben,
+so werden diese nacheinander in alphabetischer Reihenfolge aufgeführt und durch einen Schräg-
+strich oder ein Semikolon getrennt. Siehe dazu das Beispiel unter d). Bei mehr als drei Autor*in-
+nen wird nur die erste Person in der Fußnote genannt und mit dem Zusatz ‚et al.‘ (lat. et alia:
+‚und andere‘) versehen. Im Literaturverzeichnis am Ende der Hausarbeit sollten aber alle Au-
+tor*innen bzw. Herausgeber*innen genannt werden.
+• Ähnliches gilt für den Fall, dass ein Buch mehrere Verlagsorte hat; dann werden diese in der Rei-
+henfolge, in der sie in der Titelei genannt sind, aufgeführt und ebenfalls durch Schrägstriche oder
+Semikola getrennt.
+• E-Books werden identisch wie herkömmliche, also papierbasierte Bücher angegeben. Da jedoch
+eine Seitennummerierung fehlt, wird diese durch die Nennung der Prozentzahl ersetzt oder n.p.
+(ohne Seite).
+Zitieren von Vor- oder Nachwort
+Bsp.: Kreuzer, Ingrid: Nachwort. In: Lessing, Gotthold Ephraim: Laokoon (1766). Stuttgart 1998, S.
+215-230, S. 222.
+Keine Angabe zur Autor*innenschaft
+Bsp.: Anonymus: Droht ein deutscher Aetherkrieg?. In: epd/Kirche und Fernsehen H. 11/2. Jg. (1950),
+S. 4.
+Institution statt Autor*in
+Bsp.: Vitra: The Furniture of Charles & Ray Eames. Weil am Rhein 2007.
+OpenAI.com: SORA. URL: https://openai.com/sora/, letzte Aktualisierung n.d., abgefragt am
+11.02.2025.
+
+Leitfaden für wissenschaftliches Arbeiten (2025) 23
+n) Wiederholtes Zitieren
+Häufig zitiert man einen Text oder eine*n Autor*in mehrfach; auch dafür gibt es Regeln, die zu be-
+achten sind:
+• der gleiche Text in zwei aufeinander folgenden Fußnoten: Die bibliographische Angabe zum Text
+wird durch ‚Ebd.‘ bzw. ‚ebd.‘ (=ebenda) ersetzt. Sollte es sich bei der zweiten Quellenangabe um
+eine andere Textstelle als in der ersten handeln, so wird die verwendete Seitenzahl hinzugefügt.
+• verschiedene Texte des*der gleichen Autor*in in zwei aufeinander folgenden Fußnoten: Der Au-
+tor*innenname wird durch ‚Ders.‘ bzw. ‚Dies.‘ ersetzt.
+• erneutes Zitieren einer bereits verwendeten Quelle, aber nicht in aufeinander folgenden Fußno-
+ten: verkürzte Angabe in Form von:
+Nachname Autor*in: Kurztitel des Textes, S. verwendete Seite.
+Bsp.: Hagen: Globale Gegenwartsvergessenheit, S. 210.
+Zusammenfassung: In-Line-Zitationsweise
+a) Angaben im Text
+Direktes Zitat:
+• Meier (1999) bezeichnet den Videotext als „unterschätztes Medium“ (S. 17).
+• Meier kam bereits 1999 zu dem Schluss, dass der Videotext ein „unterschätztes Medium“ (S. 17)
+sei.
+• Es stellt sich die Frage, ob der Videotext wirklich „ein unterschätztes Medium“ (Meier, 1999, S.
+17) ist.
+Vergleichendes Zitat:
+• ...eine frühe Beschäftigung mit diesem Phänomen (vgl. Meier, 1954)
+• Schon Meier (1954) beschäftigte sich mit diesem Phänomen.
+• Bereits 1954 beschäftigte sich Meier mit diesem Phänomen...
+• Bei mehreren Autor*innen: Meier, Schulze, Schmidt und Hansen (1973) oder … (Meier, Schulze,
+Schmidt & Hansen, 1973).
+• Bei mehreren Quellen: (Meier, 1972, 1988; Müller et al., 1976; Schmidt & Hansen, 1968) ggf. mit
+konkreter Seitenangabe
+b) Für die Angaben im Literaturverzeichnis richten Sie sich nach den Angaben zur Zitierweise mit
+Fußnoten, ohne Seitenzahl

@@ -26,6 +26,7 @@ from __future__ import annotations
 
 import io
 import re
+import os
 import sys
 from collections import Counter
 
@@ -162,7 +163,55 @@ class PdfDocument:
         self.close()
 
 
-def open_pdf(source: "str | bytes") -> PdfDocument:
+class _TextPage:
+    def __init__(self, text: str) -> None:
+        self._text = text
+
+    def get_text(self) -> str:
+        return self._text
+
+    def has_images(self) -> bool:
+        return False
+
+
+class TextDocument:
+    """Tekst sluzbenog dokumenta umjesto datoteke; stranice dijeli `\\f`, pa broj stranice ostaje isti."""
+
+    def __init__(self, path: str) -> None:
+        with open(path, encoding="utf-8", newline="") as fh:
+            self._pages = fh.read().split("\f")
+        self.page_count = len(self._pages)
+
+    def __getitem__(self, index: int) -> _TextPage:
+        return _TextPage(self._pages[index])
+
+    def __iter__(self):
+        return (self[i] for i in range(self.page_count))
+
+    def close(self) -> None:
+        pass
+
+    def __enter__(self) -> "TextDocument":
+        return self
+
+    def __exit__(self, *_exc) -> None:
+        pass
+
+
+def domestic_documents(mapa: str) -> "list[str]":
+    """PDF-ovi i tekstovi koji ih zamjenjuju u `mapa`; bez OCR pratitelja i stranih ustanova."""
+    return sorted(
+        os.path.join(d, f)
+        for d, _, fs in os.walk(mapa)
+        if not os.path.basename(d).startswith("svijet-")
+        for f in fs
+        if f.lower().endswith((".pdf", ".txt")) and not f.endswith("ocr.txt")
+    )
+
+
+def open_pdf(source: "str | bytes") -> "PdfDocument | TextDocument":
+    if isinstance(source, str) and source.lower().endswith(".txt"):
+        return TextDocument(source)
     return PdfDocument(source)
 
 
@@ -177,7 +226,6 @@ def _squash(text: str) -> str:
 
 
 def selftest() -> int:
-    import os
     import unicodedata
 
     root = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")

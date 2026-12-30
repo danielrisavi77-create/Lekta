@@ -17,6 +17,7 @@ import baked from '../data/profiles/profile-claims.json';
 import ledger from '../docs/generated/completion-ledger.json';
 import registry from '../data/profiles/verified-profiles.json';
 import legalDepartments from '../data/profiles/legal-departments.json';
+import worldDepartments from '../data/profiles/svijet-departments.json';
 import { CLAIM_LADDER, PROOF_SOURCE_NOTE, type ClaimLevel } from '../src/verification/completion-ledger';
 
 interface Row {
@@ -86,7 +87,7 @@ describe('profile-claims.json: vjernost tvrdnje', () => {
 
 describe('profile-claims.json: nazivnici su imenovani', () => {
   const registryIds = (registry as Array<{ id: string }>).map((p) => p.id);
-  const departmentIds = (legalDepartments as Array<{ id: string }>).map((d) => d.id);
+  const departmentIds = ([...legalDepartments, ...worldDepartments] as Array<{ id: string }>).map((d) => d.id);
 
   /**
    * SKUPOVNA tvrdnja, ne usporedba velicina. Stara verzija je usporedjivala samo brojeve
@@ -94,7 +95,7 @@ describe('profile-claims.json: nazivnici su imenovani', () => {
    * katedre. Vanjski audit 2026-09-08 (nalaz 4) je uz to izbrojio D 34 nad registrom dok artefakt
    * kaze D 37: razlika su upravo te tri katedre, i mora biti IMENOVANA, ne izracunata iz razlike.
    */
-  it('profili izvan registra su TOCNO pravne katedre iz legal-departments.json', () => {
+  it('profili izvan registra su TOCNO pravne katedre te odsjeci i predmeti drugih zemalja', () => {
     const izvanRegistra = Object.keys(art.byProfile).filter((id) => !registryIds.includes(id)).sort();
     expect(izvanRegistra).toEqual([...departmentIds].sort());
     expect(registryIds.length + departmentIds.length).toBe(Object.keys(art.byProfile).length);
@@ -106,7 +107,7 @@ describe('profile-claims.json: nazivnici su imenovani', () => {
       for (const [k, v] of Object.entries(src)) zbroj[k] = (zbroj[k] ?? 0) + v;
     }
     expect(zbroj).toEqual(art.counts);
-    // Tri katedre su sve razine D, sto je razlika "D 34 naspram D 37" iz audita.
+    // Tri pravne katedre su sve razine D, sto je razlika "D 34 naspram D 37" iz audita.
     expect(Object.values(art.countsByLegalDepartment).reduce((a, b) => a + b, 0)).toBe(departmentIds.length);
   });
 

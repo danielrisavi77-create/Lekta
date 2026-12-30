@@ -1,0 +1,1474 @@
+Richtlinien
+der Fakultät für Wirtschaft und Recht
+für das Anfertigen
+wissenschaftlicher Arbeiten
+Deutsche Version: Februar 2026
+Diese Richtlinien sind für alle Haus- und Abschlussarbeiten verbindlich, sofern
+von den akademischen Betreuern keine abweichenden Vorgaben erfolgen.
+
+2
+Inhaltsverzeichnis
+Was ist eine wissenschaftliche Arbeit? ......................................................... 3
+1.1 Worum geht es hier? .................................................................................. 3
+1.2 Was ist wissenschaftliches Arbeiten? ........................................................ 4
+1.3 Wissenschaftliche Quellen und Recherche ............................................... 5
+Das formale Layout von wissenschaftlichen Arbeiten ................................ 9
+2.1 Sprache ...................................................................................................... 9
+2.2 Struktur und Layout ................................................................................... 9
+2.3 Tabellen und Abbildungen ...................................................................... 13
+2.4 Referenzen und Zitate.............................................................................. 14
+Warum brauchen wir genaue Referenzen und Zitate? ................... 14
+Direkte und indirekte Zitate ........................................................... 15
+Zitate im Text oder in Fußnoten? ................................................... 17
+Wie werden Quellen im Literaturverzeichnis angegeben? ............ 21
+Besondere Überlegungen beim Zitieren in juristischen Arbeiten .. 27
+Formale Anforderungen .............................................................................. 29
+3.1 Layout, Länge und Inhalt ........................................................................ 29
+3.2 Das Layout der Anhänge ......................................................................... 33
+Anhänge ................................................................................................................ 34
+
+3
+Was ist eine wissenschaftliche Arbeit?
+1.1 Worum geht es hier?
+Warum sind Wissenschaft und akademische Forschung wichtig?
+Lieben Sie Ihr iPhone? Sind Sie froh, dass wir nicht mehr mit Pferd und
+Kutsche reisen, eine Reihe von Krankheiten besiegt und es bis zum Mond
+geschafft haben? Die Wissenschaft – die systematische Suche nach neuen
+Erkenntnissen, um die Menschheit voranzubringen – hat all dies möglich
+gemacht. Da eine große Anzahl von Menschen an dieser Suche beteiligt ist,
+müssen sie miteinander kommunizieren. Forscher A muss sehen, was For-
+scher B herausgefunden hat. Es macht keinen Sinn, das Rad neu zu erfinden.
+Wissenschaft ermöglicht diese Kommunikation und um sicherzustellen,
+dass sie so einfach und unkompliziert wie möglich stattfindet, gibt es Stan-
+dards für das Verfassen einer wissenschaftlichen Forschungsarbeit.
+Warum eine wissenschaftliche Arbeit schreiben?
+Ok, Sie haben nicht vor, Forscher zu werden. Müssen Sie trotzdem wissen,
+wie man eine wissenschaftliche Arbeit schreibt? Auf jeden Fall. Vorausge-
+setzt natürlich, Sie möchten nach Ihrem Abschluss eine hochrangige Posi-
+tion bekleiden. Denn für diese Position benötigen Sie dieselben Fähigkeiten,
+die Sie für das Schreiben einer wissenschaftlichen Arbeit benötigen, näm-
+lich die Fähigkeit, ein Thema in kurzer Zeit zu recherchieren, Ihre Ergeb-
+nisse nach international anerkannten Standards zu präsentieren und zu inter-
+pretieren. Sie müssen in der Lage sein, sich schnell in ein neues Fachgebiet
+einzuarbeiten und Ihren Vorgesetzten, Kollegen oder Untergebenen klar zu
+erklären, was Sie gelernt haben. Genau diese übertragbare Fähigkeit trainie-
+ren Sie, wenn Sie eine wissenschaftliche Arbeit schreiben.
+Haus- und Abschlussarbeiten
+Haus- und Abschlussarbeiten werden zu verschiedenen Zeitpunkten wäh-
+rend Ihres Studiums geschrieben und variieren in Länge und Umfang. Die
+akademischen Fähigkeiten und Anforderungen sind jedoch im Grunde ge-
+nommen für alle gleich. Die Hausarbeit dient der Vorbereitung auf die Ab-
+schlussarbeit. Wer eine gute Hausarbeit schreiben kann, kann auch eine gute
+
+4
+Abschlussarbeit schreiben. Die ersten vorsichtigen Schritte in die akademi-
+sche Welt sind in der Regel mit Fehlern verbunden. Wer sich bei Hausar-
+beiten keine Mühe gibt, wird diese typischen Fehler erst in der Abschluss-
+arbeit machen, was sich natürlich auf die Note auswirkt.
+1.2 Was ist wissenschaftliches Arbeiten?
+Was ist das Ziel einer wissenschaftlichen Arbeit?
+Wissenschaftliche Arbeiten zielen auf Erkenntnisfortschritt. Sie definieren
+ein Problem, untersuchen systematisch einzelne Aspekte des Problems und
+schlagen auf dieser Grundlage Lösungen vor, die von Experten, in der Poli-
+tik oder in der Gesellschaft diskutiert werden. Diese Lösungen können dann
+umgesetzt werden. Um diese Aufgabe zu erfüllen, stellt eine wissenschaft-
+liche Arbeit zunächst den aktuellen Wissensstand zum Thema anhand einer
+Literaturrecherche einschließlich Zitaten dar. Anschließend werden mögli-
+che Lösungen diskutiert und gegebenenfalls neue Vorschläge für weitere
+relevante Forschungsarbeiten vorgestellt. Dies unterscheidet sich von einer
+Disziplin wie dem Journalismus, deren Ziel nicht die Wissensvermittlung
+an sich ist, sondern die Darstellung von Wissen in einer für die Öffentlich-
+keit allgemein verständlichen Form. Solche Publikationen verzichten in der
+Regel auf eine umfassende Erläuterung des Problems und vermeiden Fach-
+begriffe, Zitate und ein Literaturverzeichnis, da sie sich an ein breites Pub-
+likum richten.
+Warum sind Standards notwendig?
+Wissenschaftliche Arbeiten – und damit auch ihre Zitate und Referenzen –
+folgen aus guten Gründen festen Standards: Sie dienen dazu, willkürliche
+Vorgehensweisen zu vermeiden. So wie ein individueller Stecker für jedes
+Elektrogerät unpraktisch wäre, wäre es auch unzumutbar, für jede wissen-
+schaftliche Arbeit ein völlig neues System erlernen zu müssen. Gute Kom-
+munikation setzt eine gemeinsame Sprache voraus; akademische Standards
+erfüllen genau diese Funktion. So wie man sich auf einem Spielfeld an die
+Regeln hält, sollten auch wissenschaftliche Autorinnen und Autoren diese
+Standards beachten. Wer sie missachtet, vermittelt den Eindruck
+
+5
+mangelnder Sorgfalt oder fehlender Kenntnis – ein Eindruck, den man ver-
+meiden möchte.
+Standards im wissenschaftlichen Arbeiten
+Es gibt eine Reihe allgemein anerkannter Standards für das wissenschaftli-
+che Arbeiten. Die Argumentation muss klar sein. Die Ideen anderer dürfen
+nicht ohne angemessene Zitate und Quellenangaben übernommen werden
+(Plagiat). Es gibt jedoch keine allgemein gültigen Standards für das Layout
+einer wissenschaftlichen Arbeit. Struktur und Zitierweise variieren.
+Ihr Betreuer legt die Standards fest
+Da es kein allgemein gültiges Verfahren für die Erstellung einer wissen-
+schaftlichen Arbeit gibt, haben Dozenten, die Haus- und Abschlussarbeiten
+betreuen, einen gewissen Spielraum hinsichtlich der Anforderungen. Fragen
+Sie nach diesen Anforderungen. Wenn Sie keine anderen Vereinbarun-
+gen mit Ihrem Betreuer getroffen haben, sind die Richtlinien in diesem
+Dokument die Standards, die Sie für Ihre wissenschaftliche Arbeit an
+der Fakultät für Wirtschaft und Recht der Hochschule Pforzheim be-
+folgen müssen. Zulassungsvoraussetzungen, Einreichungsmodalitäten und
+Formatierungsanforderungen für Hausarbeiten werden individuell von den
+jeweiligen Fachbereichen, Fachgebieten oder Betreuern festgelegt.
+1.3 Wissenschaftliche Quellen und Recherche
+Gibt es Quellen, die nicht verwendet werden sollten?
+Eine einfache Internetsuche ist keine Recherche. Boulevardpresse, Massen-
+medien und nicht-fachspezifische Websites sind ebenfalls keine anerkann-
+ten Quellen, da ihre Informationen in der Regel nicht überprüft werden kön-
+nen. Außerdem fehlt ihnen eine umfassende wissenschaftliche Analyse, da
+dies nicht der Zweck der Massenmedien ist. Massenmedien (Tages-, Wo-
+chen- oder Monatspresse) sollten daher ausschließlich für aktuelle Themen
+oder zur Darstellung von Trends in der öffentlichen Meinung verwendet
+werden (z. B. „Die Deutschen verlieren das Vertrauen in den Euro“).
+
+6
+Viele Internetquellen, von allgemeinen Websites bis hin zu Wikipedia, sind
+von zweifelhafter Qualität und in der Regel nicht umfassend und überprüf-
+bar dokumentiert. Sie sind keine wissenschaftlichen Quellen. Die Autoren
+sind möglicherweise nicht bekannt, die Inhalte können sich im Laufe der
+Zeit ändern, und oft wurden die Informationen nicht unabhängig von Exper-
+ten überprüft. Allgemeine Websites und Online-Enzyklopädien wie Wikipe-
+dia können daher höchstens verwendet werden, um sich einen einführenden
+Überblick über ein Thema zu verschaffen.
+Die nachhaltige Dokumentation ist ein zentraler Grundsatz der wissen-
+schaftlichen Arbeit, da es immer möglich sein muss, auf die Originalquellen
+zurückzugreifen. Das Fehlen einer nachhaltigen Dokumentation macht auch
+Vorlesungsskripte und frühere Hausarbeiten als Quellen unbrauchbar; statt-
+dessen muss auf die Originalquellen verwiesen werden, auf denen diese Ar-
+beiten basieren. Hausarbeiten und Abschlussarbeiten, die sich haupt-
+sächlich auf wissenschaftlich fragwürdige Quellen stützen, sind nicht
+akzeptabel.
+Welche Quellen können verwendet werden?
+Hochwertige Quellen sind Artikel in begutachteten Fachzeitschriften. Ein
+anonymes Begutachtungsverfahren durch Fachkollegen und Experten ga-
+rantiert in der Regel höchste akademische Qualität. Darüber hinaus gelten
+alle Fachbücher oder Kapitel in diesen Büchern, Rezensionen in Fachkom-
+pendien sowie Arbeits- und Diskussionspapiere anerkannter akademischer
+Einrichtungen als hochwertige Quellen. Für empirische Arbeiten können
+auch Quellen von öffentlichen Statistikämtern, Brancheninformationsanbie-
+tern und aus den Ergebnissen von Forschungs- und Umfrageeinrichtungen
+herangezogen werden. Für wissenschaftliche Arbeiten im Bereich Recht
+sind Gesetze1, juristische Materialien und Verwaltungsentscheidungen be-
+sonders relevante Quellen.
+1 Hierfür sind insbesondere die Bundes- und Europäischen Gerichte zu empfehlen.
+
+7
+Wo kann ich recherchieren?
+Die Bibliothek der Hochschule Pforzheim ist ein guter Ausgangspunkt für
+Ihre Recherche und die Suche nach zitierfähiger wissenschaftlicher Litera-
+tur zu Ihrem Thema:
+- Es gibt eine Vielzahl von Datenbanken, in denen Sie nach wissen-
+schaftlicher Literatur suchen können, insbesondere nach wissenschaftli-
+chen Zeitschriftenartikeln, Statistiken und Normen.
+- Es gibt den Standard-Bibliothekskatalog, in dem Sie nach Büchern im
+Bestand der Bibliothek suchen und eine Fernleihe von Büchern veran-
+lassen können.
+- Es gibt den Bibliothekskatalog plus, in dem Sie nach Büchern und Ar-
+tikeln im Bestand der Bibliothek und in einigen Datenbanken suchen
+können.
+Darüber hinaus gibt es Online-Suchwerkzeuge, die speziell für die Suche
+nach wissenschaftlicher Literatur entwickelt wurden. Einige sind kostenlos,
+andere – insbesondere KI-Tools für die Forschung – erfordern möglicher-
+weise eine Anmeldung und die Zahlung einer Gebühr. Hier sind einige
+Beispiele:
+- https://scholar.google.com/
+- https://openknowledgemaps.org/
+- https://www.researchrabbit.ai/
+- https://www.connectedpapers.com/
+- https://elicit.com/
+Wozu dienen Literaturverwaltungsprogramme?
+Eine Ressource, die Sie nutzen können, ist das Literaturverwaltungspro-
+gramm Zotero, das Ihnen das Archivieren und Dokumentieren von Litera-
+tur, die Sie bei Ihrer Recherche finden, erleichtert. Zotero ist ein kostenloses
+Literaturverwaltungsprogramm, das plattformunabhängig unter Microsoft
+Windows, Linux, Mac OS und anderen Betriebssystemen läuft.
+(https://www.zotero.org/). Zotero verfügt über Plugins für Textverarbei-
+tungsprogramme wie Word, LibreOffice und Google Docs, mit denen es
+Referenzen und Bibliografien auf der Grundlage der in Zotero gespeicherten
+Literaturangaben und eines ausgewählten Zitierstils erstellt.
+
+8
+Ein Literaturverwaltungsprogramm wie Zotero hilft auch dabei, alle rele-
+vanten bibliografischen Angaben (siehe Abschnitt 2.4) der gefundenen Ar-
+tikel und Bücher zu erfassen, sodass Sie diese Informationen zur Verfügung
+haben, wenn Sie diese Quellen später zitieren möchten. Sie können in Zotero
+auch wichtige Passagen markieren und Ihre Quellen mit Anmerkungen ver-
+sehen.
+Wie wäre es mit dem Einsatz von KI für meine Hausarbeit oder Abschlussarbeit?
+Bitte beachten Sie den Leitfaden für den Einsatz von künstlicher Intelligenz
+in Studium Lehre der Hochschule Pforzheim.
+Im Allgemeinen sind die Prüfer dafür verantwortlich, zu bestimmen, welche
+Hilfsmittel für die jeweilige Prüfung zugelassen sind. Die Anforderungen
+und Erwartungen sollten vom jeweiligen Dozenten/Prüfer festgelegt wer-
+den. Wenn KI-Tools nicht erlaubt sind, gilt deren Verwendung als Betrug.
+Wenn KI-Tools erlaubt sind, sollten Sie sich beim Dozenten/Prüfer erkun-
+digen, wie deren Verwendung zu dokumentieren ist, und Sie sollten eine
+entsprechende Selbstständigkeitserklärung verwenden. Bitte beachten Sie,
+dass die Verwendung von KI für das wissenschaftliche Schreiben in vieler-
+lei Hinsicht hilfreich sein kann, z. B. auch um Ideen zu Themen, Argumen-
+ten, Strukturen oder Quellen zu sammeln. Wie bei der Internetrecherche
+liegt es jedoch in Ihrer Verantwortung, die Richtigkeit der gefundenen In-
+formationen zu überprüfen und in Ihrer wissenschaftlichen Arbeit auf die
+Originalquellen zu verweisen.
+Wenn Sie KI-Tools in Ihrer wissenschaftlichen Arbeit nutzen, verwen-
+den Sie diese als Hilfsmittel und nicht als Ersatz für Ihre eigene Arbeit.
+KI kann Ihnen dabei helfen, Ideen zu sammeln, Strukturen zu entwerfen
+oder komplexe Konzepte zu verdeutlichen, darf (und kann) jedoch nicht Ihr
+eigenes kritisches Denken ersetzen. Stellen Sie stets sicher, dass Ihre end-
+gültige Arbeit Ihr eigenes Verständnis und Ihre eigene Interpretation des
+Themas widerspiegelt. Nutzen Sie KI als Hilfsmittel und nicht als Quelle
+für Ihre Argumente oder Schlussfolgerungen.
+Alle mit Hilfe von KI generierten Inhalte müssen sorgfältig überprüft wer-
+den. KI-Systeme können falsche, vorurteilsbehaftete oder fiktive Informati-
+onen produzieren, daher müssen Sie jede Aussage, Definition und Referenz
+
+9
+anhand zuverlässiger wissenschaftlicher Quellen überprüfen. Kopieren Sie
+niemals KI-generierte Texte ohne Überprüfung und Verifizierung in
+Ihre Arbeiten. Sie sind für die Richtigkeit und Integrität der von Ihnen ein-
+gereichten Materialien verantwortlich.
+Denken Sie schließlich daran, dass Lernen ein aktiver Prozess ist. Eine über-
+mäßige Abhängigkeit von KI kann die Entwicklung Ihrer analytischen,
+schriftlichen und recherchierenden Fähigkeiten beeinträchtigen. Nutzen Sie
+KI als Hilfsmittel, um Ihr Verständnis zu vertiefen, Fragen zu generieren
+oder Ihre Ideen zu verfeinern – aber stellen Sie sicher, dass die intellektuelle
+Kernarbeit Ihre eigene bleibt.
+Das formale Layout von wissenschaftlichen ArbeitenSprache
+Welcher Stil sollte verwendet werden?
+Die Sprache in wissenschaftlichen Arbeiten ist formell, was nicht bedeutet,
+dass komplizierte Vokabeln oder komplexe Sätze verwendet werden müs-
+sen. Vermeiden Sie also einerseits langatmige Sätze mit einer Kette von Ne-
+bensätzen und Einschüben, andererseits aber auch kurze, abgehackte Sätze.
+Beschränken Sie sich auf einen Gedanken pro Satz. Ein gewisser Wortreich-
+tum sorgt für einen guten Schreibstil. Wichtig ist auch, gegebenenfalls Fach-
+begriffe zu verwenden.
+Passivkonstruktionen („es ist zu erkennen, dass …“ / „es ist anzunehmen,
+dass …“) sind häufiger anzutreffen als ihre aktiven Entsprechungen („der
+Autor nimmt an, dass …“), obwohl in Projektarbeiten, die sich auf persön-
+liche Erfahrungen beziehen, auch ein aktiverer Stil möglich ist. Die Zeitfor-
+men sollten in Ihrer gesamten Arbeit konsistent verwendet werden.
+Ihre Sprache sollte objektiv, klar und prägnant sein, Ihre Argumentation
+logisch und leicht verständlich und durch Belege und Daten untermauert.
+In wissenschaftlichen Texten ist kein Platz für übermäßig wertende oder
+gar sensationelle Aussagen oder Metaphern. Vermeiden Sie bitte auch
+leere Phrasen und Klischees.
+2.2 Struktur und Layout
+Wie strukturiere ich meine Arbeit?
+
+10
+Wenn Sie Ihre Arbeit schlecht strukturieren, wird sie unzusammenhängend
+und damit per Definition schlecht. Beginnen Sie damit, jede Information in
+einer ABC-Analyse zu analysieren. A-Informationen sind unverzichtbar, B-
+Informationen sind wichtig, aber zweitrangig, während C-Informationen
+zwar interessant sein mögen, aber keinen wesentlichen Beitrag zur Arbeit
+leisten. Diese Methode hilft Ihnen, Ihre Studienzeit effizienter zu nutzen.
+Um die Informationen effektiv zu strukturieren, lohnt es sich, einen Blick
+auf Kreativität und Strukturierungsmethoden wie die Metaplantechnik zu
+werfen.
+Wie sollte meine Struktur aussehen?
+Das Layout einer Arbeit sollte es dem Leser ermöglichen, den Gedanken-
+gängen des Autors leicht zu folgen. Tatsächlich sollte ein Blick auf das In-
+haltsverzeichnis den Weg aufzeigen, den die Untersuchung nehmen wird.
+Im Allgemeinen beginnt der Aufsatz mit einer Einleitung, gefolgt vom
+Hauptteil der Arbeit und einer Schlussfolgerung.
+Die Einleitung dient dazu, die Fragestellung zu definieren und ihre Relevanz
+zu erläutern: Warum sollte der Leser weiterlesen? Um welches Thema geht
+es? Was sind die Ziele der Arbeit? Welche Parameter werden herangezogen
+und warum? Anschließend wird die Struktur der Arbeit erläutert: Welche
+Punkte werden im Hauptteil behandelt, in welcher Reihenfolge und warum?
+Die Einleitung sollte nur rund fünf Prozent der Arbeit ausmachen.
+Der Hauptteil enthält die objektive Analyse und ist inhaltlich in Abschnitte
+und Unterabschnitte unterteilt. Die Überschrift jedes Abschnitts sollte des-
+sen Inhalt klar beschreiben.
+Der Schluss dient schließlich der Zusammenfassung der wichtigsten Ergeb-
+nisse der Arbeit. Eine umfassende Zusammenfassung, die den Leser an die
+wichtigsten Punkte erinnert, ist jedoch nur bei längeren wissenschaftlichen
+Arbeiten wirklich notwendig. In jedem Fall können ungelöste, verbleibende
+Fragen hervorgehoben werden, ebenso wie Vorschläge für weitere For-
+schungsarbeiten. Es wäre auch sinnvoll, einen Ausblick auf zu erwartende
+
+11
+zukünftige Entwicklungen zu geben oder Trends in anderen Ländern zu er-
+wähnen.
+Die verschiedenen Abschnitte erhalten Überschriften und können in Unter-
+abschnitte unterteilt werden. Unterabschnitte sind immer dann sinnvoll,
+wenn sie dazu beitragen, die Struktur der Argumentation klarer zu gestalten.
+Es besteht jedoch die Gefahr, dass Sie Ihren Text in endlose Abschnitte,
+Unterabschnitte und Unter-Unterabschnitte unterteilen. Denken Sie daher
+daran, dass Absätze ebenso wie Sätze und Relativsätze eine sehr sinnvolle
+Möglichkeit sind, Ihren Text zu gliedern. Ein Abschnitt besteht in der Regel
+nicht aus einem einzigen Absatz, und ein Absatz ist nicht auf einen einzigen
+Satz beschränkt.
+Wie sollten meine Überschriften aussehen?
+Wie oben erwähnt, müssen Überschriften so gewählt werden, dass der Leser
+ein konkretes Verständnis vom Inhalt des jeweiligen Abschnitts erhält.
+Überschriften für Unterabschnitte sollten ein ähnliches Format haben. In
+wissenschaftlichen Arbeiten ist es nicht üblich, Fragen als Überschriften zu
+verwenden. Gute Überschriften ermöglichen es dem Leser, die gesamte
+Struktur der Arbeit zu erfassen, selbst wenn er nur einen Blick auf das In-
+haltsverzeichnis wirft.
+Warum brauche ich ein Inhaltsverzeichnis?
+Die Überschriften von Abschnitten und Unterabschnitten werden in einem
+Inhaltsverzeichnis zusammengefasst, das vor dem Hauptteil des Textes
+steht. Auf diese Weise lassen sich die behandelten Punkte und der Gang der
+Argumentation auf einen Blick erkennen, bevor man die Arbeit selbst durch-
+liest. (Siehe die Hinweise in Abschnitt 3.2 und im Anhang zur richtigen Ge-
+staltung des Inhaltsverzeichnisses).
+
+12
+Wie kann ich eine Struktur erstellen?
+Grundsätzlich gibt es zwei Systeme, um die Struktur einer wissenschaftli-
+chen Arbeit darzustellen: das dekadische und das alphanumerische System
+(siehe Tabelle 1). Im dekadischen System werden die verschiedenen Ab-
+schnitte fortlaufend nummeriert. Die Überschriften der Hauptabschnitte er-
+halten fortlaufende ganze Zahlen, beginnend mit 1. Unterabschnitte erhalten
+dann eigene Ziffern, die durch einen Punkt für jede Ebene getrennt sind, z.
+B. 1.1 für die zweite Ebene, 1.1.1 für die dritte Ebene usw. (nur zwischen
+den Ziffern stehen Punkte, hinter der letzten Ziffer steht kein Punkt). Wenn
+Sie sich entschieden haben, einen Abschnitt zu unterteilen, muss es lo-
+gischerweise mehr als einen Unterabschnitt geben. Beispiel: Auf 1.1
+folgt nicht nur 1.1.1, sondern auch 1.1.2 und möglicherweise weitere.
+Zwischen der Nummer, die den Abschnitt bezeichnet, und der Nummer, die
+den ersten Unterabschnitt bezeichnet, steht in der Regel kein Text, da eine
+klar strukturierte Argumentation keine Überleitung zwischen den beiden
+Elementen erforderlich macht. Wenn Sie sich jedoch für einen einleitenden
+oder überleitenden Text zwischen den Ebenen entscheiden, muss dies für
+alle Überschriften einheitlich erfolgen. Wenn ausnahmsweise eine Einlei-
+tung geschrieben wird, muss diese angemessen und klar als separate Über-
+schrift betitelt werden.
+Das alphanumerische System funktioniert im Wesentlichen auf die gleiche
+Weise. Allerdings werden für die oberste Ebene der Abschnitte römische
+Ziffern verwendet, während die zweite Ebene mit lateinischen Großbuch-
+staben, die dritte Ebene mit arabischen Ziffern und die vierte Ebene mit la-
+teinischen Kleinbuchstaben gekennzeichnet ist. Sollte es eine fünfte Ebene
+geben, würde diese mit griechischen Buchstaben gekennzeichnet werden.
+
+13
+Dekadisches System Alphanumerisches System
+1 Überschrift
+1.1 Überschrift
+1.2 Überschrift
+1.1.1 Überschrift
+1.1.2 Überschrift
+2 Überschrift
+3 Überschrift
+I. Überschrift
+A. Überschrift
+B. Überschrift
+1. Überschrift
+2. Überschrift
+a) Überschrift
+b) Überschrift
+II. Überschrift
+III. Überschrift
+Tabelle1: Dekadisches (links) und alphanumerisches (rechts) System.
+2.3 Tabellen und Abbildungen
+Welche grafischen Elemente kann ich verwenden?
+Oftmals ist es notwendig, bestimmte Inhalte nicht nur in Worten, sondern
+auch in einem alternativen Format darzustellen. Tabellen sind Listen, die in
+Zeilen und Spalten organisiert sind und Zahlen aus empirischen Arbeiten
+enthalten. Grafiken sind bildliche Darstellungen der oben genannten Inhalte.
+Diagramme veranschaulichen die logische Beziehung zwischen zwei oder
+mehr Elementen (z. B. in Form eines Organigramms oder in der schemati-
+schen Beziehung zwischen Variablen). Grafiken und Diagramme können
+beide auch als Abbildungen bezeichnet werden. Sowohl Tabellen als auch
+Abbildungen sollten in einem Tabellenverzeichnis und einer Abbildungsver-
+zeichnis nach dem Inhaltsverzeichnis aufgeführt werden.
+Wie beschrifte ich Tabellen und Abbildungen?
+Tabellen und Abbildungen werden fortlaufend nummeriert (Tabelle 1, Ta-
+belle 2, ...; Abbildung 1, Abbildung 2, ...) und sollten mindestens einmal im
+Text erwähnt werden. Nach der Nummerierung wird der Tabelle oder Ab-
+bildung eine Bezeichnung gegeben. Die Nummerierung und die Bezeich-
+nungen werden auch für das Tabellenverzeichnis und das Abbildungsver-
+zeichnis verwendet. Die Nummerierung und Beschriftung kann über oder
+unter der Tabelle oder Abbildung platziert werden. Es ist wichtig, innerhalb
+der Arbeit eine einheitliche Vorgehensweise beizubehalten.
+Trennen Sie eine Abbildung oder Tabelle vom Haupttext, indem Sie ober-
+halb und unterhalb des Objekts eine Zeile Abstand lassen. Dies setzt natür-
+lich voraus, dass sich das Objekt nicht ganz oben oder ganz unten auf der
+Seite befindet.
+
+14
+Diagramme und Grafiken haben einen Titel, der über dem Objekt platziert
+werden muss und den Inhalt des Objekts klar beschreibt. In der Regel wer-
+den auch der Bezugszeitraum und die Maßeinheit angegeben.
+Die Quelle für die in der Tabelle oder Abbildung dargestellten Informatio-
+nen muss direkt unter dem Objekt angegeben werden. Diese Angabe sollte
+nicht in einer Fußnote am Ende der Seite erfolgen. Die Quellenangaben er-
+folgen in Kurzform (siehe Abschnitt 2.4.4), der vollständige Titel wird dann
+im Literaturverzeichnis angegeben. Enthält Ihre Arbeit selbst vorgenom-
+mene Berechnungen, die auf allgemein zugänglichen Zahlen basieren, muss
+nur die Institution angegeben werden, von der diese Zahlen stammen, z. B.
+„eigene Berechnung auf der Grundlage von Daten des Statistischen Bundes-
+amtes (2022, S. 12)“.
+Wenn Grafiken in die Arbeit aufgenommen werden, müssen die Achsen,
+Kurven und andere Elemente eindeutig beschriftet werden. Bei der Auf-
+nahme von Tabellen wird empfohlen, die Spalten zu nummerieren, wenn
+Vergleiche zwischen den Daten in den verschiedenen Spalten angestellt
+werden.
+2.4 Referenzen und Zitate
+Warum brauchen wir genaue Referenzen und Zitate?
+Warum Quellenangaben machen?
+Erkenntniszuwachs in der Wissenschaft ergibt sich durch sachliche Kritik
+am gegenwärtigen Stand der Forschung und darauf aufbauenden Reform-
+vorschlägen. Diese Vorschläge müssen sich aber auch selbst der Kritik der
+wissenschaftlichen Fachgemeinschaft stellen. Dieses jahrhundertealte Ver-
+fahren basiert darauf, dass die Quellen eines Dokuments – im Wesentlichen
+die früheren wissenschaftlichen Arbeiten – mit Sorgfalt behandelt werden.
+Forscher, die sich nicht an diese Regeln halten, schließen sich aus dem Kreis
+der seriösen Wissenschaftler aus. Nur wer die Quellen seiner Daten und Ar-
+gumente offenlegt, ermöglicht es anderen, sich kritisch mit der Publikation
+auseinanderzusetzen. Deswegen müssen in jeder wissenschaftlichen Arbeit
+die für die Argumentation herangezogenen Arbeiten anderer Autoren mit
+
+15
+genauem Quellennachweis genannt werden, damit die Argumentation jeder-
+zeit auf ihre Richtigkeit überprüft werden kann. Sinnentstellende oder ein-
+seitige Darstellungen des in der Quelle stehenden Textes sind schwere wis-
+senschaftliche Fehler. Das direkte Kopieren oder Paraphrasieren aus einer
+anderen Quelle ohne Quellenangabe (Plagiat) ist das schwerwiegendste
+Vergehen, das ein Forscher begehen kann. Wird in Hausarbeiten oder Ab-
+schlussarbeiten plagiierter Text gefunden, führt dies automatisch zum
+Nichtbestehen. In schweren Fällen kann dies auch zur Exmatrikulation
+führen.
+Alle durch Plagiate in wissenschaftlichen Arbeiten erworbenen Qualifikati-
+onen oder Titel werden nach Aufdeckung des Plagiats rückwirkend aber-
+kannt.
+Bei der Abgabe einer schriftlichen Arbeit haben die Studierenden schriftlich
+zu versichern, dass sie ihre Arbeit - bei einer Gruppenarbeit ihren entspre-
+chend gekennzeichneten Teil der Arbeit - selbständig verfasst und keine an-
+deren als die angegebenen Quellen und Hilfsmittel benutzt haben. Diese
+Selbstständigkeitserklärung muss der schriftlichen Arbeit persönlich unter-
+schrieben beigefügt werden (siehe Anhang 2 für das Muster für die Selbst-
+ständigkeitserklärung1). Die Arbeit sollte zudem zusätzlich folgende Erklä-
+rung enthalten:
+„Mir ist bewusst, dass meine Arbeit gegebenenfalls mit Hilfe einer Plagiats-
+erkennungssoftware überprüft wird.“
+Direkte und indirekte Zitate
+Wen zitiere ich direkt und wen indirekt?
+Wenn Sie Argumente und Daten aus anderen Quellen verwenden, müssen
+diese zitiert und referenziert werden. Beim Zitieren ist es wichtig, zwischen
+direkten und indirekten Zitaten zu unterscheiden. Ein direktes Zitat bedeu-
+tet, dass eine Aussage eines Dritten wörtlich in Ihren eigenen Text
+1 Die aktuellste Version der Selbstständigkeitserklärung finden Sie immer in den Anlagen der SPO
+Allgemeiner Teil.
+
+16
+übernommen wird. Dies muss durch doppelte Anführungszeichen gekenn-
+zeichnet werden. Befindet sich innerhalb des Zitats ein weiteres Zitat, muss
+dieses durch einfache Anführungszeichen gekennzeichnet werden. Zitate
+dürfen nicht aus dem Zusammenhang gerissen werden; das Zitat muss in
+Ihrer Arbeit dieselbe Bedeutung haben wie in der Originalquelle. Ein direk-
+tes Zitat ist nur dann angebracht, wenn die tatsächlich verwendeten Worte
+von Bedeutung sind, z. B. weil Sie eine Aussage kritisch analysieren möch-
+ten („Ein Mindestlohn ist der beste Weg zu mehr Gerechtigkeit“) oder wenn
+das Zitat eine besonders prägnante Formulierung hat („Ich würde 5 % Infla-
+tion 5 % Arbeitslosigkeit vorziehen“). Alles andere kann (und soll) in Ih-
+ren eigenen Worten dargestellt werden. Damit zeigen Sie, dass Sie den
+Inhalt, auf den Sie sich beziehen, verstanden haben.
+Wenn Sie einen Teil des Zitats weglassen, muss dies durch eckige Klam-
+mern gekennzeichnet warden [… ] . Wenn Sie dem Zitat Wörter hinzufügen,
+z. B. um den Kontext zu verdeutlichen, muss dies ebenfalls in eckige Klam-
+mern gesetzt werden. „Es ist genau das [die vom Autor beschriebene Situa-
+tion], was die Politik zum Scheitern verurteilt.“ Wenn Sie grammatikalische
+oder orthografische Fehler im Zitat korrigieren oder einen Teil des Satzes
+hervorheben müssen, muss dies ebenfalls deutlich in eckigen Klammern an-
+gegeben werden: „Die einzigartige [Hervorhebung durch den Autor] Idee
+[…]“.
+Die Angabe [sic] direkt hinter einem falschen Wort zeigt, dass das Wort im
+Original so gedruckt war. Durch die Verwendung von [sic] zeigen Sie, dass
+Sie sich des Sprach- oder Tippfehlers bewusst sind.
+Wenn Sie aus fremdsprachigen Quellen zitieren, übersetzen Sie das Zitat für
+den Hauptteil des Textes und setzen Sie das Originalzitat in die Fußnote.
+Abgesehen von direkten Zitaten sind indirekte Zitate – also die Paraphrasie-
+rung und Zusammenfassung des Inhalts Ihrer Quelle mit Ihren eigenen Wor-
+ten – die gängige und bevorzugte Zitierweise in wissenschaftlichen Arbei-
+ten. Zu viele direkte Zitate werden daher als Schwäche einer wissenschaft-
+lichen Arbeit angesehen.
+
+17
+Was muss ich bei indirekten Zitaten beachten?
+Bei einem indirekten Zitat (Paraphrase) werden nicht die tatsächlichen
+Worte eines fremden Textes verwendet, sondern dessen Bedeutung wieder-
+gegeben. Dies geschieht ohne Verwendung von Anführungszeichen. Es
+muss jedoch deutlich gemacht werden, dass es sich nicht um Ihren eigenen
+Gedanken handelt, sondern um den eines anderen Autors.
+Muss ich immer auf andere Literatur verweisen?
+Welche Aussagen müssen zitiert werden und was ist Allgemeinwissen und
+muss daher nicht durch einen Dritten belegt werden? Es gibt keine klar de-
+finierten Kriterien für die Unterscheidung zwischen beiden. Sie müssen von
+Fall zu Fall entscheiden. Als Faustregel gilt, dass Fakten, die in verschiede-
+nen Nachschlagewerken unzitiert zu finden sind, als Allgemeinwissen gel-
+ten und daher nicht zitiert werden müssen. Beispiele hierfür sind Enzyklo-
+pädien, Wörterbücher oder Lehrbücher. Grundsätzlich gilt: Im Zweifelsfall
+ist es immer besser, eine Quelle anzugeben. Fehlende Quellenangaben sind
+ein schwerwiegender Fehler; selbst wenn kein Plagiat im Sinne von Ab-
+schnitt 2.4.1 vorliegt, würde dies dennoch gegen wissenschaftliche Stan-
+dards verstoßen und zu einem Nichtbestehen führen. Fehlende Quellenan-
+gaben fallen besonders dann auf, wenn Sie Meinungen oder Prognosen prä-
+sentieren oder eine Situation beschreiben, die nicht aus Ihrer eigenen For-
+schung stammen kann.
+Zitate im Text oder in Fußnoten?
+Was sind Fuß- und Textnoten?
+Alle Literatur, die Sie für Ihre Arbeit herangezogen haben, muss entweder
+durch eine Textnote oder eine Fußnote dokumentiert werden (weitere Infor-
+mationen finden Sie in den Anhängen 9 und 10). Textnoten sind unnumme-
+rierte Verweise im Hauptteil des Textes. Fußnoten sind hochgestellte Zahlen
+im Text, die auf eine Referenz am Ende der Seite verweisen und vom Haupt-
+text in der Regel durch einen vom linken Seitenrand ausgehenden ungefähr
+4 cm langen Strich abgetrennt werden.1 Fußnoten werden in der Regel auf
+1 Wenn alle Referenzen nach dem Haupttext platziert werden, werden sie als Endnoten bezeichnet.
+
+18
+Seitenbasis nummeriert, es gibt jedoch auch Publikationen, in denen Fuß-
+noten auf Kapitelbasis oder sogar mit fortlaufenden Nummern für das ge-
+samte Werk nummeriert sind. Für welches System Sie sich auch entschei-
+den, Sie müssen es konsequent anwenden.
+Wie gebe ich Quellen in Kurznotation an?
+Quellenangaben in Form von Text- und Fußnoten bestehen aus dem Nach-
+namen des Autors, gefolgt vom Erscheinungsjahr und der/den entsprechen-
+den Seitenzahl(en). Ausführlichere Informationen zu den Quellen finden
+sich dann im Literaturverzeichnis (siehe Abschnitt 2.4.4 für Details). Hier
+sind einige Beispiele für direkte und indirekte Zitate sowohl im Text als
+auch in der Fußnote (siehe auch Anhänge 8 und 9 für ein kurzes Textbeispiel
+zur Verwendung von Text- und Fußnoten):
+Bei indirekten Zitaten im Text:
+- Der Nachname des Autors kann Teil des Satzes sein, die Angaben zum
+Erscheinungsjahr und zur Seitenzahl folgen in Klammern, zum Beispiel:
+Müller (2005, S. 15f.) gibt einen Überblick über die aktuelle Forschung.
+- Der Nachname des Autors steht in Klammern, zum Beispiel:
+Einige Autoren sind der Meinung, dass eine empirisch fundierte Ant-
+wort auf dieses Problem aufgrund unüberwindbarer Identifizierungs-
+probleme unmöglich ist (Großkopf, 2001, S. 113; Kleinhaupt, 2002, S.
+13f.).
+Bei direkten Zitaten im Text:
+- Die zentrale Frage berührt das folgende Problem: „Wie lässt sich der
+[…] Grenznutzen […] einer zusätzlichen Währungseinheit bestimmen?“
+(Maier, 2000a, S. 7).
+Bei indirekten Zitaten in der Fußnote:
+- Einen Überblick über den aktuellen Forschungsstand gibt Müller. 1
+1 Siehe Müller (2005), S. 15f..
+
+19
+Bei direkten Zitaten in der Fußnote:
+- Die zentrale Frage betrifft das folgende Problem: „Wie kann die [..] mar-
+ginale Verwendung […] einer zusätzlichen Währungseinheit bestimmt
+werden?“.1
+Ein etwas anderes System für das Zitieren von juristischen Dokumenten fin-
+det sich in Abschnitt 2.4.5.
+Wie kommentiere ich Quellen in der Fußnote?
+Sowohl beim Stil mit Fußnoten als auch beim Stil mit Textnoten können
+Fußnoten auch dazu dienen, zusätzliche Informationen und Kommentare zu
+Ihren Quellen anzugeben. Kurze Textbeispiele zur Verwendung von Kom-
+mentaren in den Fußnoten beider Zitierstile finden Sie in den Anhängen 8
+und 9.
+Wenn Ihr Thema und Ihr Schreibstil jedoch umfangreichere Kommentare
+zu Ihren Quellen erfordern, ist die Zitierweise in der Fußnote leserfreundli-
+cher, da sich sowohl die Quelle als auch der Kommentar an einer Stelle (der
+Fußnote) befinden.
+Wie setze ich Zitate?
+Wenn Sie wörtlich zitieren (direktes Zitat), schreiben Sie die Quelle direkt
+nach dem Zitat. Wenn Sie die Worte einer anderen Person in einen Satz
+einfügen, geben Sie die Quelle am Ende des Satzes an. Wenn Sie Fußnoten
+zum Zitieren verwenden, steht die hochgestellte Nummer der Fußnote hinter
+dem Punkt, nicht davor.
+Wenn Sie einen ganzen Absatz paraphrasieren (indirektes Zitat), müssen Sie
+die Quelle am Anfang des Absatzes (z. B. am Ende des ersten Satzes) ange-
+ben. Dadurch wird der Leser frühzeitig darauf aufmerksam gemacht, dass er
+eine Paraphrase liest. Sobald sich die Quelle eines Absatzes ändert, müssen
+Sie dies dem Leser deutlich machen. Bitte beachten Sie, dass Sie bei Zitaten
+mit Fußnoten nicht zwei Fußnoten direkt hintereinander verwenden dürfen
+(d. h. 2 3). Wenn ein Satz auf zwei oder mehr Quellen zurückgreift, geben
+1 Maier (2000a), S. 7. „Wie kann der […] Grenznutzen […] einer zusätzlichen Geldeinheit be-
+stimmt werden?“
+
+20
+Sie alle an – in einer Fußnote. Seien Sie dabei jedoch immer so konkret und
+detailliert wie möglich.
+Muss ich die Originalquellen zitieren?
+Ja. Grundsätzlich müssen Sie sowohl direkte als auch indirekte Zitate mit
+der Originalquelle zitieren. Nur wenn die Originalquelle nicht verfügbar ist,
+dürfen Sie das Werk zitieren, in dem Sie auf den Inhalt gestoßen sind. (Dies
+ist nicht die Originalquelle, sondern Sekundärliteratur.) Dazu geben Sie die
+biografischen Angaben zur Originalquelle und den Zusatz „zitiert aus ...“
+an, gefolgt von den Angaben zur Sekundärliteratur in Kurzform. Wenn
+möglich, lesen Sie die Originalquelle selbst; Sekundärquellen können das
+Primärmaterial falsch zitieren oder falsch interpretieren. Viele Fälle von
+Plagiaten werden aufgrund solcher Fehler aufgedeckt.
+Welche Seitenzahlen muss ich angeben?
+Bei der Angabe von Seitenzahlen muss sorgfältig geprüft werden, ob nur
+eine Seite zitiert wird (z. B. S. 20) oder ob der zitierte Abschnitt auf die
+nächste Seite übergeht (z. B. S. 20f.) oder sogar mehrere Seiten umfasst (z.
+B. S. 20-22). Die gelegentlich verwendete Praxis, Seitenangaben ungenau
+zu halten (z. B. „S. 20 ff.“) oder ganz wegzulassen, ist nicht empfehlenswert,
+da sie das Auffinden der Originalquelle erheblich erschwert.
+Wie sollte der Text einer Fußnote aussehen?
+Der Text in einer Fußnote ist im Wesentlichen ein Satz. Das bedeutet, dass
+er mit einem Großbuchstaben beginnt und mit einem Punkt endet. Für di-
+rekte Zitate in Fußnoten reicht eine reine Quellenangabe aus. Verweise auf
+indirekte Zitate werden in der Regel mit dem Hinweis „siehe“ eingeleitet.
+Weitere Kommentare sind oft angebracht.
+Wie verweise ich auf drei oder mehr (Mit-)Autoren?
+Bei mehr als drei Co-Autoren nennen Sie nur den ersten Autor, gefolgt
+von der Abkürzung et al. (lateinisch: et alii). Wenn der Verlag mehr als
+drei Standorte hat, wird ebenfalls nur der erste genannt, gefolgt von et al.
+
+21
+Im Literaturverzeichnis (siehe Abschnitt 2.4.4) werden dagegen immer alle
+Autoren genannt.
+Was mache ich, wenn ich den Autor nicht identifizieren kann?
+Wenn der Autor einer Quelle nicht bekannt ist, aber der Herausgeber oder
+der Direktor des Forschungsinstituts oder der Institution angegeben ist, nen-
+nen Sie einen dieser Namen anstelle des Autors. Sie können auch den Na-
+men der herausgebenden Stelle oder eine Abkürzung der herausgebenden
+Stelle (z. B. eine offizielle Institution wie EZB, EU, OECD) verwenden. Die
+Abkürzung muss dann in das Abkürzungsverzeichnis aufgenommen wer-
+den. Wenn alle diese Optionen nicht funktionieren, können Sie auch die Ab-
+kürzung „Anon” verwenden, die für „anonym” steht. Dies gilt sowohl für
+die Text- bzw. Fußnote als auch für das Literaturverzeichnis (siehe Ab-
+schnitt 2.4.4 für ein Beispiel). Verwenden Sie bei einer Quelle immer die
+gleiche gewählte Alternative für den fehlenden Autorennamen.
+Wie werden Quellen im Literaturverzeichnis angegeben?
+Was muss ich in das Literaturverzeichnis aufnehmen?
+Das Literaturverzeichnis muss alle in der Arbeit zitierten Quellen mit den
+üblichen bibliografischen Angaben enthalten. Werke, die im Text nicht zi-
+tiert wurden, dürfen nicht im Literaturverzeichnis aufgeführt werden,
+da sie keinen Einfluss auf die Argumentation hatten. Wäre dies der Fall
+gewesen, wären sie zitiert worden.
+Das Literaturverzeichnis soll den Leserinnen und Lesern das schnelle Auf-
+finden der Quellen erleichtern. Die Referenzen müssen alphabetisch nach
+dem Nachnamen des Erstautors jeder Quelle in einem Literaturverzeichnis
+geordnet werden. Bei einer gelisteten Quelle werden im Literaturverzeich-
+nis immer alle Autoren dieser Quelle genannt. Da der Haupttext keine Quel-
+lentypen unterscheidet, ist eine Trennung der Referenzen in separate
+Verzeichnisse überflüssig. Ausnahmen von dieser Regel sind Gerichtsur-
+teile oder Gespräche, die ein eigenes Verzeichnis erfordern, sobald mehr als
+vier dieser Arten von Quellen verwendet wurden. Das Literaturverzeichnis
+wird vom Haupttext getrennt, indem es auf einer neuen Seite beginnt. Um
+
+22
+die Autoren im Literaturverzeichnis schnell identifizieren zu können, wer-
+den die Einträge um 1,5 cm eingerückt.
+Wie gebe ich Quellen im Literaturverzeichnis an?
+Ein wichtiger Hinweis hierbei ist, dass es viele verschiedene Stile gibt, wie
+man verschiedene Arten von Quellen im Literaturverzeichnis angibt (siehe
+auch Anhang 10 für ein Beispiel eines Literaturverzeichnisses). Diese ver-
+schiedenen Stile legen jeweils fest, welche Informationen in welcher Rei-
+henfolge angegeben werden müssen, durch welche Satzzeichen sie getrennt
+und ob sie für die verschiedenen Arten von Quellen (z. B. Bücher, Kapitel
+in Büchern, Zeitschriftenartikel usw.) kursiv gesetzt werden müssen oder
+nicht. Diese Stile haben alle das Ziel, dem Leser alle notwendigen Informa-
+tionen zu geben, um die verwendeten Quellen zu finden.
+Letztendlich ist es nicht wichtig, welchen Stil Sie wählen, solange Sie die
+folgende Regel befolgen: Entscheiden Sie sich für einen Zitierstil in Ih-
+rem Literaturverzeichnis und verwenden Sie ihn konsequent.
+Die Verwendung eines Literaturverwaltungsprogramms wie Zotero und
+dessen Plugin für Textverarbeitungsprogramme wie Word hilft Ihnen dabei,
+konsistent zu bleiben, da Sie sich in dem Programm für einen Stil entschei-
+den müssen. In der Regel können Sie dabei aus vielen verschiedenen Stilen
+wählen. Die Fakultät für Wirtschaft und Recht empfiehlt den Stil „American
+Psychological Association (APA) 6th edition”, wenn Sie Zotero verwenden.
+Beachten Sie bitte, dass es weiterhin in Ihrer Verantwortung liegt, die Da-
+tenbank Ihres Literaturverwaltungsprogramms mit allen Informationen zu
+füllen, die ein bestimmter Stil für die verschiedenen Arten von Quellen ver-
+langt. Nachstehend finden Sie diesbezügliche Informationen für den emp-
+fohlenen Stil „American Psychological Association (APA) 6th edition” in
+Zotero. Die dort angegebenen Beispiele wurden mit Zotero erstellt.
+Wenn Sie zur Erstellung Ihres Literaturverzeichnisses eine Software ver-
+wenden, müssen Sie dieses am Ende Ihrer Arbeit dennoch manuell überprü-
+fen – diese Programme geben lediglich das wieder, was Sie eingegeben ha-
+ben. Fehler, die bei der Eingabe von Daten in ein Literaturverwaltungspro-
+gramm gemacht wurden, fallen hier sofort auf.
+
+23
+Wie gebe ich Artikel in Zeitschriften an?
+Bei der Angabe von Artikeln in Zeitschriften beginnen Sie mit dem Nach-
+namen des Autors und den Initialen des Vornamens. Danach folgen das Er-
+scheinungsjahr, der Titel des Artikels, der Name der Zeitschrift und die
+Bandnummer, falls verfügbar die Ausgabenummer in Klammern sowie die
+Seiten, auf denen der Artikel zu finden ist. Wenn der Artikel eine DOI (Di-
+gital Object Identifier) hat, sollten Sie diese DOI hinzufügen.
+Kraus, P., Kappl, J., & Schlegel, D. (2024). To invest or not to invest in digital initia-
+tives? An exploratory examination of procedures, evaluation criteria and
+barriers. Digital Transformation and Society, 3(4), 410–423.
+https://doi.org/10.1108/DTS-02-2024-0004
+Schätter, F., Hansen, O., & Haas, F. (2024). Impact-oriented risk management: Guid-
+ing practitioners towards a resilient supply chain design. Sustainable and
+Resilient Infrastructure, 9(3), 262–277.
+https://doi.org/10.1080/23789689.2023.2296202
+Wagner, V., Keil, M., Lang-Koetz, C., & Viere, T. (2023). Screening life cycle as-
+sessment of medical workwear and potential mitigation scenarios. Sustaina-
+ble Production and Consumption, 40, 602–612.
+https://doi.org/10.1016/j.spc.2023.07.026
+Online only journals (without issue and range of pages)
+Antony, J., & Klarl, T. (2022). Poverty and sustainable development around the
+world during transition periods. Energy Economics, 110, 106016.
+https://doi.org/10.1016/j.eneco.2022.106016
+Walter, N., Föhl, U., Sander, F., & Nies, A. (2024). Act as you preach! Authentic
+brand purpose versus “woke washing’s” impact on brand credibility: The
+moderating role of cause involvement and consumer skepticism. Journal of
+Business Research, 184, 114868.
+https://doi.org/10.1016/j.jbusres.2024.114868
+Wie gebe ich Bücher an?
+Bei Büchern (Monografien) nennen Sie zunächst den Nachnamen und die
+Initialen des Autors, dann das Erscheinungsjahr, den Titel und gegebenen-
+falls den Untertitel. Geben Sie, falls verfügbar, auch den Namen der Reihe
+an, in der die Monografie erschienen ist. Wenn es sich nicht um die erste
+Auflage des Buches handelt, muss die Auflagennummer angegeben werden.
+Sie sollten immer die neueste Auflage verwenden und zitieren. Das Format
+muss ebenfalls angegeben werden: Handelt es sich um eine Doktorarbeit,
+eine Festschrift, eine Loseblattsammlung oder ein anderes Format? Dies
+hilft dem Leser, die Quelle besser zu verstehen. Schließlich werden auch der
+Ort der Veröffentlichung und der Name des Verlags angegeben. Wenn der
+
+24
+Artikel einen DOI (Digital Object Identifier) hat, sollten Sie diesen DOI
+hinzufügen.
+Krebber, F. (2023). Bürgerbeteiligung richtig machen: Was die Ethik-Richtlinie‚
+Bürgerbeteiligung und Kommunikation‘ für die Praxis bedeutet. Wiesbaden:
+Springer Gabler.
+https://doi.org/10.1007/978-3-658-42802-0
+Nothhelfer, R. (2022). Financial Accounting: Introduction to German GAAP with ex-
+ercises. Berlin: De Gruyter.
+https://doi.org/10.1515/9783110744170
+Schammer, B., Hess, C., & Boßlau, M. (2023). Erfolgsfaktoren von Plattform-Ge-
+schäftsmodellen: Exemplarische Analyse des Geschäftsmodells der Li-
+vestreaming-Plattform Twitch. Wiesbaden: Springer Vieweg.
+https://doi.org/10.1007/978-3-658-40272-3
+Wie gebe ich Kapitel in Büchern an?
+Einige Bücher enthalten Beiträge/Kapitel, die jeweils von verschiedenen
+Autoren verfasst wurden. Wenn Sie einen solchen Beitrag/ein solches Ka-
+pitel aus einem Buch zitieren, geben Sie den Nachnamen und die Initialen
+des Vornamens des Autors, das Erscheinungsjahr, den Titel des Bei-
+trags/Kapitels, die Initialen des Vornamens gefolgt vom Nachnamen des
+Herausgebers des Buches (in Klammern als „Hrsg.“ angegeben) und den
+Titel des Buches an. Außerdem müssen Sie die Seitenzahlen des betreffen-
+den Beitrags/Kapitels angeben. Schließlich sind auch der Erscheinungsort
+und der Name des Verlags anzugeben. Wenn der Artikel eine DOI (Digital
+Object Identifier) hat, sollten Sie diese DOI hinzufügen.
+Flad, N., & Bertagnolli, F. (2022). RE:LEAN – das Planspiel zu Lean Production. In
+K. Anstätt, F. Bertagnolli, & M. Schmidt (Eds.), Ressourceneffizienz und
+Nachhaltigkeit (pp. 153–210). Berlin: Springer Gabler.
+https://doi.org/10.1007/978-3-662-64071-5_6
+Leroch, M., & Sirries, S. (2023). The Potential of the Digital Economy for Economic
+Development: The Case of Georgia. In M. Kupiek & R. A. Brandmeier
+(Eds.), The Digital Transformation of Georgia (pp. 189–200). Cham:
+Springer International Publishing.
+https://doi.org/10.1007/978-3-031-26451-1_12
+Tropp, J., & Zerr, K. (2022). Irrweg Customer Centricity – Skizze eines Auswegs für
+Marketing und Marke. In E. Theobald & B. Gaiser (Eds.), Brand Evolution
+(pp. 183–194). Wiesbaden: Springer Gabler.
+https://doi.org/10.1007/978-3-658-35916-4_8
+Waidelich, L., Lambert, M., & Schuster, T. (2024). Evaluating Privacy Patterns
+Within Collaborative Frameworks for AI Ecosystem Development. In L. M.
+Camarinha-Matos, A. Ortiz, X. Boucher, & A.-M. Barthe-Delanoë (Eds.),
+Navigating Unpredictability: Collaborative Networks in Non-linear Worlds
+(pp. 189–206). Cham: Springer.
+https://doi.org/10.1007/978-3-031-71739-0_13
+
+25
+Wie gebe ich Working Papers an?
+Sogenannte Working Papers sind grundsätzlich zitierfähige Quellen. Hier
+nennt man die Angaben genau wie bei den anderen Quellen – Nachname
+des Autors, Initialen des Vornamens, Erscheinungsjahr und Titel des Pa-
+piers. Zusätzlich sollte die Arbeitspapierreihe, die Nummer des Papiers so-
+wie der Ort und Name der herausgebenden Institution angegeben werden.
+Working Papers haben jedoch nicht denselben akademischen Status wie
+Publikationen in Fachzeitschriften, da letztere einen formellen Peer-Re-
+view-Prozess durchlaufen haben und somit einem zusätzlichen Qualitäts-
+check unterliegen. Working Papers können trotzdem hilfreich sein: Forscher
+veröffentlichen ihre Ergebnisse oft zuerst in Working Papers und später in
+Fachzeitschriften. Wenn Sie also keinen Zugang zu einem Zeitschriftenarti-
+kel haben, können Sie auf das Working Paper zurückgreifen.
+Bach, M., Klein, T., & McNamara, S. (2024). Access, Achievements, and Aspira-
+tions: The Impacts of School Tracking on Student Outcomes (ZEW Discus-
+sion Paper No. 24–076). Mannheim: Zentrum für Europäische Wirtschafts-
+forschung.
+Atayev, A., Caspari., G., Hillenbrand, A., & Klein, T. (2023). Tapping into People’s
+Impatience for Better Environmental Subsidies (ZEW Policy Paper No. 04–
+23). Mannheim: Zentrum für Europäische Wirtschaftsforschung.
+Wie gebe ich Gerichtsurteile an?
+Bei Gerichtsurteilen ist das betreffende Gericht (in diesem Fall der Euro-
+päische Gerichtshof), das Datum des Urteils, das Ergebnis, die Aktenzei-
+chen, der Ort der Veröffentlichung, das Jahr der Veröffentlichung, der Band
+und die Nummer der ersten Seite anzugeben.
+Europäischer Gerichtshof (2003). Urteil des EU-Gerichtshofs vom 24.Juli 2003, C-
+280/00 Altmark Trans GmbH, EuGH, Slg. 2003, I-7747.
+Wie gebe ich Gesetzestexte an?
+Bei Gesetzestexten ist die Art der Rechtssache (Name der Entscheidung),
+die Ordnungszahl, das Datum und der Fundort des Textes (in diesem Fall
+im Bundesgesetzblatt) anzugeben. Falls verfügbar, sollte auch angegeben
+werden, wo der Text im Internet zu finden ist.
+
+26
+Einkommensteuergesetz in der Fassung vom 8. Oktober 2009 (BGBl. I S. 3366, 3862),
+zuletzt geändert durch Artikel 3 des Gesetzes vom 8. www.gesetze-im-inter-
+net.de/bandesrecht/estg/gesamt.pdf. Mai 2012 (BGBl. I S. 1030); URL:
+http://www.gesetze-im-internet.de/bandesrecht/est/gesamt.pdf
+Wie gebe ich Internetquellen an?
+Mit Ausnahme wissenschaftlicher, nachhaltig dokumentierter Arbeiten sind
+Internetdokumente Quellen von geringerer Qualität und sollten daher nur
+äußerst sparsam verwendet werden. Soweit dem Internetdokument ein sei-
+tengleich in Papierform publizierter Text einer seriösen Institution zugrunde
+liegt (pdf-Format), taucht das Problem der nachhaltigen Dokumentation
+nicht auf. In diesem Fall kann genauso zitiert werden wie bei der Papieraus-
+gabe, es ist aber zusätzlich die komplette URL anzugeben. Ist die Internet-
+quelle nur im HTML-Format verfügbar und nicht durch einen veröffentlich-
+ten Text gesichert, werden sowohl die Qualität als auch die dauerhafte Do-
+kumentation problematisch. Um die von Ihnen aufgerufene Version genau
+zu bestimmen, muss nach der URL das Datum hinzugefügt werden, an dem
+Sie die Webseite zuletzt aufgerufen haben. Um mögliche Validierungsprob-
+leme zu vermeiden, wird außerdem empfohlen, eine Kopie der betreffenden
+Seite zu speichern. Solche Quellen müssen wie Arbeitspapiere referenziert
+werden und mindestens den Autor oder die Institution sowie den Titel des
+Dokuments enthalten. Anstelle des üblichen Erscheinungsjahres müssen Sie
+die Abkürzung „URL” angeben. Dies gilt sowohl für das Literaturverzeich-
+nis (siehe Kasten unten), als auch für die Text- bzw. Fußnote: Aus ECB
+(2025) wird dort somit ECB (URL).
+ECB. (URL). ECB Staff Macroeconomic Projections for the Euro Area. European
+Central Bank. Retrieved from https://www.ecb.europa.eu/press/projec-
+tions/html/ecb.projections202503_ecbstaff~106050a4fa.en.html on April 23,
+2025.
+EU. (URL). European Union priorities 2024-2029. European Union. Retrieved from
+https://european-union.europa.eu/priorities-and-actions/eu-priorities/euro-
+pean-union-priorities-2024-2029_en on April 23, 2025.
+Wie verweise ich auf mehr als eine Veröffentlichung eines bestimmten Autors in-
+nerhalb eines bestimmten Jahres?
+Wenn ein bestimmter Autor für mehr als eine Veröffentlichung innerhalb
+eines bestimmten Jahres zitiert wird, wird dies durch ein kleines „a“, „b“
+usw. gekennzeichnet. Der Buchstabe a wird für die Quelle verwendet, die
+
+27
+als erste Quelle in Ihrem Text erscheint, der Buchstabe b für die zweite
+Quelle und so weiter. Dies gilt sowohl für Text- als auch für Fußnoten. Bei-
+spiel: Jones (2000a) und Jones (2000b) oder im Falle einer Internetquelle
+Handrich und Glauner (URLa) und Handrich und Glauner (URLb). Diese
+zusätzliche Kennzeichnung spiegelt sich dann auch im Literaturverzeichnis
+wider.
+Handrich, M., & Glauner, P. (URLa). Ohne Transparenz setzt sich KI im Unternehmen
+nicht durch. Frankfurter Allgemeine Zeitung (FAZ). Retrieved from
+https://www.faz.net/pro/digitalwirtschaft/kuenstliche-intelligenz/ki-im-unter-
+nehmen-ohne-transparenz-geht-es-nicht-19780688.html on April 23, 2025
+Handrich, M., & Glauner, P. (URLb). Warum die Hälfte der deutschen Unternehmen
+auf KI verzichtet: Ihnen fehlt eine KI-Strategie. Frankfurter Allgemeine Zei-
+tung (FAZ). Retrieved from https://www.faz.net/pro/digitalwirtschaft/kuenst-
+liche-intelligenz/warum-die-haelfte-der-deutschen-unternehmen-auf-ki-ver-
+zichtet-ihnen-fehlt-eine-ki-strategie-19618063.html on April 23, 2025.
+Besondere Überlegungen beim Zitieren in juristischen Arbeiten
+Juristische Arbeiten folgen etwas anderen Regeln als den oben genannten.
+Generell gilt, dass Zitate im juristischen Bereich immer so genau wie mög-
+lich sein müssen. Zu beachten sind folgende Punkte:
+Fußnoten werden fortlaufend nummeriert, von Seite zu Seite fortgesetzt,
+und jeder Eintrag in den Fußnoten muss mit einem Punkt enden.
+Bei Zitaten aus einem Abschnitt oder einem anderen Beitrag aus einem
+Kompendium sollte der Beleg den Nachnamen des Autors, eine Abkürzung
+für den Fundort der Quelle, die Nummer der ersten Seite des Artikels und
+die tatsächliche Seitenzahl des Zitats enthalten. Viele Gerichtsurteile und
+Fachpublikationen enthalten auch Randnummern (Rn.). Diese müssen eben-
+falls angegeben werden. Der vollständige Titel usw. wird dann im Literatur-
+verzeichnis angegeben. Beispiele hierfür sind:
+25 Kneissl, NJW 2025, 3327, 3329 Rn. 7
+26 Coester-Waltjen, JURA 1996, 608, 610.
+27 Herdegen in: Bohr, Förderalismus, 123, 127.
+
+28
+Die Kurzform kann durch einen entsprechend gekürzten Titel ergänzt wer-
+den. Dies ist hilfreich, wenn mehrere Werke desselben Autors zitiert wer-
+den, um Verwechslungen zu vermeiden. Ein Beispiel hierfür:
+85 Wächter/Ständer, Investitions- und Beschäftigungszusagen, NJW 1990,
+395, 397
+Monografien (Fachbücher zu einzelnen Themen) werden mit Autor, (ggf.
+gekürztem) Titel und Seitenzahl (S.) oder Abschnittsnummer (Abs.) zitiert.
+Beispiele:
+95 Stadler, Allgemeiner Teil des BGB, S. 229 Rn. 1.
+96 Hofmann, Privatrecht, S. 99.
+Quellen aus Kommentaren werden mit dem Namen des Kommentars, dem
+Herausgeber und, falls vorhanden, mit dem Abschnitt oder einem anderen
+Bezugspunkt (auf keinen Fall mit der Seitenzahl) zitiert. Beispiel:
+53 Grüneberg/Heinrich, § 242 Abs. 4.
+Gerichtsurteile werden unter Angabe eines amtlichen Sammelbandes, an-
+dernfalls unter Angabe des Gerichts und des Ortes zitiert. Beispiele:
+73 BGHZ 101, 186, 188 ff.
+74 BGH NJW 2003, 2341.
+Wenn ein Urteil mehrere Seiten umfasst, wird die erste Seite angegeben, auf
+der das Urteil beginnt. Die Seite, auf der das betreffende Zitat zu finden ist,
+wird dann entweder in Klammern gesetzt oder durch ein Komma von der
+Anfangsseite getrennt. Wenn sich das Zitat über mehrere Seiten erstreckt,
+muss dies mit „f.“ (eine Seite) oder „ff.“ (mehrere Seiten) ergänzt werden.
+Gesetzestexte werden in Arbeiten weder im Haupttext noch in den Fußno-
+ten zitiert. Es wird davon ausgegangen, dass der Leser eine Kopie des Ge-
+setzestextes zur Hand hat. Diese allgemeine Regel kennt jedoch Ausnah-
+men. Paragraphen oder andere juristische Schriften, die nicht ohne Weiteres
+
+29
+verfügbar sind, aber für die Arbeit von Bedeutung sind, können zitiert wer-
+den, sei es im Textkörper, in Fußnoten oder in einem Anhang. Beispiele für
+juristische Schriften, die möglicherweise nicht ohne Weiteres verfügbar
+sind, sind ausländische juristische Werke. Europäische Verordnungen und
+Erlasse sowie internationale Verträge müssen von Fall zu Fall geprüft wer-
+den. Bei deutschen Rechtsakten, die nicht in dem klassischen Werk Haber-
+sack enthalten sind, kann es hilfreich sein, den Text abzudrucken. Direkte
+Zitate können im Hauptteil des Textes oder in Fußnoten angegeben werden.
+Wenn ein gesamter Gesetzestext als Grundlage für einen Teil oder die ge-
+samte Arbeit verwendet wird, kann dieser in einem Anhang abgedruckt wer-
+den.
+Formale Anforderungen
+3.1 Layout, Länge und Inhalt
+Wie sollte meine Arbeit aussehen?
+Ihre Arbeit sollte als A4-Dokument angelegt werden. Die Seiten müssen
+fortlaufend nummeriert sein, entweder in der Mitte der Kopfzeile oder am
+unteren Rand der Seite, 1 cm über der ersten Textzeile. Es sollten typische
+Ränder verwendet werden (z. B. ca. 2,5 cm für alle Ränder).
+Bitte formatieren Sie Ihren Text entweder linksbündig oder voll ausgerichtet
+mit 1,5-fachem Zeilenabstand. Wenn Sie ein Wort über zwei Zeilen hinweg
+trennen müssen, trennen Sie es bitte nach Silben. Wir empfehlen die Ver-
+wendung der Schriftart Times New Roman 12 pt (Arial 11 pt oder Calibri
+12 pt sind gute Alternativen; bitte sprechen Sie dies mit Ihrem Betreuer ab).
+Fußnoten sollten einzeilig formatiert werden, auch hierfür ist Times New
+Roman die beste Schriftart, allerdings in einer Größe von 10 pt.
+Wie lang sollte meine Arbeit sein?
+Eine Bachelorarbeit (PLT) umfasst in der Regel 45 bis 60 Seiten, eine Mas-
+terarbeit (PLT) in der Regel etwa 50 bis 80 Seiten. Hausarbeiten (PLH) um-
+fassen in der Regel 10 bis 12 Seiten. Prüfungen auf der Grundlage von Pro-
+jektarbeiten (PLP) umfassen in der Regel 20 bis 25 Seiten, und Prüfungen
+auf der Grundlage von Laborarbeiten (PLL) bestehen in der Regel aus einem
+
+30
+10 bis 15 Seiten umfassenden Bericht über regelmäßig durchgeführte La-
+borarbeiten. Abweichungen von dieser Standardlänge sind in Absprache mit
+dem Betreuer möglich. Die Fähigkeit, ein klar definiertes Thema innerhalb
+einer festgelegten Seitenzahl und innerhalb eines begrenzten Zeitraums zu
+präsentieren, ist Teil dessen, was bei der Bewertung von Ihnen erwartet
+wird. Die Einhaltung der Seitenzahl ist daher Teil Ihrer Aufgabe. Da die
+Regelungen variieren, erkundigen Sie sich bei Ihrem Betreuer, ob Tabellen
+und Abbildungen in die Seitenzahl einfließen.
+Was sollte meine Hausarbeit enthalten?
+Ihre Hausarbeit muss die Elemente Titelblatt, Inhaltsverzeichnis, Hauptteil
+und Literaturverzeichnis in genau dieser Reihenfolge enthalten. Das Titel-
+blatt muss das Logo der Universität, den Kurs und den Dozenten, das Se-
+mester, in dem der Kurs belegt wird, und das Thema der Arbeit enthalten.
+Das Titelblatt muss außerdem den Namen des Autors/der Autoren,
+seine/ihre Matrikelnummer und das aktuelle Semester, die Postanschrift und
+E-Mail-Adresse des Autors sowie das Einreichungsdatum enthalten (siehe
+Anhang „1 “). Das Titelblatt wird als Seite 1 gezählt, ohne, dass seine Sei-
+tenzahl angegeben wird. Die sichtbare Nummerierung beginnt mit dem In-
+haltsverzeichnis (Seite 2) und wird mit fortlaufenden arabischen Ziffern (2,
+3, 4, …) fortgesetzt.
+Wenn dem Haupttext mehr als nur das Inhaltsverzeichnis vorangestellt ist
+(z. B. ein Abbildungsverzeichnis oder ein Abkürzungsverzeichnis), muss
+dieser gesamte Abschnitt, beginnend mit dem Inhaltsverzeichnis, mit römi-
+schen Ziffern (II, III, IV, …) nummeriert werden. Arabische Ziffern werden
+dann ab dem Beginn des Haupttextes verwendet (beginnend mit 1, 2, 3, …).
+Beispiele für eine Titelseite für eine Hausarbeit, eine Abschlussarbeit, ein
+Inhaltsverzeichnis, ein Abkürzungsverzeichnis, ein Abbildungsverzeichnis
+und ein Tabellenverzeichnis finden Sie in den Anhängen 1, 3, 4, 5 und 6.
+Wie viele Tabellen und Schaubilder verwende ich in einer Hausarbeit?
+Aus der eng bemessenen Seitenzahl folgt auch, dass die Gesamtzahl der im
+Text präsentierten Abbildungen und Tabellen in der Regel kaum vier oder
+fünf erreichen dürfte, ein gesondertes Verzeichnis dieser Objekte, das das
+
+31
+Auffinden im Text erleichtern soll, ist deshalb wenig sinnvoll – außer für
+Übungszwecke im Hinblick auf die Abschlussarbeit. Dies gilt auch für ein
+Abkürzungsverzeichnis.
+Abkürzungen sind bei erstmaliger Verwendung im Text zur erläutern. Wer
+das liest, dürfte – anders als bei den erheblich längeren Abschlussarbeiten –
+nicht überfordert sein, sich diese wenigen Abkürzungen oder die Stellen der
+erstmaligen Erwähnung im Text zu merken.
+Was stelle ich in den Anhang meiner Hausarbeit?
+Die Anhänge enthalten alles Material, das die Argumentation unterstützt,
+aber nicht unbedingt im Text selbst enthalten sein muss. Dazu können Ihre
+eigenen empirischen Daten oder eine schriftliche Aufzeichnung eines Ge-
+sprächs gehören (weitere Hilfe und Beispiele finden Sie in Abschnitt 3.2).
+Anhänge sollten jedoch nur als begründete Ausnahme für Kursarbeiten ver-
+wendet werden und nicht als einfache Möglichkeit, die Seitenzahl zu über-
+schreiten.
+Wie reiche ich meine Hausarbeit ein?
+Die Arbeit muss bis zum Stichtag bei Ihrem Dozenten eingereicht werden,
+in der Regel in elektronischer Form (normalerweise als Word- oder PDF-
+Datei) und, falls Ihr Betreuer dies verlangt, auch als gedruckte Version.
+Was sollte meine Thesis enthalten?
+Die Titelseite Ihrer Abschlussarbeit muss folgende Angaben enthalten: Vor-
+und Nachname des Autors, Ihre Matrikelnummer, E-Mail-Adresse und
+Postanschrift, Thema der Abschlussarbeit, Angabe des angestrebten Ab-
+schlusses, Name des Erst- und Zweitkorrektors sowie das Einreichungsda-
+tum. Ein Beispiel für ein Titelblatt finden Sie im Anhang 3. Wie bei Kurs-
+arbeiten folgt auf das Titelblatt ein strukturiertes Inhaltsverzeichnis, wie im
+Anhang 2 dieses Dokuments. Weitere Verzeichnisse, die bei Bedarf hinzu-
+gefügt werden können, werden im Folgenden dargestellt. Auf diese Ver-
+zeichnisse folgen der Hauptteil Ihres Textes, gegebenenfalls Anhänge und
+das Literaturverzeichnis.
+
+32
+Wie sollte ein Abkürzungsverzeichnis aussehen?
+Ein Abkürzungsverzeichnis ist nur erforderlich, wenn Ihre Arbeit eine Reihe
+von themenspezifischen Abkürzungen enthält. Durch die Aufnahme eines
+Verzeichnisses kann der Leser diese Abkürzungen nachschlagen. Eine Viel-
+zahl von Abkürzungen erschwert jedoch die Lesbarkeit einer Arbeit, ver-
+wenden Sie sie daher sparsam. Führen Sie die Abkürzungen in alphabeti-
+scher Reihenfolge auf. Nehmen Sie jedoch keine Abkürzungen auf, die zum
+allgemeinen Sprachgebrauch gehören (z. B. EU, USA, cm, k, d. h., usw.),
+sondern beschränken Sie das Verzeichnis auf Abkürzungen, die einem ge-
+bildeten Leser wahrscheinlich nicht bekannt sind (ein Beispiel finden Sie im
+Anhang 5).
+Wie sollte ein Symbolverzeichnis aussehen?
+Ein Symbolverzeichnis ist nur erforderlich, wenn Ihre Arbeit eine Reihe von
+themenspezifischen Symbolen enthält (z. B. Variablen in Formeln). Durch
+die Aufnahme eines Symbolverzeichnisses kann der Leser diese Symbole
+nachschlagen. Symbole müssen in alphabetischer Reihenfolge aufgelistet
+werden.
+Wie sollte eine Abbildungsverzeichnis und ein Tabellenverzeichnis aussehen?
+Wenn Ihre Arbeit Abbildungen oder Tabellen enthält, die nicht nur einmal
+erwähnt werden, sondern später in der Arbeit wieder aufgegriffen werden,
+ist es erforderlich, ein Abbildungsverzeichnis und/oder ein Tabellenver-
+zeichnis anzufügen, damit der Leser die betreffenden Objekte schnell und
+einfach finden kann (siehe Anhang 6). Aus Gründen der Übersichtlichkeit
+ist ein Verzeichnis nur dann erforderlich, wenn Ihre Arbeit mehr als vier
+relevante Elemente enthält.
+Wie reiche ich meine Abschlussarbeit ein?
+Die Abschlussarbeit muss spätestens zum Stichtag in elektronischer Form
+(PDF-Dokument) eingereicht werden. Die Einreichung muss in digitaler
+Form über die vom Prüfungsamt angegebene Einreichungsplattform erfol-
+gen. Vor dem Titelblatt muss eine Seite eingefügt werden, die eine
+
+33
+Erklärung enthält, dass die Arbeit Ihr eigenes Werk ist und keine anderen
+Quellen oder Ressourcen als die ausdrücklich genannten verwendet wurden
+(siehe Anhang 2). Diese Erklärung muss vom Autor auf jedem Exemplar
+der Abschlussarbeit unterschrieben werden.
+3.2 Das Layout der Anhänge
+Was sollten die Anhänge enthalten?
+Wenn eine Hausarbeit oder Abschlussarbeit auf Material zurückgreift, das
+entweder schwer zugänglich ist oder Informationen enthält, die das Thema
+lediglich ergänzen, kann es sinnvoll sein, Anhänge mit diesem Material bei-
+zufügen. Beispiele für solches Material sind Rohdaten für die in der Arbeit
+enthaltenen Ergebnistabellen, Gesetzestexte, Exkurse, Umfragen und die
+dazugehörige Datenanalyse usw. Auf die Anhänge muss an geeigneten Stel-
+len im Haupttext hingewiesen werden. Die Anhänge sollten keine wesentli-
+chen Elemente der Argumentation enthalten, sondern sind eher als ergän-
+zende und dokumentarische Funktion zu betrachten.
+Wie sollten die Anhänge aussehen?
+Die Anhänge beginnen auf einer neuen Seite am Ende der wissenschaftli-
+chen Arbeit. Sie müssen einen Titel wie „Anhang“ (ein Element) oder „An-
+hänge“ (mehrere Elemente) haben. Um Platz zu sparen, kann der Text in
+den Anhängen einzeilig und sogar in 10-Punkt-Schrift geschrieben sein.
+Wenn es mehrere separate Anhänge gibt, werden diese jeweils mit „An-
+hang“ gekennzeichnet und fortlaufend nummeriert. Außerdem müssen Sie
+auch ein Verzeichnis der Anhänge beifügen. Das Inhaltsverzeichnis am An-
+fang der Arbeit bezieht sich nur auf das Verzeichnis der Anhänge, nicht auf
+jeden einzelnen Anhang. Das Literaturverzeichnis steht ebenfalls ganz am
+Ende einer wissenschaftlichen Arbeit. Wenn Sie also Anhänge verwenden,
+müssen diese vor dem Literaturverzeichnis platziert werden.
+
+Anhänge
+Anhang 1 – Beispiel: Titelseite einer Hausarbeit ............................................ 35
+Anhang 2 – Selbstständigkeitserklärung ......................................................... 36
+Anhang 3 – Beispiel: Titelblatt einer Abschlussarbeit .................................... 38
+Anhang 4 – Beispiel für ein Inhaltsverzeichnis ............................................... 39
+Anhang 5 – Beispiel für ein Abkürzungsverzeichnis ...................................... 40
+Anhang 6 – Beispiele für ein Abbildungsverzeichnis und Tabellenver-
+zeichnis ..................................................................................... 41
+Anhang 7 – Beispielseite für Literaturangaben im Text in wissenschaft-
+lichen Arbeiten; Fußnoten als Ort für Kommentare zu den
+Quellen ...................................................................................... 42
+Anhang 8 – Beispielseite für Fußnotenverweise in wissenschaftlichen
+Arbeiten und als Ort für Kommentare zu den Quellen ............. 43
+Anhang 9 – Auszug eines Literaturverzeichnisses einer wissenschaftlichen
+Arbeit ........................................................................................ 44
+Anhang 10 – Auszug eines Literaturverzeichnisses einer akademischen
+juristischen Arbeit ..................................................................... 47
+
+35
+Anhang 1 – Beispiel: Titelseite einer Hausarbeit
+Seminar zur Wirtschaftspolitik
+Prof. Dr. …
+Wintersemester 2024/25
+Die alternde Bevölkerung in Deutschland und ihre voraussichtlichen Auswirkun-
+gen auf die Wirtschaft und die Sozialversicherung.
+Thema 1:
+Grundlegende demografische Begriffe und das demografische
+Übergangsmodell
+Body, Annie
+Studiengang „Name des Studiengangs“
+Studiennummer: 123456
+bodann@hs-pforzheim.de
+Einreichungsdatum: 31.01.2025
+
+36
+Anhang 2 – Selbstständigkeitserklärung1
+Hiermit versichere ich, Vorname Nachname, die vorliegende Seminar-, Bache-
+lor-, Masterarbeit selbständig verfasst zu haben. Die aus fremden Quellen direkt
+oder indirekt übernommenen Texte, Gedankengänge, Konzepte, Grafiken usw.
+habe ich als solche gekennzeichnet und mit vollständigen Verweisen auf die jewei-
+lige Quelle versehen.
+Weiter wurde die Arbeit bisher nicht an einer anderen Stelle zur Prüfung vorgelegt.
+Außerdem versichere ich… (eine der Optionen ist in Absprache zwischen Prü-
+fenden und Geprüften verbindlich auszuwählen und anzukreuzen):
+☐ Option 1: Erlaubnis KI-gestützter Assistenzwerkzeuge ohne Kennzeich-
+nungspflicht (unterstützende Anwendung)
+Ich versichere, dass ich mich KI-gestützter Assistenzwerkzeuge lediglich unterstüt-
+zend bedient habe (z.B. Rechtschreib- und Grammatikprüfung, Formatierung, Ver-
+besserung von Übersetzungen oder eigener Formulierungen) und in der vorliegen-
+den Arbeit mein gestalterischer Einfluss überwiegt. Ich bin mir bewusst, dass die
+Nutzung maschinell generierter Inhalte keine Garantie für Qualität und Korrektheit
+gewährleistet und verantworte die Übernahme jeglicher von mir verwendeter ma-
+schinell generierter Passagen vollumfänglich selbst.
+Ich versichere, dass ich keine KI-Werkzeuge verwendet habe, deren Nutzung der
+Prüfer/ die Prüferin explizit schriftlich ausgeschlossen hat oder die kennzeich-
+nungspflichtig sind.
+☐ Option 2: Kennzeichnungspflicht KI-generierter Inhalte im Falle einer er-
+laubten Nutzung
+Ich habe Künstliche Intelligenz als Ausführungs- und Gestaltungswerkzeug einge-
+setzt, bin mir jedoch bewusst, dass die Nutzung maschinell generierter Texte, Gra-
+fiken, Bilder, Bewegtbilder, Codes etc. keine Garantie für Qualität und Korrektheit
+gewährleistet. Ich verantworte die Übernahme jeglicher von mir verwendeter ma-
+schinell generierter Passagen, vollumfänglich selbst und trage Verantwortung, falls
+1 Die aktuellste Version der Selbstständigkeitserklärung finden Sie immer in den Anlagen der SPO
+Allgemeiner Teil.
+
+37
+es zu fehlerhaften Inhalten, zu Verstößen gegen das Datenschutzrecht, das Urhe-
+berrecht oder zu wissenschaftlichem Fehlverhalten (z.B. Plagiate) kommt.
+Ich versichere, dass in der vorliegenden Arbeit mein intellektueller und gestalteri-
+scher Einfluss überwiegt und ich beim Einsatz KI-gestützter Werkzeuge steuernd
+gearbeitet habe.
+Ich habe keine KI-Tools verwendet, deren Nutzung der Prüfer / die Prüferin explizit
+schriftlich ausgeschlossen hat.
+Zusätzlich versichere ich, dass ich KI-gestützte Werkzeuge in der Rubrik „Über-
+sicht verwendeter Hilfsmittel“ mit ihrem Produktnamen, meiner Bezugsquelle (z.
+B. URL) und Angaben zu genutzten Funktionen der Software sowie zum Nutzungs-
+umfang vollständig aufgeführt habe.
+Weitere Vorgaben der Prüfer*innen zur Dokumentation habe ich entsprechend be-
+achtet.
+Hinweis: Sofern die zuständigen Prüfenden bis zum Zeitpunkt der Ausgabe der
+Aufgabenstellung konkrete KI-gestützte Schreibwerkzeuge ausdrücklich als nicht
+anzeige-/kennzeichnungspflichtig benannt haben, müssen diese nicht aufgeführt
+werden.
+☐ Option 3: Generativer KI nicht zugelassen und nicht verwendet
+Ich versichere, dass ich die vorliegende Arbeit vollständig eigenständig verfasst
+habe, also keine generativen KI-Tools oder Assistenzwerkzeuge verwendet habe.
+[folgendes sollte ebenfalls enthalten sein]
+Mir ist bewusst, dass meine Arbeit gegebenenfalls mit Hilfe einer Plagiatserken-
+nungssoftware überprüft wird.
+[folgendes kann ebenfalls erforderlich sein: Vertraulichkeitshinweis]
+Die folgende Arbeit enthält vertrauliche, interne Daten von [Name des Unterneh-
+mens]. Diese dürfen nur zu Prüfungszwecken verwendet werden und ohne aus-
+drückliche Genehmigung von [Name des Unternehmens] nicht an Dritte weiterge-
+geben oder in irgendeiner Form veröffentlicht werden.
+[Ort & Datum]
+(Unterschrift)
+
+38
+Anhang 3 – Beispiel: Titelblatt einer Abschlussarbeit
+Holger Studiosus Bücherweg 23
+Matrikelnummer: 711081 99999 Fleißigstadt
+stuhol@hs-pforzheim.de Einreichungsdatum: 15.6.2024
+Die argentinische Währungskrise
+Bachelorthesis1
+Vorgelegt zur Erlangung des
+Bachelor of Science an der Hochschule Pforzheim
+Betreuer: Prof. ............................
+Zweitgutachter: Prof. ............................
+1 Oder: Masterthesis (etc.). Der folgende Satz muss ebenfalls entsprechend angepasst werden.
+
+39
+Anhang 4 – Beispiel für ein Inhaltsverzeichnis
+Inhaltsverzeichnis
+Abbildungsverzeichnis .................................................................................................. 4
+Abkürzungsverzeichnis ................................................................................................ 5
+1 Einleitung ................................................................................................................... 6
+2 Grüne Revolution und ökologischer Landbau – die Konzepte................................... 7
+2.1 Grüne Revolution – das Konzept ......................................................................... 7
+2.2 Ökologischer Landbau – das Konzept ........................................................................ 9
+3 Auswirkungen auf die wirtschaftliche Nachhaltigkeit ........................................................ 12
+3.1 Auswirkungen auf die Produktivität ................................................................................... 12
+3.1.1 Auswirkungen der Grünen Revolution auf die Produktivität .....................12
+3.1.2 Auswirkungen der ökologischen Landwirtschaft auf die Produktivität ......14
+3.2 Auswirkungen auf die Kosten .............................................................................18
+3.2.1 Kostenauswirkungen der Grünen Revolution ............................................ 18
+3.2.2 Kostenauswirkungen der ökologischen Landwirtschaft .............................19
+3.3 Auswirkungen auf die Preise ..............................................................................21
+3.3.1 Auswirkungen der Grünen Revolution auf die Preise ............................... 21
+3.3.2 Preisauswirkungen der ökologischen Landwirtschaft................................ 22
+4 Schlussfolgerung und weitere Diskussion ..............................................................69
+4.1 Gründe, die eine breitere Einführung der ökologischen Landwirtschaft
+behindern .............................................................................................................72
+4.1.1 Politische und institutionelle Faktoren ................................................................... 72
+4.1.2 Hohe Preise ................................................................................................75
+4.1.3 Mangelnde Kenntnisse ..................................................................................... 77
+4.1.4 Private Interessen ..................................................................................... 79
+4.2 Strategien für eine breitere Einführung des ökologischen Landbaus ................ 81
+Anhänge ...................................................................................................................... 85
+Literaturverzeichnis .................................................................................................... 88
+
+40
+Anhang 5 – Beispiel für ein Abkürzungsverzeichnis
+Abkürzungsverzeichnis
+C – Kohlenstoff
+CH4 – Methan
+CO2 – Kohlendioxid
+FAO – Ernährungs- und Landwirtschaftsorganisation der Vereinten Nationen
+GHG – Treibhausgase
+GWP – Treibhauspotenzial
+m3 – Kubikmeter
+N – Stickstoff
+N2O – Distickstoffmonoxid
+USDA – Landwirtschaftsministerium der Vereinigten Staaten
+WHO – Weltgesundheitsorganisation
+
+41
+Anhang 6 – Beispiele für ein Abbildungsverzeichnis und Tabellenverzeichnis
+Abbildungsverzeichnis
+Abb. 1: Zwei gegensätzliche Ansichten zur Funktion und Organisation von
+Kommunikation ................................................................................................ 7
+Abb. 2: Formen der menschlichen Kommunikation und Klassifizierung wich
+tiger organisatorischer Kommunikationsmittel ............................................. 39
+Abb. 3: Standardmodell eines Kontingenzansatzes ............................................... 60
+Abb. 4: Forschungsfelder des Projekts .................................................................. 68
+Abb. 5: Aufgabenspezifische Bewertungsinstrumente .......................................... 71
+Tabellenverzeichnis
+Tab. 1: Personalausstattung der am Projekt „PE in Mittelbetrieben“ beteiligten
+Unternehmen ............................................................................................. 32
+Tab. 2: Wichtigste Unternehmensziele der am Projekt „PE in Mittelbetrieben“
+beteiligten Unternehmen ........................................................................... 41
+Tab. 3: Angestrebte Ziele für die Mitarbeiterschulung der am Projekt „PE
+in MSEs“ ................................................................................................... 52
+
+42
+Anhang 7 – Beispielseite für Literaturangaben im Text in wissenschaftlichen
+Arbeiten; Fußnoten als Ort für Kommentare zu den Quellen
+Die ökonomische Analyse im Sport ist ein relativ neues Forschungsgebiet. Ein frü-
+her Pionier war Maier (2000a, 2000b, 2001), der auf bereits von Bauer (1997) ge-
+leistete Arbeit zurückgreifen konnte. Müller (2005, S. 15f.) gibt einen Überblick
+über die aktuelle Forschung. Die zentrale Frage betrifft das folgende Problem: „Wie
+lässt sich der […] Grenznutzen […] einer zusätzlichen Währungseinheit bestim-
+men?“ 1 (Maier, 2000a, S. 7). Einige Autoren halten eine empirisch fundierte Antwort
+auf dieses Problem aufgrund unüberwindbarer Identifikationsprobleme für unmög-
+lich (Großkopf, 2001, S. 113; Kleinhaupt 2002, S. 13f.). Schulze (2003, S. 137-
+139) schlägt jedoch vor, die Fluidität der Tabellenposition im Verhältnis zu Ände-
+rungen des Saisonbudgets zu betrachten. Diese Vorgehensweise wirft jedoch zahl-
+reiche empirische Probleme auf (Rodrigez, 2004, S. 27-29), nicht nur aufgrund der
+mangelnden Transparenz der Vereinsfinanzen, sondern auch aufgrund methodi-
+scher Schwächen. Das Budget für die aktuelle Saison kann sowohl ausstehende Be-
+träge aus früheren Spielzeiten als auch Ausgaben enthalten, für die eine Rendite
+erst in einigen Jahren zu erwarten ist. Die Verwendung unbereinigter Rohdaten aus
+diesen Quellen kann daher nur zu erheblich falschen Ergebnissen führen.
+Um geeignete Kriterien für die Anpassung der Budgetzahlen festzulegen, wurden
+mehrere Gespräche mit der Vereinsführung geführt.2 Dabei stellte sich heraus, dass
+in der Vergangenheit Spieler fälschlicherweise gekauft worden waren und obwohl
+beschlossen worden war, den Spieler nicht mehr in Spielen einzusetzen, stellten die
+Kauf- und Transfergebühren dennoch eine erhebliche Belastung für die aktuellen
+Finanzen des Vereins dar.3 Es wurden auch verletzte Spieler erwähnt, deren Abwe-
+senheit ähnliche wirtschaftliche Auswirkungen hat wie ein unüberlegter Kauf. Die
+erwähnte Verletzungsphase lag in den letzten Jahren ...
+1 „Wie kann der […] Grenznutzen […] einer zusätzlichen Geldeinheit bestimmt werden?“
+2 Eine Liste der Gesprächspartner sowie zusammengefasste Gesprächsprotokolle finden Sie in An-
+hang 12.
+3 Die Gesprächspartner schätzten, dass etwa 12 % des Saisonbudgets für solche Altlasten aufge-
+wendet wurden, was bedeutet, dass dieser Betrag keine Rendite erzielen konnte. Wenn man die
+Aussagen der Geschäftsführung mit den Budgets der Vereine abwägt, ergibt sich ein Wert von
+13,5 %.
+
+43
+Anhang 8 – Beispielseite für Fußnotenverweise in wissenschaftlichen
+Arbeiten1 und als Ort für Kommentare zu den Quellen
+Die ökonomische Analyse im Sport ist ein relativ neues Forschungsgebiet. Ein frü-
+her Pionier war Maier.2 Einen Überblick über die aktuelle Forschung gibt Müller.3
+Die zentrale Frage betrifft das folgende Problem: „Wie lässt sich der [..] Grenznut-
+zen […] einer zusätzlichen Währungseinheit bestimmen?“4 Einige Autoren sind der
+Meinung, dass eine empirisch fundierte Antwort auf dieses Problem aufgrund un-
+überwindbarer Identifikationsprobleme unmöglich ist.5 Schulze schlägt jedoch vor,
+die Fluidität der Tabellenposition im Verhältnis zu Änderungen des Saisonbudgets
+zu betrachten.6 Diese Vorgehensweise wirft jedoch zahlreiche empirische7, nicht
+nur aufgrund der mangelnden Transparenz der Finanzen eines Vereins, sondern
+auch aufgrund methodischer Schwächen. Das Budget für den aktuellen Zeitraum
+kann sowohl ausstehende Beträge aus früheren Spielzeiten als auch Ausgaben ent-
+halten, für die eine Rendite erst in einigen Jahren zu erwarten ist. Die Verwendung
+von unbereinigten Rohdaten aus diesen Quellen kann daher nur zu erheblich fal-
+schen Ergebnissen führen.
+Um geeignete Kriterien für die Anpassung der Budgetzahlen festzulegen, wurden
+mehrere Gespräche mit der Vereinsführung geführt.8 Dabei stellte sich heraus, dass
+in der Vergangenheit Spieler fälschlicherweise gekauft worden waren und obwohl
+beschlossen worden war, den Spieler nicht mehr in Spielen einzusetzen, stellten die
+Kauf- und Transfergebühren dennoch eine erhebliche Belastung für die aktuellen
+Vereinsfinanzen dar.9 Es wurden auch verletzte Spieler erwähnt, …
+1 Für wissenschaftliche Aufsätze im Bereich Recht siehe stattdessen 2.4.5
+2 Besonders hervorzuheben sind Maier (2000b) sowie Maier (2001). Maier konnte dabei auf Ar-
+beiten von Bauer (1997) zurückgreifen.
+3 Siehe Müller (2005), S. 15f.
+4 Maier (2000a), S. 7. „Wie kann der […] Grenznutzen […] einer zusätzlichen Geldeinheit be-
+stimmt werden?“
+5 Siehe Großkopf (2001), S. 113; Kleinhaupt (2002), S. 13f.
+6 Schulze (2003), S. 137–139.
+7 Eine umfassende Diskussion der Schwierigkeiten bei der Umsetzung von Schulzes Vorschlag
+findet sich bei Rodrigez (2004), S. 27-29.
+8 Eine Liste der Gesprächspartner sowie zusammengefasste Gesprächsprotokolle finden Sie in An-
+hang 12.
+9 Die Gesprächspartner schätzten, dass etwa 12 % des Saisonbudgets für solche Altlasten aufge-
+wendet wurden, was bedeutet, dass dieser Betrag keine Rendite erzielen konnte. Wenn man die
+Aussagen der Geschäftsführung gegen die Budgets der Vereine abwägt, kommt man auf einen
+Wert von 13,5 %.
+
+44
+Anhang 9 – Auszug eines Literaturverzeichnisses einer wissenschaftlichen Ar-
+beit
+Literaturverzeichnis
+Antony, J., & Klarl, T. (2022). Poverty and sustainable development around the
+world during transition periods. Energy Economics, 110, 106016.
+https://doi.org/10.1016/j.eneco.2022.106016
+Atayev, A., Caspari., G., Hillenbrand, A., & Klein, T. (2023). Tapping into Peo-
+ple’s Impatience for Better Environmental Subsidies (ZEW Policy Paper
+No. 04–23). Mannheim: Zentrum für Europäische Wirtschaftsforschung.
+Bach, M., Klein, T., & McNamara, S. (2024). Access, Achievements, and Aspira-
+tions: The Impacts of School Tracking on Student Outcomes (ZEW Discus-
+sion Paper No. 24–076). Mannheim: Zentrum für Europäische Wirtschafts-
+forschung.
+ECB. (URL). ECB Staff Macroeconomic Projections for the Euro Area. European
+Central Bank. Retrieved from https://www.ecb.europa.eu/press/projec-
+tions/html/ecb.projections202503_ecbstaff~106050a4fa.en.html on April
+23, 2025.
+EU. (URL). European Union priorities 2024-2029. European Union. Retrieved
+from https://european-union.europa.eu/priorities-and-actions/eu-priori-
+ties/european-union-priorities-2024-2029_en on April 23, 2025.
+Flad, N., & Bertagnolli, F. (2022). RE:LEAN – das Planspiel zu Lean Production.
+In K. Anstätt, F. Bertagnolli, & M. Schmidt (Eds.), Ressourceneffizienz und
+Nachhaltigkeit (pp. 153–210). Berlin: Springer Gabler.
+https://doi.org/10.1007/978-3-662-64071-5_6
+Handrich, M., & Glauner, P. (URLa). Ohne Transparenz setzt sich KI im Unter-
+nehmen nicht durch. Frankfurter Allgemeine Zeitung (FAZ). Retrieved from
+https://www.faz.net/pro/digitalwirtschaft/kuenstliche-intelligenz/ki-im-un-
+ternehmen-ohne-transparenz-geht-es-nicht-19780688.html on April 3, 2025.
+
+45
+Handrich, M., & Glauner, P. (URLb). Warum die Hälfte der deutschen Unterneh-
+men auf KI verzichtet: Ihnen fehlt eine KI-Strategie. 03.04.2024, Frankfur-
+ter Allgemeine Zeitung (FAZ). Retrieved from https://www.faz.net/pro/digi-
+talwirtschaft/kuenstliche-intelligenz/warum-die-haelfte-der-deutschen-un-
+ternehmen-auf-ki-verzichtet-ihnen-fehlt-eine-ki-strategie-19618063.html on
+April 23, 2025.
+Kraus, P., Kappl, J., & Schlegel, D. (2024). To invest or not to invest in digital in-
+itiatives? An exploratory examination of procedures, evaluation criteria and
+barriers. Digital Transformation and Society, 3(4), 410–423.
+https://doi.org/10.1108/DTS-02-2024-0004
+Krebber, F. (2023). Bürgerbeteiligung richtig machen: Was die Ethik-Richtlinie
+‚Bürgerbeteiligung und Kommunikation‘ für die Praxis bedeutet. Wiesba-
+den: Springer Gabler. https://doi.org/10.1007/978-3-658-42802-0
+Leroch, M., & Sirries, S. (2023). The Potential of the Digital Economy for Eco-
+nomic Development: The Case of Georgia. In M. Kupiek & R. A.
+Brandmeier (Eds.), The Digital Transformation of Georgia (pp. 189–200).
+Cham: Springer International Publishing. https://doi.org/10.1007/978-3-031-
+26451-1_12
+Nothhelfer, R. (2022). Financial Accounting: Introduction to German GAAP with
+exercises. Berlin: De Gruyter. https://doi.org/10.1515/9783110744170
+Schammer, B., Hess, C., & Boßlau, M. (2023). Erfolgsfaktoren von Plattform-Ge-
+schäftsmodellen: Exemplarische Analyse des Geschäftsmodells der Li-
+vestreaming-Plattform Twitch. Wiesbaden: Springer Vieweg.
+https://doi.org/10.1007/978-3-658-40272-3
+Schätter, F., Hansen, O., & Haas, F. (2024). Impact-oriented risk management:
+Guiding practitioners towards a resilient supply chain design. Sustainable
+and Resilient Infrastructure, 9(3), 262–277.
+https://doi.org/10.1080/23789689.2023.2296202
+Tropp, J., & Zerr, K. (2022). Irrweg Customer Centricity – Skizze eines Auswegs
+für Marketing und Marke. In E. Theobald & B. Gaiser (Eds.), Brand Evolu-
+tion (pp. 183–194). Wiesbaden: Springer Gabler.
+https://doi.org/10.1007/978-3-658-35916-4_8
+
+46
+Wagner, V., Keil, M., Lang-Koetz, C., & Viere, T. (2023). Screening life cycle
+assessment of medical workwear and potential mitigation scenarios. Sus-
+tainable Production and Consumption, 40, 602–612.
+https://doi.org/10.1016/j.spc.2023.07.026
+Waidelich, L., Lambert, M., & Schuster, T. (2024). Evaluating Privacy Patterns
+Within Collaborative Frameworks for AI Ecosystem Development. In L. M.
+Camarinha-Matos, A. Ortiz, X. Boucher, & A.-M. Barthe-Delanoë (Eds.),
+Navigating Unpredictability: Collaborative Networks in Non-linear Worlds
+(pp. 189–206). Cham: Springer. https://doi.org/10.1007/978-3-031-71739-
+0_13
+Walter, N., Föhl, U., Sander, F., & Nies, A. (2024). Act as you preach! Authentic
+brand purpose versus “woke washing’s” impact on brand credibility: The
+moderating role of cause involvement and consumer skepticism. Journal of
+Business Research, 184, 114868. https://doi.org/10.1016/j.jbus-
+res.2024.114868
+
+47
+Anhang 10 – Auszug eines Literaturverzeichnisses einer akademischen juris-
+tischen Arbeit
+Literaturverzeichnis
+Adams, Jürgen
+Store-Banking – erfolgreich anders sein, in: Schmoll, Anton/Ronzal,
+Wolfgang eds.), Neue Wege zum Kunden: Multi Channel Banking, Vi-
+enna 2001, 205 – 240.
+Aigner, Dietmar/Hoffmann, Dietrich
+Virtuelle Kaufhäuser: Auswirkungen des Fernabsatzgesetzes, MMR Bei-
+lage 8/2001, 30 – 34.
+Ambros, Hans
+Multi-Channel – Strukturwandel im Retail Banking, in: Schmoll, An-
+ton/Ronzal, Wolfgang (eds.), Neue Wege zum Kunden: Multi Channel
+Banking, Vienna 2001, 183 – 204.
+Artz, Markus
+Anmerkung zu BGH, Urteil v. 23.10.2001 – Aktz. IX ZR 63/01, JZ 2002,
+457 – 460.
+Assmann, Heinz-Dieter/Schneider, Uwe (Hrsg.)
+Wertpapierhandelsgesetz – Kommentar, 3. edition, Cologne 2003
+(cited: Assmann/Schneider/Verfasser).
+Bamberger, Heinz Georg/Roth, Herbert (Hrsg.)
+Kommentar zum Bürgerlichen Gesetzbuch, München 2003
+(cited: Bamberger/Roth/Verfasser).
+Baumbach, Adolf/Hefermehl, Wolfgang
+Wettbewerbsrecht: Gesetz gegen den unlauteren Wettbewerb, Preisanga-
+benverordnung, 23. edition, Munich 2004
+(cited: Baumbach/Hefermehl/Verfasser).
+Becker, Werner/Krück, Ursula
+Finanzportale – Chancen für Kanden and Banken, economics – Internet-
+Revolution and „New Economy“, Deutsche Bank Research, 26.09.2000;
+URL <http://www.dbresearch.de/PROD/ DBR_INTERNET_DE-
+PROD/PROD0000000000018670.pdf>, retrieved 24.11.2004.
+
+48
+Birkelbach, Jörg
+Cyber-Finance: Finanzgeschäfte im Internet, Wiesbaden 1998.
+Birkelbach, Jörg
+TV-Banking – der visuelle Weg zum Kanden, Die Bank 2002, 752 – 754.
+Birkelbach, Jörg/Link, Axel (eds.)
+Finanzplaner TV : Banken auf dem visuellen Weg zum Kunden, Wiesba-
+den 2003.
+BITKOM – Bandesverband Informationswirtschaft, Telekommunikation und neue
+Medien e.V. (ed.)
+Daten zur Informationsgesellschaft: Status quo und Perspektiven
+Deutschlands im internationalen Vergleich, Edition 2004, Berlin 2004.
+Borges, Georg
+Verträge im elektronischen Geschäftsverkehr: Vertragsabschluss, Be-
+weis, Form, Lokalisierung, anwendbares Recht, Munich 2003.
+Borges, Georg
+Verbraucherschutz beim Internet-Shopping, ZIP 1999, 130 – 136.
+Bräutigam, Peter/Leupold, Andreas (Hrsg.)
+Online-Handel: Betriebswirtschaftliche and rechtliche Grandlagen; Ein-
+zelne Erscheinungsformen des E-Commerce, Munich 2003
+(cited: author in: Bräutigam/Leupold, Online-Handel).
+Brandl, Ernst/Hohensinner, Erik
+Finanzdienstleistungen im Fernabsatz, ÖBA 2003, 52 – 55.
+Brechmann, Winfried
+Die richtlinienkonforme Auslegung: zugleich ein Beitrag zur Dogmatik
+der EG-Richtlinie, Munich 1994.
+Brönneke, Tobias
+Abwicklungsprobleme beim Widerruf von Fernabsatzgeschäften, MMR
+2004, 127 – 133.
+Brunner, Werner/Lutz, Stefan
+Internet-Banking im „Konzert der Vertriebswege“, in: Schmoll, An-
+ton/Ronzal, Wolfgang (eds.), Neue Wege zum Kunden: Multi Channel
+Banking, Vienna 2001, 253 – 268.
+
+49
+Bülow, Peter/Artz, Markus
+Fernabsatzverträge und Strukturen eines Verbraucherprivatrechts im
+BGB, NJW 2000, 2049 – 2056.
+Bullinger, Hans-Jörg/Engstler, Martin/Jordan, Lucas
+Szenario Finanzdienstleistungsmarkt 2000plus - Chancen für kleine und
+mittlere Filialbanken: Trendstudie, Stuttgart 2000.
+Bandesverband deutscher Banken e.V. (ed.)
+Banken 2004: Fakten, Meinungen, Perspektiven, Berlin 2004; URL
+<http://www.bankenbericht.de/pdf/Bb_gesamt_2004.pdf>, retrieved
+27.08.2004.

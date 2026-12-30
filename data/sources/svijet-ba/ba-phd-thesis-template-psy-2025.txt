@@ -1,0 +1,247 @@
+[DISSERTATION TITLE]
+
+[STUDENT’S NAME]
+
+INTERNATIONAL UNIVERSITY OF SARAJEVO
+
+[YEAR]
+
+[TITLE]
+
+BY
+
+[STUDENT’S NAME]
+
+A dissertation submitted in partial fulfillment of the requirements for the degree of Doctor of Philosophy in Psychology 
+
+Faculty of Arts and Social Sciences
+
+International University of Sarajevo
+
+[Month Year]
+
+APPROVAL PAGE
+
+This dissertation was submitted in partial fulfillment of the requirements for the degree of Doctor of Philosophy (Ph.D.) in Psychology.
+
+………………………………..                            …………………………………….. [Co-Mentor’s Title and Name]                                            [Mentor’s Title and Name]
+
+                  Co-Mentor                                                                           Mentor (if there is no co-mentor, please delete this part)
+
+This dissertation was submitted in partial fulfillment of the requirements for the degree of Doctor of Philosophy (Ph.D.) in Psychology
+
+…………………………………………..Academic Title Name Surname
+
+Program Coordinator
+
+I certify that I have supervised and read this study and that in my opinion, it confronts to acceptable standards of scholarly presentation and its full adequate, in scope and quality, as a dissertation for the degree of Doctor of Philosophy (Ph.D.) in Psychology  
+
+…………………………………Academic Title Name Surname
+
+Dean
+
+PH.D. DISSERTATION COMMITTEE MEMBERS
+
+(First name belongs to the chairperson of the committee and the second name
+
+belongs to the mentor)
+
+Title Name Surname ……………………………..
+
+Faculty
+
+University
+
+Title Name Surname ……………………………..
+
+Faculty
+
+University
+
+Title Name Surname ……………………………..
+
+Faculty
+
+University
+
+Title Name Surname ……………………………..
+
+Faculty
+
+University
+
+Title Name Surname ……………………………..
+
+Faculty
+
+University
+
+DECLARATION
+
+I hereby declare that all information in this document has been obtained and presented in accordance with academic rules and ethical conduct. I also declare that, as required by these rules and conduct, I have fully cited and referenced all material and results that are not original to this work.
+
+Name: 
+
+Signature ………………….Date ………………….
+
+INTERNATIONAL UNIVERSITY OF SARAJEVO
+
+DECLARATION OF COPYRIGHT AND AFFIRMATION OF FAIR USE OF UNPUBLISHED WORK
+
+Copyright © [Year] by [Student’s Name]. All rights reserved.
+
+[TITLE]
+
+No part of this unpublished work may be reproduced, stored in a retrieval system, or transmitted, in any form or by any means, electronic, mechanical, photocopying, recording or otherwise without prior written permission of the copyright holder and IUS Library.
+
+Affirmed by [Student name]
+
+………………………………
+
+Signature
+
+……………………….
+
+Date
+
+ACKNOWLEDGEMENTS
+
+[I wish to express my indebtedness to all those who offered their assistance during my research.
+
+I would like to thank ….]
+
+LIST OF ABBREVIATIONS
+
+AI Artificial Intelligence  
+
+API Application Programming Interface
+
+CSS Cascading Style Sheets
+
+DBMS Database Management System
+
+FTP File Transfer Protocol
+
+GUI Graphical User Interface
+
+HTTP Hypertext Transfer Protocol 
+
+JSON JavaScript Object Notation
+
+OOP Object-Oriented Programming
+
+SSH Secure Shell
+
+TABLE OF CONTENTS
+
+APPROVAL PAGEiii
+
+DECLARATIONv
+
+DECLARATION OF COPYRIGHT AND AFFIRMATION OF FAIR USE OF UNPUBLISHED WORKvi
+
+ACKNOWLEDGEMENTSiv
+
+LIST OF ABBREVIATIONSv
+
+ABSTRACTvii
+
+LIST OF TABLESviii
+
+LIST OF FIGURESix
+
+1.INTRODUCTION1
+
+1.1.Research Questions and Objectives1
+
+2.LITERATURE REVIEW2
+
+3.METHODS3
+
+4.RESULTS4
+
+5.DISCUSSION5
+
+6.CONCLUSION6
+
+REFERENCES7
+
+APPENDICES8
+
+ABSTRACT
+
+[TITLE OF DISSERTATION]
+
+The purpose of this section is to provide a brief and comprehensive summary of the study. It is very important because it is all that many people will read. It should include a brief description of the problem being investigated, the methods used, the results, and their implications. The minimum number of words should be 250 while the maximum should be 500. At the end of the Abstract, a student should write at least five keywords.
+
+Keywords: thesis, manual, project, research, hypothesis
+
+LIST OF TABLES
+
+Table 1: Effect of the Bottleneck Station Position6
+
+LIST OF FIGURES
+
+Figure 1: Average system cost with respect to production rates5
+
+Figure 2: Adjusted frequency of keywords for each SDG [7]6
+
+INTRODUCTION 
+
+The main purpose of this section is to tell the reader why this study is performed. In other words, students must inform the reader of the research question and indicate why it is important, and how it is unique when compared to previous studies by relating to the references. It starts out broad and becomes more and more specific. For example, the student might begin by defining any relevant terms. Review the relevant research or literature to highlight the need for this specific type of research. 
+
+The thesis should be formatted with Times New Roman font, using 12pt for the main text and 10pt for captions, figures, tables, footnotes, endnotes, and long quotations. Margins should be set to 4 cm on the left, 3 cm at the bottom, and 2.5 cm at the top and right. Line spacing should be 1.5. Text should be justified on both sides, with consistent use of bullets and numbering throughout. 
+
+Pagination begins with Roman numerals ("iii") on the Approval page, transitioning to Arabic numerals ("1") at the introduction. Paragraphs should have an indented first line, with 12pt spacing between paragraphs. Block quotations should be indented from both margins. Abbreviations and acronyms must be defined upon first use. Tables, figures, and equations should be centrally aligned, properly numbered, and referenced. You can use footnotes for additional explanatory comments, legal or historical references, or citing sources that are not central to the argument but provide supplementary details.
+
+Research Questions and Objectives
+
+These titles are given as examples and can be modified.
+
+LITERATURE REVIEW 
+
+Begin each new chapter on a separate page. 
+
+Review the relevant literature, focusing on studies directly related to your topic. Avoid providing an exhaustive historical overview and clearly highlighting the connection between past research and your current study.
+
+When listing the references, students should ensure they are clear about the type of source they are using. The rules about references differ between journal articles, electronic books, printed books, edited books, book chapters, magazine articles, online sources, conference proceedings, research reports, theses, and dissertations, etc. In PSY study program, we use the APA-7 citation format for referencing. 
+
+Using a reference manager is highly recommended for organizing and formatting citations. Tools like Mendeley, Zotero, or EndNote allow you to efficiently prepare your reference list in the required format
+
+METHODS
+
+Begin each new chapter on a separate page. 
+
+The purpose of this section is to describe in detail how you completed the study. Someone should be able to replicate your study based on the information you provide in this section.
+
+RESULTS
+
+Begin each new chapter on a separate page
+
+The results section should present the study's findings clearly and concisely, organized according to the research questions or hypotheses. It should include relevant statistical analyses, visualizations (e.g., tables or figures), and concise narrative descriptions that objectively report outcomes without interpretation.
+
+DISCUSSION
+
+Begin each new chapter on a separate page
+
+The discussion should interpret the findings in relation to the initial research objectives, compare results with existing literature, highlight practical implications, acknowledge limitations of the study, and suggest recommendations for future research. It should clearly articulate how the results advance understanding in the field of psychology.
+
+CONCLUSION
+
+Begin each new chapter on a separate page
+
+The conclusion should summarize the key findings, highlights the contributions of the research and potential directions for future work.
+
+REFERENCES
+
+Aarts, M. P. J., Stapel, J. C., Schoutens, A. M. C., & Van Hoof, J. (2018). Exploring the impact of natural light exposure on sleep of healthy older adults: A field study. Journal of Daylighting, 5(1), 14–20.
+
+Agić, S., Dukić, L., Dizdarević, A., & Demirović, N. (2018). Problemi spavanja kod djece sa poremećajem autističnog spektra. Research in Education and Rehabilitation, 1(1), 65.
+
+Âkerstedt, T. (2006). Psychosocial stress and impaired sleep. Scandinavian Journal of Work, Environment & Health, 493–501.
+
+APPENDICES
+
+Appendices (singular: appendix) can include texts, lists, maps, charts, graphs and other materials which are either too long to be inserted into the main text (chapters) of the thesis, or which are interesting, but not centrally important, to the discussion in the main text.
+
+When deciding where to put some illustrative material, perhaps the following can be used as a guide: If the material takes up less than one page, it can easily be put in the main text. If the material requires about one complete page, a decision must be made based on how useful or important it is to the discussion in the main text. If the material comprises more than one page, it would probably be best as an appendix. Finally, if a long text is being used for an analysis, it might be best to put the whole text together as an appendix, and to put short extracts of the text in the main body of the work as they are being discussed or analyzed. 

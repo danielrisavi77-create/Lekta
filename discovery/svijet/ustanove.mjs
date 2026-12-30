@@ -7,46 +7,37 @@
  * rucno provjeren; s `--usporedi` se samo ispise razlika, a `--dopuni` doda samo domene kojih na popisu
  * nema i postojece ne dira.
  */
-import { existsSync, readFileSync, writeFileSync } from 'node:fs';
+import { appendFileSync, existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { belongsTo, decoded, pageKey, siteOf } from '../../scripts/source-watch/core.mjs';
 import { createFetcher, resolveUrl } from '../../scripts/source-watch/fetcher.mjs';
 import { createReader } from '../../scripts/source-watch/reader.mjs';
 import { createPreglednik } from './preglednik.mjs';
-import { oznaka, urediJedinice } from './jedinice.mjs';
+import { ustanove as ustanoveIzRegistra, mozeBitiVisoko, nadredenaNaIstomWebu, nazivUstanove } from '../../scripts/svijet-crawler/registar.mjs';
+import { jedanPoNazivu, oznaka, urediJedinice } from './jedinice.mjs';
 import { POPIS, SASTAVNICA, svedi } from './pojmovi.mjs';
 
 const [kod, jezik = 'en', ...opcije] = process.argv.slice(2);
 if (!/^[a-z]{2}$/.test(kod ?? '')) { console.error('navedi dvoslovni kod zemlje i jezik, npr. si sl'); process.exit(1); }
 const izlaz = new URL(`./ustanove/${kod}.json`, import.meta.url);
 const postoji = existsSync(izlaz);
-if (postoji && !opcije.includes('--prepisi') && !opcije.includes('--usporedi') && !opcije.includes('--dopuni')) { console.error(`ustanove/${kod}.json vec postoji; --usporedi, --dopuni ili --prepisi`); process.exit(1); }
+if (postoji && !opcije.includes('--prepisi') && !opcije.includes('--usporedi') && !opcije.includes('--dopuni') && !opcije.includes('--nedostupne')) { console.error(`ustanove/${kod}.json vec postoji; --usporedi, --dopuni ili --prepisi`); process.exit(1); }
 
+/** Velika zemlja (Indija ima oko 2400 ustanova) trazi vise istodobnih ustanova; svaka i dalje ceka svoj razmak. */
+const RADNIKA = Number(process.env.RADNIKA ?? 24);
 const proxy = process.env.HTTPS_PROXY && process.env.NODE_USE_ENV_PROXY === '1';
-const fetcher = createFetcher({ delayMs: 600, timeoutMs: 15_000, globalLimit: 24, budgetMs: 3 * 3_600_000, ...(proxy && { resolveHost: async () => [] }) });
+const fetcher = createFetcher({ delayMs: 600, timeoutMs: 15_000, globalLimit: RADNIKA, budgetMs: 6 * 3_600_000, ...(proxy && { resolveHost: async () => [] }) });
 
 /** Registar cesto vodi na englesku podstranicu; pravilnici su na izvornoj naslovnici. */
-const naslovnicaUstanove = (web) => { if (!web) return null; const u = new URL(web); return `${u.protocol}//${u.host.replace(/^(?:en|eng|english)\./, 'www.')}/`; };
-let izostalo = 0;
+const naslovnicaUstanove = (web) => { if (!web) return null; const u = new URL(web); return `https://${u.host.replace(/^(?:en|eng|english)\./, 'www.')}/`; };
 async function izRegistra() {
-  // Registar istu ustanovu zna vratiti na dvije stranice, a drugu preskociti (tako je izostao Beograd). Zato se uz
-  // popis zemlje pita i po rijecima, dok broj razlicitih ustanova ne dosegne broj koji registar sam navodi.
-  const sve = new Map(); let ukupno = Infinity;
-  for (const rijec of ['', 'university', 'faculty', 'school', 'academy', 'institute', 'college', 'center', 'centre', 'high', 'science', 'arts', 'business', 'education', 'national', 'international', 'technical', 'health']) {
-    if (sve.size >= ukupno) break;
-    for (let str = 1; ; str += 1) {
-      const got = await fetcher.get(`https://api.ror.org/v2/organizations?${rijec && `query=${rijec}&`}filter=country.country_code:${kod.toUpperCase()},types:education,status:active&page=${str}`);
-      if (got.kind !== 'dohvaceno') throw new Error(`registar ustanova: ${got.reason ?? got.kind}`);
-      const { number_of_results: broj, items } = JSON.parse(Buffer.from(got.bytes).toString('utf8'));
-      if (!rijec) ukupno = broj;
-      for (const o of items) sve.set(o.id, o);
-      if (!items.length || str * 20 >= broj) break;
-    }
-  }
-  izostalo = ukupno - sve.size;
-  return [...sve.values()].map((o) => ({
-    ror: o.id, naziv: (o.names.find((n) => n.lang === jezik) ?? o.names.find((n) => n.types.includes('ror_display'))).value,
+  const prikaz = (o) => o.names.find((n) => n.types.includes('ror_display')).value;
+  const sve = await ustanoveIzRegistra(kod.toUpperCase()); const poId = new Map(sve.map((o) => [o.id, o]));
+  return sve.filter((o) => mozeBitiVisoko(o) && !nadredenaNaIstomWebu(o, poId)).map((o) => ({
+    // Naziv na japanskom ne daje oznaku od slova a-z, pa se ona ondje slaze iz engleskog naziva u registru.
+    slova: [nazivUstanove(o, jezik.split(',')), prikaz(o)].find((n) => n && oznaka(n).length > 3) ?? new URL(o.links[0]?.value ?? 'https://x/').hostname,
+    ror: o.id, naziv: nazivUstanove(o, jezik.split(',')),
     web: naslovnicaUstanove(o.links.find((l) => l.type === 'website')?.value),
-  }));
+  })).sort((a, b) => a.ror.localeCompare(b.ror));
 }
 
 const STRANICA = 60;
@@ -56,11 +47,13 @@ const DRUSTVENE = /facebook|twitter|instagram|linkedin|youtube|google|(?:^|\.)x\
 /** "Clanice", "Fakulteti", "Faculties": popis sam. Stranica jednog fakulteta: tek na njoj je cesto njegova adresa. */
 const vaznost = (tekst, putanja) => {
   const t = svedi(tekst); const p = svedi(decoded(putanja)).split('/').filter(Boolean).at(-1) ?? '';
-  if (/^(?:\w+ )?(?:fakulteti|clanice|sastavnice|akademije|faculties|schools|colleges|facultades|facultes|fakultaten|wydzialy|fakulty|facolta|dipartimenti|departments)\b/.test(t) || /^(?:fakulteti|clanice|clanove|sastavnice|faculties|org-jedinica|schools)$/.test(p)) return 10;
+  if (/^(?:\w+ )?(?:fakulteti|clanice|sastavnice|akademije|faculties|schools|colleges|facultades|facultes|fakultaten|wydzialy|fakulty|fakulteler|enstituler|faculdades|unidades academicas|facolta|dipartimenti|departments)\b/.test(t) || /^(?:fakulteti|clanice|clanove|sastavnice|faculties|org-jedinica|schools)$/.test(p)) return 10;
   if (tekst.length < 110 && SASTAVNICA.test(t) && !/dekan|godisnj|vijest|izlozb|upis|natjecaj|konkurs|javna rasprava/.test(t)) return 8;
   return POPIS.test(`${t} ${p}`) ? 2 : 0;
 };
 
+/** "Fakulteti i programi" je naslov izbornika; ime tada daje naslov same stranice. */
+const ZBIRNO = /^(?:fakulteti|faculties|programi|programs|programmes)\b/;
 /** Poveznica na fakultet u drugoj zemlji (partner, projekt) nije sastavnica. */
 const strana = (h) => { const tld = h.split('.').at(-1); return ['edu', 'gov', 'mil'].includes(tld) || tld.length === 2 && tld !== kod && !['eu', 'me', 'co', 'io'].includes(tld); };
 
@@ -76,7 +69,7 @@ async function sastavnice(u, reader, tudje) {
     let got = await fetcher.get(url);
     if (got.kind !== 'dohvaceno' && v === 99) {
       const w = new URL(url); const drugi = w.hostname.startsWith('www.') ? goli(w.hostname) : `www.${w.hostname}`;
-      for (const x of [url.replace(/^http:/, 'https:'), url.replace(w.hostname, drugi).replace(/^http:/, 'https:'), `https://${w.hostname}/`, `https://${drugi}/`]) if (got.kind !== 'dohvaceno') got = await fetcher.get(x);
+      for (const x of [url.replace(/^http:/, 'https:'), url.replace(w.hostname, drugi).replace(/^http:/, 'https:'), `https://${drugi}/`, `http://${w.hostname}/`, `http://${drugi}/`]) if (got.kind !== 'dohvaceno') { got = await fetcher.get(x); if (got.kind === 'dohvaceno') u.web = x; }
     }
     if (got.kind !== 'dohvaceno') { if (v === 99) zapreka = got.reason ?? got.kind; continue; }
     stranica += 1;
@@ -90,7 +83,7 @@ async function sastavnice(u, reader, tudje) {
       const x = new URL(cilj); const h = goli(x.hostname);
       if (h !== domacin) {
         // Na stranici jednog fakulteta njegova je adresa cesto ispisana kao gola poveznica, bez naziva.
-        const naziv = SASTAVNICA.test(svedi(text)) && text.length < 120 ? text.trim() : belongsTo(h, domaci) && !naslovnica.has(h) && ime ? ime : null;
+        const naziv = SASTAVNICA.test(svedi(text)) && !ZBIRNO.test(svedi(text)) && text.length < 120 ? text.trim() : belongsTo(h, domaci) && !naslovnica.has(h) && ime ? ime : null;
         if (v === 99) naslovnica.add(h);
         if (!belongsTo(h, domaci) && (strana(h) || belongsTo(h, [...tudje]))) continue;
         // Tudja domena vrijedi samo kad poveznica nosi ime sastavnice; poddomena sveucilista provjerava se naslovom.
@@ -104,8 +97,8 @@ async function sastavnice(u, reader, tudje) {
       if (w && !videno.has(pageKey(cilj)) && !/\.(?:pdf|docx?|jpe?g|png|xlsx?)$/i.test(x.pathname)) { videno.add(pageKey(cilj)); red.push({ url: cilj, v: w, ime: SASTAVNICA.test(svedi(text)) && text.length < 110 ? text.trim() : null }); }
     }
     // Fakultet bez vlastite domene zivi u mapi sveucilista ("/etf"); pretrazivac tada ostaje u toj mapi.
-    const put = new URL(got.url).pathname.split('/').filter(Boolean);
-    if (ime && !vlastita && put.length === 1 && !/\.\w+$/.test(put[0]) && /^(?:\w+ ){0,4}fakultet(?:$| )/.test(svedi(ime)) && svedi(ime).split(' ').length < 8 && !podstranice.some((x) => x.web === got.url || x.naziv === ime)) podstranice.push({ naziv: ime, web: got.url });
+    const put = new URL(got.url).pathname.split('/').filter((x, n) => x && !(n === 1 && /^[a-z]{2}$/.test(x)));
+    if (ime && !vlastita && put.length === 1 && !/\.\w+$/.test(put[0]) && /^(?:\w+ ){0,4}(?:fakultet|fakulta|fakultesi|wydzial|faculdade)(?:$| )/.test(svedi(ime)) && svedi(ime).split(' ').length < 8 && !podstranice.some((x) => x.web === got.url || x.naziv === ime)) podstranice.push({ naziv: ime, web: got.url });
   }
   const potvrdene = podstranice.map(({ naziv, web }) => ({ id: `${u.id}-${oznaka(new URL(web).pathname)}`, naziv, web, podstranica: true }));
   await Promise.all([...kandidati].map(async ([h, k]) => {
@@ -123,17 +116,27 @@ async function sastavnice(u, reader, tudje) {
   return { sastavnice: potvrdene.sort((a, b) => a.id.localeCompare(b.id)), zapreka };
 }
 
+const samoNedostupne = opcije.includes('--nedostupne');
+const poznate = samoNedostupne ? new Map(JSON.parse(readFileSync(izlaz, 'utf8')).ustanove.map((u) => [u.ror, u])) : new Map();
 const popis = (await izRegistra()).filter((u) => u.web);
 const domena = (u) => siteOf(new URL(u.web).hostname.replace(/^www\./, ''));
-const preglednik = createPreglednik();
+const preglednik = createPreglednik({ istodobno: Number(process.env.PREGLEDNIKA ?? 2) });
 const citaci = Array.from({ length: 6 }, () => createReader());
+// Velika zemlja traje satima: uz `TIJEK=<datoteka.jsonl>` prekinut prolaz nastavlja od zadnje gotove ustanove.
+const TIJEK = process.env.TIJEK;
+const napravljeno = new Map(TIJEK && existsSync(TIJEK)
+  ? readFileSync(TIJEK, 'utf8').split('\n').filter((l) => l.endsWith('}')).map((l) => JSON.parse(l)).map((x) => [x.ror, x]) : []);
 let i = 0; const gotovo = [];
-await Promise.all(Array.from({ length: 24 }, async (_, r) => {
+await Promise.all(Array.from({ length: RADNIKA }, async (_, r) => {
   while (i < popis.length) {
-    const mjesto = i++; const u = { ...popis[mjesto], id: `${kod}-${oznaka(popis[mjesto].naziv)}` };
+    const mjesto = i++; const u = { ...popis[mjesto], id: `${kod}-${oznaka(popis[mjesto].slova)}` };
+    const staro = poznate.get(u.ror);
+    if (samoNedostupne && staro && !staro.zapreka) { gotovo[mjesto] = staro; continue; }
+    if (napravljeno.has(u.ror)) { gotovo[mjesto] = napravljeno.get(u.ror); continue; }
     const { sastavnice: s, zapreka } = await sastavnice(u, citaci[r % 6], new Set(popis.filter((x) => x.ror !== u.ror).map(domena))).catch((e) => ({ sastavnice: [], zapreka: String(e.message).slice(0, 100) }));
     // I samo sveuciliste ima pravila (zajednicki pravilnik), pa je uvijek jedna od jedinica.
-    gotovo[mjesto] = { id: u.id, naziv: u.naziv, ror: u.ror, jezici: [...new Set([jezik, 'en'])], ...(zapreka && { zapreka }), sastavnice: [{ id: `${u.id}-sve`, naziv: u.naziv, web: u.web }, ...s] };
+    gotovo[mjesto] = { id: u.id, naziv: u.naziv, ror: u.ror, jezici: [...new Set([...jezik.split(','), 'en'])], ...(zapreka && { zapreka }), sastavnice: [{ id: `${u.id}-sve`, naziv: u.naziv, web: u.web }, ...s] };
+    if (TIJEK) appendFileSync(TIJEK, `${JSON.stringify(gotovo[mjesto])}\n`);
   }
 }));
 citaci.forEach((c) => c.close());
@@ -159,5 +162,5 @@ if (opcije.includes('--usporedi') && postoji) {
   popisano.ustanove = urediJedinice(popisano.ustanove);
   writeFileSync(izlaz, `${JSON.stringify(popisano, null, 1)}\n`);
   console.log(`dodano ${dodano} jedinica`);
-} else writeFileSync(izlaz, `${JSON.stringify({ zemlja: kod.toUpperCase(), izvor: 'ROR (CC0) i stranice ustanova', ...(izostalo > 0 && { izostaloIzRegistra: izostalo }), ustanove: urediJedinice(gotovo) }, null, 1)}\n`);
+} else writeFileSync(izlaz, `${JSON.stringify({ zemlja: kod.toUpperCase(), izvor: 'ROR (CC0) i stranice ustanova', ustanove: urediJedinice(jedanPoNazivu(gotovo)) }, null, 1)}\n`);
 process.exit(0);

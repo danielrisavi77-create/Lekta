@@ -1,0 +1,347 @@
+FPCEUP, Comissão Científica do Mestrado em Psicologia, abril de 2026. 1
+Normas de funcionamento da Dissertação do Mestrado em Psicologia
+Art.º 1.º - Objeto
+1. As Normas de funcionamento da Dissertação do Mestrado em Psicologia
+(MPSI) regem-se pelo disposto no Regulamento do Ciclo de Estudos
+Conducente ao Grau de Mestre em Psicologia da FPCEUP (cf. artigo 9.º do
+Regulamento n.º 441/2022, de 11 de maio, doravante designado de
+Regulamento do MPSI), e visam clarificar o processo de elaboração,
+apresentação e defesa pública de Dissertação numa das áreas de
+especialização em que este ciclo de estudos se estrutura, nomeadamente:
+Psicologia Clínica e da Saúde, Psicologia da Educação e do Desenvolvimento
+Humano, Psicologia da Justiça e da Desviância, e Psicologia das
+Organizações, Social e do Trabalho.
+2. No âmbito da unidade curricular (UC) Dissertação, integrada nos 3.º e 4.º
+semestres da estrutura curricular do MPSI (cf. Despacho nº 6511/2021, de 2 de
+julho), o trabalho a realizar pelo/a estudante tem como objetivos propiciar o
+contacto direto com a investigação em Psicologia desenvolvida nas áreas de
+investigação ativas na FPCEUP e consequente demonstração da aquisição
+dos conhecimentos e capacidades fundamentais elencados no artigo 4.º do
+Regulamento do MPSI.
+Art.º 2.º - Requisitos de acesso à Dissertação
+Para a inscrição na UC Dissertação é necessário ter obtido aprovação na UC
+Seminário de Projeto, do 2º semestre curricular, cumprindo o estabelecido no
+nos números 2 e 3 do artigo 11.º do Regulamento do MPSI.
+Art.º 3.º - Orientação da Dissertação
+1. O trabalho desenvolvido na UC Dissertação, é orientado de acordo com os
+números 1 e 2 do artigo 12.º do Regulamento MPSI.
+2. A nomeação do/a orientador/a e eventual coorientador/a é feita segundo
+procedimentos definidos pelos órgãos de gestão competentes, nos termos do
+número 3 do mesmo artigo.
+3. O procedimento de atribuição de orientações, após auscultação alargada
+do corpo docente e discente do MPSI, é definido da seguinte forma:
+a) É apurada e divulgada a lista de orientadores disponíveis para o ano
+letivo em questão, procurando-se que as vagas de orientação de cada
+docente sejam equitativas (tendo em conta os compromissos de
+orientação de cada docente nos diversos segundos ciclos de estudos
+com participação formal da FPCEUP);
+
+FPCEUP, Comissão Científica do Mestrado em Psicologia, abril de 2026. 2
+b) Os/as estudantes são auscultados de modo a exprimir as suas
+preferências quanto ao/à orientador/a (ordenando a sua preferência
+por várias opções de orientação em formulário próprio);
+c) As orientações são atribuídas mediante a posição de ordem que os/as
+estudantes ocuparem numa lista seriada. A pontuação na
+denominada lista seriada resultará do somatório das classificações das
+seis UC do 1º semestre do MPSI, multiplicado pelos respetivos ECTS, a
+dividir por 30 (total de ECTS do 1º semestre). A fórmula exata de cálculo
+desta pontuação é apresentada abaixo:
+𝑃𝑜𝑛𝑡𝑢𝑎çã𝑜 𝐿𝑖𝑠𝑡𝑎 𝑆𝑒𝑟𝑖𝑎𝑑𝑎 = ∑ (𝐶𝑙𝑎𝑠𝑠𝑖𝑓𝑖𝑐𝑎çã𝑜_𝑈𝐶𝑖 × 𝐸𝐶𝑇𝑆_𝑈𝐶𝑖)6
+𝑖=1
+30
+d) Existindo empates (i.e., estudantes com a mesma posição na lista
+seriada que indiquem preferência pela mesma vaga de orientação), o
+desempate será por feito por decisão da Comissão Científica (CC),
+considerando parecer do/a docente em questão.
+4. Nos termos do regulamento MPSI, a CC do MPSI reserva-se o direito de
+atuação na atribuição de orientações de forma diversa do procedimento
+estabelecido no ponto 3., sempre que tal se afigure necessário para garantir
+bom funcionamento do ciclo de estudos.
+Art.º 4.º - Elaboração da Dissertação
+1. A Dissertação deverá assumir uma natureza científica e constituir um
+contributo original, conforme determina a alínea c) do número 3 do artigo 9.º
+do Regulamento do MPSI.
+2. O formato da Dissertação obedece ao estipulado no número 3 do artigo
+13.º do Regulamento do MPSI, nomeadamente:
+a) Deve aproximar-se de um artigo publicável numa revista científica com
+revisão de pares e deve estar organizada de acordo com as regras da
+redação científica, tomando como referência as normas de estilo da APA
+que estiverem em vigor;
+b) Deve ter entre 7000 a 10000 palavras (1.5 espaços de entrelinhamento
+e letra Arial ou Times New Roman de tamanho 12), excluindo resumos,
+referências bibliográficas e eventuais materiais suplementares;
+c) Excecionalmente, poderá conter um número superior de palavras,
+mediante parecer favorável do/a orientador/a e da Comissão Científica,
+devendo o pedido ser submetido até 10 dias úteis antes do prazo
+estipulado, pelos órgãos de gestão competentes, para a submissão da
+Dissertação;
+d) Pode ser apresentada em língua portuguesa ou outra de reconhecida
+divulgação na comunidade científica nacional e internacional, desde
+que com parecer favorável do/a orientador/a.
+
+FPCEUP, Comissão Científica do Mestrado em Psicologia, abril de 2026. 3
+3. A Dissertação deverá conter um resumo escrito em Português e,
+adicionalmente, em Inglês (ou, desde que com parecer favorável do/a
+orientador/a, numa outra língua de reconhecida divulgação na comunidade
+científica).
+4. A elaboração e formatação da Dissertação deve obedecer ao estipulado
+no “Anexo às Normas de Funcionamento da Dissertação do Mestrado em
+Psicologia”, presente no final deste documento.
+5. A utilização de ferramentas de Inteligência Artificial (ou afins) nos trabalhos
+de Dissertação do MPSI é permitida, desde que seja garantido que as ideias,
+a análise, a interpretação dos resultados, a elaboração científica e a
+redação inicial da Dissertação sejam integralmente da responsabilidade
+do/a autor/a. É obrigatória a declaração das ferramentas utilizadas e qual o
+objetivo do seu uso no âmbito da Dissertação, nos termos especificados na
+secção relativa a “Avisos Legais” do “Anexo às Normas de Funcionamento da
+Dissertação do Mestrado em Psicologia”, presente no final deste documento.
+Art.º 5.º - Entrega da Dissertação
+1. A entrega da Dissertação é realizada exclusivamente em suporte digital e
+nos termos do disposto no mencionado artigo 13.º do Regulamento do MPSI.
+2. Os prazos-limite para a entrega da Dissertação são definidos anualmente
+pelo Conselho Pedagógico.
+3. No caso de incumprimento dos prazos referidos no número 2 deste artigo,
+o/a estudante poderá ainda aceder a uma época especial de conclusão de
+ciclo de estudos, para o que deverá entregar a Dissertação na data que for
+estabelecida pelo Conselho Pedagógico.
+4. Em caso de incumprimento dos prazos referidos nos dois números anteriores
+ou de reprovação, aplica-se o disposto nos números 6 e posteriores do artigo
+16.º do Regulamento do MPSI, mantendo-se o vínculo de orientação pré-
+estabelecido, exceto por razões devidamente justificadas.
+5. A entrega da Dissertação é efetuada nos Serviços Administrativos, através
+de plataforma disponível para esse efeito no sistema de informação da
+FPCEUP (SIGARRA), sendo obrigatoriamente instruída com o parecer do/a
+orientador/a.
+6. O acesso a época especial de conclusão de ciclo de estudos implica o
+pagamento de taxa de inscrição em vigor, de acordo com o estabelecido
+na Tabela de Taxas e Emolumentos da Universidade do Porto.
+Art.º 6.º - Provas públicas
+
+FPCEUP, Comissão Científica do Mestrado em Psicologia, abril de 2026. 4
+1. Os prazos para a realização das provas públicas são os estabelecidos nos
+números 2 e 3 do artigo 15.º do Regulamento do MPSI.
+2. As provas só poderão ter lugar estando garantido o aproveitamento do/a
+estudante a todas as CE do MPSI, ainda que possa estar pendente a
+publicação de classificações.
+Art.º 7.º - Composição do Júri
+1. O Júri para apreciação e discussão pública da Dissertação é constituído de
+acordo com o estabelecido no artigo 14.º do Regulamento do MPSI.
+2. O Júri deverá ser constituído por:
+a) Diretor/a do MPSI, que preside, podendo este/a delegar essa função
+num/a professor/a da Faculdade, da área científica da dissertação;
+b) Um professor/a, investigador/a doutorado/a, ou especialista de mérito
+reconhecido no domínio em que se insere a, nos termos do disposto na
+alínea b) do ponto 2 do artigo 14.º do Regulamento do MPSI;
+c) O/a orientador/a ou, quando exista, o/a coorientador/a, sendo que
+apenas um/a poderá fazer parte integrante do júri.
+3. Em casos justificados, o júri poderá integrar até mais dois/duas
+professores/as e/ou investigadores/as doutorados/as da FPCEUP, não
+podendo, contudo, exceder os cinco elementos.
+Art.º 8.º - Regras das Provas Públicas
+1. O ato público de defesa da Dissertação não poderá ultrapassar os 90
+minutos, iniciando-se com uma apresentação do trabalho pelo/a estudante
+com a duração máxima de 20 minutos, conforme determina o número 2 do
+artigo 16.º do Regulamento do MPSI.
+2. Sem prejuízo do número 4 do artigo 16.º do Regulamento do MPSI, que
+determina que compete ao/à presidente do júri estabelecer a ordem e
+duração de cada uma das intervenções, recomenda-se que:
+a) O/A arguente principal disponha de até 15 minutos para apreciar o
+trabalho e colocar questões, sendo que o/a estudante terá igual tempo
+para responder ao/à arguente (conforme número 3 do Art.º 16.º do
+Regulamento do MPSI);
+b) O tempo restante fique reservado para a intervenção dos/das demais
+elementos do júri e resposta do/da candidato/a
+3. Nos demais aspetos, observa-se o estipulado no artigo 16.º do Regulamento
+do MPSI.
+Art.º 9.º - Classificação final e Avaliação
+
+FPCEUP, Comissão Científica do Mestrado em Psicologia, abril de 2026. 5
+1. A deliberação do júri relativa à aprovação ou não aprovação é tomada
+por maioria dos membros que o constituem, através de votação nominal
+justificada, não sendo permitidas abstenções, em conformidade com o
+número 5 do artigo 14.º do Regulamento do MPSI.
+2. A classificação final da Dissertação é atribuída na escala numérica inteira
+de 0 a 20 e resulta da média aritmética simples, arredondada à unidade, das
+classificações atribuídas, individualmente, por cada membro do júri, em
+conformidade com o expresso no número 5 do artigo 16.º do Regulamento
+do MPSI, e em observação dos seguintes critérios de avaliação:
+a) Revisão da literatura – clareza, organização e qualidade da escrita;
+b) Explicitação dos objetivos da investigação;
+c) Fundamentação dos objetivos da investigação na revisão da literatura
+efetuada;
+d) Argumentação da relevância do trabalho a realizar a partir da revisão
+da literatura efetuada;
+e) Método – explicitação e adequação das opções metodológicas,
+incluindo as relativas ao tratamento/análise de dados;
+f) Apresentação dos resultados;
+g) Discussão fundamentada dos resultados;
+h) Conclusões que sustentam um raciocínio próprio e solidez científica;
+i) Utilização adequada, seletiva e concordante com as normas da APA,
+das referências bibliográficas;
+j) Prestação oral.
+3. Dada a especificidade da UC Dissertação, não há lugar a melhoria de
+classificação, conforme disposto na alínea a) do ponto 4 do artigo 17º do
+Regulamento Geral para Avaliação dos discentes de primeiros ciclos, de
+ciclos de estudos integrados de mestrado e de segundos ciclos da UP
+(Despacho n.º 1535/2018, de 13 de fevereiro).
+Art.º 10.º - Disposição Transitória e Situações Omissas
+Em virtude da adequação do Mestrado Integrado em Psicologia ao Decreto-
+Lei nº 65/2018, de 16 de agosto, e criação do subsequente do Ciclo de Estudos
+Conducente ao Grau de Mestre em Psicologia da FPCEUP (Despacho nº
+6511/2021, de 2 de julho), as situações não consideradas nas Normas de
+Funcionamento da Dissertação do MPSI serão analisadas casuisticamente
+pelos órgãos competentes da FPCEUP, observando o disposto no Despacho
+nº GR.01/02/2021, de 8 de fevereiro.
+
+FPCEUP, Comissão Científica do Mestrado em Psicologia, abril de 2026. 6
+Anexo às Normas de Funcionamento da Dissertação do Mestrado em
+Psicologia
+As normas que a seguir se apresentam destinam-se a ser consideradas
+pelos/as candidatos/as ao Grau de Mestre em Psicologia nas áreas de
+especialização em Psicologia Clínica e da Saúde, Psicologia da Educação
+e do Desenvolvimento Humano, Psicologia da Justiça e da Desviância, e
+Psicologia das Organizações, Social e do Trabalho, conferido pela
+Faculdade de Psicologia e de Ciências da Educação da Universidade do
+Porto. Regulam a elaboração e apresentação das respetivas Dissertações,
+, pretendendo-se, por um lado, facilitar o trabalho dos/das estudantes e,
+por outro, criar uma certa padronização na apresentação desses
+trabalhos.
+As regras de utilização da capa de dissertações de mestrado da UP
+podem ser consultadas no “Manual de Imagem da UP”, nomeadamente:
+https://manualdeimagem.up.pt
+Os modelos para a elaboração das dissertações de mestrado estão
+acessíveis no sítio do Serviço de Comunicação e Imagem da FPCEUP.
+Na capa da dissertação, no campo “área de especialização” deve ser
+indicado apenas “Psicologia”, pois aqui se considera uma classificação geral
+das áreas científicas. A menção à área de mestrado específica deve ser feita
+noutro local, nomeadamente na folha de rosto, cujo modelo faz parte deste
+Anexo.
+
+FPCEUP, Comissão Científica do Mestrado em Psicologia, abril de 2026. 7
+(8) Anexos
+(se aplicável, não
+podendo incluir-se
+materiais cujos
+direitos de autor
+e/ou comerciais
+não são do
+próprio)
+(7) Referências
+(6) Corpo do Texto
+Corpo principal da
+dissertação,
+sugerindo-se como
+organização:
+Introdução
+Método
+Resultados
+Discussão
+I. ANEXO ÀS NORMAS PARA ELABORAÇÃO E APRESENTAÇÃO
+DA DISSERTAÇÃO
+1. Organização da Dissertação
+Notas:
+- os resultados podem ser apresentados e discutidos na mesma secção
+- dissertações com a tipologia de um ensaio teórico podem não conter uma secção de
+Método
+- quando o trabalho conducente à dissertação tenha sido realizado no âmbito de projetos
+financiados, é obrigatória a menção expressa à(s) entidade(s) financiadoras na
+dissertação, assim como nas publicações que dela derivarem.
+2. Formatação e apresentação
+O/a estudante deve tomar como referência as normas APA, quer nos seus elementos
+gerais, quer no que se refere à publicação de teses (ver Manual de Publicação da
+APA – 7.ª Edição1), exceto nos seguintes aspetos:
+- nas margens das páginas, devendo respeitar-se uma margem de 2.5 cm em
+todos os lados;
+1 A 7.ª Edição do Manual de Publicação da APA está disponível no catálogo da Biblioteca da FPCEUP.
+(5) Resumo
+Em português e
+inglês, por essa
+ordem, não devendo
+ultrapassar 250
+palavras em cada
+um dos resumos
+(4) Agradecimentos
+Opcional
+(2) Página de rosto
+Deve seguir-se o
+modelo constante
+deste anexo (cf.
+adiante), respeitando
+os conteúdos, sua
+localização e
+dimensão
+(1) Capa
+Indicação de ano
+Título (10-12 palavras)
+Autor
+Faculdade e Ciclo de
+Estudos, conforme
+modelo disponível no
+SCI
+(3) Avisos legais
+Deve seguir-se o
+modelo constante
+deste anexo (cf.
+adiante)
+
+FPCEUP, Comissão Científica do Mestrado em Psicologia, abril de 2026. 8
+- nos títulos de secções/capítulos (centrado, em negrito), deixar duas linhas de
+espaço antes e uma linha após;
+- na numeração das páginas, efetuada no canto inferior do lado direito, sendo
+numeração romana minúscula nas páginas preliminares e em algarismos
+arábicos a começar na introdução até ao final dos anexos;
+- no entrelinhamento, devendo respeitar-se um espaçamento de 1.5, exceto
+em legendas, textos contidos em quadros ou figuras, notas de pé-de-página,
+notas de quadros/figuras e citações longas (i.e., destacadas do corpo do
+texto), em que pode adotar-se um entrelinhamento de um espaço;
+- no alinhamento do texto, que deverá alinhar-se simultaneamente à esquerda
+e direita (isto, é, “justificado”);
+- no tipo e tamanho da letra, devendo adotar-se letra Arial ou Times New
+Roman (tamanho 12), exceto em legendas, textos contidos em quadros ou
+figuras, notas de pé-de-página, notas de quadros/figuras e citações longas
+(i.e., destacadas do corpo do texto), em que pode adotar-se um tamanho
+de letra menor (10).
+
+FPCEUP, Comissão Científica do Mestrado em Psicologia, abril de 2026. 9
+MODELO DA FOLHA DE ROSTO
+
+10
+Universidade do Porto
+Faculdade de Psicologia e de Ciências da Educação
+TÍTULO
+LETRAS MAIUSCULAS, CENTRADO E EM NEGRITO
+Nome do/da estudante
+Mês ano
+Dissertação apresentada no Mestrado em Psicologia, [mencionar a área de
+especialização], Faculdade de Psicologia e de Ciências da Educação da
+Universidade do Porto, orientada pelo/a Professor/a Doutor/a Nome do/a
+orientador/a (FPCEUP).
+
+11
+MODELO DE AVISOS LEGAIS
+Adaptar o modelo apresentado na página seguinte selecionando a
+declaração adequada quanto ao uso de ferramentas de Inteligência
+Artificial e substituindo o texto entre parêntesis retos pela descrição pedida.
+
+12
+AVISOS LEGAIS
+O conteúdo desta dissertação reflete as perspetivas, o trabalho e as interpretações do/da
+autor/a no momento da sua entrega. Esta dissertação pode conter incorreções, tanto
+concetuais como metodológicas, que podem ter sido identificadas em momento posterior ao
+da sua entrega. Por conseguinte, qualquer utilização dos seus conteúdos deve ser exercida
+com cautela.
+Ao entregar esta dissertação, o/a autor/a declara que a mesma é resultante do seu próprio
+trabalho, contém contributos originais e são reconhecidas todas as fontes utilizadas,
+encontrando-se tais fontes devidamente citadas no corpo do texto e identificadas na secção de
+referências. O/A autor/a declara, ainda, que não divulga na presente dissertação quaisquer
+conteúdos cuja reprodução esteja vedada por direitos de autor ou de propriedade industrial.
+O/A autor/a declara que não recorreu a ferramentas de Inteligência Artificial durante o
+processo de elaboração deste trabalho.
+OU
+Sem prejuízo do disposto anteriormente, o/a autor/a declara que recorreu a ferramentas de
+Inteligência Artificial durante o processo de elaboração deste trabalho. Em particular,
+utilizou-se [listar ferramentas, e.g., ChatGPT] para [identificar objetivo do uso para cada
+ferramenta utilizada, e.g., apoio na tradução e estruturação do texto]. O recurso a estas
+ferramentas limitou-se aos usos descritos, mantendo-se as ideias, a análise, a interpretação
+dos resultados, a elaboração científica e a redação inicial da Dissertação integralmente da
+responsabilidade do/a autor/a.

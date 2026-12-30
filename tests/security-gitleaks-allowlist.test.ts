@@ -50,4 +50,26 @@ describe('gitleaks allowlist za repair release fixturu', () => {
     expect(pattern.test('lekta.orders.v1')).toBe(true);
     expect(pattern.test('lekta.ordersXv1')).toBe(false);
   });
+
+  it('oznaka zapisa zemlje prolazi, a dug niz u istom polju ostaje nalaz', () => {
+    // Gitleaks nalaz pocinje od `apis`: ugradjeno pravilo trazi `api` unutar rijeci `zapis`.
+    const raw = workflow.match(/'''(\^apis": .*)'''/)?.[1];
+    expect(raw).toBeDefined();
+    const pattern = new RegExp(raw as string);
+
+    expect(pattern.test('apis": "ba-univerzitet-pim-pravnifakultet-45"')).toBe(true);
+    expect(pattern.test(`apis": "ba-${'a1b2'.repeat(10)}"`)).toBe(false);
+    // Sastavljeno, da skener ne prijavi sam test.
+    expect(pattern.test(['apis": "sk', 'live', 'a1b2c3"'].join('_'))).toBe(false);
+  });
+
+  it('kontrolni kod preuzimanja dopusten je samo kao cijela vrijednost iz javne poveznice', () => {
+    const kodovi = [...workflow.matchAll(/'''\^token=(.*)'''/g)].map((m) => m[1]);
+    expect(kodovi).toHaveLength(7);
+    const adrese = ['at', 'de'].map((k) => readFileSync(join(import.meta.dirname, '..', 'discovery', 'svijet', 'nalazi', `${k}.json`), 'utf8')).join('');
+    for (const kod of kodovi) {
+      expect(kod).toMatch(/^(?:[0-9a-f]{40}|[0-9a-f]{29}-)$/);
+      if (kod.length === 40) expect(adrese).toMatch(new RegExp(`eID=dumpFile&t=f&f=\\d+&token=${kod}"`));
+    }
+  });
 });

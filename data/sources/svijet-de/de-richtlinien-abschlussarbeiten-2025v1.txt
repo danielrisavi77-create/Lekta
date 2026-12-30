@@ -1,0 +1,179 @@
+Richtlinien für Abschlussarbeiten am Institut für Luftfahrtsysteme (ILS) Seite 1
+Institut für Luftfahrtsysteme
+Richtlinien für Abschlussarbeiten am Institut für Luftfahrtsysteme (ILS)
+Diese Richtlinien regeln die Anfertigung von Abschlussarbeiten am ILS
+• Abschlussarbeiten können entweder intern (nur am ILS / mit anderen
+Instituten) oder in Zusammenarbeit mit einem externen Partner (externe
+Arbeit) erstellt werden.
+• Das ILS stellt für die Arbeit mindestens einem festen Betreuenden zur
+Verfügung. Dieser ermöglicht einen Zwischenvortrag und führt Reviews der
+Arbeit in verschiedenen Phasen durch: z.B. Gliederung, Stichpunktfassung
+und Entwurf.
+• Bei Bedarf sind technische Unterstützung, Zugang zum Labor und Zugang
+zur Literaturdatenbank verfügbar.
+Allgemeine Richtlinien
+• Sowohl interne als auch externe Abschlussarbeiten werden in der
+Institutsbibliothek hinterlegt, Institutsangehörige können diese einsehen.
+• Jede Arbeit wird nach dem ILS-Bewertungsschema (siehe Anhang A)
+bewertet.
+• Die Arbeit kann auf Deutsch oder Englisch verfasst werden. In beiden
+Sprachen gelten gleiche Qualitätsstandards.
+• Die jeweilige Prüfungsordnung ist zu beachten. Studierende sind selbst für
+die Einhaltung verantwortlich.
+• Die reguläre Bearbeitungszeit einer Bachelorarbeit beträgt 4 Monate, für
+Masterarbeiten 6 Monate. Der Umfang wird gemeinsam mit dem
+Betreuenden passend zur Prüfungsordnung abgestimmt.
+• Es gibt keine Mindest- oder Maximalanzahl an Seiten für die Ausarbeitung,
+sondern es gilt: Alles Wesentliche sollte enthalten und auch für fachfremde
+Personen gut nachvollziehbar sein. Die Ausarbeitung soll präzise und
+sachlich, aber vollständig sein.
+• Generative KI (unter anderem ChatGPT): Die Benutzung generativer KI (und
+anderer Generatoren) ist grundsätzlich erlaubt, solange Sie dem Zweck
+eines besseren Ergebnisses dienen. Dies umfasst unter anderem Text- und
+Rechtschreibkorrektur. Vollständig generierte Inhalte müssen deutlich als
+solche gekennzeichnet werden. Die Verantwortung der Inhalte obliegt
+weiterhin dem Studierenden.
+Prof. Björn Annighöfer
+Prof. Zamira Daw
+Pfaffenwaldring 27
+70569 Stuttgart
+T 0711 685-67065
+www.ils.uni-stuttgart.de
+Aktenzeichen
+ILS-THESIS-RULES-2026
+28.05.2026
+
+Richtlinien für Abschlussarbeiten am Institut für Luftfahrtsysteme (ILS) Seite 2
+Institut für Luftfahrtsysteme
+Externe Arbeiten
+• Das ILS betreut externe Abschlussarbeiten, die thematisch passen und
+einen Mehrwert bieten, wie z. B. Aufbau neuer Kompetenzen, Entwicklung
+neuer Software oder wissenschaftliche Publikationen.
+• Es gilt der Fakultätsbeschluss [1] zu Geheimhaltungsvereinbarungen.
+• Sperrvermerke sind nur in gut begründeten Ausnahmefällen auf maximal
+12 Monate begrenzt möglich (Anhang C).
+• Die Bewertung der Arbeit kann durch externe Betreuende unterstützt
+werden, die Notenvergabe erfolgt in jedem Fall durch das ILS.
+Formale Richtlinien
+Am Ende der Arbeit müssen Studierende folgendes einreichen:
+• Zwei gedruckte und gebundene Exemplare der Ausarbeitung.
+• Die Arbeit muss den formalen ILS-Vorgaben (Anhang B) entsprechen.
+• Alle Daten, die zur Nachvollziehbarkeit, Reproduktion und effizienten
+Fortführung der Ergebnisse erforderlich sind, müssen per USB-Stick oder
+über eine Online-Plattform, z.B. ILS-Gitlab[2] dem Betreuenden übergeben
+werden. Dies umfasst unter anderem Ausarbeitungsquelltexte (d.h. Latex-
+Source oder Word-Dokument), Grafiken, Softwarequelltexte, Build-Skripte,
+Messdaten, PDF-Version der Arbeit und relevante Literaturquellen sowie
+gespeicherte Online-Quellen. Intellectual property und geheime Daten bei
+externen Arbeiten müssen natürlich nicht abgelegt werden.
+• Ein öffentlicher Abschlussvortrag von 20 Minuten mit anschließender
+Fragerunde an der Universität.
+• Ein A3-Poster als PDF, das die relevanten Ergebnisse der Arbeit
+zusammenfasst und auf der ILS-Webseite veröffentlicht wird.
+Ablauf
+1. Finden eines Themas und Betreuenden am ILS.
+2. Ausfüllen des entsprechenden Anmeldeformulars für Bachelor- oder
+Masterarbeit aus Campus und Zusendung an den Betreuenden. Dieser legt
+die Anmeldung dem Prüfenden vor.
+3. Anmeldung der Abschlussarbeit beim Prüfungsamt mit dem
+unterzeichneten Formular.
+4. Durchführung der Abschlussarbeit, währenddessen:
+1. Nach Absprache mit dem Betreuenden:
+Zwischenvortrag nach Erreichen von ca. 1/3 der Arbeitszeit.
+2. Abstimmung der Gliederung der schriftlichen Ausarbeitung mit
+Betreuendem.
+3. Abstimmung der Inhalte der schriftlichen Ausarbeitung mit
+Betreuendem.
+5. Abgabe der des Bewertungsexemplars.
+6. Bewertung und Anfertigung des Korrekturexemplars (Kommentierte PDF)
+durch Prüfer und Betreuenden.
+7. Anfertigung der finalen Version und Durchführung des Abschlussvortrags.
+8. Bewertung der Arbeit durch Prüfer und Betreuenden und Aushändigung
+der Bewertung.
+
+Richtlinien für Abschlussarbeiten am Institut für Luftfahrtsysteme (ILS) Seite 3
+Institut für Luftfahrtsysteme
+Anhang A: Bewertungsschema
+
+Richtlinien für Abschlussarbeiten am Institut für Luftfahrtsysteme (ILS) Seite 4
+Institut für Luftfahrtsysteme
+Anhang B: Formelle Anforderungen an die
+Druckversion
+Erforderliche Elemente:
+Eine Abschlussarbeit muss die folgenden Elemente enthalten:
+• Deckblatt mit Titel
+• Optional: Sperrvermerk maximal 1 Jahr
+(bei externer Masterarbeit)
+• Selbständigkeitserklärung
+• Nutzungsrechterklärung
+• Offizielle Aufgabenstellung (vom Betreuenden genehmigt)
+• Kurzzusammenfassung: Etwa eine halbe Seite, sowohl in Deutsch als auch
+in Englisch. Diese sollte einen umfassenden Überblick über die Arbeit bieten,
+nicht nur die Aufgabenstellung. Zusätzlich kann eine Zusammenfassung in
+der jeweiligen Landessprache hinzugefügt werden.
+• Inhaltsverzeichnis
+• Sofern notwendig und sinnvoll:
+Abbildungs-, Tabellen-, Symbol-, Abkürzungsverzeichnis
+• Generelle Gliederung:
+◦ Einleitung
+Die Einleitung liefert den Hintergrund und die Motivation für das
+Thema. Sie diskutiert bisherige Veröffentlichungen (State-of-the-Art!),
+die mit dem Thema in Beziehung stehen. Die Einleitung soll eine
+Kapitelübersicht beinhalten. Hier soll in wenigen Sätzen zu jedem
+Kapitel ein Überblick über das im jeweiligen Kapitel abgehandelte
+Themengebiet gegeben werden.
+◦ Hauptteil (ggf mehrere Kapitel)
+Zu Beginn eines jeden Kapitels soll eine kurze Zusammenfassung
+(einige wenige Sätze) des jeweiligen Kapitels stehen, um dem
+interessierten Leser die Möglichkeit zu geben, sich in wenigen Minuten
+einen Überblick über den Inhalt des Kapitels zu verschaffen.
+◦ Diskussion
+Eine Einordnung der Ergebnisse in einen höheren Kontext.
+Schlussfolgerungen, die über das bisher gesagte hinaus gehen.
+◦ Zusammenfassung und Ausblick:
+Eine knappe Zusammenfassung der wichtigsten Sachverhalte und
+Ergebnisse mit einem Ausblick auf möglicherweise offene
+Arbeitspunkte.
+• Literaturverzeichnis
+• Sofern notwendig und sinnvoll:
+Anhang
+
+Richtlinien für Abschlussarbeiten am Institut für Luftfahrtsysteme (ILS) Seite 5
+Institut für Luftfahrtsysteme
+Formatierungsvorgaben:
+• Das ILS stellt Vorlagen für Word und LaTeX. Die darin vorgegebene
+Formatierung ist einzuhalten, d.h.:
+◦ Format: A4
+◦ Druck: Doppelseitig
+◦ Seitenränder: 2,5cm links, 2,5cm rechts, 2,5cm oben und 2cm unten.
+◦ Schrift: Serifen-Schriftart, Größe 11pt, einfacher Zeilenabstand.
+◦ Textausrichtung: Blocksatz ohne Absatzeinrückungen.
+◦ Zitierweise: Bei Büchern wird zusätzlich die Seitenzahl angegeben. Bei
+Online-Quellen das Datum des Besuchs. Beispiel: „Direktes Zitat“ [1]
+oder Indirektes Zitat [2]. Siehe dazu IEEE [3].
+◦ Grafiken: Vorzugsweise Vektorbilder mit Beschriftungen in regulärer
+Textgröße.
+◦ Fußzeilen: Außen sollte die Seitenzahl stehen.
+◦ Kopfzeilen: Auf geraden Seiten steht links die Kapitelüberschrift; auf
+ungeraden Seiten steht rechts die Unterkapitelüberschrift.
+◦ Tabellen bekommen Überschriften.
+◦ Abbildungen: Unter jeder Abbildung muss eine Bildlegende stehen.
+◦ Jede Tabelle und Abbildung muss im Text referenziert werden.
+• Bindung: Die Arbeit muss eine transparente Schutzfolie auf der
+Vorderseite, einen weißen Karton auf der Rückseite und einen schwarzen
+Buchrücken haben. Akzeptiert werden Heiß- oder Kaltleimbindungen.
+Anhang C: Sperrvermerk
+Standard-Sperrvermerk der Universität Stuttgart [4] ist – falls erforderlich – zu
+verwenden. Abweichend vom Muster ist eine Sperrfrist von maximal 1 Jahr
+ausschließlich für Masterarbeiten zulässig. Für Bachelorarbeiten ist keine Sperrfrist
+zulässig [1].
+Anhang D: Referenzen
+[1] https://www.uni-stuttgart.de/studium/studienangebot_assets/luft-und-
+raumfahrttechnik/dokumente/Verfahrensordnungen/Allgemein/Verfahrensregelun
+gen_4_2014.pdf
+[2] https://gitlab.teaching.ils.uni-stuttgart.de
+[3] http://journals.ieeeauthorcenter.ieee.org/wp-
+content/uploads/sites/7/IEEE_Reference_Guide.pdf
+[4] https://www.f05.uni-stuttgart.de/informatik/dokumente-
+intern/Vertraege/Vertrag-
+Abschlussarbeit/Fakultativ/Sperrvermerk_Ext_Studienarbeiten.pdf

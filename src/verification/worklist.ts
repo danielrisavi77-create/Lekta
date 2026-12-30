@@ -20,21 +20,26 @@ import { computePublishedRules } from './published-rules';
  *
  * Semantika brojeva je namjerno drugacija od coverage matrice i to je tocno:
  *   - coverage `scored` broji SAMO strojno provjerljiva pravila (nazivnik omjera),
- *   - ovdje `scored` broji SVA bodovana pravila, jer ih covjek sva mora proci.
+ *   - ovdje `scored` broji SVA bodovana pravila, jer sva moraju biti pojedinacno potvrdena.
  * Razlika (danas 73: citation-style, required-sections, reference-count) nije nepomirena, nego
  * dvije populacije; vidi `scoredNonMachineCheckable` u coverage-report.ts.
  */
 
-/** Oznaka masovnog odobrenja; takvo pravilo boduje, ali ga covjek jos nije pojedinacno vidio. */
+/** Oznaka masovnog odobrenja; takvo pravilo boduje, ali jos nije pojedinacno provjereno protiv izvora. */
 export const BULK_APPROVAL = 'owner-bulk-approval';
+
+/** Pravilo je po izricitom nalogu vlasnika provjerio agent; nikad se ne broji kao ljudska potvrda. */
+export const AGENT_ORDER = 'agent-owner-order';
 
 export interface WorklistRow {
   profileId: string;
-  /** Bodovana pravila odobrena masovno (cekaju ljudski audit). */
+  /** Bodovana pravila odobrena masovno (cekaju pojedinacnu provjeru). */
   bulk: number;
   /** Bodovana pravila koja je covjek pojedinacno potvrdio. */
   human: number;
-  /** Sva bodovana pravila (bulk + human + eventualno bez verifiedBy). */
+  /** Bodovana pravila koja je po nalogu vlasnika provjerio agent, a ne covjek. */
+  agent: number;
+  /** Sva bodovana pravila (bulk + human + agent + eventualno bez verifiedBy). */
   scored: number;
   /** Pravila oborena u ponovnu provjeru (ne boduju se dok se ne isprave). */
   recheck: number;
@@ -45,6 +50,7 @@ export interface WorklistTotals {
   scoredTotal: number;
   human: number;
   bulk: number;
+  agent: number;
   recheck: number;
   dossiersWritten: number;
 }
@@ -81,11 +87,11 @@ function renderDossier(
   out.push(`# Verifikacijski dosje: ${profileId}`);
   out.push('');
   out.push(
-    'Covjek potvrdjuje, AI ne proglasava verified. Otvori PDF snapshot na lokatoru (sourcePage), provjeri VRIJEDNOST protiv DOSLOVNOG citata, pa postavi verifiedBy=svoje ime (i po zelji reviewedBy).',
+    'Potvrdjuje agent (odluka vlasnika 27. 12. 2026.). Citat mora DOSLOVNO stajati u snapshotu, a VRIJEDNOST slijediti iz njega; verifiedBy istinito kaze tko je provjerio.',
   );
   out.push('');
   out.push(
-    `Scored ukupno: ${scored.length}. Vec ljudski potvrdjeno: ${human.length}. Za audit (bulk): ${bulk.length}. Needs-recheck: ${recheck.length}.`,
+    `Scored ukupno: ${scored.length}. Potvrdio covjek: ${human.length}. Za audit (bulk): ${bulk.length}. Needs-recheck: ${recheck.length}.`,
   );
   out.push('');
 
@@ -119,15 +125,15 @@ function renderDossier(
 
 function renderIndex(rows: WorklistRow[], totals: WorklistTotals, orphans: string[]): string {
   const idx: string[] = [];
-  idx.push('# Verifikacijski worklist (ljudski pass)');
+  idx.push('# Verifikacijski worklist');
   idx.push('');
   idx.push(
-    'Audit masovno odobrenih (owner-bulk-approval) scored pravila. Otvori dosje profila, provjeri svako pravilo protiv izvora na lokatoru, pa u konzoli/rucno postavi verifiedBy=svoje ime.',
+    'Audit masovno odobrenih (owner-bulk-approval) scored pravila. Agent provjerava svako pravilo iz dosjea protiv izvora; potvrda covjeka nije uvjet.',
   );
   idx.push('');
   idx.push(`Profila sa scored: ${totals.profilesWithScored}. Scored ukupno: ${totals.scoredTotal}.`);
   idx.push(
-    `Vec ljudski potvrdjeno: ${totals.human}. Za audit (bulk): ${totals.bulk}. Needs-recheck: ${totals.recheck}. Dosjea zapisano: ${totals.dossiersWritten}.`,
+    `Potvrdio covjek: ${totals.human}. Za audit (bulk): ${totals.bulk}. Provjerio agent po nalogu vlasnika: ${totals.agent}. Needs-recheck: ${totals.recheck}. Dosjea zapisano: ${totals.dossiersWritten}.`,
   );
   idx.push('');
   if (orphans.length) {
@@ -170,12 +176,14 @@ export function computeWorklist(
   for (const profile of withEntries) {
     const { scored } = computePublishedRules(profile, sources);
     const bulk = scored.filter((e) => e.verifiedBy === BULK_APPROVAL);
-    const human = scored.filter((e) => e.verifiedBy && e.verifiedBy !== BULK_APPROVAL);
+    const human = scored.filter((e) => e.verifiedBy && e.verifiedBy !== BULK_APPROVAL && e.confirmedVia !== AGENT_ORDER);
+    const agent = scored.filter((e) => e.confirmedVia === AGENT_ORDER);
     const recheck = (profile.ruleEntries ?? []).filter((e) => e.status === 'needs-recheck');
     rows.push({
       profileId: profile.id,
       bulk: bulk.length,
       human: human.length,
+      agent: agent.length,
       scored: scored.length,
       recheck: recheck.length,
     });
@@ -196,6 +204,7 @@ export function computeWorklist(
     scoredTotal: rows.reduce((n, r) => n + r.scored, 0),
     human: rows.reduce((n, r) => n + r.human, 0),
     bulk: rows.reduce((n, r) => n + r.bulk, 0),
+    agent: rows.reduce((n, r) => n + r.agent, 0),
     recheck: rows.reduce((n, r) => n + r.recheck, 0),
     dossiersWritten: Object.keys(files).length,
   };

@@ -8,8 +8,8 @@ TUMACENJU - preporuka citana kao obveza, opis predloska kao propis, raspon kao j
 Opovrgavajuci prolaz je zatim nasao da 12 od 20 tvrdnji ima krivo pripisan OPSEG. Ni modalitet ni
 opseg dosad nisu bili zapisani nigdje, pa se ta dva kvara nisu mogla ni prijaviti ni sprijeciti.
 
-SKRIPT NE ODLUCUJE. Predlaze i oznacava dvojbeno; upisuje covjek. Isti ugovor kao
-`extract_rule_candidates.py` i `approve-profile.mjs`.
+SKRIPT NE ODLUCUJE. Predlaze i oznacava dvojbeno; upisuje agent nakon citanja. Isti ugovor kao
+`extract_rule_candidates.py` i `potvrdi_masovna_pravila.py`.
 
 Jedinica rada je (izvor, citat, os), ne pravilo: ista recenica citira se za vise osi i vise profila,
 pa se 1934 bodovana pravila svode na oko 1310 jedinica. Modalitet i opseg su svojstvo OSI unutar
@@ -384,13 +384,13 @@ def main() -> None:
         key = proposal["reasons"][0].split(":")[0].split("(")[0].strip()
         by_reason.setdefault(key, []).append(proposal)
     lines = [
-        "# Modalitet i opseg: sto ceka covjeka",
+        "# Modalitet i opseg: sto treba procitati",
         "",
         "GENERIRANO (`npm run claim-modality`). Ne uredjuj rucno.",
         "",
         "Upisuje se u `ruleEntry`. Tri razine izvora: `mechanical` (strojni uzorak), `agent-read`",
-        "(procitan citat, `npm run claim-scope`) i `human` (ljudski potpis). UBLAZEN modalitet",
-        "(recommendation/permission/condition) smije upisati SAMO `human`, pa je sve ublazeno ovdje.",
+        "(procitan citat, `npm run claim-scope`) i `human` (osoba). UBLAZEN modalitet",
+        "(recommendation/permission/condition) upisuje onaj tko je citat procitao, ne uzorak, pa je ovdje.",
         "",
         f"Jedinica: {sum(len(v) for v in by_reason.values())}. Grupirano po razlogu, jer razlog odredjuje kako se slucaj cita.",
         f"Jos {resolved} jedinica imalo je razlog za covjeka, ali su im sva pravila u medjuvremenu",
@@ -423,7 +423,7 @@ def main() -> None:
     print("")
     print(f"zapisano: {os.path.relpath(out_path, ROOT)}")
     print(f"radni popis: {os.path.relpath(worklist, ROOT)}")
-    print("SKRIPT NE ODLUCUJE: prijedlog se upisuje u ruleEntry tek nakon ljudske potvrde.")
+    print("SKRIPT NE ODLUCUJE: prijedlog se upisuje u ruleEntry tek nakon potvrde agenta uz citat.")
 
 
 if __name__ == "__main__":

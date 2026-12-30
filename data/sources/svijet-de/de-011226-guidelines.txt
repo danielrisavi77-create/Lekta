@@ -1,0 +1,1128 @@
+Guidelines for Writing Scientific
+Papers
+Leitfaden für das Erstellen wissenschaftlicher Arbeiten
+Chair of Industrial Economics
+Lehrstuhl für VWL, insb. Industrieökonomik
+
+Contents
+1 Introduction 1
+2 Scientific Working 1
+2.1 Goal . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1
+2.2 Basic Information . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
+3 Searching the Literature 2
+3.1 Selecting References . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4
+3.2 Judging a Source . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4
+4 Arrangement of the Paper 5
+4.1 Structure of the Content . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5
+4.2 Table of Contents . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6
+4.3 Introduction . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6
+4.4 Declaration of own Contribution . . . . . . . . . . . . . . . . . . . . . . . . 7
+5 Technicalities 7
+5.1 Number of Copies . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+5.2 Length . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+5.3 Font/Formatting . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+5.4 Printing . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9
+5.5 Page Count . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9
+5.6 Abbreviations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9
+5.7 Text Processing Programs . . . . . . . . . . . . . . . . . . . . . . . . . . . 9
+6 Citations 10
+6.1 Citations within the Text . . . . . . . . . . . . . . . . . . . . . . . . . . . 10
+6.2 Bibliography . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 12
+7 Use of AI 13
+8 Text Additions 13
+8.1 Tables and Figures . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 13
+8.2 Footnotes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 14
+8.3 Formulas . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15
+9 Theorems, Definitions, Lemmas 15
+10 Some Literature on Writing Academic Papers 16
+ii
+
+11 Templates 16
+iii
+
+1 Introduction
+These guidelines are designed to help you write a
+paper or a thesis. Your adherence to these recom-
+mendations helps to avoid time-consuming (formal)
+revisions of your work. Unless otherwise agreed upon
+with your supervisor, these guidelines hold for all sci-
+entific papers written at the Chair of Industrial Eco-
+nomics (term papers, bachelor thesis, master thesis,
+etc.).
+Diese Empfehlungen sollen Ihnen bei der
+Anfertigung von schriftlichen Arbeiten
+helfen. Ihre Beachtung soll dazu beitragen,
+zeitraubende (formale) Überarbeitungen
+möglichst zu vermeiden. Sofern nicht von
+Veranstaltungsleitern auf Abweichungen
+hingewiesen wird, gelten diese Empfehlun-
+gen für alle wissenschaftlichen Arbeiten, die
+Sie unter Betreuung des Lehrstuhls durch-
+führen (Seminararbeiten, Hausarbeiten,
+Abschlussarbeiten, etc.).
+2 Scientific Working
+2.1 Goal
+The submitted work is supposed to prove your ability
+to work on an either self-defined or given research
+question in a scientific manner and within a limited
+period of time. You are not necessarily required to
+make an original contribution to knowledge, but you
+are expected to apply scientific methods when you
+are writing an academic paper, independent of scope
+and difficulty. The overall goal of your work is to
+obtain advanced knowledge on a certain topic and to
+illustrate this progress using relevant and thoroughly
+selected literature.
+Additionally to reviewing (possibly) given literature,
+as part of your term paper or thesis you are in par-
+ticularly required to independently search for and
+provide relevant literature and to evaluate the liter-
+ature. Part of this process is to critically evaluate the
+literature. See section 3.1 for further information.
+The topic is to be stated clearly and defined precisely.
+For that purpose it is advisable to formulate so-called
+research questions which are to be answered within
+the academic paper.
+Mit Ihrer Arbeit sollen Sie zeigen, dass Sie
+dazu in der Lage sind, ein vorgegebenes
+oder selbst festgelegtes Problem inner-
+halb eines beschränkten Zeitraums wis-
+senschaftlich zu bearbeiten. Man verlangt
+nicht zwingend wissenschaftlichen Neuwert,
+wissenschaftliches Vorgehen hingegen wird
+erwartet. Sie sollen unter Einbeziehung
+sorgfältig ausgesuchter relevanter Aussagen
+der Fachliteratur einen Wissensfortschritt
+erzielen und diesen dokumentieren.
+Zu Ihren Aufgaben zählen dabei nicht nur die
+Bearbeitung möglicherweise vorgegebener
+Literatur, sondern insbesondere auch eigen-
+ständige Recherchen nach weiterer relevan-
+ter Literatur sowie deren Beschaffung und
+Auswertung. Teil dieser Bearbeitung ist eine
+kritische Betrachtung der relevanten Liter-
+atur. Siehe Abschnitt 3.1 für Details.
+Ihr Thema sollten Sie im Laufe der Bear-
+beitungszeit klar formulieren und eingren-
+zen. Dazu bietet es sich an, sog.
+Forschungsfragen zu formulieren, welche im
+Laufe der Arbeit beantwortet werden sollen.
+1
+
+2.2 Basic Information
+It is advisable to start off searching the relevant lit-
+erature. In most cases this first step causes a con-
+siderable workload but, in turn, is essential to get
+an overview of the topic. Typically, the next step is
+then to select sources that are to be treated in depth.
+These sources must be understood completely and
+subsequently presented and discussed with a critical
+mindset.
+Prime principle in scientific working is to proceed
+with and present a topic in a well organized, under-
+standable and transparent manner.
+Zunächst sollten Sie sich einen Überblick
+über die relevante Literatur verschaffen, was
+oft einen nicht unerheblichen Aufwand be-
+deutet, aber für die Einordnung der eige-
+nen Arbeit unerlässlich ist. Der nächste
+Schritt besteht typischerweise in der (be-
+gründeten) Auswahl vertieft zu behandel-
+nder Quellen. Diese sollen anschließend von
+Ihnen nachvollzogen, vorgestellt und kritisch
+diskutiert werden.
+Oberstes Gebot wissenschaftlichen Arbeit-
+ens ist eine strukturierte, nachvollziehbare,
+transparente Vorgehens- sowie Darstel-
+lungsweise.
+3 Searching the Literature
+It is advisable to start off searching the literature by
+reading overview essays, standard-setting textbooks,
+or essays in international journals of newest date. If
+you choose a suggested topic from our list, there are
+one or more papers suggested that you can use as
+a starting point for your research. With the help
+of bibliographies in such sources, it is usually easy
+to find previously published literature on the chosen
+topic.
+Beginnen Sie die Literatursuche zu
+Ihrem Themengebiet vorzugsweise
+mit Übersichtsaufsätzen, einschlägigen
+Textbüchern oder Aufsätzen in interna-
+tionalen Fachzeitschriften, die jeweils
+jüngsten Datums sind. Wenn Sie ein
+vorgeschlagenes Thema aus unserer Liste
+nehmen sind dort ein oder mehrere Papiere
+vorgeschlagen die Sie als Startpunk ihrer
+Recherche nutzen können. Anhand der
+Literaturverzeichnisse in diesen Arbeiten ist
+es im Allgemeinen unproblematisch, früher
+veröffentlichte Literatur zum gewählten
+Thema aufzuspüren.
+Useful Links
+▶ Google and ▶ Google Scholar
+▶ Catalog of the university library
+▶ Electronic journals
+▶ Database of the Economics literature
+If you want to use statistics, we recommend: Wenn Sie auf Statistiken zurückgreifen
+möchten, empfehlen wir:
+▶ Eurostat
+▶ Statista
+2
+
+To get full access to certain data bases it is recom-
+mended to search the literature from within the uni-
+versities network, i.e. to browse with the IP address
+of the university. If you connect from outside the
+university network, e.g. from home, you need to
+use a ▶ VPN client to get the access privileges
+(detailed information on the installation and imple-
+mentation is provided by the ’Rechenzentrum’ of the
+University).
+Es ist empfehlenswert, die Literatur-
+recherche aus dem Netz der Uni
+Würzburg (surfen mit entspr. IP-Adresse)
+durchzuführen, da man sonst keine Zugriff-
+srechte auf gewisse Datenbanken besitzt.
+Dafür ist die Installation eines VPN-Clients
+notwendig (genaue Informationen zur
+Installation und Verwendung finden Sie auf
+der Seite des Rechenzentrums).
+Google Scholar
+The function “Cited by: X” in Google Scholar indi-
+cates how many times the source has been cited by
+other sources. This tool helps to find other helpful
+articles based on a relevant source.
+Die Funktion “Zitiert von: X” in Google
+Scholar gibt an, wie oft die Quelle von an-
+deren Quellen zitiert wurde. Dieses Tool hilft
+dabei, basierend auf einer relevanten Quelle,
+weitere hilfreiche Artikel zu finden.
+Figure 1: Exemplary use of the function Cited by: X
+Introduction into Literature Research
+The university library offers courses on a regular ba-
+sis where you will be introduced to helpful methods
+regarding literature research. In case you are not fa-
+miliar with the above listed catalogs and data bases
+we advise you to take one of these courses, partic-
+ularly in view of your future bachelor and master
+thesis.
+Die Universitätsbibliothek bietet regelmäßig
+(fachspezifische) Einführungskurse zur Lit-
+eraturrecherche an. Sollten Sie mit den
+oben genannten Katalogen und Daten-
+banken nicht vertraut sein, empfiehlt sich
+die Teilnahme an einem solchen, auch im
+Hinblick auf die Anfertigung weiterer wis-
+senschaftlicher Arbeiten.
+3
+
+3.1 Selecting References
+When selecting references it is important to note that
+not every kind of literature is adequate for a scientific
+paper.
+You should refer to sound and scientific sources. As
+a guiding principle, you can use literature that has
+been peer-reviewed. You are also welcome to look
+for a review article to get started on the topic. Its
+references can help you with further research.
+Unreservedly quotable are articles published in (eco-
+nomic) journals and monographs of recognized au-
+thors. Introductory literature and lexicons are less
+reliable sources and should be viewed with caution.
+Usually you should refrain from quoting (or at least
+quote under reservation) literature for practitioners,
+lecture notes, term papers, bachelor and master the-
+ses and articles published in newspapers of any kind.
+As a basic rule what matters when quoting sources is
+the context and intention of the quote. For instance,
+if you wish to emphasize within the introduction that
+the topic is of current interest it might make sense
+to quote from one of the latter category of sources.
+Scientific arguments mentioned in the main part of
+your academic paper however should be taken from
+unreservedly quotable sources only.
+Bei der Auswahl von Quellen ist zu beachten,
+dass gewisse Anforderungen an die Zitier-
+würdigkeit bestehen.
+Dabei sollen Sie sich auf fundierte und wis-
+senschaftliche Quellen beziehen. Als Leit-
+satz können Sie Literatur verwenden, die
+nach dem Peer-Review-Verfahren geprüft
+wurde. Gerne können Sie sich auch einen
+Übersichtsartikel suchen, um in das Thema
+einzusteigen. Dessen Referenzen können Ih-
+nen bei der weiteren Recherche helfen.
+Uneingeschränkt zitierwürdig sind zunächst
+Artikel aus (wirtschaftswissenschaftlichen)
+Fachzeitschriften sowie Monographien an-
+erkannter Autoren. Als zum Teil zitierwürdig
+und beschränkt zitierfähig gelten insbeson-
+dere Einführungsliteratur und Lexika.
+In der Regel nicht zitierwürdig (bzw. nur
+unter Vorbehalt zu behandeln) sind Prak-
+tikerbücher, Skripte, andere Seminar- und
+Diplomarbeiten sowie Artikel in Zeitungen.
+Grundsätzlich kommt es auf den Kontext und
+die Intention des Zitats an. Soll z.B. inner-
+halb der Einleitung die Aktualität eines The-
+mas betont werden, kann es durchaus sin-
+nvoll sein, auch Quellen der letztgenannten
+Kategorie zu zitieren. Wissenschaftliche Ar-
+gumente im Hauptteil Ihrer Arbeit sollten
+jedoch vorrangig aus der ersten Kategorie
+uneingeschränkt zitierwürdiger Quellen ent-
+nommen werden.
+3.2 Judging a Source
+There are different ways of assessing the quality of a
+source. You can consider the number of citations of
+the source (e.g. at Google Scholar). However, what
+can be considered good depends on the topic and
+the time of publication. Another, generally more
+reliable, way is to look at the journal in which it
+was published. ▶ forschungsmonitoring.org pro-
+vides xlsx-files for both business and economics jour-
+nals, which can be found in the files section. Check
+the accompanying descriptions for an explanation.
+Es gibt verschiedene Arten die Güte einer
+Quelle zu beurteilen. Sie können die Zahl der
+Zitationen der Quelle heranziehen (z.B. bei
+Google Scholar). Was jedoch als gut ange-
+sehen werden kann, hängt auch vom Thema
+und der Aktualität der Veröffentlichung ab.
+Ein anderer, im Allgemeinen zuverlässigerer,
+Weg ist, sich das Journal anzusehen, in dem
+sie veröffentlicht wurde. forschungsmon-
+itoring.org bietet xlsx-Dateien sowohl für
+Betriebs- als auch für Volkswirtschaftsjour-
+nale an. Diese finden Sie im Bereich files.
+Lesen Sie die Beschreibungen für weitere
+Erklärungen.
+4
+
+4 Arrangement of the Paper
+a) Title page
+b) Abstract in German (only for thesis if it is not
+in German)
+c) Table of contents
+d) List of abbreviations, tables, figures (if needed)
+e) Content
+f) References / Bibliography
+g) Appendix (if needed)
+h) Declaration of own contribution
+a) Titelseite
+b) Zusammenfassung in deutscher
+Sprache (nur bei Thesis, wenn sie
+nicht auf Deutsch ist)
+c) Inhaltsverzeichnis
+d) Ggf. Abkürzungs-, Tabellen- und Ab-
+bildungsverzeichnis
+e) Inhalt
+f) Literaturverzeichnis
+g) Ggf. Anhang
+h) Versicherung zur selbstständigen
+Leistungserbringung
+4.1 Structure of the Content
+The outline of the thesis is part of the work and
+shows to which extent the topic was grasped and
+treated. The arrangement should mirror the logical
+structure of the thesis and needs to be a first indica-
+tor of its contents.
+A coherent and self-contained reasoning shows it-
+self in a logically correct outline with corresponding
+structure points.
+A well-arranged structure of sections and subsections
+in the table of contents and an explanation thereof
+within the introduction help to convey the message
+of your paper to the reader.
+Subchapters that are on the same sub-level need to
+have a corresponding superordinate issue; e.g., the
+Subsections 3.2.1 to 3.2.4 all explain the superordi-
+nate issue of Section 3.2. The individual subsections
+should be of equal weight.
+When subdividing, care shall be taken that at least
+two sub-items occur at each outline level, i.e. that
+Die Gliederung ist ein Teil der Arbeit und
+zeigt, in welcher Weise das Thema ver-
+standen und bearbeitet wurde. Sie soll den
+logischen Aufbau der Arbeit widerspiegeln
+und muss eine erste Information über den
+Inhalt der Arbeit gestatten.
+Eine folgerichtige und geschlossene
+Gedankenführung zeigt sich in einer for-
+mallogisch einwandfreien Gliederung mit
+entsprechenden Gliederungspunkten.
+Eine übersichtlich gestaltete Anordnung
+der Gliederungspunkte im Inhaltsverzeichnis
+und eine Begründung des gewählten Aufbaus
+der Arbeit in der Einleitung erleichtern dem
+Leser den Zugang zu Ihrer Arbeit.
+Unterabschnitte, die in der Gliederung auf
+derselben Stufe stehen, müssen von einer
+gemeinsamen übergeordneten Problemstel-
+lung ausgehen (d.h. die Unterabschnitte
+3.2.1 - 3.2.4 erklären oder beziehen sich auf
+die übergeordnete Problemstellung 3.2). Die
+einzelnen Unterabschnitte sollen möglichst
+gleichgewichtet sein.
+Bei der Untergliederung ist darauf zu achten,
+dass auf jeder Gliederungsebene zumindest
+zwei Unterpunkte auftreten, d.h. dass auf
+5
+
+sub-section 2.1.1 is followed by at least one sub-
+section 2.1.2.
+den Unterabschnitt 2.1.1 zumindest ein Un-
+terabschnitt 2.1.2 folgt.
+An arrangement in decimal classification is usually
+appropriate. Alternatively, mixed alpha-numeric
+classifications can be chosen. To achieve a clear ar-
+rangement, the depth of classification shall not entail
+more than three levels
+Eine besonders vorteilhafte Klassifikation
+der Gliederung ist die Dezimalklassifikation.
+Als alternatives Klassifikationsschema kann
+auch eine gemischte alphanumerische Klas-
+sifikation gewählt werden. Zu tiefe Unter-
+gliederungen sind im Interesse der Über-
+sichtlichkeit zu vermeiden, z.B. mehr als vier
+Ziffern in einer Dezimalklassifikation.
+4.2 Table of Contents
+The table of contents needs to contain a compre-
+hensive overview of the sections, captions, and cor-
+responding page numbers. The number of chapters
+in your work can of course differ from the number
+in the example. For reasons of clarity, the outline
+should not be deeper than three levels (e.g. 1.1.1
+as the lowest level). It is not necessary that each
+chapter starts on a separate page.
+Das Inhaltsverzeichnis muss eine
+vollständige Übersicht der einzelnen
+Kapitelüberschriften und die dazugehörigen
+Seitenzahlen enthalten. Die Kapitelanzahl
+ihrer Arbeit kann selbstverständlich von der
+im Beispiel abweichen. Aus Übersichtsgrün-
+den sollte die Gliederung nicht tiefer als drei
+Gliederungsebenen werden (Beispielsweise
+1.1.1 als tiefste Ebene). Es ist nicht nötig,
+dass jedes Kapitel auf einer eigenen Seite
+beginnt.
+4.3 Introduction
+The introduction contains the motivation of the the-
+sis. In here, the scientific question must be clearly de-
+scribed and distinguished from other scientific ques-
+tions. Briefly discuss your approach and the chosen
+structure of the thesis.
+Chapter-wise brief summaries at the beginning or
+at the end of extensive chapters can facilitate the
+readability.
+Furthermore, it is advisable to give a brief overview
+of the coming chapter at the beginning of a chap-
+ter. In a concluding chapter, the essential results are
+given and an outlook on future treatments of the sci-
+entific question is given (e.g. Chapter 9 Conclusion
+and Outlook). It is advisable to write the Introduc-
+tion and the Conclusion after the main part of the
+thesis has been finished.
+In der Einleitung wird die Motivation der Ar-
+beit dargestellt. Hier gilt es, die Fragestel-
+lung deutlich zu machen und von an-
+deren Fragestellungen abzugrenzen sowie
+die Vorgehensweise und den gewählten Auf-
+bau der Arbeit zu erläutern.
+Kapitelweise Zusammenfassungen zu Beginn
+oder am Ende eines umfangreicheren Kapi-
+tels erleichtern die Lesbarkeit.
+Darüber hinaus empfiehlt es sich zu Be-
+ginn eines Kapitel kurz einen Überlick über
+das kommende Kapitel zu geben. In
+einem abschließenden Kapitel der Arbeit
+werden die wesentlichen Ergebnisse der Ar-
+beit resümiert und ein Ausblick auf weiter-
+führende Bearbeitungen des gestellten The-
+mas gegeben (z.B. Kap. 9 Zusammenfas-
+sung und Ausblick). Es empfiehlt sich, den
+Einleitungsabschnitt und das Schlusskapitel
+erst nach Fertigstellung des Hauptteils der
+Arbeit zu formulieren.
+6
+
+4.4 Declaration of own Contribution
+All submissions need to contain the signed decla-
+ration of own contribution that is available on the
+▶ website of the examination office . Indepen-
+dent of the language chosen for the paper, this dec-
+laration needs to be in German.
+We apologize that the website of the Examination
+Office is only available in German. If you have
+difficulties, please write to pruefungsamt.wiwi@uni-
+wuerzburg.de.
+The declaration form includes a checkbox to indi-
+cate if you used chatbots, particularly ChatGPT, or
+any other programs capable of completing tasks for
+the examination or parts of it, in accordance with
+your supervisor. Please discuss with your supervisor
+in written form, the potential use of chatbots or
+programs in your thesis.
+Alle Abgaben müssen die unterschriebene
+Versicherung zur selbstständigen Leis-
+tungserbringung enthalten, welche von der
+Website des Prüfungsamtes heruntergeladen
+werden kann. Diese muss, unabhängig von
+der für den Text gewählten Sprache, in
+deutscher Sprache sein.
+Das Deklarationsformular enthält ein Check-
+kästchen, um anzugeben, ob Sie Chatbots,
+insbesondere ChatGPT, oder andere Pro-
+gramme verwendet haben, die Aufgaben für
+die Prüfung oder Teile davon in Absprache
+mit Ihrem Betreuer übernommen haben.
+Bitte besprechen Sie in schriftlicher Form
+mit Ihrem Betreuer oder Ihrer Betreuerin
+die mögliche Verwendung von Chatbots oder
+Programmen in Ihrer Abschlussarbeit.
+5 Technicalities
+5.1 Number of Copies
+Term Papers
+For term papers, the submission can be done digi-
+tally (as a PDF) via e-mail to the supervisor.
+Bei Haus- und Seminararbeiten kann die Ab-
+gabe digital (als PDF) per E-Mail an die be-
+treuende Person vorgenommen werden.
+Bachelor Thesis
+According to ▶ § 26 Abs. 10 ASPO , one digital
+storage device (USB flash drive or CD) with the the-
+sis in pdf format must be handed in to the Exami-
+nations Office.
+Nach § 26 Abs. 10 ASPO muss ein digitales
+Speichermediumn (USB-Stick oder CD) mit
+der Thesis im pdf-Format beim Prüfungsamt
+abgegeben werden.
+7
+
+Master Thesis
+According to ▶ § 26 Abs. 10 ASPO , two digital
+storage devices (USB flash drive or CD) with the
+thesis in pdf format must be handed in to the Ex-
+aminations Office.
+Nach § 26 Abs. 10 ASPO müssen zwei dig-
+itale Speichermedien (USB-Stick oder CD)
+mit der Thesis im pdf-Format beim Prü-
+fungsamt abgegeben werden.
+5.2 Length
+The actual scope of the work is discussed with the
+supervisor. You can orientate yourself in advance on
+the following scope:
+Der tatsächliche Umfang der Arbeit wird mit
+der betreuuenden Person abgesprochen. Sie
+können sich vorab an folgendem Umfang ori-
+entieren:
+Bachelor Seminar 15-25 Pages
+Bachelor Thesis 25-35 Pages
+Master Seminar 20-30 Pages
+Master Thesis 30-50 Pages
+Please note that exceeding the scope without the
+consent of the reviewer is generally not a sign of
+quality of a paper (but will rather be evaluated neg-
+atively).
+Beachten Sie, dass ein überschreiten
+des Umfangs ohne Einverständnis des
+Gutachters grundsätzlich kein Qual-
+itätsmerkmal einer Arbeit ist (sondern eher
+negativ gewertet wird).
+5.3 Font/Formatting
+A common font (preferably with serifs) should be
+used. The printing has to be one sided on DIN A4
+paper. All margins should be 2.5cm. Use a 12pt
+font and 1.5 line spacing for the normal text. For
+the footnotes use 10pt and single line spacing. The
+pages are numbered continuously. Full justification
+is desired and hyphenation should be used.
+Es ist eine gängige Schriftart (möglichst mit
+Serifen) zu verwenden. Der Ausdruck soll
+einseitig erfolgen und DIN-A4-Format be-
+sitzen. Alle Ränder sollten ca. 2,5 cm be-
+tragen. Verwenden Sie bitte den Schrift-
+grad 12 und einen Zeilenabstand von 1,5
+Zeilen für den normalen Text. Für den
+Fußnotentext ist eine 10er Schrift und ein
+einzeiliger Zeilenabstand zu wählen. Die
+Seiten sind fortlaufend zu nummerieren.
+Blocksatz ist erwünscht. Worttrennungen
+sollten vorgenommen werden.
+8
+
+5.4 Printing
+Make sure that the thesis is printed in high quality.
+Use a good copying machine when using copies as
+part of your work.
+Bei den Arbeiten ist auf eine hohe Druckqual-
+ität zu achten. Verwenden Sie bei Fotokopien
+einen hochwertigen Fotokopierer.
+5.5 Page Count
+The page count starts on the title page, the page
+enumeration only starts on the following page, how-
+ever.
+Including the list of abbreviations, tables, and fig-
+ures the page enumeration is in small-case roman
+numbers (i, ii, iii, iv, and so forth).
+In the text, the page enumeration starts anew in ara-
+bic numbers (1, 2, 3, and so forth).
+Page numbering is uniformly done in the header or
+footer.
+Die Seitenzählung beginnt mit dem Titel-
+blatt, die Seitennummerierung jedoch erst
+mit der darauf folgenden Seite.
+Bis einschließlich der Abkürzungs,- Tabellen-
+und Abbildungsverzeichnisse erfolgt die
+Seitennummerierung in römischen Zahlen
+unter Verwendung von Kleinbuchstaben (i,
+ii, iii usw.).
+Im Text beginnt die Zählung von neuem mit
+arabischen Zahlen (1, 2 usw.).
+Die Seitennummerierung erfolgt einheitlich
+in der Kopf- oder Fußzeile.
+5.6 Abbreviations
+For the sake of readability, abbreviations shall be
+used sparingly.
+To use an abbreviation, the expression must first be
+written out in its original form, followed by the ab-
+breviation in brackets. The abbreviation can be used
+afterwards. Depending on the number and complex-
+ity of the abbreviations, they can also be listed in a
+list of abbreviations.
+Commonly used abbreviations do not require prior
+definition.
+Im Sinne des Leseflusses sind Abkürzungen
+sparsam zu verwenden.
+Um eine Abkürzung zu benutzen muss der
+Ausdruck zunächst in der ursprünglichen
+Form ausgeschrieben werden, gefolgt von
+der Abkürzung in Klammern. Anschließend
+kann die Abkürzung verwendet werden. Ab-
+hängig von der Anzahl und Komplexität der
+Abkürzungen, können diese auch in einem
+Abkürzungsverzeichnis aufgelistet werden.
+Im allgemeinen Sprachgebrauch übliche
+Abkürzungen bedürfen keiner vorherigen
+Definition.
+5.7 Text Processing Programs
+There are several text processing programs available
+which can be used when writing an academic paper.
+In addition to the commonly used Office programs
+(e.g. Microsoft Word, OpenOffice Writer) in aca-
+demics often LaTex based processing programs are
+used which are available free of charge.
+Zur Anfertigung wissenschaftlicher Arbeiten
+existieren zahlreiche Softwarelösungen.
+Neben den weit verbreiteten Office-
+Programmen (z.B. Microsoft Word, OpenOf-
+fice Writer) werden im wissenschaftlichen
+Betrieb häufig auf LaTeX basierende
+(kostenlose) Editoren verwendet.
+9
+
+These in particular facilitate formating the text and
+writing complex formulas. Note that the use of such
+processing programs necessitates a certain invest-
+ment to get familiar with these programs. Especially
+in view of your future bachelor or master thesis this
+investment might be worth it however.
+The “Rechenzentrum” of the university offers courses
+on a regular basis both for scientific working with Of-
+fice programs and Latex based text processing pro-
+grams.
+We are happy to provide you with a LaTex template
+that already considers all of the formal requirements.
+Diese beheben viele gängige For-
+matierungsprobleme und erleichtern
+das Schreiben mathematischer Formeln,
+erfordern allerdings eine gewisse Eingewöh-
+nung. Insbesondere im Hinblick auf
+die Anfertigung weiterer Arbeiten (z.B.
+Bachelor- oder Masterarbeit) kann diese
+jedoch eine lohnenswerte Investition
+darstellen.
+Hilfestellung bietet z.B. das Rechenzentrum
+in regelmäßig angebotenen Kursen sowohl
+zur wissenschaftlichen Arbeit mit Office-
+Programmen als auch zum Textsatz mit La-
+TeX.
+Wir stellen Ihnen gerne eine LaTex-Vorlage
+zur Verfügung, welche bereits alle formalen
+Anforderungen erfüllt.
+6 Citations
+6.1 Citations within the Text
+Sources shall be recognized by short but clear ref-
+erences within the text, which must contain the au-
+thor’s name, the year of publication, and the page
+number. Detailed information on the source is then
+to be put into the bibliography. If more detailed ref-
+erences with additional information are needed, these
+can be put into footnotes.
+Auf Quellen wird in eindeutigen Kurzver-
+weisen im Text Bezug genommen.
+Kurzkennzeichnungen müssen den Na-
+men des Autors, das Erscheinungsjahr
+und die Seitenzahl enthalten. Die aus-
+führliche Quellenangabe erfolgt dann
+im Literaturverzeichnis. Ausführlichere
+Anmerkungen zur Quellenangabe können in
+einer Fußnote erfolgen.
+Each quotation must be verifiable. For this reason,
+any verbatim or paraphrased text, tables, figures etc.
+need to be declared as such.
+Note that not only information taken from any lit-
+erature source but also information obtained from
+interviews, etc. must be referenced accordingly.
+All academic papers that are handed in are subject
+to electronic plagiarism check. Failing to obey these
+rules may lead to a fail grade for reasons of plagia-
+rism.
+Generally, one cites the original work. Only if the
+original work is not available, one can quote from a
+secondary source. In this case, the quotation declares
+the secondary source by “cited by …”.
+Jedes Zitat muss nachprüfbar sein. Daher
+sind aus jeglichen Quellen wörtlich oder sin-
+ngemäß übernommene Textstellen, Tabellen,
+Graphiken etc. als solche kenntlich zu
+machen.
+Mit Quellenhinweis sind auch solche Angaben
+zu versehen, die nicht der Literatur entnom-
+men, sondern z.B. durch persönliche Befra-
+gung in Erfahrung gebracht worden sind.
+Sämtliche Arbeiten werden mit einer
+Plagiats-Software auf Verstöße gegen diese
+Regeln überprüft. Ein Verstoß kann zur
+Nichtanerkennung einer Arbeit wegen
+Plagiats führen.
+Grundsätzlich ist nach dem Originaltext
+zu zitieren. Nur wenn das Originalw-
+erk nicht zugänglich ist, kann nach einer
+Sekundärquelle zitiert werden. Der Quellen-
+nachweis gibt in diesem Fall mit dem Hinweis
+“zitiert nach …” auch die Sekundärliteratur
+10
+
+The page number must be given for verbatim quota-
+tions or if a specific statement is paraphrased from a
+source.
+For each quotation, one needs to check whether, if
+observed out of context, it is not given another inter-
+pretation than the one given by the original author.
+an.
+Die Seitenzahl ist bei wörtlichen Zitaten
+anzugeben oder wenn eine spezifische Aus-
+sage aus einer Quelle zitiert wird.
+Jedes Zitat muss daraufhin überprüft wer-
+den, ob es nicht, aus dem Zusammenhang
+gerissen, einen anderen als den ihm vom Au-
+tor im Original gegebenen Sinn erhält.
+Verbatim Quotes
+Verbatim quotations should only be used in excep-
+tional cases.
+Verbatim quotations are enclosed in double quotes
+and must be reproduced faithfully. Omitting one
+word is marked by two points, omitting several words
+is marked by three points. Any deviations from the
+original must be declared as such.
+A verbatim quotation shall not contain more than
+two to three sentences. If longer quotations are un-
+avoidable (more than 40 words), they need to be
+clearly marked as such in an optical manner; e.g.,
+indented with single line spacing. In this case, the
+direct quotation is not placed in inverted commas.
+In case text elements from foreign-language litera-
+ture have been translated for the purpose of quota-
+tion they need to be marked.
+Auf wörtliche Zitate sollte nur im Ausnahme-
+fall zurück gegriffen werden.
+Wörtliche Zitate werden in doppelte
+Anführungszeichen eingeschlossen. Sie
+müssen originalgetreu wiedergegeben
+werden. Die Auslassung eines Wortes ist
+durch zwei Punkte, die Auslassung mehrerer
+Wörter durch drei Punkte anzudeuten.
+Eventuelle Abweichungen vom Original sind
+(z.B. durch eingeklammerte Zusätze mit
+dem Hinweis 'Anm. d. Verf.') kenntlich zu
+machen.
+Ein wörtliches Zitat soll im Allgemeinen nicht
+mehr als zwei bis drei Sätze umfassen. Sind
+längere Zitate (grob mehr als 40 Wörter)
+unvermeidlich, so sind sie optisch dadurch
+kenntlich zu machen, dass sie eingerückt in
+einzeiligem Abstand geschrieben werden. In
+diesem Fall wird das direkte Zitat nicht in An-
+führungszeichen gesetzt.
+Zitate aus englischen Quellen sollen in der
+Regel nicht übersetzt werden. Werden
+fremdsprachige Texte in eigener Überset-
+zung gebracht, so ist dies speziell kenntlich
+zu machen.
+Examples
+1. Exact Quotation
+– “Previous theoretical work suggests that the presence of switching costs has an
+ambiguous effect on prices when firms charge a single price. These models im-
+ply that a change in switching costs can either lower or raise prices, depending
+on industry features.” (Viard, 2007, p.149)
+– As stated in Viard (2007, p. 149), “Previous theoretical work suggests that
+the presence of switching costs has an ambiguous effect on prices when firms
+charge a single price.”
+11
+
+2. Indirect Quotation
+– Switching costs are divided into three groups: Transaction costs, learning costs
+and monetary costs (Farrell & Klemperer, 2007, p. 1977).
+– Rysman (2009) shows that below marginal cost pricing is common practice in
+two-sided markets.
+6.2 Bibliography
+The bibliography contains all citations within the
+academic paper. The references are ordered alpha-
+betically, and chronologically if there are several ci-
+tations from one author. The formatting of the bib-
+liography is as follows: The first line of each entry
+starts at the left margin of the page, all following
+lines of the same entry are indented. There must be
+an empty line between two entries.
+In general, the reference list needs to contain infor-
+mation about the author, the date of publication, its
+title and its source (e.g. an URL or the publishing
+journal).
+There are different formatting styles for references
+that can be adopted. Once a style has been adopted
+no mixing of styles is permitted, and consistency is,
+therefore, paramount. We recommend following the
+▶ APA style guidelines.
+One needs to distinguish between publications of the
+same author in the same year and several authors
+with identical names. If there are two contributions
+by Fabra and García from 2015, you should note
+them as follows:
+Das Literaturverzeichnis enthält alle Liter-
+aturquellen, auf die in der Arbeit Bezug
+genommen wird. Die Literaturhinweise sind
+nach dem Zunamen des Verfassers alpha-
+betisch und bei mehreren Werken eines Ver-
+fassers chronologisch zu ordnen. Die erste
+Zeile jeder Literaturquelle sollte am linken
+Seitenrand beginnen, alle weiteren Zeilen
+werden eingerückt. Zwischen zwei Liter-
+aturquellen ist eine Leerzeile zu lassen.
+Grundsätzlich muss das Literaturverzeichnis
+Auskunft über den Autor, den Zeitpunkt der
+Publikation, den Titel und den Ursprung (z.B.
+eine URL oder das veröffentlichende Journal)
+enthalten.
+Es gibt unterschiedliche Formatierungsricht-
+linien und Reihenfolgen von bibliographis-
+chen Angaben. Sie sollten sich für eine
+entscheiden und diese dann beibehalten.
+Wir empfehlen, den Vorgaben des APA-Stils
+zu folgen.
+Es muss darauf geachtet werden, dass zwis-
+chen mehreren Werken desselben Autors mit
+gleichem Erscheinungsjahr oder zwischen
+mehreren Autoren gleichen Namens keine
+Verwechslungen entstehen können. Gibt es
+zwei Beiträge von Fabra und García aus dem
+Jahr 2015, so sollten Sie diese wie folgt ver-
+merken:
+• Text
+Fabra & García, 2015a, pp. 546
+Fabra & García, 2015b, p. 153
+• Bibliography
+Fabra, N., & García, A. (2015a). Dynamic price competition with switching
+costs. Dynamic Games and Applications, 5(4), 540-567.
+12
+
+Fabra, N., & García, A. (2015b). Market structure and the competitive effects
+switching costs. Economics Letters, 126, 150-155.
+7 Use of AI
+AI-assisted tools may be used as a supplementary
+resource, provided that their use is clearly disclosed
+and does not substitute own academic contributions.
+You remain fully responsible for the accuracy, origi-
+nality, and academic integrity of your work, includ-
+ing any content developed with the assistance of AI
+tools. The use of AI must be documented.
+Please check the latest ▶ AI guidelines from the
+Faculty (access from the University network only).
+KI-gestützte Hilfsmittel dürfen ergänzend
+verwendet werden, sofern deren Nutzung
+transparent offengelegt wird und sie nicht
+die eigene wissenschaftliche Leistung erset-
+zen. Sie tragen weiterhin die Verantwortung
+für die Richtigkeit, Eigenständigkeit und wis-
+senschaftliche Qualität Ihrer Arbeit. Dies gilt
+ebenso für alle Inhalte, die mithilfe von KI-
+gestützten Hilfsmitteln erstellt wurden. Die
+Nutzung von KI muss dokumentiert werden.
+Bitte beachten Sie die aktuelle KI-Leitlinie
+der Fakultät (Zugriff nur aus dem Uni-Netz
+möglich).
+8 Text Additions
+8.1 Tables and Figures
+Tables and figures are numbered continuously.
+In addition to the numbering, a title with a clear
+description of the contents is needed, e.g. Table 2:
+Government Revenues according to revenue types.
+Further information for understanding the table is
+to be located above the table, further information
+on the figure is to be located below the figure.
+If one refers to tables and figures within the text, one
+must be able to find them quickly by the correspond-
+ing number (and page number). Tables and figures
+are accompanied by a source declaration if they are
+based on primary sources, e.g. Source: Federal Office
+of Statistics (1984a), pp. 22.
+Multipage tables should be avoided if possible
+(downsizing is advisable). Landscape tables and fig-
+ures are depicted such that the manuscript needs to
+be turned clockwise to read it.
+Just like for large quotations of primary sources, leg-
+islative texts, etc., sections with lengthy tables and
+Tabellen und Abbildungen sind fortlaufend zu
+nummerieren.
+Neben der Nummerierung ist eine möglichst
+klare Inhaltsbezeichnung anzugeben, z.B.
+Tabelle 2: Einnahmen des Staates nach Ein-
+nahmearten. Tabellenbeschriftungen ste-
+hen über der Tabelle, die von Abbildungen
+darunter.
+Wird im Text auf eine Tabelle oder Ab-
+bildung Bezug genommen, so muss diese
+durch Nummern und Seitenangabe rasch
+und eindeutig auffindbar sein. Tabellen bzw.
+Graphiken sind mit einer Quellenangabe
+zu versehen, wenn sie auf Primärmaterial
+basieren, z.B. Quelle: Statistisches Bunde-
+samt (1984a), S. 22 f.
+Gefaltete mehrseitige Tabellen sind
+möglichst zu vermeiden (Verkleinerung!).
+Im Querformat gestaltete Tabellen und
+Abbildungen sind so einzuordnen, dass das
+Manuskript zum Lesen im Uhrzeigersinne zu
+drehen ist.
+Umfangreiches Tabellen- bzw. Abbildungs-
+material ist (ebenso wie längere Auszüge aus
+13
+
+figures should be placed into one appendix or into
+several appendices for the sake of readability.
+You are also welcome to use tables or illustrations
+you have created yourself. You can usually create
+tables yourself in Excel or directly in Word.
+R is a free programming language designed for sta-
+tistical analysis. If you want to work with R or a
+similar language in the future, it may be worthwhile
+to learn the basics now. However, if you do not in-
+tend to do so, it is not advisable.
+Originalquellen, Gesetzestexte) in einem An-
+hang oder mehreren Anhängen unterzubrin-
+gen, um die Lesbarkeit des Textes nicht zu
+beeinträchtigen.
+Gerne können Sie auch auf selbst erstellte
+Tabellen oder Abbildungen zurück greifen.
+Tabellen können Sie meist selbst in Excel
+oder direkt in Word erstellen.
+R ist eine gratis Programmieresprache die für
+Statistische Auswertungen entwickelt wurde.
+Wenn Sie in Zukunft auch mit R oder einer
+ähnlichen Sprache arbeiten wollen, kann es
+sich lonen nun die Grundlagen zu lernen.
+Wenn Sie das jedoch nicht vorhaben, ist
+davon abzuraten.
+▶ Video tutorials provided by the university
+▶ Online Guide on R
+Videos on R by the chair
+▶ Introduction to R
+▶ Introduction, objects and simple analysis
+▶ If-statements, for-loops, functions and diagrams
+8.2 Footnotes
+Footnotes are mainly used for annotations in scien-
+tific work. Pieces of information can be put into foot-
+notes that would disturb the flow of the text; e.g.,
+references to additional literature, references to other
+parts of the own thesis, deviations from the main line
+of argument in the text. For the sake of readability it
+is recommended to primarily use footnotes to spec-
+ify sources and to avoid extensive explanations of any
+side issues.
+The point of reference of a footnote in the text is
+marked with a superscript arabic digit. The text
+of the associated footnote needs to be placed at the
+end of the page. Footnotes should be enumerated
+continuously.
+Fußnoten stellen in wissenschaftlichen
+Arbeiten die häufigste Form der Anmerkung
+dar. Sie dienen dazu, Informationen
+zu vermitteln, die den unmittelbaren
+Textzusammenhang jedoch stören wür-
+den, z.B. Quellenhinweise, Verweise
+auf ergänzende Quellen, Hinweise auf
+andere Teile des eigenen Manuskripts,
+Abweichungen von der Hauptlinie der
+Textargumentation. Aus Gründen der
+Lesbarkeit ist es empfehlenswert, Fußnoten
+vornehmlich zur Quellenbelegung zu
+verwenden und längere Erklärungen zu
+Randproblemen des Textes zu vermeiden.
+Die Bezugsstelle einer Fußnote im Text ist
+durch eine hochgestellte arabische Ziffer zu
+kennzeichnen. Der Text der Fußnote ist
+am Ende derselben Seite einzuordnen. Die
+Fußnoten sind möglichst fortlaufend zu num-
+merieren.
+14
+
+8.3 Formulas
+Symbols used in mathematical formulas need to be
+clearly defined within the text the first time they
+are used. A coherent notation of formulas leads to
+a better readability. If needed, the used symbols
+can be listed separately at the end of the thesis. As
+necessary, the formulas can be numbered to enable
+referring to formulas. The enumeration can be struc-
+tured within each chapter and should be given at the
+left or right margin of the page throughout. Large
+formulas are to be centered and spacing before and
+after inserted.
+Die in mathematischen Formeln verwen-
+deten Symbole sind bei ihrer erstmali-
+gen Verwendung im Text eindeutig zu
+definieren. Eine einheitliche Formelnota-
+tion in der gesamten Arbeit erleichtert die
+Lesbarkeit. Erforderlichenfalls ist die ver-
+wendete Symbolik in einem Verzeichnis der
+verwendeten Symbole am Ende der Ar-
+beit zusammenzufassen. Um Querverweise
+zwischen einzelnen Formeln zu ermöglichen,
+können Formeln je nach Bedarf mit einer
+fortlaufenden Nummer versehen werden.
+Die Nummerierung kann dabei nach Kapiteln
+gegliedert werden und sollte einheitlich am
+linken oder rechten Rand des Textes er-
+folgen. Große oder zentrale Formeln soll-
+ten zentriert gesetzt werden und durch
+Leerzeilen vom Text abgesetzt sein.
+R = p1x1 + p2x2 (1)
+a = (b + c)2
+5 · c . (2)
+Short formulas, e.g. a = b/c, can be inserted into the
+continuous text. Note that when the formula in the
+continuous text involves a fraction, the numerator
+and denominator must be separated by a “/” symbol,
+whereas for large formulas that are separated from
+the text actual fraction lines must be used. Charac-
+ters used within formulas must be written in italics.
+Kurze Formeln, z.B. a = b/c, können natür-
+lich auch im Fließtext eingefügt werden.
+Allerdings sollte bei Brüchen dabei beachtet
+werden, dass im Fließtext Zähler und Nenner
+durch ein /-Zeichen, in abgesetzen Formeln
+aber durch einen echten Bruchstrich ge-
+trennt werden. Buchstaben in Formeln
+müssen kursiv gesetzt werden.
+9 Theorems, Definitions, Lemmas
+Assumptions, theorems, definitions and lemmas etc.
+are to be numbered as well. There are two different
+styles that can be used: For the sake of readability,
+theorems, definitions and lemmas etc. can be enu-
+merated independent of the type (e.g. Theorem 1,
+Definition 2, Theorem 3). Alternatively, a separate
+enumeration for each type can be used (e.g. The-
+orem 1, Definition 1, Theorem 2). Note that once
+a style has been adopted consistency is paramount.
+The only formatting rule that needs to be taken into
+Annahmen, Sätze, Definitionen und Lem-
+mata etc. werden ebenfalls durchnum-
+meriert, hierbei gibt es zwei Varianten: Eine
+hohe Leserfreundlichkeit bietet es, unab-
+hängig von der Art durchzunummerieren,
+z.B.: Satz 1, Definition 2, Satz 3. Sehr häu-
+fig wird jedoch unterschieden zwischen den
+drei Arten, z.B.: Satz 1, Definition 1, Satz 2.
+Wie immer gilt auch hier: Entscheiden Sie
+sich für eine Variante und führen Sie diese
+konsequent durch. Zur Formatierung gilt
+lediglich zu beachten, dass Sätze und Def-
+initionen in kursiver Schrift zu setzen sind.
+15
+
+account is that theorems and definitions must be set
+in italics.
+10 Some Literature on Writing Academic Papers
+1. Brauner, Detlef Jürgen; Vollmer, Hans-Ulrich (2008): Erfolgreiches wis-
+senschaftliches Arbeiten. Sternenfels (Verl. Wiss. und Praxis).
+2. Brink, (2007): Anfertigung wissenschaftlicher Arbeiten. München (Oldenburg).
+3. Gerhards, Gerhard (1995): Seminar-, Diplom- und Doktorarbeit, 8. Auflage, Bern
+und Stuttgart (Haupt, UTB 217).
+4. Krämer, Walter (1998): Wie schreibe ich eine Seminar-, Examens- und Diplomar-
+beit? 4. Auflage, Stuttgart (Gustav Fischer, UTB 1633).
+5. Niederhauser, Jörg (2006): Die schriftliche Arbeit. Mannheim (Duden).
+6. Theisen, Manuel René (2006): Wissenschaftliches Arbeiten. München (Vahlen).
+11 Templates
+Both title page and statutory declaration are com-
+pulsory elements of all kinds of academic papers. Be-
+low you will find exemplary title pages for master and
+bachelor theses and for term papers. Additionally, a
+template for the statutory declaration is provided by
+the ▶ examination office .
+The ▶ university’s logo can be downloaded from
+the university’s website (access from the University
+network only).
+Sowohl das Titelblatt als auch die Eigen-
+ständigkeitserklärung sind obligatorischer
+Bestandteil für alle Arten von wis-
+senschaftlichen Arbeiten. Nachfolgend
+finden Sie exemplarisch Mustertitelblätter
+von Seminar-, Bachelor- und Masterar-
+beiten. Das Prüfungsamt bietet eine Vorlage
+für die eidesstattliche Erklärung.
+Das Logo der Univerität kann von der Web-
+site der Universität heruntergeladen werden.
+(Zugriff nur aus dem Uni-Netz möglich).
+16
+
+Seminararbeit
+Julius-Maximilians-Universität Würzburg
+<Titel der Arbeit>
+Eingereicht bei: Professor Toker Doganoglu, Ph.D.
+Lehrstuhl für VWL, insbesondere Industrieökonomik
+Julius-Maximilians-Universität Würzburg
+Betreuer: <Betreuername>
+Abgabedatum: <Datum>
+Erstellt von: <Vorname> <Nachname>
+<Straße> <Hausnummer>
+<PLZ> <Ort>
+<Matrikelnummer>
+
+Abschlussarbeit zur Erlangung des akademischen Grades
+eines Bachelor of Science (Wirtschaftswissenschaften)
+Julius-Maximilians-Universität Würzburg
+<Titel der Arbeit>
+Eingereicht bei: Professor Toker Doganoglu, Ph.D.
+Lehrstuhl für VWL, insbesondere Industrieökonomik
+Julius-Maximilians-Universität Würzburg
+Betreuer: <Betreuername>
+Abgabedatum: <Datum>
+Erstellt von: <Vorname> <Nachname>
+<Straße> <Hausnummer>
+<PLZ> <Ort>
+<Matrikelnummer>
+
+Abschlussarbeit zur Erlangung des akademischen Grades
+eines Master of Science (Management / International Economic Policy)
+Julius-Maximilians-Universität Würzburg
+<Titel der Arbeit>
+Eingereicht bei: Toker Doganoglu, Ph.D.
+Lehrstuhl für VWL, insbesondere Industrieökonomik
+Julius-Maximilians-Universität Würzburg
+Betreuer: <Betreuername>
+Abgabedatum: <Datum>
+Erstellt von: <Vorname> <Nachname>
+<Straße> <Hausnummer>
+<PLZ> <Ort>
+<Matrikelnummer>

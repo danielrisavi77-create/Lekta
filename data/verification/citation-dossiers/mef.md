@@ -2,10 +2,10 @@
 
 Stil: **MEF autor-godina (službeni Pravilnik o diplomskom radu)** (token `mef`)
 Izvor: Pravilnik o diplomskom radu Medicinskog fakulteta u Zagrebu (upute za citiranje literature) (`mef-pravilnik-diplomski-2023`)
-Snapshot: `data/sources/mef/mef-pravilnik-diplomski-2023.pdf` (hash `2f1e177187c7...`)
+Snapshot: `data/sources/mef/mef-pravilnik-diplomski-2023.txt` (hash `84186edb6cd0...`)
 
 ## knjiga  [str. 27] (derived)
-Otvori PDF: `data/sources/mef/mef-pravilnik-diplomski-2023.pdf#page=27`
+Otvori PDF: `data/sources/mef/mef-pravilnik-diplomski-2023.txt#page=27`
 ```
 TEMPLATE: {authors} ({year}) {title}. {place}: {publisher}.
 QUOTE   : Autor (2010a, b, c). Ako je riječ o knjizi, navodi se autor (godina) Naslov knjige, mjesto   [grep: OK]
@@ -14,7 +14,7 @@ NAPOMENA: Pravilo prozom (str. 27): 'autor (godina) Naslov knjige, mjesto izdanj
 ```
 
 ## poglavlje  [str. 28] (derived)
-Otvori PDF: `data/sources/mef/mef-pravilnik-diplomski-2023.pdf#page=28`
+Otvori PDF: `data/sources/mef/mef-pravilnik-diplomski-2023.txt#page=28`
 ```
 TEMPLATE: {authors} ({year}) {title}. U: {editor} (Ur.) {container}. {place}: {publisher}[[, str. {pages}]].
 QUOTE   : Haymaker W, Adams RD (Ur.) Histology and Histopathology of the Nervous System.   [grep: OK]
@@ -23,7 +23,7 @@ NAPOMENA: Worked-example za poglavlje je u ekstrakciji ODSJECEN: vidljiv je samo
 ```
 
 ## clanak  [str. 28] (worked-example)
-Otvori PDF: `data/sources/mef/mef-pravilnik-diplomski-2023.pdf#page=28`
+Otvori PDF: `data/sources/mef/mef-pravilnik-diplomski-2023.txt#page=28`
 ```
 TEMPLATE: {authors} ({year}) {title}. {container}[[ {volume}:{pages}]][[ doi:{doi}]]
 QUOTE   : Slifka MK, Whitton JL (2000) Clinical implications of dysregulated cytokine production. J   [grep: OK]
@@ -34,7 +34,7 @@ NAPOMENA: Jedini potpuni worked-example je clanak u tisku (advanced online acces
 ```
 
 ## mrezni  [str. 27] (derived)
-Otvori PDF: `data/sources/mef/mef-pravilnik-diplomski-2023.pdf#page=27`
+Otvori PDF: `data/sources/mef/mef-pravilnik-diplomski-2023.txt#page=27`
 ```
 TEMPLATE: {authors} ({year}) {title}. {url}
 QUOTE   : mrežnoj stranici, navodi se toč na adresa mrežne stranice.   [grep: OK]
@@ -43,7 +43,7 @@ NAPOMENA: Izvor izrijekom trazi samo tocnu adresu mrezne stranice; oblik 'autor 
 ```
 
 ## zavrsni  [str. 27] (derived)
-Otvori PDF: `data/sources/mef/mef-pravilnik-diplomski-2023.pdf#page=27`
+Otvori PDF: `data/sources/mef/mef-pravilnik-diplomski-2023.txt#page=27`
 ```
 TEMPLATE: {authors} ({year}) {title}. {place}: {institution}.
 QUOTE   : Autor (2010a, b, c). Ako je riječ o knjizi, navodi se autor (godina) Naslov knjige, mjesto   [grep: OK]
@@ -52,7 +52,7 @@ NAPOMENA: Pravilnik NE obraduje citiranje zavrsnih/diplomskih radova; predlozak 
 ```
 
 ## propis  [str. 27] (derived)
-Otvori PDF: `data/sources/mef/mef-pravilnik-diplomski-2023.pdf#page=27`
+Otvori PDF: `data/sources/mef/mef-pravilnik-diplomski-2023.txt#page=27`
 ```
 TEMPLATE: {authors} ({year}) {title}. {container}[[ {issue}]].
 QUOTE   : Kako se toč no pišu literaturni navodi u popisu literature? Prvo, navode se abecednim   [grep: OK]

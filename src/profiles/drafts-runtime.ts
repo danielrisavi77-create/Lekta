@@ -16,6 +16,7 @@ import {
   type FanoutDraftFile,
 } from './drafts-merge';
 import { VERIFIED_PROFILE_REGISTRY, LEGAL_DEPARTMENT_REGISTRY } from './profile-registry';
+import { WORLD_DEPARTMENT_REGISTRY } from './department-registry';
 import type { VerifiedProfile, LegalDepartment, RuleEntry } from './profile-schema';
 import heavyProfiles from '../../data/profiles/verified-profiles-heavy.json';
 
@@ -63,6 +64,6 @@ for (const entry of VERIFIED_PROFILE_REGISTRY as unknown as Array<{ id: string }
 export const VERIFIED_PROFILES_WITH_DRAFTS: VerifiedProfile[] =
   VERIFIED_PROFILE_REGISTRY.map(withDrafts);
 
-/** Pravne katedre s pridruzenim staging nacrtima (za verifikacijske module). */
+/** Pravne katedre i odsjeci ili predmeti drugih zemalja s pridruzenim nacrtima (za verifikacijske module). */
 export const LEGAL_DEPARTMENTS_WITH_DRAFTS: LegalDepartment[] =
-  LEGAL_DEPARTMENT_REGISTRY.map(withDrafts);
+  [...LEGAL_DEPARTMENT_REGISTRY, ...WORLD_DEPARTMENT_REGISTRY].map(withDrafts);

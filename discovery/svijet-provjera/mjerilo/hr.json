@@ -7,8 +7,8 @@
    "sveuciliste": "Sveučilište u Zagrebu",
    "web": "https://www.pravo.unizg.hr/",
    "ishod": "nadjeno",
-   "provjereno": "2026-12-26",
-   "biljeska": "Opće upute preporučene; zasebne za socijalni rad.",
+   "provjereno": "2026-12-27",
+   "biljeska": "Opće upute preporučene; zasebne za socijalni rad. Diplomske upute 2021/22 zamijenjene su inačicom 2024/25 (27. 12. 2026.).",
    "upute": [
     {
      "url": "https://www.pravo.unizg.hr/wp-content/uploads/2024/05/Upute-za-oblikovanje-i-uredenje-teksta-i-navodenje-izvora_diplomski_zavrsni_rad.pdf",
@@ -27,11 +27,11 @@
      "nadjenoNa": null
     },
     {
-     "url": "https://www.pravo.unizg.hr/wp-content/uploads/2023/02/Upute_za_izradu_diplomskog_rada_2021-22_1.pdf",
-     "sha": "278bacc828637eec754614af",
+     "url": "https://www.pravo.unizg.hr/wp-content/uploads/2025/01/Upute_za_izradu_diplomskog_rada_2024-25.pdf",
+     "sha": "c2c9985ee78fa92447a3a14b",
      "vrsta": "diplomski",
      "oblikovanje": true,
-     "nacin": "data",
+     "nacin": "crawler",
      "nadjenoNa": null
     },
     {
@@ -77,15 +77,15 @@
    "sveuciliste": "Sveučilište u Zagrebu",
    "web": "https://www.kbf.unizg.hr/",
    "ishod": "nadjeno",
-   "provjereno": "2026-12-26",
-   "biljeska": "Prijedlog uputa 2017; stara adresa iz data traži provjeru posjetitelja.",
+   "provjereno": "2026-12-27",
+   "biljeska": "Konačna verzija umjesto prijedloga iz lipnja 2017. (27. 12. 2026.); čita ju crawler, a iz drugih mreža web zna tražiti provjeru posjetitelja.",
    "upute": [
     {
-     "url": "https://www.kbf.unizg.hr/wp-content/uploads/2024/04/Prijedlog-uputa-za-pisanje-zavrsnoga-i-diplomskoga-rada.pdf",
-     "sha": "79774e3286f33d654387e2f1",
+     "url": "https://www.kbf.unizg.hr/wp-content/uploads/2022/06/Upute-za-pisanje-zavrsnoga-i-diplomskoga-rada-KONACNA-VERZIJA.pdf",
+     "sha": "021dde27d695892287ed736a",
      "vrsta": "vise",
      "oblikovanje": true,
-     "nacin": "trazilica",
+     "nacin": "crawler",
      "nadjenoNa": null
     }
    ]
@@ -148,7 +148,7 @@
    "id": "fbf",
    "naziv": "Farmaceutsko-biokemijski fakultet",
    "sveuciliste": "Sveučilište u Zagrebu",
-   "web": "https://fbf.pharma.hr/",
+   "web": "https://www.pharma.unizg.hr/",
    "ishod": "nadjeno",
    "provjereno": "2026-12-26",
    "biljeska": "Samo specijalistički; diplomske upute iza Merlina, pharma.unizg.hr nedostupan.",
@@ -304,16 +304,24 @@
    "sveuciliste": "Sveučilište u Zagrebu",
    "web": "https://www.fhs.unizg.hr/",
    "ishod": "nadjeno",
-   "provjereno": "2026-12-26",
-   "biljeska": "Novije diplomske upute 2025/26 na fhs.hr vraćaju HTTP 403.",
+   "provjereno": "2026-12-27",
+   "biljeska": "Opće upute su iz 2021., na novoj adresi fakulteta; upute za 2025./2026. vrijede samo za Odsjek za psihologiju.",
    "upute": [
     {
-     "url": "https://www.fhs.hr/_download/repository/2021_2023__Nove_upute_za_prijavu_i_pisanje_zavrsnoga_i_diplomskoga_rada.doc.pdf",
+     "url": "https://www.fhs.unizg.hr/_download/repository/2021_2023__Nove_upute_za_prijavu_i_pisanje_zavrsnoga_i_diplomskoga_rada.doc.pdf",
      "sha": "91726744ca26a6363a89cb6c",
      "vrsta": "vise",
      "oblikovanje": true,
      "nacin": "data",
      "nadjenoNa": null
+    },
+    {
+     "url": "https://www.fhs.unizg.hr/_download/repository/Upute%20za%20pisanje%20diplomskog%202025.pdf",
+     "sha": "e1e45380df24a23ae8166d16",
+     "vrsta": "diplomski",
+     "oblikovanje": true,
+     "nacin": "crawler",
+     "nadjenoNa": "https://www.fhs.unizg.hr/psihologija/diplomskirad"
     }
    ]
   },
@@ -361,15 +369,15 @@
    "sveuciliste": "Sveučilište Sjever",
    "web": "https://www.unin.hr/",
    "ishod": "nadjeno",
-   "provjereno": "2026-12-26",
-   "biljeska": "Upute za završni/diplomski i doktorski.",
+   "provjereno": "2026-12-27",
+   "biljeska": "Upute za završni/diplomski i doktorski. Adresa inačice 2026 zamijenila je onu s oznakom 22.1.1; obje nose siječanj 2026.",
    "upute": [
     {
-     "url": "https://www.unin.hr/wp-content/uploads/Upute-za-oblikovanje-zavr%C5%A1nog-i-diplomskog-rada_22.1.1.docx",
-     "sha": "53d0ff0b8b1859985329170d",
+     "url": "https://www.unin.hr/wp-content/uploads/Upute-za-oblikovanje-zavr%C5%A1nog-i-diplomskog-rada_2026.docx",
+     "sha": "28548493ac26ad6f6a32b337",
      "vrsta": "vise",
      "oblikovanje": true,
-     "nacin": "data",
+     "nacin": "crawler",
      "nadjenoNa": null
     },
     {

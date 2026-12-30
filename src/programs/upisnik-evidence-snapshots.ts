@@ -13,7 +13,7 @@ interface EvidenceRow { programCode: string; evidence: { sourceUrl: string; sour
 export interface UpisnikEvidenceFile { decisions: EvidenceRow[]; exclusions: EvidenceRow[]; integratedGraduateCoverage?: EvidenceRow[] }
 /** Rucno potvrdjen prijepis skenirane snimke: sha256 tijela OCR pratitelja koje je covjek usporedio sa snimkom. */
 export interface OcrTranscript { textHash: string; verifiedBy: string; verifiedAt: string }
-export interface SnapshotSource { url: string; snapshotPath?: string; snapshotHash?: string; ocrTranscript?: OcrTranscript }
+export interface SnapshotSource { url: string; snapshotPath?: string; snapshotHash?: string; original?: { type: string; hash: string; ocr?: boolean }; ocrTranscript?: OcrTranscript }
 export interface SnapshotRatchet { schemaVersion: number; entries: Array<{ programCode: string; kind: 'decision' | 'exclusion'; sourceUrl: string }> }
 const ratchetKey = (e: { programCode: string; kind: string; sourceUrl: string }) => JSON.stringify([e.programCode, e.kind, e.sourceUrl]);
 function normalizeSnapshotQuote(s: string): string {
@@ -27,7 +27,7 @@ function normalizeSnapshotQuote(s: string): string {
 // opacity:0, DOCX tema ili uvjetnog oblikovanja.
 const inlineHtml = new Set('a abbr b bdi bdo cite code data dfn em font i kbd label mark q s samp small span strong sub sup time u var wbr'.split(' '));
 const omittedHtml = new Set('head script style noscript template title iframe object svg canvas dialog datalist noembed noframes rp option'.split(' '));
-function htmlText(s: string): string {
+export function htmlText(s: string): string {
   const window = new Window({ settings: {
     disableJavaScriptEvaluation: true, enableJavaScriptEvaluation: false,
     disableJavaScriptFileLoading: true, disableCSSFileLoading: true,
@@ -190,17 +190,18 @@ async function snapshotText(source: SnapshotSource, bytes: Uint8Array, readBytes
   const path = source.snapshotPath!;
   switch (extname(path).toLowerCase()) {
     case '.html': case '.htm': return htmlText(decode(bytes));
-    case '.pdf': {
-      const text = await pdfSnapshotText(bytes);
-      if (text.replace(/\s/gu, '').length > 200) return text;
-      const companion = readBytes(path.replace(/\.pdf$/iu, '.snapshot-ocr.txt'));
+    // `.txt` je tekst dokumenta umjesto datoteke; pratitelj skena i dalje nosi hash originala.
+    case '.txt': case '.pdf': {
+      const text = source.original ? decode(bytes).replace(/\f/gu, ' ') : await pdfSnapshotText(bytes);
+      if (!source.original?.ocr && text.replace(/\s/gu, '').length > 200) return text;
+      const companion = readBytes(path.replace(/\.(?:pdf|txt)$/iu, '.snapshot-ocr.txt'));
       const lines = (companion ? decode(companion).replace(/^\uFEFF/u, '') : '').replace(/\r\n/gu, '\n').split('\n');
-      if (lines[0] !== `# snapshotHash: ${source.snapshotHash}`) throw new Error('skenirana snimka bez OCR pratitelja');
+      if (lines[0] !== `# snapshotHash: ${source.original?.hash ?? source.snapshotHash}`) throw new Error('skenirana snimka bez OCR pratitelja');
       const body = lines.slice(2).join('\n');
       const bodyHash = createHash('sha256').update(body, 'utf8').digest('hex');
       if (lines[1] !== `# ocrTextHash: ${bodyHash}`) throw new Error('OCR pratitelj ne odgovara hashu vlastitog tijela');
       // Strojni OCR je pomocni tekst: zaglavlje veze pratitelja uz PDF, ali ne dokazuje da je tekst tocan prijepis.
-      // Dokaz je samo prijepis koji je covjek potvrdio uz snimku i koji registar veze uz isti hash tijela (Codex R1).
+      // Dokaz je samo prijepis potvrdjen uz snimku (covjek, ili OCR i agent neovisno; odluka 2026-12-27) koji registar veze uz isti hash tijela (Codex R1).
       // Bez toga je ishod nepoznat i odluka ne prolazi. Stari *-ocr.txt i *.ocr.txt nikad nisu dokaz.
       const transcript = source.ocrTranscript;
       if (!transcript || transcript.textHash !== bodyHash || !transcript.verifiedBy?.trim() || !transcript.verifiedAt?.trim()) {

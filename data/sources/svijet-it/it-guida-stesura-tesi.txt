@@ -1,0 +1,459 @@
+Guida essenziale alla stesura
+della tesi magistrale
+Chiara Bodei, Roberto Bruni, Gabriele Mencagli,
+Laura Semini, Jacopo Soldani, Massimo Torquati
+Dipartimento di Informatica, Universit`a di Pisa
+Sommario
+Questa guida ha lo scopo di aiutare lo studente a redigere una tesi chia-
+ra, ben strutturata e coerente: un lavoro impegnativo, ma di grande valore
+formativo. Non propone uno stile o una struttura rigidi, ma offre suggeri-
+menti pratici per affrontare la stesura con maggiore consapevolezza, rigore
+e autonomia, in linea con gli obiettivi del percorso universitario.
+Indice
+1 Introduzione 2
+2 Prima di iniziare 3
+3 Da dove iniziare 3
+4 Quantit`a o qualit`a? 4
+5 La lingua 6
+6 Originalit`a 6
+7 Eventuale uso di strumenti di IA generativa 7
+8 Struttura della tesi 8
+9 Cosa mettere nell’abstract? 9
+10 Cosa mettere nell’introduzione? 9
+1
+
+11 Cosa mettere nelle conclusioni? 9
+12 E gli altri capitoli? 10
+13 Come compilare e citare la bibliografia? 10
+14 Rileggere per migliorare 12
+15 Imprecisioni tipografiche 13
+16 Conclusioni 14
+1 Introduzione
+La tesi di laurea rappresenta un passaggio fondamentale nel percorso universita-
+rio: `e il momento in cui lo studente `e chiamato a elaborare in modo autonomo
+e strutturato un argomento, applicando le conoscenze acquisite, approfondendo
+tematiche specifiche, formulando riflessioni personali o sviluppando un progetto.
+La tesi non `e soltanto un prodotto finale, ma un processo formativo, che coinvolge
+ricerca, organizzazione dei contenuti e scrittura.
+Questa guida `e pensata per offrire indicazioni pratiche e consigli utili a chi
+si appresta a redigere la propria tesi di laurea. Non intende proporre uno schema
+rigido, ma strumenti che aiutino a scrivere in modo chiaro, coerente e consapevole,
+valorizzando il lavoro svolto e rendendolo leggibile, comprensibile e valutabile da
+chi legge.
+La tesi rappresenta un elaborato personale che ha lo scopo di illustrare e va-
+lorizzare il progetto di ricerca svolto, attraverso l’analisi, l’elaborazione e l’in-
+terpretazione critica dei risultati, con l’obiettivo di costruire un discorso solido e
+coerente. Alla base di una buona tesi c’`e sempre una domanda significativa o un
+problema ben formulato, che chiarisca fin dall’inizio perch´e vale la pena affron-
+tare l’argomento e cercarne una risposta. Mostrare la rilevanza del tema scelto `e
+essenziale: aiuta chi legge a comprendere il senso del lavoro e guida lo studente
+nello sviluppo dell’elaborato.
+Inoltre la tesi costituisce il principale strumento di valutazione da parte del
+relatore, del controrelatore e della commissione di laurea, e pu`o diventare un ri-
+ferimento importante per chi intenda proseguire con un dottorato, o un percorso
+professionale coerente con l’ambito di studio.
+Per questi motivi si raccomanda la massima cura nella preparazione della te-
+si, dedicando il tempo necessario alla raccolta del materiale, alla stesura del te-
+2
+
+sto e alla rilettura finale. La scrittura della tesi costituisce un’occasione forma-
+tiva preziosa anche sul piano delle competenze argomentative, metodologiche e
+comunicative.
+L’importanza di non scoraggiarsi
+`E del tutto normale provare ansia o sentirsi sopraffatti all’idea di dover scrivere
+una tesi. Si tratta spesso della prima esperienza di scrittura estesa e articolata su
+un argomento specialistico, e la responsabilit`a che accompagna questo lavoro pu`o
+generare timori o incertezze.
+Questa guida nasce anche per ridurre quel senso di smarrimento, offrendo
+strumenti concreti e suggerimenti pratici che permettano di affrontare la scrittura
+con maggiore serenit`a, metodo e consapevolezza.
+2 Prima di iniziare
+Data la maggiore estensione e complessit`a della tesi rispetto, ad esempio, alla rela-
+zione di tirocinio, una pianificazione preliminare ben strutturata `e indispensabile.
+Disporre di uno schema chiaro (la cos`ı detta “scaletta”) consente di distribuire
+logicamente contenuti, argomentazioni e fonti all’interno dei capitoli, evitando
+ridondanze e incoerenze.
+Ancor prima di iniziare a scrivere, `e importante preparare con attenzione le
+basi della tesi. Poich´e il lavoro di ricerca richiede tempo, `e consigliabile prendere
+appunti lungo tutto il percorso, annotando non solo gli sviluppi tecnici o teorici,
+ma anche i suggerimenti, i chiarimenti e le osservazioni del relatore. Questa abi-
+tudine permette di tenere traccia delle decisioni prese, facilita la fase di scrittura e
+rende pi`u semplice ricostruire i passaggi chiave e motivare le scelte effettuate nel
+corso del lavoro.
+3 Da dove iniziare
+Una domanda ricorrente tra gli studenti `e: “Esiste un template (una struttura tipo)
+da cui partire?”. La risposta breve `e no. Lo stile della relazione pu`o variare in base
+al tipo di tesi. Per avere un’idea sulla struttura generale, si rimanda alla Sezione 8
+di questa guida.
+3
+
+`E importante mantenere, in ogni caso, uno stile uniforme nella redazione della
+tesi. Si possono utilizzare strumenti di editing come LATEX o OpenOffice/Word,
+che offrono modelli base da cui partire.
+Per chi sceglie LATEX un buon punto di partenza `e la piattaforma Overleaf [3],
+che offre numerosi template gratuiti. L’uso di LATEX `e particolarmente indicato per
+chi deve inserire formule matematiche, codice sorgente o tabelle complesse. Per
+risorse e guide in italiano su LATEX si pu`o consultare il sito del Gruppo Utilizzatori
+Italiani di TeX (GuIT) [2], che raccoglie documentazione introduttiva e un forum
+di supporto.
+4 Quantit`a o qualit`a?
+La domanda pi`u frequente `e: “quanto deve essere lunga la tesi?” Purtroppo per
+questa domanda non esiste una risposta univoca. Non c’`e una lunghezza ottimale
+valida per tutti i casi: molto dipende dal tipo di oggetto della tesi, dal livello
+di dettaglio necessario e da fattori puramente tipografici come il carattere (font)
+utilizzato, l’interlinea, l’inserimento di immagini o di porzioni di codice.
+Ci`o che conta non `e tanto il numero di pagine, quanto la capacit`a di fornire
+una descrizione chiara, completa e proporzionata del lavoro svolto, evitando sia
+l’eccesso di sintesi sia l’accumulo di informazioni superflue.
+Di seguito vengono fornite alcune indicazioni di massima, sia quantitative che
+qualitative, utili per orientarsi nella stesura della tesi.
+Quantitativamente:
+• il carattere utilizzato dovrebbe essere leggibile (come, ad esempio, Times
+New Roman o Arial), di almeno 12 pt, con interlinea singola (meglio 1,5);
+le note e le citazioni ampie dovrebbero essere di almeno 10 pt;
+• le immagini dovrebbero essere corredate di descrizioni testuali alternative;
+• per facilitare la navigazione, si dovrebbero adottare stili strutturati (titoli,
+paragrafi, elenchi);
+• orientativamente, la lunghezza consigliata per la relazione `e di circa 50
+pagine;
+• non c’`e limite massimo alla lunghezza, ma prima di oltrepassare le 150
+pagine `e bene riflettere sull’essenzialit`a e sull’efficacia di quanto si `e scritto.
+4
+
+Qualitativamente:
+• lo stile della tesi deve essere chiaro e ragionato, pi`u vicino a quello di una
+relazione scientifico-tecnica che a quello di un racconto personale. Non
+basta elencare quello che si `e fatto, ma `e importante spiegare il perch´e delle
+scelte, collegare quanto fatto agli obiettivi del progetto di tesi e mostrare
+come si `e arrivati ai risultati ottenuti;
+• il testo deve essere scorrevole e conciso, evitando ripetizioni inutili;
+• il testo deve contenere le informazioni necessarie al lettore per comprendere
+e apprezzare il lavoro svolto;
+• il testo deve essere ben strutturato, in modo da rendere facile ritrovare i
+contenuti di interesse;
+• `e preferibile utilizzare font leggibili e comuni, evitando quelli inusuali che
+possono rendere faticosa la lettura;
+• si consiglia di “giustificare” il testo (allineamento a sinistra e a destra della
+pagina), lasciando una riga vuota a separazione di paragrafi non direttamen-
+te collegati e utilizzando un rientro di 3–4 spazi all’inizio dei capoversi;
+• limitare l’uso del grassetto e del corsivo che potrebbero appesantire la
+lettura;
+• l’uso della sottolineatura `e generalmente sconsigliato;
+• tabelle, figure e frammenti di codice devono: (i) essere accompagnati da una
+didascalia, (ii) commentati adeguatamente nel testo principale, per chiarirne
+il significato, nonch´e (iii) opportunamente riferiti nel corpo della relazione;
+• usare riferimenti espliciti ed estesi per figure e tabella (ad esempio, Tabella
+3.1) ed evitare di usare evitate “seguente” o “di seguito” (come in “la figura
+di seguito”);
+• per evitare ambiguit`a e ridondanze, tutti gli acronimi introdotti devono es-
+sere spiegati per esteso (ad esempio, Internet of Things (IoT)) e solamente
+la prima volta che compaiono nel testo. In LATEX esistono pacchetti dedicati
+alla gestione degli acronimi, come ad esempio acro. La Figura 1 ne mostra
+un semplice esempio di utilizzo.
+5
+
+\ begin { verbatim }
+\ usepackage { acro }
+\ DeclareAcronym { iot }{
+short = IoT ,
+long = Internet of Things
+}
+...
+\ begin { document }
+...
+The \ ac { iot } paradigm is widely used .
+Later references to \ ac { iot } are abbreviated .
+Testo mostrato:
+The Internet of Things (IoT) paradigm is widely used. Later references to IoT are
+abbreviated.
+Figura 1: LATEX package acro: esempio d’uso.
+5 La lingua
+Se la tesi deve essere redatta in inglese, `e richiesta un’attenzione ancora maggiore
+alla correttezza linguistica, alla chiarezza espositiva e all’uso di uno stile accade-
+mico appropriato. Va fatta attensione anche alle norme tipografiche che possono
+leggermente differire da quelle italiane. `E importante infine evitare traduzioni
+letterali dall’italiano.
+6 Originalit`a
+Il testo della tesi deve essere originale. Se si riportano parti tratte da altre fon-
+ti, `e indispensabile indicare chiaramente quali e, se possibile, l’autore, anche
+nel caso di materiale scaricato dalla rete o tradotto automaticamente (o semi-
+automaticamente). Appropriarsi del lavoro altrui senza citazione non `e eticamente
+corretto e va evitato con cura. Si raccomanda inoltre di verificare la coerenza e la
+correttezza del materiale introdotto nella relazione, soprattutto se si tratta di tradu-
+zioni automatiche. Le stesse regole valgono per l’inclusione di esempi, immagini,
+figure e tabelle.
+6
+
+7 Eventuale uso di strumenti di IA generativa
+L’intelligenza artificiale generativa (come ChatGPT, GitHub Copilot o strumenti
+simili) pu`o offrire un supporto utile e flessibile in diverse fasi della redazione della
+tesi, sia per la scrittura del testo sia per la produzione di codice.
+Questi strumenti possono essere utili come supporto alla scrittura per:
+• migliorare la scorrevolezza e la chiarezza del testo;
+• elaborare sintesi preliminari di documenti o materiali;
+• proporre idee durante la fase di brainstorming o per strutturare l’indice;
+• verificare la coerenza tra sezioni o supportare la rilettura finale.
+Nel caso della scrittura di codice, l’AI pu`o aiutare inoltre a:
+• proporre strutture iniziali o esempi riutilizzabili;
+• esplorare soluzioni alternative a problemi tecnici;
+• chiarire l’uso di librerie o sintassi poco note;
+• individuare errori comuni o suggerire miglioramenti.
+In ogni caso `e fondamentale che:
+• la responsabilit`a del contenuto resti in capo allo studente: la relazione
+deve riflettere un’elaborazione personale, e non una semplice riformulazio-
+ne automatica;
+• i contenuti generati siano verificati, rielaborati e compresi in modo critico
+dallo studente;
+• si descriva brevemente il metodo di verifica dei risultati adottato (ad esem-
+pio, confronto con la letteratura scientifica, revisione umana, utilizzo di
+ulteriori fonti indipendenti);
+• nel caso del codice, siano rispettati eventuali vincoli di licenza e il codi-
+ce incluso sia controllato (per evitare errori e vulnerabilit`a), giustificato e
+pienamente compreso.
+L’AI pu`o rappresentare un valido strumento di supporto, come un correttore
+ortografico avanzato o una consulenza esterna, ma non sostituisce il processo di
+scrittura, n´e il lavoro progettuale individuale.
+7
+
+Dichiarazione sull’uso di strumenti di AI generativa. L’uso di strumenti di AI
+generativa, se presente, deve essere dichiarato in modo trasparente, specificando
+in quale fase `e stato impiegato e con quali finalit`a (ad esempio, “ `E stato utilizzato
+ChatGPT per la revisione stilistica del Capitolo 3”). Tale dichiarazione relativa
+non dovrebbe comparire all’interno del corpo principale della relazione, ma deve
+essere collocata in modo separato e ben visibile, ad esempio:
+• al termine dell’introduzione, subito dopo la struttura della tesi; oppure
+• in una pagina dedicata, al termine del documento; oppure
+• in una sezione dedicata dei ringraziamenti, se presenti.
+8 Struttura della tesi
+La tesi pu`o naturalmente variare in base alla sua tipologia (compilativa, di ricerca,
+sperimentale) e al taglio scelto, ma in generale si compone, nell’ordine, delle
+seguenti parti:
+1. un frontespizio (con titolo, nome del candidato, nome del relatore/nomi dei
+relatori);
+2. un abstract, ovvero una breve panoramica dell’intera tesi;
+3. l’indice, con l’elenco dei capitoli e delle sezioni numerate;
+4. una parte iniziale (Introduzione), che presenta sinteticamente il contesto e
+gli obiettivi del lavoro di tesi, quindi la struttura della relazione;
+5. uno o pi`u capitoli sulle basi di partenza e le conoscenze preliminari (teori-
+che o tecniche) su cui `e fondato il lavoro, inclusi eventuali tecnologie, gli
+strumenti, i linguaggi o ambienti adottati ;
+6. una o pi`u capitoli centrali che descrivono lo sviluppo del lavoro di tesi e gli
+obiettivi raggiunti;
+7. una parte finale (Conclusioni) con una sintesi ragionata del lavoro svolto,
+dei risultati ottenuti e dei possibili sviluppi futuri;
+8. la bibliografia (con l’elenco dei siti e dei documenti consultati);
+8
+
+9. una o pi`u appendici (non `e obbligatorio averne), se si ritiene utile includere
+materiale ulteriore, come codice sorgente, esempi complessi, documenta-
+zione pi`u dettagliata di parti del lavoro, e cos`ı via.
+Ciascuna di queste sezioni e ogni capitolo devono iniziare in una pagina dispari.
+Nel caso in cui una parte o un capitolo terminino su una pagina dispari, la pagina
+pari successiva deve essere lasciata in bianco.
+Infine, si ricorda che non `e obbligatorio fornire una versione stampata della
+tesi: `e richiesta esclusivamente la consegna in formato digitale. Qualora si ritenga
+opportuno stamparla, `e possibile rivolgersi a una copisteria per l’impostazione
+corretta dell’impaginazione e dei margini.
+9 Cosa mettere nell’abstract?
+`E una parte fondamentale della tesi, poich´e sar`a certamente letta dai membri della
+commissione di laurea e da chiunque la consulti. Ha lo scopo di presentare il
+lavoro svolto e i risultati ottenuti, permettendo al lettore di decidere se proseguire
+o meno con la lettura.
+10 Cosa mettere nell’introduzione?
+L’introduzione ha un ruolo fondamentale nel presentare al lettore (in particola-
+re, al controrelatore e alla commissione di laurea) l’oggetto del lavoro di tesi e
+nell’inquadrarne rapidamente il contesto.
+`E opportuno quindi descrivere brevemente il settore in cui si colloca la te-
+si, chiarire quali obiettivi il lavoro di tesi si prefigge, mostrando perch´e sono
+significativi, come li si `e affrontati e quali risultati sono stati raggiunti.
+L’introduzione dovrebbe terminare con un paragrafo che descrive la struttura
+della tesi, elencando per ciascun capitolo gli argomenti in esso trattati.
+11 Cosa mettere nelle conclusioni?
+Il capitolo conclusivo rappresenta una parte centrale della tesi. Qui si riassumono
+i punti principali trattati, si evidenziano gli obiettivi raggiunti e li si confronta con
+quelli presenti in letteratura, per mostrare in che misura il lavoro svolto contri-
+buisce al dibattito scientifico o tecnico sull’argomento. `E anche il momento per
+9
+
+una riflessione critica sull’efficacia dell’approccio adottato, sull’adeguatezza de-
+gli strumenti e delle scelte metodologiche. Infine, `e utile riconoscere eventuali
+limiti del lavoro svolto e, se possibile, proporre sviluppi futuri o suggerimenti per
+ricerche successive.
+`E, insieme all’introduzione, il capitolo pi`u rilevante della tesi, perch´e con-
+sente di tirare le fila del percorso compiuto e di attribuirgli un senso compiuto e
+motivato.
+12 E gli altri capitoli?
+Ogni capitolo dovrebbe
+• aprirsi con una breve introduzione che ne espliciti l’obiettivo e anticipi
+brevemente i contenuti trattati;
+• concludersi con un breve paragrafo, in cui si si riassumono i punti prin-
+cipali emersi nel capitolo e si crea un collegamento logico con il capitolo
+successivo.
+In relazione agli obiettivi del lavoro di tesi, `e opportuno includere una descri-
+zione dello stato dell’arte, ovvero un quadro sintetico di quanto `e gi`a stato fatto
+nello stesso ambito.
+Questo aiuta a contestualizzare il lavoro, a riconoscere i contributi esistenti e
+a chiarire in che modo la tesi si inserisce nel panorama della letteratura o delle
+soluzioni disponibili.
+13 Come compilare e citare la bibliografia?
+La bibliografia dovrebbe contenere l’elenco completo delle fonti consultate, rite-
+nute significative per il lavoro svolto, siano esse articoli su riviste scientifiche o su
+atti di congresso, libri, monografie, manuali o siti web, utili per l’approfondimento
+degli argomenti trattati e delle tecnologie e strumenti utilizzati.
+Si consiglia di non creare una sezione a parte denominata “Sitografia” o con
+termini simili: anche i siti web possono essere elencati nella bibliografia, insieme
+agli altri materiali. Nel caso di fonti online, `e buona prassi indicare anche la data
+dell’ultimo accesso, poich´e i contenuti web possono variare nel tempo o diventare
+non pi`u disponibili.
+10
+
+Riferimenti bibliografici
+[1] BlueJ, Ambiente di sviluppo. http://www.bluej.org
+[2] C. Horstmann, Concetti di Informatica e Fondamenti di Java settima edi-
+zione, Hoepli, 2020.
+[3] Java, Distribuzione Sun. http://java.sun.com
+Figura 2: Esempio di bibliografia
+Per ogni voce bibliografica si dovrebbe sempre cercare di fornire tutte le in-
+formazioni che potrebbero essere utili a reperirne la fonte, come ad esempio il ti-
+tolo completo, l’autore, l’editore e l’anno di pubblicazione e l’URL di documenti
+disponibili online.
+I riferimenti presenti nella bibliografia possono essere ordinati in due modi: (i)
+elencati in ordine alfabetico degli autori (in caso di pi`u opere dello stesso autore,
+anche per anno di pubblicazione), oppure (ii) nell’ordine col quale compaiono le
+citazioni nella relazione. Il primo metodo `e per`o il pi`u diffuso e quindi preferibile.
+A ciascun riferimento dovrebbe essere associato un codice identificativo uni-
+co che serve a citarlo nella relazione, da usare tra parentesi quadre nel testo, ad
+esempio: [3]. Sebbene siano diffusi anche codici alfanumerici, si consiglia di usa-
+re semplici codici numerici, assegnati progressivamente agli elementi dell’elenco
+(partendo da 1). Un elenco di riferimenti bibliografici esemplificativo `e riportato
+in Figura 2.
+Come specificato in [7], l’architettura software ...
+Nel caso ci siano pi`u riferimenti da citare di seguito, si raccomanda di usare
+una sola coppia di parentesi quadrate per racchiuderli tutti e di usare la virgola
+come separatore. Esempio:
+Come specificato in [7,11,12], l’architettura software ...
+Solitamente la bibliografia viene collocata alla fine della relazione: lo studente
+pu`o decidere, secondo le proprie preferenze, se metterla prima o dopo eventuali
+appendici.
+Ovviamente, ogni riferimento elencato dovrebbe essere citato nella tesi e tutti
+i riferimenti citati nella tesi dovrebbero comparire nella bibliografia. (LATEX e altri
+11
+
+software per la preparazione di documenti offrono funzionalit`a utili per gestire
+correttamente le citazioni e prevenire errori banali, come mancate corrispondenze,
+riferimenti doppi, numerazioni incoerenti. Si raccomanda di consultare la guida
+del vostro sistema per sfruttarne al meglio le potenzialit`a.
+14 Rileggere per migliorare
+La scrittura su supporto elettronico tende a concentrare l’attenzione sui paragrafi
+immediatamente adiacenti (precedenti o successivi) a quello che stiamo modifi-
+cando,1 riducendo cos`ı la visione d’insieme e aumentando il rischio di perdere la
+coerenza logica dell’intera sezione o del capitolo.
+Solo una rilettura attenta e completa della tesi pu`o far emergere queste incoe-
+renze e permettere di correggerle in maniera opportuna. A tal fine si consiglia di
+lasciare trascorrere un paio di giorni prima di procedere alla rilettura, in modo da
+rivedere il testo con maggiore distacco e “a mente fresca”.
+Perch´e la rilettura sia davvero efficace, `e utile seguire alcune semplici ma
+importanti regole.
+• Procedere in maniera sequenziale (dalla pagina del titolo, fino alla biblio-
+grafia ed eventuali appendici)
+• Evitare pause (per non interrompere la coerenza logica della rilettura).
+• Mantenere un’estrema concentrazione.
+• Essere critici (se un passaggio risulta poco chiaro persino a chi lo ha scritto,
+va riformulato, altrimenti il significato risulter`a completamente oscuro alla
+maggior parte dei lettori).
+La tesi deve essere fruibile anche da chi non ha troppa familiarit`a con il setto-
+re specifico del lavoro di tesi. Per questo si raccomanda di provare a far leggere
+bozze preliminari della tesi ad almeno due persone con profili diversi: possibil-
+mente una con buona conoscenza del tema trattato e un’altra che ne abbia solo
+una visione generale. Accettate di buon grado i loro suggerimenti e se qualcuno
+vi segnala che un punto non si capisce, non aggrappatevi alla convinzione che sia
+chiaro: spesso non `e cos`ı. In questi casi `e meglio riformulare.
+1Un fenomeno che potremmo denominare “What You See Is What You Write About”
+(WYSIWYWA) e che `e indotto dalle dimensioni della finestra di editing sullo schermo.
+12
+
+Infine, quasi tutti i moderni editor di testo comprendono strumenti di con-
+trollo ortografico (semi-)automatico, per facilitare la rilettura e correggere pi`u
+facilmente errori di battitura o refusi.
+15 Imprecisioni tipografiche
+Nei documenti digitali `e facile introdurre piccoli errori e imprecisioni tipografiche,
+spesso poco evidenti nella lettura a schermo, ma che balzano all’occhio durante
+la lettura di copie cartacee. Si tratta di sviste comuni che, pur non essendo gravi,
+ma possono dare un’impressione di poca cura al lettore. Di seguito sono riportati
+alcuni esempi scelti tra gli errori pi`u diffusi.
+• Uso errato dell’apostrofo al posto dell’accento: si eviti di usare nella rela-
+zione l’apostrofo al posto dell’accento, ad esempio piu’, invece di “pi`u”.
+• Uso corretto degli accenti (gravi e acuti): prestare attenzione alla distinzio-
+ne tra accento grave e acuto: ad esempio, si scrive “perch´e”, “affinch´e”,
+“poich´e” (accento acuto); “citt`a”, “universit`a”, “gi`a”, “l`a” (accento gra-
+ve). L’accento tonico va infine indicato nelle parole il cui significato cam-
+bia in base alla posizione dell’accento (ad esempio, `ancora e anc´ora). Le
+lettere accentate sono correttamente supportate sia dalle tastiere che da-
+gli strumenti di scrittura pi`u comuni: non ci sono motivi per non usarle
+correttamente.
+• “ad” di solito si usa se la parola dopo inizia con “a”, mentre “ed” si usa se
+la parola dopo inizia con “e”.
+• Spaziature errate per le parentesi: lasciare sempre uno spazio prima di una
+parentesi aperta, ma non dopo. Non lasciare lo spazio prima della parentesi
+chiusa. Lasciare uno spazio dopo una parentesi chiusa a meno che essa
+sia seguita da punteggiatura (come, ad esempio, un punto, una virgola).
+Esattamente come nella frase precedente a questa.
+• Spaziature errate per la punteggiatura: non lasciare spazi prima di un sim-
+bolo di punteggiatura. Lasciare sempre uno spazio dopo un simbolo di
+punteggiatura. Esattamente come nella frase precedente a questa.
+• Spaziature errate per le note: non lasciare spazi prima del riferimento al-
+la nota (il numerino sovrascritto). Se il riferimento va messo vicino a un
+13
+
+segno di punteggiatura, il segno di punteggiatura dovrebbe precedere il
+riferimento.
+• Abuso di acronimi: non usare troppi acronimi per facilitare la lettura.
+• Abuso di termini inglesi: evitare di usare indifferentemente un termine in-
+glese e il corrispettivo termine italiano. Quando possibile meglio usare ter-
+mini italiani: il termine inglese corrispettivo, che magari viene usato pi`u
+comunemente, pu`o essere citato tra parentesi la prima volta che compare il
+termine italiano per facilitare la comprensione del testo, ad esempio sistema
+di versionamento del codice (version control).
+• Traduzioni automatiche inconsistenti: se sono stati utilizzati traduttori au-
+tomatici si raccomanda di controllare attentamente il testo da essi prodotto
+prima di inserirlo nella relazione: si pu`o infatti incorrere in errori di senso
+o incoerenze.
+16 Conclusioni
+Questa guida ha fornito indicazioni pratiche e consigli per la redazione della tesi
+magistrale, soffermandosi su:
+• le finalit`a della relazione e il suo valore formativo;
+• la struttura consigliata, con la funzione di ciascuna sezione;
+• le caratteristiche dello stile di scrittura, che deve essere chiaro, argomentato
+e tecnico;
+• gli aspetti formali, come la coerenza stilistica e l’uso corretto di punteggia-
+tura, accenti, spaziature, e citazioni delle fonti;
+• l’importanza della rilettura e della revisione finale;
+• l’uso responsabile dell’AI generativa, da dichiarare con trasparenza se im-
+piegata.
+• alcune attenzioni utili a garantire una buona leggibilit`a e accessibilit`a del
+testo, specialmente se in formato digitale.
+14
+
+L’obiettivo non `e imporre regole rigide, ma offrire uno strumento utile per af-
+frontare la scrittura con maggiore consapevolezza, efficacia e autonomia, tenendo
+conto sia del contenuto che del lettore a cui `e destinato. Redigere una buona te-
+si richiede impegno, tempo e attenzione, ma rappresenta un’occasione preziosa
+per riflettere sui contributi tecnico-scientifici oggetto dello studio e valorizzarne
+i risultati. Infine, scrivere la relazione `e a tutti gli effetti un esercizio di scrittura
+tecnica: un’attivit`a formativa che consente di sviluppare competenze redazionali
+utili anche in prospettiva futura, nella stesura della tesi di laurea, cos`ı come nel-
+la preparazione di documentazione tecnica, relazioni di progetto o presentazioni
+professionali nel contesto lavorativo.
+Testi di approfondimento Per orientarsi e approfondire, esistono numerosi ma-
+nuali e guide sulla stesura della tesi. Un riferimento classico in italiano `e Come si
+fa una tesi di laurea di Umberto Eco [1]. Per la scrittura in inglese si veda [4].
+Riferimenti bibliografici
+[1] Eco, U.: Come si fa una tesi di laurea. La Nave di Teseo (2017)
+[2] Gruppo Utilizzatori Italiani di TeX: Sito ufficiale del GuIT. https://www.
+guitex.org/home/, ultimo accesso 8 novembre 2025
+[3] Overleaf: Overleaf - online LaTeX editor. https://www.overleaf.com/
+(2025), ultimo accesso 8 novembre 2025
+[4] Strunk, W., White, E.B.: The elements of style. https://www.bartleby.
+com/lit-hub/the-elements-of-style/ (nd), ultimo accesso 8 novembre
+2025
+15

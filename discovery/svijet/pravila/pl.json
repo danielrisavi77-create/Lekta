@@ -1,0 +1,5108 @@
+{
+ "zemlja": "PL",
+ "inacica": 3,
+ "dokumenti": [
+  {
+   "id": "pl-akademia-wsb-nlu-sve",
+   "naziv": "Akademia WSB-NLU",
+   "url": "https://www.wsb-nlu.edu.pl/pl/wpisy/najczestsze-bledy-przy-pisaniu-pracy-dyplomowej-sprawdz-na-co-uwazac",
+   "naslov": "7 najczęstszych błędów przy pisaniu pracy dyplomowej. Sprawdź, na co uważać podczas pisania pracy magisterskiej, licencjackiej i inżynierskiej!",
+   "sha256": "57e417337758f5fead4783832ff5f4273ee2bfd95492e78b0b9a38f2b340a5a4",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "pl-slaski-uniwersytet-medyczny-w-katowicacha-sve",
+   "naziv": "Slaski Uniwersytet Medyczny w Katowicacha",
+   "url": "https://bip.sum.edu.pl/attachments/download/1517",
+   "naslov": "Zasady przeprowadzania egzaminów dyplomowych i obron prac dyplomowych z wykorzystaniem metod i technik ksztłacenia na odległość - obowiązujące od 30 VI 2020 r. ",
+   "sha256": "1931c06ec21b8958626718e1deef027b92e60294e73ed41d6b29bea812c12855",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "pl-niepubliczna-wyzsza-szkola-medyczna-sve",
+   "naziv": "Niepubliczna Wyższa Szkoła Medyczna",
+   "url": "https://nwsm.pl/fcp/mP1UFOAA-Klo3Fi83U0x2A2h1UAkbElYcXyN0AjgNNThoVRkrATNtA2E5KnFdVD1CFTgCCRYcUCJCLjlWdEItJjESWWgaJypLHCAicUtUYhM3/_users/code_FLwUPLx86Jlw0Oi06MRE5UCM1XBoVGA/zasady_pisania_pracy_magisterskiej.pdf",
+   "naslov": "Zasady pisania prac dyplomowych obowiązujące na kierunku Kosmetologia- studia II stopnia zasady_pisania_pracy_magisterskiej.pdf",
+   "sha256": "8089426ec4bc9924496cd193c2f278e534bf7371bf6e78cc246b5e04dba1c8d4",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Calibri",
+      "Times New Roman"
+     ],
+     "citat": "margines górny, dolny i prawy szerokość 2,5 cm, margines lewy 3,5 cm Rodzaj czcionki Times New Roman lub Calibri",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "Ogólne zasady druku pracy: Papier biały wielkość A4 druk dwustronny Ustawienia strony: margines górny, dolny i prawy szerokość 2,5 cm, margines lewy 3,5 cm",
+     "mjesto": "stranica 1"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-niepubliczna-wyzsza-szkola-medyczna-sve",
+   "naziv": "Niepubliczna Wyższa Szkoła Medyczna",
+   "url": "https://nwsm.pl/fcp/mP1UFOAA-Klo3Fi83U0x2A2h1UAkbElYcXyN0AjgNNThoVRkrATNtA2E5KnFdVD1CFTgCCRYcUCJCLjlWdEItJjESWWgaJypLHCAicUtUYhM3/_users/code_FLwUPLx86Jlw0Oi06MRE5UCM1XBoVGA/pielegniarstwo_-_zasady_pisania_pracy_dyplomowej.pdf",
+   "naslov": "Instrukcja pisania pracy dyplomowej - PIELĘGNIARSTWO pielegniarstwo_-_zasady_pisania_pracy_dyplomowej.pdf",
+   "sha256": "57a57a1fad4abdbfbf2e960d007bcdd2e33ff3969e6a583b5c7b8b2ed047bb42",
+   "pravila": {
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "Ogólne zasady druku pracy: Papier biały wielkość A4 druk dwustronny Ustawienie strony: margines górny, dolny i prawy szerokość 2,5cm, margines lewy 3,5 cm",
+     "mjesto": "stranica 1"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-politechnika-wroclawska-wbliw",
+   "naziv": "Wydział Budownictwa Lądowego i Wodnego",
+   "url": "https://wbliw.pwr.edu.pl/d/eGBUKOTtQKxVvA0F0ShNuClBQSX54WkFABWdbExYbWGFBRAg9RgNtcXccVjU3ClVBDkNKe35YVVsU/instrukcja_w02_wprowadzanie_specjalnosci_do_tematu_pracy_dyplomowej_w_systemie_apd_2024-2.pdf",
+   "naslov": "Instrukcja_W02 Wprowadzanie specjalności do tematu pracy dyplomowej w systemie APD 2024-2",
+   "sha256": "d2f029544ecae38117b408ef7cc34c94870235050abfb46789f89062b027d80f",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "pl-politechnika-wroclawska-wch",
+   "naziv": "Wydział Chemiczny",
+   "url": "https://wch.pwr.edu.pl/studenci/dyplomanci/standardy-pracy-dyplomowej",
+   "naslov": "Standardy Pracy Dyplomowej / Wydział Chemiczny",
+   "sha256": "fe3140e2744dc0a1a1162b5ef1f9599e5ec6b2104dfe31b293da3d3430e7b06c",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Czcionka: 12 pkt, Times New Roman",
+     "mjesto": "odlomak 256",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Czcionka: 12",
+     "mjesto": "odlomak 256",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2
+     },
+     "citat": "Marginesy: lewy 3,5 cm, prawy 2 cm, górny 2,5 cm, dolny 2,5 cm",
+     "mjesto": "odlomak 259"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-politechnika-wroclawska-wggg",
+   "naziv": "Wydział Geoinżynierii, Górnictwa i Geologii",
+   "url": "https://wggg.pwr.edu.pl/d/LGBUKOTtQKxVvA010ShNuClBQSXx-X0FABWdbExYbWGFBRAg9RgNtcXccVjU3ClVBDkBDeHlVVVUU/wytyczne_redakcji_pracy_dyplomowej_1.docx",
+   "naslov": "Pobierz wytyczne redakcji pracy dyplomowej",
+   "sha256": "34340171be4baf771f9c4e881d803b0958333b0e722cd0aba86729187a69ea3b",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "pl-politechnika-wroclawska-wmat",
+   "naziv": "Wydział Matematyki",
+   "url": "https://wmat.pwr.edu.pl/studenci/dyplomanci/praca-dyplomowa-zalecenia-edytorskie",
+   "naslov": "Praca dyplomowa – zalecenia edytorskie – Wydział Matematyki",
+   "sha256": "e1ef891b42626f002ff6cb3c6c3573978367adc6c168387be845961d0212f08f",
+   "pravila": {
+    "prored": {
+     "vrijednost": 1,
+     "citat": "Formatowanie: format stron A4, druk obustronny, tekst wyjustowany, interlinia pojedyncz",
+     "mjesto": "odlomak 287"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-politechnika-wroclawska-wme",
+   "naziv": "Wydział Mechaniczno-Energetyczny",
+   "url": "https://wme.pwr.edu.pl/studenci/przebieg-studiow/dyplomanci/zalecenia-edytorskie",
+   "naslov": "Zalecenia edytorskie pracy dyplomowej / Wydział Mechaniczno-Energetyczny",
+   "sha256": "d92716322c3ca921a2d933d60dd46277bebb9795f5a824a4132e20cd1b230a08",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Calibri"
+     ],
+     "citat": "Czcionka treści pracy: czcionka bezszeryfowa (zalecana Calibri",
+     "mjesto": "odlomak 483",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Czcionka treści pracy: czcionka bezszeryfowa (zalecana Calibri) 12",
+     "mjesto": "odlomak 483",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "Tekst wyjustowany z pojedynczą interlini",
+     "mjesto": "odlomak 484"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Marginesy: górny, dolny, lewy, prawy − 25 mm",
+     "mjesto": "odlomak 479"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-politechnika-wroclawska-wppt",
+   "naziv": "Wydział Podstawowych Problemów Techniki",
+   "url": "https://wppt.pwr.edu.pl/studenci/dyplomanci/zalecenia-edytorskie",
+   "naslov": "Zalecenia edytorskie / Wydział Podstawowych Problemów Techniki",
+   "sha256": "8f89ed72205942a22c4ac0e0c7c9742bf92f7c877197c8dcaae0ec56146674cd",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Font size: basic text 12",
+     "mjesto": "odlomak 278"
+    },
+    "prored": {
+     "vrijednost": 1.2,
+     "citat": "Line spacing: multiple of 1.2",
+     "mjesto": "odlomak 276",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-politechnika-wroclawska-wz",
+   "naziv": "Wydział Zarządzania",
+   "url": "https://wz.pwr.edu.pl/d/JGBUKOTtQKxVvAkZpREFBPF0WUXJ_Wl9OSylDC0QHFm9PFQk5Eht1FRMSWHoFPFgHFkhCfnhZXVFaOA/szablon_pracy_dyplomowej_wz_2022_v2025.docx",
+   "naslov": "Szablon pracy dyplomowej",
+   "sha256": "20abea7fbc0c63f3ccca83a09132c51de57e40121e70d6b08a60e6c9023536d1",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "pl-politechnika-wroclawska-wz",
+   "naziv": "Wydział Zarządzania",
+   "url": "https://wz.pwr.edu.pl/d/qGBUKOTtQKxVvAkZpREFBPF0WUXJ0W0FABWdbEwMZWGFBRAg9RgNtcXccVjU3ClVBDkNFfHhdXlcU/thesis_template_2022_v2025.docx",
+   "naslov": "Thesis template",
+   "sha256": "2d1a5a29afaf9a7f5842c8e9ec646e4ca0125ec4582942d2a15b424740d96123",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "pl-politechnika-wroclawska-wz",
+   "naziv": "Wydział Zarządzania",
+   "url": "https://wz.pwr.edu.pl/d/aGBUKOTtQKxVvAkZpREFBPF0WUXJ0W0FABWdbEwMZWGFBRAg9RgNtcXccVjU3ClVBDkNFfHhdXlYU/requirements_for_diploma_theses_dissertations_v2025.docx",
+   "naslov": "Bachelor and Master thesis requirements",
+   "sha256": "bd65d5c9ca4695aa9fdd21675703e9769d852a718d7bc378b786bb638ecd708a",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Font: Times New Roman",
+     "mjesto": "odlomak 95",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-politechnika-wroclawska-wz",
+   "naziv": "Wydział Zarządzania",
+   "url": "https://wz.pwr.edu.pl/d/8GBUKOTtQKxVvAkZpREFBPF0WUXJ9XF9OSylDC0QSFG9PFQk5Eht1FRMSWHoFPFgHFkhCfnhaWVRdOA/thesis_template_2022.docx",
+   "naslov": "Thesis template",
+   "sha256": "ae65588f9bbd678e2ce87ba5faa0ddfccf3be08f8cc74c6954ca7993f5331073",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "pl-politechnika-wroclawska-wz",
+   "naziv": "Wydział Zarządzania",
+   "url": "https://wz.pwr.edu.pl/d/2GBUKOTtQKxVvAkZpREFBPF0WUXJ9XF9OSylDC0QSFG9PFQk5Eht1FRMSWHoFPFgHFkhCfnhaWVRaOA/requirements_for_diploma_theses_dissertations.docx",
+   "naslov": "Requirements for diploma thesis/dissertations",
+   "sha256": "066212e28e99999d9e1ed25936ad605f9f344fec5a88197de52d37fd7cd53248",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Font: Times New Roman",
+     "mjesto": "odlomak 95",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-politechnika-wroclawska-wz",
+   "naziv": "Wydział Zarządzania",
+   "url": "https://wz.pwr.edu.pl/d/LGBUKOTtQKxVvAkZpREFBPF0WUXJ6VVlOSylDC0QHFm9PFQk5Eht1FRMSWHoFPFgHFkhCfnheXVBaOA/zalacznik_do_uchwaly_nr_5_szablon_pracy_dyplomowej_wz_2022_2.docx",
+   "naslov": "załącznik docx",
+   "sha256": "1422352b2577ee5f90934337f671aa952f6c801aa402ef9818ecc0a3e7220445",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "pl-akademia-gorniczo-hutnicza-im-stanislawa-staszica-spacetech",
+   "naziv": "Wydział Technologii Kosmicznych",
+   "url": "https://spacetech.agh.edu.pl/home/wtk/dokumenty/PL_EN_Thesis_writing_and_editing_guidelines.pdf",
+   "naslov": "Thesis writing and editing guidelines Thesis writing and editing guidelines",
+   "sha256": "65794b0737c80bb0858dd26f8136c0edfaf5c033fd824c9727507a1229722106",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Fonts and sizes: Main text: Times New Roman",
+     "mjesto": "stranica 4"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Fonts and sizes: Main text: Times New Roman 12",
+     "mjesto": "stranica 4"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-akademia-swietokrzyska-wnoz",
+   "naziv": "Wydział Nauk o Zdrowiu",
+   "url": "https://wnoz.ujk.edu.pl/files/Dyplomowanie/Dyplomowanie/Wytyczne%20prac%20dyplomowych/Wytyczne%20do%20pisania%20prac%20dyplomowych.doc?v=1747390666",
+   "naslov": "Wytyczne do pisania prac dyplomowych.doc 16.05.2025 12:17 98,00 KB (otwiera się w nowej karcie)",
+   "sha256": "149f0daabb0d3b768dc018356c6d2bafec2a541fd915aa9a6433adaf787ca994",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Czcionka podstawowa: Times New Roman",
+     "mjesto": "odlomak 91",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Czcionka podstawowa: Times New Roman 12",
+     "mjesto": "odlomak 91",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Interliniaw tekściegłównym: 1,5",
+     "mjesto": "odlomak 95",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-akademia-swietokrzyska-ws",
+   "naziv": "Wydział Sztuki",
+   "url": "https://ws.ujk.edu.pl/wp-content/uploads/2022/06/Regulamin-przygotowania-pracy-dyplomowej_Sztuki-plastyczne_I-i-II-st-1.pdf",
+   "naslov": "Regulamin przygotowania pracy dyplomowej Sztuki plastyczne I i II st",
+   "sha256": "8669d8df43830a03bf5bc00d6b436e90750d9e8ecf9fdedc644f0af0b9affddf",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Tekst: czcionka Times New Roman",
+     "mjesto": "stranica 4"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Tekst: czcionka Times New Roman, 12",
+     "mjesto": "stranica 4"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 3.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "Margines lewy: 3,5 cm; margines prawy: 2,5 cm, górny: 2,5 cm, dolny: 3,5 cm",
+     "mjesto": "stranica 4"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-akademia-swietokrzyska-ws",
+   "naziv": "Wydział Sztuki",
+   "url": "https://ws.ujk.edu.pl/wp-content/uploads/2026/06/REGULAMIN-PRZYGOTOWANIA-PRACY-DYPLOMOWEJ_WZOR_-D.DS_po-korekcie-BM.pdf",
+   "naslov": "Regulamin przygotowania pracy dyplomowej",
+   "sha256": "496a0cc456cc3a9a6bd2fa869ac53bbab2ebea54588ac1d0e91a20c4a109fa77",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Tekst: czcionka Times New Roman",
+     "mjesto": "stranica 4"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Tekst: czcionka Times New Roman, 12",
+     "mjesto": "stranica 4"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 3.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "Margines lewy: 3,5 cm; margines prawy: 2,5 cm, górny: 2,5 cm, dolny: 3,5 cm",
+     "mjesto": "stranica 5"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-politechnika-poznanska-cat",
+   "naziv": "Wydział Informatyki i Telekomunikacji",
+   "url": "https://cat.put.poznan.pl/sites/default/files/programy/Zasady%20redakcji%20pracy%20dyplomowej.pdf",
+   "naslov": "Zasady redakcji prac dyplomowych Zapoznaj się z obowiązującymi wytycznymi dotyczącymi przygotowania redakcyjnego pracy dyplomowej na Wydziale Informatyki i Tele",
+   "sha256": "d7ca50c7adc8bf3e9bb8da49e4714dc5d2fa1b3057f4d2061f165b0961232bc8",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "jak wzory, przykłady powinny być wyróżnione z tekstu poprzez pozostawienie odstępu 12 punkt",
+     "mjesto": "stranica 8"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "i prawej, wcięcie 1 cm (stałe w całej pracy), czcionka Times New Roman – 11 pkt., odstęp 1,5 wiersz",
+     "mjesto": "stranica 5",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-politechnika-poznanska-fem",
+   "naziv": "Wydział Inżynierii Zarządzania",
+   "url": "https://fem.put.poznan.pl/sites/default/files/inline-files/Dokumenty_dyplom/ENG_Regulamin_Prac_Dyplomowych_wyd_12.pdf",
+   "naslov": "Regulations for diploma theses and diploma exam process for fields of study",
+   "sha256": "c1438e80c48ab524d13c3065e4716920ad6f152cff78f606484067f8cd99505d",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Times New Roman"
+     ],
+     "citat": "When preparing a diploma thesis, the following formatting rules should be adopted: - Times New Roman or Arial",
+     "mjesto": "stranica 7",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-politechnika-poznanska-fem",
+   "naziv": "Wydział Inżynierii Zarządzania",
+   "url": "https://fem.put.poznan.pl/sites/default/files/inline-files/Regulamin_Prac_Dyplomowych_wyd_10_z_02_10_2023.pdf",
+   "naslov": "https://fem.put.poznan.pl/sites/default/files/inline-files/Regulamin_Prac_Dyplomowych_wyd_10_z_02_10_2023.pdf",
+   "sha256": "490958c5505f44f1af0de72230ec72b5dbb7d659e93430132a57461bad40764f",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Times New Roman"
+     ],
+     "citat": "Podczas opracowywania pracy dyplomowej należy przyjąć następujące ustalenia:  czcionka Times New Roman lub Arial",
+     "mjesto": "stranica 7",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "pogrubione,  marginesy: wewnętrzny 3,5 cm, zewnętrzny 2,5 cm, górny i dolny 2,5 cm,  odstępy między wierszami 1,5",
+     "mjesto": "stranica 7",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-politechnika-poznanska-fem",
+   "naziv": "Wydział Inżynierii Zarządzania",
+   "url": "https://fem.put.poznan.pl/sites/default/files/inline-files/Dokumenty_dyplom/Regulamin_prac_dyplomowych_oraz_egzaminu_dyplomowego_WIZ.pdf",
+   "naslov": "Regulamin realizacji prac dyplomowych oraz przebiegu egzaminu dyplomowego",
+   "sha256": "174852bab16ec8b7fdc8511338a6e6a3ae74b1daf407b12f557bc8b77d13d9e9",
+   "sken": true,
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Times New Roman"
+     ],
+     "citat": "opracowywania pracy dyplomowej należy przyjąć następujące zasady formatowania: — czcionka Times New Roman lub Arial",
+     "mjesto": "stranica 7",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "— odstępy między wierszami 1,5",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-politechnika-poznanska-wilit",
+   "naziv": "Wydział Inżynierii Lądowej i Transportu",
+   "url": "https://wilit.put.poznan.pl/sites/default/files/2025-10/PJK_WILiT_5_Zalacznik_1_Wzor_pracy_dyplomowej%20%282%29.docx",
+   "naslov": "Wzór pracy dyplomowej",
+   "sha256": "9d485bd630bc49127052376291ddef9ba02e39de755c8f448ffe2d282d390fba",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Pracę należy pisać czcionką 11-punktową, Times New Roman",
+     "mjesto": "odlomak 32"
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "pisany jest wersalikami, czcionką 11",
+     "mjesto": "odlomak 99"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-politechnika-poznanska-wilit",
+   "naziv": "Wydział Inżynierii Lądowej i Transportu",
+   "url": "https://wilit.put.poznan.pl/sites/default/files/2021-10/PJK_WILiT_5_Zalacznik_2_Diploma_thesis_template_0.docx",
+   "naslov": "Diploma thesis template Otwórz plik w nowym oknie",
+   "sha256": "21cb3754239a88ad9ca12ce21a1ab835b2f9be5bfa012c2cc483e9d959ed8eef",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "content of the thesis is followed by a bibliography - list of references (10-point font, Times New Roman",
+     "mjesto": "odlomak 84",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": "Name and SURNAME (12 pt",
+      "mjesto": "odlomak 8",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 11,
+      "citat": "on the even page: name and surname (9 pt font, centered) and page number (11",
+      "mjesto": "odlomak 24",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "pl-politechnika-poznanska-wilit",
+   "naziv": "Wydział Inżynierii Lądowej i Transportu",
+   "url": "https://wilit.put.poznan.pl/sites/default/files/2024-01/Regulamin%20wyr%C3%B3%C5%BCnienia%20rozpraw%20doktorskich%20oraz%20przyznawania%20nagr%C3%B3d.pdf.pdf",
+   "naslov": "Regulamin wyróżnienia rozpraw doktorskich oraz przyznawania nagród.pdf.pdf Otwórz plik w nowym oknie",
+   "sha256": "68aba92cd08d48e33298ae4750bdd9a375fbb74127c4685e4186a4d30343ac48",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "pl-politechnika-krakowska-im-tadeusza-kosciuszki-sve",
+   "naziv": "Politechnika Krakowska im. Tadeusza Kościuszki",
+   "url": "https://wieik.pk.edu.pl/wp-content/uploads/2023/08/Szablon_pracy_dyplomowej.docx",
+   "naslov": "Szablon_pracy_dyplomowej.docx",
+   "sha256": "5014b6a7b8ca7a0bd2c993824bf43bb55b95900137dd61bb0e8d9a10375bbee3",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Tekst pracy należy napisać czcionką Time New Roman 12",
+     "mjesto": "odlomak 36"
+    },
+    "prored": {
+     "vrijednost": 1.25,
+     "citat": "Tekst pracy należy napisać czcionką Time New Roman 12, odstęp 1,25 wiersz",
+     "mjesto": "odlomak 36"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3.5,
+      "dolje": 3.5,
+      "lijevo": 3.5,
+      "desno": 3.5
+     },
+     "citat": "Do całości pracy należy zastosować wyjustowanie akapitów, lewy margines ma wynosić 3,5 cm, natomiast pozostałe",
+     "mjesto": "odlomak 36"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-politechnika-krakowska-im-tadeusza-kosciuszki-sve",
+   "naziv": "Politechnika Krakowska im. Tadeusza Kościuszki",
+   "url": "https://mech.pk.edu.pl/wp-content/uploads/2026/01/Wzor-pracy-dyplomowej-WM_2026.docx",
+   "naslov": "wzór pracy dyplomowej WM 2026",
+   "sha256": "6bc7f145e217be46cce5b8cba67b84b46ad29b613e9715d2094a9e3a7da8d8e1",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Tekst pracy należy napisać czcionką Time New Roman 11 lub Arial 11",
+     "mjesto": "odlomak 86"
+    },
+    "prored": {
+     "vrijednost": 1.25,
+     "citat": "Tekst pracy należy napisać czcionką Time New Roman 11 lub Arial 11, odstęp 1.25 wiersz",
+     "mjesto": "odlomak 86"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3.5,
+      "dolje": 3.5,
+      "lijevo": 3.5,
+      "desno": 3.5
+     },
+     "citat": "Do całości pracy zastosować wyjustowanie akapitów, lewy margines ma wynosić 3.5 cm natomiast pozostałe",
+     "mjesto": "odlomak 86"
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Arial",
+       "Times New Roman"
+      ],
+      "citat": "UWAGA! Praca dyplomowa może być pisana czcionką Times New Roman lub Arial",
+      "mjesto": "odlomak 60"
+     },
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "Tekst pracy należy napisać czcionką Time New Roman 11 lub Arial",
+      "mjesto": "odlomak 86"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pl-politechnika-krakowska-im-tadeusza-kosciuszki-sve",
+   "naziv": "Politechnika Krakowska im. Tadeusza Kościuszki",
+   "url": "https://imf.pk.edu.pl/wp-content/uploads/2026/11/Wytyczne-dla-prac-dyplomowych_17.11.2026.pdf",
+   "naslov": "Wytyczne i zalecenia dotyczące formatowania i redagowania, które należy stosować podczas przygotowywania prac dyplomowych na Wydziale Inżynierii Materiałowej i ",
+   "sha256": "58c159c29c38a7cd08c8360e9a68acaffbc7bfe099e9d2176527dff57c6eea7b",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Aptos",
+      "Arial",
+      "Calibri",
+      "Cambria",
+      "Liberation Serif",
+      "Times New Roman"
+     ],
+     "citat": "Times New Roman, Arial, Calibri, Aptos, Cambria, Liberation Serif",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-politechnika-krakowska-im-tadeusza-kosciuszki-it",
+   "naziv": "Strona wydziału",
+   "url": "https://it.pk.edu.pl/wp-content/uploads/2024/06/Wytyczne_prace_dyplomowe_Informatyka.pdf",
+   "naslov": "Wytyczne dla Autorów prac dyplomowych inżynierskich i magisterskich realizowanych na kierunku Informatyka",
+   "sha256": "845aa049c8e7533a594570f35d46949a91e7378f9f657cc87625c8beaf48ab04",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "górny 12 pkt",
+     "mjesto": "stranica 13",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "prored": [
+     {
+      "vrijednost": 1.5,
+      "citat": "odstęp między wierszami (interlinia): 1,5",
+      "mjesto": "stranica 10",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 1,
+      "citat": "Górny odstęp akapitu powinien być ustawiony na wartość 6 pkt, a dolny 12 pkt, interlinia wynosi 1",
+      "mjesto": "stranica 12",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "pl-kujawska-szkola-wyzsza-we-wloclawku-sve",
+   "naziv": "Kujawska Szkoła Wyższa we Włocławku",
+   "url": "https://ksw.wloclawek.pl/images/dydaktyka/zarzadzenie_43_2021-zasady_praca_dyplomowa.pdf",
+   "naslov": "POBIERZ",
+   "sha256": "c1df39e9dc8e0fe0eb5715ffd6885043b9028f960762f7c477a46edd63d96654",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "pl-warsaw-chrzescijanska-akademia-teologiczna-w-warszawie-sve",
+   "naziv": "Warsaw Chrześcijańska Akademia Teologiczna w Warszawie",
+   "url": "https://bip.chat.edu.pl/images/Dokumenty/Zarzadzenia%20Dziekana%20WNS/2021_Zarzadzenia%20Dziekana%20WNS/komunikat-nr-1_2021.pdf",
+   "naslov": "WYMOGI FORMALNE PRACY DYPLOMOWEJ – TEKST JEDNOLITY (PDF)",
+   "sha256": "779ca21a33e879c9cd727950517759d875c2c35ea0f9f10265f9082239624128",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "b) Wielkość i rodzaj czcionki:  Tekst: czcionka 12 Times New Roman",
+     "mjesto": "stranica 2"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "b) Wielkość i rodzaj czcionki:  Tekst: czcionka 12",
+     "mjesto": "stranica 2"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "interlinia 1,5",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "powinna być wykonana zgodnie z następującymi zasadami: 1) Formatowanie tekstu: a) Marginesy: od lewej 3,5 cm (odległość umożliwiająca bindowanie kartek), pozostałe 2,5 cm",
+     "mjesto": "stranica 2"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-warsaw-chrzescijanska-akademia-teologiczna-w-warszawie-sve",
+   "naziv": "Warsaw Chrześcijańska Akademia Teologiczna w Warszawie",
+   "url": "https://chat.edu.pl/app/uploads/2021/04/uchwala-nr-15-2021-rwt-chat-w-sprawie-przyjecia-regulaminu-wykonywania-i-oceniania-prac-dyplomowychw-wt-chat.pdf",
+   "naslov": "Regulaminie wykonywania i oceniania prac dyplomowych w Wydziale Teologicznym Chrześcijańskiej Akademii Teologicznej w Warszawie",
+   "sha256": "5c8f0e2457de3779975771fe78ac066912e21fa4a6282356304f976e3504e5ec",
+   "sken": true,
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "2) Wielkość i rodzaj czcionki: tekst: czcionka 12 Times New Roman",
+     "mjesto": "stranica 5"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "2) Wielkość i rodzaj czcionki: tekst: czcionka 12",
+     "mjesto": "stranica 5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "interlinia 1,5",
+     "mjesto": "stranica 5",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "Formatowanie i struktura tekstu 1) Marginesy: od lewej 3,5 cm (oprawa klejona), pozostałe 2,5 cm",
+     "mjesto": "stranica 5"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-politechnika-lodzka-ftims",
+   "naziv": "Wydział Fizyki Technicznej, Informatyki i Matematyki Stosowanej W7",
+   "url": "https://ftims.p.lodz.pl/sites/ftims/files/2026-02/Wymogi%20formalno-edycyjne%20pisania%20pracy%20dyplomowej%20w%20P%C5%81.pdf",
+   "naslov": "Wymogi formalno-edycyjne pisania pracy dyplomowej w PŁ.pdf",
+   "sha256": "e90e1efcab30aeef839a7ba0b6f3afd40c2fb48cada2a150b0bfc2179555f5f8",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "po zewnętrznej stronie z odbiciem lustrzanym na stronach parzystych i nieparzystych – czcionka 12",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-politechnika-lodzka-i24",
+   "naziv": "Instytut Informatyki Stosowanej I24",
+   "url": "https://i24.p.lodz.pl/sites/i24/files/2023-11/Za%C5%82%C4%85cznik%20nr%2010%20-%20Wymogi%20formalno-edycyjne%20pisania%20pracy%20dyplomowej.docx",
+   "naslov": "Wymogi formalno-edycyjne Załącznik nr 10 - Wymogi formalno-edycyjne pisania pracy dyplomowej.docx",
+   "sha256": "9473b7d61099a82e17228c22c69c3c58753a3650f5b86294bd7802c648f98a96",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Calibri",
+      "Helvetica",
+      "Tahoma",
+      "Verdana"
+     ],
+     "citat": "Czcionka: Calibri, Arial, Tahoma, Helvetica, Verdana",
+     "mjesto": "odlomak 16",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "tekst podstawowy - 12pkt",
+     "mjesto": "odlomak 21"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-politechnika-lodzka-i24",
+   "naziv": "Instytut Informatyki Stosowanej I24",
+   "url": "https://i24.p.lodz.pl/sites/i24/files/2023-11/Annex%20No.%2010%20-%20Formal%20and%20editorial%20requirements%20of%20thesis%20writing.docx",
+   "naslov": "Formal and editorial requirements Annex No. 10 - Formal and editorial requirements of thesis writing.docx",
+   "sha256": "48f2e18af0d8472018f53c46173a6227da01497fac261649d667f204daa0b945",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Calibri"
+     ],
+     "citat": "Font: Calibri",
+     "mjesto": "odlomak 14",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "basic text - 12pts",
+     "mjesto": "odlomak 19"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Line spacing 1.5",
+     "mjesto": "odlomak 8",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-politechnika-lodzka-ie",
+   "naziv": "Instytut Elektroniki I23",
+   "url": "https://ie.p.lodz.pl/sites/i23/files/2024-10/Za%C5%82%C4%85cznik%20nr%2010%20-%20Wymogi%20formalno-edycyjne%20pisania%20pracy%20dyplomowej.docx",
+   "naslov": "Załącznik nr 10 - Wymogi formalno-edycyjne pisania pracy dyplomowej.docx",
+   "sha256": "9473b7d61099a82e17228c22c69c3c58753a3650f5b86294bd7802c648f98a96",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Calibri",
+      "Helvetica",
+      "Tahoma",
+      "Verdana"
+     ],
+     "citat": "Czcionka: Calibri, Arial, Tahoma, Helvetica, Verdana",
+     "mjesto": "odlomak 16",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "tekst podstawowy - 12pkt",
+     "mjesto": "odlomak 21"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-politechnika-lodzka-ie",
+   "naziv": "Instytut Elektroniki I23",
+   "url": "https://ie.p.lodz.pl/sites/i23/files/2024-10/Annex%20No.%2010%20-%20Formal%20and%20editorial%20requirements%20of%20thesis%20writing.docx",
+   "naslov": "Annex No. 10 - Formal and editorial requirements of thesis writing.docx",
+   "sha256": "48f2e18af0d8472018f53c46173a6227da01497fac261649d667f204daa0b945",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Calibri"
+     ],
+     "citat": "Font: Calibri",
+     "mjesto": "odlomak 14",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "basic text - 12pts",
+     "mjesto": "odlomak 19"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Line spacing 1.5",
+     "mjesto": "odlomak 8",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-politechnika-lodzka-ie",
+   "naziv": "Instytut Elektroniki I23",
+   "url": "https://ie.p.lodz.pl/sites/i23/files/2023-06/Z_75_2022_22_12_2022.docx",
+   "naslov": "Regulamin dyplomowania oraz Procedury antyplagiatowej prac dyplomowych w Politechnice Łódzkiej Z_75_2022_22_12_2022.docx",
+   "sha256": "c361580003c7c9267c46cb290dc8344a48910b6101d38592e50ab827171c180f",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "tekst podstawowy - 12pkt",
+     "mjesto": "odlomak 483"
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Arial",
+       "Calibri",
+       "Helvetica",
+       "Tahoma",
+       "Verdana"
+      ],
+      "citat": "Czcionka: Calibri, Arial, Tahoma, Helvetica, Verdana",
+      "mjesto": "odlomak 478",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Calibri"
+      ],
+      "citat": "<Calibri",
+      "mjesto": "odlomak 538",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "pl-politechnika-lodzka-ife",
+   "naziv": "Centrum Kształcenia Międzynarodowego - International Faculty of Engineering",
+   "url": "https://www.ife.p.lodz.pl/sites/ife/files/2026-07/Z_6_2025%2011_03_2025.pdf",
+   "naslov": "Regulamin dyplomowania oraz Procedura antyplagiatowa prac dyplomowych w PŁ Z_6_2025 11_03_2025.pdf",
+   "sha256": "3d03cd479f1090725d1f8a645155f74ea15aea9ce7c156d2c1a86c8a45b897c5",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Calibri"
+     ],
+     "citat": "Temat pracy w języku prowadzenia studiów <Calibri",
+     "mjesto": "stranica 27",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "po zewnętrznej stronie z odbiciem lustrzanym na stronach parzystych i nieparzystych – czcionka 12",
+     "mjesto": "stranica 25",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-politechnika-lodzka-imsi",
+   "naziv": "Instytut Mechatroniki i Systemów Informatycznych I25",
+   "url": "https://imsi.p.lodz.pl/sites/i25/files/2023-06/WYMOGI_FORMALNO-EDYCYJNE_PISANIA_PRACY_DYPLOMOWEJ_3.pdf",
+   "naslov": "Wymogi edycyjne pisania pracy dyplomowej",
+   "sha256": "a7b113c583d36a2b1799e026822a2454687e4777740b26b7b84f56241c77c6ee",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "tekst podstawowy - 12pkt",
+     "mjesto": "stranica 2"
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Calibri"
+      ],
+      "citat": "Temat pracy w języku prowadzenia studiów <Calibri",
+      "mjesto": "stranica 1",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial",
+       "Calibri",
+       "Helvetica",
+       "Tahoma",
+       "Verdana"
+      ],
+      "citat": "przed akapitem Do wyboru Czcionka: Calibri, Arial, Tahoma, Helvetica, Verdana",
+      "mjesto": "stranica 2",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "pl-politechnika-lodzka-woiz",
+   "naziv": "Instytut Zarządzania I82",
+   "url": "https://woiz.p.lodz.pl/sites/wzip/files/2025-04/Zarz%C4%85dzenie%20Nr%206_2025%20Rektora%20Politechniki%20%C5%81%C3%B3dzkiej%20z%20dnia%2011%20marca%202025%20r.%20w%20sprawie%20Regulaminu%20dyplomowania%20oraz%20Procedury%20antyplagiatowej%20prac%20dyplomowyc.pdf",
+   "naslov": "Zarządzenie Nr 6/2025 Rektora Politechniki Łódzkiej z dnia 11 marca 2025r. w sprawie Regulaminu dyplomowania oraz Procedury antyplagiatowej prac dyplomowych w P",
+   "sha256": "3d03cd479f1090725d1f8a645155f74ea15aea9ce7c156d2c1a86c8a45b897c5",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Calibri"
+     ],
+     "citat": "Temat pracy w języku prowadzenia studiów <Calibri",
+     "mjesto": "stranica 27",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "po zewnętrznej stronie z odbiciem lustrzanym na stronach parzystych i nieparzystych – czcionka 12",
+     "mjesto": "stranica 25",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-politechnika-warszawska-arch",
+   "naziv": "Strona główna - Wydział Architektury Politechniki Warszawskiej",
+   "url": "https://www.arch.pw.edu.pl/arch/content/download/7364/43465/file/Diploma%20Thesis%20Editing%20Guidelines%20at%20WUT.pdf",
+   "naslov": "Diploma Thesis Editing Guidelines at WUT",
+   "sha256": "84d0434cd44b8f29a8fdcec7257550d9a3186a65b008f9afe5afef33e0b6ce46",
+   "pravila": {},
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Helvetica"
+      ],
+      "citat": "2) for Helvetica",
+      "mjesto": "stranica 2",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "2) for Helvetica (Switzerland) – Arial",
+      "mjesto": "stranica 2",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial",
+       "Verdana"
+      ],
+      "citat": "Arial, Verdana",
+      "mjesto": "stranica 4",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "Times New Roman",
+      "mjesto": "stranica 4",
+      "nejasno": true
+     }
+    ],
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": "in translation into a language other than English (1 page long, single line spacing, font 12",
+      "mjesto": "stranica 3",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 11,
+      "citat": "top and bottom – 25 mm recommended Typeface (font) sans serif typeface size 11",
+      "mjesto": "stranica 4",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "pl-politechnika-warszawska-ee",
+   "naziv": "Main page - FACULTY OF ELECTRICAL ENGINEERING",
+   "url": "https://isod.ee.pw.edu.pl/isod-portal/file?key=FTD202607282019/M6YAn6HCTPOzfgSPKL50pA",
+   "naslov": "Załącznik do Zarządzenia Dziekana WE nr 1 2024-2028 - Regulamin zatwierdzania i wydawania tematow prac dyplomowych.pdf",
+   "sha256": "c3deee7299253da841d3b9f6d6395df56d24397bf8f2a882a84526af620ca0b6",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "pl-politechnika-warszawska-ee",
+   "naziv": "Main page - FACULTY OF ELECTRICAL ENGINEERING",
+   "url": "https://isod.ee.pw.edu.pl/isod-portal/file?key=FTD202201122019/YpSpow9wzwHsWOPJTBe2w",
+   "naslov": "ELEK-mgr - wzór okładki pracy dyplomowej magisterskiej.pdf",
+   "sha256": "df37e8eaf75ad7d16a1422d00aeebd7f3a85b219c7b82ab1a699850703b9a271",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "pl-politechnika-warszawska-ee",
+   "naziv": "Main page - FACULTY OF ELECTRICAL ENGINEERING",
+   "url": "https://isod.ee.pw.edu.pl/isod-portal/file?key=FTD202201122019/QykqTW1DuYa4ki8yvUiEqw",
+   "naslov": "ELEK-inz. wzór okładki pracy dyplomowej inżynierskiej.pdf",
+   "sha256": "66cf81b7c76d8c1a8118d23e1fc0b25e8f11ae1378632f5ca0502ba271d9830e",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "pl-politechnika-warszawska-gik",
+   "naziv": "Strona główna - Wydział Geodezji i Kartografii PW",
+   "url": "https://www.gik.pw.edu.pl/content/download/1577/8806/file/Wymogi%20edytorskie%20dla%20prac%20dyplomowych.pdf",
+   "naslov": "Wymogi edytorskie dla prac dyplomowych",
+   "sha256": "2de1a446af50f1ba0843bd3e54f030a0ad4cf45f9232c8d76b45bc8daef9d11c",
+   "pravila": {},
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Helvetica"
+      ],
+      "citat": "2) dla Helvetica",
+      "mjesto": "stranica 2",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "2) dla Helvetica (Switzerland) – Arial",
+      "mjesto": "stranica 2",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial",
+       "Verdana"
+      ],
+      "citat": "Arial, Verdana",
+      "mjesto": "stranica 4",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "Times New Roman",
+      "mjesto": "stranica 4",
+      "nejasno": true
+     }
+    ],
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": "dyplomu w tłumaczeniu na język inny niż angielski (objętość 1 strona, odstęp pojedynczy, czcionka 12",
+      "mjesto": "stranica 3",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 11,
+      "citat": "górny i dolny - 25 mm zalecane Krój pisma (czcionka): kroje bezszeryfowe rozmiar 11",
+      "mjesto": "stranica 4",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "pl-politechnika-warszawska-gik",
+   "naziv": "Strona główna - Wydział Geodezji i Kartografii PW",
+   "url": "https://www.gik.pw.edu.pl/content/download/1521/8487/file/Wzor_okladki_pracy_dyplomowej_magisterskiej_WGiK_tyl.pdf",
+   "naslov": "Wzor_okladki_pracy_dyplomowej_magisterskiej_WGiK_tyl",
+   "sha256": "ecbdfb6a9f669866221975e7a38ada7de537e23e0eae21aa9ffb43cfa3b40c7a",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "pl-politechnika-warszawska-gik",
+   "naziv": "Strona główna - Wydział Geodezji i Kartografii PW",
+   "url": "https://www.gik.pw.edu.pl/content/download/1520/8483/file/Wzor_okladki_pracy_dyplomowej_magisterskiej_WGiK_przod.pdf",
+   "naslov": "Wzor_okladki_pracy_dyplomowej_magisterskiej_WGiK_przod",
+   "sha256": "f4c3d9b6767f73e3694f7bff0b2825d85e58a4d5631cff740715ba7415cc71c0",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "pl-politechnika-warszawska-gik",
+   "naziv": "Strona główna - Wydział Geodezji i Kartografii PW",
+   "url": "https://www.gik.pw.edu.pl/content/download/1519/8479/file/Wzor_okladki_pracy_dyplomowej_inzynierskiej_WGiK_tyl.pdf",
+   "naslov": "Wzor_okladki_pracy_dyplomowej_inzynierskiej_WGiK_tyl",
+   "sha256": "f4cd63c6c5999bc988fed56e051700c770b0ae377bd6955c8a20164cf411b84a",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "pl-politechnika-warszawska-gik",
+   "naziv": "Strona główna - Wydział Geodezji i Kartografii PW",
+   "url": "https://www.gik.pw.edu.pl/content/download/1518/8475/file/Wzor_okladki_pracy_dyplomowej_inzynierskiej_WGiK_przod.pdf",
+   "naslov": "Wzor_okladki_pracy_dyplomowej_inzynierskiej_WGiK_przod",
+   "sha256": "dd9f66844b33df9f07ef2a382a5acdbabb3f29fe6cbbc706549db4843c83392e",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "pl-politechnika-warszawska-il",
+   "naziv": "Strona główna - Wydział Inżynierii Lądowej Politechnika Warszawska",
+   "url": "https://ace.il.pw.edu.pl/dl/37767ce8006b0b2e79c2a4373df7284b/",
+   "naslov": "Template ACE - 2026 (PDF)",
+   "sha256": "983d5ed1a6ae81dd5a752ccd9841cf32f075f16f6389752323b3699880625e01",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "✓ The manuscript is typed using Times New Roman",
+     "mjesto": "stranica 7",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "✓ The manuscript is typed using Times New Roman 12",
+     "mjesto": "stranica 7",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "FINAL CHECKLIST (MUST BE COMPLETED BEFORE SUBMISSION) Page layout and formatting: ✓ All margins (top, bottom, left, right) are set to 2.5 cm",
+     "mjesto": "stranica 7"
+    }
+   },
+   "sporno": {
+    "prored": [
+     {
+      "vrijednost": 1,
+      "citat": "line spacing 1.0",
+      "mjesto": "stranica 7",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 1.5,
+      "citat": "✓ The manuscript is typed using Times New Roman 12 pt with 1.5 line spac",
+      "mjesto": "stranica 7",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "pl-politechnika-warszawska-il",
+   "naziv": "Strona główna - Wydział Inżynierii Lądowej Politechnika Warszawska",
+   "url": "https://www.il.pw.edu.pl/wp-content/uploads/2024/03/Wytyczne-formatowania-pracy-dyplomowej-v.08_03_2024.pdf",
+   "naslov": "Wytyczne formatowania pracy dyplomowej",
+   "sha256": "722b0b33a3b2f707a94e13434f72ab8117145c7e239b1b9467a4fc062dc9f91a",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 11,
+     "citat": " wewnętrzny - 30mm,  zewnętrzny - 20mm,  górny i dolny - 25mm Krój pisma (czcionka) Kroje bezszeryfowe rozmiar 11",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "Arial",
+      "mjesto": "stranica 2",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "Times New Roman",
+      "mjesto": "stranica 2",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "pl-politechnika-warszawska-simr",
+   "naziv": "Oficjalna strona internetowa Wydziału Samochodów i Maszyn Roboczych Politechniki Warszawskiej | Politechnika Warszawska",
+   "url": "https://www.simr.pw.edu.pl/strona/studenci/993-prace-dyplomowe",
+   "naslov": "Praca dyplomowa | Politechnika Warszawska Wydział Samochodów i Maszyn Roboczych",
+   "sha256": "321e05a33d6957eec72644656128a289f87cb9ba02b2f5bb002c483ac9cdebaa",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "pl-politechnika-warszawska-simr",
+   "naziv": "Oficjalna strona internetowa Wydziału Samochodów i Maszyn Roboczych Politechniki Warszawskiej | Politechnika Warszawska",
+   "url": "https://www.simr.pw.edu.pl/strona/studenci/993-prace-dyplomowe/printable/print",
+   "naslov": "Praca dyplomowa",
+   "sha256": "300c2276f71bc9140852472746ad7e28b72adb514c97df3874dd0fcaa54c6b6b",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "pl-university-of-silesia-in-katowice-sve",
+   "naziv": "University of Silesia in Katowice",
+   "url": "https://us.edu.pl/wydzial/wpia/wp-content/uploads/sites/19/Akty-prawa-wewnetrznego/Wskazowki-do-pisania-prac-dyplomowych.pdf",
+   "naslov": "Wskazówki do pisania prac dyplomowych",
+   "sha256": "dd7fb52b196f966a52be2c6463fc2d86ee8d2410363f257387785b98ede3543a",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "w publikacji, w której tekst główny to Times New Roman",
+     "mjesto": "stranica 14"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "- odstęp między wierszami: 1,5",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "- marginesy: lewy: 3,5 cm; górny, dolny i prawy: 2,5 cm",
+     "mjesto": "stranica 1"
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 10,
+      "citat": "pisma mniejszym o 2 pkt od stopnia pisma tekstu głównego, nie stawiając na końcu kropki (10 pkt",
+      "mjesto": "stranica 14"
+     },
+     {
+      "vrijednost": 11,
+      "citat": "w publikacji, w której tekst główny to Times New Roman, 11",
+      "mjesto": "stranica 14"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pl-uniwersytet-gdanski-ocean",
+   "naziv": "Strona główna | Wydział Oceanografii i Geografii Uniwersytetu Gdańskiego",
+   "url": "https://oig.ug.edu.pl/studenci/zasady-skladania-prac-dyplomowych",
+   "naslov": "Zasady składania prac dyplomowych | Wydział Oceanografii i Geografii Uniwersytetu Gdańskiego",
+   "sha256": "896a9ccae98a0569574d87f400ed3d969c847477c3b9b449754a64e6645c7cab",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "tekst pracy powinien być napisany czcionką 12",
+     "mjesto": "odlomak 138"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "tekst pracy powinien być napisany czcionką 12, z odstępem między wierszami 1,5",
+     "mjesto": "odlomak 138"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3.5,
+      "dolje": 3.5,
+      "lijevo": 3.5,
+      "desno": 3.5
+     },
+     "citat": "tekst pracy powinien być napisany czcionką 12, z odstępem między wierszami 1,5, z marginesem wewnętrznym 3,5 cm oraz pozostałymi",
+     "mjesto": "odlomak 138"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-uniwersytet-gdanski-prawo",
+   "naziv": "Wydział Prawa i Administracji",
+   "url": "https://en.prawo.ug.edu.pl/cfp",
+   "naslov": "CALL FOR PAPERS and other offers of International Cooperation | Faculty of Law and Administration, University of Gdańsk",
+   "sha256": "b70b414861795bb8364f7b5b8ca98153a9bf2e84b3a45e5057c2f38325128b21",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Text: Times New Roman",
+     "mjesto": "odlomak 1414"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Text: Times New Roman | Font Size 12",
+     "mjesto": "odlomak 1414"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Text: Times New Roman | Font Size 12 | Line Spacing 1.5",
+     "mjesto": "odlomak 1414"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-uniwersytet-gdanski-prawo",
+   "naziv": "Wydział Prawa i Administracji",
+   "url": "https://prawo.ug.edu.pl/dzialalnosc-naukowa/wsparcie-badan-naukowych",
+   "naslov": "Wsparcie badań naukowych | Wydział Prawa i Administracji Uniwersytetu Gdańskiego",
+   "sha256": "5319556323b6c2b960428085ee7b69d2ee82b365c78e300846210f2300ac5aaa",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "– dwa egzemplarze maszynopisu pracy, wydrukowane w formacie A4 (czcionka Times New Roman",
+     "mjesto": "odlomak 1424",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "– dwa egzemplarze maszynopisu pracy, wydrukowane w formacie A4 (czcionka Times New Roman 12",
+     "mjesto": "odlomak 1424",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-uniwersytet-gdanski-wns",
+   "naziv": "Wydział Nauk Społecznych",
+   "url": "https://wns.ug.edu.pl/sites/wns.ug.edu.pl/files/_nodes/strona/116192/files/wskazowki-odnosnie-do-pisania-pracy-dyplomowej.doc",
+   "naslov": "Wskazówki odnośnie do pisania pracy dyplomowej",
+   "sha256": "0e839944f91bc3cb6c95ed20316dc8f71323aa7b18809ce38216f9dcbbbdaf53",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Typ i wielkość czcionki Times New Roman",
+     "mjesto": "odlomak 2",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Typ i wielkość czcionki Times New Roman CE, 12",
+     "mjesto": "odlomak 2",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Odstęp między wierszami 1,5",
+     "mjesto": "odlomak 3",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "Marginesy górny, dolny i prawy - 2,5 cm, lewy 3,5 cm",
+     "mjesto": "odlomak 4"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-uniwersytet-gdanski-wzr",
+   "naziv": "Wydział Zarządzania",
+   "url": "https://en.wzr.ug.edu.pl/sites/en.wzr.ug.edu.pl/files/_nodes/strona/96/files/requirements-diploma-theses.pdf",
+   "naslov": "ThesIs requirements requirements-diploma-theses.pdf",
+   "sha256": "45f2f204715855d93c4894f630330ebd6086e28c0b0df70a263259f4bab486fc",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "A typical bachelor's thesis exceeds 25 pages of text according to editing standards (font size \"12",
+     "mjesto": "stranica 3"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "thesis exceeds 25 pages of text according to editing standards (font size \"12\", line spacing 1.5",
+     "mjesto": "stranica 3"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-uniwersytet-rolniczy-im-hugona-kollataja-w-krakowie-wbio",
+   "naziv": "Wydział Biotechnologii i Ogrodnictwa",
+   "url": "https://wbio.urk.edu.pl/d/NDHEFQQ4-XFF0WW9jVEdrXgxuD0VzV1wXIBtKZDUWQENVIAdFc20aNWxEdSIpXlAVUn0NQn5RQUg/zalacznik_2-_wymogi_redakcyjne_pracy_dyplomowej.docx",
+   "naslov": "Pobierz",
+   "sha256": "d34abd381ed0742c69b265850282f52a3e5d2216431b7fe3f1216c7d411bedcd",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Calibri"
+     ],
+     "citat": "Zasadniczy tekst pracy: czcionka Calibri",
+     "mjesto": "odlomak 59"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Zasadniczy tekst pracy: czcionka Calibri 12",
+     "mjesto": "odlomak 59"
+    },
+    "prored": {
+     "vrijednost": 1.15,
+     "citat": "Odstęp między wierszami: 1,15",
+     "mjesto": "odlomak 63",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-uniwersytet-rolniczy-im-hugona-kollataja-w-krakowie-whibz",
+   "naziv": "Wydział Hodowli i Biologii Zwierząt",
+   "url": "https://whibz.urk.edu.pl/d/TDHEFQQ4-XFF0WmNjVEdrXgxuD099TlJZbgNSNilYTk0EIQMRa3V-UWJKOhAfUxYNWXQHR3tTDQ/instrukcja_przygotowania_prac_dyplomowych_whibz_2026.pdf",
+   "naslov": "Instrukcja przygotowywania prac dyplomowych przez studentów Wydziału Hodowli i Biologii Zwierząt Instrukcja przygotowywania prac dyplomowych przez studentów Wyd",
+   "sha256": "ffae7381c67868535d2b5fb70b40ee96370c6621b4085e26787b0196ced57bd4",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "9 Roman 12 pkt",
+     "mjesto": "stranica 9",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-uniwersytet-rolniczy-im-hugona-kollataja-w-krakowie-wipie",
+   "naziv": "Wydział Inżynierii Produkcji i Energetyki",
+   "url": "https://wipie.urk.edu.pl/d/PDHEFQQ4-XFF0WmFjVEdrXgxuD0R6VVwXIBtKZDUWQENVIAdFc20aNWxEdSIpXlAVUn0HQH5UQEg/wymogi_edytorskie_prac_dyplomowych_na_wipie.pdf",
+   "naslov": "Formatowanie pracy dyplomowej",
+   "sha256": "9797c080c8948cfe574b48cb24bc479e6664a2df66dd17c9680f8b763983e10f",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "należy zachować następujące formatowanie:  format strony: A4  czcionka tekstu: Times New Roman",
+     "mjesto": "stranica 1"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-uniwersytet-rolniczy-im-hugona-kollataja-w-krakowie-wipie",
+   "naziv": "Wydział Inżynierii Produkcji i Energetyki",
+   "url": "https://wipie.urk.edu.pl/d/xDHEFQQ4-XFF0WmFjVEdrXgxuD0R6WlwXIBtKZDUWQENVIAdFc20aNWxEdSIpXlAVUn0HQH5UQUg/wzor_pracy_dyplomowej_-_strona_tytulowa_zalacznik_nr_1_do_zr_15_2019.pdf",
+   "naslov": "Wzór pracy dyplomowej - strona tytułowa (załącznik nr 1 do ZR 15/2019)",
+   "sha256": "cf14294fb29dd905989fddd177ce61e13d83b8eea82397f66933d37d8e86131b",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "pl-uniwersytet-rolniczy-im-hugona-kollataja-w-krakowie-wre",
+   "naziv": "Wydział Rolniczo-Ekonomiczny",
+   "url": "https://wre.urk.edu.pl/d/oDHEFQQ4-XFF0WmVjVEdrXgxuD055TlJZbgNSNilYTk0EIQMRa3V-UWJKOhAfUxYNWXoNR3tRDQ/zasady_przygotowania_pracy_magisterskiej_na_kierunku_ekonomia.pdf",
+   "naslov": "Kierunek Ekonomia",
+   "sha256": "19e9e893854508ed3b76f0cdd5278ac472776aee6e1af80f9b2a480a7e79b01c",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Czcionka tekstu pracy to Times New Roman",
+     "mjesto": "stranica 3"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Czcionka tekstu pracy to Times New Roman 12",
+     "mjesto": "stranica 3"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Czcionka tekstu pracy to Times New Roman 12 p., interlinia (odstęp między wierszami) 1,5",
+     "mjesto": "stranica 3"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-uniwersytet-rolniczy-im-hugona-kollataja-w-krakowie-wtz",
+   "naziv": "Wydział Technologii Żywności",
+   "url": "https://wtz.urk.edu.pl/d/oDHEFQQ4-XFF0WmZjVEdrXgxuD05yTlJZbgNSNilYTk0EIQMRa3V-UWJKOhAfUxYNWX4GRXxVDQ/zalacznik_2_do_pw-04_-_wymogi_redakcyjne_pracy_dyplomowej.pdf",
+   "naslov": "Załącznik 2 - Wymogi redakcyjne pracy dyplomowej",
+   "sha256": "b2e7dea4134e214436622091101602b2d86163e722ab2424704365a26ac6d2e4",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Strona 2 z 13 TYPOGRAFIA Zasadniczy tekst pracy:  czcionka Times New Roman",
+     "mjesto": "stranica 2"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Strona 2 z 13 TYPOGRAFIA Zasadniczy tekst pracy:  czcionka Times New Roman 12",
+     "mjesto": "stranica 2"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Strona 2 z 13 TYPOGRAFIA Zasadniczy tekst pracy:  czcionka Times New Roman 12,  odstęp między wierszami: 1,5",
+     "mjesto": "stranica 2"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "wierszami: 1,5,  tekst obustronnie wyrównany (wyjustowany), bez dzielenia wyrazów  Marginesy: - dla stron drukowanych jednostronnie, czyli strony 1-5 pracy, normalne: dolny i górny – 2,5 cm, lewy – 3,5 cm, prawy – 2,5 cm",
+     "mjesto": "stranica 2"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-uniwersytet-rolniczy-im-hugona-kollataja-w-krakowie-wtz",
+   "naziv": "Wydział Technologii Żywności",
+   "url": "https://wtz.urk.edu.pl/d/eDHEFQQ4-XFF0WmZjVEdrXgxuD05yTlJZbgNSNilYTk0EIQMRa3V-UWJKOhAfUxYNWX4GQX9RDQ/wytyczne_do_przygotowywania_prac_dyplomowych.pdf",
+   "naslov": "Wytyczne do przygotowywania prac dyplomowych",
+   "sha256": "103a682caa1a8c6c053f4bd189dd7036744b0190a411fc1b84d432560cea62a2",
+   "pravila": {
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Należy stosować marginesy normalne : lewy 2,5 cm; prawy 2,5 cm; górny 2,5 cm; dolny 2,5 cm",
+     "mjesto": "stranica 4"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-uniwersytet-rolniczy-im-hugona-kollataja-w-krakowie-wtz",
+   "naziv": "Wydział Technologii Żywności",
+   "url": "https://wtz.urk.edu.pl/d/2DHEFQQ4-XFF0WmZjVEdrXgxuD05yTlJZbgNSNilYTk0EIQMRa3V-UWJKOhAfUxYNWX4GQX9QDQ/tips_for_the_preparation_of_diploma_theses.pdf",
+   "naslov": "Tips for the preparation of diploma theses",
+   "sha256": "4d9a08daeb32b9ebecd15effac29f28017ecedddc221bc290650c7ef78b7a435",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The text of the work (excluding pages 1-5) should be aligned on both sides, written in Times New Roman",
+     "mjesto": "stranica 3"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The text of the work (excluding pages 1-5) should be aligned on both sides, written in Times New Roman 12",
+     "mjesto": "stranica 3"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-uniwersytet-medyczny-w-lublinie-sve",
+   "naziv": "Uniwersytet Medyczny w Lublinie",
+   "url": "https://wydzialy.umlub.edu.pl/storage/subservices/7/files/wytyczne_techniczne_do_pracy_dyplomowej_2024-6-1.pdf",
+   "naslov": "Wytyczne techniczne pracy dyplomowej (.pdf) Wytyczne techniczne pracy dyplomowej",
+   "sha256": "112cb5e0ed00cd0fd9f04a9fa83c4f86ea60b5581ca0645a9d434b56300015e3",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "być przygotowana w edytorze tekstowym (np.: MS Word, OpenOffice) z użyciem czcionki Times New Roman",
+     "mjesto": "stranica 1"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "powinna być przygotowana w edytorze tekstowym (np.: MS Word, OpenOffice) z użyciem czcionki Times New Roman (rozmiar 12",
+     "mjesto": "stranica 1"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "z użyciem czcionki Times New Roman (rozmiar 12, tekst wyjustowany obustronnie, interlinia 1,5",
+     "mjesto": "stranica 1"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Times New Roman (rozmiar 12, tekst wyjustowany obustronnie, interlinia 1,5 wiersza, marginesy normalne – po 2,5 cm marginesy górny, dolny i prawy, natomiast margines lewy",
+     "mjesto": "stranica 1"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-uniwersytet-medyczny-w-lublinie-sve",
+   "naziv": "Uniwersytet Medyczny w Lublinie",
+   "url": "https://wydzialy.umlub.edu.pl/storage/subservices/7/files/wytyczne_techniczne_do_pracy_dyplomowej_2024-5-2.pdf",
+   "naslov": "Wytyczne techniczne pracy dyplomowej (.pdf) Wytyczne techniczne pracy dyplomowej",
+   "sha256": "eb93faa5693e892b4608e0dcf5db531bdc37e8d1fce08bd7e8e6c0c5a21d6fcf",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "być przygotowana w edytorze tekstowym (np.: MS Word, OpenOffice) z użyciem czcionki Times New Roman",
+     "mjesto": "stranica 1"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "powinna być przygotowana w edytorze tekstowym (np.: MS Word, OpenOffice) z użyciem czcionki Times New Roman (rozmiar 12",
+     "mjesto": "stranica 1"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "z użyciem czcionki Times New Roman (rozmiar 12, tekst wyjustowany obustronnie, interlinia 1,5",
+     "mjesto": "stranica 1"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Times New Roman (rozmiar 12, tekst wyjustowany obustronnie, interlinia 1,5 wiersza, marginesy normalne – po 2,5 cm marginesy górny, dolny i prawy, natomiast margines lewy",
+     "mjesto": "stranica 1"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-uniwersytet-kazimierza-wielkiego-geografia",
+   "naziv": "Wydział Nauk Geograficznych",
+   "url": "https://geografia.ukw.edu.pl/jednostka/wydzial-nauk-geograficznych/szczegolowe-zasady-procesu-dyp/60150/rewitalizacja-drog-wodnych",
+   "naslov": "Rewitalizacja Dróg Wodnych - szczegółowe zasady procesu dyplomowania - Wydział Nauk Geograficznych - geografia.ukw.edu.pl - Uniwersytet Kazimierza Wielkiego w B",
+   "sha256": "940d3875ab00b365908165d1496854fe414d247e357baf0fd3aef8434a380474",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Tekst pracy - czcionka Times New Roman",
+     "mjesto": "odlomak 66"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Tekst pracy - czcionka Times New Roman 12",
+     "mjesto": "odlomak 66"
+    }
+   },
+   "sporno": {
+    "prored": [
+     {
+      "vrijednost": 1,
+      "citat": "Odstępy pomiędzy znakami standardowe (100%), pomiędzy wyrazami wstawiać tylko pojedynczą spac",
+      "mjesto": "odlomak 69",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 1.5,
+      "citat": "Interlinia - odstępy między wierszami 1,5",
+      "mjesto": "odlomak 70",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "pl-uniwersytet-technologiczno-humanistyczny-im-kazimierza-pulas-wm",
+   "naziv": "Wydział Mechaniczny wm.uniwersytetradom.pl",
+   "url": "https://wm.uniwersytetradom.pl/wp-content/uploads/sites/18/2023/10/Wytyczne-pisania-pracy-dyplomowej-1.docx",
+   "naslov": "Wytyczne przygotowywania prac dyplomowych docx 33 KB ten odnośnik powoduje pobranie pliku",
+   "sha256": "c9b7269d0bc68ee351127cb56e107a354c25c35f8b5128a0d0f6fc621b2e4298",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Tekst - czcionka 12-pkt, kroju Times New Roman",
+     "mjesto": "odlomak 23"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Tekst - czcionka 12",
+     "mjesto": "odlomak 23"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "wyjustowanie, wcięcie specjalne pierwszego wiersza - 0,5 cm, odstępy przed i po - 0 pkt, interlinia - 1,5",
+     "mjesto": "odlomak 25",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-miedzynarodowa-wyzsza-szkola-logistyki-i-transportu-we-wrocl-sve",
+   "naziv": "Międzynarodowa Wyższa Szkoła Logistyki i Transportu we Wrocławiu",
+   "url": "https://www.mwsl.eu/images/dla_studentow/dyplomowa/zasady_pisania_pracy_dyplomowej.doc",
+   "naslov": "Zasady pisania pracy dyplomowej",
+   "sha256": "8bf7e7661fdca75a6cfaffdc37e2892007186ad3da17d32fd35838749c7a6ebe",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Rodzaj czcionki: Times New Roman",
+     "mjesto": "odlomak 23",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Wielkość czcionki dla zasadniczego tekstu pracy: 12",
+     "mjesto": "odlomak 24"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Odstępy między wierszami: 1,5",
+     "mjesto": "odlomak 21",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Marginesy lustrzane: górne i dolne, z prawej i lewej strony, należy przyjąć jako zdefiniowane standardowo po 2,5 cm",
+     "mjesto": "odlomak 28"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-polsko-japonska-akademia-technik-komputerowych-sve",
+   "naziv": "Polsko-Japońska Akademia Technik Komputerowych",
+   "url": "https://pja.edu.pl/wp-content/uploads/2024/06/Wymogi-wydawnicze-prac-dyplomowych.pdf",
+   "naslov": "TUTAJ.",
+   "sha256": "108e316ee158ca64af06712575b69be06fdb12276dab788460d82a8d08f2de35",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Tekst pracy powinien zapisany być czcionką Times New Roman",
+     "mjesto": "stranica 2"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Tekst pracy powinien zapisany być czcionką Times New Roman 12",
+     "mjesto": "stranica 2"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Tekst pracy powinien zapisany być czcionką Times New Roman 12 pkt, interlinia 1,5",
+     "mjesto": "stranica 2"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-uniwersytet-przyrodniczo-humanistyczny-w-siedlcach-sve",
+   "naziv": "Uniwersytet Przyrodniczo-Humanistyczny w Siedlcach",
+   "url": "https://szkoladoktorska.uws.edu.pl/zakonczenie-ksztalcenia-i-zlozenie-rozprawy-doktorskiej-w-szkole-doktorskiej-uws",
+   "naslov": "Zakończenie kształcenia i złożenie rozprawy doktorskiej w Szkole Doktorskiej UwS — Szkoła Doktorska UwS",
+   "sha256": "9fb67a85f232a2a3302f90e6bd208f85aa9f972e763df3dec88a29e2e71ec200",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "· Czcionka: Times New Roman",
+     "mjesto": "odlomak 100",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "· Czcionka: Times New Roman, 12",
+     "mjesto": "odlomak 100",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "· Czcionka: Times New Roman, 12 pkt, interlinia 1,5",
+     "mjesto": "odlomak 100",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 1.5,
+      "dolje": 1.5,
+      "lijevo": 3,
+      "desno": 2
+     },
+     "citat": "· Marginesy: lustrzane – górny i dolny 1,5 cm, prawy 2 cm, lewy (na oprawę) 3 cm",
+     "mjesto": "odlomak 99"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-uniwersytet-przyrodniczo-humanistyczny-w-siedlcach-ijil",
+   "naziv": "Instytut Językoznawstwa i Literaturoznawstwa UwS - Strona główna",
+   "url": "https://ijil.uws.edu.pl/images/praca_dyplomowa/Uaktualniona_nazwa_Technical_requirements_for_BA_and_MA_theses_-_poprawione_TM.pdf",
+   "naslov": "Technical requirements for BA and MA theses",
+   "sha256": "362b6efc71a14822e446c197732755b226ac22334a8530bcb7cd81bd31ec6c7a",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "the first line, - Indent the other lines of a single entry by 5mm from the left, - Use Times New Roman",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "which exceed 2 lines by 5mm from each side (see Appendix 1b): - the texts should be with 1.5 line spac",
+     "mjesto": "stranica 1"
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 11,
+      "citat": "5mm from each side (see Appendix 1b): - the texts should be with 1.5 line spacing, - the font is 11",
+      "mjesto": "stranica 1"
+     },
+     {
+      "vrijednost": 12,
+      "citat": "(see Appendix 1b): - the texts should be with 1.5 line spacing, - the font is 11 point size, - all empty lines are 12",
+      "mjesto": "stranica 1"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pl-uniwersytet-przyrodniczo-humanistyczny-w-siedlcach-ijil",
+   "naziv": "Instytut Językoznawstwa i Literaturoznawstwa UwS - Strona główna",
+   "url": "https://ijil.uws.edu.pl/images/praca_dyplomowa/2020_21_/Technical_requirements_for_BA_and_MA_theses_-_Dost%C4%99pno%C5%9B%C4%87_Cyfrowa.docx",
+   "naslov": "wersja dostępna cyfrowo wymogi techniczne do pisania pracy dyplomowej na kierunku filologia",
+   "sha256": "b9ea1053cb0810eb89c4fb8a83233d40562a9a9bdde02ae269598405dfecca9d",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Use Times New Roman",
+     "mjesto": "odlomak 41",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "the texts should be with 1.5 line spac",
+     "mjesto": "odlomak 23"
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 11,
+      "citat": "(the font is 11",
+      "mjesto": "odlomak 33",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 12,
+      "citat": "Use Times New Roman 12",
+      "mjesto": "odlomak 41",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "pl-politechnika-swietokrzyska-wbia",
+   "naziv": "Wydział Budownictwa i Architektury",
+   "url": "https://wbia.tu.kielce.pl/wp-content/uploads/2025/05/Wytyczne_prac_dyplomowych_inzynierskich_A_2025.pdf",
+   "naslov": "Wytyczne_prac_dyplomowych_inzynierskich_A_2025.pdf",
+   "sha256": "26d17d6f8be31514e32a95608e45c48c1922191b556701aba27b01e067342c2d",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Times New Roman"
+     ],
+     "citat": "b) tekst zasadniczy pisany czcionką Arial lub Times New Roman",
+     "mjesto": "stranica 2"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "b) tekst zasadniczy pisany czcionką Arial lub Times New Roman o rozmiarze 12",
+     "mjesto": "stranica 2"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Arial lub Times New Roman o rozmiarze 12 pkt, styl czcionki normalny, wyjustowany, z interlinią 1,5",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 3,
+      "desno": 2
+     },
+     "citat": "głównych części pracy dyplomowej należy zachować następujące zasady ogólne: a) szerokość marginesów: lewy – 3 cm, prawy – 2 cm, górny – 2 cm, dolny – 2 cm",
+     "mjesto": "stranica 2"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-politechnika-swietokrzyska-weaii",
+   "naziv": "Wydział Elektrotechniki, Automatyki i Informatyki",
+   "url": "https://weaii.tu.kielce.pl/wp-content/uploads/2025/10/Template-for-a-diploma-thesis-in-English-WEAiI.doc",
+   "naslov": "Template-for-a-diploma-thesis-in-English-WEAiI",
+   "sha256": "683273853f82aabdd0f9bee4cb9e511b8e2e8c010a3aed888c21a36f420b62cd",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Font size and type for the main text: 12 pt Times New Roman",
+     "mjesto": "odlomak 96"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Font size and type for the main text: 12",
+     "mjesto": "odlomak 96"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Line spacing: 1.5",
+     "mjesto": "odlomak 99",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-politechnika-swietokrzyska-wisgie",
+   "naziv": "Wydział Inżynierii Środowiska, Geodezji i Energetyki Odnawialnej",
+   "url": "https://wisgie.tu.kielce.pl/wp-content/uploads/2018/01/Wymogi-ogo%CC%81lne-pracy-dyplomowej-1.pdf",
+   "naslov": "Wymogi ogólne pracy dyplomowej",
+   "sha256": "3fb2cd71cb446217c9ec069aec3b345035f5ed9cea6f21d03df10bcb33ce4261",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "czcionką Times New Roman",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "czcionką Times New Roman, z wielkością czcionki podstawowej 12",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "czcionką Times New Roman, z wielkością czcionki podstawowej 12 pkt, zachowując odstęp między wierszami 1,5",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "Pracę należy pisać w formacie A 4, zachowując marginesy: lewy: 3,5 cm; górny, dolny i prawy: 2,5 cm",
+     "mjesto": "stranica 2"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-politechnika-swietokrzyska-wisgie",
+   "naziv": "Wydział Inżynierii Środowiska, Geodezji i Energetyki Odnawialnej",
+   "url": "https://wisgie.tu.kielce.pl/wp-content/uploads/2021/03/Wytyczne-i-wymagania-edytorskie-dla-autorow-prac-dyplomowych-inzynierskich-i-magisterskich.pdf",
+   "naslov": "Wytyczne i wymagania edytorskie dla autorów prac dyplomowych inżynierskich i magisterskich",
+   "sha256": "afc8fbd0c9a4d99e9aeaf0e3f1ab47e8119e46e0c4b02e927ad0c0f6eed0807e",
+   "sken": true,
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "| Roman, z wielkością czcionki podstawowej 12",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "| Roman, z wielkością czcionki podstawowej 12 pkt, zachowując odstęp między wierszami 1,5",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "Pracę należy pisać w formacie A 4, zachowując marginesy: lewy: 3,5 cm; górny, dolny | | _ 1 prawy: 2,5 cm",
+     "mjesto": "stranica 2"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-politechnika-swietokrzyska-wzimk",
+   "naziv": "Wydział Zarządzania i Modelowania Komputerowego",
+   "url": "https://wzimk.tu.kielce.pl/wp-content/uploads/2026/11/Zarzadzenie-Dziekana-nr-1_2026-z-dnia-24.02.2026-w-sprawie-zalecen-dla-autorow-prac-dyplomowych-oraz-wzorca-pracy-dyplomowej.pdf",
+   "naslov": "Zarzadzenie Dziekana nr 1_2026 z dnia 24.02.2026 w sprawie zaleceń dla autorów prac dyplomowych oraz wzorca pracy dyplomowej",
+   "sha256": "0f141cc87bb6b1eb8ab045f8694dbd33ad93ff8fc49661f6113b1974ed7b81a0",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "pl-akademia-im-jakuba-z-paradyza-w-gorzowie-wielkopolskim-sve",
+   "naziv": "Akademia im. Jakuba z Paradyża w Gorzowie Wielkopolskim",
+   "url": "https://we.ajp.edu.pl/wp-content/uploads/sites/16/2026/04/WE-PRACA-DYPLOMOWA-WZOR.docx",
+   "naslov": "WE – PRACA DYPLOMOWA – WZÓRDOCX 175 KB",
+   "sha256": "c1bef71cffc3566c07559a797bb6f6ca1b2772f095f4e83bb0223fbe1350f529",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "pl-politechnika-bialostocka-sve",
+   "naziv": "Politechnika Białostocka",
+   "url": "https://pb.edu.pl/oficyna-wydawnicza/wp-content/uploads/sites/4/2023/12/WYTYCZNE-PRZYGOTOWANIA-ROZPRAW-DOKTORSKICH.pdf",
+   "naslov": "Wytyczne przygotowania rozpraw doktorskich (PDF, 336 KB, otworzy się w nowej karcie)",
+   "sha256": "79a5767788a8e1b5a9a8bf42a2a763fa8ec5a3b45dcf59090f236a2a774c8129",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "być napisana w edytorze tekstu MS Word, 12-punktową czcionką do wyboru (przykładowo Times New Roman",
+     "mjesto": "stranica 1"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "w edytorze tekstu MS Word, 12-punktową czcionką do wyboru (przykładowo Times New Roman) z interlinią 1,5",
+     "mjesto": "stranica 1"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "Tekst należy wyjustować, marginesy ustawić następująco: 3 cm z lewej strony i po 2,5 cm z pozostałych",
+     "mjesto": "stranica 1"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-politechnika-bialostocka-wb",
+   "naziv": "Wydział Budownictwa i Nauk o Środowisku Politechniki Białostockiej",
+   "url": "https://wb.pb.edu.pl/wp-content/uploads/2023/02/wytyczne-opracowania-pracy-dyplomowej-2023.pdf",
+   "naslov": "Wytyczne opracowania pracy dyplomowej WBiNŚ (PDF, 235 KB, otworzy się w nowej karcie)",
+   "sha256": "dc3057382efdb2b2c50fcc163aff070eabc2d687f2dcbae8f53999becb845869",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "− format: A4 (21 x 29,7 cm), − styl tekstu pracy: standardowy, − czcionka: Times New Roman",
+     "mjesto": "stranica 2"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "− format: A4 (21 x 29,7 cm), − styl tekstu pracy: standardowy, − czcionka: Times New Roman – 12",
+     "mjesto": "stranica 2"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Roman – 12 pkt, z interlinią 1,5",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 2
+     },
+     "citat": "rozdziałów i podrozdziałów – do lewej, − format akapitu: akapity wcięcie – 1,25 cm, − marginesy: lewy – 3,00 cm prawy – 2,00 cm, górny – 2,50 cm, dolny – 2,50 cm",
+     "mjesto": "stranica 2"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-akademia-morska-w-szczecinie-sve",
+   "naziv": "Akademia Morska w Szczecinie",
+   "url": "https://pm.szczecin.pl/uploads/faculties/wn/Szablon_pracy_dyplomowej_Wydzia%C5%82_Nawigacyjny_v_5_%284%29_Nowe_o%C5%9Bwiadczenia.docx",
+   "naslov": "Szablon pracy inżynierskiej/dyplomowej WN Szablon pracy inżynierskiej/dyplomowej WN",
+   "sha256": "f4de2941f845bed5d07828d963b8800b428ca08268e79777a70a9363675498ed",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "czcionka Times New Roman",
+     "mjesto": "odlomak 104",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "czcionka Times New Roman, rozmiar czcionki w tekście głównym: 11",
+     "mjesto": "odlomak 104",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "interlinia (odstęp między wierszami) 1,5",
+     "mjesto": "odlomak 105",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-akademia-morska-w-szczecinie-sve",
+   "naziv": "Akademia Morska w Szczecinie",
+   "url": "https://pm.szczecin.pl/uploads/faculties/wm/Szablon_pracy_dyplomowej_%281%29.docx",
+   "naslov": "plik…",
+   "sha256": "4c9e455f110a57c11d5e4eab2d885649c2d8d024d330bfe569577fb0085c5838",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "czcionka-Times New Roman",
+     "mjesto": "odlomak 50",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "(wielkość czcionki 12",
+     "mjesto": "odlomak 131",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "odstęp między wierszami: 1,5",
+     "mjesto": "odlomak 51",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-akademia-morska-w-szczecinie-sve",
+   "naziv": "Akademia Morska w Szczecinie",
+   "url": "https://pm.szczecin.pl/uploads/biblioteka/szablon_pracy_dyplomowej_Wydzia%C5%82_Nawigacyjny_v_6_27.03.2025%281%29_.docx",
+   "naslov": "Praca dyplomowa - szablon",
+   "sha256": "109fda043857789a4393176a515c30d3136677ca3432d079d950e752a89214ed",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "czcionka Times New Roman",
+     "mjesto": "odlomak 101",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "czcionka Times New Roman, rozmiar czcionki w tekście głównym: 11",
+     "mjesto": "odlomak 101",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "interlinia (odstęp między wierszami) 1,5",
+     "mjesto": "odlomak 102",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-akademia-morska-w-szczecinie-sve",
+   "naziv": "Akademia Morska w Szczecinie",
+   "url": "https://pm.szczecin.pl/uploads/biblioteka/Szablon_pracy_dyplomowej_2022a.docx",
+   "naslov": "Praca dyplomowa - szablon",
+   "sha256": "ded2906b2d3cc4a4fd23d6ce072866664de64f97ebdc4204dc1901d7c658b662",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "czcionka-Times New Roman",
+     "mjesto": "odlomak 50",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "(wielkość czcionki 12",
+     "mjesto": "odlomak 131",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "odstęp między wierszami: 1,5",
+     "mjesto": "odlomak 51",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-uniwersytet-medyczny-w-lodzi-farmacja",
+   "naziv": "Wydział Farmaceutyczny | Uniwersytet Medyczny w Łodzi",
+   "url": "https://farmacja.umed.pl/wp-content/uploads/2025/02/Zasady-przygotowania-pracy-magisterskiej-AM.docx",
+   "naslov": "Regulamin przygotowania i realizacji pracy oraz egzaminu dyplomowego",
+   "sha256": "bc8b7e53cab535c8ef77cd3357a4a46e357cc583b3490a4eb4e2f7b3785c7837",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "czcionka Time News Roman, rozmiar 12",
+     "mjesto": "odlomak 85",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "interlinia 1,5",
+     "mjesto": "odlomak 86",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "marginesy górny, dolny, prawy - 2,5 cm, margines lewy - 3,5 cm",
+     "mjesto": "odlomak 87"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-uniwersytet-morski-w-gdyni-wi",
+   "naziv": "Wydział Informatyki",
+   "url": "https://wi.umg.edu.pl/sites/default/files/2026-02/pd_zalacznik_8-wymogi_edytorkie_pisania_prac_dyplomowych_w_umg.docx",
+   "naslov": "Zał. 8. Wymogi edytorskie pisania prac dyplomowych pd_zalacznik_8-wymogi_edytorkie_pisania_prac_dyplomowych_w_umg.docx",
+   "sha256": "4730bce9b7ef09a554fda7c0717180342a26125364838660456fa1febc39ff8d",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "czcionka: Times New Roman",
+     "mjesto": "odlomak 24",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "wielkość: standardowa 12",
+     "mjesto": "odlomak 25",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "interlinia: 1,5",
+     "mjesto": "odlomak 26",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "marginesy: lewy 2,5 cm, prawy 2,5 cm, górny 2,5 cm, dolny 2,5 cm",
+     "mjesto": "odlomak 45"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-uniwersytet-morski-w-gdyni-wm",
+   "naziv": "Wydział Mechaniczny",
+   "url": "https://wm.umg.edu.pl/sites/default/files/zalaczniki/Zasady_pisania_prac_dyplomowych_WM_17.03.2025.pdf",
+   "naslov": "Zasady pisania prac dyplomowych na Wydziale Mechanicznym ver. 17.03.2025",
+   "sha256": "462bddf77c915912d3116166d98dc43cc8644f673adce1254f897aca597afffe",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "czcionka Times New Roman",
+     "mjesto": "stranica 14",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "czcionka Times New Roman 8÷12 pkt",
+     "mjesto": "stranica 14",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "prored": [
+     {
+      "vrijednost": 1.5,
+      "citat": "interlinia 1,5",
+      "mjesto": "stranica 5",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 1,
+      "citat": "interlinia 1",
+      "mjesto": "stranica 14",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "pl-uniwersytet-komisji-edukacji-narodowej-w-krakowie-inoi",
+   "naziv": "strona internetowa Instytutu Nauk o Informacji",
+   "url": "https://inoi.uken.krakow.pl/studenci/prace-dyplomowe/zalecenia-porady/",
+   "naslov": "Zalecenia - Instytut Nauk o Informacji",
+   "sha256": "b2cc2f3775415811207d2ab17fa5ef7f8811f6813d48c7933070ae6557e1c8ff",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Tekst pracy ma być drukowany jednostronnie – czcionką Times New Roman",
+     "mjesto": "odlomak 106"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Tekst pracy ma być drukowany jednostronnie – czcionką Times New Roman (12",
+     "mjesto": "odlomak 106"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Tekst pracy ma być drukowany jednostronnie – czcionką Times New Roman (12 pkt, interlinia 1,5",
+     "mjesto": "odlomak 106"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-uniwersytet-komisji-edukacji-narodowej-w-krakowie-izss",
+   "naziv": "strona internetowa Instytutu Zarządzania i Spraw Społecznych",
+   "url": "https://izss.uken.krakow.pl/prace-dyplomowe/",
+   "naslov": "Instytut Zarządzania i Spraw Społecznych | Prace dyplomowe",
+   "sha256": "2e8664e7e2656c569bf84661d81575819827e2fada2a66dee09695d6ad9d83c4",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Czcionka stosowana w pracach dyplomowych: Times New Roman",
+     "mjesto": "odlomak 85",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Czcionka stosowana w pracach dyplomowych: Times New Roman 12",
+     "mjesto": "odlomak 85",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Czcionka stosowana w pracach dyplomowych: Times New Roman 12, interlinia 1,5",
+     "mjesto": "odlomak 85",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-uniwersytet-komisji-edukacji-narodowej-w-krakowie-izss",
+   "naziv": "strona internetowa Instytutu Zarządzania i Spraw Społecznych",
+   "url": "https://izss.uken.krakow.pl/wp-content/uploads/sites/13/2026/03/Wymogi-pracy-dyplomowej-i-magisterskiej-na-kierunku-TIR-2026.pdf",
+   "naslov": "r. ak. 2025/2026",
+   "sha256": "81e81c62e685450a899d0741926ae6ad42d6ccd05e3894a88d9fb6645453087f",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Czcionka tekstu podstawowego: Times New Roman",
+     "mjesto": "stranica 1"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Czcionka tekstu podstawowego: Times New Roman, 12",
+     "mjesto": "stranica 1"
+    },
+    "prored": {
+     "vrijednost": 1.15,
+     "citat": "Odstęp między wierszami (interlinia): 1.15",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "Marginesy stron: Lewy: 3 cm; prawy: 2,5 cm; górny: 2,5 cm; dolny: 2,5 cm",
+     "mjesto": "stranica 2"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-szkola-glowna-handlowa-w-warszawie-econjournals",
+   "naziv": "Instytut Kapitału Ludzkiego",
+   "url": "https://econjournals.sgh.waw.pl/SD/libraryFiles/downloadPublic/33",
+   "naslov": "Download Author guidelines (pdf)",
+   "sha256": "d9d68ec7d9250a8b91ba01c8d69211493d31daf86571ef3870f4434615826254",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Body text: Times New Roman",
+     "mjesto": "stranica 7"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Body text: Times New Roman, 12",
+     "mjesto": "stranica 7"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Body text: Times New Roman, 12-point, 1.5-spac",
+     "mjesto": "stranica 7"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Margins: 2.5 cm margins all",
+     "mjesto": "stranica 8"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-akademia-sztuk-pieknych-w-warszawie-wg",
+   "naziv": "Wydziały",
+   "url": "https://wg.asp.waw.pl/app/uploads/sites/5/2023/08/strona-tytulowa-pracy-dyplomowej-wzor-licencjat.pdf",
+   "naslov": "Strona tytułowa pracy dyplomowej dla studiów licencjackich na Wydziale Grafiki (PDF, 89 KB) Pobierz Strona tytułowa pracy dyplomowej dla studiów licencjackich n",
+   "sha256": "627133c3049b2120731a57557240fc8666f68c36f5495e5a4866e0373fae6764",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "pl-akademia-sztuk-pieknych-w-warszawie-wg",
+   "naziv": "Wydziały",
+   "url": "https://wg.asp.waw.pl/app/uploads/sites/5/2023/08/strona-tytulowa-pracy-dyplomowej-na-wg-wzor-magister.pdf",
+   "naslov": "Strona tytułowa pracy dyplomowej dla studiów magisterskich na Wydziale Grafiki (PDF, 88 KB) Pobierz Strona tytułowa pracy dyplomowej dla studiów magisterskich n",
+   "sha256": "6801f80a749ec4a377081ae5ae31a0cb746532208b514cdce7fea2914583658e",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "pl-wyzsza-szkola-humanitas-w-sosnowcu-sve",
+   "naziv": "Wyższa Szkoła Humanitas w Sosnowcu",
+   "url": "https://humanitas.edu.pl/wp-content/uploads/2026/12/Zal.-9-Zasady-pisania-prac-dyplomowych-dla-kierunku-Pedagogika-Srodowiskowa.pdf",
+   "naslov": "Pedagogika Środowiskowa Pedagogika Środowiskowa Pedagogika Środowiskowa",
+   "sha256": "cf68d61b60fec35c63703c21dd8590ef407c3fa795dfccfca0965ec2773dcb13",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "należy zastosować czcionkę „Times New Roman",
+     "mjesto": "stranica 25",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "należy zastosować czcionkę „Times New Roman”, rozmiar 12",
+     "mjesto": "stranica 25",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "należy zastosować czcionkę „Times New Roman”, rozmiar 12 i odstępy między wierszami 1,5",
+     "mjesto": "stranica 25",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "margines górny 25 mm; • margines dolny 25 mm; • margines lewy 25 mm; • margines prawy 25 mm",
+     "mjesto": "stranica 14"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-wyzsza-szkola-humanitas-w-sosnowcu-sve",
+   "naziv": "Wyższa Szkoła Humanitas w Sosnowcu",
+   "url": "https://humanitas.edu.pl/wp-content/uploads/2026/12/Zal.-8-Zasady-pisania-prac-dyplomowych-dla-kierunku-Pedagogika-przedszkolna-i-wczesnoszkolna.pdf",
+   "naslov": "Pedagogika przedszkolna i wczesnoszkolna Pedagogika przedszkolna i wczesnoszkolna Pedagogika przedszkolna i wczesnoszkolna",
+   "sha256": "80409bd90d0ba12fe6dbfa55763ee25c2d0270b9e152ccf5bc7a55d6c662afa9",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Format i edycja: o czcionka Times New Roman",
+     "mjesto": "stranica 6",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Format i edycja: o czcionka Times New Roman, 12",
+     "mjesto": "stranica 6",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Format i edycja: o czcionka Times New Roman, 12 pkt, interlinia 1,5",
+     "mjesto": "stranica 6",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-wyzsza-szkola-humanitas-w-sosnowcu-sve",
+   "naziv": "Wyższa Szkoła Humanitas w Sosnowcu",
+   "url": "https://humanitas.edu.pl/wp-content/uploads/2026/12/Zal.-7-Zasady-pisania-prac-dyplomowych-dla-kierunku-Informatyka.pdf",
+   "naslov": "Informatyka Informatyka Informatyka",
+   "sha256": "7b916d4de6401dd8b5aacfd16763124968cb4fdccc7f7f201d38e6f2c282e855",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "należy zastosować czcionkę „Times New Roman",
+     "mjesto": "stranica 25",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "należy zastosować czcionkę „Times New Roman”, rozmiar 12",
+     "mjesto": "stranica 25",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "należy zastosować czcionkę „Times New Roman”, rozmiar 12 i odstępy między wierszami 1,5",
+     "mjesto": "stranica 25",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "margines górny 25 mm; • margines dolny 25 mm; • margines lewy 25 mm; • margines prawy 25 mm",
+     "mjesto": "stranica 14"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-wyzsza-szkola-humanitas-w-sosnowcu-sve",
+   "naziv": "Wyższa Szkoła Humanitas w Sosnowcu",
+   "url": "https://humanitas.edu.pl/wp-content/uploads/2026/12/Zal.-6-Zasady-pisania-prac-dyplomowych-dla-kierunku-Elektroradiologia-II-stopnia.pdf",
+   "naslov": "Elektroradiologia II st. Elektroradiologia II st. Elektroradiologia II st.",
+   "sha256": "59245622ecd732fdf2f76e6138995c4e307044428b1b5ad1640d7fb56ee9ffd6",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "należy zastosować czcionkę „Times New Roman",
+     "mjesto": "stranica 24",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "należy zastosować czcionkę „Times New Roman”, rozmiar 12",
+     "mjesto": "stranica 24",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "należy zastosować czcionkę „Times New Roman”, rozmiar 12 i odstępy między wierszami 1,5",
+     "mjesto": "stranica 24",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "margines górny 25 mm; • margines dolny 25 mm; • margines lewy 35 mm; • margines prawy 25 mm",
+     "mjesto": "stranica 15"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-wyzsza-szkola-humanitas-w-sosnowcu-sve",
+   "naziv": "Wyższa Szkoła Humanitas w Sosnowcu",
+   "url": "https://humanitas.edu.pl/wp-content/uploads/2026/12/Zal.-5-Zasady-pisania-prac-dyplomowych-dla-kierunku-Elektroradiologia-I-stopnia.pdf",
+   "naslov": "Elektroradiologia I st. Elektroradiologia I st. Elektroradiologia I st.",
+   "sha256": "c4100beb05081e4b899da76692e3191dacabfb2f916d8587eeb0aca8c926c7fe",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "należy zastosować czcionkę „Times New Roman",
+     "mjesto": "stranica 26",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "należy zastosować czcionkę „Times New Roman”, rozmiar 12",
+     "mjesto": "stranica 26",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "należy zastosować czcionkę „Times New Roman”, rozmiar 12 i odstępy między wierszami 1,5",
+     "mjesto": "stranica 26",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "margines górny 25 mm; • margines dolny 25 mm; • margines lewy 25 mm; • margines prawy 25 mm",
+     "mjesto": "stranica 16"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-wyzsza-szkola-humanitas-w-sosnowcu-sve",
+   "naziv": "Wyższa Szkoła Humanitas w Sosnowcu",
+   "url": "https://humanitas.edu.pl/wp-content/uploads/2026/12/Zal.-4-Zasady-pisania-prac-dyplomowych-dla-kierunku-Dietetyka.pdf",
+   "naslov": "Dietetyka Dietetyka Dietetyka",
+   "sha256": "ec1c14c91c2d925cb77c4d87bb4f2c31b156b4434dff45ed676c854056a38908",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "należy zastosować czcionkę „Times New Roman",
+     "mjesto": "stranica 22",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "należy zastosować czcionkę „Times New Roman”, rozmiar 12",
+     "mjesto": "stranica 22",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "należy zastosować czcionkę „Times New Roman”, rozmiar 12 i odstępy między wierszami 1,5",
+     "mjesto": "stranica 22",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "margines górny 25 mm; • margines dolny 25 mm; • margines lewy 25 mm; • margines prawy 25 mm",
+     "mjesto": "stranica 13"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-wyzsza-szkola-humanitas-w-sosnowcu-sve",
+   "naziv": "Wyższa Szkoła Humanitas w Sosnowcu",
+   "url": "https://humanitas.edu.pl/wp-content/uploads/2026/12/Zal.-3-Zasady-pisania-prac-dyplomowych-dla-kierunku-BN.pdf",
+   "naslov": "Bezpieczeństwo Narodowe Bezpieczeństwo Narodowe Bezpieczeństwo Narodowe",
+   "sha256": "df96a4472e251548a90dc0315d2f557124c65b91e82d36cc54fa6c077d7a4e73",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "należy zastosować czcionkę „Times New Roman",
+     "mjesto": "stranica 25",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "należy zastosować czcionkę „Times New Roman”, rozmiar 12",
+     "mjesto": "stranica 25",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "należy zastosować czcionkę „Times New Roman”, rozmiar 12 i odstępy między wierszami 1,5",
+     "mjesto": "stranica 25",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "margines górny 25 mm; • margines dolny 25 mm; • margines lewy 25 mm; • margines prawy 25 mm",
+     "mjesto": "stranica 13"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-wyzsza-szkola-humanitas-w-sosnowcu-sve",
+   "naziv": "Wyższa Szkoła Humanitas w Sosnowcu",
+   "url": "https://humanitas.edu.pl/wp-content/uploads/2026/12/Zal.-13-Zasady-pisania-prac-dyplomowych_Zarzadzanie-II-stopien.pdf",
+   "naslov": "Zarządzanie II st. Zarządzanie II st. Zarządzanie II st.",
+   "sha256": "830ef247ca7b4716d5b9eff5d52b37be9cd0a922d2ae8784e304e93a6f595e07",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Format i edycja: o czcionka Times New Roman",
+     "mjesto": "stranica 6",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Format i edycja: o czcionka Times New Roman, 12",
+     "mjesto": "stranica 6",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Format i edycja: o czcionka Times New Roman, 12 pkt, interlinia 1,5",
+     "mjesto": "stranica 6",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-wyzsza-szkola-humanitas-w-sosnowcu-sve",
+   "naziv": "Wyższa Szkoła Humanitas w Sosnowcu",
+   "url": "https://humanitas.edu.pl/wp-content/uploads/2026/12/Zal.-12-Zasady-pisania-prac-dyplomowych_Zarzadzanie-I-stopien.pdf",
+   "naslov": "Zarządzanie I st. Zarządzanie I st. Zarządzanie I st.",
+   "sha256": "b1f41863bd13b5cc964f0d83e4d78755ea6159996395c45960e2d2642cb10265",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Format i edycja: o czcionka Times New Roman",
+     "mjesto": "stranica 6",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Format i edycja: o czcionka Times New Roman, 12",
+     "mjesto": "stranica 6",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Format i edycja: o czcionka Times New Roman, 12 pkt, interlinia 1,5",
+     "mjesto": "stranica 6",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-wyzsza-szkola-humanitas-w-sosnowcu-sve",
+   "naziv": "Wyższa Szkoła Humanitas w Sosnowcu",
+   "url": "https://humanitas.edu.pl/wp-content/uploads/2026/12/Zal.-11-Zasady-pisania-prac-dyplomowych-dla-kierunku-BHP.pdf",
+   "naslov": "BHP BHP BHP",
+   "sha256": "251728d1637b9605e325b8aab591caa34dd17fb701d5ef6220a03b98da5ad2ff",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "należy zastosować czcionkę „Times New Roman",
+     "mjesto": "stranica 25",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "należy zastosować czcionkę „Times New Roman”, rozmiar 12",
+     "mjesto": "stranica 25",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "należy zastosować czcionkę „Times New Roman”, rozmiar 12 i odstępy między wierszami 1,5",
+     "mjesto": "stranica 25",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "margines górny 25 mm; • margines dolny 25 mm; • margines lewy 25 mm; • margines prawy 25 mm",
+     "mjesto": "stranica 14"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-wyzsza-szkola-humanitas-w-sosnowcu-sve",
+   "naziv": "Wyższa Szkoła Humanitas w Sosnowcu",
+   "url": "https://humanitas.edu.pl/wp-content/uploads/2026/12/Zal.-10-Zasady-pisania-prac-dyplomowych-dla-kierunku-Prawo.pdf",
+   "naslov": "Prawo Prawo Prawo",
+   "sha256": "a9fec0c8dc9f5d76b03fda805c1ca864ce5ba51fac0d333a5b7217fa955a842e",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "należy zastosować czcionkę „Times New Roman",
+     "mjesto": "stranica 24",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "należy zastosować czcionkę „Times New Roman”, rozmiar 12",
+     "mjesto": "stranica 24",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "należy zastosować czcionkę „Times New Roman”, rozmiar 12 i odstępy między wierszami 1,5",
+     "mjesto": "stranica 24",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "margines górny 25 mm; • margines dolny 25 mm; • margines lewy 25 mm; • margines prawy 25 mm",
+     "mjesto": "stranica 13"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-wyzsza-szkola-humanitas-w-sosnowcu-sve",
+   "naziv": "Wyższa Szkoła Humanitas w Sosnowcu",
+   "url": "https://humanitas.edu.pl/wp-content/uploads/2026/12/Zal.-1-Zasady-pisania-prac-dyplomowych_dla-kierunku-Administracja.pdf",
+   "naslov": "Administracja Administracja Administracja",
+   "sha256": "0eb1fdf98222c9b500f708de03fda9836009e1142b3e94e286ac5abc5365a9f1",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "należy zastosować czcionkę „Times New Roman",
+     "mjesto": "stranica 25",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "należy zastosować czcionkę „Times New Roman”, rozmiar 12",
+     "mjesto": "stranica 25",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "należy zastosować czcionkę „Times New Roman”, rozmiar 12 i odstępy między wierszami 1,5",
+     "mjesto": "stranica 25",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "margines górny 25 mm; • margines dolny 25 mm; • margines lewy 25 mm; • margines prawy 25 mm",
+     "mjesto": "stranica 14"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-politechnika-czestochowska-wim",
+   "naziv": "Wydział Inżynierii Mechanicznej",
+   "url": "https://wim.pcz.pl/fcp/4GBUKOQtTKlQhbx08SlkTUQNKUWRuHQwFDBoIVURNWHVbFVZpCFghUHcKVigEQUw/278/public/do_pobrania/procedury_wydzialowe/z6-pwim-5_zasady_pisania_prac_dyplomowych_30_10_2025_.docx",
+   "naslov": "Z6-PWIM-5 z6-pwim-5_zasady_pisania_prac_dyplomowych_30_10_2025_.docx",
+   "sha256": "66f950cf7c9cdfd42ca035f624414ebd895a4e9c002b086e67969a621585c784",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "wielkość czcionki: 12",
+     "mjesto": "odlomak 16",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-politechnika-czestochowska-wz",
+   "naziv": "Wydział Zarządzania",
+   "url": "https://wz.pcz.pl/fcp/BGBUKOQtTKlQhbx08SlkTUQBDUWRuHQwFDBoIVURNFDgPW1ZpCFghUHcKVigEQR1BXQEsKTwdAQsKJBVYCRlYdxdFDy4Z/241/public/wymogi_pisania_prac_dyplomowych_29012026.docx",
+   "naslov": "Wymogi stawiane pracom dyplomowym wymogi_pisania_prac_dyplomowych_29012026.docx",
+   "sha256": "6228f280f156d0ce9492a52bbfcc22a67ff82f446dc626b023eb9ce33523ccd1",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "być napisany dwustronnie na białym papierze formatu A4 (210x297 mm) czarną czcionką (Times New Roman",
+     "mjesto": "odlomak 20"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "pracy powinien być napisany dwustronnie na białym papierze formatu A4 (210x297 mm) czarną czcionką (Times New Roman) o wielkości 12",
+     "mjesto": "odlomak 20"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Zaleca się stosowanie marginesów o następujących wymiarach: margines lewy - 25 mm, margines prawy - 25 mm, margines górny - 25 mm, margines dolny - 25 mm",
+     "mjesto": "odlomak 21"
+    }
+   },
+   "sporno": {
+    "prored": [
+     {
+      "vrijednost": 1.5,
+      "citat": "A4 (210x297 mm) czarną czcionką (Times New Roman) o wielkości 12 punktów, zachowując odstęp między wierszami równy 1,5",
+      "mjesto": "odlomak 20",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 1,
+      "citat": "Źródło: opracowanie własne na podstawie (Times 10, bez pogrubienia, pojedyncza interlini",
+      "mjesto": "odlomak 128",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "pl-politechnika-czestochowska-wz",
+   "naziv": "Wydział Zarządzania",
+   "url": "https://wz.pcz.pl/fcp/BGBUKOQtTKlQhbx08SlkTUQBDUWRuHQwFDBoIVURNFDgPW1ZpCFghUHcKVigEQR1BXQEsKTwdAQsKJBVYCRlYdxdFDy4Z/241/public/requirements_for_diploma_theses_en.docx",
+   "naslov": "Requirements for diploma theses requirements_for_diploma_theses_en.docx",
+   "sha256": "d6bfab3febc8b54b1549f200b7ad39cf29d746b7b5674d0e83c79e44b922079c",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Source: author's own elaboration (Times New Roman",
+     "mjesto": "odlomak 155",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "sides on A4-size white paper (210x297 mm) in 12-point black font (Times New Roman) with a line spacing of 1.5",
+     "mjesto": "odlomak 19",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "The following margins are recommended: left margin - 25 mm , right margin - 25 mm, top margin - 25 mm , bottom margin - 25 mm",
+     "mjesto": "odlomak 20"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-akademia-wsb-sve",
+   "naziv": "Akademia WSB",
+   "url": "https://wsb.edu.pl/files/pages/7781/wzor_pracy_dyplomowej.docx",
+   "naslov": "doc WZÓR PRACY DYPLOMOWEJ (127 KB) Pobierz: WZÓR PRACY DYPLOMOWEJ (127 KB), DOC. otwiera się w nowej karcie",
+   "sha256": "2f1d64c9e3c880304492b62e1c506d1a86cdc1738a329c2ade9bf8f08c8db1cb",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "1) Czcionka Times New Roman",
+     "mjesto": "odlomak 51",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "1) Czcionka Times New Roman, rozmiar 12",
+     "mjesto": "odlomak 51",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-akademia-wsb-sve",
+   "naziv": "Akademia WSB",
+   "url": "https://wsb.edu.pl/files/pages/7781/aktualne_zasady_pisania_prac_dyplomowych.docx",
+   "naslov": "docx ZASADY PISANIA PRAC DYPLOMOWYCH (58 KB) Pobierz: ZASADY PISANIA PRAC DYPLOMOWYCH (58 KB), DOCX. otwiera się w nowej karcie",
+   "sha256": "69e5746447ef31ec47952e8191d440ee47d1a8a52d36de2fad086dc281a50b04",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "w publikacji, w której tekst główny to Times New Roman",
+     "mjesto": "odlomak 400"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "marginesy: lewy: 3,5 cm; górny, dolny i prawy: 2,5 cm",
+     "mjesto": "odlomak 136"
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 10,
+      "citat": "pisma mniejszym o 2 pkt od stopnia pisma tekstu głównego, nie stawiając na końcu kropki (10 pkt",
+      "mjesto": "odlomak 395"
+     },
+     {
+      "vrijednost": 11,
+      "citat": "przeskalowane w zależności od stopnia pisma tekstu głównego (przykładowo: przy stopniu pisma 11",
+      "mjesto": "odlomak 407"
+     },
+     {
+      "vrijednost": 12,
+      "citat": "od stopnia pisma tekstu głównego (przykładowo: przy stopniu pisma 11 pkt domyślną wielkość „normalny\" zmniejsza się z 12",
+      "mjesto": "odlomak 407"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pl-akademia-wsb-sve",
+   "naziv": "Akademia WSB",
+   "url": "https://wsb.edu.pl/files/pages/3626/wzor_pracy_dyplomowej.docx",
+   "naslov": "doc WZÓR PRACY DYPLOMOWEJ (185 KB) Pobierz: WZÓR PRACY DYPLOMOWEJ (185 KB), DOC. otwiera się w nowej karcie",
+   "sha256": "0093953dbf555706eb82fcd4507d9c512ae1eb86ed23016d238eaffbd99955b8",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "1) Czcionka Times New Roman",
+     "mjesto": "odlomak 35",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "1) Czcionka Times New Roman, rozmiar 12",
+     "mjesto": "odlomak 35",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-akademia-wsb-sve",
+   "naziv": "Akademia WSB",
+   "url": "https://wsb.edu.pl/files/pages/3626/aktualne_zasady_pisania_prac_dyplomowych_7.docx",
+   "naslov": "docx ZASADY PISANIA PRAC DYPLOMOWYCH (60 KB) Pobierz: ZASADY PISANIA PRAC DYPLOMOWYCH (60 KB), DOCX. otwiera się w nowej karcie",
+   "sha256": "92e629b552a476ce0ccc25a4c7afea655d9c82950301ae1f6574f63f1fcef911",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "w publikacji, w której tekst główny to Times New Roman",
+     "mjesto": "odlomak 400"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "marginesy: lewy: 3,5 cm; górny, dolny i prawy: 2,5 cm",
+     "mjesto": "odlomak 136"
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 10,
+      "citat": "pisma mniejszym o 2 pkt od stopnia pisma tekstu głównego, nie stawiając na końcu kropki (10 pkt",
+      "mjesto": "odlomak 395"
+     },
+     {
+      "vrijednost": 11,
+      "citat": "przeskalowane w zależności od stopnia pisma tekstu głównego (przykładowo: przy stopniu pisma 11",
+      "mjesto": "odlomak 407"
+     },
+     {
+      "vrijednost": 12,
+      "citat": "od stopnia pisma tekstu głównego (przykładowo: przy stopniu pisma 11 pkt domyślną wielkość „normalny\" zmniejsza się z 12",
+      "mjesto": "odlomak 407"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pl-akademia-wsb-sve",
+   "naziv": "Akademia WSB",
+   "url": "https://wsb.edu.pl/files/pages/2808/dyplomowanie./zal3_zasady_pisania_prac_dyplomowych.docx",
+   "naslov": "docx ZASADY PISANIA PRAC DYPLOMOWYCH (60 KB) Pobierz: ZASADY PISANIA PRAC DYPLOMOWYCH (60 KB), DOCX. otwiera się w nowej karcie",
+   "sha256": "e5386059c9de9d0299c3a8e0eddd71f106adc0414aba5dad3062e82ef4a8bc73",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "w publikacji, w której tekst główny to Times New Roman",
+     "mjesto": "odlomak 402"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "marginesy: lewy: 3,5 cm; górny, dolny i prawy: 2,5 cm",
+     "mjesto": "odlomak 136"
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 10,
+      "citat": "pisma mniejszym o 2 pkt od stopnia pisma tekstu głównego, nie stawiając na końcu kropki (10 pkt",
+      "mjesto": "odlomak 397"
+     },
+     {
+      "vrijednost": 11,
+      "citat": "przeskalowane w zależności od stopnia pisma tekstu głównego (przykładowo: przy stopniu pisma 11",
+      "mjesto": "odlomak 409"
+     },
+     {
+      "vrijednost": 12,
+      "citat": "od stopnia pisma tekstu głównego (przykładowo: przy stopniu pisma 11 pkt domyślną wielkość „normalny\" zmniejsza się z 12",
+      "mjesto": "odlomak 409"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pl-akademia-wsb-sve",
+   "naziv": "Akademia WSB",
+   "url": "https://wsb.edu.pl/files/pages/2808/dyplomowanie./akademia_wsb_poczatek_pracy_dyplomowej_wzor.docx",
+   "naslov": "docx WZÓR EDYZYJNY CAŁEJ PRACY DYPLOMOWEJ (151 KB) Pobierz: WZÓR EDYZYJNY CAŁEJ PRACY DYPLOMOWEJ (151 KB), DOCX. otwiera się w nowej karcie",
+   "sha256": "219d617c7378cf9c772e692a89c1cc40d2f249323f584af49106151449595ce5",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "1) Czcionka Times New Roman",
+     "mjesto": "odlomak 65",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "1) Czcionka Times New Roman, rozmiar 12",
+     "mjesto": "odlomak 65",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-akademia-wsb-sve",
+   "naziv": "Akademia WSB",
+   "url": "https://wsb.edu.pl/files/pages/4641/wzor_wlasciwy_pracy_dyplomowej.docx",
+   "naslov": "doc WZÓR EDYCYJNY PRACY DYPLOMOWEJ (185 KB) Pobierz: WZÓR EDYCYJNY PRACY DYPLOMOWEJ (185 KB), DOC. otwiera się w nowej karcie",
+   "sha256": "56523ed5df7653a96c0fc1fb0c301e8d1a49fff6601dcbff83dca86c43891cc7",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "1) Czcionka Times New Roman",
+     "mjesto": "odlomak 41",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "1) Czcionka Times New Roman, rozmiar 12",
+     "mjesto": "odlomak 41",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-akademia-wsb-sve",
+   "naziv": "Akademia WSB",
+   "url": "https://wsb.edu.pl/files//pages/1726/regulamin_zasad_gromadzenia_opracowania_i_udostepniania_rozpraw_doktorskich_z_dn_01032022_r.pdf",
+   "naslov": "Regulamin",
+   "sha256": "20ba44ee261424c011c859a068b0aad601d4b48f4aee63ecc392a4b55d4343d8",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "pl-uniwersytet-artystyczny-w-poznaniu-sve",
+   "naziv": "Uniwersytet Artystyczny w Poznaniu",
+   "url": "https://uap.edu.pl/wp-content/uploads/2026/04/WF-Wskazowki-redakcyjne_-magisterska-praca-dyplomowa.pdf",
+   "naslov": "WF Wskazowki redakcyjne_ magisterska praca dyplomowa",
+   "sha256": "1f65d24c56175ba000177e43c68b38e2bfde747e48849f4bcc8002c29a26a237",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "pl-uniwersytet-artystyczny-w-poznaniu-sve",
+   "naziv": "Uniwersytet Artystyczny w Poznaniu",
+   "url": "https://uap.edu.pl/wp-content/uploads/2026/04/WF-Wskazowki-redakcyjne_-licencjacka-praca-dyplomowa.pdf",
+   "naslov": "WF Wskazowki redakcyjne_ licencjacka praca dyplomowa",
+   "sha256": "b517d8fddbbe9168f59812dbdabb1b723a259459dc6a3c1447d8ed22251cb7c1",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "pl-uniwersytet-artystyczny-w-poznaniu-sve",
+   "naziv": "Uniwersytet Artystyczny w Poznaniu",
+   "url": "https://uap.edu.pl/wp-content/uploads/2023/03/2023-WF-Wskazowki-redakcyjne_magisterska-praca-dyplomowa.pdf",
+   "naslov": "2023-WF-Wskazowki-redakcyjne_magisterska-praca-dyplomowa",
+   "sha256": "c82483fa9341060b50645250d6f87d08408c0c1e561d7e0edf391655037796cb",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "pl-uniwersytet-artystyczny-w-poznaniu-sve",
+   "naziv": "Uniwersytet Artystyczny w Poznaniu",
+   "url": "https://uap.edu.pl/wp-content/uploads/2023/03/2023-WF-Wskazowki-redakcyjne_licencjacka-praca-dyplomowa.pdf",
+   "naslov": "2023-WF-Wskazowki-redakcyjne_licencjacka-praca-dyplomowa",
+   "sha256": "92e13b5ae8fc3e15fd159e3342dd2fffb034a9edcdc0f35abe3600f36d3d11c8",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "pl-uniwersytet-zielonogorski-iaee",
+   "naziv": "Instytut Automatyki, Elektroniki i Elektrotechniki",
+   "url": "https://iaee.uz.zgora.pl/download/zHVEJAwMOBSwPBUheUVpdQllYUE5GURMPBxweDzkaAERdRVVCRE1IFAEEBhYPHzsFDlFbSFVDXElKURQHAAI7GgJDUEZCXVtRQEkJAw4WDUheUSoCChYiDwsCRl9EEQsWFgUYLAUPRlZIQUNGRgAJGRAaBwNFXUYVFA4EEFFHTgMNHwxOUFEHAwgWHzdJAxYJDQIHBxU9RVVDWzBcHAc4QwwaDQ84XF1dUS9LVDtIVi9JQ0ZGFQIAFk5RRhYLAAAOHSwbEhQcHggOBgoaBz4YCwkbHhIbNAADAQcOGBcYBQgOXRQCAUVIUQoABANRUU4DAEkZ/zasady_wyrozniania_rozpraw_doktorskich.pdf",
+   "naslov": "Zasady wyróżniania rozpraw doktorskich",
+   "sha256": "78035274c785592012a0be62264ea65786493158c14376e94a3d37a135731fd1",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "pl-uniwersytet-zielonogorski-ib",
+   "naziv": "Instytut Budownictwa",
+   "url": "https://ib.uz.zgora.pl/fcp/6HVEUFAgNARASPgMAUVFOS1VJSE4aEgYPOxoISVwdEQoLS0YfBw8NRklJHB9OR0YFGSwAGhQfBQgHBw0JCUVeBxQUDxk/89/public/ksztalcenie/dyplomowanie/zasady_redagowania_prac_dyplomowych_ib_11_2026.pdf",
+   "naslov": "Zasady redagowania prac dyplomowych - kierunek budownictwo zasady_redagowania_prac_dyplomowych_ib_11_2026.pdf",
+   "sha256": "c4cff8f2de4bf1fff1398f0c1eb8d718e8001703ecd4242d3beebc23aab2b3ae",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "(Arial",
+     "mjesto": "stranica 10",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Zaleca się redagować tekst główny pismem 12",
+     "mjesto": "stranica 10"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Praca powinna być pisana na papierze koloru białego formatu A4, z odstępami interlinii między wierszami 1,5",
+     "mjesto": "stranica 10"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "ogólne Pracę należy sformatować według układu druku dwustronnego z zachowaniem właściwych marginesów, które powinny mieć następujące wymiary; górny i dolny 25 mm, lewy i prawy 25 mm",
+     "mjesto": "stranica 10"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-uniwersytet-zielonogorski-inb",
+   "naziv": "Instytut Nauk Biologicznych",
+   "url": "https://inb.uz.zgora.pl/download/kHVEJAwMOBSwPBUheQlxZQV9HRgoDHwQ1DRdOUQgGCApLRQkcAgQGRklJKhoADiIFBhZDRkYDDQwDLA0CRV1VS1RNSAgSBQtRVkkUAEhfQxoWHAYOBQc7DwNFXkRXTUgWFggDAQg0DQhISVBGRgMNGQMdEDkOA0ZJUk1IFxYZGhoPDkZWSBUTBQoHTkdEAwUSD0VeUQAIBgEAN0MGHAcLDQ4vTlxVL0MbExEIDwQ7SxUPDQ8XL0QIHAceCQkEBxg2SwMDEQkAEAcLAkkXCQofCRYFGApBDwtBDgoRBgseAxxEX0YADgsBUVxDHRcYChYcGwANQQ4cFRMHCQ0IA14UFB0eAxwSDh0FHQINXhwZBQ8TXgUTFB8DBgkEAQw4EAIsD08OCxATTg4/wskazowki-dotyczace-przygotowania-pracy-dyplomowej_wf_i.docx",
+   "naslov": "Wskazówki dotyczące przygotowania pracy licencjackiej - Wychowanie fizyczne wskazowki-dotyczace-przygotowania-pracy-dyplomowej_wf_i.docx",
+   "sha256": "532f6bf05a34486aa643e73687b93d8da4f71530cd8b443bc592ec99e9fbf924",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "− Czcionka: stosujemy czcionkę Times New Roman",
+     "mjesto": "odlomak 88",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "− Czcionka: stosujemy czcionkę Times New Roman, 12",
+     "mjesto": "odlomak 88",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "- marginesy: górny, dolny i prawy - 2,5 cm; lewy - 3 cm",
+     "mjesto": "odlomak 99"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-uniwersytet-zielonogorski-inzj",
+   "naziv": "Instytut Nauk o Zarządzaniu i Jakości",
+   "url": "https://inzj.uz.zgora.pl/download/4HVEJAwMOBSwPBUheUVNfQllYRkBIAAoDFCwcCgEWOxYVDhIaCgANAQBJVgceHgFASAAAHAEsCgIKFkZcCRIIH0pDGQEBHQUQCUleTgwBDgQQUUBJFhIQDkVdRhUPDQ8XL0QZAwAEBQg2XFlfOFwcHgQfDQU7SA0dHAs1VkNZXlFASQIFBhZDUEYEFR8fEB4IAjgUARwYDQsHBBsKGwoKBQssERgFEDMPHwMICQoIEwoFCTUTFhEzBhZFFAgMUU1IFAEDAQMQEDkOA0ZJRFlfRl9JABICDEZWSAMNSEhRHAoBFjsPA0VeQVdXFw/wytyczne_przygotowywania_prac_dyplomowych_wez_uz.pdf",
+   "naslov": "https://inzj.uz.zgora.pl/wytyczne-przygotowywania-prac-dyplomowych",
+   "sha256": "83bf18e1a65e7daf3bbf54e44305566e3bf348690f2490f6bc76195566203dd9",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "w wersji papierowej:  format arkusza papieru: A4 (druk jednostronny),  czcionka: Times New Roman",
+     "mjesto": "stranica 10",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "(Times New Roman 11",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": " każdy rozdział rozpoczynamy od nowej strony,  odstęp między wierszami: 1,5 wiersza,  marginesy: górny – 2,5 cm, dolny – 2,5 cm, lewy – 3,5 cm, prawy – 2,5 cm",
+     "mjesto": "stranica 10"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-uniwersytet-zielonogorski-is",
+   "naziv": "Instytut Socjologii",
+   "url": "https://is.uz.zgora.pl/studenci/dyplomowanie",
+   "naslov": "Dyplomowanie / Instytut Socjologii",
+   "sha256": "711ea9589e5e182a61fe537e1049e6fdb6aab0d18c03ecd5468c9f5b04dc4b72",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Calibri",
+      "Times New Roman"
+     ],
+     "citat": "− czcionka: Times New Roman lub Calibri",
+     "mjesto": "odlomak 315",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "− wielkość czcionki podstawowej: 12",
+     "mjesto": "odlomak 316",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "− odstęp między wierszami: 1,5",
+     "mjesto": "odlomak 317",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 1.5
+     },
+     "citat": "− marginesy: górny: 2,5 cm, dolny: 2,5 cm, lewy: 3,5 cm, prawy: 1,5 cm",
+     "mjesto": "odlomak 318"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-uniwersytet-zielonogorski-wnpe",
+   "naziv": "Wydział Nauk Prawnych i Ekonomicznych",
+   "url": "https://wnpe.uz.zgora.pl/download/cHVEJAwMOBSwPBUheUVlfRV5dU05GURIBDQMzGwcUATkXFQ0FDw0LAxYYTkkYGREJRlESCxIWMw0PHwFEXQkRHwpNSBcWGRoaDw5GVkgVEwUKB05HRAMFEg9FXlEACAYBADdDBhwHCw0OL05bUkowRBYGBgoOBDhcAAgGAQA3QxcVGwgDBxwWCwoaCTdJBAEcRUtGFQ8ND0ZJSV5DXl47XVssUF07HQMcAywTHxMeBwkIBDUUAREVFAMfCxsTBAAEDRIzGxQSBzkDHhQfCQwFEwoIBCwbBRQFDyxTWlZGQVpIAwAARUtGAxQOAAEQHzMaCEleTltFWEhIUQAKCBRGXEUXCFFKQxoFFA4zGghJXl5SQxw/2025_11_17_nowe_wytyczne_przygotowywania_prac_dyplomowych_wnpie_2025-1.pdf",
+   "naslov": "Wytyczne przygotowywania prac dyplomowych na kierunkach: bezpieczeństwo narodowe, ekonomia, finanse i rachunkowość, logistyka, zarządzanie Wytyczne przygotowywa",
+   "sha256": "35ac438a2484f00583117c0b3399e6c760b2755dcaff3f9bcb40f1e53ed9e0b7",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "czcionka: Times New Roman",
+     "mjesto": "stranica 10",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "odstęp między wierszami: 1,5",
+     "mjesto": "stranica 10",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "marginesy: górny – 2,5 cm, dolny – 2,5 cm, lewy – 3,5 cm, prawy – 2,5 cm",
+     "mjesto": "stranica 10"
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 11,
+      "citat": "(Times New Roman 11",
+      "mjesto": "stranica 4",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 12,
+      "citat": "czcionka: Times New Roman CE, • wielkość czcionki podstawowej: 12",
+      "mjesto": "stranica 10",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "pl-uniwersytet-im-adama-mickiewicza-w-poznaniu-chemia",
+   "naziv": "stronę Wydziału Chemii",
+   "url": "https://chemia.amu.edu.pl/__data/assets/pdf_file/0024/218274/Wydzialowy-Regulamin-dotyczacy-skladania-i-przechowywania-prac-dyplomowych.pdf",
+   "naslov": "Wydziałowy Regulamin dotyczący składania i przechowywania prac dyplomowych",
+   "sha256": "59e9de55ea645fcfc358a1b08a1586cd0b5c10d3e593037c5368b98c3192bd3b",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "pl-uniwersytet-im-adama-mickiewicza-w-poznaniu-chemia",
+   "naziv": "stronę Wydziału Chemii",
+   "url": "https://chemia.amu.edu.pl/__data/assets/pdf_file/0030/614568/Regulamin-zapisow-i-realizacji-prac-dyplomowych.pdf",
+   "naslov": "Regulamin zapisów i realizacji prac dyplomowych (licencjackich, inżynierskich i magisterskich) z dnia 11 sierpnia 2025 roku",
+   "sha256": "2537a0e620299d6f5074ab93f3b235a83a7fe9b38e7052a6b64bf73458008eb7",
+   "sken": true,
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "studentami przygotowującymi prace magisterskie zostaje zwiększonaz5h (regulaminpracy UAM$ 12 punkt",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-uniwersytet-im-adama-mickiewicza-w-poznaniu-chemia",
+   "naziv": "stronę Wydziału Chemii",
+   "url": "https://chemia.amu.edu.pl/__data/assets/pdf_file/0028/674614/regulamin-prac-dyplomowych-26-27.pdf",
+   "naslov": "Regulamin zapisów i realizacji prac dyplomowych (licencjackich, inżynierskich i magisterskich) z dnia 14 lipca 2026 roku",
+   "sha256": "c61b5c1ef87593b42b36b3a41e25c78a1a82909a72aa360cdd8f4c267c70c041",
+   "sken": true,
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "przygotowującymi prace magisterskie zostaje zwiększona z5h (regulamin pracy UAM$ 12 punkt",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-uniwersytet-im-adama-mickiewicza-w-poznaniu-filozofia",
+   "naziv": "Wydziału Filozoficznego",
+   "url": "https://filozofia.amu.edu.pl/dla-studenta/prace-dyplomowe",
+   "naslov": "Prace dyplomowe | Wydział Filozoficzny",
+   "sha256": "c85071dfe7a4bfed3a26605116c075a94eabec13f9a499a683bec6355555ff84",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "czcionka używana w tekście: Times New Roman",
+     "mjesto": "odlomak 110",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "odstęp przed 12 pkt",
+     "mjesto": "odlomak 118",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "odstęp między wierszami: 1,5",
+     "mjesto": "odlomak 112",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-uniwersytet-im-adama-mickiewicza-w-poznaniu-teologia",
+   "naziv": "stronę Wydziału Teologicznego",
+   "url": "https://teologia.amu.edu.pl/dla-studenta/dyplomowanie/wymagania-edytorskie",
+   "naslov": "Wymagania edytorskie | Wydział Teologiczny",
+   "sha256": "3647da133569aef84e25adafe20e6def8390f207c004570c43ea1cd4b2afc604",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "- czcionka używana w tekście: Times New Roman",
+     "mjesto": "odlomak 84",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "odstęp przed 12 pkt",
+     "mjesto": "odlomak 93",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "- odstęp między wierszami: 1,5",
+     "mjesto": "odlomak 86",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-uniwersytet-im-adama-mickiewicza-w-poznaniu-wngig",
+   "naziv": "stronę wydziałową",
+   "url": "https://wngig.amu.edu.pl/__data/assets/pdf_file/0008/201140/Zal_2_do-zarzadzenia-Dziekana-nr-2-2021-2022_proponowany-wzor-redakcyjny-pracy-dyplomowej-na-WNGiG.pdf",
+   "naslov": "Wzór redakcyjny pracy dyplomowej",
+   "sha256": "f74cfa3fd1954414a592bb8fffc17e40b25a6e7a18bb01a4c18ea0688cfa9855",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Czcionka Times New Roman",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Czcionka Times New Roman, wielkość 12",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Odstęp między wierszami (interlinia) 1,5",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-university-of-opole-wnopiks",
+   "naziv": "Wydział Nauk o Polityce i Komunikacji Społecznej",
+   "url": "https://wnopiks.uni.opole.pl/proces-dyplomowania/",
+   "naslov": "Proces dyplomowania – Wydział Nauk o Polityce i Komunikacji Społecznej",
+   "sha256": "3ced98d4df61803c1b33a355b4c757c8fdef8c9fa5ff51baf99564ef47e0d243",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Praca dyplomowa powinna być napisana czcionką o rozmiarze nie większym niż 12",
+     "mjesto": "odlomak 115"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Praca dyplomowa powinna być napisana czcionką o rozmiarze nie większym niż 12 pkt., odstęp między wierszami powinien wynosić 1,5",
+     "mjesto": "odlomak 115"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-university-of-opole-wnopiks",
+   "naziv": "Wydział Nauk o Polityce i Komunikacji Społecznej",
+   "url": "https://wnopiks.uni.opole.pl/graduation-process",
+   "naslov": "Graduation process – Wydział Nauk o Polityce i Komunikacji Społecznej",
+   "sha256": "1600f5164bd781dca2a8a5ae0dd4c88e607ded8d17051610b9737c1535e1a0dc",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The thesis should be written in a font size of no more than 12",
+     "mjesto": "odlomak 113",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "The thesis should be written in a font size of no more than 12 points, line spacing should be 1.5",
+     "mjesto": "odlomak 113",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-university-of-opole-wns",
+   "naziv": "Wydział Nauk Społecznych",
+   "url": "https://wns.uni.opole.pl/wp-content/uploads/sites/91/ZR-81-2021-1.pdf",
+   "naslov": "Zarządzenie Rektora UO 81/2021 w sprawie zasad przygotowywania i archiwizacji prac dyplomowych",
+   "sha256": "2cf58ea949aee330a3e35e6fe9fe3cbdb9e1a668fb1a85824a76c5f3216a9826",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Praca dyplomowa powinna być napisana czcionką o rozmiarze nie większym niż 12",
+     "mjesto": "stranica 1"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Praca dyplomowa powinna być napisana czcionką o rozmiarze nie większym niż 12 pkt., odstęp między wierszami powinien wynosić 1,5",
+     "mjesto": "stranica 1"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-university-of-opole-wpia",
+   "naziv": "Wydział Prawa i Administracji",
+   "url": "https://wpia.uni.opole.pl/proces-dyplomowania/",
+   "naslov": "Proces dyplomowania – Wydział Prawa i Administracji",
+   "sha256": "8f813c6e81b2d382a1d52828f949d17a2adefe8537d63a9edfcefa3ba54c7259",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "font „Times New Roman",
+     "mjesto": "odlomak 199",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "font „Times New Roman” o rozmiarze 12",
+     "mjesto": "odlomak 193",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "prored": [
+     {
+      "vrijednost": 1.5,
+      "citat": "interlinia 1,5",
+      "mjesto": "odlomak 194",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 1,
+      "citat": "interlinia 1",
+      "mjesto": "odlomak 200",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "pl-university-of-opole-wpt",
+   "naziv": "Wydział Przyrodniczo-Techniczny",
+   "url": "https://wpt.uni.opole.pl/proces-dyplomowania/",
+   "naslov": "Proces dyplomowania – Wydział Przyrodniczo-Techniczny",
+   "sha256": "6f9ce779aeae141e3e9951a2a575de767c6bd9e4027f8b628ebe4760062abf27",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "– Zasadniczy tekst pracy: czcionka wielkości 12 punktów, Times New Roman",
+     "mjesto": "odlomak 204"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "– Zasadniczy tekst pracy: czcionka wielkości 12",
+     "mjesto": "odlomak 204"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "– Marginesy: dolny, górny, lewy i prawy 2,5 cm",
+     "mjesto": "odlomak 207"
+    }
+   },
+   "sporno": {
+    "prored": [
+     {
+      "vrijednost": 1.5,
+      "citat": "– Odstępy między wierszami: 1,5",
+      "mjesto": "odlomak 205",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 1,
+      "citat": "i odstępu między wierszami do 1,0",
+      "mjesto": "odlomak 209",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "pl-university-of-opole-ws",
+   "naziv": "Wydział Sztuki",
+   "url": "https://ws.uni.opole.pl/wp-content/uploads/sites/79/Zarzadzenie-Rektora-UO-81-2021-zasady-przygotowania-i-archiwizacji-prac-dyplomowych-w-UO.pdf",
+   "naslov": "Zasady przygotowania i archiwizacji prac dyplomowych w UO – Zarządzenie Rektora-UO-81-2021",
+   "sha256": "727bf4c09c6319f659e86772c01a1c8f02a326c0c67b237c5c31250242bc440a",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Praca dyplomowa powinna być napisana czcionką o rozmiarze nie większym niż 12",
+     "mjesto": "stranica 1"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Praca dyplomowa powinna być napisana czcionką o rozmiarze nie większym niż 12 pkt., odstęp między wierszami powinien wynosić 1,5",
+     "mjesto": "stranica 1"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-wshiu-akademia-nauk-stosowanych-sve",
+   "naziv": "WSHIU Akademia Nauk Stosowanych",
+   "url": "https://wshiu.pl/planning-and-ensuring-sustainable-development-of-socio-economic-systems-copy/",
+   "naslov": "Planning and Ensuring Sustainable Development of Socio-Economic Systems - english version - WSHIU University",
+   "sha256": "9f691219789df8e91e7448711e4937a8e409f50c3e102c0108a206f7b5a41b6a",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The materials must be prepared using the MS Word editor, font Times New Roman",
+     "mjesto": "odlomak 279",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The materials must be prepared using the MS Word editor, font Times New Roman, size 12",
+     "mjesto": "odlomak 279",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "The materials must be prepared using the MS Word editor, font Times New Roman, size 12, line spacing 1.5",
+     "mjesto": "odlomak 279",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-panstwowa-wyzsza-szkola-zawodowa-w-koninie-sve",
+   "naziv": "Państwowa Wyższa Szkoła Zawodowa w Koninie",
+   "url": "https://ans.konin.pl/images/zal_7_do_zarz_nr_95_2025_zasady_przygotowania_pracy_dyplomowej.pdf",
+   "naslov": "zasady przygotowywania pracy dyplomowej",
+   "sha256": "ead159b788307e5624214b6acb890d04b8f926793a0c26bbbb20e52be7a7b788",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "lewy – 3,5 cm, ‒ czcionka tekstu pracy – Times New Roman",
+     "mjesto": "stranica 5"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "lewy – 3,5 cm, ‒ czcionka tekstu pracy – Times New Roman 12",
+     "mjesto": "stranica 5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "– 3,5 cm, ‒ czcionka tekstu pracy – Times New Roman 12 pkt, ‒ interlinia tekstu pracy (odstęp między wierszami) – 1,5",
+     "mjesto": "stranica 5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "Ustawienia ogólne: ‒ format – A4, ‒ marginesy: górny, dolny, prawy – 2,5 cm; lewy – 3,5 cm",
+     "mjesto": "stranica 5"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-panstwowa-wyzsza-szkola-zawodowa-w-koninie-owydziale-wneit",
+   "naziv": "Wydział Nauk Ekonomicznych i Technicznych",
+   "url": "https://ans.konin.pl/images/zal_7_do_zarz_nr_95_2025_zasady_przygotowania_pracy_dyplomowej.pdf",
+   "naslov": "zał.7 - zasady przygotowywania pracy dyplomowej",
+   "sha256": "ead159b788307e5624214b6acb890d04b8f926793a0c26bbbb20e52be7a7b788",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "lewy – 3,5 cm, ‒ czcionka tekstu pracy – Times New Roman",
+     "mjesto": "stranica 5"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "lewy – 3,5 cm, ‒ czcionka tekstu pracy – Times New Roman 12",
+     "mjesto": "stranica 5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "– 3,5 cm, ‒ czcionka tekstu pracy – Times New Roman 12 pkt, ‒ interlinia tekstu pracy (odstęp między wierszami) – 1,5",
+     "mjesto": "stranica 5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "Ustawienia ogólne: ‒ format – A4, ‒ marginesy: górny, dolny, prawy – 2,5 cm; lewy – 3,5 cm",
+     "mjesto": "stranica 5"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-panstwowa-wyzsza-szkola-zawodowa-w-koninie-wnozbox",
+   "naziv": "Wydział Nauk o Zdrowiu",
+   "url": "https://ans.konin.pl/images/zal_7_do_zarz_nr_95_2025_zasady_przygotowania_pracy_dyplomowej.pdf",
+   "naslov": "zasady przygotowywania pracy dyplomowej",
+   "sha256": "ead159b788307e5624214b6acb890d04b8f926793a0c26bbbb20e52be7a7b788",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "lewy – 3,5 cm, ‒ czcionka tekstu pracy – Times New Roman",
+     "mjesto": "stranica 5"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "lewy – 3,5 cm, ‒ czcionka tekstu pracy – Times New Roman 12",
+     "mjesto": "stranica 5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "– 3,5 cm, ‒ czcionka tekstu pracy – Times New Roman 12 pkt, ‒ interlinia tekstu pracy (odstęp między wierszami) – 1,5",
+     "mjesto": "stranica 5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "Ustawienia ogólne: ‒ format – A4, ‒ marginesy: górny, dolny, prawy – 2,5 cm; lewy – 3,5 cm",
+     "mjesto": "stranica 5"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-pomorska-szkola-wyzsza-sve",
+   "naziv": "Pomorska Szkoła Wyższa",
+   "url": "https://twojestudia.pl/wp-content/uploads/2024/04/Zasady-opracowania-pracy-dyplomowej-proces-dyplomowania.pdf",
+   "naslov": "Zasady opracowania pracy dyplomowej proces dyplomowania",
+   "sha256": "9377bd3c7a3bea3fd88878e5fc1b840c336b4834baadb6e98067ab0d69af7c54",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Podstawowe wymogi edytorskie dla tekstu podstawowego to: czcionka – Time New Roman, rozmiar - 12",
+     "mjesto": "stranica 6"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "wymogi edytorskie dla tekstu podstawowego to: czcionka – Time New Roman, rozmiar - 12, odstęp między wierszami (interlinia) – 1,5",
+     "mjesto": "stranica 6"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 2
+     },
+     "citat": "odstęp między wierszami (interlinia) – 1,5, wyrównywanie – obustronne, akapit – 1,25 cm, marginesy - górny 2,5 cm, dolny 2,5 cm, lewy 3 cm, prawy 2 cm",
+     "mjesto": "stranica 6"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-pomorska-szkola-wyzsza-sve",
+   "naziv": "Pomorska Szkoła Wyższa",
+   "url": "https://twojestudia.pl/wp-content/uploads/2024/04/Zasady-opracowania-pracy-dyplomowej-proces-dyplomowania.docx",
+   "naslov": "Zasady opracowania pracy dyplomowej proces dyplomowania",
+   "sha256": "3266990808286b7ababd59a7e2a2e9379659a835358b2bbed96a038d925dab8f",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Podstawowe wymogi edytorskie dla tekstu podstawowego to: czcionka - Time New Roman, rozmiar - 12",
+     "mjesto": "odlomak 41"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "wymogi edytorskie dla tekstu podstawowego to: czcionka - Time New Roman, rozmiar - 12, odstęp między wierszami (interlinia) - 1,5",
+     "mjesto": "odlomak 41"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 2
+     },
+     "citat": "odstęp między wierszami (interlinia) - 1,5, wyrównywanie - obustronne, akapit - 1,25 cm, marginesy - górny 2,5 cm, dolny 2,5 cm, lewy 3 cm, prawy 2 cm",
+     "mjesto": "odlomak 41"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-pomorska-szkola-wyzsza-sve",
+   "naziv": "Pomorska Szkoła Wyższa",
+   "url": "https://twojestudia.pl/wydawnictwo-psw/",
+   "naslov": "Wydawnictwo Pomorskiej Szkoły Wyższej - Pomorska Szkoła Wyższa",
+   "sha256": "bac3c8e8b6bb9a7f8ac6e4b4a2675260ec9adffcc02968619c3fbd55bea6014a",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "czcionka Times New Roman",
+     "mjesto": "odlomak 139",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "cytaty prozą: wielkością pisma podstawowego (12",
+     "mjesto": "odlomak 156",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "interlinia: 1,5",
+     "mjesto": "odlomak 140",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 4,
+      "lijevo": 2,
+      "desno": 4
+     },
+     "citat": "marginesy górny i lewy: 2 cm; marginesy dolny i prawy: 4 cm",
+     "mjesto": "odlomak 135"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-politechnika-rzeszowska-im-ignacego-lukasiewicza-wbmil-2",
+   "naziv": "Wydział Budowy Maszyn i Lotnictwa",
+   "url": "https://wbmil.prz.edu.pl/fcp/uGBUKOQtTKlQhbx08SlkTVxZeUTgtCgg9ACFDC0RGTH1BG1gnBVcoFW8SBDRKHg/4/public/system_jakosci/wytyczne_do_pracy_dyplomowej_08-04-2025.pdf",
+   "naslov": "Wytyczne do opracowania i redakcji pracy dyplomowej (2025) Wytyczne do opracowania i redakcji pracy dyplomowej",
+   "sha256": "f8716d2ee3e3774ae80c84c1bb3b0268f69ce8647c8cf4e8ad1eac33d2cf17fe",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Zalecane jest, aby praca dyplomowa została napisana czcionką Times New Roman",
+     "mjesto": "stranica 14"
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": "W tekście zasadniczym pracy wielkość czcionki powinna wynosić 12",
+      "mjesto": "stranica 14",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 11,
+      "citat": "10, 11 pt",
+      "mjesto": "stranica 14",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "pl-politechnika-rzeszowska-im-ignacego-lukasiewicza-wch-2",
+   "naziv": "Wydział Chemiczny",
+   "url": "https://wch.prz.edu.pl/studenci/prace-dyplomowe/procedura-zlozenia-pracy-dyplomowej-od-roku-akad-2026-2027",
+   "naslov": "Procedura złożenia pracy dyplomowej od roku akad. 2026/2027 / Wydział Chemiczny",
+   "sha256": "e739e66070e5a53e83f72c33e7581ce6028a2faaf6722fa40338033e54a43b09",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "tekst pracy dyplomowej należy redagować ustalając: czcionkę Times New Roman",
+     "mjesto": "odlomak 150"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "tekst pracy dyplomowej należy redagować ustalając: czcionkę Times New Roman 12",
+     "mjesto": "odlomak 150"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-politechnika-rzeszowska-im-ignacego-lukasiewicza-wmifs",
+   "naziv": "Wydział Matematyki i Fizyki Stosowanej",
+   "url": "https://wmifs.prz.edu.pl/fcp/RGBUKOQtTKlQhbx08SlkTVBZeUTgtCgg9ACFDC0RGSXtBG1gnBVcoFW8SBDRKTxMKRy0SODwBBAEIMQheCFVAKwJbCS4Z/7/code_sFlUfLwpYPU1wBEQoGhkfBlAHXTgg/szablon_pracy_dyplomowej_2025-1.pdf",
+   "naslov": "szablon pracy dyplomowej pdf",
+   "sha256": "f15a97365b6936041ec4c1e20559e4f749cf4f5e97e098ef328b67fbf26a7a3e",
+   "pravila": {
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "dwustronnie na papierze formatu A4, z użyciem czcionki o rozmiarze 10–12 pt, z interlinią 1,5",
+     "mjesto": "stranica 7",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-politechnika-rzeszowska-im-ignacego-lukasiewicza-wmt-2",
+   "naziv": "Wydział Mechaniczno-Technologiczny",
+   "url": "https://wmt.prz.edu.pl/fcp/iGBUKOQtTKlQhbx08SlkTVgdQX2o8DAoHNiwFE1xVT3RBG1gnBVcoFW8SBDRKHg/53/artykuly/2020/szablony/szablon_pracy_dyplomowej_word.docx",
+   "naslov": "Szablon pracy dyplomowej Microsoft Word Szablon pracy dyplomowej Microsoft Word",
+   "sha256": "ba22714fa4566882462cddde07e78f7925def9bb68eca140152b93db2f4a361c",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Liberation Serif",
+      "Times New Roman"
+     ],
+     "citat": "Tekst podstawowy akapitu: czcionka szeryfowa (Computer Modern, Times New Roman, Liberation Serif",
+     "mjesto": "odlomak 68"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "12 pkt., indeks dolny/górny 9 pkt., indeks podrzędny 7 pkt., symbol 24 pkt., podsymbol 12 pkt",
+     "mjesto": "odlomak 116",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "prored": [
+     {
+      "vrijednost": 1.5,
+      "citat": "szeryfowa (Computer Modern, Times New Roman, Liberation Serif itp.), rozmiar 12 pkt., interlinia 1,5",
+      "mjesto": "odlomak 68",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 2,
+      "citat": "Zaleca się usunięcie pojedynczych znaków na końcu wiersza oraz podwójnych spac",
+      "mjesto": "odlomak 135",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "pl-politechnika-rzeszowska-im-ignacego-lukasiewicza-wz-2",
+   "naziv": "Wydział Zarządzania",
+   "url": "https://wz.prz.edu.pl/download/vQImIyAjdBUE8CewxOeHFJM2o4OwgCFTosPQMofyAPLRglcwIIOm4Efx94JAYsLEkzaQo5DgwjOTErEDV9KDUCAxt8NA8mcAt6E3Q4FiobJHQhYHoLBCky,9SbzR8RH18VS9QMHtRdnp0MXFodQ1AbmttLB48biMsPxYm/wymogi_pisania_prac_dyplomowych_wz_magisterskie_i_licencjackie_2025.docx",
+   "naslov": "Wymogi pisania prac dyplomowych WZ (magisterskie i licencjackie) (144.26 KB, docx) Plik do pobrania: Wymogi pisania prac dyplomowych WZ (magisterskie i licencja",
+   "sha256": "b65181991df35689a3521e88ac5165be98ee373c9f5035c824095f4aa8fee715",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Treść pracy dyplomowej powinna być napisana przy użyciu czcionki Times New Roman",
+     "mjesto": "odlomak 70"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Treść pracy dyplomowej powinna być napisana przy użyciu czcionki Times New Roman o rozmiarze 12",
+     "mjesto": "odlomak 70"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "odstępów pomiędzy poszczególnymi akapitami, ma być zachowany standardowy odstęp 1,5 wiersz",
+     "mjesto": "odlomak 71",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-politechnika-rzeszowska-im-ignacego-lukasiewicza-wz-2",
+   "naziv": "Wydział Zarządzania",
+   "url": "https://wz.prz.edu.pl/download/t4RQVVZVAmNyhlHGspHxYuVA1fXG9lcl1LWmRPGEdoSn9CFGVvXQljGHgfQ2FLSy5UDm1eaWtEXlZMd1IaT1JlZHwbU2hBF2wddBNfcU18FE1aVlxrdA,n7XAdPd05PZhxjA0hiRUlHAkJbRj5zXVheHy0PXRAfDCUV/wymogi_pisania_prac_dyplomowych_wz_magisterskie_i_licencjackie_en.docx",
+   "naslov": "Wymogi pisania prac dyplomowych WZ (magisterskie i licencjackie)_EN (139.34 KB, docx) Plik do pobrania: Wymogi pisania prac dyplomowych WZ (magisterskie i licen",
+   "sha256": "bd4347abcc140cde522212f67c7679028b1e88d3f143ee7fce53bc306cf39ec2",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The body of the thesis should be written in 12-point Times New Roman",
+     "mjesto": "odlomak 57"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "It should be written in the Times New Roman font (size 12",
+     "mjesto": "odlomak 167",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "a consistent 1.5-line spac",
+     "mjesto": "odlomak 58",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-uniwersytet-papieski-jana-pawla-ii-w-krakowie-whidk",
+   "naziv": "Wydział Historii i Dziedzictwa Kulturowego",
+   "url": "https://whidk.upjp2.edu.pl/d/BCmg2GjxQImZefVgTHAw9Fm9CQHx5GBQ4FkxYJi5kQ3ECODBKWRsAZkhmGW4FN3ZIfEBHfXoMSw/zalacznik_2_zasady_redagowania_pracy_dyplomowej_1_x_2026.pdf",
+   "naslov": "Załącznik 2. Zasady redagowania pracy dyplomowej",
+   "sha256": "464b5a5b7346812a6f70ce3b2efd6546fd3cf5f06fb7ca43436c3c5c835d2411",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Tekst główny: a) informacje ogólne: – czcionka Times New Roman",
+     "mjesto": "stranica 1"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Tekst główny: a) informacje ogólne: – czcionka Times New Roman, 12",
+     "mjesto": "stranica 1"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "– marginesy (lewy, prawy, górny, dolny) po 2,5 cm",
+     "mjesto": "stranica 1"
+    }
+   },
+   "sporno": {
+    "prored": [
+     {
+      "vrijednost": 1.5,
+      "citat": "– interlinia 1,5",
+      "mjesto": "stranica 1",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 1,
+      "citat": "– interlinia pojedyncz",
+      "mjesto": "stranica 2",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "pl-zachodniopomorski-uniwersytet-technologiczny-w-szczecinie-wimim",
+   "naziv": "Wydział Inżynierii Mechanicznej i Mechatroniki",
+   "url": "https://wimim.zut.edu.pl/fileadmin/pliki/users/246/student-dyplom/2023/Wytyczne_dotyczace_przygotowania_prac_dyplomowych_od_2023a.pdf",
+   "naslov": "Wytyczne dotyczące przygotowania prac dyplomowych",
+   "sha256": "a4512b733a656ea4a9e592b4f6641fdff84628484adfd129e403537904cb96a5",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Zalecaną czcionką tekstu głównego jest Arial 12 pt lub Times New Roman o rozmiarze 12",
+     "mjesto": "stranica 11"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.2,
+      "dolje": 3,
+      "lijevo": 1.5,
+      "desno": 1.5
+     },
+     "citat": "Zalecane marginesy: lewy 20 mm1, prawy 15 mm, górny 22 mm, dolny 30 mm",
+     "mjesto": "stranica 11"
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "Zalecaną czcionką tekstu głównego jest Arial",
+      "mjesto": "stranica 11"
+     },
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "Zalecaną czcionką tekstu głównego jest Arial 12 pt lub Times New Roman",
+      "mjesto": "stranica 11"
+     }
+    ],
+    "prored": [
+     {
+      "vrijednost": 1.2,
+      "citat": "Odległość pomiędzy wierszami – 1,2 wiersz",
+      "mjesto": "stranica 11",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 1.5,
+      "citat": "roboczej, papierowej) proponuje się zastosować odległość pomiędzy wierszami wynoszącą 1,5 wiersz",
+      "mjesto": "stranica 12",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "pl-zachodniopomorski-uniwersytet-technologiczny-w-szczecinie-wtiich",
+   "naziv": "Wydział Technologii i Inżynierii Chemicznej",
+   "url": "https://wtiich.zut.edu.pl/strona-pracownikow/start/edukacja/prace-dyplomowe.html",
+   "naslov": "Prace dyplomowe - Wydział Technologii i Inżynierii Chemicznej ZUT",
+   "sha256": "58509dd9c1908c93e26cfe36d627c92fb4999f9915e72abd0110bd5b080b9b6d",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Times New Roman"
+     ],
+     "citat": "czcionka - Times New Roman, Arial",
+     "mjesto": "odlomak 317",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "odstęp między wierszami - 1,5",
+     "mjesto": "odlomak 319",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-zachodniopomorski-uniwersytet-technologiczny-w-szczecinie-wtiich",
+   "naziv": "Wydział Technologii i Inżynierii Chemicznej",
+   "url": "https://wtiich.zut.edu.pl/EN/for-student/diploma-exam/dissertation.html",
+   "naslov": "Dissertation - Wydział Technologii i Inżynierii Chemicznej ZUT",
+   "sha256": "74c9193fba1064f74ade486cf63168878ec65adba4376f16ac17aa64d3d4ebef",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Times New Roman"
+     ],
+     "citat": "font - Times New Roman, Arial",
+     "mjesto": "odlomak 188",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-zachodniopomorski-uniwersytet-technologiczny-w-szczecinie-wtiich",
+   "naziv": "Wydział Technologii i Inżynierii Chemicznej",
+   "url": "https://wtiich.zut.edu.pl/strona-studenta/dyplomowanie/prace-dyplomowe.html",
+   "naslov": "Prace dyplomowe - Wydział Technologii i Inżynierii Chemicznej ZUT",
+   "sha256": "a0a005c2aef05ece668b0994197b5461c584ffef9c5480242442cdc64e80f4d0",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Times New Roman"
+     ],
+     "citat": "czcionka - Times New Roman, Arial",
+     "mjesto": "odlomak 267",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "odstęp między wierszami - 1,5",
+     "mjesto": "odlomak 269",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-dolnoslaska-szkola-wyzsza-sve",
+   "naziv": "Dolnośląska Szkoła Wyższa",
+   "url": "https://www.ideis.pl/poradniki/praca-doktorska-ile-stron-standardy-rozprawy-doktorskiej",
+   "naslov": "Praca doktorska — ile stron? Standardy rozprawy doktorskiej | Uniwersytet DSW Ideis",
+   "sha256": "2c913919df4121cd2d3a0ed39cf15a00fd2f47dd426239cee25b7f72b0799a6e",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Times New Roman",
+     "mjesto": "odlomak 99",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Times New Roman 12",
+     "mjesto": "odlomak 99",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "czyli 30 wierszy na stronie, 60 znaków w wierszu, marginesy: lewy 2 cm, prawy 3,5 cm, interlinie 1,5",
+     "mjesto": "odlomak 99",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-uniwersytet-lodzki-biol",
+   "naziv": "Wydział Biologii i Ochrony Środowiska",
+   "url": "https://www.biol.uni.lodz.pl/fileadmin/Wydzialy/Wydzia%C5%82_Biologii_i_Ochrony_%C5%9Arodowiska/Praca_dyplomowa_-_strefa_studenta/Szczeg%C3%B3%C5%82owe_wskaz%C3%B3wki__wytyczne__dotycz%C4%85ce_przygotowania_pracy_licencjackiej_na_WBiO%C5%9A.pdf",
+   "naslov": "Praca licencjacka - wskazówki szczegółowe",
+   "sha256": "22cc277628df00bc26f6b5f42b4ee5f7a71aa39a886f0fe90348925894d37e82",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Calibri",
+      "Times New Roman"
+     ],
+     "citat": " Czcionka: stosujemy czcionkę Times New Roman, Arial lub Calibri",
+     "mjesto": "stranica 6",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": " Czcionka: stosujemy czcionkę Times New Roman, Arial lub Calibri 12",
+     "mjesto": "stranica 6",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Odstęp między wierszami: 1,5",
+     "mjesto": "stranica 6",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": " Marginesy: górny, dolny i prawy – 2,5 cm; lewy – 3 cm",
+     "mjesto": "stranica 7"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-uniwersytet-lodzki-biol",
+   "naziv": "Wydział Biologii i Ochrony Środowiska",
+   "url": "https://www.biol.uni.lodz.pl/fileadmin/Wydzialy/Wydzia%C5%82_Biologii_i_Ochrony_%C5%9Arodowiska/Praca_dyplomowa_-_strefa_studenta/Praca_magisterska_-_wskaz%C3%B3wki__od_2024-25_.pdf",
+   "naslov": "Praca magisterska – wskazówki",
+   "sha256": "0a7aa8950689d2a74383abf51f1dddba3739ba0352a31bd7acaadaaa860b8911",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Calibri",
+      "Times New Roman"
+     ],
+     "citat": "Czcionka: stosujemy czcionkę Times New Roman, Arial lub Calibri",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Czcionka: stosujemy czcionkę Times New Roman, Arial lub Calibri 12",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Odstęp między wierszami: 1,5",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "Marginesy: górny, dolny i prawy – 2,5 cm; lewy – 3 cm",
+     "mjesto": "stranica 9"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-uniwersytet-lodzki-chemia",
+   "naziv": "Wydział Chemii",
+   "url": "https://www.chemia.uni.lodz.pl/fileadmin/Wydzialy/Wydzial_Chemii/Info_Student/Proces_dyplomowania/Formularze/Praca_dyplomowa_-_wytyczne_2023-2024.docx",
+   "naslov": "Wytyczne dotyczące sposobu przygotowania pracy dyplomowej. Praca_dyplomowa_-_wytyczne_2023-2024.docx",
+   "sha256": "fdf7f6a530d5c9bf40b0c2e73699bfbf5e06edfaf990d8050b04b08a04c089b0",
+   "pravila": {
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "w tekście należy stosować interlinię 1,5",
+     "mjesto": "odlomak 10",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "czcionka: Times New Roman",
+      "mjesto": "odlomak 8",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Calibri"
+      ],
+      "citat": "Calibri",
+      "mjesto": "odlomak 8",
+      "nejasno": true
+     }
+    ],
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": "czcionka: Times New Roman rozmiar 12",
+      "mjesto": "odlomak 8",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 11,
+      "citat": "Calibri rozmiar 11",
+      "mjesto": "odlomak 8",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "pl-uniwersytet-lodzki-wpia",
+   "naziv": "Wydział Prawa i Administracji",
+   "url": "https://www.wpia.uni.lodz.pl/fileadmin/Wydzialy/Wydzial_Prawa_i_Administracji/Strefa_Studenta/Formularze_i_regulaminy/Praca_i_egzamin_magisterski/zarzadzenie_nr_12_wzor_formularza_recenzji_pracy_magisterskiej.pdf",
+   "naslov": "Zarządzenie nr 12 z dnia 21.05.2021 r. Dziekana WPiA UŁ",
+   "sha256": "4a314fbe103d8fb4eec4945086dd3ca8033a756a9c68c6dedf784ead2a3221ae",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "pl-uniwersytet-lodzki-wsmip",
+   "naziv": "Wydział Studiów Międzynarodowych i Politologicznych",
+   "url": "https://www.wsmip.uni.lodz.pl/fileadmin/Wydzialy/Wydzial_Studiow_Miedzynarodowych_i_Politologicznych/wydzial/zarzadzenia_dziekana/2026/Wytyczne_w_zakresie_dyplomowanie_-_wersja_PL_final.docx",
+   "naslov": "Wytyczne w zakresie dyplomowania",
+   "sha256": "16ca2c66ed9f360255f8e74e9ea518205f7a777a762186919d0c4348cd538a3c",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Times New Roman"
+     ],
+     "citat": "czcionka: Times New Roman, Arial",
+     "mjesto": "odlomak 52",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "wielkość czcionki podstawowej: 12",
+     "mjesto": "odlomak 53",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "odstęp między wierszami: 1,5",
+     "mjesto": "odlomak 55",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 2
+     },
+     "citat": "marginesy: górny: 2,5 cm, dolny: 2,5 cm, lewy: 3 cm, prawy: 2 cm",
+     "mjesto": "odlomak 56"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-wyzsza-szkola-ekonomiczno-humanistyczna-sve",
+   "naziv": "Wyższa Szkoła Ekonomiczno-Humanistyczna",
+   "url": "https://wseh.pl/uploads/zasady%20pisania%20pracy%20dyplomowej%20(01.10.2017).pdf",
+   "naslov": "Zasady pisania pracy dyplomowej",
+   "sha256": "56f1411e6e136fb567d1339fa79847c143bf173b32fc431b97bbd92fe655cad2",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "czcionka Times New Roman",
+     "mjesto": "stranica 10",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "czcionka Times New Roman, rozmiar 12",
+     "mjesto": "stranica 10",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "czcionka Times New Roman, rozmiar 12, odstępy między wierszami 1,5",
+     "mjesto": "stranica 10",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "marginesy: prawy - 2,5 cm, lewy – 2,5 cm, górny i dolny – 2,5 cm",
+     "mjesto": "stranica 10"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-centrum-medycyny-translacyjnej-sve",
+   "naziv": "Centrum Medycyny Translacyjnej",
+   "url": "https://www.sggw.edu.pl/wp-content/uploads/2020/11/z_34_z_01-06-2016_prace_dyplomowe_SGGW_wytyczne_z2-1.doc",
+   "naslov": "Załącznik 2 - wersja .doc",
+   "sha256": "8cde347347bd3b05650cac1643a1444c48aad80f872dae43466c5e96cbe493b4",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "- wzór strony przedostatniej - Czcionka Times New Roman",
+     "mjesto": "odlomak 72",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "- wzór strony przedostatniej - Czcionka Times New Roman - rozmiar czcionki - 12",
+     "mjesto": "odlomak 72",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-centrum-medycyny-translacyjnej-sve",
+   "naziv": "Centrum Medycyny Translacyjnej",
+   "url": "https://www.sggw.edu.pl/wp-content/uploads/2020/11/z_34_z_01-06-2016_prace_dyplomowe_SGGW_wytyczne_z1.pdf",
+   "naslov": "Załącznik 1 i 2 do wytycznych",
+   "sha256": "59e9fec74b4fcd0940e7bb816dbff8739e31e21bb02c0e9c43b4f4458988de3f",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "5 - wzór strony przedostatniej - Czcionka Times New Roman",
+     "mjesto": "stranica 7",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "5 - wzór strony przedostatniej - Czcionka Times New Roman - rozmiar czcionki - 12",
+     "mjesto": "stranica 7",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "czcionki dla poszczególnych elementów podany został w załączniku 2 w nawiasach, 4) Odstęp między wierszami 1,5",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-centrum-medycyny-translacyjnej-wbib",
+   "naziv": "WYDZIAŁ BIOLOGII I BIOTECHNOLOGII",
+   "url": "https://wbib.sggw.edu.pl/wp-content/uploads/sites/17/2026/12/Annex_2_Thesis_Structure_and_Formatting_Requirements_EN.pdf",
+   "naslov": "Pobierz: Annex 2 Thesis Structure and Formatting Requirements",
+   "sha256": "a886bede59dfedbd3bcfd7aec1b19904c2fc873fbf4bc74c6aa7af0fe6b29733",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Calibri"
+     ],
+     "citat": "A4, portrait orientation, 3) margins: top, bottom, left and right – 2.5 cm, 4) font: Calibri",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 10,
+     "citat": "text aligned to the left margin, spacing before and after paragraphs: 0 pt, 6) footnotes: 10 pt",
+     "mjesto": "stranica 2"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "of individual elements shall be specified in the templates referred to in § 3(3), 5) line spacing: 1.5",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "file format: PDF (Portable Document Format), 2) page size: A4, portrait orientation, 3) margins: top, bottom, left and right – 2.5 cm",
+     "mjesto": "stranica 2"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-centrum-medycyny-translacyjnej-wbisz",
+   "naziv": "Wydział Biogospodarki i Systemów Żywnościowych",
+   "url": "https://wbisz.sggw.edu.pl/wp-content/uploads/sites/11/2026/10/Studia_Podyplomowe_RiSRdZ_2027_Wzor_strony_tytulowej_pracy_dyplomowej.doc",
+   "naslov": "Wzór pracy dyplomowej (doc)",
+   "sha256": "cb3f605d90a795a68abc2d2f7b7f603314db25e44b5b400a7b1a81d175789551",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Krój pisma: Times New Roman",
+     "mjesto": "odlomak 29",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Krój pisma: Times New Roman, rozmiar - 12",
+     "mjesto": "odlomak 18",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-centrum-medycyny-translacyjnej-wii",
+   "naziv": "Wydział Informatyki i Inżynierii",
+   "url": "https://wii.sggw.edu.pl/wp-content/uploads/sites/15/2026/11/Wzor-Praca-magisterska-szablon-WII.docx",
+   "naslov": "Wzór pracy magisterskiej Wzór pracy magisterskiej, 97,0 KB",
+   "sha256": "9fe380cd4f608bcebd26b967243eeedcdc9e2115c2b9c51e2e88961f85828ce9",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "- wzór strony przedostatniej - Czcionka Times New Roman",
+     "mjesto": "odlomak 90",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "- wzór strony przedostatniej - Czcionka Times New Roman - rozmiar czcionki - 12",
+     "mjesto": "odlomak 90",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "czcionka TNR (12), odstęp między wierszami 1,5 Treść wyjustowana, czcionka TNR (12), odstęp między wierszami 1,5",
+     "mjesto": "odlomak 88",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-centrum-medycyny-translacyjnej-wneis",
+   "naziv": "Wydział Nauk Ekonomicznych i Społecznych",
+   "url": "https://wneis.sggw.edu.pl/wp-content/uploads/sites/16/2026/11/1.-Wytyczne-prac-dyplomowych-WE-2021.pdf",
+   "naslov": "1. Wytyczne prac dyplomowych WE",
+   "sha256": "278626c5b0520abf16ff0aeff822dc0a5ca501ae6ed459b0fcb7ac509b490d50",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Czcionka Times New Roman",
+     "mjesto": "stranica 5",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Czcionka Times New Roman, rozmiar 12",
+     "mjesto": "stranica 5",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Odstęp między wierszami 1,5",
+     "mjesto": "stranica 5",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-centrum-medycyny-translacyjnej-wnoz",
+   "naziv": "Wydział Nauk o Zdrowiu",
+   "url": "https://wnoz.sggw.edu.pl/wp-content/uploads/sites/18/2026/10/Zarzadzenie-Rektora-2021-Wytyczne-przygotowywania-prac-dyplomowych.pdf",
+   "naslov": "Wytyczne dotyczące przygotowywania prac dyplomowych w Szkole Głównej Gospodarstwa Wiejskiego w Warszawie Wytyczne dotyczące przygotowywania prac dyplomowych w S",
+   "sha256": "c22eae1ffa2838f34ceac3a2d68dce6cfa6646497cde407dd2b3f1f8d6f18dc6",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "5 - wzór strony przedostatniej - Czcionka Times New Roman",
+     "mjesto": "stranica 14",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "5 - wzór strony przedostatniej - Czcionka Times New Roman - rozmiar czcionki - 12",
+     "mjesto": "stranica 14",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "4) Odstęp między wierszami: 1,5",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-uniwersytet-warminsko-mazurski-w-olsztynie-elk",
+   "naziv": "Filia w Ełku",
+   "url": "https://elk.uwm.edu.pl/sites/default/files/u4/zal._15._regulamin_pisania_prac_dyplomowych.pdf",
+   "naslov": "Regulamin pisania prac",
+   "sha256": "7847cdd360ce530098282526d01ce196740f23796d0a8d1423881dec3f5b0f80",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "2) czcionka: Times New Roman",
+     "mjesto": "stranica 9",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "3) wielkość czcionki podstawowej: 12",
+     "mjesto": "stranica 9",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "4) odstęp między wierszami: 1,5",
+     "mjesto": "stranica 9",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2
+     },
+     "citat": "5) marginesy: z lewej - 3,5 cm, z prawej 2,0 cm, górny i dolny 2,5 cm",
+     "mjesto": "stranica 9"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-uniwersytet-warminsko-mazurski-w-olsztynie-wne",
+   "naziv": "Wydział Nauk Ekonomicznych",
+   "url": "https://wne.uwm.edu.pl/sites/default/files/u3/Student/wytyczne/master_thesis_instructions_2022.pdf",
+   "naslov": "Master thesis (fields of study: Economics, Management)",
+   "sha256": "eb5a6b93280d224b3f67e5bff29dd58742ab4bfe45449a1e731fde19979a297c",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "using Microsoft Word with the following parameters: line spacing - 1.5, font type - Times New Roman",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "should be written using Microsoft Word with the following parameters: line spacing - 1.5, font type - Times New Roman, font size - 12",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "The paper should be written using Microsoft Word with the following parameters: line spacing - 1.5",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pl-uniwersytet-szczecinski-efz",
+   "naziv": "Wydziały",
+   "url": "https://efz.usz.edu.pl/wp-content/uploads/Zarzadzenie_nr_21-16-zasady_wyboru_promotora_pracy_dyplomowej_i_uruchamiania_seminariow_dypl.pdf",
+   "naslov": "Zarządzenie nr 16/2021 z dnia 22.09.2021 roku ws. zasad wyboru promotora pracy dyplomowej oraz trybu uruchamiania seminariów dyplomowych",
+   "sha256": "c8776a6e59071e74582d84890eb7dd8f5b51f2b59805845c3dd0378db2198053",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "pl-uniwersytet-szczecinski-efz",
+   "naziv": "Wydziały",
+   "url": "https://efz.usz.edu.pl/wp-content/uploads/uchwala_nr_48-21-zalacznik-zasady_wyboru_promotora_pracy_dyplomowej_i_uruchamiania_seminariow_dypl.pdf",
+   "naslov": "Załącznik ws. zasad wyboru promotora pracy dyplomowej oraz trybu uruchamiania seminariów dyplomowych",
+   "sha256": "54f29c9915a481d17b80155d78725e5c48acd69000be2f9a3e7ee893a29679c6",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "pl-uniwersytet-szczecinski-efz",
+   "naziv": "Wydziały",
+   "url": "https://efz.usz.edu.pl/wp-content/uploads/uchwala_nr11_zasady_wyboru_promotora_pracy_dyplomowej_i_tryb_uruchamiania_sem.pdf",
+   "naslov": "Uchwała nr 11/11/2019 ws. zasady wyboru promotora pracy dyplomowej i tryb uruchamiania seminariów dyplomowych i ustalania tematów prac dyplomowych",
+   "sha256": "5da6c3190a5b189faeb0ef884cbcbd3aa23ccb9d464791e7d7f78e45148ac954",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "pl-wyzsza-szkola-administracji-w-bielsku-bialej-wsa",
+   "naziv": "Filia w Stalowej Woli",
+   "url": "https://wsa.stalowa-wola.pl/wp-content/uploads/2026/12/Regulamin-pisania-pracy-dyplomowej-w-Wyzszej-Szkole-Administracji-w-Bielsku-Bialej-1.pdf",
+   "naslov": "Regulamin pisania prac dyplomowych WSA",
+   "sha256": "85210adffc867a2126a0872ed65bd725c5d254c9a0874382ce8694db575eca1a",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Czcionka - w pracy wymaga się stosowania czcionki Times New Roman",
+     "mjesto": "stranica 16",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "Czcionka - w pracy wymaga się stosowania czcionki Times New Roman oraz Interlinii według następujących zasad: 1",
+     "mjesto": "stranica 16",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "– czcionka rozmiar 12, 8) bibliografia - czcionka rozmiar 12 oraz interlinia 1,0, 9) Marginesy: 2,5 cm (górny i dolny, lewy i prawy",
+     "mjesto": "stranica 16"
+    }
+   },
+   "sporno": {}
+  }
+ ]
+}

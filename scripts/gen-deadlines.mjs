@@ -4,7 +4,7 @@
  * Generator/predlagac akademskih rokova za data/submission/academic-deadlines.json.
  * Utjelovljuje "3-lecnu auto-provjeru" (vidi docs/AUTO_PROVJERA_ROKOVA.md): svaka serija
  * nosi verification zapis (autoVerified / passes / sources / note). Auto-provjeren rok
- * ide live, ali ODVOJENO od `confirmed` (ljudska potvrda ostaje zlatni standard).
+ * ide live, ali ODVOJENO od `confirmed` (pojedinacna potvrda uz citat).
  *
  * Ponasanje:
  *   node scripts/gen-deadlines.mjs           -> ISPISI predlozene unose na stdout (nista ne mijenja)

@@ -14,6 +14,7 @@
  */
 import { describe, it, expect } from 'vitest';
 import departments from '../data/profiles/legal-departments.json';
+import worldDepartments from '../data/profiles/svijet-departments.json';
 import styleCoverage from '../docs/generated/citation-claim-coverage.json';
 import advisory from '../data/profiles/advisory-map.json';
 import index from '../data/profiles/verified-profiles-index.json';
@@ -70,7 +71,7 @@ describe('Sadržaj po studiju i vrsti rada', () => {
     const labels: Record<string, string> = { font: 'Font', 'font-size': 'Veličina', 'line-spacing': 'Prored',
       margins: 'Margine', justify: 'Poravnanje', 'paper-size': 'Format papira' };
     for (const [id, dims] of Object.entries(advisory)) {
-      const profile = heavy[id as keyof typeof heavy] ?? departments.find(d => d.id === id);
+      const profile = heavy[id as keyof typeof heavy] ?? [...departments, ...worldDepartments].find(d => d.id === id);
       expect(profile, id).toBeDefined();
       const rows = computeFactRows([profile]).map((r: { label: string }) => r.label);
       for (const key of dims) if (labels[key]) expect(rows, id).not.toContain(labels[key]);

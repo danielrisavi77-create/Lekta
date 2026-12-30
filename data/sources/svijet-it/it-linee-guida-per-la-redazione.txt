@@ -1,0 +1,101 @@
+Conservatorio “G.F. Ghedini” - CUNEO
+Istituto di Alta Formazione Artistica e Musicale
+Linee guida per la redazione della tesi di laurea
+Norme generali
+L’elaborato deve avere la seguente struttura:
+copertina
+frontespizio
+indice
+abstract
+testo
+appendici eventuali
+bibliografia
+La tesi deve essere stampata in formato A4 in fronte-retro ed avere la seguente impostazione di pagina:
+Impostazione di pagina [Menù File: Imposta pagina]
+• Superiore 2,5 cm / 3,5
+• Inferiore 2,5 cm / 3,5
+• Sinistro 3 cm / 4,5
+• Destro 2,5 cm / 4
+• Distanza di intestazione e piè di pagina 1,2 cm
+La numerazione delle pagine, in numeri arabi, inizia dal frontespizio – che non riporta però
+l’indicazione del numero – e prosegue in ordine progressivo, comprendendo anche le appendici [Menù
+Inserisci: Numeri di pagina]; la numerazione viene posta nella pagina in basso a destra ed è in corpo 12.
+Copertina e frontespizio
+La copertina ed il frontespizio devono riportare i seguenti dati nella forma indicata:
+Intestazione: centrato, carattere Times New Roman – Tondo (Normale), corpo 16
+Titolo della tesi: centrato nella riga e nella pagina, carattere Times New Roman -
+Grassetto, corpo 18
+Relatore: allineato a sinistra, carattere Times New Roman - Tondo, corpo 14
+eventuale Correlatore solo nel frontespizio e NON nella copertina
+Candidato: allineato a destra, carattere Times New Roman - Tondo, corpo 14
+Anno accademico: centrato, carattere Times New Roman - Tondo, corpo 14.
+Indice
+L’indice viene posto dopo il frontespizio ed ha la seguente impostazione: titoli dei capitoli a sinistra,
+numerazione di pagina relativa a destra (usare il tabulatore per impostare la riga).
+La dizione Indice è seguita da tre righe bianche, corpo 14, grassetto, allineata a sinistra, interlinea singola.
+I titolo dei Capitoli è in Tondo, corpo 12, interlinea singola ed è seguito da una riga bianca
+rispetto al successivo titolo di Capitolo o titolo di Paragrafo.
+I titoli dei Paragrafi hanno un rientro prima riga di 1 cm, sono preceduti dalla eventuale
+numerazione in numeri arabi (1 punto spazio titolo), hanno il formato Corsivo, corpo 12,
+interlinea singola. Al termine dell’elencazione dei Paragrafi lasciare una riga bianca prima del
+successivo titolo di Capitolo.
+
+Testo
+carattere: alcuni font sono particolarmente consigliati per una migliore leggibilità del testo: Arial,
+Courier, Times New Roman; o per la loro eleganza (Garamond, Bodoni).
+stile NORMALE (Tondo)
+corpo del testo (compreso i riferimenti note), dell’indice, della bibliografia e delle
+appendici eventuali è di 12/14 pt; per le Citazioni infratesto (citazioni più lunghe di tre
+righe e perciò messe separate dal testo) 11 pt e per le Note il corpo è di 10/12 pt
+interlinea: 1,5 per il testo - singola per l’Indice, le Note, la Bibliografia.
+numerazione di pagina progressiva per l’intero elaborato, a piè di pagina, a destra ed in
+corpo 12
+rientro di prima riga ad ogni inizio paragrafo di 0,5 cm ottenuto con il comando apposito
+di rientro paragrafo [Menù Formato: paragrafo: rientri: speciale: prima riga: 0,5].
+Nel testo vengono utilizzate le virgolette caporali «…» oppure le virgolette inglesi “apri
+…. chiudi” per dare enfasi all’espressione o per le citazioni nel testo. Inoltre se nel corso di
+una citazione riportata nel testo si apre un’altra citazione, per la citazione interna si
+adotteranno gli apici (ad es.: “…‘…’…” oppure «…‘…’…».
+Citazioni
+Se le citazioni sono brevi (meno di tre righe di testo) possono essere inserite nel corpo del
+testo ponendole tra virgolette “…” oppure «…».
+Se invece si tratta di citazioni più lunghe, queste saranno citazione infratesto, cioè: andate a
+capo, lasciate una riga, scrivete la citazione come testo normale fino a che avrete completato il
+testo che volete citare. Non usate virgolette o caporali, mentre le eventuali citazioni interne a
+una citazione infratesto, queste andranno tra “…”; una volta che avete finito la citazione basta
+selezionarla per intero e assegnare:
+menù formato: paragrafo: rientri (a sinistra 0,5); speciale (nessuno),
+menù carattere: dimensione 11 pt.
+Lasciare una riga tra la fine della citazione e l’inizio del paragrafo successivo.
+Eventuali puntini di ellissi all’inizio e/o alla fine della citazione verranno introdotti se l’inizio o la fine
+della citazione non coincide con l’inizio o la fine della frase citata. Eventuali tagli interni al testo citato
+verranno espressi attraverso tre puntini di ellissi tra parentesi tonde. La punteggiatura che precede o segue
+immediatamente il passo soppresso va conservata solo quando è necessaria alla comprensione del brano e
+comunque ogni citazione andrà chiusa con punteggiatura esterna (es.: ”. e non .”).
+Note
+Le note verranno inserite automaticamente e visualizzate a piè di pagina,
+La numerazione delle note riparte da 1 per ogni capitolo.
+Nel testo, il rinvio di nota verrà espresso con un numero arabo in corpo 12 come il testo ma
+in apice accanto alla parola annotata, prima dell’eventuale punteggiatura e dopo l’eventuale
+parentesi chiusa.
+Esempi di rinvio di nota:
+per far partire l’eco2.
+per far partire l’eco…”2.
+per far partire l’eco…”)2.
+Corsivo
+Saranno in corsivo tutti i titoli citati nel corso di un testo,
+Vanno inoltre in corsivo parole straniere o dialettali di uso poco comune, recente o di
+limitata diffusione: format, file, know how, ma si indicheranno in tondo parole come:
+computer, hobby.
+Il corsivo viene utilizzato anche per evidenziare o enfatizzare parole o espressioni del testo.
+
+Conservatorio “G.F. Ghedini” - CUNEO
+Istituto di Alta Formazione Artistica e Musicale
+Accenti
+Fare attenzione a non confondere graficamente accenti e apostrofi:
+non: e’ perche’, verita’, piu’, cosi’
+ma: è, perché, verità, più, così.
+L’ortografia italiana prevede che: a, i, u siano accentate solo con accento grave: à, ì, ù. La
+vocale “e” può portare entrambi gli accenti per indicare due diversi tipi di vocale: è (detta
+grave oppure aperta di: è, caffè…) é (detta acuta oppure chiusa di: perché, né…).
+Bisognerà quindi scrivere propriamente: è, perché, caffè, nonché, né, sé (pronome).

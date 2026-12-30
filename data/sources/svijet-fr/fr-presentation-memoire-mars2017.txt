@@ -1,0 +1,451 @@
+IMPORTANT : SUPPRIMER TOUTES LES INFORMATIONS GRISÉES APRÈS LECTURE
+
+À propos de cette feuille de style
+
+Cette feuille de style est destinée à vous aider dans la mise en œuvre de votre travail. 
+
+Si celui-ci a vocation à être mis en ligne sur DUMAS (Dépôt Universitaire de Mémoires Après Soutenance), il est nécessaire d'en uniformiser la présentation et la structuration.
+
+Cependant, l’organisation du mémoire (emplacement des tables, des sources et / ou de la bibliographie, sommaire / table des matières, etc.) relève obligatoirement des directives de l’enseignant qui encadre votre travail.
+
+Utilisation des styles, uniformisation de la présentation et table des matières
+
+L'utilisation des styles dans le traitement de texte présente un triple avantage :
+
+En appliquant des styles aux titres et intertitres, vous pouvez générer automatiquement la table des matières et la mettre à jour.
+
+En appliquant des styles à vos textes et non les mises en forme manuelles et ponctuelles, vous harmonisez votre présentation et lui appliquez une charte graphique.
+
+Lorsque vous modifiez un style, vous modifiez en une seule manipulation toutes les fractions de texte auxquelles ce style est appliqué.
+
+Conseils :
+
+Utilisez la feuille de style pour mettre en forme sa structure et son contenu.
+
+Ne travaillez sur les questions de mise en forme et de détail qu'à la fin de votre travail.
+
+Évitez d’alterner les environnements de travail (PC, Mac, Linux) et ne travaillez qu'avec un seul traitement de texte (Word ou Open office).
+
+Interlignes 
+
+dans le corps du texte : 1.5
+
+dans le résumé : 1.0
+
+Citations des références bibliographiques dans le corps du texte
+
+Méthode 1 (citation-note)
+
+Les documents cités font l’objet d’une note de bas de page.
+
+Exemples :
+
+Ainsi que Dupond le présente
+
+Nous pourrions également avancer avec Dupond que…
+
+Méthode 2 (citation « auteur-date » ou « méthode Harvard » ou APA)
+
+Les documents sont cités par nom du 1er auteur et date de publication. Si deux ouvrages du même auteur sont publiés la même année, on ajoute une lettre (a, b …). Dans la bibliographie à la fin du mémoire, les références seront classées par ordre alphabétique d’auteur puis par ordre chronologique.
+
+Exemples :
+
+…tel que le mentionne A. Dupond (1992)…
+
+… cette solution (Dupond, 1992)…
+
+Méthode 3 (citation numérique ou « méthode Vancouver »)
+
+Les documents sont numérotés dans l’ordre de citation. Cet ordre sera repris dans la bibliographie à la fin du mémoire.
+
+Exemples :
+
+… tel que le mentionne A. Dupond2 dans …
+
+… tel que le mentionne A. Dupond [2] dans …
+
+… tel que le mentionne A. Dupond (2) dans …
+
+…cette solution (2)…
+
+Impression en recto. Numéro de page : une fois cette page supprimée, votre page de titre ne sera plus numérotée.
+
+UNIVERSITÉ DE REIMS CHAMPAGNE-ARDENNE – Nom de la composante (UFR, Département…)
+
+MÉMOIRE
+
+présenté en vue d’obtenir
+
+Intitulé du diplôme préparé
+
+SPÉCIALITÉ : spécialité
+
+PARCOURS : parcours
+
+OPTION : option
+
+Titre du mémoire
+
+Sous-titre du mémoire
+
+Prénom NOM de l’auteur
+
+Sous la direction de : M. /Mme Prénom NOM, Titre académique 
+
+Responsable du stage : M. / Mme Prénom NOM, Fonction
+
+JURY
+
+PRÉSIDENT :
+
+M. / Mme Prénom NOM
+
+Fonction
+
+MEMBRES : 
+
+M. / Mme Prénom NOM
+
+M. / Mme Prénom NOM
+
+Fonction
+
+Fonction
+
+Soutenu le JJ mois AAAA (date définitive)
+
+Remerciements
+
+Résumé
+
+Non ergo erunt homines deliciis diffluentes audiendi, si quando de amicitia, quam nec usu nec ratione habent cognitam, disputabunt. Nam quis est, pro deorum fidem atque hominum! qui velit, ut neque diligat quemquam nec ipse ab ullo diligatur, circumfluere omnibus copiis atque in omnium rerum abundantia vivere ?
+
+Mots-clefs : mot-clef, mot-clef…
+
+Abstract
+
+Non ergo erunt homines deliciis diffluentes audiendi, si quando de amicitia, quam nec usu nec ratione habent cognitam, disputabunt. Nam quis est, pro deorum fidem atque hominum! qui velit, ut neque diligat quemquam nec ipse ab ullo diligatur, circumfluere omnibus copiis atque in omnium rerum abundantia vivere ?
+
+Keywords : keyword, keyword…
+
+Liste des abréviations
+
+Glossaire
+
+Sommaire
+
+Clic droit puis « Mettre à jour les champs » pour « Mettre à jour toute la table ».
+
+Introduction9
+
+Partie I  Titre de la partie11
+
+1.Titre du chapitre12
+
+1.1.Titre de la sous-partie12
+
+2.Titre de niveau 213
+
+2.1.Titre niveau 313
+
+2.2.Titre niveau 313
+
+Partie II Titre de la partie14
+
+1.Titre du chapitre (niveau 2)15
+
+1.1.Titre de niveau 315
+
+1.2.Titre de niveau 315
+
+2.Titre du chapitre16
+
+2.1.Titre de la sous-partie16
+
+2.2.Titre de la sous-partie16
+
+Partie III Titre de la partie17
+
+1.Titre du chapitre18
+
+1.1.Titre de la sous-partie18
+
+1.2.Titre de la sous-partie18
+
+2.Titre du chapitre19
+
+2.1.Titre de niveau 319
+
+2.2.Titre de niveau 319
+
+Conclusion20
+
+Bibliographie22
+
+Annexes24
+
+Table des annexes25
+
+Annexe 1. Titre de l’annexe26
+
+Annexe 2. Titre de l’annexe27
+
+Annexe 3. Titre de l’annexe28
+
+Table des figures29
+
+Table des matières30
+
+Introduction
+
+Tapez votre introduction. 
+
+Selon la taille de votre mémoire, une introduction peut être composée de parties.
+
+Pour le corps du texte, le style à choisir est « Normal ».
+
+Partie I Titre de la partie
+
+Titre du chapitre
+
+Titre de la sous-partie
+
+Titre de niveau 4
+
+Titre de niveau 5
+
+Titre de niveau 6
+
+Titre de niveau 7
+
+Titre de niveau 2
+
+Titre niveau 3
+
+Titre niveau 4
+
+Titre niveau 5
+
+Titre niveau 5
+
+Titre niveau 4
+
+Titre niveau 3
+
+Partie IITitre de la partie
+
+Titre du chapitre (niveau 2)
+
+Titre de niveau 3
+
+Titre de niveau 4
+
+Titre de niveau 4
+
+Titre de niveau 4
+
+Titre de niveau 3
+
+Titre de niveau 4
+
+Titre de niveau 4
+
+Titre du chapitre
+
+Titre de la sous-partie
+
+Titre de la sous-partie
+
+Si vous voulez insérer une image, une figure, n’oubliez pas de la légender. Vous pourrez ainsi créer automatiquement votre table des figures en fin de mémoire. 
+
+Lorsque vous insérez votre image, soyez attentif à l’habillage. Pour vérifier les modalités choisies, cliquez sur l’image puis sur l’icône. Vous pourrez alors choisir la disposition du texte et de l’image.
+
+Une fois votre image insérée, légendez-la : sélectionnez l’image puis menu « Références » puis « Insérer une légende ». Votre image est automatiquement numérotée.Figure 1 Titre de l'imageFigure 1 Titre de l'image
+
+Figure 1 Titre de l'image
+
+Figure 1 Titre de l'image
+
+Partie IIITitre de la partie
+
+Titre du chapitre
+
+Titre de la sous-partie
+
+Titre de la sous-partie
+
+Titre du chapitre
+
+Titre de niveau 3
+
+Titre de niveau 3
+
+Conclusion
+
+Tapez votre conclusion.
+
+Bibliographie
+
+Les références présentées ci-dessous suivent la norme ISO 690 :2010(F). Vous pouvez choisir une autre norme bibliographique, suivant les normes les plus appropriées et utilisées par votre discipline. Quel que soit votre choix, veuillez à maintenir une cohérence au sein de votre bibliographie. En cas de doute, vous pouvez prendre rendez-vous avec un bibliothécaire.
+
+Livre papier : 
+
+NOM, Prénom de l’auteur. Titre de l'ouvrage. Mention d'édition. Lieu d'édition : Éditeur, date de publication. Titre de la collection, n° de la collection. 
+
+Ex. STIGLITZ, Joseph Eugène. Principes d’économie moderne. 2e édition. Louvain-la-Neuve : De Boeck, 2014. 
+
+Participation dans un ouvrage collectif (livre papier) : 
+
+NOM, Prénom de l’auteur de la contribution. Titre de la contribution. In : NOM, Prénom de l’auteur de l’ouvrage (si différent de celui de la contribution). Titre de l’ouvrage. Mention d’édition. Lieu d’édition : Éditeur, date de publication, numérotation de volume, pagination de la partie. Titre de la collection, n° de la collection. 
+
+Ex. TARASCO-LONG, Véronique. Capitales culturelles et patrimoine artistique : musées de l’ancien et du nouveau monde. In : CHARLE, Christophe (éd.). Le temps des capitales culturelles. Seyssel : Champ Vallon, 2009, p. 133-169. Époques. 
+
+Article d’une revue papier : 
+
+NOM, Prénom de l’auteur de l’article. Titre de l’article. Titre de la revue, date de publication, numérotation dans la série (volume, n°), pagination de la partie. 
+
+Ex. BORELLA, François. La situation actuelle du droit constitutionnel. Revue française de droit constitutionnel, 2012, vol. 1, n°89, p. 3-10. 
+
+Article d’une revue électronique : 
+
+NOM, Prénom de l’auteur de l'article. Titre de l'article. Titre de la revue en italique [en ligne], date de publication, numérotation de la revue dans la série (volume, n°), pagination de la partie, [consulté le jj/mm/aaaa]. Disponible à l'adresse : URL 
+
+Ex. Garnier, Pascale. Préscolarisation ou scolarisation ? L’évolution institutionnelle et curriculaire de l’école maternelle. Revue française de pédagogie [en ligne], octobre-décembre 2009, n°169, p. 5-15, [consulté le 01/07/2015]. Disponible à l'adresse : http://rfp.revues.org/1278 
+
+Site Internet : 
+
+Titre de la page d'accueil [en ligne]. Lieu d'édition : Éditeur, date de publication. Date de mise à jour (si disponible). [Consulté le jj/mm/aaaa]. Disponible à l'adresse : URL
+
+Ex. Le Monde [en ligne]. Paris : Société éditrice du Monde. Mise à jour le 01/07/2015. [Consulté le 01/07/2015]. Disponible à l'adresse : http://www.lemonde.fr/ 
+
+Page d’un site : 
+
+NOM, Prénom de l’auteur de la page [si différent de l'auteur du site internet]. Titre de la page. In : Titre de la page d'accueil du site [en ligne]. Lieu d'édition : Éditeur, date de publication. Date de mise à jour. [Consulté le jj/mm/aaaa]. Disponible à l'adresse : URL
+
+Ex. NOILLE, Christine. L'affaire des textes possibles. In : Fabula.org. La recherche en littérature [en ligne]. 17 mai 2012. Mise à jour le 27/05/2012 [consulté le 01/07/2015]. Disponible à l'adresse :
+
+http://www.fabula.org/atelier.php?Affaire_des_textes_possibles 
+
+Une thèse, un mémoire ou un rapport de stage papier : 
+
+NOM, Prénom de l’auteur. Titre du document. Type de document : discipline. Lieu de soutenance : Université (ou établissement) de soutenance, date de soutenance, nombre de volumes. 
+
+Ex. MIRARCHI, Valérie. Postures philosophiques face à la mort : des modèles antiques aux approches contemporaines. Thèse de doctorat : philosophie. Reims : Université de Reims Champagne-Ardenne, 2007, 2 vol.
+
+Une thèse, un mémoire ou un rapport de stage électronique : 
+
+NOM, Prénom de l’auteur. Titre du document [en ligne]. Type de document : discipline. Lieu de soutenance : Université (ou établissement) de soutenance, date de soutenance, nombre de volumes. [Consulté le jj/mm/aaaa]. Disponible à l'adresse : URL
+
+Ex. PERRIN, Marie. L'écriture écartelée : barbarie et civilisation dans les romans et la prose philosophique de Victor Hugo : combiner "les lois de l'art" et la "loi du progrès" : des Misérables à quatre- vingt-treize [en ligne]. Thèse de doctorat : langue et littérature françaises. Nanterre : Université de Paris 10, 2009. [Consulté le 01/07/2015]. Disponible à l'adresse : http://bdr.u-paris10.fr/theses/internet/2009PA100102.pdf
+
+Un congrès papier, un acte de colloque ou une conférence : 
+
+NOM, Prénom du contributeur. Titre de la communication. In : NOM, Prénom de l’auteur du congrès. Titre du congrès : nom du congrès, date du congrès, lieu du congrès. Lieu d’édition : Éditeur, date de publication, pagination de la contribution. Titre de la collection, n° de la collection.
+
+Ex. ROBÉ, Jean-Philippe. L’entreprise et la constitutionnalisation du système-monde de pouvoir. In : BAUDOIN, Roger, éd. L’entreprise, formes de la propriété et responsabilités sociales : colloque, 29-30 avril 2011, Paris. Paris : Collège des Bernardins, 2012, p. 275-344. Cours, colloques, conférences, n°25.
+
+Annexes
+
+Table des annexes
+
+Annexe 1. Titre de l’annexe23
+
+Annexe 2. Titre de l’annexe24
+
+Annexe 3. Titre de l’annexe25
+
+Annexe 1. Titre de l’annexe
+
+Annexe 2. Titre de l’annexe
+
+Annexe 3. Titre de l’annexe
+
+Table des figures
+
+Figure 1 Titre de l'image15
+
+Table des matières
+
+Introduction8
+
+Partie I  Titre de la partie10
+
+1.Titre du chapitre11
+
+1.1.Titre de la sous-partie11
+
+1.1.1.Titre de niveau 411
+
+1.1.1.1.Titre de niveau 511
+
+1.1.1.1.1.Titre de niveau 611
+
+2.Titre de niveau 212
+
+2.1.Titre niveau 312
+
+2.1.1.Titre niveau 412
+
+2.1.1.1.Titre niveau 512
+
+2.1.1.2.Titre niveau 512
+
+2.1.2.Titre niveau 412
+
+2.2.Titre niveau 312
+
+Partie II Titre de la partie13
+
+1.Titre du chapitre (niveau 2)14
+
+1.1.Titre de niveau 314
+
+1.1.1.Titre de niveau 414
+
+1.1.2.Titre de niveau 414
+
+1.1.3.Titre de niveau 414
+
+1.2.Titre de niveau 314
+
+1.2.1.Titre de niveau 414
+
+1.2.2.Titre de niveau 414
+
+2.Titre du chapitre15
+
+2.1.Titre de la sous-partie15
+
+2.2.Titre de la sous-partie15
+
+Partie III Titre de la partie16
+
+1.Titre du chapitre17
+
+1.1.Titre de la sous-partie17
+
+1.2.Titre de la sous-partie17
+
+2.Titre du chapitre18
+
+2.1.Titre de niveau 318
+
+2.2.Titre de niveau 318
+
+Conclusion19
+
+Bibliographie21
+
+Annexes23
+
+Table des annexes24
+
+Annexe 1. Titre de l’annexe25
+
+Annexe 2. Titre de l’annexe26
+
+Annexe 3. Titre de l’annexe27
+
+Table des figures28
+
+Table des matières29

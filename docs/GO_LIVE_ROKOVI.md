@@ -77,7 +77,7 @@ Klijent (`verifyEmailOtp`) ocekuje 6-znamenkasti KOD, ne magic link.
 
 FPZG + FSB rokovi su `confirmed:true` (uz ocuvan `verification` zapis radi provenijencije).
 Novi fakulteti (buduci batchevi) dolaze kao `autoVerified` (idu live, ali oznaceni
-"ceka zavrsnu rucnu potvrdu") dok ih vlasnik ne pregleda i flipne. Registar
+kao automatski provjereni) dok ih agent pojedinacno ne potvrdi. Registar
 (`findUpcomingDeadline`) tretira `confirmed` I `autoVerified` kao prikazive; flip samo
 mice oznaku.
 

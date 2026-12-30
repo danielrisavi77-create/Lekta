@@ -2,9 +2,9 @@ import { describe, expect, it } from 'vitest';
 // @ts-expect-error alat je obican .mjs bez tipova
 import { izvuciPravila } from '../discovery/svijet/izvuci.mjs';
 // @ts-expect-error alat je obican .mjs bez tipova
-import { procitajDokument } from '../discovery/svijet/pravila.mjs';
+import { procitajDokument, stranicaUmjestoDokumenta } from '../discovery/svijet/pravila.mjs';
 // @ts-expect-error alat je obican .mjs bez tipova
-import { bezSpojnica } from '../scripts/source-watch/read.mjs';
+import { bezSpojnica, readDocument } from '../scripts/source-watch/read.mjs';
 
 type Vrijednost = { vrijednost: unknown; citat: string; mjesto: string };
 const iz = (...tekst: string[]) => izvuciPravila(tekst.map((text, i) => ({ text, locator: `stranica ${i + 1}` }))) as { pravila: Record<string, Vrijednost>; sporno: Record<string, Vrijednost[]> };
@@ -43,7 +43,77 @@ describe('vrijednosti pravila iz teksta pravilnika', () => {
     ['Rad se štampa sa marginama od 20 - 30 mm sa svih strana.', undefined],
   ])('margine: %s', (tekst, ocekivano) => { expect(iz(tekst).pravila.margine?.vrijednost).toEqual(ocekivano); });
 
+  it.each([
+    ['cs', 'Základní text práce: písmo Times New Roman, velikost 12 b., řádkování 1,5. Okraje stránky: horní 2,5 cm, dolní 2,5 cm, levý 3,5 cm, pravý 2 cm. Nadpisy kapitol velikost 14.', { gore: 2.5, dolje: 2.5, lijevo: 3.5, desno: 2 }],
+    ['pl', 'Tekst pracy: czcionka Times New Roman, rozmiar 12 pkt, interlinia 1,5 wiersza. Marginesy: górny 2,5 cm, dolny 2,5 cm, lewy 3,5 cm, prawy 2 cm. Przypisy: rozmiar 10 pkt.', { gore: 2.5, dolje: 2.5, lijevo: 3.5, desno: 2 }],
+    ['pt', 'O texto deve ser digitado em fonte Times New Roman, tamanho 12, com espaçamento 1,5 entre linhas. Margens: superior e esquerda de 3 cm; inferior e direita de 2 cm. Notas de rodapé em tamanho 10.', { gore: 3, dolje: 2, lijevo: 3, desno: 2 }],
+    ['tr', 'Tez metni Times New Roman yazı tipi ile 12 punto ve 1,5 satır aralığı ile yazılmalıdır. Kenar boşlukları: soldan 4 cm, üstten 3 cm, alttan 2,5 cm, sağdan 2,5 cm. Dipnotlar 10 punto yazılır.', { gore: 3, dolje: 2.5, lijevo: 4, desno: 2.5 }],
+  ])('cita pravila na jeziku %s', (_jezik, tekst, margine) => {
+    const { pravila, sporno } = iz(tekst);
+    expect(sporno).toEqual({});
+    expect([pravila.font?.vrijednost, pravila.velicina?.vrijednost, pravila.prored?.vrijednost, pravila.margine?.vrijednost]).toEqual([['Times New Roman'], 12, 1.5, margine]);
+  });
+  it('uvlaka, izbor velicina i margina s brojem ispred ne daju krivu vrijednost', () => {
+    expect(iz('Tekst wyjustowany z pojedynczą interlinią, wcięcie pierwszego wiersza akapitu 1,25').pravila.prored?.vrijednost).toBe(1);
+    expect(iz('Tekst pracy: czcionka o rozmiarze 10 lub 11 pkt.').pravila.velicina).toBeUndefined();
+    expect(iz('Text in tables and figures: font 10.').pravila.velicina).toBeUndefined();
+    expect(iz('Tekst pracy: po 2,5 cm marginesy górny, dolny i prawy, natomiast margines lewy 3,0 cm.').pravila.margine).toBeUndefined();
+  });
+  it('stranica za provjeru posjetitelja nije dokument bez pravila', () => {
+    const html = (t: string) => new TextEncoder().encode(`<html><title>${t}</title></html>`);
+    const je = (url: string, contentType: string, t: string) => stranicaUmjestoDokumenta({ url, contentType, bytes: html(t) });
+    expect(je('https://a.xx/upute.pdf', 'text/html', 'One moment, please...')).toBe(true);
+    expect(je('https://a.xx/upute', 'text/html; charset=utf-8', 'Just a moment...')).toBe(true);
+    expect(je('https://a.xx/upute', 'text/html', 'Upute za diplomski rad')).toBe(false);
+    expect(je('https://a.xx/upute.pdf', 'application/pdf', 'x')).toBe(false);
+  });
+  it('cita japanske upute', () => {
+    const r = iz('本文は明朝体、英数字はTimes New Romanとし、文字の大きさは10.5ポイントとする。余白は上下左右とも各３０ｍｍとする。行間は1.5とする。');
+    expect(r.pravila.font?.vrijednost).toEqual(['Times New Roman', '明朝']);
+    expect(r.pravila.velicina?.vrijednost).toBe(10.5);
+    expect(r.pravila.margine?.vrijednost).toEqual(m(3, 3, 3, 3));
+    expect(r.pravila.prored?.vrijednost).toBe(1.5);
+    expect(r.pravila.velicina?.citat).toMatch(/^本文は.*10\.5$/);
+    expect(iz('余白：上35mm、下30mm、左右25mm').pravila.margine?.vrijednost).toEqual(m(3.5, 3, 2.5, 2.5));
+  });
+  it('japanski PDF bez ugradene tablice znakova daje tekst', async () => {
+    // "本文は明朝体で10.5ポイントとする。" u kodiranju Shift JIS; font i tablica znakova nisu u datoteci.
+    const sadrzaj = 'BT /F1 10 Tf 60 700 Td <967b95b682cd96be92a991cc82c531302e35837c83438393836782c682b782e98142> Tj ET';
+    const objekti = ['<</Type/Catalog/Pages 2 0 R>>', '<</Type/Pages/Kids[3 0 R]/Count 1>>',
+      '<</Type/Page/Parent 2 0 R/MediaBox[0 0 595 842]/Contents 4 0 R/Resources<</Font<</F1 5 0 R>>>>>>', `<</Length ${sadrzaj.length}>>stream\n${sadrzaj}\nendstream`,
+      '<</Type/Font/Subtype/Type0/BaseFont/MS-Mincho/Encoding/90ms-RKSJ-H/DescendantFonts[6 0 R]>>',
+      '<</Type/Font/Subtype/CIDFontType2/BaseFont/MS-Mincho/CIDSystemInfo<</Registry(Adobe)/Ordering(Japan1)/Supplement 2>>/DW 1000/FontDescriptor 7 0 R>>',
+      '<</Type/FontDescriptor/FontName/MS-Mincho/Flags 6/FontBBox[0 -200 1000 900]/ItalicAngle 0/Ascent 859/Descent -140/CapHeight 700/StemV 80>>'];
+    let pdf = '%PDF-1.4\n'; const mjesta = objekti.map((o, i) => { const m0 = pdf.length; pdf += `${i + 1} 0 obj${o}endobj\n`; return m0; });
+    const xref = pdf.length;
+    pdf += `xref\n0 8\n0000000000 65535 f \n${mjesta.map((x) => `${String(x).padStart(10, '0')} 00000 n \n`).join('')}trailer<</Size 8/Root 1 0 R>>\nstartxref\n${xref}\n%%EOF`;
+    const doc = await readDocument({ url: 'https://a.jp/x.pdf', contentType: 'application/pdf', bytes: new TextEncoder().encode(pdf) }) as { blocks: { text: string }[] };
+    expect(izvuciPravila(doc.blocks).pravila.velicina?.vrijednost).toBe(10.5);
+  });
+  it('japanski naslov, biljeska i raspon nisu pravilo teksta', () => {
+    expect(iz('見出しはMSゴシック、12ポイントとする。脚注は10ポイント。').pravila).toEqual({});
+    expect(iz('文字の大きさは10〜12ポイントとする。文字は10ポイント以上とする。').pravila.velicina).toBeUndefined();
+    expect(iz('見出しはゴシック体、本文は明朝体とする。').pravila.font?.vrijednost).toEqual(['明朝']);
+  });
+  it('margine u incima postaju centimetri', () => {
+    expect(iz('The margins should be: left 1.5 inches, right 1 inch, top 1 inch and bottom 1 inch.').pravila.margine?.vrijednost).toEqual(m(2.54, 2.54, 3.81, 2.54));
+    expect(iz('Margins: left: 4 cm (1.6 inches); bottom: 3 cm (1.2 inches); top and right: 2.5 cm').pravila.margine?.vrijednost).toEqual(m(2.5, 3, 4, 2.5));
+    expect(iz('Main text line spacing 1 ½').pravila.prored?.vrijednost).toBe(1.5);
+    expect(iz('Margins: 1" on all sides.').pravila.margine?.vrijednost).toEqual(m(2.54, 2.54, 2.54, 2.54));
+  });
+  it('novine, jedan redak i mjere naslova nisu pravilo teksta', () => {
+    expect(iz('Haber metni: The New York Times, 2019.').pravila.font).toBeUndefined();
+    expect(iz('O texto deve usar fonte Times ou Arial.').pravila.font?.vrijednost).toEqual(['Arial', 'Times']);
+    expect(iz('Texto do setor empresarial.').pravila.font).toBeUndefined();
+    expect(iz('Tez adı metin içinde büyük harflerle tek satır yazılır.').pravila.prored).toBeUndefined();
+    expect(iz('Ana metin 12 punto, dip notlar 10 punto yazılır.').pravila.velicina?.vrijednost).toBe(12);
+  });
+  it('raspon velicina i pismo jednadzbe nisu vrijednost teksta', () => {
+    expect(iz('Doporučená velikost písma základního textu je 11 až 12 bodů.').pravila.velicina).toBeUndefined();
+    expect(iz('Pod rovnicí se uvádí vysvětlení použitých symbolů písmem Calibri.').pravila.font).toBeUndefined();
+  });
   it('velicina naslova i fusnote ne postaje velicina teksta', () => {
+    expect(iz('Besedilo v kazalih je pisano v pisavi Arial 11.').pravila.velicina).toBeUndefined();
     expect(iz('Naslovi poglavlja: Times New Roman, veličina 14. Tekst rada piše se slovima veličine 12. Fusnote veličine 10.').pravila.velicina.vrijednost).toBe(12);
     expect(iz('Naslov poglavlja piše se veličinom slova 14.').pravila.velicina).toBeUndefined();
     expect(iz('Проред у тексту рада треба бити од 1,0 до 1,14.').pravila.prored).toBeUndefined();
@@ -64,9 +134,19 @@ describe('vrijednosti pravila iz teksta pravilnika', () => {
   });
 
   it.each([
+    'the doctoral thesis dissertations, then to as source states: "processing author, year" (Times New Roman, 12 pt)',
+    'кратак опис рада и кључне речи на српском, а затим на енглеском језику, писан фонтом Times New Roman Italic 10',
+    'Primjer oblikovanja teksta: Arial, 12 pt, prored 1,5.',
+    'Text in footnotes uses Arial, 12 pt.',
     'ПОСЛОВНА ТАЈНА Члан 11', 'Услови за упис у наредну школску годину Члан 11', 'Мотивационо писмо (фонт Times, pt 12).',
     'Naslov: samo velike črke, velikost 12, razmik vrstic: enojni.', 'Enačba naj bo v pisavi Cambria Math, velikost 12.',
   ])('nije pravilo za tekst rada: %s', (tekst) => { expect(iz(tekst).pravila).toEqual({}); });
+
+  it('iznimka za biljeske ne zamjenjuje citat preporuke za glavni tekst', () => {
+    const { font, velicina } = iz('The recommended font for the main text is Times New Roman 12 pts, except for footnotes, which are written in Times New Roman 10 pts.').pravila;
+    expect(font.citat).toBe('The recommended font for the main text is Times New Roman');
+    expect(velicina.vrijednost).toBe(12);
+  });
 
   it('rijeci iza vrijednosti govore na sto se odnosi', () => {
     expect(iz('Font Arial, veličina 12 za tekst, veličina 10 za fusnote.').pravila.velicina).toMatchObject({ vrijednost: 12 });

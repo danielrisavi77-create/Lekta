@@ -25,6 +25,7 @@ import { normalizeCheckFlags } from '../../src/profiles/profile-baseline';
 import { citationMeta } from '../../src/citations/citation-meta';
 import { footnoteRules } from '../../src/scoring/evaluate/footnote-format';
 import catalog from '../../data/catalog/zagreb-catalog.json';
+import worldCatalog from '../../data/catalog/svijet-catalog.json';
 
 export type ConformanceDim =
   | 'font' | 'size' | 'spacing' | 'margins' | 'paper' | 'justify'
@@ -315,6 +316,17 @@ async function runPlan(label0: string, plan: ConformancePlan): Promise<void> {
   for (const as of plan.assertions) {
     const label = `${profileId} [${as.dim}]`;
     const c = findOne(ok, as.checkTitle, `${label} compliant`);
+    // Upute ZEMRIS-a daju raspon kao preporuku. Oba primjera moraju ostati
+    // nebodovana, a samo primjer izvan raspona mora prijaviti odstupanje.
+    if (['fer-zavrsni','fer-diplomski'].includes(profileId) && !plan.profile.explicitLayout &&
+        (as.dim === 'spacing' || as.dim === 'margins')) {
+      const title = as.dim === 'spacing' ? 'Informativno: Prored odstupa od preporuke ZEMRIS-a' : 'Margine odstupaju od preporuke ZEMRIS-a';
+      const outside = findOne(bad, as.checkTitle, label + ' violating');
+      for (const check of [c,outside]) expect(check,label).toMatchObject({status:'informational', max:0, earned:0});
+      expect(ok.issues.filter((i:any)=>i.title===title),label).toEqual([]);
+      expect(bad.issues.filter((i:any)=>i.title===title),label).toMatchObject([{severity:'info'}]);
+      continue;
+    }
     expect(c.max, `${label} compliant: max mora biti bodovan (>0)`).toBeGreaterThan(0);
     // Nebodovana provjera (max===0) nosi 'informational'; oboje znaci "ne kaznjava".
     expect(['pass', 'informational'], `${label} compliant: status (${c.status})`).toContain(c.status);
@@ -375,7 +387,7 @@ export function conformanceShardCases(shard: number, totalShards: number): Confo
  */
 export function tripwireCases(): ConformanceCase[] {
   const unitToInst = new Map<string, string>();
-  for (const inst of catalog as any[]) {
+  for (const inst of [...catalog, ...worldCatalog] as any[]) {
     for (const u of inst.units || []) unitToInst.set(u.id, inst.id);
   }
   const byInst = new Map<string, string[]>();

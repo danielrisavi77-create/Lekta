@@ -108,7 +108,7 @@ interface BibliographyInput {
 
 interface LegalEngineInput {
   notes?: Array<{ id: number; type?: string; text: string; anchorId?: number | null; resolved?: boolean }>;
-  problems?: Array<{ kind?: string; note?: number; message?: string }>;
+  problems?: Array<{ kind?: string; note?: number; message?: string; suggestion?: { target: number; corroboratedBy: number } }>;
 }
 
 export interface LegalFootnoteStructureInput {
@@ -270,7 +270,7 @@ export function analyzeLegalFootnoteStructure(input: LegalFootnoteStructureInput
   const footnotes = new Map(input.footnotes.filter((note) => note.id > 0).map((note) => [note.id, note]));
   const engine = input.engine || {};
   const engineNotes = new Map((engine.notes || []).map((note) => [note.id, note]));
-  const problemsByNote = new Map<number, Array<{ kind?: string; message?: string }>>();
+  const problemsByNote = new Map<number, NonNullable<LegalEngineInput['problems']>>();
   for (const problem of engine.problems || []) {
     if (!Number.isInteger(problem.note)) continue;
     const list = problemsByNote.get(problem.note!) || [];
@@ -299,7 +299,19 @@ export function analyzeLegalFootnoteStructure(input: LegalFootnoteStructureInput
       }
       if (engineNote?.resolved && index > 0) evidence.push('Ibid. ima razrješiv prethodni izvor');
     }
-    if (type === 'opcit' && rules?.repeatedCitation?.opCitPolicy === 'replace-with-short-citation') {
+    // Samo broj upućivanja, uz pojedinačnu potvrdu. Ne zamjenjuj naslovom
+    // iz pogrešno navedene bilješke kad se autor ne podudara.
+    const mismatch = noteProblems.find(problem => problem.kind === 'opcitAuthor');
+    const proposed = mismatch?.suggestion;
+    if (type === 'opcit' && proposed &&
+        proposed.target < note.id && footnotes.has(proposed.target) && footnotes.has(proposed.corroboratedBy)) {
+      const after = note.text.replace(/(op\.\s*cit\.\s*u\s*bilj\.\s*)\d+/i, (_, prefix) => prefix + proposed.target);
+      if (after !== note.text) operations.push({
+        id: operationId(note.id, 'renumber', note.text), kind: 'replace-op-cit', before: note.text, after,
+        reason: mismatch.message || 'Provjeri broj bilješke.', confidence: 'medium', requiresConfirmation: true,
+      });
+    }
+    if (!mismatch && type === 'opcit' && rules?.repeatedCitation?.opCitPolicy === 'replace-with-short-citation') {
       const parsed = legalOpCitData(note.text);
       const target = parsed ? footnotes.get(parsed.target) : undefined;
       const short = shortCitation(target);

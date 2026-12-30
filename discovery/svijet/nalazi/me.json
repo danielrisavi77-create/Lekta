@@ -1,425 +1,155 @@
 {
  "zemlja": "ME",
- "pregledano": "2026-12-26",
+ "pregledano": "2026-12-27",
  "nalazi": [
   {
-   "id": "me-faculty-for-state-and-european-studies-sve",
-   "naziv": "Faculty for State and European Studies",
-   "web": "http://www.fdes.me/",
-   "stranica": 0,
-   "zapreka": "mreža: ENOTFOUND",
-   "dokumenti": [],
-   "stanje": "nedostupno"
-  },
-  {
-   "id": "me-university-of-donja-gorica-sve",
-   "naziv": "University of Donja Gorica",
-   "web": "https://www.udg.edu.me/",
-   "stranica": 24,
+   "id": "me-adriatic-university-bar-sve",
+   "naziv": "Универзитет Адриатик",
+   "web": "https://www.univerzitetadriatik.com/",
+   "stranica": 20,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
   },
   {
-   "id": "me-university-of-donja-gorica-fdm",
-   "naziv": "Fakultet za dizajn i multimediju",
-   "web": "https://fdm.udg.edu.me/",
-   "stranica": 24,
+   "id": "me-univerzitet-adriatik-fakultet-za-biznis-i-turizam-budva",
+   "naziv": "Факултет за бизнис и туризам Будва",
+   "web": "https://www.fbt-budva.com/index.php?lang=me",
+   "stranica": 7,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
   },
   {
-   "id": "me-university-of-donja-gorica-fist",
-   "naziv": "Fakultet za informacione sisteme i tehnologije",
-   "web": "https://fist.udg.edu.me/",
-   "stranica": 24,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "me-university-of-donja-gorica-fkt",
-   "naziv": "Fakultet za kulturu i turizam",
-   "web": "https://fkt.udg.edu.me/",
-   "stranica": 24,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "me-university-of-donja-gorica-fmefb",
-   "naziv": "Fakultet za međunarodnu ekonomiju, finansije i biznis",
-   "web": "https://fmefb.udg.edu.me/",
-   "stranica": 24,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "me-university-of-donja-gorica-fpn",
-   "naziv": "Fakultet pravnih nauka",
-   "web": "https://fpn.udg.edu.me/",
-   "stranica": 24,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "me-university-of-donja-gorica-fprn",
-   "naziv": "Fakultet primijenjene nauke",
-   "web": "https://fprn.udg.edu.me/",
-   "stranica": 24,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "me-university-of-donja-gorica-fptbhe",
-   "naziv": "Fakultet za prehrambenu tehnologiju, bezbjednost hrane i ekologiju",
-   "web": "https://fptbhe.udg.edu.me/",
-   "stranica": 24,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "me-university-of-donja-gorica-fsm",
-   "naziv": "Fakultet za sportski menadžment",
-   "web": "https://fsm.udg.edu.me/",
+   "id": "me-fakultet-za-mediteranske-poslovne-studije-sve",
+   "naziv": "Fakultet za Mediteranske Poslovne Studije",
+   "web": "http://www.fms-tivat.me/",
    "stranica": 17,
    "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
+   "dokumenti": [
+    {
+     "url": "https://fms-tivat.me/download/Pravilnik_specijalisticki_rad.pdf",
+     "naslov": "OVDJE",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "fd2cf4f43303e74962a682b83d1dde37394a21d1ddf76e0240f9d161491a7f19"
+    },
+    {
+     "url": "https://fms-tivat.me/wp-content/uploads/2025/04/3.1.UA-PRAVILA-DOKTORSKIH-STUDIJA-24-06-2019.pdf",
+     "naslov": "3.1.UA-PRAVILA-DOKTORSKIH-STUDIJA-24-06-2019",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "143b25c371bd8d1817e38fbe52b687466687e8539baccdb12519aa609c4ef064"
+    },
+    {
+     "url": "https://fms-tivat.me/wp-content/uploads/2025/04/3.1.PRAVILA-STUDIRANJA-MASTER.pdf",
+     "naslov": "3.1.PRAVILA-STUDIRANJA-MASTER",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "3a8736b081623bb8406af2fb3572feac87eeabe8da1bd7759e919fd3b204bedf",
+     "sken": true
+    }
+   ],
+   "izostavljeno": 2,
+   "stanje": "pravila"
   },
   {
-   "id": "me-university-of-donja-gorica-fu",
-   "naziv": "Fakultet umjetnosti",
-   "web": "https://fu.udg.edu.me/",
-   "stranica": 15,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "me-university-of-donja-gorica-hs",
-   "naziv": "FakultetiFakulteti",
-   "web": "https://hs.udg.edu.me/",
+   "id": "me-fakultet-za-menadzment-herceg-novi-sve",
+   "naziv": "Fakultet za menadžment Herceg Novi",
+   "web": "http://www.fm-hn.com/",
    "stranica": 24,
    "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
+   "dokumenti": [
+    {
+     "url": "https://fm-hn.com/wp-content/uploads/2018/10/FMHN-Opšte-uputstvo-za-pisanje-seminarskog-rada.docx",
+     "naslov": "FMHN Opšte uputstvo za pisanje seminarskog rada",
+     "format": null,
+     "oblik": [],
+     "godine": [],
+     "sha256": null,
+     "zapreka": "HTTP 404"
+    },
+    {
+     "url": "https://fm-hn.com/wp-content/uploads/2018/10/UPUTSTVA-ZA-PISANJE-ZAVRSNOG-SPECIJALISTICKOG-I-MAGISTARSKOG-RADA-1.pdf",
+     "naslov": "UPUTSTVA ZA PISANJE ZAVRSNOG, SPECIJALISTICKOG I MAGISTARSKOG RADA",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "160ccc07edb9efde768a74aed65c1668e221dac4c80f5f6ee57354eba1ae83de"
+    },
+    {
+     "url": "https://fm-hn.com/wp-content/uploads/2023/09/FMHN-38-Pravila-o-organizovanju-i-izvodjenju-master-studijskog-programa-FMHN.pdf",
+     "naslov": "FMHN 38 &#8211; Pravila o organizovanju i izvodjenju master studijskog programa FMHN",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "73ce901c1428bcb242d74a20877e37446ffb434a08ca3cf1c14764a63d0f972c"
+    },
+    {
+     "url": "https://fm-hn.com/wp-content/uploads/2019/05/FMHN-29-Pravilnik-o-master-akademskim-studijama-2018.pdf",
+     "naslov": "FMHN 29 &#8211; Pravilnik o master akademskim studijama 2018",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "867dcfe8992b467a43631cd0dc39bceb9a4c21e1b3d0de29beac6a442c2d8a3c",
+     "sken": true
+    }
+   ],
+   "stanje": "pravila"
   },
   {
-   "id": "me-university-of-donja-gorica-politehnika",
-   "naziv": "FakultetiFakulteti",
-   "web": "https://politehnika.udg.edu.me/",
-   "stranica": 24,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "me-fakultet-za-poslovni-menadzment-u-baru-sve",
-   "naziv": "Fakultet za Poslovni Menadžment u Baru",
-   "web": "http://www.fpm.me/",
-   "stranica": 2,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "me-fakultet-za-poslovni-menadzment-u-baru-dl",
-   "naziv": "Fakultet za poslovni menadžment: Prijavite se na sajt",
-   "web": "https://dl.fpm.me/",
-   "stranica": 1,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "me-university-of-montenegro-sve",
-   "naziv": "University of Montenegro",
-   "web": "https://www.ucg.ac.me/",
-   "stranica": 6,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "me-university-of-montenegro-af",
-   "naziv": "Arhitektonski fakultet",
-   "web": "https://www.ucg.ac.me/af",
-   "stranica": 1,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "me-university-of-montenegro-alumnipf",
-   "naziv": "Alumni akademija",
-   "web": "https://alumnipf.me/",
+   "id": "me-univerzitet-adriatik-fakultet-za-poslovnu-ekonomiju-i-pravo",
+   "naziv": "Факултет за пословну економију и право",
+   "web": "https://fpep.me/",
    "stranica": 9,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
   },
   {
-   "id": "me-university-of-montenegro-biocan",
-   "naziv": "Medicinski fakultet",
-   "web": "https://biocan.ucg.ac.me/",
-   "stranica": 3,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "me-university-of-montenegro-btf",
-   "naziv": "Biotehnički fakultet",
-   "web": "https://www.ucg.ac.me/btf",
-   "stranica": 1,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "me-university-of-montenegro-cabufal",
-   "naziv": "Capacity Building of the Faculty of Law",
-   "web": "http://cabufal.ac.me/",
-   "stranica": 0,
-   "zapreka": "mreža: ENOTFOUND",
-   "dokumenti": [],
-   "stanje": "nedostupno"
-  },
-  {
-   "id": "me-university-of-montenegro-digitalniherbarijum",
-   "naziv": "Prirodno-matematički fakultet",
-   "web": "https://digitalniherbarijum.ucg.ac.me/",
-   "stranica": 1,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "me-university-of-montenegro-dl",
-   "naziv": "Pomorski fakultet Kotor",
-   "web": "https://dl.ucg.ac.me/",
-   "stranica": 1,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "me-university-of-montenegro-ef",
-   "naziv": "Ekonomski fakultet",
-   "web": "https://www.ucg.ac.me/ef",
-   "stranica": 1,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "me-university-of-montenegro-eindex",
-   "naziv": "Pomorski fakultet Kotor",
-   "web": "https://eindex.ucg.ac.me/",
-   "stranica": 1,
-   "zapreka": "stranica se slaže tek u pregledniku",
-   "dokumenti": [],
-   "stanje": "nedostupno"
-  },
-  {
-   "id": "me-university-of-montenegro-enemlos",
-   "naziv": "Pravni fakultet",
-   "web": "https://www.enemlos.ucg.ac.me/",
-   "stranica": 3,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "me-university-of-montenegro-fdu",
-   "naziv": "Fakultet dramskih umjetnosti",
-   "web": "https://www.ucg.ac.me/fdu",
-   "stranica": 1,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "me-university-of-montenegro-flu",
-   "naziv": "Fakultet likovnih umjetnosti",
-   "web": "https://www.ucg.ac.me/flu",
-   "stranica": 1,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "me-university-of-montenegro-folia",
-   "naziv": "Filološki fakultet",
-   "web": "https://www.folia.ucg.ac.me/",
-   "stranica": 4,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "me-university-of-montenegro-fpn",
-   "naziv": "Fakultet političkih nauka",
-   "web": "https://www.ucg.ac.me/fpn",
-   "stranica": 1,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "me-university-of-montenegro-fth",
-   "naziv": "Fakultet za turizam i hotelijerstvo",
-   "web": "https://www.ucg.ac.me/fth",
-   "stranica": 1,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "me-university-of-montenegro-gea",
-   "naziv": "Filozofski fakultet",
-   "web": "https://www.gea.ucg.ac.me/",
-   "stranica": 3,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "me-university-of-montenegro-gnp",
-   "naziv": "Građevinski fakultet",
-   "web": "https://www.gnp.ucg.ac.me/",
-   "stranica": 1,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "me-university-of-montenegro-jee",
-   "naziv": "Elektrotehnički fakultet",
-   "web": "https://jee.ucg.ac.me/",
-   "stranica": 1,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "me-university-of-montenegro-jms",
-   "naziv": "Časopis Pomorskog fakulteta Kotor",
-   "web": "https://www.jms.ucg.ac.me/",
-   "stranica": 4,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "me-university-of-montenegro-kimc",
-   "naziv": "Pomorski fakultet Kotor",
-   "web": "https://www.kimc.ucg.ac.me/",
-   "stranica": 1,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "me-university-of-montenegro-ll",
-   "naziv": "Filološki fakultet",
-   "web": "https://ll.ucg.ac.me/",
-   "stranica": 2,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "me-university-of-montenegro-mail",
-   "naziv": "Pomorski fakultet Kotor",
-   "web": "https://mail.edu.ucg.ac.me/",
-   "stranica": 1,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "me-university-of-montenegro-mf",
-   "naziv": "Mašinski fakultet",
-   "web": "https://www.ucg.ac.me/mf",
-   "stranica": 1,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "me-university-of-montenegro-mleuim",
-   "naziv": "Pravni fakultet",
-   "web": "https://www.mleuim.ucg.ac.me/",
-   "stranica": 3,
+   "id": "me-fakultet-za-mediteranske-poslovne-studije-pfbar",
+   "naziv": "Поморски факултет Бар",
+   "web": "https://pfbar.me/",
+   "stranica": 18,
    "zapreka": null,
    "dokumenti": [
     {
-     "url": "https://mleuim.ucg.ac.me/wafx_res/Files/Osnovne%20smjernice%20za%20izradu%20seminarskog%20rada%20MLEUIM.pdf",
-     "naslov": "Osnovne smjernice za izradu seminarskog rada MLEUIM",
+     "url": "https://pfbar.me/wp-content/uploads/2024/11/Arca-Upute-za-pisanje-rada.pdf",
+     "naslov": "ovdje.",
      "format": "pdf",
      "oblik": [
-      "font",
-      "prored",
-      "citiranje",
       "opseg"
      ],
      "godine": [],
-     "sha256": "c701470b3ed74559abe6752666306f1e187f02befca5c307c8434105276c132b"
+     "sha256": "901b681661329ce6cacd0d87a27109ce4caba72c333aab836bf64931836608c4"
     }
    ],
-   "stanje": "pravila"
-  },
-  {
-   "id": "me-university-of-montenegro-mtf",
-   "naziv": "Tehnološki fakultet",
-   "web": "https://www.ucg.ac.me/mtf",
-   "stranica": 1,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "me-university-of-montenegro-old",
-   "naziv": "Fakultet za sport i fizičko vaspitanje - stari sajt",
-   "web": "https://old.fsnk.ucg.ac.me/",
-   "stranica": 0,
-   "zapreka": "mreža: ERR_TLS_CERT_ALTNAME_INVALID",
-   "dokumenti": [],
-   "stanje": "nedostupno"
-  },
-  {
-   "id": "me-university-of-montenegro-rijec",
-   "naziv": "Filološki fakultet",
-   "web": "https://www.rijec.ucg.ac.me/",
-   "stranica": 1,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "me-university-of-montenegro-smartwb",
-   "naziv": "Građevinski fakultet",
-   "web": "https://www.smartwb.ucg.ac.me/",
-   "stranica": 1,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "me-university-of-montenegro-socioloskaluca",
-   "naziv": "Filozofski fakultet",
-   "web": "https://www.socioloskaluca.ucg.ac.me/",
-   "stranica": 1,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
+   "stanje": "dokument bez pravila oblikovanja"
   },
   {
    "id": "me-mediterranean-university-sve",
@@ -528,18 +258,9 @@
    "stanje": "pravila"
   },
   {
-   "id": "me-mediterranean-university-e-fit",
-   "naziv": "Fakultet za informacione tehnologije",
-   "web": "https://e-fit.unimediteran.net/",
-   "stranica": 1,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
-   "id": "me-mediterranean-university-fit",
-   "naziv": "Fakultet za informacione tehnologije",
-   "web": "https://fit.unimediteran.net/",
+   "id": "me-univerzitet-mediteran-fakultet-vizuelnih-umjetnosti",
+   "naziv": "Факултет визуелних умјетности",
+   "web": "https://fvu.unimediteran.net/index.php/mne/",
    "stranica": 1,
    "zapreka": "stranica se slaže tek u pregledniku",
    "dokumenti": [],
@@ -547,21 +268,31 @@
   },
   {
    "id": "me-mediterranean-university-fps",
-   "naziv": "Fakultet za ekonomiju i biznis",
+   "naziv": "Факултет за економију и бизнис",
    "web": "https://fps.unimediteran.net/",
-   "stranica": 1,
-   "zapreka": "stranica se slaže tek u pregledniku",
+   "stranica": 10,
+   "zapreka": null,
    "dokumenti": [],
-   "stanje": "nedostupno"
+   "izostavljeno": 1,
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-mediterranean-university-e-fit",
+   "naziv": "Факултет за информационе технологије",
+   "web": "https://e-fit.unimediteran.net/",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
   },
   {
    "id": "me-mediterranean-university-fsj",
-   "naziv": "Fakultet za strane jezike",
+   "naziv": "Факултет за стране језике",
    "web": "https://fsj.unimediteran.net/",
-   "stranica": 1,
-   "zapreka": "stranica se slaže tek u pregledniku",
+   "stranica": 13,
+   "zapreka": null,
    "dokumenti": [],
-   "stanje": "nedostupno"
+   "stanje": "ništa"
   },
   {
    "id": "me-mediterranean-university-ftht",
@@ -587,108 +318,844 @@
    "stanje": "pravila"
   },
   {
-   "id": "me-mediterranean-university-fvu",
-   "naziv": "Fakultet vizuelnih umjetnosti",
-   "web": "http://fvu.me/",
-   "stranica": 10,
-   "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
-  },
-  {
    "id": "me-mediterranean-university-pf",
-   "naziv": "Pravni fakultet",
+   "naziv": "Правни факултет",
    "web": "https://pf.unimediteran.net/",
-   "stranica": 9,
+   "stranica": 11,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
   },
   {
-   "id": "me-fakultet-za-menadzment-herceg-novi-sve",
-   "naziv": "Fakultet za menadžment Herceg Novi",
-   "web": "http://www.fm-hn.com/",
+   "id": "me-university-of-donja-gorica-sve",
+   "naziv": "Универзитет Доња Горица",
+   "web": "https://www.udg.edu.me/",
+   "stranica": 90,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-university-of-donja-gorica-fpn",
+   "naziv": "Факултет правних наука",
+   "web": "https://fpn.udg.edu.me/",
+   "stranica": 37,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-university-of-donja-gorica-fprn",
+   "naziv": "Факултет примијењене науке",
+   "web": "https://fprn.udg.edu.me/",
+   "stranica": 90,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-university-of-donja-gorica-fu",
+   "naziv": "Факултет умјетности",
+   "web": "https://fu.udg.edu.me/",
+   "stranica": 15,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-university-of-donja-gorica-fdm",
+   "naziv": "Факултет за дизајн и мултимедију",
+   "web": "https://fdm.udg.edu.me/",
+   "stranica": 35,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-university-of-donja-gorica-fmefb",
+   "naziv": "Факултет за међународну економију, финансије и бизнис",
+   "web": "https://fmefb.udg.edu.me/",
+   "stranica": 62,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-university-of-donja-gorica-fkt",
+   "naziv": "Факултет за културу и туризам",
+   "web": "https://fkt.udg.edu.me/",
+   "stranica": 47,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-university-of-donja-gorica-fptbhe",
+   "naziv": "Факултет за прехрамбену технологију, безбиједност хране и екологију",
+   "web": "https://fptbhe.udg.edu.me/",
+   "stranica": 90,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-university-of-donja-gorica-fist",
+   "naziv": "Факултет за информационе системе и технологије",
+   "web": "https://fist.udg.edu.me/",
+   "stranica": 38,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-university-of-donja-gorica-fsm",
+   "naziv": "Факултет за спортски менаџмент",
+   "web": "https://fsm.udg.edu.me/",
+   "stranica": 17,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-univerzitet-donja-gorica-filoloski-fakultet",
+   "naziv": "Филолошки факултет",
+   "web": "https://ff.udg.edu.me/",
+   "stranica": 81,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-university-of-donja-gorica-hs",
+   "naziv": "Хуманистичке студије",
+   "web": "https://hs.udg.edu.me/",
+   "stranica": 90,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-university-of-donja-gorica-politehnika",
+   "naziv": "Политехника",
+   "web": "https://politehnika.udg.edu.me/",
+   "stranica": 68,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-university-of-montenegro-sve",
+   "naziv": "University of Montenegro",
+   "web": "https://www.ucg.ac.me/",
+   "stranica": 6,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://ucg.ac.me/skladiste/blog_623259/objava_189600/fajlovi/Diplomski%20rad%20%C5%A1ablon.docx",
+     "naslov": "Diplomski rad šablon.docx Preuzmi",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "050db40265922cceee44920345c92e95f96073941aa1a0c1da1b77745692cb03"
+    },
+    {
+     "url": "https://www.ucg.ac.me/skladiste/blog_22373/objava_41120/fajlovi/Template%20za%20seminarski%20rad.doc",
+     "naslov": "Template za seminarski rad.doc Preuzmi",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "7ff227600b413b1963491ee37f2473ad6de1e2964f508ea6fd6d755d19da0a44"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "me-university-of-montenegro-ef",
+   "naziv": "Економски факултет",
+   "web": "https://www.ucg.ac.me/ef",
+   "stranica": 29,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.ucg.ac.me/skladiste/blog_10769/objava_53550/fajlovi/Uputstvo%20za%20pisanje%20seminarskog%20rada.pdf",
+     "naslov": "Uputstvo za pisanje seminarskog rada.pdf Preuzmi",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "e796afff3f4aa3c3957e51a73f2ae23e885cb969ddbcb6827feff2ffa58e3694"
+    },
+    {
+     "url": "https://www.ucg.ac.me/skladiste/blog_12659/objava_27120/fajlovi/08_GR_OTG%20Ukupno%20osvojeni%20bodovi%20i%20predlog%20ocjene%20nakon%20zavrsnog%20ispita.pdf",
+     "naslov": "08_GR_OTG Ukupno osvojeni bodovi i predlog ocjene nakon zavrsnog ispita.pdf Preuzmi",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "89a80c8e90dfe05f5442da36949bcefdb6648361742334117967f8661768e8a4"
+    },
+    {
+     "url": "https://www.ucg.ac.me/skladiste/blog_21958/objava_41060/fajlovi/ME%20pisanje%20i%20prezentovanje%20_%20smjernice.pdf",
+     "naslov": "ME pisanje i prezentovanje _ smjernice.pdf Preuzmi",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "d801e0afad31c94782d094c350015789b46bc45ef1a6b582056fca330d0cccc0"
+    }
+   ],
+   "izostavljeno": 1,
+   "stanje": "pravila"
+  },
+  {
+   "id": "me-university-of-montenegro-af",
+   "naziv": "Архитектонски факултет",
+   "web": "https://www.ucg.ac.me/af",
+   "stranica": 29,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.ucg.ac.me/skladiste/blog_10769/objava_53550/fajlovi/Uputstvo%20za%20pisanje%20seminarskog%20rada.pdf",
+     "naslov": "Uputstvo za pisanje seminarskog rada.pdf Preuzmi",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "e796afff3f4aa3c3957e51a73f2ae23e885cb969ddbcb6827feff2ffa58e3694"
+    },
+    {
+     "url": "https://www.ucg.ac.me/skladiste/blog_12659/objava_27120/fajlovi/08_GR_OTG%20Ukupno%20osvojeni%20bodovi%20i%20predlog%20ocjene%20nakon%20zavrsnog%20ispita.pdf",
+     "naslov": "08_GR_OTG Ukupno osvojeni bodovi i predlog ocjene nakon zavrsnog ispita.pdf Preuzmi",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "89a80c8e90dfe05f5442da36949bcefdb6648361742334117967f8661768e8a4"
+    },
+    {
+     "url": "https://www.ucg.ac.me/skladiste/blog_21958/objava_41060/fajlovi/ME%20pisanje%20i%20prezentovanje%20_%20smjernice.pdf",
+     "naslov": "ME pisanje i prezentovanje _ smjernice.pdf Preuzmi",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "d801e0afad31c94782d094c350015789b46bc45ef1a6b582056fca330d0cccc0"
+    }
+   ],
+   "izostavljeno": 1,
+   "stanje": "pravila"
+  },
+  {
+   "id": "me-university-of-montenegro-btf",
+   "naziv": "Биотехнички факултет",
+   "web": "https://www.ucg.ac.me/btf",
+   "stranica": 29,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.ucg.ac.me/skladiste/blog_10769/objava_53550/fajlovi/Uputstvo%20za%20pisanje%20seminarskog%20rada.pdf",
+     "naslov": "Uputstvo za pisanje seminarskog rada.pdf Preuzmi",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "e796afff3f4aa3c3957e51a73f2ae23e885cb969ddbcb6827feff2ffa58e3694"
+    },
+    {
+     "url": "https://www.ucg.ac.me/skladiste/blog_12659/objava_27120/fajlovi/08_GR_OTG%20Ukupno%20osvojeni%20bodovi%20i%20predlog%20ocjene%20nakon%20zavrsnog%20ispita.pdf",
+     "naslov": "08_GR_OTG Ukupno osvojeni bodovi i predlog ocjene nakon zavrsnog ispita.pdf Preuzmi",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "89a80c8e90dfe05f5442da36949bcefdb6648361742334117967f8661768e8a4"
+    }
+   ],
+   "izostavljeno": 1,
+   "stanje": "pravila"
+  },
+  {
+   "id": "me-university-of-montenegro-jee",
+   "naziv": "Elektrotehnički fakultet",
+   "web": "https://jee.ucg.ac.me/",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://jee.ucg.ac.me/index.php/files/libraryFiles/downloadPublic/1",
+     "naslov": "template",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "f9e85b9802c29c2e0c7dd69a783b4216c76f7e3ce2cc3ad3556f82db539d94a1"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "me-university-of-montenegro-fdu",
+   "naziv": "Факултет драмских умјетности",
+   "web": "https://www.ucg.ac.me/fdu",
+   "stranica": 29,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.ucg.ac.me/skladiste/blog_10769/objava_53550/fajlovi/Uputstvo%20za%20pisanje%20seminarskog%20rada.pdf",
+     "naslov": "Uputstvo za pisanje seminarskog rada.pdf Preuzmi",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "e796afff3f4aa3c3957e51a73f2ae23e885cb969ddbcb6827feff2ffa58e3694"
+    },
+    {
+     "url": "https://www.ucg.ac.me/skladiste/blog_12659/objava_27120/fajlovi/08_GR_OTG%20Ukupno%20osvojeni%20bodovi%20i%20predlog%20ocjene%20nakon%20zavrsnog%20ispita.pdf",
+     "naslov": "08_GR_OTG Ukupno osvojeni bodovi i predlog ocjene nakon zavrsnog ispita.pdf Preuzmi",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "89a80c8e90dfe05f5442da36949bcefdb6648361742334117967f8661768e8a4"
+    },
+    {
+     "url": "https://www.ucg.ac.me/skladiste/blog_1255/objava_217518/fajlovi/Izvod%20iz%20Pravila%20studiranja%20na%20master%20studijama%20PO%20FAZAMA%20%20-%20procedura%20od%20prijave%20do%20odbrane%20MA%20rada.doc",
+     "naslov": "Izvod iz Pravila studiranja na master studijama PO FAZAMA - procedura od prijave do odbrane MA rada.doc Preuzmi",
+     "format": "word",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "01bbc3a4800f222e68f8d3e6e0fc3ef621123f6667aac8db20954ce3e3b325cd"
+    }
+   ],
+   "izostavljeno": 1,
+   "stanje": "pravila"
+  },
+  {
+   "id": "me-university-of-montenegro-flu",
+   "naziv": "Факултет ликовних умјетности",
+   "web": "https://www.ucg.ac.me/flu",
+   "stranica": 29,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.ucg.ac.me/skladiste/blog_10769/objava_53550/fajlovi/Uputstvo%20za%20pisanje%20seminarskog%20rada.pdf",
+     "naslov": "Uputstvo za pisanje seminarskog rada.pdf Preuzmi",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "e796afff3f4aa3c3957e51a73f2ae23e885cb969ddbcb6827feff2ffa58e3694"
+    },
+    {
+     "url": "https://www.ucg.ac.me/skladiste/blog_12659/objava_27120/fajlovi/08_GR_OTG%20Ukupno%20osvojeni%20bodovi%20i%20predlog%20ocjene%20nakon%20zavrsnog%20ispita.pdf",
+     "naslov": "08_GR_OTG Ukupno osvojeni bodovi i predlog ocjene nakon zavrsnog ispita.pdf Preuzmi",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "89a80c8e90dfe05f5442da36949bcefdb6648361742334117967f8661768e8a4"
+    },
+    {
+     "url": "https://www.ucg.ac.me/skladiste/blog_21958/objava_41060/fajlovi/ME%20pisanje%20i%20prezentovanje%20_%20smjernice.pdf",
+     "naslov": "ME pisanje i prezentovanje _ smjernice.pdf Preuzmi",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "d801e0afad31c94782d094c350015789b46bc45ef1a6b582056fca330d0cccc0"
+    }
+   ],
+   "izostavljeno": 1,
+   "stanje": "pravila"
+  },
+  {
+   "id": "me-university-of-montenegro-fpn",
+   "naziv": "Факултет политичких наука",
+   "web": "https://www.ucg.ac.me/fpn",
+   "stranica": 29,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.ucg.ac.me/skladiste/blog_10769/objava_53550/fajlovi/Uputstvo%20za%20pisanje%20seminarskog%20rada.pdf",
+     "naslov": "Uputstvo za pisanje seminarskog rada.pdf Preuzmi",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "e796afff3f4aa3c3957e51a73f2ae23e885cb969ddbcb6827feff2ffa58e3694"
+    },
+    {
+     "url": "https://www.ucg.ac.me/skladiste/blog_12659/objava_27120/fajlovi/08_GR_OTG%20Ukupno%20osvojeni%20bodovi%20i%20predlog%20ocjene%20nakon%20zavrsnog%20ispita.pdf",
+     "naslov": "08_GR_OTG Ukupno osvojeni bodovi i predlog ocjene nakon zavrsnog ispita.pdf Preuzmi",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "89a80c8e90dfe05f5442da36949bcefdb6648361742334117967f8661768e8a4"
+    },
+    {
+     "url": "https://www.ucg.ac.me/skladiste/blog_21958/objava_41060/fajlovi/ME%20pisanje%20i%20prezentovanje%20_%20smjernice.pdf",
+     "naslov": "ME pisanje i prezentovanje _ smjernice.pdf Preuzmi",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "d801e0afad31c94782d094c350015789b46bc45ef1a6b582056fca330d0cccc0"
+    }
+   ],
+   "izostavljeno": 1,
+   "stanje": "pravila"
+  },
+  {
+   "id": "me-university-of-montenegro-old",
+   "naziv": "Факултет за спорт и физичко васпитање",
+   "web": "https://old.fsnk.ucg.ac.me/",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-university-of-montenegro-fth",
+   "naziv": "Факултет за туризам и хотелијерство",
+   "web": "https://www.ucg.ac.me/fth",
+   "stranica": 29,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.ucg.ac.me/skladiste/blog_10769/objava_53550/fajlovi/Uputstvo%20za%20pisanje%20seminarskog%20rada.pdf",
+     "naslov": "Uputstvo za pisanje seminarskog rada.pdf Preuzmi",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "e796afff3f4aa3c3957e51a73f2ae23e885cb969ddbcb6827feff2ffa58e3694"
+    },
+    {
+     "url": "https://www.ucg.ac.me/skladiste/blog_12659/objava_27120/fajlovi/08_GR_OTG%20Ukupno%20osvojeni%20bodovi%20i%20predlog%20ocjene%20nakon%20zavrsnog%20ispita.pdf",
+     "naslov": "08_GR_OTG Ukupno osvojeni bodovi i predlog ocjene nakon zavrsnog ispita.pdf Preuzmi",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "89a80c8e90dfe05f5442da36949bcefdb6648361742334117967f8661768e8a4"
+    },
+    {
+     "url": "https://www.ucg.ac.me/skladiste/blog_21958/objava_41060/fajlovi/ME%20pisanje%20i%20prezentovanje%20_%20smjernice.pdf",
+     "naslov": "ME pisanje i prezentovanje _ smjernice.pdf Preuzmi",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "d801e0afad31c94782d094c350015789b46bc45ef1a6b582056fca330d0cccc0"
+    }
+   ],
+   "izostavljeno": 1,
+   "stanje": "pravila"
+  },
+  {
+   "id": "me-university-of-montenegro-folia",
+   "naziv": "Филолошки факултет",
+   "web": "https://www.folia.ucg.ac.me/",
+   "stranica": 4,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-university-of-montenegro-gea",
+   "naziv": "Филозофски факултет",
+   "web": "https://www.gea.ucg.ac.me/",
+   "stranica": 3,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-university-of-montenegro-gnp",
+   "naziv": "Грађевински факултет",
+   "web": "https://www.gnp.ucg.ac.me/",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-university-of-montenegro-mf",
+   "naziv": "Машински факултет",
+   "web": "https://www.ucg.ac.me/mf",
+   "stranica": 29,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.ucg.ac.me/skladiste/blog_10769/objava_53550/fajlovi/Uputstvo%20za%20pisanje%20seminarskog%20rada.pdf",
+     "naslov": "Uputstvo za pisanje seminarskog rada.pdf Preuzmi",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "e796afff3f4aa3c3957e51a73f2ae23e885cb969ddbcb6827feff2ffa58e3694"
+    },
+    {
+     "url": "https://www.ucg.ac.me/skladiste/blog_12659/objava_27120/fajlovi/08_GR_OTG%20Ukupno%20osvojeni%20bodovi%20i%20predlog%20ocjene%20nakon%20zavrsnog%20ispita.pdf",
+     "naslov": "08_GR_OTG Ukupno osvojeni bodovi i predlog ocjene nakon zavrsnog ispita.pdf Preuzmi",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "89a80c8e90dfe05f5442da36949bcefdb6648361742334117967f8661768e8a4"
+    },
+    {
+     "url": "https://www.ucg.ac.me/skladiste/blog_21958/objava_41060/fajlovi/ME%20pisanje%20i%20prezentovanje%20_%20smjernice.pdf",
+     "naslov": "ME pisanje i prezentovanje _ smjernice.pdf Preuzmi",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "d801e0afad31c94782d094c350015789b46bc45ef1a6b582056fca330d0cccc0"
+    }
+   ],
+   "izostavljeno": 1,
+   "stanje": "pravila"
+  },
+  {
+   "id": "me-university-of-montenegro-biocan",
+   "naziv": "Медицински факултет",
+   "web": "https://biocan.ucg.ac.me/",
+   "stranica": 3,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-university-of-montenegro-mtf",
+   "naziv": "Металуршко-технолошки факултет",
+   "web": "https://www.ucg.ac.me/mtf",
+   "stranica": 28,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.ucg.ac.me/skladiste/blog_10769/objava_53550/fajlovi/Uputstvo%20za%20pisanje%20seminarskog%20rada.pdf",
+     "naslov": "Uputstvo za pisanje seminarskog rada.pdf Preuzmi",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "e796afff3f4aa3c3957e51a73f2ae23e885cb969ddbcb6827feff2ffa58e3694"
+    },
+    {
+     "url": "https://www.ucg.ac.me/skladiste/blog_12659/objava_27120/fajlovi/08_GR_OTG%20Ukupno%20osvojeni%20bodovi%20i%20predlog%20ocjene%20nakon%20zavrsnog%20ispita.pdf",
+     "naslov": "08_GR_OTG Ukupno osvojeni bodovi i predlog ocjene nakon zavrsnog ispita.pdf Preuzmi",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "89a80c8e90dfe05f5442da36949bcefdb6648361742334117967f8661768e8a4"
+    }
+   ],
+   "izostavljeno": 1,
+   "stanje": "pravila"
+  },
+  {
+   "id": "me-univerzitet-crne-gore-muzicka-akademija",
+   "naziv": "Музичка академија",
+   "web": "https://www.ucg.ac.me/mak",
    "stranica": 24,
    "zapreka": null,
    "dokumenti": [
     {
-     "url": "https://fm-hn.com/wp-content/uploads/2018/10/FMHN-Opšte-uputstvo-za-pisanje-seminarskog-rada.docx",
-     "naslov": "FMHN Opšte uputstvo za pisanje seminarskog rada",
-     "format": null,
-     "oblik": [],
-     "godine": [],
-     "sha256": null,
-     "zapreka": "HTTP 404"
-    },
-    {
-     "url": "https://fm-hn.com/wp-content/uploads/2018/10/UPUTSTVA-ZA-PISANJE-ZAVRSNOG-SPECIJALISTICKOG-I-MAGISTARSKOG-RADA-1.pdf",
-     "naslov": "UPUTSTVA ZA PISANJE ZAVRSNOG, SPECIJALISTICKOG I MAGISTARSKOG RADA",
+     "url": "https://www.ucg.ac.me/skladiste/blog_10769/objava_53550/fajlovi/Uputstvo%20za%20pisanje%20seminarskog%20rada.pdf",
+     "naslov": "Uputstvo za pisanje seminarskog rada.pdf Preuzmi",
      "format": "pdf",
      "oblik": [
       "font",
       "velicina",
       "prored",
-      "margine",
       "citiranje",
       "opseg"
      ],
      "godine": [],
-     "sha256": "160ccc07edb9efde768a74aed65c1668e221dac4c80f5f6ee57354eba1ae83de"
+     "sha256": "e796afff3f4aa3c3957e51a73f2ae23e885cb969ddbcb6827feff2ffa58e3694"
     },
     {
-     "url": "https://fm-hn.com/wp-content/uploads/2023/09/FMHN-38-Pravila-o-organizovanju-i-izvodjenju-master-studijskog-programa-FMHN.pdf",
-     "naslov": "FMHN 38 &#8211; Pravila o organizovanju i izvodjenju master studijskog programa FMHN",
-     "format": "pdf",
-     "oblik": [
-      "font",
-      "velicina",
-      "prored",
-      "margine",
-      "opseg"
-     ],
-     "godine": [],
-     "sha256": "73ce901c1428bcb242d74a20877e37446ffb434a08ca3cf1c14764a63d0f972c"
-    },
-    {
-     "url": "https://fm-hn.com/wp-content/uploads/2019/05/FMHN-29-Pravilnik-o-master-akademskim-studijama-2018.pdf",
-     "naslov": "FMHN 29 &#8211; Pravilnik o master akademskim studijama 2018",
+     "url": "https://www.ucg.ac.me/skladiste/blog_12659/objava_27120/fajlovi/08_GR_OTG%20Ukupno%20osvojeni%20bodovi%20i%20predlog%20ocjene%20nakon%20zavrsnog%20ispita.pdf",
+     "naslov": "08_GR_OTG Ukupno osvojeni bodovi i predlog ocjene nakon zavrsnog ispita.pdf Preuzmi",
      "format": "pdf",
      "oblik": [],
      "godine": [],
-     "sha256": "867dcfe8992b467a43631cd0dc39bceb9a4c21e1b3d0de29beac6a442c2d8a3c",
-     "sken": true
+     "sha256": "89a80c8e90dfe05f5442da36949bcefdb6648361742334117967f8661768e8a4"
     }
    ],
+   "izostavljeno": 1,
    "stanje": "pravila"
   },
   {
-   "id": "me-fakultet-za-menadzment-herceg-novi-elearn",
-   "naziv": "elearn - Fakultet za menadžment Herceg Novi: Log in to the site",
-   "web": "https://elearn.fm-hn.com/",
+   "id": "me-university-of-montenegro-dl",
+   "naziv": "Поморски факултет Котор",
+   "web": "https://dl.ucg.ac.me/",
    "stranica": 1,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
   },
   {
-   "id": "me-adriatic-university-bar-sve",
-   "naziv": "Adriatic University Bar",
-   "web": "https://www.univerzitetadriatik.com/",
-   "stranica": 1,
-   "zapreka": "stranica se slaže tek u pregledniku",
+   "id": "me-university-of-montenegro-enemlos",
+   "naziv": "Правни факултет",
+   "web": "https://www.enemlos.ucg.ac.me/",
+   "stranica": 3,
+   "zapreka": null,
    "dokumenti": [],
-   "stanje": "nedostupno"
+   "stanje": "ništa"
   },
   {
-   "id": "me-fakultet-za-mediteranske-poslovne-studije-sve",
-   "naziv": "Fakultet za Mediteranske Poslovne Studije",
-   "web": "http://www.fms-tivat.me/",
+   "id": "me-university-of-montenegro-digitalniherbarijum",
+   "naziv": "Природно-математички факултет",
+   "web": "https://digitalniherbarijum.ucg.ac.me/",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-univerzitet-crne-gore-centar-za-interdisciplinarne-studije",
+   "naziv": "Центар за интердисциплинарне студије",
+   "web": "https://www.ucg.ac.me/cis",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.ucg.ac.me/skladiste/blog_10769/objava_53550/fajlovi/Uputstvo%20za%20pisanje%20seminarskog%20rada.pdf",
+     "naslov": "Uputstvo za pisanje seminarskog rada.pdf Preuzmi",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "e796afff3f4aa3c3957e51a73f2ae23e885cb969ddbcb6827feff2ffa58e3694"
+    },
+    {
+     "url": "https://www.ucg.ac.me/skladiste/blog_12659/objava_27120/fajlovi/08_GR_OTG%20Ukupno%20osvojeni%20bodovi%20i%20predlog%20ocjene%20nakon%20zavrsnog%20ispita.pdf",
+     "naslov": "08_GR_OTG Ukupno osvojeni bodovi i predlog ocjene nakon zavrsnog ispita.pdf Preuzmi",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "89a80c8e90dfe05f5442da36949bcefdb6648361742334117967f8661768e8a4"
+    }
+   ],
+   "izostavljeno": 1,
+   "stanje": "pravila"
+  },
+  {
+   "id": "me-fakultet-za-internacionalni-menadzment-u",
+   "naziv": "Факултет за интернационални менаџмент у туризму и хотелијерству – ХЕЦ",
+   "web": "https://hecfakultet.com/me/",
+   "stranica": 11,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://hecfakultet.com/images/nova-dokumenta/pravila-studiranja-na-master-studijama.pdf",
+     "naslov": "Pravila studiranja na Master studijama",
+     "format": "pdf",
+     "oblik": [
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "9bf82ca0d2a3d3fd23464e112c542b0ca7da9e6f07e372f8529283d06b0701b7"
+    }
+   ],
+   "stanje": "dokument bez pravila oblikovanja"
+  },
+  {
+   "id": "me-fakultet-za-crnogorski-jezik-i-knjizevno",
+   "naziv": "Факултет за црногорски језик и књижевност",
+   "web": "https://fcjk.ac.me/",
    "stranica": 17,
    "zapreka": null,
    "dokumenti": [
     {
-     "url": "https://fms-tivat.me/download/Pravilnik_specijalisticki_rad.pdf",
-     "naslov": "OVDJE",
+     "url": "https://fcjk.ac.me/wp-content/uploads/2024/03/Pravila-studiranja-na-master-studijama-120-ECTS.pdf",
+     "naslov": "Pravila studiranja na master studijama FCJK 120 ECTS",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "a39584b54337d8883e4ea3192a1dc58b591a20365655c61a6ff9cdd8aca8733e",
+     "sken": true
+    },
+    {
+     "url": "https://fcjk.ac.me/wp-content/uploads/2024/03/Izmjene-i-dopune-Pravila-o-studiranju-na-master-studijama-FCJK-120-ECTS.pdf",
+     "naslov": "Izmjene i dopune Pravila o studiranju na master studijama FCJK 120 ECTS",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "d06361b7470dd9f1bd57e0ccf879ee871df9d39e1f09f2c0aba962a6727af5c6",
+     "sken": true
+    },
+    {
+     "url": "https://fcjk.ac.me/wp-content/uploads/2024/03/Pravilnik-o-radu-komsije-za-master-studije-FCJK.pdf",
+     "naslov": "Pravilnik o radu komsije za master studije FCJK",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "ab119c799e6670a3388d015699d1916f2b0b1c0be8e06786ce19249636975f08",
+     "sken": true
+    }
+   ],
+   "stanje": "sken"
+  },
+  {
+   "id": "me-faculty-for-state-and-european-studies-sve",
+   "naziv": "Факултет за државне и европске студије",
+   "web": "https://www.fdes.me/",
+   "stranica": 7,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.fdes.me/wp-content/uploads/2014/06/Pravilnik-o-magistarskom-radu1.pdf",
+     "naslov": "Pravilnik o magistarskom radu",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "82e57c39800bf2d7cbd85dcf91b6910e717bc3d1d049cf9949b667b6ca0061ff"
+    },
+    {
+     "url": "https://www.fdes.me/wp-content/uploads/2014/06/Pravilnik-o-diplomskom-radu1.pdf",
+     "naslov": "Pravilnik o diplomskom radu",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "8c6f3d8c8eb45efbcb82c672180bae5b957f6c434b36a68aeaf8edf99e10c707"
+    },
+    {
+     "url": "https://www.fdes.me/wp-content/uploads/2014/06/Pravilnik-o-magistarskom-radu.pdf",
+     "naslov": "Pravilnik o magistarskom radu",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "2d95edb227c1d9c0aefaf4bc25662eaf8feab7de5738fd2a4112ff618c45c011"
+    },
+    {
+     "url": "https://www.fdes.me/wp-content/uploads/2014/06/Pravilnik-o-diplomskom-radu.pdf",
+     "naslov": "Pravilnik o diplomskom radu",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "e5d2212aac7997fbaff6060e29c23fd4562b7726533165b9252191211f29082c"
+    },
+    {
+     "url": "https://www.fdes.me/wp-content/uploads/2014/06/Uputstvo-za-pisanje-seminarskih-radova.pdf",
+     "naslov": "Uputstvo za pisanje seminarskih radova",
      "format": "pdf",
      "oblik": [
       "font",
@@ -699,36 +1166,191 @@
       "opseg"
      ],
      "godine": [],
-     "sha256": "fd2cf4f43303e74962a682b83d1dde37394a21d1ddf76e0240f9d161491a7f19"
+     "sha256": "bf50bd75aac9e40b6e59982c5ff6781e024e51cade72140c1ef5ae75caef3390"
     },
     {
-     "url": "https://fms-tivat.me/wp-content/uploads/2025/04/3.1.UA-PRAVILA-DOKTORSKIH-STUDIJA-24-06-2019.pdf",
-     "naslov": "3.1.UA-PRAVILA-DOKTORSKIH-STUDIJA-24-06-2019",
+     "url": "https://www.fdes.me/wp-content/uploads/2014/06/Pravilnik-o-upisu-i-organizovanju-master-studija.pdf",
+     "naslov": "Pravilnik o upisu i organizovanju master studija",
      "format": "pdf",
      "oblik": [
       "opseg"
      ],
      "godine": [],
-     "sha256": "143b25c371bd8d1817e38fbe52b687466687e8539baccdb12519aa609c4ef064"
-    },
-    {
-     "url": "https://fms-tivat.me/wp-content/uploads/2025/04/3.1.PRAVILA-STUDIRANJA-MASTER.pdf",
-     "naslov": "3.1.PRAVILA-STUDIRANJA-MASTER",
-     "format": "pdf",
-     "oblik": [],
-     "godine": [],
-     "sha256": "3a8736b081623bb8406af2fb3572feac87eeabe8da1bd7759e919fd3b204bedf",
-     "sken": true
+     "sha256": "34429d11f4cc2d152531a93257d2ab585196647e5befe67221f6a6c0e48baff9"
     }
    ],
-   "izostavljeno": 2,
    "stanje": "pravila"
   },
   {
-   "id": "me-fakultet-za-mediteranske-poslovne-studije-pfbar",
-   "naziv": "FAKULTET ZA POMORSTVO I TURIZAM BAR",
-   "web": "https://pfbar.me/",
-   "stranica": 9,
+   "id": "me-fakultet-za-poslovni-menadzment-u-baru-sve",
+   "naziv": "Факултет за пословни менаџмент Бар",
+   "web": "http://www.fpm.me/",
+   "stranica": 90,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.fpm.me/home/attachments/2629_Smjernice%20za%20izradu%20seminarskih%20radova%20PE.doc",
+     "naslov": "",
+     "format": "word",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "d4a1c0e14bff27ae9b07021f1507deee39b13ee3f9452c337d24e8e4a3c9211a"
+    },
+    {
+     "url": "https://www.fpm.me/home/attachments/539_PRAVILNIK%20O%20DIPLOMSKOM%20RADU.pdf",
+     "naslov": "",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "791a95e84924d51860409e816f3563cb37d2cc672cb272eb80ec7052467d17f9"
+    },
+    {
+     "url": "https://www.fpm.me/home/attachments/539_PRAVILNIK%20O%20MASTER%20RADU.pdf",
+     "naslov": "",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "fc78df0f29912e97ec95fe38815c074f2ec2fc593e63bd801ae26603be4bb9da"
+    },
+    {
+     "url": "https://www.fpm.me/home/attachments/539_PRAVILNIK%20O%20SPECIJALISTICKOM%20RADU.pdf",
+     "naslov": "",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "fbb9391da27c19619b6211187ee6ad4377c509ac0e8158fa93781386d012fd77"
+    },
+    {
+     "url": "https://www.fpm.me/home/attachments/3039_Uputstvo%20za%20izradu%20sem.%20rada.doc",
+     "naslov": "",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "d02159872608bbc9cbddb977f1982ce9cb8ae29989907fb13bdccefca52b02d2"
+    },
+    {
+     "url": "https://www.fpm.me/home/attachments/2807_2575_2357_Uputstvo%20za%20izradu%20sem.%20rada%20(4)%20(1).doc",
+     "naslov": "",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "d14cafa74ac8b892a838b9f8175a6ac9bdbe2b3cebdd47bd0a188359e5b20653"
+    },
+    {
+     "url": "https://www.fpm.me/home/attachments/2575_2357_Uputstvo%20za%20izradu%20sem.%20rada%20(4).doc",
+     "naslov": "",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "5d6b11753a4a19879daeca4228502619f099438d000a37040fdcabb725979702"
+    },
+    {
+     "url": "https://www.fpm.me/home/attachments/2357_Uputstvo%20za%20izradu%20sem.%20rada.doc",
+     "naslov": "",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "645549061ff996a2349103173bf4b851ae671ad9296320466e73278f5f073ab8"
+    },
+    {
+     "url": "https://www.fpm.me/home/attachments/2172_Smjernice%20za%20izradu%20seminarskih%20radovaUIKuMSP%20(1).doc",
+     "naslov": "",
+     "format": "word",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "e2b3a04ebc6bdd0f7ebe4f9fce885c3c51c1fb3bbd557e9f134b1436c02f0056"
+    },
+    {
+     "url": "https://www.fpm.me/home/attachments/2172_Smjernice%20za%20izradu%20seminarskih%20radovaUMSP%20(1).doc",
+     "naslov": "",
+     "format": "word",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "b2fbcf7402aae00ad9e099648c65715a0ba26f9db4a15bc56523407cfd9338b3"
+    },
+    {
+     "url": "https://www.fpm.me/home/attachments/539_PRIJAVA%20TEME%20MASTER%20RADA-OBRAZAC%20BR.10.docx",
+     "naslov": "",
+     "format": "word",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "37412a694f7fbf5e5e2742bd7c8548f7dbffd24459ca8fcf7d13c0c896b4fa34"
+    }
+   ],
+   "izostavljeno": 1,
+   "stanje": "pravila"
+  },
+  {
+   "id": "me-visoka-medicinska-skola-iceps",
+   "naziv": "Висока медицинска школа ИЦЕПС",
+   "web": "https://iceps.edu.me/",
+   "stranica": 16,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-fakulteta-slobodnih-umjetnosti-i-nauka",
+   "naziv": "Факултета слободних умјетности и наука",
+   "web": "https://flas.university/",
+   "stranica": 5,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"

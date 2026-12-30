@@ -2,10 +2,10 @@
 
 Stil: **Chicago bibliografski sustav s fusnotama (službene upute FMTU)** (token `chicago-notes`)
 Izvor: Upute za prijavu, izradu, predaju i obranu završnog rada na sveučilišnom prijediplomskom studiju (FMTU Opatija) (`fmtu-upute-zavrsni-2025`)
-Snapshot: `data/sources/fmtu/fmtu-upute-zavrsni-2025.pdf` (hash `700b66c3100a...`)
+Snapshot: `data/sources/fmtu/fmtu-upute-zavrsni-2025.txt` (hash `3fd023e7bc10...`)
 
 ## STYLE-PIN dokaz  [str. 11] (rule-text)
-Otvori PDF: `data/sources/fmtu/fmtu-upute-zavrsni-2025.pdf#page=11`
+Otvori PDF: `data/sources/fmtu/fmtu-upute-zavrsni-2025.txt#page=11`
 ```
 PIN     : izvor propisuje stil "chicago-notes" -> format ostaje obiteljski motor
 QUOTE   : bibliografske jedinice trebaju biti potpuno i ispravno iskazane (Chicago stil – Bibliografski   [grep: OK]

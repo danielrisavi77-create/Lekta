@@ -1,0 +1,301 @@
+JCB University of Science & Technology YMCA, Faridabad
+Department of Mechanical Engineering
+FORMAT TO BE USED FOR Preparation of M.Tech. Dissertation
+1. ARRANGEMENT OF CONTENTS:
+The sequence in which the Dissertation material should be arranged and bound should
+be as follows:
+1. Cover page
+2. Inner cover page
+3. Candidate’s Declaration
+4. Certificate of the supervisor
+5. Acknowledgement
+6. Abstract
+7. Table of contents
+8. List of tables
+9. List of figures/graphs
+10. List of photographs
+11. List of abbreviations
+12. Body of the thesis
+13. References
+14. Appendices
+15. List of publications out of thesis
+2. PAGE DIMENSION, TYPING AND BINDING SPECIFICATIONS
+a. The dimension of the thesis should be in A4 size
+b. The Thesis should be hard bound with cover page printed on it in specified
+format.
+c. Photographs, if necessary, should be suitably mounted on the same quality
+paper as the thesis.
+d. All the contents of thesis should be only on one side of the paper.
+e. The chapter numbers should be indicated in Roman.
+f. Three copies of the thesis in hard bound and soft copy stored on CD should be
+submitted in department. In case of candidate being supervised by more than
+one supervisor, appropriate number of additional copies must be submitted.
+g. The colour of the binding (in hard) would be Black. The cover should have
+the material indicated in the item ‘b’ above printed on it and should be written
+with golden ink.
+h. The general text shall be typed in the font style ‘Times New Roman’ and Font
+size 12. Use 1.5 spacing between the regular text and quotations.
+i. FONT
+REGULAR TEXT – Times Roman 12 pts. and normal print
+CHAPTER HEADING- Times Roman 15 pts., bold print and all capitals
+SECTION HEADINGS- Times Roman 12 pts., bold print and all capitals
+
+SUBSECTION HEADINGS – Times Roman 12 pts., bold print and leading
+capitals i.e. only first letter in each word should be in capital. Single line
+spacing should be used for typing the general text.
+j. The margins for the regular text should as follows:
+Front Side - LEFT = 1.50”, RIGHT = 1.00”, TOP = 1.00”, BOTTOM = 1.00”
+3. PREPARATION FORMAT
+3.1 Cover Page - A specimen copy of the cover page of thesis is given in
+Appendix-1.
+3.2 Inner Cover Page – It should be same as that of cover page.
+3.3 Candidate’s Declaration – A specimen copy of Declaration certificate is given
+in Appendix-2.
+3.4 Certificate of the supervisor – A specimen copy of Title page of certificate is
+given in Appendix-3. The certificate shall carry the supervisor’s signature and
+shall be followed by the Supervisor’s name, academic designation department
+etc.
+3.5 Acknowledgment – A specimen copy of Acknowledgement certificate is given
+in Appendix-4.
+3.6 Abstract – Abstract should be one or 2 pages synopsis of the thesis typed in
+one and a half line spacing, Font Style Times new Roman and Font Size 12. A
+specimen copy abstract of the thesis is given in Appendix-5.
+3.7 Table of contents – The table of contents should list all material following it as
+well as and material which precedes it. One and a half spacing should be
+adopted for typing the matter under this head. A specimen copy of the Table
+of Contents is given in Appendix-6.
+3.8 List of Tables – The list should use exactly the same captions as they appear
+above the tables in the text. One and a half spacing should be adopted for
+typing the matter under this head. A specimen copy of the list of Tables is
+given in Appendix-7.
+3.9 List of Figures – The list should use exactly the same captions as they appear
+below the figures in the text. One and a half spacing should be adopted for
+typing the matter under this head. A specimen copy of the List of Figures is
+given in Appendix-8.
+3.10 List of photographs –A specimen copy of the List of photographs is given in
+Appendix-9.
+3.11 Body of the thesis - The chapters may be broadly divided into 5 parts (i)
+Introductory chapter including over view of the concerned area and
+organization of the thesis (ii) Literature review (iii) Scope and objective,
+methodology of the thesis (iv) Chapters developing the main theme of the
+thesis work (v) Conclusion and future scope of work.
+The main text will be divided into several chapters and each chapter may be
+further divided into several divisions and sub-divisions.
+ The chapter title is the first-order heading. A chapter may be divided into
+section each of which has a section title (second-order heading). For example,
+
+in Chapter 3, the sections will be numbered 3.1, 3.2, etc. If at all possible do
+not further subdivide a section.
+ Use subsections (third-order headings) only if unavoidable. For instance, in
+section 3.2, the subsections will be numbered 3.2.1, 3.2.2, etc. Do not further
+subdivide beyond this point For example, subsection 3.2.2 may not be further
+divided into sub-subsections 3.2.2.1, 3.2.2.2 etc.
+ Tables and figures in a chapter should be placed in the immediate vicinity of
+the reference where they are cited.
+ Footnotes should be used sparingly. They should be typed single space and
+placed directly underneath in the very same page, which refers to the material
+they annotate.
+3.12 References – A specimen copy of Bibliography is given in Appendix-11.
+3.13 Appendices – A specimen copy of Appendices is given in Appendix-12.
+3.14 List of Publications out of thesis –A specimen copy of the list of publication
+out of thesis is given in Appendix-13.
+
+APPENDIX-1
+TITLE OF DISSERTATION
+<Font Size 18<>1.5 line spacing>
+A dissertation submitted in partial fulfilment of the requirements for the
+award of the degree of
+<Font Size 14><1.5 line spacing>
+MASTER OF TECHNOLOGY
+(MANUFACTURING TECHNOLOGY & AUTOMATION)
+<Font Size 16>
+to
+<Font Size 14 <>Italic>
+J.C. Bose University of Science & Technology, YMCA
+<Font Size 14<>Italic>
+by
+<Font Size 14 <>Italic>
+NAME OF THE CANDIDATE
+<Font Size 14>
+Roll No.
+Under the Supervision of
+<Font Size 14 <>Italic>
+NAME OF THE SUPERVISOR
+DESIGNATION OF SUPERVISOR
+<Font Size 14<>1.5 line spacing>
+logo
+Name of the Department
+J.C. Bose University of Science & Technology, YMCA
+Sector-6, Mathura Road, Faridabad, Haryana, India
+<Font Size 12><1.5 line spacing>
+MONTH, YEAR
+<Font Size 14, Bold>
+
+APPENDIX-2
+CANDIDATE’S DECLARATION
+<Font Style Times New Roman, size-16>
+Body Text
+<Font Style Times New Roman, font size 12>
+I hereby declare that this dissertation entitled <TITLE OF DISSERTATION>
+by
+<NAME OF STUDENT>, being submitted in fulfillment of the requirements for the
+Master of Technology in Mechanical Engineering (Manufacturing Technology &
+Automation) of J.C. Bose University of Science & Technology, YMCA, Faridabad,
+during the academic year ________, is a bonafide record of my original work carried
+out under guidance and supervision of NAME OF SUPERVISOR, DESIGNATION,
+DEPARTMENT and has not been presented elsewhere.
+I further declare that the dissertation does not contain any part of any work which
+has been submitted for the award of any degree either in this university or in any
+other university.
+(Name of Student)
+Roll No. _________
+
+APPENDIX-3
+CERTIFICATE OF THE SUPERVISOR
+<Font-Style Times New Roman, size – 16>
+<Font Style Times New Roman, Font size 12>
+This is to certify that this Dissertation entitled <TITLE OF DISSERTATION> <by
+NAME OF STUDENT>, submitted in fulfillment of the requirement for the Degree
+of Master of Technology in Mechanical Engineering of J.C. Bose University of
+Science & Technology, YMCA, Faridabad, during the academic year_______, is a
+bonafide record of work carried out under my guidance and supervision.
+I further declare that to the best of my knowledge, the dissertation does not contain
+any part of any work which has been submitted for the award of any degree either
+in this university or in any other university.
+(Signature of Supervisor)
+Name of Supervisor
+DESIGNATION
+Department of _________
+J.C. Bose University of Science & Technology, YMCA, Faridabad
+Dated:
+
+APPENDIX-4
+ACKNOWLEDGEMENT
+<Font Style Times New Roman, size-16>
+Body Text
+<Font Style Times New Roman, font size 12>
+I would like to express my sincere gratitude to my Supervisor <Name of
+Supervisor> / Joint Supervisor <Name of Joint Supervisor> for giving me the
+opportunity to work in this area. It would never be possible for me to take this
+dissertation to this level without his/her innovative ideas and his/her relentless
+support and encouragement.
+……….
+……….
+(Name of Student)
+Roll No. __________
+
+APPENDIX-5
+ABSTRACT
+<Font Style Times New Roman, size – 16 Bold>
+Body Text
+<Font Style Times New Roman, Font Size 12>
+
+Appendix-6
+TABLE OF CONTENTS
+<Font Style Times New Roman, size -16 Bold>
+Candidate’s Declaration i.
+Certificate of the supervisor ii
+Acknowledgement iii
+Abstract iv
+Table of Contents v
+List of Tables vi
+List of Figures vii
+List of Photographs ix
+List of Abbreviations x
+Contents /Body of Thesis
+(Suggested format for chapters, which may be modified as per requirement)
+1. Introduction
+2. Overview of Area
+3. Literature Survey Review
+4. Motivation
+5. Problem Formulation
+6. Objectives of the Thesis
+7. Methodology
+8. Organization of the Thesis
+9. Development of Main Work
+10. Result and Discussions
+11. Conclusion and scope for future work
+
+APPENDIX-7
+LIST OF TABLES
+<Font Style Times New Roman, size -16 Bold>
+Table Page No
+Table 1.1 <Title of Table 1.1>
+Table1.2 <Title of Table 1.2>
+Table 2.1 <Title of Table 2.1>
+
+APPENDIX-8
+LIST OF FIGURES/GRAPHS
+<Font Style Times New Roman, size – 16 Bold>
+Figure Page No.
+Figure 1.1 <Title of Figure 1.1>
+Figure 2.1 <Title of Figure 2.1>
+……………
+……………
+
+APPENDIX-9
+LIST OF PHOTOGRAPHS
+<Font Style Times New Roman, size – 16 Bold>
+Photograph Page No.
+Photograph 1.1 <Title of Photograph 1.1>
+Photograph 2.1 <Title of Photograph 2.1>
+……………
+……………
+
+APPENDIX-10
+LIST OF ABBREVIATIONS
+<Font Style Times New Roman, size – 16 Bold>
+Symbol Description
+Symbol 1 <Details>
+……………
+……………
+
+APPENDIX-11
+REFERENCES
+<Font Style Times New Roman, size -16 Bold>
+[1] Faisal, M. N., Banwet, D. K., & Shankar, R. (2007). Quantification of risk
+mitigation environment of supply chains using graph theory and matrix
+methods. European Journal of Industrial Engineering, 1(1), 22-39.
+[2] Desale, S., Devdhar, S. V., & Patil, H. (2013). Implementation barriers for Six
+Sigma in construction. International Journal of Engineering Trends and
+Technology, 4(2), 175-185.
+
+APPENDIX 14
+APPENDICES
+<Font Style Times New Roman, size – 16 Bold>
+Body Text
+<Font Style Times New Roman, Font Size 12>
+
+APPENDIX-12
+APPENDICES
+<Font Style Times New Roman, size – 16 Bold>
+Body Text
+<Font Style Times New Roman, Font Size 12>
+
+APPENDIX-13
+LIST OF PUBLICATIONS OUT OF DISSERTATION
+<Font Style Times New Roman, size-16>
+Body Text
+<Font Style Times New Roman, font size 12>
+List of Published Papers
+Sl.
+No. Title of Paper Name of Journal
+where published No. Volume &
+Issue Year Pages
+1
+2
+3
+4
+List of Accepted Papers
+Sl.
+No. Title of Paper Name of Journal
+where accepted No. Volume &
+Issue Year
+1
+List of Communicated Papers
+Sl.
+No. Title of the Paper Name of
+Journal
+Present
+Status Year
+1

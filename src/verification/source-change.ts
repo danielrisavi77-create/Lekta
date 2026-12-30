@@ -50,7 +50,8 @@ export function planDegradations(
   for (const src of registry) {
     if (!freshHashBySourceId.has(src.id)) continue;
     const fresh = freshHashBySourceId.get(src.id) ?? null;
-    if (src.snapshotHash !== fresh) changed.add(src.id);
+    // Svjeze preuzet dokument usporeduje se s originalom, a ne s njegovim tekstom.
+    if ((src.original?.hash ?? src.snapshotHash) !== fresh) changed.add(src.id);
   }
 
   const out: RuleDegradation[] = [];

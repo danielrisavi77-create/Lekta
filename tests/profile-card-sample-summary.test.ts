@@ -10,6 +10,18 @@ it.each([true, false])('kartica ne duplicira primarnu analizu (nesiguran=%s)', (
   expect(!!host.querySelector('.ap-upozorenje')).toBe(nesiguran);
 });
 
+it('dok pravila stizu kartica ne tvrdi da su verificirana, a redaka ima jednako', () => {
+  const kartica = (pravilaStizu: boolean): HTMLElement => {
+    const host = document.createElement('div');
+    host.innerHTML = renderProfileCard({ naslov: 'FPZG', studij: 'Politologija', vrsta: 'Završni rad', citiranje: 'APA', akademskaGodina: '2025./2026.', statusKey: 'verified', statusLabel: 'Verificirano', nesiguran: false, pravilaStizu }, (s) => s);
+    return host;
+  };
+  const ceka = kartica(true);
+  expect(ceka.querySelector('.profile-status')?.textContent).toBe('● Dohvaćam pravila…');
+  expect(ceka.querySelector('.verified')).toBeNull();
+  expect(ceka.querySelectorAll('.ap-kartica *').length).toBe(kartica(false).querySelectorAll('.ap-kartica *').length);
+});
+
 /**
  * `sampleSummary` je izdvojen iz `app.ts` u `src/ui/profile-card.ts` (2026-09-26, ratchet u
  * `tests/ui-module-budget.test.ts`) bez promjene ponasanja. Ekvivalencija sa starom funkcijom iz

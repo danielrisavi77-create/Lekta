@@ -2,10 +2,10 @@
 
 Stil: **Autor-godina (službene upute Veleučilišta Marko Marulić u Kninu)** (token `veleknin`)
 Izvor: Upute za izradu i obranu završnog rada (Veleučilište Marko Marulić u Kninu) (`veleknin-upute-zavrsni-2020`)
-Snapshot: `data/sources/veleknin/veleknin.pdf` (hash `e383dfbd3d6a...`)
+Snapshot: `data/sources/veleknin/veleknin.txt` (hash `223fb2dae988...`)
 
 ## knjiga  [str. 12] (worked-example)
-Otvori PDF: `data/sources/veleknin/veleknin.pdf#page=12`
+Otvori PDF: `data/sources/veleknin/veleknin.txt#page=12`
 ```
 TEMPLATE: {authors} ({year}): {title}. {publisher}, {place}.
 QUOTE   : Rupić, V. (2009): Zaštita zdravlja domaćih životinja 1. Unutrašnje i kirurške bolesti i zahvati.   [grep: OK]
@@ -16,7 +16,7 @@ NAPOMENA: Cijeli primjer (spojena dva retka), sekcija 6.2 'Knjige - jedan autor'
 ```
 
 ## mrezni  [str. 14] (worked-example)
-Otvori PDF: `data/sources/veleknin/veleknin.pdf#page=14`
+Otvori PDF: `data/sources/veleknin/veleknin.txt#page=14`
 ```
 TEMPLATE: {authors} ({year}): {title}. Dostupno na: {url} (pristupljeno {accessed}).
 QUOTE   : Wood, B. J. B., Holzapfel, W. H. (1995): Genera of lactic acid bacteria. Dostupno na:   [grep: OK]
@@ -27,7 +27,7 @@ NAPOMENA: Cijeli primjer (spojena tri retka), sekcija 'Mrezni izvori': Wood, B. 
 ```
 
 ## clanak  [str. 12] (derived)
-Otvori PDF: `data/sources/veleknin/veleknin.pdf#page=12`
+Otvori PDF: `data/sources/veleknin/veleknin.txt#page=12`
 ```
 TEMPLATE: {authors} ({year}): {title}. {container}[[, {volume}]][[({issue})]][[: {pages}]].
 QUOTE   : U popisu literature navode se svi izvori (knjige, znanstveni i stručni članci, pravilnici i ostalo)   [grep: OK]
@@ -36,7 +36,7 @@ NAPOMENA: Sekcija 6.2 popis literature izricito imenuje 'znanstvene i strucne cl
 ```
 
 ## poglavlje  [str. 12] (derived)
-Otvori PDF: `data/sources/veleknin/veleknin.pdf#page=12`
+Otvori PDF: `data/sources/veleknin/veleknin.txt#page=12`
 ```
 TEMPLATE: {authors} ({year}): {title}. U: {editor} (ur.), {container}. {publisher}, {place}.
 QUOTE   : 6.2. Izrada popisa literature   [grep: OK]
@@ -45,7 +45,7 @@ NAPOMENA: Poglavlje u knjizi/zborniku nije prikazano u ekstrakciji (pada pod 'i 
 ```
 
 ## zavrsni  [str. 12] (derived)
-Otvori PDF: `data/sources/veleknin/veleknin.pdf#page=12`
+Otvori PDF: `data/sources/veleknin/veleknin.txt#page=12`
 ```
 TEMPLATE: {authors} ({year}): {title}. Završni rad. {institution}, {place}.
 QUOTE   : 6.2. Izrada popisa literature   [grep: OK]
@@ -54,7 +54,7 @@ NAPOMENA: Upute NE obraduju citiranje zavrsnih/diplomskih radova kao izvora (dok
 ```
 
 ## propis  [str. 12] (derived)
-Otvori PDF: `data/sources/veleknin/veleknin.pdf#page=12`
+Otvori PDF: `data/sources/veleknin/veleknin.txt#page=12`
 ```
 TEMPLATE: {title} ({year}): {container}[[, {issue}]].
 QUOTE   : U popisu literature navode se svi izvori (knjige, znanstveni i stručni članci, pravilnici i ostalo)   [grep: OK]

@@ -46,7 +46,7 @@ const rest = entries.filter((e) => !readyToVerify(e));
 const out = [];
 out.push(`# Verifikacijski dosje: ${profileId}`);
 out.push('');
-out.push('Covjek potvrdjuje, AI ne proglasava verified. Otvori PDF snapshot u konzoli (verification.html, gumb "Prikazi izvor") uz svako pravilo i provjeri vrijednost protiv citata na lokatoru.');
+out.push('Potvrdjuje agent. Otvori PDF snapshot u konzoli (verification.html, gumb "Prikazi izvor") uz svako pravilo i provjeri vrijednost protiv citata na lokatoru.');
 out.push('');
 out.push(`Ukupno pravila: ${entries.length}. Spremno za verifikaciju: ${ready.length}. Advisory/nepotpuno: ${rest.length}.`);
 out.push('');

@@ -173,14 +173,6 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
     },
     {
       "category": "citations",
-      "detail": "Nije moguće utvrditi: FPZG autor-godina: ručna završna provjera potrebna",
-      "earned": 0,
-      "max": 0,
-      "status": "unmeasurable",
-      "title": "Automatizacija citatnog stila",
-    },
-    {
-      "category": "citations",
       "detail": "Nisu pronađeni očito nepotpuni zapisi",
       "earned": 5,
       "max": 5,
@@ -261,7 +253,7 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
     },
     {
       "category": "elements",
-      "detail": "Informativno: ne ulazi u službenu ocjenu. 1 prazan odlomak (1%)",
+      "detail": "Informativno: ne ulazi u službenu ocjenu. 0 praznih odlomaka (0%)",
       "earned": 0,
       "max": 0,
       "status": "informational",
@@ -283,13 +275,6 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
       "severity": "info",
       "title": "Ručna završna provjera verificiranog profila",
       "where": "Službene upute",
-    },
-    {
-      "category": "citations",
-      "detail": "Za stil FPZG autor-godina citatnice i literaturu treba dodatno ručno pregledati.",
-      "severity": "info",
-      "title": "Odabrani citatni stil nije u potpunosti automatiziran",
-      "where": "Citatni profil",
     },
     {
       "category": "structure",
@@ -560,14 +545,6 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
     },
     {
       "category": "citations",
-      "detail": "Nije moguće utvrditi: FPZG autor-godina: ručna završna provjera potrebna",
-      "earned": 0,
-      "max": 0,
-      "status": "unmeasurable",
-      "title": "Automatizacija citatnog stila",
-    },
-    {
-      "category": "citations",
       "detail": "Nisu pronađeni očito nepotpuni zapisi",
       "earned": 5,
       "max": 5,
@@ -648,7 +625,7 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
     },
     {
       "category": "elements",
-      "detail": "Informativno: ne ulazi u službenu ocjenu. 1 prazan odlomak (1%)",
+      "detail": "Informativno: ne ulazi u službenu ocjenu. 0 praznih odlomaka (0%)",
       "earned": 0,
       "max": 0,
       "status": "informational",
@@ -670,13 +647,6 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
       "severity": "info",
       "title": "Ručna završna provjera verificiranog profila",
       "where": "Službene upute",
-    },
-    {
-      "category": "citations",
-      "detail": "Za stil FPZG autor-godina citatnice i literaturu treba dodatno ručno pregledati.",
-      "severity": "info",
-      "title": "Odabrani citatni stil nije u potpunosti automatiziran",
-      "where": "Citatni profil",
     },
     {
       "category": "structure",
@@ -947,14 +917,6 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
     },
     {
       "category": "citations",
-      "detail": "Nije moguće utvrditi: FPZG autor-godina: ručna završna provjera potrebna",
-      "earned": 0,
-      "max": 0,
-      "status": "unmeasurable",
-      "title": "Automatizacija citatnog stila",
-    },
-    {
-      "category": "citations",
       "detail": "Nisu pronađeni očito nepotpuni zapisi",
       "earned": 5,
       "max": 5,
@@ -1057,13 +1019,6 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
       "severity": "info",
       "title": "Ručna završna provjera verificiranog profila",
       "where": "Službene upute",
-    },
-    {
-      "category": "citations",
-      "detail": "Za stil FPZG autor-godina citatnice i literaturu treba dodatno ručno pregledati.",
-      "severity": "info",
-      "title": "Odabrani citatni stil nije u potpunosti automatiziran",
-      "where": "Citatni profil",
     },
     {
       "category": "structure",
@@ -1294,14 +1249,6 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
     },
     {
       "category": "citations",
-      "detail": "Nije moguće utvrditi: FPZG autor-godina: ručna završna provjera potrebna",
-      "earned": 0,
-      "max": 0,
-      "status": "unmeasurable",
-      "title": "Automatizacija citatnog stila",
-    },
-    {
-      "category": "citations",
       "detail": "Nisu pronađeni očito nepotpuni zapisi",
       "earned": 5,
       "max": 5,
@@ -1388,13 +1335,6 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
       "severity": "info",
       "title": "Ručna završna provjera verificiranog profila",
       "where": "Službene upute",
-    },
-    {
-      "category": "citations",
-      "detail": "Za stil FPZG autor-godina citatnice i literaturu treba dodatno ručno pregledati.",
-      "severity": "info",
-      "title": "Odabrani citatni stil nije u potpunosti automatiziran",
-      "where": "Citatni profil",
     },
     {
       "category": "structure",
@@ -1630,14 +1570,6 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
     },
     {
       "category": "citations",
-      "detail": "Nije moguće utvrditi: FPZG autor-godina: ručna završna provjera potrebna",
-      "earned": 0,
-      "max": 0,
-      "status": "unmeasurable",
-      "title": "Automatizacija citatnog stila",
-    },
-    {
-      "category": "citations",
       "detail": "Nije moguće utvrditi: Popis literature nije pronađen ili nema nijednog zapisa, pa potpunost zapisa nije izmjerena.",
       "earned": 0,
       "max": 0,
@@ -1732,13 +1664,6 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
       "severity": "info",
       "title": "Ručna završna provjera verificiranog profila",
       "where": "Službene upute",
-    },
-    {
-      "category": "citations",
-      "detail": "Za stil FPZG autor-godina citatnice i literaturu treba dodatno ručno pregledati.",
-      "severity": "info",
-      "title": "Odabrani citatni stil nije u potpunosti automatiziran",
-      "where": "Citatni profil",
     },
     {
       "category": "formatting",
@@ -2037,14 +1962,6 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
     },
     {
       "category": "citations",
-      "detail": "Nije moguće utvrditi: FPZG autor-godina: ručna završna provjera potrebna",
-      "earned": 0,
-      "max": 0,
-      "status": "unmeasurable",
-      "title": "Automatizacija citatnog stila",
-    },
-    {
-      "category": "citations",
       "detail": "Nisu pronađeni očito nepotpuni zapisi",
       "earned": 5,
       "max": 5,
@@ -2139,13 +2056,6 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
       "severity": "info",
       "title": "Ručna završna provjera verificiranog profila",
       "where": "Službene upute",
-    },
-    {
-      "category": "citations",
-      "detail": "Za stil FPZG autor-godina citatnice i literaturu treba dodatno ručno pregledati.",
-      "severity": "info",
-      "title": "Odabrani citatni stil nije u potpunosti automatiziran",
-      "where": "Citatni profil",
     },
     {
       "category": "structure",

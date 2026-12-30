@@ -1,0 +1,492 @@
+Leitfaden zum wissenschaftlichen Arbeiten
+(Kunstgeschichte)
+Inhalt
+1. VORWORT .................................................................................. 2
+2. WAS HEIßT WISSENSCHAFTLICHES ARBEITEN? ....................... 2
+3. VORGEHENSWEISE .................................................................... 2
+3.1. ENTWICKLUNG EINER FRAGESTELLUNG UND THESE .......................... 2
+3.2. LITERATURRECHERCHE.................................................................. 3
+3.3. EINFÜHRUNGSLITERATUR .............................................................. 4
+3.4. BILDRECHERCHE .......................................................................... 5
+4. REFERAT UND HAUSARBEIT ...................................................... 6
+4.1. BEISPIEL REFERAT .........................................................................7
+4.2. BEISPIEL HAUSARBEIT ................................................................... 8
+5. ZITIERREGELN ............................................................................ 9
+6. HINWEISE ZUR NUTZUNG VON TEXTGENERIERENDEN KI-
+SYSTEMEN………………………………………….……………………………...11
+
+Leitfaden zum wissenschaftlichen Arbeiten (Kunstgeschichte)
+2
+1. Vorwort
+Dieser Leitfaden soll Ihnen das gesamte Studium an der Hochschule für Bildende Künste Dresden
+hindurch als Hilfestellung dienen. Er bündelt die wichtigsten Informationen zum wissenschaftlichen
+Arbeiten, d. h. der Leitfaden bietet Orientierung für Ihre Referate und Ihre Hausarbeiten.
+2. Was heißt wissenschaftliches Arbeiten?
+Als ‚wissenschaftliches Arbeiten‘ wird hier eine Vorgehensweise bezeichnet, die sich den
+Gegenständen der Kunstgeschichte wissenschaftlich nähert. ‚Wissenschaftlich‘ meint dabei eine
+sachliche, kritische, reflektierte, differenzierte und argumentierende Herangehensweise sowie die
+Auswertung der Forschungsliteratur, ausgehend von einer spezifischen Fragestellung wie auch die
+Formulierung (und Überprüfung) einer These. Innerhalb der Kunstgeschichte kann dafür auf
+unterschiedliche Methoden zurückgegriffen und verschiedene Schwerpunkte gesetzt werden: Der
+Fokus kann etwa auf dem historischen, politischen oder gesellschaftlichen Kontext eines
+Kunstwerks liegen, auf dem verwendeten Material und seinen Eigenschaften, auf den
+Entstehungszusammenhängen oder auf der Rezeption.
+Wichtig ist es, diese Schwerpunkte differenziert zu behandeln und beispielsweise Herstellung und
+Rezeption eines Kunstwerks, Künstler*innenaussagen und kunsthistorische Interpretationen
+voneinander zu trennen. Zentral für eine wissenschaftliche Herangehensweise ist eine kritische
+Haltung gegenüber der Forschungsliteratur. Es gilt hier den historischen Kontext, die methodische
+Herangehensweise, das Erkenntnisinteresse und die Funktion von Aussagen und Texten zu
+beachten. Jede These muss mit Hilfe von Argumenten belegt werden. Argumentieren Sie
+Beschreibungen und mit der Forschungsliteratur.
+Ziel des wissenschaftlichen Arbeitens ist die Interpretation und Kontextualisierung eines
+Kunstwerks oder verschiedener Kunstwerke oder einer Werkgruppe. Hierfür wählen Sie eine oder
+mehrere Methoden und Theorien, deren Auswahl und Setzung von Ihnen argumentativ begründet
+werden müssen. Die Referate und Hausarbeiten sollen in einer möglichst sachlichen/neutralen
+Sprache verfasst sein. Fachterminologie soll genutzt werden. Unablässig ist die Verwendung von
+Fußnoten (siehe dazu Kapitel 5) damit Ihre Argumentation anhand der Forschungsliteratur
+nachvollziehbar ist.
+3. Vorgehensweise
+3.1. Entwicklung einer Fragestellung oder These
+Die Grundvoraussetzung für das wissenschaftliche Arbeiten ist die Erarbeitung einer Fragestellung
+oder einer These. Als These bezeichnet man eine Behauptung, auf die eine Argumentation folgt.
+Während eine Frage noch offen bleibt, stellt eine These bereits den Ausgangspunkt einer
+Argumentation dar. Das A und O des wissenschaftlichen Arbeitens ist die Eingrenzung der
+Forschungsliteratur und die Fokussierung auf eine präzise Fragestellung oder die Herausbildung
+einer These. Themen wie ‚Expressionismus‘ oder ‚Das Material der Kunst‘ sind für Referate und
+Hausarbeiten zu weit gefasst und führen zu Schwierigkeiten bei der Bearbeitung. Je präziser die
+Frage oder die These formuliert sind, desto einfacher fällt es, zu argumentieren.
+Eine These kann lauten:
+Die Aktion Flyerservice Hahn des Zentrums für Politische Schönheit von 2021 stellt eine produktive
+Form künstlerischen und politischen Protests dar.
+
+Leitfaden zum wissenschaftlichen Arbeiten (Kunstgeschichte)
+3
+oder:
+Das Motiv des Spiegels in Francesco Mazzolas Gemälde Selbstporträt im konvexen Spiegel (1523/24)
+repräsentiert ein neues Sehen in der Renaissance, das mit einer veränderten visuellen Kultur
+einhergeht.
+Zur Formulierung einer These könnten folgende Fragen hilfreich sein:
+ Was interessiert mich an diesem Kunstwerk? Was stört mich? Was finde ich schlüssig? Was
+verstehe ich nicht? Was irritiert mich?
+ Gibt es ähnliche Kunstwerke, die ich zum Vergleich heranziehen könnte? Oder handelt es
+sich um ein singuläres Phänomen?
+ Was für Literatur gibt es über das Kunstwerk? Stimme ich mit der Meinung im Text überein?
+ In welcher Tradition steht das Kunstwerk und welche ästhetischen Probleme werden darin
+verhandelt? Was weiß ich über den Herstellungsprozess und den
+Entstehungszusammenhang? Wie verhält es sich mit der Rezeption?
+ Ist das Kunstwerk noch in seinem Originalzustand erhalten? In welchem Zustand befindet es
+sich?
+ Wann und wo wurde das Werk zum ersten Mal ausgestellt? Welche Bedeutung hat die
+Ausstellung oder die Präsentation für das Kunstwerk?
+ Will ich über ein Werk/mehrere Werke oder über eine historische oder stilistische
+Entwicklung schreiben?
+ Interessiert mich der sozialgeschichtliche oder politische Bezug eines Kunstwerks?
+ In welchem Kontext ist mir das Werk begegnet?
+ In welchen Kontext würde ich das Werk einordnen?
+ Welchen Bezug hat das Werk zum Seminarthema?
+3.2. Literaturrecherche
+Für die Herausbildung einer Fragestellung oder einer These für ein Referat oder eine Hausarbeit
+müssen Sie auf Forschungsliteratur aufbauen und diese in Hinblick auf Ihr Thema auswerten.
+Bei der Recherche können Sie auf nationale und internationale Zusammenschlüsse
+(kunstgeschichtlicher) Bibliotheken zurückgreifen. Für den deutschen Raum gibt es den Kubikat und
+den Karlsruher Virtuellen Katalog, für den internationalen Raum den Art Discovery Group
+Catalogue. Falls Sie dort Titel finden, die in den Dresdner Bibliotheken (u. a. HfBK, SKD und SLUB)
+nicht vorhanden sind, können diese über die SLUB per Fernleihe bestellt werden, nachdem Sie sich
+dort als Nutzer*in registriert haben. Eine Fernleihe nimmt meist Zeit in Anspruch und sollte deshalb
+frühzeitig eingeleitet werden.
+Die Besonderheit des Kubikat ist, dass auch Aufsätze und Zeitschriftenartikel aufgelistet werden.
+Vor allem, wenn zu zeitgenössischen Künstler*innen noch keine umfassenden Bücher erschienen
+sind, ist die Recherche hier ganz besonders wichtig. Falls sich die Bücher und Zeitschriften, in denen
+die Artikel abgedruckt sind, in den hiesigen Bibliotheken (HfBK, SKD, SLUB) nicht finden lassen, gibt
+es im Kubikat die Möglichkeit, diese Aufsätze über einen (kostenpflichtigen)
+Dokumentenlieferdienst zu bestellen. Um nach Zeitschriften zu suchen, können Sie auch die
+Datenbanken ZDB und JSTOR konsultieren.
+Nachdem mithilfe einer Internetrecherche der OPACs (Online-Kataloge der Bibliotheken) wie
+Kubikat, KVK, usw. Literatur zu dem Thema gesichtet wurde, beginnt die Recherche in hiesigen
+Bibliotheken (HfBK Bibliothek, SKD, SLUB). Häufig sind die Bücher, Zeitschriften, usw. in den
+Bibliotheken nicht nur nach Kategorien wie ‚Monographie‘ oder ‚Kunstgeschichte‘ geordnet,
+sondern auch von thematisch naheliegenden Medien umgeben.
+
+Leitfaden zum wissenschaftlichen Arbeiten (Kunstgeschichte)
+4
+Tipps: Ein Blick nach links, rechts, oben und unten im Regal hilft häufig weiter. Auch das
+Schneeballprinzip – also ein Blick in die Literaturangaben der bereits konsultierten Bücher – hilft, um
+weitere wichtige Literatur ausfindig zu machen.
+Oft lohnt es sich, im Literaturverzeichnis von Büchern oder Aufsätzen nach weiteren Literaturtipps
+zu suchen. Dort können Sie den von der*m Verfasser*in zusammengefassten Forschungsstand
+ablesen. Zusätzlich können Nachschlagewerke konsultiert werden, in denen bestimmte
+Themenkomplexe bereits wissenschaftlich aufbereitet sind.
+Eine weitere wichtige Anlaufstelle sind außerdem die Semesterapparate in der HfBK-Bibliothek an
+der Güntzstraße: Ihre Dozierenden erstellen diese zu Beginn des Semesters. Die Semesterapparate
+versammeln die wichtigste Literatur zum Thema der jeweiligen Lehrveranstaltung. Sie können
+einfach in der Bibliothek danach fragen.
+Eine weitere Möglichkeit ist die Internetrecherche. Sie bietet sich an, um sich einen ersten
+Überblick über das zu bearbeitende Thema zu verschaffen. Dabei muss beachtet werden, dass viele
+Internetressourcen nicht als wissenschaftlich gelten (u. a. Wikipedia). Gleichzeitig gibt es immer
+mehr wissenschaftliche Texte, die im Internet publiziert werden oder dort frei zugänglich sind. Diese
+können als ordentliche Literatur verwendet werden. Achten sie darauf, ob sich die Inhalte der
+Internetseite an wissenschaftlichen Standards orientieren und sie bspw. von einer
+Forschungsinstitution betrieben wird. Weitere Anhaltspunkte für Seriosität sind Kriterien wie
+wissenschaftliches Niveau und Nachvollziehbarkeit, eine ideologische Indienstnahme von Inhalten
+oder aber formale Darstellung (Rechtschreibung, Zitation), die letzte Aktualisierung und die
+Einbettung in einen wissenschaftlichen Diskurs, wie beispielsweise eine wissenschaftliche Online-
+Zeitschrift. Eine Möglichkeit, diese Kriterien zu überprüfen, ist auch die Recherche zum*r Autor*in.
+Für ein überzeugendes Ergebnis sollten Sie für Ihre Referate und Hausarbeiten zwischen 10 und 20
+unterschiedliche Bücher/Aufsätze auswählen.
+3.3. Einführungsliteratur
+Um sich einen Überblick zu verschaffen oder bereits auf eine Literaturauswahl
+zurückzugreifen, empfiehlt sich der Blick in einführende Literatur. Dazu gehören vor allem Lexika
+und Überblickswerke.
+Zu Methoden der Kunstgeschichte und übergreifend
+ Brassat, Wolfgang/Kohle, Hubertus (Hrsg.): Methoden-Reader Kunstgeschichte. Texte zur
+Methodik und Geschichte der Kunstwissenschaft. Köln 2003.
+ Hackenschmidt, Sebastian/Rübel, Dietmar/Wagner, Monika (Hrsg.): Lexikon des
+künstlerischen Materials. Werkstoffe der modernen Kunst von Abfall bis Zinn. München
+2002.
+ Hatt, Michael/Klonk, Charlotte (Hrsg.): Art History. A Critical Introduction to its Methods.
+Manchester 2006.
+ Jordan, Stefan/Müller, Jürgen (Hrsg.): Reclam Lexikon Kunstwissenschaft. Hundert
+Grundbegriffe. Stuttgart 2002.
+ Juneja, Monica: Can Art History be Made Global? Meditations from the Periphery. Berlin
+2023.
+ Marek, Kristin/Schulz, Martin (Hrsg.): Kanon Kunstgeschichte: Einführung in Werke,
+Methoden und Epochen. 4 Bde. Paderborn 2015.
+ Partsch, Susanna: Einführung in das Studium der Kunstgeschichte. Stuttgart 2014
+
+Leitfaden zum wissenschaftlichen Arbeiten (Kunstgeschichte)
+5
+ Pfisterer, Ulrich (Hrsg.): Metzler-Lexikon Kunstwissenschaft: Ideen, Methoden, Begriffe.
+Stuttgart 2011.
+ Pfisterer, Ulrich: Kunstgeschichte zur Einführung. Hamburg 2020.
+ Robertson, Jean: The Concise History. A Global View, Prehistory to the Present. 2. Auflage.
+London 2025.
+ Turner, Jane (Hrsg.): The Dictionary of Art. New York 1996.
+ Geschichte der Kunst in 12 Bänden. Von der Antike bis zur Gegenwart. 2. Auflage. München
+2019.
+Für moderne und zeitgenössische Kunst
+ Butin, Hubertus (Hrsg.): DuMonts Begriffslexikon zur zeitgenössischen Kunst. Köln 2006.
+ Enwezor, Okwui/Gupta, Atreyee (Hrsg.): Postwar revisited: a global art history. London
+2025.
+ Kravagna, Christian: Transmoderne. Eine Kunstgeschichte des Kontakts. Berlin 2017.
+ Rebentisch, Juliane: Theorien der Gegenwartskunst. Zur Einführung. 5. Auflage. Hamburg
+2021.
+ Schafaff, Jörn/Schallenberg, Nina/Vogt, Tobias (Hrsg.): Kunst-Begriffe der Gegenwart: von
+Allegorie bis Zip. Köln 2013.
+ Wagner, Monika (Hrsg.): Moderne Kunst. Das Funkkolleg zum Verständnis der
+Gegenwartskunst. Reinbek bei Hamburg 1997.
+Für Kunst vor 1800
+ Alpers, Svetlana: Kunst als Beschreibung. Holländische Malerei des 17. Jahrhunderts. Köln
+1985.
+ Busch, Werner (Hrsg.): Funkkolleg Kunst: eine Geschichte der Kunst im Wandel ihrer
+Funktionen. München 1997.
+ Fleckner, Uwe/Warnke, Martin/Ziegler, Hendrik: Handbuch der politischen Ikonographie.
+München 2011.
+ Kirschbaum, Engelbert/Braunfels, Wolfgang (Hrsg.): Lexikon der christlichen Ikonographie.
+Darmstadt 2020.
+ Krüger, Klaus: Das Bild als Schleier des Unsichtbaren. Ästhetische Illusion in der Kunst der
+frühen Neuzeit in Italien. München 2001.
+ Warnke, Martin: Geschichte der deutschen Kunst, Bd. 2. Spätmittelalter und Frühe Neuzeit
+1400–1750. München 1999.
+Falls sich die Literaturrecherche zu schwierig gestaltet und die hier aufgezählten Möglichkeiten
+nicht weiterhelfen, konsultieren Sie bitte die Dozent*innen in der Sprechstunde. Gerade in den
+ersten Versuchen wissenschaftlichen Arbeitens können Gespräche und Hinweise ungemein hilfreich
+sein. Außerdem bietet die HfBK-Bibliothek eine Einzel-Recherchesprechstunde nach vorheriger
+Anmeldung per E-Mail an, um Ihnen bestmöglich zu helfen: bibliothek@hfbk-dresden.de
+3.4. Bildrecherche
+Die Recherche nach Abbildungen gehört zu den Grundlagen des wissenschaftlichen Arbeitens.
+Wichtig sind hierbei die Herkunft und die Qualität der Abbildungen. Zunächst sollten Sie die
+Bilddatenbank Prometheus konsultieren (über die hauseigenen Computer und Ihren Account bzw.
+sobald Sie im WLAN der HfBK vor Ort sind, ist der Zugriff online möglich)*. Dabei handelt es sich
+um eine Datenbank kunsthistorischer Institute, zu denen auch die HfBK gehört. Die Abbildungen
+dort haben den Vorteil, dass sie in der Regel in hoher Auflösung verfügbar sind und die jeweiligen
+Werkinformationen und die Herkunft der Bilder zitiert werden. Die Erfüllung dieser Kriterien kann
+bei der Bildersuche im Internet häufig nicht gewährleistet werden.
+
+Leitfaden zum wissenschaftlichen Arbeiten (Kunstgeschichte)
+6
+*Anmeldung Prometheus:
+Unter dem Punkt „Neuigkeiten“ klicken Sie am linken Rand der Website auf den Punkt
+„Registrieren“: Dort auf den Button „Kostenlos über Ihre Institution nutzen“ klicken und die leeren
+Felder ausfüllen. (Achtung: Für den Zugang unbedingt die Hochschul-E-Mailadresse verwenden!)
+Das Feld „Ich habe die Nutzungsbedingungen sorgfältig durchgelesen und stimme ihnen zu“ mit
+einem Häkchen versehen und zuletzt auf den Registrieren-Button klicken. Unter den Institutionen
+anschließend „Dresden, HfBK“ auswählen und bestätigen. Zuletzt auf die Aktivierung des Accounts
+durch den lokalen Administrator (Mirko Kühnel, IT HfBK, kuehnel@hfbk-dresden.de) warten. Bei
+Fragen können Sie sich an die Bildstelle der HfBK Dresden (bildstelle@hfbk-dresden.de) wenden.
+Sollten Sie die gewünschten Bilder nicht auf Prometheus finden, ist das Internet trotzdem als
+nächste Anlaufstelle zu empfehlen. Achten sie hier bitte darauf, dass es sich um das richtige Bild in
+bestmöglicher Qualität handelt (bspw. 300 dpi). Gerade bei Referaten sind verpixelte Bilder, die über
+den Beamer vergrößert an die Wand projiziert werden, unbedingt zu vermeiden. Eine weitere
+Möglichkeit ist die Zusammenarbeit mit der hauseigenen Bildstelle, die sich in der Bibliothek
+befindet. Dort können sie mithilfe von Vorlagen (Ausstellungskatalogen etc.) einen Scan in Auftrag
+geben. Bitte sprechen sie dafür die Mitarbeiter*innen vor Ort an, wenn Sie online nicht fündig
+geworden sind und eine Reproduktion aus einem Band brauchen.
+Schauen Sie sich darüber hinaus unbedingt die Online-Sammlungen der Museen an. Einige sehr
+reichhaltige sind bspw.:
+https://skd-online-collection.skd.museum/
+http://www.smb-digital.de/eMuseumPlus
+https://sammlung.staedelmuseum.de/de
+http://sammlung-online.museum-
+folkwang.de/eMP/eMuseumPlus?service=ExternalInterface&module=collection&moduleFunction=h
+ighlight&lang=de&viewType=simpleList
+https://www.rijksmuseum.nl/en/search
+https://collections.louvre.fr/en/
+http://digitallibrary.usc.edu/digital/collection/p15799coll4/search
+https://www.tate.org.uk/about-us/collection
+Ebenso einen Blick wert: https://artsandculture.google.com/
+4. Referat und Hausarbeit
+Von Ihnen wird im Laufe Ihres Studiums erwartet, dass Sie Referate halten und Hausarbeiten
+schreiben. In beiden Fällen geht es um die Vermittlung von strukturierten Inhalten für die
+Zuhörer*innen bzw. Leser*innen. Eine konkrete Fragestellung und These sowie eine stringente
+Argumentation sind die Voraussetzungen hierfür.
+Wichtig für beide Formate ist die Sprache: Eine wissenschaftliche Arbeit setzt ein konkretes und
+möglichst sachliches Sprechen und Schreiben voraus. D. h., die wissenschaftliche Sprache ist eine
+versuchsweise neutrale Sprache, darf aber auch gerade in der Beschreibung die Ästhetik des
+Kunstwerks aufgreifen und muss nicht technisch bleiben. Äußerungen wie „das Werk finde ich viel
+spannender als das andere“ sollten in einer wissenschaftlichen Arbeit nicht verwendet werden. Ihre
+Perspektive sollte beim Schreiben nicht zu subjektiv sein, sondern in ein möglichst objektives
+Schreiben überführt werden. Es geht nicht darum, Ihre spontane, noch nicht reflektierte Sichtweise
+auf die Dinge zu äußern, sondern, gestützt auf Ihre Beobachtungen sowie Literatur, Kunstwerke und
+andere Bilder mithilfe wissenschaftlicher Methoden zu untersuchen. Das bedeutet nicht, dass Sie
+keine eigene Meinung vertreten sollen: Es kommt aber darauf an, begründet zu argumentieren,
+
+Leitfaden zum wissenschaftlichen Arbeiten (Kunstgeschichte)
+7
+auch wenn Sie eine besonders affirmative oder kritische Haltung gegenüber einem Werk oder
+einer*m Künstler*in haben.
+Beispiel, wie eine solche Herangehensweise nicht aussehen sollte:
+Marcel Duchamps Pissoir ist ein Werk, das der Künstler nicht selbst hergestellt hat. Deshalb ist es
+kein Kunstwerk. Außerdem sind die Pissoire in der Toilette der HfBK eh viel schöner. Ich bin deshalb
+der Meinung, dass Duchamp kein Künstler ist.
+Beispiel, wie eine solche Herangehensweise aussehen könnte:
+Marcel Duchamps Fountain von 1917 gehört in die Kategorie der sogenannten ‚Ready-mades‘, ein
+Konzept, das der Künstler selbst entworfen hat. Bei den ‚Ready-mades‘ handelt es sich um
+industriell gefertigte Dinge, die aus ihrem ursprünglichen Funktionszusammenhang gelöst werden.
+Dadurch stellt Duchamp das traditionelle Bild von Künstler*innen infrage: Ist ein Objekt nur Kunst,
+wenn es von Künstler*innen handwerklich hergestellt wird? Oder hat sich die Rolle von
+Kunstschaffenden im Lauf des 20. Jahrhundert verändert?
+4.1. Beispiel Referat
+Für ein Referat ist eine klare Struktur wichtig, sodass die Zuhörenden Ihrem Vortrag folgen können.
+Es geht darum, Ihren Kommiliton*innen Wissen zu vermitteln, für das Sie zunächst Expert*in sind.
+Machen Sie sich für die Präsentation ausreichende Notizen und schreiben Sie anschließend einen
+ausformulierten, wissenschaftlichen Fließtext. D. h. unter anderem, dass auch in mündlicher Rede
+Zitate gekennzeichnet werden müssen („Amelia Jones, die in ihrer Monografie In Between Subjects:
+A Critical Genealogy of Queer Performance schreibt, dass Zitat [XY] Zitatende“ oder „Wie XY in
+seinem*ihrem Aufsatz XY betont, verändere sich der europäische Umgang mit kolonialer Raubkunst
+vielmehr aus Gründen des…“).
+Für die Zuhörenden ist es einfacher dem Referat zu folgen, wenn Sie nach einer kurzen Einleitung,
+Ihre zentrale These nennen. Die hierfür gesammelten Argumente bilden die Gliederung Ihres
+Referats, die Sie dann im Folgenden ausführen. Sie sollen in Referaten oder in Hausarbeiten nur so
+viele biografische Hintergründe oder Details der Künstler*innen nennen, wie es für Ihre
+Argumentation von Nutzen ist. Diese Informationen werden schnell zu ‚totem Wissen‘, das nichts
+mit Ihrem Argument zu tun hat. Sie müssen Künstler*innen und deren Werke nicht einleitend
+vorstellen – steigen Sie bitte direkt ins Thema ein. Alles, was nichts mit der These zu tun hat,
+brauchen Sie nicht.
+Das Referat sollte mit einem Fazit, Ausblick oder/und Fragen an die Zuhörenden abgeschlossen
+werden.
+Zu einem Referat gehört eine digitale Präsentation mit Abbildungen der Werke, über die Sie
+sprechen. Auch Zitate und zentrale Begriffe können Sie in die Folien einfügen. Achten Sie darauf,
+dass die Bilder mit korrekten Bildunterschriften versehen sind. Dazu gehört die Nennung der*s
+Künstler*in, des Werktitels, des Entstehungsjahres sowie der Materialien und Maße und der
+Aufbewahrungsort (z. B. Sammlung, Museum, Stadt). Am besten eignen sich für die Präsentation
+die Formate, die Sie als PDF speichern und im Seminarraum abrufen können. Wenn Sie in Ihrem
+Referat Bildvergleiche vornehmen, ordnen Sie die Bilder nebeneinander auf einer Folie an (=
+vergleichendes Sehen).
+Zusätzlich sollten Sie ein Thesenpapier mit den wichtigsten Argumenten Ihres Referats, ein oder
+zwei Abbildungen, den Abbildungsnachweisen und dem Literaturverzeichnis für Ihre
+Kommiliton*innen verfassen. Ein Thesenpapier sollte jedoch nicht den ganzen Vortrag
+zusammenfassen, sondern nur die zentralen Argumente und vor der Sitzung an alle verteilt werden.
+
+Leitfaden zum wissenschaftlichen Arbeiten (Kunstgeschichte)
+8
+4.2. Beispiel Hausarbeit
+Wie das Referat sollte eine Hausarbeit auch von einer übersichtlichen Gliederung ausgehen. Häufig
+baut die Hausarbeit auf dem Referatsthema und der gemeinsamen Diskussion auf und versucht, die
+Ergebnisse ausführlicher und systematisch darzustellen. Die Wahl des Themas und die Eingrenzung
+und Vertiefung durch eine gezielte Fragestellung oder These sollten Sie unbedingt mit Ihren
+Dozent*innen vorher absprechen.
+Das Thema muss in Zusammenhang mit dem Seminarthema stehen. In der Hausarbeit müssen Sie
+Kunstwerke sinnvoll beschreiben und zu Ergebnissen kommen, eine eigene These formulieren, Ihre
+Argumentation aufbauen und sich mit der Literatur kritisch auseinandersetzen. Sie müssen
+Formulierungen für Kunstwerke finden, eine Haltung entwickeln, Kunst, aber auch Literatur kritisch
+betrachten und einen stringenten Text mit Fußnoten schreiben.
+Fachbegriffe
+Fachbegriffe sollen verwendet werden, da sie eine Gruppe von Dingen und Werken definieren und
+somit zu ihrer präzisen Beschreibung und Bedeutung beitragen.
+Die Struktur einer Hausarbeit ist die folgende:
+Aufbau
+Eine wissenschaftliche Arbeit (in diesem Fall eine Hausarbeit) ist in drei Teile gegliedert: Einleitung,
+Hauptteil und Schluss. Es kommen noch Deckblatt, Inhaltsverzeichnis, Literaturverzeichnis,
+Abbildungsverzeichnis und die Eigenständigkeitserklärung hinzu.
+Deckblatt
+Das Deckblatt beinhaltet folgende Informationen: Titel der Hausarbeit; Titel und Dozent*in der
+Lehrveranstaltung, in der die Hausarbeit verfasst wird; Titel des*r Verfasser*in; Ihre E-mail-Adresse;
+Studienfach und Semesterzahl sowie die Matrikelnummer; HfBK Dresden; Abgabedatum.
+Inhaltsverzeichnis
+Das Inhaltsverzeichnis beginnt mit der Einleitung und enthält neben den einzelnen
+Kapitelüberschriften auch die Kategorien „Literaturverzeichnis“ und „Abbildungsverzeichnis“. Das
+Inhaltsverzeichnis bekommt (wie auch das Deckblatt) keine Seitenzahl und soll nicht mitgezählt
+werden: Erst die erste Seite der Einleitung/des Fließtexts soll mit „1“ beginnen. Die im
+Inhaltsverzeichnis aufgeführten Kapitel werden nur mit ihrem Seitenbeginn angegeben, nicht mit
+dem gesamten Seitenumfang.
+Einleitung
+In der Einleitung wird in das Thema eingeführt, die These und die Fragestellung genannt und der
+Aufbau der Arbeit kurz skizziert. Außerdem sollen Hinweise zum aktuellen Forschungsstand
+erfolgen.
+Hauptteil (für diesen Part sollten Sie eine Überschrift wählen, die die hier vorgenommene
+Argumentation rahmt)
+Im Hauptteil gehen Sie Ihren Fragen und der übergeordneten These nach. Dieser Teil wird in
+Unterkapitel gliedert. Für eine kunsthistorische Arbeit ist es von besonderer Relevanz, dass die zu
+diskutierenden Kunstwerke präzise beschrieben werden. Je nach Argumentationsstrang können
+dafür auch eigene Kapitel eröffnet werden. Die Beschreibung sollte jedoch nur einen Teil des
+Hauptteils ausmachen. Von den Beschreibungen ausgehend können Sie Ihre Argumentation
+entwickeln.
+
+Leitfaden zum wissenschaftlichen Arbeiten (Kunstgeschichte)
+9
+Schluss/Fazit
+Der Schluss fasst die Ergebnisse des Hauptteils kurz zusammen und bindet diese an die in der
+Einleitung aufgestellte These, die Sie nun entweder belegen oder widerlegen: beides ist möglich.
+Ganz zum Schluss können Sie einen Ausblick liefern oder einen das Thema erweiternden Diskurs
+ansprechen, der in dieser Arbeit keinen Platz findet, aber in einer anderen Arbeit produktiv sein
+könnte. Eine eigene Meinung ist, wenn sie wissenschaftlich argumentieren, auch möglich.
+Literaturverzeichnis
+Im Literaturverzeichnis ist die gesamte Literatur anzugeben, die für die Recherche konsultiert und
+gelesen (!) wurde. Literatur, die Sie nicht verwendet haben, kommt nicht ins Verzeichnis, da es sich
+nicht um eine allgemeine Bibliografie handelt. Bei Verwendung verschiedener Medien lohnt es sich,
+das Verzeichnis in Kategorien zu unterteilen (Literaturverzeichnis; Filmverzeichnis; Internetquellen
+usw.). Alle Literaturangaben werden alphabetisch nach den Nachnamen der
+Autor*innen/Herausgeber*innen oder ggf. nach den Titeln (im Falle von Ausstellungskatalogen)
+geordnet!
+Abbildungsteil und -verzeichnis
+Eine kunsthistorische Hausarbeit enthält in der Regel Abbildungen. Idealerweise sind so gut wie alle
+Werke, die in der Hausarbeit vorkommen, auch wenn sie nur kurz angesprochen werden, enthalten.
+Die einzelnen Abbildungen sollen nicht im Fließtext abgebildet werden, sondern in einem
+Abbildungsteil im Anhang zusammengefasst erscheinen. Die Abbildungen werden fortlaufend
+nummeriert mit „Abb. 1“, „Abb. 2“ usw. und erscheinen im Fließtext als einfacher Verweis in
+Klammern (Abb. 1).
+Im anschließenden Abbildungsverzeichnis werden die Abbildungen den jeweiligen Nummern
+zugeordnet und es wird die Herkunft der Abbildungen angegeben. Falls Sie Abbildungen aus
+Prometheus nutzen, soll nicht der Link, sondern die in Prometheus angegebene Herkunft (bspw. die
+genaue Publikation mit Seitenzahl) angegeben werden.
+Beim Verfassen einer wissenschaftlichen Arbeit, müssen die folgenden formalen Vorgaben
+beachtet werden:
+Formale Vorgaben:
+Schriftart: Eine gut leserliche Schrift, z. B. Arial oder Times New Roman
+Schriftgröße: 12 pt. (Times New Roman) / 11 pt. (Arial)
+Zeilenabstand: 1,5
+Korrekturrand rechts: 3 cm
+Nummerierung der Seiten ab der Einleitung, die als „S. 1“ gilt
+Eigennamen nicht kursiv und auch nicht in Anführungszeichen
+Werktitel kursiv setzten, nicht in Anführungszeichen
+Zur Textgestaltung allgemein: Wenn Sie den Inhalt des vorherigen Absatzes vom nächsten Teil
+abtrennen möchten, weil hier ein neuer Sinnabschnitt beginnt, setzen Sie einen Absatz, um den
+Fließtext zu gliedern. D. h. Sie machen dies nicht nach jedem Satz.
+5. Zitierregeln
+In einer wissenschaftlichen Arbeit müssen die Ursprünge ihres Wissens angegeben werden. Dafür
+gibt es verschiedene Möglichkeiten. Ziel ist es, eine eigene Argumentation mit Literaturangaben zu
+belegen oder ggf. die Sichtweise anderer Forscher*innen kritisch zu befragen. Die entsprechenden
+Angaben gehören in die Fußnoten und ins Literaturverzeichnis.
+
+Leitfaden zum wissenschaftlichen Arbeiten (Kunstgeschichte)
+10
+Es gibt verschiedene Möglichkeiten, auf Literatur und anderes Material zu verweisen. Übernehmen
+Sie Teile eines Textes nur sinngemäß, dann verwenden Sie die Abkürzung „Vgl.“ (Vergleiche).
+Beispielsweise lautete es dann „Vgl. London 2015, S. 28“. Sie müssen die genaue(n) Seitenzahl(en)
+angeben, nie aber die Zeile. Wenn Sie Inhalte paraphrasieren, d. h. in eigenen Worten die Gedanken
+anderer wiedergeben, müssen Sie unbedingt auch die Seitenzahl(en) angeben. Wichtig ist hierbei
+auch die Verwendung des Konjunktivs (Bspw.: Linda Nochlin schreibt in ihrem Text…, es sei eine
+Fehlannahme, dass …). Wenn Sie sinngemäß auf den Inhalt eines ganzen Buches oder Aufsatzes
+verweisen, fällt die Seitenangabe weg.
+Übernehmen Sie ganze Sätze, Satzabschnitte oder Wörter werden diese in Anführungszeichen
+gesetzt und die Literaturangabe mit Seitenzahl versehen. Kennzeichnen Sie die Meinungen anderer
+nicht, geben Sie diesen Inhalt unmittelbar als Ihren selbst erdachten aus. In diesem Fall handelt es
+sich um ein Plagiat, d. h. wissenschaftlichen Betrug mit entsprechenden Konsequenzen.
+Grundlegende Informationen zu Künstler*innen (Geburtsjahr, etc.) oder zu Werken (Format,
+Material, etc.) müssen Sie nicht belegen.
+Bsp. I: Ähnlich wie auch XY argumentiert, sollte das…1
+Bsp. II: Sie hätten, wie XY bemerkt, das Gemälde als „eine der wichtigsten Kunstformen überhaupt“2
+anerkannt.
+Wenn benutzte Literatur zum ersten Mal im Fließtext auftaucht, wird im Fußnotenbereich die
+komplette Angabe genannt (Bsp.: Musterperson, M.: Das kulturelle Kapital. Frankfurt am Main
+2009. S. 14.). Sobald Sie zum zweiten Mal aus eben diesem Text zitieren, sollte die Angabe verkürzt
+dargestellt werden (Bsp.: Musterperson 2009, S. 14.). Tritt der Fall auf, dass ein*e Autor*in im
+selben Jahr zwei Publikationen vorweist, können die Angaben in a) und b) unterteilt werden (Bsp.:
+Musterperson 2009a, S. 14.).
+„Ebd.“ (ebenda) verwenden, wenn Sie direkt hintereinander aus demselben Text und derselben
+Seite zitieren. Sollte nur die Seite abweichen, schreiben Sie: „Ebd., S. 9“.
+Jede Fußnote muss mit einem Punkt abschließen, da eine Fußnote als Satz gilt – also muss auch
+immer der Anfang großgeschrieben werden.
+Literaturverzeichnis
+Jegliche Literatur muss im Verzeichnis nach folgendem einheitlichen Schema dargestellt werden.
+Das Verzeichnis in Ihrer Hausarbeit muss alphabetisch geordnet sein.
+Monografien (Nachname, Vorname: Titel. Ort Jahr, Seite):
+Lange-Bernd, Petra: Animal Art. Präparierte Tiere in der Kunst 1850–2000. München 2009. S. 4.
+Werk mit früherem Veröffentlichungsdatum:
+Behne, Adolf: Der moderne Zweckbau (1923). Berlin 1964.
+Werk mit mehreren Auflagen:
+Do Mar Castro Varela, María/Dhawan, Nikita: Postkoloniale Theorie. Eine kritische Einführung. 3.
+Aufl. Bielefeld 2020.
+Werk mit mehreren Bänden:
+Ebel, Friedrich: Rechtsgeschichte. 2 Bde., Bd. 1: Antike und Mittelalter. Heidelberg 1998.
+1 Vgl. Mustermann, Max: ... . S. 12.
+2 Mustermann, Max: ... . S. 14.
+
+Leitfaden zum wissenschaftlichen Arbeiten (Kunstgeschichte)
+11
+Sammelbände:
+Benthien, Claudia/Wulf, Christoph (Hrsg.): Körperteile. Eine kulturelle Anatomie. Reinbek bei
+Hamburg 2001.
+Artikel aus Sammelbänden:
+Stephan, Inge: Das Haar der Frau. Motiv des Begehrens, Verschlingens und der Rettung. In:
+Benthien, Claudia/Wulf, Christoph (Hrsg.): Körperteile. Eine kulturelle Anatomie. Reinbek bei
+Hamburg 2001. S. 27–48, hier S. 28–31.
+Reihen:
+Rutschky, Michael: Foto mit Unterschrift. In: Naumann, Barbara (Hrsg.): Vom Doppelleben der
+Bilder (= Literatur und andere Künste, Bd. 23). München 1993. S. 51–66, hier S. 57.
+Rezensionen:
+Freund, Stephan: „Artikeltitel“. Rezension zu: Sierck, Michael: Festtag und Politik. Köln 1995. In:
+Deutsches Archiv für Erforschung des Mittelalters, Jg. 53 (1997). S. 312–313.
+Ausstellungskataloge:
+Möbel als Trophäe. Ausst.kat.: MAK – Museum für angewandte Kunst und Gegenwartskunst, Wien
+2009. Hg. von Sebastian Hackenschmidt, Nürnberg 2009.
+Zeitschriften:
+De Lauretis, Teresa: „Reading after Freud“. S. 6–19. In: Figurationen, Bd. 1 (März, 1999). S. 8.
+Online-Publikationen:
+Hubel, Achim: Überlegungen. In: kunsttexte.de, Nr. 2 (2012), http://... (letzter Zugriff am:
+12.09.2025).
+6. Hinweise zur Nutzung von KI-Systemen
+KI-Systeme sind Sprachmodelle. Ihre Ergebnisse entstehen durch Mustererkennung. Die vom
+System erzeugten Informationen werden aufgrund mathematischer Wahrscheinlichkeit generiert,
+d. h. sie neigen zur ‚Halluzination‘. Es gibt also das Risiko, dass logisch erscheinende Informationen
+und Sätze falsche Aussagen treffen. Informationen werden zumeist so verallgemeinert, dass
+Differenzierungen und Ambiguitäten verschwinden. Literaturnachweise sind zumeist nicht
+nachvollziehbar und können sogar ‚frei erfunden‘ sein. Daher benötigen Sie in jedem Fall bereits
+detailliertes Wissen und eine Informationskompetenz über Ihr Thema, um KI-generierte
+Informationen beurteilen zu können. Inhalte können zudem diskriminierend sein, weil die Systeme
+aus nicht geprüften oder veralteten Daten gespeist werden, die unzureichend divers oder sogar
+rassistisch geprägt sind.
+Inhalte, die mit Hilfe von KI entstehen, müssen deshalb immer kritisch geprüft werden. KI-Systeme
+sind bestenfalls Hilfsmittel und dürfen niemals als Autoren von Texten verwendet werden. Beim
+wissenschaftlichen Arbeiten werden das eigene Sehen, Kritik- und Urteilsfähigkeit sowie
+Differenzierung und das Arbeiten mit bzw. Aushalten von Komplexität geschult. Dies kann Ihnen die
+KI nicht abnehmen, aber die KI kann es leider verhindern. Sie ist ungeeignet für kritische
+Beschreibung von Kunstwerken und Thesenbildung, den Argumentationsaufbau, Faktenkontrolle
+und Quellenangaben.
+KI-Systeme können hingegen hilfreich sein, wenn es um die sprachliche Überarbeitung eines von
+Ihnen selbst verfassten Texts geht (vor allem für Studierende, deren erste Sprache nicht Deutsch
+
+Leitfaden zum wissenschaftlichen Arbeiten (Kunstgeschichte)
+12
+ist). Ebenso können sie ggf. beim Verständnis komplexer Texte und Theorien die eigene Lektüre
+unterstützen. Sie können Anregungen zur eigenen Recherche sowie zum Strukturieren der eigenen
+Gedanken geben und zur Vorbereitung von Analysen und Diskussionen. Unzulässig sind hingegen
+Plagiate und das eigene kritische Arbeiten durch KI-generierte Ergebnisse zu ersetzen.
+Informationen die mit KI-gestützten Textgenerierungswerkzeugen wie ChatGPT erzeugt werden,
+müssen als solche in den Fußnoten gekennzeichnet werden, mit dem Hinweis, wozu welches KI-
+System gebraucht wurde.
+z. B.1 Der vorangegangene Satz wurde mit Hilfe von ChatGPT korrigiert/formuliert und im Anschluss
+von mir kritisch mit folgender wissenschaftlicher Literatur geprüft: [korrekt zitierter
+Literaturhinweis].
+Bei Fragen zu Hausarbeiten und Referaten können Sie alle Dozierenden der Kunstgeschichte
+kontaktieren und eine Sprechstunde vereinbaren.

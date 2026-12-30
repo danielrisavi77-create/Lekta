@@ -1,0 +1,1140 @@
+{
+ "zemlja": "PT",
+ "inacica": 4,
+ "dokumenti": [
+  {
+   "id": "pt-atlantico-business-school-sve",
+   "naziv": "Atlântico Business School",
+   "url": "https://www.abs.pt/normas-e-formatacao-trabalhos-academicos/",
+   "naslov": "Atlântico Business School - Campus",
+   "sha256": "7e6d742e2593fe8c16fbb73986024c02e71f884e9ff906f3cb954408fe5544ea",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "trabalhos terão uma folha de rosto, onde deverão constar os seguintes elementos em letra Arial",
+     "mjesto": "odlomak 145",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "No corpo do texto, a letra será de tamanho 12",
+     "mjesto": "odlomak 153"
+    }
+   },
+   "sporno": {
+    "prored": [
+     {
+      "vrijednost": 1.5,
+      "citat": "Fonte: Arial, tamanho 12, espaçamento entre linhas 1,5",
+      "mjesto": "odlomak 126",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 1,
+      "citat": "– tamanho de letra de 8 pontos e espaçamento simples",
+      "mjesto": "odlomak 129",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "pt-instituto-politecnico-da-maia-sve",
+   "naziv": "Instituto Politécnico da Maia",
+   "url": "https://www.ipmaia.pt/pt/viver/estudante-instituicao/normas-teses",
+   "naslov": "Normas Gerais de Formatação das Teses",
+   "sha256": "0fd65fa9dabe4497d7331f612e0d14937cebbf68cb45b299e105ba4310a542ed",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "texto principal deve ser escrito com espaçamento 1,5 e com um tamanho de letra 12 pontos Times New Roman",
+     "mjesto": "odlomak 92"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "No corpo do texto, a letra será de tamanho 12",
+     "mjesto": "odlomak 164"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "o texto principal deve ser escrito com espaçamento 1,5",
+     "mjesto": "odlomak 92"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pt-instituto-politecnico-da-maia-sve",
+   "naziv": "Instituto Politécnico da Maia",
+   "url": "https://www.ipmaia.pt/pt/sobreoipmaia_/Documents/Regulamentos/Curso-Mestrado/CFDE/Regulamento%20da%20Disserta%C3%A7%C3%A3o%20do%20Curso%202%C2%BA%20ciclo%20Condi%C3%A7%C3%A3o%20F%C3%ADica%20no%20Desporto%20e%20Exercicio.pdf",
+   "naslov": "Regulamento da Dissertação do Curso 2º ciclo Condição Fíica no Desporto e Exercicio.pdf Regulamento da Dissertação do Curso 2º ciclo Condição Física no Desporto",
+   "sha256": "67d68b582ed77afdf9812a89ad25a59dfb97233fd163a677f8f2b607b66ad5c7",
+   "sken": true,
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "e Corpo do texto No corpo do texto, a letra será de tamanho 12",
+     "mjesto": "stranica 10"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "- Fonte: Times New Roman, tamanho 12pt, espaçamento entre linhas 1,5",
+     "mjesto": "stranica 5",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "Com exceção da folha de rosto, as restantes terão letra Times New Roman",
+      "mjesto": "stranica 10",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "trabalhos terão uma folha de rosto, onde deverão constar os seguintes elementos em letra Arial",
+      "mjesto": "stranica 9",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "pt-escola-universitaria-vasco-da-gama-sve",
+   "naziv": "Escola Universitária Vasco da Gama",
+   "url": "https://www.euvg.pt/wp-content/uploads/2026/01/Modelo-31C_P01_R2-25-Despacho-ACVG-EUVG_6-25-Extensao-prazo-entrega-dissertacao-MMIAC2_signed_signed.pdf",
+   "naslov": "- Despacho Conjunto (ACVG-EUVG) nº 06/2025 - Extensão Prazo Entrega Dissertação do Mestrado em Medicina Interna de Animais de Companhia da EUVG (2025/2026)",
+   "sha256": "a87b577d376648ae70973a96e6b50c7b9367e22c87135b362083e514ba875174",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "pt-universidade-do-algarve-fmcb",
+   "naziv": "Faculdade de Medicina e Ciências Biomédicas",
+   "url": "https://fmcb.ualg.pt/sites/default/files/inline-files/0010600114.pdf",
+   "naslov": "Regulamento do Programa de Doutoramento em Cancro (Programa Internacional) 0010600114.pdf",
+   "sha256": "15cc16a43b50dfef16e81566d69373c9c5e164bc2964e4c5eccddb15b249bfa0",
+   "pravila": {
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Deve utilizar-se um espaçamento entre linhas de 1,5",
+     "mjesto": "stranica 7"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "2.3 — Margens e espaços — As margens (superior, inferior e laterais) a observar são, em todas as páginas, de pelo menos 2,5 cm",
+     "mjesto": "stranica 7"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pt-universidade-de-lisboa-sve",
+   "naziv": "Universidade de Lisboa",
+   "url": "https://biblioteca.fmv.ulisboa.pt/documentos/outros-documentos/4-normas-de-formata%C3%A7%C3%A3o-e-de-reda%C3%A7%C3%A3o-de-teses-de-doutoramento-e-de-disserta%C3%A7%C3%B5es-de-mestrado-da-fmv-ulisboa/file",
+   "naslov": "pdf Normas de formatação e de redação de teses de doutoramento e de dissertações de mestrado da FMV-ULisboa",
+   "sha256": "b1b895ae5c81e4e85ee6a02ad484126f8eda27492782936e696a04e4bc8998f6",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "O texto deve utilizar a fonte ARIAL",
+     "mjesto": "stranica 3"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "O texto deve utilizar a fonte ARIAL 11 e o espaçamento entre linhas deverá ser de 1,5",
+     "mjesto": "stranica 3"
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 11,
+      "citat": "O texto deve utilizar a fonte ARIAL 11",
+      "mjesto": "stranica 3"
+     },
+     {
+      "vrijednost": 12,
+      "citat": "teses - disposição do texto nas várias áreas, tipo e tamanho de letra utilizada LOMBADA: Fonte: Trebuchet MS, Regular, 12",
+      "mjesto": "stranica 4"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pt-isla-sve",
+   "naziv": "ISLA Santarém - Instituto Politécnico",
+   "url": "https://www.islasantarem.pt/ficheiros/desp20_2026_REGULAMENTO%20DE%20RELATORIOS%20DISSERTACAO%20PROJETO%20E%20ESTAGIO_atualizado1_signed.pdf",
+   "naslov": "Regulamento de Relatórios de Estágio, Dissertação e Projeto de 2.º ciclo",
+   "sha256": "5b891d881f7391e25f159f58000c8c6d641ed271a07fbc95efba6d89f9ee0541",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "▪ O tipo de letra deve ser Times New Roman",
+     "mjesto": "stranica 20",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 10,
+     "citat": "com moderação) deverão ter espaçamento de 1, com o mesmo tipo de letra do texto, mas com 10 pontos",
+     "mjesto": "stranica 20"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "▪ O espaço entre linhas deve ser de 1,5",
+     "mjesto": "stranica 20",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 2,
+      "lijevo": 3,
+      "desno": 2
+     },
+     "citat": "▪ O relatório deve ser gravado em ficheiro (formato pdf) tamanho A4, frente e verso, e as margens de todo o trabalho devem ser: Superior 3 cm; Inferior 2 cm; Direita 2 cm; e Esquerda 3 cm",
+     "mjesto": "stranica 20"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pt-escola-superior-de-enfermagem-s-francisco-das-misericordias-sve",
+   "naziv": "Escola Superior de Enfermagem S. Francisco das Misericórdias",
+   "url": "https://esesfm.pt/wp-content/uploads/2026/10/normas_elaboracao_trabalhos_academicos_ESESFM.pdf",
+   "naslov": "normas_elaboração_trabalhos_académicos_ESESFM",
+   "sha256": "cc85b3d11d16fc37692660195a198cec44918cb7ded8dfb164328ffcef217fea",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Calibri"
+     ],
+     "citat": "à esquerda, espaço antes/depois: 0 pt ESESFM Lista/Quadro Listas e quadros de tópicos Calibri",
+     "mjesto": "stranica 18",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "6 pt ESESFM Corpo Texto Texto corrido Calibri 12 pt, justificado, avanço 1ª linha, espaçamento 1,5",
+     "mjesto": "stranica 18"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "Quadro 1 - Configuração de página Elemento Definição Margem superior 2,5 cm Margem inferior 2,5 cm Margem esquerda 3 cm Margem direita 2,5 cm",
+     "mjesto": "stranica 17"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pt-instituto-politecnico-de-coimbra-estesc",
+   "naziv": "ESTESC – Escola Superior de Tecnologia da Saúde de Coimbra",
+   "url": "https://www.estesc.ipc.pt/wp-content/uploads/2026/08/dissertacoes_relatorios_estagio_orientacoes.pdf",
+   "naslov": "Linhas orientadoras de formatação para Dissertações e Relatórios de Estágio de Mestrados",
+   "sha256": "4b7e23be40c3f91a6a8abd04f750bc9ebb4bdd6cfc1f8c78d4e98a2820dd43a1",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Calibri",
+      "Times New Roman"
+     ],
+     "citat": "▪ Tipo de letra (fonte): Times New Roman, Calibri ou Arial",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "▪ Tamanho (da fonte): 12",
+     "mjesto": "stranica 2"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "▪ Espaço entre linhas: 1,5",
+     "mjesto": "stranica 2"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pt-isla-instituto-politecnico-de-gestao-e-tecnologia-sve",
+   "naziv": "ISLA - Instituto Politécnico de Gestão e Tecnologia",
+   "url": "https://www.islagaia.pt/ficheiros/documentacao-institucional/Diversos/Template%20para%20os%20trabalhos%20finais%20dos%20Mestrados%20Dissertacoes%20ou%20Projetos%20Aplicados%20ou%20Relatorios%20de%20Estagio.docx",
+   "naslov": "Template para os trabalhos finais dos Mestrados (Dissertações ou Projetos Aplicados ou Relatórios de Estágio)",
+   "sha256": "6b3bab3637bcfcd7904c510acea7e90b0fab17ab66a5d060cf20364eed03a93a",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Tipo de Letra: \"Times New Roman",
+     "mjesto": "odlomak 49",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Tipo de Letra: \"Times New Roman\", 12",
+     "mjesto": "odlomak 49",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "Margens de página: superior: 2,5 cm; inferior: 2,5 cm; esquerda: 3,0 cm; direita: 3,0 cm",
+     "mjesto": "odlomak 52"
+    }
+   },
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Calibri"
+    ],
+    "velicina": 12,
+    "prored": 1.5,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 3,
+     "desno": 3
+    }
+   }
+  },
+  {
+   "id": "pt-universidade-aberta-sve",
+   "naziv": "Universidade Aberta",
+   "url": "https://portal.uab.pt/wp-content/uploads/2018/02/Normas_TesesDissertacoes.pdf",
+   "naslov": "Normas_TesesDissertacoes",
+   "sha256": "47ca25c69511aed4251f0f5702e787ad1fa4561c38b16eafd10d9bfc2396cf30",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "um dos seguintes tipos e tamanhos de letra:  no corpo do texto: Arial 12, Calibri 12, Times New Roman 12",
+     "mjesto": "stranica 7"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Espaçamento entre linhas – No corpo do texto deve utilizar-se um espaçamento entre linhas de 1,5",
+     "mjesto": "stranica 7"
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "letra – Deve manter-se um dos seguintes tipos e tamanhos de letra:  no corpo do texto: Arial",
+      "mjesto": "stranica 7"
+     },
+     {
+      "vrijednost": [
+       "Calibri"
+      ],
+      "citat": "Deve manter-se um dos seguintes tipos e tamanhos de letra:  no corpo do texto: Arial 12, Calibri",
+      "mjesto": "stranica 7"
+     },
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "um dos seguintes tipos e tamanhos de letra:  no corpo do texto: Arial 12, Calibri 12, Times New Roman",
+      "mjesto": "stranica 7"
+     }
+    ],
+    "margine": [
+     {
+      "vrijednost": {
+       "gore": 3,
+       "dolje": 3,
+       "lijevo": 3,
+       "desno": 3
+      },
+      "citat": "Margens – Devem observar-se as seguintes regras na definição das margens de todas as páginas dos trabalhos académicos: Margem superior e margem inferior: 3 cm",
+      "mjesto": "stranica 8"
+     },
+     {
+      "vrijednost": {
+       "gore": 3,
+       "dolje": 3,
+       "lijevo": 5,
+       "desno": 2
+      },
+      "citat": "seguintes regras na definição das margens de todas as páginas dos trabalhos académicos: Margem superior e margem inferior: 3 cm Margem direita: 2 cm Margem esquerda (lado da encadernação): 3, 5 cm",
+      "mjesto": "stranica 8"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pt-universidade-aberta-sve",
+   "naziv": "Universidade Aberta",
+   "url": "https://portal.uab.pt/dsd/wp-content/uploads/sites/19/2022/02/Normas-Teses-Dissertacoes_2022.pdf",
+   "naslov": "Normas para Apresentação de Dissertações e Teses",
+   "sha256": "f1796636dc3c8f2af5f37dab44f61ef8a27c499c8c6975d9bbfb3eb690d7bae2",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "no corpo do texto: Arial 12, Calibri 12, Times New Roman 12",
+     "mjesto": "stranica 8"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "g) Espaçamento entre linhas • no corpo do texto: 1,5",
+     "mjesto": "stranica 8"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3.5,
+      "desno": 2
+     },
+     "citat": "margem superior e margem inferior: 3 cm; • margem direita: 2 cm; • margem esquerda (lado da encadernação): 3,5 cm",
+     "mjesto": "stranica 8"
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "no corpo do texto: Arial",
+      "mjesto": "stranica 8"
+     },
+     {
+      "vrijednost": [
+       "Calibri"
+      ],
+      "citat": "no corpo do texto: Arial 12, Calibri",
+      "mjesto": "stranica 8"
+     },
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "no corpo do texto: Arial 12, Calibri 12, Times New Roman",
+      "mjesto": "stranica 8"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pt-u-porto-sve",
+   "naziv": "Universidade do Porto",
+   "url": "https://www.up.pt/fpceup/documents/472/Normas_de_funcionamento_da_Dissertacao_do_MPSIC_v2026-04-08.pdf",
+   "naslov": "Normas da dissertação",
+   "sha256": "dcc708ccbbd0d35dccbbf62100c48a66047165ec665fde9c549faf363c33883f",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Times New Roman"
+     ],
+     "citat": "- no tipo e tamanho da letra, devendo adotar-se letra Arial ou Times New Roman",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pt-u-porto-sve",
+   "naziv": "Universidade do Porto",
+   "url": "https://www.up.pt/fpceup/documents/325/Orientacoes-Tese-PDPSI.pdf",
+   "naslov": "Orientações Tese",
+   "sha256": "d26f9b6dd183b24b0b85aae3f7b1026dc98f543641526191e6e91b5aeaad1f59",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "O processamento de texto deve ser efetuado num tipo de letra de fácil leitura, em corpo 12",
+     "mjesto": "stranica 3"
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "Times New Roman",
+      "mjesto": "stranica 3",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "Times New Roman 12 ou 13, ou Arial",
+      "mjesto": "stranica 3",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "pt-u-porto-sve",
+   "naziv": "Universidade do Porto",
+   "url": "https://www.up.pt/fpceup/documents/323/Orientacoes-Tese-PDCE.pdf",
+   "naslov": "Orientações Tese",
+   "sha256": "5c06607ca8fc76ebf056f65c69de0afb8e5ef76afb499f3552efcc59858e7db3",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The text should be written in an easy-to-read font, size 12 (e.g., Times New Roman",
+     "mjesto": "stranica 7"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The text should be written in an easy-to-read font, size 12",
+     "mjesto": "stranica 7"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pt-u-porto-sve",
+   "naziv": "Universidade do Porto",
+   "url": "https://www.up.pt/fpceup/documents/321/Orientacoes-Dissertacao-MTP.pdf",
+   "naslov": "Orientações Dissertação",
+   "sha256": "5fa11851228cc4accf07d032679f321955f688b3d1e218956d9a61cdff26dba5",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Times New Roman"
+     ],
+     "citat": "o no tipo e tamanho da letra, devendo adotar-se letra Arial ou Times New Roman",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Deverá conter um espaçamento de 1.5 entrelinhamento e letra Arial ou Times New Roman de tamanho 12",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Deverá conter um espaçamento de 1.5",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pt-u-porto-sve",
+   "naziv": "Universidade do Porto",
+   "url": "https://www.up.pt/fpceup/documents/302/Orientacoes_para_a_elaboracao_da_Dissertacao_16abril2021.pdf",
+   "naslov": "Orientações Dissertação",
+   "sha256": "f14b1eeb6828e42790c3c0d88bca7a0e859aba5aba49c86b813ff84f4b0ee64d",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Processamento de texto deve ser efetuado num tipo de letra de fácil leitura, em corpo 11",
+     "mjesto": "stranica 4"
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Calibri"
+      ],
+      "citat": "Calibri",
+      "mjesto": "stranica 4",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "Calibri 11 ou 12, ou Arial",
+      "mjesto": "stranica 4",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "pt-u-porto-fba",
+   "naziv": "Faculty of Fine Arts",
+   "url": "https://sdi.fba.up.pt/biblioteca/investigacao-apoio/estrutura/formatacao-do-trabalho-academico/",
+   "naslov": "formatação do trabalho académico – Serviço de Documentação e Informação",
+   "sha256": "873b5fbed046a53e8a04bf6489850d0c11e121f4256b5a32fca316640ebf5db0",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "12 pt",
+     "mjesto": "odlomak 96",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Entrelinha 1,5",
+     "mjesto": "odlomak 98",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pt-universidade-do-minho-sve",
+   "naziv": "Universidade do Minho",
+   "url": "https://www.dps.uminho.pt/wp-content/uploads/2026/07/Template_Dissertacao_update-2026-_versao-2.docx",
+   "naslov": "Template_Dissertacao_update-2026 _versao 2",
+   "sha256": "fbb98ebe20a6c8a4cf0c43eaf8decf6e46bb53cfafc4ab1bf9fa4c36d21d5b77",
+   "pravila": {},
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "NewsGotT"
+    ],
+    "velicina": 12,
+    "prored": 1.5
+   }
+  },
+  {
+   "id": "pt-universidade-do-minho-sve",
+   "naziv": "Universidade do Minho",
+   "url": "https://www.dps.uminho.pt/wp-content/uploads/2026/04/Template_Dissertacao_update-2026.docx",
+   "naslov": "Template_Dissertacao_update 2026",
+   "sha256": "f9367ddaa15299261e227a1e94c02317373f17cc6984c599f1929193eac01fc0",
+   "pravila": {},
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "NewsGotT"
+    ],
+    "velicina": 12,
+    "prored": 1.5
+   }
+  },
+  {
+   "id": "pt-universidade-do-minho-sve",
+   "naziv": "Universidade do Minho",
+   "url": "https://www.dps.uminho.pt/wp-content/uploads/2026/04/ProjetPhD_Thesis-TemplateWord_eng.docx",
+   "naslov": "Template Word para o Projeto de Tese",
+   "sha256": "b6eb23e71e5b0945c885060a308602a151156d6fdcaf2cdadd693b1963bb88ce",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The font for the body text must be size 12",
+     "mjesto": "odlomak 21"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Line spacing must be 1.5",
+     "mjesto": "odlomak 23",
+     "nejasno": true
+    }
+   },
+   "sporno": {},
+   "izPredloska": null
+  },
+  {
+   "id": "pt-universidade-catolica-portuguesa-fd",
+   "naziv": "Católica | Lisbon School of Law",
+   "url": "https://fd.lisboa.ucp.pt/pt-pt/asset/10656/file",
+   "naslov": "Regulamento do Master of Transnational Law",
+   "sha256": "9cecc81e85f237b22fa618b4db3bcd79db821366fe789d3c2cfa7dbf548d1caf",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "do Master of Transnational Law 5 — A dissertação final de mestrado tem de ser escrita em Times New Roman",
+     "mjesto": "stranica 9",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "| WORK HOURS: 200 hours | ECTS CREDITS: 8 Unidades curriculares optativas: § Comparative Corporate Law TEACHING HOURS: 12",
+     "mjesto": "stranica 20",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "— A dissertação final de mestrado tem de ser escrita em Times New Roman, tamanho 12, com espaçamento de 1,5",
+     "mjesto": "stranica 9",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pt-escola-superior-de-enfermagem-de-sao-jose-de-cluny-sve",
+   "naziv": "Escola Superior de Enfermagem de São José de Cluny",
+   "url": "http://qualidade.esesjcluny.pt/alfresco/d/d/workspace/SpacesStore/745ea6db-5851-4cfd-b881-a979509a4c6c/Elabora%c3%a7%c3%a3o%20de%20Trabalhos%20Acad%c3%a9micos%20-%20s%c3%adntese%20de%20orienta%c3%a7%c3%b5es.pdf%20Vers%c3%a3o%201.2",
+   "naslov": "#comp-kniwgegu svg [data-color=\"1\"] {fill: #FFFFFF;}",
+   "sha256": "e5e2a4bdacecce6211df531bd64d03cab0a6c64e3ac901895d1bd45630792161",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Georgia"
+     ],
+     "citat": "podendo ser utilizados os seguintes estilos: Calibri, Arial, Lucida Sans Unicode ou Georgia",
+     "mjesto": "stranica 13",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "é utilizada a formatação correspondente ao corpo de texto – tamanho 12, justificado, espaçamento entre linhas 1,5",
+     "mjesto": "stranica 19"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2
+     },
+     "citat": "de impressão que deverá surgir com margens simétricas: Figura 1 - Medidas das margens Margem Medidas Esquerda 3,5 cm Direita 2 cm Superior e Inferior 2,5 cm",
+     "mjesto": "stranica 13"
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": "No que concerne ao tipo e tamanho de letra é utilizada a formatação correspondente ao corpo de texto – tamanho 12",
+      "mjesto": "stranica 19"
+     },
+     {
+      "vrijednost": 11,
+      "citat": "de três espaços do final da página) em fonte de letra diferente do corpo do texto, a tamanho 11",
+      "mjesto": "stranica 17"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pt-instituto-superior-tecnico-sve",
+   "naziv": "Instituto Superior Técnico",
+   "url": "http://graduacao.tecnico.ulisboa.pt/files/sites/54/guia-preparacao-dissertacao-13_14_2.pdf",
+   "naslov": "Guia de Preparação de Dissertação (PDF, 256KB) NOVO",
+   "sha256": "4b054eb70d92ab6d5d69ab595e32e4fbdf8c4746ec10f6aaa4894228c44be516",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "tipo de letra: Arial",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "espaçamento a 1,5",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pt-instituto-superior-tecnico-sve",
+   "naziv": "Instituto Superior Técnico",
+   "url": "https://posgraduacao.tecnico.ulisboa.pt/files/sites/29/normas-para-apresentacao-da-tese-rules-for-phd-thesis-1.pdf",
+   "naslov": "Normas para apresentação da tese",
+   "sha256": "3b14c1ba1f1e1c558ed31540e7d11531c6cc4497ab4e614196340aac79587209",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "pt-universidade-dos-acores-sve",
+   "naziv": "Universidade dos Açores",
+   "url": "https://uac.pt/sites/default/files/despacho_n.o_26-2025-_regulamento_competicao_academica_tres_minutos_de_tese_compressed.pdf",
+   "naslov": "3 MINUTOS DE TESE",
+   "sha256": "15c61fd9141a8adaa959b9ada82c6b1d82fefdee71d86aace8d37b1f2e315890",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "pt-instituto-politecnico-de-lisboa-escs",
+   "naziv": "Escola Superior de Comunicação Social",
+   "url": "https://www.escs.upl.pt/en/investigation/public-communication/submission-guidelines",
+   "naslov": "Submission Guidelines | Escola Superior de Comunicação Social",
+   "sha256": "fdc5fec194e59b92fb0520d3ae7d375c32481314e93fc1728448086de32f3f70",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Text: Justified, Times New Roman",
+     "mjesto": "odlomak 153"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Text: Justified, Times New Roman 12",
+     "mjesto": "odlomak 153"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Text: Justified, Times New Roman 12pt, line spacing 1.5",
+     "mjesto": "odlomak 153"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pt-instituto-politecnico-de-lisboa-estc",
+   "naziv": "Escola Superior de Teatro e Cinema",
+   "url": "https://www.estc.upl.pt/sites/default/files/2021-05/guia_trabalho_academico_ESTC_2021.pdf",
+   "naslov": "Consultar Guia para a redação de trabalhos académicos",
+   "sha256": "9c845083a6362fd4ec93354749ca63500c39a39907a80c728823b3787aeecb0c",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Corpo do texto O texto deve ter as seguintes caraterísticas: a) Tipo de letra/fonte - Times New Roman",
+     "mjesto": "stranica 5"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "b) Tamanho 12",
+     "mjesto": "stranica 5",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "prored": [
+     {
+      "vrijednost": 1.5,
+      "citat": "c) Espaçamento entre linhas - 1,5",
+      "mjesto": "stranica 5",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 1,
+      "citat": "c) Espaçamento - 1",
+      "mjesto": "stranica 6",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "pt-instituto-politecnico-de-lisboa-iscal",
+   "naziv": "Instituto Superior de Contabilidade e Administração de Lisboa",
+   "url": "https://www.iscal.upl.pt/images/documentos/manual_dissertacoes_trabalhos_academicos.pdf",
+   "naslov": "Manual para elaboração de dissertações",
+   "sha256": "20ce2ad603573be7a164a1823d8197be222317602368134d9e22effefdb49f98",
+   "pravila": {
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "11 O espaçamento entre linhas deverá ser de 1,5",
+     "mjesto": "stranica 14",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "Times New Roman",
+      "mjesto": "stranica 13",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Garamond"
+      ],
+      "citat": "Garamond",
+      "mjesto": "stranica 13",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "Arial",
+      "mjesto": "stranica 13",
+      "nejasno": true
+     }
+    ],
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": "Garamond, tamanho 12",
+      "mjesto": "stranica 13",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 11,
+      "citat": "Arial, tamanho 11",
+      "mjesto": "stranica 13",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "pt-instituto-superior-de-administracao-e-gestao-sve",
+   "naziv": "Instituto Superior de Administração e Gestão",
+   "url": "https://www.isag.pt/storage/files/normas-para-a-elaboracao-de-trabalhos-academicos-e-cientificos.pdf",
+   "naslov": "Normas para a Elaboração de Trabalhos Académicos e Científicos - Consultar documento",
+   "sha256": "9638ccd5986e6bbfb3cea4580addedd2c9271c15e77c422386be8fb1d0264500",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "1,5 lines Justified 6 pt before BODY OF THE WORK GENERAL TEXT OF THE DOCUMENT Lowercase Arial",
+     "mjesto": "stranica 60"
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "1,5 lines Justified 6 pt before BODY OF THE WORK GENERAL TEXT OF THE DOCUMENT Lowercase Arial 11",
+     "mjesto": "stranica 60"
+    },
+    "prored": {
+     "vrijednost": 2,
+     "citat": "bloco autónomo, com um avanço da margem esquerda de 0,5 (=1.27cm) em todas as linhas, com espaçamento duplo",
+     "mjesto": "stranica 25",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "Lowercase Automatic numbering at the end of the page Arial 10 p Simple Justified MARGINS Top and Bottom 2,5cm, Right and left: 3 cm",
+     "mjesto": "stranica 60"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pt-universidade-portucalense-sve",
+   "naziv": "Universidade Portucalense",
+   "url": "https://www.upt.pt/wp-content/uploads/2026/01/RE.GE_.011.4-Normas-para-a-Formatacao-de-Trabalhos-de-Projeto-Relatorios-e-Dissertacoes-de-Mestrado-e-de-Teses-de-Doutoramento-en.pdf",
+   "naslov": "RE.GE.011.4 – Normas para a Formatação de Trabalhos de Projeto, Relatórios e Dissertações de Mestrado, e de Teses de Doutoramento-en",
+   "sha256": "c3e56e75d2131788592b34cf3bea1658418e23518228f32e478807b81a14bc88",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Helvetica"
+     ],
+     "citat": "for footnotes, the recommended font is Helvetica",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Font type, colour, and size The recommended font is Helvetica Neue LT Light, size 11",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pt-universidade-portucalense-sve",
+   "naziv": "Universidade Portucalense",
+   "url": "https://www.upt.pt/wp-content/uploads/2022/03/NORMAS_UPT_formatacao_dissertacoes_teses-011.3_AssDig.pdf",
+   "naslov": "Normas para a Formatação de Trabalhos de Licenciatura, de Trabalhos de Projeto, Relatórios e Dissertações de Mestrado e de teses de Doutoramento",
+   "sha256": "acdbbb374e269df38d9f03e773f9e8ea4673728c9be9ee4a041f13a10b3d2cd1",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": " Tipo, cor e tamanho da letra – Recomenda-se o uso de letra tipo Arial",
+     "mjesto": "stranica 6",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "a cor deve ser o preto e o tamanho da letra deve ser 11",
+     "mjesto": "stranica 6"
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "RE.GE.011.3 7 1 cm em relação ao corpo do texto, devendo o seu espaçamento ser simples",
+     "mjesto": "stranica 8"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "- As margens devem ser as seguintes: superior - 3 cm; inferior - 3 cm; esquerda - 3,5 cm; direita - 2,5 cm",
+     "mjesto": "stranica 6"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "pt-universidade-lusofona-sve",
+   "naziv": "Universidade Lusófona",
+   "url": "https://www.ulusofona.pt/media/normas-para-elaboracao-e-apresentacao-de-dissertacoes-e-teses.pdf",
+   "naslov": "Teses e Dissertações - Normas",
+   "sha256": "edb3394ceaaa4af37280089a155ebe2fdafbd926c4553c30854a2aee4a6b0ddf",
+   "pravila": {
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "O espaçamento entre linhas deverá ser de 1,5",
+     "mjesto": "stranica 20",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 2,
+      "lijevo": 2.8,
+      "desno": 2.5
+     },
+     "citat": "o corpo de texto deverá ser apresentado com as seguintes configurações: Lado da lombada (margem superior): Margem de 3cm Lado direito: Margem de 2,5cm Lado esquerdo: Margem de 2,8cm Lado inferior: 2cm",
+     "mjesto": "stranica 21"
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "Processamento de texto O texto deverá ser apresentado em fonte Times New Roman",
+      "mjesto": "stranica 20"
+     },
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "de texto O texto deverá ser apresentado em fonte Times New Roman, tamanho 12, ou Arial",
+      "mjesto": "stranica 20"
+     }
+    ],
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": "Processamento de texto O texto deverá ser apresentado em fonte Times New Roman, tamanho 12",
+      "mjesto": "stranica 20"
+     },
+     {
+      "vrijednost": 11,
+      "citat": "de texto O texto deverá ser apresentado em fonte Times New Roman, tamanho 12, ou Arial, tamanho 11",
+      "mjesto": "stranica 20"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pt-universidade-lusofona-sve",
+   "naziv": "Universidade Lusófona",
+   "url": "https://informatica.ulusofona.pt/wp-content/uploads/sites/57/2018/05/30_2014_homolocao_normas_elaboracao_teses_dissertacoes.pdf",
+   "naslov": "Normas de Elaboracaode Dissertações e Teses",
+   "sha256": "4367698ccbb245a0c2d27f60852b9e3dc7a68f9f40f54d761e9fd66149507e54",
+   "pravila": {
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Deve ser transcrita sem aspas, com espaçamento entre linhas de 1,5",
+     "mjesto": "stranica 12",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 2,
+      "lijevo": 2.8,
+      "desno": 2.5
+     },
+     "citat": "o corpo de texto deverá ser apresentado com as seguintes configurações: Lado da lombada (margem superior): Margem de 3cm Lado direito: Margem de 2,5cm Lado esquerdo: Margem de 2,8cm Lado inferior: 2cm",
+     "mjesto": "stranica 10"
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "Processamento de texto O texto deverá ser apresentado em fonte Times New Roman",
+      "mjesto": "stranica 9"
+     },
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "de texto O texto deverá ser apresentado em fonte Times New Roman, tamanho 12, ou Arial",
+      "mjesto": "stranica 9"
+     }
+    ],
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": "Processamento de texto O texto deverá ser apresentado em fonte Times New Roman, tamanho 12",
+      "mjesto": "stranica 9"
+     },
+     {
+      "vrijednost": 11,
+      "citat": "de texto O texto deverá ser apresentado em fonte Times New Roman, tamanho 12, ou Arial, tamanho 11",
+      "mjesto": "stranica 9"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pt-universidade-lusofona-sve",
+   "naziv": "Universidade Lusófona",
+   "url": "https://informatica.ulusofona.pt/wp-content/uploads/sites/57/2024/03/ULusofona_template_Tese.docx",
+   "naslov": "Template tese mestrado e doutoramento em MS Word",
+   "sha256": "9d9364c06228b57149aaa3535e6a23a4b0706751d22fa7007a7c4ac18a3efc28",
+   "pravila": {
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Para texto normal, use o estilo Normal, que garante o espaçamento de 1,5",
+     "mjesto": "odlomak 124"
+    }
+   },
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 11,
+    "prored": 1.5
+   }
+  }
+ ]
+}

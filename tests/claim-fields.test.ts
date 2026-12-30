@@ -56,7 +56,7 @@ const SOFT = new Set(['recommendation', 'permission', 'condition']);
  * uzme krivu rijec kao opseg. Opseg je presudjen na PRIRODNI opseg osi, uz provjeru da je vrijednost
  * tvrdnje ona koja njemu pripada (52 od 52 font-size tvrdnje uzele su tjelesnu, nijedna fusnotnu).
  * Upisano s `modalitySource: "agent-read"`, ne `human`: nijedan od tih 202 ne nosi ublazen modalitet,
- * jer ublazavanje i dalje trazi potpis.
+ * jer je ublazavanje tada jos trazilo potpis.
  *
  * Pala je dalje na 226 presudom nad jos 224 pravila (113 jedinica) iz skupine "recenica imenuje vise
  * dijelova rada": specifikacija nabroji naslovnicu, naslove, fusnote i literaturu u istoj recenici,
@@ -72,7 +72,7 @@ const SOFT = new Set(['recommendation', 'permission', 'condition']);
  *
  * Bodovanih je 2207 -> 2205: dva `ffst-*--margins` su presudom otisla u `needs-recheck`.
  *
- * Ostatak od 99 jedinica vise nije ovaj razred: 66 nosi ublazavanje (samo `human`), 33 ima vise
+ * Ostatak od 99 jedinica vise nije ovaj razred: 66 nosi ublazavanje (cita ga agent ili osoba), 33 ima vise
  * modalnih biljega u istoj recenici i trazi da se procita KOJA recenica nosi vrijednost te osi.
  */
 const MISSING_MODALITY_CAP = 0;
@@ -174,16 +174,14 @@ describe('tvrdnja nosi modalitet i opseg', () => {
    * Izmjereno na tri slucaja koji su prvu izvedbu prosli kao "jednoznacni": `ferit-*` citat glasi
    * "Rad se pise na racunalu (preporuca se MS Word) uz prored od 1,5" - ublazavanje veze PROGRAM, ne
    * prored; `unizd-povijest` veze velicinu pisma, ne format papira; `vhzk` veze font, ne prored.
-   * Zato mehanika smije upisati samo `obligation` i `directive`; sve ostalo ide covjeku.
+   * Zato mehanika smije upisati samo `obligation` i `directive`; sve ostalo upisuje onaj tko je citat procitao.
    */
-  it('upis bez ljudskog potpisa NIKAD ne nosi ublazen modalitet', () => {
-    // Prosireno 2026-08-23 s `mechanical` na SVAKI izvor osim `human`. Dotad je ugovor bio vezan uz
-    // jednu vrijednost, pa je nova razina upisa (`agent-read`, citanje citata alatom
-    // scripts/apply-claim-scope.mjs) prolazila pokraj njega bez ijedne tvrdnje. Granica nije "tko
-    // je pokrenuo alat" nego "je li netko potpisao": ublazavanje se pripisuje CITANJEM, a citanje
-    // koje nitko ne potpise nije dokaz.
+  it('upis bez procitanog citata NIKAD ne nosi ublazen modalitet', () => {
+    // Odluka vlasnika 2026-12-27: potvrda covjeka nije uvjet, pa uz `human` smije i `agent-read`.
+    // Popis je zatvoren: nova razina upisa ne prolazi sama, a `mechanical` i prazan izvor padaju.
+    const PROCITANO = new Set(['human', 'agent-read']);
     const bad = scored
-      .filter((r) => r.entry.modalitySource !== 'human' && SOFT.has(String(r.entry.modality)))
+      .filter((r) => SOFT.has(String(r.entry.modality)) && !PROCITANO.has(String(r.entry.modalitySource)))
       .map((r) => `${r.entry.ruleId}: ${r.entry.modality} (${r.entry.modalitySource})`);
     expect(bad).toEqual([]);
   });

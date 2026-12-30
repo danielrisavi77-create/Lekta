@@ -1,0 +1,5909 @@
+{
+ "zemlja": "it",
+ "provjereno": "2026-12-27",
+ "provjerio": "agent, po izricitom nalogu vlasnika",
+ "nacin": "svaki citat usporeden sa svjeze preuzetim dokumentom, skenovi procitani lokalnim OCR-om",
+ "zapisi": [
+  {
+   "id": "it-accademia-albertina-delle-belle-arti-sve",
+   "unos": "it-accademia-albertina-delle-belle-arti-sve-1",
+   "ustanova": "Accademia Albertina delle Belle Arti",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Corso di Diploma in Conservazione e Valorizzazione del Patrimonio Artistico Contemporaneo"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Calibri",
+      "Cambria",
+      "Courier",
+      "Times",
+      "Times New Roman"
+     ],
+     "citat": "con un carattere da scegliere\npreferibilmente tra i seguenti: Arial, Calibri (il font qui utilizzato), Cambria, Courier, Times, Times New Roman",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": [
+      10,
+      11,
+      12
+     ],
+     "citat": "Times, Times New Roman, in corpo da 10 a 12"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2,
+      "lijevo": 2,
+      "desno": 2
+     },
+     "citat": "• superiore 2,5 cm; • inferiore 2 cm; • sinistro 2 cm; • destro 2 cm",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://albertina-academy.it/wp-content/uploads/2024/06/regolamento_tesi.pdf"
+   ]
+  },
+  {
+   "id": "it-conservatorio-di-musica-a-vivaldi-sve",
+   "unos": "it-conservatorio-di-musica-a-vivaldi-sve-1",
+   "ustanova": "Conservatorio Di Musica A. Vivaldi",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Carattere Times New Roman Dimensioni Testo 12 pt"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Carattere Times New Roman Dimensioni Testo 12 pt"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Allineamento Giustificato Interlinea 1,5 righe"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3.75,
+      "dolje": 5,
+      "lijevo": 4,
+      "desno": 4
+     },
+     "citat": "Margini pagina (in cm): superiore 3,75 inferiore 5 destro e sinistro 4"
+    }
+   },
+   "dokumenti": [
+    "https://www.conservatoriovivaldi.it/WIP/wp-content/uploads/Norme-Prova-finale_Tesi.pdf"
+   ]
+  },
+  {
+   "id": "it-conservatorio-di-musica-carlo-gesualdo-da-venosa-potenza-sve",
+   "unos": "it-conservatorio-di-musica-carlo-gesualdo-da-venosa-potenza-sve-1",
+   "ustanova": "Conservatorio di Musica Carlo Gesualdo da Venosa Potenza",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Si consiglia di usare il font Times New Roman in corpo 12 per il carattere del testo",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Si consiglia di usare il font Times New Roman in corpo 12 per il carattere del testo",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Per quanto riguarda le impostazioni di paragrafo: interlinea 1,5",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 4,
+      "dolje": 3.5,
+      "lijevo": 4,
+      "desno": 3.5
+     },
+     "citat": "coi seguenti margini: superiore mm. 40, inferiore mm. 35, sinistro mm. 40, destro mm. 35"
+    }
+   },
+   "dokumenti": [
+    "https://www.conservatoriopotenza.it/wp-content/uploads/2025/08/Norme-redazionali-tesi-di-laurea-Allegato-C.pdf",
+    "https://www.conservatoriopotenza.it/wp-content/uploads/2025/07/REGOLAMENTO-TESI-2025.pdf"
+   ]
+  },
+  {
+   "id": "it-conservatorio-di-musica-girolamo-frescobaldi-sve",
+   "unos": "it-conservatorio-di-musica-girolamo-frescobaldi-sve-1",
+   "ustanova": "Conservatorio di Musica Girolamo Frescobaldi",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Times New Roman corpo 12, interlinea 1,5 per il testo"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Times New Roman corpo 12, interlinea 1,5 per il testo"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Times New Roman corpo 12, interlinea 1,5 per il testo"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "Margini: 3 cm. su tutti i lati"
+    }
+   },
+   "dokumenti": [
+    "https://www.conservatorioferrara.it/index.php/features/info-gen/modulistica/132-modulistica-corsi-accademici/136-modulistica-laureandi?download=1128:indicazioni-prova-finale-e-tesi-accademici"
+   ]
+  },
+  {
+   "id": "it-conservatorio-di-musica-lucio-campiani-sve",
+   "unos": "it-conservatorio-di-musica-lucio-campiani-sve-1",
+   "ustanova": "Conservatorio di Musica \"Lucio Campiani\"",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Calibri",
+      "Courier",
+      "Times New Roman",
+      "Garamond",
+      "Bodoni"
+     ],
+     "citat": "Arial, Calibri, Courier, Times New Roman; o per la loro eleganza (Garamond, Bodoni)",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": [
+      12,
+      13,
+      14
+     ],
+     "citat": "appendici eventuali è di 12/14 pt"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "interlinea: 1,5 per il testo"
+    }
+   },
+   "dokumenti": [
+    "https://www.conservatoriomantova.com/media/file/pagine/84/linee_guida_per_la_redazione_della_tesi.pdf"
+   ]
+  },
+  {
+   "id": "it-conservatorio-di-musica-nino-rota-sve",
+   "unos": "it-conservatorio-di-musica-nino-rota-sve-1",
+   "ustanova": "Conservatorio di Musica Nino Rota",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "carattere “Times New Roman”, corpo 12, interlinea 1,5"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "carattere “Times New Roman”, corpo 12, interlinea 1,5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "carattere “Times New Roman”, corpo 12, interlinea 1,5"
+    }
+   },
+   "dokumenti": [
+    "https://conservatoriodimonopoli.org/wp-content/uploads/2023/07/Regolamento_Tesi.pdf",
+    "https://conservatoriodimonopoli.org/wp-content/uploads/2024/09/info_tesi.pdf"
+   ]
+  },
+  {
+   "id": "it-pontificia-universita-della-santa-croce-facolta-di-teologia",
+   "unos": "it-pontificia-universita-della-santa-croce-facolta-di-teologia-1",
+   "ustanova": "Pontificia Università della Santa Croce",
+   "jedinica": "Facoltà di Teologia",
+   "vrste": [
+    "magistarski",
+    "doktorski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Corpo 12 pt, interlinea 1.5,"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Corpo 12 pt, interlinea 1.5,"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "Margine Superiore: 2,5 cm Margine Inferiore: 2,5 cm Margine Sinistro: 3,0 cm Margine Destro: 2,5 cm"
+    }
+   },
+   "dokumenti": [
+    "https://unisantacroce.it/sites/default/files/segreteria/moduli/Norme%20Tesi%20Licenza%20e%20Dottorato%20PUSC-1.pdf"
+   ]
+  },
+  {
+   "id": "it-pontificia-universita-della-santa-croce-facolta-di-filosofia",
+   "unos": "it-pontificia-universita-della-santa-croce-facolta-di-filosofia-1",
+   "ustanova": "Pontificia Università della Santa Croce",
+   "jedinica": "Facoltà di Filosofia",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "formato A4, Times New Roman, 12pt, interlinea 1,5"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "formato A4, Times New Roman, 12pt, interlinea 1,5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "formato A4, Times New Roman, 12pt, interlinea 1,5"
+    }
+   },
+   "dokumenti": [
+    "https://unisantacroce.it/sites/default/files/segreteria/moduli/tesi_lic_rileg.pdf"
+   ]
+  },
+  {
+   "id": "it-pontificia-universita-san-tommaso-d-aquino-facolta-di-diritto-canonico",
+   "unos": "it-pontificia-universita-san-tommaso-d-aquino-facolta-di-diritto-canonico-1",
+   "ustanova": "Pontificia Università San Tommaso d'Aquino",
+   "jedinica": "Facoltà di Diritto Canonico",
+   "vrste": [
+    "magistarski",
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Carattere: “Times New Roman” corpo 12, interlinea 1,5"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Carattere: “Times New Roman” corpo 12, interlinea 1,5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Carattere: “Times New Roman” corpo 12, interlinea 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "Margini: superiore e inferiore de 2,5 cm; quello sinistro a 3 per la rilegatura; e destro 2,5"
+    }
+   },
+   "dokumenti": [
+    "https://angelicum.it/wp-content/uploads/sites/3/2025/10/Indicazioni-metodologiche-generali-per-la-redazione-della-tesina-e-della-tesi-di-dottorato.pdf"
+   ]
+  },
+  {
+   "id": "it-libera-universita-internazionale-degli-studi-sociali-guido-c-sve",
+   "unos": "it-libera-universita-internazionale-degli-studi-sociali-guido-c-sve-1",
+   "ustanova": "Libera Università Internazionale degli Studi Sociali Guido Carli",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Century Gothic",
+      "Times New Roman"
+     ],
+     "citat": "Font: Century Gothic or Times New Roman - Size: 12 - Line spacing: 1.5",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Font: Century Gothic or Times New Roman - Size: 12 - Line spacing: 1.5",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Font: Century Gothic or Times New Roman - Size: 12 - Line spacing: 1.5",
+     "preporuka": true
+    }
+   },
+   "napomena": "preporuke za održivi ispis; margine bez jedinice, izostavljene",
+   "dokumenti": [
+    "https://www.luiss.it/en/university/esg/projects-and-areas-focus/guidelines-sustainable-printing-theses-and-documents"
+   ]
+  },
+  {
+   "id": "it-libera-universita-carlo-cattaneo-sve",
+   "unos": "it-libera-universita-carlo-cattaneo-sve-1",
+   "ustanova": "Libera Università Carlo Cattaneo",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "Testo: font consigliato Arial 11 punti",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Testo: font consigliato Arial 11 punti",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "margini: 3 cm; nessuna intestazione o piè di pagina"
+    }
+   },
+   "napomena": "proturječan prored (dvostruki i 1,5), izostavljen",
+   "dokumenti": [
+    "https://www.liuc.it/wp-content/uploads/Istruzioni-Tesi-e-Paper-15-GIUGNO-2026.pdf?220626"
+   ]
+  },
+  {
+   "id": "it-sapienza-universita-di-roma-coris",
+   "unos": "it-sapienza-universita-di-roma-coris-1",
+   "ustanova": "Sapienza – Università di Roma",
+   "jedinica": "Dipartimento di Comunicazione e Ricerca Sociale",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Arial"
+     ],
+     "citat": "la scelta di un comune carattere tipografico lineare (Times New Roman 12 o Arial 11)",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": [
+      12,
+      11
+     ],
+     "citat": "la scelta di un comune carattere tipografico lineare (Times New Roman 12 o Arial 11)",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://coris.web.uniroma1.it/sites/default/files/allegati/LINEE_GUIDA_TESI_MAGISTRALE_1.pdf"
+   ]
+  },
+  {
+   "id": "it-sapienza-universita-di-roma-dipfilosofia",
+   "unos": "it-sapienza-universita-di-roma-dipfilosofia-1",
+   "ustanova": "Sapienza – Università di Roma",
+   "jedinica": "Dipartimento di Filosofia",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "font: Times New Roman; 12 pt per il testo"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "font: Times New Roman; 12 pt per il testo"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "interlinea: medio (1,5)"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "margini: 3 cm su tutti e quattro i lati"
+    }
+   },
+   "dokumenti": [
+    "https://dipfilosofia.web.uniroma1.it/sites/default/files/news/allegati/2026-10/_Norme-redazionali-tesi-versione-11-dicembre.pdf"
+   ]
+  },
+  {
+   "id": "it-sapienza-universita-di-roma-disse",
+   "unos": "it-sapienza-universita-di-roma-disse-1",
+   "ustanova": "Sapienza – Università di Roma",
+   "jedinica": "Dipartimento di Scienze Sociali ed Economiche",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Corso di Laurea Triennale in Relazioni Economiche Internazionali"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Inserire qui il testo in Times New Roman 12, doppia interlinea."
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Inserire qui il testo in Times New Roman 12, doppia interlinea."
+    },
+    "prored": {
+     "vrijednost": 2,
+     "citat": "Inserire qui il testo in Times New Roman 12, doppia interlinea."
+    }
+   },
+   "dokumenti": [
+    "https://disse.web.uniroma1.it/sites/default/files/Template_tesi_word_2021.doc"
+   ]
+  },
+  {
+   "id": "it-sapienza-universita-di-roma-sve",
+   "unos": "it-sapienza-universita-di-roma-sve-1",
+   "ustanova": "Sapienza – Università di Roma",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski",
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Palatino Linotype"
+     ],
+     "citat": "preferibilmente Arial per i titoli e Palatino Linotype per i testi",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": [
+      10,
+      12
+     ],
+     "citat": "la dimensione del carattere del testo può essere 10 o 12",
+     "preporuka": true
+    }
+   },
+   "napomena": "vrste: stranica govori općenito o tezi",
+   "dokumenti": [
+    "https://www.uniroma1.it/it/pagina/impaginazione-della-tesi-e-logo"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-della-basilicata-diing",
+   "unos": "it-universita-degli-studi-della-basilicata-diing-1",
+   "ustanova": "Università degli Studi della Basilicata",
+   "jedinica": "Dipartimento di Ingegneria (DiING)",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Dimensione carattere: 12 pt; interlinea: 1,5 righe; margini: 2,5 cm"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Dimensione carattere: 12 pt; interlinea: 1,5 righe; margini: 2,5 cm"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Dimensione carattere: 12 pt; interlinea: 1,5 righe; margini: 2,5 cm"
+    }
+   },
+   "dokumenti": [
+    "https://diing.unibas.it/site/home/info/modulistica-per-studenti/documento26039386.html"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-della-basilicata-diss",
+   "unos": "it-universita-degli-studi-della-basilicata-diss-1",
+   "ustanova": "Università degli Studi della Basilicata",
+   "jedinica": "Dipartimento di Scienze della Salute (DiSS)",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Corso di Laurea Magistrale a ciclo unico in Medicina e Chirurgia"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Dimensione del testo: 12 punti"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Interlinea: 1,5 per il corpo del testo"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Margini: 2,5 cm su tutti i lati"
+    }
+   },
+   "dokumenti": [
+    "https://diss.unibas.it/site/home/didattica/modulistica-per-studenti/documento27052012.html"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-della-basilicata-diss",
+   "unos": "it-universita-degli-studi-della-basilicata-diss-2",
+   "ustanova": "Università degli Studi della Basilicata",
+   "jedinica": "Dipartimento di Scienze della Salute (DiSS)",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Corso di Laurea Magistrale a ciclo unico in Farmacia"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Dimensione del testo: 12 punti"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Interlinea: 1,5 per il corpo del testo"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Margini: 2,5 cm su tutti i lati"
+    }
+   },
+   "dokumenti": [
+    "https://diss.unibas.it/site/home/didattica/modulistica-per-studenti/documento27047094.html"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-della-basilicata-diuss",
+   "unos": "it-universita-degli-studi-della-basilicata-diuss-1",
+   "ustanova": "Università degli Studi della Basilicata",
+   "jedinica": "Dipartimento per l'Innovazione Umanistica, Scientifica e Sociale (DiUSS)",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Corso di Laurea Magistrale in Scienze Antropologiche e Geografiche per i Patrimoni Culturali e la Valorizzazione dei Territori"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Calibri"
+     ],
+     "citat": "formato carattere: Calibri 12"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "formato carattere: Calibri 12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "paragrafo: giustificato; interlinea 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 4,
+      "desno": 2.5
+     },
+     "citat": "margine superiore 3 cm; margine inferiore 3 cm; margine sinistro 4 cm; margine destro 2,5 cm"
+    }
+   },
+   "dokumenti": [
+    "https://diuss.unibas.it/site/home/offerta-formativa/offerta-didattica/documento31048159.html"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-della-campania-luigi-vanvitelli-psicologia",
+   "unos": "it-universita-degli-studi-della-campania-luigi-vanvitelli-psicologia-1",
+   "ustanova": "Università degli Studi della Campania \"Luigi Vanvitelli\"",
+   "jedinica": "Dipartimento di Psicologia",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "utilizzare il carattere Times New Roman"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "dimensione carattere 12"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3.5,
+      "dolje": 3.5,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "margine superiore ed inferiore di 3,5 cm; • margine laterale sinistro e destro di 3 cm"
+    }
+   },
+   "napomena": "Prored u izvorniku piše „1,5 cm”, pa nije upisan.",
+   "dokumenti": [
+    "https://www.psicologia.unicampania.it/images/didattica/sedute_laurea/Norme_generali_stesura_tesi_di_laurea.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-della-tuscia-dipartimento-di-scienze-giuridiche-socia",
+   "unos": "it-universita-degli-studi-della-tuscia-dipartimento-di-scienze-giuridiche-socia-1",
+   "ustanova": "Università degli Studi della Tuscia",
+   "jedinica": "Dipartimento di Scienze Giuridiche, Sociali e Pedagogiche",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Corso di Laurea Magistrale in Informazione digitale (LM-91)"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "caratteri di tipo Times New Roman, corpo del testo 12, note a pié di pagina 10, interlinea 1,5, margine di 3 cm. per lato"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "caratteri di tipo Times New Roman, corpo del testo 12, note a pié di pagina 10, interlinea 1,5, margine di 3 cm. per lato"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "caratteri di tipo Times New Roman, corpo del testo 12, note a pié di pagina 10, interlinea 1,5, margine di 3 cm. per lato"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "caratteri di tipo Times New Roman, corpo del testo 12, note a pié di pagina 10, interlinea 1,5, margine di 3 cm. per lato"
+    }
+   },
+   "dokumenti": [
+    "https://www.unitus.it/wp-content/uploads/2026/02/Linee_guida_la-tesi_laurea_LM-91-.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-della-tuscia-sve",
+   "unos": "it-universita-degli-studi-della-tuscia-sve-1",
+   "ustanova": "Università degli Studi della Tuscia",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "carattere: Times New Roman",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": [
+      10,
+      12
+     ],
+     "citat": "dimensione carattere: 10 o 12 punti",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "interlinea: 1,5",
+     "preporuka": true
+    }
+   },
+   "napomena": "Opći predložak za doktorat; margine zadane samo kao raspon 2 do 3 cm.",
+   "dokumenti": [
+    "https://www.unitus.it/wp-content/uploads/2025/12/Formato-tesi-e-norme-redazionali-1.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-della-tuscia-dipartimento-di-studi-linguistico-letter",
+   "unos": "it-universita-degli-studi-della-tuscia-dipartimento-di-studi-linguistico-letter-1",
+   "ustanova": "Università degli Studi della Tuscia",
+   "jedinica": "Dipartimento di Studi Linguistico-Letterari, Storico-Filosofici e Giuridici",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Corsi di laurea in Lingue"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Garamond"
+     ],
+     "citat": "a) carattere: Garamond 14"
+    },
+    "velicina": {
+     "vrijednost": 14,
+     "citat": "a) carattere: Garamond 14"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "cioè sinistro e destro 3 cm, superiore e inferiore 2,5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "c) interlinea: 1,5 (tranne nel frontespizio"
+    }
+   },
+   "dokumenti": [
+    "https://www.unitus.it/wp-content/uploads/2023/12/Tesi-Lingue-Modello-modificabile.doc"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-della-tuscia-dipartimento-di-studi-linguistico-letter",
+   "unos": "it-universita-degli-studi-della-tuscia-dipartimento-di-studi-linguistico-letter-2",
+   "ustanova": "Università degli Studi della Tuscia",
+   "jedinica": "Dipartimento di Studi Linguistico-Letterari, Storico-Filosofici e Giuridici",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "modello DIKE"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Garamond"
+     ],
+     "citat": "a) carattere: Garamond 14"
+    },
+    "velicina": {
+     "vrijednost": 14,
+     "citat": "a) carattere: Garamond 14"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 4,
+      "lijevo": 4,
+      "desno": 3
+     },
+     "citat": "sinistro = 4 – destro = 3 – superiore = 3 – inferiore = 4"
+    },
+    "prored": {
+     "vrijednost": 2,
+     "citat": "c) interlinea: doppia"
+    }
+   },
+   "dokumenti": [
+    "https://www.unitus.it/wp-content/uploads/2025/11/MODELLO-PER-LA-STESURA-TESI-DIKE.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-della-tuscia-sve",
+   "unos": "it-universita-degli-studi-della-tuscia-sve-2",
+   "ustanova": "Università degli Studi della Tuscia",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Corso di laurea magistrale a ciclo unico LMR/02"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Garamond"
+     ],
+     "citat": "a) carattere: Garamond 14"
+    },
+    "velicina": {
+     "vrijednost": 14,
+     "citat": "a) carattere: Garamond 14"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 4,
+      "lijevo": 4,
+      "desno": 3
+     },
+     "citat": "sinistro = 4; destro = 3; superiore = 3; inferiore = 4"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "c) interlinea: 1.5 (dal comando"
+    }
+   },
+   "dokumenti": [
+    "https://www.unitus.it/wp-content/uploads/2023/09/Modello-riferimento-tesi-LMR-02.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-bergamo-dipartimento-di-scienze-umane-e-sociali",
+   "unos": "it-universita-degli-studi-di-bergamo-dipartimento-di-scienze-umane-e-sociali-1",
+   "ustanova": "Università degli Studi di Bergamo",
+   "jedinica": "Dipartimento di Scienze umane e sociali",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Corso di laurea triennale in Scienze psicologiche"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Dimensione del testo: 12 o superiore",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Interlinea: 1,5 righe"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "Bordi del documento: 3 cm sopra, sotto e sui lati"
+    }
+   },
+   "dokumenti": [
+    "https://dsus.unibg.it/sites/dip07/files/media/documents/2026-04-01/linee_guida_tesi_triennale_in_scienze_psicologiche_riv.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-bergamo-dipartimento-di-scienze-umane-e-sociali",
+   "unos": "it-universita-degli-studi-di-bergamo-dipartimento-di-scienze-umane-e-sociali-2",
+   "ustanova": "Università degli Studi di Bergamo",
+   "jedinica": "Dipartimento di Scienze umane e sociali",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Corso di laurea magistrale in Psicologia clinica"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Dimensione del testo: 12 o superiore",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Interlinea: 1,5 righe"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "Bordi del documento: 3 cm sopra, sotto e sui lati"
+    },
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Carattere: Times New Roman"
+    }
+   },
+   "dokumenti": [
+    "https://dsus.unibg.it/sites/dip07/files/media/documents/2026-04-01/linee_guida_tesi_magistrale_in_psicologia_clinica_riv%20%281%29.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-bergamo-dipartimento-di-scienze-aziendali",
+   "unos": "it-universita-degli-studi-di-bergamo-dipartimento-di-scienze-aziendali-1",
+   "ustanova": "Università degli Studi di Bergamo",
+   "jedinica": "Dipartimento di Scienze Aziendali",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Laurea magistrale (LS-EADAP)"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times",
+      "Times New Roman",
+      "Courier"
+     ],
+     "citat": "Recommended font: Times, Times New Roman or Courier",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Body: 12. Preferably use justified texts",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "Margins: 3 cm above, below and on the sides"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Line spacing 1.5"
+    }
+   },
+   "dokumenti": [
+    "https://ls-eadap.unibg.it/sites/cl29/files/guidelines_for_master_thesis_003.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-bergamo-dipartimento-di-scienze-aziendali",
+   "unos": "it-universita-degli-studi-di-bergamo-dipartimento-di-scienze-aziendali-2",
+   "ustanova": "Università degli Studi di Bergamo",
+   "jedinica": "Dipartimento di Scienze Aziendali",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "DipSA"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times",
+      "Times New Roman",
+      "Courier"
+     ],
+     "citat": "Carattere consigliato: Times, Times New Roman o Courier",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Corpo: 12 Usare di preferenza testi giustificati"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "Margini: 3 cm sopra, sotto e sui lati"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Margini: 3 cm sopra, sotto e sui lati Interlinea 1,5"
+    }
+   },
+   "dokumenti": [
+    "https://www.unibg.it/sites/default/files/media/documents/2023-02-28/Linee%20guida%20tesi%20laurea%20triennale%20e%20magistrale%20DipSA_versione%20del%2012.12.22_vc_cv%20-%20def.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-bergamo-dipartimento-di-scienze-economiche",
+   "unos": "it-universita-degli-studi-di-bergamo-dipartimento-di-scienze-economiche-1",
+   "ustanova": "Università degli Studi di Bergamo",
+   "jedinica": "Dipartimento di Scienze Economiche",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "DSE"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times",
+      "Times New Roman",
+      "Courier"
+     ],
+     "citat": "Carattere consigliato: Times, Times New Roman o Courier",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Corpo: 12 Usare di preferenza testi giustificati"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "Margini: 3 cm sopra, sotto e sui lati"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Margini: 3 cm sopra, sotto e sui lati Interlinea 1,5"
+    }
+   },
+   "dokumenti": [
+    "https://dse.unibg.it/sites/dip08/files/media/documents/2026-04-01/linee_guida_tesi_laurea_triennale_e_magistrale_dse_versione_del_20.6.2023.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-bergamo-sve",
+   "unos": "it-universita-degli-studi-di-bergamo-sve-1",
+   "ustanova": "Università degli Studi di Bergamo",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times",
+      "Times New Roman",
+      "Courier"
+     ],
+     "citat": "Carattere consigliato: Times, Times New Roman o Courier",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Corpo: 12 o superiore",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "Margini: 3 cm sopra, sotto e sui lati",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Interlinea 1,5",
+     "preporuka": true
+    }
+   },
+   "napomena": "Stranica daje okvirne upute (indicazioni di massima).",
+   "dokumenti": [
+    "https://www.unibg.it/studiare/laurearsi/laurearsi-note-operative"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-brescia-corsi",
+   "unos": "it-universita-degli-studi-di-brescia-corsi-1",
+   "ustanova": "Università degli Studi di Brescia",
+   "jedinica": "Scuola di Specializzazione Professioni Legali",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Dipartimento di Scienze Cliniche e Sperimentali, Corso di Laurea in Scienze Motorie"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "(ad es Times New Roman corpo 12, Arial corpo 12)",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "ciascuna di 23-25 righe (interlinea 1.5)"
+    }
+   },
+   "dokumenti": [
+    "https://corsi.unibs.it/sites/cdl/files/2023-02/Linee%20guida_redazione%20tesi_Scienze%20Motorie.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-cagliari-dipartimento-di-scienze-politiche-e-soci",
+   "unos": "it-universita-degli-studi-di-cagliari-dipartimento-di-scienze-politiche-e-soci-1",
+   "ustanova": "Università degli Studi di Cagliari",
+   "jedinica": "Dipartimento di Scienze Politiche e Sociali",
+   "vrste": [
+    "doktorski"
+   ],
+   "opseg": {
+    "odsjek": "Dottorato di ricerca in Ricerca e Innovazione sociali"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Carattere: Times New Roman 12 per il testo principale",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Carattere: Times New Roman 12 per il testo principale",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Interlinea: 1,5; testo giustificato",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://web.unica.it/unica/protected/530462/0/def/ref/GNE418259/"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-catania-dei",
+   "unos": "it-universita-degli-studi-di-catania-dei-1",
+   "ustanova": "Università degli Studi di Catania",
+   "jedinica": "Dipartimento di Economia e Impresa",
+   "vrste": [
+    "završni"
+   ],
+   "pravila": {
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "con i seguenti margini: superiore 2,5; inferiore 2,5; destro: 2,5; sinistro 3,5]; carattere 12pt e interlinea 1,5"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "carattere 12pt e interlinea 1,5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "carattere 12pt e interlinea 1,5"
+    }
+   },
+   "dokumenti": [
+    "https://www.dei.unict.it/sites/default/files/files/Linee%20guida%20prova%20finale%20L_allegato%201.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-foggia-dipartimento-di-studi-umanistici",
+   "unos": "it-universita-degli-studi-di-foggia-dipartimento-di-studi-umanistici-1",
+   "ustanova": "Università degli Studi di Foggia",
+   "jedinica": "Dipartimento di Studi Umanistici",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Georgia"
+     ],
+     "citat": "Testo: carattere “Georgia”, corpo di testo 12, interlinea 1,5, margine superiore, destro e inferiore 3 cm, margine sinistro 4 cm"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Testo: carattere “Georgia”, corpo di testo 12, interlinea 1,5, margine superiore, destro e inferiore 3 cm, margine sinistro 4 cm"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Testo: carattere “Georgia”, corpo di testo 12, interlinea 1,5, margine superiore, destro e inferiore 3 cm, margine sinistro 4 cm"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 4,
+      "desno": 3
+     },
+     "citat": "Testo: carattere “Georgia”, corpo di testo 12, interlinea 1,5, margine superiore, destro e inferiore 3 cm, margine sinistro 4 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.studiumanistici.unifg.it/sites/st06/files/2022-11/regolamento-prova-finale-corsi-magistrali.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-foggia-dipartimento-di-giurisprudenza",
+   "unos": "it-universita-degli-studi-di-foggia-dipartimento-di-giurisprudenza-1",
+   "ustanova": "Università degli Studi di Foggia",
+   "jedinica": "Dipartimento di Giurisprudenza",
+   "vrste": [
+    "završni"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Georgia"
+     ],
+     "citat": "Testo: carattere “Georgia”, corpo di testo 12, interlinea 1,5, margine superiore, destro e inferiore 3 cm, margine sinistro 4 cm"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Testo: carattere “Georgia”, corpo di testo 12, interlinea 1,5, margine superiore, destro e inferiore 3 cm, margine sinistro 4 cm"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Testo: carattere “Georgia”, corpo di testo 12, interlinea 1,5, margine superiore, destro e inferiore 3 cm, margine sinistro 4 cm"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 4,
+      "desno": 3
+     },
+     "citat": "Testo: carattere “Georgia”, corpo di testo 12, interlinea 1,5, margine superiore, destro e inferiore 3 cm, margine sinistro 4 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.giurisprudenza.unifg.it/sites/st02/files/2025-03/regolamento-prova-finale-corsi-triennali_0.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-lecce-matfis",
+   "unos": "it-universita-degli-studi-di-lecce-matfis-1",
+   "ustanova": "Università degli Studi di Lecce",
+   "jedinica": "Dipartimento di Matematica e Fisica - Università del Salento",
+   "vrste": [
+    "završni"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "un font di grandezza 12, interlinea 1.0, margini destro/sinistro 2 cm, superiore/inferiore 2,5 cm"
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "un font di grandezza 12, interlinea 1.0, margini destro/sinistro 2 cm, superiore/inferiore 2,5 cm"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2,
+      "desno": 2
+     },
+     "citat": "un font di grandezza 12, interlinea 1.0, margini destro/sinistro 2 cm, superiore/inferiore 2,5 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.matfis.unisalento.it/documents/3563214/0/Istruzioni+format+tesi.pdf/ffdd0644-8c46-a60b-1c79-2fa5ee4bc6a0"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-lecce-scienzeumanesociali",
+   "unos": "it-universita-degli-studi-di-lecce-scienzeumanesociali-1",
+   "ustanova": "Università degli Studi di Lecce",
+   "jedinica": "Dipartimento di Scienze Umane e Sociali - Università del Salento",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "pravila": {
+    "margine": {
+     "vrijednost": {
+      "gore": 4,
+      "dolje": 4,
+      "lijevo": 4,
+      "desno": 4
+     },
+     "citat": "margine superiore 4 cm; margine inferiore 4 cm; margine sinistro 4 cm; margine destro 4 cm"
+    },
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Formato carattere: Times New Roman 12, interlinea 1,5"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Formato carattere: Times New Roman 12, interlinea 1,5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Formato carattere: Times New Roman 12, interlinea 1,5"
+    }
+   },
+   "dokumenti": [
+    "https://www.scienzeumanesociali.unisalento.it/documents/1356337/3220344/RegolamentoProvaFinale_2022+%281%29.pdf/fd9fe1ce-c01a-87ae-2c4b-ffec2585a662"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-lecce-scienzeumanesociali",
+   "unos": "it-universita-degli-studi-di-lecce-scienzeumanesociali-2",
+   "ustanova": "Università degli Studi di Lecce",
+   "jedinica": "Dipartimento di Scienze Umane e Sociali - Università del Salento",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Dipartimento di Storia, Società e Studi sull'uomo, Corso di Laurea magistrale a ciclo unico in Scienze della Formazione Primaria"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Times New Roman carattere 12 e stampato fronte/retro, interlinea 1.5"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Times New Roman carattere 12 e stampato fronte/retro, interlinea 1.5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Times New Roman carattere 12 e stampato fronte/retro, interlinea 1.5"
+    }
+   },
+   "dokumenti": [
+    "https://www.scienzeumanesociali.unisalento.it/documents/1356337/18269165/Regolamento_tesi_SFP_giugno_2023.pdf/e2464652-f3eb-35f2-1b21-e00d6fa710f2"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-messina-scipog",
+   "unos": "it-universita-degli-studi-di-messina-scipog-1",
+   "ustanova": "Università degli Studi di Messina",
+   "jedinica": "Dipartimento di Scienze Politiche e Giuridiche",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "pravila": {
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Superiore: 3 cm Inferiore: 2,5 cm Destro: 2,5 cm Sinistro: 2,5 cm"
+    },
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "carattere: Times New Roman;"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "12 punti per il titolo dei paragrafi ed il testo corrente"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "interlinea: 1,5 righe"
+    }
+   },
+   "dokumenti": [
+    "https://scipog.unime.it/sites/dip09/files/2025-12/Vademecum%20Tesi%20Unime%20Scipog.docx"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-messina-vet",
+   "unos": "it-universita-degli-studi-di-messina-vet-1",
+   "ustanova": "Università degli Studi di Messina",
+   "jedinica": "Dipartimento di Scienze Veterinarie",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Scuola di Specializzazione in Fisiopatologia della riproduzione degli animali domestici"
+   },
+   "pravila": {
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 2,
+      "desno": 2
+     },
+     "citat": "margini tutti 2 cm, rilegatura 1,5 cm; Times New Roman 12"
+    },
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "margini tutti 2 cm, rilegatura 1,5 cm; Times New Roman 12"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "margini tutti 2 cm, rilegatura 1,5 cm; Times New Roman 12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "interlinea 1,5; testo giustificato"
+    }
+   },
+   "napomena": "Tesi di specializzazione (poslijediplomski stručni studij).",
+   "dokumenti": [
+    "https://vet.unime.it/sites/dip01/files/2023-02/3%29%20Template%20e%20procedura%20stesura%20tesi.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-dce",
+   "unos": "it-universita-degli-studi-di-modena-e-reggio-emilia-dce-1",
+   "ustanova": "Università degli Studi di Modena e Reggio Emilia",
+   "jedinica": "Dipartimento di Comunicazione ed Economia",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Corso di laurea magistrale in Management e Comunicazione d’Impresa"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Carattere: Times New Roman 12 - Interlinea: 1,5 - Margini: 2,5 (superiore, inferiore, destra, sinistra)"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Carattere: Times New Roman 12 - Interlinea: 1,5 - Margini: 2,5 (superiore, inferiore, destra, sinistra)"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Carattere: Times New Roman 12 - Interlinea: 1,5 - Margini: 2,5 (superiore, inferiore, destra, sinistra)"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Carattere: Times New Roman 12 - Interlinea: 1,5 - Margini: 2,5 (superiore, inferiore, destra, sinistra)"
+    }
+   },
+   "dokumenti": [
+    "https://www.dce.unimore.it/sites/dip03/files/2025-11/Linee%20guida%20per%20stesura%20tesi%20MCI.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-dce",
+   "unos": "it-universita-degli-studi-di-modena-e-reggio-emilia-dce-2",
+   "ustanova": "Università degli Studi di Modena e Reggio Emilia",
+   "jedinica": "Dipartimento di Comunicazione ed Economia",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Corso di laurea magistrale in Economia e Diritto per la Sostenibilità delle Organizzazioni"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Carattere: Times New Roman 12 - Interlinea: 1,5 - Margini: 2,5 (superiore, inferiore, destra, sinistra)"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Carattere: Times New Roman 12 - Interlinea: 1,5 - Margini: 2,5 (superiore, inferiore, destra, sinistra)"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Carattere: Times New Roman 12 - Interlinea: 1,5 - Margini: 2,5 (superiore, inferiore, destra, sinistra)"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Carattere: Times New Roman 12 - Interlinea: 1,5 - Margini: 2,5 (superiore, inferiore, destra, sinistra)"
+    }
+   },
+   "dokumenti": [
+    "https://www.dce.unimore.it/sites/dip03/files/2025-11/Linee%20guida%20per%20stesura%20tesi%20EDISO.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-dce",
+   "unos": "it-universita-degli-studi-di-modena-e-reggio-emilia-dce-3",
+   "ustanova": "Università degli Studi di Modena e Reggio Emilia",
+   "jedinica": "Dipartimento di Comunicazione ed Economia",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Corso di laurea triennale in Analisi dei Dati per l’Impresa e la Finanza"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "carattere: Times New Roman 12"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "carattere: Times New Roman 12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "interlinea: 1,5"
+    }
+   },
+   "dokumenti": [
+    "https://www.dce.unimore.it/sites/dip03/files/2025-07/Linee%20guida%20per%20stesura%20tesi%20Analisi%20dei%20Dati%20per%20l%27Impresa%20e%20la%20Finanza.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-dce",
+   "unos": "it-universita-degli-studi-di-modena-e-reggio-emilia-dce-4",
+   "ustanova": "Università degli Studi di Modena e Reggio Emilia",
+   "jedinica": "Dipartimento di Comunicazione ed Economia",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Corso di laurea triennale in Scienze della Comunicazione"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "carattere: Times New Roman 12"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "carattere: Times New Roman 12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "interlinea: 1,5"
+    }
+   },
+   "dokumenti": [
+    "https://www.dce.unimore.it/sites/dip03/files/2024-03/Linee%20guida%20per%20stesura%20tesi%20Scienze%20della%20Comunicazione.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-dce",
+   "unos": "it-universita-degli-studi-di-modena-e-reggio-emilia-dce-5",
+   "ustanova": "Università degli Studi di Modena e Reggio Emilia",
+   "jedinica": "Dipartimento di Comunicazione ed Economia",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Corso di laurea triennale in Marketing e Organizzazione d’Impresa"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "carattere: Times New Roman 12"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "carattere: Times New Roman 12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "interlinea: 1,5"
+    }
+   },
+   "dokumenti": [
+    "https://www.dce.unimore.it/sites/dip03/files/2024-03/Linee%20guida%20per%20stesura%20tesi%20Marketing%20e%20Organizzazione%20d%27Impresa.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-dce",
+   "unos": "it-universita-degli-studi-di-modena-e-reggio-emilia-dce-6",
+   "ustanova": "Università degli Studi di Modena e Reggio Emilia",
+   "jedinica": "Dipartimento di Comunicazione ed Economia",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "LM Pubblicità, comunicazione digitale e creatività d’impresa"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Arial"
+     ],
+     "citat": "Carattere suggerito: Times New Roman o Arial",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "dimensione 12 per il corpo del testo",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Interlinea: 1,5 per una migliore leggibilità",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Margini consigliati: 2,5 cm su tutti i lati",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.dce.unimore.it/sites/dip03/files/2025-02/Linee%20guida%20per%20stesura%20tesi%20PICI.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-dismi",
+   "unos": "it-universita-degli-studi-di-modena-e-reggio-emilia-dismi-1",
+   "ustanova": "Università degli Studi di Modena e Reggio Emilia",
+   "jedinica": "Dipartimento di Scienze e Metodi dell'Ingegneria",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "va bene Times New Roman con dimensione 12",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "va bene Times New Roman con dimensione 12",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 2,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "I margini sono: destro 2,5 cm; sinistro 3,5 cm; superiore 3,0 cm, inferiore 2,0 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.dismi.unimore.it/sites/dip09/files/2024-01/Esame%20di%20Laurea%20-%20Norme%20e%20Suggerimenti.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-dscg",
+   "unos": "it-universita-degli-studi-di-modena-e-reggio-emilia-dscg-1",
+   "ustanova": "Università degli Studi di Modena e Reggio Emilia",
+   "jedinica": "Dipartimento di Scienze Chimiche e Geologiche",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Corso di Laurea in Scienze Geologiche"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Font: Times New Roman • Corpo del testo: 12 pt",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Corpo del testo: 12 pt",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Interlinea: 1,5 • Allineamento: giustificato",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "Margini consigliati: o Sinistro: 3 cm o Destro: 2,5 cm o Superiore: 2,5 cm o Inferiore: 2,5 cm",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.dscg.unimore.it/sites/dip06/files/2026-03/GUIDA%20PER%20LA%20TESI%20DI%20LAUREA%20TRIENNALE%20.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-dscg",
+   "unos": "it-universita-degli-studi-di-modena-e-reggio-emilia-dscg-2",
+   "ustanova": "Università degli Studi di Modena e Reggio Emilia",
+   "jedinica": "Dipartimento di Scienze Chimiche e Geologiche",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Corso di Laurea Magistrale in Geoscienze, Georischi e Georisorse"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Font: Times New Roman • Corpo del testo: 12 pt",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Corpo del testo: 12 pt",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Interlinea: 1,5 • Allineamento: giustificato",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "Margini consigliati: o Sinistro: 3 cm o Destro: 2,5 cm o Superiore: 2,5 cm o Inferiore: 2,5 cm",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.dscg.unimore.it/sites/dip06/files/2026-03/GUIDA%20PER%20LA%20TESI%20DI%20LAUREA%20MAGISTRALE%20.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-dscg",
+   "unos": "it-universita-degli-studi-di-modena-e-reggio-emilia-dscg-3",
+   "ustanova": "Università degli Studi di Modena e Reggio Emilia",
+   "jedinica": "Dipartimento di Scienze Chimiche e Geologiche",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Laurea triennale in Scienze Naturali e magistrale in Didattica e Comunicazione delle Scienze"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "normalmente dimensione 12",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.dscg.unimore.it/sites/dip06/files/2024-02/GUIDA-PER-LA-TESI-DI-LAUREA-pubblicato.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-dscg",
+   "unos": "it-universita-degli-studi-di-modena-e-reggio-emilia-dscg-4",
+   "ustanova": "Università degli Studi di Modena e Reggio Emilia",
+   "jedinica": "Dipartimento di Scienze Chimiche e Geologiche",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "dimensione del carattere 12 punti",
+     "preporuka": true
+    }
+   },
+   "napomena": "Interlinea „al massimo 1,5” i margine 2 do 3 cm zadani su kao granice.",
+   "dokumenti": [
+    "https://www.dscg.unimore.it/it/didattica/come-ci-si-laurea/redazione-tesi"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-fim",
+   "unos": "it-universita-degli-studi-di-modena-e-reggio-emilia-fim-1",
+   "ustanova": "Università degli Studi di Modena e Reggio Emilia",
+   "jedinica": "Dipartimento di Scienze Fisiche, Informatiche e Matematiche",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "dimensione del carattere 12 punti",
+     "preporuka": true
+    }
+   },
+   "napomena": "Interlinea „al massimo 1,5” i margine 2 do 3 cm zadani su kao granice.",
+   "dokumenti": [
+    "https://www.fim.unimore.it/it/didattica/organizzazione-didattica/come-ci-si-laurea/redazione-tesi"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-dslc",
+   "unos": "it-universita-degli-studi-di-modena-e-reggio-emilia-dslc-1",
+   "ustanova": "Università degli Studi di Modena e Reggio Emilia",
+   "jedinica": "Dipartimento di Studi Linguistici e Culturali",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "dimensione del carattere: 12 punti"
+    }
+   },
+   "napomena": "Prored samo gornja granica (1,5), margine raspon.",
+   "dokumenti": [
+    "https://www.dslc.unimore.it/it/didattica/tesi-e-prove-finali/redazione-della-tesi-laurea-magistrale"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-dslc",
+   "unos": "it-universita-degli-studi-di-modena-e-reggio-emilia-dslc-2",
+   "ustanova": "Università degli Studi di Modena e Reggio Emilia",
+   "jedinica": "Dipartimento di Studi Linguistici e Culturali",
+   "vrste": [
+    "završni"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "dimensione del carattere: 12 punti"
+    }
+   },
+   "napomena": "Prored samo gornja granica (1,5), margine raspon.",
+   "dokumenti": [
+    "https://www.dslc.unimore.it/it/didattica/tesi-e-prove-finali/redazione-della-prova-finale-laurea-triennale"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-giurisprudenza",
+   "unos": "it-universita-degli-studi-di-modena-e-reggio-emilia-giurisprudenza-1",
+   "ustanova": "Università degli Studi di Modena e Reggio Emilia",
+   "jedinica": "Dipartimento di Giurisprudenza",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "o carattere Times New Roman, dimensione 12, interlinea 1,5"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "o carattere Times New Roman, dimensione 12, interlinea 1,5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "o carattere Times New Roman, dimensione 12, interlinea 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "o margini: 2,5 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.giurisprudenza.unimore.it/sites/dip10/files/2026-07/LINEE%20GUIDA%20PER%20LA%20TESI%20DI%20LAUREA_def.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-napoli-federico-ii-dipartimento-di-scienze-della-terra-dell",
+   "unos": "it-universita-degli-studi-di-napoli-federico-ii-dipartimento-di-scienze-della-terra-dell-1",
+   "ustanova": "Università degli Studi di Napoli Federico II",
+   "jedinica": "Dipartimento di Scienze della Terra, dell'Ambiente e delle Risorse",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Laurea triennale in Scienze geologiche"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "(carattere 12, interlinea 1.5, inclusi bibliografia e figure)"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "(carattere 12, interlinea 1.5, inclusi bibliografia e figure)"
+    }
+   },
+   "dokumenti": [
+    "https://www.distar.unina.it/it/per-laurearsi"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-padova-biomed",
+   "unos": "it-universita-degli-studi-di-padova-biomed-1",
+   "ustanova": "Università degli Studi di Padova",
+   "jedinica": "Dipartimento di Scienze biomediche - DSB",
+   "vrste": [
+    "završni"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Arial"
+     ],
+     "citat": "Allowed fonts: Times New Roman or Arial"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Font size: 12 pt"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Line spacing: 1.5 lines"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 2,
+      "desno": 2
+     },
+     "citat": "top and bottom: 3 cm - right and left: 2 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.biomed.unipd.it/sites/biomed.unipd.it/files/Thesis%20guidelines_0.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-padova-medicinadimed",
+   "unos": "it-universita-degli-studi-di-padova-medicinadimed-1",
+   "ustanova": "Università degli Studi di Padova",
+   "jedinica": "Dipartimento di Medicina - DIMED",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Corso di Laurea Magistrale in Scienze e Tecniche dell’attività motoria preventiva e adattata"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "utilizzando il font Times New Roman, corpo 12"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "utilizzando il font Times New Roman, corpo 12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "corpo 12, giustificato, interlinea 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "margine del lato di rilegatura 3 cm, margine libero 2,5 cm, margine superiore e inferiore 3 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.medicinadimed.unipd.it/sites/medicinadimed.unipd.it/files/REGOLAMENTO%20TESI.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-padova-spgi",
+   "unos": "it-universita-degli-studi-di-padova-spgi-1",
+   "ustanova": "Università degli Studi di Padova",
+   "jedinica": "Dipartimento di Scienze politiche, giuridiche e Studi internazionali - SPGI",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Corso di laurea in Scienze politiche, Relazioni internazionali, Diritti umani"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "font: Times New Roman dimensione 12 per il testo"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "font: Times New Roman dimensione 12 per il testo"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "interlinea: 1,5 e allineamento giustificato"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "margini superiore, inferiore, destro e sinistro: 3 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.spgi.unipd.it/sites/spgi.unipd.it/files/LINEE%20GUIDA%20PER%20TESI%20SRD_def.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-padova-spgi",
+   "unos": "it-universita-degli-studi-di-padova-spgi-2",
+   "ustanova": "Università degli Studi di Padova",
+   "jedinica": "Dipartimento di Scienze politiche, giuridiche e Studi internazionali - SPGI",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Corso di laurea in Scienze politiche"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "font: Times New Roman dimensione 12 per il testo"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "font: Times New Roman dimensione 12 per il testo"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "interlinea: 1,5 e allineamento giustificato"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "margini superiore, inferiore, destro e sinistro: 3 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.spgi.unipd.it/sites/spgi.unipd.it/files/LINEE%20GUIDA%20PER%20TESI%20SP_approvate.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-parma-gspi",
+   "unos": "it-universita-degli-studi-di-parma-gspi-1",
+   "ustanova": "Università degli Studi di Parma",
+   "jedinica": "Dipartimento di Giurisprudenza, Studî Politici e Internazionali",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Il corpo del carattere con dimensione 11 per il testo e 9 per le note",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://gspi.unipr.it/didattica/esami-di-laurea/tesi"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-parma-saf",
+   "unos": "it-universita-degli-studi-di-parma-saf-1",
+   "ustanova": "Università degli Studi di Parma",
+   "jedinica": "Dipartimento di Scienze degli Alimenti e del Farmaco",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Corso di Laurea Magistrale in Scienze e Tecnologie Alimentari"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "redatta con carattere 12, interlinea 1.5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "redatta con carattere 12, interlinea 1.5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "2.5 cm di bordo su ogni lato della pagina"
+    }
+   },
+   "dokumenti": [
+    "https://saf.unipr.it/sites/saf/files/2025-08/allegato_1_-_linee_guida_per_la_scrittura_della_tesi_sta_lm_-_2025-2026_e_successivi_0.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-parma-sve",
+   "unos": "it-universita-degli-studi-di-parma-sve-1",
+   "ustanova": "Università degli Studi di Parma",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Corso di Laurea Magistrale Trade e Consumer Marketing"
+   },
+   "pravila": {
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Consigli da seguire : • Interlinea 1,5",
+     "preporuka": true
+    },
+    "font": {
+     "vrijednost": [
+      "Calibri",
+      "Times New Roman"
+     ],
+     "citat": "Carattere semplice : Calibrì e Times New Roman",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Dimensione del carattere 12",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Margini 2,5 cm",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://corsi.unipr.it/sites/default/files/2026-12/INCONTRO%20TESI%202026.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-perugia-dimec",
+   "unos": "it-universita-degli-studi-di-perugia-dimec-1",
+   "ustanova": "Università degli Studi di Perugia",
+   "jedinica": "Dipartimento di Medicina e Chirurgia",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Corso di Laurea in Tecniche di Laboratorio Biomedico"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Arial"
+     ],
+     "citat": "carattere Times New Roman o Arial",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": [
+      12,
+      14
+     ],
+     "citat": "corpo punti 12 o 14",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "interlinea 1,5; - rientro prima riga",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3.5,
+      "lijevo": 5,
+      "desno": 3
+     },
+     "citat": "margine superiore 3 cm - margine inferiore 3,5 cm; - margine sinistro 5 cm; - margine destro 3 cm",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://dimec.unipg.it/files/docs/sezioni/sezione-cdl-tecniche-di-laboratorio-biomedico/guida-tesi-di-laurea-tlb-web.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-perugia-dimec",
+   "unos": "it-universita-degli-studi-di-perugia-dimec-2",
+   "ustanova": "Università degli Studi di Perugia",
+   "jedinica": "Dipartimento di Medicina e Chirurgia",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Corso di Laurea in Infermieristica, sede di Foligno"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Calibri",
+      "Franklin Gothic Book",
+      "Palatino Linotype",
+      "Times New Roman"
+     ],
+     "citat": "✓ Arial ✓ Calibri ✓ Franklin Gothic Book ✓ Palatino Linotype ✓ Times New Roman"
+    },
+    "velicina": {
+     "vrijednost": [
+      12,
+      14
+     ],
+     "citat": "Corpo del Testo – 12 o 14"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "✓ Interlinea 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 4,
+      "desno": 3
+     },
+     "citat": "✓ Margine Superiore 3 cm ✓ Margine Inferiore 3 cm ✓ Margine Sinistro 4 cm ✓ Margine Destro 3 cm"
+    }
+   },
+   "dokumenti": [
+    "https://dimec.unipg.it/files/docs/sezioni/sezione-cdl-infermieristica-foligno/documenti/guida_elaborazione_tesi_cli_foligno_2024.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-perugia-ing",
+   "unos": "it-universita-degli-studi-di-perugia-ing-1",
+   "ustanova": "Università degli Studi di Perugia",
+   "jedinica": "Dipartimento di Ingegneria",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Corso di laurea in Ingegneria Meccanica"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": [
+      11,
+      12
+     ],
+     "citat": "è in stile \"Normale\" (formato carattere 11 o 12 pt)"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "superiore = inferiore = sinistro = destro = 2.5 cm"
+    }
+   },
+   "dokumenti": [
+    "https://ing.unipg.it/files/docs/sezioni/ingegneria-meccanica/tesi/template_tesi_meccanica_word.docx"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-roma-foro-italico-sve",
+   "unos": "it-universita-degli-studi-di-roma-foro-italico-sve-1",
+   "ustanova": "Università degli Studi di Roma Foro italico",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "prored": {
+     "vrijednost": 1.15,
+     "citat": "Si deve utilizzare l’interlinea 1,15"
+    },
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Times New Roman"
+     ],
+     "citat": "I caratteri suggeriti sono Arial e Times New Roman, corpo 12",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "I caratteri suggeriti sono Arial e Times New Roman, corpo 12",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 3,
+      "lijevo": 4,
+      "desno": 2
+     },
+     "citat": "4 cm di margine sinistro; 2 cm di lato destro e margine alto, 3 cm di margine basso",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.uniroma4.it/wp-content/uploads/2025/03/Linee-Guida-per-la-stesura-della-tesi-di-laurea-di-II-livello-edizione-2025.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-roma-tor-vergata-sve",
+   "unos": "it-universita-degli-studi-di-roma-tor-vergata-sve-1",
+   "ustanova": "Università degli Studi di Roma Tor Vergata",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "opseg": {
+    "odsjek": "Dottorato di ricerca in Studi comparati"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Per la formattazione del carattere: font Times New Roman, corpo 14"
+    },
+    "velicina": {
+     "vrijednost": 14,
+     "citat": "Per la formattazione del carattere: font Times New Roman, corpo 14"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Per la formattazione del paragrafo: interlinea 1,5"
+    }
+   },
+   "dokumenti": [
+    "https://www-2020.dottoratostudicomparati.uniroma2.it/wp-content/uploads/2014/07/NORME-PER-LA-STESURA-DEL-PROGETTO-DI-RICERCA-E-DELLA-TESI-DI-DOTTORATO-2014.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-sassari-dissuf",
+   "unos": "it-universita-degli-studi-di-sassari-dissuf-1",
+   "ustanova": "Università degli Studi di Sassari",
+   "jedinica": "Dipartimento di Storia, scienze dell'uomo e della formazione",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Corso di Laurea in Scienze dell’Educazione (L-19)"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Il corpo del testo dovrà essere di dimensioni 12 con interlinea 1"
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "Il corpo del testo dovrà essere di dimensioni 12 con interlinea 1"
+    }
+   },
+   "dokumenti": [
+    "https://www.dissuf.uniss.it/it/didattica/prova-finale-di-laurea-tesi-o-elaborato-finale"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-sassari-ingegneria",
+   "unos": "it-universita-degli-studi-di-sassari-ingegneria-1",
+   "ustanova": "Università degli Studi di Sassari",
+   "jedinica": "Dipartimento di Ingegneria",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "pravila": {
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "margini superiori, inferiori, sinistro e destro di 2.5 cm",
+     "preporuka": true
+    },
+    "font": {
+     "vrijednost": [
+      "Palatino Linotype"
+     ],
+     "citat": "il font Palatino Linotype con dimensione 11 pt",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "il font Palatino Linotype con dimensione 11 pt",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "interlinea singola; si può inserire una spaziatura di 6 pt",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://ingegneria.uniss.it/sites/st12/files/2026-01/template_tesi_uniss.docx"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-sassari-sve",
+   "unos": "it-universita-degli-studi-di-sassari-sve-1",
+   "ustanova": "Università degli Studi di Sassari",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Corso di Laurea Magistrale in Farmacia"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "“Times New Roman”; carattere 12, interlinea 1,5"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "carattere 12, interlinea 1,5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "carattere 12, interlinea 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "impostare la pagina lasciando 2,5 cm per ciascun bordo"
+    }
+   },
+   "dokumenti": [
+    "https://sdr.medicinachirurgia.uniss.it/sites/st03/files/2025-08/_linee_guida_tesi_aggiornate_verbale_7_marzo_2022_frontespizio_2023.docx_0.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-siena-dipartimento-di-scienze-della-formazione",
+   "unos": "it-universita-degli-studi-di-siena-dipartimento-di-scienze-della-formazione-1",
+   "ustanova": "Università degli Studi di Siena",
+   "jedinica": "Dipartimento di Scienze della formazione, scienze umane e della comunicazione interculturale",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Arezzo"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "carattere: Times New Roman - stile: Normale (Tondo)"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "delle appendici (eventuali): 12 pt"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "interlinea: 1,5 per il testo"
+    }
+   },
+   "dokumenti": [
+    "https://www.unisi.it/sites/default/files/allegati/Linee%20guida%20per%20la%20redazione%2C%20la%20valutazione%20e%20la%20discussione%20della%20prova%20finale_sito_CdS%20vecchio%20ordinamento%20quadriennale_D.M.%20509.99.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-trento-sociologia",
+   "unos": "it-universita-degli-studi-di-trento-sociologia-1",
+   "ustanova": "Università degli Studi di Trento",
+   "jedinica": "Dipartimento di Sociologia e Ricerca Sociale",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Helvetica"
+     ],
+     "citat": "carattere Arial o Helvetica; corpo del testo 12, delle note 10"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "carattere Arial o Helvetica; corpo del testo 12, delle note 10"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "La tesi deve essere composta a spazio 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "con ampi margini laterali (3 cm almeno per ogni lato)",
+     "preporuka": true
+    }
+   },
+   "napomena": "Margine: „laterali” uz „per ogni lato”, donja granica.",
+   "dokumenti": [
+    "https://corsi.unitn.it/sites/cds/files/2024-11/linee-guida-redazione-elaborato-tesi-dsrs.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-trento-corsi",
+   "unos": "it-universita-degli-studi-di-trento-corsi-1",
+   "ustanova": "Università degli Studi di Trento",
+   "jedinica": "Instituto Superior Técnico de Lisboa-IST",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Corso di Laurea Magistrale a ciclo unico in Medicina e Chirurgia"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Arial"
+     ],
+     "citat": "carattere Times New Roman o Arial, corpo del testo 12, delle note 10, con interlinea 1,5"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "carattere Times New Roman o Arial, corpo del testo 12, delle note 10, con interlinea 1,5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "carattere Times New Roman o Arial, corpo del testo 12, delle note 10, con interlinea 1,5"
+    }
+   },
+   "dokumenti": [
+    "https://corsi.unitn.it/sites/cds/files/2026-02/linee-guida-redazione-tesi-lmcu-medicina-chirurgia.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-trento-corsi",
+   "unos": "it-universita-degli-studi-di-trento-corsi-2",
+   "ustanova": "Università degli Studi di Trento",
+   "jedinica": "Instituto Superior Técnico de Lisboa-IST",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Dipartimento di Ingegneria e Scienza dell’Informazione"
+   },
+   "pravila": {
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 2.5,
+      "desno": 1.5
+     },
+     "citat": "superiore e inferiore 2 cm, esterno 1.5 cm, interno 2.5 cm"
+    },
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Font testo principale: Times New Roman, 11 pt"
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Font testo principale: Times New Roman, 11 pt"
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "Interlinea: 1 e. Lunghezza"
+    }
+   },
+   "dokumenti": [
+    "https://corsi.unitn.it/sites/cds/files/2025-12/linee-guida-prova-finale-lauree-disi-2025_0.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-trento-corsi",
+   "unos": "it-universita-degli-studi-di-trento-corsi-3",
+   "ustanova": "Università degli Studi di Trento",
+   "jedinica": "Instituto Superior Técnico de Lisboa-IST",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Dipartimento di Ingegneria e Scienza dell’Informazione"
+   },
+   "pravila": {
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 2.5,
+      "desno": 1.5
+     },
+     "citat": "superiore e inferiore 2 cm, esterno 1.5 cm, interno 2.5 cm"
+    },
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Font testo principale: Times New Roman, 11 pt"
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Font testo principale: Times New Roman, 11 pt"
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "Interlinea: 1 e. Lunghezza"
+    }
+   },
+   "dokumenti": [
+    "https://corsi.unitn.it/sites/cds/files/2025-12/linee-guida-prova-finale-lm-disi-2025_0.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-udine-sve",
+   "unos": "it-universita-degli-studi-di-udine-sve-1",
+   "ustanova": "Università degli Studi di Udine",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Corso di laurea in Scienze e Tecnologie Multimediali"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "di dimensione consigliata 11 punti e massima di 12 punti",
+     "preporuka": true
+    }
+   },
+   "napomena": "Margine raspon 2 do 3 cm, prored samo gornja granica.",
+   "dokumenti": [
+    "https://www.uniud.it/it/didattica/corsi/area-scientifica/scienze-matematiche-informatiche-multimediali-fisiche/laurea/scienze-tecnologie-multimediali/laurearsi/regolamento-esame-laurea/regolamento-di-tesi-e-dellesame-finale-di-laurea-new-in-vigore-da-luglio-2022-ideg-sessione-2021-22"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-udine-sve",
+   "unos": "it-universita-degli-studi-di-udine-sve-2",
+   "ustanova": "Università degli Studi di Udine",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Corso di laurea Allevamento e Salute Animale"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "carattere: Times New Roman, titoli dei capitoli",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "corpo del testo: 12 (normale)",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "interlinea: 1.5 spaziatura prima e dopo",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 3,
+      "desno": 2
+     },
+     "citat": "margine superiore: 2 cm margine inferiore: 2 cm margine sinistro: 3 cm margine destro: 2 cm",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.uniud.it/it/didattica/corsi/area-scientifica/agraria/laurea/allevamento-e-salute-animale/laurearsi/regolamento-esame-laurea/linee-guida-stesura-tesi-laurea/linee-guida-preparazione-tesi-di-laurea-asa-e-criteri-attribuzione-voto.pdf/download"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-g-d-annunzio-chieti-pescara-sve",
+   "unos": "it-universita-degli-studi-g-d-annunzio-chieti-pescara-sve-1",
+   "ustanova": "Università degli Studi \"G. d'Annunzio\" Chieti-Pescara",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Corso di studio RSPSC (DISFIPES)"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Arial"
+     ],
+     "citat": "font Times New Roman o Arial"
+    },
+    "velicina": {
+     "vrijednost": [
+      12,
+      13
+     ],
+     "citat": "corpo del testo di 12 o 13 punti"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "margini destro-sinistro e superiore-inferiore di 2,5 cm"
+    }
+   },
+   "napomena": "Prored u izvorniku piše „1,5 cm”, pa nije upisan.",
+   "dokumenti": [
+    "https://rspsci.unich.it/pagina-prova-finale-1228"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-g-d-annunzio-chieti-pescara-sve",
+   "unos": "it-universita-degli-studi-g-d-annunzio-chieti-pescara-sve-2",
+   "ustanova": "Università degli Studi \"G. d'Annunzio\" Chieti-Pescara",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Corso di laurea in Sociologia e Criminologia (DISFIPES)"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Arial"
+     ],
+     "citat": "font Times New Roman o Arial"
+    },
+    "velicina": {
+     "vrijednost": [
+      12,
+      13
+     ],
+     "citat": "corpo del testo di 12 o 13 punti"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "margini destro-sinistro e superiore-inferiore di 2,5 cm"
+    }
+   },
+   "napomena": "Prored u izvorniku piše „1,5 cm”, pa nije upisan.",
+   "dokumenti": [
+    "https://sec.unich.it/pagina-prova-finale-1226"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-guglielmo-marconi-sve",
+   "unos": "it-universita-degli-studi-guglielmo-marconi-sve-1",
+   "ustanova": "Università degli Studi Guglielmo Marconi",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Master in Servizi e Politiche Attive del Lavoro"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Carattere da utilizzare: Times New Roman"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Grandezza del carattere: 12pt, interlinea 1,5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Grandezza del carattere: 12pt, interlinea 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Margine DX 2,5; Margine superiore 3; Margine Inferiore 3,5"
+    }
+   },
+   "napomena": "Sveučilišni master; lijevo 2,5 + 1 cm uveza.",
+   "dokumenti": [
+    "https://www.unimarconi.it/wp-content/uploads/Vademecum_tesi_Master_in_Servizi_e_Politiche_Attive_del_Lavoro.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-guglielmo-marconi-sve",
+   "unos": "it-universita-degli-studi-guglielmo-marconi-sve-2",
+   "ustanova": "Università degli Studi Guglielmo Marconi",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "carattere del corpo del testo: Times New Roman, dimensione 12;"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "carattere del corpo del testo: Times New Roman, dimensione 12;"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "interlinea: 1,5;"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "margini: 3 cm."
+    }
+   },
+   "dokumenti": [
+    "https://www.unimarconi.it/indicazioni-per-la-prova-finale/"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-roma-tre-economia",
+   "unos": "it-universita-degli-studi-roma-tre-economia-1",
+   "ustanova": "Università degli Studi Roma Tre",
+   "jedinica": "Dipartimento di Economia",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "margini laterali 25mm, superiore 30mm, inferiore 25 mm"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "interlinea 1.5 righe"
+    },
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "font Times New Roman 12"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "font Times New Roman 12"
+    }
+   },
+   "dokumenti": [
+    "https://economia.uniroma3.it/wp-content/uploads/sites/5/file_locked/2019/09/Linee-guida-per-lediting-della-tesi-di-dottorato.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-roma-tre-scienze",
+   "unos": "it-universita-degli-studi-roma-tre-scienze-1",
+   "ustanova": "Università degli Studi Roma Tre",
+   "jedinica": "Dipartimento di Scienze",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Corso di laurea in Scienze Biologiche"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "con carattere Times New Roman 12 ed interlinea 1,5"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "con carattere Times New Roman 12 ed interlinea 1,5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "con carattere Times New Roman 12 ed interlinea 1,5"
+    }
+   },
+   "dokumenti": [
+    "https://scienze.uniroma3.it/didattica/sedute-di-laurea/regolamento-esame-di-laurea-scienze-biologiche/"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-roma-tre-scienze",
+   "unos": "it-universita-degli-studi-roma-tre-scienze-2",
+   "ustanova": "Università degli Studi Roma Tre",
+   "jedinica": "Dipartimento di Scienze",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Corso di laurea in Scienze e culture enogastronomiche"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Calibri"
+     ],
+     "citat": "carattere: calibri 12; interlinea: 1,5"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "carattere: calibri 12; interlinea: 1,5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "carattere: calibri 12; interlinea: 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 1.5,
+      "dolje": 1.5,
+      "lijevo": 2.5,
+      "desno": 1.5
+     },
+     "citat": "margini: superiore, inferiore e destro 1,5 cm, sinistro 2,5 cm"
+    }
+   },
+   "dokumenti": [
+    "https://scienze.uniroma3.it/didattica/sedute-di-laurea/istruzioni-per-lesame-di-laurea-scienze-e-culture-enogastronomiche/"
+   ]
+  },
+  {
+   "id": "it-universita-della-calabria-sve",
+   "unos": "it-universita-della-calabria-sve-1",
+   "ustanova": "Università della Calabria",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Corso di Laurea Magistrale in Lingue per la Comunicazione Internazionale"
+   },
+   "pravila": {
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2,
+      "lijevo": 2,
+      "desno": 2
+     },
+     "citat": "superiore 2,5, inferiore 2 cm, sinistro e destro 2 cm"
+    },
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "utilizzare Times New Roman 12, interlinea 1,5 per il corpo del testo"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "utilizzare Times New Roman 12, interlinea 1,5 per il corpo del testo"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "utilizzare Times New Roman 12, interlinea 1,5 per il corpo del testo"
+    }
+   },
+   "dokumenti": [
+    "https://www.unical.it/media/publications_attachments/22388/Linee_Guida_relative_alla_stesura_della_tesi_di_laurea_LM38.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-della-calabria-sve",
+   "unos": "it-universita-della-calabria-sve-2",
+   "ustanova": "Università della Calabria",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "CdL Triennale in Mediazione Linguistica"
+   },
+   "pravila": {
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2,
+      "lijevo": 2,
+      "desno": 2
+     },
+     "citat": "superiore 2,5, inferiore 2 cm, sinistro e destro 2 cm"
+    },
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "utilizzare Times New Roman 12, interlinea 1,5 per il corpo del testo"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "utilizzare Times New Roman 12, interlinea 1,5 per il corpo del testo"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "utilizzare Times New Roman 12, interlinea 1,5 per il corpo del testo"
+    }
+   },
+   "dokumenti": [
+    "https://www.unical.it/media/publications_attachments/14160/Norme_redazionali_elaborato_finale_CdS_Mediazione_Linguistica_1.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-della-valle-d-aosta-dipartimento-di-scienze-economiche-e-pol",
+   "unos": "it-universita-della-valle-d-aosta-dipartimento-di-scienze-economiche-e-pol-1",
+   "ustanova": "Università della Valle d'Aosta",
+   "jedinica": "Dipartimento di Scienze Economiche e Politiche",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "pravila": {
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "margine superiore e inferiore 2,5 cm e margine interno o sinistro e margine esterno o destro sempre di 2,5 cm"
+    },
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "per il corpo della tesi è bene avvalersi del Times New Roman 12",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "per il corpo della tesi è bene avvalersi del Times New Roman 12",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.univda.it/wp-content/uploads/2026/07/Linee-guida-stesura-tesi-504-KB.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-della-valle-d-aosta-sve",
+   "unos": "it-universita-della-valle-d-aosta-sve-1",
+   "ustanova": "Università della Valle d'Aosta",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Corso di laurea triennale in Psicologia"
+   },
+   "pravila": {
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "margini 2.5 sx, 2.5 dx, 2.5 superiore e 2.5 inferiore"
+    }
+   },
+   "dokumenti": [
+    "https://www.univda.it/wp-content/uploads/2026/10/Allegato-2-FAQ-tesi.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-di-pisa-cfs",
+   "unos": "it-universita-di-pisa-cfs-1",
+   "ustanova": "Università di Pisa",
+   "jedinica": "Dipartimento di Civilta' e Forme del Sapere",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Corso di laurea triennale in Storia"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": [
+      12,
+      13
+     ],
+     "citat": "con dimensioni di 12 o 13",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.cfs.unipi.it/wp-content/uploads/2022/01/Guida-La-tesi-di-laurea-triennale-in-storia.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-di-pisa-cfs",
+   "unos": "it-universita-di-pisa-cfs-2",
+   "ustanova": "Università di Pisa",
+   "jedinica": "Dipartimento di Civilta' e Forme del Sapere",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Corso di Laurea Magistrale in Storia dell’arte"
+   },
+   "pravila": {
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Margini della pagina (superiore/inferiore/destro/sinistro): almeno 2,5 cm",
+     "preporuka": true
+    },
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Times"
+     ],
+     "citat": "il font preferibile è il Times New Roman (per Windows) o Times (per Macintosh)",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Il corpo del carattere deve essere di almeno 12 punti",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "l’interlinea deve essere almeno 1,5",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.cfs.unipi.it/wp-content/uploads/2026/11/Regolamento-prova-finale-StArt_13-11-2026_def.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-di-pisa-dst",
+   "unos": "it-universita-di-pisa-dst-1",
+   "ustanova": "Università di Pisa",
+   "jedinica": "Dipartimento di Scienze della Terra",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Corso di Laurea in Scienze e Tecnologie Geologiche"
+   },
+   "pravila": {
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "2.5 cm per superiore e inferiore, e 3 cm per destro e sinistro",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Dimensione del carattere del testo: 11 punti",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.15,
+     "citat": "Interlinea: 1.15.",
+     "preporuka": true
+    }
+   },
+   "napomena": "Margine za elektroničku predaju; za tisak lijevo 3,175, desno 2,5 cm.",
+   "dokumenti": [
+    "https://www.dst.unipi.it/esami-wge-lm/item/download/3708_004b64c8c1d824c7db528eaef5eec165.html"
+   ]
+  },
+  {
+   "id": "it-universita-lum-giuseppe-degennaro-sve",
+   "unos": "it-universita-lum-giuseppe-degennaro-sve-1",
+   "ustanova": "Università LUM Giuseppe Degennaro",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Corso di Laurea magistrale a ciclo unico in Medicina e Chirurgia"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "11 pt (note 9 pt), interlinea 1,5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "11 pt (note 9 pt), interlinea 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "margini 2,5 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.lum.it/wp-content/uploads/2025/12/Linee_Guida_Tesi_Medicina_LUM.docx-Linee_Guida_Tesi_Medicina_LUM.docx-1.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-lum-giuseppe-degennaro-sve",
+   "unos": "it-universita-lum-giuseppe-degennaro-sve-2",
+   "ustanova": "Università LUM Giuseppe Degennaro",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Corso di Laurea in Infermieristica"
+   },
+   "pravila": {
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3.5,
+      "desno": 2
+     },
+     "citat": "superiore 3cm inferiore 3cm sinistro 3,5cm destro 2cm"
+    },
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Corpo della tesi (Times New Roman, pt 12; interlinea 1,5)"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Corpo della tesi (Times New Roman, pt 12; interlinea 1,5)"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Corpo della tesi (Times New Roman, pt 12; interlinea 1,5)"
+    }
+   },
+   "dokumenti": [
+    "https://www.lum.it/wp-content/uploads/2024/10/Norme-editoriali-per-tesi_-def.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-lum-giuseppe-degennaro-dipartimento-di-scienze-giuridiche-e-del",
+   "unos": "it-universita-lum-giuseppe-degennaro-dipartimento-di-scienze-giuridiche-e-del-1",
+   "ustanova": "Università LUM Giuseppe Degennaro",
+   "jedinica": "Dipartimento di Scienze Giuridiche e dell’Impresa",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "pravila": {
+    "margine": {
+     "vrijednost": {
+      "gore": 4,
+      "dolje": 4,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "Margini: 3 cm lato destro e lato sinistro; 4 cm superiore e inferiore",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 13,
+     "citat": "Carattere: times new roman 13 o similare",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "o similare - Interlinea: 1,5",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.lum.it/wp-content/uploads/2024/04/Linee-guida-compilazione-tesi-di-laurea-14-aprile-2024-1.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-per-stranieri-di-siena-dipartimento-di-studi-umanistici",
+   "unos": "it-universita-per-stranieri-di-siena-dipartimento-di-studi-umanistici-1",
+   "ustanova": "Università per stranieri di Siena",
+   "jedinica": "Dipartimento di Studi Umanistici",
+   "vrste": [
+    "završni"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "carattere di base Times New Roman, corpo 12"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "carattere di base Times New Roman, corpo 12"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2,
+      "lijevo": 2,
+      "desno": 2
+     },
+     "citat": "margini (in cm.): superiore 2,5, inferiore 2, sinistro 2, destro 2"
+    }
+   },
+   "napomena": "Prored u izvorniku piše „1,5 cm”, pa nije upisan.",
+   "dokumenti": [
+    "https://www.unistrasi.it/public/articoli/3771/Norme%20redazione%20tesi%20triennale_DISU.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-per-stranieri-di-siena-dipartimento-di-studi-umanistici",
+   "unos": "it-universita-per-stranieri-di-siena-dipartimento-di-studi-umanistici-2",
+   "ustanova": "Università per stranieri di Siena",
+   "jedinica": "Dipartimento di Studi Umanistici",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "carattere di base Times New Roman, corpo 12"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "carattere di base Times New Roman, corpo 12"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2,
+      "lijevo": 2,
+      "desno": 2
+     },
+     "citat": "margini (in cm.): superiore 2,5, inferiore 2, sinistro 2, destro 2"
+    }
+   },
+   "napomena": "Prored u izvorniku piše „1,5 cm”, pa nije upisan.",
+   "dokumenti": [
+    "https://www.unistrasi.it/public/articoli/3771/Norme%20redazione%20tesi%20magistrale_DISU.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-telematica-unitelma-sapienza-sve",
+   "unos": "it-universita-telematica-unitelma-sapienza-sve-1",
+   "ustanova": "Università telematica UNITELMA Sapienza",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "pravila": {
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 2,
+      "desno": 2
+     },
+     "citat": "margini superiore 2 cm inferiore 2 cm sinistro 2 cm destro 2 cm"
+    },
+    "font": {
+     "vrijednost": [
+      "Montserrat"
+     ],
+     "citat": "spaziatura: prima 11 pt dopo 11 pt interlinea singola carattere tipo: montserrat stile: regular dimensione: 10 pt"
+    },
+    "velicina": {
+     "vrijednost": 10,
+     "citat": "spaziatura: prima 11 pt dopo 11 pt interlinea singola carattere tipo: montserrat stile: regular dimensione: 10 pt"
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "spaziatura: prima 11 pt dopo 11 pt interlinea singola carattere tipo: montserrat stile: regular dimensione: 10 pt"
+    }
+   },
+   "dokumenti": [
+    "https://www.unitelmasapienza.it/wp-content/uploads/2022/06/vademecum_tesi.pdf"
+   ]
+  },
+  {
+   "id": "it-accademia-di-belle-arti-di-sassari-sve",
+   "unos": "it-accademia-di-belle-arti-di-sassari-sve-1",
+   "ustanova": "Accademia di Belle Arti di Sassari",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "I testi devono essere redatti utilizzando il font Times New Roman"
+    },
+    "velicina": {
+     "vrijednost": [
+      12,
+      13
+     ],
+     "citat": "ssere di 12 o 13 punti (le note vanno in corpo 10)"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "L’interlinea deve essere 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "‐sinistro e superiore‐inferiore deve essere di 2,5 cm.\n2. Il corpo del carattere deve e\n3. La misura dei margini destro"
+    }
+   },
+   "dokumenti": [
+    "https://www.accademiasironi.it/wp-content/uploads/archivio/regolamenti/NormeRedazTesiEsameFinaleAccademiaSassari_rev2012_v120607.pdf"
+   ]
+  },
+  {
+   "id": "it-conservatorio-di-musica-b-maderna-g-lettimi-sve",
+   "unos": "it-conservatorio-di-musica-b-maderna-g-lettimi-sve-1",
+   "ustanova": "Conservatorio di Musica “B. Maderna – G. Lettimi”",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "in carattere Times New Roman, interlinea singola, dimensione 12 per il testo"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "in carattere Times New Roman, interlinea singola, dimensione 12 per il testo"
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "in carattere Times New Roman, interlinea singola, dimensione 12 per il testo"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2,
+      "desno": 2
+     },
+     "citat": "cm. 2,5 margine inferiore e superiore; cm. 2,00 margine destro e sinistro"
+    }
+   },
+   "dokumenti": [
+    "https://madernalettimi.it/sites/default/files/2025-12/regolamento-corsi-i-e-ii-livello-2025bis-solo-norme-redazionali_0.pdf"
+   ]
+  },
+  {
+   "id": "it-conservatorio-di-musica-di-perugia-sve",
+   "unos": "it-conservatorio-di-musica-di-perugia-sve-1",
+   "ustanova": "Conservatorio di Musica di Perugia",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": [
+      12,
+      13
+     ],
+     "citat": "Carattere: 12 o 13pt",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2
+     },
+     "citat": "2,5 cm per il margine superiore, inferiore e sinistro (per la rilegatura); 2 cm per il margine destro.",
+     "preporuka": true
+    }
+   },
+   "napomena": "Prored „tra 1,10 e 1,50” izostavljen",
+   "dokumenti": [
+    "https://www.conservatorioperugia.it/wp-content/uploads/2023/03/Norme-Redazionali-per-Tesi.pdf"
+   ]
+  },
+  {
+   "id": "it-conservatorio-di-musica-g-b-martini-sve",
+   "unos": "it-conservatorio-di-musica-g-b-martini-sve-1",
+   "ustanova": "Conservatorio di Musica \"G.B. Martini\"",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "font Times New Roman; - corpo di lettera 13 o 14"
+    },
+    "velicina": {
+     "vrijednost": [
+      13,
+      14
+     ],
+     "citat": "corpo di lettera 13 o 14"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "interlinea 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.15,
+      "desno": 2.5
+     },
+     "citat": "margini di 2.5 cm eccetto il margine interno che sarà di 3.15 cm"
+    }
+   },
+   "napomena": "Lijeva 3,15 cm je unutarnja margina za uvez",
+   "dokumenti": [
+    "https://consbo.it/wp-content/uploads/2025/03/Regolamento_tesi_in_vigore_da_2023_24_corretta.pdf"
+   ]
+  },
+  {
+   "id": "it-conservatorio-di-musica-g-f-ghedini-sve",
+   "unos": "it-conservatorio-di-musica-g-f-ghedini-sve-1",
+   "ustanova": "Conservatorio di Musica G.F. Ghedini",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Courier",
+      "Times New Roman",
+      "Garamond",
+      "Bodoni"
+     ],
+     "citat": "alcuni font sono particolarmente consigliati per una migliore leggibilità del testo: Arial, Courier, Times New Roman; o per la loro eleganza (Garamond, Bodoni)",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": [
+      12,
+      14
+     ],
+     "citat": "delle appendici eventuali è di 12/14 pt"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "interlinea: 1,5 per il testo"
+    }
+   },
+   "dokumenti": [
+    "https://www.conservatoriocuneo.it/wp-content/uploads/2022/05/Linee-guida-per-la-redazione.pdf"
+   ]
+  },
+  {
+   "id": "it-conservatorio-di-musica-giuseppe-verdi-sve",
+   "unos": "it-conservatorio-di-musica-giuseppe-verdi-sve-1",
+   "ustanova": "Conservatorio di Musica \"Giuseppe Verdi\"",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Font consigliato: Times New Roman",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "font: Times New Roman (Times) corpo: 12 punti",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "spaziatura delle righe: 1,5 – ca. 35 righe a pagina",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 3,
+      "desno": 2
+     },
+     "citat": "Dimensioni dei margini pagina consigliati: sinistro 3 cm / destro 2 cm / alto 2 cm / basso 2 cm",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://conservatoriocomo.it/innominato_-_manuale_di_stile.pdf"
+   ]
+  },
+  {
+   "id": "it-conservatorio-di-musica-umberto-giordano-sve",
+   "unos": "it-conservatorio-di-musica-umberto-giordano-sve-1",
+   "ustanova": "Conservatorio di Musica Umberto Giordano",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "si utilizzi preferibilmente il carattere Times New Roman, corpo 12, interlinea 1,5. Per ragioni estetiche e/o di coerenza storiografico-stilistica si ammette l'uso",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "si utilizzi preferibilmente il carattere Times New Roman, corpo 12, interlinea 1,5.",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "si utilizzi preferibilmente il carattere Times New Roman, corpo 12, interlinea 1,5.",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3.5,
+      "desno": 3
+     },
+     "citat": "Margini: Superiore 3 cm Inferiore 3 cm Sinistro 3,5 cm Destro 3,0 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.conservatoriofoggia.it/wp-content/uploads/2019/04/Norme-redazionali-tesi-e-frontrespizio.pdf"
+   ]
+  },
+  {
+   "id": "it-conservatorio-di-musica-vecchi-tonelli-sve",
+   "unos": "it-conservatorio-di-musica-vecchi-tonelli-sve-1",
+   "ustanova": "Conservatorio di musica \"Vecchi Tonelli\"",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Carattere: Times New Roman."
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "12 punti per il corpo del testo e gli altri titoli"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Interlinea: 1,5 righe per il corpo del testo"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3.5,
+      "dolje": 3.5,
+      "lijevo": 3.5,
+      "desno": 3.5
+     },
+     "citat": "Margini: 3,5 cm per ogni lato del foglio."
+    }
+   },
+   "dokumenti": [
+    "https://www.vecchitonelli.it/wp-content/uploads/2026/09/Norme-per-la-stesura-della-tesi.pdf"
+   ]
+  },
+  {
+   "id": "it-libera-universita-maria-ss-assunta-sve",
+   "unos": "it-libera-universita-maria-ss-assunta-sve-1",
+   "ustanova": "Libera Università Maria SS. Assunta",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Corso di laurea magistrale LM-87"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "carattere Times New Roman, dimensione del carattere 12, interlinea 1,5, margine superiore, destro e inferiore 3 cm, margine sinistro 4 cm."
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "carattere Times New Roman, dimensione del carattere 12, interlinea 1,5, margine superiore, destro e inferiore 3 cm, margine sinistro 4 cm."
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "carattere Times New Roman, dimensione del carattere 12, interlinea 1,5, margine superiore, destro e inferiore 3 cm, margine sinistro 4 cm."
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 4,
+      "desno": 3
+     },
+     "citat": "carattere Times New Roman, dimensione del carattere 12, interlinea 1,5, margine superiore, destro e inferiore 3 cm, margine sinistro 4 cm."
+    }
+   },
+   "dokumenti": [
+    "https://backoffice.lumsa.it/sites/default/files/file/4160/2026-10/Linee-guida-LM87.pdf"
+   ]
+  },
+  {
+   "id": "it-libera-universita-maria-ss-assunta-sve",
+   "unos": "it-libera-universita-maria-ss-assunta-sve-2",
+   "ustanova": "Libera Università Maria SS. Assunta",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Corso di Laurea in Scienze del servizio sociale e del non profit (L-39)"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "caratteri di tipo Times New Roman, corpo 12, interlinea 1.5, margine di 3 cm per lato"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "caratteri di tipo Times New Roman, corpo 12, interlinea 1.5, margine di 3 cm per lato"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "caratteri di tipo Times New Roman, corpo 12, interlinea 1.5, margine di 3 cm per lato"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "caratteri di tipo Times New Roman, corpo 12, interlinea 1.5, margine di 3 cm per lato"
+    }
+   },
+   "dokumenti": [
+    "https://backoffice.lumsa.it/sites/default/files/file/4160/2026-10/Linee-guida-L39.pdf"
+   ]
+  },
+  {
+   "id": "it-libera-universita-maria-ss-assunta-dipartimento-di-scienze-umane",
+   "unos": "it-libera-universita-maria-ss-assunta-dipartimento-di-scienze-umane-1",
+   "ustanova": "Libera Università Maria SS. Assunta",
+   "jedinica": "Dipartimento di Scienze umane",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Corso di laurea magistrale in Pedagogia e progettazione socio-educativa (LM-85)"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "caratteri di tipo Times New Roman, corpo 12, interlinea doppia, margine di 3 cm. per lato"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "caratteri di tipo Times New Roman, corpo 12, interlinea doppia, margine di 3 cm. per lato"
+    },
+    "prored": {
+     "vrijednost": 2,
+     "citat": "caratteri di tipo Times New Roman, corpo 12, interlinea doppia, margine di 3 cm. per lato"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "caratteri di tipo Times New Roman, corpo 12, interlinea doppia, margine di 3 cm. per lato"
+    }
+   },
+   "dokumenti": [
+    "https://backoffice.lumsa.it/sites/default/files/file/3564/2026-09/Linee%20guida%20Pedagogia%20e%20progettazione%20socio-educativa%20%28LM85%29.pdf"
+   ]
+  },
+  {
+   "id": "it-pontificia-facolta-teologica-di-sicilia-sve",
+   "unos": "it-pontificia-facolta-teologica-di-sicilia-sve-1",
+   "ustanova": "Pontificia Facoltà Teologica di Sicilia",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "con un margine di tre cm. per ogni lato, che utilizza il font Times New Roman di 12 pt con interlinea 1,5"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "con un margine di tre cm. per ogni lato, che utilizza il font Times New Roman di 12 pt con interlinea 1,5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "con un margine di tre cm. per ogni lato, che utilizza il font Times New Roman di 12 pt con interlinea 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "con un margine di tre cm. per ogni lato, che utilizza il font Times New Roman di 12 pt con interlinea 1,5"
+    }
+   },
+   "dokumenti": [
+    "https://www.fatesi.it/wp-content/uploads/sites/2/2022/11/Regolamento-Fatesi-in-fase-di-aggiornamento.pdf"
+   ]
+  },
+  {
+   "id": "it-pontificia-universita-della-santa-croce-sve",
+   "unos": "it-pontificia-universita-della-santa-croce-sve-1",
+   "ustanova": "Pontificia Università della Santa Croce",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Istituto Superiore di Scienze Religiose"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times",
+      "Times New Roman"
+     ],
+     "citat": "usare il carattere Times o Times New Roman, corpo 12 punti, interlinea 1, 5, giustificato"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "usare il carattere Times o Times New Roman, corpo 12 punti, interlinea 1, 5, giustificato"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "usare il carattere Times o Times New Roman, corpo 12 punti, interlinea 1, 5, giustificato"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 4.5,
+      "dolje": 4,
+      "lijevo": 5,
+      "desno": 3
+     },
+     "citat": "margini: superiore 4,5; inferiore 4; sinistro 5; destro 3;"
+    }
+   },
+   "dokumenti": [
+    "https://unisantacroce.it/issra/corso-scienze-religiose/metodologia-per-lo-studio"
+   ]
+  },
+  {
+   "id": "it-scuola-superiore-meridionale-sve",
+   "unos": "it-scuola-superiore-meridionale-sve-1",
+   "ustanova": "Scuola Superiore Meridionale",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "opseg": {
+    "odsjek": "PhD in Global History and Governance"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The dissertation must be written in Times New Roman"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The body of the text must be set in a 12-point font size."
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "The main text of the manuscript must be one-and-a-half-spaced"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "All margins must be at least 2,5 centimeters.",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.ssmeridionale.it/wp-content/uploads/2025/11/GHG_GUIDELINES-FOR-THE-SUBMISSION-OF-THE-PHD-DISSERTATION_09112025.pdf"
+   ]
+  },
+  {
+   "id": "it-seminario-arcivescovile-di-milano-teologiamilano",
+   "unos": "it-seminario-arcivescovile-di-milano-teologiamilano-1",
+   "ustanova": "Seminario Arcivescovile di Milano",
+   "jedinica": "Facoltà Teologica",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Il carattere (font) è Times New Roman"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Il testo va scritto in corpo 12, le note in corpo 10"
+    },
+    "prored": {
+     "vrijednost": 1.15,
+     "citat": "L’interlinea deve essere 1,15 per il testo"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "i margini devono essere di 3 cm (in alto, in basso, a destra e a sinistra)"
+    }
+   },
+   "dokumenti": [
+    "https://www.ftismilano.it/wp-content/uploads/sites/2/2021/10/Norme-metodologiche-2021-2.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-bergamo-dipartimento-di-scienze-economiche-laure",
+   "unos": "it-universita-degli-studi-di-bergamo-dipartimento-di-scienze-economiche-laure-1",
+   "ustanova": "Università degli Studi di Bergamo",
+   "jedinica": "Dipartimento di Scienze Economiche, lauree triennali",
+   "vrste": [
+    "završni"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times",
+      "Times New Roman",
+      "Courier"
+     ],
+     "citat": "Carattere consigliato: Times, Times New Roman o Courier.",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Corpo: 12 Usare di preferenza testi giustificati"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Interlinea 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "Margini: 3 cm sopra, sotto e sui lati"
+    }
+   },
+   "dokumenti": [
+    "https://dse.unibg.it/sites/dip08/files/media/documents/2026-04-01/linee_guida_relazioni_laurea_triennale_update-2025-settembre-dse_1_0.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-bergamo-dipartimento-di-scienze-aziendali-lauree",
+   "unos": "it-universita-degli-studi-di-bergamo-dipartimento-di-scienze-aziendali-lauree-1",
+   "ustanova": "Università degli Studi di Bergamo",
+   "jedinica": "Dipartimento di Scienze Aziendali, lauree triennali",
+   "vrste": [
+    "završni"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times",
+      "Times New Roman",
+      "Courier"
+     ],
+     "citat": "Carattere consigliato: Times, Times New Roman o Courier.",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Corpo: 12 Usare di preferenza testi giustificati"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Interlinea 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "Margini: 3 cm sopra, sotto e sui lati"
+    }
+   },
+   "dokumenti": [
+    "https://www.unibg.it/sites/default/files/media/documents/2023-01-31/Linee%20guida%20relazioni%20laurea%20triennale%20SA%20rev%20genn%2023.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-brescia-corsi",
+   "unos": "it-universita-degli-studi-di-brescia-corsi-2",
+   "ustanova": "Università degli Studi di Brescia",
+   "jedinica": "Scuola di Specializzazione Professioni Legali",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Dipartimento di Scienze Cliniche e Sperimentali, Corso di studio in Fisioterapia"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Dimensione del carattere di testo: 12 punti"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Interlinea: 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 4,
+      "desno": 3
+     },
+     "citat": "Margine superiore 3 cm • Margine inferiore 3 cm • Margine sinistro 4 cm (rilegatura inclusa) • Margine destro 3 cm"
+    }
+   },
+   "napomena": "Lijevi rub 4 cm uključuje uvez.",
+   "dokumenti": [
+    "https://corsi.unibs.it/sites/cdl/files/2026-02/LINEE%20GUIDA%20TESI%20%20REV.%2023.01.2026.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-brescia-corsi",
+   "unos": "it-universita-degli-studi-di-brescia-corsi-3",
+   "ustanova": "Università degli Studi di Brescia",
+   "jedinica": "Scuola di Specializzazione Professioni Legali",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Corso di Studio in Dietistica"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "12 per i titoli dei paragrafi/ sottoparagrafi e 12 per il testo",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Interlinea= 1,5 Allineamento= giustificato al testo",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://corsi.unibs.it/sites/cdl/files/2026-08/Vademecum%20Elaborato%20tesi%20Dietistica%2015_03_26.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-foggia-sve",
+   "unos": "it-universita-degli-studi-di-foggia-sve-1",
+   "ustanova": "Università degli Studi di Foggia",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Corso di Laurea Magistrale a ciclo unico in Scienze della Formazione Primaria"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Georgia"
+     ],
+     "citat": "carattere “Georgia”, corpo di testo 12, interlinea 1,5, margine superiore, destro e inferiore 3 cm, margine sinistro 4 cm"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "carattere “Georgia”, corpo di testo 12, interlinea 1,5, margine superiore, destro e inferiore 3 cm, margine sinistro 4 cm"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "carattere “Georgia”, corpo di testo 12, interlinea 1,5, margine superiore, destro e inferiore 3 cm, margine sinistro 4 cm"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 4,
+      "desno": 3
+     },
+     "citat": "carattere “Georgia”, corpo di testo 12, interlinea 1,5, margine superiore, destro e inferiore 3 cm, margine sinistro 4 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.studiumanistici.unifg.it/sites/st06/files/2026-11/regolamento-clm-scienze-formazione-primaria_1.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-foggia-sve",
+   "unos": "it-universita-degli-studi-di-foggia-sve-2",
+   "ustanova": "Università degli Studi di Foggia",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Corso di Laurea in Scienze delle Attività Motorie e Sportive (L-22), coorte 2020-2021 e precedenti"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "carattere “Times New Roman”, corpo di testo 12 oppure 13, interlinea 1,5, margine superiore, destro e inferiore 3 cm, margine sinistro 4 cm"
+    },
+    "velicina": {
+     "vrijednost": [
+      12,
+      13
+     ],
+     "citat": "carattere “Times New Roman”, corpo di testo 12 oppure 13, interlinea 1,5, margine superiore, destro e inferiore 3 cm, margine sinistro 4 cm"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "carattere “Times New Roman”, corpo di testo 12 oppure 13, interlinea 1,5, margine superiore, destro e inferiore 3 cm, margine sinistro 4 cm"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 4,
+      "desno": 3
+     },
+     "citat": "carattere “Times New Roman”, corpo di testo 12 oppure 13, interlinea 1,5, margine superiore, destro e inferiore 3 cm, margine sinistro 4 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.unifg.it/sites/default/files/normative/2024-11/Regolamento-prova-finale-sams-coorte-2020-2021-precedenti.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-lecce-scienzegiuridiche",
+   "unos": "it-universita-degli-studi-di-lecce-scienzegiuridiche-1",
+   "ustanova": "Università degli Studi di Lecce",
+   "jedinica": "Dipartimento di Scienze Giuridiche - Università del Salento",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "allineamento giustificato – carattere 12 - tondo)"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3.5,
+      "desno": 3
+     },
+     "citat": "SUPERIORE 3 CM, INFERIORE 3 CM, DESTRO 3 CM, SINISTRO 3,5 CM"
+    }
+   },
+   "dokumenti": [
+    "https://www.scienzegiuridiche.unisalento.it/documents/3566737/4765508/Linee+guida+per+la+redazione+delle+tesi+di+laurea.pdf/98ea3286-9ef3-d6f2-298d-b089519928e3"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-macerata-giurisprudenza",
+   "unos": "it-universita-degli-studi-di-macerata-giurisprudenza-1",
+   "ustanova": "Università degli Studi di Macerata",
+   "jedinica": "Dipartimento di Giurisprudenza",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Corso di laurea magistrale in Giurisprudenza"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": [
+      12,
+      13
+     ],
+     "citat": "Corpo dei font consigliati • Times New Roman 12; • Garamond 13",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.28,
+     "citat": "Interlinea: multipla, 1,28",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 4,
+      "dolje": 4,
+      "lijevo": 3.5,
+      "desno": 3.5
+     },
+     "citat": "si suggerisce l’utilizzo dei seguenti parametri. 1. Layout di pagina Margini superiore ed inferiore: 4 cm Margini sinistro e destro: 3,5 cm",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://giurisprudenza.unimc.it/it/didattica/offerta-didattica/esame-di-laurea/Vademecum_tesisti_2026.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-macerata-spocri",
+   "unos": "it-universita-degli-studi-di-macerata-spocri-1",
+   "ustanova": "Università degli Studi di Macerata",
+   "jedinica": "Dipartimento di Scienze politiche, della comunicazione e delle relazioni internazionali",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Tipo di carattere: Times New Roman nelle seguenti dimensioni: Testo: 12"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Tipo di carattere: Times New Roman nelle seguenti dimensioni: Testo: 12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "3) Interlinea: 1,5."
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "sinistro: 3,5 cm (per rilegatura tesi); destro: 2,5 cm; alto 2,5 cm; basso: 2,5 cm."
+    }
+   },
+   "dokumenti": [
+    "https://spocri.unimc.it/it/didattica/offerta_didattica/esami-di-laurea/Formato_tesibozzafinale_31gennaio2018_Rev.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-milano-lin",
+   "unos": "it-universita-degli-studi-di-milano-lin-1",
+   "ustanova": "Università degli Studi di Milano",
+   "jedinica": "School of Language Mediation and Intercultural Communication",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Palatino Linotype",
+      "Arial"
+     ],
+     "citat": "Tipo di carattere: Times New Roman, Palatino Linotype, Arial"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Dimensione carattere: 12 punti"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Interlinea: 1,5 righe"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "1.1 MARGINI 3 cm (Superiore – Inferiore – Sinistra – Destra)."
+    }
+   },
+   "dokumenti": [
+    "https://lin.cdl.unimi.it/sites/lk02/files/2022-02/Norme_ElaboratoFinale_TesiMagistrale.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-milano-sve",
+   "unos": "it-universita-degli-studi-di-milano-sve-1",
+   "ustanova": "Università degli Studi di Milano",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Corso di laurea triennale MAP/MAPS"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Carattere: Times New Roman − Corpo: punti 12 per testo"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Corpo: punti 12 per testo"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Interlinea: 1,5 (max 2 per facilitare la lettura)"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "margine sinistro e destro 3 cm; margine superiore e inferiore 3 cm."
+    }
+   },
+   "dokumenti": [
+    "https://mgmpa-dm.cdl.unimi.it/sites/lb28/files/2019-10/Consigli-per-la-stesura-della-Tesi-di-Laurea-triennale-MAPS.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-chimomo",
+   "unos": "it-universita-degli-studi-di-modena-e-reggio-emilia-chimomo-1",
+   "ustanova": "Università degli Studi di Modena e Reggio Emilia",
+   "jedinica": "Dipartimento Chirurgico, Medico, Odontoiatrico e di Scienze Morfologiche",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Corso di laurea in Fisioterapia"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Arial"
+     ],
+     "citat": "Carattere Times New Roman o Arial ( 12)"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Carattere Times New Roman o Arial ( 12)"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Interlinea: 1.5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3.5,
+      "dolje": 3.5,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "Margine destro e sinistro: 3 Margine superiore ed inferiore: 3,5"
+    }
+   },
+   "dokumenti": [
+    "https://www.chimomo.unimore.it/sites/dip12/files/2024-03/45749guida_tesi_09201Fisioterapia.doc"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-chimomo",
+   "unos": "it-universita-degli-studi-di-modena-e-reggio-emilia-chimomo-2",
+   "ustanova": "Università degli Studi di Modena e Reggio Emilia",
+   "jedinica": "Dipartimento Chirurgico, Medico, Odontoiatrico e di Scienze Morfologiche",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Corso di laurea in Digital Education"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Tipo di carattere: Times New Roman"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Corpo del carattere: 12 nel testo"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Interlinea: 1,5 nel testo"
+    }
+   },
+   "dokumenti": [
+    "https://www.chimomo.unimore.it/sites/dip12/files/2024-03/MANUALE%20DI%20STILE%20-%20Digital%20education.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-chimomo",
+   "unos": "it-universita-degli-studi-di-modena-e-reggio-emilia-chimomo-3",
+   "ustanova": "Università degli Studi di Modena e Reggio Emilia",
+   "jedinica": "Dipartimento Chirurgico, Medico, Odontoiatrico e di Scienze Morfologiche",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Corso di Laurea Magistrale in Salute e Sport"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Il carattere da utilizzare è il Times New Roman, corpo 12"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Il carattere da utilizzare è il Times New Roman, corpo 12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "L’interlinea deve essere di 11⁄2."
+    }
+   },
+   "dokumenti": [
+    "https://www.chimomo.unimore.it/it/didattica/corsi-di-laurea-magistrale-informazioni-generali/corso-di-laurea-magistrale-salute-e-2"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-dce",
+   "unos": "it-universita-degli-studi-di-modena-e-reggio-emilia-dce-7",
+   "ustanova": "Università degli Studi di Modena e Reggio Emilia",
+   "jedinica": "Dipartimento di Comunicazione ed Economia",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Corso di laurea in Digital Marketing"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "carattere Times New Roman 12"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "carattere Times New Roman 12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "interlinea: 1,5"
+    }
+   },
+   "dokumenti": [
+    "https://www.dce.unimore.it/sites/dip03/files/2026-10/DM_Indicazioni%20generali%20da%20seguire%20per%20la%20stesura%20della%20tesi%20triennale_2026%2010.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-dsv",
+   "unos": "it-universita-degli-studi-di-modena-e-reggio-emilia-dsv-1",
+   "ustanova": "Università degli Studi di Modena e Reggio Emilia",
+   "jedinica": "Dipartimento di Scienze della Vita",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Corso di Laurea Triennale in Scienze e tecnologie agrarie e degli alimenti"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "12 pt per il testo"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "1,5 per il testo"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "superiore: 3 cm inferiore: 3 cm sinistro: 3 cm destro: 2.5 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.dsv.unimore.it/it/didattica/esame-di-laurea/come-laurearsi-corso-di-laurea-triennale-scienze-e-tecnologie-agrarie-e"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-napoli-federico-ii-sve",
+   "unos": "it-universita-degli-studi-di-napoli-federico-ii-sve-1",
+   "ustanova": "Università degli Studi di Napoli Federico II",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Corso di Laurea Magistrale in Biotecnologie Molecolari e Industriali"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times",
+      "Times New Roman",
+      "Arial"
+     ],
+     "citat": "carattere: 12 (caratteri suggeriti times, times new roman, arial)",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "carattere: 12 (caratteri suggeriti times, times new roman, arial)",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "interlinea: 1.5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 2
+     },
+     "citat": "margini: sinistro e inferiore = 3 cm; destro e superiore = 2 cm"
+    }
+   },
+   "dokumenti": [
+    "http://www.biotecnologieindustriali.unina.it/media/pages/1/50/attach/Frontespizio_e_istruzioni_stesura_Tesi_LM.docx"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-napoli-federico-ii-sve",
+   "unos": "it-universita-degli-studi-di-napoli-federico-ii-sve-2",
+   "ustanova": "Università degli Studi di Napoli Federico II",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "opseg": {
+    "odsjek": "PhD in Biotechnology"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "Use as font Arial 12, 2.5 cm all margins (right, left, up, down), single space"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Use as font Arial 12, 2.5 cm all margins (right, left, up, down), single space"
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "Use as font Arial 12, 2.5 cm all margins (right, left, up, down), single space"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Use as font Arial 12, 2.5 cm all margins (right, left, up, down), single space"
+    }
+   },
+   "dokumenti": [
+    "http://www.biotecnologieindustriali.unina.it/media/pages/1/117/attach/Instructions_PhD_thesis.docx"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-napoli-federico-ii-sve",
+   "unos": "it-universita-degli-studi-di-napoli-federico-ii-sve-3",
+   "ustanova": "Università degli Studi di Napoli Federico II",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Corsi di Studi in Ingegneria Biomedica"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Carattere: Times New Roman 11",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Carattere: Times New Roman 11",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2.5,
+      "lijevo": 2,
+      "desno": 2
+     },
+     "citat": "Margine Superiore: 2 cm Margine Inferiore: 2.5 cm Margine Destro: 2 cm Margine Sinistro: 2 cm",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://ingegneria-biomedica.dieti.unina.it/index.php/it/didattica/linee-guida-per-il-tesista.html"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-padova-economia",
+   "unos": "it-universita-degli-studi-di-padova-economia-1",
+   "ustanova": "Università degli Studi di Padova",
+   "jedinica": "Dipartimento di Scienze economiche e aziendali \"Marco Fanno\" - DSEA",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Dipartimento di Scienze Economiche e Aziendali, Corso di Laurea Magistrale in Accounting, Finance (MASFI)"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "con carattere Times New Roman 12"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "con carattere Times New Roman 12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "interlinea 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 3,
+      "desno": 2
+     },
+     "citat": "interlinea 1,5, margini superiore e inferiore di cm. 2, margine destro di cm. 2, margine sinistro di cm. 3 e con carattere Times New Roman 12"
+    }
+   },
+   "dokumenti": [
+    "https://www.economia.unipd.it/sites/economia.unipd.it/files/Reg_NuoveMag_VFePF_FINALE19072023_1.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-padova-economia",
+   "unos": "it-universita-degli-studi-di-padova-economia-2",
+   "ustanova": "Università degli Studi di Padova",
+   "jedinica": "Dipartimento di Scienze economiche e aziendali \"Marco Fanno\" - DSEA",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Dipartimento di Scienze Economiche e Aziendali, Corso di Laurea Magistrale in Economics and Finance"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "con carattere Times New Roman 12"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "con carattere Times New Roman 12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "interlinea 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 3,
+      "desno": 2
+     },
+     "citat": "interlinea 1,5, margini superiore e inferiore di cm. 2, margine destro di cm. 2, margine sinistro di cm. 3 e con carattere Times New Roman 12"
+    }
+   },
+   "dokumenti": [
+    "https://www.economia.unipd.it/sites/economia.unipd.it/files/REGOLAMENTO%20VOTAZIONE%20FINALE%20E%20TESI%20DI%20LAUREA%20MAGISTRALE%20MEF.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-padova-economia",
+   "unos": "it-universita-degli-studi-di-padova-economia-3",
+   "ustanova": "Università degli Studi di Padova",
+   "jedinica": "Dipartimento di Scienze economiche e aziendali \"Marco Fanno\" - DSEA",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Dipartimento di Scienze Economiche e Aziendali, Corso di Laurea Magistrale in Economia e Diritto"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "con carattere Times New Roman 12"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "con carattere Times New Roman 12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "interlinea 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 3,
+      "desno": 2
+     },
+     "citat": "interlinea 1,5, margini superiore e inferiore di cm. 2, margine destro di cm. 2, margine sinistro di cm. 3 e con carattere Times New Roman 12"
+    }
+   },
+   "dokumenti": [
+    "https://www.economia.unipd.it/sites/economia.unipd.it/files/REGOLAMENTO%20VOTAZIONE%20FINALE%20E%20TESI%20DI%20LAUREA%20MAGISTRALE%20MED.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-padova-economia",
+   "unos": "it-universita-degli-studi-di-padova-economia-4",
+   "ustanova": "Università degli Studi di Padova",
+   "jedinica": "Dipartimento di Scienze economiche e aziendali \"Marco Fanno\" - DSEA",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Dipartimento di Scienze Economiche e Aziendali, Corso di Laurea Magistrale in Entrepreneurship and Innovation"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "con carattere Times New Roman 12"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "con carattere Times New Roman 12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "interlinea 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 3,
+      "desno": 2
+     },
+     "citat": "interlinea 1,5, margini superiore e inferiore di cm. 2, margine destro di cm. 2, margine sinistro di cm. 3 e con carattere Times New Roman 12"
+    }
+   },
+   "dokumenti": [
+    "https://www.economia.unipd.it/sites/economia.unipd.it/files/REGOLAMENTO%20VOTAZIONE%20FINALE%20E%20TESI%20DI%20LAUREA%20MAGISTRALE%20EI.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-padova-economia",
+   "unos": "it-universita-degli-studi-di-padova-economia-5",
+   "ustanova": "Università degli Studi di Padova",
+   "jedinica": "Dipartimento di Scienze economiche e aziendali \"Marco Fanno\" - DSEA",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Dipartimento di Scienze Economiche e Aziendali, Corso di Laurea Magistrale in Business Administration"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "con carattere Times New Roman 12"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "con carattere Times New Roman 12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "interlinea 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 3,
+      "desno": 2
+     },
+     "citat": "interlinea 1,5, margini superiore e inferiore di cm. 2, margine destro di cm. 2, margine sinistro di cm. 3 e con carattere Times New Roman 12"
+    }
+   },
+   "dokumenti": [
+    "https://www.economia.unipd.it/sites/economia.unipd.it/files/REGOLAMENTO%20VOTAZIONE%20FINALE%20E%20TESI%20DI%20LAUREA%20MAGISTRALE%20BA.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-padova-economia",
+   "unos": "it-universita-degli-studi-di-padova-economia-6",
+   "ustanova": "Università degli Studi di Padova",
+   "jedinica": "Dipartimento di Scienze economiche e aziendali \"Marco Fanno\" - DSEA",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Dipartimento di Scienze Economiche e Aziendali, corsi di laurea magistrale"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "carattere Times New Roman 12",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "carattere Times New Roman 12",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "interlinea 1,5",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "margini superiore e inferiore di cm. 2, margini laterali di cm. 3",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.economia.unipd.it/Per-laurearsi-corsi-magistrali/Home-Per-laurearsi-Corsi-di-Laurea-Magistrale/Tesi-di-laurea"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-padova-geoscienze",
+   "unos": "it-universita-degli-studi-di-padova-geoscienze-1",
+   "ustanova": "Università degli Studi di Padova",
+   "jedinica": "Dipartimento di Geoscienze",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Font size: 12 pt"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Line spacing: 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "Margins: - Upper and lower: 3 cm - Right and left: 3 cm"
+    }
+   },
+   "dokumenti": [
+    "https://geoscienze.unipd.it/en/sites/geoscienze.unipd.it.en/files/All-8-Editorial_guidelines_thesis.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-padova-sdb",
+   "unos": "it-universita-degli-studi-di-padova-sdb-1",
+   "ustanova": "Università degli Studi di Padova",
+   "jedinica": "Dipartimento di Salute della Donna e del Bambino - SDB",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Dipartimento di Salute della Donna e del Bambino, Corso di Laurea in Ostetricia"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Arial"
+     ],
+     "citat": "Carattere: Times New Roman /Arial."
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Dimensione 12 per il testo"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Interlinea 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 4,
+      "desno": 3
+     },
+     "citat": "Margini pagina: laterale dx 3 cm Laterale sx 4 cm Superiore 2,5 cm Inferiore 2,5 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.sdb.unipd.it/sites/sdb.unipd.it/files/indicazioni%20metodologiche%20per%20la%20redazione%20della%20tesi.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-perugia-lettere",
+   "unos": "it-universita-degli-studi-di-perugia-lettere-1",
+   "ustanova": "Università degli Studi di Perugia",
+   "jedinica": "Dipartimento di Lettere - Lingue, Letterature e Civiltà Antiche e Moderne",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Arial",
+      "Arial Narrow",
+      "Verdana",
+      "Garamond",
+      "Corbel"
+     ],
+     "citat": "• Times New Roman • Arial • Arial narrow • Verdana • Garamond • Corbel"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "l’interlinea deve essere di 1,5 righe"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 3,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "In alto, a destra e a sinistra devono essere lasciati 2,5 cm di margine, in basso devono essere lasciati cm 3"
+    }
+   },
+   "dokumenti": [
+    "https://lettere.unipg.it/files/docs/indicazioni_per_la_stesura_della_tesi_di_laurea_rev_1.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-perugia-medvet",
+   "unos": "it-universita-degli-studi-di-perugia-medvet-1",
+   "ustanova": "Università degli Studi di Perugia",
+   "jedinica": "Dipartimento di Medicina Veterinaria",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Corso di Laurea Interfacoltà in Produzioni Animali"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Courier",
+      "Helvetica"
+     ],
+     "citat": "Il carattere di stampa, dimensione 12, è scelto tra i seguenti: times new roman, courier, helvetica.",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Il carattere di stampa, dimensione 12, è scelto tra i seguenti: times new roman, courier, helvetica.",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://medvet.unipg.it/files/lauree/pa_regolamento_prova_finale.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-perugia-medvet",
+   "unos": "it-universita-degli-studi-di-perugia-medvet-2",
+   "ustanova": "Università degli Studi di Perugia",
+   "jedinica": "Dipartimento di Medicina Veterinaria",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Corso di Laurea Magistrale in Medicina Veterinaria (LM-42)"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Verdana",
+      "Helvetica",
+      "Arial"
+     ],
+     "citat": "Il carattere di stampa, dimensione 12, è scelto tra i seguenti: Times New Roman, Verdana, Helvetica e Arial."
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Il carattere di stampa, dimensione 12, è scelto tra i seguenti: Times New Roman, Verdana, Helvetica e Arial."
+    }
+   },
+   "dokumenti": [
+    "https://medvet.unipg.it/files/lauree/lm42_linee_guida_elaborato.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-siena-dispoc",
+   "unos": "it-universita-degli-studi-di-siena-dispoc-1",
+   "ustanova": "Università degli Studi di Siena",
+   "jedinica": "Dipartimento di Scienze sociali, politiche e cognitive",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": [
+      12,
+      14
+     ],
+     "citat": "con una dimensione del carattere in che varia tra i 12 e i 14 punti",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.dispoc.unisi.it/sites/st10/files/allegatiparagrafo/24-03-2023/guida-alla-stesura-della-tesi-2023.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-siena-sve",
+   "unos": "it-universita-degli-studi-di-siena-sve-1",
+   "ustanova": "Università degli Studi di Siena",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Corso di Laurea in Ostetricia"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Garamond",
+      "Arial"
+     ],
+     "citat": "Font \"ufficiali\" (Times New Roman, Garamond, Arial)"
+    },
+    "velicina": {
+     "vrijednost": [
+      12,
+      14
+     ],
+     "citat": "dimensione 12-14 punti (variabile con l'interlinea)"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 2.5,
+      "desno": 2
+     },
+     "citat": "Margini: Sinistra 2.5 cm, destra 2.0 cm, superiore e inferiore 3.0 cm."
+    }
+   },
+   "dokumenti": [
+    "https://ostetricia.unisi.it/sites/cl16/files/mediaroot/linee_guida_per_lelaborazione_della_tesi_triennale_nel_corso_di_laurea_in_ostetricia_0.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-siena-sve",
+   "unos": "it-universita-degli-studi-di-siena-sve-2",
+   "ustanova": "Università degli Studi di Siena",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Corso di Laurea in Infermieristica"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "carattere consigliato Arial pt 12, Times New Roman, pt 12 o simili",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 2.5,
+      "desno": 2
+     },
+     "citat": "margini: sinistro 2.5 cm, destro 2.0 cm, superiore e inferiore 3.0 cm."
+    }
+   },
+   "dokumenti": [
+    "https://infermieristica.unisi.it/sites/cl09/files/mediaroot/definitivo_linee_guida_tesi.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-siena-sve",
+   "unos": "it-universita-degli-studi-di-siena-sve-3",
+   "ustanova": "Università degli Studi di Siena",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Corso di Laurea in Scienze Politiche (L36)"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": [
+      12,
+      13
+     ],
+     "citat": "con una dimensione del carattere che può essere di 12 o 13 punti",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "la scelta più adatta è quella di impostare un’interlinea di 1,5 righe",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://scienze-politiche.unisi.it/sites/cl24/files/mediaroot/guida_alla_redazione_della_tesi_l_36.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-siena-sve",
+   "unos": "it-universita-degli-studi-di-siena-sve-4",
+   "ustanova": "Università degli Studi di Siena",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Corso di Studi Magistrale Sostenibilità sociale e management del welfare (LM-87)"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Garamond",
+      "Arial"
+     ],
+     "citat": "si consiglia di scegliere fra tre font “ufficiali”: Times New Roman, Garamond, o Arial, con dimensione del carattere tra i 12 e i 14 punti",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": [
+      12,
+      14
+     ],
+     "citat": "si consiglia di scegliere fra tre font “ufficiali”: Times New Roman, Garamond, o Arial, con dimensione del carattere tra i 12 e i 14 punti",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://sostenibilita-management-welfare.unisi.it/sites/cl76/files/mediaroot/linee_guida_tesi_lm87.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-siena-sve",
+   "unos": "it-universita-degli-studi-di-siena-sve-5",
+   "ustanova": "Università degli Studi di Siena",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Corso di Laurea Magistrale in Scienze delle Amministrazioni (LM-63)"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Nel testo la dimensione del carattere è preferibilmente il 12",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "la scelta più adatta è quella di impostare un’interlinea di 1,5 righe",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "3 cm a sinistra, perché occorre assicurare uno spazio sufficiente per la rilegatura; 2,5 cm a destra, in alto e in basso."
+    }
+   },
+   "dokumenti": [
+    "https://scienze-amministrazioni.unisi.it/sites/cl53/files/mediaroot/linee_guida_tesi_lm-63_0.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-siena-sve",
+   "unos": "it-universita-degli-studi-di-siena-sve-6",
+   "ustanova": "Università degli Studi di Siena",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Corso di laurea in Scienze Biologiche (L-13)"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "carattere Times New Roman 12 usando interlinea doppia"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "carattere Times New Roman 12 usando interlinea doppia"
+    },
+    "prored": {
+     "vrijednost": 2,
+     "citat": "carattere Times New Roman 12 usando interlinea doppia"
+    }
+   },
+   "dokumenti": [
+    "https://scienze-biologiche.unisi.it/sites/cl18/files/mediaroot/linee_guida_cds_l13_sb_cpld_16_02_24.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-siena-sve",
+   "unos": "it-universita-degli-studi-di-siena-sve-7",
+   "ustanova": "Università degli Studi di Siena",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Corso di laurea in Agribusiness (L-25)"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "carattere Times New Roman 12 usando interlinea doppia"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "carattere Times New Roman 12 usando interlinea doppia"
+    },
+    "prored": {
+     "vrijednost": 2,
+     "citat": "carattere Times New Roman 12 usando interlinea doppia"
+    }
+   },
+   "dokumenti": [
+    "https://agribusiness.unisi.it/sites/cl67/files/mediaroot/allegato_15._regole_elaborato_di_tesi_mn_1.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-siena-sve",
+   "unos": "it-universita-degli-studi-di-siena-sve-8",
+   "ustanova": "Università degli Studi di Siena",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Corso di laurea in Scienze Ambientali e Naturali"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "carattere Times new roman corpo 12"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "carattere Times new roman corpo 12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "spaziatura 1,5"
+    }
+   },
+   "napomena": "Ista datoteka daje ista pravila i za magistarski ESA; margine dvosmislene.",
+   "dokumenti": [
+    "https://scienze-ambientali-naturali.unisi.it/sites/cl17/files/mediaroot/linee_guida_per_la_preparazione_tesi-1_0.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-siena-sve",
+   "unos": "it-universita-degli-studi-di-siena-sve-9",
+   "ustanova": "Università degli Studi di Siena",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Corso di Studi Magistrale Ecotossicologia e Sostenibilità Ambientale (LM-75)"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": [
+      12,
+      14
+     ],
+     "citat": "con dimensione del carattere tra i 12 e i 14 punti",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "la scelta più adatta è quella di impostare un’interlinea di 1,5 righe",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://ecotossicologia-ambiente.unisi.it/sites/cl42/files/mediaroot/linee_guida_tesi_lm-75_esa.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-trento-corsi",
+   "unos": "it-universita-degli-studi-di-trento-corsi-4",
+   "ustanova": "Università degli Studi di Trento",
+   "jedinica": "Instituto Superior Técnico de Lisboa-IST",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Corso di Laurea in Viticoltura ed Enologia"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Il carattere tipografico da usare è di norma il Times New Roman, dimensione 12",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "è di norma il Times New Roman, dimensione 12 per il testo normale",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "L'interlinea da adottare è di 1,5."
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 2
+     },
+     "citat": "lato sinistro 3 cm  lato destro 2 cm  Corso di Laurea in Viticoltura ed enologia Linee guida Elaborato Finale V&E (ver 1.3 dicembre 2019) - 7 -  sopra 3 cm  sotto 3 cm"
+    }
+   },
+   "dokumenti": [
+    "https://corsi.unitn.it/sites/cds/files/2024-11/linee-guida-elaborato-finale-viticoltura-enologia_1.3.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-trento-corsi",
+   "unos": "it-universita-degli-studi-di-trento-corsi-5",
+   "ustanova": "Università degli Studi di Trento",
+   "jedinica": "Instituto Superior Técnico de Lisboa-IST",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Master's degree in Cellular and Molecular Biotechnology"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Main font: Times New Roman, 11pt"
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Main font: Times New Roman, 11pt"
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "Line spacing: 1"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 1.5,
+      "desno": 2.5
+     },
+     "citat": "Page margins: top and bottom 2 cm, left 1.5 cm, right 2.5 cm"
+    }
+   },
+   "dokumenti": [
+    "https://corsi.unitn.it/sites/cds/files/2024-11/guidelines-dissertation-writing-bcm.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-della-calabria-sve",
+   "unos": "it-universita-della-calabria-sve-3",
+   "ustanova": "Università della Calabria",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Corso di laurea in Informatica"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": [
+      10,
+      12
+     ],
+     "citat": "Font size from 10 to 12 points."
+    }
+   },
+   "dokumenti": [
+    "https://corsi.unical.it/lt-lmcu/informatica/laurearsi/redigere-la-tesi/"
+   ]
+  },
+  {
+   "id": "it-universita-della-calabria-sve",
+   "unos": "it-universita-della-calabria-sve-4",
+   "ustanova": "Università della Calabria",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Corso di laurea magistrale in Artificial Intelligence and Computer Science"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": [
+      10,
+      12
+     ],
+     "citat": "Font size from 10 to 12 points."
+    }
+   },
+   "dokumenti": [
+    "https://corsi.unical.it/lm/artificial-intelligence-and-computer-science/laurearsi/redigere-la-tesi/"
+   ]
+  },
+  {
+   "id": "it-universita-di-camerino-sve",
+   "unos": "it-universita-di-camerino-sve-1",
+   "ustanova": "Università di Camerino",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Giurisprudenza"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Garamond",
+      "Times New Roman"
+     ],
+     "citat": "carattere: Arial o Garamond o Times New Roman"
+    },
+    "velicina": {
+     "vrijednost": 14,
+     "citat": "corpo: punti 14"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "interlinea: valore 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3.2,
+      "dolje": 3,
+      "lijevo": 3.5,
+      "desno": 3
+     },
+     "citat": "margine sinistro cm. 3,5 margine destro cm. 3,0 margine inferiore cm. 3,0 margine superiore cm. 3,2."
+    }
+   },
+   "dokumenti": [
+    "https://biblioteche.unicam.it/sites/biblioteche.unicam.it/files/utilities/Norme%20redazione%20tesi%20giurisprudenza%202026_1.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-di-pisa-di",
+   "unos": "it-universita-di-pisa-di-1",
+   "ustanova": "Università di Pisa",
+   "jedinica": "Dipartimento di Informatica",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "di almeno 12 pt, con interlinea singola (meglio 1,5)",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://didattica.di.unipi.it/wp-content/uploads/sites/2/2026/01/Guida_Stesura_Tesi.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-di-pisa-jus",
+   "unos": "it-universita-di-pisa-jus-1",
+   "ustanova": "Università di Pisa",
+   "jedinica": "Dipartimento di Giurisprudenza",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": [
+      11,
+      12
+     ],
+     "citat": "(misura consigliata 11/12 pt)",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.jus.unipi.it/didattica/corsi-di-laurea/giurisprudenza-laurea-specialistica/esame-di-laurea/"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-roma-tre-scienze",
+   "unos": "it-universita-degli-studi-roma-tre-scienze-3",
+   "ustanova": "Università degli Studi Roma Tre",
+   "jedinica": "Dipartimento di Scienze",
+   "vrste": [
+    "doktorski"
+   ],
+   "opseg": {
+    "odsjek": "Corso di dottorato di ricerca in Biologia molecolare, cellulare e ambientale"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "carattere Times New Roman, corpo 12, interlinea 1,5"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "carattere Times New Roman, corpo 12, interlinea 1,5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "carattere Times New Roman, corpo 12, interlinea 1,5"
+    }
+   },
+   "dokumenti": [
+    "https://apps.uniroma3.it/public/dottorati/pdf/88ad0ba2-0fe1-42c5-b6b8-b43bedb22469.pdf"
+   ]
+  },
+  {
+   "id": "it-universita-degli-studi-di-lecce-scienzeumanesociali",
+   "unos": "it-universita-degli-studi-di-lecce-scienzeumanesociali-3",
+   "ustanova": "Università degli Studi di Lecce",
+   "jedinica": "Dipartimento di Scienze Umane e Sociali - Università del Salento",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Formato carattere: Times New Roman 12, interlinea 1,5"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Times New Roman 12, interlinea 1,5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "interlinea 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 4,
+      "dolje": 4,
+      "lijevo": 4,
+      "desno": 4
+     },
+     "citat": "margine superiore 4 cm; margine inferiore 4 cm; margine sinistro 4 cm; margine destro 4 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.scienzeumanesociali.unisalento.it/documents/1356337/18269509/RegolamentoProvaFinale_2022+%281%29.pdf/fd9fe1ce-c01a-87ae-2c4b-ffec2585a662"
+   ]
+  },
+  {
+   "id": "it-conservatorio-di-musica-san-pietro-a-majella-sve",
+   "unos": "it-conservatorio-di-musica-san-pietro-a-majella-sve-1",
+   "ustanova": "Conservatorio di Musica San Pietro a Majella",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Scuola di composizione, prova finale (tesi)"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 14,
+     "citat": "carattere new roman, corpo 14"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "interlinea 1 e 1⁄2"
+    }
+   },
+   "napomena": "Font piše kao 'new roman'; margine samo desno 3 i lijevo 4.",
+   "dokumenti": [
+    "https://www.sanpietroamajella.it/richiesta-tesi/"
+   ]
+  }
+ ]
+}

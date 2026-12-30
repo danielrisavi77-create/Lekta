@@ -2,10 +2,10 @@
 
 Stil: **APA stil citiranja (službene upute FAZOS)** (token `apa7`)
 Izvor: Upute za izradu završnog rada (Fakultet agrobiotehničkih znanosti Osijek) (`fazos-upute-zavrsni-2024`)
-Snapshot: `data/sources/fazos/fazos-upute-zavrsni-2024.pdf` (hash `eb5b2331f173...`)
+Snapshot: `data/sources/fazos/fazos-upute-zavrsni-2024.txt` (hash `d4c2372b1133...`)
 
 ## STYLE-PIN dokaz  [str. 6] (rule-text)
-Otvori PDF: `data/sources/fazos/fazos-upute-zavrsni-2024.pdf#page=6`
+Otvori PDF: `data/sources/fazos/fazos-upute-zavrsni-2024.txt#page=6`
 ```
 PIN     : izvor propisuje stil "apa7" -> format ostaje obiteljski motor
 QUOTE   : Prilikom citiranja autora ili navođenja literaturnih izvora u tekstu rada treba koristiti APA   [grep: OK]

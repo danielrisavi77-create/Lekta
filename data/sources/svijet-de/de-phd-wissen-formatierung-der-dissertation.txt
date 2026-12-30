@@ -1,0 +1,441 @@
+Die GSofLog
+
+Übersicht
+
+Stipendiaten
+
+Jakob Becker
+
+Malte Meistrell
+
+Alumni
+
+Christina Bredebach
+
+Isabel Bücker
+
+Daniel Büttner
+
+Rajae Guennoun
+
+Endric Hetterscheid
+
+Lia Heyne
+
+Maximilian Kiefer
+
+Marina Klees
+
+Tobias Klima
+
+Lara Kuhlmann
+
+Frédéric Nicolas
+
+Christian Pulat
+
+Tobias Rösner
+
+Florian Schlüter
+
+Dominik Schmitt
+
+Fabienne Schnieders
+
+Thillai Sivakumaran
+
+Louis Steinmeister
+
+Leif Struwe
+
+Anton Ulrich
+
+Philipp Weber
+
+Johannes Zrenner
+
+Veröffentlichungen
+
+Erfahrungsberichte
+
+Managementboard
+
+Unsere Partner
+
+Jubiläumsjahr 2020
+
+Für Studierende
+
+Übersicht
+
+Strukturierte Promotion
+
+Bewerbung und aktuelle Stellen
+
+FAQ Studierende
+
+10 PhD Krisen
+
+50 Shades of PhD
+
+Für Förderer
+
+Übersicht
+
+F&E Themen
+
+FAQ Förderer
+
+Mensch.Tech.Zukunft
+
+Data Culture
+
+Forecasting
+
+Führungsschmiede
+
+Lead Your Future – Talks
+
+Führungskräfte-Trainings
+
+Communitywissen
+
+Der GSofLog Blog
+
+Tell me why!
+
+Mission Journals
+
+Wissenshäppchen
+
+PhD Wissen
+
+DieZehn
+
+Nachgefragt!
+
+Das Recycling-Quiz
+
+GSofLog Game
+
+Sag mal …
+
+Events
+
+Neujahrsempfang 2027
+
+PhD School
+
+Übersicht
+
+PhD School 2024
+
+PhD School 2023
+
+PhD School 2022
+
+PhD School 2021
+
+PhD SUMMER Weeks
+
+PhD School 2020
+
+PhD School 2019
+
+PhD School 2018
+
+PhD School 2017
+
+Jahresrückblick 2025
+
+Jahresbericht 2024
+
+Jahresbericht 2023
+
+Jahresbericht 2022
+
+Jahresbericht 2021
+
+PhD Wissen: Formatierung der Dissertation
+
+von Britta Scherer | 8. November 2022 | News und Events, PhD Wissen
+
+Wer promoviert sollte sich, bevor der Schreibprozess startet, ein paar Gedanken zur Form und zur Formatierung machen. Ein leidiges Thema, das viele nach hinten schieben, dabei muss es gar nicht so kompliziert sein. In unserer Rubrik „PhD Wissen“ erklären wir euch heute, wie ihr eine Dissertationsschrift formatieren könnt und worauf zu achten ist.
+
+Wenn es um die Dissertation geht, machen einige Universitäten/Fakultäten Vorschriften zu Schriftgröße, Schriftart, Randformatierung und Titelblättern, aber meist sind diese eher als Empfehlungen zu sehen und keine festen Vorschriften. Als Doktorand*in willst du mit deiner Formatierung aber nicht von den Inhalten ablenken und ein professionelles und wissenschaftliches Erscheinungsbild zeigen. Nur wie sieht das aus?
+
+Das Rad nicht neu erfinden
+
+Zuallererst solltet ihr in eurem Fachbereich nach Vorlagen fragen. Auch wenn diese nicht direkt über das Prüfungsamt bereitgestellt werden, seid ihr nicht die ersten, die promovieren. Viele vor euch haben ihre Dissertation erfolgreich formatiert und stellen nicht selten ihr Format zur Verfügung.
+
+Der Rand
+
+Bei der Einreichung der Dissertationsschrift werden gedruckte Exemplare und digitale Versionen erwartet. Auch wenn die Drucke noch nicht dem finalen Buch entsprechen, müssen die Seiten gebunden werden. Dafür ist ein ausreichend großer linker Rand erforderlich. Als Mindestmaß solltet ihr 2,5 cm für den linken Rand und jeweils 2,0 cm für den oberen, unteren und rechten Rand anlegen. Wer sich alle Druck- und Bindungsvarianten offenhalten möchte, sollte links einen Rand von 3,0 cm vorsehen – dies entspricht auch unserer Empfehlung.
+
+Achtung: Bei einem doppelseigen Druck sollten die Randabstände spiegelverkehrt sein.
+
+Schriftart
+
+Wer sich wenige Gedanken über die richtige Schriftart bzw. die richtige Kombination von Schriftarten machen möchte, wählt Times New Roman für den Fließtext und Arial für die Überschriften. Diese beiden Schriften werden häufig auch von Universitäten empfohlen. Times New Roman ist eine serifenbetonte Schrift und gilt deshalb seit jeher als besonders gut lesbar.
+
+Allerdings hebt sich das Schriftbild auch nicht ab. Viele Leser*innen wünsche sich Alternativen. Denn der Grund für die Schriftkombination liegt in ihrer Historie und ist denkbar einfach: Beide Schriften waren die ersten Standardschriften von Windows – kostenfrei und überall verfügbar. Heute sind aber zahlreiche Schriftarten frei verfügbar. Wer also das alte Schriftbild vermeiden möchte, kann beispielsweise auf Myriad Pro und Minion Pro oder auf PT Sans und PT Serif (auch bei LaTex verfügbar in Sans und Serif) setzen. Linux bietet mit Biolinum und Libertine ebenfalls freie Alternativen. Weitere Kombinationen sind denkbar, sofern sie „gut lesbar“ (Serifenschrift) und „für akademische Arbeiten angemessen“ (nicht zu verspielt) sind.
+
+Schriftgröße und Zeilenabstand
+
+Die Schriftgröße hängt von der gewählten Schriftart ab. In der Regel wird bei Serifenschriften 12pt empfohlen, da diese häufig ein kleineres Schriftbild aufweisen. Bei serifenlosen Schriften (Arial) wird 11pt empfohlen. Fußnoten und Bildunterschriften sollten kleiner sein und sind im Standard 10pt groß.
+
+Der Zeilenabstand im Fließtext sollte 1.5 betragen und bei Bildunterschriften standardmäßig mit „einfach“ formatiert sein.
+
+Grafiken und Farbgebung
+
+Allein aus Kostengründen solltet ihr nicht mit bunten Überschriften arbeiten. Denn beim Druck setzt sich der Preis aus farbigen und nicht-farbigen Seiten zusammen. Beim Titel und bei einigen Grafiken oder Tabellen darf ein Farbtupfer aber nicht fehlen. Damit ihr hier nicht mit unterschiedlichen Farben arbeitet, sondern bei einer einheitlichen Darstellungsweise bleibt, definiert vorab ein Farbschema. Als Grundlage kann euch das Corporate Design eurer Universität dienen.
+
+Welche Farbe ist eure Hauptfarbe? Welche eure Sekundärfarbe? Welche Farbe wollt ihr zum Hervorheben nutzen? Wie viele Abstufungen werden in euren Schwarz-Weiß-Grafiken erforderlich sein und welche Grau-Töne wollt ihr dafür verwenden? Definiert die Farben nach dem RGB-Prinzip (Rot, Grün, Blau). Zwar wird von Druckereien die Erstellung mit CMYK-Farben empfohlen, diese sind meist aber nicht kompatibel mit den Office Produkten. Beim Druck käme es zu Farbabweichungen. Die heutigen Drucker könne meist automatisch eine Farbanpassung vornehmen, so werden die RGB-Farben einheitlich umgewandelt.
+
+Die Grafiken selbst solltet ihr in TIFF-Dateien umwandeln, bevor ihr sie in das Dissertationsdokument einfügt. So lassen sie sich besser skalieren, drucken und verlieren bei der Umwandlung in ein PDF nicht an Qualität.
+
+Vorlagen speichern
+
+Sobald ihr eure Formate definiert habt, speichert sie als Vorlagen in Word ab. Unter Formatvorlagen könnt ihr Überschriften und Fließtext genauso wie Fußzeilen und Zitate definieren. Darüber hinaus ermöglicht Word eine Festlegung des Farbschemas.
+
+Schwarz ist nicht gleich Schwarz. Wer „Schriftfarbe automatisch“ wählt, erlebt beim Druck häufig eine Enttäuschung. Deshalb achtet darauf, eure definierten Farben zu wählen. Was auf dem Bildschirm nach echtem Schwarz aussieht, kann sich beim Druck als abgestuftes Schwarz herausstellen. Dann sind im gedruckten Exemplar ungewollt einige Sätze grau hervorgehoben. Das ist dann leider kein Fehler der Druckerei, sondern ein Fehler in eurer Formatierung. Den Fließtext also besser nicht automatisch einfärben, sondern immer definiert über eure Vorlage.
+
+Titelseite
+
+Auch hier gibt es häufig Angaben eures Prüfungsamtes. Dabei spielt das Layout seltener eine Rolle, als der Inhalt. Was gehört auf den Titel?
+
+Die vollständige Angabe der Fakultät und des verantwortlichen Promotionsausschusses
+
+Der vollständige Titel
+
+Das Datum der Vorlegung/Einreichung
+
+Euer vollständiger Name
+
+Der Zweck: Als Dissertation zur Erlangung des Grades eines*einer Doktor*in des [Fachbereichs]
+
+Der angestrebte Titel: [Kürzel des angestrebten Doktortitels] (beispielsweise Dr.-Ing.)
+
+Die betreuenden Personen (Erst- und Zweitprüfer*in)
+
+Üblicherweise werden zusätzlich die Logos der Universität und der Fakultät aufgeführt, bedarfsweise auch das Logo des Lehrstuhls (falls vorhanden).
+
+Seitenzahlen und Inhaltsverzeichnis
+
+Die Titelseite und auch das Inhaltsverzeichnis enthalten in Regel keine Seitenzahlen. Wer einseitig druckt, kann seine Seitenzahlen rechtsbündig anlegen. Bei doppelseitigem Druck gilt es ebenfalls die Spiegelregel zu beachten. Mit mittig gesetzten Seitenzahlen könnt ihr es euch einfacher machen.
+
+Nutzt die automatischen Inhaltsverzeichnisse, die euch Word und Co. zur Verfügung stellen. Diese sind mit einem einfachen Klick erstellt sowie aktualisiert und übernehmen automatisch die Seitenzahlen und Überschriften aus euren Vorlagen.
+
+Sollte es keine konkreten Vorgaben durch eure Fakultäten geben, ist die Meinung des*der Erstbetreuer*in eine gute Richtlinie, denn er*sie wird die Arbeit, neben euch, wohl am häufigsten lesen.
+
+Mehr Tipps aus der Rubrik PhD Wissen findet ihr hier.
+
+Gendern im Promotionsprozess
+
+How-to: Literature Review
+
+How-to: Forschungsexposee
+
+Suche
+
+Suchen nach:
+
+Monatsarchiv
+
+November 2026
+
+Oktober 2026
+
+September 2026
+
+August 2026
+
+Juli 2026
+
+Juni 2026
+
+Mai 2026
+
+April 2026
+
+März 2026
+
+Februar 2026
+
+Januar 2026
+
+Dezember 2025
+
+November 2025
+
+Oktober 2025
+
+September 2025
+
+August 2025
+
+Juli 2025
+
+Juni 2025
+
+Mai 2025
+
+April 2025
+
+März 2025
+
+Februar 2025
+
+Januar 2025
+
+Dezember 2024
+
+November 2024
+
+Oktober 2024
+
+September 2024
+
+August 2024
+
+Juli 2024
+
+Juni 2024
+
+Mai 2024
+
+April 2024
+
+März 2024
+
+Februar 2024
+
+Januar 2024
+
+Dezember 2023
+
+November 2023
+
+Oktober 2023
+
+September 2023
+
+August 2023
+
+Juli 2023
+
+Juni 2023
+
+Mai 2023
+
+April 2023
+
+März 2023
+
+Februar 2023
+
+Januar 2023
+
+Dezember 2022
+
+November 2022
+
+Oktober 2022
+
+September 2022
+
+August 2022
+
+Juli 2022
+
+Mai 2022
+
+April 2022
+
+März 2022
+
+Februar 2022
+
+Januar 2022
+
+Dezember 2021
+
+November 2021
+
+Oktober 2021
+
+September 2021
+
+August 2021
+
+Juli 2021
+
+Juni 2021
+
+Mai 2021
+
+April 2021
+
+März 2021
+
+Februar 2021
+
+Januar 2021
+
+Dezember 2020
+
+November 2020
+
+Oktober 2020
+
+September 2020
+
+August 2020
+
+Juli 2020
+
+Juni 2020
+
+Mai 2020
+
+April 2020
+
+März 2020
+
+Februar 2020
+
+Januar 2020
+
+November 2019
+
+Oktober 2019
+
+September 2019
+
+August 2019
+
+Juli 2019
+
+Mai 2019
+
+Leonhard-Euler-Straße 5
+
+D-44227 Dortmund
+
+info@gsoflog.de
+
+Diese Seite teilen:
+
+Kontakt
+
+Datenschutzerklärung
+
+Impressum
+
+Tu Dortmund »
+
+Fakultät Maschinenbau »
+
+Lehrstuhl für Unternehmenslogistik »
+
+Copyright: © TU Dortmund 2026
