@@ -190,6 +190,18 @@ const TEMPLATE_ELEMENT_KEYS = ['role', 'required', 'elementProvenance', 'group',
 export const CITATION_DIR = 'data/tools/citation-specs/verified';
 const clean = (value) => JSON.parse(JSON.stringify(value)); // ispusta undefined, cuva null
 
+/** `provenance` sa svih razina izbacen: citati iz pravilnika ne idu u paket. */
+const withoutProvenance = (value) =>
+  Array.isArray(value)
+    ? value.map(withoutProvenance)
+    : value && typeof value === 'object'
+      ? Object.fromEntries(Object.entries(value).filter(([key]) => key !== 'provenance').map(([key, v]) => [key, withoutProvenance(v)]))
+      : value;
+
+/** Samo navedena polja koja izvor ima, bez `provenance`; `undefined` kad izvora nema. */
+const pick = (source, keys) =>
+  source ? withoutProvenance(Object.fromEntries(keys.filter((key) => key in source).map((key) => [key, source[key]]))) : undefined;
+
 /** Opis naslovnice jednog predloska: uloge, tipografija i redoslijed polja; nikad tekst dokumenta ni biljeske. */
 export function buildNaslovnica(lektaDir, commit, version, t) {
   const izvori = [{ datoteka: TITLE_PAGES, sha256: sha256Of(join(lektaDir, TITLE_PAGES)) }];
@@ -278,7 +290,13 @@ export function buildCitati(lektaDir, commit, version, file, s) {
     potvrdeno: s.verifiedAt,
     datumPristupa: s.accessDate,
     autori: s.authorFormat,
-    uTekstu: inText.mode === undefined ? undefined : { nacin: inText.mode },
+    uTekstu: inText.mode === undefined ? undefined : {
+      nacin: inText.mode,
+      predlozak: inText.template,
+      predlozakSaStranicom: inText.withPagesTemplate,
+      kratkiAutori: pick(inText.authorsShort, ['twoJoiner', 'etAlAfter', 'etAlText']),
+    },
+    bezAutora: pick(s.noAuthor, ['text', 'inText', 'titleEnd', 'types', 'forms']),
     numeriranje: s.numbering,
     literatura: s.bibliography,
     vrsteIzvora: types.map((t) => ({ vrsta: t.type, predlozak: t.template, obaveznaPolja: t.requiredFields })),

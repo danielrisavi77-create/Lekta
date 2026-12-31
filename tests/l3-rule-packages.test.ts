@@ -6,8 +6,10 @@
  * izlazom. Dva prolaza moraju biti bajt-identicna. Paketi se ne commitaju (objavljuju se uz izdanje).
  */
 import { createHash } from 'node:crypto';
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { allProfileIds, buildAll, buildManifest, serialize } from '../scripts/rule-packages.mjs';
+import { CITATION_DIR, allProfileIds, buildAll, buildManifest, serialize } from '../scripts/rule-packages.mjs';
 import { REPO_ROOT, rulePackageProblems } from './helpers/rule-packages';
 
 const COMMIT = '0123456789abcdef0123456789abcdef01234567';
@@ -54,6 +56,23 @@ describe('paketi pravila: baseline', () => {
     expect(pkg.packageVersion).toBe(VERSION);
     expect(pkg.lektaCommit).toBe(COMMIT.slice(0, 12));
     expect(manifest.lektaCommit).toBe(COMMIT);
+  });
+
+  it('citatni stil nosi predloske citata u tekstu i pravilo bez autora, bez provenijencije', () => {
+    const citati = [...first.files].filter(([name]) => name.startsWith('citati/')).map(([name, text]) => {
+      const spec = JSON.parse(readFileSync(join(REPO_ROOT, CITATION_DIR, name.slice('citati/'.length)), 'utf8'));
+      return { name, spec, pkg: JSON.parse(text) };
+    });
+    for (const { name, spec, pkg } of citati) {
+      expect(pkg.uTekstu?.predlozak, name).toBe(spec.inText?.template);
+      expect(pkg.uTekstu?.predlozakSaStranicom, name).toBe(spec.inText?.withPagesTemplate);
+      expect(pkg.uTekstu?.kratkiAutori, name).toEqual(spec.inText?.authorsShort);
+      const bezAutora = spec.noAuthor && JSON.parse(JSON.stringify(spec.noAuthor, (key, value) => (key === 'provenance' ? undefined : value)));
+      expect(pkg.bezAutora, name).toEqual(bezAutora);
+      expect(JSON.stringify([pkg.uTekstu, pkg.bezAutora]), name).not.toMatch(/provenance|quoteRaw/);
+    }
+    expect(citati.some((c) => c.pkg.uTekstu?.predlozak)).toBe(true);
+    expect(citati.some((c) => c.pkg.bezAutora)).toBe(true);
   });
 
   it('neispravan commit ili verzija baca, ne pise naslijepo', () => {
