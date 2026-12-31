@@ -86,7 +86,7 @@ export function evaluateMargins(sections: readonly SectionMeasurement[], profile
   const cover = profile.coverMarginsCm;
   // Popravak smije u tijelo samo kad je naslovnica pouzdano u drugom odjeljku; odjeljke s naslovnim stranicama ne dira (`patchMargins`).
   const separated = sections.length > 1 && (!!sections[0].titlePages || (firstEnd != null && firstEnd > 0 && firstEnd <= TITLE_PAGE_MAX_PARAGRAPHS));
-  let repairable = false, maybeTitlePage = false;
+  let repairable = false, unsafe = false;
   const incomplete = sections.some((s) => sides.some((side) => !Number.isFinite(s.margins?.[side])));
   sections.forEach(({ margins }, i) => {
     if (!margins) return;
@@ -99,13 +99,13 @@ export function evaluateMargins(sections: readonly SectionMeasurement[], profile
       if (got == null || !Number.isFinite(got)) continue;
       if (!fits(got, profile.margins[side])) {
         if (separated && i > 0 && !sections[i].titlePages) repairable = true;
-        // Neprepoznat srednji odjeljak s točnim marginama naslovnice možda je naslovna stranica: popravak bi ga prepisao.
-        if (cover && i > 0 && i < sections.length - 1 && !sections[i].titlePages && hasCoverMargins(margins, cover)) maybeTitlePage = true;
+        // Možda naslovna stranica, i to s točnim marginama naslovnice: popravak bi je prepisao.
+        if (cover && sections[i].maybeTitlePage && hasCoverMargins(margins, cover)) unsafe = true;
         (isCover ? coverBad : bad).push(`${i + 1}. sekcija: ${MARGIN_SIDE_LABEL[side]} ${hrNumber(got, 2)} cm`);
       }
     }
   });
-  if (maybeTitlePage) repairable = false;
+  if (unsafe) repairable = false;
   if (incomplete && !bad.length && !coverBad.length) {
     return { check: unmeasurableCheck('formatting', title,
       'U barem jednoj sekciji nisu očitana sva četiri ruba stranice pa nije moguće potvrditi margine.'), issues };

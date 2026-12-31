@@ -87,3 +87,26 @@ export function titlePagesEnd(paragraphs: readonly FrontParagraph[], sectionEnds
   for (const p of paragraphs) if (p.index === end + 1 && !p.text.trim() && !sectionEnds.has(end)) end = p.index;
   return end;
 }
+
+/** Kratak odjeljak bez recenica i bez drugog dijela rada: mozda naslovnica kojoj nedostaje ustanova, vrsta rada ili godina. */
+const maybeTitlePage = (rows: readonly FrontParagraph[]): boolean =>
+  rows.length <= MAX_TITLE_LINES && !rows.some((p) => isProse(p) || opensOtherPart(p));
+
+interface TitleSection { paragraphIndex?: number | null; titlePages?: true | 'partial'; maybeTitlePage?: true }
+
+/** Oznacava odjeljke s naslovnim stranicama i, samo ispred prvog drugog dijela rada, one koji bi to mogli biti. */
+export function markTitleSections(sections: readonly TitleSection[], paragraphs: readonly FrontParagraph[]): void {
+  const end = titlePagesEnd(paragraphs, new Set(sections.flatMap((s) => s.paragraphIndex ?? [])));
+  let from = 0, front = true;
+  for (const s of sections.slice(0, -1)) {
+    const to = s.paragraphIndex ?? paragraphs.length;
+    const rows = paragraphs.slice(from, to).filter((p) => p.text.trim());
+    if (from < end) s.titlePages = to <= end ? true : 'partial';
+    else if (rows.length && front && maybeTitlePage(rows)) s.maybeTitlePage = true;
+    if (s.titlePages === 'partial' || (rows.length && !s.titlePages && !s.maybeTitlePage)) front = false;
+    from = to;
+  }
+  // Zadnji odjeljak je tijelo rada; s naslovnim stranicama moze biti samo zajednicki.
+  const last = sections.at(-1);
+  if (last && from < end) last.titlePages = 'partial';
+}

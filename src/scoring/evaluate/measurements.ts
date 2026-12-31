@@ -45,6 +45,8 @@ export interface SectionMeasurement {
   hasAnyPageField: boolean;
   /** Odjeljak sadrži samo naslovne stranice, ili ih dijeli s tekstom (`partial`); mjeri se kad profil ima službene margine naslovnice. */
   titlePages?: true | 'partial';
+  /** Neprepoznat kratak odjeljak bez teksta, mozda naslovna stranica (`markTitleSections`). */
+  maybeTitlePage?: true;
 }
 
 /** Oznaka fusnote: id, odlomak, JEDNOZNAKOVNI interpunkcijski susjedi (ne tekst), stil. */

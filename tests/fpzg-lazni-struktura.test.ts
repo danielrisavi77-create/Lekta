@@ -238,18 +238,61 @@ describe('doktorske naslovne stranice s marginama 3,0 cm', () => {
     // Srednji odjeljak s drugim krivim marginama popravlja se kao i tijelo.
     expect(await repair([...hr, end(3), { text: 'Sažetak' }, { text: 'Tekst sažetka.' }, end(2)], 2)).toMatchObject({ offered: 1, card: 'auto', sides: [3, 2.5, 2.5], after: 'pass 6/6' });
 
-    const section = (cm: number, paragraphIndex: number, titlePages?: true) => ({ margins: all(cm), paragraphIndex, ...(titlePages ? { titlePages } : {}) }) as any;
-    const flags = (evaluate: typeof evaluateMargins) => [[section(3, 7, true), section(3, 12), section(2, 90)], [section(3, 7, true), section(3, 90)], [section(3, 7, true), section(3, 14, true), section(2, 90)]]
+    const section = (cm: number, extra = {}) => ({ margins: all(cm), paragraphIndex: 20, ...extra }) as any;
+    const title = section(3, { titlePages: true }), maybe = { maybeTitlePage: true };
+    const flags = (evaluate: typeof evaluateMargins) => [[title, section(3, maybe), section(2)], [title, section(3), section(2)], [title, section(2, maybe), section(2)]]
       .map((s) => evaluate(s, { margins: all(2.5), coverMarginsCm: all(3) }, 0.05).check.coverOnly === true);
     expect(flags(evaluateMargins)).toEqual([true, false, false]);
     const flag = (from: string, to: string) => withMutants([{ relative: 'src/scoring/evaluate/margins.ts', mutate: (s) => once(s, from, to) }], (m) => flags(m.evaluateMargins));
-    expect(await flag('maybeTitlePage = true;', '')).toEqual([false, false, false]);
-    expect(await flag('i > 0 && i < sections.length - 1 && !sections[i].titlePages && has', 'i > 0 && !sections[i].titlePages && has')).toEqual([true, true, false]);
+    expect(await flag('unsafe = true;', '')).toEqual([false, false, false]);
+    expect(await flag('sections[i].maybeTitlePage && ', '')).toEqual([true, true, false]);
+    expect(await flag('sections[i].maybeTitlePage && hasCoverMargins(margins, cover)', 'sections[i].maybeTitlePage')).toEqual([true, false, true]);
     // Ni prikaz neprekršenih stavki ne smije ponuditi takav zahvat.
     const file = buildDocxFile({ paragraphs: [...hr, end(3), ...enShort, end(3), ...body], marginsCm: all(2) } as DocSpec, 'rad.docx');
     const result: any = await analyzeFixture(file, { profileId: ID });
     const offered = buildAllRepairableItems({ result, profile: resolveProfile(ID), entries: repairEntriesFor(ID), titleTemplate: null, includeNonViolated: true });
     expect(offered.some((i) => i.fixerId === 'margins-fixer')).toBe(false);
+  });
+
+  it('sadržaj, sažetak, popis ili poglavlje s marginama 3,0 cm ne gase popravak tijela', async () => {
+    const toc = [{ text: 'Sadržaj' }, { text: 'Uvod\t1' }, { text: 'Zaključak\t9' }];
+    const summary = [{ text: 'Sažetak' }, { text: 'Tekst sažetka.' }];
+    const chapter = body.slice(1, 8);
+    const shapes: [string, ParaSpec[], number, number][] = [
+      ['sadržaj', [...toc, end(3)], 2, 3], ['cijeli rad 3,0', [...toc, end(3)], 3, 3],
+      ['sažetak i sadržaj', [...summary, end(3), ...toc, end(3)], 3, 4], ['poglavlja', [...chapter, end(3), ...chapter, end(3)], 3, 4],
+      ['sadržaj i popis tablica', [...toc, end(3), { text: 'Popis tablica' }, { text: 'Tablica A' }, end(3)], 2, 4],
+      ['poglavlje i odjeljak s tablicom', [...chapter, end(3), { text: 'Tablica 1: Odaziv' }, TABLE, end(3)], 2, 4], ['prazna stranica', [{ text: '' }, end(3)], 2, 3],
+    ];
+    for (const [name, middle, cm, count] of shapes) {
+      expect(await repair([...hr, end(3), ...middle], cm), name).toMatchObject({ offered: 1, card: 'auto', auto: true, sides: [3, ...Array(count - 1).fill(2.5)], after: 'pass 6/6' });
+    }
+    // Zadnji odjeljak nikad nije naslovnica, ni kad je kratak.
+    expect(await repair([...hr, end(3), ...body.slice(1, 3), end(3)], 3, { extra: [end(2), { text: 'Prilog' }] })).toMatchObject({ offered: 1, sides: [3, 2.5, 2.5, 2.5] });
+
+    // Odjeljci po redcima: naslovnica, ispitivani odjeljak, kratak odjeljak iza njega, tijelo.
+    const middles = [['Ana Anić'], [''], ['Sažetak'], ['Ovo je obična rečenica teksta rada.'], Array(26).fill('Redak')];
+    const observe = (m: typeof pages) => middles.map((middle) => {
+      const parts = [hr.map((p) => p.text), middle, ['Popis'], ['Kraj']];
+      let index = 0;
+      const sections: any[] = [];
+      const paragraphs = parts.flatMap((rows, i) => {
+        const out = rows.map((text: string, j: number) => ({ index: ++index, text, align: i ? null : 'center', pageEnd: j === rows.length - 1 }));
+        sections.push({ paragraphIndex: index });
+        return out;
+      });
+      m.markTitleSections(sections, paragraphs);
+      return sections.map((s) => (s.titlePages === true ? 'n' : s.titlePages ? 'p' : s.maybeTitlePage ? 'm' : '-')).join('');
+    });
+    const expected = ['nmm-', 'n-m-', 'n---', 'n---', 'n---'];
+    expect(observe(pages)).toEqual(expected);
+    for (const [i, from, to] of [[2, 'isProse(p) || opensOtherPart(p));\n\ninterface', 'isProse(p));\n\ninterface'], [3, 'isProse(p) || opensOtherPart(p));\n\ninterface', 'opensOtherPart(p));\n\ninterface'],
+      [4, 'rows.length <= MAX_TITLE_LINES && ', '']] as const) {
+      const seen = await withMutants([{ relative: 'src/analysis/inner-title-page.ts', mutate: (s) => once(s, from, to) }], observe);
+      expect(seen, from).toEqual(expected.map((v, j) => (j === i ? 'nmm-' : v)));
+    }
+    const late = await withMutants([{ relative: 'src/analysis/inner-title-page.ts', mutate: (s) => once(s, 'rows.length && front && ', 'rows.length && ') }], observe);
+    expect(late).toEqual(['nmm-', 'n-m-', 'n-m-', 'n-m-', 'n-m-']);
   });
 
   it('mutacije popravka diraju naslovne stranice ili skrivaju ručni nalaz', async () => {
