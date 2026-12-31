@@ -2,8 +2,8 @@
 
 Audit masovno odobrenih (owner-bulk-approval) scored pravila. Agent provjerava svako pravilo iz dosjea protiv izvora; potvrda covjeka nije uvjet.
 
-Profila sa scored: 2470. Scored ukupno: 10376.
-Potvrdio covjek: 3960. Za audit (bulk): 0. Provjerio agent po nalogu vlasnika: 6416. Needs-recheck: 16. Dosjea zapisano: 14.
+Profila sa scored: 2471. Scored ukupno: 10379.
+Potvrdio covjek: 3960. Za audit (bulk): 0. Provjerio agent po nalogu vlasnika: 6419. Needs-recheck: 16. Dosjea zapisano: 14.
 
 | Profil | Za audit (bulk) | Ljudski OK | Scored | Recheck | Dosje |
 |---|---:|---:|---:|---:|---|

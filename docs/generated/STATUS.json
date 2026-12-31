@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "nazivnici": {
-    "registriranihProfila": 2194,
-    "ledgerRedaka": 3240,
-    "ledgerJedinstvenihProfila": 2954,
+    "registriranihProfila": 2195,
+    "ledgerRedaka": 3241,
+    "ledgerJedinstvenihProfila": 2955,
     "objasnjenje": "Redaka je vise od profila jer profil s vise vrsta rada nosi po redak za svaku. Jedinstvenih profila u ledgeru je vise nego u registru jer ledger biljezi i retke koji nisu registrirani profili; oni su izdvojeni u `anomalije`."
   },
   "anomalije": {
@@ -791,7 +791,7 @@
       "trgovacko-pravo"
     ]
   },
-  "generatedAt": "2026-12-27T17:05:04.078Z",
-  "generatedFromCommit": "ce894ffe52e52666147d59a9af6568cf27f32eb0",
+  "generatedAt": "2026-12-27T18:10:24.512Z",
+  "generatedFromCommit": "b2f42501a3190aa9774fd88113cfdaa4a9d39f9e",
   "generator": "npm run status"
 }

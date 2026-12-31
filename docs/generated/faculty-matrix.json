@@ -1134,7 +1134,7 @@
       "unitId": "alu",
       "facultyLabel": "Akademija likovnih umjetnosti",
       "catalogStatus": "generic",
-      "profileCount": 9,
+      "profileCount": 10,
       "profileIds": [
         "alu-diplomski",
         "alu-doktorski",
@@ -1144,7 +1144,8 @@
         "alu-novi-mediji-diplomski",
         "alu-nastavnicki-diplomski",
         "alu-konzerviranje-diplomski",
-        "alu-konzerviranje-seminarski"
+        "alu-konzerviranje-seminarski",
+        "alu-zavrsni"
       ],
       "offeredOptionCount": 16,
       "mappedOptionCount": 16,
@@ -1183,30 +1184,31 @@
         "alu-novi-mediji-diplomski",
         "alu-nastavnicki-diplomski",
         "alu-konzerviranje-diplomski",
-        "alu-konzerviranje-seminarski"
+        "alu-konzerviranje-seminarski",
+        "alu-zavrsni"
       ],
       "automaticTestSummary": {
-        "profileCoveragePassCount": 9,
+        "profileCoveragePassCount": 10,
         "profileCoverageFailCount": 0,
         "realCorpusPassCount": 0,
         "realCorpusReviewCount": 0,
         "realCorpusNoOpCount": 0,
         "realCorpusFailCount": 0,
         "syntheticClosedLoopPassCount": 5,
-        "syntheticClosedLoopNotRunCount": 0
+        "syntheticClosedLoopNotRunCount": 1
       },
       "cellSummary": {
-        "cellCount": 279,
+        "cellCount": 310,
         "coveredCount": 50,
-        "uncoveredCount": 229,
+        "uncoveredCount": 260,
         "resolvedCount": 23,
         "byReason": {
-          "profil-ne-propisuje-os": 157,
-          "univerzalna-higijena-bez-dokaza": 36,
+          "profil-ne-propisuje-os": 175,
+          "univerzalna-higijena-bez-dokaza": 45,
           "closed-loop-nije-rijesio": 0,
           "nema-dokaza": 0,
-          "ceka-ljudski-odabir": 18,
-          "trazi-ulaz-izvan-dokumenta": 18
+          "ceka-ljudski-odabir": 20,
+          "trazi-ulaz-izvan-dokumenta": 20
         }
       },
       "manualReviewReasons": [
@@ -1612,6 +1614,46 @@
             "byReason": {
               "profil-ne-propisuje-os": 14,
               "univerzalna-higijena-bez-dokaza": 4,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "alu-zavrsni",
+          "programs": [
+            "Prijediplomski studiji Akademije likovnih umjetnosti"
+          ],
+          "workTypes": [
+            "final"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
@@ -147718,37 +147760,37 @@
   ],
   "summary": {
     "facultyCount": 1057,
-    "profileCount": 2194,
+    "profileCount": 2195,
     "offeredOptionCount": 2121,
     "mappedOptionCount": 2121,
     "realDocxSampleCount": 7,
     "facultiesWithRealDocx": 5,
     "facultiesWithoutRealDocx": 1052,
-    "profilesWithoutRealDocx": 2189,
+    "profilesWithoutRealDocx": 2190,
     "profileCoverageFailCount": 0,
     "realCorpusPassCount": 5,
     "realCorpusReviewCount": 0,
     "realCorpusNoOpCount": 2,
     "realCorpusFailCount": 0,
     "syntheticClosedLoopPassCount": 467,
-    "syntheticClosedLoopNotRunCount": 1682,
-    "cellCount": 68014,
+    "syntheticClosedLoopNotRunCount": 1683,
+    "cellCount": 68045,
     "coveredCellCount": 3888,
-    "uncoveredCellCount": 64126,
+    "uncoveredCellCount": 64157,
     "resolvedCellCount": 2344
   },
   "cellSummary": {
-    "cellCount": 68014,
+    "cellCount": 68045,
     "coveredCount": 3888,
-    "uncoveredCount": 64126,
+    "uncoveredCount": 64157,
     "resolvedCount": 2344,
     "byReason": {
-      "profil-ne-propisuje-os": 37864,
-      "univerzalna-higijena-bez-dokaza": 17188,
+      "profil-ne-propisuje-os": 37882,
+      "univerzalna-higijena-bez-dokaza": 17197,
       "closed-loop-nije-rijesio": 0,
       "nema-dokaza": 298,
-      "ceka-ljudski-odabir": 4388,
-      "trazi-ulaz-izvan-dokumenta": 4388
+      "ceka-ljudski-odabir": 4390,
+      "trazi-ulaz-izvan-dokumenta": 4390
     }
   }
 }

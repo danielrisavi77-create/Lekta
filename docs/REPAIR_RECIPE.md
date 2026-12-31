@@ -16,7 +16,7 @@ svoju, pecenu vrijednost iz ovog istog recepta (`data/generated/repair-params-by
 vidi `src/repair/param-authority.ts`) i klijentovu ignorira. Klijentov `params` vrijedi jos
 samo tamo gdje fakultetskog pravila nema (univerzalna higijena), i to se biljezi u odgovoru
 (`paramSources`). Zato je recept po fakultetu izrazen kao PODACI, ne kao tekst:
-jedna masina, `2194` skupova vrijednosti.
+jedna masina, `2195` skupova vrijednosti.
 
 Vrijednosti dolaze iz onoga sto zivi engine stvarno cita (`rules` profila; ciljane
 vrijednosti racuna `paramsForCheck` u `src/ui/repair-items.ts`), a provenijencija
@@ -25,10 +25,10 @@ pravilo nije vezano uz potvrdjen izvor - ne nagadja se.
 
 ## Opseg
 
-- profila: **2194**
+- profila: **2195**
 - s popravkom po UPUTI FAKULTETA: **464**
-- samo univerzalna higijena (prazni odlomci), bez potvrdjenih tehnickih pravila: **1730**
-- ukupno stavki recepta: **6804**
+- samo univerzalna higijena (prazni odlomci), bez potvrdjenih tehnickih pravila: **1731**
+- ukupno stavki recepta: **6806**
 
 Sto se NE popravlja automatski: sadrzaj, argument, citati i literatura (osim provjere
 postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
@@ -199,7 +199,7 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
-| Veličina slova samo za pisano obrazloženje na Slikarskom odsjeku | `font-fixer` | 12 pt | [Pravilnik o diplomskom radu i diplomskom ispitu (Akademija likovnih umjetnosti, 2014)](https://www.alu.unizg.hr//alu/cms/upload/dokumenti/PRAVILNIK_O_DIPLOMSKOM_RADU_I_DIPLOMSKOM_ISPITU_lipanj_2014.pdf) | Clanak 32. (Slikarski odsjek) |
+| Veličina slova samo za pisano obrazloženje na Slikarskom odsjeku | `font-fixer` | 12 pt | [Pravilnik o diplomskom radu i diplomskom ispitu (Akademija likovnih umjetnosti, 2014)](https://www.alu.unizg.hr/akademija/dokumenti/193/PRAVILNIK_O_DIPLOMSKOM_RADU_I_DIPLOMSKOM_ISPITU_lipanj_2014.pdf) | Clanak 32. (Slikarski odsjek) |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
@@ -209,8 +209,8 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
-| Velicina slova | `font-fixer` | 12 pt | [Pravilnik o diplomskom radu i diplomskom ispitu (Akademija likovnih umjetnosti, 2014)](https://www.alu.unizg.hr//alu/cms/upload/dokumenti/PRAVILNIK_O_DIPLOMSKOM_RADU_I_DIPLOMSKOM_ISPITU_lipanj_2014.pdf) | Clanak 39, 48 (Kiparski odsjek) |
-| Format papira A4 (polozeni/landscape - provjera je orijentacijski neutralna) | `paper-size-fixer` | 21 x 29,7 cm | [Pravilnik o diplomskom radu i diplomskom ispitu (Akademija likovnih umjetnosti, 2014)](https://www.alu.unizg.hr//alu/cms/upload/dokumenti/PRAVILNIK_O_DIPLOMSKOM_RADU_I_DIPLOMSKOM_ISPITU_lipanj_2014.pdf) | Clanak 39, 48 (Kiparski odsjek) |
+| Velicina slova | `font-fixer` | 12 pt | [Pravilnik o diplomskom radu i diplomskom ispitu (Akademija likovnih umjetnosti, 2014)](https://www.alu.unizg.hr/akademija/dokumenti/193/PRAVILNIK_O_DIPLOMSKOM_RADU_I_DIPLOMSKOM_ISPITU_lipanj_2014.pdf) | Clanak 39, 48 (Kiparski odsjek) |
+| Format papira A4 (polozeni/landscape - provjera je orijentacijski neutralna) | `paper-size-fixer` | 21 x 29,7 cm | [Pravilnik o diplomskom radu i diplomskom ispitu (Akademija likovnih umjetnosti, 2014)](https://www.alu.unizg.hr/akademija/dokumenti/193/PRAVILNIK_O_DIPLOMSKOM_RADU_I_DIPLOMSKOM_ISPITU_lipanj_2014.pdf) | Clanak 39, 48 (Kiparski odsjek) |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
@@ -252,7 +252,7 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
-| Velicina slova | `font-fixer` | 12 pt | [Pravilnik o diplomskom radu i diplomskom ispitu (Akademija likovnih umjetnosti, 2014)](https://www.alu.unizg.hr//alu/cms/upload/dokumenti/PRAVILNIK_O_DIPLOMSKOM_RADU_I_DIPLOMSKOM_ISPITU_lipanj_2014.pdf) | Clanak 32 (Slikarski odsjek) |
+| Velicina slova | `font-fixer` | 12 pt | [Pravilnik o diplomskom radu i diplomskom ispitu (Akademija likovnih umjetnosti, 2014)](https://www.alu.unizg.hr/akademija/dokumenti/193/PRAVILNIK_O_DIPLOMSKOM_RADU_I_DIPLOMSKOM_ISPITU_lipanj_2014.pdf) | Clanak 32 (Slikarski odsjek) |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
@@ -6721,10 +6721,10 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
-| Font | `font-fixer` | Times New Roman | [Pravilnik o završnom i diplomskom radu (Veleučilište u Šibeniku, 2023)](https://www.vus.hr/_download/repository/Pravilnik%20o%20zavr%C5%A1nom%20i%20diplomskom%20radu%5B3%5D.pdf) | Prilog I. (Upute za izradu zavrsnog i diplomskog rada), odjeljak '1. UVOD' |
-| Velicina slova | `font-fixer` | 12 pt | [Pravilnik o završnom i diplomskom radu (Veleučilište u Šibeniku, 2023)](https://www.vus.hr/_download/repository/Pravilnik%20o%20zavr%C5%A1nom%20i%20diplomskom%20radu%5B3%5D.pdf) | Prilog I. (Upute za izradu zavrsnog i diplomskog rada), odjeljak '1. UVOD' |
-| Prored | `line-spacing-fixer` | prored 1,5 | [Pravilnik o završnom i diplomskom radu (Veleučilište u Šibeniku, 2023)](https://www.vus.hr/_download/repository/Pravilnik%20o%20zavr%C5%A1nom%20i%20diplomskom%20radu%5B3%5D.pdf) | Prilog I. (Upute za izradu zavrsnog i diplomskog rada), odjeljak '1. UVOD' |
-| Poravnanje | `alignment-fixer` | obostrano | [Pravilnik o završnom i diplomskom radu (Veleučilište u Šibeniku, 2023)](https://www.vus.hr/_download/repository/Pravilnik%20o%20zavr%C5%A1nom%20i%20diplomskom%20radu%5B3%5D.pdf) | Prilog I. (Upute za izradu zavrsnog i diplomskog rada), odjeljak '1. UVOD' |
+| Font | `font-fixer` | Times New Roman | [Pravilnik o završnom i diplomskom radu (Veleučilište u Šibeniku, 2023)](https://www.vus.hr/_download/repository/Pravilnik%20o%20zavr%C5%A1nom%20i%20diplomskom%20radu%5B2%5D.pdf) | Prilog I. (Upute za izradu zavrsnog i diplomskog rada), odjeljak '1. UVOD' |
+| Velicina slova | `font-fixer` | 12 pt | [Pravilnik o završnom i diplomskom radu (Veleučilište u Šibeniku, 2023)](https://www.vus.hr/_download/repository/Pravilnik%20o%20zavr%C5%A1nom%20i%20diplomskom%20radu%5B2%5D.pdf) | Prilog I. (Upute za izradu zavrsnog i diplomskog rada), odjeljak '1. UVOD' |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Pravilnik o završnom i diplomskom radu (Veleučilište u Šibeniku, 2023)](https://www.vus.hr/_download/repository/Pravilnik%20o%20zavr%C5%A1nom%20i%20diplomskom%20radu%5B2%5D.pdf) | Prilog I. (Upute za izradu zavrsnog i diplomskog rada), odjeljak '1. UVOD' |
+| Poravnanje | `alignment-fixer` | obostrano | [Pravilnik o završnom i diplomskom radu (Veleučilište u Šibeniku, 2023)](https://www.vus.hr/_download/repository/Pravilnik%20o%20zavr%C5%A1nom%20i%20diplomskom%20radu%5B2%5D.pdf) | Prilog I. (Upute za izradu zavrsnog i diplomskog rada), odjeljak '1. UVOD' |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
@@ -6734,10 +6734,10 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
-| Font | `font-fixer` | Times New Roman | [Pravilnik o završnom i diplomskom radu (Veleučilište u Šibeniku, 2023)](https://www.vus.hr/_download/repository/Pravilnik%20o%20zavr%C5%A1nom%20i%20diplomskom%20radu%5B3%5D.pdf) | Prilog I. (Upute za izradu zavrsnog i diplomskog rada), odjeljak '1. UVOD' |
-| Velicina slova | `font-fixer` | 12 pt | [Pravilnik o završnom i diplomskom radu (Veleučilište u Šibeniku, 2023)](https://www.vus.hr/_download/repository/Pravilnik%20o%20zavr%C5%A1nom%20i%20diplomskom%20radu%5B3%5D.pdf) | Prilog I. (Upute za izradu zavrsnog i diplomskog rada), odjeljak '1. UVOD' |
-| Prored | `line-spacing-fixer` | prored 1,5 | [Pravilnik o završnom i diplomskom radu (Veleučilište u Šibeniku, 2023)](https://www.vus.hr/_download/repository/Pravilnik%20o%20zavr%C5%A1nom%20i%20diplomskom%20radu%5B3%5D.pdf) | Prilog I. (Upute za izradu zavrsnog i diplomskog rada), odjeljak '1. UVOD' |
-| Poravnanje | `alignment-fixer` | obostrano | [Pravilnik o završnom i diplomskom radu (Veleučilište u Šibeniku, 2023)](https://www.vus.hr/_download/repository/Pravilnik%20o%20zavr%C5%A1nom%20i%20diplomskom%20radu%5B3%5D.pdf) | Prilog I. (Upute za izradu zavrsnog i diplomskog rada), odjeljak '1. UVOD' |
+| Font | `font-fixer` | Times New Roman | [Pravilnik o završnom i diplomskom radu (Veleučilište u Šibeniku, 2023)](https://www.vus.hr/_download/repository/Pravilnik%20o%20zavr%C5%A1nom%20i%20diplomskom%20radu%5B2%5D.pdf) | Prilog I. (Upute za izradu zavrsnog i diplomskog rada), odjeljak '1. UVOD' |
+| Velicina slova | `font-fixer` | 12 pt | [Pravilnik o završnom i diplomskom radu (Veleučilište u Šibeniku, 2023)](https://www.vus.hr/_download/repository/Pravilnik%20o%20zavr%C5%A1nom%20i%20diplomskom%20radu%5B2%5D.pdf) | Prilog I. (Upute za izradu zavrsnog i diplomskog rada), odjeljak '1. UVOD' |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Pravilnik o završnom i diplomskom radu (Veleučilište u Šibeniku, 2023)](https://www.vus.hr/_download/repository/Pravilnik%20o%20zavr%C5%A1nom%20i%20diplomskom%20radu%5B2%5D.pdf) | Prilog I. (Upute za izradu zavrsnog i diplomskog rada), odjeljak '1. UVOD' |
+| Poravnanje | `alignment-fixer` | obostrano | [Pravilnik o završnom i diplomskom radu (Veleučilište u Šibeniku, 2023)](https://www.vus.hr/_download/repository/Pravilnik%20o%20zavr%C5%A1nom%20i%20diplomskom%20radu%5B2%5D.pdf) | Prilog I. (Upute za izradu zavrsnog i diplomskog rada), odjeljak '1. UVOD' |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
@@ -6907,6 +6907,7 @@ nametali vrijednost koju fakultet nije propisao.
 - `alu-grafika-diplomski` (Akademija likovnih umjetnosti, Grafički odsjek, diplomski rad)
 - `alu-nastavnicki-diplomski` (Akademija likovnih umjetnosti, Nastavnički odsjek, diplomski rad)
 - `alu-novi-mediji-diplomski` (Akademija likovnih umjetnosti, Odsjek za animirani film i nove medije, diplomski rad)
+- `alu-zavrsni` (Akademija likovnih umjetnosti, završni rad)
 - `at-anton-bruckner-privatuniversitat-sve-diplomski` (Anton Bruckner Privatuniversität · magistarski rad)
 - `at-anton-bruckner-privatuniversitat-sve-zavrsni` (Anton Bruckner Privatuniversität · završni rad)
 - `at-bertha-von-suttner-privatuniversitat-st-polten-gmbh-sve-diplomski` (Bertha von Suttner Privatuniversität St. Pölten GmbH · magistarski rad)

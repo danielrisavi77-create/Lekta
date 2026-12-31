@@ -8776,6 +8776,10 @@
     {
       "profileId": "hu-edutus-sve-diplomski",
       "offeredOptionCount": 0
+    },
+    {
+      "profileId": "alu-zavrsni",
+      "offeredOptionCount": 0
     }
   ],
   "rows": [
@@ -26122,7 +26126,7 @@
     }
   ],
   "summary": {
-    "profileCount": 2194,
+    "profileCount": 2195,
     "profileOptionCount": 2121,
     "rowCount": 2121,
     "fixerCount": 6,

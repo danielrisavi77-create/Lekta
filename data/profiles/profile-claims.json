@@ -10,13 +10,13 @@
   },
   "counts": {
     "E": 484,
-    "D": 2036,
+    "D": 2037,
     "B": 400,
     "A": 34
   },
   "countsByRegistry": {
     "E": 349,
-    "D": 1411,
+    "D": 1412,
     "B": 400,
     "A": 34
   },
@@ -139,6 +139,7 @@
     "alu-nastavnicki-diplomski": "E",
     "alu-novi-mediji-diplomski": "D",
     "alu-slikarstvo-diplomski": "B",
+    "alu-zavrsni": "D",
     "apuri-diplomski": "B",
     "apuri-zavrsni": "B",
     "arca-ikmp-seminarski": "B",

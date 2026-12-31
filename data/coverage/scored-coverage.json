@@ -261,6 +261,16 @@
       "lastVerified": "2026-07-30"
     },
     {
+      "profileId": "alu-zavrsni",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 10,
+      "advisory": 7,
+      "ratio": 0.3,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
       "profileId": "apuri-diplomski",
       "scoredMachineCheckable": 12,
       "scoredTotal": 12,
@@ -29541,8 +29551,8 @@
       "lastVerified": "2026-12-24"
     }
   ],
-  "scoredMachineCheckable": 10266,
-  "scoredTotal": 10376,
+  "scoredMachineCheckable": 10269,
+  "scoredTotal": 10379,
   "scoredNonMachineCheckable": 110,
   "nonMachineCheckableByCheckId": {
     "citation-style": 71,

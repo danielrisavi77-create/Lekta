@@ -12724,7 +12724,7 @@
     "sources": [
       {
         "title": "Pravilnik o diplomskom radu i diplomskom ispitu (ALU, 2014)",
-        "url": "https://www.alu.unizg.hr//alu/cms/upload/dokumenti/PRAVILNIK_O_DIPLOMSKOM_RADU_I_DIPLOMSKOM_ISPITU_lipanj_2014.pdf"
+        "url": "https://www.alu.unizg.hr/akademija/dokumenti/193/PRAVILNIK_O_DIPLOMSKOM_RADU_I_DIPLOMSKOM_ISPITU_lipanj_2014.pdf"
       }
     ],
     "sourceHierarchy": [
@@ -14976,11 +14976,11 @@
     "sources": [
       {
         "title": "Vodič kroz doktorski studij likovne umjetnosti (ALU, 2026)",
-        "url": "https://www.alu.unizg.hr/alu/cms/upload/dokumenti/pds/programi/vodic_kroz_doktorski_studij_likovne_umjetnosti_08052026.pdf"
+        "url": "https://www.alu.unizg.hr/akademija/dokumenti/1064/vodic_kroz_doktorski_studij_likovne_umjetnosti_08052026.pdf"
       },
       {
         "title": "Pravila i smjernice za mentore i doktorande na ALU",
-        "url": "https://www.alu.unizg.hr/alu/cms/upload/dokumenti/pds/pravilnici/PRAVILA_I_SMJERNICE_za_mentore_i_doktorande_na_ALU_u_Zagrebu.pdf"
+        "url": "https://www.alu.unizg.hr/akademija/dokumenti/1136/PRAVILA_I_SMJERNICE_za_mentore_i_doktorande_na_ALU_u_Zagrebu.pdf"
       }
     ],
     "sourceHierarchy": [
@@ -40543,11 +40543,7 @@
     "sources": [
       {
         "title": "Pravilnik o završnom i diplomskom radu s Prilogom I: Upute za izradu (Veleučilište u Šibeniku, 2023)",
-        "url": "https://vus.hr/_download/repository/Pravilnik%20o%20zavr%C5%A1nom%20i%20diplomskom%20radu[2].pdf"
-      },
-      {
-        "title": "Pravilnik o završnom i diplomskom radu (Veleučilište u Šibeniku, 2023)",
-        "url": "https://www.vus.hr/_download/repository/Pravilnik%20o%20zavr%C5%A1nom%20i%20diplomskom%20radu%5B3%5D.pdf"
+        "url": "https://www.vus.hr/_download/repository/Pravilnik%20o%20zavr%C5%A1nom%20i%20diplomskom%20radu%5B2%5D.pdf"
       }
     ],
     "sourceHierarchy": [
@@ -40647,11 +40643,7 @@
     "sources": [
       {
         "title": "Pravilnik o završnom i diplomskom radu s Prilogom I: Upute za izradu (Veleučilište u Šibeniku, 2023)",
-        "url": "https://vus.hr/_download/repository/Pravilnik%20o%20zavr%C5%A1nom%20i%20diplomskom%20radu[2].pdf"
-      },
-      {
-        "title": "Pravilnik o završnom i diplomskom radu (Veleučilište u Šibeniku, 2023)",
-        "url": "https://www.vus.hr/_download/repository/Pravilnik%20o%20zavr%C5%A1nom%20i%20diplomskom%20radu%5B3%5D.pdf"
+        "url": "https://www.vus.hr/_download/repository/Pravilnik%20o%20zavr%C5%A1nom%20i%20diplomskom%20radu%5B2%5D.pdf"
       }
     ],
     "sourceHierarchy": [
@@ -44402,7 +44394,7 @@
       },
       {
         "title": "Pravilnik o diplomskom radu i diplomskom ispitu (Akademija likovnih umjetnosti, 2014)",
-        "url": "https://www.alu.unizg.hr//alu/cms/upload/dokumenti/PRAVILNIK_O_DIPLOMSKOM_RADU_I_DIPLOMSKOM_ISPITU_lipanj_2014.pdf"
+        "url": "https://www.alu.unizg.hr/akademija/dokumenti/193/PRAVILNIK_O_DIPLOMSKOM_RADU_I_DIPLOMSKOM_ISPITU_lipanj_2014.pdf"
       }
     ],
     "sourceHierarchy": [
@@ -44504,7 +44496,7 @@
       },
       {
         "title": "Pravilnik o diplomskom radu i diplomskom ispitu (Akademija likovnih umjetnosti, 2014)",
-        "url": "https://www.alu.unizg.hr//alu/cms/upload/dokumenti/PRAVILNIK_O_DIPLOMSKOM_RADU_I_DIPLOMSKOM_ISPITU_lipanj_2014.pdf"
+        "url": "https://www.alu.unizg.hr/akademija/dokumenti/193/PRAVILNIK_O_DIPLOMSKOM_RADU_I_DIPLOMSKOM_ISPITU_lipanj_2014.pdf"
       }
     ],
     "sourceHierarchy": [
@@ -44602,7 +44594,7 @@
       },
       {
         "title": "Pravilnik o diplomskom radu i diplomskom ispitu (Akademija likovnih umjetnosti, 2014)",
-        "url": "https://www.alu.unizg.hr//alu/cms/upload/dokumenti/PRAVILNIK_O_DIPLOMSKOM_RADU_I_DIPLOMSKOM_ISPITU_lipanj_2014.pdf"
+        "url": "https://www.alu.unizg.hr/akademija/dokumenti/193/PRAVILNIK_O_DIPLOMSKOM_RADU_I_DIPLOMSKOM_ISPITU_lipanj_2014.pdf"
       }
     ],
     "sourceHierarchy": [
@@ -160780,5 +160772,118 @@
     ],
     "ruleAuthority": "official-sources-only",
     "fieldValidation": null
+  },
+  {
+    "id": "alu-zavrsni",
+    "unitId": "alu",
+    "programs": [
+      "Prijediplomski studiji Akademije likovnih umjetnosti"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Akademija likovnih umjetnosti, završni rad",
+    "verifiedAt": "2026-12-27",
+    "documentDate": "2026-07-03",
+    "rules": {
+      "checkFont": false,
+      "checkSize": false,
+      "checkSpacing": false,
+      "checkMargins": false,
+      "checkJustify": false,
+      "charMin": 3000,
+      "charMax": 35000,
+      "keywordLanguages": "hr+en",
+      "requireBilingualAbstracts": true,
+      "requiredSections": [
+        {
+          "key": "naslovnica",
+          "label": "naslovnica",
+          "terms": [
+            "naslovnica",
+            "naslovna stranica"
+          ]
+        },
+        {
+          "key": "izjava",
+          "label": "izjava o akademskoj čestitosti",
+          "terms": [
+            "izjava o akademskoj čestitosti"
+          ]
+        },
+        {
+          "key": "sadrzaj",
+          "label": "sadržaj",
+          "terms": [
+            "sadržaj"
+          ]
+        },
+        {
+          "key": "sazetak",
+          "label": "sažetak",
+          "terms": [
+            "sažetak",
+            "abstract"
+          ]
+        },
+        {
+          "key": "uvod",
+          "label": "uvod",
+          "terms": [
+            "uvod"
+          ]
+        },
+        {
+          "key": "zakljucak",
+          "label": "zaključak",
+          "terms": [
+            "zaključak"
+          ]
+        },
+        {
+          "key": "literatura",
+          "label": "popis literature",
+          "terms": [
+            "literatura",
+            "popis literature"
+          ]
+        },
+        {
+          "key": "zivotopis",
+          "label": "životopis autora",
+          "terms": [
+            "životopis",
+            "životopis autora"
+          ]
+        }
+      ]
+    },
+    "facts": [],
+    "note": "Vrijedi za studije Slikarstvo, Grafika, Kiparstvo, Likovna kultura, Animirani film i Novi mediji. Oblikovanje (Times New Roman 12, prored 1,5, margine 2,5 cm, A4, obostrano poravnanje) Pravilnik samo preporučuje. Ta preporuka stoji iza odredbi za Nove medije i ne kaže vrijedi li za sve studije. Animirani film i Novi mediji imaju i dodatne obvezne dijelove u posebnim odredbama.",
+    "sources": [
+      {
+        "title": "Pravilnik o završnom radu (Akademija likovnih umjetnosti Sveučilišta u Zagrebu, 2026)",
+        "url": "https://www.alu.unizg.hr/akademija/dokumenti/541/pravilnik_o_zavrsnom_radu_2026.pdf"
+      }
+    ],
+    "sourceHierarchy": [
+      "Pravilnik o završnom radu (Akademija likovnih umjetnosti Sveučilišta u Zagrebu, 2026)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "Opseg pisanog dijela",
+      "Obvezni dijelovi rada",
+      "Sažetak i ključne riječi na hrvatskom i engleskom"
+    ],
+    "advisoryScope": [
+      "Vrsta slova",
+      "Veličina slova",
+      "Prored",
+      "Margine",
+      "Format papira",
+      "Obostrano poravnanje",
+      "Broj ključnih riječi"
+    ]
   }
 ]

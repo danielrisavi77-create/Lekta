@@ -1668,7 +1668,7 @@
         "source": {
           "id": "alu-pravilnik-diplomski-2014",
           "title": "Pravilnik o diplomskom radu i diplomskom ispitu (Akademija likovnih umjetnosti, 2014)",
-          "url": "https://www.alu.unizg.hr//alu/cms/upload/dokumenti/PRAVILNIK_O_DIPLOMSKOM_RADU_I_DIPLOMSKOM_ISPITU_lipanj_2014.pdf"
+          "url": "https://www.alu.unizg.hr/akademija/dokumenti/193/PRAVILNIK_O_DIPLOMSKOM_RADU_I_DIPLOMSKOM_ISPITU_lipanj_2014.pdf"
         },
         "sourcePage": "Clanak 32. (Slikarski odsjek)",
         "authority": "binding",
@@ -1782,7 +1782,7 @@
         "source": {
           "id": "alu-pravilnik-diplomski-2014",
           "title": "Pravilnik o diplomskom radu i diplomskom ispitu (Akademija likovnih umjetnosti, 2014)",
-          "url": "https://www.alu.unizg.hr//alu/cms/upload/dokumenti/PRAVILNIK_O_DIPLOMSKOM_RADU_I_DIPLOMSKOM_ISPITU_lipanj_2014.pdf"
+          "url": "https://www.alu.unizg.hr/akademija/dokumenti/193/PRAVILNIK_O_DIPLOMSKOM_RADU_I_DIPLOMSKOM_ISPITU_lipanj_2014.pdf"
         },
         "sourcePage": "Clanak 39, 48 (Kiparski odsjek)",
         "authority": "binding",
@@ -1801,7 +1801,7 @@
         "source": {
           "id": "alu-pravilnik-diplomski-2014",
           "title": "Pravilnik o diplomskom radu i diplomskom ispitu (Akademija likovnih umjetnosti, 2014)",
-          "url": "https://www.alu.unizg.hr//alu/cms/upload/dokumenti/PRAVILNIK_O_DIPLOMSKOM_RADU_I_DIPLOMSKOM_ISPITU_lipanj_2014.pdf"
+          "url": "https://www.alu.unizg.hr/akademija/dokumenti/193/PRAVILNIK_O_DIPLOMSKOM_RADU_I_DIPLOMSKOM_ISPITU_lipanj_2014.pdf"
         },
         "sourcePage": "Clanak 39, 48 (Kiparski odsjek)",
         "authority": "binding",
@@ -2227,12 +2227,44 @@
         "source": {
           "id": "alu-pravilnik-diplomski-2014",
           "title": "Pravilnik o diplomskom radu i diplomskom ispitu (Akademija likovnih umjetnosti, 2014)",
-          "url": "https://www.alu.unizg.hr//alu/cms/upload/dokumenti/PRAVILNIK_O_DIPLOMSKOM_RADU_I_DIPLOMSKOM_ISPITU_lipanj_2014.pdf"
+          "url": "https://www.alu.unizg.hr/akademija/dokumenti/193/PRAVILNIK_O_DIPLOMSKOM_RADU_I_DIPLOMSKOM_ISPITU_lipanj_2014.pdf"
         },
         "sourcePage": "Clanak 32 (Slikarski odsjek)",
         "authority": "binding",
         "lastVerified": "2026-07-30"
       },
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "alu-zavrsni",
+    "label": "Akademija likovnih umjetnosti, završni rad",
+    "unitId": "alu",
+    "status": "partial",
+    "workTypes": [
+      "final"
+    ],
+    "items": [
       {
         "ruleId": "cross-file-submission-consistency-assisted",
         "fixerId": "submission-metadata-fixer",
@@ -112170,7 +112202,7 @@
         "source": {
           "id": "vus-pravilnik-zavrsni-diplomski-2023",
           "title": "Pravilnik o završnom i diplomskom radu (Veleučilište u Šibeniku, 2023)",
-          "url": "https://www.vus.hr/_download/repository/Pravilnik%20o%20zavr%C5%A1nom%20i%20diplomskom%20radu%5B3%5D.pdf"
+          "url": "https://www.vus.hr/_download/repository/Pravilnik%20o%20zavr%C5%A1nom%20i%20diplomskom%20radu%5B2%5D.pdf"
         },
         "sourcePage": "Prilog I. (Upute za izradu zavrsnog i diplomskog rada), odjeljak '1. UVOD'",
         "authority": "binding",
@@ -112188,7 +112220,7 @@
         "source": {
           "id": "vus-pravilnik-zavrsni-diplomski-2023",
           "title": "Pravilnik o završnom i diplomskom radu (Veleučilište u Šibeniku, 2023)",
-          "url": "https://www.vus.hr/_download/repository/Pravilnik%20o%20zavr%C5%A1nom%20i%20diplomskom%20radu%5B3%5D.pdf"
+          "url": "https://www.vus.hr/_download/repository/Pravilnik%20o%20zavr%C5%A1nom%20i%20diplomskom%20radu%5B2%5D.pdf"
         },
         "sourcePage": "Prilog I. (Upute za izradu zavrsnog i diplomskog rada), odjeljak '1. UVOD'",
         "authority": "binding",
@@ -112206,7 +112238,7 @@
         "source": {
           "id": "vus-pravilnik-zavrsni-diplomski-2023",
           "title": "Pravilnik o završnom i diplomskom radu (Veleučilište u Šibeniku, 2023)",
-          "url": "https://www.vus.hr/_download/repository/Pravilnik%20o%20zavr%C5%A1nom%20i%20diplomskom%20radu%5B3%5D.pdf"
+          "url": "https://www.vus.hr/_download/repository/Pravilnik%20o%20zavr%C5%A1nom%20i%20diplomskom%20radu%5B2%5D.pdf"
         },
         "sourcePage": "Prilog I. (Upute za izradu zavrsnog i diplomskog rada), odjeljak '1. UVOD'",
         "authority": "binding",
@@ -112224,7 +112256,7 @@
         "source": {
           "id": "vus-pravilnik-zavrsni-diplomski-2023",
           "title": "Pravilnik o završnom i diplomskom radu (Veleučilište u Šibeniku, 2023)",
-          "url": "https://www.vus.hr/_download/repository/Pravilnik%20o%20zavr%C5%A1nom%20i%20diplomskom%20radu%5B3%5D.pdf"
+          "url": "https://www.vus.hr/_download/repository/Pravilnik%20o%20zavr%C5%A1nom%20i%20diplomskom%20radu%5B2%5D.pdf"
         },
         "sourcePage": "Prilog I. (Upute za izradu zavrsnog i diplomskog rada), odjeljak '1. UVOD'",
         "authority": "binding",
@@ -112274,7 +112306,7 @@
         "source": {
           "id": "vus-pravilnik-zavrsni-diplomski-2023",
           "title": "Pravilnik o završnom i diplomskom radu (Veleučilište u Šibeniku, 2023)",
-          "url": "https://www.vus.hr/_download/repository/Pravilnik%20o%20zavr%C5%A1nom%20i%20diplomskom%20radu%5B3%5D.pdf"
+          "url": "https://www.vus.hr/_download/repository/Pravilnik%20o%20zavr%C5%A1nom%20i%20diplomskom%20radu%5B2%5D.pdf"
         },
         "sourcePage": "Prilog I. (Upute za izradu zavrsnog i diplomskog rada), odjeljak '1. UVOD'",
         "authority": "binding",
@@ -112292,7 +112324,7 @@
         "source": {
           "id": "vus-pravilnik-zavrsni-diplomski-2023",
           "title": "Pravilnik o završnom i diplomskom radu (Veleučilište u Šibeniku, 2023)",
-          "url": "https://www.vus.hr/_download/repository/Pravilnik%20o%20zavr%C5%A1nom%20i%20diplomskom%20radu%5B3%5D.pdf"
+          "url": "https://www.vus.hr/_download/repository/Pravilnik%20o%20zavr%C5%A1nom%20i%20diplomskom%20radu%5B2%5D.pdf"
         },
         "sourcePage": "Prilog I. (Upute za izradu zavrsnog i diplomskog rada), odjeljak '1. UVOD'",
         "authority": "binding",
@@ -112310,7 +112342,7 @@
         "source": {
           "id": "vus-pravilnik-zavrsni-diplomski-2023",
           "title": "Pravilnik o završnom i diplomskom radu (Veleučilište u Šibeniku, 2023)",
-          "url": "https://www.vus.hr/_download/repository/Pravilnik%20o%20zavr%C5%A1nom%20i%20diplomskom%20radu%5B3%5D.pdf"
+          "url": "https://www.vus.hr/_download/repository/Pravilnik%20o%20zavr%C5%A1nom%20i%20diplomskom%20radu%5B2%5D.pdf"
         },
         "sourcePage": "Prilog I. (Upute za izradu zavrsnog i diplomskog rada), odjeljak '1. UVOD'",
         "authority": "binding",
@@ -112328,7 +112360,7 @@
         "source": {
           "id": "vus-pravilnik-zavrsni-diplomski-2023",
           "title": "Pravilnik o završnom i diplomskom radu (Veleučilište u Šibeniku, 2023)",
-          "url": "https://www.vus.hr/_download/repository/Pravilnik%20o%20zavr%C5%A1nom%20i%20diplomskom%20radu%5B3%5D.pdf"
+          "url": "https://www.vus.hr/_download/repository/Pravilnik%20o%20zavr%C5%A1nom%20i%20diplomskom%20radu%5B2%5D.pdf"
         },
         "sourcePage": "Prilog I. (Upute za izradu zavrsnog i diplomskog rada), odjeljak '1. UVOD'",
         "authority": "binding",

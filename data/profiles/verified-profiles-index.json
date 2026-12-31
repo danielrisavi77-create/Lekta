@@ -28582,5 +28582,16 @@
       "graduate"
     ],
     "status": "partial"
+  },
+  {
+    "id": "alu-zavrsni",
+    "unitId": "alu",
+    "programs": [
+      "Prijediplomski studiji Akademije likovnih umjetnosti"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
   }
 ]

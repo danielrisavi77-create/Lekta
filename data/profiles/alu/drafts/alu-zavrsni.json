@@ -1,0 +1,313 @@
+{
+  "profileId": "alu-zavrsni",
+  "generatedAt": "2026-12-27",
+  "entries": [
+    {
+      "ruleId": "alu-zavrsni--char-count",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "agent-read",
+      "checkId": "char-count",
+      "value": {
+        "min": 3000,
+        "max": 35000
+      },
+      "category": "scope",
+      "label": "Opseg pisanog dijela (3000 do 35000 znakova s razmacima)",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "alu-pravilnik-zavrsni-2026",
+      "sourcePage": "Clanak 3(5), str. 2",
+      "quote": "Pisani dio završnoga rada može imati najmanje 3000 do maksimalno 35000 znakova (što uključuje i razmake)",
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
+      "lastVerified": "2026-12-27",
+      "confirmedVia": "agent-owner-order",
+      "verifiedHash": "4c0dcdb6d502ed44d7e0521de32c0266783967c93e697f4a30441db6b28c0f74",
+      "note": "Preporuke po studiju ne boduju se: Novi mediji 21000 do 35000 znakova, ostali studiji 10000 do 35000, a na Animiranom filmu autorsko obrazloženje najmanje 7000.",
+      "reviewedBy": "drugi agent, neovisno citanje slike stranice"
+    },
+    {
+      "ruleId": "alu-zavrsni--required-sections",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "agent-read",
+      "checkId": "required-sections",
+      "value": [
+        {
+          "key": "naslovnica",
+          "label": "naslovnica",
+          "terms": [
+            "naslovnica",
+            "naslovna stranica"
+          ]
+        },
+        {
+          "key": "izjava",
+          "label": "izjava o akademskoj čestitosti",
+          "terms": [
+            "izjava o akademskoj čestitosti"
+          ]
+        },
+        {
+          "key": "sadrzaj",
+          "label": "sadržaj",
+          "terms": [
+            "sadržaj"
+          ]
+        },
+        {
+          "key": "sazetak",
+          "label": "sažetak",
+          "terms": [
+            "sažetak",
+            "abstract"
+          ]
+        },
+        {
+          "key": "uvod",
+          "label": "uvod",
+          "terms": [
+            "uvod"
+          ]
+        },
+        {
+          "key": "zakljucak",
+          "label": "zaključak",
+          "terms": [
+            "zaključak"
+          ]
+        },
+        {
+          "key": "literatura",
+          "label": "popis literature",
+          "terms": [
+            "literatura",
+            "popis literature"
+          ]
+        },
+        {
+          "key": "zivotopis",
+          "label": "životopis autora",
+          "terms": [
+            "životopis",
+            "životopis autora"
+          ]
+        }
+      ],
+      "category": "structure",
+      "label": "Obvezni dijelovi pisanog dijela",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "alu-pravilnik-zavrsni-2026",
+      "sourcePage": "Clanak 5(4), str. 4",
+      "quote": "Pisani dio završnoga rada mora sadržavati:",
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
+      "lastVerified": "2026-12-27",
+      "confirmedVia": "agent-owner-order",
+      "verifiedHash": "4c0dcdb6d502ed44d7e0521de32c0266783967c93e697f4a30441db6b28c0f74",
+      "note": "Citat je uvodni redak; stavke popisa su u zasebnim redcima izvora. Tekst rada i prilozi nisu na popisu za provjeru jer nemaju vlastit naslov.",
+      "reviewedBy": "drugi agent, neovisno citanje slike stranice"
+    },
+    {
+      "ruleId": "alu-zavrsni--keyword-languages",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "agent-read",
+      "checkId": "keyword-languages",
+      "value": "hr+en",
+      "category": "scope",
+      "label": "Jezik ključnih riječi",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "alu-pravilnik-zavrsni-2026",
+      "sourcePage": "Clanak 5(4), str. 4",
+      "quote": "Sažetak i ključne riječi na hrvatskom i engleskom jeziku",
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
+      "lastVerified": "2026-12-27",
+      "confirmedVia": "agent-owner-order",
+      "verifiedHash": "4c0dcdb6d502ed44d7e0521de32c0266783967c93e697f4a30441db6b28c0f74",
+      "reviewedBy": "drugi agent, neovisno citanje slike stranice"
+    },
+    {
+      "ruleId": "alu-zavrsni--keywords",
+      "modality": "recommendation",
+      "scope": "whole",
+      "modalitySource": "agent-read",
+      "checkId": "keywords",
+      "value": {
+        "min": 3,
+        "max": 6
+      },
+      "category": "scope",
+      "label": "Broj ključnih riječi",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "alu-pravilnik-zavrsni-2026",
+      "sourcePage": "Clanak 5(3), str. 4",
+      "quote": "oko tri do šest ključnih riječi",
+      "status": "advisory",
+      "scored": false,
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
+      "lastVerified": "2026-12-27",
+      "confirmedVia": "agent-owner-order",
+      "verifiedHash": "4c0dcdb6d502ed44d7e0521de32c0266783967c93e697f4a30441db6b28c0f74",
+      "note": "Izvor kaže \"oko\", pa broj nije tvrda granica.",
+      "reviewedBy": "drugi agent, neovisno citanje slike stranice"
+    },
+    {
+      "ruleId": "alu-zavrsni--font",
+      "modality": "recommendation",
+      "scope": "body",
+      "modalitySource": "agent-read",
+      "checkId": "font",
+      "value": [
+        "Times New Roman"
+      ],
+      "category": "format",
+      "label": "Font",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "alu-pravilnik-zavrsni-2026",
+      "sourcePage": "Prilog, str. 8",
+      "quote": "Rad treba pisati fontom Times New Roman, veličine 12 pt, uz prored 1,5.",
+      "status": "advisory",
+      "scored": false,
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
+      "lastVerified": "2026-12-27",
+      "confirmedVia": "agent-owner-order",
+      "verifiedHash": "4c0dcdb6d502ed44d7e0521de32c0266783967c93e697f4a30441db6b28c0f74",
+      "note": "Prilog je naslovljen PREPORUKA ZA GRAFIČKO OBLIKOVANJE, pa se pravilo prikazuje kao savjet i ne boduje. Prilog stoji iza posebnih odredbi za studij Novi mediji, a sam ne imenuje studij, pa nije sigurno odnosi li se na sve studije.",
+      "reviewedBy": "drugi agent, neovisno citanje slike stranice"
+    },
+    {
+      "ruleId": "alu-zavrsni--font-size",
+      "modality": "recommendation",
+      "scope": "body",
+      "modalitySource": "agent-read",
+      "checkId": "font-size",
+      "value": [
+        12
+      ],
+      "category": "format",
+      "label": "Velicina slova",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "alu-pravilnik-zavrsni-2026",
+      "sourcePage": "Prilog, str. 8",
+      "quote": "Rad treba pisati fontom Times New Roman, veličine 12 pt, uz prored 1,5.",
+      "status": "advisory",
+      "scored": false,
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
+      "lastVerified": "2026-12-27",
+      "confirmedVia": "agent-owner-order",
+      "verifiedHash": "4c0dcdb6d502ed44d7e0521de32c0266783967c93e697f4a30441db6b28c0f74",
+      "note": "Prilog je naslovljen PREPORUKA ZA GRAFIČKO OBLIKOVANJE, pa se pravilo prikazuje kao savjet i ne boduje. Prilog stoji iza posebnih odredbi za studij Novi mediji, a sam ne imenuje studij, pa nije sigurno odnosi li se na sve studije.",
+      "reviewedBy": "drugi agent, neovisno citanje slike stranice"
+    },
+    {
+      "ruleId": "alu-zavrsni--line-spacing",
+      "modality": "recommendation",
+      "scope": "body",
+      "modalitySource": "agent-read",
+      "checkId": "line-spacing",
+      "value": 1.5,
+      "category": "format",
+      "label": "Prored",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "alu-pravilnik-zavrsni-2026",
+      "sourcePage": "Prilog, str. 8",
+      "quote": "Rad treba pisati fontom Times New Roman, veličine 12 pt, uz prored 1,5.",
+      "status": "advisory",
+      "scored": false,
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
+      "lastVerified": "2026-12-27",
+      "confirmedVia": "agent-owner-order",
+      "verifiedHash": "4c0dcdb6d502ed44d7e0521de32c0266783967c93e697f4a30441db6b28c0f74",
+      "note": "Prilog je naslovljen PREPORUKA ZA GRAFIČKO OBLIKOVANJE, pa se pravilo prikazuje kao savjet i ne boduje. Prilog stoji iza posebnih odredbi za studij Novi mediji, a sam ne imenuje studij, pa nije sigurno odnosi li se na sve studije.",
+      "reviewedBy": "drugi agent, neovisno citanje slike stranice"
+    },
+    {
+      "ruleId": "alu-zavrsni--justify",
+      "modality": "recommendation",
+      "scope": "body",
+      "modalitySource": "agent-read",
+      "checkId": "justify",
+      "value": true,
+      "category": "format",
+      "label": "Poravnanje",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "alu-pravilnik-zavrsni-2026",
+      "sourcePage": "Prilog, str. 8",
+      "quote": "Rad treba pisati s obostranim poravnanjem (justify).",
+      "status": "advisory",
+      "scored": false,
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
+      "lastVerified": "2026-12-27",
+      "confirmedVia": "agent-owner-order",
+      "verifiedHash": "4c0dcdb6d502ed44d7e0521de32c0266783967c93e697f4a30441db6b28c0f74",
+      "note": "Prilog je naslovljen PREPORUKA ZA GRAFIČKO OBLIKOVANJE, pa se pravilo prikazuje kao savjet i ne boduje. Prilog stoji iza posebnih odredbi za studij Novi mediji, a sam ne imenuje studij, pa nije sigurno odnosi li se na sve studije.",
+      "reviewedBy": "drugi agent, neovisno citanje slike stranice"
+    },
+    {
+      "ruleId": "alu-zavrsni--margins",
+      "modality": "recommendation",
+      "scope": "whole",
+      "modalitySource": "agent-read",
+      "checkId": "margins",
+      "value": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "category": "format",
+      "label": "Margine",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "alu-pravilnik-zavrsni-2026",
+      "sourcePage": "Prilog, str. 8",
+      "quote": "trebaju biti 2,5 cm sa svake strane.",
+      "status": "advisory",
+      "scored": false,
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
+      "lastVerified": "2026-12-27",
+      "confirmedVia": "agent-owner-order",
+      "verifiedHash": "4c0dcdb6d502ed44d7e0521de32c0266783967c93e697f4a30441db6b28c0f74",
+      "note": "Prilog je naslovljen PREPORUKA ZA GRAFIČKO OBLIKOVANJE, pa se pravilo prikazuje kao savjet i ne boduje. Prilog stoji iza posebnih odredbi za studij Novi mediji, a sam ne imenuje studij, pa nije sigurno odnosi li se na sve studije.",
+      "reviewedBy": "drugi agent, neovisno citanje slike stranice"
+    },
+    {
+      "ruleId": "alu-zavrsni--paper-size",
+      "modality": "recommendation",
+      "scope": "whole",
+      "modalitySource": "agent-read",
+      "checkId": "paper-size",
+      "value": [
+        "A4"
+      ],
+      "category": "format",
+      "label": "Format papira",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "alu-pravilnik-zavrsni-2026",
+      "sourcePage": "Prilog, str. 8",
+      "quote": "Format rada je A4 (210 x 297 mm).",
+      "status": "advisory",
+      "scored": false,
+      "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
+      "lastVerified": "2026-12-27",
+      "confirmedVia": "agent-owner-order",
+      "verifiedHash": "4c0dcdb6d502ed44d7e0521de32c0266783967c93e697f4a30441db6b28c0f74",
+      "note": "Prilog je naslovljen PREPORUKA ZA GRAFIČKO OBLIKOVANJE, pa se pravilo prikazuje kao savjet i ne boduje. Prilog stoji iza posebnih odredbi za studij Novi mediji, a sam ne imenuje studij, pa nije sigurno odnosi li se na sve studije.",
+      "reviewedBy": "drugi agent, neovisno citanje slike stranice"
+    }
+  ]
+}

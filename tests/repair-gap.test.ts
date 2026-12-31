@@ -119,14 +119,15 @@ describe('commitani izvjestaj', () => {
   it('zatecena podjela ostaje vidljiva', () => {
     // 2026-12-24: dva TVZ profila (samo savjet o opsegu) nemaju bodovanih pravila: ukupno 54 -> 56, bez pravila 29 -> 31.
     // 2026-12-26: nacrt efst-doktorski nema bodovanih pravila: ukupno 56 -> 57, bez pravila 31 -> 32.
-    expect(baked.summary.total).toBe(57);
+    // 2026-12-27: alu-zavrsni ima bodovana pravila bez popravka (opseg, dijelovi, jezik kljucnih rijeci): ukupno 57 -> 58, rule-shape-unusable 9 -> 10.
+    expect(baked.summary.total).toBe(58);
     // 2026-12-20: potpis nacrta pravila pisanja (docs/decisions/2026-12-20-potpis-nacrta-pravila-pisanja.md)
     // dao je bodovana pravila za jos jedan profil bez bodovanih osi; podjela se pomaknula 31/9/8/6 -> 30/10/7/7, a potpis obvezujucih pravila (isti dan) -> 29/10/7/8.
     expect(baked.summary['no-scored-rules']).toBe(32);
     expect(baked.summary['assisted-profile-gated']).toBe(10);
     // 2026-12-24: fpzg-novinarstvo-zavrsni-av dobio je bibliography-rules, pa je presao iz not-repairable-by-nature (7 -> 6) u rule-shape-unusable (8 -> 9).
     expect(baked.summary['not-repairable-by-nature']).toBe(6);
-    expect(baked.summary['rule-shape-unusable']).toBe(9);
+    expect(baked.summary['rule-shape-unusable']).toBe(10);
   });
 
   it('nakon povlačenja preporuka zadržava točan razlog za svaku od četiri promjene', () => {

@@ -4,14 +4,14 @@
   "summary": {
     "rowCount": 791,
     "unitCount": 140,
-    "withoutFacultyProfile": 459,
+    "withoutFacultyProfile": 458,
     "defaultWordTarget": 784,
-    "substituteProgram": 177,
+    "substituteProgram": 175,
     "totalWords": 4950750,
     "byWorkTypeLevel": {
       "final/prijediplomski": {
         "ukupno": 140,
-        "bezProfila": 45
+        "bezProfila": 44
       },
       "graduate/diplomski": {
         "ukupno": 140,
@@ -837,34 +837,79 @@
       "family": "arts",
       "workType": "final",
       "level": "prijediplomski",
-      "program": "Animirani film i novi mediji",
-      "programSource": "fallback",
-      "routedProfileId": null,
+      "program": "Prijediplomski studiji Akademije likovnih umjetnosti",
+      "programSource": "level-match",
+      "routedProfileId": "alu-zavrsni",
       "variant": null,
-      "fallbackFamily": "arts",
+      "fallbackFamily": null,
       "wordTarget": 5500,
       "wordTargetSource": "default",
       "rules": {
-        "font": [
-          "Times New Roman",
-          "Arial",
-          "Calibri"
-        ],
-        "size": [
-          12,
-          11
-        ],
-        "spacing": 1.5,
-        "margins": {
-          "top": 2.5,
-          "right": 2.5,
-          "bottom": 2.5,
-          "left": 2.5
-        },
         "requireA4": false,
-        "justify": true,
-        "requireToc": true,
-        "requirePageNumbers": true
+        "requireToc": false,
+        "requirePageNumbers": false,
+        "requiredSections": [
+          {
+            "key": "naslovnica",
+            "label": "naslovnica",
+            "terms": [
+              "naslovnica",
+              "naslovna stranica"
+            ]
+          },
+          {
+            "key": "izjava",
+            "label": "izjava o akademskoj čestitosti",
+            "terms": [
+              "izjava o akademskoj čestitosti"
+            ]
+          },
+          {
+            "key": "sadrzaj",
+            "label": "sadržaj",
+            "terms": [
+              "sadržaj"
+            ]
+          },
+          {
+            "key": "sazetak",
+            "label": "sažetak",
+            "terms": [
+              "sažetak",
+              "abstract"
+            ]
+          },
+          {
+            "key": "uvod",
+            "label": "uvod",
+            "terms": [
+              "uvod"
+            ]
+          },
+          {
+            "key": "zakljucak",
+            "label": "zaključak",
+            "terms": [
+              "zaključak"
+            ]
+          },
+          {
+            "key": "literatura",
+            "label": "popis literature",
+            "terms": [
+              "literatura",
+              "popis literature"
+            ]
+          },
+          {
+            "key": "zivotopis",
+            "label": "životopis autora",
+            "terms": [
+              "životopis",
+              "životopis autora"
+            ]
+          }
+        ]
       }
     },
     {
@@ -968,8 +1013,8 @@
       "family": "arts",
       "workType": "seminar",
       "level": "prijediplomski",
-      "program": "Animirani film i novi mediji",
-      "programSource": "fallback",
+      "program": "Prijediplomski studiji Akademije likovnih umjetnosti",
+      "programSource": "level-match",
       "routedProfileId": null,
       "variant": null,
       "fallbackFamily": "arts",
@@ -34531,7 +34576,7 @@
       }
     }
   ],
-  "generatedAt": "2026-12-27T03:41:31.600Z",
-  "generatedFromCommit": "ea15296d1f8f26f9704458a50302f220c732dceb",
+  "generatedAt": "2026-12-27T17:51:40.271Z",
+  "generatedFromCommit": "46735efdf6f1bf08c09269d9389f443d5b038b31",
   "generator": "npx vite-node scripts/corpus-gen/plan-rows.mts -- --write"
 }

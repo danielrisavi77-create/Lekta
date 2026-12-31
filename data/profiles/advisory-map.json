@@ -162,6 +162,16 @@
     "toc",
     "page-numbers"
   ],
+  "alu-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
   "apuri-diplomski": [
     "margins",
     "paper-size"

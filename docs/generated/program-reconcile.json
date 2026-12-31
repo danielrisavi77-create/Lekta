@@ -531,6 +531,12 @@
       "programIds": []
     },
     {
+      "profileId": "alu-zavrsni",
+      "unitId": "alu",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
       "profileId": "apuri-diplomski",
       "unitId": "apuri",
       "state": "unit-not-in-registry",
@@ -3647,7 +3653,7 @@
   ],
   "summary": {
     "programCount": 34,
-    "profileCount": 515,
+    "profileCount": 516,
     "unitCount": 140,
     "unitsWithoutPrograms": 138,
     "profilesUnclaimedInCoveredUnits": 6,
@@ -3659,12 +3665,12 @@
     },
     "byProfileState": {
       "linked": 20,
-      "unit-not-in-registry": 489,
+      "unit-not-in-registry": 490,
       "unclaimed-by-program": 6
     },
     "upisnikSynced": false
   },
-  "generatedAt": "2026-12-27T03:41:20.256Z",
-  "generatedFromCommit": "ea15296d1f8f26f9704458a50302f220c732dceb",
+  "generatedAt": "2026-12-27T17:51:23.623Z",
+  "generatedFromCommit": "46735efdf6f1bf08c09269d9389f443d5b038b31",
   "generator": "npm run reconcile-programs"
 }
