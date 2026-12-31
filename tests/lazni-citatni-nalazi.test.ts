@@ -165,3 +165,10 @@ it('mjesto ispred godine nije citat ni u popravku', () => {
 it.each(['Pristupljeno 15.veljače 2025.', 'Pristupljeno 28 .kolovoza 2025.', 'Pristupljeno: 17.lipanj. 2022.'])('datum pristupa bez uobicajenog razmaka: %s', (t) => {
   expect(hasAccessDate(`Naslov. https://example.org ${t}`)).toBe(true);
 });
+
+it('crtica iza nerazrijesenog MLA zapisa ne postaje duplikat drugog autora', () => {
+  const s = analyzeBibliographyStructure(odlomci(['Literatura',
+    'Abel, Ivo. Treća. Alfa, 2011.', '---. Uvod. Alfa, 2012.', '---, ur. Zbornik. Alfa, 2013.',
+    'Kos, Ana. Prva. Alfa, 2010.', '---. Uvod. Alfa, 2012.', '---, ur. Zbornik. Alfa, 2013.']));
+  expect(s.duplicateGroups).toEqual([]);
+});

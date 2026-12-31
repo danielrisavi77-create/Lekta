@@ -344,7 +344,7 @@ function extractReferences(paragraphs: any,lang: any){
  for(const e of entries){if(e.ps.length<2)continue;const f: { author: string; year: string; noDate?: string; samoPristup?: boolean }=referenceFields(e.text);e.author=f.author;e.year=f.year;if(f.noDate)e.noDate=f.noDate;else delete e.noDate;if(f.samoPristup)e.samoPristup=true;else delete e.samoPristup}
  // Bez prekida (podnaslov ili drugi tekst) izmedju dvaju zapisa crtica preuzima autora; prva u popisu nema od koga.
  entries.forEach((e,i)=>{const prije=entries[i-1];
-  if(!prije?.author||!PONOVLJEN_AUTOR.test(e.text)||PONOVLJEN_AUTOR.test(prije.text)&&!prije.glava)return;
+  if(!prije?.author||!PONOVLJEN_AUTOR.test(e.text)||bezVlastitogAutora(prije.text)&&!prije.glava)return;
   if(paragraphs.slice(prije.ps[prije.ps.length-1],e.p-1).some((p: Redak)=>/\p{L}/u.test(p.text)))return;
   e.author=prije.author;e.glava=prije.glava??prije.text});
  return{start,entries}
