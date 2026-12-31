@@ -1,6 +1,7 @@
 /**
- * Oznaka da je interni .docx nastao citanjem PDF-a. Putuje U samom paketu, pa prezivi pohranu sesije i
- * prijelaz izmedju stranica bez posebnog kanala. Takav .docx sluzi samo analizi i ne isporucuje se.
+ * Oznaka da je .docx nastao citanjem PDF-a. Putuje U samom paketu, pa prezivi pohranu sesije i
+ * prijelaz izmedju stranica bez posebnog kanala. Student takav .docx smije preuzeti, ali se ne popravlja:
+ * oznaka ostaje i u preuzetoj datoteci, pa ponovno ucitana bez izmjena i dalje vrijedi kao PDF.
  */
 export const IMPORT_SOURCE_PART = 'customXml/lekta-uvoz.json';
 
@@ -15,6 +16,8 @@ export interface ImportSource {
   unmeasurable: string[];
   /** Sto student treba znati o citanju ovog PDF-a. */
   warnings: string[];
+  /** Paket je valjan za preuzimanje. Nema je rad spremljen u sesiju prije nego sto je paket popravljen. */
+  downloadable?: true;
 }
 
 const PRODUCERS: readonly string[] = ['latex', 'word', 'libreoffice', 'drugo'];
@@ -26,7 +29,7 @@ export function parseImportSource(text: string | null | undefined): ImportSource
     const value = JSON.parse(text) as Partial<ImportSource> | null;
     if (!value || value.version !== 1 || value.kind !== 'pdf' || !PRODUCERS.includes(String(value.producer))) return null;
     if (!Array.isArray(value.unmeasurable) || !value.unmeasurable.every((id) => typeof id === 'string')) return null;
-    return { version: 1, kind: 'pdf', producer: value.producer as PdfProducer, pages: Number(value.pages) || 0, unmeasurable: value.unmeasurable, warnings: Array.isArray(value.warnings) ? value.warnings.filter((w) => typeof w === 'string').slice(0, 12) : [] };
+    return { version: 1, kind: 'pdf', producer: value.producer as PdfProducer, pages: Number(value.pages) || 0, unmeasurable: value.unmeasurable, warnings: Array.isArray(value.warnings) ? value.warnings.filter((w) => typeof w === 'string').slice(0, 12) : [], ...(value.downloadable === true ? { downloadable: true as const } : {}) };
   } catch {
     return null;
   }

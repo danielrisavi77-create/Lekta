@@ -104,7 +104,7 @@ export function splitSeparateConsentItems<T extends { fixerId: string }>(all: re
  */
 export function buildAllRepairableItems(input: RepairAssemblyInput): RepairableItem[] {
   const { result: r, profile: rawProfile, entries, titleTemplate, includeNonViolated = false } = input;
-  // Interni .docx iz PDF-a sluzi samo analizi; popravljeni dokument studentu ne bi vrijedio nista.
+  // .docx iz PDF-a nije vjeran izvorniku (nema slika, razmaka ni crta tablica), pa se popravak ne nudi.
   if (r?.details?.importSource?.kind === 'pdf') return [];
   /**
    * SEDAM asistiranih graditelja (element-caption, bibliography, citation-sync, legal-footnote,
