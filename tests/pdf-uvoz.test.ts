@@ -56,7 +56,8 @@ describe('uvoz PDF-a: LaTeX', () => {
     const xml = await dio(await uvoz('latex-stari-dijakritici'), 'word/document.xml');
     expect(naslovi(xml)).toEqual(['1 Sadržaj', '1 1. Uvod', '1 2. Čuđa', '2 2.1 Čuđa u vodi', '1 3. Uvod dva', '1 Literatura']);
     expect(broj(xml, /w:val="TOC\d"/g)).toBe(4);
-    expect(tekst(xml)).toContain('• prva natuknica\n• druga natuknica');
+    expect(tekst(xml)).toContain('\nprva natuknica\ndruga natuknica');
+    expect(broj(xml, /<w:numPr>/g)).toBe(2);
     expect(broj(xml, /<w:tbl>/g)).toBe(1);
     expect(broj(xml, /<w:tr>/g)).toBe(3);
   });

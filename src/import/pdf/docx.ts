@@ -1,5 +1,6 @@
 /** Model rada u .docx: ulaz analize i verzija za uredjivanje koju student moze preuzeti. Paket zato mora biti valjan. */
 import { writeZip } from '../../repair/zip-codec';
+import type { NizPopisa, Popis } from './popisi';
 import type { Dio, Odsjecak, Rad } from './raspored';
 
 const W = 'xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"';
@@ -31,6 +32,17 @@ function run(d: Dio, osnova: { font: string; vel: number }): string {
     + (d.vel !== osnova.vel ? `<w:sz w:val="${Math.round(d.vel * 2)}"/>` : '') + (d.indeks ? '<w:vertAlign w:val="superscript"/>' : '');
   return `<w:r>${p ? `<w:rPr>${p}</w:rPr>` : ''}<w:t xml:space="preserve">${xml(d.t)}</w:t></w:r>`;
 }
+
+/** Uvlake kako su otisnute: oznaka na svojem mjestu, tekst iza nje na tabulatoru, a nastavak na svojem rubu. */
+function uvlakaPopisa({ id, razina, oznaka: o }: Popis): string {
+  const tekst = Math.max(0, pt(o.xt));
+  const lijevo = o.nastavak.length ? Math.max(0, pt(Math.min(...o.nastavak))) : tekst;
+  const prvi = lijevo - Math.max(0, pt(o.x));
+  return `<w:numPr><w:ilvl w:val="${razina}"/><w:numId w:val="${id}"/></w:numPr>${Math.abs(lijevo - tekst) > 40 ? `<w:tabs><w:tab w:val="left" w:pos="${tekst}"/></w:tabs>` : ''}`
+    + `<w:ind w:left="${lijevo}" ${prvi >= 0 ? `w:hanging="${prvi}"` : `w:firstLine="${-prvi}"`}/>`;
+}
+const popisXml = (n: NizPopisa): string => `<w:abstractNum w:abstractNumId="${n.id}"><w:multiLevelType w:val="hybridMultilevel"/><w:lvl w:ilvl="${n.razina}"><w:start w:val="${n.pocetak}"/><w:numFmt w:val="${n.oblik}"/>`
+  + `<w:lvlText w:val="${xml(n.tekst).replace('%', `%${n.razina + 1}`)}"/><w:lvlJc w:val="left"/>${n.bold ? '<w:rPr><w:b/></w:rPr>' : ''}</w:lvl></w:abstractNum>`;
 
 const polje = (instr: string, sadrzaj: string): string =>
   `<w:r><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:instrText xml:space="preserve"> ${instr} </w:instrText></w:r><w:r><w:fldChar w:fldCharType="separate"/></w:r>${sadrzaj}<w:r><w:fldChar w:fldCharType="end"/></w:r>`;
@@ -89,7 +101,7 @@ export async function sloziDocx(rad: Rad): Promise<Uint8Array> {
     }
     const stil = e.naslov ? `Heading${e.naslov}` : e.sadrzaj ? `TOC${e.sadrzaj}` : '';
     const pPr = (stil ? `<w:pStyle w:val="${stil}"/>` : '') + (e.novaStranica ? '<w:pageBreakBefore/>' : '')
-      + (e.visecaUvlaka ? '<w:ind w:left="709" w:hanging="709"/>' : '') + `<w:jc w:val="${e.poravnanje}"/>`;
+      + (e.popis ? uvlakaPopisa(e.popis) : e.visecaUvlaka ? '<w:ind w:left="709" w:hanging="709"/>' : '') + `<w:jc w:val="${e.poravnanje}"/>`;
     let runovi = e.dijelovi.map((d) => run(d, osnova)).join('');
     if (e.sadrzaj && e.stranicaStavke) runovi += `<w:r><w:tab/><w:t>${xml(e.stranicaStavke)}</w:t></w:r>`;
     if (i === pocetakToc && pocetakToc === krajToc) runovi = polje('TOC \\o "1-3"', runovi);
@@ -116,6 +128,8 @@ export async function sloziDocx(rad: Rad): Promise<Uint8Array> {
     ['docProps/app.xml', `${GLAVA}<Properties xmlns="http://schemas.openxmlformats.org/officeDocument/2006/extended-properties"><Pages>${rad.stranica}</Pages></Properties>`, 'application/vnd.openxmlformats-officedocument.extended-properties+xml', null],
   ];
   if (rad.fusnote.length) dijelovi.push(['word/footnotes.xml', biljeske, `${SEKCIJA}.footnotes+xml`, 'footnotes']);
+  const popisi = rad.popisi ?? [];
+  if (popisi.length) dijelovi.push(['word/numbering.xml', `${GLAVA}<w:numbering ${W}>${popisi.map(popisXml).join('')}${popisi.map((n) => `<w:num w:numId="${n.id}"><w:abstractNumId w:val="${n.id}"/></w:num>`).join('')}</w:numbering>`, `${SEKCIJA}.numbering+xml`, 'numbering']);
   if (imaBroj) {
     dijelovi.push([`word/${dio}1.xml`, rubni(polje('PAGE', '<w:r><w:t>1</w:t></w:r>')), `${SEKCIJA}.${dio}+xml`, dio]);
     dijelovi.push([`word/${dio}2.xml`, rubni(''), `${SEKCIJA}.${dio}+xml`, dio]);

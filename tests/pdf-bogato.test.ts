@@ -9,6 +9,7 @@ import { describe, expect, it } from 'vitest';
 import { procitajPdf } from '../src/import/pdf/citac';
 import { sloziDocx } from '../src/import/pdf/docx';
 import { sloziRad, type Element, type Rad } from '../src/import/pdf/raspored';
+import { oznaciPopise, type NizPopisa } from '../src/import/pdf/popisi';
 import { mjereJpega, skupljacSlika, uPng, type NaStranici, type SirovaSlika } from '../src/import/pdf/slike';
 import type { SirovaStranica, SlikaStranice, Znak } from '../src/import/pdf/tipovi';
 import { checkPackageStructure, inspectDocxParts } from '../src/repair/package-integrity';
@@ -20,7 +21,7 @@ const slozen = async (): Promise<Rad> => sloziRad(await procitajPdf(bogato()));
 const opis = (e: Element): string => {
   if (e.vrsta === 't') return e.tablica.redovi.map((r) => `t|${r.join('|')}`).join('\n');
   if (e.vrsta === 's') return `s|${Math.round(e.w)}x${Math.round(e.h)}|${e.poravnanje}|medij ${e.medij}${e.rez ? `|rez ${e.rez.map((x) => x.toFixed(2)).join(" ")}` : ""}`;
-  return `p|${e.naslov}|${e.poravnanje}|${e.tekst}`;
+  return `p|${e.naslov}|${e.poravnanje}${e.popis ? `|popis ${e.popis.id}.${e.popis.razina}` : ''}|${e.tekst}`;
 };
 
 describe('bogat rad iz PDF-a', () => {
@@ -152,5 +153,50 @@ describe('slike iz PDF-a', () => {
     expect(saSlikama([1, 2].map((p) => o(p, 72, 20, 60, 45)))).toHaveLength(2);
     expect(saSlikama([o(3, 0, 0, 595, 842)])).toEqual([]);
     expect(saSlikama([o(3, 0, 0, 595, 842)], [3])).toHaveLength(1);
+  });
+});
+
+describe('popisi iz PDF-a', () => {
+  /** Odlomci s oznakom; `oz` je [oznaka, lijevo, tekst od, praznina, rubovi nastavka]. */
+  const popisi = (...o: ([string, number, number, number, number[]?] | string)[]): { niz: NizPopisa[]; tekst: string[]; br: (number | undefined)[] } => {
+    const elementi = o.map((q): Extract<Element, { vrsta: 'p' }> => {
+      const tekst = typeof q === 'string' ? q : `${q[0]} stavka popisa`;
+      const osnova = { vrsta: 'p' as const, dijelovi: [{ t: tekst, font: 'Times New Roman', vel: 12, bold: false, italic: false, indeks: false }], tekst, naslov: 0, sadrzaj: 0, stranicaStavke: '',
+        poravnanje: 'both' as const, visecaUvlaka: false, uStupcima: false, novaStranica: false, stranica: 3 };
+      return typeof q === 'string' ? osnova : { ...osnova, oznaka: { t: q[0], x: q[1], xt: q[2], praznina: q[3], razmak: 3, vel: 12, bold: false, nastavak: q[4] ?? [] } };
+    });
+    const niz = oznaciPopise(elementi);
+    return { niz, tekst: elementi.map((e) => e.tekst), br: elementi.map((e) => e.popis?.id) };
+  };
+
+  it('stavke su Wordov popis s otisnutim brojem, a oznaka vise nije u tekstu', async () => {
+    const d = await readZip(await sloziDocx(await slozen()));
+    const xml = (ime: string): string => new TextDecoder().decode(d.find((x) => x.name === ime)?.data);
+    expect(checkPackageStructure(d)).toEqual([]);
+    expect(xml('word/document.xml').match(/<w:numPr>/g)).toHaveLength(6);
+    expect(xml('word/document.xml')).not.toMatch(/>(?:•|1\. prikupljanje)/);
+    expect(xml('word/numbering.xml')).toMatch(/w:numFmt w:val="bullet".*w:lvlText w:val="•".*w:numFmt w:val="decimal".*w:lvlText w:val="%1\."/);
+  });
+
+  it('prekinut niz pocinje nov popis svojim brojem, a uvucene stavke dobivaju razinu', () => {
+    expect(popisi(['1.', 18, 36, 9], ['2.', 18, 36, 9], 'Odlomak.', ['1.', 18, 36, 9], ['2.', 18, 36, 9]).niz.map((n) => n.pocetak)).toEqual([1, 1]);
+    expect(popisi(['4.', 18, 36, 9], ['5.', 18, 36, 9]).niz).toMatchObject([{ pocetak: 4, oblik: 'decimal', tekst: '%.' }]);
+    expect(popisi(['a)', 18, 36, 9], ['b)', 18, 36, 9]).niz).toMatchObject([{ oblik: 'lowerLetter', tekst: '%)' }]);
+    expect(popisi(['i)', 18, 36, 9], ['ii)', 18, 36, 9]).niz).toMatchObject([{ oblik: 'lowerRoman', pocetak: 1 }]);
+    expect(popisi(['•', 18, 36, 13], ['o', 54, 72, 12], ['•', 18, 36, 13]).niz.map((n) => n.razina)).toEqual([0, 1]);
+  });
+
+  it('dvoznamenkast broj s uskim razmakom prati sigurnu stavku ispred sebe', () => {
+    expect(popisi(['8.', 18, 36, 9], ['9.', 18, 36, 9], ['10.', 18, 36, 3]).br).toEqual([1, 1, 1]);
+  });
+
+  it('utipkan broj, usamljen broj, crtica u recenici i obican tekst ostaju tekst', () => {
+    const isto = (...o: Parameters<typeof popisi>): void => expect(popisi(...o)).toMatchObject({ niz: [], tekst: popisi(...o).tekst.map((t) => expect.stringMatching(/^(?:\S+ stavka|Odlomak)/)) });
+    isto(['1.', 0, 12, 3], ['2.', 0, 12, 3]);
+    isto(['10.', 0, 18, 3], ['11.', 0, 18, 3]);
+    isto(['2.', 18, 36, 9], 'Odlomak.');
+    isto(['1.', 0, 18, 9], ['2.', 0, 12, 3, [0]]);
+    isto(['9.', 18, 36, 9], ['8.', 18, 36, 9]);
+    isto(['-', 0, 7, 3], 'Odlomak.');
   });
 });

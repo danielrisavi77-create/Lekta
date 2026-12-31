@@ -1,5 +1,6 @@
 /** Iz redaka s polozajem u model rada: mjere, odlomci, naslovi, sadrzaj, fusnote, tablice i slike. */
 import { jeCmTekst, mjereFonta, opisiFont, prepoznajProgram, velicina, type Font } from './fontovi';
+import { jeOznaka, oznaciPopise, type NizPopisa, type Oznaka, type Popis } from './popisi';
 import { bezOkvira, najcesce, sloziDijakritike, tekstRijeci, uOkviru, uRetke } from './retci';
 import { nadjiTablice } from './tablice';
 import { NAJVISE_ZNAKOVA_UZ_SLIKU, prekoStranice, type Okvir, type PdfMedij, type PdfProducer, type PdfSirovo, type PdfTablica, type Redak, type Rijec, type SlikaStranice } from './tipovi';
@@ -29,6 +30,9 @@ interface Odlomak {
   uStupcima: boolean;
   novaStranica: boolean;
   stranica: number;
+  /** Moguca oznaka stavke; `oznaciPopise` odlucuje je li to popis. */
+  oznaka?: Oznaka;
+  popis?: Popis;
 }
 interface Tablica { vrsta: 't'; tablica: PdfTablica; stranica: number }
 interface Slika {
@@ -49,6 +53,7 @@ export interface Rad {
   producer: PdfProducer;
   elementi: Element[];
   mediji?: PdfMedij[];
+  popisi?: NizPopisa[];
   fusnote: { id: number; dijelovi: Dio[] }[];
   font: string;
   fontNepoznat: boolean;
@@ -227,9 +232,10 @@ export function sloziRad(s: PdfSirovo): Rad {
   const fusnote: Rad['fusnote'] = [];
   const { elementi, razmaciFusnota } = sloziElemente(stranice, fusnote, { ...slaganje, L, R, korak, pdfVel, obostrano, H: format[1] });
   oznaciNaslove(elementi, vel);
+  const popisi = oznaciPopise(elementi);
   const velFus = medijan(fusnote.flatMap((f) => f.dijelovi.map((d) => d.vel))) || 10;
   return {
-    producer, elementi, mediji: s.mediji, fusnote, font: imeFonta || 'Times New Roman', fontNepoznat: !imeFonta, velicina: vel, prored,
+    producer, elementi, mediji: s.mediji, popisi, fusnote, font: imeFonta || 'Times New Roman', fontNepoznat: !imeFonta, velicina: vel, prored,
     proredFusnota: razmaciFusnota.length ? izracunajProred(medijan(razmaciFusnota), latex ? velFus * 72 / 72.27 : velFus, velFus, latex, mjere.redak) : null,
     margine, stranica: n, format, odsjecci: odsjecciBrojeva(stranice), polozajBroja, brojUZaglavlju, omotnica, rubSiguran: vrhovi.length >= 2 && desni.length >= 40,
   };
@@ -690,10 +696,22 @@ function sloziElemente(stranice: Str[], fusnote: Rad['fusnote'], g: Geometrija):
       vrsta: 'p', dijelovi, tekst, naslov: Math.max(...e.retci.map((r) => r.h)), sadrzaj: e.toc ? Math.min(4, dubina(tekst) || 1) : 0, stranicaStavke,
       poravnanje: e.sred && (e.retci.length === 1 || Math.abs((zadnja.x0 - g.L) - (g.R - zadnja.x1)) < 8) ? 'center' : puniRub && !e.toc ? 'both' : 'left',
       visecaUvlaka: e.lit && e.retci.length > 1 && e.retci[1].x0 > e.retci[0].x0 + 8, uStupcima: e.retci.some((r) => r.r.some((w, i) => i > 1 && w.x0 - r.r[i - 1].x1 > 2 * r.s)),
-      novaStranica: e.nova, stranica: e.p,
+      novaStranica: e.nova, stranica: e.p, ...oznakaStavke(e, g),
     };
   }).filter((e) => e.vrsta !== 'p' || e.tekst.trim() || e.dijelovi.some((d) => d.fusnota !== undefined));
   return { elementi, razmaciFusnota: razmaci.filter((d) => d > 5 && d < 30) };
+}
+
+function oznakaStavke(e: Skupina, g: Geometrija): { oznaka?: Oznaka } {
+  const { r } = e.retci[0];
+  const [w, iza] = r;
+  const cijela = iza && jeOznaka(w.t, iza.spojena);
+  if (!cijela && (w.t.length < 2 || !jeOznaka(w.t[0], true))) return {};
+  const praznine = r.slice(2).flatMap((q, i) => (q.spojena ? [] : [q.x0 - r[i + 1].x1])).sort((a, b) => a - b);
+  const xt = cijela ? iza.x0 : w.x0 + (w.x1 - w.x0) / w.t.length;
+  return { oznaka: {
+    t: cijela ? w.t : w.t[0], x: w.x0 - g.L, xt: xt - g.L, praznina: cijela ? xt - w.x1 : 0, razmak: praznine[praznine.length >> 1] ?? 0, vel: e.vel, bold: g.fontovi[w.f].bold || w.rub, nastavak: e.retci.slice(1).map((r) => r.x0 - g.L),
+  } };
 }
 
 /** Oznake fusnota u tekstu. Isti broj moze biti i eksponent, pa prednost ima broj iza rijeci ili interpunkcije. */
