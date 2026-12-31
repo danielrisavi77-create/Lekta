@@ -12,6 +12,7 @@ interface AcceptedProfile {
   margins?: Record<string, unknown> | null;
   marginsMinimum?: unknown;
   marginsMaximum?: unknown;
+  coverMarginsCm?: unknown;
 }
 
 /**
@@ -56,6 +57,8 @@ export function withAnalysisAccepted(checkId: string, params: Record<string, unk
     if (Array.isArray(list) && list.some((f) => sameFont(f, params.fontName))) return { ...params, fontNameAllowed: list };
   }
   const margins = profile?.margins;
+  // Naslovne stranice imaju vlastite margine, pa popravak smije mijenjati samo tijelo rada.
+  if (checkId === 'margins' && profile?.coverMarginsCm && params.keepTitlePages === undefined) return withAnalysisAccepted(checkId, { ...params, keepTitlePages: true }, profile);
   if (checkId === 'margins' && (params.minimum === undefined || params.minimum === true) && profile?.marginsMinimum === true && margins) {
     const sides = ['top', 'right', 'bottom', 'left'] as const;
     if (sides.every((k) => params[k] === margins[k])) {

@@ -57,6 +57,7 @@ import {
   type ParagraphFormattingTarget,
   decodeXmlText,
   coverTitleStarts,
+  titlePagesEndOffset,
 } from './xml-patch.ts';
 import { findStyleBlock } from './repeated-styles.ts';
 import { upperCaseHeadings } from './heading-case.ts';
@@ -383,16 +384,18 @@ function fontWithinAllowed(
 export function marginsFixer(
   parts: DocxXmlParts,
   marginsCm: Partial<Record<'top' | 'right' | 'bottom' | 'left', number>>,
-  opts: { minimum?: boolean; maximum?: number } = {},
+  opts: { minimum?: boolean; maximum?: number; keepTitlePages?: boolean } = {},
 ): FixerOutput {
   const twips: Partial<Record<'top' | 'right' | 'bottom' | 'left', number>> = {};
   for (const key of ['top', 'right', 'bottom', 'left'] as const) {
     if (marginsCm[key] !== undefined) twips[key] = cmToTwips(marginsCm[key]!);
   }
   const maximumTwips = opts.minimum && opts.maximum != null ? cmToTwips(opts.maximum) : undefined;
-  const result = patchMargins(parts.documentXml, twips, { minimum: opts.minimum === true, maximumTwips, protectCover: true });
-  const note = result.skippedFirstSection
-    ? { skippedActions: ['Margine kratke prve sekcije nisu mijenjane. Provjeri ih ručno.'] }
+  const titlePagesEndAt = opts.keepTitlePages ? titlePagesEndOffset(parts.documentXml, parts.stylesXml ?? '') : 0;
+  const result = patchMargins(parts.documentXml, twips, { minimum: opts.minimum === true, maximumTwips, protectCover: true, titlePagesEndAt });
+  const skipped = result.skippedSections ?? 0;
+  const note = skipped
+    ? { skippedActions: [titlePagesEndAt ? 'Margine naslovnih stranica nisu mijenjane. Provjeri ih ručno.' : 'Margine kratke prve sekcije nisu mijenjane. Provjeri ih ručno.'] }
     : {};
   if (!result.applied) return { ...NO_OP(parts, reasonFromPatch(result)), ...note };
 
@@ -401,7 +404,7 @@ export function marginsFixer(
     applied: true,
     ...note,
     beforeLabel: `Margine: ${joinMarginLabels(result.before)}`,
-    afterLabel: `Margine${result.skippedFirstSection ? ' od 2. sekcije' : ''}: ${joinMarginLabels(result.after)}`,
+    afterLabel: `Margine${skipped ? ` od ${skipped + 1}. sekcije` : ''}: ${joinMarginLabels(result.after)}`,
   };
 }
 

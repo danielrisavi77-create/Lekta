@@ -25,6 +25,7 @@ import { HEADING_STYLE_NAME_RE, headingStyleLevels, paragraphHeadingLevel } from
 import { isFrontMatterHeading } from '../audits/metrics.ts';
 import { inheritedHeadingAlignments, styleAlignmentResolver, styleFrontResolver } from './fixed-box-guard.ts';
 import { elementTokens } from './ooxml-child-order.ts';
+import { titlePagesEnd } from '../analysis/inner-title-page.ts';
 import { coverParagraphIndices, coverTitleIndices, isPreliminary, TITLE_PAGE_MAX_PARAGRAPHS, type FrontParagraph } from '../shared/cover-section.ts';
 import { resolveTarget } from './target-constraint.ts';
 import { type BodyProse, balancedRanges, bodyProse, maskProtectedBlocks, protectedProseRun, readRunProperty, withoutOffToggles } from './run-level.ts';
@@ -32,8 +33,8 @@ import { displayedLatinFont, footnoteRunPattern } from './footnote-run.ts';
 import { findStyleBlock } from './repeated-styles.ts';
 
 export interface PatchResult {
-  /** Kratka prva sekcija zadržala je vlastite rubove, čak i kad tijelo već odgovara. */
-  skippedFirstSection?: boolean;
+  /** Koliko je prvih sekcija zadržalo vlastite rubove jer nose naslovnicu, čak i kad tijelo već odgovara. */
+  skippedSections?: number;
   xml: string;
   applied: boolean;
   before: Record<string, string>;
@@ -53,16 +54,18 @@ const NO_OP: PatchResult = { xml: '', applied: false, before: {}, after: {}, fou
 
 // Samo izravna djeca aktivnih sekcija. Povijest revizija i tekstualni okviri
 // nisu postavke stranice. Brojimo i sekcije koje nemaju vlastiti pgMar.
-function pageTags(xml: string, name: 'w:pgMar' | 'w:pgSz', protectCover: boolean) {
+// `titlePagesEndAt`: pocetak zadnjeg odlomka naslovnih stranica (0 = nisu prepoznate); ostaje svaka sekcija koja do njega nije zavrsila.
+function pageTags(xml: string, name: 'w:pgMar' | 'w:pgSz', protectCover: boolean, titlePagesEndAt = 0) {
   const tags: { index: number; end: number; section: number }[] = [];
   const parents: string[] = [];
   let paragraphs = 0;
   let sections = 0;
   let cover = false;
+  let titled = 1;
   let activeDepth = -1;
   for (const token of elementTokens(xml)) {
     const { depth, closing, selfClosing, index, end } = token;
-    if (depth < 0 || depth > parents.length) return { tags: [], skippedFirstSection: false };
+    if (depth < 0 || depth > parents.length) return { tags: [], skippedSections: 0 };
     parents.length = depth;
     if (closing) {
       if (depth === activeDepth) activeDepth = -1;
@@ -75,13 +78,14 @@ function pageTags(xml: string, name: 'w:pgMar' | 'w:pgSz', protectCover: boolean
          !parents.some((p) => p === 'w:txbxContent' || p === 'w:del' || p === 'w:tbl' || p === 'w:sectPrChange')))) {
       if (!sections) cover = parent === 'w:pPr' && paragraphs <= TITLE_PAGE_MAX_PARAGRAPHS;
       sections++;
+      if (index < titlePagesEndAt) titled = sections + 1;
       activeDepth = selfClosing ? -1 : depth;
     }
     if (activeDepth >= 0 && depth === activeDepth + 1 && token.name === name) tags.push({ index, end, section: sections });
     if (!selfClosing) parents.push(token.name);
   }
-  const skippedFirstSection = protectCover && cover && sections > 1;
-  return { tags: skippedFirstSection ? tags.filter((t) => t.section !== 1) : tags, skippedFirstSection };
+  const skippedSections = titlePagesEndAt ? Math.min(titled, sections) : protectCover && cover && sections > 1 ? 1 : 0;
+  return { tags: tags.filter((t) => t.section > skippedSections), skippedSections };
 }
 
 function patchTagAttributes(
@@ -92,6 +96,7 @@ function patchTagAttributes(
   // zamijenjenim stranicama, pa mu se ne smiju upisati uspravne dimenzije.
   attrUpdates: Record<string, string> | ((tag: string) => Record<string, string> | null),
   protectCover = false,
+  titlePagesEndAt?: number,
 ): PatchResult {
   const before: Record<string, string> = {};
   const after: Record<string, string> = {};
@@ -100,7 +105,7 @@ function patchTagAttributes(
 
   let newXml = '';
   let last = 0;
-  const { tags, skippedFirstSection } = pageTags(xml, name, protectCover);
+  const { tags, skippedSections } = pageTags(xml, name, protectCover, titlePagesEndAt);
   for (const { index, end } of tags) {
     const tag = xml.slice(index, end);
     const updates = typeof attrUpdates === 'function' ? attrUpdates(tag) : attrUpdates;
@@ -130,7 +135,7 @@ function patchTagAttributes(
   }
   newXml += xml.slice(last);
 
-  const scope = skippedFirstSection ? { skippedFirstSection } : {};
+  const scope = skippedSections ? { skippedSections } : {};
   if (!changed) return { ...NO_OP, xml, found, ...scope };
   return { xml: newXml, applied: true, before, after, found, ...scope };
 }
@@ -149,7 +154,7 @@ function escapeXmlAttr(s: string): string {
 export function patchMargins(
   documentXml: string,
   marginsTwips: Partial<Record<'top' | 'right' | 'bottom' | 'left', number>>,
-  opts: { minimum?: boolean; maximumTwips?: number; protectCover?: boolean } = {},
+  opts: { minimum?: boolean; maximumTwips?: number; protectCover?: boolean; titlePagesEndAt?: number } = {},
 ): PatchResult {
   const attrUpdates: Record<string, string> = {};
   if (marginsTwips.top !== undefined) attrUpdates['w:top'] = String(marginsTwips.top);
@@ -185,7 +190,7 @@ export function patchMargins(
       updates[attr] = change ? value : raw;
     }
     return Object.keys(updates).length ? updates : null;
-  }, opts.protectCover);
+  }, opts.protectCover, opts.titlePagesEndAt);
 }
 
 // Tolerancija za prepoznavanje "ista stranica, druga orijentacija" (~0,7 cm u twipsima). Namjerno
@@ -1596,7 +1601,7 @@ export function headingStyleAlignment(stylesXml: string, level: number): string 
   return id === undefined ? undefined : styleAlignmentResolver(stylesXml)(id);
 }
 
-interface HeadingScan { start: number; end: number; index: number; text: string; headingLevel: number | null; front: Omit<FrontParagraph, 'index' | 'text'>; bidi: boolean; inTextBox: boolean; ownAlignment: boolean }
+interface HeadingScan { start: number; end: number; index: number; text: string; headingLevel: number | null; front: Omit<FrontParagraph, 'index' | 'text'>; endsSection: boolean; bidi: boolean; inTextBox: boolean; ownAlignment: boolean }
 
 const isOff = (tag: string) => /w:val="(?:0|false|off)"/.test(tag);
 
@@ -1647,6 +1652,7 @@ function scanHeadingParagraphs(documentXml: string, stylesXml: string): HeadingS
         numbered: numId !== undefined ? numId !== '0' : flags.numbered === true,
         align: tag('w:jc')?.match(/w:val="([^"]*)"/)?.[1] ?? styleAlignment(styleId),
       },
+      endsSection: section >= 0,
       bidi: !!bidi && !isOff(bidi),
       inTextBox: inside(textBoxes, range.start),
       ownAlignment: !!tag('w:jc'),
@@ -1657,6 +1663,14 @@ function scanHeadingParagraphs(documentXml: string, stylesXml: string): HeadingS
 /** Granica naslovnice nad XML zapisom; izvoz sluzi i testu istovjetnosti s analizom. */
 export function coverIndicesOfXml(documentXml: string, stylesXml: string): Set<number> {
   return coverOf(scanHeadingParagraphs(documentXml, stylesXml));
+}
+
+/** Pocetak zadnjeg odlomka uzastopnih naslovnih stranica u zapisu; 0 kad ih nema. */
+export function titlePagesEndOffset(documentXml: string, stylesXml: string): number {
+  const paragraphs = scanHeadingParagraphs(documentXml, stylesXml);
+  const sectionEnds = new Set(paragraphs.filter((p) => p.endsSection).map((p) => p.index));
+  const end = titlePagesEnd(paragraphs.map((p) => ({ index: p.index, text: p.text, ...p.front })), sectionEnds);
+  return paragraphs[end - 1]?.start ?? 0;
 }
 const coverOf = (paragraphs: readonly HeadingScan[]): Set<number> =>
   coverParagraphIndices(paragraphs.map((p) => ({ index: p.index, text: p.text, ...p.front })));

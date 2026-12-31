@@ -29961,7 +29961,8 @@
           "top": 2.5,
           "right": 2.5,
           "bottom": 2.5,
-          "left": 2.5
+          "left": 2.5,
+          "keepTitlePages": true
         },
         "source": {
           "id": "ffrz-oblikovanje-bakalaureatski-2021",
@@ -30096,7 +30097,8 @@
           "top": 2.5,
           "right": 2.5,
           "bottom": 2.5,
-          "left": 2.5
+          "left": 2.5,
+          "keepTitlePages": true
         },
         "source": {
           "id": "ffrz-oblikovanje-diplomski-2021",
@@ -36331,7 +36333,8 @@
           "top": 2.5,
           "right": 2.5,
           "bottom": 2.5,
-          "left": 2.5
+          "left": 2.5,
+          "keepTitlePages": true
         },
         "source": {
           "id": "unizg-dr08-doktorski-2025",

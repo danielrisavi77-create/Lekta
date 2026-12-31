@@ -129,9 +129,11 @@ export function buildAllRepairableItems(input: RepairAssemblyInput): RepairableI
   const sameTemplate = template?.status === 'verified' && template.provenance?.status === 'official'
     && template.unitId === unit && (template.level === null || template.level === level);
   // Sastavljeni profil nosi iznimku i kada predložak još nije učitan.
-  const officialMargins: Record<string, number> | undefined = sameTemplate ? template.marginsCm :
-    (!template && (!profile?.selection?.workType || profile.selection.workType === level) ? profile?.coverMarginsCm : undefined);
-  const protectShared = !!officialMargins && !(sections?.length > 1 && end > 0 && end <= TITLE_PAGE_MAX_PARAGRAPHS);
+  const profileMargins: Record<string, number> | undefined = !profile?.selection?.workType || profile.selection.workType === level ? profile?.coverMarginsCm : undefined;
+  const officialMargins: Record<string, number> | undefined = (sameTemplate ? template.marginsCm : undefined) ?? profileMargins;
+  // Dulju naslovnicu popravak preskače samo kad ju je analiza prepoznala (`titlePages`, `keepTitlePages`).
+  const separated = sections?.length > 1 && (!!sections[0].titlePages || (end > 0 && end <= TITLE_PAGE_MAX_PARAGRAPHS));
+  const protectShared = !!officialMargins && !separated;
   // Oznaka iz repair-mape ispravlja se samo za prikaz (`repair-label.ts`); recept i podaci ostaju isti.
   const items = buildRepairableItems(r?.checks || [], profile, entries, includeNonViolated ? { includeNonViolated: true } : {})
     .map((item) => ({ ...item, label: repairDisplayLabel(item.label) }));

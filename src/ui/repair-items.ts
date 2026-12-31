@@ -45,7 +45,7 @@ export interface AnalyzedCheck {
   title: string;
   status: string;
   max: number;
-  /** Margine tijela odgovaraju. Odstupa samo zasebna naslovnica. */
+  /** Margine odstupaju samo u odjeljcima s naslovnim stranicama, koje popravak ne dira. */
   coverOnly?: boolean;
 }
 
@@ -76,6 +76,7 @@ export function paramsForCheck(checkId: string, profile: any): Record<string, un
       // rubove koje analiza prihvaca spustio na najmanju vrijednost.
       return profile?.margins ? {
         ...profile.margins,
+        ...(profile.coverMarginsCm ? { keepTitlePages: true } : {}),
         ...(profile.marginsMinimum === true ? { minimum: true } : {}),
         ...(profile.marginsMinimum === true && typeof profile.marginsMaximum === 'number' ? { maximum: profile.marginsMaximum } : {}),
       } : null;

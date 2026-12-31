@@ -84,7 +84,7 @@ export interface Check {
    * predlozaka kad su oni JEDINI razlog nepotpunosti. Izostaje inace, pa golden snapshoti ostaju isti.
    */
   unfilledTemplates?: string[];
-  /** Samo `page.margins`: tijelo rada odgovara profilu, odstupa jedino zasebna naslovnica. */
+  /** Samo `page.margins`: odstupaju jedino odjeljci s naslovnim stranicama, koje popravak ne dira. */
   coverOnly?: boolean;
 }
 

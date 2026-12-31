@@ -32,6 +32,11 @@ function neobicneMargine(sections: readonly SectionMeasurement[]): string[] {
   }));
 }
 
+const hasCoverMargins = (margins: SectionMeasurement['margins'], cover: Margins): boolean => sides.every((side) => {
+  const actual = margins?.[side];
+  return actual != null && Math.abs(measuredTwips(actual) - targetTwips(cover[side])) <= 1;
+});
+
 export function evaluateMargins(sections: readonly SectionMeasurement[], profile: MarginProfile, strict: number) {
   const title = 'Margine dokumenta';
   const measured = sections.filter((s) => s?.margins).length;
@@ -79,23 +84,28 @@ export function evaluateMargins(sections: readonly SectionMeasurement[], profile
   const firstEnd = sections[0].paragraphIndex;
   const shortFirst = sections.length > 1 && (firstEnd == null || firstEnd <= TITLE_PAGE_MAX_PARAGRAPHS);
   const cover = profile.coverMarginsCm;
+  // Popravak smije u tijelo samo kad je naslovnica pouzdano u drugom odjeljku; odjeljke s naslovnim stranicama ne dira (`patchMargins`).
+  const separated = sections.length > 1 && (!!sections[0].titlePages || (firstEnd != null && firstEnd > 0 && firstEnd <= TITLE_PAGE_MAX_PARAGRAPHS));
+  let repairable = false, unsafe = false;
   const incomplete = sections.some((s) => sides.some((side) => !Number.isFinite(s.margins?.[side])));
   sections.forEach(({ margins }, i) => {
     if (!margins) return;
     const isCover = i === 0 && shortFirst;
-    // Puni bodovi samo za zasebnu, izmjerenu naslovnicu iz potvrđenog predloška.
-    if (isCover && firstEnd != null && firstEnd > 0 && cover && sides.every((side) => {
-      const actual = margins[side];
-      return actual != null && Math.abs(measuredTwips(actual) - targetTwips(cover[side])) <= 1;
-    })) return;
+    const titled = i < sections.length - 1 && sections[i].titlePages === true;
+    // Puni bodovi samo za zasebne, izmjerene naslovne stranice sa službenim marginama.
+    if ((titled || (isCover && firstEnd != null && firstEnd > 0)) && cover && hasCoverMargins(margins, cover)) return;
     for (const side of sides) {
       const got = margins[side];
       if (got == null || !Number.isFinite(got)) continue;
       if (!fits(got, profile.margins[side])) {
+        if (separated && i > 0 && !sections[i].titlePages) repairable = true;
+        // Možda naslovna stranica, i to s točnim marginama naslovnice: popravak bi je prepisao.
+        if (cover && sections[i].maybeTitlePage && hasCoverMargins(margins, cover)) unsafe = true;
         (isCover ? coverBad : bad).push(`${i + 1}. sekcija: ${MARGIN_SIDE_LABEL[side]} ${hrNumber(got, 2)} cm`);
       }
     }
   });
+  if (unsafe) repairable = false;
   if (incomplete && !bad.length && !coverBad.length) {
     return { check: unmeasurableCheck('formatting', title,
       'U barem jednoj sekciji nisu očitana sva četiri ruba stranice pa nije moguće potvrditi margine.'), issues };
@@ -111,7 +121,8 @@ export function evaluateMargins(sections: readonly SectionMeasurement[], profile
     const rubovi = sides.map((side) => `${MARGIN_SIDE_LABEL[side]} ${hrNumber(profile.margins[side])} cm`).join(', ');
     const trazi = maximum != null ? `od ${rubovi}; najviše ${hrNumber(maximum)} cm`
       : minimum ? `najmanje ${rubovi}` : rubovi;
-    issues.push(issue('warning', 'formatting', warning, `Profil očekuje: ${trazi}. Promijeni ih u postavkama stranice.`, 'Postavke stranice'));
+    issues.push(issue('warning', 'formatting', warning, `Profil očekuje: ${trazi}. Promijeni ih u postavkama stranice.${cover && !repairable
+      ? ' Naslovne stranice imaju vlastite margine: ako su u istom odjeljku s tekstom, prvo ih odvoji prijelomom odjeljka.' : ''}`, 'Postavke stranice'));
   } else if (coverBad.length) {
     const body = incomplete ? 'Nije moguće potvrditi sve rubove tijela rada.' : 'Tijelo rada odgovara profilu.';
     detail = `Naslovnica (1. sekcija) ima druge margine: ${coverBad.slice(0, 8).join(' · ')}. ${body}`;
@@ -122,7 +133,7 @@ export function evaluateMargins(sections: readonly SectionMeasurement[], profile
     detail += ` · Dopušteno od ${hrNumber(profile.margins.top)} do ${hrNumber(maximum)} cm`;
   }
   const check = makeCheck('formatting', title, earned === 6 ? 'pass' : earned >= 3 ? 'warn' : 'fail', earned, 6, detail);
-  if (!bad.length && coverBad.length) check.coverOnly = true;
+  if (cover ? (bad.length || coverBad.length) && !repairable : !bad.length && coverBad.length) check.coverOnly = true;
   // Nalaz ide izravno u popis (redoslijed je ugovor), pa vezu s provjerom nosi `checkId`.
   for (const found of issues) found.checkId = check.id;
   return { check, issues };

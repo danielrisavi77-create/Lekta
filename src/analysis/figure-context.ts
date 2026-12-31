@@ -1,4 +1,4 @@
-import { attr, direct, els } from '../utils/helpers.ts';
+import { attr, direct, els, sectionName } from '../utils/helpers.ts';
 import { paragraphText } from '../docx/parser.ts';
 import { IMAGE_CAPTION, TABLE_CAPTION } from './element-captions.ts';
 import { owningParagraph } from './issue-paragraphs.ts';
@@ -74,6 +74,28 @@ export function combinedIllustrationList(paragraphs:readonly {text:string}[]) {
     }
   }
   return false;
+}
+
+const ILLUSTRATION_LIST=new Set(['popisilustracija','listofillustrations']);
+const LIST_SUBHEAD=/^(?:popis\s+)?(?:tablic[ea]|slik[ea]|grafikon[ia]|tables|figures|charts)\s*:?$/iu;
+const LISTED_PAGE=/[\s.…_]\d{1,4}$/u;
+
+/** Vrste koje zajednički "Popis ilustracija" stvarno navodi, s podnaslovima po vrsti ili bez njih. */
+export function illustrationListKinds(paragraphs:readonly {text:string}[]) {
+  let tables=false,images=false;
+  for(const [i,p] of paragraphs.entries()) {
+    if(!ILLUSTRATION_LIST.has(sectionName(p.text))) continue;
+    for(let j=i+1;j<paragraphs.length;j++) {
+      const row=paragraphs[j].text.trim();
+      if(!row) continue;
+      if(LIST_SUBHEAD.test(row)) continue;
+      if(!LISTED_PAGE.test(row)) break;
+      if(TABLE_CAPTION.test(row)) tables=true;
+      else if(IMAGE_CAPTION.test(row)) images=true;
+      else break;
+    }
+  }
+  return {tables,images};
 }
 
 /** Pojedinačni sken priloga s upravnim oznakama već ima naslov dokumenta. */

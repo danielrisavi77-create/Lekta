@@ -20,7 +20,10 @@ function pokreni(ulaz: string, izlaz: string, ...dodatno: string[]) {
 }
 const rad = (tekst: string, dodatak: ZipFileSpec[] = []) => buildDocx({
   marginsCm: { top: 1, right: 1, bottom: 1, left: 1 },
-  paragraphs: [{ text: 'Uvod', styleId: 'Heading1' }, ...Array.from({ length: 30 }, (_, i) => ({ text: `${tekst} ${i}.`, font: 'Arial', sizePt: 10 }))],
+  // Profil propisuje i vlastite margine naslovnice, pa se tijelo popravlja samo uz naslovnicu u svom odjeljku.
+  paragraphs: [...['Fakultet političkih znanosti', 'Naslov rada', 'DOKTORSKI RAD'].map((redak) => ({ text: redak, jc: 'center' as const })),
+    { text: 'Zagreb, 2026.', jc: 'center' as const, section: { marginsCm: { top: 3, right: 3, bottom: 3, left: 3 } } },
+    { text: 'Uvod', styleId: 'Heading1' }, ...Array.from({ length: 30 }, (_, i) => ({ text: `${tekst} ${i}.`, font: 'Arial', sizePt: 10 }))],
 }, dodatak);
 
 beforeAll(() => { radni = mkdtempSync(join(tmpdir(), 'skupno-test-')); });
@@ -53,7 +56,7 @@ describe('skupno testiranje: cijeli tok', () => {
     expect(zbroj).toMatchObject({ radova: 4, obradeno: 3, izvorniDocx: 1, izPdfa: 2, sGreskom: 1 });
     expect(zbroj.padovi).toContainEqual({ razlog: 'greska:neispravan-paket', radova: 1 });
     expect(poIzvoru('docx')).toMatchObject({
-      oblikovanjeMjerodavno: true, tekst: 'none', drugiProlazBezPromjene: true, sekcijaPrije: 1, sekcijaPoslije: 1, sekcijaPromijenjenihMargina: 1, padovi: [],
+      oblikovanjeMjerodavno: true, tekst: 'none', drugiProlazBezPromjene: true, sekcijaPrije: 2, sekcijaPoslije: 2, sekcijaPromijenjenihMargina: 1, padovi: [],
     });
     expect(poIzvoru('docx').nalazi).toContain('page.margins');
     expect(poIzvoru('docx').ocjenaPoslije).toBeGreaterThan(poIzvoru('docx').ocjenaPrije);
