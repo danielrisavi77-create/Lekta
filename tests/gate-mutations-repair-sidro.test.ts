@@ -37,7 +37,9 @@ async function withMutant(mutate: (src: string) => string): Promise<string[]> {
       .replace("'../repair/page-tail.ts'", abs('../repair/page-tail.ts'))
       .replace("'./heading-structure.ts'", abs('./heading-structure.ts'))
       // L1 (DAN-1629): normalizacija i matcher aliasa zive u zajednickoj jezgri.
-      .replace("'../core/text.ts'", abs('../core/text.ts'));
+      .replace("'../core/text.ts'", abs('../core/text.ts'))
+      .replace("'../utils/helpers.ts'", abs('../utils/helpers.ts'))
+      .replace("'./section-terms.ts'", abs('./section-terms.ts'));
     writeFileSync(put, src);
     const modul = (await import(pathToFileURL(put).href)) as { analyzeRequiredSectionsStructure: typeof analyzeRequiredSectionsStructure };
     return requiredSectionAnchorProblems(modul.analyzeRequiredSectionsStructure);

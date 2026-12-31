@@ -6,6 +6,7 @@
 // citljiv changelog (hrvatski, "2,0 cm -> 2,5 cm", ne sirovi twips).
 
 import { patchBodyProse } from './xml-patch.ts';
+import { proseRemainder } from './body-prose-remainder.ts';
 import { planIntroNumbering } from './intro-numbering.ts';
 import { wrapManualToc } from './manual-toc.ts';
 import {
@@ -418,11 +419,15 @@ export function paperSizeFixer(parts: DocxXmlParts, sizeCm: { w: number; h: numb
 
 function proseFix(parts: DocxXmlParts, target: Parameters<typeof patchBodyProse>[2]): FixerOutput {
   const result = patchBodyProse(parts.documentXml, parts.stylesXml, target);
+  const rest = proseRemainder(parts.documentXml, result.xml, parts.stylesXml, target);
+  // Većina teksta je ostala po starom: to nije popravak, pa se ne mijenja ništa i ne javlja uspjeh.
+  if (rest.mostlySkipped) return { ...NO_OP(parts, 'unsupported-structure'), skippedActions: rest.notes };
   if (!result.changed) return NO_OP(parts, 'no-target');
   const values = [target.justify && 'Obostrano poravnanje', target.font, target.size && (target.size / 2) + ' pt', target.line && 'prored ' + twipsToMultiplierLabel(String(target.line))].filter(Boolean);
   return { parts: { ...parts, documentXml: result.xml }, applied: true,
     beforeLabel: 'Izvorno oblikovanje osnovnog teksta',
-    afterLabel: values.join(', ') + ' (izmijenjenih odlomaka ' + result.changed + ')' };
+    afterLabel: values.join(', ') + ' (izmijenjenih odlomaka ' + result.changed + ')',
+    ...(rest.notes.length ? { skippedActions: rest.notes } : {}) };
 }
 
 export function fontFixer(

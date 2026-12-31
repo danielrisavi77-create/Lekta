@@ -103,6 +103,7 @@
     "corpus-gen:libreoffice": "node scripts/corpus-gen/libreoffice.mjs",
     "corpus-gen:rows": "vite-node scripts/corpus-gen/plan-rows.mts",
     "corpus-gen:docx": "vite-node scripts/corpus-gen/generate.mts",
+    "corpus-gen:bez-kljucnih": "vite-node scripts/corpus-gen/derive-missing-keywords.mts",
     "corpus-gen:measure": "vite-node scripts/corpus-gen/measure.mts",
     "corpus-gen:word": "vite-node scripts/corpus-gen/generate-word.mts",
     "corpus-gen:praznine": "vite-node scripts/corpus-gen/generate-praznine.mts",
