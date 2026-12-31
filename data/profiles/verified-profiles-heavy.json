@@ -1871,6 +1871,12 @@
         "bottom": 2.5,
         "left": 2.5
       },
+      "coverMarginsCm": {
+        "top": 3,
+        "right": 3,
+        "bottom": 3,
+        "left": 3
+      },
       "checkMargins": true,
       "justify": true,
       "checkJustify": false,

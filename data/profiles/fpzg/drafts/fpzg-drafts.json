@@ -3219,7 +3219,7 @@
         "verifiedHash": "2bbd3be0b660b49e4dfd5ef35a2438b338c4708b395946a8934cff9c4f8344a0",
         "autoFixable": true,
         "fixerId": "margins-fixer",
-        "note": "Odluka vlasnika 2026-12-09 (odluke 1 i 8): izvor prebacen sa starije kopije DR.SC.-08 (hash a38f06...) na novi DR.08 (unizg-dr08-doktorski-2025, 25-02-06); vrijednost ista, citat doslovno potvrdjen u snimci. Citat obuhvaca dvije susjedne stavke popisa 'Postavke stranice' (lijeva/desna i gornja/donja); u tekstu koji gate cita za .doc je neprekinut podniz. Margine izrijekom bodovane odlukom 8."
+        "note": "Odluka vlasnika 2026-12-09 (odluke 1 i 8): izvor prebacen sa starije kopije DR.SC.-08 (hash a38f06...) na novi DR.08 (unizg-dr08-doktorski-2025, 25-02-06); vrijednost ista, citat doslovno potvrdjen u snimci. Citat obuhvaca dvije susjedne stavke popisa 'Postavke stranice' (lijeva/desna i gornja/donja); u tekstu koji gate cita za .doc je neprekinut podniz. Margine izrijekom bodovane odlukom 8. Isti izvor za korice i naslovnice (hrvatsku i englesku) propisuje 3,0 cm sa sve četiri strane (\"Naslovnica ima drugačije margine!\"); to nosi coverMarginsCm u profilu, dodano iz snimke 2026-12-31 (agent, bez ljudske potvrde)."
       },
       {
         "ruleId": "fpzg-doktorski-politologija--paper-size",

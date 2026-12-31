@@ -37,7 +37,7 @@ export interface FrontParagraph {
 }
 
 type PageParagraph = Pick<FrontParagraph, 'text' | 'pageBreakAfter' | 'pageStart' | 'pageEnd'>;
-const endsPage = (p: PageParagraph): boolean => p.pageEnd ?? p.pageBreakAfter === true;
+export const endsPage = (p: PageParagraph): boolean => p.pageEnd ?? p.pageBreakAfter === true;
 
 /** Odlomci do prvog prijeloma stranice; `confident` je lazan kad pouzdanog prijeloma nema. */
 export function firstPageParagraphs<T extends PageParagraph>(paragraphs: readonly T[]): T[] & { confident: boolean } {

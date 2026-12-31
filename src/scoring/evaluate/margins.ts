@@ -83,8 +83,9 @@ export function evaluateMargins(sections: readonly SectionMeasurement[], profile
   sections.forEach(({ margins }, i) => {
     if (!margins) return;
     const isCover = i === 0 && shortFirst;
-    // Puni bodovi samo za zasebnu, izmjerenu naslovnicu iz potvrđenog predloška.
-    if (isCover && firstEnd != null && firstEnd > 0 && cover && sides.every((side) => {
+    const titled = i < sections.length - 1 && sections[i].titlePages === true;
+    // Puni bodovi samo za zasebne, izmjerene naslovne stranice sa službenim marginama.
+    if ((titled || (isCover && firstEnd != null && firstEnd > 0)) && cover && sides.every((side) => {
       const actual = margins[side];
       return actual != null && Math.abs(measuredTwips(actual) - targetTwips(cover[side])) <= 1;
     })) return;
