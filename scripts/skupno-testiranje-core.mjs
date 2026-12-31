@@ -42,7 +42,7 @@ export function oznakaRada(bajtovi, sol) {
 }
 
 /** Od ovoliko sekcija dokument izgleda kao izlaz pretvaraca, koji sekciju otvara gotovo na svakoj stranici. */
-export const PRAG_SEKCIJA = 100;
+const PRAG_SEKCIJA = 100;
 
 /** Znakovi da je .docx nastao pretvorbom iz PDF-a; vraca imena znakova, nikad njihove vrijednosti. */
 export function znakoviPretvorbe(dijelovi) {
