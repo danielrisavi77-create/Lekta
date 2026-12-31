@@ -82,6 +82,8 @@ export interface ResultsCockpitOptions {
   repairAvailable: boolean;
   /** Rad ucitan kao PDF: faza popravka se otvara, ali nudi upute umjesto zahvata. */
   uvoz?: UvozBezPopravka | null;
+  /** Preuzimanje .docx-a nastalog iz PDF-a; bez njega se radnja ne crta. */
+  preuzmiUvoz?: () => void;
   /** DNA rada. Izostavljen kad rezultat nema mjerene odlomke; sekcija se tada ne crta. */
   documentDna?: DocumentDnaModel;
   /**
@@ -97,6 +99,12 @@ export interface ResultsCockpitOptions {
 }
 
 type UvozBezPopravka = 'pdf' | 'latex';
+
+/** Popis gubitaka prati ono sto `src/import/pdf` stvarno prenosi; mijenjaj ga zajedno s pretvaracem. */
+const UVOZ_PREUZIMANJE = '<p class="cockpit-caveat"><button type="button" class="cockpit-link" data-uvoz-preuzmi aria-describedby="uvozOpis">Preuzmi tekst kao Word (.docx)</button></p>'
+  + '<p class="cockpit-caveat" id="uvozOpis">Word verzija služi za uređivanje teksta i nije vjerna kopija PDF-a. Naslovi, sadržaj, fusnote i tablice prepoznati su po izgledu, pa ih usporedi s PDF-om. '
+  + 'Slike i grafikoni ne prenose se, a na mjestu većih stoji prazan okvir. Ne prenose se ni crte tablica, boje, poveznice, razmaci između odlomaka i tekst zaglavlja. Popisi i formule ostaju običan tekst. '
+  + 'Ako je PDF skeniran, u tekstu ostaju i pogreške prepoznavanja.</p>';
 
 /** Moze li ijedan nalaz dobiti zahvat; za PDF ne moze iako se faza popravka otvara. */
 function zahvatiMoguci(options: Pick<ResultsCockpitOptions, 'repairAvailable' | 'uvoz'>): boolean {
@@ -431,6 +439,7 @@ export function renderResultsCockpit(mount: HTMLElement, model: VisualResultMode
     options.uvoz
       ? '<p class="cockpit-caveat">Rad je učitan kao PDF, pa ga Lekta provjerava, ali ne mijenja. Nalaze ispravi u programu u kojem je pisan.</p>'
       : '',
+    options.uvoz && options.preuzmiUvoz ? UVOZ_PREUZIMANJE : '',
     '</div>',
     // MARKS UZ PRSTEN: `verdictRingHtml` prima model i crta oznake UNUTAR `cockpit-ring-wrap`,
     // ne u listu presude. `cockpit-sheet` ostaje grid od TOCNO dva izravna djeteta (`__lead` i
@@ -567,6 +576,7 @@ export function renderResultsCockpit(mount: HTMLElement, model: VisualResultMode
     if (action) options.onAction?.(action.kind === 'repair-safe' && odabir ? { ...action, ruleIds: odabir } : action, event.currentTarget as HTMLElement);
     else options.onAdvancedToggle?.(true);
   });
+  mount.querySelector('[data-uvoz-preuzmi]')?.addEventListener('click', () => options.preuzmiUvoz?.());
   mount.querySelector<HTMLButtonElement>('[data-cockpit-action="open-findings"]')?.addEventListener('click', () => {
     // NALAZI SU NA STOLU. Drugi popis s drugim nazivima razina ostaje samo kad stola nema.
     const stol = mount.querySelector<HTMLElement>('.cockpit-priority--stol');
