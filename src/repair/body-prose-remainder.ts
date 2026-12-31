@@ -1,5 +1,6 @@
-import { balancedRanges, bodyProse, protectedProseRun, readRunProperty, withoutOffToggles } from './run-level.ts';
-import { patchBodyProse, proseStyleId, resolveDefaultParagraphStyleId, styleRunProperty, walkStyleChain } from './xml-patch.ts';
+import { displayedLatinFont } from './footnote-run.ts';
+import { balancedRanges, protectedProseRun, readRunProperty, replaceControls, withoutOffToggles } from './run-level.ts';
+import { bodyProseFor, patchBodyProse, resolveDefaultParagraphStyleId, styleRunProperty, walkStyleChain } from './xml-patch.ts';
 
 type Target = Parameters<typeof patchBodyProse>[2];
 type Range = [number, number];
@@ -25,36 +26,52 @@ function dominantDirect(xml: string, ranges: Range[], property: 'size' | 'font')
  */
 export function proseRemainder(before: string, after: string, styles: string, target: Target): { mostlySkipped: boolean; notes: string[] } {
   const defaultId = resolveDefaultParagraphStyleId(styles);
-  const scan = (xml: string) => bodyProse(xml, defaultId, !!target.font && !target.size, proseStyleId(xml, styles));
+  const scan = (xml: string) => bodyProseFor(xml, styles, target);
   const { ranges, short, blocked } = scan(after);
   const fonts = [target.font, ...(target.allowedFonts ?? [])].map(f => f?.trim().toLowerCase());
   const sizes = [target.size, ...(target.allowedSizes ?? []).map(pt => pt * 2)];
 
-  const runOff = (run: string, styleId: string) => {
-    const read = (property: 'size' | 'font') => readRunProperty(run, property) ?? styleRunProperty(styles, styleId, property);
-    const font = target.font ? read('font') : null;
-    const size = target.size !== undefined ? read('size') : null;
-    return (font !== null && !fonts.includes(font.trim().toLowerCase())) || (size !== null && !sizes.includes(Number(size)));
+  // Vrijednost odlomka koju ne daje ni stil dolazi iz `docDefaults`, a zatim iz Wordovih zadanih.
+  const pPrDefault = /<w:pPrDefault\b[^>]*>[\s\S]*?<\/w:pPrDefault>/.exec(styles)?.[0] ?? '';
+  // Font teme se iz ovih dijelova paketa ne može pročitati: `unsure` nije dokaz da je tekst kriv.
+  type Verdict = 'ok' | 'off' | 'unsure';
+  const runVerdict = (run: string, styleId: string): Verdict => {
+    const font = target.font ? displayedLatinFont(run) ?? styleRunProperty(styles, styleId, 'font') : null;
+    const size = target.size !== undefined ? readRunProperty(run, 'size') ?? styleRunProperty(styles, styleId, 'size') : null;
+    if (size !== null && !sizes.includes(Number(size))) return 'off';
+    if (font === null || fonts.includes(font.trim().toLowerCase())) return 'ok';
+    return font.startsWith('theme:') ? 'unsure' : 'off';
   };
-  const off = (p: string) => {
+  const worst = (list: Verdict[]): Verdict => list.includes('off') ? 'off' : list.includes('unsure') ? 'unsure' : 'ok';
+  const verdict = (p: string): Verdict => {
     const styleId = styleOf(p) ?? defaultId;
-    if (textRuns(p).some(run => runOff(run, styleId))) return true;
     const pPr = withoutOffToggles(/<w:pPr\b[^>]*>[\s\S]*?<\/w:pPr>/.exec(p)?.[0] ?? '');
-    const read = (re: RegExp) => re.exec(pPr)?.[1] ?? walkStyleChain(styles, styleId, 'w:rPr', own => re.exec(own)?.[1] ?? null);
-    if (target.line !== undefined && !/w:lineRule="(?:exact|atLeast)"/.test(pPr) && read(/<w:spacing\b[^>]*w:line="(\d+)"/) !== String(target.line)) return true;
-    return !!target.justify && !/<w:(?:numPr|bidi)\b/.test(pPr) && read(/<w:jc\b[^>]*w:val="([^"]*)"/) !== 'both';
+    const read = (re: RegExp) => re.exec(pPr)?.[1] ?? walkStyleChain(styles, styleId, 'w:rPr', own => re.exec(own)?.[1] ?? null) ?? re.exec(pPrDefault)?.[1];
+    if (target.line !== undefined && !/w:lineRule="(?:exact|atLeast)"/.test(pPr) && (read(/<w:spacing\b[^>]*w:line="(\d+)"/) ?? '240') !== String(target.line)) return 'off';
+    if (target.justify && !/<w:(?:numPr|bidi)\b/.test(pPr) && read(/<w:jc\b[^>]*w:val="([^"]*)"/) !== 'both') return 'off';
+    return worst(textRuns(p).map(run => runVerdict(run, styleId)));
   };
 
   const weigh = (list: Range[]) => list.reduce((sum, [start, end]) => sum + textLength(after.slice(start, end)), 0);
-  const skipped = blocked.filter(([start, end]) => off(after.slice(start, end)));
+  const verdicts = new Map(blocked.map(range => [range, verdict(after.slice(range[0], range[1]))]));
+  const skipped = blocked.filter(range => verdicts.get(range) !== 'ok');
   const notes: string[] = [];
   if (skipped.length) notes.push('Osnovni tekst uz polja, slike, tabulatore ili praćene izmjene nije mijenjan (odlomaka ' + skipped.length + ')');
 
-  const controls = ranges.filter(([start, end]) => {
+  let controls = 0;
+  let controlText = 0;
+  for (const [start, end] of ranges) {
     const p = after.slice(start, end);
-    return [...p.matchAll(/<w:sdt\b[\s\S]*?<\/w:sdt>/g)].some(([sdt]) => textRuns(sdt).some(run => runOff(run, styleOf(p) ?? defaultId)));
-  });
-  if (controls.length) notes.push('Tekst citata u kontrolama sadržaja nije mijenjan (odlomaka ' + controls.length + ')');
+    let found = false;
+    replaceControls(p, sdt => {
+      const wrong = textRuns(sdt).filter(run => runVerdict(run, styleOf(p) ?? defaultId) === 'off');
+      controlText += wrong.reduce((sum, run) => sum + textLength(run), 0);
+      found ||= wrong.length > 0;
+      return sdt;
+    });
+    if (found) controls++;
+  }
+  if (controls) notes.push('Tekst citata u kontrolama sadržaja nije mijenjan (odlomaka ' + controls + ')');
 
   // Naslovi imaju vlastita pravila, a naslovnica stoji prije prvog odlomka tijela.
   const body = new Set([...ranges, ...blocked].map(([start]) => start));
@@ -72,5 +89,5 @@ export function proseRemainder(before: string, after: string, styles: string, ta
     const label = property === 'size' ? Number(old) / 2 + ' pt' : old.replace(/^theme:.*/, 'font teme');
     if (left.length) notes.push('Izvan osnovnog teksta (tablice, natpisi, sadržaj, kratki redci) ostaje ' + label + ' (odlomaka ' + left.length + ')');
   }
-  return { mostlySkipped: weigh(skipped) > weigh([...ranges, ...short]), notes };
+  return { mostlySkipped: weigh(blocked.filter(range => verdicts.get(range) === 'off')) + controlText > weigh([...ranges, ...short]) - controlText, notes };
 }
