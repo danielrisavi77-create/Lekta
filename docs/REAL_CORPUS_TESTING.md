@@ -52,6 +52,19 @@ Dodavanje novog uzorka:
 3. pokreni `npm run repair-real-corpus`,
 4. ručno pregledaj dokumente označene u `manualReviewRequired`.
 
+## Skupno testiranje vlastite mape radova
+
+```bash
+npm run skupno-testiranje -- --ulaz <mapa, .docx, .pdf ili .zip> --izlaz <mapa izvan repozitorija> \
+  --profil fpzg-doktorski-politologija [--vrsta doctoral] [--istek 300] [--paralelno 2]
+```
+
+Isti harness, ali bez sidecara i bez dodavanja radova u korpus. Svaki rad ide u zaseban proces, pa jedan
+pad ili istek ne zaustavlja ostale. `izvjestaj.md` i `izvjestaj.json` nose samo oznake, identitete
+provjera i brojeve; `privatno/mapa.json` povezuje oznake s imenima datoteka i ne dijeli se. Kod radova iz
+PDF-a (i `.docx`-a koji je pretvoren iz PDF-a) oblikovanje nije mjerodavno, pa se ti nalazi broje odvojeno.
+Rezultat nije zamjena za Word razine ispod niti izvor pravila.
+
 ## Četiri razine dokaza (Tier model)
 
 Popravljeni paket se ne dokazuje jednom provjerom. Svaka razina hvata ono što prethodna ne može,

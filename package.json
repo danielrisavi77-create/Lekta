@@ -110,6 +110,7 @@
     "skill-evals": "vite-node scripts/corpus-gen/skill-evals.mts",
     "skill-feedback": "vite-node scripts/corpus-gen/skill-feedback.mts",
     "repair-real-corpus": "vite-node scripts/repair-real-corpus.mts",
+    "skupno-testiranje": "vite-node scripts/skupno-testiranje.mts",
     "tekst-u-word": "vite-node scripts/tekst-u-word.mts",
     "repair-real-corpus-backlog": "vite-node scripts/generate-real-corpus-backlog.mts",
     "repair-real-corpus:review": "vite-node scripts/repair-real-corpus.mts --out .artifacts/lekta-real-corpus-review",
