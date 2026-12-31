@@ -1517,7 +1517,7 @@ export function bibliographyRepairableItem(result: any, profile: any): Repairabl
     const order = rules.sort === 'alphabetical'
       // Kljuc MORA biti isti kao u bodovanoj provjeri "Abecedni poredak literature" (`sortKey`, prvi
       // autor); `fields.authors || rawText` je fixeru davao redoslijed koji je provjera odmah obarala.
-      ? localBibliographyOrder(entries.filter((entry: any) => selectedIds.has(String(entry.id))))
+      ? localBibliographyOrder(entries, selectedIds)
       : undefined;
     return {
       version: 1,

@@ -56,6 +56,17 @@ describe('bibliography repair profile gate', () => {
     expect(items[0]?.fixerId).toBe('bibliography-repair-fixer');
   });
 
+  it('abecedni redoslijed ne odvaja neodabran zapis s crticom od njegova autora', () => {
+    const zapis = (id: string, mjesto: number, rawText: string, sortKey: string) => ({ id, rawText, sortKey, paragraphIndices: [mjesto], anchorFingerprint: id, confidence: 'high', fields: {}, evidence: [], flags: [] });
+    const entries = [zapis('z', 2, 'Zec, Ivo. 2009. Prva.', 'zec'), zapis('k', 3, 'Kos, Ana. 2010. Druga.', 'kos'), zapis('d', 4, '———. 2012. Treća.', 'kos'), zapis('a', 5, 'Abel, Ivo. 2011. Četvrta.', 'abel')];
+    const [item] = bibliographyRepairableItem({ details: { bibliographyStructure: { entries, summary: { total: 4 }, duplicateGroups: [] } } },
+      { ruleEntries: [{ checkId: 'bibliography-rules', status: 'verified', sourceId: 's', sourcePage: '1', quote: 'pravilo', value: { sort: 'alphabetical' } }] });
+    const form = item!.bibliographyForm!;
+    expect((form.buildParams(form) as any).order).toEqual(['a', 'k', 'd', 'z']);
+    form.entries[2].selected = false;
+    expect((form.buildParams(form) as any).order).toEqual(['z', 'k', 'a']);
+  });
+
   it('compiler prenosi citation-sync-rules i UI ostaje zatvoren bez verifikacije', () => {
     const profile: any = { id: 'test', rules: {}, ruleEntries: [{ ruleId: 'sync', checkId: 'citation-sync-rules', value: { mode: 'author-year' } }] };
     expect(compileEffectiveRules(profile).citationSyncRules).toEqual({ mode: 'author-year' });

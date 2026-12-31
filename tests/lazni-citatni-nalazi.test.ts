@@ -33,6 +33,8 @@ describe('ispravan navod nije nalaz', () => {
     ['naziv malim slovom', '(obzor, 2026)', ['obzor (2026) Vijest o nečemu.']],
     ['razgovor s brojem', '(Intervju 1, 2016)', ['Intervju 1 (2016) Razgovor s ispitanikom.']],
     ['posredni izvor', '(Prvi, 1975, u: Drugi, 2019: 204)', ['Drugi, Ana (2019) Prva.']],
+    ['izvornik s vlastitim zapisom', '(Prvi, 1975, u: Drugi, 2019: 204)', ['Drugi, Ana (2019) Prva.', 'Prvi, Ana (1975) Prva.']],
+    ['lanac posrednih navoda', '(Prvi, 1950, u: Treći, 1975, u: Drugi, 2019)', ['Drugi, Ana (2019) Prva.']],
     ['cited in', '(Prvi, 2010: 138, cited in Drugi, 2011)', ['Drugi, Ana (2011) Prva.']],
     ['zakon s brojem glasila', 'Zakona o moru (Narodne novine, 45/2026)', ['Zakon o moru (2026) Narodne novine, br. 45/2026.']],
     ['uredba', 'Uredba (EU, Euratom) 2019/1234 to traži.', ['Uredba (EU, Euratom) 2019/1234 Europskog parlamenta i Vijeća.']],
@@ -50,7 +52,11 @@ describe('greska uz novi oblik i dalje je nalaz', () => {
     ['puno ime bez zapisa', 'Kako ističe Ana Kovač (2019: 104), to vrijedi.', ['Zec, Ana (2019) Prva.'], { missing: ['Kovač 2019'], uncited: ['Zec 2019'] }],
     ['jedna od vise godina', 'U radovima Kovača (2008, 2009) to piše.', ['Kovač, Ana (2008) Prva.', 'Kovač, Ana (2010) Druga.'], { missing: [], uncited: ['Kovač 2010'] }],
     ['necitirani zapis B', '(Ministarstvo mora, prometa i veza, 2024: A)', ['Ministarstvo mora, prometa i veza (2024: A) Prvo izvješće.', 'Ministarstvo mora, prometa i veza (2024: B) Drugo izvješće.'], { missing: [], uncited: ['Ministarstvo mora 2024', 'Ministarstvo mora 2024'] }],
-    ['posredni izvor kojeg nema', '(Prvi, 1975, u: Drugi, 2019: 204)', ['Prvi, Ana (1975) Prva.'], { missing: ['Drugi 2019'], uncited: ['Prvi 1975'] }],
+    ['posredni izvor kojeg nema', '(Prvi, 1975, u: Drugi, 2019: 204)', ['Prvi, Ana (1975) Prva.'], { missing: ['Drugi 2019'], uncited: [] }],
+    ['navod ispred posrednog', '(Kos, 2010, Lah, 2012, u: Zec, 2019: 4)', ['Zec, Ana (2019) Prva.'], { missing: ['Kos 2010'], uncited: [] }],
+    ['izvornik naveden i samostalno', '(Kos, 1975, u: Zec, 2019) i (Kos, 1975)', ['Zec, Ana (2019) Prva.'], { missing: ['Kos 1975'], uncited: [] }],
+    ['padez prezimena na -in (dativ)', 'Prema Martinu (2019) to vrijedi.', ['Marta, Ana (2019) Prva.'], { missing: ['Martinu 2019'], uncited: ['Marta 2019'] }],
+    ['padez prezimena na -in (genitiv)', 'Teorija Benjamina (2019) to objašnjava.', ['Benjam, Ana (2019) Prva.'], { missing: ['Benjamina 2019'], uncited: ['Benjam 2019'] }],
     ['veznik i izvor kojeg nema', 'Moreover, Kos and Lah (2010) agree.', ['Zec, Ana. 2010. First Book. Zagreb: Alfa.'], { missing: ['Kos 2010'], uncited: ['Zec 2010'] }],
     ['kriva godina ponovljenog autora', '(Kos 2010; Kos 2013)', ['Kos, Ana. 2010. First Book. Zagreb: Alfa.', '———. 2012. Second Book. Zagreb: Alfa.'], { missing: ['Kos 2013'], uncited: ['Kos 2012'] }],
   ])('%s', (_ime, tekst, literatura, ocekivano) => {
@@ -102,6 +108,40 @@ describe('ponovljen autor u obliku Chicago', () => {
 it('engleski naslov popisa vrijedi i pod hrvatskim profilom', () => {
   const ps = odlomci(['References', 'Opis u uvodu rada.', 'Tekst (Kos 2010).', 'REFERENCES', 'Kos, Ana. 2010. First Book. Zagreb: Alfa.', 'Appendix A', 'Table 2010 of something else entirely.']);
   expect(extractReferences(ps, 'hr')).toMatchObject({ start: 4, entries: [{ author: 'Kos', year: '2010', p: 5 }] });
+});
+
+describe('engleski naslov pod hrvatskim profilom: sto nije popis', () => {
+  const KOS = 'Kos, Ana. 2010. First Book. Zagreb: Alfa.';
+  const pocetak = (redovi: Array<[string, number?]>) => extractReferences(redovi.map(([text, headingLevel], i) => ({ text, index: i + 1, headingLevel: headingLevel ?? null })), 'hr').start;
+  it('redak sadrzaja iza kojeg slijedi naslov poglavlja s godinom', () => {
+    expect(pocetak([['Contents'], ['Change, 1990 and after it'], ['References'], ['Change, 1990 and after it', 1], ['Tekst.'], ['References', 1], [KOS]])).toBe(6);
+  });
+  it('redak sadrzaja bez oznacenih naslova', () => {
+    expect(pocetak([['Contents'], ['References'], ['Politics, society and change after 1990'], ['Tekst.'], ['References'], [KOS]])).toBe(5);
+  });
+  it('naslov iza kandidata i recenica s godinom nisu zapis', () => {
+    expect(pocetak([['References'], ['Politics, society and change after 1990', 1], ['Tekst.']])).toBe(-1);
+    expect(pocetak([['REFERENCES'], ['In 1990 the country changed for good.']])).toBe(-1);
+  });
+});
+
+describe('rijeci za vrste izvora u prelomljenom zapisu nisu podnaslov', () => {
+  const PRVI = 'Zošić, Ana (2011) Prva knjiga. Zagreb: Alfa.';
+  it.each<[string, string[]]>([
+    ['malo slovo', ['Zec, Ivo (2010) Vijesti s portala na', 'internet', 'stranici. Zagreb: Alfa.']],
+    ['veliko slovo iza nezavrsenog zapisa', ['Zec, Ivo (2010) Pravni akti i', 'Statistički podaci', 'Zagreb: Alfa.']],
+  ])('%s', (_ime, redovi) => {
+    const ps = odlomci(['Literatura', PRVI, ...redovi, 'Abel, Ivo (2011) Treća knjiga. Zagreb: Alfa.']);
+    const { entries } = extractReferences(ps, 'hr');
+    expect(entries.map((e) => e.ps)).toEqual([[2], [3, 4, 5], [6]]);
+    expect(referenceOrderBreaks(entries, ps)).toEqual([3, 6]);
+  });
+});
+
+it('struktura popisa broji izvornik sa zapisom i ne spaja iste naslove dvaju autora', () => {
+  const s = analyzeBibliographyStructure(odlomci(['Tekst (Kos, 2010, u: Lah, 2009) i (Abel, 1950, u: Lah, 2009).', 'Literatura',
+    'Kos, Ana. 2010. First Book. Zagreb: Alfa.', '———. 2012. Uvod. Zagreb: Alfa.', 'Lah, Ivo. 2009. Fourth Book. Zagreb: Alfa.', '———. 2012. Uvod. Zagreb: Alfa.']));
+  expect([s.missingFromBibliography, s.uncitedEntryIds, s.duplicateGroups]).toEqual([[], ['bibliography-4', 'bibliography-6'], []]);
 });
 
 it('mjesto ispred godine nije citat ni u popravku', () => {

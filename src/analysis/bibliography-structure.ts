@@ -126,7 +126,9 @@ export function analyzeBibliographyStructure(
   const citationParagraphs = refData.start > 0
     ? paragraphs.slice(0, Math.max(0, refData.start - 1))
     : paragraphs;
-  const citations = extractCitations(citationParagraphs);
+  // Izvornik posrednog navoda ("(Prvi, 1975, u: Drugi, 2019)") broji se samo kad ima vlastiti zapis; datumi se ovdje ne broje.
+  const citations = extractCitations(citationParagraphs, { puniDatumi: true }).filter((citation) => !citation.datum ||
+    (citation.izvornik && refData.entries.some((entry) => citationMatches(entry.author, entry.year, citation))));
   const entries: BibliographyEntry[] = [];
 
   for (const reference of refData.entries) {
@@ -149,7 +151,8 @@ export function analyzeBibliographyStructure(
     // Mrezni izvor s datumom pristupa, a bez datuma objave, potpun je oblik (isti kriterij kao `samoPristup`).
     const bezGodine = String((reference as { noDate?: unknown }).noDate || '') || (!year && /https?:\/\/|www\./i.test(rawText) && nosiDatumPristupa(rawText) ? '(samo datum pristupa)' : '');
     const quality = confidence(fields, rawText, bezGodine);
-    const key = canonical(rawText);
+    // Isti tekst iza crtica kod dvaju autora nije duplikat.
+    const key = canonical(ponovljen ? `${reference.author || ''} ${rawText}` : rawText);
     entries.push({
       id: `bibliography-${paragraphIndices[0]}`,
       paragraphIndices,

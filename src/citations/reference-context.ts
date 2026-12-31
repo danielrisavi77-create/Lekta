@@ -76,8 +76,9 @@ export function confirmedAuthor(c:Citation, group:Entry[], text:string) {
       candidates.add(stem[1]);
       if(name.includes('jev')) candidates.add(name.replace(/jev(?:a|o|e|oj|im|om|u|og|ih|ima)?$/u,''));
     }
-    // Posvojni pridjev na -in ("Sosina" od Sosa). Obican padez prezimena na -in ima prednost.
-    const zenski=/^(\p{Lu}[\p{L}’-]{2,}?)in(?:a|o|e|oj|im|om|u|og|ih|ima)$/u.exec(name);
+    // Posvojni pridjev na -in ("Sosinoj" od Sosa), samo u nastavcima koje imenica nema:
+    // "Martinu" i "Martina" su padezi prezimena Martin, a ne Marta.
+    const zenski=/^(\p{Lu}[\p{L}’-]{2,}?)in(?:oj|og|im|ih)$/u.exec(name);
     if(zenski && !group.some(r=>prezimeOdgovara(r,name))) {
       if(zenski[1].length>=4) candidates.add(zenski[1]);
       candidates.add(zenski[1]+'a');
@@ -192,7 +193,7 @@ export function contextualCitations(paragraphs:{text:string}[], refs:Entry[], or
     }
     // Naziv iz zagrade jednak nazivu iz zapisa: "(obzor, 2026)", "(Intervju 1, 2016)", "(Ministarstvo A, b i c, 2025)".
     for(const d of dijelovi[i]) {
-      // Obicno prezime vec cita parser; ovdje bi izvornik iz "(Prvi, 1975, u: Drugi, 2019)" ispao citiran.
+      // Obicno prezime vec cita parser citatnica.
       if(/^\p{Lu}[\p{L}’-]+$/u.test(d[1])) continue;
       const naziv=kanon(d[1]);
       const hits=(years.get(d[2])??[]).filter(r=>naziviZapisa(r).includes(naziv));

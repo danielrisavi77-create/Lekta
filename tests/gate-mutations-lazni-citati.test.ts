@@ -4,12 +4,14 @@ import { describe, expect, it } from 'vitest';
 import * as autori from '../src/citations/author-year';
 import * as kontekst from '../src/citations/reference-context';
 import * as datumi from '../src/citations/access-date';
+import * as poredak from '../src/repair/bibliography-order';
 import { lazniNalazi } from './helpers/lazni-citatni-nalazi';
 import { once, withMutants } from './helpers/source-mutant';
 
 const AUTORI = 'src/citations/author-year.ts';
 const KONTEKST = 'src/citations/reference-context.ts';
 const DATUMI = 'src/citations/access-date.ts';
+const POREDAK = 'src/repair/bibliography-order.ts';
 const MIN = 'Ministarstvo mora, prometa i veza';
 const [KOS, CRTICA] = ['Kos, Ana. 2010. First Book. Zagreb: Alfa.', '———. 2012. Second Book. Zagreb: Alfa.'];
 
@@ -25,6 +27,9 @@ const SLUCAJEVI: [string, string, string[], string[], string[]][] = [
   ['druga ustanova', 'River House (2021) navodi rast.', ['Harbour House (2021) Izvješće.'], ['House 2021'], ['Harbour House 2021']],
   ['naslov bez glagola', 'Roman Ana Karenjina (2012) čitaju svi.', [], [], []],
   ['ponovljen autor', '(Kos 2012)', [KOS, CRTICA], [], ['Kos 2010']],
+  ['navod ispred posrednog', '(Kos, 2010, Lah, 2012, u: Zec, 2019: 4)', ['Zec, Ana (2019) Prva.'], ['Kos 2010'], []],
+  ['izvornik sa zapisom', '(Kos, 2010, u: Zec, 2019: 4)', [KOS, 'Zec, Ana (2019) Prva.'], [], []],
+  ['padez na -in', 'Prema Martinu (2019) to vrijedi.', ['Marta, Ana (2019) Prva.'], ['Martinu 2019'], ['Marta 2019']],
 ];
 
 function greske(a: typeof autori, k: typeof kontekst): string[] {
@@ -33,6 +38,14 @@ function greske(a: typeof autori, k: typeof kontekst): string[] {
   const autoriZapisa = (...r: string[]) => a.extractReferences(r.map((text) => ({ text })), 'hr').entries.map((e: { author: string }) => e.author);
   if (autoriZapisa('Literatura', KOS, 'Pravni akti', CRTICA)[1] === 'Kos') van.push('crtica iza podnaslova');
   if (autoriZapisa('REFERENCES', 'Ovaj odlomak opisuje kako se navode izvori u radu.').length) van.push('naslov bez zapisa');
+  if (autoriZapisa('REFERENCES', 'In 1990 the country changed for good.').length) van.push('recenica s godinom');
+  const pocetak = (redovi: [string, number?][]) => a.extractReferences(redovi.map(([text, headingLevel]) => ({ text, headingLevel })), 'hr').start;
+  if (pocetak([['References'], ['Politics, society and change after 1990', 1], ['Tekst.']]) !== -1) van.push('naslov iza kandidata');
+  if (pocetak([['Contents'], ['References'], ['Politics, society and change after 1990'], ['References'], [KOS]]) !== 4) van.push('redak sadrzaja');
+  const spojeni = (...r: string[]) => a.extractReferences(['Literatura', ...r].map((text) => ({ text })), 'hr').entries.length;
+  if (spojeni('Zec, Ivo (2010) Vijesti. Portal na.', 'internet', 'stranici. Zagreb: Alfa.') !== 1) van.push('podnaslov malim slovom');
+  if (spojeni('Zec, Ivo (2010) Pravni akti i', 'Statistički podaci', 'zbornik koji nema kraja. Zagreb: Alfa.') !== 1
+    || a.extractReferences(['Literatura', 'Zec, Ivo (2010) Pravni akti i', 'Statistički podaci'].map((text) => ({ text })), 'hr').entries[0].ps.length !== 2) van.push('nezavrsen zapis');
   return van;
 }
 const uAutorima = (from: string, to: string) => withMutants([{ relative: AUTORI, mutate: (s) => once(s, from, to) }], (m) => greske(m, kontekst));
@@ -59,6 +72,32 @@ describe('ograde popravka laznih citatnih nalaza', () => {
     ['mjesta.every(m=>zavrsavaNazivom(m,n))', 'true', ['druga ustanova']],
     ['GLAGOL_NAVODENJA.test(before.slice(0,puno.index))', 'true', ['naslov bez glagola']],
   ])('reference-context: %s', async (from, to, pada) => expect(await uKontekstu(from, to)).toEqual(pada));
+
+  it.each([
+    ['const zadnji=found.splice(j);', 'const zadnji=found.splice(od);', ['navod ispred posrednog']],
+    ['if(opcije.puniDatumi)for(const c of zadnji)', 'if(false)for(const c of zadnji)', ['izvornik sa zapisom']],
+    ['&&!prvi.headingLevel', '', ['naslov iza kandidata']],
+    ['if(!p.headingLevel&&iznadJeSadrzaj(paragraphs,i)&&', 'if(false&&', ['redak sadrzaja']],
+    ['(prethodni===undefined||zavrsenZapis(prethodni))', 'true', ['nezavrsen zapis']],
+    ['&&/^\\P{L}*\\p{Lu}/u.test(t)&&(prethodni', '&&(prethodni', ['podnaslov malim slovom']],
+    ["/^[^\\d]*[.,([]/.test(", "/^/.test(", ['recenica s godinom']],
+  ])('author-year, pregled: %s', async (from, to, pada) => expect(await uAutorima(from, to)).toEqual(pada));
+
+  it('posvojni pridjev samo u nastavcima koje imenica nema', async () => {
+    expect(await uKontekstu('in(?:oj|og|im|ih)$', 'in(?:u|oj|og|im|ih)$')).toEqual(['padez na -in']);
+  });
+
+  it.each([
+    ['blok', 'if(blokovi.length && bezAutora(e))', 'if(false)', ['z', 'k', 'd', 'a'], [1, 2, 3, 4], undefined],
+    ['prekid u bloku', 'b.every((e,n)=>n===0 || slijedi(b[n-1],e))', 'true', ['z', 'k', 'd', 'a'], [1, 2, 4, 5], undefined],
+    ['neodabran clan', '(!odabrani || odabrani.has(String(e.id))) &&', 'true &&', ['z', 'k', 'd', 'a'], [1, 2, 3, 4], ['z', 'k', 'a']],
+    ['prva crtica', ' && !bezAutora(b[0])', '', ['d', 'a'], [1, 2], undefined],
+  ] as [string, string, string, string[], number[], string[] | undefined][])('poredak: %s', async (_ime, from, to, ids, mjesta, odabrani) => {
+    const kljuc: Record<string, string> = { z: 'zec', k: 'kos', d: 'kos', a: 'abel' };
+    const zapisi = ids.map((id, i) => ({ id, paragraphIndices: [mjesta[i]], rawText: id === 'd' ? CRTICA : kljuc[id], sortKey: kljuc[id] }));
+    const red = (m: typeof poredak) => m.localBibliographyOrder(zapisi, odabrani && new Set(odabrani));
+    expect(await withMutants([{ relative: POREDAK, mutate: (s) => once(s, from, to) }], red)).not.toEqual(red(poredak));
+  });
 
   it('datum pristupa: bez tocke razmak ostaje obvezan', async () => {
     const krivi = 'Naslov. https://example.org Pristupljeno 28kolovoza 2025.';
