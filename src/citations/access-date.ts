@@ -36,7 +36,8 @@ function startsWithDate(value: string): boolean {
   }
 
   // 4. kolovoza 2025., 2025 Aug 4 (Vancouver), August 4th, 2025.
-  const dayOrYear = /^(\d{1,4})(?:st|nd|rd|th)?\.?[\s-]+([a-z]+)\.?,?[\s-]+(\d{1,4})(?![\da-z])/.exec(value);
+  // Uz tocku je razmak slobodan ("17.lipnja 2022.", "28 .kolovoza 2025."); bez nje je i dalje obvezan.
+  const dayOrYear = /^(\d{1,4})(?:(?:st|nd|rd|th)?\.?[\s-]+|\s?\.\s?)([a-z]+)\.?,?[\s-]+(\d{1,4})(?![\da-z])/.exec(value);
   if (dayOrYear) {
     const [, first, name, last] = dayOrYear;
     const month = months.get(name) ?? 0;
