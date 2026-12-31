@@ -104,3 +104,53 @@ export function tableLayoutTargets(doc:Document) {
   }
   return result;
 }
+
+// Sama vrsta dokumenta nije dovoljna. Namjenu radne mreže moraju potvrditi
+// susjedni opis, zaglavlje i redci.
+export function workingGrid(table:Element, kind:string) {
+  if(!['presentation','preparation','questionnaire','bibliography','instructions'].includes(kind)) return;
+  if(['tblCaption','tbl','del','ins','drawing','pict','object','fldChar','fldSimple','vMerge','gridSpan'].some(tag=>els(table,'w:'+tag).length)) return;
+  const before=neighbour(table,'previousSibling');
+  if(!before || unrenderedCaption(before)) return;
+  const after=neighbour(table,'nextSibling');
+  if(after && unrenderedCaption(after)) return;
+  const clean=(p:Element)=>paragraphText(p).trim().replace(/\s+/gu,' ').toLowerCase();
+  const title=clean(before);
+  if(TABLE_CAPTION.test(title) || (after && TABLE_CAPTION.test(clean(after)))) return;
+  const [headers,...rows]=els(table,'w:tr').map(r=>els(r,'w:tc').map(c=>els(c,'w:p').map(clean).join(' ').trim()));
+  if(!headers || headers.some(h=>!h || h.includes('|')) || rows.length<2 || !rows.every(r=>r.length===headers.length && r.every(Boolean))) return;
+  const head=headers.join('|');
+  const questionIds=/^q\d+(?:\s*[,–-]\s*q\d+)*$/u;
+
+  if(kind==='presentation' && /^raspodjela(?: govornika)?$/u.test(title) && head==='govornik|slajdovi|trajanje|fokus' &&
+     rows.every(r=>/^\d+(?:\s*[,–-]\s*\d+)*$/u.test(r[1]) && /^[≈~]?\s*\d+:[0-5]\d$/u.test(r[2]))) return 'raspored izlaganja';
+
+  if(kind==='preparation') {
+    if(/^legenda\b/u.test(title) && /^govornik\|fokus pitanja\|pitanja\b/u.test(head) && headers.length===3 &&
+       rows.every(r=>questionIds.test(r[2]))) return 'raspodjela pitanja';
+    if(/\bpitanja\b/u.test(title) && head==='pitanje|na što paziti' &&
+       rows.filter(r=>r[0].endsWith('?')).length>=2) return 'podsjetnik za odgovore';
+    if(/istraživački dizajn/u.test(title) && /^pojam\|(?:značenje u radu|što znači u tvom radu)$/u.test(head) &&
+       rows.every(r=>/\p{L}/u.test(r[0]) && /\p{L}/u.test(r[1]))) return 'pojmovnik za pripremu';
+  }
+
+  if(kind==='questionnaire') {
+    if(/^mapiranje varijabli\b/u.test(title) && head==='koncept|varijabla|pitanja|mjera' &&
+       rows.every(r=>questionIds.test(r[2]))) return 'poveznica varijabli i pitanja';
+    const section=neighbour(before,'previousSibling');
+    if(section && /\bcodebook$/u.test(clean(section)) && /^varijabla\|pitanje(?: \(skraćeno\))?\|skala\|kodiranje\|uloga(?:\|smjer hipoteze)?$/u.test(head) &&
+       rows.every(r=>/^q(?:\d+[a-z]?|_ac)\s/u.test(r[1]))) return 'šifrarnik upitnika';
+  }
+
+  if(kind==='bibliography' && /izvore|izvora/u.test(title) && headers.length>=4 && headers[0]==='#' && /^izvor\b/u.test(headers[1]) &&
+      headers.slice(2).every(h=>/^pogl\.\s*\d+$/u.test(h)) &&
+      rows.every((r,i)=>Number(r[0])===i+1 && r.slice(2).every(c=>/^[✓—]$/u.test(c)))) return 'kazalo izvora po poglavljima';
+
+  if(kind==='instructions') {
+    if(/provjeru ispunjavanja/u.test(title) && /^zahtjev(?: \([^|]+\))?\|specifikacija\|status$/u.test(head) &&
+       rows.every(r=>r[2].length<=32 && /[✓☑☐]$/u.test(r[2]))) return 'kontrolni popis za predaju';
+    if(/statistika rada$/u.test(title) && head==='metrika|vrijednost' &&
+       ['stranica','broj riječi','broj poglavlja','broj tablica'].every(label=>rows.some(r=>r[0].includes(label))) &&
+       rows.every(r=>/^(?:ukupno stranica|stranice teksta|broj (?:riječi|paragrafa|poglavlja|potpoglavlja|tablica|izvora)|hrvatski izvori|aktualni izvori|peer-reviewed članci)(?: |$)/u.test(r[0]) && /^~?[\d\s]+(?:\([\d.,]+\s*%\))?$/u.test(r[1]))) return 'brojač elemenata rada';
+  }
+}

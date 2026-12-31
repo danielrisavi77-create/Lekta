@@ -2732,3 +2732,33 @@ export function patchBodyProse(xml: string, styles: string, target: {
   }
   return { xml: chunks.join('') + xml.slice(cursor), changed };
 }
+
+
+/** Izravni w:sz ima prednost nad stilom naslova. Mijenjaj samo postojeću
+ * veličinu vidljivih običnih runova, bez zahvata u polja, objekte i revizije. */
+export function syncHeadingSizes(documentXml:string,stylesXml:string,sizes:ReadonlyMap<number,number>) {
+  const changed=new Set<number>();
+  let xml=documentXml;
+  if(!sizes.size) return {xml,changed};
+  const rows=scanHeadingParagraphs(xml,stylesXml);
+  const cover=coverOf(rows);
+  for(const p of rows.reverse()) {
+    const level=p.headingLevel;
+    if(cover.has(p.index) || !level || p.inTextBox || p.bidi || !p.text) continue;
+    if(isFrontMatterHeading(p.text)) continue;
+    const size=sizes.get(level);
+    if(!size || !Number.isInteger(size) || size<2 || size>1638) continue;
+    const old=documentXml.slice(p.start,p.end);
+    if(!new RegExp('<w:pStyle\\b[^>]*\\bw:val="(?:Heading|Naslov)'+level+'"').test(old)) continue;
+    if(/<w:(?:fldSimple|fldChar|instrText|drawing|object|pict|del|ins|rPrChange|pPrChange|sdt|moveFrom|moveTo|hyperlink|footnoteReference|endnoteReference)\b/.test(old)) continue;
+    if(!/^\d+(?:\.\d+)*\.?\s+\p{Lu}/u.test(p.text)) continue;
+    const next=old.replace(/<w:r\b(?![^>]*\/>)[^>]*>[\s\S]*?<\/w:r>/g,run=>{
+      if(!/<w:t\b[^>]*>[^<]*\p{L}/u.test(run) || /<w:(?:vertAlign|vanish|rStyle|sym)\b/.test(run)) return run;
+      return run.replace(/(<w:sz(?:Cs)?\b[^>]*\bw:val=")\d+(")/g,(_,a,b)=>a+size+b);
+    });
+    if(next===old) continue;
+    xml=xml.slice(0,p.start)+next+xml.slice(p.end);
+    changed.add(level);
+  }
+  return {xml,changed};
+}
