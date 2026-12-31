@@ -82,7 +82,20 @@ function differentNumber(target: number, fallback: number): number {
   return Math.abs(target - fallback) < 0.001 ? fallback + 1 : fallback;
 }
 
-function buildBrokenSpec(items: RepairableItem[], entries: ProfileRepairEntry[]): DocSpec {
+/**
+ * Profil sa službenim marginama naslovnice popravlja tijelo samo kad je naslovnica u svom odjeljku; u jednom
+ * odjeljku nalaz je ručni (`tests/fpzg-lazni-struktura.test.ts`), pa takav rad ovdje dobiva naslovnicu.
+ */
+function coverSection(profile: Record<string, unknown>, pageCm: DocSpec['pageCm']): ParaSpec[] {
+  const marginsCm = profile.coverMarginsCm as DocSpec['marginsCm'];
+  if (!marginsCm) return [];
+  return [
+    ...['Sveučilište u Zagrebu', 'Fakultet političkih znanosti', 'Ana Anić', 'Naslov rada', 'DOKTORSKI RAD', 'Mentorica: Iva Ivić'].map((text) => ({ text, jc: 'center' as const })),
+    { text: 'Zagreb, 2026.', jc: 'center', section: { marginsCm, ...(pageCm ? { pageCm } : {}) } },
+  ];
+}
+
+function buildBrokenSpec(items: RepairableItem[], entries: ProfileRepairEntry[], profile: Record<string, unknown>): DocSpec {
   const checkByRule = new Map(entries.flatMap((entry) => (entry.checkId ? [[entry.ruleId, entry.checkId] as const] : [])));
   const params = items.flatMap((item) => {
     const checkId = checkByRule.get(item.ruleId);
@@ -120,7 +133,7 @@ function buildBrokenSpec(items: RepairableItem[], entries: ProfileRepairEntry[])
     : undefined;
 
   return {
-    paragraphs,
+    paragraphs: [...coverSection(profile, wrongPaper), ...paragraphs],
     ...(wrongMargins ? { marginsCm: wrongMargins } : {}),
     ...(wrongPaper ? { pageCm: wrongPaper } : {}),
   };
@@ -216,10 +229,11 @@ async function assertSectionOffers(profileId: string, bytes: Uint8Array, result:
   if (!missing.length) return;
   const request = sectionRequest(missing);
   const texts = await documentTexts(bytes);
+  const intro = texts.indexOf('Uvod');
   const inserted = await applyFixers(bytes, [request]);
   expect(inserted.integrityFailure ?? null, profileId).toBeNull();
   const labels = (atEnd: boolean) => missing.filter((candidate) => (candidate.kind === 'appendices' || places[candidate.kind] === 'end') === atEnd).map((candidate) => candidate.label);
-  expect(await documentTexts(inserted.docxBytes), `${profileId}: mjesto obveznih dijelova`).toEqual([...labels(false), ...texts, ...labels(true)]);
+  expect(await documentTexts(inserted.docxBytes), `${profileId}: mjesto obveznih dijelova`).toEqual([...texts.slice(0, intro), ...labels(false), ...texts.slice(intro), ...labels(true)]);
   expect((await applyFixers(inserted.docxBytes, [request])).changelog, `${profileId}: drugi prolaz umetanja`).toEqual([]);
   checkedOffers.set(profileId, missing.length);
 }
@@ -239,7 +253,7 @@ describe('Repair Engine closed-loop profilna matrica', () => {
     // To je vazno za recommended stavke, ciji cilj dolazi iz entry.value.
     const expectedItems = buildRepairableItems([], profile, runtimeEntries, { includeNonViolated: true });
     const stylesXml = buildBrokenStyles(expectedItems, entries, profile);
-    const spec = { ...buildBrokenSpec(expectedItems, entries), stylesXml };
+    const spec = { ...buildBrokenSpec(expectedItems, entries, profile), stylesXml };
     const input = buildDocxFile(spec, `${profileId}-closed-loop.docx`);
     const before = await analyzeFixture(input, { profileId, profile });
     const items = buildRepairableItems(before.checks, profile, runtimeEntries);

@@ -3215,19 +3215,19 @@
         "additionalSources": [
           {
             "sourceId": "unizg-dr08-doktorski-2025",
-            "sourcePage": null,
+            "sourcePage": "odjeljak 'Postavke stranice' (DR.08, Upute za oblikovanje doktorskoga rada, 25-02-06)",
             "quote": "Naslovnica ima drugačije margine!",
             "covers": "vlastite margine naslovnice (coverMarginsCm)"
           },
           {
             "sourceId": "unizg-dr08-doktorski-2025",
-            "sourcePage": null,
+            "sourcePage": "odjeljak 'Naslovnica na hrvatskom jeziku' (DR.08, Upute za oblikovanje doktorskoga rada, 25-02-06)",
             "quote": "Naslovnica na hrvatskom jeziku Lijeva margina 3.0 cm Gornja margina 3.0 cm",
             "covers": "vlastite margine naslovnice (coverMarginsCm)"
           },
           {
             "sourceId": "unizg-dr08-doktorski-2025",
-            "sourcePage": null,
+            "sourcePage": "odjeljci 'Naslovnica na hrvatskom jeziku' i 'Naslovnica na engleskom jeziku' (DR.08, Upute za oblikovanje doktorskoga rada, 25-02-06)",
             "quote": "Donja margina 3.0 cm Desna margina 3.0 cm Naslovnica na engleskom jeziku Lijeva margina 3.0 cm Gornja margina 3.0 cm",
             "covers": "vlastite margine naslovnice (coverMarginsCm)"
           }
