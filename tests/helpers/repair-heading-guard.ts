@@ -105,6 +105,51 @@ export const HEADING_GUARD_SCENARIOS: GuardScenario[] = [
     ],
     selected: ['11 2. Agenda 2030', '13 3. Strategija 2050'],
   },
+  {
+    // Provjera Word stilova pitanja upitnika ne broji, pa ih ni popravak ne smije upisati kao Heading 1.
+    // Hijerarhijski podnaslov u upitniku i poglavlje iza sljedeceg priloga ostaju naslovi.
+    name: 'pitanja i rasponi odgovora u upitniku',
+    paragraphs: [
+      heading(1, 'Prilog 1. Anketni upitnik', 1),
+      heading(2, 'A. Opci podaci', 2),
+      body(3, '1. Spol'),
+      body(4, 'zenski'),
+      body(5, '2. Udaljenost od knjiznice'),
+      body(6, '150 – 300 km'),
+      body(7, '1.100 – 1.200 km'),
+      bold(8, '2.1. Upute za ispunjavanje'),
+      heading(9, 'Prilog 2. Dodatna analiza', 1),
+      body(10, '1. Postupak'),
+      body(11, 'Odlomak tijela koji je dovoljno dug da ne bude kandidat za naslov ni po jednom kriteriju.'),
+    ],
+    selected: ['8 2.1. Upute za ispunjavanje', '10 1. Postupak'],
+  },
+  {
+    // Redak sadrzaja "Prilog 1. Anketni upitnik 45" ne otvara upitnik: inace bi sva poglavlja ispala.
+    name: 'upitnik naveden u rucnom sadrzaju prije poglavlja',
+    paragraphs: [
+      body(1, 'Prilog 1. Anketni upitnik 45'),
+      bold(2, '1. Uvod'),
+      body(3, 'Odlomak tijela koji je dovoljno dug da ne bude kandidat za naslov ni po jednom kriteriju.'),
+      bold(4, '2. Metoda'),
+      body(5, 'Drugi odlomak tijela, takodjer dovoljno dug da ne bude kandidat za naslov poglavlja.'),
+      heading(6, 'Prilog 1. Anketni upitnik', 1),
+      body(7, '1. Spol'),
+      body(8, 'zenski'),
+    ],
+    selected: ['2 1. Uvod', '4 2. Metoda'],
+  },
+  {
+    name: 'upitnik ponovljen u popisu priloga na kraju rada',
+    paragraphs: [
+      bold(1, 'Prilog 1. Anketni upitnik'),
+      body(2, '1. Spol'),
+      body(3, 'zenski'),
+      heading(4, 'Popis priloga', 1),
+      body(5, 'Prilog 1. Anketni upitnik'),
+    ],
+    selected: [],
+  },
 ];
 
 export const selectedOf = (detect: DetectHeadingStructure, paragraphs: HeadingStructureParagraph[]): string[] =>

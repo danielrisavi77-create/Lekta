@@ -2,6 +2,7 @@
 import { describe, expect, it } from 'vitest';
 import { compileEffectiveRules } from '../src/profiles/rule-compiler';
 import { bibliographyRepairableItem, citationBibliographySyncRepairableItem, legalFootnoteRepairableItem } from '../src/ui/repair-items';
+import { analyzeBibliographyStructure } from '../src/analysis/bibliography-structure';
 
 const syncResult = () => ({
   details: {
@@ -54,6 +55,39 @@ describe('bibliography repair profile gate', () => {
     };
     const items = bibliographyRepairableItem(result, { ruleEntries: [{ checkId: 'bibliography-rules', status: 'verified', sourceId: 's', sourcePage: '1', quote: 'pravilo', value: { sort: 'alphabetical' } }] });
     expect(items[0]?.fixerId).toBe('bibliography-repair-fixer');
+  });
+
+  it('abecedni redoslijed ne odvaja neodabran zapis s crticom od njegova autora', () => {
+    const zapis = (id: string, mjesto: number, rawText: string, sortKey: string) => ({ id, rawText, sortKey, paragraphIndices: [mjesto], anchorFingerprint: id, confidence: 'high', fields: {}, evidence: [], flags: [] });
+    const entries = [zapis('z', 2, 'Zec, Ivo. 2009. Prva.', 'zec'), zapis('k', 3, 'Kos, Ana. 2010. Druga.', 'kos'), zapis('d', 4, '———. 2012. Treća.', 'kos'), zapis('a', 5, 'Abel, Ivo. 2011. Četvrta.', 'abel')];
+    const [item] = bibliographyRepairableItem({ details: { bibliographyStructure: { entries, summary: { total: 4 }, duplicateGroups: [] } } },
+      { ruleEntries: [{ checkId: 'bibliography-rules', status: 'verified', sourceId: 's', sourcePage: '1', quote: 'pravilo', value: { sort: 'alphabetical' } }] });
+    const form = item!.bibliographyForm!;
+    expect((form.buildParams(form) as any).order).toEqual(['a', 'k', 'd', 'z']);
+    form.entries[2].selected = false;
+    expect((form.buildParams(form) as any).order).toEqual(['z', 'k', 'a']);
+  });
+
+  it('duplikat autora ostaje dok o njemu ovisi zapis s crticama', () => {
+    const uklonjeni = (redovi: string[], bez: number[] = []) => {
+      const bibliographyStructure = analyzeBibliographyStructure(['Literatura', ...redovi].map((text, i) => ({ text, index: i + 1 })));
+      const [item] = bibliographyRepairableItem({ details: { bibliographyStructure } },
+        { ruleEntries: [{ checkId: 'bibliography-rules', status: 'verified', sourceId: 's', sourcePage: '1', quote: 'pravilo', value: { sort: 'alphabetical' } }] });
+      const form = item!.bibliographyForm!;
+      for (const i of bez) form.entries[i].selected = false;
+      return (form.buildParams(form) as any).entries.filter((e: any) => e.remove).map((e: any) => e.paragraphIndices[0] - 2);
+    };
+    const [K, D, Z] = ['Kos, Ana. 2010. Prva knjiga. Zagreb: Alfa.', '———. 2012. Druga knjiga. Zagreb: Alfa.', 'Zec, Ivo. 2009. Treća knjiga. Zagreb: Alfa.'];
+    expect(uklonjeni([K, Z, K])).toEqual([2]);
+    expect(uklonjeni([K, Z, K, '', D])).toEqual([]);
+    expect(uklonjeni([K, K, D])).toEqual([1]);
+    expect(uklonjeni([K, '', K, D])).toEqual([]);
+    // Nakon slaganja su svi isti zapisi jedan do drugoga, pa crtica ostaje uz prvi.
+    expect(uklonjeni([K, Z, K, D])).toEqual([2]);
+    expect(uklonjeni([K, Z, K, K, D])).toEqual([2, 3]);
+    expect(uklonjeni([K, D, Z, K, D])).toEqual([3, 4]);
+    // Korisnik zadrzi drugu crticu: tada ostaje i njezin autor.
+    expect(uklonjeni([K, D, Z, K, D], [4])).toEqual([]);
   });
 
   it('compiler prenosi citation-sync-rules i UI ostaje zatvoren bez verifikacije', () => {

@@ -1,4 +1,4 @@
-import { nonChapterRows } from './chapter-sequence';
+import { nonChapterRows, TOC_LINE } from './chapter-sequence';
 import { extractReferences } from '../citations/author-year';
 import { brokenTocRows, isMeasurementLine, isTypedFootnote } from '../repair/non-heading-lines';
 
@@ -27,8 +27,6 @@ export interface HeadingCandidateParagraph {
 const YEAR_OR_NO_DATE = /\b(?:1[5-9]|20)\d{2}[a-z]?\b|\((?:b\.g\.|b\.d\.|n\.d\.|s\.a\.)\)/i;
 const ENDS_LIKE_ENTRY = /[.)\]]\s*$/;
 const HAS_LINK = /https?:\/\/|doi:|doi\.org/i;
-/** Redak rucno pisanog sadrzaja ("1. Uvod ........ 3" ili tabulator i broj stranice) nije naslov. */
-const TOC_LINE = /(?:\.{3,}|\u2026|\t)\s*(?:\d{1,4}|[ivxlc]+)\s*$/i;
 const NUMBERED_SHORT = /^\d+(?:\.\d+)*\.?\s+[\p{Lu}]/u;
 
 function looksLikeBibEntry(text: string): boolean {
@@ -61,21 +59,9 @@ export function manualHeadingCandidates<P extends HeadingCandidateParagraph>(par
     if (new Set(repeated.map(i=>paragraphs[i].text.trim())).size >= 3)
       for (const i of repeated) tocRows.add(i);
   }
-  // Broj pitanja u upitniku nije broj poglavlja. Zadrži hijerarhijske naslove.
-  let questionnaire = false;
-  const questions = new Set<number>();
-  paragraphs.forEach((p,i) => {
-    const t = p.text.trim();
-    if (TOC_LINE.test(t) || tocRows.has(i)) return;
-    if (/^(?:prilog|privitak|appendix)\s+[\dA-Z]+[.:-]?\s+/i.test(t) || p.headingLevel === 1)
-      questionnaire = /\b(?:upitnik|anketa|questionnaire|survey)\b/i.test(t);
-    const numberedQuestion = /^\d+[.)]\s+.+\?$/;
-    const adjacent = [paragraphs[i-1], paragraphs[i+1]].some(q => q && numberedQuestion.test(q.text.trim()));
-    if (/^\d+[.)]\s+/.test(t) && (questionnaire || (numberedQuestion.test(t) && adjacent))) questions.add(i);
-  });
   const candidates = paragraphs.filter((p, i) => !excluded.has(p.index ?? i+1) && !bibEntryParagraphs.has(i) && !p.headingLevel
     && !/^\d+\.\s+.+,\s*(?:Narodne novine|NN)(?:\s*[-–]\s*Međunarodni ugovori)?[ ,]+(?:br\.\s*)?\d+\/\d{2,4}\b/i.test(p.text)
-    && !p.cell && !questions.has(i) && !tocRows.has(i) && !isMeasurementLine(p.text) && !isTypedFootnote(p.text)
+    && !p.cell && !tocRows.has(i) && !isMeasurementLine(p.text) && !isTypedFootnote(p.text)
     && !/^toc/i.test(p.styleName || '') && !/sadrzaj|contents/i.test(p.styleName || '')
     && !TOC_LINE.test(p.text) && NUMBERED_SHORT.test(p.text) && p.text.length < 140);
   return { candidates, refData };

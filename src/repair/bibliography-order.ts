@@ -1,18 +1,31 @@
+import { bezVlastitogAutora } from '../citations/author-year.ts';
+
 /** Sort only consecutive whole entries. Missing anchors, skipped entries and
  * headings separate groups. Never move a reference across those boundaries. */
 type Entry = {id:string;paragraphIndices:number[];rawText:string;sortKey?:string};
-export function localBibliographyOrder(entries:readonly Entry[]) {
-  const order=entries.map(e=>e.id);
-  const usable=(e:Entry)=>e.paragraphIndices?.length===1 && Number.isInteger(e.paragraphIndices[0]) &&
-    e.sortKey?.trim() && !/^\s*(?:\[|\d+[.)])/u.test(e.rawText);
-  for(let i=0;i<entries.length;) {
-    if(!usable(entries[i])) {i++; continue;}
+const bezAutora=(e:Entry)=>bezVlastitogAutora(e.rawText);
+/**
+ * `entries` je CIJELI popis, a `odabrani` zapisi koji se smiju pomicati (izostavljen znaci svi). Zapisi s
+ * crticama cine blok s autorom iznad i sele se zajedno; blok s prekidom, neodabranim ili nejasnim clanom stoji.
+ */
+export function localBibliographyOrder(entries:readonly Entry[], odabrani?:ReadonlySet<string>) {
+  const usable=(e:Entry)=>(!odabrani || odabrani.has(String(e.id))) &&
+    e.paragraphIndices?.length===1 && Number.isInteger(e.paragraphIndices[0]) &&
+    !/^\s*(?:\[|\d+[.)])/u.test(e.rawText);
+  const slijedi=(a:Entry,b:Entry)=>b.paragraphIndices[0]===a.paragraphIndices[0]+1;
+  const blokovi:Entry[][]=[];
+  for(const e of entries) {
+    if(blokovi.length && bezAutora(e)) blokovi[blokovi.length-1].push(e);
+    else blokovi.push([e]);
+  }
+  const pomican=(b:Entry[])=>b.every(usable) && !!b[0].sortKey?.trim() && !bezAutora(b[0]) &&
+    b.every((e,n)=>n===0 || slijedi(b[n-1],e));
+  const poredak:Entry[][]=[];
+  for(let i=0;i<blokovi.length;) {
     let j=i+1;
-    while(j<entries.length && usable(entries[j]) &&
-      entries[j].paragraphIndices[0]===entries[j-1].paragraphIndices[0]+1) j++;
-    const group=entries.slice(i,j).sort((a,b)=>a.sortKey!.localeCompare(b.sortKey!,'hr'));
-    group.forEach((e,n)=>{order[i+n]=e.id;});
+    if(pomican(blokovi[i])) while(j<blokovi.length && pomican(blokovi[j]) && slijedi(blokovi[j-1].at(-1)!,blokovi[j][0])) j++;
+    poredak.push(...blokovi.slice(i,j).sort((a,b)=>a[0].sortKey!.localeCompare(b[0].sortKey!,'hr')));
     i=j;
   }
-  return order;
+  return poredak.flat().map(e=>e.id).filter(id=>!odabrani || odabrani.has(String(id)));
 }
