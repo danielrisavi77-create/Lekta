@@ -34,6 +34,14 @@ describe('golden: sidro obveznog dijela uz rucni sadrzaj', () => {
     ]);
   }, 60_000);
 
+  // Jedini `authored` rad kojem kljucne rijeci stvarno nedostaju; bez te ponude `repair-net` nema sto umetnuti.
+  it('fpzg--final--prijediplomski--bez-kljucnih', async () => {
+    expect(await sidra('tests/fixtures/docx-authored/fpzg--final--prijediplomski--bez-kljucnih.docx', 'fpzg-novinarstvo-zavrsni-tekst')).toEqual([
+      { kind: 'abstract', present: false, confidence: 'low', anchor: null },
+      { kind: 'keywords-en', present: false, confidence: 'medium', anchor: { paragraphIndex: 23, anchorText: '1 uvod', position: 'before' } },
+    ]);
+  }, 60_000);
+
   it('manual-toc', async () => {
     expect(await sidra('tests/fixtures/docx-word/manual-toc.docx', 'fpzg-politologija-diplomski')).toEqual([
       { kind: 'abstract', present: false, confidence: 'medium', anchor: { paragraphIndex: 6, anchorText: '1 uvod', position: 'before' } },
