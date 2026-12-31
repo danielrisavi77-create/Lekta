@@ -75,12 +75,15 @@ export const mentorOnInnerTitlePage = (paragraphs: readonly FrontParagraph[]): b
     return rows.some((_, i) => namesMentor(rows, i));
   });
 
-/** Indeks zadnjeg odlomka uzastopnih naslovnih stranica od pocetka rada; 0 kad ni prva to nije. */
-export function titlePagesEnd(paragraphs: readonly FrontParagraph[]): number {
+/**
+ * Indeks zadnjeg odlomka uzastopnih naslovnih stranica od pocetka rada; 0 kad ni prva to nije.
+ * `sectionEnds`: odlomci koji nose prijelom odjeljka; prazni redci iza njega pripadaju tijelu, ne naslovnici.
+ */
+export function titlePagesEnd(paragraphs: readonly FrontParagraph[], sectionEnds: ReadonlySet<number> = new Set()): number {
   const front = firstPageParagraphs(paragraphs);
   if (!front.confident || !isTitlePage(front)) return 0;
-  let end = (innerTitlePages(paragraphs).at(-1) ?? front).at(-1)?.index ?? 0;
+  let end = (innerTitlePages(paragraphs).at(-1) ?? front).filter((p) => p.text.trim()).at(-1)?.index ?? 0;
   // Prazan odlomak iza zadnje naslovnice cesto nosi samo prijelom odjeljka.
-  for (const p of paragraphs) if (p.index === end + 1 && !p.text.trim()) end = p.index;
+  for (const p of paragraphs) if (p.index === end + 1 && !p.text.trim() && !sectionEnds.has(end)) end = p.index;
   return end;
 }

@@ -1601,7 +1601,7 @@ export function headingStyleAlignment(stylesXml: string, level: number): string 
   return id === undefined ? undefined : styleAlignmentResolver(stylesXml)(id);
 }
 
-interface HeadingScan { start: number; end: number; index: number; text: string; headingLevel: number | null; front: Omit<FrontParagraph, 'index' | 'text'>; bidi: boolean; inTextBox: boolean; ownAlignment: boolean }
+interface HeadingScan { start: number; end: number; index: number; text: string; headingLevel: number | null; front: Omit<FrontParagraph, 'index' | 'text'>; endsSection: boolean; bidi: boolean; inTextBox: boolean; ownAlignment: boolean }
 
 const isOff = (tag: string) => /w:val="(?:0|false|off)"/.test(tag);
 
@@ -1652,6 +1652,7 @@ function scanHeadingParagraphs(documentXml: string, stylesXml: string): HeadingS
         numbered: numId !== undefined ? numId !== '0' : flags.numbered === true,
         align: tag('w:jc')?.match(/w:val="([^"]*)"/)?.[1] ?? styleAlignment(styleId),
       },
+      endsSection: section >= 0,
       bidi: !!bidi && !isOff(bidi),
       inTextBox: inside(textBoxes, range.start),
       ownAlignment: !!tag('w:jc'),
@@ -1667,7 +1668,8 @@ export function coverIndicesOfXml(documentXml: string, stylesXml: string): Set<n
 /** Pocetak zadnjeg odlomka uzastopnih naslovnih stranica u zapisu; 0 kad ih nema. */
 export function titlePagesEndOffset(documentXml: string, stylesXml: string): number {
   const paragraphs = scanHeadingParagraphs(documentXml, stylesXml);
-  const end = titlePagesEnd(paragraphs.map((p) => ({ index: p.index, text: p.text, ...p.front })));
+  const sectionEnds = new Set(paragraphs.filter((p) => p.endsSection).map((p) => p.index));
+  const end = titlePagesEnd(paragraphs.map((p) => ({ index: p.index, text: p.text, ...p.front })), sectionEnds);
   return paragraphs[end - 1]?.start ?? 0;
 }
 const coverOf = (paragraphs: readonly HeadingScan[]): Set<number> =>

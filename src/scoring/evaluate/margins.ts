@@ -32,6 +32,11 @@ function neobicneMargine(sections: readonly SectionMeasurement[]): string[] {
   }));
 }
 
+const hasCoverMargins = (margins: SectionMeasurement['margins'], cover: Margins): boolean => sides.every((side) => {
+  const actual = margins?.[side];
+  return actual != null && Math.abs(measuredTwips(actual) - targetTwips(cover[side])) <= 1;
+});
+
 export function evaluateMargins(sections: readonly SectionMeasurement[], profile: MarginProfile, strict: number) {
   const title = 'Margine dokumenta';
   const measured = sections.filter((s) => s?.margins).length;
@@ -81,26 +86,26 @@ export function evaluateMargins(sections: readonly SectionMeasurement[], profile
   const cover = profile.coverMarginsCm;
   // Popravak smije u tijelo samo kad je naslovnica pouzdano u drugom odjeljku; odjeljke s naslovnim stranicama ne dira (`patchMargins`).
   const separated = sections.length > 1 && (!!sections[0].titlePages || (firstEnd != null && firstEnd > 0 && firstEnd <= TITLE_PAGE_MAX_PARAGRAPHS));
-  let repairable = false;
+  let repairable = false, maybeTitlePage = false;
   const incomplete = sections.some((s) => sides.some((side) => !Number.isFinite(s.margins?.[side])));
   sections.forEach(({ margins }, i) => {
     if (!margins) return;
     const isCover = i === 0 && shortFirst;
     const titled = i < sections.length - 1 && sections[i].titlePages === true;
     // Puni bodovi samo za zasebne, izmjerene naslovne stranice sa službenim marginama.
-    if ((titled || (isCover && firstEnd != null && firstEnd > 0)) && cover && sides.every((side) => {
-      const actual = margins[side];
-      return actual != null && Math.abs(measuredTwips(actual) - targetTwips(cover[side])) <= 1;
-    })) return;
+    if ((titled || (isCover && firstEnd != null && firstEnd > 0)) && cover && hasCoverMargins(margins, cover)) return;
     for (const side of sides) {
       const got = margins[side];
       if (got == null || !Number.isFinite(got)) continue;
       if (!fits(got, profile.margins[side])) {
         if (separated && i > 0 && !sections[i].titlePages) repairable = true;
+        // Neprepoznat srednji odjeljak s točnim marginama naslovnice možda je naslovna stranica: popravak bi ga prepisao.
+        if (cover && i > 0 && i < sections.length - 1 && !sections[i].titlePages && hasCoverMargins(margins, cover)) maybeTitlePage = true;
         (isCover ? coverBad : bad).push(`${i + 1}. sekcija: ${MARGIN_SIDE_LABEL[side]} ${hrNumber(got, 2)} cm`);
       }
     }
   });
+  if (maybeTitlePage) repairable = false;
   if (incomplete && !bad.length && !coverBad.length) {
     return { check: unmeasurableCheck('formatting', title,
       'U barem jednoj sekciji nisu očitana sva četiri ruba stranice pa nije moguće potvrditi margine.'), issues };

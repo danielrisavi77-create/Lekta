@@ -211,6 +211,47 @@ describe('doktorske naslovne stranice s marginama 3,0 cm', () => {
     expect(await repair([...hr, end(3)], 2, { id: 'grf-doktorski' })).toMatchObject({ offered: 1, card: 'auto', sides: [2.5, 2.5], after: 'pass 6/6' });
   });
 
+  it('prazni redci na početku tijela ne pripadaju naslovnici', async () => {
+    const good = { offered: 1, card: 'auto', auto: true, sides: [3, 2.5], after: 'pass 6/6' };
+    const blank = { text: '' };
+    const short = [...lines('Fakultet političkih znanosti', 'Ana Anić', 'Odaziv na izbore'), end(3, 'Zagreb, 2026.')];
+    expect(await repair([...hr, end(3), blank], 2)).toMatchObject(good);
+    expect(await repair([...hr.slice(0, 5), end(3, 'Zagreb, 2026.'), blank, blank, blank], 2)).toMatchObject(good);
+    expect(await repair([...short, blank], 2)).toMatchObject(good);
+    expect(await repair([...short, blank, blank, blank], 2)).toMatchObject(good);
+    // Prazan redak prije prijeloma odjeljka i dalje pripada naslovnici.
+    expect(await repair([...hr, BREAK, blank, end(3), blank], 2)).toMatchObject(good);
+    const at = [...hr, blank, blank, blank, ...body].map((p, i) => ({ index: i + 1, text: p.text, align: p.jc ?? null, pageEnd: i === 7 }));
+    const observe = (m: typeof pages) => [m.titlePagesEnd(at), m.titlePagesEnd(at, new Set([8])), m.titlePagesEnd(at, new Set([6]))];
+    expect(observe(pages)).toEqual([9, 8, 6]);
+    expect(await withMutants([{ relative: 'src/analysis/inner-title-page.ts', mutate: (s) => once(s, ' && !sectionEnds.has(end)', '') }], observe)).toEqual([9, 9, 9]);
+  });
+
+  it('neprepoznata stranica s marginama naslovnice ide na ručni pregled, ne pod popravak', async () => {
+    const manual = { offered: 0, card: 'manual', auto: false };
+    // Engleska naslovnica bez mjesta i vrste rada.
+    const enShort = lines('Faculty of Political Science', 'Ana Anić', 'Electoral turnout', 'Mentor: Iva Ivić');
+    expect(await repair([...hr, end(3), ...enShort, end(3)], 2)).toMatchObject(manual);
+    // Kratke korice bez ustanove, pa hrvatska i engleska naslovnica u vlastitim odjeljcima.
+    const korice = [...lines('Ana Anić', 'Odaziv na izbore', 'DOKTORSKI RAD'), end(3, 'Zagreb, 2026.')];
+    expect(await repair([...korice, ...hr, end(3), ...en, end(3)], 2)).toMatchObject(manual);
+    // Srednji odjeljak s drugim krivim marginama popravlja se kao i tijelo.
+    expect(await repair([...hr, end(3), { text: 'Sažetak' }, { text: 'Tekst sažetka.' }, end(2)], 2)).toMatchObject({ offered: 1, card: 'auto', sides: [3, 2.5, 2.5], after: 'pass 6/6' });
+
+    const section = (cm: number, paragraphIndex: number, titlePages?: true) => ({ margins: all(cm), paragraphIndex, ...(titlePages ? { titlePages } : {}) }) as any;
+    const flags = (evaluate: typeof evaluateMargins) => [[section(3, 7, true), section(3, 12), section(2, 90)], [section(3, 7, true), section(3, 90)], [section(3, 7, true), section(3, 14, true), section(2, 90)]]
+      .map((s) => evaluate(s, { margins: all(2.5), coverMarginsCm: all(3) }, 0.05).check.coverOnly === true);
+    expect(flags(evaluateMargins)).toEqual([true, false, false]);
+    const flag = (from: string, to: string) => withMutants([{ relative: 'src/scoring/evaluate/margins.ts', mutate: (s) => once(s, from, to) }], (m) => flags(m.evaluateMargins));
+    expect(await flag('maybeTitlePage = true;', '')).toEqual([false, false, false]);
+    expect(await flag('i > 0 && i < sections.length - 1 && !sections[i].titlePages && has', 'i > 0 && !sections[i].titlePages && has')).toEqual([true, true, false]);
+    // Ni prikaz neprekršenih stavki ne smije ponuditi takav zahvat.
+    const file = buildDocxFile({ paragraphs: [...hr, end(3), ...enShort, end(3), ...body], marginsCm: all(2) } as DocSpec, 'rad.docx');
+    const result: any = await analyzeFixture(file, { profileId: ID });
+    const offered = buildAllRepairableItems({ result, profile: resolveProfile(ID), entries: repairEntriesFor(ID), titleTemplate: null, includeNonViolated: true });
+    expect(offered.some((i) => i.fixerId === 'margins-fixer')).toBe(false);
+  });
+
   it('mutacije popravka diraju naslovne stranice ili skrivaju ručni nalaz', async () => {
     const zip = await readZip(new Uint8Array(await buildDocxFile({ paragraphs: [...hr, end(3), ...en, end(3), ...body], marginsCm: all(2) } as DocSpec, 'r.docx').arrayBuffer()));
     const part = (name: string) => new TextDecoder().decode(zip.find((p) => p.name === name)?.data);

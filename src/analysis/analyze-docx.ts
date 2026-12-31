@@ -383,7 +383,7 @@ async function analyzeDocxInternal(file: File,profile: any,settings: any,onProgr
  // rezultat preuzima na ISTOJ poziciji (redoslijed checks/issues je ugovor goldena i
  // categoryTotals). Ekvivalenciju i cistocu cuva tests/evaluate-formatting.test.ts.
  const paragraphSpacingM=measureZeroParagraphSpacing(paragraphs),footnoteParagraphSpacingM=measureZeroParagraphSpacing(footnotes.flatMap(f=>f.paragraphs.map(p=>({...p,noteId:f.id}))),(p: any)=>noteParagraphs.get(p.noteId)??[]);
- if(profile.coverMarginsCm){const _end=titlePagesEnd(paragraphs);let _from=0;for(const s of sections){if(_from<_end)s.titlePages=s.paragraphIndex!=null&&s.paragraphIndex<=_end?true:'partial';_from=s.paragraphIndex??Infinity}}
+ if(profile.coverMarginsCm){const _end=titlePagesEnd(paragraphs,new Set(sections.map((s: any)=>s.paragraphIndex)));let _from=0;for(const s of sections){if(_from<_end)s.titlePages=s.paragraphIndex!=null&&s.paragraphIndex<=_end?true:'partial';_from=s.paragraphIndex??Infinity}}
  const _formattingMeasurements={body:{font:dominantFont,size:dominantSize,spacing:dominantSpacing,align:dominantAlign},footnotes:{count:footnotes.length,endnoteCount,dominants:{font:dominantFootnoteFont,size:dominantFootnoteSize,spacing:dominantFootnoteSpacing,align:dominantFootnoteAlign},markers:footnoteMarkers},sections,paragraphSpacing:paragraphSpacingM,footnoteParagraphSpacing:footnoteParagraphSpacingM};
  const _fmtOut=evaluateFormatting(_formattingMeasurements,profile,strict);
  for(const c of _fmtOut.checks)checks.push(c);
