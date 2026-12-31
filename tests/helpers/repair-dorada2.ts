@@ -16,7 +16,7 @@ import { buildAllRepairableItems } from '../../src/ui/repair-item-assembly';
 import { confirmedRepairRequests } from './confirmed-repair-requests';
 import { ensureRepairMapHeavy, repairEntriesFor } from '../../src/profiles/profile-runtime-maps';
 import { extractBodyParagraphs } from '../../src/analysis/typography-structure';
-import { readZip } from '../../src/repair/zip-codec';
+import { readZip, writeZip } from '../../src/repair/zip-codec';
 import type { FixerRequest } from '../../src/repair/apply-fixers';
 import type { DocxXmlParts, FixerOutput } from '../../src/repair/fixers';
 import type { BibliographyRepairParams } from '../../src/repair/bibliography-repair-fixer';
@@ -204,7 +204,15 @@ export function floatingLayoutProblems(fixers: FloatingFixers): string[] {
 
 /** Stvarni dokument iz izvjestaja: odlomci od prvog plutajuceg okvira do kraja ostaju na broju. */
 export async function vubFloatingProblems(applyFixers: ApplyFixers): Promise<string[]> {
-  const bytes = new Uint8Array(readFileSync(join(ROOT, 'data/sources/vub/vub-tehnicki-upute-zavrsni.docx')));
+  // Vlastiti nizovi ovog dokumenta izvan zone okvira stoje ispred naslova, pa ih cuva i zastita rucnog
+  // prijeloma. Da test i dalje dokazuje da fixer ovdje radi, na pocetak ide izmisljena stranica s viskom.
+  const entries = await readZip(new Uint8Array(readFileSync(join(ROOT, 'data/sources/vub/vub-tehnicki-upute-zavrsni.docx'))));
+  const extra = '<w:p><w:pPr><w:pStyle w:val="Heading1"/></w:pPr><w:r><w:t>Umetnuti naslov</w:t></w:r></w:p>'
+    + '<w:p><w:r><w:t>Prva umetnuta rečenica.</w:t></w:r></w:p><w:p/><w:p/><w:p/>'
+    + '<w:p><w:r><w:t>Druga umetnuta rečenica.</w:t></w:r></w:p><w:p><w:r><w:br w:type="page"/></w:r></w:p>';
+  const bytes = await writeZip(entries.map((e) => (e.name !== 'word/document.xml' ? e : {
+    name: e.name, data: new TextEncoder().encode(new TextDecoder().decode(e.data).replace(/<w:body\b[^>]*>/, (m) => m + extra)),
+  })));
   const out = await applyFixers(bytes, [
     { fixerId: 'line-spacing-fixer', ruleId: 'vub-zavrsni-tehnicki--line-spacing', params: { multiplier: 1.5, deep: true } },
     { fixerId: 'empty-paragraph-fixer', ruleId: 'empty-paragraphs-universal', params: {} },

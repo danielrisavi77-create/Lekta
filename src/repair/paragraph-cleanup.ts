@@ -43,12 +43,17 @@
 // Kad niz kvalificira (duljina >= 2), PRVI odlomak u nizu prezivljava netaknut, a
 // preostali se brisu; usamljen kvalificirajuci odlomak (duljina niza 1) se NIKAD ne
 // dira. Sve izvan obrisanih raspona ostaje bajt-identicno.
+//
+// Iznimka (2026-12-31, izmjereno na stvarnim FPZG radovima): niz kojim je student rucno gurnuo dio na
+// novu stranicu, i svaki niz prije njega do prethodnog tvrdog prijeloma, ostaje netaknut. Vidi
+// `manualPagePushRanges`.
 
 // Nastavak `.ts` je OBAVEZAN: ovaj modul kroz `apply-fixers` ulazi u Edge funkciju `repair-docx`,
 // a Deno uvoz bez nastavka odbija. `tsc` to ne vidi (`include: ["src"]` ne pokriva `supabase/`), pa
 // bi bez `npm run check:edge` greska izasla tek na deployu.
 import { resolveBodyParagraphStyleId } from './xml-patch.ts';
 import { floatingLayoutRanges } from './floating-layout-zone.ts';
+import { styleFrontResolver } from './fixed-box-guard.ts';
 
 export interface ParagraphCleanupResult {
   xml: string;
@@ -172,25 +177,130 @@ function hasVisibleText(paragraph: string): boolean {
   return false;
 }
 
-/** Spoji sav vidljiv tekst odlomka (svi w:t, i kad je naslov razbijen na vise runova). */
+/** Spoji sav vidljiv tekst odlomka (svi w:t, i kad je naslov razbijen na vise runova); tabulator je razmak. */
 function paragraphVisibleText(paragraph: string): string {
   let text = '';
-  for (const t of paragraph.matchAll(/<w:t\b[^>]*>([\s\S]*?)<\/w:t>/g)) text += t[1];
+  for (const t of paragraph.matchAll(/<w:tab\b[^>]*\/>|<w:t\b[^>]*>([\s\S]*?)<\/w:t>/g)) text += t[1] ?? ' ';
   return text;
 }
 
-// Naslov kojim pocinju PRILOZI (dodaci): "Prilog", "Prilozi", "Prilog 1", "Dodatak", "Privitak",
-// "Appendix"... Anticipira i uppercase ("PRILOZI") jer regex ne pazi na velicinu slova.
-const APPENDIX_HEADING_RE = /^\s*(?:prilo(?:g|zi|ga)|dodat(?:ak|ci|aka)|privit(?:ak|ci)|privici|appendix|appendices)\b/i;
+// Naslov kojim pocinje dio rada ("Uvod", "LITERATURA", "Prilog 1", "2. Razrada"), i kad nije stiliziran.
+// Natpis ("Tablica 3.") je tu jer studenti Enterom guraju i tablicu zajedno s natpisom na novu stranicu.
+const PART_HEADING_RE =
+  /^\s*(?:\d{1,2}[.)]\s*\p{L}|\d{1,2}(?:\.\d{1,2})+[.)]?\s*\p{L}|(?:uvod|zaklju[cč]ak|sa[zž]etak|summary|abstract|sadr[zž]aj|klju[cč]ne rije[cč]i|keywords|literatura|bibliografija|reference|references|izvori|popis|izjava|zahvala|prilo(?:g|zi|ga)|dodat(?:ak|ci|aka)|privit(?:ak|ci)|privici|appendix|appendices)(?!\p{L})|(?:tablica|slika|grafikon|graf|shema)\s+\p{L}?\d)/iu;
+const PART_HEADING_MAX_CHARS = 120;
+/** "2 Razrada": broj bez tocke vrijedi samo uz veliko slovo i kratak redak bez zavrsnog znaka ("5 ispitanika..." nije naslov). */
+const BARE_NUMBER_HEADING_RE = /^\d{1,2}\s+\p{Lu}.*[^.,;:!?]$/u;
+const SHORT_LINE_MAX_CHARS = 60;
+
+/** Kratak redak pisan samo velikim slovima ("METODOLOGIJA RADA"). */
+function isShortAllCaps(text: string): boolean {
+  const plain = text.replace(/&#?\w+;/g, ' ');
+  return text.length <= SHORT_LINE_MAX_CHARS && /\p{L}{3}/u.test(plain) && !/\p{Ll}/u.test(plain);
+}
+
+/** Od ove duljine niz vise nije razmak medju odlomcima, nego guranje prema dnu stranice. */
+const MANUAL_PUSH_MIN_LENGTH = 6;
+
+const PAGE_BREAK_RE = /<w:br\b[^>]*w:type="page"/;
+// Sadrzaj koji se vidi iako nema `w:t`: takav odlomak nije praznina.
+const VISIBLE_OBJECT_RE = /<w:(?:drawing|pict|object|sym)\b|<mc:AlternateContent\b|<m:oMath/;
+
+/** Dio odlomka ispred prvog vidljivog teksta (cijeli odlomak kad teksta nema). */
+function beforeVisibleText(paragraph: string): string {
+  const text = paragraph.search(/<w:t(?:\s[^>]*[^/>])?>\s*[^<\s]/);
+  return text === -1 ? paragraph : paragraph.slice(0, text);
+}
+
+type StyleBreak = (styleId: string | null) => boolean;
+
+/** Pocinje li odlomak novu stranicu svojstvom: izravni zapis (i ugasen, `w:val="0"`) nadjacava stil i njegov `w:basedOn`. */
+function hasPageBreakBefore(paragraph: string, styleBreak: StyleBreak): boolean {
+  const pPr = (paragraph.match(/<w:pPr\b[^>]*>[\s\S]*?<\/w:pPr>/)?.[0] ?? '').replace(/<w:pPrChange\b[\s\S]*$/, '');
+  const direct = pPr.match(/<w:pageBreakBefore\b[^>]*>/)?.[0];
+  if (direct) return !/w:val="(?:0|false|off)"/.test(direct);
+  return styleBreak(pPr.match(/<w:pStyle\b[^>]*w:val="([^"]*)"/)?.[1] ?? null);
+}
+
+/** Zavrsava li odlomak odjeljak iza kojeg sljedeci pocinje na novoj stranici (tip nosi SLJEDECI sectPr). */
+function endsPagedSection(documentXml: string, end: number, paragraph: string): boolean {
+  if (!hasNestedSectPr(paragraph)) return false;
+  const next = documentXml.slice(end).match(/<w:sectPr\b[\s\S]*?<\/w:sectPr>/);
+  return !next || !/<w:type\b[^>]*w:val="(?:continuous|nextColumn)"/.test(next[0]);
+}
+
+/** Jesu li svi runovi s vidljivim tekstom izravno podebljani (naslov bez stila naslova). */
+function isAllBold(paragraph: string): boolean {
+  const runs = (paragraph.match(/<w:r(?:\s[^>]*)?>[\s\S]*?<\/w:r>/g) ?? []).filter(hasVisibleText);
+  return runs.length > 0 && runs.every((r) => /<w:b(?:\s[^>]*)?\/>/.test(r) && !/<w:b\s[^>]*w:val="(?:0|false|off)"/.test(r));
+}
 
 /**
- * Pocinje li odlomak sekciju priloga. Koristi se da se prazni odlomci NEPOSREDNO PRIJE naslova
- * priloga ne kolabiraju: autori cesto priloge guraju na novu stranicu nizom Enter-a (a ne pravim
- * prijelomom stranice); kolabiranje bi ih povuklo odmah iza literature. Cuvamo autorov razmak, bez
- * izmisljanja prijeloma. (Pravi prijelom stranice je ionako vec zasticen preko FORBIDDEN_CONTENT.)
+ * Izgleda li odlomak kao pocetak dijela ili redak naslovnice: vlastiti stil, sredisnje ili desno
+ * poravnanje, sav podebljan, kratak redak velikim slovima, ili poznat naslov dijela. Namjerno siroko:
+ * lazno prepoznat pocetak znaci samo visak praznog retka, a propusten znaci dio rada na krivoj stranici.
  */
-function startsAppendixSection(paragraph: string): boolean {
-  return APPENDIX_HEADING_RE.test(paragraphVisibleText(paragraph));
+function looksLikePartStart(paragraph: string, bodyStyleId: string | null): boolean {
+  if (hasNonBodyStyle(paragraph, bodyStyleId)) return true;
+  if (/<w:jc\b[^>]*w:val="(?:center|right|end)"/.test(paragraph)) return true;
+  if (isAllBold(paragraph)) return true;
+  const text = paragraphVisibleText(paragraph).trim();
+  if (isShortAllCaps(text)) return true;
+  if (text.length <= SHORT_LINE_MAX_CHARS && BARE_NUMBER_HEADING_RE.test(text)) return true;
+  return text.length <= PART_HEADING_MAX_CHARS && PART_HEADING_RE.test(text);
+}
+
+/**
+ * Rasponi praznina koje se ne smiju kolabirati jer sluze kao RUCNI PRIJELOM STRANICE.
+ *
+ * Bez preracunavanja stranica ne zna se sigurno gdje stranica zavrsava, pa odlucuju tragovi u samom
+ * dokumentu. Praznina od bar dva odlomka je rucni prijelom kad vrijedi ijedno:
+ *   - Word je ondje pri zadnjem spremanju zabiljezio novu stranicu (`w:lastRenderedPageBreak`),
+ *   - iza nje pocinje dio rada (`looksLikePartStart`),
+ *   - duga je bar `MANUAL_PUSH_MIN_LENGTH`.
+ * Zasticeno je i sve PRIJE rucnog prijeloma, do prethodnog tvrdog prijeloma: redak obrisan ranije na
+ * istoj stranici povlaci gurnuti dio jednako kao i redak obrisan neposredno ispred njega.
+ * Praznina tik ispred tvrdog prijeloma ne gura nista (prijelom ostaje), pa se smije kolabirati.
+ */
+function manualPagePushRanges(
+  documentXml: string,
+  matches: readonly ParagraphMatch[],
+  bodyStyleId: string | null,
+  protectedRanges: Array<[number, number]>,
+  styleBreak: StyleBreak,
+): Array<[number, number]> {
+  const items = matches.map(({ start, end }) => {
+    const xml = documentXml.slice(start, end);
+    const breakBefore = hasPageBreakBefore(xml, styleBreak);
+    return {
+      xml,
+      breakBefore,
+      hardBreak: breakBefore || PAGE_BREAK_RE.test(xml) || endsPagedSection(documentXml, end, xml),
+      blank: !hasVisibleText(xml) && !VISIBLE_OBJECT_RE.test(xml) && !insideRanges(start, protectedRanges),
+    };
+  });
+  const isGap = (i: number) => i >= 0 && items[i].blank && !items[i].hardBreak;
+  const ranges: Array<[number, number]> = [];
+  let pushBelow = false;
+  for (let last = items.length - 1; last >= 0; last--) {
+    if (items[last].hardBreak) pushBelow = false;
+    if (!isGap(last)) continue;
+    let first = last;
+    while (isGap(first - 1)) first--;
+    const next = items[last + 1];
+    const length = last - first + 1;
+    if (length >= 2 && next) {
+      const lead = beforeVisibleText(next.xml);
+      const breakFollows = next.breakBefore || PAGE_BREAK_RE.test(lead) || (next.blank && next.hardBreak);
+      const wordBreak = [...items.slice(first, last + 1).map((g) => g.xml), lead].some((x) => x.includes('<w:lastRenderedPageBreak'));
+      if (!breakFollows && (wordBreak || length >= MANUAL_PUSH_MIN_LENGTH || looksLikePartStart(next.xml, bodyStyleId))) {
+        pushBelow = true;
+      }
+    }
+    if (pushBelow) ranges.push([matches[first].start, matches[last].end]);
+    last = first;
+  }
+  return ranges;
 }
 
 /**
@@ -333,6 +443,12 @@ export function stripOrphanedEmptyParagraphs(
     matches.push({ start, end, qualifies });
   }
 
+  const styleFront = stylesXml ? styleFrontResolver(stylesXml) : null;
+  const styleBreak: StyleBreak = (styleId) => styleFront?.(styleId).pageBreakBefore === true;
+  for (const [start, end] of manualPagePushRanges(documentXml, matches, bodyStyleId, protectedRanges, styleBreak)) {
+    for (const match of matches) if (match.start >= start && match.end <= end) match.qualifies = false;
+  }
+
   const toDelete = new Set<number>();
   let paragraphsRemoved = 0;
   let runsCollapsed = 0;
@@ -346,11 +462,7 @@ export function stripOrphanedEmptyParagraphs(
     let j = i;
     while (j < matches.length && matches[j].qualifies) j++;
     const runLength = j - i;
-    // Prazni odlomci neposredno prije naslova PRILOGA se ne diraju: oni "pune" stranicu da prilozi
-    // pocnu na novoj. Kolabiranje bi ih povuklo odmah iza literature (vlasnikova prijava). matches[j]
-    // je prvi ne-prazni odlomak nakon niza; ako je to naslov priloga, cijeli niz preskacemo.
-    const nextStartsAppendix = j < matches.length && startsAppendixSection(documentXml.slice(matches[j].start, matches[j].end));
-    if (runLength >= 2 && !nextStartsAppendix) {
+    if (runLength >= 2) {
       // Prvi u nizu prezivljava; ostatak se brise.
       for (let k = i + 1; k < j; k++) toDelete.add(k);
       paragraphsRemoved += runLength - 1;

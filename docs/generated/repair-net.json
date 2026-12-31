@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "note": "Mreza nad fixerima: koji je fixer zatrazen, koji je nesto promijenio, i zasto nije kad nije. Na sintetičkim ulazima test uključuje i pojedinačno odobrene zahvate. Ovo nije korisnički predodabir. Ulaz su `authored` fixture (synthetic: true), pa ovaj artefakt NE dira ljestvicu dokaza.",
   "summary": {
-    "documentCount": 25,
+    "documentCount": 26,
     "fixerCount": 12,
     "deadCount": 2,
     "dead": [
@@ -36,10 +36,10 @@
     },
     {
       "fixerId": "consistency-fixer",
-      "requested": 25,
+      "requested": 26,
       "changed": 0,
       "reasons": {
-        "no-target": 25
+        "no-target": 26
       },
       "deadOn": [
         "adu--seminar--diplomski--neuredan.docx",
@@ -53,6 +53,7 @@
         "effectus--seminar--diplomski--neuredan.docx",
         "effectus--seminar--diplomski--uskladjen.docx",
         "effectus--seminar--diplomski--word.docx",
+        "fer--seminar--diplomski--praznine-u-tijelu.docx",
         "ffzg--graduate--diplomski--neuredan.docx",
         "ffzg--graduate--diplomski--uskladjen.docx",
         "ffzg--graduate--diplomski--word.docx",
@@ -71,10 +72,18 @@
     },
     {
       "fixerId": "empty-paragraph-fixer",
-      "requested": 5,
-      "changed": 5,
-      "reasons": {},
-      "deadOn": []
+      "requested": 6,
+      "changed": 1,
+      "reasons": {
+        "no-target": 5
+      },
+      "deadOn": [
+        "adu--seminar--diplomski--neuredan.docx",
+        "apuri--final--prijediplomski--neuredan.docx",
+        "effectus--seminar--diplomski--neuredan.docx",
+        "fsb--article--diplomski--neuredan.docx",
+        "fzsri--final--prijediplomski--neuredan.docx"
+      ]
     },
     {
       "fixerId": "field-integrity-fixer",
@@ -96,10 +105,10 @@
     },
     {
       "fixerId": "final-document-inspector-fixer",
-      "requested": 25,
+      "requested": 26,
       "changed": 4,
       "reasons": {
-        "no-target": 21
+        "no-target": 22
       },
       "deadOn": [
         "adu--seminar--diplomski--neuredan.docx",
@@ -112,6 +121,7 @@
         "arh--doctoral--poslijediplomski--uskladjen.docx",
         "effectus--seminar--diplomski--neuredan.docx",
         "effectus--seminar--diplomski--uskladjen.docx",
+        "fer--seminar--diplomski--praznine-u-tijelu.docx",
         "ffzg--graduate--diplomski--neuredan.docx",
         "ffzg--graduate--diplomski--uskladjen.docx",
         "fpzg--final--prijediplomski--bez-kljucnih.docx",
@@ -202,13 +212,16 @@
         "link-doi-fixer"
       ],
       "promijenili": [
-        "empty-paragraph-fixer",
         "field-integrity-fixer",
         "link-doi-fixer"
       ],
       "bezUcinka": [
         {
           "fixerId": "consistency-fixer",
+          "reason": "no-target"
+        },
+        {
+          "fixerId": "empty-paragraph-fixer",
           "reason": "no-target"
         },
         {
@@ -349,7 +362,6 @@
         "margins-fixer"
       ],
       "promijenili": [
-        "empty-paragraph-fixer",
         "field-integrity-fixer",
         "footnote-typography-fixer",
         "link-doi-fixer",
@@ -358,6 +370,10 @@
       "bezUcinka": [
         {
           "fixerId": "consistency-fixer",
+          "reason": "no-target"
+        },
+        {
+          "fixerId": "empty-paragraph-fixer",
           "reason": "no-target"
         },
         {
@@ -503,13 +519,16 @@
         "margins-fixer"
       ],
       "promijenili": [
-        "empty-paragraph-fixer",
         "link-doi-fixer",
         "margins-fixer"
       ],
       "bezUcinka": [
         {
           "fixerId": "consistency-fixer",
+          "reason": "no-target"
+        },
+        {
+          "fixerId": "empty-paragraph-fixer",
           "reason": "no-target"
         },
         {
@@ -603,6 +622,33 @@
       "nerijeseno": [
         "structure.sections.profile"
       ],
+      "regresije": [],
+      "integrityFailure": null
+    },
+    {
+      "dokument": "fer--seminar--diplomski--praznine-u-tijelu.docx",
+      "profileId": "fer-seminarski",
+      "paloPrije": [],
+      "zatrazeno": [
+        "consistency-fixer",
+        "empty-paragraph-fixer",
+        "final-document-inspector-fixer"
+      ],
+      "promijenili": [
+        "empty-paragraph-fixer"
+      ],
+      "bezUcinka": [
+        {
+          "fixerId": "consistency-fixer",
+          "reason": "no-target"
+        },
+        {
+          "fixerId": "final-document-inspector-fixer",
+          "reason": "no-target"
+        }
+      ],
+      "rijeseno": [],
+      "nerijeseno": [],
       "regresije": [],
       "integrityFailure": null
     },
@@ -1004,12 +1050,15 @@
         "link-doi-fixer"
       ],
       "promijenili": [
-        "empty-paragraph-fixer",
         "link-doi-fixer"
       ],
       "bezUcinka": [
         {
           "fixerId": "consistency-fixer",
+          "reason": "no-target"
+        },
+        {
+          "fixerId": "empty-paragraph-fixer",
           "reason": "no-target"
         },
         {
@@ -1075,13 +1124,16 @@
         "margins-fixer"
       ],
       "promijenili": [
-        "empty-paragraph-fixer",
         "link-doi-fixer",
         "margins-fixer"
       ],
       "bezUcinka": [
         {
           "fixerId": "consistency-fixer",
+          "reason": "no-target"
+        },
+        {
+          "fixerId": "empty-paragraph-fixer",
           "reason": "no-target"
         },
         {
@@ -1165,7 +1217,7 @@
       "integrityFailure": null
     }
   ],
-  "generatedAt": "2026-12-31T20:34:50.257Z",
-  "generatedFromCommit": "75f2028bebf5ca969fb6a6e1fd05ffd7cc2b2171",
+  "generatedAt": "2026-12-31T21:02:30.506Z",
+  "generatedFromCommit": "5a259cd7423efa894da930f128b432f235532f2f",
   "generator": "npm run repair-net -- --write"
 }

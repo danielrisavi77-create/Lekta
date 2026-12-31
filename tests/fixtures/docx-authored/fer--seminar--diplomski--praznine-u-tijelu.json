@@ -1,0 +1,42 @@
+{
+  "profileId": "fer-seminarski",
+  "synthetic": true,
+  "track": "authored",
+  "row": {
+    "id": "fer--seminar--diplomski",
+    "unitId": "fer",
+    "workType": "seminar",
+    "level": "diplomski",
+    "program": "Diplomski studiji Fakulteta elektrotehnike i racunarstva",
+    "variant": null,
+    "fallbackFamily": null,
+    "titlePageTemplateId": "fer-graduate"
+  },
+  "prose": {
+    "id": "fer--seminar--diplomski--praznine-u-tijelu",
+    "words": 103,
+    "authoring": {
+      "method": "SINTETSKI TESTNI ULAZ za Lektu, nije studentski rad. Tekst, imena i izvori su izmišljeni; prekratak je za shemu proze i služi samo mjerenju praznih odlomaka između odlomaka tijela.",
+      "tool": "scripts/corpus-gen/generate-praznine.mts",
+      "date": "2026-12-31"
+    }
+  },
+  "provenance": {
+    "tool": "libreoffice",
+    "toolPath": "/usr/bin/soffice",
+    "os": "linux x64",
+    "command": "npx vite-node scripts/corpus-gen/generate-praznine.mts",
+    "generatedAt": "2026-12-31T18:22:24.710Z"
+  },
+  "mutations": {},
+  "shapes": {
+    "claimed": [
+      "zip/bit3",
+      "zip/deflate",
+      "stil/tijelo-nije-normal",
+      "tekst/naslovnica-natpis",
+      "proizvodjac/libreoffice"
+    ]
+  },
+  "toolLimitations": []
+}
