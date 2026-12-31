@@ -18,12 +18,21 @@ export interface ImportModules {
   addPart: (docx: Uint8Array, name: string, content: string) => Promise<Uint8Array>;
 }
 
-const MODULES: ImportModules = {
+export const IMPORT_MODULES: ImportModules = {
   odt: async () => (await import('./odt/index.ts')).odtToDocx,
   pdf: async () => (await import('./pdf/pdf-uvoz-client')).pdfToDocxUPozadini,
   addPart: async (docx, name, content) => {
     const { readZip, writeZip } = await import('../repair/zip-codec.ts');
-    return writeZip([...(await readZip(docx)), { name, data: new TextEncoder().encode(content) }]);
+    // Dio bez vrste sadrzaja ili relacije Word prijavljuje kao ostecen dokument.
+    const insert: Record<string, [string, string]> = {
+      '[Content_Types].xml': ['<Override ', `<Override PartName="/${name}" ContentType="application/json"/>`],
+      '_rels/.rels': ['</Relationships>', `<Relationship Id="rIdLektaUvoz" Type="urn:lekta:uvoz" Target="${name}"/>`],
+    };
+    const entries = (await readZip(docx)).map((entry) => {
+      const [before, xml] = insert[entry.name] ?? [];
+      return before ? { name: entry.name, data: new TextEncoder().encode(new TextDecoder().decode(entry.data).replace(before, () => xml + before)) } : entry;
+    });
+    return writeZip([...entries, { name, data: new TextEncoder().encode(content) }]);
   },
 };
 
@@ -37,7 +46,7 @@ async function loaded<T>(load: () => Promise<T>): Promise<T> {
 
 const stem = (name: string): string => name.replace(/\.[^.]+$/, '');
 
-export async function prepareUpload(file: File, modules: ImportModules = MODULES): Promise<PreparedUpload> {
+export async function prepareUpload(file: File, modules: ImportModules = IMPORT_MODULES): Promise<PreparedUpload> {
   const kind = uploadKind(file.name);
   if (kind === 'docx') return { file, warnings: [] };
   if (kind === 'unsupported') throw new DocumentImportError(unsupportedUploadMessage(file.name));
@@ -47,7 +56,7 @@ export async function prepareUpload(file: File, modules: ImportModules = MODULES
     return { file: new File([docxBytes as Uint8Array<ArrayBuffer>], `${stem(file.name)}.docx`, { type: DOCX_MIME }), warnings };
   }
   const read = await (await loaded(modules.pdf))(file);
-  const source: ImportSource = { version: 1, kind: 'pdf', producer: read.producer, pages: read.pages, unmeasurable: [...read.unmeasurable], warnings: read.warnings };
+  const source: ImportSource = { version: 1, kind: 'pdf', producer: read.producer, pages: read.pages, unmeasurable: [...read.unmeasurable], warnings: read.warnings, downloadable: true };
   const marked = await modules.addPart(read.docxBytes, IMPORT_SOURCE_PART, JSON.stringify(source));
   return { file: new File([marked as Uint8Array<ArrayBuffer>], `${stem(file.name)} (iz PDF-a).docx`, { type: DOCX_MIME }), warnings: read.warnings };
 }

@@ -67,6 +67,15 @@ export function uvozBezPopravka(r: { details?: { importSource?: ImportSource | n
 }
 
 /**
+ * Preuzimanje .docx-a nastalog iz PDF-a: bas datoteka iz sesije, bez ponovne pretvorbe. `undefined` znaci
+ * da se radnja ne nudi (rad nije iz PDF-a, datoteke nema u memoriji ili paket nije oznacen kao valjan).
+ */
+export function uvozZaPreuzimanje(r: { details?: { importSource?: ImportSource | null } | null } | null | undefined, file: File | null, spremi: (sadrzaj: File, vrsta: string, ime: string) => void): (() => void) | undefined {
+  if (!file || r?.details?.importSource?.downloadable !== true) return undefined;
+  return () => spremi(file, file.type, file.name);
+}
+
+/**
  * Smije li se popravak UOPCE ponuditi za ovaj dokument. Vraca `true` kad smije.
  *
  * Popravak ima uze granice od analize (cita CIJELI paket, analiza samo XML dijelove koje treba),
