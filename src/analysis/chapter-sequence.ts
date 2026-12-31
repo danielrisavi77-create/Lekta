@@ -1,11 +1,51 @@
 import type { HeadingCandidate } from './heading-structure';
+import { brokenTocRows } from '../repair/non-heading-lines';
+import { matchPageTail } from '../repair/page-tail';
 
 type Row = {text:string; index?:number; headingLevel?:number|null; cell?:unknown; numbered?:boolean; decimalRoot?:boolean; runs?:Array<{bold?:boolean}>};
 const prefix = /^(\d{1,2}(?:\.\d{1,2})*)(\.?)\s+\p{Lu}/u;
 
+/** Redak rucno pisanog sadrzaja ("1. Uvod ........ 3" ili tabulator i broj stranice) nije naslov. */
+export const TOC_LINE = /(?:\.{3,}|\u2026|\t)\s*(?:\d{1,4}|[ivxlc]+)\s*$/i;
+const APPENDIX = /^(?:prilog|privitak|appendix)\s+[\dA-Z]+[.:-]?\s+/i;
+const QUESTIONNAIRE = /\b(?:upitnik|anketa|questionnaire|survey)\b/i;
+const QUESTION_NUMBER = /^\d+[.)]\s+/;
+const NUMBERED_QUESTION = /^\d+[.)]\s+.+\?$/;
+/** Ponudeni odgovor "150 – 300 km": raspon brojeva, ne broj poglavlja. */
+const ANSWER_RANGE = /^\d[\d.,]*\s*[-\u2013]\s*\d/;
+const titleKey = (text: string) => text.toLowerCase().replace(/[^\p{L}\d]+/gu,' ').trim();
+
+/**
+ * Broj pitanja u upitniku nije broj poglavlja; hijerarhijski naslov ("2.1. Upute") ostaje. Upitnik
+ * otvara prilog ili Heading 1 s tim imenom, a zatvara sljedeci takav odlomak. Zato popravak ne smije
+ * pitanje upisati kao Heading 1: ostala pitanja bi ponovna analiza prijavila kao naslove.
+ */
+function questionnaireRows(rows: readonly Row[]): Set<number> {
+  const out = new Set<number>();
+  const texts = rows.map(r=>r.text.trim());
+  const tocRows = brokenTocRows(rows);
+  const lastAt = new Map(texts.map((t,i)=>[titleKey(t),i]));
+  const lastItem = texts.reduce((last,t,i)=>QUESTION_NUMBER.test(t) ? i : last,-1);
+  let open = false;
+  for (const [i,t] of texts.entries()) {
+    if (TOC_LINE.test(t) || tocRows.has(i)) continue;
+    const heading = rows[i].headingLevel === 1;
+    if (heading || APPENDIX.test(t)) {
+      // Redak sadrzaja "Prilog 1. Anketni upitnik 45" ima istoimeni prilog s pitanjima kasnije u radu;
+      // popis priloga na kraju rada nema pitanja iza sebe.
+      const same = lastAt.get(titleKey(matchPageTail(t)?.[1] ?? t)) ?? i;
+      const listed = !heading && same > i && same < lastItem;
+      open = !listed && QUESTIONNAIRE.test(t);
+    }
+    const paired = NUMBERED_QUESTION.test(t) && [texts[i-1],texts[i+1]].some(q=>q && NUMBERED_QUESTION.test(q));
+    if (paired || (open && (QUESTION_NUMBER.test(t) || ANSWER_RANGE.test(t)))) out.add(rows[i].index ?? i+1);
+  }
+  return out;
+}
+
 // Isti odlomak ne smije biti izuzet iz nalaza, a predodabran za stil naslova.
 export function nonChapterRows(rows: readonly Row[], kind?:string) {
-  const skip = new Set<number>();
+  const skip = questionnaireRows(rows);
   const texts = rows.map(r=>r.text.trim());
   let references = false;
   let questions = false;
