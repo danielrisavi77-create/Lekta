@@ -3,7 +3,7 @@
 // L4 (DAN-1627): generirani `docs/STANJE.md`, jedna stranica s brojkama koje vlasnik i Ductura
 // citaju bez pokretanja aplikacije: verzija, profili, provjere, fixeri i gate koji pusta izdanje.
 //
-// DETERMINIZAM. U datoteku ne ide ni datum ni commit: test `tests/stanje.test.ts` regenerira je u
+// DETERMINIZAM. U datoteku ne ide ni datum ni commit: test `tests/release-tag.test.ts` regenerira je u
 // memoriji i trazi bit-identicnost s commitanom, pa bi svaki vremenski pecat obarao provjeru na
 // svakom commitu. Koji je commit i kada prosao gate pise na oznaci izdanja (git tag `vX.Y.Z`,
 // `.github/workflows/release-tag.yml`), ne ovdje.
