@@ -2685,7 +2685,7 @@ function listParagraphStyleId(styles: string): string {
  * pratiti. Mora nositi više teksta od zadanog stila: uz tijelo u zadanom stilu ovo je citat, kod ili
  * drugi istaknuti blok. Naziv, razina, popis, uvlaka i poravnanje se provjeravaju kroz nasljeđe.
  */
-export function proseStyleId(xml: string, styles: string): string | null {
+function proseStyleId(xml: string, styles: string): string | null {
   const id = resolveBodyParagraphStyleId(xml, styles, true);
   if (!id || id === listParagraphStyleId(styles)) return null;
   const defaultId = resolveDefaultParagraphStyleId(styles);
