@@ -66,6 +66,10 @@ export class PdfUvozGreska extends Error {
 /** Pravokutnik u tockama, y raste prema dolje. */
 export interface Okvir { x0: number; y0: number; x1: number; y1: number }
 
+/** Stranica s manje znakova nosi samo sliku (skeniran prilog), a s vise je velika slika podloga teksta. */
+export const NAJVISE_ZNAKOVA_UZ_SLIKU = 40;
+export const prekoStranice = (o: Okvir, s: { w: number; h: number }): boolean => o.x1 - o.x0 > 0.85 * s.w && o.y1 - o.y0 > 0.85 * s.h;
+
 /** Jedan znak na stranici; `y` je osnovica. */
 export interface Znak {
   c: string;
@@ -84,11 +88,19 @@ export interface Znak {
   h: number;
 }
 
+/** Slika na stranici. Bez `medij` njezini bajtovi nisu procitani pa ostaje samo mjesto. */
+export interface SlikaStranice extends Okvir {
+  medij?: number;
+  /** Udio slike odrezan slijeva, odozgo, zdesna i odozdo. */
+  rez?: [number, number, number, number];
+}
+export interface PdfMedij { vrsta: 'png' | 'jpeg'; bajtovi: Uint8Array }
+
 export interface SirovaStranica {
   w: number;
   h: number;
   znakovi: Znak[];
-  slike: Okvir[];
+  slike: SlikaStranice[];
   /** Vodoravne i okomite crte. */
   crte: Okvir[];
   /** Ostali crtezi (grafovi, dijagrami). */
@@ -108,6 +120,8 @@ export interface SiroviFont {
 export interface PdfSirovo {
   stranice: SirovaStranica[];
   fontovi: SiroviFont[];
+  /** Bajtovi slika na koje pokazuje `SlikaStranice.medij`. */
+  mediji?: PdfMedij[];
   /** Producer i Creator iz metapodataka. */
   opisPrograma: string;
   /** Udio znakova bez citljivog zapisa. */
@@ -127,6 +141,8 @@ export interface Rijec {
   rub: boolean;
   spojena: boolean;
   indeks: boolean;
+  /** Sirina prvog znaka. */
+  prvi: number;
 }
 
 export interface Redak {
@@ -143,4 +159,10 @@ export interface Redak {
   h: number;
 }
 
-export interface PdfTablica { okvir: Okvir; stupci: number[]; redovi: string[][] }
+/** Celija su njezini retci; spojena celija drzi ih u gornjem lijevom polju, a ostala njezina polja su prazna. */
+export type Celija = Redak[];
+export interface SpojCelija { r: number; c: number; sirina: number; visina: number }
+export interface PdfTablica { okvir: Okvir; stupci: number[]; redovi: Celija[][]; spojevi: SpojCelija[];
+  /** Broj redaka zaglavlja koji se ponavlja na svakoj stranici. */
+  zaglavlje?: number;
+}
