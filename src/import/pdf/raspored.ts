@@ -238,6 +238,13 @@ export function sloziRad(s: PdfSirovo): Rad {
   const fusnote: Rad['fusnote'] = [];
   const { elementi, razmaciFusnota } = sloziElemente(stranice, fusnote, { ...slaganje, L, R, korak, pdfVel, obostrano, H: format[1] });
   oznaciNaslove(elementi, vel);
+  // Tocka na kraju stavke sadrzaja ne razlikuje se od tockica do broja; vraca je naslov iz teksta.
+  const naslovi = new Set(elementi.flatMap((e) => (e.vrsta === 'p' && e.naslov ? [e.tekst.trim()] : [])));
+  for (const e of elementi) if (e.vrsta === 'p' && e.sadrzaj && e.stranicaStavke && !naslovi.has(e.tekst.trim()) && naslovi.has(`${e.tekst.trim()}.`)) {
+    e.tekst = `${e.tekst.trimEnd()}.`;
+    const d = e.dijelovi[e.dijelovi.length - 1];
+    d.t = `${d.t.trimEnd()}.`;
+  }
   const popisi = oznaciPopise(elementi);
   const velFus = medijan(fusnote.flatMap((f) => f.dijelovi.map((d) => d.vel))) || 10;
   return {
@@ -441,8 +448,12 @@ export function spojRedaka(a: string, b: string, o: Pick<Slaganje, 'rijecnik' | 
   const desno = /^(\p{Ll}+)/u.exec(b)?.[1];
   if (lijevo && desno) {
     const spojeno = (lijevo + desno).toLowerCase();
+    // "SAD-a", "rule-of-law": crtica je dio rijeci, a "sada" iz rjecnika druga je rijec.
+    if ((/^\p{Lu}{2,}$/u.test(lijevo) && desno.length < 5) || (desno.length < 4 && b[desno.length] === '-')) return { razmak: false, bezCrtice: false };
     if (o.rijecnik.has(spojeno)) return { razmak: false, bezCrtice: true };
     if (o.rijecnik.has(`${lijevo}-${desno}`.toLowerCase())) return { razmak: false, bezCrtice: false };
+    // "liberalno-demokratski": oba dijela stoje u radu kao samostalne rijeci, a zajedno nigdje.
+    if (lijevo.length > 5 && desno.length > 5 && /o$/.test(lijevo) && o.rijecnik.has(lijevo.toLowerCase()) && o.rijecnik.has(desno)) return { razmak: false, bezCrtice: false };
     return { razmak: false, bezCrtice: o.dijeli };
   }
   // "COVID-" pa "19", "1947.-" pa "1991.", "1980-" pa "ih": crtica pripada rijeci. Crtica iza razmaka je stanka
@@ -655,6 +666,7 @@ function sloziElemente(stranice: Str[], fusnote: Rad['fusnote'], g: Geometrija):
   let nova = false;
   const popis = (r: Redak, iduci: Redak | undefined): boolean => {
     const imaBroj = /(?:^|\s|[.…_·])(\d{1,4}|[ivxlc]{1,7}|[IVXLC]{1,7})$/.test(r.t);
+    if (zonaSadrzaja && /\p{L}\.{1,3}\d{1,4}$/u.test(r.t) && Math.abs(r.x1 - g.R) < 5) return true;
     if (POPIS_TOCAKA.test(r.t) && (imaBroj || (iduci !== undefined && /^\d{1,4}$/.test(iduci.t)))) return true;
     if (!zonaSadrzaja || !imaBroj) return false;
     const z = r.r[r.r.length - 1];

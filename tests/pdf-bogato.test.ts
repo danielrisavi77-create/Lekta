@@ -354,3 +354,27 @@ describe('ponovljen red naziva stupaca', () => {
     expect(dno((p) => `${2023 + p}`)).not.toContain('2023');
   });
 });
+
+describe('crtica i tocka na granici retka', () => {
+  it('crtica koja pripada rijeci ostaje, a rastavljena rijec je gubi', () => {
+    const crtica = (a: string, b: string, ...rijeci: string[]): boolean => !spojRedaka(a, b, { rijecnik: new Set(rijeci), dijeli: true }).bezCrtice;
+    expect(crtica('promet SAD-', 'a raste', 'sada')).toBe(true);
+    expect(crtica('okvir rule-', 'of-law')).toBe(true);
+    expect(crtica('okvir prometno-', 'gradskih mreza', 'prometno', 'gradskih')).toBe(true);
+    expect(crtica('okvir prome-', 'ta', 'prometa')).toBe(false);
+    expect(crtica('okvir automo-', 'bilskih mreza', 'bilskih')).toBe(false);
+  });
+
+  it('stavka sadrzaja vraca zavrsnu tocku samo kad je ima i naslov', () => {
+    const stavke = (naslov: string): string[] => sloziRad({
+      opisPrograma: 'Word', bezZapisa: 0, nevidljivih: 0, fontovi: [{ ime: 'TimesNewRomanPSMT', type3: false, sirine: new Map() }, { ime: 'TimesNewRomanPS-BoldMT', type3: false, sirine: new Map() }],
+      stranice: Array.from({ length: 5 }, (_v, p): SirovaStranica => ({
+        w: 570, h: 842, crte: [], crtezi: [], zakrenutih: 0, slike: [],
+        znakovi: p === 0 ? ['Sadrzaj'.replace('z', 'ž'), '1. Uvod', '2. Promet do 2014', '3. Grad'].flatMap((t, i) => redak(100 + i * 20, i ? t.padEnd(70, '.') + (i + 1) : t))
+          : [...redak(100, ['', '1. Uvod', naslov, '3. Grad', 'Prilog'][p]).map((z) => ({ ...z, f: 1, s: 14 })), ...[...Array(28).keys()].flatMap((i) => redak(140 + i * 20))],
+      })),
+    }).elementi.flatMap((e) => (e.vrsta === 'p' && e.sadrzaj ? [e.tekst] : []));
+    expect(stavke('2. Promet do 2014.')).toEqual(['1. Uvod', '2. Promet do 2014.', '3. Grad']);
+    expect(stavke('2. Promet do 2014')).toEqual(['1. Uvod', '2. Promet do 2014', '3. Grad']);
+  });
+});
