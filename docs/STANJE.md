@@ -1,6 +1,6 @@
 # Stanje Lekte
 
-> GENERIRANO (`npm run stanje`, scripts/stanje.mts). Ne uredjuj rucno: `tests/stanje.test.ts`
+> GENERIRANO (`npm run stanje`, scripts/stanje.mts). Ne uredjuj rucno: `tests/release-tag.test.ts`
 > obara build kad datoteka ne odgovara izvorima.
 
 ## Verzija
@@ -27,7 +27,7 @@
 
 ## Gate
 
-- Svaka promjena prije commita: `npm run check` (lint, TypeScript, Edge, Vitest, build) i
-  `npm run orphan-scan`.
+- Tri razine gatea (dok radis, prije commita, prije spajanja) propisuje `CLAUDE.md`, odjeljak
+  "Gate: tri razine, svaka jednom".
 - Oznaka izdanja ide samo na commit kojem je `check` zelen; ishod i vrijeme zadnjeg gatea su na
   check-runovima commita pod zadnjim tagom, ne u ovoj datoteci (determinizam).
