@@ -407,8 +407,8 @@ function runFixer(fixerId: FixerId, parts: DocxXmlParts, rawParams: Record<strin
         if (isFiniteNumber(p[key])) marginsCm[key] = p[key];
       }
       // `minimum` (propis "najmanje X cm"): samo izricit `true`, sve ostalo je dosadasnje tocno pravilo.
-      const { minimum, maximum } = params as { minimum?: unknown; maximum?: unknown };
-      return marginsFixer(parts, marginsCm, { minimum: minimum === true, maximum: isFiniteNumber(maximum) ? maximum : undefined });
+      const { minimum, maximum, keepTitlePages } = params as { minimum?: unknown; maximum?: unknown; keepTitlePages?: unknown };
+      return marginsFixer(parts, marginsCm, { minimum: minimum === true, keepTitlePages: keepTitlePages === true, maximum: isFiniteNumber(maximum) ? maximum : undefined });
     }
     case 'paper-size-fixer': {
       const p = params as { w?: unknown; h?: unknown };

@@ -233,9 +233,13 @@ export async function buildViolatingDocx(
   // sekcija ne bi dopuštala taj zahvat bez promjene ispravne naslovnice.
   const coverMargins = (profile as { coverMarginsCm?: DocSpec['marginsCm'] } | null)?.coverMarginsCm;
   const needsToc = wants(structural, 'toc-field') && (profile as { requireToc?: unknown } | null)?.requireToc === true;
+  let coverLength = 1;
   if (coverMargins && marginsTarget) {
     const section = { marginsCm: coverMargins, ...(paperTarget ? { pageCm: paperTarget } : {}) };
-    paragraphs.unshift({ text: 'Naslov rada', section });
+    // Naslovnica stvarne duljine: jedan odlomak bi prošao i popravak koji zna samo za kratku prvu sekciju.
+    paragraphs.unshift(...['Sveučilište u Zagrebu', 'Fakultet političkih znanosti', 'Ana Anić', 'Naslov rada', 'DIPLOMSKI RAD', 'Mentorica: Iva Ivić']
+      .map((text) => ({ text, jc: 'center' as const })), { text: 'Zagreb, 2026.', jc: 'center', section });
+    coverLength = 7;
   } else if (needsToc) {
     paragraphs.unshift({ text: 'Naslov rada' });
   }
@@ -247,7 +251,7 @@ export async function buildViolatingDocx(
      * Naslov "Uvod" ispod njega daje polju sto indeksirati.
      */
     if (needsToc) {
-      paragraphs.splice(1, 0, { text: 'Sadrzaj', styleId: 'Heading1' });
+      paragraphs.splice(coverLength, 0, { text: 'Sadrzaj', styleId: 'Heading1' });
       violated.push('toc-field');
     }
 

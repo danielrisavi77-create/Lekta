@@ -3212,6 +3212,26 @@
         "sourceId": "unizg-dr08-doktorski-2025",
         "sourcePage": "odjeljak 'Postavke stranice' (DR.08, Upute za oblikovanje doktorskoga rada, 25-02-06)",
         "quote": "Lijeva i desna margina: 2,5 cm Gornja i donja margina: 2,5 cm",
+        "additionalSources": [
+          {
+            "sourceId": "unizg-dr08-doktorski-2025",
+            "sourcePage": null,
+            "quote": "Naslovnica ima drugačije margine!",
+            "covers": "vlastite margine naslovnice (coverMarginsCm)"
+          },
+          {
+            "sourceId": "unizg-dr08-doktorski-2025",
+            "sourcePage": null,
+            "quote": "Naslovnica na hrvatskom jeziku Lijeva margina 3.0 cm Gornja margina 3.0 cm",
+            "covers": "vlastite margine naslovnice (coverMarginsCm)"
+          },
+          {
+            "sourceId": "unizg-dr08-doktorski-2025",
+            "sourcePage": null,
+            "quote": "Donja margina 3.0 cm Desna margina 3.0 cm Naslovnica na engleskom jeziku Lijeva margina 3.0 cm Gornja margina 3.0 cm",
+            "covers": "vlastite margine naslovnice (coverMarginsCm)"
+          }
+        ],
         "status": "verified",
         "verifiedBy": "Daniel Risavi",
         "confirmedVia": "ai-1pass-batch",

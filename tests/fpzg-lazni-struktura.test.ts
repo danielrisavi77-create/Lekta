@@ -14,6 +14,15 @@ import { analyzeFixture, resolveProfile } from '../src/analysis/golden-entry';
 import * as figures from '../src/analysis/figure-context';
 import * as pages from '../src/analysis/inner-title-page';
 import { evaluateMargins } from '../src/scoring/evaluate/margins';
+import { applyFixers } from '../src/repair/apply-fixers';
+import { parseContractRequests } from '../src/repair/contract/request-policy';
+import { resolveRequestParams } from '../src/repair/param-authority';
+import { patchMargins, titlePagesEndOffset } from '../src/repair/xml-patch';
+import { readZip } from '../src/repair/zip-codec';
+import { ensureRepairMapHeavy, repairEntriesFor } from '../src/profiles/profile-runtime-maps';
+import { ensureTemplatesHeavy, findTitlePageTemplate } from '../src/title-pages/template-loader';
+import { buildAllRepairableItems } from '../src/ui/repair-item-assembly';
+import { buildFindingViewModels } from '../src/ui/finding-view-model';
 import { once, withMutants } from './helpers/source-mutant';
 
 const BREAK: ParaSpec = { text: '', raw: '<w:p><w:r><w:br w:type="page"/></w:r></w:p>' };
@@ -88,6 +97,29 @@ describe('mentor na unutarnjoj naslovnici', () => {
     expect(await mentor(...KORICE, BREAK, ...lines('Mentorica: Iva Ivić'))).toBe('warn 3/4');
   });
 
+  const page = (...rows: string[]) => mentor(...KORICE, BREAK, ...lines('Fakultet političkih znanosti', ...rows, 'Zagreb, 2026.'));
+
+  it('oznaka mentora traži ime, u istom ili sljedećem retku', async () => {
+    for (const rows of [['Mentor(i): Iva Ivić'], ['Mentorica izv. prof. dr. sc. Iva Ivić'], ['Komentor: I. Ivić'], ['Studentica: Ana Anić\tMentorica: IVA IVIĆ'],
+      ['Ime i prezime mentorice: Iva Ivić'], ['Mentorica:', 'prof. dr. sc. Iva Ivić'], ['Mentor', 'Ivo Ivić']]) {
+      expect(await page('DIPLOMSKI RAD', ...rows), rows.join(' / ')).toBe('pass 4/4');
+    }
+    for (const rows of [['Mentorstvo u visokom obrazovanju'], ['Mentor:'], ['Mentor:', 'Studentica: Ana Anić'], ['Potpis mentora: ____'],
+      ['Mentor potvrđuje predaju rada'], ['Uloga mentora u nastavi'], ['Mentor:', 'Sveučilište Sjever']]) {
+      expect(await page('DIPLOMSKI RAD', ...rows), rows.join(' / ')).toBe('warn 3/4');
+    }
+    expect(await mentor(...KORICE, BREAK, ...lines('POTVRDA O PREDAJI', 'Fakultet političkih znanosti', 'DIPLOMSKI RAD', 'Mentorica: Iva Ivić', 'Zagreb, 2026.'))).toBe('warn 3/4');
+  });
+
+  it('naslov rada sličan nazivu dijela ne skriva unutarnju naslovnicu', async () => {
+    for (const title of ['Uvođenje eura u Hrvatskoj', 'Sažetak jedne krize', 'Posvetovna demokracija', 'Izjava kao politički čin']) {
+      expect(await page(title, 'DIPLOMSKI RAD', 'Mentorica: Iva Ivić'), title).toBe('pass 4/4');
+    }
+    for (const title of ['Uvod', 'Sažetak', '1. Uvod', 'Sažetak: rad opisuje izbore', 'Zahvala', 'Predgovor']) {
+      expect(await page(title, 'DIPLOMSKI RAD', 'Mentorica: Iva Ivić'), title).toBe('warn 3/4');
+    }
+  });
+
   it('ostali elementi i dalje se traže na prvoj stranici', async () => {
     expect(await mentor(...KORICE.slice(2), BREAK, ...UNUTARNJA)).toBe('warn 2/4');
   });
@@ -120,6 +152,84 @@ describe('doktorske naslovne stranice s marginama 3,0 cm', () => {
     expect(await margins([...body.slice(1, 8), end(3)])).toBe('fail 0/6');
     // Profil bez službenih margina naslovnice ostaje kakav je bio.
     expect(await margins([...hr, BREAK, ...en, end(3)], 2.5, 'grf-doktorski')).toBe('fail 0/6');
+  });
+
+  const ID = 'fpzg-doktorski-politologija';
+  /** Analiza, ponuda, popravak i ponovna analiza; `template` je predložak naslovnice kakav učitava sučelje. */
+  const repair = async (front: ParaSpec[], bodyCm: number, { id = ID, template = null as unknown, extra = [] as ParaSpec[] } = {}) => {
+    await ensureRepairMapHeavy();
+    const file = buildDocxFile({ paragraphs: [...front, ...body, ...extra], marginsCm: all(bodyCm) } as DocSpec, 'rad.docx');
+    const result: any = await analyzeFixture(file, { profileId: id });
+    const items = buildAllRepairableItems({ result, profile: resolveProfile(id), entries: repairEntriesFor(id), titleTemplate: template }).filter((i) => i.fixerId === 'margins-fixer');
+    const card = buildFindingViewModels(result).find((f) => f.checkId === 'page.margins');
+    const offer = { offered: items.length, card: card?.fixability, auto: card?.autoRepairable };
+    if (!items.length) return { ...offer, sides: null, after: null, skipped: [] as string[] };
+    const requests = items.map((i) => ({ ruleId: i.ruleId, fixerId: i.fixerId, params: i.params }));
+    expect(parseContractRequests(requests.map((q, i) => ({ requestId: `req-000${i + 1}`, ...q })))).toMatchObject({ ok: true });
+    // Poslužitelj ne vjeruje klijentu: iste parametre mora dati iz vlastite projekcije profila.
+    expect(resolveRequestParams(id, requests[0].ruleId, 'margins-fixer', {}, false)).toMatchObject({ source: 'profile', params: requests[0].params });
+    const out: any = await applyFixers(new Uint8Array(await file.arrayBuffer()), requests as any);
+    expect(out.integrityFailure ?? null).toBeNull();
+    const again: any = await analyzeFixture(new File([out.docxBytes], 'rad.docx'), { profileId: id });
+    const check = again.checks.find((c: any) => c.id === 'page.margins');
+    return { ...offer, sides: again.details.sections.map((s: any) => Math.round(s.margins.left * 10) / 10), after: `${check.status} ${check.earned}/${check.max}`, skipped: Object.values(out.skippedActions ?? {}).flat() as string[] };
+  };
+
+  it('popravak margina ispravlja tijelo, a naslovne stranice od sedam redaka ne dira', async () => {
+    const auto = { offered: 1, card: 'auto', auto: true };
+    const one = await repair([...hr, end(3)], 2);
+    expect(one).toMatchObject({ ...auto, sides: [3, 2.5], after: 'pass 6/6' });
+    expect(one.skipped.join(' ')).toContain('naslovnih stranica');
+    // Korice, hrvatska i engleska naslovnica, svaka u svom odjeljku.
+    const korice = [...lines('Fakultet političkih znanosti', 'Ana Anić', 'Odaziv na izbore', 'DOKTORSKI RAD'), end(3, 'Zagreb, 2026.')];
+    expect(await repair([...korice, ...hr, end(3), ...en, end(3)], 2)).toMatchObject({ ...auto, sides: [3, 3, 3, 2.5], after: 'pass 6/6' });
+    // Učitani predložak naslovnice bez vlastitih margina ne smije ugasiti iznimku iz profila.
+    await ensureTemplatesHeavy();
+    const template = findTitlePageTemplate('fpzg', 'doctoral');
+    expect(template).toBeTruthy();
+    expect(await repair([...hr, end(3)], 2, { template })).toMatchObject({ ...auto, sides: [3, 2.5], after: 'pass 6/6' });
+    // Naslovnica s krivim marginama ostaje korisniku, tijelo se popravlja.
+    expect(await repair([...hr, end(2)], 2)).toMatchObject({ ...auto, sides: [2, 2.5], after: 'fail 0/6' });
+    // Predgovor u odjeljku naslovnice: odjeljak se ne dira.
+    expect(await repair([...hr, BREAK, { text: 'Predgovor' }, { text: 'Tekst.' }, end(3)], 2)).toMatchObject({ ...auto, sides: [3, 2.5] });
+  });
+
+  it.each(['ffrz-diplomski', 'ffrz-bakalaureatski'])('%s: isto vrijedi za naslovnicu dulju od pet redaka', async (id) => {
+    const cover = [...lines('Sveučilište u Zagrebu', 'Fakultet filozofije i religijskih znanosti', 'Ana Anić', 'Odaziv na izbore', 'DIPLOMSKI RAD', 'Mentorica: Iva Ivić', 'Zagreb, 2026.'), end(3)];
+    expect(await repair(cover, 2, { id })).toMatchObject({ offered: 1, card: 'auto', sides: [3, 2.5], after: 'pass 6/6' });
+  });
+
+  it('kad nema sigurnog zahvata, nalaz je ručni i popravak se ne nudi', async () => {
+    const manual = { offered: 0, card: 'manual', auto: false };
+    expect(await repair([...hr, BREAK], 2)).toMatchObject(manual);
+    expect(await repair([...hr, BREAK, ...en, BREAK], 3)).toMatchObject(manual);
+    expect(await repair([...hr, BREAK, { text: 'Predgovor' }, { text: 'Tekst.' }, end(3)], 2.5)).toMatchObject(manual);
+    expect(await repair([...hr, end(2)], 2.5)).toMatchObject(manual);
+    // Dulja prva sekcija koja nije prepoznata kao naslovnica: ne zna se što je u njoj.
+    expect(await repair([...lines('Ana Anić', 'Odaziv na izbore', 'Rad', 'A', 'B', 'C'), end(3)], 2)).toMatchObject(manual);
+    // Profil bez službenih margina naslovnice popravlja cijeli rad, kao i prije.
+    expect(await repair([...hr, end(3)], 2, { id: 'grf-doktorski' })).toMatchObject({ offered: 1, card: 'auto', sides: [2.5, 2.5], after: 'pass 6/6' });
+  });
+
+  it('mutacije popravka diraju naslovne stranice ili skrivaju ručni nalaz', async () => {
+    const zip = await readZip(new Uint8Array(await buildDocxFile({ paragraphs: [...hr, end(3), ...en, end(3), ...body], marginsCm: all(2) } as DocSpec, 'r.docx').arrayBuffer()));
+    const part = (name: string) => new TextDecoder().decode(zip.find((p) => p.name === name)?.data);
+    const xml = part('word/document.xml');
+    const left = (m: { patchMargins: typeof patchMargins; titlePagesEndOffset: typeof titlePagesEndOffset }) =>
+      [...m.patchMargins(xml, { left: 1417 }, { titlePagesEndAt: m.titlePagesEndOffset(xml, part('word/styles.xml')) }).xml.matchAll(/w:left="(\d+)"/g)].map((x) => Number(x[1]) === 1417);
+    expect(left({ patchMargins, titlePagesEndOffset })).toEqual([false, false, true]);
+    const run = (mutate: (s: string) => string) => withMutants([{ relative: 'src/repair/xml-patch.ts', mutate }], left);
+    expect(await run((s) => s)).toEqual([false, false, true]);
+    expect(await run((s) => once(s, 'titled = sections + 1', 'titled = 1'))).toEqual([false, true, true]);
+    expect(await run((s) => once(s, 'tags.filter((t) => t.section > skippedSections)', 'tags'))).toEqual([true, true, true]);
+
+    const section = (cm: number, paragraphIndex: number, titlePages?: true | 'partial') => ({ margins: all(cm), paragraphIndex, ...(titlePages ? { titlePages } : {}) }) as any;
+    const flags = (evaluate: typeof evaluateMargins) => [[section(2, 90)], [section(3, 14, true), section(2, 90)], [section(3, 14, true), section(3, 20, 'partial'), section(2.5, 90)]]
+      .map((s) => evaluate(s, { margins: all(2.5), coverMarginsCm: all(3) }, 0.05).check.coverOnly === true);
+    expect(flags(evaluateMargins)).toEqual([true, false, true]);
+    const flag = (mutate: (s: string) => string) => withMutants([{ relative: 'src/scoring/evaluate/margins.ts', mutate }], (m) => flags(m.evaluateMargins));
+    expect(await flag((s) => once(s, 'separated && i > 0 && !sections[i].titlePages', 'true'))).toEqual([false, false, false]);
+    expect(await flag((s) => once(s, 'repairable = true;', 'repairable = false;'))).toEqual([true, true, true]);
   });
 
   it('mutacije izvora ruše granicu naslovnih stranica i izuzeće', async () => {

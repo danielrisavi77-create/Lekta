@@ -236,7 +236,7 @@ export function buildFindingViewModels(
   return issues.map((issue, originalIndex) => {
     const check = matchingCheck(issue, checks);
     const triage = matchingTriage(issue, check, result.details?.triage);
-    // Margine same naslovnice popravak namjerno ne dira (`buildRepairableItems`), pa ni kartica ne nudi.
+    // Odjeljke s naslovnim stranicama popravak margina namjerno ne dira (`buildRepairableItems`), pa ni kartica ne nudi.
     const manual = check?.coverOnly === true || (check?.id === 'structure.sections.profile' && sectionTargets === 0);
     // Popravak sadrzaja postoji samo uz naslov "Sadrzaj" kao sidro, pa ponudu odreduje stavka, ne mapa.
     const tocOffered = TOC_FIELD_LIVE && check?.id === 'toc.present' && check.max > 0 && tocFieldAnchor(result.details) !== null;
