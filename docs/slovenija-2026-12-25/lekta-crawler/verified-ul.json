@@ -1,0 +1,375 @@
+{
+ "country": "Slovenija UL verified",
+ "delay": 0.7,
+ "institutions": [
+  {
+   "id": "ul-bf",
+   "name": "UL Biotehniška fakulteta",
+   "domain": "bf.uni-lj.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://www.bf.uni-lj.si/mma/Navodila_za_pripravo_zakljucnih_pisnih_izdelkov_na_BF_2026.pdf/2026022013314333/?m=1771590703",
+    "http://www.bf.uni-lj.si/fileadmin/users/1/knjiznice/Navodila_za_pripravo_zakljucnih_pisnih_izdelkov_na_BF.pdf"
+   ]
+  },
+  {
+   "id": "ul-fa",
+   "name": "UL Fakulteta za arhitekturo",
+   "domain": "fa.uni-lj.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://www.fa.uni-lj.si/wp-content/uploads/01_USU_Navodila-za-diplomsko-delo_dop_2022.pdf",
+    "https://www.fa.uni-lj.si/wp-content/uploads/01_MSU_Navodila-za-magistrsko-delo_dop_2022-1.pdf",
+    "https://www.fa.uni-lj.si/wp-content/uploads/2024/02/Pravilnik-o-zakljucnem-delu-EMSA_priloge-cistopis-2.2.2024.pdf",
+    "https://www.fa.uni-lj.si/wp-content/uploads/00_URBANIZEM_Pravilnik_zakljucno-delo_dop_2022_AK-1.pdf"
+   ]
+  },
+  {
+   "id": "ul-fdv",
+   "name": "UL Fakulteta za družbene vede",
+   "domain": "fdv.uni-lj.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://www.fdv.uni-lj.si/docs/default-source/dodiplomski-studij-1-stopnje/navodila-za-pisanje-in-oblikovanje-strokovno-znanstvenih-del-fdv_2017.pdf?sfvrsn=24",
+    "https://www.fdv.uni-lj.si/docs/default-source/dodiplomski-studij-1-stopnje/guidelines-for-writing-and-editing-professional-and-scientific-works-at-fdv.pdf",
+    "https://www.fdv.uni-lj.si/docs/default-source/magistrski-studij-2-stopnje/pravilnik-o-zakljucnem-delu-na-programih-druge-stopnje-doc.pdf?sfvrsn=18",
+    "https://www.fdv.uni-lj.si/docs/default-source/magistrski-studij-2-stopnje/navodila-za-pisanje-in-oblikovanje-strokovno-znanstvenih-del-fdv.pdf?sfvrsn=14"
+   ]
+  },
+  {
+   "id": "ul-fe",
+   "name": "UL Fakulteta za elektrotehniko",
+   "domain": "fe.uni-lj.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://fe.uni-lj.si/wp-content/uploads/2026/08/zakljucno-delo-predloga-2026.docx",
+    "https://fe.uni-lj.si/wp-content/uploads/2026/08/NAVODILO-ZA-ODDAJO-ELEKTRONSKEGA-IZVODA-ZAKLJUCNEGA-DELA_2026.pdf",
+    "https://fe.uni-lj.si/wp-content/uploads/2023/02/zakljucno-delo-predloga-cepin-2022.docx",
+    "https://fe.uni-lj.si/wp-content/uploads/2023/01/NAVODILA-za-sklicevanje-in-navajanje-virov-2.v2018.pdf"
+   ]
+  },
+  {
+   "id": "ul-ffa",
+   "name": "UL Fakulteta za farmacijo",
+   "domain": "ffa.uni-lj.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://www.ffa.uni-lj.si/docs/default-source/studij/2025-2026/navodila-za-pisanje-zaklju-nega-dela/1-navodila-za-izdelavo-zaklju%C4%8Dnega-dela.pdf",
+    "https://www.ffa.uni-lj.si/docs/default-source/referat/2018-19/navodila_za_izdelavo_in_pisanje_diplomske_magistrske_naloge.pdf",
+    "https://www.ffa.uni-lj.si/docs/default-source/referat/navodila/navodila_za_izdelavo_in_pisanje_diplomske_magistrske_naloge.pdf",
+    "http://www.ffa.uni-lj.si/dodatki/studenti/Navodila-izdelava%20diplome%20in%20diplomski%20izpit.pdf"
+   ]
+  },
+  {
+   "id": "ul-fgg",
+   "name": "UL Fakulteta za gradbeništvo in geodezijo",
+   "domain": "fgg.uni-lj.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://repozitorij.uni-lj.si/Dokument.php?id=227965&lang=slv",
+    "http://www1.fgg.uni-lj.si/files/navodila/Navodila%20za%20pripravo%20zakljucnih%20izdelkov%20studijev%20na%20FGG%20in%20navajanje%20virov.pdf",
+    "http://fgg.uni-lj.si/documents/Navodila%20za%20oblikovanje%20diplom.pdf"
+   ]
+  },
+  {
+   "id": "ul-fkkt",
+   "name": "UL Fakulteta za kemijo in kemijsko tehnologijo",
+   "domain": "fkkt.uni-lj.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://www.fkkt.uni-lj.si/fileadmin/datoteke/1-O_fakulteti/3-Pravilniki__akti/2_stopnja_Pravilnik_Priloge/Navodila_za_izdelavo_dipl_mag_dela_PB3.pdf",
+    "https://fkkt.uni-lj.si/fileadmin/user_upload/Studentski_referat/Pravilniki_studij/PRAVILNIK_O_RAZISKOVALNEM_IN_MAGISTRSKEM_DELU_NA_DRUGOSTOPENJSKIH_STUDIJSKIH_PROGRAMIH_UL_FKKT_sept_2024.pdf",
+    "https://fkkt.uni-lj.si/fileadmin/user_upload/Studentski_referat/Pravilniki_studij/Pravilnik_o_diplomskem_delu_1_stopnja_CISTOPIS_sept24.pdf",
+    "http://www.fkkt.uni-lj.si/fileadmin/datoteke/1-O_fakulteti/3-Pravilniki__akti/2_stopnja_Pravilnik_Priloge/Navodila_izdelava_diploma_magisterij_kon%C4%8Dna.pdf"
+   ]
+  },
+  {
+   "id": "ul-fmf",
+   "name": "UL Fakulteta za matematiko in fiziko",
+   "domain": "fmf.uni-lj.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://www.fmf.uni-lj.si/documents/1122/Zak_naloga_2024_WroYNtK.docx",
+    "https://www.fmf.uni-lj.si/documents/1496/Pravilnik_o_zakljucnih_delih_2_stopnja_OM_s_spremembami_april_2025_cistopis_za_podpis.pdf",
+    "https://www.fmf.uni-lj.si/documents/146/Pravilnik_o_zakljucnih_delih_1_stopnja_OM_dW2A6ON.pdf",
+    "https://www.fmf.uni-lj.si/documents/148/Kaj_se_pricakuje_od_zakljucnega_dela.pdf",
+    "https://www.fmf.uni-lj.si/documents/726/Pravilnik.OF.o.zakljucnem.delu.na.studijskih.programih.fizika-cistopis.202258.pdf",
+    "https://www.fmf.uni-lj.si/documents/73/Pravilnik_o_zakljucnih_delih.pdf"
+   ]
+  },
+  {
+   "id": "ul-fpp",
+   "name": "UL Fakulteta za pomorstvo in promet",
+   "domain": "fpp.uni-lj.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://www.fpp.uni-lj.si/mma/-/2024071710091815/?m=1775542029"
+   ]
+  },
+  {
+   "id": "ul-fs",
+   "name": "UL Fakulteta za strojništvo",
+   "domain": "fs.uni-lj.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://www.fs.uni-lj.si/wp-content/uploads/2026/10/Predloga-zakljucnih-del-na-FS-september2026-1.docx",
+    "https://www.fs.uni-lj.si/wp-content/uploads/2023/07/Predloga-zakljucnih-del-na-FS-dvostransko.docx",
+    "https://www.fs.uni-lj.si/wp-content/uploads/2023/07/Predloga-zakljucnih-del-na-FS-enostransko.docx",
+    "https://www.fs.uni-lj.si/mma/files/0-Navodila_za_zagovor_diplomskih_del-NOVO.pdf"
+   ]
+  },
+  {
+   "id": "ul-fsd",
+   "name": "UL Fakulteta za socialno delo",
+   "domain": "fsd.uni-lj.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://www.fsd.uni-lj.si/mma/kako_uredimo_studijsko_besedilopdf/2016040502295283/"
+   ]
+  },
+  {
+   "id": "ul-fsp",
+   "name": "UL Fakulteta za šport",
+   "domain": "fsp.uni-lj.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://www.fsp.uni-lj.si/mma/Navodila_za_projekt_in_mag_delo_32._seja_Senata_F___19.9.24_objava_15.1.2025.pdf/20250115122243/?m=1736940163"
+   ]
+  },
+  {
+   "id": "ul-ff",
+   "name": "UL Filozofska fakulteta",
+   "domain": "ff.uni-lj.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://www.ff.uni-lj.si/sites/default/files/documents/Tehnicna_priporocila_za_izdelavo_diplomskega_dela_0.docx",
+    "https://www.ff.uni-lj.si/sites/default/files/documents/Tehni%CC%8Cna%20priporoc%CC%8Cila%20za%20izdelavo%20magistrskega%20dela.docx"
+   ]
+  },
+  {
+   "id": "ul-mf",
+   "name": "UL Medicinska fakulteta",
+   "domain": "mf.uni-lj.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://www.mf.uni-lj.si/application/files/1717/4497/7197/ZULMF_kolofon_predloga.docx",
+    "https://www.mf.uni-lj.si/application/files/3916/2081/5303/navodila_za_oceno_predloga_doktorske_teme.docx"
+   ]
+  },
+  {
+   "id": "ul-ntf",
+   "name": "UL Naravoslovnotehniška fakulteta",
+   "domain": "ntf.uni-lj.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://www.ntf.uni-lj.si/ntf/wp-content/uploads/sites/2/2022/06/Pravilnik-o-diplomskem-in-magistrskem-delu-19.5.2022.pdf",
+    "https://www.ntf.uni-lj.si/ntf/wp-content/uploads/sites/2/2025/10/Dopolnitve-Pravilnika-o-diplomskem-in-magistrskem-delu-NTF-velja-od-2.10.2025.pdf",
+    "https://www.ntf.uni-lj.si/ntf/wp-content/uploads/sites/2/2015/05/Pravilnik_o_diplomskem_in_magistrskem_delu_Priloga_platnica_in_prve_notranje_strani.pdf",
+    "https://www.ntf.uni-lj.si/igt/wp-content/uploads/sites/2/2024/11/Predloga_zakljucnih_del-2024.docx",
+    "https://www.ntf.uni-lj.si/omm/wp-content/uploads/sites/2/2024/08/Navodila-za-izdelavo-zakljucnega-dela-na-1-in-2-stopnji-OG.docx",
+    "https://www.ntf.uni-lj.si/omm/wp-content/uploads/sites/2/2024/09/Predloga-diplomskih-in-magistrskih-del-OMM-in-OGRO.docx"
+   ]
+  },
+  {
+   "id": "ul-pef",
+   "name": "UL Pedagoška fakulteta",
+   "domain": "pef.uni-lj.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://www.pef.uni-lj.si/wp-content/uploads/2023/04/Pravilnik-o-studiju-prve-in-druge-stopnje-cistopis-velja-od-23-2-2023.pdf",
+    "https://www.pef.uni-lj.si/wp-content/uploads/2025/10/Navodila-za-pripravo-dispozicije-magistrske-teme_oktober_2025.pdf",
+    "https://www.pef.uni-lj.si/wp-content/uploads/2023/06/Zagovori-zakljucnih-del-junij2023-NOVO.pdf"
+   ]
+  },
+  {
+   "id": "ul-pf",
+   "name": "UL Pravna fakulteta",
+   "domain": "pf.uni-lj.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://www.pf.uni-lj.si/assets/Dokumenti/2-stopnja/Pravilnik-o-zakljucku-studija-in-magistrskem-delu-14.pdf",
+    "https://www.pf.uni-lj.si/media/navodila.za.citiranje.pdf",
+    "https://www.pf.uni-lj.si/media/navodila.za.seminarske.naloge.2012_13.pdf"
+   ]
+  },
+  {
+   "id": "ul-teof",
+   "name": "UL Teološka fakulteta",
+   "domain": "teof.uni-lj.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://www.teof.uni-lj.si/uploads/260924_208_Pravilnik%20o%20zakljucnih%20delih%20UL%20TEOF.pdf",
+    "https://www.teof.uni-lj.si/uploads/Pravilnik_o_zakljuc-nih_delih_UL_TEOF_UPB_1.pdf",
+    "https://www.teof.uni-lj.si/uploads/Navodila%20za%20navajanje%20literature%20in%20virov.doc"
+   ]
+  },
+  {
+   "id": "ul-vf",
+   "name": "UL Veterinarska fakulteta",
+   "domain": "vf.uni-lj.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "http://www.vf.uni-lj.si/si/wp-content/uploads/sites/6/2015/03/NAVODILA-6.9.2016.pdf",
+    "http://www.vf.uni-lj.si/si/wp-content/uploads/sites/6/2015/03/Pravilnik-o-%C5%A1tudijskem-redu-na-VF-UL-verzija-2-.pdf"
+   ]
+  },
+  {
+   "id": "ul-zf",
+   "name": "UL Zdravstvena fakulteta",
+   "domain": "zf.uni-lj.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://gradbisce.zf.uni-lj.si/wp-content/uploads/2025/11/Navodila_pisna_dela_4.pdf",
+    "https://www2.zf.uni-lj.si/images/pravila-in-navodila/Pravilnik_o_zakljucnem_delu_na_prvi_in_drugi_stopnji_studija_november_2025_cistopis_10.11.2025.pdf",
+    "https://www.zf.uni-lj.si/images/knjiznica/Predloga_dipl_v0921.docx",
+    "https://www.zf.uni-lj.si/images/knjiznica/Predloga_mag_v0921.docx",
+    "https://www.zf.uni-lj.si/images/pravila-in-navodila/Navodila_pisna_dela_3a.pdf",
+    "https://www.zf.uni-lj.si/images/pravila-in-navodila/Navodila_pisna_dela_4.pdf",
+    "https://www.zf.uni-lj.si/images/stories/datoteke/Zalozba/Navodila_pisna_dela_3.pdf"
+   ]
+  },
+  {
+   "id": "ul-ag",
+   "name": "UL Akademija za glasbo",
+   "domain": "ag.uni-lj.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://www.ag.uni-lj.si/e_files/content/studij/Smernice%20za%20oblikovanje%20magistrskega%20dela/2025/Smernice%20za%20oblikovanje%20magistrske%20naloge%20na%20magistrskih%20%C5%A1tudijskih%20programih%20druge%20stopnje%20GU%20IPP%20GTP%202025.pdf"
+   ]
+  },
+  {
+   "id": "ul-agrft",
+   "name": "UL Akademija za gledališče, radio, film in televizijo",
+   "domain": "agrft.uni-lj.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://www.agrft.uni-lj.si/wp-content/uploads/2026/09/Navodila-za-izdelavo-in-oddajo-diplomskega-ali-magistrskega-dela-1.pdf",
+    "https://www.agrft.uni-lj.si/wp-content/uploads/2022/02/tehnicna_priporocila_za_izdelavo_diplomskega_dela_24_8_2021.docx"
+   ]
+  },
+  {
+   "id": "ul-aluo",
+   "name": "UL Akademija za likovno umetnost in oblikovanje",
+   "domain": "aluo.uni-lj.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://www.aluo.uni-lj.si/wp-content/uploads/2026/04/Navodila-UL-ALUO-Urejanje-zakljucnih-del.pdf"
+   ]
+  }
+ ]
+}

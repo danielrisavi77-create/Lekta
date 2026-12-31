@@ -1,0 +1,1190 @@
+[
+ {
+  "id": "sam-fzsv",
+  "name": "Fakulteta za zdravstvene in socialne vede Slovenj Gradec",
+  "domain": "fzsv.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "sam-fzvce",
+  "name": "Fakulteta za zdravstvene vede v Celju",
+  "domain": "fzvce.si",
+  "dokumenti": [
+   {
+    "ustanova": "sam-fzvce",
+    "url": "https://www.fzvce.si/wp-content/uploads/2025/05/Pravilnik-o-izvedbi-diplomskega-izpita-na-FZVCE_sprejet_9.4.25.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:46:25.509037+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 57126,
+    "hash": "11eab0f4486e879bb84a1a86f0b89ce130fa44025ace4a825ef4b07fe9ef96a2",
+    "datoteka": "sam-fzvce-11eab0f4486e.pdf"
+   },
+   {
+    "ustanova": "sam-fzvce",
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/12/Pravilnik-magistrsko-delo-2.-stopnja_26.11.24_final.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:46:26.659150+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 133499,
+    "hash": "9f6ee4bed344f9b5b4bcc45c456cc155114640d52e5042abcafddfffc0f6647a",
+    "datoteka": "sam-fzvce-9f6ee4bed344.pdf"
+   },
+   {
+    "ustanova": "sam-fzvce",
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/12/Pravilnik-o-diplomiranju-FZVCE_26.11.24_final.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:46:28.018285+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 170161,
+    "hash": "d88a32a3cb7ecb51c9e0183530049d4578ee20a9ef3ed2a6ff7e57173a5fa113",
+    "datoteka": "sam-fzvce-d88a32a3cb7e.pdf"
+   },
+   {
+    "ustanova": "sam-fzvce",
+    "url": "https://fzvce.si/wp-content/uploads/2023/06/Pravilnik-o-preverjanju-in-ocenjevanju-znanja-na-FZVCE.pdf",
+    "bodovi": 11,
+    "via": "bfs",
+    "datum": "2026-12-25T19:46:33.128578+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 167543,
+    "hash": "195a63aa7703dfed7e2362348873e9cf6d8c7045639b78c42c9d741f956c93d2",
+    "datoteka": "sam-fzvce-195a63aa7703.pdf"
+   },
+   {
+    "ustanova": "sam-fzvce",
+    "url": "https://fzvce.si/wp-content/uploads/2023/06/02_Pravilnik-o-priznavanju-znanj-in-spretosti-na-FZVCE.pdf",
+    "bodovi": 11,
+    "via": "bfs",
+    "datum": "2026-12-25T19:46:34.274940+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 154664,
+    "hash": "3784dcf02e403abb0888c7b0531e894f48ec3d907484afa1ef79a6956d404f7c",
+    "datoteka": "sam-fzvce-3784dcf02e40.pdf"
+   },
+   {
+    "ustanova": "sam-fzvce",
+    "url": "https://fzvce.si/wp-content/uploads/2023/06/Pravilnik-o-izvajanju-klinicnega-usposabljanja-na-FZVCE.pdf",
+    "bodovi": 11,
+    "via": "bfs",
+    "datum": "2026-12-25T19:46:35.347995+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "text/html",
+    "bajtova": 12193,
+    "hash": "b8518dc6098f5846a2b870181dd44a4eedd4e128f5ac3ce4fd60160a49c5d752",
+    "datoteka": "sam-fzvce-b8518dc6098f.pdf",
+    "napomena": "skenirani PDF bez teksta, treba OCR"
+   },
+   {
+    "ustanova": "sam-fzvce",
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/10/Pravilnik-o-studentih-s-posebnim-statustom_final.pdf",
+    "bodovi": 11,
+    "via": "bfs",
+    "datum": "2026-12-25T19:46:36.329970+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 39632,
+    "hash": "8fdcab36c2655f7ae9082244737bfae58282c8a3d3cd3417141168a8c6bf47bd",
+    "datoteka": "sam-fzvce-8fdcab36c265.pdf"
+   },
+   {
+    "ustanova": "sam-fzvce",
+    "url": "https://fzvce.si/wp-content/uploads/2023/06/Pravilnik-o-disciplinski-odgovornosti-studentov-na-FZVCE.pdf",
+    "bodovi": 11,
+    "via": "bfs",
+    "datum": "2026-12-25T19:46:37.610227+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 101868,
+    "hash": "4ea93cf5acbf10b4e104f89107f3584635515cbd9c716fd192e2a703126e2996",
+    "datoteka": "sam-fzvce-4ea93cf5acbf.pdf"
+   },
+   {
+    "ustanova": "sam-fzvce",
+    "url": "https://fzvce.si/wp-content/uploads/2023/04/Pravilnik__S_VZZCE_2011____3_82BDC.pdf",
+    "bodovi": 11,
+    "via": "bfs",
+    "datum": "2026-12-25T19:46:38.986309+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 202450,
+    "hash": "b7463c0c69980d961dc554eafbd49cd180d1abbf96d6e2d1a3727b0a5be27af7",
+    "datoteka": "sam-fzvce-b7463c0c6998.pdf"
+   },
+   {
+    "ustanova": "sam-fzvce",
+    "url": "https://fzvce.si/wp-content/uploads/2023/06/Pravilnik-o-tutorstvu-na-FZVCE.pdf",
+    "bodovi": 11,
+    "via": "bfs",
+    "datum": "2026-12-25T19:46:40.390004+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 146334,
+    "hash": "a9c805ec44a817a29d90afde1991e494a0d63903798df0973f681436bec05635",
+    "datoteka": "sam-fzvce-a9c805ec44a8.pdf"
+   },
+   {
+    "ustanova": "sam-fzvce",
+    "url": "https://fzvce.si/wp-content/uploads/2023/04/Pravilnik-o-izvedbi-studentske-ankete-popr.-16.1.13.pdf",
+    "bodovi": 11,
+    "via": "bfs",
+    "datum": "2026-12-25T19:46:41.678154+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 181675,
+    "hash": "436963006650c2465de1dada0e9b8bdd90a0e14d8b66f6fa1f64b108e40439d0",
+    "datoteka": "sam-fzvce-436963006650.pdf"
+   },
+   {
+    "ustanova": "sam-fzvce",
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "bodovi": 11,
+    "via": "bfs",
+    "datum": "2026-12-25T19:46:43.012665+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 263454,
+    "hash": "67008f080e6cf20e024af2423a715416232a60bfd0ae5e036d35ffec6a276c97",
+    "datoteka": "sam-fzvce-67008f080e6c.pdf"
+   },
+   {
+    "ustanova": "sam-fzvce",
+    "url": "https://www.fzvce.si/wp-content/uploads/2026/08/Pravilnik-o-napredovanju-FZVCE_sprejet-10.9.25.pdf",
+    "bodovi": 7,
+    "via": "bfs",
+    "datum": "2026-12-25T19:46:44.517781+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 171838,
+    "hash": "85b13d0b966477f0b5f8abc49d8e594ea4d65b59e0f49225dfd915f542067830",
+    "datoteka": "sam-fzvce-85b13d0b9664.pdf"
+   }
+  ],
+  "pravila": [
+   {
+    "pravilo": "opseg_stranica_max",
+    "vrijednost": "5",
+    "citat": "- Kratek opis raziskovalnega problema (do 5 strani).",
+    "stranica": 4,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/12/Pravilnik-magistrsko-delo-2.-stopnja_26.11.24_final.pdf",
+    "hash": "9f6ee4bed344f9b5"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "10",
+    "citat": "izdana pri mednarodni založbi do 10 točk",
+    "stranica": 8,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "hash": "67008f080e6cf20e"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "5",
+    "citat": "izdana pri nacionalni založbi do 5 točk",
+    "stranica": 8,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "hash": "67008f080e6cf20e"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "3",
+    "citat": "izdan pri mednarodni založbi do 3 točke",
+    "stranica": 8,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "hash": "67008f080e6cf20e"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "1",
+    "citat": "izdan pri nacionalni založbi do 1 točka",
+    "stranica": 8,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "hash": "67008f080e6cf20e"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "8",
+    "citat": "leksikon, priročnik, atlas, do 8 točk",
+    "stranica": 8,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "hash": "67008f080e6cf20e"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "3",
+    "citat": "Bibliografija (Cobiss: 2.07) do 3 točke",
+    "stranica": 8,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "hash": "67008f080e6cf20e"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "1",
+    "citat": "prispevki na konferencah do 1 točke",
+    "stranica": 8,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "hash": "67008f080e6cf20e"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "10",
+    "citat": "uvrščene v prvo polovico 10 točk",
+    "stranica": 8,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "hash": "67008f080e6cf20e"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "5",
+    "citat": "ustrezne vsebinske kategorije, 5 točke",
+    "stranica": 8,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "hash": "67008f080e6cf20e"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "3",
+    "citat": "do 3 točke",
+    "stranica": 8,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "hash": "67008f080e6cf20e"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "2",
+    "citat": "izdane pri mednarodni založbi do 2 točki",
+    "stranica": 8,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "hash": "67008f080e6cf20e"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "1",
+    "citat": "izdane pri nacionalni založbi do 1 točka",
+    "stranica": 8,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "hash": "67008f080e6cf20e"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "4",
+    "citat": "Prevajalec monografije do 4 točke",
+    "stranica": 9,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "hash": "67008f080e6cf20e"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "1",
+    "citat": "v drugih revijah do 1 točka",
+    "stranica": 9,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "hash": "67008f080e6cf20e"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "1",
+    "citat": "v drugih revijah do 1 točke",
+    "stranica": 9,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "hash": "67008f080e6cf20e"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "1",
+    "citat": "do 1 točke",
+    "stranica": 9,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "hash": "67008f080e6cf20e"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "2",
+    "citat": "do 2 točki",
+    "stranica": 9,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "hash": "67008f080e6cf20e"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "1",
+    "citat": "do 1 točka",
+    "stranica": 9,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "hash": "67008f080e6cf20e"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "1",
+    "citat": "film, zvočni ali video posnetek do 1 točka",
+    "stranica": 9,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "hash": "67008f080e6cf20e"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "10",
+    "citat": "opredeljuje kot vrhunskega v do 10 točk",
+    "stranica": 9,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "hash": "67008f080e6cf20e"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "5",
+    "citat": "opredeljuje kot pomemben do 5 točk",
+    "stranica": 9,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "hash": "67008f080e6cf20e"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "12",
+    "citat": "učbenik izdan pri mednarodni založbi do 12 točk",
+    "stranica": 10,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "hash": "67008f080e6cf20e"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "8",
+    "citat": "učbenik izdan pri nacionalni založbi do 8 točk",
+    "stranica": 10,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "hash": "67008f080e6cf20e"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "6",
+    "citat": "skripta (Cobiss: 2.05) do 6 točk",
+    "stranica": 10,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "hash": "67008f080e6cf20e"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "4",
+    "citat": "do 4 točke",
+    "stranica": 10,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "hash": "67008f080e6cf20e"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "8",
+    "citat": "do 8 točk",
+    "stranica": 10,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "hash": "67008f080e6cf20e"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "5",
+    "citat": "do 5 točke",
+    "stranica": 10,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "hash": "67008f080e6cf20e"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "2,5",
+    "citat": "- do 10 ur do 2,5 točk",
+    "stranica": 10,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "hash": "67008f080e6cf20e"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "5",
+    "citat": "- 10 do 20 ur do 5 točk",
+    "stranica": 10,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "hash": "67008f080e6cf20e"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "7,5",
+    "citat": "- 20 do 30 ur do 7,5 točk",
+    "stranica": 10,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "hash": "67008f080e6cf20e"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "10",
+    "citat": "- 30 in več ur do 10 točk",
+    "stranica": 10,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "hash": "67008f080e6cf20e"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "1",
+    "citat": "- do 10 ur 1 točka",
+    "stranica": 10,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "hash": "67008f080e6cf20e"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "2",
+    "citat": "- 10 do 20 ur 2 točki",
+    "stranica": 10,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "hash": "67008f080e6cf20e"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "3",
+    "citat": "- 20 do 30 ur 3 točke",
+    "stranica": 10,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "hash": "67008f080e6cf20e"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "4",
+    "citat": "- 30 in več ur 4 točke",
+    "stranica": 10,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "hash": "67008f080e6cf20e"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "0,3",
+    "citat": "0,3 točke",
+    "stranica": 10,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "hash": "67008f080e6cf20e"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "0,5",
+    "citat": "0,5 točke",
+    "stranica": 11,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "hash": "67008f080e6cf20e"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "1",
+    "citat": "fakultetah in mentorstvo na nacionalnih 1 točka",
+    "stranica": 11,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "hash": "67008f080e6cf20e"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "1,5",
+    "citat": "pri specialističnih delih 1,5 točke",
+    "stranica": 11,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "hash": "67008f080e6cf20e"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "3",
+    "citat": "pri znanstvenih magistrskih delih 3 točke",
+    "stranica": 11,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "hash": "67008f080e6cf20e"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "5",
+    "citat": "pri doktoratih 5 točk",
+    "stranica": 11,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "hash": "67008f080e6cf20e"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "15",
+    "citat": "države članice OECD z mednarodno do 15 točk",
+    "stranica": 11,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "hash": "67008f080e6cf20e"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "15",
+    "citat": "izdana pri nacionalni založbi do 15 točk",
+    "stranica": 11,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "hash": "67008f080e6cf20e"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "8",
+    "citat": "članice OECD z mednarodno knjigotrško do 8 točk",
+    "stranica": 11,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "hash": "67008f080e6cf20e"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "6",
+    "citat": "Izdan pri nacionalni založbi do 6 točk",
+    "stranica": 11,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "hash": "67008f080e6cf20e"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "5",
+    "citat": "predavanje na mednarodni konferenci do 5 točk",
+    "stranica": 11,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "hash": "67008f080e6cf20e"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "3",
+    "citat": "predavanje na nacionalni konferenci do 3 točke",
+    "stranica": 11,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "hash": "67008f080e6cf20e"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "15",
+    "citat": "Science do 15 točk",
+    "stranica": 11,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "hash": "67008f080e6cf20e"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "12",
+    "citat": "indeksiranih v SCI Expanded ali SSCI, ki so 12 točk",
+    "stranica": 11,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "hash": "67008f080e6cf20e"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "10",
+    "citat": "10 točke",
+    "stranica": 12,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "hash": "67008f080e6cf20e"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "1",
+    "citat": "drugi izvirni znanstveni članki do 1 točke",
+    "stranica": 12,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "hash": "67008f080e6cf20e"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "15",
+    "citat": "do 15 točk",
+    "stranica": 12,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "hash": "67008f080e6cf20e"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "5",
+    "citat": "domači in drugi patenti do 5 točk",
+    "stranica": 12,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "hash": "67008f080e6cf20e"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "4",
+    "citat": "mednarodnih programov do 4 točke",
+    "stranica": 12,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "hash": "67008f080e6cf20e"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "1",
+    "citat": "bilateralnih meddržavnih programov do 1 točka",
+    "stranica": 12,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "hash": "67008f080e6cf20e"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "0,5",
+    "citat": "do 0,5 točke",
+    "stranica": 12,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/06/Navodila-za-izvajanje-meril-FZVCE_sprejeta_14.6.23.pdf",
+    "hash": "67008f080e6cf20e"
+   }
+  ],
+  "status": "partial",
+  "napomene": [
+   "skenirani PDF bez teksta, treba OCR: https://fzvce.si/wp-content/uploads/2023/06/Pravilnik-o-izvajanju-klinicnega-usposabljanja-na-FZVCE.pdf"
+  ]
+ },
+ {
+  "id": "sam-gea",
+  "name": "Gea College Fakulteta za podjetništvo",
+  "domain": "gea-college.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "sam-iam",
+  "name": "IAM Visoka šola za multimedije",
+  "domain": "iam.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "sam-ibs",
+  "name": "IBS Mednarodna poslovna šola Ljubljana",
+  "domain": "ibs.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "sam-iedc",
+  "name": "IEDC Poslovna šola Bled",
+  "domain": "iedc.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "sam-mfdps",
+  "name": "Mednarodna fakulteta za družbene in poslovne študije Celje",
+  "domain": "mfdps.si",
+  "dokumenti": [
+   {
+    "ustanova": "sam-mfdps",
+    "url": "https://mfdps.si/wp-content/uploads/2025/12/27-2025_Pravilnik-o-doktorskem-studiju-v26.11.2025-1.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:47:25.315105+00:00",
+    "ok": true,
+    "kanal": "wayback:20260712021438",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 198644,
+    "hash": "67992ffdecea665744e3c767138567fdb18dae547293f93cfad2ad2d1f22545e",
+    "datoteka": "sam-mfdps-67992ffdecea.pdf"
+   },
+   {
+    "ustanova": "sam-mfdps",
+    "url": "https://www.issbs.si/press/ISBN/978-961-6813-12-9.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:47:28.562605+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 162514,
+    "hash": "2250e4ec7b5cf31c844c212167957e42488de33a36e0c325c927259b8e33ed05",
+    "datoteka": "sam-mfdps-2250e4ec7b5c.pdf"
+   },
+   {
+    "ustanova": "sam-mfdps",
+    "url": "https://www.issbs.si/press/ISSN/2232-4186/2011-2012.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:47:32.117520+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 1524243,
+    "hash": "67f16ac514490fe2b3550bbc08a2afbc191a616f9816d75229c7e0b1171c0ce3",
+    "datoteka": "sam-mfdps-67f16ac51449.pdf"
+   },
+   {
+    "ustanova": "sam-mfdps",
+    "url": "https://mfdps.si/wp-content/uploads/2026/03/7_2026-Navodila-VKI.pdf",
+    "bodovi": 14,
+    "via": "bfs",
+    "datum": "2026-12-25T19:47:42.026951+00:00",
+    "ok": true,
+    "kanal": "wayback:20260715044851",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 150141,
+    "hash": "a611ba8ee0b9f5075b155b22f9916a45282d1ed0128ef0f2b60324001e0c98b9",
+    "datoteka": "sam-mfdps-a611ba8ee0b9.pdf"
+   },
+   {
+    "ustanova": "sam-mfdps",
+    "url": "https://mfdps.si/wp-content/uploads/2025/05/8_2025-Podrobnejsa-navodila-VKI-1.pdf",
+    "bodovi": 14,
+    "via": "bfs",
+    "datum": "2026-12-25T19:47:44.549784+00:00",
+    "ok": true,
+    "kanal": "wayback:20260715041513",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 180881,
+    "hash": "bad4b15efe946faafc8d7840147642534b5284822b44e9c9fa9ee612dadd548a",
+    "datoteka": "sam-mfdps-bad4b15efe94.pdf"
+   },
+   {
+    "ustanova": "sam-mfdps",
+    "url": "https://mfdps.si/wp-content/uploads/2023/06/12_2023-Podrobnejsa-navodila-VKI.pdf",
+    "bodovi": 14,
+    "via": "bfs",
+    "datum": "2026-12-25T19:47:52.757787+00:00",
+    "ok": true,
+    "kanal": "wayback:20260712040034",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 174734,
+    "hash": "5ad3cf7531458916b383c24e0b1cbfdd47a0a43d86a5e78b618aa91834c8ae28",
+    "datoteka": "sam-mfdps-5ad3cf753145.pdf"
+   },
+   {
+    "ustanova": "sam-mfdps",
+    "url": "https://mfdps.si/wp-content/uploads/2021/09/19_2021-Navodila-Dodatni-letnik-VKI.pdf",
+    "bodovi": 14,
+    "via": "bfs",
+    "datum": "2026-12-25T19:48:04.046465+00:00",
+    "ok": true,
+    "kanal": "wayback:20260712035516",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 149421,
+    "hash": "2c8921f30dd97de8eaf589640a0c75bc235e880acd56354f3798db1daed7e57b",
+    "datoteka": "sam-mfdps-2c8921f30dd9.pdf"
+   },
+   {
+    "ustanova": "sam-mfdps",
+    "url": "https://mfdps.si/wp-content/uploads/2025/12/Priloga-1-k-Merilom-za-presojo-vlog-studentov-MFDPS_Navodila-INP.pdf",
+    "bodovi": 13,
+    "via": "bfs",
+    "datum": "2026-12-25T19:48:06.668959+00:00",
+    "ok": true,
+    "kanal": "wayback:20260712040335",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 104709,
+    "hash": "69d869ef4fd71e0a2c68b81c5fcf53ede75b497ef7b1fea2208b75b2f89cfde4",
+    "datoteka": "sam-mfdps-69d869ef4fd7.pdf"
+   },
+   {
+    "ustanova": "sam-mfdps",
+    "url": "https://mfdps.si/wp-content/uploads/2026/02/22_2025-Pravilnik-o-zakljucku-studija-I.stopnja.pdf",
+    "bodovi": 11,
+    "via": "bfs",
+    "datum": "2026-12-25T19:48:15.825318+00:00",
+    "ok": true,
+    "kanal": "wayback:20260715050844",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 192415,
+    "hash": "bd31aea0b284b025060f99565d42958f7ef71caf584aa52d81dd27b3e14db912",
+    "datoteka": "sam-mfdps-bd31aea0b284.pdf"
+   },
+   {
+    "ustanova": "sam-mfdps",
+    "url": "https://mfdps.si/wp-content/uploads/2026/02/23_2025-Pravilnik-o-zakljucku-studija-II.stopnja.pdf",
+    "bodovi": 11,
+    "via": "bfs",
+    "datum": "2026-12-25T19:48:20.373575+00:00",
+    "ok": true,
+    "kanal": "wayback:20260712030925",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 199220,
+    "hash": "22ad8e9d0c29798af8ed9af58909376a5288be0e18578349d200587aa5aa90fe",
+    "datoteka": "sam-mfdps-22ad8e9d0c29.pdf"
+   }
+  ],
+  "pravila": [
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "APA – American Psychological Association",
+    "stranica": 7,
+    "url": "https://www.issbs.si/press/ISBN/978-961-6813-12-9.pdf",
+    "hash": "2250e4ec7b5cf31c"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "MLA",
+    "citat": "MLA – Modern Language Association",
+    "stranica": 7,
+    "url": "https://www.issbs.si/press/ISBN/978-961-6813-12-9.pdf",
+    "hash": "2250e4ec7b5cf31c"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "strokovnega besedila, poznavanje osnov standardov APA stila pisanja strokovnih besedil",
+    "stranica": 23,
+    "url": "https://www.issbs.si/press/ISSN/2232-4186/2011-2012.pdf",
+    "hash": "67f16ac514490fe2"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "osnov standardov APA stila pisanja strokovnih besedil • Kreativno razmišljanje: povezovanje",
+    "stranica": 28,
+    "url": "https://www.issbs.si/press/ISSN/2232-4186/2011-2012.pdf",
+    "hash": "67f16ac514490fe2"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times",
+    "citat": "New York: Financial Times/",
+    "stranica": 30,
+    "url": "https://www.issbs.si/press/ISSN/2232-4186/2011-2012.pdf",
+    "hash": "67f16ac514490fe2"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "besedila, poznavanje osnov standardov APA stila pisanja strokovnih besedil • Raziskovanje",
+    "stranica": 39,
+    "url": "https://www.issbs.si/press/ISSN/2232-4186/2011-2012.pdf",
+    "hash": "67f16ac514490fe2"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "Chicago",
+    "citat": "Chicago: Irwin McGraw-Hill.",
+    "stranica": 60,
+    "url": "https://www.issbs.si/press/ISSN/2232-4186/2011-2012.pdf",
+    "hash": "67f16ac514490fe2"
+   },
+   {
+    "pravilo": "opseg_besed",
+    "vrijednost": "100 150",
+    "citat": "• povzetek v slovenščini in angleščini (100–150 besed v obeh jezikih) na skupni strani ter",
+    "stranica": 130,
+    "url": "https://www.issbs.si/press/ISSN/2232-4186/2011-2012.pdf",
+    "hash": "67f16ac514490fe2"
+   },
+   {
+    "pravilo": "povzetek_besed",
+    "vrijednost": "150",
+    "citat": "• povzetek v slovenščini in angleščini (100–150 besed v obeh jezikih) na skupni strani ter",
+    "stranica": 130,
+    "url": "https://www.issbs.si/press/ISSN/2232-4186/2011-2012.pdf",
+    "hash": "67f16ac514490fe2"
+   },
+   {
+    "pravilo": "kljucne_besede",
+    "vrijednost": "3",
+    "citat": "dodane ključne besede v slovenščini in angleščini (3–5 ključnih besed za posamezni jezik);",
+    "stranica": 130,
+    "url": "https://www.issbs.si/press/ISSN/2232-4186/2011-2012.pdf",
+    "hash": "67f16ac514490fe2"
+   }
+  ],
+  "status": "partial"
+ },
+ {
+  "id": "sam-mps",
+  "name": "Mednarodna podiplomska šola Jožefa Stefana",
+  "domain": "mps.si",
+  "dokumenti": [
+   {
+    "ustanova": "sam-mps",
+    "url": "https://www.mps.si/dokumenti/splet/obrazci/Kratka_navodila_za_pripravo_dela_SLO.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:46:49.558308+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 92835,
+    "hash": "694a61acd8ec87595c8ac26f1d3ac98c39ef9cd66cde218bc15dd5b7b555078a",
+    "datoteka": "sam-mps-694a61acd8ec.pdf"
+   },
+   {
+    "ustanova": "sam-mps",
+    "url": "https://www.mps.si/documents/4/Pravilnik_o_magistrskem_in_doktorskem_studiju_10072018.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:46:51.339067+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 827760,
+    "hash": "40d229f3ab4a1dddb33a745eb17a80beb102d5277f5584d5144623b7bab61dde",
+    "datoteka": "sam-mps-40d229f3ab4a.pdf"
+   },
+   {
+    "ustanova": "sam-mps",
+    "url": "https://www.mps.si/documents/155/Navodila_KOC_3.0-verzija_2.0-koncna-verzija.pdf",
+    "bodovi": 11,
+    "via": "bfs",
+    "datum": "2026-12-25T19:46:52.908863+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 569011,
+    "hash": "88d3cb27a8584c6dad3ec9fcd4e7a1f30e1795480f47f0ea6ea8fcd43bd6316a",
+    "datoteka": "sam-mps-88d3cb27a858.pdf"
+   }
+  ],
+  "pravila": [],
+  "status": "partial"
+ },
+ {
+  "id": "sam-noa",
+  "name": "NOA visoka šola",
+  "domain": "mynoa.com",
+  "dokumenti": [
+   {
+    "ustanova": "sam-noa",
+    "url": "https://www.mynoa.com/_files/ugd/c0d275_3974967423084838acf2bd3824848590.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:46:42.186390+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 371875,
+    "hash": "9b14fe1cce23080d1a40b05b4092752861ed30b6298358f82cdd26b1d6a3e1b8",
+    "datoteka": "sam-noa-9b14fe1cce23.pdf"
+   }
+  ],
+  "pravila": [],
+  "status": "partial"
+ },
+ {
+  "id": "sam-zrc",
+  "name": "Podiplomska šola ZRC SAZU",
+  "domain": "ps-zrc-sazu.org",
+  "dokumenti": [
+   {
+    "ustanova": "sam-zrc",
+    "url": "https://ps-zrc-sazu.org/wp-content/uploads/2026/03/PRAVILNIK-O-STUDIJU-2-3-STOPNJE-2026.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:47:26.832832+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 306107,
+    "hash": "303f024a7a1831f546bf5a52217f24f777ee02575df2fb2accec01e3a27d57cf",
+    "datoteka": "sam-zrc-303f024a7a18.pdf"
+   },
+   {
+    "ustanova": "sam-zrc",
+    "url": "https://ps-zrc-sazu.org/wp-content/uploads/2018/10/Telban_Skripta_2014.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:47:32.733080+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 3062944,
+    "hash": "a0fb48b0997bdd58495ac0914c79e7910f766caf5e8dc023c29546dbf65ecf99",
+    "datoteka": "sam-zrc-a0fb48b0997b.pdf"
+   },
+   {
+    "ustanova": "sam-zrc",
+    "url": "https://ps-zrc-sazu.org/wp-content/uploads/2026/03/Pravilnik-o-studiju-na-programih-2-3-stopnje-2026.pdf",
+    "bodovi": 11,
+    "via": "bfs",
+    "datum": "2026-12-25T19:47:34.483692+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 304655,
+    "hash": "fbcde09daa7b0a30d3a5c40d127f8483ea696c30375b69e8cb410054033d4d42",
+    "datoteka": "sam-zrc-fbcde09daa7b.pdf"
+   },
+   {
+    "ustanova": "sam-zrc",
+    "url": "https://ps-zrc-sazu.org/wp-content/uploads/2025/09/PS_ZRC_SAZU_NES_2025-2028-2.pdf",
+    "bodovi": 6,
+    "via": "bfs",
+    "datum": "2026-12-25T19:47:37.280356+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 950914,
+    "hash": "1f211668e109b7e2d0d2d8cbdd0074dce4b2877ac34f6ec35688b113a2566dd8",
+    "datoteka": "sam-zrc-1f211668e109.pdf"
+   },
+   {
+    "ustanova": "sam-zrc",
+    "url": "https://ps-zrc-sazu.org/wp-content/uploads/2026/02/Samoevalvacijsko-porocilo-PS-ZRC-SAZU-2023_2024.pdf",
+    "bodovi": 6,
+    "via": "bfs",
+    "datum": "2026-12-25T19:47:40.539790+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 2524128,
+    "hash": "fc4a9c81600e4c3c62de5efb9ad41a37c0145e17a1f1ea07da801c15a7de9e22",
+    "datoteka": "sam-zrc-fc4a9c81600e.pdf"
+   }
+  ],
+  "pravila": [
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "8 15",
+    "citat": "8 in 15 stranmi (na strani je približno 1.800 znakov s presledki), brez literature",
+    "stranica": 12,
+    "url": "https://ps-zrc-sazu.org/wp-content/uploads/2026/03/PRAVILNIK-O-STUDIJU-2-3-STOPNJE-2026.pdf",
+    "hash": "303f024a7a1831f5"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "način citiranja",
+    "citat": "uporablja enoten, z vedo usklajen način citiranja in navajanja literature.",
+    "stranica": 12,
+    "url": "https://ps-zrc-sazu.org/wp-content/uploads/2026/03/PRAVILNIK-O-STUDIJU-2-3-STOPNJE-2026.pdf",
+    "hash": "303f024a7a1831f5"
+   },
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "160 350",
+    "citat": "Disertacija praviloma ni krajša od 160 strani in ne daljša od 350 strani brez prilog",
+    "stranica": 17,
+    "url": "https://ps-zrc-sazu.org/wp-content/uploads/2026/03/PRAVILNIK-O-STUDIJU-2-3-STOPNJE-2026.pdf",
+    "hash": "303f024a7a1831f5"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "način citiranja",
+    "citat": "z vedo usklajen način citiranja in navajanja literature.",
+    "stranica": 17,
+    "url": "https://ps-zrc-sazu.org/wp-content/uploads/2026/03/PRAVILNIK-O-STUDIJU-2-3-STOPNJE-2026.pdf",
+    "hash": "303f024a7a1831f5"
+   },
+   {
+    "pravilo": "opseg_besed",
+    "vrijednost": "100 200",
+    "citat": "izvlečku (100 – 200 besed), ki se skozi",
+    "stranica": 28,
+    "url": "https://ps-zrc-sazu.org/wp-content/uploads/2018/10/Telban_Skripta_2014.pdf",
+    "hash": "a0fb48b0997bdd58"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "načine citiranja",
+    "citat": "načine citiranja in beleženja referenc.",
+    "stranica": 52,
+    "url": "https://ps-zrc-sazu.org/wp-content/uploads/2018/10/Telban_Skripta_2014.pdf",
+    "hash": "a0fb48b0997bdd58"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "MLA",
+    "citat": "\u0001 MLA (Modern Language Association) sistem",
+    "stranica": 53,
+    "url": "https://ps-zrc-sazu.org/wp-content/uploads/2018/10/Telban_Skripta_2014.pdf",
+    "hash": "a0fb48b0997bdd58"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "\u0001 APA (American Psychological Association)",
+    "stranica": 53,
+    "url": "https://ps-zrc-sazu.org/wp-content/uploads/2018/10/Telban_Skripta_2014.pdf",
+    "hash": "a0fb48b0997bdd58"
+   },
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "8 15",
+    "citat": "8 in 15 stranmi (na strani je približno 1.800 znakov s presledki), brez literature",
+    "stranica": 12,
+    "url": "https://ps-zrc-sazu.org/wp-content/uploads/2026/03/Pravilnik-o-studiju-na-programih-2-3-stopnje-2026.pdf",
+    "hash": "fbcde09daa7b0a30"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "način citiranja",
+    "citat": "uporablja enoten, z vedo usklajen način citiranja in navajanja literature.",
+    "stranica": 12,
+    "url": "https://ps-zrc-sazu.org/wp-content/uploads/2026/03/Pravilnik-o-studiju-na-programih-2-3-stopnje-2026.pdf",
+    "hash": "fbcde09daa7b0a30"
+   },
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "160 350",
+    "citat": "Disertacija praviloma ni krajša od 160 strani in ne daljša od 350 strani brez prilog",
+    "stranica": 17,
+    "url": "https://ps-zrc-sazu.org/wp-content/uploads/2026/03/Pravilnik-o-studiju-na-programih-2-3-stopnje-2026.pdf",
+    "hash": "fbcde09daa7b0a30"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "način citiranja",
+    "citat": "z vedo usklajen način citiranja in navajanja literature.",
+    "stranica": 17,
+    "url": "https://ps-zrc-sazu.org/wp-content/uploads/2026/03/Pravilnik-o-studiju-na-programih-2-3-stopnje-2026.pdf",
+    "hash": "fbcde09daa7b0a30"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "IEEE",
+    "citat": "IEEE access,",
+    "stranica": 74,
+    "url": "https://ps-zrc-sazu.org/wp-content/uploads/2026/02/Samoevalvacijsko-porocilo-PS-ZRC-SAZU-2023_2024.pdf",
+    "hash": "fc4a9c81600e4c3c"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "ieee",
+    "citat": "https://ieeexplore.ieee.org/document/10217790",
+    "stranica": 74,
+    "url": "https://ps-zrc-sazu.org/wp-content/uploads/2026/02/Samoevalvacijsko-porocilo-PS-ZRC-SAZU-2023_2024.pdf",
+    "hash": "fc4a9c81600e4c3c"
+   }
+  ],
+  "status": "partial"
+ }
+]

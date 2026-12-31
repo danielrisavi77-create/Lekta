@@ -1,0 +1,1129 @@
+[
+ {
+  "id": "sam-ava",
+  "name": "Akademija za vizualne umetnosti",
+  "domain": "ava.si",
+  "dokumenti": [
+   {
+    "ustanova": "sam-ava",
+    "url": "https://www.ava.si/wp-content/uploads/2024/04/Pravilnik_in_navodila_za_pisanje_magistrskega_dela.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:45:22.669805+00:00",
+    "ok": true,
+    "kanal": "wayback:20250612001648",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 360991,
+    "hash": "b09e2389708a1c170167b07e9175ebbbb9eb6033de58dcdfb5618abbc842cb19",
+    "datoteka": "sam-ava-b09e2389708a.pdf"
+   },
+   {
+    "ustanova": "sam-ava",
+    "url": "https://www.ava.si/wp-content/uploads/2018/11/Pravilnik-in-navodila-za-pisanje-diplomskega-dela.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:45:38.132496+00:00",
+    "ok": true,
+    "kanal": "wayback:20260710195808",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 1483828,
+    "hash": "82edc64d57b844b34a3809387ab6723c9371f977171847f2c63150b1a6dd4061",
+    "datoteka": "sam-ava-82edc64d57b8.pdf"
+   }
+  ],
+  "pravila": [
+   {
+    "pravilo": "opseg_besed",
+    "vrijednost": "500 700",
+    "citat": "- povzetek v slovenskem ali angleškem jeziku (500 – 700 besed) in ključne besede (3",
+    "stranica": 7,
+    "url": "https://www.ava.si/wp-content/uploads/2024/04/Pravilnik_in_navodila_za_pisanje_magistrskega_dela.pdf",
+    "hash": "b09e2389708a1c17"
+   },
+   {
+    "pravilo": "povzetek_besed",
+    "vrijednost": "700",
+    "citat": "- povzetek v slovenskem ali angleškem jeziku (500 – 700 besed) in ključne besede (3",
+    "stranica": 7,
+    "url": "https://www.ava.si/wp-content/uploads/2024/04/Pravilnik_in_navodila_za_pisanje_magistrskega_dela.pdf",
+    "hash": "b09e2389708a1c17"
+   },
+   {
+    "pravilo": "kljucne_besede",
+    "vrijednost": "3",
+    "citat": "- povzetek v slovenskem ali angleškem jeziku (500 – 700 besed) in ključne besede (3",
+    "stranica": 7,
+    "url": "https://www.ava.si/wp-content/uploads/2024/04/Pravilnik_in_navodila_za_pisanje_magistrskega_dela.pdf",
+    "hash": "b09e2389708a1c17"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "dvojni",
+    "citat": "uporablja dvojni razmik (nastavitev 1,5) z velikostjo pisave 12, medtem ko se pri",
+    "stranica": 9,
+    "url": "https://www.ava.si/wp-content/uploads/2024/04/Pravilnik_in_navodila_za_pisanje_magistrskega_dela.pdf",
+    "hash": "b09e2389708a1c17"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "enojni",
+    "citat": "citiranju in referencah uporablja enojni razmik.",
+    "stranica": 9,
+    "url": "https://www.ava.si/wp-content/uploads/2024/04/Pravilnik_in_navodila_za_pisanje_magistrskega_dela.pdf",
+    "hash": "b09e2389708a1c17"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "40 mm",
+    "citat": "notranjega roba strani vsaj 40 mm, medtem ko ostali razmiki ne smejo biti manjši od 15",
+    "stranica": 9,
+    "url": "https://www.ava.si/wp-content/uploads/2024/04/Pravilnik_in_navodila_za_pisanje_magistrskega_dela.pdf",
+    "hash": "b09e2389708a1c17"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "navajanje virov",
+    "citat": "Za navajanje virov pri pisanju seminarskih nalog, diplomskih in magistrskih del na",
+    "stranica": 12,
+    "url": "https://www.ava.si/wp-content/uploads/2024/04/Pravilnik_in_navodila_za_pisanje_magistrskega_dela.pdf",
+    "hash": "b09e2389708a1c17"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "harvard",
+    "citat": "http://libweb.anglia.ac.uk/referencing/harvard.htm)",
+    "stranica": 12,
+    "url": "https://www.ava.si/wp-content/uploads/2024/04/Pravilnik_in_navodila_za_pisanje_magistrskega_dela.pdf",
+    "hash": "b09e2389708a1c17"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "NAVAJANJE VIROV",
+    "citat": "NAVAJANJE VIROV V BESEDILU",
+    "stranica": 13,
+    "url": "https://www.ava.si/wp-content/uploads/2024/04/Pravilnik_in_navodila_za_pisanje_magistrskega_dela.pdf",
+    "hash": "b09e2389708a1c17"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "harvard",
+    "citat": "Za podrobnejša navodila glejte http://libweb.anglia.ac.uk/referencing/harvard.htm",
+    "stranica": 15,
+    "url": "https://www.ava.si/wp-content/uploads/2024/04/Pravilnik_in_navodila_za_pisanje_magistrskega_dela.pdf",
+    "hash": "b09e2389708a1c17"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "harvard",
+    "citat": "https://library.aru.ac.uk/referencing/harvard.htm",
+    "stranica": 17,
+    "url": "https://www.ava.si/wp-content/uploads/2024/04/Pravilnik_in_navodila_za_pisanje_magistrskega_dela.pdf",
+    "hash": "b09e2389708a1c17"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "navajanje virov",
+    "citat": "– sem poskrbel_a za ustrezno navajanje virov in literature, kot je določeno v",
+    "stranica": 18,
+    "url": "https://www.ava.si/wp-content/uploads/2024/04/Pravilnik_in_navodila_za_pisanje_magistrskega_dela.pdf",
+    "hash": "b09e2389708a1c17"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "navajanje virov",
+    "citat": "– se zavedam, da so plagiatorstvo, neustrezna uporaba in navajanje virov in",
+    "stranica": 18,
+    "url": "https://www.ava.si/wp-content/uploads/2024/04/Pravilnik_in_navodila_za_pisanje_magistrskega_dela.pdf",
+    "hash": "b09e2389708a1c17"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "navajanje virov",
+    "citat": "neustrezna uporaba in navajanje virov;",
+    "stranica": 18,
+    "url": "https://www.ava.si/wp-content/uploads/2024/04/Pravilnik_in_navodila_za_pisanje_magistrskega_dela.pdf",
+    "hash": "b09e2389708a1c17"
+   },
+   {
+    "pravilo": "opseg_besed",
+    "vrijednost": "300 500",
+    "citat": "- povzetek v angleškem jeziku (300 – 500 besed) in ključne besede (3 – 5) v",
+    "stranica": 7,
+    "url": "https://www.ava.si/wp-content/uploads/2018/11/Pravilnik-in-navodila-za-pisanje-diplomskega-dela.pdf",
+    "hash": "82edc64d57b844b3"
+   },
+   {
+    "pravilo": "povzetek_besed",
+    "vrijednost": "500",
+    "citat": "- povzetek v angleškem jeziku (300 – 500 besed) in ključne besede (3 – 5) v",
+    "stranica": 7,
+    "url": "https://www.ava.si/wp-content/uploads/2018/11/Pravilnik-in-navodila-za-pisanje-diplomskega-dela.pdf",
+    "hash": "82edc64d57b844b3"
+   },
+   {
+    "pravilo": "kljucne_besede",
+    "vrijednost": "3",
+    "citat": "- povzetek v angleškem jeziku (300 – 500 besed) in ključne besede (3 – 5) v",
+    "stranica": 7,
+    "url": "https://www.ava.si/wp-content/uploads/2018/11/Pravilnik-in-navodila-za-pisanje-diplomskega-dela.pdf",
+    "hash": "82edc64d57b844b3"
+   },
+   {
+    "pravilo": "opseg_besed",
+    "vrijednost": "300 500",
+    "citat": "citatov) ter imeti angleški povzetek dolžine 300-500 besed.",
+    "stranica": 9,
+    "url": "https://www.ava.si/wp-content/uploads/2018/11/Pravilnik-in-navodila-za-pisanje-diplomskega-dela.pdf",
+    "hash": "82edc64d57b844b3"
+   },
+   {
+    "pravilo": "povzetek_besed",
+    "vrijednost": "500",
+    "citat": "citatov) ter imeti angleški povzetek dolžine 300-500 besed.",
+    "stranica": 9,
+    "url": "https://www.ava.si/wp-content/uploads/2018/11/Pravilnik-in-navodila-za-pisanje-diplomskega-dela.pdf",
+    "hash": "82edc64d57b844b3"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "dvojni",
+    "citat": "uporablja dvojni razmik (nastavitev 1,5) z velikostjo pisave 12, medtem ko se pri",
+    "stranica": 9,
+    "url": "https://www.ava.si/wp-content/uploads/2018/11/Pravilnik-in-navodila-za-pisanje-diplomskega-dela.pdf",
+    "hash": "82edc64d57b844b3"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "enojni",
+    "citat": "citiranju in referencah uporablja enojni razmik.",
+    "stranica": 9,
+    "url": "https://www.ava.si/wp-content/uploads/2018/11/Pravilnik-in-navodila-za-pisanje-diplomskega-dela.pdf",
+    "hash": "82edc64d57b844b3"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "40 mm",
+    "citat": "notranjega roba strani vsaj 40 mm, medtem ko ostali razmiki ne smejo biti manjši od 15",
+    "stranica": 9,
+    "url": "https://www.ava.si/wp-content/uploads/2018/11/Pravilnik-in-navodila-za-pisanje-diplomskega-dela.pdf",
+    "hash": "82edc64d57b844b3"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "navajanje virov",
+    "citat": "Za navajanje virov pri pisanju seminarskih nalog in diplomskih del na Akademiji za",
+    "stranica": 13,
+    "url": "https://www.ava.si/wp-content/uploads/2018/11/Pravilnik-in-navodila-za-pisanje-diplomskega-dela.pdf",
+    "hash": "82edc64d57b844b3"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "harvard",
+    "citat": "http://libweb.anglia.ac.uk/referencing/harvard.htm)",
+    "stranica": 13,
+    "url": "https://www.ava.si/wp-content/uploads/2018/11/Pravilnik-in-navodila-za-pisanje-diplomskega-dela.pdf",
+    "hash": "82edc64d57b844b3"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "NAVAJANJE VIROV",
+    "citat": "NAVAJANJE VIROV V BESEDILU",
+    "stranica": 14,
+    "url": "https://www.ava.si/wp-content/uploads/2018/11/Pravilnik-in-navodila-za-pisanje-diplomskega-dela.pdf",
+    "hash": "82edc64d57b844b3"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "harvard",
+    "citat": "Za podrobnejša navodila glejte http://libweb.anglia.ac.uk/referencing/harvard.htm",
+    "stranica": 16,
+    "url": "https://www.ava.si/wp-content/uploads/2018/11/Pravilnik-in-navodila-za-pisanje-diplomskega-dela.pdf",
+    "hash": "82edc64d57b844b3"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "harvard",
+    "citat": "ibweb.anglia.ac.uk/referencing/harvard.htm",
+    "stranica": 18,
+    "url": "https://www.ava.si/wp-content/uploads/2018/11/Pravilnik-in-navodila-za-pisanje-diplomskega-dela.pdf",
+    "hash": "82edc64d57b844b3"
+   }
+  ],
+  "status": "partial"
+ },
+ {
+  "id": "sam-b2",
+  "name": "B2 Visoka šola za poslovne vede",
+  "domain": "vspv.si",
+  "dokumenti": [
+   {
+    "ustanova": "sam-b2",
+    "url": "https://www.vspv.si/uploads/1-ipr_navodila_za_avtorje_1.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:45:19.718832+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 188299,
+    "hash": "d87075505128f6aca460c21f8896d6c1b2ac44f6cf2b84f3be8ece8d57d1827a",
+    "datoteka": "sam-b2-d87075505128.pdf"
+   },
+   {
+    "ustanova": "sam-b2",
+    "url": "https://www.vspv.si/uploads/2-ipr_predloga_prispevka_word_final_2.docx",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:45:20.966538+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "bajtova": 130251,
+    "hash": "893c38b23c1320a7658279675635e42d67e332edb55f8684cbc022b849644251",
+    "datoteka": "sam-b2-893c38b23c13.docx"
+   },
+   {
+    "ustanova": "sam-b2",
+    "url": "https://www.vspv.si/uploads/izpitni_pravilnik_2025.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:45:22.333167+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 198356,
+    "hash": "e27f84e0fb05b8c85cd431bcecda7617494c23f6a21c3accc867efded6a0a9a2",
+    "datoteka": "sam-b2-e27f84e0fb05.pdf"
+   },
+   {
+    "ustanova": "sam-b2",
+    "url": "https://www.vspv.si/uploads/visoka_sola/datoteke/izpitni_pravilnik.pdf",
+    "bodovi": 7,
+    "via": "wayback-cdx",
+    "datum": "2026-12-25T19:45:23.779566+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 218672,
+    "hash": "79114bbfa749b69c0c83e828615b501216bb3eb37ec682d566fee648e1f2d7ec",
+    "datoteka": "sam-b2-79114bbfa749.pdf"
+   },
+   {
+    "ustanova": "sam-b2",
+    "url": "https://www.vspv.si/uploads/visoka_sola/datoteke/pravilnik_o_ocenjevanju_kakovosti_1.pdf",
+    "bodovi": 7,
+    "via": "wayback-cdx",
+    "datum": "2026-12-25T19:45:25.202935+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 146494,
+    "hash": "09abf20dd5d0cc488081b3c47702fdb96415ff24afd75ffa259cf04f39cb1cfa",
+    "datoteka": "sam-b2-09abf20dd5d0.pdf"
+   },
+   {
+    "ustanova": "sam-b2",
+    "url": "https://www.vspv.si/uploads/zaposleni_novo/pravilnik_o_priznavanju_znanj_in_spretnosti.pdf",
+    "bodovi": 7,
+    "via": "wayback-cdx",
+    "datum": "2026-12-25T19:45:26.509816+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 317654,
+    "hash": "f442349d3267d542a375d6c519a12951fb07d30704bed5411dfa09e332184eda",
+    "datoteka": "sam-b2-f442349d3267.pdf"
+   }
+  ],
+  "pravila": [
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "• Prispevki morajo biti napisani v skladu z APA stilom, 7.",
+    "stranica": 2,
+    "url": "https://www.vspv.si/uploads/1-ipr_navodila_za_avtorje_1.pdf",
+    "hash": "d87075505128f6ac"
+   },
+   {
+    "pravilo": "opseg_besed",
+    "vrijednost": "2000 7000",
+    "citat": "• Predlagana dolžina članka je običajno od 2000 do 7000 besed (brez slik, tabel in",
+    "stranica": 2,
+    "url": "https://www.vspv.si/uploads/1-ipr_navodila_za_avtorje_1.pdf",
+    "hash": "d87075505128f6ac"
+   },
+   {
+    "pravilo": "povzetek_besed",
+    "vrijednost": "250",
+    "citat": "• Povzetek mora običajno obsegati najmanj 150 in največ 250 besed (predstavite cilje in",
+    "stranica": 2,
+    "url": "https://www.vspv.si/uploads/1-ipr_navodila_za_avtorje_1.pdf",
+    "hash": "d87075505128f6ac"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "• Prispevki naj bodo oblikovani s presledkom 1,2, v Times New Roman pisavi, velikost",
+    "stranica": 2,
+    "url": "https://www.vspv.si/uploads/1-ipr_navodila_za_avtorje_1.pdf",
+    "hash": "d87075505128f6ac"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "viri in literature morajo biti zapisani v skladu z APA stilom, 7.",
+    "stranica": 2,
+    "url": "https://www.vspv.si/uploads/1-ipr_navodila_za_avtorje_1.pdf",
+    "hash": "d87075505128f6ac"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "predloga DOCX, pismo iz XML-a: ['Arial', 'Consolas', 'Times New Roman', 'Verdana']",
+    "stranica": 1,
+    "url": "https://www.vspv.si/uploads/2-ipr_predloga_prispevka_word_final_2.docx",
+    "hash": "893c38b23c1320a7"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "{'gore': 25.0, 'dolje': 25.0, 'lijevo': 20.0, 'desno': 20.0}",
+    "citat": "predloga DOCX, margine mm iz XML-a: {'gore': 25.0, 'dolje': 25.0, 'lijevo': 20.0, 'desno': 20.0}",
+    "stranica": 1,
+    "url": "https://www.vspv.si/uploads/2-ipr_predloga_prispevka_word_final_2.docx",
+    "hash": "893c38b23c1320a7"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "1.0",
+    "citat": "predloga DOCX, prored iz XML-a: [1.0, 1.15, 1.2]",
+    "stranica": 1,
+    "url": "https://www.vspv.si/uploads/2-ipr_predloga_prispevka_word_final_2.docx",
+    "hash": "893c38b23c1320a7"
+   },
+   {
+    "pravilo": "povzetek_besed",
+    "vrijednost": "150",
+    "citat": "NASLOV PRISPEVKA Ime in Priimek 1 , Institucija, država, *ORCID številka Ime in Priimek 2 , Institucija, država, *ORCID številka Povzetek Vsak prispevek mora imeti okoli 150 besed povzetka (ključna vsebina, ki jo obravnava prispevek, cilj/i prispevka, ključne ugotovitve).",
+    "stranica": 1,
+    "url": "https://www.vspv.si/uploads/2-ipr_predloga_prispevka_word_final_2.docx",
+    "hash": "893c38b23c1320a7"
+   },
+   {
+    "pravilo": "kljucne_besede",
+    "vrijednost": "3",
+    "citat": "Ključne besede: zapišite 3–5 ključnih besed, ki najbolje opisujejo vsebino vašega članka Uvod Če v svojem delu uporabljate izraze »seminarska naloga«, »projektna naloga« ali podobno, namesto slednjih izrazov pišite »članek«.",
+    "stranica": 1,
+    "url": "https://www.vspv.si/uploads/2-ipr_predloga_prispevka_word_final_2.docx",
+    "hash": "893c38b23c1320a7"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Slog navaden je v pisavi Times New Roman, velikost 12, medvrstični razmik je nastavljen na 1,2.",
+    "stranica": 1,
+    "url": "https://www.vspv.si/uploads/2-ipr_predloga_prispevka_word_final_2.docx",
+    "hash": "893c38b23c1320a7"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "1,2",
+    "citat": "Slog navaden je v pisavi Times New Roman, velikost 12, medvrstični razmik je nastavljen na 1,2.",
+    "stranica": 1,
+    "url": "https://www.vspv.si/uploads/2-ipr_predloga_prispevka_word_final_2.docx",
+    "hash": "893c38b23c1320a7"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "6",
+    "citat": "Po odstavku je 6 pt razmika.",
+    "stranica": 1,
+    "url": "https://www.vspv.si/uploads/2-ipr_predloga_prispevka_word_final_2.docx",
+    "hash": "893c38b23c1320a7"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "24",
+    "citat": "Pomembni so tudi razmiki pred in za odstavkom pri naslovnih slogih: naslov 1: pred odstavkom 24 pt, za odstavkom 18 pt naslov 2 in 3: pred odstavkom 24 pt, za odstavkom 18 pt Besedilo naj bo zapisano v skladu s 7.",
+    "stranica": 1,
+    "url": "https://www.vspv.si/uploads/2-ipr_predloga_prispevka_word_final_2.docx",
+    "hash": "893c38b23c1320a7"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "izdajo American Psychological Association (v nadaljevanju: APA standard).",
+    "stranica": 1,
+    "url": "https://www.vspv.si/uploads/2-ipr_predloga_prispevka_word_final_2.docx",
+    "hash": "893c38b23c1320a7"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "Vse o navajanju virov po APA standardu najdete na njihovi spletni strani www.apastyle.org .",
+    "stranica": 1,
+    "url": "https://www.vspv.si/uploads/2-ipr_predloga_prispevka_word_final_2.docx",
+    "hash": "893c38b23c1320a7"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "Pomembno je, da vse vire in literaturo citirate v skladu z APA standard om .",
+    "stranica": 1,
+    "url": "https://www.vspv.si/uploads/2-ipr_predloga_prispevka_word_final_2.docx",
+    "hash": "893c38b23c1320a7"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "V nadaljevanju podajamo nabor izbranih osnovnih rešitev v APA sistemu navajanja bibliografskih referenc: Monografija z enim avtorjem Kotler, P.",
+    "stranica": 1,
+    "url": "https://www.vspv.si/uploads/2-ipr_predloga_prispevka_word_final_2.docx",
+    "hash": "893c38b23c1320a7"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "Opomba: APA sistem sicer zahte v a navedbo pri i m k a in prve za č etn i ce im en a produc en ta a l i izvršnega producenta.",
+    "stranica": 1,
+    "url": "https://www.vspv.si/uploads/2-ipr_predloga_prispevka_word_final_2.docx",
+    "hash": "893c38b23c1320a7"
+   }
+  ],
+  "status": "verified-oblik",
+  "predlozak": [
+   {
+    "url": "https://www.vspv.si/uploads/2-ipr_predloga_prispevka_word_final_2.docx",
+    "hash": "893c38b23c1320a7",
+    "margine_mm": {
+     "gore": 25.0,
+     "dolje": 25.0,
+     "lijevo": 20.0,
+     "desno": 20.0
+    },
+    "pisma": [
+     "Arial",
+     "Consolas",
+     "Times New Roman",
+     "Verdana"
+    ],
+    "velicine_pt": [
+     10.0,
+     10.5,
+     11.0,
+     12.0,
+     13.0,
+     14.0,
+     7.0
+    ],
+    "prored": [
+     1.0,
+     1.15,
+     1.2
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sam-doba",
+  "name": "DOBA Fakulteta",
+  "domain": "fakulteta.doba.si",
+  "dokumenti": [
+   {
+    "ustanova": "sam-doba",
+    "url": "https://www.fakulteta.doba.si/upload/akti_df/navodila_za_pripravo_pisnih_nalog_na_dodiplomskem_in_magistrskem_studiju.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:45:06.782128+00:00",
+    "ok": true,
+    "kanal": "wayback:20250805063443",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 1488069,
+    "hash": "cf5ee91239645581174d7d10005e85bd079ddaed31475dca0c6c9a666ccda80e",
+    "datoteka": "sam-doba-cf5ee9123964.pdf"
+   },
+   {
+    "ustanova": "sam-doba",
+    "url": "https://www.fakulteta.doba.si/upload/akti_df/prirocnik_za_pisanje_magistrskih_nalog.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:45:15.884578+00:00",
+    "ok": true,
+    "kanal": "wayback:20250810000150",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 294152,
+    "hash": "e9bbdce3c9abc0d53fc58c55a8f656dcb93599fc831b8025fe3c9b59a3f266d6",
+    "datoteka": "sam-doba-e9bbdce3c9ab.pdf"
+   },
+   {
+    "ustanova": "sam-doba",
+    "url": "https://www.fakulteta.doba.si/upload/akti_df/pravilnik_o_diplomiranju_v_drugostopenjskih_magistrskih_studijskih_programih.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:45:38.410697+00:00",
+    "ok": true,
+    "kanal": "wayback:20240914005429",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 260954,
+    "hash": "9d143d30bd0009e4c0261492822854dbfac402520a6b76da5de5a8cbe170298d",
+    "datoteka": "sam-doba-9d143d30bd00.pdf"
+   }
+  ],
+  "pravila": [
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "NAVAJANJE VIROV",
+    "citat": "NAVAJANJE VIROV IN PLAGIARIZEM .....................................................................................",
+    "stranica": 4,
+    "url": "https://www.fakulteta.doba.si/upload/akti_df/navodila_za_pripravo_pisnih_nalog_na_dodiplomskem_in_magistrskem_studiju.pdf",
+    "hash": "cf5ee91239645581"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "Navajanje virov",
+    "citat": "5.3 Navajanje virov ...........................................................................................................................",
+    "stranica": 4,
+    "url": "https://www.fakulteta.doba.si/upload/akti_df/navodila_za_pripravo_pisnih_nalog_na_dodiplomskem_in_magistrskem_studiju.pdf",
+    "hash": "cf5ee91239645581"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "5.3.1 Neposredno navajanje virov po APA slogu .........................................................................",
+    "stranica": 4,
+    "url": "https://www.fakulteta.doba.si/upload/akti_df/navodila_za_pripravo_pisnih_nalog_na_dodiplomskem_in_magistrskem_studiju.pdf",
+    "hash": "cf5ee91239645581"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "navajanje virov",
+    "citat": "5.3.1 Neposredno navajanje virov po APA slogu .........................................................................",
+    "stranica": 4,
+    "url": "https://www.fakulteta.doba.si/upload/akti_df/navodila_za_pripravo_pisnih_nalog_na_dodiplomskem_in_magistrskem_studiju.pdf",
+    "hash": "cf5ee91239645581"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "5.3.3 Posredno navajanje virov po APA slogu .............................................................................",
+    "stranica": 4,
+    "url": "https://www.fakulteta.doba.si/upload/akti_df/navodila_za_pripravo_pisnih_nalog_na_dodiplomskem_in_magistrskem_studiju.pdf",
+    "hash": "cf5ee91239645581"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "navajanje virov",
+    "citat": "5.3.3 Posredno navajanje virov po APA slogu .............................................................................",
+    "stranica": 4,
+    "url": "https://www.fakulteta.doba.si/upload/akti_df/navodila_za_pripravo_pisnih_nalog_na_dodiplomskem_in_magistrskem_studiju.pdf",
+    "hash": "cf5ee91239645581"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "Navajanje virov",
+    "citat": "5.3.4 Navajanje virov v seznamu uporabljenih virov na koncu besedila/naloge ..........................",
+    "stranica": 4,
+    "url": "https://www.fakulteta.doba.si/upload/akti_df/navodila_za_pripravo_pisnih_nalog_na_dodiplomskem_in_magistrskem_studiju.pdf",
+    "hash": "cf5ee91239645581"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "navajanje virov",
+    "citat": "naloge in navajanje virov, je skupen za vse pisne naloge na DOBA Fakulteti.",
+    "stranica": 6,
+    "url": "https://www.fakulteta.doba.si/upload/akti_df/navodila_za_pripravo_pisnih_nalog_na_dodiplomskem_in_magistrskem_studiju.pdf",
+    "hash": "cf5ee91239645581"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "Navajanje virov",
+    "citat": "Navajanje virov (ustrezno in korektno navajanje virov;",
+    "stranica": 9,
+    "url": "https://www.fakulteta.doba.si/upload/akti_df/navodila_za_pripravo_pisnih_nalog_na_dodiplomskem_in_magistrskem_studiju.pdf",
+    "hash": "cf5ee91239645581"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "navajanje virov",
+    "citat": "Glejte ustrezna navodila za navajanje virov v poglavju 5.3.",
+    "stranica": 17,
+    "url": "https://www.fakulteta.doba.si/upload/akti_df/navodila_za_pripravo_pisnih_nalog_na_dodiplomskem_in_magistrskem_studiju.pdf",
+    "hash": "cf5ee91239645581"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": " Besedilo je pisano s pisavo Times New Roman.",
+    "stranica": 20,
+    "url": "https://www.fakulteta.doba.si/upload/akti_df/navodila_za_pripravo_pisnih_nalog_na_dodiplomskem_in_magistrskem_studiju.pdf",
+    "hash": "cf5ee91239645581"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "14",
+    "citat": " Oblika in velikost črk v glavnih naslovih je velika tiskana in 14 pt (krepko).",
+    "stranica": 20,
+    "url": "https://www.fakulteta.doba.si/upload/akti_df/navodila_za_pripravo_pisnih_nalog_na_dodiplomskem_in_magistrskem_studiju.pdf",
+    "hash": "cf5ee91239645581"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "13",
+    "citat": "velikost črk v prvem podnaslovu je mala tiskana 13 pt (krepko), v vseh ostalih podnaslovih",
+    "stranica": 20,
+    "url": "https://www.fakulteta.doba.si/upload/akti_df/navodila_za_pripravo_pisnih_nalog_na_dodiplomskem_in_magistrskem_studiju.pdf",
+    "hash": "cf5ee91239645581"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "12",
+    "citat": "pa 12 pt (krepko).",
+    "stranica": 20,
+    "url": "https://www.fakulteta.doba.si/upload/akti_df/navodila_za_pripravo_pisnih_nalog_na_dodiplomskem_in_magistrskem_studiju.pdf",
+    "hash": "cf5ee91239645581"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "12",
+    "citat": "Oblika in velikost črk v samem besedilu je mala tiskana in 12 pt.",
+    "stranica": 20,
+    "url": "https://www.fakulteta.doba.si/upload/akti_df/navodila_za_pripravo_pisnih_nalog_na_dodiplomskem_in_magistrskem_studiju.pdf",
+    "hash": "cf5ee91239645581"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Naslov (poglavje) Times New Roman 14 NASLOV",
+    "stranica": 20,
+    "url": "https://www.fakulteta.doba.si/upload/akti_df/navodila_za_pripravo_pisnih_nalog_na_dodiplomskem_in_magistrskem_studiju.pdf",
+    "hash": "cf5ee91239645581"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Naslov 2 (podpoglavje) Times New Roman 13 Naslov",
+    "stranica": 20,
+    "url": "https://www.fakulteta.doba.si/upload/akti_df/navodila_za_pripravo_pisnih_nalog_na_dodiplomskem_in_magistrskem_studiju.pdf",
+    "hash": "cf5ee91239645581"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Naslov 3 (drugo podpoglavje) Times New Roman 12 Naslov",
+    "stranica": 20,
+    "url": "https://www.fakulteta.doba.si/upload/akti_df/navodila_za_pripravo_pisnih_nalog_na_dodiplomskem_in_magistrskem_studiju.pdf",
+    "hash": "cf5ee91239645581"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Osnovno besedilo, vsebina Times New Roman Besedilo",
+    "stranica": 20,
+    "url": "https://www.fakulteta.doba.si/upload/akti_df/navodila_za_pripravo_pisnih_nalog_na_dodiplomskem_in_magistrskem_studiju.pdf",
+    "hash": "cf5ee91239645581"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Opombe v nogi, pod sliko, Times New Roman 10 opombe",
+    "stranica": 20,
+    "url": "https://www.fakulteta.doba.si/upload/akti_df/navodila_za_pripravo_pisnih_nalog_na_dodiplomskem_in_magistrskem_studiju.pdf",
+    "hash": "cf5ee91239645581"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Naslov slike, grafa, preglednic Times New Roman 10 Slika 1:",
+    "stranica": 20,
+    "url": "https://www.fakulteta.doba.si/upload/akti_df/navodila_za_pripravo_pisnih_nalog_na_dodiplomskem_in_magistrskem_studiju.pdf",
+    "hash": "cf5ee91239645581"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "2,5 cm",
+    "citat": " Širina robov: levi 2,5 cm, desni 2,5 cm, zgornji 2 cm, spodnji 2 cm, obojestranska poravnava",
+    "stranica": 20,
+    "url": "https://www.fakulteta.doba.si/upload/akti_df/navodila_za_pripravo_pisnih_nalog_na_dodiplomskem_in_magistrskem_studiju.pdf",
+    "hash": "cf5ee91239645581"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "NAVAJANJE VIROV",
+    "citat": "NAVAJANJE VIROV IN PLAGIARIZEM",
+    "stranica": 22,
+    "url": "https://www.fakulteta.doba.si/upload/akti_df/navodila_za_pripravo_pisnih_nalog_na_dodiplomskem_in_magistrskem_studiju.pdf",
+    "hash": "cf5ee91239645581"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "Navajanje virov",
+    "citat": "5.3 Navajanje virov",
+    "stranica": 24,
+    "url": "https://www.fakulteta.doba.si/upload/akti_df/navodila_za_pripravo_pisnih_nalog_na_dodiplomskem_in_magistrskem_studiju.pdf",
+    "hash": "cf5ee91239645581"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "navajanje virov",
+    "citat": "sprejme v ocenjevanje, dokler navajanje virov ni ustrezno.",
+    "stranica": 24,
+    "url": "https://www.fakulteta.doba.si/upload/akti_df/navodila_za_pripravo_pisnih_nalog_na_dodiplomskem_in_magistrskem_studiju.pdf",
+    "hash": "cf5ee91239645581"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "Navajanje virov",
+    "citat": "Navajanje virov v nalogah je pomembno, saj je dokaz zrelosti vašega strokovnega izražanja.",
+    "stranica": 24,
+    "url": "https://www.fakulteta.doba.si/upload/akti_df/navodila_za_pripravo_pisnih_nalog_na_dodiplomskem_in_magistrskem_studiju.pdf",
+    "hash": "cf5ee91239645581"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "5.3.1 Neposredno navajanje virov po APA slogu",
+    "stranica": 25,
+    "url": "https://www.fakulteta.doba.si/upload/akti_df/navodila_za_pripravo_pisnih_nalog_na_dodiplomskem_in_magistrskem_studiju.pdf",
+    "hash": "cf5ee91239645581"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "navajanje virov",
+    "citat": "5.3.1 Neposredno navajanje virov po APA slogu",
+    "stranica": 25,
+    "url": "https://www.fakulteta.doba.si/upload/akti_df/navodila_za_pripravo_pisnih_nalog_na_dodiplomskem_in_magistrskem_studiju.pdf",
+    "hash": "cf5ee91239645581"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "disertacije ipd.) je na DOBA Fakulteti predpisana uporaba APA (American Psychological",
+    "stranica": 25,
+    "url": "https://www.fakulteta.doba.si/upload/akti_df/navodila_za_pripravo_pisnih_nalog_na_dodiplomskem_in_magistrskem_studiju.pdf",
+    "hash": "cf5ee91239645581"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "Pri pravilih za navajanje virov in prikazanih primerih uporabe APA sloga v nadaljevanju smo",
+    "stranica": 25,
+    "url": "https://www.fakulteta.doba.si/upload/akti_df/navodila_za_pripravo_pisnih_nalog_na_dodiplomskem_in_magistrskem_studiju.pdf",
+    "hash": "cf5ee91239645581"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "navajanje virov",
+    "citat": "Pri pravilih za navajanje virov in prikazanih primerih uporabe APA sloga v nadaljevanju smo",
+    "stranica": 25,
+    "url": "https://www.fakulteta.doba.si/upload/akti_df/navodila_za_pripravo_pisnih_nalog_na_dodiplomskem_in_magistrskem_studiju.pdf",
+    "hash": "cf5ee91239645581"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "5.3.3 Posredno navajanje virov po APA slogu",
+    "stranica": 31,
+    "url": "https://www.fakulteta.doba.si/upload/akti_df/navodila_za_pripravo_pisnih_nalog_na_dodiplomskem_in_magistrskem_studiju.pdf",
+    "hash": "cf5ee91239645581"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "navajanje virov",
+    "citat": "5.3.3 Posredno navajanje virov po APA slogu",
+    "stranica": 31,
+    "url": "https://www.fakulteta.doba.si/upload/akti_df/navodila_za_pripravo_pisnih_nalog_na_dodiplomskem_in_magistrskem_studiju.pdf",
+    "hash": "cf5ee91239645581"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "Navajanje virov",
+    "citat": "5.3.4 Navajanje virov v seznamu uporabljenih virov na koncu besedila/naloge",
+    "stranica": 31,
+    "url": "https://www.fakulteta.doba.si/upload/akti_df/navodila_za_pripravo_pisnih_nalog_na_dodiplomskem_in_magistrskem_studiju.pdf",
+    "hash": "cf5ee91239645581"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "2,5 cm",
+    "citat": "pustite rob, velik približno 2,5 cm.",
+    "stranica": 37,
+    "url": "https://www.fakulteta.doba.si/upload/akti_df/navodila_za_pripravo_pisnih_nalog_na_dodiplomskem_in_magistrskem_studiju.pdf",
+    "hash": "cf5ee91239645581"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": " izberite pisavo Arial ali Tahoma, velikost črk naj bo 20–24, za naslove 32–36;",
+    "stranica": 38,
+    "url": "https://www.fakulteta.doba.si/upload/akti_df/navodila_za_pripravo_pisnih_nalog_na_dodiplomskem_in_magistrskem_studiju.pdf",
+    "hash": "cf5ee91239645581"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "5",
+    "citat": "5 TOČK pomanjkljiva, (pomanjkljiva), predstavljena in",
+    "stranica": 41,
+    "url": "https://www.fakulteta.doba.si/upload/akti_df/navodila_za_pripravo_pisnih_nalog_na_dodiplomskem_in_magistrskem_studiju.pdf",
+    "hash": "cf5ee91239645581"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "25",
+    "citat": "25 TOČK modelov.",
+    "stranica": 41,
+    "url": "https://www.fakulteta.doba.si/upload/akti_df/navodila_za_pripravo_pisnih_nalog_na_dodiplomskem_in_magistrskem_studiju.pdf",
+    "hash": "cf5ee91239645581"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "15",
+    "citat": "15 TOČK problemom in cilji;",
+    "stranica": 42,
+    "url": "https://www.fakulteta.doba.si/upload/akti_df/navodila_za_pripravo_pisnih_nalog_na_dodiplomskem_in_magistrskem_studiju.pdf",
+    "hash": "cf5ee91239645581"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "30",
+    "citat": "30 TOČK nejasno opisani;",
+    "stranica": 42,
+    "url": "https://www.fakulteta.doba.si/upload/akti_df/navodila_za_pripravo_pisnih_nalog_na_dodiplomskem_in_magistrskem_studiju.pdf",
+    "hash": "cf5ee91239645581"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "15",
+    "citat": "15 TOČK utemeljeni z predstavljeni/ ugotovitvami",
+    "stranica": 42,
+    "url": "https://www.fakulteta.doba.si/upload/akti_df/navodila_za_pripravo_pisnih_nalog_na_dodiplomskem_in_magistrskem_studiju.pdf",
+    "hash": "cf5ee91239645581"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "10",
+    "citat": "10 TOČK magistrske naloge Tematika Tematika",
+    "stranica": 43,
+    "url": "https://www.fakulteta.doba.si/upload/akti_df/navodila_za_pripravo_pisnih_nalog_na_dodiplomskem_in_magistrskem_studiju.pdf",
+    "hash": "cf5ee91239645581"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "67",
+    "citat": "60 - 67% 60-67 točk zadostno 6",
+    "stranica": 43,
+    "url": "https://www.fakulteta.doba.si/upload/akti_df/navodila_za_pripravo_pisnih_nalog_na_dodiplomskem_in_magistrskem_studiju.pdf",
+    "hash": "cf5ee91239645581"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "75",
+    "citat": "68 – 75% 68-75 točk dobro 7",
+    "stranica": 43,
+    "url": "https://www.fakulteta.doba.si/upload/akti_df/navodila_za_pripravo_pisnih_nalog_na_dodiplomskem_in_magistrskem_studiju.pdf",
+    "hash": "cf5ee91239645581"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "85",
+    "citat": "76 – 85% 76-85 točk prav dobro 8",
+    "stranica": 43,
+    "url": "https://www.fakulteta.doba.si/upload/akti_df/navodila_za_pripravo_pisnih_nalog_na_dodiplomskem_in_magistrskem_studiju.pdf",
+    "hash": "cf5ee91239645581"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "93",
+    "citat": "86 – 93% 86-93 točk prav dobro 9",
+    "stranica": 43,
+    "url": "https://www.fakulteta.doba.si/upload/akti_df/navodila_za_pripravo_pisnih_nalog_na_dodiplomskem_in_magistrskem_studiju.pdf",
+    "hash": "cf5ee91239645581"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "00",
+    "citat": "94 - 100% 94-100 točk odlično 10",
+    "stranica": 43,
+    "url": "https://www.fakulteta.doba.si/upload/akti_df/navodila_za_pripravo_pisnih_nalog_na_dodiplomskem_in_magistrskem_studiju.pdf",
+    "hash": "cf5ee91239645581"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "načini citiranja",
+    "citat": "nalogi avtorska dela drugih avtorjev v nasprotju z uveljavljenimi načini citiranja v pomembnem",
+    "stranica": 8,
+    "url": "https://www.fakulteta.doba.si/upload/akti_df/pravilnik_o_diplomiranju_v_drugostopenjskih_magistrskih_studijskih_programih.pdf",
+    "hash": "9d143d30bd0009e4"
+   }
+  ],
+  "status": "partial"
+ },
+ {
+  "id": "sam-erudio",
+  "name": "ERUDIO Visokošolsko središče",
+  "domain": "erudio.si",
+  "dokumenti": [
+   {
+    "ustanova": "sam-erudio",
+    "url": "https://www.cookiefree.erudio.si/images/vis/obrazci/evs_-_pravilnik_o_preverjanju_in_ocenjevanju_znanja_studenta_2022.docx.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:44:54.163019+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 145863,
+    "hash": "3dff96230b3ef54b3c12b8fa3b2010dc22b5886eba440e551476158dc380eb42",
+    "datoteka": "sam-erudio-3dff96230b3e.pdf"
+   }
+  ],
+  "pravila": [],
+  "status": "partial"
+ },
+ {
+  "id": "sam-fpe",
+  "name": "Fakulteta za pravo in ekonomijo",
+  "domain": "katoliski-institut.si",
+  "dokumenti": [
+   {
+    "ustanova": "sam-fpe",
+    "url": "https://www.katoliski-institut.si/public_resources_cache/files/original/original/11/1188/PRAVILNIK_zakljucne_naloge.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:45:32.562817+00:00",
+    "ok": true,
+    "kanal": "wayback:20241125081403",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 383049,
+    "hash": "c0166546097dfe81b188319ca76a8105e96f1883086d704fae11f1b4c8ba19ff",
+    "datoteka": "sam-fpe-c0166546097d.pdf"
+   },
+   {
+    "ustanova": "sam-fpe",
+    "url": "https://www.katoliski-institut.si/public_resources_cache/files/original/original/12/1292/PRAVILNIK%20-%20zaklju%C4%8Dne.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:45:36.299856+00:00",
+    "ok": true,
+    "kanal": "wayback:20250520123136",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 519869,
+    "hash": "74799de7b95a710517cc9208cd3773099fba62b3a01de67ed6f02a8ec8a30151",
+    "datoteka": "sam-fpe-74799de7b95a.pdf"
+   },
+   {
+    "ustanova": "sam-fpe",
+    "url": "https://www.katoliski-institut.si/files/diplomski%20red%20fpv.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:45:47.328139+00:00",
+    "ok": true,
+    "kanal": "wayback:20240719011844",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 827482,
+    "hash": "eb00fd15315feea899712a0cefb3f966ea978f23505de985729c15da437f218a",
+    "datoteka": "sam-fpe-eb00fd15315f.pdf",
+    "napomena": "skenirani PDF bez teksta, treba OCR"
+   }
+  ],
+  "pravila": [
+   {
+    "pravilo": "margina",
+    "vrijednost": "3,5 cm",
+    "citat": "Robovi so: levo 3,5 cm, desno 2,5",
+    "stranica": 8,
+    "url": "https://www.katoliski-institut.si/public_resources_cache/files/original/original/12/1292/PRAVILNIK%20-%20zaklju%C4%8Dne.pdf",
+    "hash": "74799de7b95a7105"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Predpisuje se uporaba standardne oblike pisave Times New Roman.",
+    "stranica": 8,
+    "url": "https://www.katoliski-institut.si/public_resources_cache/files/original/original/12/1292/PRAVILNIK%20-%20zaklju%C4%8Dne.pdf",
+    "hash": "74799de7b95a7105"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "12",
+    "citat": "Velikost črk v besedilu naj bo 12 pt z navadnim odtisom, pri pojasnjevalnih opombah »pod črto« 10 pt",
+    "stranica": 8,
+    "url": "https://www.katoliski-institut.si/public_resources_cache/files/original/original/12/1292/PRAVILNIK%20-%20zaklju%C4%8Dne.pdf",
+    "hash": "74799de7b95a7105"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "16",
+    "citat": "z navadnim odtisom, pri naslovih poglavij 16 pt s krepkim odtisom, pri naslovih podpoglavij pa 14 pt s",
+    "stranica": 8,
+    "url": "https://www.katoliski-institut.si/public_resources_cache/files/original/original/12/1292/PRAVILNIK%20-%20zaklju%C4%8Dne.pdf",
+    "hash": "74799de7b95a7105"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "1,5",
+    "citat": "Predpisan je razmik med vrsticami z velikostjo 1,5.",
+    "stranica": 8,
+    "url": "https://www.katoliski-institut.si/public_resources_cache/files/original/original/12/1292/PRAVILNIK%20-%20zaklju%C4%8Dne.pdf",
+    "hash": "74799de7b95a7105"
+   },
+   {
+    "pravilo": "opseg_besed",
+    "vrijednost": "150 300",
+    "citat": "- povzetek v slovenskem in angleškem jeziku (150 – 300 besed),",
+    "stranica": 11,
+    "url": "https://www.katoliski-institut.si/public_resources_cache/files/original/original/12/1292/PRAVILNIK%20-%20zaklju%C4%8Dne.pdf",
+    "hash": "74799de7b95a7105"
+   },
+   {
+    "pravilo": "povzetek_besed",
+    "vrijednost": "300",
+    "citat": "- povzetek v slovenskem in angleškem jeziku (150 – 300 besed),",
+    "stranica": 11,
+    "url": "https://www.katoliski-institut.si/public_resources_cache/files/original/original/12/1292/PRAVILNIK%20-%20zaklju%C4%8Dne.pdf",
+    "hash": "74799de7b95a7105"
+   },
+   {
+    "pravilo": "kljucne_besede",
+    "vrijednost": "5",
+    "citat": "- ključne besede v slovenskem jeziku (5-10) pod povzetkom v slovenskem jeziku in ključne",
+    "stranica": 11,
+    "url": "https://www.katoliski-institut.si/public_resources_cache/files/original/original/12/1292/PRAVILNIK%20-%20zaklju%C4%8Dne.pdf",
+    "hash": "74799de7b95a7105"
+   },
+   {
+    "pravilo": "opseg_besed",
+    "vrijednost": "150 300",
+    "citat": "Povzetek naj obsega od 150 do 300 besed,",
+    "stranica": 11,
+    "url": "https://www.katoliski-institut.si/public_resources_cache/files/original/original/12/1292/PRAVILNIK%20-%20zaklju%C4%8Dne.pdf",
+    "hash": "74799de7b95a7105"
+   },
+   {
+    "pravilo": "povzetek_besed",
+    "vrijednost": "300",
+    "citat": "Povzetek naj obsega od 150 do 300 besed,",
+    "stranica": 11,
+    "url": "https://www.katoliski-institut.si/public_resources_cache/files/original/original/12/1292/PRAVILNIK%20-%20zaklju%C4%8Dne.pdf",
+    "hash": "74799de7b95a7105"
+   }
+  ],
+  "status": "partial",
+  "napomene": [
+   "skenirani PDF bez teksta, treba OCR: https://www.katoliski-institut.si/files/diplomski%20red%20fpv.pdf"
+  ]
+ }
+]

@@ -1,0 +1,2393 @@
+[
+ {
+  "id": "sam-ava",
+  "name": "Akademija za vizualne umetnosti",
+  "domain": "ava.si",
+  "dokumenti": [
+   {
+    "ustanova": "sam-ava",
+    "url": "https://www.ava.si/wp-content/uploads/2018/11/Pravilnik-in-navodila-za-pisanje-diplomskega-dela.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:47:16.709387+00:00",
+    "ok": true,
+    "kanal": "wayback:20260710195808",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 1483828,
+    "hash": "82edc64d57b844b34a3809387ab6723c9371f977171847f2c63150b1a6dd4061",
+    "datoteka": "sam-ava-82edc64d57b8.pdf"
+   }
+  ],
+  "pravila": [
+   {
+    "pravilo": "opseg_besed",
+    "vrijednost": "300 500",
+    "citat": "- povzetek v angleškem jeziku (300 – 500 besed) in ključne besede (3 – 5) v",
+    "stranica": 7,
+    "url": "https://www.ava.si/wp-content/uploads/2018/11/Pravilnik-in-navodila-za-pisanje-diplomskega-dela.pdf",
+    "hash": "82edc64d57b844b3"
+   },
+   {
+    "pravilo": "povzetek_besed",
+    "vrijednost": "500",
+    "citat": "- povzetek v angleškem jeziku (300 – 500 besed) in ključne besede (3 – 5) v",
+    "stranica": 7,
+    "url": "https://www.ava.si/wp-content/uploads/2018/11/Pravilnik-in-navodila-za-pisanje-diplomskega-dela.pdf",
+    "hash": "82edc64d57b844b3"
+   },
+   {
+    "pravilo": "kljucne_besede",
+    "vrijednost": "3",
+    "citat": "- povzetek v angleškem jeziku (300 – 500 besed) in ključne besede (3 – 5) v",
+    "stranica": 7,
+    "url": "https://www.ava.si/wp-content/uploads/2018/11/Pravilnik-in-navodila-za-pisanje-diplomskega-dela.pdf",
+    "hash": "82edc64d57b844b3"
+   },
+   {
+    "pravilo": "opseg_besed",
+    "vrijednost": "300 500",
+    "citat": "citatov) ter imeti angleški povzetek dolžine 300-500 besed.",
+    "stranica": 9,
+    "url": "https://www.ava.si/wp-content/uploads/2018/11/Pravilnik-in-navodila-za-pisanje-diplomskega-dela.pdf",
+    "hash": "82edc64d57b844b3"
+   },
+   {
+    "pravilo": "povzetek_besed",
+    "vrijednost": "500",
+    "citat": "citatov) ter imeti angleški povzetek dolžine 300-500 besed.",
+    "stranica": 9,
+    "url": "https://www.ava.si/wp-content/uploads/2018/11/Pravilnik-in-navodila-za-pisanje-diplomskega-dela.pdf",
+    "hash": "82edc64d57b844b3"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "dvojni",
+    "citat": "uporablja dvojni razmik (nastavitev 1,5) z velikostjo pisave 12, medtem ko se pri",
+    "stranica": 9,
+    "url": "https://www.ava.si/wp-content/uploads/2018/11/Pravilnik-in-navodila-za-pisanje-diplomskega-dela.pdf",
+    "hash": "82edc64d57b844b3"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "enojni",
+    "citat": "citiranju in referencah uporablja enojni razmik.",
+    "stranica": 9,
+    "url": "https://www.ava.si/wp-content/uploads/2018/11/Pravilnik-in-navodila-za-pisanje-diplomskega-dela.pdf",
+    "hash": "82edc64d57b844b3"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "40 mm",
+    "citat": "notranjega roba strani vsaj 40 mm, medtem ko ostali razmiki ne smejo biti manjši od 15",
+    "stranica": 9,
+    "url": "https://www.ava.si/wp-content/uploads/2018/11/Pravilnik-in-navodila-za-pisanje-diplomskega-dela.pdf",
+    "hash": "82edc64d57b844b3"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "navajanje virov",
+    "citat": "Za navajanje virov pri pisanju seminarskih nalog in diplomskih del na Akademiji za",
+    "stranica": 13,
+    "url": "https://www.ava.si/wp-content/uploads/2018/11/Pravilnik-in-navodila-za-pisanje-diplomskega-dela.pdf",
+    "hash": "82edc64d57b844b3"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "harvard",
+    "citat": "http://libweb.anglia.ac.uk/referencing/harvard.htm)",
+    "stranica": 13,
+    "url": "https://www.ava.si/wp-content/uploads/2018/11/Pravilnik-in-navodila-za-pisanje-diplomskega-dela.pdf",
+    "hash": "82edc64d57b844b3"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "NAVAJANJE VIROV",
+    "citat": "NAVAJANJE VIROV V BESEDILU",
+    "stranica": 14,
+    "url": "https://www.ava.si/wp-content/uploads/2018/11/Pravilnik-in-navodila-za-pisanje-diplomskega-dela.pdf",
+    "hash": "82edc64d57b844b3"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "harvard",
+    "citat": "Za podrobnejša navodila glejte http://libweb.anglia.ac.uk/referencing/harvard.htm",
+    "stranica": 16,
+    "url": "https://www.ava.si/wp-content/uploads/2018/11/Pravilnik-in-navodila-za-pisanje-diplomskega-dela.pdf",
+    "hash": "82edc64d57b844b3"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "harvard",
+    "citat": "ibweb.anglia.ac.uk/referencing/harvard.htm",
+    "stranica": 18,
+    "url": "https://www.ava.si/wp-content/uploads/2018/11/Pravilnik-in-navodila-za-pisanje-diplomskega-dela.pdf",
+    "hash": "82edc64d57b844b3"
+   }
+  ],
+  "status": "partial"
+ },
+ {
+  "id": "sam-arema",
+  "name": "AREMA Visoka šola Rogaška Slatina",
+  "domain": "arema.si",
+  "dokumenti": [
+   {
+    "ustanova": "sam-arema",
+    "url": "https://www.arema.si/Files/pdf/3943.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:47:15.264401+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 250527,
+    "hash": "4fe073da08be4a2c43ee3e40a343b7e5f8f089d7556af0c8420a336c2d382ac2",
+    "datoteka": "sam-arema-4fe073da08be.pdf"
+   }
+  ],
+  "pravila": [
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "standardih APA 7.",
+    "stranica": 4,
+    "url": "https://www.arema.si/Files/pdf/3943.pdf",
+    "hash": "4fe073da08be4a2c"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "30 mm",
+    "citat": "Dela morajo biti napisana v formatu A4, postavitev strani: notranji rob 30 mm, zunanji",
+    "stranica": 7,
+    "url": "https://www.arema.si/Files/pdf/3943.pdf",
+    "hash": "4fe073da08be4a2c"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "20 mm",
+    "citat": "rob 20 mm, spodnji in zgornji rob 20 mm.",
+    "stranica": 7,
+    "url": "https://www.arema.si/Files/pdf/3943.pdf",
+    "hash": "4fe073da08be4a2c"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "ARIAL",
+    "citat": "ARIAL, razmik med vrsticami pa 1,5.",
+    "stranica": 8,
+    "url": "https://www.arema.si/Files/pdf/3943.pdf",
+    "hash": "4fe073da08be4a2c"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "1,5",
+    "citat": "ARIAL, razmik med vrsticami pa 1,5.",
+    "stranica": 8,
+    "url": "https://www.arema.si/Files/pdf/3943.pdf",
+    "hash": "4fe073da08be4a2c"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "sistem citiranja",
+    "citat": "V vseh diplomskih nalogah se uporablja enoten sistem citiranja in navajanja virov po",
+    "stranica": 9,
+    "url": "https://www.arema.si/Files/pdf/3943.pdf",
+    "hash": "4fe073da08be4a2c"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "standardu APA, 7.",
+    "stranica": 9,
+    "url": "https://www.arema.si/Files/pdf/3943.pdf",
+    "hash": "4fe073da08be4a2c"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "pod tabelo/sliko navedbo vira v skladu z APA 7.",
+    "stranica": 10,
+    "url": "https://www.arema.si/Files/pdf/3943.pdf",
+    "hash": "4fe073da08be4a2c"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "APA Publication Manual, 7th edition (2020).",
+    "stranica": 10,
+    "url": "https://www.arema.si/Files/pdf/3943.pdf",
+    "hash": "4fe073da08be4a2c"
+   }
+  ],
+  "status": "verified-oblik"
+ },
+ {
+  "id": "sam-b2",
+  "name": "B2 Visoka šola za poslovne vede",
+  "domain": "vspv.si",
+  "dokumenti": [
+   {
+    "ustanova": "sam-b2",
+    "url": "https://www.vspv.si/uploads/1-ipr_navodila_za_avtorje_1.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:46:53.227778+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 188299,
+    "hash": "d87075505128f6aca460c21f8896d6c1b2ac44f6cf2b84f3be8ece8d57d1827a",
+    "datoteka": "sam-b2-d87075505128.pdf"
+   },
+   {
+    "ustanova": "sam-b2",
+    "url": "https://www.vspv.si/uploads/2-ipr_predloga_prispevka_word_final_2.docx",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:46:54.537360+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "bajtova": 130251,
+    "hash": "893c38b23c1320a7658279675635e42d67e332edb55f8684cbc022b849644251",
+    "datoteka": "sam-b2-893c38b23c13.docx"
+   },
+   {
+    "ustanova": "sam-b2",
+    "url": "https://www.vspv.si/uploads/izpitni_pravilnik_2025.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:46:55.839735+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 198356,
+    "hash": "e27f84e0fb05b8c85cd431bcecda7617494c23f6a21c3accc867efded6a0a9a2",
+    "datoteka": "sam-b2-e27f84e0fb05.pdf"
+   }
+  ],
+  "pravila": [
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "• Prispevki morajo biti napisani v skladu z APA stilom, 7.",
+    "stranica": 2,
+    "url": "https://www.vspv.si/uploads/1-ipr_navodila_za_avtorje_1.pdf",
+    "hash": "d87075505128f6ac"
+   },
+   {
+    "pravilo": "opseg_besed",
+    "vrijednost": "2000 7000",
+    "citat": "• Predlagana dolžina članka je običajno od 2000 do 7000 besed (brez slik, tabel in",
+    "stranica": 2,
+    "url": "https://www.vspv.si/uploads/1-ipr_navodila_za_avtorje_1.pdf",
+    "hash": "d87075505128f6ac"
+   },
+   {
+    "pravilo": "povzetek_besed",
+    "vrijednost": "250",
+    "citat": "• Povzetek mora običajno obsegati najmanj 150 in največ 250 besed (predstavite cilje in",
+    "stranica": 2,
+    "url": "https://www.vspv.si/uploads/1-ipr_navodila_za_avtorje_1.pdf",
+    "hash": "d87075505128f6ac"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "• Prispevki naj bodo oblikovani s presledkom 1,2, v Times New Roman pisavi, velikost",
+    "stranica": 2,
+    "url": "https://www.vspv.si/uploads/1-ipr_navodila_za_avtorje_1.pdf",
+    "hash": "d87075505128f6ac"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "viri in literature morajo biti zapisani v skladu z APA stilom, 7.",
+    "stranica": 2,
+    "url": "https://www.vspv.si/uploads/1-ipr_navodila_za_avtorje_1.pdf",
+    "hash": "d87075505128f6ac"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "predloga DOCX, pismo iz XML-a: ['Arial', 'Consolas', 'Times New Roman', 'Verdana']",
+    "stranica": 1,
+    "url": "https://www.vspv.si/uploads/2-ipr_predloga_prispevka_word_final_2.docx",
+    "hash": "893c38b23c1320a7"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "{'gore': 25.0, 'dolje': 25.0, 'lijevo': 20.0, 'desno': 20.0}",
+    "citat": "predloga DOCX, margine mm iz XML-a: {'gore': 25.0, 'dolje': 25.0, 'lijevo': 20.0, 'desno': 20.0}",
+    "stranica": 1,
+    "url": "https://www.vspv.si/uploads/2-ipr_predloga_prispevka_word_final_2.docx",
+    "hash": "893c38b23c1320a7"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "1.0",
+    "citat": "predloga DOCX, prored iz XML-a: [1.0, 1.15, 1.2]",
+    "stranica": 1,
+    "url": "https://www.vspv.si/uploads/2-ipr_predloga_prispevka_word_final_2.docx",
+    "hash": "893c38b23c1320a7"
+   },
+   {
+    "pravilo": "povzetek_besed",
+    "vrijednost": "150",
+    "citat": "NASLOV PRISPEVKA Ime in Priimek 1 , Institucija, država, *ORCID številka Ime in Priimek 2 , Institucija, država, *ORCID številka Povzetek Vsak prispevek mora imeti okoli 150 besed povzetka (ključna vsebina, ki jo obravnava prispevek, cilj/i prispevka, ključne ugotovitve).",
+    "stranica": 1,
+    "url": "https://www.vspv.si/uploads/2-ipr_predloga_prispevka_word_final_2.docx",
+    "hash": "893c38b23c1320a7"
+   },
+   {
+    "pravilo": "kljucne_besede",
+    "vrijednost": "3",
+    "citat": "Ključne besede: zapišite 3–5 ključnih besed, ki najbolje opisujejo vsebino vašega članka Uvod Če v svojem delu uporabljate izraze »seminarska naloga«, »projektna naloga« ali podobno, namesto slednjih izrazov pišite »članek«.",
+    "stranica": 1,
+    "url": "https://www.vspv.si/uploads/2-ipr_predloga_prispevka_word_final_2.docx",
+    "hash": "893c38b23c1320a7"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Slog navaden je v pisavi Times New Roman, velikost 12, medvrstični razmik je nastavljen na 1,2.",
+    "stranica": 1,
+    "url": "https://www.vspv.si/uploads/2-ipr_predloga_prispevka_word_final_2.docx",
+    "hash": "893c38b23c1320a7"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "1,2",
+    "citat": "Slog navaden je v pisavi Times New Roman, velikost 12, medvrstični razmik je nastavljen na 1,2.",
+    "stranica": 1,
+    "url": "https://www.vspv.si/uploads/2-ipr_predloga_prispevka_word_final_2.docx",
+    "hash": "893c38b23c1320a7"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "6",
+    "citat": "Po odstavku je 6 pt razmika.",
+    "stranica": 1,
+    "url": "https://www.vspv.si/uploads/2-ipr_predloga_prispevka_word_final_2.docx",
+    "hash": "893c38b23c1320a7"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "24",
+    "citat": "Pomembni so tudi razmiki pred in za odstavkom pri naslovnih slogih: naslov 1: pred odstavkom 24 pt, za odstavkom 18 pt naslov 2 in 3: pred odstavkom 24 pt, za odstavkom 18 pt Besedilo naj bo zapisano v skladu s 7.",
+    "stranica": 1,
+    "url": "https://www.vspv.si/uploads/2-ipr_predloga_prispevka_word_final_2.docx",
+    "hash": "893c38b23c1320a7"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "izdajo American Psychological Association (v nadaljevanju: APA standard).",
+    "stranica": 1,
+    "url": "https://www.vspv.si/uploads/2-ipr_predloga_prispevka_word_final_2.docx",
+    "hash": "893c38b23c1320a7"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "Vse o navajanju virov po APA standardu najdete na njihovi spletni strani www.apastyle.org .",
+    "stranica": 1,
+    "url": "https://www.vspv.si/uploads/2-ipr_predloga_prispevka_word_final_2.docx",
+    "hash": "893c38b23c1320a7"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "Pomembno je, da vse vire in literaturo citirate v skladu z APA standard om .",
+    "stranica": 1,
+    "url": "https://www.vspv.si/uploads/2-ipr_predloga_prispevka_word_final_2.docx",
+    "hash": "893c38b23c1320a7"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "V nadaljevanju podajamo nabor izbranih osnovnih rešitev v APA sistemu navajanja bibliografskih referenc: Monografija z enim avtorjem Kotler, P.",
+    "stranica": 1,
+    "url": "https://www.vspv.si/uploads/2-ipr_predloga_prispevka_word_final_2.docx",
+    "hash": "893c38b23c1320a7"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "Opomba: APA sistem sicer zahte v a navedbo pri i m k a in prve za č etn i ce im en a produc en ta a l i izvršnega producenta.",
+    "stranica": 1,
+    "url": "https://www.vspv.si/uploads/2-ipr_predloga_prispevka_word_final_2.docx",
+    "hash": "893c38b23c1320a7"
+   }
+  ],
+  "status": "verified-oblik",
+  "predlozak": [
+   {
+    "url": "https://www.vspv.si/uploads/2-ipr_predloga_prispevka_word_final_2.docx",
+    "hash": "893c38b23c1320a7",
+    "margine_mm": {
+     "gore": 25.0,
+     "dolje": 25.0,
+     "lijevo": 20.0,
+     "desno": 20.0
+    },
+    "pisma": [
+     "Arial",
+     "Consolas",
+     "Times New Roman",
+     "Verdana"
+    ],
+    "velicine_pt": [
+     10.0,
+     10.5,
+     11.0,
+     12.0,
+     13.0,
+     14.0,
+     7.0
+    ],
+    "prored": [
+     1.0,
+     1.15,
+     1.2
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sam-doba",
+  "name": "DOBA Fakulteta",
+  "domain": "fakulteta.doba.si",
+  "dokumenti": [
+   {
+    "ustanova": "sam-doba",
+    "url": "https://www.fakulteta.doba.si/upload/akti_df/prirocnik_za_pisanje_magistrskih_nalog.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:47:11.034900+00:00",
+    "ok": true,
+    "kanal": "wayback:20250810000150",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 294152,
+    "hash": "e9bbdce3c9abc0d53fc58c55a8f656dcb93599fc831b8025fe3c9b59a3f266d6",
+    "datoteka": "sam-doba-e9bbdce3c9ab.pdf"
+   },
+   {
+    "ustanova": "sam-doba",
+    "url": "https://www.fakulteta.doba.si/upload/akti_df/pravilnik_o_diplomiranju_v_drugostopenjskih_magistrskih_studijskih_programih.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:47:32.190848+00:00",
+    "ok": true,
+    "kanal": "wayback:20240914005429",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 260954,
+    "hash": "9d143d30bd0009e4c0261492822854dbfac402520a6b76da5de5a8cbe170298d",
+    "datoteka": "sam-doba-9d143d30bd00.pdf"
+   }
+  ],
+  "pravila": [
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "načini citiranja",
+    "citat": "nalogi avtorska dela drugih avtorjev v nasprotju z uveljavljenimi načini citiranja v pomembnem",
+    "stranica": 8,
+    "url": "https://www.fakulteta.doba.si/upload/akti_df/pravilnik_o_diplomiranju_v_drugostopenjskih_magistrskih_studijskih_programih.pdf",
+    "hash": "9d143d30bd0009e4"
+   }
+  ],
+  "status": "partial"
+ },
+ {
+  "id": "sam-erudio",
+  "name": "ERUDIO Visokošolsko središče",
+  "domain": "erudio.si",
+  "dokumenti": [
+   {
+    "ustanova": "sam-erudio",
+    "url": "https://www.cookiefree.erudio.si/images/vis/obrazci/evs_-_pravilnik_o_preverjanju_in_ocenjevanju_znanja_studenta_2022.docx.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:47:05.117914+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 145863,
+    "hash": "3dff96230b3ef54b3c12b8fa3b2010dc22b5886eba440e551476158dc380eb42",
+    "datoteka": "sam-erudio-3dff96230b3e.pdf"
+   }
+  ],
+  "pravila": [],
+  "status": "partial"
+ },
+ {
+  "id": "sam-fd",
+  "name": "Fakulteta za dizajn",
+  "domain": "fd.si",
+  "dokumenti": [
+   {
+    "ustanova": "sam-fd",
+    "url": "https://fd.si/wp-content/uploads/2026/05/NAVODILA-ZA-OBLIKOVANJE-PISNIH-IZDELKOV-sprejeto-25.-9.-2025-.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:47:19.583330+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 506112,
+    "hash": "6646c0f9dea308caede546eed61f27b8fac1361b7e25f4e2a2f0191dc625b2d6",
+    "datoteka": "sam-fd-6646c0f9dea3.pdf"
+   },
+   {
+    "ustanova": "sam-fd",
+    "url": "https://fd.si/wp-content/uploads/2025/09/Pravilnik-o-zakljucnih-delih-na-FD-spremembe-september-2025.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:47:21.155469+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 340771,
+    "hash": "013ab487574dcb2b21ed41e7d2726a5d8d7e2ea7b0fe043182c6750b0b232806",
+    "datoteka": "sam-fd-013ab487574d.pdf"
+   },
+   {
+    "ustanova": "sam-fd",
+    "url": "https://fd.si/wp-content/uploads/2026/09/pravilnik-o-preizkusu-posebne-nadarjenosti_sprejemni-izpit-fd_sa_11_2026.pdf",
+    "bodovi": 11,
+    "via": "bfs",
+    "datum": "2026-12-25T19:47:22.582367+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 332652,
+    "hash": "29069bb0854c4ca3a735e32547474a72e4a4f48a3eb185ebd0ec9d7ff3cb6635",
+    "datoteka": "sam-fd-29069bb0854c.pdf"
+   },
+   {
+    "ustanova": "sam-fd",
+    "url": "https://fd.si/wp-content/uploads/2026/09/Pravilnik-o-vsezivljenjskem-izobrazevanju_cistopis_FD_SA_04_2026.pdf",
+    "bodovi": 11,
+    "via": "bfs",
+    "datum": "2026-12-25T19:47:24.199268+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 461234,
+    "hash": "1bab7354ab809754b0896f970e35f9249e5ed3aa40d11df0952c403154a6d193",
+    "datoteka": "sam-fd-1bab7354ab80.pdf"
+   },
+   {
+    "ustanova": "sam-fd",
+    "url": "https://fd.si/wp-content/uploads/2026/09/Pravilnik-o-disciplinski-odgovornosti-studentov_FD_SA_01_2026.pdf",
+    "bodovi": 11,
+    "via": "bfs",
+    "datum": "2026-12-25T19:47:25.636854+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 337972,
+    "hash": "7c4398a9e4e8045448588a19498e6b6e58ed1440ab45010eb867f74245ec953b",
+    "datoteka": "sam-fd-7c4398a9e4e8.pdf"
+   },
+   {
+    "ustanova": "sam-fd",
+    "url": "https://fd.si/wp-content/uploads/2019/01/Pravilnik-o-tutorskem-sistemu1.pdf",
+    "bodovi": 11,
+    "via": "bfs",
+    "datum": "2026-12-25T19:47:29.400914+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 2305514,
+    "hash": "24917ce94110016d3bd39e2ed5e9cce0fbc95b530bccd09f69ccb7f9da508826",
+    "datoteka": "sam-fd-24917ce94110.pdf",
+    "napomena": "skenirani PDF bez teksta, treba OCR"
+   },
+   {
+    "ustanova": "sam-fd",
+    "url": "https://fd.si/wp-content/uploads/2026/09/Izpitni-pravilnik_junij-2026_FD_SA_07_2026.pdf",
+    "bodovi": 11,
+    "via": "bfs",
+    "datum": "2026-12-25T19:47:30.944500+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 353244,
+    "hash": "a40ed43e5d86783e553b3f872656e37b16cf5845cce7db9feb9d100471c891d3",
+    "datoteka": "sam-fd-a40ed43e5d86.pdf"
+   },
+   {
+    "ustanova": "sam-fd",
+    "url": "https://fd.si/wp-content/uploads/2024/03/Pravilnik-o-priznavanju-znanj-in-spretnosti-feb.-2022.pdf",
+    "bodovi": 11,
+    "via": "bfs",
+    "datum": "2026-12-25T19:47:32.343840+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 154362,
+    "hash": "3bfd4938e0d432000c9dfd9d284d5c6215353c652e921b815ab4bfb6f4165224",
+    "datoteka": "sam-fd-3bfd4938e0d4.pdf"
+   }
+  ],
+  "pravila": [
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "NAČINI CITIRANJA",
+    "citat": "8.1 VRSTE IN NAČINI CITIRANJA V BESEDILU .......................................................",
+    "stranica": 2,
+    "url": "https://fd.si/wp-content/uploads/2026/05/NAVODILA-ZA-OBLIKOVANJE-PISNIH-IZDELKOV-sprejeto-25.-9.-2025-.pdf",
+    "hash": "6646c0f9dea308ca"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "35 mm",
+    "citat": "Robove besedila nastavimo: zgornji rob - 35 mm, spodnji rob - 25",
+    "stranica": 4,
+    "url": "https://fd.si/wp-content/uploads/2026/05/NAVODILA-ZA-OBLIKOVANJE-PISNIH-IZDELKOV-sprejeto-25.-9.-2025-.pdf",
+    "hash": "6646c0f9dea308ca"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "30 mm",
+    "citat": "mm, notranji rob - 30 mm, zunanji rob - 25 mm.",
+    "stranica": 4,
+    "url": "https://fd.si/wp-content/uploads/2026/05/NAVODILA-ZA-OBLIKOVANJE-PISNIH-IZDELKOV-sprejeto-25.-9.-2025-.pdf",
+    "hash": "6646c0f9dea308ca"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Pisava besedila je skozi celotno nalogo Times New Roman v navadnem slogu (normal/reguar),",
+    "stranica": 5,
+    "url": "https://fd.si/wp-content/uploads/2026/05/NAVODILA-ZA-OBLIKOVANJE-PISNIH-IZDELKOV-sprejeto-25.-9.-2025-.pdf",
+    "hash": "6646c0f9dea308ca"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Pisava besedila na naslovni strani je Times New Roman, slog pisave je navaden, velikost 12 z",
+    "stranica": 8,
+    "url": "https://fd.si/wp-content/uploads/2026/05/NAVODILA-ZA-OBLIKOVANJE-PISNIH-IZDELKOV-sprejeto-25.-9.-2025-.pdf",
+    "hash": "6646c0f9dea308ca"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "14",
+    "citat": "Tekst v hrbtu naj bo izpisan z velikimi tiskanimi črkami, krepko, velikost 14 pt.",
+    "stranica": 8,
+    "url": "https://fd.si/wp-content/uploads/2026/05/NAVODILA-ZA-OBLIKOVANJE-PISNIH-IZDELKOV-sprejeto-25.-9.-2025-.pdf",
+    "hash": "6646c0f9dea308ca"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Pisava je Times New Roman.",
+    "stranica": 9,
+    "url": "https://fd.si/wp-content/uploads/2026/05/NAVODILA-ZA-OBLIKOVANJE-PISNIH-IZDELKOV-sprejeto-25.-9.-2025-.pdf",
+    "hash": "6646c0f9dea308ca"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "način citiranja",
+    "citat": "citirani tudi izdelki iz predhodnih študijskih procesov [način citiranja je opisan v pogl.",
+    "stranica": 10,
+    "url": "https://fd.si/wp-content/uploads/2026/05/NAVODILA-ZA-OBLIKOVANJE-PISNIH-IZDELKOV-sprejeto-25.-9.-2025-.pdf",
+    "hash": "6646c0f9dea308ca"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "Fakulteta za dizajn je prevzela način navajanja virov po APA 7 in natančno definira način",
+    "stranica": 16,
+    "url": "https://fd.si/wp-content/uploads/2026/05/NAVODILA-ZA-OBLIKOVANJE-PISNIH-IZDELKOV-sprejeto-25.-9.-2025-.pdf",
+    "hash": "6646c0f9dea308ca"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "NAČIN CITIRANJA",
+    "citat": "8.1 VRSTE IN NAČIN CITIRANJA V BESEDILU",
+    "stranica": 16,
+    "url": "https://fd.si/wp-content/uploads/2026/05/NAVODILA-ZA-OBLIKOVANJE-PISNIH-IZDELKOV-sprejeto-25.-9.-2025-.pdf",
+    "hash": "6646c0f9dea308ca"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "Ker APA ne ločuje po spolu avtorja, moramo pri tem načinu, v delih pisanih v slovenščini,",
+    "stranica": 18,
+    "url": "https://fd.si/wp-content/uploads/2026/05/NAVODILA-ZA-OBLIKOVANJE-PISNIH-IZDELKOV-sprejeto-25.-9.-2025-.pdf",
+    "hash": "6646c0f9dea308ca"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "APA Style.",
+    "stranica": 24,
+    "url": "https://fd.si/wp-content/uploads/2026/05/NAVODILA-ZA-OBLIKOVANJE-PISNIH-IZDELKOV-sprejeto-25.-9.-2025-.pdf",
+    "hash": "6646c0f9dea308ca"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "apa",
+    "citat": "American Psychological Association https://apastyle.apa.org/",
+    "stranica": 24,
+    "url": "https://fd.si/wp-content/uploads/2026/05/NAVODILA-ZA-OBLIKOVANJE-PISNIH-IZDELKOV-sprejeto-25.-9.-2025-.pdf",
+    "hash": "6646c0f9dea308ca"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "(APA style, s.",
+    "stranica": 25,
+    "url": "https://fd.si/wp-content/uploads/2026/05/NAVODILA-ZA-OBLIKOVANJE-PISNIH-IZDELKOV-sprejeto-25.-9.-2025-.pdf",
+    "hash": "6646c0f9dea308ca"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "način citiranja",
+    "citat": "Struktura in oblika Dela, tehnični vidiki, način citiranja uporabljene literature ter virov ipd., so določeni",
+    "stranica": 6,
+    "url": "https://fd.si/wp-content/uploads/2025/09/Pravilnik-o-zakljucnih-delih-na-FD-spremembe-september-2025.pdf",
+    "hash": "013ab487574dcb2b"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "30",
+    "citat": "(5) Predložena dokumentacija se oceni z največ 30 točkami, razgovor pa z največ 50 točkami.",
+    "stranica": 3,
+    "url": "https://fd.si/wp-content/uploads/2026/09/pravilnik-o-preizkusu-posebne-nadarjenosti_sprejemni-izpit-fd_sa_11_2026.pdf",
+    "hash": "29069bb0854c4ca3"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "00",
+    "citat": "od 100 točk, če veljavni študijski program ne določa drugače.",
+    "stranica": 4,
+    "url": "https://fd.si/wp-content/uploads/2026/09/pravilnik-o-preizkusu-posebne-nadarjenosti_sprejemni-izpit-fd_sa_11_2026.pdf",
+    "hash": "29069bb0854c4ca3"
+   }
+  ],
+  "status": "partial",
+  "napomene": [
+   "skenirani PDF bez teksta, treba OCR: https://fd.si/wp-content/uploads/2019/01/Pravilnik-o-tutorskem-sistemu1.pdf"
+  ]
+ },
+ {
+  "id": "sam-fkpv",
+  "name": "Fakulteta za komercialne in poslovne vede",
+  "domain": "fkpv.si",
+  "dokumenti": [
+   {
+    "ustanova": "sam-fkpv",
+    "url": "https://www.fkpv.si/wp-content/uploads/2021/06/prirocnik-za-pisanje-znanstvenih-in-strokovnih-del-na-fkpv.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:47:53.160348+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 1868994,
+    "hash": "9ebba6d158f90ced675121641ef9cd9625178ce7d0edb95ad1197fc59ceaa3b9",
+    "datoteka": "sam-fkpv-9ebba6d158f9.pdf"
+   },
+   {
+    "ustanova": "sam-fkpv",
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-oblikovanje-referatov-konferenca-fkpv.docx",
+    "bodovi": 17,
+    "via": "sitemap",
+    "datum": "2026-12-25T19:47:55.045449+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "bajtova": 83472,
+    "hash": "80e375a2952190fc5e33dd3bd01a31d8e7acb16c8e5f79f69155ccd5ccb7a546",
+    "datoteka": "sam-fkpv-80e375a29521.docx"
+   },
+   {
+    "ustanova": "sam-fkpv",
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-oblikovanje-koncnih-referatov-konferenca-fkpv.docx",
+    "bodovi": 17,
+    "via": "sitemap",
+    "datum": "2026-12-25T19:47:56.099112+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "bajtova": 80927,
+    "hash": "0e00c5332218b9a78afa04b6dfcafb5df7a163978f9c6e3aa82a3373bb8f0c17",
+    "datoteka": "sam-fkpv-0e00c5332218.docx"
+   },
+   {
+    "ustanova": "sam-fkpv",
+    "url": "https://www.fkpv.si/wp-content/uploads/2023/03/pravilnik-o-mer-zad-deleznikov-in-dajanju-predlogov-za-izboljsave-14-11-2022.pdf",
+    "bodovi": 17,
+    "via": "bfs",
+    "datum": "2026-12-25T19:47:57.447673+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 178131,
+    "hash": "7b9836238602697c9730df70c62360cf9e5f90864ce8a980a1c3e6c881be0976",
+    "datoteka": "sam-fkpv-7b9836238602.pdf"
+   },
+   {
+    "ustanova": "sam-fkpv",
+    "url": "https://www.fkpv.si/wp-content/uploads/2016/09/pravilnik-o-izvajanju-doktorskega-studija-14-5-2025-st-30.pdf",
+    "bodovi": 15,
+    "via": "bfs",
+    "datum": "2026-12-25T19:47:58.942909+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 537198,
+    "hash": "c74f199448604e691c2a0e5501c1d5522aa31da34b7dee713fddcff35abbd5cb",
+    "datoteka": "sam-fkpv-c74f19944860.pdf"
+   },
+   {
+    "ustanova": "sam-fkpv",
+    "url": "https://www.fkpv.si/wp-content/uploads/2016/09/pravilnik-o-mn-24-3-2022-st-18-1.pdf",
+    "bodovi": 14,
+    "via": "bfs",
+    "datum": "2026-12-25T19:48:00.669624+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 430454,
+    "hash": "1b92afa39a5732519943c7268825bc1d4e788f15d85cf3ae988463700b2c8140",
+    "datoteka": "sam-fkpv-1b92afa39a57.pdf"
+   },
+   {
+    "ustanova": "sam-fkpv",
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-gradiva-2017.docx",
+    "bodovi": 13,
+    "via": "sitemap",
+    "datum": "2026-12-25T19:48:02.143051+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "bajtova": 166296,
+    "hash": "6673f56679bafa2ceac19ad3cb9f88cba2d12f808c0d130913b70ef8e0880c50",
+    "datoteka": "sam-fkpv-6673f56679ba.docx"
+   },
+   {
+    "ustanova": "sam-fkpv",
+    "url": "https://www.fkpv.si/wp-content/uploads/2026/11/pravilnik-o-vpisih_10-11-2026_zadnji.pdf",
+    "bodovi": 11,
+    "via": "bfs",
+    "datum": "2026-12-25T19:48:03.384483+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 154313,
+    "hash": "2d93a6e94f22a6e20068323c7da423df17808b28940e7a625167faa03298eba8",
+    "datoteka": "sam-fkpv-2d93a6e94f22.pdf"
+   }
+  ],
+  "pravila": [
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "APA American Psychological Association",
+    "stranica": 8,
+    "url": "https://www.fkpv.si/wp-content/uploads/2021/06/prirocnik-za-pisanje-znanstvenih-in-strokovnih-del-na-fkpv.pdf",
+    "hash": "9ebba6d158f90ced"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "3 cm",
+    "citat": "Širina robov strani je: levi 3 cm, desni 2 cm, zgornji in spodnji 2,5 cm.",
+    "stranica": 19,
+    "url": "https://www.fkpv.si/wp-content/uploads/2021/06/prirocnik-za-pisanje-znanstvenih-in-strokovnih-del-na-fkpv.pdf",
+    "hash": "9ebba6d158f90ced"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times",
+    "citat": "Primerna tipa pisave sta »Times New",
+    "stranica": 20,
+    "url": "https://www.fkpv.si/wp-content/uploads/2021/06/prirocnik-za-pisanje-znanstvenih-in-strokovnih-del-na-fkpv.pdf",
+    "hash": "9ebba6d158f90ced"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "Roman« ali »Arial« (ne uporabljamo okrasnih črk kot npr.",
+    "stranica": 20,
+    "url": "https://www.fkpv.si/wp-content/uploads/2021/06/prirocnik-za-pisanje-znanstvenih-in-strokovnih-del-na-fkpv.pdf",
+    "hash": "9ebba6d158f90ced"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "ARIAL",
+    "citat": "NASLOV 1 – 14 PIK, KREPKO, VELIKE ČRKE, PISAVA ARIAL/TIMES",
+    "stranica": 20,
+    "url": "https://www.fkpv.si/wp-content/uploads/2021/06/prirocnik-za-pisanje-znanstvenih-in-strokovnih-del-na-fkpv.pdf",
+    "hash": "9ebba6d158f90ced"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "Naslov 2 – 12 pik, krepko, male črke, pisava Arial/Times New Roman",
+    "stranica": 20,
+    "url": "https://www.fkpv.si/wp-content/uploads/2021/06/prirocnik-za-pisanje-znanstvenih-in-strokovnih-del-na-fkpv.pdf",
+    "hash": "9ebba6d158f90ced"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "Naslov 3 – 12 pik, krepko, male črke, poševno, pisava Arial/Times New Roman",
+    "stranica": 20,
+    "url": "https://www.fkpv.si/wp-content/uploads/2021/06/prirocnik-za-pisanje-znanstvenih-in-strokovnih-del-na-fkpv.pdf",
+    "hash": "9ebba6d158f90ced"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "Naslov 4 – 12 pik, krepko, male črke, poševno, pisava Arial/Times New Roman",
+    "stranica": 20,
+    "url": "https://www.fkpv.si/wp-content/uploads/2021/06/prirocnik-za-pisanje-znanstvenih-in-strokovnih-del-na-fkpv.pdf",
+    "hash": "9ebba6d158f90ced"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "0 cm",
+    "citat": "Zamik od levega roba je 0 cm, med",
+    "stranica": 21,
+    "url": "https://www.fkpv.si/wp-content/uploads/2021/06/prirocnik-za-pisanje-znanstvenih-in-strokovnih-del-na-fkpv.pdf",
+    "hash": "9ebba6d158f90ced"
+   },
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "80 96",
+    "citat": "1 AP = 30.000 znakov), brez prilog, to je od 80 do 96 strani, pri",
+    "stranica": 26,
+    "url": "https://www.fkpv.si/wp-content/uploads/2021/06/prirocnik-za-pisanje-znanstvenih-in-strokovnih-del-na-fkpv.pdf",
+    "hash": "9ebba6d158f90ced"
+   },
+   {
+    "pravilo": "opseg_stranica_max",
+    "vrijednost": "96",
+    "citat": "1 AP = 30.000 znakov), brez prilog, to je od 80 do 96 strani, pri",
+    "stranica": 26,
+    "url": "https://www.fkpv.si/wp-content/uploads/2021/06/prirocnik-za-pisanje-znanstvenih-in-strokovnih-del-na-fkpv.pdf",
+    "hash": "9ebba6d158f90ced"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "Publication manual of the American Psychological Association (APA).8",
+    "stranica": 32,
+    "url": "https://www.fkpv.si/wp-content/uploads/2021/06/prirocnik-za-pisanje-znanstvenih-in-strokovnih-del-na-fkpv.pdf",
+    "hash": "9ebba6d158f90ced"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "med različico APA standardov v MS Wordu in navodili, ki so veljavna na Fakulteti za komercialne in",
+    "stranica": 32,
+    "url": "https://www.fkpv.si/wp-content/uploads/2021/06/prirocnik-za-pisanje-znanstvenih-in-strokovnih-del-na-fkpv.pdf",
+    "hash": "9ebba6d158f90ced"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "zahtevanemu standardu (APA Sixth edition), nato pod razdelkom »Citati in bibliografija« izberemo",
+    "stranica": 32,
+    "url": "https://www.fkpv.si/wp-content/uploads/2021/06/prirocnik-za-pisanje-znanstvenih-in-strokovnih-del-na-fkpv.pdf",
+    "hash": "9ebba6d158f90ced"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "acs",
+    "citat": "http://porocila.acs.si/datoteke/CELOTA18.pdf.",
+    "stranica": 50,
+    "url": "https://www.fkpv.si/wp-content/uploads/2021/06/prirocnik-za-pisanje-znanstvenih-in-strokovnih-del-na-fkpv.pdf",
+    "hash": "9ebba6d158f90ced"
+   },
+   {
+    "pravilo": "povzetek_besed",
+    "vrijednost": "250",
+    "citat": "Povzetek s ključnimi besedami obsega največ 250 besed v slovenskem in",
+    "stranica": 71,
+    "url": "https://www.fkpv.si/wp-content/uploads/2021/06/prirocnik-za-pisanje-znanstvenih-in-strokovnih-del-na-fkpv.pdf",
+    "hash": "9ebba6d158f90ced"
+   },
+   {
+    "pravilo": "kljucne_besede",
+    "vrijednost": "50",
+    "citat": "Povzetek s ključnimi besedami obsega največ 250 besed v slovenskem in",
+    "stranica": 71,
+    "url": "https://www.fkpv.si/wp-content/uploads/2021/06/prirocnik-za-pisanje-znanstvenih-in-strokovnih-del-na-fkpv.pdf",
+    "hash": "9ebba6d158f90ced"
+   },
+   {
+    "pravilo": "kljucne_besede",
+    "vrijednost": "1",
+    "citat": "Ključne besede: ključna beseda1, ključna beseda2, ključna beseda3, ključna",
+    "stranica": 71,
+    "url": "https://www.fkpv.si/wp-content/uploads/2021/06/prirocnik-za-pisanje-znanstvenih-in-strokovnih-del-na-fkpv.pdf",
+    "hash": "9ebba6d158f90ced"
+   },
+   {
+    "pravilo": "kljucne_besede",
+    "vrijednost": "5",
+    "citat": "beseda4, ključna beseda5",
+    "stranica": 71,
+    "url": "https://www.fkpv.si/wp-content/uploads/2021/06/prirocnik-za-pisanje-znanstvenih-in-strokovnih-del-na-fkpv.pdf",
+    "hash": "9ebba6d158f90ced"
+   },
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "6 8",
+    "citat": "6 do 8 strani.",
+    "stranica": 78,
+    "url": "https://www.fkpv.si/wp-content/uploads/2021/06/prirocnik-za-pisanje-znanstvenih-in-strokovnih-del-na-fkpv.pdf",
+    "hash": "9ebba6d158f90ced"
+   },
+   {
+    "pravilo": "opseg_stranica_max",
+    "vrijednost": "8",
+    "citat": "6 do 8 strani.",
+    "stranica": 78,
+    "url": "https://www.fkpv.si/wp-content/uploads/2021/06/prirocnik-za-pisanje-znanstvenih-in-strokovnih-del-na-fkpv.pdf",
+    "hash": "9ebba6d158f90ced"
+   },
+   {
+    "pravilo": "opseg_znakova",
+    "vrijednost": "14.000 15.000",
+    "citat": "seznama literature obsega 14.000 do 15.000 znakov.",
+    "stranica": 81,
+    "url": "https://www.fkpv.si/wp-content/uploads/2021/06/prirocnik-za-pisanje-znanstvenih-in-strokovnih-del-na-fkpv.pdf",
+    "hash": "9ebba6d158f90ced"
+   },
+   {
+    "pravilo": "kljucne_besede",
+    "vrijednost": "6",
+    "citat": "ključne besede (6–10), v slovenskem in angleškem jeziku;",
+    "stranica": 91,
+    "url": "https://www.fkpv.si/wp-content/uploads/2021/06/prirocnik-za-pisanje-znanstvenih-in-strokovnih-del-na-fkpv.pdf",
+    "hash": "9ebba6d158f90ced"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "upoštevati pravila APA, ki so obrazložena v tem priročniku.",
+    "stranica": 96,
+    "url": "https://www.fkpv.si/wp-content/uploads/2021/06/prirocnik-za-pisanje-znanstvenih-in-strokovnih-del-na-fkpv.pdf",
+    "hash": "9ebba6d158f90ced"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "3 cm",
+    "citat": "(rob 3 cm)",
+    "stranica": 101,
+    "url": "https://www.fkpv.si/wp-content/uploads/2021/06/prirocnik-za-pisanje-znanstvenih-in-strokovnih-del-na-fkpv.pdf",
+    "hash": "9ebba6d158f90ced"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "2,5 cm",
+    "citat": "(rob 2,5 cm)",
+    "stranica": 102,
+    "url": "https://www.fkpv.si/wp-content/uploads/2021/06/prirocnik-za-pisanje-znanstvenih-in-strokovnih-del-na-fkpv.pdf",
+    "hash": "9ebba6d158f90ced"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "predloga DOCX, pismo iz XML-a: ['Arial', 'MS Gothic', 'Tahoma', 'Times New Roman']",
+    "stranica": 1,
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-oblikovanje-referatov-konferenca-fkpv.docx",
+    "hash": "80e375a2952190fc"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "{'gore': 25.0, 'dolje': 30.0, 'lijevo': 25.0, 'desno': 25.0}",
+    "citat": "predloga DOCX, margine mm iz XML-a: {'gore': 25.0, 'dolje': 30.0, 'lijevo': 25.0, 'desno': 25.0}",
+    "stranica": 1,
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-oblikovanje-referatov-konferenca-fkpv.docx",
+    "hash": "80e375a2952190fc"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "Naslov referata [pisava Arial , velikost 20 , krepko ] Povzetek [pisava Arial , velikost 16] Povzetek [pisava Arial , velikost 11, obojestranska poravnava besedila] je sestavni del referata.",
+    "stranica": 1,
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-oblikovanje-referatov-konferenca-fkpv.docx",
+    "hash": "80e375a2952190fc"
+   },
+   {
+    "pravilo": "opseg_besed",
+    "vrijednost": "200 500",
+    "citat": "Povzetek naj vsebuje od 200 do 500 besed.",
+    "stranica": 1,
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-oblikovanje-referatov-konferenca-fkpv.docx",
+    "hash": "80e375a2952190fc"
+   },
+   {
+    "pravilo": "povzetek_besed",
+    "vrijednost": "500",
+    "citat": "Povzetek naj vsebuje od 200 do 500 besed.",
+    "stranica": 1,
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-oblikovanje-referatov-konferenca-fkpv.docx",
+    "hash": "80e375a2952190fc"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "2,5 cm",
+    "citat": "rob levo, desno in zgoraj naj bo 2,5 cm , spodaj 3 cm .",
+    "stranica": 1,
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-oblikovanje-referatov-konferenca-fkpv.docx",
+    "hash": "80e375a2952190fc"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "[pisava Arial , velikost 11, obojestranska poravnava besedila] Naslov podpoglavja [pisava Arial , velikost 16] Besedilo poglavij in podpoglavij strukturirajte na največ dveh nivoj ih.",
+    "stranica": 1,
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-oblikovanje-referatov-konferenca-fkpv.docx",
+    "hash": "80e375a2952190fc"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "Citatnost naj pomaga le ločiti izvirno od neizvirnega.« Naslov poglavja [pisava Arial , velikost 20] Naslov in vir slike/ grafa napišemo pod sli ko/ graf ;",
+    "stranica": 1,
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-oblikovanje-referatov-konferenca-fkpv.docx",
+    "hash": "80e375a2952190fc"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "Slika/ Graf 1: Naslov slike/grafa (vir) [pisava Arial , velikost 11 , sredinska poravnava ] Primer : Slika/Graf 1 : Neto plača zaposlenih (Kovač, 2005, str.",
+    "stranica": 1,
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-oblikovanje-referatov-konferenca-fkpv.docx",
+    "hash": "80e375a2952190fc"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "20) Tabela 1: N aslov tabele (vir) [pisava Arial , velikost 11, sredinska poravnava] Primer : Tabela 1: Izračun plač (Kovač, 2005, str.",
+    "stranica": 1,
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-oblikovanje-referatov-konferenca-fkpv.docx",
+    "hash": "80e375a2952190fc"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "20) Literatura in viri [pisava Arial , velikost 20] Literaturo in vire naved ite kot samostojno končno poglavje.",
+    "stranica": 1,
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-oblikovanje-referatov-konferenca-fkpv.docx",
+    "hash": "80e375a2952190fc"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "acs",
+    "citat": "2012 s spletne strani http://porocila.acs.si/datoteke/CELOTA18.pdf.",
+    "stranica": 1,
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-oblikovanje-referatov-konferenca-fkpv.docx",
+    "hash": "80e375a2952190fc"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "predloga DOCX, pismo iz XML-a: ['Arial', 'Calibri', 'Cambria', 'MS Gothic', 'Tahoma', 'Times New Roman']",
+    "stranica": 1,
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-oblikovanje-koncnih-referatov-konferenca-fkpv.docx",
+    "hash": "0e00c5332218b9a7"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "{'gore': 25.0, 'dolje': 30.0, 'lijevo': 25.0, 'desno': 25.0}",
+    "citat": "predloga DOCX, margine mm iz XML-a: {'gore': 25.0, 'dolje': 30.0, 'lijevo': 25.0, 'desno': 25.0}",
+    "stranica": 1,
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-oblikovanje-koncnih-referatov-konferenca-fkpv.docx",
+    "hash": "0e00c5332218b9a7"
+   },
+   {
+    "pravilo": "opseg_besed",
+    "vrijednost": "200 500",
+    "citat": "Povzetek naj vsebuje od 200 do 500 besed.",
+    "stranica": 1,
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-oblikovanje-koncnih-referatov-konferenca-fkpv.docx",
+    "hash": "0e00c5332218b9a7"
+   },
+   {
+    "pravilo": "povzetek_besed",
+    "vrijednost": "500",
+    "citat": "Povzetek naj vsebuje od 200 do 500 besed.",
+    "stranica": 1,
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-oblikovanje-koncnih-referatov-konferenca-fkpv.docx",
+    "hash": "0e00c5332218b9a7"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "2,5 cm",
+    "citat": "rob levo, desno in zgoraj naj bo 2,5 cm , spodaj 3 cm .",
+    "stranica": 1,
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-oblikovanje-koncnih-referatov-konferenca-fkpv.docx",
+    "hash": "0e00c5332218b9a7"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "[pisava Arial, velikost 11, obojestranska poravnava besedila] Naslov podpoglavja [pisava Arial, velikost 16] Besedilo poglavij in podpoglavij strukturirajte na največ dveh nivojih.",
+    "stranica": 1,
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-oblikovanje-koncnih-referatov-konferenca-fkpv.docx",
+    "hash": "0e00c5332218b9a7"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "Citatnost naj pomaga le ločiti izvirno od neizvirnega.« Naslov poglavja [pisava Arial, velikost 20] Naslov in vir slike/grafa napišemo pod sliko/graf;",
+    "stranica": 1,
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-oblikovanje-koncnih-referatov-konferenca-fkpv.docx",
+    "hash": "0e00c5332218b9a7"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "Slika/ Graf 1: Naslov slike/grafa (vir) [pisava Arial, velikost 11 , sredinska poravnava ] Primer : Slika/Graf 1 : Neto plača zaposlenih (Kovač, 2005, str.",
+    "stranica": 1,
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-oblikovanje-koncnih-referatov-konferenca-fkpv.docx",
+    "hash": "0e00c5332218b9a7"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "20) Tabela 1: Naslov tabele (vir) [pisava Arial, velikost 11, sredinska poravnava] Primer : Tabela 1: Izračun plač (Kovač, 2005, str.",
+    "stranica": 1,
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-oblikovanje-koncnih-referatov-konferenca-fkpv.docx",
+    "hash": "0e00c5332218b9a7"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "20) Literatura in viri [pisava Arial, velikost 20] Literaturo in vire navedite kot samostojno končno poglavje.",
+    "stranica": 1,
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-oblikovanje-koncnih-referatov-konferenca-fkpv.docx",
+    "hash": "0e00c5332218b9a7"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "acs",
+    "citat": "2012 s spletne strani http://porocila.acs.si/datoteke/CELOTA18.pdf.",
+    "stranica": 1,
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-oblikovanje-koncnih-referatov-konferenca-fkpv.docx",
+    "hash": "0e00c5332218b9a7"
+   },
+   {
+    "pravilo": "kljucne_besede",
+    "vrijednost": "6",
+    "citat": "Ključne besede (6-10), v slovenskem in angleškem jeziku",
+    "stranica": 10,
+    "url": "https://www.fkpv.si/wp-content/uploads/2016/09/pravilnik-o-izvajanju-doktorskega-studija-14-5-2025-st-30.pdf",
+    "hash": "c74f199448604e69"
+   },
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "3 5",
+    "citat": "Poročilo praviloma obsega 3-5 strani.",
+    "stranica": 13,
+    "url": "https://www.fkpv.si/wp-content/uploads/2016/09/pravilnik-o-izvajanju-doktorskega-studija-14-5-2025-st-30.pdf",
+    "hash": "c74f199448604e69"
+   },
+   {
+    "pravilo": "kljucne_besede",
+    "vrijednost": "6",
+    "citat": "Ključne besede (6–10), v slovenskem in angleškem jeziku",
+    "stranica": 20,
+    "url": "https://www.fkpv.si/wp-content/uploads/2016/09/pravilnik-o-izvajanju-doktorskega-studija-14-5-2025-st-30.pdf",
+    "hash": "c74f199448604e69"
+   },
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "80 96",
+    "citat": "Magistrska naloga mora biti napisana v obsegu od 80 do 96 strani v formatu A4 z 1,5 razmikom",
+    "stranica": 5,
+    "url": "https://www.fkpv.si/wp-content/uploads/2016/09/pravilnik-o-mn-24-3-2022-st-18-1.pdf",
+    "hash": "1b92afa39a573251"
+   },
+   {
+    "pravilo": "opseg_stranica_max",
+    "vrijednost": "96",
+    "citat": "Magistrska naloga mora biti napisana v obsegu od 80 do 96 strani v formatu A4 z 1,5 razmikom",
+    "stranica": 5,
+    "url": "https://www.fkpv.si/wp-content/uploads/2016/09/pravilnik-o-mn-24-3-2022-st-18-1.pdf",
+    "hash": "1b92afa39a573251"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "med vrsticami (30 vrstic na stran), velikosti črk 12 v pisavi Times New Roman ali Arial, pri čemer se v",
+    "stranica": 5,
+    "url": "https://www.fkpv.si/wp-content/uploads/2016/09/pravilnik-o-mn-24-3-2022-st-18-1.pdf",
+    "hash": "1b92afa39a573251"
+   },
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "35 50",
+    "citat": "17 OBSEG NALOGE (od 35 do 50 strani od uvoda do literature)",
+    "stranica": 18,
+    "url": "https://www.fkpv.si/wp-content/uploads/2016/09/pravilnik-o-mn-24-3-2022-st-18-1.pdf",
+    "hash": "1b92afa39a573251"
+   },
+   {
+    "pravilo": "opseg_stranica_max",
+    "vrijednost": "50",
+    "citat": "17 OBSEG NALOGE (od 35 do 50 strani od uvoda do literature)",
+    "stranica": 18,
+    "url": "https://www.fkpv.si/wp-content/uploads/2016/09/pravilnik-o-mn-24-3-2022-st-18-1.pdf",
+    "hash": "1b92afa39a573251"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "predloga DOCX, pismo iz XML-a: ['Arial', 'Arial Unicode MS', 'Calibri', 'Cambria', 'Gill Sans MT', 'MS Gothic', 'Tahoma', 'Times New Roman']",
+    "stranica": 1,
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-gradiva-2017.docx",
+    "hash": "6673f56679bafa2c"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "{'gore': 30.0, 'dolje': 30.0, 'lijevo': 30.0, 'desno': 25.0}",
+    "citat": "predloga DOCX, margine mm iz XML-a: {'gore': 30.0, 'dolje': 30.0, 'lijevo': 30.0, 'desno': 25.0}",
+    "stranica": 1,
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-gradiva-2017.docx",
+    "hash": "6673f56679bafa2c"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "1.15",
+    "citat": "predloga DOCX, prored iz XML-a: [1.15, 2.5]",
+    "stranica": 1,
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-gradiva-2017.docx",
+    "hash": "6673f56679bafa2c"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "Poglavje na drugi ravni – FKPV naslov2 (razmik pred 22 pik, za 11 pik) N aslov poglavja na drug i ravni je oblikovan v pisavi Arial , velikost 18, male tiskane črke in navaden slog.",
+    "stranica": 1,
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-gradiva-2017.docx",
+    "hash": "6673f56679bafa2c"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "Poglavje na tretj i ravni – FKPV naslov3 (razmik pred 22 pik, za 11 pik) Oblika naslova poglavja na tretji ravni je naslednja: pisava Arial , velikost 16, male tiskane črke, navaden slog.",
+    "stranica": 1,
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-gradiva-2017.docx",
+    "hash": "6673f56679bafa2c"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "Poglavje na četrti ravni – FKPV naslov4 (razmik pred 22 pik, za 11 pik) Naslov poglavja na četrt i ravni je oblikovan v pisavi Arial , velikost 14, mal e tiskan e črk e , navaden slog .",
+    "stranica": 1,
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-gradiva-2017.docx",
+    "hash": "6673f56679bafa2c"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "Tekst pišemo v pisavi Arial , velikost 1 1 , male tiskane črke, v nav adnem slogu in obojestransko poravnano.",
+    "stranica": 1,
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-gradiva-2017.docx",
+    "hash": "6673f56679bafa2c"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "V nogi dokumenta je številka strani, oblikovana v pisavi Arial , velikost 1 1, zapisana na dnu glave , m ale tiskane črke, navaden slog, poravnava sredinska .",
+    "stranica": 1,
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-gradiva-2017.docx",
+    "hash": "6673f56679bafa2c"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "Tabela 1 : Poročilo o izplačilu plač za maj 2008 (Kadrovska služba ) ( Arial 11) Št.",
+    "stranica": 1,
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-gradiva-2017.docx",
+    "hash": "6673f56679bafa2c"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "3 ) ( Arial 11) Graf 1 : Prikaz … ( www.eurostat.si ) ( Arial 11) Literatura in viri – primeri navajanja Literaturo in vire navedite kot samostojno končno poglavje.",
+    "stranica": 1,
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-gradiva-2017.docx",
+    "hash": "6673f56679bafa2c"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "acs",
+    "citat": "2012 s spletne strani http://porocila.acs.si/datoteke/CELOTA18.pdf.",
+    "stranica": 1,
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-gradiva-2017.docx",
+    "hash": "6673f56679bafa2c"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "7",
+    "citat": "čl., 7 točka).",
+    "stranica": 5,
+    "url": "https://www.fkpv.si/wp-content/uploads/2026/11/pravilnik-o-vpisih_10-11-2026_zadnji.pdf",
+    "hash": "2d93a6e94f22a6e2"
+   }
+  ],
+  "status": "verified-oblik",
+  "predlozak": [
+   {
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-oblikovanje-referatov-konferenca-fkpv.docx",
+    "hash": "80e375a2952190fc",
+    "margine_mm": {
+     "gore": 25.0,
+     "dolje": 30.0,
+     "lijevo": 25.0,
+     "desno": 25.0
+    },
+    "pisma": [
+     "Arial",
+     "MS Gothic",
+     "Tahoma",
+     "Times New Roman"
+    ],
+    "velicine_pt": [
+     10.0,
+     11.0,
+     12.0,
+     16.0,
+     20.0,
+     8.0
+    ],
+    "prored": []
+   },
+   {
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-oblikovanje-koncnih-referatov-konferenca-fkpv.docx",
+    "hash": "0e00c5332218b9a7",
+    "margine_mm": {
+     "gore": 25.0,
+     "dolje": 30.0,
+     "lijevo": 25.0,
+     "desno": 25.0
+    },
+    "pisma": [
+     "Arial",
+     "Calibri",
+     "Cambria",
+     "MS Gothic",
+     "Tahoma",
+     "Times New Roman"
+    ],
+    "velicine_pt": [
+     10.0,
+     10.5,
+     11.0,
+     12.0,
+     16.0,
+     20.0,
+     8.0
+    ],
+    "prored": []
+   },
+   {
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-gradiva-2017.docx",
+    "hash": "6673f56679bafa2c",
+    "margine_mm": {
+     "gore": 30.0,
+     "dolje": 30.0,
+     "lijevo": 30.0,
+     "desno": 25.0
+    },
+    "pisma": [
+     "Arial",
+     "Arial Unicode MS",
+     "Calibri",
+     "Cambria",
+     "Gill Sans MT",
+     "MS Gothic",
+     "Tahoma",
+     "Times New Roman"
+    ],
+    "velicine_pt": [
+     10.0,
+     11.0,
+     12.0,
+     14.0,
+     16.0,
+     18.0,
+     20.0,
+     36.0,
+     8.0
+    ],
+    "prored": [
+     1.15,
+     2.5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sam-fpe",
+  "name": "Fakulteta za pravo in ekonomijo",
+  "domain": "katoliski-institut.si",
+  "dokumenti": [
+   {
+    "ustanova": "sam-fpe",
+    "url": "https://www.katoliski-institut.si/public_resources_cache/files/original/original/11/1188/PRAVILNIK_zakljucne_naloge.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:48:04.348450+00:00",
+    "ok": true,
+    "kanal": "wayback:20241125081403",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 383049,
+    "hash": "c0166546097dfe81b188319ca76a8105e96f1883086d704fae11f1b4c8ba19ff",
+    "datoteka": "sam-fpe-c0166546097d.pdf"
+   },
+   {
+    "ustanova": "sam-fpe",
+    "url": "https://www.katoliski-institut.si/files/diplomski%20red%20fpv.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:48:27.703402+00:00",
+    "ok": true,
+    "kanal": "wayback:20240719011844",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 827482,
+    "hash": "eb00fd15315feea899712a0cefb3f966ea978f23505de985729c15da437f218a",
+    "datoteka": "sam-fpe-eb00fd15315f.pdf",
+    "napomena": "skenirani PDF bez teksta, treba OCR"
+   },
+   {
+    "ustanova": "sam-fpe",
+    "url": "https://www.katoliski-institut.si/public_resources_cache/files/original/original/6/625/PRAVILNIK_zaklju%C4%8Dne_naloge.pdf",
+    "bodovi": 12,
+    "via": "wayback-cdx",
+    "datum": "2026-12-25T19:48:38.286160+00:00",
+    "ok": true,
+    "kanal": "wayback:20241211185740",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 160084,
+    "hash": "0f5f52fbb0b7d59ac41abb6714575c15eb7375d9be24aaf42b5478f340ddb699",
+    "datoteka": "sam-fpe-0f5f52fbb0b7.pdf"
+   },
+   {
+    "ustanova": "sam-fpe",
+    "url": "https://www.katoliski-institut.si/public_resources_cache/files/original/original/7/704/Obrazci%20-%20zaklju%C4%8Dne%20naloge.docx",
+    "bodovi": 10,
+    "via": "wayback-cdx",
+    "datum": "2026-12-25T19:48:43.026529+00:00",
+    "ok": true,
+    "kanal": "wayback:20210418231619",
+    "status": 200,
+    "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "bajtova": 106437,
+    "hash": "cc1e8c62dd53030da992baba9d6084dc86c61917e66d61e37ae6181ecd4d0308",
+    "datoteka": "sam-fpe-cc1e8c62dd53.docx"
+   },
+   {
+    "ustanova": "sam-fpe",
+    "url": "https://www.katoliski-institut.si/files/sis_navodila%20za%20uporabo%20-%20studenti.pdf",
+    "bodovi": 7,
+    "via": "wayback-cdx",
+    "datum": "2026-12-25T19:49:13.393347+00:00",
+    "ok": true,
+    "kanal": "wayback:20240612032507",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 97369,
+    "hash": "d24a79e5a8d827083173bedb0b388d48f8ed9727895f855edeabb578c5e082ba",
+    "datoteka": "sam-fpe-d24a79e5a8d8.pdf",
+    "napomena": "skenirani PDF bez teksta, treba OCR"
+   }
+  ],
+  "pravila": [
+   {
+    "pravilo": "margina",
+    "vrijednost": "{'gore': 25.0, 'dolje': 25.0, 'lijevo': 25.0, 'desno': 25.0}",
+    "citat": "predloga DOCX, margine mm iz XML-a: {'gore': 25.0, 'dolje': 25.0, 'lijevo': 25.0, 'desno': 25.0}",
+    "stranica": 1,
+    "url": "https://www.katoliski-institut.si/public_resources_cache/files/original/original/7/704/Obrazci%20-%20zaklju%C4%8Dne%20naloge.docx",
+    "hash": "cc1e8c62dd53030d"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "1.0",
+    "citat": "predloga DOCX, prored iz XML-a: [1.0, 1.0791666666666666]",
+    "stranica": 1,
+    "url": "https://www.katoliski-institut.si/public_resources_cache/files/original/original/7/704/Obrazci%20-%20zaklju%C4%8Dne%20naloge.docx",
+    "hash": "cc1e8c62dd53030d"
+   }
+  ],
+  "status": "partial",
+  "napomene": [
+   "skenirani PDF bez teksta, treba OCR: https://www.katoliski-institut.si/files/diplomski%20red%20fpv.pdf",
+   "skenirani PDF bez teksta, treba OCR: https://www.katoliski-institut.si/files/sis_navodila%20za%20uporabo%20-%20studenti.pdf"
+  ],
+  "predlozak": [
+   {
+    "url": "https://www.katoliski-institut.si/public_resources_cache/files/original/original/7/704/Obrazci%20-%20zaklju%C4%8Dne%20naloge.docx",
+    "hash": "cc1e8c62dd53030d",
+    "margine_mm": {
+     "gore": 25.0,
+     "dolje": 25.0,
+     "lijevo": 25.0,
+     "desno": 25.0
+    },
+    "pisma": [],
+    "velicine_pt": [
+     10.0,
+     11.0,
+     12.0
+    ],
+    "prored": [
+     1.0,
+     1.0791666666666666
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sam-sfu",
+  "name": "SFU Ljubljana",
+  "domain": "sfu-ljubljana.si",
+  "dokumenti": [
+   {
+    "ustanova": "sam-sfu",
+    "url": "http://sfu-ljubljana.si/wp-content/uploads/2015/01/NAVODILA-DIPLOME-FPZ-SFU-2015-01-21.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:48:19.946669+00:00",
+    "ok": true,
+    "kanal": "wayback:20150608194257",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 204281,
+    "hash": "9166ebde5bc3d41878faa5f3258ca8f4289df49b5aa5e998bf60d92f5bb3a344",
+    "datoteka": "sam-sfu-9166ebde5bc3.pdf"
+   },
+   {
+    "ustanova": "sam-sfu",
+    "url": "http://sfu-ljubljana.si/wp-content/uploads/2015/01/NAVODILA-DIPLOME-FPZ-SFU-2015-01-21.doc",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:48:29.465444+00:00",
+    "ok": true,
+    "kanal": "wayback:20150608155400",
+    "status": 200,
+    "content_type": "application/msword",
+    "bajtova": 153600,
+    "hash": "197dd6d8c6c3e788e298f4e202422f5064f9a27d199abd45c485009765fdb6db",
+    "datoteka": "sam-sfu-197dd6d8c6c3.doc"
+   },
+   {
+    "ustanova": "sam-sfu",
+    "url": "https://sfu-ljubljana.si/sites/default/files/sfu_private_files/pages/sfu_ljubljana/Zakljucek%20studija/Navodila_za_zakljucek_specialisticnega_studija.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:48:31.553248+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 451689,
+    "hash": "f7a78157222769b972c69e198513cbc62de545d5bc9e0947ea45211b551c4096",
+    "datoteka": "sam-sfu-f7a781572227.pdf"
+   },
+   {
+    "ustanova": "sam-sfu",
+    "url": "https://sfu-ljubljana.si/sites/default/files/sfu_public_files/pages/sfu_ljubljana/legal%20documents/Psihologija/Pravilnik_o_dodiplomskem_in_magistrskem_studiju_PSIHOLOGIJA.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:48:33.578011+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 752452,
+    "hash": "776faec344c30f4c78ffb5ef80ea6ac579be18bf81b131a7c8fb3eec2bd2709d",
+    "datoteka": "sam-sfu-776faec344c3.pdf"
+   },
+   {
+    "ustanova": "sam-sfu",
+    "url": "http://sfu-ljubljana.si/sites/default/files/sfu_public_files/pages/sfu_ljubljana/legal%20documents/Pravilnik_o_dodiplomskem_in_magistrskem_studiju.pdf",
+    "bodovi": 13,
+    "via": "wayback-cdx",
+    "datum": "2026-12-25T19:48:35.751370+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 824193,
+    "hash": "8de392f65f5a6fdc14bd4b05a14e625188cf63bc7cae0a0401b96ae30aee4a0d",
+    "datoteka": "sam-sfu-8de392f65f5a.pdf"
+   },
+   {
+    "ustanova": "sam-sfu",
+    "url": "https://sfu-ljubljana.si/sites/default/files/1-sfu-datoteke/2025_26/Navodila%20za%20priznanje%20poklicne%20kvalifikacije%20s%20podro%C4%8Dja%20psihoterapije.pdf",
+    "bodovi": 7,
+    "via": "wayback-cdx",
+    "datum": "2026-12-25T19:48:37.102382+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 163240,
+    "hash": "aabe51610093b155c9a8f816adf619d4e087467436ecae6fb7f55d706e5763af",
+    "datoteka": "sam-sfu-aabe51610093.pdf"
+   },
+   {
+    "ustanova": "sam-sfu",
+    "url": "https://sfu-ljubljana.si/sites/default/files/2024-03/Pravilnik%20o%20disciplinski%20odgovornosti%20s%CC%8Ctudentov%20SFU%20Ljubljana_15032024.pdf",
+    "bodovi": 7,
+    "via": "wayback-cdx",
+    "datum": "2026-12-25T19:48:38.585128+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 255521,
+    "hash": "1b69da5427cff3745c18e5175d2d89fac3f5e7ad71e18aad42b3d58dd0e96af1",
+    "datoteka": "sam-sfu-1b69da5427cf.pdf"
+   },
+   {
+    "ustanova": "sam-sfu",
+    "url": "https://sfu-ljubljana.si/sites/default/files/2024-03/Pravilnik%20o%20oglasevanju_11112020.pdf",
+    "bodovi": 7,
+    "via": "wayback-cdx",
+    "datum": "2026-12-25T19:48:40.269079+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 469961,
+    "hash": "93511c74e958d957f3da7c1b124ded464aa0196755b036c4b7500ad81690dfec",
+    "datoteka": "sam-sfu-93511c74e958.pdf"
+   }
+  ],
+  "pravila": [
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "2 4",
+    "citat": "Dispozicija, ki obsega 2 do 4 strani (velikost črk 12, enojni presledek), služi temu, da so",
+    "stranica": 4,
+    "url": "http://sfu-ljubljana.si/wp-content/uploads/2015/01/NAVODILA-DIPLOME-FPZ-SFU-2015-01-21.pdf",
+    "hash": "9166ebde5bc3d418"
+   },
+   {
+    "pravilo": "opseg_stranica_max",
+    "vrijednost": "4",
+    "citat": "Dispozicija, ki obsega 2 do 4 strani (velikost črk 12, enojni presledek), služi temu, da so",
+    "stranica": 4,
+    "url": "http://sfu-ljubljana.si/wp-content/uploads/2015/01/NAVODILA-DIPLOME-FPZ-SFU-2015-01-21.pdf",
+    "hash": "9166ebde5bc3d418"
+   },
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "40 60",
+    "citat": "• diplomsko delo na prvi stopnji študija: 40 do 60 strani,",
+    "stranica": 6,
+    "url": "http://sfu-ljubljana.si/wp-content/uploads/2015/01/NAVODILA-DIPLOME-FPZ-SFU-2015-01-21.pdf",
+    "hash": "9166ebde5bc3d418"
+   },
+   {
+    "pravilo": "opseg_stranica_max",
+    "vrijednost": "60",
+    "citat": "• diplomsko delo na prvi stopnji študija: 40 do 60 strani,",
+    "stranica": 6,
+    "url": "http://sfu-ljubljana.si/wp-content/uploads/2015/01/NAVODILA-DIPLOME-FPZ-SFU-2015-01-21.pdf",
+    "hash": "9166ebde5bc3d418"
+   },
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "100 150",
+    "citat": "• diplomsko delo na drugi stopnji študija (magistrsko delo): 100 do 150 strani.",
+    "stranica": 6,
+    "url": "http://sfu-ljubljana.si/wp-content/uploads/2015/01/NAVODILA-DIPLOME-FPZ-SFU-2015-01-21.pdf",
+    "hash": "9166ebde5bc3d418"
+   },
+   {
+    "pravilo": "opseg_stranica_max",
+    "vrijednost": "150",
+    "citat": "• diplomsko delo na drugi stopnji študija (magistrsko delo): 100 do 150 strani.",
+    "stranica": 6,
+    "url": "http://sfu-ljubljana.si/wp-content/uploads/2015/01/NAVODILA-DIPLOME-FPZ-SFU-2015-01-21.pdf",
+    "hash": "9166ebde5bc3d418"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "3 cm",
+    "citat": "• Stranski robovi: Stranski rob znaša zgoraj in spodaj 3 cm, levi in desni rob 2,5 cm.",
+    "stranica": 6,
+    "url": "http://sfu-ljubljana.si/wp-content/uploads/2015/01/NAVODILA-DIPLOME-FPZ-SFU-2015-01-21.pdf",
+    "hash": "9166ebde5bc3d418"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "2,5 cm",
+    "citat": "• Stranski robovi: Stranski rob znaša zgoraj in spodaj 3 cm, levi in desni rob 2,5 cm.",
+    "stranica": 6,
+    "url": "http://sfu-ljubljana.si/wp-content/uploads/2015/01/NAVODILA-DIPLOME-FPZ-SFU-2015-01-21.pdf",
+    "hash": "9166ebde5bc3d418"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "0,5 cm",
+    "citat": "levem stranskem robu se upošteva dodatno 0,5 cm za vezavo, saj bi sicer tekst pri",
+    "stranica": 6,
+    "url": "http://sfu-ljubljana.si/wp-content/uploads/2015/01/NAVODILA-DIPLOME-FPZ-SFU-2015-01-21.pdf",
+    "hash": "9166ebde5bc3d418"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "1,5",
+    "citat": "potrebno upoštevati velikost črk 12 in razmik med vrsticami 1,5.",
+    "stranica": 6,
+    "url": "http://sfu-ljubljana.si/wp-content/uploads/2015/01/NAVODILA-DIPLOME-FPZ-SFU-2015-01-21.pdf",
+    "hash": "9166ebde5bc3d418"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Times New Roman).",
+    "stranica": 6,
+    "url": "http://sfu-ljubljana.si/wp-content/uploads/2015/01/NAVODILA-DIPLOME-FPZ-SFU-2015-01-21.pdf",
+    "hash": "9166ebde5bc3d418"
+   },
+   {
+    "pravilo": "opseg_besed",
+    "vrijednost": "100 150",
+    "citat": "Povzetek se nahaja na začetku dela in obsega okrog 100 do 150 besed v slovenskem in",
+    "stranica": 6,
+    "url": "http://sfu-ljubljana.si/wp-content/uploads/2015/01/NAVODILA-DIPLOME-FPZ-SFU-2015-01-21.pdf",
+    "hash": "9166ebde5bc3d418"
+   },
+   {
+    "pravilo": "povzetek_besed",
+    "vrijednost": "150",
+    "citat": "Povzetek se nahaja na začetku dela in obsega okrog 100 do 150 besed v slovenskem in",
+    "stranica": 6,
+    "url": "http://sfu-ljubljana.si/wp-content/uploads/2015/01/NAVODILA-DIPLOME-FPZ-SFU-2015-01-21.pdf",
+    "hash": "9166ebde5bc3d418"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "po aktualni izdaji pravil APA ali po navodilu mentorja, če le-ta želi drugačno obliko.",
+    "stranica": 7,
+    "url": "http://sfu-ljubljana.si/wp-content/uploads/2015/01/NAVODILA-DIPLOME-FPZ-SFU-2015-01-21.pdf",
+    "hash": "9166ebde5bc3d418"
+   },
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "5 10",
+    "citat": "- 5 – 10 strani dolg povzetek knjige iz sistemskega pristopa, ki je bila",
+    "stranica": 5,
+    "url": "https://sfu-ljubljana.si/sites/default/files/sfu_private_files/pages/sfu_ljubljana/Zakljucek%20studija/Navodila_za_zakljucek_specialisticnega_studija.pdf",
+    "hash": "f7a78157222769b9"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "navajanje virov",
+    "citat": "- ustrezno in konsistentno navajanje virov,",
+    "stranica": 15,
+    "url": "https://sfu-ljubljana.si/sites/default/files/sfu_private_files/pages/sfu_ljubljana/Zakljucek%20studija/Navodila_za_zakljucek_specialisticnega_studija.pdf",
+    "hash": "f7a78157222769b9"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "navajanje virov",
+    "citat": "• Ustrezno in konsistentno navajanje virov",
+    "stranica": 17,
+    "url": "https://sfu-ljubljana.si/sites/default/files/sfu_private_files/pages/sfu_ljubljana/Zakljucek%20studija/Navodila_za_zakljucek_specialisticnega_studija.pdf",
+    "hash": "f7a78157222769b9"
+   },
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "1 2",
+    "citat": "Približna dolžina: 1-2 strani",
+    "stranica": 20,
+    "url": "https://sfu-ljubljana.si/sites/default/files/sfu_private_files/pages/sfu_ljubljana/Zakljucek%20studija/Navodila_za_zakljucek_specialisticnega_studija.pdf",
+    "hash": "f7a78157222769b9"
+   },
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "12 15",
+    "citat": "Približna dolžina: 12-15 strani.",
+    "stranica": 20,
+    "url": "https://sfu-ljubljana.si/sites/default/files/sfu_private_files/pages/sfu_ljubljana/Zakljucek%20studija/Navodila_za_zakljucek_specialisticnega_studija.pdf",
+    "hash": "f7a78157222769b9"
+   },
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "2 4",
+    "citat": "Približna dolžina: (2 - 4 strani).",
+    "stranica": 20,
+    "url": "https://sfu-ljubljana.si/sites/default/files/sfu_private_files/pages/sfu_ljubljana/Zakljucek%20studija/Navodila_za_zakljucek_specialisticnega_studija.pdf",
+    "hash": "f7a78157222769b9"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "apa",
+    "citat": "Esej naj se drži strogih akademskih standardov (apa 6 ali harvard).",
+    "stranica": 20,
+    "url": "https://sfu-ljubljana.si/sites/default/files/sfu_private_files/pages/sfu_ljubljana/Zakljucek%20studija/Navodila_za_zakljucek_specialisticnega_studija.pdf",
+    "hash": "f7a78157222769b9"
+   },
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "5 10",
+    "citat": "- 5 – 10 strani dolg esej iz literature, ki je bila priporočena kot osnovna ali",
+    "stranica": 23,
+    "url": "https://sfu-ljubljana.si/sites/default/files/sfu_private_files/pages/sfu_ljubljana/Zakljucek%20studija/Navodila_za_zakljucek_specialisticnega_studija.pdf",
+    "hash": "f7a78157222769b9"
+   }
+  ],
+  "status": "verified-oblik"
+ },
+ {
+  "id": "sam-fvo",
+  "name": "Fakulteta za varstvo okolja",
+  "domain": "fvo.si",
+  "dokumenti": [
+   {
+    "ustanova": "sam-fvo",
+    "url": "https://fvo.si/wp-content/uploads/2026/10/navodila-za-izdelavo-seminarske-naloge.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:48:40.659785+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 1128053,
+    "hash": "d158f6dd70e1b63b116424b903b307a2ad29eff3f2402ba610f54d49507e3bcd",
+    "datoteka": "sam-fvo-d158f6dd70e1.pdf"
+   },
+   {
+    "ustanova": "sam-fvo",
+    "url": "https://fvo.si/wp-content/uploads/2026/10/diplomski-red.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:48:42.546558+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 682128,
+    "hash": "e1f0a16992d638360a355231d736547ebb82f8db4e82f088a286641d324e059b",
+    "datoteka": "sam-fvo-e1f0a16992d6.pdf"
+   },
+   {
+    "ustanova": "sam-fvo",
+    "url": "https://fvo.si/fvo.si/wp-content/uploads/2022/05/Diplomski-red-1.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:48:47.239746+00:00",
+    "ok": true,
+    "kanal": "wayback:20260519014736",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 682128,
+    "hash": "e1f0a16992d638360a355231d736547ebb82f8db4e82f088a286641d324e059b",
+    "datoteka": "sam-fvo-e1f0a16992d6.pdf"
+   },
+   {
+    "ustanova": "sam-fvo",
+    "url": "https://fvo.si/wp-content/uploads/2023/07/NAVODILA-ZA-IZDELAVO-SEMINARSKE-NALOGE.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:48:49.231723+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 1128053,
+    "hash": "d158f6dd70e1b63b116424b903b307a2ad29eff3f2402ba610f54d49507e3bcd",
+    "datoteka": "sam-fvo-d158f6dd70e1.pdf"
+   },
+   {
+    "ustanova": "sam-fvo",
+    "url": "https://fvo.si/wp-content/uploads/2026/10/2022-05-izjava-o-avtorstvu-2.pdf",
+    "bodovi": 12,
+    "via": "bfs",
+    "datum": "2026-12-25T19:48:50.686933+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 451078,
+    "hash": "f039959ee624071f666589d585d1b15a08ecb60848cddfb326847f5144196284",
+    "datoteka": "sam-fvo-f039959ee624.pdf"
+   },
+   {
+    "ustanova": "sam-fvo",
+    "url": "https://fvo.si/wp-content/uploads/2026/10/pravilnik-o-preverjanju-in-ocenjevanju-znanja-na-fvo.pdf",
+    "bodovi": 11,
+    "via": "bfs",
+    "datum": "2026-12-25T19:48:51.896108+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 233839,
+    "hash": "ebed9c4f6aed29b6f2ced0a01957e2c7cd33b5d9e1075e06cf4db84211c0c6f2",
+    "datoteka": "sam-fvo-ebed9c4f6aed.pdf"
+   },
+   {
+    "ustanova": "sam-fvo",
+    "url": "https://fvo.si/wp-content/uploads/2026/10/pravilnik-o-priznavanju-znanj-in-spretosti-fvo.pdf",
+    "bodovi": 11,
+    "via": "bfs",
+    "datum": "2026-12-25T19:48:53.429584+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 334881,
+    "hash": "f0f2d7af0273b19a5f8fc2fbf9cbccf4cda47f48ab955249b13b4aa06b220ba7",
+    "datoteka": "sam-fvo-f0f2d7af0273.pdf"
+   },
+   {
+    "ustanova": "sam-fvo",
+    "url": "https://fvo.si/wp-content/uploads/2026/10/pravilnik-o-vsebini-in-obliki-diplom-fvo-1.pdf",
+    "bodovi": 11,
+    "via": "bfs",
+    "datum": "2026-12-25T19:48:54.834648+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 119213,
+    "hash": "a4b3651293c20ae21aab53c2eda901288ec0f36055f0bcefca2bec5647b37abf",
+    "datoteka": "sam-fvo-a4b3651293c2.pdf",
+    "napomena": "skenirani PDF bez teksta, treba OCR"
+   }
+  ],
+  "pravila": [
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "Uporabimo proporcionalno obliko pisave Arial.",
+    "stranica": 9,
+    "url": "https://fvo.si/wp-content/uploads/2026/10/navodila-za-izdelavo-seminarske-naloge.pdf",
+    "hash": "d158f6dd70e1b63b"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "30 mm",
+    "citat": "Stran oblikujemo tako, da sta spodnji in levi rob široka 30 mm ter desni in zgornji rob 25 mm.",
+    "stranica": 9,
+    "url": "https://fvo.si/wp-content/uploads/2026/10/navodila-za-izdelavo-seminarske-naloge.pdf",
+    "hash": "d158f6dd70e1b63b"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "45 mm",
+    "citat": "prvi strani naj bo zgornji rob širok 45 mm.",
+    "stranica": 9,
+    "url": "https://fvo.si/wp-content/uploads/2026/10/navodila-za-izdelavo-seminarske-naloge.pdf",
+    "hash": "d158f6dd70e1b63b"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "48",
+    "citat": "novega poglavja na novi strani (razmik: pred 48 pt, po 18 pt).",
+    "stranica": 9,
+    "url": "https://fvo.si/wp-content/uploads/2026/10/navodila-za-izdelavo-seminarske-naloge.pdf",
+    "hash": "d158f6dd70e1b63b"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "6",
+    "citat": "vrstica, med odstavki pa 6 pt.",
+    "stranica": 9,
+    "url": "https://fvo.si/wp-content/uploads/2026/10/navodila-za-izdelavo-seminarske-naloge.pdf",
+    "hash": "d158f6dd70e1b63b"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "30",
+    "citat": "poglavja naj bo dve prazni vrstici nad naslovom in eno prazno vrstico pod njim (razmik: pred 30 pt,",
+    "stranica": 9,
+    "url": "https://fvo.si/wp-content/uploads/2026/10/navodila-za-izdelavo-seminarske-naloge.pdf",
+    "hash": "d158f6dd70e1b63b"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "18",
+    "citat": "po 18 pt).",
+    "stranica": 9,
+    "url": "https://fvo.si/wp-content/uploads/2026/10/navodila-za-izdelavo-seminarske-naloge.pdf",
+    "hash": "d158f6dd70e1b63b"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "naslov in vir uporabimo pisavo Arial, velikost 10, ne krepko, začnemo z veliko začetnico brez",
+    "stranica": 10,
+    "url": "https://fvo.si/wp-content/uploads/2026/10/navodila-za-izdelavo-seminarske-naloge.pdf",
+    "hash": "d158f6dd70e1b63b"
+   },
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "35 45",
+    "citat": "Obsega naj 35 – 45 strani na dodiplomski stopnji oz.",
+    "stranica": 7,
+    "url": "https://fvo.si/wp-content/uploads/2026/10/diplomski-red.pdf",
+    "hash": "e1f0a16992d63836"
+   },
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "65 75",
+    "citat": "65 – 75 strani na podiplomski stopnji.",
+    "stranica": 7,
+    "url": "https://fvo.si/wp-content/uploads/2026/10/diplomski-red.pdf",
+    "hash": "e1f0a16992d63836"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "Tip pisave je Arial, velikost črk",
+    "stranica": 7,
+    "url": "https://fvo.si/wp-content/uploads/2026/10/diplomski-red.pdf",
+    "hash": "e1f0a16992d63836"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "3 cm",
+    "citat": "Širina robov: notranji 3 cm, zunanji 2 cm, zgornji in",
+    "stranica": 7,
+    "url": "https://fvo.si/wp-content/uploads/2026/10/diplomski-red.pdf",
+    "hash": "e1f0a16992d63836"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "temno zeleni osnovi, tipografija Arial, z obliko in velikostjo:",
+    "stranica": 7,
+    "url": "https://fvo.si/wp-content/uploads/2026/10/diplomski-red.pdf",
+    "hash": "e1f0a16992d63836"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "VISOKA ŠOLA ZA VARSTVO OKOLJA (Arial, 16, velike tiskane črke, krepko);",
+    "stranica": 7,
+    "url": "https://fvo.si/wp-content/uploads/2026/10/diplomski-red.pdf",
+    "hash": "e1f0a16992d63836"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "DIPLOMSKO DELO (Arial, 14, velike tiskane črke, navadno);",
+    "stranica": 7,
+    "url": "https://fvo.si/wp-content/uploads/2026/10/diplomski-red.pdf",
+    "hash": "e1f0a16992d63836"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "NASLOV DIPLOMSKEGA DELA (Arial, 16, velike tiskane črke, krepko);",
+    "stranica": 7,
+    "url": "https://fvo.si/wp-content/uploads/2026/10/diplomski-red.pdf",
+    "hash": "e1f0a16992d63836"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "IME IN PRIIMEK (Arial, 14, velike tiskane črke, navadno);",
+    "stranica": 7,
+    "url": "https://fvo.si/wp-content/uploads/2026/10/diplomski-red.pdf",
+    "hash": "e1f0a16992d63836"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "KRAJ, LETO (Arial, 14, velike tiskane črke, navadno).",
+    "stranica": 7,
+    "url": "https://fvo.si/wp-content/uploads/2026/10/diplomski-red.pdf",
+    "hash": "e1f0a16992d63836"
+   },
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "35 45",
+    "citat": "Obsega naj 35 – 45 strani na dodiplomski stopnji oz.",
+    "stranica": 7,
+    "url": "https://fvo.si/fvo.si/wp-content/uploads/2022/05/Diplomski-red-1.pdf",
+    "hash": "e1f0a16992d63836"
+   },
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "65 75",
+    "citat": "65 – 75 strani na podiplomski stopnji.",
+    "stranica": 7,
+    "url": "https://fvo.si/fvo.si/wp-content/uploads/2022/05/Diplomski-red-1.pdf",
+    "hash": "e1f0a16992d63836"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "Tip pisave je Arial, velikost črk",
+    "stranica": 7,
+    "url": "https://fvo.si/fvo.si/wp-content/uploads/2022/05/Diplomski-red-1.pdf",
+    "hash": "e1f0a16992d63836"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "3 cm",
+    "citat": "Širina robov: notranji 3 cm, zunanji 2 cm, zgornji in",
+    "stranica": 7,
+    "url": "https://fvo.si/fvo.si/wp-content/uploads/2022/05/Diplomski-red-1.pdf",
+    "hash": "e1f0a16992d63836"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "temno zeleni osnovi, tipografija Arial, z obliko in velikostjo:",
+    "stranica": 7,
+    "url": "https://fvo.si/fvo.si/wp-content/uploads/2022/05/Diplomski-red-1.pdf",
+    "hash": "e1f0a16992d63836"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "VISOKA ŠOLA ZA VARSTVO OKOLJA (Arial, 16, velike tiskane črke, krepko);",
+    "stranica": 7,
+    "url": "https://fvo.si/fvo.si/wp-content/uploads/2022/05/Diplomski-red-1.pdf",
+    "hash": "e1f0a16992d63836"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "DIPLOMSKO DELO (Arial, 14, velike tiskane črke, navadno);",
+    "stranica": 7,
+    "url": "https://fvo.si/fvo.si/wp-content/uploads/2022/05/Diplomski-red-1.pdf",
+    "hash": "e1f0a16992d63836"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "NASLOV DIPLOMSKEGA DELA (Arial, 16, velike tiskane črke, krepko);",
+    "stranica": 7,
+    "url": "https://fvo.si/fvo.si/wp-content/uploads/2022/05/Diplomski-red-1.pdf",
+    "hash": "e1f0a16992d63836"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "IME IN PRIIMEK (Arial, 14, velike tiskane črke, navadno);",
+    "stranica": 7,
+    "url": "https://fvo.si/fvo.si/wp-content/uploads/2022/05/Diplomski-red-1.pdf",
+    "hash": "e1f0a16992d63836"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "KRAJ, LETO (Arial, 14, velike tiskane črke, navadno).",
+    "stranica": 7,
+    "url": "https://fvo.si/fvo.si/wp-content/uploads/2022/05/Diplomski-red-1.pdf",
+    "hash": "e1f0a16992d63836"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "Uporabimo proporcionalno obliko pisave Arial.",
+    "stranica": 9,
+    "url": "https://fvo.si/wp-content/uploads/2023/07/NAVODILA-ZA-IZDELAVO-SEMINARSKE-NALOGE.pdf",
+    "hash": "d158f6dd70e1b63b"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "30 mm",
+    "citat": "Stran oblikujemo tako, da sta spodnji in levi rob široka 30 mm ter desni in zgornji rob 25 mm.",
+    "stranica": 9,
+    "url": "https://fvo.si/wp-content/uploads/2023/07/NAVODILA-ZA-IZDELAVO-SEMINARSKE-NALOGE.pdf",
+    "hash": "d158f6dd70e1b63b"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "45 mm",
+    "citat": "prvi strani naj bo zgornji rob širok 45 mm.",
+    "stranica": 9,
+    "url": "https://fvo.si/wp-content/uploads/2023/07/NAVODILA-ZA-IZDELAVO-SEMINARSKE-NALOGE.pdf",
+    "hash": "d158f6dd70e1b63b"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "48",
+    "citat": "novega poglavja na novi strani (razmik: pred 48 pt, po 18 pt).",
+    "stranica": 9,
+    "url": "https://fvo.si/wp-content/uploads/2023/07/NAVODILA-ZA-IZDELAVO-SEMINARSKE-NALOGE.pdf",
+    "hash": "d158f6dd70e1b63b"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "6",
+    "citat": "vrstica, med odstavki pa 6 pt.",
+    "stranica": 9,
+    "url": "https://fvo.si/wp-content/uploads/2023/07/NAVODILA-ZA-IZDELAVO-SEMINARSKE-NALOGE.pdf",
+    "hash": "d158f6dd70e1b63b"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "30",
+    "citat": "poglavja naj bo dve prazni vrstici nad naslovom in eno prazno vrstico pod njim (razmik: pred 30 pt,",
+    "stranica": 9,
+    "url": "https://fvo.si/wp-content/uploads/2023/07/NAVODILA-ZA-IZDELAVO-SEMINARSKE-NALOGE.pdf",
+    "hash": "d158f6dd70e1b63b"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "18",
+    "citat": "po 18 pt).",
+    "stranica": 9,
+    "url": "https://fvo.si/wp-content/uploads/2023/07/NAVODILA-ZA-IZDELAVO-SEMINARSKE-NALOGE.pdf",
+    "hash": "d158f6dd70e1b63b"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "naslov in vir uporabimo pisavo Arial, velikost 10, ne krepko, začnemo z veliko začetnico brez",
+    "stranica": 10,
+    "url": "https://fvo.si/wp-content/uploads/2023/07/NAVODILA-ZA-IZDELAVO-SEMINARSKE-NALOGE.pdf",
+    "hash": "d158f6dd70e1b63b"
+   }
+  ],
+  "status": "partial",
+  "napomene": [
+   "skenirani PDF bez teksta, treba OCR: https://fvo.si/wp-content/uploads/2026/10/pravilnik-o-vsebini-in-obliki-diplom-fvo-1.pdf"
+  ]
+ }
+]

@@ -1,0 +1,84 @@
+[
+ {
+  "ustanova": "ul-ffa",
+  "url": "https://www.ffa.uni-lj.si/docs/default-source/referat/2018-19/navodila_za_izdelavo_in_pisanje_diplomske_magistrske_naloge.pdf",
+  "bodovi": 16,
+  "via": "wayback-cdx",
+  "datum": "2026-12-25T18:45:41.435925+00:00",
+  "ok": true,
+  "kanal": "wayback:20240329232808",
+  "status": 200,
+  "content_type": "application/pdf",
+  "bajtova": 441573,
+  "hash": "d08570939216743414af02a9b450cc36f7c41d384fc750b24a31ef636f373a56",
+  "datoteka": "ul-ffa-d08570939216.pdf"
+ },
+ {
+  "ustanova": "ul-ffa",
+  "url": "https://www.ffa.uni-lj.si/docs/default-source/referat/2018-19/navodila_za_izdelavo_in_pisanje_diplomske_magistrske_naloge.pdf?sfv",
+  "bodovi": 16,
+  "via": "wayback-cdx",
+  "datum": "2026-12-25T18:45:49.320734+00:00",
+  "ok": true,
+  "kanal": "wayback:20240608063648",
+  "status": 200,
+  "content_type": "application/pdf",
+  "bajtova": 441573,
+  "hash": "d08570939216743414af02a9b450cc36f7c41d384fc750b24a31ef636f373a56",
+  "datoteka": "ul-ffa-d08570939216.pdf"
+ },
+ {
+  "ustanova": "ul-ffa",
+  "url": "https://www.ffa.uni-lj.si/docs/default-source/referat/2018-19/navodila_za_izdelavo_in_pisanje_diplomske_magistrske_naloge.pdf?sfvrsn=2",
+  "bodovi": 16,
+  "via": "wayback-cdx",
+  "datum": "2026-12-25T18:45:56.233072+00:00",
+  "ok": true,
+  "kanal": "wayback:20240329232619",
+  "status": 200,
+  "content_type": "application/pdf",
+  "bajtova": 441573,
+  "hash": "d08570939216743414af02a9b450cc36f7c41d384fc750b24a31ef636f373a56",
+  "datoteka": "ul-ffa-d08570939216.pdf"
+ },
+ {
+  "ustanova": "ul-fkkt",
+  "url": "http://www.fkkt.uni-lj.si/fileadmin/datoteke/1-O_fakulteti/3-Pravilniki__akti/2_stopnja_Pravilnik_Priloge/Navodila_izdelava_diploma_magisterij_kon%C4%8Dna.pdf",
+  "bodovi": 14,
+  "via": "wayback-cdx",
+  "datum": "2026-12-25T18:45:28.031037+00:00",
+  "ok": false,
+  "greske": [
+   "izravno: RemoteDisconnected Remote end closed connection without response",
+   "wayback: HTTPError HTTP Error 503: Service Unavailable"
+  ]
+ },
+ {
+  "ustanova": "ul-fkkt",
+  "url": "https://www.fkkt.uni-lj.si/fileadmin/datoteke/1-O_fakulteti/3-Pravilniki__akti/2_stopnja_Pravilnik_Priloge/Navodila_za_izdelavo_dipl_mag_dela_PB3.pdf",
+  "bodovi": 14,
+  "via": "wayback-cdx",
+  "datum": "2026-12-25T18:45:35.476006+00:00",
+  "ok": true,
+  "kanal": "wayback:20211205150943",
+  "status": 200,
+  "content_type": "application/pdf",
+  "bajtova": 366009,
+  "hash": "5a38d3721f636157a7a88c5c5c10b8846ac64c5b2d360a50a3acf30beae7162f",
+  "datoteka": "ul-fkkt-5a38d3721f63.pdf"
+ },
+ {
+  "ustanova": "ul-fkkt",
+  "url": "http://www.fkkt.uni-lj.si/attachments/dsk1341/rezultati_5._zakljucne_vaje-objava.doc",
+  "bodovi": 10,
+  "via": "wayback-cdx",
+  "datum": "2026-12-25T18:45:37.946133+00:00",
+  "ok": true,
+  "kanal": "wayback:20061008024350",
+  "status": 200,
+  "content_type": "application/msword",
+  "bajtova": 45056,
+  "hash": "616b156ef03b063b8edd75ec1d00f89c8a9bf86db87263bd9fedbb3ffbed7e0a",
+  "datoteka": "ul-fkkt-616b156ef03b.doc"
+ }
+]

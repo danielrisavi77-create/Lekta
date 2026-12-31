@@ -1,0 +1,56 @@
+[
+ {
+  "ustanova": "um-fnm",
+  "url": "https://www.fnm.um.si/wp-content/uploads/2022/06/Navodila-za-zakljucek-studija-FNM-_1-2-in-EMAG.docx",
+  "bodovi": 99,
+  "via": "seed",
+  "datum": "2026-12-25T19:52:25.708865+00:00",
+  "ok": true,
+  "kanal": "wayback:20240323083836",
+  "status": 200,
+  "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+  "bajtova": 107961,
+  "hash": "fb847f72f9eadc2ecd4c8968e06715ae5933cb5588782a70912253a904763e01",
+  "datoteka": "um-fnm-fb847f72f9ea.docx"
+ },
+ {
+  "ustanova": "um-fnm",
+  "url": "https://www.fnm.um.si/wp-content/uploads/2020/05/NAVODILA-ZA-ZAKLJUCEK-FNM-UM-v3.pdf",
+  "bodovi": 99,
+  "via": "seed",
+  "datum": "2026-12-25T19:52:40.140686+00:00",
+  "ok": true,
+  "kanal": "wayback:20241114085029",
+  "status": 200,
+  "content_type": "application/pdf",
+  "bajtova": 588544,
+  "hash": "bfaa8a93f229e43eab1b3fa88ed922e0037b5b1e95769b073a3bde3a05b51c1f",
+  "datoteka": "um-fnm-bfaa8a93f229.pdf"
+ },
+ {
+  "ustanova": "um-fnm",
+  "url": "https://www.fnm.um.si/wp-content/uploads/2025/12/Pravilnik-o-zaklj.-delih-na-SP-1.-in-2.-st.-UM-UPB-2.pdf",
+  "bodovi": 99,
+  "via": "seed",
+  "datum": "2026-12-25T19:52:46.020354+00:00",
+  "ok": false,
+  "greske": [
+   "izravno: URLError <urlopen error Tunnel connection failed: 403 Forbidden>",
+   "wayback: nema snapshota"
+  ]
+ },
+ {
+  "ustanova": "um-fnm",
+  "url": "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf",
+  "bodovi": 99,
+  "via": "seed",
+  "datum": "2026-12-25T19:52:48.944202+00:00",
+  "ok": true,
+  "kanal": "wayback:20260314080633",
+  "status": 200,
+  "content_type": "application/pdf",
+  "bajtova": 490516,
+  "hash": "5433d818486df97f49d7044ba15bd3fcb7b748b7660fca696f227f4043043e83",
+  "datoteka": "um-fnm-5433d818486d.pdf"
+ }
+]

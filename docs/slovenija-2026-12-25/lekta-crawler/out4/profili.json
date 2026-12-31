@@ -1,0 +1,69 @@
+[
+ {
+  "id": "ul-bf",
+  "name": "UL Biotehniška fakulteta",
+  "domain": "bf.uni-lj.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "ul-fa",
+  "name": "UL Fakulteta za arhitekturo",
+  "domain": "fa.uni-lj.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "ul-fe",
+  "name": "UL Fakulteta za elektrotehniko",
+  "domain": "fe.uni-lj.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "ul-ff",
+  "name": "UL Filozofska fakulteta",
+  "domain": "ff.uni-lj.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "ul-mf",
+  "name": "UL Medicinska fakulteta",
+  "domain": "mf.uni-lj.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "ul-pef",
+  "name": "UL Pedagoška fakulteta",
+  "domain": "pef.uni-lj.si",
+  "dokumenti": [
+   {
+    "ustanova": "ul-pef",
+    "url": "https://www.pef.uni-lj.si/wp-content/uploads/2023/04/Pravilnik-o-studiju-prve-in-druge-stopnje-cistopis-velja-od-23-2-2023.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T18:56:28.311514+00:00",
+    "ok": true,
+    "kanal": "wayback:20250622082037",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 5242880,
+    "hash": "cdd395d8a6c3b12fb2e958147dd8830c2a338da842debd565551e3c6b442f86d",
+    "datoteka": "ul-pef-cdd395d8a6c3.pdf",
+    "napomena": "skenirani PDF bez teksta, treba OCR"
+   }
+  ],
+  "pravila": [],
+  "status": "partial",
+  "napomene": [
+   "skenirani PDF bez teksta, treba OCR: https://www.pef.uni-lj.si/wp-content/uploads/2023/04/Pravilnik-o-studiju-prve-in-druge-stopnje-cistopis-velja-od-23-2-2023.pdf"
+  ]
+ }
+]

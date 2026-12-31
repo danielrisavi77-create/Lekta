@@ -1,0 +1,164 @@
+{
+ "country": "Slovenija verified samostojni dio 1",
+ "delay": 0.7,
+ "institutions": [
+  {
+   "id": "sam-ava",
+   "name": "Akademija za vizualne umetnosti",
+   "domain": "ava.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://www.ava.si/wp-content/uploads/2024/04/Pravilnik_in_navodila_za_pisanje_magistrskega_dela.pdf",
+    "https://www.ava.si/wp-content/uploads/2022/12/Navodila_pravilnik_diploma_2022-1.pdf",
+    "https://www.ava.si/wp-content/uploads/2018/11/Pravilnik-in-navodila-za-pisanje-diplomskega-dela.pdf"
+   ]
+  },
+  {
+   "id": "sam-arema",
+   "name": "AREMA Visoka šola Rogaška Slatina",
+   "domain": "arema.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://www.arema.si/Files/pdf/3943.pdf"
+   ]
+  },
+  {
+   "id": "sam-b2",
+   "name": "B2 Visoka šola za poslovne vede",
+   "domain": "vspv.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://www.vspv.si/uploads/1-ipr_navodila_za_avtorje_1.pdf",
+    "https://www.vspv.si/uploads/2-ipr_predloga_prispevka_word_final_2.docx",
+    "https://www.vspv.si/uploads/izpitni_pravilnik_2025.pdf"
+   ]
+  },
+  {
+   "id": "sam-doba",
+   "name": "DOBA Fakulteta",
+   "domain": "fakulteta.doba.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://www.fakulteta.doba.si/upload/akti_df/navodila_za_pripravo_pisnih_nalog_na_dodiplomskem_in_magistrskem_studiju.pdf",
+    "https://www.fakulteta.doba.si/upload/akti_df/prirocnik_za_pisanje_magistrskih_nalog.pdf",
+    "https://www.fakulteta.doba.si/upload/akti_df/pravilnik_o_diplomiranju_v_prvostopenjskih_visokosolskih_strokovnih_studijskih_programih.pdf",
+    "https://www.fakulteta.doba.si/upload/akti_df/pravilnik_o_diplomiranju_v_drugostopenjskih_magistrskih_studijskih_programih.pdf"
+   ]
+  },
+  {
+   "id": "sam-erudio",
+   "name": "ERUDIO Visokošolsko središče",
+   "domain": "erudio.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://www.cookiefree.erudio.si/images/vis/obrazci/evs_-_pravilnik_o_preverjanju_in_ocenjevanju_znanja_studenta_2022.docx.pdf"
+   ]
+  },
+  {
+   "id": "sam-fd",
+   "name": "Fakulteta za dizajn",
+   "domain": "fd.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://fd.si/wp-content/uploads/2026/05/NAVODILA-ZA-OBLIKOVANJE-PISNIH-IZDELKOV-sprejeto-25.-9.-2025-.pdf",
+    "https://fd.si/wp-content/uploads/2025/09/Pravilnik-o-zakljucnih-delih-na-FD-spremembe-september-2025.pdf"
+   ]
+  },
+  {
+   "id": "sam-fkpv",
+   "name": "Fakulteta za komercialne in poslovne vede",
+   "domain": "fkpv.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://www.fkpv.si/wp-content/uploads/2021/06/prirocnik-za-pisanje-znanstvenih-in-strokovnih-del-na-fkpv.pdf"
+   ]
+  },
+  {
+   "id": "sam-fpe",
+   "name": "Fakulteta za pravo in ekonomijo",
+   "domain": "katoliski-institut.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://www.katoliski-institut.si/public_resources_cache/files/original/original/11/1188/PRAVILNIK_zakljucne_naloge.pdf",
+    "https://www.katoliski-institut.si/public_resources_cache/files/original/original/12/1292/PRAVILNIK%20-%20zaklju%C4%8Dne.pdf",
+    "https://www.katoliski-institut.si/public_resources_cache/files/original/original/6/614/Tehni%C4%8Dna%20navodila%20zaklju%C4%8Dne%20naloge%20FPPV%20%2B%20obrazci.pdf",
+    "https://www.katoliski-institut.si/files/diplomski%20red%20fpv.pdf",
+    "https://www.katoliski-institut.si/raziskovanje/res-novea/navodila-avtorjem"
+   ]
+  },
+  {
+   "id": "sam-sfu",
+   "name": "SFU Ljubljana",
+   "domain": "sfu-ljubljana.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "http://sfu-ljubljana.si/wp-content/uploads/2015/01/NAVODILA-DIPLOME-FPZ-SFU-2015-01-21.pdf",
+    "http://sfu-ljubljana.si/wp-content/uploads/2015/01/NAVODILA-DIPLOME-FPZ-SFU-2015-01-21.doc",
+    "https://sfu-ljubljana.si/sites/default/files/sfu_private_files/pages/sfu_ljubljana/Zakljucek%20studija/Navodila_za_zakljucek_specialisticnega_studija.pdf",
+    "https://sfu-ljubljana.si/sites/default/files/sfu_public_files/pages/sfu_ljubljana/legal%20documents/Psihologija/Pravilnik_o_dodiplomskem_in_magistrskem_studiju_PSIHOLOGIJA.pdf"
+   ]
+  },
+  {
+   "id": "sam-fvo",
+   "name": "Fakulteta za varstvo okolja",
+   "domain": "fvo.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://fvo.si/wp-content/uploads/2026/10/navodila-za-izdelavo-seminarske-naloge.pdf",
+    "https://fvo.si/wp-content/uploads/2026/10/diplomski-red.pdf",
+    "https://fvo.si/fvo.si/wp-content/uploads/2022/05/Diplomski-red-1.pdf",
+    "https://fvo.si/wp-content/uploads/2023/07/NAVODILA-ZA-IZDELAVO-SEMINARSKE-NALOGE.pdf"
+   ]
+  }
+ ]
+}

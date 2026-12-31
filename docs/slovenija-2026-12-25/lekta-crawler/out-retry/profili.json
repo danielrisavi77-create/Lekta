@@ -1,0 +1,310 @@
+[
+ {
+  "id": "nu",
+  "name": "Nova univerza, krovno",
+  "domain": "nova-uni.si",
+  "dokumenti": [
+   {
+    "ustanova": "nu",
+    "url": "https://nova-uni.si/attachments/article/80/Tehnicna_navodila_za_izdelavo_zakljucnih_nalog%20(4.%207.%202017).pdf",
+    "bodovi": 17,
+    "via": "wayback-cdx",
+    "datum": "2026-12-25T19:21:43.304967+00:00",
+    "ok": true,
+    "kanal": "wayback:20190608041542",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 900322,
+    "hash": "ba86a68693426b7516c58b2a70cc0016739aa2beae3f0d4cb7e0a757c74649ef",
+    "datoteka": "nu-ba86a6869342.pdf"
+   },
+   {
+    "ustanova": "nu",
+    "url": "https://www.nova-uni.si/nova/wp-content/uploads/2019/12/TEHNIC%CC%8CNA-NAVODILA-predlog-2018-ENG-1.pdf",
+    "bodovi": 12,
+    "via": "wayback-cdx",
+    "datum": "2026-12-25T19:22:00.768564+00:00",
+    "ok": true,
+    "kanal": "wayback:20220106235657",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 1697937,
+    "hash": "8596c0bb5b024d91fa994bf3f65c3f9c89b25fe9032de53173816a0c44c4e0d4",
+    "datoteka": "nu-8596c0bb5b02.pdf"
+   },
+   {
+    "ustanova": "nu",
+    "url": "https://www.nova-uni.si/nova/wp-content/uploads/2019/12/TEHNIC%CC%8CNA-NAVODILA-predlog-2018-ENG.pdf",
+    "bodovi": 12,
+    "via": "wayback-cdx",
+    "datum": "2026-12-25T19:22:12.467033+00:00",
+    "ok": true,
+    "kanal": "wayback:20220106225953",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 1697937,
+    "hash": "8596c0bb5b024d91fa994bf3f65c3f9c89b25fe9032de53173816a0c44c4e0d4",
+    "datoteka": "nu-8596c0bb5b02.pdf"
+   }
+  ],
+  "pravila": [
+   {
+    "pravilo": "margina",
+    "vrijednost": "54 cm",
+    "citat": "Robovi: robovi so zgoraj, desno in levo poravnani od roba 2,54 cm, spodaj pa 2,5 cm.",
+    "stranica": 3,
+    "url": "https://nova-uni.si/attachments/article/80/Tehnicna_navodila_za_izdelavo_zakljucnih_nalog%20(4.%207.%202017).pdf",
+    "hash": "ba86a68693426b75"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "Tip pisave: Priporočamo tip Arial.",
+    "stranica": 3,
+    "url": "https://nova-uni.si/attachments/article/80/Tehnicna_navodila_za_izdelavo_zakljucnih_nalog%20(4.%207.%202017).pdf",
+    "hash": "ba86a68693426b75"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "12",
+    "citat": "Velikost znakov v besedilu: 12 točk pokončno (12 points, regular).",
+    "stranica": 3,
+    "url": "https://nova-uni.si/attachments/article/80/Tehnicna_navodila_za_izdelavo_zakljucnih_nalog%20(4.%207.%202017).pdf",
+    "hash": "ba86a68693426b75"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "1,2",
+    "citat": "1,2 razmaka med vrsticami (1,2 line spacing).",
+    "stranica": 3,
+    "url": "https://nova-uni.si/attachments/article/80/Tehnicna_navodila_za_izdelavo_zakljucnih_nalog%20(4.%207.%202017).pdf",
+    "hash": "ba86a68693426b75"
+   },
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "45 60",
+    "citat": "Diplomsko delo praviloma obsega 90.000–120.000 znakov (to je 45 do 60 strani",
+    "stranica": 4,
+    "url": "https://nova-uni.si/attachments/article/80/Tehnicna_navodila_za_izdelavo_zakljucnih_nalog%20(4.%207.%202017).pdf",
+    "hash": "ba86a68693426b75"
+   },
+   {
+    "pravilo": "opseg_stranica_max",
+    "vrijednost": "60",
+    "citat": "Diplomsko delo praviloma obsega 90.000–120.000 znakov (to je 45 do 60 strani",
+    "stranica": 4,
+    "url": "https://nova-uni.si/attachments/article/80/Tehnicna_navodila_za_izdelavo_zakljucnih_nalog%20(4.%207.%202017).pdf",
+    "hash": "ba86a68693426b75"
+   },
+   {
+    "pravilo": "opseg_znakova",
+    "vrijednost": "90.000 120.000",
+    "citat": "Diplomsko delo praviloma obsega 90.000–120.000 znakov (to je 45 do 60 strani",
+    "stranica": 4,
+    "url": "https://nova-uni.si/attachments/article/80/Tehnicna_navodila_za_izdelavo_zakljucnih_nalog%20(4.%207.%202017).pdf",
+    "hash": "ba86a68693426b75"
+   },
+   {
+    "pravilo": "opseg_znakova",
+    "vrijednost": "150.000 200.000",
+    "citat": "Obseg magistrskega dela je praviloma 150.000–200.000 znakov (to je 90 do 120",
+    "stranica": 4,
+    "url": "https://nova-uni.si/attachments/article/80/Tehnicna_navodila_za_izdelavo_zakljucnih_nalog%20(4.%207.%202017).pdf",
+    "hash": "ba86a68693426b75"
+   },
+   {
+    "pravilo": "opseg_znakova",
+    "vrijednost": "250.000 350.000",
+    "citat": "Doktorska disertacija praviloma obsega 250.000–350.000 znakov (to je od 150 do",
+    "stranica": 4,
+    "url": "https://nova-uni.si/attachments/article/80/Tehnicna_navodila_za_izdelavo_zakljucnih_nalog%20(4.%207.%202017).pdf",
+    "hash": "ba86a68693426b75"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "ISO 690",
+    "citat": "podpoglavja naj bodo številčena po standardih SIST ISO 2145 in SIST ISO 690.",
+    "stranica": 5,
+    "url": "https://nova-uni.si/attachments/article/80/Tehnicna_navodila_za_izdelavo_zakljucnih_nalog%20(4.%207.%202017).pdf",
+    "hash": "ba86a68693426b75"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "14",
+    "citat": "1 POGLAVJE (velikost črk 14 točk, velike črke, pokončno, krepko)",
+    "stranica": 5,
+    "url": "https://nova-uni.si/attachments/article/80/Tehnicna_navodila_za_izdelavo_zakljucnih_nalog%20(4.%207.%202017).pdf",
+    "hash": "ba86a68693426b75"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "12",
+    "citat": "1.1 PRVO PODPOGLAVJE (velikost črk 12 točk, velike črke, pokončno, krepko)",
+    "stranica": 5,
+    "url": "https://nova-uni.si/attachments/article/80/Tehnicna_navodila_za_izdelavo_zakljucnih_nalog%20(4.%207.%202017).pdf",
+    "hash": "ba86a68693426b75"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "12",
+    "citat": "1.1.1 Drugo podpoglavje (velikost črk 12 točk, male črke, pokončno, krepko)",
+    "stranica": 5,
+    "url": "https://nova-uni.si/attachments/article/80/Tehnicna_navodila_za_izdelavo_zakljucnih_nalog%20(4.%207.%202017).pdf",
+    "hash": "ba86a68693426b75"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "12",
+    "citat": "1.1.1.1 Tretje in vsako naslednje podpoglavje (velikost črk 12 točk, male črke,",
+    "stranica": 5,
+    "url": "https://nova-uni.si/attachments/article/80/Tehnicna_navodila_za_izdelavo_zakljucnih_nalog%20(4.%207.%202017).pdf",
+    "hash": "ba86a68693426b75"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "ISO 690",
+    "citat": "bodo številčena po standardih SIST ISO 2145 in SIST ISO 690: 1, 1.1, 1.1.1, 2, 2.1,",
+    "stranica": 7,
+    "url": "https://nova-uni.si/attachments/article/80/Tehnicna_navodila_za_izdelavo_zakljucnih_nalog%20(4.%207.%202017).pdf",
+    "hash": "ba86a68693426b75"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "10",
+    "citat": "Reference in opombe navajamo pod črto, velikost črk je 10 točk, pokončno.",
+    "stranica": 12,
+    "url": "https://nova-uni.si/attachments/article/80/Tehnicna_navodila_za_izdelavo_zakljucnih_nalog%20(4.%207.%202017).pdf",
+    "hash": "ba86a68693426b75"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "Več o načinu citiranja APA najdemo na spletnih straneh, npr.",
+    "stranica": 12,
+    "url": "https://nova-uni.si/attachments/article/80/Tehnicna_navodila_za_izdelavo_zakljucnih_nalog%20(4.%207.%202017).pdf",
+    "hash": "ba86a68693426b75"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "0,5",
+    "citat": "Debelina črt na slikah naj bo najmanj 0,5 točke in velikost črk na slikah najmanj 10",
+    "stranica": 20,
+    "url": "https://nova-uni.si/attachments/article/80/Tehnicna_navodila_za_izdelavo_zakljucnih_nalog%20(4.%207.%202017).pdf",
+    "hash": "ba86a68693426b75"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "Font and font size: Arial, 12 pt, regular (12 points, regular).",
+    "stranica": 6,
+    "url": "https://www.nova-uni.si/nova/wp-content/uploads/2019/12/TEHNIC%CC%8CNA-NAVODILA-predlog-2018-ENG-1.pdf",
+    "hash": "8596c0bb5b024d91"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "12",
+    "citat": "Font and font size: Arial, 12 pt, regular (12 points, regular).",
+    "stranica": 6,
+    "url": "https://www.nova-uni.si/nova/wp-content/uploads/2019/12/TEHNIC%CC%8CNA-NAVODILA-predlog-2018-ENG-1.pdf",
+    "hash": "8596c0bb5b024d91"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "Font and font size for titles: Arial, 12 pt, bold (12 points, regular, bold), save the cover where",
+    "stranica": 6,
+    "url": "https://www.nova-uni.si/nova/wp-content/uploads/2019/12/TEHNIC%CC%8CNA-NAVODILA-predlog-2018-ENG-1.pdf",
+    "hash": "8596c0bb5b024d91"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "12",
+    "citat": "Font and font size for titles: Arial, 12 pt, bold (12 points, regular, bold), save the cover where",
+    "stranica": 6,
+    "url": "https://www.nova-uni.si/nova/wp-content/uploads/2019/12/TEHNIC%CC%8CNA-NAVODILA-predlog-2018-ENG-1.pdf",
+    "hash": "8596c0bb5b024d91"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "16",
+    "citat": "the size is 16 pt or titles 18 pt (see appendixes).",
+    "stranica": 6,
+    "url": "https://www.nova-uni.si/nova/wp-content/uploads/2019/12/TEHNIC%CC%8CNA-NAVODILA-predlog-2018-ENG-1.pdf",
+    "hash": "8596c0bb5b024d91"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "15",
+    "citat": "Line spacing: 1,15 pt (1,15 line spacing).",
+    "stranica": 6,
+    "url": "https://www.nova-uni.si/nova/wp-content/uploads/2019/12/TEHNIC%CC%8CNA-NAVODILA-predlog-2018-ENG-1.pdf",
+    "hash": "8596c0bb5b024d91"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "1,15",
+    "citat": "Line spacing: 1,15 pt (1,15 line spacing).",
+    "stranica": 6,
+    "url": "https://www.nova-uni.si/nova/wp-content/uploads/2019/12/TEHNIC%CC%8CNA-NAVODILA-predlog-2018-ENG-1.pdf",
+    "hash": "8596c0bb5b024d91"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "Font and font size: Arial, 12 pt, regular (12 points, regular).",
+    "stranica": 6,
+    "url": "https://www.nova-uni.si/nova/wp-content/uploads/2019/12/TEHNIC%CC%8CNA-NAVODILA-predlog-2018-ENG.pdf",
+    "hash": "8596c0bb5b024d91"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "12",
+    "citat": "Font and font size: Arial, 12 pt, regular (12 points, regular).",
+    "stranica": 6,
+    "url": "https://www.nova-uni.si/nova/wp-content/uploads/2019/12/TEHNIC%CC%8CNA-NAVODILA-predlog-2018-ENG.pdf",
+    "hash": "8596c0bb5b024d91"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "Font and font size for titles: Arial, 12 pt, bold (12 points, regular, bold), save the cover where",
+    "stranica": 6,
+    "url": "https://www.nova-uni.si/nova/wp-content/uploads/2019/12/TEHNIC%CC%8CNA-NAVODILA-predlog-2018-ENG.pdf",
+    "hash": "8596c0bb5b024d91"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "12",
+    "citat": "Font and font size for titles: Arial, 12 pt, bold (12 points, regular, bold), save the cover where",
+    "stranica": 6,
+    "url": "https://www.nova-uni.si/nova/wp-content/uploads/2019/12/TEHNIC%CC%8CNA-NAVODILA-predlog-2018-ENG.pdf",
+    "hash": "8596c0bb5b024d91"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "16",
+    "citat": "the size is 16 pt or titles 18 pt (see appendixes).",
+    "stranica": 6,
+    "url": "https://www.nova-uni.si/nova/wp-content/uploads/2019/12/TEHNIC%CC%8CNA-NAVODILA-predlog-2018-ENG.pdf",
+    "hash": "8596c0bb5b024d91"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "15",
+    "citat": "Line spacing: 1,15 pt (1,15 line spacing).",
+    "stranica": 6,
+    "url": "https://www.nova-uni.si/nova/wp-content/uploads/2019/12/TEHNIC%CC%8CNA-NAVODILA-predlog-2018-ENG.pdf",
+    "hash": "8596c0bb5b024d91"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "1,15",
+    "citat": "Line spacing: 1,15 pt (1,15 line spacing).",
+    "stranica": 6,
+    "url": "https://www.nova-uni.si/nova/wp-content/uploads/2019/12/TEHNIC%CC%8CNA-NAVODILA-predlog-2018-ENG.pdf",
+    "hash": "8596c0bb5b024d91"
+   }
+  ],
+  "status": "verified-oblik"
+ }
+]

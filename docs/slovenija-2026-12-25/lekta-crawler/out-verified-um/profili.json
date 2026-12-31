@@ -1,0 +1,278 @@
+[
+ {
+  "id": "um-fnm",
+  "name": "UM Fakulteta za naravoslovje in matematiko",
+  "domain": "fnm.um.si",
+  "dokumenti": [
+   {
+    "ustanova": "um-fnm",
+    "url": "https://www.fnm.um.si/wp-content/uploads/2022/06/Navodila-za-zakljucek-studija-FNM-_1-2-in-EMAG.docx",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:52:25.708865+00:00",
+    "ok": true,
+    "kanal": "wayback:20240323083836",
+    "status": 200,
+    "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "bajtova": 107961,
+    "hash": "fb847f72f9eadc2ecd4c8968e06715ae5933cb5588782a70912253a904763e01",
+    "datoteka": "um-fnm-fb847f72f9ea.docx"
+   },
+   {
+    "ustanova": "um-fnm",
+    "url": "https://www.fnm.um.si/wp-content/uploads/2020/05/NAVODILA-ZA-ZAKLJUCEK-FNM-UM-v3.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:52:40.140686+00:00",
+    "ok": true,
+    "kanal": "wayback:20241114085029",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 588544,
+    "hash": "bfaa8a93f229e43eab1b3fa88ed922e0037b5b1e95769b073a3bde3a05b51c1f",
+    "datoteka": "um-fnm-bfaa8a93f229.pdf"
+   },
+   {
+    "ustanova": "um-fnm",
+    "url": "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:52:48.944202+00:00",
+    "ok": true,
+    "kanal": "wayback:20260314080633",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 490516,
+    "hash": "5433d818486df97f49d7044ba15bd3fcb7b748b7660fca696f227f4043043e83",
+    "datoteka": "um-fnm-5433d818486d.pdf"
+   }
+  ],
+  "pravila": [
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "predloga DOCX, pismo iz XML-a: ['Arial', 'CG Times', 'Calibri', 'Century Gothic', 'Tahoma', 'Times New Roman', 'Trebuchet MS']",
+    "stranica": 1,
+    "url": "https://www.fnm.um.si/wp-content/uploads/2022/06/Navodila-za-zakljucek-studija-FNM-_1-2-in-EMAG.docx",
+    "hash": "fb847f72f9eadc2e"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "{'gore': 25.0, 'dolje': 25.0, 'lijevo': 25.0, 'desno': 25.0}",
+    "citat": "predloga DOCX, margine mm iz XML-a: {'gore': 25.0, 'dolje': 25.0, 'lijevo': 25.0, 'desno': 25.0}",
+    "stranica": 1,
+    "url": "https://www.fnm.um.si/wp-content/uploads/2022/06/Navodila-za-zakljucek-studija-FNM-_1-2-in-EMAG.docx",
+    "hash": "fb847f72f9eadc2e"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "1.0",
+    "citat": "predloga DOCX, prored iz XML-a: [1.0, 1.0291666666666666, 1.0416666666666667, 1.0791666666666666, 1.15, 1.5, 2.0]",
+    "stranica": 1,
+    "url": "https://www.fnm.um.si/wp-content/uploads/2022/06/Navodila-za-zakljucek-studija-FNM-_1-2-in-EMAG.docx",
+    "hash": "fb847f72f9eadc2e"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "NAVAJANJE VIROV",
+    "citat": "2 NAVAJANJE VIROV ....................................................................................................",
+    "stranica": 2,
+    "url": "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf",
+    "hash": "5433d818486df97f"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Calibri",
+    "citat": "Besedilo naj bo napisano s proporcionalno velikostjo pisave Calibri oz.",
+    "stranica": 6,
+    "url": "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf",
+    "hash": "5433d818486df97f"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Calibri",
+    "citat": "Sprotne opombe 11 Calibri Normalno",
+    "stranica": 7,
+    "url": "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf",
+    "hash": "5433d818486df97f"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Calibri",
+    "citat": "Povzetek 12 Calibri Ležeče",
+    "stranica": 7,
+    "url": "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf",
+    "hash": "5433d818486df97f"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Calibri",
+    "citat": "Osnovno besedilo, 12 Calibri Normalno",
+    "stranica": 7,
+    "url": "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf",
+    "hash": "5433d818486df97f"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Calibri",
+    "citat": "Naslovi podpoglavij 14 Calibri Normalno",
+    "stranica": 7,
+    "url": "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf",
+    "hash": "5433d818486df97f"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Calibri",
+    "citat": "Naslovi poglavij 18 Calibri Krepko",
+    "stranica": 7,
+    "url": "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf",
+    "hash": "5433d818486df97f"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Calibri",
+    "citat": "Naslov zaključnega dela 26 Calibri",
+    "stranica": 7,
+    "url": "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf",
+    "hash": "5433d818486df97f"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "30 mm",
+    "citat": "Robovi besedila naj bodo zgoraj in spodaj oddaljeni 30 mm od roba strani, na levi",
+    "stranica": 7,
+    "url": "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf",
+    "hash": "5433d818486df97f"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "18",
+    "citat": "Razmik med vrsticami naj bo 1,5 (oziroma višina vrstice 18 točk).",
+    "stranica": 7,
+    "url": "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf",
+    "hash": "5433d818486df97f"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "1,5",
+    "citat": "Razmik med vrsticami naj bo 1,5 (oziroma višina vrstice 18 točk).",
+    "stranica": 7,
+    "url": "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf",
+    "hash": "5433d818486df97f"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "18",
+    "citat": "18 točk [3].",
+    "stranica": 9,
+    "url": "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf",
+    "hash": "5433d818486df97f"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "NAVAJANJE VIROV",
+    "citat": "2 NAVAJANJE VIROV",
+    "stranica": 10,
+    "url": "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf",
+    "hash": "5433d818486df97f"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "Chicago",
+    "citat": "• Chicago,",
+    "stranica": 10,
+    "url": "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf",
+    "hash": "5433d818486df97f"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "Harvard",
+    "citat": "• Harvard,",
+    "stranica": 10,
+    "url": "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf",
+    "hash": "5433d818486df97f"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "Vancouver",
+    "citat": "• Vancouver ali",
+    "stranica": 10,
+    "url": "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf",
+    "hash": "5433d818486df97f"
+   },
+   {
+    "pravilo": "kljucne_besede",
+    "vrijednost": "1",
+    "citat": "Ključne besede: beseda1, beseda2, beseda3 (največ 5)",
+    "stranica": 20,
+    "url": "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf",
+    "hash": "5433d818486df97f"
+   },
+   {
+    "pravilo": "kljucne_besede",
+    "vrijednost": "1",
+    "citat": "Keywords: word1, word2, word3 (maximum 5)",
+    "stranica": 21,
+    "url": "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf",
+    "hash": "5433d818486df97f"
+   },
+   {
+    "pravilo": "povzetek_besed",
+    "vrijednost": "200",
+    "citat": "The length of the abstract should not exceed 200 words.",
+    "stranica": 21,
+    "url": "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf",
+    "hash": "5433d818486df97f"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "IEEE",
+    "citat": "V predlogi smo uporabili slog navajanja IEEE.",
+    "stranica": 33,
+    "url": "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf",
+    "hash": "5433d818486df97f"
+   }
+  ],
+  "status": "verified-oblik",
+  "predlozak": [
+   {
+    "url": "https://www.fnm.um.si/wp-content/uploads/2022/06/Navodila-za-zakljucek-studija-FNM-_1-2-in-EMAG.docx",
+    "hash": "fb847f72f9eadc2e",
+    "margine_mm": {
+     "gore": 25.0,
+     "dolje": 25.0,
+     "lijevo": 25.0,
+     "desno": 25.0
+    },
+    "pisma": [
+     "Arial",
+     "CG Times",
+     "Calibri",
+     "Century Gothic",
+     "Tahoma",
+     "Times New Roman",
+     "Trebuchet MS"
+    ],
+    "velicine_pt": [
+     10.0,
+     11.0,
+     12.0,
+     13.0,
+     14.0,
+     16.0,
+     8.0,
+     9.0
+    ],
+    "prored": [
+     1.0,
+     1.0291666666666666,
+     1.0416666666666667,
+     1.0791666666666666,
+     1.15,
+     1.5,
+     2.0
+    ]
+   }
+  ]
+ }
+]

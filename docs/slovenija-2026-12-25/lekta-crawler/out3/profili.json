@@ -1,0 +1,252 @@
+[
+ {
+  "id": "ul-bf",
+  "name": "UL Biotehniška fakulteta",
+  "domain": "bf.uni-lj.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "ul-fa",
+  "name": "UL Fakulteta za arhitekturo",
+  "domain": "fa.uni-lj.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "ul-ffa",
+  "name": "UL Fakulteta za farmacijo",
+  "domain": "ffa.uni-lj.si",
+  "dokumenti": [
+   {
+    "ustanova": "ul-ffa",
+    "url": "https://www.ffa.uni-lj.si/docs/default-source/referat/2018-19/navodila_za_izdelavo_in_pisanje_diplomske_magistrske_naloge.pdf",
+    "bodovi": 16,
+    "via": "wayback-cdx",
+    "datum": "2026-12-25T18:45:41.435925+00:00",
+    "ok": true,
+    "kanal": "wayback:20240329232808",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 441573,
+    "hash": "d08570939216743414af02a9b450cc36f7c41d384fc750b24a31ef636f373a56",
+    "datoteka": "ul-ffa-d08570939216.pdf"
+   },
+   {
+    "ustanova": "ul-ffa",
+    "url": "https://www.ffa.uni-lj.si/docs/default-source/referat/2018-19/navodila_za_izdelavo_in_pisanje_diplomske_magistrske_naloge.pdf?sfv",
+    "bodovi": 16,
+    "via": "wayback-cdx",
+    "datum": "2026-12-25T18:45:49.320734+00:00",
+    "ok": true,
+    "kanal": "wayback:20240608063648",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 441573,
+    "hash": "d08570939216743414af02a9b450cc36f7c41d384fc750b24a31ef636f373a56",
+    "datoteka": "ul-ffa-d08570939216.pdf"
+   },
+   {
+    "ustanova": "ul-ffa",
+    "url": "https://www.ffa.uni-lj.si/docs/default-source/referat/2018-19/navodila_za_izdelavo_in_pisanje_diplomske_magistrske_naloge.pdf?sfvrsn=2",
+    "bodovi": 16,
+    "via": "wayback-cdx",
+    "datum": "2026-12-25T18:45:56.233072+00:00",
+    "ok": true,
+    "kanal": "wayback:20240329232619",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 441573,
+    "hash": "d08570939216743414af02a9b450cc36f7c41d384fc750b24a31ef636f373a56",
+    "datoteka": "ul-ffa-d08570939216.pdf"
+   }
+  ],
+  "pravila": [
+   {
+    "pravilo": "margina",
+    "vrijednost": "3,0 cm",
+    "citat": "papir s črnimi črkami ter s priporočenimi robnimi razmiki: levi 3,0 cm, desni 2,5 cm;",
+    "stranica": 5,
+    "url": "https://www.ffa.uni-lj.si/docs/default-source/referat/2018-19/navodila_za_izdelavo_in_pisanje_diplomske_magistrske_naloge.pdf",
+    "hash": "d085709392167434"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "12 (Times New Roman CE, SL Dutch;",
+    "stranica": 5,
+    "url": "https://www.ffa.uni-lj.si/docs/default-source/referat/2018-19/navodila_za_izdelavo_in_pisanje_diplomske_magistrske_naloge.pdf",
+    "hash": "d085709392167434"
+   },
+   {
+    "pravilo": "opseg_stranica_max",
+    "vrijednost": "12",
+    "citat": "uvod ne presega 25 % celotne diplomske/magistrske naloge (največ do 12 strani pri diplomskem in do",
+    "stranica": 8,
+    "url": "https://www.ffa.uni-lj.si/docs/default-source/referat/2018-19/navodila_za_izdelavo_in_pisanje_diplomske_magistrske_naloge.pdf",
+    "hash": "d085709392167434"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "3,0 cm",
+    "citat": "papir s črnimi črkami ter s priporočenimi robnimi razmiki: levi 3,0 cm, desni 2,5 cm;",
+    "stranica": 5,
+    "url": "https://www.ffa.uni-lj.si/docs/default-source/referat/2018-19/navodila_za_izdelavo_in_pisanje_diplomske_magistrske_naloge.pdf?sfv",
+    "hash": "d085709392167434"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "12 (Times New Roman CE, SL Dutch;",
+    "stranica": 5,
+    "url": "https://www.ffa.uni-lj.si/docs/default-source/referat/2018-19/navodila_za_izdelavo_in_pisanje_diplomske_magistrske_naloge.pdf?sfv",
+    "hash": "d085709392167434"
+   },
+   {
+    "pravilo": "opseg_stranica_max",
+    "vrijednost": "12",
+    "citat": "uvod ne presega 25 % celotne diplomske/magistrske naloge (največ do 12 strani pri diplomskem in do",
+    "stranica": 8,
+    "url": "https://www.ffa.uni-lj.si/docs/default-source/referat/2018-19/navodila_za_izdelavo_in_pisanje_diplomske_magistrske_naloge.pdf?sfv",
+    "hash": "d085709392167434"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "3,0 cm",
+    "citat": "papir s črnimi črkami ter s priporočenimi robnimi razmiki: levi 3,0 cm, desni 2,5 cm;",
+    "stranica": 5,
+    "url": "https://www.ffa.uni-lj.si/docs/default-source/referat/2018-19/navodila_za_izdelavo_in_pisanje_diplomske_magistrske_naloge.pdf?sfvrsn=2",
+    "hash": "d085709392167434"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "12 (Times New Roman CE, SL Dutch;",
+    "stranica": 5,
+    "url": "https://www.ffa.uni-lj.si/docs/default-source/referat/2018-19/navodila_za_izdelavo_in_pisanje_diplomske_magistrske_naloge.pdf?sfvrsn=2",
+    "hash": "d085709392167434"
+   },
+   {
+    "pravilo": "opseg_stranica_max",
+    "vrijednost": "12",
+    "citat": "uvod ne presega 25 % celotne diplomske/magistrske naloge (največ do 12 strani pri diplomskem in do",
+    "stranica": 8,
+    "url": "https://www.ffa.uni-lj.si/docs/default-source/referat/2018-19/navodila_za_izdelavo_in_pisanje_diplomske_magistrske_naloge.pdf?sfvrsn=2",
+    "hash": "d085709392167434"
+   }
+  ],
+  "status": "partial"
+ },
+ {
+  "id": "ul-fkkt",
+  "name": "UL Fakulteta za kemijo in kemijsko tehnologijo",
+  "domain": "fkkt.uni-lj.si",
+  "dokumenti": [
+   {
+    "ustanova": "ul-fkkt",
+    "url": "https://www.fkkt.uni-lj.si/fileadmin/datoteke/1-O_fakulteti/3-Pravilniki__akti/2_stopnja_Pravilnik_Priloge/Navodila_za_izdelavo_dipl_mag_dela_PB3.pdf",
+    "bodovi": 14,
+    "via": "wayback-cdx",
+    "datum": "2026-12-25T18:45:35.476006+00:00",
+    "ok": true,
+    "kanal": "wayback:20211205150943",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 366009,
+    "hash": "5a38d3721f636157a7a88c5c5c10b8846ac64c5b2d360a50a3acf30beae7162f",
+    "datoteka": "ul-fkkt-5a38d3721f63.pdf"
+   },
+   {
+    "ustanova": "ul-fkkt",
+    "url": "http://www.fkkt.uni-lj.si/attachments/dsk1341/rezultati_5._zakljucne_vaje-objava.doc",
+    "bodovi": 10,
+    "via": "wayback-cdx",
+    "datum": "2026-12-25T18:45:37.946133+00:00",
+    "ok": true,
+    "kanal": "wayback:20061008024350",
+    "status": 200,
+    "content_type": "application/msword",
+    "bajtova": 45056,
+    "hash": "616b156ef03b063b8edd75ec1d00f89c8a9bf86db87263bd9fedbb3ffbed7e0a",
+    "datoteka": "ul-fkkt-616b156ef03b.doc"
+   }
+  ],
+  "pravila": [
+   {
+    "pravilo": "margina",
+    "vrijednost": "00 cm",
+    "citat": "Robovi so 3,00 cm levo in desno ter 3,00 cm zgoraj in spodaj.",
+    "stranica": 1,
+    "url": "https://www.fkkt.uni-lj.si/fileadmin/datoteke/1-O_fakulteti/3-Pravilniki__akti/2_stopnja_Pravilnik_Priloge/Navodila_za_izdelavo_dipl_mag_dela_PB3.pdf",
+    "hash": "5a38d3721f636157"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Pisava Besedilo dela je v celoti napisano v pisavi Times New Roman ali Arial, velikost 12.",
+    "stranica": 1,
+    "url": "https://www.fkkt.uni-lj.si/fileadmin/datoteke/1-O_fakulteti/3-Pravilniki__akti/2_stopnja_Pravilnik_Priloge/Navodila_za_izdelavo_dipl_mag_dela_PB3.pdf",
+    "hash": "5a38d3721f636157"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "1,15",
+    "citat": "Razmik med vrsticami besedila je 1,15.",
+    "stranica": 1,
+    "url": "https://www.fkkt.uni-lj.si/fileadmin/datoteke/1-O_fakulteti/3-Pravilniki__akti/2_stopnja_Pravilnik_Priloge/Navodila_za_izdelavo_dipl_mag_dela_PB3.pdf",
+    "hash": "5a38d3721f636157"
+   },
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "50 60",
+    "citat": "magistrska dela pa 50–60 strani.",
+    "stranica": 1,
+    "url": "https://www.fkkt.uni-lj.si/fileadmin/datoteke/1-O_fakulteti/3-Pravilniki__akti/2_stopnja_Pravilnik_Priloge/Navodila_za_izdelavo_dipl_mag_dela_PB3.pdf",
+    "hash": "5a38d3721f636157"
+   },
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "3 5",
+    "citat": "Obsega naj 3 do 5 strani oziroma približno 10 000 znakov s presledki.",
+    "stranica": 1,
+    "url": "https://www.fkkt.uni-lj.si/fileadmin/datoteke/1-O_fakulteti/3-Pravilniki__akti/2_stopnja_Pravilnik_Priloge/Navodila_za_izdelavo_dipl_mag_dela_PB3.pdf",
+    "hash": "5a38d3721f636157"
+   },
+   {
+    "pravilo": "opseg_stranica_max",
+    "vrijednost": "5",
+    "citat": "Obsega naj 3 do 5 strani oziroma približno 10 000 znakov s presledki.",
+    "stranica": 1,
+    "url": "https://www.fkkt.uni-lj.si/fileadmin/datoteke/1-O_fakulteti/3-Pravilniki__akti/2_stopnja_Pravilnik_Priloge/Navodila_za_izdelavo_dipl_mag_dela_PB3.pdf",
+    "hash": "5a38d3721f636157"
+   },
+   {
+    "pravilo": "kljucne_besede",
+    "vrijednost": "3",
+    "citat": "Povzetek, naslov dela in ključne besede (3 do 5) naj",
+    "stranica": 3,
+    "url": "https://www.fkkt.uni-lj.si/fileadmin/datoteke/1-O_fakulteti/3-Pravilniki__akti/2_stopnja_Pravilnik_Priloge/Navodila_za_izdelavo_dipl_mag_dela_PB3.pdf",
+    "hash": "5a38d3721f636157"
+   },
+   {
+    "pravilo": "kljucne_besede",
+    "vrijednost": "3",
+    "citat": "¶ Keywords: 3 to 5 keywords.",
+    "stranica": 3,
+    "url": "https://www.fkkt.uni-lj.si/fileadmin/datoteke/1-O_fakulteti/3-Pravilniki__akti/2_stopnja_Pravilnik_Priloge/Navodila_za_izdelavo_dipl_mag_dela_PB3.pdf",
+    "hash": "5a38d3721f636157"
+   },
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "1 2",
+    "citat": "kratek opis (1–2 strani) glavnih namenov dela.",
+    "stranica": 5,
+    "url": "https://www.fkkt.uni-lj.si/fileadmin/datoteke/1-O_fakulteti/3-Pravilniki__akti/2_stopnja_Pravilnik_Priloge/Navodila_za_izdelavo_dipl_mag_dela_PB3.pdf",
+    "hash": "5a38d3721f636157"
+   }
+  ],
+  "status": "partial"
+ }
+]

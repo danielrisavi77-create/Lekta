@@ -1,0 +1,163 @@
+{
+ "country": "Slovenija samostojni zavodi dio 2 verified",
+ "delay": 0.7,
+ "institutions": [
+  {
+   "id": "sam-fzsv",
+   "name": "Fakulteta za zdravstvene in socialne vede Slovenj Gradec",
+   "domain": "fzsv.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo",
+    "navodila pripravo pisnih izdelkov citiranje",
+    "tehnična navodila diplomsko delo oblikovanje"
+   ],
+   "seeds": []
+  },
+  {
+   "id": "sam-fzvce",
+   "name": "Fakulteta za zdravstvene vede v Celju",
+   "domain": "fzvce.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo",
+    "navodila pripravo pisnih izdelkov citiranje",
+    "tehnična navodila diplomsko delo oblikovanje"
+   ],
+   "seeds": [
+    "https://www.fzvce.si/wp-content/uploads/2025/05/Pravilnik-o-izvedbi-diplomskega-izpita-na-FZVCE_sprejet_9.4.25.pdf",
+    "https://www.fzvce.si/wp-content/uploads/2024/12/Pravilnik-magistrsko-delo-2.-stopnja_26.11.24_final.pdf",
+    "https://www.fzvce.si/wp-content/uploads/2024/12/Pravilnik-o-diplomiranju-FZVCE_26.11.24_final.pdf"
+   ]
+  },
+  {
+   "id": "sam-gea",
+   "name": "Gea College Fakulteta za podjetništvo",
+   "domain": "gea-college.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo",
+    "navodila pripravo pisnih izdelkov citiranje",
+    "tehnična navodila diplomsko delo oblikovanje"
+   ],
+   "seeds": []
+  },
+  {
+   "id": "sam-iam",
+   "name": "IAM Visoka šola za multimedije",
+   "domain": "iam.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo",
+    "navodila pripravo pisnih izdelkov citiranje",
+    "tehnična navodila diplomsko delo oblikovanje"
+   ],
+   "seeds": []
+  },
+  {
+   "id": "sam-ibs",
+   "name": "IBS Mednarodna poslovna šola Ljubljana",
+   "domain": "ibs.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo",
+    "navodila pripravo pisnih izdelkov citiranje",
+    "tehnična navodila diplomsko delo oblikovanje"
+   ],
+   "seeds": []
+  },
+  {
+   "id": "sam-iedc",
+   "name": "IEDC Poslovna šola Bled",
+   "domain": "iedc.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo",
+    "navodila pripravo pisnih izdelkov citiranje",
+    "tehnična navodila diplomsko delo oblikovanje"
+   ],
+   "seeds": []
+  },
+  {
+   "id": "sam-mfdps",
+   "name": "Mednarodna fakulteta za družbene in poslovne študije Celje",
+   "domain": "mfdps.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo",
+    "navodila pripravo pisnih izdelkov citiranje",
+    "tehnična navodila diplomsko delo oblikovanje"
+   ],
+   "seeds": [
+    "https://mfdps.si/wp-content/uploads/2025/12/27-2025_Pravilnik-o-doktorskem-studiju-v26.11.2025-1.pdf",
+    "https://mfdps.si/wp-content/uploads/2023/01/24-2022_Pravilnik-o-doktorskem-studiju.pdf",
+    "https://www.issbs.si/press/ISBN/978-961-6813-12-9.pdf",
+    "https://www.issbs.si/press/ISSN/2232-4186/2011-2012.pdf"
+   ]
+  },
+  {
+   "id": "sam-mps",
+   "name": "Mednarodna podiplomska šola Jožefa Stefana",
+   "domain": "mps.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo",
+    "navodila pripravo pisnih izdelkov citiranje",
+    "tehnična navodila diplomsko delo oblikovanje"
+   ],
+   "seeds": [
+    "https://www.mps.si/dokumenti/splet/obrazci/Kratka_navodila_za_pripravo_dela_SLO.pdf",
+    "https://www.mps.si/documents/4/Pravilnik_o_magistrskem_in_doktorskem_studiju_10072018.pdf"
+   ]
+  },
+  {
+   "id": "sam-noa",
+   "name": "NOA visoka šola",
+   "domain": "mynoa.com",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo",
+    "navodila pripravo pisnih izdelkov citiranje",
+    "tehnična navodila diplomsko delo oblikovanje"
+   ],
+   "seeds": [
+    "https://www.mynoa.com/_files/ugd/c0d275_3974967423084838acf2bd3824848590.pdf"
+   ]
+  },
+  {
+   "id": "sam-zrc",
+   "name": "Podiplomska šola ZRC SAZU",
+   "domain": "ps-zrc-sazu.org",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo",
+    "navodila pripravo pisnih izdelkov citiranje",
+    "tehnična navodila diplomsko delo oblikovanje"
+   ],
+   "seeds": [
+    "https://ps-zrc-sazu.org/wp-content/uploads/2026/03/PRAVILNIK-O-STUDIJU-2-3-STOPNJE-2026.pdf",
+    "https://ps-zrc-sazu.org/wp-content/uploads/2018/10/Telban_Skripta_2014.pdf"
+   ]
+  }
+ ]
+}
