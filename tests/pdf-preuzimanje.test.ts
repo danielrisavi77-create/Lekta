@@ -90,7 +90,10 @@ describe('radnja preuzimanja', () => {
     mount.querySelector<HTMLButtonElement>('[data-uvoz-preuzmi]')?.click();
     expect(klik).toHaveBeenCalledOnce();
     expect(mount.textContent).toContain('nije vjerna kopija PDF-a');
-    for (const gubitak of ['Slike', 'formule', 'crte tablica', 'skeniran']) expect(mount.textContent).toContain(gubitak);
+    for (const gubitak of ['prazan okvir', 'Formule', 'jednako debele i crne', 'skeniran']) expect(mount.textContent).toContain(gubitak);
+    expect(mount.textContent).toContain('Slike se prenose');
+    expect(mount.textContent).toContain('Crte tablica prenose se gdje ih PDF ima');
+    expect(mount.textContent).not.toMatch(/Slike[^.]*ne prenose|[Nn]e prenose se[^.]*crte tablica|Popisi[^.]*običan tekst/);
     const word = gumb(null, klik);
     expect(word.querySelector('[data-uvoz-preuzmi]')).toBeNull();
     expect(word.textContent).not.toContain('PDF');

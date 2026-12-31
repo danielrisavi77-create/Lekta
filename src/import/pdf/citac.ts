@@ -1,7 +1,8 @@
 /** Cita PDF u znakove, slike i crte s polozajem. Jedini modul koji zna za pdf.js. */
 import { ocistiZnak } from './fontovi';
 import { ucitajPdfJs, type PdfDokument, type PdfFont, type PdfGlyph, type PdfStrukturniCvor, type PdfZadatak } from './pdfjs';
-import { PDF_GRANICE, PdfUvozGreska, type Okvir, type PdfSirovo, type PdfUvozOpcije, type SirovaStranica, type SiroviFont } from './tipovi';
+import { skupljacSlika, type NaStranici, type SirovaSlika } from './slike';
+import { NAJVISE_ZNAKOVA_UZ_SLIKU, PDF_GRANICE, prekoStranice, PdfUvozGreska, type Okvir, type PdfSirovo, type PdfUvozOpcije, type SirovaStranica, type SiroviFont } from './tipovi';
 
 type M = [number, number, number, number, number, number];
 const puta = (a: M, b: ArrayLike<number>): M => [
@@ -20,6 +21,25 @@ function okvir(m: M, x0: number, y0: number, x1: number, y1: number): Okvir {
 interface Stanje {
   m: M; font: number; vel: number; matrica: number; razmakZnaka: number; razmakRijeci: number; sirenje: number;
   prored: number; pomak: number; nacin: number;
+  /** Pravokutnik koji obuhvaca put izrezivanja; null kad izrezivanja nema. */
+  izrez: Okvir | null; boja: string; bojaPoteza: string;
+}
+
+const presjek = (a: Okvir | null, b: Okvir): Okvir =>
+  (a ? { x0: Math.max(a.x0, b.x0), y0: Math.max(a.y0, b.y0), x1: Math.min(a.x1, b.x1), y1: Math.min(a.y1, b.y1) } : b);
+const pravokutnik = (m: M, b: unknown): Okvir | null => {
+  const [x0, y0, x1, y1] = Array.from((b ?? []) as ArrayLike<number>).map(Number);
+  return [x0, y0, x1, y1].every(Number.isFinite) ? okvir(m, x0, y0, x1, y1) : null;
+};
+
+/** Slika koju pdf.js nije uspio dekodirati moze ostati bez odgovora, pa cekanje ima kraj. */
+const ROK_SLIKE = 10_000;
+function dohvati(objekti: { get(id: string, gotovo?: (o: unknown) => void): unknown }, id: string): Promise<SirovaSlika | null> {
+  return new Promise((gotovo) => {
+    const rok = setTimeout(() => gotovo(null), ROK_SLIKE);
+    const zavrsi = (o: unknown): void => { clearTimeout(rok); gotovo((o ?? null) as SirovaSlika | null); };
+    try { objekti.get(id, zavrsi); } catch { zavrsi(null); }
+  });
 }
 
 /** Razine naslova po oznaci sadrzaja, iz strukture oznacenog PDF-a. */
@@ -61,7 +81,7 @@ export async function procitajPdf(bytes: Uint8Array, opcije: PdfUvozOpcije = {})
     if (dok.numPages > granice.stranica) {
       throw new PdfUvozGreska('previse-stranica', `Ima ih ${dok.numPages}, a najviše je ${granice.stranica}.`);
     }
-    return await citajStranice(dok, pdfjs.OPS, pdfjs.AnnotationMode.DISABLE, granice.znakova, provjeri, opcije.onProgress);
+    return await citajStranice(bytes, dok, pdfjs.OPS, pdfjs.AnnotationMode.DISABLE, granice.znakova, provjeri, opcije.onProgress);
   } catch (e) {
     if (e instanceof PdfUvozGreska) throw e;
     throw new PdfUvozGreska((e as { name?: string } | null)?.name === 'PasswordException' ? 'sifriran' : 'ostecen');
@@ -71,13 +91,14 @@ export async function procitajPdf(bytes: Uint8Array, opcije: PdfUvozOpcije = {})
 }
 
 async function citajStranice(
-  dok: PdfDokument, OPS: Record<string, number>, bezBiljeski: number, najviseZnakova: number,
+  bytes: Uint8Array, dok: PdfDokument, OPS: Record<string, number>, bezBiljeski: number, najviseZnakova: number,
   provjeri: () => void, napredak?: (udio: number) => void,
 ): Promise<PdfSirovo> {
   const info = (await dok.getMetadata().catch(() => null))?.info ?? {};
   const fontovi: SiroviFont[] = [];
   const poImenu = new Map<string, number>();
   const stranice: SirovaStranica[] = [];
+  const skupljac = skupljacSlika(bytes);
   let ukupno = 0;
   let bezZapisa = 0;
   let nevidljivih = 0;
@@ -115,6 +136,23 @@ async function citajStranice(
       };
       let s: Stanje = {
         m: [...pogled.transform] as M, font: -1, vel: 0, matrica: 0.001, razmakZnaka: 0, razmakRijeci: 0, sirenje: 1, prored: 0, pomak: 0, nacin: 0,
+        izrez: null, boja: '#000000', bojaPoteza: '#000000',
+      };
+      const slike: NaStranici[] = [];
+      let ceka = false;
+      const dodajSliku = async (a: unknown): Promise<void> => {
+        const m = s.m;
+        const o = okvir(m, 0, 0, 1, 1);
+        const vidljivo = presjek(s.izrez, o);
+        const maska = typeof a === 'object' ? s.boja : null;
+        const id = typeof a === 'string' ? a : (a as { data?: unknown } | null)?.data;
+        const mjere = a as { width: number; height: number };
+        const uzmi = async (): Promise<SirovaSlika | null> => {
+          if (typeof id !== 'string') return id ? { width: mjere.width, height: mjere.height, data: id as Uint8Array } : null;
+          const x = await dohvati(id.startsWith('g_') ? p.commonObjs : p.objs, id);
+          return x && maska !== null ? { ...x, width: mjere.width, height: mjere.height } : x;
+        };
+        slike.push({ okvir: o, vidljivo, m, maska, slika: await uzmi() });
       };
       const stog: Stanje[] = [];
       let tm: M = [1, 0, 0, 1, 0, 0];
@@ -137,7 +175,8 @@ async function citajStranice(
           case OPS.save: stog.push({ ...s }); break;
           case OPS.restore: s = stog.pop() ?? s; break;
           case OPS.transform: s.m = puta(s.m, a as number[]); break;
-          case OPS.paintFormXObjectBegin: stog.push({ ...s }); if (a?.[0]) s.m = puta(s.m, a[0] as number[]); break;
+          case OPS.paintFormXObjectBegin: stog.push({ ...s }); if (a?.[0]) s.m = puta(s.m, a[0] as number[]);
+            { const b = a?.[1] ? pravokutnik(s.m, a[1]) : null; if (b) s.izrez = presjek(s.izrez, b); } break;
           case OPS.paintFormXObjectEnd: s = stog.pop() ?? s; break;
           case OPS.beginText: tm = [1, 0, 0, 1, 0, 0]; lx = ly = x = y = 0; break;
           case OPS.setTextMatrix: tm = Array.from(a?.[0] as ArrayLike<number>).slice(0, 6) as M; lx = ly = x = y = 0; break;
@@ -183,12 +222,29 @@ async function citajStranice(
             }
             break;
           }
-          case OPS.constructPath: dodajPut(str, s.m, a, OPS); break;
-          case OPS.paintImageXObject: case OPS.paintInlineImageXObject: case OPS.paintImageMaskXObject:
-            str.slike.push(okvir(s.m, 0, 0, 1, 1)); break;
+          case OPS.clip: case OPS.eoClip: ceka = true; break;
+          case OPS.setFillRGBColor: if (/^#[\da-f]{6}$/i.test(String(a?.[0]))) s.boja = String(a?.[0]); break;
+          case OPS.setStrokeRGBColor: s.bojaPoteza = String(a?.[0]); break;
+          case OPS.constructPath: {
+            dodajPut(str, s, a, OPS);
+            // Izrezivanje vrijedi za put koji slijedi iza naredbe.
+            const b = ceka ? pravokutnik(s.m, a?.[2]) : null;
+            if (b) s.izrez = presjek(s.izrez, b);
+            ceka = false;
+            break;
+          }
+          case OPS.paintImageXObject: case OPS.paintImageMaskXObject: await dodajSliku(a?.[0]); break;
+          case OPS.paintInlineImageXObject: {
+            const o = okvir(s.m, 0, 0, 1, 1);
+            slike.push({ okvir: o, vidljivo: presjek(s.izrez, o), m: s.m, maska: null, slika: (a?.[0] ?? null) as SirovaSlika | null });
+            break;
+          }
           default: break;
         }
       }
+      // Slika preko cijele stranice ispod teksta (sken s prepoznatim tekstom, ukras) ne ide u rad pa ne trosi ni mjesto.
+      const imaTeksta = str.znakovi.filter((z) => z.c.trim()).length >= NAJVISE_ZNAKOVA_UZ_SLIKU;
+      str.slike = await skupljac.dodajStranicu(slike.map((x) => (imaTeksta && prekoStranice(x.okvir, str) ? { ...x, slika: null } : x)));
       p.cleanup();
     } catch (e) {
       if (e instanceof PdfUvozGreska) throw e;
@@ -197,16 +253,17 @@ async function citajStranice(
     napredak?.(0.9 * n / dok.numPages);
   }
   return {
-    stranice, fontovi, opisPrograma: `${String(info.Producer ?? '')} | ${String(info.Creator ?? '')}`,
+    stranice, fontovi, mediji: skupljac.mediji, opisPrograma: `${String(info.Producer ?? '')} | ${String(info.Creator ?? '')}`,
     bezZapisa: ukupno ? bezZapisa / ukupno : 0, nevidljivih: ukupno ? nevidljivih / ukupno : 0,
   };
 }
 
 /** Put razlozen na crte (granice tablica, crta iznad fusnota) i ostale crteze. */
-function dodajPut(str: SirovaStranica, m: M, a: unknown[] | null, OPS: Record<string, number>): void {
+function dodajPut(str: SirovaStranica, { m, boja, bojaPoteza }: Stanje, a: unknown[] | null, OPS: Record<string, number>): void {
   const crtanje = Number(a?.[0]);
   const rub = [OPS.stroke, OPS.closeStroke, OPS.fillStroke, OPS.eoFillStroke, OPS.closeFillStroke, OPS.closeEOFillStroke].includes(crtanje);
   if (!rub && crtanje !== OPS.fill && crtanje !== OPS.eoFill) return;
+  const bijela = /^#f[a-f]f[a-f]f[a-f]$/i.test(rub ? bojaPoteza : boja) ? { bijela: true as const } : {};
   const put = (a?.[1] as (ArrayLike<number> | null)[] | null)?.[0];
   const duljina = put ? (put.length ?? Object.keys(put).length) : 0;
   if (!put || !duljina) return;
@@ -230,12 +287,12 @@ function dodajPut(str: SirovaStranica, m: M, a: unknown[] | null, OPS: Record<st
     const h = o.y1 - o.y0;
     const tanko = Math.min(w, h);
     const dugo = Math.max(w, h);
-    if (tanko < 3 && dugo >= 2.5 && dugo > 3 * tanko) str.crte.push(o);
+    if (tanko < 3 && dugo >= 2.5 && dugo > 3 * tanko) str.crte.push({ ...o, ...bijela });
     else if (dugo < 3) continue;
     else if (rub && !krivulja && t.every((p, i) => i === 0 || Math.abs(p[0] - t[i - 1][0]) < 0.5 || Math.abs(p[1] - t[i - 1][1]) < 0.5)) {
       for (let i = 1; i < t.length; i++) {
         const e = { x0: Math.min(t[i][0], t[i - 1][0]), y0: Math.min(t[i][1], t[i - 1][1]), x1: Math.max(t[i][0], t[i - 1][0]), y1: Math.max(t[i][1], t[i - 1][1]) };
-        if (e.x1 - e.x0 >= 3 || e.y1 - e.y0 >= 3) str.crte.push(e);
+        if (e.x1 - e.x0 >= 3 || e.y1 - e.y0 >= 3) str.crte.push({ ...e, ...bijela });
       }
     } else if (w < str.w * 0.95 || h < str.h * 0.95) str.crtezi.push(o);
   }

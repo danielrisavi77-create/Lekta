@@ -102,8 +102,8 @@ type UvozBezPopravka = 'pdf' | 'latex';
 
 /** Popis gubitaka prati ono sto `src/import/pdf` stvarno prenosi; mijenjaj ga zajedno s pretvaracem. */
 const UVOZ_PREUZIMANJE = '<p class="cockpit-caveat"><button type="button" class="cockpit-link" data-uvoz-preuzmi aria-describedby="uvozOpis">Preuzmi tekst kao Word (.docx)</button></p>'
-  + '<p class="cockpit-caveat" id="uvozOpis">Word verzija služi za uređivanje teksta i nije vjerna kopija PDF-a. Naslovi, sadržaj, fusnote i tablice prepoznati su po izgledu, pa ih usporedi s PDF-om. '
-  + 'Slike i grafikoni ne prenose se, a na mjestu većih stoji prazan okvir. Ne prenose se ni crte tablica, boje, poveznice, razmaci između odlomaka i tekst zaglavlja. Popisi i formule ostaju običan tekst. '
+  + '<p class="cockpit-caveat" id="uvozOpis">Word verzija služi za uređivanje teksta i nije vjerna kopija PDF-a. Naslovi, sadržaj, fusnote, popisi i tablice prepoznati su po izgledu, pa ih usporedi s PDF-om. '
+  + 'Slike se prenose, a na mjestu grafikona nacrtanog crtama stoji prazan okvir. Crte tablica prenose se gdje ih PDF ima, ali su sve jednako debele i crne. Ne prenose se boje, poveznice, razmaci između odlomaka i tekst zaglavlja. Formule ostaju običan tekst. '
   + 'Ako je PDF skeniran, u tekstu ostaju i pogreške prepoznavanja.</p>';
 
 /** Moze li ijedan nalaz dobiti zahvat; za PDF ne moze iako se faza popravka otvara. */

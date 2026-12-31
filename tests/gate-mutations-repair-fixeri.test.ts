@@ -22,12 +22,15 @@ const same: Mutate = (s) => s;
 const BIB = 'src/repair/bibliography-repair-fixer.ts';
 const HS = 'src/analysis/heading-structure.ts';
 const GUARD = 'src/repair/heading-style-fixer-guard.ts';
+const CHAPTERS = 'src/analysis/chapter-sequence.ts';
 const RS = 'src/repair/required-section-fixer.ts';
 
 const bib = (mutate: Mutate) =>
   withMutants([{ relative: BIB, mutate }], (mod) => bibliographySuffixProblems(mod.bibliographyRepairFixer));
 const heading = (mutate: Mutate) =>
   withMutants([{ relative: HS }, { relative: GUARD, mutate }], (mod) => headingGuardProblems(mod.detectHeadingStructure));
+const questionnaire = (mutate: Mutate) =>
+  withMutants([{ relative: HS }, { relative: CHAPTERS, mutate }], (mod) => headingGuardProblems(mod.detectHeadingStructure));
 const order = (mutate: Mutate) =>
   withMutants([{ relative: RS, mutate }], (mod) => requiredSectionOrderProblems(mod.requiredSectionFixer));
 
@@ -107,6 +110,33 @@ describe('mutacije: brana kandidata naslova (heading-style-fixer-guard)', () => 
   it('MUTANT "niz stavki": rucni sadrzaj odvojen od naslova Sadrzaj prolazi', async () => {
     expect(await heading((s) => once(s, '  for (const index of tocRunIndices(paragraphs)) out.add(index);\n', ''))).toEqual([
       'rucni sadrzaj odvojen od naslova Sadrzaj: ocekivano ["11 2. Agenda 2030","13 3. Strategija 2050"], dobiveno ["7 2.1. Metode 7","8 3. Zakljucak 21","11 2. Agenda 2030","13 3. Strategija 2050"]',
+    ]);
+  }, 60_000);
+
+  it('MUTANT "upitnik": pitanja upitnika prolaze kao naslovi', async () => {
+    expect(await questionnaire(same)).toEqual([]);
+    expect(await questionnaire((s) => once(s, 'const skip = questionnaireRows(rows);', 'const skip = new Set<number>();'))).toEqual([
+      'pitanja i rasponi odgovora u upitniku: ocekivano ["8 2.1. Upute za ispunjavanje","10 1. Postupak"], dobiveno ["3 1. Spol","5 2. Udaljenost od knjiznice","6 150 – 300 km","7 1.100 – 1.200 km","8 2.1. Upute za ispunjavanje","10 1. Postupak"]',
+      'upitnik naveden u rucnom sadrzaju prije poglavlja: ocekivano ["2 1. Uvod","4 2. Metoda"], dobiveno ["2 1. Uvod","4 2. Metoda","7 1. Spol"]',
+      'upitnik ponovljen u popisu priloga na kraju rada: ocekivano [], dobiveno ["2 1. Spol"]',
+    ]);
+  }, 60_000);
+
+  it('MUTANT "raspon odgovora": ponudeni raspon prolazi kao naslov', async () => {
+    expect(await questionnaire((s) => once(s, ' || ANSWER_RANGE.test(t)', ''))).toEqual([
+      'pitanja i rasponi odgovora u upitniku: ocekivano ["8 2.1. Upute za ispunjavanje","10 1. Postupak"], dobiveno ["6 150 – 300 km","7 1.100 – 1.200 km","8 2.1. Upute za ispunjavanje","10 1. Postupak"]',
+    ]);
+  }, 60_000);
+
+  it('MUTANT "redak sadrzaja": upitnik iz sadrzaja sakrije poglavlja', async () => {
+    expect(await questionnaire((s) => once(s, 'open = !listed && ', 'open = '))).toEqual([
+      'upitnik naveden u rucnom sadrzaju prije poglavlja: ocekivano ["2 1. Uvod","4 2. Metoda"], dobiveno []',
+    ]);
+  }, 60_000);
+
+  it('MUTANT "popis priloga": popis na kraju rada ukloni zastitu upitnika', async () => {
+    expect(await questionnaire((s) => once(s, ' && same < lastItem', ''))).toEqual([
+      'upitnik ponovljen u popisu priloga na kraju rada: ocekivano [], dobiveno ["2 1. Spol"]',
     ]);
   }, 60_000);
 });
