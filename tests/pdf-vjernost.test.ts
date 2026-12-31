@@ -49,7 +49,7 @@ const saVrhom = (vrh: R1[], crte: Okvir[]): string[] => odlomci(slozi([
 const naStranici = (retci: R1[]): string[] => odlomci(slozi([
   stranica(blok(0, 20, 100)), stranica([...blok(20, 20, 100), { t: 'kraj prve cjeline.', y: 500 }]), stranica(retci),
 ]));
-/** Proza koja na svakoj stranici stoji od vrha do dna; zadane su samo stranice od trece nadalje. */
+/** Zadane su stranice od trece nadalje. Moraju sezati do dna (30 redaka): iza stranice prekinute na pola uvijek pocinje novi odlomak. */
 const krozStranice = (...stranice: R1[][]): string[] => odlomci(slozi([
   stranica(blok(0, 20, 100)), stranica([...blok(20, 20, 100), { t: 'kraj prve cjeline.', y: 500 }]), ...stranice.map((r) => stranica(r)),
 ])).slice(2);
@@ -97,7 +97,97 @@ describe('vjernost uvoza PDF-a: zateceno ponasanje koje ostaje', () => {
   });
 
   it('na prijelomu stranice novi odlomak iza kratkog retka ostaje nov', () => {
-    const kraj: R1 = { t: 'Zadnji redak odlomka je kratak.', y: 500 };
-    expect(krozStranice([...blok(40, 20, 100), kraj], [{ t: velika(60), y: 100, x1: R }, ...blok(61, 19, 120)])).toHaveLength(2);
+    const kraj: R1 = { t: 'Zadnji redak odlomka je kratak.', y: 700 };
+    expect(krozStranice([...blok(40, 30, 100), kraj], [{ t: velika(70), y: 100, x1: R }, ...blok(71, 29, 120)])).toHaveLength(2);
+  });
+});
+
+describe('vjernost uvoza PDF-a: vrh stranice', () => {
+  const ima = (vrh: R1[], crte: Okvir[], tekst: string): void => expect(saVrhom(vrh, crte)).toContain(tekst);
+
+  it('natpis i naslov iznad tablice nisu zaglavlje', () => {
+    const natpis = 'Tablica 2. Gradovi po broju ustanova';
+    ima([{ t: natpis, y: 80 }, ...celije(86)], mreza(86), natpis);
+    ima([{ t: 'Prilog drugi: gradovi i ustanove', y: 80 }, ...celije(86)], mreza(86), 'Prilog drugi: gradovi i ustanove');
+  });
+
+  it('tekst iznad okvira i u prvom retku tablice koju uvoz ne prepoznaje ostaje', () => {
+    // Jedna celija nije tablica, ali okomite crte silaze ispod vodoravne.
+    ima([{ t: 'Pitanja za razgovor s gradovima', y: 80 }, { t: 'Koliko ustanova ima grad?', y: 104, x0: 80 }],
+      [vodoravna(86), vodoravna(112), okomita(L, 86, 112), okomita(R, 86, 112)], 'Pitanja za razgovor s gradovima');
+    ima([{ t: 'Koliko ustanova ima grad?', y: 80, x0: 80 }], [vodoravna(66), vodoravna(88), okomita(L, 66, 200), okomita(R, 66, 200)], 'Koliko ustanova ima grad?');
+  });
+
+  it('podcrtan redak na vrhu stranice nije zaglavlje', () => {
+    const adresa = 'https://example.org/zbirka/gradovi-i-ustanove/2024/pregled-svih-ustanova';
+    ima([{ t: adresa, y: 80, x1: R }], [vodoravna(81.4)], adresa);
+  });
+});
+
+describe('vjernost uvoza PDF-a: prijelom retka', () => {
+  const o = { rijecnik: new Set(['zbirkagradova']), dijeli: true };
+  const bez = { razmak: false, bezCrtice: false };
+
+  it('crtica u adresi ostaje, i kad program inace rastavlja rijeci', () => {
+    expect(spojRedaka('https://example.org/zbirka-', 'gradova/2024', o)).toEqual(bez);
+    expect(spojRedaka('(www.example.org/novi-', 'planovi', o)).toEqual(bez);
+  });
+
+  it('rijec s crticom ispred znamenke ili velikog slova ostaje cijela', () => {
+    for (const [a, b] of [['bolest COVID-', '19 u gradu'], ['Bosansko-', 'Podrinjski kanton'], ['razdoblje 2019-', '2020.'], ['str. 12\u2013', '15'],
+      ['(1947.-', '1991.)'], ['tijekom 1980-', 'ih godina']]) expect(spojRedaka(a, b, o), a).toEqual(bez);
+  });
+});
+
+describe('vjernost uvoza PDF-a: odlomci', () => {
+  it('"18)" u otvorenom navodu nije stavka popisa, ni unutar stranice ni na prijelomu', () => {
+    const otvoren = `${proza(40)} (Horvat (ur.), 2010:`;
+    const nastavak = `18) ${proza(41)}`;
+    expect(naStranici([{ t: otvoren, y: 100, x1: R }, { t: nastavak, y: 120, x1: R }, { t: 'i kraj.', y: 140 }, ...blok(42, 12, 200)])[2]).toBe(`${otvoren} ${nastavak} i kraj.`);
+    expect(krozStranice([...blok(43, 29, 100), { t: otvoren, y: 680, x1: R }], [{ t: nastavak, y: 100, x1: R }, ...blok(72, 29, 120)])).toHaveLength(1);
+  });
+
+  it('zagrada zaboravljena daleko iznad ne guta popis', () => {
+    const r = naStranici([{ t: `(${proza(40)}`, y: 100, x1: R }, ...blok(41, 6, 120), { t: '1) prva stavka', y: 240 }, { t: '2) druga stavka', y: 260 }, ...blok(47, 8, 320)]);
+    expect(r).toContain('1) prva stavka');
+    expect(r).toContain('2) druga stavka');
+  });
+
+  it('poravnat odlomak zavrsava kratkim retkom i kad iduca rijec ne bi stala', () => {
+    const kraj: R1 = { t: recenica(41), y: 120, x1: R - 12 };
+    const r = naStranici([{ t: proza(40), y: 100, x1: R }, kraj, { t: velika(42), y: 140, x1: R }, { t: 'i kraj.', y: 160 }, ...blok(43, 12, 220)]);
+    expect(r.slice(2, 4)).toEqual([`${proza(40)} ${recenica(41)}`, `${velika(42)} i kraj.`]);
+  });
+
+  it('razmak veci od koraka dijeli odlomke i kad je zadnji redak pun do ruba', () => {
+    const r = naStranici([{ t: proza(40), y: 100, x1: R }, { t: recenica(41), y: 120, x1: R }, { t: velika(42), y: 145, x1: R }, { t: 'i kraj.', y: 165 }, ...blok(43, 12, 225)]);
+    expect(r.slice(2, 4)).toEqual([`${proza(40)} ${recenica(41)}`, `${velika(42)} i kraj.`]);
+  });
+
+  it('odlomak se nastavlja preko prijeloma iza tocke na punom retku', () => {
+    expect(krozStranice([...blok(40, 29, 100), { t: recenica(69), y: 680, x1: R }], [{ t: velika(70), y: 100, x1: R }, ...blok(71, 29, 120)])).toHaveLength(1);
+  });
+
+  it('odlomak preko tri stranice je jedan', () => {
+    expect(krozStranice(blok(40, 30, 100), blok(70, 30, 100), [...blok(100, 5, 100), { t: 'i kraj.', y: 200 }])).toHaveLength(1);
+  });
+
+  it('adresa na vrhu stranice pripada jedinici literature s prethodne, a nova jedinica ne', () => {
+    const jedinica = `Horvat, I. (2010). ${recenica(69)}`;
+    const adresa = 'https://example.org/gradovi';
+    const lit = (vrh: string): string[] => krozStranice([{ t: 'Literatura', y: 100 }, ...blok(40, 28, 120), { t: jedinica, y: 680, x1: R }], [{ t: vrh, y: 100 }, ...blok(71, 28, 160)]);
+    expect(lit(adresa).some((t) => t.endsWith(`${jedinica} ${adresa}`))).toBe(true);
+    expect(lit('Ivic, A. (2011). Ceste.')).toContain('Ivic, A. (2011). Ceste.');
+  });
+
+  it('fusnota na trecoj stranici istog odlomka zadrzava oznaku', () => {
+    const oznaka = (x0: number, y: number): R1 => ({ t: '1', y, x0, s: 7 });
+    const rad = slozi([
+      stranica(blok(0, 20, 100)), stranica([...blok(20, 20, 100), { t: 'kraj prve cjeline.', y: 500 }]), stranica(blok(40, 30, 100)), stranica(blok(70, 30, 100)),
+      stranica([...blok(100, 5, 100), { t: 'i kraj', y: 200 }, oznaka(105, 195), ...blok(105, 8, 260), oznaka(L, 696), { t: 'Horvat, Gradovi, Zagreb, 2010.', y: 700, x0: 78, s: 10 }], [vodoravna(680, L, 216)]),
+    ]);
+    expect(odlomci(rad).some((t) => t.includes(proza(40)) && t.includes('i kraj'))).toBe(true);
+    expect(rad.fusnote).toHaveLength(1);
+    expect(rad.elementi.flatMap((e) => (e.vrsta === 'p' ? e.dijelovi.flatMap((d) => d.fusnota ?? []) : []))).toEqual([1]);
   });
 });
