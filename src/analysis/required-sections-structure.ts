@@ -4,6 +4,8 @@ import { enumerateAnalysisParagraphs } from '../repair/paragraph-enumeration.ts'
 import { hasTocEntryTail, hasTocLeader, matchPageTail } from '../repair/page-tail.ts';
 // L1 (DAN-1629): normalizacija i matcher aliasa zive u zajednickoj jezgri, jedan izvor za .docx analizu i jezgru.
 import { matchesAlias, normalize, normalizedWithoutLeadingNumber } from '../core/text.ts';
+import { normalize as sectionTerm } from '../utils/helpers.ts';
+import { isAuthorshipSentence, isAuthorshipStatement, isInlineLabel } from './section-terms.ts';
 
 export type RequiredSectionKind =
   | 'summary-hr'
@@ -212,6 +214,25 @@ function labelAliases(kind: RequiredSectionKind, rules?: RequiredSectionRules, p
 }
 
 /**
+ * Gdje je dio u radu: jedini naslov, a bez naslova prvi odlomak s oznakom u istom retku ili recenica izjave.
+ * Dva naslova su dvojba; oznaka uz naslov ili na drugom jeziku ("Ključne riječi: ...", "Keywords: ...") nije.
+ *
+ * Do 2026-12-31 vrijedio je samo naslov, pa je kratka oznaka prolazila slucajno (tekstualna heuristika do
+ * 100 znakova bez tocke), a duga nije: umetao se prazan naslov "Ključne riječi" u rad koji ih vec ima,
+ * iako je bodovana provjera isti odlomak priznavala. Oznaka u retku se zato trazi samo pod nazivima koje
+ * zna i ta provjera (profil), ne pod ugradjenim aliasima: "Prilog: ..." u tekstu nije dio "Prilozi".
+ */
+function locatePart<T extends { text: string }>(kind: RequiredSectionKind, headings: readonly T[], paragraphs: readonly T[], rules?: RequiredSectionRules, profile?: RequiredSectionProfileEntry): { found?: T; doubt: boolean } {
+  const { label, aliases } = labelAliases(kind, rules, profile);
+  const normalized = aliases.map(normalize);
+  const names = [label, ...(profile?.terms ?? []), ...(profile?.aliases ?? []), ...(rules?.aliases?.[kind] ?? [])].map(sectionTerm);
+  const statement = kind === 'originality-statement' && isAuthorshipStatement(names);
+  const inline = (p: T): boolean => names.some((name) => isInlineLabel(p.text, name)) || (statement && isAuthorshipSentence(p.text));
+  const titles = headings.filter((p) => matchesAlias(p.text, normalized) && !inline(p));
+  return titles.length > 1 ? { doubt: true } : { found: titles[0] ?? paragraphs.find(inline), doubt: false };
+}
+
+/**
  * Vidljivi tekst odlomka iz njegova XML-a.
  *
  * Sluzi kao DRUGO sidro, uz otisak. Otisak se racuna nad cijelim XML-om odlomka, pa ga promijeni
@@ -417,12 +438,14 @@ function orderNeighbor(kind: RequiredSectionKind, order: readonly RequiredSectio
  * `rules.labels`. Rezultat je bila os koja PREKOMJERNO prijavljuje prekrsaj prema putu koji
  * proizvod stvarno izvodi.
  *
+ * `paragraphTexts` su svi odlomci, za dio napisan kao oznaka u istom retku; bez njih vrijede samo naslovi.
  * Vraca oznake radi dijagnostike; pozivatelju je obicno dovoljna duljina.
  */
 export function missingRequiredSectionLabels(
   headingTexts: readonly string[],
   profileRequiredSections: RequiredSectionProfileEntry[] | undefined,
   rules?: RequiredSectionRules,
+  paragraphTexts: readonly string[] = headingTexts,
 ): string[] {
   const profileMap = new Map<RequiredSectionKind, RequiredSectionProfileEntry>();
   for (const entry of profileRequiredSections ?? []) {
@@ -430,12 +453,11 @@ export function missingRequiredSectionLabels(
     if (kind && !profileMap.has(kind)) profileMap.set(kind, entry);
   }
   const missing: string[] = [];
+  const asParagraphs = (texts: readonly string[]) => texts.map((text) => ({ text }));
   for (const kind of defaultOrder(profileRequiredSections)) {
-    const { label, aliases } = labelAliases(kind, rules, profileMap.get(kind));
-    const normalized = aliases.map(normalize);
-    // Ista presuda kao u analizi: dva ili vise podudaranja NIJE nalaz, nego dvojba.
-    const found = headingTexts.filter((text) => matchesAlias(text, normalized)).length;
-    if (found !== 1) missing.push(label);
+    const profile = profileMap.get(kind);
+    // Ista presuda kao u analizi: dva ili vise naslova NIJE nalaz, nego dvojba.
+    if (!locatePart(kind, asParagraphs(headingTexts), asParagraphs(paragraphTexts), rules, profile).found) missing.push(labelAliases(kind, rules, profile).label);
   }
   return missing;
 }
@@ -454,16 +476,15 @@ export function analyzeRequiredSectionsStructure(input: {
   const order = input.rules?.order?.length ? input.rules.order : defaultOrder(input.profileRequiredSections);
   const byIndex = rangesByParagraphIndex(input.documentXml, ranges);
   const tocEntries = tocEntryParagraphIndices(paragraphs, (index) => byIndex.get(index)?.ownXml ?? '');
-  const headings = paragraphs.filter((p) => !tocEntries.has(p.index) && isHeading(byIndex.get(p.index)?.ownXml ?? '', p));
+  const content = paragraphs.filter((p) => !tocEntries.has(p.index));
+  const headings = content.filter((p) => isHeading(byIndex.get(p.index)?.ownXml ?? '', p));
   const foundKinds = new Map<RequiredSectionKind, number>();
   const warnings: string[] = [];
   const skipped: RequiredSectionsStructure['skipped'] = [];
   for (const kind of order) {
-    const { aliases } = labelAliases(kind, input.rules, profileMap.get(kind));
-    const normalized = aliases.map(normalize);
-    const matches = headings.filter((p) => matchesAlias(p.text, normalized));
-    if (matches.length === 1) foundKinds.set(kind, matches[0].index);
-    else if (matches.length > 1) warnings.push(`${BUILTIN[kind].label}: pronađeno je više mogućih naslova`);
+    const { found, doubt } = locatePart(kind, headings, content, input.rules, profileMap.get(kind));
+    if (found) foundKinds.set(kind, found.index);
+    else if (doubt) warnings.push(`${BUILTIN[kind].label}: pronađeno je više mogućih naslova`);
   }
   const levelOf = (p: ParagraphLike): number | null => {
     if (typeof p.headingLevel === 'number' && p.headingLevel >= 1) return p.headingLevel;
@@ -488,7 +509,7 @@ export function analyzeRequiredSectionsStructure(input: {
     const verifiedStatement = contentPolicy === 'verified-statement' ? input.rules?.statementText?.[kind] : undefined;
     let confidence: RequiredSectionConfidence = present ? 'high' : 'medium';
     let insertionAnchor: RequiredSectionCandidate['insertionAnchor'];
-    const evidence: string[] = present ? ['pronađen je jedinstveni naslov ili postojeća struktura'] : ['dio nije pronađen među body-level naslovima'];
+    const evidence: string[] = present ? ['pronađen je jedinstveni naslov, oznaka u istom retku ili postojeća struktura'] : ['dio nije pronađen među body-level naslovima'];
     const candidateWarnings: string[] = [];
     if (!present) {
       const atEnd = kind === 'appendices';

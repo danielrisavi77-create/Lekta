@@ -684,7 +684,7 @@
       "profileId": "fpzg-politologija-zavrsni",
       "holdout": false,
       "expectationProvenance": "derived",
-      "outcome": "review",
+      "outcome": "pass",
       "before": {
         "checkCount": 33,
         "passCount": 16,
@@ -692,8 +692,8 @@
       },
       "after": {
         "checkCount": 33,
-        "passCount": 20,
-        "score": 88
+        "passCount": 21,
+        "score": 89
       },
       "beforeEntryCount": 12,
       "afterEntryCount": 12,
@@ -713,15 +713,14 @@
       "changedFixerIds": [
         "font-fixer",
         "line-spacing-fixer",
-        "paper-size-fixer"
+        "paper-size-fixer",
+        "alignment-fixer"
       ],
       "targetedCheckCount": 5,
-      "targetedResolvedCount": 4,
-      "targetedUnresolvedCount": 1,
-      "autoUnresolvedCount": 1,
-      "autoUnresolvedChecks": [
-        "format.justify.body"
-      ],
+      "targetedResolvedCount": 5,
+      "targetedUnresolvedCount": 0,
+      "autoUnresolvedCount": 0,
+      "autoUnresolvedChecks": [],
       "assistedUnresolvedCount": 0,
       "assistedUnresolvedChecks": [],
       "awaitingConfirmationCount": 0,
@@ -738,13 +737,13 @@
       "manualReviewRequired": true,
       "manualReviewReasons": [
         "vizualno-provjeriti-promjene-u-Wordu-ili-LibreOfficeu",
-        "ciljani-check-nije-u-potpunosti-riješen",
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
       "visibleTextProblems": [],
       "error": null,
       "statusChanges": [
         "format.font.dominant:fail->pass",
+        "format.justify.body:warn->pass",
         "format.size.body:fail->pass",
         "format.spacing.body:fail->pass",
         "page.size.a4:warn->pass"
@@ -1201,7 +1200,7 @@
       "profileId": "fpzg-politologija-zavrsni",
       "holdout": false,
       "expectationProvenance": "derived",
-      "outcome": "review",
+      "outcome": "pass",
       "before": {
         "checkCount": 33,
         "passCount": 16,
@@ -1209,8 +1208,8 @@
       },
       "after": {
         "checkCount": 33,
-        "passCount": 20,
-        "score": 88
+        "passCount": 21,
+        "score": 89
       },
       "beforeEntryCount": 14,
       "afterEntryCount": 14,
@@ -1230,15 +1229,14 @@
       "changedFixerIds": [
         "font-fixer",
         "line-spacing-fixer",
-        "paper-size-fixer"
+        "paper-size-fixer",
+        "alignment-fixer"
       ],
       "targetedCheckCount": 5,
-      "targetedResolvedCount": 4,
-      "targetedUnresolvedCount": 1,
-      "autoUnresolvedCount": 1,
-      "autoUnresolvedChecks": [
-        "format.justify.body"
-      ],
+      "targetedResolvedCount": 5,
+      "targetedUnresolvedCount": 0,
+      "autoUnresolvedCount": 0,
+      "autoUnresolvedChecks": [],
       "assistedUnresolvedCount": 0,
       "assistedUnresolvedChecks": [],
       "awaitingConfirmationCount": 0,
@@ -1255,13 +1253,13 @@
       "manualReviewRequired": true,
       "manualReviewReasons": [
         "vizualno-provjeriti-promjene-u-Wordu-ili-LibreOfficeu",
-        "ciljani-check-nije-u-potpunosti-riješen",
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
       "visibleTextProblems": [],
       "error": null,
       "statusChanges": [
         "format.font.dominant:fail->pass",
+        "format.justify.body:warn->pass",
         "format.size.body:fail->pass",
         "format.spacing.body:fail->pass",
         "page.size.a4:warn->pass"
@@ -1420,8 +1418,8 @@
   ],
   "syntheticSummary": {
     "documentCount": 14,
-    "passCount": 4,
-    "reviewCount": 6,
+    "passCount": 6,
+    "reviewCount": 4,
     "failCount": 0,
     "integrityFailureCount": 0,
     "noOpCount": 4,
@@ -1430,8 +1428,8 @@
     "passRegressionCount": 0,
     "passRegressionChecks": [],
     "targetedCheckCount": 49,
-    "targetedResolvedCount": 34,
-    "autoUnresolvedCount": 15,
+    "targetedResolvedCount": 36,
+    "autoUnresolvedCount": 13,
     "autoUnresolvedChecks": [
       "format.font.dominant",
       "format.justify.body",
