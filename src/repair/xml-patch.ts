@@ -27,7 +27,7 @@ import { inheritedHeadingAlignments, styleAlignmentResolver, styleFrontResolver 
 import { elementTokens } from './ooxml-child-order.ts';
 import { coverParagraphIndices, coverTitleIndices, isPreliminary, TITLE_PAGE_MAX_PARAGRAPHS, type FrontParagraph } from '../shared/cover-section.ts';
 import { resolveTarget } from './target-constraint.ts';
-import { balancedRanges, bodyProseRanges, protectedProseRun, readRunProperty } from './run-level.ts';
+import { balancedRanges, bodyProse, maskProtectedBlocks, protectedProseRun, readRunProperty, withoutOffToggles } from './run-level.ts';
 import { displayedLatinFont, footnoteRunPattern } from './footnote-run.ts';
 import { findStyleBlock } from './repeated-styles.ts';
 
@@ -774,7 +774,7 @@ export function resolveBodyParagraphStyleId(documentXml: string, stylesXml: stri
  * blok stila s maskiranim `maskTag`. Zadani odlomni stil nalazi se i po imenu. `null` kad lanac
  * nista ne daje (pozivatelj tada cita `docDefaults`).
  */
-function walkStyleChain(stylesXml: string, styleId: string, maskTag: string, read: (own: string) => string | null): string | null {
+export function walkStyleChain(stylesXml: string, styleId: string, maskTag: string, read: (own: string) => string | null): string | null {
   const defaultId = resolveDefaultParagraphStyleId(stylesXml);
   const seen = new Set<string>();
   let id: string | null = styleId;
@@ -2672,13 +2672,26 @@ export function locateBodyHeading(
   return null;
 }
 
+/**
+ * Vlastiti stil kojim je tijelo oblikovano (`Tijelo rada`, `NormalWeb`), kad ga popravak proze smije
+ * pratiti. Naziv ili nasljeđe naslova, natpisa, citata ili popisa te sredina i desno znače da nije tijelo.
+ */
+export function proseStyleId(xml: string, styles: string): string | null {
+  const id = resolveBodyParagraphStyleId(xml, styles, true);
+  // Odlomak popisa ima vlastita pravila u `bodyProse`.
+  return id && id !== 'ListParagraph' && walkStyleChain(styles, id, 'w:rPr', own =>
+    /<w:name\b[^>]*w:val="[^"]*(?:heading|naslov|title|caption|natpis|opis|quote|citat|literatur|bibliogra|referenc|izvor|source|toc|sadr|tabl|note|fusnot|header|footer|zaglavlje|podnožje)/i.test(own)
+    || /<w:outlineLvl\b|<w:jc\b[^>]*w:val="(?:center|right|end)"/.test(own) ? id : null) === null ? id : null;
+}
+
 /** Mijenjamo samo odabrana svojstva proze. Stilovi na kojima se temelje i
  * naslovi, podnožja, ćelije ili fusnote ostaju identični. */
 export function patchBodyProse(xml: string, styles: string, target: {
   font?: string; size?: number; line?: number; justify?: boolean; measuredSize?: number;
   allowedFonts?: readonly string[]; allowedSizes?: readonly number[];
 }): { xml: string; changed: number } {
-  const ranges = bodyProseRanges(xml, resolveDefaultParagraphStyleId(styles), !!target.font && !target.size);
+  const bodyStyleId = proseStyleId(xml, styles);
+  const { ranges, short } = bodyProse(xml, resolveDefaultParagraphStyleId(styles), !!target.font && !target.size, bodyStyleId);
   const chunks: string[] = [];
   let cursor = 0;
   let changed = 0;
@@ -2696,10 +2709,17 @@ export function patchBodyProse(xml: string, styles: string, target: {
   }
   const dominant = target.measuredSize ?? [...sizes].sort((a, b) => b[1] - a[1])[0]?.[0];
   const allowed = target.allowedFonts?.map(f => f.trim().toLowerCase());
-  for (const [start, end] of ranges) {
-    const original = xml.slice(start, end);
+  // Kratka rečenica prati tijelo kad je u stilu tijela ili kad cijela nosi istu krivu veličinu.
+  const follows = short.filter(([start, end]) => {
+    const p = xml.slice(start, end);
+    if (bodyStyleId && /<w:pStyle\b[^>]*w:val="([^"]*)"/.exec(p)?.[1] === bodyStyleId) return true;
+    const runs = [...p.matchAll(runRe)].map(m => m[0]).filter(run => !protectedProseRun(run));
+    return target.size !== undefined && !!dominant && runs.length > 0 && runs.every(run => Number(readRunProperty(run, 'size')) === dominant);
+  });
+  for (const [start, end] of [...ranges, ...follows].sort((a, b) => a[0] - b[0])) {
+    const { masked: original, restore } = maskProtectedBlocks(xml.slice(start, end));
     let p = original;
-    if (target.justify && !/<w:jc\b(?![^>]*w:val="(?:left|start)")|<w:(?:numPr|bidi|br|hyperlink)\b/.test(p)) {
+    if (target.justify && !/<w:jc\b(?![^>]*w:val="(?:left|start)")|<w:(?:numPr|bidi|br|hyperlink)\b/.test(withoutOffToggles(p))) {
       p = withContainer(p, 'w:pPr', ['w:pPr', 'w:r'], [], inner =>
         upsertChild(inner, 'w:jc', { 'w:val': 'both' }, CT_PPR_ORDER, ['w:rPr'])).inner;
     }
@@ -2726,7 +2746,7 @@ export function patchBodyProse(xml: string, styles: string, target: {
       return next;
     });
     if (p === original) continue;
-    chunks.push(xml.slice(cursor, start), p);
+    chunks.push(xml.slice(cursor, start), restore(p));
     cursor = end;
     changed++;
   }

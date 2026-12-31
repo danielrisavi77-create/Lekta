@@ -167,7 +167,7 @@ const SYMBOL_FONTS = new Set([
  * legitimnim sadrzajem); restore ipak ne vjeruje slijepo indeksu (korumpiran
  * ulaz s NUL sekvencama).
  */
-function maskProtectedBlocks(paragraph: string): { masked: string; restore: (s: string) => string } {
+export function maskProtectedBlocks(paragraph: string): { masked: string; restore: (s: string) => string } {
   const stash: string[] = [];
   const masked = paragraph.replace(
     /<m:oMath\b[\s\S]*?<\/m:oMath>|<w:(pPrChange|rPrChange|del)\b[\s\S]*?<\/w:\1>|<w:sdt\b[\s\S]*?<\/w:sdt>/g,
@@ -645,35 +645,81 @@ export function stripDirectFormatting(documentXml: string, opts: RunLevelOptions
   return { xml: applied ? newXml : documentXml, applied, paragraphsTouched, runsTouched };
 }
 
+/**
+ * Prekidači zapisani kao ISKLJUČENI (`<w:rtl w:val="0"/>`, `<w:keepNext w:val="false"/>`) ne znače
+ * ništa, a Google Docs ih upisuje u svaki run i odlomak. Prije pitanja "je li ovo zaštićeno" se miču.
+ */
+export function withoutOffToggles(xml: string): string {
+  return xml.replace(/<w:(?:(?:rtl|vanish|bidi|keepNext|pageBreakBefore)\b[^>]*w:val="(?:0|false|off)"|vertAlign\b[^>]*w:val="baseline"|position\b[^>]*w:val="0")[^>]*\/>/g, '');
+}
+
+/** Polja čiji rezultat stoji usred rečenice. Sadržaj, brojevi stranica, natpisi i popisi literature nisu ovdje. */
+const INLINE_FIELD_RE = /^\s*(?:ADDIN\s+(?:ZOTERO_ITEM|CSL_CITATION|EN\.CITE|Mendeley Citation)|CITATION|REF|NOTEREF|HYPERLINK)(?![A-Z])/i;
+
+/** Sva polja odlomka su cijela u njemu i na popisu gore; inače se odlomak ne dira. */
+function hasOnlyInlineFields(p: string): boolean {
+  if (/<w:ffData\b/.test(p)) return false;
+  const open: string[] = [];
+  for (const m of p.matchAll(/<w:fldChar\b[^>]*w:fldCharType="(begin|separate|end)"|<w:instrText\b[^>]*>([^<]*)<\/w:instrText>|<w:fldSimple\b[^>]*w:instr="([^"]*)"/g)) {
+    if (m[3] !== undefined) { if (!INLINE_FIELD_RE.test(m[3])) return false; }
+    else if (m[1] === 'begin') open.push('');
+    else if (!open.length) return false;
+    else if (m[2] !== undefined) open[open.length - 1] += m[2];
+    else if (m[1] === 'end' && !INLINE_FIELD_RE.test(open.pop()!)) return false;
+  }
+  return !open.length;
+}
+
+export interface BodyProse {
+  /** Odlomci koje popravak tijela smije mijenjati. */
+  ranges: Array<[number, number]>;
+  /** Kratke rečenice iza početka teksta; pozivatelj traži dodatni dokaz da prate tijelo. */
+  short: Array<[number, number]>;
+  /** Tekst tijela koji se preskače zbog strukture (revizije, slike, tuđa polja, tabulatori). */
+  blocked: Array<[number, number]>;
+}
+
 /** Lokalni popravak tijela ne mijenja zajedničke stilove. Duge stavke popisa mogu
  * pratiti font teksta. Prored i veličinu nasljeđuju samo u radu koji je sam popis. */
-export function bodyProseRanges(xml: string, defaultId: string, includeListText: boolean): Array<[number, number]> {
+export function bodyProse(xml: string, defaultId: string, includeListText: boolean, bodyStyleId: string | null = null): BodyProse {
   const ordinary: Array<[number, number]> = [];
   const lists: Array<[number, number]> = [];
+  const short: Array<[number, number]> = [];
+  const blocked: Array<[number, number]> = [];
   const tables = balancedRanges(xml, 'w:tbl');
-  const skip = paragraphSkipper(xml, [defaultId, 'BodyText', 'FirstParagraph', 'Tijeloteksta', 'ListParagraph']);
+  const skip = paragraphSkipper(xml, [defaultId, 'BodyText', 'FirstParagraph', 'Tijeloteksta', 'ListParagraph', ...(bodyStyleId ? [bodyStyleId] : [])]);
   for (const range of balancedRanges(xml, 'w:p')) {
     const [start, end] = range;
-    const p = xml.slice(start, end);
-    if (insideRanges(start, tables) || skip(p, start) || hasBlockQuoteIndent(p)) continue;
-    if (/<w:(?:sdt|pPrChange|rPrChange|del|ins|moveFrom|moveTo|drawing|pict|object|sectPr|outlineLvl|framePr|fldSimple|instrText|fldChar|tab|pageBreakBefore|keepNext)\b|<m:oMath/.test(p)) continue;
-    if (/<w:jc\b[^>]*w:val="(?:center|right|end)"/.test(p)) continue;
-    const text = [...p.matchAll(/<w:t\b[^>]*?>([^<]*)<\/w:t>/g)].map(m => m[1]).join('').trim();
+    const raw = xml.slice(start, end);
+    if (insideRanges(start, tables) || skip(raw, start) || hasBlockQuoteIndent(raw)) continue;
+    // Citatna kontrola u retku ostaje netaknuta (RE-16), a odlomak oko nje je i dalje tijelo.
+    const p = withoutOffToggles(raw.replace(/<w:sdt\b[\s\S]*?<\/w:sdt>/g, ''));
+    if (/<w:(?:sectPr|outlineLvl|framePr)\b/.test(p) || /<w:jc\b[^>]*w:val="(?:center|right|end)"/.test(p)) continue;
+    const text = [...raw.matchAll(/<w:t\b[^>]*?>([^<]*)<\/w:t>/g)].map(m => m[1]).join('').trim();
     // Izričit stil osnovnog teksta ili numeracija daju dodatni dokaz za kraće retke.
     const list = /<w:pStyle\b[^>]*w:val="ListParagraph"|<w:numPr\b/.test(p);
     const bodyStyle = /<w:pStyle\b[^>]*w:val="(?:BodyText|Tijeloteksta)"/.test(p);
     const minimum = includeListText && (list || bodyStyle) ? 35 : 70;
-    if (text.length < minimum || /^(?:sadržaj\s+1|(?:slika|tablica|grafikon|prilog|figure|table)\s*\d|izvor\s*:|https?:)/i.test(text)) continue;
+    if (/^(?:sadržaj\s+1|(?:slika|tablica|grafikon|prilog|figure|table)\s*\d|izvor\s*:|https?:)/i.test(text)) continue;
     if (text === text.toUpperCase()) continue;
-    if (list) lists.push(range);
-    else ordinary.push(range);
+    const sentence = /[.!?;)"”“»]$/.test(text);
+    if (/<w:(?:pPrChange|rPrChange|del|ins|moveFrom|moveTo|drawing|pict|object|tab|pageBreakBefore|keepNext)\b|<m:oMath/.test(p) || !hasOnlyInlineFields(p)) {
+      if (text.length >= minimum && sentence && (!list || includeListText)) blocked.push(range);
+    } else if (text.length >= minimum) (list ? lists : ordinary).push(range);
+    // Kratak redak je tijelo samo kao rečenica: ručni naslovi su podebljani, numerirani ili bez točke.
+    else if (ordinary.length && !list && /[.!?]["”“»]?$/.test(text) && /\s\S+\s/.test(text) && !/^(?:\d+[.)]|_|note\b|napomena\b)/i.test(text)
+      && !/<w:b(?:\s*\/|\s+w:val="(?:1|true|on)")/.test(p)) short.push(range);
   }
-  if (lists.length < 3) return ordinary;
-  if (!ordinary.length) return lists;
-  return includeListText ? ordinary.concat(lists).sort((a, b) => a[0] - b[0]) : ordinary;
+  let ranges = ordinary;
+  if (lists.length >= 3) {
+    if (!ordinary.length) ranges = lists;
+    else if (includeListText) ranges = ordinary.concat(lists).sort((a, b) => a[0] - b[0]);
+  }
+  return { ranges, short, blocked };
 }
 
-export function protectedProseRun(run: string): boolean {
+export function protectedProseRun(source: string): boolean {
+  const run = withoutOffToggles(source);
   return !/<w:t\b/.test(run) || /<w:(?:rStyle|vertAlign|sym|vanish|footnoteReference|endnoteReference|rtl|position|fitText)\b/.test(run)
     || [...run.matchAll(/w:(?:ascii|hAnsi)="([^"]*)"/g)].some(m => SYMBOL_FONTS.has(m[1].toLowerCase()));
 }
