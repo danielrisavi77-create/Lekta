@@ -11,11 +11,13 @@ export interface PdfFont {
   vertical?: boolean;
 }
 export interface PdfStrukturniCvor { role?: string; type?: string; id?: string; children?: PdfStrukturniCvor[] }
+interface PdfObjekti { get(id: string, gotovo?: (o: unknown) => void): unknown; has(id: string): boolean }
 interface PdfStranica {
   getOperatorList(o: { annotationMode: number }): Promise<{ fnArray: number[]; argsArray: unknown[] }>;
   getViewport(o: { scale: number }): { width: number; height: number; transform: number[] };
   getStructTree(): Promise<PdfStrukturniCvor | null>;
-  commonObjs: { get(id: string): unknown; has(id: string): boolean };
+  commonObjs: PdfObjekti;
+  objs: PdfObjekti;
   cleanup(): void;
 }
 export interface PdfDokument {
