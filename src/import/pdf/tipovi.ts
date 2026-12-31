@@ -65,6 +65,8 @@ export class PdfUvozGreska extends Error {
 
 /** Pravokutnik u tockama, y raste prema dolje. */
 export interface Okvir { x0: number; y0: number; x1: number; y1: number }
+/** Bijela crta na papiru se ne vidi: sluzi prepoznavanju tablice, ali nije njezin rub. */
+export interface Crta extends Okvir { bijela?: true }
 
 /** Stranica s manje znakova nosi samo sliku (skeniran prilog), a s vise je velika slika podloga teksta. */
 export const NAJVISE_ZNAKOVA_UZ_SLIKU = 40;
@@ -102,7 +104,7 @@ export interface SirovaStranica {
   znakovi: Znak[];
   slike: SlikaStranice[];
   /** Vodoravne i okomite crte. */
-  crte: Okvir[];
+  crte: Crta[];
   /** Ostali crtezi (grafovi, dijagrami). */
   crtezi: Okvir[];
   /** Znakovi pisani okomito ili ukoso; ne ulaze u tekst. */
@@ -162,7 +164,11 @@ export interface Redak {
 /** Celija su njezini retci; spojena celija drzi ih u gornjem lijevom polju, a ostala njezina polja su prazna. */
 export type Celija = Redak[];
 export interface SpojCelija { r: number; c: number; sirina: number; visina: number }
+/** Rubovi celije kao zbroj; crta izmedju dviju celija dovoljna je na jednoj od njih. */
+export const RUB = { gore: 1, lijevo: 2, dolje: 4, desno: 8 } as const;
 export interface PdfTablica { okvir: Okvir; stupci: number[]; redovi: Celija[][]; spojevi: SpojCelija[];
+  /** Crte koje PDF stvarno ima, po redu i stupcu (`RUB`). */
+  rubovi: number[][];
   /** Broj redaka zaglavlja koji se ponavlja na svakoj stranici. */
   zaglavlje?: number;
 }

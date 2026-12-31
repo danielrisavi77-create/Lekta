@@ -3,7 +3,7 @@ import { jeCmTekst, mjereFonta, opisiFont, prepoznajProgram, velicina, type Font
 import { jeOznaka, oznaciPopise, type NizPopisa, type Oznaka, type Popis } from './popisi';
 import { bezOkvira, najcesce, sloziDijakritike, tekstRijeci, uOkviru, uRetke } from './retci';
 import { nadjiTablice, tekstCelije } from './tablice';
-import { NAJVISE_ZNAKOVA_UZ_SLIKU, prekoStranice, type Celija, type Okvir, type PdfMedij, type PdfProducer, type PdfSirovo, type PdfTablica, type Redak, type Rijec, type SlikaStranice, type SpojCelija } from './tipovi';
+import { NAJVISE_ZNAKOVA_UZ_SLIKU, prekoStranice, RUB, type Celija, type Okvir, type PdfMedij, type PdfProducer, type PdfSirovo, type PdfTablica, type Redak, type Rijec, type SlikaStranice, type SpojCelija } from './tipovi';
 
 export interface Dio {
   t: string;
@@ -35,7 +35,7 @@ interface Odlomak {
   popis?: Popis;
 }
 /** `redovi` i `dijelovi` su sadrzaj istih celija: cisti tekst i njegovo oblikovanje. */
-interface Tablica { vrsta: 't'; stupci: number[]; spojevi: SpojCelija[]; redovi: string[][]; dijelovi: Dio[][][]; zaglavlje: number; stranica: number }
+interface Tablica { vrsta: 't'; stupci: number[]; spojevi: SpojCelija[]; rubovi: number[][]; redovi: string[][]; dijelovi: Dio[][][]; zaglavlje: number; stranica: number }
 interface Slika {
   vrsta: 's'; w: number; h: number; stranica: number;
   /** Redni broj u `Rad.mediji`; bez njega ostaje prazan okvir. */
@@ -631,6 +631,18 @@ function istiStupci({ stupci: a, redovi: [ra] }: PdfTablica, { stupci: b, redovi
   return a.every((_x, i) => isti(i)) || (isti(0) && isti(a.length - 1) && ra.map(tekstCelije).join('|') === rb.map(tekstCelije).join('|'));
 }
 
+/**
+ * Crta na rubu stranice zatvara stranicu, ne red: tablica s tri crte ima je i ondje gdje se samo nastavlja. Ostaje
+ * u stupcu u kojem crte dijele i ostale redove, ili kad drugih redova za usporedbu nema.
+ */
+function crtaNaPrijelomu(t: PdfTablica, n: PdfTablica, zaglavlja: number, c: number): boolean {
+  const ima = ({ rubovi: b }: PdfTablica, r: number): boolean => ((b[r][c] & RUB.gore) | (b[r - 1][c] & RUB.dolje)) > 0;
+  const uzorak: boolean[] = [];
+  for (let r = Math.max(1, zaglavlja) + 1; r < t.rubovi.length; r++) uzorak.push(ima(t, r));
+  for (let r = zaglavlja + 1; r < n.rubovi.length; r++) uzorak.push(ima(n, r));
+  return uzorak.filter(Boolean).length * 2 >= uzorak.length;
+}
+
 /** Nastavak tablice na iducoj stranici: ponovljeno zaglavlje otpada, a red prelomljen preko stranice se sastavlja. */
 function nastaviTablicu(t: PdfTablica, n: PdfTablica): void {
   const tekst = (r: Celija[]): string => r.map(tekstCelije).join('|');
@@ -638,6 +650,13 @@ function nastaviTablicu(t: PdfTablica, n: PdfTablica): void {
   while (zaglavlja < Math.min(3, n.redovi.length, t.redovi.length) && tekst(n.redovi[zaglavlja]) === tekst(t.redovi[zaglavlja])) zaglavlja++;
   if (zaglavlja) t.zaglavlje = zaglavlja;
   const novi = n.redovi.slice(zaglavlja);
+  const rubovi = n.rubovi.slice(zaglavlja).map((r) => [...r]);
+  const zadnji = t.rubovi[t.rubovi.length - 1];
+  if (rubovi.length) zadnji.forEach((_b, c) => {
+    if (crtaNaPrijelomu(t, n, zaglavlja, c)) return;
+    zadnji[c] &= ~RUB.dolje;
+    rubovi[0][c] &= ~RUB.gore;
+  });
   const spojevi = n.spojevi.filter((q) => q.r >= zaglavlja).map((q) => ({ ...q, r: q.r - zaglavlja }));
   const [a, b] = [t.redovi[t.redovi.length - 1], novi[0]];
   if (b && !spojevi.some((q) => q.r === 0) && !t.spojevi.some((q) => q.r + q.visina === t.redovi.length) && b.every((c, i) => !c.length || a[i].length)) {
@@ -647,11 +666,13 @@ function nastaviTablicu(t: PdfTablica, n: PdfTablica): void {
     if (nastavlja || (!b[0].length && ostali.length > 0 && ostali.every((r) => r[0].length))) {
       b.forEach((c, i) => a[i].push(...c));
       novi.shift();
+      rubovi.shift()?.forEach((q, c) => { zadnji[c] = (zadnji[c] & ~RUB.dolje) | (q & ~RUB.gore); });
       spojevi.forEach((q) => { q.r--; });
     }
   }
   t.spojevi.push(...spojevi.map((q) => ({ ...q, r: q.r + t.redovi.length })));
   t.redovi.push(...novi);
+  t.rubovi.push(...rubovi);
 }
 
 function sloziElemente(stranice: Str[], fusnote: Rad['fusnote'], g: Geometrija): { elementi: Element[]; razmaciFusnota: number[] } {
@@ -819,10 +840,10 @@ function sloziElemente(stranice: Str[], fusnote: Rad['fusnote'], g: Geometrija):
   const elementi = out.map((e): Element => {
     if ('vrsta' in e && e.vrsta === 's') return e;
     if ('vrsta' in e) {
-      const { stupci, spojevi } = e.tablica;
+      const { stupci, spojevi, rubovi } = e.tablica;
       const odmak = Math.max(0, Math.min(...e.tablica.redovi.flatMap((r) => r.flatMap((c, k) => c.map((q) => q.x0 - stupci[k])))));
       const dijelovi = e.tablica.redovi.map((r, i) => r.map((c, k) => dijeloviCelije(c, stupci[k + (spojevi.find((q) => q.r === i && q.c === k)?.sirina ?? 1)] - stupci[k] - 2 * odmak, g)));
-      return { vrsta: 't', stupci, spojevi, zaglavlje: e.tablica.zaglavlje ?? 0, dijelovi, redovi: dijelovi.map((r) => r.map((c) => c.map((d) => d.t).join(''))), stranica: e.stranica };
+      return { vrsta: 't', stupci, spojevi, rubovi, zaglavlje: e.tablica.zaglavlje ?? 0, dijelovi, redovi: dijelovi.map((r) => r.map((c) => c.map((d) => d.t).join(''))), stranica: e.stranica };
     }
     const zadnja = e.retci[e.retci.length - 1];
     let dijelovi = uDijelove(spojiAdrese(e.retci, g.R), g, e.toc ? undefined : (w) => oznake.get(w));

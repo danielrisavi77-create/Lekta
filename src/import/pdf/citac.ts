@@ -22,7 +22,7 @@ interface Stanje {
   m: M; font: number; vel: number; matrica: number; razmakZnaka: number; razmakRijeci: number; sirenje: number;
   prored: number; pomak: number; nacin: number;
   /** Pravokutnik koji obuhvaca put izrezivanja; null kad izrezivanja nema. */
-  izrez: Okvir | null; boja: string;
+  izrez: Okvir | null; boja: string; bojaPoteza: string;
 }
 
 const presjek = (a: Okvir | null, b: Okvir): Okvir =>
@@ -136,7 +136,7 @@ async function citajStranice(
       };
       let s: Stanje = {
         m: [...pogled.transform] as M, font: -1, vel: 0, matrica: 0.001, razmakZnaka: 0, razmakRijeci: 0, sirenje: 1, prored: 0, pomak: 0, nacin: 0,
-        izrez: null, boja: '#000000',
+        izrez: null, boja: '#000000', bojaPoteza: '#000000',
       };
       const slike: NaStranici[] = [];
       let ceka = false;
@@ -224,8 +224,9 @@ async function citajStranice(
           }
           case OPS.clip: case OPS.eoClip: ceka = true; break;
           case OPS.setFillRGBColor: if (/^#[\da-f]{6}$/i.test(String(a?.[0]))) s.boja = String(a?.[0]); break;
+          case OPS.setStrokeRGBColor: s.bojaPoteza = String(a?.[0]); break;
           case OPS.constructPath: {
-            dodajPut(str, s.m, a, OPS);
+            dodajPut(str, s, a, OPS);
             // Izrezivanje vrijedi za put koji slijedi iza naredbe.
             const b = ceka ? pravokutnik(s.m, a?.[2]) : null;
             if (b) s.izrez = presjek(s.izrez, b);
@@ -258,10 +259,11 @@ async function citajStranice(
 }
 
 /** Put razlozen na crte (granice tablica, crta iznad fusnota) i ostale crteze. */
-function dodajPut(str: SirovaStranica, m: M, a: unknown[] | null, OPS: Record<string, number>): void {
+function dodajPut(str: SirovaStranica, { m, boja, bojaPoteza }: Stanje, a: unknown[] | null, OPS: Record<string, number>): void {
   const crtanje = Number(a?.[0]);
   const rub = [OPS.stroke, OPS.closeStroke, OPS.fillStroke, OPS.eoFillStroke, OPS.closeFillStroke, OPS.closeEOFillStroke].includes(crtanje);
   if (!rub && crtanje !== OPS.fill && crtanje !== OPS.eoFill) return;
+  const bijela = /^#f[a-f]f[a-f]f[a-f]$/i.test(rub ? bojaPoteza : boja) ? { bijela: true as const } : {};
   const put = (a?.[1] as (ArrayLike<number> | null)[] | null)?.[0];
   const duljina = put ? (put.length ?? Object.keys(put).length) : 0;
   if (!put || !duljina) return;
@@ -285,12 +287,12 @@ function dodajPut(str: SirovaStranica, m: M, a: unknown[] | null, OPS: Record<st
     const h = o.y1 - o.y0;
     const tanko = Math.min(w, h);
     const dugo = Math.max(w, h);
-    if (tanko < 3 && dugo >= 2.5 && dugo > 3 * tanko) str.crte.push(o);
+    if (tanko < 3 && dugo >= 2.5 && dugo > 3 * tanko) str.crte.push({ ...o, ...bijela });
     else if (dugo < 3) continue;
     else if (rub && !krivulja && t.every((p, i) => i === 0 || Math.abs(p[0] - t[i - 1][0]) < 0.5 || Math.abs(p[1] - t[i - 1][1]) < 0.5)) {
       for (let i = 1; i < t.length; i++) {
         const e = { x0: Math.min(t[i][0], t[i - 1][0]), y0: Math.min(t[i][1], t[i - 1][1]), x1: Math.max(t[i][0], t[i - 1][0]), y1: Math.max(t[i][1], t[i - 1][1]) };
-        if (e.x1 - e.x0 >= 3 || e.y1 - e.y0 >= 3) str.crte.push(e);
+        if (e.x1 - e.x0 >= 3 || e.y1 - e.y0 >= 3) str.crte.push({ ...e, ...bijela });
       }
     } else if (w < str.w * 0.95 || h < str.h * 0.95) str.crtezi.push(o);
   }

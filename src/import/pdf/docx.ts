@@ -2,6 +2,7 @@
 import { writeZip } from '../../repair/zip-codec';
 import type { NizPopisa, Popis } from './popisi';
 import type { Dio, Element, Odsjecak, Rad } from './raspored';
+import { RUB, type SpojCelija } from './tipovi';
 
 const W = 'xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"';
 const GLAVA = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>';
@@ -44,15 +45,28 @@ function uvlakaPopisa({ id, razina, oznaka: o }: Popis): string {
 const popisXml = (n: NizPopisa): string => `<w:abstractNum w:abstractNumId="${n.id}"><w:multiLevelType w:val="hybridMultilevel"/><w:lvl w:ilvl="${n.razina}"><w:start w:val="${n.pocetak}"/><w:numFmt w:val="${n.oblik}"/>`
   + `<w:lvlText w:val="${xml(n.tekst).replace('%', `%${n.razina + 1}`)}"/><w:lvlJc w:val="left"/>${n.bold ? '<w:rPr><w:b/></w:rPr>' : ''}</w:lvl></w:abstractNum>`;
 
-function tablica({ redovi, dijelovi, stupci, spojevi, zaglavlje }: Extract<Element, { vrsta: 't' }>, osnova: { font: string; vel: number }): string {
+function tablica({ redovi, dijelovi, stupci, spojevi, rubovi, zaglavlje }: Extract<Element, { vrsta: 't' }>, osnova: { font: string; vel: number }): string {
   const n = Math.max(...redovi.map((r) => r.length));
   const ukupno = stupci[stupci.length - 1] - stupci[0];
   const sirine = Array.from({ length: n }, (_v, c) => Math.max(200, Math.round((stupci.length === n + 1 ? (stupci[c + 1] - stupci[c]) / ukupno : 1 / n) * Math.min(9000, pt(ukupno)))));
+  const niz = (od: number, koliko: number): number[] => Array.from({ length: koliko }, (_v, i) => od + i);
+  const ima = (r: number, c: number, rub: number): boolean => ((rubovi[r]?.[c] ?? 0) & rub) > 0;
+  /** Spojena celija u svakom svojem redu nosi rubove cijelog podrucja, kao sto ih pise i Word. */
+  const crte = ({ r, c, sirina, visina }: SpojCelija): string => {
+    const [retci, polja] = [niz(r, visina), niz(c, sirina)];
+    const rub = [
+      ['top', polja.every((k) => ima(r, k, RUB.gore) || ima(r - 1, k, RUB.dolje))],
+      ['left', retci.every((i) => ima(i, c, RUB.lijevo) || ima(i, c - 1, RUB.desno))],
+      ['bottom', polja.every((k) => ima(r + visina - 1, k, RUB.dolje) || ima(r + visina, k, RUB.gore))],
+      ['right', retci.every((i) => ima(i, c + sirina - 1, RUB.desno) || ima(i, c + sirina, RUB.lijevo))],
+    ].filter(([, x]) => x).map(([ime]) => `<w:${ime} w:val="single" w:sz="4" w:space="0" w:color="auto"/>`).join('');
+    return rub && `<w:tcBorders>${rub}</w:tcBorders>`;
+  };
   const celija = (r: number, c: number): string => {
     const s = spojevi.find((q) => r >= q.r && r < q.r + q.visina && c >= q.c && c < q.c + q.sirina);
     if (s && c > s.c) return '';
     const w = sirine.slice(c, c + (s?.sirina ?? 1)).reduce((a, x) => a + x, 0);
-    return `<w:tc><w:tcPr><w:tcW w:w="${w}" w:type="dxa"/>${s && s.sirina > 1 ? `<w:gridSpan w:val="${s.sirina}"/>` : ''}${s && s.visina > 1 ? `<w:vMerge${r === s.r ? ' w:val="restart"' : ''}/>` : ''}</w:tcPr>`
+    return `<w:tc><w:tcPr><w:tcW w:w="${w}" w:type="dxa"/>${s && s.sirina > 1 ? `<w:gridSpan w:val="${s.sirina}"/>` : ''}${s && s.visina > 1 ? `<w:vMerge${r === s.r ? ' w:val="restart"' : ''}/>` : ''}${crte(s ?? { r, c, sirina: 1, visina: 1 })}</w:tcPr>`
       + `<w:p><w:pPr></w:pPr>${(dijelovi[r][c] ?? []).map((d) => run(d, osnova)).join('')}</w:p></w:tc>`;
   };
   return `<w:tbl><w:tblPr><w:tblStyle w:val="TableGrid"/><w:tblW w:w="0" w:type="auto"/></w:tblPr><w:tblGrid>${sirine.map((x) => `<w:gridCol w:w="${x}"/>`).join('')}</w:tblGrid>`
