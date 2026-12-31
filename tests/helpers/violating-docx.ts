@@ -376,13 +376,14 @@ export async function buildViolatingDocx(
        * Prva izvedba je zrcalila samo trecu, pa je naslov sa stilom `Heading1` koji je dug ili
        * zavrsava tockom analiza brojala kao postojeci, a generator kao nedostajuci.
        */
+      const textOf = (item: unknown) => String((item as { text?: unknown }).text ?? '');
       const headingTexts = paragraphs
         .filter((item) => isHeadingParagraph({
-          text: String((item as { text?: unknown }).text ?? ''),
+          text: textOf(item),
           styleId: (item as { styleId?: string }).styleId,
         }))
-        .map((item) => String((item as { text?: unknown }).text ?? ''));
-      if (missingRequiredSectionLabels(headingTexts, required, sectionRules).length) violated.push('required-section');
+        .map(textOf);
+      if (missingRequiredSectionLabels(headingTexts, required, sectionRules, paragraphs.map(textOf)).length) violated.push('required-section');
     }
 
     /**

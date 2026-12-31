@@ -112,7 +112,7 @@ describe('mutacija: zona plutajucih okvira', () => {
 
   it('brisanje praznih odlomaka bez zone preklapa okvire', async () => {
     expect(await floating(CLEANUP, (s) => once(s, CLEANUP_ZONE, ''))).toEqual([
-      'dva VML okvira na zasebnim stranicama: obrisano 12 odlomaka u zoni okvira',
+      'dva VML okvira na zasebnim stranicama: obrisano 7 odlomaka u zoni okvira',
       'DrawingML sidro vezano uz odlomak: obrisano 4 odlomaka u zoni okvira',
     ]);
   }, 60_000);
@@ -133,7 +133,7 @@ describe('mutacija: zona plutajucih okvira', () => {
 
   it('VML okvir sa position:absolute vise nije plutajuci', async () => {
     expect(await floating(ZONE, (s) => once(s, VML_ABSOLUTE, '  return false;'))).toEqual([
-      'dva VML okvira na zasebnim stranicama: obrisano 12 odlomaka u zoni okvira',
+      'dva VML okvira na zasebnim stranicama: obrisano 7 odlomaka u zoni okvira',
       'dva VML okvira na zasebnim stranicama: prored promijenjen praznim odlomcima [4,5,6,7,8,9,11,12,13,14,16,17,18,19,20,21]',
     ]);
   }, 60_000);

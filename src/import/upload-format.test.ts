@@ -40,7 +40,7 @@ describe('priprema rada', () => {
     const [part, json] = (await out.text()).split('|');
     expect(out.name).toBe('rad (iz PDF-a).docx');
     expect(part).toBe(IMPORT_SOURCE_PART);
-    expect(parseImportSource(json)).toEqual({ version: 1, kind: 'pdf', producer: 'latex', pages: 9, unmeasurable: ['heading.styles'], warnings: [] });
+    expect(parseImportSource(json)).toEqual({ version: 1, kind: 'pdf', producer: 'latex', pages: 9, unmeasurable: ['heading.styles'], warnings: [], downloadable: true });
   });
 
   it('nepodrzana vrsta i neucitan pretvarac imaju poruku za studenta, a poruka pretvaraca prolazi', async () => {

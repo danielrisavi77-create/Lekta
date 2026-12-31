@@ -5,7 +5,7 @@
  * biljezi doslovno: indeks odlomka, normalizirani sidreni tekst i polozaj. Audit placenog
  * popravka (2026-12-09) nasao je sidro na stavci rucnog sadrzaja ("1 uvod 3", "1 uvod 1"):
  * naslov bi se umetnuo u sadrzaj umjesto ispred stvarnog uvoda. Nakon popravka sidro je stvarni
- * naslov uvoda (odlomak 48 odnosno 6), polozaj ispred njega.
+ * naslov uvoda (odlomak 6 u `manual-toc`), polozaj ispred njega.
  */
 import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
@@ -29,7 +29,16 @@ describe('golden: sidro obveznog dijela uz rucni sadrzaj', () => {
   it('fpzg--final--prijediplomski--neuredan', async () => {
     expect(await sidra('tests/fixtures/docx-authored/fpzg--final--prijediplomski--neuredan.docx', 'fpzg-novinarstvo-zavrsni-tekst')).toEqual([
       { kind: 'abstract', present: false, confidence: 'low', anchor: null },
-      { kind: 'keywords-en', present: false, confidence: 'medium', anchor: { paragraphIndex: 48, anchorText: '1 uvod', position: 'before' } },
+      // Do 2026-12-31 nudilo se umetanje, iako fixture ima "Ključne riječi: ..." i "Keywords: ..." u istom retku.
+      { kind: 'keywords-en', present: true, confidence: 'high', anchor: null },
+    ]);
+  }, 60_000);
+
+  // Jedini `authored` rad kojem kljucne rijeci stvarno nedostaju; bez te ponude `repair-net` nema sto umetnuti.
+  it('fpzg--final--prijediplomski--bez-kljucnih', async () => {
+    expect(await sidra('tests/fixtures/docx-authored/fpzg--final--prijediplomski--bez-kljucnih.docx', 'fpzg-novinarstvo-zavrsni-tekst')).toEqual([
+      { kind: 'abstract', present: false, confidence: 'low', anchor: null },
+      { kind: 'keywords-en', present: false, confidence: 'medium', anchor: { paragraphIndex: 23, anchorText: '1 uvod', position: 'before' } },
     ]);
   }, 60_000);
 
