@@ -5,7 +5,7 @@ export type CheckId = string;
 export type PdfProducer = 'latex' | 'word' | 'libreoffice' | 'drugo';
 
 export interface PdfImport {
-  /** Interni ulaz analize. Ne nudi se korisniku i ne ide na popravak. */
+  /** Ulaz analize i verzija za preuzimanje. Ne ide na popravak. */
   docxBytes: Uint8Array;
   producer: PdfProducer;
   /** Provjere koje iz ovog PDF-a nemaju smisla; razlozi su u `nemjerljivo.ts`. */

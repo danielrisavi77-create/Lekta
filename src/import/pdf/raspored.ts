@@ -62,6 +62,9 @@ const POPIS_TOCAKA = /(?:\.\s?){4,}|…{2,}|_{4,}|(?:·\s?){4,}/;
 const BROJ_STRANICE = /^(?:[-\u2013|]\s*)?(?:str(?:anica|\.)?\s*)?(\d{1,4}|[ivxlc]{1,7}|[IVXLC]{1,7})(?:\s*(?:\/|od)\s*\d{1,4})?\.?(?:\s*[-\u2013|])?$/;
 const NATPIS = /^(?:Tablica|Tabela|Slika|Grafikon|Graf|Shema|Table|Figure|Izvor|Source)\b/;
 const NATUKNICA = /^(?:[•●○◦▪■□‣⁃*➢✓·]|[-\u2013\u2014](?=\s)|o(?=\s+\p{Lu})|\p{Ll}\)|\d{1,2}\))\s*/u;
+/** "18)" ili "b)" na pocetku retka: oznaka stavke, ali i kraj navoda koji je otvoren u prethodnom retku. */
+const OZNAKA_SA_ZAGRADOM = /^(?:\p{Ll}|\d{1,2})\)/u;
+const ZAVRSENA = /[.!?:]\W*$/;
 const ZNANI = /^(?:\d+\.?\s*)?(?:uvod|zaključak|zaključci|zaključna razmatranja|literatura|popis (?:literature|slika|tablica|grafikona|priloga|kratica|oznaka|izvora)[^.]{0,30}|izvori|izvori i literatura|sadržaj|sažetak|summary|abstract|bibliografija|references|bibliography|contents|introduction|conclusion|predgovor|zahvala|prilozi|prilog|dodatak|životopis|kratice)\W*$/i;
 const LITERATURA = /^(?:[\dIVX]+\.?\s*)?(?:popis )?(?:literatur[ae]|bibliografija|izvori|references|bibliography|izvori i literatura|literatura i izvori|korištena literatura)\W*$/i;
 const IZA_LITERATURE = /^(?:[\dIVX]+\.?\s*)?(?:prilo|popis (?:slika|tablica|grafikona|priloga)|životopis|dodatak|dodaci|sažetak|summary|abstract)/i;
@@ -72,6 +75,19 @@ const POCETAK = /^(?:\d+\.?\s*)?(?:uvod|sažetak|sadržaj|abstract|summary|predg
 
 /** Dubina decimalnog broja na pocetku ("2.1" je 2, dodatak "A.1" takodjer); 0 kad broja nema. */
 const dubina = (t: string): number => /^((?:\d+|[A-Z](?=\.\d))(?:\.\d+)*)\.?\s+\S/.exec(t)?.[1].split('.').length ?? 0;
+
+/** Je li na kraju teksta zagrada jos otvorena. Oznake stavki ("a)") zatvaraju bez otvaranja, a zaboravljena zagrada ne vrijedi dovijeka. */
+function otvorenaZagrada(t: string): boolean {
+  let dubinaZagrade = 0;
+  for (const c of t.slice(-300)) {
+    if (c === '(') dubinaZagrade++;
+    else if (c === ')') dubinaZagrade = Math.max(0, dubinaZagrade - 1);
+  }
+  return dubinaZagrade > 0;
+}
+/** Pocinje li redak stavku popisa. "(Autor, 2010:" pa "18)" je nastavak navoda, ne osamnaesta stavka. */
+const pocinjeStavku = (t: string, prije: readonly Redak[]): boolean =>
+  NATUKNICA.test(t) && !(OZNAKA_SA_ZAGRADOM.test(t) && otvorenaZagrada(prije.map((r) => r.t).join(' ')));
 
 const kljuc = (t: string): string => t.toLowerCase().replace(/[^\p{L}\d]+/gu, '');
 const medijan = (xs: number[]): number => { const s = [...xs].sort((a, b) => a - b); return s[Math.floor(s.length / 2)] ?? 0; };
@@ -252,8 +268,13 @@ function makniZaglavlja(stranice: Str[], sirina: number): Pick<Rad, 'polozajBroj
     if (/^\d{1,4}$/.test(r.r[0].t) && r.r[1].x0 - r.r[0].x1 > 2 * r.s) return r.r[0].t;
     return /^\d{1,4}$/.test(r.r[n - 1].t) && r.r[n - 1].x0 - r.r[n - 2].x1 > 2 * r.s ? r.r[n - 1].t : undefined;
   };
-  // Crta ispod prvog retka preko cijelog teksta (LaTeXov fancyhdr, Wordov obrub zaglavlja).
-  const nadCrtom = (x: Str, r: Redak): boolean => r === x.retci[0] && x.crte.some((c) => c.x1 - c.x0 > 0.6 * x.w && c.y0 > r.y && c.y0 - r.y < 1.3 * r.s);
+  // Crta tablice nije crta zaglavlja, ni kad tablica nije prepoznata: tada se okomite crte nastavljaju ispod nje.
+  const crtaTablice = (x: Str, c: Okvir): boolean => x.tablice.some((t) => c.y0 > t.okvir.y0 - 4 && c.y1 < t.okvir.y1 + 4)
+    || x.crte.some((o) => o.x1 - o.x0 < 3 && o.y0 < c.y0 + 4 && o.y1 > c.y0 + 5 && o.x0 > c.x0 - 4 && o.x1 < c.x1 + 4);
+  // Crta ispod prvog retka preko cijelog teksta (LaTeXov fancyhdr, Wordov obrub zaglavlja). Natpis pripada tablici ispod,
+  // a crta tik uz osnovicu podcrtava sam redak (poveznica).
+  const nadCrtom = (x: Str, r: Redak): boolean => r === x.retci[0] && !NATPIS.test(r.t)
+    && x.crte.some((c) => c.x1 - c.x0 > 0.6 * x.w && c.y0 - r.y > 0.2 * r.s && c.y0 - r.y < 1.3 * r.s && !crtaTablice(x, c));
   const arapski = stranice.flatMap((x) => rubni(x).flatMap((r) => { const b = brojRetka(r); return b && /^\d+$/.test(b) ? [Number(b) - x.p] : []; }));
   const potpora = Math.min(3, stranice.length);
   const prati = (b: string, p: number): boolean => !/^\d+$/.test(b) || arapski.filter((d) => d === Number(b) - p).length >= potpora;
@@ -346,6 +367,11 @@ interface Geometrija extends Slaganje { L: number; R: number; korak: number; pdf
 
 /** Spoj dvaju redaka: '' kad se rijec ili poveznica nastavlja, inace razmak. `bezCrtice` brise crticu. */
 export function spojRedaka(a: string, b: string, o: Pick<Slaganje, 'rijecnik' | 'dijeli'>): { razmak: boolean; bezCrtice: boolean } {
+  // Adresa ide prva: crtica na kraju retka u njoj je dio adrese, ne rastavljena rijec.
+  const zadnja = /\S+$/.exec(a)?.[0] ?? '';
+  const prva = /^\S+/.exec(b)?.[0] ?? '';
+  if (/^\(?(?:https?:\/\/|www\.|doi:|10\.\d{4})\S*$/i.test(zadnja) && !/^(?:\(|\[|Pristup|Preuzeto|Accessed)/i.test(prva)
+    && (/[/\-_.=&?%#]$/.test(zadnja) || /[/=_%&?#]/.test(prva) || /^[a-z\d-]+\.(?:html?|pdf|php|aspx?)/i.test(prva))) return { razmak: false, bezCrtice: false };
   const lijevo = /(\p{L}+)-$/u.exec(a)?.[1];
   const desno = /^(\p{Ll}+)/u.exec(b)?.[1];
   if (lijevo && desno) {
@@ -354,10 +380,10 @@ export function spojRedaka(a: string, b: string, o: Pick<Slaganje, 'rijecnik' | 
     if (o.rijecnik.has(`${lijevo}-${desno}`.toLowerCase())) return { razmak: false, bezCrtice: false };
     return { razmak: false, bezCrtice: o.dijeli };
   }
-  const zadnja = /\S+$/.exec(a)?.[0] ?? '';
-  const prva = /^\S+/.exec(b)?.[0] ?? '';
-  if (/^\(?(?:https?:\/\/|www\.|doi:|10\.\d{4})\S*$/i.test(zadnja) && !/^(?:\(|\[|Pristup|Preuzeto|Accessed)/i.test(prva)
-    && (/[/\-_.=&?%#]$/.test(zadnja) || /[/=_%&?#]/.test(prva) || /^[a-z\d-]+\.(?:html?|pdf|php|aspx?)/i.test(prva))) return { razmak: false, bezCrtice: false };
+  // "COVID-" pa "19", "1947.-" pa "1991.", "1980-" pa "ih": crtica pripada rijeci. Crtica iza razmaka je stanka
+  // u recenici, a "10-" ispred veznika ("10- do 20-godisnji") ispusten je drugi dio slozenice.
+  if ((/[\p{L}\d][-\u2013]$/u.test(a) && /^[\p{Lu}\d]/u.test(b)) || (/\d\.[-\u2013]$/.test(a) && /^\d/.test(b))
+    || (/\d-$/.test(a) && /^\p{Ll}/u.test(b) && !/^(?:i|ili|do|te|a|odnosno|and|or|to)(?!\p{L})/u.test(b))) return { razmak: false, bezCrtice: false };
   return { razmak: true, bezCrtice: false };
 }
 
@@ -443,7 +469,7 @@ function izdvojiFusnote(x: Str, g: Geometrija, iduci: string): { broj: string; r
   return out;
 }
 
-interface Skupina { retci: Redak[]; toc: boolean; bold: boolean; sred: boolean; vel: number; p: number; nova: boolean; lit: boolean; formula: boolean; visi: boolean }
+interface Skupina { retci: Redak[]; toc: boolean; bold: boolean; sred: boolean; vel: number; p: number; nova: boolean; lit: boolean; formula: boolean; visi: boolean; kraj: number }
 
 /** Redak izdvojene formule ili njezin dio (razlomak, korijen): ima znakove za matematiku, a nema rijeci. */
 const jeFormula = (r: Redak, fontovi: readonly Font[]): boolean =>
@@ -534,19 +560,25 @@ function sloziElemente(stranice: Str[], fusnote: Rad['fusnote'], g: Geometrija):
         const granica = 1.3 * Math.max(Math.abs(o.s - g.vel) < 0.6 ? g.korak : 0, o.s > g.vel + 0.6 ? 1.2 * o.s * Math.max(1, g.korak / (1.15 * g.pdfVel)) : 0, Math.min(g.korak, 1.8 * o.s));
         const rubR = rubovi.some((e) => Math.abs(pz.x1 - e) < 1) ? pz.x1 : o.s < g.vel - 0.9 ? Math.max(pz.x1, g.R - 40) : g.R;
         const stane = (sred && pr.sred ? rubR - g.L - (pz.x1 - pz.x0) : rubR - pz.x1) > o.r[0].x1 - o.r[0].x0 + 0.3 * o.s + 4;
-        sam = toc || pr.toc || o.y - pz.y > granica || Math.abs(o.s - pr.vel) > 0.6 || bold !== pr.bold || o.h !== pz.h
+        const recenicaGotova = !sred && !pr.sred && ZAVRSENA.test(pz.t) && !/^\p{Ll}/u.test(cist);
+        // U obostrano poravnatom odlomku samo zadnji redak ne doseze rub, pa iza njega pocinje novi i kad prva rijec ne bi stala.
+        const ostaliDoRuba = pr.retci.length > 1 ? pr.retci.slice(0, -1).every((r) => r.x1 > g.R - 2.5) : Math.abs(o.s - g.vel) < 0.6 && pz.x1 - pz.x0 > 0.6 * (g.R - g.L);
+        const krajProze = recenicaGotova && g.obostrano && !lit && Math.abs(pz.x0 - g.L) < 40 && pz.x1 < g.R - 2.5 && ostaliDoRuba;
+        // Zadnji redak pun do ruba: kraj odlomka odaje samo razmak veci od koraka redaka.
+        const razmaknut = recenicaGotova && Math.abs(o.s - g.vel) < 0.6 && o.y - pz.y > 1.15 * g.korak;
+        sam = krajProze || razmaknut || toc || pr.toc || o.y - pz.y > granica || Math.abs(o.s - pr.vel) > 0.6 || bold !== pr.bold || o.h !== pz.h
           || (sred !== pr.sred && !(pr.retci.length > 1 && !pr.sred))
           || (stane && (!sred || pr.sred))
           || (!sred && o.x0 > g.L + 8 && pz.x0 < g.L + 4)
           || (!sred && pr.retci.length > 1 && pz.x0 > g.L + 8 && o.x0 < pz.x0 - 8)
-          || NATUKNICA.test(cist)
+          || pocinjeStavku(cist, pr.retci)
           || (NATPIS.test(cist) && pz.x1 < g.R - 15) || (/^(?:Slika|Tablica|Grafikon|Izvor|Table|Figure)\s*(?:\d[\d.]*\s*[.:]|:)/.test(cist) && !/^[(]?(?:slik|tabl|graf)/i.test(pz.r[pz.r.length - 1].t))
           || (/^\d+(?:\.\d+)*\.?\s+\p{Lu}/u.test(cist) && (stane || o.x0 < pz.x0 - 4));
         // Naslov u vise redaka: isti izgled, obican razmak, drugi redak nema broj.
         if (sam && !toc && !pr.toc && x.p > 0 && bold === pr.bold && o.h === pz.h && Math.abs(o.s - pr.vel) < 0.6 && (bold || o.s > g.vel + 0.6) && o.y - pz.y <= granica && pr.retci.length < 4
           && dubina(pr.retci[0].t) > 0 && !dubina(cist) && !NATUKNICA.test(cist) && !NATPIS.test(cist) && (/^\p{Ll}/u.test(cist) || pz.x1 - pz.x0 > 0.6 * (g.R - g.L))) sam = false;
         if (formula || pr.formula) sam = !(formula && pr.formula && o.y - pz.y < 3 * g.korak);
-        if (pr.visi && !stane && !sred && o.x0 > g.L - 2 && !NATUKNICA.test(cist) && o.y - pz.y <= granica && bold === pr.bold) sam = false; // natuknica i njezin nastavak
+        if (pr.visi && !stane && !sred && o.x0 > g.L - 2 && !pocinjeStavku(cist, pr.retci) && o.y - pz.y <= granica && bold === pr.bold) sam = false; // natuknica i njezin nastavak
       }
       if (LITERATURA.test(cist) && !toc) lit = true;
       else if (lit && (bold || o.s > g.vel + 0.6 || o.h > 0) && IZA_LITERATURE.test(cist)) lit = false;
@@ -565,7 +597,7 @@ function sloziElemente(stranice: Str[], fusnote: Rad['fusnote'], g: Geometrija):
       if (sam) {
         // Stavka sadrzaja u dva retka: prvi redak nema broj stranice.
         const zadnji = out[out.length - 1];
-        pre = { retci: [o], toc, bold, sred, vel: o.s, p: x.p, nova, lit: lit && !naslovLit, formula, visi: NATUKNICA.test(cist) };
+        pre = { retci: [o], toc, bold, sred, vel: o.s, p: x.p, nova, lit: lit && !naslovLit, formula, visi: NATUKNICA.test(cist), kraj: x.p };
         const nastavakStavke = toc && zonaSadrzaja && pr && zadnji === pr && !pr.toc && pz && pr.retci.length === 1 && o.y - pz.y < 1.3 * g.korak && !/^\d/.test(cist) && /^\d+(?:\.\d+)*\.?\s/.test(pr.retci[0].t);
         if (nastavakStavke && pr) { pr.retci.push(o); pr.toc = true; pre = pr; } else out.push(pre);
         nova = false;
@@ -576,13 +608,16 @@ function sloziElemente(stranice: Str[], fusnote: Rad['fusnote'], g: Geometrija):
     const granicaStr = out.findIndex((e) => ('vrsta' in e ? e.stranica : e.p) === x.p);
     const a = out[granicaStr - 1];
     const b = out[granicaStr];
-    if (x.p > 1 && a && b && !('vrsta' in a) && !('vrsta' in b) && !a.toc && !b.toc && a.bold === b.bold && Math.abs(a.vel - b.vel) < 0.6 && !b.nova && a.p === x.p - 1) {
+    if (x.p > 1 && a && b && !('vrsta' in a) && !('vrsta' in b) && !a.toc && !b.toc && a.bold === b.bold && Math.abs(a.vel - b.vel) < 0.6 && !b.nova && a.kraj === x.p - 1) {
       const ta = a.retci[a.retci.length - 1];
       const tb = b.retci[0];
       const pun = g.R - ta.x1 < tb.r[0].x1 - tb.r[0].x0 + 0.3 * tb.s + 4;
       const uvucen = tb.x0 > g.L + 8;
-      if (pun && !NATUKNICA.test(tb.t) && !NATPIS.test(tb.t) && (a.lit ? uvucen || !/[.!?:]\W*$/.test(ta.t) : (!uvucen || a.visi) && (/^\p{Ll}/u.test(tb.t) || !/[.!?:]\W*$/.test(ta.t)))) {
+      // Redak razvucen tocno do ruba nije zadnji u odlomku ni kad zavrsava tockom.
+      const doRuba = g.obostrano && Math.abs(ta.x1 - g.R) < 0.6;
+      if (pun && !pocinjeStavku(tb.t, a.retci) && !NATPIS.test(tb.t) && (a.lit ? uvucen || !ZAVRSENA.test(ta.t) || /^(?:https?:|www\.|doi:)/i.test(tb.t) : (!uvucen || a.visi) && (/^\p{Ll}/u.test(tb.t) || !ZAVRSENA.test(ta.t) || doRuba))) {
         a.retci.push(...b.retci);
+        a.kraj = b.kraj;
         out.splice(granicaStr, 1);
       }
     }
@@ -620,10 +655,11 @@ function nadjiOznake(out: readonly (Skupina | Tablica | Slika)[], poStranici: re
   for (const e of out) {
     if ('vrsta' in e || e.toc) continue;
     let pret = '';
+    // Odlomak preko prijeloma ima oznake i s iducih stranica.
+    const stranice = poStranici.slice(e.p, e.kraj + 1);
     for (const r of e.retci) for (const w of r.r) {
       const t = w.t.replace(/[.,;]$/, '');
-      // Odlomak preko prijeloma ima oznake i s iduce stranice.
-      const id = w.indeks && !fontovi[w.f].matematika ? poStranici[e.p]?.get(t) ?? (e.retci.length > 1 ? poStranici[e.p + 1]?.get(t) : undefined) : undefined;
+      const id = w.indeks && !fontovi[w.f].matematika ? stranice.map((m) => m.get(t)).find((q) => q !== undefined) : undefined;
       if (id !== undefined) {
         const ocjena = /\p{L}{3}["”“'’)\]]*[.,;:!?]*["”“'’)\]]*$|[.,;:!?)”“"]$/u.test(pret) ? 2 : 1;
         if (ocjena > (naj.get(id)?.ocjena ?? 0)) naj.set(id, { w, ocjena });
