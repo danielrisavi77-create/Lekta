@@ -222,7 +222,7 @@ function extractReferences(paragraphs: any,lang: any){
   // Brojevi na zasebnim završnim recima nakon potpunog broja glasila
   // ne pripadaju popisu brojeva izdanja (ne diraj prijelom usred popisa).
   if(current && /Narodne novine,?(?: br\.)? \d+\/\d{2}/iu.test(current.text) &&
-     /\d+\/\d{2,4}\.$/u.test(current.text) && /^\d{1,3}$/u.test(t) &&
+     /\d\/\d{2,4}\.$/u.test(current.text) && /^\d{1,3}$/u.test(t) &&
      paragraphs.length-i<=3 && paragraphs.slice(i).every((p:any)=>/^\d{1,3}$/u.test(p.text.trim()))) break;
   // Urednička napomena mora prethoditi stvarnoj bibliografskoj jedinici.
   if(!entries.length && (/^\[(?:Bibliografski podaci provjereni\.|Provjerena jezgra,|FORMAT:\s+uskladi\b)[^\]]+\]$/iu.test(t)

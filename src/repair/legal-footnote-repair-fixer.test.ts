@@ -101,7 +101,7 @@ describe('više ručnih oznaka u istom odlomku', () => {
       '<w:footnoteReference w:id="1"/>', '<w:footnoteReference w:id="12"/>',
     ]);
     expect(result.parts.documentXml).toContain('<w:t xml:space="preserve"> i </w:t>');
-    const visible = result.parts.documentXml.replace(/<w:footnoteReference w:id="(\d+)"\/>/g, '$1').replace(/<[^>]+>/g, '');
+    const visible = [...result.parts.documentXml.matchAll(/<w:footnoteReference w:id="(\d+)"\/>|<w:t(?: [^>]*)?>([^<]*)<\/w:t>/g)].map((m) => m[1] ?? m[2]).join('');
     expect(visible).toBe(text);
     expect(result.parts.footnotesXml).toBe(input.footnotesXml);
     expect(legalFootnoteRepairFixer(input, { ...params, markers: [...markers].reverse() })).toEqual(result);
