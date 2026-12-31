@@ -1,6 +1,6 @@
 /** Tablice iz crta: resetka (Word) i tri vodoravne crte (LaTeX booktabs). Okvir oko teksta nije tablica. */
 import { izrezi, sredinaZnaka, uOkviru } from './retci';
-import type { Celija, Okvir, PdfTablica, Redak, SirovaStranica, SpojCelija, Znak } from './tipovi';
+import { RUB, type Celija, type Crta, type Okvir, type PdfTablica, type Redak, type SirovaStranica, type SpojCelija, type Znak } from './tipovi';
 
 const PRIJANJANJE = 3;
 
@@ -36,25 +36,58 @@ const obuhvat = (o: readonly Okvir[]): Okvir => ({
 type URetke = (z: Znak[]) => Redak[];
 export const tekstCelije = (c: Celija): string => c.map((r) => r.t).join(' ');
 
+const vodoravna = (c: Okvir): boolean => c.x1 - c.x0 > c.y1 - c.y0;
+/** Prekriva li niz odsjecaka vecinu duljine od `od` do `dok`. */
+function pokriveno(d: [number, number][], od: number, dok: number): boolean {
+  let zbroj = 0;
+  let kraj = od;
+  for (const [a, b] of d.sort((p, q) => p[0] - q[0])) { const p = Math.max(a, kraj); const k = Math.min(b, dok); if (k > p) { zbroj += k - p; kraj = k; } }
+  return zbroj > 0.6 * (dok - od);
+}
+
+/** Crta na lijevom rubu polja (r, c), odnosno na gornjem; zadnji stupac i red drze desni i donji rub mreze. */
+interface CrteMreze { lijeva: boolean[][]; gornja: boolean[][] }
+function crteMreze(crte: readonly Okvir[], xs: readonly number[], ys: readonly number[]): CrteMreze {
+  const okomite = crte.filter((c) => c.y1 - c.y0 > c.x1 - c.x0);
+  const vodoravne = crte.filter(vodoravna);
+  return {
+    lijeva: ys.slice(1).map((d, r) => xs.map((x) => pokriveno(okomite.filter((o) => Math.abs((o.x0 + o.x1) / 2 - x) <= PRIJANJANJE + 1).map((o) => [o.y0, o.y1]), ys[r], d))),
+    gornja: ys.map((y) => xs.slice(1).map((d, c) => pokriveno(vodoravne.filter((o) => Math.abs((o.y0 + o.y1) / 2 - y) <= PRIJANJANJE + 1).map((o) => [o.x0, o.x1]), xs[c], d))),
+  };
+}
+const ruboviMreze = ({ lijeva, gornja }: CrteMreze): number[][] => lijeva.map((red, r) => red.slice(1).map((desna, c) =>
+  (gornja[r][c] ? RUB.gore : 0) + (red[c] ? RUB.lijevo : 0) + (gornja[r + 1][c] ? RUB.dolje : 0) + (desna ? RUB.desno : 0)));
+
+/**
+ * Vodoravne crte tablice bez mreze. Crta pripada granici izmedju redova iznad i ispod sebe, i to samo stupcima koje
+ * prekriva. Podcrtana rijec nije crta tablice: stoji tik ispod teksta i siroka je koliko i on.
+ */
+function ruboviRedova(redovi: readonly Celija[][], stupci: readonly number[], okvir: Okvir, crte: readonly Crta[]): number[][] {
+  const y = redovi.map((r) => r.flat().map((q) => q.y));
+  const rijeci = redovi.flat(2).flatMap((q) => q.r);
+  const podcrtano = (c: Okvir): boolean => {
+    const iznad = rijeci.filter((w) => c.y0 - w.y > -0.1 * w.s && c.y0 - w.y < 0.25 * w.s);
+    return c.x1 - c.x0 < 0.95 * (okvir.x1 - okvir.x0) && iznad.some((w) => Math.abs(w.x0 - c.x0) < 2) && iznad.some((w) => Math.abs(w.x1 - c.x1) < 2);
+  };
+  const granice = [...redovi, null].map((): [number, number][] => []);
+  for (const c of crte) {
+    if (c.bijela || !vodoravna(c) || c.y0 < okvir.y0 - 1 || c.y1 > okvir.y1 + 1 || c.x1 < okvir.x0 || c.x0 > okvir.x1 || podcrtano(c)) continue;
+    const g = y.filter((r) => Math.max(...r) < c.y0).length;
+    // Crta usred reda ne dijeli nijedan red.
+    if (g === y.length || Math.min(...y[g]) > c.y0) granice[g].push([c.x0, c.x1]);
+  }
+  const ima = granice.map((g) => stupci.slice(1).map((d, c) => pokriveno(g, stupci[c], d)));
+  return redovi.map((_r, r) => stupci.slice(1).map((_d, c) => (ima[r][c] ? RUB.gore : 0) + (ima[r + 1][c] ? RUB.dolje : 0)));
+}
+
 /**
  * Spojene celije: polja medju kojima nema crte, a izvana su zatvorena crtama u pravokutnik. Tablica bez unutarnjih
  * okomitih ili vodoravnih crta nije spojena, pa granica koju nijedan drugi red (stupac) nema ne govori nista.
  */
-function nadjiSpojeve(crte: readonly Okvir[], xs: readonly number[], ys: readonly number[]): SpojCelija[] {
-  const [nr, nc] = [ys.length - 1, xs.length - 1];
-  const pokriveno = (d: [number, number][], od: number, dok: number): boolean => {
-    let zbroj = 0;
-    let kraj = od;
-    for (const [a, b] of d.sort((p, q) => p[0] - q[0])) { const p = Math.max(a, kraj); const k = Math.min(b, dok); if (k > p) { zbroj += k - p; kraj = k; } }
-    return zbroj > 0.6 * (dok - od);
-  };
-  const okomite = crte.filter((c) => c.y1 - c.y0 > c.x1 - c.x0);
-  const vodoravne = crte.filter((c) => c.x1 - c.x0 > c.y1 - c.y0);
-  /** Crta na lijevom rubu polja (r, c), odnosno na gornjem. */
-  const lijeva = ys.slice(1).map((d, r) => xs.map((x) => pokriveno(okomite.filter((o) => Math.abs((o.x0 + o.x1) / 2 - x) <= PRIJANJANJE + 1).map((o) => [o.y0, o.y1]), ys[r], d)));
-  const gornja = ys.map((y) => xs.slice(1).map((d, c) => pokriveno(vodoravne.filter((o) => Math.abs((o.y0 + o.y1) / 2 - y) <= PRIJANJANJE + 1).map((o) => [o.x0, o.x1]), xs[c], d)));
+function nadjiSpojeve({ lijeva, gornja }: CrteMreze): SpojCelija[] {
+  const [nr, nc] = [lijeva.length, gornja[0].length];
   const out: SpojCelija[] = [];
-  const zauzeto = ys.slice(1).map(() => xs.slice(1).map(() => false));
+  const zauzeto = lijeva.map(() => gornja[0].map(() => false));
   for (let r = 0; r < nr; r++) for (let c = 0; c < nc; c++) {
     if (zauzeto[r][c]) continue;
     let sirina = 1;
@@ -74,7 +107,7 @@ function nadjiSpojeve(crte: readonly Okvir[], xs: readonly number[], ys: readonl
   return out;
 }
 
-function resetka(crte: Okvir[], znakovi: readonly Znak[], uRetke: URetke, prije: readonly number[]): PdfTablica | null {
+function resetka(crte: Crta[], znakovi: readonly Znak[], uRetke: URetke, prije: readonly number[]): PdfTablica | null {
   const xs = vrijednosti(crte.filter((c) => c.y1 - c.y0 > c.x1 - c.x0).map((c) => (c.x0 + c.x1) / 2));
   const ys = vrijednosti(crte.filter((c) => c.x1 - c.x0 > c.y1 - c.y0).map((c) => (c.y0 + c.y1) / 2));
   // Tablica bez vanjskih okomitih crta: rub joj je kraj vodoravnih.
@@ -84,7 +117,10 @@ function resetka(crte: Okvir[], znakovi: readonly Znak[], uRetke: URetke, prije:
   // Ostatak tablice s prethodne stranice smije imati i samo jedan red.
   const nastavak = prije.length === xs.length && prije.every((x, i) => Math.abs(x - xs[i]) < 5);
   if (xs.length < 3 || ys.length < (nastavak ? 2 : 3) || (xs.length - 1) * (ys.length - 1) > 600) return null;
-  const spojevi = nadjiSpojeve(crte, xs, ys);
+  const sve = crteMreze(crte, xs, ys);
+  const spojevi = nadjiSpojeve(sve);
+  const vidljive = crte.filter((c) => !c.bijela);
+  const rubovi = ruboviMreze(vidljive.length < crte.length ? crteMreze(vidljive, xs, ys) : sve);
   const celije: Znak[][][] = ys.slice(1).map(() => xs.slice(1).map(() => []));
   for (const z of znakovi) {
     const [x, y] = sredinaZnaka(z);
@@ -103,7 +139,7 @@ function resetka(crte: Okvir[], znakovi: readonly Znak[], uRetke: URetke, prije:
   const puno = redovi.flat().filter((c) => c.length).length + sazeti.reduce((a, q) => a + q.sirina * q.visina - 1, 0);
   const stupaca = xs.slice(1).filter((_x, c) => redovi.some((r) => r[c].length)).length;
   if (redovi.length < (nastavak ? 1 : 2) || (stupaca < 2 && !nastavak) || puno < (nastavak ? 0.2 : 0.4) * redovi.length * (xs.length - 1)) return null;
-  return { okvir: o, stupci: xs, ...razdvojiBrojcane(redovi, sazeti) };
+  return { okvir: o, stupci: xs, ...razdvojiBrojcane(redovi, sazeti, rubovi.filter((_r, i) => ostaje[i])) };
 }
 
 const NOVA_CJELINA = /^(?:Tablica|Tabela|Slika|Grafikon|Graf|Shema|Table|Figure|Izvor|Source|Napomena)\b/;
@@ -158,7 +194,7 @@ function uRedove(retci: readonly Redak[], stupci: readonly number[], krajZaglavl
 const popunjena = (t: readonly Celija[][], stupci: readonly number[]): boolean => stupci.length > 2 && t.reduce((a, r) => a + punih(r), 0) >= 0.5 * t.length * (stupci.length - 1);
 
 /** Jednako siroke vodoravne crte i tekst medju njima poslozen u stupce. */
-function crtaste(crte: Okvir[], retci: readonly Redak[]): PdfTablica[] {
+function crtaste(crte: Okvir[], retci: readonly Redak[], sveCrte: readonly Crta[]): PdfTablica[] {
   const out: PdfTablica[] = [];
   const v = crte.filter((c) => c.x1 - c.x0 > 80).sort((a, b) => a.y0 - b.y0);
   for (let i = 0; i < v.length;) {
@@ -177,9 +213,9 @@ function crtaste(crte: Okvir[], retci: readonly Redak[]): PdfTablica[] {
       if (j - i >= 3 && pojasevi.every((p) => p.length > 0) && (!popunjena(t, stupci) || pojasevi.slice(1).every((p) => punihRedaka(p) === 1))) {
         t = pojasevi.map((r) => stupci.slice(1).map((_d, c) => r.flatMap((q) => uCelije(q, stupci)[c])));
       }
-      if (popunjena(t, stupci)) out.push({ okvir: o, stupci, redovi: t, spojevi: [] });
+      if (popunjena(t, stupci)) out.push({ okvir: o, stupci, redovi: t, spojevi: [], rubovi: ruboviRedova(t, stupci, o, sveCrte) });
     } else if (j - i < 2) {
-      const t = podcrtana(v.slice(i, j + 1), retci, v[j + 1]?.y0 ?? Infinity);
+      const t = podcrtana(v.slice(i, j + 1), retci, v[j + 1]?.y0 ?? Infinity, sveCrte);
       if (t) out.push(t);
     }
     i = j + 1;
@@ -188,7 +224,7 @@ function crtaste(crte: Okvir[], retci: readonly Redak[]): PdfTablica[] {
 }
 
 /** Tablica kojoj je na ovoj stranici nacrtano samo zaglavlje: bar cetiri stupca koja postuju i svi redovi ispod. */
-function podcrtana(v: readonly Okvir[], retci: readonly Redak[], dno: number): PdfTablica | null {
+function podcrtana(v: readonly Okvir[], retci: readonly Redak[], dno: number, sveCrte: readonly Crta[]): PdfTablica | null {
   const crta = v[v.length - 1];
   const unutar = (r: Redak): boolean => r.x0 > crta.x0 - 3 && r.x1 < crta.x1 + 3;
   const iznad = retci.filter((r) => r.y < crta.y0 && (v.length > 1 ? r.y > v[0].y0 : r.y > crta.y0 - 1.3 * r.s));
@@ -209,7 +245,8 @@ function podcrtana(v: readonly Okvir[], retci: readonly Redak[], dno: number): P
   const stupci = nadjiStupce(redovi, o);
   const t = uRedove(redovi, stupci, crta.y0);
   if (stupci.length < 5 || t.length < 4 || !popunjena(t, stupci) || punih(t[0]) * 2 < stupci.length - 1) return null;
-  return { okvir: { ...o, y1: redovi[redovi.length - 1].y + 2 }, stupci, redovi: t, spojevi: [] };
+  const okvir = { ...o, y1: redovi[redovi.length - 1].y + 2 };
+  return { okvir, stupci, redovi: t, spojevi: [], rubovi: ruboviRedova(t, stupci, okvir, sveCrte) };
 }
 
 const BROJCANO = /^[-\u2013\u2212+]?[<>=]?[\d.,]+\s*%?\**$/;
@@ -217,16 +254,17 @@ const BROJCANO = /^[-\u2013\u2212+]?[<>=]?[\d.,]+\s*%?\**$/;
  * Ispis statistickog programa cesto nema crta medju redovima. Kad bar dva stupca u istom polju imaju po jedan broj
  * na istim osnovicama, svaka je osnovica zaseban red. Natpis reda koji se ne poklapa s osnovicama ostaje cijel.
  */
-function razdvojiBrojcane(redovi: Celija[][], spojevi: readonly SpojCelija[]): { redovi: Celija[][]; spojevi: SpojCelija[] } {
+function razdvojiBrojcane(redovi: Celija[][], spojevi: readonly SpojCelija[], rubovi: readonly number[][]): Pick<PdfTablica, 'redovi' | 'spojevi' | 'rubovi'> {
   const out: Celija[][] = [];
   const novi: SpojCelija[] = [];
+  const noviRubovi: number[][] = [];
   const mjesto: number[] = [];
   redovi.forEach((red, r) => {
     mjesto.push(out.length);
     const brojcane = red.filter((c) => c.length > 1 && c.every((q) => BROJCANO.test(q.t.trim())));
     const y = brojcane.reduce<Celija>((a, c) => (c.length > a.length ? c : a), []).map((q) => q.y);
     const naOsnovici = (q: Redak): number => y.findIndex((h) => Math.abs(h - q.y) < 1);
-    if (brojcane.length < 2 || !brojcane.every((c) => c.every((q) => naOsnovici(q) >= 0)) || spojevi.some((q) => r >= q.r && r < q.r + q.visina)) { out.push(red); return; }
+    if (brojcane.length < 2 || !brojcane.every((c) => c.every((q) => naOsnovici(q) >= 0)) || spojevi.some((q) => r >= q.r && r < q.r + q.visina)) { out.push(red); noviRubovi.push(rubovi[r]); return; }
     const n = y.length;
     const dijelovi = y.map(() => red.map((): Celija => []));
     red.forEach((c, k) => {
@@ -235,9 +273,11 @@ function razdvojiBrojcane(redovi: Celija[][], spojevi: readonly SpojCelija[]): {
       for (const q of c) dijelovi[naOsnovici(q)][k].push(q);
     });
     out.push(...dijelovi);
+    // Izmedju dijelova istog reda PDF nema crte.
+    noviRubovi.push(...y.map((_y, i) => rubovi[r].map((b) => b & ~((i ? RUB.gore : 0) | (i < n - 1 ? RUB.dolje : 0)))));
   });
   mjesto.push(out.length);
-  return { redovi: out, spojevi: [...spojevi.map((q) => ({ ...q, r: mjesto[q.r], visina: mjesto[q.r + q.visina] - mjesto[q.r] })), ...novi] };
+  return { redovi: out, spojevi: [...spojevi.map((q) => ({ ...q, r: mjesto[q.r], visina: mjesto[q.r + q.visina] - mjesto[q.r] })), ...novi], rubovi: noviRubovi };
 }
 
 /**
@@ -264,11 +304,13 @@ function spojiKomade(tablice: PdfTablica[], crte: readonly Okvir[], retci: () =>
     const n = stupci.length - 1;
     const popuni = (r: Celija[]): Celija[] => [...r, ...Array.from({ length: Math.max(0, n - r.length) }, (): Celija => [])];
     const pomak = pret.redovi.length + izmedju.length;
+    const popuniRubove = (r: number[]): number[] => [...r, ...Array.from({ length: Math.max(0, n - r.length) }, () => 0)];
     out[out.length - 1] = {
       okvir: { x0: Math.min(pret.okvir.x0, t.okvir.x0), y0: pret.okvir.y0, x1: desno, y1: t.okvir.y1 },
       stupci,
       redovi: [...pret.redovi, ...izmedju.map((r) => [[r]]), ...t.redovi].map(popuni),
       spojevi: [...pret.spojevi, ...t.spojevi.map((q) => ({ ...q, r: q.r + pomak }))],
+      rubovi: [...pret.rubovi, ...izmedju.map(() => [0]), ...t.rubovi].map(popuniRubove),
     };
   }
   return out;
@@ -284,6 +326,6 @@ export function nadjiTablice(s: SirovaStranica, uRetke: URetke, retci: () => rea
   for (const c of g) if (c.length >= 4) { const t = resetka(c, s.znakovi, uRetke, prije); if (t) out.push(t); }
   const slobodne = g.filter((c) => c.length === 1 && c[0].x1 - c[0].x0 > c[0].y1 - c[0].y0).flat()
     .filter((c) => !out.some((t) => uOkviru(t.okvir, (c.x0 + c.x1) / 2, c.y0, 3)));
-  if (slobodne.length) out.push(...crtaste(slobodne, retci()));
+  if (slobodne.length) out.push(...crtaste(slobodne, retci(), crte));
   return spojiKomade(out.sort((a, b) => a.okvir.y0 - b.okvir.y0), crte, retci);
 }
