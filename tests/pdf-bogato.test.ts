@@ -7,14 +7,19 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { procitajPdf } from '../src/import/pdf/citac';
+import { sloziDocx } from '../src/import/pdf/docx';
 import { sloziRad, type Element, type Rad } from '../src/import/pdf/raspored';
+import { mjereJpega, skupljacSlika, uPng, type NaStranici, type SirovaSlika } from '../src/import/pdf/slike';
+import type { SirovaStranica, SlikaStranice, Znak } from '../src/import/pdf/tipovi';
+import { checkPackageStructure, inspectDocxParts } from '../src/repair/package-integrity';
+import { readZip, type ZipEntry } from '../src/repair/zip-codec';
 
 const put = (ime: string): string => join(__dirname, 'fixtures', 'pdf', ime);
 const bogato = (): Uint8Array => new Uint8Array(readFileSync(put('bogato.pdf')));
 const slozen = async (): Promise<Rad> => sloziRad(await procitajPdf(bogato()));
 const opis = (e: Element): string => {
   if (e.vrsta === 't') return e.tablica.redovi.map((r) => `t|${r.join('|')}`).join('\n');
-  if (e.vrsta === 's') return `s|${Math.round(e.w)}x${Math.round(e.h)}`;
+  if (e.vrsta === 's') return `s|${Math.round(e.w)}x${Math.round(e.h)}|${e.poravnanje}|medij ${e.medij}${e.rez ? `|rez ${e.rez.map((x) => x.toFixed(2)).join(" ")}` : ""}`;
   return `p|${e.naslov}|${e.poravnanje}|${e.tekst}`;
 };
 
@@ -23,5 +28,129 @@ describe('bogat rad iz PDF-a', () => {
     const zlatni = JSON.parse(readFileSync(put('bogato.golden.json'), 'utf8')) as string[];
     expect(zlatni.length).toBeGreaterThan(40);
     expect((await slozen()).elementi.flatMap((e) => opis(e).split('\n'))).toEqual(zlatni);
+  });
+});
+
+/** Tocke PNG-a: dovoljno za ono sto nas pisac pise (8 bita, bez preplitanja, filtri 0 do 4). */
+async function izPnga(b: Uint8Array): Promise<{ w: number; h: number; kanala: number; d: number[] }> {
+  const v = new DataView(b.buffer, b.byteOffset);
+  const [w, h, kanala] = [v.getUint32(16), v.getUint32(20), { 0: 1, 2: 3, 6: 4 }[b[25]] ?? 0];
+  const tok = new Blob([b.slice(41, 41 + v.getUint32(33))]).stream().pipeThrough(new DecompressionStream('deflate'));
+  const s = new Uint8Array(await new Response(tok).arrayBuffer());
+  const red = w * kanala;
+  const d: number[] = [];
+  for (let y = 0; y < h; y++) for (let i = 0; i < red; i++) {
+    const f = s[y * (red + 1)];
+    const a = i >= kanala ? d[y * red + i - kanala] : 0;
+    const g = y ? d[(y - 1) * red + i] : 0;
+    const c = y && i >= kanala ? d[(y - 1) * red + i - kanala] : 0;
+    const paeth = [a, g, c].reduce((n, q) => (Math.abs(a + g - c - q) < Math.abs(a + g - c - n) ? q : n));
+    d.push((s[y * (red + 1) + 1 + i] + [0, a, g, (a + g) >> 1, paeth][f]) & 255);
+  }
+  return { w, h, kanala, d };
+}
+const u8 = (...x: number[]): Uint8Array => new Uint8Array(x);
+const naStranici = (slika: SirovaSlika | null, m = [100, 0, 0, -60, 0, 60], maska: string | null = null): NaStranici => {
+  const okvir = { x0: 0, y0: 0, x1: 100, y1: 60 };
+  return { okvir, vidljivo: okvir, m, slika, maska };
+};
+const PROZA = 'promet gradova opisuje razvoj usluga izvan sredista mjesta nakon obnove';
+const redak = (y: number, t = PROZA): Znak[] => [...t].map((c, i) => ({ c, x0: 72 + i * 6, x1: 78 + i * 6, y, s: 12, f: 0, art: false, rub: false, h: 0 }));
+/** Rad od pet punih stranica; zadane slike stoje na svakoj stranici iz popisa. */
+const saSlikama = (slike: (SlikaStranice & { str: number })[], prazne: number[] = []): Element[] => sloziRad({
+  opisPrograma: 'Word', bezZapisa: 0, nevidljivih: 0, fontovi: [{ ime: 'TimesNewRomanPSMT', type3: false, sirine: new Map() }],
+  stranice: Array.from({ length: 5 }, (_v, p): SirovaStranica => ({
+    w: 595, h: 842, crte: [], crtezi: [], zakrenutih: 0, slike: slike.filter((o) => o.str === p),
+    znakovi: prazne.includes(p) ? [] : [...Array(10).keys()].flatMap((i) => redak(100 + i * 20)).concat([...Array(10).keys()].flatMap((i) => redak(560 + i * 20))),
+  })),
+}).elementi.filter((e) => e.vrsta === 's');
+
+describe('slike iz PDF-a', () => {
+  let paket: Promise<ZipEntry[]> | undefined;
+  const dijelovi = (): Promise<ZipEntry[]> => (paket ??= slozen().then(sloziDocx).then((b) => readZip(b)));
+  const dio = async (ime: string): Promise<Uint8Array> => (await dijelovi()).find((d) => d.name === ime)?.data ?? new Uint8Array();
+
+  it('paket je ispravan, a svaka slika ima bajtove, relaciju i svoje mjere', async () => {
+    const d = await dijelovi();
+    expect([...checkPackageStructure(d).map((p) => p.detail), ...inspectDocxParts(d).filter((p) => !p.ok).map((p) => `${p.part}: ${p.problem}`)]).toEqual([]);
+    expect(d.map((x) => x.name).filter((n) => n.includes('media/'))).toEqual(['word/media/slika1.jpeg', 'word/media/slika2.png', 'word/media/slika3.png']);
+    const xml = new TextDecoder().decode(await dio('word/document.xml'));
+    expect([...xml.matchAll(/<a:blip r:embed="(\w+)"/g)].map((m) => m[1])).toEqual(['rIdSlika1', 'rIdSlika2', 'rIdSlika3']);
+    expect(xml).toContain('<a:srcRect l="50000"/>');
+    expect(xml).not.toContain('wps:wsp');
+  });
+
+  it('JPEG je prepisan bajt za bajt, a prozirnost PNG-a je sacuvana', async () => {
+    const jpeg = await dio('word/media/slika1.jpeg');
+    expect(mjereJpega(jpeg)).toEqual({ w: 240, h: 150, kanala: 3 });
+    expect(Buffer.from(bogato()).includes(Buffer.from(jpeg))).toBe(true);
+    const png = await izPnga(await dio('word/media/slika2.png'));
+    expect([png.w, png.h, png.kanala]).toEqual([200, 120, 4]);
+    const sredina = (60 * 200 + 100) * 4;
+    expect([png.d[3], ...png.d.slice(sredina, sredina + 4)]).toEqual([0, 200, 30, 30, 255]);
+  });
+
+  it('PNG vraca iste tocke za svaki broj kanala', async () => {
+    for (const kanala of [1, 3, 4] as const) {
+      const d = Uint8Array.from({ length: 23 * 17 * kanala }, (_v, i) => (i * i * 7 + (i % 5) * 40) & 255);
+      expect((await izPnga(await uPng({ w: 23, h: 17, kanala, d }))).d).toEqual([...d]);
+    }
+  });
+
+  it('zrcaljena i zakrenuta slika dobiva tocke kako se vide na stranici', async () => {
+    const slika = { width: 2, height: 1, kind: 2, data: u8(255, 0, 0, 0, 0, 255) };
+    const tocke = async (m: number[]): Promise<number[]> => {
+      const s = skupljacSlika(u8());
+      await s.dodajStranicu([naStranici(slika, m)]);
+      const p = await izPnga(s.mediji[0].bajtovi);
+      return [p.w, p.h, ...p.d];
+    };
+    expect(await tocke([100, 0, 0, -60, 0, 60])).toEqual([2, 1, 255, 0, 0, 0, 0, 255]);
+    expect(await tocke([-100, 0, 0, -60, 100, 60])).toEqual([2, 1, 0, 0, 255, 255, 0, 0]);
+    // Lijevi rub slike je na dnu stranice: zakret za 90 stupnjeva ulijevo.
+    expect(await tocke([0, -60, -100, 0, 100, 60])).toEqual([1, 2, 0, 0, 255, 255, 0, 0]);
+  });
+
+  it('necitljiva, ukosena i prevelika slika ostaju bez medija, a ista slika upisuje se jednom', async () => {
+    const slika = { width: 1, height: 1, kind: 2, data: u8(9, 9, 200), ref: '7R' };
+    const s = skupljacSlika(u8());
+    const out = await s.dodajStranicu([naStranici(null), naStranici({ width: 5, height: 5, kind: 2, data: u8(1) }), naStranici(slika, [70, 70, 70, -70, 0, 70]), naStranici(slika), naStranici(slika)]);
+    expect(out.map((o) => o.medij)).toEqual([undefined, undefined, undefined, 0, 0]);
+    expect((await skupljacSlika(u8(), 20).dodajStranicu([naStranici(slika)]))[0].medij).toBeUndefined();
+  });
+
+  it('JPEG ciju boju Word ne bi prikazao jednako ide kroz PNG', async () => {
+    const jpeg = await dio('word/media/slika1.jpeg');
+    const tocke = { width: 240, height: 150, kind: 2, data: new Uint8Array(240 * 150 * 3).fill(7).map((v, i) => (i % 3 ? v : 90)), ref: '7R' };
+    const vrsta = async (rjecnik: string): Promise<string> => {
+      const pdf = Buffer.concat([Buffer.from(`7 0 obj\n<</Subtype/Image/Filter/DCTDecode/Length ${jpeg.length}${rjecnik}>>\nstream\n`), jpeg, Buffer.from('\nendstream endobj')]);
+      const s = skupljacSlika(new Uint8Array(pdf));
+      await s.dodajStranicu([naStranici(tocke)]);
+      return s.mediji[0].vrsta;
+    };
+    expect(await vrsta('/ColorSpace/DeviceRGB')).toBe('jpeg');
+    for (const r of ['/ColorSpace/DeviceRGB/Decode[1 0 1 0 1 0]', '/ColorSpace[/Lab 8 0 R]', '/ColorSpace/DeviceRGB/Mask[0 1 0 1 0 1]']) expect(await vrsta(r)).toBe('png');
+  });
+
+  it('trake jedne slike spajaju se, a dvije slike jedna ispod druge ostaju dvije', async () => {
+    const traka = (y0: number, y1: number, height: number, width = 2): NaStranici => {
+      const okvir = { x0: 0, x1: 100, y0, y1 };
+      return { okvir, vidljivo: okvir, m: [100, 0, 0, y0 - y1, 0, y1], maska: null, slika: { width, height, kind: 2, data: new Uint8Array(width * height * 3).fill(y0 + 1) } };
+    };
+    const s = skupljacSlika(u8());
+    expect(await s.dodajStranicu([traka(0, 10, 1), traka(10, 30, 2)])).toEqual([{ x0: 0, y0: 0, x1: 100, y1: 30, medij: 0 }]);
+    expect(await skupljacSlika(u8()).dodajStranicu([traka(0, 10, 1), traka(40, 60, 2)])).toHaveLength(2);
+    expect(await skupljacSlika(u8()).dodajStranicu([traka(0, 10, 1), traka(10, 30, 2, 3)])).toHaveLength(2);
+  });
+
+  it('raspored: slike u istom retku, sken bez teksta, a ne ikona u retku, znak u zaglavlju ni podloga', () => {
+    const o = (str: number, x0: number, y0: number, w: number, h: number, medij = 0): SlikaStranice & { str: number } => ({ str, x0, y0, x1: x0 + w, y1: y0 + h, medij });
+    expect(saSlikama([o(2, 80, 320, 150, 100), o(2, 260, 322, 150, 100, 1)])).toMatchObject([{ medij: 0, w: 150 }, { medij: 1, uRetku: true }]);
+    expect(saSlikama([o(2, 80, 320, 30, 20)])).toHaveLength(1);
+    expect(saSlikama([o(2, 80, 132, 30, 12)])).toEqual([]);
+    expect(saSlikama([1, 2, 3, 4].map((p) => o(p, 72, 20, 60, 45)))).toEqual([]);
+    expect(saSlikama([1, 2].map((p) => o(p, 72, 20, 60, 45)))).toHaveLength(2);
+    expect(saSlikama([o(3, 0, 0, 595, 842)])).toEqual([]);
+    expect(saSlikama([o(3, 0, 0, 595, 842)], [3])).toHaveLength(1);
   });
 });

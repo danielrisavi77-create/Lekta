@@ -9,11 +9,17 @@ const ODNOS = 'http://schemas.openxmlformats.org/officeDocument/2006/relationshi
 
 const xml = (t: string): string => [...t].filter((c) => { const k = c.codePointAt(0) ?? 0; return k === 9 || k === 10 || (k >= 32 && !(k >= 0xd800 && k <= 0xdfff) && k !== 0xfffe && k !== 0xffff); }).join('')
   .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-/** Mjesto slike: prazan okvir njezine velicine. Bez `a:blip`, jer slike iz PDF-a nema pa se ne smije mjeriti ni njezina rezolucija. */
+/** Mjesto slike ciji bajtovi nisu procitani: prazan okvir njezine velicine. Bez `a:blip`, jer slike nema pa se ne smije mjeriti ni njezina rezolucija. */
 const mjestoSlike = (id: number, w: number, h: number): string =>
   `<w:drawing><wp:inline xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" distT="0" distB="0" distL="0" distR="0"><wp:extent cx="${w}" cy="${h}"/><wp:docPr id="${id}" name="Slika ${id}"/><wp:cNvGraphicFramePr/>`
   + `<a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"><a:graphicData uri="http://schemas.microsoft.com/office/word/2010/wordprocessingShape"><wps:wsp><wps:cNvSpPr/><wps:spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="${w}" cy="${h}"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom>`
   + '<a:solidFill><a:srgbClr val="F2F2F2"/></a:solidFill><a:ln w="9525"><a:solidFill><a:srgbClr val="A6A6A6"/></a:solidFill></a:ln></wps:spPr><wps:bodyPr/></wps:wsp></a:graphicData></a:graphic></wp:inline></w:drawing>';
+/** Prava slika. `rez` je udio odrezan slijeva, odozgo, zdesna i odozdo. */
+const slika = (id: number, w: number, h: number, medij: number, rez?: readonly number[]): string =>
+  `<w:drawing><wp:inline xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" distT="0" distB="0" distL="0" distR="0"><wp:extent cx="${w}" cy="${h}"/><wp:docPr id="${id}" name="Slika ${id}"/><wp:cNvGraphicFramePr/>`
+  + `<a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"><a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:nvPicPr><pic:cNvPr id="${id}" name="Slika ${id}"/><pic:cNvPicPr/></pic:nvPicPr>`
+  + `<pic:blipFill><a:blip r:embed="rIdSlika${medij + 1}"/>${rez ? `<a:srcRect${['l', 't', 'r', 'b'].map((k, i) => (rez[i] ? ` ${k}="${Math.round(rez[i] * 100_000)}"` : '')).join('')}/>` : ''}<a:stretch><a:fillRect/></a:stretch></pic:blipFill>`
+  + `<pic:spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="${w}" cy="${h}"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom></pic:spPr></pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing>`;
 const cm = (x: number): number => Math.round(x * 567);
 const pt = (x: number): number => Math.round(x * 20);
 const font = (ime: string): string => (ime ? `<w:rFonts w:ascii="${xml(ime)}" w:hAnsi="${xml(ime)}" w:cs="${xml(ime)}"/>` : '');
@@ -75,7 +81,10 @@ export async function sloziDocx(rad: Rad): Promise<Uint8Array> {
       id++;
       const w = Math.max(1, Math.round(e.w * 12700));
       const h = Math.max(1, Math.round(e.h * 12700));
-      tijelo += `<w:p><w:pPr><w:jc w:val="center"/></w:pPr><w:r><mc:AlternateContent xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape"><mc:Choice Requires="wps">${mjestoSlike(id, w, h)}</mc:Choice></mc:AlternateContent></w:r></w:p>`;
+      const crtez = e.medij !== undefined ? `<w:r>${slika(id, w, h, e.medij, e.rez)}</w:r>` : `<w:r><mc:AlternateContent xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape"><mc:Choice Requires="wps">${mjestoSlike(id, w, h)}</mc:Choice></mc:AlternateContent></w:r>`;
+      const pret = rad.elementi[i - 1];
+      if (e.uRetku && pret?.vrsta === 's' && tijelo.endsWith('</w:p>')) tijelo = `${tijelo.slice(0, -6)}<w:r><w:t xml:space="preserve"> </w:t></w:r>${crtez}</w:p>`;
+      else tijelo += `<w:p><w:pPr><w:jc w:val="${e.poravnanje ?? 'center'}"/></w:pPr>${crtez}</w:p>`;
       return;
     }
     const stil = e.naslov ? `Heading${e.naslov}` : e.sadrzaj ? `TOC${e.sadrzaj}` : '';
@@ -112,13 +121,17 @@ export async function sloziDocx(rad: Rad): Promise<Uint8Array> {
     dijelovi.push([`word/${dio}2.xml`, rubni(''), `${SEKCIJA}.${dio}+xml`, dio]);
   }
   const idVeze = (ime: string): string => (/(?:header|footer)1/.test(ime) ? 'rIdBroj' : /(?:header|footer)2/.test(ime) ? 'rIdPrazno' : `rId${ime.replace(/\W/g, '')}`);
-  const tipovi = `${GLAVA}<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/>${dijelovi.map(([ime, , tip]) => `<Override PartName="/${ime}" ContentType="${tip}"/>`).join('')}</Types>`;
+  // Slike koje raspored nije upotrijebio (podloga, znak u zaglavlju) ne ulaze u paket.
+  const koristeni = [...new Set(rad.elementi.flatMap((e) => (e.vrsta === 's' && e.medij !== undefined ? [e.medij] : [])))].sort((a, b) => a - b);
+  const mediji = rad.mediji ?? [];
+  const tipovi = `${GLAVA}<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/>${[...new Set(mediji.map((m) => m.vrsta))].map((v) => `<Default Extension="${v}" ContentType="image/${v}"/>`).join('')}${dijelovi.map(([ime, , tip]) => `<Override PartName="/${ime}" ContentType="${tip}"/>`).join('')}</Types>`;
   const veze = (popis: string): string => `${GLAVA}<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">${popis}</Relationships>`;
   const kodiraj = new TextEncoder();
+  const imeMedija = (i: number): string => `media/slika${i + 1}.${mediji[i].vrsta}`;
   return writeZip([
     ['[Content_Types].xml', tipovi],
     ['_rels/.rels', veze(`<Relationship Id="rId1" Type="${ODNOS}/officeDocument" Target="word/document.xml"/><Relationship Id="rId2" Type="${ODNOS}/extended-properties" Target="docProps/app.xml"/>`)],
-    ['word/_rels/document.xml.rels', veze(dijelovi.flatMap(([ime, , , vrsta]) => (vrsta ? [`<Relationship Id="${idVeze(ime)}" Type="${ODNOS}/${vrsta}" Target="${ime.replace('word/', '')}"/>`] : [])).join(''))],
+    ['word/_rels/document.xml.rels', veze(dijelovi.flatMap(([ime, , , vrsta]) => (vrsta ? [`<Relationship Id="${idVeze(ime)}" Type="${ODNOS}/${vrsta}" Target="${ime.replace('word/', '')}"/>`] : [])).concat(koristeni.map((i) => `<Relationship Id="rIdSlika${i + 1}" Type="${ODNOS}/image" Target="${imeMedija(i)}"/>`)).join(''))],
     ...dijelovi.map(([ime, sadrzaj]) => [ime, sadrzaj]),
-  ].map(([name, sadrzaj]) => ({ name, data: kodiraj.encode(sadrzaj) })));
+  ].map(([name, sadrzaj]) => ({ name, data: kodiraj.encode(sadrzaj) })).concat(koristeni.map((i) => ({ name: `word/${imeMedija(i)}`, data: mediji[i].bajtovi as Uint8Array<ArrayBuffer> }))));
 }

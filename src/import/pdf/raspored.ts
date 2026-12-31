@@ -2,7 +2,7 @@
 import { jeCmTekst, mjereFonta, opisiFont, prepoznajProgram, velicina, type Font } from './fontovi';
 import { bezOkvira, najcesce, sloziDijakritike, tekstRijeci, uOkviru, uRetke } from './retci';
 import { nadjiTablice } from './tablice';
-import type { Okvir, PdfProducer, PdfSirovo, PdfTablica, Redak, Rijec } from './tipovi';
+import { NAJVISE_ZNAKOVA_UZ_SLIKU, prekoStranice, type Okvir, type PdfMedij, type PdfProducer, type PdfSirovo, type PdfTablica, type Redak, type Rijec, type SlikaStranice } from './tipovi';
 
 export interface Dio {
   t: string;
@@ -31,7 +31,15 @@ interface Odlomak {
   stranica: number;
 }
 interface Tablica { vrsta: 't'; tablica: PdfTablica; stranica: number }
-interface Slika { vrsta: 's'; w: number; h: number; stranica: number }
+interface Slika {
+  vrsta: 's'; w: number; h: number; stranica: number;
+  /** Redni broj u `Rad.mediji`; bez njega ostaje prazan okvir. */
+  medij?: number;
+  rez?: SlikaStranice['rez'];
+  poravnanje?: 'left' | 'center' | 'right';
+  /** Stoji u istom retku s prethodnom slikom. */
+  uRetku?: boolean;
+}
 export type Element = Odlomak | Tablica | Slika;
 
 /** Niz stranica s istim nacinom numeriranja. */
@@ -40,6 +48,7 @@ export interface Odsjecak { od: number; oblik: 'decimal' | 'lowerRoman' | 'upper
 export interface Rad {
   producer: PdfProducer;
   elementi: Element[];
+  mediji?: PdfMedij[];
   fusnote: { id: number; dijelovi: Dio[] }[];
   font: string;
   fontNepoznat: boolean;
@@ -97,7 +106,7 @@ const kvantil = (xs: number[], q: number): number => { const s = [...xs].sort((a
 const STARO_PISMO: Record<string, string> = { Ţ: 'Ž', ţ: 'ž', Ď: 'Đ', ď: 'đ' };
 export const imaStaroPismo = (s: PdfSirovo): boolean => s.stranice.reduce((a, x) => a + x.znakovi.filter((z) => z.c === 'ţ' || z.c === 'Ţ').length, 0) >= 3;
 
-interface Str { p: number; w: number; h: number; retci: Redak[]; tablice: PdfTablica[]; slike: Okvir[]; crte: Okvir[]; broj: string | null; pomak: number }
+interface Str { p: number; w: number; h: number; retci: Redak[]; tablice: PdfTablica[]; slike: SlikaStranice[]; crte: Okvir[]; broj: string | null; pomak: number }
 
 export function sloziRad(s: PdfSirovo): Rad {
   const producer = prepoznajProgram(s);
@@ -113,11 +122,15 @@ export function sloziRad(s: PdfSirovo): Rad {
     });
     const str = { ...sir, znakovi };
     const tablice = nadjiTablice(str, (z) => uRetke(z, fontovi, zaokruzi).map((r) => r.t).join(' '), () => uRetke(znakovi, fontovi, zaokruzi));
-    const slike = spojiSlike(sir.slike.filter((o) => o.x1 - o.x0 > 50 && o.y1 - o.y0 > 40 && !(o.x1 - o.x0 > 0.85 * sir.w && o.y1 - o.y0 > 0.85 * sir.h)))
+    const prazna = sir.znakovi.filter((z) => z.c.trim()).length < NAJVISE_ZNAKOVA_UZ_SLIKU;
+    const slike = spojiSlike(sir.slike.filter((o) => o.x1 - o.x0 > 50 && o.y1 - o.y0 > 40 && (!prekoStranice(o, sir) || (prazna && o.medij !== undefined))))
       .filter((o) => !tablice.some((t) => uOkviru(t.okvir, (o.x0 + o.x1) / 2, (o.y0 + o.y1) / 2)));
     // Tehnicki crtez preko cijele stranice nosi sastavnicu, ne tekst rada.
     const crtez = sir.crte.length + sir.crtezi.length > 200;
     let retci = uRetke(bezOkvira(str, [...tablice.map((t) => t.okvir), ...slike]), fontovi, zaokruzi);
+    // Manja slika ulazi samo kad je procitana i kad u njezinoj visini nema teksta: ikona ili znak usred retka nije slika rada.
+    slike.push(...sir.slike.filter((o) => o.medij !== undefined && !(o.x1 - o.x0 > 50 && o.y1 - o.y0 > 40) && o.x1 - o.x0 > 24 && o.y1 - o.y0 > 14
+      && ![...tablice.map((t) => t.okvir), ...slike].some((t) => uOkviru(t, (o.x0 + o.x1) / 2, (o.y0 + o.y1) / 2)) && !retci.some((r) => r.y > o.y0 - 1 && r.y - 0.7 * r.s < o.y1 + 1)));
     if (crtez && !tablice.length && !retci.some((r) => r.t.length > 60 || NATPIS.test(r.t))) retci = [];
     // Vektorski graf nema sliku; prepoznaje se samo uz natpis ispod, inace bi svaki ukras bio slika.
     for (const n of retci.filter((r) => /^(?:Slika|Grafikon|Graf|Shema|Figure)\s*\d/.test(r.t))) {
@@ -142,6 +155,7 @@ export function sloziRad(s: PdfSirovo): Rad {
   const format = (najcesce(stranice, (x) => `${Math.round(x.w)}x${Math.round(x.h)}`) ?? '595x842').split('x').map(Number) as [number, number];
   const uFormatu = (x: Str): boolean => Math.abs(x.w - format[0]) < 2 && Math.abs(x.h - format[1]) < 2;
 
+  makniZnakove(stranice);
   const { polozajBroja, brojUZaglavlju } = makniZaglavlja(stranice, format[0]);
 
   // Osnovni font i velicina: matematika ne glasuje, a znamenke Computer Moderna glasuju samo kad je on font rada.
@@ -215,17 +229,27 @@ export function sloziRad(s: PdfSirovo): Rad {
   oznaciNaslove(elementi, vel);
   const velFus = medijan(fusnote.flatMap((f) => f.dijelovi.map((d) => d.vel))) || 10;
   return {
-    producer, elementi, fusnote, font: imeFonta || 'Times New Roman', fontNepoznat: !imeFonta, velicina: vel, prored,
+    producer, elementi, mediji: s.mediji, fusnote, font: imeFonta || 'Times New Roman', fontNepoznat: !imeFonta, velicina: vel, prored,
     proredFusnota: razmaciFusnota.length ? izracunajProred(medijan(razmaciFusnota), latex ? velFus * 72 / 72.27 : velFus, velFus, latex, mjere.redak) : null,
     margine, stranica: n, format, odsjecci: odsjecciBrojeva(stranice), polozajBroja, brojUZaglavlju, omotnica, rubSiguran: vrhovi.length >= 2 && desni.length >= 40,
   };
 }
 
+/** Znak ustanove u zaglavlju: ista slika na istom mjestu uz rub vise stranica. Na prvoj stranici ostaje. */
+function makniZnakove(stranice: Str[]): void {
+  const k = (o: SlikaStranice): string => `${o.medij}|${Math.round(o.y0 / 3)}|${Math.round(o.x0 / 3)}`;
+  const broj = new Map<string, number>();
+  const uzRub = (x: Str, o: SlikaStranice): boolean => o.medij !== undefined && (o.y1 < 0.16 * x.h || o.y0 > 0.84 * x.h);
+  for (const x of stranice) for (const o of x.slike) if (uzRub(x, o)) broj.set(k(o), (broj.get(k(o)) ?? 0) + 1);
+  for (const x of stranice.slice(1)) x.slike = x.slike.filter((o) => !uzRub(x, o) || (broj.get(k(o)) ?? 0) < 3);
+}
+
 /** Slike izrezane u trake (ispis u PDF) jedna su slika. */
-function spojiSlike(o: Okvir[]): Okvir[] {
-  const out: Okvir[] = [];
+function spojiSlike(o: readonly SlikaStranice[]): SlikaStranice[] {
+  const out: SlikaStranice[] = [];
   for (const a of [...o].sort((x, y) => x.y0 - y.y0)) {
-    const b = out.find((q) => Math.abs(q.x0 - a.x0) < 2 && Math.abs(q.x1 - a.x1) < 2 && a.y0 - q.y1 < 2);
+    // Procitane trake vec je spojio citac; dvije procitane slike jedna ispod druge ostaju dvije.
+    const b = a.medij !== undefined ? undefined : out.find((q) => q.medij === undefined && Math.abs(q.x0 - a.x0) < 2 && Math.abs(q.x1 - a.x1) < 2 && a.y0 - q.y1 < 2);
     if (b) b.y1 = Math.max(a.y1, b.y1);
     else if (!out.some((q) => a.x0 >= q.x0 - 1 && a.x1 <= q.x1 + 1 && a.y0 >= q.y0 - 1 && a.y1 <= q.y1 + 1)) out.push({ ...a });
   }
@@ -475,6 +499,29 @@ interface Skupina { retci: Redak[]; toc: boolean; bold: boolean; sred: boolean; 
 const jeFormula = (r: Redak, fontovi: readonly Font[]): boolean =>
   r.r.some((w) => fontovi[w.f].matematika) && !r.r.some((w) => !fontovi[w.f].matematika && !w.indeks && /\p{L}{4}/u.test(w.t));
 
+/** Slike stranice redom kojim se citaju: one jedna pokraj druge idu u isti redak, a poravnanje je iz polozaja. */
+function slikeUNizu(x: Str, g: Geometrija): { y: number; e: Slika }[] {
+  const redovi: SlikaStranice[][] = [];
+  for (const o of [...x.slike].sort((a, b) => a.y0 - b.y0)) {
+    const r = redovi.find((q) => q.every((p) => Math.min(p.y1, o.y1) - Math.max(p.y0, o.y0) > 0.5 * Math.min(p.y1 - p.y0, o.y1 - o.y0) && (p.x1 < o.x0 + 3 || o.x1 < p.x0 + 3)));
+    if (r) r.push(o); else redovi.push([o]);
+  }
+  return redovi.flatMap((r) => {
+    r.sort((a, b) => a.x0 - b.x0);
+    const lijevo = r[0].x0 + x.pomak - g.L;
+    const desno = g.R - r[r.length - 1].x1 - x.pomak;
+    const poravnanje = Math.abs(lijevo - desno) < 12 ? 'center' as const : lijevo < desno ? (lijevo < 12 ? 'left' as const : 'center' as const) : desno < 12 ? 'right' as const : 'center' as const;
+    const sirina = r.reduce((a, o) => a + o.x1 - o.x0, 0);
+    // Vise slika u retku i slika cijele stranice moraju stati u sirinu teksta; samostalna slika zadrzava mjeru.
+    const m = r.length > 1 ? Math.min(1, (g.R - g.L - 3 * r.length) / sirina) : prekoStranice(r[0], x) ? Math.min(1, (g.R - g.L) / sirina, 0.8 * x.h / (r[0].y1 - r[0].y0)) : 1;
+    const y = Math.min(...r.map((o) => o.y0));
+    return r.map((o, i) => ({ y, e: {
+      vrsta: 's' as const, w: (o.x1 - o.x0) * m, h: (o.y1 - o.y0) * m, stranica: x.p, poravnanje,
+      ...(o.medij === undefined ? {} : { medij: o.medij }), ...(o.rez ? { rez: o.rez } : {}), ...(i ? { uRetku: true } : {}),
+    } }));
+  });
+}
+
 function sloziElemente(stranice: Str[], fusnote: Rad['fusnote'], g: Geometrija): { elementi: Element[]; razmaciFusnota: number[] } {
   const out: (Skupina | Tablica | Slika)[] = [];
   const poStranici: Map<string, number>[] = [];
@@ -513,7 +560,7 @@ function sloziElemente(stranice: Str[], fusnote: Rad['fusnote'], g: Geometrija):
     const niz: ({ y: number; r: Redak } | { y: number; e: Tablica | Slika })[] = [
       ...x.retci.map((r) => ({ y: r.y - 0.5 * r.s, r })),
       ...x.tablice.map((t) => ({ y: t.okvir.y0, e: { vrsta: 't' as const, tablica: t, stranica: x.p } })),
-      ...x.slike.map((o) => ({ y: o.y0, e: { vrsta: 's' as const, w: o.x1 - o.x0, h: o.y1 - o.y0, stranica: x.p } })),
+      ...slikeUNizu(x, g),
     ];
     niz.sort((a, b) => a.y - b.y);
     let pre: Skupina | null = null;
