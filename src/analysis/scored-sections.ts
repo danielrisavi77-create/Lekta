@@ -3,7 +3,7 @@ import { sectionEvidence, type Inventory } from './section-evidence';
 import { tocFieldEntries as fieldEntries } from './toc-field-entries';
 import { tocEntryParagraphs } from '../audits/structure.ts';
 import { normalize, sectionName } from '../utils/helpers.ts';
-import { abstractParts, isAuthorshipSentence, isAuthorshipStatement, isDescriptiveSection, sameSectionNames, type AbstractParts } from './section-terms.ts';
+import { abstractParts, isAuthorshipSentence, isAuthorshipStatement, isDescriptiveSection, isInlineLabel, labelEnd, sameSectionNames, type AbstractParts } from './section-terms.ts';
 import { isHeadingParagraph, tocEntryParagraphIndices, type RequiredSectionProfileEntry } from './required-sections-structure.ts';
 
 interface SectionParagraph {
@@ -29,15 +29,9 @@ export const BASIC_SECTION_LABEL: Record<(typeof BASIC)[number], string> = { int
 function matchesTerm(p: SectionParagraph, name: string, term: string): boolean {
   if (!term || !name.startsWith(term)) return false;
   if (name === term) return true;
-  for (const word of p.text.matchAll(/[\p{L}\p{M}\p{N}]+/gu)) {
-    const end = word.index + word[0].length;
-    const prefix = sectionName(p.text.slice(0, end));
-    if (prefix.length < term.length) continue;
-    if (prefix !== term) return false;
-    return /^\s*[:\u2013\u2014-]/u.test(p.text.slice(end))
-      || isHeadingParagraph({ text: p.text, styleId: p.styleId ?? undefined, headingLevel: p.headingLevel });
-  }
-  return false;
+  if (labelEnd(p.text, term) === null) return false;
+  return isInlineLabel(p.text, term)
+    || isHeadingParagraph({ text: p.text, styleId: p.styleId ?? undefined, headingLevel: p.headingLevel });
 }
 
 /** Oba bodovana nalaza koriste isti skup odlomaka, bez stavki sadrzaja.

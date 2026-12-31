@@ -559,17 +559,28 @@ export function classifyMissingEntries(
 }
 
 /** Ishod jednog dokumenta plus imena koja `RealCorpusResult` ne serijalizira (treba ih samo skup svjedoka). */
-interface RunDetail {
+export interface RunDetail {
   result: RealCorpusResult;
   targeted: string[];
   awaitingConfirmation: string[];
+  /** Provjere PRIJE popravka i popravljeni bajtovi, za `scripts/skupno-testiranje-radnik.mts`; `null` kad je obrada pukla. */
+  beforeChecks: Array<{ id?: string; status?: string; max?: number }> | null;
+  repairedBytes: Uint8Array | null;
+  /** `allowed` znaci da je tekst promijenio fixer koji to po ugovoru smije (src/repair/CLAUDE.md). */
+  textChange: 'none' | 'allowed' | 'unexpected' | null;
+}
+
+/** Slozeni profil i postavke koje analiza dobiva umjesto sirovog `resolveProfile`. */
+export interface RunOverride {
+  profile: Record<string, unknown>;
+  settings: Record<string, unknown>;
 }
 
 async function runOne(entry: RealCorpusManifestEntry, root: string, outputDir?: string): Promise<RealCorpusResult> {
   return (await runOneDetailed(entry, root, outputDir)).result;
 }
 
-async function runOneDetailed(entry: RealCorpusManifestEntry, root: string, outputDir?: string): Promise<RunDetail> {
+export async function runOneDetailed(entry: RealCorpusManifestEntry, root: string, outputDir?: string, override?: RunOverride): Promise<RunDetail> {
   const base = {
     documentId: entry.documentId,
     fileName: entry.fileName,
@@ -612,8 +623,8 @@ async function runOneDetailed(entry: RealCorpusManifestEntry, root: string, outp
   try {
     const bytes = new Uint8Array(readFileSync(join(root, entry.fileName)));
     const beforeFile = new File([bytes], entry.fileName, { type: DOCX_MIME });
-    const before = await analyzeFixture(beforeFile, { profileId: entry.profileId });
-    const profile = resolveProfile(entry.profileId);
+    const before = await analyzeFixture(beforeFile, { profileId: entry.profileId, ...override });
+    const profile = override?.profile ?? resolveProfile(entry.profileId);
     // ISTI sastavljac koji koristi sucelje (src/ui/repair-item-assembly.ts). Prije je harness
     // zvao samo dva graditelja, pa je mjerio uzu povrsinu od one koju korisnik stvarno dobije:
     // sirenje korpusa s 12 na 50 stvarnih radova nije pomaklo pokrivenost s 4 fixera jer
@@ -651,7 +662,7 @@ async function runOneDetailed(entry: RealCorpusManifestEntry, root: string, outp
       .filter((part) => !part.ok)
       .map((part) => `${part.part}: ${part.problem} (offset ${part.offset})`);
     const afterFile = new File([applied.docxBytes], `${entry.documentId}-repaired.docx`, { type: DOCX_MIME });
-    const after = await analyzeFixture(afterFile, { profileId: entry.profileId });
+    const after = await analyzeFixture(afterFile, { profileId: entry.profileId, ...override });
     const afterText = corpusTextFingerprint(afterEntries);
     // ISTI izracun koji koristi sucelje (src/repair/repair-outcome.ts), da se dva prikaza
     // istog ishoda ne mogu razici.
@@ -778,12 +789,22 @@ async function runOneDetailed(entry: RealCorpusManifestEntry, root: string, outp
     if (outputDir && finalResult.manualReviewRequired && changed) {
       writeFileSync(join(outputDir, `${entry.documentId}__repaired.docx`), applied.docxBytes);
     }
-    return { result: finalResult, targeted: outcome.targeted, awaitingConfirmation: outcome.awaitingConfirmation };
+    return {
+      result: finalResult,
+      targeted: outcome.targeted,
+      awaitingConfirmation: outcome.awaitingConfirmation,
+      beforeChecks: before.checks ?? [],
+      repairedBytes: applied.docxBytes,
+      textChange: unexpectedTextChange ? 'unexpected' : beforeText !== afterText ? 'allowed' : 'none',
+    };
   } catch (error) {
     return {
       result: { ...base, error: error instanceof Error ? error.message : String(error) },
       targeted: [],
       awaitingConfirmation: [],
+      beforeChecks: null,
+      repairedBytes: null,
+      textChange: null,
     };
   }
 }

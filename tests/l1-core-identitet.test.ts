@@ -9,7 +9,8 @@
  *
  * Razlika po dizajnu, izricito: jezgra vidi samo naslove koje dokument sam oznacava (stil, razina), a .docx
  * analiza dodaje i naslove pogodjene iz teksta. Zato obvezni dio koji analiza vidi kao dvojbu (vise mogucih
- * naslova) jezgra moze vidjeti kao prisutan; takvi slucajevi su popisani u EXPECTED_SECTION_DIFFS.
+ * naslova) jezgra moze vidjeti kao prisutan; takvi slucajevi su popisani u EXPECTED_SECTION_DIFFS. Jedini
+ * (ffzg, "Sažetak" pa "Ključne riječi: ...") nestao je 2026-12-31: oznaka u istom retku uz naslov nije dvojba.
  */
 import { readFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
@@ -90,7 +91,7 @@ const FIXTURE_DIR = resolve(import.meta.dirname, 'fixtures', 'docx');
 /** Izbor: fixturei s obveznim dijelovima (prisutni, dvojba, nedostaju) i jedan velik neuredan dokument. */
 const FIXTURES = ['ffzg-filozofija-diplomski', 'fpzg-novinarstvo-bibliografija', 'lo-fpzg-zavrsni-uskladjen', 'svjedok-effectus-diplomski', 'word-veliki-neuredan', 'mef-doktorski-disertacija'];
 /** Razlike po dizajnu (vidi zaglavlje): fixture, vrsta dijela, stanje u analizi, stanje u jezgri. */
-const EXPECTED_SECTION_DIFFS: readonly string[] = ['ffzg-filozofija-diplomski summary-hr lekta=doubt core=present'];
+const EXPECTED_SECTION_DIFFS: readonly string[] = [];
 
 type Paragraph = { index: number; text: string; headingLevel: number | null };
 type Golden = { name: string; paragraphs: Paragraph[]; result: any };

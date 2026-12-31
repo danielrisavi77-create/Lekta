@@ -417,6 +417,14 @@ async function buildCases(): Promise<Case[]> {
       confirmedParamsFor: (id) => confirmedAssistedParams(id, analyzed, profile),
     });
   }
+  // Pravi LibreOffice paket s praznim odlomcima IZMEDJU odlomaka tijela (`docx-authored`, ista
+  // fixtura kao u mrezi popravaka): jedini slucaj u kojem golden biljezi da ih fixer jos sazima.
+  const praznine = 'fer--seminar--diplomski--praznine-u-tijelu.docx';
+  cases.push({
+    name: `authored/${praznine}`,
+    bytes: new Uint8Array(readFileSync(join(FIXTURE_DIR, '..', 'docx-authored', praznine))),
+    paramsFor: (id) => (id === 'empty-paragraph-fixer' ? {} : null),
+  });
   // Multi-section: naslovnica (sekcija 0) -> rimski start=1, tijelo od Uvoda (sekcija 1) ->
   // arapski start=1. Isti targeti koje bi sectionNumberingTargets izracunao iz granice Uvoda.
   const multiTargets = [

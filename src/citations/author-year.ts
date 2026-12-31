@@ -25,9 +25,33 @@ function zapisiUTekstu(text: string): ZapisUTekstu[]{
  }
  return out
 }
-/** Naslov u navodnicima ("„Naslov (1971)“") i mjesec ("Listopad (2014)") nisu autori. */
+// Zatvoren popis mjesta i drzava u lokativu ili akuzativu ("u Hrvatskoj", "u Splitu") i drzava u genitivu.
+// Kratice stranaka i nazivi koji su i prezimena namjerno nisu ovdje: za njih nalaz ostaje.
+const PRIDJEVNE='(?:Hrvat|Polj|Mađar|Nizozem|Dan|Šved|Fin|Tur|Ir|Engle|Francu|Španjol|Škot|Bugar|Rumunj)sk|(?:Njemač|Češ|Slovač|Čehoslovač|Grč|Norveš)k';
+const DRZAVE='Srbij|Austrij|Italij|Slovenij|Rusij|Belgij|Britanij|Makedonij|Albanij|Jugoslavij|Ukrajin|Europ';
+const U_MJESTU=new RegExp(`^(?:(?:${PRIDJEVNE})(?:oj|u)|(?:${DRZAVE})[iu]|Bosni|Dalmaciji|Slavoniji|Istri|Kosovu|Zagrebu|Splitu|Rijeci|Osijeku|Zadru|Vukovaru|Dubrovniku|Šibeniku|Varaždinu|Karlovcu|Sisku|Puli|Beogradu|Sarajevu|Mostaru|Ljubljani|Bruxellesu|Beču|Parizu|Londonu)$`,'u');
+const DRZAVE_GENITIV=new RegExp(`^(?:(?:${PRIDJEVNE})e|(?:${DRZAVE})e)$`,'u');
+const DOGADAJ=/(?<!\p{L})(?:osamostaljenj|neovisnost|raspad|priznanj|pristupanj|ulask|ulazak)\p{L}*\s$/iu;
+// Ustanova ili djelo u istoj recenici ("Prema Institutu u Zagrebu (2019)") moze biti izvor, pa nalaz ostaje.
+const MOGUCI_IZVOR=/(?<!\p{L})(?:prema|autor|vlad|ministarst|zavod|institut|fakultet|sveučiliš|agencij|ured|cent[ae]?r|udrug|komor|bank|sabor|sud|akademij|mrež|knji[gz]|član(?:ak|k|c)|studij|zborni|djel[aou]|izvješ|izvještaj|istraživanj|analiz|rad(?:u|a|om)?(?!\p{L})|naslov)/iu;
+function mjestoPrijeZagrade(text: string,start: number,ime: string){
+ const recenica=text.slice(Math.max(0,start-120),start).split(/[.!?;]\s/).pop() ?? '';
+ if(MOGUCI_IZVOR.test(recenica))return false;
+ return (/(?<!\p{L})u\s$/iu.test(recenica)&&U_MJESTU.test(ime))||(DOGADAJ.test(recenica)&&DRZAVE_GENITIV.test(ime))
+}
+/** Naslov u navodnicima ("„Naslov (1971)“"), mjesec ("Listopad (2014)") i mjesto ("u Splitu (2019)") nisu autori. */
 function nijeAutorPrijeZagrade(text: string,start: number,end: number,ime: string){
- return jeMjesec(ime)||(/^["”“»]/.test(text.slice(end))&&/[„“«"][^„”“«»"]*$/.test(text.slice(Math.max(0,start-120),start)))
+ return jeMjesec(ime)||mjestoPrijeZagrade(text,start,ime)||(/^["”“»]/.test(text.slice(end))&&/[„“«"][^„”“«»"]*$/.test(text.slice(Math.max(0,start-120),start)))
+}
+
+// Veznik na pocetku recenice nije prvi autor niza: "Moreover, Kos and Lah (2010)".
+const VEZNIK=/^(?:Accordingly|Additionally|Afterwards|Alternatively|Consequently|Conversely|Finally|Furthermore|Hence|However|Importantly|Indeed|Instead|Later|Likewise|Meanwhile|Moreover|Nevertheless|Nonetheless|Notably|Overall|Recently|Similarly|Specifically|Subsequently|Therefore|Thus|Dakle|Ipak|Naime|Naposljetku|Posljedično|Slično|Stoga|Također|Zatim)\s*,/u;
+/** "———. 2012" (Chicago, Zotero): isti autor kao u zapisu neposredno iznad. Crtica kao oznaka natuknice nije to. */
+export const PONOVLJEN_AUTOR=/^\s*(?:(?:[—―–-]\s?){3,}|_{3,}|[—―]{1,2})[\s.,]*(?=\(?(?:18|19|20)\d{2}|(?:eds?|ur|trans)\.|(?:and|i|&)\s)/u;
+/** Siri oblik, i "---. Naslov": zapis bez vlastitog autora cita se samo uz zapis iznad, i kad mu autor nije razrijesen. */
+export function bezVlastitogAutora(zapis: string): boolean {
+ const tekst=zapis.replace(/^\s*(?:\[\d+\.?\]\.?|\d+[.)])\s*/u,'');
+ return /^\s*(?:(?:[—―–-]\s?){3,}|_{3,}|[—―]{1,2}\s*[.,])/u.test(tekst)||PONOVLJEN_AUTOR.test(tekst);
 }
 
 function citationAuthor(raw: any){
@@ -46,14 +70,17 @@ function citationAuthorFromPrefix(raw: any){
  let p=String(raw||'').replace(/[,:;\s]+$/g,'').trim();if(!p)return'';
  // Niz s tri ili više prezimena. Zarez razdvaja autore, a ne zasebne citate.
  const list=p.replace(/^(?:vidi|usp\.?|prema)\s+/i,'');
- if (/^\p{Lu}[\p{L}’'-]+(?:\s*,\s*\p{Lu}[\p{L}’'-]+(?:\s+\p{Lu}[\p{L}’'-]+)?){1,12},?\s+(?:i|and|&)\s+(?:(?:van|von|de)\s+)?\p{Lu}[\p{L}’'-]+(?:\s+\p{Lu}[\p{L}’'-]+)?$/u.test(list)) return list.split(',')[0].trim();
+ if (/^\p{Lu}[\p{L}’'-]+(?:\s*,\s*\p{Lu}[\p{L}’'-]+(?:\s+\p{Lu}[\p{L}’'-]+)?){1,12},?\s+(?:i|and|&)\s+(?:(?:van|von|de)\s+)?\p{Lu}[\p{L}’'-]+(?:\s+\p{Lu}[\p{L}’'-]+)?$/u.test(list.replace(/^(?:\p{Lu}\.\s*){1,3}/u,''))) return list.split(',')[0].trim();
  if (/^[A-Z]{2,8}\/[A-Z]{2,8}$/.test(p)) return p;
  const matches=[...p.matchAll(/([\p{Lu}][\p{L}.'’\-]*(?:\s+(?:[\p{L}.'’\-]+)){0,7})$/gu)];if(!matches.length)return'';
  return citationAuthor(matches[matches.length-1][1])
 }
+// Oznaka posrednog navoda izmedju dvaju datiranih navoda: ", u: ", ", cited in ".
+const POSREDNO=/(?<=(?:18|19|20)\d{2}[^;]*),\s*(?:u:|(?:as\s+)?cited in|citirano u|navedeno u)\s+(?=\p{Lu}[^;]*(?:18|19|20)\d{2})/u;
 /**
  * `puniDatumi` ukljucuje i "(Ustanova, 11. 1. 2017.)", s oznakom `datum`. Isti oblik nosi i mjesto i dogadaj
  * ("(Grad, 5. svibnja 1991.)"), pa ga pozivatelj smije brojati samo uz podudaran zapis u literaturi.
+ * Istu oznaku, uz `izvornik`, nosi i izvornik posrednog navoda.
  */
 function pageNumberInRange(prefix:string) {
   return /(?:^|[\s,])(?:str|pp|p|s)\.\s*(?:\d{1,4}\s*[–—-]\s*)?$/i.test(prefix);
@@ -67,12 +94,17 @@ function extractCitations(paragraphs: any,opcije: { puniDatumi?: boolean }={}){
   // znaku (`[^()]` ILI `\(...\)`) drzi match linearnim (bez katastrofalnog backtrackinga).
   const par=/\(((?:[^()]|\([^()]*\)){0,360}\b(?:18|19|20)\d{2}[a-z]?(?:[^()]|\([^()]*\)){0,220})\)/giu;let m;
   while((m=par.exec(t))){let inner: any=m[1];if(/\bprema\b/i.test(inner))inner=inner.split(/\bprema\b/i).pop();let inherited='';
-   for(const rawPart of inner.split(';')){const part=rawPart.trim();const years=[...part.matchAll(yearRe)].map((x: any)=>({value:x[0].toLowerCase(),index:x.index||0,length:x[0].length}));if(!years.length)continue;let prevEnd=0;
+   // Posredni izvor: "(Prvi, 1975, u: Drugi, 2019: 204)" i "(Prvi, 2010: 138, cited in Drugi, 2011)" citiraju Drugoga.
+   // Izvornik neposredno ispred oznake smije nedostajati u literaturi, pa se broji samo uz podudaran zapis; raniji navodi su obicni.
+   for(const rawPart of inner.split(';')){const dionice=rawPart.split(POSREDNO);for(const [red,dionica] of dionice.entries()){const od=found.length,part=dionica.trim();const years=[...part.matchAll(yearRe)].map((x: any)=>({value:x[0].toLowerCase(),index:x.index||0,length:x[0].length}));if(!years.length)continue;let prevEnd=0;
     for(const y of years){const prefix=part.slice(prevEnd,y.index);if(pageNumberInRange(part.slice(0,y.index))||godinaURecenici(prefix,part.slice(y.index+y.length,y.index+y.length+12))){prevEnd=y.index+y.length;continue}
      const naziv=nazivPrijeDatuma(prefix);if(naziv!==null){const autor=opcije.puniDatumi&&naziv&&citationAuthorFromPrefix(naziv);if(autor)found.push({author:autor,year:y.value,raw:m[0],p:idx+1,kind:'parenthetical',datum:true});prevEnd=y.index+y.length;continue}
      const a=citationAuthorFromPrefix(prefix);
      if(a&&/^\p{Lu}/u.test(a))inherited=withParticle(prefix,a);else if(/[\p{L}]/u.test(prefix)&&!a){prevEnd=y.index+y.length;continue}
      if(inherited&&!/^\s*\d{1,4}\s*[\/.-]\s*$/.test(prefix))found.push({author:inherited,year:y.value,raw:m[0],p:idx+1,kind:'parenthetical'});prevEnd=y.index+y.length
+    }
+    if(red<dionice.length-1){const izvornik=found.at(-1)?.author;let j=found.length;while(j>od&&found[j-1].author===izvornik)j--;
+     const zadnji=found.splice(j);if(opcije.puniDatumi)for(const c of zadnji)found.push({...c,datum:true,izvornik:true})}
     }
    }
   }
@@ -91,15 +123,22 @@ function extractCitations(paragraphs: any,opcije: { puniDatumi?: boolean }={}){
   // dvotocje s brojem, a GOLI zarez s brojem NE, jer bi "(2023, 45 posto)" tada postao citatnica.
   const narr=/(?<![\p{L}\p{N}])([\p{Lu}][\p{L}'’\-]{2,})(?:(?:\s*,\s*[\p{Lu}][\p{L}'’\-]{2,})+(?:\s*,)?\s+(?:i|and|&)\s+[\p{Lu}][\p{L}'’\-]{2,}|\s+(?:i|and|&)\s+[\p{Lu}][\p{L}'’\-]{2,}|\s+i\s+sur\.?|\s+et\s+al\.?)?\s*\(((?:18|19|20)\d{2}[a-z]?)(?:\s*[,:]\s*(?:str|pp|p|s)\.?\s*\d{1,4}(?:\s*[‐-―-]\s*\d{1,4})?|\s*:\s*\d{1,4}(?:\s*[‐-―-]\s*\d{1,4})?)?\)/gu;
   const zapisi=zapisiUTekstu(t);for(const z of zapisi)found.push({author:citationAuthor(z.prezime),year:/\(([^()]*)\)$/.exec(t.slice(z.start,z.end))![1].toLowerCase(),raw:t.slice(z.start,z.end),p:idx+1,kind:'narrative'});
-  while((m=narr.exec(t))){const poc: number=m.index,kraj=poc+m[0].length;if(zapisi.some(z=>kraj>z.start&&poc<z.end)||nijeAutorPrijeZagrade(t,poc,kraj,m[1]))continue;const before=t.slice(Math.max(0,m.index-40),m.index);const nameGuard=/([\p{Lu}][\p{L}'’\-]{2,})\s+$/u.exec(before);
+  while((m=narr.exec(t))){const poc: number=m.index,kraj=poc+m[0].length;if(VEZNIK.test(m[0])){narr.lastIndex=poc+m[0].indexOf(',')+1;continue}if(zapisi.some(z=>kraj>z.start&&poc<z.end)||nijeAutorPrijeZagrade(t,poc,kraj,m[1]))continue;const before=t.slice(Math.max(0,m.index-40),m.index);const nameGuard=/([\p{Lu}][\p{L}'’\-]{2,})\s+$/u.exec(before);
    // Guard sprjecava da se drugi dio punog imena ("Ivan Horvat") uhvati kao samostalna citatnica,
    // ali SAMO kad ta prethodna velika rijec nije sama pocetak recenice (inace "Prema Horvat (2020)"
    // tiho gubi citat jer "Prema" povrsno izgleda kao ime).
    if(nameGuard&&!/^(?:De|Van|Von)$/.test(nameGuard[1])){const prior=before.slice(0,nameGuard.index).replace(/\s+$/,'');if(prior!==''&&!/[.!?:]$/.test(prior))continue}
    found.push({author:withParticle(before+m[1],citationAuthor(m[1])),year:m[2].toLowerCase(),raw:m[0],p:idx+1,kind:'narrative'})}
  });
- const unique: any[]=[];const seen=new Set();for(const c of found){if(!c.author)continue;const k=`${normalize(c.author)}|${c.year}|${c.p}|${c.kind}`;if(!seen.has(k)){seen.add(k);unique.push(c)}}return unique
+ const unique: any[]=[];const seen=new Set();for(const c of found){if(!c.author)continue;const k=`${normalize(c.author)}|${c.year}|${c.p}|${c.kind}|${c.izvornik?'izvornik':''}`;if(!seen.has(k)){seen.add(k);unique.push(c)}}return unique
 }
+// Podnaslov sastavljen samo od rijeci za vrste izvora ("Pravni akti", "Popis internetskih izvora", "Knjige i zbornici").
+const VRSTA_PRIDJEV='(?:znanstven|strucn|pravn|zakonsk|sluzben|internetsk|elektronick|elektronsk|mrezn|medijsk|novinsk|statistick|arhivsk|zavrsn|diplomsk|doktorsk|ostal|drug|primarn|sekundarn)(?:ih|i|e|a|o)|web|online';
+const VRSTA_IMENICA='rad(?:ovi|ova)|izvor[ia]?|akt[ia]|propis[ia]|norm[ea]|dokumen(?:ti|ata|tacija)|izvjesc[ae]|izvjestaj[ia]|clan(?:ci|aka)|portal[ia]|knjig[ae]|zborni(?:ci|ka)|casopis[ia]|publikacij[ae]|stranic[ae]|poda(?:ci|taka)|internet[a]?|zakon[ia]|monografij[ae]';
+const VRSTA_IZVORA=new RegExp(`^(?:popis)?(?:(?:${VRSTA_PRIDJEV})(?:i)?)*(?:${VRSTA_IMENICA})(?:(?:iz|i|sa|s)?(?:${VRSTA_PRIDJEV}|${VRSTA_IMENICA}))*$`);
+const zavrsenZapis=(t: string)=>/(?:[.)\]]|https?:\/\/\S+)\s*$/.test(t);
+/** Rijeci iz `VRSTA_IZVORA` stoje i u prelomljenom naslovu ("Vijesti s portala na / internet"), pa vrijede tek iza zavrsenog zapisa. */
+function podnaslovPopisa(t: string,prethodni?: string){const n=sectionName(t);return bibliographySubheading(n)||(VRSTA_IZVORA.test(n)&&/^\P{L}*\p{Lu}/u.test(t)&&(prethodni===undefined||zavrsenZapis(prethodni)))}
 function bibliographySubheading(n: any){return /(?:izvori|sources|dokumenti|documents|bibliografija|literatura)$/.test(n)||['elektronskiizvori','elektronickiizvori','mrezniizvori','mrezniimedijskiizvori','medijskiizvori','internetskiizvori','onlinesources','websources','ostalizvori','arhivskiizvori','pravniizvori','pravniizvorieuropskeunije','sluzbenidokumenti','novinskiizvori','znanstveniliteratura','knjigeiclanci','knjigeiznanstveniclanci','knjigeistrucniclanci','internetstranice','internetskestranice','mreznestranice','webstranice','websites','knjige','clanci','books','articles','monografije','znanstveniclanci','znanstveniistrucniclanci','strucniiznanstveniclanci','znanstveniistrucniradovi','strucniiznanstveniradovi','novinskiclanci','clanciucasopisima','poglavljauknjigama','radoviuzbornicima','zakoni','zakoniipropisi','propisi'].includes(n)}
 function referenceAuthor(before: any){
  let a=String(before||'').replace(/^\s*(?:\[\d+\]|\d+[.)]?)\s*/,'').replace(/^[\s,;:]+|[\s,;:]+$/g,'').trim();if(!a)return'';
@@ -182,9 +221,11 @@ export function referenceOrderBreaks(entries: readonly {author?:string;p:number}
  let previous = '', from = 0;
  for (const entry of entries) {
   if (!entry.author) continue;
+  // Nepopunjena oznaka ("[UPISATI: ...") i naziv s vodecom znamenkom ("24sata") nemaju prvo slovo prezimena.
+  if (/^\s*(?:\[\s*\p{L}|\d+\p{L})/u.test(paragraphs[entry.p - 1]?.text ?? '')) continue;
   const name = entry.author.trim().toLowerCase();
-  const between = paragraphs.slice(from, entry.p - 1);
-  const group = between.some(p => p.text.length < 65 && !/[?!@/]/.test(p.text) && bibliographySubheading(sectionName(p.text)));
+  const between = paragraphs.slice(from, entry.p - 1).filter(p => p.text.trim());
+  const group = between.some((p, i) => p.text.length < 65 && !/[?!@/]/.test(p.text) && podnaslovPopisa(p.text, from ? (between[i - 1] ?? paragraphs[from - 1]).text : undefined));
   if (!group && previous && previous.localeCompare(name, 'hr') > 0) breaks.push(entry.p);
   previous = name;
   from = entry.p;
@@ -192,6 +233,20 @@ export function referenceOrderBreaks(entries: readonly {author?:string;p:number}
  return breaks;
 }
 
+interface Redak { text: string; cell?: unknown; headingLevel?: number | null }
+// A bare bibliography label can be the last row of a typed contents list.
+// Require the next body heading to repeat a contents row AND a later bibliography.
+function redakSadrzaja(paragraphs: Redak[],i: number,heads: string[]){
+ const next = paragraphs[i+1];
+ if (!next?.headingLevel || paragraphs[i].headingLevel) return false;
+ return iznadJeSadrzaj(paragraphs,i,sectionName(next.text)) && paragraphs.slice(i+2).some(p=>heads.includes(sectionName(p.text)));
+}
+/** Stoji li iznad retka naslov sadrzaja i, kad je zadan, ispod njega redak `naslov`. */
+function iznadJeSadrzaj(paragraphs: Redak[],i: number,naslov?: string){
+ const front = paragraphs.slice(Math.max(0,i-200),i).map(p=>sectionName(p.text));
+ const toc = Math.max(front.lastIndexOf('sadrzaj'), front.lastIndexOf('contents'));
+ return toc >= 0 && (naslov===undefined || front.slice(toc+1).includes(naslov));
+}
 function extractReferences(paragraphs: any,lang: any){
  const heads=lang==='en'?['references','bibliography']:['literatura','bibliografija','izvoriiliteratura','popisliterature','popiscitiraneliterature','popiskoristeneliterature','popisizvorailiterature','spisakliterature'];let start=-1;
  for(let i=0;i<paragraphs.length;i++) {
@@ -202,21 +257,25 @@ function extractReferences(paragraphs: any,lang: any){
      const c=paragraphs[i+j]?.cell;
      return c?.tableId===cell.tableId && c.row===cell.row && c.col===j;
    }) && /^[✓✔]$/u.test(paragraphs[i+2].text.trim())) continue;
-   // A bare bibliography label can be the last row of a typed contents list.
-   // Require the next body heading to repeat a contents row AND a later bibliography.
-   const next = paragraphs[i+1];
-   if (next?.headingLevel && !paragraphs[i].headingLevel) {
-     const front = paragraphs.slice(Math.max(0,i-200),i).map((p:any)=>sectionName(p.text));
-     const toc = Math.max(front.lastIndexOf('sadrzaj'), front.lastIndexOf('contents'));
-     if (toc >= 0 && front.slice(toc+1).includes(sectionName(next.text)) &&
-         paragraphs.slice(i+2).some((p:any)=>heads.includes(sectionName(p.text)))) continue;
-   }
+   if(redakSadrzaja(paragraphs,i,heads)) continue;
    start=i+1;break;
  }
+ // Rad na engleskom pod hrvatskim profilom: engleski naslov vrijedi samo kad iza njega odmah dolazi zapis.
+ const engleskiNaslov=start<0&&lang!=='en';
+ if(engleskiNaslov)start=1+paragraphs.findIndex((p: Redak,i: number)=>{
+   const engleski=['references','bibliography'];
+   if(p.cell||!engleski.includes(sectionName(p.text))||redakSadrzaja(paragraphs,i,engleski))return false;
+   // Redak sadrzaja bez oznacenih naslova: iznad je "Contents", a isti naslov se ponavlja nize.
+   if(!p.headingLevel&&iznadJeSadrzaj(paragraphs,i)&&paragraphs.slice(i+1).some((q: Redak)=>engleski.includes(sectionName(q.text))))return false;
+   const iza=paragraphs.slice(i+1).filter((q: Redak)=>q.text.trim());
+   const prvi=iza.find((q: Redak)=>!podnaslovPopisa(q.text));
+   // Zapis ima interpunkciju ispred godine ("Kos, Ana. 2010", "Kos (2010)"); recenica "In 1990 the country" nema.
+   return !!prvi&&!prvi.cell&&!prvi.headingLevel&&/^[^\d]*[.,([]/.test(prvi.text.replace(/^\s*\[?\d+[.)\]]+\s*/,'').split(/(?:18|19|20)\d{2}/)[0])&&/^\s*(?:\[?\d+[.)\]]+\s*)?\p{Lu}/u.test(prvi.text)&&prvi.text.length>=25&&referenceMeta(prvi.text.trim()).pocinje;
+ })||-1;
  if(start<0)return{start,entries:[]};
  // Zavrsni dijelovi iza literature (popisi tablica i slika, izjava o akademskoj cestitosti, zivotopis)
  // NISU zapisi. Do 2026-09-05 ih nije bilo ovdje, pa su se ti odlomci LIJEPILI na zadnji zapis (vidi nize).
- const stopTerms=lang==='en'?['appendix','appendices','abstract','summary','listoftables','listoffigures','declaration','curriculumvitae']:['prilozi','prilog','sazetak','summary','abstract','kljucnerijeci','keywords','popistablica','popisslika','popisgrafikona','popisilustracija','popiskratica','popisoznaka','izjava','zivotopis','biografija'];
+ const stopTerms=lang==='en'?['appendix','appendices','abstract','summary','listoftables','listoffigures','declaration','curriculumvitae']:['prilozi','prilog','sazetak','summary','abstract','kljucnerijeci','keywords','popistablica','popisslika','popisgrafikona','popisilustracija','popiskratica','popisoznaka','izjava','zivotopis','biografija',...(engleskiNaslov?['appendix','appendices','listoftables','listoffigures','declaration','curriculumvitae']:[])];
  const entries: any[]=[];let current: any=null;const autorskiRedovi=new WeakSet<object>();
  for(let i=start;i<paragraphs.length;i++){const t=paragraphs[i].text.trim();if(!t)continue;const n=sectionName(t);if(stopTerms.some((x: any)=>n===x||n.startsWith(x)))break;
   // Brojevi na zasebnim završnim recima nakon potpunog broja glasila
@@ -230,7 +289,7 @@ function extractReferences(paragraphs: any,lang: any){
      paragraphs.slice(i+1,i+5).some((p:any)=>/^\p{Lu}[\p{L}’'-]+, [^()]{1,140}\((?:19|20)\d\d[a-z]?\)/u.test(p.text))) continue;
   // Editorial note before the first item, not a bracketed numeric reference.
   if (!entries.length && /^\[(?:pročišćen|provjeren|uređen|ažuriran)\b[^\]]*\bpopis\b[^\]]*\]$/iu.test(t)) continue;
-  if(bibliographySubheading(n) && !DATE_POSITION_YEAR.test(t)){current=null;continue}
+  if(podnaslovPopisa(t,current?.text) && !DATE_POSITION_YEAR.test(t)){current=null;continue}
   if(paragraphs[i].headingLevel&&entries.length)break;
   // "(b.d.)" i "(s.a.)" su jednako cesti kao "(b.g.)"; bez njih zapis bez godine nije prepoznat kao NOV.
   // T91: i razmaknuti oblici ("s. a.", "n. d.", "b. g.") te "u tisku"/"in press"; bez njih je potpun zapis bez
@@ -283,6 +342,11 @@ function extractReferences(paragraphs: any,lang: any){
  // T91 (pregled R4): metapodaci viserednog zapisa izvode se tek nakon zavrsenog spajanja, iz cijelog teksta,
  // istim pravilom kao za jedan odlomak; inace drugi prolaz nad spojenim tekstom daje drugog autora ili godinu.
  for(const e of entries){if(e.ps.length<2)continue;const f: { author: string; year: string; noDate?: string; samoPristup?: boolean }=referenceFields(e.text);e.author=f.author;e.year=f.year;if(f.noDate)e.noDate=f.noDate;else delete e.noDate;if(f.samoPristup)e.samoPristup=true;else delete e.samoPristup}
+ // Bez prekida (podnaslov ili drugi tekst) izmedju dvaju zapisa crtica preuzima autora; prva u popisu nema od koga.
+ entries.forEach((e,i)=>{const prije=entries[i-1];
+  if(!prije?.author||!PONOVLJEN_AUTOR.test(e.text)||bezVlastitogAutora(prije.text)&&!prije.glava)return;
+  if(paragraphs.slice(prije.ps[prije.ps.length-1],e.p-1).some((p: Redak)=>/\p{L}/u.test(p.text)))return;
+  e.author=prije.author;e.glava=prije.glava??prije.text});
  return{start,entries}
 }
 

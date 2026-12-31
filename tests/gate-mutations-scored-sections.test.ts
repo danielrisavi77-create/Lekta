@@ -27,7 +27,11 @@ describe('DAN-1616: mutacije bodovanja strukture', () => {
     expect(await problems('for (const i of fieldEntries(body)) toc.add(i);', '')).toEqual(['polje bez stila']);
   });
   it('smatra dio riječi naslovom', async () => {
-    expect(await problems('if (prefix !== term) return false;', '')).toEqual(['prefiks (profilna)']);
+    const mutant = await withMutants([{ relative: 'src/analysis/scored-sections.ts' }, {
+      relative: 'src/analysis/section-terms.ts',
+      mutate: (source) => once(source, 'return prefix === term ? end : null;', 'return end;'),
+    }], (mod) => scoredSectionProblems(mod.detectScoredSections));
+    expect(mutant).toEqual(['prefiks (profilna)']);
   });
   it('dopušta običnu rečenicu umjesto naslova', async () => {
     expect(await problems('|| isHeadingParagraph(', '|| true || isHeadingParagraph(')).toEqual(['rečenica (profilna)']);
