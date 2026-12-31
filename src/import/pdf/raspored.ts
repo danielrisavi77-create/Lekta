@@ -2,8 +2,8 @@
 import { jeCmTekst, mjereFonta, opisiFont, prepoznajProgram, velicina, type Font } from './fontovi';
 import { jeOznaka, oznaciPopise, type NizPopisa, type Oznaka, type Popis } from './popisi';
 import { bezOkvira, najcesce, sloziDijakritike, tekstRijeci, uOkviru, uRetke } from './retci';
-import { nadjiTablice } from './tablice';
-import { NAJVISE_ZNAKOVA_UZ_SLIKU, prekoStranice, type Okvir, type PdfMedij, type PdfProducer, type PdfSirovo, type PdfTablica, type Redak, type Rijec, type SlikaStranice } from './tipovi';
+import { nadjiTablice, tekstCelije } from './tablice';
+import { NAJVISE_ZNAKOVA_UZ_SLIKU, prekoStranice, type Celija, type Okvir, type PdfMedij, type PdfProducer, type PdfSirovo, type PdfTablica, type Redak, type Rijec, type SlikaStranice, type SpojCelija } from './tipovi';
 
 export interface Dio {
   t: string;
@@ -34,7 +34,8 @@ interface Odlomak {
   oznaka?: Oznaka;
   popis?: Popis;
 }
-interface Tablica { vrsta: 't'; tablica: PdfTablica; stranica: number }
+/** `redovi` i `dijelovi` su sadrzaj istih celija: cisti tekst i njegovo oblikovanje. */
+interface Tablica { vrsta: 't'; stupci: number[]; spojevi: SpojCelija[]; redovi: string[][]; dijelovi: Dio[][][]; zaglavlje: number; stranica: number }
 interface Slika {
   vrsta: 's'; w: number; h: number; stranica: number;
   /** Redni broj u `Rad.mediji`; bez njega ostaje prazan okvir. */
@@ -119,6 +120,7 @@ export function sloziRad(s: PdfSirovo): Rad {
   const fontovi = s.fontovi.map(opisiFont);
   const zaokruzi = (v: number): number => velicina(v, latex);
   const staroPismo = imaStaroPismo(s);
+  let stupciPrije: number[] = [];
   let stranice: Str[] = s.stranice.map((sir, p) => {
     const znakovi = sloziDijakritike(sir.znakovi, sir.crte);
     if (staroPismo) znakovi.forEach((z, i) => {
@@ -126,7 +128,8 @@ export function sloziRad(s: PdfSirovo): Rad {
       if (z.c === 'Đ' && /\p{Ll}/u.test(znakovi[i - 1]?.c ?? '') && z.x0 - znakovi[i - 1].x1 < 0.1 * z.s) z.c = 'đ';
     });
     const str = { ...sir, znakovi };
-    const tablice = nadjiTablice(str, (z) => uRetke(z, fontovi, zaokruzi).map((r) => r.t).join(' '), () => uRetke(znakovi, fontovi, zaokruzi));
+    const tablice = nadjiTablice(str, (z) => uRetke(z, fontovi, zaokruzi), () => uRetke(znakovi, fontovi, zaokruzi), stupciPrije);
+    stupciPrije = tablice[tablice.length - 1]?.stupci ?? [];
     const prazna = sir.znakovi.filter((z) => z.c.trim()).length < NAJVISE_ZNAKOVA_UZ_SLIKU;
     const slike = spojiSlike(sir.slike.filter((o) => o.x1 - o.x0 > 50 && o.y1 - o.y0 > 40 && (!prekoStranice(o, sir) || (prazna && o.medij !== undefined))))
       .filter((o) => !tablice.some((t) => uOkviru(t.okvir, (o.x0 + o.x1) / 2, (o.y0 + o.y1) / 2)));
@@ -225,9 +228,12 @@ export function sloziRad(s: PdfSirovo): Rad {
 
   // Crtice na kraju retka: spajaju se kad program sam dijeli rijeci, inace je crtica dio složenice.
   const rijecnik = new Set(sviRetci.flatMap((r) => r.t.toLowerCase().match(/[\p{L}-]{4,}/gu) ?? []));
+  const poznate = new Set(sviRetci.flatMap((r) => r.t.toLowerCase().match(/(?<![\p{L}\d./@_-])\p{L}+(?![\p{L}\d/@_-]|\.\S)/gu) ?? []));
+  const pocetci = new Set([...poznate].flatMap((w) => Array.from({ length: Math.max(0, w.length - 4) }, (_v, i) => w.slice(0, 5 + i))));
+  const strana = (w: string): number => (poznate.has(w) ? 0 : w.length > 5 && pocetci.has(w.slice(0, Math.max(5, w.length - 3))) ? 0.3 : 1);
   const krajevi = sviRetci.filter((r) => r.t.length > 45);
   const dijeli = krajevi.filter((r) => /\p{L}-$/u.test(r.t)).length > 0.02 * krajevi.length;
-  const slaganje: Slaganje = { fontovi, imeRijeci, zaokruzi, latex, vel, rijecnik, dijeli };
+  const slaganje: Slaganje = { fontovi, imeRijeci, zaokruzi, latex, vel, rijecnik, strana, dijeli };
 
   const fusnote: Rad['fusnote'] = [];
   const { elementi, razmaciFusnota } = sloziElemente(stranice, fusnote, { ...slaganje, L, R, korak, pdfVel, obostrano, H: format[1] });
@@ -391,6 +397,8 @@ interface Slaganje {
   latex: boolean;
   vel: number;
   rijecnik: ReadonlySet<string>;
+  /** Koliko je rijec strana prozi rada: 0 stoji u njoj, 0.3 stoji njezin drugi oblik, 1 nema je. */
+  strana: (rijec: string) => number;
   dijeli: boolean;
 }
 interface Geometrija extends Slaganje { L: number; R: number; korak: number; pdfVel: number; obostrano: boolean; H: number }
@@ -417,7 +425,55 @@ export function spojRedaka(a: string, b: string, o: Pick<Slaganje, 'rijecnik' | 
   return { razmak: true, bezCrtice: false };
 }
 
-/** Retci u dijelove istog oblikovanja. */
+const jedanNiz = (r: Redak): boolean => r.r.every((w, i) => i === 0 || w.spojena);
+
+/**
+ * Rijec ili broj prelomljen po slovima jer nije stao u sirinu (uska celija, dugacka adresa): cijeli je redak jedan
+ * neprekinut niz, a za jos jedan znak nema mjesta. Vraca retke kojima prva rijec nastavlja redak iznad. Puna sirina
+ * nije dovoljna, jer i cijela rijec moze doci tocno do ruba: od svih podjela bira se ona s najmanje nepoznatih rijeci.
+ */
+export function prelomiUsredRijeci(retci: readonly Redak[], sirina: number, strana: Slaganje['strana']): Set<number> {
+  const out = new Set<number>();
+  const pun = (i: number): number => sirina - (retci[i - 1].x1 - retci[i - 1].x0);
+  const mogucSpoj = (i: number): boolean => {
+    const [a, b] = [retci[i - 1], retci[i]];
+    if (!jedanNiz(a) || a.x1 - a.x0 + b.r[0].prvi <= sirina + 0.1) return false;
+    if (/\d[.,]\d+$/.test(a.t)) return /^\d+%?(?:\s|$)/.test(b.t);
+    return /\p{L}$/u.test(a.t) && (/^\p{Ll}/u.test(b.t) || (/^\p{Lu}+$/u.test(a.t) && /^\p{Lu}/u.test(b.t)));
+  };
+  for (let i = 1; i < retci.length; i++) {
+    if (!mogucSpoj(i)) continue;
+    let j = i;
+    while (j + 1 < retci.length && j - i < 9 && mogucSpoj(j + 1)) j++;
+    if (/\d$/.test(retci[i - 1].t)) { out.add(i); continue; }
+    const komadi = retci.slice(i - 1, j + 1).map((r, k, svi) => (k === 0 ? /\p{L}+$/u : k === svi.length - 1 ? /^\p{L}+/u : /^.*$/u).exec(r.t)?.[0].toLowerCase() ?? '');
+    let najbolji: [number, number] = [Infinity, 0];
+    for (let m = 0; m < 1 << (komadi.length - 1); m++) {
+      let nepoznatih = 0;
+      let rijec = komadi[0];
+      let rub = Infinity;
+      for (let k = 1; k <= komadi.length; k++) {
+        if (k < komadi.length && m >> (k - 1) & 1) { rijec += komadi[k]; rub = Math.min(rub, pun(i - 1 + k)); nepoznatih -= 0.01; continue; }
+        // Izjednaceno: spoji, osim kad spoj nije poznat, a redak doseze sam rub (stupac sirok kao najdulja rijec).
+        nepoznatih += strana(rijec) + (rub < 0.3 && strana(rijec) === 1 ? 0.6 : 0);
+        rijec = komadi[k];
+        rub = Infinity;
+      }
+      if (nepoznatih < najbolji[0]) najbolji = [nepoznatih, m];
+    }
+    for (let k = 1; k < komadi.length; k++) if (najbolji[1] >> (k - 1) & 1) out.add(i - 1 + k);
+    i = j;
+  }
+  return out;
+}
+
+/** Retci celije kao tekst; `sirina` je mjesto za tekst izmedju rubova celije. */
+function dijeloviCelije(c: Celija, sirina: number, g: Slaganje): Dio[] {
+  const prelomi = prelomiUsredRijeci(c, sirina, g.strana);
+  return uDijelove(c.map((r, i) => (prelomi.has(i) ? { ...r, r: [{ ...r.r[0], spojena: true }, ...r.r.slice(1)] } : r)), g);
+}
+
+/** Retci u dijelove istog oblikovanja. Prva rijec retka oznacena kao `spojena` nastavlja rijec iz retka iznad. */
 function uDijelove(retci: readonly Redak[], g: Slaganje, fusnota: (w: Rijec) => number | undefined = () => undefined): Dio[] {
   const out: Dio[] = [];
   retci.forEach((r, ri) => {
@@ -426,7 +482,7 @@ function uDijelove(retci: readonly Redak[], g: Slaganje, fusnota: (w: Rijec) => 
       if (i === 0 && ri > 0) {
         const pret = out[out.length - 1];
         const s = spojRedaka(out.map((d) => d.t).slice(-3).join(''), r.t, g);
-        razmak = s.razmak;
+        razmak = s.razmak && !w.spojena;
         if (s.bezCrtice && pret) pret.t = pret.t.replace(/-$/, '');
       }
       const f = g.fontovi[w.f];
@@ -528,8 +584,40 @@ function slikeUNizu(x: Str, g: Geometrija): { y: number; e: Slika }[] {
   });
 }
 
+interface SirovaTablica { vrsta: 't'; tablica: PdfTablica; stranica: number }
+
+/** Stupci tablice bez okomitih crta mjere se po tekstu stranice, pa je kod njih dokaz ponovljeno zaglavlje i jednaka sirina. */
+function istiStupci({ stupci: a, redovi: [ra] }: PdfTablica, { stupci: b, redovi: [rb] }: PdfTablica): boolean {
+  if (a.length !== b.length) return false;
+  const isti = (i: number): boolean => Math.abs(a[i] - b[i]) < 5;
+  return a.every((_x, i) => isti(i)) || (isti(0) && isti(a.length - 1) && ra.map(tekstCelije).join('|') === rb.map(tekstCelije).join('|'));
+}
+
+/** Nastavak tablice na iducoj stranici: ponovljeno zaglavlje otpada, a red prelomljen preko stranice se sastavlja. */
+function nastaviTablicu(t: PdfTablica, n: PdfTablica): void {
+  const tekst = (r: Celija[]): string => r.map(tekstCelije).join('|');
+  let zaglavlja = 0;
+  while (zaglavlja < Math.min(3, n.redovi.length, t.redovi.length) && tekst(n.redovi[zaglavlja]) === tekst(t.redovi[zaglavlja])) zaglavlja++;
+  if (zaglavlja) t.zaglavlje = zaglavlja;
+  const novi = n.redovi.slice(zaglavlja);
+  const spojevi = n.spojevi.filter((q) => q.r >= zaglavlja).map((q) => ({ ...q, r: q.r - zaglavlja }));
+  const [a, b] = [t.redovi[t.redovi.length - 1], novi[0]];
+  if (b && !spojevi.some((q) => q.r === 0) && !t.spojevi.some((q) => q.r + q.visina === t.redovi.length) && b.every((c, i) => !c.length || a[i].length)) {
+    const ostali = t.redovi.slice(1, -1);
+    const malo = (c: Celija): boolean => /^\p{Ll}/u.test(tekstCelije(c));
+    const nastavlja = b.some((c, i) => malo(c) && !/[.!?:;]$/.test(tekstCelije(a[i])) && ostali.filter((r) => malo(r[i])).length < 0.4 * ostali.length + 0.5);
+    if (nastavlja || (!b[0].length && ostali.length > 0 && ostali.every((r) => r[0].length))) {
+      b.forEach((c, i) => a[i].push(...c));
+      novi.shift();
+      spojevi.forEach((q) => { q.r--; });
+    }
+  }
+  t.spojevi.push(...spojevi.map((q) => ({ ...q, r: q.r + t.redovi.length })));
+  t.redovi.push(...novi);
+}
+
 function sloziElemente(stranice: Str[], fusnote: Rad['fusnote'], g: Geometrija): { elementi: Element[]; razmaciFusnota: number[] } {
-  const out: (Skupina | Tablica | Slika)[] = [];
+  const out: (Skupina | SirovaTablica | Slika)[] = [];
   const poStranici: Map<string, number>[] = [];
   const razmaci: number[] = [];
   let lit = false;
@@ -563,7 +651,7 @@ function sloziElemente(stranice: Str[], fusnote: Rad['fusnote'], g: Geometrija):
         fusnote.push({ id, dijelovi });
       }
     }
-    const niz: ({ y: number; r: Redak } | { y: number; e: Tablica | Slika })[] = [
+    const niz: ({ y: number; r: Redak } | { y: number; e: SirovaTablica | Slika })[] = [
       ...x.retci.map((r) => ({ y: r.y - 0.5 * r.s, r })),
       ...x.tablice.map((t) => ({ y: t.okvir.y0, e: { vrsta: 't' as const, tablica: t, stranica: x.p } })),
       ...slikeUNizu(x, g),
@@ -583,9 +671,8 @@ function sloziElemente(stranice: Str[], fusnote: Rad['fusnote'], g: Geometrija):
         const zadnji = out[out.length - 1];
         // Tablica koja se nastavlja na iducoj stranici, s istim stupcima, ista je tablica.
         if (el.e.vrsta === 't' && prvaNaStranici && zadnji && 'vrsta' in zadnji && zadnji.vrsta === 't' && zadnji.stranica >= x.p - 1
-          && zadnji.tablica.stupci.length === el.e.tablica.stupci.length && zadnji.tablica.stupci.every((s, c) => Math.abs(s - (el.e as Tablica).tablica.stupci[c]) < 5)) {
-          const isto = zadnji.tablica.redovi[0].join('|') === el.e.tablica.redovi[0].join('|');
-          zadnji.tablica.redovi.push(...el.e.tablica.redovi.slice(isto ? 1 : 0));
+          && istiStupci(zadnji.tablica, el.e.tablica)) {
+          nastaviTablicu(zadnji.tablica, el.e.tablica);
           zadnji.stranica = x.p;
         } else out.push(el.e);
         pre = null;
@@ -679,7 +766,13 @@ function sloziElemente(stranice: Str[], fusnote: Rad['fusnote'], g: Geometrija):
   }
   const oznake = nadjiOznake(out, poStranici, g.fontovi);
   const elementi = out.map((e): Element => {
-    if ('vrsta' in e) return e;
+    if ('vrsta' in e && e.vrsta === 's') return e;
+    if ('vrsta' in e) {
+      const { stupci, spojevi } = e.tablica;
+      const odmak = Math.max(0, Math.min(...e.tablica.redovi.flatMap((r) => r.flatMap((c, k) => c.map((q) => q.x0 - stupci[k])))));
+      const dijelovi = e.tablica.redovi.map((r, i) => r.map((c, k) => dijeloviCelije(c, stupci[k + (spojevi.find((q) => q.r === i && q.c === k)?.sirina ?? 1)] - stupci[k] - 2 * odmak, g)));
+      return { vrsta: 't', stupci, spojevi, zaglavlje: e.tablica.zaglavlje ?? 0, dijelovi, redovi: dijelovi.map((r) => r.map((c) => c.map((d) => d.t).join(''))), stranica: e.stranica };
+    }
     const zadnja = e.retci[e.retci.length - 1];
     let dijelovi = uDijelove(e.retci, g, e.toc ? undefined : (w) => oznake.get(w));
     let stranicaStavke = '';
@@ -715,7 +808,7 @@ function oznakaStavke(e: Skupina, g: Geometrija): { oznaka?: Oznaka } {
 }
 
 /** Oznake fusnota u tekstu. Isti broj moze biti i eksponent, pa prednost ima broj iza rijeci ili interpunkcije. */
-function nadjiOznake(out: readonly (Skupina | Tablica | Slika)[], poStranici: readonly Map<string, number>[], fontovi: readonly Font[]): Map<Rijec, number> {
+function nadjiOznake(out: readonly (Skupina | SirovaTablica | Slika)[], poStranici: readonly Map<string, number>[], fontovi: readonly Font[]): Map<Rijec, number> {
   const naj = new Map<number, { w: Rijec; ocjena: number }>();
   for (const e of out) {
     if ('vrsta' in e || e.toc) continue;

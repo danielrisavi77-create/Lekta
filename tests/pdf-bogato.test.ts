@@ -8,10 +8,11 @@ import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { procitajPdf } from '../src/import/pdf/citac';
 import { sloziDocx } from '../src/import/pdf/docx';
-import { sloziRad, type Element, type Rad } from '../src/import/pdf/raspored';
+import { prelomiUsredRijeci, sloziRad, type Element, type Rad } from '../src/import/pdf/raspored';
 import { oznaciPopise, type NizPopisa } from '../src/import/pdf/popisi';
 import { mjereJpega, skupljacSlika, uPng, type NaStranici, type SirovaSlika } from '../src/import/pdf/slike';
-import type { SirovaStranica, SlikaStranice, Znak } from '../src/import/pdf/tipovi';
+import type { Okvir, SirovaStranica, SlikaStranice, Znak } from '../src/import/pdf/tipovi';
+import { uRetke } from '../src/import/pdf/retci';
 import { checkPackageStructure, inspectDocxParts } from '../src/repair/package-integrity';
 import { readZip, type ZipEntry } from '../src/repair/zip-codec';
 
@@ -19,7 +20,7 @@ const put = (ime: string): string => join(__dirname, 'fixtures', 'pdf', ime);
 const bogato = (): Uint8Array => new Uint8Array(readFileSync(put('bogato.pdf')));
 const slozen = async (): Promise<Rad> => sloziRad(await procitajPdf(bogato()));
 const opis = (e: Element): string => {
-  if (e.vrsta === 't') return e.tablica.redovi.map((r) => `t|${r.join('|')}`).join('\n');
+  if (e.vrsta === 't') return e.redovi.map((r) => `t|${r.join('|')}`).join('\n');
   if (e.vrsta === 's') return `s|${Math.round(e.w)}x${Math.round(e.h)}|${e.poravnanje}|medij ${e.medij}${e.rez ? `|rez ${e.rez.map((x) => x.toFixed(2)).join(" ")}` : ""}`;
   return `p|${e.naslov}|${e.poravnanje}${e.popis ? `|popis ${e.popis.id}.${e.popis.razina}` : ''}|${e.tekst}`;
 };
@@ -198,5 +199,75 @@ describe('popisi iz PDF-a', () => {
     isto(['1.', 0, 18, 9], ['2.', 0, 12, 3, [0]]);
     isto(['9.', 18, 36, 9], ['8.', 18, 36, 9]);
     isto(['-', 0, 7, 3], 'Odlomak.');
+  });
+});
+
+describe('tablice iz PDF-a', () => {
+  const pis = (t: string, x: number, y: number): Znak[] => [...t].map((c, i) => ({ c, x0: x + i * 5, x1: x + 5 + i * 5, y, s: 10, f: 0, art: false, rub: false, h: 0 }));
+  const vod = (y: number, x0 = 70, x1 = 300): Okvir => ({ x0, x1, y0: y, y1: y + 0.5 });
+  const oko = (x: number, y0: number, y1: number): Okvir => ({ x0: x, x1: x + 0.5, y0, y1 });
+  type Tab = Extract<Element, { vrsta: 't' }>;
+  /** Rad od pet stranica obicne proze; zadane stranice nose uz nju i tablicu. */
+  const tablice = (...str: { crte: Okvir[]; tekst: [string, number, number][] }[]): { tab: Tab[]; rad: Rad } => {
+    const rad = sloziRad({
+      opisPrograma: 'Word', bezZapisa: 0, nevidljivih: 0, fontovi: [{ ime: 'TimesNewRomanPSMT', type3: false, sirine: new Map() }],
+      stranice: Array.from({ length: 5 }, (_v, p): SirovaStranica => ({
+        w: 595, h: 842, slike: [], crtezi: [], zakrenutih: 0, crte: str[p]?.crte ?? [],
+        znakovi: [...(p ? [] : [...Array(10).keys()].flatMap((i) => redak(100 + i * 20))), ...(str[p]?.tekst ?? []).flatMap((t) => pis(...t)),
+          ...(str[p + 1] ? [] : [...Array(10).keys()].flatMap((i) => redak(560 + i * 20)))],
+      })),
+    });
+    return { tab: rad.elementi.filter((e): e is Tab => e.vrsta === 't'), rad };
+  };
+  const mreza = (y0: number, redova: number): Okvir[] => [...[...Array(redova + 1).keys()].map((i) => vod(y0 + i * 20)), ...[70, 180, 300].map((x) => oko(x, y0, y0 + redova * 20))];
+  const redovi = (y0: number, ...r: [string, string][]): [string, number, number][] => r.flatMap(([a, b], i): [string, number, number][] => [[a, 75, y0 + 14 + i * 20], [b, 185, y0 + 14 + i * 20]]);
+
+  it('spojene celije postaju gridSpan i vMerge, a obicna mreza nema spojeva', async () => {
+    const crte = [vod(400), vod(420), vod(440, 180), vod(460), oko(70, 400, 460), oko(180, 420, 460), oko(300, 400, 460)];
+    const { tab, rad } = tablice({ crte, tekst: [['Naslov', 75, 414], ['Grad', 75, 434], ['12', 185, 434], ['34', 185, 454]] });
+    expect(tab.map((t) => [t.redovi, t.spojevi])).toEqual([[[['Naslov', ''], ['Grad', '12'], ['', '34']], [{ r: 0, c: 0, sirina: 2, visina: 1 }, { r: 1, c: 0, sirina: 1, visina: 2 }]]]);
+    const paket = await readZip(await sloziDocx(rad));
+    expect(checkPackageStructure(paket)).toEqual([]);
+    const xml = new TextDecoder().decode(paket.find((x) => x.name === 'word/document.xml')?.data);
+    expect([xml.match(/<w:gridSpan w:val="2"\/>/g)?.length, xml.match(/<w:vMerge w:val="restart"\/>/g)?.length, xml.match(/<w:vMerge\/>/g)?.length]).toEqual([1, 1, 1]);
+    expect(tablice({ crte: mreza(400, 2), tekst: redovi(400, ['Grad', '12'], ['Selo', '34']) }).tab[0].spojevi).toEqual([]);
+  });
+
+  it('nastavak preko stranice: ponovljeno zaglavlje jednom, prelomljen red ostaje jedan, a nov red ostaje nov', () => {
+    const prva = (b: string) => ({ crte: mreza(700, 3), tekst: redovi(700, ['Pojam', 'Opis'], ['Grad', 'Velik.'], ['Selo', b]) });
+    const druga = { crte: mreza(80, 2), tekst: redovi(80, ['Pojam', 'Opis'], ['', 'mjesto']) };
+    expect(tablice(prva('Malo'), druga).tab.map((t) => [t.zaglavlje, t.redovi])).toEqual([[1, [['Pojam', 'Opis'], ['Grad', 'Velik.'], ['Selo', 'Malo mjesto']]]]);
+    const nov = { crte: mreza(80, 1), tekst: redovi(80, ['Otok', 'Mali.']) };
+    expect(tablice(prva('Malo.'), nov).tab.map((t) => [t.zaglavlje, t.redovi.length])).toEqual([[0, 4]]);
+  });
+
+  it('tablica s crtom samo ispod zaglavlja trazi bar cetiri stupca; podcrtan redak nad prozom nije tablica', () => {
+    const red = (y: number, ...c: string[]): [string, number, number][] => c.map((t, i) => [t, 75 + i * 55, y]);
+    const cetiri = [red(414, 'Oznaka', 'Broj', 'Mjera', 'Izvor'), red(434, 'A1', '12', 'km', 'P1'), red(454, 'A2', '15', 'km', 'P2'), red(474, 'A3', '18', 'km', 'P3')].flat();
+    expect(tablice({ crte: [vod(419)], tekst: cetiri }).tab.map((t) => t.redovi)).toEqual([[['Oznaka', 'Broj', 'Mjera', 'Izvor'], ['A1', '12', 'km', 'P1'], ['A2', '15', 'km', 'P2'], ['A3', '18', 'km', 'P3']]]);
+    expect(tablice({ crte: [vod(419)], tekst: cetiri.filter(([, x]) => x < 180) }).tab).toEqual([]);
+    expect(tablice({ crte: [vod(419)], tekst: [['Podcrtan naslov', 75, 414], ['grad i selo dijele istu cestu do mora', 75, 434], ['pa promet raste svake godine ljeti', 75, 454], ['a zimi opada gotovo na polovicu', 75, 474]] }).tab).toEqual([]);
+  });
+
+  it('brojevi na istim osnovicama su zasebni redovi, a broj uz tekst u vise redaka nije', () => {
+    const tijelo = (b: string[], c: string[]): string[][] => tablice({
+      crte: [vod(400), vod(420), vod(480), ...[70, 150, 220, 300].map((x) => oko(x, 400, 480))],
+      tekst: [['Izvor', 75, 414], ['F', 155, 414], ['p', 225, 414], ...['Medju', 'Unutar'].map((t, i): [string, number, number] => [t, 75, 434 + i * 14]),
+        ...b.map((t, i): [string, number, number] => [t, 155, 434 + i * 14]), ...c.map((t, i): [string, number, number] => [t, 225, 434 + i * 14])],
+    }).tab[0].redovi.slice(1);
+    expect(tijelo(['1,2', '3,4'], ['0,5', '0,6'])).toEqual([['Medju', '1,2', '0,5'], ['Unutar', '3,4', '0,6']]);
+    expect(tijelo(['1,2'], ['opis u', 'dva retka'])).toEqual([['Medju Unutar', '1,2', 'opis u dva retka']]);
+  });
+
+  it('rijec prelomljena u uskoj celiji spaja se, a dvije cijele rijeci ostaju dvije', () => {
+    const poznate = new Set(['potvrdjena', 'zavisne', 'varijable', 'na']);
+    const spojevi = (sirina: number, ...t: string[]): number[] => [...prelomiUsredRijeci(uRetke(t.flatMap((q, i) => pis(q, 75, 100 + i * 14)), [], (v) => v), sirina, (w) => (poznate.has(w) ? 0 : 1))];
+    expect(spojevi(42, 'potvrdje', 'na')).toEqual([1]);
+    expect(spojevi(32, 'prekom', 'jerno')).toEqual([1]);
+    expect(spojevi(17, '3,1', '4')).toEqual([1]);
+    expect(spojevi(46, 'zavisne', 'varijable')).toEqual([]);
+    expect(spojevi(36, 'zavisne', 'varijable')).toEqual([]);
+    expect(spojevi(90, 'potvrdje', 'na')).toEqual([]);
+    expect(spojevi(35, 'nadzor', 'Velik')).toEqual([]);
   });
 });

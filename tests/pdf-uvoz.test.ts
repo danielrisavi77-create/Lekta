@@ -15,8 +15,8 @@ import { opisiFont, prepoznajProgram, slozi, velicina } from '../src/import/pdf/
 import { nemjerljivoZaRad, NEMJERLJIVO_UVIJEK } from '../src/import/pdf/nemjerljivo';
 import { izracunajProred, oznaciNaslove, sloziRad, spojRedaka, type Element, type Rad } from '../src/import/pdf/raspored';
 import { sloziDijakritike, uRetke } from '../src/import/pdf/retci';
-import { nadjiTablice } from '../src/import/pdf/tablice';
-import type { Okvir, SirovaStranica, Znak } from '../src/import/pdf/tipovi';
+import { nadjiTablice, tekstCelije } from '../src/import/pdf/tablice';
+import type { Okvir, PdfTablica, SirovaStranica, Znak } from '../src/import/pdf/tipovi';
 import { allCheckIds } from '../src/scoring/check-id-registry';
 
 const pdf = (ime: string): Uint8Array => new Uint8Array(readFileSync(join(__dirname, 'fixtures', 'pdf', `${ime}.pdf`)));
@@ -29,6 +29,7 @@ const dio = async (p: PdfImport, ime: string): Promise<string> => new ZipReader(
 const tekst = (xml: string): string => [...xml.matchAll(/<w:p>.*?<\/w:p>/gs)].map((m) => [...m[0].matchAll(/<w:t[^>]*>([^<]*)<\/w:t>/g)].map((t) => t[1]).join('')).join('\n');
 const naslovi = (xml: string): string[] => [...xml.matchAll(/<w:p><w:pPr><w:pStyle w:val="Heading(\d)"\/>.*?<\/w:p>/gs)].map((m) => `${m[1]} ${tekst(m[0])}`);
 const broj = (xml: string, uzorak: RegExp): number => (xml.match(uzorak) ?? []).length;
+const tekstTablice = (t: PdfTablica): string[][] => t.redovi.map((r) => r.map(tekstCelije));
 const margine = (xml: string): number[] => ['top', 'right', 'bottom', 'left'].map((k) => Number(new RegExp(`w:${k}="(\\d+)"`).exec(/<w:pgMar[^>]*>/.exec(xml)?.[0] ?? '')?.[1]) / 567);
 const greska = async (obecanje: Promise<unknown>): Promise<string> => obecanje.then(() => 'bez greske', (e: unknown) => (e instanceof PdfUvozGreska ? e.kod : String(e)));
 
@@ -237,8 +238,7 @@ describe('uvoz PDF-a: pravila', () => {
     const redci = (y: number): Znak[] => [...pis('Da', 80, y + 14), ...pis('12', 200, y + 14), ...pis('Ne', 80, y + 34), ...pis('7', 200, y + 34)];
     const nadji = (medju: string): string[][][] => {
       const s: SirovaStranica = { w: 595, h: 842, znakovi: [...redci(100), ...pis(medju, 75, 155), ...redci(165)], slike: [], crte: [...komad(100), ...komad(165)], crtezi: [], zakrenutih: 0 };
-      const uTekst = (znakovi: Znak[]) => uRetke(znakovi, [], (v) => v).map((r) => r.t).join(' ');
-      return nadjiTablice(s, uTekst, () => uRetke(s.znakovi, [], (v) => v)).map((t) => t.redovi);
+      return nadjiTablice(s, (znakovi) => uRetke(znakovi, [], (v) => v), () => uRetke(s.znakovi, [], (v) => v)).map(tekstTablice);
     };
     expect(nadji('Je li skrb potrebna?')).toEqual([[['Da', '12'], ['Ne', '7'], ['Je li skrb potrebna?', ''], ['Da', '12'], ['Ne', '7']]]);
     expect(nadji('Tablica 2. Druga')).toHaveLength(2);
@@ -248,7 +248,7 @@ describe('uvoz PDF-a: pravila', () => {
     const red = (naziv: string, y: number): Znak[] => [...pis(naziv, 75, y), ...opis.flatMap((t, i) => pis(t, 160, y + i * 12)), ...pis('P4', 270, y)];
     const znakovi = [...pis('Pojam', 75, 110), ...pis('Opis', 160, 110), ...pis('Br', 270, 110), ...red('Medij', 130), ...red('Izvor', 210)];
     const s: SirovaStranica = { w: 595, h: 842, znakovi, slike: [], crte: [100, 116, 196, 276].map((y) => vodoravna(y)), crtezi: [], zakrenutih: 0 };
-    expect(nadjiTablice(s, () => '', () => uRetke(znakovi, [], (v) => v)).map((t) => t.redovi)).toEqual([[['Pojam', 'Opis', 'Br'], ['Medij', opis.join(' '), 'P4'], ['Izvor', opis.join(' '), 'P4']]]);
+    expect(nadjiTablice(s, () => [], () => uRetke(znakovi, [], (v) => v)).map(tekstTablice)).toEqual([[['Pojam', 'Opis', 'Br'], ['Medij', opis.join(' '), 'P4'], ['Izvor', opis.join(' '), 'P4']]]);
   });
 
   it('pitanja iz ankete i ispis koda nisu poglavlja, a pravo poglavlje izvan sadrzaja ostaje', () => {
@@ -311,8 +311,8 @@ describe('uvoz PDF-a: pravila', () => {
     const o = (x: number): Okvir => ({ x0: x, x1: x + 0.5, y0: 80, y1: 140 });
     const znakovi = [...redak('aa', 60, 100), ...redak('bb', 160, 100), ...redak('cc', 60, 130), ...redak('dd', 160, 130)];
     const s = (crte: Okvir[]): SirovaStranica => ({ w: 595, h: 842, znakovi, slike: [], crte, crtezi: [], zakrenutih: 0 });
-    const trazi = (crte: Okvir[]) => nadjiTablice(s(crte), (q) => uRetke(q, font, (x) => x).map((r) => r.t).join(' '), () => uRetke(znakovi, font, (x) => x));
-    expect(trazi([v(80), v(110), v(140), o(50), o(150), o(250)])[0].redovi).toEqual([['aa', 'bb'], ['cc', 'dd']]);
+    const trazi = (crte: Okvir[]) => nadjiTablice(s(crte), (q) => uRetke(q, font, (x) => x), () => uRetke(znakovi, font, (x) => x));
+    expect(tekstTablice(trazi([v(80), v(110), v(140), o(50), o(150), o(250)])[0])).toEqual([['aa', 'bb'], ['cc', 'dd']]);
     expect(trazi([v(80), v(140), o(50), o(250)])).toEqual([]);
   });
 });

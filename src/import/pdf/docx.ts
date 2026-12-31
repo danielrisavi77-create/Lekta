@@ -1,7 +1,7 @@
 /** Model rada u .docx: ulaz analize i verzija za uredjivanje koju student moze preuzeti. Paket zato mora biti valjan. */
 import { writeZip } from '../../repair/zip-codec';
 import type { NizPopisa, Popis } from './popisi';
-import type { Dio, Odsjecak, Rad } from './raspored';
+import type { Dio, Element, Odsjecak, Rad } from './raspored';
 
 const W = 'xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"';
 const GLAVA = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>';
@@ -44,6 +44,21 @@ function uvlakaPopisa({ id, razina, oznaka: o }: Popis): string {
 const popisXml = (n: NizPopisa): string => `<w:abstractNum w:abstractNumId="${n.id}"><w:multiLevelType w:val="hybridMultilevel"/><w:lvl w:ilvl="${n.razina}"><w:start w:val="${n.pocetak}"/><w:numFmt w:val="${n.oblik}"/>`
   + `<w:lvlText w:val="${xml(n.tekst).replace('%', `%${n.razina + 1}`)}"/><w:lvlJc w:val="left"/>${n.bold ? '<w:rPr><w:b/></w:rPr>' : ''}</w:lvl></w:abstractNum>`;
 
+function tablica({ redovi, dijelovi, stupci, spojevi, zaglavlje }: Extract<Element, { vrsta: 't' }>, osnova: { font: string; vel: number }): string {
+  const n = Math.max(...redovi.map((r) => r.length));
+  const ukupno = stupci[stupci.length - 1] - stupci[0];
+  const sirine = Array.from({ length: n }, (_v, c) => Math.max(200, Math.round((stupci.length === n + 1 ? (stupci[c + 1] - stupci[c]) / ukupno : 1 / n) * Math.min(9000, pt(ukupno)))));
+  const celija = (r: number, c: number): string => {
+    const s = spojevi.find((q) => r >= q.r && r < q.r + q.visina && c >= q.c && c < q.c + q.sirina);
+    if (s && c > s.c) return '';
+    const w = sirine.slice(c, c + (s?.sirina ?? 1)).reduce((a, x) => a + x, 0);
+    return `<w:tc><w:tcPr><w:tcW w:w="${w}" w:type="dxa"/>${s && s.sirina > 1 ? `<w:gridSpan w:val="${s.sirina}"/>` : ''}${s && s.visina > 1 ? `<w:vMerge${r === s.r ? ' w:val="restart"' : ''}/>` : ''}</w:tcPr>`
+      + `<w:p><w:pPr></w:pPr>${(dijelovi[r][c] ?? []).map((d) => run(d, osnova)).join('')}</w:p></w:tc>`;
+  };
+  return `<w:tbl><w:tblPr><w:tblStyle w:val="TableGrid"/><w:tblW w:w="0" w:type="auto"/></w:tblPr><w:tblGrid>${sirine.map((x) => `<w:gridCol w:w="${x}"/>`).join('')}</w:tblGrid>`
+    + redovi.map((_r, r) => `<w:tr>${r < zaglavlje ? '<w:trPr><w:tblHeader/></w:trPr>' : ''}${sirine.map((_x, c) => celija(r, c)).join('')}</w:tr>`).join('') + '</w:tbl>';
+}
+
 const polje = (instr: string, sadrzaj: string): string =>
   `<w:r><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:instrText xml:space="preserve"> ${instr} </w:instrText></w:r><w:r><w:fldChar w:fldCharType="separate"/></w:r>${sadrzaj}<w:r><w:fldChar w:fldCharType="end"/></w:r>`;
 
@@ -83,10 +98,7 @@ export async function sloziDocx(rad: Rad): Promise<Uint8Array> {
   rad.elementi.forEach((e, i) => {
     while (ods + 1 < rad.odsjecci.length && e.stranica >= rad.odsjecci[ods + 1].od && tijelo) zatvoriOdsjecak();
     if (e.vrsta === 't') {
-      const n = Math.max(...e.tablica.redovi.map((r) => r.length));
-      const sir = Math.floor(9000 / n);
-      tijelo += `<w:tbl><w:tblPr><w:tblStyle w:val="TableGrid"/><w:tblW w:w="0" w:type="auto"/></w:tblPr><w:tblGrid>${`<w:gridCol w:w="${sir}"/>`.repeat(n)}</w:tblGrid>`
-        + e.tablica.redovi.map((r) => `<w:tr>${Array.from({ length: n }, (_v, c) => `<w:tc><w:tcPr><w:tcW w:w="${sir}" w:type="dxa"/></w:tcPr><w:p><w:pPr></w:pPr>${r[c] ? run({ t: r[c], font: '', vel: rad.velicina, bold: false, italic: false, indeks: false }, osnova) : ''}</w:p></w:tc>`).join('')}</w:tr>`).join('') + '</w:tbl>';
+      tijelo += tablica(e, osnova);
       return;
     }
     if (e.vrsta === 's') {

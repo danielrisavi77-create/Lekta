@@ -63,7 +63,7 @@ function uRijeci(znakovi: Znak[], osnovica: number, vel: number): Rijec[] {
     const indeks = a.s < vel * 0.85 && osnovica - a.y > 0.12 * vel;
     const novaRijec = !w || praznina > (razmak ? 0.08 : 0.17) * Math.max(a.s, vel * 0.7);
     if (novaRijec || w.indeks !== indeks || w.f !== a.f || w.rub !== a.rub || Math.abs(w.s - a.s) > 0.05 * a.s) {
-      out.push({ t: a.c, x0: a.x0, x1: a.x1, y: a.y, s: a.s, f: a.f, rub: a.rub, spojena: !!w && !novaRijec, indeks });
+      out.push({ t: a.c, x0: a.x0, x1: a.x1, y: a.y, s: a.s, f: a.f, rub: a.rub, spojena: !!w && !novaRijec, indeks, prvi: a.x1 - a.x0 });
     } else { w.t += a.c; w.x1 = Math.max(w.x1, a.x1); }
     razmak = false;
     pret = a;
@@ -118,6 +118,9 @@ function sloziRedak(r: Rijec[], y: number, s: number, fontovi: readonly Font[], 
     art: z.every((q) => q.art), h: Math.max(...z.map((q) => q.h)),
   };
 }
+
+/** Dio retka: samo zadane rijeci. */
+export const izrezi = (r: Redak, rijeci: Rijec[]): Redak => ({ ...r, r: rijeci, t: tekstRijeci(rijeci), x0: rijeci[0].x0, x1: rijeci[rijeci.length - 1].x1 });
 
 export const uOkviru = (o: Okvir, x: number, y: number, rub = 1): boolean =>
   x >= o.x0 - rub && x <= o.x1 + rub && y >= o.y0 - rub && y <= o.y1 + rub;

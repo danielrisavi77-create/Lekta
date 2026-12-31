@@ -141,6 +141,8 @@ export interface Rijec {
   rub: boolean;
   spojena: boolean;
   indeks: boolean;
+  /** Sirina prvog znaka. */
+  prvi: number;
 }
 
 export interface Redak {
@@ -157,4 +159,10 @@ export interface Redak {
   h: number;
 }
 
-export interface PdfTablica { okvir: Okvir; stupci: number[]; redovi: string[][] }
+/** Celija su njezini retci; spojena celija drzi ih u gornjem lijevom polju, a ostala njezina polja su prazna. */
+export type Celija = Redak[];
+export interface SpojCelija { r: number; c: number; sirina: number; visina: number }
+export interface PdfTablica { okvir: Okvir; stupci: number[]; redovi: Celija[][]; spojevi: SpojCelija[];
+  /** Broj redaka zaglavlja koji se ponavlja na svakoj stranici. */
+  zaglavlje?: number;
+}
