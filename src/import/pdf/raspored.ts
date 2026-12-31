@@ -403,12 +403,30 @@ interface Slaganje {
 }
 interface Geometrija extends Slaganje { L: number; R: number; korak: number; pdfVel: number; obostrano: boolean; H: number }
 
+const ADRESA = /^\(?(?:https?:\/\/|www\.|doi:|10\.\d{4})\S*$/i;
+const IZA_ADRESE = /^(?:\(|\[|Pristup|Preuzeto|Accessed)/i;
+
+/**
+ * Adresa duza od retka lomi se bilo gdje: redak je tada sama adresa bez mjesta za jos jedan znak. Rijeci adrese nisu
+ * rijeci proze, pa o spoju odlucuje samo sirina. Prvu rijec nastavka oznacava kao spojenu.
+ */
+export function spojiAdrese(retci: readonly Redak[], desno: number): Redak[] {
+  let uAdresi = false;
+  return retci.map((r, i) => {
+    const pret = retci[i - 1];
+    uAdresi = !!pret && jedanNiz(pret) && (uAdresi || ADRESA.test(pret.t)) && pret.x1 + r.r[0].prvi > desno + 0.1 && /[\p{L}\d]$/u.test(pret.t) && !IZA_ADRESE.test(r.t) && !ADRESA.test(r.r[0].t);
+    return uAdresi ? { ...r, r: [{ ...r.r[0], spojena: true }, ...r.r.slice(1)] } : r;
+  });
+}
+
 /** Spoj dvaju redaka: '' kad se rijec ili poveznica nastavlja, inace razmak. `bezCrtice` brise crticu. */
-export function spojRedaka(a: string, b: string, o: Pick<Slaganje, 'rijecnik' | 'dijeli'>): { razmak: boolean; bezCrtice: boolean } {
+export function spojRedaka(a: string, b: string, o: Pick<Slaganje, 'rijecnik' | 'dijeli'> & { latex?: boolean }): { razmak: boolean; bezCrtice: boolean } {
   // Adresa ide prva: crtica na kraju retka u njoj je dio adrese, ne rastavljena rijec.
   const zadnja = /\S+$/.exec(a)?.[0] ?? '';
   const prva = /^\S+/.exec(b)?.[0] ?? '';
-  if (/^\(?(?:https?:\/\/|www\.|doi:|10\.\d{4})\S*$/i.test(zadnja) && !/^(?:\(|\[|Pristup|Preuzeto|Accessed)/i.test(prva)
+  // Word i LibreOffice iza "doi:" lome samo na razmaku, a iza adrese s ";" dolazi nova; LaTeX lomi i bez razmaka.
+  const novaAdresa = (!o.latex && /^\(?doi:$/i.test(zadnja)) || (/[;,]$/.test(zadnja) && ADRESA.test(prva));
+  if (ADRESA.test(zadnja) && !novaAdresa && !IZA_ADRESE.test(prva)
     && (/[/\-_.=&?%#]$/.test(zadnja) || /[/=_%&?#]/.test(prva) || /^[a-z\d-]+\.(?:html?|pdf|php|aspx?)/i.test(prva))) return { razmak: false, bezCrtice: false };
   const lijevo = /(\p{L}+)-$/u.exec(a)?.[1];
   const desno = /^(\p{Ll}+)/u.exec(b)?.[1];
@@ -641,7 +659,7 @@ function sloziElemente(stranice: Str[], fusnote: Rad['fusnote'], g: Geometrija):
     if (x.p > 0) {
       for (const f of izdvojiFusnote(x, g, iducaFusnota)) {
         for (let i = 1; i < f.retci.length; i++) razmaci.push(f.retci[i].y - f.retci[i - 1].y);
-        const dijelovi = uDijelove(f.retci, g);
+        const dijelovi = uDijelove(spojiAdrese(f.retci, g.R), g);
         const zadnja = fusnote[fusnote.length - 1];
         if (!f.broj) { if (zadnja && dijelovi.length) zadnja.dijelovi.push({ ...dijelovi[0], t: ` ${dijelovi[0].t}` }, ...dijelovi.slice(1)); continue; }
         // Redni broj je jedinstven i kad LaTeX broji fusnote ispocetka u svakom poglavlju.
@@ -774,7 +792,7 @@ function sloziElemente(stranice: Str[], fusnote: Rad['fusnote'], g: Geometrija):
       return { vrsta: 't', stupci, spojevi, zaglavlje: e.tablica.zaglavlje ?? 0, dijelovi, redovi: dijelovi.map((r) => r.map((c) => c.map((d) => d.t).join(''))), stranica: e.stranica };
     }
     const zadnja = e.retci[e.retci.length - 1];
-    let dijelovi = uDijelove(e.retci, g, e.toc ? undefined : (w) => oznake.get(w));
+    let dijelovi = uDijelove(spojiAdrese(e.retci, g.R), g, e.toc ? undefined : (w) => oznake.get(w));
     let stranicaStavke = '';
     if (e.toc) {
       const t = dijelovi.map((d) => d.t).join('');

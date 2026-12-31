@@ -8,7 +8,7 @@ import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { procitajPdf } from '../src/import/pdf/citac';
 import { sloziDocx } from '../src/import/pdf/docx';
-import { prelomiUsredRijeci, sloziRad, type Element, type Rad } from '../src/import/pdf/raspored';
+import { prelomiUsredRijeci, sloziRad, spojiAdrese, spojRedaka, type Element, type Rad } from '../src/import/pdf/raspored';
 import { oznaciPopise, type NizPopisa } from '../src/import/pdf/popisi';
 import { mjereJpega, skupljacSlika, uPng, type NaStranici, type SirovaSlika } from '../src/import/pdf/slike';
 import type { Okvir, SirovaStranica, SlikaStranice, Znak } from '../src/import/pdf/tipovi';
@@ -269,5 +269,29 @@ describe('tablice iz PDF-a', () => {
     expect(spojevi(36, 'zavisne', 'varijable')).toEqual([]);
     expect(spojevi(90, 'potvrdje', 'na')).toEqual([]);
     expect(spojevi(35, 'nadzor', 'Velik')).toEqual([]);
+  });
+});
+
+describe('adrese iz PDF-a', () => {
+  /** Retci od lijevog ruba 72, znak je sirok 6; vraca retke koji nastavljaju adresu iznad. */
+  const nastavci = (desno: number, ...t: string[]): number[] => spojiAdrese(uRetke(t.flatMap((q, i) => redak(100 + i * 20, q)), [], (v) => v), desno).flatMap((r, i) => (r.r[0].spojena ? [i] : []));
+
+  it('adresa puna do ruba nastavlja se u iducem retku, i kroz vise redaka', () => {
+    expect(nastavci(72 + 24 * 6 + 3, 'https://example.org/abcd', 'efghijklmnopqrstuvwxyzab', 'cd kraj')).toEqual([1, 2]);
+  });
+
+  it('iza adrese koja ne puni redak, u kojoj ima mjesta ili za kojom slijedi pristup, ostaje razmak', () => {
+    expect(nastavci(72 + 30 * 6, 'https://example.org/abcd', 'nova recenica')).toEqual([]);
+    expect(nastavci(72 + 24 * 6 + 3, 'https://example.org/abcd', 'Pristupljeno 3. 5. 2026.')).toEqual([]);
+    expect(nastavci(72 + 24 * 6 + 3, 'https://example.org/abcd', 'https://example.org/druga')).toEqual([]);
+    expect(nastavci(72 + 24 * 6 + 3, 'promet gradova i mjestaaa', 'raste')).toEqual([]);
+  });
+
+  it('oznaka doi na kraju retka cuva razmak iz Worda, a LaTeX je lomi bez razmaka', () => {
+    const o = { rijecnik: new Set<string>(), dijeli: false };
+    expect(spojRedaka('Promet. doi:', '10.1234/abc', o).razmak).toBe(true);
+    expect(spojRedaka('Promet. doi:', '10.1234/abc', { ...o, latex: true }).razmak).toBe(false);
+    expect(spojRedaka('https://example.org/a/;', 'https://example.org/b/', o).razmak).toBe(true);
+    expect(spojRedaka('https://doi.org/', '10.1234/abc', o).razmak).toBe(false);
   });
 });
