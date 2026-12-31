@@ -35,9 +35,9 @@ test('čestice prezimena, odvojene skupine izvora i abecedni red',async()=>{
 });
 test('upitnik prestaje na novom prilogu',async()=>{
   expect(headingChecks(headings)).toEqual([1,6]);
-  const run=(mutate:(s:string)=>string)=>withMutants([{relative:'src/analysis/manual-heading-candidates.ts',mutate}],headingChecks);
+  const run=(mutate:(s:string)=>string)=>withMutants([{relative:'src/analysis/manual-heading-candidates.ts'},{relative:'src/analysis/chapter-sequence.ts',mutate}],headingChecks);
   expect(await run(s=>s)).toEqual([1,6]);
-  expect(await run(s=>once(s,'!questions.has(i)','true'))).toEqual([1,3,4,6]);
+  expect(await run(s=>once(s,'const skip = questionnaireRows(rows);','const skip = new Set<number>();'))).toEqual([1,3,4,6]);
 });
 test('natpis priloga, množina izvora i tablica bibliografije',async()=>{
   expect(elementChecks(elements)).toEqual([1,1,true,false]);
