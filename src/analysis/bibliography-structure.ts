@@ -1,4 +1,4 @@
-import { extractCitations, extractReferences, PONOVLJEN_AUTOR } from '../citations/author-year.ts';
+import { extractCitations, extractReferences, bezVlastitogAutora, PONOVLJEN_AUTOR } from '../citations/author-year.ts';
 import { parseReference } from '../citations/parse-reference.ts';
 import { godinaIzvanPristupa, nosiDatumPristupa } from '../citations/zapis-datumi.ts';
 import type { CitationInput } from '../tools/citation.ts';
@@ -130,6 +130,7 @@ export function analyzeBibliographyStructure(
   const citations = extractCitations(citationParagraphs, { puniDatumi: true }).filter((citation) => !citation.datum ||
     (citation.izvornik && refData.entries.some((entry) => citationMatches(entry.author, entry.year, citation))));
   const entries: BibliographyEntry[] = [];
+  const bezRazrijesenogAutora = new Set<string>();
 
   for (const reference of refData.entries) {
     /**
@@ -151,8 +152,10 @@ export function analyzeBibliographyStructure(
     // Mrezni izvor s datumom pristupa, a bez datuma objave, potpun je oblik (isti kriterij kao `samoPristup`).
     const bezGodine = String((reference as { noDate?: unknown }).noDate || '') || (!year && /https?:\/\/|www\./i.test(rawText) && nosiDatumPristupa(rawText) ? '(samo datum pristupa)' : '');
     const quality = confidence(fields, rawText, bezGodine);
-    // Isti tekst iza crtica kod dvaju autora nije duplikat.
-    const key = canonical(ponovljen ? `${reference.author || ''} ${rawText}` : rawText);
+    // Zapis s crticama je isti samo uz isti cijeli zapis autora iznad; prezime nije dovoljno (Kos, Ana i Kos, Ivan).
+    const glava = String((reference as { glava?: unknown }).glava || '');
+    const key = canonical(glava ? `${glava} ${rawText}` : rawText);
+    if (!glava && bezVlastitogAutora(rawText)) bezRazrijesenogAutora.add(`bibliography-${paragraphIndices[0]}`);
     entries.push({
       id: `bibliography-${paragraphIndices[0]}`,
       paragraphIndices,
@@ -171,7 +174,7 @@ export function analyzeBibliographyStructure(
   }
 
   const grouped = new Map<string, BibliographyEntry[]>();
-  for (const entry of entries) (grouped.get(entry.exactKey) ?? (grouped.set(entry.exactKey, []), grouped.get(entry.exactKey)!)).push(entry);
+  for (const entry of entries) if (!bezRazrijesenogAutora.has(entry.id)) (grouped.get(entry.exactKey) ?? (grouped.set(entry.exactKey, []), grouped.get(entry.exactKey)!)).push(entry);
   const duplicateGroups = [...grouped.values()].filter((group) => group.length > 1).map((group) => group.map((entry) => entry.id));
   const authorYearMap = new Map<string, BibliographyEntry[]>();
   for (const entry of entries) if (entry.authorYearKey) (authorYearMap.get(entry.authorYearKey) ?? (authorYearMap.set(entry.authorYearKey, []), authorYearMap.get(entry.authorYearKey)!)).push(entry);

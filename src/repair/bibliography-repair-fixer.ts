@@ -384,11 +384,18 @@ export function bibliographyRepairFixer(parts: DocxXmlParts, params: Bibliograph
 
   const targetPositions = [...byId.values()].map((item) => item.range.index).sort((a, b) => a - b);
   const orderedIds = params.order?.length ? params.order : [...byId.keys()];
-  const orderedBlocks = orderedIds.map((id) => transformed.get(id)).filter((block): block is string => block !== undefined);
   let xml = parts.documentXml;
   const replacements = new Map<number, string | null>();
   if (params.order?.length) {
-    targetPositions.forEach((position, index) => replacements.set(position, orderedBlocks[index] ?? null));
+    // Mjesto uklonjenog duplikata popunjavaju samo zapisi iz istog neprekinutog niza: preko podnaslova,
+    // praznog retka ili neodabranog zapisa se ne povlaci nista, inace bi zapis presao u tudju skupinu.
+    for (let from = 0; from < targetPositions.length;) {
+      let to = from + 1;
+      while (to < targetPositions.length && targetPositions[to] === targetPositions[to - 1] + 1) to++;
+      const blocks = orderedIds.slice(from, to).flatMap((id) => transformed.get(id) ?? []);
+      for (let index = from; index < to; index++) replacements.set(targetPositions[index], blocks[index - from] ?? null);
+      from = to;
+    }
   } else {
     for (const [id, item] of byId) replacements.set(item.range.index, item.target.remove ? null : transformed.get(id) ?? item.block);
   }

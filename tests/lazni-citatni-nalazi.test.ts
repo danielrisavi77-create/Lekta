@@ -138,6 +138,20 @@ describe('rijeci za vrste izvora u prelomljenom zapisu nisu podnaslov', () => {
   });
 });
 
+describe('duplikat zapisa s crticama', () => {
+  const grupe = (...r: string[]) => analyzeBibliographyStructure(odlomci(['Literatura', ...r])).duplicateGroups;
+  const [KOS, UVOD, ZEC] = ['Kos, Ana. 2010. First Book. Zagreb: Alfa.', '———. 2012. Uvod. Zagreb: Alfa.', 'Zec, Ivo. 2009. Fourth Book. Zagreb: Alfa.'];
+  it.each<[string, string[]]>([
+    ['isto prezime, drugo ime', [KOS, UVOD, 'Kos, Ivan. 2009. Fourth Book. Zagreb: Alfa.', UVOD]],
+    ['oblik MLA', ['Abel, Ivo. Third Book. Alfa, 2011.', '---. Uvod. Alfa, 2012.', 'Kos, Ana. First Book. Alfa, 2010.', '---. Uvod. Alfa, 2012.']],
+    ['iza podnaslova', [KOS, 'Pravni akti', UVOD, ZEC, 'Knjige', UVOD]],
+  ])('nije duplikat: %s', (_ime, redovi) => expect(grupe(...redovi)).toEqual([]));
+  it('jest duplikat uz isti cijeli zapis autora', () => {
+    expect(grupe(KOS, UVOD, UVOD)).toEqual([['bibliography-3', 'bibliography-4']]);
+    expect(grupe(KOS, UVOD, ZEC, KOS, UVOD)).toEqual([['bibliography-2', 'bibliography-5'], ['bibliography-3', 'bibliography-6']]);
+  });
+});
+
 it('struktura popisa broji izvornik sa zapisom i ne spaja iste naslove dvaju autora', () => {
   const s = analyzeBibliographyStructure(odlomci(['Tekst (Kos, 2010, u: Lah, 2009) i (Abel, 1950, u: Lah, 2009).', 'Literatura',
     'Kos, Ana. 2010. First Book. Zagreb: Alfa.', '———. 2012. Uvod. Zagreb: Alfa.', 'Lah, Ivo. 2009. Fourth Book. Zagreb: Alfa.', '———. 2012. Uvod. Zagreb: Alfa.']));

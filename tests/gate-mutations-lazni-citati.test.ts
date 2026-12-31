@@ -4,6 +4,8 @@ import { describe, expect, it } from 'vitest';
 import * as autori from '../src/citations/author-year';
 import * as kontekst from '../src/citations/reference-context';
 import * as datumi from '../src/citations/access-date';
+import * as struktura from '../src/analysis/bibliography-structure';
+import * as fixer from '../src/repair/bibliography-repair-fixer';
 import * as poredak from '../src/repair/bibliography-order';
 import { lazniNalazi } from './helpers/lazni-citatni-nalazi';
 import { once, withMutants } from './helpers/source-mutant';
@@ -82,6 +84,27 @@ describe('ograde popravka laznih citatnih nalaza', () => {
     ['&&/^\\P{L}*\\p{Lu}/u.test(t)&&(prethodni', '&&(prethodni', ['podnaslov malim slovom']],
     ["/^[^\\d]*[.,([]/.test(", "/^/.test(", ['recenica s godinom']],
   ])('author-year, pregled: %s', async (from, to, pada) => expect(await uAutorima(from, to)).toEqual(pada));
+
+  it.each([
+    ['kljuc bez zapisa autora', 'canonical(glava ? `${glava} ${rawText}` : rawText)', 'canonical(rawText)', ['Kos, Ana. 2010. Prva. Zagreb: Alfa.', '———. 2012. Uvod. Zagreb: Alfa.', 'Kos, Ivan. 2009. Druga. Zagreb: Alfa.', '———. 2012. Uvod. Zagreb: Alfa.']],
+    ['crtica bez autora', 'if (!bezRazrijesenogAutora.has(entry.id))', 'if (true)', ['Abel, Ivo. Treća. Alfa, 2011.', '---. Uvod. Alfa, 2012.', 'Kos, Ana. Prva. Alfa, 2010.', '---. Uvod. Alfa, 2012.']],
+  ])('duplikat: %s', async (_ime, from, to, redovi) => {
+    const grupe = (m: typeof struktura) => m.analyzeBibliographyStructure(['Literatura', ...redovi].map((text, i) => ({ text, index: i + 1 }))).duplicateGroups.length;
+    expect(grupe(struktura)).toBe(0);
+    expect(await withMutants([{ relative: 'src/analysis/bibliography-structure.ts', mutate: (s) => once(s, from, to) }], grupe)).toBe(1);
+  });
+
+  it('uklonjen duplikat: niz prestaje na prekidu', async () => {
+    const tekst = ['Literatura', 'Abel (2011).', 'Abel (2011).', 'Pravni akti', 'Zec (2009).'];
+    const documentXml = `<w:document><w:body>${tekst.map((t) => `<w:p><w:r><w:t>${t}</w:t></w:r></w:p>`).join('')}</w:body></w:document>`;
+    const entries = [2, 3, 5].map((n) => ({ id: String(n), paragraphIndices: [n], anchorFingerprint: struktura.bibliographyAnchorFingerprint([n], tekst[n - 1]), ...(n === 3 ? { remove: true } : {}) }));
+    const zecIzaPodnaslova = (m: typeof fixer) => {
+      const xml = m.bibliographyRepairFixer({ documentXml, stylesXml: '' }, { version: 1, entries, order: ['2', '3', '5'] }).parts.documentXml;
+      return xml.indexOf('Zec') > xml.indexOf('Pravni');
+    };
+    expect(zecIzaPodnaslova(fixer)).toBe(true);
+    expect(await withMutants([{ relative: 'src/repair/bibliography-repair-fixer.ts', mutate: (s) => once(s, ' && targetPositions[to] === targetPositions[to - 1] + 1', '') }], zecIzaPodnaslova)).toBe(false);
+  });
 
   it('posvojni pridjev samo u nastavcima koje imenica nema', async () => {
     expect(await uKontekstu('in(?:oj|og|im|ih)$', 'in(?:u|oj|og|im|ih)$')).toEqual(['padez na -in']);

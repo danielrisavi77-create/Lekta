@@ -1,14 +1,9 @@
-import { PONOVLJEN_AUTOR } from '../citations/author-year.ts';
+import { bezVlastitogAutora } from '../citations/author-year.ts';
 
 /** Sort only consecutive whole entries. Missing anchors, skipped entries and
  * headings separate groups. Never move a reference across those boundaries. */
 type Entry = {id:string;paragraphIndices:number[];rawText:string;sortKey?:string};
-/** "———. 2012" i "---. Naslov": zapis bez vlastitog autora, cita se samo uz zapis iznad. */
-const CRTICA=/^\s*(?:(?:[—―–-]\s?){3,}|_{3,}|[—―]{1,2}\s*[.,])/u;
-const bezAutora=(e:Entry)=>{
-  const tekst=e.rawText.replace(/^\s*(?:\[\d+\.?\]\.?|\d+[.)])\s*/u,'');
-  return CRTICA.test(tekst) || PONOVLJEN_AUTOR.test(tekst);
-};
+const bezAutora=(e:Entry)=>bezVlastitogAutora(e.rawText);
 /**
  * `entries` je CIJELI popis, a `odabrani` zapisi koji se smiju pomicati (izostavljen znaci svi). Zapisi s
  * crticama cine blok s autorom iznad i sele se zajedno; blok s prekidom, neodabranim ili nejasnim clanom stoji.

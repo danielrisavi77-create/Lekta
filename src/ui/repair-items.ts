@@ -1,3 +1,4 @@
+import { bezVlastitogAutora } from '../citations/author-year.ts';
 import { localBibliographyOrder } from '../repair/bibliography-order.ts';
 import {recoverChapters} from '../analysis/chapter-recovery';
 // src/ui/repair-items.ts
@@ -1454,15 +1455,42 @@ export function bibliographyRepairableItem(result: any, profile: any): Repairabl
   for (const group of Array.isArray(structure.duplicateGroups) ? structure.duplicateGroups : []) {
     for (const id of Array.isArray(group) ? group.slice(1) : []) exactDuplicateIds.add(String(id));
   }
+  // Kljuc MORA biti isti kao u bodovanoj provjeri "Abecedni poredak literature" (`sortKey`, prvi
+  // autor); `fields.authors || rawText` je fixeru davao redoslijed koji je provjera odmah obarala.
+  const redoslijed = (odabrani: ReadonlySet<string>) => (rules.sort === 'alphabetical' ? localBibliographyOrder(entries, odabrani) : undefined);
+  /**
+   * Duplikat iza kojeg ostaje zapis s crticama ("———. 2012") mora ostati: bez njega bi crtica pripala drugom
+   * autoru. Smije otici samo kad je isti zapis u odlomku neposredno iznad. Gleda se popis NAKON slaganja,
+   * inace bi tek drugi prolaz uklonio duplikat koji je prvi doveo do izvornika.
+   */
+  const smijuSeUkloniti = (ids: ReadonlySet<string>, odabrani: ReadonlySet<string>) => {
+    const out = new Set(ids);
+    const poId = new Map<string, any>(entries.map((entry: any) => [String(entry.id), entry]));
+    const red = redoslijed(odabrani);
+    let n = 0;
+    const slozeni = entries.map((mjesto: any) => ({ mjesto, entry: red && odabrani.has(String(mjesto.id)) ? poId.get(String(red[n++])) : mjesto }));
+    const crtica = (entry: any) => bezVlastitogAutora(String(entry?.rawText || ''));
+    let iduci: any = null;
+    for (let i = slozeni.length - 1; i >= 0; i--) {
+      const { mjesto, entry } = slozeni[i];
+      const iznad = slozeni[i - 1];
+      const istiIznad = !!entry.exactKey && iznad?.entry.exactKey === entry.exactKey
+        && iznad.mjesto.paragraphIndices?.at(-1) + 1 === mjesto.paragraphIndices?.[0];
+      if (crtica(iduci) && !crtica(entry) && !istiIznad) out.delete(String(entry.id));
+      if (!out.has(String(entry.id))) iduci = entry;
+    }
+    return out;
+  };
   /**
    * Zapis koji se proteze kroz VISE odlomaka ne nudi se za popravak. Fixer cita i prepisuje tocno jedan
    * odlomak, pa bi prepisivanje samo prvog udvostrucilo ostatak zapisa; do 2026-09-05 su takvi zapisi
    * nosili indeks samo prvog odlomka i obarali cijeli popravak literature uz `stale-anchor`.
    */
   const jednoodlomacan = (entry: any) => !Array.isArray(entry.paragraphIndices) || entry.paragraphIndices.length === 1;
+  const predlozeniZaUklanjanje = smijuSeUkloniti(exactDuplicateIds, new Set(entries.filter(jednoodlomacan).map((entry: any) => String(entry.id))));
   const selectedEntries = entries.map((entry: any) => ({
     id: String(entry.id), rawText: String(entry.rawText || ''), confidence: entry.confidence, selected: jednoodlomacan(entry),
-    ...(exactDuplicateIds.has(String(entry.id)) ? { remove: true } : {}),
+    ...(predlozeniZaUklanjanje.has(String(entry.id)) ? { remove: true } : {}),
     evidence: [...(Array.isArray(entry.evidence) ? entry.evidence.map(String) : []), ...(jednoodlomacan(entry) ? [] : ['zapis se proteže kroz više odlomaka; popravlja se ručno'])],
   }));
   const suffixes = rules.authorYearSuffixes === true
@@ -1485,6 +1513,8 @@ export function bibliographyRepairableItem(result: any, profile: any): Repairabl
   };
   form.buildParams = (current) => {
     const originalById = new Map<string, any>(entries.map((entry: any) => [String(entry.id), entry]));
+    const selectedIds = new Set(current.entries.filter((entry) => entry.selected).map((entry) => entry.id));
+    const uklonjeni = smijuSeUkloniti(new Set(current.entries.filter((entry) => entry.selected && entry.remove).map((entry) => entry.id)), selectedIds);
     const chosen = current.entries.filter((entry) => entry.selected).flatMap((entry) => {
       const original = originalById.get(entry.id);
       // Ista brana kao pri predodabiru, jer korisnik moze rucno oznaciti i visodlomacan zapis.
@@ -1507,18 +1537,13 @@ export function bibliographyRepairableItem(result: any, profile: any): Repairabl
         paragraphIndices: original.paragraphIndices,
         anchorFingerprint: original.anchorFingerprint,
         ...(anchorText ? { anchorText } : {}),
-        ...(entry.remove ? { remove: true } : {}),
+        ...(uklonjeni.has(entry.id) ? { remove: true } : {}),
         ...(entry.replacementText !== undefined && entry.replacementText !== entry.rawText ? { replacementText: entry.replacementText } : {}),
         normalizeText: true,
         ...(original.fields?.doi ? { hyperlink: 'doi' as const } : original.fields?.url ? { hyperlink: 'url' as const } : {}),
       }];
     });
-    const selectedIds = new Set(current.entries.filter((entry) => entry.selected).map((entry) => entry.id));
-    const order = rules.sort === 'alphabetical'
-      // Kljuc MORA biti isti kao u bodovanoj provjeri "Abecedni poredak literature" (`sortKey`, prvi
-      // autor); `fields.authors || rawText` je fixeru davao redoslijed koji je provjera odmah obarala.
-      ? localBibliographyOrder(entries, selectedIds)
-      : undefined;
+    const order = redoslijed(selectedIds);
     return {
       version: 1,
       ...(result?.details?.profileFingerprint ? { profileFingerprint: result.details.profileFingerprint } : {}),

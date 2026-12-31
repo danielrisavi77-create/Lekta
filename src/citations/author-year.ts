@@ -48,6 +48,11 @@ function nijeAutorPrijeZagrade(text: string,start: number,end: number,ime: strin
 const VEZNIK=/^(?:Accordingly|Additionally|Afterwards|Alternatively|Consequently|Conversely|Finally|Furthermore|Hence|However|Importantly|Indeed|Instead|Later|Likewise|Meanwhile|Moreover|Nevertheless|Nonetheless|Notably|Overall|Recently|Similarly|Specifically|Subsequently|Therefore|Thus|Dakle|Ipak|Naime|Naposljetku|Posljedično|Slično|Stoga|Također|Zatim)\s*,/u;
 /** "———. 2012" (Chicago, Zotero): isti autor kao u zapisu neposredno iznad. Crtica kao oznaka natuknice nije to. */
 export const PONOVLJEN_AUTOR=/^\s*(?:(?:[—―–-]\s?){3,}|_{3,}|[—―]{1,2})[\s.,]*(?=\(?(?:18|19|20)\d{2}|(?:eds?|ur|trans)\.|(?:and|i|&)\s)/u;
+/** Siri oblik, i "---. Naslov": zapis bez vlastitog autora cita se samo uz zapis iznad, i kad mu autor nije razrijesen. */
+export function bezVlastitogAutora(zapis: string): boolean {
+ const tekst=zapis.replace(/^\s*(?:\[\d+\.?\]\.?|\d+[.)])\s*/u,'');
+ return /^\s*(?:(?:[—―–-]\s?){3,}|_{3,}|[—―]{1,2}\s*[.,])/u.test(tekst)||PONOVLJEN_AUTOR.test(tekst);
+}
 
 function citationAuthor(raw: any){
  let a=String(raw||'').replace(/^[\s,;:]+|[\s,;:]+$/g,'').replace(/^(?:vidi|usp\.?|prema|navedeno\s+u)\s+/i,'').trim();

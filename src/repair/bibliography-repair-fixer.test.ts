@@ -76,6 +76,24 @@ describe('bibliographyRepairFixer', () => {
     expect(second.reason).toBe('already-ok');
   });
 
+  describe('uklonjen duplikat uz zadan redoslijed', () => {
+    const [ABEL, KOS, ZEC] = ['Abel, I. (2011). Prva.', 'Kos, A. (2010). Druga.', 'Zec, I. (2009). Treća.'];
+    /** `redovi` su odlomci iza naslova popisa; `red` su njihovi redni brojevi, `van` nisu dio plana. */
+    const popravi = (redovi: string[], red: number[], ukloni: number, van: number[] = []) => {
+      const parts = { documentXml: `<w:document><w:body>${['Literatura', ...redovi].map(paragraph).join('')}</w:body></w:document>`, stylesXml: '' };
+      const entries = redovi.map((text, i) => ({ id: String(i), paragraphIndices: [i + 2], anchorFingerprint: bibliographyAnchorFingerprint([i + 2], text), ...(i === ukloni ? { remove: true } : {}) })).filter((_e, i) => !van.includes(i));
+      const out = bibliographyRepairFixer(parts, { version: 1, entries, order: red.map(String) });
+      return [...out.parts.documentXml.matchAll(/<w:t>([^<]*)<\/w:t>/g)].map((m) => m[1]).slice(1);
+    };
+    it.each(['Pravni akti', '', 'Neodabran zapis (2001).'])('ne povlaci zapise preko odlomka "%s"', (granica) => {
+      expect(popravi([ABEL, ABEL, KOS, granica, ZEC], [0, 1, 2, 4], 1, [3])).toEqual([ABEL, KOS, granica, ZEC]);
+      expect(popravi([KOS, ABEL, ABEL, granica, ZEC, KOS], [1, 2, 0, 5, 4], 2, [3])).toEqual([ABEL, KOS, granica, KOS, ZEC]);
+    });
+    it('unutar neprekinutog niza mjesto se popunjava', () => {
+      expect(popravi([ZEC, KOS, KOS, ABEL], [3, 1, 2, 0], 2)).toEqual([ABEL, KOS, ZEC]);
+    });
+  });
+
   // Sufiksi a/b/c (kada se dodaju, uz koju godinu i kada se uskracuju) dokazuje
   // `bibliography-repair-fixer.suffix.test.ts`; samotni zapis od 2026-12-09 ne dobiva "2020a".
 });
