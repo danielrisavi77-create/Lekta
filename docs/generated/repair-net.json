@@ -4,10 +4,11 @@
   "summary": {
     "documentCount": 24,
     "fixerCount": 12,
-    "deadCount": 2,
+    "deadCount": 3,
     "dead": [
       "citation-bibliography-sync-fixer",
-      "consistency-fixer"
+      "consistency-fixer",
+      "empty-paragraph-fixer"
     ]
   },
   "fixers": [
@@ -70,9 +71,17 @@
     {
       "fixerId": "empty-paragraph-fixer",
       "requested": 5,
-      "changed": 5,
-      "reasons": {},
-      "deadOn": []
+      "changed": 0,
+      "reasons": {
+        "no-target": 5
+      },
+      "deadOn": [
+        "adu--seminar--diplomski--neuredan.docx",
+        "apuri--final--prijediplomski--neuredan.docx",
+        "effectus--seminar--diplomski--neuredan.docx",
+        "fsb--article--diplomski--neuredan.docx",
+        "fzsri--final--prijediplomski--neuredan.docx"
+      ]
     },
     {
       "fixerId": "field-integrity-fixer",
@@ -196,13 +205,16 @@
         "link-doi-fixer"
       ],
       "promijenili": [
-        "empty-paragraph-fixer",
         "field-integrity-fixer",
         "link-doi-fixer"
       ],
       "bezUcinka": [
         {
           "fixerId": "consistency-fixer",
+          "reason": "no-target"
+        },
+        {
+          "fixerId": "empty-paragraph-fixer",
           "reason": "no-target"
         },
         {
@@ -343,7 +355,6 @@
         "margins-fixer"
       ],
       "promijenili": [
-        "empty-paragraph-fixer",
         "field-integrity-fixer",
         "footnote-typography-fixer",
         "link-doi-fixer",
@@ -352,6 +363,10 @@
       "bezUcinka": [
         {
           "fixerId": "consistency-fixer",
+          "reason": "no-target"
+        },
+        {
+          "fixerId": "empty-paragraph-fixer",
           "reason": "no-target"
         },
         {
@@ -497,13 +512,16 @@
         "margins-fixer"
       ],
       "promijenili": [
-        "empty-paragraph-fixer",
         "link-doi-fixer",
         "margins-fixer"
       ],
       "bezUcinka": [
         {
           "fixerId": "consistency-fixer",
+          "reason": "no-target"
+        },
+        {
+          "fixerId": "empty-paragraph-fixer",
           "reason": "no-target"
         },
         {
@@ -943,12 +961,15 @@
         "link-doi-fixer"
       ],
       "promijenili": [
-        "empty-paragraph-fixer",
         "link-doi-fixer"
       ],
       "bezUcinka": [
         {
           "fixerId": "consistency-fixer",
+          "reason": "no-target"
+        },
+        {
+          "fixerId": "empty-paragraph-fixer",
           "reason": "no-target"
         },
         {
@@ -1014,13 +1035,16 @@
         "margins-fixer"
       ],
       "promijenili": [
-        "empty-paragraph-fixer",
         "link-doi-fixer",
         "margins-fixer"
       ],
       "bezUcinka": [
         {
           "fixerId": "consistency-fixer",
+          "reason": "no-target"
+        },
+        {
+          "fixerId": "empty-paragraph-fixer",
           "reason": "no-target"
         },
         {
@@ -1104,7 +1128,7 @@
       "integrityFailure": null
     }
   ],
-  "generatedAt": "2026-12-27T19:59:49.456Z",
-  "generatedFromCommit": "961b52eb650ecf5a251dd26fb3f7acaf3353c90e",
+  "generatedAt": "2026-12-31T17:37:22.960Z",
+  "generatedFromCommit": "3baea761eca2462ff0eae7396a21e14a1768e9ef",
   "generator": "npm run repair-net -- --write"
 }

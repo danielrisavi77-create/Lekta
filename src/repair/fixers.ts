@@ -1293,7 +1293,7 @@ export function emptyParagraphFixer(parts: DocxXmlParts): FixerOutput {
   // Bez njih je fixer bio trajni no-op na svemu sto je pisano LibreOfficeom (tijelo ondje ima
   // `BodyText`), pa je korisnik dobivao ponudjen popravak koji nista ne mijenja.
   const result = stripOrphanedEmptyParagraphs(parts.documentXml, parts.stylesXml);
-  if (!result.applied) return NO_OP(parts);
+  if (!result.applied) return NO_OP(parts, 'no-target');
 
   const totalBefore = result.paragraphsRemoved + result.runsCollapsed;
   return {

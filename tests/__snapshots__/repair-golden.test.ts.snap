@@ -4,7 +4,7 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
 {
   "fer-diplomski-prazni-odlomci.docx": {
     "__kombinirano": {
-      "applied": 4,
+      "applied": 3,
       "changelog": [
         {
           "after": "Margine: lijeva 3,00 cm",
@@ -17,10 +17,6 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
         {
           "after": "izravno formatiranje uklonjeno u 154 odlomaka",
           "before": "Izravno formatiranje u tekstu",
-        },
-        {
-          "after": "svedeno na 3 odlomka, uklonjeno 9",
-          "before": "Prazni odlomci: 12 odlomaka",
         },
       ],
       "markers": {
@@ -64,6 +60,7 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
       "skipped": [
         "line-spacing-fixer-rule",
         "consistency-fixer-rule",
+        "empty-paragraph-fixer-rule",
       ],
     },
     "alignment-fixer": {
@@ -154,54 +151,14 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
       "params": "nema-stavke-za-ovaj-dokument",
     },
     "empty-paragraph-fixer": {
-      "applied": true,
-      "changelog": [
-        {
-          "after": "svedeno na 3 odlomka, uklonjeno 9",
-          "before": "Prazni odlomci: 12 odlomaka",
-        },
-      ],
-      "markers": {
-        "directFormatting": {
-          "directLeftJc": 0,
-          "directLine": 151,
-          "runFonts": 160,
-          "runSz": 160,
-        },
-        "docDefaults": {
-          "ascii": "Times New Roman",
-          "hAnsi": "Times New Roman",
-          "sz": "24",
-        },
-        "footer": {
-          "footerRefs": 0,
-          "parts": [],
-        },
-        "normal": {
-          "jc": null,
-          "line": null,
-          "lineRule": null,
-        },
-        "sectPr": [
-          {
-            "pgMar": {
-              "bottom": "1418",
-              "left": "1418",
-              "right": "1418",
-              "top": "1418",
-            },
-            "pgNumType": null,
-            "pgSz": {
-              "h": "16840",
-              "w": "11907",
-            },
-            "titlePg": false,
-          },
-        ],
-      },
-      "noOpBitIdentican": false,
+      "applied": false,
+      "changelog": [],
+      "markers": null,
+      "noOpBitIdentican": true,
       "params": {},
-      "skipped": [],
+      "skipped": [
+        "empty-paragraph-fixer-rule",
+      ],
     },
     "field-integrity-fixer": {
       "params": "nema-stavke-za-ovaj-dokument",
@@ -20590,7 +20547,7 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
   },
   "word-veliki-neuredan.docx": {
     "__kombinirano": {
-      "applied": 13,
+      "applied": 12,
       "changelog": [
         {
           "after": "Polja označena za osvježavanje pri otvaranju",
@@ -20639,10 +20596,6 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
         {
           "after": "Umetnuto automatsko TOC polje (Word ga osvježi pri otvaranju)",
           "before": "Sadržaj: ručno upisane stavke (bez živog TOC polja)",
-        },
-        {
-          "after": "svedeno na 1 odlomak, uklonjeno 9",
-          "before": "Prazni odlomci: 10 odlomaka",
         },
       ],
       "markers": {
@@ -20770,6 +20723,7 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
       "skipped": [
         "section-surgery-fixer-rule",
         "consistency-fixer-rule",
+        "empty-paragraph-fixer-rule",
         "title-page-fixer-rule",
       ],
     },

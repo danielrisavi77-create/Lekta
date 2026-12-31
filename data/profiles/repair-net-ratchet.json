@@ -12,6 +12,11 @@
       "fixerId": "citation-bibliography-sync-fixer",
       "reason": "no-target",
       "why": "Zatrazen na 3 od 11 dokumenata (samo ondje gdje profil ima `citation-sync-rules`) i nijednom nista nije promijenio. Isti razred kao `consistency-fixer`: odabir se gradi s `selected: false`, pa je zahtjev poslan a nema sto primijeniti. Uz to je dokumentirano da ga opce pravilo `hasActionableParams` ne moze tocno klasificirati, jer se stvarne operacije izvode iznutra iz citata i zapisa i ne postoje kao kljuc u `params` (`src/repair/default-selection.ts`, odjeljak POZNATA GRANICA). Ostaje imenovan dok se ne izmjeri na dokumentu koji nesuglasje citata i literature doista sadrzi I u kojem je odabir potvrden."
+    },
+    {
+      "fixerId": "empty-paragraph-fixer",
+      "reason": "no-target",
+      "why": "Zatrazen na 5 dokumenata (neuredne LibreOffice fixture) i od 2026-12-31 ne mijenja nijedan, NAMJERNO. Mutacija `emptyParagraphBurst` umece prazne odlomke iskljucivo tik ispred naslova, a upravo takvim nizom studenti rucno guraju dio na novu stranicu. Na 41 stvarnom radu brisanje tih nizova je dio rada povuklo na prethodnu stranicu u najmanje 19 radova, pa ih `manualPagePushRanges` (`src/repair/paragraph-cleanup.ts`) sada cuva. Da fixer i dalje sazima obicne praznine medju odlomcima dokazuju `src/repair/paragraph-cleanup.test.ts` i `tests/repair-rucni-prijelom.test.ts`, ne ova mreza. Skida se s popisa cim skup dobije dokument s prazninom izmedju dva odlomka tijela."
     }
   ]
 }
