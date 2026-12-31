@@ -326,3 +326,31 @@ describe('odlomci naslovnice i vise redaka jednog odlomka', () => {
     expect(prva([`${PROZA.slice(0, 40)}.`, 72], [PROZA.slice(0, 40), 108])).toHaveLength(2);
   });
 });
+
+describe('ponovljen red naziva stupaca', () => {
+  /** Rad u kojem stranice od druge nadalje pocinju istim retkom u tri stupca, a ispod njega stoji `ispod`. */
+  const vrh = (ispod: (y: number, p: number) => Znak[]): string => sloziRad({
+    opisPrograma: 'Word', bezZapisa: 0, nevidljivih: 0, fontovi: [{ ime: 'TimesNewRomanPSMT', type3: false, sirine: new Map() }],
+    stranice: Array.from({ length: 6 }, (_v, p): SirovaStranica => ({
+      w: 570, h: 842, crte: [], crtezi: [], zakrenutih: 0, slike: [],
+      znakovi: p ? [...stupci(70, 'Oznaka', 'Naziv', 'Kolicina'), ...ispod(90, p), ...[...Array(28).keys()].flatMap((i) => redak(150 + i * 20))] : [...Array(30).keys()].flatMap((i) => redak(100 + i * 20)),
+    })),
+  }).elementi.flatMap((e) => (e.vrsta === 'p' ? [e.tekst] : [])).join('\n');
+  const stupci = (y: number, ...t: string[]): Znak[] => t.flatMap((q, i) => redak(y, q).map((z) => ({ ...z, x0: z.x0 + i * 150, x1: z.x1 + i * 150 })));
+
+  it('nad stupcima tablice bez crta ostaje u tekstu, a isti redak nad prozom je zaglavlje stranice', () => {
+    expect(vrh((y, p) => [...stupci(y, `A${p}`, 'grad', '12'), ...stupci(y + 20, `B${p}`, 'selo', '34')]).split('Kolicina')).toHaveLength(6);
+    expect(vrh((y) => [...redak(y), ...redak(y + 20)])).not.toContain('Kolicina');
+  });
+
+  it('godina na dnu naslovnice ostaje, a broj stranice na istom mjestu ne', () => {
+    const dno = (t: (p: number) => string): string => sloziRad({
+      opisPrograma: 'Word', bezZapisa: 0, nevidljivih: 0, fontovi: [{ ime: 'TimesNewRomanPSMT', type3: false, sirine: new Map() }],
+      stranice: Array.from({ length: 6 }, (_v, p): SirovaStranica => ({
+        w: 570, h: 842, crte: [], crtezi: [], zakrenutih: 0, slike: [], znakovi: [...[...Array(30).keys()].flatMap((i) => redak(100 + i * 20)), ...redak(780, t(p))],
+      })),
+    }).elementi.flatMap((e) => (e.vrsta === 'p' ? [e.tekst] : [])).join('\n');
+    expect(dno((p) => (p ? `${p + 1}` : '2023'))).toContain('2023');
+    expect(dno((p) => `${2023 + p}`)).not.toContain('2023');
+  });
+});

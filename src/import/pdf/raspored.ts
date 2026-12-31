@@ -272,6 +272,13 @@ function spojiSlike(o: readonly SlikaStranice[]): SlikaStranice[] {
  * Zaglavlja, podnozja i brojevi stranica: oznaka u PDF-u, broj na rubu ili tekst koji se ponavlja na istoj visini.
  * Prvi redak tijela je na istoj visini kao i zaglavlje, pa sama visina nije dovoljna.
  */
+/** Red naziva stupaca tablice bez crta: iduca dva retka pocinju u istim stupcima. Zaglavlje stranice nema taj slijed. */
+function zaglavljeTablice(r: Redak, ispod: readonly Redak[]): boolean {
+  const stupci = (q: Redak): number[] => q.r.filter((w, i) => i === 0 || w.x0 - q.r[i - 1].x1 > 1.2 * q.s).map((w) => w.x0);
+  const s = stupci(r);
+  return s.length > 2 && ispod.length > 1 && ispod.slice(0, 2).every((q) => { const d = stupci(q); return d.length > 2 && d.every((x) => s.some((y) => Math.abs(x - y) < 3)); });
+}
+
 function makniZaglavlja(stranice: Str[], sirina: number): Pick<Rad, 'polozajBroja' | 'brojUZaglavlju'> {
   const norma = (t: string): string => t.replace(/\d+/g, '#').replace(/\s+/g, ' ').trim();
   const bezBroja = (t: string): string => t.replace(/^\s*(?:\d{1,4}|[ivxlc]{1,7})\s+(?=\p{L})|(?<=\S)\s+(?:\d{1,4}|[ivxlc]{1,7})\s*$/gu, '').trim();
@@ -317,8 +324,10 @@ function makniZaglavlja(stranice: Str[], sirina: number): Pick<Rad, 'polozajBroj
   for (const x of stranice) {
     const zadrzi = new Set(x.retci);
     const uzmi = (r: Redak | undefined, vrh: boolean): boolean => {
-      if (!r || !zadrzi.has(r) || (!vrh && jeFusnota(x, r))) return false;
+      if (!r || !zadrzi.has(r) || (!vrh && jeFusnota(x, r)) || (vrh && !r.art && zaglavljeTablice(r, x.retci.slice(x.retci.indexOf(r) + 1)))) return false;
       const m = BROJ_STRANICE.exec(r.t);
+      // Godina na dnu naslovnice nije broj stranice.
+      if (m && !r.art && /^(?:19|20)\d\d$/.test(m[1]) && !prati(m[1], x.p)) return false;
       const naRubu = vrh ? r.y < 0.14 * x.h : r.y > 0.86 * x.h;
       const susjed = visine.get(visina(r)) ?? 0;
       const broj = !!m && naRubu && (r.art || prati(m[1], x.p));
