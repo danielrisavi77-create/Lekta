@@ -1151,6 +1151,7 @@ function renderResultsCockpitForResult(r: any){
     desk:_desk,
     repairAvailable:!r?.demo,
     uvoz:RP.uvozBezPopravka(r),
+    preuzmiUvoz:RP.uvozZaPreuzimanje(r,r===currentResult?resultFile:null,downloadBlob),
     documentDna:_dna,
     repairOutlook:_outlook,
     advancedOpen,
