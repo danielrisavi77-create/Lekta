@@ -1,4 +1,4 @@
-/** Model rada u interni .docx. Ulaz je analize; korisnik ga nikad ne dobiva. */
+/** Model rada u .docx: ulaz analize i verzija za uredjivanje koju student moze preuzeti. Paket zato mora biti valjan. */
 import { writeZip } from '../../repair/zip-codec';
 import type { Dio, Odsjecak, Rad } from './raspored';
 
@@ -9,6 +9,11 @@ const ODNOS = 'http://schemas.openxmlformats.org/officeDocument/2006/relationshi
 
 const xml = (t: string): string => [...t].filter((c) => { const k = c.codePointAt(0) ?? 0; return k === 9 || k === 10 || (k >= 32 && !(k >= 0xd800 && k <= 0xdfff) && k !== 0xfffe && k !== 0xffff); }).join('')
   .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+/** Mjesto slike: prazan okvir njezine velicine. Bez `a:blip`, jer slike iz PDF-a nema pa se ne smije mjeriti ni njezina rezolucija. */
+const mjestoSlike = (id: number, w: number, h: number): string =>
+  `<w:drawing><wp:inline xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" distT="0" distB="0" distL="0" distR="0"><wp:extent cx="${w}" cy="${h}"/><wp:docPr id="${id}" name="Slika ${id}"/><wp:cNvGraphicFramePr/>`
+  + `<a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"><a:graphicData uri="http://schemas.microsoft.com/office/word/2010/wordprocessingShape"><wps:wsp><wps:cNvSpPr/><wps:spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="${w}" cy="${h}"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom>`
+  + '<a:solidFill><a:srgbClr val="F2F2F2"/></a:solidFill><a:ln w="9525"><a:solidFill><a:srgbClr val="A6A6A6"/></a:solidFill></a:ln></wps:spPr><wps:bodyPr/></wps:wsp></a:graphicData></a:graphic></wp:inline></w:drawing>';
 const cm = (x: number): number => Math.round(x * 567);
 const pt = (x: number): number => Math.round(x * 20);
 const font = (ime: string): string => (ime ? `<w:rFonts w:ascii="${xml(ime)}" w:hAnsi="${xml(ime)}" w:cs="${xml(ime)}"/>` : '');
@@ -46,7 +51,8 @@ export async function sloziDocx(rad: Rad): Promise<Uint8Array> {
     const s = sekt(rad.odsjecci[ods], ods === 0);
     const kraj = tijelo.lastIndexOf('</w:pPr>');
     const zadnjiP = tijelo.lastIndexOf('<w:p>');
-    if (tijelo.endsWith('</w:p>') && kraj > zadnjiP) tijelo = `${tijelo.slice(0, kraj)}${s}${tijelo.slice(kraj)}`;
+    // Odlomak nosi najvise jedan sectPr: odsjecak bez sadrzaja dobiva vlastiti prazan odlomak.
+    if (tijelo.endsWith('</w:p>') && kraj > zadnjiP && !tijelo.endsWith('</w:sectPr>', kraj)) tijelo = `${tijelo.slice(0, kraj)}${s}${tijelo.slice(kraj)}`;
     else tijelo += `<w:p><w:pPr>${s}</w:pPr></w:p>`;
     ods++;
   };
@@ -67,9 +73,9 @@ export async function sloziDocx(rad: Rad): Promise<Uint8Array> {
     }
     if (e.vrsta === 's') {
       id++;
-      const w = Math.round(e.w * 12700);
-      const h = Math.round(e.h * 12700);
-      tijelo += `<w:p><w:pPr><w:jc w:val="center"/></w:pPr><w:r><w:drawing><wp:inline xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"><wp:extent cx="${w}" cy="${h}"/><wp:docPr id="${id}" name="Slika ${id}"/></wp:inline></w:drawing></w:r></w:p>`;
+      const w = Math.max(1, Math.round(e.w * 12700));
+      const h = Math.max(1, Math.round(e.h * 12700));
+      tijelo += `<w:p><w:pPr><w:jc w:val="center"/></w:pPr><w:r><mc:AlternateContent xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape"><mc:Choice Requires="wps">${mjestoSlike(id, w, h)}</mc:Choice></mc:AlternateContent></w:r></w:p>`;
       return;
     }
     const stil = e.naslov ? `Heading${e.naslov}` : e.sadrzaj ? `TOC${e.sadrzaj}` : '';

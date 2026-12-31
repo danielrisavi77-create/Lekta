@@ -1,6 +1,7 @@
 /**
- * PDF u interni .docx za postojecu analizu (LaTeX, Word, LibreOffice i ostali). Sve se radi lokalno.
- * Popravak se za PDF ne nudi, a `docxBytes` se ne daje korisniku. Teske biblioteke ucitavaju se tek u pozivu.
+ * PDF u .docx za postojecu analizu (LaTeX, Word, LibreOffice i ostali). Sve se radi lokalno.
+ * Popravak se za PDF ne nudi. Isti .docx student smije preuzeti kao verziju za uredjivanje (odluka vlasnika
+ * 2026-12-31), uz jasan popis onoga sto se ne prenosi. Teske biblioteke ucitavaju se tek u pozivu.
  */
 import { procitajPdf } from './citac';
 import { sloziDocx } from './docx';
