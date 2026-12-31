@@ -2,6 +2,212 @@
 
 exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow + deep + kombinirano) 1`] = `
 {
+  "authored/fer--seminar--diplomski--praznine-u-tijelu.docx": {
+    "__kombinirano": {
+      "applied": 1,
+      "changelog": [
+        {
+          "after": "svedeno na 3 odlomka, uklonjeno 9",
+          "before": "Prazni odlomci: 12 odlomaka",
+        },
+      ],
+      "markers": {
+        "directFormatting": {
+          "directLeftJc": 21,
+          "directLine": 26,
+          "runFonts": 0,
+          "runSz": 0,
+        },
+        "docDefaults": {
+          "ascii": "Times New Roman",
+          "hAnsi": "Times New Roman",
+          "sz": "24",
+        },
+        "footer": {
+          "footerRefs": 1,
+          "parts": [
+            {
+              "hasPage": false,
+              "name": "word/footer1.xml",
+            },
+          ],
+        },
+        "normal": {
+          "jc": "left",
+          "line": "360",
+          "lineRule": "auto",
+        },
+        "sectPr": [
+          {
+            "pgMar": {
+              "bottom": "1976",
+              "left": "1417",
+              "right": "1417",
+              "top": "1417",
+            },
+            "pgNumType": {
+              "fmt": "decimal",
+              "start": null,
+            },
+            "pgSz": {
+              "h": "16838",
+              "w": "11906",
+            },
+            "titlePg": false,
+          },
+        ],
+      },
+      "skipped": [],
+    },
+    "alignment-fixer": {
+      "params": "nema-cilja-u-profilu",
+    },
+    "bibliography-repair-fixer": {
+      "params": "nema-cilja-u-profilu",
+    },
+    "citation-bibliography-sync-fixer": {
+      "params": "nema-cilja-u-profilu",
+    },
+    "consistency-fixer": {
+      "params": "nema-cilja-u-profilu",
+    },
+    "croatian-typography-fixer": {
+      "params": "nema-cilja-u-profilu",
+    },
+    "element-caption-fixer": {
+      "params": "nema-cilja-u-profilu",
+    },
+    "empty-paragraph-fixer": {
+      "applied": true,
+      "changelog": [
+        {
+          "after": "svedeno na 3 odlomka, uklonjeno 9",
+          "before": "Prazni odlomci: 12 odlomaka",
+        },
+      ],
+      "markers": {
+        "directFormatting": {
+          "directLeftJc": 21,
+          "directLine": 26,
+          "runFonts": 0,
+          "runSz": 0,
+        },
+        "docDefaults": {
+          "ascii": "Times New Roman",
+          "hAnsi": "Times New Roman",
+          "sz": "24",
+        },
+        "footer": {
+          "footerRefs": 1,
+          "parts": [
+            {
+              "hasPage": false,
+              "name": "word/footer1.xml",
+            },
+          ],
+        },
+        "normal": {
+          "jc": "left",
+          "line": "360",
+          "lineRule": "auto",
+        },
+        "sectPr": [
+          {
+            "pgMar": {
+              "bottom": "1976",
+              "left": "1417",
+              "right": "1417",
+              "top": "1417",
+            },
+            "pgNumType": {
+              "fmt": "decimal",
+              "start": null,
+            },
+            "pgSz": {
+              "h": "16838",
+              "w": "11906",
+            },
+            "titlePg": false,
+          },
+        ],
+      },
+      "noOpBitIdentican": false,
+      "params": {},
+      "skipped": [],
+    },
+    "field-integrity-fixer": {
+      "params": "nema-cilja-u-profilu",
+    },
+    "final-document-inspector-fixer": {
+      "params": "nema-cilja-u-profilu",
+    },
+    "font-fixer": {
+      "params": "nema-cilja-u-profilu",
+    },
+    "footer-page-fixer": {
+      "params": "nema-cilja-u-profilu",
+    },
+    "footnote-spacing-fixer": {
+      "params": "nema-cilja-u-profilu",
+    },
+    "footnote-typography-fixer": {
+      "params": "nema-cilja-u-profilu",
+    },
+    "heading-case-fixer": {
+      "params": "nema-cilja-u-profilu",
+    },
+    "heading-format-fixer": {
+      "params": "nema-cilja-u-profilu",
+    },
+    "heading-style-fixer": {
+      "params": "nema-cilja-u-profilu",
+    },
+    "legal-footnote-repair-fixer": {
+      "params": "nema-cilja-u-profilu",
+    },
+    "line-spacing-fixer": {
+      "params": "nema-cilja-u-profilu",
+    },
+    "link-doi-fixer": {
+      "params": "nema-cilja-u-profilu",
+    },
+    "margins-fixer": {
+      "params": "nema-cilja-u-profilu",
+    },
+    "page-number-alignment-fixer": {
+      "params": "nema-cilja-u-profilu",
+    },
+    "page-numbering-fixer": {
+      "params": "nema-cilja-u-profilu",
+    },
+    "paper-size-fixer": {
+      "params": "nema-cilja-u-profilu",
+    },
+    "paragraph-spacing-fixer": {
+      "params": "nema-cilja-u-profilu",
+    },
+    "required-section-fixer": {
+      "params": "nema-cilja-u-profilu",
+    },
+    "section-insert-fixer": {
+      "params": "nema-cilja-u-profilu",
+    },
+    "section-surgery-fixer": {
+      "params": "nema-cilja-u-profilu",
+    },
+    "submission-metadata-fixer": {
+      "params": "nema-cilja-u-profilu",
+    },
+    "table-figure-rescue-fixer": {
+      "params": "nema-cilja-u-profilu",
+    },
+    "title-page-fixer": {
+      "params": "nema-cilja-u-profilu",
+    },
+    "toc-field-fixer": {
+      "params": "nema-cilja-u-profilu",
+    },
+  },
   "fer-diplomski-prazni-odlomci.docx": {
     "__kombinirano": {
       "applied": 3,

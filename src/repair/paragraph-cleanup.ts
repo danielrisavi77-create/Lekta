@@ -53,6 +53,7 @@
 // bi bez `npm run check:edge` greska izasla tek na deployu.
 import { resolveBodyParagraphStyleId } from './xml-patch.ts';
 import { floatingLayoutRanges } from './floating-layout-zone.ts';
+import { styleFrontResolver } from './fixed-box-guard.ts';
 
 export interface ParagraphCleanupResult {
   xml: string;
@@ -176,24 +177,32 @@ function hasVisibleText(paragraph: string): boolean {
   return false;
 }
 
-/** Spoji sav vidljiv tekst odlomka (svi w:t, i kad je naslov razbijen na vise runova). */
+/** Spoji sav vidljiv tekst odlomka (svi w:t, i kad je naslov razbijen na vise runova); tabulator je razmak. */
 function paragraphVisibleText(paragraph: string): string {
   let text = '';
-  for (const t of paragraph.matchAll(/<w:t\b[^>]*>([\s\S]*?)<\/w:t>/g)) text += t[1];
+  for (const t of paragraph.matchAll(/<w:tab\b[^>]*\/>|<w:t\b[^>]*>([\s\S]*?)<\/w:t>/g)) text += t[1] ?? ' ';
   return text;
 }
 
 // Naslov kojim pocinje dio rada ("Uvod", "LITERATURA", "Prilog 1", "2. Razrada"), i kad nije stiliziran.
 // Natpis ("Tablica 3.") je tu jer studenti Enterom guraju i tablicu zajedno s natpisom na novu stranicu.
 const PART_HEADING_RE =
-  /^\s*(?:\d{1,2}(?:\.\d{1,2})*[.)]\s*\p{L}|(?:uvod|zaklju[cč]ak|sa[zž]etak|summary|abstract|sadr[zž]aj|klju[cč]ne rije[cč]i|keywords|literatura|bibliografija|reference|references|izvori|popis|izjava|zahvala|prilo(?:g|zi|ga)|dodat(?:ak|ci|aka)|privit(?:ak|ci)|privici|appendix|appendices)(?!\p{L})|(?:tablica|slika|grafikon|graf|shema)\s+\p{L}?\d)/iu;
+  /^\s*(?:\d{1,2}[.)]\s*\p{L}|\d{1,2}(?:\.\d{1,2})+[.)]?\s*\p{L}|(?:uvod|zaklju[cč]ak|sa[zž]etak|summary|abstract|sadr[zž]aj|klju[cč]ne rije[cč]i|keywords|literatura|bibliografija|reference|references|izvori|popis|izjava|zahvala|prilo(?:g|zi|ga)|dodat(?:ak|ci|aka)|privit(?:ak|ci)|privici|appendix|appendices)(?!\p{L})|(?:tablica|slika|grafikon|graf|shema)\s+\p{L}?\d)/iu;
 const PART_HEADING_MAX_CHARS = 120;
+/** "2 Razrada": broj bez tocke vrijedi samo uz veliko slovo i kratak redak bez zavrsnog znaka ("5 ispitanika..." nije naslov). */
+const BARE_NUMBER_HEADING_RE = /^\d{1,2}\s+\p{Lu}.*[^.,;:!?]$/u;
+const SHORT_LINE_MAX_CHARS = 60;
+
+/** Kratak redak pisan samo velikim slovima ("METODOLOGIJA RADA"). */
+function isShortAllCaps(text: string): boolean {
+  const plain = text.replace(/&#?\w+;/g, ' ');
+  return text.length <= SHORT_LINE_MAX_CHARS && /\p{L}{3}/u.test(plain) && !/\p{Ll}/u.test(plain);
+}
 
 /** Od ove duljine niz vise nije razmak medju odlomcima, nego guranje prema dnu stranice. */
 const MANUAL_PUSH_MIN_LENGTH = 6;
 
-const PAGE_BREAK_RE =
-  /<w:br\b[^>]*w:type="page"|<w:pageBreakBefore\b(?![^>]*w:val="(?:0|false|off)")/;
+const PAGE_BREAK_RE = /<w:br\b[^>]*w:type="page"/;
 // Sadrzaj koji se vidi iako nema `w:t`: takav odlomak nije praznina.
 const VISIBLE_OBJECT_RE = /<w:(?:drawing|pict|object|sym)\b|<mc:AlternateContent\b|<m:oMath/;
 
@@ -201,6 +210,16 @@ const VISIBLE_OBJECT_RE = /<w:(?:drawing|pict|object|sym)\b|<mc:AlternateContent
 function beforeVisibleText(paragraph: string): string {
   const text = paragraph.search(/<w:t(?:\s[^>]*[^/>])?>\s*[^<\s]/);
   return text === -1 ? paragraph : paragraph.slice(0, text);
+}
+
+type StyleBreak = (styleId: string | null) => boolean;
+
+/** Pocinje li odlomak novu stranicu svojstvom: izravni zapis (i ugasen, `w:val="0"`) nadjacava stil i njegov `w:basedOn`. */
+function hasPageBreakBefore(paragraph: string, styleBreak: StyleBreak): boolean {
+  const pPr = (paragraph.match(/<w:pPr\b[^>]*>[\s\S]*?<\/w:pPr>/)?.[0] ?? '').replace(/<w:pPrChange\b[\s\S]*$/, '');
+  const direct = pPr.match(/<w:pageBreakBefore\b[^>]*>/)?.[0];
+  if (direct) return !/w:val="(?:0|false|off)"/.test(direct);
+  return styleBreak(pPr.match(/<w:pStyle\b[^>]*w:val="([^"]*)"/)?.[1] ?? null);
 }
 
 /** Zavrsava li odlomak odjeljak iza kojeg sljedeci pocinje na novoj stranici (tip nosi SLJEDECI sectPr). */
@@ -218,14 +237,16 @@ function isAllBold(paragraph: string): boolean {
 
 /**
  * Izgleda li odlomak kao pocetak dijela ili redak naslovnice: vlastiti stil, sredisnje ili desno
- * poravnanje, sav podebljan, ili poznat naslov dijela. Namjerno siroko: lazno prepoznat pocetak znaci
- * samo visak praznog retka, a propusten znaci dio rada na krivoj stranici.
+ * poravnanje, sav podebljan, kratak redak velikim slovima, ili poznat naslov dijela. Namjerno siroko:
+ * lazno prepoznat pocetak znaci samo visak praznog retka, a propusten znaci dio rada na krivoj stranici.
  */
 function looksLikePartStart(paragraph: string, bodyStyleId: string | null): boolean {
   if (hasNonBodyStyle(paragraph, bodyStyleId)) return true;
   if (/<w:jc\b[^>]*w:val="(?:center|right|end)"/.test(paragraph)) return true;
   if (isAllBold(paragraph)) return true;
   const text = paragraphVisibleText(paragraph).trim();
+  if (isShortAllCaps(text)) return true;
+  if (text.length <= SHORT_LINE_MAX_CHARS && BARE_NUMBER_HEADING_RE.test(text)) return true;
   return text.length <= PART_HEADING_MAX_CHARS && PART_HEADING_RE.test(text);
 }
 
@@ -246,12 +267,15 @@ function manualPagePushRanges(
   matches: readonly ParagraphMatch[],
   bodyStyleId: string | null,
   protectedRanges: Array<[number, number]>,
+  styleBreak: StyleBreak,
 ): Array<[number, number]> {
   const items = matches.map(({ start, end }) => {
     const xml = documentXml.slice(start, end);
+    const breakBefore = hasPageBreakBefore(xml, styleBreak);
     return {
       xml,
-      hardBreak: PAGE_BREAK_RE.test(xml) || endsPagedSection(documentXml, end, xml),
+      breakBefore,
+      hardBreak: breakBefore || PAGE_BREAK_RE.test(xml) || endsPagedSection(documentXml, end, xml),
       blank: !hasVisibleText(xml) && !VISIBLE_OBJECT_RE.test(xml) && !insideRanges(start, protectedRanges),
     };
   });
@@ -267,7 +291,7 @@ function manualPagePushRanges(
     const length = last - first + 1;
     if (length >= 2 && next) {
       const lead = beforeVisibleText(next.xml);
-      const breakFollows = PAGE_BREAK_RE.test(lead) || (next.blank && next.hardBreak);
+      const breakFollows = next.breakBefore || PAGE_BREAK_RE.test(lead) || (next.blank && next.hardBreak);
       const wordBreak = [...items.slice(first, last + 1).map((g) => g.xml), lead].some((x) => x.includes('<w:lastRenderedPageBreak'));
       if (!breakFollows && (wordBreak || length >= MANUAL_PUSH_MIN_LENGTH || looksLikePartStart(next.xml, bodyStyleId))) {
         pushBelow = true;
@@ -419,7 +443,9 @@ export function stripOrphanedEmptyParagraphs(
     matches.push({ start, end, qualifies });
   }
 
-  for (const [start, end] of manualPagePushRanges(documentXml, matches, bodyStyleId, protectedRanges)) {
+  const styleFront = stylesXml ? styleFrontResolver(stylesXml) : null;
+  const styleBreak: StyleBreak = (styleId) => styleFront?.(styleId).pageBreakBefore === true;
+  for (const [start, end] of manualPagePushRanges(documentXml, matches, bodyStyleId, protectedRanges, styleBreak)) {
     for (const match of matches) if (match.start >= start && match.end <= end) match.qualifies = false;
   }
 
