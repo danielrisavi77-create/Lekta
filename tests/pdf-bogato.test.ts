@@ -295,3 +295,34 @@ describe('adrese iz PDF-a', () => {
     expect(spojRedaka('https://doi.org/', '10.1234/abc', o).razmak).toBe(false);
   });
 });
+
+describe('odlomci naslovnice i vise redaka jednog odlomka', () => {
+  /** Rad kojem prva stranica nosi zadane retke [tekst, lijevo, velicina], razmaknute 20 tocaka, a ostale obicnu prozu. */
+  const prva = (...r: [string, number, number?][]): string[] => sloziRad({
+    opisPrograma: 'Word', bezZapisa: 0, nevidljivih: 0, fontovi: [{ ime: 'TimesNewRomanPSMT', type3: false, sirine: new Map() }],
+    stranice: Array.from({ length: 5 }, (_v, p): SirovaStranica => ({
+      w: 570, h: 842, crte: [], crtezi: [], zakrenutih: 0, slike: [],
+      znakovi: p ? [...Array(30).keys()].flatMap((i) => redak(100 + i * 20)) : r.flatMap(([t, x, s = 12], i) => redak(100 + i * 20, t).map((z) => ({ ...z, x0: z.x0 - 72 + x, x1: z.x1 - 72 + x, s }))),
+    })),
+  }).elementi.flatMap((e) => (e.vrsta === 'p' && e.stranica === 0 ? [e.tekst] : []));
+
+  it('mentor i student su dva odlomka, a obican redak iza prelomljenog nije nov', () => {
+    const mentor = `Mentor: ${'doc. dr. sc. Ivan Horvat '.repeat(3)}`.slice(0, 68);
+    expect(prva([mentor, 72], ['Student: Ana Kovac', 72])).toEqual([mentor.trim(), 'Student: Ana Kovac']);
+    const puni = PROZA.replace('promet', 'razvoj');
+    expect(prva([puni, 72], ['studentima je promet vazan', 72])).toEqual([`${puni} studentima je promet vazan`]);
+  });
+
+  it('naslov na istoj sredini ostaje jedan odlomak, a podnaslov velikim slovom ostaje zaseban', () => {
+    const prvi = 'PROMET GRADOVA I USLUGE IZVAN SREDISTA MJESTA NAKON VELIKE I DUGE OBNOVE'.slice(0, 69);
+    const x = (t: string): number => 285 - t.length * 3;
+    expect(prva([prvi, x(prvi), 16], ['PREMA NOVOM PLANU', x('PREMA NOVOM PLANU'), 16])).toEqual([`${prvi} PREMA NOVOM PLANU`]);
+    const mali = 'Promet gradova i usluge izvan sredista mjesta nakon velike i duge obnove'.slice(0, 69);
+    expect(prva([mali, x(mali), 16], ['Studija ceste', x('Studija ceste'), 16])).toHaveLength(2);
+  });
+
+  it('viseci odlomak s punim prvim retkom je jedan, a uvucen odlomak iza kratkog retka je nov', () => {
+    expect(prva([PROZA.replace('promet', 'razvoj'), 72], [PROZA.slice(0, 40), 108])).toHaveLength(1);
+    expect(prva([`${PROZA.slice(0, 40)}.`, 72], [PROZA.slice(0, 40), 108])).toHaveLength(2);
+  });
+});

@@ -717,6 +717,9 @@ function sloziElemente(stranice: Str[], fusnote: Rad['fusnote'], g: Geometrija):
       if (pr && pz) {
         const granica = 1.3 * Math.max(Math.abs(o.s - g.vel) < 0.6 ? g.korak : 0, o.s > g.vel + 0.6 ? 1.2 * o.s * Math.max(1, g.korak / (1.15 * g.pdfVel)) : 0, Math.min(g.korak, 1.8 * o.s));
         const rubR = rubovi.some((e) => Math.abs(pz.x1 - e) < 1) ? pz.x1 : o.s < g.vel - 0.9 ? Math.max(pz.x1, g.R - 40) : g.R;
+        // Naslov u vise redaka na istoj sredini: redak koji gotovo puni sirinu sam za sebe ne izgleda sredisnje.
+        const isteSredine = Math.abs(o.x0 + o.x1 - pz.x0 - pz.x1) < 3 && (Math.abs(o.x0 - pz.x0) > 4 || (o.x0 > g.L + 12 && Math.abs(o.x1 - pz.x1) < 3)) && (bold || o.s > g.vel + 0.6)
+          && (/^[^\p{Lu}]/u.test(cist) || !/\p{Ll}/u.test(cist) || /[:,]$/.test(pz.t.trim()));
         const stane = (sred && pr.sred ? rubR - g.L - (pz.x1 - pz.x0) : rubR - pz.x1) > o.r[0].x1 - o.r[0].x0 + 0.3 * o.s + 4;
         const recenicaGotova = !sred && !pr.sred && ZAVRSENA.test(pz.t) && !/^\p{Ll}/u.test(cist);
         // U obostrano poravnatom odlomku samo zadnji redak ne doseze rub, pa iza njega pocinje novi i kad prva rijec ne bi stala.
@@ -724,10 +727,19 @@ function sloziElemente(stranice: Str[], fusnote: Rad['fusnote'], g: Geometrija):
         const krajProze = recenicaGotova && g.obostrano && !lit && Math.abs(pz.x0 - g.L) < 40 && pz.x1 < g.R - 2.5 && ostaliDoRuba;
         // Zadnji redak pun do ruba: kraj odlomka odaje samo razmak veci od koraka redaka.
         const razmaknut = recenicaGotova && Math.abs(o.s - g.vel) < 0.6 && o.y - pz.y > 1.15 * g.korak;
-        sam = krajProze || razmaknut || toc || pr.toc || o.y - pz.y > granica || Math.abs(o.s - pr.vel) > 0.6 || bold !== pr.bold || o.h !== pz.h
-          || (sred !== pr.sred && !(pr.retci.length > 1 && !pr.sred))
+        const nedovrsena = !ZAVRSENA.test(pz.t);
+        const doRuba = g.obostrano && Math.abs(pz.x1 - g.R) < 1;
+        // Prvi redak viseceg odlomka pun je do ruba; nov uvucen odlomak dolazi iza dovrsenog retka.
+        const viseca = pr.retci.length === 1 && !stane && o.y - pz.y < 1.1 * g.korak && (doRuba || (nedovrsena && /^\p{Ll}/u.test(cist))) && !bold && !pr.bold;
+        // Podebljan samo dio odlomka: redak nije dovrsen, a iduci pocinje malim slovom.
+        const nastavljaRecenicu = nedovrsena && !stane && !toc && !pr.toc && /^\p{Ll}/u.test(cist) && Math.abs(o.x0 - pz.x0) < 1;
+        sam = krajProze || razmaknut || toc || pr.toc || o.y - pz.y > granica || Math.abs(o.s - pr.vel) > 0.6 || (bold !== pr.bold && !nastavljaRecenicu) || o.h !== pz.h
+          || (sred !== pr.sred && !isteSredine && !(pr.retci.length > 1 && !pr.sred))
           || (stane && (!sred || pr.sred))
-          || (!sred && o.x0 > g.L + 8 && pz.x0 < g.L + 4)
+          || (!sred && !isteSredine && !viseca && o.x0 > g.L + 8 && pz.x0 < g.L + 4)
+          || (x.p < 3 && ULOGA.test(cist) && cist.length < 90)
+          || (x.p < 3 && VRSTA_RADA.test(cist))
+          || (x.p < 3 && ((/^Sveučilište u \p{Lu}\p{Ll}+$/u.test(pz.t.trim()) && /^Fakultet\s/.test(cist)) || (/^Fakultet\s/.test(pz.t.trim()) && /^(?:Preddiplomski|Prijediplomski|Diplomski|Poslijediplomski)\s(?:\p{Ll}+\s)?studij/u.test(cist))))
           || (!sred && pr.retci.length > 1 && pz.x0 > g.L + 8 && o.x0 < pz.x0 - 8)
           || pocinjeStavku(cist, pr.retci)
           || (NATPIS.test(cist) && pz.x1 < g.R - 15) || (/^(?:Slika|Tablica|Grafikon|Izvor|Table|Figure)\s*(?:\d[\d.]*\s*[.:]|:)/.test(cist) && !/^[(]?(?:slik|tabl|graf)/i.test(pz.r[pz.r.length - 1].t))
@@ -743,7 +755,7 @@ function sloziElemente(stranice: Str[], fusnote: Rad['fusnote'], g: Geometrija):
       const naslovLit = LITERATURA.test(cist);
       if (lit && !naslovLit && pr && pz && !bold && !pr.bold && !LITERATURA.test(pr.retci[0].t)) {
         if (numerirana) sam = (BROJ_STAVKE.test(cist) && o.x0 < pr.retci[0].x0 + 8) || o.y - pz.y > 1.6 * g.korak;
-        else if (visi) sam = o.x0 < rubStavke + 6 || o.y - pz.y > 1.6 * g.korak;
+        else if (visi) sam = (o.x0 < rubStavke + 6 && !(pz.x0 < rubStavke + 6 && g.obostrano && Math.abs(pz.x1 - g.R) < 1 && !ZAVRSENA.test(pz.t))) || o.y - pz.y > 1.6 * g.korak;
         else if (AUTOR_GODINA.test(cist) && /(?:[.!?)\]>/]|\d)$/.test(pz.t)) sam = true;
         // Popis propisa nema autora: novi propis pocinje iza broja Narodnih novina s tockom.
         else if (/^(?:Zakon|Pravilnik|Uredba|Odluka|Ustav|Direktiva|Kazneni zakon)\s/.test(cist) && /\d\.$/.test(pz.t)) sam = true;
@@ -759,7 +771,7 @@ function sloziElemente(stranice: Str[], fusnote: Rad['fusnote'], g: Geometrija):
         const nastavakStavke = toc && zonaSadrzaja && pr && zadnji === pr && !pr.toc && pz && pr.retci.length === 1 && o.y - pz.y < 1.3 * g.korak && !/^\d/.test(cist) && /^\d+(?:\.\d+)*\.?\s/.test(pr.retci[0].t);
         if (nastavakStavke && pr) { pr.retci.push(o); pr.toc = true; pre = pr; } else out.push(pre);
         nova = false;
-      } else if (pr) pr.retci.push(o);
+      } else if (pr) { pr.retci.push(o); pr.bold = pr.bold && bold; }
       prvaNaStranici = false;
     });
     // Odlomak koji se prelama preko stranice.
@@ -846,6 +858,9 @@ function nadjiOznake(out: readonly (Skupina | SirovaTablica | Slika)[], poStrani
   return new Map([...naj].map(([id, { w }]) => [w, id]));
 }
 
+/** Podaci naslovnice stoje svaki u svojem odlomku. */
+const ULOGA = /^(?:Student(?:i|ica|ice)?|Mentor(?:i|ica|ice)?|Komentor(?:i|ica)?|Kolegij|Predmet|Nositelj(?:ica)?|JMBAG|Autor(?:i|ica)?)\s*:/;
+const VRSTA_RADA = /^(?:ZAVRŠNI|DIPLOMSKI|SEMINARSKI|DOKTORSKI|SPECIJALISTIČKI) RAD$|^(?:ESEJ|DISERTACIJA)$/;
 const POGLAVLJE = /^(?:Poglavlje|Chapter|Dodatak|Appendix)\s+(\d+|[A-Z])\.?$/i;
 const podebljanKratak = (o: Odlomak): boolean => o.tekst.length < 70 && !POGLAVLJE.test(o.tekst.trim()) && !dubina(o.tekst) && !ZNANI.test(o.tekst.trim()) && !NATPIS.test(o.tekst)
   && o.dijelovi.filter((d) => /\p{L}/u.test(d.t)).every((d) => d.bold) && /\p{L}/u.test(o.tekst);
