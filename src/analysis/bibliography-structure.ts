@@ -1,4 +1,4 @@
-import { extractCitations, extractReferences } from '../citations/author-year.ts';
+import { extractCitations, extractReferences, PONOVLJEN_AUTOR } from '../citations/author-year.ts';
 import { parseReference } from '../citations/parse-reference.ts';
 import { godinaIzvanPristupa, nosiDatumPristupa } from '../citations/zapis-datumi.ts';
 import type { CitationInput } from '../tools/citation.ts';
@@ -142,7 +142,9 @@ export function analyzeBibliographyStructure(
     const rawText = String(reference.text || '').trim();
     const parsed = parseReference(rawText, 'auto');
     const fields = parsed.fields || {};
-    const author = firstAuthor(fields, reference.author || '');
+    // "———. 2012" nosi autora prethodnog zapisa, a parser polja vidi samo crtice.
+    const ponovljen = PONOVLJEN_AUTOR.test(rawText);
+    const author = firstAuthor(ponovljen ? {} : fields, reference.author || '');
     const year = String(fields.year || godinaIzvanPristupa(rawText, reference.year)).toLowerCase();
     // Mrezni izvor s datumom pristupa, a bez datuma objave, potpun je oblik (isti kriterij kao `samoPristup`).
     const bezGodine = String((reference as { noDate?: unknown }).noDate || '') || (!year && /https?:\/\/|www\./i.test(rawText) && nosiDatumPristupa(rawText) ? '(samo datum pristupa)' : '');
@@ -182,7 +184,9 @@ export function analyzeBibliographyStructure(
   const sorted = [...order].sort((a, b) => a.localeCompare(b, language === 'en' ? 'en' : 'hr'));
   const alphabetical = { expected: order.every((value, index) => value === sorted[index]), order };
   const missingFromBibliography = citations
-    .filter((citation) => !entries.some((entry) => citationMatches(firstAuthor(entry.fields, ''), String(entry.fields.year || ''), citation)))
+    .filter((citation) => !entries.some((entry) => (PONOVLJEN_AUTOR.test(entry.rawText)
+      ? citationMatches(entry.sortKey ?? '', entry.authorYearKey?.split('|')[1] ?? '', citation)
+      : citationMatches(firstAuthor(entry.fields, ''), String(entry.fields.year || ''), citation))))
     .map((citation) => ({ author: String(citation.author || ''), year: String(citation.year || ''), paragraphIndex: Number(citation.p || 0) }));
   const uncitedEntryIds = entries.filter((entry) => !entry.cited && !!entry.authorYearKey).map((entry) => entry.id);
   const incompleteEntryIds = entries.filter((entry) => entry.flags.some((flag) => ['missing-author', 'missing-year', 'missing-title', 'unfilled-template'].includes(flag))).map((entry) => entry.id);
