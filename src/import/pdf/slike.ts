@@ -11,7 +11,7 @@ export interface SirovaSlika { width: number; height: number; kind?: number; dat
 export interface NaStranici { okvir: Okvir; vidljivo: Okvir; m: readonly number[]; slika: SirovaSlika | null; maska: string | null }
 
 /** Preuzeti .docx mora stati u granicu uploada od 20 MB, pa slike smiju zauzeti najvise ovoliko. */
-export const NAJVISE_MEDIJA = 16 * 1024 * 1024;
+const NAJVISE_MEDIJA = 16 * 1024 * 1024;
 const NAJVISE_TOCAKA = 50_000_000;
 
 interface Tocke { w: number; h: number; kanala: 1 | 3 | 4; d: Uint8Array }
