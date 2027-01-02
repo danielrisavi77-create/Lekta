@@ -109,6 +109,14 @@ const CASES: Case[] = [
   // Drugi naslov nema propisani broj ni isticanje, pa i on trazi rucnu provjeru.
   { id: 'structure.heading.uncertain', profile: HEADING_RULES, defect: (x) => /KVAR|Drugi naslov/.test(x.text),
     spec: { paragraphs: [...PREFIX, okHeading('KVAR naslov nejasnog položaja', { jc: 'center' }), h('Drugi naslov'), p(TEXT), okHeading('1. Uvod'), p(TEXT)] } },
+  // Mjesto su sva glavna poglavlja koja se broje: uvod i zakljucak nisu medju njima.
+  { id: 'structure.chapters.count', profile: { maxMainChapters: 1 }, defect: has('KVAR'),
+    spec: { paragraphs: [...PREFIX, h('1. Uvod'), p(TEXT), h('2. KVAR prvo'), h('2.1. Potpoglavlje', 2), p(TEXT), h('3. KVAR drugo'), p(TEXT), h('4. Zaključak'), p(TEXT)] } },
+  // Odstupa samo onaj dio kojemu je udio izvan raspona: najprije predug uvod, zatim predug zakljucak.
+  { id: 'scope.intro-conclusion-ratio', profile: { checkSectionShares: true }, defect: (x) => x.text === '1. Uvod',
+    spec: { paragraphs: [...PREFIX, h('1. Uvod'), ...Array.from({ length: 5 }, () => p(TEXT)), h('2. Razrada'), ...Array.from({ length: 9 }, () => p(TEXT)), h('3. Zaključak'), p(TEXT)] } },
+  { id: 'scope.intro-conclusion-ratio', profile: { checkSectionShares: true }, defect: (x) => x.text === '3. Zaključak',
+    spec: { paragraphs: [...PREFIX, h('1. Uvod'), p(TEXT), h('2. Razrada'), ...Array.from({ length: 12 }, () => p(TEXT)), h('3. Zaključak'), ...Array.from({ length: 5 }, () => p(TEXT))] } },
   { id: 'structure.heading.word-styles', defect: has('KVAR'),
     spec: { paragraphs: [...PREFIX, h('1. Uvod'), p(TEXT), p('2. KVAR ručni naslov'), p(TEXT), p('2.1 KVAR ručni podnaslov')] } },
 
@@ -178,7 +186,7 @@ const WITHOUT_PLACE: Record<string, string> = {
     'page.numbers.title-suppressed', 'page.numbers.start', 'page.numbers.scheme'].map((id) => [id, 'postavka sekcije ili podnozja, ne odlomka'])),
   ...Object.fromEntries(['footnote.present', 'legal.footnotes-present', 'structure.sections.basic', 'structure.sections.profile', 'toc.present', 'title.elements',
     'citation.recognized', 'method.structure', 'method.ethics', 'element.lists'].map((id) => [id, 'nedostaje, pa nema odlomka'])),
-  ...Object.fromEntries(['scope.words', 'scope.cards', 'scope.pages', 'scope.intro-conclusion-ratio', 'structure.chapters.count', 'reference.min-count', 'method.variant']
+  ...Object.fromEntries(['scope.words', 'scope.cards', 'scope.pages', 'reference.min-count', 'method.variant']
     .map((id) => [id, 'opseg ili procjena cijelog rada'])),
   ...Object.fromEntries(['toc.field', 'manual.checks', 'citation.style-automation'].map((id) => [id, 'napomena o dosegu alata, bez nalaza'])),
 };
